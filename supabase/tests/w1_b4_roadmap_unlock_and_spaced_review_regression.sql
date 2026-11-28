@@ -42,11 +42,11 @@ BEGIN
       WHEN 'q_math_pilot_place_add_01' THEN 1
       WHEN 'q_math_pilot_place_add_02' THEN 0
       WHEN 'q_math_pilot_place_add_med' THEN 1
-      WHEN 'q_math_pilot_place_add_hard' THEN 0
+      WHEN 'q_math_pilot_place_add_hard' THEN 2
       WHEN 'q_math_pilot_place_mul_01' THEN 2
       WHEN 'q_math_pilot_place_mul_02' THEN 0
       WHEN 'q_math_pilot_place_mul_med' THEN 2
-      WHEN 'q_math_pilot_place_mul_hard' THEN 0
+      WHEN 'q_math_pilot_place_mul_hard' THEN 3
       WHEN 'q_live_math_alg_distribute' THEN 1
       WHEN 'q_live_math_alg_square' THEN 3
       WHEN 'q_live_math_alg_difference' THEN 0

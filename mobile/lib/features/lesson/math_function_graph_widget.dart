@@ -1,5 +1,6 @@
 import 'dart:math' as math;
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
 import '../../core/l10n/app_strings.dart';
@@ -24,6 +25,63 @@ class ParsedLinearSpec {
     final val = k * x + b;
     return val == 0 ? 0.0 : (val * 100).roundToDouble() / 100.0;
   }
+}
+
+double? _parseScalarToken(String token) {
+  final unwrapped = token.startsWith('(') && token.endsWith(')')
+      ? token.substring(1, token.length - 1)
+      : token;
+  if (RegExp(r'^[+-]?\d+(?:\.\d+)?$').hasMatch(unwrapped)) {
+    final val = double.tryParse(unwrapped);
+    return (val != null && val.isFinite) ? val : null;
+  }
+  final frac = RegExp(r'^([+-]?\d+)/([+-]?[1-9]\d*)$').firstMatch(unwrapped);
+  if (frac != null) {
+    final numVal = double.tryParse(frac.group(1)!);
+    final denVal = double.tryParse(frac.group(2)!);
+    if (numVal != null && denVal != null && denVal != 0) {
+      return numVal / denVal;
+    }
+  }
+  return null;
+}
+
+double? _parseXTermCoefficient(String term) {
+  final lower = term.toLowerCase();
+  if (!lower.contains('x')) return null;
+
+  if (lower.endsWith('x')) {
+    final rawCoef = lower.substring(0, lower.length - 1);
+    if (rawCoef.isEmpty || rawCoef == '+') return 1.0;
+    if (rawCoef == '-') return -1.0;
+    if (rawCoef.startsWith('-(') && rawCoef.endsWith(')')) {
+      final inner = _parseScalarToken(
+        rawCoef.substring(2, rawCoef.length - 1),
+      );
+      return inner == null ? null : -inner;
+    }
+    if (rawCoef.startsWith('+(') && rawCoef.endsWith(')')) {
+      return _parseScalarToken(rawCoef.substring(2, rawCoef.length - 1));
+    }
+    return _parseScalarToken(rawCoef);
+  }
+
+  final xOverDen = RegExp(
+    r'^([+-]?)(?:(\d+(?:\.\d+)?))?x/([+-]?[1-9]\d*(?:\.\d+)?)$',
+  ).firstMatch(lower);
+  if (xOverDen != null) {
+    final sign = xOverDen.group(1) == '-' ? -1.0 : 1.0;
+    final numPart = xOverDen.group(2);
+    final numVal = (numPart == null || numPart.isEmpty)
+        ? 1.0
+        : double.tryParse(numPart);
+    final denVal = double.tryParse(xOverDen.group(3)!);
+    if (numVal != null && denVal != null && denVal != 0) {
+      return (sign * numVal) / denVal;
+    }
+  }
+
+  return null;
 }
 
 ParsedLinearSpec parseLinearFunctionExpr({
@@ -78,7 +136,7 @@ ParsedLinearSpec parseLinearFunctionExpr({
   }
 
   final signedRhs = rhs.replaceAllMapped(
-    RegExp(r'(?<!^)-'),
+    RegExp(r'(?<!^|\()-'),
     (_) => '+-',
   );
   final terms = signedRhs
@@ -92,18 +150,15 @@ ParsedLinearSpec parseLinearFunctionExpr({
   var valid = terms.isNotEmpty;
 
   for (final term in terms) {
-    if (term.toLowerCase().endsWith('x')) {
-      final coefStr = term.substring(0, term.length - 1);
-      final double? coef = (coefStr.isEmpty || coefStr == '+')
-          ? 1.0
-          : (coefStr == '-' ? -1.0 : double.tryParse(coefStr));
+    if (term.toLowerCase().contains('x')) {
+      final coef = _parseXTermCoefficient(term);
       if (coef == null || !coef.isFinite) {
         valid = false;
         break;
       }
       parsedK += coef;
     } else {
-      final val = double.tryParse(term);
+      final val = _parseScalarToken(term);
       if (val == null || !val.isFinite) {
         valid = false;
         break;
@@ -113,11 +168,11 @@ ParsedLinearSpec parseLinearFunctionExpr({
   }
 
   if (!valid) {
-    return ParsedLinearSpec(
+    return const ParsedLinearSpec(
       k: 2,
       b: 3,
       lhs: 'f(x)',
-      displayExpr: raw.contains('=') ? raw : 'f(x) = $raw',
+      displayExpr: 'f(x) = 2x + 3',
     );
   }
 
@@ -131,10 +186,14 @@ ParsedLinearSpec parseLinearFunctionExpr({
 
 String _fmtNum(double v) {
   final clean = v == 0 ? 0.0 : (v * 100).roundToDouble() / 100.0;
+  if (clean == 0) return '0';
   if ((clean - clean.roundToDouble()).abs() < 1e-9) {
     return clean.round().toString();
   }
-  return clean.toStringAsFixed(1);
+  return clean
+      .toStringAsFixed(2)
+      .replaceFirst(RegExp(r'0+$'), '')
+      .replaceFirst(RegExp(r'\.$'), '');
 }
 
 class MathFunctionGraphWidget extends StatefulWidget {
@@ -243,16 +302,19 @@ class _MathFunctionGraphWidgetState extends State<MathFunctionGraphWidget> {
     final yValue = spec.evaluate(clampedX);
     final textScale = MediaQuery.textScalerOf(context).scale(1.0);
 
-    var yMin = -4.0;
-    var yMax = 6.0;
-    for (final ySample in [
+    final ySamples = <double>[
+      -4.0,
+      6.0,
       spec.evaluate(xMin),
       spec.evaluate(xMax),
       ...displayPoints.map((p) => p.dy),
-    ]) {
-      yMin = math.min(yMin, (ySample / 2.0).floorToDouble() * 2.0);
-      yMax = math.max(yMax, (ySample / 2.0).ceilToDouble() * 2.0);
-    }
+    ];
+    final rawMinY = ySamples.reduce(math.min);
+    final rawMaxY = ySamples.reduce(math.max);
+    final ySpan = rawMaxY - rawMinY;
+    final yStep = ySpan > 40 ? 10.0 : (ySpan > 18 ? 4.0 : 2.0);
+    final yMin = math.min(-4.0, (rawMinY / yStep).floorToDouble() * yStep);
+    final yMax = math.max(6.0, (rawMaxY / yStep).ceilToDouble() * yStep);
 
     final valueBadgeText = widget._isDefaultUnparameterized
         ? 'f(${clampedX.toStringAsFixed(1)}) = ${yValue.toStringAsFixed(1)}'
@@ -354,13 +416,14 @@ class _MathFunctionGraphWidgetState extends State<MathFunctionGraphWidget> {
             child: ClipRRect(
               borderRadius: BorderRadius.circular(12),
               child: CustomPaint(
-                painter: _GraphPainter(
+                  painter: _GraphPainter(
                   spec: spec,
                   points: displayPoints,
                   xMin: xMin,
                   xMax: xMax,
                   yMin: yMin,
                   yMax: yMax,
+                  yStep: yStep,
                   currentX: clampedX,
                   currentY: yValue,
                   c: c,
@@ -427,6 +490,7 @@ class _GraphPainter extends CustomPainter {
   final double xMax;
   final double yMin;
   final double yMax;
+  final double yStep;
   final double currentX;
   final double currentY;
   final AppSemanticColors c;
@@ -438,19 +502,51 @@ class _GraphPainter extends CustomPainter {
     required this.xMax,
     required this.yMin,
     required this.yMax,
+    required this.yStep,
     required this.currentX,
     required this.currentY,
     required this.c,
   });
+
+  void _drawLabel(
+    Canvas canvas,
+    String text,
+    Offset anchor, {
+    required Color color,
+    double fontSize = 9.0,
+    FontWeight fontWeight = FontWeight.w600,
+    bool centerHorizontally = false,
+    bool alignRight = false,
+  }) {
+    final tp = TextPainter(
+      text: TextSpan(
+        text: text,
+        style: AppTypography.mono(
+          fontSize: fontSize,
+          fontWeight: fontWeight,
+          color: color,
+        ),
+      ),
+      textDirection: TextDirection.ltr,
+    )..layout();
+
+    var dx = anchor.dx;
+    if (centerHorizontally) {
+      dx -= tp.width / 2.0;
+    } else if (alignRight) {
+      dx -= tp.width;
+    }
+    tp.paint(canvas, Offset(dx, anchor.dy));
+  }
 
   @override
   void paint(Canvas canvas, Size size) {
     final bgPaint = Paint()..color = c.subtle;
     canvas.drawRect(Rect.fromLTWH(0, 0, size.width, size.height), bgPaint);
 
-    const padLeft = 26.0;
-    const padRight = 18.0;
-    const padTop = 14.0;
+    const padLeft = 28.0;
+    const padRight = 20.0;
+    const padTop = 16.0;
     const padBottom = 18.0;
     final plotW = math.max(1.0, size.width - padLeft - padRight);
     final plotH = math.max(1.0, size.height - padTop - padBottom);
@@ -475,7 +571,6 @@ class _GraphPainter extends CustomPainter {
       );
     }
 
-    final yStep = (yMax - yMin) > 16 ? 4.0 : 2.0;
     for (double y = yMin; y <= yMax; y += yStep) {
       final py = toPy(y);
       canvas.drawLine(
@@ -503,6 +598,57 @@ class _GraphPainter extends CustomPainter {
       Offset(originPx, padTop - 4),
       axisPaint,
     );
+
+    // Axis & tick coordinate labels matching Web 4-quadrant SVG
+    _drawLabel(
+      canvas,
+      'X',
+      Offset(size.width - padRight + 6, originPy - 6),
+      color: c.graphite,
+      fontSize: 9.5,
+      fontWeight: FontWeight.w800,
+    );
+    _drawLabel(
+      canvas,
+      'Y',
+      Offset(originPx + 4, 2),
+      color: c.graphite,
+      fontSize: 9.5,
+      fontWeight: FontWeight.w800,
+    );
+    _drawLabel(
+      canvas,
+      '0',
+      Offset(originPx - 4, math.min(size.height - 13, originPy + 2)),
+      color: c.slatefine,
+      fontSize: 8.5,
+      alignRight: true,
+    );
+
+    final xLabelStep = plotW < 220 ? 2.0 : 1.0;
+    for (double x = xMin; x <= xMax; x += 1) {
+      if (x == 0 || (x % xLabelStep).abs() > 1e-9) continue;
+      _drawLabel(
+        canvas,
+        _fmtNum(x),
+        Offset(toPx(x), math.min(size.height - 13, originPy + 2)),
+        color: c.slatefine,
+        fontSize: 8.5,
+        centerHorizontally: true,
+      );
+    }
+
+    for (double y = yMin; y <= yMax; y += yStep) {
+      if (y == 0) continue;
+      _drawLabel(
+        canvas,
+        _fmtNum(y),
+        Offset(math.max(22.0, originPx - 4), toPy(y) - 5),
+        color: c.slatefine,
+        fontSize: 8.5,
+        alignRight: true,
+      );
+    }
 
     // Dynamic linear function line y = kx + b
     final linePaint = Paint()
@@ -550,10 +696,12 @@ class _GraphPainter extends CustomPainter {
   bool shouldRepaint(covariant _GraphPainter oldDelegate) {
     return oldDelegate.spec.k != spec.k ||
         oldDelegate.spec.b != spec.b ||
+        !listEquals(oldDelegate.points, points) ||
         oldDelegate.xMin != xMin ||
         oldDelegate.xMax != xMax ||
         oldDelegate.yMin != yMin ||
         oldDelegate.yMax != yMax ||
+        oldDelegate.yStep != yStep ||
         oldDelegate.currentX != currentX ||
         oldDelegate.currentY != currentY ||
         oldDelegate.c != c;

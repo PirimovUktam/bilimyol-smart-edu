@@ -182,6 +182,28 @@ SET
 WHERE l.id = 'lesson_math_algebra_01'
   AND l.course_id = 'course_math_01';
 
+-- 1f. lesson_math_equations_01: upgrade reinforcement_exercise to constructive
+--     numeric text_input so Live SQL Math also enforces non-MCQ active recall (FIX-P1-10)
+UPDATE public.lessons l
+SET
+  reinforcement_exercise = '{
+    "id": "q_live_math_equations_01_practice",
+    "courseId": "course_math_01",
+    "skillId": "skill_math_equations",
+    "questionType": "text_input",
+    "evaluationMode": "numeric",
+    "text": "3x + 8 = −4 tenglamasida x ni toping.",
+    "formulaLatex": "3x + 8 = -4",
+    "options": [],
+    "acceptedAnswers": ["-4"],
+    "explanation": "Ikkala tomondan 8 ni ayirsak, 3x = −12 bo‘ladi. −12 ni 3 ga bo‘lsak, x = −4.",
+    "wrongFeedback": "Avval ikkala tomondan 8 ni ayirib 3x = −12 ni toping, so‘ng natijani 3 ga bo‘ling.",
+    "difficulty": "medium"
+  }'::pg_catalog.jsonb,
+  updated_at = pg_catalog.now()
+WHERE l.id = 'lesson_math_equations_01'
+  AND l.course_id = 'course_math_01';
+
 -- ----------------------------------------------------------------------------
 -- 2. Extend bilimyol_private grading helpers with numeric & code_exact modes
 --    and sync constructive text_input lessons in IT & Logic (FIX-P1-10)
@@ -493,9 +515,9 @@ ON CONFLICT (id) DO UPDATE SET
   updated_at = pg_catalog.now();
 
 -- ----------------------------------------------------------------------------
--- 3. Strip formula_latex spoilers in public.questions and restore full
---    6-skill course_math_01 placement bank with easy/medium/hard coverage
---    (FIX-P0-05 & FIX-P1-15)
+-- 3. Strip formula_latex spoilers in public.questions, sync FNV-1a-permuted
+--    Math bank metadata/indices, and restore full 6-skill course_math_01
+--    placement bank with easy/medium/hard coverage (FIX-P0-05 & FIX-P1-15)
 -- ----------------------------------------------------------------------------
 UPDATE public.questions AS q
 SET formula_latex = clean.latex
@@ -522,8 +544,41 @@ FROM (VALUES
 ) AS clean(id, latex)
 WHERE q.id = clean.id;
 
+-- Sync FNV-1a-permuted options, correct_index, and calibrated difficulty across
+-- the 21 canonical q_math_* rows in public.questions (eliminating 21/21 index-0 bias)
+UPDATE public.questions AS q
+SET
+  difficulty = synced.difficulty,
+  correct_index = synced.correct_index,
+  options = synced.options::pg_catalog.jsonb
+FROM (VALUES
+  ('q_math_alg_01', 'easy', 0, '["a² + 6a + 9","a² + 9","a² + 3a + 9","2a + 6"]'),
+  ('q_math_alg_02', 'easy', 1, '["(x - 5)²","(x - 5)(x + 5)","(x + 5)²","x(x - 25)"]'),
+  ('q_math_alg_03', 'medium', 2, '["2x² - 12","2x² + 8x - 12","2x² + 5x - 12","2x² - 5x - 12"]'),
+  ('q_math_alg_04', 'medium', 3, '["9a² - 4b²","9a² + 12ab + 4b²","6a² - 12ab + 4b²","9a² - 12ab + 4b²"]'),
+  ('q_math_alg_05', 'hard', 0, '["40","28","32","20"]'),
+  ('q_math_eq_01', 'easy', 0, '["x = 7","x = 5","x = 8","x = 6"]'),
+  ('q_math_eq_02', 'easy', 1, '["x = 5","x = 7","x = 4","x = -1"]'),
+  ('q_math_eq_03', 'medium', 2, '["x₁ = -3, x₂ = -4","x₁ = 2, x₂ = 6","x₁ = 3, x₂ = 4","x₁ = 1, x₂ = 12"]'),
+  ('q_math_eq_04', 'medium', 3, '["x = 2","x = 4","x = ±4","x = ±2"]'),
+  ('q_math_eq_05', 'hard', 0, '["D = 1","D = 49","D = -1","D = 25"]'),
+  ('q_math_func_01', 'easy', 0, '["11","8","14","9"]'),
+  ('q_math_func_02', 'medium', 1, '["x = 5","x = 6","x = 4","x = 7"]'),
+  ('q_math_func_03', 'medium', 2, '["4","1","-2","-1"]'),
+  ('q_math_func_04', 'easy', 3, '["-1","1","-11","11"]'),
+  ('q_math_func_05', 'hard', 0, '["9","16","25","10"]'),
+  ('q_math_func_06', 'hard', 1, '["k = 2","k = 3","k = 4","k = 5"]'),
+  ('q_math_graph_01', 'easy', 2, '["(2, 0)","(0, 4)","(0, -4)","(-4, 0)"]'),
+  ('q_math_graph_02', 'medium', 3, '["(0, -6)","(-2, 0)","(6, 0)","(2, 0)"]'),
+  ('q_math_graph_03', 'easy', 0, '["y = 5x","y = 5x + 2","y = 2x - 1","y = x² + 1"]'),
+  ('q_math_graph_04', 'medium', 1, '["k > 0 bo‘lgani uchun funksiya o‘suvchi","k < 0 bo‘lgani uchun funksiya kamayuvchi","Grafigi (0, 0) nuqtadan o‘tadi","Ox o‘qini (5, 0) da kesadi"]'),
+  ('q_math_graph_05', 'hard', 2, '["(2, 0)","(-2, 0)","(0, -4)","(0, 4)"]')
+) AS synced(id, difficulty, correct_index, options)
+WHERE q.id = synced.id;
+
 -- Add medium and hard items to foundation Math skills so all 6 Math skills
 -- (and all 14 skills across all 4 courses) have easy, medium, and hard coverage
+-- without word-problem formula_latex setup spoilers or index-0 clustering
 INSERT INTO public.questions (
   id, course_id, skill_id, text, options, correct_index, difficulty, explanation, formula_latex, is_placement
 )
@@ -545,11 +600,11 @@ VALUES
     'course_math_01',
     'skill_math_addition',
     '24 ga 18 ni qo‘shib, hosil bo‘lgan yig‘indidan 15 ni ayiring. Natija nechaga teng?',
-    '["27", "29", "33", "17"]'::pg_catalog.jsonb,
-    0,
+    '["29", "33", "27", "17"]'::pg_catalog.jsonb,
+    2,
     'hard',
     'Avval 24 + 18 = 42, so‘ng 42 − 15 = 27.',
-    '24 + 18 - 15',
+    NULL,
     true
   ),
   (
@@ -569,11 +624,11 @@ VALUES
     'course_math_01',
     'skill_math_multiplication',
     'Har birida 5 tadan kitob bo‘lgan 6 ta javondan 8 ta kitob olindi. Nechta kitob qoldi?',
-    '["22", "30", "28", "18"]'::pg_catalog.jsonb,
-    0,
+    '["30", "28", "18", "22"]'::pg_catalog.jsonb,
+    3,
     'hard',
     'Avval jami kitoblar soni: 6 × 5 = 30. Undan 8 tani ayirsak: 30 − 8 = 22.',
-    '6 \times 5 - 8',
+    NULL,
     true
   )
 ON CONFLICT (id) DO UPDATE SET

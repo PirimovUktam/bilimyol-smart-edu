@@ -321,6 +321,16 @@ if (errors.length === 0) {
     }
   }
 
+  // Scan SQL migration #34 JSONB formulaLatex and word-problem setup spoilers
+  const sqlJsonbLatexValues = [...w2b2Sql.matchAll(/"formulaLatex"\s*:\s*"([^"]+)"/g)].map((m) => m[1]);
+  for (const ltx of sqlJsonbLatexValues) {
+    check(!spoilerLatexRe.test(ltx), `w2_b2 migration leaks spoiler in JSONB formulaLatex: "${ltx}"`);
+  }
+  check(
+    !/'6\s*\\times\s*5\s*-\s*8'|'24\s*\+\s*18\s*-\s*15'/.test(w2b2Sql),
+    'w2_b2 migration leaks word-problem arithmetic setup in formula_latex',
+  );
+
   // 8. W2-B2 Constructive Recall & Placement Parity Gate (FIX-P1-10 & FIX-P1-15)
   for (const [docName, doc] of [['math', mathDoc], ['it', itDoc], ['logic', logicDoc]]) {
     const hasTextInput = (doc.lessons ?? []).some((l) =>

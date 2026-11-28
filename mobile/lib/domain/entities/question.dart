@@ -171,10 +171,16 @@ String normalizeNumericAnswer(String input) {
     final denVal = double.tryParse(fracMatch.group(2)!);
     if (numVal != null && denVal != null && denVal != 0) {
       final ratio = numVal / denVal;
-      if ((ratio - ratio.roundToDouble()).abs() < 1e-9) {
-        return ratio.round().toString();
+      final roundedRatio = ratio == 0
+          ? 0.0
+          : ((ratio * 1e9).roundToDouble() / 1e9);
+      if (roundedRatio == 0) {
+        return '0';
       }
-      return ((ratio * 1e9).roundToDouble() / 1e9).toString();
+      if ((roundedRatio - roundedRatio.roundToDouble()).abs() < 1e-9) {
+        return roundedRatio.round().toString();
+      }
+      return roundedRatio.toString();
     }
   }
   return cleaned.toLowerCase();

@@ -4,7 +4,7 @@
 
 import { serve } from "https://deno.land/std@0.168.0/http/server.ts";
 import { createClient, type SupabaseClient } from "https://esm.sh/@supabase/supabase-js@2.39.0";
-import { scopeFallbackQuestionId, stripAnswerKeys } from "./learner-content.ts";
+import { sanitizeQuestionFormulaLatex, scopeFallbackQuestionId, stripAnswerKeys } from "./learner-content.ts";
 import { isMathDraftGeneration, MATH_MASTERY_COURSE, readMathTutorAnswer, selectMathObjective } from "./math-pilot.ts";
 
 // Allowed web origins. `APP_ORIGINS` is a comma-separated allowlist so staging
@@ -342,6 +342,7 @@ MUHIM TALABLAR:
    - Aniq ${questionCount} ta ko‘p variantli test savoli bo‘lishi shart.
    - Har bir savolda aynan 4 ta variant (options) bo‘lishi lozim.
    - Variantlar ichida javob kaliti, A/B/C/D harfi yoki ishora yozilmasin.
+   - Savollardagi formulaLatex ichida argument o‘rniga son qo‘yilgan yechim, "\\implies" yoki javob formulasi bo‘lmasin; faqat boshlang‘ich ifoda yozilsin.
    - correctIndex 0 dan 3 gacha bo‘lgan bitta to‘g‘ri indeks bo‘lishi kerak.
    - explanation maydonida to‘liq yechim berilsin.
 
@@ -477,7 +478,7 @@ Talab etiladigan savollar soni: ${questionCount}`;
           course_id: payload.courseId,
           skill_id: payload.skillId,
           text: q.text,
-          formula_latex: q.formulaLatex || null,
+          formula_latex: sanitizeQuestionFormulaLatex(q.formulaLatex),
           options: q.options,
           correct_index: q.correctIndex,
           difficulty: q.difficulty || normalizedDifficulty,
@@ -698,6 +699,7 @@ O‘quvchi balli: ${payload.learnerScore ?? 50}%`;
     if (!supabaseUrl || !supabaseServiceKey) {
       throw new Error("Savolni saqlash uchun Supabase konfiguratsiyasi yetishmaydi.");
     }
+    const safeFormulaLatex = sanitizeQuestionFormulaLatex(parsed.formulaLatex);
     const supabase = createClient(supabaseUrl, supabaseServiceKey);
     const { error: questionError } = await supabase.from("questions").insert({
       id: questionId,
@@ -708,7 +710,7 @@ O‘quvchi balli: ${payload.learnerScore ?? 50}%`;
       correct_index: parsed.correctIndex,
       difficulty: payload.difficulty,
       explanation: parsed.explanation,
-      formula_latex: parsed.formulaLatex || null,
+      formula_latex: safeFormulaLatex,
       is_placement: false,
     });
     if (questionError) throw questionError;
@@ -719,7 +721,7 @@ O‘quvchi balli: ${payload.learnerScore ?? 50}%`;
       courseId: payload.courseId,
       skillId: payload.skillId,
       text: parsed.text,
-      formulaLatex: parsed.formulaLatex || null,
+      formulaLatex: safeFormulaLatex,
       options: parsed.options,
       difficulty: payload.difficulty,
       isAiGenerated: true,
@@ -807,6 +809,7 @@ Oldingi savol: ${payload.previousQuestionText || ''}`;
     if (!supabaseUrl || !supabaseServiceKey) {
       throw new Error("Mustahkamlash savolini saqlash uchun Supabase konfiguratsiyasi yetishmaydi.");
     }
+    const safeReinfFormulaLatex = sanitizeQuestionFormulaLatex(parsed.formulaLatex);
     const supabase = createClient(supabaseUrl, supabaseServiceKey);
     const { error: questionError } = await supabase.from("questions").insert({
       id: questionId,
@@ -817,7 +820,7 @@ Oldingi savol: ${payload.previousQuestionText || ''}`;
       correct_index: parsed.correctIndex,
       difficulty: "easy",
       explanation: parsed.explanation,
-      formula_latex: parsed.formulaLatex || null,
+      formula_latex: safeReinfFormulaLatex,
       is_placement: false,
     });
     if (questionError) throw questionError;
@@ -827,7 +830,7 @@ Oldingi savol: ${payload.previousQuestionText || ''}`;
       courseId: payload.courseId,
       skillId: payload.skillId,
       text: parsed.text,
-      formulaLatex: parsed.formulaLatex || null,
+      formulaLatex: safeReinfFormulaLatex,
       options: parsed.options,
       difficulty: "easy",
       isAiGenerated: true,

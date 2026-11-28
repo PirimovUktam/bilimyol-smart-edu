@@ -292,6 +292,9 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                 <div className="space-y-2">
                   <input
                     type="text"
+                    aria-label={t(
+                      courseId === 'course_eng_01' ? 'lesson.typeAnswer' : 'lesson.typeAnswerGeneric',
+                    )}
                     value={textInput}
                     onChange={(e) => {
                       setTextInput(e.target.value);
@@ -309,6 +312,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                 <div className="space-y-3">
                   <textarea
                     rows={4}
+                    aria-label={t('lesson.selfAssessedInputLabel')}
                     value={textInput}
                     onChange={(e) => {
                       setTextInput(e.target.value);

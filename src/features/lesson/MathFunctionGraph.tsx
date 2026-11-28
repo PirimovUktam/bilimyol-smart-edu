@@ -22,14 +22,69 @@ interface ParsedLinearFunction {
   displayExpr: string;
 }
 
+function parseScalarToken(token: string): number | null {
+  const unwrapped = token.replace(/^\((.*)\)$/, '$1');
+  if (/^[+-]?\d+(?:\.\d+)?$/.test(unwrapped)) {
+    const val = Number(unwrapped);
+    return Number.isFinite(val) ? val : null;
+  }
+  const frac = /^([+-]?\d+)\/([+-]?[1-9]\d*)$/.exec(unwrapped);
+  if (frac) {
+    const num = Number(frac[1]);
+    const den = Number(frac[2]);
+    if (Number.isFinite(num) && Number.isFinite(den) && den !== 0) {
+      return num / den;
+    }
+  }
+  return null;
+}
+
+function parseXTermCoefficient(term: string): number | null {
+  const lower = term.toLowerCase();
+  if (!lower.includes('x')) return null;
+
+  if (lower.endsWith('x')) {
+    const rawCoef = lower.slice(0, -1);
+    if (rawCoef === '' || rawCoef === '+') return 1;
+    if (rawCoef === '-') return -1;
+    if (rawCoef.startsWith('-(') && rawCoef.endsWith(')')) {
+      const inner = parseScalarToken(rawCoef.slice(2, -1));
+      return inner === null ? null : -inner;
+    }
+    if (rawCoef.startsWith('+(') && rawCoef.endsWith(')')) {
+      return parseScalarToken(rawCoef.slice(2, -1));
+    }
+    return parseScalarToken(rawCoef);
+  }
+
+  const xOverDen = /^([+-]?)(?:(\d+(?:\.\d+)?))?x\/([+-]?[1-9]\d*(?:\.\d+)?)$/.exec(lower);
+  if (xOverDen) {
+    const sign = xOverDen[1] === '-' ? -1 : 1;
+    const num = xOverDen[2] ? Number(xOverDen[2]) : 1;
+    const den = Number(xOverDen[3]);
+    if (Number.isFinite(num) && Number.isFinite(den) && den !== 0) {
+      return (sign * num) / den;
+    }
+  }
+
+  return null;
+}
+
 function parseLinearFunction(
   functionExpr?: string,
   kProp?: number,
   bProp?: number,
 ): ParsedLinearFunction {
   if (typeof kProp === 'number' && Number.isFinite(kProp) && typeof bProp === 'number' && Number.isFinite(bProp)) {
-    const signB = bProp === 0 ? '' : bProp > 0 ? ` + ${bProp}` : ` - ${Math.abs(bProp)}`;
-    const kPart = kProp === 0 ? `${bProp}` : kProp === 1 ? `x${signB}` : kProp === -1 ? `-x${signB}` : `${kProp}x${signB}`;
+    const signB = bProp === 0 ? '' : bProp > 0 ? ` + ${formatNumber(bProp)}` : ` - ${formatNumber(Math.abs(bProp))}`;
+    const kPart =
+      kProp === 0
+        ? `${formatNumber(bProp)}`
+        : kProp === 1
+        ? `x${signB}`
+        : kProp === -1
+        ? `-x${signB}`
+        : `${formatNumber(kProp)}x${signB}`;
     return {
       k: kProp,
       b: bProp,
@@ -57,7 +112,7 @@ function parseLinearFunction(
   }
 
   const terms = rhs
-    .replace(/(?<!^)-/g, '+-')
+    .replace(/(?<!^|\()-/g, '+-')
     .split('+')
     .map((t) => t.trim())
     .filter((t) => t.length > 0);
@@ -67,22 +122,16 @@ function parseLinearFunction(
   let valid = terms.length > 0;
 
   for (const term of terms) {
-    if (term.toLowerCase().endsWith('x')) {
-      const coefStr = term.slice(0, -1);
-      const coef =
-        coefStr === '' || coefStr === '+'
-          ? 1
-          : coefStr === '-'
-          ? -1
-          : Number(coefStr);
-      if (!Number.isFinite(coef)) {
+    if (term.toLowerCase().includes('x')) {
+      const coef = parseXTermCoefficient(term);
+      if (coef === null || !Number.isFinite(coef)) {
         valid = false;
         break;
       }
       parsedK += coef;
     } else {
-      const val = Number(term);
-      if (!Number.isFinite(val)) {
+      const val = parseScalarToken(term);
+      if (val === null || !Number.isFinite(val)) {
         valid = false;
         break;
       }
@@ -95,7 +144,7 @@ function parseLinearFunction(
       k: 2,
       b: 3,
       lhs: 'f(x)',
-      displayExpr: raw.includes('=') ? raw : `f(x) = ${raw}`,
+      displayExpr: 'f(x) = 2x + 3',
     };
   }
 
@@ -109,7 +158,8 @@ function parseLinearFunction(
 
 function formatNumber(n: number): string {
   const clean = Object.is(n, -0) ? 0 : Math.round(n * 100) / 100;
-  return Number.isInteger(clean) ? String(clean) : clean.toFixed(1);
+  if (Object.is(clean, -0) || clean === 0) return '0';
+  return Number.isInteger(clean) ? String(clean) : String(Number(clean.toFixed(2)));
 }
 
 export const MathFunctionGraph: React.FC<MathFunctionGraphProps> = ({
@@ -172,7 +222,8 @@ export const MathFunctionGraph: React.FC<MathFunctionGraphProps> = ({
     ];
     const rawMinY = Math.min(...ys);
     const rawMaxY = Math.max(...ys);
-    const yStep = rawMaxY - rawMinY > 18 ? 4 : 2;
+    const ySpan = rawMaxY - rawMinY;
+    const yStep = ySpan > 40 ? 10 : ySpan > 18 ? 4 : 2;
     const yMin = Math.min(-4, Math.floor(rawMinY / yStep) * yStep);
     const yMax = Math.max(6, Math.ceil(rawMaxY / yStep) * yStep);
 
@@ -224,7 +275,7 @@ export const MathFunctionGraph: React.FC<MathFunctionGraphProps> = ({
     <div className="bg-slate-900 text-white rounded-2xl p-5 sm:p-6 border border-slate-800 shadow-lg space-y-4">
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div className="space-y-1">
-          <span className="inline-flex items-center rounded-full bg-indigo-500/15 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-indigo-300">
+          <span className="inline-flex items-center rounded-full bg-indigo-500/15 px-3.5 py-1 text-xs font-semibold text-indigo-300">
             {t('lesson.interactiveGraph')}
           </span>
           <h4 className="text-lg sm:text-xl font-bold text-white font-mono">

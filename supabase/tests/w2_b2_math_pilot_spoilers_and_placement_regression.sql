@@ -109,9 +109,19 @@ SELECT pg_temp.assert_w2_b2(
       AND (
         q.formula_latex ~ '\\implies|\\Rightarrow|=>|->|→|=\s*\?|\mD\s*=\s*b\^2|x_0\s*=\s*-\\frac\{b\}\{2a\}|\m[fg]\(\s*-?\d+\s*\)\s*=|\m[fg]\(x\)\s*=\s*[^=]+=\s*-?\d+|^\s*0\s*=\s*[-+]?\d*x|^\s*2x\s*\+\s*1\s*=\s*-x|a\^2\s*\+\s*b\^2\s*=\s*\(a\s*\+\s*b\)\^2'
         OR (q.id = 'q_math_graph_03' AND q.formula_latex = 'y = kx')
+        OR (q.id IN ('q_math_pilot_place_add_hard', 'q_math_pilot_place_mul_hard') AND q.formula_latex IS NOT NULL)
       )
   ),
-  'FIX-P0-05: public.questions contains zero formula_latex spoilers'
+  'FIX-P0-05: public.questions contains zero formula_latex or word-problem setup spoilers'
+);
+
+SELECT pg_temp.assert_w2_b2(
+  (SELECT count(*) FILTER (WHERE correct_index = 0) <= 8
+      AND count(*) = 21
+      AND bool_and(CASE WHEN id = 'q_math_eq_02' THEN difficulty = 'easy' WHEN id = 'q_math_eq_04' THEN difficulty = 'medium' ELSE true END)
+   FROM public.questions
+   WHERE id LIKE 'q_math_alg_%' OR id LIKE 'q_math_eq_%' OR id LIKE 'q_math_func_%' OR id LIKE 'q_math_graph_%'),
+  'FIX-P1-15 & FIX-P0-14: 21 canonical q_math_* rows in public.questions are FNV-1a permuted (<=40% index 0) and difficulty-calibrated'
 );
 
 SELECT pg_temp.assert_w2_b2(
@@ -241,11 +251,31 @@ SELECT pg_temp.assert_w2_b2(
     '0, 1, 2'
   ) = true
   AND bilimyol_private.grade_question_attempt(
+    '{"questionType":"text_input","evaluationMode":"numeric","acceptedAnswers":["0"]}'::jsonb,
+    0,
+    '-0.00'
+  ) = true
+  AND bilimyol_private.grade_question_attempt(
+    '{"questionType":"text_input","evaluationMode":"numeric","acceptedAnswers":["0"]}'::jsonb,
+    0,
+    '0/5'
+  ) = true
+  AND bilimyol_private.grade_question_attempt(
+    '{"questionType":"text_input","evaluationMode":"numeric","acceptedAnswers":["4"]}'::jsonb,
+    0,
+    'x = +4.0'
+  ) = true
+  AND bilimyol_private.grade_question_attempt(
+    '{"questionType":"text_input","evaluationMode":"numeric","acceptedAnswers":["0","1"]}'::jsonb,
+    0,
+    '1/0'
+  ) = false
+  AND bilimyol_private.grade_question_attempt(
     '{"questionType":"text_input","evaluationMode":"code_exact","acceptedAnswers":["0, 1, 2"]}'::jsonb,
     0,
     '0 1 2'
   ) = false,
-  'FIX-P1-10: bilimyol_private.grade_question_attempt enforces numeric and code_exact semantics'
+  'FIX-P1-10: bilimyol_private.grade_question_attempt enforces numeric and code_exact semantics including edge inputs'
 );
 
 SET LOCAL ROLE authenticated;
@@ -274,6 +304,37 @@ BEGIN
   PERFORM pg_temp.assert_w2_b2(
     (v_res->>'is_correct')::BOOLEAN = true,
     'FIX-P1-10: lesson_logic_patterns_01 grades constructive numeric answer 29 as correct'
+  );
+
+  -- Live SQL Math equations constructive numeric reinforcement check (verified on unlocked b201 user)
+  PERFORM set_config('request.jwt.claim.sub', '00000000-0000-0000-0000-00000000b201', true);
+  v_res := public.submit_answer_attempt(
+    '00000000-0000-0000-0000-00000000b201'::UUID,
+    'course_math_01',
+    'skill_math_equations',
+    'reinf_node_math_eq',
+    'q_live_math_equations_01_practice',
+    0,
+    'x = −4.0',
+    'w2b2-math-num-eq-1'
+  );
+  PERFORM pg_temp.assert_w2_b2(
+    (v_res->>'is_correct')::BOOLEAN = true,
+    'FIX-P1-10: Live SQL lesson_math_equations_01 grades constructive numeric answer x = -4.0 as correct'
+  );
+  v_res := public.submit_answer_attempt(
+    '00000000-0000-0000-0000-00000000b201'::UUID,
+    'course_math_01',
+    'skill_math_equations',
+    'reinf_node_math_eq',
+    'q_live_math_equations_01_practice',
+    0,
+    '4',
+    'w2b2-math-num-eq-wrong'
+  );
+  PERFORM pg_temp.assert_w2_b2(
+    (v_res->>'is_correct')::BOOLEAN = false,
+    'FIX-P1-10: Live SQL lesson_math_equations_01 rejects opposite-sign 4 on numeric reinforcement'
   );
 END;
 $$;

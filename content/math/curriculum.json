@@ -567,7 +567,7 @@
       "title": "Qo‘shish va ayirishdan boshlaymiz",
       "checkpointCount": 5,
       "requiresMastery": true,
-      "migrationSource": "supabase/migrations/20261116000100_math_mastery_pilot.sql"
+      "migrationSource": "supabase/migrations/20261201000100_w2_b2_math_graph_spoilers_pilot_and_placement_parity.sql"
     },
     {
       "id": "lesson_math_foundation_02",
@@ -576,7 +576,7 @@
       "title": "Teng guruhlar va ko‘paytirish",
       "checkpointCount": 5,
       "requiresMastery": true,
-      "migrationSource": "supabase/migrations/20261116000100_math_mastery_pilot.sql"
+      "migrationSource": "supabase/migrations/20261201000100_w2_b2_math_graph_spoilers_pilot_and_placement_parity.sql"
     },
     {
       "id": "lesson_math_expressions_intro",
@@ -585,7 +585,7 @@
       "title": "Harfli ifodalar va qavslar",
       "checkpointCount": 5,
       "requiresMastery": true,
-      "migrationSource": "supabase/migrations/20261116000100_math_mastery_pilot.sql"
+      "migrationSource": "supabase/migrations/20261201000100_w2_b2_math_graph_spoilers_pilot_and_placement_parity.sql"
     },
     {
       "id": "lesson_math_equations_01",
@@ -594,7 +594,7 @@
       "title": "Chiziqli tenglamani yechish",
       "checkpointCount": 5,
       "requiresMastery": true,
-      "migrationSource": "supabase/migrations/20261116000100_math_mastery_pilot.sql"
+      "migrationSource": "supabase/migrations/20261201000100_w2_b2_math_graph_spoilers_pilot_and_placement_parity.sql"
     },
     {
       "id": "lesson_math_functions_01",
@@ -603,7 +603,7 @@
       "title": "Funksiya nima? Asosiy tushunchalar",
       "checkpointCount": 5,
       "requiresMastery": true,
-      "migrationSource": "supabase/migrations/20261116000100_math_mastery_pilot.sql"
+      "migrationSource": "supabase/migrations/20261201000100_w2_b2_math_graph_spoilers_pilot_and_placement_parity.sql"
     },
     {
       "id": "lesson_math_functions_03",
@@ -612,7 +612,7 @@
       "title": "Grafikning o‘qlar bilan kesishishi",
       "checkpointCount": 5,
       "requiresMastery": true,
-      "migrationSource": "supabase/migrations/20261116000100_math_mastery_pilot.sql"
+      "migrationSource": "supabase/migrations/20261201000100_w2_b2_math_graph_spoilers_pilot_and_placement_parity.sql"
     },
     {
       "id": "lesson_math_algebra_01",
@@ -621,7 +621,7 @@
       "title": "Kvadratni ochish",
       "checkpointCount": 5,
       "requiresMastery": true,
-      "migrationSource": "supabase/migrations/20261116000100_math_mastery_pilot.sql"
+      "migrationSource": "supabase/migrations/20261201000100_w2_b2_math_graph_spoilers_pilot_and_placement_parity.sql"
     }
   ]
 }

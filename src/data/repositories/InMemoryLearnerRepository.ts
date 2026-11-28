@@ -25,7 +25,6 @@ import {
   getLocalizedQuestionExplanation,
   matchesAcceptedAnswer,
   normalizeAnswerByMode,
-  normalizeFreeTextAnswer,
 } from '@/domain/entities/Question';
 
 function buildFreeTextWrongFeedback(
@@ -33,7 +32,7 @@ function buildFreeTextWrongFeedback(
   question: Question,
   language: 'uz' | 'ru' = 'uz'
 ): string {
-  const normalized = normalizeFreeTextAnswer(rawAnswer);
+  const normalized = normalizeAnswerByMode(rawAnswer, question.evaluationMode);
   if (question.id === 'q_lesson_eng_starter_quiz') {
     if (!normalized) {
       return language === 'ru'
@@ -56,9 +55,14 @@ function buildFreeTextWrongFeedback(
         : 'Salomlashish yaxshi, lekin ismingizni ham aytishingiz kerak. «I\'m ...» yoki «My name is ...» shaklida to‘liq gap yozing.';
     }
   } else if (!normalized) {
+    if (question.courseId === 'course_eng_01') {
+      return language === 'ru'
+        ? 'Поле ответа пустое. Напишите ответ на английском.'
+        : 'Javob maydoni bo‘sh. Ingliz tilida javob yozing.';
+    }
     return language === 'ru'
-      ? 'Поле ответа пустое. Напишите ответ на английском.'
-      : 'Javob maydoni bo‘sh. Ingliz tilida javob yozing.';
+      ? 'Поле ответа пустое. Пожалуйста, введите ваш ответ.'
+      : 'Javob maydoni bo‘sh. Iltimos, javobingizni kiriting.';
   }
   return getLocalizedMistakeFeedback(question, rawAnswer, language);
 }

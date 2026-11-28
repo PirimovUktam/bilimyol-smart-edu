@@ -88,6 +88,41 @@ void main() {
       );
       await tester.pumpAndSettle();
       expect(find.text('f(2.0) = 7.0'), findsOneWidget);
+
+      // Fractional slopes, horizontal lines, steep slopes, and non-linear safety
+      expect(parseLinearFunctionExpr(functionExpr: 'y = x/2 - 1').evaluate(0), -1.0);
+      expect(parseLinearFunctionExpr(functionExpr: 'y = x/2 - 1').evaluate(2), 0.0);
+      expect(parseLinearFunctionExpr(functionExpr: 'y = 1/2x + 3').evaluate(1), 3.5);
+      expect(parseLinearFunctionExpr(functionExpr: 'y = (1/2)x - 1/4').evaluate(1), 0.25);
+      expect(parseLinearFunctionExpr(functionExpr: 'y = -4').evaluate(3), -4.0);
+      expect(parseLinearFunctionExpr(functionExpr: 'y = 10x - 20').evaluate(2), 0.0);
+      expect(parseLinearFunctionExpr(functionExpr: 'y = x^2 - 4').displayExpr, 'f(x) = 2x + 3');
+
+      await tester.pumpWidget(
+        const MaterialApp(
+          home: MediaQuery(
+            data: MediaQueryData(
+              size: Size(360, 800),
+              textScaler: TextScaler.linear(2.0),
+            ),
+            child: Scaffold(
+              body: SingleChildScrollView(
+                child: Column(
+                  children: [
+                    MathFunctionGraphWidget(functionExpr: 'y = x/2 - 1'),
+                    MathFunctionGraphWidget(functionExpr: 'y = 10x - 20'),
+                    MathFunctionGraphWidget(functionExpr: 'y = -4'),
+                  ],
+                ),
+              ),
+            ),
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+      expect(tester.takeException(), isNull);
+      expect(find.textContaining('y = x/2 - 1'), findsOneWidget);
+      expect(find.textContaining('(0, -20)'), findsOneWidget);
     });
 
     test('FIX-P0-04 & FIX-P1-10: InteractiveLessonScreen wires visualModelData, MathFormulaWidget, and subject-neutral text_input hints', () {
@@ -182,6 +217,15 @@ void main() {
       expect(numericQ.isTextAnswerCorrect('x = -4'), isTrue);
       expect(numericQ.isTextAnswerCorrect('x=−4'), isTrue);
       expect(numericQ.isTextAnswerCorrect('4'), isFalse);
+      expect(numericQ.isTextAnswerCorrect('1/0'), isFalse);
+
+      expect(normalizeNumericAnswer('-0'), '0');
+      expect(normalizeNumericAnswer('-0.00'), '0');
+      expect(normalizeNumericAnswer('0/5'), '0');
+      expect(normalizeNumericAnswer('-0/5'), '0');
+      expect(normalizeNumericAnswer('-1/10000000000'), '0');
+      expect(normalizeNumericAnswer('x = +4.0'), '4');
+      expect(normalizeNumericAnswer('-1/2'), '-0.5');
 
       const codeQ = Question(
         id: 'q_code',

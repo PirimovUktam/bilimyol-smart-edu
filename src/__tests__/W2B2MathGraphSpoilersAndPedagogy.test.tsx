@@ -97,6 +97,32 @@ describe('W2-B2 — MathFunctionGraph, Anti-Spoiler Pedagogy, Evaluators & Place
       );
       expect(originContainer.textContent).toContain('y = 3x');
       expect(originContainer.textContent).toContain('(0, 0)');
+
+      // Fractional slopes (x/2 - 1, 1/2x + 3), horizontal lines (y = -4), steep slopes (y = 10x - 20)
+      const { container: fracContainer } = render(<MathFunctionGraph functionExpr="y = x/2 - 1" />);
+      expect(fracContainer.textContent).toContain('y = x/2 - 1');
+      expect(fracContainer.textContent).toContain('(0, -1)');
+      expect(fracContainer.textContent).toContain('(2, 0)');
+      expect(fracContainer.textContent).toContain('x = 1 → y = -0.5');
+
+      const { container: ratContainer } = render(<MathFunctionGraph functionExpr="y = 1/2x + 3" />);
+      expect(ratContainer.textContent).toContain('y = 1/2x + 3');
+      expect(ratContainer.textContent).toContain('(0, 3)');
+      expect(ratContainer.textContent).toContain('x = 1 → y = 3.5');
+
+      const { container: horizContainer } = render(<MathFunctionGraph functionExpr="y = -4" />);
+      expect(horizContainer.textContent).toContain('y = -4');
+      expect(horizContainer.textContent).toContain('x = 1 → y = -4');
+
+      const { container: steepContainer } = render(<MathFunctionGraph functionExpr="y = 10x - 20" />);
+      expect(steepContainer.textContent).toContain('y = 10x - 20');
+      expect(steepContainer.textContent).toContain('(0, -20)');
+      expect(steepContainer.textContent).toContain('(2, 0)');
+
+      // Non-linear fallback never displays a contradictory non-linear heading over 2x + 3
+      const { container: nonLinContainer } = render(<MathFunctionGraph functionExpr="y = x^2 - 4" />);
+      expect(nonLinContainer.textContent).toContain('f(x) = 2x + 3');
+      expect(nonLinContainer.textContent).not.toContain('x^2 - 4');
     });
 
     it('removes (4, 11) pre-spoiler and sliderX=4 default from lesson_math_functions_01 visual step', () => {
@@ -202,21 +228,29 @@ describe('W2-B2 — MathFunctionGraph, Anti-Spoiler Pedagogy, Evaluators & Place
   });
 
   describe('FIX-P1-10: numeric & code_exact Evaluators + Subject-Neutral Text Input', () => {
-    it('evaluates numeric mode with Unicode minus, variable prefix, spaces, and decimals', () => {
+    it('evaluates numeric mode with Unicode minus, variable prefix, spaces, fractions, and edge zeros', () => {
       expect(matchesAcceptedAnswer('-4', ['-4'], 'numeric')).toBe(true);
       expect(matchesAcceptedAnswer('−4', ['-4'], 'numeric')).toBe(true);
       expect(matchesAcceptedAnswer(' -4.0 ', ['-4'], 'numeric')).toBe(true);
       expect(matchesAcceptedAnswer('x = -4', ['-4', 'x = -4'], 'numeric')).toBe(true);
       expect(matchesAcceptedAnswer('x=−4', ['-4'], 'numeric')).toBe(true);
+      expect(matchesAcceptedAnswer('x = +4.0', ['4'], 'numeric')).toBe(true);
+      expect(matchesAcceptedAnswer('-0', ['0'], 'numeric')).toBe(true);
+      expect(matchesAcceptedAnswer('-0.00', ['0'], 'numeric')).toBe(true);
+      expect(matchesAcceptedAnswer('0/5', ['0'], 'numeric')).toBe(true);
+      expect(matchesAcceptedAnswer('-1/2', ['-0.5'], 'numeric')).toBe(true);
+      expect(matchesAcceptedAnswer('1/0', ['0', '1'], 'numeric')).toBe(false);
       expect(matchesAcceptedAnswer('4', ['-4'], 'numeric')).toBe(false);
       expect(matchesAcceptedAnswer('', ['-4'], 'numeric')).toBe(false);
     });
 
-    it('evaluates code_exact mode preserving case sensitivity and commas', () => {
+    it('evaluates code_exact mode preserving case sensitivity, quotes, and commas', () => {
       expect(matchesAcceptedAnswer('True', ['True'], 'code_exact')).toBe(true);
       expect(matchesAcceptedAnswer('  True  ', ['True'], 'code_exact')).toBe(true);
       expect(matchesAcceptedAnswer('true', ['True'], 'code_exact')).toBe(false);
       expect(matchesAcceptedAnswer('0, 1, 2', ['0, 1, 2'], 'code_exact')).toBe(true);
+      expect(matchesAcceptedAnswer('0,1,2', ['0, 1, 2'], 'code_exact')).toBe(true);
+      expect(matchesAcceptedAnswer('‘Salom’', ["'Salom'"], 'code_exact')).toBe(true);
       expect(matchesAcceptedAnswer('0 1 2', ['0, 1, 2'], 'code_exact')).toBe(false);
     });
 
@@ -306,6 +340,39 @@ describe('W2-B2 — MathFunctionGraph, Anti-Spoiler Pedagogy, Evaluators & Place
       });
       expect(rightAttempt.isCorrect).toBe(true);
       expect(rightAttempt.alreadyProcessed).toBe(false);
+
+      // Punctuation-only ("-") or empty ("") answers on Math/IT never leak English-only feedback
+      const mathEqLesson = SEED_LESSONS['lesson_math_equations_01'];
+      const mathEqQuiz = mathEqLesson.steps.find((s) => s.interactiveQuestion)?.interactiveQuestion;
+      if (!mathEqQuiz) throw new Error('Expected lesson_math_equations_01 interactiveQuestion');
+      const signOnlyMath = await repo.submitAnswerAttempt({
+        courseId: 'course_math_01',
+        skillId: 'skill_math_equations',
+        lessonId: 'lesson_math_equations_01',
+        questionId: mathEqQuiz.id,
+        questionType: 'text_input',
+        evaluationMode: 'numeric',
+        selectedIndex: 0,
+        selectedAnswer: '-',
+        language: 'uz',
+      });
+      expect(signOnlyMath.isCorrect).toBe(false);
+      expect((signOnlyMath.explanation ?? '').toLowerCase()).not.toContain('ingliz');
+      expect((signOnlyMath.explanation ?? '').toLowerCase()).not.toContain('bo‘sh');
+
+      const emptyMathRu = await repo.submitAnswerAttempt({
+        courseId: 'course_math_01',
+        skillId: 'skill_math_equations',
+        lessonId: 'lesson_math_equations_01',
+        questionId: mathEqQuiz.id,
+        questionType: 'text_input',
+        evaluationMode: 'numeric',
+        selectedIndex: 0,
+        selectedAnswer: '   ',
+        language: 'ru',
+      });
+      expect(emptyMathRu.isCorrect).toBe(false);
+      expect((emptyMathRu.explanation ?? '').toLowerCase()).not.toContain('английск');
     });
 
     it('provides subject-neutral text_input labels/placeholders in uz and ru locales', () => {
