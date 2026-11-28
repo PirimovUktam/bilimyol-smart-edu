@@ -36,13 +36,29 @@ BEGIN
   PERFORM set_config('request.jwt.claim.sub', '00000000-0000-0000-0000-00000000b401', true);
 
   v_state := public.advance_placement('course_math_01');
-  FOR i IN 1..4 LOOP
+  FOR i IN 1..12 LOOP
     v_qid := v_state->'question'->>'id';
     v_idx := CASE v_qid
       WHEN 'q_math_pilot_place_add_01' THEN 1
       WHEN 'q_math_pilot_place_add_02' THEN 0
+      WHEN 'q_math_pilot_place_add_med' THEN 1
+      WHEN 'q_math_pilot_place_add_hard' THEN 0
       WHEN 'q_math_pilot_place_mul_01' THEN 2
       WHEN 'q_math_pilot_place_mul_02' THEN 0
+      WHEN 'q_math_pilot_place_mul_med' THEN 2
+      WHEN 'q_math_pilot_place_mul_hard' THEN 0
+      WHEN 'q_live_math_alg_distribute' THEN 1
+      WHEN 'q_live_math_alg_square' THEN 3
+      WHEN 'q_live_math_alg_difference' THEN 0
+      WHEN 'q_live_math_eq_balance' THEN 2
+      WHEN 'q_live_math_eq_fraction' THEN 1
+      WHEN 'q_live_math_eq_roots' THEN 3
+      WHEN 'q_live_math_func_value' THEN 0
+      WHEN 'q_live_math_func_compose' THEN 2
+      WHEN 'q_live_math_func_change' THEN 1
+      WHEN 'q_live_math_graph_intercept' THEN 3
+      WHEN 'q_live_math_graph_slope' THEN 0
+      WHEN 'q_live_math_graph_cross' THEN 1
     END;
     v_state := public.advance_placement('course_math_01', (v_state->>'session_id')::UUID, v_qid, v_idx);
   END LOOP;

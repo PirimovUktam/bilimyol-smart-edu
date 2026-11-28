@@ -50,21 +50,21 @@
           "type": "interactive_question",
           "title": "3. Bilimingizni tekshiring",
           "subtitle": "Tur almashtirish va hisoblash",
-          "content": "Variantlardan birini tanlang va javobingizni tekshiring.",
+          "content": "Kod natijasini hisoblab, javob maydoniga yozing.",
           "interactiveQuestion": {
             "id": "q_live_it_python_01_quiz",
             "courseId": "course_it",
             "skillId": "skill_it_python",
-            "text": "Python’da print(int(\"12\") + 3) qanday natija chiqaradi?",
-            "options": [
-              "15",
-              "123",
-              "12",
-              "12+3"
+            "questionType": "text_input",
+            "evaluationMode": "code_exact",
+            "text": "Python’da print(int(\"12\") + 6) buyrug‘i ekranga qanday natija chiqaradi?",
+            "options": [],
+            "acceptedAnswers": [
+              "18"
             ],
-            "correctIndex": 0,
             "difficulty": "medium",
-            "explanation": "int(\"12\") matnni 12 butun soniga aylantiradi: 12 + 3 = 15."
+            "explanation": "int(\"12\") matnni 12 butun soniga aylantiradi va 12 + 6 = 18 ekranga chiqadi.",
+            "wrongFeedback": "int(\"12\") satrni 12 butun soniga aylantiradi; unga 6 sonini qo‘shib natijani yozing."
           }
         }
       ],

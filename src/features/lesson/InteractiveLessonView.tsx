@@ -497,7 +497,9 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     event?.preventDefault();
     if (isEvaluatingAnswer) return;
     if (!textAnswer.trim()) {
-      setLocalInputError(t('lesson.emptyAnswerError'));
+      setLocalInputError(
+        t(currentLesson.courseId === 'course_eng_01' ? 'lesson.emptyAnswerError' : 'lesson.emptyAnswerErrorGeneric'),
+      );
       textInputRef.current?.focus();
       return;
     }
@@ -729,7 +731,14 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
             )}
 
             {/* Step Visual Graph (if any) */}
-            {currentStep.visualModelData?.type === 'function_graph' && <MathFunctionGraph />}
+            {currentStep.visualModelData?.type === 'function_graph' && (
+              <MathFunctionGraph
+                functionExpr={currentStep.visualModelData.functionExpr}
+                points={currentStep.visualModelData.points}
+                k={currentStep.visualModelData.k}
+                b={currentStep.visualModelData.b}
+              />
+            )}
 
             {/* Step Audio Simulator (if any; never on active interactive assessments) */}
             {!currentStep.media && !interactiveQ && currentStep.visualModelData?.type === 'audio_wave' && (
@@ -801,7 +810,9 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                       </div>
                     )}
                     <label htmlFor={textInputId} className="block text-sm font-semibold text-ink">
-                      {isFillBlank ? t('lesson.fillBlankLabel') : t('lesson.typeAnswer')}
+                      {isFillBlank
+                        ? t('lesson.fillBlankLabel')
+                        : t(currentLesson.courseId === 'course_eng_01' ? 'lesson.typeAnswer' : 'lesson.typeAnswerGeneric')}
                     </label>
                     <input
                       ref={textInputRef}
@@ -815,7 +826,11 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                           setHasSubmittedCurrent(false);
                         }
                       }}
-                      placeholder={t('lesson.answerPlaceholder')}
+                      placeholder={t(
+                        currentLesson.courseId === 'course_eng_01'
+                          ? 'lesson.answerPlaceholder'
+                          : 'lesson.answerPlaceholderGeneric',
+                      )}
                       disabled={isEvaluatingAnswer || (hasSubmittedCurrent && lastAnswerResult?.isCorrect === true)}
                       autoComplete="off"
                       className="form-input min-h-11 px-4 py-3"
@@ -975,7 +990,11 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                         setTextAnswer(e.target.value);
                         setLocalInputError(null);
                       }}
-                      placeholder={t('lesson.selfAssessedPlaceholder')}
+                      placeholder={t(
+                        currentLesson.courseId === 'course_eng_01'
+                          ? 'lesson.selfAssessedPlaceholder'
+                          : 'lesson.selfAssessedPlaceholderGeneric',
+                      )}
                       disabled={isEvaluatingAnswer || (hasSubmittedCurrent && lastAnswerResult?.isCorrect === true)}
                       className="form-input w-full px-4 py-3"
                     />

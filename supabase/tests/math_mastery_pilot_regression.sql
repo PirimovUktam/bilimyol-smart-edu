@@ -47,19 +47,39 @@ BEGIN
     'A: foundational content is easy and advanced content is gated');
   PERFORM set_config('request.jwt.claim.sub', '00000000-0000-0000-0000-000000000563', true);
   state := public.advance_placement('course_math_01');
-  IF state->'question'->>'id' IS DISTINCT FROM 'q_math_pilot_place_add_01' THEN
+  IF state->'question'->>'id' NOT IN ('q_math_pilot_place_add_01', 'q_math_pilot_place_add_med') THEN
     RAISE EXCEPTION 'Expected an arithmetic foundation question, received: %', state->'question'->>'text';
   END IF;
-  FOR i IN 1..4 LOOP
+  FOR i IN 1..12 LOOP
     qid := state->'question'->>'id';
-    idx := CASE qid WHEN 'q_math_pilot_place_add_01' THEN 1 WHEN 'q_math_pilot_place_add_02' THEN 0
-      WHEN 'q_math_pilot_place_mul_01' THEN 2 WHEN 'q_math_pilot_place_mul_02' THEN 0 END;
+    idx := CASE qid
+      WHEN 'q_math_pilot_place_add_01' THEN 1
+      WHEN 'q_math_pilot_place_add_02' THEN 0
+      WHEN 'q_math_pilot_place_add_med' THEN 1
+      WHEN 'q_math_pilot_place_add_hard' THEN 0
+      WHEN 'q_math_pilot_place_mul_01' THEN 2
+      WHEN 'q_math_pilot_place_mul_02' THEN 0
+      WHEN 'q_math_pilot_place_mul_med' THEN 2
+      WHEN 'q_math_pilot_place_mul_hard' THEN 0
+      WHEN 'q_live_math_alg_distribute' THEN 1
+      WHEN 'q_live_math_alg_square' THEN 3
+      WHEN 'q_live_math_alg_difference' THEN 0
+      WHEN 'q_live_math_eq_balance' THEN 2
+      WHEN 'q_live_math_eq_fraction' THEN 1
+      WHEN 'q_live_math_eq_roots' THEN 3
+      WHEN 'q_live_math_func_value' THEN 0
+      WHEN 'q_live_math_func_compose' THEN 2
+      WHEN 'q_live_math_func_change' THEN 1
+      WHEN 'q_live_math_graph_intercept' THEN 3
+      WHEN 'q_live_math_graph_slope' THEN 0
+      WHEN 'q_live_math_graph_cross' THEN 1
+    END;
     IF idx IS NULL OR state->'question' ? 'correct_index' THEN
-      RAISE EXCEPTION 'Expected a safe foundation item, received %', qid;
+      RAISE EXCEPTION 'Expected a safe diagnostic item, received %', qid;
     END IF;
     state := public.advance_placement('course_math_01', (state->>'session_id')::UUID, qid, idx);
   END LOOP;
-  PERFORM pg_temp.check_scenario(state->>'total_questions' = '4' AND state->'result'->>'score' = '100'
+  PERFORM pg_temp.check_scenario(state->>'total_questions' = '12' AND state->'result'->>'score' = '100'
     AND (SELECT count(*) FROM jsonb_array_elements(public.get_math_progression()) n WHERE n->>'status' = 'completed') = 0
     AND public.get_math_progression()->0->>'status' = 'available'
     AND public.get_math_progression()->1->>'status' = 'available'

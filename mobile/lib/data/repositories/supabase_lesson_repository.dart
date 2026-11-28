@@ -251,6 +251,8 @@ class SupabaseLessonRepository implements ILessonRepository {
       type: _string(raw['type']),
       functionExpr: raw['functionExpr'] as String? ??
           raw['function_expr'] as String?,
+      k: (raw['k'] as num?)?.toDouble(),
+      b: (raw['b'] as num?)?.toDouble(),
       points: points is List
           ? points
               .whereType<Map>()

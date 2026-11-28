@@ -1,5 +1,5 @@
 import { LearnerProfile } from '../entities/LearnerProfile';
-import type { QuestionType } from '../entities/Question';
+import type { QuestionEvaluationMode, QuestionType } from '../entities/Question';
 import { SkillScore } from '../entities/SkillScore';
 
 export interface AnswerAttemptRecord {
@@ -42,7 +42,7 @@ export interface SubmitAnswerAttemptRequest {
   selectedIndex: number;
   selectedAnswer: string;
   questionType?: QuestionType;
-  evaluationMode?: 'deterministic' | 'self_assessed';
+  evaluationMode?: QuestionEvaluationMode;
   language?: 'uz' | 'ru';
   idempotencyKey?: string;
 }

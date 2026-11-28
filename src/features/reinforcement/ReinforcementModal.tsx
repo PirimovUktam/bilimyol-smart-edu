@@ -298,7 +298,9 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                       setFeedbackState('answering');
                       setFailureFeedback(null);
                     }}
-                    placeholder={t('lesson.answerPlaceholder')}
+                    placeholder={t(
+                      courseId === 'course_eng_01' ? 'lesson.answerPlaceholder' : 'lesson.answerPlaceholderGeneric',
+                    )}
                     disabled={isUpdating}
                     className="form-input min-h-11 w-full px-4 py-3"
                   />
@@ -313,7 +315,11 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                       setFeedbackState('answering');
                       setFailureFeedback(null);
                     }}
-                    placeholder={t('lesson.selfAssessedPlaceholder')}
+                    placeholder={t(
+                      courseId === 'course_eng_01'
+                        ? 'lesson.selfAssessedPlaceholder'
+                        : 'lesson.selfAssessedPlaceholderGeneric',
+                    )}
                     disabled={isUpdating}
                     className="form-input w-full px-4 py-3"
                   />

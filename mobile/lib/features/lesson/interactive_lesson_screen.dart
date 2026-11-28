@@ -13,6 +13,7 @@ import '../../core/widgets/app_badge.dart';
 import '../../core/widgets/app_button.dart';
 import '../../core/widgets/app_card.dart';
 import '../../core/widgets/friendly_error_state.dart';
+import '../../core/widgets/math_formula_widget.dart';
 import '../../data/services/i_ai_tutor_service.dart';
 import '../../domain/entities/course.dart';
 import '../../domain/entities/lesson.dart';
@@ -534,15 +535,11 @@ class _InteractiveLessonScreenState
                                       color: c.brand.withValues(alpha: 0.3),
                                     ),
                                   ),
-                                  child: Text(
-                                    currentStep.formulaData!.latex,
-                                    textAlign: TextAlign.center,
-                                    softWrap: true,
-                                    style: AppTypography.mono(
-                                      fontSize: 17,
-                                      fontWeight: FontWeight.w800,
-                                      color: c.brand,
-                                    ),
+                                  child: MathFormulaWidget(
+                                    latex: currentStep.formulaData!.latex,
+                                    centered: true,
+                                    fontSize: 17.5,
+                                    color: c.brand,
                                   ),
                                 ),
                                 const SizedBox(height: 12),
@@ -568,7 +565,12 @@ class _InteractiveLessonScreenState
                         // Visual model: Math function graph
                         if (currentStep.visualModelData?.type ==
                             'function_graph') ...[
-                          const MathFunctionGraphWidget(),
+                          MathFunctionGraphWidget(
+                            functionExpr: currentStep.visualModelData?.functionExpr,
+                            points: currentStep.visualModelData?.points,
+                            k: currentStep.visualModelData?.k,
+                            b: currentStep.visualModelData?.b,
+                          ),
                           const SizedBox(height: 16),
                         ],
 
@@ -790,6 +792,10 @@ class _InteractiveLessonScreenState
     AppStrings s,
   ) {
     final lessonState = ref.watch(lessonSessionNotifierProvider);
+    final lesson = lessonState.lesson;
+    final isEnglishCourse = lesson != null
+        ? lesson.courseId == 'course_eng_01'
+        : question.courseId == 'course_eng_01';
     final notifier = ref.read(lessonSessionNotifierProvider.notifier);
     final selectedIdx = lessonState.selectedOptionIndex;
     final result = lessonState.answerResult;
@@ -939,6 +945,23 @@ class _InteractiveLessonScreenState
               height: 1.35,
             ),
           ),
+          if (question.formulaLatex != null &&
+              question.formulaLatex!.trim().isNotEmpty) ...[
+            const SizedBox(height: 10),
+            Container(
+              width: double.infinity,
+              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
+              decoration: BoxDecoration(
+                color: c.brandSoft,
+                borderRadius: BorderRadius.circular(10),
+                border: Border.all(color: c.brand.withValues(alpha: 0.25)),
+              ),
+              child: MathFormulaWidget(
+                latex: question.formulaLatex!,
+                fontSize: 15.5,
+              ),
+            ),
+          ],
           const SizedBox(height: 16),
 
           if (question.usesTextEvaluation) ...[
@@ -957,9 +980,13 @@ class _InteractiveLessonScreenState
                     ? (isRu
                           ? 'Введите пропущенное слово...'
                           : 'Bo‘sh joyga mos so‘zni yozing...')
-                    : (isRu
-                          ? 'Напишите ответ на английском...'
-                          : 'Javobingizni ingliz tilida yozing...'),
+                    : (isEnglishCourse
+                          ? (isRu
+                                ? 'Напишите ответ на английском...'
+                                : 'Javobingizni ingliz tilida yozing...')
+                          : (isRu
+                                ? 'Введите ваш ответ...'
+                                : 'Javobingizni kiriting...')),
                 hintStyle: AppTypography.ui(
                   fontSize: 13.5,
                   color: c.slatefine,
@@ -1001,12 +1028,20 @@ class _InteractiveLessonScreenState
               ),
               decoration: InputDecoration(
                 hintText: question.mode == QuestionMode.speakingPrompt
-                    ? (isRu
-                          ? 'Запишите краткие тезисы устного ответа на английском...'
-                          : 'Og‘zaki javobingiz matnini ingliz tilida yozing...')
-                    : (isRu
-                          ? 'Напишите ваш короткий текст на английском...'
-                          : 'Qisqa matningizni ingliz tilida yozing...'),
+                    ? (isEnglishCourse
+                          ? (isRu
+                                ? 'Запишите краткие тезисы устного ответа на английском...'
+                                : 'Og‘zaki javobingiz matnini ingliz tilida yozing...')
+                          : (isRu
+                                ? 'Запишите краткие тезисы устного ответа...'
+                                : 'Og‘zaki javobingiz matnini yozing...'))
+                    : (isEnglishCourse
+                          ? (isRu
+                                ? 'Напишите ваш короткий текст на английском...'
+                                : 'Qisqa matningizni ingliz tilida yozing...')
+                          : (isRu
+                                ? 'Напишите ваш ответ...'
+                                : 'O‘z javobingizni yozing...')),
                 hintStyle: AppTypography.ui(
                   fontSize: 13,
                   color: c.slatefine,

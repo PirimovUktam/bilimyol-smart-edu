@@ -24,6 +24,7 @@ import {
   getLocalizedMistakeFeedback,
   getLocalizedQuestionExplanation,
   matchesAcceptedAnswer,
+  normalizeAnswerByMode,
   normalizeFreeTextAnswer,
 } from '@/domain/entities/Question';
 
@@ -608,7 +609,7 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
       resolvedType === 'writing_prompt';
     const isTextRequest = resolvedType === 'text_input' || resolvedType === 'fill_blank';
     const normalizedPayload = isTextRequest
-      ? normalizeFreeTextAnswer(request.selectedAnswer)
+      ? normalizeAnswerByMode(request.selectedAnswer, matchedQuestion?.evaluationMode)
       : resolvedType === 'word_match'
       ? canonicalizeWordMatchJson(request.selectedAnswer)
       : request.selectedAnswer.trim();
@@ -639,7 +640,7 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
         if ((candidate.lessonId ?? '') === request.lessonId && candidate.questionId === request.questionId) {
           const samePayload = isPayloadKeyedType
             ? isTextRequest
-              ? normalizeFreeTextAnswer(candidate.selectedAnswer) === normalizedPayload
+              ? normalizeAnswerByMode(candidate.selectedAnswer, matchedQuestion?.evaluationMode) === normalizedPayload
               : resolvedType === 'word_match'
               ? canonicalizeWordMatchJson(candidate.selectedAnswer) === normalizedPayload
               : candidate.selectedAnswer.trim() === normalizedPayload
@@ -685,7 +686,11 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
 
     let isCorrect = false;
     if (matchedQuestion && (resolvedType === 'text_input' || resolvedType === 'fill_blank')) {
-      isCorrect = matchesAcceptedAnswer(request.selectedAnswer, matchedQuestion.acceptedAnswers ?? []);
+      isCorrect = matchesAcceptedAnswer(
+        request.selectedAnswer,
+        matchedQuestion.acceptedAnswers ?? [],
+        matchedQuestion.evaluationMode,
+      );
       correctIndex = 0;
       correctOption = undefined;
       explanation = isCorrect

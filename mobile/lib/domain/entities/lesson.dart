@@ -25,6 +25,8 @@ class LessonFormulaData {
 class LessonVisualModelData {
   final String type; // 'function_graph' | 'audio_wave'
   final String? functionExpr;
+  final double? k;
+  final double? b;
   final List<Map<String, dynamic>>? points;
   final String? audioTranscript;
   final String? speakerName;
@@ -32,6 +34,8 @@ class LessonVisualModelData {
   const LessonVisualModelData({
     required this.type,
     this.functionExpr,
+    this.k,
+    this.b,
     this.points,
     this.audioTranscript,
     this.speakerName,

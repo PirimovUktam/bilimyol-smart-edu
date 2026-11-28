@@ -124,6 +124,62 @@ String normalizeTextAnswer(String input) {
   return value;
 }
 
+String normalizeCodeExactAnswer(String input) {
+  final trimmed = input.trim();
+  if (trimmed.isEmpty) return '';
+  return trimmed
+      .replaceAll('\u2019', "'")
+      .replaceAll('\u2018', "'")
+      .replaceAll('\u02bc', "'")
+      .replaceAll('\u02bb', "'")
+      .replaceAll('\u00b4', "'")
+      .replaceAll('`', "'")
+      .replaceAll('“', '"')
+      .replaceAll('”', '"')
+      .replaceAll(RegExp(r'\s*,\s*'), ', ')
+      .replaceAll(RegExp(r'\s+'), ' ')
+      .trim();
+}
+
+String normalizeNumericAnswer(String input) {
+  var cleaned = input
+      .trim()
+      .replaceAll('\u2212', '-')
+      .replaceAll('−', '-')
+      .replaceAll('–', '-')
+      .replaceAll('—', '-')
+      .replaceFirst(RegExp(r'^[a-zA-Z]\s*=\s*'), '')
+      .replaceAll(RegExp(r'\s+'), '')
+      .replaceFirstMapped(
+        RegExp(r'^([+-]?\d+),(\d+)$'),
+        (m) => '${m.group(1)}.${m.group(2)}',
+      );
+  if (cleaned.isEmpty) return '';
+  if (RegExp(r'^[+-]?\d+(?:\.\d+)?$').hasMatch(cleaned)) {
+    final val = double.tryParse(cleaned);
+    if (val != null && val.isFinite) {
+      final nonNegZero = val == 0 ? 0.0 : val;
+      if ((nonNegZero - nonNegZero.roundToDouble()).abs() < 1e-9) {
+        return nonNegZero.round().toString();
+      }
+      return nonNegZero.toString();
+    }
+  }
+  final fracMatch = RegExp(r'^([+-]?\d+)/([+-]?[1-9]\d*)$').firstMatch(cleaned);
+  if (fracMatch != null) {
+    final numVal = double.tryParse(fracMatch.group(1)!);
+    final denVal = double.tryParse(fracMatch.group(2)!);
+    if (numVal != null && denVal != null && denVal != 0) {
+      final ratio = numVal / denVal;
+      if ((ratio - ratio.roundToDouble()).abs() < 1e-9) {
+        return ratio.round().toString();
+      }
+      return ((ratio * 1e9).roundToDouble() / 1e9).toString();
+    }
+  }
+  return cleaned.toLowerCase();
+}
+
 class Question {
   final String id;
   final String courseId;
@@ -211,6 +267,27 @@ class Question {
       mode == QuestionMode.textInput || mode == QuestionMode.fillBlank;
 
   bool isTextAnswerCorrect(String input) {
+    if (evaluationMode == 'code_exact') {
+      final normalized = normalizeCodeExactAnswer(input);
+      if (normalized.isEmpty) return false;
+      return acceptedAnswers.any(
+        (candidate) => normalizeCodeExactAnswer(candidate) == normalized,
+      );
+    }
+    if (evaluationMode == 'numeric') {
+      final normalized = normalizeNumericAnswer(input);
+      if (normalized.isEmpty) return false;
+      final numInput = double.tryParse(normalized);
+      return acceptedAnswers.any((candidate) {
+        final normCand = normalizeNumericAnswer(candidate);
+        if (normCand.isEmpty) return false;
+        if (normCand == normalized) return true;
+        final numCand = double.tryParse(normCand);
+        return numInput != null &&
+            numCand != null &&
+            (numInput - numCand).abs() < 1e-9;
+      });
+    }
     final normalized = normalizeTextAnswer(input);
     if (normalized.isEmpty) return false;
     return acceptedAnswers.any(

@@ -233,11 +233,16 @@ if (errors.length === 0) {
     }
   }
 
-  // 5b. Verify W2-B1 SQL migration 20261130000100 matches FNV-1a-permuted Canonical JSONs 1:1 (41 lessons)
+  // 5b. Verify W2-B1/W2-B2 SQL migrations match FNV-1a-permuted Canonical JSONs 1:1 (41 lessons)
   const w2b1Sql = fs.readFileSync(
     path.join(rootDir, 'supabase/migrations/20261130000100_w2_b1_curriculum_sync_and_english_integrity.sql'),
     'utf8',
   );
+  const w2b2Sql = fs.readFileSync(
+    path.join(rootDir, 'supabase/migrations/20261201000100_w2_b2_math_graph_spoilers_pilot_and_placement_parity.sql'),
+    'utf8',
+  );
+  const w2b2OverriddenLessons = new Set(['lesson_it_python_01', 'lesson_logic_patterns_01']);
   const sqlCanonicalLessons = [
     ...engA1.lessons,
     ...engA2.lessons,
@@ -247,6 +252,7 @@ if (errors.length === 0) {
   ];
   check(sqlCanonicalLessons.length === 41, `Expected 41 SQL-synced canonical lessons, got ${sqlCanonicalLessons.length}`);
   for (const lesson of sqlCanonicalLessons) {
+    const targetSql = w2b2OverriddenLessons.has(lesson.id) ? w2b2Sql : w2b1Sql;
     const permutedSteps = (lesson.steps ?? []).map((s) => {
       if (!s.interactiveQuestion) return s;
       const q = s.interactiveQuestion;
@@ -263,16 +269,16 @@ if (errors.length === 0) {
     const expectedStepsSql = `'${JSON.stringify(permutedSteps).replace(/'/g, "''")}'::jsonb`;
     const expectedReinfSql = `'${JSON.stringify(permReinf).replace(/'/g, "''")}'::jsonb`;
     check(
-      w2b1Sql.includes(`('${lesson.id}', '${lesson.courseId}', '${lesson.skillId}'`),
-      `W2-B1 SQL migration missing lesson row '${lesson.id}'`,
+      targetSql.includes(`('${lesson.id}', '${lesson.courseId}', '${lesson.skillId}'`),
+      `SQL migration missing lesson row '${lesson.id}'`,
     );
     check(
-      w2b1Sql.includes(expectedStepsSql),
-      `W2-B1 SQL migration steps JSONB drift from FNV-1a-permuted canonical JSON on '${lesson.id}'`,
+      targetSql.includes(expectedStepsSql),
+      `SQL migration steps JSONB drift from FNV-1a-permuted canonical JSON on '${lesson.id}'`,
     );
     check(
-      w2b1Sql.includes(expectedReinfSql),
-      `W2-B1 SQL migration reinforcement_exercise JSONB drift from FNV-1a-permuted canonical JSON on '${lesson.id}'`,
+      targetSql.includes(expectedReinfSql),
+      `SQL migration reinforcement_exercise JSONB drift from FNV-1a-permuted canonical JSON on '${lesson.id}'`,
     );
   }
 
@@ -286,6 +292,57 @@ if (errors.length === 0) {
     seedIdxMatches.length >= 20 && seedZeros / seedIdxMatches.length <= 0.4,
     `supabase/seed/seed.sql Option-A share ${seedZeros}/${seedIdxMatches.length} exceeds 40%`,
   );
+
+  // 7. W2-B2 Anti-Spoiler Gate (FIX-P0-05): zero worked substitutions, arrows, or answer-form giveaways in formulaLatex
+  const spoilerLatexRe = /\\implies|\\Rightarrow|=>|->|→|=\s*\?|\bD\s*=\s*b\^2|\bx_0\s*=\s*-\\frac\{b\}\{2a\}|\b[fg]\(\s*-?\d+\s*\)\s*=|\b[fg]\(x\)\s*=\s*[^=]+=\s*-?\d+|^\s*0\s*=\s*[-+]?\d*x|^\s*2x\s*\+\s*1\s*=\s*-x|a\^2\s*\+\s*b\^2\s*=\s*\(a\s*\+\s*b\)\^2/i;
+  for (const lesson of allCanonLessons) {
+    const qs = [
+      ...(lesson.steps ?? []).map((s) => s.interactiveQuestion).filter(Boolean),
+      lesson.reinforcementExercise,
+      lesson.alternateExercise,
+    ].filter(Boolean);
+    for (const q of qs) {
+      if (q.formulaLatex) {
+        check(!spoilerLatexRe.test(q.formulaLatex), `Canonical question ${q.id} leaks spoiler in formulaLatex: ${q.formulaLatex}`);
+      }
+    }
+  }
+
+  for (const relFile of [
+    'src/data/datasources/questions.ts',
+    'mobile/lib/data/datasources/questions_data.dart',
+    'src/data/services/DemoAITutorService.ts',
+    'supabase/functions/yolchi-tutor/index.ts',
+  ]) {
+    const srcText = fs.readFileSync(path.join(rootDir, relFile), 'utf8');
+    const latexValues = [...srcText.matchAll(/formulaLatex:\s*['"]([^'"]+)['"]/g)].map((m) => m[1]);
+    for (const ltx of latexValues) {
+      check(!spoilerLatexRe.test(ltx), `${relFile} leaks spoiler in formulaLatex: "${ltx}"`);
+    }
+  }
+
+  // 8. W2-B2 Constructive Recall & Placement Parity Gate (FIX-P1-10 & FIX-P1-15)
+  for (const [docName, doc] of [['math', mathDoc], ['it', itDoc], ['logic', logicDoc]]) {
+    const hasTextInput = (doc.lessons ?? []).some((l) =>
+      [...(l.steps ?? []).map((s) => s.interactiveQuestion), l.reinforcementExercise]
+        .filter(Boolean)
+        .some((q) => q.questionType === 'text_input' && ['numeric', 'code_exact'].includes(q.evaluationMode)),
+    );
+    check(hasTextInput, `Canonical ${docName} curriculum must contain >= 1 numeric/code_exact text_input exercise`);
+  }
+
+  const webQuestionsSrc = fs.readFileSync(path.join(rootDir, 'src/data/datasources/questions.ts'), 'utf8');
+  const dartQuestionsSrc = fs.readFileSync(path.join(rootDir, 'mobile/lib/data/datasources/questions_data.dart'), 'utf8');
+  const webIds = [...webQuestionsSrc.matchAll(/id:\s*'([^']+)'/g)].map((m) => m[1]);
+  const dartIds = [...dartQuestionsSrc.matchAll(/id:\s*'([^']+)'/g)].map((m) => m[1]);
+  check(
+    JSON.stringify(webIds) === JSON.stringify(dartIds),
+    `Web vs Mobile placement ID drift: web(${webIds.length}) vs mobile(${dartIds.length})`,
+  );
+  check(
+    webIds.includes('q_live_it_python_filter') && webIds.includes('q_live_it_web_label'),
+    'Placement banks missing hard IT items q_live_it_python_filter / q_live_it_web_label',
+  );
 }
 
 if (errors.length > 0) {
@@ -295,4 +352,4 @@ if (errors.length > 0) {
   process.exit(1);
 }
 
-console.log('[OK all-curricula] 4 subjects | 48 client lessons | <=40% Option-A share | B1 Uzbek localized | 0 A1 bypasses');
+console.log('[OK all-curricula] 4 subjects | 48 client lessons | <=40% Option-A share | 0 spoilers | 1:1 Web/Mobile/SQL parity');

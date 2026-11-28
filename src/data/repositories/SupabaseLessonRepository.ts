@@ -55,13 +55,14 @@ const normalizeQuestionType = (rawType: unknown): QuestionType | undefined =>
 
 const sanitizeQuestion = (raw: any, courseId: string, skillId: string): Question => {
   const questionType = normalizeQuestionType(raw.questionType || raw.question_type);
+  const rawEvalMode = raw.evaluationMode || raw.evaluation_mode;
   const evaluationMode =
-    (raw.evaluationMode || raw.evaluation_mode) === 'self_assessed' ||
+    rawEvalMode === 'self_assessed' ||
     questionType === 'speaking_prompt' ||
     questionType === 'writing_prompt'
       ? 'self_assessed'
-      : (raw.evaluationMode || raw.evaluation_mode) === 'deterministic'
-      ? 'deterministic'
+      : rawEvalMode === 'numeric' || rawEvalMode === 'code_exact' || rawEvalMode === 'deterministic'
+      ? rawEvalMode
       : undefined;
   const media = readApprovedLessonMedia(raw.media);
   const matchPairs = Array.isArray(raw.matchPairs || raw.match_pairs)

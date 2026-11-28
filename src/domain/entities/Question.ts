@@ -14,7 +14,7 @@ export type QuestionType =
   | 'speaking_prompt'
   | 'writing_prompt';
 
-export type QuestionEvaluationMode = 'deterministic' | 'self_assessed';
+export type QuestionEvaluationMode = 'deterministic' | 'numeric' | 'code_exact' | 'self_assessed';
 
 export interface WordMatchPair {
   id: string;
@@ -90,7 +90,84 @@ export function normalizeFreeTextAnswer(input: string): string {
     .trim();
 }
 
-export function matchesAcceptedAnswer(input: string, acceptedAnswers: string[] = []): boolean {
+export function normalizeCodeExactAnswer(input: string): string {
+  return input
+    .trim()
+    .replace(/[’‘`´\u02BB\u02BC]/g, "'")
+    .replace(/[“”]/g, '"')
+    .replace(/\s*,\s*/g, ', ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+export function normalizeNumericAnswer(input: string): string {
+  const cleaned = input
+    .trim()
+    .replace(/[−–—\u2212]/g, '-')
+    .replace(/^[a-zA-Z]\s*=\s*/, '')
+    .replace(/\s+/g, '')
+    .replace(/^([+-]?\d+),(\d+)$/, '$1.$2');
+  if (!cleaned) return '';
+  if (/^[+-]?\d+(?:\.\d+)?$/.test(cleaned)) {
+    const val = Number(cleaned);
+    if (Number.isFinite(val)) {
+      return String(Object.is(val, -0) ? 0 : val);
+    }
+  }
+  const fracMatch = /^([+-]?\d+)\/([+-]?[1-9]\d*)$/.exec(cleaned);
+  if (fracMatch) {
+    const val = Number(fracMatch[1]) / Number(fracMatch[2]);
+    if (Number.isFinite(val)) {
+      return String(Object.is(val, -0) ? 0 : Math.round(val * 1e9) / 1e9);
+    }
+  }
+  return cleaned.toLowerCase();
+}
+
+export function normalizeAnswerByMode(
+  input: string,
+  evaluationMode?: QuestionEvaluationMode,
+): string {
+  if (evaluationMode === 'code_exact') {
+    return normalizeCodeExactAnswer(input);
+  }
+  if (evaluationMode === 'numeric') {
+    return normalizeNumericAnswer(input);
+  }
+  return normalizeFreeTextAnswer(input);
+}
+
+export function matchesAcceptedAnswer(
+  input: string,
+  acceptedAnswers: string[] = [],
+  evaluationMode?: QuestionEvaluationMode,
+): boolean {
+  if (evaluationMode === 'code_exact') {
+    const normalized = normalizeCodeExactAnswer(input);
+    if (!normalized) return false;
+    return acceptedAnswers.some((candidate) => {
+      const normalizedCandidate = normalizeCodeExactAnswer(candidate);
+      return normalizedCandidate.length > 0 && normalizedCandidate === normalized;
+    });
+  }
+
+  if (evaluationMode === 'numeric') {
+    const normalized = normalizeNumericAnswer(input);
+    if (!normalized) return false;
+    const numericVal = Number(normalized);
+    return acceptedAnswers.some((candidate) => {
+      const normalizedCandidate = normalizeNumericAnswer(candidate);
+      if (!normalizedCandidate) return false;
+      if (normalizedCandidate === normalized) return true;
+      const candVal = Number(normalizedCandidate);
+      return (
+        Number.isFinite(numericVal) &&
+        Number.isFinite(candVal) &&
+        Math.abs(numericVal - candVal) < 1e-9
+      );
+    });
+  }
+
   const normalized = normalizeFreeTextAnswer(input);
   if (!normalized) return false;
   return acceptedAnswers.some((candidate) => {

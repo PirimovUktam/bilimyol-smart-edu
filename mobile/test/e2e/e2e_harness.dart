@@ -398,12 +398,29 @@ class QuestionAnswerPair {
 /// Opaque-box oracle mapping question text snippets to known correct & wrong options
 /// (permits deterministic placement & lesson answers despite option permutation).
 const Map<String, QuestionAnswerPair> placementAnswerOracle = {
-  // Math
+  // Math (synced canonical Web/Mobile/SQL bank + legacy entries)
   '(a + 3)²': QuestionAnswerPair(correct: 'a² + 6a + 9', wrong: 'a² + 9'),
   'x² - 25': QuestionAnswerPair(correct: '(x - 5)(x + 5)', wrong: '(x - 5)²'),
+  '(2x - 3)(x + 4)': QuestionAnswerPair(
+    correct: '2x² + 5x - 12',
+    wrong: '2x² - 12',
+  ),
+  '(3a - 2b)²': QuestionAnswerPair(
+    correct: '9a² - 12ab + 4b²',
+    wrong: '9a² - 4b²',
+  ),
+  '2a² - 3ab + b²': QuestionAnswerPair(correct: '40', wrong: '28'),
   '(2x - 3y)²': QuestionAnswerPair(correct: '-24xy', wrong: '0'),
   '(x² - 9) / (x - 3)': QuestionAnswerPair(correct: 'x + 3', wrong: 'x - 3'),
   'a + b = 7 va ab = 10': QuestionAnswerPair(correct: '29', wrong: '49'),
+  '3x - 5 = 16': QuestionAnswerPair(correct: 'x = 7', wrong: 'x = 5'),
+  '4(x - 2) = 2x + 6': QuestionAnswerPair(correct: 'x = 7', wrong: 'x = 5'),
+  'x² - 7x + 12 = 0': QuestionAnswerPair(
+    correct: 'x₁ = 3, x₂ = 4',
+    wrong: 'x₁ = -3, x₂ = -4',
+  ),
+  '2x² - 8 = 0': QuestionAnswerPair(correct: 'x = ±2', wrong: 'x = 2'),
+  '2x² - 5x + 3 = 0': QuestionAnswerPair(correct: 'D = 1', wrong: 'D = 49'),
   '3x - 7 = 14': QuestionAnswerPair(correct: 'x = 7', wrong: 'x = 21'),
   '5(x - 2) = 3x + 4': QuestionAnswerPair(correct: 'x = 7', wrong: 'x = 3'),
   'x² - 5x + 6 = 0': QuestionAnswerPair(
@@ -418,16 +435,37 @@ const Map<String, QuestionAnswerPair> placementAnswerOracle = {
     correct: 'Haqiqiy ildizi yo‘q (D < 0)',
     wrong: '2 ta turli ildiz',
   ),
+  'f(x) = 2x + 3 bo‘lsa': QuestionAnswerPair(correct: '11', wrong: '8'),
   'f(x) = 2x + 3 berilgan': QuestionAnswerPair(correct: '11', wrong: '8'),
   'f(x) = 6 / (x - 4)': QuestionAnswerPair(correct: 'x ≠ 4', wrong: 'x > 4'),
+  'qaysi x da f(x) = 13': QuestionAnswerPair(correct: 'x = 6', wrong: 'x = 5'),
   'f(x) = 3x - 5 bo‘lsa': QuestionAnswerPair(correct: 'x = 7', wrong: 'x = 5'),
   'f(x) = x² - 4x + 1 bo‘lsa': QuestionAnswerPair(correct: '-2', wrong: '4'),
+  'f(x) = 5 - 2x bo‘lsa': QuestionAnswerPair(correct: '11', wrong: '-1'),
+  'f(g(2))': QuestionAnswerPair(correct: '9', wrong: '16'),
   'f(g(3))': QuestionAnswerPair(correct: '19', wrong: '49'),
+  'f(0) = 4 va f(2) = 10': QuestionAnswerPair(correct: 'k = 3', wrong: 'k = 2'),
   'f(x) = 4x - 7': QuestionAnswerPair(
     correct: '(x + 7) / 4',
     wrong: '(x - 7) / 4',
   ),
   'y = 2x - 4': QuestionAnswerPair(correct: '(0, -4)', wrong: '(2, 0)'),
+  'y = 3x - 6 funksiyaning noli': QuestionAnswerPair(
+    correct: '(2, 0)',
+    wrong: '(0, -6)',
+  ),
+  'koordinatalar boshidan (0, 0) o‘tadi': QuestionAnswerPair(
+    correct: 'y = 5x',
+    wrong: 'y = 5x + 2',
+  ),
+  'y = -2x + 5 funksiya grafigi': QuestionAnswerPair(
+    correct: 'k < 0 bo‘lgani uchun funksiya kamayuvchi',
+    wrong: 'k > 0 bo‘lgani uchun funksiya o‘suvchi',
+  ),
+  'y = x² - 4 parabolaning uchi': QuestionAnswerPair(
+    correct: '(0, -4)',
+    wrong: '(2, 0)',
+  ),
   'y = -3x + 6': QuestionAnswerPair(correct: '(2, 0)', wrong: '(0, 6)'),
   'k > 0 va b < 0': QuestionAnswerPair(
     correct: 'I, III, IV choraklar',
@@ -547,6 +585,11 @@ const Map<String, QuestionAnswerPair> placementAnswerOracle = {
     correct: 'margin-right: 20px',
     wrong: 'padding-right: 20px',
   ),
+  'sum(n for n in [2, 3, 4]': QuestionAnswerPair(correct: '6', wrong: '9'),
+  '<label for="email">': QuestionAnswerPair(
+    correct: '<input id="email">',
+    wrong: '<input name="email">',
+  ),
 
   // Logic
   'Barcha qushlarning pati bor': QuestionAnswerPair(
@@ -609,6 +652,10 @@ const Map<String, QuestionAnswerPair> lessonAnswerOracle = {
 
   // Curated roadmap lessons & reinforcements (synced across Canonical/Web/Mobile/SQL)
   '(x + 2)² yoyilmasida': QuestionAnswerPair(correct: '4', wrong: '2'),
+  '(x − 3)(x + 3) ko‘paytmani oching': QuestionAnswerPair(
+    correct: 'x² − 9',
+    wrong: 'x² − 6x + 9',
+  ),
   '(x − 5)² ni oching': QuestionAnswerPair(
     correct: 'x² − 10x + 25',
     wrong: 'x² − 25',
@@ -632,6 +679,10 @@ const Map<String, QuestionAnswerPair> lessonAnswerOracle = {
   'y = 3x - 6 funksiyaning Ox o‘qi': QuestionAnswerPair(
     correct: '(2, 0)',
     wrong: '(0, -6)',
+  ),
+  'y = 4x - 7 funksiyasi Oy o‘qini': QuestionAnswerPair(
+    correct: '(0, -7)',
+    wrong: '(7, 0)',
   ),
   'y = 2x - 4 funksiyasi Oy o‘qini': QuestionAnswerPair(
     correct: '(0, -4)',
@@ -1047,13 +1098,18 @@ Future<void> submitLessonQuiz(
     if (checkBtn.evaluate().isNotEmpty) {
       final freeTextFinder = find.byKey(const Key('free_text_answer_input'));
       if (freeTextFinder.evaluate().isNotEmpty) {
-        final isSamIntro = find
-            .textContaining('Sam', findRichText: true)
-            .evaluate()
-            .isNotEmpty;
-        final textValue = isSamIntro
-            ? (correct ? 'My name is Sam' : 'Sam')
-            : (correct ? 'am' : 'wrong');
+        String textValue;
+        if (find.textContaining('Sam', findRichText: true).evaluate().isNotEmpty) {
+          textValue = correct ? 'My name is Sam' : 'Sam';
+        } else if (find.textContaining('5x − 4 = 16', findRichText: true).evaluate().isNotEmpty) {
+          textValue = correct ? '4' : '99';
+        } else if (find.textContaining('int("12") + 6', findRichText: true).evaluate().isNotEmpty) {
+          textValue = correct ? '18' : '126';
+        } else if (find.textContaining('4, 7, 11, 16, 22', findRichText: true).evaluate().isNotEmpty) {
+          textValue = correct ? '29' : '27';
+        } else {
+          textValue = correct ? 'am' : 'wrong';
+        }
         await tester.ensureVisible(freeTextFinder);
         await tester.enterText(freeTextFinder, textValue);
         await tester.pumpAndSettle();

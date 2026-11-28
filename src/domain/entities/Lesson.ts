@@ -50,7 +50,9 @@ export interface LessonStep {
   };
   visualModelData?: {
     type: 'function_graph' | 'audio_wave';
-    functionExpr?: string; // e.g. "2x + 3"
+    functionExpr?: string; // e.g. "y = 2x - 4"
+    k?: number;
+    b?: number;
     points?: { x: number; y: number; label?: string }[];
     audioTranscript?: string;
     speakerName?: string;

@@ -119,21 +119,21 @@
           "type": "interactive_question",
           "title": "3. Bilimingizni tekshiring",
           "subtitle": "Keyingi hadni toping",
-          "content": "Qonuniyatni mustaqil aniqlang va keyingi sonni tanlang.",
+          "content": "Qonuniyatni mustaqil aniqlang va keyingi sonni yozing.",
           "interactiveQuestion": {
             "id": "q_live_logic_patterns_01_quiz",
             "courseId": "course_logic",
             "skillId": "skill_logic_patterns",
-            "text": "Ketma-ketlikdagi keyingi hadni toping: 4, 7, 11, 16, 22, ...",
-            "options": [
-              "29",
-              "27",
-              "28",
-              "30"
+            "questionType": "text_input",
+            "evaluationMode": "numeric",
+            "text": "Ketma-ketlikdagi keyingi hadni yozing: 4, 7, 11, 16, 22, ...",
+            "options": [],
+            "acceptedAnswers": [
+              "29"
             ],
-            "correctIndex": 0,
             "difficulty": "medium",
-            "explanation": "Qo‘shni hadlar ayirmasi: +3, +4, +5, +6. Navbatdagi ayirma +7 bo‘lgani uchun 22 + 7 = 29."
+            "explanation": "Qo‘shni hadlar ayirmasi: +3, +4, +5, +6. Navbatdagi ayirma +7 bo‘lgani uchun 22 + 7 = 29.",
+            "wrongFeedback": "Qo‘shni hadlar orasidagi ayirmalarni (+3, +4, +5, +6) yozib chiqing va navbatdagi qadamni 22 ga qo‘shing."
           }
         }
       ],

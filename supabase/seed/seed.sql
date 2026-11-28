@@ -41,9 +41,9 @@ INSERT INTO public.questions (id, course_id, skill_id, text, context_snippet, op
 VALUES
   ('q_math_p1', 'course_math_01', 'skill_math_algebra', 'Hisoblang: (a + 3)² ifodani soddalashtirganda qaysi natija to‘g‘ri?', NULL, '["a² + 9", "a² + 6a + 9", "a² + 3a + 9", "2a + 6"]'::jsonb, 1, 'medium', 'Qisqa ko‘paytirish formulasiga ko‘ra: (a + b)² = a² + 2ab + b² = a² + 6a + 9.', '(a + 3)^2', true),
   ('q_math_p2', 'course_math_01', 'skill_math_equations', 'Tenglamani yeching: 3x - 5 = 16. x ning qiymati nechaga teng?', NULL, '["x = 5", "x = 8", "x = 7", "x = 6"]'::jsonb, 2, 'easy', '3x = 16 + 5 => 3x = 21 => x = 7.', '3x - 5 = 16', true),
-  ('q_math_p3', 'course_math_01', 'skill_math_functions', 'Agar f(x) = x² - 4x + 1 bo‘lsa, f(3) ning qiymatini toping.', NULL, '["4", "1", "-1", "-2"]'::jsonb, 3, 'hard', 'f(3) = 3² - 4(3) + 1 = 9 - 12 + 1 = -2.', 'f(3) = 3^2 - 4(3) + 1', true),
+  ('q_math_p3', 'course_math_01', 'skill_math_functions', 'Agar f(x) = x² - 4x + 1 bo‘lsa, f(3) ning qiymatini toping.', NULL, '["4", "1", "-1", "-2"]'::jsonb, 3, 'hard', 'f(3) = 3² - 4(3) + 1 = 9 - 12 + 1 = -2.', 'f(x) = x^2 - 4x + 1', true),
   ('q_math_p4', 'course_math_01', 'skill_math_graphs', 'y = 2x - 4 to‘g‘ri chizig‘i Oy o‘qini qaysi nuqtada kesib o‘tadi?', NULL, '["(0, -4)", "(2, 0)", "(0, 4)", "(-4, 0)"]'::jsonb, 0, 'medium', 'Oy o‘qi bilan kesishishda x = 0 bo‘ladi: y = 2(0) - 4 = -4. Nuqta: (0, -4).', 'y = 2x - 4', true),
-  ('q_math_p5', 'course_math_01', 'skill_math_functions', 'Agar f(x) = 5 - 2x funksiya berilgan bo‘lsa, qaysi x da f(x) = 1 bo‘ladi?', NULL, '["x = -2", "x = 2", "x = 3", "x = 1"]'::jsonb, 1, 'hard', '5 - 2x = 1 => 2x = 4 => x = 2.', '5 - 2x = 1', true),
+  ('q_math_p5', 'course_math_01', 'skill_math_functions', 'Agar f(x) = 5 - 2x funksiya berilgan bo‘lsa, qaysi x da f(x) = 1 bo‘ladi?', NULL, '["x = -2", "x = 2", "x = 3", "x = 1"]'::jsonb, 1, 'hard', '5 - 2x = 1 => 2x = 4 => x = 2.', 'f(x) = 5 - 2x', true),
 
   ('q_eng_p1', 'course_eng_01', 'skill_eng_vocab', 'Choose the best synonym for the word "Essential":', NULL, '["Optional", "Crucial", "Dangerous", "Rare"]'::jsonb, 1, 'easy', '"Essential" means absolutely necessary or crucial.', NULL, true),
   ('q_eng_p2', 'course_eng_01', 'skill_eng_grammar', 'Complete the sentence: "If she ____ harder, she would pass the exam."', NULL, '["studies", "has studied", "studied", "will study"]'::jsonb, 2, 'medium', 'Second Conditional structure: If + Past Simple, would + Verb.', NULL, true),
@@ -58,7 +58,7 @@ VALUES
   ('q_it_web_01', 'course_it', 'skill_it_web', 'HTML’da eng katta sarlavha teg’i qaysi?', NULL, '["<h6>", "<h1>", "<head>", "<title>"]'::jsonb, 1, 'easy', '`<h1>` — eng yuqori darajadagi (eng katta) sarlavha teg’i.', NULL, true),
   ('q_it_web_02', 'course_it', 'skill_it_web', 'Matn rangini o‘zgartiruvchi CSS xossasi qaysi?', NULL, '["font-color", "text-color", "color", "background"]'::jsonb, 2, 'easy', 'CSS’da matn rangi `color` xossasi bilan belgilanadi.', NULL, true),
   ('q_it_web_03', 'course_it', 'skill_it_web', 'Giperhavola (link) yaratish uchun qaysi HTML teg’i ishlatiladi?', NULL, '["<link>", "<href>", "<url>", "<a>"]'::jsonb, 3, 'medium', '`<a href="...">` teg’i giperhavola yaratadi.', NULL, true),
-  ('q_it_web_04', 'course_it', 'skill_it_web', 'Elementga o‘ng tomondan 20px masofa beruvchi CSS xossasi qaysi?', NULL, '["margin-right: 20px", "padding-right: 20px", "right: 20px", "spacing-right: 20px"]'::jsonb, 0, 'medium', 'Tashqi masofa `margin` bilan beriladi: `margin-right`.', NULL, true),
+  ('q_it_web_04', 'course_it', 'skill_it_web', 'Elementga o‘ng tomondan 20px tashqi masofa beruvchi CSS xossasi qaysi?', NULL, '["margin-right: 20px", "padding-right: 20px", "right: 20px", "spacing-right: 20px"]'::jsonb, 0, 'medium', 'Tashqi masofa `margin` bilan beriladi: `margin-right`.', NULL, true),
 
   -- LOGIC placement bank
   ('q_logic_puz_01', 'course_logic', 'skill_logic_puzzles', 'Barcha qushlarning pati bor. Chumchuq — qush. To‘g‘ri xulosa qaysi?', NULL, '["Chumchuqning pati yo‘q", "Chumchuqning pati bor", "Xulosa chiqarib bo‘lmaydi", "Barcha qushlar chumchuq"]'::jsonb, 1, 'easy', 'Deduktiv xulosa: barcha qushlarning pati bo‘lsa va chumchuq qush bo‘lsa, chumchuqning ham pati bor.', NULL, true),
@@ -74,7 +74,8 @@ ON CONFLICT (id) DO UPDATE SET
   text = EXCLUDED.text,
   options = EXCLUDED.options,
   correct_index = EXCLUDED.correct_index,
-  explanation = EXCLUDED.explanation;
+  explanation = EXCLUDED.explanation,
+  formula_latex = EXCLUDED.formula_latex;
 
 -- 4. ROADMAP NODES
 INSERT INTO public.roadmap_nodes (id, course_id, skill_id, title, description, prerequisites, required_score, is_reinforcement, target_lesson_id, estimated_minutes, order_index, is_active)

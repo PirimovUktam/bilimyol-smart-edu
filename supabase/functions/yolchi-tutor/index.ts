@@ -646,7 +646,7 @@ async function handleGenerateQuestion(
 
   const systemPrompt = `Sen BilimYo‘l Smart Edu platformasining professional test tuzuvchisisan.
 Belgilangan ko‘nikma va qiyinchilik darajasi bo‘yicha 1 ta yangi, to‘liq tekshirilgan va 100% to‘g‘ri test savolini tuz.
-Variantlar (options) ichida HECH QANDAY javob kaliti yoki ishora bo‘lmasin.
+Variantlar (options) va formulaLatex ichida HECH QANDAY javob kaliti, argument o‘rniga son qo‘yilgan hisob-kitob yoki "\\implies" bo‘lmasin; formulaLatex faqat dastlabki ifodani ko‘rsatsin.
 Javobingni FAQAT quyidagi JSON formatida qaytar:
 {
   "text": "Savol matni (O‘zbek tilida)",
@@ -756,7 +756,7 @@ async function handleGenerateReinforcement(
 
   const systemPrompt = `Sen BilimYo‘l Smart Edu tizimining mustahkamlovchi mashq tuzuvchi pedagogik intellektisan.
 O‘quvchi oldingi misolda xato qildi. Ushbu xatoni bartaraf etish uchun moslashtirilgan 1 ta sodda mustahkamlash misolini tuz.
-Variantlar ichida javob kaliti bo‘lmasin.
+Variantlar va formulaLatex ichida javob kaliti yoki o‘rniga qo‘yilgan yechim bo‘lmasin (faqat dastlabki ifoda yozilsin).
 Javobingni FAQAT quyidagi JSON formatida qaytar:
 {
   "text": "Mustahkamlash savoli matni",
@@ -1553,7 +1553,7 @@ function getDeterministicLessonFallback(courseId: string, skillId: string, topic
         stepNumber: 2,
         type: "formula",
         title: "Hisoblash formulasi",
-        content: "Agar f(x) = 2x + 3 va x = 4 bo‘lsa, f(4) = 2(4) + 3 = 8 + 3 = 11 bo‘ladi.",
+        content: "Agar f(x) = 2x + 3 va x = 1 bo‘lsa, f(1) = 2(1) + 3 = 5 bo‘ladi.",
         formulaData: {
           latex: "f(x) = 2x + 3",
           description: "Chiziqli bog‘lanish formulasiga son qo‘yish",
@@ -1595,7 +1595,7 @@ function getDeterministicLessonFallback(courseId: string, skillId: string, topic
         courseId,
         skillId,
         text: "f(x) = 2x + 3 funksiya berilgan. Agar x = 4 bo‘lsa, f(4) ning qiymatini toping:",
-        formulaLatex: "f(4) = 2(4) + 3",
+        formulaLatex: "f(x) = 2x + 3",
         options: ["11", "8", "14", "9"],
         difficulty,
         isAiGenerated: false,
@@ -1605,7 +1605,7 @@ function getDeterministicLessonFallback(courseId: string, skillId: string, topic
         courseId,
         skillId,
         text: "f(x) = 3x - 1 funksiya berilgan. x = 3 bo‘lganda f(3) nechaga teng?",
-        formulaLatex: "f(3) = 3(3) - 1",
+        formulaLatex: "f(x) = 3x - 1",
         options: ["8", "10", "6", "9"],
         difficulty,
         isAiGenerated: false,
@@ -1712,7 +1712,7 @@ function getDeterministicQuestionFallback(courseId: string, skillId: string, dif
       return {
         ...base,
         text: "f(x) = 3x + 2 funksiyasi berilgan. Agar x = 2 bo‘lsa, f(2) ning qiymatini toping:",
-        formulaLatex: "f(2) = 3(2) + 2",
+        formulaLatex: "f(x) = 3x + 2",
         options: ["8", "6", "7", "5"],
       };
     default:

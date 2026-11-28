@@ -7,6 +7,7 @@ import '../../core/theme/app_typography.dart';
 import '../../core/widgets/app_badge.dart';
 import '../../core/widgets/app_button.dart';
 import '../../core/widgets/app_card.dart';
+import '../../core/widgets/math_formula_widget.dart';
 import '../../domain/entities/question.dart';
 import '../../domain/usecases/submit_reinforcement_use_case.dart';
 import '../lesson/lesson_media_widget.dart';
@@ -294,13 +295,10 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                             color: c.brandSoft,
                             borderRadius: BorderRadius.circular(10),
                           ),
-                          child: Text(
-                            q.formulaLatex!,
-                            style: AppTypography.mono(
-                              fontSize: 14,
-                              fontWeight: FontWeight.w800,
-                              color: c.isDark ? c.brandStrong : c.brand,
-                            ),
+                          child: MathFormulaWidget(
+                            latex: q.formulaLatex!,
+                            centered: true,
+                            fontSize: 15.5,
                           ),
                         ),
                       ],
@@ -520,9 +518,13 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                       _error = null;
                     }),
                     decoration: InputDecoration(
-                      hintText: isRu
-                          ? 'Напишите ваш ответ на английском...'
-                          : 'Javobingizni ingliz tilida yozing...',
+                      hintText: q.courseId == 'course_eng_01'
+                          ? (isRu
+                                ? 'Напишите ваш ответ на английском...'
+                                : 'Javobingizni ingliz tilida yozing...')
+                          : (isRu
+                                ? 'Напишите ваш ответ...'
+                                : 'Javobingizni yozing...'),
                       border: OutlineInputBorder(
                         borderRadius: BorderRadius.circular(12),
                       ),

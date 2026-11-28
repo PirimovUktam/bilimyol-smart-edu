@@ -137,7 +137,7 @@ export class SubmitLessonAnswerUseCase {
       overallScore = serverResult.overallScore;
       xpAwarded = serverResult.xpAwarded;
     } else {
-      isCorrect = matchesAcceptedAnswer(trimmed, question.acceptedAnswers ?? []);
+      isCorrect = matchesAcceptedAnswer(trimmed, question.acceptedAnswers ?? [], question.evaluationMode);
       explanation = isCorrect
         ? getLocalizedQuestionExplanation(question, language)
         : getLocalizedMistakeFeedback(question, trimmed, language);

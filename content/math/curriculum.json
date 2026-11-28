@@ -37,7 +37,7 @@
           "stepNumber": 2,
           "type": "visual_example",
           "title": "Ishlangan misol",
-          "content": "Masalan, (x+3)² = x² + 6x + 9. Manfiy ishorali holatda (x−3)² = x² − 6x + 9."
+          "content": "Masalan, (x+3)² = x² + 6x + 9. Manfiy ishorali holatda (x−4)² = x² − 8x + 16."
         },
         {
           "id": "lesson_math_algebra_01_test",
@@ -105,20 +105,21 @@
           "stepNumber": 3,
           "type": "interactive_question",
           "title": "Bilimingizni tekshiring",
-          "content": "Variantlardan birini tanlang.",
+          "content": "Tenglamani yechib, x ning qiymatini kiriting.",
           "interactiveQuestion": {
             "id": "q_demo_math_equations_01_quiz",
             "courseId": "course_math_01",
             "skillId": "skill_math_equations",
-            "text": "5x − 4 = 16 tenglamasini yeching.",
-            "options": [
-              "4",
-              "3",
-              "5",
-              "−4"
+            "questionType": "text_input",
+            "evaluationMode": "numeric",
+            "text": "5x − 6 = 29 tenglamasini yeching.",
+            "formulaLatex": "5x - 6 = 29",
+            "options": [],
+            "acceptedAnswers": [
+              "7"
             ],
-            "correctIndex": 0,
-            "explanation": "Ikkala tomonga 4 qo‘shsak, 5x = 20. Javob 4.",
+            "explanation": "Ikkala tomonga 6 qo‘shsak, 5x = 35 bo‘ladi. 5 ga bo‘lib x = 7 ni topamiz.",
+            "wrongFeedback": "Avval ikkala tomonga 6 qo‘shib 5x ni toping, so‘ng natijani 5 ga bo‘ling.",
             "difficulty": "medium"
           }
         }
@@ -211,11 +212,6 @@
                 "x": 2,
                 "y": 7,
                 "label": "(2, 7)"
-              },
-              {
-                "x": 4,
-                "y": 11,
-                "label": "(4, 11)"
               }
             ]
           }
@@ -232,7 +228,7 @@
             "courseId": "course_math_01",
             "skillId": "skill_math_functions",
             "text": "f(x) = 2x + 3 funksiyasida x = 4 bo‘lsa, f(4) ni toping:",
-            "formulaLatex": "f(4) = 2 \\cdot 4 + 3 = ?",
+            "formulaLatex": "f(x) = 2x + 3",
             "options": [
               "11",
               "8",
@@ -250,7 +246,7 @@
         "courseId": "course_math_01",
         "skillId": "skill_math_functions",
         "text": "Mustahkamlash: f(x) = 3x + 2 funksiya berilgan. Agar x = 2 bo‘lsa, f(x) nechaga teng bo‘ladi?",
-        "formulaLatex": "f(2) = 3(2) + 2 = ?",
+        "formulaLatex": "f(x) = 3x + 2",
         "options": [
           "8",
           "6",
@@ -287,10 +283,10 @@
           "stepNumber": 2,
           "type": "formula",
           "title": "2. Misol tahlili",
-          "subtitle": "f(x) = 3x - 5 = 13",
+          "subtitle": "f(x) = 3x - 5 va f(x) = 13 holati",
           "content": "Misol: f(x) = 3x - 5 funksiyasi berilgan. Qaysi x da f(x) = 13 bo‘ladi?",
           "formulaData": {
-            "latex": "3x - 5 = 13 \\implies 3x = 18 \\implies x = 6",
+            "latex": "3x - 5 = 13 \\Rightarrow 3x = 18 \\Rightarrow x = 6",
             "description": "Demak, x = 6 bo‘lganda funksiya qiymati 13 ga teng.",
             "variables": [
               {
@@ -319,8 +315,8 @@
             "id": "q_math_func_04_lesson",
             "courseId": "course_math_01",
             "skillId": "skill_math_functions",
-            "text": "5 - 2x = 1 tenglamani yeching:",
-            "formulaLatex": "5 - 2x = 1",
+            "text": "Agar f(x) = 5 - 2x va f(x) = 1 bo‘lsa, x ning qiymatini toping:",
+            "formulaLatex": "f(x) = 5 - 2x",
             "options": [
               "x = 2",
               "x = -2",
@@ -338,7 +334,7 @@
         "courseId": "course_math_01",
         "skillId": "skill_math_functions",
         "text": "Mustahkamlash: f(x) = 4x + 1 berilgan. f(x) = 13 bo‘lsa, x ni toping.",
-        "formulaLatex": "4x + 1 = 13",
+        "formulaLatex": "f(x) = 4x + 1",
         "options": [
           "x = 3",
           "x = 4",
@@ -412,7 +408,7 @@
             "courseId": "course_math_01",
             "skillId": "skill_math_graphs",
             "text": "y = 3x - 6 funksiyaning Ox o‘qi bilan kesishish nuqtasi:",
-            "formulaLatex": "3x - 6 = 0",
+            "formulaLatex": "y = 3x - 6",
             "options": [
               "(2, 0)",
               "(0, -6)",
@@ -429,17 +425,17 @@
         "id": "q_math_graph_01_lesson",
         "courseId": "course_math_01",
         "skillId": "skill_math_graphs",
-        "text": "Mustahkamlash: y = 2x - 4 funksiyasi Oy o‘qini qaysi nuqtada kesadi?",
-        "formulaLatex": "x = 0 \\implies y = -4",
+        "text": "Mustahkamlash: y = 4x - 7 funksiyasi Oy o‘qini qaysi nuqtada kesadi?",
+        "formulaLatex": "y = 4x - 7",
         "options": [
-          "(0, -4)",
-          "(2, 0)",
-          "(0, 4)",
-          "(-4, 0)"
+          "(0, -7)",
+          "(7, 0)",
+          "(0, 7)",
+          "(-7, 0)"
         ],
         "correctIndex": 0,
         "difficulty": "easy",
-        "explanation": "x = 0 da y = 2(0) - 4 = -4. Nuqta: (0, -4)."
+        "explanation": "Oy o‘qi bilan kesishishda x = 0 bo‘ladi: y = 4(0) - 7 = -7. Nuqta: (0, -7)."
       }
     },
     {

@@ -9,6 +9,7 @@ import '../../core/theme/app_typography.dart';
 import '../../core/widgets/app_badge.dart';
 import '../../core/widgets/app_button.dart';
 import '../../core/widgets/app_card.dart';
+import '../../core/widgets/math_formula_widget.dart';
 import '../../data/datasources/english/cefr_skeleton_data.dart';
 import '../../domain/entities/question.dart';
 import '../../domain/personalization/learning_start.dart';
@@ -965,13 +966,9 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                                 color: c.brand.withValues(alpha: 0.25),
                               ),
                             ),
-                            child: Text(
-                              currentQ.formulaLatex!,
-                              style: AppTypography.mono(
-                                fontSize: 14,
-                                fontWeight: FontWeight.w700,
-                                color: c.isDark ? c.brandStrong : c.brand,
-                              ),
+                            child: MathFormulaWidget(
+                              latex: currentQ.formulaLatex!,
+                              fontSize: 15,
                             ),
                           ),
                         ],

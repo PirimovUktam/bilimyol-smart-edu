@@ -392,8 +392,8 @@ class AppStrings {
   String get reinforceTopicBtn =>
       _t('Mavzuni mustahkamlash', 'Закрепить тему');
   String get interactiveGraphTitle => _t(
-    'Interaktiv Grafik: f(x) = 2x + 3',
-    'Интерактивный график: f(x) = 2x + 3',
+    'Interaktiv Grafik Modeli',
+    'Интерактивный график',
   );
   String get yolchiMistakeAnalysisTitle =>
       _t('Yo‘lchi bilan xato tahlili', 'Разбор ошибки с Yo‘lchi');
