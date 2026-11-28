@@ -864,10 +864,10 @@ void main() {
       await tester.pumpAndSettle();
 
       expect(find.text('Тренировка закрепления'), findsOneWidget);
-      expect(find.text('Waiter: «Good afternoon! What would you like?»'), findsOneWidget);
+      expect(find.text('Seller: «Good morning! Can I help you?»'), findsOneWidget);
       expect(tester.takeException(), isNull);
 
-      final cafeOpt = find.text('A cup of green tea and a sandwich, please.');
+      final cafeOpt = find.text('One apple juice and a roll, please.');
       await tester.ensureVisible(cafeOpt);
       await tester.pumpAndSettle();
       await tester.tap(cafeOpt);

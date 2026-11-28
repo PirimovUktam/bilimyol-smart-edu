@@ -14,7 +14,7 @@ import '../../core/widgets/app_button.dart';
 import '../../core/widgets/app_card.dart';
 import '../../core/widgets/bilim_yol_logo.dart';
 import '../../core/widgets/yolchi_ai_mascot.dart';
-import '../../data/datasources/starter_lessons_data.dart';
+import '../../data/datasources/lessons_data.dart';
 import '../../domain/entities/question.dart';
 
 class WelcomeScreen extends ConsumerStatefulWidget {
@@ -100,7 +100,7 @@ class _WelcomeScreenState extends ConsumerState<WelcomeScreen> {
     final disableAnimations =
         MediaQuery.maybeDisableAnimationsOf(context) ?? false;
 
-    final starterLesson = starterLessons['lesson_math_starter'];
+    final starterLesson = seedLessons['lesson_math_starter'];
     final Question? miniQuestion =
         starterLesson?.steps
             .where((step) => step.interactiveQuestion != null)

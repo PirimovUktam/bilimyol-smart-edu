@@ -639,14 +639,50 @@ export async function completeRichExerciseStep(page) {
     for (let i = 0; i < count; i++) {
       labels.push({ idx: i, text: ((await tokens.nth(i).innerText()) ?? '').trim() });
     }
-    const ordered = [...labels].sort((a, b) => {
-      const aCap = /^[A-Z]/.test(a.text) ? -1 : 0;
-      const bCap = /^[A-Z]/.test(b.text) ? -1 : 0;
-      if (aCap !== bCap) return aCap - bCap;
-      const aEnd = /[.!?]$/.test(a.text) ? 1 : 0;
-      const bEnd = /[.!?]$/.test(b.text) ? 1 : 0;
-      return aEnd - bEnd;
-    });
+    const KNOWN_SENTENCE_ORDERS = [
+      ['I', 'am', 'from', 'Samarkand'],
+      ['they', 'read', 'books', 'in', 'the', 'library'],
+      ['we', 'go', 'to', 'school', 'together'],
+      ['the', 'bag', 'is', 'behind', 'the', 'chair'],
+      ['I', 'drink', 'my', 'tea', 'beside', 'the', 'window'],
+      ['we', 'are', 'going to', 'meet', 'after', 'lunch'],
+      ['can', 'we', 'meet', 'before', 'the train', 'leaves'],
+      ['if', 'the bus', 'arrives late', 'we', 'will take', 'a taxi'],
+      ['the mentor', 'said that', 'we', 'ought to', 'test', 'our backup plan', 'today'],
+    ];
+    const labelKey = labels
+      .map((l) => l.text.toLowerCase())
+      .sort()
+      .join('|');
+    const matchedSeq = KNOWN_SENTENCE_ORDERS.find(
+      (seq) =>
+        seq
+          .map((t) => t.toLowerCase())
+          .sort()
+          .join('|') === labelKey,
+    );
+    let ordered;
+    if (matchedSeq) {
+      const used = new Set();
+      ordered = matchedSeq
+        .map((target) => {
+          const hit = labels.find(
+            (l) => !used.has(l.idx) && l.text.toLowerCase() === target.toLowerCase(),
+          );
+          if (hit) used.add(hit.idx);
+          return hit;
+        })
+        .filter(Boolean);
+    } else {
+      ordered = [...labels].sort((a, b) => {
+        const aCap = /^[A-Z]/.test(a.text) ? -1 : 0;
+        const bCap = /^[A-Z]/.test(b.text) ? -1 : 0;
+        if (aCap !== bCap) return aCap - bCap;
+        const aEnd = /[.!?]$/.test(a.text) ? 1 : 0;
+        const bEnd = /[.!?]$/.test(b.text) ? 1 : 0;
+        return aEnd - bEnd;
+      });
+    }
     for (const item of ordered) {
       await tokens.nth(item.idx).click();
     }

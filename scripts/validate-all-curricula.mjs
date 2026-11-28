@@ -83,7 +83,7 @@ if (errors.length === 0) {
   const byCourse = new Map();
   const forbiddenTypoRe = /tuxtach|\bchumchu\b|\b62\s*=\s*36\b/i;
   const logicRuleSpoilerRe = /(har safar \d+ qo[‘']shilsa|keyingi farq \d+|ikki baravar oshadi|qonuniyat ketma-ket|farqlar har safar|kvadratlar ketma-ketligi)/i;
-  const uzbekMarkerRe = /\b(va|uchun|bilan|qoida|qoidasi|dars|mashq|savol|savoli|javob|agar|hamda|yoki|bo‘yicha|qanday|to‘g‘ri|shakli|zamon|gap|mavzu|vazifa|maqsad|sinov|sinovi|bo‘lim|modul|o‘zgarish|sayohat|hikoya|qaror|tushunish|muhokama|tinglang|tinglash|o‘qing|o‘qish|tanlang|tanlash|asosiy|tushuncha|iboralarni|eslab|kun|vaqt|vaqtiga|vaqtini|salomlashish|suhbat|suhbati|suhbatni|kartochkalari|namunasini|namunasi|kundalik|hayot|misol|misoli|misolni|joylashuv|yakuni|yakuniy|yakunlash|matn|matndagi|yozma|nutq|ibora|so‘z|fe’l|olmosh|artikl|predlog|predlogi|bog‘lovchi|tartib|jadval|xona|xonadagi|narx|narxi|xarid|reja|e’lon|vokzal|aeroport|mehmonxona|muzey|jamoa|tavsiya|natija|sabab|holat|shart|kerak|mumkin|bo‘ladi|ishlatiladi|anglatadi|bildiradi|ifodalaydi|ko‘rsatadi|berilgan|tuziladi|mos|aniq|aniqlang|qadamli|tanishtiruv|formulasi|maktabdagi|odatlar|grammatika|grammatik|buyumlarni|topamiz|avtobus|xatoni|tuzatish|bilimingizni|tekshiring|qisqa|xabar|xabari|tuzilishi|uchrashuv|yozish|yozuv|tayyorgarlik|rahmat|degani|usul|usuli|soat|chorak|yarim|kechqurun|yashil|orqasida|chegirma|qabulxona|tasdiqlaydi)\b|[‘’]|o‘|g‘/i;
+  const uzbekMarkerRe = /\b(va|uchun|bilan|qoida|qoidasi|dars|mashq|savol|savoli|javob|agar|hamda|yoki|bo‘yicha|qanday|to‘g‘ri|shakli|zamon|gap|mavzu|vazifa|maqsad|sinov|sinovi|bo‘lim|modul|o‘zgarish|sayohat|hikoya|qaror|tushunish|muhokama|tinglang|tinglash|o‘qing|o‘qish|tanlang|tanlash|asosiy|tushuncha|iboralarni|eslab|kun|vaqt|vaqtiga|vaqtini|salomlashish|suhbat|suhbati|suhbatni|kartochkalari|namunasini|namunasi|kundalik|hayot|misol|misoli|misolni|joylashuv|yakuni|yakuniy|yakunlash|matn|matndagi|yozma|nutq|ibora|so‘z|fe’l|olmosh|artikl|predlog|predlogi|bog‘lovchi|tartib|jadval|xona|xonadagi|narx|narxi|xarid|reja|e’lon|vokzal|aeroport|mehmonxona|muzey|jamoa|tavsiya|natija|sabab|holat|shart|kerak|mumkin|bo‘ladi|ishlatiladi|anglatadi|bildiradi|ifodalaydi|ko‘rsatadi|berilgan|tuziladi|mos|aniq|aniqlang|qadamli|tanishtiruv|formulasi|maktabdagi|odatlar|grammatika|grammatik|buyumlarni|topamiz|avtobus|xatoni|tuzatish|bilimingizni|tekshiring|qisqa|xabar|xabari|tuzilishi|uchrashuv|yozish|yozuv|tayyorgarlik|rahmat|degani|usul|usuli|soat|chorak|yarim|kechqurun|yashil|orqasida|chegirma|qabulxona|tasdiqlaydi|davomiy|uzilish|maslahat|tinglovchi|qismi)\b|[‘’]|o‘|g‘/i;
 
   for (const lesson of allCanonLessons) {
     const lessonBlob = JSON.stringify(lesson);
@@ -129,13 +129,20 @@ if (errors.length === 0) {
     );
   }
 
-  // 3. B1 Uzbek prose check (ERR-ENG-04)
+  // 3. B1 Uzbek prose check (ERR-ENG-04) — including step.highlightNotes
   for (const lesson of engB1.lessons) {
     check(uzbekMarkerRe.test(lesson.title ?? ''), `B1 lesson ${lesson.id} title is not localized to Uzbek: ${lesson.title}`);
     check(uzbekMarkerRe.test(lesson.summary ?? ''), `B1 lesson ${lesson.id} summary is not localized to Uzbek`);
     for (const step of lesson.steps ?? []) {
       check(uzbekMarkerRe.test(step.title ?? ''), `B1 step ${lesson.id}.${step.id} title is not localized to Uzbek: ${step.title}`);
       check(uzbekMarkerRe.test(step.content ?? ''), `B1 step ${lesson.id}.${step.id} content is not localized to Uzbek`);
+      for (const note of step.highlightNotes ?? []) {
+        const prefix = note.split(':')[0] ?? note;
+        check(
+          uzbekMarkerRe.test(prefix),
+          `B1 step ${lesson.id}.${step.id} highlightNote label is not localized to Uzbek: ${note}`,
+        );
+      }
       if (step.interactiveQuestion) {
         check(
           uzbekMarkerRe.test(step.interactiveQuestion.explanation ?? ''),
@@ -148,16 +155,126 @@ if (errors.length === 0) {
     }
   }
 
+  // 3b. Cross-step anti-spoiler checks on A1 lessons (ERR-ENG-06)
+  for (const lesson of engA1.lessons) {
+    const notesText = (lesson.steps ?? [])
+      .flatMap((s) => s.highlightNotes ?? [])
+      .join(' ')
+      .toLowerCase();
+    const transcriptsText = (lesson.steps ?? [])
+      .map((s) => s.media?.transcript ?? '')
+      .filter(Boolean)
+      .join(' ')
+      .toLowerCase();
+    const allQs = [
+      ...(lesson.steps ?? []).map((s) => s.interactiveQuestion).filter(Boolean),
+      lesson.reinforcementExercise,
+      lesson.alternateExercise,
+    ].filter(Boolean);
+    for (const q of allQs) {
+      if (q.questionType === 'sentence_order' && Array.isArray(q.orderedTokens) && q.orderedTokens.length >= 4) {
+        const contentTokens = q.orderedTokens
+          .map((t) => t.toLowerCase().replace(/[^a-z']/g, ''))
+          .filter((t) => t.length >= 4);
+        const hits = contentTokens.filter((t) => notesText.includes(t));
+        check(
+          hits.length < contentTokens.length,
+          `A1 lesson ${lesson.id} highlightNotes leak all content tokens (${hits.join(', ')}) of ${q.id}`,
+        );
+      }
+      if (q.questionType === 'conversation_completion' && transcriptsText.length > 0) {
+        const correctOpt = (q.options?.[q.correctIndex ?? 0] ?? '').toLowerCase();
+        check(
+          !correctOpt.includes('green tea') || !transcriptsText.includes('green tea'),
+          `A1 lesson ${lesson.id} (${q.id}) echoes Step 1 green-tea audio transcript in conversation_completion`,
+        );
+      }
+    }
+  }
+
   // 4. Verify verify-english-media.py has zero A1 spoiler-gate bypasses
   const verifyPy = fs.readFileSync(path.join(rootDir, 'scripts/verify-english-media.py'), 'utf8');
   check(!/if\s+lvl\s*!=\s*['"]a1['"]\s*:/m.test(verifyPy), 'scripts/verify-english-media.py still contains if lvl != "a1": bypass');
 
-  // 5. Verify Mobile lessons_data.dart permutes all seedLessons (including a1LessonsData, Math, IT, Logic, starterLessons)
+  // 5. Verify Mobile lessons_data.dart + starter_lessons_data.dart permute all seedLessons, preserve pedagogy17,
+  //    and contain all Math/IT/Logic canonical titles & question stems
   const dartLessonsSrc = fs.readFileSync(path.join(rootDir, 'mobile/lib/data/datasources/lessons_data.dart'), 'utf8');
+  const dartStarterSrc = fs.readFileSync(path.join(rootDir, 'mobile/lib/data/datasources/starter_lessons_data.dart'), 'utf8');
+  const combinedDartNonEng = `${dartLessonsSrc}\n${dartStarterSrc}`;
   check(
     /_rawSeedLessons\.map\(\s*\(id,\s*lesson\)\s*=>\s*MapEntry\(id,\s*_permuteLessonQuestions\(lesson\)\)/m.test(dartLessonsSrc),
     'mobile/lib/data/datasources/lessons_data.dart does not permute all _rawSeedLessons entries',
   );
+  check(
+    /pedagogy17:\s*lesson\.pedagogy17/.test(dartLessonsSrc),
+    'mobile/lib/data/datasources/lessons_data.dart _permuteLessonQuestions drops pedagogy17',
+  );
+  for (const doc of [mathDoc, itDoc, logicDoc]) {
+    for (const lesson of doc.lessons ?? []) {
+      check(
+        combinedDartNonEng.includes(`'${lesson.id}'`) || combinedDartNonEng.includes(`"${lesson.id}"`),
+        `Mobile Dart missing canonical lesson '${lesson.id}'`,
+      );
+      check(
+        combinedDartNonEng.includes(lesson.title),
+        `Mobile Dart title drift on lesson '${lesson.id}'`,
+      );
+      const lQs = [
+        ...(lesson.steps ?? []).map((s) => s.interactiveQuestion).filter(Boolean),
+        lesson.reinforcementExercise,
+        lesson.alternateExercise,
+      ].filter(Boolean);
+      for (const q of lQs) {
+        check(
+          combinedDartNonEng.includes(`'${q.id}'`) || combinedDartNonEng.includes(`"${q.id}"`),
+          `Mobile Dart missing canonical question '${q.id}' in '${lesson.id}'`,
+        );
+      }
+    }
+  }
+
+  // 5b. Verify W2-B1 SQL migration 20261130000100 matches FNV-1a-permuted Canonical JSONs 1:1 (41 lessons)
+  const w2b1Sql = fs.readFileSync(
+    path.join(rootDir, 'supabase/migrations/20261130000100_w2_b1_curriculum_sync_and_english_integrity.sql'),
+    'utf8',
+  );
+  const sqlCanonicalLessons = [
+    ...engA1.lessons,
+    ...engA2.lessons,
+    ...engB1.lessons,
+    ...(itDoc.lessons ?? []),
+    ...(logicDoc.lessons ?? []),
+  ];
+  check(sqlCanonicalLessons.length === 41, `Expected 41 SQL-synced canonical lessons, got ${sqlCanonicalLessons.length}`);
+  for (const lesson of sqlCanonicalLessons) {
+    const permutedSteps = (lesson.steps ?? []).map((s) => {
+      if (!s.interactiveQuestion) return s;
+      const q = s.interactiveQuestion;
+      const perm = permuteOptions(q.id, q.options, q.correctIndex);
+      return Array.isArray(q.options) && q.options.length >= 2 && typeof q.correctIndex === 'number'
+        ? { ...s, interactiveQuestion: { ...q, options: perm.options, correctIndex: perm.correctIndex } }
+        : s;
+    });
+    const reinf = lesson.reinforcementExercise;
+    const permReinf =
+      reinf && Array.isArray(reinf.options) && reinf.options.length >= 2 && typeof reinf.correctIndex === 'number'
+        ? { ...reinf, ...permuteOptions(reinf.id, reinf.options, reinf.correctIndex) }
+        : reinf;
+    const expectedStepsSql = `'${JSON.stringify(permutedSteps).replace(/'/g, "''")}'::jsonb`;
+    const expectedReinfSql = `'${JSON.stringify(permReinf).replace(/'/g, "''")}'::jsonb`;
+    check(
+      w2b1Sql.includes(`('${lesson.id}', '${lesson.courseId}', '${lesson.skillId}'`),
+      `W2-B1 SQL migration missing lesson row '${lesson.id}'`,
+    );
+    check(
+      w2b1Sql.includes(expectedStepsSql),
+      `W2-B1 SQL migration steps JSONB drift from FNV-1a-permuted canonical JSON on '${lesson.id}'`,
+    );
+    check(
+      w2b1Sql.includes(expectedReinfSql),
+      `W2-B1 SQL migration reinforcement_exercise JSONB drift from FNV-1a-permuted canonical JSON on '${lesson.id}'`,
+    );
+  }
 
   // 6. Verify supabase/seed/seed.sql has zero Audio context inline listening mocks and <=40% Option-A share
   const seedSql = fs.readFileSync(path.join(rootDir, 'supabase/seed/seed.sql'), 'utf8');

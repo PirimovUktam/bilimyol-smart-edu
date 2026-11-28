@@ -1659,18 +1659,18 @@
         ],
         "grammarNote": {
           "rule": "Subject + Verb + Object + Place/Time (SVO)",
-          "simpleExplanationUz": "Ingliz gapining qat’iy tartibi: 1) Kim? (They), 2) Nima qiladi? (read), 3) Nimani? (books), 4) Qayerda? (in the library).",
-          "simpleExplanationRu": "Строгий порядок слов: 1) Кто? (They), 2) Что делает? (read), 3) Что? (books), 4) Где? (in the library).",
+          "simpleExplanationUz": "Ingliz gapining qat’iy tartibi: 1) Kim? (Students), 2) Nima qiladi? (write), 3) Nimani? (notes), 4) Qayerda? (in the classroom).",
+          "simpleExplanationRu": "Строгий порядок слов: 1) Кто? (Students), 2) Что делают? (write), 3) Что? (notes), 4) Где? (in the classroom).",
           "structure": "Subject + Verb(+s) + Object + Place",
           "positiveExamples": [
             "Students write notes in the classroom.",
             "We open our notebooks at nine."
           ],
           "negativeExamples": [
-            "They in the library books read. (Uzbek SOV interference)"
+            "Students in the classroom notes write. (Uzbek SOV interference)"
           ],
           "questions": [
-            "Do they read books in the library?"
+            "Do students write notes in the classroom?"
           ],
           "commonMistakes": [
             "O‘zbekcha tartibda fe’lni gap oxiriga surish yoki 'he/she' bilan '-s/-es' tushirib qoldirish."
@@ -1695,8 +1695,8 @@
         "listeningRef": "media_eng_a1_m2_notebook",
         "readingRef": "lesson_eng_a1_m2_sb_visual",
         "speakingTask": {
-          "uz": "Tuzilgan «They read books in the library.» gapini urg‘u bilan ayting.",
-          "ru": "Прочитайте вслух собранное предложение «They read books in the library.»."
+          "uz": "O‘rganilgan SVO qolipida «Students write notes in the classroom.» gapini urg‘u bilan ayting.",
+          "ru": "Прочитайте вслух предложение «Students write notes in the classroom.» в порядке SVO."
         },
         "writingTask": {
           "uz": "Sinfdagi bir odat haqida SVO tartibida 1 ta gap yozing.",
@@ -1723,10 +1723,16 @@
           "content": "O‘zbek tilida fe’l gap oxirida keladi («O‘quvchilar sinfda qaydlar yozadi»). Ingliz tilida esa fe’l egadan darhol keyin turadi: Ega + Fe’l + To‘ldiruvchi + O‘rin/Vaqt («Students write notes in the classroom.»).",
           "contentRu": "В узбекском языке глагол стоит в конце, а в английском сказуемое ставится сразу за подлежащим: Subject + Verb + Object + Place («Students write notes in the classroom.»).",
           "highlightNotes": [
-            "1. Ega (Subject): They",
-            "2. Fe’l (Verb): read",
-            "3. Nima? (Object): books",
-            "4. Qayerda? (Place): in the library."
+            "1. Ega (Subject): Students",
+            "2. Fe’l (Verb): write",
+            "3. Nima? (Object): notes",
+            "4. Qayerda? (Place): in the classroom."
+          ],
+          "highlightNotesRu": [
+            "1. Подлежащее (Subject): Students",
+            "2. Глагол (Verb): write",
+            "3. Что? (Object): notes",
+            "4. Где? (Place): in the classroom."
           ]
         },
         {
@@ -4476,8 +4482,8 @@
           "ru": "Потренируйтесь вслух заказывать чай и сэндвич в кафе."
         },
         "writingTask": {
-          "uz": "«A cup of green tea, please.» iborasini yozing.",
-          "ru": "Запишите фразу заказа: «A cup of green tea, please.»."
+          "uz": "«One apple juice, please.» iborasini yozing.",
+          "ru": "Запишите вежливую фразу заказа: «One apple juice, please.»."
         },
         "knowledgeCheck": "q_eng_a1_exit_listen",
         "finalQuiz": "q_eng_a1_exit_read",
@@ -4693,31 +4699,31 @@
         "questionType": "conversation_completion",
         "evaluationMode": "deterministic",
         "dialogueContext": [
-          "Waiter: «Good afternoon! What would you like?»",
-          "Laylo: «___»"
+          "Seller: «Good morning! Can I help you?»",
+          "Anvar: «___»"
         ],
-        "text": "Laylo kafeda odob bilan choy va sendvichni qanday buyurtma qiladi?",
-        "textRu": "Как Лейла вежливо закажет чай и сэндвич в кафе?",
+        "text": "Anvar maktab oshxonasida odob bilan olma sharbati va bulochkani qanday buyurtma qiladi?",
+        "textRu": "Как Анвар вежливо закажет яблочный сок и булочку в школьном буфете?",
         "options": [
-          "A cup of green tea and a sandwich, please.",
-          "Give me tea now! Goodbye.",
-          "What's your sandwich name?"
+          "One apple juice and a roll, please.",
+          "Give me juice now! Goodbye.",
+          "What's your apple name?"
         ],
         "correctIndex": 0,
         "mistakeFeedbackByOption": {
-          "Give me tea now! Goodbye.": {
+          "Give me juice now! Goodbye.": {
             "uz": "Buyurtma berishda «please» (iltimos) ishlatish odobli; «Goodbye» esa ketayotganda aytiladi.",
             "ru": "При заказе вежливо использовать «please», а «Goodbye» говорят при уходе."
           },
-          "What's your sandwich name?": {
+          "What's your apple name?": {
             "uz": "«What's your name?» faqat odamning ismini so‘rashda ishlatiladi.",
             "ru": "Фраза «What's your name?» используется только при знакомстве с людьми."
           }
         },
-        "explanation": "«A cup of green tea and a sandwich, please.» — A1 darajasidagi eng tabiiy va xushmuomala buyurtma.",
-        "explanationRu": "«A cup of green tea and a sandwich, please.» — естественный вежливый заказ уровня A1.",
-        "wrongFeedback": "Kafeda buyurtma berishda xushmuomala iltimos shaklidan foydalanilgan javobni tanlang.",
-        "wrongFeedbackRu": "Выберите вежливую реплику заказа в кафе."
+        "explanation": "«One apple juice and a roll, please.» — A1 darajasidagi tabiiy va xushmuomala buyurtma.",
+        "explanationRu": "«One apple juice and a roll, please.» — естественный вежливый заказ уровня A1.",
+        "wrongFeedback": "Oshxonada buyurtma berishda xushmuomala iltimos shaklidan foydalanilgan javobni tanlang.",
+        "wrongFeedbackRu": "Выберите вежливую реплику заказа в буфете."
       },
       "alternateExercise": {
         "id": "q_eng_a1_exit_alt",

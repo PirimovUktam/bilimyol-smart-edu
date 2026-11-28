@@ -1,3 +1,5 @@
+import 'dart:io';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -6,6 +8,7 @@ import 'package:bilimyol_mobile/app/providers.dart';
 import 'package:bilimyol_mobile/core/audio/lesson_audio_controller.dart';
 import 'package:bilimyol_mobile/data/datasources/lessons_data.dart';
 import 'package:bilimyol_mobile/data/datasources/questions_data.dart';
+import 'package:bilimyol_mobile/data/repositories/supabase_course_repository.dart';
 import 'package:bilimyol_mobile/domain/entities/learning_path_node.dart';
 import 'package:bilimyol_mobile/domain/entities/lesson.dart';
 import 'package:bilimyol_mobile/domain/entities/lesson_media.dart';
@@ -302,7 +305,7 @@ void main() {
     });
 
     testWidgets('FIX-P1-20b: FlashcardDeckWidget hides English pronunciation audio before reveal in Uz->En mode, B1 lessons have Uzbek prose, and multi-sentence answers match', (tester) async {
-      // B1 Uzbek prose check
+      // B1 Uzbek prose check (including step.highlightNotes)
       final b1Lessons = seedLessons.values.where((l) => l.cefrLevel == 'B1').toList();
       expect(b1Lessons.length, 8);
       for (final lesson in b1Lessons) {
@@ -313,7 +316,77 @@ void main() {
           isFalse,
           reason: '${lesson.id} title still in English: ${lesson.title}',
         );
+        for (final step in lesson.steps) {
+          for (final note in step.highlightNotes ?? const <String>[]) {
+            expect(
+              RegExp(
+                r'^(Result now|Unfinished check|Finished past time|Condition \(Present Simple\)|Result \(will|Single connector|Background \+ interruption|Person:|Place of action|Advice vs urgency|Listener rule|Backshift):',
+              ).hasMatch(note),
+              isFalse,
+              reason: '${lesson.id}.${step.id} highlightNote still in English: $note',
+            );
+          }
+        }
       }
+
+      // A1 cross-step anti-spoilers + A2 On Sunday see grandma variant
+      final a1SbNotes = (seedLessons['lesson_eng_a1_m2_sentence_builder']!
+                  .steps
+                  .first
+                  .highlightNotes ??
+              const <String>[])
+          .join(' ');
+      expect(a1SbNotes.contains('in the library'), isFalse);
+      final a1ExitReinf = seedLessons['lesson_eng_a1_exit']!.reinforcementExercise;
+      expect(a1ExitReinf.options.join(' ').contains('green tea'), isFalse);
+      expect(
+        a1ExitReinf.options[a1ExitReinf.correctIndex],
+        'One apple juice and a roll, please.',
+      );
+      final a2PlanText = seedLessons['lesson_eng_a2_m3_plans']!
+          .steps
+          .where((s) => s.interactiveQuestion?.id == 'q_eng_a2_m3_plan_text')
+          .first
+          .interactiveQuestion!;
+      expect(
+        a2PlanText.isTextAnswerCorrect("On Sunday I'm going to see my grandma."),
+        isTrue,
+      );
+
+      // SupabaseCourseRepository live placement projection & mapper preserve media/cefrLevel/textRu
+      final repoQuestion = SupabaseCourseRepository.questionFromRow({
+        'id': 'q_eng_place_listening_a1',
+        'course_id': 'course_eng_01',
+        'skill_id': 'skill_eng_listening',
+        'skill_domain': 'listening',
+        'cefr_level': 'A1',
+        'topic': 'Listening placement',
+        'is_placement': true,
+        'text': 'Tinglang va javobni tanlang:',
+        'text_ru': 'Прослушайте и выберите ответ:',
+        'options': ['08:15', '08:30', '09:00', '09:15'],
+        'difficulty': 'easy',
+        'media': {
+          'id': 'media_place_a1',
+          'kind': 'audio',
+          'language': 'en',
+          'source': '/lesson-media/english/placement/q_eng_place_listening_a1.wav',
+          'title': 'Placement A1',
+          'transcript': 'Receptionist: Our morning English class starts at quarter past nine.',
+          'durationSeconds': 6.919,
+          'reviewStatus': 'approved',
+        },
+      });
+      expect(repoQuestion.cefrLevel, 'A1');
+      expect(repoQuestion.textRu, 'Прослушайте и выберите ответ:');
+      expect(repoQuestion.isPlacement, isTrue);
+      expect(repoQuestion.media?.isApproved, isTrue);
+      final repoDartSrc = File(
+        'lib/data/repositories/supabase_course_repository.dart',
+      ).readAsStringSync();
+      expect(repoDartSrc.contains('cefr_level'), isTrue);
+      expect(repoDartSrc.contains('text_ru'), isTrue);
+      expect(repoDartSrc.contains('media,'), isTrue);
 
       // Multi-sentence normalization & acceptedAnswers
       expect(normalizeTextAnswer("I'm Sam. Nice to meet you!"), "i'm sam nice to meet you");
@@ -370,6 +443,37 @@ void main() {
       await tester.tap(find.text('Javobni ko‘rish'));
       await tester.pumpAndSettle();
       expect(find.byIcon(Icons.volume_up_rounded), findsOneWidget);
+
+      // Unrevealed Image -> Word mode with null alt must NOT leak card.front via fallback text!
+      const noAltCards = [
+        LessonFlashcard(
+          id: 'fc_w2b1_no_alt',
+          front: 'ItinerarySecretWord',
+          backUz: 'Yo‘nalish rejasi',
+          backRu: 'Маршрут поездки',
+          example: 'Check your itinerary.',
+        ),
+      ];
+      await tester.pumpWidget(
+        const ProviderScope(
+          key: ValueKey('no_alt_scope'),
+          child: MaterialApp(
+            home: Scaffold(
+              body: SingleChildScrollView(
+                child: FlashcardDeckWidget(
+                  flashcards: noAltCards,
+                  courseId: 'course_eng_01',
+                  uiLocale: 'uz',
+                ),
+              ),
+            ),
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Image → Word'));
+      await tester.pumpAndSettle();
+      expect(find.textContaining('ItinerarySecretWord'), findsNothing);
     });
   });
 }

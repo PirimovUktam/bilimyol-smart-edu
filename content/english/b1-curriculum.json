@@ -334,9 +334,14 @@
           "content": "Qachon sodir bo‘lganidan ko‘ra hozirgi natija muhim bo‘lsa, Present Perfect (have/has + V3) tanlanadi. Tasdiq gaplarda 'already', so‘roq va inkor gaplar oxirida 'yet' ishlatiladi. 'yesterday' yoki 'two days ago' kabi tugallangan vaqt tilga olinishi bilan darhol Past Simple ga o‘ting — o‘zbekchada ikkalasi o‘xshash tarjima qilinsa ham, aniq vaqt ko‘rsatkichi Present Perfect bilan kelmaydi.",
           "contentRu": "Выбирайте Present Perfect (have/has + V3), когда важно состояние и результат сейчас, а не точная дата в прошлом. Используйте 'already' в утверждениях и 'yet' в вопросах и отрицаниях. Как только вы называете завершённое время ('yesterday', 'two days ago'), переходите на Past Simple, хотя в русском оба варианта звучат как прошедшее время.",
           "highlightNotes": [
-            "Result now: I have already checked in online.",
-            "Unfinished check: The confirmation email hasn't arrived yet.",
-            "Finished past time: I booked the room two days ago."
+            "Hozirgi natija (Present Perfect): I have already checked in online.",
+            "Tugallanmagan holat (yet bilan): The confirmation email hasn't arrived yet.",
+            "Aniq o‘tgan vaqt (Past Simple): I booked the room two days ago."
+          ],
+          "highlightNotesRu": [
+            "Результат сейчас (Present Perfect): I have already checked in online.",
+            "Ещё не свершилось (с yet): The confirmation email hasn't arrived yet.",
+            "Завершённое прошлое (Past Simple): I booked the room two days ago."
           ]
         },
         {
@@ -1021,9 +1026,14 @@
           "content": "Real muammo topshirish muddatiga xavf solganda, First Conditional shartni ('If + Present Simple') va harakat rejasini ('will + V1') bog‘laydi. O‘zbek tilida shart kelasi ma’noda tarjima qilinsa-da, 'if' qismida hech qachon 'will' ishlatmang. Sabab oldidan 'because' yoki 'since', natija oldidan esa 'so' qo‘llanadi — ikkalasi bitta gapda yonma-yon kelmaydi.",
           "contentRu": "Для реальных условий будущего используйте First Conditional: после 'if' ставится Present Simple (без 'will'), а в основной части — 'will + V1'. Слова 'because' и 'since' вводят причину, а 'so' — результат; в одном английском предложении их не совмещают.",
           "highlightNotes": [
-            "Condition (Present Simple): If the portal doesn't work by 3:00,",
-            "Result (will + V1): we will email the PDF directly.",
-            "Single connector: Because the server crashed, we exported a backup."
+            "Shart qismi (Present Simple, 'will'siz): If the portal doesn't work by 3:00,",
+            "Natija qismi (will + V1): we will email the PDF directly.",
+            "Bitta sabab bog‘lovchisi: Because the server crashed, we exported a backup."
+          ],
+          "highlightNotesRu": [
+            "Условие (Present Simple, без 'will'): If the portal doesn't work by 3:00,",
+            "Результат (will + V1): we will email the PDF directly.",
+            "Один союз причины: Because the server crashed, we exported a backup."
           ]
         },
         {
@@ -1481,9 +1491,9 @@
           "If the bus arrives late, we will take a taxi."
         ],
         "explanation": "Avval shart ergash gapi («if the bus arrives late»), undan keyin esa kelajak natija («we will take a taxi») joylashtiriladi.",
-        "explanationRu": "Сначала ставится условие с запятой, затем результат с модальным глаголом будущего действия.",
-        "wrongFeedback": "Avval shart ergash gapini vergul bilan yakunlang, so‘ng ega va kelajak harakat qismini joylashtiring.",
-        "wrongFeedbackRu": "Сначала соберите условную часть с запятой на конце, затем подлежащее и основное действие."
+        "explanationRu": "Сначала ставится условная часть («if the bus arrives late»), затем результат с модальным глаголом будущего действия.",
+        "wrongFeedback": "Avval shart bog‘lovchisi bilan boshlanadigan ergash gapni, so‘ng ega va kelajak harakat qismini joylashtiring.",
+        "wrongFeedbackRu": "Сначала соберите условную часть в настоящем времени, затем подлежащее и основное действие в будущем."
       },
       "alternateExercise": {
         "id": "q_eng_b1_u2_cp_alt_text",
@@ -1736,9 +1746,14 @@
           "content": "Hikoyani Past Continuous ('was/were + V-ing') bilan davomiy vaziyatni tasvirlashdan boshlang, kutilmagan voqeani esa Past Simple da kiriting. Qo‘shimcha ma’lumotni 'who' (shaxs), 'which' (buyum) va 'where' (harakat joyi) bilan bog‘lang. 'who' yoki 'which' dan keyin hech qachon ortiqcha 'he/she/it' olmoshini qaytarmang.",
           "contentRu": "Начинайте рассказ с длительного фона в Past Continuous ('was/were + V-ing'), а внезапное событие подавайте в Past Simple. Уточняйте детали через 'who' (люди), 'which' (предметы) и 'where' (место действия), но не ставьте лишнее местоимение после 'who/which'.",
           "highlightNotes": [
-            "Background + interruption: While we were testing the prototype, a storm cut the power.",
-            "Person: a student who sat beside us (NOT who he sat)",
-            "Place of action: the workshop where we built it"
+            "Davomiy fon + uzilish: While we were testing the prototype, a storm cut the power.",
+            "Shaxs uchun 'who': a student who sat beside us ('who he sat' EMAS)",
+            "Harakat joyi uchun 'where': the workshop where we built it"
+          ],
+          "highlightNotesRu": [
+            "Фон + прерывание: While we were testing the prototype, a storm cut the power.",
+            "О человеке с 'who': a student who sat beside us (НЕ 'who he sat')",
+            "О месте действия с 'where': the workshop where we built it"
           ]
         },
         {
@@ -2422,9 +2437,14 @@
           "content": "Muvozanatli tavsiya uchun 'should' yoki 'ought to', kechiktirib bo‘lmaydigan qat’iy vazifa uchun esa 'must' tanlanadi. E’tibor bering: 'should' va 'must' fe’lga 'to' yuklamasisiz bog‘lanadi, 'ought to' esa 'to' bilan keladi. Birovning qarorini yetkazganda ('said / told us') 'will -> would', 'can -> could' tarzida zamon moslashtiriladi hamda 'told' tinglovchini talab qiladi ('told us'), 'said' esa talab qilmaydi ('said that').",
           "contentRu": "Используйте 'should' или 'ought to' для рекомендаций и 'must' для срочных правил. После 'should/must' частица 'to' не нужна, а в 'ought to' она обязательна. Передавая слова в прошлом ('said / told us'), сдвигайте 'will -> would', 'can -> could', 'am/is -> was' и помните: 'told us', но 'said that' (без 'me/us').",
           "highlightNotes": [
-            "Advice vs urgency: We ought to test on Saturday, and we must fix the bug first.",
-            "Listener rule: She told us that... / She said that... (NEVER said us)",
-            "Backshift: 'I can send it' -> She said that she could send it."
+            "Maslahat va qat’iy zarurat: We ought to test on Saturday, and we must fix the bug first.",
+            "Tinglovchi qoidasi: She told us that... / She said that... ('said us' EMAS)",
+            "Zamon surilishi: 'I can send it' -> She said that she could send it."
+          ],
+          "highlightNotesRu": [
+            "Совет и срочность: We ought to test on Saturday, and we must fix the bug first.",
+            "Правило адресата: She told us that... / She said that... (НЕ 'said us')",
+            "Сдвиг времени: 'I can send it' -> She said that she could send it."
           ]
         },
         {

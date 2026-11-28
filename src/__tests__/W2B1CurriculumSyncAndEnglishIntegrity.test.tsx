@@ -208,13 +208,26 @@ describe('W2-B1 — Curriculum 1:1 Sync, Reading Context, Listening/Logic Integr
   });
 
   it('FIX-P1-20: localizes all 8 B1 lessons to Uzbek, gates sampleResponse until submit, normalizes sentence_order & multi-sentence free-text, and hides Uz->En front audio', async () => {
-    // 1. B1 Uzbek prose localization
+    // 1. B1 Uzbek prose localization (including step.highlightNotes)
     const b1Lessons = Object.values(SEED_LESSONS).filter((l) => l.cefrLevel === 'B1');
     expect(b1Lessons).toHaveLength(8);
     for (const lesson of b1Lessons) {
       expect(lesson.title).not.toMatch(/^(Travel Logistics|Unit \d Checkpoint|Work, Study|Sequential Storytelling|Discussions, Advice|B1 Integrated)/);
       expect(lesson.summary).not.toMatch(/^(You learn how|Verify your|Read an official|Audit a museum|Complete the B1)/);
+      for (const step of lesson.steps) {
+        for (const note of step.highlightNotes ?? []) {
+          expect(note).not.toMatch(/^(Result now|Unfinished check|Finished past time|Condition \(Present Simple\)|Result \(will|Single connector|Background \+ interruption|Person:|Place of action|Advice vs urgency|Listener rule|Backshift):/);
+        }
+      }
     }
+
+    // 1b. A1 cross-step anti-spoilers (lesson_eng_a1_m2_sentence_builder & lesson_eng_a1_exit)
+    const a1SbNotes = (SEED_LESSONS.lesson_eng_a1_m2_sentence_builder.steps[0].highlightNotes ?? []).join(' ');
+    expect(a1SbNotes).not.toContain('in the library');
+    expect(a1SbNotes).toContain('Students');
+    const a1ExitReinf = SEED_LESSONS.lesson_eng_a1_exit.reinforcementExercise;
+    expect(a1ExitReinf.options.join(' ')).not.toContain('green tea');
+    expect(a1ExitReinf.options[a1ExitReinf.correctIndex!]).toBe('One apple juice and a roll, please.');
 
     // 2. sampleResponse gated until post-submit in ReinforcementModal
     const completeMock = vi.fn().mockResolvedValue({
@@ -304,6 +317,11 @@ describe('W2-B1 — Curriculum 1:1 Sync, Reading Context, Listening/Logic Integr
     )!.interactiveQuestion!;
     expect(matchesAcceptedAnswer("I've already downloaded my eticket", b1ExitText.acceptedAnswers)).toBe(true);
 
+    const a2PlanText = SEED_LESSONS.lesson_eng_a2_m3_plans.steps.find(
+      (s) => s.interactiveQuestion?.id === 'q_eng_a2_m3_plan_text',
+    )!.interactiveQuestion!;
+    expect(matchesAcceptedAnswer("On Sunday I'm going to see my grandma.", a2PlanText.acceptedAnswers)).toBe(true);
+
     // 5. FlashcardDeck Uz -> En hides front English audio before reveal, shows after reveal
     const cards = SEED_LESSONS.lesson_eng_starter.steps.find((s) => s.flashcards?.length)!.flashcards!;
     render(<FlashcardDeck cards={cards} />);
@@ -314,5 +332,13 @@ describe('W2-B1 — Curriculum 1:1 Sync, Reading Context, Listening/Logic Integr
 
     fireEvent.click(screen.getByRole('button', { name: /javobni ko‘rish/i }));
     expect(screen.getByRole('button', { name: /talaffuzni tinglash/i })).toBeInTheDocument();
+
+    // 6. SupabaseCourseRepository.getPlacementQuestions selects media, cefr_level, and text_ru for live listening placement
+    const repoSrc = fs.readFileSync(
+      path.join(process.cwd(), 'src/data/repositories/SupabaseCourseRepository.ts'),
+      'utf8',
+    );
+    expect(repoSrc).toMatch(/\.from\('learner_questions'\)[\s\S]{0,220}cefr_level[\s\S]{0,120}text_ru[\s\S]{0,120}media/);
+    expect(repoSrc).toContain('readApprovedLessonMedia(q.media)');
   });
 });

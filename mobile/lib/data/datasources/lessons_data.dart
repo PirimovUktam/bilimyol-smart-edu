@@ -56,6 +56,7 @@ Lesson _permuteLessonQuestions(Lesson lesson) {
     summaryRu: lesson.summaryRu,
     officialCefrDisclaimerUz: lesson.officialCefrDisclaimerUz,
     officialCefrDisclaimerRu: lesson.officialCefrDisclaimerRu,
+    pedagogy17: lesson.pedagogy17,
     steps: lesson.steps.map(_permuteStepQuestions).toList(growable: false),
     reinforcementExercise: _permuteQuestion(lesson.reinforcementExercise),
     alternateExercise: lesson.alternateExercise != null

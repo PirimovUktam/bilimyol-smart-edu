@@ -1,7 +1,8 @@
 import { ICourseRepository } from '@/domain/repositories/ICourseRepository';
 import { Course } from '@/domain/entities/Course';
 import { Skill } from '@/domain/entities/Skill';
-import { Question } from '@/domain/entities/Question';
+import { CefrLevelId, Question, QuestionType } from '@/domain/entities/Question';
+import { readApprovedLessonMedia } from '@/domain/entities/LessonMedia';
 import { SubjectType } from '@/core/types/common';
 import { isDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import { supabase, isSupabaseConfigured } from '@/core/config/supabase';
@@ -169,7 +170,9 @@ export class SupabaseCourseRepository implements ICourseRepository {
       await this.requireAuthenticatedUser();
       const { data, error } = await supabase
         .from('learner_questions')
-        .select('id, course_id, skill_id, text, context_snippet, options, difficulty, formula_latex, audio_sim_text, audio_sim_speaker')
+        .select(
+          'id, course_id, skill_id, skill_domain, cefr_level, topic, question_type, text, text_ru, context_snippet, options, media, difficulty, formula_latex, audio_sim_text, audio_sim_speaker, is_placement',
+        )
         .eq('course_id', courseId)
         .eq('is_placement', true);
 
@@ -180,11 +183,19 @@ export class SupabaseCourseRepository implements ICourseRepository {
         id: q.id,
         courseId: q.course_id,
         skillId: q.skill_id,
+        skillDomain: typeof q.skill_domain === 'string' && q.skill_domain ? q.skill_domain : undefined,
+        cefrLevel: typeof q.cefr_level === 'string' && q.cefr_level ? (q.cefr_level as CefrLevelId) : undefined,
+        topic: typeof q.topic === 'string' && q.topic ? q.topic : undefined,
+        questionType:
+          typeof q.question_type === 'string' && q.question_type ? (q.question_type as QuestionType) : undefined,
+        isPlacement: typeof q.is_placement === 'boolean' ? q.is_placement : true,
         text: q.text,
+        textRu: typeof q.text_ru === 'string' && q.text_ru ? q.text_ru : undefined,
         contextSnippet: q.context_snippet || undefined,
         options: Array.isArray(q.options) ? q.options : [],
         // The answer key is intentionally not exposed to the learner client.
         correctIndex: undefined,
+        media: readApprovedLessonMedia(q.media),
         difficulty: q.difficulty || 'medium',
         explanation: '',
         formulaLatex: q.formula_latex || undefined,

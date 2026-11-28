@@ -155,8 +155,32 @@ SELECT pg_temp.assert_w2b1(
       AND l.cefr_level = 'B1'
       AND l.title !~ '^(Travel Logistics|Unit \d Checkpoint|Work, Study|Sequential Storytelling|Discussions, Advice|B1 Integrated)'
       AND l.summary !~ '^(You learn how|Verify your|Read an official|Audit a museum|Complete the B1)'
+      AND l.steps::TEXT !~ '(Result now:|Unfinished check:|Finished past time:|Condition \(Present Simple\):|Background \+ interruption:|Advice vs urgency:|Listener rule:|Backshift:)'
   ),
-  'FIX-P1-20: all 8 B1 SQL lessons have Uzbek-localized title and summary'
+  'FIX-P1-20: all 8 B1 SQL lessons have Uzbek-localized title, summary, and step highlightNotes'
+);
+
+SELECT pg_temp.assert_w2b1(
+  (
+    SELECT (l.steps->0->'highlightNotes')::TEXT NOT LIKE '%in the library%'
+    FROM public.lessons l
+    WHERE l.id = 'lesson_eng_a1_m2_sentence_builder'
+  )
+  AND (
+    SELECT (l.reinforcement_exercise->>'options') NOT LIKE '%green tea%'
+    FROM public.lessons l
+    WHERE l.id = 'lesson_eng_a1_exit'
+  )
+  AND (
+    SELECT count(*)::INT = 3
+    FROM public.learner_questions lq
+    WHERE lq.id IN ('q_eng_place_listening_a1', 'q_eng_place_listening_a2', 'q_eng_place_listening_b1')
+      AND lq.media->>'kind' = 'audio'
+      AND lq.media->>'reviewStatus' = 'approved'
+      AND lq.cefr_level IN ('A1', 'A2', 'B1')
+      AND COALESCE(lq.text_ru, '') <> ''
+  ),
+  'FIX-P0-15 / FIX-P1-20: A1 cross-step spoilers eliminated in SQL and learner_questions exposes approved audio media, cefr_level, and text_ru on all 3 English listening placement items'
 );
 
 SELECT pg_temp.assert_w2b1(
@@ -240,6 +264,31 @@ BEGIN
   PERFORM pg_temp.assert_w2b1(
     (v_res->>'is_correct')::BOOLEAN = true,
     'FIX-P1-20: submit_answer_attempt accepts normalized syntactic chunks on q_eng_b1_exit_order'
+  );
+
+  -- Fronted "On Sunday ... see my grandma" on q_eng_a2_m3_plan_text
+  v_res := public.submit_answer_attempt(
+    auth.uid(), 'course_eng_01', 'skill_eng_grammar',
+    'lesson_eng_a2_m3_plans', 'q_eng_a2_m3_plan_text', 0,
+    'On Sunday I''m going to see my grandma.',
+    '21011111-1111-4111-8111-111111112105'
+  );
+  PERFORM pg_temp.assert_w2b1(
+    (v_res->>'is_correct')::BOOLEAN = true,
+    'FIX-P1-20: submit_answer_attempt accepts "On Sunday I''m going to see my grandma." on q_eng_a2_m3_plan_text'
+  );
+
+  -- 1:1 FNV-1a option permutation parity between Web/Mobile SEED_LESSONS and SQL public.lessons:
+  -- q_lesson_eng_starter_practice has FNV-1a target index 0 ("Nice to meet you.")
+  v_res := public.submit_answer_attempt(
+    auth.uid(), 'course_eng_01', 'skill_eng_vocab',
+    'reinf_lesson_lesson_eng_starter', 'q_lesson_eng_starter_practice', 0,
+    'Nice to meet you.',
+    '21011111-1111-4111-8111-111111112106'
+  );
+  PERFORM pg_temp.assert_w2b1(
+    (v_res->>'is_correct')::BOOLEAN = true,
+    'FIX-P0-10: SQL public.lessons option permutation matches Web/Mobile FNV-1a index 0 on q_lesson_eng_starter_practice'
   );
 END;
 $$;

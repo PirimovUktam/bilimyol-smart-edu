@@ -1648,10 +1648,16 @@
           "content": "Kecha bo‘lgan ish uchun Past Simple (visited, went) ishlatiladi. Savolda esa «Did» o‘tgan zamonni olgani uchun asosiy fe’l o‘zgarmaydi («Did you go?»). Dam olish rejasiga «am/is/are going to + fe’l», taklifga esa «Would you like to...?» — «I'd love to!» ishlatiladi.",
           "contentRu": "О вчерашних событиях говорят в Past Simple (visited, went), а в вопросе с «Did» глагол остаётся в начальной форме («Did you go?»). Для планов служит «am/is/are going to + глагол», для приглашения — «Would you like to...?».",
           "highlightNotes": [
-            "Past Simple: I went to the museum yesterday.",
-            "Question: Did you go to the park? (NOT Did you went)",
-            "Plan: I'm going to visit the science fair.",
-            "Invitation: Would you like to come? — I'd love to!"
+            "O‘tgan zamon (Past Simple): I went to the museum yesterday.",
+            "Savol shakli: Did you go to the park? ('Did you went' EMAS)",
+            "Kelajak reja: I'm going to visit the science fair.",
+            "Taklif va javob: Would you like to come? — I'd love to!"
+          ],
+          "highlightNotesRu": [
+            "Прошедшее время (Past Simple): I went to the museum yesterday.",
+            "Форма вопроса: Did you go to the park? (НЕ 'Did you went')",
+            "План на будущее: I'm going to visit the science fair.",
+            "Приглашение и ответ: Would you like to come? — I'd love to!"
           ]
         },
         {
@@ -1909,8 +1915,22 @@
               "On Sunday I am going to visit my grandmother",
               "On Sunday I'm going to visit my grandma",
               "On Sunday I am going to visit my grandma",
+              "On Sunday I'm going to visit grandma",
+              "On Sunday I am going to visit grandma",
+              "On Sunday I'm going to see my grandmother",
+              "On Sunday I am going to see my grandmother",
+              "On Sunday I'm going to see my grandma",
+              "On Sunday I am going to see my grandma",
+              "On Sunday I'm going to see grandma",
+              "On Sunday I am going to see grandma",
               "I'm going to visit my granny on Sunday",
-              "I am going to visit my granny on Sunday"
+              "I am going to visit my granny on Sunday",
+              "I'm going to see my granny on Sunday",
+              "I am going to see my granny on Sunday",
+              "On Sunday I'm going to visit my granny",
+              "On Sunday I am going to visit my granny",
+              "On Sunday I'm going to see my granny",
+              "On Sunday I am going to see my granny"
             ],
             "explanation": "Reja uchun «I'm / I am going to visit my grandmother on Sunday.» tuzilmasi ishlatiladi.",
             "explanationRu": "Для плана используется конструкция «I'm / I am going to visit my grandmother on Sunday.».",
@@ -2878,8 +2898,8 @@
             ],
             "explanation": "Savol modal «Can» bilan boshlanadi: Can + we + meet + before + the train + leaves?",
             "explanationRu": "Вопрос начинается с модального «Can»: Can + we + meet + before + the train + leaves?",
-            "wrongFeedback": "Savolni iltimos/imkoniyat bildiruvchi modal fe’l + ega + asosiy fe’l + bog‘lovchi va so‘roq belgisi bilan tugaydigan vaqt ergash gapi tartibida tuzing.",
-            "wrongFeedbackRu": "Начните вопрос с модального глагола вежливой просьбы, затем подлежащее + основной глагол + союз и придаточное времени со знаком вопроса в конце."
+            "wrongFeedback": "Savolni iltimos/imkoniyat bildiruvchi modal fe’l + ega + asosiy fe’l + vaqt bog‘lovchisi va ergash gap tartibida tuzing.",
+            "wrongFeedbackRu": "Начните вопрос с модального глагола вежливой просьбы, затем подлежащее + основной глагол + союз и придаточное времени."
           }
         }
       ],

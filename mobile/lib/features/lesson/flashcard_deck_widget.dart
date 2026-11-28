@@ -603,7 +603,12 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
         : hideFrontTextBeforeReveal
         ? '${card.front} — $meaning'
         : meaning;
-    final altText = card.localizedAlt(locale) ?? card.front;
+    final altText = card.localizedAlt(locale) ??
+        ((!_isRevealed && (isNativePrompt || hideFrontTextBeforeReveal))
+            ? (isRu
+                  ? 'Посмотрите на картинку и вспомните слово'
+                  : 'Rasmga qarab so‘zni toping')
+            : card.front);
 
     return EdTechReveal(
       index: 1,

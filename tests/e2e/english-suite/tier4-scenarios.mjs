@@ -574,7 +574,7 @@ export function registerTests() {
 
         // Step 5: B1 exit sentence_order (final step -> completion dialog)
         const orderGroup = main.getByRole('group', { name: /Gap tuzing|Sentence order/i });
-        for (const token of ['The mentor', 'said that', 'we ought', 'to test', 'our backup', 'plan today.']) {
+        for (const token of ['the mentor', 'said that', 'we', 'ought to', 'test', 'our backup plan', 'today']) {
           await orderGroup.locator(`[data-word-token="${token}"]`).click();
         }
         await main.getByRole('button', { name: /^TEKSHIRISH$/i }).click();

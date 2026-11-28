@@ -115,7 +115,10 @@ class SupabaseCourseRepository implements ICourseRepository {
       id: row['id'] as String,
       courseId: row['course_id'] as String,
       skillId: row['skill_id'] as String,
+      skillDomain: row['skill_domain'] as String? ?? row['skillDomain'] as String?,
       cefrLevel: row['cefr_level'] as String? ?? row['cefrLevel'] as String?,
+      topic: row['topic'] as String?,
+      isPlacement: row['is_placement'] as bool? ?? false,
       text: row['text'] as String? ?? '',
       textRu: row['text_ru'] as String? ?? row['textRu'] as String?,
       contextSnippet: row['context_snippet'] as String?,
@@ -201,8 +204,10 @@ class SupabaseCourseRepository implements ICourseRepository {
     final rows = await client
         .from('learner_questions')
         .select(
-          'id, course_id, skill_id, text, context_snippet, options, '
-          'difficulty, formula_latex, audio_sim_text, audio_sim_speaker',
+          'id, course_id, skill_id, skill_domain, cefr_level, topic, '
+          'question_type, text, text_ru, context_snippet, options, media, '
+          'difficulty, formula_latex, audio_sim_text, audio_sim_speaker, '
+          'is_placement',
         )
         .eq('course_id', courseId)
         .eq('is_placement', true)
