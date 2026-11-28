@@ -593,9 +593,14 @@ void main() {
       await tester.pumpAndSettle();
 
       // Step 2: listening MCQ (skill_eng_listening)
-      await tester.tap(find.text('20:30'));
+      final opt2030 = find.text('20:30');
+      await tester.ensureVisible(opt2030);
       await tester.pumpAndSettle();
-      await tester.tap(find.text('TEKSHIRISH'));
+      await tester.tap(opt2030);
+      await tester.pumpAndSettle();
+      final checkBtn2 = find.text('TEKSHIRISH');
+      await tester.ensureVisible(checkBtn2);
+      await tester.tap(checkBtn2);
       await tester.pumpAndSettle();
       await tester.pump(const Duration(seconds: 5));
       await tester.pumpAndSettle();
@@ -609,7 +614,7 @@ void main() {
       await tester.pumpAndSettle();
 
       // Step 4: sentenceOrder (skill_eng_grammar)
-      for (final token in ['I', 'drink', 'my', 'tea', 'beside', 'the', 'window.']) {
+      for (final token in ['I', 'drink', 'my', 'tea', 'beside', 'the', 'window']) {
         final chip = find.widgetWithText(ActionChip, token);
         await tester.ensureVisible(chip);
         await tester.tap(chip);
@@ -726,7 +731,7 @@ void main() {
       }
 
       // Single token -> partial hint
-      await tester.tap(find.widgetWithText(ActionChip, 'They'));
+      await tester.tap(find.widgetWithText(ActionChip, 'they'));
       await tester.pumpAndSettle();
       expect(find.text('Tozalash'), findsOneWidget);
       expect(tester.takeException(), isNull);
@@ -738,7 +743,7 @@ void main() {
       await tester.tap(find.text('Tozalash'));
       await tester.pumpAndSettle();
 
-      for (final token in ['They', 'read', 'books', 'in', 'the', 'library.']) {
+      for (final token in ['they', 'read', 'books', 'in', 'the', 'library']) {
         await tester.tap(find.widgetWithText(ActionChip, token));
         await tester.pumpAndSettle();
       }
@@ -824,7 +829,7 @@ void main() {
       await container.read(courseStateNotifierProvider.notifier).selectCourse('course_eng_01');
       await container.read(lessonSessionNotifierProvider.notifier).startLesson('lesson_eng_a1_exit');
 
-      final exitReinf = a1LessonsData['lesson_eng_a1_exit']!.reinforcementExercise;
+      final exitReinf = container.read(lessonSessionNotifierProvider).lesson!.reinforcementExercise;
       await tester.pumpWidget(
         UncontrolledProviderScope(
           container: container,
@@ -862,7 +867,10 @@ void main() {
       expect(find.text('Waiter: «Good afternoon! What would you like?»'), findsOneWidget);
       expect(tester.takeException(), isNull);
 
-      await tester.tap(find.text('A cup of green tea and a sandwich, please.'));
+      final cafeOpt = find.text('A cup of green tea and a sandwich, please.');
+      await tester.ensureVisible(cafeOpt);
+      await tester.pumpAndSettle();
+      await tester.tap(cafeOpt);
       await tester.pumpAndSettle();
       final checkRuBtn = find.text('Проверить ответ');
       await tester.ensureVisible(checkRuBtn);

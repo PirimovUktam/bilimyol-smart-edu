@@ -409,11 +409,6 @@
             "posterAltRu": "Азиза и Бен приветствуют друг друга перед школой в Ташкенте",
             "durationSeconds": 5.907,
             "reviewStatus": "approved"
-          },
-          "visualModelData": {
-            "type": "audio_wave",
-            "audioTranscript": "Aziza: Hi, I'm Aziza. What's your name?\nBen: I'm Ben. Nice to meet you.",
-            "speakerName": "Aziza & Ben"
           }
         },
         {
@@ -522,12 +517,26 @@
               "Hi my name is Sam",
               "Hello my name is Sam",
               "Hi my name's Sam",
-              "Hello my name's Sam"
+              "Hello my name's Sam",
+              "I'm Sam, nice to meet you",
+              "I am Sam, nice to meet you",
+              "My name is Sam, nice to meet you",
+              "My name's Sam, nice to meet you",
+              "Hi, I'm Sam, nice to meet you",
+              "Hello, I'm Sam, nice to meet you",
+              "Hi, I am Sam, nice to meet you",
+              "Hello, I am Sam, nice to meet you",
+              "Hi, my name is Sam, nice to meet you",
+              "Hello, my name is Sam, nice to meet you",
+              "Hi, my name's Sam, nice to meet you",
+              "Hello, my name's Sam, nice to meet you",
+              "I'm Sam, pleased to meet you",
+              "My name is Sam, pleased to meet you"
             ],
             "explanation": "Ajoyib! O‘zingizni ingliz tilida «I'm Sam» yoki «My name is Sam» deb tabiiy va to‘liq tanishtirdingiz.",
             "explanationRu": "Отлично! Вы естественно представились полной фразой «I'm Sam» или «My name is Sam».",
-            "wrongFeedback": "Faqat ism yoki xayrlashuv so‘zini yozmang. O‘zingizni tanishtirish uchun «I'm ...» yoki «My name is ...» shaklida to‘liq gap yozing.",
-            "wrongFeedbackRu": "Не пишите только имя или прощание. Представьтесь полной фразой «I'm ...» или «My name is ...»."
+            "wrongFeedback": "Faqat ism yoki xayrlashuv so‘zini yozmang. Ingliz tilida tanishuv uchun «I'm ...» shaklida to‘liq gap yozing.",
+            "wrongFeedbackRu": "Не пишите только имя или прощание. Для знакомства начните полную фразу с «I'm ...»."
           }
         }
       ],
@@ -717,11 +726,6 @@
             "posterAltRu": "Утром у ворот школы ученица и учитель приветствуют друг друга",
             "durationSeconds": 11.575,
             "reviewStatus": "approved"
-          },
-          "visualModelData": {
-            "type": "audio_wave",
-            "audioTranscript": "Madina: Good morning, Mr. Karim. How are you?\nMr. Karim: Good morning, Madina! I'm fine, thanks. How are you?\nMadina: I'm great, thank you!",
-            "speakerName": "Madina & Mr. Karim"
           }
         },
         {
@@ -1071,11 +1075,6 @@
             "posterAltRu": "Ученица и учитель приветствуют друг друга во дворе школы",
             "durationSeconds": 6.952,
             "reviewStatus": "approved"
-          },
-          "visualModelData": {
-            "type": "audio_wave",
-            "audioTranscript": "Dilnoza: Hello! My name is Dilnoza. I am from Tashkent. Nice to meet you.",
-            "speakerName": "Dilnoza"
           }
         },
         {
@@ -1621,7 +1620,7 @@
       "requiresMastery": false,
       "pedagogy17": {
         "intro": {
-          "uz": "O‘zbekcha «Ular kutubxonada kitob o‘qiydi» gapida fe’l oxirida keladi, inglizchada esa «They read books in the library.» — fe’l darhol egadan keyin turadi.",
+          "uz": "O‘zbekcha «O‘quvchilar sinfda qaydlar yozadi» gapida fe’l oxirida keladi, inglizchada esa «Students write notes in the classroom.» — fe’l darhol egadan keyin turadi.",
           "ru": "В английском предложении сказуемое следует сразу за подлежащим (Subject + Verb + Object + Place)."
         },
         "learningObjective": {
@@ -1664,8 +1663,8 @@
           "simpleExplanationRu": "Строгий порядок слов: 1) Кто? (They), 2) Что делает? (read), 3) Что? (books), 4) Где? (in the library).",
           "structure": "Subject + Verb(+s) + Object + Place",
           "positiveExamples": [
-            "They read books in the library.",
-            "He goes to school at eight."
+            "Students write notes in the classroom.",
+            "We open our notebooks at nine."
           ],
           "negativeExamples": [
             "They in the library books read. (Uzbek SOV interference)"
@@ -1682,7 +1681,7 @@
           "ru": "Слово «schedule» произносится как /ˈʃedjuːl/ (BrE) или /ˈskedʒuːl/ (AmE)."
         },
         "examples": [
-          "They read books in the library.",
+          "Students write notes in the classroom.",
           "He goes to school at eight."
         ],
         "guidedPractice": {
@@ -1721,8 +1720,8 @@
           "type": "concept",
           "title": "Inglizcha gap tartibi (SVO)",
           "titleRu": "Порядок слов в английском предложении (SVO)",
-          "content": "O‘zbek tilida fe’l gap oxirida keladi («Ular kutubxonada kitob o‘qiydi»). Ingliz tilida esa fe’l egadan darhol keyin turadi: Ega + Fe’l + To‘ldiruvchi + O‘rin/Vaqt («They read books in the library.»).",
-          "contentRu": "В английском предложении глагол стоит сразу после подлежащего: Подлежащее + Глагол + Дополнение + Место/Время («They read books in the library.»).",
+          "content": "O‘zbek tilida fe’l gap oxirida keladi («O‘quvchilar sinfda qaydlar yozadi»). Ingliz tilida esa fe’l egadan darhol keyin turadi: Ega + Fe’l + To‘ldiruvchi + O‘rin/Vaqt («Students write notes in the classroom.»).",
+          "contentRu": "В узбекском языке глагол стоит в конце, а в английском сказуемое ставится сразу за подлежащим: Subject + Verb + Object + Place («Students write notes in the classroom.»).",
           "highlightNotes": [
             "1. Ega (Subject): They",
             "2. Fe’l (Verb): read",
@@ -1893,20 +1892,20 @@
             "textRu": "Составьте английское предложение «Они читают книги в библиотеке» в правильном порядке:",
             "options": [],
             "orderedTokens": [
-              "They",
+              "they",
               "read",
               "books",
               "in",
               "the",
-              "library."
+              "library"
             ],
             "acceptedAnswers": [
               "They read books in the library."
             ],
             "explanation": "To‘g‘ri tartib: Ega (They) + Fe’l (read) + To‘ldiruvchi (books) + Joy (in the library.).",
             "explanationRu": "Правильный порядок SVO: Подлежащее (They) + Глагол (read) + Дополнение (books) + Место (in the library.).",
-            "wrongFeedback": "Ingliz tilida «kim» so‘zidan keyin darhol harakat (read) keladi, joy (in the library.) esa oxirida turadi.",
-            "wrongFeedbackRu": "В английском языке сразу за подлежащим ставится действие (read), а место (in the library.) — в конце."
+            "wrongFeedback": "Ingliz tilida egadan keyin darhol harakat fe’li, undan so‘ng to‘ldiruvchi va gap oxirida joy birikmasi keladi.",
+            "wrongFeedbackRu": "В английском языке сразу за подлежащим ставится действие, затем дополнение и в самом конце — обстоятельство места."
           }
         }
       ],
@@ -2021,8 +2020,8 @@
           "ru": "Форма «studies» произносится со звонким /z/ на конце: /ˈstʌdiz/."
         },
         "examples": [
-          "My sister studies English at school every morning.",
-          "We go to school together."
+          "My brother finishes homework in the afternoon.",
+          "They walk to the park on Sundays."
         ],
         "guidedPractice": {
           "uz": "«study» fe’lining «he/she» bilan qanday o‘zgarishini misolda ko‘ring.",
@@ -2136,19 +2135,19 @@
         "textRu": "Составьте предложение «Мы вместе ходим в школу» в правильном порядке:",
         "options": [],
         "orderedTokens": [
-          "We",
+          "we",
           "go",
           "to",
           "school",
-          "together."
+          "together"
         ],
         "acceptedAnswers": [
           "We go to school together."
         ],
         "explanation": "Ko‘plikdagi «We» bilan fe’l qo‘shimchasiz («go») keladi: «We go to school together.».",
         "explanationRu": "С местоимением «We» глагол употребляется без окончания: «We go to school together.».",
-        "wrongFeedback": "Gapni «We» bilan boshlab, darhol harakat («go to school») va oxirida «together.» ni qo‘ying.",
-        "wrongFeedbackRu": "Начните с «We», затем поставьте глагол с направлением («go to school»), а в конце — «together.»."
+        "wrongFeedback": "Avval egani, undan keyin harakat fe’li va yo‘nalishni, eng oxirida esa ravishni joylashtiring.",
+        "wrongFeedbackRu": "Поставьте сначала подлежащее, затем глагол движения с направлением, а наречие — в самый конец."
       }
     },
     {
@@ -2297,11 +2296,6 @@
             "posterAltRu": "Школьная парта с тетрадью, карандашом и зелёной доской в классе",
             "durationSeconds": 6.11,
             "reviewStatus": "approved"
-          },
-          "visualModelData": {
-            "type": "audio_wave",
-            "audioTranscript": "Aziza: Do you walk to school every day?\nBen: Yes, I walk at eight o'clock, and my sister takes the bus.",
-            "speakerName": "Aziza & Ben"
           }
         },
         {
@@ -2759,11 +2753,6 @@
             "posterAltRu": "В комнате в трёх зонах показано расположение стола, стула, книжной полки, лампы и кресла",
             "durationSeconds": 9.832,
             "reviewStatus": "approved"
-          },
-          "visualModelData": {
-            "type": "audio_wave",
-            "audioTranscript": "Aziza: Where is my notebook?\nBen: It is beside the desk, and the lamp is between the chair and the shelf.\nAziza: What about my backpack?\nBen: Your backpack is behind the armchair.",
-            "speakerName": "Aziza & Ben"
           }
         },
         {
@@ -2927,8 +2916,8 @@
             },
             "explanation": "Dialogda Ben: «the lamp is between the chair and the shelf» (stul va javon orasida) deydi.",
             "explanationRu": "В диалоге Бен говорит: «the lamp is between the chair and the shelf» (между стулом и полкой).",
-            "wrongFeedback": "Chiroq ikki narsa o‘rtasida turganini eslang va «between» predlogiga e’tibor bering.",
-            "wrongFeedbackRu": "Вспомните, что лампа находится посередине между двумя предметами («between»)."
+            "wrongFeedback": "Ikki buyum o‘rtasidagi joylashuvni bildiruvchi predlogni tanlang.",
+            "wrongFeedbackRu": "Выберите предлог места, обозначающий расположение ровно между двумя предметами."
           }
         }
       ],
@@ -3109,11 +3098,6 @@
             "transcript": "Excuse me, the university lecture starts at quarter past three in the afternoon in hall B.",
             "durationSeconds": 5.546,
             "reviewStatus": "approved"
-          },
-          "visualModelData": {
-            "type": "audio_wave",
-            "audioTranscript": "Excuse me, the university lecture starts at quarter past three in the afternoon in hall B.",
-            "speakerName": "Sarah (O‘qituvchi)"
           }
         },
         {
@@ -3350,11 +3334,6 @@
             "posterAltRu": "Настенные стрелочные часы рядом с окном на утреннем солнце",
             "durationSeconds": 6.499,
             "reviewStatus": "approved"
-          },
-          "visualModelData": {
-            "type": "audio_wave",
-            "audioTranscript": "Passenger: Excuse me, when does the morning bus leave?\nDriver: The morning bus to the city library leaves at quarter to eight.",
-            "speakerName": "Passenger & Driver"
           }
         },
         {
@@ -3816,7 +3795,7 @@
           "ru": "Приставка «re-» в «reuse» /ˌriːˈjuːz/ означает повторное действие."
         },
         "examples": [
-          "The school opened a repair club. On Fridays students fix broken lamps and learn to reuse old parts. The club helps reduce waste."
+          "Our school started a garden club. On Tuesdays students plant tomatoes and water young trees. The club brings green nature to the yard."
         ],
         "guidedPractice": {
           "uz": "Misol matnidagi 3 ta gapni o‘qing va umumiy foydani toping.",
@@ -3863,8 +3842,8 @@
           "type": "visual_example",
           "title": "Ishlangan misol",
           "titleRu": "Разобранный пример",
-          "content": "«The school opened a repair club. On Fridays students fix broken lamps and learn to reuse old parts. The club helps reduce waste.» Matnning mavzusi ta’mirlash to‘garagi orqali chiqindini kamaytirish.",
-          "contentRu": "«The school opened a repair club. On Fridays students fix broken lamps and learn to reuse old parts. The club helps reduce waste.» Тема текста — сокращение отходов через школьный клуб ремонта."
+          "content": "«Our school started a garden club. On Tuesdays students plant tomatoes and water young trees. The club brings green nature to the yard.» Matnning asosiy g‘oyasi — bog‘dorchilik to‘garagi maktab hovlisini yashillashtirishi; seshanba kuni pomidor ekilishi esa uni tasdiqlovchi dalildir.",
+          "contentRu": "«Our school started a garden club. On Tuesdays students plant tomatoes and water young trees. The club brings green nature to the yard.» Главная мысль — озеленение школьного двора силами клуба, а посадка томатов по вторникам служит подтверждающей деталью."
         },
         {
           "id": "lesson_eng_reading_01_test",
@@ -4008,9 +3987,9 @@
           "rule": "Short Paragraph: Greeting + Room Position + Study Time",
           "simpleExplanationUz": "Har bir gapni bosh harf bilan boshlab, nuqta bilan tugating; fe’l va predloglarni to‘g‘ri joylang.",
           "simpleExplanationRu": "Начинайте каждое предложение с заглавной буквы, ставьте точку и проверяйте глаголы с предлогами.",
-          "structure": "I am [Name]. My desk is [preposition] the window. I study at [time].",
+          "structure": "I am [Name]. My table is [preposition] the bookshelf. I study at [time].",
           "positiveExamples": [
-            "My desk is beside the window. I do my homework at six o'clock."
+            "My table is near the bookshelf. I do my homework at six o'clock."
           ],
           "negativeExamples": [
             "my desk beside window. i study 6 (missing verb, preposition/article, capitalization)"
@@ -4027,7 +4006,7 @@
           "ru": "В слове «window» /ˈwɪndəʊ/ конечная «w» не произносится как отдельный звук."
         },
         "examples": [
-          "Hi Ben! I am in my room now. My desk is beside the window, and my lamp is on the desk. I do my homework at seven o'clock in the evening."
+          "Hi Ben! I am in my room now. My table is near the bookshelf, and my lamp is on the table. I do my homework at seven o'clock in the evening."
         ],
         "guidedPractice": {
           "uz": "Kechki o‘qish burchagi rasmini va namuna xabarni o‘rganing.",
@@ -4074,8 +4053,8 @@
           "type": "visual_example",
           "title": "Namuna rasm va matn",
           "titleRu": "Иллюстрация и образец",
-          "content": "Rasmga qarang: kechki o‘qish stolida chiroq, daftar va choy finjoni bor. Namuna: «My desk is beside the window. I study English at seven o'clock in the evening.»",
-          "contentRu": "Посмотрите на рисунок вечернего рабочего стола. Пример: «My desk is beside the window. I study English at seven o'clock in the evening.»",
+          "content": "Rasmga qarang: kechki o‘qish burchagida chiroq, daftar va choy finjoni bor. Namuna: «My table is near the bookshelf. I study English at seven o'clock in the evening.»",
+          "contentRu": "Посмотрите на рисунок рабочего уголка с лампой и тетрадью. Образец: «My table is near the bookshelf. I study English at seven o'clock in the evening.»",
           "media": {
             "id": "media_eng_a1_m4_home_study_img",
             "kind": "image",
@@ -4111,7 +4090,7 @@
             "text": "Do‘stingizga xonangizdagi buyum joylashuvi va dars tayyorlash vaqtingiz haqida 3–4 ta inglizcha gap yozing.",
             "textRu": "Напишите другу 3–4 предложения на английском о расположении вещей в комнате и времени подготовки к урокам.",
             "options": [],
-            "sampleResponse": "Hi Ben! I am in my study room. My desk is beside the window, and my backpack is behind the chair. I do my homework at seven o'clock in the evening.",
+            "sampleResponse": "Hi Ben! I am in my study room. My table is near the bookshelf, and my backpack is behind the chair. I do my homework at seven o'clock in the evening.",
             "rubricCriteria": [
               {
                 "id": "crit_w_greet",
@@ -4157,20 +4136,20 @@
         "textRu": "Составьте предложение «Мой стол находится рядом с окном» в правильном порядке:",
         "options": [],
         "orderedTokens": [
-          "My",
+          "my",
           "desk",
           "is",
           "beside",
           "the",
-          "window."
+          "window"
         ],
         "acceptedAnswers": [
           "My desk is beside the window."
         ],
         "explanation": "To‘g‘ri tartib: My desk + is + beside + the window.",
         "explanationRu": "Правильный порядок: My desk + is + beside + the window.",
-        "wrongFeedback": "Ega («My desk») dan keyin «is» va predlog («beside the window.») kelishini eslang.",
-        "wrongFeedbackRu": "После подлежащего «My desk» поставьте «is» и затем «beside the window.»."
+        "wrongFeedback": "Avval egalik birikmasini, undan so‘ng bog‘lama fe’lni va oxirida joylashuv predlogli birikmani qo‘ying.",
+        "wrongFeedbackRu": "Сначала поставьте подлежащее с притяжательным словом, затем глагол-связку и в конце предлог места с существительным."
       }
     },
     {
@@ -4535,11 +4514,6 @@
             "posterAltRu": "На столе изображены чашка чая, открытая тетрадь и ручка",
             "durationSeconds": 14.157,
             "reviewStatus": "approved"
-          },
-          "visualModelData": {
-            "type": "audio_wave",
-            "audioTranscript": "Waiter: Good afternoon! What would you like?\nLaylo: Hello! A cup of green tea and one cheese sandwich, please. Is the cafe open until eight o'clock?\nWaiter: Yes, we close at half past eight in the evening.",
-            "speakerName": "Waiter & Laylo"
           }
         },
         {
@@ -4648,15 +4622,15 @@
               "tea",
               "beside",
               "the",
-              "window."
+              "window"
             ],
             "acceptedAnswers": [
               "I drink my tea beside the window."
             ],
             "explanation": "To‘g‘ri tartib: Ega (I) + Fe’l (drink) + To‘ldiruvchi (my tea) + Joy (beside the window.).",
             "explanationRu": "Правильный порядок: I + drink + my tea + beside the window.",
-            "wrongFeedback": "«I drink my tea» qismidan keyin joylashuv predlogini («beside the window.») qo‘ying.",
-            "wrongFeedbackRu": "После «I drink my tea» поставьте предлог места («beside the window.»)."
+            "wrongFeedback": "Avval ega va fe’lni, keyin ichimlik birikmasini, gap oxirida esa joylashuv birikmasini qo‘ying.",
+            "wrongFeedbackRu": "Поставьте сначала подлежащее и сказуемое, затем дополнение, а обстоятельство места — в конец."
           }
         },
         {
@@ -4742,8 +4716,8 @@
         },
         "explanation": "«A cup of green tea and a sandwich, please.» — A1 darajasidagi eng tabiiy va xushmuomala buyurtma.",
         "explanationRu": "«A cup of green tea and a sandwich, please.» — естественный вежливый заказ уровня A1.",
-        "wrongFeedback": "Kafeda «please» bilan xushmuomala buyurtma berish shaklini tanlang.",
-        "wrongFeedbackRu": "Выберите вежливую форму заказа с «please»."
+        "wrongFeedback": "Kafeda buyurtma berishda xushmuomala iltimos shaklidan foydalanilgan javobni tanlang.",
+        "wrongFeedbackRu": "Выберите вежливую реплику заказа в кафе."
       },
       "alternateExercise": {
         "id": "q_eng_a1_exit_alt",

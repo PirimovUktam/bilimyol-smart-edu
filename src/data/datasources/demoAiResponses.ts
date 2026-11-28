@@ -58,6 +58,15 @@ export const DEMO_AI_RESPONSES: Record<string, AIDemoFeedback> = {
     remediationStep: 'Chiziqli funksiyada f(x) = ax + b tartibida har doim avval ko‘paytirish, so‘ng qo‘shish bajariladi.',
     suggestedAction: 'Keling, shu qadamni bitta qisqa mustahkamlash mashqi bilan mustahkamlaymiz.',
   },
+  q_math_func_01_lesson: {
+    courseId: 'course_math_01',
+    questionId: 'q_math_func_01_lesson',
+    misconceptionTitle: 'Ozod son (+3) hisobga olinmagan',
+    explanation:
+      'Siz 2 × 4 ni to‘g‘ri hisoblagansiz, lekin formuladagi +3 ozod hadini qo‘shishni unutdingiz. To‘g‘ri natija 11 bo‘ladi.',
+    remediationStep: 'f(x) = ax + b ko‘rinishida avval ko‘paytirish, so‘ng qo‘shish bajariladi: f(4) = 2·4 + 3 = 11.',
+    suggestedAction: 'Keling, shu qadamni qisqa mustahkamlash mashqi bilan mustahkamlaymiz.',
+  },
 
   // English Lesson Mistake: Chosen '04:00' instead of '03:45'
   q_eng_lesson_interactive: {

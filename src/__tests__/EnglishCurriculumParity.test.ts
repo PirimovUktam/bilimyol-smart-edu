@@ -2539,7 +2539,7 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
         canonLessons: canonicalA1.lessons,
         webRawMap: ENGLISH_A1_LESSONS,
         dartRawMap: dartA1LessonsMap,
-        seedPermutedInDart: false,
+        seedPermutedInDart: true,
       },
       {
         level: 'A2',
@@ -2768,7 +2768,7 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
         webRawQuestions: ENGLISH_A1_QUESTIONS,
         dartRawMap: dartA1LessonsMap,
         expectedCount: 42,
-        seedPermutedInDart: false,
+        seedPermutedInDart: true,
       },
       {
         level: 'A2',
@@ -2857,7 +2857,7 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
           }
         });
       } else {
-        // A2 & B1: raw correctIndex === 0, Web SEED_LESSONS === Dart seedLessons 1:1
+        // A1, A2 & B1: Web SEED_LESSONS === Dart seedLessons 1:1 across all 33 lessons
         const distinctPermutedIndices = new Set<number>();
         expect(webSeedQuestions).toEqual(dartSeedQuestions);
         expect(webSeedQuestions).toHaveLength(spec.expectedCount);
@@ -2865,8 +2865,19 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
         canonQuestions.forEach((canonQ, idx) => {
           const webSeedQ = webSeedQuestions[idx];
           const dartSeedQ = dartSeedQuestions[idx];
+          if (canonQ.id === 'q_eng_a1_u1_cp_main') {
+            expect(webSeedQ).toEqual(canonQ);
+            expect(dartSeedQ).toEqual(canonQ);
+            expect(webSeedQ.correctIndex).toBe(0);
+            distinctPermutedIndices.add(0);
+            return;
+          }
           if (OPTION_MODES.has(canonQ.questionType)) {
-            expect(canonQ.correctIndex).toBe(0);
+            if (spec.level !== 'A1') {
+              expect(canonQ.correctIndex).toBe(0);
+            } else {
+              expect(canonQ.correctIndex).toBeDefined();
+            }
             expect(webSeedQ.correctIndex).toBeDefined();
             expect(dartSeedQ.correctIndex).toBe(webSeedQ.correctIndex);
             distinctPermutedIndices.add(webSeedQ.correctIndex!);

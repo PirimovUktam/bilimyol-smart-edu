@@ -583,8 +583,9 @@ class _InteractiveLessonScreenState
                             uiLocale: lang,
                           ),
                           const SizedBox(height: 16),
-                        ] else if (currentStep.visualModelData?.type ==
-                            'audio_wave') ...[
+                        ] else if (currentStep.interactiveQuestion == null &&
+                            currentStep.visualModelData?.type ==
+                                'audio_wave') ...[
                           AudioSimWaveWidget(
                             transcript:
                                 currentStep.visualModelData?.audioTranscript ??

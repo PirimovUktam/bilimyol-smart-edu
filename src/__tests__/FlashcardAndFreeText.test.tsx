@@ -15,11 +15,13 @@ import {
 import type { LessonFlashcard } from '@/domain/entities/Lesson';
 
 describe('Free-text normalization & matching', () => {
-  it('normalizes whitespace, curly and Uzbek apostrophes, casing, and trailing punctuation', () => {
+  it('normalizes whitespace, curly and Uzbek apostrophes, casing, and trailing/internal clause punctuation', () => {
     expect(normalizeFreeTextAnswer("  I’m   Sam! ")).toBe("i'm sam");
     expect(normalizeFreeTextAnswer("I\u02BCm Sam")).toBe("i'm sam");
     expect(normalizeFreeTextAnswer("I\u02BBm Sam")).toBe("i'm sam");
     expect(normalizeFreeTextAnswer("MY NAME IS SAM.")).toBe('my name is sam');
+    expect(normalizeFreeTextAnswer("I'm Sam. Nice to meet you!")).toBe("i'm sam nice to meet you");
+    expect(normalizeFreeTextAnswer('14:30')).toBe('14:30');
     expect(normalizeFreeTextAnswer('   ')).toBe('');
   });
 
@@ -187,5 +189,13 @@ describe('FlashcardDeck state & SSR rendering', () => {
     expect(html).toContain('Talaffuzni tinglash');
     expect(html).not.toContain('Ismingiz nima?');
     expect(html).not.toContain('Eslab qoldim');
+  });
+
+  it('hides English pronunciation audio and front text before reveal in Uz → En mode', () => {
+    const html = renderToStaticMarkup(<FlashcardDeck cards={sampleCards} initialMode="uz_to_en" />);
+    expect(html).toContain('Ismingiz nima?');
+    expect(html).toContain('Javobni ko‘rish');
+    expect(html).not.toContain('Talaffuzni tinglash');
+    expect(html).not.toContain("What&#x27;s your name?");
   });
 });

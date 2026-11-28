@@ -9,6 +9,7 @@ import '../../core/widgets/app_button.dart';
 import '../../core/widgets/app_card.dart';
 import '../../domain/entities/question.dart';
 import '../../domain/usecases/submit_reinforcement_use_case.dart';
+import '../lesson/lesson_media_widget.dart';
 
 class ReinforcementSheet extends StatefulWidget {
   final Question question;
@@ -46,7 +47,7 @@ class ReinforcementSheet extends StatefulWidget {
 class _ReinforcementSheetState extends State<ReinforcementSheet> {
   int? _selectedOption;
   final TextEditingController _textController = TextEditingController();
-  final List<String> _selectedTokens = [];
+  final List<int> _selectedTokenIndices = [];
   final Map<String, String> _matchedPairs = {};
   String? _activeMatchLeftId;
   final Set<String> _checkedRubricIds = {};
@@ -56,6 +57,22 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
 
   static String _optionLabel(int idx) =>
       idx < 26 ? String.fromCharCode(65 + idx) : '${idx + 1}';
+
+  @override
+  void didUpdateWidget(covariant ReinforcementSheet oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.question.id != widget.question.id) {
+      _selectedOption = null;
+      _textController.clear();
+      _selectedTokenIndices.clear();
+      _matchedPairs.clear();
+      _activeMatchLeftId = null;
+      _checkedRubricIds.clear();
+      _isSubmitting = false;
+      _result = null;
+      _error = null;
+    }
+  }
 
   @override
   void dispose() {
@@ -88,11 +105,16 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
 
     final q = widget.question;
     final isOrder = q.mode == QuestionMode.sentenceOrder;
+    final bankTokens = List<String>.from(q.orderedTokens)..sort();
+    final selectedTokens = _selectedTokenIndices
+        .where((idx) => idx >= 0 && idx < bankTokens.length)
+        .map((idx) => bankTokens[idx])
+        .toList(growable: false);
     final isWordMatch = q.mode == QuestionMode.wordMatch;
     final isText = q.usesTextEvaluation;
     final isSelfAssessed = q.isSelfAssessed;
     final canSubmit = isOrder
-        ? _selectedTokens.isNotEmpty
+        ? selectedTokens.isNotEmpty
         : isWordMatch
             ? _matchedPairs.isNotEmpty
             : (isText || isSelfAssessed)
@@ -187,6 +209,35 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
+                      if (q.media != null && q.media!.isApproved) ...[
+                        LessonMediaWidget(
+                          key: ValueKey('reinf_media_${q.id}'),
+                          media: q.media!,
+                          uiLocale: lang,
+                        ),
+                        const SizedBox(height: 12),
+                      ],
+                      if (q.contextSnippet != null &&
+                          q.contextSnippet!.trim().isNotEmpty) ...[
+                        Container(
+                          width: double.infinity,
+                          padding: const EdgeInsets.all(12),
+                          margin: const EdgeInsets.only(bottom: 10),
+                          decoration: BoxDecoration(
+                            color: c.paper,
+                            borderRadius: BorderRadius.circular(12),
+                            border: Border.all(color: c.hairline),
+                          ),
+                          child: Text(
+                            q.contextSnippet!,
+                            style: AppTypography.ui(
+                              fontSize: 13,
+                              height: 1.45,
+                              color: c.ink,
+                            ),
+                          ),
+                        ),
+                      ],
                       if (q.dialogueContext.isNotEmpty) ...[
                         for (final line in q.dialogueContext)
                           Padding(
@@ -272,13 +323,13 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                       spacing: 6,
                       runSpacing: 6,
                       children: List.generate(
-                        _selectedTokens.length,
+                        selectedTokens.length,
                         (i) => InputChip(
-                          label: Text(_selectedTokens[i]),
+                          label: Text(selectedTokens[i]),
                           onPressed: _isSubmitting
                               ? null
                               : () => setState(() {
-                                    _selectedTokens.removeAt(i);
+                                    _selectedTokenIndices.removeAt(i);
                                     _result = null;
                                     _error = null;
                                   }),
@@ -290,20 +341,20 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                   Wrap(
                     spacing: 8,
                     runSpacing: 8,
-                    children: (List<String>.from(q.orderedTokens)..sort())
-                        .map(
-                          (token) => ActionChip(
-                            label: Text(token),
-                            onPressed: _isSubmitting
-                                ? null
-                                : () => setState(() {
-                                      _selectedTokens.add(token);
-                                      _result = null;
-                                      _error = null;
-                                    }),
-                          ),
-                        )
-                        .toList(),
+                    children: List.generate(bankTokens.length, (bankIdx) {
+                      final token = bankTokens[bankIdx];
+                      final isPicked = _selectedTokenIndices.contains(bankIdx);
+                      return ActionChip(
+                        label: Text(token),
+                        onPressed: (_isSubmitting || isPicked)
+                            ? null
+                            : () => setState(() {
+                                  _selectedTokenIndices.add(bankIdx);
+                                  _result = null;
+                                  _error = null;
+                                }),
+                      );
+                    }),
                   ),
                   const SizedBox(height: 12),
                 ] else if (isWordMatch) ...[
@@ -499,7 +550,8 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                       ),
                     ),
                   ],
-                  if (q.sampleResponse != null &&
+                  if (_result != null &&
+                      q.sampleResponse != null &&
                       q.sampleResponse!.trim().isNotEmpty) ...[
                     const SizedBox(height: 10),
                     Container(
@@ -539,24 +591,27 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                   if (q.rubricCriteria.isNotEmpty) ...[
                     const SizedBox(height: 8),
                     for (final criterion in q.rubricCriteria)
-                      CheckboxListTile(
-                        dense: true,
-                        contentPadding: EdgeInsets.zero,
-                        controlAffinity: ListTileControlAffinity.leading,
-                        value: _checkedRubricIds.contains(criterion.id),
-                        onChanged: (_) => setState(() {
-                          if (_checkedRubricIds.contains(criterion.id)) {
-                            _checkedRubricIds.remove(criterion.id);
-                          } else {
-                            _checkedRubricIds.add(criterion.id);
-                          }
-                        }),
-                        title: Text(
-                          criterion.localizedLabel(lang),
-                          style: AppTypography.ui(
-                            fontSize: 12.5,
-                            fontWeight: FontWeight.w600,
-                            color: c.ink,
+                      Material(
+                        color: Colors.transparent,
+                        child: CheckboxListTile(
+                          dense: true,
+                          contentPadding: EdgeInsets.zero,
+                          controlAffinity: ListTileControlAffinity.leading,
+                          value: _checkedRubricIds.contains(criterion.id),
+                          onChanged: (_) => setState(() {
+                            if (_checkedRubricIds.contains(criterion.id)) {
+                              _checkedRubricIds.remove(criterion.id);
+                            } else {
+                              _checkedRubricIds.add(criterion.id);
+                            }
+                          }),
+                          title: Text(
+                            criterion.localizedLabel(lang),
+                            style: AppTypography.ui(
+                              fontSize: 12.5,
+                              fontWeight: FontWeight.w600,
+                              color: c.ink,
+                            ),
                           ),
                         ),
                       ),
@@ -835,7 +890,7 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                                 matchedPairs: isWordMatch
                                     ? Map<String, String>.from(_matchedPairs)
                                     : null,
-                                orderedTokens: isOrder ? _selectedTokens : null,
+                                orderedTokens: isOrder ? selectedTokens : null,
                                 checkedCriteriaIds: isSelfAssessed
                                     ? (_checkedRubricIds.toList()..sort())
                                     : null,
@@ -849,7 +904,7 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                                 matchedPairs: isWordMatch
                                     ? Map<String, String>.from(_matchedPairs)
                                     : null,
-                                orderedTokens: isOrder ? _selectedTokens : null,
+                                orderedTokens: isOrder ? selectedTokens : null,
                               );
                             } else {
                               res = await widget.onSubmit(_selectedOption ?? 0);
@@ -1069,6 +1124,45 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                   ),
                 ),
                 const SizedBox(height: 18),
+
+                if (isSelfAssessed &&
+                    q.sampleResponse != null &&
+                    q.sampleResponse!.trim().isNotEmpty) ...[
+                  Container(
+                    width: double.infinity,
+                    padding: const EdgeInsets.all(12),
+                    decoration: BoxDecoration(
+                      color: c.successSoft,
+                      borderRadius: BorderRadius.circular(12),
+                      border: Border.all(
+                        color: c.success.withValues(alpha: 0.4),
+                      ),
+                    ),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          isRu ? 'Пример ответа:' : 'Namuna javob:',
+                          style: AppTypography.ui(
+                            fontSize: 11.5,
+                            fontWeight: FontWeight.w800,
+                            color: c.successText,
+                          ),
+                        ),
+                        const SizedBox(height: 4),
+                        Text(
+                          q.sampleResponse!,
+                          style: AppTypography.ui(
+                            fontSize: 13,
+                            fontWeight: FontWeight.w600,
+                            color: c.ink,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                  const SizedBox(height: 14),
+                ],
 
                 AppButton(
                   text:

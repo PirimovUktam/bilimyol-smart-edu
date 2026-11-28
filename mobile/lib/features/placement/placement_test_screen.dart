@@ -940,7 +940,9 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                             height: 1.35,
                           ),
                         ),
-                        if (currentQ.audioSimText != null) ...[
+                        if ((currentQ.media == null ||
+                                !currentQ.media!.isApproved) &&
+                            currentQ.audioSimText != null) ...[
                           const SizedBox(height: 12),
                           AudioSimWaveWidget(
                             transcript: currentQ.audioSimText!,

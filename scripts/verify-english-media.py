@@ -646,24 +646,23 @@ def verify_curriculum_and_skeleton(
                             errors.append(
                                 f"{owner} ({qid}): {field_name} leaks correct option '{correct_opt}' (Gate G5)"
                             )
-                if lvl != "a1":
-                    opt_norms = [_normalize_apostrophes(o.lower()) for o in opts]
-                    for field_name, field_val in (
-                        ("text", qtext_raw),
-                        ("textRu", qtext_ru_raw),
-                        ("wrongFeedback", q.get("wrongFeedback", "")),
-                        ("wrongFeedbackRu", q.get("wrongFeedbackRu", "")),
-                    ):
-                        for qphrase in _extract_quoted_substrings(field_val):
-                            phrase_l = _normalize_apostrophes(qphrase.strip().lower())
-                            if len(phrase_l) >= 5 and re.search(r"[a-z]", phrase_l):
-                                phrase_pat = rf"(?<!\w){re.escape(phrase_l)}(?!\w)"
-                                if re.search(phrase_pat, opt_norms[cidx]) and not any(
-                                    re.search(phrase_pat, opt_norms[i]) for i in range(len(opts)) if i != cidx
-                                ):
-                                    errors.append(
-                                        f"{owner} ({qid}): {field_name} quotes unique correct-option phrase '{qphrase}' (Gate G5)"
-                                    )
+                opt_norms = [_normalize_apostrophes(o.lower()) for o in opts]
+                for field_name, field_val in (
+                    ("text", qtext_raw),
+                    ("textRu", qtext_ru_raw),
+                    ("wrongFeedback", q.get("wrongFeedback", "")),
+                    ("wrongFeedbackRu", q.get("wrongFeedbackRu", "")),
+                ):
+                    for qphrase in _extract_quoted_substrings(field_val):
+                        phrase_l = _normalize_apostrophes(qphrase.strip().lower())
+                        if len(phrase_l) >= 5 and re.search(r"[a-z]", phrase_l):
+                            phrase_pat = rf"(?<!\w){re.escape(phrase_l)}(?!\w)"
+                            if re.search(phrase_pat, opt_norms[cidx]) and not any(
+                                re.search(phrase_pat, opt_norms[i]) for i in range(len(opts)) if i != cidx
+                            ):
+                                errors.append(
+                                    f"{owner} ({qid}): {field_name} quotes unique correct-option phrase '{qphrase}' (Gate G5)"
+                                )
             fb_map = q.get("mistakeFeedbackByOption") or {}
             for idx, opt in enumerate(opts):
                 if idx == cidx:
@@ -690,36 +689,35 @@ def verify_curriculum_and_skeleton(
                 ):
                     if ans_l and ans_l in field_val.lower():
                         errors.append(f"{owner} ({qid}): {field_name} leaks accepted answer '{ans}' (Gate G5)")
-            if lvl != "a1":
-                en_stopwords = {
-                    "the", "a", "an", "to", "in", "on", "at", "of", "for", "and", "or",
-                    "is", "am", "are", "be", "my", "we", "i", "you", "he", "she", "it",
-                    "they", "do", "does", "did", "will", "this", "that",
-                }
-                for field_name, field_val in (
-                    ("wrongFeedback", q.get("wrongFeedback", "")),
-                    ("wrongFeedbackRu", q.get("wrongFeedbackRu", "")),
-                ):
-                    field_norm = _normalize_apostrophes(field_val.lower())
-                    quoted_words: set[str] = set()
-                    for qphrase in _extract_quoted_substrings(field_val):
-                        quoted_words.update(re.findall(r"[a-z']+", _normalize_apostrophes(qphrase.lower())))
-                    for ans in accepted:
-                        ans_words = re.findall(r"[a-z']+", _normalize_apostrophes(ans.lower()))
-                        if len(ans_words) < 2:
-                            continue
-                        content_words = {w for w in ans_words if len(w) >= 4 and w not in en_stopwords}
-                        matched_chunks = {
-                            w for w in content_words
-                            if re.search(rf"(?<!\w){re.escape(w)}(?!\w)", field_norm)
-                        }
-                        for w in ans_words:
-                            if w in quoted_words and w not in matched_chunks:
-                                matched_chunks.add(w)
-                        if len(matched_chunks) >= 2:
-                            errors.append(
-                                f"{owner} ({qid}): {field_name} leaks >=2 answer chunks {sorted(matched_chunks)} from '{ans}' (Gate G5)"
-                            )
+            en_stopwords = {
+                "the", "a", "an", "to", "in", "on", "at", "of", "for", "and", "or",
+                "is", "am", "are", "be", "my", "we", "i", "you", "he", "she", "it",
+                "they", "do", "does", "did", "will", "this", "that",
+            }
+            for field_name, field_val in (
+                ("wrongFeedback", q.get("wrongFeedback", "")),
+                ("wrongFeedbackRu", q.get("wrongFeedbackRu", "")),
+            ):
+                field_norm = _normalize_apostrophes(field_val.lower())
+                quoted_words: set[str] = set()
+                for qphrase in _extract_quoted_substrings(field_val):
+                    quoted_words.update(re.findall(r"[a-z']+", _normalize_apostrophes(qphrase.lower())))
+                for ans in accepted:
+                    ans_words = re.findall(r"[a-z']+", _normalize_apostrophes(ans.lower()))
+                    if len(ans_words) < 2:
+                        continue
+                    content_words = {w for w in ans_words if len(w) >= 4 and w not in en_stopwords}
+                    matched_chunks = {
+                        w for w in content_words
+                        if re.search(rf"(?<!\w){re.escape(w)}(?!\w)", field_norm)
+                    }
+                    for w in ans_words:
+                        if w in quoted_words and w not in matched_chunks:
+                            matched_chunks.add(w)
+                    if len(matched_chunks) >= 2:
+                        errors.append(
+                            f"{owner} ({qid}): {field_name} leaks >=2 answer chunks {sorted(matched_chunks)} from '{ans}' (Gate G5)"
+                        )
         elif qtype == "word_match":
             pairs = q.get("matchPairs", [])
             if len(pairs) < 3:
@@ -740,39 +738,38 @@ def verify_curriculum_and_skeleton(
                 ):
                     if joined.lower() in field_val.lower():
                         errors.append(f"{owner} ({qid}): {field_name} leaks ordered sentence '{joined}' (Gate G5)")
-            if lvl != "a1":
-                norm_tokens = [
-                    _normalize_apostrophes(t).lower().strip(".,!?;:\"'«»")
-                    for t in tokens
-                ]
-                norm_tokens = [t for t in norm_tokens if t]
-                token_words = [w for nt in norm_tokens for w in re.findall(r"[a-z']+", nt)]
-                for field_name, field_val in (
-                    ("wrongFeedback", q.get("wrongFeedback", "")),
-                    ("wrongFeedbackRu", q.get("wrongFeedbackRu", "")),
-                ):
-                    field_norm = _normalize_apostrophes(field_val.lower())
-                    quoted_str = " ".join(
-                        _normalize_apostrophes(qp.lower()) for qp in _extract_quoted_substrings(field_val)
+            norm_tokens = [
+                _normalize_apostrophes(t).lower().strip(".,!?;:\"'«»")
+                for t in tokens
+            ]
+            norm_tokens = [t for t in norm_tokens if t]
+            token_words = [w for nt in norm_tokens for w in re.findall(r"[a-z']+", nt)]
+            for field_name, field_val in (
+                ("wrongFeedback", q.get("wrongFeedback", "")),
+                ("wrongFeedbackRu", q.get("wrongFeedbackRu", "")),
+            ):
+                field_norm = _normalize_apostrophes(field_val.lower())
+                quoted_str = " ".join(
+                    _normalize_apostrophes(qp.lower()) for qp in _extract_quoted_substrings(field_val)
+                )
+                quoted_token_hits = {
+                    nt for nt in norm_tokens
+                    if re.search(rf"(?<!\w){re.escape(nt)}(?!\w)", quoted_str)
+                }
+                pos = 0
+                in_order_hits = 0
+                for nt in norm_tokens:
+                    m = re.search(rf"(?<!\w){re.escape(nt)}(?!\w)", field_norm[pos:])
+                    if m:
+                        in_order_hits += 1
+                        pos += m.end()
+                field_words = re.findall(r"[a-z']+", field_norm)
+                min_seq_words = max(2, math.ceil(len(token_words) * 0.5)) if token_words else 999
+                seq_word_hit = _has_ordered_subsequence(field_words, token_words, min_seq_words)
+                if len(quoted_token_hits) >= 2 or in_order_hits >= 2 or seq_word_hit:
+                    errors.append(
+                        f"{owner} ({qid}): {field_name} leaks ordered sentence tokens/sequence (Gate G5)"
                     )
-                    quoted_token_hits = {
-                        nt for nt in norm_tokens
-                        if re.search(rf"(?<!\w){re.escape(nt)}(?!\w)", quoted_str)
-                    }
-                    pos = 0
-                    in_order_hits = 0
-                    for nt in norm_tokens:
-                        m = re.search(rf"(?<!\w){re.escape(nt)}(?!\w)", field_norm[pos:])
-                        if m:
-                            in_order_hits += 1
-                            pos += m.end()
-                    field_words = re.findall(r"[a-z']+", field_norm)
-                    min_seq_words = max(2, math.ceil(len(token_words) * 0.5)) if token_words else 999
-                    seq_word_hit = _has_ordered_subsequence(field_words, token_words, min_seq_words)
-                    if len(quoted_token_hits) >= 2 or in_order_hits >= 2 or seq_word_hit:
-                        errors.append(
-                            f"{owner} ({qid}): {field_name} leaks ordered sentence tokens/sequence (Gate G5)"
-                        )
         elif qtype in ("speaking_prompt", "writing_prompt"):
             if q.get("evaluationMode") != "self_assessed":
                 errors.append(f"{owner} ({qid}): communicative prompt must use evaluationMode 'self_assessed'")
@@ -794,22 +791,21 @@ def verify_curriculum_and_skeleton(
                     full_speech.lower() in qtext_raw.lower() or full_speech.lower() in qtext_ru_raw.lower()
                 ):
                     errors.append(f"{owner} ({qid}): question prompt leaks full listening transcript inline (Gate G5)")
-                if lvl != "a1":
-                    for seg_line in stripped_lines:
-                        turn_candidates = [seg_line] + [
-                            part.strip().rstrip(".!?")
-                            for part in re.split(r"[.!?]+(?:\s+|$)", seg_line)
-                            if part.strip().rstrip(".!?")
-                        ]
-                        for candidate in dict.fromkeys(turn_candidates):
-                            if len(candidate) >= 25 and (
-                                candidate.lower() in qtext_raw.lower()
-                                or candidate.lower() in qtext_ru_raw.lower()
-                            ):
-                                errors.append(
-                                    f"{owner} ({qid}): question prompt leaks listening dialogue turn/sentence inline (Gate G5)"
-                                )
-                                break
+                for seg_line in stripped_lines:
+                    turn_candidates = [seg_line] + [
+                        part.strip().rstrip(".!?")
+                        for part in re.split(r"[.!?]+(?:\s+|$)", seg_line)
+                        if part.strip().rstrip(".!?")
+                    ]
+                    for candidate in dict.fromkeys(turn_candidates):
+                        if len(candidate) >= 25 and (
+                            candidate.lower() in qtext_raw.lower()
+                            or candidate.lower() in qtext_ru_raw.lower()
+                        ):
+                            errors.append(
+                                f"{owner} ({qid}): question prompt leaks listening dialogue turn/sentence inline (Gate G5)"
+                            )
+                            break
 
         # Gate G7: Checkpoint vs regular lesson deduplication
         ctx_key = _normalize_prompt(

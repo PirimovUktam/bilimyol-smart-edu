@@ -4,11 +4,14 @@ import { motion } from 'framer-motion';
 import confetti from 'canvas-confetti';
 import { CheckCircle2, XCircle, Award, ArrowRight, Zap, X } from 'lucide-react';
 import { Question, type WordMatchPair } from '@/domain/entities/Question';
+import { readApprovedLessonMedia } from '@/domain/entities/LessonMedia';
+import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
 import { deriveReinforcementNodeId } from './reinforcementNodeId';
 import { Button } from '@/presentation/components/Button';
 import { Formula } from '@/presentation/components/LearningText';
 import { Modal } from '@/presentation/components/Modal';
+import { LessonMediaPlayer } from '../lesson/LessonMediaPlayer';
 import { sounds } from '@/core/utils/soundEffects';
 
 interface ReinforcementModalProps {
@@ -33,6 +36,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
   onClose,
 }) => {
   const { language, t } = useTranslation();
+  const { profile: account } = useLearnerStore();
   const { completeReinforcement, isUpdating, roadmap, error: submissionError } = useRoadmapStore();
 
   const [selectedIdx, setSelectedIdx] = useState<number | null>(null);
@@ -229,9 +233,36 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
 
               {/* Question */}
               <div className="p-5 rounded-xl bg-canvas border border-hairline space-y-3">
+                {(() => {
+                  const approvedMedia = question.media ? readApprovedLessonMedia(question.media) : undefined;
+                  const localizedMedia = approvedMedia
+                    ? {
+                        ...approvedMedia,
+                        title:
+                          (language === 'ru' ? approvedMedia.titleRu : approvedMedia.titleUz) ||
+                          approvedMedia.title,
+                      }
+                    : undefined;
+                  return localizedMedia ? (
+                    <LessonMediaPlayer
+                      key={question.id}
+                      media={localizedMedia}
+                      accountId={account?.id}
+                      lessonId={lessonId ?? `reinf_${courseId}`}
+                    />
+                  ) : null;
+                })()}
                 <h4 className="font-display text-base sm:text-lg font-bold text-ink">
                   {(language === 'ru' && question.textRu) ? question.textRu : question.text}
                 </h4>
+                {question.contextSnippet && question.contextSnippet.trim().length > 0 && (
+                  <div
+                    data-context-snippet
+                    className="rounded-lg border border-hairline bg-paper p-3 text-xs sm:text-sm leading-relaxed text-ink whitespace-pre-line"
+                  >
+                    {question.contextSnippet}
+                  </div>
+                )}
                 {question.sentenceWithError && (
                   <p className="rounded-lg border border-coral/30 bg-coral/10 px-3 py-2 font-mono text-xs font-bold text-ink">
                     {question.sentenceWithError}
@@ -286,7 +317,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                     disabled={isUpdating}
                     className="form-input w-full px-4 py-3"
                   />
-                  {question.sampleResponse && (
+                  {feedbackState !== 'answering' && question.sampleResponse && (
                     <p className="rounded-xl border border-hairline bg-canvas px-3 py-2 text-xs text-slatefine">
                       {t('lesson.modelResponse')}: {question.sampleResponse}
                     </p>
@@ -593,6 +624,15 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
               <p className="rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-2 text-xs font-bold text-mint max-w-md mx-auto">
                 {t('adaptive.reinforceImpact')}
               </p>
+
+              {isSelfAssessed && question.sampleResponse && (
+                <div className="rounded-xl border border-hairline bg-canvas px-4 py-3 text-left text-xs sm:text-sm text-ink max-w-md mx-auto space-y-1">
+                  <span className="font-mono text-[11px] font-bold uppercase tracking-wider text-brand-dark block">
+                    {t('lesson.modelResponse')}
+                  </span>
+                  <p className="font-semibold">{question.sampleResponse}</p>
+                </div>
+              )}
 
               <div className="pt-2">
                 <Button

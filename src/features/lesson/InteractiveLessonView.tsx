@@ -731,8 +731,8 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
             {/* Step Visual Graph (if any) */}
             {currentStep.visualModelData?.type === 'function_graph' && <MathFunctionGraph />}
 
-            {/* Step Audio Simulator (if any) */}
-            {!currentStep.media && currentStep.visualModelData?.type === 'audio_wave' && (
+            {/* Step Audio Simulator (if any; never on active interactive assessments) */}
+            {!currentStep.media && !interactiveQ && currentStep.visualModelData?.type === 'audio_wave' && (
               <AudioSimWave
                 transcript={currentStep.visualModelData.audioTranscript || ''}
                 speakerName={currentStep.visualModelData.speakerName || t('lesson.audio')}
@@ -777,6 +777,14 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                   <h3 className="font-display text-base sm:text-lg font-bold text-ink">
                     {localizedQuestionText}
                   </h3>
+                  {interactiveQ.contextSnippet && interactiveQ.contextSnippet.trim().length > 0 && (
+                    <div
+                      data-context-snippet
+                      className="rounded-xl border border-hairline bg-paper p-3.5 text-xs sm:text-sm leading-relaxed text-ink whitespace-pre-line"
+                    >
+                      {interactiveQ.contextSnippet}
+                    </div>
+                  )}
                   {interactiveQ.formulaLatex && (
                     <div className="p-2 bg-paper rounded-lg border border-hairline font-mono font-bold text-brand-dark text-sm inline-block">
                       <Formula source={interactiveQ.formulaLatex} />

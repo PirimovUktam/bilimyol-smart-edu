@@ -82,10 +82,11 @@ export function normalizeFreeTextAnswer(input: string): string {
   return input
     .trim()
     .replace(/,/g, ' ')
+    .replace(/[.!?;]+(?=\s|$)/g, ' ')
     .replace(/[’‘`´\u02BB\u02BC]/g, "'")
     .toLowerCase()
     .replace(/\s+/g, ' ')
-    .replace(/[\s.,!?]+$/g, '')
+    .replace(/[\s.,!?;]+$/g, '')
     .trim();
 }
 
@@ -122,9 +123,7 @@ export function evaluateSentenceOrder(
     return true;
   }
   const joined = submittedTokens.join(' ');
-  const targetCandidates = acceptedAnswers.length > 0
-    ? acceptedAnswers
-    : [orderedTokens.join(' ')];
+  const targetCandidates = [orderedTokens.join(' '), ...acceptedAnswers];
   return matchesAcceptedAnswer(joined, targetCandidates);
 }
 

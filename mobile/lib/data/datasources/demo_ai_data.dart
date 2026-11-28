@@ -55,6 +55,24 @@ const Map<String, AIDemoFeedbackModel> demoAiResponsesData = {
     suggestedActionRu:
         'Давайте закрепим этот шаг на коротком дополнительном упражнении.',
   ),
+  'q_math_func_01_lesson': AIDemoFeedbackModel(
+    courseId: 'course_math_01',
+    questionId: 'q_math_func_01_lesson',
+    misconceptionTitle: 'Ozod son (+3) hisobga olinmagan',
+    misconceptionTitleRu: 'Не учтён свободный член (+3)',
+    explanation:
+        'Siz 2 × 4 ni to‘g‘ri hisoblagansiz, lekin formuladagi +3 ozod hadini qo‘shishni unutdingiz. To‘g‘ri natija 11 bo‘ladi.',
+    explanationRu:
+        'Вы правильно вычислили 2 × 4, но забыли прибавить свободный член +3 из формулы. Верный ответ — 11.',
+    remediationStep:
+        'f(x) = ax + b ko‘rinishida avval ko‘paytirish, so‘ng qo‘shish bajariladi: f(4) = 2·4 + 3 = 11.',
+    remediationStepRu:
+        'В функции вида f(x) = ax + b сначала выполняется умножение, затем сложение: f(4) = 2·4 + 3 = 11.',
+    suggestedAction:
+        'Keling, shu qadamni qisqa mustahkamlash mashqi bilan mustahkamlaymiz.',
+    suggestedActionRu:
+        'Давайте закрепим этот шаг на коротком дополнительном упражнении.',
+  ),
 
   // English listening lesson: "quarter past three" = 15:15 (in the afternoon)
   'q_eng_listening_01_step': AIDemoFeedbackModel(

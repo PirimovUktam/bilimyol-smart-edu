@@ -1,5 +1,5 @@
 -- BilimYo‘l Smart Edu - Seed Data
--- Seed: courses, skills, questions, roadmap_nodes
+-- Seed: courses, skills, questions (deterministically permuted), roadmap_nodes
 
 -- 1. COURSES
 INSERT INTO public.courses (id, title, subject, description, icon_name, primary_color_hex, secondary_color_hex, total_students_estimate, is_active)
@@ -10,7 +10,9 @@ VALUES
   ('course_logic', 'Mantiq', 'logic', 'Mantiqiy fikrlash, deduksiya va intellektual boshqotirmalar.', 'brain', '#10B981', '#059669', 850, true)
 ON CONFLICT (id) DO UPDATE SET
   title = EXCLUDED.title,
-  description = EXCLUDED.description;
+  description = EXCLUDED.description,
+  primary_color_hex = EXCLUDED.primary_color_hex,
+  secondary_color_hex = EXCLUDED.secondary_color_hex;
 
 -- 2. SKILLS
 INSERT INTO public.skills (id, course_id, name, code, description, order_index, icon_name)
@@ -34,45 +36,45 @@ ON CONFLICT (id) DO UPDATE SET
   name = EXCLUDED.name,
   description = EXCLUDED.description;
 
--- 3. QUESTIONS (Placement questions)
+-- 3. QUESTIONS (Placement questions — deterministically permuted so Option-A share <= 40% per subject)
 INSERT INTO public.questions (id, course_id, skill_id, text, context_snippet, options, correct_index, difficulty, explanation, formula_latex, is_placement)
 VALUES
-  ('q_math_p1', 'course_math_01', 'skill_math_algebra', 'Hisoblang: (a + 3)² ifodani soddalashtirganda qaysi natija to‘g‘ri?', NULL, '["a² + 6a + 9", "a² + 9", "a² + 3a + 9", "2a + 6"]'::jsonb, 0, 'medium', 'Qisqa ko‘paytirish formulasiga ko‘ra: (a + b)² = a² + 2ab + b² = a² + 6a + 9.', '(a + 3)^2', true),
-  ('q_math_p2', 'course_math_01', 'skill_math_equations', 'Tenglamani yeching: 3x - 5 = 16. x ning qiymati nechaga teng?', NULL, '["x = 7", "x = 5", "x = 8", "x = 6"]'::jsonb, 0, 'easy', '3x = 16 + 5 => 3x = 21 => x = 7.', '3x - 5 = 16', true),
-  ('q_math_p3', 'course_math_01', 'skill_math_functions', 'Agar f(x) = x² - 4x + 1 bo‘lsa, f(3) ning qiymatini toping.', NULL, '["-2", "4", "1", "-1"]'::jsonb, 0, 'hard', 'f(3) = 3² - 4(3) + 1 = 9 - 12 + 1 = -2.', 'f(3) = 3^2 - 4(3) + 1', true),
+  ('q_math_p1', 'course_math_01', 'skill_math_algebra', 'Hisoblang: (a + 3)² ifodani soddalashtirganda qaysi natija to‘g‘ri?', NULL, '["a² + 9", "a² + 6a + 9", "a² + 3a + 9", "2a + 6"]'::jsonb, 1, 'medium', 'Qisqa ko‘paytirish formulasiga ko‘ra: (a + b)² = a² + 2ab + b² = a² + 6a + 9.', '(a + 3)^2', true),
+  ('q_math_p2', 'course_math_01', 'skill_math_equations', 'Tenglamani yeching: 3x - 5 = 16. x ning qiymati nechaga teng?', NULL, '["x = 5", "x = 8", "x = 7", "x = 6"]'::jsonb, 2, 'easy', '3x = 16 + 5 => 3x = 21 => x = 7.', '3x - 5 = 16', true),
+  ('q_math_p3', 'course_math_01', 'skill_math_functions', 'Agar f(x) = x² - 4x + 1 bo‘lsa, f(3) ning qiymatini toping.', NULL, '["4", "1", "-1", "-2"]'::jsonb, 3, 'hard', 'f(3) = 3² - 4(3) + 1 = 9 - 12 + 1 = -2.', 'f(3) = 3^2 - 4(3) + 1', true),
   ('q_math_p4', 'course_math_01', 'skill_math_graphs', 'y = 2x - 4 to‘g‘ri chizig‘i Oy o‘qini qaysi nuqtada kesib o‘tadi?', NULL, '["(0, -4)", "(2, 0)", "(0, 4)", "(-4, 0)"]'::jsonb, 0, 'medium', 'Oy o‘qi bilan kesishishda x = 0 bo‘ladi: y = 2(0) - 4 = -4. Nuqta: (0, -4).', 'y = 2x - 4', true),
-  ('q_math_p5', 'course_math_01', 'skill_math_functions', 'Agar f(x) = 5 - 2x funksiya berilgan bo‘lsa, qaysi x da f(x) = 1 bo‘ladi?', NULL, '["x = 2", "x = -2", "x = 3", "x = 1"]'::jsonb, 0, 'hard', '5 - 2x = 1 => 2x = 4 => x = 2.', '5 - 2x = 1', true),
+  ('q_math_p5', 'course_math_01', 'skill_math_functions', 'Agar f(x) = 5 - 2x funksiya berilgan bo‘lsa, qaysi x da f(x) = 1 bo‘ladi?', NULL, '["x = -2", "x = 2", "x = 3", "x = 1"]'::jsonb, 1, 'hard', '5 - 2x = 1 => 2x = 4 => x = 2.', '5 - 2x = 1', true),
 
-  ('q_eng_p1', 'course_eng_01', 'skill_eng_vocab', 'Choose the best synonym for the word "Essential":', NULL, '["Crucial", "Optional", "Dangerous", "Rare"]'::jsonb, 0, 'easy', '"Essential" means absolutely necessary or crucial.', NULL, true),
-  ('q_eng_p2', 'course_eng_01', 'skill_eng_grammar', 'Complete the sentence: "If she ____ harder, she would pass the exam."', NULL, '["studied", "studies", "has studied", "will study"]'::jsonb, 0, 'medium', 'Second Conditional structure: If + Past Simple, would + Verb.', NULL, true),
-  ('q_eng_p3', 'course_eng_01', 'skill_eng_listening', 'Audio context: "We decided to postpone the conference from Tuesday to Friday."', 'Speaker: "Due to schedule conflicts, the conference is postponed to Friday."', '["The conference is on Friday", "The conference is on Tuesday", "The conference is canceled", "The conference is next month"]'::jsonb, 0, 'hard', 'The speaker explicitly states the conference was moved to Friday.', NULL, true),
-  ('q_eng_p4', 'course_eng_01', 'skill_eng_reading', 'Read the sentence: "Renewable energy sources are becoming more cost-effective each year."', 'What is the main idea?', '["Clean energy is getting cheaper to produce", "Fossil fuels are disappearing", "Renewable energy is too expensive", "Solar panels are rare"]'::jsonb, 0, 'medium', '"Cost-effective" directly relates to getting cheaper and more affordable.', NULL, true),
-  ('q_eng_p5', 'course_eng_01', 'skill_eng_listening', 'Audio context: "Please submit your homework before midnight, not tomorrow morning."', 'Speaker: "Remember, the deadline is tonight before 12:00 AM."', '["Before 12:00 AM tonight", "Tomorrow morning", "Next week", "Any time tomorrow"]'::jsonb, 0, 'hard', 'The speaker emphasizes the deadline is tonight before midnight.', NULL, true),
+  ('q_eng_p1', 'course_eng_01', 'skill_eng_vocab', 'Choose the best synonym for the word "Essential":', NULL, '["Optional", "Crucial", "Dangerous", "Rare"]'::jsonb, 1, 'easy', '"Essential" means absolutely necessary or crucial.', NULL, true),
+  ('q_eng_p2', 'course_eng_01', 'skill_eng_grammar', 'Complete the sentence: "If she ____ harder, she would pass the exam."', NULL, '["studies", "has studied", "studied", "will study"]'::jsonb, 2, 'medium', 'Second Conditional structure: If + Past Simple, would + Verb.', NULL, true),
+  ('q_eng_p4', 'course_eng_01', 'skill_eng_reading', 'Read the sentence: "Renewable energy sources are becoming more cost-effective each year."', 'What is the main idea?', '["Fossil fuels are disappearing", "Renewable energy is too expensive", "Solar panels are rare", "Clean energy is getting cheaper to produce"]'::jsonb, 3, 'medium', '"Cost-effective" directly relates to getting cheaper and more affordable.', NULL, true),
 
-  -- IT & CODING placement bank (2+ per skill)
-  ('q_it_py_01', 'course_it', 'skill_it_python', 'Python’da o‘zgaruvchi e’lon qilishning to‘g‘ri usuli qaysi?', NULL, '["x = 10", "int x = 10", "var x = 10", "let x = 10"]'::jsonb, 0, 'easy', 'Python’da o‘zgaruvchi turini oldindan yozish shart emas — `x = 10` deb yoziladi.', NULL, true),
-  ('q_it_py_02', 'course_it', 'skill_it_python', 'Quyidagi kodning natijasi nima? `print(3 * "ab")`', NULL, '["ababab", "ab3", "3ab", "33ab"]'::jsonb, 0, 'easy', 'Python’da satrni songa ko‘paytirish uni takrorlaydi: 3 * "ab" = "ababab".', NULL, true),
-  ('q_it_py_03', 'course_it', 'skill_it_python', '`range(5)` qanday qiymatlar ketma-ketligini hosil qiladi?', NULL, '["0,1,2,3,4", "1,2,3,4,5", "0,1,2,3,4,5", "5,4,3,2,1"]'::jsonb, 0, 'medium', '`range(5)` 0 dan 4 gacha (5 kirmaydi) sonlar ketma-ketligini beradi.', NULL, true),
+  -- IT & CODING placement bank
+  ('q_it_py_01', 'course_it', 'skill_it_python', 'Python’da o‘zgaruvchi e’lon qilishning to‘g‘ri usuli qaysi?', NULL, '["int x = 10", "x = 10", "var x = 10", "let x = 10"]'::jsonb, 1, 'easy', 'Python’da o‘zgaruvchi turini oldindan yozish shart emas — `x = 10` deb yoziladi.', NULL, true),
+  ('q_it_py_02', 'course_it', 'skill_it_python', 'Quyidagi kodning natijasi nima? `print(3 * "ab")`', NULL, '["ab3", "3ab", "ababab", "33ab"]'::jsonb, 2, 'easy', 'Python’da satrni songa ko‘paytirish uni takrorlaydi: 3 * "ab" = "ababab".', NULL, true),
+  ('q_it_py_03', 'course_it', 'skill_it_python', '`range(5)` qanday qiymatlar ketma-ketligini hosil qiladi?', NULL, '["1,2,3,4,5", "0,1,2,3,4,5", "5,4,3,2,1", "0,1,2,3,4"]'::jsonb, 3, 'medium', '`range(5)` 0 dan 4 gacha (5 kirmaydi) sonlar ketma-ketligini beradi.', NULL, true),
   ('q_it_py_04', 'course_it', 'skill_it_python', 'Quyidagi `for` sikli necha marta ishlaydi? `for i in range(3):`', NULL, '["3 marta", "2 marta", "4 marta", "Cheksiz"]'::jsonb, 0, 'medium', '`range(3)` → 0,1,2 — ya’ni 3 marta takrorlanadi.', NULL, true),
 
-  ('q_it_web_01', 'course_it', 'skill_it_web', 'HTML’da eng katta sarlavha teg’i qaysi?', NULL, '["<h1>", "<h6>", "<head>", "<title>"]'::jsonb, 0, 'easy', '`<h1>` — eng yuqori darajadagi (eng katta) sarlavha teg’i.', NULL, true),
-  ('q_it_web_02', 'course_it', 'skill_it_web', 'Matn rangini o‘zgartiruvchi CSS xossasi qaysi?', NULL, '["color", "font-color", "text-color", "background"]'::jsonb, 0, 'easy', 'CSS’da matn rangi `color` xossasi bilan belgilanadi.', NULL, true),
-  ('q_it_web_03', 'course_it', 'skill_it_web', 'Giperhavola (link) yaratish uchun qaysi HTML teg’i ishlatiladi?', NULL, '["<a>", "<link>", "<href>", "<url>"]'::jsonb, 0, 'medium', '`<a href="...">` teg’i giperhavola yaratadi.', NULL, true),
+  ('q_it_web_01', 'course_it', 'skill_it_web', 'HTML’da eng katta sarlavha teg’i qaysi?', NULL, '["<h6>", "<h1>", "<head>", "<title>"]'::jsonb, 1, 'easy', '`<h1>` — eng yuqori darajadagi (eng katta) sarlavha teg’i.', NULL, true),
+  ('q_it_web_02', 'course_it', 'skill_it_web', 'Matn rangini o‘zgartiruvchi CSS xossasi qaysi?', NULL, '["font-color", "text-color", "color", "background"]'::jsonb, 2, 'easy', 'CSS’da matn rangi `color` xossasi bilan belgilanadi.', NULL, true),
+  ('q_it_web_03', 'course_it', 'skill_it_web', 'Giperhavola (link) yaratish uchun qaysi HTML teg’i ishlatiladi?', NULL, '["<link>", "<href>", "<url>", "<a>"]'::jsonb, 3, 'medium', '`<a href="...">` teg’i giperhavola yaratadi.', NULL, true),
   ('q_it_web_04', 'course_it', 'skill_it_web', 'Elementga o‘ng tomondan 20px masofa beruvchi CSS xossasi qaysi?', NULL, '["margin-right: 20px", "padding-right: 20px", "right: 20px", "spacing-right: 20px"]'::jsonb, 0, 'medium', 'Tashqi masofa `margin` bilan beriladi: `margin-right`.', NULL, true),
 
   -- LOGIC placement bank
-  ('q_logic_puz_01', 'course_logic', 'skill_logic_puzzles', 'Barcha qushlar uchadi. Chumchu qush. Xulosa nima?', NULL, '["Chumchu uchadi", "Chumchu ucha olmaydi", "Xulosa chiqarib bo‘lmaydi", "Barcha qushlar chumchu"]'::jsonb, 0, 'easy', 'Deduktiv xulosa: barcha qushlar uchsa va chumchu qush bo‘lsa, chumchu ham uchadi.', NULL, true),
-  ('q_logic_puz_02', 'course_logic', 'skill_logic_puzzles', 'Ali Vali’dan katta. Vali Olim’dan katta. Kim eng kichik?', NULL, '["Olim", "Vali", "Ali", "Aniqlab bo‘lmaydi"]'::jsonb, 0, 'easy', 'Zanjir: Ali > Vali > Olim — eng kichigi Olim.', NULL, true),
-  ('q_logic_puz_03', 'course_logic', 'skill_logic_puzzles', 'Agar yomg‘ir yog‘sa, ko‘cha ho‘l bo‘ladi. Ko‘cha ho‘l emas. Nima deyish mumkin?', NULL, '["Yomg‘ir yog‘madi", "Yomg‘ir yog‘di", "Ko‘cha quruq edi", "Xulosa yo‘q"]'::jsonb, 0, 'medium', 'Modus tollens: P→Q, ¬Q ⇒ ¬P. Yomg‘ir yog‘magan.', NULL, true),
+  ('q_logic_puz_01', 'course_logic', 'skill_logic_puzzles', 'Barcha qushlarning pati bor. Chumchuq — qush. To‘g‘ri xulosa qaysi?', NULL, '["Chumchuqning pati yo‘q", "Chumchuqning pati bor", "Xulosa chiqarib bo‘lmaydi", "Barcha qushlar chumchuq"]'::jsonb, 1, 'easy', 'Deduktiv xulosa: barcha qushlarning pati bo‘lsa va chumchuq qush bo‘lsa, chumchuqning ham pati bor.', NULL, true),
+  ('q_logic_puz_02', 'course_logic', 'skill_logic_puzzles', 'Ali Vali’dan katta. Vali Olim’dan katta. Kim eng kichik?', NULL, '["Vali", "Ali", "Olim", "Aniqlab bo‘lmaydi"]'::jsonb, 2, 'easy', 'Zanjir: Ali > Vali > Olim — eng kichigi Olim.', NULL, true),
+  ('q_logic_puz_03', 'course_logic', 'skill_logic_puzzles', 'Agar yomg‘ir yog‘sa, ko‘cha ho‘l bo‘ladi. Ko‘cha ho‘l emas. Nima deyish mumkin?', NULL, '["Yomg‘ir yog‘di", "Ko‘cha quruq edi", "Xulosa yo‘q", "Yomg‘ir yog‘madi"]'::jsonb, 3, 'medium', 'Modus tollens: P→Q, ¬Q ⇒ ¬P. Yomg‘ir yog‘magan.', NULL, true),
   ('q_logic_puz_04', 'course_logic', 'skill_logic_puzzles', 'Uch do‘st — Ali, Vali, Olim — navbatda turishdi. Ali eng oldinda emas. Vali eng oxirida ham emas. Olim Vali’dan keyin. Tartib qanday?', NULL, '["Vali – Ali – Olim", "Ali – Vali – Olim", "Olim – Vali – Ali", "Vali – Olim – Ali"]'::jsonb, 0, 'hard', 'Olim oxirida (Vali’dan keyin). Ali oldinda emas → 2-o‘rinda. Vali esa oxirida emas va Olim’dan oldin → 1-o‘rinda. Javob: Vali – Ali – Olim.', NULL, true),
 
-  ('q_logic_pat_01', 'course_logic', 'skill_logic_patterns', 'Ketma-ketlikdagi keyingi son: 3, 6, 12, 24, ...', NULL, '["48", "36", "30", "42"]'::jsonb, 0, 'easy', 'Har bir son oldingisidan 2 baravar: 24 × 2 = 48.', NULL, true),
-  ('q_logic_pat_02', 'course_logic', 'skill_logic_patterns', 'Ketma-ketlikdagi keyingi son: 5, 9, 17, 33, ...', NULL, '["65", "49", "60", "66"]'::jsonb, 0, 'medium', 'Qonuniyat: har son oldingisidan 2×−1 → 33×2−1=65.', NULL, true),
-  ('q_logic_pat_03', 'course_logic', 'skill_logic_patterns', 'Kvadratlar ketma-ketligi: 1, 4, 9, 16, 25, ... keyingi son?', NULL, '["36", "30", "35", "49"]'::jsonb, 0, 'medium', 'n² ketma-ketligi: 1²,2²,3²,4²,5²,6²=36.', NULL, true),
-  ('q_logic_pat_04', 'course_logic', 'skill_logic_patterns', 'Ketma-ketlik: 2, 3, 5, 9, 17, ... keyingi son?', NULL, '["33", "26", "31", "25"]'::jsonb, 0, 'hard', 'Har son = oldingisi×2−1: 2→3, 3→5, 5→9, 9→17, 17→33.', NULL, true)
+  ('q_logic_pat_01', 'course_logic', 'skill_logic_patterns', 'Ketma-ketlikdagi keyingi son: 3, 6, 12, 24, ...', NULL, '["36", "48", "30", "42"]'::jsonb, 1, 'easy', 'Har bir son oldingisidan 2 baravar: 24 × 2 = 48.', NULL, true),
+  ('q_logic_pat_02', 'course_logic', 'skill_logic_patterns', 'Ketma-ketlikdagi keyingi son: 5, 9, 17, 33, ...', NULL, '["49", "60", "65", "66"]'::jsonb, 2, 'medium', 'Qonuniyat: har son oldingisidan 2×−1 → 33×2−1=65.', NULL, true),
+  ('q_logic_pat_03', 'course_logic', 'skill_logic_patterns', 'Ketma-ketlikdagi keyingi sonni toping: 1, 4, 9, 16, 25, ...', NULL, '["30", "35", "36", "49"]'::jsonb, 2, 'medium', 'n² ketma-ketligi: 1², 2², 3², 4², 5², 6² = 36.', NULL, true),
+  ('q_logic_pat_04', 'course_logic', 'skill_logic_patterns', 'Ketma-ketlikdagi keyingi sonni toping: 1, 2, 6, 24, 120, ...', NULL, '["240", "720", "600", "360"]'::jsonb, 1, 'hard', 'Ko‘paytuvchi har qadamda 1 ga ortadi (×2, ×3, ×4, ×5, ×6): 120 × 6 = 720.', NULL, true)
 ON CONFLICT (id) DO UPDATE SET
   text = EXCLUDED.text,
-  options = EXCLUDED.options;
+  options = EXCLUDED.options,
+  correct_index = EXCLUDED.correct_index,
+  explanation = EXCLUDED.explanation;
 
 -- 4. ROADMAP NODES
 INSERT INTO public.roadmap_nodes (id, course_id, skill_id, title, description, prerequisites, required_score, is_reinforcement, target_lesson_id, estimated_minutes, order_index, is_active)
@@ -89,11 +91,11 @@ VALUES
 
   -- IT & CODING path
   ('node_it_python', 'course_it', 'skill_it_python', 'Python asoslari', 'O‘zgaruvchilar, ma’lumot turlari va oddiy algoritmlar.', '[]'::jsonb, 50, false, 'lesson_it_python_01', 15, 1.0, true),
-  ('node_it_web', 'course_it', 'skill_it_web', 'Veb sahifa tuzilishi', 'HTML teglar, CSS uslublar va sahifa elementlarini joylashtirish.', '["node_it_python"]'::jsonb, 50, false, 'lesson_it_web_01', 20, 2.0, true),
+  ('node_it_web', 'course_it', 'skill_it_web', 'Veb sahifa tuzilishi', 'HTML teglar, CSS uslublar va sahifa elementlarini joylashtirish.', '[]'::jsonb, 50, false, 'lesson_it_web_01', 20, 2.0, true),
 
   -- LOGIC path
   ('node_logic_puzzles', 'course_logic', 'skill_logic_puzzles', 'Mantiqiy boshqotirmalar', 'Deduktiv xulosalar va shartli mulohazalarni yechish.', '[]'::jsonb, 50, false, 'lesson_logic_puzzles_01', 15, 1.0, true),
-  ('node_logic_patterns', 'course_logic', 'skill_logic_patterns', 'Qonuniyatlar', 'Sonli va shakl qonuniyatlarini topish va davom ettirish.', '["node_logic_puzzles"]'::jsonb, 50, false, 'lesson_logic_patterns_01', 18, 2.0, true)
+  ('node_logic_patterns', 'course_logic', 'skill_logic_patterns', 'Qonuniyatlar', 'Sonli va shakl qonuniyatlarini topish va davom ettirish.', '[]'::jsonb, 50, false, 'lesson_logic_patterns_01', 18, 2.0, true)
 ON CONFLICT (id) DO UPDATE SET
   title = EXCLUDED.title,
   description = EXCLUDED.description

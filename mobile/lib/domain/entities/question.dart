@@ -116,9 +116,10 @@ String normalizeTextAnswer(String input) {
       .replaceAll('\u00b4', "'")
       .replaceAll('`', "'")
       .replaceAll(',', ' ')
+      .replaceAll(RegExp(r'[.!?;]+(?=\s|$)'), ' ')
       .replaceAll(RegExp(r'\s+'), ' ')
       .toLowerCase()
-      .replaceAll(RegExp(r'[.!?]+$'), '')
+      .replaceAll(RegExp(r'[.!?;]+$'), '')
       .trim();
   return value;
 }

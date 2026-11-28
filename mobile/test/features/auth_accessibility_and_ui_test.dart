@@ -3361,12 +3361,13 @@ void main() {
 
               if (entry.$3 == 'b1_exit_sentenceOrder') {
                 final tokens = [
-                  'The mentor',
+                  'the mentor',
                   'said that',
-                  'we ought',
-                  'to test',
-                  'our backup',
-                  'plan today.',
+                  'we',
+                  'ought to',
+                  'test',
+                  'our backup plan',
+                  'today',
                 ];
                 for (final tok in tokens) {
                   final chip = find.widgetWithText(ActionChip, tok);

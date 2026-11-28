@@ -736,7 +736,8 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
                     ),
                   ),
                 ),
-                if (resolvedAudio != null) ...[
+                if (resolvedAudio != null &&
+                    (!isNativePrompt || _isRevealed)) ...[
                   const SizedBox(width: 8),
                   Semantics(
                     button: true,

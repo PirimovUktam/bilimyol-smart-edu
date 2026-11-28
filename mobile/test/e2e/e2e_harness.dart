@@ -549,9 +549,9 @@ const Map<String, QuestionAnswerPair> placementAnswerOracle = {
   ),
 
   // Logic
-  'Barcha qushlar uchadi': QuestionAnswerPair(
-    correct: 'Chumchu uchadi',
-    wrong: 'Chumchu ucha olmaydi',
+  'Barcha qushlarning pati bor': QuestionAnswerPair(
+    correct: 'Chumchuqning pati bor',
+    wrong: 'Chumchuqning pati yo‘q',
   ),
   'Ali Vali’dan katta': QuestionAnswerPair(correct: 'Olim', wrong: 'Vali'),
   'yomg‘ir yog‘sa': QuestionAnswerPair(
@@ -565,7 +565,7 @@ const Map<String, QuestionAnswerPair> placementAnswerOracle = {
   '3, 6, 12, 24': QuestionAnswerPair(correct: '48', wrong: '36'),
   '5, 9, 17, 33': QuestionAnswerPair(correct: '65', wrong: '49'),
   '1, 4, 9, 16, 25': QuestionAnswerPair(correct: '36', wrong: '30'),
-  '2, 3, 5, 9, 17': QuestionAnswerPair(correct: '33', wrong: '26'),
+  '1, 2, 6, 24, 120': QuestionAnswerPair(correct: '720', wrong: '240'),
 };
 
 /// Opaque-box oracle for interactive lessons & reinforcement exercises.
@@ -590,6 +590,10 @@ const Map<String, QuestionAnswerPair> lessonAnswerOracle = {
     wrong: 'Good night, Mrs. Azizova.',
   ),
   'print("Kitob")': QuestionAnswerPair(correct: 'Kitob', wrong: 'print'),
+  'Matnni ekranga chiqaradigan buyruq': QuestionAnswerPair(
+    correct: 'print',
+    wrong: 'Salom',
+  ),
   '2 savatda jami nechta olma': QuestionAnswerPair(correct: '6', wrong: '5'),
   'I ___ a student': QuestionAnswerPair(correct: 'am', wrong: 'is'),
   'print(3 + 4)': QuestionAnswerPair(correct: '7', wrong: '34'),
@@ -597,9 +601,13 @@ const Map<String, QuestionAnswerPair> lessonAnswerOracle = {
     correct: '4 + 1 = 5',
     wrong: '4 + 1 = 7',
   ),
+  'Qaysi gap savol': QuestionAnswerPair(
+    correct: 'Bugun qaysi kun?',
+    wrong: 'Bir kunda 24 soat bor.',
+  ),
   '«2 + 2 = 4» rost': QuestionAnswerPair(correct: 'Yolg‘on', wrong: 'Rost'),
 
-  // Curated roadmap lessons & reinforcements
+  // Curated roadmap lessons & reinforcements (synced across Canonical/Web/Mobile/SQL)
   '(x + 2)² yoyilmasida': QuestionAnswerPair(correct: '4', wrong: '2'),
   '(x − 5)² ni oching': QuestionAnswerPair(
     correct: 'x² − 10x + 25',
@@ -607,51 +615,57 @@ const Map<String, QuestionAnswerPair> lessonAnswerOracle = {
   ),
   '5x − 4 = 16': QuestionAnswerPair(correct: '4', wrong: '3'),
   '3x + 8 = −4': QuestionAnswerPair(correct: '−4', wrong: '4'),
+  'f(4) ni toping': QuestionAnswerPair(correct: '11', wrong: '8'),
   'f(4) qiymati qancha': QuestionAnswerPair(correct: '11', wrong: '8'),
   'Agar x = 2 bo‘lsa, f(x) nechaga teng': QuestionAnswerPair(
     correct: '8',
     wrong: '6',
   ),
-  'f(3) qiymatini hisoblang': QuestionAnswerPair(correct: '-2', wrong: '4'),
-  'f(4) ning qiymati qancha': QuestionAnswerPair(correct: '11', wrong: '19'),
-  'y = -3x + 6 chizig‘i Ox o‘qini': QuestionAnswerPair(
-    correct: '(2, 0)',
-    wrong: '(0, 6)',
+  '5 - 2x = 1 tenglamani yeching': QuestionAnswerPair(
+    correct: 'x = 2',
+    wrong: 'x = -2',
   ),
-  'y = 4x - 8 chizig‘i Ox o‘qini': QuestionAnswerPair(
+  'f(x) = 4x + 1 berilgan': QuestionAnswerPair(
+    correct: 'x = 3',
+    wrong: 'x = 4',
+  ),
+  'y = 3x - 6 funksiyaning Ox o‘qi': QuestionAnswerPair(
     correct: '(2, 0)',
-    wrong: '(0, -8)',
+    wrong: '(0, -6)',
+  ),
+  'y = 2x - 4 funksiyasi Oy o‘qini': QuestionAnswerPair(
+    correct: '(0, -4)',
+    wrong: '(2, 0)',
   ),
   'ma’ruza soat nechada boshlanadi': QuestionAnswerPair(
     correct: '15:15 (quarter past three)',
     wrong: '15:30 (half past three)',
   ),
   'Half past four': QuestionAnswerPair(correct: '16:30', wrong: '16:15'),
-  'closest synonym for the word "Crucial"': QuestionAnswerPair(
-    correct: 'Extremely important',
-    wrong: 'Very easy',
-  ),
   'If she studies hard': QuestionAnswerPair(
     correct: 'will pass',
     wrong: 'passed',
   ),
-  'n = 7 * 3': QuestionAnswerPair(correct: '21', wrong: '73'),
-  'print(10 // 3)': QuestionAnswerPair(correct: '3', wrong: '3.333'),
-  'Giperhavola (link) uchun qaysi HTML': QuestionAnswerPair(
-    correct: '<a>',
-    wrong: '<link>',
+  'print(int("12") + 3)': QuestionAnswerPair(correct: '15', wrong: '123'),
+  '"6" + "2" ifodasi': QuestionAnswerPair(correct: '"62"', wrong: '8'),
+  'asosiy mazmuni uchun qaysi HTML': QuestionAnswerPair(
+    correct: '<main>',
+    wrong: '<nav>',
   ),
-  'matn rangini o‘zgartiruvchi CSS': QuestionAnswerPair(
-    correct: 'color',
-    wrong: 'font-color',
+  'Asosiy sarlavha uchun qaysi HTML': QuestionAnswerPair(
+    correct: '<h1>',
+    wrong: '<p>',
   ),
-  'Barcha qushlar uchadi. Chumchu qush.': QuestionAnswerPair(
-    correct: 'Chumchu uchadi',
-    wrong: 'Chumchu ucha olmaydi',
+  'chiroq yoqilgan bo‘lsa, xona yorug‘': QuestionAnswerPair(
+    correct: 'Xulosa uchun ma’lumot yetarli emas',
+    wrong: 'U albatta yoqilgan',
   ),
-  'Ali > Vali, Vali > Olim': QuestionAnswerPair(correct: 'Olim', wrong: 'Vali'),
-  '5, 9, 17, 33, ...': QuestionAnswerPair(correct: '65', wrong: '49'),
-  '1, 4, 9, 16, 25, ...': QuestionAnswerPair(correct: '36', wrong: '30'),
+  '«Agar A bo‘lsa, B» rost va A rost': QuestionAnswerPair(
+    correct: 'B rost',
+    wrong: 'B yolg‘on',
+  ),
+  '4, 7, 11, 16, 22, ...': QuestionAnswerPair(correct: '29', wrong: '27'),
+  '3, 6, 12, 24, 48, ...': QuestionAnswerPair(correct: '96', wrong: '72'),
 };
 
 /// Configures viewport, text scale, platform brightness, reduced motion,

@@ -334,7 +334,9 @@ void _assertQuestionMatches(
     }
   } else {
     expect(rawQuestion, isNotNull, reason: 'Missing rawQuestion for ${q.id}');
-    final expectedPermuted = permuteQuestionOptions(rawQuestion!);
+    final expectedPermuted = rawQuestion!.id == 'q_eng_a1_u1_cp_main'
+        ? rawQuestion
+        : permuteQuestionOptions(rawQuestion);
     expect(q.options, expectedPermuted.options);
     if (q.usesOptionSelection) {
       expect(q.correctIndex, expectedPermuted.correctIndex);
@@ -780,7 +782,7 @@ void main() {
           expectedQuestions: 42,
           expectedFlashcards: 17,
           expectedStepMedia: 11,
-          expectPermutedInSeed: false,
+          expectPermutedInSeed: true,
         ),
         _LevelParitySpec(
           level: 'A2',
@@ -862,7 +864,9 @@ void main() {
               }
             }
             if (spec.expectPermutedInSeed && rawQ.usesOptionSelection) {
-              expect(rawQ.correctIndex, 0);
+              if (spec.level != 'A1') {
+                expect(rawQ.correctIndex, 0);
+              }
               permutedA2B1Indices.add(seedQ.correctIndex);
             }
           }

@@ -562,6 +562,51 @@ if (fs.existsSync(placementPath)) {
   assert(distinctCorrectIndices.size >= 3, `placement-questions.json correctIndex must span >= 3 positions, got ${distinctCorrectIndices.size}`);
 }
 
+// 6. W2-B1 Gate: Uzbek prose presence on all levels (including B1) & clean sentence_order tokens
+const untranslatedEnglishLeadRe =
+  /^(Travel Logistics|Unit \d+ Checkpoint|Work, Study|Sequential Storytelling|Discussions, Advice|B1 Integrated|You learn how|Verify your|Read an official|Audit a museum|Complete the B1|Correct!\s+[A-Z]|Listen to the |Read the short |Write a \d|Compare two |Choose the correct )/i;
+const uzbekLexicalRe =
+  /\b(va|uchun|bilan|qoida|qoidasi|dars|mashq|savol|savoli|javob|agar|hamda|yoki|bo‘yicha|qanday|to‘g‘ri|shakli|zamon|gap|mavzu|vazifa|maqsad|sinov|sinovi|bo‘lim|modul|o‘zgarish|sayohat|hikoya|qaror|tushunish|muhokama|tinglang|tinglash|o‘qing|o‘qish|tanlang|tanlash|asosiy|tushuncha|iboralarni|eslab|kun|vaqt|vaqtiga|vaqtini|salomlashish|suhbat|suhbati|suhbatni|kartochkalari|namunasini|namunasi|kundalik|hayot|misol|misoli|misolni|joylashuv|yakuni|yakuniy|yakunlash|matn|matndagi|yozma|nutq|ibora|so‘z|fe’l|olmosh|artikl|predlog|predlogi|bog‘lovchi|tartib|jadval|xona|xonadagi|narx|narxi|xarid|reja|e’lon|vokzal|aeroport|mehmonxona|muzey|jamoa|tavsiya|natija|sabab|holat|shart|kerak|mumkin|bo‘ladi|ishlatiladi|anglatadi|bildiradi|ifodalaydi|ko‘rsatadi|berilgan|tuziladi|mos|aniq|aniqlang|qadamli|tanishtiruv|formulasi|maktabdagi|odatlar|grammatika|grammatik|buyumlarni|topamiz|avtobus|xatoni|tuzatish|bilimingizni|tekshiring|qisqa|xabar|xabari|tuzilishi|uchrashuv|yozish|yozuv|tayyorgarlik|rahmat|degani|usul|usuli|soat|chorak|yarim|kechqurun|yashil|orqasida|chegirma|qabulxona|tasdiqlaydi)\b|[‘’]|o‘|g‘/i;
+
+for (const { lvl, doc } of loadedLevels) {
+  for (const lesson of doc.lessons) {
+    assert(
+      !untranslatedEnglishLeadRe.test(lesson.title ?? '') && uzbekLexicalRe.test(lesson.title ?? ''),
+      `${lvl}:${lesson.id} title missing Uzbek localization`,
+    );
+    assert(
+      !untranslatedEnglishLeadRe.test(lesson.summary ?? '') && uzbekLexicalRe.test(lesson.summary ?? ''),
+      `${lvl}:${lesson.id} summary missing Uzbek localization`,
+    );
+    for (const step of lesson.steps) {
+      assert(
+        !untranslatedEnglishLeadRe.test(step.title ?? '') && uzbekLexicalRe.test(step.title ?? ''),
+        `${lvl}:${lesson.id}.${step.id} step title missing Uzbek localization`,
+      );
+      assert(
+        !untranslatedEnglishLeadRe.test(step.content ?? '') && uzbekLexicalRe.test(step.content ?? ''),
+        `${lvl}:${lesson.id}.${step.id} step content missing Uzbek localization`,
+      );
+    }
+    const qs = [
+      ...lesson.steps.map((s) => s.interactiveQuestion).filter(Boolean),
+      lesson.reinforcementExercise,
+      lesson.alternateExercise,
+    ].filter(Boolean);
+    for (const q of qs) {
+      assert(
+        !untranslatedEnglishLeadRe.test(q.explanation ?? '') && uzbekLexicalRe.test(q.explanation ?? ''),
+        `${lvl}:${q.id} explanation missing Uzbek localization`,
+      );
+      if (q.questionType === 'sentence_order') {
+        for (const tok of q.orderedTokens ?? []) {
+          assert(!/[.!?,]$/.test(tok), `${lvl}:${q.id} sentence_order token '${tok}' ends with punctuation spoiler`);
+        }
+      }
+    }
+  }
+}
+
 if (errors.length > 0) {
   for (const err of errors) console.error(`ERROR: ${err}`);
   process.exit(1);

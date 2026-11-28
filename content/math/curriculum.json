@@ -1,0 +1,631 @@
+{
+  "courseId": "course_math_01",
+  "subject": "mathematics",
+  "title": "Matematika",
+  "description": "Mantiqiy fikrlash, masalalar va funksiyalarni chuqur mustahkamlash kursi.",
+  "primaryColor": "#2563EB",
+  "secondaryColor": "#3B82F6",
+  "starterLessonId": "lesson_math_starter",
+  "foundationLessonIds": [
+    "lesson_math_starter",
+    "lesson_math_foundation_02"
+  ],
+  "skills": [
+    "skill_math_algebra",
+    "skill_math_equations",
+    "skill_math_functions",
+    "skill_math_graphs"
+  ],
+  "lessons": [
+    {
+      "id": "lesson_math_algebra_01",
+      "courseId": "course_math_01",
+      "skillId": "skill_math_algebra",
+      "title": "Kvadratni ochish",
+      "estimatedMinutes": 8,
+      "summary": "(a+b)² ni ochishda a² va b² orasidagi 2ab hadini yozing. Bu (a+b)(a+b) ni ko‘paytirishda hosil bo‘ladigan ikki bir xil ab hadining yig‘indisi.",
+      "steps": [
+        {
+          "id": "lesson_math_algebra_01_concept",
+          "stepNumber": 1,
+          "type": "concept",
+          "title": "Qoida",
+          "content": "(a+b)² ni ochishda a² va b² orasidagi 2ab hadini yozing. Bu (a+b)(a+b) ni ko‘paytirishda hosil bo‘ladigan ikki bir xil ab hadining yig‘indisi."
+        },
+        {
+          "id": "lesson_math_algebra_01_example",
+          "stepNumber": 2,
+          "type": "visual_example",
+          "title": "Ishlangan misol",
+          "content": "Masalan, (x+3)² = x² + 6x + 9. Manfiy ishorali holatda (x−3)² = x² − 6x + 9."
+        },
+        {
+          "id": "lesson_math_algebra_01_test",
+          "stepNumber": 3,
+          "type": "interactive_question",
+          "title": "Bilimingizni tekshiring",
+          "content": "Variantlardan birini tanlang.",
+          "interactiveQuestion": {
+            "id": "q_live_math_algebra_01_quiz",
+            "courseId": "course_math_01",
+            "skillId": "skill_math_algebra",
+            "text": "(x + 2)² yoyilmasida x oldidagi koeffitsiyent nechaga teng?",
+            "options": [
+              "4",
+              "2",
+              "8",
+              "1"
+            ],
+            "correctIndex": 0,
+            "explanation": "Aralash had 2 · x · 2 = 4x.",
+            "difficulty": "medium"
+          }
+        }
+      ],
+      "reinforcementExercise": {
+        "id": "q_live_math_algebra_01_practice",
+        "courseId": "course_math_01",
+        "skillId": "skill_math_algebra",
+        "text": "(x − 5)² ni oching.",
+        "options": [
+          "x² − 10x + 25",
+          "x² − 5x + 25",
+          "x² + 10x + 25",
+          "x² − 25"
+        ],
+        "correctIndex": 0,
+        "explanation": "O‘rtadagi had −2 · 5 · x = −10x, oxirgi had esa (−5)² = 25.",
+        "difficulty": "medium"
+      }
+    },
+    {
+      "id": "lesson_math_equations_01",
+      "courseId": "course_math_01",
+      "skillId": "skill_math_equations",
+      "title": "Chiziqli tenglamani yechish",
+      "estimatedMinutes": 9,
+      "summary": "Tenglikni saqlash uchun ikkala tomonga bir xil amal qo‘llanadi. Avval noma’lumli hadni ajrating, keyin uning koeffitsiyentiga bo‘ling.",
+      "steps": [
+        {
+          "id": "lesson_math_equations_01_concept",
+          "stepNumber": 1,
+          "type": "concept",
+          "title": "Qoida",
+          "content": "Tenglikni saqlash uchun ikkala tomonga bir xil amal qo‘llanadi. Avval noma’lumli hadni ajrating, keyin uning koeffitsiyentiga bo‘ling."
+        },
+        {
+          "id": "lesson_math_equations_01_example",
+          "stepNumber": 2,
+          "type": "visual_example",
+          "title": "Ishlangan misol",
+          "content": "2x + 3 = 11 bo‘lsa, ikkala tomondan 3 ayirib 2x = 8 ni olamiz. Ikkala tomonni 2 ga bo‘lsak, x = 4."
+        },
+        {
+          "id": "lesson_math_equations_01_test",
+          "stepNumber": 3,
+          "type": "interactive_question",
+          "title": "Bilimingizni tekshiring",
+          "content": "Variantlardan birini tanlang.",
+          "interactiveQuestion": {
+            "id": "q_demo_math_equations_01_quiz",
+            "courseId": "course_math_01",
+            "skillId": "skill_math_equations",
+            "text": "5x − 4 = 16 tenglamasini yeching.",
+            "options": [
+              "4",
+              "3",
+              "5",
+              "−4"
+            ],
+            "correctIndex": 0,
+            "explanation": "Ikkala tomonga 4 qo‘shsak, 5x = 20. Javob 4.",
+            "difficulty": "medium"
+          }
+        }
+      ],
+      "reinforcementExercise": {
+        "id": "q_demo_math_equations_01_practice",
+        "courseId": "course_math_01",
+        "skillId": "skill_math_equations",
+        "text": "3x + 8 = −4 tenglamasida x ni toping.",
+        "options": [
+          "−4",
+          "4",
+          "−12",
+          "−2"
+        ],
+        "correctIndex": 0,
+        "explanation": "8 ni ayirsak, 3x = −12. Demak, x = −4.",
+        "difficulty": "medium"
+      }
+    },
+    {
+      "id": "lesson_math_functions_01",
+      "courseId": "course_math_01",
+      "skillId": "skill_math_functions",
+      "title": "Funksiya nima? Asosiy tushunchalar",
+      "estimatedMinutes": 10,
+      "summary": "Funksiya tushunchasi, argument o‘rniga son qo‘yish va qiymatni to‘g‘ri hisoblash qoidalari.",
+      "steps": [
+        {
+          "id": "math_step_1",
+          "stepNumber": 1,
+          "type": "concept",
+          "title": "1. Funksiya nima?",
+          "subtitle": "Asosiy tushuncha va mantiq",
+          "content": "Funksiya — bu bitta to‘plamdagi har bir elementga (argument $x$) ikkinchi to‘plamdagi yagona elementni (funksiya qiymati $f(x)$) mos qo‘yuvchi qoidadir.",
+          "highlightNotes": [
+            "x — erkli o‘zgaruvchi (argument, kiruvchi qiymat)",
+            "f(x) — erksiz o‘zgaruvchi (natija, chiquvchi qiymat)",
+            "Har bir x ga faqat BITTA y mos kelishi shart."
+          ]
+        },
+        {
+          "id": "math_step_2",
+          "stepNumber": 2,
+          "type": "formula",
+          "title": "2. Chiziqli Funksiya Formulasi",
+          "subtitle": "f(x) = ax + b ko‘rinishi",
+          "content": "Chiziqli funksiyada har qanday $x$ berilganda, avval uni $a$ koeffitsiyentiga ko‘paytiramiz, so‘ng $b$ ozod hadini qo‘shamiz.",
+          "formulaData": {
+            "latex": "f(x) = 2x + 3",
+            "description": "Misol uchun f(x) = 2x + 3 funksiyasini ko‘rib chiqaylik.",
+            "variables": [
+              {
+                "symbol": "x",
+                "meaning": "Argument (kiruvchi son)"
+              },
+              {
+                "symbol": "2",
+                "meaning": "Burchak koeffitsiyenti (ko‘paytuvchi)"
+              },
+              {
+                "symbol": "+3",
+                "meaning": "Ozod son (qo‘shiluvchi)"
+              }
+            ]
+          }
+        },
+        {
+          "id": "math_step_3",
+          "stepNumber": 3,
+          "type": "visual_example",
+          "title": "3. Vizual Nuqtalar va Moslik",
+          "subtitle": "Grafikda qiymatlarning joylashuvi",
+          "content": "Agar $x = 1$ bo‘lsa: $f(1) = 2(1) + 3 = 5$. Nuqta: (1, 5).\nAgar $x = 2$ bo‘lsa: $f(2) = 2(2) + 3 = 7$. Nuqta: (2, 7).\nAgar $x = 0$ bo‘lsa: $f(0) = 3$. To‘g‘ri chiziq hosil bo‘ladi.",
+          "visualModelData": {
+            "type": "function_graph",
+            "functionExpr": "f(x) = 2x + 3",
+            "points": [
+              {
+                "x": 0,
+                "y": 3,
+                "label": "(0, 3)"
+              },
+              {
+                "x": 1,
+                "y": 5,
+                "label": "(1, 5)"
+              },
+              {
+                "x": 2,
+                "y": 7,
+                "label": "(2, 7)"
+              },
+              {
+                "x": 4,
+                "y": 11,
+                "label": "(4, 11)"
+              }
+            ]
+          }
+        },
+        {
+          "id": "math_step_4",
+          "stepNumber": 4,
+          "type": "interactive_question",
+          "title": "4. Amaliy Mashq",
+          "subtitle": "Bilimingizni sinab ko‘ring",
+          "content": "f(x) = 2x + 3 funksiyasi berilgan. Agar x = 4 bo‘lsa, f(x) ning qiymati nechaga teng?",
+          "interactiveQuestion": {
+            "id": "q_math_func_01_lesson",
+            "courseId": "course_math_01",
+            "skillId": "skill_math_functions",
+            "text": "f(x) = 2x + 3 funksiyasida x = 4 bo‘lsa, f(4) ni toping:",
+            "formulaLatex": "f(4) = 2 \\cdot 4 + 3 = ?",
+            "options": [
+              "11",
+              "8",
+              "14",
+              "9"
+            ],
+            "correctIndex": 0,
+            "difficulty": "medium",
+            "explanation": "x = 4 qo‘yilganda: f(4) = 2(4) + 3 = 8 + 3 = 11 bo‘ladi."
+          }
+        }
+      ],
+      "reinforcementExercise": {
+        "id": "q_math_func_02_lesson",
+        "courseId": "course_math_01",
+        "skillId": "skill_math_functions",
+        "text": "Mustahkamlash: f(x) = 3x + 2 funksiya berilgan. Agar x = 2 bo‘lsa, f(x) nechaga teng bo‘ladi?",
+        "formulaLatex": "f(2) = 3(2) + 2 = ?",
+        "options": [
+          "8",
+          "6",
+          "7",
+          "5"
+        ],
+        "correctIndex": 0,
+        "difficulty": "easy",
+        "explanation": "f(2) = 3 × 2 + 2 = 6 + 2 = 8."
+      }
+    },
+    {
+      "id": "lesson_math_functions_02",
+      "courseId": "course_math_01",
+      "skillId": "skill_math_functions",
+      "title": "Funksiya qiymatini topish va tenglama tuzish",
+      "estimatedMinutes": 12,
+      "summary": "Berilgan funksiya qiymatidan argumentni topish va teskari amallarni bajarish usullari.",
+      "steps": [
+        {
+          "id": "math2_step_1",
+          "stepNumber": 1,
+          "type": "concept",
+          "title": "1. Teskari masalalar",
+          "subtitle": "f(x) ma’lum bo‘lganda x ni topish",
+          "content": "Ba’zida funksiyaning natijasi beriladi va argumentni topish so‘raladi. Bu chiziqli tenglamaga aylanadi.",
+          "highlightNotes": [
+            "Agar f(x) = y berilsa, ax + b = y tenglama yechiladi.",
+            "Noma’lum x ni yolg‘izlatish uchun ozod son narigi tomonga qarama-qarshi ishora bilan o‘tadi."
+          ]
+        },
+        {
+          "id": "math2_step_2",
+          "stepNumber": 2,
+          "type": "formula",
+          "title": "2. Misol tahlili",
+          "subtitle": "f(x) = 3x - 5 = 13",
+          "content": "Misol: f(x) = 3x - 5 funksiyasi berilgan. Qaysi x da f(x) = 13 bo‘ladi?",
+          "formulaData": {
+            "latex": "3x - 5 = 13 \\implies 3x = 18 \\implies x = 6",
+            "description": "Demak, x = 6 bo‘lganda funksiya qiymati 13 ga teng.",
+            "variables": [
+              {
+                "symbol": "3x",
+                "meaning": "Noma’lumli had"
+              },
+              {
+                "symbol": "18",
+                "meaning": "13 + 5 yig‘indisi"
+              },
+              {
+                "symbol": "x = 6",
+                "meaning": "Javob: 18 / 3"
+              }
+            ]
+          }
+        },
+        {
+          "id": "math2_step_3",
+          "stepNumber": 3,
+          "type": "interactive_question",
+          "title": "3. Amaliy Sinov",
+          "subtitle": "Teskari qiymatni toping",
+          "content": "f(x) = 5 - 2x funksiyasi berilgan. Agar f(x) = 1 bo‘lsa, x nechaga teng?",
+          "interactiveQuestion": {
+            "id": "q_math_func_04_lesson",
+            "courseId": "course_math_01",
+            "skillId": "skill_math_functions",
+            "text": "5 - 2x = 1 tenglamani yeching:",
+            "formulaLatex": "5 - 2x = 1",
+            "options": [
+              "x = 2",
+              "x = -2",
+              "x = 3",
+              "x = 1"
+            ],
+            "correctIndex": 0,
+            "difficulty": "medium",
+            "explanation": "5 - 2x = 1 => -2x = -4 => x = 2."
+          }
+        }
+      ],
+      "reinforcementExercise": {
+        "id": "q_math_func_03_lesson",
+        "courseId": "course_math_01",
+        "skillId": "skill_math_functions",
+        "text": "Mustahkamlash: f(x) = 4x + 1 berilgan. f(x) = 13 bo‘lsa, x ni toping.",
+        "formulaLatex": "4x + 1 = 13",
+        "options": [
+          "x = 3",
+          "x = 4",
+          "x = 2",
+          "x = 5"
+        ],
+        "correctIndex": 0,
+        "difficulty": "easy",
+        "explanation": "4x = 12 => x = 3."
+      }
+    },
+    {
+      "id": "lesson_math_functions_03",
+      "courseId": "course_math_01",
+      "skillId": "skill_math_graphs",
+      "title": "Chiziqli funksiya grafigi va kesishish nuqtalari",
+      "estimatedMinutes": 15,
+      "summary": "Koordinatalar tekisligida to‘g‘ri chiziq yasash, burchak koeffitsiyenti va o‘qlar bilan kesishish nuqtalarini aniqlash.",
+      "steps": [
+        {
+          "id": "math3_step_1",
+          "stepNumber": 1,
+          "type": "concept",
+          "title": "1. Grafik yasash qoidasi",
+          "subtitle": "To‘g‘ri chiziq uchun 2 ta nuqta yetarli",
+          "content": "Chiziqli funksiya $y = kx + b$ ning grafigi doimo to‘g‘ri chiziq bo‘ladi. Uni yasash uchun 2 ta nuqta koordinatasini topish kifoya.",
+          "highlightNotes": [
+            "x = 0 qo‘yib, Oy o‘qi bilan kesishish nuqtasi (0, b) topiladi.",
+            "y = 0 qo‘yib, Ox o‘qi bilan kesishish nuqtasi topiladi.",
+            "k > 0 bo‘lsa — funksiya o‘suvchi, k < 0 bo‘lsa — kamayuvchi."
+          ]
+        },
+        {
+          "id": "math3_step_2",
+          "stepNumber": 2,
+          "type": "visual_example",
+          "title": "2. Vizual Grafik",
+          "subtitle": "y = 2x - 4 to‘g‘ri chizig‘i",
+          "content": "x = 0 bo‘lsa, y = -4 (Oy o‘qidagi nuqta: (0, -4)).\ny = 0 bo‘lsa, 2x = 4 => x = 2 (Ox o‘qidagi nuqta: (2, 0)).",
+          "visualModelData": {
+            "type": "function_graph",
+            "functionExpr": "y = 2x - 4",
+            "points": [
+              {
+                "x": 0,
+                "y": -4,
+                "label": "(0, -4)"
+              },
+              {
+                "x": 2,
+                "y": 0,
+                "label": "(2, 0)"
+              },
+              {
+                "x": 3,
+                "y": 2,
+                "label": "(3, 2)"
+              }
+            ]
+          }
+        },
+        {
+          "id": "math3_step_3",
+          "stepNumber": 3,
+          "type": "interactive_question",
+          "title": "3. Amaliy Mashq",
+          "subtitle": "Nuqtani aniqlang",
+          "content": "y = 3x - 6 to‘g‘ri chizig‘i Ox o‘qini qaysi nuqtada kesib o‘tadi?",
+          "interactiveQuestion": {
+            "id": "q_math_graph_02_lesson",
+            "courseId": "course_math_01",
+            "skillId": "skill_math_graphs",
+            "text": "y = 3x - 6 funksiyaning Ox o‘qi bilan kesishish nuqtasi:",
+            "formulaLatex": "3x - 6 = 0",
+            "options": [
+              "(2, 0)",
+              "(0, -6)",
+              "(-2, 0)",
+              "(6, 0)"
+            ],
+            "correctIndex": 0,
+            "difficulty": "medium",
+            "explanation": "Ox o‘qida y = 0 bo‘ladi: 3x - 6 = 0 => 3x = 6 => x = 2. Nuqta: (2, 0)."
+          }
+        }
+      ],
+      "reinforcementExercise": {
+        "id": "q_math_graph_01_lesson",
+        "courseId": "course_math_01",
+        "skillId": "skill_math_graphs",
+        "text": "Mustahkamlash: y = 2x - 4 funksiyasi Oy o‘qini qaysi nuqtada kesadi?",
+        "formulaLatex": "x = 0 \\implies y = -4",
+        "options": [
+          "(0, -4)",
+          "(2, 0)",
+          "(0, 4)",
+          "(-4, 0)"
+        ],
+        "correctIndex": 0,
+        "difficulty": "easy",
+        "explanation": "x = 0 da y = 2(0) - 4 = -4. Nuqta: (0, -4)."
+      }
+    },
+    {
+      "id": "lesson_math_starter",
+      "courseId": "course_math_01",
+      "skillId": "skill_math_algebra",
+      "title": "Qo‘shish va ayirishdan boshlaymiz",
+      "estimatedMinutes": 5,
+      "summary": "Qo‘shish ikki guruhni birlashtiradi. Ayirish guruhdan bir qismini olib tashlaydi.",
+      "steps": [
+        {
+          "id": "lesson_math_starter_read",
+          "stepNumber": 1,
+          "type": "concept",
+          "title": "Asosiy tushuncha",
+          "content": "Qo‘shish ikki guruhni birlashtiradi. Ayirish guruhdan bir qismini olib tashlaydi."
+        },
+        {
+          "id": "lesson_math_starter_example",
+          "stepNumber": 2,
+          "type": "visual_example",
+          "title": "Birga misol ko‘ramiz",
+          "content": "Sizda 3 ta olma bor. Yana 2 ta olma olsangiz, jami 5 ta bo‘ladi. Yozilishi 3 + 2 = 5. Jami 5 tadan 2 tasini bersangiz, 5 − 2 = 3 ta qoladi."
+        },
+        {
+          "id": "lesson_math_starter_try",
+          "stepNumber": 3,
+          "type": "interactive_question",
+          "title": "O‘rganganingizni sinab ko‘ring",
+          "content": "Misoldan foydalanib bitta javobni tanlang.",
+          "interactiveQuestion": {
+            "id": "q_lesson_math_starter_quiz",
+            "courseId": "course_math_01",
+            "skillId": "skill_math_algebra",
+            "text": "4 ta qalamga yana 2 ta qalam qo‘shilsa, jami nechta bo‘ladi?",
+            "options": [
+              "2",
+              "4",
+              "6",
+              "8"
+            ],
+            "correctIndex": 2,
+            "difficulty": "easy",
+            "explanation": "4 ta va 2 ta qalamni birlashtiramiz. 4 + 2 = 6."
+          }
+        }
+      ],
+      "reinforcementExercise": {
+        "id": "q_lesson_math_starter_practice",
+        "courseId": "course_math_01",
+        "skillId": "skill_math_algebra",
+        "text": "6 ta daftardan 2 tasi olinsa, nechta qoladi?",
+        "options": [
+          "4",
+          "2",
+          "6",
+          "8"
+        ],
+        "correctIndex": 0,
+        "difficulty": "easy",
+        "explanation": "6 − 2 = 4."
+      }
+    },
+    {
+      "id": "lesson_math_foundation_02",
+      "courseId": "course_math_01",
+      "skillId": "skill_math_algebra",
+      "title": "Teng guruhlar va ko‘paytirish",
+      "estimatedMinutes": 5,
+      "summary": "Ko‘paytirish teng sonlarni takror qo‘shishdir. 3 × 2 uchta 2 sonini qo‘shishni bildiradi.",
+      "steps": [
+        {
+          "id": "lesson_math_foundation_02_read",
+          "stepNumber": 1,
+          "type": "concept",
+          "title": "Asosiy tushuncha",
+          "content": "Ko‘paytirish teng sonlarni takror qo‘shishdir. 3 × 2 uchta 2 sonini qo‘shishni bildiradi."
+        },
+        {
+          "id": "lesson_math_foundation_02_example",
+          "stepNumber": 2,
+          "type": "visual_example",
+          "title": "Birga misol ko‘ramiz",
+          "content": "Har birida 2 ta qalam bo‘lgan 3 quti bor. 2 + 2 + 2 = 6, shuning uchun 3 × 2 = 6."
+        },
+        {
+          "id": "lesson_math_foundation_02_try",
+          "stepNumber": 3,
+          "type": "interactive_question",
+          "title": "O‘rganganingizni sinab ko‘ring",
+          "content": "Misolga tayangan holda javobni tanlang.",
+          "interactiveQuestion": {
+            "id": "q_lesson_math_foundation_02",
+            "courseId": "course_math_01",
+            "skillId": "skill_math_algebra",
+            "text": "Har birida 3 ta olma bo‘lgan 2 savatda jami nechta olma bor?",
+            "options": [
+              "5",
+              "6",
+              "3"
+            ],
+            "correctIndex": 1,
+            "difficulty": "easy",
+            "explanation": "3 + 3 = 6. Ikki guruhda uchtadan olma bor."
+          }
+        }
+      ],
+      "reinforcementExercise": {
+        "id": "q_lesson_math_foundation_02_practice",
+        "courseId": "course_math_01",
+        "skillId": "skill_math_algebra",
+        "text": "Har birida 3 ta olma bo‘lgan 2 savatda jami nechta olma bor?",
+        "options": [
+          "5",
+          "6",
+          "3"
+        ],
+        "correctIndex": 1,
+        "difficulty": "easy",
+        "explanation": "3 + 3 = 6. Ikki guruhda uchtadan olma bor."
+      }
+    }
+  ],
+  "pilotLessons": [
+    {
+      "id": "lesson_math_starter",
+      "nodeId": "node_math_addition",
+      "skillId": "skill_math_addition",
+      "title": "Qo‘shish va ayirishdan boshlaymiz",
+      "checkpointCount": 5,
+      "requiresMastery": true,
+      "migrationSource": "supabase/migrations/20261116000100_math_mastery_pilot.sql"
+    },
+    {
+      "id": "lesson_math_foundation_02",
+      "nodeId": "node_math_multiplication",
+      "skillId": "skill_math_multiplication",
+      "title": "Teng guruhlar va ko‘paytirish",
+      "checkpointCount": 5,
+      "requiresMastery": true,
+      "migrationSource": "supabase/migrations/20261116000100_math_mastery_pilot.sql"
+    },
+    {
+      "id": "lesson_math_expressions_intro",
+      "nodeId": "node_math_expressions",
+      "skillId": "skill_math_algebra",
+      "title": "Harfli ifodalar va qavslar",
+      "checkpointCount": 5,
+      "requiresMastery": true,
+      "migrationSource": "supabase/migrations/20261116000100_math_mastery_pilot.sql"
+    },
+    {
+      "id": "lesson_math_equations_01",
+      "nodeId": "node_math_eq",
+      "skillId": "skill_math_equations",
+      "title": "Chiziqli tenglamani yechish",
+      "checkpointCount": 5,
+      "requiresMastery": true,
+      "migrationSource": "supabase/migrations/20261116000100_math_mastery_pilot.sql"
+    },
+    {
+      "id": "lesson_math_functions_01",
+      "nodeId": "node_math_func",
+      "skillId": "skill_math_functions",
+      "title": "Funksiya nima? Asosiy tushunchalar",
+      "checkpointCount": 5,
+      "requiresMastery": true,
+      "migrationSource": "supabase/migrations/20261116000100_math_mastery_pilot.sql"
+    },
+    {
+      "id": "lesson_math_functions_03",
+      "nodeId": "node_math_graphs",
+      "skillId": "skill_math_graphs",
+      "title": "Grafikning o‘qlar bilan kesishishi",
+      "checkpointCount": 5,
+      "requiresMastery": true,
+      "migrationSource": "supabase/migrations/20261116000100_math_mastery_pilot.sql"
+    },
+    {
+      "id": "lesson_math_algebra_01",
+      "nodeId": "node_math_alg",
+      "skillId": "skill_math_algebra",
+      "title": "Kvadratni ochish",
+      "checkpointCount": 5,
+      "requiresMastery": true,
+      "migrationSource": "supabase/migrations/20261116000100_math_mastery_pilot.sql"
+    }
+  ]
+}

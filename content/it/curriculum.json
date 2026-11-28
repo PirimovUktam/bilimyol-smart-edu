@@ -1,0 +1,275 @@
+{
+  "courseId": "course_it",
+  "subject": "it",
+  "title": "IT & Kodlash",
+  "description": "Dasturlash asoslari, algoritmlar va axborot texnologiyalari kursi.",
+  "primaryColor": "#06B6D4",
+  "secondaryColor": "#0891B2",
+  "starterLessonId": "lesson_it_starter",
+  "foundationLessonIds": [
+    "lesson_it_starter",
+    "lesson_it_foundation_02"
+  ],
+  "skills": [
+    "skill_it_python",
+    "skill_it_web"
+  ],
+  "lessons": [
+    {
+      "id": "lesson_it_python_01",
+      "courseId": "course_it",
+      "skillId": "skill_it_python",
+      "title": "Python’da tur va qiymat",
+      "estimatedMinutes": 9,
+      "summary": "O‘zgaruvchi — qiymatga berilgan nom. Matn qo‘shtirnoq bilan, butun son qo‘shtirnoqsiz yoziladi; int() sonli matnni butun songa aylantiradi.",
+      "steps": [
+        {
+          "id": "lesson_it_python_01_concept",
+          "stepNumber": 1,
+          "type": "concept",
+          "title": "1. O‘zgaruvchi, son va matn",
+          "subtitle": "Ma’lumot turlari va int() funksiyasi",
+          "content": "Python’da o‘zgaruvchi qiymatni saqlaydigan nomdir. Qo‘shtirnoqsiz yozilgan raqamlar butun son (int), qo‘shtirnoq ichidagilar esa matn (str) hisoblanadi. int() funksiyasi sonli matnni butun songa aylantiradi.",
+          "highlightNotes": [
+            "x = 10 — butun son (int)",
+            "matn = \"6\" — satr (str); \"6\" + \"2\" natijasi \"62\"",
+            "int(\"7\") matnni 7 butun soniga aylantiradi"
+          ]
+        },
+        {
+          "id": "lesson_it_python_01_example",
+          "stepNumber": 2,
+          "type": "visual_example",
+          "title": "2. Ishlangan misol",
+          "subtitle": "Sonlarni qo‘shish va satrlarni birlashtirish",
+          "content": "quantity = \"7\" bo‘lsa, print(int(quantity) + 2) buyrug‘i avval \"7\" ni 7 soniga aylantiradi va ekranga 9 chiqaradi. Agar int() ishlatilmasa, \"6\" + \"2\" satrlarni ketma-ket ulab \"62\" hosil qiladi."
+        },
+        {
+          "id": "lesson_it_python_01_test",
+          "stepNumber": 3,
+          "type": "interactive_question",
+          "title": "3. Bilimingizni tekshiring",
+          "subtitle": "Tur almashtirish va hisoblash",
+          "content": "Variantlardan birini tanlang va javobingizni tekshiring.",
+          "interactiveQuestion": {
+            "id": "q_live_it_python_01_quiz",
+            "courseId": "course_it",
+            "skillId": "skill_it_python",
+            "text": "Python’da print(int(\"12\") + 3) qanday natija chiqaradi?",
+            "options": [
+              "15",
+              "123",
+              "12",
+              "12+3"
+            ],
+            "correctIndex": 0,
+            "difficulty": "medium",
+            "explanation": "int(\"12\") matnni 12 butun soniga aylantiradi: 12 + 3 = 15."
+          }
+        }
+      ],
+      "reinforcementExercise": {
+        "id": "q_live_it_python_01_practice",
+        "courseId": "course_it",
+        "skillId": "skill_it_python",
+        "text": "Python’da \"6\" + \"2\" ifodasi qanday qiymat qaytaradi?",
+        "options": [
+          "\"62\"",
+          "8",
+          "12",
+          "\"8\""
+        ],
+        "correctIndex": 0,
+        "difficulty": "medium",
+        "explanation": "Ikkala operand matn bo‘lgani uchun + amali ularni ketma-ket birlashtirib \"62\" qaytaradi."
+      }
+    },
+    {
+      "id": "lesson_it_web_01",
+      "courseId": "course_it",
+      "skillId": "skill_it_web",
+      "title": "HTML sahifasining mazmuni va tuzilishi",
+      "estimatedMinutes": 8,
+      "summary": "HTML teglar mazmunning vazifasini ko‘rsatadi. Asosiy mazmun <main>, navigatsiya <nav>, birinchi darajali sarlavha <h1> bilan belgilanadi.",
+      "steps": [
+        {
+          "id": "lesson_it_web_01_concept",
+          "stepNumber": 1,
+          "type": "concept",
+          "title": "1. Semantik HTML teglar",
+          "subtitle": "Teglar va ularning vazifasi",
+          "content": "HTML teglar sahifa qismlarining ma’nosini bildiradi. Sahifaning asosiy mazmuni <main>, bo‘limlar navigatsiyasi <nav>, eng katta sarlavha esa <h1> tegi bilan belgilanadi.",
+          "highlightNotes": [
+            "<main> — sahifaning asosiy mazmuni",
+            "<nav> — bo‘limlar bo‘ylab navigatsiya",
+            "<h1> — birinchi darajali asosiy sarlavha"
+          ]
+        },
+        {
+          "id": "lesson_it_web_01_example",
+          "stepNumber": 2,
+          "type": "visual_example",
+          "title": "2. Ishlangan misol",
+          "subtitle": "Asosiy blok va sarlavha joylashuvi",
+          "content": "Misol tuzilma: <main> bloki ichida <h1>Mening loyiham</h1> sarlavhasi va <p>Bu sahifa loyihani tanishtiradi.</p> xatboshisi joylashadi. Brauzer hamda yordamchi texnologiyalar teglar orqali sahifa qismlarini aniq ajratadi."
+        },
+        {
+          "id": "lesson_it_web_01_test",
+          "stepNumber": 3,
+          "type": "interactive_question",
+          "title": "3. Bilimingizni tekshiring",
+          "subtitle": "Semantik tegni tanlash",
+          "content": "Variantlardan birini tanlang va javobingizni tekshiring.",
+          "interactiveQuestion": {
+            "id": "q_live_it_web_01_quiz",
+            "courseId": "course_it",
+            "skillId": "skill_it_web",
+            "text": "Sahifaning asosiy mazmuni uchun qaysi HTML tegi mos?",
+            "options": [
+              "<main>",
+              "<nav>",
+              "<aside>",
+              "<footer>"
+            ],
+            "correctIndex": 0,
+            "difficulty": "medium",
+            "explanation": "<main> tegi sahifaning asosiy, mavzuga tegishli mazmunini bildiradi."
+          }
+        }
+      ],
+      "reinforcementExercise": {
+        "id": "q_live_it_web_01_practice",
+        "courseId": "course_it",
+        "skillId": "skill_it_web",
+        "text": "Asosiy sarlavha uchun qaysi HTML tegi mos?",
+        "options": [
+          "<h1>",
+          "<p>",
+          "<span>",
+          "<li>"
+        ],
+        "correctIndex": 0,
+        "difficulty": "easy",
+        "explanation": "<h1> birinchi darajali (eng katta) sarlavha tegidir."
+      }
+    },
+    {
+      "id": "lesson_it_starter",
+      "courseId": "course_it",
+      "skillId": "skill_it_python",
+      "title": "Kompyuterga birinchi buyruq",
+      "estimatedMinutes": 5,
+      "summary": "Dastur kompyuter bajaradigan buyruqlardan iborat. Python tilida print buyrug‘i matnni ekranga chiqaradi.",
+      "steps": [
+        {
+          "id": "lesson_it_starter_read",
+          "stepNumber": 1,
+          "type": "concept",
+          "title": "Asosiy tushuncha",
+          "content": "Dastur kompyuter bajaradigan buyruqlardan iborat. Python tilida print buyrug‘i matnni ekranga chiqaradi."
+        },
+        {
+          "id": "lesson_it_starter_example",
+          "stepNumber": 2,
+          "type": "visual_example",
+          "title": "Birga misol ko‘ramiz",
+          "content": "print(\"Salom!\") buyrug‘i ekranda Salom! yozuvini ko‘rsatadi. Qo‘shtirnoq qayerda matn boshlanib, qayerda tugashini bildiradi."
+        },
+        {
+          "id": "lesson_it_starter_try",
+          "stepNumber": 3,
+          "type": "interactive_question",
+          "title": "O‘rganganingizni sinab ko‘ring",
+          "content": "Misoldan foydalanib bitta javobni tanlang.",
+          "interactiveQuestion": {
+            "id": "q_lesson_it_starter_quiz",
+            "courseId": "course_it",
+            "skillId": "skill_it_python",
+            "text": "print(\"Kitob\") buyrug‘idan keyin ekranda nima ko‘rinadi?",
+            "options": [
+              "print",
+              "Kitob",
+              "Matn chiqmaydi"
+            ],
+            "correctIndex": 1,
+            "difficulty": "easy",
+            "explanation": "print qo‘shtirnoq ichidagi Kitob so‘zini ekranga chiqaradi."
+          }
+        }
+      ],
+      "reinforcementExercise": {
+        "id": "q_lesson_it_starter_practice",
+        "courseId": "course_it",
+        "skillId": "skill_it_python",
+        "text": "Matnni ekranga chiqaradigan buyruq qaysi?",
+        "options": [
+          "print",
+          "Salom",
+          "Python"
+        ],
+        "correctIndex": 0,
+        "difficulty": "easy",
+        "explanation": "print — ekranga chiqarish buyrug‘i."
+      }
+    },
+    {
+      "id": "lesson_it_foundation_02",
+      "courseId": "course_it",
+      "skillId": "skill_it_python",
+      "title": "Son va matnni farqlash",
+      "estimatedMinutes": 5,
+      "summary": "Python’da qo‘shtirnoq ichidagi yozuv matn hisoblanadi. Qo‘shtirnoqsiz sonlar bilan hisoblash mumkin.",
+      "steps": [
+        {
+          "id": "lesson_it_foundation_02_read",
+          "stepNumber": 1,
+          "type": "concept",
+          "title": "Asosiy tushuncha",
+          "content": "Python’da qo‘shtirnoq ichidagi yozuv matn hisoblanadi. Qo‘shtirnoqsiz sonlar bilan hisoblash mumkin."
+        },
+        {
+          "id": "lesson_it_foundation_02_example",
+          "stepNumber": 2,
+          "type": "visual_example",
+          "title": "Birga misol ko‘ramiz",
+          "content": "print(2 + 3) ekranga 5 chiqaradi. print(\"2 + 3\") esa 2 + 3 yozuvini chiqaradi. Qo‘shtirnoq yozuvni o‘z holicha saqlaydi."
+        },
+        {
+          "id": "lesson_it_foundation_02_try",
+          "stepNumber": 3,
+          "type": "interactive_question",
+          "title": "O‘rganganingizni sinab ko‘ring",
+          "content": "Misolga tayangan holda javobni tanlang.",
+          "interactiveQuestion": {
+            "id": "q_lesson_it_foundation_02",
+            "courseId": "course_it",
+            "skillId": "skill_it_python",
+            "text": "print(3 + 4) qanday natija chiqaradi?",
+            "options": [
+              "3 + 4",
+              "34",
+              "7"
+            ],
+            "correctIndex": 2,
+            "difficulty": "easy",
+            "explanation": "Qo‘shtirnoqsiz sonlar qo‘shiladi. 3 + 4 = 7."
+          }
+        }
+      ],
+      "reinforcementExercise": {
+        "id": "q_lesson_it_foundation_02_practice",
+        "courseId": "course_it",
+        "skillId": "skill_it_python",
+        "text": "print(3 + 4) qanday natija chiqaradi?",
+        "options": [
+          "3 + 4",
+          "34",
+          "7"
+        ],
+        "correctIndex": 2,
+        "difficulty": "easy",
+        "explanation": "Qo‘shtirnoqsiz sonlar qo‘shiladi. 3 + 4 = 7."
+      }
+    }
+  ]
+}

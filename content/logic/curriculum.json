@@ -1,0 +1,275 @@
+{
+  "courseId": "course_logic",
+  "subject": "logic",
+  "title": "Mantiq",
+  "description": "Mantiqiy fikrlash, deduksiya va intellektual boshqotirmalar.",
+  "primaryColor": "#10B981",
+  "secondaryColor": "#059669",
+  "starterLessonId": "lesson_logic_starter",
+  "foundationLessonIds": [
+    "lesson_logic_starter",
+    "lesson_logic_foundation_02"
+  ],
+  "skills": [
+    "skill_logic_puzzles",
+    "skill_logic_patterns"
+  ],
+  "lessons": [
+    {
+      "id": "lesson_logic_puzzles_01",
+      "courseId": "course_logic",
+      "skillId": "skill_logic_puzzles",
+      "title": "Shartdan to‘g‘ri xulosa chiqarish",
+      "estimatedMinutes": 8,
+      "summary": "«A bo‘lsa, B» mulohazasi A rost bo‘lganda B ga o‘tishga imkon beradi; lekin B rostligidan A rostligi o‘z-o‘zidan kelib chiqmaydi.",
+      "steps": [
+        {
+          "id": "lesson_logic_puzzles_01_concept",
+          "stepNumber": 1,
+          "type": "concept",
+          "title": "1. Shartli mulohaza qoidasi",
+          "subtitle": "To‘g‘ri va teskari xulosalar farqi",
+          "content": "«Agar A bo‘lsa, B bo‘ladi» mulohazasida A rost ekani aniq bo‘lsa, B ham rost bo‘ladi. Biroq faqat B rostligi ma’lum bo‘lsa, A albatta rost deb xulosa chiqarib bo‘lmaydi — B ning boshqa sababi bo‘lishi mumkin.",
+          "highlightNotes": [
+            "A → B va A rost bo‘lsa ⇒ B rost",
+            "A → B va faqat B rost bo‘lsa ⇒ A haqida ma’lumot yetarli emas",
+            "A → B va B yolg‘on bo‘lsa ⇒ A ham yolg‘on"
+          ]
+        },
+        {
+          "id": "lesson_logic_puzzles_01_example",
+          "stepNumber": 2,
+          "type": "visual_example",
+          "title": "2. Ishlangan misol",
+          "subtitle": "Sabab va oqibatni tekshirish",
+          "content": "«Kartasi bor odam zalga kirishi mumkin.» Samiraning kartasi bor, demak u zalga kirishi mumkin. Ammo zalda bo‘lgan kishining kartasi bor-yo‘qligini faqat shu qoidaning o‘zidan aniq bilib bo‘lmaydi."
+        },
+        {
+          "id": "lesson_logic_puzzles_01_test",
+          "stepNumber": 3,
+          "type": "interactive_question",
+          "title": "3. Bilimingizni tekshiring",
+          "subtitle": "Mantiqiy xulosa",
+          "content": "Variantlardan birini tanlang va javobingizni tekshiring.",
+          "interactiveQuestion": {
+            "id": "q_live_logic_puzzles_01_quiz",
+            "courseId": "course_logic",
+            "skillId": "skill_logic_puzzles",
+            "text": "«Agar chiroq yoqilgan bo‘lsa, xona yorug‘». Xona yorug‘. Chiroq haqida qaysi xulosa aniq?",
+            "options": [
+              "Xulosa uchun ma’lumot yetarli emas",
+              "U albatta yoqilgan",
+              "U albatta o‘chirilgan",
+              "U buzilgan"
+            ],
+            "correctIndex": 0,
+            "difficulty": "medium",
+            "explanation": "Xona quyosh nuri yoki boshqa manba tufayli ham yorug‘ bo‘lishi mumkin, shuning uchun chiroq yoqilganini aniq aytib bo‘lmaydi."
+          }
+        }
+      ],
+      "reinforcementExercise": {
+        "id": "q_live_logic_puzzles_01_practice",
+        "courseId": "course_logic",
+        "skillId": "skill_logic_puzzles",
+        "text": "«Agar A bo‘lsa, B» rost va A rost. Qaysi xulosa aniq?",
+        "options": [
+          "B rost",
+          "B yolg‘on",
+          "A yolg‘on",
+          "Xulosa chiqarib bo‘lmaydi"
+        ],
+        "correctIndex": 0,
+        "difficulty": "easy",
+        "explanation": "Shart va uning old qismi (A) rost bo‘lsa, natija (B) ham albatta rost bo‘ladi."
+      }
+    },
+    {
+      "id": "lesson_logic_patterns_01",
+      "courseId": "course_logic",
+      "skillId": "skill_logic_patterns",
+      "title": "Ketma-ketlikda o‘zgarishni kuzatish",
+      "estimatedMinutes": 8,
+      "summary": "Qo‘shni hadlar orasidagi farq va nisbatni tahlil qilib, ketma-ketlikning keyingi hadini mustaqil topish.",
+      "steps": [
+        {
+          "id": "lesson_logic_patterns_01_concept",
+          "stepNumber": 1,
+          "type": "concept",
+          "title": "1. Qonuniyatni qanday topamiz?",
+          "subtitle": "Ayirma va ko‘paytma qadamlari",
+          "content": "Sonli ketma-ketlikda avval qo‘shni hadlar orasidagi ayirmani yozib chiqing. Agar ayirmalar bir xil bo‘lmasa, ayirmalarning o‘zi qanday o‘sayotganini yoki hadlar necha marta ko‘payayotganini tekshiring.",
+          "highlightNotes": [
+            "O‘zgarmas qadam: 2, 5, 8, 11 → har gal +3",
+            "O‘suvchi qadam: 1, 3, 6, 10 → farqlar +2, +3, +4",
+            "Ko‘paytma qadam: 2, 6, 18, 54 → har gal ×3"
+          ]
+        },
+        {
+          "id": "lesson_logic_patterns_01_example",
+          "stepNumber": 2,
+          "type": "visual_example",
+          "title": "2. Ishlangan misol",
+          "subtitle": "Ortib boruvchi farqlar tahlili",
+          "content": "2, 5, 9, 14, 20 ketma-ketligida qo‘shni hadlar ayirmasi 3, 4, 5, 6 ga teng. Ayirma har qadamda 1 ga ortayotgani uchun keyingi qadam +7 bo‘ladi: 20 + 7 = 27."
+        },
+        {
+          "id": "lesson_logic_patterns_01_test",
+          "stepNumber": 3,
+          "type": "interactive_question",
+          "title": "3. Bilimingizni tekshiring",
+          "subtitle": "Keyingi hadni toping",
+          "content": "Qonuniyatni mustaqil aniqlang va keyingi sonni tanlang.",
+          "interactiveQuestion": {
+            "id": "q_live_logic_patterns_01_quiz",
+            "courseId": "course_logic",
+            "skillId": "skill_logic_patterns",
+            "text": "Ketma-ketlikdagi keyingi hadni toping: 4, 7, 11, 16, 22, ...",
+            "options": [
+              "29",
+              "27",
+              "28",
+              "30"
+            ],
+            "correctIndex": 0,
+            "difficulty": "medium",
+            "explanation": "Qo‘shni hadlar ayirmasi: +3, +4, +5, +6. Navbatdagi ayirma +7 bo‘lgani uchun 22 + 7 = 29."
+          }
+        }
+      ],
+      "reinforcementExercise": {
+        "id": "q_live_logic_patterns_01_practice",
+        "courseId": "course_logic",
+        "skillId": "skill_logic_patterns",
+        "text": "Ketma-ketlikdagi keyingi hadni toping: 3, 6, 12, 24, 48, ...",
+        "options": [
+          "96",
+          "72",
+          "84",
+          "60"
+        ],
+        "correctIndex": 0,
+        "difficulty": "medium",
+        "explanation": "Har bir keyingi had oldingisidan 2 marta katta: 48 × 2 = 96."
+      }
+    },
+    {
+      "id": "lesson_logic_starter",
+      "courseId": "course_logic",
+      "skillId": "skill_logic_puzzles",
+      "title": "Rost va yolg‘on gaplar",
+      "estimatedMinutes": 5,
+      "summary": "Rost yoki yolg‘onligini tekshirish mumkin bo‘lgan gap mulohaza deyiladi. Savol esa javob so‘raydi.",
+      "steps": [
+        {
+          "id": "lesson_logic_starter_read",
+          "stepNumber": 1,
+          "type": "concept",
+          "title": "Asosiy tushuncha",
+          "content": "Rost yoki yolg‘onligini tekshirish mumkin bo‘lgan gap mulohaza deyiladi. Savol esa javob so‘raydi."
+        },
+        {
+          "id": "lesson_logic_starter_example",
+          "stepNumber": 2,
+          "type": "visual_example",
+          "title": "Birga misol ko‘ramiz",
+          "content": "«2 + 3 = 5» rost mulohaza. «2 + 3 = 6» yolg‘on mulohaza. «Soat necha?» esa savol, uni rost yoki yolg‘on deb baholay olmaymiz."
+        },
+        {
+          "id": "lesson_logic_starter_try",
+          "stepNumber": 3,
+          "type": "interactive_question",
+          "title": "O‘rganganingizni sinab ko‘ring",
+          "content": "Misoldan foydalanib bitta javobni tanlang.",
+          "interactiveQuestion": {
+            "id": "q_lesson_logic_starter_quiz",
+            "courseId": "course_logic",
+            "skillId": "skill_logic_puzzles",
+            "text": "Qaysi gap rost mulohaza?",
+            "options": [
+              "4 + 1 = 7",
+              "Soat necha?",
+              "4 + 1 = 5"
+            ],
+            "correctIndex": 2,
+            "difficulty": "easy",
+            "explanation": "4 ga 1 qo‘shilganda 5 bo‘ladi."
+          }
+        }
+      ],
+      "reinforcementExercise": {
+        "id": "q_lesson_logic_starter_practice",
+        "courseId": "course_logic",
+        "skillId": "skill_logic_puzzles",
+        "text": "Qaysi gap savol?",
+        "options": [
+          "Bir kunda 24 soat bor.",
+          "Bugun qaysi kun?",
+          "7 soni 5 dan katta."
+        ],
+        "correctIndex": 1,
+        "difficulty": "easy",
+        "explanation": "«Bugun qaysi kun?» javob so‘raydi."
+      }
+    },
+    {
+      "id": "lesson_logic_foundation_02",
+      "courseId": "course_logic",
+      "skillId": "skill_logic_puzzles",
+      "title": "Mulohazani inkor qilish",
+      "estimatedMinutes": 5,
+      "summary": "Inkor bir mulohazaning rostlik qiymatini teskarisiga o‘zgartiradi. Rost mulohazaning inkori yolg‘on bo‘ladi.",
+      "steps": [
+        {
+          "id": "lesson_logic_foundation_02_read",
+          "stepNumber": 1,
+          "type": "concept",
+          "title": "Asosiy tushuncha",
+          "content": "Inkor bir mulohazaning rostlik qiymatini teskarisiga o‘zgartiradi. Rost mulohazaning inkori yolg‘on bo‘ladi."
+        },
+        {
+          "id": "lesson_logic_foundation_02_example",
+          "stepNumber": 2,
+          "type": "visual_example",
+          "title": "Birga misol ko‘ramiz",
+          "content": "«5 soni 3 dan katta» rost. Uning inkori «5 soni 3 dan katta emas» yolg‘on. Inkor odatda emas so‘zi bilan ifodalanadi."
+        },
+        {
+          "id": "lesson_logic_foundation_02_try",
+          "stepNumber": 3,
+          "type": "interactive_question",
+          "title": "O‘rganganingizni sinab ko‘ring",
+          "content": "Misolga tayangan holda javobni tanlang.",
+          "interactiveQuestion": {
+            "id": "q_lesson_logic_foundation_02",
+            "courseId": "course_logic",
+            "skillId": "skill_logic_puzzles",
+            "text": "«2 + 2 = 4» rost. Uning inkori qanday baholanadi?",
+            "options": [
+              "Rost",
+              "Yolg‘on",
+              "Savol"
+            ],
+            "correctIndex": 1,
+            "difficulty": "easy",
+            "explanation": "Rost mulohazaning inkori yolg‘on bo‘ladi."
+          }
+        }
+      ],
+      "reinforcementExercise": {
+        "id": "q_lesson_logic_foundation_02_practice",
+        "courseId": "course_logic",
+        "skillId": "skill_logic_puzzles",
+        "text": "«2 + 2 = 4» rost. Uning inkori qanday baholanadi?",
+        "options": [
+          "Rost",
+          "Yolg‘on",
+          "Savol"
+        ],
+        "correctIndex": 1,
+        "difficulty": "easy",
+        "explanation": "Rost mulohazaning inkori yolg‘on bo‘ladi."
+      }
+    }
+  ]
+}
