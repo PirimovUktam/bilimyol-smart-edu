@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../core/theme/app_semantic_colors.dart';
 import '../../core/theme/app_typography.dart';
+import '../../core/widgets/learning_text_widget.dart';
 
 void scrollToBottomSmart(ScrollController controller, {bool force = false}) {
   if (!controller.hasClients) return;
@@ -106,23 +107,21 @@ class YolchiBubble extends StatelessWidget {
                       : CrossAxisAlignment.end,
                   mainAxisSize: MainAxisSize.min,
                   children: [
-                    Text.rich(
-                      TextSpan(
-                        text: message,
-                        style: AppTypography.ui(
-                          color: textColor,
-                          fontSize: 14.5,
-                          height: 1.45,
-                          letterSpacing: 0.1,
-                        ),
-                        children: [
-                          if (isStreaming)
-                            WidgetSpan(
+                    LearningTextWidget(
+                      text: message,
+                      onDarkBackground: !isYolchi,
+                      style: AppTypography.ui(
+                        color: textColor,
+                        fontSize: 14.5,
+                        height: 1.45,
+                        letterSpacing: 0.1,
+                      ),
+                      trailingSpan: isStreaming
+                          ? WidgetSpan(
                               alignment: PlaceholderAlignment.middle,
                               child: _StreamingCursor(color: c.brand),
-                            ),
-                        ],
-                      ),
+                            )
+                          : null,
                     ),
                     if (showHelpfulAction &&
                         isYolchi &&

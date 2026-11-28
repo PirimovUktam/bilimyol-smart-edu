@@ -228,6 +228,55 @@ export class DemoAITutorService implements IAITutorService {
     }
 
     if (request.courseId === 'course_logic') {
+      const isPuzzles = request.skillId === 'skill_logic_puzzles';
+      if (isPuzzles) {
+        return {
+          lessonId: `lesson_fallback_${request.skillId}_logic`,
+          courseId: request.courseId,
+          skillId: request.skillId,
+          topic,
+          level: request.level || 'intermediate',
+          difficulty: normalizedDifficulty,
+          title: `${topic} bo‘yicha mantiqiy deduksiya darsi`,
+          summary: 'Shartli mulohazalar, sillogizmlar va istisno jadvallari orqali asoslangan xulosalar chiqarish.',
+          objective: 'Berilgan shartlardan yagona mantiqiy xulosani ajrata olish.',
+          estimatedMinutes: 12,
+          steps: [
+            {
+              id: 'step_1',
+              stepNumber: 1,
+              type: 'concept',
+              title: '1. Deduktiv xulosa qoidasi',
+              content: 'Agar barcha A to‘plamidagi elementlar B xossaga ega bo‘lsa va x obyekt A ga tegishli bo‘lsa, u holda x ham albatta B xossaga ega bo‘ladi.',
+              highlightNotes: ['Shartni va natijani aralashtirib yubormang', 'Teskari shart har doim ham rost bo‘lavermaydi'],
+            },
+            {
+              id: 'step_2',
+              stepNumber: 2,
+              type: 'interactive_question',
+              title: '2. Mantiqiy sinov',
+              content: 'Berilgan shartlardan to‘g‘ri xulosani tanlang.',
+            },
+          ],
+          questions: publishAll([
+            {
+              id: 'q_demo_logic_puz_1',
+              courseId: request.courseId,
+              skillId: request.skillId,
+              text: 'Agar A → B va B → C shartlari rost bo‘lsa, qaysi xulosa albatta to‘g‘ri?',
+              options: ['A → C', 'C → A', 'B → A', 'C → B'],
+              correctIndex: 0,
+              explanation: 'Tranzitivlik qoidasiga ko‘ra A → B va B → C dan A → C kelib chiqadi.',
+              difficulty: 'medium',
+              isAiGenerated: false,
+              isDeterministicFallback: true,
+            },
+          ]),
+          isAiGenerated: false,
+          isDeterministicFallback: true,
+        };
+      }
+
       return {
         lessonId: `lesson_fallback_${request.skillId}_logic`,
         courseId: request.courseId,
@@ -235,24 +284,24 @@ export class DemoAITutorService implements IAITutorService {
         topic,
         level: request.level || 'intermediate',
         difficulty: normalizedDifficulty,
-        title: `${topic} bo‘yicha mantiqiy fikrlash darsi`,
-        summary: 'Deduktiv mantiq, naqshlar va tahliliy xulosalar chiqarish.',
-        objective: 'Mantiqiy ketma-ketliklarni to‘g‘ri topish va qaror qabul qilish.',
+        title: `${topic} bo‘yicha mantiqiy qonuniyatlar darsi`,
+        summary: 'Sonli va shakl qonuniyatlarini farq hamda nisbat orqali aniqlash.',
+        objective: 'Mantiqiy ketma-ketliklarni bir qiymatli qonuniyat asosida davom ettirish.',
         estimatedMinutes: 12,
         steps: [
           {
             id: 'step_1',
             stepNumber: 1,
             type: 'concept',
-            title: '1. Mantiqiy Qonuniyat',
-            content: 'Ketma-ketlikdagi har bir keyingi son oldingi hadlarning o‘zaro qonuniyati asosida shakllanadi.',
-            highlightNotes: ['Farqlar orasidagi oraliqni o‘rganing', 'Ko‘paytirish yoki qo‘shish mantiqini tekshiring'],
+            title: '1. Mantiqiy qonuniyat',
+            content: 'Ketma-ketlikdagi har bir keyingi had oldingi hadlar orasidagi barqaror ayirma yoki ko‘paytma qonuniyati asosida shakllanadi. Masalan, 3, 9, 27, 81 qatorida har bir had 3 ga ko‘paytirilmoqda.',
+            highlightNotes: ['Farqlar orasidagi oraliqni o‘rganing', 'Ko‘paytirish yoki qo‘shish mantiqini kamida 4–5 had ustida tekshiring'],
           },
           {
             id: 'step_2',
             stepNumber: 2,
             type: 'interactive_question',
-            title: '2. Mantiqiy Boshqotirma',
+            title: '2. Mantiqiy boshqotirma',
             content: 'Ketma-ketlikdagi keyingi sonni toping.',
           },
         ],
@@ -261,10 +310,10 @@ export class DemoAITutorService implements IAITutorService {
             id: 'q_demo_logic_1',
             courseId: request.courseId,
             skillId: request.skillId,
-            text: 'Ketma-ketlikni davom ettiring: 2, 4, 8, 16, ?',
-            options: ['32', '24', '30', '64'],
+            text: 'Ketma-ketlikni davom ettiring: 2, 4, 8, 16, 32, ?',
+            options: ['64', '48', '56', '72'],
             correctIndex: 0,
-            explanation: 'Har bir had oldingisidan 2 baravar katta: 16 × 2 = 32.',
+            explanation: 'Har bir had oldingisidan 2 barobar katta: 32 × 2 = 64.',
             difficulty: 'medium',
             isAiGenerated: false,
             isDeterministicFallback: true,
@@ -393,20 +442,43 @@ export class DemoAITutorService implements IAITutorService {
           explanation: '“is reading” — hozirgi davomiy zamon (Present Continuous).',
         });
       case 'course_it':
+        if (request.skillId === 'skill_it_web') {
+          return publishQuestionWithRegisteredKey({
+            ...base,
+            text: 'Mustahkamlash: HTML’da `<img src="pic.png" alt="Rasm">` kabi yopiluvchi tegsiz elementlar qanday ataladi?',
+            options: ['Toq (void) elementlar', 'Sarlavha elementlari', 'CSS selektorlar', 'Sikl bloklari'],
+            correctIndex: 0,
+            explanation: 'HTML5 standartida `<img>`, `<br>` va `<input>` toq (void) elementlar bo‘lib, ularning yopiluvchi tegi bo‘lmaydi.',
+          });
+        }
         return publishQuestionWithRegisteredKey({
           ...base,
-          text: 'Mustahkamlash: `for` sikli qaysi shart bajarilganda to‘xtaydi?',
-          options: ['Shart bajarilganda', 'Birinchi qadamda', 'Doim 10 marta', 'Faqat xato bo‘lganda'],
+          text: 'Mustahkamlash: Python’dagi `for` sikli qachon yakunlanadi?',
+          options: [
+            'Berilgan ketma-ketlik elementlari tugaganda',
+            'Faqat 1-qadamdan keyin',
+            'Doim 10 marta ishlagach',
+            'Faqat dastur xato berganda',
+          ],
           correctIndex: 0,
-          explanation: '`for` sikli berilgan shart (shartli ifoda) yolg‘on bo‘lganda to‘xtaydi.',
+          explanation: 'Python’da `for` sikli berilgan ketma-ketlik (masalan, `range()` yoki ro‘yxat) elementlari tugaganda avtomatik yakunlanadi.',
         });
       case 'course_logic':
+        if (request.skillId === 'skill_logic_puzzles') {
+          return publishQuestionWithRegisteredKey({
+            ...base,
+            text: 'Mustahkamlash: Agar A → B va B → C rost bo‘lsa, qaysi xulosa albatta to‘g‘ri?',
+            options: ['C → A', 'B → A', 'A → C', 'C → B'],
+            correctIndex: 2,
+            explanation: 'Tranzitivlik qoidasiga ko‘ra A → B va B → C shartlaridan A → C kelib chiqadi.',
+          });
+        }
         return publishQuestionWithRegisteredKey({
           ...base,
-          text: 'Mustahkamlash: 2, 4, 8, 16, ... ketma-ketligidagi keyingi son qaysi?',
-          options: ['24', '30', '32', '34'],
+          text: 'Mustahkamlash: 2, 4, 8, 16, 32, ... ketma-ketligidagi keyingi son qaysi?',
+          options: ['48', '56', '64', '72'],
           correctIndex: 2,
-          explanation: 'Har bir had 2 baravar oshadi: 16 × 2 = 32.',
+          explanation: 'Har bir had oldingisidan 2 barobar katta: 32 × 2 = 64.',
         });
       case 'course_math_01':
         return publishQuestionWithRegisteredKey({

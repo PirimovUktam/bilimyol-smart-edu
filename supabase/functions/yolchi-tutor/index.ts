@@ -1205,9 +1205,15 @@ const FALLBACK_CORRECT_INDEX: Record<string, number> = {
   q_fallback_it_1: 0,
   q_fallback_it_2: 0,
   q_fallback_it_3: 0,
+  q_fallback_it_web_1: 0,
+  q_fallback_it_web_2: 0,
+  q_fallback_it_web_3: 0,
   q_fallback_logic_1: 2,
   q_fallback_logic_2: 0,
   q_fallback_logic_3: 0,
+  q_fallback_logic_puz_1: 0,
+  q_fallback_logic_puz_2: 0,
+  q_fallback_logic_puz_3: 0,
   q_fallback_1: 0,
   q_fallback_2: 0,
   q_fallback_3: 0,
@@ -1379,6 +1385,82 @@ function getDeterministicLessonFallback(courseId: string, skillId: string, topic
   }
 
   if (courseId === "course_it") {
+    if (skillId === "skill_it_web") {
+      return {
+        lessonId: `lesson_fallback_${skillId}`,
+        courseId,
+        skillId,
+        topic,
+        level: "intermediate",
+        difficulty,
+        title: `${topic || 'Veb dasturlash'} bo‘yicha interaktiv dars`,
+        summary: "HTML semantik teglari, toq (void) elementlar va CSS uslublash asoslari.",
+        objective: "HTML sahifa tuzilmasi va CSS xossalarini to‘g‘ri qo‘llash.",
+        estimatedMinutes: 14,
+        steps: [
+          {
+            id: "step_1",
+            stepNumber: 1,
+            type: "concept",
+            title: "Semantik va toq HTML teglar",
+            content: "HTML teglari sahifa tuzilmasini bildiradi: `<main>`, `<h1>`, `<p>` juft teglar bo‘lsa, `<img>`, `<br>`, `<input>` toq (void) elementlar bo‘lib, yopiluvchi tegsiz yoziladi.",
+            highlightNotes: ["`<main>` — sahifaning asosiy mazmuni", "`<img>` — toq (void) teg, `</img>` yozilmaydi"],
+          },
+          {
+            id: "step_2",
+            stepNumber: 2,
+            type: "visual_example",
+            title: "HTML va CSS namunasi",
+            content: "Quyidagi tuzilma sahifa sarlavhasi va CSS masofasini ko‘rsatadi:\n```html\n<main>\n  <h1>Mening sahifam</h1>\n  <img src=\"rasm.png\" alt=\"Namuna\">\n</main>\n```",
+          },
+          {
+            id: "step_3",
+            stepNumber: 3,
+            type: "interactive_question",
+            title: "Amaliy test",
+            content: "Veb dasturlash savollariga javob bering.",
+          },
+        ],
+        questions: [
+          {
+            id: "q_fallback_it_web_1",
+            courseId,
+            skillId,
+            text: "HTML5 standartida qaysi teg toq (void) element hisoblanadi va yopiluvchi tegsiz yoziladi?",
+            formulaLatex: null,
+            options: ["<img>", "<h1>", "<main>", "<p>"],
+            explanation: "`<img>`, `<br>` va `<input>` toq (void) elementlardir.",
+            difficulty,
+            isAiGenerated: false,
+          },
+          {
+            id: "q_fallback_it_web_2",
+            courseId,
+            skillId,
+            text: "CSS’da matn rangini belgilovchi xossa qaysi?",
+            formulaLatex: null,
+            options: ["color", "font-color", "text-color", "background"],
+            explanation: "CSS’da matn rangi `color` xossasi bilan beriladi.",
+            difficulty,
+            isAiGenerated: false,
+          },
+          {
+            id: "q_fallback_it_web_3",
+            courseId,
+            skillId,
+            text: "HTML’da giperhavola manzili qaysi atribut orqali ko‘rsatiladi?",
+            formulaLatex: null,
+            options: ["href", "alt", "id", "class"],
+            explanation: "`<a>` tegida manzil `href` atributi orqali beriladi.",
+            difficulty,
+            isAiGenerated: false,
+          },
+        ],
+        isAiGenerated: false,
+        isDeterministicFallback: true,
+      };
+    }
+
     return {
       lessonId: `lesson_fallback_${skillId}`,
       courseId,
@@ -1387,8 +1469,8 @@ function getDeterministicLessonFallback(courseId: string, skillId: string, topic
       level: "intermediate",
       difficulty,
       title: `${topic || 'IT'} bo‘yicha interaktiv dars`,
-      summary: "Dasturlash asoslari, o‘zgaruvchilar va algoritmlash mantiqi.",
-      objective: "Kod yozish va kompyuter fanlari tushunchalarini o‘zlashtirish.",
+      summary: "Dasturlash asoslari, o‘zgaruvchilar, ma’lumot turlari va algoritmlash mantiqi.",
+      objective: "Python sintaksisi va kompyuter fanlari tushunchalarini o‘zlashtirish.",
       estimatedMinutes: 15,
       steps: [
         {
@@ -1402,15 +1484,15 @@ function getDeterministicLessonFallback(courseId: string, skillId: string, topic
         {
           id: "step_2",
           stepNumber: 2,
-          type: "concept",
-          title: "O‘zgaruvchilar",
-          content: "Dasturda ma’lumotlarni saqlash uchun o‘zgaruvchilardan foydalaniladi.",
+          type: "visual_example",
+          title: "O‘zgaruvchilar va turlar",
+          content: "Python’da o‘zgaruvchi qiymatni saqlaydi:\n```python\nage = 15\nname = \"Ali\"\nprint(name)\n```\n`15` — butun son (`int`), `\"Ali\"` esa matn (`str`).",
         },
         {
           id: "step_3",
           stepNumber: 3,
           type: "interactive_question",
-          title: "Amaliy Test",
+          title: "Amaliy test",
           content: "Dasturlash savoliga javob bering.",
         },
       ],
@@ -1422,6 +1504,7 @@ function getDeterministicLessonFallback(courseId: string, skillId: string, topic
           text: "Python tilida matnli qiymat qaysi belgilar ichida yoziladi?",
           formulaLatex: null,
           options: ["Qo‘shtirnoq yoki bittalik tirnoq", "Kvadrat qavslar", "Burchakli qavslar", "Belgisiz"],
+          explanation: "Python’da satrlar qo‘shtirnoq (`\"...\"`) yoki bittalik tirnoq (`'...'`) ichida yoziladi.",
           difficulty,
           isAiGenerated: false,
         },
@@ -1432,6 +1515,7 @@ function getDeterministicLessonFallback(courseId: string, skillId: string, topic
           text: "O‘zgaruvchiga qiymat berish uchun qaysi belgi ishlatiladi?",
           formulaLatex: null,
           options: ["=", "==", ":=", "->"],
+          explanation: "`=` o‘zgaruvchiga qiymat yuklaydi, `==` esa tenglikni tekshiradi.",
           difficulty,
           isAiGenerated: false,
         },
@@ -1439,9 +1523,10 @@ function getDeterministicLessonFallback(courseId: string, skillId: string, topic
           id: "q_fallback_it_3",
           courseId,
           skillId,
-          text: "Quyidagilardan qaysi biri butun son (integer) turiga kiradi?",
+          text: "Quyidagilardan qaysi biri butun son (`int`) turiga kiradi?",
           formulaLatex: null,
-          options: ["42", "'42'", "42.5", "True"],
+          options: ["42", "'42'", "42.5", "None"],
+          explanation: "`42` — butun son (`int`); `'42'` satr (`str`), `42.5` kasr (`float`), `None` esa bo‘sh qiymat (`NoneType`).",
           difficulty,
           isAiGenerated: false,
         },
@@ -1452,6 +1537,87 @@ function getDeterministicLessonFallback(courseId: string, skillId: string, topic
   }
 
   if (courseId === "course_logic") {
+    if (skillId === "skill_logic_puzzles") {
+      return {
+        lessonId: `lesson_fallback_${skillId}`,
+        courseId,
+        skillId,
+        topic,
+        level: "intermediate",
+        difficulty,
+        title: `${topic || 'Mantiqiy boshqotirmalar'} bo‘yicha interaktiv dars`,
+        summary: "Deduktiv xulosalar, shartli mulohazalar va mantiqiy jadvallar bilan ishlash.",
+        objective: "Berilgan shartlardan xatosiz deduktiv xulosa chiqarish ko‘nikmasini rivojlantirish.",
+        estimatedMinutes: 13,
+        steps: [
+          {
+            id: "step_1",
+            stepNumber: 1,
+            type: "concept",
+            title: "Shartli xulosa qoidasi",
+            content: "Agar «A → B» sharti rost va A rost bo‘lsa, B ham albatta rost bo‘ladi. Faqat B rost bo‘lishi esa A ning rostligini isbotlamaydi.",
+            highlightNotes: ["A → B va A ⇒ B", "A → B va ¬B ⇒ ¬A (modus tollens)"],
+          },
+          {
+            id: "step_2",
+            stepNumber: 2,
+            type: "visual_example",
+            title: "Ishlangan misol: tranzitivlik",
+            content: "Agar barcha to‘g‘ri burchakli uchburchaklar ko‘pburchak bo‘lsa va X — to‘g‘ri burchakli uchburchak bo‘lsa, X albatta ko‘pburchakdir.",
+          },
+          {
+            id: "step_3",
+            stepNumber: 3,
+            type: "interactive_question",
+            title: "O‘zlashtirishni tekshirish",
+            content: "Quyidagi mantiqiy savollarga javob berib, darsni yakunlang.",
+          },
+        ],
+        questions: [
+          {
+            id: "q_fallback_logic_puz_1",
+            courseId,
+            skillId,
+            text: "Agar A → B va B → C bo‘lsa, quyidagilardan qaysi biri mantiqan to‘g‘ri?",
+            formulaLatex: null,
+            options: ["A → C", "C → A", "B → A", "C → B"],
+            explanation: "Tranzitivlik qoidasiga ko‘ra A → B va B → C shartlaridan A → C kelib chiqadi.",
+            difficulty,
+            isAiGenerated: false,
+          },
+          {
+            id: "q_fallback_logic_puz_2",
+            courseId,
+            skillId,
+            text: "Agar barcha kvadratlar ko‘pburchak bo‘lsa va K shakli kvadrat bo‘lsa, qanday xulosa chiqariladi?",
+            formulaLatex: null,
+            options: ["K shakli ko‘pburchak", "K shakli doira", "Ma’lum emas", "Xulosa chiqarib bo‘lmaydi"],
+            explanation: "Umumiy qoida har bir kvadratga tegishli bo‘lgani uchun K shakli ham ko‘pburchakdir.",
+            difficulty,
+            isAiGenerated: false,
+          },
+          {
+            id: "q_fallback_logic_puz_3",
+            courseId,
+            skillId,
+            text: "«Agar yomg‘ir yog‘sa, yo‘l nam bo‘ladi.» Yo‘l nam. Yomg‘ir haqida qaysi xulosa to‘g‘ri?",
+            formulaLatex: null,
+            options: [
+              "Yomg‘ir yog‘gan-yog‘maganini aniqlab bo‘lmaydi",
+              "Yomg‘ir albatta yog‘di",
+              "Yomg‘ir hech qachon yog‘madi",
+              "Yo‘l faqat yomg‘irdan nam bo‘ladi",
+            ],
+            explanation: "Yo‘l boshqa sababdan (masalan, sug‘orilgani uchun) ham nam bo‘lishi mumkin.",
+            difficulty,
+            isAiGenerated: false,
+          },
+        ],
+        isAiGenerated: false,
+        isDeterministicFallback: true,
+      };
+    }
+
     return {
       lessonId: `lesson_fallback_${skillId}`,
       courseId,
@@ -1469,15 +1635,15 @@ function getDeterministicLessonFallback(courseId: string, skillId: string, topic
           stepNumber: 1,
           type: "concept",
           title: "Naqsh (pattern) nima?",
-          content: "Naqsh — tartibli ravishda takrorlanayotgan elementlar ketma-ketligi. Naqshni topish uchun har bir qadam orasidagi bog‘lanishni aniqlash kerak.",
+          content: "Naqsh — tartibli ravishda takrorlanayotgan elementlar ketma-ketligi. Naqshni topish uchun har bir qadam orasidagi bog‘lanishni kamida 4–5 had ustida tekshirish kerak.",
           highlightNotes: ["Har bir element orasidagi farqni hisoblang", "Farq o‘zgarmasa — arifmetik naqsh"],
         },
         {
           id: "step_2",
           stepNumber: 2,
-          type: "concept",
+          type: "visual_example",
           title: "Misol: ko‘payish naqshi",
-          content: "2, 4, 8, 16, ... ketma-ketligida har keyingi son oldingisining 2 barobiga teng. Demak, keyingi son 16 × 2 = 32 bo‘ladi.",
+          content: "3, 9, 27, 81, ... ketma-ketligida har keyingi son oldingisining 3 barobariga teng. Demak, keyingi son 81 × 3 = 243 bo‘ladi.",
         },
         {
           id: "step_3",
@@ -1499,9 +1665,10 @@ function getDeterministicLessonFallback(courseId: string, skillId: string, topic
           id: "q_fallback_logic_1",
           courseId,
           skillId,
-          text: "2, 4, 8, 16, ... ketma-ketligidagi keyingi son qaysi?",
+          text: "2, 4, 8, 16, 32, ... ketma-ketligidagi keyingi son qaysi?",
           formulaLatex: null,
-          options: ["24", "30", "32", "34"],
+          options: ["48", "56", "64", "72"],
+          explanation: "Har bir had oldingisidan 2 barobar katta: 32 × 2 = 64.",
           difficulty,
           isAiGenerated: false,
         },
@@ -1509,9 +1676,10 @@ function getDeterministicLessonFallback(courseId: string, skillId: string, topic
           id: "q_fallback_logic_2",
           courseId,
           skillId,
-          text: "Barcha A → B va B → C bo‘lsa, quyidagilardan qaysi biri to‘g‘ri?",
+          text: "Agar A → B va B → C bo‘lsa, quyidagilardan qaysi biri to‘g‘ri?",
           formulaLatex: null,
           options: ["A → C", "C → A", "B → A", "C → B"],
+          explanation: "Tranzitivlik qoidasiga ko‘ra A → B va B → C dan A → C kelib chiqadi.",
           difficulty,
           isAiGenerated: false,
         },
@@ -1519,9 +1687,10 @@ function getDeterministicLessonFallback(courseId: string, skillId: string, topic
           id: "q_fallback_logic_3",
           courseId,
           skillId,
-          text: "Agar hamma tulki mayin bo‘lsa va Ro‘zi — tulki, unda qandai xulosa chiqariladi?",
+          text: "Agar barcha kvadratlar ko‘pburchak bo‘lsa va K shakli kvadrat bo‘lsa, unda qanday xulosa chiqariladi?",
           formulaLatex: null,
-          options: ["Ro‘zi mayin", "Ro‘zi qattiq", "Ma’lum emas", "Bu noto‘g‘ri xulosa"],
+          options: ["K shakli ko‘pburchak", "K shakli doira", "Ma’lum emas", "Bu noto‘g‘ri xulosa"],
+          explanation: "Umumiy qoida har bir kvadratga tegishli bo‘lgani uchun K shakli ham ko‘pburchakdir.",
           difficulty,
           isAiGenerated: false,
         },
@@ -1698,6 +1867,14 @@ function getDeterministicQuestionFallback(courseId: string, skillId: string, dif
         options: ["deep", "deeply", "depth", "deepness"],
       };
     case "course_it":
+      if (skillId === "skill_it_web") {
+        return {
+          ...base,
+          text: "HTML5 standartida qaysi teg yopiluvchi tegsiz (void) yoziladi?",
+          formulaLatex: null,
+          options: ["<img>", "<h1>", "<main>", "<p>"],
+        };
+      }
       return {
         ...base,
         text: "Python tilida matnli qiymat qaysi belgilar ichida yoziladi?",
@@ -1705,11 +1882,19 @@ function getDeterministicQuestionFallback(courseId: string, skillId: string, dif
         options: ["Qo‘shtirnoq yoki bittalik tirnoq", "Kvadrat qavslar", "Burchakli qavslar", "Belgisiz"],
       };
     case "course_logic":
+      if (skillId === "skill_logic_puzzles") {
+        return {
+          ...base,
+          text: "Agar A → B va B → C rost bo‘lsa, qaysi xulosa albatta to‘g‘ri?",
+          formulaLatex: null,
+          options: ["C → A", "B → A", "A → C", "C → B"],
+        };
+      }
       return {
         ...base,
-        text: "2, 4, 8, 16, ... ketma-ketligidagi keyingi son qaysi?",
+        text: "2, 4, 8, 16, 32, ... ketma-ketligidagi keyingi son qaysi?",
         formulaLatex: null,
-        options: ["24", "30", "32", "34"],
+        options: ["48", "56", "64", "72"],
       };
     case "course_math_01":
       return {

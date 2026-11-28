@@ -572,7 +572,7 @@ const Map<String, QuestionAnswerPair> placementAnswerOracle = {
     correct: 'x = 10',
     wrong: 'int x = 10',
   ),
-  'print(3 * "ab")': QuestionAnswerPair(correct: '"ababab"', wrong: '"ab3"'),
+  'print(3 * "ab")': QuestionAnswerPair(correct: 'ababab', wrong: 'ab3'),
   'range(5)': QuestionAnswerPair(correct: '0,1,2,3,4', wrong: '1,2,3,4,5'),
   'range(3)': QuestionAnswerPair(correct: '3 marta', wrong: '2 marta'),
   'eng katta sarlavha': QuestionAnswerPair(correct: '<h1>', wrong: '<h6>'),

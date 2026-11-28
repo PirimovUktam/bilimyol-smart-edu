@@ -9,26 +9,23 @@ final starterLessons = <String, Lesson>{
     skillId: 'skill_math_algebra',
     title: 'Qo‘shish va ayirishdan boshlaymiz',
     estimatedMinutes: 5,
-    summary:
-        'Qo‘shish ikki guruhni birlashtiradi. Ayirish guruhdan bir qismini olib tashlaydi.',
+    summary: 'Qo‘shish ikki guruhni birlashtiradi. Ayirish guruhdan bir qismini olib tashlaydi.',
     steps: [
-      LessonStep(
+      const LessonStep(
         id: 'lesson_math_starter_read',
         stepNumber: 1,
         type: LessonStepType.concept,
         title: 'Asosiy tushuncha',
-        content:
-            'Qo‘shish ikki guruhni birlashtiradi. Ayirish guruhdan bir qismini olib tashlaydi.',
+        content: 'Qo‘shish ikki guruhni birlashtiradi. Ayirish guruhdan bir qismini olib tashlaydi.',
       ),
-      LessonStep(
+      const LessonStep(
         id: 'lesson_math_starter_example',
         stepNumber: 2,
         type: LessonStepType.visualExample,
         title: 'Birga misol ko‘ramiz',
-        content:
-            'Sizda 3 ta olma bor. Yana 2 ta olma olsangiz, jami 5 ta bo‘ladi. Yozilishi 3 + 2 = 5. Jami 5 tadan 2 tasini bersangiz, 5 − 2 = 3 ta qoladi.',
+        content: 'Sizda 3 ta olma bor. Yana 2 ta olma olsangiz, jami 5 ta bo‘ladi. Yozilishi 3 + 2 = 5. Jami 5 tadan 2 tasini bersangiz, 5 − 2 = 3 ta qoladi.',
       ),
-      LessonStep(
+      const LessonStep(
         id: 'lesson_math_starter_try',
         stepNumber: 3,
         type: LessonStepType.interactiveQuestion,
@@ -46,7 +43,7 @@ final starterLessons = <String, Lesson>{
         ),
       ),
     ],
-    reinforcementExercise: Question(
+    reinforcementExercise: const Question(
       id: 'q_lesson_math_starter_practice',
       courseId: 'course_math_01',
       skillId: 'skill_math_algebra',
@@ -64,26 +61,23 @@ final starterLessons = <String, Lesson>{
     skillId: 'skill_it_python',
     title: 'Kompyuterga birinchi buyruq',
     estimatedMinutes: 5,
-    summary:
-        'Dastur kompyuter bajaradigan buyruqlardan iborat. Python tilida print buyrug‘i matnni ekranga chiqaradi.',
+    summary: 'Dastur kompyuter bajaradigan buyruqlardan iborat. Python tilida print buyrug‘i matnni ekranga chiqaradi.',
     steps: [
-      LessonStep(
+      const LessonStep(
         id: 'lesson_it_starter_read',
         stepNumber: 1,
         type: LessonStepType.concept,
         title: 'Asosiy tushuncha',
-        content:
-            'Dastur kompyuter bajaradigan buyruqlardan iborat. Python tilida print buyrug‘i matnni ekranga chiqaradi.',
+        content: 'Dastur kompyuter bajaradigan buyruqlardan iborat. Python tilida `print` buyrug‘i matnni ekranga chiqaradi.',
       ),
-      LessonStep(
+      const LessonStep(
         id: 'lesson_it_starter_example',
         stepNumber: 2,
         type: LessonStepType.visualExample,
         title: 'Birga misol ko‘ramiz',
-        content:
-            'print("Salom!") buyrug‘i ekranda Salom! yozuvini ko‘rsatadi. Qo‘shtirnoq qayerda matn boshlanib, qayerda tugashini bildiradi.',
+        content: 'Quyidagi buyruq ekranda `Salom!` yozuvini qo‘shtirnoqsiz ko‘rsatadi:\n```python\nprint("Salom!")\n```\nQo‘shtirnoq qayerda matn boshlanib, qayerda tugashini bildiradi, ammo ekranga chiqmaydi.',
       ),
-      LessonStep(
+      const LessonStep(
         id: 'lesson_it_starter_try',
         stepNumber: 3,
         type: LessonStepType.interactiveQuestion,
@@ -93,16 +87,15 @@ final starterLessons = <String, Lesson>{
           id: 'q_lesson_it_starter_quiz',
           courseId: 'course_it',
           skillId: 'skill_it_python',
-          text: 'print("Kitob") buyrug‘idan keyin ekranda nima ko‘rinadi?',
+          text: '`print("Kitob")` buyrug‘idan keyin ekranda nima ko‘rinadi?',
           options: ['print', 'Kitob', 'Matn chiqmaydi'],
           correctIndex: 1,
           difficulty: QuestionDifficulty.easy,
-          explanation:
-              'print qo‘shtirnoq ichidagi Kitob so‘zini ekranga chiqaradi.',
+          explanation: '`print` qo‘shtirnoq ichidagi `Kitob` so‘zini ekranga chiqaradi.',
         ),
       ),
     ],
-    reinforcementExercise: Question(
+    reinforcementExercise: const Question(
       id: 'q_lesson_it_starter_practice',
       courseId: 'course_it',
       skillId: 'skill_it_python',
@@ -110,7 +103,7 @@ final starterLessons = <String, Lesson>{
       options: ['print', 'Salom', 'Python'],
       correctIndex: 0,
       difficulty: QuestionDifficulty.easy,
-      explanation: 'print — ekranga chiqarish buyrug‘i.',
+      explanation: '`print` — ekranga chiqarish buyrug‘i.',
     ),
   ),
   'lesson_logic_starter': Lesson(
@@ -119,26 +112,23 @@ final starterLessons = <String, Lesson>{
     skillId: 'skill_logic_puzzles',
     title: 'Rost va yolg‘on gaplar',
     estimatedMinutes: 5,
-    summary:
-        'Rost yoki yolg‘onligini tekshirish mumkin bo‘lgan gap mulohaza deyiladi. Savol esa javob so‘raydi.',
+    summary: 'Rost yoki yolg‘onligini tekshirish mumkin bo‘lgan gap mulohaza deyiladi. Savol esa javob so‘raydi.',
     steps: [
-      LessonStep(
+      const LessonStep(
         id: 'lesson_logic_starter_read',
         stepNumber: 1,
         type: LessonStepType.concept,
         title: 'Asosiy tushuncha',
-        content:
-            'Rost yoki yolg‘onligini tekshirish mumkin bo‘lgan gap mulohaza deyiladi. Savol esa javob so‘raydi.',
+        content: 'Rost yoki yolg‘onligini tekshirish mumkin bo‘lgan gap mulohaza deyiladi. Savol esa javob so‘raydi.',
       ),
-      LessonStep(
+      const LessonStep(
         id: 'lesson_logic_starter_example',
         stepNumber: 2,
         type: LessonStepType.visualExample,
         title: 'Birga misol ko‘ramiz',
-        content:
-            '«2 + 3 = 5» rost mulohaza. «2 + 3 = 6» yolg‘on mulohaza. «Soat necha?» esa savol, uni rost yoki yolg‘on deb baholay olmaymiz.',
+        content: '«2 + 3 = 5» rost mulohaza. «2 + 3 = 6» yolg‘on mulohaza. «Soat necha?» esa savol, uni rost yoki yolg‘on deb baholay olmaymiz.',
       ),
-      LessonStep(
+      const LessonStep(
         id: 'lesson_logic_starter_try',
         stepNumber: 3,
         type: LessonStepType.interactiveQuestion,
@@ -156,186 +146,169 @@ final starterLessons = <String, Lesson>{
         ),
       ),
     ],
-    reinforcementExercise: Question(
+    reinforcementExercise: const Question(
       id: 'q_lesson_logic_starter_practice',
       courseId: 'course_logic',
       skillId: 'skill_logic_puzzles',
       text: 'Qaysi gap savol?',
-      options: [
-        'Bir kunda 24 soat bor.',
-        'Bugun qaysi kun?',
-        '7 soni 5 dan katta.',
-      ],
+      options: ['Bir kunda 24 soat bor.', 'Bugun qaysi kun?', '7 soni 5 dan katta.'],
       correctIndex: 1,
       difficulty: QuestionDifficulty.easy,
       explanation: '«Bugun qaysi kun?» javob so‘raydi.',
     ),
   ),
-
-  "lesson_math_foundation_02": Lesson(
-    id: "lesson_math_foundation_02",
-    courseId: "course_math_01",
-    skillId: "skill_math_algebra",
-    title: "Teng guruhlar va ko‘paytirish",
+  'lesson_math_foundation_02': Lesson(
+    id: 'lesson_math_foundation_02',
+    courseId: 'course_math_01',
+    skillId: 'skill_math_algebra',
+    title: 'Teng guruhlar va ko‘paytirish',
     estimatedMinutes: 5,
-    summary:
-        "Ko‘paytirish teng sonlarni takror qo‘shishdir. 3 × 2 uchta 2 sonini qo‘shishni bildiradi.",
+    summary: 'Ko‘paytirish teng sonlarni takror qo‘shishdir. 3 × 2 uchta 2 sonini qo‘shishni bildiradi.',
     steps: [
-      LessonStep(
-        id: "lesson_math_foundation_02_read",
+      const LessonStep(
+        id: 'lesson_math_foundation_02_read',
         stepNumber: 1,
         type: LessonStepType.concept,
-        title: "Asosiy tushuncha",
-        content:
-            "Ko‘paytirish teng sonlarni takror qo‘shishdir. 3 × 2 uchta 2 sonini qo‘shishni bildiradi.",
+        title: 'Asosiy tushuncha',
+        content: 'Ko‘paytirish teng sonlarni takror qo‘shishdir. 3 × 2 uchta 2 sonini qo‘shishni bildiradi.',
       ),
-      LessonStep(
-        id: "lesson_math_foundation_02_example",
+      const LessonStep(
+        id: 'lesson_math_foundation_02_example',
         stepNumber: 2,
         type: LessonStepType.visualExample,
-        title: "Birga misol ko‘ramiz",
-        content:
-            "Har birida 2 ta qalam bo‘lgan 3 quti bor. 2 + 2 + 2 = 6, shuning uchun 3 × 2 = 6.",
+        title: 'Birga misol ko‘ramiz',
+        content: 'Har birida 2 ta qalam bo‘lgan 3 quti bor. 2 + 2 + 2 = 6, shuning uchun 3 × 2 = 6.',
       ),
-      LessonStep(
-        id: "lesson_math_foundation_02_try",
+      const LessonStep(
+        id: 'lesson_math_foundation_02_try',
         stepNumber: 3,
         type: LessonStepType.interactiveQuestion,
-        title: "O‘rganganingizni sinab ko‘ring",
-        content: "Misolga tayangan holda javobni tanlang.",
+        title: 'O‘rganganingizni sinab ko‘ring',
+        content: 'Misolga tayangan holda javobni tanlang.',
         interactiveQuestion: Question(
-          id: "q_lesson_math_foundation_02",
-          courseId: "course_math_01",
-          skillId: "skill_math_algebra",
-          text: "Har birida 3 ta olma bo‘lgan 2 savatda jami nechta olma bor?",
-          options: ["5", "6", "3"],
+          id: 'q_lesson_math_foundation_02',
+          courseId: 'course_math_01',
+          skillId: 'skill_math_algebra',
+          text: 'Har birida 3 ta olma bo‘lgan 2 savatda jami nechta olma bor?',
+          options: ['5', '6', '3'],
           correctIndex: 1,
           difficulty: QuestionDifficulty.easy,
-          explanation: "3 + 3 = 6. Ikki guruhda uchtadan olma bor.",
+          explanation: '3 + 3 = 6. Ikki guruhda uchtadan olma bor.',
         ),
       ),
     ],
-    reinforcementExercise: Question(
-      id: "q_lesson_math_foundation_02_practice",
-      courseId: "course_math_01",
-      skillId: "skill_math_algebra",
-      text: "Har birida 3 ta olma bo‘lgan 2 savatda jami nechta olma bor?",
-      options: ["5", "6", "3"],
-      correctIndex: 1,
+    reinforcementExercise: const Question(
+      id: 'q_lesson_math_foundation_02_practice',
+      courseId: 'course_math_01',
+      skillId: 'skill_math_algebra',
+      text: 'Har birida 4 ta qalam bo‘lgan 3 ta qutida jami nechta qalam bor?',
+      options: ['12', '7', '9'],
+      correctIndex: 0,
       difficulty: QuestionDifficulty.easy,
-      explanation: "3 + 3 = 6. Ikki guruhda uchtadan olma bor.",
+      explanation: '4 + 4 + 4 = 12, ya’ni 3 × 4 = 12.',
     ),
   ),
-
   'lesson_eng_foundation_02': a1LessonsData['lesson_eng_foundation_02']!,
-
-  "lesson_it_foundation_02": Lesson(
-    id: "lesson_it_foundation_02",
-    courseId: "course_it",
-    skillId: "skill_it_python",
-    title: "Son va matnni farqlash",
+  'lesson_it_foundation_02': Lesson(
+    id: 'lesson_it_foundation_02',
+    courseId: 'course_it',
+    skillId: 'skill_it_python',
+    title: 'Son va matnni farqlash',
     estimatedMinutes: 5,
-    summary:
-        "Python’da qo‘shtirnoq ichidagi yozuv matn hisoblanadi. Qo‘shtirnoqsiz sonlar bilan hisoblash mumkin.",
+    summary: 'Python’da qo‘shtirnoq ichidagi yozuv matn hisoblanadi. Qo‘shtirnoqsiz sonlar bilan hisoblash mumkin.',
     steps: [
-      LessonStep(
-        id: "lesson_it_foundation_02_read",
+      const LessonStep(
+        id: 'lesson_it_foundation_02_read',
         stepNumber: 1,
         type: LessonStepType.concept,
-        title: "Asosiy tushuncha",
-        content:
-            "Python’da qo‘shtirnoq ichidagi yozuv matn hisoblanadi. Qo‘shtirnoqsiz sonlar bilan hisoblash mumkin.",
+        title: 'Asosiy tushuncha',
+        content: 'Python’da qo‘shtirnoq ichidagi yozuv matn hisoblanadi. Qo‘shtirnoqsiz sonlar bilan hisoblash mumkin.',
       ),
-      LessonStep(
-        id: "lesson_it_foundation_02_example",
+      const LessonStep(
+        id: 'lesson_it_foundation_02_example',
         stepNumber: 2,
         type: LessonStepType.visualExample,
-        title: "Birga misol ko‘ramiz",
-        content:
-            "print(2 + 3) ekranga 5 chiqaradi. print(\"2 + 3\") esa 2 + 3 yozuvini chiqaradi. Qo‘shtirnoq yozuvni o‘z holicha saqlaydi.",
+        title: 'Birga misol ko‘ramiz',
+        content: 'Ikki buyruq natijasini solishtiring:\n```python\nprint(2 + 3)\nprint("2 + 3")\n```\nBirinchi buyruq ekranga `5`, ikkinchisi esa `2 + 3` yozuvini chiqaradi. Qo‘shtirnoq yozuvni o‘z holicha saqlaydi.',
       ),
-      LessonStep(
-        id: "lesson_it_foundation_02_try",
+      const LessonStep(
+        id: 'lesson_it_foundation_02_try',
         stepNumber: 3,
         type: LessonStepType.interactiveQuestion,
-        title: "O‘rganganingizni sinab ko‘ring",
-        content: "Misolga tayangan holda javobni tanlang.",
+        title: 'O‘rganganingizni sinab ko‘ring',
+        content: 'Misolga tayangan holda javobni tanlang.',
         interactiveQuestion: Question(
-          id: "q_lesson_it_foundation_02",
-          courseId: "course_it",
-          skillId: "skill_it_python",
-          text: "print(3 + 4) qanday natija chiqaradi?",
-          options: ["3 + 4", "34", "7"],
+          id: 'q_lesson_it_foundation_02',
+          courseId: 'course_it',
+          skillId: 'skill_it_python',
+          text: '`print(3 + 4)` qanday natija chiqaradi?',
+          options: ['3 + 4', '34', '7'],
           correctIndex: 2,
           difficulty: QuestionDifficulty.easy,
-          explanation: "Qo‘shtirnoqsiz sonlar qo‘shiladi. 3 + 4 = 7.",
+          explanation: 'Qo‘shtirnoqsiz sonlar qo‘shiladi: `3 + 4 = 7`.',
         ),
       ),
     ],
-    reinforcementExercise: Question(
-      id: "q_lesson_it_foundation_02_practice",
-      courseId: "course_it",
-      skillId: "skill_it_python",
-      text: "print(3 + 4) qanday natija chiqaradi?",
-      options: ["3 + 4", "34", "7"],
-      correctIndex: 2,
+    reinforcementExercise: const Question(
+      id: 'q_lesson_it_foundation_02_practice',
+      courseId: 'course_it',
+      skillId: 'skill_it_python',
+      text: '`print("5 + 2")` ekranga qanday yozuv chiqaradi?',
+      options: ['5 + 2', '7', '52'],
+      correctIndex: 0,
       difficulty: QuestionDifficulty.easy,
-      explanation: "Qo‘shtirnoqsiz sonlar qo‘shiladi. 3 + 4 = 7.",
+      explanation: 'Qo‘shtirnoq ichidagi ifoda hisoblanmaydi — aynan `5 + 2` matni ekranga chiqadi.',
     ),
   ),
-
-  "lesson_logic_foundation_02": Lesson(
-    id: "lesson_logic_foundation_02",
-    courseId: "course_logic",
-    skillId: "skill_logic_puzzles",
-    title: "Mulohazani inkor qilish",
+  'lesson_logic_foundation_02': Lesson(
+    id: 'lesson_logic_foundation_02',
+    courseId: 'course_logic',
+    skillId: 'skill_logic_puzzles',
+    title: 'Mulohazani inkor qilish',
     estimatedMinutes: 5,
-    summary:
-        "Inkor bir mulohazaning rostlik qiymatini teskarisiga o‘zgartiradi. Rost mulohazaning inkori yolg‘on bo‘ladi.",
+    summary: 'Inkor bir mulohazaning rostlik qiymatini teskarisiga o‘zgartiradi: rost mulohazaning inkori yolg‘on, yolg‘on mulohazaning inkori esa rost bo‘ladi.',
     steps: [
-      LessonStep(
-        id: "lesson_logic_foundation_02_read",
+      const LessonStep(
+        id: 'lesson_logic_foundation_02_read',
         stepNumber: 1,
         type: LessonStepType.concept,
-        title: "Asosiy tushuncha",
-        content:
-            "Inkor bir mulohazaning rostlik qiymatini teskarisiga o‘zgartiradi. Rost mulohazaning inkori yolg‘on bo‘ladi.",
+        title: 'Asosiy tushuncha',
+        content: 'Inkor bir mulohazaning rostlik qiymatini teskarisiga o‘zgartiradi. Rost mulohazaning inkori yolg‘on, yolg‘on mulohazaning inkori esa rost bo‘ladi.',
       ),
-      LessonStep(
-        id: "lesson_logic_foundation_02_example",
+      const LessonStep(
+        id: 'lesson_logic_foundation_02_example',
         stepNumber: 2,
         type: LessonStepType.visualExample,
-        title: "Birga misol ko‘ramiz",
-        content:
-            "«5 soni 3 dan katta» rost. Uning inkori «5 soni 3 dan katta emas» yolg‘on. Inkor odatda emas so‘zi bilan ifodalanadi.",
+        title: 'Birga misol ko‘ramiz',
+        content: '«5 soni 3 dan katta» rost; uning inkori «5 soni 3 dan katta emas» yolg‘on. «10 soni 2 dan kichik» yolg‘on; uning inkori «10 soni 2 dan kichik emas» rost bo‘ladi.',
       ),
-      LessonStep(
-        id: "lesson_logic_foundation_02_try",
+      const LessonStep(
+        id: 'lesson_logic_foundation_02_try',
         stepNumber: 3,
         type: LessonStepType.interactiveQuestion,
-        title: "O‘rganganingizni sinab ko‘ring",
-        content: "Misolga tayangan holda javobni tanlang.",
+        title: 'O‘rganganingizni sinab ko‘ring',
+        content: 'Misolga tayangan holda javobni tanlang.',
         interactiveQuestion: Question(
-          id: "q_lesson_logic_foundation_02",
-          courseId: "course_logic",
-          skillId: "skill_logic_puzzles",
-          text: "«2 + 2 = 4» rost. Uning inkori qanday baholanadi?",
-          options: ["Rost", "Yolg‘on", "Savol"],
+          id: 'q_lesson_logic_foundation_02',
+          courseId: 'course_logic',
+          skillId: 'skill_logic_puzzles',
+          text: '«2 + 2 = 4» rost. Uning inkori qanday baholanadi?',
+          options: ['Rost', 'Yolg‘on', 'Savol'],
           correctIndex: 1,
           difficulty: QuestionDifficulty.easy,
-          explanation: "Rost mulohazaning inkori yolg‘on bo‘ladi.",
+          explanation: 'Rost mulohazaning inkori yolg‘on bo‘ladi.',
         ),
       ),
     ],
-    reinforcementExercise: Question(
-      id: "q_lesson_logic_foundation_02_practice",
-      courseId: "course_logic",
-      skillId: "skill_logic_puzzles",
-      text: "«2 + 2 = 4» rost. Uning inkori qanday baholanadi?",
-      options: ["Rost", "Yolg‘on", "Savol"],
-      correctIndex: 1,
+    reinforcementExercise: const Question(
+      id: 'q_lesson_logic_foundation_02_practice',
+      courseId: 'course_logic',
+      skillId: 'skill_logic_puzzles',
+      text: '«3 + 3 = 10» yolg‘on mulohaza. Uning inkori qanday baholanadi?',
+      options: ['Rost', 'Yolg‘on', 'Savol'],
+      correctIndex: 0,
       difficulty: QuestionDifficulty.easy,
-      explanation: "Rost mulohazaning inkori yolg‘on bo‘ladi.",
+      explanation: 'Yolg‘on mulohazaning inkori rost bo‘ladi.',
     ),
   ),
 };

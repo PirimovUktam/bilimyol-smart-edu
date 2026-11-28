@@ -9,7 +9,7 @@ import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
 import { deriveReinforcementNodeId } from './reinforcementNodeId';
 import { Button } from '@/presentation/components/Button';
-import { Formula } from '@/presentation/components/LearningText';
+import { Formula, LearningText } from '@/presentation/components/LearningText';
 import { Modal } from '@/presentation/components/Modal';
 import { LessonMediaPlayer } from '../lesson/LessonMediaPlayer';
 import { sounds } from '@/core/utils/soundEffects';
@@ -252,9 +252,9 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                     />
                   ) : null;
                 })()}
-                <h4 className="font-display text-base sm:text-lg font-bold text-ink">
-                  {(language === 'ru' && question.textRu) ? question.textRu : question.text}
-                </h4>
+                <div role="heading" aria-level={4} className="font-display text-base sm:text-lg font-bold text-ink">
+                  <LearningText text={(language === 'ru' && question.textRu) ? question.textRu : question.text} />
+                </div>
                 {question.contextSnippet && question.contextSnippet.trim().length > 0 && (
                   <div
                     data-context-snippet
@@ -555,9 +555,9 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                       </span>
                     )}
                   </div>
-                  <p className="text-xs font-medium text-ink leading-relaxed">
-                    {failureFeedback?.explanation || t('assessment.incorrect')}
-                  </p>
+                  <div className="text-xs font-medium text-ink leading-relaxed">
+                    <LearningText text={failureFeedback?.explanation || t('assessment.incorrect')} />
+                  </div>
                 </div>
               )}
               {submissionError && (

@@ -40,6 +40,8 @@ import { YolchiAIPanel } from '../ai-tutor/YolchiAIPanel';
 import { ReinforcementModal } from '../reinforcement/ReinforcementModal';
 import { sounds } from '@/core/utils/soundEffects';
 import { Formula, LearningText } from '@/presentation/components/LearningText';
+import { CodeBlock } from '@/presentation/components/CodeBlock';
+import { isCodeLikeContent } from '@/presentation/components/codeDetection';
 import { PageHeader } from '@/presentation/components/PageHeader';
 import { Progress } from '@/presentation/components/Progress';
 import { Modal } from '@/presentation/components/Modal';
@@ -701,34 +703,49 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                   {localizedHighlights.map((note, i) => (
                     <li key={i} className="text-xs sm:text-sm text-graphite flex items-start gap-2 font-medium">
                       <CheckCircle2 className="w-4 h-4 text-mint shrink-0 mt-0.5" />
-                      <span>{note}</span>
+                      <LearningText text={note} inline />
                     </li>
                   ))}
                 </ul>
               </div>
             )}
 
-            {/* Step Formula Data (if any) */}
-            {currentStep.formulaData && (
-              <div className="p-6 bg-navy text-white rounded-xl border border-slate-700/80 space-y-4 shadow-md">
-                <div className="text-center space-y-1">
-                  <span className="font-mono text-[10px] text-slate-400 uppercase tracking-widest font-bold">{t('lesson.formula')}</span>
-                  <div className="text-2xl sm:text-3xl font-mono font-bold text-path py-1">
-                    <Formula source={currentStep.formulaData.latex} display />
+            {/* Step Formula Data (if any; code-like snippets strictly use CodeBlock, never KaTeX Formula) */}
+            {currentStep.formulaData && (() => {
+              const renderAsCode =
+                currentLesson.courseId === 'course_it' || isCodeLikeContent(currentStep.formulaData.latex);
+              if (renderAsCode) {
+                return (
+                  <div className="p-5 bg-canvas rounded-2xl border border-hairline space-y-3">
+                    <span className="text-xs font-semibold text-brand-dark block">{t('lesson.codeExample')}</span>
+                    <CodeBlock code={currentStep.formulaData.latex} />
+                    {currentStep.formulaData.description && (
+                      <p className="text-xs text-slatefine">{currentStep.formulaData.description}</p>
+                    )}
                   </div>
-                  <p className="text-xs text-slate-300">{currentStep.formulaData.description}</p>
-                </div>
-
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-3 border-t border-slate-800">
-                  {currentStep.formulaData.variables.map((v, i) => (
-                    <div key={i} className="p-3 bg-slate-800/80 rounded-lg border border-slate-700/80">
-                      <span className="font-mono font-bold text-amber-300 text-sm">{v.symbol}</span>
-                      <p className="text-xs text-slate-300 mt-0.5">{v.meaning}</p>
+                );
+              }
+              return (
+                <div className="p-6 bg-navy text-white rounded-xl border border-slate-700/80 space-y-4 shadow-md">
+                  <div className="text-center space-y-1">
+                    <span className="font-mono text-[10px] text-slate-400 uppercase tracking-widest font-bold">{t('lesson.formula')}</span>
+                    <div className="text-2xl sm:text-3xl font-mono font-bold text-path py-1">
+                      <Formula source={currentStep.formulaData.latex} display />
                     </div>
-                  ))}
+                    <p className="text-xs text-slate-300">{currentStep.formulaData.description}</p>
+                  </div>
+
+                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-3 border-t border-slate-800">
+                    {currentStep.formulaData.variables.map((v, i) => (
+                      <div key={i} className="p-3 bg-slate-800/80 rounded-lg border border-slate-700/80">
+                        <span className="font-mono font-bold text-amber-300 text-sm">{v.symbol}</span>
+                        <p className="text-xs text-slate-300 mt-0.5">{v.meaning}</p>
+                      </div>
+                    ))}
+                  </div>
                 </div>
-              </div>
-            )}
+              );
+            })()}
 
             {/* Step Visual Graph (if any) */}
             {currentStep.visualModelData?.type === 'function_graph' && (
@@ -783,9 +800,9 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                       <Badge variant="indigo" size="sm">{t('lesson.selfAssessedBadge')}</Badge>
                     )}
                   </div>
-                  <h3 className="font-display text-base sm:text-lg font-bold text-ink">
-                    {localizedQuestionText}
-                  </h3>
+                  <div role="heading" aria-level={3} className="font-display text-base sm:text-lg font-bold text-ink">
+                    <LearningText text={localizedQuestionText} />
+                  </div>
                   {interactiveQ.contextSnippet && interactiveQ.contextSnippet.trim().length > 0 && (
                     <div
                       data-context-snippet
@@ -1217,9 +1234,9 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                         <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-mint/15 border border-mint/30 font-mono text-[11px] font-bold text-ink">
                           <CheckCircle2 className="w-3.5 h-3.5 text-mint" />{t('lesson.answer')}{' '}{lastAnswerResult.selectedOption || lastAnswerResult.correctOption}
                         </div>
-                        <p className="text-graphite">
-                          {lastAnswerResult.explanation || t('lesson.understood')}
-                        </p>
+                        <div className="text-graphite">
+                          <LearningText text={lastAnswerResult.explanation || t('lesson.understood')} />
+                        </div>
                         <p className="rounded-xl border border-mint/30 bg-mint/10 px-3 py-2 text-xs font-bold text-ink">
                           {t('adaptive.lessonImpactCorrect')}
                         </p>
@@ -1237,12 +1254,16 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                           )}
                         </div>
 
-                        <p className="font-medium text-graphite">
-                          {lastAnswerResult.explanation ||
-                            (lastAnswerResult.correctOption
-                              ? `Nima uchun xato? To‘g‘ri javob — "${lastAnswerResult.correctOption}". Yechimni qadam-baqadam tekshirib ko‘ring.`
-                              : t('lesson.incorrect'))}
-                        </p>
+                        <div className="font-medium text-graphite">
+                          <LearningText
+                            text={
+                              lastAnswerResult.explanation ||
+                              (lastAnswerResult.correctOption
+                                ? `Nima uchun xato? To‘g‘ri javob — "${lastAnswerResult.correctOption}". Yechimni qadam-baqadam tekshirib ko‘ring.`
+                                : t('lesson.incorrect'))
+                            }
+                          />
+                        </div>
 
                         {currentLesson.alternateExercise &&
                           !currentLesson.steps.some((step) => step.interactiveQuestion?.id === currentLesson.alternateExercise?.id) && (

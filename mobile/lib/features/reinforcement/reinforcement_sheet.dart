@@ -7,6 +7,7 @@ import '../../core/theme/app_typography.dart';
 import '../../core/widgets/app_badge.dart';
 import '../../core/widgets/app_button.dart';
 import '../../core/widgets/app_card.dart';
+import '../../core/widgets/learning_text_widget.dart';
 import '../../core/widgets/math_formula_widget.dart';
 import '../../domain/entities/question.dart';
 import '../../domain/usecases/submit_reinforcement_use_case.dart';
@@ -277,8 +278,8 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                         ),
                         const SizedBox(height: 8),
                       ],
-                      Text(
-                        q.localizedText(lang),
+                      LearningTextWidget(
+                        text: q.localizedText(lang),
                         style: AppTypography.ui(
                           fontSize: 15,
                           fontWeight: FontWeight.w800,
@@ -855,8 +856,8 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                             ],
                             if (effectiveExplanation.isNotEmpty) ...[
                               const SizedBox(height: 6),
-                              Text(
-                                effectiveExplanation,
+                              LearningTextWidget(
+                                text: effectiveExplanation,
                                 style: AppTypography.ui(
                                   fontSize: 12.5,
                                   height: 1.4,

@@ -9,6 +9,7 @@ import '../../core/theme/app_typography.dart';
 import '../../core/widgets/app_badge.dart';
 import '../../core/widgets/app_button.dart';
 import '../../core/widgets/app_card.dart';
+import '../../core/widgets/learning_text_widget.dart';
 import '../../core/widgets/yolchi_ai_mascot.dart';
 import '../../data/services/i_ai_tutor_service.dart';
 
@@ -177,8 +178,8 @@ class _YolchiAiSheetState extends State<YolchiAiSheet> {
                                 ),
                               ),
                               const SizedBox(height: 6),
-                              Text(
-                                explanation.explanation,
+                              LearningTextWidget(
+                                text: explanation.explanation,
                                 style: AppTypography.ui(
                                   fontSize: 13.5,
                                   color: c.graphite,
@@ -217,8 +218,8 @@ class _YolchiAiSheetState extends State<YolchiAiSheet> {
                                         ),
                                       ),
                                       const SizedBox(height: 2),
-                                      Text(
-                                        explanation.remediationStep,
+                                      LearningTextWidget(
+                                        text: explanation.remediationStep,
                                         style: AppTypography.ui(
                                           fontSize: 13,
                                           fontWeight: FontWeight.w600,

@@ -51,20 +51,20 @@ VALUES
 
   -- IT & CODING placement bank
   ('q_it_py_01', 'course_it', 'skill_it_python', 'Python’da o‘zgaruvchi e’lon qilishning to‘g‘ri usuli qaysi?', NULL, '["int x = 10", "x = 10", "var x = 10", "let x = 10"]'::jsonb, 1, 'easy', 'Python’da o‘zgaruvchi turini oldindan yozish shart emas — `x = 10` deb yoziladi.', NULL, true),
-  ('q_it_py_02', 'course_it', 'skill_it_python', 'Quyidagi kodning natijasi nima? `print(3 * "ab")`', NULL, '["ab3", "3ab", "ababab", "33ab"]'::jsonb, 2, 'easy', 'Python’da satrni songa ko‘paytirish uni takrorlaydi: 3 * "ab" = "ababab".', NULL, true),
+  ('q_it_py_02', 'course_it', 'skill_it_python', E'Quyidagi kodning natijasi nima?\n`print(3 * "ab")`', NULL, '["ab3", "ababab", "3ab", "33ab"]'::jsonb, 1, 'easy', 'Python’da satrni songa ko‘paytirish uni takrorlaydi (`3 * "ab"` → `"ababab"`), `print()` esa natijani qo‘shtirnoqsiz `ababab` ko‘rinishida ekranga chiqaradi.', NULL, true),
   ('q_it_py_03', 'course_it', 'skill_it_python', '`range(5)` qanday qiymatlar ketma-ketligini hosil qiladi?', NULL, '["1,2,3,4,5", "0,1,2,3,4,5", "5,4,3,2,1", "0,1,2,3,4"]'::jsonb, 3, 'medium', '`range(5)` 0 dan 4 gacha (5 kirmaydi) sonlar ketma-ketligini beradi.', NULL, true),
-  ('q_it_py_04', 'course_it', 'skill_it_python', 'Quyidagi `for` sikli necha marta ishlaydi? `for i in range(3):`', NULL, '["3 marta", "2 marta", "4 marta", "Cheksiz"]'::jsonb, 0, 'medium', '`range(3)` → 0,1,2 — ya’ni 3 marta takrorlanadi.', NULL, true),
+  ('q_it_py_04', 'course_it', 'skill_it_python', E'Quyidagi `for` sikli necha marta ishlaydi?\n```python\nfor i in range(3):\n    print(i)\n```', NULL, '["2 marta", "4 marta", "Cheksiz", "3 marta"]'::jsonb, 3, 'medium', '`range(3)` → 0, 1, 2 — ya’ni sikl 3 marta takrorlanadi.', NULL, true),
 
-  ('q_it_web_01', 'course_it', 'skill_it_web', 'HTML’da eng katta sarlavha teg’i qaysi?', NULL, '["<h6>", "<h1>", "<head>", "<title>"]'::jsonb, 1, 'easy', '`<h1>` — eng yuqori darajadagi (eng katta) sarlavha teg’i.', NULL, true),
+  ('q_it_web_01', 'course_it', 'skill_it_web', 'HTML’da eng katta sarlavha tegi qaysi?', NULL, '["<h6>", "<h1>", "<head>", "<title>"]'::jsonb, 1, 'easy', '`<h1>` — eng yuqori darajadagi (eng katta) sarlavha tegi.', NULL, true),
   ('q_it_web_02', 'course_it', 'skill_it_web', 'Matn rangini o‘zgartiruvchi CSS xossasi qaysi?', NULL, '["font-color", "text-color", "color", "background"]'::jsonb, 2, 'easy', 'CSS’da matn rangi `color` xossasi bilan belgilanadi.', NULL, true),
-  ('q_it_web_03', 'course_it', 'skill_it_web', 'Giperhavola (link) yaratish uchun qaysi HTML teg’i ishlatiladi?', NULL, '["<link>", "<href>", "<url>", "<a>"]'::jsonb, 3, 'medium', '`<a href="...">` teg’i giperhavola yaratadi.', NULL, true),
+  ('q_it_web_03', 'course_it', 'skill_it_web', 'Giperhavola (link) yaratish uchun qaysi HTML tegi ishlatiladi?', NULL, '["<link>", "<href>", "<url>", "<a>"]'::jsonb, 3, 'medium', '`<a href="...">` tegi giperhavola yaratadi.', NULL, true),
   ('q_it_web_04', 'course_it', 'skill_it_web', 'Elementga o‘ng tomondan 20px tashqi masofa beruvchi CSS xossasi qaysi?', NULL, '["margin-right: 20px", "padding-right: 20px", "right: 20px", "spacing-right: 20px"]'::jsonb, 0, 'medium', 'Tashqi masofa `margin` bilan beriladi: `margin-right`.', NULL, true),
 
   -- LOGIC placement bank
   ('q_logic_puz_01', 'course_logic', 'skill_logic_puzzles', 'Barcha qushlarning pati bor. Chumchuq — qush. To‘g‘ri xulosa qaysi?', NULL, '["Chumchuqning pati yo‘q", "Chumchuqning pati bor", "Xulosa chiqarib bo‘lmaydi", "Barcha qushlar chumchuq"]'::jsonb, 1, 'easy', 'Deduktiv xulosa: barcha qushlarning pati bo‘lsa va chumchuq qush bo‘lsa, chumchuqning ham pati bor.', NULL, true),
   ('q_logic_puz_02', 'course_logic', 'skill_logic_puzzles', 'Ali Vali’dan katta. Vali Olim’dan katta. Kim eng kichik?', NULL, '["Vali", "Ali", "Olim", "Aniqlab bo‘lmaydi"]'::jsonb, 2, 'easy', 'Zanjir: Ali > Vali > Olim — eng kichigi Olim.', NULL, true),
-  ('q_logic_puz_03', 'course_logic', 'skill_logic_puzzles', 'Agar yomg‘ir yog‘sa, ko‘cha ho‘l bo‘ladi. Ko‘cha ho‘l emas. Nima deyish mumkin?', NULL, '["Yomg‘ir yog‘di", "Ko‘cha quruq edi", "Xulosa yo‘q", "Yomg‘ir yog‘madi"]'::jsonb, 3, 'medium', 'Modus tollens: P→Q, ¬Q ⇒ ¬P. Yomg‘ir yog‘magan.', NULL, true),
-  ('q_logic_puz_04', 'course_logic', 'skill_logic_puzzles', 'Uch do‘st — Ali, Vali, Olim — navbatda turishdi. Ali eng oldinda emas. Vali eng oxirida ham emas. Olim Vali’dan keyin. Tartib qanday?', NULL, '["Vali – Ali – Olim", "Ali – Vali – Olim", "Olim – Vali – Ali", "Vali – Olim – Ali"]'::jsonb, 0, 'hard', 'Olim oxirida (Vali’dan keyin). Ali oldinda emas → 2-o‘rinda. Vali esa oxirida emas va Olim’dan oldin → 1-o‘rinda. Javob: Vali – Ali – Olim.', NULL, true),
+  ('q_logic_puz_03', 'course_logic', 'skill_logic_puzzles', 'Agar yomg‘ir yog‘sa, ko‘cha ho‘l bo‘ladi. Ko‘cha ho‘l emas. Yomg‘ir haqida qanday xulosa chiqadi?', NULL, '["Yomg‘ir yog‘di", "Yomg‘ir ertaga yog‘adi", "Xulosa chiqarib bo‘lmaydi", "Yomg‘ir yog‘madi"]'::jsonb, 3, 'medium', 'Modus tollens: P→Q, ¬Q ⇒ ¬P. Ko‘cha ho‘l bo‘lmagani uchun yomg‘ir yog‘magan.', NULL, true),
+  ('q_logic_puz_04', 'course_logic', 'skill_logic_puzzles', 'Uch do‘st — Ali, Vali va Olim — navbatda turishdi. Ali eng oldinda emas. Ali eng oxirida ham emas. Olim Validan keyin turadi. Oldindan oxiriga qarab tartib qanday?', NULL, '["Ali – Vali – Olim", "Olim – Vali – Ali", "Vali – Ali – Olim", "Vali – Olim – Ali"]'::jsonb, 2, 'hard', 'Ali eng oldinda ham, eng oxirida ham emas, demak u aynan 2-o‘rinda turadi. Olim Validan keyin turgani uchun Vali 1-o‘rinda, Olim esa 3-o‘rinda bo‘ladi. Yagona to‘g‘ri tartib: Vali – Ali – Olim.', NULL, true),
 
   ('q_logic_pat_01', 'course_logic', 'skill_logic_patterns', 'Ketma-ketlikdagi keyingi son: 3, 6, 12, 24, ...', NULL, '["36", "48", "30", "42"]'::jsonb, 1, 'easy', 'Har bir son oldingisidan 2 baravar: 24 × 2 = 48.', NULL, true),
   ('q_logic_pat_02', 'course_logic', 'skill_logic_patterns', 'Ketma-ketlikdagi keyingi son: 5, 9, 17, 33, ...', NULL, '["49", "60", "65", "66"]'::jsonb, 2, 'medium', 'Qonuniyat: har son oldingisidan 2×−1 → 33×2−1=65.', NULL, true),
@@ -92,11 +92,18 @@ VALUES
 
   -- IT & CODING path
   ('node_it_python', 'course_it', 'skill_it_python', 'Python asoslari', 'O‘zgaruvchilar, ma’lumot turlari va oddiy algoritmlar.', '[]'::jsonb, 50, false, 'lesson_it_python_01', 15, 1.0, true),
-  ('node_it_web', 'course_it', 'skill_it_web', 'Veb sahifa tuzilishi', 'HTML teglar, CSS uslublar va sahifa elementlarini joylashtirish.', '[]'::jsonb, 50, false, 'lesson_it_web_01', 20, 2.0, true),
+  ('node_it_python_cond', 'course_it', 'skill_it_python', 'Shart operatorlari (if / else)', 'Shartli tarmoqlanish, taqqoslash operatorlari va 4 bo‘shliq chekinish.', '["node_it_python"]'::jsonb, 50, false, 'lesson_it_python_02', 10, 2.0, true),
+  ('node_it_python_loops', 'course_it', 'skill_it_python', 'for sikli va range()', 'Takrorlanuvchi sikllar, range() ketma-ketligi va shartli saralash.', '["node_it_python_cond"]'::jsonb, 50, false, 'lesson_it_python_03', 11, 3.0, true),
+  ('node_it_web', 'course_it', 'skill_it_web', 'Veb sahifa tuzilishi', 'Semantik HTML teglar va toq (void) elementlar bilan ishlash.', '[]'::jsonb, 50, false, 'lesson_it_web_01', 15, 4.0, true),
+  ('node_it_web_forms', 'course_it', 'skill_it_web', 'HTML havolalar va formalar', '<a>, <img> alt atributlari hamda <label for>–<input id> bog‘lanishi.', '["node_it_web"]'::jsonb, 50, false, 'lesson_it_web_02', 9, 5.0, true),
+  ('node_it_web_css', 'course_it', 'skill_it_web', 'CSS uslublar va Box Model', 'CSS ranglar (color), ichki (padding) va tashqi (margin) masofalar.', '["node_it_web_forms"]'::jsonb, 50, false, 'lesson_it_web_03', 10, 6.0, true),
 
   -- LOGIC path
   ('node_logic_puzzles', 'course_logic', 'skill_logic_puzzles', 'Mantiqiy boshqotirmalar', 'Deduktiv xulosalar va shartli mulohazalarni yechish.', '[]'::jsonb, 50, false, 'lesson_logic_puzzles_01', 15, 1.0, true),
-  ('node_logic_patterns', 'course_logic', 'skill_logic_patterns', 'Qonuniyatlar', 'Sonli va shakl qonuniyatlarini topish va davom ettirish.', '[]'::jsonb, 50, false, 'lesson_logic_patterns_01', 18, 2.0, true)
+  ('node_logic_tables', 'course_logic', 'skill_logic_puzzles', 'Mantiqiy jadvallar', 'Istisno jadvali yordamida yagona mos juftliklarni aniqlash.', '["node_logic_puzzles"]'::jsonb, 50, false, 'lesson_logic_puzzles_02', 9, 2.0, true),
+  ('node_logic_patterns', 'course_logic', 'skill_logic_patterns', 'Qonuniyatlar', 'Sonli ketma-ketliklarda ayirma va ko‘paytma qonuniyatlarini topish.', '[]'::jsonb, 50, false, 'lesson_logic_patterns_01', 18, 3.0, true),
+  ('node_logic_shapes', 'course_logic', 'skill_logic_patterns', 'Shakl qonuniyatlari', 'Geometrik shakllar o‘sishi va davriy sikllarni davom ettirish.', '["node_logic_patterns"]'::jsonb, 50, false, 'lesson_logic_patterns_02', 9, 4.0, true),
+  ('node_logic_mixed_patterns', 'course_logic', 'skill_logic_patterns', 'Aralash ketma-ketliklar', 'Almashinuvchi amallar va ikkinchi tartibli ayirmalarni tahlil qilish.', '["node_logic_shapes"]'::jsonb, 50, false, 'lesson_logic_patterns_03', 10, 5.0, true)
 ON CONFLICT (id) DO UPDATE SET
   title = EXCLUDED.title,
   description = EXCLUDED.description

@@ -3,6 +3,7 @@ import 'package:flutter_math_fork/flutter_math.dart';
 
 import '../theme/app_semantic_colors.dart';
 import '../theme/app_typography.dart';
+import 'learning_text_widget.dart';
 
 /// Renders LaTeX / TeX formulas using [flutter_math_fork] with horizontal
 /// scroll safety for narrow viewports (360dp @ 2.0x) and graceful text fallback
@@ -30,6 +31,9 @@ class MathFormulaWidget extends StatelessWidget {
     final trimmed = latex.trim();
     if (trimmed.isEmpty) {
       return const SizedBox.shrink();
+    }
+    if (isCodeLikeContent(trimmed)) {
+      return CodeBlockWidget(code: trimmed);
     }
 
     final mathWidget = Math.tex(

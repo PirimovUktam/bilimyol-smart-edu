@@ -64,10 +64,10 @@ if (errors.length === 0) {
   const itDoc = JSON.parse(fs.readFileSync(path.join(rootDir, 'content/it/curriculum.json'), 'utf8'));
   const logicDoc = JSON.parse(fs.readFileSync(path.join(rootDir, 'content/logic/curriculum.json'), 'utf8'));
 
-  check(mathDoc.courseId === 'course_math_01' && mathDoc.lessons?.length === 7, 'Math canonical JSON must have 7 client lessons');
+  check(mathDoc.courseId === 'course_math_01' && mathDoc.lessons?.length === 10, `Math canonical JSON must have 10 client lessons (got ${mathDoc.lessons?.length})`);
   check(Array.isArray(mathDoc.pilotLessons) && mathDoc.pilotLessons.length === 7, 'Math canonical JSON must record 7 SQL pilot lessons');
-  check(itDoc.courseId === 'course_it' && itDoc.lessons?.length === 4, 'IT canonical JSON must have 4 lessons');
-  check(logicDoc.courseId === 'course_logic' && logicDoc.lessons?.length === 4, 'Logic canonical JSON must have 4 lessons');
+  check(itDoc.courseId === 'course_it' && itDoc.lessons?.length === 8, `IT canonical JSON must have 8 lessons (got ${itDoc.lessons?.length})`);
+  check(logicDoc.courseId === 'course_logic' && logicDoc.lessons?.length === 7, `Logic canonical JSON must have 7 lessons (got ${logicDoc.lessons?.length})`);
 
   const allCanonLessons = [
     ...engA1.lessons,
@@ -77,7 +77,7 @@ if (errors.length === 0) {
     ...(itDoc.lessons ?? []),
     ...(logicDoc.lessons ?? []),
   ];
-  check(allCanonLessons.length === 48, `Expected 48 canonical client lessons across 4 subjects, got ${allCanonLessons.length}`);
+  check(allCanonLessons.length === 58, `Expected 58 canonical client lessons across 4 subjects, got ${allCanonLessons.length}`);
 
   // 2. Anti-bias check (correctIndex === 0 <= 40% per subject after deterministic permutation)
   const byCourse = new Map();
@@ -233,7 +233,7 @@ if (errors.length === 0) {
     }
   }
 
-  // 5b. Verify W2-B1/W2-B2 SQL migrations match FNV-1a-permuted Canonical JSONs 1:1 (41 lessons)
+  // 5b. Verify W2-B1/W2-B2/W2-B3 SQL migrations match FNV-1a-permuted Canonical JSONs 1:1 (51 lessons)
   const w2b1Sql = fs.readFileSync(
     path.join(rootDir, 'supabase/migrations/20261130000100_w2_b1_curriculum_sync_and_english_integrity.sql'),
     'utf8',
@@ -242,17 +242,32 @@ if (errors.length === 0) {
     path.join(rootDir, 'supabase/migrations/20261201000100_w2_b2_math_graph_spoilers_pilot_and_placement_parity.sql'),
     'utf8',
   );
-  const w2b2OverriddenLessons = new Set(['lesson_it_python_01', 'lesson_logic_patterns_01']);
+  const w2b3Sql = fs.readFileSync(
+    path.join(rootDir, 'supabase/migrations/20261202000100_w2_b3_it_logic_rendering_and_content.sql'),
+    'utf8',
+  );
+  const mathBridgeIds = new Set([
+    'lesson_math_prealgebra_bridge',
+    'lesson_math_equations_bridge',
+    'lesson_math_axes_bridge',
+    'lesson_math_functions_02',
+  ]);
+  const w2b3SyncedLessons = new Set([
+    ...(itDoc.lessons ?? []).map((l) => l.id),
+    ...(logicDoc.lessons ?? []).map((l) => l.id),
+    ...mathBridgeIds,
+  ]);
   const sqlCanonicalLessons = [
     ...engA1.lessons,
     ...engA2.lessons,
     ...engB1.lessons,
     ...(itDoc.lessons ?? []),
     ...(logicDoc.lessons ?? []),
+    ...(mathDoc.lessons ?? []).filter((l) => mathBridgeIds.has(l.id)),
   ];
-  check(sqlCanonicalLessons.length === 41, `Expected 41 SQL-synced canonical lessons, got ${sqlCanonicalLessons.length}`);
+  check(sqlCanonicalLessons.length === 52, `Expected 52 SQL-synced canonical lessons, got ${sqlCanonicalLessons.length}`);
   for (const lesson of sqlCanonicalLessons) {
-    const targetSql = w2b2OverriddenLessons.has(lesson.id) ? w2b2Sql : w2b1Sql;
+    const targetSql = w2b3SyncedLessons.has(lesson.id) ? w2b3Sql : w2b1Sql;
     const permutedSteps = (lesson.steps ?? []).map((s) => {
       if (!s.interactiveQuestion) return s;
       const q = s.interactiveQuestion;
@@ -353,6 +368,52 @@ if (errors.length === 0) {
     webIds.includes('q_live_it_python_filter') && webIds.includes('q_live_it_web_label'),
     'Placement banks missing hard IT items q_live_it_python_filter / q_live_it_web_label',
   );
+
+  // 9. W2-B3 IT Code Rendering, Logic Uniqueness, Spelling & Curriculum Coverage Gates
+  for (const lesson of itDoc.lessons ?? []) {
+    for (const step of lesson.steps ?? []) {
+      check(!step.formulaData, `IT lesson ${lesson.id}.${step.id} must not use formulaData`);
+      const fenceCount = (String(step.content ?? '').match(/```/g) ?? []).length;
+      check(fenceCount % 2 === 0, `IT lesson ${lesson.id}.${step.id} has unbalanced code fences`);
+    }
+  }
+  const itWeb01 = (itDoc.lessons ?? []).find((l) => l.id === 'lesson_it_web_01');
+  const itPy01 = (itDoc.lessons ?? []).find((l) => l.id === 'lesson_it_python_01');
+  check(JSON.stringify(itWeb01).includes('```html'), 'lesson_it_web_01 must include fenced ```html example');
+  check(JSON.stringify(itPy01).includes('```python'), 'lesson_it_python_01 must include fenced ```python example');
+
+  for (const relFile of [
+    'content/it/curriculum.json',
+    'src/data/datasources/questions.ts',
+    'mobile/lib/data/datasources/questions_data.dart',
+    'supabase/seed/seed.sql',
+  ]) {
+    const body = fs.readFileSync(path.join(rootDir, relFile), 'utf8');
+    check(!/\bteqlar\b/i.test(body), `${relFile} contains forbidden typo "Teqlar"`);
+    check(!/\bteg[’'`]i\b/i.test(body), `${relFile} contains forbidden typo "teg’i"`);
+  }
+
+  check(
+    webQuestionsSrc.includes('Ali eng oxirida ham emas') &&
+      !webQuestionsSrc.includes('Vali eng oxirida ham emas') &&
+      dartQuestionsSrc.includes('Ali eng oxirida ham emas') &&
+      !dartQuestionsSrc.includes('Vali eng oxirida ham emas') &&
+      seedSql.includes('Ali eng oxirida ham emas') &&
+      !seedSql.includes('Vali eng oxirida ham emas'),
+    'q_logic_puz_04 Clue 2 fix ("Ali eng oxirida ham emas") must be synced across Web, Mobile, and seed.sql',
+  );
+
+  // Coverage gate: every skill in SEED_SKILLS must have >= 2 mapped lessons
+  const skillsSrc = fs.readFileSync(path.join(rootDir, 'src/data/datasources/skills.ts'), 'utf8');
+  const skillIds = [...skillsSrc.matchAll(/id:\s*'([^']+)'/g)].map((m) => m[1]);
+  const lessonsPerSkill = new Map();
+  for (const lesson of allCanonLessons) {
+    lessonsPerSkill.set(lesson.skillId, (lessonsPerSkill.get(lesson.skillId) ?? 0) + 1);
+  }
+  for (const sid of skillIds) {
+    const cnt = lessonsPerSkill.get(sid) ?? 0;
+    check(cnt >= 2, `SEED_SKILLS coverage gate failed: ${sid} has ${cnt} mapped lessons (< 2)`);
+  }
 }
 
 if (errors.length > 0) {
@@ -362,4 +423,4 @@ if (errors.length > 0) {
   process.exit(1);
 }
 
-console.log('[OK all-curricula] 4 subjects | 48 client lessons | <=40% Option-A share | 0 spoilers | 1:1 Web/Mobile/SQL parity');
+console.log('[OK all-curricula] 4 subjects | 58 client lessons | <=40% Option-A share | 0 spoilers | >=2 lessons/skill | 1:1 Web/Mobile/SQL parity');

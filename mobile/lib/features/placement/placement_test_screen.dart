@@ -9,6 +9,7 @@ import '../../core/theme/app_typography.dart';
 import '../../core/widgets/app_badge.dart';
 import '../../core/widgets/app_button.dart';
 import '../../core/widgets/app_card.dart';
+import '../../core/widgets/learning_text_widget.dart';
 import '../../core/widgets/math_formula_widget.dart';
 import '../../data/datasources/english/cefr_skeleton_data.dart';
 import '../../domain/entities/question.dart';
@@ -504,8 +505,8 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                                     ? c.successText
                                     : c.errorText,
                               ),
-                              title: Text(
-                                answer.localizedQuestion(lang),
+                              title: LearningTextWidget(
+                                text: answer.localizedQuestion(lang),
                                 style: AppTypography.ui(
                                   fontSize: 14,
                                   fontWeight: FontWeight.w700,
@@ -556,8 +557,8 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                                     .localizedExplanation(lang)
                                     .isNotEmpty) ...[
                                   const SizedBox(height: 6),
-                                  Text(
-                                    answer.localizedExplanation(lang),
+                                  LearningTextWidget(
+                                    text: answer.localizedExplanation(lang),
                                     style: AppTypography.ui(
                                       fontSize: 12.5,
                                       color: c.slatefine,
@@ -932,8 +933,8 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                           ),
                           const SizedBox(height: 12),
                         ],
-                        Text(
-                          currentQ.localizedText(lang),
+                        LearningTextWidget(
+                          text: currentQ.localizedText(lang),
                           style: AppTypography.ui(
                             fontSize: 16,
                             fontWeight: FontWeight.w800,

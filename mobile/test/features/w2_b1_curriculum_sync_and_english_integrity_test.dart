@@ -31,8 +31,8 @@ const _emptyRoadmap = LearningPath(
 
 void main() {
   group('W2-B1 — Mobile Curriculum Sync, Permutation, Reading/Media & English Integrity', () {
-    test('FIX-P0-10: seedLessons contains 48 lessons, permutes options across all 4 subjects (<=40% Option-A), and eliminates typos', () {
-      expect(seedLessons.length, 48);
+    test('FIX-P0-10: seedLessons contains all canonical lessons (48 baseline -> 58 after W2-B3 FIX-P1-11), permutes options across all 4 subjects (<=40% Option-A), and eliminates typos', () {
+      expect(seedLessons.length, 58);
 
       final byCourse = <String, List<int>>{};
       final forbidden = RegExp(r'tuxtach|\bchumchu\b|\b62\s*=\s*36\b', caseSensitive: false);

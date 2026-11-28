@@ -65,11 +65,16 @@ SELECT pg_temp.assert_w2b1(
     FROM public.lessons l
     WHERE l.is_published AND NOT l.is_archived
       AND (
-        l.steps::TEXT ~* 'tuxtach|\mchumchu\M|62\s*=\s*36|```'
+        l.steps::TEXT ~* 'tuxtach|\mchumchu\M|62\s*=\s*36'
         OR COALESCE(l.reinforcement_exercise::TEXT, '') ~* 'tuxtach|\mchumchu\M|62\s*=\s*36'
+        OR (l.course_id <> 'course_it' AND l.steps::TEXT LIKE '%```%')
+        OR (
+          l.course_id = 'course_it'
+          AND (array_length(regexp_split_to_array(l.steps::TEXT, '```'), 1) - 1) % 2 <> 0
+        )
       )
   ),
-  'FIX-P0-10: zero published SQL lessons contain tuxtachilar/Chumchu/62=36 or raw code fences in IT/Logic'
+  'FIX-P0-10: zero published SQL lessons contain tuxtachilar/Chumchu/62=36, non-IT code fences, or unbalanced IT fences'
 );
 
 -- ============================================================================

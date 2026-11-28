@@ -547,15 +547,247 @@
         "id": "q_lesson_math_foundation_02_practice",
         "courseId": "course_math_01",
         "skillId": "skill_math_algebra",
-        "text": "Har birida 3 ta olma bo‘lgan 2 savatda jami nechta olma bor?",
+        "text": "Har birida 4 ta qalam bo‘lgan 3 ta qutida jami nechta qalam bor?",
+        "options": [
+          "12",
+          "7",
+          "9"
+        ],
+        "correctIndex": 0,
+        "difficulty": "easy",
+        "explanation": "4 + 4 + 4 = 12, ya’ni 3 × 4 = 12."
+      }
+    },
+    {
+      "id": "lesson_math_prealgebra_bridge",
+      "courseId": "course_math_01",
+      "skillId": "skill_math_algebra",
+      "title": "Manfiy sonlar, bo‘lish va amallar tartibi",
+      "estimatedMinutes": 9,
+      "summary": "Son o‘qida manfiy sonlar bilan qo‘shish-ayirish, teng bo‘lish hamda qavs, ko‘paytirish/bo‘lish va qo‘shish/ayirish tartibi.",
+      "steps": [
+        {
+          "id": "lesson_math_prealgebra_bridge_concept",
+          "stepNumber": 1,
+          "type": "concept",
+          "title": "1. Manfiy sonlar va amallar tartibi",
+          "subtitle": "Algebraga tayyorlov ko‘prigi",
+          "content": "0 dan chapda joylashgan sonlar manfiy sonlar deyiladi (−1, −2, −5). Bo‘lish ko‘paytirishning teskari amalidir. Murakkab ifodada avval qavs ichidagi amallar, so‘ng ko‘paytirish va bo‘lish, oxirida qo‘shish va ayirish bajariladi.",
+          "highlightNotes": [
+            "Manfiy songa musbat son qo‘shilsa, son o‘qida o‘ngga siljiymiz: −5 + 8 = 3",
+            "Bo‘lish teng guruhlarga ajratadi: 24 ÷ 6 = 4",
+            "Amallar tartibi: qavs → ko‘paytirish/bo‘lish → qo‘shish/ayirish"
+          ]
+        },
+        {
+          "id": "lesson_math_prealgebra_bridge_example",
+          "stepNumber": 2,
+          "type": "visual_example",
+          "title": "2. Ishlangan misol",
+          "subtitle": "Amallar tartibi va manfiy son",
+          "content": "1-misol: 20 − 15 ÷ 5 ifodada avval bo‘lish bajariladi: 15 ÷ 5 = 3, keyin 20 − 3 = 17.\n2-misol: −4 + 9 = 5 (son o‘qida −4 dan 9 birlik o‘ngga yuriladi)."
+        },
+        {
+          "id": "lesson_math_prealgebra_bridge_test",
+          "stepNumber": 3,
+          "type": "interactive_question",
+          "title": "3. Bilimingizni tekshiring",
+          "subtitle": "Amallar tartibini qo‘llash",
+          "content": "Amallar tartibiga rioya qilib, natijani yozing.",
+          "interactiveQuestion": {
+            "id": "q_live_math_prealgebra_bridge_quiz",
+            "courseId": "course_math_01",
+            "skillId": "skill_math_algebra",
+            "questionType": "text_input",
+            "evaluationMode": "numeric",
+            "text": "Hisoblang: 18 − 12 ÷ 3",
+            "formulaLatex": "18 - 12 \\div 3",
+            "options": [],
+            "acceptedAnswers": [
+              "14"
+            ],
+            "difficulty": "easy",
+            "explanation": "Avval bo‘lish bajariladi: 12 ÷ 3 = 4. So‘ngra 18 − 4 = 14.",
+            "wrongFeedback": "Avval 12 ni 3 ga bo‘ling, keyin hosil bo‘lgan sonni 18 dan ayiring."
+          }
+        }
+      ],
+      "reinforcementExercise": {
+        "id": "q_live_math_prealgebra_bridge_practice",
+        "courseId": "course_math_01",
+        "skillId": "skill_math_algebra",
+        "text": "Manfiy son bilan qo‘shishni hisoblang: −6 + 11",
+        "formulaLatex": "-6 + 11",
         "options": [
           "5",
-          "6",
-          "3"
+          "−5",
+          "17",
+          "−17"
         ],
-        "correctIndex": 1,
+        "correctIndex": 0,
         "difficulty": "easy",
-        "explanation": "3 + 3 = 6. Ikki guruhda uchtadan olma bor."
+        "explanation": "Son o‘qida −6 dan o‘ngga 11 birlik yursak, 5 nuqtasiga yetamiz: −6 + 11 = 5."
+      }
+    },
+    {
+      "id": "lesson_math_equations_bridge",
+      "courseId": "course_math_01",
+      "skillId": "skill_math_equations",
+      "title": "Harfli ifodalar va teskari amallar",
+      "estimatedMinutes": 9,
+      "summary": "Noma’lum x bilan oddiy ifodalar tuzish, qavsni taqsimot qonuni bilan ochish va bir qadamli tenglamalarni teskari amal bilan yechish.",
+      "steps": [
+        {
+          "id": "lesson_math_equations_bridge_concept",
+          "stepNumber": 1,
+          "type": "concept",
+          "title": "1. Harf va teskari amal",
+          "subtitle": "Tenglamalarga tayyorlov",
+          "content": "Harf (masalan, x) noma’lum sonni ifodalaydi. Qo‘shishning teskarisi ayirish, ko‘paytirishning teskarisi bo‘lishdir. Taqsimot qonuniga ko‘ra a(x + b) = ax + ab.",
+          "highlightNotes": [
+            "x + a = b tenglamasida ikkala tomondan a ayiriladi",
+            "a(x − b) = ax − ab — qavs oldidagi son har bir hadga ko‘payadi",
+            "Topilgan qiymatni boshlang‘ich tenglamaga qo‘yib tekshiring"
+          ]
+        },
+        {
+          "id": "lesson_math_equations_bridge_example",
+          "stepNumber": 2,
+          "type": "visual_example",
+          "title": "2. Ishlangan misol",
+          "subtitle": "Bir qadamli tenglama va qavs ochish",
+          "content": "1-misol: x + 7 = 15 bo‘lsa, ikkala tomondan 7 ayiramiz: x = 15 − 7 = 8.\n2-misol: 3(x − 5) = 3x − 15."
+        },
+        {
+          "id": "lesson_math_equations_bridge_test",
+          "stepNumber": 3,
+          "type": "interactive_question",
+          "title": "3. Bilimingizni tekshiring",
+          "subtitle": "Bir qadamli tenglama",
+          "content": "Teskari amalni qo‘llab, x ning qiymatini kiriting.",
+          "interactiveQuestion": {
+            "id": "q_live_math_equations_bridge_quiz",
+            "courseId": "course_math_01",
+            "skillId": "skill_math_equations",
+            "questionType": "text_input",
+            "evaluationMode": "numeric",
+            "text": "x + 9 = 17 tenglamasida x ning qiymatini toping.",
+            "formulaLatex": "x + 9 = 17",
+            "options": [],
+            "acceptedAnswers": [
+              "8"
+            ],
+            "difficulty": "easy",
+            "explanation": "Ikkala tomondan 9 ni ayirsak, x = 17 − 9 = 8.",
+            "wrongFeedback": "Qo‘shishning teskari amali ayirish: 17 dan 9 ni ayirib x ni toping."
+          }
+        }
+      ],
+      "reinforcementExercise": {
+        "id": "q_live_math_equations_bridge_practice",
+        "courseId": "course_math_01",
+        "skillId": "skill_math_equations",
+        "text": "4(x − 2) ifodani qavssiz yozing.",
+        "formulaLatex": "4(x - 2)",
+        "options": [
+          "4x − 8",
+          "4x − 2",
+          "x − 8",
+          "4x + 8"
+        ],
+        "correctIndex": 0,
+        "difficulty": "easy",
+        "explanation": "4 soni qavs ichidagi har bir hadga ko‘payadi: 4 · x − 4 · 2 = 4x − 8."
+      }
+    },
+    {
+      "id": "lesson_math_axes_bridge",
+      "courseId": "course_math_01",
+      "skillId": "skill_math_graphs",
+      "title": "Koordinatalar tekisligi va 4 chorak",
+      "estimatedMinutes": 10,
+      "summary": "Gorizontal Ox va vertikal Oy o‘qlari, (0, 0) koordinata boshi hamda to‘rt chorakda musbat va manfiy koordinatalarni o‘qish.",
+      "steps": [
+        {
+          "id": "lesson_math_axes_bridge_concept",
+          "stepNumber": 1,
+          "type": "concept",
+          "title": "1. Koordinata o‘qlari va choraklar",
+          "subtitle": "Grafiklarga tayyorlov ko‘prigi",
+          "content": "Koordinatalar tekisligi ikki perpendikulyar o‘q — gorizontal Ox (abssissa) va vertikal Oy (ordinata) o‘qlaridan iborat. Har bir nuqta (x, y) juftligi bilan yoziladi: avval x (chap/o‘ng), keyin y (yuqori/past).",
+          "highlightNotes": [
+            "I chorak: (x > 0, y > 0); II chorak: (x < 0, y > 0)",
+            "III chorak: (x < 0, y < 0); IV chorak: (x > 0, y < 0)",
+            "Ox o‘qida y = 0, Oy o‘qida esa x = 0 bo‘ladi"
+          ]
+        },
+        {
+          "id": "lesson_math_axes_bridge_example",
+          "stepNumber": 2,
+          "type": "visual_example",
+          "title": "2. To‘rt chorakli grafik",
+          "subtitle": "y = x - 1 to‘g‘ri chizig‘idagi nuqtalar",
+          "content": "y = x − 1 chizig‘i I, III va IV choraklardan o‘tadi: x = −2 da (−2, −3) III chorakda, x = 0 da (0, −1) Oy o‘qida, x = 1 da (1, 0) Ox o‘qida joylashadi.",
+          "visualModelData": {
+            "type": "function_graph",
+            "functionExpr": "y = x - 1",
+            "points": [
+              {
+                "x": -2,
+                "y": -3,
+                "label": "(-2, -3)"
+              },
+              {
+                "x": 0,
+                "y": -1,
+                "label": "(0, -1)"
+              },
+              {
+                "x": 1,
+                "y": 0,
+                "label": "(1, 0)"
+              }
+            ]
+          }
+        },
+        {
+          "id": "lesson_math_axes_bridge_test",
+          "stepNumber": 3,
+          "type": "interactive_question",
+          "title": "3. Bilimingizni tekshiring",
+          "subtitle": "Chorakni aniqlash",
+          "content": "Koordinata ishoralariga qarab nuqta joylashgan chorakni toping.",
+          "interactiveQuestion": {
+            "id": "q_live_math_axes_bridge_quiz",
+            "courseId": "course_math_01",
+            "skillId": "skill_math_graphs",
+            "text": "(−3, 2) nuqta koordinatalar tekisligining qaysi choragida joylashgan?",
+            "options": [
+              "II chorak",
+              "I chorak",
+              "III chorak",
+              "IV chorak"
+            ],
+            "correctIndex": 0,
+            "difficulty": "easy",
+            "explanation": "x = −3 < 0 (chapda) va y = 2 > 0 (yuqorida) bo‘lgani uchun nuqta II chorakda joylashgan."
+          }
+        }
+      ],
+      "reinforcementExercise": {
+        "id": "q_live_math_axes_bridge_practice",
+        "courseId": "course_math_01",
+        "skillId": "skill_math_graphs",
+        "text": "Oy o‘qida joylashgan istalgan nuqtaning x koordinatasi nechaga teng?",
+        "options": [
+          "0",
+          "1",
+          "−1",
+          "Istalgan son"
+        ],
+        "correctIndex": 0,
+        "difficulty": "easy",
+        "explanation": "Oy o‘qi x = 0 chizig‘idan iborat, shuning uchun undagi har bir nuqta (0, y) ko‘rinishida yoziladi."
       }
     }
   ],

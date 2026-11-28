@@ -57,7 +57,11 @@ VALUES
 --    lesson_math_functions_01 & lesson_math_functions_03 have rich step data.
 -- ============================================================================
 SELECT pg_temp.assert_w2_b2(
-  (SELECT count(*) = 7
+  (SELECT count(*) >= 7
+      AND count(*) = (
+        SELECT count(*) FROM public.lessons m
+        WHERE m.course_id = 'course_math_01' AND m.is_published AND NOT m.is_archived
+      )
    FROM public.lessons l
    WHERE l.course_id = 'course_math_01'
      AND l.is_published
@@ -70,7 +74,7 @@ SELECT pg_temp.assert_w2_b2(
        SELECT 1 FROM public.questions q
        WHERE q.id = l.reinforcement_exercise->>'id' AND q.is_placement
      )),
-  'FIX-P0-14: all 7 Math Pilot lessons have valid, self-contained, non-placement reinforcement items'
+  'FIX-P0-14: all published Math lessons (>= 7 pilot + W2-B3 bridges) have valid, self-contained, non-placement reinforcement items'
 );
 
 SELECT pg_temp.assert_w2_b2(

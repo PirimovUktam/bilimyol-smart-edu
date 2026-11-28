@@ -85,6 +85,75 @@
       }
     },
     {
+      "id": "lesson_logic_puzzles_02",
+      "courseId": "course_logic",
+      "skillId": "skill_logic_puzzles",
+      "title": "Mantiqiy jadvallar va istisno usuli",
+      "estimatedMinutes": 9,
+      "summary": "Mantiqiy jadvalda mumkin bo‘lmagan katakchalarga «yo‘q» (×) qo‘yish orqali har bir obyekt uchun yagona to‘g‘ri juftlik aniqlanadi.",
+      "steps": [
+        {
+          "id": "lesson_logic_puzzles_02_concept",
+          "stepNumber": 1,
+          "type": "concept",
+          "title": "1. Mantiqiy jadval nima?",
+          "subtitle": "Istisno (chiqarib tashlash) strategiyasi",
+          "content": "Bir nechta shaxs yoki buyum har xil belgilarga ega bo‘lsa, mantiqiy jadval tuziladi. Shart bo‘yicha imkonsiz juftliklarni jadvaldan chiqarib tashlash (`×`) orqali har bir satr va ustunda yagona moslik (`✓`) qoladi.",
+          "highlightNotes": [
+            "Har bir satrda va ustunda faqat bitta «✓» bo‘ladi",
+            "Eng kuchli cheklovdan (masalan, «na u, na bu») boshlang",
+            "Bitta katakcha aniq bo‘lsa, uning satri va ustunidagi qolgan katakchalar yopiladi"
+          ]
+        },
+        {
+          "id": "lesson_logic_puzzles_02_example",
+          "stepNumber": 2,
+          "type": "visual_example",
+          "title": "2. Ishlangan misol",
+          "subtitle": "3×3 mantiqiy jadval bilan yechish",
+          "content": "Aziz, Lola va Timur uch xil meva (olma, banan, uzum) tanladi. Lola na olma, na banan tanladi — demak Lola uzum tanlagan. Aziz olma tanlamagan bo‘lsa, unga faqat banan qoladi, Timur esa olmani tanlagan."
+        },
+        {
+          "id": "lesson_logic_puzzles_02_test",
+          "stepNumber": 3,
+          "type": "interactive_question",
+          "title": "3. Bilimingizni tekshiring",
+          "subtitle": "Jadval orqali yagona juftlikni toping",
+          "content": "Shartlarni jadvalda tekshirib, yagona to‘g‘ri javobni tanlang.",
+          "interactiveQuestion": {
+            "id": "q_live_logic_puzzles_02_quiz",
+            "courseId": "course_logic",
+            "skillId": "skill_logic_puzzles",
+            "text": "Sardor, Madina va Jasur uch xil to‘garakka (shaxmat, rasm, musiqa) boradi. Sardor shaxmatga bormaydi. Madina na shaxmatga, na rasmga boradi. Sardor qaysi to‘garakka boradi?",
+            "options": [
+              "Rasm",
+              "Shaxmat",
+              "Musiqa",
+              "Aniqlab bo‘lmaydi"
+            ],
+            "correctIndex": 0,
+            "difficulty": "medium",
+            "explanation": "Madina faqat musiqaga bora oladi. Qolgan shaxmat va rasmdan Sardor shaxmatga bormagani uchun u albatta rasm to‘garagiga boradi (Jasur — shaxmat)."
+          }
+        }
+      ],
+      "reinforcementExercise": {
+        "id": "q_live_logic_puzzles_02_practice",
+        "courseId": "course_logic",
+        "skillId": "skill_logic_puzzles",
+        "text": "A, B va C qutilarda qizil, ko‘k va yashil sharlardan bittadan bor. A qutida qizil shar yo‘q. C qutida ko‘k shar bor. A qutida qaysi shar bor?",
+        "options": [
+          "Yashil",
+          "Qizil",
+          "Ko‘k",
+          "Aniqlab bo‘lmaydi"
+        ],
+        "correctIndex": 0,
+        "difficulty": "easy",
+        "explanation": "C qutida ko‘k shar borligi uchun A va B qutilarga qizil hamda yashil sharlar qoladi. A qutida qizil shar bo‘lmagani sababli A qutida albatta yashil shar bor."
+      }
+    },
+    {
       "id": "lesson_logic_patterns_01",
       "courseId": "course_logic",
       "skillId": "skill_logic_patterns",
@@ -154,6 +223,144 @@
       }
     },
     {
+      "id": "lesson_logic_patterns_02",
+      "courseId": "course_logic",
+      "skillId": "skill_logic_patterns",
+      "title": "Shakl qonuniyatlari va davriy sikllar",
+      "estimatedMinutes": 9,
+      "summary": "Shakl qonuniyatlarida elementlarning takrorlanish davrini (sikl uzunligini) yoki ko‘pburchak tomonlari sonining o‘zgarishini aniqlash.",
+      "steps": [
+        {
+          "id": "lesson_logic_patterns_02_concept",
+          "stepNumber": 1,
+          "type": "concept",
+          "title": "1. Shakllarda qonuniyatni o‘qish",
+          "subtitle": "Davriy takrorlanish va geometrik o‘sish",
+          "content": "Shakl ketma-ketliklari ikki asosiy turda uchraydi: davriy sikl (masalan, 3 ta shaklning qayta-qayta takrorlanishi) va miqdoriy o‘sish (shakllarning tomonlar yoki nuqtalar soni ortib borishi).",
+          "highlightNotes": [
+            "Davriy sikl uzunligi k bo‘lsa, o‘rin raqamini k ga bo‘lish qoldig‘i shaklni ko‘rsatadi",
+            "Ko‘pburchaklar ketma-ketligida tomonlar sonini sonli qatorga o‘tkazing",
+            "Kamida ikki to‘liq davrni tekshirib xulosa chiqaring"
+          ]
+        },
+        {
+          "id": "lesson_logic_patterns_02_example",
+          "stepNumber": 2,
+          "type": "visual_example",
+          "title": "2. Ishlangan misol",
+          "subtitle": "Davr va tomonlar sonini hisoblash",
+          "content": "1-misol: ◆, ○, ◆, ○, ◆, ... ketma-ketligida davr uzunligi 2. Toq o‘rinlarda ◆, juft o‘rinlarda ○ turadi, shuning uchun 6-shakl ○ bo‘ladi.\n2-misol: 1 nuqta, 3 nuqta, 5 nuqta, 7 nuqta — har gal +2 nuqta qo‘shilmoqda."
+        },
+        {
+          "id": "lesson_logic_patterns_02_test",
+          "stepNumber": 3,
+          "type": "interactive_question",
+          "title": "3. Bilimingizni tekshiring",
+          "subtitle": "Shakl o‘sishi qonuniyati",
+          "content": "Keyingi ko‘pburchakning tomonlari sonini kiriting.",
+          "interactiveQuestion": {
+            "id": "q_live_logic_patterns_02_quiz",
+            "courseId": "course_logic",
+            "skillId": "skill_logic_patterns",
+            "questionType": "text_input",
+            "evaluationMode": "numeric",
+            "text": "Geometrik shakl qatorida tomonlar soni quyidagicha berilgan: uchburchak (3), to‘rtburchak (4), beshburchak (5), oltiburchak (6). Keyingi shaklning nechta tomoni bo‘ladi?",
+            "options": [],
+            "acceptedAnswers": [
+              "7"
+            ],
+            "difficulty": "easy",
+            "explanation": "Har bir keyingi ko‘pburchakning tomonlari soni 1 taga ortmoqda: 3, 4, 5, 6 → 7.",
+            "wrongFeedback": "Tomonlar sonini kuzating: 3, 4, 5, 6 dan keyin qaysi butun son keladi?"
+          }
+        }
+      ],
+      "reinforcementExercise": {
+        "id": "q_live_logic_patterns_02_practice",
+        "courseId": "course_logic",
+        "skillId": "skill_logic_patterns",
+        "text": "▲, ■, ●, ▲, ■, ●, ▲, ... shakl qonuniyatida 8-o‘rindagi shakl qaysi?",
+        "options": [
+          "■",
+          "▲",
+          "●",
+          "◆"
+        ],
+        "correctIndex": 0,
+        "difficulty": "medium",
+        "explanation": "Sikl 3 ta shakldan iborat: 1→▲, 2→■, 3→●. 8 ni 3 ga bo‘lganda qoldiq 2 bo‘lgani uchun 8-o‘rinda ■ turadi."
+      }
+    },
+    {
+      "id": "lesson_logic_patterns_03",
+      "courseId": "course_logic",
+      "skillId": "skill_logic_patterns",
+      "title": "Aralash va ikkinchi tartibli ketma-ketliklar",
+      "estimatedMinutes": 10,
+      "summary": "Almashinuvchi amallar (+a, −b) va ikkinchi tartibli ayirmalari o‘zgarmas bo‘lgan ketma-ketliklarni tahlil qilish.",
+      "steps": [
+        {
+          "id": "lesson_logic_patterns_03_concept",
+          "stepNumber": 1,
+          "type": "concept",
+          "title": "1. Murakkab qonuniyatlarni ajratish",
+          "subtitle": "Almashinuvchi va juft qadamli farqlar",
+          "content": "Ba’zi ketma-ketliklarda qo‘shish va ayirish navbatma-navbat almashib keladi. Boshqalarida esa birinchi farqlar o‘zgarmas bo‘lmasa-da, farqlarning o‘zaro farqi (ikkinchi ayirma) doimiy son bo‘ladi.",
+          "highlightNotes": [
+            "Almashinuvchi qadamda juft va toq o‘tishlarni alohida tekshiring",
+            "Ikkinchi tartibli ayirma (Δ²) doimiy bo‘lsa, qonuniyat bir qiymatli aniqlanadi",
+            "Xulosa chiqarishdan oldin barcha berilgan hadlarni tekshiring"
+          ]
+        },
+        {
+          "id": "lesson_logic_patterns_03_example",
+          "stepNumber": 2,
+          "type": "visual_example",
+          "title": "2. Ishlangan misol",
+          "subtitle": "Almashinuvchi va kvadratik farq",
+          "content": "1-misol: 5, 9, 7, 11, 9, 13 → o‘tishlar +4, −2, +4, −2, +4; navbatdagi qadam −2 → 11.\n2-misol: 0, 2, 6, 12, 20, 30 → ayirmalar +2, +4, +6, +8, +10 (Δ² = +2); navbatdagi qadam +12 → 42."
+        },
+        {
+          "id": "lesson_logic_patterns_03_test",
+          "stepNumber": 3,
+          "type": "interactive_question",
+          "title": "3. Bilimingizni tekshiring",
+          "subtitle": "Almashinuvchi ketma-ketlik",
+          "content": "Berilgan ketma-ketlikning keyingi hadini toping.",
+          "interactiveQuestion": {
+            "id": "q_live_logic_patterns_03_quiz",
+            "courseId": "course_logic",
+            "skillId": "skill_logic_patterns",
+            "text": "Ketma-ketlikdagi keyingi sonni toping: 10, 14, 13, 17, 16, 20, ...",
+            "options": [
+              "19",
+              "24",
+              "21",
+              "18"
+            ],
+            "correctIndex": 0,
+            "difficulty": "medium",
+            "explanation": "O‘tishlar ketma-ket +4 va −1 shaklida almashmoqda: 10→14 (+4), 14→13 (−1), ..., 16→20 (+4). Navbatdagi qadam −1: 20 − 1 = 19."
+          }
+        }
+      ],
+      "reinforcementExercise": {
+        "id": "q_live_logic_patterns_03_practice",
+        "courseId": "course_logic",
+        "skillId": "skill_logic_patterns",
+        "text": "Ketma-ketlikdagi keyingi sonni toping: 1, 3, 7, 13, 21, 31, ...",
+        "options": [
+          "43",
+          "41",
+          "45",
+          "39"
+        ],
+        "correctIndex": 0,
+        "difficulty": "hard",
+        "explanation": "Qo‘shni hadlar ayirmasi: +2, +4, +6, +8, +10 (har gal 2 ga ortadi). Navbatdagi ayirma +12 bo‘lgani uchun 31 + 12 = 43."
+      }
+    },
+    {
       "id": "lesson_logic_starter",
       "courseId": "course_logic",
       "skillId": "skill_logic_puzzles",
@@ -218,21 +425,21 @@
       "skillId": "skill_logic_puzzles",
       "title": "Mulohazani inkor qilish",
       "estimatedMinutes": 5,
-      "summary": "Inkor bir mulohazaning rostlik qiymatini teskarisiga o‘zgartiradi. Rost mulohazaning inkori yolg‘on bo‘ladi.",
+      "summary": "Inkor bir mulohazaning rostlik qiymatini teskarisiga o‘zgartiradi: rost mulohazaning inkori yolg‘on, yolg‘on mulohazaning inkori esa rost bo‘ladi.",
       "steps": [
         {
           "id": "lesson_logic_foundation_02_read",
           "stepNumber": 1,
           "type": "concept",
           "title": "Asosiy tushuncha",
-          "content": "Inkor bir mulohazaning rostlik qiymatini teskarisiga o‘zgartiradi. Rost mulohazaning inkori yolg‘on bo‘ladi."
+          "content": "Inkor bir mulohazaning rostlik qiymatini teskarisiga o‘zgartiradi. Rost mulohazaning inkori yolg‘on, yolg‘on mulohazaning inkori esa rost bo‘ladi."
         },
         {
           "id": "lesson_logic_foundation_02_example",
           "stepNumber": 2,
           "type": "visual_example",
           "title": "Birga misol ko‘ramiz",
-          "content": "«5 soni 3 dan katta» rost. Uning inkori «5 soni 3 dan katta emas» yolg‘on. Inkor odatda emas so‘zi bilan ifodalanadi."
+          "content": "«5 soni 3 dan katta» rost; uning inkori «5 soni 3 dan katta emas» yolg‘on. «10 soni 2 dan kichik» yolg‘on; uning inkori «10 soni 2 dan kichik emas» rost bo‘ladi."
         },
         {
           "id": "lesson_logic_foundation_02_try",
@@ -260,15 +467,15 @@
         "id": "q_lesson_logic_foundation_02_practice",
         "courseId": "course_logic",
         "skillId": "skill_logic_puzzles",
-        "text": "«2 + 2 = 4» rost. Uning inkori qanday baholanadi?",
+        "text": "«3 + 3 = 10» yolg‘on mulohaza. Uning inkori qanday baholanadi?",
         "options": [
           "Rost",
           "Yolg‘on",
           "Savol"
         ],
-        "correctIndex": 1,
+        "correctIndex": 0,
         "difficulty": "easy",
-        "explanation": "Rost mulohazaning inkori yolg‘on bo‘ladi."
+        "explanation": "Yolg‘on mulohazaning inkori rost bo‘ladi."
       }
     }
   ]

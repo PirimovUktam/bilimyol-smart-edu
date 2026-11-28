@@ -13,6 +13,7 @@ import '../../core/widgets/app_badge.dart';
 import '../../core/widgets/app_button.dart';
 import '../../core/widgets/app_card.dart';
 import '../../core/widgets/friendly_error_state.dart';
+import '../../core/widgets/learning_text_widget.dart';
 import '../../core/widgets/math_formula_widget.dart';
 import '../../data/services/i_ai_tutor_service.dart';
 import '../../domain/entities/course.dart';
@@ -448,9 +449,9 @@ class _InteractiveLessonScreenState
                         ],
                         const SizedBox(height: 14),
 
-                        // Content text
-                        Text(
-                          currentStep.localizedContent(lang),
+                        // Content text (renders fenced code blocks and inline code cleanly)
+                        LearningTextWidget(
+                          text: currentStep.localizedContent(lang),
                           style: AppTypography.ui(
                             fontSize: 15,
                             color: c.graphite,
@@ -483,8 +484,8 @@ class _InteractiveLessonScreenState
                                       ),
                                       const SizedBox(width: 8),
                                       Expanded(
-                                        child: Text(
-                                          note,
+                                        child: LearningTextWidget(
+                                          text: note,
                                           style: AppTypography.ui(
                                             fontSize: 13,
                                             fontWeight: FontWeight.w600,
@@ -936,8 +937,8 @@ class _InteractiveLessonScreenState
               ),
             ),
           ],
-          Text(
-            question.localizedText(lang),
+          LearningTextWidget(
+            text: question.localizedText(lang),
             style: AppTypography.ui(
               fontSize: 15.5,
               fontWeight: FontWeight.w800,
@@ -1769,8 +1770,8 @@ class _InteractiveLessonScreenState
             if (explanation.trim().isNotEmpty &&
                 explanation != wrongFeedback) ...[
               const SizedBox(height: 6),
-              Text(
-                explanation,
+              LearningTextWidget(
+                text: explanation,
                 style: AppTypography.ui(
                   fontSize: 12.5,
                   height: 1.4,

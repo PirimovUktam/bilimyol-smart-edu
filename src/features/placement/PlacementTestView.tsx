@@ -8,7 +8,7 @@ import { readApprovedLessonMedia } from '@/domain/entities/LessonMedia';
 import { Badge } from '@/presentation/components/Badge';
 import { Button } from '@/presentation/components/Button';
 import { Card } from '@/presentation/components/Card';
-import { Formula } from '@/presentation/components/LearningText';
+import { Formula, LearningText } from '@/presentation/components/LearningText';
 import { Modal } from '@/presentation/components/Modal';
 import { PageHeader } from '@/presentation/components/PageHeader';
 import { Progress } from '@/presentation/components/Progress';
@@ -148,10 +148,16 @@ export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning 
                     <p className={'font-bold ' + (answer.isCorrect ? 'text-mint' : 'text-coral')}>
                       {answer.isCorrect ? t('assessment.correct') : t('assessment.wrongLabel')}
                     </p>
-                    <p className="break-words font-bold">{index + 1}. {reviewPrompt}</p>
+                    <div className="break-words font-bold">
+                      <LearningText text={`${index + 1}. ${reviewPrompt}`} />
+                    </div>
                     <p className="break-words">{t('assessment.youSelected')}{' '}{answer.selectedOption}</p>
                     {!answer.isCorrect && <p className="break-words font-semibold text-mint">{t('assessment.rightAnswer')}{' '}{answer.correctOption}</p>}
-                    {reviewExplanation && <p className="break-words text-slatefine">{reviewExplanation}</p>}
+                    {reviewExplanation && (
+                      <div className="break-words text-slatefine">
+                        <LearningText text={reviewExplanation} />
+                      </div>
+                    )}
                   </li>
                   );
                 })}
@@ -188,7 +194,9 @@ export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning 
                 : undefined;
               return (
                 <>
-                  <h2 className="heading break-words text-xl font-extrabold sm:text-2xl">{promptText}</h2>
+                  <div role="heading" aria-level={2} className="heading break-words text-xl font-extrabold sm:text-2xl">
+                    <LearningText text={promptText} />
+                  </div>
                   {question.contextSnippet && (
                     <p className="rounded-2xl bg-canvas p-4 text-sm leading-relaxed text-slatefine">{question.contextSnippet}</p>
                   )}

@@ -55,7 +55,8 @@ describe('W2-B1 — Curriculum 1:1 Sync, Reading Context, Listening/Logic Integr
     }
 
     const lessons = Object.values(SEED_LESSONS);
-    expect(lessons).toHaveLength(48);
+    // 48 baseline lessons expanded to 58 in W2-B3 (FIX-P1-11: +3 Math bridges, +4 IT, +3 Logic)
+    expect(lessons).toHaveLength(58);
 
     const serializedAll = JSON.stringify({ SEED_LESSONS, PLACEMENT_QUESTIONS });
     expect(serializedAll).not.toMatch(/tuxtach/i);
