@@ -47,6 +47,16 @@ export interface SubmitAnswerAttemptRequest {
   idempotencyKey?: string;
 }
 
+export interface SubmitAIPracticeAttemptRequest {
+  itemId: string;
+  selectedIndex: number;
+  courseId?: string;
+  skillId?: string;
+  lessonId?: string;
+  selectedAnswer?: string;
+  language?: 'uz' | 'ru';
+}
+
 export interface SubmitAnswerAttemptResult {
   isCorrect: boolean;
   correctIndex?: number;
@@ -112,6 +122,7 @@ export interface ILearnerRepository {
   markNodeCompleted(nodeId: string): Promise<void>;
   markReinforcementCompleted(reinforcementId: string, context?: ReinforcementCompletionContext): Promise<ReinforcementCompletionResult | void>;
   submitAnswerAttempt(request: SubmitAnswerAttemptRequest): Promise<SubmitAnswerAttemptResult>;
+  submitAIPracticeAttempt?(request: SubmitAIPracticeAttemptRequest): Promise<SubmitAnswerAttemptResult>;
   recordAnswerAttempt(attempt: Omit<AnswerAttemptRecord, 'id' | 'timestamp'>): Promise<AnswerAttemptRecord>;
   getAnswerAttempts(limit?: number): Promise<AnswerAttemptRecord[]>;
   getDailyActivity(days?: number): Promise<DailyActivitySummary[]>;

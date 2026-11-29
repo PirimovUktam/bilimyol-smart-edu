@@ -1,3 +1,5 @@
+import { registerSessionResetHandler } from './sessionReset';
+
 export interface TutorMessage {
   id: string;
   sender: 'ai' | 'user';
@@ -13,3 +15,5 @@ export const writeTutorHistory = (key: string, messages: TutorMessage[]): void =
   conversations.set(key, messages.slice(-60));
 };
 export const clearTutorHistory = (): void => conversations.clear();
+
+registerSessionResetHandler(clearTutorHistory);

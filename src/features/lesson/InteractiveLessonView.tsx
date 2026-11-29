@@ -27,6 +27,8 @@ import { useRoadmapStore } from '@/app/store/useRoadmapStore';
 import { useAuth } from '@/core/context/AuthContext';
 import { isLessonCourseMismatch } from '@/app/router/lessonResolution';
 import { getLocalizedCourseTitle } from '@/domain/entities/Course';
+import { isFormativeAILesson } from '@/domain/entities/Lesson';
+import { readApprovedLessonMedia } from '@/domain/entities/LessonMedia';
 import {
   getLocalizedDialogueContext,
   getLocalizedQuestionOptions,
@@ -400,6 +402,9 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     goToStep(Math.max(0, example));
   };
   const isFoundation = foundationLessons(activeCourse).includes(currentLesson.id);
+  const isFormative = isFormativeAILesson(currentLesson);
+  const approvedStepMedia = currentStep.media ? readApprovedLessonMedia(currentStep.media) : undefined;
+  const approvedQuestionMedia = interactiveQ?.media ? readApprovedLessonMedia(interactiveQ.media) : undefined;
   const isFinalStep = currentStepIndex === currentLesson.steps.length - 1;
   const qType = interactiveQ?.questionType ?? 'multiple_choice';
   const isTextQuestion = qType === 'text_input' || qType === 'fill_blank';
@@ -666,6 +671,12 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
           <div className="text-xs sm:text-sm text-amber-900 font-medium leading-relaxed">{t('lesson.demoNotice')}</div>
         </div>
       )}
+      {isFormative && (
+        <p data-testid="lesson-formative-notice" className="flex items-start gap-2 rounded-xl border border-hairline bg-paper px-3.5 py-2.5 text-xs font-semibold text-slatefine">
+          <ShieldCheck aria-hidden="true" className="mt-0.5 size-4 shrink-0 text-brand" />
+          <span>{t('lesson.formativeNotice')}</span>
+        </p>
+      )}
 
       {error && (
         <div role="alert" className="p-4 bg-amber-50 border border-amber-200 rounded-2xl text-sm text-amber-900">
@@ -745,8 +756,8 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
             {/* Step Content Description */}
             <div className="text-sm text-slatefine sm:text-base"><LearningText text={localizedStepContent} /></div>
 
-            {currentStep.media && (
-              <LessonMediaPlayer media={currentStep.media} accountId={account?.id} lessonId={currentLesson.id} />
+            {approvedStepMedia && (
+              <LessonMediaPlayer media={approvedStepMedia} accountId={account?.id} lessonId={currentLesson.id} />
             )}
 
             {/* Highlights */}
@@ -863,7 +874,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
             )}
 
             {/* Step Audio Simulator (if any; never on active interactive assessments) */}
-            {!currentStep.media && !interactiveQ && currentStep.visualModelData?.type === 'audio_wave' && (
+            {!approvedStepMedia && !interactiveQ && currentStep.visualModelData?.type === 'audio_wave' && (
               <AudioSimWave
                 transcript={currentStep.visualModelData.audioTranscript || ''}
                 speakerName={currentStep.visualModelData.speakerName || t('lesson.audio')}
@@ -887,9 +898,9 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
             {interactiveQ && (
               <div className="pt-4 border-t border-hairline space-y-5">
                 <div data-question-mode={qType} className="space-y-5">
-                  {interactiveQ.media && (
+                  {approvedQuestionMedia && (
                   <LessonMediaPlayer
-                    media={interactiveQ.media}
+                    media={approvedQuestionMedia}
                     accountId={account?.id}
                     lessonId={currentLesson.id}
                   />
@@ -1341,7 +1352,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                         lastAnswerResult.isCorrect ? 'bg-mint/20 text-ink' : 'bg-coral/20 text-ink'
                       }`}>
                         {lastAnswerResult.isCorrect
-                          ? `+${lastAnswerResult.xpAwarded ?? 2} XP`
+                          ? (isFormative ? t('lesson.formativeXpBadge') : `+${lastAnswerResult.xpAwarded ?? 2} XP`)
                           : t('lesson.reinforceRecommended')}
                       </span>
                     </div>
@@ -1365,7 +1376,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                           <LearningText text={lastAnswerResult.explanation || t('lesson.understood')} />
                         </div>
                         <p className="rounded-xl border border-mint/30 bg-mint/10 px-3 py-2 text-xs font-bold text-ink">
-                          {t('adaptive.lessonImpactCorrect')}
+                          {t(isFormative ? 'lesson.formativeNotice' : 'adaptive.lessonImpactCorrect')}
                         </p>
                       </div>
                     ) : (
@@ -1437,11 +1448,11 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                             <Button
                               size="sm"
                               variant="coral"
-                              onClick={currentLesson.requiresMastery ? reviewWorkedExample : openReinforcement}
+                              onClick={(currentLesson.requiresMastery || isFormative) ? reviewWorkedExample : openReinforcement}
                               rightIcon={<ArrowRight className="size-4" aria-hidden="true" />}
                               className="min-h-11 font-bold"
                             >
-                              {t(currentLesson.requiresMastery ? 'lesson.reviewExample' : 'lesson.remedialAction')}
+                              {t((currentLesson.requiresMastery || isFormative) ? 'lesson.reviewExample' : 'lesson.remedialAction')}
                             </Button>
                           </div>
                         )}
@@ -1462,10 +1473,10 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                             <Button
                               variant="coral"
                               size="sm"
-                              onClick={currentLesson.requiresMastery ? reviewWorkedExample : openReinforcement}
+                              onClick={(currentLesson.requiresMastery || isFormative) ? reviewWorkedExample : openReinforcement}
                               rightIcon={<ArrowRight className="w-4 h-4" />}
                               className="min-h-11 font-bold"
-                            >{t(currentLesson.requiresMastery ? 'lesson.reviewExample' : 'tutor.reinforce')}</Button>
+                            >{t((currentLesson.requiresMastery || isFormative) ? 'lesson.reviewExample' : 'tutor.reinforce')}</Button>
                           )}
                         </div>
                       </div>
@@ -1645,31 +1656,34 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
         lessonId={currentLesson.id}
         learnerScore={savedScore}
         recentMistakes={recentMistakeHints}
-        onProceedToReinforcement={currentLesson.requiresMastery ? reviewWorkedExample : openReinforcement}
+        onProceedToReinforcement={(currentLesson.requiresMastery || isFormative) ? reviewWorkedExample : openReinforcement}
         onClose={closeAIPanel}
       />}
 
       {/* Reinforcement Exercise Modal */}
-      <ReinforcementModal
-        isOpen={showReinforcementModal}
-        question={currentLesson.reinforcementExercise}
-        courseId={currentLesson.courseId}
-        skillId={currentLesson.reinforcementExercise.skillId || currentLesson.skillId}
-        lessonId={currentLesson.id}
-        onSuccess={() => {
-          closeReinforcement();
-          onFinish();
-        }}
-        onClose={closeReinforcement}
-      />
+      {!isFormative && (
+        <ReinforcementModal
+          isOpen={showReinforcementModal}
+          question={currentLesson.reinforcementExercise}
+          courseId={currentLesson.courseId}
+          skillId={currentLesson.reinforcementExercise.skillId || currentLesson.skillId}
+          lessonId={currentLesson.id}
+          onSuccess={() => {
+            closeReinforcement();
+            onFinish();
+          }}
+          onClose={closeReinforcement}
+        />
+      )}
 
       <LessonCompletionModal
         isOpen={isCompleted}
         correctCount={correctAnswerCount}
         totalCount={currentLesson.steps.filter((step) => Boolean(step.interactiveQuestion)).length}
         lessonTitle={localizedLessonTitle}
-        skill={completedSkill}
-        mastery={currentLesson.requiresMastery}
+        skill={isFormative ? undefined : completedSkill}
+        mastery={isFormative ? false : currentLesson.requiresMastery}
+        formativeOnly={isFormative}
         onProceedToNext={() => {
           useLessonStore.getState().resetLessonState();
           onFinish();

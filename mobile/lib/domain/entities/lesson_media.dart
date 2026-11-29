@@ -16,6 +16,24 @@ class LessonMedia {
   static const Set<String> _videoExtensions = {'.mp4', '.webm'};
   static const Set<String> _imageExtensions = {'.png', '.jpg', '.jpeg', '.webp'};
 
+  static String? sanitizeAudioSource(String? rawPath) {
+    final trimmed = rawPath?.trim();
+    if (trimmed == null || trimmed.isEmpty) return null;
+    final resolved = resolveAssetPath(trimmed);
+    if (resolved == null) return null;
+    final lower = resolved.toLowerCase();
+    return _audioExtensions.any(lower.endsWith) ? trimmed : null;
+  }
+
+  static String? sanitizeImageSource(String? rawPath) {
+    final trimmed = rawPath?.trim();
+    if (trimmed == null || trimmed.isEmpty) return null;
+    final resolved = resolveAssetPath(trimmed);
+    if (resolved == null) return null;
+    final lower = resolved.toLowerCase();
+    return _imageExtensions.any(lower.endsWith) ? trimmed : null;
+  }
+
   final String id;
   final LessonMediaKind kind;
   final LessonMediaLanguage language;

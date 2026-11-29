@@ -1,5 +1,6 @@
 import { create } from 'zustand';
-import { Lesson } from '@/domain/entities/Lesson';
+import { Lesson, LessonStep, isFormativeAILesson } from '@/domain/entities/Lesson';
+import { readApprovedLessonMedia, sanitizeFlashcards } from '@/domain/entities/LessonMedia';
 import { Question, normalizeFreeTextAnswer } from '@/domain/entities/Question';
 import { supabaseLessonRepository } from '@/data/repositories/SupabaseLessonRepository';
 import { supabaseLearnerRepository } from '@/data/repositories/SupabaseLearnerRepository';
@@ -372,21 +373,66 @@ export const useLessonStore = create<LessonState>((set, get) => ({
           new Set(response.questions.map((question) => question.id)).size !== response.questions.length) {
         throw new Error('Darsning serverda baholanadigan savoli topilmadi.');
       }
-      const questions = response.questions.map((question): Question => ({
-        id: question.id,
-        courseId,
-        skillId,
-        text: question.text,
-        formulaLatex: question.formulaLatex || undefined,
-        options: question.options,
-        difficulty: ['easy', 'medium', 'hard'].includes(question.difficulty) ? question.difficulty : 'medium',
-        explanation: '',
-      }));
+      const questions = response.questions.map((question): Question => {
+        const safeMedia = readApprovedLessonMedia(question.media);
+        return {
+          id: question.id,
+          practiceItemId: question.practiceItemId ?? question.id,
+          courseId,
+          skillId,
+          text: question.text,
+          formulaLatex: question.formulaLatex || undefined,
+          options: question.options,
+          difficulty: ['easy', 'medium', 'hard'].includes(question.difficulty) ? question.difficulty : 'medium',
+          explanation: '',
+          ...(safeMedia ? { media: safeMedia } : {}),
+        };
+      });
       const mappedInteractiveQuestion = questions[0];
 
+      const UNSAFE_STEP_MEDIA_KEYS = [
+        'mediaUrl',
+        'media_url',
+        'imageUrl',
+        'image_url',
+        'audioUrl',
+        'audio_url',
+        'videoUrl',
+        'video_url',
+        'posterImage',
+        'poster_image',
+        'audioSrc',
+        'audio_src',
+        'imageSrc',
+        'image_src',
+        'videoSrc',
+        'video_src',
+      ];
+
+      const sanitizeAIStep = (rawStep: LessonStep): LessonStep => {
+        const copy = { ...(rawStep as unknown as Record<string, unknown>) };
+        for (const key of UNSAFE_STEP_MEDIA_KEYS) {
+          delete copy[key];
+        }
+        const safeMedia = readApprovedLessonMedia(rawStep.media);
+        if (safeMedia) {
+          copy.media = safeMedia;
+        } else {
+          delete copy.media;
+        }
+        const safeFlashcards = sanitizeFlashcards(rawStep.flashcards);
+        if (safeFlashcards) {
+          copy.flashcards = safeFlashcards;
+        } else {
+          delete copy.flashcards;
+        }
+        return copy as unknown as LessonStep;
+      };
+
       const lessonSteps = response.steps.map((s, idx) => {
-        if (s.interactiveQuestion || s.type === 'interactive_question' || idx === response.steps.length - 1) {
-          const inlineQuestion = s.interactiveQuestion;
+        const sanitizedStep = sanitizeAIStep(s);
+        if (sanitizedStep.interactiveQuestion || sanitizedStep.type === 'interactive_question' || idx === response.steps.length - 1) {
+          const inlineQuestion = sanitizedStep.interactiveQuestion;
           const question = inlineQuestion ? questions.find((candidate) => candidate.id === inlineQuestion.id) : mappedInteractiveQuestion;
           if (!question || (inlineQuestion && (
             (inlineQuestion.courseId !== undefined && inlineQuestion.courseId !== courseId) ||
@@ -394,11 +440,12 @@ export const useLessonStore = create<LessonState>((set, get) => ({
           ))) {
             throw new Error('Dars savoli tanlangan fan yoki server baholashiga mos kelmadi.');
           }
-          return { ...s, interactiveQuestion: question };
+          return { ...sanitizedStep, interactiveQuestion: question };
         }
-        return s;
+        return sanitizedStep;
       });
 
+      const isDeterministicFallback = response.isDeterministicFallback === true;
       const lessonEntity: Lesson = {
         id: response.lessonId,
         courseId: response.courseId,
@@ -409,13 +456,17 @@ export const useLessonStore = create<LessonState>((set, get) => ({
         steps: lessonSteps,
         reinforcementExercise: mappedInteractiveQuestion,
         isAiGenerated: response.isAiGenerated === true,
-        isDeterministicFallback: response.isDeterministicFallback === true,
+        isDeterministicFallback,
+        isFormativeOnly: true,
       };
 
-      // Persist to repository cache so getLessonById can retrieve it
+      // Persist non-fallback AI lessons to runtime cache; never cache deterministic
+      // fallbacks so recovery retries live generation cleanly.
       if (!isCurrent()) return null;
-      await supabaseLessonRepository.saveLesson(lessonEntity);
-      if (!isCurrent()) return null;
+      if (!isDeterministicFallback && !lessonEntity.id.startsWith('lesson_fallback_')) {
+        await supabaseLessonRepository.saveLesson(lessonEntity);
+        if (!isCurrent()) return null;
+      }
 
       set({ currentLesson: lessonEntity, lessonSessionId: ++nextLessonSessionId, isLoading: false, error: null });
       return isCurrent() ? lessonEntity : null;
@@ -466,25 +517,28 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     const requestSession = sessionToken;
     const requestEvaluation = evaluationToken = {};
     const learnerId = useLearnerStore.getState().profile?.id;
+    const isFormative = isFormativeAILesson(currentLesson);
     const isCurrent = () => sessionToken === requestSession && evaluationToken === requestEvaluation &&
       get().currentLesson === currentLesson && get().currentStepIndex === currentStepIndex;
     set({ isCompletingLesson: true, error: null });
     try {
       if (!isCurrent()) return;
-      await persistCompletion(currentLesson, requestSession);
-      if (!isCurrent()) return;
-      const profile = await supabaseLearnerRepository.getProfile();
-      if (!isCurrent()) return;
-      if ((learnerId && profile.id !== learnerId) || !profile.completedLessonIds.includes(currentLesson.id)) {
-        throw new Error('Dars yakuni profilda tasdiqlanmadi. Qayta urinib ko‘ring.');
+      if (!isFormative) {
+        await persistCompletion(currentLesson, requestSession);
+        if (!isCurrent()) return;
+        const profile = await supabaseLearnerRepository.getProfile();
+        if (!isCurrent()) return;
+        if ((learnerId && profile.id !== learnerId) || !profile.completedLessonIds.includes(currentLesson.id)) {
+          throw new Error('Dars yakuni profilda tasdiqlanmadi. Qayta urinib ko‘ring.');
+        }
+        useLearnerStore.setState({ profile, isLoading: false });
+        if (!isCurrent()) return;
       }
-      useLearnerStore.setState({ profile, isLoading: false });
-      if (!isCurrent()) return;
-      const accountScope = resolveRecoveryAccountScope(profile.id || learnerId);
+      const accountScope = resolveRecoveryAccountScope(useLearnerStore.getState().profile?.id || learnerId);
       clearPersistedLessonProgress(accountScope, currentLesson.courseId, currentLesson.id, [
         ...collectLessonQuestionIds(currentLesson),
       ]);
-      clearLessonPosition(profile.id || learnerId, currentLesson);
+      clearLessonPosition(useLearnerStore.getState().profile?.id || learnerId, currentLesson);
       set({ isCompleted: true, isCompletingLesson: false, error: null });
     } catch (err: any) {
       if (!isCurrent()) return;
@@ -546,12 +600,13 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     const requestEvaluation = evaluationToken = {};
     const learnerId = useLearnerStore.getState().profile?.id;
     const accountScope = resolveRecoveryAccountScope(learnerId);
+    const isFormative = isFormativeAILesson(currentLesson);
     const isCurrent = () => sessionToken === requestSession && evaluationToken === requestEvaluation &&
       get().currentLesson === currentLesson && get().currentStepIndex === currentStepIndex;
     // loadProfile publishes after its own await without a session guard. Fetch
     // here so even the learner profile cannot be repopulated after navigation.
     const refreshProfile = async (expectCompletion = false) => {
-      if (!isCurrent()) return;
+      if (!isCurrent() || isFormative) return;
       const profile = await supabaseLearnerRepository.getProfile();
       if (!isCurrent()) return;
       if ((learnerId && profile.id !== learnerId) ||
@@ -584,7 +639,9 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       if (pending.status === 'graded' && pending.cachedLessonResult) {
         result = pending.cachedLessonResult;
       } else {
-        result = await useCase.execute(question, selectedIndex, currentLesson.id, pending.attemptId, language);
+        result = isFormative
+          ? await useCase.executeAIPractice(question, selectedIndex, currentLesson.id, language)
+          : await useCase.execute(question, selectedIndex, currentLesson.id, pending.attemptId, language);
         if (!isCurrent()) {
           if (resolveRecoveryAccountScope(useLearnerStore.getState().profile?.id) === accountScope) {
             if (result.isCorrect) {
@@ -617,12 +674,12 @@ export const useLessonStore = create<LessonState>((set, get) => ({
         writePersistedAnsweredQuestionIds(accountScope, currentLesson.courseId, currentLesson.id, answeredQuestionIds);
         const isCompleted = shouldCompleteLesson(currentStepIndex, currentLesson.steps.length) &&
           hasPassedRequiredQuestions(currentLesson, answeredQuestionIds);
-        if (isCompleted && !get().isCompleted) {
+        if (isCompleted && !get().isCompleted && !isFormative) {
           if (!isCurrent()) return null;
           await persistCompletion(currentLesson, requestSession);
           if (!isCurrent()) return null;
         }
-        await refreshProfile(isCompleted);
+        await refreshProfile(!isFormative && isCompleted);
         if (!isCurrent()) return null;
         clearPendingAttempt(accountScope, currentLesson.courseId, currentLesson.id, question.id);
         if (isCompleted) {
@@ -691,10 +748,11 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     const requestEvaluation = evaluationToken = {};
     const learnerId = useLearnerStore.getState().profile?.id;
     const accountScope = resolveRecoveryAccountScope(learnerId);
+    const isFormative = isFormativeAILesson(currentLesson);
     const isCurrent = () => sessionToken === requestSession && evaluationToken === requestEvaluation &&
       get().currentLesson === currentLesson && get().currentStepIndex === currentStepIndex;
     const refreshProfile = async (expectCompletion = false) => {
-      if (!isCurrent()) return;
+      if (!isCurrent() || isFormative) return;
       const profile = await supabaseLearnerRepository.getProfile();
       if (!isCurrent()) return;
       if ((learnerId && profile.id !== learnerId) ||
@@ -728,7 +786,19 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       if (pending.status === 'graded' && pending.cachedLessonResult) {
         result = pending.cachedLessonResult;
       } else {
-        result = await useCase.executeText(question, trimmed, currentLesson.id, pending.attemptId, language);
+        if (isFormative) {
+          const formativeUseCase = new SubmitLessonAnswerUseCase();
+          const formativeResult = await formativeUseCase.executeText(
+            question,
+            trimmed,
+            currentLesson.id,
+            pending.attemptId,
+            language,
+          );
+          result = { ...formativeResult, xpAwarded: 0 };
+        } else {
+          result = await useCase.executeText(question, trimmed, currentLesson.id, pending.attemptId, language);
+        }
         if (!isCurrent()) {
           if (resolveRecoveryAccountScope(useLearnerStore.getState().profile?.id) === accountScope) {
             if (result.isCorrect) {
@@ -761,12 +831,12 @@ export const useLessonStore = create<LessonState>((set, get) => ({
         writePersistedAnsweredQuestionIds(accountScope, currentLesson.courseId, currentLesson.id, answeredQuestionIds);
         const isCompleted = shouldCompleteLesson(currentStepIndex, currentLesson.steps.length) &&
           hasPassedRequiredQuestions(currentLesson, answeredQuestionIds);
-        if (isCompleted && !get().isCompleted) {
+        if (isCompleted && !get().isCompleted && !isFormative) {
           if (!isCurrent()) return null;
           await persistCompletion(currentLesson, requestSession);
           if (!isCurrent()) return null;
         }
-        await refreshProfile(isCompleted);
+        await refreshProfile(!isFormative && isCompleted);
         if (!isCurrent()) return null;
         clearPendingAttempt(accountScope, currentLesson.courseId, currentLesson.id, question.id);
         if (isCompleted) {
@@ -870,10 +940,11 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     const requestEvaluation = evaluationToken = {};
     const learnerId = useLearnerStore.getState().profile?.id;
     const accountScope = resolveRecoveryAccountScope(learnerId);
+    const isFormative = isFormativeAILesson(currentLesson);
     const isCurrent = () => sessionToken === requestSession && evaluationToken === requestEvaluation &&
       get().currentLesson === currentLesson && get().currentStepIndex === currentStepIndex;
     const refreshProfile = async (expectCompletion = false) => {
-      if (!isCurrent()) return;
+      if (!isCurrent() || isFormative) return;
       const profile = await supabaseLearnerRepository.getProfile();
       if (!isCurrent()) return;
       if ((learnerId && profile.id !== learnerId) ||
@@ -909,18 +980,31 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       if (pending.status === 'graded' && pending.cachedLessonResult) {
         result = pending.cachedLessonResult;
       } else {
-        result = await useCase.executeStructured(
-          question,
-          {
-            serializedAnswer,
-            displayAnswer,
-            matchPairs: resolvedMatchPairs ?? payload.matchPairs,
-            orderedTokens: payload.orderedTokens,
-          },
-          currentLesson.id,
-          pending.attemptId,
-          language,
-        );
+        const structuredPayload = {
+          serializedAnswer,
+          displayAnswer,
+          matchPairs: resolvedMatchPairs ?? payload.matchPairs,
+          orderedTokens: payload.orderedTokens,
+        };
+        if (isFormative) {
+          const formativeUseCase = new SubmitLessonAnswerUseCase();
+          const formativeResult = await formativeUseCase.executeStructured(
+            question,
+            structuredPayload,
+            currentLesson.id,
+            pending.attemptId,
+            language,
+          );
+          result = { ...formativeResult, xpAwarded: 0 };
+        } else {
+          result = await useCase.executeStructured(
+            question,
+            structuredPayload,
+            currentLesson.id,
+            pending.attemptId,
+            language,
+          );
+        }
         if (!isCurrent()) {
           if (resolveRecoveryAccountScope(useLearnerStore.getState().profile?.id) === accountScope) {
             if (result.isCorrect) {
@@ -953,12 +1037,12 @@ export const useLessonStore = create<LessonState>((set, get) => ({
         writePersistedAnsweredQuestionIds(accountScope, currentLesson.courseId, currentLesson.id, answeredQuestionIds);
         const completed = shouldCompleteLesson(currentStepIndex, currentLesson.steps.length) &&
           hasPassedRequiredQuestions(currentLesson, answeredQuestionIds);
-        if (completed && !get().isCompleted) {
+        if (completed && !get().isCompleted && !isFormative) {
           if (!isCurrent()) return null;
           await persistCompletion(currentLesson, requestSession);
           if (!isCurrent()) return null;
         }
-        await refreshProfile(completed);
+        await refreshProfile(!isFormative && completed);
         if (!isCurrent()) return null;
         clearPendingAttempt(accountScope, currentLesson.courseId, currentLesson.id, question.id);
         if (completed) {
@@ -1023,10 +1107,11 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     const requestEvaluation = evaluationToken = {};
     const learnerId = useLearnerStore.getState().profile?.id;
     const accountScope = resolveRecoveryAccountScope(learnerId);
+    const isFormative = isFormativeAILesson(currentLesson);
     const isCurrent = () => sessionToken === requestSession && evaluationToken === requestEvaluation &&
       get().currentLesson === currentLesson && get().currentStepIndex === currentStepIndex;
     const refreshProfile = async (expectCompletion = false) => {
-      if (!isCurrent()) return;
+      if (!isCurrent() || isFormative) return;
       const profile = await supabaseLearnerRepository.getProfile();
       if (!isCurrent()) return;
       if ((learnerId && profile.id !== learnerId) ||
@@ -1066,14 +1151,27 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       if (pending.status === 'graded' && pending.cachedLessonResult) {
         result = pending.cachedLessonResult;
       } else {
-        result = await useCase.executeSelfAssessed(
-          question,
-          trimmed,
-          checkedCriteriaIds,
-          currentLesson.id,
-          pending.attemptId,
-          language,
-        );
+        if (isFormative) {
+          const formativeUseCase = new SubmitLessonAnswerUseCase();
+          const formativeResult = await formativeUseCase.executeSelfAssessed(
+            question,
+            trimmed,
+            checkedCriteriaIds,
+            currentLesson.id,
+            pending.attemptId,
+            language,
+          );
+          result = { ...formativeResult, xpAwarded: 0 };
+        } else {
+          result = await useCase.executeSelfAssessed(
+            question,
+            trimmed,
+            checkedCriteriaIds,
+            currentLesson.id,
+            pending.attemptId,
+            language,
+          );
+        }
         if (!isCurrent()) {
           if (resolveRecoveryAccountScope(useLearnerStore.getState().profile?.id) === accountScope) {
             if (result.isCorrect) {
@@ -1173,6 +1271,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
   },
 
   openReinforcement: () => {
+    if (isFormativeAILesson(get().currentLesson)) return;
     set({ showAIPanel: false, showReinforcementModal: true });
   },
 

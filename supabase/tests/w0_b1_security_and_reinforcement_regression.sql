@@ -387,17 +387,25 @@ BEGIN
   EXCEPTION WHEN insufficient_privilege THEN NULL;
   END;
 
-  -- Non-math generated_lessons AI lesson supports reinf_lesson_<id> reinforcement cleanly.
-  PERFORM public.submit_answer_attempt(
-    auth.uid(), 'course_it', 'skill_it_python',
-    'reinf_lesson_gl_w0b1_it_reinf', 'q_gl_w0b1_1', 1, '5', 'w0b1-gl-reinf-sub'
-  );
-  PERFORM pg_temp.assert_w0b1(
-    (public.complete_reinforcement(
+  -- FIX-P0-18: Non-math generated_lessons AI lessons must NOT grant official
+  -- submit_answer_attempt or complete_reinforcement XP/mastery, while
+  -- canonical public.lessons reinforcement still awards +30 XP.
+  BEGIN
+    PERFORM public.submit_answer_attempt(
+      auth.uid(), 'course_it', 'skill_it_python',
+      'reinf_lesson_gl_w0b1_it_reinf', 'q_gl_w0b1_1', 1, '5', 'w0b1-gl-reinf-sub'
+    );
+    RAISE EXCEPTION 'ASSERT [W0-B1/W3-B1]: generated_lessons reinforcement attempt accepted';
+  EXCEPTION WHEN invalid_parameter_value THEN NULL;
+  END;
+
+  BEGIN
+    PERFORM public.complete_reinforcement(
       'reinf_lesson_gl_w0b1_it_reinf', 'course_it', 'skill_it_python', 'q_gl_w0b1_1', 30
-    )->>'xp_awarded')::INT = 30,
-    'FIX-P0-27: non-math generated_lessons supports reinf_lesson_<id> reinforcement'
-  );
+    );
+    RAISE EXCEPTION 'ASSERT [W0-B1/W3-B1]: generated_lessons complete_reinforcement awarded XP';
+  EXCEPTION WHEN invalid_parameter_value THEN NULL;
+  END;
 END;
 $$;
 RESET ROLE;

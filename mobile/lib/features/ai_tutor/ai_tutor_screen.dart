@@ -45,6 +45,10 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
   ];
   bool _isSending = false;
   bool? _serviceOnline;
+  String? _lastProvider;
+  String? _lastModel;
+  bool _lastIsFallback = false;
+  int? _lastLatencyMs;
   int _requestGeneration = 0;
   int _msgSequence = 1;
   String? _streamingMessageId;
@@ -235,7 +239,11 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
       final aiMsgId = 'msg_${_msgSequence++}';
       setState(() {
         _isSending = false;
-        _serviceOnline = response.isAiGenerated;
+        _serviceOnline = response.isAiGenerated && !response.isDeterministicFallback;
+        _lastProvider = response.provider;
+        _lastModel = response.model;
+        _lastIsFallback = response.isFallback || response.isDeterministicFallback;
+        _lastLatencyMs = response.latencyMs;
         _history.addAll([
           (sender: 'user', text: _historyText(query)),
           (sender: 'ai', text: _historyText(response.answer)),
@@ -303,15 +311,48 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
 
     final String statusLabel;
     final AppBadgeVariant statusVariant;
-    if (SupabaseConfig.isDemoModeActive) {
-      statusLabel = s.aiTutorStatusDemo;
+    String formatProviderLabel(String? provider, String? model, int? latencyMs) {
+      final p = (provider ?? '').trim().toLowerCase();
+      final providerText = p == 'gemini'
+          ? 'Gemini'
+          : p == 'opencode'
+              ? 'OpenCode'
+              : (provider != null &&
+                      provider.isNotEmpty &&
+                      provider != 'unknown' &&
+                      provider != 'deterministic-fallback')
+                  ? provider
+                  : s.aiTutorStatusOnline;
+      final hasModel = model != null &&
+          model.trim().isNotEmpty &&
+          model != 'unknown' &&
+          model != 'deterministic-fallback';
+      final latencySuffix = latencyMs != null && latencyMs > 0
+          ? ' · ${latencyMs}ms'
+          : '';
+      return hasModel
+          ? '$providerText · ${model.trim()}$latencySuffix'
+          : '$providerText$latencySuffix';
+    }
+
+    if (_serviceOnline == true && !_lastIsFallback) {
+      statusLabel = formatProviderLabel(
+        _lastProvider,
+        _lastModel,
+        _lastLatencyMs,
+      );
+      statusVariant = AppBadgeVariant.emerald;
+    } else if (SupabaseConfig.isDemoModeActive) {
+      statusLabel = _lastIsFallback
+          ? '${s.aiTutorStatusDemo} · ${s.aiTutorStatusOfflineFallback}'
+          : s.aiTutorStatusDemo;
       statusVariant = AppBadgeVariant.blue;
+    } else if (_serviceOnline == false && _lastIsFallback) {
+      statusLabel = s.aiTutorStatusOfflineFallback;
+      statusVariant = AppBadgeVariant.amber;
     } else if (_serviceOnline == false) {
       statusLabel = s.aiTutorStatusOffline;
       statusVariant = AppBadgeVariant.rose;
-    } else if (_serviceOnline == true) {
-      statusLabel = s.aiTutorStatusOnline;
-      statusVariant = AppBadgeVariant.emerald;
     } else {
       statusLabel = s.aiTutorStatusPrompt;
       statusVariant = AppBadgeVariant.slate;

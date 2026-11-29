@@ -1,3 +1,5 @@
+import type { LessonFlashcard } from './Lesson';
+
 export type MediaLanguage = 'en' | 'uz' | 'ru';
 
 interface MediaBase {
@@ -176,4 +178,50 @@ export function readApprovedLessonMedia(raw: unknown): LessonMedia | undefined {
   }
 
   return undefined;
+}
+
+export function sanitizeFlashcards(raw: unknown): LessonFlashcard[] | undefined {
+  if (!Array.isArray(raw)) return undefined;
+  const valid: LessonFlashcard[] = [];
+  for (const item of raw) {
+    if (
+      !item ||
+      typeof item !== 'object' ||
+      typeof (item as LessonFlashcard).id !== 'string' ||
+      typeof (item as LessonFlashcard).front !== 'string' ||
+      typeof (item as LessonFlashcard).backUz !== 'string' ||
+      typeof (item as LessonFlashcard).backRu !== 'string' ||
+      typeof (item as LessonFlashcard).example !== 'string' ||
+      typeof (item as LessonFlashcard).exampleUz !== 'string' ||
+      typeof (item as LessonFlashcard).exampleRu !== 'string'
+    ) {
+      continue;
+    }
+    const card = item as LessonFlashcard;
+    const audioSrc = isSafeLessonAudioSource(card.audioSrc) ? card.audioSrc : undefined;
+    const imageSrc = isSafeLessonImageSource(card.imageSrc) ? card.imageSrc : undefined;
+    valid.push({
+      id: card.id,
+      front: card.front,
+      backUz: card.backUz,
+      backRu: card.backRu,
+      ...(typeof card.ipa === 'string' ? { ipa: card.ipa } : {}),
+      ...(typeof card.ipaAmE === 'string' ? { ipaAmE: card.ipaAmE } : {}),
+      ...(typeof card.partOfSpeech === 'string' ? { partOfSpeech: card.partOfSpeech } : {}),
+      ...(typeof card.cefrLevel === 'string' ? { cefrLevel: card.cefrLevel } : {}),
+      example: card.example,
+      exampleUz: card.exampleUz,
+      exampleRu: card.exampleRu,
+      ...(audioSrc ? { audioSrc } : {}),
+      ...(imageSrc ? { imageSrc } : {}),
+      ...(imageSrc && typeof card.alt === 'string' && card.alt.trim()
+        ? { alt: card.alt.trim() }
+        : {}),
+      ...(imageSrc && typeof card.altRu === 'string' && card.altRu.trim()
+        ? { altRu: card.altRu.trim() }
+        : {}),
+      ...(card.srsDefaults ? { srsDefaults: card.srsDefaults } : {}),
+    });
+  }
+  return valid.length > 0 ? valid : undefined;
 }

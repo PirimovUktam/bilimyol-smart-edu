@@ -1,4 +1,6 @@
 import { ILearnerRepository } from '../repositories/ILearnerRepository';
+import { isSupabaseConfigured } from '@/core/config/supabase';
+import { isDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import { generateAttemptUuid } from '@/core/utils/attemptUuid';
 import {
   Question,
@@ -63,7 +65,18 @@ export class SubmitLessonAnswerUseCase {
         overallScore = serverResult.overallScore;
         xpAwarded = serverResult.xpAwarded;
       } else {
-        const knownIndex = question.correctIndex ?? 0;
+        const isLiveExpected =
+          (!isDemoRuntimeActive() && isSupabaseConfigured) ||
+          this.learnerRepo.supportsServerPlacementPersistence === true ||
+          this.learnerRepo.supportsServerReinforcementPersistence === true;
+        if (
+          isLiveExpected ||
+          typeof question.correctIndex !== 'number' ||
+          typeof this.learnerRepo.recordAnswerAttempt !== 'function'
+        ) {
+          throw new Error('Server baholash shartnomasi (submitAnswerAttempt) mavjud emas.');
+        }
+        const knownIndex = question.correctIndex;
         isCorrect = selectedIndex === knownIndex;
         correctOption = question.options[knownIndex] || '';
         explanation = isCorrect
@@ -81,8 +94,11 @@ export class SubmitLessonAnswerUseCase {
         });
       }
     } else {
-      // Local fallback only if no repository injected
-      const knownIndex = question.correctIndex ?? 0;
+      const isLiveExpected = !isDemoRuntimeActive() && isSupabaseConfigured;
+      if (isLiveExpected || typeof question.correctIndex !== 'number') {
+        throw new Error('Server baholash shartnomasi mavjud emas.');
+      }
+      const knownIndex = question.correctIndex;
       isCorrect = selectedIndex === knownIndex;
       correctOption = question.options[knownIndex] || '';
       explanation = isCorrect
@@ -98,6 +114,43 @@ export class SubmitLessonAnswerUseCase {
       newSkillScore,
       overallScore,
       xpAwarded,
+    };
+  }
+
+  async executeAIPractice(
+    question: Question,
+    selectedIndex: number,
+    lessonId?: string,
+    language: 'uz' | 'ru' = 'uz',
+  ): Promise<LessonAnswerResult> {
+    const selectedOption = question.options[selectedIndex] || '';
+    if (!this.learnerRepo || typeof this.learnerRepo.submitAIPracticeAttempt !== 'function') {
+      throw new Error('Amaliy mashq baholash shartnomasi (submitAIPracticeAttempt) mavjud emas.');
+    }
+    const practiceResult = await this.learnerRepo.submitAIPracticeAttempt({
+      itemId: question.practiceItemId ?? question.id,
+      selectedIndex,
+      courseId: question.courseId,
+      skillId: question.skillId,
+      lessonId,
+      selectedAnswer: selectedOption,
+      language,
+    });
+    const correctOption =
+      practiceResult.correctOption ||
+      (practiceResult.correctIndex !== undefined
+        ? question.options[practiceResult.correctIndex] || ''
+        : practiceResult.isCorrect
+          ? selectedOption
+          : '');
+    return {
+      isCorrect: practiceResult.isCorrect,
+      selectedOption,
+      correctOption,
+      explanation: practiceResult.explanation,
+      newSkillScore: practiceResult.newSkillScore,
+      overallScore: practiceResult.overallScore,
+      xpAwarded: 0,
     };
   }
 

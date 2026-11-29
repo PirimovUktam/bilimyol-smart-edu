@@ -239,6 +239,12 @@ class DemoAITutorService implements IAITutorService {
           remediationStep: matched.remediationStepRu ?? matched.remediationStep,
           suggestedAction: matched.suggestedActionRu ?? matched.suggestedAction,
           isDeterministicFallback: true,
+          isFallback: true,
+          provider: 'deterministic-fallback',
+          model: 'deterministic-fallback',
+          status: 200,
+          latencyMs: 0,
+          errorCategory: 'demo',
         );
       }
       if (!isRu) {
@@ -249,6 +255,12 @@ class DemoAITutorService implements IAITutorService {
           remediationStep: matched.remediationStep,
           suggestedAction: matched.suggestedAction,
           isDeterministicFallback: true,
+          isFallback: true,
+          provider: 'deterministic-fallback',
+          model: 'deterministic-fallback',
+          status: 200,
+          latencyMs: 0,
+          errorCategory: 'demo',
         );
       }
     }
@@ -364,6 +376,12 @@ class DemoAITutorService implements IAITutorService {
             ? 'Закрепите тему на дополнительном упражнении уровня $cefr.'
             : '$cefr darajasidagi qo‘shimcha mashq orqali mavzuni mustahkamlang.',
         isDeterministicFallback: true,
+        isFallback: true,
+        provider: 'deterministic-fallback',
+        model: 'deterministic-fallback',
+        status: 200,
+        latencyMs: 0,
+        errorCategory: 'demo',
       );
     }
 
@@ -397,6 +415,12 @@ class DemoAITutorService implements IAITutorService {
             ? 'Давайте закрепим этот навык на коротком дополнительном упражнении.'
             : 'Keling, ushbu ko‘nikmani mustahkamlash mashqi bilan tekshiramiz.',
         isDeterministicFallback: true,
+        isFallback: true,
+        provider: 'deterministic-fallback',
+        model: 'deterministic-fallback',
+        status: 200,
+        latencyMs: 0,
+        errorCategory: 'demo',
       );
     }
 
@@ -411,6 +435,12 @@ class DemoAITutorService implements IAITutorService {
         suggestedAction:
             'Давайте закрепим этот навык на коротком дополнительном упражнении.',
         isDeterministicFallback: true,
+        isFallback: true,
+        provider: 'deterministic-fallback',
+        model: 'deterministic-fallback',
+        status: 200,
+        latencyMs: 0,
+        errorCategory: 'demo',
       );
     }
 
@@ -424,6 +454,12 @@ class DemoAITutorService implements IAITutorService {
       suggestedAction:
           'Keling, ushbu ko‘nikmani mustahkamlash mashqi bilan tekshiramiz.',
       isDeterministicFallback: true,
+      isFallback: true,
+      provider: 'deterministic-fallback',
+      model: 'deterministic-fallback',
+      status: 200,
+      latencyMs: 0,
+      errorCategory: 'demo',
     );
   }
 
@@ -481,7 +517,14 @@ class DemoAITutorService implements IAITutorService {
           },
         ],
         isAiGenerated: false,
-        model: 'gemini-3.6-flash',
+        isFallback: true,
+        isDeterministicFallback: true,
+        isFormativeOnly: true,
+        provider: 'deterministic-fallback',
+        model: 'deterministic-fallback',
+        status: 200,
+        latencyMs: 0,
+        errorCategory: 'demo',
       );
     }
     return GeneratedLessonResponse(
@@ -498,7 +541,14 @@ class DemoAITutorService implements IAITutorService {
       steps: const [],
       questions: const [],
       isAiGenerated: false,
-      model: 'gemini-3.6-flash',
+      isFallback: true,
+      isDeterministicFallback: true,
+      isFormativeOnly: true,
+      provider: 'deterministic-fallback',
+      model: 'deterministic-fallback',
+      status: 200,
+      latencyMs: 0,
+      errorCategory: 'demo',
     );
   }
 
@@ -616,7 +666,13 @@ class DemoAITutorService implements IAITutorService {
         tutorName: 'Yo‘lchi AI',
         answer: assembled,
         isAiGenerated: false,
+        isFallback: true,
         isDeterministicFallback: true,
+        provider: 'deterministic-fallback',
+        model: 'deterministic-fallback',
+        status: 200,
+        latencyMs: 0,
+        errorCategory: 'demo',
       );
     }
 
@@ -638,7 +694,13 @@ class DemoAITutorService implements IAITutorService {
       tutorName: 'Yo‘lchi AI',
       answer: answer,
       isAiGenerated: false,
+      isFallback: true,
       isDeterministicFallback: true,
+      provider: 'deterministic-fallback',
+      model: 'deterministic-fallback',
+      status: 200,
+      latencyMs: 0,
+      errorCategory: 'demo',
     );
   }
 }

@@ -3,6 +3,7 @@ import { CheckCircle2, Eye, Layers, RotateCcw, Shuffle, Volume2 } from 'lucide-r
 import { useTranslation } from '@/core/locales/useTranslation';
 import type { FlashcardSrsEntry, FlashcardStudyMode } from '@/domain/entities/LearnerProfile';
 import type { LessonFlashcard } from '@/domain/entities/Lesson';
+import { isSafeLessonAudioSource, isSafeLessonImageSource } from '@/domain/entities/LessonMedia';
 import { Button } from '@/presentation/components/Button';
 
 export function requeueDeckCard(queue: LessonFlashcard[]): LessonFlashcard[] {
@@ -64,13 +65,28 @@ interface FlashcardDeckProps {
 }
 
 export function FlashcardDeck({
-  cards,
+  cards: rawCards,
   srsMap,
   onRateCard,
   initialMode = 'en_to_uz',
   startEmptyWhenAllDone = false,
 }: FlashcardDeckProps) {
   const { language, t } = useTranslation();
+  const cards = useMemo(
+    () =>
+      rawCards.map((card) => {
+        const audioSrc = isSafeLessonAudioSource(card.audioSrc) ? card.audioSrc : undefined;
+        const imageSrc = isSafeLessonImageSource(card.imageSrc) ? card.imageSrc : undefined;
+        return {
+          ...card,
+          audioSrc,
+          imageSrc,
+          alt: imageSrc ? card.alt : undefined,
+          altRu: imageSrc ? card.altRu : undefined,
+        };
+      }),
+    [rawCards],
+  );
   const cardsKey = useMemo(() => cards.map((card) => card.id).join('|'), [cards]);
   const hasDistinctImages = useMemo(() => {
     if (cards.length === 0) return false;
@@ -164,7 +180,7 @@ export function FlashcardDeck({
   };
 
   const handlePlayAudio = (audioSrc?: string) => {
-    if (!audioSrc || typeof Audio === 'undefined') {
+    if (!isSafeLessonAudioSource(audioSrc) || typeof Audio === 'undefined') {
       setAudioUnavailable(true);
       return;
     }

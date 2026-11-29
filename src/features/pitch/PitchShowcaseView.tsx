@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { motion, useScroll, useSpring } from 'framer-motion';
 import confetti from 'canvas-confetti';
 import {
@@ -26,23 +26,91 @@ import {
   Award,
   Info,
   ArrowUp,
+  Crown,
+  Rocket,
+  GraduationCap,
+  Lightbulb,
+  RefreshCw,
+  XCircle,
+  AlertTriangle,
 } from 'lucide-react';
 import { BilimYolLogo } from '@/presentation/components/BilimYolLogo';
 import { YolchiAIMascot } from '@/presentation/components/YolchiAIMascot';
+import { isSupabaseConfigured } from '@/core/config/supabase';
+import { isDemoRuntimeActive } from '@/core/runtime/demoRuntime';
+import { useTranslation } from '@/core/locales/useTranslation';
+import type { MessageKey } from '@/core/locales/messages';
+import { GeminiAIServiceError, GeminiAITutorService } from '@/data/services/GeminiAITutorService';
+import type { AITutorTelemetry, IAITutorService } from '@/data/services/IAITutorService';
 
 interface PitchShowcaseViewProps {
   onNavigateDemo: () => void;
   onNavigateApp: () => void;
   onNavigateAiTutor: () => void;
+  aiTutorService?: IAITutorService;
 }
 
 type RoadmapStage = 'now' | '6months' | '1year' | '3years';
+
+interface ChatMessageItem {
+  role: 'user' | 'assistant';
+  text: string;
+  time: string;
+}
+
+interface ChatErrorState {
+  prompt: string;
+  messageKey: MessageKey;
+  isTimeout: boolean;
+  isUnauthorized: boolean;
+}
+
+const SAMPLE_PROMPTS: readonly string[] = [
+  'Kasrlarni qo‘shishda umumiy maxrajni qanday oson topish mumkin?',
+  'Present Perfect va Past Simple o‘rtasidagi farq nima?',
+  'Nega mening funksiyalar bo‘yicha bilim darajam 38% bo‘lib qoldi?',
+];
+
+const ROADMAP_STATUS_LABELS = {
+  b2c: 'B2C — Live MVP',
+  b2b: 'B2B SaaS — Phase 2 Roadmap',
+} as const;
+
+const ASK_TIMEOUT_MS = 15000;
+
+function formatPitchProviderStatus(meta: AITutorTelemetry | null, isLocalDemoMode: boolean): string {
+  if (meta) {
+    if (meta.isDeterministicFallback || meta.isFallback || meta.provider === 'deterministic-fallback') {
+      return 'Demo / Oflayn rejim (zaxira)';
+    }
+    const rawProvider = meta.provider?.trim().toLowerCase();
+    const providerLabel =
+      rawProvider === 'gemini'
+        ? 'Gemini'
+        : rawProvider === 'opencode'
+          ? 'OpenCode'
+          : rawProvider === 'custom-openai'
+            ? 'Custom AI'
+            : meta.provider?.trim() || 'Yo‘lchi AI';
+    const parts = [providerLabel];
+    if (meta.model && meta.model !== 'unknown') {
+      parts.push(meta.model);
+    }
+    if (typeof meta.latencyMs === 'number' && meta.latencyMs > 0) {
+      parts.push(`${meta.latencyMs} ms`);
+    }
+    return parts.join(' · ');
+  }
+  return isLocalDemoMode ? 'Demo / Oflayn rejim' : 'Yo‘lchi AI (Supabase Edge)';
+}
 
 export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
   onNavigateDemo,
   onNavigateApp,
   onNavigateAiTutor,
+  aiTutorService,
 }) => {
+  const { t } = useTranslation();
   // Top scroll progress bar
   const { scrollYProgress } = useScroll();
   const scaleX = useSpring(scrollYProgress, {
@@ -54,66 +122,143 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
   // Roadmap active stage (Slide 06)
   const [activeRoadmapStage, setActiveRoadmapStage] = useState<RoadmapStage>('now');
 
-  // Interactive Chatbot Emulator state
-  const [chatMessages, setChatMessages] = useState<Array<{ role: 'user' | 'assistant'; text: string; time: string }>>([
+  // Real Yo'lchi AI chatbot state
+  const tutorService = useMemo(() => aiTutorService ?? new GeminiAITutorService(), [aiTutorService]);
+  const isLocalDemoMode = isDemoRuntimeActive() || !isSupabaseConfigured;
+  const [chatMessages, setChatMessages] = useState<ChatMessageItem[]>([
     {
       role: 'assistant',
-      text: 'Assalomu alaykum! Men Yo‘lchi AI — sizning shaxsiy ta’lim yo‘lboshchingizman. Har qanday fan, formulalar yoki o‘quv qiyinchiliklari bo‘yicha savol bering!',
+      text: 'Assalomu alaykum! Men Yo‘lchi AI, sizning shaxsiy ta’lim yo‘lboshchingizman. Har qanday fan, formulalar yoki o‘quv qiyinchiliklari bo‘yicha savol bering!',
       time: '18:20',
     },
   ]);
   const [inputQuestion, setInputQuestion] = useState('');
   const [isBotThinking, setIsBotThinking] = useState(false);
+  const [chatError, setChatError] = useState<ChatErrorState | null>(null);
+  const [lastResponseMeta, setLastResponseMeta] = useState<AITutorTelemetry | null>(null);
+  const busyRef = useRef(false);
+  const mountedRef = useRef(true);
+  const abortControllerRef = useRef<AbortController | null>(null);
+  const cancelledControllersRef = useRef(new WeakSet<AbortController>());
+
+  useEffect(() => {
+    mountedRef.current = true;
+    const cancelledControllers = cancelledControllersRef.current;
+    return () => {
+      mountedRef.current = false;
+      const controller = abortControllerRef.current;
+      if (controller) {
+        cancelledControllers.add(controller);
+        controller.abort();
+        abortControllerRef.current = null;
+      }
+      busyRef.current = false;
+    };
+  }, []);
 
   // API tab state
   const [activeApiTab, setActiveApiTab] = useState<'diagnostics' | 'lessons' | 'scoring'>('diagnostics');
 
-  // Sample questions for the AI bot
-  const samplePrompts = [
-    {
-      q: 'Kasrlarni qo‘shishda umumiy maxrajni qanday oson topish mumkin?',
-      a: 'Kasrlarni qo‘shishda umumiy maxraj — bu ikkala maxrajning EKUKi (Eng Kichik Umumiy Karralisi)dir. Masalan, 1/4 va 1/6 da umumiy maxraj 12 bo‘ladi (4*3 va 6*2). Shunda: 3/12 + 2/12 = 5/12. Qaysi misolni yechishda qiynalyapsiz, birgalikda tahlil qilamizmi? 💡',
-    },
-    {
-      q: 'Present Perfect va Past Simple o‘rtasidagi farq nima?',
-      a: 'Asosiy farq — natijaning hozirgi vaqtga bog‘liqligi! "I lost my key" (Past Simple) — kalit o‘tmishda yo‘qolgan, hozir topilgan bo‘lishi mumkin. "I have lost my key" (Present Perfect) — kalit hozir ham yo‘q va uyga kira olmayapman! BilimYo‘l ingliz tili darslarida buni audio vaziyatlar orqali mustahkamlaymiz. 🇬🇧',
-    },
-    {
-      q: 'Nega mening funksiyalar bo‘yicha bilim darajam 38% bo‘lib qoldi?',
-      a: 'Diagnostikada "Argument qiymati bo‘yicha funksiyani topish" savolida xato qayd etildi. Hech xavotir olmang! Men siz uchun aynan shu bo‘shliqni to‘ldiruvchi 3 qadamli maxsus dars va grafikli model tayyorlab qo‘ydim. Darsni boshlaymizmi? 📐',
-    },
-  ];
+  const handleSendQuestion = async (textToSend?: string, retry = false) => {
+    const q = (textToSend ?? inputQuestion).trim();
+    if (!q || busyRef.current) return;
 
-  const handleSendQuestion = (textToSend?: string) => {
-    const q = textToSend || inputQuestion;
-    if (!q.trim()) return;
-
-    const userMsg = {
-      role: 'user' as const,
-      text: q,
-      time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }),
-    };
-
-    setChatMessages((prev) => [...prev, userMsg]);
-    setInputQuestion('');
+    busyRef.current = true;
+    setChatError(null);
     setIsBotThinking(true);
 
-    setTimeout(() => {
-      const matchedSample = samplePrompts.find((p) => p.q === q);
-      const botResponse = matchedSample
-        ? matchedSample.a
-        : `Ajoyib savol! BilimYo‘l Smart Edu ushbu mavzu bo‘yicha maxsus pedagogik traektoriya ishlab chiqqan. Gemini 2.5 Flash tahlili bo‘yicha, "${q}" masalasi 3 ta asosiy qadam orqali tushuntiriladi. Jonli darsni sinab ko‘rish uchun "/demo" sahifasiga o‘tishingiz mumkin! 🚀`;
+    if (!retry) {
+      const userMsg: ChatMessageItem = {
+        role: 'user',
+        text: q,
+        time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }),
+      };
+      setChatMessages((prev) => [...prev, userMsg]);
+      setInputQuestion('');
+    }
 
+    if (abortControllerRef.current) {
+      cancelledControllersRef.current.add(abortControllerRef.current);
+      abortControllerRef.current.abort();
+    }
+    const controller = new AbortController();
+    abortControllerRef.current = controller;
+    const startedAt = Date.now();
+
+    try {
+      if (!tutorService.askTutor) {
+        throw new GeminiAIServiceError('tutor.unavailable');
+      }
+      const response = await tutorService.askTutor({
+        message: q,
+        language: 'uz',
+        signal: controller.signal,
+        timeoutMs: ASK_TIMEOUT_MS,
+      });
+      if (
+        !mountedRef.current ||
+        controller.signal.aborted ||
+        cancelledControllersRef.current.has(controller)
+      ) {
+        return;
+      }
+
+      setLastResponseMeta({
+        provider: response.provider,
+        model: response.model,
+        isFallback: response.isFallback,
+        isDeterministicFallback: response.isDeterministicFallback,
+        status: response.status,
+        latencyMs: response.latencyMs,
+        errorCategory: response.errorCategory,
+      });
       setChatMessages((prev) => [
         ...prev,
         {
           role: 'assistant',
-          text: botResponse,
+          text: response.answer,
           time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }),
         },
       ]);
+    } catch (err) {
+      const userCancelled = cancelledControllersRef.current.has(controller);
+      if (!mountedRef.current || userCancelled) return;
+      const isAbort =
+        controller.signal.aborted ||
+        (err instanceof Error && err.name === 'AbortError') ||
+        (err instanceof GeminiAIServiceError &&
+          err.messageKey === 'tutor.unavailable' &&
+          Date.now() - startedAt >= ASK_TIMEOUT_MS - 100);
+      const messageKey: MessageKey =
+        err instanceof GeminiAIServiceError ? err.messageKey : 'tutor.unavailable';
+      setChatError({
+        prompt: q,
+        messageKey,
+        isTimeout: isAbort,
+        isUnauthorized: messageKey === 'tutor.unauthorized',
+      });
+    } finally {
+      if (abortControllerRef.current === controller) {
+        abortControllerRef.current = null;
+        busyRef.current = false;
+        if (mountedRef.current) {
+          setIsBotThinking(false);
+        }
+      }
+    }
+  };
+
+  const handleCancelQuestion = () => {
+    const controller = abortControllerRef.current;
+    if (controller) {
+      cancelledControllersRef.current.add(controller);
+      controller.abort();
+      abortControllerRef.current = null;
+    }
+    busyRef.current = false;
+    if (mountedRef.current) {
       setIsBotThinking(false);
-    }, 700);
+    }
   };
 
   const triggerCelebration = () => {
@@ -136,15 +281,17 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
     }
   };
 
+  const providerStatusLabel = formatPitchProviderStatus(lastResponseMeta, isLocalDemoMode);
+
   return (
-    <div className="min-h-screen bg-[#10151f] text-slate-100 selection:bg-path selection:text-white relative overflow-hidden font-sans">
-      {/* 0. FIXED TOP SCROLL PROGRESS BAR (Glowing Laser Beam) */}
+    <div className="min-h-screen bg-pitch-bg text-slate-100 selection:bg-path selection:text-white relative overflow-x-clip font-sans">
+      {/* 0. FIXED TOP SCROLL PROGRESS BAR */}
       <motion.div
         style={{ scaleX }}
-        className="fixed top-0 left-0 right-0 h-1 bg-gradient-to-r from-path via-brand via-brand to-mint origin-left z-50 shadow-[0_0_16px_rgba(13,154,214,0.9)]"
+        className="fixed top-0 left-0 right-0 h-1 bg-path origin-left z-50 shadow-btn"
       />
 
-      {/* 0. DYNAMIC COSMIC BACKGROUND (Aurora Nebulas & Tech Grid) */}
+      {/* 0. DYNAMIC COSMIC BACKGROUND */}
       <div className="fixed inset-0 pointer-events-none overflow-hidden z-0">
         {/* Subtle Tech Dot Grid */}
         <div
@@ -155,8 +302,8 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
           }}
         />
 
-        {/* Floating Animated Ambient Glow Auroras */}
-        <div className="absolute -top-32 left-1/4 w-[600px] h-[600px] bg-path/12 rounded-full blur-[160px] animate-pulse" />
+        {/* Ambient surface accents */}
+        <div className="absolute -top-32 left-1/4 w-[600px] h-[600px] bg-path/12 rounded-full blur-[160px] motion-safe:animate-pulse motion-reduce:animate-none" />
         <div className="absolute top-1/3 -right-40 w-[650px] h-[650px] bg-brand/15 rounded-full blur-[180px]" />
         <div className="absolute top-2/3 -left-40 w-[550px] h-[550px] bg-mint/10 rounded-full blur-[170px]" />
         <div className="absolute -bottom-20 right-1/4 w-[600px] h-[600px] bg-brand/12 rounded-full blur-[180px]" />
@@ -164,92 +311,100 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
 
       <div className="relative z-10">
         {/* 1. TOP PITCH DAY 3.0 ANNOUNCEMENT BANNER */}
-        <div className="bg-gradient-to-r from-ink via-slate-950 to-ink border-b border-white/10 py-2 px-4 text-center text-white backdrop-blur-md">
+        <div className="bg-slate-950 border-b border-white/10 py-2 px-4 text-center text-slate-100">
           <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3 text-xs">
             <div className="flex items-center gap-2 mx-auto sm:mx-0">
-              <span className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full bg-path text-slate-950 font-black tracking-wide uppercase text-[10px] shadow-sm">
-                <Sparkles className="w-3 h-3 text-slate-950" /> PITCH DAY 3.0
+              <span className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full bg-pitch-cyan text-slate-950 font-black text-xs shadow-sm">
+                <Sparkles className="w-3 h-3 text-slate-950" aria-hidden="true" /> Pitch Day 3.0
               </span>
-              <span className="text-slate-300 font-medium hidden sm:inline">
-                AIFU • IT Park • Alibaba • Inno Technopark Saralash Bosqichi
+              <span className="text-slate-200 font-medium hidden sm:inline">
+                AIFU, IT Park, Alibaba va Inno Technopark Saralash Bosqichi
               </span>
             </div>
             <div className="flex items-center gap-2 mx-auto sm:mx-0">
-              <span className="text-mint font-bold flex items-center gap-1.5 text-[11px]">
-                <span className="w-2 h-2 rounded-full bg-mint animate-ping inline-block" />
+              <span className="text-emerald-300 font-bold flex items-center gap-1.5 text-xs">
                 1-Bosqich: Onlayn Saralash
               </span>
               <button
+                type="button"
                 onClick={() => {
                   triggerCelebration();
                   onNavigateDemo();
                 }}
-                className="text-path hover:text-path underline font-black cursor-pointer ml-1 text-[11px]"
+                className="text-pitch-cyan hover:text-white underline font-black cursor-pointer ml-1 text-xs inline-flex items-center gap-1 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-pitch-cyan"
               >
-                /demo sahifasi →
+                <span>Demo sahifasini ochish</span>
+                <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
               </button>
             </div>
           </div>
         </div>
 
-        {/* 2. STICKY TOP NAVIGATION BAR (Clean, responsive, NO horizontal scrollbars) */}
-        <div className="sticky top-0 z-40 bg-[#10151f]/90 backdrop-blur-2xl border-b border-white/10 px-4 sm:px-6 lg:px-8 py-3 shadow-2xl">
+        {/* 2. STICKY TOP NAVIGATION BAR (offset below preferences-bar) */}
+        <div className="sticky top-14 z-30 bg-pitch-bg/95 backdrop-blur-2xl border-b border-white/10 px-4 sm:px-6 lg:px-8 py-3 shadow-editorial">
           <div className="max-w-7xl mx-auto flex items-center justify-between gap-4">
             <div className="flex items-center gap-3 shrink-0">
               <BilimYolLogo size="sm" showSubtitle={false} variant="dark" />
-              <span className="hidden xl:inline-block text-[10px] font-mono font-bold text-path bg-path/70 border border-path/60 px-2 py-0.5 rounded-md">
-                PITCH DAY 3.0
+              <span className="hidden xl:inline-block text-xs font-semibold text-pitch-cyan bg-pitch-surface border border-pitch-cyan/40 px-2.5 py-0.5 rounded-md whitespace-nowrap">
+                Pitch Day 3.0
               </span>
             </div>
 
-            <nav className="hidden md:flex items-center gap-1 lg:gap-2 text-[12px] font-bold text-slate-300">
+            <nav className="hidden lg:flex items-center gap-1 xl:gap-2 text-xs font-bold text-slate-200">
               <button
+                type="button"
                 onClick={() => scrollToSection('problem-solution')}
-                className="px-3 py-1.5 rounded-xl hover:bg-white/10 hover:text-white transition-all cursor-pointer flex items-center gap-1.5"
+                className="px-3 py-1.5 rounded-xl hover:bg-white/10 hover:text-white transition-colors cursor-pointer flex items-center gap-1.5 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-pitch-cyan"
               >
-                <Flame className="w-3.5 h-3.5 text-coral" /> Muammo & Yechim
+                <Flame className="w-3.5 h-3.5 text-coral" aria-hidden="true" /> Muammo va Yechim
               </button>
               <button
+                type="button"
                 onClick={() => scrollToSection('team-section')}
-                className="px-3 py-1.5 rounded-xl hover:bg-white/10 hover:text-white transition-all cursor-pointer flex items-center gap-1.5"
+                className="px-3 py-1.5 rounded-xl hover:bg-white/10 hover:text-white transition-colors cursor-pointer flex items-center gap-1.5 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-pitch-cyan"
               >
-                <Users className="w-3.5 h-3.5 text-path" /> Jamoa
+                <Users className="w-3.5 h-3.5 text-pitch-cyan" aria-hidden="true" /> Jamoa
               </button>
               <button
+                type="button"
                 onClick={() => scrollToSection('milestones-section')}
-                className="px-3 py-1.5 rounded-xl hover:bg-white/10 hover:text-white transition-all cursor-pointer flex items-center gap-1.5"
+                className="px-3 py-1.5 rounded-xl hover:bg-white/10 hover:text-white transition-colors cursor-pointer flex items-center gap-1.5 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-pitch-cyan"
               >
-                <Target className="w-3.5 h-3.5 text-path" /> Milestones
+                <Target className="w-3.5 h-3.5 text-pitch-cyan" aria-hidden="true" /> Milestones
               </button>
               <button
+                type="button"
                 onClick={() => scrollToSection('monetization-section')}
-                className="px-3 py-1.5 rounded-xl hover:bg-white/10 hover:text-mint transition-all cursor-pointer flex items-center gap-1.5 text-mint"
+                className="px-3 py-1.5 rounded-xl hover:bg-white/10 hover:text-emerald-300 transition-colors cursor-pointer flex items-center gap-1.5 text-emerald-300 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-pitch-cyan"
               >
-                <DollarSign className="w-3.5 h-3.5" /> 59 900 so‘m
+                <DollarSign className="w-3.5 h-3.5" aria-hidden="true" /> 59 900 so‘m
               </button>
               <button
+                type="button"
                 onClick={() => scrollToSection('tech-architecture')}
-                className="hidden lg:flex px-3 py-1.5 rounded-xl hover:bg-white/10 hover:text-white transition-all cursor-pointer items-center gap-1.5"
+                className="hidden xl:flex px-3 py-1.5 rounded-xl hover:bg-white/10 hover:text-white transition-colors cursor-pointer items-center gap-1.5 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-pitch-cyan"
               >
-                <Terminal className="w-3.5 h-3.5 text-amber-400" /> Arxitektura
+                <Terminal className="w-3.5 h-3.5 text-amber-400" aria-hidden="true" /> Arxitektura
               </button>
               <button
+                type="button"
                 onClick={() => scrollToSection('ai-chatbot')}
-                className="hidden xl:flex px-3 py-1.5 rounded-xl hover:bg-white/10 hover:text-white transition-all cursor-pointer items-center gap-1.5"
+                className="hidden xl:flex px-3 py-1.5 rounded-xl hover:bg-white/10 hover:text-white transition-colors cursor-pointer items-center gap-1.5 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-pitch-cyan"
               >
-                <Sparkles className="w-3.5 h-3.5 text-path" /> AI Bot
+                <Sparkles className="w-3.5 h-3.5 text-pitch-cyan" aria-hidden="true" /> AI Bot
               </button>
             </nav>
 
             <div className="flex items-center gap-2 shrink-0">
               <button
+                type="button"
                 onClick={() => {
                   triggerCelebration();
                   onNavigateDemo();
                 }}
-                className="px-4 py-2 rounded-xl bg-gradient-to-r from-path to-brand hover:from-path hover:to-brand text-slate-950 font-black text-xs shadow-lg shadow-path/25 flex items-center gap-1.5 cursor-pointer transition-all hover:scale-105 active:scale-95"
+                className="px-4 py-2 rounded-xl bg-pitch-cyan hover:bg-pitch-cyan/90 text-slate-950 font-black text-xs shadow-btn flex items-center gap-1.5 whitespace-nowrap cursor-pointer transition-transform hover:scale-105 active:scale-95 focus-visible:outline-2 focus-visible:outline-pitch-cyan"
               >
-                <Play className="w-3.5 h-3.5 fill-current" /> Demo Video
+                <Play className="w-3.5 h-3.5 fill-current" aria-hidden="true" /> Demo Video
               </button>
             </div>
           </div>
@@ -263,58 +418,60 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
             transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
             className="space-y-6 max-w-4xl mx-auto"
           >
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-path/70 border border-path/40 text-path text-xs font-bold shadow-[0_0_20px_rgba(13,154,214,0.25)] backdrop-blur-md">
-              <Sparkles className="w-3.5 h-3.5 text-path animate-spin" style={{ animationDuration: '6s' }} />
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-pitch-surface border border-pitch-cyan/40 text-pitch-cyan text-xs font-bold shadow-editorial backdrop-blur-md">
+              <Sparkles className="w-3.5 h-3.5 text-pitch-cyan motion-safe:animate-spin motion-reduce:animate-none" style={{ animationDuration: '6s' }} aria-hidden="true" />
               <span>O‘zbekiston EdTech Bozorida 1-Raqamli AI Ta’lim Ekotizimi</span>
             </div>
 
-            <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight leading-[1.08] text-white">
+            <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight leading-[1.08] text-white min-w-0 break-words">
               BilimYo‘l Smart Edu
-              <span className="block mt-2 text-2xl sm:text-4xl lg:text-5xl font-extrabold bg-gradient-to-r from-path via-path to-mint bg-clip-text text-transparent">
-                Darslik emas — Shaxsiy Ta’lim Yo‘li
+              <span className="block mt-2 text-2xl sm:text-4xl lg:text-5xl font-extrabold text-pitch-cyan">
+                Darslik emas, Shaxsiy Ta’lim Yo‘li
               </span>
             </h1>
 
             <p className="text-base sm:text-xl text-slate-300 font-normal max-w-3xl mx-auto leading-relaxed">
-              Har bir o‘quvchi uchun <strong className="text-path font-bold">individual sun’iy intellekt repetitori</strong>, bilim bo‘shliqlarini aniqlaydigan adaptiv diagnostika va avtomatik tuziluvchi darslar oqimi.
+              Har bir o‘quvchi uchun <strong className="text-pitch-cyan font-bold">individual sun’iy intellekt repetitori</strong>, bilim bo‘shliqlarini aniqlaydigan adaptiv diagnostika va avtomatik tuziluvchi darslar oqimi.
             </p>
 
             {/* CTAs */}
             <div className="flex flex-wrap items-center justify-center gap-4 pt-4">
               <button
+                type="button"
                 onClick={() => {
                   triggerCelebration();
                   onNavigateDemo();
                 }}
-                className="px-8 py-4 rounded-2xl bg-gradient-to-r from-path via-brand to-brand hover:from-path hover:to-brand text-slate-950 font-black text-base shadow-[0_0_30px_rgba(13,154,214,0.4)] flex items-center gap-3 cursor-pointer transition-all transform hover:-translate-y-0.5 active:scale-[0.98]"
+                className="px-8 py-4 rounded-2xl bg-pitch-cyan hover:bg-pitch-cyan/90 text-slate-950 font-black text-base shadow-btn flex items-center gap-3 cursor-pointer transition-transform hover:-translate-y-0.5 active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-pitch-cyan"
               >
-                <Play className="w-5 h-5 fill-current text-slate-950" />
+                <Play className="w-5 h-5 fill-current text-slate-950" aria-hidden="true" />
                 <span className="text-slate-950 font-black">Demo Sahifasini Ko‘rish (/demo)</span>
               </button>
 
               <button
+                type="button"
                 onClick={() => {
                   triggerCelebration();
                   onNavigateApp();
                 }}
-                className="px-8 py-4 rounded-2xl bg-slate-900/90 hover:bg-slate-800 text-white font-bold text-base border-2 border-white/20 hover:border-path shadow-xl backdrop-blur-md flex items-center gap-2.5 transition-all transform hover:-translate-y-0.5 active:scale-[0.98] cursor-pointer"
+                className="px-8 py-4 rounded-2xl bg-slate-900/90 hover:bg-slate-800 text-white font-bold text-base border-2 border-white/20 hover:border-pitch-cyan shadow-editorial backdrop-blur-md flex items-center gap-2.5 transition-colors transform hover:-translate-y-0.5 active:scale-[0.98] cursor-pointer focus-visible:outline-2 focus-visible:outline-pitch-cyan"
               >
-                <Zap className="w-5 h-5 text-amber-400 fill-amber-400/30" />
+                <Zap className="w-5 h-5 text-amber-400 fill-amber-400/30" aria-hidden="true" />
                 <span className="text-white font-bold">Jonli Prototipni Ishga Tushirish</span>
               </button>
             </div>
 
-            {/* Quick Metrics Bar (Futuristic HUD Counters) */}
+            {/* Quick Metrics Bar */}
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-12 max-w-5xl mx-auto">
               <motion.div
                 whileHover={{ y: -4, scale: 1.02 }}
-                className="p-5 rounded-2xl bg-white/[0.04] border border-path/30 backdrop-blur-xl shadow-[0_0_25px_rgba(13,154,214,0.1)] text-left group"
+                className="p-5 rounded-2xl bg-white/[0.04] border border-pitch-cyan/30 backdrop-blur-xl shadow-editorial text-left group"
               >
-                <div className="text-xs font-mono font-bold text-path flex items-center justify-between">
-                  <span>BOZOR AUDITORIYASI</span>
-                  <Users className="w-3.5 h-3.5 text-path" />
+                <div className="text-xs font-bold text-pitch-cyan flex items-center justify-between">
+                  <span>Bozor auditoriyasi</span>
+                  <Users className="w-3.5 h-3.5 text-pitch-cyan" aria-hidden="true" />
                 </div>
-                <div className="text-2xl sm:text-3xl font-black text-white mt-1 group-hover:text-path transition-colors">
+                <div className="text-2xl sm:text-3xl font-black text-white mt-1 group-hover:text-pitch-cyan transition-colors">
                   6 870 545
                 </div>
                 <div className="text-xs text-slate-400 mt-1 font-medium">2025-yilda umumta’lim o‘quvchilari (+9,3%)</div>
@@ -322,27 +479,27 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
 
               <motion.div
                 whileHover={{ y: -4, scale: 1.02 }}
-                className="p-5 rounded-2xl bg-white/[0.04] border border-mint/30 backdrop-blur-xl shadow-[0_0_25px_rgba(6,150,105,0.1)] text-left group"
+                className="p-5 rounded-2xl bg-white/[0.04] border border-mint/30 backdrop-blur-xl shadow-editorial text-left group"
               >
-                <div className="text-xs font-mono font-bold text-mint flex items-center justify-between">
-                  <span>ADAPTIV SIKL</span>
-                  <CheckCircle2 className="w-3.5 h-3.5 text-mint" />
+                <div className="text-xs font-bold text-emerald-300 flex items-center justify-between">
+                  <span>Adaptiv sikl</span>
+                  <CheckCircle2 className="w-3.5 h-3.5 text-emerald-300" aria-hidden="true" />
                 </div>
-                <div className="text-2xl sm:text-3xl font-black text-white mt-1 group-hover:text-mint transition-colors">
+                <div className="text-2xl sm:text-3xl font-black text-white mt-1 group-hover:text-emerald-300 transition-colors">
                   5 Bosqich
                 </div>
-                <div className="text-xs text-slate-400 mt-1 font-medium">Diagnostika → Bo‘shliq → Yo‘l → Mashq → Progress</div>
+                <div className="text-xs text-slate-400 mt-1 font-medium">Diagnostika, Bo‘shliq, Yo‘l, Mashq, Progress</div>
               </motion.div>
 
               <motion.div
                 whileHover={{ y: -4, scale: 1.02 }}
-                className="p-5 rounded-2xl bg-white/[0.04] border border-brand/30 backdrop-blur-xl shadow-[0_0_25px_rgba(53,80,214,0.1)] text-left group"
+                className="p-5 rounded-2xl bg-white/[0.04] border border-brand/30 backdrop-blur-xl shadow-editorial text-left group"
               >
-                <div className="text-xs font-mono font-bold text-path flex items-center justify-between">
-                  <span>EXPLAINABLE AI</span>
-                  <Clock className="w-3.5 h-3.5 text-path" />
+                <div className="text-xs font-bold text-pitch-cyan flex items-center justify-between">
+                  <span>Explainable AI</span>
+                  <Clock className="w-3.5 h-3.5 text-pitch-cyan" aria-hidden="true" />
                 </div>
-                <div className="text-2xl sm:text-3xl font-black text-white mt-1 group-hover:text-path transition-colors">
+                <div className="text-2xl sm:text-3xl font-black text-white mt-1 group-hover:text-pitch-cyan transition-colors">
                   6 Mezon
                 </div>
                 <div className="text-xs text-slate-400 mt-1 font-medium">Maqsad, Profil, Daraja, Xato, Tezlik, Vaqt</div>
@@ -350,22 +507,22 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
 
               <motion.div
                 whileHover={{ y: -4, scale: 1.02 }}
-                className="p-5 rounded-2xl bg-white/[0.04] border border-brand/30 backdrop-blur-xl shadow-[0_0_25px_rgba(53,80,214,0.1)] text-left group"
+                className="p-5 rounded-2xl bg-white/[0.04] border border-brand/30 backdrop-blur-xl shadow-editorial text-left group"
               >
-                <div className="text-xs font-mono font-bold text-path flex items-center justify-between">
-                  <span>TAYYORLIK</span>
-                  <Award className="w-3.5 h-3.5 text-path" />
+                <div className="text-xs font-bold text-pitch-cyan flex items-center justify-between">
+                  <span>Tayyorlik</span>
+                  <Award className="w-3.5 h-3.5 text-pitch-cyan" aria-hidden="true" />
                 </div>
-                <div className="text-3xl sm:text-4xl font-black text-white mt-1 group-hover:text-path transition-colors">
+                <div className="text-3xl sm:text-4xl font-black text-white mt-1 group-hover:text-pitch-cyan transition-colors">
                   MVP
                 </div>
-                <div className="text-xs text-slate-400 mt-1 font-medium">React 19 & Flutter Mobile Ishlaydi</div>
+                <div className="text-xs text-slate-400 mt-1 font-medium">React 19 va Flutter Mobile ishlaydi</div>
               </motion.div>
             </div>
           </motion.div>
         </section>
 
-        {/* 4. SECTION 1: MUAMMO (SLIDE 01) → YANGILIK & YECHIM (SLIDE 02) */}
+        {/* 4. SECTION 1: MUAMMO (SLIDE 01) & YECHIM (SLIDE 02) */}
         <section id="problem-solution" className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto relative">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -374,11 +531,8 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
             transition={{ duration: 0.6 }}
             className="text-center max-w-3xl mx-auto mb-16"
           >
-            <span className="text-path bg-path/80 px-3.5 py-1 rounded-full border border-path/30 text-xs font-mono font-bold tracking-widest uppercase shadow-[0_0_15px_rgba(13,154,214,0.2)]">
-              01 TA’LIMDA EHTIYOJ • 02 ADAPTIV TA’LIM SIKLI
-            </span>
-            <h2 className="text-3xl sm:text-5xl font-black text-white mt-3 tracking-tight">
-              AI chatbot emas — Adaptiv ta’lim sikli
+            <h2 className="text-3xl sm:text-5xl font-black text-white mt-3 tracking-tight min-w-0 break-words">
+              01 Ta’limda ehtiyoj va 02 Adaptiv ta’lim sikli
             </h2>
             <p className="text-slate-300 text-sm sm:text-base mt-3 max-w-2xl mx-auto">
               Ta’lim bor, lekin har bir o‘quvchi uchun moslashtirilgan yo‘l yetishmaydi. Bir sinfda tayyorgarlik, tezlik va bilim bo‘shliqlari turlicha.
@@ -393,10 +547,8 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true, margin: '-60px' }}
               transition={{ duration: 0.6 }}
-              className="p-8 sm:p-10 rounded-3xl bg-gradient-to-b from-coral/35 via-slate-900/90 to-slate-950 border border-coral/30 backdrop-blur-2xl shadow-[0_0_50px_rgba(220,40,40,0.12)] relative overflow-hidden flex flex-col justify-between group"
+              className="p-8 sm:p-10 rounded-3xl bg-slate-900/95 border border-coral/30 backdrop-blur-2xl shadow-editorial relative overflow-hidden flex flex-col justify-between group"
             >
-              <div className="absolute top-0 right-0 w-44 h-44 bg-coral/10 rounded-full blur-3xl pointer-events-none" />
-
               <div className="space-y-5">
                 <div className="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-coral/20">
                   <div className="flex items-center gap-3">
@@ -404,31 +556,31 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                       01
                     </div>
                     <div>
-                      <h3 className="text-xl sm:text-2xl font-black text-white">Ta’limda ehtiyoj — har bir o‘quvchiga mos yo‘l</h3>
+                      <h3 className="text-xl sm:text-2xl font-black text-white">Ta’limda ehtiyoj: har bir o‘quvchiga mos yo‘l</h3>
                       <p className="text-xs text-coral mt-0.5">Bir sinfda tayyorgarlik, tezlik va bilim bo‘shliqlari turlicha</p>
                     </div>
                   </div>
-                  <span className="text-[10px] font-mono font-bold px-2.5 py-1 rounded-full bg-coral/15 text-coral border border-coral/30">
-                    DOLZARBLIK · 20 BALL
+                  <span className="text-xs font-bold px-2.5 py-1 rounded-full bg-coral/15 text-coral border border-coral/30">
+                    Dolzarblik: 20 ball
                   </span>
                 </div>
 
                 {/* Official Stats Block from Slide 01 */}
                 <div className="grid grid-cols-2 gap-3 p-4 rounded-2xl bg-white/[0.04] border border-white/10">
                   <div>
-                    <div className="text-2xl sm:text-3xl font-black text-path">6 870 545</div>
+                    <div className="text-2xl sm:text-3xl font-black text-pitch-cyan">6 870 545</div>
                     <div className="text-[11px] text-slate-300 mt-0.5">2025-yilda umumta’lim o‘quvchilari</div>
                   </div>
                   <div className="border-l border-white/10 pl-4">
-                    <div className="text-2xl sm:text-3xl font-black text-mint">+9,3%</div>
-                    <div className="text-[11px] text-slate-300 mt-0.5">2020–2025 o‘sish</div>
+                    <div className="text-2xl sm:text-3xl font-black text-emerald-300">+9,3%</div>
+                    <div className="text-[11px] text-slate-300 mt-0.5">2020-2025 o‘sish</div>
                   </div>
                 </div>
 
                 <div className="space-y-3.5">
                   <motion.div
                     whileHover={{ x: 6 }}
-                    className="p-4 sm:p-5 rounded-2xl bg-white/[0.03] border border-coral/20 hover:border-coral/50 hover:bg-coral/20 transition-all"
+                    className="p-4 sm:p-5 rounded-2xl bg-white/[0.03] border border-coral/20 hover:border-coral/50 hover:bg-coral/20 transition-colors"
                   >
                     <div className="flex items-center gap-2.5 mb-1">
                       <span className="w-6 h-6 rounded-lg bg-coral/20 text-coral font-mono font-black text-xs flex items-center justify-center border border-coral/30">
@@ -443,7 +595,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
 
                   <motion.div
                     whileHover={{ x: 6 }}
-                    className="p-4 sm:p-5 rounded-2xl bg-white/[0.03] border border-coral/20 hover:border-coral/50 hover:bg-coral/20 transition-all"
+                    className="p-4 sm:p-5 rounded-2xl bg-white/[0.03] border border-coral/20 hover:border-coral/50 hover:bg-coral/20 transition-colors"
                   >
                     <div className="flex items-center gap-2.5 mb-1">
                       <span className="w-6 h-6 rounded-lg bg-coral/20 text-coral font-mono font-black text-xs flex items-center justify-center border border-coral/30">
@@ -458,7 +610,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
 
                   <motion.div
                     whileHover={{ x: 6 }}
-                    className="p-4 sm:p-5 rounded-2xl bg-white/[0.03] border border-coral/20 hover:border-coral/50 hover:bg-coral/20 transition-all"
+                    className="p-4 sm:p-5 rounded-2xl bg-white/[0.03] border border-coral/20 hover:border-coral/50 hover:bg-coral/20 transition-colors"
                   >
                     <div className="flex items-center gap-2.5 mb-1">
                       <span className="w-6 h-6 rounded-lg bg-coral/20 text-coral font-mono font-black text-xs flex items-center justify-center border border-coral/30">
@@ -473,9 +625,9 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                 </div>
               </div>
 
-              <div className="mt-6 pt-4 border-t border-coral/20 flex items-center justify-between text-[11px] text-coral font-mono">
-                <span>Natija: Past o‘zlashtirish & Motivatsiya yo‘qolishi</span>
-                <span className="font-bold">An’anaviy Statik Model</span>
+              <div className="mt-6 pt-4 border-t border-coral/20 flex items-center justify-between text-xs text-coral">
+                <span>Natija: past o‘zlashtirish va motivatsiya yo‘qolishi</span>
+                <span className="font-bold">An’anaviy statik model</span>
               </div>
             </motion.div>
 
@@ -485,32 +637,31 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true, margin: '-60px' }}
               transition={{ duration: 0.6 }}
-              className="p-8 sm:p-10 rounded-3xl bg-gradient-to-b from-path/40 via-slate-900/90 to-slate-950 border-2 border-path/40 backdrop-blur-2xl shadow-[0_0_60px_rgba(13,154,214,0.2)] relative overflow-hidden flex flex-col justify-between group"
+              className="p-8 sm:p-10 rounded-3xl bg-slate-900/95 border-2 border-pitch-cyan/40 backdrop-blur-2xl shadow-paper relative overflow-hidden flex flex-col justify-between group"
             >
-              <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-path to-transparent shadow-[0_0_20px_#0d9ad6]" />
-              <div className="absolute top-0 right-0 w-44 h-44 bg-path/15 rounded-full blur-3xl pointer-events-none" />
+              <div className="absolute top-0 left-0 right-0 h-[2px] bg-pitch-cyan" />
 
               <div className="space-y-5">
-                <div className="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-path/25">
+                <div className="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-pitch-cyan/25">
                   <div className="flex items-center gap-3">
-                    <div className="w-11 h-11 rounded-2xl bg-path/20 border border-path/50 text-path flex items-center justify-center font-black text-lg">
+                    <div className="w-11 h-11 rounded-2xl bg-pitch-cyan/20 border border-pitch-cyan/50 text-pitch-cyan flex items-center justify-center font-black text-lg">
                       02
                     </div>
                     <div>
-                      <h3 className="text-xl sm:text-2xl font-black text-white">Yangilik — AI chatbot emas, adaptiv ta’lim sikli</h3>
-                      <p className="text-xs text-path mt-0.5">Diagnostik baholash + mastery learning + formative feedback</p>
+                      <h3 className="text-xl sm:text-2xl font-black text-white">Yangilik: AI chatbot emas, adaptiv ta’lim sikli</h3>
+                      <p className="text-xs text-pitch-cyan mt-0.5">Diagnostik baholash, mastery learning va formative feedback</p>
                     </div>
                   </div>
-                  <span className="text-[10px] font-mono font-bold px-2.5 py-1 rounded-full bg-path/15 text-path border border-path/30">
-                    INNOVATSION YANGILIK · 20 BALL
+                  <span className="text-xs font-bold px-2.5 py-1 rounded-full bg-pitch-cyan/15 text-pitch-cyan border border-pitch-cyan/30">
+                    Innovatsion yangilik: 20 ball
                   </span>
                 </div>
 
                 {/* Amaliy yangilik & Innovatsion qiymat */}
-                <div className="p-4 rounded-2xl bg-white/[0.04] border border-path/25 space-y-1.5">
-                  <div className="text-[11px] font-mono font-bold text-mint uppercase">Innovatsion qiymat</div>
+                <div className="p-4 rounded-2xl bg-white/[0.04] border border-pitch-cyan/25 space-y-1.5">
+                  <div className="text-xs font-bold text-emerald-300">Innovatsion qiymat</div>
                   <p className="text-xs sm:text-sm font-bold text-white">
-                    Lokal ta’lim kontenti + o‘quvchi profili + natijaga qarab qayta tavsiya.
+                    Lokal ta’lim kontenti, o‘quvchi profili va natijaga qarab qayta tavsiya.
                   </p>
                   <p className="text-[11px] text-slate-300">
                     Bu jarayon bitta savolga javob berish bilan tugamaydi; o‘quvchi natijasi keyingi tavsiyaga bevosita ta’sir qiladi va sikl samaradorligi o‘lchanadi.
@@ -519,7 +670,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
 
                 {/* 5 Connected Steps Visualization */}
                 <div className="space-y-2.5">
-                  <div className="text-[11px] font-mono font-bold text-slate-400 uppercase tracking-wider">
+                  <div className="text-xs font-bold text-slate-400">
                     Bir-biriga ulangan 5 bosqich
                   </div>
                   <div className="grid grid-cols-1 sm:grid-cols-5 gap-2">
@@ -542,15 +693,15 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                 </div>
               </div>
 
-              <div className="mt-6 pt-4 border-t border-path/25 flex items-center justify-between text-[11px] text-path font-mono">
+              <div className="mt-6 pt-4 border-t border-pitch-cyan/25 flex items-center justify-between text-xs text-pitch-cyan">
                 <span className="font-bold">Sikl har bir yangi natijadan so‘ng yangilanadi</span>
-                <span className="font-bold text-mint">Explainable AI</span>
+                <span className="font-bold text-emerald-300">Explainable AI</span>
               </div>
             </motion.div>
           </div>
         </section>
 
-        {/* 5. SECTION 2: JAMOA (AXION TEAM — 3 ASOSIY USTUN) */}
+        {/* 5. SECTION 2: JAMOA (AXION TEAM: 3 ASOSIY USTUN) */}
         <section id="team-section" className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10 relative">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -559,11 +710,8 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
             transition={{ duration: 0.6 }}
             className="text-center max-w-3xl mx-auto mb-16"
           >
-            <span className="text-path bg-ink/80 px-3.5 py-1 rounded-full border border-brand/30 text-xs font-mono font-bold tracking-widest uppercase shadow-[0_0_15px_rgba(53,80,214,0.2)]">
-              2. ASOSIY BOSQICH • AXION JAMOA
-            </span>
-            <h2 className="text-3xl sm:text-5xl font-black text-white mt-3 tracking-tight">
-              Bizning Jamoa — 3 Ta Asosiy Ustun
+            <h2 className="text-3xl sm:text-5xl font-black text-white mt-3 tracking-tight min-w-0 break-words">
+              Axion Jamoa: 3 Ta Asosiy Ustun
             </h2>
             <p className="text-slate-300 text-sm sm:text-base mt-3">
               Texnologik arxitektura, biznes o‘sish strategiyasi va pedagogik metodologiyani yagona maqsad atrofida birlashtirgan asoschilar jamoasi.
@@ -574,42 +722,41 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
             {/* Member 1: Founder & Lead Developer */}
             <motion.div
               whileHover={{ y: -8, scale: 1.02 }}
-              className="p-7 sm:p-8 rounded-3xl bg-slate-900/80 border-2 border-path/40 backdrop-blur-xl shadow-[0_0_40px_rgba(13,154,214,0.15)] flex flex-col justify-between group relative overflow-hidden"
+              className="p-7 sm:p-8 rounded-3xl bg-slate-900/80 border-2 border-path/40 backdrop-blur-xl shadow-editorial flex flex-col justify-between group relative overflow-hidden"
             >
-              <div className="absolute top-0 right-0 w-36 h-36 bg-path/10 rounded-full blur-2xl pointer-events-none" />
               <div>
                 <div className="flex items-center gap-4 mb-5">
                   <div className="relative">
                     <img
                       src="/images/team/oktam_pirimov.jpg"
                       alt="Pirimov O‘ktam"
-                      className="w-20 h-20 rounded-2xl object-cover ring-2 ring-path shadow-lg"
+                      className="w-20 h-20 rounded-2xl object-cover ring-2 ring-pitch-cyan shadow-lg"
                     />
-                    <span className="absolute -bottom-2 -right-2 px-2 py-0.5 rounded-full bg-path text-slate-950 text-[10px] font-black uppercase tracking-wider shadow-sm">
-                      👑 Lead
+                    <span className="absolute -bottom-2 -right-2 px-2 py-0.5 rounded-full bg-pitch-cyan text-slate-950 text-xs font-black shadow-sm inline-flex items-center gap-1">
+                      <Crown className="w-3 h-3" aria-hidden="true" /> Lead
                     </span>
                   </div>
                   <div>
-                    <h3 className="text-xl font-bold text-white group-hover:text-path transition-colors">
+                    <h3 className="text-xl font-bold text-white group-hover:text-pitch-cyan transition-colors">
                       Pirimov O‘ktam
                     </h3>
-                    <p className="text-xs text-path font-bold mt-0.5">Founder & Lead Developer</p>
-                    <span className="inline-block mt-1 text-[11px] text-slate-400">Arxitektura & Muhandislik</span>
+                    <p className="text-xs text-pitch-cyan font-bold mt-0.5">Founder & Lead Developer</p>
+                    <span className="inline-block mt-1 text-xs text-slate-400">Arxitektura va Muhandislik</span>
                   </div>
                 </div>
 
                 <p className="text-xs text-slate-300 leading-relaxed">
-                  BilimYo‘l ekotizimining asoschisi va bosh arxitektori. Web va Mobile ilovalar (React 19, Flutter), server-side anti-cheat scoring (PostgreSQL RPC) hamda Gemini AI (Yo‘lchi) Edge integratsiyasini to‘liq kod darajasida noldan yaratgan.
+                  BilimYo‘l ekotizimining asoschisi va bosh arxitektori. Web va Mobile ilovalar (React 19, Flutter), server-side anti-cheat scoring (PostgreSQL RPC) hamda Yo‘lchi AI Edge integratsiyasini to‘liq kod darajasida noldan yaratgan.
                 </p>
 
                 <div className="mt-5 pt-4 border-t border-white/10 space-y-2">
-                  <div className="text-[11px] text-slate-400 font-bold uppercase tracking-wider">Asosiy Ko‘nikmalar:</div>
-                  <div className="flex flex-wrap gap-1.5 text-[10px]">
-                    <span className="px-2.5 py-1 rounded-lg bg-path/80 text-path border border-path font-semibold">Tizim Arxitekturasi</span>
+                  <div className="text-xs text-slate-400 font-bold">Asosiy ko‘nikmalar:</div>
+                  <div className="flex flex-wrap gap-1.5 text-xs">
+                    <span className="px-2.5 py-1 rounded-lg bg-pitch-cyan/15 text-pitch-cyan border border-pitch-cyan/40 font-semibold">Tizim Arxitekturasi</span>
                     <span className="px-2.5 py-1 rounded-lg bg-slate-800 text-slate-300 border border-slate-700">React 19 & TypeScript</span>
                     <span className="px-2.5 py-1 rounded-lg bg-slate-800 text-slate-300 border border-slate-700">Flutter 3.x (Mobile)</span>
                     <span className="px-2.5 py-1 rounded-lg bg-slate-800 text-slate-300 border border-slate-700">PostgreSQL RPC & RLS</span>
-                    <span className="px-2.5 py-1 rounded-lg bg-slate-800 text-slate-300 border border-slate-700">Gemini AI / Deno Edge</span>
+                    <span className="px-2.5 py-1 rounded-lg bg-slate-800 text-slate-300 border border-slate-700">Yo‘lchi AI / Deno Edge</span>
                   </div>
                 </div>
               </div>
@@ -620,21 +767,21 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                     href="https://github.com/pirimovuktam"
                     target="_blank"
                     rel="noreferrer"
-                    className="text-slate-300 hover:text-white flex items-center gap-1 font-bold transition-colors"
+                    className="text-slate-300 hover:text-white flex items-center gap-1 font-bold transition-colors focus-visible:outline-2 focus-visible:outline-path"
                   >
-                    <ExternalLink className="w-3.5 h-3.5" /> GitHub
+                    <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" /> GitHub
                   </a>
                   <a
                     href="https://t.me/pirimovuktam"
                     target="_blank"
                     rel="noreferrer"
-                    className="text-path hover:underline flex items-center gap-1 font-bold"
+                    className="text-pitch-cyan hover:underline flex items-center gap-1 font-bold focus-visible:outline-2 focus-visible:outline-pitch-cyan"
                   >
-                    <MessageSquare className="w-3.5 h-3.5" /> Telegram
+                    <MessageSquare className="w-3.5 h-3.5" aria-hidden="true" /> Telegram
                   </a>
                 </div>
-                <span className="text-[10px] text-mint font-mono font-bold bg-mint/80 px-2 py-0.5 rounded-md border border-mint">
-                  Web, Mobile & SQL Tests
+                <span className="text-xs text-mint font-bold bg-mint/15 px-2 py-0.5 rounded-md border border-mint/40">
+                  Web, Mobile va SQL Tests
                 </span>
               </div>
             </motion.div>
@@ -642,9 +789,8 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
             {/* Member 2: Business & Growth Lead */}
             <motion.div
               whileHover={{ y: -8, scale: 1.02 }}
-              className="p-7 sm:p-8 rounded-3xl bg-slate-900/80 border-2 border-brand/40 backdrop-blur-xl shadow-[0_0_40px_rgba(53,80,214,0.15)] flex flex-col justify-between group relative overflow-hidden"
+              className="p-7 sm:p-8 rounded-3xl bg-slate-900/80 border-2 border-brand/40 backdrop-blur-xl shadow-editorial flex flex-col justify-between group relative overflow-hidden"
             >
-              <div className="absolute top-0 right-0 w-36 h-36 bg-brand/10 rounded-full blur-2xl pointer-events-none" />
               <div>
                 <div className="flex items-center gap-4 mb-5">
                   <div className="relative">
@@ -653,16 +799,16 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                       alt="Abdurauf Normuminov"
                       className="w-20 h-20 rounded-2xl object-cover ring-2 ring-path shadow-lg"
                     />
-                    <span className="absolute -bottom-2 -right-2 px-2 py-0.5 rounded-full bg-brand text-white text-[10px] font-black uppercase tracking-wider shadow-sm">
-                      🚀 Growth
+                    <span className="absolute -bottom-2 -right-2 px-2 py-0.5 rounded-full bg-brand text-white text-xs font-black shadow-sm inline-flex items-center gap-1">
+                      <Rocket className="w-3 h-3" aria-hidden="true" /> Growth
                     </span>
                   </div>
                   <div>
-                    <h3 className="text-xl font-bold text-white group-hover:text-path transition-colors">
+                    <h3 className="text-xl font-bold text-white group-hover:text-pitch-cyan transition-colors">
                       Abdurauf Normuminov
                     </h3>
-                    <p className="text-xs text-path font-bold mt-0.5">Business & Growth Lead</p>
-                    <span className="inline-block mt-1 text-[11px] text-slate-400">Bozor & Hamkorliklar</span>
+                    <p className="text-xs text-pitch-cyan font-bold mt-0.5">Business & Growth Lead</p>
+                    <span className="inline-block mt-1 text-xs text-slate-400">Bozor va Hamkorliklar</span>
                   </div>
                 </div>
 
@@ -671,9 +817,9 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                 </p>
 
                 <div className="mt-5 pt-4 border-t border-white/10 space-y-2">
-                  <div className="text-[11px] text-slate-400 font-bold uppercase tracking-wider">Asosiy Ko‘nikmalar:</div>
-                  <div className="flex flex-wrap gap-1.5 text-[10px]">
-                    <span className="px-2.5 py-1 rounded-lg bg-ink/80 text-path border border-brand-dark font-semibold">EdTech GTM Strategiyasi</span>
+                  <div className="text-xs text-slate-400 font-bold">Asosiy ko‘nikmalar:</div>
+                  <div className="flex flex-wrap gap-1.5 text-xs">
+                    <span className="px-2.5 py-1 rounded-lg bg-pitch-surface text-pitch-cyan border border-pitch-cyan/40 font-semibold">EdTech GTM Strategiyasi</span>
                     <span className="px-2.5 py-1 rounded-lg bg-slate-800 text-slate-300 border border-slate-700">B2B Maktablar Hamkorligi</span>
                     <span className="px-2.5 py-1 rounded-lg bg-slate-800 text-slate-300 border border-slate-700">Unit Economics & Monetizatsiya</span>
                     <span className="px-2.5 py-1 rounded-lg bg-slate-800 text-slate-300 border border-slate-700">Marketing Funnels</span>
@@ -683,12 +829,12 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
               </div>
 
               <div className="mt-6 flex items-center justify-between pt-4 border-t border-white/10 text-xs">
-                <div className="flex items-center gap-2 text-path font-bold">
-                  <TrendingUp className="w-3.5 h-3.5" />
+                <div className="flex items-center gap-2 text-pitch-cyan font-bold">
+                  <TrendingUp className="w-3.5 h-3.5" aria-hidden="true" />
                   <span>EdTech Growth Strategy</span>
                 </div>
-                <span className="text-[10px] text-path font-mono font-bold bg-ink/80 px-2 py-0.5 rounded-md border border-brand-dark">
-                  B2B & B2C Focus
+                <span className="text-xs text-pitch-cyan font-bold bg-pitch-surface px-2 py-0.5 rounded-md border border-pitch-cyan/40">
+                  B2B va B2C Focus
                 </span>
               </div>
             </motion.div>
@@ -696,9 +842,8 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
             {/* Member 3: Education & Product Lead */}
             <motion.div
               whileHover={{ y: -8, scale: 1.02 }}
-              className="p-7 sm:p-8 rounded-3xl bg-slate-900/80 border-2 border-mint/40 backdrop-blur-xl shadow-[0_0_40px_rgba(6,150,105,0.15)] flex flex-col justify-between group relative overflow-hidden"
+              className="p-7 sm:p-8 rounded-3xl bg-slate-900/80 border-2 border-mint/40 backdrop-blur-xl shadow-editorial flex flex-col justify-between group relative overflow-hidden"
             >
-              <div className="absolute top-0 right-0 w-36 h-36 bg-mint/10 rounded-full blur-2xl pointer-events-none" />
               <div>
                 <div className="flex items-center gap-4 mb-5">
                   <div className="relative">
@@ -707,8 +852,8 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                       alt="Hamdamova Dildora"
                       className="w-20 h-20 rounded-2xl object-cover ring-2 ring-mint shadow-lg"
                     />
-                    <span className="absolute -bottom-2 -right-2 px-2 py-0.5 rounded-full bg-mint text-white text-[10px] font-black uppercase tracking-wider shadow-sm">
-                      🎓 EdLead
+                    <span className="absolute -bottom-2 -right-2 px-2 py-0.5 rounded-full bg-emerald-400 text-slate-950 text-xs font-black shadow-sm inline-flex items-center gap-1">
+                      <GraduationCap className="w-3 h-3" aria-hidden="true" /> EdLead
                     </span>
                   </div>
                   <div>
@@ -716,7 +861,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                       Hamdamova Dildora
                     </h3>
                     <p className="text-xs text-mint font-bold mt-0.5">Education & Product Lead</p>
-                    <span className="inline-block mt-1 text-[11px] text-slate-400">Pedagogika & Mahsulot</span>
+                    <span className="inline-block mt-1 text-xs text-slate-400">Pedagogika va Mahsulot</span>
                   </div>
                 </div>
 
@@ -725,9 +870,9 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                 </p>
 
                 <div className="mt-5 pt-4 border-t border-white/10 space-y-2">
-                  <div className="text-[11px] text-slate-400 font-bold uppercase tracking-wider">Asosiy Ko‘nikmalar:</div>
-                  <div className="flex flex-wrap gap-1.5 text-[10px]">
-                    <span className="px-2.5 py-1 rounded-lg bg-mint/80 text-mint border border-mint font-semibold">Adaptiv Kurikulum</span>
+                  <div className="text-xs text-slate-400 font-bold">Asosiy ko‘nikmalar:</div>
+                  <div className="flex flex-wrap gap-1.5 text-xs">
+                    <span className="px-2.5 py-1 rounded-lg bg-mint/20 text-mint border border-mint/40 font-semibold">Adaptiv Kurikulum</span>
                     <span className="px-2.5 py-1 rounded-lg bg-slate-800 text-slate-300 border border-slate-700">Bloom Taksonomiyasi</span>
                     <span className="px-2.5 py-1 rounded-lg bg-slate-800 text-slate-300 border border-slate-700">Diagnostik Metodika</span>
                     <span className="px-2.5 py-1 rounded-lg bg-slate-800 text-slate-300 border border-slate-700">O‘quvchi UX & Psixologiyasi</span>
@@ -738,10 +883,10 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
 
               <div className="mt-6 flex items-center justify-between pt-4 border-t border-white/10 text-xs">
                 <div className="flex items-center gap-2 text-mint font-bold">
-                  <Brain className="w-3.5 h-3.5" />
+                  <Brain className="w-3.5 h-3.5" aria-hidden="true" />
                   <span>Pedagogical Standards</span>
                 </div>
-                <span className="text-[10px] text-mint font-mono font-bold bg-mint/80 px-2 py-0.5 rounded-md border border-mint">
+                <span className="text-xs text-mint font-bold bg-mint/15 px-2 py-0.5 rounded-md border border-mint/40">
                   100% Moslik
                 </span>
               </div>
@@ -750,9 +895,9 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
 
           {/* Technology Stack Carousel */}
           <div className="mt-12 p-6 rounded-3xl bg-slate-900/60 border border-white/10 backdrop-blur-xl flex flex-wrap items-center justify-center gap-2.5">
-            <span className="text-xs text-slate-400 font-mono font-bold mr-2">TECH STACK:</span>
+            <span className="text-xs text-slate-400 font-bold mr-2">Texnologik stek:</span>
             {[
-              'Google Gemini 2.5 Flash',
+              'Yo‘lchi AI (Gemini 3.6 Flash)',
               'React 19',
               'TypeScript',
               'Flutter 3.x',
@@ -782,11 +927,8 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
             transition={{ duration: 0.6 }}
             className="text-center max-w-3xl mx-auto mb-14"
           >
-            <span className="text-path bg-path/80 px-3.5 py-1 rounded-full border border-path/30 text-xs font-mono font-bold tracking-widest uppercase shadow-[0_0_15px_rgba(13,154,214,0.2)]">
-              3. ASOSIY BOSQICH • BIZNING USTUNLIGIMIZ
-            </span>
-            <h2 className="text-3xl sm:text-5xl font-black text-white mt-3 tracking-tight">
-              Explainable AI & Raqobatbardosh Ustunlik
+            <h2 className="text-3xl sm:text-5xl font-black text-white mt-3 tracking-tight min-w-0 break-words">
+              Explainable AI va Raqobatbardosh Ustunlik
             </h2>
             <p className="text-slate-300 text-sm sm:text-base mt-3">
               Yo‘lchi AI 6 ta shaxsiylashtirish mezoni asosida shaffof tavsiya beradi va har bir adaptiv siklning real samaradorligini o‘lchaydi.
@@ -794,12 +936,12 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
           </motion.div>
 
           {/* 6 Personalization Inputs Showcase */}
-          <div className="mb-10 p-6 rounded-3xl bg-slate-900/75 border border-white/10 backdrop-blur-xl">
+              <div className="mb-10 p-6 rounded-3xl bg-slate-900/75 border border-white/10 backdrop-blur-xl">
             <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
-              <span className="text-xs font-mono font-bold text-path uppercase tracking-wider">
-                Shaxsiy Ta’lim Oqimiga Kiruvchi 6 Ta Mezon (Inputs → Personalized Path)
+              <span className="text-xs font-bold text-pitch-cyan">
+                Shaxsiy ta’lim oqimiga kiruvchi 6 ta mezon (kirish ma’lumotlaridan shaxsiy yo‘lga)
               </span>
-              <span className="text-[11px] font-bold text-mint bg-mint/15 px-2.5 py-1 rounded-full border border-mint/30">
+              <span className="text-xs font-bold text-emerald-300 bg-mint/15 px-2.5 py-1 rounded-full border border-mint/30">
                 Real vaqtda qayta hisoblanadi
               </span>
             </div>
@@ -807,13 +949,13 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
               {[
                 { label: 'Goal (Maqsad)', desc: 'Maktab, imtihon yoki amaliy ko‘nikma' },
                 { label: 'Skill profiling', desc: 'Kuchli va zaif mavzular xaritasi' },
-                { label: 'Knowledge level', desc: 'Joriy o‘zlashtirish foizi (0–100%)' },
+                { label: 'Knowledge level', desc: 'Joriy o‘zlashtirish foizi (0-100%)' },
                 { label: 'Errors (Xatolar)', desc: 'Bo‘shliq aniqlansa mustahkamlash' },
                 { label: 'Learning speed', desc: 'Mavzuni o‘zlashtirish sur’ati' },
                 { label: 'Daily time', desc: '15 / 30 / 60 daqiqalik kunlik byudjet' },
               ].map((item, idx) => (
                 <div key={item.label} className="p-3.5 rounded-2xl bg-white/[0.04] border border-white/10 space-y-1">
-                  <div className="text-[10px] font-mono font-bold text-path">0{idx + 1}</div>
+                  <div className="text-[10px] font-mono font-bold text-pitch-cyan">0{idx + 1}</div>
                   <div className="text-xs font-extrabold text-white">{item.label}</div>
                   <div className="text-[11px] text-slate-400 leading-snug">{item.desc}</div>
                 </div>
@@ -824,10 +966,10 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             <motion.div
               whileHover={{ y: -6 }}
-              className="p-6 rounded-3xl bg-slate-900/70 border border-path/30 backdrop-blur-xl shadow-[0_0_30px_rgba(13,154,214,0.1)] transition-all"
+              className="p-6 rounded-3xl bg-slate-900/70 border border-pitch-cyan/30 backdrop-blur-xl shadow-editorial transition-colors"
             >
-              <div className="w-12 h-12 rounded-2xl bg-path/20 text-path flex items-center justify-center mb-4 border border-path/40">
-                <CheckCircle2 className="w-6 h-6" />
+              <div className="w-12 h-12 rounded-2xl bg-pitch-cyan/20 text-pitch-cyan flex items-center justify-center mb-4 border border-pitch-cyan/40">
+                <CheckCircle2 className="w-6 h-6" aria-hidden="true" />
               </div>
               <h3 className="text-lg font-bold text-white mb-2">AI asosida shaxsiy reja</h3>
               <p className="text-xs text-slate-300 leading-relaxed">
@@ -837,10 +979,10 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
 
             <motion.div
               whileHover={{ y: -6 }}
-              className="p-6 rounded-3xl bg-slate-900/70 border border-brand/30 backdrop-blur-xl shadow-[0_0_30px_rgba(53,80,214,0.1)] transition-all"
+              className="p-6 rounded-3xl bg-slate-900/70 border border-brand/30 backdrop-blur-xl shadow-editorial transition-colors"
             >
-              <div className="w-12 h-12 rounded-2xl bg-brand/20 text-path flex items-center justify-center mb-4 border border-brand/40">
-                <Brain className="w-6 h-6" />
+              <div className="w-12 h-12 rounded-2xl bg-brand/20 text-pitch-cyan flex items-center justify-center mb-4 border border-brand/40">
+                <Brain className="w-6 h-6" aria-hidden="true" />
               </div>
               <h3 className="text-lg font-bold text-white mb-2">Adaptiv va dinamik ta’lim</h3>
               <p className="text-xs text-slate-300 leading-relaxed">
@@ -850,14 +992,14 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
 
             <motion.div
               whileHover={{ y: -6 }}
-              className="p-6 rounded-3xl bg-slate-900/70 border border-mint/30 backdrop-blur-xl shadow-[0_0_30px_rgba(6,150,105,0.1)] transition-all"
+              className="p-6 rounded-3xl bg-slate-900/70 border border-mint/30 backdrop-blur-xl shadow-editorial transition-colors"
             >
-              <div className="w-12 h-12 rounded-2xl bg-mint/20 text-mint flex items-center justify-center mb-4 border border-mint/40">
-                <ShieldCheck className="w-6 h-6" />
+              <div className="w-12 h-12 rounded-2xl bg-mint/20 text-emerald-300 flex items-center justify-center mb-4 border border-mint/40">
+                <ShieldCheck className="w-6 h-6" aria-hidden="true" />
               </div>
               <h3 className="text-lg font-bold text-white mb-2">Tavsiyalar sababi (Explainable AI)</h3>
-              <span className="inline-block mb-2 text-[10px] font-mono font-bold px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30">
-                B2C Jonli MVP • Teacher XAI: Phase 2 Roadmap
+              <span className="inline-block mb-2 text-xs font-bold px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30">
+                B2C Jonli MVP · Teacher XAI: Phase 2 Roadmap
               </span>
               <p className="text-xs text-slate-300 leading-relaxed">
                 O‘quvchi hozirgi MVPda nima uchun aynan shu mavzu tavsiya etilganini 6 ta mezon bo‘yicha shaffof tushuntirish bilan ko‘radi; o‘qituvchi XAI ko‘rinishi Phase 2 Roadmap bosqichida chiqariladi.
@@ -866,10 +1008,10 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
 
             <motion.div
               whileHover={{ y: -6 }}
-              className="p-6 rounded-3xl bg-slate-900/70 border border-brand/30 backdrop-blur-xl shadow-[0_0_30px_rgba(53,80,214,0.1)] transition-all"
+              className="p-6 rounded-3xl bg-slate-900/70 border border-brand/30 backdrop-blur-xl shadow-editorial transition-colors"
             >
-              <div className="w-12 h-12 rounded-2xl bg-brand/20 text-path flex items-center justify-center mb-4 border border-brand/40">
-                <TrendingUp className="w-6 h-6" />
+              <div className="w-12 h-12 rounded-2xl bg-brand/20 text-pitch-cyan flex items-center justify-center mb-4 border border-brand/40">
+                <TrendingUp className="w-6 h-6" aria-hidden="true" />
               </div>
               <h3 className="text-lg font-bold text-white mb-2">O‘lchash va optimizatsiya</h3>
               <p className="text-xs text-slate-300 leading-relaxed">
@@ -879,7 +1021,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
           </div>
         </section>
 
-        {/* 7. SECTION 4: MILESTONES — MAQSADLAR VA KPI (SLIDE 06) */}
+        {/* 7. SECTION 4: MILESTONES (SLIDE 06) */}
         <section id="milestones-section" className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10 relative">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -888,96 +1030,78 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
             transition={{ duration: 0.6 }}
             className="text-center max-w-3xl mx-auto mb-16"
           >
-            <span className="text-amber-400 bg-amber-950/80 px-3.5 py-1 rounded-full border border-amber-500/30 text-xs font-mono font-bold tracking-widest uppercase shadow-[0_0_15px_rgba(245,159,0,0.2)]">
-              4. ASOSIY BOSQICH • STRATEGIK XARITA
-            </span>
-            <h2 className="text-3xl sm:text-5xl font-black text-white mt-3 tracking-tight">
-              Milestones — Maqsadlar va KPI
+            <h2 className="text-3xl sm:text-5xl font-black text-white mt-3 tracking-tight min-w-0 break-words">
+              Milestones: Maqsadlar va KPI
             </h2>
             <p className="text-slate-300 text-sm sm:text-base mt-3">
-              <strong className="text-white">Hozir → 6 oy → 1 yil → 3 yil.</strong> Raqamlar konservativ prognoz asosida ishlab chiqilgan.
+              <strong className="text-white">Hozir, 6 oy, 1 yil va 3 yil.</strong> Raqamlar konservativ prognoz asosida ishlab chiqilgan.
             </p>
           </motion.div>
 
           {/* VISUAL TIMELINE BAR (SLIDE 06 ASOSIDA) */}
-          <div className="max-w-5xl mx-auto mb-10 p-6 sm:p-8 rounded-3xl bg-slate-900/90 border border-white/10 text-white shadow-2xl relative overflow-hidden backdrop-blur-2xl">
-            <div className="text-xs font-mono font-bold text-slate-400 mb-6 flex items-center justify-between">
+          <div className="max-w-5xl mx-auto mb-10 p-6 sm:p-8 rounded-3xl bg-slate-900/90 border border-white/10 text-white shadow-editorial relative overflow-hidden backdrop-blur-2xl">
+            <div className="text-xs font-bold text-slate-400 mb-6 flex items-center justify-between">
               <span className="flex items-center gap-2">
-                <span className="w-2.5 h-2.5 rounded-full bg-coral animate-pulse" />
-                Vaqt O‘qi: Hozir → 6 oy → 1 yil → 3 yil
+                Vaqt o‘qi: Hozir, 6 oy, 1 yil, 3 yil
               </span>
-              <span className="text-amber-400 text-[11px] font-mono">Konservativ Prognoz</span>
+              <span className="text-amber-400 text-xs">Konservativ prognoz</span>
             </div>
 
             {/* Connecting Timeline Line */}
-            <div className="hidden lg:block absolute left-12 right-12 top-[125px] h-1 bg-gradient-to-r from-coral via-amber-500 via-brand to-mint rounded-full" />
+            <div className="hidden lg:block absolute left-12 right-12 top-[125px] h-1 bg-path/40 rounded-full" />
 
             {/* 4 Timeline Stage Buttons */}
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 relative z-10">
               {/* STAGE 1: HOZIR */}
               <button
+                type="button"
                 onClick={() => setActiveRoadmapStage('now')}
-                className={`p-4 rounded-2xl text-left border transition-all cursor-pointer flex flex-col justify-between ${
+                className={`p-4 rounded-2xl text-left border transition-colors cursor-pointer flex flex-col justify-between focus-visible:outline-2 focus-visible:outline-path ${
                   activeRoadmapStage === 'now'
-                    ? 'bg-coral/80 border-coral shadow-lg shadow-coral/50 scale-[1.02]'
+                    ? 'bg-coral/25 border-coral shadow-editorial'
                     : 'bg-slate-800/80 border-slate-700 hover:border-slate-500 text-slate-300'
                 }`}
               >
                 <div>
                   <div className="flex items-center justify-between mb-2">
-                    <span className="text-xs font-black uppercase text-coral">1-BOSQICH</span>
-                    <span className="w-3.5 h-3.5 rounded-full bg-coral border-2 border-white shadow-sm" />
+                    <span className="text-xs font-black text-coral">1-bosqich</span>
                   </div>
-                  <h3 className="text-base font-black text-white">HOZIR</h3>
-                  <div className="mt-3 space-y-1.5 text-[11px] text-slate-300 leading-snug">
-                    <div className="flex items-start gap-1.5 font-medium">
-                      <span className="text-coral">•</span> MVP + pilot bosqich
-                    </div>
-                    <div className="flex items-start gap-1.5 font-medium">
-                      <span className="text-coral">•</span> Asosiy o‘rganishning moslashuvchan oqimi
-                    </div>
-                    <div className="flex items-start gap-1.5 font-medium">
-                      <span className="text-coral">•</span> Dastlabki foydalanuvchilar
-                    </div>
-                  </div>
+                  <h3 className="text-base font-black text-white">Hozir</h3>
+                  <ul className="mt-3 space-y-1.5 text-xs text-slate-300 leading-snug list-disc pl-4">
+                    <li>MVP va pilot bosqich</li>
+                    <li>Asosiy o‘rganishning moslashuvchan oqimi</li>
+                    <li>Dastlabki foydalanuvchilar</li>
+                  </ul>
                 </div>
-                <div className="mt-4 pt-3 border-t border-white/10 text-[10px] text-coral font-bold flex items-center justify-between">
-                  <span>Jonli Ishlamoqda</span>
+                <div className="mt-4 pt-3 border-t border-white/10 text-xs text-coral font-bold flex items-center justify-between">
+                  <span>Jonli ishlamoqda</span>
                   <span>Okt 2026</span>
                 </div>
               </button>
 
               {/* STAGE 2: 6 OY */}
               <button
+                type="button"
                 onClick={() => setActiveRoadmapStage('6months')}
-                className={`p-4 rounded-2xl text-left border transition-all cursor-pointer flex flex-col justify-between ${
+                className={`p-4 rounded-2xl text-left border transition-colors cursor-pointer flex flex-col justify-between focus-visible:outline-2 focus-visible:outline-path ${
                   activeRoadmapStage === '6months'
-                    ? 'bg-amber-950/80 border-amber-500 shadow-lg shadow-amber-950/50 scale-[1.02]'
+                    ? 'bg-amber-950/80 border-amber-500 shadow-editorial'
                     : 'bg-slate-800/80 border-slate-700 hover:border-slate-500 text-slate-300'
                 }`}
               >
                 <div>
                   <div className="flex items-center justify-between mb-2">
-                    <span className="text-xs font-black uppercase text-amber-400">2-BOSQICH</span>
-                    <span className="w-3.5 h-3.5 rounded-full bg-amber-500 border-2 border-white shadow-sm" />
+                    <span className="text-xs font-black text-amber-400">2-bosqich</span>
                   </div>
-                  <h3 className="text-base font-black text-white">6 OY</h3>
-                  <div className="mt-3 space-y-1.5 text-[11px] text-slate-300 leading-snug">
-                    <div className="flex items-start gap-1.5 font-bold text-amber-300">
-                      <span>•</span> 500–700 pullik foydalanuvchi
-                    </div>
-                    <div className="flex items-start gap-1.5 font-medium">
-                      <span className="text-amber-400">•</span> Mahsulotning bozorga mos kelishi (PMF)
-                    </div>
-                    <div className="flex items-start gap-1.5 font-medium">
-                      <span className="text-amber-400">•</span> Takroriy mijozlarni jalb qilish
-                    </div>
-                    <div className="flex items-start gap-1.5 font-medium">
-                      <span className="text-amber-400">•</span> Birinchi B2B pilot
-                    </div>
-                  </div>
+                  <h3 className="text-base font-black text-white">6 oy</h3>
+                  <ul className="mt-3 space-y-1.5 text-xs text-slate-300 leading-snug list-disc pl-4">
+                    <li className="font-bold text-amber-300">500-700 pullik foydalanuvchi</li>
+                    <li>Mahsulotning bozorga mos kelishi (PMF)</li>
+                    <li>Takroriy mijozlarni jalb qilish</li>
+                    <li>Birinchi B2B pilot</li>
+                  </ul>
                 </div>
-                <div className="mt-4 pt-3 border-t border-white/10 text-[10px] text-amber-300 font-bold flex items-center justify-between">
+                <div className="mt-4 pt-3 border-t border-white/10 text-xs text-amber-300 font-bold flex items-center justify-between">
                   <span>Product-Market Fit</span>
                   <span>Apr 2027</span>
                 </div>
@@ -985,32 +1109,26 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
 
               {/* STAGE 3: 1 YIL */}
               <button
+                type="button"
                 onClick={() => setActiveRoadmapStage('1year')}
-                className={`p-4 rounded-2xl text-left border transition-all cursor-pointer flex flex-col justify-between ${
+                className={`p-4 rounded-2xl text-left border transition-colors cursor-pointer flex flex-col justify-between focus-visible:outline-2 focus-visible:outline-pitch-cyan ${
                   activeRoadmapStage === '1year'
-                    ? 'bg-ink/80 border-brand shadow-lg shadow-ink/50 scale-[1.02]'
+                    ? 'bg-pitch-surface border-brand shadow-editorial'
                     : 'bg-slate-800/80 border-slate-700 hover:border-slate-500 text-slate-300'
                 }`}
               >
                 <div>
                   <div className="flex items-center justify-between mb-2">
-                    <span className="text-xs font-black uppercase text-path">3-BOSQICH</span>
-                    <span className="w-3.5 h-3.5 rounded-full bg-brand border-2 border-white shadow-sm" />
+                    <span className="text-xs font-black text-pitch-cyan">3-bosqich</span>
                   </div>
-                  <h3 className="text-base font-black text-white">1 YIL</h3>
-                  <div className="mt-3 space-y-1.5 text-[11px] text-slate-300 leading-snug">
-                    <div className="flex items-start gap-1.5 font-bold text-path">
-                      <span>•</span> 2 500 pullik foydalanuvchi
-                    </div>
-                    <div className="flex items-start gap-1.5 font-bold text-mint">
-                      <span>•</span> ≈ 638 mln so‘m gross revenue
-                    </div>
-                    <div className="flex items-start gap-1.5 font-bold text-path">
-                      <span>•</span> Zararsizlik nuqtasi ≈ 10-oy
-                    </div>
-                  </div>
+                  <h3 className="text-base font-black text-white">1 yil</h3>
+                  <ul className="mt-3 space-y-1.5 text-xs text-slate-300 leading-snug list-disc pl-4">
+                    <li className="font-bold text-pitch-cyan">2 500 pullik foydalanuvchi</li>
+                    <li className="font-bold text-emerald-300">~ 638 mln so‘m gross revenue</li>
+                    <li className="font-bold text-pitch-cyan">Zararsizlik nuqtasi: 10-oy</li>
+                  </ul>
                 </div>
-                <div className="mt-4 pt-3 border-t border-white/10 text-[10px] text-path font-bold flex items-center justify-between">
+                <div className="mt-4 pt-3 border-t border-white/10 text-xs text-pitch-cyan font-bold flex items-center justify-between">
                   <span>Break-Even (10-oy)</span>
                   <span>Okt 2027</span>
                 </div>
@@ -1018,121 +1136,106 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
 
               {/* STAGE 4: 3 YIL */}
               <button
+                type="button"
                 onClick={() => setActiveRoadmapStage('3years')}
-                className={`p-4 rounded-2xl text-left border transition-all cursor-pointer flex flex-col justify-between ${
+                className={`p-4 rounded-2xl text-left border transition-colors cursor-pointer flex flex-col justify-between focus-visible:outline-2 focus-visible:outline-path ${
                   activeRoadmapStage === '3years'
-                    ? 'bg-mint/80 border-mint shadow-lg shadow-mint/50 scale-[1.02]'
+                    ? 'bg-mint/20 border-mint shadow-editorial'
                     : 'bg-slate-800/80 border-slate-700 hover:border-slate-500 text-slate-300'
                 }`}
               >
                 <div>
                   <div className="flex items-center justify-between mb-2">
-                    <span className="text-xs font-black uppercase text-mint">4-BOSQICH</span>
-                    <span className="w-3.5 h-3.5 rounded-full bg-mint border-2 border-white shadow-sm" />
+                    <span className="text-xs font-black text-mint">4-bosqich</span>
                   </div>
-                  <h3 className="text-base font-black text-white">3 YIL</h3>
-                  <div className="mt-3 space-y-1.5 text-[11px] text-slate-300 leading-snug">
-                    <div className="flex items-start gap-1.5 font-medium">
-                      <span className="text-mint">•</span> O‘zbekiston bo‘ylab masshtab
-                    </div>
-                    <div className="flex items-start gap-1.5 font-medium">
-                      <span className="text-mint">•</span> B2B: maktab va o‘quv markazi
-                    </div>
-                    <div className="flex items-start gap-1.5 font-medium">
-                      <span className="text-mint">•</span> Yangi fanlar, regional expansion
-                    </div>
-                  </div>
+                  <h3 className="text-base font-black text-white">3 yil</h3>
+                  <ul className="mt-3 space-y-1.5 text-xs text-slate-300 leading-snug list-disc pl-4">
+                    <li>O‘zbekiston bo‘ylab masshtab</li>
+                    <li>B2B: maktab va o‘quv markazi</li>
+                    <li>Yangi fanlar, regional expansion</li>
+                  </ul>
                 </div>
-                <div className="mt-4 pt-3 border-t border-white/10 text-[10px] text-mint font-bold flex items-center justify-between">
-                  <span>Respublika & Region</span>
+                <div className="mt-4 pt-3 border-t border-white/10 text-xs text-mint font-bold flex items-center justify-between">
+                  <span>Respublika va Region</span>
                   <span>2029-yil</span>
                 </div>
               </button>
             </div>
 
-            {/* Creative Footnote & Interactive Navigation Bar */}
+            {/* Footnote & Interactive Navigation Bar */}
             <div className="mt-8 pt-5 border-t border-white/10 flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4">
-              {/* Left Pill: Financial Forecast Disclaimer */}
-              <div className="flex items-center gap-3 px-4 py-3 rounded-2xl bg-gradient-to-r from-slate-900/90 via-slate-800/80 to-amber-950/20 border border-slate-700/80 shadow-lg shadow-black/30 backdrop-blur-md group hover:border-amber-500/40 transition-all">
-                <div className="w-8 h-8 rounded-xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center shrink-0 text-amber-400 shadow-sm shadow-amber-500/10 group-hover:scale-105 transition-transform">
-                  <Info className="w-4 h-4" />
+              <div className="flex items-center gap-3 px-4 py-3 rounded-2xl bg-slate-800/80 border border-slate-700/80 shadow-editorial backdrop-blur-md group hover:border-amber-500/40 transition-colors">
+                <div className="w-8 h-8 rounded-xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center shrink-0 text-amber-400">
+                  <Info className="w-4 h-4" aria-hidden="true" />
                 </div>
                 <div className="text-xs sm:text-sm text-slate-200 font-medium leading-relaxed">
-                  <span className="text-amber-300 font-bold">1-yil raqamlari</span> — konservativ forecast;{' '}
-                  <span className="text-path font-bold">3-yil ko‘rsatkichlari</span> — strategik target (fakt emas).
+                  <span className="text-amber-300 font-bold">1-yil raqamlari</span> konservativ prognoz;{' '}
+                  <span className="text-pitch-cyan font-bold">3-yil ko‘rsatkichlari</span> strategik maqsad (fakt emas).
                 </div>
               </div>
 
-              {/* Right Pill: Interactive Stage Exploration Callout */}
-              <div className="flex items-center justify-between sm:justify-start gap-3 px-4 py-3 rounded-2xl bg-gradient-to-r from-path/50 via-ink/40 to-ink/50 border border-path/40 shadow-lg shadow-path/30 backdrop-blur-md group hover:border-path transition-all">
-                <div className="flex items-center gap-2.5 text-xs sm:text-sm font-bold text-path">
-                  <span className="relative flex h-2.5 w-2.5">
-                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-path opacity-75" />
-                    <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-path" />
-                  </span>
+              <div className="flex items-center justify-between sm:justify-start gap-3 px-4 py-3 rounded-2xl bg-pitch-surface border border-pitch-cyan/40 shadow-editorial backdrop-blur-md group hover:border-pitch-cyan transition-colors">
+                <div className="flex items-center gap-2.5 text-xs sm:text-sm font-bold text-pitch-cyan">
                   <span>Tugmalarni bosib, har bir bosqichning batafsil rejasini oching</span>
                 </div>
-                <div className="w-8 h-8 rounded-xl bg-path/20 border border-path/50 flex items-center justify-center shrink-0 text-path shadow-sm shadow-path/20 animate-bounce">
-                  <ArrowUp className="w-4 h-4 stroke-[2.5]" />
+                <div className="w-8 h-8 rounded-xl bg-pitch-cyan/20 border border-pitch-cyan/50 flex items-center justify-center shrink-0 text-pitch-cyan">
+                  <ArrowUp className="w-4 h-4 stroke-[2.5]" aria-hidden="true" />
                 </div>
               </div>
             </div>
           </div>
 
           {/* DETAILED STAGE EXPLORATION CARD */}
-          <div className="p-8 sm:p-10 rounded-3xl bg-slate-900/80 border border-white/10 max-w-5xl mx-auto shadow-2xl backdrop-blur-2xl mb-12">
+          <div className="p-8 sm:p-10 rounded-3xl bg-slate-900/80 border border-white/10 max-w-5xl mx-auto shadow-editorial backdrop-blur-2xl mb-12">
             {activeRoadmapStage === 'now' && (
               <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="space-y-6">
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-white/10 pb-4">
                   <div>
-                    <div className="flex items-center gap-2">
-                      <span className="w-2.5 h-2.5 rounded-full bg-coral" />
-                      <h3 className="text-xl font-black text-white">
-                        1-Bosqich: HOZIR (MVP + Pilot Bosqich)
-                      </h3>
-                    </div>
-                    <p className="text-xs text-slate-400 mt-1 flex items-center gap-3">
+                    <h3 className="text-xl font-black text-white">
+                      1-Bosqich: HOZIR (MVP + Pilot Bosqich)
+                    </h3>
+                    <p className="text-xs text-slate-400 mt-1 flex flex-wrap items-center gap-3">
                       <span className="flex items-center gap-1 font-semibold text-coral">
-                        <Calendar className="w-3.5 h-3.5" /> 12-Sentabr – 11-Oktyabr 2026 (Pitch Day 3.0)
+                        <Calendar className="w-3.5 h-3.5" aria-hidden="true" /> 12-Sentabr - 11-Oktyabr 2026 (Pitch Day 3.0)
                       </span>
-                      <span className="flex items-center gap-1 font-bold text-mint bg-mint/80 px-2 py-0.5 rounded border border-mint">
-                        <DollarSign className="w-3.5 h-3.5" /> Asoschilar Mablag‘i
+                      <span className="flex items-center gap-1 font-bold text-mint bg-mint/15 px-2 py-0.5 rounded border border-mint/40">
+                        <DollarSign className="w-3.5 h-3.5" aria-hidden="true" /> Asoschilar mablag‘i
                       </span>
                     </p>
                   </div>
-                  <span className="px-3.5 py-1.5 rounded-full bg-coral/80 text-coral border border-coral text-xs font-black self-start sm:self-auto">
+                  <span className="px-3.5 py-1.5 rounded-full bg-coral/20 text-coral border border-coral/40 text-xs font-black self-start sm:self-auto">
                     100% Jonli Ishlamoqda
                   </span>
                 </div>
 
                 <p className="text-slate-300 text-sm leading-relaxed">
-                  Platformaning dastlabki <strong>G‘oya (Idea)</strong> va <strong>Prototip (Prototype)</strong> bosqichlari to‘liq muvaffaqiyatli yakunlandi. Bugungi kunda BilimYo‘l Smart Edu to‘liq ishlayotgan <strong>MVP holatida</strong>: Web SPA (React 19) va Mobil (Flutter) ilovalari, adaptiv diagnostika, server-side anti-cheat scoring (PostgreSQL RPC) va Gemini 2.5 Flash bilan integratsiyalashgan Yo‘lchi AI mentori amalda sinovdan o‘tmoqda.
+                  Platformaning dastlabki <strong>G‘oya (Idea)</strong> va <strong>Prototip (Prototype)</strong> bosqichlari to‘liq muvaffaqiyatli yakunlandi. Bugungi kunda BilimYo‘l Smart Edu to‘liq ishlayotgan <strong>MVP holatida</strong>: Web SPA (React 19) va Mobil (Flutter) ilovalari, adaptiv diagnostika, server-side anti-cheat scoring (PostgreSQL RPC) hamda Yo‘lchi AI (Gemini 3.6 Flash / Edge) mentori amalda sinovdan o‘tmoqda.
                 </p>
 
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-1">
                   <div className="p-4 rounded-2xl bg-white/[0.03] border border-white/10 space-y-1">
                     <div className="text-xs font-black text-white flex items-center gap-1.5">
-                      <CheckCircle2 className="w-4 h-4 text-coral" /> MVP + Pilot
+                      <CheckCircle2 className="w-4 h-4 text-coral" aria-hidden="true" /> MVP + Pilot
                     </div>
-                    <p className="text-[11px] text-slate-400">
+                    <p className="text-xs text-slate-400">
                       Matematika, Ingliz tili, IT va Mantiq fanlari integratsiyalangan; Vitest, Flutter va PostgreSQL avtotestlari bilan tekshiriladi.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-white/[0.03] border border-white/10 space-y-1">
                     <div className="text-xs font-black text-white flex items-center gap-1.5">
-                      <CheckCircle2 className="w-4 h-4 text-coral" /> Moslashuvchan Oqim
+                      <CheckCircle2 className="w-4 h-4 text-coral" aria-hidden="true" /> Moslashuvchan Oqim
                     </div>
-                    <p className="text-[11px] text-slate-400">
-                      Asosiy o‘rganishning moslashuvchan oqimi: diagnostika → bilim matritsasi (0-100%) → individual dars.
+                    <p className="text-xs text-slate-400">
+                      Asosiy o‘rganishning moslashuvchan oqimi: diagnostika, bilim matritsasi (0-100%) va individual dars.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-white/[0.03] border border-white/10 space-y-1">
                     <div className="text-xs font-black text-white flex items-center gap-1.5">
-                      <CheckCircle2 className="w-4 h-4 text-coral" /> Dastlabki Foydalanuvchilar
+                      <CheckCircle2 className="w-4 h-4 text-coral" aria-hidden="true" /> Dastlabki Foydalanuvchilar
                     </div>
-                    <p className="text-[11px] text-slate-400">
+                    <p className="text-xs text-slate-400">
                       Dastlabki o‘quvchilar va repetitorlar platformani test qilmoqda, haftalik fikr-mulohazalar yig‘ilmoqda.
                     </p>
                   </div>
@@ -1144,17 +1247,14 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
               <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="space-y-6">
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-white/10 pb-4">
                   <div>
-                    <div className="flex items-center gap-2">
-                      <span className="w-2.5 h-2.5 rounded-full bg-amber-500" />
-                      <h3 className="text-xl font-black text-white">
-                        2-Bosqich: 6 OY (Bozorga Moslik & Birinchi B2B Pilot)
-                      </h3>
-                    </div>
-                    <p className="text-xs text-slate-400 mt-1 flex items-center gap-3">
+                    <h3 className="text-xl font-black text-white">
+                      2-Bosqich: 6 OY (Bozorga Moslik va Birinchi B2B Pilot)
+                    </h3>
+                    <p className="text-xs text-slate-400 mt-1 flex flex-wrap items-center gap-3">
                       <span className="flex items-center gap-1 font-semibold text-amber-300">
-                        <Clock className="w-3.5 h-3.5" /> Muddat: 6 oy (Noyabr 2026 – Aprel 2027)
+                        <Clock className="w-3.5 h-3.5" aria-hidden="true" /> Muddat: 6 oy (Noyabr 2026 - Aprel 2027)
                       </span>
-                      <span className="flex items-center gap-1 font-bold text-path bg-ink/80 px-2 py-0.5 rounded border border-brand-dark">
+                      <span className="flex items-center gap-1 font-bold text-pitch-cyan bg-pitch-surface px-2 py-0.5 rounded border border-brand-dark/50">
                         Pre-Seed Bosqichi
                       </span>
                     </p>
@@ -1165,32 +1265,32 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                 </div>
 
                 <p className="text-slate-300 text-sm leading-relaxed">
-                  Asosiy diqqat mahsulotning bozorga to‘liq mos kelishiga (<strong>Product-Market Fit</strong>) qaratiladi. B2C segmentida dastlabki <strong>500–700 nafar pullik faol obunachilar</strong> shakllantiriladi, o‘quvchilarning saqlanib qolish ko‘rsatkichi (Retention) oshiriladi va dastlabki B2B maktablar bilan pilot litsenziyalar yo‘lga qo‘yiladi.
+                  Asosiy diqqat mahsulotning bozorga to‘liq mos kelishiga (<strong>Product-Market Fit</strong>) qaratiladi. B2C segmentida dastlabki <strong>500-700 nafar pullik faol obunachilar</strong> shakllantiriladi, o‘quvchilarning saqlanib qolish ko‘rsatkichi (Retention) oshiriladi va dastlabki B2B maktablar bilan pilot litsenziyalar yo‘lga qo‘yiladi.
                 </p>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
                   <div className="p-4 rounded-2xl bg-amber-950/40 border border-amber-500/40 text-center">
-                    <div className="text-xl sm:text-2xl font-black text-amber-300">500–700</div>
+                    <div className="text-xl sm:text-2xl font-black text-amber-300">500-700</div>
                     <div className="text-xs font-bold text-white mt-0.5">Pullik Foydalanuvchi</div>
-                    <div className="text-[10px] text-slate-400">Oyiga 59 900 so‘m</div>
+                    <div className="text-xs text-slate-400">Oyiga 59 900 so‘m</div>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-white/[0.03] border border-white/10 text-center">
-                    <div className="text-xl sm:text-2xl font-black text-path">PMF</div>
+                    <div className="text-xl sm:text-2xl font-black text-pitch-cyan">PMF</div>
                     <div className="text-xs font-bold text-white mt-0.5">Bozorga Mos Kelish</div>
-                    <div className="text-[10px] text-slate-400">Haftalik o‘sish va tahlil</div>
+                    <div className="text-xs text-slate-400">Haftalik o‘sish va tahlil</div>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-white/[0.03] border border-white/10 text-center">
-                    <div className="text-xl sm:text-2xl font-black text-mint">Takroriy Jalb</div>
+                    <div className="text-xl sm:text-2xl font-black text-emerald-300">Takroriy Jalb</div>
                     <div className="text-xs font-bold text-white mt-0.5">Retention & Streak</div>
-                    <div className="text-[10px] text-slate-400">Muntazam ta’lim odati</div>
+                    <div className="text-xs text-slate-400">Muntazam ta’lim odati</div>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-white/[0.03] border border-white/10 text-center">
-                    <div className="text-xl sm:text-2xl font-black text-path">1-B2B Pilot</div>
+                    <div className="text-xl sm:text-2xl font-black text-pitch-cyan">1-B2B Pilot</div>
                     <div className="text-xs font-bold text-white mt-0.5">Maktablar Hamkorligi</div>
-                    <div className="text-[10px] text-slate-400">Phase 2 Roadmap</div>
+                    <div className="text-xs text-slate-400">Phase 2 Roadmap</div>
                   </div>
                 </div>
               </motion.div>
@@ -1200,47 +1300,44 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
               <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="space-y-6">
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-white/10 pb-4">
                   <div>
-                    <div className="flex items-center gap-2">
-                      <span className="w-2.5 h-2.5 rounded-full bg-brand" />
-                      <h3 className="text-xl font-black text-white">
-                        3-Bosqich: 1 YIL (Zararsizlik Nuqtasi & 638 Mln Gross Revenue)
-                      </h3>
-                    </div>
-                    <p className="text-xs text-slate-400 mt-1 flex items-center gap-3">
-                      <span className="flex items-center gap-1 font-semibold text-path">
-                        <Calendar className="w-3.5 h-3.5" /> Muddat: 12 oy (Oktabr 2027 gacha)
+                    <h3 className="text-xl font-black text-white">
+                      3-Bosqich: 1 YIL (Zararsizlik Nuqtasi va 638 Mln Gross Revenue)
+                    </h3>
+                    <p className="text-xs text-slate-400 mt-1 flex flex-wrap items-center gap-3">
+                      <span className="flex items-center gap-1 font-semibold text-pitch-cyan">
+                        <Calendar className="w-3.5 h-3.5" aria-hidden="true" /> Muddat: 12 oy (Oktabr 2027 gacha)
                       </span>
-                      <span className="flex items-center gap-1 font-bold text-mint bg-mint/80 px-2 py-0.5 rounded border border-mint">
+                      <span className="flex items-center gap-1 font-bold text-emerald-300 bg-mint/15 px-2 py-0.5 rounded border border-mint/40">
                         Konservativ Iqtisodiy Prognoz
                       </span>
                     </p>
                   </div>
-                  <span className="px-3.5 py-1.5 rounded-full bg-ink/80 text-path border border-brand-dark text-xs font-black self-start sm:self-auto">
+                  <span className="px-3.5 py-1.5 rounded-full bg-pitch-surface text-pitch-cyan border border-brand-dark/50 text-xs font-black self-start sm:self-auto">
                     Zararsizlik: 10-oy
                   </span>
                 </div>
 
                 <p className="text-slate-300 text-sm leading-relaxed">
-                  Konservativ moliyaviy model asosida 1-yil yakuniga borib platforma <strong>2 500 nafar faol pullik o‘quvchiga</strong> va yil bo‘yicha jami <strong>≈638 million so‘m gross revenue</strong>ga yetadi. Operatsion xarajatlar va daromadlar nisbati bo‘yicha <strong>zararsizlik nuqtasiga (Break-even) taxminan 10-oyda</strong> erishiladi.
+                  Konservativ moliyaviy model asosida 1-yil yakuniga borib platforma <strong>2 500 nafar faol pullik o‘quvchiga</strong> va yil bo‘yicha jami <strong>~638 million so‘m gross revenue</strong>ga yetadi. Operatsion xarajatlar va daromadlar nisbati bo‘yicha <strong>zararsizlik nuqtasiga (Break-even) taxminan 10-oyda</strong> erishiladi.
                 </p>
 
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-                  <div className="p-5 rounded-2xl bg-ink/40 border border-brand/40 text-center">
-                    <div className="text-2xl sm:text-3xl font-black text-path">2 500</div>
+                  <div className="p-5 rounded-2xl bg-pitch-surface border border-brand/40 text-center">
+                    <div className="text-2xl sm:text-3xl font-black text-pitch-cyan">2 500</div>
                     <div className="text-xs font-bold text-white mt-1">Pullik Foydalanuvchi</div>
-                    <div className="text-[11px] text-slate-400 mt-0.5">B2C oylik faol obuna</div>
+                    <div className="text-xs text-slate-400 mt-0.5">B2C oylik faol obuna</div>
                   </div>
 
-                  <div className="p-5 rounded-2xl bg-mint/40 border border-mint/40 text-center">
-                    <div className="text-2xl sm:text-3xl font-black text-mint">≈ 638 Mln</div>
+                  <div className="p-5 rounded-2xl bg-mint/15 border border-mint/40 text-center">
+                    <div className="text-2xl sm:text-3xl font-black text-emerald-300">~ 638 Mln</div>
                     <div className="text-xs font-bold text-white mt-1">Gross Revenue (So‘m)</div>
-                    <div className="text-[11px] text-slate-400 mt-0.5">Yillik yalpi tushum</div>
+                    <div className="text-xs text-slate-400 mt-0.5">Yillik yalpi tushum</div>
                   </div>
 
-                  <div className="p-5 rounded-2xl bg-ink/40 border border-brand/40 text-center">
-                    <div className="text-2xl sm:text-3xl font-black text-path">10-oy</div>
+                  <div className="p-5 rounded-2xl bg-pitch-surface border border-brand/40 text-center">
+                    <div className="text-2xl sm:text-3xl font-black text-pitch-cyan">10-oy</div>
                     <div className="text-xs font-bold text-white mt-1">Zararsizlik Nuqtasi</div>
-                    <div className="text-[11px] text-slate-400 mt-0.5">O‘zini-o‘zi to‘liq qoplash</div>
+                    <div className="text-xs text-slate-400 mt-0.5">O‘zini-o‘zi to‘liq qoplash</div>
                   </div>
                 </div>
               </motion.div>
@@ -1250,22 +1347,19 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
               <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="space-y-6">
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-white/10 pb-4">
                   <div>
-                    <div className="flex items-center gap-2">
-                      <span className="w-2.5 h-2.5 rounded-full bg-mint" />
-                      <h3 className="text-xl font-black text-white">
-                        4-Bosqich: 3 YIL (Respublika Masshtabi & Regional Ekspansiya)
-                      </h3>
-                    </div>
-                    <p className="text-xs text-slate-400 mt-1 flex items-center gap-3">
+                    <h3 className="text-xl font-black text-white">
+                      4-Bosqich: 3 YIL (Respublika Masshtabi va Regional Ekspansiya)
+                    </h3>
+                    <p className="text-xs text-slate-400 mt-1 flex flex-wrap items-center gap-3">
                       <span className="flex items-center gap-1 font-semibold text-mint">
-                        <Calendar className="w-3.5 h-3.5" /> Uzoq Muddatli Strategik Maqsad (Target)
+                        <Calendar className="w-3.5 h-3.5" aria-hidden="true" /> Uzoq Muddatli Strategik Maqsad (Target)
                       </span>
-                      <span className="flex items-center gap-1 text-slate-400 text-[11px]">
-                        2028–2029 Yillar
+                      <span className="flex items-center gap-1 text-slate-400 text-xs">
+                        2028-2029 Yillar
                       </span>
                     </p>
                   </div>
-                  <span className="px-3.5 py-1.5 rounded-full bg-mint/80 text-mint border border-mint text-xs font-black self-start sm:self-auto">
+                  <span className="px-3.5 py-1.5 rounded-full bg-mint/15 text-mint border border-mint/40 text-xs font-black self-start sm:self-auto">
                     Kengayish Bosqichi
                   </span>
                 </div>
@@ -1277,9 +1371,9 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                   <div className="p-4 rounded-2xl bg-white/[0.03] border border-white/10 space-y-1">
                     <div className="text-xs font-black text-white flex items-center gap-1.5">
-                      <Globe className="w-4 h-4 text-mint" /> O‘zbekiston Bo‘ylab Masshtab
+                      <Globe className="w-4 h-4 text-mint" aria-hidden="true" /> O‘zbekiston Bo‘ylab Masshtab
                     </div>
-                    <p className="text-[11px] text-slate-400">
+                    <p className="text-xs text-slate-400">
                       Barcha viloyatlar va tuman maktablari o‘quvchilariga yetib borish, keng qamrovli B2C auditoriya.
                     </p>
                   </div>
@@ -1287,22 +1381,22 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                   <div className="p-4 rounded-2xl bg-white/[0.03] border border-white/10 space-y-1">
                     <div className="text-xs font-black text-white flex items-center justify-between gap-1.5">
                       <span className="flex items-center gap-1.5">
-                        <Briefcase className="w-4 h-4 text-mint" /> B2B: Maktab & O‘quv Markazi
+                        <Briefcase className="w-4 h-4 text-mint" aria-hidden="true" /> B2B: Maktab va O‘quv Markazi
                       </span>
-                      <span className="text-[9px] font-mono font-bold px-1.5 py-0.5 rounded bg-amber-500/15 text-amber-300 border border-amber-500/30">
+                      <span className="text-xs font-bold px-2 py-0.5 rounded bg-amber-500/15 text-amber-300 border border-amber-500/30">
                         Phase 2 Roadmap
                       </span>
                     </div>
-                    <p className="text-[11px] text-slate-400">
+                    <p className="text-xs text-slate-400">
                       Maktab va xususiy o‘quv markazlari uchun o‘quvchilar bilimini avtomatik diagnostika qiluvchi SaaS obunasi (B2C MVP jonli).
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-white/[0.03] border border-white/10 space-y-1">
                     <div className="text-xs font-black text-white flex items-center gap-1.5">
-                      <Layers className="w-4 h-4 text-mint" /> Yangi Fanlar & Regional
+                      <Layers className="w-4 h-4 text-mint" aria-hidden="true" /> Yangi Fanlar va Regional
                     </div>
-                    <p className="text-[11px] text-slate-400">
+                    <p className="text-xs text-slate-400">
                       Fizika, Kimyo, Biologiya, IT fanlari qo‘shilishi hamda Markaziy Osiyo bozorlariga regional chiqish.
                     </p>
                   </div>
@@ -1321,33 +1415,28 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
             transition={{ duration: 0.6 }}
             className="text-center max-w-3xl mx-auto mb-16"
           >
-            <span className="text-mint bg-mint/80 px-3.5 py-1 rounded-full border border-mint/30 text-xs font-mono font-bold tracking-widest uppercase shadow-[0_0_15px_rgba(6,150,105,0.2)]">
-              5. BIZNES MODEL • MONETIZATSIYA (SLIDE 03)
-            </span>
-            <h2 className="text-3xl sm:text-5xl font-black text-white mt-3 tracking-tight">
+            <h2 className="text-3xl sm:text-5xl font-black text-white mt-3 tracking-tight min-w-0 break-words">
               Monetizatsiya va Unit Economics
             </h2>
             <p className="text-slate-300 text-sm sm:text-base mt-3">
-              Freemium → Premium obuna. To‘lovchi: o‘quvchi va oilalar (B2C — Live MVP) hamda maktablar (B2B SaaS — Phase 2 Roadmap).
+              Freemiumdan Premium obunaga. To‘lovchi: o‘quvchi va oilalar ({ROADMAP_STATUS_LABELS.b2c}) hamda maktablar ({ROADMAP_STATUS_LABELS.b2b}).
             </p>
           </motion.div>
 
           {/* Keynote-Grade Pricing Box */}
-          <div className="max-w-5xl mx-auto p-8 sm:p-12 rounded-3xl bg-gradient-to-b from-slate-900 via-slate-950 to-black border-2 border-mint/40 text-white shadow-[0_0_60px_rgba(6,150,105,0.18)] relative overflow-hidden backdrop-blur-2xl">
-            <div className="absolute top-0 right-0 w-64 h-64 bg-mint/10 rounded-full blur-3xl pointer-events-none" />
-
+          <div className="max-w-5xl mx-auto p-8 sm:p-12 rounded-3xl bg-slate-900/95 border-2 border-mint/40 text-white shadow-editorial relative overflow-hidden backdrop-blur-2xl">
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-white/10 pb-6 mb-8">
               <div>
-                <span className="text-mint text-xs font-mono font-bold tracking-widest uppercase flex items-center gap-2">
-                  <span className="w-2 h-2 rounded-full bg-mint animate-pulse" /> BIZNES VA DAROMAD STRUKTURASI
-                </span>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-white mt-1">
-                  B2C Freemium → Premium Obuna
+                  B2C Freemium va Premium Obuna
                 </h3>
+                <p className="text-mint text-xs font-bold mt-1">
+                  Biznes va daromad strukturasi
+                </p>
               </div>
               <div className="self-start md:self-auto">
                 <span className="px-4 py-1.5 rounded-full bg-mint/20 text-mint border border-mint/40 text-xs font-black">
-                  B2C Live MVP • B2B SaaS (Phase 2 Roadmap)
+                  B2C Live MVP · B2B SaaS (Phase 2 Roadmap)
                 </span>
               </div>
             </div>
@@ -1356,31 +1445,31 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
               {/* Left Keynote Price Card */}
               <motion.div
                 whileHover={{ scale: 1.02 }}
-                className="lg:col-span-5 p-8 rounded-3xl bg-black/80 border-2 border-mint/70 shadow-[0_0_35px_rgba(6,150,105,0.25)] text-center space-y-3 relative group"
+                className="lg:col-span-5 p-8 rounded-3xl bg-black/80 border-2 border-mint/70 shadow-editorial text-center space-y-3 relative group"
               >
-                <div className="text-xs font-mono font-black tracking-widest uppercase text-mint">
-                  PREMIUM OBUNA
+                <div className="text-xs font-black text-mint">
+                  Premium obuna
                 </div>
                 <div className="text-5xl sm:text-6xl font-black text-white tracking-tight">
                   59 900
                 </div>
-                <div className="text-xs text-slate-400 font-bold uppercase tracking-wider">
+                <div className="text-xs text-slate-400 font-bold">
                   so‘m / oy
                 </div>
                 <div className="pt-4 border-t border-white/10 text-xs text-slate-300 leading-relaxed">
                   Oddiy repetitorning bitta darsi narxiga butun 1 oylik cheksiz shaxsiy repetitor va Yo‘lchi AI mentori.
                 </div>
                 <div className="pt-2">
-                  <span className="inline-block px-3 py-1 rounded-full bg-mint/80 border border-mint/50 text-[10px] text-mint font-bold">
+                  <span className="inline-block px-3 py-1 rounded-full bg-mint/20 border border-mint/50 text-xs text-mint font-bold">
                     Foydalanuvchilar uchun 10x arzonroq
                   </span>
                 </div>
               </motion.div>
 
-              {/* Right Value Propositions (Slide 03 bullet items) */}
+              {/* Right Value Propositions */}
               <div className="lg:col-span-7 space-y-4">
                 <div className="p-4 sm:p-5 rounded-2xl bg-white/[0.03] border-l-4 border-mint border-r border-t border-b border-white/10 space-y-1">
-                  <div className="text-xs font-mono font-bold text-mint uppercase">
+                  <div className="text-xs font-bold text-mint">
                     Kim to‘laydi?
                   </div>
                   <div className="text-sm sm:text-base font-semibold text-white">
@@ -1392,11 +1481,11 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                 </div>
 
                 <div className="p-4 sm:p-5 rounded-2xl bg-white/[0.03] border-l-4 border-mint border-r border-t border-b border-white/10 space-y-1">
-                  <div className="text-xs font-mono font-bold text-mint uppercase">
+                  <div className="text-xs font-bold text-mint">
                     Nima uchun to‘laydi?
                   </div>
                   <div className="text-sm sm:text-base font-semibold text-white">
-                    Individual learning path + AI tavsiyalar + chuqur analitika
+                    Individual learning path, AI tavsiyalar va chuqur analitika
                   </div>
                   <p className="text-xs text-slate-400">
                     Xatolarni tushuntiruvchi Yo‘lchi AI mentori, zaif nuqtalarni mustahkamlash va shaxsiy o‘quv rejasi uchun.
@@ -1404,11 +1493,11 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                 </div>
 
                 <div className="p-4 sm:p-5 rounded-2xl bg-white/[0.03] border-l-4 border-mint border-r border-t border-b border-white/10 space-y-1">
-                  <div className="text-xs font-mono font-bold text-mint uppercase">
-                    Free (Bepul) Rejada nima bor?
+                  <div className="text-xs font-bold text-mint">
+                    Free (Bepul) rejada nima bor?
                   </div>
                   <div className="text-sm sm:text-base font-semibold text-white">
-                    Asosiy darslar va cheklangan mashqlar — konversiya kanali
+                    Asosiy darslar va cheklangan mashqlar: konversiya kanali
                   </div>
                   <p className="text-xs text-slate-400">
                     Har bir yangi foydalanuvchi bepul diagnostika va dastlabki darslarni sinab ko‘rib, Premium obunaga oson konvertatsiya bo‘ladi.
@@ -1428,10 +1517,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
             transition={{ duration: 0.6 }}
             className="text-center max-w-3xl mx-auto mb-16"
           >
-            <span className="text-path bg-path/80 px-3.5 py-1 rounded-full border border-path/30 text-xs font-mono font-bold tracking-widest uppercase shadow-[0_0_15px_rgba(13,154,214,0.2)]">
-              6. ASOSIY BOSQICH • TEXNOLOGIK CHUQURLIK
-            </span>
-            <h2 className="text-3xl sm:text-5xl font-black text-white mt-3 tracking-tight">
+            <h2 className="text-3xl sm:text-5xl font-black text-white mt-3 tracking-tight min-w-0 break-words">
               Arxitektura va Jonli API Konsoli
             </h2>
             <p className="text-slate-300 text-sm sm:text-base mt-3">
@@ -1439,44 +1525,45 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
             </p>
           </motion.div>
 
-          <div className="max-w-4xl mx-auto rounded-3xl bg-slate-950 border border-white/10 overflow-hidden shadow-2xl backdrop-blur-2xl">
+          <div className="max-w-4xl mx-auto rounded-3xl bg-slate-950 border border-white/10 overflow-hidden shadow-editorial backdrop-blur-2xl">
             {/* Terminal Header */}
             <div className="p-4 bg-slate-900/90 border-b border-white/10 flex flex-wrap items-center justify-between gap-3">
               <div className="flex items-center gap-2">
-                <span className="w-3 h-3 rounded-full bg-coral" />
-                <span className="w-3 h-3 rounded-full bg-amber-500" />
-                <span className="w-3 h-3 rounded-full bg-mint" />
-                <span className="ml-2 font-mono text-xs text-slate-300 font-bold">bilimyol-core-api</span>
+                <Terminal className="w-4 h-4 text-path" aria-hidden="true" />
+                <span className="font-mono text-xs text-slate-300 font-bold">bilimyol-core-api</span>
               </div>
 
               {/* API Tabs */}
-              <div className="flex items-center gap-1.5 text-xs font-mono">
+              <div className="flex flex-wrap items-center gap-1.5 text-xs">
                 <button
+                  type="button"
                   onClick={() => setActiveApiTab('diagnostics')}
-                  className={`px-3 py-1 rounded-lg transition-all cursor-pointer ${
+                  className={`px-3 py-1.5 rounded-lg transition-colors cursor-pointer whitespace-nowrap focus-visible:outline-2 focus-visible:outline-pitch-cyan ${
                     activeApiTab === 'diagnostics'
-                      ? 'bg-path/20 text-path border border-path/50 font-bold'
-                      : 'text-slate-400 hover:text-white'
+                      ? 'bg-pitch-cyan/20 text-pitch-cyan border border-pitch-cyan/50 font-bold'
+                      : 'text-slate-300 hover:text-white'
                   }`}
                 >
                   1. Diagnostika
                 </button>
                 <button
+                  type="button"
                   onClick={() => setActiveApiTab('lessons')}
-                  className={`px-3 py-1 rounded-lg transition-all cursor-pointer ${
+                  className={`px-3 py-1.5 rounded-lg transition-colors cursor-pointer whitespace-nowrap focus-visible:outline-2 focus-visible:outline-pitch-cyan ${
                     activeApiTab === 'lessons'
-                      ? 'bg-brand/20 text-path border border-brand/50 font-bold'
-                      : 'text-slate-400 hover:text-white'
+                      ? 'bg-brand/20 text-pitch-cyan border border-brand/50 font-bold'
+                      : 'text-slate-300 hover:text-white'
                   }`}
                 >
                   2. AI Generator
                 </button>
                 <button
+                  type="button"
                   onClick={() => setActiveApiTab('scoring')}
-                  className={`px-3 py-1 rounded-lg transition-all cursor-pointer ${
+                  className={`px-3 py-1.5 rounded-lg transition-colors cursor-pointer whitespace-nowrap focus-visible:outline-2 focus-visible:outline-pitch-cyan ${
                     activeApiTab === 'scoring'
                       ? 'bg-amber-500/20 text-amber-300 border border-amber-500/50 font-bold'
-                      : 'text-slate-400 hover:text-white'
+                      : 'text-slate-300 hover:text-white'
                   }`}
                 >
                   3. Anti-Cheat RPC
@@ -1488,10 +1575,10 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
             <div className="p-6 font-mono text-xs space-y-4">
               {activeApiTab === 'diagnostics' && (
                 <>
-                  <div className="text-slate-400 text-[11px]">
+                  <div className="text-slate-400 text-xs">
                     # Adaptiv Savol Tanlash Algoritmi (AdaptiveQuestionSelector.ts)
                   </div>
-                  <div className="p-4 rounded-xl bg-black/60 border border-white/5 text-path overflow-x-auto">
+                  <div className="p-4 rounded-xl bg-black/60 border border-white/5 text-pitch-cyan overflow-x-auto">
                     <pre>{`// O‘quvchi javobiga qarab qiyinlik darajasi real vaqtda moslashadi
 const nextQuestion = AdaptiveEngine.selectNextQuestion({
   currentSkillMastery: 42, // Foizda (0-100%)
@@ -1502,8 +1589,8 @@ const nextQuestion = AdaptiveEngine.selectNextQuestion({
 
 console.log('Keyingi optimal savol:', nextQuestion.id);`}</pre>
                   </div>
-                  <div className="text-slate-400 text-[11px]">Server Response (JSON):</div>
-                  <div className="p-4 rounded-xl bg-black/60 border border-path/40 text-mint overflow-x-auto">
+                  <div className="text-slate-400 text-xs">Server Response (JSON):</div>
+                  <div className="p-4 rounded-xl bg-black/60 border border-pitch-cyan/40 text-emerald-300 overflow-x-auto">
                     <pre>{`{
   "status": "ready",
   "skill_id": "skill_math_functions",
@@ -1517,13 +1604,13 @@ console.log('Keyingi optimal savol:', nextQuestion.id);`}</pre>
 
               {activeApiTab === 'lessons' && (
                 <>
-                  <div className="text-slate-400 text-[11px]">
-                    # Gemini 2.5 Flash bilan Dars Generatsiyasi (generate-lesson Edge Function)
+                  <div className="text-slate-400 text-xs">
+                    # Yo‘lchi AI (Gemini 3.6 Flash) bilan Dars Generatsiyasi (yolchi-tutor Edge Function)
                   </div>
-                  <div className="p-4 rounded-xl bg-black/60 border border-white/5 text-path overflow-x-auto">
-                    <pre>{`// Deno Edge Function: Google Gemini 2.5 Flash chaqiruvi
+                  <div className="p-4 rounded-xl bg-black/60 border border-white/5 text-pitch-cyan overflow-x-auto">
+                    <pre>{`// Deno Edge Function: Yo'lchi AI (Gemini 3.6 Flash) chaqiruvi
 const response = await aiClient.models.generateContent({
-  model: 'gemini-2.5-flash',
+  model: 'gemini-3.6-flash',
   contents: [
     { role: 'user', parts: [{ text: generateLessonPrompt(skill, currentScore) }] }
   ],
@@ -1534,8 +1621,8 @@ const response = await aiClient.models.generateContent({
   }
 });`}</pre>
                   </div>
-                  <div className="text-slate-400 text-[11px]">Server Response (JSON):</div>
-                  <div className="p-4 rounded-xl bg-black/60 border border-brand/40 text-path overflow-x-auto">
+                  <div className="text-slate-400 text-xs">Server Response (JSON):</div>
+                  <div className="p-4 rounded-xl bg-black/60 border border-brand/40 text-pitch-cyan overflow-x-auto">
                     <pre>{`{
   "lesson_id": "gen_lesson_9210",
   "title": "Chiziqli Funksiyaning Grafik Modeli",
@@ -1551,8 +1638,8 @@ const response = await aiClient.models.generateContent({
 
               {activeApiTab === 'scoring' && (
                 <>
-                  <div className="text-slate-400 text-[11px]">
-                    # PostgreSQL RPC: submit_answer_attempt() — Server-side xolis scoring va Anti-Cheat
+                  <div className="text-slate-400 text-xs">
+                    # PostgreSQL RPC: submit_answer_attempt() server-side xolis scoring va Anti-Cheat
                   </div>
                   <div className="p-4 rounded-xl bg-black/60 border border-white/5 text-amber-300 overflow-x-auto">
                     <pre>{`-- SQL RPC chaqiruvi (Frontend to‘g‘ri javob indeksini bila olmaydi)
@@ -1566,7 +1653,7 @@ SELECT public.submit_answer_attempt(
   p_idempotency_key := 'uuid-v4-client-token'
 );`}</pre>
                   </div>
-                  <div className="text-slate-400 text-[11px]">Server Response (JSON):</div>
+                  <div className="text-slate-400 text-xs">Server Response (JSON):</div>
                   <div className="p-4 rounded-xl bg-black/60 border border-amber-500/40 text-amber-300 overflow-x-auto">
                     <pre>{`{
   "is_correct": true,
@@ -1582,7 +1669,7 @@ SELECT public.submit_answer_attempt(
           </div>
         </section>
 
-        {/* 10. SECTION 7: INTERAKTIV AI-CHATBOT (SAVOL-JAVOB EMULATORI) */}
+        {/* 10. SECTION 7: INTERAKTIV YO‘LCHI AI CHATBOT */}
         <section id="ai-chatbot" className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10 relative">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -1591,40 +1678,45 @@ SELECT public.submit_answer_attempt(
             transition={{ duration: 0.6 }}
             className="text-center max-w-3xl mx-auto mb-16"
           >
-            <span className="text-mint bg-mint/80 px-3.5 py-1 rounded-full border border-mint/30 text-xs font-mono font-bold tracking-widest uppercase shadow-[0_0_15px_rgba(6,150,105,0.2)]">
-              QO‘SHIMCHA BONUS VAZIFA • LIVE DEMO
-            </span>
-            <h2 className="text-3xl sm:text-5xl font-black text-white mt-3 tracking-tight">
+            <h2 className="text-3xl sm:text-5xl font-black text-white mt-3 tracking-tight min-w-0 break-words">
               Yo‘lchi AI Bilan Jonli Muloqot
             </h2>
             <p className="text-slate-300 text-sm sm:text-base mt-3">
-              Yo‘lchi AI bilan hoziroq real vaqtda sinab ko‘ring yoki quyidagi namunaviy savollarni bosing.
+              Yo‘lchi AI bilan hoziroq real backend orqali sinab ko‘ring yoki quyidagi namunaviy savollarni bosing.
             </p>
           </motion.div>
 
-          <div className="max-w-3xl mx-auto rounded-3xl bg-slate-900/90 border border-white/15 overflow-hidden shadow-2xl backdrop-blur-2xl">
+          <div className="max-w-3xl mx-auto rounded-3xl bg-slate-900/90 border border-white/15 overflow-hidden shadow-editorial backdrop-blur-2xl">
             {/* Chat Header */}
-            <div className="p-4 bg-slate-950/80 border-b border-white/10 flex items-center justify-between">
+            <div className="p-4 bg-slate-950/80 border-b border-white/10 flex flex-wrap items-center justify-between gap-3">
               <div className="flex items-center gap-3">
                 <YolchiAIMascot size="sm" mood="happy" />
                 <div>
-                  <h4 className="text-sm font-bold text-white flex items-center gap-2">
+                  <h3 className="text-sm font-bold text-white flex items-center gap-2">
                     Yo‘lchi AI Mentori
-                    <span className="w-2 h-2 rounded-full bg-mint animate-pulse" />
-                  </h4>
-                  <p className="text-[10px] text-slate-400">Google Gemini 2.5 Flash bilan integratsiyalashgan</p>
+                  </h3>
+                  <p
+                    role="status"
+                    aria-live="polite"
+                    data-testid="pitch-provider-status"
+                    className="text-xs text-slate-300 font-medium"
+                  >
+                    {providerStatusLabel}
+                  </p>
                 </div>
               </div>
               <button
+                type="button"
                 onClick={onNavigateAiTutor}
-                className="text-xs text-path hover:text-path underline font-bold flex items-center gap-1 cursor-pointer"
+                className="text-xs text-pitch-cyan hover:text-white underline font-bold flex items-center gap-1 whitespace-nowrap cursor-pointer focus-visible:outline-2 focus-visible:outline-pitch-cyan"
               >
-                To‘liq ekranda ochish →
+                <span>To‘liq ekranda ochish</span>
+                <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
               </button>
             </div>
 
             {/* Chat Body */}
-            <div className="p-5 space-y-4 max-h-80 overflow-y-auto bg-black/40">
+            <div role="log" aria-label="Yo‘lchi AI suhbat tarixi" aria-live="polite" className="p-5 space-y-4 max-h-80 overflow-y-auto bg-black/40">
               {chatMessages.map((msg, idx) => (
                 <div
                   key={idx}
@@ -1633,14 +1725,14 @@ SELECT public.submit_answer_attempt(
                   <div
                     className={`max-w-[85%] p-4 rounded-2xl text-xs sm:text-sm leading-relaxed ${
                       msg.role === 'user'
-                        ? 'bg-gradient-to-r from-path to-brand text-white font-medium rounded-br-none shadow-md'
+                        ? 'bg-pitch-cyan text-slate-950 font-semibold rounded-br-none shadow-md'
                         : 'bg-slate-800/90 text-slate-200 rounded-bl-none border border-white/10 shadow-md'
                     }`}
                   >
-                    {msg.text}
+                    <p className="whitespace-pre-wrap">{msg.text}</p>
                     <div
-                      className={`text-[9px] mt-1 text-right ${
-                        msg.role === 'user' ? 'text-path' : 'text-slate-400'
+                      className={`text-[11px] mt-1 text-right ${
+                        msg.role === 'user' ? 'text-slate-900' : 'text-slate-400'
                       }`}
                     >
                       {msg.time}
@@ -1650,9 +1742,61 @@ SELECT public.submit_answer_attempt(
               ))}
 
               {isBotThinking && (
-                <div className="flex justify-start">
-                  <div className="p-3 rounded-2xl bg-slate-800 border border-white/10 text-xs text-path flex items-center gap-2 animate-pulse shadow-md">
-                    <Sparkles className="w-3.5 h-3.5 animate-spin" /> Yo‘lchi AI tahlil qilmoqda...
+                <div className="flex items-center justify-between gap-3">
+                  <div className="p-3 rounded-2xl bg-slate-800 border border-white/10 text-xs text-pitch-cyan flex items-center gap-2 motion-safe:animate-pulse motion-reduce:animate-none shadow-md">
+                    <Sparkles className="w-3.5 h-3.5 motion-safe:animate-spin motion-reduce:animate-none" aria-hidden="true" /> Yo‘lchi AI tahlil qilmoqda…
+                  </div>
+                  <button
+                    type="button"
+                    onClick={handleCancelQuestion}
+                    className="px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 border border-white/15 text-xs font-semibold text-slate-200 inline-flex items-center gap-1.5 cursor-pointer transition-colors focus-visible:outline-2 focus-visible:outline-path"
+                  >
+                    <XCircle className="w-3.5 h-3.5 text-coral" aria-hidden="true" />
+                    <span>Bekor qilish</span>
+                  </button>
+                </div>
+              )}
+
+              {chatError && (
+                <div
+                  role="alert"
+                  data-testid="pitch-chat-error"
+                  className="p-4 rounded-2xl bg-rose-950/70 border border-coral/50 text-xs sm:text-sm text-rose-100 space-y-3"
+                >
+                  <div className="flex items-start gap-2">
+                    <AlertTriangle className="w-4 h-4 text-coral shrink-0 mt-0.5" aria-hidden="true" />
+                    <div className="space-y-1">
+                      <p className="font-semibold">
+                        {chatError.isTimeout
+                          ? 'Yo‘lchi AI javob vaqti tugadi yoki so‘rov bekor qilindi. Qayta urinib ko‘ring.'
+                          : t(chatError.messageKey)}
+                      </p>
+                      {chatError.isUnauthorized && (
+                        <p className="text-xs text-rose-200">
+                          Jonli Yo‘lchi AI bilan ishlash uchun hisobga kiring yoki Demo rejimini yoqing.
+                        </p>
+                      )}
+                    </div>
+                  </div>
+                  <div className="flex flex-wrap items-center gap-2">
+                    <button
+                      type="button"
+                      onClick={() => void handleSendQuestion(chatError.prompt, true)}
+                      disabled={isBotThinking}
+                      className="px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-xs font-bold text-white inline-flex items-center gap-1.5 cursor-pointer transition-colors disabled:opacity-50 disabled:cursor-not-allowed focus-visible:outline-2 focus-visible:outline-path"
+                    >
+                      <RefreshCw className="w-3.5 h-3.5" aria-hidden="true" />
+                      <span>Qayta urinish</span>
+                    </button>
+                    {chatError.isUnauthorized && (
+                      <button
+                        type="button"
+                        onClick={onNavigateAiTutor}
+                        className="px-3 py-1.5 rounded-xl bg-pitch-cyan hover:bg-pitch-cyan/90 text-xs font-bold text-slate-950 inline-flex items-center gap-1.5 cursor-pointer transition-colors focus-visible:outline-2 focus-visible:outline-pitch-cyan"
+                      >
+                        <span>Hisobga kirish</span>
+                      </button>
+                    )}
                   </div>
                 </div>
               )}
@@ -1660,37 +1804,54 @@ SELECT public.submit_answer_attempt(
 
             {/* Quick Sample Prompts */}
             <div className="p-3 bg-slate-950/60 border-t border-white/10">
-              <div className="text-[11px] text-slate-400 font-bold mb-2">Namunaviy savollar (bir marta bosing):</div>
+              <div className="text-xs text-slate-400 font-bold mb-2">Namunaviy savollar (bir marta bosing):</div>
               <div className="flex flex-wrap gap-2">
-                {samplePrompts.map((p, idx) => (
+                {SAMPLE_PROMPTS.map((promptText, idx) => (
                   <button
+                    type="button"
                     key={idx}
-                    onClick={() => handleSendQuestion(p.q)}
-                    className="text-left text-[11px] px-3 py-1.5 rounded-xl bg-white/[0.04] hover:bg-white/10 border border-white/10 text-slate-300 hover:text-white shadow-sm transition-colors cursor-pointer"
+                    disabled={isBotThinking}
+                    onClick={() => void handleSendQuestion(promptText)}
+                    className="text-left text-xs px-3 py-1.5 rounded-xl bg-white/[0.04] hover:bg-white/10 border border-white/10 text-slate-300 hover:text-white shadow-sm transition-colors cursor-pointer inline-flex items-center gap-1.5 disabled:opacity-50 disabled:cursor-not-allowed focus-visible:outline-2 focus-visible:outline-path"
                   >
-                    💡 {p.q}
+                    <Lightbulb className="w-3.5 h-3.5 text-amber-300 shrink-0" aria-hidden="true" />
+                    <span>{promptText}</span>
                   </button>
                 ))}
               </div>
             </div>
 
             {/* Chat Input */}
-            <div className="p-3 bg-slate-900 border-t border-white/10 flex items-center gap-2">
+            <form
+              onSubmit={(e) => {
+                e.preventDefault();
+                void handleSendQuestion();
+              }}
+              className="p-3 bg-slate-900 border-t border-white/10 flex items-center gap-2"
+            >
               <input
                 type="text"
+                aria-label="Yo‘lchi AI ga savol yozing"
                 value={inputQuestion}
                 onChange={(e) => setInputQuestion(e.target.value)}
-                onKeyDown={(e) => e.key === 'Enter' && handleSendQuestion()}
-                placeholder="Yo‘lchi AI ga ixtiyoriy savol bering..."
-                className="flex-1 bg-black/50 border border-white/15 rounded-xl px-4 py-2.5 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-path focus:bg-black/70"
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter' && !e.nativeEvent.isComposing) {
+                    e.preventDefault();
+                    void handleSendQuestion();
+                  }
+                }}
+                placeholder="Yo‘lchi AI ga ixtiyoriy savol bering…"
+                className="flex-1 h-11 min-w-0 bg-pitch-surface border-2 border-pitch-cyan/60 rounded-xl px-4 text-xs text-white placeholder-slate-400 focus-visible:outline-2 focus-visible:outline-pitch-cyan focus:border-pitch-cyan focus:bg-slate-900"
               />
               <button
-                onClick={() => handleSendQuestion()}
-                className="p-2.5 bg-gradient-to-r from-path to-brand hover:from-path hover:to-brand text-slate-950 rounded-xl font-bold transition-colors cursor-pointer shadow-md"
+                type="submit"
+                aria-label="Savolni yuborish"
+                disabled={isBotThinking || !inputQuestion.trim()}
+                className="h-11 px-4 bg-pitch-cyan hover:bg-pitch-cyan/90 text-slate-950 rounded-xl font-bold transition-colors cursor-pointer shadow-md inline-flex items-center justify-center disabled:opacity-50 disabled:cursor-not-allowed focus-visible:outline-2 focus-visible:outline-pitch-cyan"
               >
-                <Send className="w-4 h-4" />
+                <Send className="w-4 h-4" aria-hidden="true" />
               </button>
-            </div>
+            </form>
           </div>
         </section>
 
@@ -1698,43 +1859,43 @@ SELECT public.submit_answer_attempt(
         <section id="demo-cta" className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10 relative">
           <motion.div
             whileHover={{ scale: 1.01 }}
-            className="p-8 sm:p-14 rounded-3xl bg-gradient-to-r from-path/70 via-ink/70 to-ink/70 border-2 border-path/40 shadow-[0_0_80px_rgba(13,154,214,0.25)] text-center max-w-4xl mx-auto space-y-6 text-white backdrop-blur-2xl relative overflow-hidden"
+            className="p-8 sm:p-14 rounded-3xl bg-pitch-surface border-2 border-pitch-cyan/40 shadow-paper text-center max-w-4xl mx-auto space-y-6 text-white backdrop-blur-2xl relative overflow-hidden"
           >
-            <div className="absolute top-0 right-0 w-80 h-80 bg-path/10 rounded-full blur-3xl pointer-events-none" />
-
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 text-path text-xs font-black backdrop-blur-md border border-white/15">
-              <Play className="w-3.5 h-3.5 fill-current" />
-              6-TALAB: /demo SAHIFASI TAYYOR
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 text-pitch-cyan text-xs font-black backdrop-blur-md border border-white/15">
+              <Play className="w-3.5 h-3.5 fill-current" aria-hidden="true" />
+              6-talab: /demo sahifasi tayyor
             </div>
 
-            <h2 className="text-3xl sm:text-5xl font-black text-white tracking-tight">
-              Haqiqiy Ekran Yozuvi & Ovozli Demo Video
+            <h2 className="text-3xl sm:text-5xl font-black text-white tracking-tight min-w-0 break-words">
+              Haqiqiy Ekran Yozuvi va Ovozli Demo Video
             </h2>
 
             <p className="text-slate-300 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
-              Hakamlar va investorlar uchun platformaning to‘liq 1–5 daqiqalik dars jarayoni, diagnostikasi va ishlash mexanizmi aks etgan maxsus <strong>/demo</strong> sahifasi tayyorlandi.
+              Hakamlar va investorlar uchun platformaning to‘liq 1-5 daqiqalik dars jarayoni, diagnostikasi va ishlash mexanizmi aks etgan maxsus <strong>/demo</strong> sahifasi tayyorlandi.
             </p>
 
             <div className="flex flex-wrap items-center justify-center gap-4 pt-4">
               <button
+                type="button"
                 onClick={() => {
                   triggerCelebration();
                   onNavigateDemo();
                 }}
-                className="px-8 py-4 rounded-2xl bg-white hover:bg-slate-100 text-slate-950 font-black text-base shadow-2xl flex items-center gap-2.5 cursor-pointer transition-all transform hover:-translate-y-0.5 active:scale-[0.98]"
+                className="px-8 py-4 rounded-2xl bg-white hover:bg-slate-100 text-slate-950 font-black text-base shadow-editorial flex items-center gap-2.5 cursor-pointer transition-transform hover:-translate-y-0.5 active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-path"
               >
                 <span className="text-slate-950 font-black">/demo Sahifasiga O‘tish</span>
-                <ArrowRight className="w-4 h-4 text-slate-950" />
+                <ArrowRight className="w-4 h-4 text-slate-950" aria-hidden="true" />
               </button>
 
               <button
+                type="button"
                 onClick={() => {
                   triggerCelebration();
                   onNavigateApp();
                 }}
-                className="px-8 py-4 rounded-2xl bg-slate-900/90 hover:bg-slate-800 text-white font-bold text-base border border-white/25 hover:border-path shadow-xl backdrop-blur-md flex items-center gap-2.5 transition-all transform hover:-translate-y-0.5 active:scale-[0.98] cursor-pointer"
+                className="px-8 py-4 rounded-2xl bg-slate-900/90 hover:bg-slate-800 text-white font-bold text-base border border-white/25 hover:border-path shadow-editorial backdrop-blur-md flex items-center gap-2.5 transition-colors transform hover:-translate-y-0.5 active:scale-[0.98] cursor-pointer focus-visible:outline-2 focus-visible:outline-path"
               >
-                <Zap className="w-4 h-4 text-amber-400 fill-amber-400/30" />
+                <Zap className="w-4 h-4 text-amber-400 fill-amber-400/30" aria-hidden="true" />
                 <span className="text-white font-bold">Jonli Prototip</span>
               </button>
             </div>
@@ -1747,18 +1908,16 @@ SELECT public.submit_answer_attempt(
             <BilimYolLogo size="md" variant="dark" />
           </div>
           <p className="text-xs text-slate-400 max-w-xl mx-auto">
-            BilimYo‘l Smart Edu — Pitch Day 3.0 (AIFU) ishtirokchisi. Barcha huquqlar himoyalangan © 2026.
+            BilimYo‘l Smart Edu: Pitch Day 3.0 (AIFU) ishtirokchisi. Barcha huquqlar himoyalangan © 2026.
           </p>
-          <div className="flex flex-wrap items-center justify-center gap-4 text-xs font-bold text-path">
-            <button onClick={onNavigateDemo} className="hover:underline cursor-pointer">
+          <div className="flex flex-wrap items-center justify-center gap-6 text-xs font-bold text-pitch-cyan">
+            <button type="button" onClick={onNavigateDemo} className="hover:underline cursor-pointer focus-visible:outline-2 focus-visible:outline-pitch-cyan">
               /demo Sahifasi
             </button>
-            <span className="text-slate-600">•</span>
-            <button onClick={onNavigateApp} className="hover:underline cursor-pointer">
+            <button type="button" onClick={onNavigateApp} className="hover:underline cursor-pointer focus-visible:outline-2 focus-visible:outline-pitch-cyan">
               Jonli Prototip
             </button>
-            <span className="text-slate-600">•</span>
-            <a href="https://pitch-day.uz" target="_blank" rel="noreferrer" className="hover:underline">
+            <a href="https://pitch-day.uz" target="_blank" rel="noreferrer" className="hover:underline focus-visible:outline-2 focus-visible:outline-pitch-cyan">
               pitch-day.uz Rasmiy Sayti
             </a>
           </div>

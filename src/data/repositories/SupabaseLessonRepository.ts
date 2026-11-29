@@ -1,9 +1,8 @@
 import { ILessonRepository } from '@/domain/repositories/ILessonRepository';
-import { Lesson, LessonFlashcard } from '@/domain/entities/Lesson';
+import { Lesson } from '@/domain/entities/Lesson';
 import {
-  isSafeLessonAudioSource,
-  isSafeLessonImageSource,
   readApprovedLessonMedia,
+  sanitizeFlashcards,
 } from '@/domain/entities/LessonMedia';
 import { Question, QuestionType } from '@/domain/entities/Question';
 import { LearningPathNode } from '@/domain/entities/LearningPathNode';
@@ -97,6 +96,9 @@ const sanitizeQuestion = (raw: any, courseId: string, skillId: string): Question
 
   return {
     id: raw.id,
+    ...(typeof (raw.practiceItemId || raw.practice_item_id) === 'string'
+      ? { practiceItemId: raw.practiceItemId || raw.practice_item_id }
+      : {}),
     courseId,
     skillId: resolvedSkillId,
     ...(typeof (raw.skillDomain || raw.skill_domain) === 'string'
@@ -163,52 +165,6 @@ const isValidReinforcementShape = (q: Question | undefined): q is Question => {
   return Array.isArray(q.options) && q.options.length >= 2;
 };
 
-const sanitizeFlashcards = (raw: unknown): LessonFlashcard[] | undefined => {
-  if (!Array.isArray(raw)) return undefined;
-  const valid: LessonFlashcard[] = [];
-  for (const item of raw) {
-    if (
-      !item ||
-      typeof item !== 'object' ||
-      typeof (item as LessonFlashcard).id !== 'string' ||
-      typeof (item as LessonFlashcard).front !== 'string' ||
-      typeof (item as LessonFlashcard).backUz !== 'string' ||
-      typeof (item as LessonFlashcard).backRu !== 'string' ||
-      typeof (item as LessonFlashcard).example !== 'string' ||
-      typeof (item as LessonFlashcard).exampleUz !== 'string' ||
-      typeof (item as LessonFlashcard).exampleRu !== 'string'
-    ) {
-      continue;
-    }
-    const card = item as LessonFlashcard;
-    const audioSrc = isSafeLessonAudioSource(card.audioSrc) ? card.audioSrc : undefined;
-    const imageSrc = isSafeLessonImageSource(card.imageSrc) ? card.imageSrc : undefined;
-    valid.push({
-      id: card.id,
-      front: card.front,
-      backUz: card.backUz,
-      backRu: card.backRu,
-      ...(typeof card.ipa === 'string' ? { ipa: card.ipa } : {}),
-      ...(typeof card.ipaAmE === 'string' ? { ipaAmE: card.ipaAmE } : {}),
-      ...(typeof card.partOfSpeech === 'string' ? { partOfSpeech: card.partOfSpeech } : {}),
-      ...(typeof card.cefrLevel === 'string' ? { cefrLevel: card.cefrLevel } : {}),
-      example: card.example,
-      exampleUz: card.exampleUz,
-      exampleRu: card.exampleRu,
-      ...(audioSrc ? { audioSrc } : {}),
-      ...(imageSrc ? { imageSrc } : {}),
-      ...(imageSrc && typeof card.alt === 'string' && card.alt.trim()
-        ? { alt: card.alt.trim() }
-        : {}),
-      ...(imageSrc && typeof card.altRu === 'string' && card.altRu.trim()
-        ? { altRu: card.altRu.trim() }
-        : {}),
-      ...(card.srsDefaults ? { srsDefaults: card.srsDefaults } : {}),
-    });
-  }
-  return valid.length > 0 ? valid : undefined;
-};
-
 const sanitizeSteps = (steps: unknown, courseId: string, skillId: string, fallbackQuestion?: Question): Lesson['steps'] => {
   if (!Array.isArray(steps)) return [];
   return steps.map((step: any, index) => {
@@ -255,6 +211,25 @@ export function mapLearnerLesson(row: any): Lesson {
   }
   const rawAlt = row.alternate_exercise || row.alternateExercise;
   const alternateExercise = rawAlt ? sanitizeQuestion(rawAlt, row.course_id, row.skill_id) : undefined;
+  const isDeterministicFallback =
+    row.is_fallback === true ||
+    row.isFallback === true ||
+    row.generation_model === 'deterministic-fallback';
+  const hasAiProvenance = Boolean(
+    row.generation_model ||
+      row.provider ||
+      row.is_ai_generated === true ||
+      row.isAiGenerated === true ||
+      String(row.id ?? '').startsWith('lesson_ai_'),
+  );
+  const isAiGenerated = !isDeterministicFallback && hasAiProvenance;
+  const isFormativeOnly =
+    row.is_formative_only === true ||
+    row.isFormativeOnly === true ||
+    isAiGenerated ||
+    isDeterministicFallback ||
+    String(row.id ?? '').startsWith('lesson_ai_') ||
+    String(row.id ?? '').startsWith('lesson_fallback_');
   return {
     id: row.id,
     courseId: row.course_id,
@@ -289,8 +264,9 @@ export function mapLearnerLesson(row: any): Lesson {
     requiresMastery: Boolean(row.requires_mastery || row.requiresMastery || steps.some((step) => step.masteryCheckpoint)),
     reinforcementExercise,
     ...(alternateExercise ? { alternateExercise } : {}),
-    isAiGenerated: Boolean(row.generation_model && row.generation_model !== 'deterministic-fallback'),
-    isDeterministicFallback: row.generation_model === 'deterministic-fallback',
+    isAiGenerated,
+    isDeterministicFallback,
+    ...(isFormativeOnly ? { isFormativeOnly: true } : {}),
   };
 }
 
@@ -470,6 +446,10 @@ export class SupabaseLessonRepository implements ILessonRepository {
     // `generated_lessons` table is exclusively the Edge Function's
     // responsibility (service_role) — clients must never write the shared
     // cache, otherwise one learner could poison content for everyone.
+    // Never cache deterministic fallback lessons so recovery retries live generation cleanly.
+    if (lesson.isDeterministicFallback || lesson.id.startsWith('lesson_fallback_')) {
+      return;
+    }
     if (isDemoRuntimeActive() || !isSupabaseConfigured) {
       await (await this.demoRepository()).saveLesson(lesson);
       return;

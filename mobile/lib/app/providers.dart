@@ -2210,17 +2210,24 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
         if (!_isCurrent(session, step, generation)) return;
 
         final submitUseCase = ref.read(submitLessonAnswerUseCaseProvider);
-        result = await submitUseCase.execute(
-          question: question,
-          lessonId: lesson.id,
-          selectedIndex: selectedIndex,
-          selectedText: selectedText,
-          matchedPairs: matchedPairsSnapshot,
-          orderedTokens: orderedTokensSnapshot,
-          checkedCriteriaIds: checkedCriteriaSnapshot,
-          idempotencyKey: attemptId,
-          uiLocale: resolvedLocale,
-        );
+        result = (lesson.isFormativePractice && question.usesOptionSelection)
+            ? await submitUseCase.executeAIPractice(
+                question: question,
+                lessonId: lesson.id,
+                selectedIndex: selectedIndex,
+                uiLocale: resolvedLocale,
+              )
+            : await submitUseCase.execute(
+                question: question,
+                lessonId: lesson.id,
+                selectedIndex: selectedIndex,
+                selectedText: selectedText,
+                matchedPairs: matchedPairsSnapshot,
+                orderedTokens: orderedTokensSnapshot,
+                checkedCriteriaIds: checkedCriteriaSnapshot,
+                idempotencyKey: attemptId,
+                uiLocale: resolvedLocale,
+              );
         justSubmitted = true;
         final gradedData = <String, dynamic>{
           ...submittingData,
@@ -2379,7 +2386,10 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
   }
 
   void openReinforcement() {
-    if (state.lesson == null || state.isSubmittingAnswer || state.isCompleted) {
+    if (state.lesson == null ||
+        state.lesson!.isFormativePractice ||
+        state.isSubmittingAnswer ||
+        state.isCompleted) {
       return;
     }
     state = state.copyWith(showReinforcementSheet: true);
@@ -2443,10 +2453,12 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
       );
       return false;
     }
-    await ref
-        .read(learnerRepositoryProvider)
-        .markLessonCompleted(lesson.id, courseId: lesson.courseId);
-    if (!_isCurrent(session, step, answer)) return false;
+    if (!lesson.isFormativePractice) {
+      await ref
+          .read(learnerRepositoryProvider)
+          .markLessonCompleted(lesson.id, courseId: lesson.courseId);
+      if (!_isCurrent(session, step, answer)) return false;
+    }
     final storage = ref.read(localStorageServiceProvider);
     await storage.clearPassedLessonQuestionIds(
       accountScope: _storageAccountScope,

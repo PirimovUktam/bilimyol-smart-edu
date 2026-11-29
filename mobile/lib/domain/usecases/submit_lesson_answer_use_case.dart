@@ -1,5 +1,6 @@
 import 'dart:collection';
 import 'dart:convert';
+import '../../core/config/supabase_config.dart';
 import '../../core/utils/attempt_uuid.dart';
 import '../entities/question.dart';
 import '../personalization/starter_question_feedback.dart';
@@ -244,6 +245,70 @@ class SubmitLessonAnswerUseCase {
       correctOption: correctOption,
       explanation: attempt.explanation ?? question.localizedExplanation(uiLocale),
       optionFeedback: isCorrect
+          ? null
+          : question.localizedOptionFeedback(selectedOption, uiLocale),
+    );
+  }
+
+  Future<LessonAnswerResult> executeAIPractice({
+    required Question question,
+    required String lessonId,
+    required int selectedIndex,
+    String uiLocale = 'uz',
+  }) async {
+    if (selectedIndex < 0 || selectedIndex >= question.options.length) {
+      throw ArgumentError('Javob varianti tanlanmagan.');
+    }
+    final selectedOption = question.options[selectedIndex];
+    final itemId = (question.practiceItemId != null &&
+            question.practiceItemId!.trim().isNotEmpty)
+        ? question.practiceItemId!.trim()
+        : question.id;
+
+    AnswerAttemptRecord attempt;
+    if (!SupabaseConfig.isDemoModeActive || question.correctIndex < 0) {
+      attempt = await learnerRepository.submitAIPracticeAttempt(
+        itemId: itemId,
+        selectedIndex: selectedIndex,
+        courseId: question.courseId,
+        skillId: question.skillId,
+        lessonId: lessonId,
+        selectedAnswer: selectedOption,
+      );
+    } else {
+      final isCorrectLocal = selectedIndex == question.correctIndex;
+      final localCorrectOption =
+          (question.correctIndex >= 0 &&
+                  question.correctIndex < question.options.length)
+              ? question.options[question.correctIndex]
+              : '';
+      return LessonAnswerResult(
+        isCorrect: isCorrectLocal,
+        selectedOption: selectedOption,
+        correctOption: localCorrectOption,
+        explanation: question.localizedExplanation(uiLocale),
+        optionFeedback: isCorrectLocal
+            ? null
+            : question.localizedOptionFeedback(selectedOption, uiLocale),
+      );
+    }
+
+    final localCorrectOption =
+        (question.correctIndex >= 0 &&
+                question.correctIndex < question.options.length)
+            ? question.options[question.correctIndex]
+            : '';
+    final correctOption = (attempt.correctOption != null &&
+            attempt.correctOption!.isNotEmpty)
+        ? attempt.correctOption!
+        : localCorrectOption;
+
+    return LessonAnswerResult(
+      isCorrect: attempt.isCorrect,
+      selectedOption: selectedOption,
+      correctOption: correctOption,
+      explanation: attempt.explanation ?? question.localizedExplanation(uiLocale),
+      optionFeedback: attempt.isCorrect
           ? null
           : question.localizedOptionFeedback(selectedOption, uiLocale),
     );

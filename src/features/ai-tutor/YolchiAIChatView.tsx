@@ -10,6 +10,7 @@ import { useRoadmapStore } from '@/app/store/useRoadmapStore';
 import { useAuth } from '@/core/context/AuthContext';
 import { readTutorHistory, writeTutorHistory, type TutorMessage } from '@/core/runtime/tutorHistory';
 import { GeminiAITutorService, GeminiAIServiceError } from '@/data/services/GeminiAITutorService';
+import type { AITutorTelemetry } from '@/data/services/IAITutorService';
 import type { MessageKey } from '@/core/locales/messages';
 import { YolchiMessageBubble, YolchiTypingIndicator } from '@/features/ai-tutor/YolchiMessageBubble';
 import { Button } from '@/presentation/components/Button';
@@ -19,6 +20,37 @@ import { PageHeader } from '@/presentation/components/PageHeader';
 import { YolchiAIMascot } from '@/presentation/components/YolchiAIMascot';
 
 const tutor = new GeminiAITutorService();
+
+function formatChatProviderStatus(
+  meta: AITutorTelemetry | null,
+  isDemoMode: boolean,
+  demoLabel: string,
+  offlineFallbackLabel: string,
+): string | null {
+  if (meta) {
+    if (meta.isDeterministicFallback || meta.isFallback || meta.provider === 'deterministic-fallback') {
+      return isDemoMode ? demoLabel : offlineFallbackLabel;
+    }
+    const providerRaw = meta.provider?.trim().toLowerCase();
+    if (providerRaw && providerRaw !== 'none' && providerRaw !== 'unknown') {
+      const providerName =
+        providerRaw === 'gemini'
+          ? 'Gemini'
+          : providerRaw === 'opencode'
+            ? 'OpenCode'
+            : providerRaw === 'custom-openai'
+              ? 'Custom AI'
+              : meta.provider!;
+      const modelPart = meta.model && meta.model !== 'unknown' ? ` · ${meta.model}` : '';
+      const latencyPart = typeof meta.latencyMs === 'number' && meta.latencyMs > 0 ? ` · ${meta.latencyMs} ms` : '';
+      return `${providerName}${modelPart}${latencyPart}`;
+    }
+    if (meta.model && meta.model !== 'unknown') {
+      return meta.model;
+    }
+  }
+  return isDemoMode ? demoLabel : null;
+}
 const time = new Intl.DateTimeFormat('uz-Latn', { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Tashkent' });
 const prompts = [
   { get title() { return t('tutor.explain'); }, icon: Lightbulb },
@@ -123,6 +155,7 @@ export function TutorConversation({
   const [draft, setDraft] = useState('');
   const [waiting, setWaiting] = useState(false);
   const [failure, setFailure] = useState<{ prompt: string; error: MessageKey } | null>(null);
+  const [lastResponseMeta, setLastResponseMeta] = useState<AITutorTelemetry | null>(null);
   const [streamingState, setStreamingState] = useState<{ id: string; visibleLength: number } | null>(null);
   const [showLatest, setShowLatest] = useState(false);
   const stream = useRef<HTMLDivElement>(null);
@@ -225,6 +258,15 @@ export function TutorConversation({
       });
       if (mounted.current) {
         const aiId = crypto.randomUUID();
+        setLastResponseMeta({
+          provider: response.provider,
+          model: response.model,
+          isFallback: response.isFallback,
+          isDeterministicFallback: response.isDeterministicFallback,
+          status: response.status,
+          latencyMs: response.latencyMs,
+          errorCategory: response.errorCategory,
+        });
         keep([...next, { id: aiId, sender: 'ai', text: response.answer, time: Date.now() }]);
         startStreamingReveal(aiId, response.answer);
       }
@@ -302,7 +344,25 @@ export function TutorConversation({
               <Sparkles aria-hidden="true" className="size-5" />
             </span>
             <div>
-              <h2 className="heading font-extrabold">{t('tutor.chat')}</h2>
+              <div className="flex flex-wrap items-center gap-2">
+                <h2 className="heading font-extrabold">{t('tutor.chat')}</h2>
+                {(() => {
+                  const statusLabel = formatChatProviderStatus(
+                    lastResponseMeta,
+                    isDemoMode,
+                    t('tutor.demoAnswers'),
+                    t('tutor.offlineFallback'),
+                  );
+                  return statusLabel ? (
+                    <span
+                      data-testid="tutor-provider-status"
+                      className="rounded-full border border-hairline bg-paper px-2.5 py-0.5 text-[11px] font-semibold text-slatefine"
+                    >
+                      {statusLabel}
+                    </span>
+                  ) : null;
+                })()}
+              </div>
               <p className="break-words text-xs font-medium text-slatefine">
                 {isDemoMode ? t('tutor.demoAnswers') : topic ?? courseTitle ?? t('tutor.generalQuestions')}
               </p>
@@ -316,6 +376,7 @@ export function TutorConversation({
               onClick={() => {
                 keep([]);
                 setFailure(null);
+                setLastResponseMeta(null);
                 input.current?.focus();
               }}
               leftIcon={<Plus aria-hidden="true" className="size-4" />}

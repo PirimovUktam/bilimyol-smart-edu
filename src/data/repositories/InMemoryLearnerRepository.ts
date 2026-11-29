@@ -4,6 +4,7 @@ import {
   PlacementAttemptData,
   ReinforcementCompletionContext,
   SubmitAnswerAttemptRequest,
+  SubmitAIPracticeAttemptRequest,
   SubmitAnswerAttemptResult,
   DailyActivitySummary,
 } from '@/domain/repositories/ILearnerRepository';
@@ -519,7 +520,49 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
     return { isCorrect: question?.correctIndex === selectedIndex };
   }
 
+  private isFormativeAILessonId(lessonId?: string | null): boolean {
+    if (!lessonId) return false;
+    const trimmed = lessonId.trim();
+    if (!trimmed) return false;
+    if (trimmed.startsWith('reinf_lesson_')) {
+      return this.isFormativeAILessonId(trimmed.slice('reinf_lesson_'.length));
+    }
+    return (
+      trimmed.startsWith('lesson_ai_') ||
+      trimmed.startsWith('lesson_fallback') ||
+      trimmed.startsWith('lesson_gen_') ||
+      trimmed.startsWith('ai_lesson_') ||
+      trimmed.startsWith('reinf_ai_') ||
+      trimmed.startsWith('reinf_fallback_') ||
+      trimmed.startsWith('reinf_gen_')
+    );
+  }
+
+  private isFormativeAIQuestionId(questionId?: string | null): boolean {
+    if (!questionId) return false;
+    const trimmed = questionId.trim();
+    if (!trimmed) return false;
+    if (this.findQuestionById(trimmed)) return false;
+    return (
+      trimmed.startsWith('ai_') ||
+      trimmed.startsWith('q_ai_') ||
+      trimmed.startsWith('ai_q_') ||
+      trimmed.startsWith('q_eng_ai_') ||
+      trimmed.startsWith('q_eng_gen_') ||
+      trimmed.startsWith('q_fallback_') ||
+      trimmed.startsWith('q_demo_') ||
+      trimmed.startsWith('q_gen_') ||
+      trimmed.startsWith('q_reinf_') ||
+      trimmed.startsWith('fallback_')
+    );
+  }
+
   async markLessonCompleted(lessonId: string, courseId?: string | null): Promise<void> {
+    // FIX-P0-18: AI / deterministic-fallback lessons are formative practice only
+    // and never grant official completion, XP, or streak progress.
+    if (this.isFormativeAILessonId(lessonId)) {
+      return;
+    }
     if (!this.profile.completedLessonIds.includes(lessonId)) {
       this.profile.completedLessonIds.push(lessonId);
       const roadmapNodes = courseId
@@ -551,6 +594,12 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
   }
 
   async markReinforcementCompleted(reinforcementId: string, _context?: ReinforcementCompletionContext): Promise<void> {
+    if (
+      this.isFormativeAILessonId(reinforcementId) ||
+      this.isFormativeAIQuestionId(_context?.questionId)
+    ) {
+      return;
+    }
     if (!this.profile.completedReinforcementIds.includes(reinforcementId)) {
       this.profile.completedReinforcementIds.push(reinforcementId);
       const prevXp = this.profile.xp || 0;
@@ -753,6 +802,29 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
       isCorrect = correctIndex !== undefined ? request.selectedIndex === correctIndex : false;
     }
 
+    const isFormativeAI =
+      this.isFormativeAILessonId(request.lessonId) ||
+      this.isFormativeAIQuestionId(request.questionId);
+
+    if (isFormativeAI) {
+      const existingCourseId = request.courseId;
+      const skillScore = this.profile.scoresByCourse[existingCourseId]?.[request.skillId]?.score ?? 0;
+      const overall = SkillScoringEngine.computeOverallScore(
+        this.profile.scoresByCourse[existingCourseId] || {},
+      );
+      return {
+        isCorrect,
+        correctIndex,
+        correctOption,
+        explanation,
+        newSkillScore: skillScore,
+        overallScore: overall,
+        xpAwarded: 0,
+        totalXp: this.profile.xp,
+        alreadyProcessed: false,
+      };
+    }
+
     if (explicitKey) {
       this.processedActionKeys.add(explicitKey);
     }
@@ -828,7 +900,62 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
     };
   }
 
+  async submitAIPracticeAttempt(request: SubmitAIPracticeAttemptRequest): Promise<SubmitAnswerAttemptResult> {
+    const lang = request.language ?? 'uz';
+    const itemId = request.itemId?.trim();
+    if (!itemId) {
+      throw new Error('Amaliy mashq identifikatori yetishmaydi.');
+    }
+    const runtimeKey = getQuestionAnswerKey(itemId);
+    let isCorrect = false;
+    let correctIndex: number | undefined;
+    let correctOption: string | undefined;
+    let explanation =
+      lang === 'ru'
+        ? 'Учебная практика проверена (официальный XP и уровень не изменяются).'
+        : 'Amaliy mashq tekshirildi (rasmiy XP va o‘zlashtirish o‘zgarmaydi).';
+
+    if (runtimeKey) {
+      correctIndex = runtimeKey.correctIndex;
+      isCorrect = request.selectedIndex === correctIndex;
+      correctOption = runtimeKey.options[correctIndex];
+      if (runtimeKey.explanation) explanation = runtimeKey.explanation;
+    }
+
+    const courseId = request.courseId ?? this.profile.selectedCourseId ?? '';
+    const skillScore =
+      courseId && request.skillId
+        ? this.profile.scoresByCourse[courseId]?.[request.skillId]?.score ?? 0
+        : 0;
+    const overall = courseId
+      ? SkillScoringEngine.computeOverallScore(this.profile.scoresByCourse[courseId] || {})
+      : 0;
+
+    return {
+      isCorrect,
+      correctIndex,
+      correctOption,
+      explanation,
+      newSkillScore: skillScore,
+      overallScore: overall,
+      xpAwarded: 0,
+      totalXp: this.profile.xp,
+      alreadyProcessed: false,
+    };
+  }
+
   async recordAnswerAttempt(attempt: Omit<AnswerAttemptRecord, 'id' | 'timestamp'>): Promise<AnswerAttemptRecord> {
+    if (
+      this.isFormativeAILessonId(attempt.lessonId) ||
+      this.isFormativeAIQuestionId(attempt.questionId)
+    ) {
+      return {
+        ...attempt,
+        xpAwarded: 0,
+        id: 'att_formative_' + Date.now(),
+        timestamp: Date.now(),
+      };
+    }
     const explicitKey = attempt.idempotencyKey?.trim() || undefined;
     if (attempt.idempotencyKey !== undefined && !explicitKey) {
       throw new Error('Idempotency kaliti bo‘sh satr bo‘lishi mumkin emas.');

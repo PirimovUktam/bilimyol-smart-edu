@@ -205,6 +205,16 @@ class Lesson {
   final Question reinforcementExercise;
   final Question? alternateExercise;
   final bool requiresMastery;
+  final bool isAiGenerated;
+  final bool isDeterministicFallback;
+  final bool isFormativeOnly;
+
+  bool get isFormativePractice =>
+      isFormativeOnly ||
+      isAiGenerated ||
+      isDeterministicFallback ||
+      id.startsWith('lesson_ai_') ||
+      id.startsWith('lesson_fallback_');
 
   const Lesson({
     required this.id,
@@ -230,6 +240,9 @@ class Lesson {
     required this.reinforcementExercise,
     this.alternateExercise,
     this.requiresMastery = false,
+    this.isAiGenerated = false,
+    this.isDeterministicFallback = false,
+    this.isFormativeOnly = false,
   });
 
   String localizedTitle(String uiLocale) {

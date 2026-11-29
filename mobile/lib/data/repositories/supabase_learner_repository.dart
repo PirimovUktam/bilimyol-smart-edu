@@ -704,6 +704,10 @@ class SupabaseLearnerRepository extends ILearnerRepository {
 
   @override
   Future<void> markLessonCompleted(String lessonId, {String? courseId}) async {
+    if (lessonId.startsWith('lesson_ai_') ||
+        lessonId.startsWith('lesson_fallback_')) {
+      return;
+    }
     if (SupabaseConfig.isDemoModeActive) {
       return _fallbackRepo.markLessonCompleted(lessonId, courseId: courseId);
     }
@@ -883,6 +887,55 @@ class SupabaseLearnerRepository extends ILearnerRepository {
       // Authenticated scoring failures are retryable, never demo fallbacks.
       rethrow;
     }
+  }
+
+  @override
+  Future<AnswerAttemptRecord> submitAIPracticeAttempt({
+    required String itemId,
+    required int selectedIndex,
+    String courseId = '',
+    String skillId = '',
+    String lessonId = '',
+    String selectedAnswer = '',
+  }) async {
+    if (SupabaseConfig.isDemoModeActive) {
+      return _fallbackRepo.submitAIPracticeAttempt(
+        itemId: itemId,
+        selectedIndex: selectedIndex,
+        courseId: courseId,
+        skillId: skillId,
+        lessonId: lessonId,
+        selectedAnswer: selectedAnswer,
+      );
+    }
+    final user = _client.auth.currentUser;
+    if (user == null) {
+      throw Exception('Autentifikatsiyadan o‘tilmagan.');
+    }
+    final result = await _client.rpc(
+      'submit_ai_practice_attempt',
+      params: {
+        'p_item_id': itemId,
+        'p_selected_index': selectedIndex,
+      },
+    );
+    if (result is! Map || result['is_correct'] is! bool) {
+      throw Exception('AI mashq javobini serverda tekshirib bo‘lmadi.');
+    }
+    return AnswerAttemptRecord(
+      id: 'ai_pr_${DateTime.now().millisecondsSinceEpoch}',
+      courseId: courseId,
+      skillId: skillId,
+      lessonId: lessonId,
+      questionId: itemId,
+      selectedIndex: selectedIndex,
+      selectedAnswer: selectedAnswer,
+      isCorrect: result['is_correct'] == true,
+      timestamp: DateTime.now().millisecondsSinceEpoch,
+      explanation: result['explanation'] as String?,
+      xpAwarded: 0,
+      alreadyProcessed: false,
+    );
   }
 
   Future<AnswerAttemptRecord> _submitServerAnswer({

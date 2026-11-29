@@ -844,7 +844,21 @@ class AppStrings {
       _t('Pedagogik yordamchi', 'AI-наставник');
   String get aiTutorStatusOffline =>
       _t('Offline • Qayta urinib ko‘ring', 'Офлайн • Попробуйте снова');
+  String get aiTutorStatusOfflineFallback =>
+      _t('Oflayn tayanch javob', 'Офлайн-подсказка');
   String get aiTutorStatusPrompt => _t('Savolingizni yozing', 'Задайте вопрос');
+  String get lessonFormativePracticeNotice => _t(
+    'Bu AI mashq darsi: bilimingizni mustahkamlash uchun (rasmiy XP va mastery ballari o‘zgarmaydi).',
+    'Это AI-практика для закрепления материала (официальные XP и mastery не меняются).',
+  );
+  String get lessonFormativeXpBadge =>
+      _t('AI Mashq · 0 rasmiy XP', 'AI-практика · 0 XP');
+  String get lessonFormativeCompletedTitle =>
+      _t('Mashq darsi yakunlandi', 'Практический урок завершён');
+  String get lessonFormativeCompletedBody => _t(
+    'Formativ AI mashq tugallandi. Rasmiy XP va mastery darajasi o‘zgarmadi.',
+    'Формативная AI-практика завершена. Официальные XP и mastery не изменились.',
+  );
   List<String> get aiTutorQuickPrompts => isRu
       ? const [
           'Объясни проще',

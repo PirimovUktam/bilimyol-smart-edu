@@ -201,6 +201,7 @@ String normalizeNumericAnswer(String input) {
 
 class Question {
   final String id;
+  final String? practiceItemId;
   final String courseId;
   final String skillId;
   final String? skillDomain;
@@ -240,6 +241,7 @@ class Question {
 
   const Question({
     required this.id,
+    this.practiceItemId,
     required this.courseId,
     required this.skillId,
     this.skillDomain,

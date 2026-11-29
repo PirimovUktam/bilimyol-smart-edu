@@ -23,8 +23,23 @@ import { publishQuestionWithRegisteredKey } from '@/core/runtime/questionAnswerK
 /** An authored AI question: the answer key is registered server-side, then stripped. */
 type AuthoredQuestion = GeneratedQuestionResponse & { correctIndex: number; explanation: string };
 
+const DEMO_TELEMETRY = {
+  provider: 'deterministic-fallback',
+  model: 'deterministic-fallback',
+  isFallback: true,
+  isDeterministicFallback: true,
+  status: 200,
+  latencyMs: 0,
+  errorCategory: 'unconfigured',
+} as const;
+
 const publishAll = (questions: AuthoredQuestion[]): GeneratedQuestionResponse[] =>
-  questions.map((question) => publishQuestionWithRegisteredKey(question));
+  questions.map((question) => ({
+    ...publishQuestionWithRegisteredKey(question),
+    practiceItemId: question.id,
+    isFormativeOnly: true,
+    ...DEMO_TELEMETRY,
+  }));
 
 export class DemoAITutorService implements IAITutorService {
   /**
@@ -45,7 +60,7 @@ export class DemoAITutorService implements IAITutorService {
         explanation: isRu ? matched.explanationRu : matched.explanation,
         remediationStep: isRu ? matched.remediationStepRu : matched.remediationStep,
         suggestedAction: isRu ? matched.suggestedActionRu : matched.suggestedAction,
-        isDeterministicFallback: true,
+        ...DEMO_TELEMETRY,
       };
     }
 
@@ -64,12 +79,13 @@ export class DemoAITutorService implements IAITutorService {
         suggestedAction: isRu
           ? 'Давайте закрепим эту тему коротким упражнением.'
           : 'Keling, yana bitta qisqa mustahkamlash mashqini bajaramiz.',
-        isDeterministicFallback: true,
+        ...DEMO_TELEMETRY,
       };
     }
 
     if (request.courseId === 'course_eng_01') {
-      return await buildEnglishMistakeExplanation(request);
+      const englishExplanation = await buildEnglishMistakeExplanation(request);
+      return { ...englishExplanation, ...DEMO_TELEMETRY };
     }
 
     try {
@@ -102,7 +118,7 @@ export class DemoAITutorService implements IAITutorService {
             ? 'Давайте закрепим этот навык коротким упражнением.'
             : 'Keling, ushbu ko‘nikmani mustahkamlash mashqi bilan tekshiramiz.',
           reinforcementNeeded: true,
-          isDeterministicFallback: true,
+          ...DEMO_TELEMETRY,
         };
       }
     } catch {
@@ -120,7 +136,7 @@ export class DemoAITutorService implements IAITutorService {
         explanation: `Выбранный ответ (${request.selectedOption}) неверный. ${correctLineRu}`.trim(),
         remediationStep: 'Проверьте решение шаг за шагом, чтобы закрепить тему.',
         suggestedAction: 'Давайте закрепим этот навык коротким упражнением.',
-        isDeterministicFallback: true,
+        ...DEMO_TELEMETRY,
       };
     }
     const correctLine = request.correctOption
@@ -132,7 +148,7 @@ export class DemoAITutorService implements IAITutorService {
       explanation: `Siz tanlagan javob (${request.selectedOption}) to‘g‘ri emas. ${correctLine}`.trim(),
       remediationStep: 'Mavzuni to‘liq o‘zlashtirish uchun yechimni qadamma-qadam tekshirib chiqing.',
       suggestedAction: 'Keling, ushbu ko‘nikmani mustahkamlash mashqi bilan tekshiramiz.',
-      isDeterministicFallback: true,
+      ...DEMO_TELEMETRY,
     };
   }
 
@@ -218,7 +234,8 @@ export class DemoAITutorService implements IAITutorService {
           },
         ]),
         isAiGenerated: false,
-        isDeterministicFallback: true,
+        isFormativeOnly: true,
+        ...DEMO_TELEMETRY,
       };
     }
 
@@ -273,7 +290,8 @@ export class DemoAITutorService implements IAITutorService {
           },
         ]),
         isAiGenerated: false,
-        isDeterministicFallback: true,
+        isFormativeOnly: true,
+        ...DEMO_TELEMETRY,
       };
     }
 
@@ -323,7 +341,8 @@ export class DemoAITutorService implements IAITutorService {
             },
           ]),
           isAiGenerated: false,
-          isDeterministicFallback: true,
+          isFormativeOnly: true,
+          ...DEMO_TELEMETRY,
         };
       }
 
@@ -370,7 +389,8 @@ export class DemoAITutorService implements IAITutorService {
           },
         ]),
         isAiGenerated: false,
-        isDeterministicFallback: true,
+        isFormativeOnly: true,
+        ...DEMO_TELEMETRY,
       };
     }
 
@@ -454,7 +474,8 @@ export class DemoAITutorService implements IAITutorService {
         },
       ]),
       isAiGenerated: false,
-      isDeterministicFallback: true,
+      isFormativeOnly: true,
+      ...DEMO_TELEMETRY,
     };
   }
 
@@ -471,13 +492,16 @@ export class DemoAITutorService implements IAITutorService {
     difficulty: 'easy' | 'medium' | 'hard',
   ): GeneratedQuestionResponse {
     const isRu = request.language === 'ru';
+    const qId = `q_fallback_${request.skillId}_${difficulty}`;
     const base = {
-      id: `q_fallback_${request.skillId}_${difficulty}`,
+      id: qId,
+      practiceItemId: qId,
       courseId: request.courseId,
       skillId: request.skillId,
       difficulty,
       isAiGenerated: false,
-      isDeterministicFallback: true,
+      isFormativeOnly: true,
+      ...DEMO_TELEMETRY,
     } as const;
 
     // Subject-scoped deterministic fallbacks — a math question must never be
@@ -590,13 +614,14 @@ export class DemoAITutorService implements IAITutorService {
 
   async askTutor(request: AskTutorRequest): Promise<AskTutorResponse> {
     if (request.courseId === 'course_eng_01') {
-      return await buildEnglishTutorReply(request);
+      const englishReply = await buildEnglishTutorReply(request);
+      return { ...englishReply, ...DEMO_TELEMETRY };
     }
     return {
       tutorName: 'Yo‘lchi AI',
       answer: buildDemoTutorReply(request.message, request),
       isAiGenerated: false,
-      isDeterministicFallback: true,
+      ...DEMO_TELEMETRY,
     };
   }
 }

@@ -524,8 +524,44 @@ class InMemoryLearnerRepository extends ILearnerRepository {
     );
   }
 
+  bool _isFormativeAILessonId(String? lessonId) {
+    if (lessonId == null) return false;
+    final trimmed = lessonId.trim();
+    if (trimmed.isEmpty) return false;
+    if (trimmed.startsWith('reinf_lesson_')) {
+      return _isFormativeAILessonId(trimmed.substring('reinf_lesson_'.length));
+    }
+    return trimmed.startsWith('lesson_ai_') ||
+        trimmed.startsWith('lesson_fallback') ||
+        trimmed.startsWith('lesson_gen_') ||
+        trimmed.startsWith('ai_lesson_') ||
+        trimmed.startsWith('reinf_ai_') ||
+        trimmed.startsWith('reinf_fallback_') ||
+        trimmed.startsWith('reinf_gen_');
+  }
+
+  bool _isFormativeAIQuestionId(String? questionId) {
+    if (questionId == null) return false;
+    final trimmed = questionId.trim();
+    if (trimmed.isEmpty) return false;
+    if (_findSeedQuestion(trimmed) != null) return false;
+    return trimmed.startsWith('ai_') ||
+        trimmed.startsWith('q_ai_') ||
+        trimmed.startsWith('ai_q_') ||
+        trimmed.startsWith('q_eng_ai_') ||
+        trimmed.startsWith('q_eng_gen_') ||
+        trimmed.startsWith('q_fallback_') ||
+        trimmed.startsWith('q_demo_') ||
+        trimmed.startsWith('q_gen_') ||
+        trimmed.startsWith('q_reinf_') ||
+        trimmed.startsWith('fallback_');
+  }
+
   @override
   Future<void> markLessonCompleted(String lessonId, {String? courseId}) {
+    if (_isFormativeAILessonId(lessonId)) {
+      return Future<void>.value();
+    }
     return _runSerializedMutation((epoch) async {
       await _ensureHydrated();
       if (epoch != _hydrationEpoch) return;
@@ -590,6 +626,10 @@ class InMemoryLearnerRepository extends ILearnerRepository {
     required int afterScore,
     required int xpAwarded,
   }) {
+    if (_isFormativeAILessonId(reinforcementId) ||
+        _isFormativeAIQuestionId(questionId)) {
+      return Future<ReinforcementCompletionResult?>.value(null);
+    }
     return _runSerializedMutation((epoch) async {
       await _ensureHydrated();
       if (epoch != _hydrationEpoch) return null;
@@ -838,6 +878,25 @@ class InMemoryLearnerRepository extends ILearnerRepository {
           isCorrect: isCorrect,
           timestamp: attemptTs,
           correctOption: isCorrect ? selectedAnswer : null,
+          idempotencyKey: explicitKey,
+        );
+      }
+
+      if (_isFormativeAILessonId(lessonId) ||
+          _isFormativeAIQuestionId(questionId)) {
+        return AnswerAttemptRecord(
+          id: attemptId,
+          courseId: courseId,
+          skillId: skillId,
+          lessonId: lessonId,
+          questionId: questionId,
+          selectedIndex: selectedIndex,
+          selectedAnswer: selectedAnswer,
+          isCorrect: isCorrect,
+          timestamp: attemptTs,
+          correctOption: isCorrect ? selectedAnswer : null,
+          xpAwarded: 0,
+          alreadyProcessed: false,
           idempotencyKey: explicitKey,
         );
       }
@@ -1152,6 +1211,36 @@ class InMemoryLearnerRepository extends ILearnerRepository {
       xpAwarded: recorded.xpAwarded,
       alreadyProcessed: recorded.alreadyProcessed,
       idempotencyKey: recorded.idempotencyKey,
+    );
+  }
+
+  @override
+  Future<AnswerAttemptRecord> submitAIPracticeAttempt({
+    required String itemId,
+    required int selectedIndex,
+    String courseId = '',
+    String skillId = '',
+    String lessonId = '',
+    String selectedAnswer = '',
+  }) async {
+    await _ensureHydrated();
+    final seedQ = _findSeedQuestion(itemId);
+    final isCorrect = seedQ != null && selectedIndex >= 0
+        ? selectedIndex == seedQ.correctIndex
+        : false;
+    return AnswerAttemptRecord(
+      id: 'ai_pr_${DateTime.now().millisecondsSinceEpoch}',
+      courseId: courseId,
+      skillId: skillId,
+      lessonId: lessonId,
+      questionId: itemId,
+      selectedIndex: selectedIndex,
+      selectedAnswer: selectedAnswer,
+      isCorrect: isCorrect,
+      timestamp: DateTime.now().millisecondsSinceEpoch,
+      explanation: seedQ?.explanation,
+      xpAwarded: 0,
+      alreadyProcessed: false,
     );
   }
 

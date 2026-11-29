@@ -1,4 +1,15 @@
 import { LessonStep } from '../../domain/entities/Lesson';
+import type { LessonMedia } from '../../domain/entities/LessonMedia';
+
+export interface AITutorTelemetry {
+  provider?: string;
+  model?: string;
+  isFallback?: boolean;
+  isDeterministicFallback?: boolean;
+  status?: number;
+  latencyMs?: number;
+  errorCategory?: string;
+}
 
 export interface AIExplanationRequest {
   courseId: string;
@@ -14,7 +25,7 @@ export interface AIExplanationRequest {
   recentMistakes?: string[];
 }
 
-export interface AIExplanationResponse {
+export interface AIExplanationResponse extends AITutorTelemetry {
   tutorName: string;
   title: string;
   explanation: string;
@@ -36,15 +47,18 @@ export interface GenerateQuestionRequest {
   recentMistakes?: string[];
 }
 
-export interface GeneratedQuestionResponse {
+export interface GeneratedQuestionResponse extends AITutorTelemetry {
   id: string;
+  practiceItemId?: string;
   courseId: string;
   skillId: string;
   text: string;
   formulaLatex?: string | null;
   options: string[];
   difficulty: 'easy' | 'medium' | 'hard';
+  media?: LessonMedia;
   isAiGenerated: boolean;
+  isFormativeOnly?: boolean;
   isDeterministicFallback?: boolean;
 }
 
@@ -83,16 +97,18 @@ export interface AskTutorRequest {
   questionId?: string;
   questionPrompt?: string;
   questionSkillId?: string;
+  signal?: AbortSignal;
+  timeoutMs?: number;
 }
 
-export interface AskTutorResponse {
+export interface AskTutorResponse extends AITutorTelemetry {
   tutorName: string;
   answer: string;
   isAiGenerated: boolean;
   isDeterministicFallback: boolean;
 }
 
-export interface GeneratedLessonResponse {
+export interface GeneratedLessonResponse extends AITutorTelemetry {
   lessonId: string;
   courseId: string;
   skillId: string;
@@ -106,6 +122,7 @@ export interface GeneratedLessonResponse {
   steps: LessonStep[];
   questions: GeneratedQuestionResponse[];
   isAiGenerated: boolean;
+  isFormativeOnly?: boolean;
   model?: string;
   isDeterministicFallback?: boolean;
 }

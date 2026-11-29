@@ -135,6 +135,8 @@ class SupabaseLessonRepository implements ILessonRepository {
     );
     return Question(
       id: _string(raw['id']),
+      practiceItemId:
+          raw['practiceItemId'] as String? ?? raw['practice_item_id'] as String?,
       courseId: courseId,
       skillId: resolvedSkillId,
       skillDomain:
@@ -280,6 +282,12 @@ class SupabaseLessonRepository implements ILessonRepository {
         .whereType<Map>()
         .map((item) {
           final raw = Map<String, dynamic>.from(item);
+          final safeAudioSrc = LessonMedia.sanitizeAudioSource(
+            raw['audioSrc'] as String? ?? raw['audio_src'] as String?,
+          );
+          final safeImageSrc = LessonMedia.sanitizeImageSource(
+            raw['imageSrc'] as String? ?? raw['image_src'] as String?,
+          );
           return LessonFlashcard(
             id: _string(raw['id']),
             front: _string(raw['front']),
@@ -295,12 +303,12 @@ class SupabaseLessonRepository implements ILessonRepository {
             example: _string(raw['example']),
             exampleUz: _string(raw['exampleUz'] ?? raw['example_uz']),
             exampleRu: _string(raw['exampleRu'] ?? raw['example_ru']),
-            audioSrc:
-                raw['audioSrc'] as String? ?? raw['audio_src'] as String?,
-            imageSrc:
-                raw['imageSrc'] as String? ?? raw['image_src'] as String?,
-            alt: raw['alt'] as String?,
-            altRu: raw['altRu'] as String? ?? raw['alt_ru'] as String?,
+            audioSrc: safeAudioSrc,
+            imageSrc: safeImageSrc,
+            alt: safeImageSrc != null ? raw['alt'] as String? : null,
+            altRu: safeImageSrc != null
+                ? (raw['altRu'] as String? ?? raw['alt_ru'] as String?)
+                : null,
           );
         })
         .where((card) => card.id.isNotEmpty && card.front.isNotEmpty)
@@ -415,8 +423,32 @@ class SupabaseLessonRepository implements ILessonRepository {
       throw const FormatException('Darsning serverda baholanadigan savoli topilmadi.');
     }
 
+    final id = _string(raw['id']);
+    final isDeterministicFallback =
+        raw['is_fallback'] == true ||
+        raw['isDeterministicFallback'] == true ||
+        raw['generation_model'] == 'deterministic-fallback' ||
+        raw['provider'] == 'deterministic-fallback';
+    final isAiGenerated =
+        !isDeterministicFallback &&
+        (raw['is_ai_generated'] == true ||
+            raw['isAiGenerated'] == true ||
+            (raw['provider'] is String &&
+                (raw['provider'] as String).trim().isNotEmpty) ||
+            (raw['generation_model'] is String &&
+                (raw['generation_model'] as String).trim().isNotEmpty &&
+                raw['generation_model'] != 'deterministic-fallback') ||
+            id.startsWith('lesson_ai_'));
+    final isFormativeOnly =
+        raw['is_formative_only'] == true ||
+        raw['isFormativeOnly'] == true ||
+        isAiGenerated ||
+        isDeterministicFallback ||
+        id.startsWith('lesson_ai_') ||
+        id.startsWith('lesson_fallback_');
+
     return Lesson(
-      id: _string(raw['id']),
+      id: id,
       courseId: courseId,
       skillId: skillId,
       skillDomain:
@@ -465,6 +497,9 @@ class SupabaseLessonRepository implements ILessonRepository {
                     step['masteryCheckpoint'] == 'application' ||
                     step['masteryCheckpoint'] == 'retrieval',
               )),
+      isAiGenerated: isAiGenerated,
+      isDeterministicFallback: isDeterministicFallback,
+      isFormativeOnly: isFormativeOnly,
     );
   }
 

@@ -417,6 +417,31 @@ class _InteractiveLessonScreenState
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
+                        if (lesson.isFormativePractice) ...[
+                          AppCard(
+                            padding: const EdgeInsets.all(12),
+                            backgroundColor: c.subtle,
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: [
+                                AppBadge(
+                                  text: s.lessonFormativeXpBadge,
+                                  variant: AppBadgeVariant.amber,
+                                ),
+                                const SizedBox(height: 6),
+                                Text(
+                                  s.lessonFormativePracticeNotice,
+                                  style: AppTypography.ui(
+                                    fontSize: 12.5,
+                                    color: c.graphite,
+                                    height: 1.35,
+                                  ),
+                                ),
+                              ],
+                            ),
+                          ),
+                          const SizedBox(height: 12),
+                        ],
                         if (isLargeText) ...[
                           Text(
                             lesson.localizedTitle(lang),
@@ -2079,17 +2104,18 @@ class _InteractiveLessonScreenState
                       spacing: 8,
                       runSpacing: 6,
                       children: [
-                        AppButton(
-                          text: isRu
-                              ? 'Дополнительное упражнение'
-                              : 'Qo‘shimcha mashq',
-                          size: AppButtonSize.small,
-                          variant: AppButtonVariant.primary,
-                          onPressed: () => _openReinforcementModal(
-                            context,
-                            useAlternate: isCheckpointOrAlt,
+                        if (ref.read(lessonSessionNotifierProvider).lesson?.isFormativePractice != true)
+                          AppButton(
+                            text: isRu
+                                ? 'Дополнительное упражнение'
+                                : 'Qo‘shimcha mashq',
+                            size: AppButtonSize.small,
+                            variant: AppButtonVariant.primary,
+                            onPressed: () => _openReinforcementModal(
+                              context,
+                              useAlternate: isCheckpointOrAlt,
+                            ),
                           ),
-                        ),
                         AppButton(
                           text: isRu
                               ? 'Посмотреть пример'
@@ -2146,19 +2172,37 @@ class _InteractiveLessonScreenState
                   ),
                   label: Text(s.yolchiAnalysisBtn),
                 ),
-                FilledButton.tonalIcon(
-                  onPressed: () => _openReinforcementModal(context),
-                  style: FilledButton.styleFrom(
-                    minimumSize: const Size(44, 44),
-                    padding: const EdgeInsets.symmetric(
-                      horizontal: 12,
-                      vertical: 10,
+                if (lesson?.isFormativePractice == true)
+                  FilledButton.tonalIcon(
+                    onPressed: () => ref
+                        .read(lessonSessionNotifierProvider.notifier)
+                        .reviewWorkedExample(),
+                    style: FilledButton.styleFrom(
+                      minimumSize: const Size(44, 44),
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 12,
+                        vertical: 10,
+                      ),
                     ),
+                    icon: const Icon(Icons.menu_book_rounded, size: 16),
+                    label: Text(
+                      isRu ? 'Посмотреть пример' : 'Namuna misolni ko‘rish',
+                    ),
+                  )
+                else
+                  FilledButton.tonalIcon(
+                    onPressed: () => _openReinforcementModal(context),
+                    style: FilledButton.styleFrom(
+                      minimumSize: const Size(44, 44),
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 12,
+                        vertical: 10,
+                      ),
+                    ),
+                    icon: const Icon(Icons.bolt_rounded, size: 16),
+                    label: Text(s.reinforceTopicBtn),
                   ),
-                  icon: const Icon(Icons.bolt_rounded, size: 16),
-                  label: Text(s.reinforceTopicBtn),
-                ),
-                if (isCheckpointOrAlt)
+                if (isCheckpointOrAlt && !lesson.isFormativePractice)
                   TextButton(
                     onPressed: () =>
                         _openReinforcementModal(context, useAlternate: true),
@@ -2184,6 +2228,10 @@ class _InteractiveLessonScreenState
     final notifier = ref.read(lessonSessionNotifierProvider.notifier);
     final session = notifier.sessionGeneration;
     final step = notifier.stepGeneration;
+    final isRu = lang == 'ru';
+    final isFormative =
+        ref.read(lessonSessionNotifierProvider).lesson?.isFormativePractice ==
+        true;
     showModalBottomSheet(
       context: context,
       isScrollControlled: true,
@@ -2206,6 +2254,9 @@ class _InteractiveLessonScreenState
                     ?.localizedTitle(lang),
           ),
         ),
+        primaryActionLabel: isFormative
+            ? (isRu ? 'Посмотреть пример' : 'Namuna misolni ko‘rish')
+            : null,
         onStartReinforcement: () {
           Navigator.pop(sheet);
           if (!mounted ||
@@ -2215,6 +2266,11 @@ class _InteractiveLessonScreenState
               ) ||
               notifier.sessionGeneration != session ||
               notifier.stepGeneration != step) {
+            return;
+          }
+          if (ref.read(lessonSessionNotifierProvider).lesson?.isFormativePractice ==
+              true) {
+            notifier.reviewWorkedExample();
             return;
           }
           _openReinforcementModal(context);
@@ -2296,6 +2352,9 @@ class _InteractiveLessonScreenState
   void _showLessonCompleted(BuildContext context) {
     final c = AppSemanticColors.of(context);
     final s = _resolveStrings(context);
+    final isFormative =
+        ref.read(lessonSessionNotifierProvider).lesson?.isFormativePractice ==
+        true;
     final snackBg = c.isDark ? c.success : c.successText;
     final snackFg = c.isDark ? c.canvas : Colors.white;
     ScaffoldMessenger.of(context)
@@ -2303,7 +2362,7 @@ class _InteractiveLessonScreenState
       ..showSnackBar(
         SnackBar(
           content: Text(
-            s.lessonCompletedToast,
+            isFormative ? s.lessonFormativeCompletedBody : s.lessonCompletedToast,
             style: AppTypography.ui(
               fontSize: 13.5,
               fontWeight: FontWeight.w700,
@@ -2356,6 +2415,10 @@ class _InteractiveLessonScreenState
     final step = notifier.stepGeneration;
     final lesson = ref.read(lessonSessionNotifierProvider).lesson;
     if (lesson == null) return;
+    if (lesson.isFormativePractice) {
+      notifier.reviewWorkedExample();
+      return;
+    }
     if (lesson.requiresMastery && lesson.alternateExercise == null) {
       notifier.reviewWorkedExample();
       return;

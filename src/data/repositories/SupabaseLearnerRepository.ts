@@ -6,6 +6,7 @@ import {
   ReinforcementCompletionContext,
   ReinforcementCompletionResult,
   SubmitAnswerAttemptRequest,
+  SubmitAIPracticeAttemptRequest,
   SubmitAnswerAttemptResult,
   DailyActivitySummary,
 } from '../../domain/repositories/ILearnerRepository';
@@ -717,6 +718,38 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
       console.warn('Exception during submitAnswerAttempt RPC:', err);
       throw err;
     }
+  }
+
+  async submitAIPracticeAttempt(request: SubmitAIPracticeAttemptRequest): Promise<SubmitAnswerAttemptResult> {
+    if (isDemoRuntimeActive() || !isSupabaseConfigured) {
+      return (await this.demoRepository()).submitAIPracticeAttempt(request);
+    }
+
+    await this.requireAuthenticatedUser();
+    const itemId = request.itemId?.trim();
+    if (!itemId) {
+      throw new Error('Amaliy mashq identifikatori yetishmaydi.');
+    }
+
+    const { data, error } = await supabase.rpc('submit_ai_practice_attempt', {
+      p_item_id: itemId,
+      p_selected_index: request.selectedIndex,
+    });
+
+    if (error || !data || typeof data.is_correct !== 'boolean') {
+      throw new Error(error?.message || 'Amaliy mashq javobini tekshirib bo‘lmadi.');
+    }
+
+    return {
+      isCorrect: Boolean(data.is_correct),
+      explanation:
+        typeof data.explanation === 'string' && data.explanation.trim()
+          ? data.explanation
+          : 'Amaliy mashq tekshirildi.',
+      newSkillScore: 0,
+      overallScore: 0,
+      xpAwarded: 0,
+    };
   }
 
   async recordAnswerAttempt(attempt: Omit<AnswerAttemptRecord, 'id' | 'timestamp'>): Promise<AnswerAttemptRecord> {

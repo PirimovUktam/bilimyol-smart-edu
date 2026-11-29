@@ -16,11 +16,13 @@ import '../../data/services/i_ai_tutor_service.dart';
 class YolchiAiSheet extends StatefulWidget {
   final Future<AIExplanationResponse> Function() loadExplanation;
   final VoidCallback onStartReinforcement;
+  final String? primaryActionLabel;
 
   const YolchiAiSheet({
     super.key,
     required this.loadExplanation,
     required this.onStartReinforcement,
+    this.primaryActionLabel,
   });
 
   @override
@@ -153,6 +155,11 @@ class _YolchiAiSheetState extends State<YolchiAiSheet> {
                         ),
                       );
                     }
+                    final isFallbackExplanation =
+                        explanation.isDeterministicFallback ||
+                        explanation.isFallback ||
+                        explanation.provider.trim().toLowerCase() ==
+                            'deterministic-fallback';
                     return Column(
                       crossAxisAlignment: CrossAxisAlignment.stretch,
                       children: [
@@ -163,10 +170,29 @@ class _YolchiAiSheetState extends State<YolchiAiSheet> {
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
                               AppBadge(
-                                text: explanation.isDeterministicFallback
+                                text: isFallbackExplanation
                                     ? s.yolchiReadyExplanation
-                                    : s.yolchiAiExplanation,
-                                variant: AppBadgeVariant.blue,
+                                    : () {
+                                        final p = explanation.provider.trim().toLowerCase();
+                                        final providerLabel = p == 'gemini'
+                                            ? 'Gemini'
+                                            : p == 'opencode'
+                                                ? 'OpenCode'
+                                                : (p.isNotEmpty && p != 'unknown')
+                                                    ? explanation.provider
+                                                    : s.yolchiAiExplanation;
+                                        final m = explanation.model?.trim();
+                                        if (m != null &&
+                                            m.isNotEmpty &&
+                                            m != 'unknown' &&
+                                            m != 'deterministic-fallback') {
+                                          return '$providerLabel · $m';
+                                        }
+                                        return providerLabel;
+                                      }(),
+                                variant: isFallbackExplanation
+                                    ? AppBadgeVariant.amber
+                                    : AppBadgeVariant.blue,
                               ),
                               const SizedBox(height: 10),
                               Text(
@@ -256,7 +282,7 @@ class _YolchiAiSheetState extends State<YolchiAiSheet> {
                 ),
                 const SizedBox(height: 18),
                 AppButton(
-                  text: s.reinforceTopicBtn,
+                  text: widget.primaryActionLabel ?? s.reinforceTopicBtn,
                   isFullWidth: true,
                   size: AppButtonSize.large,
                   onPressed: widget.onStartReinforcement,

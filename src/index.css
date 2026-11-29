@@ -16,6 +16,9 @@
 
   /* --- Surfaces (Deep Navy Cosmos & Glassmorphic Panels) ----------------- */
   --color-canvas: #090C22;
+  --color-pitch-bg: #10151F;
+  --color-pitch-surface: #182036;
+  --color-pitch-cyan: #22D3EE;
   --color-paper: #151A44;
   --color-sand: #1E255E;
   --color-muted: #242C6E;
@@ -74,6 +77,11 @@
     --ink-body: #E2E8F0;
     --ink-muted: #A5B4FC;
     --ink-faint: #818CF8;
+  }
+
+  html,
+  body {
+    overflow-x: clip;
   }
 
   body {

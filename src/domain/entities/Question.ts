@@ -37,6 +37,7 @@ export interface LocalizedFeedback {
 
 export interface Question {
   id: string;
+  practiceItemId?: string;
   courseId: string;
   skillId: string;
   skillDomain?: string;

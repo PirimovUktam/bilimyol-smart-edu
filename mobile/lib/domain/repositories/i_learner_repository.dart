@@ -393,6 +393,16 @@ abstract class ILearnerRepository {
       zoneValues: {#bilimyolAttemptIdempotencyKey: idempotencyKey},
     );
   }
+  Future<AnswerAttemptRecord> submitAIPracticeAttempt({
+    required String itemId,
+    required int selectedIndex,
+    String courseId = '',
+    String skillId = '',
+    String lessonId = '',
+    String selectedAnswer = '',
+  }) =>
+      throw UnimplementedError('submitAIPracticeAttempt is not implemented.');
+
   Future<List<AnswerAttemptRecord>> getAnswerAttempts([int limit = 10]);
   Future<List<DailyActivitySummary>> getDailyActivity([int days = 7]);
   Future<int> addXp(int amount, [String? actionIdempotencyKey]);

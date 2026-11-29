@@ -31,6 +31,12 @@ class AIExplanationResponse {
   final String remediationStep;
   final String suggestedAction;
   final bool isDeterministicFallback;
+  final bool isFallback;
+  final String provider;
+  final String? model;
+  final int? status;
+  final int? latencyMs;
+  final String? errorCategory;
 
   const AIExplanationResponse({
     required this.tutorName,
@@ -39,6 +45,12 @@ class AIExplanationResponse {
     required this.remediationStep,
     required this.suggestedAction,
     this.isDeterministicFallback = true,
+    this.isFallback = false,
+    this.provider = 'unknown',
+    this.model,
+    this.status,
+    this.latencyMs,
+    this.errorCategory,
   });
 }
 
@@ -62,6 +74,46 @@ class GenerateLessonRequest {
   });
 }
 
+class GeneratedQuestionResponse {
+  final String id;
+  final String? practiceItemId;
+  final String courseId;
+  final String skillId;
+  final String text;
+  final String? formulaLatex;
+  final List<String> options;
+  final String difficulty;
+  final bool isAiGenerated;
+  final bool isFallback;
+  final bool isDeterministicFallback;
+  final bool isFormativeOnly;
+  final String provider;
+  final String? model;
+  final int? status;
+  final int? latencyMs;
+  final String? errorCategory;
+
+  const GeneratedQuestionResponse({
+    required this.id,
+    this.practiceItemId,
+    required this.courseId,
+    required this.skillId,
+    required this.text,
+    this.formulaLatex,
+    this.options = const [],
+    this.difficulty = 'medium',
+    this.isAiGenerated = true,
+    this.isFallback = false,
+    this.isDeterministicFallback = false,
+    this.isFormativeOnly = true,
+    this.provider = 'unknown',
+    this.model,
+    this.status,
+    this.latencyMs,
+    this.errorCategory,
+  });
+}
+
 class GeneratedLessonResponse {
   final String lessonId;
   final String courseId;
@@ -76,7 +128,14 @@ class GeneratedLessonResponse {
   final List<dynamic> steps;
   final List<dynamic> questions;
   final bool isAiGenerated;
+  final bool isFallback;
+  final bool isDeterministicFallback;
+  final bool isFormativeOnly;
+  final String provider;
   final String? model;
+  final int? status;
+  final int? latencyMs;
+  final String? errorCategory;
 
   const GeneratedLessonResponse({
     required this.lessonId,
@@ -92,7 +151,14 @@ class GeneratedLessonResponse {
     required this.steps,
     required this.questions,
     this.isAiGenerated = true,
+    this.isFallback = false,
+    this.isDeterministicFallback = false,
+    this.isFormativeOnly = true,
+    this.provider = 'unknown',
     this.model,
+    this.status,
+    this.latencyMs,
+    this.errorCategory,
   });
 }
 
@@ -130,13 +196,25 @@ class AskTutorResponse {
   final String tutorName;
   final String answer;
   final bool isAiGenerated;
+  final bool isFallback;
   final bool isDeterministicFallback;
+  final String provider;
+  final String? model;
+  final int? status;
+  final int? latencyMs;
+  final String? errorCategory;
 
   const AskTutorResponse({
     required this.tutorName,
     required this.answer,
     this.isAiGenerated = true,
+    this.isFallback = false,
     this.isDeterministicFallback = false,
+    this.provider = 'unknown',
+    this.model,
+    this.status,
+    this.latencyMs,
+    this.errorCategory,
   });
 }
 

@@ -46,6 +46,16 @@ class SupabaseAITutorService implements IAITutorService {
 
       final data = res.data;
       if (data != null && data is Map<String, dynamic>) {
+        final isDeterministic = data['isDeterministicFallback'] == true;
+        final isFallback = data['isFallback'] == true || isDeterministic;
+        final rawProvider = (data['provider'] as String?)?.trim();
+        final rawModel = (data['model'] as String?)?.trim();
+        final provider = (rawProvider != null && rawProvider.isNotEmpty)
+            ? rawProvider
+            : (isDeterministic ? 'deterministic-fallback' : 'unknown');
+        final model = (rawModel != null && rawModel.isNotEmpty)
+            ? rawModel
+            : (isDeterministic ? 'deterministic-fallback' : 'unknown');
         return AIExplanationResponse(
           tutorName: data['tutorName'] ?? 'Yo‘lchi AI',
           title: data['title'] ?? 'Xatoni tahlil qilish',
@@ -58,7 +68,13 @@ class SupabaseAITutorService implements IAITutorService {
           suggestedAction:
               data['suggestedAction'] ??
               'Keling, ushbu mavzuni qisqa mashq bilan mustahkamlaymiz.',
-          isDeterministicFallback: data['isDeterministicFallback'] == true,
+          isDeterministicFallback: isDeterministic,
+          isFallback: isFallback,
+          provider: provider,
+          model: model,
+          status: (data['status'] as num?)?.toInt(),
+          latencyMs: (data['latencyMs'] as num?)?.toInt(),
+          errorCategory: data['errorCategory'] as String?,
         );
       }
 
@@ -113,6 +129,16 @@ class SupabaseAITutorService implements IAITutorService {
       if (data != null &&
           data is Map<String, dynamic> &&
           data['title'] != null) {
+        final isDeterministic = data['isDeterministicFallback'] == true;
+        final isFallback = data['isFallback'] == true || isDeterministic;
+        final rawProvider = (data['provider'] as String?)?.trim();
+        final rawModel = (data['model'] as String?)?.trim();
+        final provider = (rawProvider != null && rawProvider.isNotEmpty)
+            ? rawProvider
+            : (isDeterministic ? 'deterministic-fallback' : 'unknown');
+        final model = (rawModel != null && rawModel.isNotEmpty)
+            ? rawModel
+            : (isDeterministic ? 'deterministic-fallback' : 'unknown');
         return GeneratedLessonResponse(
           lessonId: data['lessonId'] ?? 'lesson_gen_${request.skillId}',
           courseId: data['courseId'] ?? request.courseId,
@@ -127,7 +153,14 @@ class SupabaseAITutorService implements IAITutorService {
           steps: data['steps'] is List ? data['steps'] : const [],
           questions: data['questions'] is List ? data['questions'] : const [],
           isAiGenerated: data['isAiGenerated'] == true,
-          model: data['model'] ?? 'gemini-3.6-flash',
+          isFallback: isFallback,
+          isDeterministicFallback: isDeterministic,
+          isFormativeOnly: data['isFormativeOnly'] != false,
+          provider: provider,
+          model: model,
+          status: (data['status'] as num?)?.toInt(),
+          latencyMs: (data['latencyMs'] as num?)?.toInt(),
+          errorCategory: data['errorCategory'] as String?,
         );
       }
 
@@ -201,11 +234,21 @@ class SupabaseAITutorService implements IAITutorService {
           data['isDeterministicFallback'] != true &&
           data['answer'] is String &&
           (data['answer'] as String).trim().isNotEmpty) {
+        final rawProvider = (data['provider'] as String?)?.trim();
+        final rawModel = (data['model'] as String?)?.trim();
         return AskTutorResponse(
           tutorName: data['tutorName'] ?? 'Yo‘lchi AI',
           answer: data['answer'] as String,
           isAiGenerated: data['isAiGenerated'] == true,
+          isFallback: data['isFallback'] == true,
           isDeterministicFallback: data['isDeterministicFallback'] == true,
+          provider: (rawProvider != null && rawProvider.isNotEmpty)
+              ? rawProvider
+              : 'unknown',
+          model: (rawModel != null && rawModel.isNotEmpty) ? rawModel : 'unknown',
+          status: (data['status'] as num?)?.toInt(),
+          latencyMs: (data['latencyMs'] as num?)?.toInt(),
+          errorCategory: data['errorCategory'] as String?,
         );
       }
 

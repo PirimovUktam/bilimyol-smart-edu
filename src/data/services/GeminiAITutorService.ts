@@ -1,4 +1,5 @@
 import {
+  AITutorTelemetry,
   IAITutorService,
   AIExplanationRequest,
   AIExplanationResponse,
@@ -40,6 +41,35 @@ const describeEdgeError = (status: number | null): MessageKey => {
   return 'tutor.invalidRequest';
 };
 
+const extractTelemetry = (data: Record<string, unknown>): AITutorTelemetry & {
+  isFallback: boolean;
+  isDeterministicFallback: boolean;
+} => {
+  const isDetFallback = Boolean(data.isDeterministicFallback);
+  const isFallback = Boolean(data.isFallback ?? isDetFallback);
+  const provider =
+    typeof data.provider === 'string' && data.provider.trim()
+      ? data.provider.trim()
+      : isDetFallback
+        ? 'deterministic-fallback'
+        : 'unknown';
+  const model =
+    typeof data.model === 'string' && data.model.trim()
+      ? data.model.trim()
+      : isDetFallback
+        ? 'deterministic-fallback'
+        : 'unknown';
+  return {
+    provider,
+    model,
+    isFallback,
+    isDeterministicFallback: Boolean(data.isDeterministicFallback),
+    status: typeof data.status === 'number' ? data.status : 200,
+    ...(typeof data.latencyMs === 'number' ? { latencyMs: data.latencyMs } : {}),
+    ...(typeof data.errorCategory === 'string' ? { errorCategory: data.errorCategory } : {}),
+  };
+};
+
 export class GeminiAITutorService implements IAITutorService {
   private fallbackServicePromise?: Promise<DemoAITutorService>;
 
@@ -79,6 +109,7 @@ export class GeminiAITutorService implements IAITutorService {
         );
       }
 
+      const telemetry = extractTelemetry(data as Record<string, unknown>);
       return {
         tutorName: data.tutorName || 'Yo‘lchi AI',
         title: data.title || 'Xatoni tahlil qilish',
@@ -87,8 +118,7 @@ export class GeminiAITutorService implements IAITutorService {
         suggestedAction: data.suggestedAction || 'Keling, ushbu mavzuni qisqa mashq bilan mustahkamlaymiz.',
         motivation: data.motivation,
         reinforcementNeeded: data.reinforcementNeeded ?? true,
-        isDeterministicFallback: Boolean(data.isDeterministicFallback),
-        isFallback: Boolean(data.isDeterministicFallback),
+        ...telemetry,
       };
     } catch (err) {
       if (err instanceof GeminiAIServiceError) throw err;
@@ -115,8 +145,10 @@ export class GeminiAITutorService implements IAITutorService {
         );
       }
 
+      const telemetry = extractTelemetry(data as Record<string, unknown>);
       return {
         id: data.id,
+        practiceItemId: typeof data.practiceItemId === 'string' ? data.practiceItemId : data.id,
         courseId: request.courseId,
         skillId: request.skillId,
         text: data.text,
@@ -124,6 +156,8 @@ export class GeminiAITutorService implements IAITutorService {
         options: data.options,
         difficulty: request.difficulty,
         isAiGenerated: Boolean(data.isAiGenerated),
+        isFormativeOnly: data.isFormativeOnly !== false,
+        ...telemetry,
       };
     } catch (err) {
       if (err instanceof GeminiAIServiceError) throw err;
@@ -150,8 +184,10 @@ export class GeminiAITutorService implements IAITutorService {
         );
       }
 
+      const telemetry = extractTelemetry(data as Record<string, unknown>);
       return {
         id: data.id,
+        practiceItemId: typeof data.practiceItemId === 'string' ? data.practiceItemId : data.id,
         courseId: request.courseId,
         skillId: request.skillId,
         text: data.text,
@@ -159,6 +195,8 @@ export class GeminiAITutorService implements IAITutorService {
         options: data.options,
         difficulty: 'easy',
         isAiGenerated: Boolean(data.isAiGenerated),
+        isFormativeOnly: data.isFormativeOnly !== false,
+        ...telemetry,
       };
     } catch (err) {
       if (err instanceof GeminiAIServiceError) throw err;
@@ -196,6 +234,7 @@ export class GeminiAITutorService implements IAITutorService {
       // Edge returns a deterministic fallback (isDeterministicFallback: true,
       // isAiGenerated: false) when GEMINI_API_KEY is missing or Gemini output
       // fails validation — never mislabel it as a real AI result.
+      const telemetry = extractTelemetry(data as Record<string, unknown>);
       return {
         lessonId: data.lessonId,
         courseId: data.courseId,
@@ -208,10 +247,16 @@ export class GeminiAITutorService implements IAITutorService {
         objective: data.objective,
         estimatedMinutes: data.estimatedMinutes || 15,
         steps: data.steps,
-        questions: data.questions || [],
+        questions: Array.isArray(data.questions)
+          ? data.questions.map((q: GeneratedQuestionResponse) => ({
+              ...q,
+              practiceItemId: q.practiceItemId ?? q.id,
+              isFormativeOnly: q.isFormativeOnly !== false,
+            }))
+          : [],
         isAiGenerated: Boolean(data.isAiGenerated),
-        model: data.model || 'gemini-3.6-flash',
-        isDeterministicFallback: Boolean(data.isDeterministicFallback),
+        isFormativeOnly: data.isFormativeOnly !== false,
+        ...telemetry,
       };
     } catch (err) {
       if (err instanceof GeminiAIServiceError) throw err;
@@ -220,15 +265,26 @@ export class GeminiAITutorService implements IAITutorService {
   }
 
   async askTutor(request: AskTutorRequest): Promise<AskTutorResponse> {
-    const message = request.message.trim();
-    const questionId = request.questionId?.trim() || undefined;
+    const { signal, timeoutMs, ...payload } = request;
+    const message = payload.message.trim();
+    const questionId = payload.questionId?.trim() || undefined;
     if (!message) {
       return {
         tutorName: 'Yo‘lchi AI',
-        answer: request.language === 'ru' ? 'Пожалуйста, напишите ваш вопрос.' : 'Iltimos, savolingizni yozing.',
+        answer: payload.language === 'ru' ? 'Пожалуйста, напишите ваш вопрос.' : 'Iltimos, savolingizni yozing.',
         isAiGenerated: false,
+        isFallback: true,
         isDeterministicFallback: true,
+        provider: 'deterministic-fallback',
+        model: 'deterministic-fallback',
+        status: 200,
+        latencyMs: 0,
+        errorCategory: 'bad_request',
       };
+    }
+
+    if (signal?.aborted) {
+      throw new GeminiAIServiceError('tutor.unavailable');
     }
 
     if (typeof navigator !== 'undefined' && navigator.onLine === false) {
@@ -236,18 +292,55 @@ export class GeminiAITutorService implements IAITutorService {
     }
 
     if (isDemoRuntimeActive() || !isSupabaseConfigured) {
-      return (await this.getFallbackService()).askTutor({ ...request, questionId });
+      return (await this.getFallbackService()).askTutor({ ...payload, questionId });
+    }
+
+    let timeoutId: ReturnType<typeof setTimeout> | undefined;
+    let detachSignalListener: (() => void) | undefined;
+    const needsController = Boolean(signal) || (typeof timeoutMs === 'number' && timeoutMs > 0);
+    const internalController = needsController ? new AbortController() : undefined;
+    const effectiveSignal = internalController?.signal;
+    if (internalController && signal) {
+      if (signal.aborted) {
+        internalController.abort();
+      } else {
+        const onAbort = () => internalController.abort();
+        signal.addEventListener('abort', onAbort, { once: true });
+        detachSignalListener = () => signal.removeEventListener('abort', onAbort);
+      }
+    }
+    if (internalController && typeof timeoutMs === 'number' && timeoutMs > 0) {
+      timeoutId = setTimeout(() => internalController.abort(), timeoutMs);
     }
 
     try {
-      const { data, error } = await supabase.functions.invoke('yolchi-tutor', {
+      const invokePromise = supabase.functions.invoke('yolchi-tutor', {
         body: {
           action: 'askTutor',
-          ...request,
+          ...payload,
           questionId,
           message,
         },
+        ...(effectiveSignal ? { signal: effectiveSignal } : {}),
+        ...(typeof timeoutMs === 'number' && timeoutMs > 0 ? { timeout: timeoutMs } : {}),
       });
+
+      const { data, error } = effectiveSignal
+        ? await Promise.race([
+            invokePromise,
+            new Promise<never>((_, reject) => {
+              if (effectiveSignal.aborted) {
+                reject(new GeminiAIServiceError('tutor.unavailable'));
+                return;
+              }
+              effectiveSignal.addEventListener(
+                'abort',
+                () => reject(new GeminiAIServiceError('tutor.unavailable')),
+                { once: true },
+              );
+            }),
+          ])
+        : await invokePromise;
 
       if (error || !data || typeof data.answer !== 'string' || !data.answer.trim()) {
         throw new GeminiAIServiceError(
@@ -255,15 +348,22 @@ export class GeminiAITutorService implements IAITutorService {
         );
       }
 
+      const telemetry = extractTelemetry(data as Record<string, unknown>);
       return {
         tutorName: data.tutorName || 'Yo‘lchi AI',
         answer: data.answer,
         isAiGenerated: Boolean(data.isAiGenerated),
-        isDeterministicFallback: Boolean(data.isDeterministicFallback),
+        ...telemetry,
       };
     } catch (err) {
       if (err instanceof GeminiAIServiceError) throw err;
+      if (err instanceof Error && err.name === 'AbortError') {
+        throw new GeminiAIServiceError('tutor.unavailable');
+      }
       throw new GeminiAIServiceError(describeEdgeError(extractStatus(err)));
+    } finally {
+      if (timeoutId !== undefined) clearTimeout(timeoutId);
+      detachSignalListener?.();
     }
   }
 }

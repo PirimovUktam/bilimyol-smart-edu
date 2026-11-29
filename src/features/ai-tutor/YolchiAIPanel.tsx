@@ -70,8 +70,29 @@ export function YolchiAIPanel({
       <div className="space-y-4">
         {explanation ? (
           <div className="space-y-3 rounded-xl border border-hairline bg-canvas p-4">
-            <p className="text-xs font-semibold text-brand-dark">
-              {explanation.isDeterministicFallback || explanation.isFallback ? t('tutor.prepared') : t('tutor.explanation')}
+            <p data-testid="panel-provider-status" className="text-xs font-semibold text-brand-dark">
+              {(() => {
+                if (explanation.isDeterministicFallback || explanation.isFallback || explanation.provider === 'deterministic-fallback') {
+                  return t('tutor.prepared');
+                }
+                const providerRaw = explanation.provider?.trim().toLowerCase();
+                if (providerRaw && providerRaw !== 'none' && providerRaw !== 'unknown') {
+                  const providerName =
+                    providerRaw === 'gemini'
+                      ? 'Gemini'
+                      : providerRaw === 'opencode'
+                        ? 'OpenCode'
+                        : providerRaw === 'custom-openai'
+                          ? 'Custom AI'
+                          : explanation.provider!;
+                  const modelPart =
+                    explanation.model && explanation.model !== 'unknown'
+                      ? ` · ${explanation.model}`
+                      : '';
+                  return `${t('tutor.explanation')} (${providerName}${modelPart})`;
+                }
+                return t('tutor.explanation');
+              })()}
             </p>
             <h3 className="font-bold">{explanation.title}</h3>
             <LearningText text={explanation.explanation} />

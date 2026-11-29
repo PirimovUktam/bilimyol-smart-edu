@@ -616,7 +616,7 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
                           Xatolikni Pedagogik Tushuntirish
                         </h3>
                         <p className="text-xs text-slate-300">
-                          Gemini 2.5 Flash bilan integratsiyalashgan AI tayyor javobni emas, xatoning tub sababini tushuntiradi.
+                          Yo‘lchi AI (Gemini 3.6 Flash) tayyor javobni emas, xatoning tub sababini tushuntiradi.
                         </p>
                       </div>
                     </motion.div>
@@ -880,7 +880,7 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
                   <Bot className="w-4 h-4 text-brand" /> 4. Yo‘lchi AI & Natijalar (01:42 - 02:07)
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  Supabase Edge Function orqali Google Gemini 2.5 Flash mentori xatolikning asl sababini pedagogik uslubda tushuntiradi. O‘quvchi paneli bilim darajasi o‘sganini real vaqtda aks ettiradi.
+                  Supabase Edge Function orqali Yo‘lchi AI (Gemini 3.6 Flash) mentori xatolikning asl sababini pedagogik uslubda tushuntiradi. O‘quvchi paneli bilim darajasi o‘sganini real vaqtda aks ettiradi.
                 </p>
               </div>
             </div>

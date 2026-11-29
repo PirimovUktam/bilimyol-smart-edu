@@ -92,4 +92,19 @@ export interface Lesson {
   isAiGenerated?: boolean;
   /** Set when AI failed and this is a deterministic demo fallback lesson. */
   isDeterministicFallback?: boolean;
+  /** Formative practice lessons must never grant official XP, mastery, streak, or completion. */
+  isFormativeOnly?: boolean;
+}
+
+export function isFormativeAILesson(
+  lesson: Pick<Lesson, 'id' | 'isAiGenerated' | 'isDeterministicFallback' | 'isFormativeOnly'> | null | undefined,
+): boolean {
+  if (!lesson) return false;
+  return Boolean(
+    lesson.isFormativeOnly ||
+      lesson.isAiGenerated ||
+      lesson.isDeterministicFallback ||
+      lesson.id.startsWith('lesson_ai_') ||
+      lesson.id.startsWith('lesson_fallback_'),
+  );
 }
