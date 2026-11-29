@@ -209,6 +209,7 @@ if (errors.length === 0) {
     /pedagogy17:\s*lesson\.pedagogy17/.test(dartLessonsSrc),
     'mobile/lib/data/datasources/lessons_data.dart _permuteLessonQuestions drops pedagogy17',
   );
+  const dartNorm = combinedDartNonEng.replace(/\\'/g, "'").replace(/\\n/g, '\n').replace(/\\"/g, '"');
   for (const doc of [mathDoc, itDoc, logicDoc]) {
     for (const lesson of doc.lessons ?? []) {
       check(
@@ -228,6 +229,10 @@ if (errors.length === 0) {
         check(
           combinedDartNonEng.includes(`'${q.id}'`) || combinedDartNonEng.includes(`"${q.id}"`),
           `Mobile Dart missing canonical question '${q.id}' in '${lesson.id}'`,
+        );
+        check(
+          dartNorm.includes(q.text),
+          `Mobile Dart question text drift on '${q.id}' in '${lesson.id}'`,
         );
       }
     }
@@ -328,6 +333,7 @@ if (errors.length === 0) {
     'mobile/lib/data/datasources/questions_data.dart',
     'src/data/services/DemoAITutorService.ts',
     'supabase/functions/yolchi-tutor/index.ts',
+    'supabase/functions/yolchi-tutor/fallbacks.ts',
   ]) {
     const srcText = fs.readFileSync(path.join(rootDir, relFile), 'utf8');
     const latexValues = [...srcText.matchAll(/formulaLatex:\s*['"]([^'"]+)['"]/g)].map((m) => m[1]);
@@ -413,6 +419,44 @@ if (errors.length === 0) {
   for (const sid of skillIds) {
     const cnt = lessonsPerSkill.get(sid) ?? 0;
     check(cnt >= 2, `SEED_SKILLS coverage gate failed: ${sid} has ${cnt} mapped lessons (< 2)`);
+  }
+
+  // Math foundationLessonIds canonical parity (Web, Mobile, Canonical JSON, SQL migration #35)
+  const expectedMathFoundation = [
+    'lesson_math_starter',
+    'lesson_math_foundation_02',
+    'lesson_math_prealgebra_bridge',
+    'lesson_math_equations_bridge',
+    'lesson_math_axes_bridge',
+  ];
+  check(
+    JSON.stringify(mathDoc.foundationLessonIds) === JSON.stringify(expectedMathFoundation),
+    'content/math/curriculum.json foundationLessonIds must include all 5 starter + pre-algebra bridge lessons',
+  );
+  check(
+    w2b3Sql.includes("SET foundation_lesson_ids = ARRAY[\n  'lesson_math_starter'"),
+    'w2_b3 migration must sync public.courses.foundation_lesson_ids for course_math_01',
+  );
+
+  // Rational denominator domain exclusion lint (FIX-P1-22 / ERR-MATH-01)
+  const varDenomRe = /\\frac\{[^}]+\}\{[^}]*[a-zA-Z][^}]*\}|\/\s*\([^)]*[a-zA-Z][^)]*\)/;
+  const domainExclusionRe = /≠|\\neq|!=/;
+  for (const lesson of mathDoc.lessons ?? []) {
+    const qs = [
+      ...(lesson.steps ?? []).map((s) => s.interactiveQuestion).filter(Boolean),
+      lesson.reinforcementExercise,
+      lesson.alternateExercise,
+    ].filter(Boolean);
+    for (const q of qs) {
+      const exprBlob = `${q.text ?? ''} ${q.formulaLatex ?? ''}`;
+      if (varDenomRe.test(exprBlob)) {
+        const correctOpt = q.options?.[q.correctIndex ?? -1] ?? '';
+        check(
+          domainExclusionRe.test(`${q.text ?? ''} ${correctOpt}`),
+          `Math lesson question ${q.id} has variable denominator without domain exclusion (x ≠ c)`,
+        );
+      }
+    }
   }
 }
 

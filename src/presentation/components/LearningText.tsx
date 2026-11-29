@@ -51,13 +51,24 @@ export function LearningText({
   if (!text) return null;
 
   const parts = text.split(markup);
-  const hasBlockToken = parts.some(
-    (part, index) => index % 2 === 1 && (part.startsWith('```') || part.startsWith('$$')),
-  );
+  const isBlockToken = (idx: number) =>
+    idx >= 0 &&
+    idx < parts.length &&
+    idx % 2 === 1 &&
+    (parts[idx].startsWith('```') || parts[idx].startsWith('$$'));
+  const hasBlockToken = parts.some((_, index) => isBlockToken(index));
 
   const rendered = parts.map((part, index) => {
     if (index % 2 === 0) {
-      return <Fragment key={index}>{part}</Fragment>;
+      let prose = part;
+      if (isBlockToken(index - 1)) {
+        prose = prose.replace(/^(?:\r?\n)+/, '');
+      }
+      if (isBlockToken(index + 1)) {
+        prose = prose.replace(/(?:\r?\n)+$/, '');
+      }
+      if (!prose) return null;
+      return <Fragment key={index}>{prose}</Fragment>;
     }
     if (part.startsWith('```')) {
       const end = part.indexOf('\n');

@@ -4,12 +4,12 @@ import '../theme/app_semantic_colors.dart';
 import '../theme/app_typography.dart';
 
 final RegExp _htmlTagRe = RegExp(
-  r'(?:<\/[a-zA-Z][a-zA-Z0-9-]*>|<(?:!DOCTYPE|html|head|body|main|nav|header|footer|section|article|aside|div|span|p|a|h[1-6]|img|br|hr|input|label|form|button|ul|ol|li|table|tr|td|th|script|style|link|meta|title|iframe|svg|code|pre)\b[^>]*>)',
+  r'(?:<\/[a-zA-Z][a-zA-Z0-9-]*>|<[a-zA-Z][a-zA-Z0-9-]*\b[^>]*\/>|<(?:!DOCTYPE|html|head|body|main|nav|header|footer|section|article|aside|div|span|p|a|h[1-6]|img|br|hr|input|label|form|button|textarea|select|option|fieldset|legend|ul|ol|li|dl|dt|dd|table|thead|tbody|tfoot|tr|td|th|script|style|link|meta|title|iframe|svg|canvas|video|audio|source|figure|figcaption|strong|em|small|mark|details|summary|code|pre)\b[^>]*>)',
   caseSensitive: false,
 );
 
 final RegExp _codeStatementRe = RegExp(
-  r'(?:\b(?:print|def|return|import|from|elif|while)\s*\(|^\s*for\s+[a-zA-Z_]\w*\s+in\s+|^\s*if\s+.+:\s*$|^\s*[a-zA-Z-]+\s*:\s*[^;\n]+;\s*$|(?:^|\s)[.#]?[a-zA-Z][a-zA-Z0-9_-]*\s*\{\s*[a-z-]+\s*:)',
+  r'''(?:\b(?:print|len|range|int|str|float|input|isinstance|type)\s*\(|^\s*(?:def\s+[a-zA-Z_]\w*\s*\(|class\s+[a-zA-Z_]\w*[\s:(]|import\s+[a-zA-Z_]\w*|from\s+[a-zA-Z_.]+\s+import\b|return(?:\s+|$)|for\s+[a-zA-Z_]\w*\s+in\s+|while\s+.+:\s*$|if\s+.+:\s*$|elif\s+.+:\s*$|else\s*:\s*$)|^\s*[a-zA-Z_]\w*\s*=\s*(?:["'][^"\n']*["']|[^\n]*(?:\/\/|==|!=|\s\*\s))|^\s*[a-zA-Z-]+\s*:\s*[^;\n]+;\s*$|(?:^|\s)[.#]?[a-zA-Z][a-zA-Z0-9_-]*\s*\{\s*[a-z-]+\s*:)''',
   multiLine: true,
 );
 

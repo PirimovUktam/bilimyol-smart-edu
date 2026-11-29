@@ -67,15 +67,15 @@ export function CodeBlock({
     <div
       data-code-block="true"
       data-language={normalizedLang}
-      className={`my-3 overflow-hidden rounded-2xl border border-hairline bg-navy text-slate-50 shadow-[var(--surface-shadow)] ${className}`.trim()}
+      className={`my-3 overflow-hidden rounded-2xl border border-hairline bg-navy text-ink shadow-[var(--shadow-editorial)] ${className}`.trim()}
     >
-      <div className="flex items-center justify-between gap-2 border-b border-white/15 px-3.5 py-2">
-        <span className="font-mono text-xs font-semibold text-slate-200">{label}</span>
+      <div className="flex items-center justify-between gap-2 border-b border-hairline bg-paper/60 px-3.5 py-2">
+        <span className="font-mono text-xs font-semibold text-graphite">{label}</span>
         <button
           type="button"
           onClick={handleCopy}
           aria-label={copied ? t('lesson.copiedCode') : t('lesson.copyCode')}
-          className="inline-flex items-center gap-1.5 rounded-lg border border-white/15 bg-white/5 px-2.5 py-1 text-xs font-medium text-slate-100 transition-colors hover:bg-white/15 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white cursor-pointer"
+          className="inline-flex items-center gap-1.5 rounded-lg border border-hairline bg-paper px-2.5 py-1 text-xs font-medium text-ink transition-colors hover:bg-sand focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-path cursor-pointer"
         >
           {copied ? <Check aria-hidden="true" className="size-3.5 text-mint" /> : <Copy aria-hidden="true" className="size-3.5" />}
           <span>{copied ? t('lesson.copiedCode') : t('lesson.copyCode')}</span>
@@ -83,7 +83,7 @@ export function CodeBlock({
       </div>
       <pre
         tabIndex={0}
-        className="overflow-x-auto p-4 font-mono text-sm leading-relaxed text-slate-50 whitespace-pre focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-white"
+        className="overflow-x-auto p-4 font-mono text-sm leading-relaxed text-ink whitespace-pre focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-path"
       >
         <code data-code-language={normalizedLang} className="font-mono">
           {normalizedCode}

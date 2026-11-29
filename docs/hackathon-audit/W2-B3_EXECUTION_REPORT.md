@@ -19,9 +19,9 @@ Full detailed engineering & test verification report: [docs/implementation/wave-
   - `node scripts/validate-english-curriculum.mjs` (`EXIT=0`), `python scripts/verify-english-media.py` (`EXIT=0`), `node scripts/validate-all-curricula.mjs` (`EXIT=0`, `58` client lessons, `52` SQL-synced lessons, `<= 40%` Option-A share, `0` spoilers, `>= 2` lessons/skill, 1:1 Web/Mobile/SQL parity).
   - Confirmed pre-migration `RED` failure on `w2_b3_it_logic_rendering_and_content_regression.sql`; applied all `35` migrations + `2x` idempotency (`20261202000100` & `seed.sql`) and passed **`16/16` SQL suites × `2` postures (`32/32` runs, `0` leftover `postgres.exe`)**.
 - **Web & Deno:**
-  - `npm run typecheck` (`EXIT=0`), `npm run typecheck:tests` (`EXIT=0`), `npm run lint` (`0` errors, `9` pre-existing warnings, `0` new warnings), `npm test` (`66/66` files, `404/404` tests, `9/9` `W2B3ItLogicRenderingAndContent.test.tsx`), `npm run build` (`0` warnings, `6/6` post-build `W0B2BundleAnswerKeyIsolation.test.ts` preserved), `npm run test:e2e` (`EXIT=0`, `0` page errors), `deno check` & `deno test` (`5/5` passed).
+  - `npm run typecheck` (`EXIT=0`), `npm run typecheck:tests` (`EXIT=0`), `npm run lint` (`0` errors, `9` pre-existing warnings, `0` new warnings), `npm test` (`66/66` files, `405/405` tests, `10/10` `W2B3ItLogicRenderingAndContent.test.tsx`), `npm run build` (`0` warnings, `6/6` post-build `W0B2BundleAnswerKeyIsolation.test.ts` preserved), `npm run test:e2e` (`EXIT=0`, `0` page errors) + `8/8` live Chromium IT/Math bridge lesson checks at `390x844`, `deno check` & executable `deno test` (`5/5` passed).
 - **Flutter Mobile:**
-  - `flutter analyze --no-pub --fatal-infos` (`EXIT=0`, `0` issues), `flutter test --no-pub test/features/w2_b3_it_logic_rendering_and_content_test.dart` (`5/5` passed), full `flutter test --no-pub` (`563` passed, `2` env-gated skips, `0` failed).
+  - `flutter analyze --no-pub --fatal-infos` (`EXIT=0`, `0` issues), `flutter test --no-pub test/features/w2_b3_it_logic_rendering_and_content_test.dart` (`6/6` passed), full `flutter test --no-pub` (`564` passed, `2` env-gated skips, `0` failed).
 
 ## Cumulative Remediation Summary
 

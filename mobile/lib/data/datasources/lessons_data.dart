@@ -570,7 +570,7 @@ final Map<String, Lesson> _rawSeedLessons = {
         title: '1. O‘zgaruvchi, son va matn',
         subtitle: 'Ma’lumot turlari, operatorlar va int() funksiyasi',
         content: 'Python’da o‘zgaruvchi qiymatni saqlaydigan nomdir. Qo‘shtirnoqsiz yozilgan raqamlar butun son (`int`), qo‘shtirnoq ichidagilar esa matn (`str`) hisoblanadi. Arifmetik amallar `+`, `*`, `/` va butun bo‘lish `//` sonlar ustida ishlaydi, `int()` esa sonli matnni butun songa aylantiradi.',
-        highlightNotes: ['`x = 10` — butun son (`int`), `*` ko‘paytirish va `//` butun bo‘lish amali', '`matn = "6"` — satr (`str`); `"6" + "2"` satrlarni ulab `"62"` qaytaradi', '`int("7")` matnni `7` butun soniga aylantiradi'],
+        highlightNotes: ['`x = 10` — butun son (`int`), `*` ko‘paytirish va `//` butun bo‘lish amali', '`matn = "4"` — satr (`str`); `"4" + "5"` satrlarni ulab `"45"` qaytaradi', '`int("7")` matnni `7` butun soniga aylantiradi'],
       ),
       const LessonStep(
         id: 'lesson_it_python_01_example',
@@ -578,7 +578,7 @@ final Map<String, Lesson> _rawSeedLessons = {
         type: LessonStepType.visualExample,
         title: '2. Ishlangan misol',
         subtitle: 'Sonlarni hisoblash va satrlarni birlashtirish',
-        content: 'Quyidagi Python kodida tur almashtirish, arifmetika va satrlarni ulash natijalarini taqqoslang:\n```python\na = 5 + 3\nb = 5 * 3\nc = 10 // 3\nquantity = "7"\nprint(int(quantity) + 2)\nprint("6" + "2")\n```\n`a = 8`, `b = 15`, `c = 3` bo‘ladi. `print(int(quantity) + 2)` ekranga `9`, `print("6" + "2")` esa satrlarni ketma-ket ulab `62` chiqaradi.',
+        content: 'Quyidagi Python kodida tur almashtirish, arifmetika va satrlarni ulash natijalarini taqqoslang:\n```python\na = 5 + 3\nb = 5 * 3\nc = 10 // 3\nquantity = "7"\nprint(int(quantity) + 2)\nprint("4" + "5")\n```\n`a = 8`, `b = 15`, `c = 3` bo‘ladi. `print(int(quantity) + 2)` ekranga `9`, `print("4" + "5")` esa satrlarni ketma-ket ulab `45` chiqaradi.',
       ),
       const LessonStep(
         id: 'lesson_it_python_01_test',
@@ -722,11 +722,11 @@ final Map<String, Lesson> _rawSeedLessons = {
       id: 'q_live_it_python_03_practice',
       courseId: 'course_it',
       skillId: 'skill_it_python',
-      text: 'Quyidagi `for` sikli nechta sonni ekranga chiqaradi?\n```python\nfor k in range(4):\n    print(k)\n```',
-      options: ['4 ta', '3 ta', '5 ta', '1 ta'],
+      text: 'Quyidagi `for` sikli nechta sonni ekranga chiqaradi?\n```python\nfor k in range(6):\n    print(k)\n```',
+      options: ['6 ta', '5 ta', '7 ta', '1 ta'],
       correctIndex: 0,
       difficulty: QuestionDifficulty.easy,
-      explanation: '`range(4)` ketma-ketligi `0, 1, 2, 3` qiymatlaridan iborat, demak sikl 4 marta ishlaydi.',
+      explanation: '`range(6)` ketma-ketligi `0, 1, 2, 3, 4, 5` qiymatlaridan iborat, demak sikl 6 marta ishlaydi.',
     ),
   ),
   'lesson_it_web_01': Lesson(
@@ -799,7 +799,7 @@ final Map<String, Lesson> _rawSeedLessons = {
         title: '1. Atributlar va bog‘lanish',
         subtitle: 'href, alt va label–input aloqasi',
         content: 'HTML teglariga qo‘shimcha ma’lumot atributlar orqali beriladi. `<a>` tegidagi `href` manzilni, `<img>` tegidagi `alt` rasm ochilmaganda ko‘rinadigan matnni bildiradi. Forma maydonini yorliq bilan bog‘lash uchun `<label for="...">` qiymati `<input id="...">` qiymatiga teng bo‘lishi kerak.',
-        highlightNotes: ['`<a href="https://bilimyol.uz">` — giperhavola manzili', '`<img src="..." alt="...">` — rasm va uning muqobil matni', '`<label for="phone">` ↔ `<input id="phone">` — qulay forma bog‘lanishi'],
+        highlightNotes: ['`<a href="https://bilimyol.uz">` — giperhavola manzili', '`<img src="..." alt="...">` — rasm va uning muqobil matni', '`<label for="email">` ↔ `<input id="email">` — qulay forma bog‘lanishi'],
       ),
       const LessonStep(
         id: 'lesson_it_web_02_example',

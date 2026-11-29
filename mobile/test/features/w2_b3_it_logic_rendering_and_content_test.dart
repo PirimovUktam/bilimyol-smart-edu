@@ -106,6 +106,50 @@ Endi `<h1>` va `<p>` HTML misoli:
       },
     );
 
+    testWidgets(
+      'FIX-P0-06 & FIX-P0-07: isCodeLikeContent detects Python/HTML/CSS without math false positives, handles CRLF/unclosed fences & wrongFeedback backticks',
+      (tester) async {
+        expect(isCodeLikeContent('def add(a, b):\n    return a + b'), isTrue);
+        expect(isCodeLikeContent('import math'), isTrue);
+        expect(isCodeLikeContent('from math import sqrt'), isTrue);
+        expect(isCodeLikeContent('while count < 5:\n    count += 1'), isTrue);
+        expect(isCodeLikeContent('elif score >= 60:'), isTrue);
+        expect(isCodeLikeContent('a = 5 + 3\nb = 5 * 3\nc = 5 / 3'), isTrue);
+        expect(isCodeLikeContent('<textarea rows="3">'), isTrue);
+        expect(isCodeLikeContent(r'y = 2x - 4, \quad k < 0'), isFalse);
+        expect(isCodeLikeContent('f(x) = 2x + 3'), isFalse);
+        expect(isCodeLikeContent(r'\frac{x^2 - 9}{x - 3}'), isFalse);
+
+        // Verify wrongFeedback with inline backticks and CRLF / unclosed fences render cleanly
+        const crlfAndWrongFeedback =
+            '`int("12")` satrni `12` butun soniga aylantiradi.\r\n```python\r\nfor i in range(2):\r\n    print(i)';
+        await tester.pumpWidget(
+          MaterialApp(
+            theme: AppTheme.lightTheme,
+            home: const Scaffold(
+              body: SingleChildScrollView(
+                child: LearningTextWidget(text: crlfAndWrongFeedback),
+              ),
+            ),
+          ),
+        );
+        await tester.pumpAndSettle();
+        expect(tester.takeException(), isNull);
+        expect(find.textContaining('```', findRichText: true), findsNothing);
+        expect(find.textContaining('`', findRichText: true), findsNothing);
+        expect(find.textContaining('    print(i)'), findsOneWidget);
+
+        // Confirm interactive_lesson_screen.dart wires wrongFeedback through LearningTextWidget
+        final lessonScreenSrc =
+            File('lib/features/lesson/interactive_lesson_screen.dart')
+                .readAsStringSync();
+        expect(
+          RegExp(r'LearningTextWidget\(\s+text:\s*wrongFeedback').hasMatch(lessonScreenSrc),
+          isTrue,
+        );
+      },
+    );
+
     test('FIX-P0-06 & FIX-P0-07: IT lessons use multi-line fenced code blocks and zero formulaData', () {
       final itLessons = seedLessons.values.where((l) => l.courseId == 'course_it').toList();
       expect(itLessons.length, greaterThanOrEqualTo(6));

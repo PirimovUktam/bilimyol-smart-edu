@@ -8,7 +8,10 @@
   "starterLessonId": "lesson_math_starter",
   "foundationLessonIds": [
     "lesson_math_starter",
-    "lesson_math_foundation_02"
+    "lesson_math_foundation_02",
+    "lesson_math_prealgebra_bridge",
+    "lesson_math_equations_bridge",
+    "lesson_math_axes_bridge"
   ],
   "skills": [
     "skill_math_algebra",

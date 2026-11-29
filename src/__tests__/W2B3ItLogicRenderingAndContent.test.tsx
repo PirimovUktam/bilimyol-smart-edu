@@ -3,9 +3,12 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import React from 'react';
-import { describe, expect, it } from 'vitest';
-import { render } from '@testing-library/react';
+import { describe, expect, it, vi } from 'vitest';
+import { fireEvent, render, waitFor } from '@testing-library/react';
+import { CodeBlock } from '@/presentation/components/CodeBlock';
+import { isCodeLikeContent } from '@/presentation/components/codeDetection';
 import { Formula, LearningText } from '@/presentation/components/LearningText';
+import { YolchiMessageBubble } from '@/features/ai-tutor/YolchiMessageBubble';
 import { SEED_LESSONS } from '@/data/datasources/lessons';
 import { PLACEMENT_QUESTIONS } from '@/data/datasources/questions';
 import { SEED_SKILLS } from '@/data/datasources/skills';
@@ -122,6 +125,71 @@ describe('W2-B3 — IT Code Rendering, Logic Formal Proofs, Technical Accuracy &
       const streamingRender = render(<LearningText text={'Kodni yozing:\n```python\nfor i in range(2):\n    print(i)'} />);
       expect(streamingRender.container.textContent).not.toContain('```');
       expect(streamingRender.container.querySelector('pre code')?.textContent).toContain('    print(i)');
+
+      // Code detection accuracy across real Python keywords, multi-line arithmetic, HTML void/form tags & math negatives
+      expect(isCodeLikeContent('def add(a, b):\n    return a + b')).toBe(true);
+      expect(isCodeLikeContent('import math')).toBe(true);
+      expect(isCodeLikeContent('from math import sqrt')).toBe(true);
+      expect(isCodeLikeContent('while count < 5:\n    count += 1')).toBe(true);
+      expect(isCodeLikeContent('elif score >= 60:')).toBe(true);
+      expect(isCodeLikeContent('a = 5 + 3\nb = 5 * 3\nc = 5 / 3')).toBe(true);
+      expect(isCodeLikeContent('<textarea rows="3">')).toBe(true);
+      expect(isCodeLikeContent('y = 2x - 4, \\quad k < 0')).toBe(false);
+      expect(isCodeLikeContent('f(x) = 2x + 3')).toBe(false);
+      expect(isCodeLikeContent('\\frac{x^2 - 9}{x - 3}')).toBe(false);
+    });
+
+    it('handles CodeBlock copy success/rejection/absence, keyboard focus, mixed $math$ + `code`, CRLF fences & streaming AI bubbles', async () => {
+      // Mixed inline code containing '$' alongside genuine $math$ and CRLF fences
+      const mixed = 'Narx `print("$5")` va formula $x + 1$ bilan:\r\n```python\r\nx = 2\r\nprint(x * 3)\r\n```\r\nDavom.';
+      const mixedRender = render(<LearningText text={mixed} />);
+      expect(mixedRender.container.textContent).not.toContain('```');
+      expect(mixedRender.container.textContent).not.toContain('`');
+      expect(mixedRender.container.querySelector('code')?.textContent).toBe('print("$5")');
+      expect(mixedRender.container.querySelector('math')).not.toBeNull();
+      expect(mixedRender.container.querySelector('pre[tabindex="0"] code')?.textContent).toBe('x = 2\nprint(x * 3)');
+      mixedRender.unmount();
+
+      // Streaming YolchiMessageBubble renders fenced Python without leaking raw ```
+      const streamBubble = render(
+        <YolchiMessageBubble
+          id="stream_1"
+          sender="yolchi"
+          text={'Misol:\n```python\nfor i in range(2):\n    print(i)'}
+          timestamp="12:00"
+          isStreaming
+        />,
+      );
+      expect(streamBubble.container.textContent).not.toContain('```');
+      expect(streamBubble.container.querySelector('pre code')?.textContent).toContain('    print(i)');
+      streamBubble.unmount();
+
+      // CodeBlock Copy button: success, rejection, and missing clipboard all behave safely
+      const originalClipboard = navigator.clipboard;
+      try {
+        const writeOk = vi.fn().mockResolvedValue(undefined);
+        Object.defineProperty(navigator, 'clipboard', { value: { writeText: writeOk }, configurable: true });
+        const { getByRole, unmount } = render(<CodeBlock code={'x = 1\nprint(x)'} language="python" />);
+        const btn = getByRole('button');
+        fireEvent.click(btn);
+        expect(writeOk).toHaveBeenCalledWith('x = 1\nprint(x)');
+        await waitFor(() => expect(btn.textContent).toMatch(/Nusxalandi|Скопировано/));
+        unmount();
+
+        const writeReject = vi.fn().mockRejectedValue(new Error('denied'));
+        Object.defineProperty(navigator, 'clipboard', { value: { writeText: writeReject }, configurable: true });
+        const rej = render(<CodeBlock code="a = 2" language="python" />);
+        fireEvent.click(rej.getByRole('button'));
+        expect(writeReject).toHaveBeenCalledWith('a = 2');
+        rej.unmount();
+
+        Object.defineProperty(navigator, 'clipboard', { value: undefined, configurable: true });
+        const absent = render(<CodeBlock code="a = 3" language="python" />);
+        expect(() => fireEvent.click(absent.getByRole('button'))).not.toThrow();
+        absent.unmount();
+      } finally {
+        Object.defineProperty(navigator, 'clipboard', { value: originalClipboard, configurable: true });
+      }
     });
   });
 
@@ -333,8 +401,11 @@ describe('W2-B3 — IT Code Rendering, Logic Formal Proofs, Technical Accuracy &
         }
       }
 
-      // Check Edge Function source for Moser collision, step_2 spoiler, and spelling defects
-      const edgeSrc = fs.readFileSync(path.join(ROOT, 'supabase/functions/yolchi-tutor/index.ts'), 'utf8');
+      // Check Edge Function sources (index.ts + fallbacks.ts) for Moser collision, step_2 spoiler, and spelling defects
+      const edgeSrc =
+        fs.readFileSync(path.join(ROOT, 'supabase/functions/yolchi-tutor/index.ts'), 'utf8') +
+        '\n' +
+        fs.readFileSync(path.join(ROOT, 'supabase/functions/yolchi-tutor/fallbacks.ts'), 'utf8');
       expect(edgeSrc).not.toContain('16 × 2 = 32');
       expect(edgeSrc).not.toContain('qandai');
       expect(edgeSrc).not.toContain('barobiga');
@@ -404,6 +475,34 @@ describe('W2-B3 — IT Code Rendering, Logic Formal Proofs, Technical Accuracy &
         expect(quiz?.acceptedAnswers).toContain(actualStdout);
       }
 
+      // Execute inline print(...) lesson & starter questions against real Python 3 stdout
+      for (const [lessonId, useReinf] of [
+        ['lesson_it_starter', false],
+        ['lesson_it_foundation_02', false],
+        ['lesson_it_foundation_02', true],
+        ['lesson_it_python_01', false],
+      ] as const) {
+        const l = SEED_LESSONS[lessonId];
+        const q = useReinf ? l.reinforcementExercise : l.steps.find((s) => s.interactiveQuestion)?.interactiveQuestion;
+        expect(q).toBeDefined();
+        const printMatch = q!.text.match(/`(print\([^`]+\))`/);
+        expect(printMatch, `${lessonId} (${useReinf ? 'reinf' : 'quiz'}) should match inline print(...)`).toBeTruthy();
+        const actualStdout = execFileSync('python', ['-c', printMatch![1]], { encoding: 'utf8' }).trim();
+        if (q!.acceptedAnswers?.length) {
+          expect(q!.acceptedAnswers).toContain(actualStdout);
+        } else {
+          expect(q!.options[q!.correctIndex!]).toBe(actualStdout);
+        }
+      }
+
+      // Anti-spoiler decoupling on IT worked examples vs reinforcement exercises
+      const py01TeachBlob = JSON.stringify(SEED_LESSONS['lesson_it_python_01'].steps.slice(0, 2));
+      expect(py01TeachBlob).not.toContain('"6" + "2"');
+      const py03Reinf = SEED_LESSONS['lesson_it_python_03'].reinforcementExercise;
+      expect(py03Reinf.text).toContain('range(6)');
+      const web02TeachBlob = JSON.stringify(SEED_LESSONS['lesson_it_web_02'].steps.slice(0, 2));
+      expect(web02TeachBlob).not.toContain('for="phone"');
+
       // 3. HTML5 void-tag rule & zero "Teqlar" / "teg’i" typos across Web, Mobile, and SQL seed
       const webLesson01Blob = JSON.stringify(SEED_LESSONS['lesson_it_web_01']);
       expect(webLesson01Blob).toMatch(/<img\b/i);
@@ -422,7 +521,7 @@ describe('W2-B3 — IT Code Rendering, Logic Formal Proofs, Technical Accuracy &
       }
 
       // 4. PEP 285: q_fallback_it_3 must not pit "True" against "42" as non-int (isinstance(True, int) == True!)
-      const edgeSrc = fs.readFileSync(path.join(ROOT, 'supabase/functions/yolchi-tutor/index.ts'), 'utf8');
+      const edgeSrc = fs.readFileSync(path.join(ROOT, 'supabase/functions/yolchi-tutor/fallbacks.ts'), 'utf8');
       const it3Idx = edgeSrc.indexOf('id: "q_fallback_it_3"');
       expect(it3Idx).toBeGreaterThan(0);
       const fallbackIt3Block = edgeSrc.slice(it3Idx, it3Idx + 450);

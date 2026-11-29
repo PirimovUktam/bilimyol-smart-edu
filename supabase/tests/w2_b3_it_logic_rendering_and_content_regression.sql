@@ -68,8 +68,18 @@ SELECT pg_temp.assert_w2_b3(
   AND (SELECT count(*) = 6 FROM public.roadmap_nodes WHERE course_id = 'course_it' AND is_active AND NOT is_reinforcement)
   AND (SELECT count(*) = 5 FROM public.roadmap_nodes WHERE course_id = 'course_logic' AND is_active AND NOT is_reinforcement)
   AND (SELECT prerequisites = '[]'::jsonb FROM public.roadmap_nodes WHERE id = 'node_it_web')
-  AND (SELECT prerequisites = '[]'::jsonb FROM public.roadmap_nodes WHERE id = 'node_logic_patterns'),
-  'FIX-P1-11: IT (8 lessons/6 nodes), Logic (7 lessons/5 nodes), Math (11 lessons), parallel tracks preserved'
+  AND (SELECT prerequisites = '[]'::jsonb FROM public.roadmap_nodes WHERE id = 'node_logic_patterns')
+  AND (
+    SELECT foundation_lesson_ids = ARRAY[
+      'lesson_math_starter',
+      'lesson_math_foundation_02',
+      'lesson_math_prealgebra_bridge',
+      'lesson_math_equations_bridge',
+      'lesson_math_axes_bridge'
+    ]::TEXT[]
+    FROM public.courses WHERE id = 'course_math_01'
+  ),
+  'FIX-P1-11: IT (8 lessons/6 nodes), Logic (7 lessons/5 nodes), Math (11 lessons + 5 foundation_lesson_ids), parallel tracks preserved'
 );
 
 SELECT pg_temp.assert_w2_b3(
@@ -146,12 +156,46 @@ BEGIN
     'FIX-P1-11: Math bridge lesson is openable while Math Pilot advanced lesson stays mastery-gated'
   );
 
-  -- Grade new Math bridge numeric quiz (18 - 12 / 3 = 14)
+  -- Grade & complete Math bridge lessons + lesson_math_functions_02 without corrupting 7-node Math Pilot
+  BEGIN
+    PERFORM public.complete_lesson('lesson_math_prealgebra_bridge', 'course_math_01');
+    RAISE EXCEPTION 'Unanswered Math bridge lesson must not complete';
+  EXCEPTION WHEN SQLSTATE '42501' THEN
+    NULL;
+  END;
+
   v_res := public.submit_answer_attempt(
     v_uid, 'course_math_01', 'skill_math_algebra', 'lesson_math_prealgebra_bridge',
     'q_live_math_prealgebra_bridge_quiz', 0, '14', 'w2b3-math-bridge-1'
   );
   PERFORM pg_temp.assert_w2_b3((v_res->>'is_correct')::BOOLEAN = true, 'Math bridge numeric quiz grades 14 as correct');
+
+  v_res := public.complete_lesson('lesson_math_prealgebra_bridge', 'course_math_01');
+  PERFORM pg_temp.assert_w2_b3(
+    (v_res->>'completed')::BOOLEAN = true
+    AND (SELECT status = 'completed' FROM public.lesson_progress WHERE user_id = v_uid AND lesson_id = 'lesson_math_prealgebra_bridge')
+    AND jsonb_array_length(public.get_math_progression()) = 7
+    AND public.get_math_progression()::TEXT NOT LIKE '%lesson_math_prealgebra_bridge%'
+    AND public.can_open_math_lesson('lesson_math_functions_03') = false,
+    'FIX-P1-11: Math bridge lesson completes cleanly via complete_lesson without corrupting or leaking into 7-node Math Pilot progression'
+  );
+
+  -- Verify lesson_math_functions_02 (requires_mastery = false) also grades & completes cleanly
+  v_res := public.submit_answer_attempt(
+    v_uid, 'course_math_01', 'skill_math_functions', 'lesson_math_functions_02',
+    'q_math_func_04_lesson', 0, 'x = 2', 'w2b3-math-func02-1'
+  );
+  PERFORM pg_temp.assert_w2_b3((v_res->>'is_correct')::BOOLEAN = true, 'lesson_math_functions_02 quiz grades x = 2 as correct');
+  v_res := public.complete_lesson('lesson_math_functions_02', 'course_math_01');
+  PERFORM pg_temp.assert_w2_b3((v_res->>'completed')::BOOLEAN = true, 'lesson_math_functions_02 completes cleanly via complete_lesson');
+
+  -- Verify locked Math Pilot lesson STILL rejects complete_lesson with 42501
+  BEGIN
+    PERFORM public.complete_lesson('lesson_math_functions_03', 'course_math_01');
+    RAISE EXCEPTION 'Locked Math Pilot lesson must not complete';
+  EXCEPTION WHEN SQLSTATE '42501' THEN
+    NULL;
+  END;
 
   -- Grade new IT Python if/else code_exact quiz ("24", derived output, non-spoiler)
   v_res := public.submit_answer_attempt(

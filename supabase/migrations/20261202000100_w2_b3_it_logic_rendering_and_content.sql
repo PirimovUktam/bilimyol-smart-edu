@@ -21,9 +21,9 @@
 BEGIN;
 
 -- ----------------------------------------------------------------------------
--- 1. Allow published non-pilot Math bridge lessons (requires_mastery = false)
---    to open & grade via learner_lessons / can_open_math_lesson while keeping
---    all 7 requires_mastery = true Math Mastery Pilot lessons strictly gated.
+-- 1. Allow published non-pilot Math bridge lessons (requires_mastery = false
+--    and not in math_pilot_objectives) to open, grade, and complete cleanly
+--    while keeping all 7 Math Mastery Pilot lessons strictly mastery-gated.
 -- ----------------------------------------------------------------------------
 CREATE OR REPLACE FUNCTION public.unlocked_math_lesson_ids()
 RETURNS TABLE(target_lesson_id TEXT)
@@ -41,7 +41,12 @@ AS $$
   WHERE l.course_id = 'course_math_01'
     AND l.is_published
     AND NOT l.is_archived
-    AND NOT l.requires_mastery;
+    AND NOT l.requires_mastery
+    AND NOT EXISTS (
+      SELECT 1
+      FROM bilimyol_private.math_pilot_objectives o
+      WHERE o.target_lesson_id = l.id
+    );
 $$;
 
 REVOKE ALL ON FUNCTION public.unlocked_math_lesson_ids() FROM PUBLIC, anon;
@@ -67,11 +72,205 @@ AS $$
       AND l.is_published
       AND NOT l.is_archived
       AND NOT l.requires_mastery
+      AND NOT EXISTS (
+        SELECT 1
+        FROM bilimyol_private.math_pilot_objectives o
+        WHERE o.target_lesson_id = l.id
+      )
   );
 $$;
 
 REVOKE ALL ON FUNCTION public.can_open_math_lesson(TEXT) FROM PUBLIC, anon;
 GRANT EXECUTE ON FUNCTION public.can_open_math_lesson(TEXT) TO authenticated, service_role;
+
+CREATE OR REPLACE FUNCTION public.complete_lesson(p_lesson_id TEXT, p_course_id TEXT)
+RETURNS JSONB
+LANGUAGE plpgsql
+SECURITY DEFINER
+SET search_path = ''
+AS $$
+DECLARE
+  v_uid UUID := auth.uid();
+  v_course TEXT;
+  v_required_items JSONB := '[]'::pg_catalog.jsonb;
+  v_alt_qid TEXT;
+  v_alt_skill TEXT;
+  v_required_count INT := 0;
+  v_passed_count INT := 0;
+  v_alt_passed BOOLEAN := false;
+  v_award JSONB;
+  v_is_math_pilot_lesson BOOLEAN := false;
+BEGIN
+  IF v_uid IS NULL THEN
+    RAISE EXCEPTION 'Autentifikatsiya talab qilinadi.' USING ERRCODE = '42501';
+  END IF;
+  PERFORM pg_catalog.pg_advisory_xact_lock(
+    pg_catalog.hashtextextended('learning:' || v_uid::TEXT, 0)
+  );
+
+  IF p_course_id = 'course_math_01' THEN
+    v_is_math_pilot_lesson := EXISTS (
+      SELECT 1
+      FROM bilimyol_private.math_pilot_objectives o
+      WHERE o.target_lesson_id = p_lesson_id
+    ) OR EXISTS (
+      SELECT 1
+      FROM public.lessons l
+      WHERE l.id = p_lesson_id
+        AND l.course_id = 'course_math_01'
+        AND l.requires_mastery
+    );
+  END IF;
+
+  IF v_is_math_pilot_lesson THEN
+    SELECT n.course_id
+    INTO v_course
+    FROM bilimyol_private.math_progression(v_uid) n
+    WHERE n.target_lesson_id = p_lesson_id AND n.status = 'completed';
+
+    IF v_course IS NULL THEN
+      IF public.can_open_math_lesson(p_lesson_id) THEN
+        RAISE EXCEPTION 'Darsni yakunlash uchun ikkala tekshiruvdagi mashqlarni bajaring va ishlangan misolni qayta ko‘ring.' USING ERRCODE = '42501';
+      END IF;
+      RAISE EXCEPTION 'Avval tayanch mavzularni o‘zlashtiring.' USING ERRCODE = '42501';
+    END IF;
+  ELSE
+    SELECT l.course_id,
+           COALESCE((
+             SELECT pg_catalog.jsonb_agg(
+               pg_catalog.jsonb_build_object(
+                 'qid', COALESCE(step->'interactiveQuestion', step->'interactive_question')->>'id',
+                 'skill_id', COALESCE(
+                   NULLIF(COALESCE(
+                     COALESCE(step->'interactiveQuestion', step->'interactive_question')->>'skillId',
+                     COALESCE(step->'interactiveQuestion', step->'interactive_question')->>'skill_id'
+                   ), ''),
+                   l.skill_id
+                 )
+               )
+               ORDER BY ord
+             )
+             FROM pg_catalog.jsonb_array_elements(
+               CASE WHEN pg_catalog.jsonb_typeof(l.steps) = 'array' THEN l.steps ELSE '[]'::pg_catalog.jsonb END
+             ) WITH ORDINALITY AS s(step, ord)
+             WHERE NULLIF(COALESCE(step->'interactiveQuestion', step->'interactive_question')->>'id', '') IS NOT NULL
+           ), '[]'::pg_catalog.jsonb),
+           NULLIF(l.alternate_exercise->>'id', ''),
+           COALESCE(NULLIF(COALESCE(l.alternate_exercise->>'skillId', l.alternate_exercise->>'skill_id'), ''), l.skill_id)
+    INTO v_course, v_required_items, v_alt_qid, v_alt_skill
+    FROM public.lessons l
+    WHERE l.id = p_lesson_id AND l.is_published AND NOT l.is_archived;
+
+    IF v_course IS NOT NULL AND pg_catalog.jsonb_array_length(v_required_items) = 0 THEN
+      SELECT COALESCE(
+        CASE
+          WHEN NULLIF(l.reinforcement_exercise->>'id', '') IS NOT NULL THEN
+            pg_catalog.jsonb_build_array(
+              pg_catalog.jsonb_build_object(
+                'qid', l.reinforcement_exercise->>'id',
+                'skill_id', COALESCE(
+                  NULLIF(COALESCE(l.reinforcement_exercise->>'skillId', l.reinforcement_exercise->>'skill_id'), ''),
+                  l.skill_id
+                )
+              )
+            )
+        END,
+        '[]'::pg_catalog.jsonb
+      )
+      INTO v_required_items
+      FROM public.lessons l
+      WHERE l.id = p_lesson_id;
+    END IF;
+
+    IF v_course IS NULL AND p_course_id <> 'course_math_01' THEN
+      SELECT gl.course_id,
+             CASE
+               WHEN NULLIF(gl.questions->0->>'id', '') IS NOT NULL THEN
+                 pg_catalog.jsonb_build_array(
+                   pg_catalog.jsonb_build_object(
+                     'qid', gl.questions->0->>'id',
+                     'skill_id', COALESCE(
+                       NULLIF(COALESCE(gl.questions->0->>'skillId', gl.questions->0->>'skill_id'), ''),
+                       gl.skill_id
+                     )
+                   )
+                 )
+               ELSE '[]'::pg_catalog.jsonb
+             END
+      INTO v_course, v_required_items
+      FROM public.generated_lessons gl
+      WHERE gl.id = p_lesson_id
+        AND gl.course_id <> 'course_math_01';
+    END IF;
+
+    IF v_course IS NULL OR v_course IS DISTINCT FROM p_course_id THEN
+      RAISE EXCEPTION 'Dars kursda topilmadi.' USING ERRCODE = '22023';
+    END IF;
+
+    v_required_count := pg_catalog.jsonb_array_length(v_required_items);
+    IF v_required_count = 0 THEN
+      RAISE EXCEPTION 'Darsning baholanadigan savollari topilmadi.' USING ERRCODE = '22023';
+    END IF;
+
+    SELECT pg_catalog.count(*)::INT
+    INTO v_passed_count
+    FROM pg_catalog.jsonb_array_elements(v_required_items) AS req
+    WHERE COALESCE((
+      SELECT aa.is_correct
+      FROM public.answer_attempts aa
+      WHERE aa.user_id = v_uid
+        AND aa.course_id = v_course
+        AND aa.skill_id = req->>'skill_id'
+        AND aa.lesson_id = p_lesson_id
+        AND aa.question_id = req->>'qid'
+      ORDER BY aa.created_at DESC, aa.id DESC
+      LIMIT 1
+    ), false) = true;
+
+    IF v_passed_count < v_required_count THEN
+      IF v_passed_count = v_required_count - 1 AND v_alt_qid IS NOT NULL THEN
+        SELECT COALESCE((
+          SELECT aa.is_correct
+          FROM public.answer_attempts aa
+          WHERE aa.user_id = v_uid
+            AND aa.course_id = v_course
+            AND aa.skill_id = v_alt_skill
+            AND aa.lesson_id = p_lesson_id
+            AND aa.question_id = v_alt_qid
+          ORDER BY aa.created_at DESC, aa.id DESC
+          LIMIT 1
+        ), false)
+        INTO v_alt_passed;
+      END IF;
+
+      IF NOT v_alt_passed THEN
+        RAISE EXCEPTION 'Dars javoblari serverda tasdiqlanmagan.' USING ERRCODE = '42501';
+      END IF;
+    END IF;
+  END IF;
+
+  INSERT INTO public.lesson_progress (
+    user_id, lesson_id, course_id, status, progress_percent, completed_at, updated_at
+  )
+  VALUES (v_uid, p_lesson_id, v_course, 'completed', 100, pg_catalog.now(), pg_catalog.now())
+  ON CONFLICT (user_id, lesson_id) DO UPDATE SET
+    status = 'completed',
+    progress_percent = 100,
+    completed_at = COALESCE(public.lesson_progress.completed_at, pg_catalog.now()),
+    updated_at = pg_catalog.now();
+
+  v_award := bilimyol_private.award_xp(v_uid, 20, 'lesson_completed_' || p_lesson_id);
+  PERFORM public.record_learning_activity();
+
+  RETURN pg_catalog.jsonb_build_object(
+    'completed', true,
+    'xp_awarded', CASE WHEN (v_award->>'awarded')::BOOLEAN THEN 20 ELSE 0 END
+  );
+END;
+$$;
+
+REVOKE ALL ON FUNCTION public.complete_lesson(TEXT, TEXT) FROM PUBLIC, anon, authenticated;
+GRANT EXECUTE ON FUNCTION public.complete_lesson(TEXT, TEXT) TO authenticated, service_role;
 
 -- ----------------------------------------------------------------------------
 -- 2. Upsert canonical FNV-1a-permuted IT (8), Logic (7), and Math Bridge (3)
@@ -86,11 +285,11 @@ INSERT INTO public.lessons (
   is_published, is_archived
 )
 VALUES
-  ('lesson_it_python_01', 'course_it', 'skill_it_python', NULL, NULL, NULL, NULL, NULL, NULL, NULL, '[]'::jsonb, 'Python’da tur va qiymat', NULL, 9, 'O‘zgaruvchi — qiymatga berilgan nom. Matn qo‘shtirnoq bilan, butun son qo‘shtirnoqsiz yoziladi; int() sonli matnni butun songa aylantiradi.', NULL, NULL, NULL, NULL, '[{"id":"lesson_it_python_01_concept","stepNumber":1,"type":"concept","title":"1. O‘zgaruvchi, son va matn","subtitle":"Ma’lumot turlari, operatorlar va int() funksiyasi","content":"Python’da o‘zgaruvchi qiymatni saqlaydigan nomdir. Qo‘shtirnoqsiz yozilgan raqamlar butun son (`int`), qo‘shtirnoq ichidagilar esa matn (`str`) hisoblanadi. Arifmetik amallar `+`, `*`, `/` va butun bo‘lish `//` sonlar ustida ishlaydi, `int()` esa sonli matnni butun songa aylantiradi.","highlightNotes":["`x = 10` — butun son (`int`), `*` ko‘paytirish va `//` butun bo‘lish amali","`matn = \"6\"` — satr (`str`); `\"6\" + \"2\"` satrlarni ulab `\"62\"` qaytaradi","`int(\"7\")` matnni `7` butun soniga aylantiradi"]},{"id":"lesson_it_python_01_example","stepNumber":2,"type":"visual_example","title":"2. Ishlangan misol","subtitle":"Sonlarni hisoblash va satrlarni birlashtirish","content":"Quyidagi Python kodida tur almashtirish, arifmetika va satrlarni ulash natijalarini taqqoslang:\n```python\na = 5 + 3\nb = 5 * 3\nc = 10 // 3\nquantity = \"7\"\nprint(int(quantity) + 2)\nprint(\"6\" + \"2\")\n```\n`a = 8`, `b = 15`, `c = 3` bo‘ladi. `print(int(quantity) + 2)` ekranga `9`, `print(\"6\" + \"2\")` esa satrlarni ketma-ket ulab `62` chiqaradi."},{"id":"lesson_it_python_01_test","stepNumber":3,"type":"interactive_question","title":"3. Bilimingizni tekshiring","subtitle":"Tur almashtirish va hisoblash","content":"Kod natijasini hisoblab, javob maydoniga yozing.","interactiveQuestion":{"id":"q_live_it_python_01_quiz","courseId":"course_it","skillId":"skill_it_python","questionType":"text_input","evaluationMode":"code_exact","text":"Python’da `print(int(\"12\") + 6)` buyrug‘i ekranga qanday natija chiqaradi?","options":[],"acceptedAnswers":["18"],"difficulty":"medium","explanation":"`int(\"12\")` matnni `12` butun soniga aylantiradi va `12 + 6 = 18` ekranga chiqadi.","wrongFeedback":"`int(\"12\")` satrni `12` butun soniga aylantiradi; unga `6` sonini qo‘shib natijani yozing."}}]'::jsonb, '{"id":"q_live_it_python_01_practice","courseId":"course_it","skillId":"skill_it_python","text":"Python’da `\"6\" + \"2\"` ifodasi qanday qiymat qaytaradi?","options":["8","12","\"62\"","\"8\""],"correctIndex":2,"difficulty":"medium","explanation":"Ikkala operand matn bo‘lgani uchun `+` amali ularni ketma-ket birlashtirib `\"62\"` qaytaradi."}'::jsonb, NULL, false, true, false),
+  ('lesson_it_python_01', 'course_it', 'skill_it_python', NULL, NULL, NULL, NULL, NULL, NULL, NULL, '[]'::jsonb, 'Python’da tur va qiymat', NULL, 9, 'O‘zgaruvchi — qiymatga berilgan nom. Matn qo‘shtirnoq bilan, butun son qo‘shtirnoqsiz yoziladi; int() sonli matnni butun songa aylantiradi.', NULL, NULL, NULL, NULL, '[{"id":"lesson_it_python_01_concept","stepNumber":1,"type":"concept","title":"1. O‘zgaruvchi, son va matn","subtitle":"Ma’lumot turlari, operatorlar va int() funksiyasi","content":"Python’da o‘zgaruvchi qiymatni saqlaydigan nomdir. Qo‘shtirnoqsiz yozilgan raqamlar butun son (`int`), qo‘shtirnoq ichidagilar esa matn (`str`) hisoblanadi. Arifmetik amallar `+`, `*`, `/` va butun bo‘lish `//` sonlar ustida ishlaydi, `int()` esa sonli matnni butun songa aylantiradi.","highlightNotes":["`x = 10` — butun son (`int`), `*` ko‘paytirish va `//` butun bo‘lish amali","`matn = \"4\"` — satr (`str`); `\"4\" + \"5\"` satrlarni ulab `\"45\"` qaytaradi","`int(\"7\")` matnni `7` butun soniga aylantiradi"]},{"id":"lesson_it_python_01_example","stepNumber":2,"type":"visual_example","title":"2. Ishlangan misol","subtitle":"Sonlarni hisoblash va satrlarni birlashtirish","content":"Quyidagi Python kodida tur almashtirish, arifmetika va satrlarni ulash natijalarini taqqoslang:\n```python\na = 5 + 3\nb = 5 * 3\nc = 10 // 3\nquantity = \"7\"\nprint(int(quantity) + 2)\nprint(\"4\" + \"5\")\n```\n`a = 8`, `b = 15`, `c = 3` bo‘ladi. `print(int(quantity) + 2)` ekranga `9`, `print(\"4\" + \"5\")` esa satrlarni ketma-ket ulab `45` chiqaradi."},{"id":"lesson_it_python_01_test","stepNumber":3,"type":"interactive_question","title":"3. Bilimingizni tekshiring","subtitle":"Tur almashtirish va hisoblash","content":"Kod natijasini hisoblab, javob maydoniga yozing.","interactiveQuestion":{"id":"q_live_it_python_01_quiz","courseId":"course_it","skillId":"skill_it_python","questionType":"text_input","evaluationMode":"code_exact","text":"Python’da `print(int(\"12\") + 6)` buyrug‘i ekranga qanday natija chiqaradi?","options":[],"acceptedAnswers":["18"],"difficulty":"medium","explanation":"`int(\"12\")` matnni `12` butun soniga aylantiradi va `12 + 6 = 18` ekranga chiqadi.","wrongFeedback":"`int(\"12\")` satrni `12` butun soniga aylantiradi; unga `6` sonini qo‘shib natijani yozing."}}]'::jsonb, '{"id":"q_live_it_python_01_practice","courseId":"course_it","skillId":"skill_it_python","text":"Python’da `\"6\" + \"2\"` ifodasi qanday qiymat qaytaradi?","options":["8","12","\"62\"","\"8\""],"correctIndex":2,"difficulty":"medium","explanation":"Ikkala operand matn bo‘lgani uchun `+` amali ularni ketma-ket birlashtirib `\"62\"` qaytaradi."}'::jsonb, NULL, false, true, false),
   ('lesson_it_python_02', 'course_it', 'skill_it_python', NULL, NULL, NULL, NULL, NULL, NULL, NULL, '[]'::jsonb, 'Shart operatorlari (if / elif / else)', NULL, 10, 'Shart operatorlari dasturga qaror qabul qilish imkonini beradi. Python’da shart ichidagi buyruqlar 4 bo‘shliq chekinish bilan yoziladi.', NULL, NULL, NULL, NULL, '[{"id":"lesson_it_python_02_concept","stepNumber":1,"type":"concept","title":"1. Tarmoqlanish mantiqi","subtitle":"if, elif va else bloklari","content":"`if` operatori berilgan shart rost (`True`) bo‘lganda blok ichidagi buyruqlarni bajaradi. Qo‘shimcha shartlar uchun `elif`, hech biri bajarilmasa `else` bloki ishlaydi. Taqqoslash uchun `>`, `<`, `>=`, `==` ishlatiladi.","highlightNotes":["Shart qatori oxirida ikki nuqta `:` yoziladi","Blok ichidagi qatorlar 4 bo‘shliq chekinish (indentation) bilan boshlanadi","Tenglikni tekshirish `==`, qiymat berish esa `=` belgisidir"]},{"id":"lesson_it_python_02_example","stepNumber":2,"type":"visual_example","title":"2. Ishlangan misol","subtitle":"Ball bo‘yicha baholash kodi","content":"Quyidagi Python kodida chekinish va tarmoqlanish qanday ishlashiga e’tibor bering:\n```python\nscore = 75\nif score >= 80:\n    print(\"A''lo\")\nelif score >= 60:\n    print(\"Yaxshi\")\nelse:\n    print(\"Qayta urining\")\n```\n`score = 75` bo‘lgani uchun birinchi shart (`75 >= 80`) yolg‘on, ikkinchi shart (`75 >= 60`) rost bo‘ladi va ekranga `Yaxshi` chiqadi."},{"id":"lesson_it_python_02_test","stepNumber":3,"type":"interactive_question","title":"3. Bilimingizni tekshiring","subtitle":"if / else natijasini aniqlash","content":"Kod ekranga chiqaradigan sonni yozing.","interactiveQuestion":{"id":"q_live_it_python_02_quiz","courseId":"course_it","skillId":"skill_it_python","questionType":"text_input","evaluationMode":"code_exact","text":"Quyidagi Python kodi ekranga qaysi sonni chiqaradi?\n```python\ntemp = 12\nif temp > 20:\n    print(temp + 5)\nelse:\n    print(temp * 2)\n```","options":[],"acceptedAnswers":["24"],"difficulty":"medium","explanation":"`12 > 20` sharti yolg‘on bo‘lgani uchun `else` bloki bajariladi: `12 * 2 = 24`, ekranga `24` chiqadi.","wrongFeedback":"`12 > 20` shartini tekshiring: u yolg‘on bo‘lsa `else` ichidagi ko‘paytirish amali bajariladi."}}]'::jsonb, '{"id":"q_live_it_python_02_practice","courseId":"course_it","skillId":"skill_it_python","text":"Python’da ikki qiymat tengligini shart ichida tekshirish uchun qaysi operator ishlatiladi?","options":["=","==",":=","!=="],"correctIndex":1,"difficulty":"easy","explanation":"`==` ikki qiymat tengligini tekshiradi (`True` yoki `False` qaytaradi), `=` esa o‘zgaruvchiga qiymat yuklaydi."}'::jsonb, NULL, false, true, false),
-  ('lesson_it_python_03', 'course_it', 'skill_it_python', NULL, NULL, NULL, NULL, NULL, NULL, NULL, '[]'::jsonb, 'for sikli va range() funksiyasi', NULL, 11, 'for sikli ketma-ketlik elementlari bo‘ylab aylanadi. range(n) esa 0 dan n - 1 gacha bo‘lgan butun sonlarni hosil qiladi.', NULL, NULL, NULL, NULL, '[{"id":"lesson_it_python_03_concept","stepNumber":1,"type":"concept","title":"1. Takrorlanuvchi jarayonlar","subtitle":"for sikli va range(n) oralig‘i","content":"Bir xil amalni bir necha marta bajarish uchun `for` sikli ishlatiladi. `range(n)` funksiyasi `0` dan boshlab `n` ta son (`0, 1, ..., n - 1`) beradi. Sikl tanasidagi har bir qator 4 bo‘shliq bilan ichkariga surib yoziladi.","highlightNotes":["`range(4)` → `0, 1, 2, 3` (jami 4 ta qadam)","`n % 2 == 0` juft sonni tekshiradi (`%` — bo‘lish qoldig‘i)","Sikl barcha elementlar tugaganda avtomatik yakunlanadi"]},{"id":"lesson_it_python_03_example","stepNumber":2,"type":"visual_example","title":"2. Ishlangan misol","subtitle":"Sikl yordamida yig‘indi hisoblash","content":"Quyidagi kod `0` dan `3` gacha bo‘lgan sonlarni yig‘indiga qo‘shadi:\n```python\ntotal = 0\nfor i in range(4):\n    total = total + i\nprint(total)\n```\n`i` ketma-ket `0, 1, 2, 3` qiymatlarini oladi. Yig‘indi `0 + 1 + 2 + 3 = 6` bo‘lib, ekranga `6` chiqadi."},{"id":"lesson_it_python_03_test","stepNumber":3,"type":"interactive_question","title":"3. Bilimingizni tekshiring","subtitle":"Sikl natijasini hisoblang","content":"Sikl bajarilgach ekranga chiqadigan sonni yozing.","interactiveQuestion":{"id":"q_live_it_python_03_quiz","courseId":"course_it","skillId":"skill_it_python","questionType":"text_input","evaluationMode":"code_exact","text":"Quyidagi Python kodi ekranga qaysi sonni chiqaradi?\n```python\ntotal = 0\nfor n in [3, 4, 6, 8]:\n    if n % 2 == 0:\n        total = total + n\nprint(total)\n```","options":[],"acceptedAnswers":["18"],"difficulty":"medium","explanation":"Ro‘yxatdagi juft sonlar `4`, `6` va `8` (`n % 2 == 0`), ularning yig‘indisi `4 + 6 + 8 = 18`.","wrongFeedback":"Ro‘yxatdagi faqat juft sonlarni ajratib, ularning yig‘indisini hisoblang."}}]'::jsonb, '{"id":"q_live_it_python_03_practice","courseId":"course_it","skillId":"skill_it_python","text":"Quyidagi `for` sikli nechta sonni ekranga chiqaradi?\n```python\nfor k in range(4):\n    print(k)\n```","options":["4 ta","3 ta","5 ta","1 ta"],"correctIndex":0,"difficulty":"easy","explanation":"`range(4)` ketma-ketligi `0, 1, 2, 3` qiymatlaridan iborat, demak sikl 4 marta ishlaydi."}'::jsonb, NULL, false, true, false),
+  ('lesson_it_python_03', 'course_it', 'skill_it_python', NULL, NULL, NULL, NULL, NULL, NULL, NULL, '[]'::jsonb, 'for sikli va range() funksiyasi', NULL, 11, 'for sikli ketma-ketlik elementlari bo‘ylab aylanadi. range(n) esa 0 dan n - 1 gacha bo‘lgan butun sonlarni hosil qiladi.', NULL, NULL, NULL, NULL, '[{"id":"lesson_it_python_03_concept","stepNumber":1,"type":"concept","title":"1. Takrorlanuvchi jarayonlar","subtitle":"for sikli va range(n) oralig‘i","content":"Bir xil amalni bir necha marta bajarish uchun `for` sikli ishlatiladi. `range(n)` funksiyasi `0` dan boshlab `n` ta son (`0, 1, ..., n - 1`) beradi. Sikl tanasidagi har bir qator 4 bo‘shliq bilan ichkariga surib yoziladi.","highlightNotes":["`range(4)` → `0, 1, 2, 3` (jami 4 ta qadam)","`n % 2 == 0` juft sonni tekshiradi (`%` — bo‘lish qoldig‘i)","Sikl barcha elementlar tugaganda avtomatik yakunlanadi"]},{"id":"lesson_it_python_03_example","stepNumber":2,"type":"visual_example","title":"2. Ishlangan misol","subtitle":"Sikl yordamida yig‘indi hisoblash","content":"Quyidagi kod `0` dan `3` gacha bo‘lgan sonlarni yig‘indiga qo‘shadi:\n```python\ntotal = 0\nfor i in range(4):\n    total = total + i\nprint(total)\n```\n`i` ketma-ket `0, 1, 2, 3` qiymatlarini oladi. Yig‘indi `0 + 1 + 2 + 3 = 6` bo‘lib, ekranga `6` chiqadi."},{"id":"lesson_it_python_03_test","stepNumber":3,"type":"interactive_question","title":"3. Bilimingizni tekshiring","subtitle":"Sikl natijasini hisoblang","content":"Sikl bajarilgach ekranga chiqadigan sonni yozing.","interactiveQuestion":{"id":"q_live_it_python_03_quiz","courseId":"course_it","skillId":"skill_it_python","questionType":"text_input","evaluationMode":"code_exact","text":"Quyidagi Python kodi ekranga qaysi sonni chiqaradi?\n```python\ntotal = 0\nfor n in [3, 4, 6, 8]:\n    if n % 2 == 0:\n        total = total + n\nprint(total)\n```","options":[],"acceptedAnswers":["18"],"difficulty":"medium","explanation":"Ro‘yxatdagi juft sonlar `4`, `6` va `8` (`n % 2 == 0`), ularning yig‘indisi `4 + 6 + 8 = 18`.","wrongFeedback":"Ro‘yxatdagi faqat juft sonlarni ajratib, ularning yig‘indisini hisoblang."}}]'::jsonb, '{"id":"q_live_it_python_03_practice","courseId":"course_it","skillId":"skill_it_python","text":"Quyidagi `for` sikli nechta sonni ekranga chiqaradi?\n```python\nfor k in range(6):\n    print(k)\n```","options":["6 ta","5 ta","7 ta","1 ta"],"correctIndex":0,"difficulty":"easy","explanation":"`range(6)` ketma-ketligi `0, 1, 2, 3, 4, 5` qiymatlaridan iborat, demak sikl 6 marta ishlaydi."}'::jsonb, NULL, false, true, false),
   ('lesson_it_web_01', 'course_it', 'skill_it_web', NULL, NULL, NULL, NULL, NULL, NULL, NULL, '[]'::jsonb, 'HTML sahifasining mazmuni va tuzilishi', NULL, 8, 'HTML teglar mazmunning vazifasini ko‘rsatadi. Ko‘pchilik teglar juft (<main>...</main>, <h1>...</h1>), ayrim toq (void) teglar (<img>, <br>, <input>) esa yopiluvchi tegsiz yoziladi.', NULL, NULL, NULL, NULL, '[{"id":"lesson_it_web_01_concept","stepNumber":1,"type":"concept","title":"1. Semantik va toq HTML teglar","subtitle":"Teglar va ularning vazifasi","content":"HTML teglar sahifa qismlarining ma’nosini bildiradi. Ko‘pchilik HTML teglari juft (`<main>...</main>`, `<h1>...</h1>`, `<p>...</p>`) bo‘ladi, ammo `<img>`, `<br>`, `<input>` kabi toq (void) teglar yopiluvchi tegsiz yoziladi. Sahifaning asosiy mazmuni `<main>`, navigatsiya `<nav>`, eng katta sarlavha esa `<h1>` tegi bilan belgilanadi.","highlightNotes":["`<main>...</main>` — sahifaning asosiy mazmuni (juft teg)","`<nav>...</nav>` — bo‘limlar bo‘ylab navigatsiya","`<h1>...</h1>` — birinchi darajali asosiy sarlavha","`<img>`, `<br>`, `<input>` — toq (void) teglar, ular yopiluvchi tegsiz yoziladi"]},{"id":"lesson_it_web_01_example","stepNumber":2,"type":"visual_example","title":"2. Ishlangan misol","subtitle":"Asosiy blok, sarlavha va rasm joylashuvi","content":"Quyidagi HTML tuzilmasida juft teglar va yopilmaydigan toq `<img>` tegi qanday yozilishiga qarang:\n```html\n<main>\n  <h1>Salom, dunyo!</h1>\n  <p>Bu mening birinchi sahifam.</p>\n  <img src=\"loyiha.png\" alt=\"Loyiha rasmi\">\n</main>\n```\nBrauzer hamda yordamchi texnologiyalar semantik teglar orqali sahifa qismlarini aniq ajratadi."},{"id":"lesson_it_web_01_test","stepNumber":3,"type":"interactive_question","title":"3. Bilimingizni tekshiring","subtitle":"Semantik tegni tanlash","content":"Variantlardan birini tanlang va javobingizni tekshiring.","interactiveQuestion":{"id":"q_live_it_web_01_quiz","courseId":"course_it","skillId":"skill_it_web","text":"Sahifaning asosiy mazmuni uchun qaysi HTML tegi mos?","options":["<nav>","<aside>","<main>","<footer>"],"correctIndex":2,"difficulty":"medium","explanation":"`<main>` tegi sahifaning asosiy, mavzuga tegishli mazmunini bildiradi."}}]'::jsonb, '{"id":"q_live_it_web_01_practice","courseId":"course_it","skillId":"skill_it_web","text":"Asosiy sarlavha uchun qaysi HTML tegi mos?","options":["<p>","<span>","<h1>","<li>"],"correctIndex":2,"difficulty":"easy","explanation":"`<h1>` birinchi darajali (eng katta) sarlavha tegidir."}'::jsonb, NULL, false, true, false),
-  ('lesson_it_web_02', 'course_it', 'skill_it_web', NULL, NULL, NULL, NULL, NULL, NULL, NULL, '[]'::jsonb, 'HTML havolalar, rasmlar va formalar', NULL, 9, 'Giperhavola <a> tegi va href atributi bilan, rasm tavsifi <img> va alt bilan, forma yorlig‘i esa <label for> va <input id> orqali bog‘lanadi.', NULL, NULL, NULL, NULL, '[{"id":"lesson_it_web_02_concept","stepNumber":1,"type":"concept","title":"1. Atributlar va bog‘lanish","subtitle":"href, alt va label–input aloqasi","content":"HTML teglariga qo‘shimcha ma’lumot atributlar orqali beriladi. `<a>` tegidagi `href` manzilni, `<img>` tegidagi `alt` rasm ochilmaganda ko‘rinadigan matnni bildiradi. Forma maydonini yorliq bilan bog‘lash uchun `<label for=\"...\">` qiymati `<input id=\"...\">` qiymatiga teng bo‘lishi kerak.","highlightNotes":["`<a href=\"https://bilimyol.uz\">` — giperhavola manzili","`<img src=\"...\" alt=\"...\">` — rasm va uning muqobil matni","`<label for=\"phone\">` ↔ `<input id=\"phone\">` — qulay forma bog‘lanishi"]},{"id":"lesson_it_web_02_example","stepNumber":2,"type":"visual_example","title":"2. Ishlangan misol","subtitle":"Havola va foydalanuvchi formasi","content":"Quyidagi HTML kodida havola va yorliqlangan kiritish maydoni ko‘rsatilgan:\n```html\n<section>\n  <a href=\"/kurslar\">Kurslarni ko''rish</a>\n  <label for=\"username\">Foydalanuvchi nomi</label>\n  <input id=\"username\" type=\"text\">\n</section>\n```\n`for=\"username\"` va `id=\"username\"` bir xil bo‘lgani uchun yorliq bosilganda kursor avtomatik maydonga tushadi."},{"id":"lesson_it_web_02_test","stepNumber":3,"type":"interactive_question","title":"3. Bilimingizni tekshiring","subtitle":"HTML atributlarini tanlash","content":"To‘g‘ri HTML atributini tanlang.","interactiveQuestion":{"id":"q_live_it_web_02_quiz","courseId":"course_it","skillId":"skill_it_web","text":"`<img src=\"rasm.png\">` tegida rasm yuklanmasa uning matnli tavsifini qaysi atribut beradi?","options":["href","alt","id","lang"],"correctIndex":1,"difficulty":"easy","explanation":"`alt` atributi rasm ochilmaganda yoki ekran o‘quvchilar uchun rasmning muqobil tavsifini ko‘rsatadi."}}]'::jsonb, '{"id":"q_live_it_web_02_practice","courseId":"course_it","skillId":"skill_it_web","text":"`<label for=\"phone\">` tegi qaysi kiritish maydoni bilan to‘g‘ri bog‘lanadi?","options":["<input name=\"phone\">","<input id=\"phone\">","<input class=\"phone\">","<input value=\"phone\">"],"correctIndex":1,"difficulty":"medium","explanation":"`<label>` ning `for` atributi bog‘lanayotgan `<input>` elementining `id` qiymati bilan bir xil bo‘lishi shart."}'::jsonb, NULL, false, true, false),
+  ('lesson_it_web_02', 'course_it', 'skill_it_web', NULL, NULL, NULL, NULL, NULL, NULL, NULL, '[]'::jsonb, 'HTML havolalar, rasmlar va formalar', NULL, 9, 'Giperhavola <a> tegi va href atributi bilan, rasm tavsifi <img> va alt bilan, forma yorlig‘i esa <label for> va <input id> orqali bog‘lanadi.', NULL, NULL, NULL, NULL, '[{"id":"lesson_it_web_02_concept","stepNumber":1,"type":"concept","title":"1. Atributlar va bog‘lanish","subtitle":"href, alt va label–input aloqasi","content":"HTML teglariga qo‘shimcha ma’lumot atributlar orqali beriladi. `<a>` tegidagi `href` manzilni, `<img>` tegidagi `alt` rasm ochilmaganda ko‘rinadigan matnni bildiradi. Forma maydonini yorliq bilan bog‘lash uchun `<label for=\"...\">` qiymati `<input id=\"...\">` qiymatiga teng bo‘lishi kerak.","highlightNotes":["`<a href=\"https://bilimyol.uz\">` — giperhavola manzili","`<img src=\"...\" alt=\"...\">` — rasm va uning muqobil matni","`<label for=\"email\">` ↔ `<input id=\"email\">` — qulay forma bog‘lanishi"]},{"id":"lesson_it_web_02_example","stepNumber":2,"type":"visual_example","title":"2. Ishlangan misol","subtitle":"Havola va foydalanuvchi formasi","content":"Quyidagi HTML kodida havola va yorliqlangan kiritish maydoni ko‘rsatilgan:\n```html\n<section>\n  <a href=\"/kurslar\">Kurslarni ko''rish</a>\n  <label for=\"username\">Foydalanuvchi nomi</label>\n  <input id=\"username\" type=\"text\">\n</section>\n```\n`for=\"username\"` va `id=\"username\"` bir xil bo‘lgani uchun yorliq bosilganda kursor avtomatik maydonga tushadi."},{"id":"lesson_it_web_02_test","stepNumber":3,"type":"interactive_question","title":"3. Bilimingizni tekshiring","subtitle":"HTML atributlarini tanlash","content":"To‘g‘ri HTML atributini tanlang.","interactiveQuestion":{"id":"q_live_it_web_02_quiz","courseId":"course_it","skillId":"skill_it_web","text":"`<img src=\"rasm.png\">` tegida rasm yuklanmasa uning matnli tavsifini qaysi atribut beradi?","options":["href","alt","id","lang"],"correctIndex":1,"difficulty":"easy","explanation":"`alt` atributi rasm ochilmaganda yoki ekran o‘quvchilar uchun rasmning muqobil tavsifini ko‘rsatadi."}}]'::jsonb, '{"id":"q_live_it_web_02_practice","courseId":"course_it","skillId":"skill_it_web","text":"`<label for=\"phone\">` tegi qaysi kiritish maydoni bilan to‘g‘ri bog‘lanadi?","options":["<input name=\"phone\">","<input id=\"phone\">","<input class=\"phone\">","<input value=\"phone\">"],"correctIndex":1,"difficulty":"medium","explanation":"`<label>` ning `for` atributi bog‘lanayotgan `<input>` elementining `id` qiymati bilan bir xil bo‘lishi shart."}'::jsonb, NULL, false, true, false),
   ('lesson_it_web_03', 'course_it', 'skill_it_web', NULL, NULL, NULL, NULL, NULL, NULL, NULL, '[]'::jsonb, 'CSS uslublar va Box Model', NULL, 10, 'CSS sahifa ko‘rinishini boshqaradi: color matn rangini, padding element ichki masofasini, margin esa tashqi masofani belgilaydi.', NULL, NULL, NULL, NULL, '[{"id":"lesson_it_web_03_concept","stepNumber":1,"type":"concept","title":"1. Rang va masofa qoidalari","subtitle":"color, padding va margin farqi","content":"CSS qoidalari selektor va juftlangan `xossa: qiymat;` qatorlaridan iborat. Matn rangi `color`, fon rangi `background-color` bilan beriladi. Box Model qoidasiga ko‘ra, chegaradan ichkaridagi bo‘sh joy `padding`, chegaradan tashqaridagi qo‘shni elementgacha masofa esa `margin` hisoblanadi.","highlightNotes":["`color` — matn rangi (masalan, `color: #0F172A;`)","`padding` — element ichki masofasi","`margin` (`margin-right`, `margin-top`) — element tashqi masofasi"]},{"id":"lesson_it_web_03_example","stepNumber":2,"type":"visual_example","title":"2. Ishlangan misol","subtitle":"Kartochka uchun CSS qoidalari","content":"Quyidagi CSS kodi kartochka matn rangini hamda ichki va tashqi masofalarini sozlaydi:\n```css\n.card {\n  color: #0F172A;\n  background-color: #FFFFFF;\n  padding: 16px;\n  margin-right: 20px;\n}\n```\nBu yerda `padding: 16px;` matnni ramkadan ichkariga suradi, `margin-right: 20px;` esa o‘ng tomondagi qo‘shni blok bilan tashqi oraliq qoldiradi."},{"id":"lesson_it_web_03_test","stepNumber":3,"type":"interactive_question","title":"3. Bilimingizni tekshiring","subtitle":"CSS xossasini yozish","content":"Mos CSS xossasi nomini yozing.","interactiveQuestion":{"id":"q_live_it_web_03_quiz","courseId":"course_it","skillId":"skill_it_web","questionType":"text_input","evaluationMode":"code_exact","text":"CSS Box Model bo‘yicha elementning ramkasidan ichkaridagi bo‘sh joyni belgilaydigan xossa nomi nima?","options":[],"acceptedAnswers":["padding"],"difficulty":"medium","explanation":"`padding` element mazmuni va uning chegarasi (`border`) orasidagi ichki masofani belgilaydi.","wrongFeedback":"Tashqi masofa `margin`, ichki masofa esa qaysi CSS xossasi bilan beriladi?"}}]'::jsonb, '{"id":"q_live_it_web_03_practice","courseId":"course_it","skillId":"skill_it_web","text":"CSS’da elementning chap tomondan tashqi masofasini 12px qilish uchun qaysi yozuv to‘g‘ri?","options":["margin-left: 12px;","padding-left: 12px;","color-left: 12px;","space-left: 12px;"],"correctIndex":0,"difficulty":"medium","explanation":"Tashqi masofa `margin` xossalari bilan beriladi: chap tomondan `margin-left: 12px;`."}'::jsonb, NULL, false, true, false),
   ('lesson_it_starter', 'course_it', 'skill_it_python', NULL, NULL, NULL, NULL, NULL, NULL, NULL, '[]'::jsonb, 'Kompyuterga birinchi buyruq', NULL, 5, 'Dastur kompyuter bajaradigan buyruqlardan iborat. Python tilida print buyrug‘i matnni ekranga chiqaradi.', NULL, NULL, NULL, NULL, '[{"id":"lesson_it_starter_read","stepNumber":1,"type":"concept","title":"Asosiy tushuncha","content":"Dastur kompyuter bajaradigan buyruqlardan iborat. Python tilida `print` buyrug‘i matnni ekranga chiqaradi."},{"id":"lesson_it_starter_example","stepNumber":2,"type":"visual_example","title":"Birga misol ko‘ramiz","content":"Quyidagi buyruq ekranda `Salom!` yozuvini qo‘shtirnoqsiz ko‘rsatadi:\n```python\nprint(\"Salom!\")\n```\nQo‘shtirnoq qayerda matn boshlanib, qayerda tugashini bildiradi, ammo ekranga chiqmaydi."},{"id":"lesson_it_starter_try","stepNumber":3,"type":"interactive_question","title":"O‘rganganingizni sinab ko‘ring","content":"Misoldan foydalanib bitta javobni tanlang.","interactiveQuestion":{"id":"q_lesson_it_starter_quiz","courseId":"course_it","skillId":"skill_it_python","text":"`print(\"Kitob\")` buyrug‘idan keyin ekranda nima ko‘rinadi?","options":["print","Kitob","Matn chiqmaydi"],"correctIndex":1,"difficulty":"easy","explanation":"`print` qo‘shtirnoq ichidagi `Kitob` so‘zini ekranga chiqaradi."}}]'::jsonb, '{"id":"q_lesson_it_starter_practice","courseId":"course_it","skillId":"skill_it_python","text":"Matnni ekranga chiqaradigan buyruq qaysi?","options":["Salom","print","Python"],"correctIndex":1,"difficulty":"easy","explanation":"`print` — ekranga chiqarish buyrug‘i."}'::jsonb, NULL, false, true, false),
   ('lesson_it_foundation_02', 'course_it', 'skill_it_python', NULL, NULL, NULL, NULL, NULL, NULL, NULL, '[]'::jsonb, 'Son va matnni farqlash', NULL, 5, 'Python’da qo‘shtirnoq ichidagi yozuv matn hisoblanadi. Qo‘shtirnoqsiz sonlar bilan hisoblash mumkin.', NULL, NULL, NULL, NULL, '[{"id":"lesson_it_foundation_02_read","stepNumber":1,"type":"concept","title":"Asosiy tushuncha","content":"Python’da qo‘shtirnoq ichidagi yozuv matn hisoblanadi. Qo‘shtirnoqsiz sonlar bilan hisoblash mumkin."},{"id":"lesson_it_foundation_02_example","stepNumber":2,"type":"visual_example","title":"Birga misol ko‘ramiz","content":"Ikki buyruq natijasini solishtiring:\n```python\nprint(2 + 3)\nprint(\"2 + 3\")\n```\nBirinchi buyruq ekranga `5`, ikkinchisi esa `2 + 3` yozuvini chiqaradi. Qo‘shtirnoq yozuvni o‘z holicha saqlaydi."},{"id":"lesson_it_foundation_02_try","stepNumber":3,"type":"interactive_question","title":"O‘rganganingizni sinab ko‘ring","content":"Misolga tayangan holda javobni tanlang.","interactiveQuestion":{"id":"q_lesson_it_foundation_02","courseId":"course_it","skillId":"skill_it_python","text":"`print(3 + 4)` qanday natija chiqaradi?","options":["3 + 4","34","7"],"correctIndex":2,"difficulty":"easy","explanation":"Qo‘shtirnoqsiz sonlar qo‘shiladi: `3 + 4 = 7`."}}]'::jsonb, '{"id":"q_lesson_it_foundation_02_practice","courseId":"course_it","skillId":"skill_it_python","text":"`print(\"5 + 2\")` ekranga qanday yozuv chiqaradi?","options":["7","5 + 2","52"],"correctIndex":1,"difficulty":"easy","explanation":"Qo‘shtirnoq ichidagi ifoda hisoblanmaydi — aynan `5 + 2` matni ekranga chiqadi."}'::jsonb, NULL, false, true, false),
@@ -206,6 +405,25 @@ SET
   correct_index = 3,
   explanation = '`<a href="...">` tegi giperhavola yaratadi.'
 WHERE id = 'q_it_web_03';
+
+UPDATE public.questions
+SET
+  text = 'Elementga o‘ng tomondan 20px tashqi masofa beruvchi CSS xossasi qaysi?',
+  options = '["margin-right: 20px","padding-right: 20px","right: 20px","spacing-right: 20px"]'::pg_catalog.jsonb,
+  correct_index = 0,
+  explanation = 'Tashqi masofa `margin` bilan beriladi: `margin-right`.'
+WHERE id = 'q_it_web_04';
+
+-- Sync course_math_01 foundation_lesson_ids 1:1 with Web/Mobile/Canonical JSON
+UPDATE public.courses
+SET foundation_lesson_ids = ARRAY[
+  'lesson_math_starter',
+  'lesson_math_foundation_02',
+  'lesson_math_prealgebra_bridge',
+  'lesson_math_equations_bridge',
+  'lesson_math_axes_bridge'
+]::TEXT[]
+WHERE id = 'course_math_01';
 
 -- Also update lesson_math_foundation_02 reinforcement in SQL Math Pilot so
 -- quiz !== reinforcement on Math foundation_02 too (keeping skill_math_multiplication).

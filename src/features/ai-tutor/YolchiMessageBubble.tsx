@@ -64,21 +64,21 @@ export const YolchiMessageBubble = memo(({
           </span>
         </header>
 
-        {isYolchi && !isStreaming ? (
+        {isYolchi ? (
           <div className="text-sm leading-relaxed tracking-normal">
             <LearningText text={text} />
-          </div>
-        ) : (
-          <p className="whitespace-pre-wrap break-words text-sm leading-relaxed tracking-normal">
-            {text}
             {isStreaming && (
               <motion.span
                 animate={{ opacity: [0, 1, 0] }}
                 transition={{ repeat: Infinity, duration: 0.8, ease: 'easeInOut' }}
-                className="ml-1 inline-block h-3.5 w-1.5 translate-y-[2px] rounded-full bg-indigo-500"
+                className="ml-1 inline-block h-3.5 w-1.5 translate-y-[2px] rounded-full bg-brand"
               />
             )}
-          </p>
+          </div>
+        ) : (
+          <div className="text-sm leading-relaxed tracking-normal">
+            <LearningText text={text} />
+          </div>
         )}
 
         <div className="mt-1.5 flex items-center justify-between gap-2">

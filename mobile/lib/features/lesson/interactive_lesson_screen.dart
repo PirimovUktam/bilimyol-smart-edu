@@ -502,64 +502,85 @@ class _InteractiveLessonScreenState
                           const SizedBox(height: 16),
                         ],
 
-                        // Formula Card
+                        // Formula Card (code-like snippets strictly use CodeBlockWidget, never Formula card)
                         if (currentStep.formulaData != null) ...[
-                          AppCard(
-                            backgroundColor: Color.alphaBlend(
-                              c.brandSoft,
-                              c.paper,
+                          if (lesson.courseId == 'course_it' ||
+                              isCodeLikeContent(
+                                currentStep.formulaData!.latex,
+                              )) ...[
+                            CodeBlockWidget(
+                              code: currentStep.formulaData!.latex,
                             ),
-                            borderColor: c.brand.withValues(alpha: 0.3),
-                            padding: const EdgeInsets.all(16),
-                            child: Column(
-                              crossAxisAlignment: CrossAxisAlignment.start,
-                              children: [
-                                Text(
-                                  currentStep.formulaData!.description,
-                                  style: AppTypography.ui(
-                                    fontSize: 13,
-                                    fontWeight: FontWeight.w600,
-                                    color: c.graphite,
-                                  ),
+                            if (currentStep.formulaData!.description
+                                .trim()
+                                .isNotEmpty) ...[
+                              const SizedBox(height: 6),
+                              LearningTextWidget(
+                                text: currentStep.formulaData!.description,
+                                style: AppTypography.ui(
+                                  fontSize: 13,
+                                  fontWeight: FontWeight.w600,
+                                  color: c.graphite,
                                 ),
-                                const SizedBox(height: 10),
-                                Container(
-                                  width: double.infinity,
-                                  padding: const EdgeInsets.symmetric(
-                                    vertical: 12,
-                                    horizontal: 14,
-                                  ),
-                                  decoration: BoxDecoration(
-                                    color: c.paper,
-                                    borderRadius: BorderRadius.circular(12),
-                                    border: Border.all(
-                                      color: c.brand.withValues(alpha: 0.3),
+                              ),
+                            ],
+                          ] else
+                            AppCard(
+                              backgroundColor: Color.alphaBlend(
+                                c.brandSoft,
+                                c.paper,
+                              ),
+                              borderColor: c.brand.withValues(alpha: 0.3),
+                              padding: const EdgeInsets.all(16),
+                              child: Column(
+                                crossAxisAlignment: CrossAxisAlignment.start,
+                                children: [
+                                  Text(
+                                    currentStep.formulaData!.description,
+                                    style: AppTypography.ui(
+                                      fontSize: 13,
+                                      fontWeight: FontWeight.w600,
+                                      color: c.graphite,
                                     ),
                                   ),
-                                  child: MathFormulaWidget(
-                                    latex: currentStep.formulaData!.latex,
-                                    centered: true,
-                                    fontSize: 17.5,
-                                    color: c.brand,
-                                  ),
-                                ),
-                                const SizedBox(height: 12),
-                                ...currentStep.formulaData!.variables.map((v) {
-                                  return Padding(
-                                    padding: const EdgeInsets.only(bottom: 4),
-                                    child: Text(
-                                      '• ${v['symbol']}: ${v['meaning']}',
-                                      style: AppTypography.ui(
-                                        fontSize: 12.5,
-                                        fontWeight: FontWeight.w600,
-                                        color: c.ink,
+                                  const SizedBox(height: 10),
+                                  Container(
+                                    width: double.infinity,
+                                    padding: const EdgeInsets.symmetric(
+                                      vertical: 12,
+                                      horizontal: 14,
+                                    ),
+                                    decoration: BoxDecoration(
+                                      color: c.paper,
+                                      borderRadius: BorderRadius.circular(12),
+                                      border: Border.all(
+                                        color: c.brand.withValues(alpha: 0.3),
                                       ),
                                     ),
-                                  );
-                                }),
-                              ],
+                                    child: MathFormulaWidget(
+                                      latex: currentStep.formulaData!.latex,
+                                      centered: true,
+                                      fontSize: 17.5,
+                                      color: c.brand,
+                                    ),
+                                  ),
+                                  const SizedBox(height: 12),
+                                  ...currentStep.formulaData!.variables.map((v) {
+                                    return Padding(
+                                      padding: const EdgeInsets.only(bottom: 4),
+                                      child: Text(
+                                        '• ${v['symbol']}: ${v['meaning']}',
+                                        style: AppTypography.ui(
+                                          fontSize: 12.5,
+                                          fontWeight: FontWeight.w600,
+                                          color: c.ink,
+                                        ),
+                                      ),
+                                    );
+                                  }),
+                                ],
+                              ),
                             ),
-                          ),
                           const SizedBox(height: 16),
                         ],
 
@@ -1757,8 +1778,8 @@ class _InteractiveLessonScreenState
             ],
             if (wrongFeedback != null) ...[
               const SizedBox(height: 6),
-              Text(
-                wrongFeedback,
+              LearningTextWidget(
+                text: wrongFeedback,
                 style: AppTypography.ui(
                   fontSize: 12.5,
                   fontWeight: FontWeight.w700,
