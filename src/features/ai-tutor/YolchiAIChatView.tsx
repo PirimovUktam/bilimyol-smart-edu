@@ -2,20 +2,24 @@ import { translate as t } from '@/core/locales/useTranslation';
 import { useTranslation } from '@/core/locales/useTranslation';
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, type FormEvent } from 'react';
 import { AnimatePresence } from 'framer-motion';
-import { ArrowDown, ArrowRight, BookOpen, HelpCircle, Lightbulb, Plus, RefreshCw, Send, Sparkles } from 'lucide-react';
+import { ArrowDown, ArrowRight, BookOpen, CheckCircle2, HelpCircle, Lightbulb, Plus, RefreshCw, Send, ShieldCheck, Sparkles, X, XCircle } from 'lucide-react';
 import { useCourseStore } from '@/app/store/useCourseStore';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useLessonStore } from '@/app/store/useLessonStore';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
 import { useAuth } from '@/core/context/AuthContext';
 import { readTutorHistory, writeTutorHistory, type TutorMessage } from '@/core/runtime/tutorHistory';
+import { supabaseLearnerRepository } from '@/data/repositories/SupabaseLearnerRepository';
 import { GeminiAITutorService, GeminiAIServiceError } from '@/data/services/GeminiAITutorService';
-import type { AITutorTelemetry } from '@/data/services/IAITutorService';
+import type { AITutorTelemetry, GeneratedQuestionResponse } from '@/data/services/IAITutorService';
+import type { SubmitAnswerAttemptResult } from '@/domain/repositories/ILearnerRepository';
+import { getLocalizedSkillName } from '@/domain/entities/Skill';
 import type { MessageKey } from '@/core/locales/messages';
 import { YolchiMessageBubble, YolchiTypingIndicator } from '@/features/ai-tutor/YolchiMessageBubble';
 import { Button } from '@/presentation/components/Button';
 import { Card } from '@/presentation/components/Card';
 import { IconButton } from '@/presentation/components/IconButton';
+import { Formula, LearningText } from '@/presentation/components/LearningText';
 import { PageHeader } from '@/presentation/components/PageHeader';
 import { YolchiAIMascot } from '@/presentation/components/YolchiAIMascot';
 
@@ -59,9 +63,10 @@ const prompts = [
 ];
 
 export function YolchiAIChatView({ onStartLesson }: { onStartLesson: () => void }) {
-  const { t } = useTranslation();
+  const { t, language } = useTranslation();
   const { profile, isDemoMode } = useAuth();
   const course = useCourseStore((state) => state.activeCourse);
+  const activeCourseSkills = useCourseStore((state) => state.activeCourseSkills);
   const path = useRoadmapStore((state) => state.roadmap);
   const lesson = useLessonStore((state) => state.currentLesson);
   const lessonStepIndex = useLessonStore((state) => state.currentStepIndex);
@@ -79,10 +84,16 @@ export function YolchiAIChatView({ onStartLesson }: { onStartLesson: () => void 
   const skillId = activeLesson?.skillId ?? node?.skillId;
   const topic = activeLesson?.title ?? node?.title;
   const score = courseId && skillId ? learner?.scoresByCourse[courseId]?.[skillId]?.score : undefined;
+  const resolveSkillLabel = (rawSkillId: string): string => {
+    const matched = activeCourseSkills.find((s) => s.id === rawSkillId);
+    if (matched) return getLocalizedSkillName(matched, language);
+    return rawSkillId.replace(/^skill_[a-z]+_/i, '').replace(/_/g, ' ').trim() || rawSkillId;
+  };
+  const skillName = skillId ? resolveSkillLabel(skillId) : undefined;
   const recentMistakes = courseId
     ? Object.values(learner?.scoresByCourse[courseId] ?? {})
         .filter((item) => item.score < 70 || item.isWeakestFocus)
-        .map((item) => `${item.skillId} (${item.score}%)`)
+        .map((item) => `${resolveSkillLabel(item.skillId)} (${item.score}%)`)
     : [];
   const conversation = (profile?.id ?? 'guest') + '/' + (courseId ?? 'general');
   return (
@@ -108,6 +119,7 @@ export function YolchiAIChatView({ onStartLesson }: { onStartLesson: () => void 
         courseId={courseId}
         courseTitle={course?.title}
         skillId={skillId}
+        skillName={skillName}
         lessonId={activeLesson?.id ?? node?.targetLessonId}
         topic={topic}
         score={score}
@@ -126,6 +138,7 @@ export function TutorConversation({
   courseId,
   courseTitle,
   skillId,
+  skillName,
   lessonId,
   topic,
   score,
@@ -140,6 +153,7 @@ export function TutorConversation({
   courseId?: string;
   courseTitle?: string;
   skillId?: string;
+  skillName?: string;
   lessonId?: string;
   topic?: string;
   score?: number;
@@ -156,6 +170,14 @@ export function TutorConversation({
   const [waiting, setWaiting] = useState(false);
   const [failure, setFailure] = useState<{ prompt: string; error: MessageKey } | null>(null);
   const [lastResponseMeta, setLastResponseMeta] = useState<AITutorTelemetry | null>(null);
+  const [quickPractice, setQuickPractice] = useState<{
+    loading: boolean;
+    question: GeneratedQuestionResponse | null;
+    selectedIndex: number | null;
+    submitting: boolean;
+    result: SubmitAnswerAttemptResult | null;
+    error: string | null;
+  } | null>(null);
   const [streamingState, setStreamingState] = useState<{ id: string; visibleLength: number } | null>(null);
   const [showLatest, setShowLatest] = useState(false);
   const stream = useRef<HTMLDivElement>(null);
@@ -238,6 +260,7 @@ export function TutorConversation({
 
     try {
       const normalizedQuestionId = questionId?.trim() || undefined;
+      const resolvedTopic = topic ?? courseTitle;
       const response = await tutor.askTutor({
         message: text,
         language,
@@ -245,15 +268,11 @@ export function TutorConversation({
         skillId,
         lessonId,
         ...(normalizedQuestionId ? { questionId: normalizedQuestionId } : {}),
-        ...(isDemoMode
-          ? {
-              topic: topic ?? courseTitle,
-              learnerScore: score,
-              ...(recentMistakes?.length ? { recentMistakes } : {}),
-              ...(questionPrompt ? { questionPrompt: questionPrompt.slice(0, 500) } : {}),
-              ...(questionSkillId ? { questionSkillId } : {}),
-            }
-          : {}),
+        ...(resolvedTopic ? { topic: resolvedTopic } : {}),
+        ...(typeof score === 'number' ? { learnerScore: score } : {}),
+        ...(recentMistakes?.length ? { recentMistakes } : {}),
+        ...(questionPrompt ? { questionPrompt: questionPrompt.slice(0, 500) } : {}),
+        ...(questionSkillId ? { questionSkillId } : {}),
         history: prior.slice(-6).map(({ sender, text: value }) => ({ sender, text: value.slice(0, 800) })),
       });
       if (mounted.current) {
@@ -291,6 +310,106 @@ export function TutorConversation({
     });
   }, [conversation]);
 
+  const startQuickPractice = async () => {
+    if (!courseId || !skillId || waiting || quickPractice?.loading) {
+      void send(t('tutor.quiz'));
+      return;
+    }
+    setQuickPractice({
+      loading: true,
+      question: null,
+      selectedIndex: null,
+      submitting: false,
+      result: null,
+      error: null,
+    });
+    const difficulty: 'easy' | 'medium' | 'hard' =
+      typeof score === 'number' && score < 45
+        ? 'easy'
+        : typeof score === 'number' && score >= 80
+          ? 'hard'
+          : 'medium';
+    try {
+      const generated = await tutor.generateQuestion({
+        courseId,
+        skillId,
+        skillName: skillName ?? topic,
+        difficulty,
+        language,
+        ...(typeof score === 'number' ? { learnerScore: score } : {}),
+        ...(recentMistakes?.length ? { recentMistakes } : {}),
+      });
+      if (!mounted.current) return;
+      setLastResponseMeta({
+        provider: generated.provider,
+        model: generated.model,
+        isFallback: generated.isFallback,
+        isDeterministicFallback: generated.isDeterministicFallback,
+        status: generated.status,
+        latencyMs: generated.latencyMs,
+        errorCategory: generated.errorCategory,
+      });
+      setQuickPractice({
+        loading: false,
+        question: generated,
+        selectedIndex: null,
+        submitting: false,
+        result: null,
+        error: null,
+      });
+    } catch (err) {
+      if (!mounted.current) return;
+      setQuickPractice({
+        loading: false,
+        question: null,
+        selectedIndex: null,
+        submitting: false,
+        result: null,
+        error: err instanceof GeminiAIServiceError ? t(err.messageKey) : t('tutor.noResponse'),
+      });
+    }
+  };
+
+  const submitQuickPracticeOption = async (selectedIndex: number) => {
+    const activeQuestion = quickPractice?.question;
+    if (!activeQuestion || quickPractice.submitting || quickPractice.result) return;
+    setQuickPractice((prev) => (prev ? { ...prev, selectedIndex, submitting: true, error: null } : prev));
+    try {
+      const result = await supabaseLearnerRepository.submitAIPracticeAttempt({
+        itemId: activeQuestion.practiceItemId ?? activeQuestion.id,
+        selectedIndex,
+        courseId: activeQuestion.courseId,
+        skillId: activeQuestion.skillId,
+        lessonId,
+        selectedAnswer: activeQuestion.options[selectedIndex],
+        language,
+      });
+      if (!mounted.current) return;
+      setQuickPractice((prev) =>
+        prev ? { ...prev, selectedIndex, submitting: false, result: { ...result, xpAwarded: 0 }, error: null } : prev,
+      );
+    } catch (err) {
+      if (!mounted.current) return;
+      setQuickPractice((prev) =>
+        prev
+          ? {
+              ...prev,
+              submitting: false,
+              error: err instanceof Error ? err.message : t('tutor.noResponse'),
+            }
+          : prev,
+      );
+    }
+  };
+
+  const handleQuickPrompt = (title: string) => {
+    if (title === t('tutor.quiz') && courseId && skillId) {
+      void startQuickPractice();
+      return;
+    }
+    void send(title);
+  };
+
   const submit = (event: FormEvent) => {
     event.preventDefault();
     void send(draft);
@@ -322,8 +441,8 @@ export function TutorConversation({
                 <button
                   type="button"
                   key={title}
-                  disabled={waiting}
-                  onClick={() => void send(title)}
+                  disabled={waiting || quickPractice?.loading}
+                  onClick={() => handleQuickPrompt(title)}
                   className="flex min-h-11 w-full cursor-pointer items-center gap-2.5 rounded-xl px-3 text-left text-sm font-medium text-slatefine transition-colors hover:bg-sand hover:text-brand disabled:opacity-50"
                 >
                   <Icon aria-hidden="true" className="size-4 shrink-0 text-brand" />
@@ -376,6 +495,7 @@ export function TutorConversation({
               onClick={() => {
                 keep([]);
                 setFailure(null);
+                setQuickPractice(null);
                 setLastResponseMeta(null);
                 input.current?.focus();
               }}
@@ -404,7 +524,7 @@ export function TutorConversation({
               <p className="mx-auto mt-2 max-w-sm text-sm text-slatefine">{t('tutor.promptDescription')}</p>
               <div className={'mt-5 flex flex-wrap justify-center gap-2 ' + (compact ? '' : 'xl:hidden')}>
                 {prompts.map(({ title }) => (
-                  <Button key={title} size="sm" variant="outline" disabled={waiting} onClick={() => void send(title)}>
+                  <Button key={title} size="sm" variant="outline" disabled={waiting || quickPractice?.loading} onClick={() => handleQuickPrompt(title)}>
                     {title}
                   </Button>
                 ))}
@@ -432,6 +552,95 @@ export function TutorConversation({
           <AnimatePresence>
             {waiting && <YolchiTypingIndicator />}
           </AnimatePresence>
+          {quickPractice && (
+            <div
+              data-testid="tutor-quick-practice-card"
+              className="rounded-2xl border border-brand/25 bg-canvas p-4 space-y-3"
+            >
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <span className="inline-flex items-center gap-1.5 rounded-full bg-sand px-2.5 py-1 text-xs font-bold text-brand-dark">
+                  <ShieldCheck aria-hidden="true" className="size-3.5 text-brand" />
+                  {t('lesson.formativeXpBadge')}
+                </span>
+                <button
+                  type="button"
+                  aria-label={t('courses.close')}
+                  onClick={() => setQuickPractice(null)}
+                  className="inline-flex size-7 cursor-pointer items-center justify-center rounded-lg text-slatefine hover:bg-sand hover:text-ink"
+                >
+                  <X aria-hidden="true" className="size-4" />
+                </button>
+              </div>
+              {quickPractice.loading ? (
+                <p role="status" className="text-sm text-slatefine">{t('tutor.thinking')}</p>
+              ) : quickPractice.error ? (
+                <div role="alert" className="space-y-2 text-sm text-coral">
+                  <p>{quickPractice.error}</p>
+                  <Button size="sm" variant="outline" onClick={() => void startQuickPractice()}>
+                    {t('courses.retry')}
+                  </Button>
+                </div>
+              ) : quickPractice.question ? (
+                <div className="space-y-3">
+                  <div className="font-semibold text-sm text-ink">
+                    <LearningText text={quickPractice.question.text} />
+                  </div>
+                  {quickPractice.question.formulaLatex && (
+                    <div className="inline-block rounded-lg border border-hairline bg-paper px-2.5 py-1 text-sm">
+                      <Formula source={quickPractice.question.formulaLatex} />
+                    </div>
+                  )}
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                    {quickPractice.question.options.map((opt, idx) => {
+                      const isSelected = quickPractice.selectedIndex === idx;
+                      const isCorrectResult = quickPractice.result?.isCorrect && isSelected;
+                      const isWrongResult = quickPractice.result && !quickPractice.result.isCorrect && isSelected;
+                      return (
+                        <button
+                          key={idx}
+                          type="button"
+                          disabled={quickPractice.submitting || Boolean(quickPractice.result)}
+                          onClick={() => void submitQuickPracticeOption(idx)}
+                          className={`flex min-h-10 cursor-pointer items-center gap-2 rounded-xl border px-3 py-2 text-left text-xs font-semibold transition-colors ${
+                            isCorrectResult
+                              ? 'border-mint bg-mint/15 text-ink'
+                              : isWrongResult
+                                ? 'border-coral bg-coral/10 text-ink'
+                                : isSelected
+                                  ? 'border-brand bg-sand text-ink'
+                                  : 'border-hairline bg-paper text-ink hover:border-brand/40'
+                          }`}
+                        >
+                          <span className="font-mono font-bold text-brand-dark">{String.fromCharCode(65 + idx)}.</span>
+                          <span className="flex-1">{opt}</span>
+                          {isCorrectResult && <CheckCircle2 aria-hidden="true" className="size-4 text-mint shrink-0" />}
+                          {isWrongResult && <XCircle aria-hidden="true" className="size-4 text-coral shrink-0" />}
+                        </button>
+                      );
+                    })}
+                  </div>
+                  {quickPractice.result && (
+                    <div
+                      role="status"
+                      className={`rounded-xl border p-3 text-xs space-y-1.5 ${
+                        quickPractice.result.isCorrect ? 'border-mint/40 bg-mint/10' : 'border-coral/40 bg-coral/10'
+                      }`}
+                    >
+                      <p className="font-bold text-ink">
+                        {quickPractice.result.isCorrect ? t('lesson.correct') : t('lesson.review')}
+                      </p>
+                      <LearningText text={quickPractice.result.explanation} />
+                      <div className="pt-1">
+                        <Button size="sm" variant="outline" onClick={() => void startQuickPractice()}>
+                          {t('tutor.quiz')}
+                        </Button>
+                      </div>
+                    </div>
+                  )}
+                </div>
+              ) : null}
+            </div>
+          )}
           {failure && (
             <div role="alert" className="rounded-2xl border border-coral/20 bg-rose-50 p-3.5 text-sm text-coral">
               <p>{t(failure.error)}</p>

@@ -4,6 +4,7 @@ import { CodeBlock } from './CodeBlock';
 import { isCodeLikeContent } from './codeDetection';
 
 export function Formula({ source, display = false }: { source: string; display?: boolean }) {
+  if (typeof source !== 'string' || !source) return null;
   const className = display ? 'block max-w-full overflow-x-auto py-2 text-center' : 'inline-block max-w-full align-middle';
 
   // Strict separation: HTML, CSS, or programming code must NEVER enter KaTeX math mode.
@@ -48,7 +49,7 @@ export function LearningText({
   inline?: boolean;
   className?: string;
 }) {
-  if (!text) return null;
+  if (typeof text !== 'string' || !text) return null;
 
   const parts = text.split(markup);
   const isBlockToken = (idx: number) =>

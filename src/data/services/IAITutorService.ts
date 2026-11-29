@@ -1,5 +1,6 @@
 import { LessonStep } from '../../domain/entities/Lesson';
 import type { LessonMedia } from '../../domain/entities/LessonMedia';
+import type { QuestionEvaluationMode, QuestionType } from '../../domain/entities/Question';
 
 export interface AITutorTelemetry {
   provider?: string;
@@ -53,6 +54,12 @@ export interface GeneratedQuestionResponse extends AITutorTelemetry {
   courseId: string;
   skillId: string;
   text: string;
+  textRu?: string;
+  questionType?: QuestionType;
+  evaluationMode?: QuestionEvaluationMode;
+  acceptedAnswers?: string[];
+  wrongFeedback?: string;
+  wrongFeedbackRu?: string;
   formulaLatex?: string | null;
   options: string[];
   difficulty: 'easy' | 'medium' | 'hard';

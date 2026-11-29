@@ -117,11 +117,19 @@ class SupabaseAITutorService implements IAITutorService {
           'action': 'generate_lesson',
           'courseId': request.courseId,
           'skillId': request.skillId,
-          'topic': request.topic,
-          'level': request.level,
-          'difficulty': request.difficulty,
+          if (request.topic != null && request.topic!.trim().isNotEmpty)
+            'topic': request.topic!.trim(),
+          if (request.level != null && request.level!.trim().isNotEmpty)
+            'level': request.level!.trim(),
+          if (request.difficulty != null &&
+              request.difficulty!.trim().isNotEmpty)
+            'difficulty': request.difficulty!.trim(),
           'questionCount': request.questionCount ?? 5,
-          'learnerScore': request.learnerScore,
+          if (request.learnerScore != null)
+            'learnerScore': request.learnerScore,
+          if (request.recentMistakes.isNotEmpty)
+            'recentMistakes': request.recentMistakes,
+          'language': request.language == 'ru' ? 'ru' : 'uz',
         },
       );
 
@@ -208,15 +216,23 @@ class SupabaseAITutorService implements IAITutorService {
         body: {
           'action': 'askTutor',
           'message': message,
-          'courseId': request.courseId,
-          'skillId': request.skillId,
-          'lessonId': request.lessonId,
-          'topic': request.topic,
-          if (request.questionId != null) 'questionId': request.questionId,
-          if (request.questionPrompt != null)
-            'questionPrompt': request.questionPrompt,
-          if (request.questionSkillId != null)
-            'questionSkillId': request.questionSkillId,
+          if (request.courseId != null && request.courseId!.trim().isNotEmpty)
+            'courseId': request.courseId!.trim(),
+          if (request.skillId != null && request.skillId!.trim().isNotEmpty)
+            'skillId': request.skillId!.trim(),
+          if (request.lessonId != null && request.lessonId!.trim().isNotEmpty)
+            'lessonId': request.lessonId!.trim(),
+          if (request.topic != null && request.topic!.trim().isNotEmpty)
+            'topic': request.topic!.trim(),
+          if (request.questionId != null &&
+              request.questionId!.trim().isNotEmpty)
+            'questionId': request.questionId!.trim(),
+          if (request.questionPrompt != null &&
+              request.questionPrompt!.trim().isNotEmpty)
+            'questionPrompt': request.questionPrompt!.trim(),
+          if (request.questionSkillId != null &&
+              request.questionSkillId!.trim().isNotEmpty)
+            'questionSkillId': request.questionSkillId!.trim(),
           if (request.learnerScore != null) 'learnerScore': request.learnerScore,
           if (request.recentMistakes.isNotEmpty)
             'recentMistakes': request.recentMistakes,

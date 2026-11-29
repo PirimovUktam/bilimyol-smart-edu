@@ -709,7 +709,7 @@ void main() {
             );
             await tester.pumpAndSettle();
             for (final chip in AppStrings.forCode(code).aiTutorQuickPrompts) {
-              expect(find.text(chip), findsNothing);
+              expect(find.widgetWithText(ActionChip, chip), findsNothing);
             }
             expect(
               tester.takeException(),
@@ -1782,6 +1782,7 @@ void main() {
 
         for (final isDark in [false, true]) {
           for (final code in ['uz', 'ru']) {
+            SharedPreferences.setMockInitialValues({});
             final s = AppStrings.forCode(code);
             final tutorService = _ControllableTutorService();
             final container = ProviderContainer(

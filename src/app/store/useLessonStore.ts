@@ -7,7 +7,9 @@ import { supabaseLearnerRepository } from '@/data/repositories/SupabaseLearnerRe
 import { GeminiAITutorService } from '@/data/services/GeminiAITutorService';
 import { SubmitLessonAnswerUseCase, LessonAnswerResult } from '@/domain/usecases/SubmitLessonAnswerUseCase';
 import { usePreferences } from '@/core/preferences/preferences';
+import { getLocalizedSkillName, type Skill } from '@/domain/entities/Skill';
 
+import { useCourseStore } from '@/app/store/useCourseStore';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import {
   clearNodeTestRecoveryMemoryIfHeadless,
@@ -104,6 +106,21 @@ const persistCompletion = (lesson: Lesson, session: object): Promise<void> => {
 };
 
 const hasText = (value: unknown): value is string => typeof value === 'string' && value.trim().length > 0;
+
+function formatLocalizedSkillLabel(
+  skillId: string,
+  skills: Array<Pick<Skill, 'id' | 'name' | 'nameRu'>>,
+  language: 'uz' | 'ru',
+): string {
+  const found = skills.find((skill) => skill.id === skillId);
+  if (found) return getLocalizedSkillName(found, language);
+  return (
+    skillId
+      .replace(/^skill_[a-z]+_/i, '')
+      .replace(/_/g, ' ')
+      .trim() || skillId
+  );
+}
 
 export const isValidAssessment = (
   question: unknown,
@@ -357,7 +374,25 @@ export const useLessonStore = create<LessonState>((set, get) => ({
         throw new Error('Dars uchun fan va ko‘nikma tanlanishi kerak.');
       }
       if (!isCurrent()) return null;
-      const response = await aiService.generateLesson({ courseId, skillId, topic, difficulty });
+      const language = usePreferences.getState().language;
+      const learnerProfile = useLearnerStore.getState().profile;
+      const courseSkills = useCourseStore.getState().activeCourseSkills;
+      const courseScores = learnerProfile?.scoresByCourse?.[courseId] ?? {};
+      const learnerScore = courseScores[skillId]?.score;
+      const recentMistakes = Object.values(courseScores)
+        .filter((item) => item.score < 70 || item.isWeakestFocus)
+        .map((item) => `${formatLocalizedSkillLabel(item.skillId, courseSkills, language)} (${item.score}%)`);
+
+      const response = await aiService.generateLesson({
+        courseId,
+        skillId,
+        topic,
+        difficulty,
+        language,
+        questionCount: 3,
+        ...(typeof learnerScore === 'number' ? { learnerScore } : {}),
+        ...(recentMistakes.length > 0 ? { recentMistakes } : {}),
+      });
       if (!isCurrent()) return null;
 
       if (!response || !hasText(response.lessonId) || !hasText(response.title) ||
@@ -381,14 +416,21 @@ export const useLessonStore = create<LessonState>((set, get) => ({
           courseId,
           skillId,
           text: question.text,
+          ...(typeof question.textRu === 'string' && question.textRu ? { textRu: question.textRu } : {}),
+          ...(question.questionType ? { questionType: question.questionType } : {}),
+          ...(question.evaluationMode ? { evaluationMode: question.evaluationMode } : {}),
+          ...(Array.isArray(question.acceptedAnswers) ? { acceptedAnswers: question.acceptedAnswers } : {}),
           formulaLatex: question.formulaLatex || undefined,
-          options: question.options,
+          options: Array.isArray(question.options) ? question.options : [],
           difficulty: ['easy', 'medium', 'hard'].includes(question.difficulty) ? question.difficulty : 'medium',
           explanation: '',
+          ...(typeof question.wrongFeedback === 'string' && question.wrongFeedback ? { wrongFeedback: question.wrongFeedback } : {}),
+          ...(typeof question.wrongFeedbackRu === 'string' && question.wrongFeedbackRu ? { wrongFeedbackRu: question.wrongFeedbackRu } : {}),
           ...(safeMedia ? { media: safeMedia } : {}),
         };
       });
       const mappedInteractiveQuestion = questions[0];
+      const mappedReinforcementQuestion = questions.length > 1 ? questions[1] : questions[0];
 
       const UNSAFE_STEP_MEDIA_KEYS = [
         'mediaUrl',
@@ -414,6 +456,23 @@ export const useLessonStore = create<LessonState>((set, get) => ({
         for (const key of UNSAFE_STEP_MEDIA_KEYS) {
           delete copy[key];
         }
+        copy.title = typeof copy.title === 'string' ? copy.title : '';
+        copy.content = typeof copy.content === 'string' ? copy.content : '';
+        if (copy.titleRu !== undefined && typeof copy.titleRu !== 'string') delete copy.titleRu;
+        if (copy.contentRu !== undefined && typeof copy.contentRu !== 'string') delete copy.contentRu;
+        if (copy.formulaData !== undefined) {
+          if (copy.formulaData && typeof copy.formulaData === 'object' && !Array.isArray(copy.formulaData)) {
+            const fd = copy.formulaData as Record<string, unknown>;
+            copy.formulaData = {
+              latex: typeof fd.latex === 'string' ? fd.latex : '',
+              description: typeof fd.description === 'string' ? fd.description : '',
+              ...(typeof fd.descriptionRu === 'string' ? { descriptionRu: fd.descriptionRu } : {}),
+              variables: Array.isArray(fd.variables) ? fd.variables : [],
+            };
+          } else {
+            delete copy.formulaData;
+          }
+        }
         const safeMedia = readApprovedLessonMedia(rawStep.media);
         if (safeMedia) {
           copy.media = safeMedia;
@@ -429,15 +488,29 @@ export const useLessonStore = create<LessonState>((set, get) => ({
         return copy as unknown as LessonStep;
       };
 
+      let interactiveSlot = 0;
       const lessonSteps = response.steps.map((s, idx) => {
         const sanitizedStep = sanitizeAIStep(s);
         if (sanitizedStep.interactiveQuestion || sanitizedStep.type === 'interactive_question' || idx === response.steps.length - 1) {
           const inlineQuestion = sanitizedStep.interactiveQuestion;
-          const question = inlineQuestion ? questions.find((candidate) => candidate.id === inlineQuestion.id) : mappedInteractiveQuestion;
-          if (!question || (inlineQuestion && (
-            (inlineQuestion.courseId !== undefined && inlineQuestion.courseId !== courseId) ||
-            (inlineQuestion.skillId !== undefined && inlineQuestion.skillId !== skillId)
-          ))) {
+          if (
+            inlineQuestion &&
+            ((inlineQuestion.courseId !== undefined && inlineQuestion.courseId !== courseId) ||
+              (inlineQuestion.skillId !== undefined && inlineQuestion.skillId !== skillId))
+          ) {
+            throw new Error('Dars savoli tanlangan fan yoki server baholashiga mos kelmadi.');
+          }
+          const byId = inlineQuestion?.id
+            ? questions.find((candidate) => candidate.id === inlineQuestion.id)
+            : undefined;
+          const byText =
+            !byId && inlineQuestion?.text
+              ? questions.find((candidate) => candidate.text.trim() === inlineQuestion.text.trim())
+              : undefined;
+          const positional = questions[interactiveSlot] ?? mappedInteractiveQuestion;
+          const question = byId ?? byText ?? positional;
+          interactiveSlot += 1;
+          if (!question) {
             throw new Error('Dars savoli tanlangan fan yoki server baholashiga mos kelmadi.');
           }
           return { ...sanitizedStep, interactiveQuestion: question };
@@ -454,7 +527,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
         estimatedMinutes: response.estimatedMinutes || 15,
         summary: response.summary,
         steps: lessonSteps,
-        reinforcementExercise: mappedInteractiveQuestion,
+        reinforcementExercise: mappedReinforcementQuestion,
         isAiGenerated: response.isAiGenerated === true,
         isDeterministicFallback,
         isFormativeOnly: true,

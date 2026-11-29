@@ -37,7 +37,9 @@ class RouteEngine {
     );
 
     if (baseNodes.any((node) => node.serverMastery)) {
-      final nonOptionalOpen = baseNodes
+      final orderedMasteryNodes = [...baseNodes]
+        ..sort((a, b) => a.order.compareTo(b.order));
+      final nonOptionalOpen = orderedMasteryNodes
           .where(
             (node) =>
                 !node.isOptional &&
@@ -58,13 +60,30 @@ class RouteEngine {
                 (skillScores[node.skillId]?.score ?? -1) < node.requiredScore,
           )
           .toList();
+      final dueReview = orderedMasteryNodes
+          .where(
+            (node) =>
+                node.status != NodeStatus.locked &&
+                (node.reviewDue || (node.mastery?.reviewDue ?? false)),
+          )
+          .firstOrNull;
+      final optionalOpen = orderedMasteryNodes
+          .where(
+            (node) =>
+                node.isOptional &&
+                node.status != NodeStatus.locked &&
+                node.status != NodeStatus.completed,
+          )
+          .firstOrNull;
       final next =
           urgentPilot ??
           (effectiveGoal == OnboardingGoal.examPrep &&
                   unmasteredInPlacement.isEmpty
               ? nonOptionalOpen.lastOrNull
               : unmasteredInPlacement.firstOrNull) ??
-          nonOptionalOpen.firstOrNull;
+          nonOptionalOpen.firstOrNull ??
+          dueReview ??
+          optionalOpen;
 
       return LearningPath(
         id: 'roadmap_$courseId',

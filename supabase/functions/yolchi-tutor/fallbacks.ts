@@ -3,32 +3,66 @@
 // returned payloads and server-side answer keys directly without starting serve().
 
 export const FALLBACK_CORRECT_INDEX: Record<string, number> = {
-  q_fallback_eng_1: 0,
-  q_fallback_eng_2: 0,
-  q_fallback_eng_3: 0,
-  q_fallback_it_1: 0,
-  q_fallback_it_2: 0,
-  q_fallback_it_3: 0,
-  q_fallback_it_web_1: 0,
+  q_fallback_eng_1: 1,
+  q_fallback_eng_2: 2,
+  q_fallback_eng_3: 3,
+  q_fallback_it_1: 1,
+  q_fallback_it_2: 2,
+  q_fallback_it_3: 3,
+  q_fallback_it_web_1: 1,
   q_fallback_it_web_2: 0,
-  q_fallback_it_web_3: 0,
+  q_fallback_it_web_3: 2,
   q_fallback_logic_1: 2,
-  q_fallback_logic_2: 0,
+  q_fallback_logic_2: 3,
   q_fallback_logic_3: 0,
-  q_fallback_logic_puz_1: 0,
-  q_fallback_logic_puz_2: 0,
-  q_fallback_logic_puz_3: 0,
+  q_fallback_logic_puz_1: 1,
+  q_fallback_logic_puz_2: 3,
+  q_fallback_logic_puz_3: 2,
   q_fallback_1: 0,
-  q_fallback_2: 0,
-  q_fallback_3: 0,
+  q_fallback_2: 1,
+  q_fallback_3: 3,
 };
 
 export const FALLBACK_QUESTION_CORRECT_INDEX: Record<string, number> = {
-  course_eng_01: 0,
-  course_it: 0,
+  course_eng_01: 1,
+  course_it: 3,
   course_logic: 2,
   course_math_01: 0,
 };
+
+export function permuteMcqOptions<T>(
+  options: readonly T[],
+  correctIndex: number,
+  seed: string,
+): { options: T[]; correctIndex: number } {
+  if (!Array.isArray(options) || options.length < 2 || !Number.isInteger(correctIndex) || correctIndex < 0 || correctIndex >= options.length) {
+    return { options: [...options], correctIndex };
+  }
+
+  let hash = 2166136261;
+  for (let i = 0; i < seed.length; i++) {
+    hash ^= seed.charCodeAt(i);
+    hash = Math.imul(hash, 16777619);
+  }
+  hash ^= hash >>> 16;
+  hash = Math.imul(hash, 0x85ebca6b);
+  hash ^= hash >>> 13;
+
+  const indices = options.map((_, i) => i);
+  let state = (hash >>> 0) || 1;
+  for (let i = indices.length - 1; i > 0; i--) {
+    state = (Math.imul(state, 1664525) + 1013904223) >>> 0;
+    const j = state % (i + 1);
+    const tmp = indices[i];
+    indices[i] = indices[j];
+    indices[j] = tmp;
+  }
+
+  return {
+    options: indices.map((idx) => options[idx]),
+    correctIndex: indices.indexOf(correctIndex),
+  };
+}
 
 export function getDeterministicLessonFallback(
   courseId: string,
@@ -91,7 +125,7 @@ export function getDeterministicLessonFallback(
           skillId,
           text: "What does 'consistent daily practice' lead to according to the lesson?",
           formulaLatex: null,
-          options: ["Mastering vocabulary", "Forgetting words", "Reducing fluency", "Changing grammar rules"],
+          options: ["Forgetting words", "Mastering vocabulary", "Reducing fluency", "Changing grammar rules"],
           difficulty,
           isAiGenerated: false,
         },
@@ -101,7 +135,7 @@ export function getDeterministicLessonFallback(
           skillId,
           text: "Choose the correct word: 'She has a very ___ understanding of the topic.'",
           formulaLatex: null,
-          options: ["deep", "deeply", "depth", "deepness"],
+          options: ["deeply", "depth", "deep", "deepness"],
           difficulty,
           isAiGenerated: false,
         },
@@ -111,7 +145,7 @@ export function getDeterministicLessonFallback(
           skillId,
           text: "What is the synonym of 'crucial'?",
           formulaLatex: null,
-          options: ["Extremely important", "Simple", "Unnecessary", "Small"],
+          options: ["Simple", "Unnecessary", "Small", "Extremely important"],
           difficulty,
           isAiGenerated: false,
         },
@@ -171,7 +205,7 @@ export function getDeterministicLessonFallback(
             skillId,
             text: "HTML5 standartida qaysi teg toq (void) element hisoblanadi va yopiluvchi tegsiz yoziladi?",
             formulaLatex: null,
-            options: ["<img>", "<h1>", "<main>", "<p>"],
+            options: ["<h1>", "<img>", "<main>", "<p>"],
             explanation: "`<img>`, `<br>` va `<input>` toq (void) elementlardir.",
             difficulty,
             isAiGenerated: false,
@@ -193,7 +227,7 @@ export function getDeterministicLessonFallback(
             skillId,
             text: "HTML’da giperhavola manzili qaysi atribut orqali ko‘rsatiladi?",
             formulaLatex: null,
-            options: ["href", "alt", "id", "class"],
+            options: ["alt", "id", "href", "class"],
             explanation: "`<a>` tegida manzil `href` atributi orqali beriladi.",
             difficulty,
             isAiGenerated: false,
@@ -246,7 +280,7 @@ export function getDeterministicLessonFallback(
           skillId,
           text: "Python tilida matnli qiymat qaysi belgilar ichida yoziladi?",
           formulaLatex: null,
-          options: ["Qo‘shtirnoq yoki bittalik tirnoq", "Kvadrat qavslar", "Burchakli qavslar", "Belgisiz"],
+          options: ["Kvadrat qavslar", "Qo‘shtirnoq yoki bittalik tirnoq", "Burchakli qavslar", "Belgisiz"],
           explanation: "Python’da satrlar qo‘shtirnoq (`\"...\"`) yoki bittalik tirnoq (`'...'`) ichida yoziladi.",
           difficulty,
           isAiGenerated: false,
@@ -257,7 +291,7 @@ export function getDeterministicLessonFallback(
           skillId,
           text: "O‘zgaruvchiga qiymat berish uchun qaysi belgi ishlatiladi?",
           formulaLatex: null,
-          options: ["=", "==", ":=", "->"],
+          options: ["==", ":=", "=", "->"],
           explanation: "`=` o‘zgaruvchiga qiymat yuklaydi, `==` esa tenglikni tekshiradi.",
           difficulty,
           isAiGenerated: false,
@@ -268,7 +302,7 @@ export function getDeterministicLessonFallback(
           skillId,
           text: "Quyidagilardan qaysi biri butun son (`int`) turiga kiradi?",
           formulaLatex: null,
-          options: ["42", "'42'", "42.5", "None"],
+          options: ["'42'", "42.5", "None", "42"],
           explanation: "`42` — butun son (`int`); `'42'` satr (`str`), `42.5` kasr (`float`), `None` esa bo‘sh qiymat (`NoneType`).",
           difficulty,
           isAiGenerated: false,
@@ -323,7 +357,7 @@ export function getDeterministicLessonFallback(
             skillId,
             text: "Agar A → B va B → C bo‘lsa, quyidagilardan qaysi biri mantiqan to‘g‘ri?",
             formulaLatex: null,
-            options: ["A → C", "C → A", "B → A", "C → B"],
+            options: ["C → A", "A → C", "B → A", "C → B"],
             explanation: "Tranzitivlik qoidasiga ko‘ra A → B va B → C shartlaridan A → C kelib chiqadi.",
             difficulty,
             isAiGenerated: false,
@@ -334,7 +368,7 @@ export function getDeterministicLessonFallback(
             skillId,
             text: "Agar barcha kvadratlar ko‘pburchak bo‘lsa va K shakli kvadrat bo‘lsa, qanday xulosa chiqariladi?",
             formulaLatex: null,
-            options: ["K shakli ko‘pburchak", "K shakli doira", "Ma’lum emas", "Xulosa chiqarib bo‘lmaydi"],
+            options: ["K shakli doira", "Ma’lum emas", "Xulosa chiqarib bo‘lmaydi", "K shakli ko‘pburchak"],
             explanation: "Umumiy qoida har bir kvadratga tegishli bo‘lgani uchun K shakli ham ko‘pburchakdir.",
             difficulty,
             isAiGenerated: false,
@@ -346,9 +380,9 @@ export function getDeterministicLessonFallback(
             text: "«Agar yomg‘ir yog‘sa, yo‘l nam bo‘ladi.» Yo‘l nam. Yomg‘ir haqida qaysi xulosa to‘g‘ri?",
             formulaLatex: null,
             options: [
-              "Yomg‘ir yog‘gan-yog‘maganini aniqlab bo‘lmaydi",
               "Yomg‘ir albatta yog‘di",
               "Yomg‘ir hech qachon yog‘madi",
+              "Yomg‘ir yog‘gan-yog‘maganini aniqlab bo‘lmaydi",
               "Yo‘l faqat yomg‘irdan nam bo‘ladi",
             ],
             explanation: "Yo‘l boshqa sababdan (masalan, sug‘orilgani uchun) ham nam bo‘lishi mumkin.",
@@ -421,7 +455,7 @@ export function getDeterministicLessonFallback(
           skillId,
           text: "Agar A → B va B → C bo‘lsa, quyidagilardan qaysi biri to‘g‘ri?",
           formulaLatex: null,
-          options: ["A → C", "C → A", "B → A", "C → B"],
+          options: ["C → A", "B → A", "C → B", "A → C"],
           explanation: "Tranzitivlik qoidasiga ko‘ra A → B va B → C dan A → C kelib chiqadi.",
           difficulty,
           isAiGenerated: false,
@@ -521,7 +555,7 @@ export function getDeterministicLessonFallback(
         skillId,
         text: "f(x) = 3x - 1 funksiya berilgan. x = 3 bo‘lganda f(3) nechaga teng?",
         formulaLatex: "f(x) = 3x - 1",
-        options: ["8", "10", "6", "9"],
+        options: ["10", "8", "6", "9"],
         difficulty,
         isAiGenerated: false,
       },
@@ -531,7 +565,7 @@ export function getDeterministicLessonFallback(
         skillId,
         text: "Chiziqli funksiya f(x) = kx + b da burchak koeffitsiyenti qaysi harf bilan belgilanadi?",
         formulaLatex: null,
-        options: ["k", "b", "x", "f"],
+        options: ["b", "x", "f", "k"],
         difficulty,
         isAiGenerated: false,
       },
@@ -558,7 +592,7 @@ export function getDeterministicQuestionFallback(courseId: string, skillId: stri
         ...base,
         text: "Choose the correct word: 'She has a very ___ understanding of the topic.'",
         formulaLatex: null,
-        options: ["deep", "deeply", "depth", "deepness"],
+        options: ["deeply", "deep", "depth", "deepness"],
       };
     case "course_it":
       if (skillId === "skill_it_web") {
@@ -566,14 +600,14 @@ export function getDeterministicQuestionFallback(courseId: string, skillId: stri
           ...base,
           text: "HTML5 standartida qaysi teg yopiluvchi tegsiz (void) yoziladi?",
           formulaLatex: null,
-          options: ["<img>", "<h1>", "<main>", "<p>"],
+          options: ["<h1>", "<main>", "<p>", "<img>"],
         };
       }
       return {
         ...base,
         text: "Python tilida matnli qiymat qaysi belgilar ichida yoziladi?",
         formulaLatex: null,
-        options: ["Qo‘shtirnoq yoki bittalik tirnoq", "Kvadrat qavslar", "Burchakli qavslar", "Belgisiz"],
+        options: ["Kvadrat qavslar", "Burchakli qavslar", "Belgisiz", "Qo‘shtirnoq yoki bittalik tirnoq"],
       };
     case "course_logic":
       if (skillId === "skill_logic_puzzles") {

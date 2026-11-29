@@ -4,7 +4,7 @@ export function isMathDraftGeneration(courseId: unknown, action: string): boolea
   return courseId === MATH_MASTERY_COURSE && action.startsWith("generate_");
 }
 
-interface MathObjective {
+export interface MathObjective {
   course_id: string;
   target_lesson_id: string;
   skill_id: string;
@@ -14,6 +14,7 @@ interface MathObjective {
   order_index: number;
   mastery_state: "not_started" | "practicing" | "needs_review" | "mastered";
   is_optional: boolean;
+  review_due?: boolean;
 }
 
 function isOpenObjective(row: unknown): row is MathObjective {
@@ -23,6 +24,7 @@ function isOpenObjective(row: unknown): row is MathObjective {
     typeof n.target_lesson_id === "string" && typeof n.skill_id === "string" &&
     typeof n.title === "string" && typeof n.description === "string" &&
     typeof n.order_index === "number" && Number.isFinite(n.order_index) && typeof n.is_optional === "boolean" &&
+    (n.review_due === undefined || typeof n.review_due === "boolean") &&
     (n.status === "available" || n.status === "in_progress" || n.status === "reinforcement" || n.status === "completed") &&
     (n.mastery_state === "not_started" || n.mastery_state === "practicing" ||
       n.mastery_state === "needs_review" || n.mastery_state === "mastered");
@@ -32,12 +34,19 @@ export function selectMathObjective(roadmap: unknown, skillId?: string, lessonId
   if (!Array.isArray(roadmap)) return undefined;
   const open = roadmap.filter(isOpenObjective);
   if (lessonId) return open.find((n) => n.target_lesson_id === lessonId && (!skillId || n.skill_id === skillId));
-  const matching = skillId ? open.filter((n) => n.skill_id === skillId) : open;
-  return matching.find((n) => !n.is_optional && n.status !== "completed") ?? matching[0];
+  const matching = (skillId ? open.filter((n) => n.skill_id === skillId) : open)
+    .slice()
+    .sort((a, b) => a.order_index - b.order_index);
+  return (
+    matching.find((n) => !n.is_optional && n.status !== "completed") ??
+    matching.find((n) => n.review_due === true) ??
+    matching.find((n) => n.is_optional && (n.status === "available" || n.status === "in_progress")) ??
+    matching[0]
+  );
 }
 
 export function readMathTutorAnswer(value: unknown): string | null {
   if (!value || typeof value !== "object" || Array.isArray(value) || Object.keys(value).length !== 1) return null;
   const answer = (value as { answer?: unknown }).answer;
-  return typeof answer === "string" && answer.trim().length > 0 && answer.length <= 4000 ? answer.trim() : null;
+  return typeof answer === "string" && answer.trim().length > 0 && answer.length <= 12000 ? answer.trim() : null;
 }

@@ -26,7 +26,7 @@ export function resolveContinuationLessonId(
   if (roadmap && roadmap.courseId === activeCourse.id) {
     if (roadmap.nodes.some((node) => node.mastery)) {
       const next = roadmap.nodes.find((node) => node.id === roadmap.activeNodeId);
-      return next ? resolveRoadmapNodeLessonId(next) : null;
+      return next && !next.isOptional ? resolveRoadmapNodeLessonId(next) : null;
     }
     const activeTopic = roadmap.nodes.find(
       (node) =>

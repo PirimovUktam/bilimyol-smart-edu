@@ -185,6 +185,81 @@ const Map<String, AIDemoFeedbackModel> demoAiResponsesData = {
   ),
 };
 
+/// Option-aware deterministic feedback for `q_math_func_01_step` and
+/// `q_math_func_01_lesson` (`f(x) = 2x + 3`, `f(4) = 11`) so wrong distractors
+/// like `14` or `9` never receive the `8`-specific "forgot +3" hallucination.
+AIDemoFeedbackModel? findMathFunc01OptionFeedback(
+  String questionId,
+  String selectedOption,
+) {
+  if (questionId != 'q_math_func_01_step' &&
+      questionId != 'q_math_func_01_lesson') {
+    return null;
+  }
+  final normalized = selectedOption.trim();
+  if (normalized == '8') {
+    return demoAiResponsesData[questionId];
+  }
+  if (normalized == '14') {
+    return AIDemoFeedbackModel(
+      courseId: 'course_math_01',
+      questionId: questionId,
+      misconceptionTitle: 'Amallar tartibi chalkashgan',
+      misconceptionTitleRu: 'Нарушен порядок действий',
+      explanation:
+          '14 natijasi avval 4 + 3 = 7 ni qo‘shib, so‘ng 2 ga ko‘paytirishdan chiqadi. Chiziqli funksiyada avval ko‘paytirish bajariladi, keyin +3 qo‘shiladi. To‘g‘ri natija 11 bo‘ladi.',
+      explanationRu:
+          'Результат 14 получается, если сначала сложить 4 + 3 = 7 и затем умножить на 2. В линейной функции сначала выполняется умножение, затем прибавляется 3. Верный ответ — 11.',
+      remediationStep:
+          'f(x) = ax + b ko‘rinishida avval ax ko‘paytmasini hisoblang, keyin b ni qo‘shing: f(4) = 2·4 + 3 = 11.',
+      remediationStepRu:
+          'В выражении f(x) = ax + b сначала вычислите произведение ax, а затем прибавьте b: f(4) = 2·4 + 3 = 11.',
+      suggestedAction:
+          'Keling, shu qadamni qisqa mustahkamlash mashqi bilan mustahkamlaymiz.',
+      suggestedActionRu:
+          'Давайте закрепим этот шаг на коротком дополнительном упражнении.',
+    );
+  }
+  if (normalized == '9') {
+    return AIDemoFeedbackModel(
+      courseId: 'course_math_01',
+      questionId: questionId,
+      misconceptionTitle: 'Ko‘paytirishda xatolik',
+      misconceptionTitleRu: 'Ошибка при умножении',
+      explanation:
+          '9 olish uchun 2·4 o‘rniga 6 deb hisoblangan (6 + 3 = 9). Aslida 2·4 = 8 bo‘lib, +3 qo‘shilganda to‘g‘ri natija 11 chiqadi.',
+      explanationRu:
+          'Чтобы получить 9, вместо 2·4 было взято 6 (6 + 3 = 9). На самом деле 2·4 = 8, и после прибавления +3 верный ответ — 11.',
+      remediationStep:
+          'Ko‘paytirish amalini qayta tekshiring: 2·4 = 8, so‘ng 8 + 3 = 11.',
+      remediationStepRu:
+          'Перепроверьте умножение: 2·4 = 8, затем 8 + 3 = 11.',
+      suggestedAction:
+          'Keling, shu qadamni qisqa mustahkamlash mashqi bilan mustahkamlaymiz.',
+      suggestedActionRu:
+          'Давайте закрепим этот шаг на коротком дополнительном упражнении.',
+    );
+  }
+  return AIDemoFeedbackModel(
+    courseId: 'course_math_01',
+    questionId: questionId,
+    misconceptionTitle: 'Qiymat qo‘yib hisoblashda xatolik',
+    misconceptionTitleRu: 'Ошибка при подстановке аргумента',
+    explanation:
+        'Tanlangan javob ($normalized) f(4) uchun mos kelmadi. Argument x = 4 ni o‘rniga qo‘yib, avval ko‘paytirishni, so‘ng +3 qo‘shishni bajaring — to‘g‘ri natija 11.',
+    explanationRu:
+        'Выбранный вариант ($normalized) не подходит для f(4). Подставьте x = 4, сначала выполните умножение на 2, затем прибавьте 3 — верный ответ 11.',
+    remediationStep:
+        'f(x) = ax + b ko‘rinishida avval ko‘paytirish, so‘ng qo‘shish bajariladi: f(4) = 2·4 + 3 = 11.',
+    remediationStepRu:
+        'В функции вида f(x) = ax + b сначала выполняется умножение, затем сложение: f(4) = 2·4 + 3 = 11.',
+    suggestedAction:
+        'Keling, shu qadamni qisqa mustahkamlash mashqi bilan mustahkamlaymiz.',
+    suggestedActionRu:
+        'Давайте закрепим этот шаг на коротком дополнительном упражнении.',
+  );
+}
+
 ({Lesson? lesson, LessonStep? step, Question? question})
 findEnglishQuestionContextById(String? questionId) {
   if (questionId == null || questionId.trim().isEmpty) {

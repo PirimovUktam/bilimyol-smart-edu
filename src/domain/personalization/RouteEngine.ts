@@ -37,7 +37,8 @@ export class RouteEngine {
     const goal: OnboardingGoal = options?.goal ?? 'mastery';
 
     if (baseNodes.some((node) => node.mastery)) {
-      const nonOptionalOpen = baseNodes.filter(
+      const orderedMasteryNodes = [...baseNodes].sort((a, b) => a.order - b.order);
+      const nonOptionalOpen = orderedMasteryNodes.filter(
         (node) => !node.isOptional && node.status !== 'locked' && node.status !== 'completed'
       );
       const urgentPilot = nonOptionalOpen.find(
@@ -46,12 +47,20 @@ export class RouteEngine {
       const unmasteredInPlacement = nonOptionalOpen.filter(
         (node) => (skillScores[node.skillId]?.score ?? -1) < node.requiredScore
       );
+      const reviewDueNode = orderedMasteryNodes.find(
+        (node) => node.status !== 'locked' && node.mastery?.reviewDue === true
+      );
+      const optionalOpenNode = orderedMasteryNodes.find(
+        (node) => node.isOptional && node.status !== 'locked' && node.status !== 'completed'
+      );
       const next =
         urgentPilot ??
         (goal === 'exam_prep' && unmasteredInPlacement.length === 0
           ? nonOptionalOpen.at(-1)
           : unmasteredInPlacement[0]) ??
-        nonOptionalOpen[0];
+        nonOptionalOpen[0] ??
+        reviewDueNode ??
+        optionalOpenNode;
 
       return {
         id: `roadmap_${courseId}`,

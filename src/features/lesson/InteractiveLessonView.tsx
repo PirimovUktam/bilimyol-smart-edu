@@ -336,7 +336,9 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
   const recentMistakeHints = useMemo(() => {
     const courseId = currentLesson?.courseId;
     const stepTitle = currentStep
-      ? ((language === 'ru' && currentStep.titleRu) ? currentStep.titleRu : currentStep.title)
+      ? ((language === 'ru' && typeof currentStep.titleRu === 'string' && currentStep.titleRu)
+          ? currentStep.titleRu
+          : (typeof currentStep.title === 'string' ? currentStep.title : ''))
       : '';
     return [
       ...(lastAnswerResult && !lastAnswerResult.isCorrect && interactiveQ
@@ -344,9 +346,15 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
         : []),
       ...Object.values((courseId ? profile?.scoresByCourse[courseId] : undefined) ?? {})
         .filter((item) => item.score < 70 || item.isWeakestFocus)
-        .map((item) => `${item.skillId}: ${item.score}%`),
+        .map((item) => {
+          const skillObj = activeCourseSkills.find((s) => s.id === item.skillId);
+          const label = skillObj
+            ? getLocalizedSkillName(skillObj, language)
+            : (item.skillId.replace(/^skill_[a-z]+_/i, '').replace(/_/g, ' ').trim() || item.skillId);
+          return `${label}: ${item.score}%`;
+        }),
     ].slice(0, 3);
-  }, [currentLesson?.courseId, currentStep, interactiveQ, language, lastAnswerResult, profile?.scoresByCourse]);
+  }, [activeCourseSkills, currentLesson?.courseId, currentStep, interactiveQ, language, lastAnswerResult, profile?.scoresByCourse]);
 
   if (isLoading) {
     const loadingCourseTitle = activeCourse
@@ -417,9 +425,15 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
   const localizedLessonTitle = (language === 'ru' && currentLesson.titleRu) ? currentLesson.titleRu : currentLesson.title;
   const localizedLessonSummary = (language === 'ru' && currentLesson.summaryRu) ? currentLesson.summaryRu : currentLesson.summary;
   const localizedCourseTitle = getLocalizedCourseTitle(activeCourse, language);
-  const localizedStepTitle = (language === 'ru' && currentStep.titleRu) ? currentStep.titleRu : currentStep.title;
-  const localizedStepSubtitle = (language === 'ru' && currentStep.subtitleRu) ? currentStep.subtitleRu : currentStep.subtitle;
-  const localizedStepContent = (language === 'ru' && currentStep.contentRu) ? currentStep.contentRu : currentStep.content;
+  const localizedStepTitle = (language === 'ru' && typeof currentStep.titleRu === 'string' && currentStep.titleRu)
+    ? currentStep.titleRu
+    : (typeof currentStep.title === 'string' ? currentStep.title : '');
+  const localizedStepSubtitle = (language === 'ru' && typeof currentStep.subtitleRu === 'string' && currentStep.subtitleRu)
+    ? currentStep.subtitleRu
+    : (typeof currentStep.subtitle === 'string' ? currentStep.subtitle : undefined);
+  const localizedStepContent = (language === 'ru' && typeof currentStep.contentRu === 'string' && currentStep.contentRu)
+    ? currentStep.contentRu
+    : (typeof currentStep.content === 'string' ? currentStep.content : '');
   const localizedHighlights = (language === 'ru' && currentStep.highlightNotesRu) ? currentStep.highlightNotesRu : currentStep.highlightNotes;
   const localizedQuestionText = interactiveQ
     ? ((language === 'ru' && interactiveQ.textRu) ? interactiveQ.textRu : interactiveQ.text)
@@ -776,18 +790,22 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
             )}
 
             {/* Step Formula Data (if any; code-like snippets strictly use CodeBlock, never KaTeX Formula) */}
-            {currentStep.formulaData && (() => {
+            {currentStep.formulaData && typeof currentStep.formulaData === 'object' && (() => {
+              const formulaLatex = typeof currentStep.formulaData.latex === 'string' ? currentStep.formulaData.latex : '';
+              const formulaVariables = Array.isArray(currentStep.formulaData.variables)
+                ? currentStep.formulaData.variables
+                : [];
               const renderAsCode =
-                currentLesson.courseId === 'course_it' || isCodeLikeContent(currentStep.formulaData.latex);
+                currentLesson.courseId === 'course_it' || isCodeLikeContent(formulaLatex);
               const formulaDesc =
-                (language === 'ru' && currentStep.formulaData.descriptionRu)
+                (language === 'ru' && typeof currentStep.formulaData.descriptionRu === 'string' && currentStep.formulaData.descriptionRu)
                   ? currentStep.formulaData.descriptionRu
-                  : currentStep.formulaData.description;
+                  : (typeof currentStep.formulaData.description === 'string' ? currentStep.formulaData.description : '');
               if (renderAsCode) {
                 return (
                   <div className="p-5 bg-canvas rounded-2xl border border-hairline space-y-3">
                     <span className="text-xs font-semibold text-brand-dark block">{t('lesson.codeExample')}</span>
-                    <CodeBlock code={currentStep.formulaData.latex} />
+                    <CodeBlock code={formulaLatex} />
                     {formulaDesc && (
                       <p className="text-xs text-slatefine">{formulaDesc}</p>
                     )}
@@ -799,21 +817,23 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                   <div className="text-center space-y-1">
                     <span className="font-mono text-[10px] text-slate-400 uppercase tracking-widest font-bold">{t('lesson.formula')}</span>
                     <div className="text-2xl sm:text-3xl font-mono font-bold text-path py-1">
-                      <Formula source={currentStep.formulaData.latex} display />
+                      <Formula source={formulaLatex} display />
                     </div>
                     <p className="text-xs text-slate-300">{formulaDesc}</p>
                   </div>
 
-                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-3 border-t border-slate-800">
-                    {currentStep.formulaData.variables.map((v, i) => (
-                      <div key={i} className="p-3 bg-slate-800/80 rounded-lg border border-slate-700/80">
-                        <span className="font-mono font-bold text-amber-300 text-sm">{v.symbol}</span>
-                        <p className="text-xs text-slate-300 mt-0.5">
-                          {(language === 'ru' && v.meaningRu) ? v.meaningRu : v.meaning}
-                        </p>
-                      </div>
-                    ))}
-                  </div>
+                  {formulaVariables.length > 0 && (
+                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-3 border-t border-slate-800">
+                      {formulaVariables.map((v, i) => (
+                        <div key={i} className="p-3 bg-slate-800/80 rounded-lg border border-slate-700/80">
+                          <span className="font-mono font-bold text-amber-300 text-sm">{v?.symbol ?? ''}</span>
+                          <p className="text-xs text-slate-300 mt-0.5">
+                            {(language === 'ru' && v?.meaningRu) ? v.meaningRu : (v?.meaning ?? '')}
+                          </p>
+                        </div>
+                      ))}
+                    </div>
+                  )}
                 </div>
               );
             })()}

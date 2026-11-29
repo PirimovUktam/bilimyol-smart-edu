@@ -62,6 +62,8 @@ class GenerateLessonRequest {
   final String? difficulty;
   final int? questionCount;
   final int? learnerScore;
+  final String language;
+  final List<String> recentMistakes;
 
   const GenerateLessonRequest({
     required this.courseId,
@@ -71,6 +73,8 @@ class GenerateLessonRequest {
     this.difficulty,
     this.questionCount,
     this.learnerScore,
+    this.language = 'uz',
+    this.recentMistakes = const [],
   });
 }
 

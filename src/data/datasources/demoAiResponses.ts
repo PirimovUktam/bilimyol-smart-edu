@@ -8,6 +8,8 @@ import type { Lesson, LessonFlashcard } from '@/domain/entities/Lesson';
 import type { Question } from '@/domain/entities/Question';
 import { getLocalizedMistakeFeedback, getLocalizedQuestionExplanation } from '@/domain/entities/Question';
 import { getLocalizedSkillName } from '@/domain/entities/Skill';
+import { getQuestionAnswerKey } from '@/core/runtime/questionAnswerKeys';
+import { registerSessionResetHandler } from '@/core/runtime/sessionReset';
 interface EnglishDemoData {
   ENGLISH_ALL_LESSONS: typeof import('./english').ENGLISH_ALL_LESSONS;
   ENGLISH_ALL_LESSONS_LIST: typeof import('./english').ENGLISH_ALL_LESSONS_LIST;
@@ -62,9 +64,9 @@ export const DEMO_AI_RESPONSES: Record<string, AIDemoFeedback> = {
       'Siz 2 × 4 ni to‘g‘ri hisoblagansiz, lekin formuladagi +3 ozod hadini qo‘shishni unutdingiz. To‘g‘ri natija 11 bo‘ladi.',
     explanationRu:
       'Вы правильно вычислили 2 × 4, но забыли прибавить свободный член +3 из формулы. Верный ответ — 11.',
-    remediationStep: 'f(x) = ax + b ko‘rinishida avval ko‘paytirish, so‘ng qo‘shish bajariladi: f(4) = 2·4 + 3 = 11.',
+    remediationStep: 'f(x) = ax + b ko‘rinishida avval ko‘paytirish, so‘ng qo‘shish bajariladi: avval 2·4 ni hisoblab, keyin +3 ni qo‘shing.',
     remediationStepRu:
-      'В функции вида f(x) = ax + b сначала выполняется умножение, затем сложение: f(4) = 2·4 + 3 = 11.',
+      'В функции вида f(x) = ax + b сначала выполняется умножение, затем сложение: сначала вычислите 2·4, затем прибавьте +3.',
     suggestedAction: 'Keling, shu qadamni qisqa mustahkamlash mashqi bilan mustahkamlaymiz.',
     suggestedActionRu: 'Давайте закрепим этот шаг на коротком дополнительном упражнении.',
   },
@@ -77,9 +79,9 @@ export const DEMO_AI_RESPONSES: Record<string, AIDemoFeedback> = {
       'Siz 2 × 4 ni to‘g‘ri hisoblagansiz, lekin formuladagi +3 ozod hadini qo‘shishni unutdingiz. To‘g‘ri natija 11 bo‘ladi.',
     explanationRu:
       'Вы правильно вычислили 2 × 4, но забыли прибавить свободный член +3 из формулы. Верный ответ — 11.',
-    remediationStep: 'f(x) = ax + b ko‘rinishida avval ko‘paytirish, so‘ng qo‘shish bajariladi: f(4) = 2·4 + 3 = 11.',
+    remediationStep: 'f(x) = ax + b ko‘rinishida avval ko‘paytirish, so‘ng qo‘shish bajariladi: avval 2·4 ni hisoblab, keyin +3 ni qo‘shing.',
     remediationStepRu:
-      'В функции вида f(x) = ax + b сначала выполняется умножение, затем сложение: f(4) = 2·4 + 3 = 11.',
+      'В функции вида f(x) = ax + b сначала выполняется умножение, затем сложение: сначала вычислите 2·4, затем прибавьте +3.',
     suggestedAction: 'Keling, shu qadamni qisqa mustahkamlash mashqi bilan mustahkamlaymiz.',
     suggestedActionRu: 'Давайте закрепим этот шаг на коротком дополнительном упражнении.',
   },
@@ -253,36 +255,114 @@ function findEnglishLesson(
   return undefined;
 }
 
-function collectSecretAnswers(question?: Question): string[] {
-  if (!question) return [];
+const STATIC_DEMO_QUESTION_SECRETS: Record<string, string[]> = {
+  q_math_func_01_step: ['11'],
+  q_math_func_01_lesson: ['11'],
+  q_demo_it_web_1: ['<a href="/kurslar">Kurslar</a>', "<a href='/kurslar'>Kurslar</a>"],
+  q_demo_it_2: ['range(3)', 'range(0, 3)'],
+};
+
+const runtimeDemoQuestionSecrets = new Map<string, string[]>();
+const runtimeDemoLessonSecrets = new Map<string, string[]>();
+
+export function registerDemoQuestionSecrets(questionId: string, secrets: string[]): void {
+  if (!questionId) return;
+  const cleaned = secrets.map((s) => s.trim()).filter(Boolean);
+  if (cleaned.length === 0) return;
+  const existing = runtimeDemoQuestionSecrets.get(questionId) ?? [];
+  runtimeDemoQuestionSecrets.set(questionId, Array.from(new Set([...existing, ...cleaned])));
+}
+
+export function registerDemoLessonSecrets(lessonId: string, secrets: string[]): void {
+  if (!lessonId) return;
+  const cleaned = secrets.map((s) => s.trim()).filter(Boolean);
+  if (cleaned.length === 0) return;
+  const existing = runtimeDemoLessonSecrets.get(lessonId) ?? [];
+  runtimeDemoLessonSecrets.set(lessonId, Array.from(new Set([...existing, ...cleaned])));
+}
+
+export function clearDemoQuestionSecrets(): void {
+  runtimeDemoQuestionSecrets.clear();
+  runtimeDemoLessonSecrets.clear();
+}
+
+registerSessionResetHandler(clearDemoQuestionSecrets);
+
+interface AllCourseDemoData {
+  SEED_LESSONS: typeof import('./lessons').SEED_LESSONS;
+  PLACEMENT_QUESTIONS: typeof import('./questions').PLACEMENT_QUESTIONS;
+}
+
+let allCourseDemoDataPromise: Promise<AllCourseDemoData> | null = null;
+
+function loadAllCourseDemoData(): Promise<AllCourseDemoData> {
+  allCourseDemoDataPromise ??= Promise.all([
+    import('./lessons'),
+    import('./questions'),
+  ])
+    .then(([lessonsMod, questionsMod]) => ({
+      SEED_LESSONS: lessonsMod.SEED_LESSONS,
+      PLACEMENT_QUESTIONS: questionsMod.PLACEMENT_QUESTIONS,
+    }))
+    .catch((err) => {
+      allCourseDemoDataPromise = null;
+      throw err;
+    });
+  return allCourseDemoDataPromise;
+}
+
+function findQuestionAcrossCourses(data: AllCourseDemoData, questionId?: string): Question | undefined {
+  if (!questionId) return undefined;
+  for (const questions of Object.values(data.PLACEMENT_QUESTIONS)) {
+    const match = questions.find((q) => q.id === questionId);
+    if (match) return match;
+  }
+  for (const lesson of Object.values(data.SEED_LESSONS)) {
+    for (const step of lesson.steps) {
+      if (step.interactiveQuestion?.id === questionId) return step.interactiveQuestion;
+    }
+    if (lesson.reinforcementExercise?.id === questionId) return lesson.reinforcementExercise;
+    if (lesson.alternateExercise?.id === questionId) return lesson.alternateExercise;
+  }
+  return undefined;
+}
+
+function collectSecretAnswers(question?: Question, extraSecrets: string[] = []): string[] {
   const secrets = new Set<string>();
   const addSecret = (raw?: string) => {
     const trimmed = raw?.trim();
     if (!trimmed) return;
-    if (trimmed.length >= 2) secrets.add(trimmed);
+    if (trimmed.length >= 1) secrets.add(trimmed);
     const withoutTrailingPunct = trimmed.replace(/[.!?]+$/g, '').trim();
-    if (withoutTrailingPunct.length >= 2) secrets.add(withoutTrailingPunct);
+    if (withoutTrailingPunct.length >= 1) secrets.add(withoutTrailingPunct);
   };
 
-  if (
-    question.correctIndex !== undefined &&
-    question.options[question.correctIndex]
-  ) {
-    addSecret(question.options[question.correctIndex]);
+  if (question) {
+    if (
+      question.correctIndex !== undefined &&
+      question.options[question.correctIndex]
+    ) {
+      addSecret(question.options[question.correctIndex]);
+    }
+    for (const ans of question.acceptedAnswers ?? []) {
+      addSecret(ans);
+    }
+    for (const pair of question.matchPairs ?? []) {
+      addSecret(pair.left);
+      addSecret(pair.right);
+    }
+    if (question.orderedTokens?.length) {
+      addSecret(question.orderedTokens.join(' '));
+    }
+    if (question.sampleResponse?.trim()) {
+      addSecret(question.sampleResponse);
+    }
   }
-  for (const ans of question.acceptedAnswers ?? []) {
-    addSecret(ans);
+
+  for (const extra of extraSecrets) {
+    addSecret(extra);
   }
-  for (const pair of question.matchPairs ?? []) {
-    addSecret(pair.left);
-    addSecret(pair.right);
-  }
-  if (question.orderedTokens?.length) {
-    addSecret(question.orderedTokens.join(' '));
-  }
-  if (question.sampleResponse?.trim()) {
-    addSecret(question.sampleResponse);
-  }
+
   return Array.from(secrets).sort((a, b) => b.length - a.length);
 }
 
@@ -293,10 +373,17 @@ function buildSecretBoundaryRegex(secret: string): RegExp {
   const escaped = normalizedSecret
     .replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
     .replace(/'/g, APOSTROPHE_PATTERN);
-  return new RegExp(
-    `(?<![\\p{L}\\p{N}_'’‘\`´\\u02BB\\u02BC])${escaped}(?![\\p{L}\\p{N}_'’‘\`´\\u02BB\\u02BC])`,
-    'giu',
-  );
+  const startsWithWord = /^[\p{L}\p{N}_]/u.test(normalizedSecret);
+  const endsWithWord = /[\p{L}\p{N}_]$/u.test(normalizedSecret);
+  const prefix =
+    startsWithWord || normalizedSecret.length === 1
+      ? "(?<![\\p{L}\\p{N}_])(?<!\\p{L}['’‘`´\\u02BB\\u02BC])"
+      : '';
+  const suffix =
+    endsWithWord || normalizedSecret.length === 1
+      ? "(?![\\p{L}\\p{N}_])(?!['’‘`´\\u02BB\\u02BC]\\p{L})"
+      : '';
+  return new RegExp(`${prefix}${escaped}${suffix}`, 'giu');
 }
 
 function normalizeTokenComparison(value: string): string {
@@ -315,9 +402,9 @@ function containsSecretToken(text: string, question?: Question): boolean {
   return secrets.some((secret) => buildSecretBoundaryRegex(secret).test(text));
 }
 
-function sanitizeNoSpoilers(text: string, question?: Question): string {
-  if (!question) return text;
-  const secrets = collectSecretAnswers(question);
+function sanitizeNoSpoilers(text: string, question?: Question, extraSecrets: string[] = []): string {
+  const secrets = collectSecretAnswers(question, extraSecrets);
+  if (secrets.length === 0) return text;
   let output = text;
   for (const secret of secrets) {
     output = output.replace(buildSecretBoundaryRegex(secret), '[...]');
@@ -425,7 +512,7 @@ export function isAnswerRevealRequest(message: string): boolean {
     /(?:javob|javobi|javobini|javobni|yechim|yechimi|yechimini)\s+(?:nima|qaysi|ayt|aytib|ber|ko'rsat|yoz)/i,
     /(?:ayt|aytib ber|ko'rsat|yoz|ber)(?:ing)?\s+(?:javob|javobni|yechim|yechimni|to'g'risini)/i,
     /tayyor\s+(?:javob|yechim)/i,
-    /qaysi\s+(?:javob|variant|biri|birini|qaysinisini)\s+(?:to'g'ri|tanlay|belgilay|bosay)/i,
+    /qaysi\s+(?:javob|variant|xulosa|yechim|biri|birini|qaysinisini)\s+(?:to'g'ri|tanlay|belgilay|bosay)/i,
     /(?:^|[^\p{L}\p{N}_])qaysi\s+(?:birini\s+|biri\s+|javobni\s+|variantni\s+)?(?:tanlay|belgilay|bosay)(?:$|[^\p{L}\p{N}_])/iu,
     /qaysinisini\s+(?:tanlay|belgilay|bosay)/i,
     /qaysi\s+(?:javob|variant|biri)\s*\??$/i,
@@ -578,6 +665,8 @@ export async function buildEnglishTutorReply(request: AskTutorRequest): Promise<
 
   const answerReveal = isAnswerRevealRequest(request.message);
 
+  const runtimeSecrets = resolveSyncQuestionSecrets(request.questionId, request.lessonId);
+
   if (answerReveal) {
     const qType = question?.questionType ?? 'multiple_choice';
     let strategyHint = '';
@@ -610,7 +699,7 @@ export async function buildEnglishTutorReply(request: AskTutorRequest): Promise<
 
     return {
       tutorName: 'Yo‘lchi AI',
-      answer: sanitizeNoSpoilers(scaffold, question),
+      answer: sanitizeNoSpoilers(scaffold, question, runtimeSecrets),
       isAiGenerated: false,
       isDeterministicFallback: true,
     };
@@ -660,7 +749,7 @@ export async function buildEnglishTutorReply(request: AskTutorRequest): Promise<
 
   return {
     tutorName: 'Yo‘lchi AI',
-    answer: sanitizeNoSpoilers(parts.join(' '), question),
+    answer: sanitizeNoSpoilers(parts.join(' '), question, runtimeSecrets),
     isAiGenerated: false,
     isDeterministicFallback: true,
   };
@@ -678,15 +767,34 @@ export interface DemoTutorReplyContext {
   recentMistakes?: string[];
 }
 
+function resolveSyncQuestionSecrets(questionId?: string, lessonId?: string): string[] {
+  const secrets: string[] = [];
+  if (questionId) {
+    secrets.push(...(STATIC_DEMO_QUESTION_SECRETS[questionId] ?? []));
+    secrets.push(...(runtimeDemoQuestionSecrets.get(questionId) ?? []));
+    const runtimeKey = getQuestionAnswerKey(questionId);
+    if (runtimeKey && runtimeKey.options[runtimeKey.correctIndex]) {
+      secrets.push(runtimeKey.options[runtimeKey.correctIndex]);
+    }
+  }
+  if (lessonId) {
+    secrets.push(...(runtimeDemoLessonSecrets.get(lessonId) ?? []));
+  }
+  return Array.from(new Set(secrets));
+}
+
 export function buildDemoTutorReply(
   message: string,
   ctx: DemoTutorReplyContext = {},
+  activeQuestion?: Question,
+  extraSecrets: string[] = [],
 ): string {
   const lang: 'uz' | 'ru' = ctx.language === 'ru' ? 'ru' : 'uz';
-  const skillId = ctx.questionSkillId || ctx.skillId;
+  const skillId = ctx.questionSkillId || activeQuestion?.skillId || ctx.skillId;
   const matchedFeedback = ctx.questionId ? DEMO_AI_RESPONSES[ctx.questionId] : undefined;
   const skillCue = skillId ? SKILL_COACHING_NOTES[skillId]?.[lang] : undefined;
   const spoilerRequested = isAnswerRevealRequest(message);
+  const combinedSecrets = [...resolveSyncQuestionSecrets(ctx.questionId, ctx.lessonId), ...extraSecrets];
 
   const courseLabels: Record<string, { uz: string; ru: string }> = {
     course_math_01: { uz: 'Matematika', ru: 'Математика' },
@@ -706,9 +814,11 @@ export function buildDemoTutorReply(
       (lang === 'ru'
         ? 'Вспомните базовое правило темы и проверьте каждый вариант по условию.'
         : 'Avval asosiy qoidani eslab, har bir variantni shart bo‘yicha tekshiring.');
-    return lang === 'ru'
-      ? `Готовый ответ я не подсказываю, чтобы вы закрепили навык самостоятельно. По теме «${topicLabel}»: ${hint}`
-      : `Tayyor javobni bermayman — keling, «${topicLabel}» bo‘yicha qadam-baqadam topamiz: ${hint}`;
+    const refusal =
+      lang === 'ru'
+        ? `Готовый ответ я не подсказываю, чтобы вы закрепили навык самостоятельно. По теме «${topicLabel}»: ${hint}`
+        : `Tayyor javobni bermayman — keling, «${topicLabel}» bo‘yicha qadam-baqadam topamiz: ${hint}`;
+    return sanitizeNoSpoilers(refusal, activeQuestion, combinedSecrets);
   }
 
   const parts: string[] = [];
@@ -752,5 +862,35 @@ export function buildDemoTutorReply(
     }
   }
 
-  return parts.join(' ');
+  return sanitizeNoSpoilers(parts.join(' '), activeQuestion, combinedSecrets);
+}
+
+export async function buildNonEnglishDemoTutorReply(
+  message: string,
+  ctx: DemoTutorReplyContext = {},
+): Promise<string> {
+  let activeQuestion: Question | undefined;
+  const extraSecrets: string[] = [];
+  try {
+    if (ctx.questionId || ctx.lessonId) {
+      const data = await loadAllCourseDemoData();
+      if (ctx.questionId) {
+        activeQuestion = findQuestionAcrossCourses(data, ctx.questionId);
+      }
+      if (!activeQuestion && ctx.lessonId && data.SEED_LESSONS[ctx.lessonId]) {
+        const seedLesson = data.SEED_LESSONS[ctx.lessonId];
+        const lessonQuestions = [
+          ...seedLesson.steps.map((s) => s.interactiveQuestion).filter(Boolean),
+          seedLesson.reinforcementExercise,
+          seedLesson.alternateExercise,
+        ];
+        for (const q of lessonQuestions) {
+          extraSecrets.push(...collectSecretAnswers(q));
+        }
+      }
+    }
+  } catch {
+    // Continue with runtime key + static secret fallbacks
+  }
+  return buildDemoTutorReply(message, ctx, activeQuestion, extraSecrets);
 }

@@ -29,14 +29,17 @@ import '../domain/entities/placement_session.dart';
 import '../domain/entities/question.dart';
 import '../domain/entities/learning_path_node.dart';
 import '../domain/entities/lesson.dart';
+import '../domain/entities/lesson_media.dart';
 import '../domain/personalization/adaptive_question_selector.dart';
 import '../domain/personalization/learning_start.dart';
+import '../domain/personalization/starter_question_feedback.dart';
 
 import '../data/datasources/english/placement_questions_data.dart';
 import '../data/services/i_ai_tutor_service.dart';
 import '../data/services/demo_ai_tutor_service.dart';
 import '../data/services/supabase_ai_tutor_service.dart';
 import '../data/repositories/supabase_learner_repository.dart';
+import '../features/ai_tutor/ai_tutor_chat_provider.dart';
 import '../features/lesson/reading_position.dart';
 
 // --- App Storage & Settings ---
@@ -201,9 +204,9 @@ final Provider<String?> authSessionUserIdProvider = Provider<String?>((ref) {
     if (activeScope != null && nextScope != activeScope) {
       activeSessionHasStartedCourse.value = false;
       postLoginHydrating.value = false;
-      unawaited(
-        ref.read(localStorageServiceProvider).clearDemoLearnerSnapshot(),
-      );
+      final storage = ref.read(localStorageServiceProvider);
+      unawaited(storage.clearDemoLearnerSnapshot());
+      unawaited(clearPersistedAITutorChats(storage, userId: activeScope));
     }
     activeScope = nextScope;
     ref.invalidateSelf();
@@ -231,6 +234,11 @@ Future<void> resetSessionState(ProviderContainer container) async {
   } catch (_) {
     // Best-effort local state clear.
   }
+  try {
+    await clearPersistedAITutorChats(container.read(localStorageServiceProvider));
+  } catch (_) {
+    // Best-effort AI chat cleanup.
+  }
   container.invalidate(authSessionUserIdProvider);
   container.invalidate(learnerRepositoryProvider);
   container.invalidate(learnerStateNotifierProvider);
@@ -238,6 +246,7 @@ Future<void> resetSessionState(ProviderContainer container) async {
   container.invalidate(roadmapStateNotifierProvider);
   container.invalidate(placementStateNotifierProvider);
   container.invalidate(lessonSessionNotifierProvider);
+  container.invalidate(aiTutorChatHistoryProvider);
 }
 
 final aiTutorServiceProvider = Provider<IAITutorService>((ref) {
@@ -468,10 +477,14 @@ class LearnerStateNotifier extends StateNotifier<AsyncValue<LearnerProfile>> {
       if (!mounted || generation != _loadGeneration) return;
       activeSessionHasStartedCourse.value = false;
       state = AsyncValue.data(resetProfile);
+      unawaited(
+        clearPersistedAITutorChats(ref.read(localStorageServiceProvider)),
+      );
       ref.invalidate(courseStateNotifierProvider);
       ref.invalidate(roadmapStateNotifierProvider);
       ref.invalidate(placementStateNotifierProvider);
       ref.invalidate(lessonSessionNotifierProvider);
+      ref.invalidate(aiTutorChatHistoryProvider);
     } catch (e, st) {
       if (mounted && generation == _loadGeneration) {
         state = AsyncValue.error(e, st);
@@ -1421,6 +1434,7 @@ class LessonSessionState {
   final List<String> selectedOrderTokens;
   final Set<String> checkedRubricIds;
   final LessonAnswerResult? answerResult;
+  final int? officialXpAwarded;
   final Map<String, int> consecutiveMistakesBySkill;
   final Map<String, int> consecutiveMistakesByQuestion;
   final bool isSubmittingAnswer;
@@ -1441,6 +1455,7 @@ class LessonSessionState {
     this.selectedOrderTokens = const [],
     this.checkedRubricIds = const {},
     this.answerResult,
+    this.officialXpAwarded,
     this.consecutiveMistakesBySkill = const {},
     this.consecutiveMistakesByQuestion = const {},
     this.isSubmittingAnswer = false,
@@ -1462,6 +1477,7 @@ class LessonSessionState {
     List<String>? selectedOrderTokens,
     Set<String>? checkedRubricIds,
     LessonAnswerResult? answerResult,
+    int? officialXpAwarded,
     Map<String, int>? consecutiveMistakesBySkill,
     Map<String, int>? consecutiveMistakesByQuestion,
     bool? isSubmittingAnswer,
@@ -1501,6 +1517,9 @@ class LessonSessionState {
       answerResult: clearAnswerResult
           ? null
           : (answerResult ?? this.answerResult),
+      officialXpAwarded: clearAnswerResult
+          ? null
+          : (officialXpAwarded ?? this.officialXpAwarded),
       consecutiveMistakesBySkill:
           consecutiveMistakesBySkill ?? this.consecutiveMistakesBySkill,
       consecutiveMistakesByQuestion:
@@ -1880,6 +1899,313 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
     if (lessonId != null) await startLesson(lessonId, uiLocale: uiLocale);
   }
 
+  static QuestionMode _generatedQuestionMode(Object? raw) {
+    final normalized = raw?.toString().trim().toLowerCase().replaceAll('_', '');
+    switch (normalized) {
+      case 'textinput':
+        return QuestionMode.textInput;
+      case 'fillblank':
+        return QuestionMode.fillBlank;
+      default:
+        return QuestionMode.multipleChoice;
+    }
+  }
+
+  static QuestionDifficulty _generatedDifficulty(Object? raw) {
+    switch (raw?.toString().trim().toLowerCase()) {
+      case 'easy':
+      case 'oson':
+        return QuestionDifficulty.easy;
+      case 'hard':
+      case 'qiyin':
+        return QuestionDifficulty.hard;
+      default:
+        return QuestionDifficulty.medium;
+    }
+  }
+
+  static LessonStepType _generatedStepType(Object? raw) {
+    final normalized = raw?.toString().trim().toLowerCase().replaceAll('_', '');
+    switch (normalized) {
+      case 'formula':
+        return LessonStepType.formula;
+      case 'visualexample':
+        return LessonStepType.visualExample;
+      case 'audiosimulation':
+        return LessonStepType.audioSimulation;
+      case 'flashcard':
+        return LessonStepType.flashcard;
+      case 'interactivequestion':
+        return LessonStepType.interactiveQuestion;
+      case 'concept':
+      default:
+        return LessonStepType.concept;
+    }
+  }
+
+  Future<Lesson?> startGeneratedLesson({
+    required String courseId,
+    required String skillId,
+    String? topic,
+    String? level,
+    String? difficulty,
+    int? learnerScore,
+    List<String> recentMistakes = const [],
+    String? uiLocale,
+  }) async {
+    if (_isLoggedOutRemote) return null;
+    final generation = ++_lessonGeneration;
+    _stepGeneration++;
+    _answerGeneration++;
+    _passedQuestionIds.clear();
+    _pendingSubmittedResults.clear();
+    _pendingReinforcementAttempts.clear();
+    _completedReinforcement = null;
+    _lastLessonId = null;
+    final resolvedLocale = _resolveLocale(uiLocale);
+    state = const LessonSessionState(isLoading: true);
+
+    try {
+      final response = await ref.read(aiTutorServiceProvider).generateLesson(
+        GenerateLessonRequest(
+          courseId: courseId,
+          skillId: skillId,
+          topic: topic,
+          level: level,
+          difficulty: difficulty,
+          learnerScore: learnerScore,
+          language: resolvedLocale,
+          recentMistakes: recentMistakes,
+        ),
+      );
+      if (!mounted || generation != _lessonGeneration) return null;
+      if (response.steps.isEmpty || response.questions.isEmpty) {
+        throw FormatException(
+          resolvedLocale == 'ru'
+              ? 'Не удалось сформировать практический урок.'
+              : 'AI amaliy dars bosqichlari shakllanmadi.',
+        );
+      }
+
+      final allowLocalKey =
+          SupabaseConfig.isDemoModeActive && response.isDeterministicFallback;
+      final mappedQuestions = <Question>[];
+      for (var i = 0; i < response.questions.length; i++) {
+        final item = response.questions[i];
+        if (item is GeneratedQuestionResponse) {
+          mappedQuestions.add(
+            Question(
+              id: item.id,
+              practiceItemId: item.practiceItemId ?? item.id,
+              courseId: response.courseId,
+              skillId: item.skillId.isNotEmpty ? item.skillId : response.skillId,
+              text: item.text,
+              options: item.options,
+              correctIndex: -1,
+              difficulty: _generatedDifficulty(item.difficulty),
+              explanation: '',
+              formulaLatex: item.formulaLatex,
+            ),
+          );
+        } else if (item is Map) {
+          final raw = Map<String, dynamic>.from(item);
+          final id = (raw['id'] as String?)?.trim();
+          final text = (raw['text'] as String?)?.trim();
+          if (id == null || id.isEmpty || text == null || text.isEmpty) {
+            continue;
+          }
+          final mode = _generatedQuestionMode(
+            raw['mode'] ?? raw['questionType'] ?? raw['question_type'],
+          );
+          final options = (raw['options'] is List)
+              ? (raw['options'] as List)
+                  .whereType<String>()
+                  .toList(growable: false)
+              : const <String>[];
+          final accepted = (raw['acceptedAnswers'] ?? raw['accepted_answers']) is List
+              ? ((raw['acceptedAnswers'] ?? raw['accepted_answers']) as List)
+                  .whereType<String>()
+                  .toList(growable: false)
+              : const <String>[];
+          final rawCorrectIndex = (raw['correctIndex'] as num?)?.toInt();
+          mappedQuestions.add(
+            Question(
+              id: id,
+              practiceItemId:
+                  (raw['practiceItemId'] as String?) ??
+                  (raw['practice_item_id'] as String?) ??
+                  id,
+              courseId: response.courseId,
+              skillId: ((raw['skillId'] as String?)?.trim().isNotEmpty == true)
+                  ? (raw['skillId'] as String).trim()
+                  : response.skillId,
+              evaluationMode:
+                  (raw['evaluationMode'] as String?) ??
+                  (raw['evaluation_mode'] as String?) ??
+                  'deterministic',
+              text: text,
+              textRu: (raw['textRu'] as String?) ?? (raw['text_ru'] as String?),
+              mode: mode,
+              options: options,
+              correctIndex: (allowLocalKey &&
+                      rawCorrectIndex != null &&
+                      rawCorrectIndex >= 0 &&
+                      rawCorrectIndex < options.length)
+                  ? rawCorrectIndex
+                  : -1,
+              acceptedAnswers: accepted,
+              media: LessonMedia.tryParse(raw['media']),
+              difficulty: _generatedDifficulty(raw['difficulty']),
+              explanation: (raw['explanation'] as String?) ?? '',
+              explanationRu:
+                  (raw['explanationRu'] as String?) ??
+                  (raw['explanation_ru'] as String?),
+              wrongFeedback:
+                  (raw['wrongFeedback'] as String?) ??
+                  (raw['wrong_feedback'] as String?),
+              wrongFeedbackRu:
+                  (raw['wrongFeedbackRu'] as String?) ??
+                  (raw['wrong_feedback_ru'] as String?),
+              formulaLatex:
+                  (raw['formulaLatex'] as String?) ??
+                  (raw['formula_latex'] as String?),
+            ),
+          );
+        }
+      }
+      if (mappedQuestions.isEmpty) {
+        throw FormatException(
+          resolvedLocale == 'ru'
+              ? 'В сгенерированном уроке отсутствуют вопросы.'
+              : 'Yaratilgan darsda amaliy savollar topilmadi.',
+        );
+      }
+
+      final mappedSteps = <LessonStep>[];
+      for (var i = 0; i < response.steps.length; i++) {
+        final rawItem = response.steps[i];
+        if (rawItem is! Map) continue;
+        final rawStep = Map<String, dynamic>.from(rawItem);
+        final stepType = _generatedStepType(rawStep['type']);
+        final rawFormula = rawStep['formulaData'] ?? rawStep['formula_data'];
+        LessonFormulaData? formulaData;
+        if (rawFormula is Map) {
+          final fm = Map<String, dynamic>.from(rawFormula);
+          final vars = fm['variables'] is List
+              ? (fm['variables'] as List)
+                  .whereType<Map>()
+                  .map(
+                    (v) => Map<String, String>.from(
+                      v.map((k, val) => MapEntry(k.toString(), val.toString())),
+                    ),
+                  )
+                  .toList(growable: false)
+              : const <Map<String, String>>[];
+          formulaData = LessonFormulaData(
+            latex: (fm['latex'] as String?) ?? '',
+            description: (fm['description'] as String?) ?? '',
+            variables: vars,
+          );
+        }
+        final rawVisual =
+            rawStep['visualModelData'] ?? rawStep['visual_model_data'];
+        LessonVisualModelData? visualData;
+        if (rawVisual is Map) {
+          final vm = Map<String, dynamic>.from(rawVisual);
+          visualData = LessonVisualModelData(
+            type: (vm['type'] as String?) ?? '',
+            functionExpr:
+                (vm['functionExpr'] as String?) ??
+                (vm['function_expr'] as String?),
+            k: (vm['k'] as num?)?.toDouble(),
+            b: (vm['b'] as num?)?.toDouble(),
+            audioTranscript:
+                (vm['audioTranscript'] as String?) ??
+                (vm['audio_transcript'] as String?),
+            speakerName:
+                (vm['speakerName'] as String?) ??
+                (vm['speaker_name'] as String?),
+          );
+        }
+        final rawInlineQ =
+            rawStep['interactiveQuestion'] ?? rawStep['interactive_question'];
+        Question? stepQuestion;
+        if (rawInlineQ is Map) {
+          final inlineId = (rawInlineQ['id'] as String?)?.trim();
+          stepQuestion =
+              (inlineId != null
+                  ? mappedQuestions.where((q) => q.id == inlineId).firstOrNull
+                  : null) ??
+              mappedQuestions.first;
+        } else if (stepType == LessonStepType.interactiveQuestion ||
+            i == response.steps.length - 1) {
+          stepQuestion = mappedQuestions.first;
+        }
+        final highlights = rawStep['highlightNotes'] is List
+            ? (rawStep['highlightNotes'] as List)
+                .whereType<String>()
+                .toList(growable: false)
+            : null;
+
+        mappedSteps.add(
+          LessonStep(
+            id: (rawStep['id'] as String?) ?? 'gen_step_${i + 1}',
+            stepNumber: (rawStep['stepNumber'] as num?)?.toInt() ?? (i + 1),
+            type: stepType,
+            title: (rawStep['title'] as String?) ?? '${i + 1}',
+            content: (rawStep['content'] as String?) ?? '',
+            highlightNotes: highlights,
+            formulaData: formulaData,
+            visualModelData: visualData,
+            media: LessonMedia.tryParse(rawStep['media']),
+            interactiveQuestion: stepQuestion,
+          ),
+        );
+      }
+
+      if (mappedSteps.isEmpty) {
+        throw FormatException(
+          resolvedLocale == 'ru'
+              ? 'Шаги практического урока не найдены.'
+              : 'Amaliy dars bosqichlari topilmadi.',
+        );
+      }
+
+      final lesson = Lesson(
+        id: response.lessonId,
+        courseId: response.courseId,
+        skillId: response.skillId,
+        title: response.title,
+        estimatedMinutes:
+            response.estimatedMinutes > 0 ? response.estimatedMinutes : 15,
+        summary: response.summary,
+        steps: mappedSteps,
+        reinforcementExercise: mappedQuestions.length > 1
+            ? mappedQuestions[1]
+            : mappedQuestions.first,
+        isAiGenerated: response.isAiGenerated,
+        isDeterministicFallback: response.isDeterministicFallback,
+        isFormativeOnly: true,
+      );
+
+      state = LessonSessionState(lesson: lesson);
+      return lesson;
+    } on FormatException catch (error) {
+      if (!mounted || generation != _lessonGeneration) return null;
+      state = LessonSessionState(lessonError: error.message);
+      return null;
+    } catch (_) {
+      if (!mounted || generation != _lessonGeneration) return null;
+      state = LessonSessionState(
+        lesson: null,
+        lessonError: resolvedLocale == 'ru'
+            ? 'Не удалось создать практический урок. Попробуйте снова.'
+            : 'AI amaliy darsni yaratib bo‘lmadi. Qayta urinib ko‘ring.',
+      );
+      return null;
+    }
+  }
+
   Future<void> nextStep({String? uiLocale}) async {
     if (_isLoggedOutRemote) return;
     final lesson = state.lesson;
@@ -2210,24 +2536,51 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
         if (!_isCurrent(session, step, generation)) return;
 
         final submitUseCase = ref.read(submitLessonAnswerUseCaseProvider);
-        result = (lesson.isFormativePractice && question.usesOptionSelection)
-            ? await submitUseCase.executeAIPractice(
-                question: question,
-                lessonId: lesson.id,
-                selectedIndex: selectedIndex,
-                uiLocale: resolvedLocale,
-              )
-            : await submitUseCase.execute(
-                question: question,
-                lessonId: lesson.id,
-                selectedIndex: selectedIndex,
-                selectedText: selectedText,
-                matchedPairs: matchedPairsSnapshot,
-                orderedTokens: orderedTokensSnapshot,
-                checkedCriteriaIds: checkedCriteriaSnapshot,
-                idempotencyKey: attemptId,
-                uiLocale: resolvedLocale,
-              );
+        if (lesson.isFormativePractice && question.usesTextEvaluation) {
+          final answerText = selectedText!;
+          final isCorrect = question.isTextAnswerCorrect(answerText);
+          final starterFeedback = isCorrect
+              ? null
+              : buildStarterFreeTextFeedback(
+                  questionId: question.id,
+                  rawAnswer: answerText,
+                  uiLocale: resolvedLocale,
+                );
+          final wrongExplanation =
+              starterFeedback ??
+              question.localizedWrongFeedback(resolvedLocale) ??
+              (resolvedLocale == 'ru'
+                  ? 'Проверьте правило и попробуйте ещё раз.'
+                  : 'Qoidani tekshirib, qayta urinib ko‘ring.');
+          result = LessonAnswerResult(
+            isCorrect: isCorrect,
+            selectedOption: answerText,
+            correctOption: '',
+            explanation: isCorrect
+                ? question.localizedExplanation(resolvedLocale)
+                : wrongExplanation,
+            optionFeedback: starterFeedback,
+          );
+        } else if (lesson.isFormativePractice && question.usesOptionSelection) {
+          result = await submitUseCase.executeAIPractice(
+            question: question,
+            lessonId: lesson.id,
+            selectedIndex: selectedIndex,
+            uiLocale: resolvedLocale,
+          );
+        } else {
+          result = await submitUseCase.execute(
+            question: question,
+            lessonId: lesson.id,
+            selectedIndex: selectedIndex,
+            selectedText: selectedText,
+            matchedPairs: matchedPairsSnapshot,
+            orderedTokens: orderedTokensSnapshot,
+            checkedCriteriaIds: checkedCriteriaSnapshot,
+            idempotencyKey: attemptId,
+            uiLocale: resolvedLocale,
+          );
+        }
         justSubmitted = true;
         final gradedData = <String, dynamic>{
           ...submittingData,
@@ -2362,6 +2715,7 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
       state = state.copyWith(
         isSubmittingAnswer: false,
         answerResult: result,
+        officialXpAwarded: lesson.isFormativePractice ? 0 : null,
         consecutiveMistakesBySkill: updatedSkillStreaks,
         consecutiveMistakesByQuestion: updatedQuestionStreaks,
         clearAnswerError: true,

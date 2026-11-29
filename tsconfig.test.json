@@ -26,7 +26,9 @@
     "src/__tests__/W2B2*.ts",
     "src/__tests__/W2B2*.tsx",
     "src/__tests__/W2B3*.ts",
-    "src/__tests__/W2B3*.tsx"
+    "src/__tests__/W2B3*.tsx",
+    "src/__tests__/W3B2*.ts",
+    "src/__tests__/W3B2*.tsx"
   ],
   "exclude": []
 }

@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 
 import '../../app/providers.dart';
 import '../../core/config/supabase_config.dart';
@@ -18,6 +19,8 @@ import '../../data/services/i_ai_tutor_service.dart';
 import '../../data/services/supabase_ai_tutor_service.dart';
 import '../../domain/entities/lesson.dart';
 import '../../domain/entities/question.dart';
+import '../lesson/interactive_lesson_screen.dart';
+import 'ai_tutor_chat_provider.dart';
 import 'yolchi_bubble.dart';
 
 class AITutorScreen extends ConsumerStatefulWidget {
@@ -33,28 +36,42 @@ class AITutorScreen extends ConsumerStatefulWidget {
 class _AITutorScreenState extends ConsumerState<AITutorScreen> {
   final TextEditingController _controller = TextEditingController();
   final ScrollController _scrollController = ScrollController();
-  final _history = <({String sender, String text})>[];
-  final Set<String> _helpfulMessageIds = <String>{};
-  final List<_ChatMessage> _messages = [
-    _ChatMessage(
-      id: 'welcome_0',
-      isAI: true,
-      text: '',
-      time: '',
-    ),
-  ];
   bool _isSending = false;
-  bool? _serviceOnline;
-  String? _lastProvider;
-  String? _lastModel;
-  bool _lastIsFallback = false;
-  int? _lastLatencyMs;
+  bool _isGeneratingLesson = false;
   int _requestGeneration = 0;
-  int _msgSequence = 1;
   String? _streamingMessageId;
   int _streamingVisibleLength = 0;
   Timer? _streamingTimer;
-  String? _lastFailedPrompt;
+
+  AITutorChatScope _resolveChatScope({required bool watch}) {
+    final authScope = watch
+        ? ref.watch(authSessionUserIdProvider)
+        : ref.read(authSessionUserIdProvider);
+    final profileId = watch
+        ? ref.watch(
+            learnerStateNotifierProvider.select((v) => v.valueOrNull?.id),
+          )
+        : ref.read(learnerStateNotifierProvider).valueOrNull?.id;
+    final courseId = watch
+        ? ref.watch(
+            courseStateNotifierProvider.select((s) => s.activeCourse?.id),
+          )
+        : ref.read(courseStateNotifierProvider).activeCourse?.id;
+    final lessonCourseId = watch
+        ? ref.watch(
+            lessonSessionNotifierProvider.select((s) => s.lesson?.courseId),
+          )
+        : ref.read(lessonSessionNotifierProvider).lesson?.courseId;
+
+    final effectiveUserId = (authScope != null && authScope.trim().isNotEmpty)
+        ? authScope.trim()
+        : (profileId != null && profileId.trim().isNotEmpty
+              ? profileId.trim()
+              : 'demo');
+    final effectiveCourseId =
+        widget.lesson?.courseId ?? courseId ?? lessonCourseId ?? 'global';
+    return (userId: effectiveUserId, courseId: effectiveCourseId);
+  }
 
   static AppStrings _resolveStrings(BuildContext context) {
     final registered = Localizations.of<AppStrings>(context, AppStrings);
@@ -131,20 +148,18 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
     final query = (prompt ?? _controller.text).trim();
     if (query.isEmpty || _isSending) return;
     final requestGeneration = ++_requestGeneration;
+    final chatScope = _resolveChatScope(watch: false);
+    final chatNotifier = ref.read(aiTutorChatHistoryProvider(chatScope).notifier);
+    final historySnapshot = List<({String sender, String text})>.unmodifiable(
+      ref.read(aiTutorChatHistoryProvider(chatScope)).history,
+    );
 
+    chatNotifier.addUserMessage(
+      text: query,
+      time: _now(),
+      replaceFailedTurn: retry,
+    );
     setState(() {
-      if (retry && _messages.length >= 2) {
-        _messages.removeRange(_messages.length - 2, _messages.length);
-      }
-      _messages.add(
-        _ChatMessage(
-          id: 'msg_${_msgSequence++}',
-          isAI: false,
-          text: query,
-          time: _now(),
-        ),
-      );
-      _lastFailedPrompt = null;
       _isSending = true;
     });
     _controller.clear();
@@ -206,7 +221,7 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
           continue;
         }
         if (!attempt.isCorrect) {
-          final skillName = findSkillById(attempt.skillId)?.name;
+          final skillName = findSkillById(attempt.skillId)?.localizedName(lang);
           if (skillName != null && skillName.trim().isNotEmpty) {
             mistakeLabels.add(skillName);
           }
@@ -224,10 +239,10 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
           message: query,
           courseId: effectiveCourseId,
           skillId: effectiveSkillId,
-          lessonId: effectiveLesson?.id,
+          lessonId: effectiveLesson?.id ?? activeNode?.targetLessonId,
           topic: effectiveTopic,
           language: lang,
-          history: List.unmodifiable(_history),
+          history: historySnapshot,
           learnerScore: learnerScore,
           recentMistakes: recentMistakes,
           questionId: resolvedQuestion?.id,
@@ -236,67 +251,88 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
         ),
       );
       if (!mounted || requestGeneration != _requestGeneration) return;
-      final aiMsgId = 'msg_${_msgSequence++}';
+      final aiMsgId = chatNotifier.addAiMessage(
+        response: response,
+        time: _now(),
+        userPromptForHistory: query,
+      );
       setState(() {
         _isSending = false;
-        _serviceOnline = response.isAiGenerated && !response.isDeterministicFallback;
-        _lastProvider = response.provider;
-        _lastModel = response.model;
-        _lastIsFallback = response.isFallback || response.isDeterministicFallback;
-        _lastLatencyMs = response.latencyMs;
-        _history.addAll([
-          (sender: 'user', text: _historyText(query)),
-          (sender: 'ai', text: _historyText(response.answer)),
-        ]);
-        if (_history.length > 6) _history.removeRange(0, _history.length - 6);
-        _messages.add(
-          _ChatMessage(
-            id: aiMsgId,
-            isAI: true,
-            text: response.answer,
-            time: _now(),
-          ),
-        );
       });
       _startStreamingReveal(aiMsgId, response.answer);
     } on AITutorUnavailableException catch (e) {
       if (!mounted || requestGeneration != _requestGeneration) return;
+      chatNotifier.addErrorMessage(
+        text: e.message,
+        time: _now(),
+        failedPrompt: query,
+      );
       setState(() {
         _isSending = false;
-        _serviceOnline = false;
-        _lastFailedPrompt = query;
-        _messages.add(
-          _ChatMessage(
-            id: 'msg_${_msgSequence++}',
-            isAI: true,
-            text: e.message,
-            time: _now(),
-            isError: true,
-          ),
-        );
       });
     } catch (_) {
       if (!mounted || requestGeneration != _requestGeneration) return;
+      chatNotifier.addErrorMessage(
+        text: s.aiTutorGenericError,
+        time: _now(),
+        failedPrompt: query,
+      );
       setState(() {
         _isSending = false;
-        _serviceOnline = false;
-        _lastFailedPrompt = query;
-        _messages.add(
-          _ChatMessage(
-            id: 'msg_${_msgSequence++}',
-            isAI: true,
-            text: s.aiTutorGenericError,
-            time: _now(),
-            isError: true,
-          ),
-        );
       });
     }
     _scrollToBottom(force: true);
   }
 
-  String _historyText(String value) =>
-      value.length > 800 ? value.substring(0, 800) : value;
+  Future<void> _launchFormativePracticeLesson({
+    required String courseId,
+    required String skillId,
+    required String? topic,
+    required String lang,
+  }) async {
+    if (_isGeneratingLesson) return;
+    setState(() => _isGeneratingLesson = true);
+    try {
+      final profile = ref.read(learnerStateNotifierProvider).valueOrNull;
+      final learnerScore = profile?.scoresByCourse[courseId]?[skillId]?.score;
+      final generated = await ref
+          .read(lessonSessionNotifierProvider.notifier)
+          .startGeneratedLesson(
+            courseId: courseId,
+            skillId: skillId,
+            topic: topic,
+            learnerScore: learnerScore,
+            uiLocale: lang,
+          );
+      if (!mounted) return;
+      if (generated == null) {
+        ScaffoldMessenger.of(context)
+          ..hideCurrentSnackBar()
+          ..showSnackBar(
+            SnackBar(
+              content: Text(
+                lang == 'ru'
+                    ? 'Не удалось создать практический урок.'
+                    : 'AI amaliy darsni yaratib bo‘lmadi.',
+              ),
+            ),
+          );
+        return;
+      }
+      final router = GoRouter.maybeOf(context);
+      if (router != null) {
+        router.push('/lesson');
+      } else {
+        await Navigator.of(context).push<void>(
+          MaterialPageRoute(builder: (_) => const InteractiveLessonScreen()),
+        );
+      }
+    } finally {
+      if (mounted) {
+        setState(() => _isGeneratingLesson = false);
+      }
+    }
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -304,7 +340,15 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
     final s = _resolveStrings(context);
     final lang = s.isRu ? 'ru' : 'uz';
     final quickChips = s.aiTutorQuickPrompts;
-    final course = ref.watch(courseStateNotifierProvider).activeCourse;
+    final courseState = ref.watch(courseStateNotifierProvider);
+    final course = courseState.activeCourse;
+    final chatScope = _resolveChatScope(watch: true);
+    final chatState = ref.watch(aiTutorChatHistoryProvider(chatScope));
+    final chatNotifier = ref.read(aiTutorChatHistoryProvider(chatScope).notifier);
+    final messages = <AITutorChatMessage>[
+      const AITutorChatMessage(id: 'welcome_0', isAI: true, text: '', time: ''),
+      ...chatState.messages,
+    ];
     final keyboardOpen = MediaQuery.viewInsetsOf(context).bottom > 100;
     final showChips = !keyboardOpen;
     final isLargeText = MediaQuery.textScalerOf(context).scale(1.0) > 1.35;
@@ -335,28 +379,41 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
           : '$providerText$latencySuffix';
     }
 
-    if (_serviceOnline == true && !_lastIsFallback) {
+    if (chatState.serviceOnline == true && !chatState.lastIsFallback) {
       statusLabel = formatProviderLabel(
-        _lastProvider,
-        _lastModel,
-        _lastLatencyMs,
+        chatState.lastProvider,
+        chatState.lastModel,
+        chatState.lastLatencyMs,
       );
       statusVariant = AppBadgeVariant.emerald;
     } else if (SupabaseConfig.isDemoModeActive) {
-      statusLabel = _lastIsFallback
+      statusLabel = chatState.lastIsFallback
           ? '${s.aiTutorStatusDemo} · ${s.aiTutorStatusOfflineFallback}'
           : s.aiTutorStatusDemo;
       statusVariant = AppBadgeVariant.blue;
-    } else if (_serviceOnline == false && _lastIsFallback) {
+    } else if (chatState.serviceOnline == false && chatState.lastIsFallback) {
       statusLabel = s.aiTutorStatusOfflineFallback;
       statusVariant = AppBadgeVariant.amber;
-    } else if (_serviceOnline == false) {
+    } else if (chatState.serviceOnline == false) {
       statusLabel = s.aiTutorStatusOffline;
       statusVariant = AppBadgeVariant.rose;
     } else {
       statusLabel = s.aiTutorStatusPrompt;
       statusVariant = AppBadgeVariant.slate;
     }
+
+    final roadmap = ref.watch(roadmapStateNotifierProvider).valueOrNull;
+    final activeNode = (course != null &&
+            roadmap != null &&
+            roadmap.courseId == course.id)
+        ? roadmap.nodes.where((n) => n.id == roadmap.activeNodeId).firstOrNull
+        : null;
+    final practiceSkill = course != null
+        ? (courseState.activeSkills
+                  .where((sk) => sk.id == activeNode?.skillId)
+                  .firstOrNull ??
+              courseState.activeSkills.firstOrNull)
+        : null;
 
     final headerSubtitle = widget.lesson?.localizedTitle(lang) ??
         (course != null
@@ -408,7 +465,7 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
                         style: AppTypography.ui(
                           fontWeight: FontWeight.w600,
                           fontSize: 11,
-                          color: _serviceOnline == true
+                          color: chatState.serviceOnline == true
                               ? c.successText
                               : c.slatefine,
                         ),
@@ -418,6 +475,29 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
                 ),
               ],
             ),
+            actions: [
+              if (course != null &&
+                  widget.lesson == null &&
+                  practiceSkill != null)
+                IconButton(
+                  icon: const Icon(Icons.auto_stories_rounded),
+                  tooltip: s.isRu ? 'Практический урок' : 'AI amaliy dars',
+                  constraints: const BoxConstraints(
+                    minWidth: 44,
+                    minHeight: 44,
+                  ),
+                  onPressed: _isGeneratingLesson
+                      ? null
+                      : () => _launchFormativePracticeLesson(
+                            courseId: course.id,
+                            skillId: practiceSkill.id,
+                            topic:
+                                activeNode?.localizedTitle(lang) ??
+                                practiceSkill.localizedName(lang),
+                            lang: lang,
+                          ),
+                ),
+            ],
           ),
           bottomNavigationBar: widget.lesson == null
               ? const BilimYolBottomNav(currentIndex: 2)
@@ -447,9 +527,9 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
                         padding: EdgeInsets.symmetric(
                           vertical: shrinkWrap ? 6 : 12,
                         ),
-                        itemCount: _messages.length,
+                        itemCount: messages.length,
                         itemBuilder: (context, index) {
-                          final msg = _messages[index];
+                          final msg = messages[index];
                           final resolvedText = msg.id == 'welcome_0'
                               ? s.aiTutorWelcomeMessage
                               : msg.text;
@@ -474,20 +554,17 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
                             uiLocale: lang,
                             showHelpfulAction:
                                 msg.isAI && !msg.isError && msg.id != 'welcome_0',
-                            isHelpful: _helpfulMessageIds.contains(msg.id),
-                            onToggleHelpful: () {
-                              setState(() {
-                                if (!_helpfulMessageIds.add(msg.id)) {
-                                  _helpfulMessageIds.remove(msg.id);
-                                }
-                              });
-                            },
+                            isHelpful:
+                                chatState.helpfulMessageIds.contains(msg.id),
+                            onToggleHelpful: () =>
+                                chatNotifier.toggleHelpful(msg.id),
                           );
                         },
                       );
                     }
 
-                    final retryButton = (!_isSending && _lastFailedPrompt != null)
+                    final retryButton =
+                        (!_isSending && chatState.lastFailedPrompt != null)
                         ? Padding(
                             padding: EdgeInsets.symmetric(
                               horizontal: 16,
@@ -503,7 +580,7 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
                                       : c.brand,
                                 ),
                                 onPressed: () {
-                                  final failed = _lastFailedPrompt;
+                                  final failed = chatState.lastFailedPrompt;
                                   if (failed != null) {
                                     _sendMessage(prompt: failed, retry: true);
                                   }
@@ -743,20 +820,4 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
       ),
     );
   }
-}
-
-class _ChatMessage {
-  final String id;
-  final bool isAI;
-  final String text;
-  final String time;
-  final bool isError;
-
-  _ChatMessage({
-    required this.id,
-    required this.isAI,
-    required this.text,
-    required this.time,
-    this.isError = false,
-  });
 }

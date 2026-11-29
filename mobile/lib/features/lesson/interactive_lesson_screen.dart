@@ -1215,19 +1215,27 @@ class _InteractiveLessonScreenState
           if (question.formulaLatex != null &&
               question.formulaLatex!.trim().isNotEmpty) ...[
             const SizedBox(height: 10),
-            Container(
-              width: double.infinity,
-              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
-              decoration: BoxDecoration(
-                color: c.brandSoft,
-                borderRadius: BorderRadius.circular(10),
-                border: Border.all(color: c.brand.withValues(alpha: 0.25)),
+            if (lesson?.courseId == 'course_it' ||
+                question.courseId == 'course_it' ||
+                isCodeLikeContent(question.formulaLatex!))
+              CodeBlockWidget(code: question.formulaLatex!)
+            else
+              Container(
+                width: double.infinity,
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 12,
+                  vertical: 10,
+                ),
+                decoration: BoxDecoration(
+                  color: c.brandSoft,
+                  borderRadius: BorderRadius.circular(10),
+                  border: Border.all(color: c.brand.withValues(alpha: 0.25)),
+                ),
+                child: MathFormulaWidget(
+                  latex: question.formulaLatex!,
+                  fontSize: 15.5,
+                ),
               ),
-              child: MathFormulaWidget(
-                latex: question.formulaLatex!,
-                fontSize: 15.5,
-              ),
-            ),
           ],
           const SizedBox(height: 16),
 
@@ -2229,9 +2237,11 @@ class _InteractiveLessonScreenState
     final session = notifier.sessionGeneration;
     final step = notifier.stepGeneration;
     final isRu = lang == 'ru';
-    final isFormative =
-        ref.read(lessonSessionNotifierProvider).lesson?.isFormativePractice ==
-        true;
+    final activeLesson = ref.read(lessonSessionNotifierProvider).lesson;
+    final isFormative = activeLesson?.isFormativePractice == true;
+    final effectiveSkillId = question.skillId.trim().isNotEmpty
+        ? question.skillId
+        : (activeLesson?.skillId ?? '');
     showModalBottomSheet(
       context: context,
       isScrollControlled: true,
@@ -2239,19 +2249,14 @@ class _InteractiveLessonScreenState
         loadExplanation: () => tutor.explainMistake(
           AIExplanationRequest(
             courseId: question.courseId,
-            skillId: question.skillId,
+            skillId: effectiveSkillId,
             questionId: question.id,
             questionText: question.localizedText(lang),
             selectedOption: answer.selectedOption,
             correctOption: answer.correctOption,
             language: lang,
-            lessonId: ref.read(lessonSessionNotifierProvider).lesson?.id,
-            topic:
-                question.topic ??
-                ref
-                    .read(lessonSessionNotifierProvider)
-                    .lesson
-                    ?.localizedTitle(lang),
+            lessonId: activeLesson?.id,
+            topic: question.topic ?? activeLesson?.localizedTitle(lang),
           ),
         ),
         primaryActionLabel: isFormative
