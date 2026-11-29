@@ -1,7 +1,7 @@
 # BilimYo‘l Smart Edu — Wave 2 · Batch `W2-B4` Execution Report
 
 - **Repository:** `PirimovUktam/bilimyol-smart-edu`
-- **Branch:** `fix/wave-2-b4-ru-localization-cc-by` (based on `2f629cdd421dbe98feb2b44bdbf252167bf42b72`, code commit `ae360d1`)
+- **Branch:** `fix/wave-2-b4-ru-localization-cc-by` (based on `2f629cdd421dbe98feb2b44bdbf252167bf42b72`, code commit `ae360d1` + skeptical review hardening)
 - **Audit Baseline (`READ-ONLY`, untouched):** `5c22343b2246dedcee7866cd11931c48346cf65c` (`49.28 / 100`, `121` total findings)
 - **Remediated Findings (`9 / 9 FIXED_LOCAL` in `W2-B4`):**
   - `FIX-P1-05` — Annotated Teacher XAI & B2B school/class analytics items on `/pitch` (`PitchShowcaseView.tsx`) explicitly as `Phase 2 Roadmap` while scoping Student B2C as `Live MVP` (`FIXED_LOCAL`; staging/production `UNVERIFIED`).
@@ -20,11 +20,11 @@ Full engineering details: [docs/implementation/wave-2/W2-B4_REPORT.md](file:///C
 
 - **Curriculum, Media & PostgreSQL `17.11` (Disposable Local Cluster):**
   - `node scripts/validate-english-curriculum.mjs` (`EXIT=0`), `python scripts/verify-english-media.py` (`EXIT=0`), `node scripts/validate-all-curricula.mjs` (`EXIT=0`, `4` subjects, `58` client lessons, `<= 40%` Option-A share, `0` spoilers, `>= 2` lessons/skill, 1:1 Web/Mobile/SQL parity).
-  - Pre-migration `RED` confirmed (`exit=3`); applied `36/36` migrations + `2x` idempotency (`20261203000100` & `seed.sql`) across `bilimyol_cloud` & `bilimyol_legacy`; passed **`17/17` SQL suites × `2` postures = `34/34` runs (`0` leftover `postgres.exe`)**.
+  - Applied `37/37` migrations + `2x` idempotency (`20261203000100`, `20261204000100` & `seed.sql`) across `Cloud-Default` & `Legacy-Grant`; passed **`18/18` SQL suites × `2` postures = `36/36` runs (`0` leftover `postgres.exe`)**.
 - **Web, Deno, Browser & Hallmark:**
-  - `npm run typecheck` (`0`), `npm run typecheck:tests` (`0`), `npm run lint` (`0` errors, `9` pre-existing warnings), `npm test` (`67/67` files, `414/414` tests, `9/9` `W2B4LocalizationMediaLicensingAndCopy.test.tsx`), `npm run build` (`2391` modules, `0` errors; post-build `W0B2` `6/6` preserved), `npm run test:e2e` (`EXIT=0`), Playwright `1440x900` & `390x844` across `/demo`, `/pitch`, RU `lesson_eng_listening_01`, `lesson_math_foundation_02` (RU/UZ), and `lesson_math_equations_01` (`0` console/page errors, `0` overflows), `deno check` & `deno test` (`5/5` passed), Hallmark `theme.mjs validate` (`50/50` ok; `refcheck` `1` pre-existing `SKILL.md:1` error; `sloplint` `render: "off"`).
+  - `npm run typecheck` (`0`), `npm run typecheck:tests` (`0`), `npm run lint` (`0` errors, `9` pre-existing warnings), `npm test` (`67/67` files, `414/414` tests, `9/9` `W2B4LocalizationMediaLicensingAndCopy.test.tsx`), `npm run build` (`2391` modules, `0` errors; post-build `W0B2` `6/6` preserved), `npm run test:e2e` (`EXIT=0`), Playwright `1440x900` & `390x844` across `/demo`, `/pitch`, RU `lesson_eng_starter`, RU `lesson_eng_a1_m1_greetings` (`word_match`), RU `lesson_eng_listening_01`, and `lesson_math_foundation_02` (`0` console/page errors, `0` overflows), `deno check` & `deno test` (`5/5` passed), Hallmark `theme.mjs validate` (`50/50` ok; `sloplint` static scan clean on W2-B4 additions).
 - **Flutter Mobile:**
-  - `flutter analyze --no-pub --fatal-infos` (`EXIT=0`, `No issues found!`), `flutter test --no-pub -j 4` (**`567` passed, `2` env-gated skips, `0` failed**; `3/3` in `w2_b4_localization_media_licensing_and_copy_test.dart`). Live device/emulator UI visual verification: `UNVERIFIED`.
+  - `flutter analyze --no-pub --fatal-infos` (`EXIT=0`, `No issues found!`), `flutter test --no-pub -j 4` (**`569` passed, `2` env-gated skips, `0` failed**; `5/5` in `w2_b4_localization_media_licensing_and_copy_test.dart`). Live device/emulator UI visual verification: `UNVERIFIED`.
 
 ## Cumulative Remediation Summary
 

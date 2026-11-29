@@ -41,8 +41,8 @@
 
 ## 2. Database Migration
 
-- **Migration `#36`:** `supabase/migrations/20261203000100_w2_b4_ru_localization_cc_by_and_content.sql` (forward-only, idempotent; historical migrations `#1`–`#35` untouched).
-- **Seed & SQL Tests:** `supabase/seed/seed.sql` updated with RU columns at tail of `questions` insert list; `supabase/tests/w2_b4_ru_localization_and_feedback_regression.sql` covers 8 cross-table RU, Math Pilot, grading, feedback, and least-privilege assertions.
+- **Migrations `#36`–`#37`:** `supabase/migrations/20261203000100_w2_b4_ru_localization_cc_by_and_content.sql` and follow-up `supabase/migrations/20261204000100_w2_b4_word_match_ru_context_parity.sql` (forward-only, idempotent; historical migrations `#1`–`#35` untouched; localizes `word_match` `selectedOption` via `rightRu`/`right_ru` in `resolve_mistake_context`).
+- **Seed & SQL Tests:** `supabase/seed/seed.sql` updated with RU columns at tail of `questions` insert list; `supabase/tests/w2_b4_ru_localization_and_feedback_regression.sql` (8 cross-table RU, Math Pilot, grading, feedback, and least-privilege assertions) and `supabase/tests/w2_b4_word_match_ru_context_regression.sql` (missing `user_preferences` default + RU `word_match` `get_mistake_feedback` & `tutor_mistake_context` parity).
 
 ---
 
@@ -53,12 +53,12 @@
 | Curriculum & Media | `node scripts/validate-english-curriculum.mjs` | `EXIT=0` (`A1(17/15), A2(8/8), B1(8/8), placement=12`) |
 | Curriculum & Media | `python scripts/verify-english-media.py` | `EXIT=0` (`33` lessons, `31` nodes, `98` Qs, `49` flashcards, `12` placement, `3` placement WAVs) |
 | Curriculum & Media | `node scripts/validate-all-curricula.mjs` | `EXIT=0` (`4 subjects \| 58 client lessons \| <=40% Option-A \| 0 spoilers \| >=2 lessons/skill \| 1:1 Web/Mobile/SQL parity`) |
-| PostgreSQL `17.11` | Disposable `Cloud-Default` (`bilimyol_cloud`) & `Legacy-Grant` (`bilimyol_legacy`) | Pre-migration `RED` confirmed (`exit=3`); `36/36` migrations + `2x` idempotency (`20261203000100` & `seed.sql`); **`17/17` SQL suites x 2 = `34/34` runs passed**; `0` leftover `postgres.exe` |
+| PostgreSQL `17.11` | Disposable `Cloud-Default` & `Legacy-Grant` | `37/37` migrations + `2x` idempotency (`20261203000100`, `20261204000100` & `seed.sql`); **`18/18` SQL suites x 2 = `36/36` runs passed**; `0` leftover `postgres.exe` |
 | Deno Edge Functions | `deno check supabase/functions/yolchi-tutor/index.ts` & `deno test --allow-env --allow-read supabase/functions/yolchi-tutor/` | `EXIT=0` (`ok \| 5 passed \| 0 failed`) |
 | Web Static & Tests | `npm run typecheck`, `npm run typecheck:tests`, `npm run lint`, `npm test` | `0` TS errors, `0` lint errors (`9` pre-existing warnings), **`67/67` Vitest files, `414/414` tests** (`9/9` `W2B4LocalizationMediaLicensingAndCopy.test.tsx`) |
 | Web Build & E2E | `npm run build`, `npx vitest run src/__tests__/W0B2BundleAnswerKeyIsolation.test.ts`, `npm run test:e2e` | `2391` modules built (`0` errors), post-build `W0-B2` **`6/6` passed**, E2E `EXIT=0` (Product Tour + Journey + Pilot Knowledge Map) |
-| Browser Visual (Playwright) | Chromium `1440x900` & `390x844` (`/demo`, `/pitch`, RU `lesson_eng_listening_01`, `lesson_math_foundation_02` RU/UZ, `lesson_math_equations_01` RU) | `EXIT=0`, `0` console errors, `0` page errors, `0` horizontal overflows |
-| Flutter Mobile | `flutter analyze --no-pub --fatal-infos`, `flutter test --no-pub -j 4` | `0` analyzer issues; **`567` passed, `2` env-gated skips (`local_supabase_test.dart`), `0` failed** (`3/3` in `w2_b4_localization_media_licensing_and_copy_test.dart`) |
+| Browser Visual (Playwright) | Chromium `1440x900` & `390x844` (`/demo`, `/pitch`, RU `lesson_eng_starter`, RU `lesson_eng_a1_m1_greetings` `word_match`, RU `lesson_eng_listening_01`, `lesson_math_foundation_02`) | `EXIT=0`, `0` console errors, `0` page errors, `0` horizontal overflows |
+| Flutter Mobile | `flutter analyze --no-pub --fatal-infos`, `flutter test --no-pub -j 4` | `0` analyzer issues; **`569` passed, `2` env-gated skips (`local_supabase_test.dart`), `0` failed** (`5/5` in `w2_b4_localization_media_licensing_and_copy_test.dart`) |
 | Hallmark Design Gate | `theme.mjs validate`, `refcheck.mjs --errors`, `sloplint.mjs` | `50/50` themes OK; `refcheck` `1` pre-existing `SKILL.md:1` error across `101` refs; `sloplint` `render: "off"` (`puppeteer-core` absent; Playwright `1.64.0` used instead; `3 fails / 1 warn` in `dist/index.html` and `185 fails / 50 reflex / 73 warns` in pre-existing legacy TSX files outside W2-B4 blocks) |
 | Repo Hygiene | `git diff --check`, secret scan | Clean (`0` formatting/whitespace issues, `0` secret matches); `global_ai_hackathon_jury` baseline untouched |
 
