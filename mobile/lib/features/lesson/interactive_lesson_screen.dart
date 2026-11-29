@@ -653,6 +653,8 @@ class _InteractiveLessonScreenState
                           ),
                           const SizedBox(height: 16),
                         ],
+                        if (currentStepIndex > 0 && lesson.pedagogy17 != null)
+                          _buildPedagogyPanel(lesson.pedagogy17!, lang, isRu, c),
                         ..._buildMathPilotAttributions(lesson.id, lang, isRu, c),
                         if (lessonState.answerError != null)
                           _buildAnswerError(lessonState.answerError!, c),
@@ -844,6 +846,7 @@ class _InteractiveLessonScreenState
 
     if ((objective == null || objective.isEmpty) &&
         (rule == null || rule.isEmpty) &&
+        (structure == null || structure.isEmpty) &&
         (pron == null || pron.isEmpty)) {
       return const SizedBox.shrink();
     }
@@ -885,7 +888,9 @@ class _InteractiveLessonScreenState
                     ),
                     const SizedBox(height: 8),
                   ],
-                  if (rule != null && rule.isNotEmpty) ...[
+                  if ((rule != null && rule.isNotEmpty) ||
+                      (structure != null && structure.isNotEmpty) ||
+                      (simpleExp != null && simpleExp.isNotEmpty)) ...[
                     Container(
                       width: double.infinity,
                       padding: const EdgeInsets.all(10),
@@ -899,16 +904,18 @@ class _InteractiveLessonScreenState
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          Text(
-                            rule,
-                            style: AppTypography.mono(
-                              fontSize: 12,
-                              fontWeight: FontWeight.w700,
-                              color: c.brand,
+                          if (rule != null && rule.isNotEmpty)
+                            Text(
+                              rule,
+                              style: AppTypography.mono(
+                                fontSize: 12,
+                                fontWeight: FontWeight.w700,
+                                color: c.brand,
+                              ),
                             ),
-                          ),
                           if (structure != null && structure.isNotEmpty) ...[
-                            const SizedBox(height: 4),
+                            if (rule != null && rule.isNotEmpty)
+                              const SizedBox(height: 4),
                             Text(
                               structure,
                               style: AppTypography.mono(

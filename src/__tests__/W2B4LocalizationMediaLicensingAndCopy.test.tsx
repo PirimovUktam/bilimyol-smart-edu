@@ -58,6 +58,8 @@ describe('W2-B4 — Russian Localization, Media/SVG, CC BY 4.0 Attribution & Cop
     );
     const text = container.textContent ?? '';
     expect(text).toMatch(/Phase 2 Roadmap/i);
+    expect(text).toContain('B2C — Live MVP');
+    expect(text).toContain('B2B SaaS — Phase 2 Roadmap');
     expect(text).not.toContain('152 Web • 48 Mob Tests');
     expect(text).not.toContain('Vitest (152 Tests)');
     expect(text).not.toContain('Matematika va Ingliz tili fanlari to‘liq integratsiyalangan');
@@ -258,8 +260,20 @@ describe('W2-B4 — Russian Localization, Media/SVG, CC BY 4.0 Attribution & Cop
 
     const sharedCards = SEED_LESSONS['lesson_eng_a2_m1_directions'].steps.find((s) => s.flashcards)?.flashcards ?? [];
     expect(sharedCards.length).toBeGreaterThanOrEqual(3);
-    const { container } = render(<FlashcardDeck cards={sharedCards} />);
+    const { container, unmount: unmountShared } = render(<FlashcardDeck cards={sharedCards} />);
+    expect(container.textContent).not.toContain('Rasm → So‘z');
+    expect(container.textContent).not.toContain('Картинка → Слово');
     expect(container.textContent).not.toContain('Image → Word');
+    unmountShared();
+
+    const distinctCards = sharedCards.slice(0, 2).map((c, idx) => ({
+      ...c,
+      imageSrc: idx === 0
+        ? '/lesson-media/english/a1/a1-m1-morning-greeting.png'
+        : '/lesson-media/english/a1/a1-m2-school-classroom.png',
+    }));
+    const { container: distinctContainer } = render(<FlashcardDeck cards={distinctCards} />);
+    expect(distinctContainer.textContent).toContain('Rasm → So‘z');
   });
 
   it('FIX-P1-24: derived Math lessons render Illustrative Mathematics CC BY attribution in InteractiveLessonView', async () => {
@@ -291,6 +305,25 @@ describe('W2-B4 — Russian Localization, Media/SVG, CC BY 4.0 Attribution & Cop
       </AuthProvider>,
     );
     expect(container.textContent).toContain("I'm + Name");
+    expect(container.textContent).toContain("I'm [Name] / My name is [Name]");
+
+    // Verify RU word_match submission displays Russian rightRu without leaking Uzbek right
+    await usePreferences.getState().setLanguage('ru', false);
+    useLessonStore.getState().clearSession();
+    await useLessonStore.getState().loadLesson('lesson_eng_a1_m1_greetings');
+    const greetingsLesson = useLessonStore.getState().currentLesson!;
+    const wmIdx = greetingsLesson.steps.findIndex((s) => s.interactiveQuestion?.questionType === 'word_match');
+    expect(wmIdx).toBeGreaterThan(0);
+    useLessonStore.getState().goToStep(wmIdx);
+    const wmQ = greetingsLesson.steps[wmIdx].interactiveQuestion!;
+    const p0 = wmQ.matchPairs![0];
+    const p1 = wmQ.matchPairs![1];
+    const wmRes = await useLessonStore.getState().submitStructuredAnswer({
+      matchPairs: { [p0.id]: p1.id },
+    });
+    expect(wmRes?.isCorrect).toBe(false);
+    expect(wmRes?.selectedOption).toContain(p1.rightRu ?? '');
+    expect(wmRes?.selectedOption).not.toContain(p1.right);
 
     const a1Cards = SEED_LESSONS['lesson_eng_a1_m1_greetings'].steps.find((s) => s.flashcards)?.flashcards ?? [];
     for (const fc of a1Cards) {

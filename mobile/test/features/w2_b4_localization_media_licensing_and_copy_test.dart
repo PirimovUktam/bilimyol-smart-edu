@@ -4,8 +4,13 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:google_fonts/google_fonts.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
+import 'package:bilimyol_mobile/app/providers.dart';
+import 'package:bilimyol_mobile/core/audio/lesson_audio_controller.dart';
 import 'package:bilimyol_mobile/core/config/supabase_config.dart';
+import 'package:bilimyol_mobile/core/l10n/app_strings.dart';
 import 'package:bilimyol_mobile/core/theme/app_theme.dart';
 import 'package:bilimyol_mobile/data/datasources/courses_data.dart';
 import 'package:bilimyol_mobile/data/datasources/demo_ai_data.dart';
@@ -13,9 +18,12 @@ import 'package:bilimyol_mobile/data/datasources/lessons_data.dart';
 import 'package:bilimyol_mobile/data/datasources/questions_data.dart';
 import 'package:bilimyol_mobile/data/datasources/roadmaps_data.dart';
 import 'package:bilimyol_mobile/data/datasources/skills_data.dart';
+import 'package:bilimyol_mobile/data/repositories/in_memory_learner_repository.dart';
 import 'package:bilimyol_mobile/domain/entities/lesson_media.dart';
 import 'package:bilimyol_mobile/domain/entities/question.dart';
+import 'package:bilimyol_mobile/domain/usecases/submit_lesson_answer_use_case.dart';
 import 'package:bilimyol_mobile/features/lesson/flashcard_deck_widget.dart';
+import 'package:bilimyol_mobile/features/lesson/interactive_lesson_screen.dart';
 import 'package:bilimyol_mobile/features/lesson/lesson_media_widget.dart';
 
 File _resolveRepoFile(String relativePath) {
@@ -151,6 +159,72 @@ void main() {
       expect(demoAiResponsesData.containsKey('q_eng_lesson_interactive'), isFalse);
       expect(demoAiResponsesData.containsKey('q_it_py_01') || demoAiResponsesData.containsKey('q_lesson_it_starter_quiz'), isTrue);
       expect(SupabaseConfig.isDemoModeAllowed, isTrue);
+    });
+
+    test('FIX-P1-06: SubmitLessonAnswerUseCase wordMatch selectedOption localizes rightRu in Russian mode', () async {
+      final repo = InMemoryLearnerRepository();
+      final useCase = SubmitLessonAnswerUseCase(repo);
+      final greetings = seedLessons['lesson_eng_a1_m1_greetings']!;
+      final wmQ = greetings.steps
+          .map((s) => s.interactiveQuestion)
+          .whereType<Question>()
+          .firstWhere((q) => q.mode == QuestionMode.wordMatch);
+      final p0 = wmQ.matchPairs[0];
+      final p1 = wmQ.matchPairs[1];
+
+      final res = await useCase.execute(
+        question: wmQ,
+        selectedIndex: 0,
+        matchedPairs: {p0.id: p1.right},
+        lessonId: greetings.id,
+        uiLocale: 'ru',
+      );
+      expect(res.isCorrect, isFalse);
+      expect(res.selectedOption, contains(p1.rightRu ?? ''));
+      expect(res.selectedOption, isNot(contains(p1.right)));
+    });
+
+    testWidgets('FIX-P2-01: InteractiveLessonScreen exposes pedagogy17 grammar rule & structure beyond Step 1', (tester) async {
+      TestWidgetsFlutterBinding.ensureInitialized();
+      GoogleFonts.config.allowRuntimeFetching = false;
+      SharedPreferences.setMockInitialValues({});
+      final container = ProviderContainer(
+        overrides: [
+          lessonAudioControllerFactoryProvider.overrideWithValue(
+            () => FakeLessonAudioController(),
+          ),
+        ],
+      );
+      addTearDown(container.dispose);
+
+      await container.read(appSettingsProvider.notifier).setLocale('ru');
+      await container.read(learnerStateNotifierProvider.notifier).loadProfile();
+      await container.read(courseStateNotifierProvider.notifier).init();
+      await container.read(courseStateNotifierProvider.notifier).selectCourse('course_eng_01');
+      await container.read(lessonSessionNotifierProvider.notifier).startLesson('lesson_eng_starter');
+      await container.read(lessonSessionNotifierProvider.notifier).nextStep(uiLocale: 'ru');
+
+      await tester.pumpWidget(
+        UncontrolledProviderScope(
+          container: container,
+          child: MaterialApp(
+            locale: const Locale('ru'),
+            localizationsDelegates: AppStrings.localizationsDelegates,
+            supportedLocales: AppStrings.supportedLocales,
+            theme: AppTheme.lightTheme,
+            home: const InteractiveLessonScreen(),
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+
+      final panelTitle = find.text('Грамматическая памятка, произношение и цель урока');
+      expect(panelTitle, findsOneWidget);
+      await tester.ensureVisible(panelTitle);
+      await tester.tap(panelTitle);
+      await tester.pumpAndSettle();
+      expect(find.text("I'm + Name / My name is + Name"), findsOneWidget);
+      expect(find.text("I'm [Name] / My name is [Name]"), findsOneWidget);
     });
   });
 }

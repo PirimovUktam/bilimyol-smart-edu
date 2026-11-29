@@ -1328,7 +1328,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
               Monetizatsiya va Unit Economics
             </h2>
             <p className="text-slate-300 text-sm sm:text-base mt-3">
-              Freemium → Premium obuna. To‘lovchi: o‘quvchi va oilalar (B2C) hamda maktablar (B2B SaaS).
+              Freemium → Premium obuna. To‘lovchi: o‘quvchi va oilalar (B2C — Live MVP) hamda maktablar (B2B SaaS — Phase 2 Roadmap).
             </p>
           </motion.div>
 

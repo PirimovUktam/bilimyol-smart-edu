@@ -97,7 +97,11 @@ class SubmitLessonAnswerUseCase {
                 .where((p) => p.id == e.key)
                 .map((p) => p.left)
                 .firstOrNull ?? e.key;
-            return '$left → ${e.value}';
+            final localizedRight = question.matchPairs
+                .where((p) => p.right == e.value || p.id == e.value)
+                .map((p) => p.localizedRight(uiLocale))
+                .firstOrNull ?? e.value;
+            return '$left → $localizedRight';
           })
           .join(', ');
       final isLocallyCorrect = question.isWordMatchCorrect(pairs);

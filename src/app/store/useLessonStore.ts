@@ -851,12 +851,17 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     const serializedAnswer = qType === 'word_match'
       ? JSON.stringify(resolvedMatchPairs ?? {})
       : JSON.stringify(payload.orderedTokens ?? []);
+    const language = usePreferences.getState().language;
     const displayAnswer = qType === 'word_match'
       ? Object.entries(payload.matchPairs ?? {})
           .map(([leftId, rightVal]) => {
             const pair = question.matchPairs?.find((p) => p.id === leftId);
             const rightPair = question.matchPairs?.find((p) => p.id === rightVal);
-            return `${pair?.left ?? leftId} -> ${rightPair?.right ?? rightVal}`;
+            const localizedRight =
+              language === 'ru' && rightPair?.rightRu
+                ? rightPair.rightRu
+                : (rightPair?.right ?? rightVal);
+            return `${pair?.left ?? leftId} -> ${localizedRight}`;
           })
           .join(', ')
       : (payload.orderedTokens ?? []).join(' ');
@@ -900,7 +905,6 @@ export const useLessonStore = create<LessonState>((set, get) => ({
         matchedPairs: payload.matchPairs,
         orderedTokens: payload.orderedTokens,
       });
-      const language = usePreferences.getState().language;
       let result: LessonAnswerResult;
       if (pending.status === 'graded' && pending.cachedLessonResult) {
         result = pending.cachedLessonResult;

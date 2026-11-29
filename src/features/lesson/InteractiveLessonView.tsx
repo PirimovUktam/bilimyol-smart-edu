@@ -820,16 +820,25 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                       {language === 'ru' ? pedagogyObjective.ru : pedagogyObjective.uz}
                     </p>
                   )}
-                  {pedagogyGrammar?.rule && (
+                  {(pedagogyGrammar?.rule ||
+                    pedagogyGrammar?.structure ||
+                    (language === 'ru'
+                      ? pedagogyGrammar?.simpleExplanationRu
+                      : pedagogyGrammar?.simpleExplanationUz)) && (
                     <div className="rounded-xl border border-brand/20 bg-paper p-3 space-y-1">
-                      <p className="font-mono text-xs font-bold text-brand-dark">{pedagogyGrammar.rule}</p>
+                      {pedagogyGrammar?.rule && (
+                        <p className="font-mono text-xs font-bold text-brand-dark">{pedagogyGrammar.rule}</p>
+                      )}
+                      {pedagogyGrammar?.structure && (
+                        <p className="font-mono text-[11px] font-semibold text-ink">{pedagogyGrammar.structure}</p>
+                      )}
                       {(language === 'ru'
-                        ? pedagogyGrammar.simpleExplanationRu
-                        : pedagogyGrammar.simpleExplanationUz) && (
+                        ? pedagogyGrammar?.simpleExplanationRu
+                        : pedagogyGrammar?.simpleExplanationUz) && (
                         <p className="text-xs text-slatefine">
                           {language === 'ru'
-                            ? pedagogyGrammar.simpleExplanationRu
-                            : pedagogyGrammar.simpleExplanationUz}
+                            ? pedagogyGrammar?.simpleExplanationRu
+                            : pedagogyGrammar?.simpleExplanationUz}
                         </p>
                       )}
                     </div>
