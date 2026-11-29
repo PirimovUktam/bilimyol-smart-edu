@@ -338,6 +338,12 @@
             "Walk past the post office — Pochta yonidan o‘ting",
             "Turn right at the pharmacy — Dorixonada o‘ngga buriling",
             "Across from the park — Bog‘ning qarama-qarshi tomonida"
+          ],
+          "highlightNotesRu": [
+            "Go straight along Navoi Street — Идите прямо по улице Навои",
+            "Walk past the post office — Пройдите мимо почты",
+            "Turn right at the pharmacy — Поверните направо у аптеки",
+            "Across from the park — Напротив парка"
           ]
         },
         {
@@ -361,8 +367,10 @@
             "posterAlt": "Ko‘chalar kesishmasi, bino belgilari va punktir yo‘nalish chizig‘i ko‘rsatilgan shahar xaritasi",
             "posterAltUz": "Ko‘chalar kesishmasi, bino belgilari va punktir yo‘nalish chizig‘i ko‘rsatilgan shahar xaritasi",
             "posterAltRu": "Городская карта с перекрёстками, значками зданий и пунктирным маршрутом",
-            "durationSeconds": 20.2,
-            "reviewStatus": "approved"
+            "durationSeconds": 16.278,
+            "reviewStatus": "approved",
+            "provenance": "edge-tts-neural-bre-ame",
+            "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
           }
         },
         {
@@ -528,7 +536,13 @@
             "explanation": "Kamola «walk past the post office, and turn right at the pharmacy. The metro entrance is across from the park» deb aniq tushuntirdi.",
             "explanationRu": "Камола чётко сказала: пройти мимо почты, повернуть направо у аптеки, вход в метро напротив парка.",
             "wrongFeedback": "Audioda sayyoh qaysi bino yonida burilishi va metro kirish joyi nimaning qarshisida ekanini diqqat bilan qayta tinglang.",
-            "wrongFeedbackRu": "Переслушайте в аудио, у какого здания нужно повернуть направо и напротив чего находится вход в метро."
+            "wrongFeedbackRu": "Переслушайте в аудио, у какого здания нужно повернуть направо и напротив чего находится вход в метро.",
+            "optionsRu": [
+              "Поворачивает направо у аптеки, метро находится напротив парка",
+              "Поворачивает налево после книжного магазина, метро рядом с почтой",
+              "Поворачивает направо у почты, метро позади книжного магазина",
+              "Идёт прямо через парк, автобусная остановка внутри метро"
+            ]
           }
         },
         {
@@ -743,8 +757,10 @@
             "posterAlt": "Shahar ko‘chalari, bekat belgisi va piyoda yo‘laklari chizilgan xarita",
             "posterAltUz": "Shahar ko‘chalari, bekat belgisi va piyoda yo‘laklari chizilgan xarita",
             "posterAltRu": "Городские улицы, значок транспорта и пешеходные переходы на карте",
-            "durationSeconds": 19.018,
-            "reviewStatus": "approved"
+            "durationSeconds": 14.051,
+            "reviewStatus": "approved",
+            "provenance": "edge-tts-neural-bre-ame",
+            "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
           }
         },
         {
@@ -810,28 +826,32 @@
         "questionType": "word_match",
         "evaluationMode": "deterministic",
         "text": "Transport va yo‘l ko‘rsatish iboralarini o‘zbekcha ma’nosi bilan juftlang:",
-        "textRu": "Соедините фразы о транспорте и маршруте с их узбекским переводом:",
+        "textRu": "Соедините фразы о транспорте и маршруте с их переводом:",
         "options": [],
         "matchPairs": [
           {
             "id": "pair_a2_u1_1",
             "left": "get off",
-            "right": "tushmoq"
+            "right": "tushmoq",
+            "rightRu": "выходить (из транспорта)"
           },
           {
             "id": "pair_a2_u1_2",
             "left": "turn right",
-            "right": "o‘ngga burilmoq"
+            "right": "o‘ngga burilmoq",
+            "rightRu": "повернуть направо"
           },
           {
             "id": "pair_a2_u1_3",
             "left": "go past",
-            "right": "yonidan o‘tmoq"
+            "right": "yonidan o‘tmoq",
+            "rightRu": "пройти мимо"
           },
           {
             "id": "pair_a2_u1_4",
             "left": "corner cafe",
-            "right": "burchakdagi kafe"
+            "right": "burchakdagi kafe",
+            "rightRu": "кафе на углу"
           }
         ],
         "explanation": "«get off» — tushmoq, «turn right» — o‘ngga burilmoq, «go past» — yonidan o‘tmoq, «corner cafe» — burchakdagi kafe.",
@@ -876,7 +896,13 @@
         "explanation": "Matndagi «across from the fountain» iborasi favvoraning qarama-qarshi tomonini bildiradi.",
         "explanationRu": "Фраза «across from the fountain» означает прямо напротив фонтана.",
         "wrongFeedback": "Matndagi favvora atrofidagi harakat yo‘nalishi va metro zinapoyasi joylashuvini qayta o‘qing.",
-        "wrongFeedbackRu": "Перечитайте в тексте ориентир у фонтана и точное расположение входа в метро."
+        "wrongFeedbackRu": "Перечитайте в тексте ориентир у фонтана и точное расположение входа в метро.",
+        "optionsRu": [
+          "Напротив фонтана",
+          "Внутри библиотеки, перед левым поворотом",
+          "Справа от проспекта Мустакиллик",
+          "В пяти минутах позади фонтана"
+        ]
       }
     },
     {
@@ -1009,6 +1035,12 @@
             "How many shirts? — Nechta ko‘ylak?",
             "cheaper than ... — ...dan arzonroq",
             "more comfortable than ... — ...dan qulayroq"
+          ],
+          "highlightNotesRu": [
+            "How much does it cost? — Сколько это стоит?",
+            "How many shirts? — Сколько рубашек?",
+            "cheaper than ... — дешевле, чем ...",
+            "more comfortable than ... — более удобный, чем ..."
           ]
         },
         {
@@ -1030,7 +1062,8 @@
             "alt": "Kiyim ilgichida uzun yashil palto va yulduzcha belgili ko‘k kurtka, peshtaxtada esa sumka, tangalar va chek qog‘ozi",
             "altUz": "Kiyim ilgichida uzun yashil palto va yulduzcha belgili ko‘k kurtka, peshtaxtada esa sumka, tangalar va chek qog‘ozi",
             "altRu": "На вешалке длинное зелёное пальто и синяя куртка со значком звезды, на прилавке пакет, монеты и бумажная лента",
-            "reviewStatus": "approved"
+            "reviewStatus": "approved",
+            "provenance": "local-svg-playwright-chromium"
           }
         },
         {
@@ -1049,13 +1082,15 @@
             "title": "Kiyim do‘konida narx va chegirma suhbati",
             "titleUz": "Kiyim do‘konida narx va chegirma suhbati",
             "titleRu": "Диалог в магазине одежды о цене и скидке",
-            "transcript": "Customer: Excuse me, how much is the green winter coat?\nCashier: The green coat is eighty dollars. The blue jacket is cheaper today — with our twenty percent student discount, it is only forty-eight dollars.\nCustomer: Forty-eight dollars? That is much better! I'll take the blue jacket, please. May I have a receipt?\nCashier: Of course! Here is your receipt and bag.",
+            "transcript": "Customer: Excuse me, how much is the green winter coat?\nCashier: The green coat is eighty dollars. The blue jacket is cheaper today, with our twenty percent student discount, it is only forty-eight dollars.\nCustomer: Forty-eight dollars? That is much better! I'll take the blue jacket, please. May I have a receipt?\nCashier: Of course! Here is your receipt and bag.",
             "posterImage": "/lesson-media/english/a2/a2-m2-shop-comparison.png",
             "posterAlt": "Do‘konda ikki xil kurtka, xarid sumkasi va kassa peshtaxtasi tasviri",
             "posterAltUz": "Do‘konda ikki xil kurtka, xarid sumkasi va kassa peshtaxtasi tasviri",
             "posterAltRu": "Две разные куртки на вешалке, пакет и кассовый прилавок в магазине",
-            "durationSeconds": 24.237,
-            "reviewStatus": "approved"
+            "durationSeconds": 18.099,
+            "reviewStatus": "approved",
+            "provenance": "edge-tts-neural-bre-ame",
+            "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
           }
         },
         {
@@ -1104,12 +1139,12 @@
               "ipaAmE": "/rɪˈsiːt/",
               "cefrLevel": "A2",
               "example": "Please keep your receipt after paying at the desk.",
-              "exampleUz": "Kassada to‘lagandan keyin qog‘oz hujjatni saqlab qo‘ying.",
-              "exampleRu": "Пожалуйста, сохраните бумажный документ после оплаты на кассе.",
+              "exampleUz": "Kassada to‘lagandan keyin xarid chekini saqlab qo‘ying.",
+              "exampleRu": "Пожалуйста, сохраните чек после оплаты на кассе.",
               "audioSrc": "/lesson-media/english/a2/a2-m2-receipt.wav",
               "imageSrc": "/lesson-media/english/a2/a2-m2-shop-comparison.png",
-              "alt": "Do‘kon peshtaxtasida qog‘oz lentali hujjat, yashil paket va tangalar",
-              "altRu": "На прилавке магазина длинный бумажный бланк с волнистым краем, пакет и монеты",
+              "alt": "Do‘kon peshtaxtasida to‘lqinsimon chetli qog‘oz kvitansiya lentasi, yashil paket va tangalar",
+              "altRu": "На прилавке магазина длинная бумажная квитанция с волнистым краем, пакет и монеты",
               "srsDefaults": {
                 "initialBucket": 0,
                 "intervalsDays": [
@@ -1202,22 +1237,26 @@
               {
                 "id": "pair_a2_m2_1",
                 "left": "discount",
-                "right": "chegirma"
+                "right": "chegirma",
+                "rightRu": "скидка"
               },
               {
                 "id": "pair_a2_m2_2",
                 "left": "receipt",
-                "right": "xarid cheki"
+                "right": "xarid cheki",
+                "rightRu": "чек оплаты"
               },
               {
                 "id": "pair_a2_m2_3",
                 "left": "cheaper",
-                "right": "arzonroq"
+                "right": "arzonroq",
+                "rightRu": "дешевле"
               },
               {
                 "id": "pair_a2_m2_4",
                 "left": "more expensive",
-                "right": "qimmatroq"
+                "right": "qimmatroq",
+                "rightRu": "дороже"
               }
             ],
             "explanation": "«cheaper» (arzonroq) va «more expensive» (qimmatroq) juftliklari qiyosiy sifatlarning ikki qolipini ko‘rsatadi.",
@@ -1456,7 +1495,13 @@
             "explanation": "Family Bundle narxi 7 dollar, talaba kartasi esa 1 dollar chegirma beradi: 7 - 1 = 6 dollar.",
             "explanationRu": "Набор стоит 7 долларов, а по студенческой карте действует скидка 1 доллар: итого 6 долларов.",
             "wrongFeedback": "«7 dollars total» va «1 dollar off» shartlarini birga hisoblang.",
-            "wrongFeedbackRu": "Сверьте общую стоимость набора («7 dollars total») и размер скидки («1 dollar off»)."
+            "wrongFeedbackRu": "Сверьте общую стоимость набора («7 dollars total») и размер скидки («1 dollar off»).",
+            "optionsRu": [
+              "Заплатит 6 долларов, так как по студенческой карте действует скидка 1 доллар",
+              "Заплатит 7 долларов, так как скидка действует только на одну бутылку сока",
+              "Заплатит 5 долларов, так как каждая бутылка сока за полцены",
+              "Заплатит 8 долларов, так как апельсины считаются отдельно"
+            ]
           }
         }
       ],
@@ -1679,7 +1724,8 @@
             "alt": "Ikki bo‘lakli rasm: chapda ustunli muzey va fotoapparat, o‘ngda ikki katagi ajratilgan taqvim, strelkali soat va chipta",
             "altUz": "Ikki bo‘lakli rasm: chapda ustunli muzey va fotoapparat, o‘ngda ikki katagi ajratilgan taqvim, strelkali soat va chipta",
             "altRu": "Иллюстрация из двух панелей: слева музей и фотоаппарат, справа настенный календарь с двумя выделенными клетками, часы и билет",
-            "reviewStatus": "approved"
+            "reviewStatus": "approved",
+            "provenance": "local-svg-playwright-chromium"
           }
         },
         {
@@ -1703,8 +1749,10 @@
             "posterAlt": "Chapda ustunli bino va fotoapparat, o‘ngda kalendar va chipta tasvirlangan",
             "posterAltUz": "Chapda ustunli bino va fotoapparat, o‘ngda kalendar va chipta tasvirlangan",
             "posterAltRu": "Слева здание с колоннами и камера, справа настенный календарь и билет",
-            "durationSeconds": 20.962,
-            "reviewStatus": "approved"
+            "durationSeconds": 18.047,
+            "reviewStatus": "approved",
+            "provenance": "edge-tts-neural-bre-ame",
+            "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
           }
         },
         {
@@ -2343,6 +2391,12 @@
             "after the class — darsdan keyin",
             "then meet at Gate 2 — so‘ng 2-darvozada uchrashing",
             "We have to arrive early / Can you call me?"
+          ],
+          "highlightNotesRu": [
+            "before 16:00 — до 16:00",
+            "after the class — после занятия",
+            "then meet at Gate 2 — затем встретьтесь у входа 2",
+            "We have to arrive early / Can you call me? — Нам нужно прийти заранее / Можете позвонить мне?"
           ]
         },
         {
@@ -2364,7 +2418,8 @@
             "alt": "Vokzal soyaboni ostida turgan poyezd, osma strelkali soat va ekranda rangli yozishma pufakchalari ko‘ringan smartfon",
             "altUz": "Vokzal soyaboni ostida turgan poyezd, osma strelkali soat va ekranda rangli yozishma pufakchalari ko‘ringan smartfon",
             "altRu": "Поезд под навесом вокзала, подвесные стрелочные часы и смартфон с цветными окнами сообщений",
-            "reviewStatus": "approved"
+            "reviewStatus": "approved",
+            "provenance": "local-svg-playwright-chromium"
           }
         },
         {
@@ -2387,7 +2442,7 @@
               "cefrLevel": "A2",
               "example": "The train to Samarkand is delayed by thirty minutes.",
               "exampleUz": "Samarqand poyezdi o‘ttiz daqiqaga ortga surildi.",
-              "exampleRu": "Поезд в Самарканд отложен на тридцать минут.",
+              "exampleRu": "Поезд в Самарканд задержан на тридцать минут.",
               "audioSrc": "/lesson-media/english/a2/a2-m4-delayed.wav",
               "imageSrc": "/lesson-media/english/a2/a2-m4-station-message.png",
               "alt": "Smartfon ekranida sariq undov belgisi tushirilgan ogohlantirish qutisi",
@@ -2413,8 +2468,8 @@
               "ipaAmE": "/ˈplætfɔːrm/",
               "cefrLevel": "A2",
               "example": "Our train leaves from Platform 5 at two thirty.",
-              "exampleUz": "Bizning poyezd soat ikkiyu o‘ttizda beshinchi yo‘lakdan jo‘naydi.",
-              "exampleRu": "Наш поезд отправляется с пятого пути в два тридцать.",
+              "exampleUz": "Bizning poyezd soat ikkiyu o‘ttizda beshinchi platformadan jo‘naydi.",
+              "exampleRu": "Наш поезд отправляется с пятой платформы в два тридцать.",
               "audioSrc": "/lesson-media/english/a2/a2-m4-platform.wav",
               "imageSrc": "/lesson-media/english/a2/a2-m4-station-message.png",
               "alt": "Ko‘k soyabon ostidagi poyezd vagonlari va sariq xavfsizlik chizig‘i",
@@ -2531,7 +2586,13 @@
             "explanation": "Yangi joy — Room 24, boshlanish vaqti — 15:30, «five minutes before 15:30» esa 15:25 ni bildiradi.",
             "explanationRu": "Новое место — Room 24, начало в 15:30, а прийти нужно за 5 минут до начала (к 15:25).",
             "wrongFeedback": "«will not meet», «Room 24» va «five minutes before 15:30» dalillarini tekshiring.",
-            "wrongFeedbackRu": "Сверьте в тексте «will not meet», «Room 24» и «five minutes before 15:30»."
+            "wrongFeedbackRu": "Сверьте в тексте «will not meet», «Room 24» и «five minutes before 15:30».",
+            "optionsRu": [
+              "Должны прийти к 15:25 в кабинет 24, так как собрание начинается в 15:30",
+              "Соберутся в 15:00 в кабинете 12, затем перейдут в кабинет 24",
+              "Из-за ремонта сегодняшнее занятие клуба отменено",
+              "Могут прийти в 15:35 в кабинет 24"
+            ]
           }
         },
         {
@@ -2734,8 +2795,10 @@
             "posterAlt": "Poyezd perroni, osma devor soati va ekranda xabar pufakchalari ko‘rsatilgan telefon",
             "posterAltUz": "Poyezd perroni, osma devor soati va ekranda xabar pufakchalari ko‘rsatilgan telefon",
             "posterAltRu": "Железнодорожный перрон, подвесные часы и смартфон с пузырями сообщений",
-            "durationSeconds": 22.019,
-            "reviewStatus": "approved"
+            "durationSeconds": 19.31,
+            "reviewStatus": "approved",
+            "provenance": "edge-tts-neural-bre-ame",
+            "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
           }
         },
         {
@@ -2782,7 +2845,13 @@
             "explanation": "E’londa «depart from Platform five at half past two in the afternoon» (5-platforma, kunduzi 14:30) deyildi.",
             "explanationRu": "В объявлении указано: «Platform five at half past two in the afternoon» (5-я платформа, 14:30).",
             "wrongFeedback": "Audiodagi poyezd jo‘naydigan platforma raqami, soat va kunning qaysi qismi (kunduzi/kechasi) aytilganini qayta tinglang.",
-            "wrongFeedbackRu": "Переслушайте в аудио номер платформы, точное время отправления и указание времени суток."
+            "wrongFeedbackRu": "Переслушайте в аудио номер платформы, точное время отправления и указание времени суток.",
+            "optionsRu": [
+              "Отправляется с 5-й платформы в 14:30",
+              "Отправляется со 2-й платформы в 14:00",
+              "Отправляется с 5-й платформы в 02:30 ночи",
+              "Отправляется со 2-й платформы в 14:30"
+            ]
           }
         },
         {
@@ -2830,7 +2899,13 @@
             "explanation": "Kattalar chiptasi 40,000 so‘m; talabalar shanba kuni 15:00 dan keyin yarim narx (20,000 so‘m) to‘laydi.",
             "explanationRu": "Взрослый билет — 40,000 сумов; студенты по субботам после 15:00 платят половину цены (20,000).",
             "wrongFeedback": "«half price after 15:00 on Saturday and Sunday» shartini chipta narxi (40,000) bilan solishtiring.",
-            "wrongFeedbackRu": "Соотнесите полную цену (40,000) и условие «half price after 15:00»."
+            "wrongFeedbackRu": "Соотнесите полную цену (40,000) и условие «half price after 15:00».",
+            "optionsRu": [
+              "Заплатит 20 000 сумов (после 15:00 полцены)",
+              "Вход бесплатный, так как все студенты проходят бесплатно",
+              "Заплатит 40 000 сумов, так как скидка действует только в воскресенье",
+              "Заплатит 12 000 сумов, так как есть молодёжная скидка"
+            ]
           }
         },
         {
@@ -2982,7 +3057,13 @@
         "explanation": "Matndagi «Gate B across from the City Hotel at 07:45» ma’lumoti birinchi javobga to‘liq mos.",
         "explanationRu": "В тексте чётко указано: Gate B, напротив City Hotel, 07:45.",
         "wrongFeedback": "Matndagi darvoza harfi, mehmonxona qarshisidagi joylashuv va jo‘nash vaqtini qayta tekshiring.",
-        "wrongFeedbackRu": "Перепроверьте в тексте букву выхода, ориентир напротив отеля и время отправления."
+        "wrongFeedbackRu": "Перепроверьте в тексте букву выхода, ориентир напротив отеля и время отправления.",
+        "optionsRu": [
+          "Отправляется от выхода B напротив City Hotel в 07:45",
+          "Отправляется от выхода A позади City Hotel в 19:45",
+          "Отправляется с вокзала в 07:15",
+          "Отправляется от выхода B в 08:15 только без багажа"
+        ]
       }
     }
   ],

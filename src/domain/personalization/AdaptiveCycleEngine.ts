@@ -2,9 +2,9 @@ import { ADAPTIVE_THRESHOLDS } from '@/core/constants/adaptiveThresholds';
 import { DailyTimeCommitment, OnboardingGoal } from '@/core/types/common';
 import { Course } from '../entities/Course';
 import { LearnerProfile } from '../entities/LearnerProfile';
-import { LearningPath, LearningPathNode } from '../entities/LearningPathNode';
+import { LearningPath, LearningPathNode, getLocalizedNodeDescription, getLocalizedNodeTitle } from '../entities/LearningPathNode';
 import { DailyMicroTask, ExplainableFactor } from '../entities/Recommendation';
-import { Skill } from '../entities/Skill';
+import { Skill, getLocalizedSkillName } from '../entities/Skill';
 import { SkillScore } from '../entities/SkillScore';
 import { SkillScoringEngine } from './SkillScoringEngine';
 
@@ -59,6 +59,12 @@ export interface AdaptiveContextInput {
   skills: Skill[];
   skillScores: Record<string, SkillScore>;
   roadmap?: LearningPath | null;
+  locale?: 'uz' | 'ru';
+  language?: 'uz' | 'ru';
+}
+
+function resolveInputLanguage(input: AdaptiveContextInput): 'uz' | 'ru' {
+  return input.locale === 'ru' || input.language === 'ru' ? 'ru' : 'uz';
 }
 
 const GOAL_LABEL_UZ: Record<OnboardingGoal, string> = {
@@ -66,6 +72,22 @@ const GOAL_LABEL_UZ: Record<OnboardingGoal, string> = {
   exam_prep: 'Imtihon va testlarga tayyorgarlik',
   skills_boost: 'Amaliy ko‘nikmalarni kuchaytirish',
 };
+
+const GOAL_LABEL_RU: Record<OnboardingGoal, string> = {
+  mastery: 'Освоение базовых тем',
+  exam_prep: 'Подготовка к экзаменам',
+  skills_boost: 'Усиление практических навыков',
+};
+
+function getMasteryLabel(score: number, lang: 'uz' | 'ru'): string {
+  if (lang === 'ru') {
+    if (score >= 80) return 'Освоено';
+    if (score >= 70) return 'Уверенно';
+    if (score >= 50) return 'Развивается';
+    return 'Требует укрепления';
+  }
+  return SkillScoringEngine.getMasteryLabelUz(score);
+}
 
 function resolveCourseId(input: AdaptiveContextInput): string | undefined {
   return input.course?.id ?? input.roadmap?.courseId ?? input.profile?.selectedCourseId;
@@ -79,6 +101,7 @@ function resolveEffectiveContext(input: AdaptiveContextInput): {
   isMathPilot: boolean;
   mathObjectives: LearningPathNode[];
 } {
+  const lang: 'uz' | 'ru' = resolveInputLanguage(input);
   const courseId = resolveCourseId(input);
   const placementSkillScores: Record<string, SkillScore> = courseId
     ? (input.profile?.placementSkillScoresByCourse?.[courseId] ?? {})
@@ -99,9 +122,11 @@ function resolveEffectiveContext(input: AdaptiveContextInput): {
         mergedSkills.push({
           id: node.skillId,
           courseId: node.courseId,
-          name: node.title,
+          name: getLocalizedNodeTitle(node, lang),
+          nameRu: node.titleRu,
           code: node.skillId.toUpperCase(),
-          description: node.description ?? '',
+          description: getLocalizedNodeDescription(node, lang),
+          descriptionRu: node.descriptionRu,
           order: node.order,
           iconName: 'calculator',
         });
@@ -262,6 +287,8 @@ function hasSkillCompletedReinforcement(
  */
 export class AdaptiveCycleEngine {
   public static evaluateCycle(input: AdaptiveContextInput): AdaptiveCycleSnapshot {
+    const lang: 'uz' | 'ru' = resolveInputLanguage(input);
+    const isRu = lang === 'ru';
     const { course, profile, roadmap } = input;
     const {
       courseId,
@@ -296,6 +323,8 @@ export class AdaptiveCycleEngine {
     const strongScores = scoreValues.filter((s) => s.score >= ADAPTIVE_THRESHOLDS.STANDARD_MIN);
     const { skill: weakestSkill, scoreObj: weakestScoreObj } = findWeakestSkill(skills, skillScores);
     const activeNode = resolveActiveNode(roadmap);
+    const activeNodeTitle = activeNode ? getLocalizedNodeTitle(activeNode, lang) : null;
+    const weakestSkillTitle = weakestSkill ? getLocalizedSkillName(weakestSkill, lang) : null;
 
     const hasPilotRemediation = mathObjectives.some(
       (n) =>
@@ -353,6 +382,8 @@ export class AdaptiveCycleEngine {
         ? Math.round((100 * completedNodesCount) / mathObjectives.length)
         : 0;
 
+    const doneTasks = Math.max(completedLessonsCount, completedNodesCount) + completedReinforcementsCount;
+
     const steps: AdaptiveStepState[] = [
       {
         step: 1,
@@ -360,9 +391,15 @@ export class AdaptiveCycleEngine {
         key: 'diagnostic',
         status: stepStatus(1, hasDiagnostics || hasPracticeActivity),
         metricLabel: hasDiagnostics
-          ? `${scoreValues.length} ko‘nikma baholangan`
+          ? isRu
+            ? `Оценено навыков: ${scoreValues.length}`
+            : `${scoreValues.length} ko‘nikma baholangan`
           : hasCourseConfigured
-          ? 'Reja tanlangan'
+          ? isRu
+            ? 'План выбран'
+            : 'Reja tanlangan'
+          : isRu
+          ? 'Стартовая проверка'
           : 'Boshlang‘ich tekshiruv',
       },
       {
@@ -373,8 +410,14 @@ export class AdaptiveCycleEngine {
         metricLabel:
           hasDiagnostics || hasPracticeActivity
             ? weakScores.length > 0
-              ? `${weakScores.length} bo‘shliq · ${strongScores.length} kuchli`
+              ? isRu
+                ? `${weakScores.length} пробел · ${strongScores.length} сильных`
+                : `${weakScores.length} bo‘shliq · ${strongScores.length} kuchli`
+              : isRu
+              ? `Сильных тем: ${strongScores.length}`
               : `${strongScores.length} kuchli mavzu`
+            : isRu
+            ? 'Анализ пробелов'
             : 'Bo‘shliqlar tahlili',
       },
       {
@@ -382,7 +425,7 @@ export class AdaptiveCycleEngine {
         code: '03',
         key: 'path',
         status: stepStatus(3, hasPathSelected),
-        metricLabel: activeNode ? activeNode.title : 'Mos qadam tanlanadi',
+        metricLabel: activeNodeTitle ?? (isRu ? 'Подбор следующего шага' : 'Mos qadam tanlanadi'),
       },
       {
         step: 4,
@@ -390,8 +433,12 @@ export class AdaptiveCycleEngine {
         key: 'practice',
         status: stepStatus(4, hasPracticeActivity),
         metricLabel: needsReinforcement
-          ? `Mustahkamlash: ${weakestSkill?.name ?? activeNode?.title ?? 'zaif mavzu'}`
-          : `${Math.max(completedLessonsCount, completedNodesCount) + completedReinforcementsCount} mashq bajarilgan`,
+          ? isRu
+            ? `Закрепление: ${weakestSkillTitle ?? activeNodeTitle ?? 'слабая тема'}`
+            : `Mustahkamlash: ${weakestSkillTitle ?? activeNodeTitle ?? 'zaif mavzu'}`
+          : isRu
+          ? `Выполнено шагов: ${doneTasks}`
+          : `${doneTasks} mashq bajarilgan`,
       },
       {
         step: 5,
@@ -399,7 +446,11 @@ export class AdaptiveCycleEngine {
         key: 'progress',
         status: stepStatus(5, hasProgressMeasured),
         metricLabel: hasProgressMeasured
-          ? `${overall}% o‘zlashtirish`
+          ? isRu
+            ? `Освоение: ${overall}%`
+            : `${overall}% o‘zlashtirish`
+          : isRu
+          ? 'Повторная оценка'
           : 'Qayta o‘lchash',
       },
     ];
@@ -413,29 +464,42 @@ export class AdaptiveCycleEngine {
           weakestScoreObj.score <= ADAPTIVE_THRESHOLDS.TARGETED_PRACTICE_MAX
       );
 
+    const focusTopicLabel = weakestSkillTitle ?? activeNodeTitle ?? (isRu ? 'Тема' : 'Mavzu');
+    const nextTopicLabel = activeNodeTitle ?? (isRu ? 'следующая тема' : 'keyingi mavzu');
+
     const loopUpdateSummary =
       !hasDiagnostics && !hasPracticeActivity
-        ? 'Diagnostika yoki ilk dars natijasi profilga yozilishi bilan keyingi shaxsiy qadam avtomatik yangilanadi.'
+        ? isRu
+          ? 'Сразу после диагностики или первого урока следующий персональный шаг обновится автоматически.'
+          : 'Diagnostika yoki ilk dars natijasi profilga yozilishi bilan keyingi shaxsiy qadam avtomatik yangilanadi.'
         : needsReinforcement && (weakestSkill || activeNode)
-        ? `"${weakestSkill?.name ?? activeNode?.title ?? 'Mavzu'}" mavzusida ${weakestScoreObj?.score ?? 0}% ko‘rsatkich qayd etildi — shu sababli keyingi qadam sifatida mustahkamlash mashqi tanlandi.`
-        : hasTargetedPractice && weakestSkill
-        ? `"${weakestSkill.name}" mavzusi ${weakestScoreObj?.score ?? 0}% (50–69%) darajada — 70%+ mustahkam natija uchun maqsadli mashq tavsiya qilindi.`
-        : `So‘nggi natijalar asosida umumiy o‘zlashtirish ${overall}% ga yetdi va navbatdagi bosqich "${activeNode?.title ?? 'keyingi mavzu'}" ochildi.`;
+        ? isRu
+          ? `По теме «${focusTopicLabel}» зафиксирован результат ${weakestScoreObj?.score ?? 0}% — следующим шагом выбрано упражнение на закрепление.`
+          : `"${focusTopicLabel}" mavzusida ${weakestScoreObj?.score ?? 0}% ko‘rsatkich qayd etildi — shu sababli keyingi qadam sifatida mustahkamlash mashqi tanlandi.`
+        : hasTargetedPractice && weakestSkillTitle
+        ? isRu
+          ? `Тема «${weakestSkillTitle}» на уровне ${weakestScoreObj?.score ?? 0}% (50–69%) — рекомендована целевая практика для выхода на 70%+.`
+          : `"${weakestSkillTitle}" mavzusi ${weakestScoreObj?.score ?? 0}% (50–69%) darajada — 70%+ mustahkam natija uchun maqsadli mashq tavsiya qilindi.`
+        : isRu
+        ? `По итогам практики общее освоение достигло ${overall}%, открыт этап «${nextTopicLabel}».`
+        : `So‘nggi natijalar asosida umumiy o‘zlashtirish ${overall}% ga yetdi va navbatdagi bosqich "${nextTopicLabel}" ochildi.`;
 
     return {
       activeStep,
       steps,
       loopUpdateSummary,
-      weakestSkillName: weakestSkill?.name ?? null,
+      weakestSkillName: weakestSkillTitle,
       weakestScore: weakestScoreObj?.score ?? null,
       strongSkillsCount: strongScores.length,
       weakSkillsCount: weakScores.length,
       needsReinforcement,
-      activeNodeTitle: activeNode?.title ?? null,
+      activeNodeTitle,
     };
   }
 
   public static buildExplainableFactors(input: AdaptiveContextInput): ExplainableFactor[] {
+    const lang: 'uz' | 'ru' = resolveInputLanguage(input);
+    const isRu = lang === 'ru';
     const { course, profile, roadmap } = input;
     const { skills, skillScores, mathObjectives, isMathPilot } = resolveEffectiveContext(input);
     const scoreValues = Object.values(skillScores);
@@ -447,6 +511,7 @@ export class AdaptiveCycleEngine {
         ? Math.round((100 * completedNodesCount) / mathObjectives.length)
         : 0;
     const { skill: weakestSkill, scoreObj: weakestScoreObj } = findWeakestSkill(skills, skillScores);
+    const weakestSkillTitle = weakestSkill ? getLocalizedSkillName(weakestSkill, lang) : null;
     const goal = profile?.goal ?? 'mastery';
     const dailyMinutes = profile?.dailyMinutes ?? 15;
     const completedLessons = course
@@ -455,12 +520,19 @@ export class AdaptiveCycleEngine {
     const completedCount = Math.max(completedLessons, completedNodesCount);
     const streakDays = profile?.streakDays ?? 0;
     const activeNode = resolveActiveNode(roadmap);
+    const activeNodeTitle = activeNode ? getLocalizedNodeTitle(activeNode, lang) : null;
 
     const speedLabel =
       completedCount >= 4 || streakDays >= 5
-        ? 'Yuqori sur’at'
+        ? isRu
+          ? 'Высокий темп'
+          : 'Yuqori sur’at'
         : completedCount >= 1
-        ? 'Barqaror ritm'
+        ? isRu
+          ? 'Стабильный ритм'
+          : 'Barqaror ritm'
+        : isRu
+        ? 'Стартовый темп'
         : 'Boshlang‘ich temp';
 
     const weakCount = scoreValues.filter(
@@ -471,83 +543,127 @@ export class AdaptiveCycleEngine {
         s.score >= ADAPTIVE_THRESHOLDS.TARGETED_PRACTICE_MIN &&
         s.score <= ADAPTIVE_THRESHOLDS.TARGETED_PRACTICE_MAX
     ).length;
+    const focusTopicLabel = weakestSkillTitle ?? activeNodeTitle ?? (isRu ? 'Тема' : 'Mavzu');
 
     return [
       {
         key: 'goal',
-        label: 'Maqsad',
-        value: GOAL_LABEL_UZ[goal],
+        label: isRu ? 'Цель' : 'Maqsad',
+        value: isRu ? GOAL_LABEL_RU[goal] : GOAL_LABEL_UZ[goal],
         impact:
           goal === 'exam_prep'
-            ? 'Nazorat bosqichlari va eng zaif mavzular birinchi o‘ringa qo‘yiladi.'
+            ? isRu
+              ? 'Приоритет отдан контрольным точкам и самым слабым темам.'
+              : 'Nazorat bosqichlari va eng zaif mavzular birinchi o‘ringa qo‘yiladi.'
             : goal === 'skills_boost'
-            ? 'Amaliy mashqlar va interaktiv topshiriqlar ulushi oshiriladi.'
+            ? isRu
+              ? 'Увеличена доля практических и интерактивных заданий.'
+              : 'Amaliy mashqlar va interaktiv topshiriqlar ulushi oshiriladi.'
+            : isRu
+            ? 'Последовательное и прочное освоение базовых тем.'
             : 'Tayanch tushunchalar ketma-ket va mustahkam o‘zlashtiriladi.',
       },
       {
         key: 'skill_profile',
-        label: 'Ko‘nikmalar profili',
-        value: weakestSkill
-          ? `Fokus: ${weakestSkill.name}`
+        label: isRu ? 'Профиль навыков' : 'Ko‘nikmalar profili',
+        value: weakestSkillTitle
+          ? isRu
+            ? `Фокус: ${weakestSkillTitle}`
+            : `Fokus: ${weakestSkillTitle}`
+          : isRu
+          ? `Базовых навыков: ${skills.length}`
           : `${skills.length} ta tayanch ko‘nikma`,
         impact: weakestSkill
-          ? `Eng past ko‘rsatkich (${weakestScoreObj?.score ?? 0}%) shu mavzuda aniqlangani uchun ustuvor etib belgilandi.`
+          ? isRu
+            ? `Выбран приоритетом из-за наименьшего балла (${weakestScoreObj?.score ?? 0}%).`
+            : `Eng past ko‘rsatkich (${weakestScoreObj?.score ?? 0}%) shu mavzuda aniqlangani uchun ustuvor etib belgilandi.`
+          : isRu
+          ? 'Карта сильных и слабых сторон строится после диагностики.'
           : 'Diagnostikadan so‘ng kuchli va zaif mavzular xaritasi shakllanadi.',
       },
       {
         key: 'knowledge_level',
-        label: 'Bilim darajasi',
+        label: isRu ? 'Уровень знаний' : 'Bilim darajasi',
         value:
           scoreValues.length > 0
-            ? `${overall}% (${SkillScoringEngine.getMasteryLabelUz(overall)})`
+            ? `${overall}% (${getMasteryLabel(overall, lang)})`
+            : isRu
+            ? 'Ожидается диагностика'
             : 'Boshlang‘ich baholash kutilmoqda',
         impact:
           scoreValues.length > 0 && overall < 50
-            ? 'Murakkab bosqichga o‘tishdan oldin asosiy bo‘shliqni yopish tavsiya qilinadi.'
+            ? isRu
+              ? 'Рекомендуется закрыть базовый пробел перед переходом дальше.'
+              : 'Murakkab bosqichga o‘tishdan oldin asosiy bo‘shliqni yopish tavsiya qilinadi.'
+            : isRu
+            ? 'Подобрано задание подходящей сложности для следующего шага.'
             : 'Keyingi bosqichga chiqish uchun mos qiyinlikdagi topshiriq tanlandi.',
       },
       {
         key: 'error_pattern',
-        label: 'Xatolar va bo‘shliq',
+        label: isRu ? 'Ошибки и пробелы' : 'Xatolar va bo‘shliq',
         value:
           weakCount > 0
-            ? `${weakCount} ta bo‘shliq (<50%)`
+            ? isRu
+              ? `Пробелов (<50%): ${weakCount}`
+              : `${weakCount} ta bo‘shliq (<50%)`
             : targetedCount > 0
-            ? `${targetedCount} ta maqsadli mashq (50–69%)`
+            ? isRu
+              ? `Целевая практика (50–69%): ${targetedCount}`
+              : `${targetedCount} ta maqsadli mashq (50–69%)`
             : scoreValues.length > 0
-            ? 'Kritik bo‘shliq yo‘q'
+            ? isRu
+              ? 'Критических пробелов нет'
+              : 'Kritik bo‘shliq yo‘q'
+            : isRu
+            ? 'Ошибки пока не зафиксированы'
             : 'Xatolar hali qayd etilmagan',
         impact:
           weakCount > 0
-            ? `"${weakestSkill?.name ?? activeNode?.title ?? 'Mavzu'}" bo‘yicha mustahkamlash mashqi yo‘l xaritasiga qo‘shildi.`
+            ? isRu
+              ? `Добавлено закрепление по теме «${focusTopicLabel}».`
+              : `"${focusTopicLabel}" bo‘yicha mustahkamlash mashqi yo‘l xaritasiga qo‘shildi.`
             : targetedCount > 0
-            ? `"${weakestSkill?.name ?? activeNode?.title ?? 'Mavzu'}" bo‘yicha 70%+ ga chiqish uchun maqsadli mashq tavsiya etildi.`
+            ? isRu
+              ? `Рекомендована практика по теме «${focusTopicLabel}» для выхода на 70%+.`
+              : `"${focusTopicLabel}" bo‘yicha 70%+ ga chiqish uchun maqsadli mashq tavsiya etildi.`
+            : isRu
+            ? 'При обнаружении ошибки система автоматически назначит практику.'
             : 'Xato aniqlanishi bilan tizim avtomatik tarzda qayta mashq tavsiya qiladi.',
       },
       {
         key: 'learning_speed',
-        label: 'O‘rganish tezligi',
+        label: isRu ? 'Темп обучения' : 'O‘rganish tezligi',
         value: speedLabel,
-        impact: `${completedCount} dars yakunlangan · ${streakDays} kun ketma-ket faollik asosida qadam yuklamasi moslandi.`,
+        impact: isRu
+          ? `Завершено уроков: ${completedCount} · серия дней: ${streakDays}.`
+          : `${completedCount} dars yakunlangan · ${streakDays} kun ketma-ket faollik asosida qadam yuklamasi moslandi.`,
       },
       {
         key: 'daily_time',
-        label: 'Kunlik vaqt',
-        value: `${dailyMinutes} daqiqa / kun`,
+        label: isRu ? 'Дневной бюджет' : 'Kunlik vaqt',
+        value: isRu ? `${dailyMinutes} мин / день` : `${dailyMinutes} daqiqa / kun`,
         impact:
           dailyMinutes <= 5
-            ? '5 daqiqalik mikro-byudjetga mos bitta aniq vazifa ajratildi.'
+            ? isRu
+              ? 'Выделена 1 короткая микро-задача на 5 минут.'
+              : '5 daqiqalik mikro-byudjetga mos bitta aniq vazifa ajratildi.'
+            : isRu
+            ? `Урок и контрольная практика распределены под бюджет ${dailyMinutes} мин.`
             : `${dailyMinutes} daqiqalik byudjetga mos dars va nazorat mashqlari taqsimlandi.`,
       },
     ];
   }
 
   public static buildDailyMicroTasks(input: AdaptiveContextInput): DailyMicroTask[] {
+    const lang: 'uz' | 'ru' = resolveInputLanguage(input);
+    const isRu = lang === 'ru';
     const { roadmap, profile } = input;
     const { skills, skillScores } = resolveEffectiveContext(input);
     const dailyMinutes = profile?.dailyMinutes ?? 15;
     const activeNode = resolveActiveNode(roadmap);
     const { skill: weakestSkill, scoreObj: weakestScoreObj } = findWeakestSkill(skills, skillScores);
+    const weakestSkillTitle = weakestSkill ? getLocalizedSkillName(weakestSkill, lang) : '';
     const hasScores = Object.keys(skillScores).length > 0;
     const tasks: DailyMicroTask[] = [];
     const usedNodeIds = new Set<string>();
@@ -555,10 +671,12 @@ export class AdaptiveCycleEngine {
     if (!hasScores) {
       tasks.push({
         id: 'micro_diag',
-        title: '5 daqiqalik adaptiv diagnostika',
+        title: isRu ? '5-минутная адаптивная диагностика' : '5 daqiqalik adaptiv diagnostika',
         minutes: 5,
         type: 'diagnostic',
-        reason: 'Bilim profili va zaif mavzularni aniq xaritalash uchun boshlang‘ich qadam.',
+        reason: isRu
+          ? 'Стартовый шаг для точного определения сильных и слабых тем.'
+          : 'Bilim profili va zaif mavzularni aniq xaritalash uchun boshlang‘ich qadam.',
       });
     } else if (
       weakestSkill &&
@@ -569,11 +687,13 @@ export class AdaptiveCycleEngine {
       usedNodeIds.add(reinfNodeId);
       tasks.push({
         id: 'micro_reinf',
-        title: `Bo‘shliqni yopish: ${weakestSkill.name}`,
+        title: isRu ? `Закрыть пробел: ${weakestSkillTitle}` : `Bo‘shliqni yopish: ${weakestSkillTitle}`,
         minutes: 5,
         type: 'reinforcement',
         targetNodeId: reinfNodeId,
-        reason: `${weakestScoreObj.score}% natijani 50%+ darajaga ko‘tarish uchun maqsadli mashq.`,
+        reason: isRu
+          ? `Целевое упражнение для подъёма результата ${weakestScoreObj.score}% выше 50%.`
+          : `${weakestScoreObj.score}% natijani 50%+ darajaga ko‘tarish uchun maqsadli mashq.`,
       });
     } else if (
       weakestSkill &&
@@ -587,11 +707,13 @@ export class AdaptiveCycleEngine {
       if (targetedNode?.id) usedNodeIds.add(targetedNode.id);
       tasks.push({
         id: 'micro_targeted',
-        title: `Maqsadli mashq: ${weakestSkill.name}`,
+        title: isRu ? `Целевая практика: ${weakestSkillTitle}` : `Maqsadli mashq: ${weakestSkillTitle}`,
         minutes: 5,
         type: 'reinforcement',
         targetNodeId: targetedNode?.id,
-        reason: `${weakestScoreObj.score}% (50–69%) natijani 70%+ mustahkam darajaga olib chiqish uchun qo‘shimcha mashq.`,
+        reason: isRu
+          ? `Дополнительная практика для выхода с ${weakestScoreObj.score}% на 70%+.`
+          : `${weakestScoreObj.score}% (50–69%) natijani 70%+ mustahkam darajaga olib chiqish uchun qo‘shimcha mashq.`,
       });
     }
 
@@ -608,22 +730,30 @@ export class AdaptiveCycleEngine {
     if (nextLessonNode) {
       tasks.push({
         id: `micro_node_${nextLessonNode.id}`,
-        title: nextLessonNode.title,
+        title: getLocalizedNodeTitle(nextLessonNode, lang),
         minutes: Math.min(nextLessonNode.estimatedMinutes, dailyMinutes >= 30 ? 15 : 10),
         type: nextLessonNode.isReinforcement ? 'reinforcement' : 'lesson',
         targetNodeId: nextLessonNode.id,
         reason: nextLessonNode.isReinforcement
-          ? 'Oldingi xatolarni qayta mustahkamlash bosqichi.'
+          ? isRu
+            ? 'Этап закрепления предыдущих ошибок.'
+            : 'Oldingi xatolarni qayta mustahkamlash bosqichi.'
+          : isRu
+          ? 'Следующий основной этап вашего учебного пути.'
           : 'Ta’lim yo‘lingizdagi navbatdagi asosiy bosqich.',
       });
     }
 
     tasks.push({
       id: 'micro_review',
-      title: 'Yo‘lchi AI bilan 1 ta tezkor savol-javob tahlili',
+      title: isRu
+        ? 'Быстрый разбор 1 вопроса с Yo‘lchi AI'
+        : 'Yo‘lchi AI bilan 1 ta tezkor savol-javob tahlili',
       minutes: dailyMinutes >= 60 ? 15 : dailyMinutes >= 30 ? 10 : 5,
       type: 'lesson',
-      reason: 'Formative feedback: qoidani mustaqil tushuntira olish darajasini tekshirish.',
+      reason: isRu
+        ? 'Формативная обратная связь: проверка понимания правила.'
+        : 'Formative feedback: qoidani mustaqil tushuntira olish darajasini tekshirish.',
     });
 
     const maxTasks = dailyMinutes <= 5 ? 1 : dailyMinutes <= 15 ? 2 : 3;
@@ -631,6 +761,7 @@ export class AdaptiveCycleEngine {
   }
 
   public static measureEffectiveness(input: AdaptiveContextInput): AdaptiveEffectivenessMetrics {
+    const lang: 'uz' | 'ru' = resolveInputLanguage(input);
     const { course, profile, roadmap } = input;
     const {
       courseId,
@@ -694,7 +825,7 @@ export class AdaptiveCycleEngine {
       if (!scoreObj) {
         return {
           skillId: skill.id,
-          skillName: skill.name,
+          skillName: getLocalizedSkillName(skill, lang),
           baseline: plcObj?.score ?? 0,
           current: 0,
           delta: 0,
@@ -731,7 +862,7 @@ export class AdaptiveCycleEngine {
 
       return {
         skillId: skill.id,
-        skillName: skill.name,
+        skillName: getLocalizedSkillName(skill, lang),
         baseline: skillBaseline,
         current: scoreObj.score,
         delta: plcObj && hasPracticeActivity ? Math.max(0, scoreObj.score - skillBaseline) : 0,

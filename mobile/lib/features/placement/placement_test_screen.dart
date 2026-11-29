@@ -187,7 +187,8 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
           !usesMathMastery(placementState.courseId) &&
           result.computedScores.isNotEmpty;
       final skillNames = {
-        for (final skill in courseState.activeSkills) skill.id: skill.name,
+        for (final skill in courseState.activeSkills)
+          skill.id: skill.localizedName(lang),
       };
 
       return Scaffold(
@@ -535,7 +536,9 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                                   CrossAxisAlignment.start,
                               children: [
                                 Text(
-                                  s.yourAnswerLine(answer.selected),
+                                  s.yourAnswerLine(
+                                    answer.localizedSelected(lang),
+                                  ),
                                   style: AppTypography.ui(
                                     fontSize: 13,
                                     fontWeight: FontWeight.w600,
@@ -545,7 +548,9 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                                 if (!answer.submission.isCorrect) ...[
                                   const SizedBox(height: 4),
                                   Text(
-                                    s.correctAnswerLine(answer.correct),
+                                    s.correctAnswerLine(
+                                      answer.localizedCorrect(lang),
+                                    ),
                                     style: AppTypography.ui(
                                       fontSize: 13,
                                       fontWeight: FontWeight.w700,
@@ -973,7 +978,7 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                             ),
                           ),
                         ],
-                        if (currentQ.contextSnippet != null) ...[
+                        if (currentQ.localizedContextSnippet(lang) != null) ...[
                           const SizedBox(height: 10),
                           Container(
                             width: double.infinity,
@@ -984,7 +989,7 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                               border: Border.all(color: c.hairline),
                             ),
                             child: Text(
-                              currentQ.contextSnippet!,
+                              currentQ.localizedContextSnippet(lang)!,
                               style: AppTypography.ui(
                                 fontSize: 13,
                                 fontWeight: FontWeight.w600,
@@ -994,8 +999,8 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                           ),
                         ],
                         const SizedBox(height: 20),
-                        ...List.generate(currentQ.options.length, (idx) {
-                          final optionText = currentQ.options[idx];
+                        ...List.generate(currentQ.localizedOptions(lang).length, (idx) {
+                          final optionText = currentQ.localizedOptions(lang)[idx];
                           final isSelected = _selectedOption == idx;
                           final letter = idx < 26
                               ? String.fromCharCode(65 + idx)

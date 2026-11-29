@@ -46,21 +46,21 @@ const DEMO_CHAPTERS = [
     title: '2. Fan Tanlash va Kurslar',
     timestamp: '00:11 - 00:21',
     secondsStart: 11,
-    description: 'Matematika va Ingliz tili fanlari to‘liq integratsiya qilingan, har biri mustaqil ta’lim traektoriyasiga ega.',
+    description: 'Matematika, Ingliz tili, IT va Mantiq fanlari to‘liq integratsiya qilingan, har biri mustaqil ta’lim traektoriyasiga ega.',
     screen: 'course-selection',
     highlightBadge: 'Fan Tanlash',
   },
   {
-    title: '3. Shaxsiy Maqsadni Belgilash',
+    title: '3. Daraja, Maqsad va Kunlik Vaqtni Tanlash',
     timestamp: '00:21 - 00:32',
     secondsStart: 21,
-    description: 'O‘quvchi o‘z sinfi va maqsadini tanlaydi: maktab dasturi, olimpiada yoki imtihonga tayyorgarlik.',
+    description: 'O‘quvchi boshlang‘ich daraja, o‘quv maqsadi va kunlik vaqt byudjetini (15 / 30 / 60 daqiqa) tanlaydi.',
     screen: 'onboarding',
     highlightBadge: 'Onboarding & Profil',
   },
   {
     title: '4. Adaptiv Diagnostika Testi',
-    timestamp: '00:32 - 00:43',
+    timestamp: '00:32 - 00:44',
     secondsStart: 32,
     description: '8 ta aqlli diagnostika savoli orqali bilimdagi bo‘shliqlar xolis skanerlanadi va boshlang‘ich daraja aniqlanadi.',
     screen: 'placement',
@@ -68,8 +68,8 @@ const DEMO_CHAPTERS = [
   },
   {
     title: '5. Ko‘nikmalar Xaritasi (Knowledge Map)',
-    timestamp: '00:43 - 00:56',
-    secondsStart: 43,
+    timestamp: '00:44 - 00:56',
+    secondsStart: 44,
     description: 'O‘quvchining barcha mavzular bo‘yicha ko‘nikmalari 0% dan 100% gacha interaktiv grafik matritsada namoyon bo‘ladi.',
     screen: 'knowledge-map',
     highlightBadge: 'Bilim Xaritasi',
@@ -84,7 +84,7 @@ const DEMO_CHAPTERS = [
   },
   {
     title: '7. Interaktiv Nazariya va Tushuncha',
-    timestamp: '01:08 - 01:18',
+    timestamp: '01:08 - 01:19',
     secondsStart: 68,
     description: 'Boy nazariya, LaTeX formulalar va vizual tushuntirishlar bilan qoidaning mohiyati anglatiladi.',
     screen: 'lesson',
@@ -92,10 +92,10 @@ const DEMO_CHAPTERS = [
   },
   {
     title: '8. Amaliyot va Server-Side Scoring',
-    timestamp: '01:18 - 01:30',
-    secondsStart: 78,
+    timestamp: '01:19 - 01:30',
+    secondsStart: 79,
     description: 'Javoblar PostgreSQL RPC orqali serverda xavfsiz tekshiriladi, anti-cheat ball soxtalashtirishni to‘sadi.',
-    screen: 'lesson',
+    screen: 'scoring',
     highlightBadge: 'Amaliyot & Scoring',
   },
   {
@@ -108,7 +108,7 @@ const DEMO_CHAPTERS = [
   },
   {
     title: '10. O‘quvchi Dashboardi va Doimiy Rivojlanish',
-    timestamp: '01:42 - 01:53',
+    timestamp: '01:42 - 01:54',
     secondsStart: 102,
     description: 'Bosh sahifada kunlik darslar, to‘plangan XP, streak va o‘zlashtirish foizining yaxlit ko‘rinishi.',
     screen: 'dashboard',
@@ -116,15 +116,15 @@ const DEMO_CHAPTERS = [
   },
   {
     title: '11. O‘zlashtirish dinamikasi',
-    timestamp: '01:53 - 02:03',
-    secondsStart: 113,
+    timestamp: '01:54 - 02:03',
+    secondsStart: 114,
     description: 'O‘quvchi natijalari real vaqtda yangilanadi va shaxsiy rivojlanish dinamikasida aks etadi.',
     screen: 'dashboard',
     highlightBadge: 'Progress',
   },
   {
     title: '12. Yakun (Pitch Day 3.0)',
-    timestamp: '02:03 - 02:13',
+    timestamp: '02:03 - 02:07',
     secondsStart: 123,
     description: 'BilimYo‘l Smart Edu: Darslik emas — shaxsiy ta’lim yo‘li. Har bir o‘quvchiga o‘z imkoniyatlarini ochish uchun ishonchli zanjir.',
     screen: 'pitch',
@@ -132,7 +132,7 @@ const DEMO_CHAPTERS = [
   },
 ];
 
-const TOTAL_DURATION_SECONDS = 133; // 2 minutes 13 seconds (Exact voiceover length)
+const TOTAL_DURATION_SECONDS = 127; // 2 minutes 7 seconds (Exact MP4 length: 127.44s)
 
 export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
   onNavigateCourses,
@@ -277,7 +277,7 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
           </h1>
 
           <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-            Haqiqiy ishlayotgan ilovadan 9:16 telefon ekranida yozib olingan 2 daqiqa 13 soniyalik professional ovozli video: diagnostikadan tortib to Yo‘lchi AI orqali darsni mustahkamlashgacha.
+            Haqiqiy ishlayotgan ilovadan 16:9 desktop (1920×1080) formatida yozib olingan 2 daqiqa 7 soniyalik ovozli demo video: diagnostikadan tortib to Yo‘lchi AI orqali darsni mustahkamlashgacha.
           </p>
 
           {/* Mode Switcher Tabs */}
@@ -291,7 +291,7 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
               }`}
             >
               <Video className="w-3.5 h-3.5" />
-              <span>1. Haqiqiy MP4 Video Pleer (9:16 Ovozli)</span>
+              <span>1. Haqiqiy MP4 Video Pleer (16:9 Ovozli)</span>
             </button>
             <button
               onClick={() => setPlayerMode('simulation')}
@@ -362,6 +362,13 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
                 >
                   <source src="/videos/bilimyol-pitch-demo.mp4" type="video/mp4" />
                   <source src="/videos/bilimyol-pitch-demo.webm" type="video/webm" />
+                  <track
+                    kind="captions"
+                    src="/videos/bilimyol-pitch-demo.vtt"
+                    srcLang="uz"
+                    label="O‘zbekcha subtitrlar"
+                    default
+                  />
                   Sizning brauzeringiz HTML5 videoni qo‘llab-quvvatlamaydi.
                 </video>
 
@@ -478,7 +485,7 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
                           1-Qadam: Fan Tanlash
                         </span>
                         <h3 className="text-2xl sm:text-3xl font-black text-white">
-                          Matematika & Ingliz Tili Kurslari
+                          Matematika, Ingliz tili, IT va Mantiq Kurslari
                         </h3>
                         <p className="text-xs text-slate-300">
                           O‘quvchi platformaga kirgach, o‘rganmoqchi bo‘lgan fanini tanlaydi va o‘z maqsadini belgilaydi.
@@ -632,10 +639,10 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
                           2-Qadam: O‘quv Maqsadi
                         </span>
                         <h3 className="text-2xl sm:text-3xl font-black text-white">
-                          Sinf va Shaxsiy Maqsadni Tanlash
+                          Daraja, Maqsad va Kunlik Vaqtni Tanlash
                         </h3>
                         <p className="text-xs text-slate-300">
-                          Maktab dasturi, olimpiada yoki imtihonga tayyorgarlik darajasi tanlanadi.
+                          Boshlang‘ich daraja, o‘quv maqsadi va kunlik vaqt byudjeti (15 / 30 / 60 daqiqa) tanlanadi.
                         </p>
                       </div>
                     </motion.div>
@@ -843,25 +850,25 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2">
               <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
                 <h3 className="font-bold text-path flex items-center gap-2">
-                  <Compass className="w-4 h-4 text-path" /> 1. Adaptiv Bo‘shliqni Aniqlash (00:00 - 00:55)
+                  <Compass className="w-4 h-4 text-path" /> 1. Adaptiv Bo‘shliqni Aniqlash (00:00 - 00:44)
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  O‘quvchi fanni tanlaydi (Matematika yoki Ingliz tili). 8 ta adaptiv savoldan iborat placement test o‘quvchining xatolarini o‘rganib, uning qaysi formulalarda oqsayotganini (masalan, Funksiyalar 38%) aniq bilim xaritasiga tushiradi.
+                  O‘quvchi fanni tanlaydi (Matematika, Ingliz tili, IT yoki Mantiq). 8 ta adaptiv savoldan iborat placement test o‘quvchining xatolarini o‘rganib, uning qaysi mavzularda oqsayotganini aniq bilim xaritasiga tushiradi.
                 </p>
               </div>
 
               <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
                 <h3 className="font-bold text-brand-dark flex items-center gap-2">
-                  <Zap className="w-4 h-4 text-brand" /> 2. Shaxsiy Ta’lim Yo‘li & Dars (00:55 - 01:55)
+                  <Zap className="w-4 h-4 text-brand" /> 2. Shaxsiy Ta’lim Yo‘li & Dars (00:44 - 01:19)
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  O‘quvchiga standart kitobdagi barcha mavzular emas, aynan uning bo‘shlig‘iga mos qadamli yo‘l ochiladi. Dars nazariya, vizual modellar va amaliy mashqlar orqali bosqichma-bosqich o‘zlashtiriladi.
+                  O‘quvchiga standart kitobdagi barcha mavzular emas, aynan uning bo‘shlig‘i va kunlik vaqt byudjetiga (15 / 30 / 60 daqiqa) mos qadamli yo‘l ochiladi. Dars nazariya, vizual modellar va amaliy mashqlar orqali bosqichma-bosqich o‘zlashtiriladi.
                 </p>
               </div>
 
               <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
                 <h3 className="font-bold text-mint flex items-center gap-2">
-                  <ShieldCheck className="w-4 h-4 text-mint" /> 3. Server-Side Scoring & Anti-Cheat (01:55 - 02:25)
+                  <ShieldCheck className="w-4 h-4 text-mint" /> 3. Server-Side Scoring & Anti-Cheat (01:19 - 01:42)
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
                   O‘quvchi brauzer konsoli orqali javoblarni ko‘ra olmaydi yoki XP ni soxtalashtira olmaydi. PostgreSQL RPC funksiyasi serverda javobni xolis tekshirib, xavfsiz ball beradi.
@@ -870,7 +877,7 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
 
               <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
                 <h3 className="font-bold text-brand-dark flex items-center gap-2">
-                  <Bot className="w-4 h-4 text-brand" /> 4. Yo‘lchi AI & Natijalar (02:25 - 03:30)
+                  <Bot className="w-4 h-4 text-brand" /> 4. Yo‘lchi AI & Natijalar (01:42 - 02:07)
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
                   Supabase Edge Function orqali Google Gemini 2.5 Flash mentori xatolikning asl sababini pedagogik uslubda tushuntiradi. O‘quvchi paneli bilim darajasi o‘sganini real vaqtda aks ettiradi.

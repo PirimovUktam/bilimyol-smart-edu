@@ -41,11 +41,13 @@ function resolveEffectiveFaceMode(
   studyMode: FlashcardStudyMode,
   card: LessonFlashcard,
   indexSeed: number,
+  hasDistinctImages: boolean,
 ): ConcreteFaceMode {
+  if (studyMode === 'image_to_word' && !hasDistinctImages) return 'en_to_uz';
   if (studyMode !== 'random') return studyMode;
   const candidates: ConcreteFaceMode[] = ['en_to_uz', 'uz_to_en'];
   if (card.audioSrc) candidates.push('audio_to_word');
-  if (card.imageSrc) candidates.push('image_to_word');
+  if (hasDistinctImages && card.imageSrc) candidates.push('image_to_word');
   return candidates[indexSeed % candidates.length];
 }
 
@@ -70,10 +72,27 @@ export function FlashcardDeck({
 }: FlashcardDeckProps) {
   const { language, t } = useTranslation();
   const cardsKey = useMemo(() => cards.map((card) => card.id).join('|'), [cards]);
+  const hasDistinctImages = useMemo(() => {
+    if (cards.length === 0) return false;
+    const seen = new Set<string>();
+    for (const card of cards) {
+      const src = card.imageSrc?.trim();
+      if (!src || seen.has(src)) return false;
+      seen.add(src);
+    }
+    return true;
+  }, [cards]);
   const cardsRef = useRef(cards);
   cardsRef.current = cards;
 
-  const [studyMode, setStudyMode] = useState<FlashcardStudyMode>(initialMode);
+  const [studyMode, setStudyMode] = useState<FlashcardStudyMode>(
+    initialMode === 'image_to_word' && !hasDistinctImages ? 'en_to_uz' : initialMode,
+  );
+  useEffect(() => {
+    if (studyMode === 'image_to_word' && !hasDistinctImages) {
+      setStudyMode('en_to_uz');
+    }
+  }, [studyMode, hasDistinctImages]);
   const [randomSeed, setRandomSeed] = useState(0);
   const [queue, setQueue] = useState<LessonFlashcard[]>(() =>
     startEmptyWhenAllDone ? [] : [...cards]
@@ -260,7 +279,7 @@ export function FlashcardDeck({
   }
 
   const faceMode: ConcreteFaceMode = activeCard
-    ? resolveEffectiveFaceMode(studyMode, activeCard, randomSeed + rememberedIds.length)
+    ? resolveEffectiveFaceMode(studyMode, activeCard, randomSeed + rememberedIds.length, hasDistinctImages)
     : 'en_to_uz';
   const localizedMeaning = activeCard
     ? language === 'ru'
@@ -275,7 +294,7 @@ export function FlashcardDeck({
     { id: 'en_to_uz', label: t('lesson.modeEnToUz') },
     { id: 'uz_to_en', label: t('lesson.modeUzToEn') },
     { id: 'audio_to_word', label: t('lesson.modeAudioToWord') },
-    { id: 'image_to_word', label: t('lesson.modeImageToWord') },
+    ...(hasDistinctImages ? [{ id: 'image_to_word' as const, label: t('lesson.modeImageToWord') }] : []),
     { id: 'random', label: t('lesson.modeRandom') },
   ];
 

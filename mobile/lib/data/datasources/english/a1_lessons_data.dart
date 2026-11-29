@@ -21,6 +21,77 @@ const Map<String, Lesson> a1LessonsData = {
     estimatedMinutes: 5,
     summary: 'Aziza va Benning tanishuv suhbatini tinglab, ingliz tilida salomlashish, ism so‘rash va o‘zingizni tanishtirishni o‘rganasiz.',
     summaryRu: 'Прослушав диалог Азизы и Бена, вы научитесь здороваться, спрашивать имя и представляться по-английски.',
+    pedagogy17: {
+      'intro': {
+        'uz': 'Ingliz tilida birinchi suhbat salomlashish va ism aytishdan boshlanadi.',
+        'ru': 'Первый разговор на английском начинается с приветствия и знакомства.',
+      },
+      'learningObjective': {
+        'uz': 'O‘quvchi «What\'s your name?» savolini tushunadi va «I\'m ... / My name is ...» deb javob beradi.',
+        'ru': 'Ученик понимает вопрос «What\'s your name?» и отвечает «I\'m ... / My name is ...».',
+      },
+      'warmUp': {
+        'uz': 'Yangi sinfdosh bilan tanishganda avval nima deysiz?',
+        'ru': 'Что вы говорите сначала при знакомстве с новым одноклассником?',
+      },
+      'vocabularyItems': [
+        {
+          'word': 'What\'s your name?',
+          'uz': 'Ismingiz nima?',
+          'ru': 'Как вас зовут?',
+          'ipa': '/wɒts jɔː neɪm/',
+        },
+        {
+          'word': 'Nice to meet you.',
+          'uz': 'Tanishganimdan xursandman.',
+          'ru': 'Приятно познакомиться.',
+          'ipa': '/naɪs tə miːt juː/',
+        },
+      ],
+      'grammarNote': {
+        'rule': 'I\'m + Name / My name is + Name',
+        'simpleExplanationUz': 'O‘zingizni tanishtirishda «I\'m» (I am qisqartmasi) yoki «My name is» dan foydalaning.',
+        'simpleExplanationRu': 'Для представления используйте «I\'m» (сокращение от I am) или «My name is».',
+        'structure': 'I\'m [Name] / My name is [Name]',
+        'positiveExamples': ['I\'m Aziza.', 'My name is Ben.'],
+        'negativeExamples': ['Only saying a name without \'I\'m\' or \'My name is\' in full replies.'],
+        'questions': ['What\'s your name?'],
+        'commonMistakes': ['Yolg‘iz ismni aytib to‘xtash yoki salom o‘rniga \'Goodbye\' deyish.'],
+      },
+      'pronunciationFocus': {
+        'uz': '«What\'s» so‘zida «t» va «s» birga talaffuz qilinadi; BrE /jɔː/ va AmE /jɔːr/ farqiga e’tibor bering.',
+        'ru': 'В «What\'s» звуки /ts/ произносятся слитно; обратите внимание на BrE /jɔː/ и AmE /jɔːr/.',
+      },
+      'examples': ['Aziza: Hi, I\'m Aziza. What\'s your name?', 'Ben: I\'m Ben. Nice to meet you.'],
+      'guidedPractice': {
+        'uz': 'Ikki flashcard orqali iboralarni eslab, talaffuzini tinglang.',
+        'ru': 'Повторите фразы по двум карточкам и прослушайте произношение.',
+      },
+      'independentPractice': {
+        'uz': 'Lola sizdan ismingizni so‘raganda Sam sifatida to‘liq gap bilan javob yozing.',
+        'ru': 'Ответьте полным предложением от имени Sam на вопрос Лолы.',
+      },
+      'listeningRef': 'media_eng_starter_dialogue',
+      'readingRef': 'lesson_eng_starter_read',
+      'speakingTask': {
+        'uz': 'Ovozli namunadan so‘ng «Hi, I\'m ... Nice to meet you.» iborasini ovoz chiqarib takrorlang.',
+        'ru': 'После аудио примера повторите вслух: «Hi, I\'m ... Nice to meet you.».',
+      },
+      'writingTask': {
+        'uz': 'O‘zingizni tanishtiruvchi 1 ta to‘liq gap yozing.',
+        'ru': 'Напишите 1 полное предложение знакомства.',
+      },
+      'knowledgeCheck': 'q_lesson_eng_starter_quiz',
+      'finalQuiz': 'q_lesson_eng_starter_practice',
+      'feedbackRules': {
+        'uz': 'Yolg‘iz ism yoki \'Goodbye\' yozilganda to‘liq gap tuzilishi eslatiladi.',
+        'ru': 'При ответе одним именем или словом \'Goodbye\' напоминается полная конструкция.',
+      },
+      'summaryAndRevision': {
+        'uz': 'Salomlashish va tanishuv iboralari spaced-repetition kartochkalarida mustahkamlanadi.',
+        'ru': 'Фразы приветствия и знакомства закрепляются в карточках интервального повторения.',
+      },
+    },
     requiresMastery: false,
     steps: [
       LessonStep(
@@ -32,6 +103,7 @@ const Map<String, Lesson> a1LessonsData = {
         content: 'Ingliz tilida «Hello» — salom, «Hi» — salom (kundalik suhbatda). O‘zingizni tanishtirish uchun «I\'m ...» yoki «My name is ...» deb ismingizni ayting. Suhbatdoshning ismini so‘rash uchun «What\'s your name?», javobdan keyin esa «Nice to meet you.» deymiz.',
         contentRu: 'По-английски «Hello» и «Hi» означают приветствие. Чтобы представиться, скажите «I\'m ...» или «My name is ...». Чтобы спросить имя, используйте «What\'s your name?», а в ответ — «Nice to meet you.».',
         highlightNotes: ['Hello / Hi — Salom', 'I\'m Aziza / My name is Aziza — Men Azizaman', 'What\'s your name? — Ismingiz nima?', 'Nice to meet you. — Tanishganimdan xursandman.'],
+        highlightNotesRu: ['Hello / Hi — Привет / Здравствуйте', 'I\'m Aziza / My name is Aziza — Я Азиза / Меня зовут Азиза', 'What\'s your name? — Как вас зовут?', 'Nice to meet you. — Приятно познакомиться.'],
       ),
       LessonStep(
         id: 'lesson_eng_starter_example',
@@ -54,8 +126,10 @@ const Map<String, Lesson> a1LessonsData = {
           posterAlt: 'Toshkentdagi maktab oldida Aziza va Ben salomlashmoqda',
           posterAltUz: 'Toshkentdagi maktab oldida Aziza va Ben salomlashmoqda',
           posterAltRu: 'Азиза и Бен приветствуют друг друга перед школой в Ташкенте',
-          durationSeconds: 5.907,
+          durationSeconds: 4.327,
           reviewStatus: LessonMediaReviewStatus.approved,
+          attribution: 'Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)',
+          provenance: 'edge-tts-neural-bre-ame',
         ),
       ),
       LessonStep(
@@ -74,7 +148,7 @@ const Map<String, Lesson> a1LessonsData = {
             backRu: 'Как вас зовут?',
             partOfSpeech: 'phrase',
             ipa: '/wɒts jɔː neɪm/',
-            ipaAmE: '/wɒts jɔːr neɪm/',
+            ipaAmE: '/ˌwʌts jɔːr ˈneɪm/',
             cefrLevel: 'A1',
             example: 'Hi, I\'m Aziza. What\'s your name?',
             exampleUz: 'Salom, men Azizaman. Ismingiz nima?',
@@ -173,6 +247,89 @@ const Map<String, Lesson> a1LessonsData = {
     estimatedMinutes: 6,
     summary: 'Ertalab va kechqurun salomlashish («Good morning», «Good evening») hamda ahvol so‘rash («How are you?», «I\'m fine, thanks.») iboralarini o‘rganasiz.',
     summaryRu: 'Вы изучите утренние и вечерние приветствия («Good morning», «Good evening») и обмен вопросами о делах.',
+    pedagogy17: {
+      'intro': {
+        'uz': 'Maktabda o‘qituvchi yoki kattalar bilan uchrashganda kun vaqtiga mos salomlashish muhim.',
+        'ru': 'При встрече с учителем или взрослыми важно выбирать приветствие по времени суток.',
+      },
+      'learningObjective': {
+        'uz': 'O‘quvchi 4 ta asosiy salomlashish iborasini o‘zbekcha ma’nosi bilan moslaydi va muloqotni to‘ldiradi.',
+        'ru': 'Ученик соотносит 4 базовые фразы приветствия со значениями и завершает мини-диалог.',
+      },
+      'warmUp': {
+        'uz': 'Tongda o‘qituvchingizni ko‘rganingizda inglizcha nima deysiz?',
+        'ru': 'Как вы поприветствуете учителя утром по-английски?',
+      },
+      'vocabularyItems': [
+        {
+          'word': 'Good morning',
+          'uz': 'Xayrli tong',
+          'ru': 'Доброе утро',
+          'ipa': '/ɡʊd ˈmɔːnɪŋ/',
+        },
+        {
+          'word': 'Good evening',
+          'uz': 'Xayrli kech',
+          'ru': 'Добрый вечер',
+          'ipa': '/ɡʊd ˈiːvnɪŋ/',
+        },
+        {
+          'word': 'How are you?',
+          'uz': 'Ishlaringiz qanday?',
+          'ru': 'Как у вас дела?',
+          'ipa': '/haʊ ɑː juː/',
+        },
+        {
+          'word': 'I\'m fine, thanks.',
+          'uz': 'Yaxshiman, rahmat.',
+          'ru': 'У меня всё хорошо, спасибо.',
+          'ipa': '/aɪm faɪn θæŋks/',
+        },
+      ],
+      'grammarNote': {
+        'rule': 'Good + [morning / afternoon / evening] + Title/Name',
+        'simpleExplanationUz': 'Rasmiy murojaatda salomdan so‘ng «Mr. / Mrs. / Ms.» bilan familiya yoki ism qo‘yiladi.',
+        'simpleExplanationRu': 'В вежливом обращении после приветствия добавляется «Mr. / Mrs. / Ms.» или имя.',
+        'structure': 'Good morning, Mr. Karim. How are you?',
+        'positiveExamples': ['Good morning, Madina!', 'I\'m fine, thanks.'],
+        'negativeExamples': ['Good night! (used only when parting at night or going to sleep, not as a greeting)'],
+        'questions': ['How are you?'],
+        'commonMistakes': ['Kechki salomlashishda \'Good evening\' o‘rniga \'Good night\' deb yuborish.'],
+      },
+      'pronunciationFocus': {
+        'uz': '«Good» so‘zidagi /d/ tovushi keyingi undosh oldida yumshoq aytiladi.',
+        'ru': 'Звук /d/ в слове «Good» перед следующим согласным произносится мягко без паузы.',
+      },
+      'examples': ['Madina: Good morning, Mr. Karim. How are you?', 'Mr. Karim: I\'m fine, thanks.'],
+      'guidedPractice': {
+        'uz': 'Dialogdagi 4 ta iborani juftlash va talaffuz kartochkalari bilan mustahkamlang.',
+        'ru': 'Закрепите 4 фразы через аудио-карточки и сопоставление пар.',
+      },
+      'independentPractice': {
+        'uz': 'Kechki uchrashuv vaziyatida to‘g‘ri salomlashishni tanlang.',
+        'ru': 'Выберите верное приветствие для вечерней встречи.',
+      },
+      'listeningRef': 'media_eng_a1_m1_morning_gate_dialogue',
+      'readingRef': 'lesson_eng_a1_m1_greetings_concept',
+      'speakingTask': {
+        'uz': 'O‘zingizni tongda sinfdoshingizga «Good morning! How are you?» deb salomlashayotgandek tasavvur qiling.',
+        'ru': 'Произнесите вслух утреннее приветствие: «Good morning! How are you?».',
+      },
+      'writingTask': {
+        'uz': 'O‘qituvchingizga ertalabki 2 gapli salom yozing.',
+        'ru': 'Напишите короткое утреннее приветствие из 2 фраз.',
+      },
+      'knowledgeCheck': 'q_eng_a1_m1_greet_match',
+      'finalQuiz': 'q_eng_a1_m1_greet_conv',
+      'feedbackRules': {
+        'uz': '\'Good night\' va \'Good evening\' farqi aniq ko‘rsatiladi.',
+        'ru': 'Разъясняется различие между \'Good night\' (прощание) и \'Good evening\' (приветствие).',
+      },
+      'summaryAndRevision': {
+        'uz': '4 ta yangi karta A1 M1 flashcard to‘plamiga qo‘shiladi.',
+        'ru': '4 новые карточки добавляются в набор повторения модуля A1.1.',
+      },
+    },
     requiresMastery: false,
     steps: [
       LessonStep(
@@ -184,6 +341,7 @@ const Map<String, Lesson> a1LessonsData = {
         content: 'Tongda — «Good morning», kunduzi — «Good afternoon», kechqurun uchrashganda — «Good evening» deymiz. E’tibor bering: «Good night» salomlashish emas, uxlashdan oldin yoki tunda xayrlashganda aytiladi.',
         contentRu: 'Утром говорят «Good morning», днём — «Good afternoon», вечером при встрече — «Good evening». Важно: «Good night» — это прощание на ночь, а не приветствие.',
         highlightNotes: ['Good morning — Xayrli tong (tongda)', 'Good evening — Xayrli kech (kechqurun uchrashganda)', 'How are you? — Ishlaringiz qanday?', 'I\'m fine, thanks. — Yaxshiman, rahmat.'],
+        highlightNotesRu: ['Good morning — Доброе утро (утром)', 'Good evening — Добрый вечер (при встрече вечером)', 'How are you? — Как ваши дела?', 'I\'m fine, thanks. — Всё хорошо, спасибо.'],
       ),
       LessonStep(
         id: 'lesson_eng_a1_m1_greetings_audio',
@@ -206,8 +364,10 @@ const Map<String, Lesson> a1LessonsData = {
           posterAlt: 'Ertalabki maktab darvozasi oldida o‘quvchi qiz va o‘qituvchi salomlashmoqda',
           posterAltUz: 'Ertalabki maktab darvozasi oldida o‘quvchi qiz va o‘qituvchi salomlashmoqda',
           posterAltRu: 'Утром у ворот школы ученица и учитель приветствуют друг друга',
-          durationSeconds: 11.575,
+          durationSeconds: 8.002,
           reviewStatus: LessonMediaReviewStatus.approved,
+          attribution: 'Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)',
+          provenance: 'edge-tts-neural-bre-ame',
         ),
       ),
       LessonStep(
@@ -243,6 +403,7 @@ const Map<String, Lesson> a1LessonsData = {
             backRu: 'Добрый вечер.',
             partOfSpeech: 'phrase',
             ipa: '/ɡʊd ˈiːvnɪŋ/',
+            ipaAmE: '/ɡʊd ˈiːvnɪŋ/',
             cefrLevel: 'A1',
             example: 'Good evening, Mrs. Azizova.',
             exampleUz: 'Xayrli kech, Azizova xonim.',
@@ -276,6 +437,7 @@ const Map<String, Lesson> a1LessonsData = {
             backRu: 'Всё хорошо, спасибо.',
             partOfSpeech: 'phrase',
             ipa: '/aɪm faɪn θæŋks/',
+            ipaAmE: '/aɪm faɪn θæŋks/',
             cefrLevel: 'A1',
             example: 'I\'m fine, thanks. And you?',
             exampleUz: 'Yaxshiman, rahmat. O‘zingizchi?',
@@ -308,10 +470,10 @@ const Map<String, Lesson> a1LessonsData = {
           textRu: 'Сопоставьте английские фразы приветствия с их переводом:',
           options: [],
           matchPairs: [
-            WordMatchPair(id: 'pair_gm', left: 'Good morning', right: 'Xayrli tong'),
-            WordMatchPair(id: 'pair_ge', left: 'Good evening', right: 'Xayrli kech'),
-            WordMatchPair(id: 'pair_hay', left: 'How are you?', right: 'Ahvolingiz qanday?'),
-            WordMatchPair(id: 'pair_ift', left: 'I\'m fine, thanks.', right: 'Yaxshiman, rahmat.'),
+            WordMatchPair(id: 'pair_gm', left: 'Good morning', right: 'Xayrli tong', rightRu: 'Доброе утро'),
+            WordMatchPair(id: 'pair_ge', left: 'Good evening', right: 'Xayrli kech', rightRu: 'Добрый вечер'),
+            WordMatchPair(id: 'pair_hay', left: 'How are you?', right: 'Ahvolingiz qanday?', rightRu: 'Как ваши дела?'),
+            WordMatchPair(id: 'pair_ift', left: 'I\'m fine, thanks.', right: 'Yaxshiman, rahmat.', rightRu: 'Всё хорошо, спасибо.'),
           ],
           difficulty: QuestionDifficulty.easy,
           explanation: 'Barakalla! Ertalab \'Good morning\', kechqurun \'Good evening\', hol-ahvol uchun \'How are you?\' — \'I\'m fine, thanks.\' juftliklari to‘g‘ri.',
@@ -332,9 +494,10 @@ const Map<String, Lesson> a1LessonsData = {
       mode: QuestionMode.conversationCompletion,
       text: 'Kechki soat 19:30 dagi uchrashuvda Timur qaysi ibora bilan salomlashishi kerak?',
       textRu: 'Какой фразой Тимур должен поприветствовать соседку вечером в 19:30?',
-      dialogueContext: ['Soat kechki 19:30. Timur qo‘shnisi Azizova xonim bilan ko‘chada uchrashdi.', 'Timur: «___»', 'Mrs. Azizova: «Good evening, Timur! How are you?»'],
       options: ['Good evening, Mrs. Azizova.', 'Good night, Mrs. Azizova.', 'Good morning, Mrs. Azizova.', 'Goodbye, Mrs. Azizova.'],
       correctIndex: 0,
+      dialogueContext: ['Soat kechki 19:30. Timur qo‘shnisi Azizova xonim bilan ko‘chada uchrashdi.', 'Timur: «___»', 'Mrs. Azizova: «Good evening, Timur! How are you?»'],
+      dialogueContextRu: ['Вечер, 19:30. Тимур встретил соседку госпожу Азизову на улице.', 'Тимур: «___»', 'Госпожа Азизова: «Good evening, Timur! How are you?»'],
       mistakeFeedbackByOption: {
         'Good night, Mrs. Azizova.': LocalizedFeedback(uz: '«Good night» salomlashish emas — faqat kechasi xayrlashayotganda («Xayrli tun») ishlatiladi.', ru: '«Good night» — это прощание перед сном, а не приветствие при встрече.'),
         'Good morning, Mrs. Azizova.': LocalizedFeedback(uz: 'Soat kechki 19:30; «Good morning» esa faqat ertalab aytiladi.', ru: 'Сейчас 19:30 вечера; «Good morning» говорят только утром.'),
@@ -366,6 +529,71 @@ const Map<String, Lesson> a1LessonsData = {
     summaryRu: 'Прослушав образец, вы составите 3 коротких предложения о себе и оцените свой ответ по критериям.',
     officialCefrDisclaimerUz: 'Bu mustaqil nutq mashqi va o‘zini baholash vositasidir; avtomatik sertifikatlash yoki rasmiy CEFR imtihoni o‘rnini bosmaydi.',
     officialCefrDisclaimerRu: 'Это самостоятельное речевое упражнение и самооценка; оно не является автоматической сертификацией CEFR.',
+    pedagogy17: {
+      'intro': {
+        'uz': 'Yangi til klubi yoki sinfda o‘zingizni 10 soniyada tanishtira olish juda foydali.',
+        'ru': 'Умение представиться за 10 секунд в новом классе или клубе — важный первый шаг.',
+      },
+      'learningObjective': {
+        'uz': 'O‘quvchi salomlashish, ism va shahar («I am from ...») bilan 3 gapli tanishtiruv tuzadi.',
+        'ru': 'Ученик строит мини-монолог из 3 фраз: приветствие, имя и город («I am from ...»).',
+      },
+      'warmUp': {
+        'uz': '«I am from Tashkent» va «My name is ...» iboralarini eslang.',
+        'ru': 'Вспомните фразы «I am from Tashkent» и «My name is ...».',
+      },
+      'vocabularyItems': [
+        {
+          'word': 'I am from ...',
+          'uz': 'Men ...danman',
+          'ru': 'Я из ...',
+          'ipa': '/aɪ æm frɒm/',
+        },
+      ],
+      'grammarNote': {
+        'rule': 'Hello! My name is [Name]. I am from [City]. Nice to meet you.',
+        'simpleExplanationUz': 'Qayerdan ekaningizni aytish uchun «I am from + shahar» (yoki «I\'m from ...») tuzilmasini ishlating.',
+        'simpleExplanationRu': 'Чтобы назвать город, используйте конструкцию «I am from + город».',
+        'structure': 'I am from [City].',
+        'positiveExamples': ['I am from Tashkent.', 'I am from Samarkand.'],
+        'negativeExamples': ['I from Tashkent (missing verb \'am\')'],
+        'questions': ['Where are you from?'],
+        'commonMistakes': ['«I am» dagi \'am\' bog‘lovchi fe’lini tushirib qoldirish: «I from Tashkent».'],
+      },
+      'pronunciationFocus': {
+        'uz': '«from» so‘zi gap o‘rtasida /frəm/ shaklida yumshoq aytiladi.',
+        'ru': 'Предлог «from» в беглой речи звучит мягко — /frəm/.',
+      },
+      'examples': ['Hello! My name is Dilnoza. I am from Tashkent. Nice to meet you.'],
+      'guidedPractice': {
+        'uz': 'Dilnozaning audio namunasini tinglab, har bir gapdan keyin pauza qilib takrorlang.',
+        'ru': 'Прослушайте аудио Дилнозы и повторите по одной фразе.',
+      },
+      'independentPractice': {
+        'uz': 'O‘z tanishtiruv matningizni yozing/ayting va namunaviy javob hamda mezonlar bilan solishtiring.',
+        'ru': 'Подготовьте своё представление и сверьте его с образцом и критериями самооценки.',
+      },
+      'listeningRef': 'media_eng_a1_m1_self_intro_model',
+      'readingRef': 'lesson_eng_a1_m1_speaking_concept',
+      'speakingTask': {
+        'uz': 'Salomlashish, ism, shahar va «Nice to meet you.» qismlarini qo‘shib nutq tayyorlang.',
+        'ru': 'Подготовьте устный ответ с приветствием, именем, городом и фразой знакомства.',
+      },
+      'writingTask': {
+        'uz': 'Nutq tayanchingizni qisqa matn ko‘rinishida yozib tekshiring.',
+        'ru': 'Запишите черновик своего устного представления для самопроверки.',
+      },
+      'knowledgeCheck': 'q_eng_a1_m1_speaking_prompt',
+      'finalQuiz': 'q_eng_a1_m1_speaking_reinf',
+      'feedbackRules': {
+        'uz': 'O‘quvchi o‘zini 3 mezon asosida mustaqil baholaydi.',
+        'ru': 'Ученик самостоятельно оценивает ответ по 3 критериям.',
+      },
+      'summaryAndRevision': {
+        'uz': '«I am from ...» tuzilmasi M2 «to be» darslariga ko‘prik bo‘ladi.',
+        'ru': 'Конструкция «I am from ...» подготавливает к урокам глагола «to be» в модуле 2.',
+      },
+    },
     requiresMastery: false,
     steps: [
       LessonStep(
@@ -377,6 +605,7 @@ const Map<String, Lesson> a1LessonsData = {
         content: 'O‘zingizni qisqa va chiroyli tanishtirish uchun 3 ta qadam yetarli: 1) Salomlashing («Hello!»), 2) Ismingiz va shahringizni ayting («My name is ... I am from ...»), 3) Xushmuomalalik bilan yakunlang («Nice to meet you.»).',
         contentRu: 'Чтобы уверенно представиться, достаточно 3 шагов: 1) Поздоровайтесь («Hello!»), 2) Назовите имя и город («My name is ... I am from ...»), 3) Завершите фразой «Nice to meet you.».',
         highlightNotes: ['1. Hello! / Good morning!', '2. My name is [Name]. I am from [City].', '3. Nice to meet you.'],
+        highlightNotesRu: ['1. Hello! / Good morning!', '2. My name is [Имя]. I am from [Город].', '3. Nice to meet you.'],
       ),
       LessonStep(
         id: 'lesson_eng_a1_m1_speaking_audio',
@@ -399,8 +628,10 @@ const Map<String, Lesson> a1LessonsData = {
           posterAlt: 'Maktab hovlisida salomlashayotgan o‘quvchi va o‘qituvchi',
           posterAltUz: 'Maktab hovlisida salomlashayotgan o‘quvchi va o‘qituvchi',
           posterAltRu: 'Ученица и учитель приветствуют друг друга во дворе школы',
-          durationSeconds: 6.952,
+          durationSeconds: 4.185,
           reviewStatus: LessonMediaReviewStatus.approved,
+          attribution: 'Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)',
+          provenance: 'edge-tts-neural-bre-ame',
         ),
       ),
       LessonStep(
@@ -422,15 +653,15 @@ const Map<String, Lesson> a1LessonsData = {
           mode: QuestionMode.speakingPrompt,
           text: 'Ingliz tili to‘garagida o‘zingizni tanishtiring (salomlashish, ism, shahar va xushmuomalalik iborasi).',
           textRu: 'Представьтесь на занятии английского клуба (приветствие, имя, город и вежливая фраза).',
-          sampleResponse: 'Hello! My name is Dilnoza. I am from Tashkent. Nice to meet you.',
-          selfAssessmentNoticeUz: 'O‘zini baholash (mustaqil mashq): bu topshiriq rasmiy CEFR sertifikati bermaydi.',
-          selfAssessmentNoticeRu: 'Самооценка (самостоятельная практика): задание не даёт официального сертификата CEFR.',
           options: [],
+          sampleResponse: 'Hello! My name is Dilnoza. I am from Tashkent. Nice to meet you.',
           rubricCriteria: [
             RubricCriterion(id: 'crit_greet', labelUz: 'Salomlashish iborasi ishlatildi (Hello / Good morning)', labelRu: 'Использовано приветствие (Hello / Good morning)'),
             RubricCriterion(id: 'crit_name_city', labelUz: 'Ism va shahar «am/is» fe’li bilan to‘g‘ri aytildi (My name is ... I am from ...)', labelRu: 'Имя и город названы с глаголом «am/is» (My name is ... I am from ...)'),
             RubricCriterion(id: 'crit_polite', labelUz: 'Suhbat «Nice to meet you.» bilan yakunlandi', labelRu: 'Речь завершена фразой «Nice to meet you.»'),
           ],
+          selfAssessmentNoticeUz: 'O‘zini baholash (mustaqil mashq): bu topshiriq rasmiy CEFR sertifikati bermaydi.',
+          selfAssessmentNoticeRu: 'Самооценка (самостоятельная практика): задание не даёт официального сертификата CEFR.',
           difficulty: QuestionDifficulty.easy,
           explanation: 'Namunadagi uch qismli tuzilma (salomlashish + ism/shahar + Nice to meet you.) A1 darajasida tabiiy tanishtiruv hisoblanadi.',
           explanationRu: 'Трёхчастная структура из образца (приветствие + имя/город + Nice to meet you.) соответствует уровню A1.',
@@ -483,6 +714,71 @@ const Map<String, Lesson> a1LessonsData = {
     summaryRu: 'Самостоятельная проверка по 1-му модулю: выбор вежливых реплик в новой ситуации общения.',
     officialCefrDisclaimerUz: 'Bu modul yakuniy tekshiruvi ichki o‘quv bosqichini ochadi va rasmiy CEFR sertifikati bermaydi.',
     officialCefrDisclaimerRu: 'Эта проверка модуля открывает следующий учебный блок и не заменяет официальный сертификат CEFR.',
+    pedagogy17: {
+      'intro': {
+        'uz': '1-modulda o‘rgangan barcha salomlashish va tanishtiruv ko‘nikmalaringizni yangi hayotiy vaziyatda sinab ko‘ring.',
+        'ru': 'Проверьте все навыки приветствия и знакомства из 1-го модуля в новой жизненной ситуации.',
+      },
+      'learningObjective': {
+        'uz': 'O‘quvchi qabulxonadagi yangi muloqot vaziyatida kamida 70% ball bilan 2-modulni ochadi.',
+        'ru': 'Ученик решает новую диалоговую задачу в приёмной с результатом от 70% для перехода к модулю 2.',
+      },
+      'warmUp': {
+        'uz': 'Qabulxonada yangi o‘qituvchi bilan birinchi bor gaplashayotganingizni tasavvur qiling.',
+        'ru': 'Представьте, что вы впервые обращаетесь к преподавателю на стойке регистрации.',
+      },
+      'vocabularyItems': [
+        {
+          'word': 'Good afternoon',
+          'uz': 'Xayrli kun',
+          'ru': 'Добрый день',
+          'ipa': '/ɡʊd ˌɑːftəˈnuːn/',
+        },
+      ],
+      'grammarNote': {
+        'rule': 'Polite Greeting + Self-Introduction',
+        'simpleExplanationUz': 'Suhbat boshida salomlashib, so‘ng o‘z ismingizni «I\'m ...» yoki «My name is ...» bilan aytasiz.',
+        'simpleExplanationRu': 'В начале беседы поприветствуйте собеседника и назовите своё имя.',
+        'structure': 'Good afternoon! My name is [Name].',
+        'positiveExamples': ['Good afternoon, Miss Nilufar. My name is Anvar.'],
+        'negativeExamples': ['Good night, Miss Nilufar. (wrong time/purpose)'],
+        'questions': ['How are you?'],
+        'commonMistakes': ['Suhbat boshida xayrlashish iborasini tanlash.'],
+      },
+      'pronunciationFocus': {
+        'uz': '«afternoon» so‘zida urg‘u oxirgi bo‘g‘inga tushadi: /ˌɑːftəˈnuːn/.',
+        'ru': 'В слове «afternoon» главное ударение падает на последний слог.',
+      },
+      'examples': ['Anvar: Good afternoon, Miss Nilufar. My name is Anvar.'],
+      'guidedPractice': {
+        'uz': 'Sinov savolini diqqat bilan o‘qing va kontekstga mos javobni tanlang.',
+        'ru': 'Внимательно прочитайте контекст ситуации и выберите уместную реплику.',
+      },
+      'independentPractice': {
+        'uz': 'Agar birinchi urinish muvaffaqiyatsiz bo‘lsa, boshqa vaziyatli qayta sinov beriladi.',
+        'ru': 'При неудачной попытке предлагается альтернативная ситуация для повторной проверки.',
+      },
+      'listeningRef': 'media_eng_a1_m1_morning_gate_dialogue',
+      'readingRef': 'lesson_eng_a1_u1_cp_concept',
+      'speakingTask': {
+        'uz': 'To‘g‘ri javobni tanlagach, jumlani ovoz chiqarib o‘qing.',
+        'ru': 'После выбора правильного ответа прочтите фразу вслух.',
+      },
+      'writingTask': {
+        'uz': 'Yangi suhbatdosh uchun 2 gapli salomlashuv tuzing.',
+        'ru': 'Составьте приветствие из 2 фраз для нового знакомого.',
+      },
+      'knowledgeCheck': 'q_eng_a1_u1_cp_main',
+      'finalQuiz': 'q_eng_a1_u1_cp_reinf',
+      'feedbackRules': {
+        'uz': 'Har bir chalg‘ituvchi javob uchun aniq xato sababi beriladi.',
+        'ru': 'Для каждого неверного варианта указана конкретная причина ошибки.',
+      },
+      'summaryAndRevision': {
+        'uz': '1-modul sinovi muvaffaqiyatli yakunlansa, 2-modul («To be» va maktab hayoti) ochiladi.',
+        'ru': 'Успешная сдача проверки открывает 2-й модуль («To be» и школьная жизнь).',
+      },
+    },
     requiresMastery: true,
     steps: [
       LessonStep(
@@ -539,9 +835,9 @@ const Map<String, Lesson> a1LessonsData = {
       mode: QuestionMode.conversationCompletion,
       text: 'Anvar qabulxonada Miss Nilufarning savoliga qanday tabiiy javob beradi?',
       textRu: 'Как Анвар естественно ответит на вопрос мисс Нилуфар в библиотеке?',
-      dialogueContext: ['Miss Nilufar: «Nice to meet you, Anvar! How are you today?»', 'Anvar: «___»'],
       options: ['I\'m fine, thank you. And you?', 'My name is library.', 'Good night, thank you.'],
       correctIndex: 0,
+      dialogueContext: ['Miss Nilufar: «Nice to meet you, Anvar! How are you today?»', 'Anvar: «___»'],
       mistakeFeedbackByOption: {
         'My name is library.': LocalizedFeedback(uz: '«How are you?» ahvolingizni so‘raydi, ismingizni yoki joy nomini emas.', ru: 'Вопрос «How are you?» спрашивает о самочувствии, а не о названии места.'),
         'Good night, thank you.': LocalizedFeedback(uz: '«Good night» xayrlashish iborasi; ahvol so‘ralganda «I\'m fine, thank you.» deyiladi.', ru: '«Good night» — прощание на ночь; на вопрос о делах отвечают «I\'m fine, thank you.».'),
@@ -563,9 +859,10 @@ const Map<String, Lesson> a1LessonsData = {
       mode: QuestionMode.conversationCompletion,
       text: 'Murabbiy Rustam Layloning tanishuviga qanday javob qaytaradi?',
       textRu: 'Как тренер Рустам ответит на представление Лейлы?',
-      dialogueContext: ['Laylo sport murabbiyi Rustam bilan soat 08:30 da uchrashdi.', 'Laylo: «Good morning, Coach Rustam! I\'m Laylo. I am from Samarkand.»', 'Coach Rustam: «Good morning, Laylo! ___»'],
       options: ['Nice to meet you, Laylo!', 'What is Samarkand?', 'Goodbye, Laylo!'],
       correctIndex: 0,
+      dialogueContext: ['Laylo sport murabbiyi Rustam bilan soat 08:30 da uchrashdi.', 'Laylo: «Good morning, Coach Rustam! I\'m Laylo. I am from Samarkand.»', 'Coach Rustam: «Good morning, Laylo! ___»'],
+      dialogueContextRu: ['Лейла встретила спортивного тренера Рустама в 08:30 утра.', 'Лейла: «Good morning, Coach Rustam! I\'m Laylo. I am from Samarkand.»', 'Тренер Рустам: «Good morning, Laylo! ___»'],
       mistakeFeedbackByOption: {
         'What is Samarkand?': LocalizedFeedback(uz: 'Yangi tanishgan o‘quvchiga avval «Nice to meet you» bilan xushmuomala javob beriladi.', ru: 'При первом знакомстве сначала вежливо отвечают «Nice to meet you».'),
         'Goodbye, Laylo!': LocalizedFeedback(uz: 'Ular endigina uchrashishdi, shuning uchun xayrlashish o‘rinsiz.', ru: 'Они только что встретились, поэтому прощаться неуместно.'),
@@ -594,6 +891,77 @@ const Map<String, Lesson> a1LessonsData = {
     estimatedMinutes: 5,
     summary: 'I — men, you — siz, he — u (erkak), she — u (ayol). I bilan am, you bilan are, he va she bilan is ishlatiladi. Student — o‘quvchi.',
     summaryRu: 'I — я, you — вы/ты, he — он, she — она. С I используется am, с you — are, с he и she — is.',
+    pedagogy17: {
+      'intro': {
+        'uz': 'Ingliz tilida kim haqida gapirayotganimizga qarab «to be» fe’li am, are yoki is ko‘rinishini oladi.',
+        'ru': 'В английском языке глагол «to be» меняется на am, are или is в зависимости от подлежащего.',
+      },
+      'learningObjective': {
+        'uz': 'O‘quvchi I am, You are, He/She is shakllarini o‘zbekcha tarjimasi bilan to‘g‘ri tanlaydi.',
+        'ru': 'Ученик правильно выбирает формы I am, You are и He/She is.',
+      },
+      'warmUp': {
+        'uz': 'Oldingi darsdagi «I\'m Aziza» jumlasidagi «\'m» nimani bildiradi?',
+        'ru': 'Что означает сокращение «\'m» в предложении «I\'m Aziza» из прошлого урока?',
+      },
+      'vocabularyItems': [
+        {
+          'word': 'student',
+          'uz': 'o‘quvchi / talaba',
+          'ru': 'ученик / студент',
+          'ipa': '/ˈstjuːdənt/',
+        },
+        {
+          'word': 'teacher',
+          'uz': 'o‘qituvchi',
+          'ru': 'учитель',
+          'ipa': '/ˈtiːtʃə/',
+        },
+      ],
+      'grammarNote': {
+        'rule': 'I + am | You/We/They + are | He/She/It + is',
+        'simpleExplanationUz': 'O‘zbek tilida «Men o‘quvchiman» gapida fe’l oxirda qo‘shimcha bo‘ladi, ingliz tilida esa egadan darhol keyin am/is/are keladi.',
+        'simpleExplanationRu': 'В английском языке связка am/is/are ставится сразу после подлежащего и не опускается.',
+        'structure': 'Subject + am/is/are + a/an + noun',
+        'positiveExamples': ['I am a student.', 'You are a student.', 'She is a teacher.'],
+        'negativeExamples': ['I am not a teacher.', 'She is not a student.'],
+        'questions': ['Are you a student?', 'Is she a teacher?'],
+        'commonMistakes': ['«I is a student» deyish yoki «a» artiklini tushirib qoldirish.'],
+      },
+      'pronunciationFocus': {
+        'uz': '«I am» tez nutqda /aɪm/, «She is» esa /ʃiːz/ tarzida qisqartirilishi mumkin.',
+        'ru': 'В разговорной речи «I am» часто звучит как /aɪm/, а «She is» как /ʃiːz/.',
+      },
+      'examples': ['I am a student.', 'You are a student.', 'She is a student.'],
+      'guidedPractice': {
+        'uz': 'Namuna gaplardagi am, are va is o‘rnini solishtiring.',
+        'ru': 'Сравните употребление am, are и is в примерах.',
+      },
+      'independentPractice': {
+        'uz': '«I ___ a student» va «She ___ a teacher» gaplarini mustaqil to‘ldiring.',
+        'ru': 'Самостоятельно заполните пропуски в двух различных предложениях.',
+      },
+      'listeningRef': 'media_eng_starter_dialogue',
+      'readingRef': 'lesson_eng_foundation_02_example',
+      'speakingTask': {
+        'uz': 'O‘zingiz va do‘stingiz haqida 2 ta gap ayting: «I am a student. She is a teacher.»',
+        'ru': 'Произнесите 2 фразы: «I am a student. She is a teacher.».',
+      },
+      'writingTask': {
+        'uz': '«He is ...» va «I am ...» bilan 2 ta gap yozing.',
+        'ru': 'Напишите 2 предложения с «He is ...» и «I am ...».',
+      },
+      'knowledgeCheck': 'q_lesson_eng_foundation_02',
+      'finalQuiz': 'q_lesson_eng_foundation_02_practice',
+      'feedbackRules': {
+        'uz': 'Har bir olmosh uchun mos «to be» shakli eslatiladi.',
+        'ru': 'При ошибке напоминается соответствие местоимения и формы «to be».',
+      },
+      'summaryAndRevision': {
+        'uz': 'I -> am, you -> are, he/she -> is qoidasi keyingi Present Simple darsiga asos bo‘ladi.',
+        'ru': 'Правило I -> am, you -> are, he/she -> is служит базой для следующих уроков.',
+      },
+    },
     requiresMastery: false,
     steps: [
       LessonStep(
@@ -688,6 +1056,89 @@ const Map<String, Lesson> a1LessonsData = {
     estimatedMinutes: 7,
     summary: 'O‘zbek tilidan farqli ravishda ingliz tilida fe’l egadan keyin keladi (SVO tartibi). Maktab so‘zlari va so‘z tartibini mashq qilasiz.',
     summaryRu: 'В отличие от узбекского (SOV), в английском языке глагол стоит сразу после подлежащего (SVO). Отработаем школьную лексику и порядок слов.',
+    pedagogy17: {
+      'intro': {
+        'uz': 'O‘zbekcha «O‘quvchilar sinfda qaydlar yozadi» gapida fe’l oxirida keladi, inglizchada esa «Students write notes in the classroom.» — fe’l darhol egadan keyin turadi.',
+        'ru': 'В английском предложении сказуемое следует сразу за подлежащим (Subject + Verb + Object + Place).',
+      },
+      'learningObjective': {
+        'uz': 'O‘quvchi 4 ta maktab so‘zini o‘rganadi, bo‘laklardan SVO gap tuzadi va 3-shaxs -s xatosini tuzatadi.',
+        'ru': 'Ученик осваивает 4 школьных слова, собирает предложение в порядке SVO и исправляет ошибку с -s.',
+      },
+      'warmUp': {
+        'uz': 'Maktab sumkangizda nimalar bor? «notebook» so‘zini eslaysizmi?',
+        'ru': 'Что лежит у вас в школьном рюкзаке?',
+      },
+      'vocabularyItems': [
+        {
+          'word': 'notebook',
+          'uz': 'daftar',
+          'ru': 'тетрадь',
+          'ipa': '/ˈnəʊtbʊk/',
+        },
+        {
+          'word': 'classroom',
+          'uz': 'sinf xonasi',
+          'ru': 'классная комната',
+          'ipa': '/ˈklɑːsruːm/',
+        },
+        {
+          'word': 'schedule',
+          'uz': 'dars jadvali',
+          'ru': 'расписание',
+          'ipa': '/ˈʃedjuːl/',
+        },
+        {
+          'word': 'homework',
+          'uz': 'uy vazifasi',
+          'ru': 'домашнее задание',
+          'ipa': '/ˈhəʊmwɜːk/',
+        },
+      ],
+      'grammarNote': {
+        'rule': 'Subject + Verb + Object + Place/Time (SVO)',
+        'simpleExplanationUz': 'Ingliz gapining qat’iy tartibi: 1) Kim? (Students), 2) Nima qiladi? (write), 3) Nimani? (notes), 4) Qayerda? (in the classroom).',
+        'simpleExplanationRu': 'Строгий порядок слов: 1) Кто? (Students), 2) Что делают? (write), 3) Что? (notes), 4) Где? (in the classroom).',
+        'structure': 'Subject + Verb(+s) + Object + Place',
+        'positiveExamples': ['Students write notes in the classroom.', 'We open our notebooks at nine.'],
+        'negativeExamples': ['Students in the classroom notes write. (Uzbek SOV interference)'],
+        'questions': ['Do students write notes in the classroom?'],
+        'commonMistakes': ['O‘zbekcha tartibda fe’lni gap oxiriga surish yoki \'he/she\' bilan \'-s/-es\' tushirib qoldirish.'],
+      },
+      'pronunciationFocus': {
+        'uz': '«schedule» so‘zi Britancha /ˈʃedjuːl/ va Amerikancha /ˈskedʒuːl/ tarzida aytiladi.',
+        'ru': 'Слово «schedule» произносится как /ˈʃedjuːl/ (BrE) или /ˈskedʒuːl/ (AmE).',
+      },
+      'examples': ['Students write notes in the classroom.', 'He goes to school at eight.'],
+      'guidedPractice': {
+        'uz': '4 ta maktab kartochkasi bilan so‘zlarni mustahkamlang.',
+        'ru': 'Повторите 4 школьных слова по карточкам.',
+      },
+      'independentPractice': {
+        'uz': 'Aralash so‘zlardan to‘g‘ri ingliz gapini yig‘ing va xatoli gapni tuzating.',
+        'ru': 'Соберите предложение из слов и исправьте ошибку в другом предложении.',
+      },
+      'listeningRef': 'media_eng_a1_m2_notebook',
+      'readingRef': 'lesson_eng_a1_m2_sb_visual',
+      'speakingTask': {
+        'uz': 'O‘rganilgan SVO qolipida «Students write notes in the classroom.» gapini urg‘u bilan ayting.',
+        'ru': 'Прочитайте вслух предложение «Students write notes in the classroom.» в порядке SVO.',
+      },
+      'writingTask': {
+        'uz': 'Sinfdagi bir odat haqida SVO tartibida 1 ta gap yozing.',
+        'ru': 'Напишите 1 предложение о школьном распорядке в порядке SVO.',
+      },
+      'knowledgeCheck': 'q_eng_a1_m2_order_1',
+      'finalQuiz': 'q_eng_a1_m2_err_1',
+      'feedbackRules': {
+        'uz': 'SOV so‘z tartibi xatosi va -es qo‘shimchasi qoidasi tushuntiriladi.',
+        'ru': 'Объясняется ошибка порядка слов SOV и правило окончания -es в 3-м лице.',
+      },
+      'summaryAndRevision': {
+        'uz': 'SVO tartibi va maktab so‘zlari keying Present Simple darsida mustahkamlanadi.',
+        'ru': 'Порядок слов SVO и школьная лексика закрепляются в следующем уроке.',
+      },
+    },
     requiresMastery: false,
     steps: [
       LessonStep(
@@ -721,6 +1172,7 @@ const Map<String, Lesson> a1LessonsData = {
           altUz: 'Sinf xonasida yashil doska, dars jadvali belgisi, parta ustida ochiq daftar, qalam va olma',
           altRu: 'Школьный класс с зелёной доской, сеткой расписания, партой, открытой тетрадью, карандашом и яблоком',
           reviewStatus: LessonMediaReviewStatus.approved,
+          provenance: 'local-svg-playwright-chromium',
         ),
       ),
       LessonStep(
@@ -745,9 +1197,9 @@ const Map<String, Lesson> a1LessonsData = {
             exampleUz: 'Mening daftarim parta ustida.',
             exampleRu: 'Моя тетрадь на парте.',
             audioSrc: '/lesson-media/english/a1/a1-m2-notebook.wav',
-            imageSrc: '/lesson-media/english/a1/a1-m2-school-classroom.png',
-            alt: 'Sinf xonasida parta ustida ochiq holda turgan oq varaqli yozuv buyumi va qalam',
-            altRu: 'Раскрытый белый бумажный блок с листами и карандаш на парте в классе',
+            imageSrc: '/lesson-media/english/a1/a1-everyday-objects.png',
+            alt: 'Oltita kundalik buyum to‘plami: yuqori chap katakchada binafsha jildli o‘quv buyumi, kalit, chashka, olma, ryukzak va siferblat',
+            altRu: 'Набор из шести повседневных предметов: фиолетовый учебный блокнот слева сверху, ключ, чашка, яблоко, рюкзак и циферблат',
           ),
           LessonFlashcard(
             id: 'fc_eng_a1_m2_2',
@@ -843,9 +1295,9 @@ const Map<String, Lesson> a1LessonsData = {
       mode: QuestionMode.errorCorrection,
       text: '«He go to school at eight.» gapidagi xatoni tuzatilgan to‘g‘ri variantni tanlang:',
       textRu: 'Выберите исправленный вариант предложения «He go to school at eight.»:',
-      sentenceWithError: 'He go to school at eight.',
       options: ['He goes to school at eight.', 'He going to school at eight.', 'He is go to school at eight.', 'He to school goes at eight.'],
       correctIndex: 0,
+      sentenceWithError: 'He go to school at eight.',
       mistakeFeedbackByOption: {
         'He going to school at eight.': LocalizedFeedback(uz: '«He going» yordamchi fe’lsiz xato, shuningdek har kungi odat uchun Present Simple («goes») ishlatiladi.', ru: '«He going» неверно без вспомогательного глагола; для регулярного действия нужен Present Simple («goes»).'),
         'He is go to school at eight.': LocalizedFeedback(uz: 'O‘zbek tilidagi «boradi» ma’nosida «is» va asosiy fe’l («go») birga qo‘yilmaydi — «goes» deyiladi.', ru: 'Глаголы «is» и «go» нельзя ставить вместе для обычного действия — нужна форма «goes».'),
@@ -875,6 +1327,77 @@ const Map<String, Lesson> a1LessonsData = {
     estimatedMinutes: 6,
     summary: 'Oila a’zolari va sinfdoshlarning kundalik odatlarini Present Simple zamonida to‘g‘ri yozishni mashq qilasiz.',
     summaryRu: 'Вы отработаете правильное написание форм Present Simple для описания привычек семьи и одноклассников.',
+    pedagogy17: {
+      'intro': {
+        'uz': 'Har kuni takrorlanadigan ishlar haqida gapirganda «I/we/they» bilan fe’l o‘zgarmaydi, «he/she/my sister» bilan esa «-s/-es/-ies» oladi.',
+        'ru': 'Для регулярных действий с «I/we/they» глагол остаётся в базовой форме, а с «he/she/my sister» получает окончание «-s/-es/-ies».',
+      },
+      'learningObjective': {
+        'uz': 'O‘quvchi «study -> studies» o‘zgarishini yozma kiritishda to‘g‘ri qo‘llaydi.',
+        'ru': 'Ученик верно применяет чередование «study -> studies» при заполнении пропуска.',
+      },
+      'warmUp': {
+        'uz': '«cry -> cries» kabi «undosh + y» bilan tugagan fe’llarni eslang.',
+        'ru': 'Вспомните изменение глаголов на «согласная + y» в 3-м лице единственного числа.',
+      },
+      'vocabularyItems': [
+        {
+          'word': 'study',
+          'uz': 'o‘qimoq / o‘rganmoq',
+          'ru': 'учиться / изучать',
+          'ipa': '/ˈstʌdi/',
+        },
+        {
+          'word': 'together',
+          'uz': 'birga',
+          'ru': 'вместе',
+          'ipa': '/təˈɡeðə/',
+        },
+      ],
+      'grammarNote': {
+        'rule': 'Consonant + y -> -ies (study -> studies)',
+        'simpleExplanationUz': 'Fe’l «undosh + y» harfi bilan tugasa va ega «he / she / it» bo‘lsa, «y» o‘rniga «-ies» yoziladi.',
+        'simpleExplanationRu': 'Если глагол оканчивается на «согласная + y», то в 3-м лице ед. ч. «y» меняется на «-ies».',
+        'structure': 'My sister + studies + English.',
+        'positiveExamples': ['My sister studies English every morning.', 'We go to school together.'],
+        'negativeExamples': ['My sister doesn\'t study at night.'],
+        'questions': ['Does your sister study English?'],
+        'commonMistakes': ['«My sister study» (3-shaxs qo‘shimchasini tushirish) yoki «studys» deb yozish.'],
+      },
+      'pronunciationFocus': {
+        'uz': '«studies» so‘zi /ˈstʌdiz/ deb yumshoq /z/ tovushi bilan tugaydi.',
+        'ru': 'Форма «studies» произносится со звонким /z/ на конце: /ˈstʌdiz/.',
+      },
+      'examples': ['My brother finishes homework in the afternoon.', 'They walk to the park on Sundays.'],
+      'guidedPractice': {
+        'uz': '«study» fe’lining «he/she» bilan qanday o‘zgarishini misolda ko‘ring.',
+        'ru': 'Изучите пример изменения глагола «study» в 3-м лице.',
+      },
+      'independentPractice': {
+        'uz': 'Bo‘sh joyga to‘g‘ri fe’l shaklini yozib kiriting.',
+        'ru': 'Введите правильную форму глагола в пропуск.',
+      },
+      'listeningRef': 'media_eng_a1_grammar_daily_routine',
+      'readingRef': 'lesson_eng_a1_m2_dl_visual',
+      'speakingTask': {
+        'uz': 'Opa-ukangiz yoki do‘stingiz har kuni nima qilishi haqida 1 gap ayting.',
+        'ru': 'Скажите вслух 1 фразу о том, что ваш друг или сестра делает каждый день.',
+      },
+      'writingTask': {
+        'uz': '«studies» so‘zi bilan 1 ta yangi gap yozing.',
+        'ru': 'Напишите 1 предложение со словом «studies».',
+      },
+      'knowledgeCheck': 'q_eng_a1_m2_daily_fill',
+      'finalQuiz': 'q_eng_a1_m2_daily_order',
+      'feedbackRules': {
+        'uz': '«y -> ies» imlo qoidasi eslatiladi.',
+        'ru': 'При ошибке напоминается правило правописания «y -> ies».',
+      },
+      'summaryAndRevision': {
+        'uz': '2-modul yakuniy sinoviga tayyorgarlik tugallanadi.',
+        'ru': 'Завершается подготовка к проверке 2-го модуля.',
+      },
+    },
     requiresMastery: false,
     steps: [
       LessonStep(
@@ -886,6 +1409,7 @@ const Map<String, Lesson> a1LessonsData = {
         content: 'Present Simple zamonida «he», «she» yoki «my sister» kabi bitta shaxs ega bo‘lsa, «undosh + y» bilan tugagan fe’llarda «y» harfi «-ies» ga aylanadi: «study» -> «studies», «try» -> «tries».',
         contentRu: 'В Present Simple с подлежащим в 3-м лице единственного числа (he, she, my sister) у глаголов на «согласная + y» буква «y» заменяется на «-ies»: «study» -> «studies».',
         highlightNotes: ['I / We / They -> study', 'He / She / My sister -> studies', 'Play (unli + y) -> plays (y tushmaydi)'],
+        highlightNotesRu: ['I / We / They -> study', 'He / She / My sister -> studies', 'Play (гласная + y) -> plays (буква y сохраняется)'],
       ),
       LessonStep(
         id: 'lesson_eng_a1_m2_dl_visual',
@@ -907,6 +1431,7 @@ const Map<String, Lesson> a1LessonsData = {
           altUz: 'Sinf xonasida yashil doska, dars jadvali belgisi, parta ustida ochiq daftar, qalam va olma',
           altRu: 'Школьный класс с зелёной доской, сеткой расписания, партой, открытой тетрадью, карандашом и яблоком',
           reviewStatus: LessonMediaReviewStatus.approved,
+          provenance: 'local-svg-playwright-chromium',
         ),
       ),
       LessonStep(
@@ -928,9 +1453,9 @@ const Map<String, Lesson> a1LessonsData = {
           mode: QuestionMode.fillBlank,
           text: 'Qavsdagi fe’lni mos shaklda yozing: «My sister ___ (study) English at school every morning.»',
           textRu: 'Вставьте глагол в нужной форме: «My sister ___ (study) English at school every morning.»',
-          blankTemplate: 'My sister ___ English at school every morning.',
           options: [],
           acceptedAnswers: ['studies'],
+          blankTemplate: 'My sister ___ English at school every morning.',
           difficulty: QuestionDifficulty.easy,
           explanation: '«My sister» (she) 3-shaxs birlik bo‘lgani uchun «study» fe’li «studies» shakliga o‘zgaradi.',
           explanationRu: '«My sister» (she) — 3-е лицо ед. ч., поэтому «study» меняется на «studies».',
@@ -977,6 +1502,77 @@ const Map<String, Lesson> a1LessonsData = {
     estimatedMinutes: 10,
     summary: 'Kundalik odatlarni tasvirlashda Present Simple tasdiq (I walk / he walks), inkor (don\'t / doesn\'t) va savol (Do / Does) qoidalarini o‘rganasiz.',
     summaryRu: 'Вы освоите утверждения (I walk / he walks), отрицания (don\'t / doesn\'t) и вопросы (Do / Does) в Present Simple.',
+    pedagogy17: {
+      'intro': {
+        'uz': 'Har kuni bajaradigan odatlarimiz uchun Present Simple zamoni ishlatiladi; u «to be» (am/is/are) bilan aralashtirilmaydi.',
+        'ru': 'Для регулярных привычек используется Present Simple; его нельзя смешивать с конструкцией «to be» (am/is/are).',
+      },
+      'learningObjective': {
+        'uz': 'O‘quvchi 3-shaxs birlikda «does» va ko‘plikda inkor «don\'t» shakllarini to‘g‘ri tanlaydi.',
+        'ru': 'Ученик правильно выбирает «does» для 3-го лица ед. ч. и «don\'t» для множественного числа.',
+      },
+      'warmUp': {
+        'uz': '«I am a student» («to be») va «I walk to school» (harakat) orasidagi farq nima?',
+        'ru': 'В чём разница между «I am a student» и «I walk to school»?',
+      },
+      'vocabularyItems': [
+        {
+          'word': 'every evening',
+          'uz': 'har oqshom',
+          'ru': 'каждый вечер',
+          'ipa': '/ˈevri ˈiːvnɪŋ/',
+        },
+        {
+          'word': 'take the bus',
+          'uz': 'avtobusga minmoq',
+          'ru': 'ехать на автобусе',
+          'ipa': '/teɪk ðə bʌs/',
+        },
+      ],
+      'grammarNote': {
+        'rule': 'Present Simple: Verb / Verb+s | Negative: don\'t / doesn\'t + base verb | Question: Do / Does + Subject + base verb?',
+        'simpleExplanationUz': '«I/you/we/they» bilan fe’lning asosiy shakli va «don\'t / Do» ishlatiladi. «He/she/it» bilan esa tasdiqda «-s/-es» qo‘shiladi, inkor va savolda «doesn\'t / Does» keladi.',
+        'simpleExplanationRu': 'С «I/you/we/they» используется начальная форма глагола и «don\'t / Do». С «he/she/it» в утверждении добавляется «-s/-es», а в отрицании и вопросе ставится «doesn\'t / Does».',
+        'structure': 'Subject + don\'t / doesn\'t + Verb(base)',
+        'positiveExamples': ['I walk at eight o\'clock.', 'My sister takes the bus.', 'My brother does his homework.'],
+        'negativeExamples': ['They don\'t go to school on Sundays.', 'She doesn\'t take the bus.'],
+        'questions': ['Do you walk to school every day?', 'Does he do his homework?'],
+        'commonMistakes': ['«is do» kabi «to be» + fe’l qo‘shish, 3-shaxsda «do» dan «-es» ni tushirish yoki «They doesn\'t» deyish.'],
+      },
+      'pronunciationFocus': {
+        'uz': '«does» so‘zi /dʌz/ deb o‘qiladi («duz» emas!), «doesn\'t» esa /ˈdʌznt/.',
+        'ru': 'Слово «does» читается /dʌz/, а отрицание «doesn\'t» — /ˈdʌznt/.',
+      },
+      'examples': ['Aziza: Do you walk to school every day?', 'Ben: Yes, I walk at eight o\'clock, and my sister takes the bus.'],
+      'guidedPractice': {
+        'uz': 'Aziza va Ben suhbatini tinglab, «walk» va «takes» farqini kuzating.',
+        'ru': 'Прослушайте диалог Азизы и Бена, обратив внимание на «walk» и «takes».',
+      },
+      'independentPractice': {
+        'uz': '«My brother ___ his homework» va «They ___ go to school» mashqlarini bajaring.',
+        'ru': 'Выполните задания на выбор «does» и «don\'t».',
+      },
+      'listeningRef': 'media_eng_a1_grammar_daily_routine',
+      'readingRef': 'eng_gram_step_1',
+      'speakingTask': {
+        'uz': 'Maktabga qanday borishingiz haqida 1 gap ayting: «I walk to school» yoki «I take the bus.»',
+        'ru': 'Скажите вслух, как вы добираетесь до школы.',
+      },
+      'writingTask': {
+        'uz': '«don\'t» va «does» so‘zlari bilan 2 ta gap yozing.',
+        'ru': 'Напишите 2 предложения со словами «don\'t» и «does».',
+      },
+      'knowledgeCheck': 'q_eng_gram_01',
+      'finalQuiz': 'q_eng_gram_reinf_01',
+      'feedbackRules': {
+        'uz': 'O‘zbekcha L1 xatolari (copula aralashtirish, -s tushirish) aniq izohlanadi.',
+        'ru': 'Ошибки интерференции (смешение с to be, пропуск -s) подробно объясняются.',
+      },
+      'summaryAndRevision': {
+        'uz': 'Present Simple qoidalari A1 2-modul sinoviga tayyorlaydi.',
+        'ru': 'Правила Present Simple подготавливают к итоговой проверке 2-го модуля.',
+      },
+    },
     requiresMastery: false,
     steps: [
       LessonStep(
@@ -990,6 +1586,7 @@ const Map<String, Lesson> a1LessonsData = {
         content: 'Kundalik takrorlanadigan harakatlar uchun Present Simple ishlatiladi: I/you/we/they + fe’l («don\'t»), he/she/it + fe’l-s/-es («doesn\'t»). Diqqat: harakat fe’li oldiga «is/are» qo‘yilmaydi («is do» xato).',
         contentRu: 'Для регулярных действий используется Present Simple: I/you/we/they + глагол («don\'t»), he/she/it + глагол-s/-es («doesn\'t»). Важно: не ставьте «is/are» перед обычным глаголом.',
         highlightNotes: ['He / She / My brother -> does / goes / takes', 'I / You / We / They -> do / go / take / don\'t', 'He / She / It inkori -> doesn\'t + asosiy fe’l'],
+        highlightNotesRu: ['He / She / My brother -> does / goes / takes', 'I / You / We / They -> do / go / take / don\'t', 'Отрицание для He / She / It -> doesn\'t + начальная форма глагола'],
       ),
       LessonStep(
         id: 'eng_gram_step_2_media',
@@ -1012,8 +1609,10 @@ const Map<String, Lesson> a1LessonsData = {
           posterAlt: 'Sinf xonasida parta ustidagi daftar, qalam va yashil doska',
           posterAltUz: 'Sinf xonasida parta ustidagi daftar, qalam va yashil doska',
           posterAltRu: 'Школьная парта с тетрадью, карандашом и зелёной доской в классе',
-          durationSeconds: 6.11,
+          durationSeconds: 5.088,
           reviewStatus: LessonMediaReviewStatus.approved,
+          attribution: 'Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)',
+          provenance: 'edge-tts-neural-bre-ame',
         ),
       ),
       LessonStep(
@@ -1096,6 +1695,71 @@ const Map<String, Lesson> a1LessonsData = {
     summaryRu: 'Проверка 2-го модуля: формы 3-го лица единственного числа и исправление ошибок отрицания.',
     officialCefrDisclaimerUz: 'Bu modul sinovi 3-modulni ochadi; rasmiy CEFR sertifikati bermaydi.',
     officialCefrDisclaimerRu: 'Эта проверка открывает 3-й модуль и не даёт официального сертификата CEFR.',
+    pedagogy17: {
+      'intro': {
+        'uz': '2-modulda o‘rganilgan «to be» va Present Simple qoidalarini yangi jadval vaziyatida sinang.',
+        'ru': 'Проверьте правила «to be» и Present Simple в новой ситуации с расписанием на неделю.',
+      },
+      'learningObjective': {
+        'uz': 'O‘quvchi 3-shaxs «-es» qo‘shimchasini to‘g‘ri yozadi va «doesn\'t» bilan xatoni tuzatadi.',
+        'ru': 'Ученик верно пишет окончание «-es» и исправляет ошибку с «doesn\'t».',
+      },
+      'warmUp': {
+        'uz': '«ch» harf birikmasi bilan tugaydigan «watch» fe’li «she» bilan qanday yoziladi?',
+        'ru': 'Как пишется глагол «watch» в форме «she»?',
+      },
+      'vocabularyItems': [
+        {
+          'word': 'watch',
+          'uz': 'tomosha qilmoq',
+          'ru': 'смотреть',
+          'ipa': '/wɒtʃ/',
+        },
+      ],
+      'grammarNote': {
+        'rule': '-ch, -sh, -s, -x, -o -> + -es',
+        'simpleExplanationUz': '«watch» kabi -ch bilan tugagan fe’llarga «he/she/it» da «-es» qo‘shiladi: «watches».',
+        'simpleExplanationRu': 'К глаголам на -ch, -sh, -s, -x, -o в 3-м лице ед. ч. добавляется «-es».',
+        'structure': 'Dilnoza watches cartoons on Saturday.',
+        'positiveExamples': ['Dilnoza watches cartoons on Saturday evenings.'],
+        'negativeExamples': ['She doesn\'t watch TV in the morning.'],
+        'questions': ['Does Dilnoza watch cartoons?'],
+        'commonMistakes': ['«watchs» deb \'e\' ni tushirib yuborish.'],
+      },
+      'pronunciationFocus': {
+        'uz': '«watches» /ˈwɒtʃɪz/ — oxirida alohida bo‘g‘in eshitiladi.',
+        'ru': 'В «watches» /ˈwɒtʃɪz/ окончание образует дополнительный слог.',
+      },
+      'examples': ['Dilnoza watches cartoons on Saturday evenings.'],
+      'guidedPractice': {
+        'uz': '«Dilnoza» bitta shaxs (she) ekaniga e’tibor bering.',
+        'ru': 'Обратите внимание, что «Dilnoza» — это 3-е лицо единственного числа.',
+      },
+      'independentPractice': {
+        'uz': 'Bo‘sh joyni to‘ldiring va xato gapni tuzating.',
+        'ru': 'Заполните пропуск и исправьте ошибку.',
+      },
+      'listeningRef': 'media_eng_a1_grammar_daily_routine',
+      'readingRef': 'lesson_eng_a1_u2_cp_concept',
+      'speakingTask': {
+        'uz': 'Dam olish kunidagi odatlaringiz haqida 1 gap ayting.',
+        'ru': 'Скажите 1 фразу о своей привычке на выходных.',
+      },
+      'writingTask': {
+        'uz': '«watches» so‘zi bilan 1 gap tuzing.',
+        'ru': 'Составьте 1 предложение со словом «watches».',
+      },
+      'knowledgeCheck': 'q_eng_a1_u2_cp_main',
+      'finalQuiz': 'q_eng_a1_u2_cp_reinf',
+      'feedbackRules': {
+        'uz': '-ch dan keyingi -es qo‘shimchasi tushuntiriladi.',
+        'ru': 'Объясняется правило добавления -es после -ch.',
+      },
+      'summaryAndRevision': {
+        'uz': 'Sinovdan o‘tgach, 3-modul (Joylashuv va vaqt) ochiladi.',
+        'ru': 'После прохождения теста открывается 3-й модуль (Предлоги места и время).',
+      },
+    },
     requiresMastery: true,
     steps: [
       LessonStep(
@@ -1126,9 +1790,9 @@ const Map<String, Lesson> a1LessonsData = {
           mode: QuestionMode.fillBlank,
           text: 'Gapni to‘g‘ri fe’l shakli bilan to‘ldiring: «Dilnoza ___ (watch) cartoons on Saturday evenings.»',
           textRu: 'Заполните пропуск верной формой глагола: «Dilnoza ___ (watch) cartoons on Saturday evenings.»',
-          blankTemplate: 'Dilnoza ___ cartoons on Saturday evenings.',
           options: [],
           acceptedAnswers: ['watches'],
+          blankTemplate: 'Dilnoza ___ cartoons on Saturday evenings.',
           difficulty: QuestionDifficulty.easy,
           explanation: 'Fe’l «-ch» bilan tugagani uchun «Dilnoza» (she) bilan oxiriga «-es» qo‘shiladi: «watches».',
           explanationRu: 'Поскольку глагол оканчивается на «-ch», с «Dilnoza» (she) добавляется «-es»: «watches».',
@@ -1148,9 +1812,9 @@ const Map<String, Lesson> a1LessonsData = {
       mode: QuestionMode.errorCorrection,
       text: '«She don\'t like cold tea.» gapidagi xatoni tuzating:',
       textRu: 'Исправьте ошибку в предложении «She don\'t like cold tea.»:',
-      sentenceWithError: 'She don\'t like cold tea.',
       options: ['She doesn\'t like cold tea.', 'She doesn\'t likes cold tea.', 'She not like cold tea.'],
       correctIndex: 0,
+      sentenceWithError: 'She don\'t like cold tea.',
       mistakeFeedbackByOption: {
         'She doesn\'t likes cold tea.': LocalizedFeedback(uz: '«doesn\'t» kelganidan keyin asosiy fe’l («like») ga ikkinchi marta «-s» qo‘shilmaydi!', ru: 'После «doesn\'t» основной глагол («like») остаётся без окончания «-s»!'),
         'She not like cold tea.': LocalizedFeedback(uz: 'Present Simple inkorida «not» yolg‘iz kelmaydi, «doesn\'t» yordamchi fe’li kerak.', ru: 'Отрицание в Present Simple требует вспомогательного глагола «doesn\'t», одного «not» недостаточно.'),
@@ -1172,9 +1836,9 @@ const Map<String, Lesson> a1LessonsData = {
       mode: QuestionMode.errorCorrection,
       text: '«They is in the library on Monday.» gapining to‘g‘ri variantini tanlang:',
       textRu: 'Выберите исправленный вариант предложения «They is in the library on Monday.»:',
-      sentenceWithError: 'They is in the library on Monday.',
       options: ['They are in the library on Monday.', 'They am in the library on Monday.', 'They be in the library on Monday.'],
       correctIndex: 0,
+      sentenceWithError: 'They is in the library on Monday.',
       mistakeFeedbackByOption: {
         'They am in the library on Monday.': LocalizedFeedback(uz: '«am» faqat «I» bilan ishlatiladi; ko‘plikdagi «They» bilan «are» keladi.', ru: '«am» используется только с «I»; с «They» нужна форма «are».'),
         'They be in the library on Monday.': LocalizedFeedback(uz: 'Hozirgi zamonda «to be» fe’li ega bilan moslashib «are» shakliga o‘tishi shart.', ru: 'В настоящем времени глагол «to be» согласуется с «They» и принимает форму «are».'),
@@ -1203,6 +1867,89 @@ const Map<String, Lesson> a1LessonsData = {
     estimatedMinutes: 8,
     summary: 'Xonadagi buyumlar qayerda turganini aytish uchun «beside» (yonida), «between» (orasida) va «behind» (orqasida) predloglarini o‘rganasiz.',
     summaryRu: 'Вы научитесь описывать расположение вещей в комнате с помощью предлогов «beside», «between» и «behind».',
+    pedagogy17: {
+      'intro': {
+        'uz': 'Buyum qayerda turganini aytish uchun o‘zbek tilida so‘z oxiriga «yonida», «orasida», «orqasida» qo‘yiladi; ingliz tilida esa predlog otdan oldin keladi.',
+        'ru': 'В английском языке предлоги места («beside», «between», «behind») ставятся перед существительным.',
+      },
+      'learningObjective': {
+        'uz': 'O‘quvchi rasm va audio dialog asosida «beside», «between» va «behind» o‘rinlarini aniq ajratadi.',
+        'ru': 'Ученик безошибочно различает положения «beside», «between» и «behind» по иллюстрации и аудио.',
+      },
+      'warmUp': {
+        'uz': 'Xonangizda ryukzagingiz yoki daftaringiz hozir qayerda turibdi?',
+        'ru': 'Где сейчас в вашей комнате лежит рюкзак или тетрадь?',
+      },
+      'vocabularyItems': [
+        {
+          'word': 'beside',
+          'uz': 'yonida',
+          'ru': 'рядом с',
+          'ipa': '/bɪˈsaɪd/',
+        },
+        {
+          'word': 'between',
+          'uz': 'ikki narsa orasida',
+          'ru': 'между двумя предметами',
+          'ipa': '/bɪˈtwiːn/',
+        },
+        {
+          'word': 'behind',
+          'uz': 'orqasida',
+          'ru': 'позади / за',
+          'ipa': '/bɪˈhaɪnd/',
+        },
+        {
+          'word': 'armchair',
+          'uz': 'kreslo',
+          'ru': 'кресло',
+          'ipa': '/ˈɑːmtʃeə/',
+        },
+      ],
+      'grammarNote': {
+        'rule': 'Item + is/are + beside / between / behind + Reference Object',
+        'simpleExplanationUz': '«beside the desk» (stol yonida), «between the chair and the shelf» (stul va javon orasida), «behind the armchair» (kreslo orqasida).',
+        'simpleExplanationRu': 'Предлог ставится перед названием предмета: «beside the desk», «between A and B», «behind the armchair».',
+        'structure': 'The [item] is [preposition] the [furniture].',
+        'positiveExamples': ['The notebook is beside the desk.', 'The lamp is between the chair and the shelf.', 'The backpack is behind the armchair.'],
+        'negativeExamples': ['The notebook is the desk beside. (Uzbek postposition order)'],
+        'questions': ['Where is my notebook?'],
+        'commonMistakes': ['«between» (ikki narsa orasida) bilan «behind» (orqasida) ni chalkashtirish.'],
+      },
+      'pronunciationFocus': {
+        'uz': '«beside», «between», «behind» so‘zlarining birinchi bo‘g‘ini urg‘usiz /bɪ-/ bilan boshlanadi.',
+        'ru': 'В словах «beside», «between», «behind» первый слог безударный (/bɪ-/), а ударение на втором слоге.',
+      },
+      'examples': ['It is beside the desk.', 'The lamp is between the chair and the shelf.', 'Your backpack is behind the armchair.'],
+      'guidedPractice': {
+        'uz': '3 qismli rasm va 4 ta flashcard orqali har bir joylashuvni eslab qoling.',
+        'ru': 'Изучите трёхзонную иллюстрацию и 4 карточки с предлогами.',
+      },
+      'independentPractice': {
+        'uz': 'Chiroq va ryukzak joylashuvi haqidagi ikki savolga mustaqil javob bering.',
+        'ru': 'Ответьте на вопросы о положении лампы и рюкзака.',
+      },
+      'listeningRef': 'media_eng_a1_vocab_room_prepositions_dialogue',
+      'readingRef': 'eng_vocab_step_1',
+      'speakingTask': {
+        'uz': 'Rasmdagi uch buyum joylashuvini ingliz tilida ovoz chiqarib ayting.',
+        'ru': 'Опишите вслух положение трёх предметов на иллюстрации.',
+      },
+      'writingTask': {
+        'uz': 'O‘z xonangizdagi 2 ta buyum joylashuvini «beside» va «behind» bilan yozing.',
+        'ru': 'Напишите 2 предложения о своей комнате со словами «beside» и «behind».',
+      },
+      'knowledgeCheck': 'q_eng_vocab_01',
+      'finalQuiz': 'q_eng_vocab_reinf_01',
+      'feedbackRules': {
+        'uz': 'Har bir predlogning fazoviy farqi rasm zonasi bilan bog‘lab tushuntiriladi.',
+        'ru': 'Пространственное различие предлогов объясняется со ссылкой на зоны рисунка.',
+      },
+      'summaryAndRevision': {
+        'uz': '4 ta karta spaced-repetition tizimida saqlanadi.',
+        'ru': '4 карточки сохраняются в системе интервального повторения.',
+      },
+    },
     requiresMastery: false,
     steps: [
       LessonStep(
@@ -1216,6 +1963,7 @@ const Map<String, Lesson> a1LessonsData = {
         content: 'Ingliz tilida buyum o‘rnini aytganda predlog otdan oldin keladi: «beside» — yonida, «between» — ikki narsa orasida, «behind» — orqasida. Masalan: «beside the desk» — stol yonida.',
         contentRu: 'В английском языке предлог ставится перед предметом: «beside» — рядом, «between» — между двумя предметами, «behind» — позади.',
         highlightNotes: ['beside — yonida (yonma-yon)', 'between A and B — ikki narsa orasida', 'behind — orqasida (orqa tomonda)', 'armchair — yumshoq kreslo'],
+        highlightNotesRu: ['beside — рядом с (сбоку)', 'between A and B — между двумя предметами', 'behind — позади (за предметом)', 'armchair — мягкое кресло'],
       ),
       LessonStep(
         id: 'eng_vocab_step_2_media',
@@ -1238,8 +1986,10 @@ const Map<String, Lesson> a1LessonsData = {
           posterAlt: 'Xonada uchta alohida hududda stol, stul, kitob javoni, chiroq va kreslo joylashuvi ko‘rsatilgan',
           posterAltUz: 'Xonada uchta alohida hududda stol, stul, kitob javoni, chiroq va kreslo joylashuvi ko‘rsatilgan',
           posterAltRu: 'В комнате в трёх зонах показано расположение стола, стула, книжной полки, лампы и кресла',
-          durationSeconds: 9.832,
+          durationSeconds: 9.557,
           reviewStatus: LessonMediaReviewStatus.approved,
+          attribution: 'Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)',
+          provenance: 'edge-tts-neural-bre-ame',
         ),
       ),
       LessonStep(
@@ -1258,6 +2008,7 @@ const Map<String, Lesson> a1LessonsData = {
             backRu: 'рядом с',
             partOfSpeech: 'preposition',
             ipa: '/bɪˈsaɪd/',
+            ipaAmE: '/bɪˈsaɪd/',
             cefrLevel: 'A1',
             example: 'The notebook is beside the desk.',
             exampleUz: 'Daftar stolning yonida.',
@@ -1274,6 +2025,7 @@ const Map<String, Lesson> a1LessonsData = {
             backRu: 'между двумя предметами',
             partOfSpeech: 'preposition',
             ipa: '/bɪˈtwiːn/',
+            ipaAmE: '/bɪˈtwiːn/',
             cefrLevel: 'A1',
             example: 'The lamp is between the chair and the shelf.',
             exampleUz: 'Chiroq stul va javon orasida turibdi.',
@@ -1290,6 +2042,7 @@ const Map<String, Lesson> a1LessonsData = {
             backRu: 'позади / за',
             partOfSpeech: 'preposition',
             ipa: '/bɪˈhaɪnd/',
+            ipaAmE: '/bɪˈhaɪnd/',
             cefrLevel: 'A1',
             example: 'The backpack is behind the armchair.',
             exampleUz: 'Ryukzak kresloning orqasida.',
@@ -1396,6 +2149,77 @@ const Map<String, Lesson> a1LessonsData = {
     estimatedMinutes: 12,
     summary: 'Kundalik suhbatlarda vaqt, uchrashuv soatlari va audio xabarlarni tinglab tushunish ko‘nikmasi.',
     summaryRu: 'Навык понимания времени встреч и расписания в коротких аудиообъявлениях.',
+    pedagogy17: {
+      'intro': {
+        'uz': 'E’lonlarda faqat soat raqamini emas, «in the morning» yoki «in the afternoon» kabi kun vaqtini ham eshitib olish zarur.',
+        'ru': 'В объявлениях важно слышать не только время, но и уточнение части дня: «in the morning» или «in the afternoon».',
+      },
+      'learningObjective': {
+        'uz': 'O‘quvchi «quarter past three in the afternoon» iborasini 03:15 bilan adashtirmasdan 15:15 deb aniqlaydi.',
+        'ru': 'Ученик отличает 15:15 от 03:15 по контексту «in the afternoon».',
+      },
+      'warmUp': {
+        'uz': '«Quarter» so‘zi soatda necha daqiqani anglatadi?',
+        'ru': 'Сколько минут означает слово «quarter» применительно ко времени?',
+      },
+      'vocabularyItems': [
+        {
+          'word': 'quarter past',
+          'uz': 'chorak (15 daqiqa) o‘tdi',
+          'ru': 'пятнадцать минут (после часа)',
+          'ipa': '/ˈkwɔːtə pɑːst/',
+        },
+        {
+          'word': 'in the afternoon',
+          'uz': 'kunduzi / tushdan keyin',
+          'ru': 'днём / после полудня',
+          'ipa': '/ɪn ði ˌɑːftəˈnuːn/',
+        },
+      ],
+      'grammarNote': {
+        'rule': 'quarter past [hour] + in the morning / in the afternoon',
+        'simpleExplanationUz': '«Quarter past three» — 3:15 ham, 15:15 ham bo‘lishi mumkin; «in the afternoon» kunduzgi 15:15 ekanini isbotlaydi.',
+        'simpleExplanationRu': 'Выражение «quarter past three» само по себе может означать 03:15 или 15:15; уточнение «in the afternoon» доказывает 15:15.',
+        'structure': 'starts at [time] + in the afternoon',
+        'positiveExamples': ['The lecture starts at quarter past three in the afternoon.'],
+        'negativeExamples': ['03:15 is in the morning / at night, not in the afternoon.'],
+        'questions': ['What time does the lecture start?'],
+        'commonMistakes': ['«in the afternoon» dalilini eshitmasdan 03:15 AM ni belgilash.'],
+      },
+      'pronunciationFocus': {
+        'uz': '«quarter» so‘zi /ˈkwɔːtə/ tarzida talaffuz qilinadi.',
+        'ru': 'Слово «quarter» произносится как /ˈkwɔːtə/.',
+      },
+      'examples': ['Excuse me, the university lecture starts at quarter past three in the afternoon in hall B.'],
+      'guidedPractice': {
+        'uz': 'Audio xabarni tinglab, kerak bo‘lsa «Matnli bayon» ni ochib tekshiring.',
+        'ru': 'Прослушайте аудио и при необходимости сверьтесь со скрытым текстом.',
+      },
+      'independentPractice': {
+        'uz': 'E’lon vaqti (15:15) hamda mustahkamlash vaqtini (16:30) aniqlang.',
+        'ru': 'Определите время лекции (15:15) и время в задании закрепления (16:30).',
+      },
+      'listeningRef': 'media_eng_listening_lecture_time',
+      'readingRef': 'eng_list_step_1',
+      'speakingTask': {
+        'uz': '«At quarter past three in the afternoon» iborasini ovoz chiqarib takrorlang.',
+        'ru': 'Повторите вслух: «At quarter past three in the afternoon».',
+      },
+      'writingTask': {
+        'uz': 'Bugungi darsingiz soat nechada boshlanishini yozing.',
+        'ru': 'Напишите время начала вашего занятия.',
+      },
+      'knowledgeCheck': 'q_eng_listening_01',
+      'finalQuiz': 'q_eng_reinf_01',
+      'feedbackRules': {
+        'uz': '03:15 AM va 15:15 PM farqi «in the afternoon» dalili bilan tushuntiriladi.',
+        'ru': 'Разница между 03:15 AM и 15:15 объясняется ссылкой на «in the afternoon».',
+      },
+      'summaryAndRevision': {
+        'uz': 'Keyingi darsda «quarter to» (chorak kam) va ertalabki avtobus jadvali o‘rganiladi.',
+        'ru': 'В следующем уроке изучается «quarter to» и утреннее расписание автобуса.',
+      },
+    },
     requiresMastery: false,
     steps: [
       LessonStep(
@@ -1409,6 +2233,7 @@ const Map<String, Lesson> a1LessonsData = {
         content: 'Ingliz tilida tinglashda har bir so‘zni emas, asosiy ma’no tashuvchi so‘zlarni (vaqt, kun qismi, joy) tutib olish muhimdir.',
         contentRu: 'При аудировании важно улавливать ключевые слова: время, часть дня и место.',
         highlightNotes: ['Vaqt ifodalari: "quarter past" (chorak o‘tdi), "half past" (yarim), "quarter to" (chorak kam)', 'Kun qismi dalillari: "in the morning" (ertalab), "in the afternoon" (kunduzi)'],
+        highlightNotesRu: ['Выражения времени: «quarter past» (четверть после), «half past» (половина), «quarter to» (без четверти)', 'Маркеры времени суток: «in the morning» (утром), «in the afternoon» (днём)'],
       ),
       LessonStep(
         id: 'eng_list_step_2',
@@ -1429,8 +2254,10 @@ const Map<String, Lesson> a1LessonsData = {
           titleUz: 'Universitet ma\'ruzasi vaqti e\'loni',
           titleRu: 'Объявление о времени университетской лекции',
           transcript: 'Excuse me, the university lecture starts at quarter past three in the afternoon in hall B.',
-          durationSeconds: 5.546,
+          durationSeconds: 5.813,
           reviewStatus: LessonMediaReviewStatus.approved,
+          attribution: 'Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)',
+          provenance: 'edge-tts-neural-bre-ame',
         ),
       ),
       LessonStep(
@@ -1511,6 +2338,83 @@ const Map<String, Lesson> a1LessonsData = {
     estimatedMinutes: 7,
     summary: '«Quarter to eight» (07:45) va «quarter past eight» (08:15) farqini hamda ertalab/kechki soatlarni jadval suhbatida o‘rganasiz.',
     summaryRu: 'Вы научитесь отличать «quarter to eight» (07:45) от «quarter past eight» (08:15) в диалоге о транспорте.',
+    pedagogy17: {
+      'intro': {
+        'uz': 'Avtobus yoki poyezdga kechikmaslik uchun «quarter to» (15 daqiqa kam) va «quarter past» (15 daqiqa o‘tdi) ni darhol ajratish kerak.',
+        'ru': 'Чтобы не опоздать на автобус, важно сразу различать «quarter to» (без 15) и «quarter past» (15 минут после).',
+      },
+      'learningObjective': {
+        'uz': 'O‘quvchi ertalabki «quarter to eight» iborasini 07:45 deb topadi va «half past two in the afternoon» ni 14:30 deb yozadi.',
+        'ru': 'Ученик определяет «quarter to eight» утром как 07:45 и записывает «half past two in the afternoon» как 14:30.',
+      },
+      'warmUp': {
+        'uz': '«Sakkizga o‘n besh daqiqa kam» soat nechaga teng?',
+        'ru': 'Сколько часов и минут означает «без пятнадцати восемь»?',
+      },
+      'vocabularyItems': [
+        {
+          'word': 'quarter to',
+          'uz': 'chorak (15 daqiqa) kam',
+          'ru': 'без пятнадцати',
+          'ipa': '/ˈkwɔːtə tuː/',
+        },
+        {
+          'word': 'half past',
+          'uz': 'yarim (30 daqiqa o‘tdi)',
+          'ru': 'половина',
+          'ipa': '/hɑːf pɑːst/',
+        },
+        {
+          'word': 'o\'clock',
+          'uz': 'soat (aniq soat)',
+          'ru': 'ровно (часов)',
+          'ipa': '/əˈklɒk/',
+        },
+      ],
+      'grammarNote': {
+        'rule': 'quarter to [N] = [N - 1]:45',
+        'simpleExplanationUz': '«Quarter to eight» — sakkizga hali 15 daqiqa bor, ya’ni 07:45 (08:45 emas!).',
+        'simpleExplanationRu': '«Quarter to eight» означает, что до 8 часов не хватает 15 минут — то есть 07:45.',
+        'structure': 'leaves at quarter to [hour]',
+        'positiveExamples': ['The morning bus leaves at quarter to eight (07:45).'],
+        'negativeExamples': ['08:15 is quarter past eight, and 19:45 is in the evening.'],
+        'questions': ['When does the morning bus leave?'],
+        'commonMistakes': ['«quarter to eight» ni 08:45 yoki 08:15 deb tushunish.'],
+      },
+      'pronunciationFocus': {
+        'uz': '«o\'clock» da urg‘u ikkinchi bo‘g‘inga tushadi: /əˈklɒk/.',
+        'ru': 'В слове «o\'clock» ударение падает на второй слог: /əˈklɒk/.',
+      },
+      'examples': ['The morning bus to the city library leaves at quarter to eight.'],
+      'guidedPractice': {
+        'uz': 'Soat rasmi va avtobus suhbatini solishtirib, 3 ta vaqt kartasini ko‘ring.',
+        'ru': 'Сопоставьте рисунок часов, диалог и 3 карточки времени.',
+      },
+      'independentPractice': {
+        'uz': 'Avtobus jo‘nash vaqtini tanlang va tushdan keyingi vaqtni yozing.',
+        'ru': 'Выберите время отправления автобуса и запишите дневное время цифрами.',
+      },
+      'listeningRef': 'media_eng_a1_m3_bus_time',
+      'readingRef': 'lesson_eng_a1_m3_ts_concept',
+      'speakingTask': {
+        'uz': '«The bus leaves at quarter to eight.» gapini ayting.',
+        'ru': 'Произнесите вслух: «The bus leaves at quarter to eight.».',
+      },
+      'writingTask': {
+        'uz': 'Ertalab uydan chiqadigan soatingizni inglizcha yozing.',
+        'ru': 'Напишите по-английски, во сколько вы выходите утром.',
+      },
+      'knowledgeCheck': 'q_eng_a1_m3_time_mcq',
+      'finalQuiz': 'q_eng_a1_m3_time_fill',
+      'feedbackRules': {
+        'uz': '07:45 vs 08:15 vs 19:45 chalg‘ituvchilari aniq izohlanadi.',
+        'ru': 'Подробно объясняются отвлекающие варианты 08:15 и 19:45.',
+      },
+      'summaryAndRevision': {
+        'uz': '3 ta vaqt kartochkasi SRS to‘plamiga qo‘shiladi.',
+        'ru': '3 карточки со временем добавляются в повторение SRS.',
+      },
+    },
     requiresMastery: false,
     steps: [
       LessonStep(
@@ -1522,6 +2426,7 @@ const Map<String, Lesson> a1LessonsData = {
         content: '«past» — o‘tdi, «to» — qoldi/kam degani. Shu sababli «quarter to eight» — sakkizga 15 daqiqa kam, ya’ni 07:45 bo‘ladi. «morning» so‘zi esa kechki 19:45 emasligini ko‘rsatadi.',
         contentRu: '«past» означает «после часа», а «to» — «до часа». Поэтому «quarter to eight» (без четверти восемь) — это 07:45, а слово «morning» исключает вечернее 19:45.',
         highlightNotes: ['quarter past eight -> 08:15', 'quarter to eight -> 07:45', 'half past two -> 02:30 / 14:30'],
+        highlightNotesRu: ['quarter past eight -> 08:15', 'quarter to eight -> 07:45', 'half past two -> 02:30 / 14:30'],
       ),
       LessonStep(
         id: 'lesson_eng_a1_m3_ts_audio',
@@ -1544,8 +2449,10 @@ const Map<String, Lesson> a1LessonsData = {
           posterAlt: 'Ertalabki quyoshli deraza yonida strelkali devor soati',
           posterAltUz: 'Ertalabki quyoshli deraza yonida strelkali devor soati',
           posterAltRu: 'Настенные стрелочные часы рядом с окном на утреннем солнце',
-          durationSeconds: 6.499,
+          durationSeconds: 5.704,
           reviewStatus: LessonMediaReviewStatus.approved,
+          attribution: 'Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)',
+          provenance: 'edge-tts-neural-bre-ame',
         ),
       ),
       LessonStep(
@@ -1587,9 +2494,9 @@ const Map<String, Lesson> a1LessonsData = {
             exampleUz: 'Biz bir yarimda tushlik qilamiz.',
             exampleRu: 'Мы обедаем в половине второго.',
             audioSrc: '/lesson-media/english/a1/a1-m3-half-past.wav',
-            imageSrc: '/lesson-media/english/a1/a1-everyday-objects.png',
-            alt: 'Oltita kundalik buyum to‘plami va pastki o‘ng burchakdagi dumaloq soat belgisi',
-            altRu: 'Набор из шести повседневных предметов и круглые часы в правом нижнем углу',
+            imageSrc: '/lesson-media/english/a1/a1-m3-clock-times.png',
+            alt: 'Ertalabki deraza yonidagi devorda ikki strelkali dumaloq soat tasviri',
+            altRu: 'Круглые настенные часы со стрелками рядом с утренним окном',
           ),
           LessonFlashcard(
             id: 'fc_eng_a1_m3_oc',
@@ -1604,9 +2511,9 @@ const Map<String, Lesson> a1LessonsData = {
             exampleUz: 'Maktab soat sakkizda boshlanadi.',
             exampleRu: 'Школа начинается в восемь часов ровно.',
             audioSrc: '/lesson-media/english/a1/a1-m3-oclock.wav',
-            imageSrc: '/lesson-media/english/a1/a1-everyday-objects.png',
-            alt: 'Oltita kundalik buyum to‘plamining pastki o‘ng katakchasidagi ikkita strelkali dumaloq siferblat tasviri',
-            altRu: 'Изображение круглого циферблата со стрелками в правом нижнем углу набора из шести предметов',
+            imageSrc: '/lesson-media/english/a1/a1-m3-clock-times.png',
+            alt: 'Ertalabki quyoshli deraza yonida strelkali dumaloq siferblat tasviri',
+            altRu: 'Настенный циферблат со стрелками у утреннего окна',
           ),
         ],
       ),
@@ -1655,9 +2562,9 @@ const Map<String, Lesson> a1LessonsData = {
       mode: QuestionMode.fillBlank,
       text: 'Kunduzgi «half past two in the afternoon» vaqtini 24 soatlik raqamli ko‘rinishda (HH:MM) yozing.',
       textRu: 'Запишите дневное время «half past two in the afternoon» в 24-часовом формате (ЧЧ:ММ).',
-      blankTemplate: 'It is half past two in the afternoon. Digital time: ___',
       options: [],
       acceptedAnswers: ['14:30'],
+      blankTemplate: 'It is half past two in the afternoon. Digital time: ___',
       difficulty: QuestionDifficulty.easy,
       explanation: '«Half past two» — ikki yarim, «in the afternoon» esa kunduzgi vaqtni ko‘rsatadi: 14:30.',
       explanationRu: '«Half past two» — половина третьего, а «in the afternoon» указывает на день: 14:30.',
@@ -1684,6 +2591,71 @@ const Map<String, Lesson> a1LessonsData = {
     summaryRu: 'Проверка 3-го модуля: исправление ошибки в расположении мебели и определение времени поезда.',
     officialCefrDisclaimerUz: 'Bu modul sinovi 4-modulni ochadi; rasmiy CEFR sertifikati bermaydi.',
     officialCefrDisclaimerRu: 'Эта проверка открывает 4-й модуль и не выдаёт официальный сертификат CEFR.',
+    pedagogy17: {
+      'intro': {
+        'uz': 'Endi xona joylashuvi va soat vaqtini birgalikda yangi vaziyatda tekshiramiz.',
+        'ru': 'Проверим предлоги места и время в новой ситуации.',
+      },
+      'learningObjective': {
+        'uz': 'O‘quvchi ingliz tilidagi predlog o‘rnini tuzatadi va «half past ten in the evening» ni 22:30 deb topadi.',
+        'ru': 'Ученик исправляет порядок слов с предлогом и переводит «half past ten in the evening» в 22:30.',
+      },
+      'warmUp': {
+        'uz': '«beside» so‘zi narsaning nomidan oldin keladimi yoki keyin?',
+        'ru': 'Предлог «beside» ставится перед существительным или после него?',
+      },
+      'vocabularyItems': [
+        {
+          'word': 'night train',
+          'uz': 'tungi poyezd',
+          'ru': 'ночной поезд',
+          'ipa': '/naɪt treɪn/',
+        },
+      ],
+      'grammarNote': {
+        'rule': 'Preposition BEFORE noun + Time disambiguation',
+        'simpleExplanationUz': 'Ingliz tilida «window beside» deyilmaydi — «beside the window» deyiladi.',
+        'simpleExplanationRu': 'По-английски предлог ставится перед существительным: «beside the window».',
+        'structure': 'The study desk is beside the window.',
+        'positiveExamples': ['The study desk is beside the window.'],
+        'negativeExamples': ['The study desk is the window beside.'],
+        'questions': ['Where is the study desk?'],
+        'commonMistakes': ['O‘zbekcha ko‘makchi tartibida predlogni otdan keyin qo‘yish.'],
+      },
+      'pronunciationFocus': {
+        'uz': '«evening» ikki bo‘g‘in bilan /ˈiːvnɪŋ/ deb o‘qiladi.',
+        'ru': 'Слово «evening» произносится в два слога: /ˈiːvnɪŋ/.',
+      },
+      'examples': ['The study desk is beside the window.', 'The train leaves at 22:30.'],
+      'guidedPractice': {
+        'uz': 'Xatoli gapni o‘qib, predlog joyini to‘g‘rilang.',
+        'ru': 'Прочтите предложение с ошибкой и выберите верное положение предлога.',
+      },
+      'independentPractice': {
+        'uz': 'Kechki poyezd vaqtini aniqlang.',
+        'ru': 'Определите время вечернего поезда.',
+      },
+      'listeningRef': 'media_eng_a1_m3_bus_time',
+      'readingRef': 'lesson_eng_a1_u3_cp_concept',
+      'speakingTask': {
+        'uz': '«The study desk is beside the window.» gapini ayting.',
+        'ru': 'Прочтите вслух: «The study desk is beside the window.».',
+      },
+      'writingTask': {
+        'uz': '22:30 vaqtini so‘z bilan yozing.',
+        'ru': 'Запишите время 22:30 словами.',
+      },
+      'knowledgeCheck': 'q_eng_a1_u3_cp_main',
+      'finalQuiz': 'q_eng_a1_u3_cp_reinf',
+      'feedbackRules': {
+        'uz': 'O‘zbekcha postpozitsiya tartibi va AM/PM farqi tushuntiriladi.',
+        'ru': 'Объясняется порядок предлога и разница времени суток.',
+      },
+      'summaryAndRevision': {
+        'uz': '3-modul yakunlangach, 4-modul (O‘qish, yozish va A1 chiqish sinovi) ochiladi.',
+        'ru': 'После проверки открывается 4-й модуль (Чтение, письмо и итоговый тест A1).',
+      },
+    },
     requiresMastery: true,
     steps: [
       LessonStep(
@@ -1714,9 +2686,9 @@ const Map<String, Lesson> a1LessonsData = {
           mode: QuestionMode.errorCorrection,
           text: '«The study desk is the window beside.» gapidagi xatoni tuzating:',
           textRu: 'Исправьте ошибку в предложении «The study desk is the window beside.»:',
-          sentenceWithError: 'The study desk is the window beside.',
           options: ['The study desk is beside the window.', 'The study desk beside is the window.', 'Beside is the study desk the window.'],
           correctIndex: 0,
+          sentenceWithError: 'The study desk is the window beside.',
           mistakeFeedbackByOption: {
             'The study desk beside is the window.': LocalizedFeedback(uz: 'Predlog («beside») «is» fe’lidan oldinga emas, balki «the window» dan oldinga qo‘yiladi.', ru: 'Предлог «beside» ставится после глагола «is», непосредственно перед «the window».'),
             'Beside is the study desk the window.': LocalizedFeedback(uz: 'Bu gapda ega va fe’l tartibi buzilgan: avval ega («The study desk»), keyin «is beside the window» keladi.', ru: 'Нарушен порядок SVO: сначала подлежащее «The study desk», затем «is beside the window».'),
@@ -1765,6 +2737,7 @@ const Map<String, Lesson> a1LessonsData = {
       text: 'Qayta sinov: «The green ball is between two white boxes.» — Yashil koptok qayerda turibdi?',
       textRu: 'Повторная проверка: «The green ball is between two white boxes.» — Где находится зелёный мяч?',
       options: ['Ikki oq qutining o‘rtasida', 'Oq qutining orqa tomonida', 'Oq qutining ichida'],
+      optionsRu: ['Между двумя белыми коробками', 'Позади белой коробки', 'Внутри белой коробки'],
       correctIndex: 0,
       mistakeFeedbackByOption: {
         'Oq qutining orqa tomonida': LocalizedFeedback(uz: '«orqa tomonida» — «behind» bo‘ladi; «between» esa ikki narsa o‘rtasini bildiradi.', ru: '«Позади» — это «behind», а «between» означает «между двумя предметами».'),
@@ -1794,6 +2767,79 @@ const Map<String, Lesson> a1LessonsData = {
     estimatedMinutes: 8,
     summary: 'Asosiy g‘oya butun matn nima haqida ekanini qisqacha aytadi. Sana, miqdor yoki alohida misol g‘oyani tasdiqlovchi dalil bo‘lishi mumkin.',
     summaryRu: 'Главная мысль кратко передаёт суть текста, а даты и примеры служат подтверждающими фактами.',
+    pedagogy17: {
+      'intro': {
+        'uz': 'Qisqa inglizcha matnni o‘qiganda barcha gaplarni birlashtiruvchi asosiy g‘oya va aniq faktlarni ajrata olish muhim.',
+        'ru': 'При чтении короткого текста важно отличать общую главную мысль от конкретных фактов.',
+      },
+      'learningObjective': {
+        'uz': 'O‘quvchi «repair club» haqidagi matndan asosiy g‘oya va juma kungi dalilni topadi.',
+        'ru': 'Ученик находит главную мысль и факт о пятнице в тексте про «repair club».',
+      },
+      'warmUp': {
+        'uz': '«fix» (tuzatmoq) va «reduce waste» (chiqindini kamaytirmoq) iboralarini bog‘lab ko‘ring.',
+        'ru': 'Свяжите понятия «чинить» (fix) и «сокращать отходы» (reduce waste).',
+      },
+      'vocabularyItems': [
+        {
+          'word': 'repair club',
+          'uz': 'ta’mirlash to‘garagi',
+          'ru': 'клуб ремонта',
+          'ipa': '/rɪˈpeə klʌb/',
+        },
+        {
+          'word': 'reduce waste',
+          'uz': 'chiqindini kamaytirmoq',
+          'ru': 'сокращать отходы',
+          'ipa': '/rɪˈdjuːs weɪst/',
+        },
+      ],
+      'grammarNote': {
+        'rule': 'Main Idea (all sentences combined) vs Specific Detail (On Fridays...)',
+        'simpleExplanationUz': 'Asosiy g‘oya barcha gaplarni umumlashtiradi, dalil esa «qachon?», «nima?» degan aniq savolga javob beradi.',
+        'simpleExplanationRu': 'Главная мысль обобщает весь абзац, а факт отвечает на конкретный вопрос (когда? что?).',
+        'structure': 'On + [Day(s)] + Subject + Verb',
+        'positiveExamples': ['On Fridays students fix broken lamps.', 'The club helps reduce waste.'],
+        'negativeExamples': ['The club is open every day. (contradicts \'On Fridays\')'],
+        'questions': ['What is the main idea?', 'Which detail matches the text?'],
+        'commonMistakes': ['Matnda yo‘q kun yoki narx haqidagi taxminiy variantni tanlash.'],
+      },
+      'pronunciationFocus': {
+        'uz': '«reuse» /ˌriːˈjuːz/ so‘zidagi «re-» qayta bajarishni bildiradi.',
+        'ru': 'Приставка «re-» в «reuse» /ˌriːˈjuːz/ означает повторное действие.',
+      },
+      'examples': [
+        'Our school started a garden club. On Tuesdays students plant tomatoes and water young trees. The club brings green nature to the yard.',
+      ],
+      'guidedPractice': {
+        'uz': 'Misol matnidagi 3 ta gapni o‘qing va umumiy foydani toping.',
+        'ru': 'Прочитайте три предложения текста и определите его цель.',
+      },
+      'independentPractice': {
+        'uz': 'Asosiy g‘oya va aniq dalil savollarini matnga tayangan holda yeching.',
+        'ru': 'Решите задания на главную мысль и факт по тексту.',
+      },
+      'listeningRef': 'media_eng_listening_lecture_time',
+      'readingRef': 'lesson_eng_reading_01_example',
+      'speakingTask': {
+        'uz': 'Matn mazmunini bir gap bilan o‘z so‘zingizda ayting.',
+        'ru': 'Перескажите суть текста одним предложением.',
+      },
+      'writingTask': {
+        'uz': 'Maktab to‘garagi haqida 1 ta jumla yozing.',
+        'ru': 'Напишите 1 предложение о школьном кружке.',
+      },
+      'knowledgeCheck': 'q_live_eng_reading_01_quiz',
+      'finalQuiz': 'q_live_eng_reading_01_practice',
+      'feedbackRules': {
+        'uz': 'Har bir noto‘g‘ri variant matndagi dalilga zid ekani ko‘rsatiladi.',
+        'ru': 'Объясняется, почему каждый неверный вариант противоречит тексту.',
+      },
+      'summaryAndRevision': {
+        'uz': 'Keyingi darsda o‘zingiz haqingizda qisqa xabar yozasiz.',
+        'ru': 'В следующем уроке вы напишете короткое сообщение о себе.',
+      },
+    },
     requiresMastery: false,
     steps: [
       LessonStep(
@@ -1835,6 +2881,7 @@ const Map<String, Lesson> a1LessonsData = {
           textRu: 'Какова главная мысль текста?',
           contextSnippet: 'The school opened a repair club. On Fridays students fix broken lamps and learn to reuse old parts. The club helps reduce waste.',
           options: ['Chiroqlar qimmat turadi', 'Juma eng qisqa kun', 'To‘garak buyumlarni ta’mirlab, chiqindini kamaytiradi', 'Maktab eski buyumlarni sotadi'],
+          optionsRu: ['Лампы стоят дорого', 'Пятница — самый короткий день', 'Клуб чинит вещи и уменьшает количество отходов', 'Школа продаёт старые вещи'],
           correctIndex: 2,
           mistakeFeedbackByOption: {
             'Chiroqlar qimmat turadi': LocalizedFeedback(uz: 'Matnda chiroqlarning narxi haqida hech narsa yozilmagan.', ru: 'В тексте ничего не говорится о стоимости ламп.'),
@@ -1862,6 +2909,7 @@ const Map<String, Lesson> a1LessonsData = {
       textRu: 'Какое утверждение соответствует факту из текста?',
       contextSnippet: 'The school opened a repair club. On Fridays students fix broken lamps and learn to reuse old parts. The club helps reduce waste.',
       options: ['O‘quvchilar juma kuni chiroqlarni tuzatadi', 'To‘garak har kuni ochiq', 'Maktab faqat yangi qismlar sotib oladi', 'To‘garak may oyida ochilgan'],
+      optionsRu: ['По пятницам ученики чинят лампы', 'Клуб открыт каждый день', 'Школа покупает только новые детали', 'Клуб открылся в мае'],
       correctIndex: 0,
       mistakeFeedbackByOption: {
         'To‘garak har kuni ochiq': LocalizedFeedback(uz: 'Matnda faqat «On Fridays» (juma kunlari) haqida aytilgan, har kuni emas.', ru: 'В тексте указаны только пятницы («On Fridays»), а не каждый день.'),
@@ -1894,6 +2942,79 @@ const Map<String, Lesson> a1LessonsData = {
     summaryRu: 'Объединив изученные темы A1, вы напишете короткое письмо другу о комнате и учёбе и проверите его по критериям.',
     officialCefrDisclaimerUz: 'Bu mustaqil yozma mashq va o‘zini baholash vositasidir; rasmiy CEFR sertifikati bermaydi.',
     officialCefrDisclaimerRu: 'Это самостоятельное письменное задание и самооценка; оно не заменяет официальный сертификат CEFR.',
+    pedagogy17: {
+      'intro': {
+        'uz': 'Yozishda barcha bilimlaringiz — «I am», «beside/behind», «every evening» va soat birlashadi.',
+        'ru': 'На письме соединяются изученные конструкции: «I am», предлоги места и точное время.',
+      },
+      'learningObjective': {
+        'uz': 'O‘quvchi 3–4 bog‘langan gapdan iborat xabar yozadi va 4 mezon bo‘yicha tekshiradi.',
+        'ru': 'Ученик пишет сообщение из 3–4 связанных фраз и проверяет его по 4 критериям.',
+      },
+      'warmUp': {
+        'uz': 'Xonangizda yozuv stolingiz deraza yoki chiroqqa nisbatan qayerda turadi?',
+        'ru': 'Где в вашей комнате стоит письменный стол?',
+      },
+      'vocabularyItems': [
+        {
+          'word': 'study desk',
+          'uz': 'o‘quv stoli',
+          'ru': 'письменный стол',
+          'ipa': '/ˈstʌdi desk/',
+        },
+        {
+          'word': 'window',
+          'uz': 'deraza',
+          'ru': 'окно',
+          'ipa': '/ˈwɪndəʊ/',
+        },
+      ],
+      'grammarNote': {
+        'rule': 'Short Paragraph: Greeting + Room Position + Study Time',
+        'simpleExplanationUz': 'Har bir gapni bosh harf bilan boshlab, nuqta bilan tugating; fe’l va predloglarni to‘g‘ri joylang.',
+        'simpleExplanationRu': 'Начинайте каждое предложение с заглавной буквы, ставьте точку и проверяйте глаголы с предлогами.',
+        'structure': 'I am [Name]. My table is [preposition] the bookshelf. I study at [time].',
+        'positiveExamples': ['My table is near the bookshelf. I do my homework at six o\'clock.'],
+        'negativeExamples': ['my desk beside window. i study 6 (missing verb, preposition/article, capitalization)'],
+        'questions': ['Where is your desk and when do you study?'],
+        'commonMistakes': ['«is» fe’lini tushirib qoldirish yoki vaqt oldidan «at» qo‘ymaslik.'],
+      },
+      'pronunciationFocus': {
+        'uz': '«window» /ˈwɪndəʊ/ so‘zida oxiridagi «w» alohida talaffuz qilinmaydi.',
+        'ru': 'В слове «window» /ˈwɪndəʊ/ конечная «w» не произносится как отдельный звук.',
+      },
+      'examples': [
+        'Hi Ben! I am in my room now. My table is near the bookshelf, and my lamp is on the table. I do my homework at seven o\'clock in the evening.',
+      ],
+      'guidedPractice': {
+        'uz': 'Kechki o‘qish burchagi rasmini va namuna xabarni o‘rganing.',
+        'ru': 'Рассмотрите иллюстрацию рабочего стола и изучите образец сообщения.',
+      },
+      'independentPractice': {
+        'uz': 'O‘z xabaringizni yozing va so‘zlardan to‘g‘ri gap tuzing.',
+        'ru': 'Напишите своё сообщение и выполните задание на порядок слов.',
+      },
+      'listeningRef': null,
+      'readingRef': 'lesson_eng_a1_m4_wr_visual',
+      'speakingTask': {
+        'uz': 'Yozgan xabaringizni ovoz chiqarib o‘qib bering.',
+        'ru': 'Прочитайте написанное сообщение вслух.',
+      },
+      'writingTask': {
+        'uz': '3–4 gapdan iborat shaxsiy xabar yozish.',
+        'ru': 'Написание личного сообщения из 3–4 предложений.',
+      },
+      'knowledgeCheck': 'q_eng_a1_m4_writing_prompt',
+      'finalQuiz': 'q_eng_a1_m4_writing_order',
+      'feedbackRules': {
+        'uz': '4 mezonli rubrika bilan o‘zini baholash ta’minlanadi.',
+        'ru': 'Предусмотрена самооценка по 4 критериям.',
+      },
+      'summaryAndRevision': {
+        'uz': '4-modul sinovi va A1 chiqish imtihoniga tayyor.',
+        'ru': 'Готово к проверке 4-го модуля и итоговому тесту A1.',
+      },
+    },
     requiresMastery: false,
     steps: [
       LessonStep(
@@ -1925,6 +3046,7 @@ const Map<String, Lesson> a1LessonsData = {
           altUz: 'Kechki deraza yonidagi yozuv stolida chiroq, ochiq kundalik daftar, ruchka va choy finjoni',
           altRu: 'Вечерний письменный стол у окна с лампой, открытой тетрадью, ручкой и чашкой чая',
           reviewStatus: LessonMediaReviewStatus.approved,
+          provenance: 'local-svg-playwright-chromium',
         ),
       ),
       LessonStep(
@@ -1946,16 +3068,16 @@ const Map<String, Lesson> a1LessonsData = {
           mode: QuestionMode.writingPrompt,
           text: 'Do‘stingizga xonangizdagi buyum joylashuvi va dars tayyorlash vaqtingiz haqida 3–4 ta inglizcha gap yozing.',
           textRu: 'Напишите другу 3–4 предложения на английском о расположении вещей в комнате и времени подготовки к урокам.',
-          sampleResponse: 'Hi Ben! I am in my study room. My table is near the bookshelf, and my backpack is behind the chair. I do my homework at seven o\'clock in the evening.',
-          selfAssessmentNoticeUz: 'O‘zini baholash (mustaqil yozma mashq): bu vazifa rasmiy CEFR sertifikati bermaydi.',
-          selfAssessmentNoticeRu: 'Самооценка (самостоятельное письмо): задание не даёт официального сертификата CEFR.',
           options: [],
+          sampleResponse: 'Hi Ben! I am in my study room. My table is near the bookshelf, and my backpack is behind the chair. I do my homework at seven o\'clock in the evening.',
           rubricCriteria: [
             RubricCriterion(id: 'crit_w_greet', labelUz: 'Salomlashish va «I am» / «is» to‘g‘ri ishlatildi', labelRu: 'Использовано приветствие и верная форма «I am» / «is»'),
             RubricCriterion(id: 'crit_w_prep', labelUz: 'Kamida bitta joylashuv predlogi (beside / between / behind) qatnashdi', labelRu: 'Использован хотя бы один предлог места (beside / between / behind)'),
             RubricCriterion(id: 'crit_w_time', labelUz: 'O‘qish vaqti «at ...» bilan aniq yozildi', labelRu: 'Время занятий указано с предлогом «at ...»'),
             RubricCriterion(id: 'crit_w_punct', labelUz: 'Gaplar bosh harf va nuqta bilan yakunlandi', labelRu: 'Предложения оформлены с заглавной буквы и точкой'),
           ],
+          selfAssessmentNoticeUz: 'O‘zini baholash (mustaqil yozma mashq): bu vazifa rasmiy CEFR sertifikati bermaydi.',
+          selfAssessmentNoticeRu: 'Самооценка (самостоятельное письмо): задание не даёт официального сертификата CEFR.',
           difficulty: QuestionDifficulty.medium,
           explanation: 'Namunadagi xabar salomlashish, joylashuv predlogi («beside», «behind») va kechki soatni («at seven o\'clock») aniq bog‘laydi.',
           explanationRu: 'Образец объединяет приветствие, предлоги места («beside», «behind») и точное вечернее время.',
@@ -2004,6 +3126,79 @@ const Map<String, Lesson> a1LessonsData = {
     summaryRu: 'Проверка понимания субботнего объявления молодёжной библиотеки в Самарканде.',
     officialCefrDisclaimerUz: 'Bu modul sinovi A1 chiqish testini ochadi; rasmiy CEFR sertifikati bermaydi.',
     officialCefrDisclaimerRu: 'Эта проверка открывает итоговый тест A1 и не заменяет официальный сертификат CEFR.',
+    pedagogy17: {
+      'intro': {
+        'uz': '4-modulda o‘rgangan matn tahlili va yozma muloqot ko‘nikmalaringizni yangi e’londa sinang.',
+        'ru': 'Примените навыки чтения и общения из 4-го модуля к новому объявлению.',
+      },
+      'learningObjective': {
+        'uz': 'O‘quvchi kutubxona e’lonidan aniq kun, vaqt va qatnashish shartini topadi.',
+        'ru': 'Ученик находит день, время и правило участия в объявлении библиотеки.',
+      },
+      'warmUp': {
+        'uz': 'E’londa «free» (bepul) va «Saturday morning» iboralarini izlang.',
+        'ru': 'Найдите в объявлении слова «free» и «Saturday morning».',
+      },
+      'vocabularyItems': [
+        {
+          'word': 'free',
+          'uz': 'bepul',
+          'ru': 'бесплатно',
+          'ipa': '/friː/',
+        },
+        {
+          'word': 'bring',
+          'uz': 'olib kelmoq',
+          'ru': 'приносить',
+          'ipa': '/brɪŋ/',
+        },
+      ],
+      'grammarNote': {
+        'rule': 'Scanning notices for day, time, and required item',
+        'simpleExplanationUz': 'E’lonlarda shart va vaqtni aniq ajratish uchun «at» va «bring» so‘zlariga qarang.',
+        'simpleExplanationRu': 'В объявлениях ищите время после «at» и требования после глагола «bring».',
+        'structure': 'Starts at [time]. Please bring [item].',
+        'positiveExamples': ['The club meets at ten o\'clock on Saturday morning.'],
+        'negativeExamples': ['Tickets cost ten dollars. (contradicts \'free\')'],
+        'questions': ['What should visitors bring?'],
+        'commonMistakes': ['Matnda yo‘q narx yoki boshqa kunni tanlash.'],
+      },
+      'pronunciationFocus': {
+        'uz': '«Saturday» so‘zida urg‘u birinchi bo‘g‘inda: /ˈsætədeɪ/.',
+        'ru': 'В слове «Saturday» ударение падает на первый слог: /ˈsætədeɪ/.',
+      },
+      'examples': [
+        'Samarkand Youth Library: Our English reading club meets on Saturday morning at ten o\'clock. Entry is free. Please bring one notebook and a pen.',
+      ],
+      'guidedPractice': {
+        'uz': 'E’lon matnini diqqat bilan o‘qib, savollarga javob bering.',
+        'ru': 'Прочтите объявление и ответьте на вопросы.',
+      },
+      'independentPractice': {
+        'uz': 'Asosiy savol va mustahkamlash suhbatini yakunlang.',
+        'ru': 'Пройдите основное задание и диалог закрепления.',
+      },
+      'listeningRef': 'media_eng_listening_lecture_time',
+      'readingRef': 'lesson_eng_a1_u4_cp_concept',
+      'speakingTask': {
+        'uz': 'Do‘stingizni shanba kungi to‘garakka taklif qilib 1 gap ayting.',
+        'ru': 'Пригласите друга в субботний клуб одной фразой.',
+      },
+      'writingTask': {
+        'uz': 'To‘garakka nima olib borishingizni yozing.',
+        'ru': 'Напишите, что вы возьмёте с собой в клуб.',
+      },
+      'knowledgeCheck': 'q_eng_a1_u4_cp_main',
+      'finalQuiz': 'q_eng_a1_u4_cp_reinf',
+      'feedbackRules': {
+        'uz': 'Har bir chalg‘ituvchi javob e’lon matni bilan solishtiriladi.',
+        'ru': 'Каждый отвлекающий вариант сопоставляется с фактами из объявления.',
+      },
+      'summaryAndRevision': {
+        'uz': 'A1 yakuniy chiqish sinovi ochiladi.',
+        'ru': 'Открывается итоговый экзамен уровня A1.',
+      },
+    },
     requiresMastery: true,
     steps: [
       LessonStep(
@@ -2036,6 +3231,7 @@ const Map<String, Lesson> a1LessonsData = {
           textRu: 'Какой факт о субботнем клубе чтения верен согласно объявлению?',
           contextSnippet: 'Samarkand Youth Library: Our English reading club meets on Saturday morning at ten o\'clock. Entry is free. Please bring one notebook and a pen.',
           options: ['Kirish bepul va daftar bilan ruchka olib kelish kerak', 'To‘garak kechki soat o‘nda boshlanadi', 'Kirish uchun chipta sotib olish shart', 'Faqat yakshanba kunlari o‘tkaziladi'],
+          optionsRu: ['Вход бесплатный, нужно принести с собой тетрадь и ручку', 'Клуб начинается в десять часов вечера', 'Для входа обязательно покупать билет', 'Проводится только по воскресеньям'],
           correctIndex: 0,
           mistakeFeedbackByOption: {
             'To‘garak kechki soat o‘nda boshlanadi': LocalizedFeedback(uz: 'Matnda «Saturday morning at ten o\'clock» (ertalab soat 10:00) deyilgan, kechqurun emas.', ru: 'В тексте сказано «Saturday morning at ten o\'clock» (10:00 утра), а не вечером.'),
@@ -2061,9 +3257,10 @@ const Map<String, Lesson> a1LessonsData = {
       mode: QuestionMode.conversationCompletion,
       text: 'O‘quvchi kutubxonachiga qanday mos javob beradi?',
       textRu: 'Как ученик ответит библиотекарю?',
-      dialogueContext: ['Kutubxonachi: «Good morning! Are you here for the Saturday reading club?»', 'O‘quvchi: «___»'],
       options: ['Yes, I am! Here is my notebook.', 'No, I is not a library.', 'Good night! The club is closed.'],
       correctIndex: 0,
+      dialogueContext: ['Kutubxonachi: «Good morning! Are you here for the Saturday reading club?»', 'O‘quvchi: «___»'],
+      dialogueContextRu: ['Библиотекарь: «Good morning! Are you here for the Saturday reading club?»', 'Ученик: «___»'],
       mistakeFeedbackByOption: {
         'No, I is not a library.': LocalizedFeedback(uz: '«I» bilan «is» ishlatilmaydi, shuningdek ma’no jihatidan ham mos emas.', ru: 'С местоимением «I» нельзя использовать «is», да и по смыслу ответ не подходит.'),
         'Good night! The club is closed.': LocalizedFeedback(uz: 'Kutubxonachi ertalab «Good morning!» dedi; «Good night» esa tunda xayrlashish.', ru: 'Библиотекарь поздоровался утром («Good morning!»), поэтому «Good night» неуместно.'),
@@ -2087,6 +3284,7 @@ const Map<String, Lesson> a1LessonsData = {
       textRu: 'Повторная проверка: где и во сколько проходит тренировка по настольному теннису?',
       contextSnippet: 'Community Center Notice: Table tennis practice is on Tuesday at four o\'clock in Room 3. Bring sports shoes.',
       options: ['Seshanba kuni soat 4 da, 3-xonada', 'Payshanba kuni soat 3 da, 4-xonada', 'Seshanba kuni soat 4 da, hovlida'],
+      optionsRu: ['Во вторник в 4 часа, в комнате 3', 'В четверг в 3 часа, в комнате 4', 'Во вторник в 4 часа, во дворе'],
       correctIndex: 0,
       mistakeFeedbackByOption: {
         'Payshanba kuni soat 3 da, 4-xonada': LocalizedFeedback(uz: '«Tuesday» — seshanba (payshanba «Thursday»), vaqt esa «four o\'clock», xona — «Room 3».', ru: '«Tuesday» — вторник (а не четверг), время — 4 часа, кабинет — 3.'),
@@ -2118,6 +3316,77 @@ const Map<String, Lesson> a1LessonsData = {
     summaryRu: 'Комплексная итоговая проверка уровня A1: аудирование, подстановка формы, порядок слов и чтение.',
     officialCefrDisclaimerUz: 'Ushbu A1 yakuniy sinovi BilimYo‘l ichki o‘quv darajasini baholaydi va A2 moduliga o‘tishni ochadi; rasmiy xalqaro CEFR sertifikati bermaydi.',
     officialCefrDisclaimerRu: 'Итоговый тест A1 оценивает внутренний учебный прогресс и открывает уровень A2; он не является официальным сертификатом CEFR.',
+    pedagogy17: {
+      'intro': {
+        'uz': 'A1 darajasidagi barcha 4 modulda o‘rgangan ko‘nikmalaringizni kafedagi real buyurtma va e’lon vaziyatida sinab ko‘rasiz.',
+        'ru': 'В итоговом тесте A1 вы примените навыки всех 4 модулей в ситуации заказа в кафе и чтения.',
+      },
+      'learningObjective': {
+        'uz': 'O‘quvchi 4 xil topshiriqni (listening, fill_blank, sentence_order, reading) kamida 70% natija bilan bajaradi.',
+        'ru': 'Ученик выполняет 4 разноформатных задания с результатом не ниже 70%.',
+      },
+      'warmUp': {
+        'uz': 'Kafeda buyurtma berish va yopilish soatini so‘rash iboralarini eslang.',
+        'ru': 'Вспомните, как сделать заказ и спросить время закрытия кафе.',
+      },
+      'vocabularyItems': [
+        {
+          'word': 'green tea',
+          'uz': 'ko‘k choy',
+          'ru': 'зелёный чай',
+          'ipa': '/ɡriːn tiː/',
+        },
+        {
+          'word': 'cheese sandwich',
+          'uz': 'pishloqli sendvich',
+          'ru': 'сэндвич с сыром',
+          'ipa': '/tʃiːz ˈsænwɪtʃ/',
+        },
+      ],
+      'grammarNote': {
+        'rule': 'Integrated A1: Present Simple + Time + Prepositions',
+        'simpleExplanationUz': 'Yakuniy sinovda «closes at half past eight in the evening» (20:30), «opens» (3-shaxs birlik) va SVO tartibi tekshiriladi.',
+        'simpleExplanationRu': 'В тесте проверяются время закрытия (20:30), форма 3-го лица «opens» и порядок слов SVO.',
+        'structure': 'Subject + Verb(+s) + Object + at [time]',
+        'positiveExamples': ['We close at half past eight in the evening.', 'The cafe opens at nine o\'clock.'],
+        'negativeExamples': ['The cafe close at 08:30 AM.'],
+        'questions': ['Is the cafe open until eight o\'clock?'],
+        'commonMistakes': ['Kechki 20:30 o‘rniga ertalabki 08:30 ni belgilash.'],
+      },
+      'pronunciationFocus': {
+        'uz': '«sandwich» so‘zida o‘rtadagi «d» odatda o‘qilmaydi: /ˈsænwɪtʃ/.',
+        'ru': 'В слове «sandwich» буква «d» в беглой речи выпадает: /ˈsænwɪtʃ/.',
+      },
+      'examples': ['Waiter: Yes, we close at half past eight in the evening.'],
+      'guidedPractice': {
+        'uz': 'Avval kafedagi audioni tinglang, so‘ng bosqichma-bosqich 4 ta sinov topshirig‘ini bajaring.',
+        'ru': 'Сначала прослушайте диалог в кафе, затем выполните 4 задания.',
+      },
+      'independentPractice': {
+        'uz': 'Har bir bosqichdagi savollarga mustaqil javob bering.',
+        'ru': 'Самостоятельно ответьте на задания каждого этапа.',
+      },
+      'listeningRef': 'media_eng_a1_exit_cafe_order',
+      'readingRef': 'lesson_eng_a1_exit_step_5',
+      'speakingTask': {
+        'uz': 'Kafeda choy va sendvich buyurtma qilishni ovoz chiqarib mashq qiling.',
+        'ru': 'Потренируйтесь вслух заказывать чай и сэндвич в кафе.',
+      },
+      'writingTask': {
+        'uz': '«One apple juice, please.» iborasini yozing.',
+        'ru': 'Запишите вежливую фразу заказа: «One apple juice, please.».',
+      },
+      'knowledgeCheck': 'q_eng_a1_exit_listen',
+      'finalQuiz': 'q_eng_a1_exit_read',
+      'feedbackRules': {
+        'uz': 'Har bir savolda xato sababi va o‘rinli misol beriladi.',
+        'ru': 'Каждый вопрос содержит разбор ошибок и объяснение.',
+      },
+      'summaryAndRevision': {
+        'uz': 'A1 chiqish sinovidan muvaffaqiyatli o‘tish A2 darajasini ochish huquqini beradi.',
+        'ru': 'Успешная сдача итогового теста A1 открывает переход на уровень A2.',
+      },
+    },
     requiresMastery: true,
     steps: [
       LessonStep(
@@ -2141,8 +3410,10 @@ const Map<String, Lesson> a1LessonsData = {
           posterAlt: 'Stol ustida choy finjoni, ochiq daftar va qalam tasvirlangan',
           posterAltUz: 'Stol ustida choy finjoni, ochiq daftar va qalam tasvirlangan',
           posterAltRu: 'На столе изображены чашка чая, открытая тетрадь и ручка',
-          durationSeconds: 14.157,
+          durationSeconds: 11.297,
           reviewStatus: LessonMediaReviewStatus.approved,
+          attribution: 'Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)',
+          provenance: 'edge-tts-neural-bre-ame',
         ),
       ),
       LessonStep(
@@ -2197,9 +3468,9 @@ const Map<String, Lesson> a1LessonsData = {
           mode: QuestionMode.fillBlank,
           text: 'Gapni to‘g‘ri shaklda to‘ldiring: «The city cafe ___ (open) at nine o\'clock every morning.»',
           textRu: 'Дополните предложение: «The city cafe ___ (open) at nine o\'clock every morning.»',
-          blankTemplate: 'The city cafe ___ at nine o\'clock every morning.',
           options: [],
           acceptedAnswers: ['opens'],
+          blankTemplate: 'The city cafe ___ at nine o\'clock every morning.',
           difficulty: QuestionDifficulty.easy,
           explanation: '«The city cafe» bitta joy (it) bo‘lgani uchun Present Simple da fe’lga «-s» qo‘shiladi: «opens».',
           explanationRu: '«The city cafe» (it) — 3-е лицо ед. ч., поэтому к глаголу добавляется «-s»: «opens».',
@@ -2257,6 +3528,7 @@ const Map<String, Lesson> a1LessonsData = {
           textRu: 'Что верно о Navoi Book Cafe согласно объявлению?',
           contextSnippet: 'Navoi Book Cafe: Our Sunday English chat table meets between 4:00 PM and 5:00 PM. New beginners are welcome, and tea is free for students.',
           options: ['Yakshanba kuni soat 16:00–17:00 orasida suhbat davrasi bor va talabalarga choy bepul', 'Suhbat davrasi faqat ilg‘or darajadagilar uchun', 'Uchrashuv shanba kuni ertalab soat to‘rtda bo‘ladi', 'Talabalar choy uchun qo‘shimcha haq to‘laydi'],
+          optionsRu: ['В воскресенье с 16:00 до 17:00 работает разговорный кружок, и чай для студентов бесплатный', 'Разговорный кружок только для продвинутого уровня', 'Встреча проходит в субботу в четыре часа утра', 'Студенты вносят дополнительную плату за чай'],
           correctIndex: 0,
           mistakeFeedbackByOption: {
             'Suhbat davrasi faqat ilg‘or darajadagilar uchun': LocalizedFeedback(uz: 'Matnda «New beginners are welcome» (yangi boshlovchilar ham taklif etiladi) deyilgan.', ru: 'В объявлении сказано «New beginners are welcome» (приглашаются новички).'),
@@ -2282,9 +3554,9 @@ const Map<String, Lesson> a1LessonsData = {
       mode: QuestionMode.conversationCompletion,
       text: 'Anvar maktab oshxonasida odob bilan olma sharbati va bulochkani qanday buyurtma qiladi?',
       textRu: 'Как Анвар вежливо закажет яблочный сок и булочку в школьном буфете?',
-      dialogueContext: ['Seller: «Good morning! Can I help you?»', 'Anvar: «___»'],
       options: ['One apple juice and a roll, please.', 'Give me juice now! Goodbye.', 'What\'s your apple name?'],
       correctIndex: 0,
+      dialogueContext: ['Seller: «Good morning! Can I help you?»', 'Anvar: «___»'],
       mistakeFeedbackByOption: {
         'Give me juice now! Goodbye.': LocalizedFeedback(uz: 'Buyurtma berishda «please» (iltimos) ishlatish odobli; «Goodbye» esa ketayotganda aytiladi.', ru: 'При заказе вежливо использовать «please», а «Goodbye» говорят при уходе.'),
         'What\'s your apple name?': LocalizedFeedback(uz: '«What\'s your name?» faqat odamning ismini so‘rashda ishlatiladi.', ru: 'Фраза «What\'s your name?» используется только при знакомстве с людьми.'),
@@ -2308,6 +3580,7 @@ const Map<String, Lesson> a1LessonsData = {
       textRu: 'Повторная проверка: во сколько открывается центр и куда нужно ставить сумки?',
       contextSnippet: 'Bukhara Study Center: Morning English desk opens at quarter past eight. Bags go behind the green chairs.',
       options: ['08:15 da ochiladi, sumkalar yashil stullar orqasiga qo‘yiladi', '07:45 da ochiladi, sumkalar stullar orasiga qo‘yiladi', '20:15 da ochiladi, sumkalar stol yoniga qo‘yiladi'],
+      optionsRu: ['Открывается в 08:15, сумки нужно ставить за зелёными стульями', 'Открывается в 07:45, сумки нужно ставить между стульями', 'Открывается в 20:15, сумки нужно ставить рядом со столом'],
       correctIndex: 0,
       mistakeFeedbackByOption: {
         '07:45 da ochiladi, sumkalar stullar orasiga qo‘yiladi': LocalizedFeedback(uz: '«quarter past eight» — 08:15 (07:45 «quarter to eight»), «behind» esa orqasida degani.', ru: '«quarter past eight» — 08:15, а предлог «behind» означает «позади».'),
@@ -2330,7 +3603,7 @@ const List<LessonFlashcard> a1AllFlashcards = [
     backRu: 'Как вас зовут?',
     partOfSpeech: 'phrase',
     ipa: '/wɒts jɔː neɪm/',
-    ipaAmE: '/wɒts jɔːr neɪm/',
+    ipaAmE: '/ˌwʌts jɔːr ˈneɪm/',
     cefrLevel: 'A1',
     example: 'Hi, I\'m Aziza. What\'s your name?',
     exampleUz: 'Salom, men Azizaman. Ismingiz nima?',
@@ -2381,6 +3654,7 @@ const List<LessonFlashcard> a1AllFlashcards = [
     backRu: 'Добрый вечер.',
     partOfSpeech: 'phrase',
     ipa: '/ɡʊd ˈiːvnɪŋ/',
+    ipaAmE: '/ɡʊd ˈiːvnɪŋ/',
     cefrLevel: 'A1',
     example: 'Good evening, Mrs. Azizova.',
     exampleUz: 'Xayrli kech, Azizova xonim.',
@@ -2414,6 +3688,7 @@ const List<LessonFlashcard> a1AllFlashcards = [
     backRu: 'Всё хорошо, спасибо.',
     partOfSpeech: 'phrase',
     ipa: '/aɪm faɪn θæŋks/',
+    ipaAmE: '/aɪm faɪn θæŋks/',
     cefrLevel: 'A1',
     example: 'I\'m fine, thanks. And you?',
     exampleUz: 'Yaxshiman, rahmat. O‘zingizchi?',
@@ -2436,9 +3711,9 @@ const List<LessonFlashcard> a1AllFlashcards = [
     exampleUz: 'Mening daftarim parta ustida.',
     exampleRu: 'Моя тетрадь на парте.',
     audioSrc: '/lesson-media/english/a1/a1-m2-notebook.wav',
-    imageSrc: '/lesson-media/english/a1/a1-m2-school-classroom.png',
-    alt: 'Sinf xonasida parta ustida ochiq holda turgan oq varaqli yozuv buyumi va qalam',
-    altRu: 'Раскрытый белый бумажный блок с листами и карандаш на парте в классе',
+    imageSrc: '/lesson-media/english/a1/a1-everyday-objects.png',
+    alt: 'Oltita kundalik buyum to‘plami: yuqori chap katakchada binafsha jildli o‘quv buyumi, kalit, chashka, olma, ryukzak va siferblat',
+    altRu: 'Набор из шести повседневных предметов: фиолетовый учебный блокнот слева сверху, ключ, чашка, яблоко, рюкзак и циферблат',
   ),
   LessonFlashcard(
     id: 'fc_eng_a1_m2_2',
@@ -2498,6 +3773,7 @@ const List<LessonFlashcard> a1AllFlashcards = [
     backRu: 'рядом с',
     partOfSpeech: 'preposition',
     ipa: '/bɪˈsaɪd/',
+    ipaAmE: '/bɪˈsaɪd/',
     cefrLevel: 'A1',
     example: 'The notebook is beside the desk.',
     exampleUz: 'Daftar stolning yonida.',
@@ -2514,6 +3790,7 @@ const List<LessonFlashcard> a1AllFlashcards = [
     backRu: 'между двумя предметами',
     partOfSpeech: 'preposition',
     ipa: '/bɪˈtwiːn/',
+    ipaAmE: '/bɪˈtwiːn/',
     cefrLevel: 'A1',
     example: 'The lamp is between the chair and the shelf.',
     exampleUz: 'Chiroq stul va javon orasida turibdi.',
@@ -2530,6 +3807,7 @@ const List<LessonFlashcard> a1AllFlashcards = [
     backRu: 'позади / за',
     partOfSpeech: 'preposition',
     ipa: '/bɪˈhaɪnd/',
+    ipaAmE: '/bɪˈhaɪnd/',
     cefrLevel: 'A1',
     example: 'The backpack is behind the armchair.',
     exampleUz: 'Ryukzak kresloning orqasida.',
@@ -2586,9 +3864,9 @@ const List<LessonFlashcard> a1AllFlashcards = [
     exampleUz: 'Biz bir yarimda tushlik qilamiz.',
     exampleRu: 'Мы обедаем в половине второго.',
     audioSrc: '/lesson-media/english/a1/a1-m3-half-past.wav',
-    imageSrc: '/lesson-media/english/a1/a1-everyday-objects.png',
-    alt: 'Oltita kundalik buyum to‘plami va pastki o‘ng burchakdagi dumaloq soat belgisi',
-    altRu: 'Набор из шести повседневных предметов и круглые часы в правом нижнем углу',
+    imageSrc: '/lesson-media/english/a1/a1-m3-clock-times.png',
+    alt: 'Ertalabki deraza yonidagi devorda ikki strelkali dumaloq soat tasviri',
+    altRu: 'Круглые настенные часы со стрелками рядом с утренним окном',
   ),
   LessonFlashcard(
     id: 'fc_eng_a1_m3_oc',
@@ -2603,8 +3881,8 @@ const List<LessonFlashcard> a1AllFlashcards = [
     exampleUz: 'Maktab soat sakkizda boshlanadi.',
     exampleRu: 'Школа начинается в восемь часов ровно.',
     audioSrc: '/lesson-media/english/a1/a1-m3-oclock.wav',
-    imageSrc: '/lesson-media/english/a1/a1-everyday-objects.png',
-    alt: 'Oltita kundalik buyum to‘plamining pastki o‘ng katakchasidagi ikkita strelkali dumaloq siferblat tasviri',
-    altRu: 'Изображение круглого циферблата со стрелками в правом нижнем углу набора из шести предметов',
+    imageSrc: '/lesson-media/english/a1/a1-m3-clock-times.png',
+    alt: 'Ertalabki quyoshli deraza yonida strelkali dumaloq siferblat tasviri',
+    altRu: 'Настенный циферблат со стрелками у утреннего окна',
   ),
 ];

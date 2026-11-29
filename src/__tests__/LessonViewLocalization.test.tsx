@@ -36,7 +36,7 @@ afterEach(async () => {
 });
 
 describe('InteractiveLessonView ru step category tab localization', () => {
-  it('localizes step category tabs in ru locale while preserving eng_list_step_2 heading for T3-03', async () => {
+  it('localizes step category tabs and step headings in ru locale including eng_list_step_2', async () => {
     setDemoRuntimeActive(true);
     await loadRussian();
     await usePreferences.getState().setLanguage('ru', false);
@@ -72,6 +72,7 @@ describe('InteractiveLessonView ru step category tab localization', () => {
         />
       </AuthProvider>,
     );
-    expect(listeningHtml).toContain('Audio Xabarni Tinglash');
+    expect(listeningHtml).toContain('2. Прослушивание аудиообъявления');
+    expect(listeningHtml).not.toContain('Audio Xabarni Tinglash');
   });
 });

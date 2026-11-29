@@ -23,6 +23,92 @@ const Map<String, Lesson> a2LessonsData = {
     summaryRu: 'Вы научитесь понимать и объяснять маршрут в городе с глаголами направления и предлогами along, past, across from.',
     officialCefrDisclaimerUz: 'Ushbu darsdagi og‘zaki mashq mustaqil amaliyot uchun mo‘ljallangan; rasmiy CEFR sertifikati bermaydi.',
     officialCefrDisclaimerRu: 'Устное задание в уроке предназначено для самостоятельной практики и не заменяет официальный сертификат CEFR.',
+    pedagogy17: {
+      'intro': {
+        'uz': 'Yangi shaharda metro yoki avtobus bekatini topish uchun qisqa yo‘nalish iboralarini aniq tushunish kerak.',
+        'ru': 'Чтобы легко найти метро или остановку в новом районе, важно уверенно понимать указания маршрута.',
+      },
+      'learningObjective': {
+        'uz': 'O‘quvchi «along, past, across from» predloglari bilan audio yo‘nalishni aniqlaydi va 3 bosqichli yo‘l ko‘rsatishni aytadi.',
+        'ru': 'Ученик определяет маршрут по аудио с предлогами «along, past, across from» и составляет устный маршрут из 3 шагов.',
+      },
+      'warmUp': {
+        'uz': 'A1 darajasidagi «beside, behind» so‘zlarini eslab, endi harakat yo‘nalishini ko‘rsatuvchi fe’llarga o‘tamiz.',
+        'ru': 'Вспомните предлоги «beside, behind» из A1 и перейдите к глаголам движения по улице.',
+      },
+      'vocabularyItems': [
+        {
+          'word': 'turn left',
+          'uz': 'chapga burilmoq',
+          'ru': 'повернуть налево',
+          'ipa': '/tɜːn left/',
+        },
+        {
+          'word': 'go past',
+          'uz': 'yonidan o‘tmoq',
+          'ru': 'пройти мимо',
+          'ipa': '/ɡəʊ pɑːst/',
+        },
+        {
+          'word': 'across from',
+          'uz': 'qarama-qarshi tomonda',
+          'ru': 'напротив',
+          'ipa': '/əˈkrɒs frɒm/',
+        },
+        {
+          'word': 'bus stop',
+          'uz': 'avtobus bekati',
+          'ru': 'автобусная остановка',
+          'ipa': '/ˈbʌs stɒp/',
+        },
+      ],
+      'grammarNote': {
+        'rule': 'Imperatives + Prepositions of Movement (along / past / across from)',
+        'simpleExplanationUz': 'Yo‘l ko‘rsatishda gap to‘g‘ridan-to‘g‘ri buyruq fe’li bilan boshlanadi (ega «you» yozilmaydi): «Go straight along...», «Walk past...», «Turn right at...».',
+        'simpleExplanationRu': 'При объяснении маршрута используйте повелительное наклонение без «you»: «Go straight along...», «Walk past...», «Turn right at...».',
+        'structure': '[Base Verb] + [along / past / at] + [Landmark]',
+        'positiveExamples': ['Go straight along Navoi Street.', 'Walk past the post office and turn right at the pharmacy.'],
+        'negativeExamples': ['Don\'t turn left before the bridge.'],
+        'questions': ['Excuse me, how do I get to Oybek Metro Station?', 'Where is the nearest bus stop?'],
+        'commonMistakes': ['«Go past» (yonidan o‘tib ketmoq) o‘rniga «Go across» (ko‘chani kesib o‘tmoq) ni almashtirib yuborish.'],
+      },
+      'pronunciationFocus': {
+        'uz': '«past» BrE da cho‘ziq /pɑːst/, AmE da /pæst/ aytiladi; «turn» so‘zidagi /ɜː/ tovushi cho‘ziladi.',
+        'ru': 'В слове «past» в BrE звучит долгий /ɑː/, в AmE /æ/; в «turn» гласный /ɜː/ произносится протяжно.',
+      },
+      'examples': [
+        'Go straight along Navoi Street, walk past the post office, and turn right at the pharmacy.',
+        'The metro entrance is across from the park.',
+      ],
+      'guidedPractice': {
+        'uz': 'Xarita tasviri va Kamolaning ovozli tushuntirishini tinglab, 4 ta flashcard iborasini mustahkamlang.',
+        'ru': 'Изучите карту и диалог Камолы, затем закрепите 4 фразы на карточках.',
+      },
+      'independentPractice': {
+        'uz': 'Audio bo‘yicha metro kirish joyini toping va kitob do‘konidan bekatgacha yo‘lni og‘zaki tushuntiring.',
+        'ru': 'Определите вход в метро по аудио и составьте устное объяснение маршрута к остановке.',
+      },
+      'listeningRef': 'media_eng_a2_m1_directions_dialogue',
+      'readingRef': 'lesson_eng_a2_m1_concept',
+      'speakingTask': {
+        'uz': 'Kitob do‘konidan avtobus bekatigacha bo‘lgan yo‘lni 3 ta qisqa buyruq gapi bilan ayting.',
+        'ru': 'Объясните дорогу от книжного магазина до остановки в 3 коротких предложениях.',
+      },
+      'writingTask': {
+        'uz': '«Walk past ... and turn left.» qolipida 1 ta yo‘nalish gapini tartiblang.',
+        'ru': 'Соберите предложение по модели «Walk past ... and turn left.».',
+      },
+      'knowledgeCheck': 'q_eng_a2_m1_listen_mcq',
+      'finalQuiz': 'q_eng_a2_m1_speaking',
+      'feedbackRules': {
+        'uz': 'Har bir chalg‘ituvchi variant burilish yoki mo‘ljal xatosini aniq ko‘rsatadi.',
+        'ru': 'Каждый неверный вариант объясняет путаницу в повороте или ориентире.',
+      },
+      'summaryAndRevision': {
+        'uz': 'Yo‘nalish iboralari SRS kartochkalarida va 1-bo‘lim sinovida qayta tekshiriladi.',
+        'ru': 'Фразы ориентирования закрепляются в карточках SRS и в проверке раздела 1.',
+      },
+    },
     requiresMastery: false,
     steps: [
       LessonStep(
@@ -34,6 +120,7 @@ const Map<String, Lesson> a2LessonsData = {
         content: 'Ingliz tilida yo‘l tushuntirishda fe’lning oddiy shakli (Go, Walk, Turn) ishlatiladi. «along» ko‘cha bo‘ylab yurishni, «past» bino yonidan o‘tishni, «across from» esa ko‘chaning narigi tomonidagi joyni bildiradi.',
         contentRu: 'При объяснении дороги используют повелительную форму глагола (Go, Walk, Turn). «along» означает движение вдоль улицы, «past» — мимо здания, а «across from» — напротив через дорогу.',
         highlightNotes: ['Go straight along Navoi Street — Navoiy ko‘chasi bo‘ylab to‘g‘ri yuring', 'Walk past the post office — Pochta yonidan o‘ting', 'Turn right at the pharmacy — Dorixonada o‘ngga buriling', 'Across from the park — Bog‘ning qarama-qarshi tomonida'],
+        highlightNotesRu: ['Go straight along Navoi Street — Идите прямо по улице Навои', 'Walk past the post office — Пройдите мимо почты', 'Turn right at the pharmacy — Поверните направо у аптеки', 'Across from the park — Напротив парка'],
       ),
       LessonStep(
         id: 'lesson_eng_a2_m1_audio',
@@ -56,8 +143,10 @@ const Map<String, Lesson> a2LessonsData = {
           posterAlt: 'Ko‘chalar kesishmasi, bino belgilari va punktir yo‘nalish chizig‘i ko‘rsatilgan shahar xaritasi',
           posterAltUz: 'Ko‘chalar kesishmasi, bino belgilari va punktir yo‘nalish chizig‘i ko‘rsatilgan shahar xaritasi',
           posterAltRu: 'Городская карта с перекрёстками, значками зданий и пунктирным маршрутом',
-          durationSeconds: 20.2,
+          durationSeconds: 16.278,
           reviewStatus: LessonMediaReviewStatus.approved,
+          attribution: 'Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)',
+          provenance: 'edge-tts-neural-bre-ame',
         ),
       ),
       LessonStep(
@@ -159,6 +248,7 @@ const Map<String, Lesson> a2LessonsData = {
           text: 'Audiodagi suhbatga ko‘ra, Oybek metrosiga borish uchun sayyoh qayerda o‘ngga burilishi kerak?',
           textRu: 'Где турист должен повернуть направо по дороге к метро Ойбек согласно диалогу?',
           options: ['Dorixonada o‘ngga buriladi, metro bog‘ning qarama-qarshi tomonida', 'Kitob do‘konidan keyin chapga buriladi, metro pochta yonida', 'Pochtada o‘ngga buriladi, metro kitob do‘koni orqasida', 'Bog‘ ichidan to‘g‘ri yuradi, avtobus bekati metro ichida'],
+          optionsRu: ['Поворачивает направо у аптеки, метро находится напротив парка', 'Поворачивает налево после книжного магазина, метро рядом с почтой', 'Поворачивает направо у почты, метро позади книжного магазина', 'Идёт прямо через парк, автобусная остановка внутри метро'],
           correctIndex: 0,
           mistakeFeedbackByOption: {
             'Kitob do‘konidan keyin chapga buriladi, metro pochta yonida': LocalizedFeedback(uz: 'Kitob do‘konidan keyin chapga burilish metroga emas, avtobus bekatiga olib boradi.', ru: 'Поворот налево после книжного магазина ведёт к автобусной остановке, а не к метро.'),
@@ -191,15 +281,15 @@ const Map<String, Lesson> a2LessonsData = {
           mode: QuestionMode.speakingPrompt,
           text: 'Do‘stingizga kitob do‘konidan bekat yoki metroga borish yo‘lini 3 ta qisqa inglizcha gap bilan tushuntiring.',
           textRu: 'Объясните другу дорогу от книжного магазина до остановки или метро в 3 коротких предложениях по-английски.',
-          sampleResponse: 'Go straight along Navoi Street and walk past the post office. Turn right at the pharmacy. The metro entrance is across from the park.',
-          selfAssessmentNoticeUz: 'O‘zini baholash (mustaqil nutq mashqi): bu topshiriq rasmiy CEFR sertifikati bermaydi.',
-          selfAssessmentNoticeRu: 'Самооценка (самостоятельная речевая практика): задание не выдаёт официальный сертификат CEFR.',
           options: [],
+          sampleResponse: 'Go straight along Navoi Street and walk past the post office. Turn right at the pharmacy. The metro entrance is across from the park.',
           rubricCriteria: [
             RubricCriterion(id: 'crit_a2_m1_imp', labelUz: 'Buyruq fe’llari ishlatildi (Go straight / Walk past / Turn right or left)', labelRu: 'Использованы глаголы направления (Go straight / Walk past / Turn right or left)'),
             RubricCriterion(id: 'crit_a2_m1_prep', labelUz: 'Kamida bitta harakat/joy predlogi to‘g‘ri qo‘llandi (along / past / across from)', labelRu: 'Верно применён хотя бы один предлог (along / past / across from)'),
             RubricCriterion(id: 'crit_a2_m1_landmark', labelUz: 'Aniq mo‘ljal va manzil aytildi (post office, pharmacy, park)', labelRu: 'Указаны чёткие ориентиры и цель (post office, pharmacy, park)'),
           ],
+          selfAssessmentNoticeUz: 'O‘zini baholash (mustaqil nutq mashqi): bu topshiriq rasmiy CEFR sertifikati bermaydi.',
+          selfAssessmentNoticeRu: 'Самооценка (самостоятельная речевая практика): задание не выдаёт официальный сертификат CEFR.',
           difficulty: QuestionDifficulty.medium,
           explanation: 'Qisqa buyruq fe’llari va aniq mo‘ljallar (along, past, across from) A2 darajasida tushunarli yo‘l ko‘rsatishni ta’minlaydi.',
           explanationRu: 'Короткие повелительные фразы с ориентирами (along, past, across from) соответствуют уровню A2.',
@@ -248,6 +338,77 @@ const Map<String, Lesson> a2LessonsData = {
     summaryRu: 'Прослушав диалог Тимура и водителя автобуса, вы определите нужную остановку и пересадку.',
     officialCefrDisclaimerUz: 'Bu ichki 1-bo‘lim yakuniy sinovi bo‘lib, rasmiy CEFR sertifikatini bermaydi.',
     officialCefrDisclaimerRu: 'Это внутренняя проверка раздела 1; она не является официальным сертификатом CEFR.',
+    pedagogy17: {
+      'intro': {
+        'uz': 'Avtobusda haydovchidan almashish bekatini so‘rash kundalik hayotda tez-tez uchraydi.',
+        'ru': 'Уточнить остановку пересадки у водителя — частая городская ситуация.',
+      },
+      'learningObjective': {
+        'uz': 'O‘quvchi 2-bekat, mo‘ljal va avtobus raqamini audiodan ajratib oladi.',
+        'ru': 'Ученик извлекает из аудио номер остановки, ориентир и номер автобуса для пересадки.',
+      },
+      'warmUp': {
+        'uz': '«Get off», «walk past», «across from» iboralarini eslang.',
+        'ru': 'Вспомните выражения «Get off», «walk past», «across from».',
+      },
+      'vocabularyItems': [
+        {
+          'word': 'get off',
+          'uz': 'transportdan tushmoq',
+          'ru': 'выйти из транспорта',
+          'ipa': '/ɡet ɒf/',
+        },
+        {
+          'word': 'corner cafe',
+          'uz': 'burchakdagi kafe',
+          'ru': 'кафе на углу',
+          'ipa': '/ˈkɔːnə ˈkæfeɪ/',
+        },
+      ],
+      'grammarNote': {
+        'rule': 'Sequential Directions (Get off at ... -> Walk past ... -> Take bus ...)',
+        'simpleExplanationUz': 'Bir nechta bosqichli yo‘lda har bir harakat buyruq fe’li bilan ketma-ket beriladi.',
+        'simpleExplanationRu': 'В маршруте с пересадкой действия перечисляются последовательно глаголами в повелительной форме.',
+        'structure': 'Get off at [stop], walk past [landmark], and take [bus number].',
+        'positiveExamples': ['Get off at the second stop across from the museum.'],
+        'negativeExamples': ['Do not stay on the first bus after the second stop.'],
+        'questions': ['Does this bus go to Chorsu Bazaar?'],
+        'commonMistakes': ['«Get off» (tushmoq) va «Get on» (chiqmoq) fe’llarini adashtirish.'],
+      },
+      'pronunciationFocus': {
+        'uz': '«twenty-eight» /ˌtwenti ˈeɪt/ sonida ikkinchi qismga urg‘u tushadi.',
+        'ru': 'В числительном «twenty-eight» /ˌtwenti ˈeɪt/ основное ударение падает на «eight».',
+      },
+      'examples': ['Get off at the second stop across from the history museum.'],
+      'guidedPractice': {
+        'uz': 'Haydovchining javobini diqqat bilan tinglang.',
+        'ru': 'Внимательно прослушайте ответ водителя.',
+      },
+      'independentPractice': {
+        'uz': 'Suhbatni yakunlang va so‘zlarni moslash hamda muqobil savollarni yeching.',
+        'ru': 'Завершите диалог и выполните задания на сопоставление и альтернативную проверку.',
+      },
+      'listeningRef': 'media_eng_a2_u1_cp_bus',
+      'readingRef': 'lesson_eng_a2_u1_cp_concept',
+      'speakingTask': {
+        'uz': 'Haydovchining 3 qadamli ko‘rsatmasini ovoz chiqarib takrorlang.',
+        'ru': 'Повторите вслух три шага маршрута от водителя.',
+      },
+      'writingTask': {
+        'uz': 'Juftliklarni to‘g‘ri moslash bilan ma’nolarni mustahkamlang.',
+        'ru': 'Закрепите значения фраз в задании на сопоставление.',
+      },
+      'knowledgeCheck': 'q_eng_a2_u1_cp_conv',
+      'finalQuiz': 'q_eng_a2_u1_cp_reinf',
+      'feedbackRules': {
+        'uz': '70% dan yuqori natija 2-modulni (Xarid va narxlar) ochadi.',
+        'ru': 'Результат 70% и выше открывает модуль 2 (Покупки и цены).',
+      },
+      'summaryAndRevision': {
+        'uz': 'Xato qilinsa, muqobil vaziyat orqali qayta tekshiruv beriladi.',
+        'ru': 'При ошибке доступна повторная проверка с новым вопросом.',
+      },
+    },
     requiresMastery: true,
     steps: [
       LessonStep(
@@ -280,8 +441,10 @@ const Map<String, Lesson> a2LessonsData = {
           posterAlt: 'Shahar ko‘chalari, bekat belgisi va piyoda yo‘laklari chizilgan xarita',
           posterAltUz: 'Shahar ko‘chalari, bekat belgisi va piyoda yo‘laklari chizilgan xarita',
           posterAltRu: 'Городские улицы, значок транспорта и пешеходные переходы на карте',
-          durationSeconds: 19.018,
+          durationSeconds: 14.051,
           reviewStatus: LessonMediaReviewStatus.approved,
+          attribution: 'Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)',
+          provenance: 'edge-tts-neural-bre-ame',
         ),
       ),
       LessonStep(
@@ -303,9 +466,9 @@ const Map<String, Lesson> a2LessonsData = {
           mode: QuestionMode.conversationCompletion,
           text: 'Audiodagi ma’lumotga mos ravishda haydovchining to‘liq ko‘rsatmasini tanlang:',
           textRu: 'Выберите верную реплику водителя согласно прослушанному диалогу:',
-          dialogueContext: ['Timur: «Excuse me, does this bus go to Chorsu Bazaar?»', 'Driver: «___»'],
           options: ['Get off at the second stop across from the history museum and take bus 28.', 'Get off at the first stop along the park and take bus 18.', 'Stay on this bus behind the museum until the final stop.', 'Walk across the museum and wait for bus 82.'],
           correctIndex: 0,
+          dialogueContext: ['Timur: «Excuse me, does this bus go to Chorsu Bazaar?»', 'Driver: «___»'],
           mistakeFeedbackByOption: {
             'Get off at the first stop along the park and take bus 18.': LocalizedFeedback(uz: 'Audioda «first stop» emas «second stop» va «twenty-eight» (28) avtobusi aytildi.', ru: 'В аудио звучало «second stop» (вторая остановка) и автобус 28 («twenty-eight»), а не 18.'),
             'Stay on this bus behind the museum until the final stop.': LocalizedFeedback(uz: 'Haydovchi «Not directly» (to‘g‘ridan-to‘g‘ri bormaydi) dedi va muzey qarshisida tushishni aytdi.', ru: 'Водитель сказал «Not directly» (прямо не идёт) и указал выйти напротив музея.'),
@@ -329,13 +492,13 @@ const Map<String, Lesson> a2LessonsData = {
       evaluationMode: 'deterministic',
       mode: QuestionMode.wordMatch,
       text: 'Transport va yo‘l ko‘rsatish iboralarini o‘zbekcha ma’nosi bilan juftlang:',
-      textRu: 'Соедините фразы о транспорте и маршруте с их узбекским переводом:',
+      textRu: 'Соедините фразы о транспорте и маршруте с их переводом:',
       options: [],
       matchPairs: [
-        WordMatchPair(id: 'pair_a2_u1_1', left: 'get off', right: 'tushmoq'),
-        WordMatchPair(id: 'pair_a2_u1_2', left: 'turn right', right: 'o‘ngga burilmoq'),
-        WordMatchPair(id: 'pair_a2_u1_3', left: 'go past', right: 'yonidan o‘tmoq'),
-        WordMatchPair(id: 'pair_a2_u1_4', left: 'corner cafe', right: 'burchakdagi kafe'),
+        WordMatchPair(id: 'pair_a2_u1_1', left: 'get off', right: 'tushmoq', rightRu: 'выходить (из транспорта)'),
+        WordMatchPair(id: 'pair_a2_u1_2', left: 'turn right', right: 'o‘ngga burilmoq', rightRu: 'повернуть направо'),
+        WordMatchPair(id: 'pair_a2_u1_3', left: 'go past', right: 'yonidan o‘tmoq', rightRu: 'пройти мимо'),
+        WordMatchPair(id: 'pair_a2_u1_4', left: 'corner cafe', right: 'burchakdagi kafe', rightRu: 'кафе на углу'),
       ],
       difficulty: QuestionDifficulty.easy,
       explanation: '«get off» — tushmoq, «turn right» — o‘ngga burilmoq, «go past» — yonidan o‘tmoq, «corner cafe» — burchakdagi kafe.',
@@ -356,6 +519,7 @@ const Map<String, Lesson> a2LessonsData = {
       textRu: 'Повторная проверка: где находится вход в метро согласно памятке?',
       contextSnippet: 'City Guide: To reach Amir Temur Square from the library, walk along Mustaqillik Avenue for five minutes and turn left at the fountain. The metro stairs are directly across from the fountain.',
       options: ['Favvoraning qarama-qarshi tomonida', 'Kutubxona ichida, chap burilishdan oldin', 'Mustaqillik shoh ko‘chasidan o‘ng tomonda', 'Favvoradan besh daqiqa orqada'],
+      optionsRu: ['Напротив фонтана', 'Внутри библиотеки, перед левым поворотом', 'Справа от проспекта Мустакиллик', 'В пяти минутах позади фонтана'],
       correctIndex: 0,
       mistakeFeedbackByOption: {
         'Kutubxona ichida, chap burilishdan oldin': LocalizedFeedback(uz: 'Matnda kutubxonadan yurib chiqish aytilgan, metro kutubxona ichida emas.', ru: 'Библиотека — это точка старта, а не расположение метро.'),
@@ -386,6 +550,89 @@ const Map<String, Lesson> a2LessonsData = {
     estimatedMinutes: 8,
     summary: 'Kiyim do‘konida «How much / How many» savollari, chegirma lug‘ati va qiyosiy sifatlar (-er / more) yordamida eng foydali xaridni tanlaysiz.',
     summaryRu: 'Вы научитесь задавать вопросы о цене и количестве, понимать скидки и сравнивать товары с помощью сравнительной степени.',
+    pedagogy17: {
+      'intro': {
+        'uz': 'Do‘kon yoki bozorda narx so‘rash, chegirma hisoblash va ikki kiyimni solishtirish har kuni kerak bo‘ladi.',
+        'ru': 'Умение спросить цену, уточнить скидку и сравнить две вещи нужно в любом магазине.',
+      },
+      'learningObjective': {
+        'uz': 'O‘quvchi «How much / How many» ni farqlaydi, qiyosiy sifat (-er / more) xatosini tuzatadi va xarid so‘zlarini moslaydi.',
+        'ru': 'Ученик различает «How much / How many», исправляет двойную сравнительную степень и сопоставляет лексику покупок.',
+      },
+      'warmUp': {
+        'uz': 'Ikki kurtkadan qaysi biri arzonroq ekanini inglizcha qanday aytasiz?',
+        'ru': 'Как по-английски сказать, какая из двух курток дешевле?',
+      },
+      'vocabularyItems': [
+        {
+          'word': 'discount',
+          'uz': 'chegirma',
+          'ru': 'скидка',
+          'ipa': '/ˈdɪskaʊnt/',
+        },
+        {
+          'word': 'receipt',
+          'uz': 'xarid cheki',
+          'ru': 'чек оплаты',
+          'ipa': '/rɪˈsiːt/',
+        },
+        {
+          'word': 'cheaper',
+          'uz': 'arzonroq',
+          'ru': 'дешевле',
+          'ipa': '/ˈtʃiːpə/',
+        },
+        {
+          'word': 'how much',
+          'uz': 'qancha turadi',
+          'ru': 'сколько стоит',
+          'ipa': '/haʊ mʌtʃ/',
+        },
+      ],
+      'grammarNote': {
+        'rule': 'How much vs How many + Comparatives (-er / more)',
+        'simpleExplanationUz': 'Narx va sanalmaydigan otlar uchun «How much», sanaladigan ko‘plik otlar uchun «How many» ishlatiladi. Qisqa sifatga «-er» qo‘shiladi (cheaper), uzun sifat oldidan «more» keladi (more comfortable) — ikkalasi birga («more cheaper») ishlatilmaydi!',
+        'simpleExplanationRu': 'Для цены и неисчисляемых существительных используется «How much», для исчисляемых во множественном числе — «How many». Коротким прилагательным добавляется «-er» (cheaper), перед длинными ставится «more» — но не оба сразу («more cheaper» — ошибка!).',
+        'structure': 'How much is [item]? / [A] is cheaper / more comfortable than [B].',
+        'positiveExamples': ['How much is the blue jacket?', 'The blue jacket is cheaper than the green coat.'],
+        'negativeExamples': ['This coat is more cheaper than that one. (Xato: more va -er birga kelmaydi!)'],
+        'questions': ['How much does the green coat cost?', 'How many bags do you need?'],
+        'commonMistakes': ['«more cheaper» kabi qo‘shaloq qiyosiy daraja ishlatish yoki «receipt» so‘zidagi «p» harfini o‘qib yuborish.'],
+      },
+      'pronunciationFocus': {
+        'uz': '«receipt» /rɪˈsiːt/ so‘zida «p» harfi talaffuz qilinmaydi; «cheaper» /ˈtʃiːpə/ so‘zida «ch» qattiq /tʃ/ chiqadi.',
+        'ru': 'В слове «receipt» /rɪˈsiːt/ буква «p» немая; в «cheaper» начальный звук — чёткий /tʃ/.',
+      },
+      'examples': ['The blue jacket is cheaper today with our twenty percent student discount.', 'May I have a receipt, please?'],
+      'guidedPractice': {
+        'uz': 'Do‘kon rasmini, kassa suhbatini va 4 ta xarid kartochkasini o‘rganing.',
+        'ru': 'Изучите иллюстрацию магазина, диалог на кассе и 4 карточки лексики.',
+      },
+      'independentPractice': {
+        'uz': 'Xarid so‘zlarini juftlang, narx so‘roqidagi bo‘sh joyni to‘ldiring va qiyosiy sifat xatosini tuzating.',
+        'ru': 'Сопоставьте термины покупок, заполните пропуск в вопросе о цене и исправьте ошибку сравнения.',
+      },
+      'listeningRef': 'media_eng_a2_m2_shop_dialogue',
+      'readingRef': 'lesson_eng_a2_m2_concept',
+      'speakingTask': {
+        'uz': 'Do‘kondagi ikkita mahsulot narxini solishtirib 2 ta gap ayting.',
+        'ru': 'Сравните цены двух товаров в магазине в 2 предложениях вслух.',
+      },
+      'writingTask': {
+        'uz': '«How ___ does ... cost?» savolini to‘g‘ri so‘z bilan to‘ldiring.',
+        'ru': 'Заполните пропуск в вопросе «How ___ does ... cost?».',
+      },
+      'knowledgeCheck': 'q_eng_a2_m2_word_match',
+      'finalQuiz': 'q_eng_a2_m2_fill_much',
+      'feedbackRules': {
+        'uz': 'Qo‘shaloq qiyosiy shakl («more cheaper») va «much/many» chalkashligi darhol izohlanadi.',
+        'ru': 'Ошибки двойной сравнительной степени и путаница «much/many» подробно разбираются.',
+      },
+      'summaryAndRevision': {
+        'uz': 'Xarid lug‘ati va qiyosiy sifatlar 2-bo‘lim sinovida mustahkamlanadi.',
+        'ru': 'Лексика покупок и степени сравнения проверяются в контрольной точке раздела 2.',
+      },
+    },
     requiresMastery: false,
     steps: [
       LessonStep(
@@ -397,6 +644,7 @@ const Map<String, Lesson> a2LessonsData = {
         content: 'Narx so‘rashda «How much is...?» yoki «How much does ... cost?», dona sanashda esa «How many ...?» ishlatiladi. Qisqa sifatga «-er» (cheaper), 2+ bo‘g‘inli sifat oldidan esa «more» (more comfortable) qo‘yiladi.',
         contentRu: 'Для цены используйте «How much is...?», а для количества штук — «How many...?». Коротким прилагательным добавляется «-er» (cheaper), а перед длинными ставится «more» (more comfortable).',
         highlightNotes: ['How much does it cost? — Qancha turadi?', 'How many shirts? — Nechta ko‘ylak?', 'cheaper than ... — ...dan arzonroq', 'more comfortable than ... — ...dan qulayroq'],
+        highlightNotesRu: ['How much does it cost? — Сколько это стоит?', 'How many shirts? — Сколько рубашек?', 'cheaper than ... — дешевле, чем ...', 'more comfortable than ... — более удобный, чем ...'],
       ),
       LessonStep(
         id: 'lesson_eng_a2_m2_visual',
@@ -418,6 +666,7 @@ const Map<String, Lesson> a2LessonsData = {
           altUz: 'Kiyim ilgichida uzun yashil palto va yulduzcha belgili ko‘k kurtka, peshtaxtada esa sumka, tangalar va chek qog‘ozi',
           altRu: 'На вешалке длинное зелёное пальто и синяя куртка со значком звезды, на прилавке пакет, монеты и бумажная лента',
           reviewStatus: LessonMediaReviewStatus.approved,
+          provenance: 'local-svg-playwright-chromium',
         ),
       ),
       LessonStep(
@@ -436,13 +685,15 @@ const Map<String, Lesson> a2LessonsData = {
           title: 'Kiyim do‘konida narx va chegirma suhbati',
           titleUz: 'Kiyim do‘konida narx va chegirma suhbati',
           titleRu: 'Диалог в магазине одежды о цене и скидке',
-          transcript: 'Customer: Excuse me, how much is the green winter coat?\nCashier: The green coat is eighty dollars. The blue jacket is cheaper today — with our twenty percent student discount, it is only forty-eight dollars.\nCustomer: Forty-eight dollars? That is much better! I\'ll take the blue jacket, please. May I have a receipt?\nCashier: Of course! Here is your receipt and bag.',
+          transcript: 'Customer: Excuse me, how much is the green winter coat?\nCashier: The green coat is eighty dollars. The blue jacket is cheaper today, with our twenty percent student discount, it is only forty-eight dollars.\nCustomer: Forty-eight dollars? That is much better! I\'ll take the blue jacket, please. May I have a receipt?\nCashier: Of course! Here is your receipt and bag.',
           posterImage: '/lesson-media/english/a2/a2-m2-shop-comparison.png',
           posterAlt: 'Do‘konda ikki xil kurtka, xarid sumkasi va kassa peshtaxtasi tasviri',
           posterAltUz: 'Do‘konda ikki xil kurtka, xarid sumkasi va kassa peshtaxtasi tasviri',
           posterAltRu: 'Две разные куртки на вешалке, пакет и кассовый прилавок в магазине',
-          durationSeconds: 24.237,
+          durationSeconds: 18.099,
           reviewStatus: LessonMediaReviewStatus.approved,
+          attribution: 'Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)',
+          provenance: 'edge-tts-neural-bre-ame',
         ),
       ),
       LessonStep(
@@ -481,12 +732,12 @@ const Map<String, Lesson> a2LessonsData = {
             ipaAmE: '/rɪˈsiːt/',
             cefrLevel: 'A2',
             example: 'Please keep your receipt after paying at the desk.',
-            exampleUz: 'Kassada to‘lagandan keyin qog‘oz hujjatni saqlab qo‘ying.',
-            exampleRu: 'Пожалуйста, сохраните бумажный документ после оплаты на кассе.',
+            exampleUz: 'Kassada to‘lagandan keyin xarid chekini saqlab qo‘ying.',
+            exampleRu: 'Пожалуйста, сохраните чек после оплаты на кассе.',
             audioSrc: '/lesson-media/english/a2/a2-m2-receipt.wav',
             imageSrc: '/lesson-media/english/a2/a2-m2-shop-comparison.png',
-            alt: 'Do‘kon peshtaxtasida qog‘oz lentali hujjat, yashil paket va tangalar',
-            altRu: 'На прилавке магазина длинный бумажный бланк с волнистым краем, пакет и монеты',
+            alt: 'Do‘kon peshtaxtasida to‘lqinsimon chetli qog‘oz kvitansiya lentasi, yashil paket va tangalar',
+            altRu: 'На прилавке магазина длинная бумажная квитанция с волнистым краем, пакет и монеты',
           ),
           LessonFlashcard(
             id: 'fc_eng_a2_m2_3',
@@ -545,10 +796,10 @@ const Map<String, Lesson> a2LessonsData = {
           textRu: 'Сопоставьте слова о магазине и ценах с их значением:',
           options: [],
           matchPairs: [
-            WordMatchPair(id: 'pair_a2_m2_1', left: 'discount', right: 'chegirma'),
-            WordMatchPair(id: 'pair_a2_m2_2', left: 'receipt', right: 'xarid cheki'),
-            WordMatchPair(id: 'pair_a2_m2_3', left: 'cheaper', right: 'arzonroq'),
-            WordMatchPair(id: 'pair_a2_m2_4', left: 'more expensive', right: 'qimmatroq'),
+            WordMatchPair(id: 'pair_a2_m2_1', left: 'discount', right: 'chegirma', rightRu: 'скидка'),
+            WordMatchPair(id: 'pair_a2_m2_2', left: 'receipt', right: 'xarid cheki', rightRu: 'чек оплаты'),
+            WordMatchPair(id: 'pair_a2_m2_3', left: 'cheaper', right: 'arzonroq', rightRu: 'дешевле'),
+            WordMatchPair(id: 'pair_a2_m2_4', left: 'more expensive', right: 'qimmatroq', rightRu: 'дороже'),
           ],
           difficulty: QuestionDifficulty.easy,
           explanation: '«cheaper» (arzonroq) va «more expensive» (qimmatroq) juftliklari qiyosiy sifatlarning ikki qolipini ko‘rsatadi.',
@@ -576,9 +827,9 @@ const Map<String, Lesson> a2LessonsData = {
           mode: QuestionMode.fillBlank,
           text: 'Bo‘sh joyga sanalmaydigan «narx» so‘rog‘i uchun to‘g‘ri so‘zni yozing: «Excuse me, how ___ does the blue jacket cost?»',
           textRu: 'Впишите верное слово для вопроса о цене: «Excuse me, how ___ does the blue jacket cost?»',
-          blankTemplate: 'Excuse me, how ___ does the blue jacket cost?',
           options: [],
           acceptedAnswers: ['much'],
+          blankTemplate: 'Excuse me, how ___ does the blue jacket cost?',
           difficulty: QuestionDifficulty.easy,
           explanation: 'Narx va pul sanalmaydigan tushuncha bo‘lgani uchun «How much does ... cost?» deyiladi.',
           explanationRu: 'Цена и деньги — неисчисляемое понятие, поэтому используется «How much does ... cost?».',
@@ -598,9 +849,9 @@ const Map<String, Lesson> a2LessonsData = {
       mode: QuestionMode.errorCorrection,
       text: '«This coat is more cheaper than that one.» gapidagi xatoni tuzatilgan to‘g‘ri variantni tanlang:',
       textRu: 'Выберите правильно исправленный вариант предложения «This coat is more cheaper than that one.»:',
-      sentenceWithError: 'This coat is more cheaper than that one.',
       options: ['This coat is cheaper than that one.', 'This coat is most cheaper than that one.', 'This coat is more cheap than that one.', 'This coat is cheap than that one.'],
       correctIndex: 0,
+      sentenceWithError: 'This coat is more cheaper than that one.',
       mistakeFeedbackByOption: {
         'This coat is most cheaper than that one.': LocalizedFeedback(uz: '«most» orttirma daraja so‘zi va «-er» bilan birga ishlatilmaydi.', ru: 'Слово «most» относится к превосходной степени и не сочетается с «-er».'),
         'This coat is more cheap than that one.': LocalizedFeedback(uz: '«cheap» bir bo‘g‘inli qisqa sifat, shuning uchun «more» emas «-er» qo‘shiladi.', ru: '«cheap» — короткое односложное прилагательное, ему нужен суффикс «-er», а не «more».'),
@@ -632,6 +883,77 @@ const Map<String, Lesson> a2LessonsData = {
     summaryRu: 'Вы проанализируете объявление о скидке в продуктовом магазине и проверите употребление «much/many».',
     officialCefrDisclaimerUz: 'Bu ichki 2-bo‘lim yakuniy sinovi bo‘lib, rasmiy CEFR sertifikatini bermaydi.',
     officialCefrDisclaimerRu: 'Это внутренняя проверка раздела 2; она не является официальным сертификатом CEFR.',
+    pedagogy17: {
+      'intro': {
+        'uz': 'Haqiqiy do‘konda chegirmali to‘plam va dona narxini taqqoslash to‘g‘ri qaror chiqarishga yordam beradi.',
+        'ru': 'Умение сравнить акционный набор и обычную цену помогает выбрать выгодную покупку.',
+      },
+      'learningObjective': {
+        'uz': 'O‘quvchi e’londagi chegirma shartini aniqlaydi va «How many / How much» qoidasini qo‘llaydi.',
+        'ru': 'Ученик находит условия скидки в объявлении и правильно применяет «How many / How much».',
+      },
+      'warmUp': {
+        'uz': '«apples» va «water» so‘zlaridan qaysi biri sanaladigan?',
+        'ru': 'Какое из слов исчисляемое: «apples» или «water»?',
+      },
+      'vocabularyItems': [
+        {
+          'word': 'grocery bundle',
+          'uz': 'oziq-ovqat to‘plami',
+          'ru': 'продуктовый набор',
+          'ipa': '/ˈɡrəʊsəri ˈbʌndl/',
+        },
+        {
+          'word': 'half price',
+          'uz': 'yarim narx',
+          'ru': 'полцены',
+          'ipa': '/hɑːf praɪs/',
+        },
+      ],
+      'grammarNote': {
+        'rule': 'Countable Plural (How many + -s) vs Uncountable (How much)',
+        'simpleExplanationUz': 'Sanaladigan «apples, bottles» bilan «How many», sanalmaydigan «water, sugar, money» bilan «How much» ishlatiladi.',
+        'simpleExplanationRu': 'С исчисляемыми во множественном числе («apples, bottles») ставится «How many», с неисчисляемыми («water, money») — «How much».',
+        'structure': 'How many [countable plural]? / How much [uncountable]?',
+        'positiveExamples': ['How many bottles of water do we need?'],
+        'negativeExamples': ['How much bottles of water are there? (Xato: bottles sanaladi!)'],
+        'questions': ['Which fruit bundle is cheaper?'],
+        'commonMistakes': ['Ko‘plikdagi «bottles» so‘zini «water» bilan adashtirib «How much bottles» deyish.'],
+      },
+      'pronunciationFocus': {
+        'uz': '«bottles» /ˈbɒtlz/ so‘zida oxirgi «-es» jarangli /z/ tovushi bilan aytiladi.',
+        'ru': 'В слове «bottles» /ˈbɒtlz/ конечное «s» звучит звонко как /z/.',
+      },
+      'examples': ['Two bottles of water cost less in the weekend bundle.'],
+      'guidedPractice': {
+        'uz': 'E’londagi narx va miqdor shartlarini solishtiring.',
+        'ru': 'Сравните цены и условия акции в объявлении.',
+      },
+      'independentPractice': {
+        'uz': 'E’lon savolini, «much/many» bo‘sh joyini va muqobil xato tuzatishni bajaring.',
+        'ru': 'Выполните тест по объявлению, задание с пропуском и альтернативную проверку.',
+      },
+      'listeningRef': null,
+      'readingRef': 'lesson_eng_a2_u2_cp_concept',
+      'speakingTask': {
+        'uz': 'Qaysi to‘plam arzonroq ekanini inglizcha 1 gapda ayting.',
+        'ru': 'Назовите в 1 предложении вслух, какой набор выгоднее.',
+      },
+      'writingTask': {
+        'uz': 'Sanaladigan otlar bilan «How ...?» savolini to‘ldiring.',
+        'ru': 'Заполните пропуск в вопросе с исчисляемым существительным.',
+      },
+      'knowledgeCheck': 'q_eng_a2_u2_cp_main',
+      'finalQuiz': 'q_eng_a2_u2_cp_reinf',
+      'feedbackRules': {
+        'uz': '70% dan yuqori natija 3-modulni (Takliflar va rejalar) ochadi.',
+        'ru': 'Результат 70% и выше открывает модуль 3 (Приглашения и планы).',
+      },
+      'summaryAndRevision': {
+        'uz': 'Xato bo‘lsa, «How much bottles» xatosini tuzatish muqobili beriladi.',
+        'ru': 'При ошибке доступна альтернативная проверка на исправление «How much bottles».',
+      },
+    },
     requiresMastery: true,
     steps: [
       LessonStep(
@@ -664,6 +986,7 @@ const Map<String, Lesson> a2LessonsData = {
           textRu: 'Сколько заплатит покупатель со студенческой картой за Family Bundle (2 бутылки сока + 1 пакет апельсинов)?',
           contextSnippet: 'Fresh Market Notice: One bottle of apple juice costs 3 dollars. Our Family Bundle has two bottles of apple juice and one bag of oranges for 7 dollars total. With a student card, you get 1 dollar off the Family Bundle.',
           options: ['6 dollar to‘laydi, chunki talaba kartasi bilan 1 dollar chegirma bor', '7 dollar to‘laydi, chunki chegirma faqat bitta shisha sharbatga ishlaydi', '5 dollar to‘laydi, chunki ikki shisha sharbatning har biri yarim narxda', '8 dollar to‘laydi, chunki apelsinlar alohida hisoblanadi'],
+          optionsRu: ['Заплатит 6 долларов, так как по студенческой карте действует скидка 1 доллар', 'Заплатит 7 долларов, так как скидка действует только на одну бутылку сока', 'Заплатит 5 долларов, так как каждая бутылка сока за полцены', 'Заплатит 8 долларов, так как апельсины считаются отдельно'],
           correctIndex: 0,
           mistakeFeedbackByOption: {
             '7 dollar to‘laydi, chunki chegirma faqat bitta shisha sharbatga ishlaydi': LocalizedFeedback(uz: 'Matnda «With a student card, you get 1 dollar off the Family Bundle» deyilgan, ya’ni 7 dollardan 1 dollar ayriladi.', ru: 'В тексте указана скидка 1 доллар именно на весь набор Family Bundle (7 - 1 = 6).'),
@@ -689,9 +1012,9 @@ const Map<String, Lesson> a2LessonsData = {
       mode: QuestionMode.fillBlank,
       text: 'Sanaladigan ko‘plik ot oldidan keladigan so‘zni yozing: «How ___ apples are in the shopping bag?»',
       textRu: 'Вставьте нужное слово перед исчисляемым существительным во множественном числе: «How ___ apples are in the shopping bag?»',
-      blankTemplate: 'How ___ apples are in the shopping bag?',
       options: [],
       acceptedAnswers: ['many'],
+      blankTemplate: 'How ___ apples are in the shopping bag?',
       difficulty: QuestionDifficulty.easy,
       explanation: '«apples» sanaladigan ko‘plik ot bo‘lgani uchun «How many apples...» deyiladi.',
       explanationRu: 'Слово «apples» исчисляемое и стоит во множественном числе, поэтому используется «How many».',
@@ -709,9 +1032,9 @@ const Map<String, Lesson> a2LessonsData = {
       mode: QuestionMode.errorCorrection,
       text: '«How much bottles of water are there?» gapidagi xatoni tuzatilgan to‘g‘ri shaklni tanlang:',
       textRu: 'Выберите исправленный вариант вопроса «How much bottles of water are there?»:',
-      sentenceWithError: 'How much bottles of water are there?',
       options: ['How many bottles of water are there?', 'How much bottle of water are there?', 'How many water bottles is there?', 'How more bottles of water are there?'],
       correctIndex: 0,
+      sentenceWithError: 'How much bottles of water are there?',
       mistakeFeedbackByOption: {
         'How much bottle of water are there?': LocalizedFeedback(uz: '«bottles» sanaladigan va ko‘plikda («are there») turibdi, «much» bilan birlikka aylantirib bo‘lmaydi.', ru: 'Глагол «are» требует множественного числа и слова «many», а не «much bottle».'),
         'How many water bottles is there?': LocalizedFeedback(uz: 'Ko‘plikdagi «bottles» bilan «is» emas «are» ishlatiladi.', ru: 'С существительным во множественном числе «bottles» нужен глагол «are», а не «is».'),
@@ -741,6 +1064,91 @@ const Map<String, Lesson> a2LessonsData = {
     estimatedMinutes: 9,
     summary: 'Nilufar va Jasur suhbati orqali Past Simple (went, visited), «be going to» rejasi hamda «Would you like to...?» taklif iboralarini o‘rganasiz.',
     summaryRu: 'На примере диалога Нилуфар и Жасура вы освоите Past Simple (went, visited), планы с «be going to» и вежливые приглашения.',
+    pedagogy17: {
+      'intro': {
+        'uz': 'Do‘stingiz bilan kecha nima qilganingizni bo‘lishish va dam olish kuniga reja tuzish suhbatning asosiy qismidir.',
+        'ru': 'Умение рассказать о вчерашнем дне и договориться о планах на выходные — основа живого общения.',
+      },
+      'learningObjective': {
+        'uz': 'O‘quvchi Past Simple savollarida «Did + V1» shaklini qo‘llaydi, taklifga odobli javob tanlaydi va «going to» bilan reja yozadi.',
+        'ru': 'Ученик правильно строит вопросы в Past Simple («Did + V1»), вежливо принимает приглашения и пишет план с «going to».',
+      },
+      'warmUp': {
+        'uz': '«go» fe’lining o‘tgan zamon shakli qanday bo‘ladi? «goed» mi yoki «went»?',
+        'ru': 'Как образуется прошедшее время глагола «go»: «goed» или «went»?',
+      },
+      'vocabularyItems': [
+        {
+          'word': 'yesterday',
+          'uz': 'kecha',
+          'ru': 'вчера',
+          'ipa': '/ˈjestədeɪ/',
+        },
+        {
+          'word': 'be going to',
+          'uz': 'rejalashtirmoq (...moqchi)',
+          'ru': 'собираться (сделать)',
+          'ipa': '/biː ˈɡəʊɪŋ tuː/',
+        },
+        {
+          'word': 'would you like',
+          'uz': 'xohlaysizmi',
+          'ru': 'хотели бы вы',
+          'ipa': '/wʊd juː laɪk/',
+        },
+        {
+          'word': 'weekend',
+          'uz': 'dam olish kunlari',
+          'ru': 'выходные',
+          'ipa': '/ˌwiːkˈend/',
+        },
+      ],
+      'grammarNote': {
+        'rule': 'Past Simple (visited / went / Did + V1) vs Future Plans (am/is/are + going to + V1)',
+        'simpleExplanationUz': 'Tugallangan o‘tgan ish uchun Past Simple (visited, went) ishlatiladi, ammo «Did» yoki «didn\'t» bo‘lsa fe’l asosiy shaklga qaytadi («Did you go?», «didn\'t go»). Oldindan o‘ylangan reja uchun esa «am/is/are + going to + fe’l» qo‘llaniladi.',
+        'simpleExplanationRu': 'Для завершённых действий в прошлом используется Past Simple (visited, went), но после «Did / didn\'t» глагол возвращается в начальную форму («Did you go?»). Для планов используется «am/is/are + going to + глагол».',
+        'structure': 'Subject + went / visited ... | Did + Subject + go? | Subject + am/is/are + going to + V1',
+        'positiveExamples': ['Yesterday I went to the history museum.', 'I\'m going to visit the science fair on Saturday.'],
+        'negativeExamples': ['Did you went to the park? (Xato! To‘g‘risi: Did you go to the park?)'],
+        'questions': ['What did you do yesterday?', 'Would you like to come with me?'],
+        'commonMistakes': [
+          '«Did» yordamchi fe’lidan keyin yana o‘tgan zamon shaklini («Did you went») yozish yoki «going to» dan oldin «am/is/are» ni tushirib qoldirish.',
+        ],
+      },
+      'pronunciationFocus': {
+        'uz': '«I\'d love to!» /aɪd lʌv tuː/ iborasida «d» qisqa eshitiladi va «love» ga urg‘u tushadi.',
+        'ru': 'Во фразе «I\'d love to!» /aɪd lʌv tuː/ главное ударение падает на «love».',
+      },
+      'examples': ['Yesterday I went to the history museum.', 'Would you like to visit the science fair on Saturday? — I\'d love to!'],
+      'guidedPractice': {
+        'uz': 'Muzey va taqvim tasvirini, Nilufar va Jasur suhbatini hamda 4 ta flashcardni o‘rganing.',
+        'ru': 'Рассмотрите иллюстрацию, прослушайте диалог Нилуфар и Жасура и изучите 4 карточки.',
+      },
+      'independentPractice': {
+        'uz': 'Taklifga mos javobni tanlang, «going to» bilan reja yozing va Past Simple savol xatosini tuzating.',
+        'ru': 'Выберите ответ на приглашение, напишите план с «going to» и исправьте ошибку в Past Simple.',
+      },
+      'listeningRef': 'media_eng_a2_m3_plans_dialogue',
+      'readingRef': 'lesson_eng_a2_m3_concept',
+      'speakingTask': {
+        'uz': 'Do‘stingizni dam olish kunida kino yoki ko‘rgazmaga «Would you like to...?» bilan taklif qiling.',
+        'ru': 'Пригласите друга на выставку или в кино на выходных с фразой «Would you like to...?».',
+      },
+      'writingTask': {
+        'uz': 'Yakshanba kungi rejangiz haqida «be going to» bilan 1 ta to‘liq gap yozing.',
+        'ru': 'Напишите 1 полное предложение о плане на воскресенье с конструкцией «be going to».',
+      },
+      'knowledgeCheck': 'q_eng_a2_m3_invite_conv',
+      'finalQuiz': 'q_eng_a2_m3_plan_text',
+      'feedbackRules': {
+        'uz': '«I\'m going to» da bog‘lovchi fe’l tushib qolishi va «Did + went» xatosi batafsil izohlanadi.',
+        'ru': 'Разбираются пропуск глагола «to be» перед «going to» и ошибка «Did + went».',
+      },
+      'summaryAndRevision': {
+        'uz': 'O‘tgan zamon va kelajak rejasini ajratish 3-bo‘lim sinovida tekshiriladi.',
+        'ru': 'Различение прошедшего времени и планов проверяется в контрольной точке раздела 3.',
+      },
+    },
     requiresMastery: false,
     steps: [
       LessonStep(
@@ -774,6 +1182,7 @@ const Map<String, Lesson> a2LessonsData = {
           altUz: 'Ikki bo‘lakli rasm: chapda ustunli muzey va fotoapparat, o‘ngda ikki katagi ajratilgan taqvim, strelkali soat va chipta',
           altRu: 'Иллюстрация из двух панелей: слева музей и фотоаппарат, справа настенный календарь с двумя выделенными клетками, часы и билет',
           reviewStatus: LessonMediaReviewStatus.approved,
+          provenance: 'local-svg-playwright-chromium',
         ),
       ),
       LessonStep(
@@ -797,8 +1206,10 @@ const Map<String, Lesson> a2LessonsData = {
           posterAlt: 'Chapda ustunli bino va fotoapparat, o‘ngda kalendar va chipta tasvirlangan',
           posterAltUz: 'Chapda ustunli bino va fotoapparat, o‘ngda kalendar va chipta tasvirlangan',
           posterAltRu: 'Слева здание с колоннами и камера, справа настенный календарь и билет',
-          durationSeconds: 20.962,
+          durationSeconds: 18.047,
           reviewStatus: LessonMediaReviewStatus.approved,
+          attribution: 'Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)',
+          provenance: 'edge-tts-neural-bre-ame',
         ),
       ),
       LessonStep(
@@ -899,9 +1310,9 @@ const Map<String, Lesson> a2LessonsData = {
           mode: QuestionMode.conversationCompletion,
           text: 'Jasur yakshanba kuni taklifni mamnuniyat bilan qabul qilsa, qaysi javobni aytadi?',
           textRu: 'Какой фразой Жасур вежливо примет приглашение в библиотеку?',
-          dialogueContext: ['Nilufar: «Would you like to come to the library on Sunday?»', 'Jasur: «___»'],
           options: ['Yes, I\'d love to! What time shall we meet?', 'Yes, I am like to! When we meeting?', 'I went to the library yesterday afternoon.', 'No, I don\'t went there on Sunday.'],
           correctIndex: 0,
+          dialogueContext: ['Nilufar: «Would you like to come to the library on Sunday?»', 'Jasur: «___»'],
           mistakeFeedbackByOption: {
             'Yes, I am like to! When we meeting?': LocalizedFeedback(uz: '«I am like to» xato — «Would you like to» taklifiga «I\'d love to» (I would love to) deb javob beriladi.', ru: 'Фраза «I am like to» неверна; на приглашение отвечают «I\'d love to».'),
             'I went to the library yesterday afternoon.': LocalizedFeedback(uz: 'Bu javob kechagi ish haqida, ammo Nilufar yakshanba kungi taklif uchun rozilik so‘ramoqda.', ru: 'Это рассказ о вчерашнем дне, а не ответ на приглашение на воскресенье.'),
@@ -954,9 +1365,9 @@ const Map<String, Lesson> a2LessonsData = {
       mode: QuestionMode.errorCorrection,
       text: '«Did you went to the park yesterday?» savolidagi grammatik xatoni tuzatilgan to‘g‘ri variantni tanlang:',
       textRu: 'Выберите правильно исправленный вариант вопроса «Did you went to the park yesterday?»:',
-      sentenceWithError: 'Did you went to the park yesterday?',
       options: ['Did you go to the park yesterday?', 'Do you went to the park yesterday?', 'Did you going to the park yesterday?', 'Were you go to the park yesterday?'],
       correctIndex: 0,
+      sentenceWithError: 'Did you went to the park yesterday?',
       mistakeFeedbackByOption: {
         'Do you went to the park yesterday?': LocalizedFeedback(uz: '«yesterday» o‘tgan zamon bo‘lgani uchun yordamchi fe’l «Do» emas «Did» bo‘lishi kerak.', ru: 'Со словом «yesterday» нужен прошедший вспомогательный глагол «Did», а не «Do».'),
         'Did you going to the park yesterday?': LocalizedFeedback(uz: '«Did» dan keyin «-ing» shakli emas, fe’lning asosiy shakli («go») keladi.', ru: 'После «Did» ставится начальная форма глагола («go»), а не форма с «-ing».'),
@@ -988,6 +1399,77 @@ const Map<String, Lesson> a2LessonsData = {
     summaryRu: 'Вы отработаете различие между прошедшими событиями и планами на завтра, а также вежливый отказ от приглашения.',
     officialCefrDisclaimerUz: 'Bu ichki 3-bo‘lim yakuniy sinovi bo‘lib, rasmiy CEFR sertifikatini bermaydi.',
     officialCefrDisclaimerRu: 'Это внутренняя проверка раздела 3; она не является официальным сертификатом CEFR.',
+    pedagogy17: {
+      'intro': {
+        'uz': 'Suhbatda «last week» va «tomorrow» so‘zlariga qarab zamonni to‘g‘ri tanlash muhim.',
+        'ru': 'В разговоре важно выбирать время глагола по маркерам «last week» и «tomorrow».',
+      },
+      'learningObjective': {
+        'uz': 'O‘quvchi vaqt belgisiga mos zamonni tanlaydi, «going to» gapini tartiblaydi va rad javobini odobli beradi.',
+        'ru': 'Ученик соотносит время с временным маркером, собирает фразу с «going to» и вежливо отказывается от приглашения.',
+      },
+      'warmUp': {
+        'uz': '«tomorrow» so‘zi bilan «played» ishlatiladimi yoki «are going to»?',
+        'ru': 'Что сочетается со словом «tomorrow»: «played» или «are going to»?',
+      },
+      'vocabularyItems': [
+        {
+          'word': 'last week',
+          'uz': 'o‘tgan hafta',
+          'ru': 'на прошлой неделе',
+          'ipa': '/lɑːst wiːk/',
+        },
+        {
+          'word': 'sorry, I can\'t',
+          'uz': 'uzr, bora olmayman',
+          'ru': 'извини, я не смогу',
+          'ipa': '/ˈsɒri aɪ kɑːnt/',
+        },
+      ],
+      'grammarNote': {
+        'rule': 'Time Markers Control Tense (yesterday / last week -> Past Simple; tomorrow / next weekend -> be going to)',
+        'simpleExplanationUz': '«yesterday, last week» ko‘rsatkichlari Past Simple ni, «tomorrow, tonight, after lunch» esa reja tuzilmasini («be going to») talab qiladi.',
+        'simpleExplanationRu': 'Маркеры «yesterday, last week» требуют Past Simple, а «tomorrow, tonight, after lunch» указывают на план с «be going to».',
+        'structure': 'We watched ... last week. | We are going to watch ... tomorrow.',
+        'positiveExamples': ['Yesterday we played tennis, and tomorrow we are going to watch a film.'],
+        'negativeExamples': ['Yesterday we are going to play tennis. (Xato: vaqt o‘tgan!)'],
+        'questions': ['Would you like to go to the cinema tonight?'],
+        'commonMistakes': ['Taklifni rad etganda sababsiz qo‘pol «No» deyish yoki vaqt ko‘rsatkichiga zid zamon tanlash.'],
+      },
+      'pronunciationFocus': {
+        'uz': '«can\'t» BrE da /kɑːnt/, AmE da /kænt/ shaklida aniq talaffuz qilinadi.',
+        'ru': 'Слово «can\'t» произносится чётко: в BrE /kɑːnt/, в AmE /kænt/.',
+      },
+      'examples': ['I\'m sorry, I can\'t come tonight because I have to help my parents.'],
+      'guidedPractice': {
+        'uz': 'Vaqt ko‘rsatkichlarini tekshiring.',
+        'ru': 'Сверьте временные маркеры перед выбором ответа.',
+      },
+      'independentPractice': {
+        'uz': 'Zamon tanlash testi, gap tartiblash va taklifni rad etish muqobilini bajaring.',
+        'ru': 'Выполните тест на выбор времени, порядок слов и альтернативный диалог.',
+      },
+      'listeningRef': null,
+      'readingRef': 'lesson_eng_a2_u3_cp_concept',
+      'speakingTask': {
+        'uz': 'Kecha qilgan bitta ishingiz va ertangi bitta rejangizni aytib bering.',
+        'ru': 'Назовите одно вчерашнее действие и один план на завтра.',
+      },
+      'writingTask': {
+        'uz': '«We are going to meet after lunch.» gapini tartiblang.',
+        'ru': 'Составьте предложение «We are going to meet after lunch.».',
+      },
+      'knowledgeCheck': 'q_eng_a2_u3_cp_main',
+      'finalQuiz': 'q_eng_a2_u3_cp_reinf',
+      'feedbackRules': {
+        'uz': '70% dan yuqori natija 4-modulni (E’lonlar va xabar yozish) ochadi.',
+        'ru': 'Результат 70% и выше открывает модуль 4 (Объявления и сообщения).',
+      },
+      'summaryAndRevision': {
+        'uz': 'Xato qilinsa, taklifni muloyim rad etish suhbati muqobil sifatida beriladi.',
+        'ru': 'При ошибке предлагается альтернативное задание на вежливый отказ.',
+      },
+    },
     requiresMastery: true,
     steps: [
       LessonStep(
@@ -1064,9 +1546,9 @@ const Map<String, Lesson> a2LessonsData = {
       mode: QuestionMode.conversationCompletion,
       text: 'Qayta sinov: Timur bugun kechqurun band bo‘lsa, taklifni qanday odob va sabab bilan rad etadi?',
       textRu: 'Повторная проверка: как Тимур вежливо отклонит приглашение, объяснив причину?',
-      dialogueContext: ['Aziza: «Would you like to go to the concert with us tonight?»', 'Timur: «___»'],
       options: ['I\'m sorry, I can\'t. I have to finish my history project tonight.', 'No, I don\'t want your concert. Goodbye.', 'Sorry, I couldn\'t went yesterday evening.', 'Yes, I\'d love to, so I am staying at home.'],
       correctIndex: 0,
+      dialogueContext: ['Aziza: «Would you like to go to the concert with us tonight?»', 'Timur: «___»'],
       mistakeFeedbackByOption: {
         'No, I don\'t want your concert. Goodbye.': LocalizedFeedback(uz: 'Bu juda qo‘pol rad javobi; A2 muloqotida «I\'m sorry, I can\'t» va qisqa sabab aytiladi.', ru: 'Это слишком резкий отказ; вежливо сказать «I\'m sorry, I can\'t» и указать причину.'),
         'Sorry, I couldn\'t went yesterday evening.': LocalizedFeedback(uz: '«couldn\'t went» grammatik xato va savol bugun kechqurun («tonight») haqida.', ru: '«couldn\'t went» грамматически неверно, к тому же речь идёт о сегодняшнем вечере («tonight»).'),
@@ -1098,6 +1580,92 @@ const Map<String, Lesson> a2LessonsData = {
     summaryRu: 'Вы научитесь находить новое время и место в объявлениях и писать другу сообщение с «before / then» и «have to / can».',
     officialCefrDisclaimerUz: 'Bu mustaqil yozma mashq va o‘zini baholash vositasidir; rasmiy CEFR sertifikati bermaydi.',
     officialCefrDisclaimerRu: 'Это самостоятельное письменное задание и самооценка; оно не даёт официальный сертификат CEFR.',
+    pedagogy17: {
+      'intro': {
+        'uz': 'Xona yoki poyezd vaqti o‘zgarganda e’londan aniq dalilni tez topish va do‘stga xabar berish juda muhim.',
+        'ru': 'При изменении расписания важно быстро понять детали объявления и предупредить друга сообщением.',
+      },
+      'learningObjective': {
+        'uz': 'O‘quvchi e’londagi o‘zgarishni aniqlaydi, «before / after / then» bilan 3–4 gapli xabar yozadi va «have to» ni qo‘llaydi.',
+        'ru': 'Ученик находит изменения в объявлении, пишет сообщение из 3–4 фраз с «before / then» и использует «have to».',
+      },
+      'warmUp': {
+        'uz': 'Uchrashuv xona raqami o‘zgarsa, do‘stingizga xabarda qaysi 3 ma’lumotni albatta yozasiz?',
+        'ru': 'Какие 3 детали вы обязательно напишете другу, если время и место встречи изменились?',
+      },
+      'vocabularyItems': [
+        {
+          'word': 'delayed',
+          'uz': 'kechiktirilgan',
+          'ru': 'задержан',
+          'ipa': '/dɪˈleɪd/',
+        },
+        {
+          'word': 'platform',
+          'uz': 'vokzal perroni',
+          'ru': 'перрон вокзала',
+          'ipa': '/ˈplætfɔːm/',
+        },
+        {
+          'word': 'have to',
+          'uz': 'majbur bo‘lmoq',
+          'ru': 'приходиться',
+          'ipa': '/ˈhæf tuː/',
+        },
+        {
+          'word': 'before',
+          'uz': 'oldin (avval)',
+          'ru': 'до (перед тем как)',
+          'ipa': '/bɪˈfɔː/',
+        },
+      ],
+      'grammarNote': {
+        'rule': 'Time Connectors (before, after, then) + Modals (can / have to)',
+        'simpleExplanationUz': 'Voqealar ketma-ketligini bog‘lash uchun «before» (oldin), «after» (keyin), «then» (so‘ng) ishlatiladi. Zarurat uchun «have to», imkoniyat yoki iltimos uchun «can» qo‘llanadi: «We have to arrive before four o\'clock. Can you meet me at Gate 2?»',
+        'simpleExplanationRu': 'Для последовательности действий используйте «before» (до), «after» (после), «then» (затем). Для необходимости — «have to», для просьбы — «can».',
+        'structure': 'We have to [verb] before [time]. Then we can [verb].',
+        'positiveExamples': ['We have to arrive at Platform 5 before 14:30.', 'Can you bring the tickets? Then we can sit together.'],
+        'negativeExamples': ['We have to arriving early. (Xato! «have to» dan keyin fe’l asosiy shaklda keladi.)'],
+        'questions': ['Can you meet me outside Gate 2 before three o\'clock?'],
+        'commonMistakes': ['«have to» ni 3-shaxs birlikda «has to» qilmaslik yoki «before» bilan «after» ma’nosini almashtirib qo‘yish.'],
+      },
+      'pronunciationFocus': {
+        'uz': '«delayed» /dɪˈleɪd/ so‘zida urg‘u ikkinchi bo‘g‘inga tushadi; «have to» bog‘lanishda /ˈhæftə/ kabi eshitiladi.',
+        'ru': 'В слове «delayed» /dɪˈleɪd/ ударение на втором слоге; сочетание «have to» в беглой речи звучит как /ˈhæftə/.',
+      },
+      'examples': [
+        'The afternoon club moved from Room 12 to Room 24 after three o\'clock.',
+        'We have to bring our notebooks before the session starts.',
+      ],
+      'guidedPractice': {
+        'uz': 'Vokzal soati va smartfon xabari tasvirini ko‘rib, 4 ta flashcardni mustahkamlang.',
+        'ru': 'Изучите иллюстрацию вокзала и смартфона и закрепите 4 карточки.',
+      },
+      'independentPractice': {
+        'uz': 'Klub e’lonini tahlil qiling, do‘stingizga xabar yozing va modal zarurat bo‘sh joyini to‘ldiring.',
+        'ru': 'Проанализируйте объявление клуба, напишите сообщение другу и заполните пропуск с «have to».',
+      },
+      'listeningRef': null,
+      'readingRef': 'lesson_eng_a2_m4_visual',
+      'speakingTask': {
+        'uz': 'Yozgan xabaringizni ovoz chiqarib o‘qing va o‘zingizni tekshiring.',
+        'ru': 'Прочитайте написанное сообщение вслух.',
+      },
+      'writingTask': {
+        'uz': 'Yangi vaqt va joy haqida 3–4 gapli xabar yozish.',
+        'ru': 'Написание сообщения из 3–4 предложений о новом времени и месте.',
+      },
+      'knowledgeCheck': 'q_eng_a2_m4_notice_mcq',
+      'finalQuiz': 'q_eng_a2_m4_writing_prompt',
+      'feedbackRules': {
+        'uz': 'O‘quvchi 3 mezon asosida xabarini tekshiradi va «have to» bo‘sh joyini mustahkamlaydi.',
+        'ru': 'Ученик проверяет письмо по 3 критериям и закрепляет конструкцию «have to».',
+      },
+      'summaryAndRevision': {
+        'uz': 'E’lon o‘qish va vaqt bog‘lovchilari A2 yakuniy imtihoniga tayyorlaydi.',
+        'ru': 'Чтение объявлений и связки времени готовят к итоговому тесту A2.',
+      },
+    },
     requiresMastery: false,
     steps: [
       LessonStep(
@@ -1109,6 +1677,7 @@ const Map<String, Lesson> a2LessonsData = {
         content: 'Qisqa xabarda harakat tartibini «before» (avval), «after» (keyin) va «then» (so‘ng) bilan bog‘lang. Zaruratni «have to», iltimosni esa «Can you...?» bilan ayting.',
         contentRu: 'В коротком сообщении соединяйте шаги словами «before» (до), «after» (после) и «then» (затем). Необходимость передавайте через «have to», а вежливую просьбу — через «Can you...?».',
         highlightNotes: ['before 16:00 — soat 16:00 dan oldin', 'after the class — darsdan keyin', 'then meet at Gate 2 — so‘ng 2-darvozada uchrashing', 'We have to arrive early / Can you call me?'],
+        highlightNotesRu: ['before 16:00 — до 16:00', 'after the class — после занятия', 'then meet at Gate 2 — затем встретьтесь у входа 2', 'We have to arrive early / Can you call me? — Нам нужно прийти заранее / Можете позвонить мне?'],
       ),
       LessonStep(
         id: 'lesson_eng_a2_m4_visual',
@@ -1130,6 +1699,7 @@ const Map<String, Lesson> a2LessonsData = {
           altUz: 'Vokzal soyaboni ostida turgan poyezd, osma strelkali soat va ekranda rangli yozishma pufakchalari ko‘ringan smartfon',
           altRu: 'Поезд под навесом вокзала, подвесные стрелочные часы и смартфон с цветными окнами сообщений',
           reviewStatus: LessonMediaReviewStatus.approved,
+          provenance: 'local-svg-playwright-chromium',
         ),
       ),
       LessonStep(
@@ -1152,7 +1722,7 @@ const Map<String, Lesson> a2LessonsData = {
             cefrLevel: 'A2',
             example: 'The train to Samarkand is delayed by thirty minutes.',
             exampleUz: 'Samarqand poyezdi o‘ttiz daqiqaga ortga surildi.',
-            exampleRu: 'Поезд в Самарканд отложен на тридцать минут.',
+            exampleRu: 'Поезд в Самарканд задержан на тридцать минут.',
             audioSrc: '/lesson-media/english/a2/a2-m4-delayed.wav',
             imageSrc: '/lesson-media/english/a2/a2-m4-station-message.png',
             alt: 'Smartfon ekranida sariq undov belgisi tushirilgan ogohlantirish qutisi',
@@ -1168,8 +1738,8 @@ const Map<String, Lesson> a2LessonsData = {
             ipaAmE: '/ˈplætfɔːrm/',
             cefrLevel: 'A2',
             example: 'Our train leaves from Platform 5 at two thirty.',
-            exampleUz: 'Bizning poyezd soat ikkiyu o‘ttizda beshinchi yo‘lakdan jo‘naydi.',
-            exampleRu: 'Наш поезд отправляется с пятого пути в два тридцать.',
+            exampleUz: 'Bizning poyezd soat ikkiyu o‘ttizda beshinchi platformadan jo‘naydi.',
+            exampleRu: 'Наш поезд отправляется с пятой платформы в два тридцать.',
             audioSrc: '/lesson-media/english/a2/a2-m4-platform.wav',
             imageSrc: '/lesson-media/english/a2/a2-m4-station-message.png',
             alt: 'Ko‘k soyabon ostidagi poyezd vagonlari va sariq xavfsizlik chizig‘i',
@@ -1232,6 +1802,7 @@ const Map<String, Lesson> a2LessonsData = {
           textRu: 'К какому времени и в какой кабинет должны прийти участники клуба согласно объявлению?',
           contextSnippet: 'Notice: Today\'s English Debate Club will not meet in Room 12 at 15:00. Because of repairs, we are moving to Room 24, and the meeting starts at 15:30. Please arrive five minutes before 15:30.',
           options: ['Soat 15:25 gacha 24-xonaga kelishlari kerak, chunki majlis 15:30 da boshlanadi', 'Soat 15:00 da 12-xonada yig‘ilishadi, so‘ng 24-xonaga o‘tishadi', 'Ta’mirlash sababli bugungi klub mashg‘uloti bekor qilingan', 'Soat 15:35 da 24-xonaga kelishlari mumkin'],
+          optionsRu: ['Должны прийти к 15:25 в кабинет 24, так как собрание начинается в 15:30', 'Соберутся в 15:00 в кабинете 12, затем перейдут в кабинет 24', 'Из-за ремонта сегодняшнее занятие клуба отменено', 'Могут прийти в 15:35 в кабинет 24'],
           correctIndex: 0,
           mistakeFeedbackByOption: {
             'Soat 15:00 da 12-xonada yig‘ilishadi, so‘ng 24-xonaga o‘tishadi': LocalizedFeedback(uz: 'Matnda «will not meet in Room 12 at 15:00» deb aniq rad etilgan.', ru: 'В тексте прямо сказано: «will not meet in Room 12 at 15:00».'),
@@ -1264,15 +1835,15 @@ const Map<String, Lesson> a2LessonsData = {
           mode: QuestionMode.writingPrompt,
           text: 'Do‘stingizga poyezd yoki klub vaqti 16:00 dan 16:30 ga ko‘chgani haqida «before / then» va «have to / can» ishlatib 3–4 gapli xabar yozing.',
           textRu: 'Напишите другу сообщение из 3–4 фраз о переносе встречи с 16:00 на 16:30, используя «before / then» и «have to / can».',
-          sampleResponse: 'Hi Timur! Our club meeting is delayed until 16:30 today, and we have to go to Room 24. Can you meet me outside the library before 16:15? Then we can walk upstairs together.',
-          selfAssessmentNoticeUz: 'O‘zini baholash (mustaqil yozma mashq): bu vazifa rasmiy CEFR sertifikati bermaydi.',
-          selfAssessmentNoticeRu: 'Самооценка (самостоятельное письмо): задание не выдаёт официальный сертификат CEFR.',
           options: [],
+          sampleResponse: 'Hi Timur! Our club meeting is delayed until 16:30 today, and we have to go to Room 24. Can you meet me outside the library before 16:15? Then we can walk upstairs together.',
           rubricCriteria: [
             RubricCriterion(id: 'crit_a2_w_change', labelUz: 'Yangi vaqt va joy aniq ko‘rsatildi (16:30, Room 24 / Gate 2)', labelRu: 'Чётко указаны новое время и место встречи'),
             RubricCriterion(id: 'crit_a2_w_conn', labelUz: 'Kamida bitta vaqt bog‘lovchisi qatnashdi (before / after / then)', labelRu: 'Использована хотя бы одна временная связка (before / after / then)'),
             RubricCriterion(id: 'crit_a2_w_modal', labelUz: '«have to» yoki «can» modal fe’li to‘g‘ri qo‘llandi', labelRu: 'Верно использован глагол «have to» или «can»'),
           ],
+          selfAssessmentNoticeUz: 'O‘zini baholash (mustaqil yozma mashq): bu vazifa rasmiy CEFR sertifikati bermaydi.',
+          selfAssessmentNoticeRu: 'Самооценка (самостоятельное письмо): задание не выдаёт официальный сертификат CEFR.',
           difficulty: QuestionDifficulty.medium,
           explanation: 'Namunadagi xabar salomlashish, o‘zgarish sababi, «have to», «before» va «then we can» tuzilmalarini aniq birlashtiradi.',
           explanationRu: 'Образец объединяет новое время, глаголы «have to / can» и связки «before / then».',
@@ -1292,9 +1863,9 @@ const Map<String, Lesson> a2LessonsData = {
       mode: QuestionMode.fillBlank,
       text: 'Zarurat bildiruvchi modal ifodani bo‘sh joyga yozing: «We ___ leave early so we arrive before four o\'clock.»',
       textRu: 'Впишите модальную конструкцию необходимости: «We ___ leave early so we arrive before four o\'clock.»',
-      blankTemplate: 'We ___ leave early so we arrive before four o\'clock.',
       options: [],
       acceptedAnswers: ['have to', 'must', 'need to', 'have got to', '\'ve got to'],
+      blankTemplate: 'We ___ leave early so we arrive before four o\'clock.',
       difficulty: QuestionDifficulty.easy,
       explanation: 'Tashqi jadval yoki vaqtga ulgurish zaruratini bildirishda «have to» (shuningdek «must» yoki «need to») ishlatiladi.',
       explanationRu: 'Для выражения необходимости успеть к сроку используется «have to» (а также «must» или «need to»).',
@@ -1321,6 +1892,77 @@ const Map<String, Lesson> a2LessonsData = {
     summaryRu: 'Пройдите комплексный тест A2 по объявлению на вокзале, скидкам, Past Simple и просьбам. Успех открывает уровень B1.',
     officialCefrDisclaimerUz: 'A2 yakuniy sinovi platforma ichidagi tayyorgarlik darajasini o‘lchaydi; u rasmiy xalqaro CEFR sertifikatini bermaydi.',
     officialCefrDisclaimerRu: 'Итоговый тест A2 оценивает учебную готовность внутри платформы и не заменяет официальный сертификат CEFR.',
+    pedagogy17: {
+      'intro': {
+        'uz': 'Bu yakuniy sinov A2 darajasidagi 4 modul bo‘yicha mustaqil bilimingizni tekshiradi.',
+        'ru': 'Итоговый тест проверяет вашу готовность по всем 4 модулям уровня A2.',
+      },
+      'learningObjective': {
+        'uz': 'O‘quvchi vokzal e’lonini tinglab tushunadi, chegirma matnini tahlil qiladi, Past Simple fe’lini yozadi va iltimos gapi tuzadi.',
+        'ru': 'Ученик понимает объявление на слух, анализирует скидку в тексте, пишет глагол в Past Simple и строит просьбу.',
+      },
+      'warmUp': {
+        'uz': '«Platform», «half past two», «visited», «before» tushunchalarini yodga oling.',
+        'ru': 'Вспомните лексику вокзала, время «half past two», Past Simple и союз «before».',
+      },
+      'vocabularyItems': [
+        {
+          'word': 'express train',
+          'uz': 'tezyurar poyezd',
+          'ru': 'скорый поезд',
+          'ipa': '/ɪkˈspres treɪn/',
+        },
+        {
+          'word': 'half past two',
+          'uz': 'soat ikki yarim',
+          'ru': 'половина третьего',
+          'ipa': '/hɑːf pɑːst tuː/',
+        },
+      ],
+      'grammarNote': {
+        'rule': 'Integrated A2 Mastery (Listening Disambiguation + Reading Evidence + Past Simple + Modals)',
+        'simpleExplanationUz': 'Vaqtlarni va platformalarni tinglashda «not ... / will depart from ...» kabi tuzatishlarga diqqat qiling; o‘qishda esa shartlarni (yosh, talaba kartasi, vaqt) solishtiring.',
+        'simpleExplanationRu': 'В объявлениях обращайте внимание на уточнения «not ... / will depart from ...», а при чтении сверяйте возраст, скидки и время.',
+        'structure': 'Platform + Time | Subject + V-ed | Can we [verb] before [event]?',
+        'positiveExamples': ['The train will depart from Platform 5 at half past two in the afternoon.'],
+        'negativeExamples': ['It will not leave from Platform 2 at two o\'clock.'],
+        'questions': ['Can we meet before the train leaves?'],
+        'commonMistakes': ['Eski vaqt («2:00 / Platform 2») bilan kechiktirilgan yangi vaqtni («14:30 / Platform 5») adashtirish.'],
+      },
+      'pronunciationFocus': {
+        'uz': '«Samarkand» va «Platform five» birikmalarida urg‘u so‘z oxiriga aniq beriladi.',
+        'ru': 'В словосочетании «Platform five» ударение отчётливо выделяет номер пути.',
+      },
+      'examples': ['The afternoon express train is delayed by thirty minutes and will depart from Platform five at half past two.'],
+      'guidedPractice': {
+        'uz': 'Vokzal e’lonini oxirigacha tinglang — ikkinchi gapda tasdiq ham bor.',
+        'ru': 'Дослушайте объявление до конца — во второй реплике пассажир повторяет важные детали.',
+      },
+      'independentPractice': {
+        'uz': '4 ta bosqichli integratsiyalashgan savolni mustaqil yeching.',
+        'ru': 'Самостоятельно выполните 4 задания по всем навыкам уровня A2.',
+      },
+      'listeningRef': 'media_eng_a2_exit_station_dialogue',
+      'readingRef': 'lesson_eng_a2_exit_step_3',
+      'speakingTask': {
+        'uz': 'E’londagi yangi platforma va vaqtni ingliz tilida ovoz chiqarib ayting.',
+        'ru': 'Озвучьте новую платформу и время отправления по-английски.',
+      },
+      'writingTask': {
+        'uz': 'Past Simple fe’l shaklini va «before» li iltimos gapini tuzing.',
+        'ru': 'Впишите форму Past Simple и составьте предложение с «before».',
+      },
+      'knowledgeCheck': 'q_eng_a2_exit_listen',
+      'finalQuiz': 'q_eng_a2_exit_read',
+      'feedbackRules': {
+        'uz': '70% dan yuqori natija A2 bosqichini yakunlab, B1 darajasiga yo‘l ochadi.',
+        'ru': 'Результат 70% и выше завершает уровень A2 и открывает переход к B1.',
+      },
+      'summaryAndRevision': {
+        'uz': 'A2 yakuniy sinovi muvaffaqiyatli topshirilgach B1 darajasiga o‘tish mumkin.',
+        'ru': 'Успешное прохождение теста A2 открывает уровень B1.',
+      },
+    },
     requiresMastery: true,
     steps: [
       LessonStep(
@@ -1344,8 +1986,10 @@ const Map<String, Lesson> a2LessonsData = {
           posterAlt: 'Poyezd perroni, osma devor soati va ekranda xabar pufakchalari ko‘rsatilgan telefon',
           posterAltUz: 'Poyezd perroni, osma devor soati va ekranda xabar pufakchalari ko‘rsatilgan telefon',
           posterAltRu: 'Железнодорожный перрон, подвесные часы и смартфон с пузырями сообщений',
-          durationSeconds: 22.019,
+          durationSeconds: 19.31,
           reviewStatus: LessonMediaReviewStatus.approved,
+          attribution: 'Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)',
+          provenance: 'edge-tts-neural-bre-ame',
         ),
       ),
       LessonStep(
@@ -1368,6 +2012,7 @@ const Map<String, Lesson> a2LessonsData = {
           text: 'Audiodagi e’longa ko‘ra, Samarqand tezyurar poyezdi qaysi platformadan va soat nechada jo‘naydi?',
           textRu: 'С какой платформы и во сколько отправляется экспресс в Самарканд согласно объявлению?',
           options: ['5-platformadan soat 14:30 da jo‘naydi', '2-platformadan soat 14:00 da jo‘naydi', '5-platformadan tungi soat 02:30 da jo‘naydi', '2-platformadan soat 14:30 da jo‘naydi'],
+          optionsRu: ['Отправляется с 5-й платформы в 14:30', 'Отправляется со 2-й платформы в 14:00', 'Отправляется с 5-й платформы в 02:30 ночи', 'Отправляется со 2-й платформы в 14:30'],
           correctIndex: 0,
           mistakeFeedbackByOption: {
             '2-platformadan soat 14:00 da jo‘naydi': LocalizedFeedback(uz: 'E’londa «will NOT leave from Platform two at two o\'clock» (eski reja bekor) deyildi.', ru: 'Диктор чётко сказал «will NOT leave from Platform two at two o\'clock» — это прежнее время.'),
@@ -1402,6 +2047,7 @@ const Map<String, Lesson> a2LessonsData = {
           textRu: 'Сколько заплатит студент, если придёт в музей в субботу в 15:30?',
           contextSnippet: 'City Art Museum Weekend Offer: Adult tickets cost 40,000 UZS. Children under 12 enter free, and university students pay half price after 15:00 on Saturday and Sunday.',
           options: ['20,000 so‘m to‘laydi (soat 15:00 dan keyin yarim narx)', 'Bepul kiradi, chunki barcha talabalar bepul', '40,000 so‘m to‘laydi, chunki chegirma faqat yakshanba kuni', '12,000 so‘m to‘laydi, chunki yosh chegirmasi bor'],
+          optionsRu: ['Заплатит 20 000 сумов (после 15:00 полцены)', 'Вход бесплатный, так как все студенты проходят бесплатно', 'Заплатит 40 000 сумов, так как скидка действует только в воскресенье', 'Заплатит 12 000 сумов, так как есть молодёжная скидка'],
           correctIndex: 0,
           mistakeFeedbackByOption: {
             'Bepul kiradi, chunki barcha talabalar bepul': LocalizedFeedback(uz: 'Faqat 12 yoshgacha bolalar («Children under 12») bepul kiradi; talabalarga esa yarim narx.', ru: 'Бесплатный вход только для детей до 12 лет («Children under 12»); для студентов — полцены.'),
@@ -1434,9 +2080,9 @@ const Map<String, Lesson> a2LessonsData = {
           mode: QuestionMode.fillBlank,
           text: 'Qavsdagi fe’lni Past Simple shakliga o‘tkazib yozing: «Yesterday our class ___ (visit) the Registan museum in Samarkand.»',
           textRu: 'Поставьте глагол в скобках в Past Simple: «Yesterday our class ___ (visit) the Registan museum in Samarkand.»',
-          blankTemplate: 'Yesterday our class ___ the Registan museum in Samarkand.',
           options: [],
           acceptedAnswers: ['visited'],
+          blankTemplate: 'Yesterday our class ___ the Registan museum in Samarkand.',
           difficulty: QuestionDifficulty.easy,
           explanation: '«Yesterday» o‘tgan zamon ko‘rsatkichi bo‘lib, «visit» to‘g‘ri fe’liga «-ed» qo‘shiladi: «visited».',
           explanationRu: 'Маркер «Yesterday» требует Past Simple; к правильному глаголу «visit» добавляется «-ed»: «visited».',
@@ -1485,9 +2131,9 @@ const Map<String, Lesson> a2LessonsData = {
       mode: QuestionMode.conversationCompletion,
       text: 'Chipta kassirining savolga mantiqiy va grammatik to‘g‘ri javobini tanlang:',
       textRu: 'Выберите логичный и грамматически верный ответ кассира:',
-      dialogueContext: ['Passenger: «Excuse me, is the faster train more expensive?»', 'Clerk: «___»'],
       options: ['Yes, it is faster, so a ticket costs ten dollars more.', 'Yes, it is more faster, and the platform was tomorrow.', 'No, how many money do you go past?', 'You have to visiting Platform 5 yesterday.'],
       correctIndex: 0,
+      dialogueContext: ['Passenger: «Excuse me, is the faster train more expensive?»', 'Clerk: «___»'],
       mistakeFeedbackByOption: {
         'Yes, it is more faster, and the platform was tomorrow.': LocalizedFeedback(uz: '«more faster» qo‘shaloq qiyosiy xato («faster» kifoya) va «was tomorrow» zamon jihatdan mantiqsiz.', ru: '«more faster» — ошибка двойного сравнения, а «was tomorrow» нарушает логику времени.'),
         'No, how many money do you go past?': LocalizedFeedback(uz: '«money» sanalmaydigan ot («how much money») va gap ma’nosiz.', ru: 'Со словом «money» используется «how much», а не «how many».'),
@@ -1512,6 +2158,7 @@ const Map<String, Lesson> a2LessonsData = {
       textRu: 'Повторная проверка: откуда и во сколько отправляется автобус до вокзала?',
       contextSnippet: 'Bukhara Shuttle Notice: The morning shuttle to the train station leaves from Gate B across from the City Hotel at 07:45. Tickets are 15,000 UZS, and backpacks go inside the luggage rack.',
       options: ['City Hotel qarshisidagi B darvozadan soat 07:45 da jo‘naydi', 'City Hotel orqasidagi A darvozadan soat 19:45 da jo‘naydi', 'Vokzal ichidan soat 07:15 da jo‘naydi', 'B darvozadan faqat yuklarsiz soat 08:15 da jo‘naydi'],
+      optionsRu: ['Отправляется от выхода B напротив City Hotel в 07:45', 'Отправляется от выхода A позади City Hotel в 19:45', 'Отправляется с вокзала в 07:15', 'Отправляется от выхода B в 08:15 только без багажа'],
       correctIndex: 0,
       mistakeFeedbackByOption: {
         'City Hotel orqasidagi A darvozadan soat 19:45 da jo‘naydi': LocalizedFeedback(uz: 'Matnda «Gate B», «across from the City Hotel» va «07:45» (ertalab) deb ko‘rsatilgan.', ru: 'В объявлении указаны Gate B, «across from» (напротив) и утреннее время 07:45.'),
@@ -1623,12 +2270,12 @@ const List<LessonFlashcard> a2AllFlashcards = [
     ipaAmE: '/rɪˈsiːt/',
     cefrLevel: 'A2',
     example: 'Please keep your receipt after paying at the desk.',
-    exampleUz: 'Kassada to‘lagandan keyin qog‘oz hujjatni saqlab qo‘ying.',
-    exampleRu: 'Пожалуйста, сохраните бумажный документ после оплаты на кассе.',
+    exampleUz: 'Kassada to‘lagandan keyin xarid chekini saqlab qo‘ying.',
+    exampleRu: 'Пожалуйста, сохраните чек после оплаты на кассе.',
     audioSrc: '/lesson-media/english/a2/a2-m2-receipt.wav',
     imageSrc: '/lesson-media/english/a2/a2-m2-shop-comparison.png',
-    alt: 'Do‘kon peshtaxtasida qog‘oz lentali hujjat, yashil paket va tangalar',
-    altRu: 'На прилавке магазина длинный бумажный бланк с волнистым краем, пакет и монеты',
+    alt: 'Do‘kon peshtaxtasida to‘lqinsimon chetli qog‘oz kvitansiya lentasi, yashil paket va tangalar',
+    altRu: 'На прилавке магазина длинная бумажная квитанция с волнистым краем, пакет и монеты',
   ),
   LessonFlashcard(
     id: 'fc_eng_a2_m2_3',
@@ -1743,7 +2390,7 @@ const List<LessonFlashcard> a2AllFlashcards = [
     cefrLevel: 'A2',
     example: 'The train to Samarkand is delayed by thirty minutes.',
     exampleUz: 'Samarqand poyezdi o‘ttiz daqiqaga ortga surildi.',
-    exampleRu: 'Поезд в Самарканд отложен на тридцать минут.',
+    exampleRu: 'Поезд в Самарканд задержан на тридцать минут.',
     audioSrc: '/lesson-media/english/a2/a2-m4-delayed.wav',
     imageSrc: '/lesson-media/english/a2/a2-m4-station-message.png',
     alt: 'Smartfon ekranida sariq undov belgisi tushirilgan ogohlantirish qutisi',
@@ -1759,8 +2406,8 @@ const List<LessonFlashcard> a2AllFlashcards = [
     ipaAmE: '/ˈplætfɔːrm/',
     cefrLevel: 'A2',
     example: 'Our train leaves from Platform 5 at two thirty.',
-    exampleUz: 'Bizning poyezd soat ikkiyu o‘ttizda beshinchi yo‘lakdan jo‘naydi.',
-    exampleRu: 'Наш поезд отправляется с пятого пути в два тридцать.',
+    exampleUz: 'Bizning poyezd soat ikkiyu o‘ttizda beshinchi platformadan jo‘naydi.',
+    exampleRu: 'Наш поезд отправляется с пятой платформы в два тридцать.',
     audioSrc: '/lesson-media/english/a2/a2-m4-platform.wav',
     imageSrc: '/lesson-media/english/a2/a2-m4-station-message.png',
     alt: 'Ko‘k soyabon ostidagi poyezd vagonlari va sariq xavfsizlik chizig‘i',

@@ -133,7 +133,12 @@ describe('Curriculum answer-key integrity & scorable AI content', () => {
     const wrong = await useCase.execute(clientQuestion, wrongIndex, lesson.id);
     expect(wrong.isCorrect).toBe(false);
     expect(wrong.correctOption).toBe(authored.options[correctIndex]);
-    expect(wrong.explanation).toBe(authored.explanation);
+    const wrongOpt = authored.options[wrongIndex];
+    const expectedWrongFeedback =
+      authored.mistakeFeedbackByOption?.[wrongOpt]?.uz ??
+      authored.wrongFeedback ??
+      authored.explanation;
+    expect(wrong.explanation).toBe(expectedWrongFeedback);
   });
 
   it('AI-generated lesson questions are scorable and never leak the answer key', async () => {

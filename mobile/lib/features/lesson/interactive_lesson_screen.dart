@@ -15,6 +15,7 @@ import '../../core/widgets/app_card.dart';
 import '../../core/widgets/friendly_error_state.dart';
 import '../../core/widgets/learning_text_widget.dart';
 import '../../core/widgets/math_formula_widget.dart';
+import '../../data/datasources/math_pilot_sources_data.dart';
 import '../../data/services/i_ai_tutor_service.dart';
 import '../../domain/entities/course.dart';
 import '../../domain/entities/lesson.dart';
@@ -460,6 +461,9 @@ class _InteractiveLessonScreenState
                         ),
                         const SizedBox(height: 16),
 
+                        if (currentStepIndex == 0 && lesson.pedagogy17 != null)
+                          _buildPedagogyPanel(lesson.pedagogy17!, lang, isRu, c),
+
                         // Concept Highlights
                         if (currentStep.localizedHighlightNotes(lang) !=
                             null) ...[
@@ -511,12 +515,14 @@ class _InteractiveLessonScreenState
                             CodeBlockWidget(
                               code: currentStep.formulaData!.latex,
                             ),
-                            if (currentStep.formulaData!.description
+                            if (currentStep.formulaData!
+                                .localizedDescription(lang)
                                 .trim()
                                 .isNotEmpty) ...[
                               const SizedBox(height: 6),
                               LearningTextWidget(
-                                text: currentStep.formulaData!.description,
+                                text: currentStep.formulaData!
+                                    .localizedDescription(lang),
                                 style: AppTypography.ui(
                                   fontSize: 13,
                                   fontWeight: FontWeight.w600,
@@ -536,7 +542,8 @@ class _InteractiveLessonScreenState
                                 crossAxisAlignment: CrossAxisAlignment.start,
                                 children: [
                                   Text(
-                                    currentStep.formulaData!.description,
+                                    currentStep.formulaData!
+                                        .localizedDescription(lang),
                                     style: AppTypography.ui(
                                       fontSize: 13,
                                       fontWeight: FontWeight.w600,
@@ -569,7 +576,7 @@ class _InteractiveLessonScreenState
                                     return Padding(
                                       padding: const EdgeInsets.only(bottom: 4),
                                       child: Text(
-                                        '• ${v['symbol']}: ${v['meaning']}',
+                                        '• ${v['symbol']}: ${LessonFormulaData.localizedVariableMeaning(v, lang)}',
                                         style: AppTypography.ui(
                                           fontSize: 12.5,
                                           fontWeight: FontWeight.w600,
@@ -646,6 +653,7 @@ class _InteractiveLessonScreenState
                           ),
                           const SizedBox(height: 16),
                         ],
+                        ..._buildMathPilotAttributions(lesson.id, lang, isRu, c),
                         if (lessonState.answerError != null)
                           _buildAnswerError(lessonState.answerError!, c),
                       ],
@@ -806,6 +814,211 @@ class _InteractiveLessonScreenState
     );
   }
 
+  Widget _buildPedagogyPanel(
+    Map<String, dynamic> pedagogy,
+    String lang,
+    bool isRu,
+    AppSemanticColors c,
+  ) {
+    final objectiveMap = pedagogy['learningObjective'] is Map
+        ? Map<String, dynamic>.from(pedagogy['learningObjective'] as Map)
+        : null;
+    final grammarMap = pedagogy['grammarNote'] is Map
+        ? Map<String, dynamic>.from(pedagogy['grammarNote'] as Map)
+        : null;
+    final pronMap = pedagogy['pronunciationFocus'] is Map
+        ? Map<String, dynamic>.from(pedagogy['pronunciationFocus'] as Map)
+        : null;
+
+    final objective = (objectiveMap?[lang] ?? objectiveMap?['uz'])?.toString().trim();
+    final rule = grammarMap?['rule']?.toString().trim();
+    final structure = grammarMap?['structure']?.toString().trim();
+    final simpleExp = grammarMap == null
+        ? null
+        : (isRu
+                ? grammarMap['simpleExplanationRu']
+                : grammarMap['simpleExplanationUz'])
+            ?.toString()
+            .trim();
+    final pron = (pronMap?[lang] ?? pronMap?['uz'])?.toString().trim();
+
+    if ((objective == null || objective.isEmpty) &&
+        (rule == null || rule.isEmpty) &&
+        (pron == null || pron.isEmpty)) {
+      return const SizedBox.shrink();
+    }
+
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 16),
+      child: AppCard(
+        padding: EdgeInsets.zero,
+        backgroundColor: c.subtle,
+        child: Material(
+          type: MaterialType.transparency,
+          child: Theme(
+            data: ThemeData(dividerColor: Colors.transparent),
+            child: ExpansionTile(
+            tilePadding: const EdgeInsets.symmetric(horizontal: 14, vertical: 2),
+            childrenPadding: const EdgeInsets.fromLTRB(14, 0, 14, 14),
+            title: Text(
+              isRu
+                  ? 'Грамматическая памятка, произношение и цель урока'
+                  : 'Grammatika, talaffuz va dars maqsadi',
+              style: AppTypography.ui(
+                fontSize: 13,
+                fontWeight: FontWeight.w700,
+                color: c.brand,
+              ),
+            ),
+            children: [
+              Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  if (objective != null && objective.isNotEmpty) ...[
+                    Text(
+                      objective,
+                      style: AppTypography.ui(
+                        fontSize: 12.5,
+                        fontWeight: FontWeight.w600,
+                        color: c.graphite,
+                      ),
+                    ),
+                    const SizedBox(height: 8),
+                  ],
+                  if (rule != null && rule.isNotEmpty) ...[
+                    Container(
+                      width: double.infinity,
+                      padding: const EdgeInsets.all(10),
+                      decoration: BoxDecoration(
+                        color: c.paper,
+                        borderRadius: BorderRadius.circular(10),
+                        border: Border.all(
+                          color: c.brand.withValues(alpha: 0.2),
+                        ),
+                      ),
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(
+                            rule,
+                            style: AppTypography.mono(
+                              fontSize: 12,
+                              fontWeight: FontWeight.w700,
+                              color: c.brand,
+                            ),
+                          ),
+                          if (structure != null && structure.isNotEmpty) ...[
+                            const SizedBox(height: 4),
+                            Text(
+                              structure,
+                              style: AppTypography.mono(
+                                fontSize: 11.5,
+                                color: c.ink,
+                              ),
+                            ),
+                          ],
+                          if (simpleExp != null && simpleExp.isNotEmpty) ...[
+                            const SizedBox(height: 4),
+                            Text(
+                              simpleExp,
+                              style: AppTypography.ui(
+                                fontSize: 12,
+                                color: c.graphite,
+                              ),
+                            ),
+                          ],
+                        ],
+                      ),
+                    ),
+                    const SizedBox(height: 8),
+                  ],
+                  if (pron != null && pron.isNotEmpty)
+                    Text(
+                      '${isRu ? 'Произношение' : 'Talaffuz'}: $pron',
+                      style: AppTypography.ui(
+                        fontSize: 12,
+                        color: c.slatefine,
+                      ),
+                    ),
+                ],
+              ),
+            ],
+          ),
+        ),
+        ),
+      ),
+    );
+  }
+
+  List<Widget> _buildMathPilotAttributions(
+    String lessonId,
+    String lang,
+    bool isRu,
+    AppSemanticColors c,
+  ) {
+    final entries = mathPilotAttributionsForLesson(lessonId);
+    if (entries.isEmpty) return const [];
+    return [
+      AppCard(
+        padding: const EdgeInsets.all(14),
+        backgroundColor: c.subtle,
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(
+              isRu
+                  ? 'Источник материала и лицензия'
+                  : 'Material manbasi va litsenziyasi',
+              style: AppTypography.ui(
+                fontSize: 12.5,
+                fontWeight: FontWeight.w800,
+                color: c.ink,
+              ),
+            ),
+            const SizedBox(height: 8),
+            for (final src in entries) ...[
+              Text(
+                '${src.title} — ${src.author} (${src.publication})',
+                style: AppTypography.ui(
+                  fontSize: 12,
+                  fontWeight: FontWeight.w700,
+                  color: c.graphite,
+                ),
+              ),
+              const SizedBox(height: 4),
+              Text(
+                src.localizedAttribution(lang),
+                style: AppTypography.ui(
+                  fontSize: 11.5,
+                  color: c.slatefine,
+                ),
+              ),
+              const SizedBox(height: 4),
+              Text(
+                src.localizedModificationNotice(lang),
+                style: AppTypography.ui(
+                  fontSize: 11.5,
+                  color: c.slatefine,
+                ),
+              ),
+              const SizedBox(height: 4),
+              SelectableText(
+                '${isRu ? 'Лицензия' : 'Litsenziya'}: ${src.localizedLicense(lang)}'
+                '${src.licenseUrl != null ? ' (${src.licenseUrl})' : ''}\n'
+                '${isRu ? 'Оригинал' : 'Asl manba'}: ${src.originalUrl}',
+                style: AppTypography.ui(
+                  fontSize: 11.5,
+                  color: c.brand,
+                ),
+              ),
+            ],
+          ],
+        ),
+      ),
+      const SizedBox(height: 16),
+    ];
+  }
+
   Widget _buildInteractiveQuizCard(
     BuildContext context,
     Question question,
@@ -865,8 +1078,8 @@ class _InteractiveLessonScreenState
             ),
             const SizedBox(height: 12),
           ],
-          if (question.contextSnippet != null &&
-              question.contextSnippet!.trim().isNotEmpty) ...[
+          if (question.localizedContextSnippet(lang) != null &&
+              question.localizedContextSnippet(lang)!.trim().isNotEmpty) ...[
             Container(
               width: double.infinity,
               padding: const EdgeInsets.all(12),
@@ -877,7 +1090,7 @@ class _InteractiveLessonScreenState
                 border: Border.all(color: c.hairline),
               ),
               child: Text(
-                question.contextSnippet!,
+                question.localizedContextSnippet(lang)!,
                 style: AppTypography.ui(
                   fontSize: 13,
                   height: 1.45,
@@ -886,7 +1099,7 @@ class _InteractiveLessonScreenState
               ),
             ),
           ],
-          if (question.dialogueContext.isNotEmpty) ...[
+          if (question.localizedDialogueContext(lang).isNotEmpty) ...[
             Container(
               width: double.infinity,
               padding: const EdgeInsets.all(12),
@@ -898,7 +1111,7 @@ class _InteractiveLessonScreenState
               ),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
-                children: question.dialogueContext
+                children: question.localizedDialogueContext(lang)
                     .map(
                       (line) => Padding(
                         padding: const EdgeInsets.only(bottom: 4),
@@ -1190,11 +1403,16 @@ class _InteractiveLessonScreenState
               c,
             ),
           ] else
-            ...List.generate(question.options.length, (idx) {
-              final opt = question.options[idx];
+            ...List.generate(question.localizedOptions(lang).length, (idx) {
+              final localizedOpts = question.localizedOptions(lang);
+              final opt = localizedOpts[idx];
+              final canonicalOpt =
+                  idx < question.options.length ? question.options[idx] : opt;
               final isSelected = selectedIdx == idx;
               final isCorrectOption =
-                  reveal && correctText.isNotEmpty && opt == correctText;
+                  reveal &&
+                  correctText.isNotEmpty &&
+                  (canonicalOpt == correctText || opt == correctText);
               final isWrongPick = reveal && isSelected && !isCorrectOption;
               final solidSuccessBg = c.isDark ? c.success : c.successText;
               final solidErrorBg = c.isDark ? c.error : c.errorText;
@@ -1385,8 +1603,14 @@ class _InteractiveLessonScreenState
     bool isRu,
     AppSemanticColors c,
   ) {
-    final sortedRights = question.matchPairs.map((p) => p.right).toList()
-      ..sort();
+    final lang = isRu ? 'ru' : 'uz';
+    final sortedPairs = question.matchPairs.toList()
+      ..sort(
+        (a, b) => a.localizedRight(lang).compareTo(b.localizedRight(lang)),
+      );
+    final rightLabelByCanonical = <String, String>{
+      for (final pair in question.matchPairs) pair.right: pair.localizedRight(lang),
+    };
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
@@ -1470,7 +1694,7 @@ class _InteractiveLessonScreenState
                       const SizedBox(width: 6),
                       Flexible(
                         child: Text(
-                          matchedRight,
+                          rightLabelByCanonical[matchedRight] ?? matchedRight,
                           style: AppTypography.ui(
                             fontSize: 13,
                             fontWeight: FontWeight.w800,
@@ -1493,7 +1717,9 @@ class _InteractiveLessonScreenState
             return Wrap(
               spacing: 8,
               runSpacing: 8,
-              children: sortedRights.map((rightText) {
+              children: sortedPairs.map((pair) {
+                final rightText = pair.right;
+                final displayRight = pair.localizedRight(lang);
                 final used = lessonState.selectedMatchPairs.values.contains(
                   rightText,
                 );
@@ -1507,7 +1733,7 @@ class _InteractiveLessonScreenState
                         maxLines: null,
                         overflow: TextOverflow.visible,
                         child: Text(
-                          rightText,
+                          displayRight,
                           softWrap: true,
                           overflow: TextOverflow.visible,
                           style: AppTypography.ui(
@@ -1708,9 +1934,16 @@ class _InteractiveLessonScreenState
     if (result == null || result.isCorrect) return const SizedBox.shrink();
     final isRu = lang == 'ru';
     final isTextOrRich = !question.usesOptionSelection;
-    final correctText = result.correctOption.isNotEmpty
-        ? result.correctOption
-        : '—';
+    final localizedOpts = question.localizedOptions(lang);
+    final selectedIdx = question.options.indexOf(result.selectedOption);
+    final displaySelectedOption =
+        (selectedIdx >= 0 && selectedIdx < localizedOpts.length)
+        ? localizedOpts[selectedIdx]
+        : result.selectedOption;
+    final correctIdx = question.options.indexOf(result.correctOption);
+    final correctText = (correctIdx >= 0 && correctIdx < localizedOpts.length)
+        ? localizedOpts[correctIdx]
+        : (result.correctOption.isNotEmpty ? result.correctOption : '—');
     final optionFeedback =
         (result.optionFeedback != null &&
             result.optionFeedback!.trim().isNotEmpty)
@@ -1758,14 +1991,14 @@ class _InteractiveLessonScreenState
                   ? (isRu
                         ? 'Ваш ответ: ${result.selectedOption}'
                         : 'Sizning javobingiz: ${result.selectedOption}')
-                  : s.youSelected(result.selectedOption),
+                  : s.youSelected(displaySelectedOption),
               style: AppTypography.ui(
                 fontSize: 12.5,
                 fontWeight: FontWeight.w700,
                 color: c.errorText,
               ),
             ),
-            if (!isTextOrRich && result.correctOption.trim().isNotEmpty) ...[
+            if (!isTextOrRich && correctText.isNotEmpty && correctText != '—') ...[
               const SizedBox(height: 3),
               Text(
                 s.correctAnswerIs(correctText),

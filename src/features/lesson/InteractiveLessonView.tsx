@@ -26,7 +26,14 @@ import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
 import { useAuth } from '@/core/context/AuthContext';
 import { isLessonCourseMismatch } from '@/app/router/lessonResolution';
-import type { WordMatchPair } from '@/domain/entities/Question';
+import { getLocalizedCourseTitle } from '@/domain/entities/Course';
+import {
+  getLocalizedDialogueContext,
+  getLocalizedQuestionOptions,
+  type WordMatchPair,
+} from '@/domain/entities/Question';
+import { getLocalizedSkillName } from '@/domain/entities/Skill';
+import mathPilotSources from '../../../content/math-pilot/sources.json';
 import { Badge } from '@/presentation/components/Badge';
 import { Button } from '@/presentation/components/Button';
 import { Card } from '@/presentation/components/Card';
@@ -327,9 +334,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
   const recentMistakeHints = useMemo(() => {
     const courseId = currentLesson?.courseId;
     const stepTitle = currentStep
-      ? (currentStep.id === 'eng_list_step_2'
-          ? currentStep.title
-          : (language === 'ru' && currentStep.titleRu) ? currentStep.titleRu : currentStep.title)
+      ? ((language === 'ru' && currentStep.titleRu) ? currentStep.titleRu : currentStep.title)
       : '';
     return [
       ...(lastAnswerResult && !lastAnswerResult.isCorrect && interactiveQ
@@ -342,10 +347,17 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
   }, [currentLesson?.courseId, currentStep, interactiveQ, language, lastAnswerResult, profile?.scoresByCourse]);
 
   if (isLoading) {
+    const loadingCourseTitle = activeCourse
+      ? getLocalizedCourseTitle(activeCourse, language)
+      : t('admin.subject');
+    const loadingLessonTitle =
+      currentLesson
+        ? ((language === 'ru' && currentLesson.titleRu) ? currentLesson.titleRu : currentLesson.title)
+        : loadingCourseTitle || t('lesson.analysis');
     return (
       <AILessonGeneratingCard
-        topic={currentLesson?.title || activeCourse?.title || t('lesson.analysis')}
-        courseTitle={activeCourse?.title || t('admin.subject')}
+        topic={loadingLessonTitle}
+        courseTitle={loadingCourseTitle}
         onCancel={onBackToRoadmap}
         onRetry={() => loadLesson(lessonId)}
       />
@@ -353,11 +365,14 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
   }
 
   if (!currentLesson || !currentStep) {
+    const missingCourseTitle = activeCourse
+      ? getLocalizedCourseTitle(activeCourse, language)
+      : t('admin.subject');
     return (
       <AILessonGeneratingCard
         error={error || t('lesson.missing')}
-        topic={activeCourse?.title || 'Dars'}
-        courseTitle={activeCourse?.title || t('admin.subject')}
+        topic={(activeCourse ? getLocalizedCourseTitle(activeCourse, language) : '') || (language === 'ru' ? 'Урок' : 'Dars')}
+        courseTitle={missingCourseTitle}
         onCancel={onBackToRoadmap}
         onRetry={() => loadLesson(lessonId)}
       />
@@ -396,10 +411,8 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
 
   const localizedLessonTitle = (language === 'ru' && currentLesson.titleRu) ? currentLesson.titleRu : currentLesson.title;
   const localizedLessonSummary = (language === 'ru' && currentLesson.summaryRu) ? currentLesson.summaryRu : currentLesson.summary;
-  // Preserve T3-03 exact step-2 heading match on lesson_eng_listening_01
-  const localizedStepTitle = currentStep.id === 'eng_list_step_2'
-    ? currentStep.title
-    : (language === 'ru' && currentStep.titleRu) ? currentStep.titleRu : currentStep.title;
+  const localizedCourseTitle = getLocalizedCourseTitle(activeCourse, language);
+  const localizedStepTitle = (language === 'ru' && currentStep.titleRu) ? currentStep.titleRu : currentStep.title;
   const localizedStepSubtitle = (language === 'ru' && currentStep.subtitleRu) ? currentStep.subtitleRu : currentStep.subtitle;
   const localizedStepContent = (language === 'ru' && currentStep.contentRu) ? currentStep.contentRu : currentStep.content;
   const localizedHighlights = (language === 'ru' && currentStep.highlightNotesRu) ? currentStep.highlightNotesRu : currentStep.highlightNotes;
@@ -595,10 +608,51 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     lastAnswerResult?.isCorrect === true;
 
   const savedScore = profile?.scoresByCourse[currentLesson.courseId]?.[currentLesson.skillId]?.score;
+  const matchedSkillObj = activeCourseSkills.find((skill) => skill.id === currentLesson.skillId);
   const completedSkill = currentLesson.requiresMastery || savedScore == null ? undefined : {
-    name: activeCourseSkills.find((skill) => skill.id === currentLesson.skillId)?.name ?? localizedLessonTitle,
+    name: matchedSkillObj ? getLocalizedSkillName(matchedSkillObj, language) : localizedLessonTitle,
     score: savedScore,
   };
+
+  const pedagogyObj =
+    currentLesson.pedagogy17 && typeof currentLesson.pedagogy17 === 'object'
+      ? (currentLesson.pedagogy17 as Record<string, unknown>)
+      : null;
+  const pedagogyObjective =
+    pedagogyObj?.learningObjective && typeof pedagogyObj.learningObjective === 'object'
+      ? (pedagogyObj.learningObjective as { uz?: string; ru?: string })
+      : null;
+  const pedagogyGrammar =
+    pedagogyObj?.grammarNote && typeof pedagogyObj.grammarNote === 'object'
+      ? (pedagogyObj.grammarNote as {
+          rule?: string;
+          simpleExplanationUz?: string;
+          simpleExplanationRu?: string;
+          structure?: string;
+        })
+      : null;
+  const pedagogyPronunciation =
+    pedagogyObj?.pronunciationFocus && typeof pedagogyObj.pronunciationFocus === 'object'
+      ? (pedagogyObj.pronunciationFocus as { uz?: string; ru?: string })
+      : null;
+  const matchingSourceAttributions = (
+    mathPilotSources as Array<{
+      id: string;
+      title: string;
+      author: string;
+      publication?: string;
+      originalUrl: string;
+      license: string;
+      licenseUz?: string;
+      licenseRu?: string;
+      licenseUrl?: string;
+      attribution?: string;
+      attributionRu?: string;
+      modificationNoticeUz?: string;
+      modificationNoticeRu?: string;
+      lessonIds?: string[];
+    }>
+  ).filter((src) => Array.isArray(src.lessonIds) && src.lessonIds.includes(currentLesson.id));
 
   return (
     <div className="learning-page max-w-240 space-y-5">
@@ -619,7 +673,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
         </div>
       )}
 
-      <PageHeader title={localizedLessonTitle} eyebrow={activeCourse.title}
+      <PageHeader title={localizedLessonTitle} eyebrow={localizedCourseTitle}
         description={localizedLessonSummary === localizedStepContent ? undefined : localizedLessonSummary}
         action={<Button variant="outline" size="sm" onClick={onBackToRoadmap}
           leftIcon={<ArrowLeft aria-hidden="true" className="size-4" />} className="min-h-11">{t('lesson.backPath')}</Button>} />
@@ -714,13 +768,17 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
             {currentStep.formulaData && (() => {
               const renderAsCode =
                 currentLesson.courseId === 'course_it' || isCodeLikeContent(currentStep.formulaData.latex);
+              const formulaDesc =
+                (language === 'ru' && currentStep.formulaData.descriptionRu)
+                  ? currentStep.formulaData.descriptionRu
+                  : currentStep.formulaData.description;
               if (renderAsCode) {
                 return (
                   <div className="p-5 bg-canvas rounded-2xl border border-hairline space-y-3">
                     <span className="text-xs font-semibold text-brand-dark block">{t('lesson.codeExample')}</span>
                     <CodeBlock code={currentStep.formulaData.latex} />
-                    {currentStep.formulaData.description && (
-                      <p className="text-xs text-slatefine">{currentStep.formulaData.description}</p>
+                    {formulaDesc && (
+                      <p className="text-xs text-slatefine">{formulaDesc}</p>
                     )}
                   </div>
                 );
@@ -732,20 +790,58 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                     <div className="text-2xl sm:text-3xl font-mono font-bold text-path py-1">
                       <Formula source={currentStep.formulaData.latex} display />
                     </div>
-                    <p className="text-xs text-slate-300">{currentStep.formulaData.description}</p>
+                    <p className="text-xs text-slate-300">{formulaDesc}</p>
                   </div>
 
                   <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-3 border-t border-slate-800">
                     {currentStep.formulaData.variables.map((v, i) => (
                       <div key={i} className="p-3 bg-slate-800/80 rounded-lg border border-slate-700/80">
                         <span className="font-mono font-bold text-amber-300 text-sm">{v.symbol}</span>
-                        <p className="text-xs text-slate-300 mt-0.5">{v.meaning}</p>
+                        <p className="text-xs text-slate-300 mt-0.5">
+                          {(language === 'ru' && v.meaningRu) ? v.meaningRu : v.meaning}
+                        </p>
                       </div>
                     ))}
                   </div>
                 </div>
               );
             })()}
+
+            {pedagogyObj && (pedagogyGrammar || pedagogyPronunciation || pedagogyObjective) && (
+              <details className="rounded-2xl border border-hairline bg-canvas/80 p-4 text-xs sm:text-sm">
+                <summary className="cursor-pointer font-bold text-brand-dark select-none">
+                  {language === 'ru'
+                    ? 'Грамматическая памятка, произношение и цель урока'
+                    : 'Grammatika, talaffuz va dars maqsadi'}
+                </summary>
+                <div className="mt-3 space-y-2.5 text-ink">
+                  {pedagogyObjective && (language === 'ru' ? pedagogyObjective.ru : pedagogyObjective.uz) && (
+                    <p className="font-medium text-slatefine">
+                      {language === 'ru' ? pedagogyObjective.ru : pedagogyObjective.uz}
+                    </p>
+                  )}
+                  {pedagogyGrammar?.rule && (
+                    <div className="rounded-xl border border-brand/20 bg-paper p-3 space-y-1">
+                      <p className="font-mono text-xs font-bold text-brand-dark">{pedagogyGrammar.rule}</p>
+                      {(language === 'ru'
+                        ? pedagogyGrammar.simpleExplanationRu
+                        : pedagogyGrammar.simpleExplanationUz) && (
+                        <p className="text-xs text-slatefine">
+                          {language === 'ru'
+                            ? pedagogyGrammar.simpleExplanationRu
+                            : pedagogyGrammar.simpleExplanationUz}
+                        </p>
+                      )}
+                    </div>
+                  )}
+                  {pedagogyPronunciation && (language === 'ru' ? pedagogyPronunciation.ru : pedagogyPronunciation.uz) && (
+                    <p className="text-xs text-slatefine">
+                      {language === 'ru' ? pedagogyPronunciation.ru : pedagogyPronunciation.uz}
+                    </p>
+                  )}
+                </div>
+              </details>
+            )}
 
             {/* Step Visual Graph (if any) */}
             {currentStep.visualModelData?.type === 'function_graph' && (
@@ -803,14 +899,20 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                   <div role="heading" aria-level={3} className="font-display text-base sm:text-lg font-bold text-ink">
                     <LearningText text={localizedQuestionText} />
                   </div>
-                  {interactiveQ.contextSnippet && interactiveQ.contextSnippet.trim().length > 0 && (
-                    <div
-                      data-context-snippet
-                      className="rounded-xl border border-hairline bg-paper p-3.5 text-xs sm:text-sm leading-relaxed text-ink whitespace-pre-line"
-                    >
-                      {interactiveQ.contextSnippet}
-                    </div>
-                  )}
+                  {(() => {
+                    const snippet =
+                      language === 'ru' && interactiveQ.contextSnippetRu
+                        ? interactiveQ.contextSnippetRu
+                        : interactiveQ.contextSnippet;
+                    return snippet && snippet.trim().length > 0 ? (
+                      <div
+                        data-context-snippet
+                        className="rounded-xl border border-hairline bg-paper p-3.5 text-xs sm:text-sm leading-relaxed text-ink whitespace-pre-line"
+                      >
+                        {snippet}
+                      </div>
+                    ) : null;
+                  })()}
                   {interactiveQ.formulaLatex && (
                     <div className="p-2 bg-paper rounded-lg border border-hairline font-mono font-bold text-brand-dark text-sm inline-block">
                       <Formula source={interactiveQ.formulaLatex} />
@@ -900,7 +1002,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                               <span>{pair.left}</span>
                               {assignedPair && (
                                 <span className="rounded-full bg-sand px-2 py-0.5 text-xs font-semibold text-brand-dark">
-                                  {assignedPair.right}
+                                  {(language === 'ru' && assignedPair.rightRu) ? assignedPair.rightRu : assignedPair.right}
                                 </span>
                               )}
                             </button>
@@ -929,7 +1031,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                                   : 'border-hairline bg-paper text-ink hover:bg-sand'
                               }`}
                             >
-                              <span>{pair.right}</span>
+                              <span>{(language === 'ru' && pair.rightRu) ? pair.rightRu : pair.right}</span>
                             </button>
                           );
                         })}
@@ -1038,24 +1140,30 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                       </div>
                     )}
 
-                    {qType === 'conversation_completion' && interactiveQ.dialogueContext && interactiveQ.dialogueContext.length > 0 && (
-                      <div className="rounded-xl border border-brand/25 bg-sand px-4 py-3 space-y-1.5">
-                        <span className="inline-flex items-center gap-1.5 font-mono text-[10px] font-bold uppercase tracking-wider text-brand-dark">
-                          <MessageSquare className="size-3.5" aria-hidden="true" />
-                          {t('lesson.dialogueContextLabel')}
-                        </span>
-                        <div className="space-y-1">
-                          {interactiveQ.dialogueContext.map((line, i) => (
-                            <p key={i} className="text-xs sm:text-sm font-medium text-ink">
-                              {line}
-                            </p>
-                          ))}
+                    {(() => {
+                      const dialogueLines = getLocalizedDialogueContext(interactiveQ, language);
+                      return qType === 'conversation_completion' && dialogueLines.length > 0 ? (
+                        <div className="rounded-xl border border-brand/25 bg-sand px-4 py-3 space-y-1.5">
+                          <span className="inline-flex items-center gap-1.5 font-mono text-[10px] font-bold uppercase tracking-wider text-brand-dark">
+                            <MessageSquare className="size-3.5" aria-hidden="true" />
+                            {t('lesson.dialogueContextLabel')}
+                          </span>
+                          <div className="space-y-1">
+                            {dialogueLines.map((line, i) => (
+                              <p key={i} className="text-xs sm:text-sm font-medium text-ink">
+                                {line}
+                              </p>
+                            ))}
+                          </div>
                         </div>
-                      </div>
-                    )}
+                      ) : null;
+                    })()}
 
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                      {interactiveQ.options.map((opt, idx) => {
+                      {(() => {
+                        const localizedOptions = getLocalizedQuestionOptions(interactiveQ, language);
+                        return interactiveQ.options.map((opt, idx) => {
+                        const displayOpt = localizedOptions[idx] ?? opt;
                         const isSelected = pickedOption === idx;
                         const letter = String.fromCharCode(65 + idx);
                         const isCorrectOption = revealAnswers && revealedCorrectOption !== '' && opt === revealedCorrectOption;
@@ -1093,7 +1201,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                               >
                                 {letter}
                               </span>
-                              <span className="font-mono font-bold text-ink text-sm">{opt}</span>
+                              <span className="font-mono font-bold text-ink text-sm">{displayOpt}</span>
                             </div>
                             {isCorrectOption ? (
                               <span className="font-mono text-[10px] font-bold px-2 py-0.5 rounded bg-mint/15 text-[#6EE7B7] border border-mint/30 shrink-0 uppercase tracking-wider flex items-center gap-1">
@@ -1106,7 +1214,8 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                             ) : null}
                           </button>
                         );
-                      })}
+                      });
+                      })()}
                     </div>
                   </div>
                 )}
@@ -1228,11 +1337,20 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                       </span>
                     </div>
 
-                    {lastAnswerResult.isCorrect ? (
+                    {(() => {
+                      const localizedOpts = getLocalizedQuestionOptions(interactiveQ, language);
+                      const toDisplayOpt = (val?: string) => {
+                        if (!val) return '';
+                        const idx = interactiveQ.options.indexOf(val);
+                        return idx >= 0 && localizedOpts[idx] ? localizedOpts[idx] : val;
+                      };
+                      const displaySelected = toDisplayOpt(lastAnswerResult.selectedOption);
+                      const displayCorrect = toDisplayOpt(lastAnswerResult.correctOption);
+                      return lastAnswerResult.isCorrect ? (
                       <div className="space-y-2 text-xs sm:text-sm">
                         <p className="font-bold text-mint">{t('lesson.correctSelected')}</p>
                         <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-mint/15 border border-mint/30 font-mono text-[11px] font-bold text-ink">
-                          <CheckCircle2 className="w-3.5 h-3.5 text-mint" />{t('lesson.answer')}{' '}{lastAnswerResult.selectedOption || lastAnswerResult.correctOption}
+                          <CheckCircle2 className="w-3.5 h-3.5 text-mint" />{t('lesson.answer')}{' '}{displaySelected || displayCorrect}
                         </div>
                         <div className="text-graphite">
                           <LearningText text={lastAnswerResult.explanation || t('lesson.understood')} />
@@ -1245,11 +1363,11 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                       <div className="space-y-3 text-xs sm:text-sm">
                         <div className="flex flex-col sm:flex-row sm:items-center gap-2">
                           <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-coral/10 border border-coral/30 font-mono text-[11px] font-bold text-ink">
-                            <XCircle className="w-3.5 h-3.5 text-coral" />{t('lesson.selectedAnswer')}{' '}{lastAnswerResult.selectedOption || '—'}
+                            <XCircle className="w-3.5 h-3.5 text-coral" />{t('lesson.selectedAnswer')}{' '}{displaySelected || '—'}
                           </span>
-                          {!hideCorrectSpoiler && Boolean(lastAnswerResult.correctOption) && (
+                          {!hideCorrectSpoiler && Boolean(displayCorrect) && (
                             <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-mint/15 border border-mint/30 font-mono text-[11px] font-bold text-ink">
-                              <CheckCircle2 className="w-3.5 h-3.5 text-mint" />{t('lesson.rightAnswer')}{' '}{lastAnswerResult.correctOption}
+                              <CheckCircle2 className="w-3.5 h-3.5 text-mint" />{t('lesson.rightAnswer')}{' '}{displayCorrect}
                             </span>
                           )}
                         </div>
@@ -1258,8 +1376,10 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                           <LearningText
                             text={
                               lastAnswerResult.explanation ||
-                              (lastAnswerResult.correctOption
-                                ? `Nima uchun xato? To‘g‘ri javob — "${lastAnswerResult.correctOption}". Yechimni qadam-baqadam tekshirib ko‘ring.`
+                              (displayCorrect
+                                ? (language === 'ru'
+                                    ? `Почему неверно? Правильный ответ — "${displayCorrect}". Проверьте решение шаг за шагом.`
+                                    : `Nima uchun xato? To‘g‘ri javob — "${displayCorrect}". Yechimni qadam-baqadam tekshirib ko‘ring.`)
                                 : t('lesson.incorrect'))
                             }
                           />
@@ -1340,7 +1460,8 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                           )}
                         </div>
                       </div>
-                    )}
+                    );
+                    })()}
                   </motion.div>
                 )}
 
@@ -1410,6 +1531,59 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                   {isCompletingLesson ? t('lesson.saving') : isFinalStep ? (error ? t('courses.retry') : t('lesson.complete')) : t('lesson.nextStep')}
                 </Button>
               </div>
+            )}
+
+            {matchingSourceAttributions.length > 0 && (
+              <aside
+                aria-label={language === 'ru' ? 'Источник и лицензия материала' : 'Material manbasi va litsenziyasi'}
+                data-testid="lesson-source-attribution"
+                className="pt-4 border-t border-hairline text-xs text-slatefine space-y-2"
+              >
+                <div className="font-semibold text-ink">
+                  {language === 'ru' ? 'Источник материала и лицензия' : 'Material manbasi va litsenziyasi'}
+                </div>
+                {matchingSourceAttributions.map((src) => {
+                  const licenseLabel =
+                    language === 'ru'
+                      ? (src.licenseRu ?? src.license)
+                      : (src.licenseUz ?? src.license);
+                  const attributionText = language === 'ru' ? (src.attributionRu ?? src.attribution) : src.attribution;
+                  const modificationText =
+                    language === 'ru' ? src.modificationNoticeRu : src.modificationNoticeUz;
+                  return (
+                    <div key={src.id} className="space-y-1">
+                      <p className="text-graphite">
+                        <span className="font-medium text-ink">{src.title}</span> — {src.author}
+                        {src.publication ? ` (${src.publication})` : ''}.
+                      </p>
+                      {attributionText && <p>{attributionText}</p>}
+                      {modificationText && <p>{modificationText}</p>}
+                      <div className="flex flex-wrap items-center gap-3 pt-0.5">
+                        <a
+                          href={src.originalUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="underline text-brand hover:opacity-80 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand rounded"
+                        >
+                          {language === 'ru' ? 'Оригинальный источник' : 'Asl manba'}
+                        </a>
+                        {src.licenseUrl ? (
+                          <a
+                            href={src.licenseUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="underline text-brand hover:opacity-80 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand rounded"
+                          >
+                            {licenseLabel}
+                          </a>
+                        ) : (
+                          <span>{licenseLabel}</span>
+                        )}
+                      </div>
+                    </div>
+                  );
+                })}
+              </aside>
             )}
           </div>
       </motion.div>

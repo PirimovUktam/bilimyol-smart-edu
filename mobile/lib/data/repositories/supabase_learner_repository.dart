@@ -118,7 +118,9 @@ class SupabaseLearnerRepository extends ILearnerRepository {
                       question: row['question_text'] as String,
                       questionRu: row['question_text_ru'] as String?,
                       selected: row['selected_option'] as String,
+                      selectedRu: row['selected_option_ru'] as String?,
                       correct: row['correct_option'] as String,
+                      correctRu: row['correct_option_ru'] as String?,
                       explanation: row['explanation'] as String,
                       explanationRu: row['explanation_ru'] as String?,
                     );

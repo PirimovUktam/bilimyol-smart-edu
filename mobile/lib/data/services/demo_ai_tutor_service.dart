@@ -6,6 +6,22 @@ import 'i_ai_tutor_service.dart';
 
 class DemoAITutorService implements IAITutorService {
   static const Map<String, ({String uz, String ru})> _skillCoachingNotes = {
+    'skill_math_algebra': (
+      uz: 'Qisqa ko‘paytirish formulalarini qo‘llashda o‘rtadagi 2ab hadini va qavs oldidagi ishorani tekshiring.',
+      ru: 'При применении формул сокращённого умножения проверяйте удвоенное произведение 2ab и знаки перед скобками.',
+    ),
+    'skill_math_equations': (
+      uz: 'Tenglamaning bir tomonidan ikkinchisiga had o‘tkazilganda ishorasi qarama-qarshisiga o‘zgarishini tekshiring.',
+      ru: 'При переносе слагаемых через знак равенства меняйте знак на противоположный и проверяйте корень подстановкой.',
+    ),
+    'skill_math_functions': (
+      uz: 'f(x) = kx + b ko‘rinishida avval argumentni k ga ko‘paytiring, so‘ng b ozod hadini qo‘shing.',
+      ru: 'В линейной функции f(x) = kx + b сначала подставьте аргумент x и умножьте на k, затем прибавьте b.',
+    ),
+    'skill_math_graphs': (
+      uz: 'Oy o‘qi bilan kesishishda x = 0, Ox o‘qi bilan kesishishda esa y = 0 qiymatini qo‘yib tekshiring.',
+      ru: 'Для пересечения с осью Oy подставляйте x = 0, а для пересечения с осью Ox — приравнивайте y = 0.',
+    ),
     'skill_eng_vocab': (
       uz: 'Yangi so‘zlarni kontekstli gap va talaffuz (IPA) bilan bog‘lab eslab qoling.',
       ru: 'Запоминайте новые слова в контексте предложения и вместе с произношением (IPA).',
@@ -21,6 +37,22 @@ class DemoAITutorService implements IAITutorService {
     'skill_eng_reading': (
       uz: 'Matndagi kalit dalilni topib, javob variantini aynan o‘sha jumla bilan solishtiring.',
       ru: 'Найдите ключевое подтверждение в тексте и сверьте вариант ответа именно с ним.',
+    ),
+    'skill_it_python': (
+      uz: 'Python’da satrlar qo‘shtirnoq ichida yoziladi, `range(n)` esa 0 dan n−1 gacha sonlarni beradi.',
+      ru: 'В Python строки заключаются в кавычки, отступы задают блоки, а `range(n)` перебирает числа от 0 до n−1.',
+    ),
+    'skill_it_web': (
+      uz: 'HTML semantik tuzilma va void (`<img>`, `<input>`) teglarni, CSS esa `color`, `margin` va `padding` xossalarini boshqaradi.',
+      ru: 'HTML задаёт структуру (включая одиночные void-теги `<img>`, `<input>`), а CSS отвечает за `color`, `margin` и `padding`.',
+    ),
+    'skill_logic_puzzles': (
+      uz: 'Shart va natijani alohida ajrating; istisno jadvali yordamida mos kelmaydigan juftliklarni chiqarib tashlang.',
+      ru: 'Разделите условие и следствие; используйте таблицу исключений, чтобы отсеять несовместимые пары.',
+    ),
+    'skill_logic_patterns': (
+      uz: 'Ketma-ketlikda qo‘shni hadlar orasidagi ayirma, nisbat yoki ikkinchi tartibli farqni tekshiring.',
+      ru: 'Сравните соседние элементы ряда: проверьте постоянную разность, умножение или разности второго порядка.',
     ),
   };
 
@@ -335,6 +367,39 @@ class DemoAITutorService implements IAITutorService {
       );
     }
 
+    final stemCtx = findAnyQuestionContextById(request.questionId);
+    final stemQ = stemCtx.question;
+    final stemLang = isRu ? 'ru' : 'uz';
+    if (stemQ != null) {
+      final optionFb = stemQ.localizedOptionFeedback(request.selectedOption, stemLang);
+      final qExp = stemQ.localizedExplanation(stemLang);
+      final qWrong = stemQ.localizedWrongFeedback(stemLang);
+      final coaching = _skillCoachingNotes[stemQ.skillId];
+      final localizedCoach = isRu ? coaching?.ru : coaching?.uz;
+      final explanationText = (optionFb != null && optionFb.trim().isNotEmpty)
+          ? optionFb.trim()
+          : (qWrong != null && qWrong.trim().isNotEmpty)
+              ? qWrong.trim()
+              : qExp.trim();
+      return AIExplanationResponse(
+        tutorName: 'Yo‘lchi AI',
+        title: isRu ? 'Разбор ошибки' : 'Xatoni tahlil qilish',
+        explanation: explanationText.isNotEmpty
+            ? explanationText
+            : (isRu
+                ? 'Выбранный ответ (${request.selectedOption}) неверен. Правильный ответ: ${request.correctOption}.'
+                : 'Siz tanlagan javob (${request.selectedOption}) to‘g‘ri emas. To‘g‘ri javob: ${request.correctOption}.'),
+        remediationStep: localizedCoach ??
+            (isRu
+                ? 'Проверьте правило шаг за шагом и попробуйте выполнить похожее задание.'
+                : 'Mavzuni to‘liq o‘zlashtirish uchun qoidani qadamma-qadam tekshirib chiqing.'),
+        suggestedAction: isRu
+            ? 'Давайте закрепим этот навык на коротком дополнительном упражнении.'
+            : 'Keling, ushbu ko‘nikmani mustahkamlash mashqi bilan tekshiramiz.',
+        isDeterministicFallback: true,
+      );
+    }
+
     if (isRu) {
       return AIExplanationResponse(
         tutorName: 'Yo‘lchi AI',
@@ -462,7 +527,7 @@ class DemoAITutorService implements IAITutorService {
       final rawTopicTitle =
           lessonCtx?.localizedTitle(lang) ??
           request.topic ??
-          skill?.name ??
+          skill?.localizedName(lang) ??
           (isRu ? 'Английский язык' : 'Ingliz tili');
       final topicTitle = _containsForbiddenAnswer(rawTopicTitle, forbidden)
           ? (isRu ? 'Английский язык' : 'Ingliz tili')
@@ -555,14 +620,20 @@ class DemoAITutorService implements IAITutorService {
       );
     }
 
-    final topic = request.topic ?? (isRu ? 'эта тема' : 'bu mavzu');
+    final skillObj = findSkillById(request.questionSkillId ?? request.skillId);
+    final topic =
+        request.topic ??
+        skillObj?.localizedName(lang) ??
+        (isRu ? 'эта тема' : 'bu mavzu');
+    final stemCoaching = _skillCoachingNotes[request.questionSkillId ?? request.skillId];
+    final coachingHint = isRu ? stemCoaching?.ru : stemCoaching?.uz;
     final answer = spoilerRequested
         ? (isRu
-              ? 'Я не могу сразу назвать готовый ответ. Давайте разберём вопрос по шагам (шаг за шагом) по теме «$topic»: сначала вспомните основное правило.'
-              : 'To‘g‘ri javobni to‘g‘ridan-to‘g‘ri ayta olmayman, lekin $topic bo‘yicha qadam-baqadam tekshirib chiqamiz: avval asosiy qoidani eslang.')
+              ? 'Я не могу сразу назвать готовый ответ. Давайте разберём вопрос по шагам по теме «$topic»: ${coachingHint ?? 'сначала вспомните основное правило.'}'
+              : 'To‘g‘ri javobni to‘g‘ridan-to‘g‘ri ayta olmayman, lekin $topic bo‘yicha qadam-baqadam tekshirib chiqamiz: ${coachingHint ?? 'avval asosiy qoidani eslang.'}')
         : (isRu
-              ? 'Отличный вопрос по теме «$topic»! Давайте разберём вопрос по шагам (шаг за шагом): сначала вспомним основное правило, а затем применим его на простом примере.'
-              : '$topic bo‘yicha savolingiz juda yaxshi! Keling, birgalikda qadam-baqadam ko‘rib chiqamiz: avval asosiy qoidani eslaysizmi? Uni birgalikda misolda qo‘llab ko‘ramiz.');
+              ? 'Отличный вопрос по теме «$topic»! Давайте разберём вопрос шаг за шагом: ${coachingHint ?? 'сначала вспомним основное правило, а затем применим его на простом примере.'}'
+              : '$topic bo‘yicha savolingiz juda yaxshi! Keling, birgalikda qadam-baqadam ko‘rib chiqamiz: ${coachingHint ?? 'avval asosiy qoidani eslaysizmi? Uni birgalikda misolda qo‘llab ko‘ramiz.'}');
     return AskTutorResponse(
       tutorName: 'Yo‘lchi AI',
       answer: answer,

@@ -22,24 +22,50 @@ function stableHash(value) {
   return hash >>> 0;
 }
 
-function permuteOptions(id, options, correctIndex) {
+function permuteOptions(id, options, correctIndex, optionsRu) {
+  const hasRu = Array.isArray(optionsRu) && optionsRu.length === (options ?? []).length;
   if (UNPERMUTED_IDS.has(id)) {
-    return { options: [...options], correctIndex };
+    return {
+      options: [...options],
+      ...(hasRu ? { optionsRu: [...optionsRu] } : {}),
+      correctIndex,
+    };
   }
   if (!Array.isArray(options) || options.length < 2) {
-    return { options: [...(options ?? [])], correctIndex };
+    return {
+      options: [...(options ?? [])],
+      ...(hasRu ? { optionsRu: [...optionsRu] } : {}),
+      correctIndex,
+    };
   }
   if (typeof correctIndex !== 'number' || correctIndex < 0 || correctIndex >= options.length) {
-    return { options: [...options], correctIndex };
+    return {
+      options: [...options],
+      ...(hasRu ? { optionsRu: [...optionsRu] } : {}),
+      correctIndex,
+    };
   }
   const n = options.length;
   const targetIndex = stableHash(id) % n;
   if (targetIndex === correctIndex) {
-    return { options: [...options], correctIndex };
+    return {
+      options: [...options],
+      ...(hasRu ? { optionsRu: [...optionsRu] } : {}),
+      correctIndex,
+    };
   }
   const remaining = options.filter((_, idx) => idx !== correctIndex);
   remaining.splice(targetIndex, 0, options[correctIndex]);
-  return { options: remaining, correctIndex: targetIndex };
+  let remainingRu;
+  if (hasRu) {
+    remainingRu = optionsRu.filter((_, idx) => idx !== correctIndex);
+    remainingRu.splice(targetIndex, 0, optionsRu[correctIndex]);
+  }
+  return {
+    options: remaining,
+    ...(remainingRu ? { optionsRu: remainingRu } : {}),
+    correctIndex: targetIndex,
+  };
 }
 
 // 1. Verify canonical JSON files exist for all 4 subjects
@@ -238,19 +264,31 @@ if (errors.length === 0) {
     }
   }
 
-  // 5b. Verify W2-B1/W2-B2/W2-B3 SQL migrations match FNV-1a-permuted Canonical JSONs 1:1 (51 lessons)
-  const w2b1Sql = fs.readFileSync(
-    path.join(rootDir, 'supabase/migrations/20261130000100_w2_b1_curriculum_sync_and_english_integrity.sql'),
-    'utf8',
-  );
-  const w2b2Sql = fs.readFileSync(
-    path.join(rootDir, 'supabase/migrations/20261201000100_w2_b2_math_graph_spoilers_pilot_and_placement_parity.sql'),
-    'utf8',
-  );
-  const w2b3Sql = fs.readFileSync(
-    path.join(rootDir, 'supabase/migrations/20261202000100_w2_b3_it_logic_rendering_and_content.sql'),
-    'utf8',
-  );
+  // 5b. Verify W2-B4 SQL migration (#36) matches FNV-1a-permuted Canonical JSONs 1:1 (52 lessons)
+  const w2b1Sql = fs
+    .readFileSync(
+      path.join(rootDir, 'supabase/migrations/20261130000100_w2_b1_curriculum_sync_and_english_integrity.sql'),
+      'utf8',
+    )
+    .replace(/\r\n/g, '\n');
+  const w2b2Sql = fs
+    .readFileSync(
+      path.join(rootDir, 'supabase/migrations/20261201000100_w2_b2_math_graph_spoilers_pilot_and_placement_parity.sql'),
+      'utf8',
+    )
+    .replace(/\r\n/g, '\n');
+  const w2b3Sql = fs
+    .readFileSync(
+      path.join(rootDir, 'supabase/migrations/20261202000100_w2_b3_it_logic_rendering_and_content.sql'),
+      'utf8',
+    )
+    .replace(/\r\n/g, '\n');
+  const w2b4Sql = fs
+    .readFileSync(
+      path.join(rootDir, 'supabase/migrations/20261203000100_w2_b4_ru_localization_cc_by_and_content.sql'),
+      'utf8',
+    )
+    .replace(/\r\n/g, '\n');
   const mathBridgeIds = new Set([
     'lesson_math_prealgebra_bridge',
     'lesson_math_equations_bridge',
@@ -272,33 +310,45 @@ if (errors.length === 0) {
   ];
   check(sqlCanonicalLessons.length === 52, `Expected 52 SQL-synced canonical lessons, got ${sqlCanonicalLessons.length}`);
   for (const lesson of sqlCanonicalLessons) {
-    const targetSql = w2b3SyncedLessons.has(lesson.id) ? w2b3Sql : w2b1Sql;
+    const priorSql = w2b3SyncedLessons.has(lesson.id) ? w2b3Sql : w2b1Sql;
     const permutedSteps = (lesson.steps ?? []).map((s) => {
       if (!s.interactiveQuestion) return s;
       const q = s.interactiveQuestion;
-      const perm = permuteOptions(q.id, q.options, q.correctIndex);
+      const perm = permuteOptions(q.id, q.options, q.correctIndex, q.optionsRu);
       return Array.isArray(q.options) && q.options.length >= 2 && typeof q.correctIndex === 'number'
-        ? { ...s, interactiveQuestion: { ...q, options: perm.options, correctIndex: perm.correctIndex } }
+        ? {
+            ...s,
+            interactiveQuestion: {
+              ...q,
+              options: perm.options,
+              ...(perm.optionsRu ? { optionsRu: perm.optionsRu } : {}),
+              correctIndex: perm.correctIndex,
+            },
+          }
         : s;
     });
     const reinf = lesson.reinforcementExercise;
     const permReinf =
       reinf && Array.isArray(reinf.options) && reinf.options.length >= 2 && typeof reinf.correctIndex === 'number'
-        ? { ...reinf, ...permuteOptions(reinf.id, reinf.options, reinf.correctIndex) }
+        ? { ...reinf, ...permuteOptions(reinf.id, reinf.options, reinf.correctIndex, reinf.optionsRu) }
         : reinf;
-    const expectedStepsSql = `'${JSON.stringify(permutedSteps).replace(/'/g, "''")}'::jsonb`;
-    const expectedReinfSql = `'${JSON.stringify(permReinf).replace(/'/g, "''")}'::jsonb`;
+    const expectedStepsLit = `'${JSON.stringify(permutedSteps).replace(/'/g, "''")}'`;
+    const expectedReinfLit = `'${JSON.stringify(permReinf).replace(/'/g, "''")}'`;
     check(
-      targetSql.includes(`('${lesson.id}', '${lesson.courseId}', '${lesson.skillId}'`),
-      `SQL migration missing lesson row '${lesson.id}'`,
+      priorSql.includes(`('${lesson.id}', '${lesson.courseId}', '${lesson.skillId}'`),
+      `Prior SQL migration missing lesson row '${lesson.id}'`,
     );
     check(
-      targetSql.includes(expectedStepsSql),
-      `SQL migration steps JSONB drift from FNV-1a-permuted canonical JSON on '${lesson.id}'`,
+      w2b4Sql.includes(`'${lesson.id}',`),
+      `W2-B4 SQL migration missing lesson row '${lesson.id}'`,
     );
     check(
-      targetSql.includes(expectedReinfSql),
-      `SQL migration reinforcement_exercise JSONB drift from FNV-1a-permuted canonical JSON on '${lesson.id}'`,
+      w2b4Sql.includes(expectedStepsLit),
+      `W2-B4 SQL migration steps JSONB drift from FNV-1a-permuted canonical JSON on '${lesson.id}'`,
+    );
+    check(
+      w2b4Sql.includes(expectedReinfLit),
+      `W2-B4 SQL migration reinforcement_exercise JSONB drift from FNV-1a-permuted canonical JSON on '${lesson.id}'`,
     );
   }
 
@@ -458,6 +508,74 @@ if (errors.length === 0) {
       }
     }
   }
+
+  // 10. W2-B4 Russian Localization, Distractor Feedback & CC BY Attribution Gates
+  for (const [docName, doc, isStem] of [
+    ['engA1', engA1, false],
+    ['engA2', engA2, false],
+    ['engB1', engB1, false],
+    ['math', mathDoc, true],
+    ['it', itDoc, true],
+    ['logic', logicDoc, true],
+  ]) {
+    for (const lesson of doc.lessons ?? []) {
+      check(Boolean(lesson.titleRu && lesson.titleRu.trim()), `${docName}/${lesson.id} missing titleRu`);
+      check(Boolean(lesson.summaryRu && lesson.summaryRu.trim()), `${docName}/${lesson.id} missing summaryRu`);
+      for (const step of lesson.steps ?? []) {
+        check(Boolean(step.titleRu && step.titleRu.trim()), `${docName}/${lesson.id}.${step.id} missing titleRu`);
+        check(Boolean(step.contentRu && step.contentRu.trim()), `${docName}/${lesson.id}.${step.id} missing contentRu`);
+      }
+      const lQs = [
+        ...(lesson.steps ?? []).map((s) => s.interactiveQuestion).filter(Boolean),
+        lesson.reinforcementExercise,
+        lesson.alternateExercise,
+      ].filter(Boolean);
+      for (const q of lQs) {
+        check(Boolean(q.textRu && q.textRu.trim()), `${docName}/${lesson.id}/${q.id} missing textRu`);
+        check(Boolean(q.explanationRu && q.explanationRu.trim()), `${docName}/${lesson.id}/${q.id} missing explanationRu`);
+        if (isStem && Array.isArray(q.options) && q.options.length >= 2) {
+          const fb = q.mistakeFeedbackByOption ?? {};
+          for (let i = 0; i < q.options.length; i += 1) {
+            if (i === q.correctIndex) continue;
+            const optText = q.options[i];
+            const entry = fb[optText];
+            check(
+              Boolean(entry && entry.uz && entry.uz.trim() && entry.ru && entry.ru.trim()),
+              `STEM ${docName}/${lesson.id}/${q.id} distractor "${optText}" missing bilingual uz/ru mistakeFeedbackByOption`,
+            );
+          }
+        }
+      }
+    }
+  }
+
+  const mathSourcesPath = path.join(rootDir, 'content/math-pilot/sources.json');
+  check(fs.existsSync(mathSourcesPath), 'Missing content/math-pilot/sources.json attribution registry');
+  if (fs.existsSync(mathSourcesPath)) {
+    const attributions = JSON.parse(fs.readFileSync(mathSourcesPath, 'utf8'));
+    check(
+      Array.isArray(attributions) && attributions.length >= 2,
+      `Expected >= 2 CC BY source records in sources.json, got ${Array.isArray(attributions) ? attributions.length : 'non-array'}`,
+    );
+    for (const item of Array.isArray(attributions) ? attributions : []) {
+      check(
+        Boolean(item.id && item.title && item.author && item.originalUrl && item.license && item.licenseRu && item.modificationNoticeUz && item.modificationNoticeRu),
+        `CC BY attribution record ${item.id ?? '(unknown)'} is missing required provenance/adaptation fields`,
+      );
+      if (item.license === 'CC BY 4.0') {
+        check(Boolean(item.licenseUrl), `CC BY 4.0 record ${item.id} must include licenseUrl`);
+      }
+      check(
+        Array.isArray(item.lessonIds) && item.lessonIds.length > 0,
+        `CC BY attribution record ${item.id} must map to lessonIds`,
+      );
+    }
+  }
+
+  check(
+    seedSql.includes('title_ru') && seedSql.includes('name_ru') && seedSql.includes('options_ru'),
+    'supabase/seed/seed.sql missing W2-B4 RU columns',
+  );
 }
 
 if (errors.length > 0) {

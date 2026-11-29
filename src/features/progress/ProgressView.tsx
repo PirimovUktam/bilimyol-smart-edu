@@ -4,6 +4,9 @@ import { ArrowRight, BookOpenCheck, ChartNoAxesCombined, CheckCircle2, Clock, Fl
 import { useCourseStore } from '@/app/store/useCourseStore';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
+import { getLocalizedCourseTitle } from '@/domain/entities/Course';
+import { getLocalizedNodeTitle } from '@/domain/entities/LearningPathNode';
+import { getLocalizedSkillName } from '@/domain/entities/Skill';
 import { AdaptiveCycleEngine } from '@/domain/personalization/AdaptiveCycleEngine';
 import { usesMathMastery } from '@/domain/personalization/learningStart';
 import { SkillScoringEngine } from '@/domain/personalization/SkillScoringEngine';
@@ -24,7 +27,7 @@ interface ProgressViewProps {
 }
 
 export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeMap }: ProgressViewProps) {
-  const { t } = useTranslation();
+  const { t, language } = useTranslation();
   const activeCourse = useCourseStore((state) => state.activeCourse);
   const courses = useCourseStore((state) => state.courses);
   const skills = useCourseStore((state) => state.activeCourseSkills);
@@ -65,13 +68,14 @@ export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeM
     skills,
     skillScores: scores,
     roadmap: path,
+    locale: language,
   });
   const completed = new Set(profile?.completedLessonIds);
   const evaluated = (mathPilot ? path?.nodes.flatMap((node) =>
     node.mastery?.answered && !node.isOptional ? [{
-      id: node.id, name: node.title, score: Math.round(100 * node.mastery.correct / node.mastery.answered),
+      id: node.id, name: getLocalizedNodeTitle(node, language), score: Math.round(100 * node.mastery.correct / node.mastery.answered),
     }] : []) ?? [] : skills.flatMap((skill) =>
-    scores[skill.id] ? [{ ...skill, score: scores[skill.id].score }] : [])).sort((a, b) => b.score - a.score);
+    scores[skill.id] ? [{ ...skill, name: getLocalizedSkillName(skill, language), score: scores[skill.id].score }] : [])).sort((a, b) => b.score - a.score);
   const achievements = [
     { title: t('progress.firstStep'), description: t('progress.firstLesson'), earned: completed.size >= 1 },
     { title: t('progress.regular'), description: t('progress.sevenDays'), earned: (profile?.streakDays ?? 0) >= 7 },
@@ -295,7 +299,7 @@ export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeM
                 return (
                   <li key={course.id} className="space-y-2.5 rounded-2xl border border-hairline bg-canvas/70 p-4">
                     <div className="flex flex-wrap justify-between gap-2 text-sm">
-                      <strong className="heading font-extrabold">{course.title}</strong>
+                      <strong className="heading font-extrabold">{getLocalizedCourseTitle(course, language)}</strong>
                       {course.lessons.length > 0 && (
                         <Badge variant="indigo" size="sm">
                           {lessonCount} / {course.lessons.length}{t('courses.lesson')}</Badge>

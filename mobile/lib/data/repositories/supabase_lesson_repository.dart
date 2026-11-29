@@ -152,8 +152,11 @@ class SupabaseLessonRepository implements ILessonRepository {
       textRu: raw['textRu'] as String? ?? raw['text_ru'] as String?,
       contextSnippet: raw['context_snippet'] as String? ??
           raw['contextSnippet'] as String?,
+      contextSnippetRu: raw['context_snippet_ru'] as String? ??
+          raw['contextSnippetRu'] as String?,
       mode: mode,
       options: _strings(raw['options']),
+      optionsRu: _strings(raw['options_ru'] ?? raw['optionsRu']),
       // Safe views intentionally omit all answer-key fields.
       correctIndex: -1,
       acceptedAnswers: _strings(
@@ -166,6 +169,9 @@ class SupabaseLessonRepository implements ILessonRepository {
           raw['sentence_with_error'] as String?,
       dialogueContext: _strings(
         raw['dialogueContext'] ?? raw['dialogue_context'],
+      ),
+      dialogueContextRu: _strings(
+        raw['dialogueContextRu'] ?? raw['dialogue_context_ru'],
       ),
       matchPairs: _matchPairs(raw['matchPairs'] ?? raw['match_pairs']),
       orderedTokens: _strings(raw['orderedTokens'] ?? raw['ordered_tokens']),
@@ -228,6 +234,8 @@ class SupabaseLessonRepository implements ILessonRepository {
     return LessonFormulaData(
       latex: _string(raw['latex'] ?? raw['formula']),
       description: _string(raw['description']),
+      descriptionRu:
+          raw['descriptionRu'] as String? ?? raw['description_ru'] as String?,
       variables: variables is List
           ? variables
               .whereType<Map>()

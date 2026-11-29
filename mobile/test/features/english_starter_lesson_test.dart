@@ -470,7 +470,7 @@ void main() {
 
       fakeController.emitPosition(const Duration(seconds: 3));
       await tester.pump();
-      expect(find.text('0:03 / 0:05'), findsOneWidget);
+      expect(find.text('0:03 / 0:04'), findsOneWidget);
 
       final pauseBtn = find.byIcon(Icons.pause_rounded);
       await tester.ensureVisible(pauseBtn);
@@ -562,7 +562,7 @@ void main() {
       // Reveal first card -> re-queue with "Yana mashq qilaman"
       await tester.tap(find.text('Javobni ko‘rish'));
       await tester.pumpAndSettle();
-      expect(find.text('/wɒts jɔːr neɪm/'), findsOneWidget);
+      expect(find.text('/wɒts jɔː neɪm/'), findsOneWidget);
       expect(
         find.text('Ismingiz nima?'),
         findsOneWidget,
@@ -920,7 +920,7 @@ void main() {
       expect(find.text("What's your name?"), findsOneWidget);
       await tester.tap(find.text('Javobni ko‘rish'));
       await tester.pumpAndSettle();
-      expect(find.text('/wɒts jɔːr neɪm/'), findsOneWidget);
+      expect(find.text('/wɒts jɔː neɪm/'), findsOneWidget);
 
       final container1 = ProviderScope.containerOf(
         tester.element(find.byType(InteractiveLessonScreen)),
@@ -1121,7 +1121,7 @@ void main() {
       expect(listMedia!.isApproved, isTrue);
       expect(listMedia.language, LessonMediaLanguage.en);
       expect(listMedia.source, '/lesson-media/english/a1-listening-lecture-time.wav');
-      expect(listMedia.durationSeconds, closeTo(5.546, 0.01));
+      expect(listMedia.durationSeconds, closeTo(5.813, 0.01));
       expect(listMedia.transcript, contains('in the afternoon'));
 
       expect(usesMathMastery('course_eng_01'), isFalse);

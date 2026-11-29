@@ -7,6 +7,7 @@ import type {
 import type { Lesson, LessonFlashcard } from '@/domain/entities/Lesson';
 import type { Question } from '@/domain/entities/Question';
 import { getLocalizedMistakeFeedback, getLocalizedQuestionExplanation } from '@/domain/entities/Question';
+import { getLocalizedSkillName } from '@/domain/entities/Skill';
 interface EnglishDemoData {
   ENGLISH_ALL_LESSONS: typeof import('./english').ENGLISH_ALL_LESSONS;
   ENGLISH_ALL_LESSONS_LIST: typeof import('./english').ENGLISH_ALL_LESSONS_LIST;
@@ -42,45 +43,150 @@ export interface AIDemoFeedback {
   courseId: string;
   questionId: string;
   misconceptionTitle: string;
+  misconceptionTitleRu: string;
   explanation: string;
+  explanationRu: string;
   remediationStep: string;
+  remediationStepRu: string;
   suggestedAction: string;
+  suggestedActionRu: string;
 }
 
 export const DEMO_AI_RESPONSES: Record<string, AIDemoFeedback> = {
-  // Math Lesson Mistake: Chosen '8' instead of '11'
-  q_math_lesson_interactive: {
+  q_math_func_01_step: {
     courseId: 'course_math_01',
-    questionId: 'q_math_lesson_interactive',
-    misconceptionTitle: 'Ozod son (+3) unutilgan',
+    questionId: 'q_math_func_01_step',
+    misconceptionTitle: 'Ozod son (+3) hisobga olinmagan',
+    misconceptionTitleRu: 'Не учтён свободный член (+3)',
     explanation:
-      'Siz bu misolda 2 × 4 ni to‘g‘ri hisoblagansiz, lekin formuladagi +3 ozod hadini hisobga olmadingiz. To‘g‘ri natija 11 bo‘ladi.',
-    remediationStep: 'Chiziqli funksiyada f(x) = ax + b tartibida har doim avval ko‘paytirish, so‘ng qo‘shish bajariladi.',
-    suggestedAction: 'Keling, shu qadamni bitta qisqa mustahkamlash mashqi bilan mustahkamlaymiz.',
+      'Siz 2 × 4 ni to‘g‘ri hisoblagansiz, lekin formuladagi +3 ozod hadini qo‘shishni unutdingiz. To‘g‘ri natija 11 bo‘ladi.',
+    explanationRu:
+      'Вы правильно вычислили 2 × 4, но забыли прибавить свободный член +3 из формулы. Верный ответ — 11.',
+    remediationStep: 'f(x) = ax + b ko‘rinishida avval ko‘paytirish, so‘ng qo‘shish bajariladi: f(4) = 2·4 + 3 = 11.',
+    remediationStepRu:
+      'В функции вида f(x) = ax + b сначала выполняется умножение, затем сложение: f(4) = 2·4 + 3 = 11.',
+    suggestedAction: 'Keling, shu qadamni qisqa mustahkamlash mashqi bilan mustahkamlaymiz.',
+    suggestedActionRu: 'Давайте закрепим этот шаг на коротком дополнительном упражнении.',
   },
   q_math_func_01_lesson: {
     courseId: 'course_math_01',
     questionId: 'q_math_func_01_lesson',
     misconceptionTitle: 'Ozod son (+3) hisobga olinmagan',
+    misconceptionTitleRu: 'Не учтён свободный член (+3)',
     explanation:
       'Siz 2 × 4 ni to‘g‘ri hisoblagansiz, lekin formuladagi +3 ozod hadini qo‘shishni unutdingiz. To‘g‘ri natija 11 bo‘ladi.',
+    explanationRu:
+      'Вы правильно вычислили 2 × 4, но забыли прибавить свободный член +3 из формулы. Верный ответ — 11.',
     remediationStep: 'f(x) = ax + b ko‘rinishida avval ko‘paytirish, so‘ng qo‘shish bajariladi: f(4) = 2·4 + 3 = 11.',
+    remediationStepRu:
+      'В функции вида f(x) = ax + b сначала выполняется умножение, затем сложение: f(4) = 2·4 + 3 = 11.',
     suggestedAction: 'Keling, shu qadamni qisqa mustahkamlash mashqi bilan mustahkamlaymiz.',
+    suggestedActionRu: 'Давайте закрепим этот шаг на коротком дополнительном упражнении.',
   },
-
-  // English Lesson Mistake: Chosen '04:00' instead of '03:45'
-  q_eng_lesson_interactive: {
+  q_eng_listening_01_step: {
     courseId: 'course_eng_01',
-    questionId: 'q_eng_lesson_interactive',
-    misconceptionTitle: 'Vaqt inkor iborasi e’tibordan chetda qolgan',
+    questionId: 'q_eng_listening_01_step',
+    misconceptionTitle: 'Vaqt iborasi noto‘g‘ri talqin qilindi',
+    misconceptionTitleRu: 'Выражение времени понято неверно',
     explanation:
-      'Siz asosiy "four" so‘zini to‘g‘ri eshitdingiz, ammo "quarter to four" (to‘rtga 15 daqiqa qoldi) va "not at four o\'clock" degan inkor iborasini noto‘g‘ri talqin qildingiz.',
-    remediationStep: '"quarter to [hour]" har doim aytilgan soatdan 15 daqiqa oldingi vaqtni bildiradi.',
-    suggestedAction: 'Keling, yana bitta qisqa mustahkamlash mashqini bajaramiz.',
+      '"Quarter past three" — soat uchdan 15 daqiqa o‘tganini bildiradi, ya’ni 15:15. "In the afternoon" esa kunduzgi vaqtni anglatadi.',
+    explanationRu:
+      '«Quarter past three» означает 15 минут после трёх, то есть 15:15. Фраза «in the afternoon» уточняет дневное время.',
+    remediationStep: '"quarter past [hour]" = soatdan +15 daqiqa; "quarter to [hour]" = keyingi soatga 15 daqiqa qolgan.',
+    remediationStepRu:
+      '«quarter past [час]» = +15 минут к часу; «quarter to [час]» = без 15 минут следующий час.',
+    suggestedAction: 'Keling, vaqt iboralarini bitta qisqa mashqda mustahkamlaymiz.',
+    suggestedActionRu: 'Давайте закрепим выражения времени в одном коротком упражнении.',
+  },
+  q_eng_listening_01: {
+    courseId: 'course_eng_01',
+    questionId: 'q_eng_listening_01',
+    misconceptionTitle: 'Vaqt iborasi noto‘g‘ri talqin qilindi',
+    misconceptionTitleRu: 'Выражение времени понято неверно',
+    explanation:
+      '"Quarter past three" — soat uchdan 15 daqiqa o‘tganini bildiradi, ya’ni 15:15. "In the afternoon" dalili tufayli bu tonggi 03:15 emas, kunduzgi 15:15.',
+    explanationRu:
+      '«Quarter past three» означает 15 минут после трёх (15:15). Благодаря уточнению «in the afternoon» это 15:15 дня, а не 03:15 ночи.',
+    remediationStep: '"quarter past [hour]" = soatdan +15 daqiqa; "in the afternoon" = kunduzi (PM).',
+    remediationStepRu: '«quarter past [час]» = +15 минут к часу; «in the afternoon» = днём (PM).',
+    suggestedAction: 'Keling, vaqt iboralarini bitta qisqa mashqda mustahkamlaymiz.',
+    suggestedActionRu: 'Давайте закрепим выражения времени в одном коротком упражнении.',
+  },
+  q_it_py_01: {
+    courseId: 'course_it',
+    questionId: 'q_it_py_01',
+    misconceptionTitle: 'Python’da o‘zgaruvchi e’lon qilish sintaksisi',
+    misconceptionTitleRu: 'Синтаксис объявления переменной в Python',
+    explanation:
+      'Python dinamik tiplash tili bo‘lgani uchun o‘zgaruvchidan oldin `int`, `var` yoki `let` yozilmaydi — to‘g‘ridan-to‘g‘ri nom va qiymat beriladi.',
+    explanationRu:
+      'Python использует динамическую типизацию, поэтому перед переменной не пишутся ключевые слова `int`, `var` или `let` — значение присваивается напрямую.',
+    remediationStep: 'O‘zgaruvchiga qiymat berish tartibi: `nom = qiymat` (masalan, `score = 10`).',
+    remediationStepRu: 'Правильный шаблон присваивания в Python: `имя = значение` (например, `score = 10`).',
+    suggestedAction: 'Keling, Python’da o‘zgaruvchilarni e’lon qilish bo‘yicha qisqa mashq bajaramiz.',
+    suggestedActionRu: 'Давайте закрепим объявление переменных в Python на коротком упражнении.',
+  },
+  q_lesson_it_starter_quiz: {
+    courseId: 'course_it',
+    questionId: 'q_lesson_it_starter_quiz',
+    misconceptionTitle: 'print() funksiyasi va qo‘shtirnoq roli',
+    misconceptionTitleRu: 'Функция print() и роль кавычек в Python',
+    explanation:
+      '`print(...)` funksiyasi qo‘shtirnoq ichidagi matnni ekranga chiqaradi, ammo qo‘shtirnoq belgilarining o‘zi chiqishda ko‘rinmaydi va buyruq nomi ham chop etilmaydi.',
+    explanationRu:
+      'Функция `print(...)` выводит на экран текст, заключённый в кавычки, без самих кавычек и без имени команды `print`.',
+    remediationStep: 'Qo‘shtirnoq faqat matn chegarasini belgilaydi: `print("Matn")` -> `Matn`.',
+    remediationStepRu: 'Кавычки лишь обозначают границы строки в коде: `print("Текст")` выводит `Текст`.',
+    suggestedAction: 'Satr va sonlarni `print()` bilan chiqarish mashqini sinab ko‘ring.',
+    suggestedActionRu: 'Попробуйте выполнить короткое упражнение на вывод строк и чисел через `print()`.',
+  },
+  q_live_it_web_01_quiz: {
+    courseId: 'course_it',
+    questionId: 'q_live_it_web_01_quiz',
+    misconceptionTitle: 'HTML toq (void) elementlari va juft teglar',
+    misconceptionTitleRu: 'Одиночные (void) и парные теги в HTML',
+    explanation:
+      'HTML5’da `<img>`, `<br>`, `<hr>` va `<input>` toq (void) elementlardir — ularning ichiga matn yozilmagani uchun yopiluvchi tegi bo‘lmaydi.',
+    explanationRu:
+      'В HTML5 теги `<img>`, `<br>`, `<hr>` и `<input>` являются одиночными (void): у них нет вложенного содержимого, поэтому закрывающий тег не нужен.',
+    remediationStep: 'Rasm yoki kiritish maydoni atributlar (`src`, `alt`, `type`) orqali ishlaydi va yopiluvchi teg talab qilmaydi.',
+    remediationStepRu: 'Картинки и поля ввода настраиваются атрибутами (`src`, `alt`, `type`) и не требуют закрывающего тега.',
+    suggestedAction: 'Semantik HTML va void elementlar bo‘yicha mashqni takrorlang.',
+    suggestedActionRu: 'Закрепите отличие одиночных тегов от парных на следующем упражнении.',
+  },
+  q_live_logic_puzzles_01_quiz: {
+    courseId: 'course_logic',
+    questionId: 'q_live_logic_puzzles_01_quiz',
+    misconceptionTitle: 'Deduktiv xulosa va shartli bog‘lanish',
+    misconceptionTitleRu: 'Дедуктивный вывод и логическое следование',
+    explanation:
+      '«Agar A bo‘lsa, B bo‘ladi» qoidasi A rost bo‘lganda B albatta rost ekanini bildiradi, ammo teskari yo‘nalish (B dan A ga) har doim ham kafolatlanmaydi.',
+    explanationRu:
+      'Правило «если A, то B» гарантирует B при истинности A, но не позволяет автоматически выводить A из факта B.',
+    remediationStep: 'Avval qaysi hodisa shart (sabab), qaysi biri esa natija ekanini ajratib yozing.',
+    remediationStepRu: 'Сначала чётко разделите посылку (условие) и следствие, не путая прямую и обратную связь.',
+    suggestedAction: 'Deduksiya va mantiqiy jadvallar mashqida yana bir misol yechib ko‘ring.',
+    suggestedActionRu: 'Решите ещё одну задачу на дедуктивные выводы для закрепления правила.',
   },
 };
 
-const SKILL_COACHING_NOTES: Record<string, { uz: string; ru: string }> = {
+export const SKILL_COACHING_NOTES: Record<string, { uz: string; ru: string }> = {
+  skill_math_algebra: {
+    uz: 'Qisqa ko‘paytirish formulalarini qo‘llashda o‘rtadagi 2ab hadini va qavs oldidagi ishorani tekshiring.',
+    ru: 'При применении формул сокращённого умножения проверяйте удвоенное произведение 2ab и знаки перед скобками.',
+  },
+  skill_math_equations: {
+    uz: 'Tenglamaning bir tomonidan ikkinchisiga had o‘tkazilganda ishorasi qarama-qarshisiga o‘zgarishini tekshiring.',
+    ru: 'При переносе слагаемых через знак равенства меняйте знак на противоположный и проверяйте корень подстановкой.',
+  },
+  skill_math_functions: {
+    uz: 'f(x) = kx + b ko‘rinishida avval argumentni k ga ko‘paytiring, so‘ng b ozod hadini qo‘shing.',
+    ru: 'В линейной функции f(x) = kx + b сначала подставьте аргумент x и умножьте на k, затем прибавьте b.',
+  },
+  skill_math_graphs: {
+    uz: 'Oy o‘qi bilan kesishishda x = 0, Ox o‘qi bilan kesishishda esa y = 0 qiymatini qo‘yib tekshiring.',
+    ru: 'Для пересечения с осью Oy подставляйте x = 0, а для пересечения с осью Ox — приравнивайте y = 0.',
+  },
   skill_eng_vocab: {
     uz: 'Yangi so‘zlarni kontekstli gap va talaffuz (IPA) bilan bog‘lab eslab qoling.',
     ru: 'Запоминайте новые слова в контексте предложения и вместе с произношением (IPA).',
@@ -96,6 +202,22 @@ const SKILL_COACHING_NOTES: Record<string, { uz: string; ru: string }> = {
   skill_eng_reading: {
     uz: 'Matndagi kalit dalilni topib, javob variantini aynan o‘sha jumla bilan solishtiring.',
     ru: 'Найдите ключевое подтверждение в тексте и сверьте вариант ответа именно с ним.',
+  },
+  skill_it_python: {
+    uz: 'Python’da satrlar qo‘shtirnoq ichida yoziladi, `range(n)` esa 0 dan n−1 gacha sonlarni beradi.',
+    ru: 'В Python строки заключаются в кавычки, отступы задают блоки, а `range(n)` перебирает числа от 0 до n−1.',
+  },
+  skill_it_web: {
+    uz: 'HTML semantik tuzilma va void (`<img>`, `<input>`) teglarni, CSS esa `color`, `margin` va `padding` xossalarini boshqaradi.',
+    ru: 'HTML задаёт структуру (включая одиночные void-теги `<img>`, `<input>` без закрывающего тега), а CSS отвечает за `color`, `margin` и `padding`.',
+  },
+  skill_logic_puzzles: {
+    uz: 'Shart va natijani alohida ajrating; istisno jadvali yordamida mos kelmaydigan juftliklarni chiqarib tashlang.',
+    ru: 'Разделите условие и следствие; используйте таблицу исключений, чтобы отсеять несовместимые пары.',
+  },
+  skill_logic_patterns: {
+    uz: 'Ketma-ketlikda qo‘shni hadlar orasidagi ayirma, nisbat yoki ikkinchi tartibli farqni tekshiring.',
+    ru: 'Сравните соседние элементы ряда: проверьте постоянную разность, умножение или разности второго порядка.',
   },
 };
 
@@ -391,10 +513,11 @@ export async function buildEnglishMistakeExplanation(
   }
 
   const cefrPrefix = lesson?.cefrLevel ? `[${lesson.cefrLevel}] ` : '';
+  const localizedSkill = skill ? getLocalizedSkillName(skill, lang) : '';
   const title =
     lang === 'ru'
-      ? `${cefrPrefix}${skill?.name ?? 'English'}: разбор ошибки`
-      : `${cefrPrefix}${skill?.name ?? 'Ingliz tili'}: xato tahlili`;
+      ? `${cefrPrefix}${localizedSkill || 'Английский язык'}: разбор ошибки`
+      : `${cefrPrefix}${localizedSkill || 'Ingliz tili'}: xato tahlili`;
 
   const rawRemediationStep =
     [canDo, ruleCue].filter(Boolean).join(' — ') ||
@@ -497,9 +620,10 @@ export async function buildEnglishTutorReply(request: AskTutorRequest): Promise<
   const asksExample = /misol|example|пример/i.test(msgLower);
   const asksHello = /\bhello\b|\bhi\b|salom|привет/i.test(msgLower);
 
+  const localizedSkill = skill ? getLocalizedSkillName(skill, lang) : '';
   const parts: string[] = [];
   if (lang === 'ru') {
-    parts.push(`Давайте разберём вопрос по шагам (${cefrTag} · ${lessonTitle}${skill ? ` · ${skill.name}` : ''}).`);
+    parts.push(`Давайте разберём вопрос по шагам (${cefrTag} · ${lessonTitle}${localizedSkill ? ` · ${localizedSkill}` : ''}).`);
     if (canDo) parts.push(`Цель урока: ${canDo}`);
     if (ruleCue) parts.push(`Ключевое правило: ${ruleCue}`);
     if (asksHello) {
@@ -516,7 +640,7 @@ export async function buildEnglishTutorReply(request: AskTutorRequest): Promise<
       parts.push(`Обратите внимание на прошлую сложность: ${request.recentMistakes[0]}.`);
     }
   } else {
-    parts.push(`Keling, «${lessonTitle}» (${cefrTag}${skill ? ` · ${skill.name}` : ''}) mavzusini qadam-baqadam ko‘rib chiqamiz.`);
+    parts.push(`Keling, «${lessonTitle}» (${cefrTag}${localizedSkill ? ` · ${localizedSkill}` : ''}) mavzusini qadam-baqadam ko‘rib chiqamiz.`);
     if (canDo) parts.push(`Dars maqsadi: ${canDo}`);
     if (ruleCue) parts.push(`Asosiy qoida: ${ruleCue}`);
     if (asksHello) {
@@ -540,4 +664,93 @@ export async function buildEnglishTutorReply(request: AskTutorRequest): Promise<
     isAiGenerated: false,
     isDeterministicFallback: true,
   };
+}
+
+export interface DemoTutorReplyContext {
+  courseId?: string;
+  skillId?: string;
+  questionSkillId?: string;
+  questionId?: string;
+  lessonId?: string;
+  topic?: string;
+  language?: 'uz' | 'ru';
+  learnerScore?: number;
+  recentMistakes?: string[];
+}
+
+export function buildDemoTutorReply(
+  message: string,
+  ctx: DemoTutorReplyContext = {},
+): string {
+  const lang: 'uz' | 'ru' = ctx.language === 'ru' ? 'ru' : 'uz';
+  const skillId = ctx.questionSkillId || ctx.skillId;
+  const matchedFeedback = ctx.questionId ? DEMO_AI_RESPONSES[ctx.questionId] : undefined;
+  const skillCue = skillId ? SKILL_COACHING_NOTES[skillId]?.[lang] : undefined;
+  const spoilerRequested = isAnswerRevealRequest(message);
+
+  const courseLabels: Record<string, { uz: string; ru: string }> = {
+    course_math_01: { uz: 'Matematika', ru: 'Математика' },
+    course_eng_01: { uz: 'Ingliz tili', ru: 'Английский язык' },
+    course_it: { uz: 'IT va dasturlash', ru: 'IT и программирование' },
+    course_logic: { uz: 'Mantiq', ru: 'Логика' },
+  };
+  const courseLabel = ctx.courseId ? courseLabels[ctx.courseId]?.[lang] : undefined;
+  const topicLabel = ctx.topic || courseLabel || (lang === 'ru' ? 'эта тема' : 'bu mavzu');
+
+  const isHtmlImgTopic =
+    skillId === 'skill_it_web' && /img|void|teg|tag|тег|закрыва/i.test(message);
+
+  if (spoilerRequested) {
+    const hint =
+      skillCue ||
+      (lang === 'ru'
+        ? 'Вспомните базовое правило темы и проверьте каждый вариант по условию.'
+        : 'Avval asosiy qoidani eslab, har bir variantni shart bo‘yicha tekshiring.');
+    return lang === 'ru'
+      ? `Готовый ответ я не подсказываю, чтобы вы закрепили навык самостоятельно. По теме «${topicLabel}»: ${hint}`
+      : `Tayyor javobni bermayman — keling, «${topicLabel}» bo‘yicha qadam-baqadam topamiz: ${hint}`;
+  }
+
+  const parts: string[] = [];
+  if (lang === 'ru') {
+    parts.push(`Давайте разберём вопрос по шагам по теме «${topicLabel}».`);
+    if (isHtmlImgTopic) {
+      parts.push(
+        'Тег `<img>` относится к одиночным (void) элементам HTML: он не оборачивает внутренний текст, а получает путь и описание через атрибуты `src` и `alt`, поэтому закрывающий тег не требуется.',
+      );
+    } else if (skillCue) {
+      parts.push(skillCue);
+    } else if (matchedFeedback) {
+      parts.push(matchedFeedback.remediationStepRu);
+    } else {
+      parts.push('Выделите главное правило или ключевые данные в условии и проверьте их на простом примере.');
+    }
+    if (typeof ctx.learnerScore === 'number' && ctx.learnerScore < 70) {
+      parts.push(`Текущий уровень по навыку: ${ctx.learnerScore}% — короткая практика поможет поднять результат выше 70%.`);
+    }
+    if (ctx.recentMistakes?.length) {
+      parts.push(`Учтите недавнюю ошибку: ${ctx.recentMistakes[0]}.`);
+    }
+  } else {
+    parts.push(`Keling, «${topicLabel}» mavzusini qadam-baqadam ko‘rib chiqamiz.`);
+    if (isHtmlImgTopic) {
+      parts.push(
+        '`<img>` tegi HTML’da toq (void) element hisoblanadi: u ichida matn saqlamaydi, rasm manzili va izohi `src` hamda `alt` atributlari orqali beriladi, shu sababli yopiluvchi tegi bo‘lmaydi.',
+      );
+    } else if (skillCue) {
+      parts.push(skillCue);
+    } else if (matchedFeedback) {
+      parts.push(matchedFeedback.remediationStep);
+    } else {
+      parts.push('Avval asosiy qoidani va shartdagi muhim ma’lumotlarni ajratib olib, sodda misolda tekshiring.');
+    }
+    if (typeof ctx.learnerScore === 'number' && ctx.learnerScore < 70) {
+      parts.push(`Joriy ko‘nikma natijangiz ${ctx.learnerScore}% — qisqa mashq uni 70%+ ga chiqarishga yordam beradi.`);
+    }
+    if (ctx.recentMistakes?.length) {
+      parts.push(`So‘nggi xato eslatmasi: ${ctx.recentMistakes[0]}.`);
+    }
+  }
+
+  return parts.join(' ');
 }

@@ -17,12 +17,21 @@ interface TimedMediaDetails extends MediaBase {
   durationSeconds: number;
   posterImage?: string;
   posterAlt?: string;
+  posterAltUz?: string;
+  posterAltRu?: string;
 }
 
 export type LessonMedia =
   | (TimedMediaDetails & { kind: 'audio'; captions?: string })
   | (TimedMediaDetails & { kind: 'video'; captions: string })
-  | (MediaBase & { kind: 'image'; alt: string; transcript?: string; durationSeconds?: number });
+  | (MediaBase & {
+      kind: 'image';
+      alt: string;
+      altUz?: string;
+      altRu?: string;
+      transcript?: string;
+      durationSeconds?: number;
+    });
 
 const lessonAsset = /^\/lesson-media\/(?:[a-z0-9_-]+\/)*[a-z0-9_-]+\.[a-z0-9]+$/;
 const audioExt = /\.(mp3|m4a|ogg|wav)$/;
@@ -88,10 +97,15 @@ export function readApprovedLessonMedia(raw: unknown): LessonMedia | undefined {
         ? media.durationSeconds
         : undefined;
 
+    const altUz = typeof media.altUz === 'string' && media.altUz.trim() ? media.altUz.trim() : undefined;
+    const altRu = typeof media.altRu === 'string' && media.altRu.trim() ? media.altRu.trim() : undefined;
+
     return {
       ...base,
       kind: 'image',
       alt: media.alt.trim(),
+      ...(altUz ? { altUz } : {}),
+      ...(altRu ? { altRu } : {}),
       ...(transcript ? { transcript } : {}),
       ...(durationSeconds !== undefined ? { durationSeconds } : {}),
     };
@@ -124,6 +138,14 @@ export function readApprovedLessonMedia(raw: unknown): LessonMedia | undefined {
     posterImage && typeof media.posterAlt === 'string' && media.posterAlt.trim()
       ? media.posterAlt.trim()
       : undefined;
+  const posterAltUz =
+    posterImage && typeof media.posterAltUz === 'string' && media.posterAltUz.trim()
+      ? media.posterAltUz.trim()
+      : undefined;
+  const posterAltRu =
+    posterImage && typeof media.posterAltRu === 'string' && media.posterAltRu.trim()
+      ? media.posterAltRu.trim()
+      : undefined;
 
   const timedDetails: TimedMediaDetails = {
     ...base,
@@ -131,6 +153,8 @@ export function readApprovedLessonMedia(raw: unknown): LessonMedia | undefined {
     durationSeconds: media.durationSeconds,
     ...(posterImage ? { posterImage } : {}),
     ...(posterAlt ? { posterAlt } : {}),
+    ...(posterAltUz ? { posterAltUz } : {}),
+    ...(posterAltRu ? { posterAltRu } : {}),
   };
 
   if (media.kind === 'audio' && audioExt.test(media.source)) {

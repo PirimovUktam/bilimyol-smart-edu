@@ -3,7 +3,12 @@ import React, { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import confetti from 'canvas-confetti';
 import { CheckCircle2, XCircle, Award, ArrowRight, Zap, X } from 'lucide-react';
-import { Question, type WordMatchPair } from '@/domain/entities/Question';
+import {
+  Question,
+  getLocalizedDialogueContext,
+  getLocalizedQuestionOptions,
+  type WordMatchPair,
+} from '@/domain/entities/Question';
 import { readApprovedLessonMedia } from '@/domain/entities/LessonMedia';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
@@ -235,18 +240,10 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
               <div className="p-5 rounded-xl bg-canvas border border-hairline space-y-3">
                 {(() => {
                   const approvedMedia = question.media ? readApprovedLessonMedia(question.media) : undefined;
-                  const localizedMedia = approvedMedia
-                    ? {
-                        ...approvedMedia,
-                        title:
-                          (language === 'ru' ? approvedMedia.titleRu : approvedMedia.titleUz) ||
-                          approvedMedia.title,
-                      }
-                    : undefined;
-                  return localizedMedia ? (
+                  return approvedMedia ? (
                     <LessonMediaPlayer
                       key={question.id}
-                      media={localizedMedia}
+                      media={approvedMedia}
                       accountId={account?.id}
                       lessonId={lessonId ?? `reinf_${courseId}`}
                     />
@@ -255,26 +252,35 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                 <div role="heading" aria-level={4} className="font-display text-base sm:text-lg font-bold text-ink">
                   <LearningText text={(language === 'ru' && question.textRu) ? question.textRu : question.text} />
                 </div>
-                {question.contextSnippet && question.contextSnippet.trim().length > 0 && (
-                  <div
-                    data-context-snippet
-                    className="rounded-lg border border-hairline bg-paper p-3 text-xs sm:text-sm leading-relaxed text-ink whitespace-pre-line"
-                  >
-                    {question.contextSnippet}
-                  </div>
-                )}
+                {(() => {
+                  const snippet =
+                    language === 'ru' && question.contextSnippetRu
+                      ? question.contextSnippetRu
+                      : question.contextSnippet;
+                  return snippet && snippet.trim().length > 0 ? (
+                    <div
+                      data-context-snippet
+                      className="rounded-lg border border-hairline bg-paper p-3 text-xs sm:text-sm leading-relaxed text-ink whitespace-pre-line"
+                    >
+                      {snippet}
+                    </div>
+                  ) : null;
+                })()}
                 {question.sentenceWithError && (
                   <p className="rounded-lg border border-coral/30 bg-coral/10 px-3 py-2 font-mono text-xs font-bold text-ink">
                     {question.sentenceWithError}
                   </p>
                 )}
-                {question.dialogueContext && question.dialogueContext.length > 0 && (
-                  <div className="space-y-1 rounded-lg border border-brand/25 bg-sand px-3 py-2 text-xs text-ink">
-                    {question.dialogueContext.map((line, i) => (
-                      <p key={i}>{line}</p>
-                    ))}
-                  </div>
-                )}
+                {(() => {
+                  const dialogueLines = getLocalizedDialogueContext(question, language);
+                  return dialogueLines.length > 0 ? (
+                    <div className="space-y-1 rounded-lg border border-brand/25 bg-sand px-3 py-2 text-xs text-ink">
+                      {dialogueLines.map((line, i) => (
+                        <p key={i}>{line}</p>
+                      ))}
+                    </div>
+                  ) : null;
+                })()}
                 {question.blankTemplate && (
                   <p className="rounded-lg border border-brand/25 bg-sand px-3 py-2 text-xs font-semibold text-ink">
                     {question.blankTemplate}
@@ -396,7 +402,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                             <span>{pair.left}</span>
                             {assignedPair && (
                               <span className="rounded-full bg-sand px-2 py-0.5 text-xs font-semibold text-brand-dark">
-                                {assignedPair.right}
+                                {(language === 'ru' && assignedPair.rightRu) ? assignedPair.rightRu : assignedPair.right}
                               </span>
                             )}
                           </button>
@@ -425,7 +431,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                                 : 'border-hairline bg-canvas text-ink hover:bg-sand'
                             }`}
                           >
-                            <span>{pair.right}</span>
+                            <span>{(language === 'ru' && pair.rightRu) ? pair.rightRu : pair.right}</span>
                           </button>
                         );
                       })}
@@ -484,14 +490,27 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                     })}
                   </div>
                 </div>
-              ) : (
+              ) : (() => {
+                const localizedOptions = getLocalizedQuestionOptions(question, language);
+                const canonicalCorrectText = failureFeedback?.correctOption || '';
+                const correctIdxFromCanonical = canonicalCorrectText
+                  ? question.options.indexOf(canonicalCorrectText)
+                  : -1;
+                const displayCorrectText =
+                  correctIdxFromCanonical >= 0 && localizedOptions[correctIdxFromCanonical]
+                    ? localizedOptions[correctIdxFromCanonical]
+                    : canonicalCorrectText;
+                return (
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {question.options.map((opt, idx) => {
+                    const displayOpt = localizedOptions[idx] ?? opt;
                     const isSelected = selectedIdx === idx;
                     const letter = String.fromCharCode(65 + idx);
                     const showResult = feedbackState === 'incorrect';
-                    const correctText = failureFeedback?.correctOption || '';
-                    const isCorrectOption = showResult && correctText !== '' && opt === correctText;
+                    const isCorrectOption =
+                      showResult &&
+                      canonicalCorrectText !== '' &&
+                      (opt === canonicalCorrectText || displayOpt === displayCorrectText);
                     const isWrongPick = showResult && isSelected && !isCorrectOption;
 
                     return (
@@ -526,7 +545,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                           }`}>
                             {letter}
                           </span>
-                          <span>{opt}</span>
+                          <span>{displayOpt}</span>
                         </div>
                         {isCorrectOption ? (
                           <CheckCircle2 className="w-4 h-4 text-mint" />
@@ -539,21 +558,27 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                     );
                   })}
                 </div>
-              )}
+                );
+              })()}
 
               {feedbackState === 'incorrect' && (
                 <div className="p-3.5 bg-coral/10 border border-coral/30 rounded-xl space-y-2">
                   <div className="flex flex-col sm:flex-row sm:items-center gap-2">
                     {isChoiceMode && selectedIdx !== null && (
                       <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-coral/15 border border-coral/30 font-mono text-[11px] font-bold text-ink">
-                        <XCircle className="w-3.5 h-3.5 text-coral" />{t('lesson.selectedAnswer')}{' '}{question.options[selectedIdx]}
+                        <XCircle className="w-3.5 h-3.5 text-coral" />{t('lesson.selectedAnswer')}{' '}{getLocalizedQuestionOptions(question, language)[selectedIdx] ?? question.options[selectedIdx]}
                       </span>
                     )}
-                    {isChoiceMode && failureFeedback?.correctOption && (
+                    {isChoiceMode && failureFeedback?.correctOption && (() => {
+                      const localizedOpts = getLocalizedQuestionOptions(question, language);
+                      const cIdx = question.options.indexOf(failureFeedback.correctOption);
+                      const displayCorrect = cIdx >= 0 && localizedOpts[cIdx] ? localizedOpts[cIdx] : failureFeedback.correctOption;
+                      return (
                       <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-mint/15 border border-mint/30 font-mono text-[11px] font-bold text-ink">
-                        <CheckCircle2 className="w-3.5 h-3.5 text-mint" />{t('lesson.rightAnswer')}{' '}{failureFeedback.correctOption}
+                        <CheckCircle2 className="w-3.5 h-3.5 text-mint" />{t('lesson.rightAnswer')}{' '}{displayCorrect}
                       </span>
-                    )}
+                      );
+                    })()}
                   </div>
                   <div className="text-xs font-medium text-ink leading-relaxed">
                     <LearningText text={failureFeedback?.explanation || t('assessment.incorrect')} />

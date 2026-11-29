@@ -634,7 +634,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                   </a>
                 </div>
                 <span className="text-[10px] text-mint font-mono font-bold bg-mint/80 px-2 py-0.5 rounded-md border border-mint">
-                  152 Web • 48 Mob Tests
+                  Web, Mobile & SQL Tests
                 </span>
               </div>
             </motion.div>
@@ -731,7 +731,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                     <span className="px-2.5 py-1 rounded-lg bg-slate-800 text-slate-300 border border-slate-700">Bloom Taksonomiyasi</span>
                     <span className="px-2.5 py-1 rounded-lg bg-slate-800 text-slate-300 border border-slate-700">Diagnostik Metodika</span>
                     <span className="px-2.5 py-1 rounded-lg bg-slate-800 text-slate-300 border border-slate-700">O‘quvchi UX & Psixologiyasi</span>
-                    <span className="px-2.5 py-1 rounded-lg bg-slate-800 text-slate-300 border border-slate-700">Math & English Standartlar</span>
+                    <span className="px-2.5 py-1 rounded-lg bg-slate-800 text-slate-300 border border-slate-700">4 Fan Standartlari</span>
                   </div>
                 </div>
               </div>
@@ -760,7 +760,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
               'Row Level Security (RLS)',
               'Deno Edge Functions',
               'Tailwind CSS v4',
-              'Vitest (152 Tests)',
+              'Vitest, Playwright & Flutter Test',
               'Vite 8',
             ].map((tech) => (
               <span
@@ -856,8 +856,11 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                 <ShieldCheck className="w-6 h-6" />
               </div>
               <h3 className="text-lg font-bold text-white mb-2">Tavsiyalar sababi (Explainable AI)</h3>
+              <span className="inline-block mb-2 text-[10px] font-mono font-bold px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30">
+                B2C Jonli MVP • Teacher XAI: Phase 2 Roadmap
+              </span>
               <p className="text-xs text-slate-300 leading-relaxed">
-                O‘quvchi va o‘qituvchi nima uchun aynan shu mavzu tavsiya etilganini 6 ta mezon bo‘yicha shaffof tushuntirish bilan ko‘radi.
+                O‘quvchi hozirgi MVPda nima uchun aynan shu mavzu tavsiya etilganini 6 ta mezon bo‘yicha shaffof tushuntirish bilan ko‘radi; o‘qituvchi XAI ko‘rinishi Phase 2 Roadmap bosqichida chiqariladi.
               </p>
             </motion.div>
 
@@ -1112,7 +1115,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                       <CheckCircle2 className="w-4 h-4 text-coral" /> MVP + Pilot
                     </div>
                     <p className="text-[11px] text-slate-400">
-                      Matematika va Ingliz tili fanlari to‘liq integratsiyalangan, 152 ta avtotestlar bilan himoyalangan.
+                      Matematika, Ingliz tili, IT va Mantiq fanlari integratsiyalangan; Vitest, Flutter va PostgreSQL avtotestlari bilan tekshiriladi.
                     </p>
                   </div>
 
@@ -1187,7 +1190,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                   <div className="p-4 rounded-2xl bg-white/[0.03] border border-white/10 text-center">
                     <div className="text-xl sm:text-2xl font-black text-path">1-B2B Pilot</div>
                     <div className="text-xs font-bold text-white mt-0.5">Maktablar Hamkorligi</div>
-                    <div className="text-[10px] text-slate-400">O‘quvchi progressi</div>
+                    <div className="text-[10px] text-slate-400">Phase 2 Roadmap</div>
                   </div>
                 </div>
               </motion.div>
@@ -1282,11 +1285,16 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                   </div>
 
                   <div className="p-4 rounded-2xl bg-white/[0.03] border border-white/10 space-y-1">
-                    <div className="text-xs font-black text-white flex items-center gap-1.5">
-                      <Briefcase className="w-4 h-4 text-mint" /> B2B: Maktab & O‘quv Markazi
+                    <div className="text-xs font-black text-white flex items-center justify-between gap-1.5">
+                      <span className="flex items-center gap-1.5">
+                        <Briefcase className="w-4 h-4 text-mint" /> B2B: Maktab & O‘quv Markazi
+                      </span>
+                      <span className="text-[9px] font-mono font-bold px-1.5 py-0.5 rounded bg-amber-500/15 text-amber-300 border border-amber-500/30">
+                        Phase 2 Roadmap
+                      </span>
                     </div>
                     <p className="text-[11px] text-slate-400">
-                      Maktab va xususiy o‘quv markazlari uchun o‘quvchilar bilimini avtomatik diagnostika qiluvchi SaaS obunasi.
+                      Maktab va xususiy o‘quv markazlari uchun o‘quvchilar bilimini avtomatik diagnostika qiluvchi SaaS obunasi (B2C MVP jonli).
                     </p>
                   </div>
 
@@ -1339,7 +1347,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
               </div>
               <div className="self-start md:self-auto">
                 <span className="px-4 py-1.5 rounded-full bg-mint/20 text-mint border border-mint/40 text-xs font-black">
-                  B2C + B2B SaaS Modeli
+                  B2C Live MVP • B2B SaaS (Phase 2 Roadmap)
                 </span>
               </div>
             </div>

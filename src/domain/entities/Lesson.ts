@@ -46,7 +46,8 @@ export interface LessonStep {
   formulaData?: {
     latex: string;
     description: string;
-    variables: { symbol: string; meaning: string }[];
+    descriptionRu?: string;
+    variables: { symbol: string; meaning: string; meaningRu?: string }[];
   };
   visualModelData?: {
     type: 'function_graph' | 'audio_wave';

@@ -19,7 +19,9 @@ interface MathProgressionRow {
   course_id: string;
   skill_id: string;
   title: string;
+  title_ru?: string;
   description: string;
+  description_ru?: string;
   prerequisites: string[];
   required_score: number;
   target_lesson_id: string;
@@ -81,6 +83,12 @@ const sanitizeQuestion = (raw: any, courseId: string, skillId: string): Question
   const dialogueContext = Array.isArray(raw.dialogueContext || raw.dialogue_context)
     ? (raw.dialogueContext || raw.dialogue_context).filter((line: unknown): line is string => typeof line === 'string')
     : undefined;
+  const dialogueContextRu = Array.isArray(raw.dialogueContextRu || raw.dialogue_context_ru)
+    ? (raw.dialogueContextRu || raw.dialogue_context_ru).filter((line: unknown): line is string => typeof line === 'string')
+    : undefined;
+  const optionsRu = Array.isArray(raw.optionsRu || raw.options_ru)
+    ? (raw.optionsRu || raw.options_ru).filter((opt: unknown): opt is string => typeof opt === 'string')
+    : undefined;
 
   const resolvedSkillId =
     typeof (raw.skillId || raw.skill_id) === 'string' && (raw.skillId || raw.skill_id).trim().length > 0
@@ -101,12 +109,16 @@ const sanitizeQuestion = (raw: any, courseId: string, skillId: string): Question
     text: raw.text,
     ...(typeof (raw.textRu || raw.text_ru) === 'string' ? { textRu: raw.textRu || raw.text_ru } : {}),
     contextSnippet: raw.contextSnippet || raw.context_snippet || undefined,
+    ...(typeof (raw.contextSnippetRu || raw.context_snippet_ru) === 'string'
+      ? { contextSnippetRu: raw.contextSnippetRu || raw.context_snippet_ru }
+      : {}),
     questionType,
     ...(evaluationMode ? { evaluationMode } : {}),
     formulaLatex: raw.formulaLatex || raw.formula_latex || undefined,
     audioSimText: raw.audioSimText || raw.audio_sim_text || undefined,
     audioSimSpeaker: raw.audioSimSpeaker || raw.audio_sim_speaker || undefined,
     options: Array.isArray(raw.options) ? raw.options : [],
+    ...(optionsRu && optionsRu.length > 0 ? { optionsRu } : {}),
     ...(typeof (raw.blankTemplate || raw.blank_template) === 'string'
       ? { blankTemplate: raw.blankTemplate || raw.blank_template }
       : {}),
@@ -114,6 +126,7 @@ const sanitizeQuestion = (raw: any, courseId: string, skillId: string): Question
       ? { sentenceWithError: raw.sentenceWithError || raw.sentence_with_error }
       : {}),
     ...(dialogueContext && dialogueContext.length > 0 ? { dialogueContext } : {}),
+    ...(dialogueContextRu && dialogueContextRu.length > 0 ? { dialogueContextRu } : {}),
     ...(matchPairs && matchPairs.length > 0 ? { matchPairs } : {}),
     ...(orderedTokens && orderedTokens.length > 0 ? { orderedTokens } : {}),
     ...(typeof (raw.sampleResponse || raw.sample_response) === 'string'
@@ -395,7 +408,10 @@ export class SupabaseLessonRepository implements ILessonRepository {
         if (!Array.isArray(data) || !data.length) throw new LocalizedError('path.failed');
         return (data as MathProgressionRow[]).map((n) => ({
           id: n.id, courseId: n.course_id, skillId: n.skill_id, title: n.title,
-          description: n.description, prerequisites: n.prerequisites, requiredScore: n.required_score,
+          ...(typeof n.title_ru === 'string' && n.title_ru ? { titleRu: n.title_ru } : {}),
+          description: n.description,
+          ...(typeof n.description_ru === 'string' && n.description_ru ? { descriptionRu: n.description_ru } : {}),
+          prerequisites: n.prerequisites, requiredScore: n.required_score,
           targetLessonId: n.target_lesson_id, estimatedMinutes: n.estimated_minutes, order: Number(n.order_index),
           status: n.status, isReinforcement: false, isOptional: n.is_optional,
           mastery: {

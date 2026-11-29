@@ -1,7 +1,7 @@
 import { translate as t } from '@/core/locales/useTranslation';
 import { useTranslation } from '@/core/locales/useTranslation';
 import { ArrowRight, BookOpen, Brain, Calculator, Check, Code2, Headphones, type LucideIcon } from 'lucide-react';
-import type { Course } from '@/domain/entities/Course';
+import { type Course, getLocalizedCourseDescription, getLocalizedCourseTitle } from '@/domain/entities/Course';
 import { Progress } from '@/presentation/components/Progress';
 import { SectionState } from '@/presentation/components/SectionState';
 
@@ -33,7 +33,7 @@ export function SubjectSelector({
   courses, selectedCourseId, isLoading, error, disabled, layout = 'grid',
   progressByCourseId, completedByCourseId, onSelect, ariaLabel = t('courses.choose'), className = '',
 }: SubjectSelectorProps) {
-  const { t } = useTranslation();
+  const { t, language } = useTranslation();
   if (isLoading && courses.length === 0) return <SectionState kind="loading" title={t('courses.loading')} />;
   if (error && courses.length === 0) return <SectionState kind="error" title={t('courses.loadFailed')} description={error} />;
   if (courses.length === 0) return <SectionState title={t('courses.empty')} />;
@@ -62,6 +62,8 @@ export function SubjectSelector({
           const completed = completedByCourseId?.[course.id];
           const lessons = course.lessons.length;
           const pct = progress != null ? Math.round(progress) : 0;
+          const courseTitle = getLocalizedCourseTitle(course, language);
+          const courseDescription = getLocalizedCourseDescription(course, language);
 
           return (
             <button
@@ -69,7 +71,7 @@ export function SubjectSelector({
               type="button"
               disabled={Boolean(disabled || isLoading || course.isActive === false)}
               aria-pressed={selected}
-              aria-label={t('dynamic.selectSubject', { title: course.title }) + (selected ? t('dynamic.selectedSuffix') : '')}
+              aria-label={t('dynamic.selectSubject', { title: courseTitle }) + (selected ? t('dynamic.selectedSuffix') : '')}
               onClick={() => void onSelect(course.id)}
               style={{ animationDelay: `${index * 90}ms` }}
               className={
@@ -97,10 +99,10 @@ export function SubjectSelector({
               {/* (b) Middle: Title, 2-line Description & Visual Progress */}
               <span className="my-4 block w-full">
                 <span className="heading block break-words text-lg font-extrabold leading-snug text-ink group-hover:text-path transition-colors">
-                  {course.title}
+                  {courseTitle}
                 </span>
                 <span className="mt-1.5 block line-clamp-2 text-xs leading-relaxed text-slatefine">
-                  {course.description}
+                  {courseDescription}
                 </span>
 
                 <span className="mt-4 block w-full">
@@ -112,7 +114,7 @@ export function SubjectSelector({
                     value={pct}
                     size="sm"
                     tone={pct >= 80 ? 'emerald' : 'indigo'}
-                    ariaLabel={t('dynamic.lessonsProgress', { title: course.title })}
+                    ariaLabel={t('dynamic.lessonsProgress', { title: courseTitle })}
                   />
                 </span>
               </span>

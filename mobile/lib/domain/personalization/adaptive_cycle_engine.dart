@@ -574,8 +574,8 @@ class AdaptiveCycleEngine {
         status: stepStatus(4, hasPracticeActivity),
         metricLabel: needsReinforcement
             ? (isRu
-                  ? 'Закрепление: ${weakest.skill?.name ?? activeNodeTitle ?? 'слабая тема'}'
-                  : 'Mustahkamlash: ${weakest.skill?.name ?? activeNodeTitle ?? 'zaif mavzu'}')
+                  ? 'Закрепление: ${weakest.skill?.localizedName(lang) ?? activeNodeTitle ?? 'слабая тема'}'
+                  : 'Mustahkamlash: ${weakest.skill?.localizedName(lang) ?? activeNodeTitle ?? 'zaif mavzu'}')
             : (isRu
                   ? 'Выполнено шагов: $doneTasks'
                   : '$doneTasks mashq bajarilgan'),
@@ -604,16 +604,20 @@ class AdaptiveCycleEngine {
           ? 'Сразу после диагностики или первого урока следующий персональный шаг обновится автоматически.'
           : 'Diagnostika yoki ilk dars natijasi profilga yozilishi bilan keyingi shaxsiy qadam avtomatik yangilanadi.';
     } else if (needsReinforcement && (weakest.skill != null || activeNode != null)) {
-      final focusName = weakest.skill?.name ?? activeNodeTitle ?? (isRu ? 'Тема' : 'Mavzu');
+      final focusName =
+          weakest.skill?.localizedName(lang) ??
+          activeNodeTitle ??
+          (isRu ? 'Тема' : 'Mavzu');
       final sc = weakest.scoreObj?.score ?? 0;
       loopUpdateSummary = isRu
           ? 'По теме «$focusName» зафиксирован результат $sc% — следующим шагом выбрано упражнение на закрепление.'
           : '"$focusName" mavzusida $sc% ko‘rsatkich qayd etildi — shu sababli keyingi qadam sifatida mustahkamlash mashqi tanlandi.';
     } else if (hasTargetedPractice && weakest.skill != null) {
       final sc = weakest.scoreObj?.score ?? 0;
+      final skillTitle = weakest.skill!.localizedName(lang);
       loopUpdateSummary = isRu
-          ? 'Тема «${weakest.skill!.name}» на уровне $sc% (50–69%) — рекомендована целевая практика для выхода на 70%+.'
-          : '"${weakest.skill!.name}" mavzusi $sc% (50–69%) darajada — 70%+ mustahkam natija uchun maqsadli mashq tavsiya qilindi.';
+          ? 'Тема «$skillTitle» на уровне $sc% (50–69%) — рекомендована целевая практика для выхода на 70%+.'
+          : '"$skillTitle" mavzusi $sc% (50–69%) darajada — 70%+ mustahkam natija uchun maqsadli mashq tavsiya qilindi.';
     } else {
       final nextLabel = activeNodeTitle ?? (isRu ? 'следующая тема' : 'keyingi mavzu');
       loopUpdateSummary = isRu
@@ -625,7 +629,7 @@ class AdaptiveCycleEngine {
       activeStep: activeStep,
       steps: steps,
       loopUpdateSummary: loopUpdateSummary,
-      weakestSkillName: weakest.skill?.name,
+      weakestSkillName: weakest.skill?.localizedName(lang),
       weakestScore: weakest.scoreObj?.score,
       strongSkillsCount: strongScores.length,
       weakSkillsCount: weakScores.length,
@@ -708,7 +712,9 @@ class AdaptiveCycleEngine {
         key: ExplainableFactorKey.skillProfile,
         label: isRu ? 'Профиль навыков' : 'Ko‘nikmalar profili',
         value: weakest.skill != null
-            ? (isRu ? 'Фокус: ${weakest.skill!.name}' : 'Fokus: ${weakest.skill!.name}')
+            ? (isRu
+                  ? 'Фокус: ${weakest.skill!.localizedName(lang)}'
+                  : 'Fokus: ${weakest.skill!.localizedName(lang)}')
             : (isRu
                   ? 'Базовых навыков: ${ctx.skills.length}'
                   : '${ctx.skills.length} ta tayanch ko‘nikma'),
@@ -748,12 +754,12 @@ class AdaptiveCycleEngine {
             : (isRu ? 'Ошибки пока не зафиксированы' : 'Xatolar hali qayd etilmagan'),
         impact: weakCount > 0
             ? (isRu
-                  ? 'Добавлено закрепление по теме «${weakest.skill?.name ?? activeNode?.localizedTitle(lang) ?? 'Тема'}».'
-                  : '"${weakest.skill?.name ?? activeNode?.localizedTitle(lang) ?? 'Mavzu'}" bo‘yicha mustahkamlash mashqi yo‘l xaritasiga qo‘shildi.')
+                  ? 'Добавлено закрепление по теме «${weakest.skill?.localizedName(lang) ?? activeNode?.localizedTitle(lang) ?? 'Тема'}».'
+                  : '"${weakest.skill?.localizedName(lang) ?? activeNode?.localizedTitle(lang) ?? 'Mavzu'}" bo‘yicha mustahkamlash mashqi yo‘l xaritasiga qo‘shildi.')
             : targetedCount > 0
             ? (isRu
-                  ? 'Рекомендована практика для выхода на 70%+.'
-                  : '"${weakest.skill?.name ?? activeNode?.localizedTitle(lang) ?? 'Mavzu'}" bo‘yicha 70%+ ga chiqish uchun maqsadli mashq tavsiya etildi.')
+                  ? 'Рекомендована практика по теме «${weakest.skill?.localizedName(lang) ?? activeNode?.localizedTitle(lang) ?? 'Тема'}» для выхода на 70%+.'
+                  : '"${weakest.skill?.localizedName(lang) ?? activeNode?.localizedTitle(lang) ?? 'Mavzu'}" bo‘yicha 70%+ ga chiqish uchun maqsadli mashq tavsiya etildi.')
             : (isRu
                   ? 'При обнаружении ошибки система автоматически назначит практику.'
                   : 'Xato aniqlanishi bilan tizim avtomatik tarzda qayta mashq tavsiya qiladi.'),
@@ -821,8 +827,8 @@ class AdaptiveCycleEngine {
         DailyMicroTask(
           id: 'micro_reinf',
           title: isRu
-              ? 'Закрыть пробел: ${weakest.skill!.name}'
-              : 'Bo‘shliqni yopish: ${weakest.skill!.name}',
+              ? 'Закрыть пробел: ${weakest.skill!.localizedName(lang)}'
+              : 'Bo‘shliqni yopish: ${weakest.skill!.localizedName(lang)}',
           minutes: 5,
           type: 'reinforcement',
           targetNodeId: reinfNodeId,
@@ -850,8 +856,8 @@ class AdaptiveCycleEngine {
         DailyMicroTask(
           id: 'micro_targeted',
           title: isRu
-              ? 'Целевая практика: ${weakest.skill!.name}'
-              : 'Maqsadli mashq: ${weakest.skill!.name}',
+              ? 'Целевая практика: ${weakest.skill!.localizedName(lang)}'
+              : 'Maqsadli mashq: ${weakest.skill!.localizedName(lang)}',
           minutes: 5,
           type: 'reinforcement',
           targetNodeId: targetedNode?.id,
@@ -919,6 +925,7 @@ class AdaptiveCycleEngine {
   static AdaptiveEffectivenessMetrics measureEffectiveness(
     AdaptiveContextInput input,
   ) {
+    final lang = input.localeCode == 'ru' ? 'ru' : 'uz';
     final ctx = _resolveEffectiveContext(input);
     final profile = input.profile;
     final course = input.course;
@@ -994,7 +1001,7 @@ class AdaptiveCycleEngine {
       if (scoreObj == null) {
         return AdaptiveSkillDelta(
           skillId: skill.id,
-          skillName: skill.name,
+          skillName: skill.localizedName(lang),
           baseline: plcObj?.score ?? 0,
           current: 0,
           delta: 0,
@@ -1035,7 +1042,7 @@ class AdaptiveCycleEngine {
 
       return AdaptiveSkillDelta(
         skillId: skill.id,
-        skillName: skill.name,
+        skillName: skill.localizedName(lang),
         baseline: skillBaseline,
         current: scoreObj.score,
         delta: rawDelta > 0 ? rawDelta : 0,

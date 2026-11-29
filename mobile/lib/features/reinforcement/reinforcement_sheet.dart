@@ -219,8 +219,8 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                         ),
                         const SizedBox(height: 12),
                       ],
-                      if (q.contextSnippet != null &&
-                          q.contextSnippet!.trim().isNotEmpty) ...[
+                      if (q.localizedContextSnippet(lang) != null &&
+                          q.localizedContextSnippet(lang)!.trim().isNotEmpty) ...[
                         Container(
                           width: double.infinity,
                           padding: const EdgeInsets.all(12),
@@ -231,7 +231,7 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                             border: Border.all(color: c.hairline),
                           ),
                           child: Text(
-                            q.contextSnippet!,
+                            q.localizedContextSnippet(lang)!,
                             style: AppTypography.ui(
                               fontSize: 13,
                               height: 1.45,
@@ -240,8 +240,8 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                           ),
                         ),
                       ],
-                      if (q.dialogueContext.isNotEmpty) ...[
-                        for (final line in q.dialogueContext)
+                      if (q.localizedDialogueContext(lang).isNotEmpty) ...[
+                        for (final line in q.localizedDialogueContext(lang))
                           Padding(
                             padding: const EdgeInsets.only(bottom: 4),
                             child: Text(
@@ -446,7 +446,16 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                                 const SizedBox(width: 6),
                                 Flexible(
                                   child: Text(
-                                    matchedRight,
+                                    q.matchPairs
+                                        .firstWhere(
+                                          (p) => p.right == matchedRight,
+                                          orElse: () => WordMatchPair(
+                                            id: '',
+                                            left: '',
+                                            right: matchedRight,
+                                          ),
+                                        )
+                                        .localizedRight(lang),
                                     style: AppTypography.ui(
                                       fontSize: 13,
                                       fontWeight: FontWeight.w800,
@@ -465,12 +474,19 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                   Wrap(
                     spacing: 8,
                     runSpacing: 8,
-                    children: (q.matchPairs.map((p) => p.right).toList()..sort())
-                        .map((rightText) {
+                    children: (q.matchPairs.toList()
+                          ..sort(
+                            (a, b) => a.localizedRight(lang).compareTo(
+                              b.localizedRight(lang),
+                            ),
+                          ))
+                        .map((pair) {
+                          final rightText = pair.right;
+                          final displayRight = pair.localizedRight(lang);
                           final used = _matchedPairs.values.contains(rightText);
                           return ActionChip(
                             label: Text(
-                              rightText,
+                              displayRight,
                               style: AppTypography.ui(
                                 fontSize: 13,
                                 fontWeight: FontWeight.w700,
@@ -637,12 +653,17 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                   ),
                   const SizedBox(height: 12),
                 ] else
-                  ...List.generate(q.options.length, (idx) {
-                    final opt = q.options[idx];
+                  ...List.generate(q.localizedOptions(lang).length, (idx) {
+                    final localizedOpts = q.localizedOptions(lang);
+                    final opt = localizedOpts[idx];
+                    final canonicalOpt =
+                        idx < q.options.length ? q.options[idx] : opt;
                     final isSelected = _selectedOption == idx;
                     final wrong = _result != null && !_result!.isCorrect;
                     final isCorrectOption =
-                        wrong && correctText.isNotEmpty && opt == correctText;
+                        wrong &&
+                        correctText.isNotEmpty &&
+                        (canonicalOpt == correctText || opt == correctText);
                     final isWrongPick =
                         wrong && isSelected && !isCorrectOption;
                     final solidSuccessBg = c.isDark ? c.success : c.successText;
@@ -778,6 +799,7 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                       final orderCorrectText = q.correctIndex >= 0
                           ? q.orderedTokens.join(' ')
                           : serverCorrect;
+                      final localizedOpts = q.localizedOptions(lang);
                       final selectedChoiceText =
                           (q.usesOptionSelection &&
                               _selectedOption != null &&
@@ -785,6 +807,20 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                               _selectedOption! < q.options.length)
                           ? q.options[_selectedOption!]
                           : '';
+                      final displaySelectedChoiceText =
+                          (q.usesOptionSelection &&
+                              _selectedOption != null &&
+                              _selectedOption! >= 0 &&
+                              _selectedOption! < localizedOpts.length)
+                          ? localizedOpts[_selectedOption!]
+                          : selectedChoiceText;
+                      final canonicalCorrectIdx =
+                          q.options.indexOf(effectiveCorrectText);
+                      final displayCorrectText =
+                          (canonicalCorrectIdx >= 0 &&
+                              canonicalCorrectIdx < localizedOpts.length)
+                          ? localizedOpts[canonicalCorrectIdx]
+                          : effectiveCorrectText;
                       final serverExplanation = (_result?.explanation ?? '')
                           .trim();
                       final localWrongHint =
@@ -809,21 +845,19 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
                             if (q.usesOptionSelection) ...[
-                              if (_selectedOption != null &&
-                                  _selectedOption! >= 0 &&
-                                  _selectedOption! < q.options.length)
+                              if (displaySelectedChoiceText.isNotEmpty)
                                 Text(
-                                  s.youSelected(q.options[_selectedOption!]),
+                                  s.youSelected(displaySelectedChoiceText),
                                   style: AppTypography.ui(
                                     fontSize: 12.5,
                                     fontWeight: FontWeight.w700,
                                     color: c.errorText,
                                   ),
                                 ),
-                              if (effectiveCorrectText.isNotEmpty) ...[
+                              if (displayCorrectText.isNotEmpty) ...[
                                 const SizedBox(height: 3),
                                 Text(
-                                  s.correctAnswerIs(effectiveCorrectText),
+                                  s.correctAnswerIs(displayCorrectText),
                                   style: AppTypography.ui(
                                     fontSize: 12.5,
                                     fontWeight: FontWeight.w800,

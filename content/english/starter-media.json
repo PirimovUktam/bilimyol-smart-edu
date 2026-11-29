@@ -27,22 +27,24 @@
       "segments": [
         {
           "speaker": "Aziza",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-GB-SoniaNeural",
           "text": "Hi, I'm Aziza. What's your name?"
         },
         {
           "speaker": "Ben",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-GuyNeural",
           "text": "I'm Ben. Nice to meet you."
         }
       ],
-      "durationSeconds": 5.907,
+      "durationSeconds": 4.327,
       "usedBy": {
         "lessons": [
           "lesson_eng_starter"
         ],
         "flashcards": []
-      }
+      },
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_starter_whats_your_name",
@@ -59,11 +61,11 @@
       "segments": [
         {
           "speaker": "Aziza",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-GB-SoniaNeural",
           "text": "What's your name?"
         }
       ],
-      "durationSeconds": 0.921,
+      "durationSeconds": 1.039,
       "usedBy": {
         "lessons": [
           "lesson_eng_starter"
@@ -71,7 +73,9 @@
         "flashcards": [
           "fc_eng_starter_1"
         ]
-      }
+      },
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_starter_nice_to_meet_you",
@@ -88,11 +92,11 @@
       "segments": [
         {
           "speaker": "Ben",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-GuyNeural",
           "text": "Nice to meet you."
         }
       ],
-      "durationSeconds": 1.003,
+      "durationSeconds": 0.994,
       "usedBy": {
         "lessons": [
           "lesson_eng_starter"
@@ -100,7 +104,9 @@
         "flashcards": [
           "fc_eng_starter_2"
         ]
-      }
+      },
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_listening_lecture_time",
@@ -117,17 +123,19 @@
       "segments": [
         {
           "speaker": "Announcer",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-GB-LibbyNeural",
           "text": "Excuse me, the university lecture starts at quarter past three in the afternoon in hall B."
         }
       ],
-      "durationSeconds": 5.546,
+      "durationSeconds": 5.813,
       "usedBy": {
         "lessons": [
           "lesson_eng_listening_01"
         ],
         "flashcards": []
-      }
+      },
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     }
   ],
   "images": [

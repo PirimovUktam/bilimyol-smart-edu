@@ -384,6 +384,12 @@
             "I'm Aziza / My name is Aziza — Men Azizaman",
             "What's your name? — Ismingiz nima?",
             "Nice to meet you. — Tanishganimdan xursandman."
+          ],
+          "highlightNotesRu": [
+            "Hello / Hi — Привет / Здравствуйте",
+            "I'm Aziza / My name is Aziza — Я Азиза / Меня зовут Азиза",
+            "What's your name? — Как вас зовут?",
+            "Nice to meet you. — Приятно познакомиться."
           ]
         },
         {
@@ -407,8 +413,10 @@
             "posterAlt": "Toshkentdagi maktab oldida Aziza va Ben salomlashmoqda",
             "posterAltUz": "Toshkentdagi maktab oldida Aziza va Ben salomlashmoqda",
             "posterAltRu": "Азиза и Бен приветствуют друг друга перед школой в Ташкенте",
-            "durationSeconds": 5.907,
-            "reviewStatus": "approved"
+            "durationSeconds": 4.327,
+            "reviewStatus": "approved",
+            "provenance": "edge-tts-neural-bre-ame",
+            "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
           }
         },
         {
@@ -427,7 +435,7 @@
               "backRu": "Как вас зовут?",
               "partOfSpeech": "phrase",
               "ipa": "/wɒts jɔː neɪm/",
-              "ipaAmE": "/wɒts jɔːr neɪm/",
+              "ipaAmE": "/ˌwʌts jɔːr ˈneɪm/",
               "cefrLevel": "A1",
               "example": "Hi, I'm Aziza. What's your name?",
               "exampleUz": "Salom, men Azizaman. Ismingiz nima?",
@@ -701,6 +709,12 @@
             "Good evening — Xayrli kech (kechqurun uchrashganda)",
             "How are you? — Ishlaringiz qanday?",
             "I'm fine, thanks. — Yaxshiman, rahmat."
+          ],
+          "highlightNotesRu": [
+            "Good morning — Доброе утро (утром)",
+            "Good evening — Добрый вечер (при встрече вечером)",
+            "How are you? — Как ваши дела?",
+            "I'm fine, thanks. — Всё хорошо, спасибо."
           ]
         },
         {
@@ -724,8 +738,10 @@
             "posterAlt": "Ertalabki maktab darvozasi oldida o‘quvchi qiz va o‘qituvchi salomlashmoqda",
             "posterAltUz": "Ertalabki maktab darvozasi oldida o‘quvchi qiz va o‘qituvchi salomlashmoqda",
             "posterAltRu": "Утром у ворот школы ученица и учитель приветствуют друг друга",
-            "durationSeconds": 11.575,
-            "reviewStatus": "approved"
+            "durationSeconds": 8.002,
+            "reviewStatus": "approved",
+            "provenance": "edge-tts-neural-bre-ame",
+            "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
           }
         },
         {
@@ -788,7 +804,8 @@
                   7,
                   14
                 ]
-              }
+              },
+              "ipaAmE": "/ɡʊd ˈiːvnɪŋ/"
             },
             {
               "id": "fc_eng_a1_m1_3",
@@ -841,7 +858,8 @@
                   7,
                   14
                 ]
-              }
+              },
+              "ipaAmE": "/aɪm faɪn θæŋks/"
             }
           ]
         },
@@ -870,22 +888,26 @@
               {
                 "id": "pair_gm",
                 "left": "Good morning",
-                "right": "Xayrli tong"
+                "right": "Xayrli tong",
+                "rightRu": "Доброе утро"
               },
               {
                 "id": "pair_ge",
                 "left": "Good evening",
-                "right": "Xayrli kech"
+                "right": "Xayrli kech",
+                "rightRu": "Добрый вечер"
               },
               {
                 "id": "pair_hay",
                 "left": "How are you?",
-                "right": "Ahvolingiz qanday?"
+                "right": "Ahvolingiz qanday?",
+                "rightRu": "Как ваши дела?"
               },
               {
                 "id": "pair_ift",
                 "left": "I'm fine, thanks.",
-                "right": "Yaxshiman, rahmat."
+                "right": "Yaxshiman, rahmat.",
+                "rightRu": "Всё хорошо, спасибо."
               }
             ],
             "explanation": "Barakalla! Ertalab 'Good morning', kechqurun 'Good evening', hol-ahvol uchun 'How are you?' — 'I'm fine, thanks.' juftliklari to‘g‘ri.",
@@ -936,7 +958,12 @@
         "explanation": "Soat kechki 19:30 da uchrashganda «Good evening» bilan salomlashiladi.",
         "explanationRu": "При встрече вечером в 19:30 используется приветствие «Good evening».",
         "wrongFeedback": "Suhbat kechqurun boshlanayotganiga e’tibor bering: xayrlashuv emas, kechki salomlashish kerak.",
-        "wrongFeedbackRu": "Обратите внимание: встреча начинается вечером, поэтому нужно вечернее приветствие, а не прощание."
+        "wrongFeedbackRu": "Обратите внимание: встреча начинается вечером, поэтому нужно вечернее приветствие, а не прощание.",
+        "dialogueContextRu": [
+          "Вечер, 19:30. Тимур встретил соседку госпожу Азизову на улице.",
+          "Тимур: «___»",
+          "Госпожа Азизова: «Good evening, Timur! How are you?»"
+        ]
       }
     },
     {
@@ -1050,6 +1077,11 @@
             "1. Hello! / Good morning!",
             "2. My name is [Name]. I am from [City].",
             "3. Nice to meet you."
+          ],
+          "highlightNotesRu": [
+            "1. Hello! / Good morning!",
+            "2. My name is [Имя]. I am from [Город].",
+            "3. Nice to meet you."
           ]
         },
         {
@@ -1073,8 +1105,10 @@
             "posterAlt": "Maktab hovlisida salomlashayotgan o‘quvchi va o‘qituvchi",
             "posterAltUz": "Maktab hovlisida salomlashayotgan o‘quvchi va o‘qituvchi",
             "posterAltRu": "Ученица и учитель приветствуют друг друга во дворе школы",
-            "durationSeconds": 6.952,
-            "reviewStatus": "approved"
+            "durationSeconds": 4.185,
+            "reviewStatus": "approved",
+            "provenance": "edge-tts-neural-bre-ame",
+            "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
           }
         },
         {
@@ -1392,7 +1426,12 @@
         "explanation": "O‘zini tanishtirgan suhbatdoshga «Nice to meet you, [Name]!» deb javob beriladi.",
         "explanationRu": "После знакомства собеседнику отвечают «Nice to meet you, [Name]!».",
         "wrongFeedback": "Yangi tanishuvda xushmuomalalik bilan javob berish iborasini tanlang.",
-        "wrongFeedbackRu": "Выберите вежливую ответную фразу при первом знакомстве."
+        "wrongFeedbackRu": "Выберите вежливую ответную фразу при первом знакомстве.",
+        "dialogueContextRu": [
+          "Лейла встретила спортивного тренера Рустама в 08:30 утра.",
+          "Лейла: «Good morning, Coach Rustam! I'm Laylo. I am from Samarkand.»",
+          "Тренер Рустам: «Good morning, Laylo! ___»"
+        ]
       }
     },
     {
@@ -1754,7 +1793,8 @@
             "alt": "Sinf xonasida yashil doska, dars jadvali belgisi, parta ustida ochiq daftar, qalam va olma",
             "altUz": "Sinf xonasida yashil doska, dars jadvali belgisi, parta ustida ochiq daftar, qalam va olma",
             "altRu": "Школьный класс с зелёной доской, сеткой расписания, партой, открытой тетрадью, карандашом и яблоком",
-            "reviewStatus": "approved"
+            "reviewStatus": "approved",
+            "provenance": "local-svg-playwright-chromium"
           }
         },
         {
@@ -1779,9 +1819,9 @@
               "exampleUz": "Mening daftarim parta ustida.",
               "exampleRu": "Моя тетрадь на парте.",
               "audioSrc": "/lesson-media/english/a1/a1-m2-notebook.wav",
-              "imageSrc": "/lesson-media/english/a1/a1-m2-school-classroom.png",
-              "alt": "Sinf xonasida parta ustida ochiq holda turgan oq varaqli yozuv buyumi va qalam",
-              "altRu": "Раскрытый белый бумажный блок с листами и карандаш на парте в классе",
+              "imageSrc": "/lesson-media/english/a1/a1-everyday-objects.png",
+              "alt": "Oltita kundalik buyum to‘plami: yuqori chap katakchada binafsha jildli o‘quv buyumi, kalit, chashka, olma, ryukzak va siferblat",
+              "altRu": "Набор из шести повседневных предметов: фиолетовый учебный блокнот слева сверху, ключ, чашка, яблоко, рюкзак и циферблат",
               "srsDefaults": {
                 "initialBucket": 0,
                 "intervalsDays": [
@@ -2071,6 +2111,11 @@
             "I / We / They -> study",
             "He / She / My sister -> studies",
             "Play (unli + y) -> plays (y tushmaydi)"
+          ],
+          "highlightNotesRu": [
+            "I / We / They -> study",
+            "He / She / My sister -> studies",
+            "Play (гласная + y) -> plays (буква y сохраняется)"
           ]
         },
         {
@@ -2092,7 +2137,8 @@
             "alt": "Sinf xonasida yashil doska, dars jadvali belgisi, parta ustida ochiq daftar, qalam va olma",
             "altUz": "Sinf xonasida yashil doska, dars jadvali belgisi, parta ustida ochiq daftar, qalam va olma",
             "altRu": "Школьный класс с зелёной доской, сеткой расписания, партой, открытой тетрадью, карандашом и яблоком",
-            "reviewStatus": "approved"
+            "reviewStatus": "approved",
+            "provenance": "local-svg-playwright-chromium"
           }
         },
         {
@@ -2277,6 +2323,11 @@
             "He / She / My brother -> does / goes / takes",
             "I / You / We / They -> do / go / take / don't",
             "He / She / It inkori -> doesn't + asosiy fe’l"
+          ],
+          "highlightNotesRu": [
+            "He / She / My brother -> does / goes / takes",
+            "I / You / We / They -> do / go / take / don't",
+            "Отрицание для He / She / It -> doesn't + начальная форма глагола"
           ]
         },
         {
@@ -2300,8 +2351,10 @@
             "posterAlt": "Sinf xonasida parta ustidagi daftar, qalam va yashil doska",
             "posterAltUz": "Sinf xonasida parta ustidagi daftar, qalam va yashil doska",
             "posterAltRu": "Школьная парта с тетрадью, карандашом и зелёной доской в классе",
-            "durationSeconds": 6.11,
-            "reviewStatus": "approved"
+            "durationSeconds": 5.088,
+            "reviewStatus": "approved",
+            "provenance": "edge-tts-neural-bre-ame",
+            "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
           }
         },
         {
@@ -2734,6 +2787,12 @@
             "between A and B — ikki narsa orasida",
             "behind — orqasida (orqa tomonda)",
             "armchair — yumshoq kreslo"
+          ],
+          "highlightNotesRu": [
+            "beside — рядом с (сбоку)",
+            "between A and B — между двумя предметами",
+            "behind — позади (за предметом)",
+            "armchair — мягкое кресло"
           ]
         },
         {
@@ -2757,8 +2816,10 @@
             "posterAlt": "Xonada uchta alohida hududda stol, stul, kitob javoni, chiroq va kreslo joylashuvi ko‘rsatilgan",
             "posterAltUz": "Xonada uchta alohida hududda stol, stul, kitob javoni, chiroq va kreslo joylashuvi ko‘rsatilgan",
             "posterAltRu": "В комнате в трёх зонах показано расположение стола, стула, книжной полки, лампы и кресла",
-            "durationSeconds": 9.832,
-            "reviewStatus": "approved"
+            "durationSeconds": 9.557,
+            "reviewStatus": "approved",
+            "provenance": "edge-tts-neural-bre-ame",
+            "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
           }
         },
         {
@@ -2794,7 +2855,8 @@
                   7,
                   14
                 ]
-              }
+              },
+              "ipaAmE": "/bɪˈsaɪd/"
             },
             {
               "id": "fc_eng_a1_m3_between",
@@ -2820,7 +2882,8 @@
                   7,
                   14
                 ]
-              }
+              },
+              "ipaAmE": "/bɪˈtwiːn/"
             },
             {
               "id": "fc_eng_a1_m3_behind",
@@ -2846,7 +2909,8 @@
                   7,
                   14
                 ]
-              }
+              },
+              "ipaAmE": "/bɪˈhaɪnd/"
             },
             {
               "id": "fc_eng_a1_m3_armchair",
@@ -3081,6 +3145,10 @@
           "highlightNotes": [
             "Vaqt ifodalari: \"quarter past\" (chorak o‘tdi), \"half past\" (yarim), \"quarter to\" (chorak kam)",
             "Kun qismi dalillari: \"in the morning\" (ertalab), \"in the afternoon\" (kunduzi)"
+          ],
+          "highlightNotesRu": [
+            "Выражения времени: «quarter past» (четверть после), «half past» (половина), «quarter to» (без четверти)",
+            "Маркеры времени суток: «in the morning» (утром), «in the afternoon» (днём)"
           ]
         },
         {
@@ -3102,8 +3170,10 @@
             "titleUz": "Universitet ma'ruzasi vaqti e'loni",
             "titleRu": "Объявление о времени университетской лекции",
             "transcript": "Excuse me, the university lecture starts at quarter past three in the afternoon in hall B.",
-            "durationSeconds": 5.546,
-            "reviewStatus": "approved"
+            "durationSeconds": 5.813,
+            "reviewStatus": "approved",
+            "provenance": "edge-tts-neural-bre-ame",
+            "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
           }
         },
         {
@@ -3315,6 +3385,11 @@
             "quarter past eight -> 08:15",
             "quarter to eight -> 07:45",
             "half past two -> 02:30 / 14:30"
+          ],
+          "highlightNotesRu": [
+            "quarter past eight -> 08:15",
+            "quarter to eight -> 07:45",
+            "half past two -> 02:30 / 14:30"
           ]
         },
         {
@@ -3338,8 +3413,10 @@
             "posterAlt": "Ertalabki quyoshli deraza yonida strelkali devor soati",
             "posterAltUz": "Ertalabki quyoshli deraza yonida strelkali devor soati",
             "posterAltRu": "Настенные стрелочные часы рядом с окном на утреннем солнце",
-            "durationSeconds": 6.499,
-            "reviewStatus": "approved"
+            "durationSeconds": 5.704,
+            "reviewStatus": "approved",
+            "provenance": "edge-tts-neural-bre-ame",
+            "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
           }
         },
         {
@@ -3391,9 +3468,9 @@
               "exampleUz": "Biz bir yarimda tushlik qilamiz.",
               "exampleRu": "Мы обедаем в половине второго.",
               "audioSrc": "/lesson-media/english/a1/a1-m3-half-past.wav",
-              "imageSrc": "/lesson-media/english/a1/a1-everyday-objects.png",
-              "alt": "Oltita kundalik buyum to‘plami va pastki o‘ng burchakdagi dumaloq soat belgisi",
-              "altRu": "Набор из шести повседневных предметов и круглые часы в правом нижнем углу",
+              "imageSrc": "/lesson-media/english/a1/a1-m3-clock-times.png",
+              "alt": "Ertalabki deraza yonidagi devorda ikki strelkali dumaloq soat tasviri",
+              "altRu": "Круглые настенные часы со стрелками рядом с утренним окном",
               "srsDefaults": {
                 "initialBucket": 0,
                 "intervalsDays": [
@@ -3418,9 +3495,9 @@
               "exampleUz": "Maktab soat sakkizda boshlanadi.",
               "exampleRu": "Школа начинается в восемь часов ровно.",
               "audioSrc": "/lesson-media/english/a1/a1-m3-oclock.wav",
-              "imageSrc": "/lesson-media/english/a1/a1-everyday-objects.png",
-              "alt": "Oltita kundalik buyum to‘plamining pastki o‘ng katakchasidagi ikkita strelkali dumaloq siferblat tasviri",
-              "altRu": "Изображение круглого циферблата со стрелками в правом нижнем углу набора из шести предметов",
+              "imageSrc": "/lesson-media/english/a1/a1-m3-clock-times.png",
+              "alt": "Ertalabki quyoshli deraza yonida strelkali dumaloq siferblat tasviri",
+              "altRu": "Настенный циферблат со стрелками у утреннего окна",
               "srsDefaults": {
                 "initialBucket": 0,
                 "intervalsDays": [
@@ -3726,7 +3803,12 @@
         "explanation": "«between two white boxes» — ikkita oq quti orasida degan ma’noni anglatadi.",
         "explanationRu": "«between two white boxes» означает «между двумя белыми коробками».",
         "wrongFeedback": "«between» predlogining aniq ma’nosini eslang.",
-        "wrongFeedbackRu": "Вспомните точное значение предлога «between»."
+        "wrongFeedbackRu": "Вспомните точное значение предлога «between».",
+        "optionsRu": [
+          "Между двумя белыми коробками",
+          "Позади белой коробки",
+          "Внутри белой коробки"
+        ]
       }
     },
     {
@@ -3896,7 +3978,13 @@
             "explanation": "Uchala jumla ta’mirlash to‘garagining faoliyati va uning chiqindini kamaytirish foydasini bog‘laydi.",
             "explanationRu": "Все три предложения объединяются темой работы клуба ремонта и снижения отходов.",
             "wrongFeedback": "Matndagi «fix», «reuse» va «reduce waste» kalit iboralariga tayanib javob tanlang.",
-            "wrongFeedbackRu": "Опирайтесь на ключевые слова текста: «fix», «reuse» и «reduce waste»."
+            "wrongFeedbackRu": "Опирайтесь на ключевые слова текста: «fix», «reuse» и «reduce waste».",
+            "optionsRu": [
+              "Лампы стоят дорого",
+              "Пятница — самый короткий день",
+              "Клуб чинит вещи и уменьшает количество отходов",
+              "Школа продаёт старые вещи"
+            ]
           }
         }
       ],
@@ -3937,7 +4025,13 @@
         "explanation": "Matnda «On Fridays students fix broken lamps» (juma kunlari chiroqlar tuzatilishi) aniq aytilgan.",
         "explanationRu": "В тексте прямо сказано: «On Fridays students fix broken lamps».",
         "wrongFeedback": "Matndan aynan qaysi kun va qanday ish bajarilishi yozilganini toping.",
-        "wrongFeedbackRu": "Найдите в тексте точный день недели и действие учеников."
+        "wrongFeedbackRu": "Найдите в тексте точный день недели и действие учеников.",
+        "optionsRu": [
+          "По пятницам ученики чинят лампы",
+          "Клуб открыт каждый день",
+          "Школа покупает только новые детали",
+          "Клуб открылся в мае"
+        ]
       }
     },
     {
@@ -4072,7 +4166,8 @@
             "alt": "Kechki deraza yonidagi yozuv stolida chiroq, ochiq kundalik daftar, ruchka va choy finjoni",
             "altUz": "Kechki deraza yonidagi yozuv stolida chiroq, ochiq kundalik daftar, ruchka va choy finjoni",
             "altRu": "Вечерний письменный стол у окна с лампой, открытой тетрадью, ручкой и чашкой чая",
-            "reviewStatus": "approved"
+            "reviewStatus": "approved",
+            "provenance": "local-svg-playwright-chromium"
           }
         },
         {
@@ -4316,7 +4411,13 @@
             "explanation": "Matnda «Entry is free. Please bring one notebook and a pen.» deb aniq yozilgan.",
             "explanationRu": "В объявлении указано: «Entry is free. Please bring one notebook and a pen.».",
             "wrongFeedback": "E’londagi «morning», «free» va «bring» so‘zlariga qarab tekshiring.",
-            "wrongFeedbackRu": "Проверьте в тексте слова «morning», «free» и «bring»."
+            "wrongFeedbackRu": "Проверьте в тексте слова «morning», «free» и «bring».",
+            "optionsRu": [
+              "Вход бесплатный, нужно принести с собой тетрадь и ручку",
+              "Клуб начинается в десять часов вечера",
+              "Для входа обязательно покупать билет",
+              "Проводится только по воскресеньям"
+            ]
           }
         }
       ],
@@ -4355,7 +4456,11 @@
         "explanation": "«Are you here...?» savoliga qisqa tasdiq javobi — «Yes, I am!».",
         "explanationRu": "Краткий утвердительный ответ на вопрос «Are you...?» — «Yes, I am!».",
         "wrongFeedback": "«Are you...?» savoliga «I am» bilan qisqa tasdiq javobini tanlang.",
-        "wrongFeedbackRu": "Выберите краткий положительный ответ с «I am» на вопрос «Are you...?»."
+        "wrongFeedbackRu": "Выберите краткий положительный ответ с «I am» на вопрос «Are you...?».",
+        "dialogueContextRu": [
+          "Библиотекарь: «Good morning! Are you here for the Saturday reading club?»",
+          "Ученик: «___»"
+        ]
       },
       "alternateExercise": {
         "id": "q_eng_a1_u4_cp_alt",
@@ -4389,7 +4494,12 @@
         "explanation": "«Tuesday» (seshanba), «four o'clock» (soat 4) va «Room 3» (3-xona) to‘liq mos keladi.",
         "explanationRu": "«Tuesday» (вторник), «four o'clock» (4 часа) и «Room 3» (комната 3) точно соответствуют тексту.",
         "wrongFeedback": "Matndagi kun (Tuesday), soat (four) va xona raqamini (Room 3) tekshiring.",
-        "wrongFeedbackRu": "Сверьте день недели (Tuesday), время (four) и номер комнаты (Room 3)."
+        "wrongFeedbackRu": "Сверьте день недели (Tuesday), время (four) и номер комнаты (Room 3).",
+        "optionsRu": [
+          "Во вторник в 4 часа, в комнате 3",
+          "В четверг в 3 часа, в комнате 4",
+          "Во вторник в 4 часа, во дворе"
+        ]
       }
     },
     {
@@ -4518,8 +4628,10 @@
             "posterAlt": "Stol ustida choy finjoni, ochiq daftar va qalam tasvirlangan",
             "posterAltUz": "Stol ustida choy finjoni, ochiq daftar va qalam tasvirlangan",
             "posterAltRu": "На столе изображены чашка чая, открытая тетрадь и ручка",
-            "durationSeconds": 14.157,
-            "reviewStatus": "approved"
+            "durationSeconds": 11.297,
+            "reviewStatus": "approved",
+            "provenance": "edge-tts-neural-bre-ame",
+            "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
           }
         },
         {
@@ -4684,7 +4796,13 @@
             "explanation": "Matndagi «Sunday ... between 4:00 PM and 5:00 PM» (16:00–17:00) va «tea is free for students» dalillari to‘liq mos.",
             "explanationRu": "В тексте указаны «Sunday ... between 4:00 PM and 5:00 PM» и «tea is free for students».",
             "wrongFeedback": "Matndagi kun (Sunday), PM vaqti va «free» so‘zini tekshiring.",
-            "wrongFeedbackRu": "Сверьте день недели (Sunday), время PM и слово «free»."
+            "wrongFeedbackRu": "Сверьте день недели (Sunday), время PM и слово «free».",
+            "optionsRu": [
+              "В воскресенье с 16:00 до 17:00 работает разговорный кружок, и чай для студентов бесплатный",
+              "Разговорный кружок только для продвинутого уровня",
+              "Встреча проходит в субботу в четыре часа утра",
+              "Студенты вносят дополнительную плату за чай"
+            ]
           }
         }
       ],
@@ -4757,7 +4875,12 @@
         "explanation": "«Morning ... quarter past eight» = 08:15, «behind the green chairs» = yashil stullar orqasida.",
         "explanationRu": "«Morning ... quarter past eight» — 08:15, а «behind the green chairs» — за зелёными стульями.",
         "wrongFeedback": "«Morning», «quarter past eight» va «behind» so‘zlarini matndan tekshiring.",
-        "wrongFeedbackRu": "Сверьте в тексте слова «Morning», «quarter past eight» и «behind»."
+        "wrongFeedbackRu": "Сверьте в тексте слова «Morning», «quarter past eight» и «behind».",
+        "optionsRu": [
+          "Открывается в 08:15, сумки нужно ставить за зелёными стульями",
+          "Открывается в 07:45, сумки нужно ставить между стульями",
+          "Открывается в 20:15, сумки нужно ставить рядом со столом"
+        ]
       }
     }
   ],

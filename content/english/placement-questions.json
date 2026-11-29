@@ -2,7 +2,11 @@
   "schemaVersion": 1,
   "documentType": "placement_bank",
   "courseId": "course_eng_01",
-  "cefrRange": ["A1", "A2", "B1"],
+  "cefrRange": [
+    "A1",
+    "A2",
+    "B1"
+  ],
   "questions": [
     {
       "id": "q_eng_place_vocab_a1",
@@ -284,9 +288,10 @@
         "titleUz": "Maktab musiqa to‘garagi vaqti",
         "titleRu": "Время школьного музыкального кружка",
         "transcript": "Lola: Hi, Timur! When is our school music club?\nTimur: It starts at nine o'clock in the morning on Saturday.",
-        "durationSeconds": 6.919,
+        "durationSeconds": 5.67,
         "reviewStatus": "approved",
-        "provenance": "local-system-speech"
+        "provenance": "edge-tts-neural-bre-ame",
+        "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
       },
       "explanation": "Timur audioda to‘garak shanba kuni \"nine o'clock in the morning\" (ertalab 09:00) da boshlanishini aytdi.",
       "explanationRu": "В аудио Тимур ясно говорит, что кружок начинается в субботу в «nine o'clock in the morning» (09:00 утра).",
@@ -339,9 +344,10 @@
         "titleUz": "Suzish mashg‘uloti jadvali o‘zgarishi",
         "titleRu": "Изменение расписания занятий по плаванию",
         "transcript": "Receptionist: Hello, City Sports Center. How can I help you?\nCaller: Hi! Is the beginner swimming class still on Wednesday afternoon?\nReceptionist: No, we moved it this week. It is now on Thursday at four o'clock in the afternoon, not Wednesday.",
-        "durationSeconds": 16.048,
+        "durationSeconds": 12.998,
         "reviewStatus": "approved",
-        "provenance": "local-system-speech"
+        "provenance": "edge-tts-neural-bre-ame",
+        "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
       },
       "explanation": "Qabulxona xodimi dars chorshanbadan \"Thursday at four o'clock in the afternoon\" (payshanba 16:00) ga ko‘chirilganini aytdi.",
       "explanationRu": "Администратор уточняет, что занятие перенесли со среды на «Thursday at four o'clock in the afternoon» (четверг в 16:00).",
@@ -394,9 +400,10 @@
         "titleUz": "Seminar materiallari bo‘yicha qaror",
         "titleRu": "Решение по материалам семинара",
         "transcript": "Malika: Bekzod, the print shop just called. The boxes of workshop booklets won't arrive until two o'clock in the afternoon, and our morning session starts at ten.\nBekzod: Thanks for telling me. Since the morning group needs the tasks right away, let's share the PDF link in the group chat first and hand out the printed booklets after lunch.",
-        "durationSeconds": 20.064,
+        "durationSeconds": 17.187,
         "reviewStatus": "approved",
-        "provenance": "local-system-speech"
+        "provenance": "edge-tts-neural-bre-ame",
+        "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
       },
       "explanation": "Bekzod ertalabki guruhga PDF havolasini guruh chatida yuborishni, bosma bukletlarni esa tushlikdan keyin tarqatishni taklif qildi.",
       "explanationRu": "Бекзод предлагает сначала отправить ссылку на PDF в групповой чат для утренней группы, а печатные буклеты раздать после обеда.",

@@ -108,7 +108,17 @@ export class AdminContentService {
   async getCourses(): Promise<Course[]> {
     if (!isSupabaseConfigured || isDemoRuntimeActive()) {
       const stores = await ensureDemoStores();
-      return [...stores.courses];
+      return stores.courses.map((c) => ({
+        ...c,
+        skills:
+          c.skills.length > 0
+            ? c.skills
+            : stores.skills.filter((s) => s.courseId === c.id).map((s) => s.id),
+        lessons:
+          c.lessons.length > 0
+            ? c.lessons
+            : stores.lessons.filter((l) => l.courseId === c.id && !l.isArchived).map((l) => l.id),
+      }));
     }
     await this.requireAdminSession();
     const { data, error } = await supabase.from('courses').select('*').order('created_at', { ascending: false });
@@ -116,8 +126,12 @@ export class AdminContentService {
     return (data ?? []).map((c) => ({
         id: c.id,
         title: c.title,
+        ...(typeof c.title_ru === 'string' && c.title_ru.trim().length > 0 ? { titleRu: c.title_ru } : {}),
         subject: mapCourseSubject({ id: c.id, subject: c.subject }),
         description: c.description || '',
+        ...(typeof c.description_ru === 'string' && c.description_ru.trim().length > 0
+          ? { descriptionRu: c.description_ru }
+          : {}),
         iconName: c.icon_name || 'BookOpen',
         primaryColor: c.primary_color_hex || '#4F46E5',
         secondaryColor: c.secondary_color_hex || '#818CF8',
@@ -125,7 +139,9 @@ export class AdminContentService {
         secondaryColorHex: c.secondary_color_hex || '#818CF8',
         skills: [],
         lessons: [],
-        totalStudentsEstimate: c.total_students_estimate || 1000,
+        ...(typeof c.total_students_estimate === 'number' && c.total_students_estimate > 0
+          ? { totalStudentsEstimate: c.total_students_estimate }
+          : {}),
         isActive: c.is_active ?? true,
     }));
   }
@@ -135,8 +151,10 @@ export class AdminContentService {
     const newCourse: Course = {
       id,
       title: course.title || 'Yangi Fan',
+      ...(course.titleRu ? { titleRu: course.titleRu } : {}),
       subject: course.subject || 'other',
       description: course.description || '',
+      ...(course.descriptionRu ? { descriptionRu: course.descriptionRu } : {}),
       iconName: course.iconName || 'BookOpen',
       primaryColor: course.primaryColor || course.primaryColorHex || '#4F46E5',
       secondaryColor: course.secondaryColor || course.secondaryColorHex || '#818CF8',
@@ -144,7 +162,9 @@ export class AdminContentService {
       secondaryColorHex: course.secondaryColorHex || course.secondaryColor || '#818CF8',
       skills: course.skills || [],
       lessons: course.lessons || [],
-      totalStudentsEstimate: course.totalStudentsEstimate || 100,
+      ...(typeof course.totalStudentsEstimate === 'number'
+        ? { totalStudentsEstimate: course.totalStudentsEstimate }
+        : {}),
       isActive: course.isActive ?? true,
     };
 
@@ -153,12 +173,16 @@ export class AdminContentService {
       const { error } = await supabase.from('courses').upsert({
         id: newCourse.id,
         title: newCourse.title,
+        ...(newCourse.titleRu ? { title_ru: newCourse.titleRu } : {}),
         subject: newCourse.subject,
         description: newCourse.description,
+        ...(newCourse.descriptionRu ? { description_ru: newCourse.descriptionRu } : {}),
         icon_name: newCourse.iconName,
         primary_color_hex: newCourse.primaryColorHex || newCourse.primaryColor,
         secondary_color_hex: newCourse.secondaryColorHex || newCourse.secondaryColor,
-        total_students_estimate: newCourse.totalStudentsEstimate,
+        ...(newCourse.totalStudentsEstimate !== undefined
+          ? { total_students_estimate: newCourse.totalStudentsEstimate }
+          : {}),
         is_active: newCourse.isActive,
       });
       if (error) throw new Error(`Fan saqlashda xatolik: ${error.message}`);

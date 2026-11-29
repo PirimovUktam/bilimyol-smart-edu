@@ -25,7 +25,7 @@
       "url": "https://bilimyol.uz/.well-known/agent-card.json",
       "representativeQueries": [
         "Explain why a learner received a reinforcement exercise in BilimYo‘l",
-        "Ask Yo‘lchi AI to help close a knowledge gap in mathematics or English",
+        "Ask Yo‘lchi AI to help close a knowledge gap in mathematics, English, IT, or logic",
         "Summarize adaptive progress metrics on BilimYo‘l"
       ]
     }

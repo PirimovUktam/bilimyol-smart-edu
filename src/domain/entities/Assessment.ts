@@ -28,7 +28,9 @@ export interface PlacementReviewAnswer extends QuestionAnswerSubmission {
   questionText: string;
   questionTextRu?: string;
   selectedOption: string;
+  selectedOptionRu?: string;
   correctOption: string;
+  correctOptionRu?: string;
   explanation: string;
   explanationRu?: string;
 }

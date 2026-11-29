@@ -20,6 +20,7 @@ export interface WordMatchPair {
   id: string;
   left: string;
   right: string;
+  rightRu?: string;
 }
 
 export interface RubricCriterion {
@@ -45,14 +46,17 @@ export interface Question {
   text: string;
   textRu?: string;
   contextSnippet?: string;
+  contextSnippetRu?: string;
   questionType?: QuestionType;
   evaluationMode?: QuestionEvaluationMode;
   options: string[];
+  optionsRu?: string[];
   correctIndex?: number;
   acceptedAnswers?: string[];
   blankTemplate?: string;
   sentenceWithError?: string;
   dialogueContext?: string[];
+  dialogueContextRu?: string[];
   matchPairs?: WordMatchPair[];
   orderedTokens?: string[];
   sampleResponse?: string;
@@ -204,6 +208,35 @@ export function evaluateSentenceOrder(
   return matchesAcceptedAnswer(joined, targetCandidates);
 }
 
+export function getLocalizedQuestionOptions(
+  question: Pick<Question, 'options' | 'optionsRu'>,
+  language: 'uz' | 'ru' = 'uz',
+): string[] {
+  if (
+    language === 'ru' &&
+    Array.isArray(question.optionsRu) &&
+    question.optionsRu.length === question.options.length &&
+    question.optionsRu.every((opt) => typeof opt === 'string' && opt.trim().length > 0)
+  ) {
+    return question.optionsRu;
+  }
+  return question.options;
+}
+
+export function getLocalizedDialogueContext(
+  question: Pick<Question, 'dialogueContext' | 'dialogueContextRu'>,
+  language: 'uz' | 'ru' = 'uz',
+): string[] {
+  if (
+    language === 'ru' &&
+    Array.isArray(question.dialogueContextRu) &&
+    question.dialogueContextRu.length > 0
+  ) {
+    return question.dialogueContextRu;
+  }
+  return question.dialogueContext ?? [];
+}
+
 export function getLocalizedQuestionExplanation(
   question: Question,
   language: 'uz' | 'ru' = 'uz',
@@ -216,7 +249,19 @@ export function getLocalizedMistakeFeedback(
   selectedOption: string,
   language: 'uz' | 'ru' = 'uz',
 ): string {
-  const perOption = selectedOption ? question.mistakeFeedbackByOption?.[selectedOption] : undefined;
+  let canonicalKey = selectedOption;
+  if (
+    canonicalKey &&
+    !question.mistakeFeedbackByOption?.[canonicalKey] &&
+    Array.isArray(question.optionsRu) &&
+    question.optionsRu.length === question.options.length
+  ) {
+    const ruIndex = question.optionsRu.indexOf(canonicalKey);
+    if (ruIndex >= 0 && question.options[ruIndex]) {
+      canonicalKey = question.options[ruIndex];
+    }
+  }
+  const perOption = canonicalKey ? question.mistakeFeedbackByOption?.[canonicalKey] : undefined;
   const perOptionText = perOption ? (language === 'ru' ? perOption.ru : perOption.uz) : undefined;
   return (
     perOptionText ||

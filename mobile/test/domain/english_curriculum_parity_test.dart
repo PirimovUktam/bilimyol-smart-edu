@@ -322,13 +322,17 @@ void _assertQuestionMatches(
   expect(q.text, canon['text']);
   expect(q.textRu, canon['textRu']);
   expect(q.contextSnippet, canon['contextSnippet']);
+  expect(q.contextSnippetRu, canon['contextSnippetRu']);
   expect(q.blankTemplate, canon['blankTemplate']);
   expect(q.sentenceWithError, canon['sentenceWithError']);
   expect(q.dialogueContext, _asStringList(canon['dialogueContext']));
+  expect(q.dialogueContextRu, _asStringList(canon['dialogueContextRu']));
 
   final canonOptions = _asStringList(canon['options']);
+  final canonOptionsRu = _asStringList(canon['optionsRu']);
   if (!expectPermuted) {
     expect(q.options, canonOptions);
+    expect(q.optionsRu, canonOptionsRu);
     if (q.usesOptionSelection) {
       expect(q.correctIndex, canon['correctIndex']);
     }
@@ -338,12 +342,19 @@ void _assertQuestionMatches(
         ? rawQuestion
         : permuteQuestionOptions(rawQuestion);
     expect(q.options, expectedPermuted.options);
+    expect(q.optionsRu, expectedPermuted.optionsRu);
     if (q.usesOptionSelection) {
       expect(q.correctIndex, expectedPermuted.correctIndex);
       expect(
         q.options[q.correctIndex],
         canonOptions[canon['correctIndex'] as int],
       );
+      if (canonOptionsRu.isNotEmpty) {
+        expect(
+          q.optionsRu[q.correctIndex],
+          canonOptionsRu[canon['correctIndex'] as int],
+        );
+      }
     }
   }
 
@@ -357,6 +368,7 @@ void _assertQuestionMatches(
     expect(q.matchPairs[i].id, canonPairs[i]['id']);
     expect(q.matchPairs[i].left, canonPairs[i]['left']);
     expect(q.matchPairs[i].right, canonPairs[i]['right']);
+    expect(q.matchPairs[i].rightRu, canonPairs[i]['rightRu']);
   }
 
   expect(q.orderedTokens, _asStringList(canon['orderedTokens']));
@@ -1132,7 +1144,7 @@ void main() {
           expect(parsed, isNotNull);
           expect(parsed!.kind, LessonMediaKind.audio);
           expect(parsed.language, LessonMediaLanguage.en);
-          expect(parsed.provenance, 'local-system-speech');
+          expect(parsed.provenance, 'edge-tts-neural-bre-ame');
           expect(parsed.durationSeconds, greaterThan(0));
 
           final manifestEntry = audioById[mediaMap!['id']];

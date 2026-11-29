@@ -920,6 +920,44 @@ def verify_curriculum_and_skeleton(
             if "alternateExercise" in lesson:
                 validate_question(lesson["alternateExercise"], f"{lid}.alternate", is_cp_or_exit, lesson_media, lvl)
 
+        for lesson in doc.get("lessons", []):
+            lid = lesson["id"]
+            for step in lesson.get("steps", []):
+                hn = step.get("highlightNotes") or []
+                hnr = step.get("highlightNotesRu") or []
+                if hn and (len(hnr) != len(hn) or any(not str(x).strip() for x in hnr)):
+                    errors.append(f"{lid}.{step['id']}: missing highlightNotesRu matching highlightNotes (Gate G3)")
+                for fc in step.get("flashcards") or []:
+                    ipa_ame = str(fc.get("ipaAmE") or "").strip()
+                    if not ipa_ame:
+                        errors.append(f"{lid}.{fc.get('id')}: missing GenAm ipaAmE (Gate G3)")
+                    elif "ɒ" in ipa_ame:
+                        errors.append(f"{lid}.{fc.get('id')}: ipaAmE '{ipa_ame}' contains BrE vowel 'ɒ' (Gate G3)")
+
+            q_list = [
+                *[s.get("interactiveQuestion") for s in lesson.get("steps", []) if s.get("interactiveQuestion")],
+                lesson.get("reinforcementExercise"),
+                lesson.get("alternateExercise"),
+            ]
+            for q_item in filter(None, q_list):
+                qid = q_item.get("id", "")
+                if q_item.get("optionsRu") and len(q_item["optionsRu"]) != len(q_item.get("options") or []):
+                    errors.append(f"{lid}.{qid}: optionsRu length mismatch with options (Gate G3)")
+                if q_item.get("dialogueContextRu") and len(q_item["dialogueContextRu"]) != len(q_item.get("dialogueContext") or []):
+                    errors.append(f"{lid}.{qid}: dialogueContextRu length mismatch (Gate G3)")
+                uz_hint = re.compile(r"[‘’]|o‘|g‘|\b(va|uchun|bilan|soat|kuni|qayerda|qaysi|qancha|xarid|tushmoq|burilmoq|chegirma|arzonroq|qimmatroq)\b", re.I)
+                if any(uz_hint.search(str(o)) for o in (q_item.get("options") or [])):
+                    oru = q_item.get("optionsRu") or []
+                    if len(oru) != len(q_item.get("options") or []) or any(not str(x).strip() for x in oru):
+                        errors.append(f"{lid}.{qid}: Uzbek options missing optionsRu (Gate G3)")
+                if any(uz_hint.search(str(mp.get("right", ""))) for mp in (q_item.get("matchPairs") or [])):
+                    if any(not str(mp.get("rightRu") or "").strip() for mp in (q_item.get("matchPairs") or [])):
+                        errors.append(f"{lid}.{qid}: Uzbek matchPairs.right missing rightRu (Gate G3)")
+                if any(uz_hint.search(str(ln)) for ln in (q_item.get("dialogueContext") or [])):
+                    dcr = q_item.get("dialogueContextRu") or []
+                    if len(dcr) != len(q_item.get("dialogueContext") or []) or any(not str(x).strip() for x in dcr):
+                        errors.append(f"{lid}.{qid}: Uzbek dialogueContext missing dialogueContextRu (Gate G3)")
+
         lessons_order = doc.get("lessonsOrder", [])
         if len(lessons_order) != len(set(lessons_order)):
             errors.append(f"{c_path.name}: lessonsOrder contains duplicates")

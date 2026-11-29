@@ -492,12 +492,21 @@ class DartDatasourceParser {
         const remaining = options.filter((_, idx) => idx !== current);
         remaining.splice(target, 0, correctOption);
 
+        const optionsRu = Array.isArray(q.props.optionsRu) ? q.props.optionsRu : undefined;
+        let remainingRu = optionsRu;
+        if (optionsRu && optionsRu.length === options.length) {
+          const correctRu = optionsRu[current];
+          remainingRu = optionsRu.filter((_, idx) => idx !== current);
+          remainingRu.splice(target, 0, correctRu);
+        }
+
         return {
           __kind: 'object',
           typeName: q.typeName ?? 'Question',
           props: {
             ...q.props,
             options: remaining,
+            ...(remainingRu ? { optionsRu: remainingRu } : {}),
             correctIndex: target,
           },
         };
@@ -1603,13 +1612,16 @@ interface NormalizedQuestion {
   text: string;
   textRu?: string;
   contextSnippet?: string;
+  contextSnippetRu?: string;
   blankTemplate?: string;
   sentenceWithError?: string;
   dialogueContext: string[];
+  dialogueContextRu?: string[];
   options: string[];
+  optionsRu?: string[];
   correctIndex?: number;
   acceptedAnswers: string[];
-  matchPairs: Array<{ id: string; left: string; right: string }>;
+  matchPairs: Array<{ id: string; left: string; right: string; rightRu?: string }>;
   orderedTokens: string[];
   sampleResponse?: string;
   rubricCriteria: Array<{ id: string; labelUz: string; labelRu: string }>;
@@ -1653,10 +1665,13 @@ function normalizeJsonOrWebQuestion(q: Question): NormalizedQuestion {
     text: q.text,
     textRu: q.textRu,
     contextSnippet: q.contextSnippet,
+    ...(q.contextSnippetRu ? { contextSnippetRu: q.contextSnippetRu } : {}),
     blankTemplate: q.blankTemplate,
     sentenceWithError: q.sentenceWithError,
     dialogueContext: q.dialogueContext ?? [],
+    ...(q.dialogueContextRu ? { dialogueContextRu: q.dialogueContextRu } : {}),
     options: q.options ?? [],
+    ...(q.optionsRu ? { optionsRu: q.optionsRu } : {}),
     correctIndex: OPTION_MODES.has(qType) ? q.correctIndex : undefined,
     acceptedAnswers: q.acceptedAnswers ?? [],
     matchPairs: q.matchPairs ?? [],
@@ -1698,10 +1713,12 @@ function normalizeDartQuestion(val: DartValue): NormalizedQuestion {
   const matchPairs = Array.isArray(p.matchPairs)
     ? p.matchPairs.map((item) => {
         const pair = asObj(item, 'WordMatchPair');
+        const rightRu = asStr(pair.rightRu);
         return {
           id: asStr(pair.id) ?? '',
           left: asStr(pair.left) ?? '',
           right: asStr(pair.right) ?? '',
+          ...(rightRu ? { rightRu } : {}),
         };
       })
     : [];
@@ -1731,10 +1748,13 @@ function normalizeDartQuestion(val: DartValue): NormalizedQuestion {
     text: asStr(p.text) ?? '',
     textRu: asStr(p.textRu),
     contextSnippet: asStr(p.contextSnippet),
+    ...(asStr(p.contextSnippetRu) ? { contextSnippetRu: asStr(p.contextSnippetRu) } : {}),
     blankTemplate: asStr(p.blankTemplate),
     sentenceWithError: asStr(p.sentenceWithError),
     dialogueContext: asStrList(p.dialogueContext),
+    ...(Array.isArray(p.dialogueContextRu) ? { dialogueContextRu: asStrList(p.dialogueContextRu) } : {}),
     options: asStrList(p.options),
+    ...(Array.isArray(p.optionsRu) ? { optionsRu: asStrList(p.optionsRu) } : {}),
     correctIndex: OPTION_MODES.has(qType) ? (asNum(p.correctIndex) ?? 0) : undefined,
     acceptedAnswers: asStrList(p.acceptedAnswers),
     matchPairs,
@@ -2847,9 +2867,15 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
             expect(webSeedQ.options[webSeedQ.correctIndex!]).toBe(
               canonQ.options[canonQ.correctIndex!],
             );
-            expect({ ...webSeedQ, options: [], correctIndex: undefined }).toEqual({
+            if (canonQ.optionsRu) {
+              expect(webSeedQ.optionsRu?.[webSeedQ.correctIndex!]).toBe(
+                canonQ.optionsRu[canonQ.correctIndex!],
+              );
+            }
+            expect({ ...webSeedQ, options: [], optionsRu: undefined, correctIndex: undefined }).toEqual({
               ...canonQ,
               options: [],
+              optionsRu: undefined,
               correctIndex: undefined,
             });
           } else {
@@ -2885,9 +2911,15 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
             expect(webSeedQ.options[webSeedQ.correctIndex!]).toBe(
               canonQ.options[canonQ.correctIndex!],
             );
-            expect({ ...webSeedQ, options: [], correctIndex: undefined }).toEqual({
+            if (canonQ.optionsRu) {
+              expect(webSeedQ.optionsRu?.[webSeedQ.correctIndex!]).toBe(
+                canonQ.optionsRu[canonQ.correctIndex!],
+              );
+            }
+            expect({ ...webSeedQ, options: [], optionsRu: undefined, correctIndex: undefined }).toEqual({
               ...canonQ,
               options: [],
+              optionsRu: undefined,
               correctIndex: undefined,
             });
           } else {
@@ -3011,7 +3043,7 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
         expect(q.media?.kind).toBe('audio');
         expect(q.media?.language).toBe('en');
         expect(q.media?.reviewStatus).toBe('approved');
-        expect(q.media?.provenance).toBe('local-system-speech');
+        expect(q.media?.provenance).toBe('edge-tts-neural-bre-ame');
         expect(q.media?.durationSeconds).toBeGreaterThan(0);
         expect(readApprovedLessonMedia(q.media)).toBeDefined();
 

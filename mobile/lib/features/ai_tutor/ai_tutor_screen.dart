@@ -113,12 +113,13 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
         setState(() {
           _streamingMessageId = null;
         });
+        _scrollToBottom(force: true);
       } else {
         setState(() {
           _streamingVisibleLength = nextLen;
         });
+        _scrollToBottom(force: false);
       }
-      _scrollToBottom(force: false);
     });
   }
 
@@ -283,7 +284,7 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
         );
       });
     }
-    _scrollToBottom(force: false);
+    _scrollToBottom(force: true);
   }
 
   String _historyText(String value) =>

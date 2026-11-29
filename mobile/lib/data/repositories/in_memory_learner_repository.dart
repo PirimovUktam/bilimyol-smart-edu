@@ -1109,12 +1109,16 @@ class InMemoryLearnerRepository extends ILearnerRepository {
       selectedAnswer: selectedAnswer,
       isCorrect: isCorrect,
     );
+    final lang = await storage.getLocaleCode();
+    final localizedOpts = question.localizedOptions(lang);
     String? resolvedCorrectOption;
     if (!isCorrect &&
         question.usesOptionSelection &&
         question.correctIndex >= 0 &&
         question.correctIndex < question.options.length) {
-      resolvedCorrectOption = question.options[question.correctIndex];
+      resolvedCorrectOption = question.correctIndex < localizedOpts.length
+          ? localizedOpts[question.correctIndex]
+          : question.options[question.correctIndex];
     }
     final selectedOptText =
         (question.usesOptionSelection &&
@@ -1123,17 +1127,15 @@ class InMemoryLearnerRepository extends ILearnerRepository {
         ? question.options[selectedIndex]
         : selectedAnswer;
     final optionHint = !isCorrect
-        ? question.localizedOptionFeedback(selectedOptText, 'uz')
+        ? question.localizedOptionFeedback(selectedOptText, lang)
         : null;
-    final wrongHint = (question.wrongFeedback != null &&
-            question.wrongFeedback!.trim().isNotEmpty)
-        ? question.wrongFeedback
-        : null;
+    final wrongHint = question.localizedWrongFeedback(lang);
+    final localizedExp = question.localizedExplanation(lang);
     final resolvedExplanation = isCorrect
-        ? (question.explanation.isNotEmpty ? question.explanation : null)
+        ? (localizedExp.isNotEmpty ? localizedExp : null)
         : (optionHint ??
               wrongHint ??
-              (question.explanation.isNotEmpty ? question.explanation : null));
+              (localizedExp.isNotEmpty ? localizedExp : null));
     return AnswerAttemptRecord(
       id: recorded.id,
       courseId: recorded.courseId,

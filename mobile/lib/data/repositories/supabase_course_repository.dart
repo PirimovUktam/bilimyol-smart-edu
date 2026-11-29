@@ -94,7 +94,7 @@ class SupabaseCourseRepository implements ICourseRepository {
           .where(lessons.contains)
           .toList(growable: false),
       totalStudentsEstimate:
-          (row['total_students_estimate'] as num?)?.toInt() ?? 1000,
+          (row['total_students_estimate'] as num?)?.toInt() ?? 0,
     );
   }
 
@@ -103,8 +103,10 @@ class SupabaseCourseRepository implements ICourseRepository {
       id: row['id'] as String,
       courseId: row['course_id'] as String,
       name: row['name'] as String? ?? '',
+      nameRu: row['name_ru'] as String?,
       code: row['code'] as String? ?? '',
       description: row['description'] as String? ?? '',
+      descriptionRu: row['description_ru'] as String?,
       order: (row['order_index'] as num?)?.toInt() ?? 0,
       iconName: row['icon_name'] as String? ?? 'target',
     );
@@ -122,7 +124,11 @@ class SupabaseCourseRepository implements ICourseRepository {
       text: row['text'] as String? ?? '',
       textRu: row['text_ru'] as String? ?? row['textRu'] as String?,
       contextSnippet: row['context_snippet'] as String?,
+      contextSnippetRu:
+          row['context_snippet_ru'] as String? ??
+          row['contextSnippetRu'] as String?,
       options: _strings(row['options']),
+      optionsRu: _strings(row['options_ru'] ?? row['optionsRu']),
       // learner_questions deliberately has no answer-key column. A negative
       // sentinel prevents accidental local scoring; the server RPC owns it.
       correctIndex: -1,
@@ -184,7 +190,8 @@ class SupabaseCourseRepository implements ICourseRepository {
     final rows = await client
         .from('skills')
         .select(
-          'id, course_id, name, code, description, order_index, icon_name',
+          'id, course_id, name, name_ru, code, description, description_ru, '
+          'order_index, icon_name',
         )
         .eq('course_id', courseId)
         .order('order_index');
@@ -205,7 +212,8 @@ class SupabaseCourseRepository implements ICourseRepository {
         .from('learner_questions')
         .select(
           'id, course_id, skill_id, skill_domain, cefr_level, topic, '
-          'question_type, text, text_ru, context_snippet, options, media, '
+          'question_type, text, text_ru, context_snippet, context_snippet_ru, '
+          'options, options_ru, media, '
           'difficulty, formula_latex, audio_sim_text, audio_sim_speaker, '
           'is_placement',
         )

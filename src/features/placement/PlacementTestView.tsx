@@ -4,6 +4,9 @@ import { ArrowRight, Check, ClipboardCheck, ShieldCheck, Sparkles } from 'lucide
 import { useAuth } from '@/core/context/AuthContext';
 import { useCourseStore } from '@/app/store/useCourseStore';
 import { usePlacementStore } from '@/app/store/usePlacementStore';
+import { getLocalizedCourseTitle } from '@/domain/entities/Course';
+import { getLocalizedQuestionOptions } from '@/domain/entities/Question';
+import { getLocalizedSkillName } from '@/domain/entities/Skill';
 import { readApprovedLessonMedia } from '@/domain/entities/LessonMedia';
 import { Badge } from '@/presentation/components/Badge';
 import { Button } from '@/presentation/components/Button';
@@ -61,8 +64,8 @@ export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning 
     <div className="learning-page max-w-200 space-y-6">
       <PageHeader
         title={t('assessment.initial')}
-        highlightWord="diagnostika"
-        eyebrow={course?.title ?? t('assessment.level')}
+        highlightWord={language === 'ru' ? 'диагностика' : 'diagnostika'}
+        eyebrow={course ? getLocalizedCourseTitle(course, language) : t('assessment.level')}
         description={t('assessment.optional')}
         action={course && !result ? <Button variant="outline" onClick={onStartLearning}>{t('assessment.lessonFirst')}</Button> : undefined}
       />
@@ -122,7 +125,10 @@ export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning 
                 <Progress
                   showLabel
                   value={score.score}
-                  ariaLabel={skills.find((skill) => skill.id === score.skillId)?.name ?? t('assessment.skill')}
+                  ariaLabel={(() => {
+                    const matched = skills.find((skill) => skill.id === score.skillId);
+                    return matched ? getLocalizedSkillName(matched, language) : t('assessment.skill');
+                  })()}
                   tone={score.score < 50 ? 'amber' : 'emerald'}
                 />
               </li>
@@ -151,8 +157,8 @@ export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning 
                     <div className="break-words font-bold">
                       <LearningText text={`${index + 1}. ${reviewPrompt}`} />
                     </div>
-                    <p className="break-words">{t('assessment.youSelected')}{' '}{answer.selectedOption}</p>
-                    {!answer.isCorrect && <p className="break-words font-semibold text-mint">{t('assessment.rightAnswer')}{' '}{answer.correctOption}</p>}
+                    <p className="break-words">{t('assessment.youSelected')}{' '}{language === 'ru' && answer.selectedOptionRu ? answer.selectedOptionRu : answer.selectedOption}</p>
+                    {!answer.isCorrect && <p className="break-words font-semibold text-mint">{t('assessment.rightAnswer')}{' '}{language === 'ru' && answer.correctOptionRu ? answer.correctOptionRu : answer.correctOption}</p>}
                     {reviewExplanation && (
                       <div className="break-words text-slatefine">
                         <LearningText text={reviewExplanation} />
@@ -183,33 +189,29 @@ export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning 
           <Card className="fade-up space-y-5 p-5 sm:p-7">
             {(() => {
               const promptText = language === 'ru' && question.textRu ? question.textRu : question.text;
+              const contextSnippet =
+                language === 'ru' && question.contextSnippetRu
+                  ? question.contextSnippetRu
+                  : question.contextSnippet;
               const approvedMedia = question.media ? readApprovedLessonMedia(question.media) : undefined;
-              const localizedMedia = approvedMedia
-                ? {
-                    ...approvedMedia,
-                    title:
-                      (language === 'ru' ? approvedMedia.titleRu : approvedMedia.titleUz) ||
-                      approvedMedia.title,
-                  }
-                : undefined;
               return (
                 <>
                   <div role="heading" aria-level={2} className="heading break-words text-xl font-extrabold sm:text-2xl">
                     <LearningText text={promptText} />
                   </div>
-                  {question.contextSnippet && (
-                    <p className="rounded-2xl bg-canvas p-4 text-sm leading-relaxed text-slatefine">{question.contextSnippet}</p>
+                  {contextSnippet && (
+                    <p className="rounded-2xl bg-canvas p-4 text-sm leading-relaxed text-slatefine">{contextSnippet}</p>
                   )}
                   {question.formulaLatex && <Formula source={question.formulaLatex} display />}
-                  {localizedMedia && (
+                  {approvedMedia && (
                     <LessonMediaPlayer
                       key={question.id}
-                      media={localizedMedia}
+                      media={approvedMedia}
                       accountId={account?.id}
                       lessonId={`placement_${courseId}`}
                     />
                   )}
-                  {!localizedMedia && question.audioSimText && (
+                  {!approvedMedia && question.audioSimText && (
                     <AudioSimWave transcript={question.audioSimText} speakerName={question.audioSimSpeaker ?? t('assessment.audio')} />
                   )}
                 </>
@@ -217,7 +219,7 @@ export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning 
             })()}
             <fieldset className="space-y-2.5" disabled={submitting}>
               <legend className="sr-only">{t('assessment.options')}</legend>
-              {question.options.map((option, index) => (
+              {getLocalizedQuestionOptions(question, language).map((option, index) => (
                 <label
                   key={index}
                   className={

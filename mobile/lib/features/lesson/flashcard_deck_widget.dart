@@ -105,6 +105,20 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
     return widget.allCourseFlashcards;
   }
 
+  bool get _hasDistinctImages {
+    final pool = _basePool;
+    if (pool.isEmpty) return false;
+    if (pool.length == 1) return true;
+    final seen = <String>{};
+    for (final card in pool) {
+      final path = LessonMedia.resolveAssetPath(card.imageSrc)?.trim() ?? '';
+      if (path.isEmpty || !seen.add(path)) {
+        return false;
+      }
+    }
+    return true;
+  }
+
   bool _isDueInStandaloneSrs(
     LessonFlashcard card,
     Map<String, FlashcardSrsRecord> srsMap,
@@ -243,6 +257,11 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
           const <String, FlashcardSrsRecord>{};
       _hasInitializedStandaloneFromProfile = profile != null;
       _lastSyncedSrsSignature = profile != null ? _srsSignature(srsMap) : null;
+      if (_studyMode == FlashcardStudyMode.imageToWord && !_hasDistinctImages) {
+        _studyMode = widget.standaloneSrsMode
+            ? FlashcardStudyMode.srsDue
+            : FlashcardStudyMode.enToNative;
+      }
       _queue = _buildQueueForMode(_studyMode, srsMap: srsMap);
       _reviewedIds.clear();
       _isRevealed = false;
@@ -251,15 +270,19 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
   }
 
   void _selectStudyMode(FlashcardStudyMode mode) {
+    final effectiveMode =
+        (mode == FlashcardStudyMode.imageToWord && !_hasDistinctImages)
+            ? FlashcardStudyMode.enToNative
+            : mode;
     final profile = ref.read(learnerStateNotifierProvider).valueOrNull;
     final srsMap =
         profile?.flashcardSrsByCourse[widget.courseId] ??
         const <String, FlashcardSrsRecord>{};
     setState(() {
-      _studyMode = mode;
+      _studyMode = effectiveMode;
       _hasInitializedStandaloneFromProfile = profile != null;
       _lastSyncedSrsSignature = profile != null ? _srsSignature(srsMap) : null;
-      _queue = _buildQueueForMode(mode, srsMap: srsMap);
+      _queue = _buildQueueForMode(effectiveMode, srsMap: srsMap);
       _reviewedIds.clear();
       _isRevealed = false;
       _resetCardAudioState();
@@ -453,11 +476,12 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
   }
 
   Widget _buildModeSelector(bool isRu) {
-    final modes = widget.standaloneSrsMode
-        ? FlashcardStudyMode.values
-        : FlashcardStudyMode.values
-              .where((m) => m != FlashcardStudyMode.srsDue)
-              .toList();
+    final modes = (widget.standaloneSrsMode
+            ? FlashcardStudyMode.values
+            : FlashcardStudyMode.values
+                  .where((m) => m != FlashcardStudyMode.srsDue))
+        .where((m) => _hasDistinctImages || m != FlashcardStudyMode.imageToWord)
+        .toList();
     return Padding(
       padding: const EdgeInsets.only(bottom: 12),
       child: Wrap(

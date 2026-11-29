@@ -31,6 +31,7 @@ export interface GenerateQuestionRequest {
   skillId: string;
   skillName?: string;
   difficulty: 'easy' | 'medium' | 'hard';
+  language?: 'uz' | 'ru';
   learnerScore?: number;
   recentMistakes?: string[];
 }
@@ -53,6 +54,7 @@ export interface GenerateReinforcementRequest {
   skillName?: string;
   misconceptionTitle?: string;
   previousQuestionText?: string;
+  language?: 'uz' | 'ru';
 }
 
 export interface GenerateLessonRequest {

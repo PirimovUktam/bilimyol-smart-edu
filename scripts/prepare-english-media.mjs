@@ -168,30 +168,95 @@ function encodeCanonicalWave(samples, sampleRate, channels, bitsPerSample) {
 }
 
 function synthesizeAudio(manifest, webDir, flutterDir) {
-  if (process.platform !== 'win32') {
-    throw new Error('System.Speech TTS regeneration requires Windows (win32). Run with --skip-audio on non-Windows.');
-  }
-
   const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'bilimyol-english-tts-'));
   try {
-    const jobs = [];
+    const neuralJobs = [];
+    const sapiJobs = [];
     for (const item of manifest.audio) {
       item.segments.forEach((seg, index) => {
-        jobs.push({
-          id: `${item.id}__${index}`,
-          voice: seg.voice,
-          rate: Number.isFinite(seg.rate) ? Math.trunc(seg.rate) : 0,
-          text: seg.text,
-          outPath: path.join(tmpDir, `${item.id}__${index}.wav`),
-        });
+        const outPath = path.join(tmpDir, `${item.id}__${index}.wav`);
+        const isNeural = typeof seg.voice === 'string' && /Neural$/i.test(seg.voice);
+        if (isNeural) {
+          const rateNum = Number.isFinite(seg.rate) ? Math.trunc(seg.rate) : 0;
+          const pct = rateNum === 0 ? '+0%' : `${rateNum > 0 ? '+' : ''}${rateNum * 5}%`;
+          neuralJobs.push({
+            id: `${item.id}__${index}`,
+            voice: seg.voice,
+            rate: pct,
+            text: seg.text,
+            mp3Path: path.join(tmpDir, `${item.id}__${index}.mp3`),
+            outPath,
+          });
+        } else {
+          sapiJobs.push({
+            id: `${item.id}__${index}`,
+            voice: seg.voice,
+            rate: Number.isFinite(seg.rate) ? Math.trunc(seg.rate) : 0,
+            text: seg.text,
+            outPath,
+          });
+        }
       });
     }
 
-    const jobsPath = path.join(tmpDir, 'jobs.json');
-    const psScriptPath = path.join(tmpDir, 'synthesize.ps1');
-    fs.writeFileSync(jobsPath, JSON.stringify(jobs, null, 2), 'utf8');
+    if (neuralJobs.length > 0) {
+      const jobsPath = path.join(tmpDir, 'neural_jobs.json');
+      const pyScriptPath = path.join(tmpDir, 'synthesize_neural.py');
+      fs.writeFileSync(jobsPath, JSON.stringify(neuralJobs, null, 2), 'utf8');
+      const pyScript = `
+import asyncio, json, subprocess, sys
+import edge_tts
 
-    const psScript = `
+async def synth_one(job, sem):
+    async with sem:
+        comm = edge_tts.Communicate(job["text"], voice=job["voice"], rate=job["rate"])
+        await comm.save(job["mp3Path"])
+        subprocess.run(
+            ["ffmpeg", "-y", "-loglevel", "error", "-i", job["mp3Path"], "-ar", "${manifest.sampleRate}", "-ac", "${manifest.channels}", "-c:a", "pcm_s16le", job["outPath"]],
+            check=True,
+        )
+        import wave, struct
+        with wave.open(job["outPath"], "rb") as w:
+            params = w.getparams()
+            samples = list(struct.unpack("<" + "h" * w.getnframes(), w.readframes(w.getnframes())))
+        sr = params.framerate
+        max_silence = int(sr * 0.08)
+        out = []
+        silent_run = 0
+        # Trim leading/trailing pure silence slightly and cap mid-phrase pauses at 80ms
+        for s in samples:
+            if abs(s) < 180:
+                silent_run += 1
+                if silent_run <= max_silence:
+                    out.append(s)
+            else:
+                silent_run = 0
+                out.append(s)
+        with wave.open(job["outPath"], "wb") as w:
+            w.setparams(params)
+            w.writeframes(struct.pack("<" + "h" * len(out), *out))
+
+async def main():
+    with open(sys.argv[1], "r", encoding="utf-8") as f:
+        jobs = json.load(f)
+    sem = asyncio.Semaphore(6)
+    await asyncio.gather(*(synth_one(j, sem) for j in jobs))
+
+asyncio.run(main())
+`;
+      fs.writeFileSync(pyScriptPath, pyScript, 'utf8');
+      execFileSync('python', [pyScriptPath, jobsPath], { stdio: 'inherit' });
+    }
+
+    if (sapiJobs.length > 0) {
+      if (process.platform !== 'win32') {
+        throw new Error('System.Speech TTS regeneration requires Windows (win32).');
+      }
+      const jobsPath = path.join(tmpDir, 'sapi_jobs.json');
+      const psScriptPath = path.join(tmpDir, 'synthesize.ps1');
+      fs.writeFileSync(jobsPath, JSON.stringify(sapiJobs, null, 2), 'utf8');
+
+      const psScript = `
 param([string]$JobsFile)
 $ErrorActionPreference = 'Stop'
 $gac = Get-ChildItem -Recurse 'C:\\Windows\\Microsoft.NET\\assembly\\GAC_MSIL\\System.Speech' -Filter 'System.Speech.dll' | Select-Object -First 1
@@ -218,13 +283,14 @@ try {
   $synth.Dispose()
 }
 `;
-    fs.writeFileSync(psScriptPath, psScript, 'utf8');
+      fs.writeFileSync(psScriptPath, psScript, 'utf8');
 
-    execFileSync(
-      'powershell.exe',
-      ['-NoProfile', '-NonInteractive', '-ExecutionPolicy', 'Bypass', '-File', psScriptPath, '-JobsFile', jobsPath],
-      { stdio: 'inherit' },
-    );
+      execFileSync(
+        'powershell.exe',
+        ['-NoProfile', '-NonInteractive', '-ExecutionPolicy', 'Bypass', '-File', psScriptPath, '-JobsFile', jobsPath],
+        { stdio: 'inherit' },
+      );
+    }
 
     const bitsPerSample = manifest.sampleWidthBytes * 8;
     for (const item of manifest.audio) {

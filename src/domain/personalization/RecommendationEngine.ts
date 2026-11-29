@@ -1,7 +1,7 @@
 import { Recommendation } from '../entities/Recommendation';
 import { SkillScore } from '../entities/SkillScore';
-import { LearningPath } from '../entities/LearningPathNode';
-import { Skill } from '../entities/Skill';
+import { LearningPath, getLocalizedNodeDescription, getLocalizedNodeTitle } from '../entities/LearningPathNode';
+import { Skill, getLocalizedSkillName } from '../entities/Skill';
 import { LearnerProfile } from '../entities/LearnerProfile';
 import { ADAPTIVE_THRESHOLDS } from '@/core/constants/adaptiveThresholds';
 import { AdaptiveCycleEngine } from './AdaptiveCycleEngine';
@@ -16,8 +16,10 @@ export class RecommendationEngine {
     skills: Skill[],
     skillScores: Record<string, SkillScore>,
     roadmap: LearningPath,
-    profile?: LearnerProfile | null
+    profile?: LearnerProfile | null,
+    language: 'uz' | 'ru' = 'uz'
   ): Recommendation {
+    const isRu = language === 'ru';
     const effectiveSkills: Skill[] = [...skills];
     const effectiveScores: Record<string, SkillScore> = {
       ...(courseId !== 'course_eng_01' ? (profile?.placementSkillScoresByCourse?.[courseId] ?? {}) : {}),
@@ -38,9 +40,11 @@ export class RecommendationEngine {
           effectiveSkills.push({
             id: node.skillId,
             courseId: node.courseId,
-            name: node.title,
+            name: getLocalizedNodeTitle(node, language),
+            nameRu: node.titleRu,
             code: node.skillId.toUpperCase(),
-            description: node.description ?? '',
+            description: getLocalizedNodeDescription(node, language),
+            descriptionRu: node.descriptionRu,
             order: node.order,
             iconName: 'calculator',
           });
@@ -73,7 +77,9 @@ export class RecommendationEngine {
 
     const weakestSkillId = weakestSkill ? (weakestSkill as SkillScore).skillId : '';
     const targetSkill = effectiveSkills.find((s) => s.id === weakestSkillId);
-    const targetSkillName = targetSkill ? targetSkill.name : 'Asosiy mavzu';
+    const targetSkillName = targetSkill
+      ? getLocalizedSkillName(targetSkill, language)
+      : (isRu ? 'Базовая тема' : 'Asosiy mavzu');
 
     // 2. Find next active node in roadmap (respecting RouteEngine.activeNodeId first)
     const activeNode =
@@ -84,6 +90,8 @@ export class RecommendationEngine {
         (n) => n.status === 'reinforcement' || n.status === 'available' || n.status === 'in_progress'
       ) ||
       roadmap.nodes[0];
+
+    const activeNodeTitle = activeNode ? getLocalizedNodeTitle(activeNode, language) : targetSkillName;
 
     const isReinforcement = activeNode
       ? activeNode.isReinforcement ||
@@ -101,41 +109,62 @@ export class RecommendationEngine {
       skillScores: effectiveScores,
       roadmap,
       profile,
+      locale: language,
     });
     const explainableFactors = AdaptiveCycleEngine.buildExplainableFactors({
       skills: effectiveSkills,
       skillScores: effectiveScores,
       roadmap,
       profile,
+      locale: language,
     });
     const dailyMicroTasks = AdaptiveCycleEngine.buildDailyMicroTasks({
       skills: effectiveSkills,
       skillScores: effectiveScores,
       roadmap,
       profile,
+      locale: language,
     });
 
     return {
       id: `rec_${courseId}_${Date.now()}`,
       courseId,
       title: isReinforcement
-        ? `Mustahkamlash: ${targetSkillName}`
+        ? isRu
+          ? `Закрепление: ${targetSkillName}`
+          : `Mustahkamlash: ${targetSkillName}`
         : isTargetedPractice
-        ? `Maqsadli mashq: ${targetSkillName}`
-        : `Bugungi Reja: ${activeNode ? activeNode.title : targetSkillName}`,
+        ? isRu
+          ? `Целевая практика: ${targetSkillName}`
+          : `Maqsadli mashq: ${targetSkillName}`
+        : isRu
+        ? `План на сегодня: ${activeNodeTitle}`
+        : `Bugungi Reja: ${activeNodeTitle}`,
       subtitle: isReinforcement
-        ? `Aniqlangan bo‘shliqni to‘ldirish uchun maxsus 5 daqiqalik mashq`
+        ? isRu
+          ? 'Специальное 5-минутное упражнение для закрытия пробела'
+          : 'Aniqlangan bo‘shliqni to‘ldirish uchun maxsus 5 daqiqalik mashq'
         : isTargetedPractice
-        ? `50–69% oraliqdagi natijani 70%+ darajaga ko‘tarish mashqi`
-        : `Keyingi bosqichga o‘tish va o‘zlashtirish darajasini oshirish`,
+        ? isRu
+          ? 'Практика для подъёма результата с 50–69% до 70%+'
+          : '50–69% oraliqdagi natijani 70%+ darajaga ko‘tarish mashqi'
+        : isRu
+        ? 'Переход к следующему этапу и повышение уровня освоения'
+        : 'Keyingi bosqichga o‘tish va o‘zlashtirish darajasini oshirish',
       targetSkillId: targetSkill ? targetSkill.id : '',
       targetSkillName,
       targetNodeId: activeNode ? activeNode.id : '',
       reason: weakestScoreValue < ADAPTIVE_THRESHOLDS.TARGETED_PRACTICE_MIN
-        ? `Ushbu ko‘nikma hozirda ${weakestScoreValue}% darajasida. Tavsiya etilgan mashq orqali uni 60%+ darajaga ko‘taring.`
+        ? isRu
+          ? `Текущий уровень навыка — ${weakestScoreValue}%. Выполните рекомендуемую практику, чтобы поднять его до 60%+.`
+          : `Ushbu ko‘nikma hozirda ${weakestScoreValue}% darajasida. Tavsiya etilgan mashq orqali uni 60%+ darajaga ko‘taring.`
         : isTargetedPractice
-        ? `Ushbu ko‘nikma hozirda ${weakestScoreValue}% (50–69%) darajasida. 70%+ mustahkam bosqichga chiqish uchun maqsadli mashqni bajaring.`
-        : `O‘zlashtirish sur’atini saqlab qolish uchun rejadagi darsni davom ettiring.`,
+        ? isRu
+          ? `Текущий уровень навыка — ${weakestScoreValue}% (50–69%). Выполните целевую практику для уверенного уровня 70%+.`
+          : `Ushbu ko‘nikma hozirda ${weakestScoreValue}% (50–69%) darajasida. 70%+ mustahkam bosqichga chiqish uchun maqsadli mashqni bajaring.`
+        : isRu
+        ? 'Продолжайте урок по плану, чтобы сохранить темп освоения.'
+        : 'O‘zlashtirish sur’atini saqlab qolish uchun rejadagi darsni davom ettiring.',
       suggestedMinutes: isReinforcement ? 5 : activeNode ? activeNode.estimatedMinutes : 15,
       priority: weakestScoreValue < ADAPTIVE_THRESHOLDS.TARGETED_PRACTICE_MIN ? 'high' : 'medium',
       explainableFactors,

@@ -492,13 +492,18 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
     const q = data.question;
     const review = data.result?.answers.map((a: {
       question_id: string; selected_index: number; is_correct: boolean; time_spent_seconds: number;
-      question_text: string; question_text_ru?: string; selected_option: string; correct_option: string;
+      question_text: string; question_text_ru?: string; selected_option: string; selected_option_ru?: string;
+      correct_option: string; correct_option_ru?: string;
       explanation: string; explanation_ru?: string;
     }) => ({
       questionId: a.question_id, selectedIndex: a.selected_index, isCorrect: a.is_correct,
       timeSpentSeconds: a.time_spent_seconds, questionText: a.question_text,
       ...(a.question_text_ru ? { questionTextRu: a.question_text_ru } : {}),
-      selectedOption: a.selected_option, correctOption: a.correct_option, explanation: a.explanation,
+      selectedOption: a.selected_option,
+      ...(a.selected_option_ru ? { selectedOptionRu: a.selected_option_ru } : {}),
+      correctOption: a.correct_option,
+      ...(a.correct_option_ru ? { correctOptionRu: a.correct_option_ru } : {}),
+      explanation: a.explanation,
       ...(a.explanation_ru ? { explanationRu: a.explanation_ru } : {}),
     }));
     const serverSkillScores: Record<string, SkillScore> = {};
@@ -530,7 +535,11 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
       question: q ? {
         id: q.id, courseId: q.course_id, skillId: q.skill_id, text: q.text,
         ...(q.text_ru ? { textRu: q.text_ru } : {}),
-        options: q.options, contextSnippet: q.context_snippet, formulaLatex: q.formula_latex,
+        options: q.options,
+        ...(Array.isArray(q.options_ru) && q.options_ru.length > 0 ? { optionsRu: q.options_ru } : {}),
+        contextSnippet: q.context_snippet,
+        ...(q.context_snippet_ru ? { contextSnippetRu: q.context_snippet_ru } : {}),
+        formulaLatex: q.formula_latex,
         audioSimText: q.audio_sim_text, audioSimSpeaker: q.audio_sim_speaker,
         ...(q.media ? { media: q.media } : {}),
         difficulty: 'medium', explanation: '',

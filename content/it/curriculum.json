@@ -34,6 +34,14 @@
             "`x = 10` — butun son (`int`), `*` ko‘paytirish va `//` butun bo‘lish amali",
             "`matn = \"4\"` — satr (`str`); `\"4\" + \"5\"` satrlarni ulab `\"45\"` qaytaradi",
             "`int(\"7\")` matnni `7` butun soniga aylantiradi"
+          ],
+          "titleRu": "1. Переменная, число и строка",
+          "subtitleRu": "Типы данных, операторы и функция int()",
+          "contentRu": "В Python переменная — это имя, хранящее значение. Цифры без кавычек считаются целым числом (`int`), а текст внутри кавычек — строкой (`str`). Арифметические операции `+`, `*`, `/` и целочисленное деление `//` работают с числами, а `int()` превращает числовую строку в целое число.",
+          "highlightNotesRu": [
+            "`x = 10` — целое число (`int`), `*` умножение и `//` целочисленное деление",
+            "`text = \"4\"` — строка (`str`); `\"4\" + \"5\"` склеивает строки в `\"45\"`",
+            "`int(\"7\")` преобразует строку в целое число `7`"
           ]
         },
         {
@@ -42,7 +50,10 @@
           "type": "visual_example",
           "title": "2. Ishlangan misol",
           "subtitle": "Sonlarni hisoblash va satrlarni birlashtirish",
-          "content": "Quyidagi Python kodida tur almashtirish, arifmetika va satrlarni ulash natijalarini taqqoslang:\n```python\na = 5 + 3\nb = 5 * 3\nc = 10 // 3\nquantity = \"7\"\nprint(int(quantity) + 2)\nprint(\"4\" + \"5\")\n```\n`a = 8`, `b = 15`, `c = 3` bo‘ladi. `print(int(quantity) + 2)` ekranga `9`, `print(\"4\" + \"5\")` esa satrlarni ketma-ket ulab `45` chiqaradi."
+          "content": "Quyidagi Python kodida tur almashtirish, arifmetika va satrlarni ulash natijalarini taqqoslang:\n```python\na = 5 + 3\nb = 5 * 3\nc = 10 // 3\nquantity = \"7\"\nprint(int(quantity) + 2)\nprint(\"4\" + \"5\")\n```\n`a = 8`, `b = 15`, `c = 3` bo‘ladi. `print(int(quantity) + 2)` ekranga `9`, `print(\"4\" + \"5\")` esa satrlarni ketma-ket ulab `45` chiqaradi.",
+          "titleRu": "2. Разобранный пример",
+          "subtitleRu": "Вычисления с числами и конкатенация строк",
+          "contentRu": "Сравните преобразование типов, арифметику и склейку строк в этом коде Python:\n```python\na = 5 + 3\nb = 5 * 3\nc = 10 // 3\nquantity = \"7\"\nprint(int(quantity) + 2)\nprint(\"4\" + \"5\")\n```\nЗдесь `a = 8`, `b = 15`, `c = 3`. `print(int(quantity) + 2)` выведет `9`, а `print(\"4\" + \"5\")` соединит строки подряд и выведет `45`."
         },
         {
           "id": "lesson_it_python_01_test",
@@ -64,8 +75,14 @@
             ],
             "difficulty": "medium",
             "explanation": "`int(\"12\")` matnni `12` butun soniga aylantiradi va `12 + 6 = 18` ekranga chiqadi.",
-            "wrongFeedback": "`int(\"12\")` satrni `12` butun soniga aylantiradi; unga `6` sonini qo‘shib natijani yozing."
-          }
+            "wrongFeedback": "`int(\"12\")` satrni `12` butun soniga aylantiradi; unga `6` sonini qo‘shib natijani yozing.",
+            "textRu": "Какой результат выведет на экран команда Python `print(int(\"12\") + 6)`?",
+            "explanationRu": "`int(\"12\")` преобразует строку в целое число `12`, и `12 + 6 = 18` выводится на экран.",
+            "wrongFeedbackRu": "`int(\"12\")` превращает строку в целое число `12`; прибавьте к нему `6` и введите сумму."
+          },
+          "titleRu": "3. Проверьте свои знания",
+          "subtitleRu": "Преобразование типов и расчёт",
+          "contentRu": "Вычислите результат кода и введите ответ."
         }
       ],
       "reinforcementExercise": {
@@ -81,8 +98,31 @@
         ],
         "correctIndex": 0,
         "difficulty": "medium",
-        "explanation": "Ikkala operand matn bo‘lgani uchun `+` amali ularni ketma-ket birlashtirib `\"62\"` qaytaradi."
-      }
+        "explanation": "Ikkala operand matn bo‘lgani uchun `+` amali ularni ketma-ket birlashtirib `\"62\"` qaytaradi.",
+        "textRu": "Какое значение вернёт выражение `\"6\" + \"2\"` в Python?",
+        "explanationRu": "Так как оба операнда — строки, оператор `+` соединяет их подряд и возвращает `\"62\"`.",
+        "wrongFeedbackRu": "Кавычки означают строки (`str`), а не числа: операция `+` соединяет два текста подряд.",
+        "mistakeFeedbackByOption": {
+          "\"62\"": {
+            "uz": "To‘g‘ri! Ikkala qiymat satr bo‘lgani uchun ketma-ket ulanib \"62\" hosil bo‘ladi.",
+            "ru": "Верно! Оба значения строковые, поэтому они соединяются подряд в \"62\"."
+          },
+          "8": {
+            "uz": "Qo‘shtirnoqsiz 6 + 2 arifmetik qo‘shish bo‘ladi; bu yerda operandlar matn (`str`).",
+            "ru": "Арифметическое сложение 6 + 2 сработало бы без кавычек, но здесь оба операнда — строки (`str`)."
+          },
+          "12": {
+            "uz": "`+` belgisi ko‘paytirish emas; matnlar o‘zaro birlashtiriladi.",
+            "ru": "Оператор `+` не умножает значения, а соединяет две строки."
+          },
+          "\"8\"": {
+            "uz": "Python qo‘shtirnoq ichidagi matnlarni songa aylantirib qo‘shmaydi — belgilarni ulaydi.",
+            "ru": "Python не вычисляет сумму внутри кавычек автоматически — он склеивает символы строк."
+          }
+        }
+      },
+      "titleRu": "Типы данных и значения в Python",
+      "summaryRu": "Переменная — это имя, связанное со значением. Строки пишутся в кавычках, целые числа — без кавычек; int() преобразует числовую строку в целое число."
     },
     {
       "id": "lesson_it_python_02",
@@ -103,6 +143,14 @@
             "Shart qatori oxirida ikki nuqta `:` yoziladi",
             "Blok ichidagi qatorlar 4 bo‘shliq chekinish (indentation) bilan boshlanadi",
             "Tenglikni tekshirish `==`, qiymat berish esa `=` belgisidir"
+          ],
+          "titleRu": "1. Логика ветвления",
+          "subtitleRu": "Блоки if, elif и else",
+          "contentRu": "Оператор `if` выполняет блок команд, когда условие истинно (`True`). Для дополнительных условий используется `elif`, а если ни одно не выполнилось — срабатывает `else`. Для сравнения применяются `>`, `<`, `>=`, `==`.",
+          "highlightNotesRu": [
+            "В конце строки с условием обязательно ставится двоеточие `:`",
+            "Строки внутри блока начинаются с отступа в 4 пробела (indentation)",
+            "Проверка равенства — `==`, а присваивание значения — `=`"
           ]
         },
         {
@@ -111,7 +159,10 @@
           "type": "visual_example",
           "title": "2. Ishlangan misol",
           "subtitle": "Ball bo‘yicha baholash kodi",
-          "content": "Quyidagi Python kodida chekinish va tarmoqlanish qanday ishlashiga e’tibor bering:\n```python\nscore = 75\nif score >= 80:\n    print(\"A'lo\")\nelif score >= 60:\n    print(\"Yaxshi\")\nelse:\n    print(\"Qayta urining\")\n```\n`score = 75` bo‘lgani uchun birinchi shart (`75 >= 80`) yolg‘on, ikkinchi shart (`75 >= 60`) rost bo‘ladi va ekranga `Yaxshi` chiqadi."
+          "content": "Quyidagi Python kodida chekinish va tarmoqlanish qanday ishlashiga e’tibor bering:\n```python\nscore = 75\nif score >= 80:\n    print(\"A'lo\")\nelif score >= 60:\n    print(\"Yaxshi\")\nelse:\n    print(\"Qayta urining\")\n```\n`score = 75` bo‘lgani uchun birinchi shart (`75 >= 80`) yolg‘on, ikkinchi shart (`75 >= 60`) rost bo‘ladi va ekranga `Yaxshi` chiqadi.",
+          "titleRu": "2. Разобранный пример",
+          "subtitleRu": "Код оценивания по баллам",
+          "contentRu": "Обратите внимание на отступы и ветвление в этом коде Python:\n```python\nscore = 75\nif score >= 80:\n    print(\"A'lo\")\nelif score >= 60:\n    print(\"Yaxshi\")\nelse:\n    print(\"Qayta urining\")\n```\nТак как `score = 75`, первое условие (`75 >= 80`) ложно, второе (`75 >= 60`) истинно, и на экран выводится `Yaxshi`."
         },
         {
           "id": "lesson_it_python_02_test",
@@ -133,8 +184,14 @@
             ],
             "difficulty": "medium",
             "explanation": "`12 > 20` sharti yolg‘on bo‘lgani uchun `else` bloki bajariladi: `12 * 2 = 24`, ekranga `24` chiqadi.",
-            "wrongFeedback": "`12 > 20` shartini tekshiring: u yolg‘on bo‘lsa `else` ichidagi ko‘paytirish amali bajariladi."
-          }
+            "wrongFeedback": "`12 > 20` shartini tekshiring: u yolg‘on bo‘lsa `else` ichidagi ko‘paytirish amali bajariladi.",
+            "textRu": "Какое число выведет на экран следующий код Python?\n```python\ntemp = 12\nif temp > 20:\n    print(temp + 5)\nelse:\n    print(temp * 2)\n```",
+            "explanationRu": "Условие `12 > 20` ложно, поэтому выполняется ветка `else`: `12 * 2 = 24`, и на экран выводится `24`.",
+            "wrongFeedbackRu": "Проверьте условие `12 > 20`: если оно ложно, выполняется умножение в блоке `else`."
+          },
+          "titleRu": "3. Проверьте свои знания",
+          "subtitleRu": "Определение результата if / else",
+          "contentRu": "Запишите число, которое программа выведет на экран."
         }
       ],
       "reinforcementExercise": {
@@ -150,8 +207,31 @@
         ],
         "correctIndex": 0,
         "difficulty": "easy",
-        "explanation": "`==` ikki qiymat tengligini tekshiradi (`True` yoki `False` qaytaradi), `=` esa o‘zgaruvchiga qiymat yuklaydi."
-      }
+        "explanation": "`==` ikki qiymat tengligini tekshiradi (`True` yoki `False` qaytaradi), `=` esa o‘zgaruvchiga qiymat yuklaydi.",
+        "textRu": "Какой оператор используется в Python для проверки равенства двух значений в условии?",
+        "explanationRu": "`==` проверяет равенство двух значений (возвращает `True` или `False`), а `=` присваивает значение переменной.",
+        "wrongFeedbackRu": "Один знак равно присваивает значение; вспомните двойной оператор сравнения в Python.",
+        "mistakeFeedbackByOption": {
+          "==": {
+            "uz": "To‘g‘ri! Python’da tenglik sharti `==` operatori bilan tekshiriladi.",
+            "ru": "Верно! В Python сравнение на равенство записывается оператором `==`."
+          },
+          "=": {
+            "uz": "Bitta `=` o‘zgaruvchiga qiymat yuklash (assignment) operatori, shart tekshirish emas.",
+            "ru": "Одиночное `=` — это оператор присваивания, а не сравнения."
+          },
+          ":=": {
+            "uz": "`:=` Python’da morj operatori (walrus assignment) bo‘lib, tenglikni solishtirmaydi.",
+            "ru": "`:=` — моржовый оператор присваивания внутри выражений, он не проверяет равенство."
+          },
+          "!==": {
+            "uz": "`!==` JavaScript’dagi qat’iy tengsizlik operatori bo‘lib, Python’da mavjud emas.",
+            "ru": "`!==` используется в JavaScript для строгого неравенства и вызывает синтаксическую ошибку в Python."
+          }
+        }
+      },
+      "titleRu": "Условные операторы (if / elif / else)",
+      "summaryRu": "Условные операторы позволяют программе принимать решения. Внутри условий в Python строки пишутся с отступом в 4 пробела."
     },
     {
       "id": "lesson_it_python_03",
@@ -172,6 +252,14 @@
             "`range(4)` → `0, 1, 2, 3` (jami 4 ta qadam)",
             "`n % 2 == 0` juft sonni tekshiradi (`%` — bo‘lish qoldig‘i)",
             "Sikl barcha elementlar tugaganda avtomatik yakunlanadi"
+          ],
+          "titleRu": "1. Повторяющиеся процессы",
+          "subtitleRu": "Цикл for и диапазон range(n)",
+          "contentRu": "Для многократного выполнения одних и тех же действий используется цикл `for`. Функция `range(n)` даёт `n` чисел начиная с `0` (`0, 1, ..., n - 1`). Каждая строка тела цикла сдвигается внутрь на 4 пробела.",
+          "highlightNotesRu": [
+            "`range(4)` → `0, 1, 2, 3` (всего 4 шага)",
+            "`n % 2 == 0` проверяет чётность числа (`%` — остаток от деления)",
+            "Цикл автоматически завершается после перебора всех элементов"
           ]
         },
         {
@@ -180,7 +268,10 @@
           "type": "visual_example",
           "title": "2. Ishlangan misol",
           "subtitle": "Sikl yordamida yig‘indi hisoblash",
-          "content": "Quyidagi kod `0` dan `3` gacha bo‘lgan sonlarni yig‘indiga qo‘shadi:\n```python\ntotal = 0\nfor i in range(4):\n    total = total + i\nprint(total)\n```\n`i` ketma-ket `0, 1, 2, 3` qiymatlarini oladi. Yig‘indi `0 + 1 + 2 + 3 = 6` bo‘lib, ekranga `6` chiqadi."
+          "content": "Quyidagi kod `0` dan `3` gacha bo‘lgan sonlarni yig‘indiga qo‘shadi:\n```python\ntotal = 0\nfor i in range(4):\n    total = total + i\nprint(total)\n```\n`i` ketma-ket `0, 1, 2, 3` qiymatlarini oladi. Yig‘indi `0 + 1 + 2 + 3 = 6` bo‘lib, ekranga `6` chiqadi.",
+          "titleRu": "2. Разобранный пример",
+          "subtitleRu": "Подсчёт суммы в цикле",
+          "contentRu": "Следующий код складывает числа от `0` до `3`:\n```python\ntotal = 0\nfor i in range(4):\n    total = total + i\nprint(total)\n```\nПеременная `i` по очереди принимает значения `0, 1, 2, 3`. Сумма `0 + 1 + 2 + 3 = 6`, поэтому на экран выводится `6`."
         },
         {
           "id": "lesson_it_python_03_test",
@@ -202,8 +293,14 @@
             ],
             "difficulty": "medium",
             "explanation": "Ro‘yxatdagi juft sonlar `4`, `6` va `8` (`n % 2 == 0`), ularning yig‘indisi `4 + 6 + 8 = 18`.",
-            "wrongFeedback": "Ro‘yxatdagi faqat juft sonlarni ajratib, ularning yig‘indisini hisoblang."
-          }
+            "wrongFeedback": "Ro‘yxatdagi faqat juft sonlarni ajratib, ularning yig‘indisini hisoblang.",
+            "textRu": "Какое число выведет на экран следующий код Python?\n```python\ntotal = 0\nfor n in [3, 4, 6, 8]:\n    if n % 2 == 0:\n        total = total + n\nprint(total)\n```",
+            "explanationRu": "Чётные числа в списке (`n % 2 == 0`) — это `4`, `6` и `8`, их сумма равна `4 + 6 + 8 = 18`.",
+            "wrongFeedbackRu": "Отберите из списка только те числа, которые делятся на 2 без остатка, и сложите их."
+          },
+          "titleRu": "3. Проверьте свои знания",
+          "subtitleRu": "Вычислите результат цикла",
+          "contentRu": "Запишите число, которое выведется на экран после завершения цикла."
         }
       ],
       "reinforcementExercise": {
@@ -219,8 +316,37 @@
         ],
         "correctIndex": 0,
         "difficulty": "easy",
-        "explanation": "`range(6)` ketma-ketligi `0, 1, 2, 3, 4, 5` qiymatlaridan iborat, demak sikl 6 marta ishlaydi."
-      }
+        "explanation": "`range(6)` ketma-ketligi `0, 1, 2, 3, 4, 5` qiymatlaridan iborat, demak sikl 6 marta ishlaydi.",
+        "textRu": "Сколько чисел выведет на экран следующий цикл `for`?\n```python\nfor k in range(6):\n    print(k)\n```",
+        "explanationRu": "Последовательность `range(6)` состоит из `0, 1, 2, 3, 4, 5`, значит цикл сработает 6 раз.",
+        "wrongFeedbackRu": "Вспомните: `range(n)` начинается с 0 и останавливается перед `n`, выдавая ровно `n` чисел.",
+        "optionsRu": [
+          "6 чисел",
+          "5 чисел",
+          "7 чисел",
+          "1 число"
+        ],
+        "mistakeFeedbackByOption": {
+          "6 ta": {
+            "uz": "To‘g‘ri! 0, 1, 2, 3, 4, 5 — jami 6 ta son chiqadi.",
+            "ru": "Верно! Выведутся числа 0, 1, 2, 3, 4, 5 — всего 6 чисел."
+          },
+          "5 ta": {
+            "uz": "`range(6)` ning oxirgi soni 5 bo‘lsa-da, sanash 0 dan boshlangani uchun elementlar soni ko‘proq.",
+            "ru": "Хотя последнее число — 5, отсчёт начинается с 0, поэтому шагов больше."
+          },
+          "7 ta": {
+            "uz": "`range(6)` ichiga 6 ning o‘zi kirmaydi, u 5 da to‘xtaydi.",
+            "ru": "Само число 6 не включается в `range(6)` — счёт завершается на 5."
+          },
+          "1 ta": {
+            "uz": "`for` sikli ketma-ketlikning barcha elementlari bo‘ylab aylanadi, faqat bitta qiymat bilan to‘xtamaydi.",
+            "ru": "Цикл `for` проходит по всем элементам диапазона, а не ограничивается одним шагом."
+          }
+        }
+      },
+      "titleRu": "Цикл for и функция range()",
+      "summaryRu": "Цикл for перебирает элементы последовательности. Функция range(n) генерирует целые числа от 0 до n - 1."
     },
     {
       "id": "lesson_it_web_01",
@@ -242,6 +368,15 @@
             "`<nav>...</nav>` — bo‘limlar bo‘ylab navigatsiya",
             "`<h1>...</h1>` — birinchi darajali asosiy sarlavha",
             "`<img>`, `<br>`, `<input>` — toq (void) teglar, ular yopiluvchi tegsiz yoziladi"
+          ],
+          "titleRu": "1. Семантические и одиночные HTML-теги",
+          "subtitleRu": "Теги и их назначение",
+          "contentRu": "HTML-теги определяют назначение фрагментов страницы. Большинство тегов парные (`<main>...</main>`, `<h1>...</h1>`, `<p>...</p>`), но одиночные (void) теги (`<img>`, `<br>`, `<input>`) не имеют закрывающего тега. Основное содержимое помещается в `<main>`, навигация — в `<nav>`, а главный заголовок — в `<h1>`.",
+          "highlightNotesRu": [
+            "`<main>...</main>` — основное содержимое страницы (парный тег)",
+            "`<nav>...</nav>` — навигация по разделам",
+            "`<h1>...</h1>` — главный заголовок первого уровня",
+            "`<img>`, `<br>`, `<input>` — одиночные (void) теги без закрывающей пары"
           ]
         },
         {
@@ -250,7 +385,10 @@
           "type": "visual_example",
           "title": "2. Ishlangan misol",
           "subtitle": "Asosiy blok, sarlavha va rasm joylashuvi",
-          "content": "Quyidagi HTML tuzilmasida juft teglar va yopilmaydigan toq `<img>` tegi qanday yozilishiga qarang:\n```html\n<main>\n  <h1>Salom, dunyo!</h1>\n  <p>Bu mening birinchi sahifam.</p>\n  <img src=\"loyiha.png\" alt=\"Loyiha rasmi\">\n</main>\n```\nBrauzer hamda yordamchi texnologiyalar semantik teglar orqali sahifa qismlarini aniq ajratadi."
+          "content": "Quyidagi HTML tuzilmasida juft teglar va yopilmaydigan toq `<img>` tegi qanday yozilishiga qarang:\n```html\n<main>\n  <h1>Salom, dunyo!</h1>\n  <p>Bu mening birinchi sahifam.</p>\n  <img src=\"loyiha.png\" alt=\"Loyiha rasmi\">\n</main>\n```\nBrauzer hamda yordamchi texnologiyalar semantik teglar orqali sahifa qismlarini aniq ajratadi.",
+          "titleRu": "2. Разобранный пример",
+          "subtitleRu": "Основной блок, заголовок и изображение",
+          "contentRu": "Посмотрите, как в HTML сочетаются парные теги и одиночный тег `<img>`:\n```html\n<main>\n  <h1>Salom, dunyo!</h1>\n  <p>Bu mening birinchi sahifam.</p>\n  <img src=\"loyiha.png\" alt=\"Loyiha rasmi\">\n</main>\n```\nБраузер и программы чтения с экрана точно различают части страницы по семантическим тегам."
         },
         {
           "id": "lesson_it_web_01_test",
@@ -272,8 +410,32 @@
             ],
             "correctIndex": 0,
             "difficulty": "medium",
-            "explanation": "`<main>` tegi sahifaning asosiy, mavzuga tegishli mazmunini bildiradi."
-          }
+            "explanation": "`<main>` tegi sahifaning asosiy, mavzuga tegishli mazmunini bildiradi.",
+            "textRu": "Какой HTML-тег подходит для основного содержимого страницы?",
+            "explanationRu": "Тег `<main>` обозначает главное, основное по теме содержимое документа.",
+            "wrongFeedbackRu": "Определите семантический тег, который переводится с английского как «главный, основной».",
+            "mistakeFeedbackByOption": {
+              "<main>": {
+                "uz": "To‘g‘ri! `<main>` sahifaning asosiy mazmunini bildiradi.",
+                "ru": "Верно! `<main>` выделяет основное содержимое страницы."
+              },
+              "<nav>": {
+                "uz": "`<nav>` sahifaning asosiy matni emas, navigatsiya havolalari bloki uchun.",
+                "ru": "`<nav>` предназначен для меню и ссылок навигации, а не основного контента."
+              },
+              "<aside>": {
+                "uz": "`<aside>` asosiy mavzuga qo‘shimcha yon blok (sidebar) uchun ishlatiladi.",
+                "ru": "`<aside>` используется для второстепенного бокового контента."
+              },
+              "<footer>": {
+                "uz": "`<footer>` sahifa yoki bo‘limning pastki qismini (mualliflik, aloqa) bildiradi.",
+                "ru": "`<footer>` обозначает нижний колонтитул (подвал) страницы."
+              }
+            }
+          },
+          "titleRu": "3. Проверьте свои знания",
+          "subtitleRu": "Выбор семантического тега",
+          "contentRu": "Выберите подходящий вариант и проверьте ответ."
         }
       ],
       "reinforcementExercise": {
@@ -289,8 +451,31 @@
         ],
         "correctIndex": 0,
         "difficulty": "easy",
-        "explanation": "`<h1>` birinchi darajali (eng katta) sarlavha tegidir."
-      }
+        "explanation": "`<h1>` birinchi darajali (eng katta) sarlavha tegidir.",
+        "textRu": "Какой HTML-тег используется для главного заголовка страницы?",
+        "explanationRu": "`<h1>` — тег заголовка первого (самого крупного) уровня.",
+        "wrongFeedbackRu": "Заголовки в HTML начинаются с буквы `h` (heading) и уровня 1..6.",
+        "mistakeFeedbackByOption": {
+          "<h1>": {
+            "uz": "To‘g‘ri! `<h1>` asosiy (1-darajali) sarlavha tegidir.",
+            "ru": "Верно! `<h1>` — главный заголовок первого уровня."
+          },
+          "<p>": {
+            "uz": "`<p>` sarlavha emas, oddiy matn abzatsi (paragraph) tegi.",
+            "ru": "`<p>` — тег обычного абзаца текста (paragraph), а не заголовка."
+          },
+          "<span>": {
+            "uz": "`<span>` satr ichidagi kichik bo‘lakni ajratish uchun ishlatiladi.",
+            "ru": "`<span>` — строчный контейнер внутри текста."
+          },
+          "<li>": {
+            "uz": "`<li>` ro‘yxat (list item) bandini belgilaydi.",
+            "ru": "`<li>` обозначает элемент списка."
+          }
+        }
+      },
+      "titleRu": "Структура и содержание HTML-страницы",
+      "summaryRu": "HTML-теги задают смысл частей страницы. Большинство тегов парные (<main>...</main>, <h1>...</h1>), но одиночные (void) теги (<img>, <br>, <input>) пишутся без закрывающего тега."
     },
     {
       "id": "lesson_it_web_02",
@@ -311,6 +496,14 @@
             "`<a href=\"https://bilimyol.uz\">` — giperhavola manzili",
             "`<img src=\"...\" alt=\"...\">` — rasm va uning muqobil matni",
             "`<label for=\"email\">` ↔ `<input id=\"email\">` — qulay forma bog‘lanishi"
+          ],
+          "titleRu": "1. Атрибуты и связывание элементов",
+          "subtitleRu": "href, alt и связь label–input",
+          "contentRu": "Дополнительные настройки тегов задаются атрибутами. Атрибут `href` в теге `<a>` указывает адрес ссылки, а `alt` в `<img>` — текстовое описание изображения. Чтобы связать подпись с полем ввода, значение `<label for=\"...\">` должно совпадать с `<input id=\"...\">`.",
+          "highlightNotesRu": [
+            "`<a href=\"https://bilimyol.uz\">` — адрес гиперссылки",
+            "`<img src=\"...\" alt=\"...\">` — изображение и его альтернативный текст",
+            "`<label for=\"email\">` ↔ `<input id=\"email\">` — доступная связь подписи и поля"
           ]
         },
         {
@@ -319,7 +512,10 @@
           "type": "visual_example",
           "title": "2. Ishlangan misol",
           "subtitle": "Havola va foydalanuvchi formasi",
-          "content": "Quyidagi HTML kodida havola va yorliqlangan kiritish maydoni ko‘rsatilgan:\n```html\n<section>\n  <a href=\"/kurslar\">Kurslarni ko'rish</a>\n  <label for=\"username\">Foydalanuvchi nomi</label>\n  <input id=\"username\" type=\"text\">\n</section>\n```\n`for=\"username\"` va `id=\"username\"` bir xil bo‘lgani uchun yorliq bosilganda kursor avtomatik maydonga tushadi."
+          "content": "Quyidagi HTML kodida havola va yorliqlangan kiritish maydoni ko‘rsatilgan:\n```html\n<section>\n  <a href=\"/kurslar\">Kurslarni ko'rish</a>\n  <label for=\"username\">Foydalanuvchi nomi</label>\n  <input id=\"username\" type=\"text\">\n</section>\n```\n`for=\"username\"` va `id=\"username\"` bir xil bo‘lgani uchun yorliq bosilganda kursor avtomatik maydonga tushadi.",
+          "titleRu": "2. Разобранный пример",
+          "subtitleRu": "Ссылка и пользовательская форма",
+          "contentRu": "В следующем HTML-фрагменте показана ссылка и поле ввода с привязанной подписью:\n```html\n<section>\n  <a href=\"/kurslar\">Kurslarni ko'rish</a>\n  <label for=\"username\">Foydalanuvchi nomi</label>\n  <input id=\"username\" type=\"text\">\n</section>\n```\nТак как `for=\"username\"` совпадает с `id=\"username\"`, клик по подписи сразу переводит фокус в поле ввода."
         },
         {
           "id": "lesson_it_web_02_test",
@@ -341,8 +537,32 @@
             ],
             "correctIndex": 0,
             "difficulty": "easy",
-            "explanation": "`alt` atributi rasm ochilmaganda yoki ekran o‘quvchilar uchun rasmning muqobil tavsifini ko‘rsatadi."
-          }
+            "explanation": "`alt` atributi rasm ochilmaganda yoki ekran o‘quvchilar uchun rasmning muqobil tavsifini ko‘rsatadi.",
+            "textRu": "Какой атрибут тега `<img src=\"rasm.png\">` задаёт текстовое описание картинки, если она не загрузится?",
+            "explanationRu": "Атрибут `alt` выводит альтернативное текстовое описание при ошибке загрузки и для скринридеров.",
+            "wrongFeedbackRu": "Этот трёхбуквенный атрибут означает alternative text (альтернативный текст).",
+            "mistakeFeedbackByOption": {
+              "alt": {
+                "uz": "To‘g‘ri! `alt` rasmning matnli muqobil tavsifini beradi.",
+                "ru": "Верно! Атрибут `alt` задаёт альтернативное описание изображения."
+              },
+              "href": {
+                "uz": "`href` havola (`<a>`, `<link>`) manzilini ko‘rsatadi, rasm tavsifini emas.",
+                "ru": "`href` задаёт адрес ссылки (`<a>`, `<link>`), а не описание картинки."
+              },
+              "id": {
+                "uz": "`id` elementning noyob identifikatoridir, rasm muqobil matni emas.",
+                "ru": "`id` — уникальный идентификатор элемента на странице."
+              },
+              "lang": {
+                "uz": "`lang` hujjat yoki element matnining tilini bildiradi.",
+                "ru": "`lang` указывает язык текста, а не описание изображения."
+              }
+            }
+          },
+          "titleRu": "3. Проверьте свои знания",
+          "subtitleRu": "Выбор HTML-атрибутов",
+          "contentRu": "Выберите правильный HTML-атрибут."
         }
       ],
       "reinforcementExercise": {
@@ -358,8 +578,31 @@
         ],
         "correctIndex": 0,
         "difficulty": "medium",
-        "explanation": "`<label>` ning `for` atributi bog‘lanayotgan `<input>` elementining `id` qiymati bilan bir xil bo‘lishi shart."
-      }
+        "explanation": "`<label>` ning `for` atributi bog‘lanayotgan `<input>` elementining `id` qiymati bilan bir xil bo‘lishi shart.",
+        "textRu": "С каким полем ввода правильно связывается тег `<label for=\"phone\">`?",
+        "explanationRu": "Атрибут `for` тега `<label>` должен совпадать со значением атрибута `id` у нужного `<input>`.",
+        "wrongFeedbackRu": "Связь `label for` ищет элемент по уникальному идентификатору `id`, а не по `name` или `class`.",
+        "mistakeFeedbackByOption": {
+          "<input id=\"phone\">": {
+            "uz": "To‘g‘ri! `for` atributi elementning `id` qiymati bilan bog‘lanadi.",
+            "ru": "Верно! Атрибут `for` связывается с полем по его `id`."
+          },
+          "<input name=\"phone\">": {
+            "uz": "`name` serverga yuboriladigan nom bo‘lib, `label for` ni bog‘lamaydi.",
+            "ru": "`name` нужен для отправки данных формы, но не связывает `label for`."
+          },
+          "<input class=\"phone\">": {
+            "uz": "`class` CSS uslublash uchun ishlatiladi, `label for` unga bog‘lanmaydi.",
+            "ru": "`class` используется для стилей CSS, а не для привязки `label for`."
+          },
+          "<input value=\"phone\">": {
+            "uz": "`value` maydon ichidagi qiymatni belgilaydi, bog‘lanish `id` orqali bo‘ladi.",
+            "ru": "`value` задаёт текст внутри поля, а связь устанавливается по `id`."
+          }
+        }
+      },
+      "titleRu": "HTML-ссылки, изображения и формы",
+      "summaryRu": "Гиперссылка создаётся тегом <a> с атрибутом href, описание картинки — <img> с alt, а подпись поля формы связывается через <label for> и <input id>."
     },
     {
       "id": "lesson_it_web_03",
@@ -380,6 +623,14 @@
             "`color` — matn rangi (masalan, `color: #0F172A;`)",
             "`padding` — element ichki masofasi",
             "`margin` (`margin-right`, `margin-top`) — element tashqi masofasi"
+          ],
+          "titleRu": "1. Правила цвета и отступов",
+          "subtitleRu": "Разница между color, padding и margin",
+          "contentRu": "Правила CSS состоят из селектора и пар `свойство: значение;`. Цвет текста задаётся через `color`, фон — через `background-color`. По правилам Box Model отступ внутри рамки называется `padding`, а расстояние снаружи до соседних элементов — `margin`.",
+          "highlightNotesRu": [
+            "`color` — цвет текста (например, `color: #0F172A;`)",
+            "`padding` — внутренний отступ элемента",
+            "`margin` (`margin-right`, `margin-top`) — внешний отступ элемента"
           ]
         },
         {
@@ -388,7 +639,10 @@
           "type": "visual_example",
           "title": "2. Ishlangan misol",
           "subtitle": "Kartochka uchun CSS qoidalari",
-          "content": "Quyidagi CSS kodi kartochka matn rangini hamda ichki va tashqi masofalarini sozlaydi:\n```css\n.card {\n  color: #0F172A;\n  background-color: #FFFFFF;\n  padding: 16px;\n  margin-right: 20px;\n}\n```\nBu yerda `padding: 16px;` matnni ramkadan ichkariga suradi, `margin-right: 20px;` esa o‘ng tomondagi qo‘shni blok bilan tashqi oraliq qoldiradi."
+          "content": "Quyidagi CSS kodi kartochka matn rangini hamda ichki va tashqi masofalarini sozlaydi:\n```css\n.card {\n  color: #0F172A;\n  background-color: #FFFFFF;\n  padding: 16px;\n  margin-right: 20px;\n}\n```\nBu yerda `padding: 16px;` matnni ramkadan ichkariga suradi, `margin-right: 20px;` esa o‘ng tomondagi qo‘shni blok bilan tashqi oraliq qoldiradi.",
+          "titleRu": "2. Разобранный пример",
+          "subtitleRu": "CSS-правила для карточки",
+          "contentRu": "Этот CSS-код задаёт цвет текста, а также внутренний и внешний отступы карточки:\n```css\n.card {\n  color: #0F172A;\n  background-color: #FFFFFF;\n  padding: 16px;\n  margin-right: 20px;\n}\n```\nЗдесь `padding: 16px;` отодвигает текст внутрь от рамки, а `margin-right: 20px;` добавляет внешний промежуток справа до следующего блока."
         },
         {
           "id": "lesson_it_web_03_test",
@@ -410,8 +664,14 @@
             ],
             "difficulty": "medium",
             "explanation": "`padding` element mazmuni va uning chegarasi (`border`) orasidagi ichki masofani belgilaydi.",
-            "wrongFeedback": "Tashqi masofa `margin`, ichki masofa esa qaysi CSS xossasi bilan beriladi?"
-          }
+            "wrongFeedback": "Tashqi masofa `margin`, ichki masofa esa qaysi CSS xossasi bilan beriladi?",
+            "textRu": "Как в CSS Box Model называется свойство, задающее внутренний отступ между содержимым и рамкой элемента?",
+            "explanationRu": "`padding` задаёт внутреннее пространство между содержимым элемента и его границей (`border`).",
+            "wrongFeedbackRu": "Внешний отступ — `margin`; вспомните название внутреннего отступа (подушки внутри рамки)."
+          },
+          "titleRu": "3. Проверьте свои знания",
+          "subtitleRu": "Ввод названия CSS-свойства",
+          "contentRu": "Введите подходящее CSS-свойство."
         }
       ],
       "reinforcementExercise": {
@@ -427,8 +687,31 @@
         ],
         "correctIndex": 0,
         "difficulty": "medium",
-        "explanation": "Tashqi masofa `margin` xossalari bilan beriladi: chap tomondan `margin-left: 12px;`."
-      }
+        "explanation": "Tashqi masofa `margin` xossalari bilan beriladi: chap tomondan `margin-left: 12px;`.",
+        "textRu": "Какая запись в CSS правильно задаёт внешний отступ слева 12px?",
+        "explanationRu": "Внешние отступы задаются семейством свойств `margin`: слева это `margin-left: 12px;`.",
+        "wrongFeedbackRu": "Выберите свойство внешнего отступа (`margin`), а не внутреннего отступа (`padding`).",
+        "mistakeFeedbackByOption": {
+          "margin-left: 12px;": {
+            "uz": "To‘g‘ri! Tashqi masofa `margin-left` bilan beriladi.",
+            "ru": "Верно! Внешний отступ слева задаётся через `margin-left`."
+          },
+          "padding-left: 12px;": {
+            "uz": "`padding-left` element chegarasidan tashqarini emas, ichki bo‘shliqni boshqaradi.",
+            "ru": "`padding-left` задаёт внутренний отступ, а вопрос о внешнем отступе."
+          },
+          "color-left: 12px;": {
+            "uz": "CSS’da `color-left` xossasi mavjud emas.",
+            "ru": "В CSS нет свойства `color-left`."
+          },
+          "space-left: 12px;": {
+            "uz": "CSS’da `space-left` xossasi mavjud emas.",
+            "ru": "В CSS нет свойства `space-left`."
+          }
+        }
+      },
+      "titleRu": "Стили CSS и блочная модель (Box Model)",
+      "summaryRu": "CSS управляет оформлением страницы: color задаёт цвет текста, padding — внутренний отступ, а margin — внешний отступ."
     },
     {
       "id": "lesson_it_starter",
@@ -443,14 +726,18 @@
           "stepNumber": 1,
           "type": "concept",
           "title": "Asosiy tushuncha",
-          "content": "Dastur kompyuter bajaradigan buyruqlardan iborat. Python tilida `print` buyrug‘i matnni ekranga chiqaradi."
+          "content": "Dastur kompyuter bajaradigan buyruqlardan iborat. Python tilida `print` buyrug‘i matnni ekranga chiqaradi.",
+          "titleRu": "Основное правило",
+          "contentRu": "Программа состоит из команд, которые выполняет компьютер. В языке Python команда `print` выводит текст на экран."
         },
         {
           "id": "lesson_it_starter_example",
           "stepNumber": 2,
           "type": "visual_example",
           "title": "Birga misol ko‘ramiz",
-          "content": "Quyidagi buyruq ekranda `Salom!` yozuvini qo‘shtirnoqsiz ko‘rsatadi:\n```python\nprint(\"Salom!\")\n```\nQo‘shtirnoq qayerda matn boshlanib, qayerda tugashini bildiradi, ammo ekranga chiqmaydi."
+          "content": "Quyidagi buyruq ekranda `Salom!` yozuvini qo‘shtirnoqsiz ko‘rsatadi:\n```python\nprint(\"Salom!\")\n```\nQo‘shtirnoq qayerda matn boshlanib, qayerda tugashini bildiradi, ammo ekranga chiqmaydi.",
+          "titleRu": "Разберём пример вместе",
+          "contentRu": "Следующая команда выводит на экран надпись `Salom!` без кавычек:\n```python\nprint(\"Salom!\")\n```\nКавычки показывают, где текст начинается и где заканчивается, но сами на экран не выводятся."
         },
         {
           "id": "lesson_it_starter_try",
@@ -470,8 +757,32 @@
             ],
             "correctIndex": 1,
             "difficulty": "easy",
-            "explanation": "`print` qo‘shtirnoq ichidagi `Kitob` so‘zini ekranga chiqaradi."
-          }
+            "explanation": "`print` qo‘shtirnoq ichidagi `Kitob` so‘zini ekranga chiqaradi.",
+            "textRu": "Что появится на экране после команды `print(\"Kitob\")`?",
+            "explanationRu": "`print` выводит на экран слово `Kitob`, заключённое в кавычки.",
+            "wrongFeedbackRu": "Команда `print` печатает содержимое внутри скобок и кавычек, но сами кавычки и слово `print` скрыты.",
+            "optionsRu": [
+              "print",
+              "Kitob",
+              "Текст не появится"
+            ],
+            "mistakeFeedbackByOption": {
+              "Kitob": {
+                "uz": "To‘g‘ri! Ekranga faqat qo‘shtirnoq ichidagi matn chiqadi.",
+                "ru": "Верно! На экран выводится только текст внутри кавычек."
+              },
+              "print": {
+                "uz": "`print` bu buyruqning nomi — u ekranga chop etiladigan matnning o‘zi emas.",
+                "ru": "`print` — это имя самой команды, оно на экран не печатается."
+              },
+              "Matn chiqmaydi": {
+                "uz": "`print()` buyrug‘i matnni ekranga chiqarish uchun xizmat qiladi.",
+                "ru": "Команда `print()` как раз предназначена для вывода текста на экран."
+              }
+            }
+          },
+          "titleRu": "Проверьте свои знания",
+          "contentRu": "Выберите один вариант ответа на основе примера."
         }
       ],
       "reinforcementExercise": {
@@ -486,8 +797,27 @@
         ],
         "correctIndex": 0,
         "difficulty": "easy",
-        "explanation": "`print` — ekranga chiqarish buyrug‘i."
-      }
+        "explanation": "`print` — ekranga chiqarish buyrug‘i.",
+        "textRu": "Какая команда выводит текст на экран?",
+        "explanationRu": "`print` — команда вывода на экран в Python.",
+        "wrongFeedbackRu": "Вспомните название команды из примера выше (`...(\"Salom!\")`).",
+        "mistakeFeedbackByOption": {
+          "print": {
+            "uz": "To‘g‘ri! `print` ekranga chiqarish buyrug‘idir.",
+            "ru": "Верно! `print` — команда вывода на экран."
+          },
+          "Salom": {
+            "uz": "`Salom` — chiqarilayotgan matnning namunasi, buyruq nomi emas.",
+            "ru": "`Salom` — это выводимый текст, а не название команды."
+          },
+          "Python": {
+            "uz": "`Python` dasturlash tilining nomi, ekranga chiqarish buyrug‘i emas.",
+            "ru": "`Python` — название языка программирования, а не команда вывода."
+          }
+        }
+      },
+      "titleRu": "Первая команда компьютеру",
+      "summaryRu": "Программа состоит из инструкций для компьютера. В языке Python команда print выводит текст на экран."
     },
     {
       "id": "lesson_it_foundation_02",
@@ -502,14 +832,18 @@
           "stepNumber": 1,
           "type": "concept",
           "title": "Asosiy tushuncha",
-          "content": "Python’da qo‘shtirnoq ichidagi yozuv matn hisoblanadi. Qo‘shtirnoqsiz sonlar bilan hisoblash mumkin."
+          "content": "Python’da qo‘shtirnoq ichidagi yozuv matn hisoblanadi. Qo‘shtirnoqsiz sonlar bilan hisoblash mumkin.",
+          "titleRu": "Основное правило",
+          "contentRu": "В Python любая запись в кавычках является текстом (строкой). С числами без кавычек можно выполнять арифметические вычисления."
         },
         {
           "id": "lesson_it_foundation_02_example",
           "stepNumber": 2,
           "type": "visual_example",
           "title": "Birga misol ko‘ramiz",
-          "content": "Ikki buyruq natijasini solishtiring:\n```python\nprint(2 + 3)\nprint(\"2 + 3\")\n```\nBirinchi buyruq ekranga `5`, ikkinchisi esa `2 + 3` yozuvini chiqaradi. Qo‘shtirnoq yozuvni o‘z holicha saqlaydi."
+          "content": "Ikki buyruq natijasini solishtiring:\n```python\nprint(2 + 3)\nprint(\"2 + 3\")\n```\nBirinchi buyruq ekranga `5`, ikkinchisi esa `2 + 3` yozuvini chiqaradi. Qo‘shtirnoq yozuvni o‘z holicha saqlaydi.",
+          "titleRu": "Разберём пример вместе",
+          "contentRu": "Сравните результат двух команд:\n```python\nprint(2 + 3)\nprint(\"2 + 3\")\n```\nПервая команда выводит `5`, а вторая — сам текст `2 + 3`. Кавычки сохраняют запись в неизменном виде."
         },
         {
           "id": "lesson_it_foundation_02_try",
@@ -529,8 +863,27 @@
             ],
             "correctIndex": 2,
             "difficulty": "easy",
-            "explanation": "Qo‘shtirnoqsiz sonlar qo‘shiladi: `3 + 4 = 7`."
-          }
+            "explanation": "Qo‘shtirnoqsiz sonlar qo‘shiladi: `3 + 4 = 7`.",
+            "textRu": "Какой результат выведет команда `print(3 + 4)`?",
+            "explanationRu": "Числа без кавычек складываются арифметически: `3 + 4 = 7`.",
+            "wrongFeedbackRu": "Обратите внимание: кавычек нет, поэтому Python выполнит сложение чисел.",
+            "mistakeFeedbackByOption": {
+              "7": {
+                "uz": "To‘g‘ri! Qo‘shtirnoqsiz sonlar qo‘shiladi: 3 + 4 = 7.",
+                "ru": "Верно! Числа без кавычек складываются: 3 + 4 = 7."
+              },
+              "3 + 4": {
+                "uz": "`3 + 4` qo‘shtirnoq ichida yozilganda matn sifatida ko‘rinardi; bu yerda qo‘shtirnoq yo‘q.",
+                "ru": "Сама запись `3 + 4` вывелась бы только в кавычках, а здесь скобки содержат числа."
+              },
+              "34": {
+                "uz": "`34` ikki matnni (\"3\" va \"4\") ulashdan chiqadi, bu yerda esa sonlar qo‘shilmoqda.",
+                "ru": "`34` получилось бы при склейке строк `\"3\" + \"4\"`, а здесь числа без кавычек."
+              }
+            }
+          },
+          "titleRu": "Проверьте свои знания",
+          "contentRu": "Выберите ответ, опираясь на пример."
         }
       ],
       "reinforcementExercise": {
@@ -545,8 +898,27 @@
         ],
         "correctIndex": 0,
         "difficulty": "easy",
-        "explanation": "Qo‘shtirnoq ichidagi ifoda hisoblanmaydi — aynan `5 + 2` matni ekranga chiqadi."
-      }
+        "explanation": "Qo‘shtirnoq ichidagi ifoda hisoblanmaydi — aynan `5 + 2` matni ekranga chiqadi.",
+        "textRu": "Какую надпись выведет на экран команда `print(\"5 + 2\")`?",
+        "explanationRu": "Выражение в кавычках не вычисляется — на экран выводится ровно текст `5 + 2`.",
+        "wrongFeedbackRu": "Всё, что заключено в кавычки `\"...\"`, Python считает обычным текстом.",
+        "mistakeFeedbackByOption": {
+          "5 + 2": {
+            "uz": "To‘g‘ri! Qo‘shtirnoq ichidagi matn hisoblanmasdan o‘z holicha chiqadi.",
+            "ru": "Верно! Текст в кавычках не вычисляется и выводится как есть."
+          },
+          "7": {
+            "uz": "Hisoblash faqat qo‘shtirnoqsiz sonlar bilan bajariladi.",
+            "ru": "Вычисление суммы происходит только с числами без кавычек."
+          },
+          "52": {
+            "uz": "`+` belgisi ham qo‘shtirnoq ichida bo‘lgani uchun o‘zi matn tarkibida qoladi.",
+            "ru": "Знак `+` находится внутри кавычек, поэтому является частью самой строки."
+          }
+        }
+      },
+      "titleRu": "Различие между числом и строкой",
+      "summaryRu": "В Python запись в кавычках считается текстом (строкой). Числа без кавычек можно складывать и вычислять."
     }
   ]
 }

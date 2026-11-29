@@ -6,7 +6,9 @@ class PlacementReview {
   final String question;
   final String? questionRu;
   final String selected;
+  final String? selectedRu;
   final String correct;
+  final String? correctRu;
   final String explanation;
   final String? explanationRu;
 
@@ -15,7 +17,9 @@ class PlacementReview {
     required this.question,
     this.questionRu,
     required this.selected,
+    this.selectedRu,
     required this.correct,
+    this.correctRu,
     required this.explanation,
     this.explanationRu,
   });
@@ -26,6 +30,22 @@ class PlacementReview {
       if (ru != null && ru.isNotEmpty) return ru;
     }
     return question;
+  }
+
+  String localizedSelected(String uiLocale) {
+    if (uiLocale == 'ru') {
+      final ru = selectedRu?.trim();
+      if (ru != null && ru.isNotEmpty) return ru;
+    }
+    return selected;
+  }
+
+  String localizedCorrect(String uiLocale) {
+    if (uiLocale == 'ru') {
+      final ru = correctRu?.trim();
+      if (ru != null && ru.isNotEmpty) return ru;
+    }
+    return correct;
   }
 
   String localizedExplanation(String uiLocale) {

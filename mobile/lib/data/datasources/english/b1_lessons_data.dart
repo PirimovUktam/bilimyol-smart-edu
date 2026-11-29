@@ -23,6 +23,91 @@ const Map<String, Lesson> b1LessonsData = {
     summaryRu: 'Вы научитесь отделять текущий статус поездки (Present Perfect с already/yet) от завершённых деталей прошлого (Past Simple с yesterday/ago).',
     officialCefrDisclaimerUz: 'Ushbu darsdagi og‘zaki topshiriq mustaqil mashq uchun mo‘ljallangan; rasmiy CEFR sertifikati bermaydi.',
     officialCefrDisclaimerRu: 'Устное задание в уроке предназначено для самостоятельной практики и не заменяет официальный сертификат CEFR.',
+    pedagogy17: {
+      'intro': {
+        'uz': 'Sayohat yoki almashinuv dasturida xodimlar nimalarni allaqachon tayyorlaganingizni va qaysi ish aniq vaqtda bajarilganini so‘raydi. Safar hujjatlarida hozirgi natija va tugallangan o‘tgan vaqtni ajratish juda muhim.',
+        'ru': 'В поездках и программах обмена важно различать уже готовый результат к настоящему моменту и действие, завершившееся в конкретный момент прошлого.',
+      },
+      'learningObjective': {
+        'uz': 'Present Perfect (tajriba yoki hozirgi natija) hamda Past Simple (tugallangan vaqt) zamonlarini farqlash va reys o‘zgarishini og‘zaki tushuntirish.',
+        'ru': 'Различать Present Perfect (опыт или результат сейчас) и Past Simple (завершённое время) и устно сообщать об изменении маршрута.',
+      },
+      'warmUp': {
+        'uz': 'A2 darajasida Past Simple (\'booked\', \'went\') zamonini o‘rgangansiz. O‘ylab ko‘ring: nega yo‘lovchi \'yesterday\' so‘zisiz \'I have lost my boarding pass\' deydi?',
+        'ru': 'В A2 вы изучили Past Simple. Подумайте: почему путешественник говорит \'I have lost my boarding pass\' без указания \'yesterday\'?',
+      },
+      'vocabularyItems': [
+        {
+          'word': 'boarding pass',
+          'uz': 'samolyotga chiqish taloni',
+          'ru': 'посадочный талон',
+          'ipa': '/ˈbɔːdɪŋ pɑːs/',
+        },
+        {
+          'word': 'itinerary',
+          'uz': 'safar yo‘nalish jadvali',
+          'ru': 'маршрутный лист',
+          'ipa': '/aɪˈtɪnərəri/',
+        },
+        {
+          'word': 'reschedule',
+          'uz': 'vaqtini ko‘chirmoq',
+          'ru': 'перенести на другое время',
+          'ipa': '/ˌriːˈʃedjuːl/',
+        },
+        {
+          'word': 'accommodation',
+          'uz': 'turar joy (boshpana)',
+          'ru': 'жильё для проживания',
+          'ipa': '/əˌkɒməˈdeɪʃn/',
+        },
+      ],
+      'grammarNote': {
+        'rule': 'Present Perfect (have/has + V3) vs Past Simple (V2 / did + V1)',
+        'simpleExplanationUz': 'Hozirgi paytga ta’sir qiluvchi natija yoki hayotiy tajriba uchun Present Perfect (have/has + V3), aniq o‘tgan vaqt (yesterday, two days ago) aytilganda esa Past Simple ishlatiladi. O‘zbek tilida ikkalasi ham ko‘pincha \'-gan/-di\' bilan berilsa-da, inglizchada tugallangan vaqt ko‘rsatkichi kelsa Present Perfect qo‘llanmaydi.',
+        'simpleExplanationRu': 'Используйте Present Perfect для опыта или результата в настоящем, а Past Simple, когда назван завершённый момент (yesterday, two days ago). В русском оба времени переводятся прошедшим, но маркеры законченного времени запрещают Present Perfect.',
+        'structure': 'Subject + have/has (+ already/never) + V3 | Subject + haven\'t/hasn\'t + V3 ... yet | Subject + V2 + [finished time]',
+        'positiveExamples': ['I have already checked in online for the Prague flight.', 'I booked my student accommodation two days ago.'],
+        'negativeExamples': ['The confirmation email hasn\'t arrived yet.', 'We didn\'t reschedule the hotel yesterday.'],
+        'questions': ['Have you ever missed a connecting flight?', 'When did the airline update the itinerary?'],
+        'commonMistakes': [
+          'Aniq o‘tgan vaqt ko‘rsatkichini Present Perfect bilan qo‘shib yuborish (\'I have booked it two days ago\' xato; to‘g‘risi: \'I booked it two days ago\') yoki tasdiq gapda \'already\' o‘rniga \'yet\' ishlatish.',
+        ],
+      },
+      'pronunciationFocus': {
+        'uz': '\'itinerary\' /aɪˈtɪnərəri/ so‘zida urg‘u ikkinchi bo‘g‘inga tushadi. Britancha \'reschedule\' /ˌriːˈʃedjuːl/ va amerikacha /ˌriːˈskedʒuːl/ talaffuzini solishtiring.',
+        'ru': 'В \'itinerary\' /aɪˈtɪnərəri/ ударение падает на второй слог. Сравните британское \'reschedule\' /ˌriːˈʃedjuːl/ и американское /ˌriːˈskedʒuːl/.',
+      },
+      'examples': ['We have rescheduled passengers to 11:15 from Gate 19.', 'I checked the updated itinerary ten minutes ago.'],
+      'guidedPractice': {
+        'uz': 'Aeroport chiptasi illyustratsiyasini ko‘rib chiqing, Sardor va ro‘yxatga olish xodimi suhbatini tinglang hamda 4 ta B1 lug‘at kartochkasini mashq qiling.',
+        'ru': 'Рассмотрите иллюстрацию посадки на рейс, прослушайте диалог Сардора и сотрудника стойки и повторите 4 карточки B1.',
+      },
+      'independentPractice': {
+        'uz': 'Tinglab tushunish savolini ishlang, Past Simple bo‘shlig‘ini to‘ldiring va sayohat yangilanishi haqida og‘zaki xabar ayting.',
+        'ru': 'Выполните тест по аудированию, впишите глагол в Past Simple и запишите устное сообщение о поездке.',
+      },
+      'listeningRef': 'media_eng_b1_m1_travel_dialogue',
+      'readingRef': 'lesson_eng_b1_m1_concept',
+      'speakingTask': {
+        'uz': 'Present Perfect (\'already/yet\') va bitta aniq vaqtli Past Simple detali yordamida sayohat o‘zgarishini 3–4 gapda aytib bering.',
+        'ru': 'Расскажите об изменении плана поездки в 3–4 предложениях с Present Perfect (\'already/yet\') и одной деталью в Past Simple.',
+      },
+      'writingTask': {
+        'uz': 'Transport hali yetib kelmagani haqida \'yet\' ravishi bilan Present Perfect inkor gapini yozing.',
+        'ru': 'Напишите отрицательное предложение в Present Perfect с \'yet\' о том, что транспорт ещё не прибыл.',
+      },
+      'knowledgeCheck': 'q_eng_b1_m1_listen_mcq',
+      'finalQuiz': 'q_eng_b1_m1_speaking',
+      'feedbackRules': {
+        'uz': 'Har bir noto‘g‘ri variantda vaqt ko‘rsatkichlari to‘qnashuvi yoki audio tafsilotdagi xato aniq tushuntiriladi.',
+        'ru': 'Каждый дистрактор разбирает конфликт маркеров времени или ошибку в деталях аудирования.',
+      },
+      'summaryAndRevision': {
+        'uz': '4 ta B1 sayohat kartochkasi 1-bo‘lim mehmonxona sinovidan oldin davriy takrorlashga (SRS) qo‘shiladi.',
+        'ru': 'Все 4 карточки модуля переходят в интервальное повторение перед проверкой раздела 1.',
+      },
+    },
     requiresMastery: false,
     steps: [
       LessonStep(
@@ -57,8 +142,10 @@ const Map<String, Lesson> b1LessonsData = {
           posterAlt: 'Aeroport uchish jadvali o‘zgarishi, QR kodli chipta va mehmonxona kaliti tasvirlangan ikki panel',
           posterAltUz: 'Aeroport uchish jadvali o‘zgarishi, QR kodli chipta va mehmonxona kaliti tasvirlangan ikki panel',
           posterAltRu: 'Две панели: перенос времени вылета, посадочный бланк со штрих-кодом и ключ-карта отеля',
-          durationSeconds: 37.075,
+          durationSeconds: 29.876,
           reviewStatus: LessonMediaReviewStatus.approved,
+          attribution: 'Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)',
+          provenance: 'edge-tts-neural-bre-ame',
         ),
       ),
       LessonStep(
@@ -160,6 +247,7 @@ const Map<String, Lesson> b1LessonsData = {
           text: 'Audiodagi suhbatga ko‘ra, Sardorning yangilangan reysi soat nechada va qaysi darvozadan uchadi, hamda qaysi hujjati hali kelmagan edi?',
           textRu: 'Согласно диалогу, во сколько и с какого выхода вылетает обновлённый рейс Сардора, и какое подтверждение ещё не пришло?',
           options: ['11:15 da 19-darvozadan; turar joy tasdiq xati hali kelmagan edi', '09:30 da 7-darvozadan; hali onlayn ro‘yxatdan o‘tmagan edi', '11:15 da 7-darvozadan; reys umuman bekor qilinmagan edi', '09:30 da 19-darvozadan; chamadoni aeroportda yo‘qolgan edi'],
+          optionsRu: ['В 11:15 с выхода 19; подтверждение жилья ещё не пришло', 'В 09:30 с выхода 7; ещё не прошёл онлайн-регистрацию', 'В 11:15 с выхода 7; рейс вообще не отменялся', 'В 09:30 с выхода 19; чемодан потерялся в аэропорту'],
           correctIndex: 0,
           mistakeFeedbackByOption: {
             '09:30 da 7-darvozadan; hali onlayn ro‘yxatdan o‘tmagan edi': LocalizedFeedback(uz: '09:30 va 7-darvoza tuman sababli bekor qilingan eski reys edi; Sardor esa onlayn ro‘yxatdan allaqachon o‘tgan.', ru: '09:30 и выход 7 — отменённый прежний рейс, а онлайн-регистрацию Сардор уже прошёл.'),
@@ -192,9 +280,9 @@ const Map<String, Lesson> b1LessonsData = {
           mode: QuestionMode.fillBlank,
           text: 'Qavsdagi «leave» fe’lini vaqt ko‘rsatkichiga moslab to‘g‘ri shaklda yozing: «I ___ (leave) my passport at the hotel reception two hours ago.»',
           textRu: 'Поставьте глагол «leave» в правильную форму согласно маркеру времени: «I ___ (leave) my passport at the hotel reception two hours ago.»',
-          blankTemplate: 'I ___ my passport at the hotel reception two hours ago.',
           options: [],
           acceptedAnswers: ['left'],
+          blankTemplate: 'I ___ my passport at the hotel reception two hours ago.',
           difficulty: QuestionDifficulty.easy,
           explanation: '«two hours ago» tugallangan o‘tgan vaqtni bildiradi, shu sababli Present Perfect emas, Past Simple («left») ishlatiladi.',
           explanationRu: 'Маркер \'two hours ago\' обозначает завершённый момент в прошлом, поэтому нужен Past Simple (\'left\'), а не Present Perfect.',
@@ -221,15 +309,15 @@ const Map<String, Lesson> b1LessonsData = {
           mode: QuestionMode.speakingPrompt,
           text: 'Sayohat rejangiz o‘zgargani haqida 3–4 ta gap ayting: nimalarni allaqachon bajarganingizni (already/yet) va kecha yoki bir soat oldin nima qilganingizni (Past Simple) tushuntiring.',
           textRu: 'Расскажите в 3–4 предложениях об изменении маршрута: что уже сделано (already/yet) и что произошло в конкретный момент прошлого (Past Simple).',
-          sampleResponse: 'I have already printed my boarding pass, and the airline has rescheduled our departure to 11:15. I checked the updated itinerary ten minutes ago. However, my hotel confirmation hasn\'t arrived yet.',
-          selfAssessmentNoticeUz: 'O‘zini baholash (mustaqil nutq mashqi): natija avtomatik nutq tekshiruvisiz mezonlar asosida baholanadi va rasmiy CEFR sertifikati bermaydi.',
-          selfAssessmentNoticeRu: 'Самооценка (самостоятельная практика): задание оценивается по критериям без автопроверки речи и не выдаёт официальный сертификат CEFR.',
           options: [],
+          sampleResponse: 'I have already printed my boarding pass, and the airline has rescheduled our departure to 11:15. I checked the updated itinerary ten minutes ago. However, my hotel confirmation hasn\'t arrived yet.',
           rubricCriteria: [
             RubricCriterion(id: 'crit_b1_m1_pp', labelUz: 'Kamida bitta Present Perfect (\'already\' yoki \'yet\' bilan) to‘g‘ri ishlatildi', labelRu: 'Верно использован Present Perfect (с \'already\' или \'yet\')'),
             RubricCriterion(id: 'crit_b1_m1_ps', labelUz: 'Aniq vaqt ko‘rsatkichi bilan Past Simple gapi qo‘shildi', labelRu: 'Добавлено предложение в Past Simple с точным маркером времени'),
             RubricCriterion(id: 'crit_b1_m1_vocab', labelUz: 'Sayohat lug‘atidan kamida 2 ta so‘z qo‘llandi (boarding pass, itinerary, reschedule, accommodation)', labelRu: 'Использовано минимум 2 термина темы (boarding pass, itinerary, reschedule, accommodation)'),
           ],
+          selfAssessmentNoticeUz: 'O‘zini baholash (mustaqil nutq mashqi): natija avtomatik nutq tekshiruvisiz mezonlar asosida baholanadi va rasmiy CEFR sertifikati bermaydi.',
+          selfAssessmentNoticeRu: 'Самооценка (самостоятельная практика): задание оценивается по критериям без автопроверки речи и не выдаёт официальный сертификат CEFR.',
           difficulty: QuestionDifficulty.medium,
           explanation: 'Hozirgi tayyorgarlikni «already/yet» orqali, aniq vaqtli hodisani esa Past Simple bilan berish B1 darajasidagi aniq muloqotni hosil qiladi.',
           explanationRu: 'Сочетание \'already/yet\' для текущего статуса и Past Simple для конкретных событий прошлого делает сообщение естественным для B1.',
@@ -277,6 +365,77 @@ const Map<String, Lesson> b1LessonsData = {
     summaryRu: 'Проверьте знания модуля 1: выберите ответ администратора отеля, исправьте конфликт времён и вставьте маркер жизненного опыта.',
     officialCefrDisclaimerUz: 'Bu ichki 1-bo‘lim sinovi bo‘lib, rasmiy xalqaro CEFR sertifikatini bermaydi.',
     officialCefrDisclaimerRu: 'Это внутренняя проверка раздела 1; она не является официальным сертификатом CEFR.',
+    pedagogy17: {
+      'intro': {
+        'uz': 'Mehmonxonalarda ro‘yxatdan o‘tgandan keyin ham xona o‘zgarishi mumkin. Suhbatni diqqat bilan tinglash yangi xona raqami va shartlarini aniq tushunishga yordam beradi.',
+        'ru': 'В отеле нередко меняют номер после заселения. Важно точно расслышать условия и номер новой комнаты.',
+      },
+      'learningObjective': {
+        'uz': 'Audio dalillar asosida qabulxona xodimining to‘g‘ri javobini tanlash hamda \'yesterday\' va \'ever\' bilan bog‘liq zamon xatolarini bartaraf etish.',
+        'ru': 'Выбрать точный ответ администратора по аудио и устранить ошибки с маркерами \'yesterday\' и \'ever\'.',
+      },
+      'warmUp': {
+        'uz': 'Eslang: \'ever\' hozirgacha bo‘lgan hayotiy tajribani so‘raydi, \'yesterday\' esa fe’lni qat’iy Past Simple zamoniga bog‘laydi.',
+        'ru': 'Помните: \'ever\' спрашивает о жизненном опыте до настоящего момента, а \'yesterday\' требует только Past Simple.',
+      },
+      'vocabularyItems': [
+        {
+          'word': 'reservation',
+          'uz': 'oldindan band qilish',
+          'ru': 'бронирование',
+          'ipa': '/ˌrezəˈveɪʃn/',
+        },
+        {
+          'word': 'courtyard',
+          'uz': 'ichki hovli',
+          'ru': 'внутренний двор',
+          'ipa': '/ˈkɔːtjɑːd/',
+        },
+      ],
+      'grammarNote': {
+        'rule': 'Experience Questions (Have you ever + V3?) vs Finished Time (Past Simple)',
+        'simpleExplanationUz': 'So‘roq gaplarda \'ever\' ravishini V3 dan oldin qo‘ying (\'Have you ever stayed...?\'). Present Perfect zamonini hech qachon \'yesterday\' yoki \'last night\' bilan birga ishlatmang.',
+        'simpleExplanationRu': 'Ставьте \'ever\' прямо перед V3 в вопросах (\'Have you ever stayed...?\'). Никогда не сочетайте Present Perfect со словами \'yesterday\' или \'last night\'.',
+        'structure': 'Have/Has + Subject + ever + V3? | Subject + V2 + yesterday',
+        'positiveExamples': ['I checked in yesterday for a three-night stay.'],
+        'negativeExamples': ['I have never stayed in Room 204 before.'],
+        'questions': ['Have you ever asked to change a noisy hotel room?'],
+        'commonMistakes': ['\'landed yesterday\' o‘rniga xato ravishda \'has landed yesterday\' deb yozish.'],
+      },
+      'pronunciationFocus': {
+        'uz': 'Ravon so‘roq gaplarda \'Have you\' birikmasi /həv jə/ tarzida yumshoq aytiladi, urg‘u esa \'ever\' va asosiy fe’lga tushadi.',
+        'ru': 'В беглой речи \'Have you\' сокращается до /həv jə/, а ударение падает на \'ever\' и смысловой глагол.',
+      },
+      'examples': ['Since you still have two nights left, would you like to move to Room 412?'],
+      'guidedPractice': {
+        'uz': 'Dialogni to‘ldirishdan oldin mehmon va qabulxona xodimi suhbatini to‘liq tinglang.',
+        'ru': 'Прослушайте разговор гостя и администратора перед выбором реплики.',
+      },
+      'independentPractice': {
+        'uz': 'Suhbatni yakunlash, xatoni tuzatish va zaxira tajriba bo‘shlig‘i topshiriqlarini bajaring.',
+        'ru': 'Выполните дополнение диалога, исправление ошибки и альтернативный пропуск.',
+      },
+      'listeningRef': 'media_eng_b1_u1_cp_hotel_dialogue',
+      'readingRef': 'lesson_eng_b1_u1_cp_concept',
+      'speakingTask': {
+        'uz': 'Ko‘cha shovqinidan uzoqroq tinch xona berishlarini ikki gap bilan xushmuomala so‘rang.',
+        'ru': 'Вежливо попросите более тихий номер вдали от улицы в двух предложениях.',
+      },
+      'writingTask': {
+        'uz': '\'yesterday evening\' ko‘rsatkichi sababli yuzaga kelgan zamon xatosini topib tuzating.',
+        'ru': 'Найдите и исправьте ошибку времени, вызванную маркером \'yesterday evening\'.',
+      },
+      'knowledgeCheck': 'q_eng_b1_u1_cp_listen_conv',
+      'finalQuiz': 'q_eng_b1_u1_cp_reinf_err',
+      'feedbackRules': {
+        'uz': '2-modulni ochish uchun nazorat sinovida kamida 70% natija talab etiladi.',
+        'ru': 'Для открытия модуля 2 требуется набрать 70% в этой проверке.',
+      },
+      'summaryAndRevision': {
+        'uz': '2-modulda sayohat mavzusidan ish va o‘qish muddatlari hamda shartli zaxira rejalariga o‘tamiz.',
+        'ru': 'В модуле 2 мы перейдём от поездок к рабочим срокам и условным запасным планам.',
+      },
+    },
     requiresMastery: true,
     steps: [
       LessonStep(
@@ -309,8 +468,10 @@ const Map<String, Lesson> b1LessonsData = {
           posterAlt: 'Mehmonxona binosi, kalit belgisi va yangilangan safar kartochkasi tasviri',
           posterAltUz: 'Mehmonxona binosi, kalit belgisi va yangilangan safar kartochkasi tasviri',
           posterAltRu: 'Здание отеля, золотой значок ключа и обновлённая карта маршрута',
-          durationSeconds: 34.267,
+          durationSeconds: 27.883,
           reviewStatus: LessonMediaReviewStatus.approved,
+          attribution: 'Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)',
+          provenance: 'edge-tts-neural-bre-ame',
         ),
       ),
       LessonStep(
@@ -332,9 +493,9 @@ const Map<String, Lesson> b1LessonsData = {
           mode: QuestionMode.conversationCompletion,
           text: 'Audiodagi suhbat mazmuniga mos keladigan mehmonxona xodimining javobini tanlang:',
           textRu: 'Выберите реплику администратора, соответствующую аудиодиалогу:',
-          dialogueContext: ['Guest: "Room 204 is noisy, and I still have two nights left."', 'Receptionist: "___"'],
           options: ['I have updated your booking to Room 412 on the quiet courtyard side.', 'You have to stay in Room 204 for three more nights near the elevator.', 'I cancelled your entire reservation because you checked in yesterday.', 'Would you like to move to Room 204 facing the main street?'],
           correctIndex: 0,
+          dialogueContext: ['Guest: "Room 204 is noisy, and I still have two nights left."', 'Receptionist: "___"'],
           mistakeFeedbackByOption: {
             'You have to stay in Room 204 for three more nights near the elevator.': LocalizedFeedback(uz: 'Mehmon 204-xonadan shikoyat qildi va 2 kechasi qolgan edi; xodim tinch hovli tomondagi 412-xonani taklif qildi.', ru: 'Гость жаловался на шум в 204-м номере (осталось 2 ночи), и ему предложили тихий 412-й номер.'),
             'I cancelled your entire reservation because you checked in yesterday.': LocalizedFeedback(uz: 'Bron bekor qilinmadi, aksincha xodim uni yangi xonaga o‘tkazib yangiladi.', ru: 'Бронирование не отменяли — его обновили на другую комнату.'),
@@ -359,9 +520,9 @@ const Map<String, Lesson> b1LessonsData = {
       mode: QuestionMode.errorCorrection,
       text: 'Tugallangan vaqt belgisi bilan mos kelmaydigan fe’l xatosini tuzating:',
       textRu: 'Исправьте ошибку времени глагола при маркере завершённого прошлого:',
-      sentenceWithError: 'Our flight has landed at Tashkent airport yesterday evening.',
       options: ['Our flight landed at Tashkent airport yesterday evening.', 'Our flight has land at Tashkent airport yesterday evening.', 'Our flight was landed at Tashkent airport yesterday evening.', 'Our flight had landing at Tashkent airport yesterday evening.'],
       correctIndex: 0,
+      sentenceWithError: 'Our flight has landed at Tashkent airport yesterday evening.',
       mistakeFeedbackByOption: {
         'Our flight has land at Tashkent airport yesterday evening.': LocalizedFeedback(uz: '«yesterday evening» bilan Present Perfect ishlatilmaydi, bundan tashqari «has» dan keyin V1 kelmaydi.', ru: 'Со словом «yesterday evening» Present Perfect запрещён, к тому же после «has» нужна 3-я форма.'),
         'Our flight was landed at Tashkent airport yesterday evening.': LocalizedFeedback(uz: '«land» (qo‘nmoq) bu yerda faol harakat bo‘lgani uchun majhul nisbat («was landed») kerak emas.', ru: 'Самолёт совершил посадку сам (активный залог), страдательный «was landed» здесь лишний.'),
@@ -384,9 +545,9 @@ const Map<String, Lesson> b1LessonsData = {
       mode: QuestionMode.fillBlank,
       text: 'Savol gapda hayotiy tajribani («biror marta») so‘rash uchun bo‘sh joyga mos ravishni yozing: «Have you ___ missed a train because of heavy traffic?»',
       textRu: 'Вставьте наречие жизненного опыта («когда-либо») в вопрос: «Have you ___ missed a train because of heavy traffic?»',
-      blankTemplate: 'Have you ___ missed a train because of heavy traffic?',
       options: [],
       acceptedAnswers: ['ever'],
+      blankTemplate: 'Have you ___ missed a train because of heavy traffic?',
       difficulty: QuestionDifficulty.medium,
       explanation: 'Present Perfect so‘roq gaplarida «biror marta» ma’nosidagi hayotiy tajribani so‘rash uchun «ever» ravishi ishlatiladi.',
       explanationRu: 'Наречие \'ever\' используется в вопросах Present Perfect со значением «когда-либо в жизни».',
@@ -411,6 +572,97 @@ const Map<String, Lesson> b1LessonsData = {
     estimatedMinutes: 10,
     summary: 'Texnik nosozlik sababini «because/since/so» yordamida aniq tushuntirishni va «if» qismiga «will» qo‘shmasdan First Conditional zaxira rejasini tuzishni o‘rganasiz.',
     summaryRu: 'Вы научитесь объяснять причину сбоя через \'because/since/so\' и строить реальные запасные планы в First Conditional без \'will\' после \'if\'.',
+    pedagogy17: {
+      'intro': {
+        'uz': 'Universitet va ish jarayonida server uzilishi yoki tig‘iz muddatlar uchrab turadi. B1 darajasidagi so‘zlovchi muammo sababini qisqa tushuntirib, darhol aniq zaxira rejasini taklif qila oladi.',
+        'ru': 'На учёбе и работе часто случаются технические сбои перед дедлайном. Важно быстро назвать причину и предложить чёткий запасной план.',
+      },
+      'learningObjective': {
+        'uz': 'Sabab va natijani \'because/since/so\' orqali bog‘lash hamda to‘g‘ri First Conditional rejalarini (\'If + Present Simple, will + V1\') tuzish.',
+        'ru': 'Связывать причину и следствие через \'because/since/so\' и составлять планы по модели First Conditional (\'If + Present Simple, will + V1\').',
+      },
+      'warmUp': {
+        'uz': 'A2 da rejalarni \'going to\' bilan aytgan edingiz. Endi tasavvur qiling: topshirish muddati 16:00, ammo portal 14:50 da ishlamay qoldi — agar u yopiq qolsa nima qilasiz?',
+        'ru': 'В A2 вы использовали \'going to\'. А как выразить условие: что вы сделаете, ЕСЛИ портал не заработает к трём часам?',
+      },
+      'vocabularyItems': [
+        {
+          'word': 'deadline',
+          'uz': 'topshirish oxirgi muddati',
+          'ru': 'крайний срок сдачи',
+          'ipa': '/ˈdedlaɪn/',
+        },
+        {
+          'word': 'backup plan',
+          'uz': 'zaxira chorasi',
+          'ru': 'запасной вариант действий',
+          'ipa': '/ˈbækʌp plæn/',
+        },
+        {
+          'word': 'postpone',
+          'uz': 'keyinga surmoq',
+          'ru': 'отложить на потом',
+          'ipa': '/pəˈspəʊn/',
+        },
+        {
+          'word': 'resubmit',
+          'uz': 'qaytadan topshirmoq',
+          'ru': 'отправить повторно',
+          'ipa': '/ˌriːsəbˈmɪt/',
+        },
+      ],
+      'grammarNote': {
+        'rule': 'First Conditional (If + Present Simple, will + V1) & Cause/Result (because / since / so)',
+        'simpleExplanationUz': 'Kelajakdagi real shartlar uchun First Conditional ishlatiladi: \'if\' ergash gapida Present Simple, bosh gapda esa \'will + V1\' keladi. O‘zbek tilida ikkala qism kelasi ma’noda eshitilsa ham, inglizchada \'if\' dan keyin \'will\' qo‘yilmaydi. Shuningdek, bitta gapda \'because\' va \'so\' birga ishlatilmaydi.',
+        'simpleExplanationRu': 'В First Conditional после \'if\' всегда ставится Present Simple (никогда \'will\'!), а в главной части — \'will + V1\'. В русском в обеих частях звучит будущее («если не сработает, отправим»), поэтому легко допустить ошибку. И не объединяйте \'because\' и \'so\' в одном предложении.',
+        'structure': 'If + Subject + Present Simple, Subject + will + V1 | Because/Since + [cause], [result] | [cause], so + [result]',
+        'positiveExamples': ['If the portal stays offline, we will email the PDF directly.', 'Since the server crashed, we exported a local backup.'],
+        'negativeExamples': [
+          'If the portal does not come back online by three, we will postpone the demo.',
+          'We didn\'t lose the file because Timur saved a copy.',
+        ],
+        'questions': ['What will we do if the printer stops working before noon?', 'Why couldn\'t Timur upload the report on time?'],
+        'commonMistakes': [
+          '\'if\' qismiga \'will/won\'t\' qo‘shish (\'If it won\'t work...\' xato; to‘g‘risi: \'If it doesn\'t work...\') hamda bitta gapda ikki bog‘lovchini ketma-ket ishlatish (\'Because it rained, so we stayed\' -> \'so\' olib tashlanadi).',
+        ],
+      },
+      'pronunciationFocus': {
+        'uz': 'Qisqartirilgan \'we\'ll\' /wiːl/ va to‘liq \'will\' /wɪl/ talaffuziga hamda \'postpone\' /pəˈspəʊn/ so‘zidagi ikkinchi bo‘g‘in urg‘usiga e’tibor bering.',
+        'ru': 'Обратите внимание на краткую форму \'we\'ll\' /wiːl/ и ударение на второй слог в \'postpone\' /pəˈspəʊn/.',
+      },
+      'examples': [
+        'The upload portal stopped working because of server maintenance, so I exported a backup.',
+        'If the portal does not recover by 3:00 p.m., we will email the PDF.',
+      ],
+      'guidedPractice': {
+        'uz': 'Muammo yechimi chizmasini ko‘zdan kechiring, Timur va Kamola suhbatini tinglang hamda 4 ta B1 lug‘at kartochkasini takrorlang.',
+        'ru': 'Изучите схему запасного плана, прослушайте диалог Тимура и Камолы и повторите 4 карточки.',
+      },
+      'independentPractice': {
+        'uz': 'Audiodan nosozlik sababi va zaxira rejani toping, inkor shart fe’lini yozing va qo‘sh bog‘lovchi xatosini tuzating.',
+        'ru': 'Определите причину и план Б по аудио, впишите условие в Present Simple и исправьте двойную связку.',
+      },
+      'listeningRef': 'media_eng_b1_m2_work_dialogue',
+      'readingRef': 'lesson_eng_b1_m2_concept',
+      'speakingTask': {
+        'uz': '\'since\' yordamida o‘quv muammosini ayting va First Conditional shaklida bitta zaxira qadam taklif qiling.',
+        'ru': 'Назовите учебную проблему через \'since\' и предложите запасной шаг в First Conditional.',
+      },
+      'writingTask': {
+        'uz': 'Sabab va oqibat gapidagi ortiqcha takroriy bog‘lovchini olib tashlab to‘g‘ri yozing.',
+        'ru': 'Уберите лишнюю связку в предложении с причиной и следствием.',
+      },
+      'knowledgeCheck': 'q_eng_b1_m2_listen_mcq',
+      'finalQuiz': 'q_eng_b1_m2_cond_fill',
+      'feedbackRules': {
+        'uz': 'Izohlar \'if + will\' xatosini va \'because... so...\' ikkilangan bog‘lovchi xatosini aniq ko‘rsatib beradi.',
+        'ru': 'Подсказки разбирают перенос будущего времени после \'if\' и двойной союз \'because... so...\'.',
+      },
+      'summaryAndRevision': {
+        'uz': 'Endi 2-bo‘limning universitet IT bildirishnomasi bo‘yicha nazorat sinoviga tayyorsiz.',
+        'ru': 'Вы готовы к проверке раздела 2 по объявлению университетской IT-службы.',
+      },
+    },
     requiresMastery: false,
     steps: [
       LessonStep(
@@ -445,8 +697,10 @@ const Map<String, Lesson> b1LessonsData = {
           posterAlt: 'To‘xtatib qo‘yilgan yuklash oynasi, server ogohlantirish belgisi va zaxira yuborish sxemasi',
           posterAltUz: 'To‘xtatib qo‘yilgan yuklash oynasi, server ogohlantirish belgisi va zaxira yuborish sxemasi',
           posterAltRu: 'Приостановленная загрузка на ноутбуке, предупреждение о сервере и резервный канал отправки',
-          durationSeconds: 31.019,
+          durationSeconds: 25.89,
           reviewStatus: LessonMediaReviewStatus.approved,
+          attribution: 'Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)',
+          provenance: 'edge-tts-neural-bre-ame',
         ),
       ),
       LessonStep(
@@ -548,6 +802,7 @@ const Map<String, Lesson> b1LessonsData = {
           text: 'Audiodagi suhbatga ko‘ra, Timur hisobotni yuklay olmasligiga nima sabab bo‘ldi va portal soat 15:00 gacha ishlamasa jamoa nima qiladi?',
           textRu: 'Почему Тимур не смог загрузить отчёт и что сделает команда, если портал не заработает к 15:00?',
           options: ['Server texnik xizmati portalni to‘xtatdi; PDF ni pochta orqali yuborib, jonli taqdimotni payshanbaga ko‘chirishadi', 'Timurning noutbuki buzilib fayl o‘chdi; loyihani butunlay bekor qilishadi', 'Muddat soat 15:00 da tugadi; portal ochilishini juma kunigacha kutishadi', 'Doktor Karim ta’tilga chiqdi; hisobotni qog‘ozda chop etishadi'],
+          optionsRu: ['Технические работы на сервере остановили портал; отправят PDF по почте и перенесут живую презентацию на четверг', 'Ноутбук Тимура сломался и файл удалился; проект полностью отменят', 'Крайний срок закончился в 15:00; будут ждать открытия портала до пятницы', 'Доктор Карим ушёл в отпуск; отчёт распечатают на бумаге'],
           correctIndex: 0,
           mistakeFeedbackByOption: {
             'Timurning noutbuki buzilib fayl o‘chdi; loyihani butunlay bekor qilishadi': LocalizedFeedback(uz: 'Timur 10 daqiqa oldin mahalliy PDF zaxirasini saqlab olganini aytdi, demak hech narsa yo‘qolmagan.', ru: 'Тимур сохранил локальную копию PDF 10 минут назад, поэтому данные не потеряны.'),
@@ -580,9 +835,9 @@ const Map<String, Lesson> b1LessonsData = {
           mode: QuestionMode.fillBlank,
           text: 'Qavsdagi «work» fe’lining inkor shaklini First Conditional qoidasiga moslab yozing: «If the lab printer ___ (not / work) tomorrow morning, we will submit digital copies.»',
           textRu: 'Раскройте скобки в условии First Conditional: «If the lab printer ___ (not / work) tomorrow morning, we will submit digital copies.»',
-          blankTemplate: 'If the lab printer ___ tomorrow morning, we will submit digital copies.',
           options: [],
           acceptedAnswers: ['doesn\'t work', 'does not work', 'is not working', 'isn\'t working', 'stops working', 'fails'],
+          blankTemplate: 'If the lab printer ___ tomorrow morning, we will submit digital copies.',
           difficulty: QuestionDifficulty.medium,
           explanation: 'First Conditional qoidasiga ko‘ra, gapda «tomorrow morning» bo‘lsa ham «if» ergash gapida Present Simple ishlatiladi: birlikdagi «printer» uchun «doesn\'t work».',
           explanationRu: 'В придаточном с \'if\' всегда нужен Present Simple даже со словом \'tomorrow morning\': для единственного числа — \'doesn\'t work\'.',
@@ -602,9 +857,9 @@ const Map<String, Lesson> b1LessonsData = {
       mode: QuestionMode.errorCorrection,
       text: 'Sabab va oqibat bog‘lovchilari qo‘shilib ketgan xatoni tuzating:',
       textRu: 'Исправьте ошибку лишнего союза в предложении причины и следствия:',
-      sentenceWithError: 'Because the power went out, so we postponed the meeting.',
       options: ['Because the power went out, we postponed the meeting.', 'Because the power went out, therefore we postponed the meeting.', 'Since the power went out, so we postponed the meeting.', 'So the power went out, because we postponed the meeting.'],
       correctIndex: 0,
+      sentenceWithError: 'Because the power went out, so we postponed the meeting.',
       mistakeFeedbackByOption: {
         'Because the power went out, therefore we postponed the meeting.': LocalizedFeedback(uz: '«Because» ishlatilganda asosiy gap boshida «therefore» qo‘shish ham ortiqcha ikkilangan bog‘lovchi bo‘ladi.', ru: 'При наличии «Because» добавлять «therefore» перед главной частью также избыточно.'),
         'Since the power went out, so we postponed the meeting.': LocalizedFeedback(uz: '«Since» sababni bildiradi, shuning uchun «so» natija bog‘lovchisi bilan bir gapda kelmaydi.', ru: '«Since» уже вводит причину, поэтому союз «so» во второй части лишний.'),
@@ -636,6 +891,77 @@ const Map<String, Lesson> b1LessonsData = {
     summaryRu: 'Прочтите уведомление о техработах Wi-Fi, рассчитайте продлённый дедлайн, соберите условное предложение и составьте предупреждение с \'unless\'.',
     officialCefrDisclaimerUz: 'Bu ichki 2-bo‘lim sinovi bo‘lib, rasmiy xalqaro CEFR sertifikatini bermaydi.',
     officialCefrDisclaimerRu: 'Это внутренняя проверка раздела 2; она не является официальным сертификатом CEFR.',
+    pedagogy17: {
+      'intro': {
+        'uz': 'Ish va o‘qish e’lonlarida muhim shartlar ko‘pincha \'unless\' ergash gapi va muddat uzaytirish qoidalari ichida beriladi. Matnni aniq o‘qish kechikishning oldini oladi.',
+        'ru': 'В рабочих объявлениях важные условия часто выражены через \'unless\' и правила продления сроков.',
+      },
+      'learningObjective': {
+        'uz': 'Xabarnomadan muddat uzaytirish shartlarini ajratib olish hamda \'if/unless\' bilan to‘g‘ri shartli gaplar tuzish.',
+        'ru': 'Извлекать условия продления сроков из текста и строить предложения с \'if\' и \'unless\'.',
+      },
+      'warmUp': {
+        'uz': 'Eslang: \'unless\' so‘zi \'agar ...-masa\' ma’nosini bildiradi, shuning uchun undan keyingi fe’l tasdiq shaklida qoladi.',
+        'ru': 'Помните: \'unless\' означает «если не», поэтому глагол после него стоит в утвердительной форме.',
+      },
+      'vocabularyItems': [
+        {
+          'word': 'outage',
+          'uz': 'tizim uzilishi',
+          'ru': 'сбой в работе сети',
+          'ipa': '/ˈaʊtɪdʒ/',
+        },
+        {
+          'word': 'extension',
+          'uz': 'muddatni uzaytirish',
+          'ru': 'продление срока',
+          'ipa': '/ɪkˈstenʃn/',
+        },
+      ],
+      'grammarNote': {
+        'rule': 'Unless (= if not) + Positive Present Simple, will + V1',
+        'simpleExplanationUz': '\'Unless\' birikmasi \'if ... not\' degani. Shu bois \'unless\' qismiga yana \'not\' qo‘shmang: \'Unless you don\'t save\' emas, \'Unless you save a backup\' deb yoziladi.',
+        'simpleExplanationRu': 'Союз \'unless\' уже несёт отрицание («если не»), поэтому после него используется утвердительный Present Simple.',
+        'structure': 'Unless + Subject + Present Simple, Subject + will + V1',
+        'positiveExamples': ['Unless you download the pack beforehand, you will need mobile data.'],
+        'negativeExamples': ['Do not use \'won\'t\' or \'don\'t\' directly after \'unless\' for this warning.'],
+        'questions': ['When must a 14:00 assignment be submitted after the 3-hour extension?'],
+        'commonMistakes': ['Qo‘sh inkor ishlatish (\'Unless you don\'t save...\') yoki \'unless\' dan keyin \'will\' qo‘yish.'],
+      },
+      'pronunciationFocus': {
+        'uz': '\'unless\' /ʌnˈles/ va \'extension\' /ɪkˈstenʃn/ so‘zlarida ikkinchi bo‘g‘inga urg‘u bering.',
+        'ru': 'Ударение падает на второй слог в словах \'unless\' /ʌnˈles/ и \'extension\' /ɪkˈstenʃn/.',
+      },
+      'examples': ['Assignments due at 14:00 automatically receive a 3-hour extension.'],
+      'guidedPractice': {
+        'uz': 'Kampus IT xabarnomasidagi har bir soat oralig‘i va shartni sinchiklab tekshiring.',
+        'ru': 'Внимательно сопоставьте временные интервалы и условия в памятке.',
+      },
+      'independentPractice': {
+        'uz': 'Matn tushunish savoliga javob bering, shartli gap bo‘laklarini tartiblang va \'unless\' bilan ogohlantirish yozing.',
+        'ru': 'Ответьте на вопрос по тексту, соберите предложение и напишите предупреждение с \'unless\'.',
+      },
+      'listeningRef': null,
+      'readingRef': 'lesson_eng_b1_u2_cp_concept',
+      'speakingTask': {
+        'uz': 'Tarmoq uzilishidan oldin slaydlarni zaxiralab qo‘yish haqida jamoadoshingizni og‘zaki ogohlantiring.',
+        'ru': 'Устно предупредите коллегу о необходимости сохранить слайды до отключения сети.',
+      },
+      'writingTask': {
+        'uz': '\'unless\' yoki \'if ... don\'t\' yordamida First Conditional ogohlantirish gapini yozing.',
+        'ru': 'Напишите предупреждение в First Conditional с \'unless\' или \'if ... don\'t\'.',
+      },
+      'knowledgeCheck': 'q_eng_b1_u2_cp_read_mcq',
+      'finalQuiz': 'q_eng_b1_u2_cp_reinf_order',
+      'feedbackRules': {
+        'uz': '3-modul hikoya qilish darslarini ochish uchun kamida 70% natija to‘plash zarur.',
+        'ru': 'Наберите не менее 70%, чтобы открыть модуль 3.',
+      },
+      'summaryAndRevision': {
+        'uz': 'Keyingi 3-modulda izchil hikoya tuzish uchun Past Continuous va Past Simple zamonlarini bog‘laymiz.',
+        'ru': 'Далее в модуле 3 вы объедините Past Continuous и Past Simple для рассказа историй.',
+      },
+    },
     requiresMastery: true,
     steps: [
       LessonStep(
@@ -668,6 +994,7 @@ const Map<String, Lesson> b1LessonsData = {
           textRu: 'До какого времени можно сдать работу, назначенную на 14:00, и как студентам избежать траты мобильного интернета?',
           contextSnippet: 'University IT Notice: Library Wi-Fi maintenance runs from 13:00 to 15:00 on Wednesday. Unless you download reading packs beforehand, you will need mobile data. Assignments due at 14:00 automatically receive a 3-hour extension.',
           options: ['Soat 17:00 gacha; o‘quv materiallarini 13:00 dan oldin yuklab olish kerak', 'Soat 15:00 gacha; soat 14:00 da kutubxona Wi-Fi tarmog‘iga ulanish kerak', 'Soat 14:00 gacha; hech qanday muddat uzaytirish berilmaydi', 'Soat 16:00 gacha; faqat mobil internet orqali yuklab olish kerak'],
+          optionsRu: ['До 17:00; учебные материалы нужно скачать до 13:00', 'До 15:00; в 14:00 нужно подключиться к библиотечному Wi-Fi', 'До 14:00; никакого продления срока не предоставляется', 'До 16:00; скачивать можно только через мобильный интернет'],
           correctIndex: 0,
           mistakeFeedbackByOption: {
             'Soat 15:00 gacha; soat 14:00 da kutubxona Wi-Fi tarmog‘iga ulanish kerak': LocalizedFeedback(uz: '13:00–15:00 oralig‘ida Wi-Fi ta’mirda bo‘ladi, uzaytirish esa 15:00 gacha emas, +3 soat (17:00 gacha).', ru: 'С 13:00 до 15:00 Wi-Fi отключён, а продление составляет 3 часа от 14:00 (до 17:00).'),
@@ -741,6 +1068,97 @@ const Map<String, Lesson> b1LessonsData = {
     summaryRu: 'Вы научитесь задавать фон действия с помощью Past Continuous, вводить внезапное событие в Past Simple и уточнять детали через \'who, which, where\'.',
     officialCefrDisclaimerUz: 'Ushbu darsdagi yozma hikoya mashqi mustaqil amaliyot bo‘lib, rasmiy CEFR sertifikati bermaydi.',
     officialCefrDisclaimerRu: 'Письменное задание предназначено для самостоятельной практики и не заменяет официальный сертификат CEFR.',
+    pedagogy17: {
+      'intro': {
+        'uz': 'Yaxshi hikoya quruq fe’llar ro‘yxatidan iborat bo‘lmaydi: so‘zlovchi avval davom etayotgan jarayon manzarasini chizadi, so‘ng natijani o‘zgartirgan kutilmagan voqeani kiritadi.',
+        'ru': 'Интересный рассказ не похож на сухой список глаголов: сначала задаётся фон процесса, а затем вводится поворотное событие.',
+      },
+      'learningObjective': {
+        'uz': 'Past Continuous fon harakatlarini Past Simple uzilish voqeasi bilan uyg‘unlashtirish hamda otlarni \'who, which, where\' yordamida to‘g‘ri bog‘lash.',
+        'ru': 'Сочетать фоновое действие в Past Continuous с прерывающим событием в Past Simple и связывать детали с помощью \'who, which, where\'.',
+      },
+      'warmUp': {
+        'uz': 'Xakaton ustaxonasini tasavvur qiling: jamoangiz prototipni sinayapti va birdan chiroq o‘chib qoldi. Ingliz tilida qaysi harakat uzoqroq davom etganini qanday ko‘rsatamiz?',
+        'ru': 'Представьте хакатон: команда тестирует модель, и внезапно гаснет свет. Как показать, какое действие длилось дольше?',
+      },
+      'vocabularyItems': [
+        {
+          'word': 'meanwhile',
+          'uz': 'shu paytda (ayni vaqtda)',
+          'ru': 'тем временем',
+          'ipa': '/ˈmiːnwaɪl/',
+        },
+        {
+          'word': 'eventually',
+          'uz': 'oxir-oqibat',
+          'ru': 'в конце концов',
+          'ipa': '/ɪˈventʃuəli/',
+        },
+        {
+          'word': 'colleague',
+          'uz': 'hamkasb',
+          'ru': 'коллега по работе',
+          'ipa': '/ˈkɒliːɡ/',
+        },
+        {
+          'word': 'milestone',
+          'uz': 'muhim bosqich',
+          'ru': 'ключевая веха',
+          'ipa': '/ˈmaɪlstəʊn/',
+        },
+      ],
+      'grammarNote': {
+        'rule': 'Past Continuous (was/were + V-ing) + Past Simple (V2) & Relative Clauses (who / which / where)',
+        'simpleExplanationUz': 'Davom etayotgan fon uchun Past Continuous (\'was testing\'), to‘satdan yuz bergan qisqa voqea uchun Past Simple (\'cut\') ishlatiladi. Odamlar uchun \'who\', narsalar uchun \'which\', harakat sodir bo‘lgan joy uchun \'where\' qo‘llanadi. Nisbiy olmoshdan keyin ortiqcha ega olmoshi (\'who she helped\' emas, \'who helped\') qo‘yilmaydi.',
+        'simpleExplanationRu': 'Используйте Past Continuous (\'was testing\') для длительного фона и Past Simple (\'cut\') для внезапного события. Для людей берите \'who\', для предметов — \'which\', для места действия («где») — \'where\'. Не дублируйте подлежащее лишним местоимением (\'who she helped\' — ошибка).',
+        'structure': 'While + Subject + was/were + V-ing, Subject + V2 | Noun + who/which/where + clause',
+        'positiveExamples': [
+          'While our team was testing the prototype, a storm cut the electricity.',
+          'A student who sat beside us lent us a battery which kept the laptop running.',
+        ],
+        'negativeExamples': ['We weren\'t expecting a storm while we were working in the lab.'],
+        'questions': ['What was your team doing when the power went out?', 'Where is the workshop where you built the prototype?'],
+        'commonMistakes': [
+          '\'who/which\' dan keyin takroriy olmosh qo‘shish (\'the colleague who he lent us\' -> to‘g‘risi: \'the colleague who lent us\') yoki joy ichidagi harakat (\'where\') bilan buyum sifatida ta’riflashni (\'which\') adashtirish.',
+        ],
+      },
+      'pronunciationFocus': {
+        'uz': 'Fon ergash gaplarida \'was\' /wəz/ va \'were\' /wə/ kuchsiz shaklda aytiladi. \'colleague\' /ˈkɒliːɡ/ so‘zi uch emas, ikki bo‘g‘indan iborat.',
+        'ru': 'В потоке речи \'was\' /wəz/ и \'were\' /wə/ звучат безударно. Слово \'colleague\' /ˈkɒliːɡ/ состоит из двух слогов.',
+      },
+      'examples': [
+        'While we were testing the sensor in the workshop where we built it, the electricity went out.',
+        'Eventually, we reached the final milestone.',
+      ],
+      'guidedPractice': {
+        'uz': 'Uch bosqichli voqea chizmasini kuzating, Bekzodning xakaton hikoyasini tinglang va 4 ta hikoya kartochkasini mashq qiling.',
+        'ru': 'Изучите трёхшаговую схему рассказа, прослушайте историю Бекзода и закрепите 4 карточки.',
+      },
+      'independentPractice': {
+        'uz': 'Tinglash savolini yeching, hikoya bog‘lovchilarini moslang, nisbiy so‘z bo‘shlig‘ini to‘ldiring va qisqa hikoya yozing.',
+        'ru': 'Выполните тест на понимание истории, сопоставьте связки, заполните пропуск с относительным наречием и напишите мини-рассказ.',
+      },
+      'listeningRef': 'media_eng_b1_m3_story_dialogue',
+      'readingRef': 'lesson_eng_b1_m3_concept',
+      'speakingTask': {
+        'uz': '\'while\', \'when\' va \'eventually\' so‘zlaridan foydalanib Bekzod hikoyasidagi burilish nuqtasini 3 gapda so‘zlab bering.',
+        'ru': 'Перескажите поворотный момент истории Бекзода в 3 предложениях со словами \'while\', \'when\' и \'eventually\'.',
+      },
+      'writingTask': {
+        'uz': 'Past Continuous, Past Simple va bitta nisbiy gap ishtirokida kutilmagan voqea haqida 4–5 gapli kichik hikoya yozing.',
+        'ru': 'Напишите мини-историю из 4–5 предложений о неожиданном случае с Past Continuous, Past Simple и определительным придаточным.',
+      },
+      'knowledgeCheck': 'q_eng_b1_m3_word_match',
+      'finalQuiz': 'q_eng_b1_m3_writing',
+      'feedbackRules': {
+        'uz': 'Izohlar davomiy fon va qisqa uzilish farqini hamda \'who/which/where\' vazifalarini aniq ajratib ko‘rsatadi.',
+        'ru': 'Подсказки разграничивают фон и прерывание, а также функции \'who/which/where\'.',
+      },
+      'summaryAndRevision': {
+        'uz': '4 ta hikoya kartochkasi 3-bo‘lim nazorat sinovidan oldin SRS takrorlash tizimiga o‘tadi.',
+        'ru': 'Карточки модуля переходят в повторение перед проверкой раздела 3.',
+      },
+    },
     requiresMastery: false,
     steps: [
       LessonStep(
@@ -775,8 +1193,10 @@ const Map<String, Lesson> b1LessonsData = {
           posterAlt: 'Uch bosqichli voqea chizig‘i: taqdimot tayyorgarligi, elektr uzilishi va yutuq pog‘onasi',
           posterAltUz: 'Uch bosqichli voqea chizig‘i: taqdimot tayyorgarligi, elektr uzilishi va yutuq pog‘onasi',
           posterAltRu: 'Трёхэтапная линия событий: подготовка презентации, отключение света и призовой пьедестал',
-          durationSeconds: 32.13,
+          durationSeconds: 27.661,
           reviewStatus: LessonMediaReviewStatus.approved,
+          attribution: 'Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)',
+          provenance: 'edge-tts-neural-bre-ame',
         ),
       ),
       LessonStep(
@@ -850,7 +1270,7 @@ const Map<String, Lesson> b1LessonsData = {
             cefrLevel: 'B1',
             example: 'Finishing the prototype was a major milestone for our group.',
             exampleUz: 'Prototipni yakunlash guruhimiz uchun katta muhim bosqich bo‘ldi.',
-            exampleRu: 'Завершение прототипа стало важной частью пути для нашей группы.',
+            exampleRu: 'Завершение прототипа стало ключевой вехой для нашей группы.',
             audioSrc: '/lesson-media/english/b1/b1-m3-milestone.wav',
             imageSrc: '/lesson-media/english/b1/b1-m3-story-timeline.png',
             alt: 'Pog‘onali zinapoya cho‘qqisidagi yulduzli nishon',
@@ -878,6 +1298,7 @@ const Map<String, Lesson> b1LessonsData = {
           text: 'Bekzodning hikoyasiga ko‘ra, bo‘ron elektrni o‘chirgan paytda jamoa nima qilayotgan edi va taqdimotni qanday saqlab qolishdi?',
           textRu: 'Чем занималась команда в момент отключения электричества и как удалось спасти презентацию?',
           options: ['Ustaxonada sensor prototipini sinovdan o‘tkazayotgan edi; qo‘shni stoldagi talaba ko‘chma batareya berib turdi', 'Sahnada taqdimot qilayotgan edi; barcha test ma’lumotlari butunlay o‘chib ketdi', 'Yangi generator sotib olgani chiqishgan edi; ular musobaqadan chiqib ketishdi', 'Loyiha rejalarini yozishayotgan edi; chiroq o‘chgani uchun birinchi o‘rinni olishdi'],
+          optionsRu: ['Тестировали прототип датчика в мастерской; студент за соседним столом одолжил внешний аккумулятор', 'Проводили презентацию на сцене; все тестовые данные полностью удалились', 'Вышли купить новый генератор; команда снялась с конкурса', 'Писали планы проекта; заняли первое место из-за отключения света'],
           correctIndex: 0,
           mistakeFeedbackByOption: {
             'Sahnada taqdimot qilayotgan edi; barcha test ma’lumotlari butunlay o‘chib ketdi': LocalizedFeedback(uz: 'Elektr uzilganda ular hali ustaxonada prototipni sinab ko‘rishayotgan edi va ma’lumotlar saqlab qolindi.', ru: 'В момент сбоя команда ещё тестировала прототип в мастерской, и данные удалось спасти.'),
@@ -912,10 +1333,10 @@ const Map<String, Lesson> b1LessonsData = {
           textRu: 'Сопоставьте связки рассказа и относительные слова с их переводом:',
           options: [],
           matchPairs: [
-            WordMatchPair(id: 'pair_b1_m3_1', left: 'meanwhile', right: 'shu paytda (ayni vaqtda)'),
-            WordMatchPair(id: 'pair_b1_m3_2', left: 'eventually', right: 'oxir-oqibat'),
-            WordMatchPair(id: 'pair_b1_m3_3', left: 'where', right: 'qaysi joyda (joy bog‘lovchisi)'),
-            WordMatchPair(id: 'pair_b1_m3_4', left: 'who', right: 'kimki (shaxs bog‘lovchisi)'),
+            WordMatchPair(id: 'pair_b1_m3_1', left: 'meanwhile', right: 'shu paytda (ayni vaqtda)', rightRu: 'тем временем'),
+            WordMatchPair(id: 'pair_b1_m3_2', left: 'eventually', right: 'oxir-oqibat', rightRu: 'в конце концов'),
+            WordMatchPair(id: 'pair_b1_m3_3', left: 'where', right: 'qaysi joyda (joy bog‘lovchisi)', rightRu: 'где (относительное наречие места)'),
+            WordMatchPair(id: 'pair_b1_m3_4', left: 'who', right: 'kimki (shaxs bog‘lovchisi)', rightRu: 'кто / который (о людях)'),
           ],
           difficulty: QuestionDifficulty.easy,
           explanation: '«meanwhile» parallel jarayonni, «eventually» yakuniy natijani, «where» joyni, «who» esa shaxsni bog‘laydi.',
@@ -943,15 +1364,15 @@ const Map<String, Lesson> b1LessonsData = {
           mode: QuestionMode.writingPrompt,
           text: 'Kutilmagan muammo va uning yechimi haqida 4–5 gapli inglizcha hikoya yozing: Past Continuous + Past Simple, bitta nisbiy gap (who/which/where) va \'eventually\' so‘zini ishlating.',
           textRu: 'Напишите историю на 4–5 предложений о неожиданной проблеме и её решении с Past Continuous + Past Simple, союзом who/which/where и словом \'eventually\'.',
-          sampleResponse: 'Last month, I was preparing my science slides in the library where our study group meets. Suddenly, the laptop screen froze before I saved the final chart. Fortunately, a colleague who was sitting nearby helped me recover the auto-saved draft. Eventually, we submitted the presentation on time.',
-          selfAssessmentNoticeUz: 'O‘zini baholash (mustaqil yozma mashq): matningiz berilgan rubrika mezonlari bo‘yicha tekshiriladi va rasmiy CEFR sertifikati bermaydi.',
-          selfAssessmentNoticeRu: 'Самооценка (самостоятельное письмо): текст оценивается по критериям рубрики и не выдаёт официальный сертификат CEFR.',
           options: [],
+          sampleResponse: 'Last month, I was preparing my science slides in the library where our study group meets. Suddenly, the laptop screen froze before I saved the final chart. Fortunately, a colleague who was sitting nearby helped me recover the auto-saved draft. Eventually, we submitted the presentation on time.',
           rubricCriteria: [
             RubricCriterion(id: 'crit_b1_m3_tenses', labelUz: 'Davomiy fon (Past Continuous) va uzilish voqeasi (Past Simple) to‘g‘ri birlashtirildi', labelRu: 'Верно объединены фон (Past Continuous) и прерывающее событие (Past Simple)'),
             RubricCriterion(id: 'crit_b1_m3_rel', labelUz: 'Kamida bitta to‘g‘ri nisbiy gap (who / which / where) ortiqcha olmoshi bo‘lmagan holda yozildi', labelRu: 'Использовано минимум одно придаточное с who/which/where без лишнего местоимения'),
             RubricCriterion(id: 'crit_b1_m3_seq', labelUz: 'Voqea yakuni \'eventually\' yoki \'meanwhile\' bog‘lovchisi bilan izchil ko‘rsatildi', labelRu: 'Финал или ход событий логично связан через \'eventually\' или \'meanwhile\''),
           ],
+          selfAssessmentNoticeUz: 'O‘zini baholash (mustaqil yozma mashq): matningiz berilgan rubrika mezonlari bo‘yicha tekshiriladi va rasmiy CEFR sertifikati bermaydi.',
+          selfAssessmentNoticeRu: 'Самооценка (самостоятельное письмо): текст оценивается по критериям рубрики и не выдаёт официальный сертификат CEFR.',
           difficulty: QuestionDifficulty.hard,
           explanation: 'B1 darajasidagi puxta hikoya davomiy jarayon («was preparing»), kutilmagan o‘zgarish («froze»), aniq nisbiy bog‘lovchilar («where», «who») va yakuniy xulosani («eventually») birlashtiradi.',
           explanationRu: 'Хороший рассказ уровня B1 сочетает длительный фон, поворотное событие, точные придаточные (who/where) и итоговую связку.',
@@ -971,9 +1392,9 @@ const Map<String, Lesson> b1LessonsData = {
       mode: QuestionMode.fillBlank,
       text: 'Joy ichida bajarilgan harakatni bog‘lash uchun bo‘sh o‘ringa mos nisbiy so‘zni yozing: «That is the science lab ___ our team built the winning prototype.»',
       textRu: 'Вставьте относительное слово, указывающее на место действия: «That is the science lab ___ our team built the winning prototype.»',
-      blankTemplate: 'That is the science lab ___ our team built the winning prototype.',
       options: [],
       acceptedAnswers: ['where', 'in which'],
+      blankTemplate: 'That is the science lab ___ our team built the winning prototype.',
       difficulty: QuestionDifficulty.easy,
       explanation: '«where» (yoki «in which») joy nomini («the science lab») shu joy ichida sodir bo‘lgan harakat bilan bog‘laydi.',
       explanationRu: 'Слово \'where\' связывает место (\'the science lab\') с действием, которое происходило внутри него.',
@@ -1000,6 +1421,77 @@ const Map<String, Lesson> b1LessonsData = {
     summaryRu: 'Проанализируйте рассказ волонтёра музея, уберите лишнее местоимение в придаточном и распределите функции связок.',
     officialCefrDisclaimerUz: 'Bu ichki 3-bo‘lim sinovi bo‘lib, rasmiy xalqaro CEFR sertifikatini bermaydi.',
     officialCefrDisclaimerRu: 'Это внутренняя проверка раздела 3; она не является официальным сертификатом CEFR.',
+    pedagogy17: {
+      'intro': {
+        'uz': 'Tushunarli hikoya to‘g‘ri tuzilgan nisbiy ergash gaplar va aniq zamon ko‘rsatkichlariga tayanadi — shunda tinglovchi kim nima qilganini adashtirmaydi.',
+        'ru': 'Чёткий рассказ опирается на точные определительные придаточные и понятную смену фоновых и основных событий.',
+      },
+      'learningObjective': {
+        'uz': 'Matnda sabab-oqibat ketma-ketligini aniqlash va \'who/which\' dan keyingi ortiqcha olmoshlarni bartaraf etish.',
+        'ru': 'Находить последовательность событий в тексте и убирать лишние местоимения после \'who/which\'.',
+      },
+      'warmUp': {
+        'uz': 'Xatoni payqang: \'the engineer who she designed...\' birikmasida ega ikki marta takrorlanib qolgan!',
+        'ru': 'Обратите внимание на ловушку: в \'the engineer who she designed...\' подлежащее повторяется дважды.',
+      },
+      'vocabularyItems': [
+        {
+          'word': 'unexpectedly',
+          'uz': 'kutilmaganda',
+          'ru': 'неожиданно',
+          'ipa': '/ˌʌnɪkˈspektɪdli/',
+        },
+        {
+          'word': 'prototype',
+          'uz': 'dastlabki namuna',
+          'ru': 'прототип',
+          'ipa': '/ˈprəʊtətaɪp/',
+        },
+      ],
+      'grammarNote': {
+        'rule': 'When + Past Simple vs While + Past Continuous | Zero Duplicate Pronoun in Relative Clauses',
+        'simpleExplanationUz': 'Davomiy jarayon oldidan \'while\' (\'while she was scanning\'), qisqa uzilish oldidan \'when\' ishlatiladi. Ega vazifasidagi \'who/which\' dan keyin hech qachon \'he/she/it\' qo‘shilmaydi.',
+        'simpleExplanationRu': '\'while\' ставится перед длительным действием, а \'when\' — перед коротким событием. После \'who/which\' в роли подлежащего не добавляется \'he/she/it\'.',
+        'structure': 'While + was/were -ing | Person + who + Verb (no extra he/she)',
+        'positiveExamples': ['I met an engineer who designed solar panels.'],
+        'negativeExamples': ['Do not write \'who she designed\'.'],
+        'questions': ['What interrupted the museum check-in queue?'],
+        'commonMistakes': ['\'who/which\' dan keyin ortiqcha \'she/it\' olmoshini qo‘shib yozish.'],
+      },
+      'pronunciationFocus': {
+        'uz': '\'while we were\' birikmasini ravon ulab o‘qing va \'noticed\' /ˈnəʊtɪst/ oxiridagi jarangsiz /t/ tovushini aniq talaffuz qiling.',
+        'ru': 'Произносите связку \'while we were\' плавно, а окончание в \'noticed\' /ˈnəʊtɪst/ — как глухой звук /t/.',
+      },
+      'examples': ['While she was scanning tickets, her tablet froze.'],
+      'guidedPractice': {
+        'uz': 'Savolga javob berishdan oldin muzey kirishidagi voqea matnini diqqat bilan o‘qing.',
+        'ru': 'Внимательно прочтите отрывок о работе волонтёра перед ответом.',
+      },
+      'independentPractice': {
+        'uz': 'O‘qish savolini yeching, ortiqcha olmosh xatosini tuzating va 4 ta grammatik vazifani moslang.',
+        'ru': 'Ответьте на вопрос по чтению, исправьте ошибку в придаточном и сопоставьте 4 грамматические функции.',
+      },
+      'listeningRef': null,
+      'readingRef': 'lesson_eng_b1_u3_cp_concept',
+      'speakingTask': {
+        'uz': 'Muzeydagi navbat qanday tez hal qilinganini ikki gapda og‘zaki tushuntiring.',
+        'ru': 'Объясните в двух предложениях, как удалось быстро обслужить очередь в музее.',
+      },
+      'writingTask': {
+        'uz': '\'who\' dan keyin ortiqcha olmosh qatnashgan gapni to‘g‘rilab yozing.',
+        'ru': 'Исправьте предложение с лишним местоимением после \'who\'.',
+      },
+      'knowledgeCheck': 'q_eng_b1_u3_cp_read_mcq',
+      'finalQuiz': 'q_eng_b1_u3_cp_reinf_err',
+      'feedbackRules': {
+        'uz': '70% va undan yuqori natija 4-moduldagi muhokama va qaror qabul qilish darslarini ochadi.',
+        'ru': 'Результат от 70% открывает модуль 4 об обсуждении и принятии решений.',
+      },
+      'summaryAndRevision': {
+        'uz': '4-modulda modal tavsiyalar va o‘zlashtirma gaplar yordamida jamoaviy qarorlar chiqarishni o‘rganamiz.',
+        'ru': 'Модуль 4 объединит навыки в модальных советах и косвенной речи.',
+      },
+    },
     requiresMastery: true,
     steps: [
       LessonStep(
@@ -1032,6 +1524,7 @@ const Map<String, Lesson> b1LessonsData = {
           textRu: 'Что прервало проверку билетов и как удалось решить проблему согласно тексту?',
           contextSnippet: 'At the science museum entrance, Malika was scanning visitor tickets when her tablet suddenly froze. Because twenty guests were waiting in line, a colleague who worked at the next desk brought a printed guest list. Eventually, they checked everyone in within ten minutes.',
           options: ['Skanerlash paytida planshet qotib qoldi; hamkasbi bosma mehmonlar ro‘yxatini olib keldi', 'Yigirmata mehmon ketib qoldi; muzey eshiklari o‘n daqiqaga yopildi', 'Hamkasbi yangi planshet sotib oldi; chiptalar ertasi kuni tekshirildi', 'Elektr o‘chgani uchun ro‘yxat yo‘qoldi; mehmonlar chiptasiz kiritildi'],
+          optionsRu: ['Планшет завис во время сканирования; коллега принесла печатный список гостей', 'Двадцать гостей ушли; двери музея закрыли на десять минут', 'Коллега купила новый планшет; билеты проверили на следующий день', 'Из-за отключения света список пропал; гостей пропустили без билетов'],
           correctIndex: 0,
           mistakeFeedbackByOption: {
             'Yigirmata mehmon ketib qoldi; muzey eshiklari o‘n daqiqaga yopildi': LocalizedFeedback(uz: 'Mehmonlar ketib qolmagan, navbatda kutib turishgan va 10 daqiqa ichida ro‘yxatdan o‘tkazilgan.', ru: 'Гости не ушли — они ждали в очереди и были зарегистрированы за 10 минут.'),
@@ -1057,9 +1550,9 @@ const Map<String, Lesson> b1LessonsData = {
       mode: QuestionMode.errorCorrection,
       text: 'Nisbiy gapdagi ortiqcha olmosh xatosini tuzating:',
       textRu: 'Уберите лишнее местоимение в определительном придаточном предложении:',
-      sentenceWithError: 'I met an engineer yesterday who she designed solar panels.',
       options: ['I met an engineer yesterday who designed solar panels.', 'I met an engineer yesterday which designed solar panels.', 'I met an engineer yesterday where she designed solar panels.', 'I met an engineer yesterday who designing solar panels.'],
       correctIndex: 0,
+      sentenceWithError: 'I met an engineer yesterday who she designed solar panels.',
       mistakeFeedbackByOption: {
         'I met an engineer yesterday which designed solar panels.': LocalizedFeedback(uz: '«which» narsa-buyumlar uchun ishlatiladi; muhandis (shaxs) uchun «who» kerak.', ru: '«which» используется для предметов, а для человека (инженера) требуется «who».'),
         'I met an engineer yesterday where she designed solar panels.': LocalizedFeedback(uz: '«where» joyga ishora qiladi va bu yerda ham «she» ortiqcha qolgan.', ru: '«where» обозначает место, и лишнее «she» по-прежнему мешает.'),
@@ -1084,10 +1577,10 @@ const Map<String, Lesson> b1LessonsData = {
       textRu: 'Сопоставьте грамматические конструкции рассказа с их функцией:',
       options: [],
       matchPairs: [
-        WordMatchPair(id: 'pair_b1_u3_1', left: 'while + was/were -ing', right: 'davom etayotgan fon harakati'),
-        WordMatchPair(id: 'pair_b1_u3_2', left: 'when + V2', right: 'to‘satdan sodir bo‘lgan uzilish'),
-        WordMatchPair(id: 'pair_b1_u3_3', left: 'who', right: 'odamlarga aniqlik kiritish'),
-        WordMatchPair(id: 'pair_b1_u3_4', left: 'which', right: 'narsa va buyumlarga aniqlik kiritish'),
+        WordMatchPair(id: 'pair_b1_u3_1', left: 'while + was/were -ing', right: 'davom etayotgan fon harakati', rightRu: 'длительное фоновое действие'),
+        WordMatchPair(id: 'pair_b1_u3_2', left: 'when + V2', right: 'to‘satdan sodir bo‘lgan uzilish', rightRu: 'внезапное прерывание'),
+        WordMatchPair(id: 'pair_b1_u3_3', left: 'who', right: 'odamlarga aniqlik kiritish', rightRu: 'уточнение о людях'),
+        WordMatchPair(id: 'pair_b1_u3_4', left: 'which', right: 'narsa va buyumlarga aniqlik kiritish', rightRu: 'уточнение о вещах и предметах'),
       ],
       difficulty: QuestionDifficulty.medium,
       explanation: '«while + was/were -ing» davomiy fonni, «when + V2» kutilmagan uzilishni, «who» shaxsni, «which» esa narsa-buyumni ifodalaydi.',
@@ -1115,6 +1608,95 @@ const Map<String, Lesson> b1LessonsData = {
     summaryRu: 'Вы научитесь взвешивать предложения команды, отличать строгую обязанность (\'must\') от совета (\'should / ought to\') и передавать слова собеседника в косвенной речи.',
     officialCefrDisclaimerUz: 'Ushbu darsdagi yozma qaror rejasi mustaqil amaliyotdir; rasmiy CEFR sertifikatini bermaydi.',
     officialCefrDisclaimerRu: 'Письменное задание на план действий предназначено для самостоятельной практики и не выдаёт сертификат CEFR.',
+    pedagogy17: {
+      'intro': {
+        'uz': 'Jamoaviy loyihalarda turli takliflar o‘rtaga tashlanadi. B1 darajasidagi ishtirokchi eng ustuvor vazifani ajratib ko‘rsatadi, amaliy maslahat beradi va qabul qilingan qarorni boshqalarga aniq yetkazadi.',
+        'ru': 'В командной работе звучат разные предложения. На уровне B1 важно выделить приоритет, дать точный совет и грамотно передать решение коллегам.',
+      },
+      'learningObjective': {
+        'uz': 'Muhokamadan keyingi qadamlarni tanlash, \'should/ought to/must\' modal fe’llarini to‘g‘ri qo‘llash va ko‘chirma gapni o‘zlashtirma gapga aylantirish.',
+        'ru': 'Определять дальнейший шаг по итогам беседы, верно применять \'should/ought to/must\' и переводить прямую речь в косвенную.',
+      },
+      'warmUp': {
+        'uz': 'Tasavvur qiling: sinovchilarning 30 foizi ilovaga kira olmayapti, jamoa esa tungi rejim qo‘shishni so‘rayapti. Qaysi vazifa \'must\' darajasida zarur va mentorning gapini dasturchilarga qanday yetkazasiz?',
+        'ru': 'Допустим, 30% пользователей не могут войти в приложение, а коллеги просят тёмную тему. Что здесь обязательно (\'must\'), и как пересказать слова ментора?',
+      },
+      'vocabularyItems': [
+        {
+          'word': 'compromise',
+          'uz': 'o‘zaro kelishuv',
+          'ru': 'взаимная уступка',
+          'ipa': '/ˈkɒmprəmaɪz/',
+        },
+        {
+          'word': 'priority',
+          'uz': 'eng muhim vazifa',
+          'ru': 'первоочередная задача',
+          'ipa': '/praɪˈɒrəti/',
+        },
+        {
+          'word': 'recommend',
+          'uz': 'maslahat bermoq',
+          'ru': 'советовать',
+          'ipa': '/ˌrekəˈmend/',
+        },
+        {
+          'word': 'outcome',
+          'uz': 'yakuniy natija',
+          'ru': 'итоговый результат',
+          'ipa': '/ˈaʊtkʌm/',
+        },
+      ],
+      'grammarNote': {
+        'rule': 'Advice & Obligation (should / ought to / must) & Reported Statements (said / told + backshift)',
+        'simpleExplanationUz': 'Maslahat uchun \'should\' va \'ought to\', qat’iy zarurat uchun \'must\' ishlatiladi. \'should\' va \'must\' dan keyin \'to\' qo‘yilmaydi, \'ought to\' da esa \'to\' saqlanadi. O‘zlashtirma gapda (\'said/told\') odatda \'can -> could\', \'will -> would\', \'am/is -> was\' o‘zgaradi (agar \'today\' hali tugamagan bo‘lsa \'can\' ham uchrashi mumkin). \'said\' dan keyin shaxs to‘ldiruvchisi kelmaydi (\'told us that\', \'said that\').',
+        'simpleExplanationRu': '\'should\' и \'ought to\' выражают совет, а \'must\' — строгую необходимость. После \'should/must\' частица \'to\' не ставится, а \'ought to\' всегда требует \'to\'. В косвенной речи после \'said/told\' сдвигаем \'can -> could\', \'will -> would\'. После \'said\' не ставится прямое дополнение (\'told us\', но \'said that\').',
+        'structure': 'Subject + should/must + V1 | Subject + ought to + V1 | Subject + told + [person] + (that) + [backshifted clause]',
+        'positiveExamples': [
+          'You must fix the timeout bug before Friday, and you ought to notify the testers.',
+          'The mentor told us that sign-in access was our top priority.',
+        ],
+        'negativeExamples': ['We should not postpone critical bug fixes.'],
+        'questions': ['Should we add dark mode before fixing the sign-in timeout?'],
+        'commonMistakes': ['\'should test\' va \'told me that\' o‘rniga xato ravishda \'should to test\' yoki \'said me that\' deb yozish.'],
+      },
+      'pronunciationFocus': {
+        'uz': '\'should\' /ʃʊd/ so‘zida \'l\' harfi o‘qilmaydi. Tabiiy nutqda \'ought to\' birikmasi /ˈɔːtə/ tarzida ravon aytiladi.',
+        'ru': 'Буква \'l\' в \'should\' /ʃʊd/ не читается. В беглой речи \'ought to\' сливается в /ˈɔːtə/.',
+      },
+      'examples': [
+        'You must fix the timeout bug before Friday, and we ought to run a second test on Saturday.',
+        'I will tell the developers that we are postponing new design features.',
+      ],
+      'guidedPractice': {
+        'uz': 'Ustuvorlik doskasi illyustratsiyasini ko‘rib chiqing, mentor va Aziz suhbatini tinglang hamda 4 ta qaror kartochkasini takrorlang.',
+        'ru': 'Изучите доску приоритетов, прослушайте диалог ментора и Азиза и повторите 4 карточки.',
+      },
+      'independentPractice': {
+        'uz': 'Mentorning ustuvor qarorini tanlang, jamoaga harakat rejasi xabarini yozing va ko‘chirma gapni o‘zlashtirma gapga o‘giring.',
+        'ru': 'Выберите приоритетное решение ментора, напишите сообщение с планом действий и преобразуйте прямую речь в косвенную.',
+      },
+      'listeningRef': 'media_eng_b1_m4_decisions_dialogue',
+      'readingRef': 'lesson_eng_b1_m4_concept',
+      'speakingTask': {
+        'uz': 'Jamoadosh taklifini o‘zlashtirma gapda ayting va \'ought to\' yordamida eng muhim qadamni tavsiya qiling.',
+        'ru': 'Перескажите предложение коллеги и дайте рекомендацию с помощью \'ought to\'.',
+      },
+      'writingTask': {
+        'uz': 'Hamkasb fikrini yetkazuvchi va ikkita keyingi harakatni tavsiya etuvchi 4 gapli jamoa xabarini yozing.',
+        'ru': 'Напишите сообщение команде из 4 предложений с косвенной речью и двумя советами.',
+      },
+      'knowledgeCheck': 'q_eng_b1_m4_listen_conv',
+      'finalQuiz': 'q_eng_b1_m4_writing',
+      'feedbackRules': {
+        'uz': 'Izohlar \'said + shaxs\' xatosini, modal fe’l shaklini va ustuvorlik tartibidagi adashishlarni tushuntiradi.',
+        'ru': 'Подсказки разбирают ошибки \'said + дополнение\', отсутствие сдвига времени и неверный приоритет.',
+      },
+      'summaryAndRevision': {
+        'uz': 'B1 darajasining barcha 4 moduli yakunlandi; endi integratsiyalashgan B1 yakuniy imtihoniga o‘ting.',
+        'ru': 'Все 4 модуля B1 пройдены; переходите к итоговому экзамену B1.',
+      },
+    },
     requiresMastery: false,
     steps: [
       LessonStep(
@@ -1149,8 +1731,10 @@ const Map<String, Lesson> b1LessonsData = {
           posterAlt: 'Muhokama pufakchalari, tarozi belgisi va ustuvor vazifalar doskasi tasvirlangan panel',
           posterAltUz: 'Muhokama pufakchalari, tarozi belgisi va ustuvor vazifalar doskasi tasvirlangan panel',
           posterAltRu: 'Диалоговые окна обсуждения, весы выбора и доска приоритетных задач',
-          durationSeconds: 35.381,
+          durationSeconds: 29.184,
           reviewStatus: LessonMediaReviewStatus.approved,
+          attribution: 'Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)',
+          provenance: 'edge-tts-neural-bre-ame',
         ),
       ),
       LessonStep(
@@ -1173,7 +1757,7 @@ const Map<String, Lesson> b1LessonsData = {
             cefrLevel: 'B1',
             example: 'Both sides reached a fair compromise on the launch date.',
             exampleUz: 'Har ikki tomon ishga tushirish sanasi bo‘yicha adolatli o‘zaro kelishuvga erishdi.',
-            exampleRu: 'Обе стороны пришли к разумному согласию по дате запуска.',
+            exampleRu: 'Обе стороны пришли к справедливому компромиссу по дате запуска.',
             audioSrc: '/lesson-media/english/b1/b1-m4-compromise.wav',
             imageSrc: '/lesson-media/english/b1/b1-m4-decision-board.png',
             alt: 'Ikki suhbat pufakchasi orasidagi tenglik tarozisi',
@@ -1190,7 +1774,7 @@ const Map<String, Lesson> b1LessonsData = {
             cefrLevel: 'B1',
             example: 'Fixing the login bug is our highest priority this week.',
             exampleUz: 'Kirish xatosini tuzatish shu haftadagi eng muhim vazifamizdir.',
-            exampleRu: 'Исправление ошибки входа — наш главный фокус на этой неделе.',
+            exampleRu: 'Исправление ошибки входа — наша первоочередная задача на этой неделе.',
             audioSrc: '/lesson-media/english/b1/b1-m4-priority.wav',
             imageSrc: '/lesson-media/english/b1/b1-m4-decision-board.png',
             alt: 'Reja doskasining eng yuqori qatoridagi oltin yulduz',
@@ -1224,7 +1808,7 @@ const Map<String, Lesson> b1LessonsData = {
             cefrLevel: 'B1',
             example: 'Everyone was pleased with the positive outcome of the meeting.',
             exampleUz: 'Uchrashuvning ijobiy yakuniy natijasidan hamma mamnun bo‘ldi.',
-            exampleRu: 'Все остались довольны положительным итогом встречи.',
+            exampleRu: 'Все остались довольны положительным итоговым результатом встречи.',
             audioSrc: '/lesson-media/english/b1/b1-m4-outcome.wav',
             imageSrc: '/lesson-media/english/b1/b1-m4-decision-board.png',
             alt: 'Nishon markaziga kelib tushgan moviy strelka tasviri',
@@ -1251,9 +1835,9 @@ const Map<String, Lesson> b1LessonsData = {
           mode: QuestionMode.conversationCompletion,
           text: 'Audiodagi muhokamaga ko‘ra, mentorning ustuvor qarorini aks ettiruvchi javobni tanlang:',
           textRu: 'Выберите ответ ментора, отражающий принятый приоритет в диалоге:',
-          dialogueContext: ['Aziz: "Should we add dark mode before fixing the sign-in timeout?"', 'Mentor: "___"'],
           options: ['No, sign-in access is our top priority, so you must fix the timeout bug before Friday.', 'Yes, add dark mode first and postpone the sign-in bug until next month.', 'You do not need to test again on Saturday or notify the mobile testers.', 'Ignore the verification code problem because thirty percent is a small number.'],
           correctIndex: 0,
+          dialogueContext: ['Aziz: "Should we add dark mode before fixing the sign-in timeout?"', 'Mentor: "___"'],
           mistakeFeedbackByOption: {
             'Yes, add dark mode first and postpone the sign-in bug until next month.': LocalizedFeedback(uz: 'Aksincha, yangi dizayn funksiyalari dushanbagacha kechiktirildi, kirish xatosini tuzatish esa birinchi o‘ringa qo‘yildi.', ru: 'Наоборот: новые функции дизайна отложены до понедельника, а исправление входа стало главным приоритетом.'),
             'You do not need to test again on Saturday or notify the mobile testers.': LocalizedFeedback(uz: 'Mentor sinovchilarga xabar berishni aytdi, Aziz esa shanba tongida ikkinchi test o‘tkazishni taklif qildi.', ru: 'Ментор посоветовал уведомить тестировщиков, а Азиз предложил повторный тест в субботу утром.'),
@@ -1285,15 +1869,15 @@ const Map<String, Lesson> b1LessonsData = {
           mode: QuestionMode.writingPrompt,
           text: 'Jamoaga 4 gapli ish xabari yozing: hamkasbingiz nima deganini o‘zlashtirma gapda (told/said) yetkazing va \'should\' / \'ought to\' hamda \'priority\' so‘zi bilan ikki keyingi qadamni tavsiya qiling.',
           textRu: 'Напишите командное сообщение из 4 предложений: передайте слова коллеги через told/said и порекомендуйте два шага со словами \'should\' / \'ought to\' и \'priority\'.',
-          sampleResponse: 'Aziz told us that thirty percent of testers could not complete sign-in. Fixing that bug is our top priority before Friday. We ought to postpone new design changes until next week. We should also run a follow-up check on Saturday morning.',
-          selfAssessmentNoticeUz: 'O‘zini baholash (mustaqil yozma topshiriq): javob rubrika mezonlari bilan solishtiriladi; rasmiy CEFR sertifikati bermaydi.',
-          selfAssessmentNoticeRu: 'Самооценка (самостоятельное письмо): проверяется по критериям рубрики и не выдаёт официальный сертификат CEFR.',
           options: [],
+          sampleResponse: 'Aziz told us that thirty percent of testers could not complete sign-in. Fixing that bug is our top priority before Friday. We ought to postpone new design changes until next week. We should also run a follow-up check on Saturday morning.',
           rubricCriteria: [
             RubricCriterion(id: 'crit_b1_m4_rep', labelUz: 'Kamida bitta to‘g‘ri o‘zlashtirma gap (\'told us / said that\' + zamon surilishi) yozildi', labelRu: 'Использована минимум одна корректная фраза косвенной речи (\'told us / said that\' со сдвигом времени)'),
             RubricCriterion(id: 'crit_b1_m4_mod', labelUz: '\'should\' yoki \'ought to\' bilan ikkita amaliy tavsiya berildi', labelRu: 'Даны две практические рекомендации с \'should\' или \'ought to\''),
             RubricCriterion(id: 'crit_b1_m4_voc', labelUz: 'Qaror lug‘atidan (\'priority\', \'compromise\', \'recommend\', \'outcome\') kamida bittasi ishlatildi', labelRu: 'Применено минимум одно слово модуля (\'priority\', \'compromise\', \'recommend\', \'outcome\')'),
           ],
+          selfAssessmentNoticeUz: 'O‘zini baholash (mustaqil yozma topshiriq): javob rubrika mezonlari bilan solishtiriladi; rasmiy CEFR sertifikati bermaydi.',
+          selfAssessmentNoticeRu: 'Самооценка (самостоятельное письмо): проверяется по критериям рубрики и не выдаёт официальный сертификат CEFR.',
           difficulty: QuestionDifficulty.hard,
           explanation: 'Avval muammoni o‘zlashtirma gapda aniq yetkazish, ustuvor vazifani belgilash va «ought to / should» bilan amaliy qadamlarni ko‘rsatish B1 ish muloqotiga to‘liq mos keladi.',
           explanationRu: 'Чёткий пересказ проблемы, выделение приоритета и конкретные шаги с \'ought to / should\' соответствуют деловой переписке уровня B1.',
@@ -1341,6 +1925,77 @@ const Map<String, Lesson> b1LessonsData = {
     summaryRu: 'Пройдите итоговый тест B1: аудирование о конференции, чтение объявления, Present Perfect, построение косвенной речи и исправление ошибки.',
     officialCefrDisclaimerUz: 'Bu B1 ichki chiqish imtihoni bo‘lib, B2 bosqichini ochishga tayyorgarlikni tekshiradi; rasmiy xalqaro CEFR sertifikatini bermaydi.',
     officialCefrDisclaimerRu: 'Это внутренний экзамен уровня B1 для перехода к B2; он не выдаёт официальный международный сертификат CEFR.',
+    pedagogy17: {
+      'intro': {
+        'uz': 'Real B1 vaziyatlarida barcha ko‘nikmalar bir vaqtda ishlaydi: o‘z vaqtida yetib kelish, kutilmagan texnik nosozlikni hal qilish va yetkazilgan tavsiya asosida ish tutish.',
+        'ru': 'В реальных ситуациях B1 все навыки работают вместе: прибытие в поездке, сбой техники и передача рекомендаций.',
+      },
+      'learningObjective': {
+        'uz': 'Tinglash, o‘qish, zamon tanlash, o‘zlashtirma gap va gap qurish bo‘yicha integratsiyalashgan B1 tayyorgarligini namoyish etish.',
+        'ru': 'Подтвердить готовность уровня B1 в аудировании, чтении, выборе времён и косвенной речи.',
+      },
+      'warmUp': {
+        'uz': 'B1 bosqichining to‘rt ustunini eslang: Present Perfect va Past Simple, First Conditional, Past Continuous + Past Simple hamda Modal fe’llar va o‘zlashtirma gaplar.',
+        'ru': 'Вспомните 4 опоры B1: Present Perfect и Past Simple, First Conditional, Past Continuous + Past Simple и модальные советы с косвенной речью.',
+      },
+      'vocabularyItems': [
+        {
+          'word': 'orientation',
+          'uz': 'tanishuv yig‘ilishi',
+          'ru': 'вводная встреча',
+          'ipa': '/ˌɔːriənˈteɪʃn/',
+        },
+        {
+          'word': 'alternative',
+          'uz': 'muqobil variant',
+          'ru': 'альтернатива',
+          'ipa': '/ɔːlˈtɜːnətɪv/',
+        },
+      ],
+      'grammarNote': {
+        'rule': 'Integrated B1 Synthesis: Tense Contrast + First Conditional + Reported Action',
+        'simpleExplanationUz': 'Present Perfect yoki Past Simple tanlashdan oldin vaqt ko‘rsatkichini tekshiring, \'if\' qismida Present Simple saqlang va \'told + shaxs\' dan keyin modal fe’lni moslashtiring.',
+        'simpleExplanationRu': 'Сверяйте маркеры времени перед выбором Present Perfect/Past Simple, оставляйте Present Simple после \'if\' и сдвигайте глаголы после \'told + лицо\'.',
+        'structure': 'have/has + V3 | If + Present Simple, will/should + V1 | told + person + that + could/would',
+        'positiveExamples': ['The organizer said that if we don\'t find a cable, we should share the slide link.'],
+        'negativeExamples': ['Never say \'She said me that the train will arrive late\'.'],
+        'questions': ['Has the technician checked the storage room yet?'],
+        'commonMistakes': ['\'said me\' xatosini zamon surilmagan \'will\' shakli bilan birga ishlatish (\'told me ... would\' bo‘lishi kerak).'],
+      },
+      'pronunciationFocus': {
+        'uz': '\'Actually,\' va \'Glad you made it!\' kabi muloqot kirish so‘zlarida tabiiy ko‘tarilib-pasayuvchi ohangni saqlang.',
+        'ru': 'Выделяйте вводные слова \'Actually,\' и \'Glad you made it!\' чёткой интонацией.',
+      },
+      'examples': ['While the opening speaker was connecting his laptop, the main projector cable broke.'],
+      'guidedPractice': {
+        'uz': 'Integratsiyalashgan topshiriqlarni ishlashdan oldin Samarqand konferensiyasi suhbatini diqqat bilan tinglang.',
+        'ru': 'Прослушайте диалог о конференции в Самарканде перед выполнением заданий.',
+      },
+      'independentPractice': {
+        'uz': 'B1 bosqichini 70%+ natija bilan yakunlash uchun barcha asosiy va mustahkamlash topshiriqlarini bajaring.',
+        'ru': 'Выполните все 4 задания и проверочные упражнения с результатом от 70%.',
+      },
+      'listeningRef': 'media_eng_b1_exit_dialogue',
+      'readingRef': 'lesson_eng_b1_exit_step_3',
+      'speakingTask': {
+        'uz': 'Konferensiyaning zaxira rejasini ikkita o‘zlashtirma gap yordamida og‘zaki jamlab ayting.',
+        'ru': 'Устно перескажите запасной план конференции в двух предложениях косвенной речи.',
+      },
+      'writingTask': {
+        'uz': 'Present Perfect zamonida holat xabarini yozing va o‘zlashtirma tavsiya gapini bo‘laklardan tuzing.',
+        'ru': 'Составьте предложение в Present Perfect и соберите фразу с косвенным советом.',
+      },
+      'knowledgeCheck': 'q_eng_b1_exit_listen',
+      'finalQuiz': 'q_eng_b1_exit_read',
+      'feedbackRules': {
+        'uz': '70% va undan yuqori ko‘rsatkich CEFR B1 bosqichini yakunlaydi va B2 yo‘lini ochadi.',
+        'ru': 'Результат 70% и выше завершает уровень B1 и открывает B2.',
+      },
+      'summaryAndRevision': {
+        'uz': 'CEFR B1 darajasini muvaffaqiyatli yakunladingiz; navbatdagi marra — B2 suhbatlari va manbalar tahlili.',
+        'ru': 'Поздравляем с завершением B1; на уровне B2 вас ждут интервью и сравнение источников.',
+      },
+    },
     requiresMastery: true,
     steps: [
       LessonStep(
@@ -1364,8 +2019,10 @@ const Map<String, Lesson> b1LessonsData = {
           posterAlt: 'Konferensiya muammosini muhokama qilayotgan ikki ishtirokchi va qarorlar doskasi',
           posterAltUz: 'Konferensiya muammosini muhokama qilayotgan ikki ishtirokchi va qarorlar doskasi',
           posterAltRu: 'Участники обсуждают техническую неполадку и план действий на доске',
-          durationSeconds: 33.248,
+          durationSeconds: 27.543,
           reviewStatus: LessonMediaReviewStatus.approved,
+          attribution: 'Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)',
+          provenance: 'edge-tts-neural-bre-ame',
         ),
       ),
       LessonStep(
@@ -1388,6 +2045,7 @@ const Map<String, Lesson> b1LessonsData = {
           text: 'Audiodagi suhbatga ko‘ra, konferensiyada qanday nosozlik yuz berdi va 10:15 gacha zaxira kabel topilmasa nima qilinadi?',
           textRu: 'Какая поломка произошла на конференции и что сделают, если запасной кабель не найдётся до 10:15?',
           options: ['Proyektor kabeli uzildi; slayd havolasini ulashib, savol-javobni 15 daqiqa ertaroq boshlashadi', 'Malikaning poyezdi kechikdi; tadbir keyingi oyga ko‘chiriladi', 'Spikerning noutbuki buzildi; texnik xodim do‘kondan yangi kompyuter olib keladi', 'Omborxona qulflanib qoldi; savol-javob qismi butunlay bekor qilinadi'],
+          optionsRu: ['Порвался кабель проектора; поделятся ссылкой на слайды и начнут сессию вопросов и ответов на 15 минут раньше', 'Поезд Малики опоздал; мероприятие перенесут на следующий месяц', 'Ноутбук спикера сломался; техник привезёт новый компьютер из магазина', 'Склад оказался заперт; блок вопросов и ответов полностью отменят'],
           correctIndex: 0,
           mistakeFeedbackByOption: {
             'Malikaning poyezdi kechikdi; tadbir keyingi oyga ko‘chiriladi': LocalizedFeedback(uz: 'Malika o‘tgan oydan farqli o‘laroq bugun poyezdi o‘z vaqtida yetib kelganini aytdi.', ru: 'Малика сказала, что сегодня поезд прибыл вовремя (задержка была в прошлом месяце).'),
@@ -1422,6 +2080,7 @@ const Map<String, Lesson> b1LessonsData = {
           textRu: 'Что должен сделать кандидат, который уже загрузил эссе, но рекомендательное письмо не пришло к 18:00 пятницы?',
           contextSnippet: 'Regional Youth Scholarship Update: Applicants who have already uploaded their essay do not need to resubmit it. However, if your mentor recommendation letter has not arrived by Friday at 18:00, you ought to contact the admissions desk before Monday morning.',
           options: ['Inshoni qayta yuklamaydi, lekin dushanba tongidan oldin qabul bo‘limi bilan bog‘lanishi kerak', 'Inshoni juma kuni qayta topshirishi va dushanba kuni kelishini kutishi kerak', 'Hujjatlari bekor qilingani uchun keyingi yilgacha kutishi kerak', 'Tavsiya xatini o‘zi yozib dushanba kuni kechqurun yuborishi kerak'],
+          optionsRu: ['Не загружать эссе повторно, а связаться с приёмной комиссией до утра понедельника', 'Повторно сдать эссе в пятницу и ждать ответа в понедельник', 'Ждать следующего года, так как документы аннулированы', 'Написать рекомендательное письмо самостоятельно и отправить вечером в понедельник'],
           correctIndex: 0,
           mistakeFeedbackByOption: {
             'Inshoni juma kuni qayta topshirishi va dushanba kuni kelishini kutishi kerak': LocalizedFeedback(uz: 'Matnda allaqachon yuklangan inshoni qayta topshirish shart emasligi («do not need to resubmit») yozilgan.', ru: 'В тексте указано, что уже загруженное эссе повторно отправлять не нужно («do not need to resubmit»).'),
@@ -1504,9 +2163,9 @@ const Map<String, Lesson> b1LessonsData = {
       mode: QuestionMode.errorCorrection,
       text: 'O‘zlashtirma gapdagi tinglovchi fe’li va zamon surilishi xatosini tuzating:',
       textRu: 'Исправьте две ошибки косвенной речи (глагол и сдвиг времени):',
-      sentenceWithError: 'She said me that the train will arrive late.',
       options: ['She told me that the train would arrive late.', 'She said me that the train would arrive late.', 'She told to me that the train will arrive late.', 'She told me that the train will arriving late.'],
       correctIndex: 0,
+      sentenceWithError: 'She said me that the train will arrive late.',
       mistakeFeedbackByOption: {
         'She said me that the train would arrive late.': LocalizedFeedback(uz: '«said» dan keyin bevosita «me» qo‘yilmaydi; shaxs ko‘rsatilganda «told me» ishlatiladi.', ru: 'После «said» нельзя сразу ставить «me» — при указании адресата нужен глагол «told me».'),
         'She told to me that the train will arrive late.': LocalizedFeedback(uz: '«told» dan keyin «to» kelmaydi va «will» o‘tgan zamondan keyin «would» ga o‘tishi kerak.', ru: 'После «told» предлог «to» не нужен, а «will» должно сдвинуться в «would».'),
@@ -1531,6 +2190,7 @@ const Map<String, Lesson> b1LessonsData = {
       textRu: 'Повторная проверка: в какую аудиторию и во сколько должен пройти участник, пришедший в 10:25?',
       contextSnippet: 'Internship Workshop Update: Because Room 201 is under repair until noon, the morning CV clinic has moved to Room 308. Participants who arrive after 10:15 should join the second group at 11:30.',
       options: ['308-xonaga soat 11:30 dagi ikkinchi guruhga qo‘shilishi kerak', '201-xonaga soat 10:30 da kirishi kerak', '308-xonaga soat 12:00 dan keyin kirishi kerak', '201-xonadagi birinchi guruhga qo‘shilishi kerak'],
+      optionsRu: ['Пройти в аудиторию 308 и присоединиться ко второй группе в 11:30', 'Войти в аудиторию 201 в 10:30', 'Пройти в аудиторию 308 после 12:00', 'Присоединиться к первой группе в аудитории 201'],
       correctIndex: 0,
       mistakeFeedbackByOption: {
         '201-xonaga soat 10:30 da kirishi kerak': LocalizedFeedback(uz: '201-xona tushgacha ta’mirda, seminar esa 308-xonaga ko‘chirilgan.', ru: 'Аудитория 201 на ремонте до полудня, семинар перенесли в 308-ю.'),
@@ -1745,7 +2405,7 @@ const List<LessonFlashcard> b1AllFlashcards = [
     cefrLevel: 'B1',
     example: 'Finishing the prototype was a major milestone for our group.',
     exampleUz: 'Prototipni yakunlash guruhimiz uchun katta muhim bosqich bo‘ldi.',
-    exampleRu: 'Завершение прототипа стало важной частью пути для нашей группы.',
+    exampleRu: 'Завершение прототипа стало ключевой вехой для нашей группы.',
     audioSrc: '/lesson-media/english/b1/b1-m3-milestone.wav',
     imageSrc: '/lesson-media/english/b1/b1-m3-story-timeline.png',
     alt: 'Pog‘onali zinapoya cho‘qqisidagi yulduzli nishon',
@@ -1762,7 +2422,7 @@ const List<LessonFlashcard> b1AllFlashcards = [
     cefrLevel: 'B1',
     example: 'Both sides reached a fair compromise on the launch date.',
     exampleUz: 'Har ikki tomon ishga tushirish sanasi bo‘yicha adolatli o‘zaro kelishuvga erishdi.',
-    exampleRu: 'Обе стороны пришли к разумному согласию по дате запуска.',
+    exampleRu: 'Обе стороны пришли к справедливому компромиссу по дате запуска.',
     audioSrc: '/lesson-media/english/b1/b1-m4-compromise.wav',
     imageSrc: '/lesson-media/english/b1/b1-m4-decision-board.png',
     alt: 'Ikki suhbat pufakchasi orasidagi tenglik tarozisi',
@@ -1779,7 +2439,7 @@ const List<LessonFlashcard> b1AllFlashcards = [
     cefrLevel: 'B1',
     example: 'Fixing the login bug is our highest priority this week.',
     exampleUz: 'Kirish xatosini tuzatish shu haftadagi eng muhim vazifamizdir.',
-    exampleRu: 'Исправление ошибки входа — наш главный фокус на этой неделе.',
+    exampleRu: 'Исправление ошибки входа — наша первоочередная задача на этой неделе.',
     audioSrc: '/lesson-media/english/b1/b1-m4-priority.wav',
     imageSrc: '/lesson-media/english/b1/b1-m4-decision-board.png',
     alt: 'Reja doskasining eng yuqori qatoridagi oltin yulduz',
@@ -1813,7 +2473,7 @@ const List<LessonFlashcard> b1AllFlashcards = [
     cefrLevel: 'B1',
     example: 'Everyone was pleased with the positive outcome of the meeting.',
     exampleUz: 'Uchrashuvning ijobiy yakuniy natijasidan hamma mamnun bo‘ldi.',
-    exampleRu: 'Все остались довольны положительным итогом встречи.',
+    exampleRu: 'Все остались довольны положительным итоговым результатом встречи.',
     audioSrc: '/lesson-media/english/b1/b1-m4-outcome.wav',
     imageSrc: '/lesson-media/english/b1/b1-m4-decision-board.png',
     alt: 'Nishon markaziga kelib tushgan moviy strelka tasviri',

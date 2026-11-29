@@ -27,14 +27,14 @@ import {
   AdminLessonRecord,
   AdminQuestionRecord,
 } from '../../data/services/AdminContentService';
-import { Course } from '../../domain/entities/Course';
+import { Course, getLocalizedCourseDescription, getLocalizedCourseTitle } from '../../domain/entities/Course';
 import { Skill } from '../../domain/entities/Skill';
 
 type AdminTab = 'courses' | 'skills' | 'lessons' | 'questions';
 type ListedLesson = Omit<AdminLessonRecord, 'steps' | 'reinforcementExercise'>;
 
 export const AdminDashboardView: React.FC = () => {
-  const { t } = useTranslation();
+  const { language, t } = useTranslation();
   const [activeTab, setActiveTab] = useState<AdminTab>('courses');
   const [, startTransition] = useTransition();
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -68,7 +68,6 @@ export const AdminDashboardView: React.FC = () => {
     subject: 'mathematics',
     primaryColorHex: '#3550d6',
     secondaryColorHex: '#0d9ad6',
-    totalStudentsEstimate: 500,
     isActive: true,
   });
 
@@ -459,7 +458,6 @@ export const AdminDashboardView: React.FC = () => {
                   subject: 'other',
                   primaryColorHex: '#3550d6',
                   secondaryColorHex: '#0d9ad6',
-                  totalStudentsEstimate: 1000,
                   isActive: true,
                 });
                 setStatusMsg(null);
@@ -484,11 +482,17 @@ export const AdminDashboardView: React.FC = () => {
                       {c.isActive ? t('admin.visible') : t('admin.hidden')}
                     </Badge>
                   </div>
-                  <h3 className="text-base font-bold text-foreground">{c.title}</h3>
-                  <p className="text-xs text-muted-foreground mt-1 line-clamp-2">{c.description || t('admin.noDescription')}</p>
+                  <h3 className="text-base font-bold text-foreground">{getLocalizedCourseTitle(c, language)}</h3>
+                  <p className="text-xs text-muted-foreground mt-1 line-clamp-2">{getLocalizedCourseDescription(c, language) || t('admin.noDescription')}</p>
                   <div className="mt-4 flex items-center gap-3 text-xs text-muted-foreground font-mono">
                     <span>ID: {c.id}</span>
-                    <span>• {c.totalStudentsEstimate}{t('admin.student')}</span>
+                    {c.lessons.length > 0 ? (
+                      <span>• {t('dynamic.lessonCount', { count: c.lessons.length })}</span>
+                    ) : c.skills.length > 0 ? (
+                      <span>• {t('admin.skillsCount')}{c.skills.length})</span>
+                    ) : (
+                      <span>• {c.subject}</span>
+                    )}
                   </div>
                 </div>
 

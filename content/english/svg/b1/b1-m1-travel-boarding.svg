@@ -23,10 +23,10 @@
     <path d="M96 184 Q168 196 294 166" stroke="#38BDF8" stroke-width="4" stroke-dasharray="10 8" stroke-linecap="round" fill="none"/>
 
     <!-- Two Clock Dials: Old Cancelled vs New Confirmed -->
-    <!-- Old Clock (Muted & Crossed Out) -->
+    <!-- Old Clock (Muted & Crossed Out — 09:30 cancelled flight) -->
     <circle cx="142" cy="272" r="42" fill="#F1F5F9" stroke="#94A3B8" stroke-width="3"/>
-    <line x1="142" y1="272" x2="142" y2="246" stroke="#64748B" stroke-width="4" stroke-linecap="round"/>
-    <line x1="142" y1="272" x2="162" y2="272" stroke="#64748B" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="142" y1="272" x2="121" y2="266" stroke="#64748B" stroke-width="4" stroke-linecap="round"/>
+    <line x1="142" y1="272" x2="142" y2="304" stroke="#64748B" stroke-width="3.5" stroke-linecap="round"/>
     <circle cx="142" cy="272" r="4" fill="#64748B"/>
     <line x1="108" y1="306" x2="176" y2="238" stroke="#EF4444" stroke-width="5" stroke-linecap="round"/>
 

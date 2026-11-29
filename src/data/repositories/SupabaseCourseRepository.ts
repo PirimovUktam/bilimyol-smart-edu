@@ -41,8 +41,10 @@ export function mapCourseSubject(row: { id: string; subject?: string | null }): 
 export const mapCourseRow = (c: Record<string, unknown>): Course => ({
   id: c.id as string,
   title: c.title as string,
+  ...(typeof c.title_ru === 'string' && c.title_ru ? { titleRu: c.title_ru } : {}),
   subject: mapCourseSubject({ id: c.id as string, subject: (c.subject as string | null) ?? null }),
   description: (c.description as string) || '',
+  ...(typeof c.description_ru === 'string' && c.description_ru ? { descriptionRu: c.description_ru } : {}),
   iconName: (c.icon_name as string) || 'BookOpen',
   primaryColor: (c.primary_color_hex as string) || '#4F46E5',
   secondaryColor: (c.secondary_color_hex as string) || '#818CF8',
@@ -54,7 +56,9 @@ export const mapCourseRow = (c: Record<string, unknown>): Course => ({
   foundationLessonIds: Array.isArray(c.foundation_lesson_ids)
     ? c.foundation_lesson_ids.filter((id): id is string => typeof id === 'string')
     : undefined,
-  totalStudentsEstimate: (c.total_students_estimate as number) || 1000,
+  ...(typeof c.total_students_estimate === 'number'
+    ? { totalStudentsEstimate: c.total_students_estimate }
+    : {}),
   isActive: (c.is_active as boolean | undefined) ?? true,
 });
 
@@ -110,16 +114,25 @@ export class SupabaseCourseRepository implements ICourseRepository {
 
     try {
       await this.requireAuthenticatedUser();
-      const { data, error } = await supabase
-        .from('courses')
-        .select('*')
-        .eq('id', courseId)
-        .maybeSingle();
+      const [courseRes, lessonsRes] = await Promise.all([
+        supabase.from('courses').select('*').eq('id', courseId).maybeSingle(),
+        supabase.from('learner_lessons').select('id').eq('course_id', courseId).order('id'),
+      ]);
 
-      if (error) throw error;
-      if (!data) return null;
+      if (courseRes.error) throw courseRes.error;
+      if (!courseRes.data) return null;
 
-      return mapCourseRow(data);
+      const course = mapCourseRow(courseRes.data);
+      const published = (lessonsRes.data ?? []).map((l) => l.id as string);
+      return {
+        ...course,
+        lessons: published,
+        starterLessonId:
+          course.starterLessonId && published.includes(course.starterLessonId)
+            ? course.starterLessonId
+            : undefined,
+        foundationLessonIds: course.foundationLessonIds?.filter((id) => published.includes(id)),
+      };
     } catch (error) {
       console.warn(`Error fetching Supabase course "${courseId}":`, error);
       throw error;
@@ -146,8 +159,10 @@ export class SupabaseCourseRepository implements ICourseRepository {
         id: s.id,
         courseId: s.course_id,
         name: s.name,
+        ...(typeof s.name_ru === 'string' && s.name_ru ? { nameRu: s.name_ru } : {}),
         code: s.code,
         description: s.description || '',
+        ...(typeof s.description_ru === 'string' && s.description_ru ? { descriptionRu: s.description_ru } : {}),
         order: s.order_index ?? 0,
         orderIndex: s.order_index,
         iconName: s.icon_name || 'Target',
@@ -171,7 +186,7 @@ export class SupabaseCourseRepository implements ICourseRepository {
       const { data, error } = await supabase
         .from('learner_questions')
         .select(
-          'id, course_id, skill_id, skill_domain, cefr_level, topic, question_type, text, text_ru, context_snippet, options, media, difficulty, formula_latex, audio_sim_text, audio_sim_speaker, is_placement',
+          'id, course_id, skill_id, skill_domain, cefr_level, topic, question_type, text, text_ru, context_snippet, context_snippet_ru, options, options_ru, media, difficulty, formula_latex, audio_sim_text, audio_sim_speaker, is_placement',
         )
         .eq('course_id', courseId)
         .eq('is_placement', true);
@@ -192,7 +207,11 @@ export class SupabaseCourseRepository implements ICourseRepository {
         text: q.text,
         textRu: typeof q.text_ru === 'string' && q.text_ru ? q.text_ru : undefined,
         contextSnippet: q.context_snippet || undefined,
+        ...(typeof q.context_snippet_ru === 'string' && q.context_snippet_ru
+          ? { contextSnippetRu: q.context_snippet_ru }
+          : {}),
         options: Array.isArray(q.options) ? q.options : [],
+        ...(Array.isArray(q.options_ru) && q.options_ru.length > 0 ? { optionsRu: q.options_ru } : {}),
         // The answer key is intentionally not exposed to the learner client.
         correctIndex: undefined,
         media: readApprovedLessonMedia(q.media),

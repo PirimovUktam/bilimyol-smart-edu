@@ -1053,7 +1053,8 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
                   badgeText: s.weakLinkBadge,
                   scoreText: '${weakestSkill.score}%',
                   titleText: s.weakSkillPrompt(
-                    weakestSkillObj?.name ?? s.lessonLabel,
+                    weakestSkillObj?.localizedName(s.isRu ? 'ru' : 'uz') ??
+                        s.lessonLabel,
                   ),
                   subtitleText: s.isRu
                       ? s.weakSkillRoadmapNote
@@ -1150,7 +1151,7 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
                                       WrapCrossAlignment.center,
                                   children: [
                                     Text(
-                                      skill.name,
+                                      skill.localizedName(s.isRu ? 'ru' : 'uz'),
                                       style: AppTypography.ui(
                                         fontSize: 15,
                                         fontWeight: FontWeight.w800,

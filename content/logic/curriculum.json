@@ -34,6 +34,14 @@
             "A → B va A rost bo‘lsa ⇒ B rost",
             "A → B va faqat B rost bo‘lsa ⇒ A haqida ma’lumot yetarli emas",
             "A → B va B yolg‘on bo‘lsa ⇒ A ham yolg‘on"
+          ],
+          "titleRu": "1. Правило условного высказывания",
+          "subtitleRu": "Различие прямого и обратного вывода",
+          "contentRu": "В утверждении «Если A, то B» при точно известной истинности A истинно и B. Однако если известно лишь, что истинно B, нельзя утверждать истинность A — у B может быть другая причина.",
+          "highlightNotesRu": [
+            "A → B и A истинно ⇒ B истинно",
+            "A → B и известно только, что B истинно ⇒ о A недостаточно данных",
+            "A → B и B ложно ⇒ A тоже ложно"
           ]
         },
         {
@@ -42,7 +50,10 @@
           "type": "visual_example",
           "title": "2. Ishlangan misol",
           "subtitle": "Sabab va oqibatni tekshirish",
-          "content": "«Kartasi bor odam zalga kirishi mumkin.» Samiraning kartasi bor, demak u zalga kirishi mumkin. Ammo zalda bo‘lgan kishining kartasi bor-yo‘qligini faqat shu qoidaning o‘zidan aniq bilib bo‘lmaydi."
+          "content": "«Kartasi bor odam zalga kirishi mumkin.» Samiraning kartasi bor, demak u zalga kirishi mumkin. Ammo zalda bo‘lgan kishining kartasi bor-yo‘qligini faqat shu qoidaning o‘zidan aniq bilib bo‘lmaydi.",
+          "titleRu": "2. Разобранный пример",
+          "subtitleRu": "Проверка причины и следствия",
+          "contentRu": "«Человек с пропуском может войти в зал.» У Самиры есть пропуск, значит она может войти. Но по одному этому правилу нельзя наверняка сказать, был ли пропуск у того, кто уже находится в зале."
         },
         {
           "id": "lesson_logic_puzzles_01_test",
@@ -64,8 +75,38 @@
             ],
             "correctIndex": 0,
             "difficulty": "medium",
-            "explanation": "Xona quyosh nuri yoki boshqa manba tufayli ham yorug‘ bo‘lishi mumkin, shuning uchun chiroq yoqilganini aniq aytib bo‘lmaydi."
-          }
+            "explanation": "Xona quyosh nuri yoki boshqa manba tufayli ham yorug‘ bo‘lishi mumkin, shuning uchun chiroq yoqilganini aniq aytib bo‘lmaydi.",
+            "textRu": "«Если лампа включена, в комнате светло». В комнате светло. Какой вывод о лампе достоверен?",
+            "explanationRu": "Комната может быть освещена солнечным светом или другим источником, поэтому нельзя утверждать, что включена именно лампа.",
+            "wrongFeedbackRu": "Подумайте: может ли в комнате быть светло не из-за лампы (например, от окна или другой лампы)?",
+            "optionsRu": [
+              "Данных для вывода недостаточно",
+              "Она точно включена",
+              "Она точно выключена",
+              "Она сломана"
+            ],
+            "mistakeFeedbackByOption": {
+              "Xulosa uchun ma’lumot yetarli emas": {
+                "uz": "To‘g‘ri! B (xona yorug‘) boshqa sababdan ham ro‘y berishi mumkin.",
+                "ru": "Верно! В комнате может быть светло и по другой причине (например, от окна)."
+              },
+              "U albatta yoqilgan": {
+                "uz": "A → B qoidasida B ning rostligidan A albatta rost deb xulosa chiqarib bo‘lmaydi.",
+                "ru": "Из условия A → B и истинности следствия B не следует истинность причины A."
+              },
+              "U albatta o‘chirilgan": {
+                "uz": "Chiroq o‘chirilgan bo‘lishi shart degan dalil ham shartda berilmagan.",
+                "ru": "В условии нет сведений, доказывающих, что лампа выключена."
+              },
+              "U buzilgan": {
+                "uz": "Chiroqning texnik holati haqida masalada hech qanday ma’lumot yo‘q.",
+                "ru": "О состоянии лампы в условии ничего не сказано."
+              }
+            }
+          },
+          "titleRu": "3. Проверьте свои знания",
+          "subtitleRu": "Логический вывод",
+          "contentRu": "Выберите один из вариантов ответа."
         }
       ],
       "reinforcementExercise": {
@@ -81,8 +122,37 @@
         ],
         "correctIndex": 0,
         "difficulty": "easy",
-        "explanation": "Shart va uning old qismi (A) rost bo‘lsa, natija (B) ham albatta rost bo‘ladi."
-      }
+        "explanation": "Shart va uning old qismi (A) rost bo‘lsa, natija (B) ham albatta rost bo‘ladi.",
+        "textRu": "Утверждение «Если A, то B» истинно, и A истинно. Какой вывод достоверен?",
+        "explanationRu": "Если верны и условное высказывание, и его посылка (A), то следствие (B) обязательно истинно.",
+        "wrongFeedbackRu": "Примените прямое правило (modus ponens): если посылка A верна, верно и следствие.",
+        "optionsRu": [
+          "B истинно",
+          "B ложно",
+          "A ложно",
+          "Вывод сделать нельзя"
+        ],
+        "mistakeFeedbackByOption": {
+          "B rost": {
+            "uz": "To‘g‘ri! Shart (A → B) hamda A rost bo‘lganda B albatta rost bo‘ladi.",
+            "ru": "Верно! При истинности A → B и посылки A следствие B обязательно истинно."
+          },
+          "B yolg‘on": {
+            "uz": "Agar A rost va shart ham rost bo‘lsa, B yolg‘on bo‘la olmaydi.",
+            "ru": "Если бы B было ложным при истинном A, условие A → B нарушилось бы."
+          },
+          "A yolg‘on": {
+            "uz": "Masalaning o‘zida A rost ekani aniq berilgan.",
+            "ru": "В самом условии прямо сказано, что A истинно."
+          },
+          "Xulosa chiqarib bo‘lmaydi": {
+            "uz": "Bu yerda old qism (A) rostligi berilgani uchun to‘g‘ri xulosa aniq chiqadi.",
+            "ru": "Здесь известна истинность посылки A, поэтому вывод делается однозначно."
+          }
+        }
+      },
+      "titleRu": "Верный вывод из условия",
+      "summaryRu": "Высказывание «Если A, то B» позволяет перейти к B, когда истинно A; но из истинности B само по себе не следует истинность A."
     },
     {
       "id": "lesson_logic_puzzles_02",
@@ -103,6 +173,14 @@
             "Har bir satrda va ustunda faqat bitta «✓» bo‘ladi",
             "Eng kuchli cheklovdan (masalan, «na u, na bu») boshlang",
             "Bitta katakcha aniq bo‘lsa, uning satri va ustunidagi qolgan katakchalar yopiladi"
+          ],
+          "titleRu": "1. Что такое логическая таблица?",
+          "subtitleRu": "Стратегия исключения вариантов",
+          "contentRu": "Когда несколько человек или предметов обладают разными признаками, составляют логическую таблицу. Исключая невозможные пары (`×`), в каждой строке и каждом столбце находят единственное верное совпадение (`✓`).",
+          "highlightNotesRu": [
+            "В каждой строке и каждом столбце бывает ровно один знак «✓»",
+            "Начинайте с самого сильного ограничения (например, «ни то, ни другое»)",
+            "Как только одна ячейка определена, все остальные ячейки её строки и столбца закрываются"
           ]
         },
         {
@@ -111,7 +189,10 @@
           "type": "visual_example",
           "title": "2. Ishlangan misol",
           "subtitle": "3×3 mantiqiy jadval bilan yechish",
-          "content": "Aziz, Lola va Timur uch xil meva (olma, banan, uzum) tanladi. Lola na olma, na banan tanladi — demak Lola uzum tanlagan. Aziz olma tanlamagan bo‘lsa, unga faqat banan qoladi, Timur esa olmani tanlagan."
+          "content": "Aziz, Lola va Timur uch xil meva (olma, banan, uzum) tanladi. Lola na olma, na banan tanladi — demak Lola uzum tanlagan. Aziz olma tanlamagan bo‘lsa, unga faqat banan qoladi, Timur esa olmani tanlagan.",
+          "titleRu": "2. Разобранный пример",
+          "subtitleRu": "Решение через логическую таблицу 3×3",
+          "contentRu": "Азиз, Лола и Тимур выбрали три разных фрукта (яблоко, банан, виноград). Лола не выбрала ни яблоко, ни банан — значит Лола выбрала виноград. Если Азиз не выбрал яблоко, ему остаётся только банан, а Тимуру достаётся яблоко."
         },
         {
           "id": "lesson_logic_puzzles_02_test",
@@ -133,8 +214,38 @@
             ],
             "correctIndex": 0,
             "difficulty": "medium",
-            "explanation": "Madina faqat musiqaga bora oladi. Qolgan shaxmat va rasmdan Sardor shaxmatga bormagani uchun u albatta rasm to‘garagiga boradi (Jasur — shaxmat)."
-          }
+            "explanation": "Madina faqat musiqaga bora oladi. Qolgan shaxmat va rasmdan Sardor shaxmatga bormagani uchun u albatta rasm to‘garagiga boradi (Jasur — shaxmat).",
+            "textRu": "Сардор, Мадина и Жасур посещают три разных кружка (шахматы, рисование, музыка). Сардор не ходит на шахматы. Мадина не ходит ни на шахматы, ни на рисование. В какой кружок ходит Сардор?",
+            "explanationRu": "Мадина может ходить только на музыку. Из оставшихся шахмат и рисования Сардор не ходит на шахматы, поэтому он точно ходит на рисование (Жасур — на шахматы).",
+            "wrongFeedbackRu": "Сначала определите, какой единственный кружок остаётся Мадине, и исключите его для Сардора.",
+            "optionsRu": [
+              "Рисование",
+              "Шахматы",
+              "Музыка",
+              "Невозможно определить"
+            ],
+            "mistakeFeedbackByOption": {
+              "Rasm": {
+                "uz": "To‘g‘ri! Madina musiqaga borgach, Sardorga shaxmatsiz faqat rasm qoladi.",
+                "ru": "Верно! Мадина ходит на музыку, а Сардор не ходит на шахматы — остаётся рисование."
+              },
+              "Shaxmat": {
+                "uz": "Shartda Sardor shaxmatga bormasligi aniq ko‘rsatilgan.",
+                "ru": "В условии прямо сказано, что Сардор не ходит на шахматы."
+              },
+              "Musiqa": {
+                "uz": "Musiqaga faqat Madina borishi mumkin (u na shaxmatga, na rasmga boradi).",
+                "ru": "На музыку может ходить только Мадина, так как два других варианта ей не подходят."
+              },
+              "Aniqlab bo‘lmaydi": {
+                "uz": "Istisno jadvali orqali har bir o‘quvchining to‘garagi bir qiymatli aniqlanadi.",
+                "ru": "Методом исключения кружок каждого участника определяется однозначно."
+              }
+            }
+          },
+          "titleRu": "3. Проверьте свои знания",
+          "subtitleRu": "Найдите единственную пару по таблице",
+          "contentRu": "Отметьте условия в таблице и выберите единственный верный ответ."
         }
       ],
       "reinforcementExercise": {
@@ -150,8 +261,37 @@
         ],
         "correctIndex": 0,
         "difficulty": "easy",
-        "explanation": "C qutida ko‘k shar borligi uchun A va B qutilarga qizil hamda yashil sharlar qoladi. A qutida qizil shar bo‘lmagani sababli A qutida albatta yashil shar bor."
-      }
+        "explanation": "C qutida ko‘k shar borligi uchun A va B qutilarga qizil hamda yashil sharlar qoladi. A qutida qizil shar bo‘lmagani sababli A qutida albatta yashil shar bor.",
+        "textRu": "В коробках A, B и C лежат по одному красный, синий и зелёный шары. В коробке A нет красного шара. В коробке C лежит синий шар. Какой шар лежит в коробке A?",
+        "explanationRu": "Поскольку в C лежит синий шар, для A и B остаются красный и зелёный. В коробке A нет красного, значит в A обязательно лежит зелёный шар.",
+        "wrongFeedbackRu": "Сначала уберите синий шар (он в C), затем посмотрите, какой цвет не может быть в коробке A.",
+        "optionsRu": [
+          "Зелёный",
+          "Красный",
+          "Синий",
+          "Невозможно определить"
+        ],
+        "mistakeFeedbackByOption": {
+          "Yashil": {
+            "uz": "To‘g‘ri! C da ko‘k, A da qizil bo‘lmagani uchun A ga faqat yashil qoladi.",
+            "ru": "Верно! Синий в C, красного в A нет — значит в A лежит зелёный."
+          },
+          "Qizil": {
+            "uz": "Shartda A qutida qizil shar yo‘qligi aniq yozilgan.",
+            "ru": "По условию в коробке A красного шара нет."
+          },
+          "Ko‘k": {
+            "uz": "Ko‘k shar C qutida joylashgan, shuning uchun A da bo‘la olmaydi.",
+            "ru": "Синий шар уже занят коробкой C."
+          },
+          "Aniqlab bo‘lmaydi": {
+            "uz": "Ikki cheklovdan foydalansak, barcha qutilardagi ranglar aniq chiqadi.",
+            "ru": "Данных достаточно: исключив синий и красный, находим цвет в A однозначно."
+          }
+        }
+      },
+      "titleRu": "Логические таблицы и метод исключения",
+      "summaryRu": "Отмечая в логической таблице невозможные ячейки знаком «нет» (×), можно однозначно определить единственную верную пару для каждого объекта."
     },
     {
       "id": "lesson_logic_patterns_01",
@@ -172,6 +312,14 @@
             "O‘zgarmas qadam: 2, 5, 8, 11 → har gal +3",
             "O‘suvchi qadam: 1, 3, 6, 10 → farqlar +2, +3, +4",
             "Ko‘paytma qadam: 2, 6, 18, 54 → har gal ×3"
+          ],
+          "titleRu": "1. Как найти закономерность?",
+          "subtitleRu": "Разностный и кратный шаги",
+          "contentRu": "В числовой последовательности сначала запишите разность между соседними членами. Если разности разные, проверьте, как растут сами разности или во сколько раз умножаются члены ряда.",
+          "highlightNotesRu": [
+            "Постоянный шаг: 2, 5, 8, 11 → каждый раз +3",
+            "Возрастающий шаг: 1, 3, 6, 10 → разности +2, +3, +4",
+            "Кратный шаг: 2, 6, 18, 54 → каждый раз ×3"
           ]
         },
         {
@@ -180,7 +328,10 @@
           "type": "visual_example",
           "title": "2. Ishlangan misol",
           "subtitle": "Ortib boruvchi farqlar tahlili",
-          "content": "2, 5, 9, 14, 20 ketma-ketligida qo‘shni hadlar ayirmasi 3, 4, 5, 6 ga teng. Ayirma har qadamda 1 ga ortayotgani uchun keyingi qadam +7 bo‘ladi: 20 + 7 = 27."
+          "content": "2, 5, 9, 14, 20 ketma-ketligida qo‘shni hadlar ayirmasi 3, 4, 5, 6 ga teng. Ayirma har qadamda 1 ga ortayotgani uchun keyingi qadam +7 bo‘ladi: 20 + 7 = 27.",
+          "titleRu": "2. Разобранный пример",
+          "subtitleRu": "Анализ возрастающих разностей",
+          "contentRu": "В последовательности 2, 5, 9, 14, 20 разности между соседними числами равны 3, 4, 5, 6. Поскольку разность каждый раз увеличивается на 1, следующий шаг равен +7: 20 + 7 = 27."
         },
         {
           "id": "lesson_logic_patterns_01_test",
@@ -202,8 +353,14 @@
             ],
             "difficulty": "medium",
             "explanation": "Qo‘shni hadlar ayirmasi: +3, +4, +5, +6. Navbatdagi ayirma +7 bo‘lgani uchun 22 + 7 = 29.",
-            "wrongFeedback": "Qo‘shni hadlar orasidagi ayirmalarni (+3, +4, +5, +6) yozib chiqing va navbatdagi qadamni 22 ga qo‘shing."
-          }
+            "wrongFeedback": "Qo‘shni hadlar orasidagi ayirmalarni (+3, +4, +5, +6) yozib chiqing va navbatdagi qadamni 22 ga qo‘shing.",
+            "textRu": "Запишите следующий член последовательности: 4, 7, 11, 16, 22, ...",
+            "explanationRu": "Разности между соседними числами: +3, +4, +5, +6. Следующая разность +7, поэтому 22 + 7 = 29.",
+            "wrongFeedbackRu": "Выпишите разности между соседними членами (+3, +4, +5, +6) и прибавьте следующий шаг к 22."
+          },
+          "titleRu": "3. Проверьте свои знания",
+          "subtitleRu": "Найдите следующий член",
+          "contentRu": "Самостоятельно найдите закономерность и запишите следующее число."
         }
       ],
       "reinforcementExercise": {
@@ -219,8 +376,31 @@
         ],
         "correctIndex": 0,
         "difficulty": "medium",
-        "explanation": "Har bir keyingi had oldingisidan 2 marta katta: 48 × 2 = 96."
-      }
+        "explanation": "Har bir keyingi had oldingisidan 2 marta katta: 48 × 2 = 96.",
+        "textRu": "Найдите следующий член последовательности: 3, 6, 12, 24, 48, ...",
+        "explanationRu": "Каждый следующий член в 2 раза больше предыдущего: 48 × 2 = 96.",
+        "wrongFeedbackRu": "Проверьте не только разность, но и во сколько раз увеличивается каждое следующее число.",
+        "mistakeFeedbackByOption": {
+          "96": {
+            "uz": "To‘g‘ri! Har bir had oldingisidan 2 marta katta: 48 × 2 = 96.",
+            "ru": "Верно! Каждый член в 2 раза больше предыдущего: 48 × 2 = 96."
+          },
+          "72": {
+            "uz": "72 bu 48 + 24; lekin qo‘shilayotgan farq ham har qadamda ikki baravar ortadi (+3, +6, +12, +24, ...).",
+            "ru": "72 — это 48 + 24, но здесь каждое число не увеличивается на постоянные 24, а удваивается целиком."
+          },
+          "84": {
+            "uz": "Ketma-ketlikda ko‘paytirish ×2 ishlatilmoqda, 48 dan keyin 84 chiqmaydi.",
+            "ru": "Проверьте множитель (×2) от 3 к 6, 12, 24 и 48."
+          },
+          "60": {
+            "uz": "60 bu 48 + 12; lekin avvalgi qadam ham +24 bo‘lgan edi.",
+            "ru": "Прибавление +12 дало бы слишком маленький скачок по сравнению с прошлым шагом +24."
+          }
+        }
+      },
+      "titleRu": "Анализ изменений в последовательности",
+      "summaryRu": "Анализируя разность и отношение между соседними членами, самостоятельно находите следующий член последовательности."
     },
     {
       "id": "lesson_logic_patterns_02",
@@ -241,6 +421,14 @@
             "Davriy sikl uzunligi k bo‘lsa, o‘rin raqamini k ga bo‘lish qoldig‘i shaklni ko‘rsatadi",
             "Ko‘pburchaklar ketma-ketligida tomonlar sonini sonli qatorga o‘tkazing",
             "Kamida ikki to‘liq davrni tekshirib xulosa chiqaring"
+          ],
+          "titleRu": "1. Как читать закономерности в фигурах",
+          "subtitleRu": "Циклические повторы и числовой рост",
+          "contentRu": "Последовательности фигур бывают двух основных типов: периодический цикл (например, повторение 3 фигур по кругу) и количественный рост (увеличение числа сторон или точек).",
+          "highlightNotesRu": [
+            "Если длина цикла равна k, остаток от деления номера позиции на k укажет фигуру",
+            "В ряду многоугольников переводите число сторон в числовую последовательность",
+            "Проверяйте закономерность минимум по двум полным периодам"
           ]
         },
         {
@@ -249,7 +437,10 @@
           "type": "visual_example",
           "title": "2. Ishlangan misol",
           "subtitle": "Davr va tomonlar sonini hisoblash",
-          "content": "1-misol: ◆, ○, ◆, ○, ◆, ... ketma-ketligida davr uzunligi 2. Toq o‘rinlarda ◆, juft o‘rinlarda ○ turadi, shuning uchun 6-shakl ○ bo‘ladi.\n2-misol: 1 nuqta, 3 nuqta, 5 nuqta, 7 nuqta — har gal +2 nuqta qo‘shilmoqda."
+          "content": "1-misol: ◆, ○, ◆, ○, ◆, ... ketma-ketligida davr uzunligi 2. Toq o‘rinlarda ◆, juft o‘rinlarda ○ turadi, shuning uchun 6-shakl ○ bo‘ladi.\n2-misol: 1 nuqta, 3 nuqta, 5 nuqta, 7 nuqta — har gal +2 nuqta qo‘shilmoqda.",
+          "titleRu": "2. Разобранный пример",
+          "subtitleRu": "Период цикла и подсчёт сторон",
+          "contentRu": "Пример 1: в ряду ◆, ○, ◆, ○, ◆, ... длина цикла равна 2. На нечётных местах стоит ◆, на чётных — ○, значит на 6-м месте будет ○.\nПример 2: 1 точка, 3 точки, 5 точек, 7 точек — каждый раз добавляется по +2 точки."
         },
         {
           "id": "lesson_logic_patterns_02_test",
@@ -271,8 +462,14 @@
             ],
             "difficulty": "easy",
             "explanation": "Har bir keyingi ko‘pburchakning tomonlari soni 1 taga ortmoqda: 3, 4, 5, 6 → 7.",
-            "wrongFeedback": "Tomonlar sonini kuzating: 3, 4, 5, 6 dan keyin qaysi butun son keladi?"
-          }
+            "wrongFeedback": "Tomonlar sonini kuzating: 3, 4, 5, 6 dan keyin qaysi butun son keladi?",
+            "textRu": "В ряду геометрических фигур дано число сторон: треугольник (3), четырёхугольник (4), пятиугольник (5), шестиугольник (6). Сколько сторон будет у следующей фигуры?",
+            "explanationRu": "Число сторон каждого следующего многоугольника растёт на 1: 3, 4, 5, 6 → 7.",
+            "wrongFeedbackRu": "Проследите последовательность чисел: какое целое число идёт после 3, 4, 5, 6?"
+          },
+          "titleRu": "3. Проверьте свои знания",
+          "subtitleRu": "Закономерность роста фигур",
+          "contentRu": "Введите число сторон следующего многоугольника."
         }
       ],
       "reinforcementExercise": {
@@ -288,8 +485,31 @@
         ],
         "correctIndex": 0,
         "difficulty": "medium",
-        "explanation": "Sikl 3 ta shakldan iborat: 1→▲, 2→■, 3→●. 8 ni 3 ga bo‘lganda qoldiq 2 bo‘lgani uchun 8-o‘rinda ■ turadi."
-      }
+        "explanation": "Sikl 3 ta shakldan iborat: 1→▲, 2→■, 3→●. 8 ni 3 ga bo‘lganda qoldiq 2 bo‘lgani uchun 8-o‘rinda ■ turadi.",
+        "textRu": "Какая фигура стоит на 8-м месте в последовательности ▲, ■, ●, ▲, ■, ●, ▲, ...?",
+        "explanationRu": "Цикл состоит из 3 фигур: 1→▲, 2→■, 3→●. Остаток от деления 8 на 3 равен 2, поэтому на 8-м месте стоит ■.",
+        "wrongFeedbackRu": "Считайте цикл из 3 фигур (▲, ■, ●) подряд или разделите 8 на длину цикла 3 с остатком.",
+        "mistakeFeedbackByOption": {
+          "■": {
+            "uz": "To‘g‘ri! 7-o‘rinda ▲, demak 8-o‘rinda ■ turadi.",
+            "ru": "Верно! На 7-м месте стоит ▲, значит на 8-м месте идёт ■."
+          },
+          "▲": {
+            "uz": "▲ siklning 1-, 4- va 7-o‘rinlarida keladi; 8-o‘rin undan bitta keyingi shakl.",
+            "ru": "▲ повторяется на позициях 1, 4, 7; 8-я позиция следует сразу за ней."
+          },
+          "●": {
+            "uz": "● siklning oxirgi (3- va 6-) o‘rinlarida turadi, 9-o‘rin bo‘lganda kelar edi.",
+            "ru": "● замыкает тройку на позициях 3, 6, 9, а не на 8-й."
+          },
+          "◆": {
+            "uz": "Berilgan 3 shaklli siklda ◆ shakli umuman qatnashmagan.",
+            "ru": "В исходном цикле фигуры ◆ нет вовсе."
+          }
+        }
+      },
+      "titleRu": "Закономерности фигур и циклические повторы",
+      "summaryRu": "Определение длины цикла повторения в последовательностях фигур и отслеживание изменения числа сторон многоугольников."
     },
     {
       "id": "lesson_logic_patterns_03",
@@ -310,6 +530,14 @@
             "Almashinuvchi qadamda juft va toq o‘tishlarni alohida tekshiring",
             "Ikkinchi tartibli ayirma (Δ²) doimiy bo‘lsa, qonuniyat bir qiymatli aniqlanadi",
             "Xulosa chiqarishdan oldin barcha berilgan hadlarni tekshiring"
+          ],
+          "titleRu": "1. Разбор сложных закономерностей",
+          "subtitleRu": "Чередующиеся шаги и вторые разности",
+          "contentRu": "В некоторых рядах сложение и вычитание чередуются через один шаг. В других первые разности не постоянны, зато разность между самими разностями (вторая разность Δ²) остаётся неизменной.",
+          "highlightNotesRu": [
+            "При чередовании шагов отдельно проверяйте нечётные и чётные переходы",
+            "Если вторая разность (Δ²) постоянна, закономерность определяется однозначно",
+            "Перед ответом проверяйте правило на всех заданных членах"
           ]
         },
         {
@@ -318,7 +546,10 @@
           "type": "visual_example",
           "title": "2. Ishlangan misol",
           "subtitle": "Almashinuvchi va kvadratik farq",
-          "content": "1-misol: 5, 9, 7, 11, 9, 13 → o‘tishlar +4, −2, +4, −2, +4; navbatdagi qadam −2 → 11.\n2-misol: 0, 2, 6, 12, 20, 30 → ayirmalar +2, +4, +6, +8, +10 (Δ² = +2); navbatdagi qadam +12 → 42."
+          "content": "1-misol: 5, 9, 7, 11, 9, 13 → o‘tishlar +4, −2, +4, −2, +4; navbatdagi qadam −2 → 11.\n2-misol: 0, 2, 6, 12, 20, 30 → ayirmalar +2, +4, +6, +8, +10 (Δ² = +2); navbatdagi qadam +12 → 42.",
+          "titleRu": "2. Разобранный пример",
+          "subtitleRu": "Чередование и квадратичная разность",
+          "contentRu": "Пример 1: 5, 9, 7, 11, 9, 13 → переходы +4, −2, +4, −2, +4; следующий шаг −2 → 11.\nПример 2: 0, 2, 6, 12, 20, 30 → разности +2, +4, +6, +8, +10 (Δ² = +2); следующий шаг +12 → 42."
         },
         {
           "id": "lesson_logic_patterns_03_test",
@@ -340,8 +571,32 @@
             ],
             "correctIndex": 0,
             "difficulty": "medium",
-            "explanation": "O‘tishlar ketma-ket +4 va −1 shaklida almashmoqda: 10→14 (+4), 14→13 (−1), ..., 16→20 (+4). Navbatdagi qadam −1: 20 − 1 = 19."
-          }
+            "explanation": "O‘tishlar ketma-ket +4 va −1 shaklida almashmoqda: 10→14 (+4), 14→13 (−1), ..., 16→20 (+4). Navbatdagi qadam −1: 20 − 1 = 19.",
+            "textRu": "Найдите следующее число в последовательности: 10, 14, 13, 17, 16, 20, ...",
+            "explanationRu": "Шаги чередуются +4 и −1: 10→14 (+4), 14→13 (−1), ..., 16→20 (+4). Следующий шаг −1: 20 − 1 = 19.",
+            "wrongFeedbackRu": "Последний переход 16→20 был +4, значит следующий шаг должен быть −1.",
+            "mistakeFeedbackByOption": {
+              "19": {
+                "uz": "To‘g‘ri! Oxirgi +4 dan keyingi navbat −1 qadami: 20 − 1 = 19.",
+                "ru": "Верно! После +4 следующим идёт шаг −1: 20 − 1 = 19."
+              },
+              "24": {
+                "uz": "24 bo‘lishi uchun ketma-ket ikki marta +4 qo‘shilishi kerak edi; qadamlar +4 va −1 almashadi.",
+                "ru": "Шаги чередуются (+4, −1), поэтому нельзя дважды подряд прибавить +4."
+              },
+              "21": {
+                "uz": "Qatorda −1 kamayish bor, +1 qo‘shish emas.",
+                "ru": "На чётных переходах число уменьшается на 1, а не увеличивается."
+              },
+              "18": {
+                "uz": "16→20 dan keyin ayirish 2 emas, 1 birlik (−1) ni tashkil qiladi.",
+                "ru": "Вычитается 1 единица, а не 2."
+              }
+            }
+          },
+          "titleRu": "3. Проверьте свои знания",
+          "subtitleRu": "Чередующаяся последовательность",
+          "contentRu": "Найдите следующий член данной последовательности."
         }
       ],
       "reinforcementExercise": {
@@ -357,8 +612,31 @@
         ],
         "correctIndex": 0,
         "difficulty": "hard",
-        "explanation": "Qo‘shni hadlar ayirmasi: +2, +4, +6, +8, +10 (har gal 2 ga ortadi). Navbatdagi ayirma +12 bo‘lgani uchun 31 + 12 = 43."
-      }
+        "explanation": "Qo‘shni hadlar ayirmasi: +2, +4, +6, +8, +10 (har gal 2 ga ortadi). Navbatdagi ayirma +12 bo‘lgani uchun 31 + 12 = 43.",
+        "textRu": "Найдите следующее число в последовательности: 1, 3, 7, 13, 21, 31, ...",
+        "explanationRu": "Разности между соседними числами: +2, +4, +6, +8, +10 (каждый раз на 2 больше). Следующая разность +12, поэтому 31 + 12 = 43.",
+        "wrongFeedbackRu": "Найдите разности (+2, +4, +6, +8, +10) и прибавьте следующую разность к 31.",
+        "mistakeFeedbackByOption": {
+          "43": {
+            "uz": "To‘g‘ri! Keyingi farq +12 bo‘lgani uchun 31 + 12 = 43.",
+            "ru": "Верно! Следующая разность +12, поэтому 31 + 12 = 43."
+          },
+          "41": {
+            "uz": "+10 o‘tgan qadamning farqi edi (21→31); endi farq yana 2 ga ortishi kerak.",
+            "ru": "+10 было разностью на предыдущем шаге (21→31), а разность каждый раз растёт на 2."
+          },
+          "45": {
+            "uz": "Farq +2 ga ortmoqda, +4 ga emas (+14 chiqmaydi).",
+            "ru": "Разность увеличивается на +2 за шаг, а не на +4."
+          },
+          "39": {
+            "uz": "Farqlar o‘sib bormoqda (+2, +4, +6, +8, +10); 31 dan keyin +8 emas.",
+            "ru": "Разности растут, а не уменьшаются: прибавить 8 было бы слишком мало."
+          }
+        }
+      },
+      "titleRu": "Смешанные и квадратичные последовательности",
+      "summaryRu": "Анализ последовательностей с чередующимися операциями (+a, −b) и постоянной второй разностью."
     },
     {
       "id": "lesson_logic_starter",
@@ -373,14 +651,18 @@
           "stepNumber": 1,
           "type": "concept",
           "title": "Asosiy tushuncha",
-          "content": "Rost yoki yolg‘onligini tekshirish mumkin bo‘lgan gap mulohaza deyiladi. Savol esa javob so‘raydi."
+          "content": "Rost yoki yolg‘onligini tekshirish mumkin bo‘lgan gap mulohaza deyiladi. Savol esa javob so‘raydi.",
+          "titleRu": "Основное правило",
+          "contentRu": "Предложение, про которое можно точно сказать «истина» или «ложь», называется высказыванием. Вопросительное предложение запрашивает ответ."
         },
         {
           "id": "lesson_logic_starter_example",
           "stepNumber": 2,
           "type": "visual_example",
           "title": "Birga misol ko‘ramiz",
-          "content": "«2 + 3 = 5» rost mulohaza. «2 + 3 = 6» yolg‘on mulohaza. «Soat necha?» esa savol, uni rost yoki yolg‘on deb baholay olmaymiz."
+          "content": "«2 + 3 = 5» rost mulohaza. «2 + 3 = 6» yolg‘on mulohaza. «Soat necha?» esa savol, uni rost yoki yolg‘on deb baholay olmaymiz.",
+          "titleRu": "Разберём пример вместе",
+          "contentRu": "«2 + 3 = 5» — истинное высказывание. «2 + 3 = 6» — ложное высказывание. А «Который час?» — это вопрос, его нельзя оценить как истину или ложь."
         },
         {
           "id": "lesson_logic_starter_try",
@@ -400,8 +682,32 @@
             ],
             "correctIndex": 2,
             "difficulty": "easy",
-            "explanation": "4 ga 1 qo‘shilganda 5 bo‘ladi."
-          }
+            "explanation": "4 ga 1 qo‘shilganda 5 bo‘ladi.",
+            "textRu": "Какое предложение является истинным высказыванием?",
+            "explanationRu": "Когда к 4 прибавляют 1, получается 5 — это верное утверждение.",
+            "wrongFeedbackRu": "Найдите математическое утверждение, которое можно проверить и которое верно.",
+            "optionsRu": [
+              "4 + 1 = 7",
+              "Который час?",
+              "4 + 1 = 5"
+            ],
+            "mistakeFeedbackByOption": {
+              "4 + 1 = 5": {
+                "uz": "To‘g‘ri! 4 + 1 = 5 rost mulohazadir.",
+                "ru": "Верно! 4 + 1 = 5 — истинное высказывание."
+              },
+              "4 + 1 = 7": {
+                "uz": "4 ga 1 qo‘shilganda 5 chiqadi, shuning uchun bu yolg‘on mulohaza.",
+                "ru": "4 + 1 равно 5, а не 7, поэтому это ложное высказывание."
+              },
+              "Soat necha?": {
+                "uz": "Bu savol bo‘lib, unga «rost» yoki «yolg‘on» deb baho berilmaydi.",
+                "ru": "Это вопрос, а не высказывание — его нельзя оценить как истину или ложь."
+              }
+            }
+          },
+          "titleRu": "Проверьте свои знания",
+          "contentRu": "Опираясь на пример, выберите один ответ."
         }
       ],
       "reinforcementExercise": {
@@ -416,8 +722,32 @@
         ],
         "correctIndex": 1,
         "difficulty": "easy",
-        "explanation": "«Bugun qaysi kun?» javob so‘raydi."
-      }
+        "explanation": "«Bugun qaysi kun?» javob so‘raydi.",
+        "textRu": "Какое предложение является вопросом?",
+        "explanationRu": "Предложение «Какой сегодня день?» запрашивает информацию и является вопросом.",
+        "wrongFeedbackRu": "Вопрос оканчивается вопросительным знаком и не утверждает факт.",
+        "optionsRu": [
+          "В одном дне 24 часа.",
+          "Какой сегодня день?",
+          "Число 7 больше 5."
+        ],
+        "mistakeFeedbackByOption": {
+          "Bugun qaysi kun?": {
+            "uz": "To‘g‘ri! Bu savol — javob so‘ramoqda.",
+            "ru": "Верно! Это вопрос, запрашивающий ответ."
+          },
+          "Bir kunda 24 soat bor.": {
+            "uz": "Bu tekshirish mumkin bo‘lgan rost mulohaza, savol emas.",
+            "ru": "Это проверяемое истинное высказывание, а не вопрос."
+          },
+          "7 soni 5 dan katta.": {
+            "uz": "Bu rost mulohaza bo‘lib, hech narsa so‘ramaydi.",
+            "ru": "Это истинное утверждение, оно не задаёт вопрос."
+          }
+        }
+      },
+      "titleRu": "Истинные и ложные высказывания",
+      "summaryRu": "Предложение, истинность или ложность которого можно проверить, называется высказыванием. Вопрос же запрашивает ответ."
     },
     {
       "id": "lesson_logic_foundation_02",
@@ -432,14 +762,18 @@
           "stepNumber": 1,
           "type": "concept",
           "title": "Asosiy tushuncha",
-          "content": "Inkor bir mulohazaning rostlik qiymatini teskarisiga o‘zgartiradi. Rost mulohazaning inkori yolg‘on, yolg‘on mulohazaning inkori esa rost bo‘ladi."
+          "content": "Inkor bir mulohazaning rostlik qiymatini teskarisiga o‘zgartiradi. Rost mulohazaning inkori yolg‘on, yolg‘on mulohazaning inkori esa rost bo‘ladi.",
+          "titleRu": "Основное правило",
+          "contentRu": "Отрицание переворачивает истинность высказывания на противоположную. Отрицание истинного высказывания — ложь, а отрицание ложного — истина."
         },
         {
           "id": "lesson_logic_foundation_02_example",
           "stepNumber": 2,
           "type": "visual_example",
           "title": "Birga misol ko‘ramiz",
-          "content": "«5 soni 3 dan katta» rost; uning inkori «5 soni 3 dan katta emas» yolg‘on. «10 soni 2 dan kichik» yolg‘on; uning inkori «10 soni 2 dan kichik emas» rost bo‘ladi."
+          "content": "«5 soni 3 dan katta» rost; uning inkori «5 soni 3 dan katta emas» yolg‘on. «10 soni 2 dan kichik» yolg‘on; uning inkori «10 soni 2 dan kichik emas» rost bo‘ladi.",
+          "titleRu": "Разберём пример вместе",
+          "contentRu": "Утверждение «5 больше 3» истинно; его отрицание «5 не больше 3» ложно. Утверждение «10 меньше 2» ложно; его отрицание «10 не меньше 2» истинно."
         },
         {
           "id": "lesson_logic_foundation_02_try",
@@ -459,8 +793,32 @@
             ],
             "correctIndex": 1,
             "difficulty": "easy",
-            "explanation": "Rost mulohazaning inkori yolg‘on bo‘ladi."
-          }
+            "explanation": "Rost mulohazaning inkori yolg‘on bo‘ladi.",
+            "textRu": "Высказывание «2 + 2 = 4» истинно. Как оценивается его отрицание?",
+            "explanationRu": "Отрицание истинного высказывания всегда ложно.",
+            "wrongFeedbackRu": "Отрицание меняет значение истинности на противоположное.",
+            "optionsRu": [
+              "Истина",
+              "Ложь",
+              "Вопрос"
+            ],
+            "mistakeFeedbackByOption": {
+              "Yolg‘on": {
+                "uz": "To‘g‘ri! Rost mulohazaning inkori yolg‘on bo‘ladi.",
+                "ru": "Верно! Отрицание истинного высказывания всегда ложно."
+              },
+              "Rost": {
+                "uz": "Inkor mulohaza qiymatini teskarisiga o‘zgartiradi: rostniki yolg‘onga aylanadi.",
+                "ru": "Отрицание меняет значение на противоположное: истина становится ложью."
+              },
+              "Savol": {
+                "uz": "«2 + 2 ≠ 4» ham mulohaza bo‘lib qoladi, u savolga aylanmaydi.",
+                "ru": "Отрицание остаётся утверждением (высказыванием), а не вопросом."
+              }
+            }
+          },
+          "titleRu": "Проверьте свои знания",
+          "contentRu": "Выберите верный вариант на основе примера."
         }
       ],
       "reinforcementExercise": {
@@ -475,8 +833,32 @@
         ],
         "correctIndex": 0,
         "difficulty": "easy",
-        "explanation": "Yolg‘on mulohazaning inkori rost bo‘ladi."
-      }
+        "explanation": "Yolg‘on mulohazaning inkori rost bo‘ladi.",
+        "textRu": "Высказывание «3 + 3 = 10» ложно. Как оценивается его отрицание?",
+        "explanationRu": "Отрицание ложного высказывания становится истинным.",
+        "wrongFeedbackRu": "Если исходное высказывание ложно («3 + 3 ≠ 10»), то его отрицание («не равно») — верно!",
+        "optionsRu": [
+          "Истина",
+          "Ложь",
+          "Вопрос"
+        ],
+        "mistakeFeedbackByOption": {
+          "Rost": {
+            "uz": "To‘g‘ri! Yolg‘on mulohazaning inkori rost bo‘ladi.",
+            "ru": "Верно! Отрицание ложного высказывания — истина."
+          },
+          "Yolg‘on": {
+            "uz": "Inkor qiymatni teskarisiga o‘zgartiradi: yolg‘onning inkori rost bo‘ladi.",
+            "ru": "Отрицание переворачивает оценку: у ложного утверждения отрицание истинно."
+          },
+          "Savol": {
+            "uz": "«3 + 3 ≠ 10» — bu savol emas, balki tasdiqiy inkor mulohazadir.",
+            "ru": "Отрицание не превращает утверждение в вопрос."
+          }
+        }
+      },
+      "titleRu": "Отрицание высказывания",
+      "summaryRu": "Отрицание меняет истинность высказывания на противоположную: отрицание истинного высказывания ложно, а ложного — истинно."
     }
   ]
 }

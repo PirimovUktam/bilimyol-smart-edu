@@ -22,23 +22,36 @@ class WordMatchPair {
   final String id;
   final String left;
   final String right;
+  final String? rightRu;
 
   const WordMatchPair({
     required this.id,
     required this.left,
     required this.right,
+    this.rightRu,
   });
+
+  String localizedRight(String uiLocale) {
+    if (uiLocale == 'ru') {
+      final ru = rightRu?.trim();
+      if (ru != null && ru.isNotEmpty) return ru;
+    }
+    return right;
+  }
 
   Map<String, dynamic> toJson() => {
     'id': id,
     'left': left,
     'right': right,
+    if (rightRu != null && rightRu!.trim().isNotEmpty) 'rightRu': rightRu,
   };
 
   factory WordMatchPair.fromJson(Map<String, dynamic> json) => WordMatchPair(
     id: (json['id'] as String?)?.trim() ?? '',
     left: (json['left'] as String?)?.trim() ?? '',
     right: (json['right'] as String?)?.trim() ?? '',
+    rightRu: (json['rightRu'] as String?)?.trim() ??
+        (json['right_ru'] as String?)?.trim(),
   );
 }
 
@@ -197,13 +210,16 @@ class Question {
   final String text;
   final String? textRu;
   final String? contextSnippet;
+  final String? contextSnippetRu;
   final QuestionMode mode;
   final List<String> options;
+  final List<String> optionsRu;
   final int correctIndex;
   final List<String> acceptedAnswers;
   final String? blankTemplate;
   final String? sentenceWithError;
   final List<String> dialogueContext;
+  final List<String> dialogueContextRu;
   final List<WordMatchPair> matchPairs;
   final List<String> orderedTokens;
   final String? sampleResponse;
@@ -233,13 +249,16 @@ class Question {
     required this.text,
     this.textRu,
     this.contextSnippet,
+    this.contextSnippetRu,
     this.mode = QuestionMode.multipleChoice,
     this.options = const [],
+    this.optionsRu = const [],
     this.correctIndex = 0,
     this.acceptedAnswers = const [],
     this.blankTemplate,
     this.sentenceWithError,
     this.dialogueContext = const [],
+    this.dialogueContextRu = const [],
     this.matchPairs = const [],
     this.orderedTokens = const [],
     this.sampleResponse,
@@ -346,6 +365,31 @@ class Question {
     return text;
   }
 
+  String? localizedContextSnippet(String uiLocale) {
+    if (uiLocale == 'ru') {
+      final ru = contextSnippetRu?.trim();
+      if (ru != null && ru.isNotEmpty) return ru;
+    }
+    final uz = contextSnippet?.trim();
+    return (uz != null && uz.isNotEmpty) ? uz : null;
+  }
+
+  List<String> localizedOptions(String uiLocale) {
+    if (uiLocale == 'ru' &&
+        optionsRu.length == options.length &&
+        optionsRu.every((o) => o.trim().isNotEmpty)) {
+      return optionsRu;
+    }
+    return options;
+  }
+
+  List<String> localizedDialogueContext(String uiLocale) {
+    if (uiLocale == 'ru' && dialogueContextRu.isNotEmpty) {
+      return dialogueContextRu;
+    }
+    return dialogueContext;
+  }
+
   String localizedExplanation(String uiLocale) {
     if (uiLocale == 'ru') {
       final ru = explanationRu?.trim();
@@ -364,7 +408,15 @@ class Question {
   }
 
   String? localizedOptionFeedback(String option, String uiLocale) {
-    final entry = mistakeFeedbackByOption[option];
+    var key = option;
+    if (!mistakeFeedbackByOption.containsKey(key) &&
+        optionsRu.length == options.length) {
+      final ruIdx = optionsRu.indexOf(option);
+      if (ruIdx >= 0 && ruIdx < options.length) {
+        key = options[ruIdx];
+      }
+    }
+    final entry = mistakeFeedbackByOption[key];
     if (entry != null) {
       final localized = entry.localized(uiLocale).trim();
       if (localized.isNotEmpty) return localized;
@@ -392,13 +444,16 @@ class Question {
     String? text,
     String? textRu,
     String? contextSnippet,
+    String? contextSnippetRu,
     QuestionMode? mode,
     List<String>? options,
+    List<String>? optionsRu,
     int? correctIndex,
     List<String>? acceptedAnswers,
     String? blankTemplate,
     String? sentenceWithError,
     List<String>? dialogueContext,
+    List<String>? dialogueContextRu,
     List<WordMatchPair>? matchPairs,
     List<String>? orderedTokens,
     String? sampleResponse,
@@ -428,13 +483,16 @@ class Question {
       text: text ?? this.text,
       textRu: textRu ?? this.textRu,
       contextSnippet: contextSnippet ?? this.contextSnippet,
+      contextSnippetRu: contextSnippetRu ?? this.contextSnippetRu,
       mode: mode ?? this.mode,
       options: options ?? this.options,
+      optionsRu: optionsRu ?? this.optionsRu,
       correctIndex: correctIndex ?? this.correctIndex,
       acceptedAnswers: acceptedAnswers ?? this.acceptedAnswers,
       blankTemplate: blankTemplate ?? this.blankTemplate,
       sentenceWithError: sentenceWithError ?? this.sentenceWithError,
       dialogueContext: dialogueContext ?? this.dialogueContext,
+      dialogueContextRu: dialogueContextRu ?? this.dialogueContextRu,
       matchPairs: matchPairs ?? this.matchPairs,
       orderedTokens: orderedTokens ?? this.orderedTokens,
       sampleResponse: sampleResponse ?? this.sampleResponse,

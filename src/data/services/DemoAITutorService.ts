@@ -12,9 +12,12 @@ import {
 } from './IAITutorService';
 import {
   DEMO_AI_RESPONSES,
+  SKILL_COACHING_NOTES,
+  buildDemoTutorReply,
   buildEnglishMistakeExplanation,
   buildEnglishTutorReply,
 } from '../datasources/demoAiResponses';
+import { getLocalizedMistakeFeedback } from '@/domain/entities/Question';
 import { publishQuestionWithRegisteredKey } from '@/core/runtime/questionAnswerKeys';
 
 /** An authored AI question: the answer key is registered server-side, then stripped. */
@@ -31,32 +34,79 @@ export class DemoAITutorService implements IAITutorService {
     // Artificial minimal latency (150ms) to feel natural without slowing down testing
     await new Promise((resolve) => setTimeout(resolve, 150));
 
+    const isRu = request.language === 'ru';
+    const lang: 'uz' | 'ru' = isRu ? 'ru' : 'uz';
     const matched = DEMO_AI_RESPONSES[request.questionId];
 
     if (matched) {
-      if (request.questionId === 'q_eng_lesson_interactive' && request.language === 'ru') {
-        return {
-          tutorName: 'Yo‘lchi AI',
-          title: 'Не учтено отрицание во времени',
-          explanation:
-            'Вы верно услышали слово «four», но не обратили внимания на оборот «quarter to four» (без 15 минут четыре) и отрицание «not at four o\'clock».',
-          remediationStep: 'Выражение «quarter to [hour]» всегда обозначает время на 15 минут раньше названного часа.',
-          suggestedAction: 'Давайте закрепим эту тему коротким упражнением.',
-          isDeterministicFallback: true,
-        };
-      }
       return {
         tutorName: 'Yo‘lchi AI',
-        title: matched.misconceptionTitle,
-        explanation: matched.explanation,
-        remediationStep: matched.remediationStep,
-        suggestedAction: matched.suggestedAction,
+        title: isRu ? matched.misconceptionTitleRu : matched.misconceptionTitle,
+        explanation: isRu ? matched.explanationRu : matched.explanation,
+        remediationStep: isRu ? matched.remediationStepRu : matched.remediationStep,
+        suggestedAction: isRu ? matched.suggestedActionRu : matched.suggestedAction,
+        isDeterministicFallback: true,
+      };
+    }
+
+    if (request.questionId === 'q_eng_lesson_interactive') {
+      return {
+        tutorName: 'Yo‘lchi AI',
+        title: isRu
+          ? 'Не учтено отрицание во времени'
+          : 'Vaqt inkor iborasi e’tibordan chetda qolgan',
+        explanation: isRu
+          ? 'Вы верно услышали слово «four», но не обратили внимания на оборот «quarter to four» (без 15 минут четыре) и отрицание «not at four o\'clock».'
+          : 'Siz asosiy "four" so‘zini to‘g‘ri eshitdingiz, ammo "quarter to four" (to‘rtga 15 daqiqa qoldi) va "not at four o\'clock" degan inkor iborasini noto‘g‘ri talqin qildingiz.',
+        remediationStep: isRu
+          ? 'Выражение «quarter to [hour]» всегда обозначает время на 15 минут раньше названного часа.'
+          : '"quarter to [hour]" har doim aytilgan soatdan 15 daqiqa oldingi vaqtni bildiradi.',
+        suggestedAction: isRu
+          ? 'Давайте закрепим эту тему коротким упражнением.'
+          : 'Keling, yana bitta qisqa mustahkamlash mashqini bajaramiz.',
         isDeterministicFallback: true,
       };
     }
 
     if (request.courseId === 'course_eng_01') {
       return await buildEnglishMistakeExplanation(request);
+    }
+
+    try {
+      const [{ SEED_LESSONS }, { PLACEMENT_QUESTIONS }] = await Promise.all([
+        import('../datasources/lessons'),
+        import('../datasources/questions'),
+      ]);
+      const allStemQuestions = [
+        ...Object.values(SEED_LESSONS).flatMap((l) => [
+          ...l.steps.map((s) => s.interactiveQuestion).filter(Boolean),
+          l.reinforcementExercise,
+          l.alternateExercise,
+        ]),
+        ...(PLACEMENT_QUESTIONS[request.courseId] ?? []),
+      ];
+      const stemQuestion = allStemQuestions.find((q) => q?.id === request.questionId);
+      if (stemQuestion) {
+        const explanation = getLocalizedMistakeFeedback(stemQuestion, request.selectedOption, lang);
+        const coaching = SKILL_COACHING_NOTES[stemQuestion.skillId || request.skillId]?.[lang];
+        return {
+          tutorName: 'Yo‘lchi AI',
+          title: isRu ? 'Разбор ошибки' : 'Xatoni tahlil qilish',
+          explanation,
+          remediationStep:
+            coaching ||
+            (isRu
+              ? 'Проверьте решение шаг за шагом и закрепите правило на новом примере.'
+              : 'Yechimni qadamma-qadam tekshiring va qoidani yangi misolda mustahkamlang.'),
+          suggestedAction: isRu
+            ? 'Давайте закрепим этот навык коротким упражнением.'
+            : 'Keling, ushbu ko‘nikmani mustahkamlash mashqi bilan tekshiramiz.',
+          reinforcementNeeded: true,
+          isDeterministicFallback: true,
+        };
+      }
+    } catch {
+      // Fall through to deterministic generic fallback
     }
 
     // Generic pedagogical fallback for any other question
@@ -417,9 +467,10 @@ export class DemoAITutorService implements IAITutorService {
   }
 
   private buildFallbackQuestion(
-    request: { courseId: string; skillId: string },
+    request: { courseId: string; skillId: string; language?: 'uz' | 'ru' },
     difficulty: 'easy' | 'medium' | 'hard',
   ): GeneratedQuestionResponse {
+    const isRu = request.language === 'ru';
     const base = {
       id: `q_fallback_${request.skillId}_${difficulty}`,
       courseId: request.courseId,
@@ -436,66 +487,103 @@ export class DemoAITutorService implements IAITutorService {
       case 'course_eng_01':
         return publishQuestionWithRegisteredKey({
           ...base,
-          text: 'Mustahkamlash: “She is reading a book” gapida fe’l qaysi zamonida ishlatilgan?',
+          text: isRu
+            ? 'Закрепление: какое время использовано в предложении “She is reading a book”?'
+            : 'Mustahkamlash: “She is reading a book” gapida fe’l qaysi zamonida ishlatilgan?',
           options: ['Present Continuous', 'Past Simple', 'Future Simple', 'Present Perfect'],
           correctIndex: 0,
-          explanation: '“is reading” — hozirgi davomiy zamon (Present Continuous).',
+          explanation: isRu
+            ? '“is reading” — настоящее длительное время (Present Continuous).'
+            : '“is reading” — hozirgi davomiy zamon (Present Continuous).',
         });
       case 'course_it':
         if (request.skillId === 'skill_it_web') {
           return publishQuestionWithRegisteredKey({
             ...base,
-            text: 'Mustahkamlash: HTML’da `<img src="pic.png" alt="Rasm">` kabi yopiluvchi tegsiz elementlar qanday ataladi?',
-            options: ['Toq (void) elementlar', 'Sarlavha elementlari', 'CSS selektorlar', 'Sikl bloklari'],
+            text: isRu
+              ? 'Закрепление: как называются теги HTML без закрывающего тега, например `<img src="pic.png" alt="Фото">`?'
+              : 'Mustahkamlash: HTML’da `<img src="pic.png" alt="Rasm">` kabi yopiluvchi tegsiz elementlar qanday ataladi?',
+            options: isRu
+              ? ['Одиночные (void) элементы', 'Заголовочные элементы', 'CSS-селекторы', 'Блоки циклов']
+              : ['Toq (void) elementlar', 'Sarlavha elementlari', 'CSS selektorlar', 'Sikl bloklari'],
             correctIndex: 0,
-            explanation: 'HTML5 standartida `<img>`, `<br>` va `<input>` toq (void) elementlar bo‘lib, ularning yopiluvchi tegi bo‘lmaydi.',
+            explanation: isRu
+              ? 'В стандарте HTML5 `<img>`, `<br>` и `<input>` — это одиночные (void) элементы, у которых нет закрывающего тега.'
+              : 'HTML5 standartida `<img>`, `<br>` va `<input>` toq (void) elementlar bo‘lib, ularning yopiluvchi tegi bo‘lmaydi.',
           });
         }
         return publishQuestionWithRegisteredKey({
           ...base,
-          text: 'Mustahkamlash: Python’dagi `for` sikli qachon yakunlanadi?',
-          options: [
-            'Berilgan ketma-ketlik elementlari tugaganda',
-            'Faqat 1-qadamdan keyin',
-            'Doim 10 marta ishlagach',
-            'Faqat dastur xato berganda',
-          ],
+          text: isRu
+            ? 'Закрепление: когда завершается цикл `for` в Python?'
+            : 'Mustahkamlash: Python’dagi `for` sikli qachon yakunlanadi?',
+          options: isRu
+            ? [
+                'Когда элементы последовательности заканчиваются',
+                'Всегда после первого шага',
+                'Всегда после 10 повторений',
+                'Только при ошибке программы',
+              ]
+            : [
+                'Berilgan ketma-ketlik elementlari tugaganda',
+                'Faqat 1-qadamdan keyin',
+                'Doim 10 marta ishlagach',
+                'Faqat dastur xato berganda',
+              ],
           correctIndex: 0,
-          explanation: 'Python’da `for` sikli berilgan ketma-ketlik (masalan, `range()` yoki ro‘yxat) elementlari tugaganda avtomatik yakunlanadi.',
+          explanation: isRu
+            ? 'Цикл `for` в Python автоматически завершается после перебора всех элементов последовательности (например, `range()` или списка).'
+            : 'Python’da `for` sikli berilgan ketma-ketlik (masalan, `range()` yoki ro‘yxat) elementlari tugaganda avtomatik yakunlanadi.',
         });
       case 'course_logic':
         if (request.skillId === 'skill_logic_puzzles') {
           return publishQuestionWithRegisteredKey({
             ...base,
-            text: 'Mustahkamlash: Agar A → B va B → C rost bo‘lsa, qaysi xulosa albatta to‘g‘ri?',
+            text: isRu
+              ? 'Закрепление: если верны условия A → B и B → C, какой вывод обязательно верен?'
+              : 'Mustahkamlash: Agar A → B va B → C rost bo‘lsa, qaysi xulosa albatta to‘g‘ri?',
             options: ['C → A', 'B → A', 'A → C', 'C → B'],
             correctIndex: 2,
-            explanation: 'Tranzitivlik qoidasiga ko‘ra A → B va B → C shartlaridan A → C kelib chiqadi.',
+            explanation: isRu
+              ? 'По правилу транзитивности из A → B и B → C следует A → C.'
+              : 'Tranzitivlik qoidasiga ko‘ra A → B va B → C shartlaridan A → C kelib chiqadi.',
           });
         }
         return publishQuestionWithRegisteredKey({
           ...base,
-          text: 'Mustahkamlash: 2, 4, 8, 16, 32, ... ketma-ketligidagi keyingi son qaysi?',
+          text: isRu
+            ? 'Закрепление: какое число продолжает ряд 2, 4, 8, 16, 32, ...?'
+            : 'Mustahkamlash: 2, 4, 8, 16, 32, ... ketma-ketligidagi keyingi son qaysi?',
           options: ['48', '56', '64', '72'],
           correctIndex: 2,
-          explanation: 'Har bir had oldingisidan 2 barobar katta: 32 × 2 = 64.',
+          explanation: isRu
+            ? 'Каждый следующий элемент в 2 раза больше предыдущего: 32 × 2 = 64.'
+            : 'Har bir had oldingisidan 2 barobar katta: 32 × 2 = 64.',
         });
       case 'course_math_01':
         return publishQuestionWithRegisteredKey({
           ...base,
-          text: 'Mustahkamlash: f(x) = 3x + 2 funksiya berilgan. Agar x = 2 bo‘lsa, f(2) nechaga teng?',
+          text: isRu
+            ? 'Закрепление: дана функция f(x) = 3x + 2. Чему равно f(2)?'
+            : 'Mustahkamlash: f(x) = 3x + 2 funksiya berilgan. Agar x = 2 bo‘lsa, f(2) nechaga teng?',
           formulaLatex: 'f(x) = 3x + 2',
           options: ['8', '6', '7', '5'],
           correctIndex: 0,
-          explanation: 'f(2) = 3×2 + 2 = 6 + 2 = 8.',
+          explanation: isRu ? 'f(2) = 3×2 + 2 = 6 + 2 = 8.' : 'f(2) = 3×2 + 2 = 6 + 2 = 8.',
         });
       default:
         return publishQuestionWithRegisteredKey({
           ...base,
-          text: 'Mustahkamlash: ushbu mavzuni qayta ko‘rib chiqish va misollar yechish tavsiya etiladi.',
-          options: ['Tushundim', 'Qayta ko‘rish kerak', 'Savollarim bor', 'Yana mashq qilaman'],
+          text: isRu
+            ? 'Закрепление: повторите правило темы и проверьте понимание на ещё одном примере.'
+            : 'Mustahkamlash: ushbu mavzuni qayta ko‘rib chiqish va misollar yechish tavsiya etiladi.',
+          options: isRu
+            ? ['Понятно', 'Нужно повторить', 'Есть вопросы', 'Потренируюсь ещё']
+            : ['Tushundim', 'Qayta ko‘rish kerak', 'Savollarim bor', 'Yana mashq qilaman'],
           correctIndex: 0,
-          explanation: 'Mavzuni mustahkamlash uchun qo‘shimcha misollar yechib ko‘ring.',
+          explanation: isRu
+            ? 'Решите ещё несколько похожих заданий для закрепления темы.'
+            : 'Mavzuni mustahkamlash uchun qo‘shimcha misollar yechib ko‘ring.',
         });
     }
   }
@@ -504,12 +592,9 @@ export class DemoAITutorService implements IAITutorService {
     if (request.courseId === 'course_eng_01') {
       return await buildEnglishTutorReply(request);
     }
-    const topic = request.topic || 'bu mavzu';
     return {
       tutorName: 'Yo‘lchi AI',
-      answer: request.language === 'ru'
-        ? 'Давайте разберём вопрос по шагам. Какое правило здесь подходит? Попробуйте применить его к простому примеру.'
-        : `${topic} bo‘yicha savolingiz juda yaxshi! Keling, birgalikda qadam-baqadam ko‘rib chiqamiz: avval asosiy qoidani eslaysizmi? Uni birgalikda misolda qo‘llab ko‘ramiz.`,
+      answer: buildDemoTutorReply(request.message, request),
       isAiGenerated: false,
       isDeterministicFallback: true,
     };

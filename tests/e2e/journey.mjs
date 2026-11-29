@@ -255,7 +255,7 @@ try {
     ['placement', 'Входная диагностика'],
     ['knowledge-map', 'Карта знаний'],
     ['roadmap', 'Мой путь обучения'],
-    ['lesson&lessonId=lesson_math_algebra_01', 'Kvadratni ochish'],
+    ['lesson&lessonId=lesson_math_algebra_01', 'Раскрытие квадрата суммы и разности'],
     ['ai-tutor', 'Yo‘lchi AI'],
     ['progress', 'Результаты обучения'],
     ['profile', 'Профиль'],

@@ -31,33 +31,35 @@
       "segments": [
         {
           "speaker": "Tourist",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-ChristopherNeural",
           "rate": 0,
           "text": "Excuse me, how do I get to Oybek Metro Station?",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Kamola",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-AriaNeural",
           "rate": 0,
           "text": "Go straight along Navoi Street, walk past the post office, and turn right at the pharmacy. The metro entrance is across from the park.",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Tourist",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-ChristopherNeural",
           "rate": 0,
           "text": "Thank you! And where is the bus stop?",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Kamola",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-AriaNeural",
           "rate": 0,
           "text": "Turn left after the bookshop. The bus stop is right there."
         }
       ],
-      "durationSeconds": 20.2
+      "durationSeconds": 16.278,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a2_m1_turn_left",
@@ -74,12 +76,14 @@
       "segments": [
         {
           "speaker": "Kamola",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-AriaNeural",
           "rate": -1,
           "text": "turn left"
         }
       ],
-      "durationSeconds": 0.858
+      "durationSeconds": 0.918,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a2_m1_go_past",
@@ -96,12 +100,14 @@
       "segments": [
         {
           "speaker": "Tourist",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-ChristopherNeural",
           "rate": -1,
           "text": "go past"
         }
       ],
-      "durationSeconds": 0.834
+      "durationSeconds": 0.96,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a2_m1_across_from",
@@ -118,12 +124,14 @@
       "segments": [
         {
           "speaker": "Kamola",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-AriaNeural",
           "rate": -1,
           "text": "across from"
         }
       ],
-      "durationSeconds": 1.016
+      "durationSeconds": 1.01,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a2_m1_bus_stop",
@@ -140,12 +148,14 @@
       "segments": [
         {
           "speaker": "Tourist",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-ChristopherNeural",
           "rate": -1,
           "text": "bus stop"
         }
       ],
-      "durationSeconds": 0.861
+      "durationSeconds": 0.864,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a2_u1_cp_bus",
@@ -166,26 +176,28 @@
       "segments": [
         {
           "speaker": "Timur",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-GuyNeural",
           "rate": 0,
           "text": "Excuse me, does this bus go to Chorsu Bazaar?",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Driver",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-GB-ThomasNeural",
           "rate": 0,
           "text": "Not directly. Get off at the second stop across from the history museum, walk past the corner cafe, and take bus number twenty-eight.",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Timur",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-GuyNeural",
           "rate": 0,
           "text": "Second stop across from the museum, then bus twenty-eight. Got it, thanks!"
         }
       ],
-      "durationSeconds": 19.018
+      "durationSeconds": 14.051,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a2_m2_shop_dialogue",
@@ -200,39 +212,41 @@
       "posterAltRu": "Две разные куртки на вешалке, пакет и кассовый прилавок в магазине",
       "titleUz": "Kiyim do‘konida narx va chegirma suhbati",
       "titleRu": "Диалог в магазине одежды о цене и скидке",
-      "transcript": "Customer: Excuse me, how much is the green winter coat?\nCashier: The green coat is eighty dollars. The blue jacket is cheaper today — with our twenty percent student discount, it is only forty-eight dollars.\nCustomer: Forty-eight dollars? That is much better! I'll take the blue jacket, please. May I have a receipt?\nCashier: Of course! Here is your receipt and bag.",
+      "transcript": "Customer: Excuse me, how much is the green winter coat?\nCashier: The green coat is eighty dollars. The blue jacket is cheaper today, with our twenty percent student discount, it is only forty-eight dollars.\nCustomer: Forty-eight dollars? That is much better! I'll take the blue jacket, please. May I have a receipt?\nCashier: Of course! Here is your receipt and bag.",
       "interTurnPauseMs": 450,
       "edgePaddingMs": 40,
       "segments": [
         {
           "speaker": "Customer",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-GB-RyanNeural",
           "rate": 0,
           "text": "Excuse me, how much is the green winter coat?",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Cashier",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-JennyNeural",
           "rate": 0,
           "text": "The green coat is eighty dollars. The blue jacket is cheaper today, with our twenty percent student discount, it is only forty-eight dollars.",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Customer",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-GB-RyanNeural",
           "rate": 0,
           "text": "Forty-eight dollars? That is much better! I'll take the blue jacket, please. May I have a receipt?",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Cashier",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-JennyNeural",
           "rate": 0,
           "text": "Of course! Here is your receipt and bag."
         }
       ],
-      "durationSeconds": 24.237
+      "durationSeconds": 18.099,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a2_m2_discount",
@@ -249,12 +263,14 @@
       "segments": [
         {
           "speaker": "Cashier",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-JennyNeural",
           "rate": -1,
           "text": "discount"
         }
       ],
-      "durationSeconds": 0.983
+      "durationSeconds": 0.796,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a2_m2_receipt",
@@ -271,12 +287,14 @@
       "segments": [
         {
           "speaker": "Customer",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-GB-RyanNeural",
           "rate": -1,
           "text": "receipt"
         }
       ],
-      "durationSeconds": 0.652
+      "durationSeconds": 0.753,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a2_m2_cheaper",
@@ -293,12 +311,14 @@
       "segments": [
         {
           "speaker": "Cashier",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-JennyNeural",
           "rate": -1,
           "text": "cheaper"
         }
       ],
-      "durationSeconds": 0.678
+      "durationSeconds": 0.602,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a2_m2_how_much",
@@ -315,12 +335,14 @@
       "segments": [
         {
           "speaker": "Customer",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-GB-RyanNeural",
           "rate": -1,
           "text": "how much"
         }
       ],
-      "durationSeconds": 0.756
+      "durationSeconds": 0.77,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a2_m3_plans_dialogue",
@@ -341,33 +363,35 @@
       "segments": [
         {
           "speaker": "Nilufar",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-GB-SoniaNeural",
           "rate": 0,
           "text": "Hi Jasur! What did you do yesterday?",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Jasur",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-ChristopherNeural",
           "rate": 0,
           "text": "Yesterday I went to the history museum with my cousin and took some photos. What about this weekend?",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Nilufar",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-GB-SoniaNeural",
           "rate": 0,
           "text": "I'm going to visit the science fair on Saturday at half past two in the afternoon. Would you like to come with me?",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Jasur",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-ChristopherNeural",
           "rate": 0,
           "text": "I'd love to! Let's meet outside the entrance at two fifteen."
         }
       ],
-      "durationSeconds": 20.962
+      "durationSeconds": 18.047,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a2_m3_yesterday",
@@ -384,12 +408,14 @@
       "segments": [
         {
           "speaker": "Nilufar",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-GB-SoniaNeural",
           "rate": -1,
           "text": "yesterday"
         }
       ],
-      "durationSeconds": 0.704
+      "durationSeconds": 0.88,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a2_m3_be_going_to",
@@ -406,12 +432,14 @@
       "segments": [
         {
           "speaker": "Jasur",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-ChristopherNeural",
           "rate": -1,
           "text": "be going to"
         }
       ],
-      "durationSeconds": 0.901
+      "durationSeconds": 0.9,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a2_m3_would_you_like",
@@ -428,12 +456,14 @@
       "segments": [
         {
           "speaker": "Nilufar",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-GB-SoniaNeural",
           "rate": -1,
           "text": "would you like"
         }
       ],
-      "durationSeconds": 0.842
+      "durationSeconds": 0.964,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a2_m3_weekend",
@@ -450,12 +480,14 @@
       "segments": [
         {
           "speaker": "Jasur",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-ChristopherNeural",
           "rate": -1,
           "text": "weekend"
         }
       ],
-      "durationSeconds": 0.64
+      "durationSeconds": 0.75,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a2_m4_delayed",
@@ -472,12 +504,14 @@
       "segments": [
         {
           "speaker": "Nilufar",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-GB-SoniaNeural",
           "rate": -1,
           "text": "delayed"
         }
       ],
-      "durationSeconds": 0.609
+      "durationSeconds": 0.711,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a2_m4_platform",
@@ -494,12 +528,14 @@
       "segments": [
         {
           "speaker": "Jasur",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-ChristopherNeural",
           "rate": -1,
           "text": "platform"
         }
       ],
-      "durationSeconds": 0.848
+      "durationSeconds": 0.818,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a2_m4_have_to",
@@ -516,12 +552,14 @@
       "segments": [
         {
           "speaker": "Nilufar",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-GB-SoniaNeural",
           "rate": -1,
           "text": "have to"
         }
       ],
-      "durationSeconds": 0.678
+      "durationSeconds": 0.738,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a2_m4_before",
@@ -538,12 +576,14 @@
       "segments": [
         {
           "speaker": "Jasur",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-ChristopherNeural",
           "rate": -1,
           "text": "before"
         }
       ],
-      "durationSeconds": 0.622
+      "durationSeconds": 0.706,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a2_exit_station_dialogue",
@@ -564,19 +604,21 @@
       "segments": [
         {
           "speaker": "Announcer",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-GB-LibbyNeural",
           "rate": 0,
           "text": "Attention, passengers. The afternoon express train to Samarkand will not leave from Platform two at two o'clock. It is delayed by thirty minutes and will depart from Platform five at half past two in the afternoon.",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Passenger",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-JennyNeural",
           "rate": 0,
           "text": "Did you hear that? Platform five at two thirty, not two o'clock. Let's text Karim before we walk over."
         }
       ],
-      "durationSeconds": 22.019
+      "durationSeconds": 19.31,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     }
   ],
   "images": [

@@ -117,10 +117,10 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
     ? node.status !== 'locked' && (node.status !== 'completed' || node.mastery?.reviewDue) : node.status === 'completed'));
   const courseScores = courseId ? profile?.scoresByCourse[courseId] ?? {} : {};
   const adaptiveCycle = path
-    ? AdaptiveCycleEngine.evaluateCycle({ course, profile, skills, skillScores: courseScores, roadmap: path })
+    ? AdaptiveCycleEngine.evaluateCycle({ course, profile, skills, skillScores: courseScores, roadmap: path, locale: language })
     : null;
   const adaptiveRec = path
-    ? RecommendationEngine.generateRecommendation(courseId ?? '', skills, courseScores, path, profile)
+    ? RecommendationEngine.generateRecommendation(courseId ?? '', skills, courseScores, path, profile, language)
     : null;
 
   const englishSrsMap = useMemo(

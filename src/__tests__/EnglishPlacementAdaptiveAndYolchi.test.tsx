@@ -118,7 +118,7 @@ describe('M5.1 English Placement, Adaptive/SRS, Deferred B2-C2 & Yolchi AI', () 
       expect(approved).toBeDefined();
       expect(approved?.kind).toBe('audio');
       expect(approved?.language).toBe('en');
-      expect(approved?.provenance).toBe('local-system-speech');
+      expect(approved?.provenance).toBe('edge-tts-neural-bre-ame');
       expect(approved?.durationSeconds).toBeGreaterThan(0);
       const publicPath = resolve(process.cwd(), 'public', approved!.source.replace(/^\//, ''));
       expect(existsSync(publicPath)).toBe(true);

@@ -365,8 +365,10 @@
             "posterAlt": "Aeroport uchish jadvali o‘zgarishi, QR kodli chipta va mehmonxona kaliti tasvirlangan ikki panel",
             "posterAltUz": "Aeroport uchish jadvali o‘zgarishi, QR kodli chipta va mehmonxona kaliti tasvirlangan ikki panel",
             "posterAltRu": "Две панели: перенос времени вылета, посадочный бланк со штрих-кодом и ключ-карта отеля",
-            "durationSeconds": 37.075,
-            "reviewStatus": "approved"
+            "durationSeconds": 29.876,
+            "reviewStatus": "approved",
+            "provenance": "edge-tts-neural-bre-ame",
+            "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
           }
         },
         {
@@ -532,7 +534,13 @@
             "explanation": "Xodim 09:30 dagi 7-darvoza reysi bekor bo‘lib, 11:15 da 19-darvozaga ko‘chirilganini tasdiqladi; Sardorning turar joy tasdiq xati esa hali kelmagan edi.",
             "explanationRu": "Сотрудник подтвердил перенос рейса с 09:30 (выход 7) на 11:15 (выход 19), а письмо о жилье ещё не поступило на почту.",
             "wrongFeedback": "Eski reys va yangi ko‘chirilgan vaqt hamda Sardorning turar joy haqidagi izohini qayta tinglang.",
-            "wrongFeedbackRu": "Переслушайте различие между отменённым и перенесённым рейсом, а также вопрос о бронировании жилья."
+            "wrongFeedbackRu": "Переслушайте различие между отменённым и перенесённым рейсом, а также вопрос о бронировании жилья.",
+            "optionsRu": [
+              "В 11:15 с выхода 19; подтверждение жилья ещё не пришло",
+              "В 09:30 с выхода 7; ещё не прошёл онлайн-регистрацию",
+              "В 11:15 с выхода 7; рейс вообще не отменялся",
+              "В 09:30 с выхода 19; чемодан потерялся в аэропорту"
+            ]
           }
         },
         {
@@ -781,8 +789,10 @@
             "posterAlt": "Mehmonxona binosi, kalit belgisi va yangilangan safar kartochkasi tasviri",
             "posterAltUz": "Mehmonxona binosi, kalit belgisi va yangilangan safar kartochkasi tasviri",
             "posterAltRu": "Здание отеля, золотой значок ключа и обновлённая карта маршрута",
-            "durationSeconds": 34.267,
-            "reviewStatus": "approved"
+            "durationSeconds": 27.883,
+            "reviewStatus": "approved",
+            "provenance": "edge-tts-neural-bre-ame",
+            "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
           }
         },
         {
@@ -1057,8 +1067,10 @@
             "posterAlt": "To‘xtatib qo‘yilgan yuklash oynasi, server ogohlantirish belgisi va zaxira yuborish sxemasi",
             "posterAltUz": "To‘xtatib qo‘yilgan yuklash oynasi, server ogohlantirish belgisi va zaxira yuborish sxemasi",
             "posterAltRu": "Приостановленная загрузка на ноутбуке, предупреждение о сервере и резервный канал отправки",
-            "durationSeconds": 31.019,
-            "reviewStatus": "approved"
+            "durationSeconds": 25.89,
+            "reviewStatus": "approved",
+            "provenance": "edge-tts-neural-bre-ame",
+            "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
           }
         },
         {
@@ -1224,7 +1236,13 @@
             "explanation": "Kutilmagan server profilaktikasi portalni to‘xtatib qo‘ydi; agar u 15:00 gacha ishga tushmasa, ular saqlangan PDF faylni Doktor Karimga pochta orqali yuborib, jonli taqdimotni payshanba tongiga ko‘chirishadi.",
             "explanationRu": "Причина — внезапное техобслуживание сервера; при сбое к 15:00 команда отправит PDF по почте и перенесёт демо на утро четверга.",
             "wrongFeedback": "Suhbatda aytilgan uzilish sababi, PDF zaxirasi va payshanba kuni haqidagi rejasini qayta tinglang.",
-            "wrongFeedbackRu": "Переслушайте в аудио причину сбоя, судьбу PDF-копии и решение на случай простоя в 15:00."
+            "wrongFeedbackRu": "Переслушайте в аудио причину сбоя, судьбу PDF-копии и решение на случай простоя в 15:00.",
+            "optionsRu": [
+              "Технические работы на сервере остановили портал; отправят PDF по почте и перенесут живую презентацию на четверг",
+              "Ноутбук Тимура сломался и файл удалился; проект полностью отменят",
+              "Крайний срок закончился в 15:00; будут ждать открытия портала до пятницы",
+              "Доктор Карим ушёл в отпуск; отчёт распечатают на бумаге"
+            ]
           }
         },
         {
@@ -1462,7 +1480,13 @@
             "explanation": "Soat 14:00 ga 3 soatlik uzaytirish qo‘shilsa yakuniy muddat 17:00 bo‘ladi; materiallarni 13:00 dan oldin yuklab olish esa 13:00–15:00 dagi profilaktika vaqtida mobil internet sarflashning oldini oladi.",
             "explanationRu": "14:00 плюс 3 часа продления дают 17:00, а скачивание материалов до 13:00 позволяет обойтись без мобильного интернета.",
             "wrongFeedback": "14:00 ga berilgan uzaytirish soatini qo‘shing va «beforehand» so‘zi qaysi soatdan oldinni anglatishini tekshiring.",
-            "wrongFeedbackRu": "Прибавьте указанное продление к 14:00 и проверьте, что означает «beforehand»."
+            "wrongFeedbackRu": "Прибавьте указанное продление к 14:00 и проверьте, что означает «beforehand».",
+            "optionsRu": [
+              "До 17:00; учебные материалы нужно скачать до 13:00",
+              "До 15:00; в 14:00 нужно подключиться к библиотечному Wi-Fi",
+              "До 14:00; никакого продления срока не предоставляется",
+              "До 16:00; скачивать можно только через мобильный интернет"
+            ]
           }
         }
       ],
@@ -1777,8 +1801,10 @@
             "posterAlt": "Uch bosqichli voqea chizig‘i: taqdimot tayyorgarligi, elektr uzilishi va yutuq pog‘onasi",
             "posterAltUz": "Uch bosqichli voqea chizig‘i: taqdimot tayyorgarligi, elektr uzilishi va yutuq pog‘onasi",
             "posterAltRu": "Трёхэтапная линия событий: подготовка презентации, отключение света и призовой пьедестал",
-            "durationSeconds": 32.13,
-            "reviewStatus": "approved"
+            "durationSeconds": 27.661,
+            "reviewStatus": "approved",
+            "provenance": "edge-tts-neural-bre-ame",
+            "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
           }
         },
         {
@@ -1882,7 +1908,7 @@
               "cefrLevel": "B1",
               "example": "Finishing the prototype was a major milestone for our group.",
               "exampleUz": "Prototipni yakunlash guruhimiz uchun katta muhim bosqich bo‘ldi.",
-              "exampleRu": "Завершение прототипа стало важной частью пути для нашей группы.",
+              "exampleRu": "Завершение прототипа стало ключевой вехой для нашей группы.",
               "audioSrc": "/lesson-media/english/b1/b1-m3-milestone.wav",
               "imageSrc": "/lesson-media/english/b1/b1-m3-story-timeline.png",
               "alt": "Pog‘onali zinapoya cho‘qqisidagi yulduzli nishon",
@@ -1944,7 +1970,13 @@
             "explanation": "Bo‘ron boshlanganda jamoa ustaxonada sensor prototipini sinovdan o‘tkazayotgan edi; qo‘shni stoldagi talaba ko‘chma batareya berib turgani tufayli ular 2-o‘rinni egallashdi.",
             "explanationRu": "Во время шторма команда тестировала прототип в мастерской; сосед по столу одолжил переносную батарею.",
             "wrongFeedback": "Elektr uzilgan vaqtdagi davomiy harakat va noutbukni ishlatib qolgan yordamchi buyum haqida qayta tinglang.",
-            "wrongFeedbackRu": "Переслушайте, какое действие длилось в момент отключения света и кто помог с питанием ноутбука."
+            "wrongFeedbackRu": "Переслушайте, какое действие длилось в момент отключения света и кто помог с питанием ноутбука.",
+            "optionsRu": [
+              "Тестировали прототип датчика в мастерской; студент за соседним столом одолжил внешний аккумулятор",
+              "Проводили презентацию на сцене; все тестовые данные полностью удалились",
+              "Вышли купить новый генератор; команда снялась с конкурса",
+              "Писали планы проекта; заняли первое место из-за отключения света"
+            ]
           }
         },
         {
@@ -1972,22 +2004,26 @@
               {
                 "id": "pair_b1_m3_1",
                 "left": "meanwhile",
-                "right": "shu paytda (ayni vaqtda)"
+                "right": "shu paytda (ayni vaqtda)",
+                "rightRu": "тем временем"
               },
               {
                 "id": "pair_b1_m3_2",
                 "left": "eventually",
-                "right": "oxir-oqibat"
+                "right": "oxir-oqibat",
+                "rightRu": "в конце концов"
               },
               {
                 "id": "pair_b1_m3_3",
                 "left": "where",
-                "right": "qaysi joyda (joy bog‘lovchisi)"
+                "right": "qaysi joyda (joy bog‘lovchisi)",
+                "rightRu": "где (относительное наречие места)"
               },
               {
                 "id": "pair_b1_m3_4",
                 "left": "who",
-                "right": "kimki (shaxs bog‘lovchisi)"
+                "right": "kimki (shaxs bog‘lovchisi)",
+                "rightRu": "кто / который (о людях)"
               }
             ],
             "explanation": "«meanwhile» parallel jarayonni, «eventually» yakuniy natijani, «where» joyni, «who» esa shaxsni bog‘laydi.",
@@ -2226,7 +2262,13 @@
             "explanation": "Malika chiptalarni skanerlayotganda plansheti qotib qoldi, qo‘shni stoldagi hamkasbi esa bosma mehmonlar ro‘yxatini olib kelib muammoni hal qildi.",
             "explanationRu": "Во время сканирования завис планшет Малики, а коллега принёс распечатанный список гостей.",
             "wrongFeedback": "Matnda qaysi qurilma ishdan chiqqani va hamkasbi qanday yordam olib kelganini qayta o‘qing.",
-            "wrongFeedbackRu": "Перечитайте в тексте, какое устройство зависло и что принёс коллега."
+            "wrongFeedbackRu": "Перечитайте в тексте, какое устройство зависло и что принёс коллега.",
+            "optionsRu": [
+              "Планшет завис во время сканирования; коллега принесла печатный список гостей",
+              "Двадцать гостей ушли; двери музея закрыли на десять минут",
+              "Коллега купила новый планшет; билеты проверили на следующий день",
+              "Из-за отключения света список пропал; гостей пропустили без билетов"
+            ]
           }
         }
       ],
@@ -2286,22 +2328,26 @@
           {
             "id": "pair_b1_u3_1",
             "left": "while + was/were -ing",
-            "right": "davom etayotgan fon harakati"
+            "right": "davom etayotgan fon harakati",
+            "rightRu": "длительное фоновое действие"
           },
           {
             "id": "pair_b1_u3_2",
             "left": "when + V2",
-            "right": "to‘satdan sodir bo‘lgan uzilish"
+            "right": "to‘satdan sodir bo‘lgan uzilish",
+            "rightRu": "внезапное прерывание"
           },
           {
             "id": "pair_b1_u3_3",
             "left": "who",
-            "right": "odamlarga aniqlik kiritish"
+            "right": "odamlarga aniqlik kiritish",
+            "rightRu": "уточнение о людях"
           },
           {
             "id": "pair_b1_u3_4",
             "left": "which",
-            "right": "narsa va buyumlarga aniqlik kiritish"
+            "right": "narsa va buyumlarga aniqlik kiritish",
+            "rightRu": "уточнение о вещах и предметах"
           }
         ],
         "explanation": "«while + was/were -ing» davomiy fonni, «when + V2» kutilmagan uzilishni, «who» shaxsni, «which» esa narsa-buyumni ifodalaydi.",
@@ -2468,8 +2514,10 @@
             "posterAlt": "Muhokama pufakchalari, tarozi belgisi va ustuvor vazifalar doskasi tasvirlangan panel",
             "posterAltUz": "Muhokama pufakchalari, tarozi belgisi va ustuvor vazifalar doskasi tasvirlangan panel",
             "posterAltRu": "Диалоговые окна обсуждения, весы выбора и доска приоритетных задач",
-            "durationSeconds": 35.381,
-            "reviewStatus": "approved"
+            "durationSeconds": 29.184,
+            "reviewStatus": "approved",
+            "provenance": "edge-tts-neural-bre-ame",
+            "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
           }
         },
         {
@@ -2492,7 +2540,7 @@
               "cefrLevel": "B1",
               "example": "Both sides reached a fair compromise on the launch date.",
               "exampleUz": "Har ikki tomon ishga tushirish sanasi bo‘yicha adolatli o‘zaro kelishuvga erishdi.",
-              "exampleRu": "Обе стороны пришли к разумному согласию по дате запуска.",
+              "exampleRu": "Обе стороны пришли к справедливому компромиссу по дате запуска.",
               "audioSrc": "/lesson-media/english/b1/b1-m4-compromise.wav",
               "imageSrc": "/lesson-media/english/b1/b1-m4-decision-board.png",
               "alt": "Ikki suhbat pufakchasi orasidagi tenglik tarozisi",
@@ -2519,7 +2567,7 @@
               "cefrLevel": "B1",
               "example": "Fixing the login bug is our highest priority this week.",
               "exampleUz": "Kirish xatosini tuzatish shu haftadagi eng muhim vazifamizdir.",
-              "exampleRu": "Исправление ошибки входа — наш главный фокус на этой неделе.",
+              "exampleRu": "Исправление ошибки входа — наша первоочередная задача на этой неделе.",
               "audioSrc": "/lesson-media/english/b1/b1-m4-priority.wav",
               "imageSrc": "/lesson-media/english/b1/b1-m4-decision-board.png",
               "alt": "Reja doskasining eng yuqori qatoridagi oltin yulduz",
@@ -2573,7 +2621,7 @@
               "cefrLevel": "B1",
               "example": "Everyone was pleased with the positive outcome of the meeting.",
               "exampleUz": "Uchrashuvning ijobiy yakuniy natijasidan hamma mamnun bo‘ldi.",
-              "exampleRu": "Все остались довольны положительным итогом встречи.",
+              "exampleRu": "Все остались довольны положительным итоговым результатом встречи.",
               "audioSrc": "/lesson-media/english/b1/b1-m4-outcome.wav",
               "imageSrc": "/lesson-media/english/b1/b1-m4-decision-board.png",
               "alt": "Nishon markaziga kelib tushgan moviy strelka tasviri",
@@ -2844,8 +2892,10 @@
             "posterAlt": "Konferensiya muammosini muhokama qilayotgan ikki ishtirokchi va qarorlar doskasi",
             "posterAltUz": "Konferensiya muammosini muhokama qilayotgan ikki ishtirokchi va qarorlar doskasi",
             "posterAltRu": "Участники обсуждают техническую неполадку и план действий на доске",
-            "durationSeconds": 33.248,
-            "reviewStatus": "approved"
+            "durationSeconds": 27.543,
+            "reviewStatus": "approved",
+            "provenance": "edge-tts-neural-bre-ame",
+            "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
           }
         },
         {
@@ -2892,7 +2942,13 @@
             "explanation": "Spiker noutbukini ulayotganda asosiy proyektor kabeli uzildi; agar 10:15 gacha zaxira kabel topilmasa, ishtirokchilarga slayd havolasi ulashilib, savol-javob 15 daqiqa ertaroq boshlanadi.",
             "explanationRu": "Сломался кабель проектора; если до 10:15 запасной не найдут, участникам отправят ссылку на слайды и начнут Q&A на 15 минут раньше.",
             "wrongFeedback": "Proyektor bilan bog‘liq muammo va tashkilotchining 10:15 uchun aytgan ikki qadamini qayta tinglang.",
-            "wrongFeedbackRu": "Переслушайте, что случилось с проектором и какие два шага предложил организатор на 10:15."
+            "wrongFeedbackRu": "Переслушайте, что случилось с проектором и какие два шага предложил организатор на 10:15.",
+            "optionsRu": [
+              "Порвался кабель проектора; поделятся ссылкой на слайды и начнут сессию вопросов и ответов на 15 минут раньше",
+              "Поезд Малики опоздал; мероприятие перенесут на следующий месяц",
+              "Ноутбук спикера сломался; техник привезёт новый компьютер из магазина",
+              "Склад оказался заперт; блок вопросов и ответов полностью отменят"
+            ]
           }
         },
         {
@@ -2940,7 +2996,13 @@
             "explanation": "Inshosini yuklab bo‘lgan nomzodlar uni qayta topshirmaydi; tavsiya xati juma 18:00 gacha kelmasa, dushanba tongidan oldin qabul bo‘limiga murojaat qilishlari kerak.",
             "explanationRu": "Эссе повторно загружать не нужно, а при отсутствии письма к 18:00 пятницы следует связаться с комиссией до утра понедельника.",
             "wrongFeedback": "«do not need to resubmit» va «before Monday morning» shartlarini diqqat bilan solishtiring.",
-            "wrongFeedbackRu": "Сопоставьте условия «do not need to resubmit» и «before Monday morning» в объявлении."
+            "wrongFeedbackRu": "Сопоставьте условия «do not need to resubmit» и «before Monday morning» в объявлении.",
+            "optionsRu": [
+              "Не загружать эссе повторно, а связаться с приёмной комиссией до утра понедельника",
+              "Повторно сдать эссе в пятницу и ждать ответа в понедельник",
+              "Ждать следующего года, так как документы аннулированы",
+              "Написать рекомендательное письмо самостоятельно и отправить вечером в понедельник"
+            ]
           }
         },
         {
@@ -3104,7 +3166,13 @@
         "explanation": "Seminar 308-xonaga ko‘chirilgan, soat 10:15 dan keyin kelgan ishtirokchilar esa 11:30 dagi ikkinchi guruhga qo‘shiladi.",
         "explanationRu": "Семинар перенесён в аудиторию 308, а пришедшие после 10:15 присоединяются ко второй группе в 11:30.",
         "wrongFeedback": "Ta’mirdagi xona va 10:15 dan keyin kelganlar uchun ko‘rsatilgan guruh vaqtini solishtiring.",
-        "wrongFeedbackRu": "Сравните номер заменённой аудитории и время группы для пришедших после 10:15."
+        "wrongFeedbackRu": "Сравните номер заменённой аудитории и время группы для пришедших после 10:15.",
+        "optionsRu": [
+          "Пройти в аудиторию 308 и присоединиться ко второй группе в 11:30",
+          "Войти в аудиторию 201 в 10:30",
+          "Пройти в аудиторию 308 после 12:00",
+          "Присоединиться к первой группе в аудитории 201"
+        ]
       }
     }
   ],

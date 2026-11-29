@@ -603,6 +603,52 @@ for (const { lvl, doc } of loadedLevels) {
           assert(!/[.!?,]$/.test(tok), `${lvl}:${q.id} sentence_order token '${tok}' ends with punctuation spoiler`);
         }
       }
+      if (Array.isArray(q.optionsRu) && q.optionsRu.length > 0) {
+        assert(
+          q.optionsRu.length === (q.options ?? []).length,
+          `${lvl}:${q.id} optionsRu length must match options length`,
+        );
+      }
+      if (Array.isArray(q.dialogueContextRu) && q.dialogueContextRu.length > 0) {
+        assert(
+          q.dialogueContextRu.length === (q.dialogueContext ?? []).length,
+          `${lvl}:${q.id} dialogueContextRu length must match dialogueContext length`,
+        );
+      }
+      if (Array.isArray(q.options) && q.options.some((o) => uzbekLexicalRe.test(o))) {
+        assert(
+          Array.isArray(q.optionsRu) && q.optionsRu.length === q.options.length && q.optionsRu.every((r) => Boolean(r?.trim())),
+          `${lvl}:${q.id} options contain Uzbek prose without complete optionsRu`,
+        );
+      }
+      if (Array.isArray(q.matchPairs) && q.matchPairs.some((mp) => uzbekLexicalRe.test(mp.right ?? ''))) {
+        assert(
+          q.matchPairs.every((mp) => Boolean(mp.rightRu?.trim())),
+          `${lvl}:${q.id} matchPairs.right contains Uzbek prose without rightRu`,
+        );
+      }
+      if (Array.isArray(q.dialogueContext) && q.dialogueContext.some((ln) => uzbekLexicalRe.test(ln))) {
+        assert(
+          Array.isArray(q.dialogueContextRu) &&
+            q.dialogueContextRu.length === q.dialogueContext.length &&
+            q.dialogueContextRu.every((r) => Boolean(r?.trim())),
+          `${lvl}:${q.id} dialogueContext contains Uzbek prose without dialogueContextRu`,
+        );
+      }
+    }
+    for (const step of lesson.steps) {
+      if (Array.isArray(step.highlightNotes) && step.highlightNotes.length > 0) {
+        assert(
+          Array.isArray(step.highlightNotesRu) &&
+            step.highlightNotesRu.length === step.highlightNotes.length &&
+            step.highlightNotesRu.every((n) => Boolean(n?.trim())),
+          `${lvl}:${lesson.id}.${step.id} missing highlightNotesRu matching highlightNotes`,
+        );
+      }
+      for (const card of step.flashcards ?? []) {
+        assert(Boolean(card.ipaAmE?.trim()), `${lvl}:${card.id} missing GenAm ipaAmE`);
+        assert(!String(card.ipaAmE ?? '').includes('ɒ'), `${lvl}:${card.id} ipaAmE contains BrE vowel ɒ: ${card.ipaAmE}`);
+      }
     }
   }
 }

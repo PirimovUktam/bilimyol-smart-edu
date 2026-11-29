@@ -111,6 +111,78 @@ const Map<String, AIDemoFeedbackModel> demoAiResponsesData = {
     suggestedActionRu:
         'Давайте закрепим выражения времени в одном коротком упражнении.',
   ),
+  'q_it_py_01': AIDemoFeedbackModel(
+    courseId: 'course_it',
+    questionId: 'q_it_py_01',
+    misconceptionTitle: 'Python’da o‘zgaruvchi e’lon qilish sintaksisi',
+    misconceptionTitleRu: 'Синтаксис объявления переменной в Python',
+    explanation:
+        'Python dinamik tiplash tili bo‘lgani uchun o‘zgaruvchidan oldin `int`, `var` yoki `let` yozilmaydi — to‘g‘ridan-to‘g‘ri nom va qiymat beriladi.',
+    explanationRu:
+        'Python использует динамическую типизацию, поэтому перед переменной не пишутся ключевые слова `int`, `var` или `let` — значение присваивается напрямую.',
+    remediationStep:
+        'O‘zgaruvchiga qiymat berish tartibi: `nom = qiymat` (masalan, `score = 10`).',
+    remediationStepRu:
+        'Правильный шаблон присваивания в Python: `имя = значение` (например, `score = 10`).',
+    suggestedAction:
+        'Keling, Python’da o‘zgaruvchilarni e’lon qilish bo‘yicha qisqa mashq bajaramiz.',
+    suggestedActionRu:
+        'Давайте закрепим объявление переменных в Python на коротком упражнении.',
+  ),
+  'q_lesson_it_starter_quiz': AIDemoFeedbackModel(
+    courseId: 'course_it',
+    questionId: 'q_lesson_it_starter_quiz',
+    misconceptionTitle: 'print() funksiyasi va qo‘shtirnoq roli',
+    misconceptionTitleRu: 'Функция print() и роль кавычек в Python',
+    explanation:
+        '`print(...)` funksiyasi qo‘shtirnoq ichidagi matnni ekranga chiqaradi, ammo qo‘shtirnoq belgilarining o‘zi chiqishda ko‘rinmaydi.',
+    explanationRu:
+        'Функция `print(...)` выводит на экран текст, заключённый в кавычки, без самих кавычек и без имени команды `print`.',
+    remediationStep:
+        'Qo‘shtirnoq faqat matn chegarasini belgilaydi: `print("Matn")` -> `Matn`.',
+    remediationStepRu:
+        'Кавычки лишь обозначают границы строки в коде: `print("Текст")` выводит `Текст`.',
+    suggestedAction:
+        'Satr va sonlarni `print()` bilan chiqarish mashqini sinab ko‘ring.',
+    suggestedActionRu:
+        'Попробуйте выполнить короткое упражнение на вывод строк и чисел через `print()`.',
+  ),
+  'q_live_it_web_01_quiz': AIDemoFeedbackModel(
+    courseId: 'course_it',
+    questionId: 'q_live_it_web_01_quiz',
+    misconceptionTitle: 'HTML toq (void) elementlari va juft teglar',
+    misconceptionTitleRu: 'Одиночные (void) и парные теги в HTML',
+    explanation:
+        'HTML5’da `<img>`, `<br>`, `<hr>` va `<input>` toq (void) elementlardir — ularning ichiga matn yozilmagani uchun yopiluvchi tegi bo‘lmaydi.',
+    explanationRu:
+        'В HTML5 теги `<img>`, `<br>`, `<hr>` и `<input>` являются одиночными (void): у них нет вложенного содержимого, поэтому закрывающий тег не нужен.',
+    remediationStep:
+        'Rasm yoki kiritish maydoni atributlar (`src`, `alt`, `type`) orqali ishlaydi va yopiluvchi teg talab qilmaydi.',
+    remediationStepRu:
+        'Картинки и поля ввода настраиваются атрибутами (`src`, `alt`, `type`) и не требуют закрывающего тега.',
+    suggestedAction:
+        'Semantik HTML va void elementlar bo‘yicha mashqni takrorlang.',
+    suggestedActionRu:
+        'Закрепите отличие одиночных тегов от парных на следующем упражнении.',
+  ),
+  'q_live_logic_puzzles_01_quiz': AIDemoFeedbackModel(
+    courseId: 'course_logic',
+    questionId: 'q_live_logic_puzzles_01_quiz',
+    misconceptionTitle: 'Deduktiv xulosa va shartli bog‘lanish',
+    misconceptionTitleRu: 'Дедуктивный вывод и логическое следование',
+    explanation:
+        '«Agar A bo‘lsa, B bo‘ladi» qoidasi A rost bo‘lganda B albatta rost ekanini bildiradi, ammo teskari yo‘nalish (B dan A ga) har doim ham kafolatlanmaydi.',
+    explanationRu:
+        'Правило «если A, то B» гарантирует B при истинности A, но не позволяет автоматически выводить A из факта B.',
+    remediationStep:
+        'Avval qaysi hodisa shart (sabab), qaysi biri esa natija ekanini ajratib yozing.',
+    remediationStepRu:
+        'Сначала чётко разделите посылку (условие) и следствие, не путая прямую и обратную связь.',
+    suggestedAction:
+        'Deduksiya va mantiqiy jadvallar mashqida yana bir misol yechib ko‘ring.',
+    suggestedActionRu:
+        'Решите ещё одну задачу на дедуктивные выводы для закрепления правила.',
+  ),
 };
 
 ({Lesson? lesson, LessonStep? step, Question? question})
@@ -175,4 +247,33 @@ Lesson? findEnglishLessonByContext({
 Skill? findSkillById(String? skillId) {
   if (skillId == null || skillId.trim().isEmpty) return null;
   return seedSkills.where((s) => s.id == skillId).firstOrNull;
+}
+
+({Lesson? lesson, Question? question}) findAnyQuestionContextById(
+  String? questionId,
+) {
+  if (questionId == null || questionId.trim().isEmpty) {
+    return (lesson: null, question: null);
+  }
+  for (final lesson in seedLessons.values) {
+    for (final step in lesson.steps) {
+      if (step.interactiveQuestion?.id == questionId) {
+        return (lesson: lesson, question: step.interactiveQuestion);
+      }
+    }
+    if (lesson.reinforcementExercise.id == questionId) {
+      return (lesson: lesson, question: lesson.reinforcementExercise);
+    }
+    if (lesson.alternateExercise?.id == questionId) {
+      return (lesson: lesson, question: lesson.alternateExercise);
+    }
+  }
+  for (final list in placementQuestionsData.values) {
+    for (final q in list) {
+      if (q.id == questionId) {
+        return (lesson: null, question: q);
+      }
+    }
+  }
+  return (lesson: null, question: null);
 }

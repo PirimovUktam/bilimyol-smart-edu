@@ -224,15 +224,20 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget> {
                         ),
                       ),
                       AppBadge(
-                        text: widget.media.kind == LessonMediaKind.image
-                            ? (isRu ? 'Иллюстрация' : 'Rasm')
-                            : (isRu ? 'Аудио' : 'Audio'),
+                        text: switch (widget.media.kind) {
+                          LessonMediaKind.image =>
+                            isRu ? 'Иллюстрация' : 'Rasm',
+                          LessonMediaKind.video =>
+                            isRu ? 'Видео' : 'Video',
+                          LessonMediaKind.audio =>
+                            isRu ? 'Аудио' : 'Audio',
+                        },
                         variant: AppBadgeVariant.teal,
                       ),
                     ],
                   ),
                 ),
-                if (widget.media.kind == LessonMediaKind.audio &&
+                if (widget.media.kind != LessonMediaKind.image &&
                     totalDuration > Duration.zero) ...[
                   const SizedBox(width: 8),
                   AppBadge(
@@ -644,6 +649,17 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget> {
                   ),
                 ),
               ],
+            ],
+            if ((widget.media.attribution ?? '').trim().isNotEmpty) ...[
+              const SizedBox(height: 10),
+              Text(
+                widget.media.attribution!.trim(),
+                style: GoogleFonts.plusJakartaSans(
+                  fontSize: 11.5,
+                  fontWeight: FontWeight.w500,
+                  color: AppColors.textMutedColor(context),
+                ),
+              ),
             ],
           ],
         ),

@@ -13,13 +13,34 @@ enum LessonStepType {
 class LessonFormulaData {
   final String latex;
   final String description;
+  final String? descriptionRu;
   final List<Map<String, String>> variables;
 
   const LessonFormulaData({
     required this.latex,
     required this.description,
+    this.descriptionRu,
     required this.variables,
   });
+
+  String localizedDescription(String uiLocale) {
+    if (uiLocale == 'ru') {
+      final ru = descriptionRu?.trim();
+      if (ru != null && ru.isNotEmpty) return ru;
+    }
+    return description;
+  }
+
+  static String localizedVariableMeaning(
+    Map<String, String> variable,
+    String uiLocale,
+  ) {
+    if (uiLocale == 'ru') {
+      final ru = variable['meaningRu']?.trim();
+      if (ru != null && ru.isNotEmpty) return ru;
+    }
+    return variable['meaning'] ?? '';
+  }
 }
 
 class LessonVisualModelData {

@@ -31,33 +31,35 @@
       "segments": [
         {
           "speaker": "Sardor",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-GB-RyanNeural",
           "rate": 0,
           "text": "Excuse me, I have already checked in online for the Prague flight, but my app shows a new itinerary.",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Agent",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-JennyNeural",
           "rate": 0,
           "text": "Let me check your boarding pass. Yes, because of morning fog, the nine thirty flight from Gate seven was cancelled. We have rescheduled passengers to eleven fifteen from Gate nineteen.",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Sardor",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-GB-RyanNeural",
           "rate": 0,
           "text": "Okay, eleven fifteen at Gate nineteen. Also, I booked my student accommodation two days ago, and the confirmation email hasn't arrived yet.",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Agent",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-JennyNeural",
           "rate": 0,
           "text": "I see it in our partner system. I have just sent a fresh copy to your inbox, so you can show it at reception."
         }
       ],
-      "durationSeconds": 37.075
+      "durationSeconds": 29.876,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_m1_boarding_pass",
@@ -74,12 +76,14 @@
       "segments": [
         {
           "speaker": "Agent",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-JennyNeural",
           "rate": -1,
           "text": "boarding pass"
         }
       ],
-      "durationSeconds": 0.996
+      "durationSeconds": 1.056,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_m1_itinerary",
@@ -96,12 +100,14 @@
       "segments": [
         {
           "speaker": "Sardor",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-GB-RyanNeural",
           "rate": -1,
           "text": "itinerary"
         }
       ],
-      "durationSeconds": 0.974
+      "durationSeconds": 0.872,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_m1_reschedule",
@@ -118,12 +124,14 @@
       "segments": [
         {
           "speaker": "Agent",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-JennyNeural",
           "rate": -1,
           "text": "reschedule"
         }
       ],
-      "durationSeconds": 0.887
+      "durationSeconds": 0.848,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_m1_accommodation",
@@ -140,12 +148,14 @@
       "segments": [
         {
           "speaker": "Sardor",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-GB-RyanNeural",
           "rate": -1,
           "text": "accommodation"
         }
       ],
-      "durationSeconds": 1.04
+      "durationSeconds": 1.008,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_u1_cp_hotel_dialogue",
@@ -166,33 +176,35 @@
       "segments": [
         {
           "speaker": "Guest",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-GuyNeural",
           "rate": 0,
           "text": "Good afternoon. I checked in yesterday for a three-night stay, and I've never stayed in Room two zero four before, but the street noise kept me awake.",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Receptionist",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-GB-SoniaNeural",
           "rate": 0,
           "text": "I'm really sorry about that. Since you still have two nights left, would you like to move to Room four twelve? It faces the quiet courtyard away from the elevator.",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Guest",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-GuyNeural",
           "rate": 0,
           "text": "Courtyard side away from the elevator sounds perfect. Should I return the old key card now?",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Receptionist",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-GB-SoniaNeural",
           "rate": 0,
           "text": "Yes, please. I have already updated your reservation, so here is your new card for Room four twelve."
         }
       ],
-      "durationSeconds": 34.267
+      "durationSeconds": 27.883,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_m2_work_dialogue",
@@ -213,33 +225,35 @@
       "segments": [
         {
           "speaker": "Timur",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-GuyNeural",
           "rate": 0,
           "text": "Hi Kamola, the upload portal has stopped working because of unexpected server maintenance, so I can't submit our team report before the four o'clock deadline.",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Kamola",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-AriaNeural",
           "rate": 0,
           "text": "Thanks for telling me early. Have you saved a local PDF copy on your laptop?",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Timur",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-GuyNeural",
           "rate": 0,
           "text": "Yes, I exported a backup ten minutes ago, so nothing is lost.",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Kamola",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-AriaNeural",
           "rate": 0,
           "text": "Great. If the portal does not come back online by three o'clock, we will email the PDF directly to Dr. Karim and postpone the live demo until Thursday morning."
         }
       ],
-      "durationSeconds": 31.019
+      "durationSeconds": 25.89,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_m2_deadline",
@@ -256,12 +270,14 @@
       "segments": [
         {
           "speaker": "Kamola",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-AriaNeural",
           "rate": -1,
           "text": "deadline"
         }
       ],
-      "durationSeconds": 0.835
+      "durationSeconds": 0.862,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_m2_backup_plan",
@@ -278,12 +294,14 @@
       "segments": [
         {
           "speaker": "Timur",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-GuyNeural",
           "rate": -1,
           "text": "backup plan"
         }
       ],
-      "durationSeconds": 1.023
+      "durationSeconds": 1.028,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_m2_postpone",
@@ -300,12 +318,14 @@
       "segments": [
         {
           "speaker": "Kamola",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-AriaNeural",
           "rate": -1,
           "text": "postpone"
         }
       ],
-      "durationSeconds": 0.943
+      "durationSeconds": 0.852,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_m2_resubmit",
@@ -322,12 +342,14 @@
       "segments": [
         {
           "speaker": "Timur",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-GuyNeural",
           "rate": -1,
           "text": "resubmit"
         }
       ],
-      "durationSeconds": 0.777
+      "durationSeconds": 1.028,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_m3_story_dialogue",
@@ -348,40 +370,42 @@
       "segments": [
         {
           "speaker": "Bekzod",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-ChristopherNeural",
           "rate": 0,
           "text": "You won't believe what happened at the science hackathon last Friday! While our team was testing the sensor prototype in the workshop where we built it, a sudden storm cut the electricity.",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Nodira",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-GB-LibbyNeural",
           "rate": 0,
           "text": "Oh no! Did you lose all your test data?",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Bekzod",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-ChristopherNeural",
           "rate": 0,
           "text": "Almost! Fortunately, a student who sat at the table beside us lent us a portable battery which kept the laptop running.",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Nodira",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-GB-LibbyNeural",
           "rate": 0,
           "text": "That was lucky! So did you eventually present on stage?",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Bekzod",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-ChristopherNeural",
           "rate": 0,
           "text": "Yes, we eventually reached the final milestone and finished in second place!"
         }
       ],
-      "durationSeconds": 32.13
+      "durationSeconds": 27.661,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_m3_meanwhile",
@@ -398,12 +422,14 @@
       "segments": [
         {
           "speaker": "Nodira",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-GB-LibbyNeural",
           "rate": -1,
           "text": "meanwhile"
         }
       ],
-      "durationSeconds": 0.816
+      "durationSeconds": 0.923,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_m3_eventually",
@@ -420,12 +446,14 @@
       "segments": [
         {
           "speaker": "Bekzod",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-ChristopherNeural",
           "rate": -1,
           "text": "eventually"
         }
       ],
-      "durationSeconds": 0.891
+      "durationSeconds": 0.84,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_m3_colleague",
@@ -442,12 +470,14 @@
       "segments": [
         {
           "speaker": "Nodira",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-GB-LibbyNeural",
           "rate": -1,
           "text": "colleague"
         }
       ],
-      "durationSeconds": 0.733
+      "durationSeconds": 0.698,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_m3_milestone",
@@ -464,12 +494,14 @@
       "segments": [
         {
           "speaker": "Bekzod",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-ChristopherNeural",
           "rate": -1,
           "text": "milestone"
         }
       ],
-      "durationSeconds": 0.951
+      "durationSeconds": 0.917,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_m4_decisions_dialogue",
@@ -490,33 +522,35 @@
       "segments": [
         {
           "speaker": "Mentor",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-JennyNeural",
           "rate": 0,
           "text": "I reviewed your user feedback notes. Thirty percent of mobile testers could not finish the sign-in screen because the verification code expired too fast.",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Aziz",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-GB-ThomasNeural",
           "rate": 0,
           "text": "Earlier, some teammates suggested adding dark mode first, since users asked for it.",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Mentor",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-JennyNeural",
           "rate": 0,
           "text": "Dark mode is helpful, but sign-in access is our top priority. You must fix the timeout bug before Friday, and you ought to notify the testers once it is ready.",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Aziz",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-GB-ThomasNeural",
           "rate": 0,
           "text": "Good point. I will tell the developers that we are postponing new design features until Monday, and we should run a second test on Saturday morning."
         }
       ],
-      "durationSeconds": 35.381
+      "durationSeconds": 29.184,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_m4_compromise",
@@ -533,12 +567,14 @@
       "segments": [
         {
           "speaker": "Mentor",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-JennyNeural",
           "rate": -1,
           "text": "compromise"
         }
       ],
-      "durationSeconds": 0.93
+      "durationSeconds": 0.963,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_m4_priority",
@@ -555,12 +591,14 @@
       "segments": [
         {
           "speaker": "Aziz",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-GB-ThomasNeural",
           "rate": -1,
           "text": "priority"
         }
       ],
-      "durationSeconds": 0.813
+      "durationSeconds": 0.743,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_m4_recommend",
@@ -577,12 +615,14 @@
       "segments": [
         {
           "speaker": "Mentor",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-JennyNeural",
           "rate": -1,
           "text": "recommend"
         }
       ],
-      "durationSeconds": 0.799
+      "durationSeconds": 0.811,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_m4_outcome",
@@ -599,12 +639,14 @@
       "segments": [
         {
           "speaker": "Aziz",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-GB-ThomasNeural",
           "rate": -1,
           "text": "outcome"
         }
       ],
-      "durationSeconds": 0.75
+      "durationSeconds": 0.633,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_exit_dialogue",
@@ -625,33 +667,35 @@
       "segments": [
         {
           "speaker": "Malika",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-AriaNeural",
           "rate": 0,
           "text": "Hi Rustam! I have just arrived at the Samarkand youth center. My morning train arrived on time, unlike last month.",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Rustam",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-EricNeural",
           "rate": 0,
           "text": "Glad you made it! Actually, we have a small problem. While the opening speaker was connecting his laptop, the main projector cable broke.",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Malika",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-AriaNeural",
           "rate": 0,
           "text": "Has the technician checked the storage room yet?",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Rustam",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-EricNeural",
           "rate": 0,
           "text": "He is looking right now. The organizer said that if we don't find a spare cable by ten fifteen, we should share the slide link with attendees and start the Q and A session fifteen minutes early."
         }
       ],
-      "durationSeconds": 33.248
+      "durationSeconds": 27.543,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     }
   ],
   "images": [
