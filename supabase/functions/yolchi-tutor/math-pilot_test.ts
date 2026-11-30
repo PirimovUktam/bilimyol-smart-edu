@@ -35,3 +35,28 @@ Deno.test("math generation cannot publish drafts and tutor output is explanation
     if (readMathTutorAnswer(invalid) !== null) throw new Error("Untrusted response accepted");
   }
 });
+
+Deno.test("FIX-P1-30: fully completed learner without due reviews stays on the most advanced topic, not Grade 1 addition", () => {
+  const additionDone = { ...foundation, status: "completed", mastery_state: "mastered" };
+  const fractionsDone = {
+    ...foundation, target_lesson_id: "fractions", skill_id: "fractions", title: "Kasrlar",
+    status: "completed", order_index: 30, mastery_state: "mastered",
+  };
+  const equationsDone = {
+    ...foundation, target_lesson_id: "equations", skill_id: "equations", title: "Tenglamalar",
+    status: "completed", order_index: 40, mastery_state: "mastered",
+  };
+  const picked = selectMathObjective([equationsDone, additionDone, fractionsDone]);
+  if (picked?.target_lesson_id !== "equations") {
+    throw new Error(`Completed learner regressed to ${picked?.target_lesson_id ?? "nothing"}`);
+  }
+  // A due review still wins over the all-completed fallback.
+  const fractionsDue = { ...fractionsDone, review_due: true };
+  if (selectMathObjective([equationsDone, additionDone, fractionsDue])?.target_lesson_id !== "fractions") {
+    throw new Error("Due review lost priority");
+  }
+  // Skill-scoped selection keeps working for a single completed node.
+  if (selectMathObjective([equationsDone, additionDone], "addition")?.target_lesson_id !== "starter") {
+    throw new Error("Skill-scoped completed objective rejected");
+  }
+});

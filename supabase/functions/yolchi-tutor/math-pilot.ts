@@ -41,7 +41,9 @@ export function selectMathObjective(roadmap: unknown, skillId?: string, lessonId
     matching.find((n) => !n.is_optional && n.status !== "completed") ??
     matching.find((n) => n.review_due === true) ??
     matching.find((n) => n.is_optional && (n.status === "available" || n.status === "in_progress")) ??
-    matching[0]
+    // Everything is completed and nothing is due: anchor tutoring to the most advanced
+    // reached topic instead of regressing the learner to the first (Grade 1) node.
+    matching.at(-1)
   );
 }
 
