@@ -15,6 +15,7 @@ import {
   Flame,
   FlaskConical,
   Languages,
+  MessagesSquare,
   Play,
   Search,
   Sparkles,
@@ -361,7 +362,7 @@ export function DashboardView({
       <div className="fade-up relative flex flex-wrap items-center justify-between gap-3">
         {/* Search Bar */}
         <div className="relative min-w-0 flex-1 sm:max-w-md lg:max-w-lg">
-          <div className="flex h-11 items-center gap-2.5 rounded-2xl border border-hairline bg-paper px-3.5 shadow-inner backdrop-blur-md focus-within:border-hairline">
+          <div className="flex h-11 items-center gap-2.5 rounded-lg border border-[var(--control-border)] bg-paper px-3.5 focus-within:border-brand">
             <Search aria-hidden="true" className="size-4 shrink-0 text-slatefine" />
             <input
               ref={searchInputRef}
@@ -503,14 +504,14 @@ export function DashboardView({
           {/* HERO BANNER */}
           <section
             aria-labelledby="continue-heading"
-            className="fade-up stagger-1 relative overflow-hidden rounded-3xl border border-purple-400/35 bg-gradient-to-r from-[#141A4E] via-[#261C69] to-[#3B1D7E] p-6 sm:p-8 shadow-[0_24px_60px_-12px_rgba(124,58,237,0.45)]"
+            className="fade-up stagger-1 relative isolate overflow-hidden rounded-2xl bg-[#29263d] p-5 sm:p-8"
           >
             {/* Cosmic Illustration Backdrop (Mountain Peak + Glowing Winding Path + Sunburst) */}
             <svg
               aria-hidden="true"
               viewBox="0 0 800 340"
               preserveAspectRatio="xMidYMid slice"
-              className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-90"
+              className="pointer-events-none absolute inset-y-0 right-0 hidden h-full w-2/3 opacity-40 sm:block"
             >
               <defs>
                 <radialGradient id="heroSunGlow" cx="72%" cy="38%" r="48%">
@@ -611,12 +612,12 @@ export function DashboardView({
             {/* Dark left vignette for crisp text readability */}
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#121642]/95 via-[#1B1852]/80 to-transparent"
+              className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#29263d] via-[#29263d]/95 to-transparent"
             />
 
-            <div className="relative z-10 max-w-xl space-y-4">
+            <div className="relative z-10 max-w-xl space-y-3">
               <div className="flex flex-wrap items-center gap-2">
-                <span className="inline-flex items-center gap-1.5 rounded-full border border-cyan-300/30 bg-cyan-400/15 px-3 py-1 text-xs font-bold text-cyan-200 backdrop-blur-xs">
+                <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-100">
                   <Compass aria-hidden="true" className="size-3.5" />
                   {started ? course?.title : t('dashboard.startingPath')}
                 </span>
@@ -634,7 +635,7 @@ export function DashboardView({
                 <span className="block font-display text-2xl leading-tight font-extrabold tracking-tight text-white sm:text-4xl">{t('dashboard.continuePath')}</span>
               </h1>
 
-              <p className="max-w-md text-xs leading-relaxed text-indigo-100/90 sm:text-sm">
+              <p className="max-w-md text-base leading-relaxed font-medium text-white">
                 {!started
                   ? t('dashboard.chooseLevel')
                   : foundation
@@ -647,9 +648,9 @@ export function DashboardView({
 
               <div className="flex flex-wrap items-center gap-3 pt-2">
                 <Button
-                  variant="gradient"
+                  variant="primary"
                   size="lg"
-                  className="cosmos-cta-btn border-0! px-6! py-3! text-sm! font-extrabold! text-white!"
+                  className="px-6! py-3! bg-white! text-[#29263d]! hover:bg-indigo-50!"
                   isLoading={started && !foundation && roadmapLoading && !path}
                   rightIcon={<ArrowRight aria-hidden="true" className="size-4.5" />}
                   onClick={() =>
@@ -694,7 +695,7 @@ export function DashboardView({
               <div
                 role="tablist"
                 aria-label={t('dashboard.courseFilter')}
-                className="inline-flex rounded-full border border-hairline bg-paper p-1"
+                className="inline-flex max-w-full flex-wrap gap-1"
               >
                 {(
                   [
@@ -709,9 +710,9 @@ export function DashboardView({
                     role="tab"
                     aria-selected={courseTab === key}
                     onClick={() => setCourseTab(key)}
-                    className={`cursor-pointer rounded-full px-3.5 py-1 text-xs font-bold transition-all ${
+                    className={`min-h-11 cursor-pointer rounded-lg px-2.5 text-xs font-bold transition-colors ${
                       courseTab === key
-                        ? 'bg-gradient-to-r from-[#8B5CF6] to-[#6366F1] text-white shadow-md shadow-purple-500/30'
+                        ? 'bg-sand text-brand-dark underline decoration-2 underline-offset-4'
                         : 'text-slatefine hover:bg-sand hover:text-ink'
                     }`}
                   >
@@ -788,9 +789,9 @@ export function DashboardView({
                         type="button"
                         aria-label={t('dynamic.openCourse', { title: c.title })}
                         onClick={() => void handleCourseAction(c.id)}
-                        className="grid size-8 shrink-0 cursor-pointer place-items-center rounded-full bg-gradient-to-br from-[#8B5CF6] to-[#6366F1] text-white shadow-md shadow-purple-500/35 transition-transform hover:scale-105"
+                        className="grid size-11 shrink-0 cursor-pointer place-items-center rounded-full bg-sand text-brand-dark hover:bg-brand/15"
                       >
-                        <Play aria-hidden="true" className="size-3.5 fill-white" />
+                        <Play aria-hidden="true" className="size-3.5 fill-current" />
                       </button>
                     </div>
                   </article>
@@ -814,14 +815,12 @@ export function DashboardView({
               </button>
             </div>
 
-            <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-6">
+            <div className="grid grid-cols-2 gap-x-4 sm:grid-cols-3">
               {[
                 {
                   id: 'sub_math',
                   label: t('admin.mathematics'),
                   symbol: 'π',
-                  gradient: 'from-[#2E3888]/90 to-[#1D245B]/95 border-indigo-400/35',
-                  badgeBg: 'bg-indigo-500/30 text-slatefine',
                   onClick: () => {
                     const target = courses.find((c) => c.subject === 'mathematics');
                     if (target) void handleCourseAction(target.id);
@@ -832,8 +831,6 @@ export function DashboardView({
                   id: 'sub_eng',
                   label: t('dashboard.english'),
                   symbol: 'Aa',
-                  gradient: 'from-[#6B2B5C]/90 to-[#3D1B44]/95 border-pink-400/35',
-                  badgeBg: 'bg-rose-500/30 text-rose-200',
                   onClick: () => {
                     const target = courses.find((c) => c.subject === 'english');
                     if (target) void handleCourseAction(target.id);
@@ -844,8 +841,6 @@ export function DashboardView({
                   id: 'sub_it',
                   label: 'IT',
                   symbol: '</>',
-                  gradient: 'from-[#243B82]/90 to-[#172556]/95 border-sky-400/35',
-                  badgeBg: 'bg-sky-500/30 text-sky-200',
                   onClick: () => {
                     const target = courses.find((c) => c.subject === 'it');
                     if (target) void handleCourseAction(target.id);
@@ -856,8 +851,6 @@ export function DashboardView({
                   id: 'sub_logic',
                   label: t('admin.logic'),
                   icon: Atom,
-                  gradient: 'from-[#1D4E6E]/90 to-[#14324A]/95 border-cyan-400/35',
-                  badgeBg: 'bg-cyan-500/30 text-path',
                   onClick: () => {
                     const target = courses.find((c) => c.subject === 'logic');
                     if (target) void handleCourseAction(target.id);
@@ -868,16 +861,12 @@ export function DashboardView({
                   id: 'sub_diag',
                   label: t('auth.diagnostics'),
                   icon: FlaskConical,
-                  gradient: 'from-[#4B2882]/90 to-[#2B1954]/95 border-hairline',
-                  badgeBg: 'bg-purple-500/30 text-brand-dark',
                   onClick: onStartPlacement,
                 },
                 {
                   id: 'sub_map',
                   label: t('path.map'),
                   icon: Compass,
-                  gradient: 'from-[#1A5E4E]/90 to-[#123D35]/95 border-emerald-400/35',
-                  badgeBg: 'bg-emerald-500/30 text-emerald-200',
                   onClick: onOpenRoadmap,
                 },
               ].map((tile) => {
@@ -887,10 +876,10 @@ export function DashboardView({
                     key={tile.id}
                     type="button"
                     onClick={tile.onClick}
-                    className={`group flex cursor-pointer flex-col items-center justify-center gap-2 rounded-2xl border bg-gradient-to-b p-3.5 text-center shadow-lg transition-all hover:-translate-y-1 ${tile.gradient}`}
+                    className="group flex min-h-12 min-w-0 cursor-pointer items-center gap-2 border-b border-hairline py-2 text-left hover:bg-sand"
                   >
                     <span
-                      className={`grid size-10 place-items-center rounded-full text-base font-extrabold shadow-inner transition-transform group-hover:scale-110 ${tile.badgeBg}`}
+                      className="grid size-8 shrink-0 place-items-center rounded-md bg-sand text-base font-extrabold text-brand-dark"
                     >
                       {TileIcon ? (
                         <TileIcon aria-hidden="true" className="size-5" />
@@ -898,7 +887,7 @@ export function DashboardView({
                         tile.symbol
                       )}
                     </span>
-                    <span className="truncate text-xs font-bold text-white">
+                    <span className="break-words text-sm font-semibold text-ink">
                       {tile.label}
                     </span>
                   </button>
@@ -969,28 +958,24 @@ export function DashboardView({
           {/* CARD 2: AI TUTOR (YÖLÇI AI) */}
           <section
             aria-labelledby="ai-tutor-card-heading"
-            className="fade-up stagger-3 relative overflow-hidden rounded-3xl border border-cyan-400/35 bg-gradient-to-br from-[#232A72] via-[#34217D] to-[#4C1D8F] p-5 shadow-[0_18px_40px_-10px_rgba(139,92,246,0.45)]"
+            className="fade-up stagger-3 rounded-xl border border-hairline bg-paper p-4"
           >
-            <div
-              aria-hidden="true"
-              className="pointer-events-none absolute -right-6 -bottom-6 size-32 rounded-full bg-pink-500/25 blur-2xl"
-            />
             <div className="relative z-10 flex items-center gap-4">
-              <div className="grid size-13 shrink-0 place-items-center rounded-2xl bg-white/12 text-cyan-300 shadow-inner backdrop-blur-xs">
-                <Sparkles aria-hidden="true" className="size-7" />
+              <div className="grid size-11 shrink-0 place-items-center rounded-lg bg-sand text-brand-dark">
+                <MessagesSquare aria-hidden="true" className="size-7" />
               </div>
               <div className="min-w-0 flex-1">
                 <h2
                   id="ai-tutor-card-heading"
-                  className="font-display text-lg font-extrabold text-white"
+                  className="font-display text-lg font-extrabold text-ink"
                 >{t('dashboard.tutorTitle')}</h2>
-                <p className="mt-1 text-xs leading-relaxed text-indigo-100/90">{t('dashboard.tutorDescription')}</p>
+                <p className="mt-1 text-xs leading-relaxed text-slatefine">{t('dashboard.tutorDescription')}</p>
               </div>
               <button
                 type="button"
                 aria-label={t('dashboard.ask')}
                 onClick={onOpenAITutor}
-                className="grid size-10 shrink-0 cursor-pointer place-items-center rounded-full bg-gradient-to-br from-[#A855F7] to-[#6366F1] text-white shadow-lg shadow-purple-500/40 transition-transform hover:scale-105"
+                className="grid size-11 shrink-0 cursor-pointer place-items-center rounded-full border border-hairline text-brand-dark hover:bg-sand"
               >
                 <ArrowRight aria-hidden="true" className="size-4.5" />
               </button>
@@ -1141,7 +1126,7 @@ export function DashboardView({
                   }
                   className="grid size-8 shrink-0 cursor-pointer place-items-center rounded-full bg-gradient-to-br from-[#8B5CF6] to-[#6366F1] text-white shadow-md shadow-purple-500/35"
                 >
-                  <Play aria-hidden="true" className="size-3.5 fill-white" />
+                  <Play aria-hidden="true" className="size-3.5 fill-current" />
                 </button>
               </div>
 
@@ -1277,34 +1262,30 @@ export function DashboardView({
       {/* MOBILE PREMIUM TA'LIM CARD (shown on <1024px where sidebar is hidden) */}
       <section
         aria-label={t('dashboard.premium')}
-        className="fade-up relative overflow-hidden rounded-3xl border border-purple-400/30 bg-gradient-to-b from-[#231B59]/90 via-[#1A1545]/95 to-[#141138] p-5 shadow-[0_14px_34px_-8px_rgba(124,58,237,0.35)] lg:hidden"
+        className="fade-up rounded-xl border border-hairline bg-paper p-4 lg:hidden"
       >
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute -top-8 -right-8 size-28 rounded-full bg-purple-500/25 blur-2xl"
-        />
         <div className="flex items-center justify-between gap-2">
-          <span className="inline-flex size-10 items-center justify-center rounded-xl bg-amber-400/15 text-amber-300 shadow-inner">
+          <span className="inline-flex size-10 items-center justify-center rounded-xl bg-sand text-slatefine">
             <Crown aria-hidden="true" className="size-5" />
           </span>
-          <span className="inline-flex items-center gap-1 rounded-full border border-amber-400/35 bg-amber-400/15 px-3 py-1 text-xs font-extrabold text-amber-200">
+          <span className="inline-flex items-center gap-1 rounded-full border border-hairline px-3 py-1 text-xs font-extrabold text-slatefine">
             <Clock aria-hidden="true" className="size-3.5" />{t('dashboard.soon')}</span>
         </div>
-        <h2 className="mt-3 font-display text-lg font-extrabold text-white">{t('dashboard.premium')}</h2>
-        <p className="mt-1 text-xs leading-relaxed text-indigo-200/80">{t('dashboard.premiumDescription')}</p>
+        <h2 className="mt-3 font-display text-lg font-bold text-ink">{t('dashboard.premium')}</h2>
+        <p className="mt-1 text-xs leading-relaxed text-slatefine">{t('dashboard.premiumDescription')}</p>
         <button
           type="button"
           onClick={() => setPremiumSoonOpen(true)}
-          className="cosmos-cta-btn mt-4 w-full py-3 px-4 text-xs"
+          className="mt-2 inline-flex min-h-11 cursor-pointer items-center gap-2 rounded-md text-sm font-semibold text-brand-dark hover:underline"
         >{t('dashboard.subscribe')}<ArrowRight aria-hidden="true" className="size-4" />
         </button>
         {premiumSoonOpen && (
           <p
             role="status"
             aria-live="polite"
-            className="fade-up mt-3 flex items-center justify-center gap-1.5 rounded-xl border border-cyan-400/35 bg-cyan-500/15 px-3 py-2.5 text-center text-xs font-bold text-cyan-200"
+            className="fade-up mt-3 flex items-center justify-center gap-1.5 rounded-xl border border-hairline bg-sand px-3 py-2.5 text-center text-xs font-bold text-ink"
           >
-            <Sparkles aria-hidden="true" className="size-4 shrink-0 text-cyan-300" />{t('dashboard.comingSoon')}</p>
+            <Sparkles aria-hidden="true" className="size-4 shrink-0 text-brand-dark" />{t('dashboard.comingSoon')}</p>
         )}
       </section>
     </div>

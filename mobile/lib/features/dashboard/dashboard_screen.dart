@@ -252,148 +252,14 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
                   children: [
                     const DemoControlBar(),
 
-                    // Search + XP & Streak Top Row (responsive, no fixed height)
-                    EdTechReveal(
-                      index: 0,
-                      child: LayoutBuilder(
-                        builder: (context, constraints) {
-                          final stack =
-                              textScale >= 1.35 || constraints.maxWidth < 315;
-                          final searchField = Semantics(
-                            textField: true,
-                            label: s.searchCoursesHint,
-                            child: TextField(
-                              onChanged: (v) =>
-                                  setState(() => _searchQuery = v),
-                              style: AppTypography.ui(
-                                fontSize: 13.5,
-                                fontWeight: FontWeight.w500,
-                                color: c.ink,
-                              ),
-                              decoration: InputDecoration(
-                                filled: true,
-                                fillColor: c.paper,
-                                prefixIcon: Icon(
-                                  Icons.search_rounded,
-                                  size: 19,
-                                  color: c.slatefine,
-                                ),
-                                hintText: s.searchCoursesHint,
-                              ),
-                            ),
-                          );
-
-                          final xpPill = ConstrainedBox(
-                            constraints: const BoxConstraints(minHeight: 44),
-                            child: Container(
-                              padding: const EdgeInsets.symmetric(
-                                horizontal: 10,
-                                vertical: 10,
-                              ),
-                              decoration: BoxDecoration(
-                                color: c.paper,
-                                borderRadius: BorderRadius.circular(14),
-                                border: Border.all(color: c.hairline),
-                              ),
-                              child: Row(
-                                mainAxisSize: MainAxisSize.min,
-                                children: [
-                                  Icon(
-                                    Icons.bolt_rounded,
-                                    size: 18,
-                                    color: c.isDark ? c.brandStrong : c.brand,
-                                  ),
-                                  const SizedBox(width: 4),
-                                  Text(
-                                    '${profile.xp} XP',
-                                    style: AppTypography.mono(
-                                      fontSize: 12.5,
-                                      fontWeight: FontWeight.w800,
-                                      color: c.ink,
-                                    ),
-                                  ),
-                                ],
-                              ),
-                            ),
-                          );
-
-                          final streakPill = ConstrainedBox(
-                            constraints: const BoxConstraints(minHeight: 44),
-                            child: Container(
-                              padding: const EdgeInsets.symmetric(
-                                horizontal: 10,
-                                vertical: 10,
-                              ),
-                              decoration: BoxDecoration(
-                                color: c.paper,
-                                borderRadius: BorderRadius.circular(14),
-                                border: Border.all(color: c.hairline),
-                              ),
-                              child: Row(
-                                mainAxisSize: MainAxisSize.min,
-                                children: [
-                                  Icon(
-                                    Icons.local_fire_department_rounded,
-                                    size: 18,
-                                    color: c.warning,
-                                  ),
-                                  const SizedBox(width: 4),
-                                  Text(
-                                    s.streakDays(profile.streakDays),
-                                    style: AppTypography.mono(
-                                      fontSize: 12.5,
-                                      fontWeight: FontWeight.w800,
-                                      color: c.ink,
-                                    ),
-                                  ),
-                                ],
-                              ),
-                            ),
-                          );
-
-                          if (stack) {
-                            return Column(
-                              crossAxisAlignment: CrossAxisAlignment.stretch,
-                              children: [
-                                searchField,
-                                const SizedBox(height: 8),
-                                Align(
-                                  alignment: AlignmentDirectional.centerEnd,
-                                  child: Wrap(
-                                    spacing: 8,
-                                    runSpacing: 8,
-                                    alignment: WrapAlignment.end,
-                                    children: [xpPill, streakPill],
-                                  ),
-                                ),
-                              ],
-                            );
-                          }
-
-                          return Row(
-                            crossAxisAlignment: CrossAxisAlignment.center,
-                            children: [
-                              Expanded(child: searchField),
-                              const SizedBox(width: 8),
-                              xpPill,
-                              const SizedBox(width: 6),
-                              streakPill,
-                            ],
-                          );
-                        },
-                      ),
-                    ),
-                    const SizedBox(height: 16),
-
                     // Single Focal Hero Card ("Bugun nimani davom ettiraman?")
                     EdTechReveal(
-                      index: 1,
+                      index: 0,
                       child: Container(
                         padding: const EdgeInsets.all(22),
                         decoration: BoxDecoration(
                           gradient: c.heroGradient,
-                          borderRadius: BorderRadius.circular(24),
-                          boxShadow: c.cardShadow,
+                          borderRadius: BorderRadius.circular(18),
                         ),
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
@@ -534,6 +400,139 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
                             ),
                           ],
                         ),
+                      ),
+                    ),
+                    const SizedBox(height: 16),
+
+                    // Search + XP & Streak Top Row (responsive, no fixed height)
+                    EdTechReveal(
+                      index: 1,
+                      child: LayoutBuilder(
+                        builder: (context, constraints) {
+                          final stack =
+                              textScale >= 1.35 || constraints.maxWidth < 315;
+                          final searchField = Semantics(
+                            textField: true,
+                            label: s.searchCoursesHint,
+                            child: TextField(
+                              onChanged: (v) =>
+                                  setState(() => _searchQuery = v),
+                              style: AppTypography.ui(
+                                fontSize: 13.5,
+                                fontWeight: FontWeight.w500,
+                                color: c.ink,
+                              ),
+                              decoration: InputDecoration(
+                                filled: true,
+                                fillColor: c.paper,
+                                prefixIcon: Icon(
+                                  Icons.search_rounded,
+                                  size: 19,
+                                  color: c.slatefine,
+                                ),
+                                hintText: s.searchCoursesHint,
+                              ),
+                            ),
+                          );
+
+                          final xpPill = ConstrainedBox(
+                            constraints: const BoxConstraints(minHeight: 44),
+                            child: Container(
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: 10,
+                                vertical: 10,
+                              ),
+                              decoration: BoxDecoration(
+                                color: c.paper,
+                                borderRadius: BorderRadius.circular(14),
+                                border: Border.all(color: c.hairline),
+                              ),
+                              child: Row(
+                                mainAxisSize: MainAxisSize.min,
+                                children: [
+                                  Icon(
+                                    Icons.bolt_rounded,
+                                    size: 18,
+                                    color: c.isDark ? c.brandStrong : c.brand,
+                                  ),
+                                  const SizedBox(width: 4),
+                                  Text(
+                                    '${profile.xp} XP',
+                                    style: AppTypography.mono(
+                                      fontSize: 12.5,
+                                      fontWeight: FontWeight.w800,
+                                      color: c.ink,
+                                    ),
+                                  ),
+                                ],
+                              ),
+                            ),
+                          );
+
+                          final streakPill = ConstrainedBox(
+                            constraints: const BoxConstraints(minHeight: 44),
+                            child: Container(
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: 10,
+                                vertical: 10,
+                              ),
+                              decoration: BoxDecoration(
+                                color: c.paper,
+                                borderRadius: BorderRadius.circular(14),
+                                border: Border.all(color: c.hairline),
+                              ),
+                              child: Row(
+                                mainAxisSize: MainAxisSize.min,
+                                children: [
+                                  Icon(
+                                    Icons.local_fire_department_rounded,
+                                    size: 18,
+                                    color: c.warning,
+                                  ),
+                                  const SizedBox(width: 4),
+                                  Text(
+                                    s.streakDays(profile.streakDays),
+                                    style: AppTypography.mono(
+                                      fontSize: 12.5,
+                                      fontWeight: FontWeight.w800,
+                                      color: c.ink,
+                                    ),
+                                  ),
+                                ],
+                              ),
+                            ),
+                          );
+
+                          if (stack) {
+                            return Column(
+                              crossAxisAlignment: CrossAxisAlignment.stretch,
+                              children: [
+                                searchField,
+                                const SizedBox(height: 8),
+                                Align(
+                                  alignment: AlignmentDirectional.centerEnd,
+                                  child: Wrap(
+                                    spacing: 8,
+                                    runSpacing: 8,
+                                    alignment: WrapAlignment.end,
+                                    children: [xpPill, streakPill],
+                                  ),
+                                ),
+                              ],
+                            );
+                          }
+
+                          return Row(
+                            crossAxisAlignment: CrossAxisAlignment.center,
+                            children: [
+                              Expanded(child: searchField),
+                              const SizedBox(width: 8),
+                              xpPill,
+                              const SizedBox(width: 6),
+                              streakPill,
+                            ],
+                          );
+                        },
                       ),
                     ),
                     const SizedBox(height: 16),

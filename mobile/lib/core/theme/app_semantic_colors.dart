@@ -131,7 +131,7 @@ class AppSemanticColors extends ThemeExtension<AppSemanticColors> {
       ),
     ],
     heroGradient: LinearGradient(
-      colors: [Color(0xFF1A2137), Color(0xFF282068), Color(0xFF4636CB)],
+      colors: [Color(0xFF222328), Color(0xFF302D39), Color(0xFF40394E)],
       begin: Alignment.topLeft,
       end: Alignment.bottomRight,
     ),

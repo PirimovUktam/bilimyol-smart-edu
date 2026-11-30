@@ -455,7 +455,6 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                                       pillText: s.roadmapPill,
                                       title:
                                           '${s.roadmapHeading} ${s.roadmapHighlight}',
-                                      highlightWord: s.roadmapHighlight,
                                       subtitle: s.roadmapSubtitle,
                                     ),
                                   ),
@@ -610,7 +609,6 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
               title: isRu
                   ? 'Пошаговый курс английского'
                   : 'Ingliz tili CEFR yöli',
-              highlightWord: isRu ? 'английского' : 'CEFR',
               subtitle: isRu
                   ? cefrOfficialDisclaimerRu
                   : cefrOfficialDisclaimerUz,
@@ -1437,16 +1435,6 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
               color: iconBg,
               shape: BoxShape.circle,
               border: isLocked ? Border.all(color: c.hairline) : null,
-              boxShadow: isAvailable || isCompleted
-                  ? [
-                      BoxShadow(
-                        color: (isCompleted ? c.success : c.ctaPrimary)
-                            .withValues(alpha: 0.28),
-                        blurRadius: 10,
-                        offset: const Offset(0, 3),
-                      ),
-                    ]
-                  : null,
             ),
             child: Center(
               child: Icon(iconData, color: iconColor, size: 20),

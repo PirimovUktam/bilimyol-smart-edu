@@ -87,15 +87,6 @@ class YolchiBubble extends StatelessWidget {
                     bottomLeft: Radius.circular(isYolchi ? 4 : 18),
                     bottomRight: Radius.circular(isYolchi ? 18 : 4),
                   ),
-                  boxShadow: [
-                    BoxShadow(
-                      color: isYolchi
-                          ? Colors.black.withValues(alpha: c.isDark ? 0.2 : 0.04)
-                          : c.ctaPrimary.withValues(alpha: 0.22),
-                      blurRadius: 10,
-                      offset: const Offset(0, 4),
-                    ),
-                  ],
                   border: isYolchi
                       ? Border.all(color: aiBorder, width: 1)
                       : null,
@@ -111,7 +102,7 @@ class YolchiBubble extends StatelessWidget {
                         text: message,
                         style: AppTypography.ui(
                           color: textColor,
-                          fontSize: 14.5,
+                          fontSize: 15,
                           height: 1.45,
                           letterSpacing: 0.1,
                         ),
@@ -227,7 +218,7 @@ class YolchiBubble extends StatelessWidget {
         ),
         borderRadius: BorderRadius.circular(10),
       ),
-      child: const Icon(Icons.auto_awesome, color: Colors.white, size: 16),
+      child: const Icon(Icons.chat_bubble_outline_rounded, color: Colors.white, size: 16),
     );
 
     if (disableAnimations) return avatar;
@@ -348,7 +339,7 @@ class _YolchiTypingIndicatorState extends State<YolchiTypingIndicator>
                 borderRadius: BorderRadius.circular(8),
               ),
               child: Icon(
-                Icons.auto_awesome,
+                Icons.chat_bubble_outline_rounded,
                 size: 14,
                 color: c.isDark ? c.brandStrong : c.brand,
               ),

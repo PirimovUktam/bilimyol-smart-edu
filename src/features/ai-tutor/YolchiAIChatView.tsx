@@ -2,7 +2,7 @@ import { translate as t } from '@/core/locales/useTranslation';
 import { useTranslation } from '@/core/locales/useTranslation';
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, type FormEvent } from 'react';
 import { AnimatePresence } from 'framer-motion';
-import { ArrowDown, ArrowRight, BookOpen, HelpCircle, Lightbulb, Plus, RefreshCw, Send, Sparkles } from 'lucide-react';
+import { ArrowDown, ArrowRight, BookOpen, HelpCircle, Lightbulb, Plus, RefreshCw, Send, MessagesSquare, BookMarked } from 'lucide-react';
 import { useCourseStore } from '@/app/store/useCourseStore';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useLessonStore } from '@/app/store/useLessonStore';
@@ -255,51 +255,15 @@ export function TutorConversation({
   };
 
   return (
-    <div className={compact ? 'grid min-w-0' : 'grid items-start gap-5 xl:grid-cols-[17rem_minmax(0,1fr)]'}>
-      {!compact && (
-        <aside className="fade-up stagger-1 order-2 space-y-4 xl:order-1" aria-label={t('tutor.context')}>
-          <section className="learning-hero space-y-3 rounded-3xl p-6">
-            <div aria-hidden="true" className="tutor-orbit">
-              <YolchiAIMascot size="md" mood="explaining" />
-            </div>
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3 py-1 text-xs font-bold text-indigo-100">
-              <Sparkles aria-hidden="true" className="size-3.5 text-sky-300" />{t('tutor.activeTopic')}</span>
-            <h2 className="font-display text-xl font-extrabold">{t('tutor.yourTopic')}</h2>
-            <p className="break-words text-sm font-semibold text-indigo-100">{courseTitle ?? t('tutor.generalChat')}</p>
-            {topic && <p className="break-words text-sm text-indigo-100/90">{topic}</p>}
-            {score != null && (
-              <p className="inline-flex rounded-full bg-emerald-400/20 px-3 py-1 text-xs font-bold text-emerald-200">{t('tutor.mastery')}{' '}{score}%
-              </p>
-            )}
-          </section>
-          <Card padding="sm" className="space-y-2">
-            <span className="highlight">{t('tutor.quickPrompts')}</span>
-            <h2 className="heading text-sm font-extrabold">{t('tutor.start')}</h2>
-            <div className="space-y-1 pt-1">
-              {prompts.map(({ title, icon: Icon }) => (
-                <button
-                  type="button"
-                  key={title}
-                  disabled={waiting}
-                  onClick={() => void send(title)}
-                  className="flex min-h-11 w-full cursor-pointer items-center gap-2.5 rounded-xl px-3 text-left text-sm font-medium text-slatefine transition-colors hover:bg-sand hover:text-brand disabled:opacity-50"
-                >
-                  <Icon aria-hidden="true" className="size-4 shrink-0 text-brand" />
-                  {title}
-                </button>
-              ))}
-            </div>
-          </Card>
-        </aside>
-      )}
+    <div className={compact ? 'grid min-w-0' : 'grid items-start gap-5 xl:grid-cols-[minmax(0,1fr)_16rem]'}>
       <section
-        className="edtech-card fade-up stagger-2 order-1 min-w-0 overflow-hidden xl:order-2"
+        className="edtech-card fade-up stagger-2 min-w-0 overflow-hidden"
         aria-label={t('tutor.chatWith')}
       >
         <div className="flex flex-wrap items-center justify-between gap-2 border-b border-hairline bg-canvas/50 p-4 sm:px-6">
           <div className="flex items-center gap-3">
             <span className="grid size-11 shrink-0 place-items-center rounded-2xl bg-sand text-brand shadow-2xs">
-              <Sparkles aria-hidden="true" className="size-5" />
+              <MessagesSquare aria-hidden="true" className="size-5" />
             </span>
             <div>
               <h2 className="heading font-extrabold">{t('tutor.chat')}</h2>
@@ -332,12 +296,14 @@ export function TutorConversation({
           role="log"
           aria-label={t('tutor.history')}
           aria-live="polite"
-          className="min-h-36 max-h-[min(30dvh,18rem)] space-y-4 overflow-y-auto overscroll-contain p-4 sm:min-h-64 sm:max-h-[min(55dvh,34rem)] sm:p-6"
+          className={`space-y-4 overflow-y-auto overscroll-contain p-4 sm:p-6 ${compact
+            ? 'min-h-36 max-h-[min(30dvh,18rem)] sm:min-h-64 sm:max-h-[min(55dvh,34rem)]'
+            : 'h-[clamp(16rem,45dvh,34rem)]'}`}
         >
           {messages.length === 0 && (
             <div className="mx-auto max-w-lg py-8 text-center">
               <span className="mx-auto mb-3 grid size-14 place-items-center rounded-2xl bg-sand text-brand">
-                <Sparkles aria-hidden="true" className="size-7" />
+                <MessagesSquare aria-hidden="true" className="size-7" />
               </span>
               <p className="heading text-lg font-extrabold">{t('tutor.whichTopic')}</p>
               <p className="mx-auto mt-2 max-w-sm text-sm text-slatefine">{t('tutor.promptDescription')}</p>
@@ -421,6 +387,42 @@ export function TutorConversation({
           <p className="text-xs text-slatefine">{t('tutor.verify')}</p>
         </form>
       </section>
+      {!compact && (
+        <aside className="fade-up stagger-1 space-y-4" aria-label={t('tutor.context')}>
+          <section className="space-y-2 rounded-xl border border-hairline bg-paper p-4 text-ink">
+            <div aria-hidden="true" className="float-right ml-2">
+              <YolchiAIMascot size="sm" mood="explaining" />
+            </div>
+            <span className="inline-flex items-center gap-1.5 text-xs font-bold text-slatefine">
+              <BookMarked aria-hidden="true" className="size-3.5" />{t('tutor.activeTopic')}</span>
+            <h2 className="font-display text-xl font-extrabold">{t('tutor.yourTopic')}</h2>
+            <p className="break-words text-sm font-semibold text-ink">{courseTitle ?? t('tutor.generalChat')}</p>
+            {topic && <p className="break-words text-sm text-slatefine">{topic}</p>}
+            {score != null && (
+              <p className="inline-flex rounded-full bg-sand px-3 py-1 text-xs font-bold text-ink">{t('tutor.mastery')}{' '}{score}%
+              </p>
+            )}
+          </section>
+          <Card padding="sm" className="space-y-2">
+            <span className="highlight">{t('tutor.quickPrompts')}</span>
+            <h2 className="heading text-sm font-extrabold">{t('tutor.start')}</h2>
+            <div className="space-y-1 pt-1">
+              {prompts.map(({ title, icon: Icon }) => (
+                <button
+                  type="button"
+                  key={title}
+                  disabled={waiting}
+                  onClick={() => void send(title)}
+                  className="flex min-h-11 w-full cursor-pointer items-center gap-2.5 rounded-xl px-3 text-left text-sm font-medium text-slatefine transition-colors hover:bg-sand hover:text-brand disabled:opacity-50"
+                >
+                  <Icon aria-hidden="true" className="size-4 shrink-0 text-brand" />
+                  {title}
+                </button>
+              ))}
+            </div>
+          </Card>
+        </aside>
+      )}
     </div>
   );
 }

@@ -730,7 +730,7 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
                   child: Text(
                     promptText,
                     style: GoogleFonts.plusJakartaSans(
-                      fontSize: 20,
+                      fontSize: 22,
                       fontWeight: FontWeight.w800,
                       color: AppColors.textPrimaryColor(context),
                     ),

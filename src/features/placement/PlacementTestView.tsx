@@ -1,6 +1,6 @@
 import { useTranslation } from '@/core/locales/useTranslation';
 import { useEffect, useState } from 'react';
-import { ArrowRight, Check, ClipboardCheck, ShieldCheck, Sparkles } from 'lucide-react';
+import { ArrowRight, Check, ClipboardCheck, ShieldCheck } from 'lucide-react';
 import { useAuth } from '@/core/context/AuthContext';
 import { useCourseStore } from '@/app/store/useCourseStore';
 import { usePlacementStore } from '@/app/store/usePlacementStore';
@@ -58,7 +58,7 @@ export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning 
   };
 
   return (
-    <div className="learning-page max-w-200 space-y-6">
+    <div className="learning-page max-w-200! space-y-4">
       <PageHeader
         title={t('assessment.initial')}
         highlightWord="diagnostika"
@@ -158,12 +158,11 @@ export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning 
         />
       ) : (
         <>
-          <div className="flex items-center justify-between gap-2">
-            <span className="highlight">
-              <Sparkles aria-hidden="true" className="size-3.5" />
+          <div className="grid grid-cols-[auto_minmax(0,1fr)] items-center gap-4">
+            <span className="font-mono text-sm font-bold text-brand-dark">
               {number} / {total}{' '}{t('assessment.question')}</span>
+            <Progress value={(100 * number) / total} ariaLabel={t('assessment.process')} size="sm" />
           </div>
-          <Progress value={(100 * number) / total} ariaLabel={t('assessment.process')} size="sm" />
           <Card className="fade-up space-y-5 p-5 sm:p-7">
             {(() => {
               const promptText = language === 'ru' && question.textRu ? question.textRu : question.text;

@@ -103,7 +103,7 @@ export function ProductTourView({
 
           <div className="flex shrink-0 items-center gap-1.5 sm:gap-3">
             <span
-              className="font-mono-num inline-flex min-h-9 shrink-0 items-center whitespace-nowrap rounded-full border border-hairline bg-paper px-2.5 text-xs font-extrabold text-brand-dark shadow-2xs sm:px-3"
+              className="font-mono-num inline-flex min-h-9 shrink-0 items-center whitespace-nowrap border-l border-hairline px-2.5 text-xs font-bold text-slatefine sm:px-3"
               aria-live="polite"
             >
               {t('tour.stepCounter', { current: sceneIndex + 1, total: scenes.length })}
@@ -220,9 +220,9 @@ export function ProductTourView({
                   >
                     <span
                       aria-hidden="true"
-                      className={`h-2.5 rounded-full transition-all duration-200 ${
+                      className={`h-2.5 rounded-full transition-[width,background-color] duration-200 ${
                         isActive
-                          ? 'w-9 bg-gradient-to-r from-[#4F46E5] to-[#06B6D4] dark:from-[#8B5CF6] dark:to-[#22D3EE]'
+                          ? 'w-9 bg-brand'
                           : 'w-2.5 bg-hairline group-hover:bg-faint'
                       }`}
                     />
@@ -249,17 +249,9 @@ function KnowledgeMapStage({
 
   return (
     <div
-      className="relative overflow-hidden rounded-3xl border border-indigo-200/80 bg-gradient-to-br from-[#EEF2FF] via-[#F8FAFC] to-[#E0F2FE] p-4 shadow-[0_22px_54px_-16px_rgba(79,70,229,0.22)] sm:p-6 dark:border-indigo-400/30 dark:bg-gradient-to-br dark:from-[#121742] dark:via-[#181D52] dark:to-[#251A5C] dark:shadow-[0_24px_60px_-14px_rgba(4,6,22,0.82)]"
+      className="relative overflow-hidden rounded-2xl border border-hairline bg-paper p-4 sm:p-6"
       data-stage={variant}
     >
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -top-14 -right-10 size-44 rounded-full bg-cyan-400/18 blur-2xl dark:bg-cyan-400/20"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -bottom-16 -left-10 size-44 rounded-full bg-indigo-500/16 blur-2xl dark:bg-purple-500/25"
-      />
 
       <div className="relative flex flex-wrap items-center justify-between gap-2">
         <span
@@ -291,17 +283,10 @@ function KnowledgeMapStage({
           className="pointer-events-none absolute inset-0 hidden h-full w-full sm:block"
           preserveAspectRatio="none"
         >
-          <defs>
-            <linearGradient id={`tour-active-path-${variant}`} x1="0%" y1="50%" x2="100%" y2="50%">
-              <stop offset="0%" stopColor={isResult ? '#10B981' : '#4F46E5'} />
-              <stop offset="100%" stopColor={isResult ? '#06B6D4' : '#22D3EE'} />
-            </linearGradient>
-          </defs>
-
           <path
             d="M 125 110 C 145 110, 152 110, 178 110"
             fill="none"
-            stroke={isResult ? '#10B981' : '#6366F1'}
+            stroke={isResult ? 'var(--color-mint)' : 'var(--color-brand)'}
             strokeOpacity={isResult ? 0.65 : 0.45}
             strokeWidth="3.5"
             strokeDasharray="6 5"
@@ -310,7 +295,7 @@ function KnowledgeMapStage({
           <path
             d="M 378 110 C 402 110, 405 64, 434 64"
             fill="none"
-            stroke={isResult ? `url(#tour-active-path-${variant})` : '#6366F1'}
+            stroke={isResult ? 'var(--color-mint)' : 'var(--color-brand)'}
             strokeOpacity={isResult ? 1 : 0.38}
             strokeWidth={isResult ? 5 : 3}
             strokeLinecap="round"
@@ -319,7 +304,7 @@ function KnowledgeMapStage({
           <path
             d="M 378 110 C 402 110, 405 162, 434 162"
             fill="none"
-            stroke="#64748B"
+            stroke="var(--color-slatefine)"
             strokeOpacity="0.32"
             strokeWidth="2.5"
             strokeDasharray="5 5"
@@ -328,11 +313,11 @@ function KnowledgeMapStage({
 
         <div className="relative grid grid-cols-1 gap-2 sm:grid-cols-12 sm:items-center sm:gap-5">
           <div className="sm:col-span-3">
-            <div className="flex items-center gap-2 rounded-2xl border border-slate-200/90 bg-white/90 px-3 py-2 shadow-2xs dark:border-white/15 dark:bg-[#192050]/90">
+            <div className="flex items-center gap-2 rounded-2xl border border-hairline bg-paper px-3 py-2">
               <span className="grid size-6 shrink-0 place-items-center rounded-full bg-emerald-500/15 text-emerald-700 dark:bg-emerald-400/20 dark:text-emerald-300">
                 <Check aria-hidden="true" className="size-3.5" />
               </span>
-              <p className="text-xs font-bold text-slate-700 dark:text-indigo-100">
+              <p className="text-xs font-bold text-graphite">
                 {t('tour.nodeGreeting')}
               </p>
             </div>
@@ -340,10 +325,10 @@ function KnowledgeMapStage({
 
           <div className="sm:col-span-5">
             <div
-              className={`relative rounded-2xl border-2 p-3 sm:p-4 transition-all ${
+              className={`relative rounded-2xl border-2 p-3 sm:p-4 transition-colors ${
                 isResult
-                  ? 'border-emerald-500 bg-white shadow-[0_12px_30px_-8px_rgba(16,185,129,0.28)] dark:border-emerald-400 dark:bg-[#16274C]'
-                  : 'border-[#4F46E5] bg-white shadow-[0_14px_34px_-6px_rgba(79,70,229,0.34)] dark:border-[#22D3EE] dark:bg-[#1D245E] dark:shadow-[0_0_28px_rgba(34,211,238,0.28)]'
+                  ? 'border-mint bg-paper'
+                  : 'border-brand bg-paper'
               }`}
             >
               {!isResult && !reducedMotion && (
@@ -357,7 +342,7 @@ function KnowledgeMapStage({
                   className={`inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[11px] font-extrabold ${
                     isResult
                       ? 'bg-emerald-100 text-emerald-800 dark:bg-emerald-400/20 dark:text-emerald-200'
-                      : 'bg-indigo-100 text-indigo-800 dark:bg-cyan-400/20 dark:text-cyan-200'
+                      : 'bg-sand text-brand-dark'
                   }`}
                 >
                   {isResult ? (
@@ -368,10 +353,10 @@ function KnowledgeMapStage({
                   {isResult ? t('tour.scene3PracticedBadge') : t('tour.scene1StartBadge')}
                 </span>
               </div>
-              <p className="mt-2 font-display text-sm font-extrabold text-slate-900 sm:text-base dark:text-white">
+              <p className="mt-2 font-display text-sm font-extrabold text-ink sm:text-base">
                 {t('tour.nodeFocal')}
               </p>
-              <p className="mt-0.5 text-xs font-medium text-slate-600 dark:text-indigo-200">
+              <p className="mt-0.5 text-xs font-medium text-slatefine">
                 {isResult ? 'I am a student' : t('tour.scene1StartHint')}
               </p>
             </div>
@@ -379,16 +364,16 @@ function KnowledgeMapStage({
 
           {isResult && (
             <div aria-hidden="true" className="flex justify-center sm:hidden">
-              <span className="h-3.5 w-1 rounded-full bg-gradient-to-b from-emerald-500 to-cyan-500" />
+              <span className="h-3.5 w-1 rounded-full bg-mint" />
             </div>
           )}
 
           <div className="grid grid-cols-2 gap-2 sm:col-span-4 sm:grid-cols-1 sm:gap-2.5">
             <div
-              className={`rounded-2xl border p-2.5 sm:p-3 transition-all ${
+              className={`rounded-2xl border p-2.5 sm:p-3 transition-colors ${
                 isResult
-                  ? 'border-[#4F46E5] bg-white shadow-[0_14px_30px_-8px_rgba(79,70,229,0.3)] dark:border-cyan-300 dark:bg-[#1C2460] dark:shadow-[0_0_24px_rgba(34,211,238,0.22)]'
-                  : 'border-slate-200/90 bg-white/80 dark:border-white/15 dark:bg-[#192050]/80'
+                  ? 'border-brand bg-paper'
+                  : 'border-hairline bg-paper'
               }`}
             >
               {isResult && (
@@ -429,7 +414,7 @@ function MiniExerciseStage({
 
   return (
     <div
-      className="relative overflow-hidden rounded-3xl border border-indigo-200/80 bg-gradient-to-br from-[#EEF2FF] via-[#F8FAFC] to-[#ECFEFF] p-4 shadow-[0_22px_54px_-16px_rgba(79,70,229,0.22)] sm:p-6 dark:border-indigo-400/35 dark:bg-gradient-to-br dark:from-[#121742] dark:via-[#181D52] dark:to-[#241A5B] dark:shadow-[0_24px_60px_-14px_rgba(4,6,22,0.82)]"
+      className="relative overflow-hidden rounded-2xl border border-hairline bg-paper p-4 sm:p-6"
       data-stage="exercise"
     >
       <div className="flex flex-wrap items-center justify-between gap-2">
@@ -442,7 +427,7 @@ function MiniExerciseStage({
         </span>
       </div>
 
-      <div className="mt-3 rounded-2xl border border-slate-200/90 bg-white p-4 shadow-sm sm:mt-4 sm:p-5 dark:border-white/15 dark:bg-[#171D4B]">
+      <div className="mt-3 rounded-2xl border border-hairline bg-canvas p-4 sm:mt-4 sm:p-5">
         <p className="text-xs font-semibold text-slate-600 sm:text-sm dark:text-indigo-200">
           {t('tour.scene2Instruction')}
         </p>
@@ -468,9 +453,9 @@ function MiniExerciseStage({
             const isSelected = selectedOption === option;
             const optionIsCorrect = option === 'am';
             const stateClasses = !isSelected
-              ? 'border-slate-200 bg-slate-50 text-slate-900 hover:border-indigo-400 hover:bg-indigo-50/70 dark:border-white/15 dark:bg-[#202763] dark:text-white dark:hover:border-cyan-300'
+              ? 'border-hairline bg-paper text-ink hover:border-brand hover:bg-sand'
               : optionIsCorrect
-              ? 'border-emerald-500 bg-emerald-600 text-white shadow-[0_8px_20px_-4px_rgba(16,185,129,0.5)]'
+              ? 'border-emerald-700 bg-emerald-700 text-white'
               : 'border-amber-500 bg-amber-100 text-amber-950 dark:border-amber-400 dark:bg-amber-400/25 dark:text-amber-100';
 
             return (
@@ -479,7 +464,7 @@ function MiniExerciseStage({
                 type="button"
                 onClick={() => onSelect(option)}
                 aria-pressed={isSelected}
-                className={`inline-flex min-h-12 cursor-pointer items-center justify-center gap-1.5 rounded-2xl border-2 px-3 py-2 font-display text-base font-extrabold transition-all active:scale-[0.98] ${stateClasses}`}
+                className={`inline-flex min-h-12 cursor-pointer items-center justify-center gap-1.5 rounded-2xl border-2 px-3 py-2 font-display text-base font-extrabold transition-colors ${stateClasses}`}
               >
                 {isSelected && optionIsCorrect && <Check aria-hidden="true" className="size-4" />}
                 {isSelected && !optionIsCorrect && <RotateCcw aria-hidden="true" className="size-3.5" />}

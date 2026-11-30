@@ -224,9 +224,7 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
                               width: 54,
                               height: 54,
                               decoration: BoxDecoration(
-                                gradient: LinearGradient(
-                                  colors: [c.ctaPrimary, c.ctaPrimaryHover],
-                                ),
+                                color: c.ctaPrimary,
                                 borderRadius: BorderRadius.circular(16),
                               ),
                               child: Center(

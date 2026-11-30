@@ -476,7 +476,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
   };
 
   return (
-    <div className="learning-page max-w-240 space-y-5">
+    <div className="learning-page max-w-240! space-y-3 sm:space-y-4">
       {currentLesson.isAiGenerated && (
         <p className="rounded-xl border border-brand/20 bg-sand p-3 text-sm leading-relaxed text-brand-dark">{t('lesson.aiNotice')}</p>
       )}
@@ -498,20 +498,20 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
         description={localizedLessonSummary === localizedStepContent ? undefined : localizedLessonSummary}
         action={<Button variant="outline" size="sm" onClick={onBackToRoadmap}
           leftIcon={<ArrowLeft aria-hidden="true" className="size-4" />} className="min-h-11">{t('lesson.backPath')}</Button>} />
-      <div className="fade-up stagger-1 flex flex-wrap items-center gap-2 rounded-[20px] border border-hairline bg-paper px-4 py-3 shadow-[var(--shadow-editorial)]">
-        <span className="mr-auto flex items-center gap-2 text-sm font-bold text-ink">
+      <div role="group" aria-label={t('lesson.help')} className="flex flex-wrap items-center gap-x-2 gap-y-1 border-y border-hairline py-1">
+        <span className="sr-only">
           <Sparkles aria-hidden="true" className="size-4 text-brand" />{t('lesson.help')}</span>
-        <Button size="sm" variant="outline" leftIcon={<Sparkles aria-hidden="true" className="size-4 text-brand" />} onClick={() => setHelp('tutor')} className="min-h-11">{t('lesson.ask')}</Button>
+        <Button size="sm" variant="ghost" leftIcon={<MessageSquare aria-hidden="true" className="size-4 text-brand" />} onClick={() => setHelp('tutor')} className="min-h-11">{t('lesson.ask')}</Button>
         {activeCourse.subject === 'english' && <Button size="sm" variant="ghost" leftIcon={<BookOpen aria-hidden="true" className="size-4" />} onClick={() => setHelp('dictionary')} className="min-h-11">{t('lesson.dictionary')}</Button>}
       </div>
       <div className="flex flex-wrap items-center justify-between gap-2 text-sm font-semibold text-slatefine">
-        <span className="inline-flex items-center gap-1.5 rounded-full bg-paper border border-hairline px-3 py-1 text-xs font-bold text-ink shadow-2xs">
+        <span className="inline-flex items-center gap-1.5 font-mono text-xs text-slatefine">
           <Clock aria-hidden="true" className="size-3.5 text-brand" />{currentLesson.estimatedMinutes}{' '}{t('courses.minutes')}</span>
-        <span className="highlight">{t('lesson.step')}{' '}{currentStepIndex + 1} / {currentLesson.steps.length}</span>
+        <span className="font-mono text-xs font-bold text-brand-dark">{t('lesson.step')}{' '}{currentStepIndex + 1} / {currentLesson.steps.length}</span>
       </div>
 
       {/* Step Category Navigation Tabs */}
-      {!isFoundation && <nav aria-label={t('lesson.steps')} className="flex flex-wrap items-center gap-2">
+      {!isFoundation && <nav aria-label={t('lesson.steps')} className="flex max-w-full items-center gap-1 overflow-x-auto py-1">
         {currentLesson.steps.map((st, idx) => {
           const isActive = currentStepIndex === idx;
           const isPassed = currentStepIndex > idx;
@@ -523,15 +523,15 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
               key={st.id}
               aria-current={isActive ? 'step' : undefined}
               onClick={() => goToStep(idx)}
-              className={`flex min-h-11 items-center gap-2 px-4 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer border ${
+              className={`flex min-h-11 shrink-0 items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-bold transition-all cursor-pointer border ${
                 isActive
-                  ? 'commonBtn border-transparent'
+                  ? 'border-brand bg-brand/10 text-brand-dark'
                   : isPassed
-                  ? 'bg-mint/15 text-[#6EE7B7] border-mint/30 hover:bg-mint/20'
+                  ? 'bg-mint/15 text-ink border-mint/30 hover:bg-mint/20'
                   : 'bg-paper text-slatefine border-hairline hover:bg-sand/50 hover:border-brand/30'
               }`}
             >
-              <IconComp className={`w-3.5 h-3.5 ${isActive ? 'text-white' : isPassed ? 'text-mint' : 'text-brand'}`} />
+              <IconComp className={`w-3.5 h-3.5 ${isActive ? 'text-brand-dark' : isPassed ? 'text-mint' : 'text-brand'}`} />
               <span>{catInfo.label}</span>
               {isPassed && <CheckCircle2 className="w-3.5 h-3.5 text-mint ml-0.5" />}
             </button>
@@ -548,11 +548,11 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.18 }}
       >
-          <div className="edtech-card p-5 sm:p-8 space-y-6">
+          <div className="rounded-xl border border-hairline bg-paper p-4 sm:p-7 space-y-4 sm:space-y-6">
             {/* Step Header */}
             <div className="space-y-1.5">
               <div className="flex flex-wrap items-center gap-2">
-                <span className="highlight">{t('lesson.step')}{' '}{currentStep.stepNumber}
+                <span className="font-mono text-xs font-bold text-brand-dark">{t('lesson.step')}{' '}{currentStep.stepNumber}
                 </span>
                 {localizedStepSubtitle && (
                   <span className="font-mono text-xs text-slatefine font-medium">
@@ -931,10 +931,10 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                               {opt !== letter && <span className="font-mono font-bold text-ink text-sm">{opt}</span>}
                             </div>
                             {isCorrectOption ? (
-                              <span className="font-mono text-[10px] font-bold px-2 py-0.5 rounded bg-mint/15 text-[#6EE7B7] border border-mint/30 shrink-0 uppercase tracking-wider flex items-center gap-1">
+                              <span className="font-mono text-[10px] font-bold px-2 py-0.5 rounded bg-mint/15 text-ink border border-mint/30 shrink-0 uppercase tracking-wider flex items-center gap-1">
                                 <CheckCircle2 className="w-3 h-3" />{t('lesson.correctAnswer')}</span>
                             ) : isWrongPick ? (
-                              <span className="font-mono text-[10px] font-bold px-2 py-0.5 rounded bg-coral/15 text-[#FDA4AF] border border-coral/30 shrink-0 uppercase tracking-wider flex items-center gap-1">
+                              <span className="font-mono text-[10px] font-bold px-2 py-0.5 rounded bg-coral/15 text-ink border border-coral/30 shrink-0 uppercase tracking-wider flex items-center gap-1">
                                 <XCircle className="w-3 h-3" />{t('lesson.youSelected')}</span>
                             ) : isSelected ? (
                               <span className="font-mono text-[10px] font-bold px-2 py-0.5 rounded bg-sand text-brand-dark border border-brand/30 shrink-0 uppercase tracking-wider">{t('lesson.selected')}</span>
@@ -1185,7 +1185,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                       isLoading={isEvaluatingAnswer}
                       onClick={submitPrimary}
                       rightIcon={<ArrowRight className="w-5 h-5" />}
-                      className="min-h-11 w-full sm:w-auto font-black px-8 py-3.5 tracking-wider shadow-lg shadow-indigo-600/30"
+                      className="min-h-11 w-full sm:w-auto px-6 py-3 font-bold"
                     >{t('lesson.check')}</Button>
                   ) : (
                     <div className="flex flex-wrap items-center gap-3 w-full sm:w-auto">

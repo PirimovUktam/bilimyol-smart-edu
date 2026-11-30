@@ -91,8 +91,8 @@ export function OnboardingView({ onComplete, onBack, editing = false }: {
       </header>
 
       {!course ? <SectionState title={t('courses.chooseFirst')} /> : (
-        <form className="grid items-start gap-4 lg:grid-cols-[minmax(0,1.03fr)_minmax(0,.97fr)] lg:grid-rows-[auto_1fr] lg:gap-x-6" onSubmit={(event) => { event.preventDefault(); void submit(); }}>
-          <div className="min-w-0 rounded-3xl border border-hairline bg-paper p-4 shadow-[var(--surface-shadow)] sm:p-6">
+        <form className="grid items-start gap-4 lg:grid-cols-[minmax(0,1.03fr)_minmax(0,.97fr)] lg:gap-x-6" onSubmit={(event) => { event.preventDefault(); void submit(); }}>
+          <div className="min-w-0 lg:col-start-1 lg:row-start-1">
             <fieldset disabled={pending} className="min-w-0">
               <legend className="mb-3 text-xl font-extrabold tracking-tight">{t('entryPlan.start')}</legend>
               <div className="grid gap-2 sm:grid-cols-3">
@@ -109,7 +109,16 @@ export function OnboardingView({ onComplete, onBack, editing = false }: {
               </div>
             </fieldset>
 
-            <fieldset disabled={pending} className="mt-6 min-w-0">
+          </div>
+          <div className="min-w-0 lg:col-start-2 lg:row-start-1 lg:row-span-3">
+            {diagnostic ? <section className="rounded-xl border-l-4 border-brand bg-sand p-5 text-ink" aria-live="polite">
+              <ClipboardCheck aria-hidden="true" className="mb-4 size-8 text-brand-dark" />
+              <h2 className="text-2xl font-bold">{t('entryPlan.testFirst')}</h2>
+              <p className="mt-2 max-w-prose text-sm leading-relaxed text-graphite">{t('entryPlan.testExplain')}</p>
+            </section> : <StudyPlanPreview sessions={plan.sessions} minutes={minutes} status={previewStatus} sample={!level} />}
+          </div>
+          <div className="min-w-0 lg:col-start-1 lg:row-start-2">
+            <fieldset disabled={pending} className="min-w-0">
               <legend className="mb-3 text-xl font-extrabold tracking-tight">{t('entryPlan.goal')}</legend>
               <div className="flex flex-wrap gap-2">
                 {goals.map(({ id, Icon }) => (
@@ -137,23 +146,17 @@ export function OnboardingView({ onComplete, onBack, editing = false }: {
             </div>
           </div>
 
-          <div className="min-w-0 space-y-3 lg:col-start-1 lg:row-start-2">
+          <div className="sticky bottom-[calc(4.25rem+env(safe-area-inset-bottom))] z-20 min-w-0 space-y-2 border-t border-hairline bg-paper px-3 py-2 lg:bottom-2 lg:col-start-1 lg:row-start-3">
             {error && <p role="alert" className="rounded-xl border border-coral/45 bg-coral/10 px-4 py-3 text-sm text-ink">{error}</p>}
-            <div className="flex flex-col gap-2.5 sm:flex-row sm:items-center">
-              <Button type="submit" disabled={!level || pending} isLoading={pending} leftIcon={<BookOpen aria-hidden="true" className="size-4" />} rightIcon={<ArrowRight aria-hidden="true" className="size-4" />}>
+            <div className="flex flex-col gap-2">
+              <Button className="min-h-11 w-full disabled:border-hairline! disabled:bg-sand! disabled:bg-none! disabled:text-slatefine! disabled:shadow-none!" type="submit" disabled={!level || pending} isLoading={pending} leftIcon={<BookOpen aria-hidden="true" className="size-4" />} rightIcon={<ArrowRight aria-hidden="true" className="size-4" />}>
                 {t(diagnostic ? 'entryPlan.testAction' : editing ? 'studyPlan.save' : nextFoundation
                   ? nextFoundation === foundationLessons(course)[0] ? 'courses.firstLesson' : 'courses.continueFoundation'
                   : start === 'guided' && plan.sessions[0]?.items[0]?.ready ? 'courses.continue' : 'courses.openPath')}
               </Button>
             </div>
           </div>
-          <div className="min-w-0 lg:sticky lg:top-5 lg:col-start-2 lg:row-span-2 lg:row-start-1">
-            {diagnostic ? <section className="rounded-3xl bg-[#25264e] p-6 text-white" aria-live="polite">
-              <ClipboardCheck aria-hidden="true" className="mb-4 size-8 text-teal-200" />
-              <h2 className="text-2xl font-bold">{t('entryPlan.testFirst')}</h2>
-              <p className="mt-2 max-w-prose text-sm leading-relaxed text-indigo-100">{t('entryPlan.testExplain')}</p>
-            </section> : <StudyPlanPreview sessions={plan.sessions} minutes={minutes} status={previewStatus} sample={!level} />}
-          </div>
+
 
         </form>
       )}

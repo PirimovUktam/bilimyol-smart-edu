@@ -296,7 +296,7 @@ export function FlashcardDeck({
           <Layers className="size-3.5" aria-hidden="true" />
           {t('lesson.flashcard')}
         </span>
-        <span className="rounded-full border border-hairline bg-paper px-3 py-1 text-ink">
+        <span className="font-mono text-xs text-slatefine">
           {rememberedIds.length} / {cards.length}
         </span>
       </div>
@@ -365,7 +365,7 @@ export function FlashcardDeck({
           key={`${activeCard.id}-${faceMode}`}
           data-testid={`flashcard-${activeCard.id}`}
           data-flashcard-mode={faceMode}
-          className="edtech-card space-y-5 border border-hairline bg-paper p-5 sm:p-6"
+          className="space-y-4 rounded-xl border border-hairline border-t-2 border-t-brand bg-paper p-4 sm:p-6"
         >
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div className="flex flex-wrap items-center gap-2">

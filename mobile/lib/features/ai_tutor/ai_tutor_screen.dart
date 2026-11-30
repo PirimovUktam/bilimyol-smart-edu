@@ -517,7 +517,7 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
                                             : 4),
                                   textInputAction: TextInputAction.send,
                                   style: AppTypography.ui(
-                                    fontSize: 13.5,
+                                    fontSize: 14,
                                     color: c.ink,
                                   ),
                                   decoration: InputDecoration(
@@ -528,7 +528,7 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
                                     ),
                                     hintText: s.aiTutorInputHint,
                                     hintStyle: AppTypography.ui(
-                                      fontSize: 13.5,
+                                      fontSize: 14,
                                       color: c.slatefine,
                                     ),
                                     border: InputBorder.none,
@@ -556,8 +556,8 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
                                       : () => _sendMessage(),
                                   customBorder: const CircleBorder(),
                                   child: Container(
-                                    width: 44,
-                                    height: 44,
+                                    width: 48,
+                                    height: 48,
                                     decoration: BoxDecoration(
                                       gradient: LinearGradient(
                                         colors: _isSending

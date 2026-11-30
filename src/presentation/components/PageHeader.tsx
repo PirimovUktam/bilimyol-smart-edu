@@ -1,5 +1,4 @@
 import type { ReactNode } from 'react';
-import { Sparkles } from 'lucide-react';
 
 interface PageHeaderProps {
   title: string;
@@ -41,8 +40,7 @@ export function PageHeader({ title, description, eyebrow, highlightWord, action 
       <div className="min-w-0">
         {eyebrow && (
           <div className="mb-2.5">
-            <span className="highlight">
-              <Sparkles aria-hidden="true" className="size-3.5 shrink-0" />
+            <span className="border-l-2 border-brand pl-2 text-xs font-bold tracking-wide text-slatefine">
               {eyebrow}
             </span>
           </div>

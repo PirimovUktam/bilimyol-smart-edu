@@ -894,8 +894,18 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                           ],
                         ),
                         const SizedBox(height: 12),
+                        Text(
+                          currentQ.localizedText(lang),
+                          style: AppTypography.ui(
+                            fontSize: 18,
+                            fontWeight: FontWeight.w800,
+                            color: c.ink,
+                            height: 1.35,
+                          ),
+                        ),
                         if (currentQ.media != null &&
                             currentQ.media!.isApproved) ...[
+                          const SizedBox(height: 12),
                           LessonMediaWidget(
                             key: ValueKey(
                               'placement_media_${currentQ.id}_${currentQ.media!.id}',
@@ -906,15 +916,6 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                           ),
                           const SizedBox(height: 12),
                         ],
-                        Text(
-                          currentQ.localizedText(lang),
-                          style: AppTypography.ui(
-                            fontSize: 16,
-                            fontWeight: FontWeight.w800,
-                            color: c.ink,
-                            height: 1.35,
-                          ),
-                        ),
                         if (currentQ.audioSimText != null) ...[
                           const SizedBox(height: 12),
                           AudioSimWaveWidget(

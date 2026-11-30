@@ -92,13 +92,13 @@ class SessionPreview extends ConsumerWidget {
     final heading = sample
         ? (ru ? 'Пример плана для начинающих' : 'Boşlanğiç reja namunasi')
         : (ru ? 'Первое занятие' : 'Birinçi maşğulot');
+    final colors = Theme.of(context).colorScheme;
     return Container(
-      padding: const EdgeInsets.all(20),
+      padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
-        gradient: const LinearGradient(
-          colors: [Color(0xff343464), Color(0xff181b38)],
-        ),
-        borderRadius: BorderRadius.circular(22),
+        color: colors.surface,
+        border: Border.all(color: colors.outlineVariant),
+        borderRadius: BorderRadius.circular(16),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -106,7 +106,7 @@ class SessionPreview extends ConsumerWidget {
           Text(
             heading,
             style: Theme.of(context).textTheme.titleLarge?.copyWith(
-              color: Colors.white,
+              color: colors.onSurface,
               fontWeight: FontWeight.bold,
             ),
           ),
@@ -117,16 +117,16 @@ class SessionPreview extends ConsumerWidget {
               child: Row(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  const Icon(
+                  Icon(
                     Icons.menu_book_rounded,
                     size: 18,
-                    color: Color(0xff9fe8db),
+                    color: colors.primary,
                   ),
                   const SizedBox(width: 10),
                   Expanded(
                     child: Text(
                       title,
-                      style: const TextStyle(color: Colors.white),
+                      style: TextStyle(color: colors.onSurface),
                     ),
                   ),
                 ],
@@ -135,13 +135,13 @@ class SessionPreview extends ConsumerWidget {
           if (rows.isNotEmpty) ...[
             LinearProgressIndicator(
               value: (minutes / profile.dailyMinutes).clamp(0, 1),
-              color: const Color(0xff9fe8db),
-              backgroundColor: Colors.white24,
+              color: colors.primary,
+              backgroundColor: colors.surfaceContainerHighest,
             ),
             const SizedBox(height: 8),
             Text(
               strings.minutesOption(minutes),
-              style: const TextStyle(color: Colors.white),
+              style: TextStyle(color: colors.onSurface),
             ),
           ],
           if (waiting)
@@ -149,13 +149,13 @@ class SessionPreview extends ConsumerWidget {
           else if (retry != null)
             TextButton(
               onPressed: retry,
-              style: TextButton.styleFrom(foregroundColor: Colors.white),
+              style: TextButton.styleFrom(foregroundColor: colors.primary),
               child: Text(strings.retry),
             )
           else if (rows.isEmpty)
             Text(
               ru ? 'Новых уроков пока нет.' : 'Hozirça yangi dars yöq.',
-              style: const TextStyle(color: Colors.white),
+              style: TextStyle(color: colors.onSurface),
             ),
         ],
       ),

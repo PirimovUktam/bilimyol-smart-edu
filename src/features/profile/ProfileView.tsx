@@ -93,7 +93,7 @@ export function ProfileView({ onSignOut, onChooseSubject, onOpenLearningPlan, on
         description={t('profile.description')}
       />
 
-      <Card className="fade-up stagger-1 flex flex-wrap items-center gap-4 bg-gradient-to-r from-white via-white to-indigo-50/50" padding="md">
+      <Card className="fade-up stagger-1 flex flex-wrap items-center gap-4 border-l-4! border-l-brand!" padding="md">
         <Avatar name={name} className="size-15! text-lg! shadow-sm" />
         <div className="min-w-0 flex-1 space-y-1">
           <div className="flex flex-wrap items-center gap-2">
@@ -113,10 +113,10 @@ export function ProfileView({ onSignOut, onChooseSubject, onOpenLearningPlan, on
         >{t('profile.logout')}</Button>
       </Card>
 
-      <div className="grid gap-5 lg:grid-cols-2">
-        <Card className="fade-up stagger-2 space-y-4" padding="md">
+      <div className="grid items-start gap-x-8 rounded-2xl border border-hairline bg-paper px-4 sm:px-6 lg:grid-cols-2">
+        <section className="fade-up stagger-2 space-y-3 border-b border-hairline py-5">
           <div>
-            <span className="highlight mb-1.5">{t('profile.card')}</span>
+            <span className="mb-1 inline-flex items-center gap-1.5 text-xs font-semibold text-slatefine">{t('profile.card')}</span>
             <h2 className="heading text-lg font-extrabold">{t('profile.personal')}{' '}<span className="heading-accent">{t('profile.details')}</span>
             </h2>
           </div>
@@ -141,7 +141,7 @@ export function ProfileView({ onSignOut, onChooseSubject, onOpenLearningPlan, on
             <Feedback error={profileError} status={profileStatus} />
             <Button type="submit" isLoading={saving} leftIcon={<Save aria-hidden="true" className="size-4" />}>{t('profile.save')}</Button>
           </form>
-        </Card>
+        </section>
 
         {!isAdmin && learner && (
           <LearningPreferences
@@ -154,9 +154,9 @@ export function ProfileView({ onSignOut, onChooseSubject, onOpenLearningPlan, on
 
         {!isAdmin && <ReminderPreferences />}
 
-        <Card className="fade-up stagger-4 space-y-4" padding="md">
+        <section className="fade-up stagger-4 space-y-3 border-b border-hairline py-5">
           <div>
-            <span className="highlight mb-1.5">{t('profile.protection')}</span>
+            <span className="mb-1 inline-flex items-center gap-1.5 text-xs font-semibold text-slatefine">{t('profile.protection')}</span>
             <h2 className="heading flex items-center gap-2 text-lg font-extrabold">
               <ShieldCheck aria-hidden="true" className="size-5 text-brand" />{t('profile.account')}{' '}<span className="heading-accent">{t('profile.security')}</span>
             </h2>
@@ -176,13 +176,13 @@ export function ProfileView({ onSignOut, onChooseSubject, onOpenLearningPlan, on
             </div>
           )}
           <Feedback error={securityError} status={securityStatus} />
-        </Card>
+        </section>
 
         {onReplayTour && (
-          <Card className="fade-up stagger-4 space-y-4 lg:col-span-2" padding="md">
+          <section className="fade-up stagger-4 space-y-3 border-b border-hairline py-5 lg:col-span-2">
             <div className="flex flex-wrap items-center justify-between gap-4">
               <div className="space-y-1">
-                <span className="highlight mb-1.5">
+                <span className="mb-1 inline-flex items-center gap-1.5 text-xs font-semibold text-slatefine">
                   <Compass aria-hidden="true" className="size-3.5" />{t('tour.eyebrow')}
                 </span>
                 <h2 className="heading text-lg font-extrabold">{t('tour.replayFromProfile')}</h2>
@@ -196,7 +196,7 @@ export function ProfileView({ onSignOut, onChooseSubject, onOpenLearningPlan, on
                 {t('tour.replayFromProfile')}
               </Button>
             </div>
-          </Card>
+          </section>
         )}
       </div>
 
@@ -251,14 +251,14 @@ function LearningPreferences({ learner, course, onChooseSubject, onOpenLearningP
   };
 
   return (
-    <Card className="fade-up stagger-3 space-y-4" padding="md">
+    <section className="fade-up stagger-3 space-y-3 border-b border-hairline py-5">
       <div>
-        <span className="highlight mb-1.5">
+        <span className="mb-1 inline-flex items-center gap-1.5 text-xs font-semibold text-slatefine">
           <Sparkles aria-hidden="true" className="size-3.5" />{t('profile.customization')}</span>
         <h2 className="heading text-lg font-extrabold">{t('profile.learning')}{' '}<span className="heading-accent">{t('profile.preferences')}</span>
         </h2>
       </div>
-      <div className="flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-hairline bg-canvas/80 p-3">
+      <div className="flex flex-wrap items-center justify-between gap-2 border-y border-hairline py-2">
         <span className="inline-flex items-center gap-2 text-sm font-bold text-ink">
           <BookOpen aria-hidden="true" className="size-4 shrink-0 text-brand" />
           {course?.title ?? t('profile.noSubject')}
@@ -307,7 +307,7 @@ function LearningPreferences({ learner, course, onChooseSubject, onOpenLearningP
           <Button type="submit" isLoading={saving}>{t('profile.saveSettings')}</Button>
         </div>
       </form>
-    </Card>
+    </section>
   );
 }
 
@@ -341,9 +341,9 @@ function ReminderPreferences() {
   };
 
   return (
-    <Card className="fade-up stagger-3 space-y-3.5" padding="md">
+    <section className="fade-up stagger-3 space-y-3 border-b border-hairline py-5">
       <div>
-        <span className="highlight mb-1.5">{t('profile.notification')}</span>
+        <span className="mb-1 inline-flex items-center gap-1.5 text-xs font-semibold text-slatefine">{t('profile.notification')}</span>
         <h2 className="heading flex items-center gap-2 text-lg font-extrabold">
           <Bell aria-hidden="true" className="size-5 text-brand" />{t('profile.reminders')}</h2>
       </div>
@@ -365,7 +365,7 @@ function ReminderPreferences() {
           />{' '}{t('profile.showReminder')}</label>
       )}
       <Feedback error={error} status="" />
-    </Card>
+    </section>
   );
 }
 

@@ -17,47 +17,48 @@ export function StudyPlanPreview({ sessions, minutes, status, action, wide = fal
   const { language, t } = useTranslation();
   const titleId = useId();
   const sessionCard = (session: StudySession, index: number) => (
-    <li key={index} className={index === 0 ? 'rounded-2xl border border-teal-200/35 bg-teal-100/10 p-3.5' : 'rounded-2xl border border-white/12 bg-white/5 p-3.5'}>
-      <div className="mb-2 flex items-center justify-between gap-2 text-xs font-bold text-teal-100">
+    <li key={index} className={index === 0 ? 'border-l-2 border-brand bg-sand p-3' : 'border-l-2 border-hairline p-3'}>
+      <div className="mb-2 flex items-center justify-between gap-2 text-xs font-bold text-brand-dark">
         <span>{t('studyPlan.session', { number: index + 1 })}</span>
-        <span className="shrink-0 font-mono text-indigo-100">{t('studyPlan.duration', { minutes: session.minutes })}</span>
+        <span className="shrink-0 font-mono text-graphite">{t('studyPlan.duration', { minutes: session.minutes })}</span>
       </div>
-      <div aria-hidden="true" className="mb-3 flex h-1.5 gap-0.5 overflow-hidden rounded-full bg-white/10">
-        {session.items.map((item) => <span key={item.id} className={item.ready ? 'basis-0 rounded-full bg-teal-200' : 'basis-0 rounded-full bg-indigo-300/75'} style={{ flexGrow: item.estimatedMinutes }} />)}
+      <div aria-hidden="true" className="mb-2 flex h-1 gap-0.5 overflow-hidden rounded-full bg-sand">
+        {session.items.map((item) => <span key={item.id} className={item.ready ? 'basis-0 rounded-full bg-brand' : 'basis-0 rounded-full bg-slatefine/50'} style={{ flexGrow: item.estimatedMinutes }} />)}
         {session.minutes < minutes && <span className="basis-0" style={{ flexGrow: minutes - session.minutes }} />}
       </div>
       <ul className="grid gap-1.5">
-        {session.items.map((item) => {
+        {session.items.map((item, itemIndex) => {
           const Icon = item.ready ? icons[item.kind] : Lock;
           return (
-            <li key={item.id} className="flex items-start gap-2 text-sm leading-snug">
-              <Icon aria-hidden="true" className={item.ready ? 'mt-0.5 size-3.5 shrink-0 text-teal-200' : 'mt-0.5 size-3.5 shrink-0 text-indigo-200'} />
+            <li key={item.id} className="grid grid-cols-[auto_minmax(0,1fr)] items-start gap-x-2 gap-y-1 text-sm leading-snug [&>button]:col-start-2 [&>button]:justify-self-start">
+              <Icon aria-hidden="true" className={item.ready ? 'mt-0.5 size-3.5 shrink-0 text-brand-dark' : 'mt-0.5 size-3.5 shrink-0 text-slatefine'} />
               <span className="min-w-0 break-words">
                 {language === 'ru' ? item.titleRu ?? item.title : item.title}
                 <span className="sr-only">{` · ${t(item.ready ? `studyPlan.${item.kind}` : 'studyPlan.locked')}`}</span>
               </span>
+              {action && index === 0 && itemIndex === 0 && (
+                <Button size="sm" onClick={action.run} className="min-h-11" rightIcon={<ArrowRight aria-hidden="true" className="size-4" />}>{action.label}</Button>
+              )}
             </li>
           );
         })}
       </ul>
-      {session.minutes > minutes && <p className="mt-2 text-xs text-indigo-100">{t('studyPlan.overBudget')}</p>}
+      {session.minutes > minutes && <p className="mt-2 text-xs text-graphite">{t('studyPlan.overBudget')}</p>}
     </li>
   );
 
   return (
-    <section aria-labelledby={titleId} className="relative isolate min-w-0 overflow-hidden rounded-3xl bg-[#171a38] p-5 text-white shadow-[0_20px_50px_-30px_#322275] sm:p-7">
-      <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top_right,#454293_0%,transparent_66%),linear-gradient(145deg,#24234b,#141730)]" />
-      <div aria-hidden="true" className="pointer-events-none absolute -right-18 -top-24 -z-10 size-64 rounded-full border border-white/15 outline-1 outline-offset-18 outline-white/10" />
-      <header className="mb-5 flex flex-wrap items-start justify-between gap-3">
+    <section aria-labelledby={titleId} className="min-w-0 rounded-2xl border border-hairline bg-paper p-4 text-ink sm:p-5">
+      <header className="mb-3 flex flex-wrap items-start justify-between gap-3">
         <div>
-          <div className="mb-2 flex items-center gap-2 text-xs font-semibold tracking-wide text-indigo-200"><CalendarDays aria-hidden="true" className="size-4 text-teal-200" />{t(wide ? 'studyPlan.nextSessions' : 'studyPlan.preview')}</div>
+          <div className="mb-2 flex items-center gap-2 text-xs font-semibold tracking-wide text-slatefine"><CalendarDays aria-hidden="true" className="size-4 text-brand-dark" />{t(wide ? 'studyPlan.nextSessions' : 'studyPlan.preview')}</div>
           <h2 id={titleId} className="text-2xl font-extrabold tracking-tight sm:text-[1.7rem]">{t(sample ? 'studyPlan.sample' : 'studyPlan.title')}</h2>
         </div>
-        <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1.5 text-xs font-semibold text-indigo-50"><Clock aria-hidden="true" className="size-3.5 text-teal-200" />{t('studyPlan.dailyBudget', { minutes })}</span>
+        <span className="inline-flex items-center gap-1.5 rounded-full bg-sand px-3 py-1.5 text-xs font-semibold text-ink"><Clock aria-hidden="true" className="size-3.5 text-brand-dark" />{t('studyPlan.dailyBudget', { minutes })}</span>
       </header>
       <div aria-busy={status === 'loading'}>
         {sessions.length === 0 ? (
-          <p className="rounded-xl border border-dashed border-white/25 px-4 py-5 text-sm leading-relaxed text-indigo-100">{t(`studyPlan.${status ?? 'empty'}`)}</p>
+          <p className="rounded-xl border border-dashed border-hairline px-4 py-5 text-sm leading-relaxed text-graphite">{t(`studyPlan.${status ?? 'empty'}`)}</p>
         ) : (
           <>
             <p role="status" className="sr-only">{t('studyPlan.updated', { count: sessions.length, minutes: sessions[0].minutes })}</p>
@@ -66,7 +67,7 @@ export function StudyPlanPreview({ sessions, minutes, status, action, wide = fal
             </ol>
             {!wide && sessions.length > 1 && (
               <details className="group mt-2">
-                <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-2 rounded-xl px-3 text-sm font-semibold text-indigo-100 hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-teal-200">
+                <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-2 rounded-xl px-3 text-sm font-semibold text-graphite hover:bg-sand focus-visible:outline-2 focus-visible:outline-brand">
                   {t('studyPlan.laterSessions', { count: sessions.length - 1 })}
                   <ChevronDown aria-hidden="true" className="size-4 group-open:rotate-180" />
                 </summary>
@@ -77,9 +78,9 @@ export function StudyPlanPreview({ sessions, minutes, status, action, wide = fal
         )}
       </div>
       {sessions.some((session) => session.items.some((item) => !item.ready)) && (
-        <p className="mt-4 flex items-start gap-1.5 text-xs leading-relaxed text-indigo-100"><Lock aria-hidden="true" className="mt-0.5 size-3 shrink-0" />{t('studyPlan.afterPrerequisite')}</p>
+        <p className="mt-4 flex items-start gap-1.5 text-xs leading-relaxed text-graphite"><Lock aria-hidden="true" className="mt-0.5 size-3 shrink-0" />{t('studyPlan.afterPrerequisite')}</p>
       )}
-      {action && <Button onClick={action.run} variant="outline" className="mt-4 border-teal-200 bg-teal-100 text-[#142837] hover:border-white hover:bg-white" rightIcon={<ArrowRight aria-hidden="true" className="size-4" />}>{action.label}</Button>}
+
     </section>
   );
 }

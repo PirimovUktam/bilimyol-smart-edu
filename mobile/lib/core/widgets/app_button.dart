@@ -37,31 +37,15 @@ class AppButton extends StatelessWidget {
     Color backgroundColor;
     Color foregroundColor;
     BorderSide? borderSide;
-    Gradient? gradient;
-    List<BoxShadow>? shadows;
 
     switch (variant) {
       case AppButtonVariant.primary:
         backgroundColor = c.ctaPrimary;
         foregroundColor = Colors.white;
-        gradient = LinearGradient(
-          colors: [c.ctaPrimary, c.ctaPrimaryHover],
-          begin: Alignment.topLeft,
-          end: Alignment.bottomRight,
-        );
-        shadows = AppColors.commonBtnShadow;
         break;
       case AppButtonVariant.secondary:
         backgroundColor = AppColors.secondary;
         foregroundColor = Colors.white;
-        shadows = [
-          BoxShadow(
-            color: AppColors.secondary.withValues(alpha: 0.35),
-            blurRadius: 18,
-            spreadRadius: -4,
-            offset: const Offset(0, 8),
-          ),
-        ];
         break;
       case AppButtonVariant.outline:
         backgroundColor = c.paper;
@@ -75,15 +59,14 @@ class AppButton extends StatelessWidget {
       case AppButtonVariant.danger:
         backgroundColor = AppColors.error;
         foregroundColor = Colors.white;
-        shadows = [
-          BoxShadow(
-            color: AppColors.error.withValues(alpha: 0.32),
-            blurRadius: 16,
-            spreadRadius: -4,
-            offset: const Offset(0, 6),
-          ),
-        ];
         break;
+    }
+
+    final disabled = onPressed == null && !isLoading;
+    if (disabled) {
+      backgroundColor = c.mutedSurface;
+      foregroundColor = c.slatefine;
+      borderSide = BorderSide(color: c.hairline);
     }
 
     final double verticalPadding = size == AppButtonSize.small
@@ -118,6 +101,13 @@ class AppButton extends StatelessWidget {
             ),
           ),
           const SizedBox(width: 8),
+        ] else if (disabled) ...[
+          Icon(
+            Icons.lock_outline_rounded,
+            size: fontSize + 2,
+            color: foregroundColor,
+          ),
+          const SizedBox(width: 8),
         ] else if (leftIcon != null) ...[
           leftIcon!,
           const SizedBox(width: 8),
@@ -133,40 +123,41 @@ class AppButton extends StatelessWidget {
             ),
           ),
         ),
-        if (!isLoading && rightIcon != null) ...[
+        if (!isLoading && !disabled && rightIcon != null) ...[
           const SizedBox(width: 8),
           rightIcon!,
         ],
       ],
     );
 
-    return SizedBox(
-      width: isFullWidth ? double.infinity : null,
-      child: Material(
-        color: gradient == null ? backgroundColor : Colors.transparent,
-        borderRadius: BorderRadius.circular(14),
-        child: InkWell(
-          onTap: isLoading ? null : onPressed,
-          borderRadius: BorderRadius.circular(14),
-          child: AnimatedContainer(
-            duration: disableAnimations
-                ? Duration.zero
-                : const Duration(milliseconds: 200),
-            constraints: const BoxConstraints(minHeight: 44),
-            padding: EdgeInsets.symmetric(
-              vertical: verticalPadding,
-              horizontal: horizontalPadding,
+    final radius = BorderRadius.circular(14);
+    return Semantics(
+      button: true,
+      enabled: !isLoading && !disabled,
+      liveRegion: isLoading,
+      child: AnimatedContainer(
+        width: isFullWidth ? double.infinity : null,
+        constraints: const BoxConstraints(minHeight: 48),
+        duration: disableAnimations
+            ? Duration.zero
+            : const Duration(milliseconds: 180),
+        decoration: BoxDecoration(
+          color: backgroundColor,
+          borderRadius: radius,
+          border: borderSide == null ? null : Border.fromBorderSide(borderSide),
+        ),
+        child: Material(
+          color: Colors.transparent,
+          child: InkWell(
+            onTap: isLoading ? null : onPressed,
+            borderRadius: radius,
+            child: Padding(
+              padding: EdgeInsets.symmetric(
+                vertical: verticalPadding,
+                horizontal: horizontalPadding,
+              ),
+              child: buttonContent,
             ),
-            decoration: BoxDecoration(
-              color: gradient == null ? backgroundColor : null,
-              gradient: gradient,
-              borderRadius: BorderRadius.circular(14),
-              border: borderSide != null
-                  ? Border.all(color: borderSide.color, width: borderSide.width)
-                  : null,
-              boxShadow: onPressed == null ? null : shadows,
-            ),
-            child: buttonContent,
           ),
         ),
       ),

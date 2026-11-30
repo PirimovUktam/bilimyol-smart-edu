@@ -242,7 +242,7 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
           <div className="flex items-center gap-3">
             <BilimYolLogo size="md" />
             <span className="text-slate-400">/</span>
-            <span className="text-xs font-black uppercase tracking-wider text-path bg-path/10 border border-path/25 px-2.5 py-1 rounded-xl">
+            <span className="text-xs font-black uppercase tracking-wider text-teal-800 bg-path/10 border border-path/25 px-2.5 py-1 rounded-xl">
               Demo Showcase (/demo)
             </span>
           </div>
@@ -266,7 +266,7 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
         </div>
 
         {/* DEMO HERO HEADER */}
-        <div className="text-center max-w-3xl mx-auto space-y-4">
+        <div className="max-w-3xl space-y-3">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-brand/8 border border-brand/25 text-brand-dark text-xs font-bold">
             <Sparkles className="w-3.5 h-3.5 text-amber-500" />
             <span>Pitch Day 3.0 — 6-Talab: /demo Sahifasi</span>
@@ -323,7 +323,7 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
             </div>
 
             <div className="flex items-center gap-2">
-              <span className="px-2 py-0.5 rounded bg-path/15 text-path text-[10px] font-black border border-path/25">
+              <span className="px-2 py-0.5 rounded bg-path/15 text-teal-800 text-[10px] font-black border border-path/25">
                 1920×1080 Full HD (16:9)
               </span>
               <a
@@ -409,7 +409,7 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
                 <div className="flex items-center gap-2">
                   <button
                     onClick={handleToggleVideoPlay}
-                    className="px-4 py-2 rounded-xl bg-path hover:bg-path text-slate-950 font-black flex items-center gap-1.5 cursor-pointer shadow-md transition-all active:scale-95"
+                    className="px-4 py-2 rounded-xl bg-teal-800 hover:bg-teal-900 text-white font-black flex items-center gap-1.5 cursor-pointer shadow-md transition-all active:scale-95"
                   >
                     {isVideoPlaying ? (
                       <>
@@ -419,7 +419,7 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
                     ) : (
                       <>
                         <Play className="w-4 h-4 fill-current" />
-                        <span>▶ Videoni Qöyiş</span>
+                        <span>Videoni Qöyiş</span>
                       </>
                     )}
                   </button>
@@ -440,7 +440,7 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
                 </div>
 
                 <div className="flex items-center gap-2 text-slate-400 text-[11px]">
-                  <span className="flex items-center gap-1 text-path font-bold">
+                  <span className="flex items-center gap-1 text-teal-800 font-bold">
                     <CheckCircle2 className="w-3.5 h-3.5" />
                     H.264 & WebM HD
                   </span>
@@ -470,11 +470,11 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
                       transition={{ duration: 0.4 }}
                       className="w-full h-full p-8 flex flex-col justify-center items-center bg-gradient-to-br from-ink/70 via-slate-950 to-slate-900 text-center space-y-6"
                     >
-                      <div className="w-16 h-16 rounded-2xl bg-path/20 text-path flex items-center justify-center shadow-lg">
+                      <div className="w-16 h-16 rounded-2xl bg-path/20 text-teal-800 flex items-center justify-center shadow-lg">
                         <BookOpen className="w-8 h-8" />
                       </div>
                       <div className="space-y-2 max-w-lg">
-                        <span className="text-xs text-path font-bold uppercase tracking-wider">
+                        <span className="text-xs text-teal-800 font-bold uppercase tracking-wider">
                           1-Qadam: Fan Tanlaş
                         </span>
                         <h3 className="text-2xl sm:text-3xl font-black text-white">
@@ -496,11 +496,11 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
                       transition={{ duration: 0.4 }}
                       className="w-full h-full p-8 flex flex-col justify-center items-center bg-gradient-to-br from-ink/70 via-slate-950 to-slate-900 text-center space-y-6"
                     >
-                      <div className="w-16 h-16 rounded-2xl bg-brand/20 text-path flex items-center justify-center shadow-lg">
+                      <div className="w-16 h-16 rounded-2xl bg-brand/20 text-teal-800 flex items-center justify-center shadow-lg">
                         <Compass className="w-8 h-8" />
                       </div>
                       <div className="space-y-2 max-w-lg">
-                        <span className="text-xs text-path font-bold uppercase tracking-wider">
+                        <span className="text-xs text-teal-800 font-bold uppercase tracking-wider">
                           2-Qadam: Adaptiv Diagnostika
                         </span>
                         <h3 className="text-2xl sm:text-3xl font-black text-white">
@@ -522,11 +522,11 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
                       transition={{ duration: 0.4 }}
                       className="w-full h-full p-8 flex flex-col justify-center items-center bg-gradient-to-br from-ink/70 via-slate-950 to-slate-900 text-center space-y-6"
                     >
-                      <div className="w-16 h-16 rounded-2xl bg-brand/20 text-path flex items-center justify-center shadow-lg">
+                      <div className="w-16 h-16 rounded-2xl bg-brand/20 text-teal-800 flex items-center justify-center shadow-lg">
                         <Zap className="w-8 h-8" />
                       </div>
                       <div className="space-y-2 max-w-lg">
-                        <span className="text-xs text-path font-bold uppercase tracking-wider">
+                        <span className="text-xs text-teal-800 font-bold uppercase tracking-wider">
                           3-Qadam: Şaxsiy Ta’lim Yöli
                         </span>
                         <h3 className="text-2xl sm:text-3xl font-black text-white">
@@ -550,7 +550,7 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
                     >
                       <YolchiAIMascot size="lg" mood="explaining" />
                       <div className="space-y-2 max-w-lg">
-                        <span className="text-xs text-path font-bold uppercase tracking-wider">
+                        <span className="text-xs text-teal-800 font-bold uppercase tracking-wider">
                           4-Qadam: Interaktiv Dars
                         </span>
                         <h3 className="text-2xl sm:text-3xl font-black text-white">
@@ -572,11 +572,11 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
                       transition={{ duration: 0.4 }}
                       className="w-full h-full p-8 flex flex-col justify-center items-center bg-gradient-to-br from-mint/70 via-slate-950 to-slate-900 text-center space-y-6"
                     >
-                      <div className="w-16 h-16 rounded-2xl bg-mint/20 text-mint flex items-center justify-center shadow-lg">
+                      <div className="w-16 h-16 rounded-2xl bg-mint/20 text-emerald-800 flex items-center justify-center shadow-lg">
                         <ShieldCheck className="w-8 h-8" />
                       </div>
                       <div className="space-y-2 max-w-lg">
-                        <span className="text-xs text-mint font-bold uppercase tracking-wider">
+                        <span className="text-xs text-emerald-800 font-bold uppercase tracking-wider">
                           5-Qadam: Server-Side Scoring & Anti-Cheat
                         </span>
                         <h3 className="text-2xl sm:text-3xl font-black text-white">
@@ -598,11 +598,11 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
                       transition={{ duration: 0.4 }}
                       className="w-full h-full p-8 flex flex-col justify-center items-center bg-gradient-to-br from-ink/70 via-slate-950 to-slate-900 text-center space-y-6"
                     >
-                      <div className="w-16 h-16 rounded-2xl bg-brand/20 text-path flex items-center justify-center shadow-lg">
+                      <div className="w-16 h-16 rounded-2xl bg-brand/20 text-teal-800 flex items-center justify-center shadow-lg">
                         <Bot className="w-8 h-8" />
                       </div>
                       <div className="space-y-2 max-w-lg">
-                        <span className="text-xs text-path font-bold uppercase tracking-wider">
+                        <span className="text-xs text-teal-800 font-bold uppercase tracking-wider">
                           6-Qadam: Yölçi AI Mentori
                         </span>
                         <h3 className="text-2xl sm:text-3xl font-black text-white">
@@ -650,11 +650,11 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
                       transition={{ duration: 0.4 }}
                       className="w-full h-full p-8 flex flex-col justify-center items-center bg-gradient-to-br from-ink/70 via-slate-950 to-slate-900 text-center space-y-6"
                     >
-                      <div className="w-16 h-16 rounded-2xl bg-brand/20 text-path flex items-center justify-center shadow-lg">
+                      <div className="w-16 h-16 rounded-2xl bg-brand/20 text-teal-800 flex items-center justify-center shadow-lg">
                         <Zap className="w-8 h-8" />
                       </div>
                       <div className="space-y-2 max-w-lg">
-                        <span className="text-xs text-path font-bold uppercase tracking-wider">
+                        <span className="text-xs text-teal-800 font-bold uppercase tracking-wider">
                           4-Qadam: Könikmalar Xaritasi
                         </span>
                         <h3 className="text-2xl sm:text-3xl font-black text-white">
@@ -676,11 +676,11 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
                       transition={{ duration: 0.4 }}
                       className="w-full h-full p-8 flex flex-col justify-center items-center bg-gradient-to-br from-mint/70 via-slate-950 to-slate-900 text-center space-y-6"
                     >
-                      <div className="w-16 h-16 rounded-2xl bg-mint/20 text-mint flex items-center justify-center shadow-lg">
+                      <div className="w-16 h-16 rounded-2xl bg-mint/20 text-emerald-800 flex items-center justify-center shadow-lg">
                         <TrendingUp className="w-8 h-8" />
                       </div>
                       <div className="space-y-2 max-w-lg">
-                        <span className="text-xs text-mint font-bold uppercase tracking-wider">
+                        <span className="text-xs text-emerald-800 font-bold uppercase tracking-wider">
                           10-Qadam: Öquvçi Daşboardi
                         </span>
                         <h3 className="text-2xl sm:text-3xl font-black text-white">
@@ -702,11 +702,11 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
                       transition={{ duration: 0.4 }}
                       className="w-full h-full p-8 flex flex-col justify-center items-center bg-gradient-to-br from-ink/70 via-slate-950 to-slate-900 text-center space-y-6"
                     >
-                      <div className="w-16 h-16 rounded-2xl bg-path/20 text-path flex items-center justify-center shadow-lg">
+                      <div className="w-16 h-16 rounded-2xl bg-path/20 text-teal-800 flex items-center justify-center shadow-lg">
                         <Sparkles className="w-8 h-8 text-amber-300" />
                       </div>
                       <div className="space-y-2 max-w-lg">
-                        <span className="text-xs text-path font-bold uppercase tracking-wider">
+                        <span className="text-xs text-teal-800 font-bold uppercase tracking-wider">
                           11-Qadam: Xulosa
                         </span>
                         <h3 className="text-2xl sm:text-3xl font-black text-white">
@@ -721,7 +721,7 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
                 </AnimatePresence>
 
                 {/* Floating Chapter Badge */}
-                <div className="absolute top-4 right-4 px-3 py-1 rounded-full bg-black/60 border border-white/10 text-path text-[11px] font-bold">
+                <div className="absolute top-4 right-4 px-3 py-1 rounded-full bg-black/60 border border-white/10 text-teal-800 text-[11px] font-bold">
                   {currentChapter.highlightBadge}
                 </div>
               </div>
@@ -808,16 +808,18 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
                 onClick={() => handleJumpToChapter(idx)}
                 className={`p-3 rounded-2xl text-left border transition-all cursor-pointer flex flex-col justify-between ${
                   activeChapterIndex === idx
-                    ? 'bg-path/10 border-path shadow-sm text-path'
+                    ? 'bg-path/10 border-path shadow-sm text-teal-800'
                     : 'bg-white border-slate-200 hover:bg-slate-50 text-slate-700 shadow-sm'
                 }`}
               >
                 <div>
-                  <span className="text-[10px] text-path font-bold block">{ch.timestamp}</span>
+                  <span className="text-[10px] text-teal-800 font-bold block">{ch.timestamp}</span>
                   <h4 className="text-xs font-bold text-slate-900 mt-1 leading-tight">{ch.title}</h4>
                 </div>
-                <span className="text-[10px] text-slate-500 mt-2 block font-medium">
-                  {activeChapterIndex === idx ? '▶ Faol' : 'Köriş →'}
+                <span className="text-xs text-slate-600 mt-2 flex items-center gap-1 font-medium">
+                  {activeChapterIndex === idx ? <>
+                    <Play aria-hidden="true" className="size-3 fill-current" /> Faol
+                  </> : 'Köriş →'}
                 </span>
               </button>
             ))}
@@ -825,9 +827,9 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
         </div>
 
         {/* 6.2. DEMO-VIDEONING BATAFSIL TAVSIFI */}
-        <section className="p-8 sm:p-10 rounded-3xl bg-white border border-slate-200 shadow-sm space-y-6">
+        <section className="p-5 sm:p-8 rounded-xl bg-white border border-slate-200 space-y-6">
           <div className="border-b border-slate-200 pb-4">
-            <span className="text-path bg-path/10 border border-path/25 px-3 py-1 rounded-full text-xs font-black tracking-widest uppercase">
+            <span className="text-teal-800 bg-path/10 border border-path/25 px-3 py-1 rounded-full text-xs font-black tracking-widest uppercase">
               6.2-TALAB: TAVSIF
             </span>
             <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">
@@ -842,8 +844,8 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2">
               <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
-                <h3 className="font-bold text-path flex items-center gap-2">
-                  <Compass className="w-4 h-4 text-path" /> 1. Adaptiv Böşliqni Aniqlaş (00:00 - 00:55)
+                <h3 className="font-bold text-teal-800 flex items-center gap-2">
+                  <Compass className="w-4 h-4 text-teal-800" /> 1. Adaptiv Böşliqni Aniqlaş (00:00 - 00:55)
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
                   Öquvçi fanni tanlaydi (Matematika yoki Ingliz tili). 8 ta adaptiv savoldan iborat placement test öquvçining xatolarini örganib, uning qaysi formulalarda oqsayotganini (masalan, Funksiyalar 38%) aniq bilim xaritasiga tuşiradi.
@@ -860,8 +862,8 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
               </div>
 
               <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
-                <h3 className="font-bold text-mint flex items-center gap-2">
-                  <ShieldCheck className="w-4 h-4 text-mint" /> 3. Server-Side Scoring & Anti-Cheat (01:55 - 02:25)
+                <h3 className="font-bold text-emerald-800 flex items-center gap-2">
+                  <ShieldCheck className="w-4 h-4 text-emerald-800" /> 3. Server-Side Scoring & Anti-Cheat (01:55 - 02:25)
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
                   Öquvçi brauzer konsoli orqali javoblarni köra olmaydi yoki XP ni soxtalaştira olmaydi. PostgreSQL RPC funksiyasi serverda javobni xolis tekşirib, xavfsiz ball beradi.
@@ -881,7 +883,7 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
         </section>
 
         {/* 6.3. IŞLAYOTGAN PROTOTIP HAVOLALARI */}
-        <section className="p-8 sm:p-12 rounded-3xl bg-gradient-to-r from-path via-brand to-brand text-white shadow-xl text-center space-y-6">
+        <section className="p-6 sm:p-10 rounded-xl bg-[#29263d] text-white text-center space-y-6">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/20 text-white text-xs font-black backdrop-blur-md">
             <CheckCircle2 className="w-3.5 h-3.5" />
             6.3-TALAB: IŞLAYOTGAN PROTOTIP HAVOLASI
@@ -891,7 +893,7 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
             Hozirning Özida Jonli Prototipni Sinab Köring
           </h2>
 
-          <p className="text-path text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
+          <p className="text-teal-800 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
             Hakamlar va investorlar töğridan-töğri brauzerda yoki mobil ilova orqali real ta’lim jarayonini öz közlari bilan sinab körişlari mumkin:
           </p>
 
@@ -912,7 +914,7 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
               onClick={onNavigateDashboard}
               className="bg-white/10 hover:bg-white/20 border border-white/30 text-white font-bold px-8 py-3.5 rounded-2xl flex items-center gap-3 cursor-pointer text-sm backdrop-blur-md"
             >
-              <TrendingUp className="w-4 h-4 text-mint" />
+              <TrendingUp className="w-4 h-4 text-emerald-800" />
               2. Öquvçi Daşboardini Köriş (/dashboard)
             </Button>
 
@@ -922,7 +924,7 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
               onClick={onNavigateAiTutor}
               className="bg-white/10 hover:bg-white/20 border border-white/30 text-white font-bold px-8 py-3.5 rounded-2xl flex items-center gap-3 cursor-pointer text-sm backdrop-blur-md"
             >
-              <Bot className="w-4 h-4 text-path" />
+              <Bot className="w-4 h-4 text-teal-800" />
               3. Yölçi AI Çatini Sinaş (/ai-tutor)
             </Button>
 

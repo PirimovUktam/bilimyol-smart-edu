@@ -144,24 +144,6 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
         className="fixed top-0 left-0 right-0 h-1 bg-gradient-to-r from-path via-brand via-brand to-mint origin-left z-50 shadow-[0_0_16px_rgba(13,154,214,0.9)]"
       />
 
-      {/* 0. DYNAMIC COSMIC BACKGROUND (Aurora Nebulas & Tech Grid) */}
-      <div className="fixed inset-0 pointer-events-none overflow-hidden z-0">
-        {/* Subtle Tech Dot Grid */}
-        <div
-          className="absolute inset-0 opacity-[0.14]"
-          style={{
-            backgroundImage: 'radial-gradient(rgba(255, 255, 255, 0.25) 1px, transparent 1px)',
-            backgroundSize: '32px 32px',
-          }}
-        />
-
-        {/* Floating Animated Ambient Glow Auroras */}
-        <div className="absolute -top-32 left-1/4 w-[600px] h-[600px] bg-path/12 rounded-full blur-[160px] animate-pulse" />
-        <div className="absolute top-1/3 -right-40 w-[650px] h-[650px] bg-brand/15 rounded-full blur-[180px]" />
-        <div className="absolute top-2/3 -left-40 w-[550px] h-[550px] bg-mint/10 rounded-full blur-[170px]" />
-        <div className="absolute -bottom-20 right-1/4 w-[600px] h-[600px] bg-brand/12 rounded-full blur-[180px]" />
-      </div>
-
       <div className="relative z-10">
         {/* 1. TOP PITCH DAY 3.0 ANNOUNCEMENT BANNER */}
         <div className="bg-gradient-to-r from-ink via-slate-950 to-ink border-b border-white/10 py-2 px-4 text-center text-white backdrop-blur-md">
@@ -256,31 +238,31 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
         </div>
 
         {/* 3. HERO SECTION */}
-        <section className="pt-16 pb-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto text-center relative">
+        <section className="py-10 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto relative">
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
-            className="space-y-6 max-w-4xl mx-auto"
+            className="space-y-6 max-w-4xl"
           >
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-path/70 border border-path/40 text-path text-xs font-bold shadow-[0_0_20px_rgba(13,154,214,0.25)] backdrop-blur-md">
-              <Sparkles className="w-3.5 h-3.5 text-path animate-spin" style={{ animationDuration: '6s' }} />
+            <div className="inline-flex items-center gap-2 border-l-2 border-indigo-300 pl-3 text-indigo-100 text-sm font-semibold">
+              <Sparkles className="w-3.5 h-3.5 text-indigo-200" style={{ animationDuration: '6s' }} />
               <span>Özbekiston EdTech Bozorida 1-Raqamli AI Ta’lim Ekotizimi</span>
             </div>
 
             <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight leading-[1.08] text-white">
               BilimYöl Smart Edu
-              <span className="block mt-2 text-2xl sm:text-4xl lg:text-5xl font-extrabold bg-gradient-to-r from-path via-path to-mint bg-clip-text text-transparent">
+              <span className="block mt-2 text-2xl sm:text-4xl lg:text-5xl font-extrabold text-indigo-200">
                 Darslik emas — Şaxsiy Ta’lim Yöli
               </span>
             </h1>
 
-            <p className="text-base sm:text-xl text-slate-300 font-normal max-w-3xl mx-auto leading-relaxed">
+            <p className="text-base sm:text-xl text-slate-300 font-normal max-w-3xl leading-relaxed">
               Har bir öquvçi uçun <strong className="text-path font-bold">individual sun’iy intellekt repetitori</strong>, bilim böşliqlarini aniqlaydigan adaptiv diagnostika va avtomatik tuziluvçi darslar oqimi.
             </p>
 
             {/* CTAs */}
-            <div className="flex flex-wrap items-center justify-center gap-4 pt-4">
+            <div className="flex flex-wrap items-center gap-4 pt-4">
               <button
                 onClick={() => {
                   triggerCelebration();
@@ -366,7 +348,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
         </section>
 
         {/* 4. SECTION 1: MUAMMO (SLIDE 01) → YANGILIK & YEÇIM (SLIDE 02) */}
-        <section id="problem-solution" className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto relative">
+        <section id="problem-solution" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto relative">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -551,7 +533,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
         </section>
 
         {/* 5. SECTION 2: JAMOA (AXION TEAM — 3 ASOSIY USTUN) */}
-        <section id="team-section" className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10 relative">
+        <section id="team-section" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10 relative">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -774,7 +756,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
         </section>
 
         {/* 6. SECTION 3: BIZNING USTUNLIGIMIZ & EXPLAINABLE AI (6 INPUTS) */}
-        <section id="why-us-section" className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10 relative">
+        <section id="why-us-section" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10 relative">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -877,7 +859,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
         </section>
 
         {/* 7. SECTION 4: MILESTONES — MAQSADLAR VA KPI (SLIDE 06) */}
-        <section id="milestones-section" className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10 relative">
+        <section id="milestones-section" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10 relative">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -1305,7 +1287,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
         </section>
 
         {/* 8. SECTION 5: MONETIZATSIYA VA UNIT ECONOMICS (SLIDE 03 ASOSIDA) */}
-        <section id="monetization-section" className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10 relative">
+        <section id="monetization-section" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10 relative">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -1412,7 +1394,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
         </section>
 
         {/* 9. SECTION 6: TEXNOLOGIK ARXITEKTURA & INTERAKTIV KOD KONSOLE */}
-        <section id="tech-architecture" className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10 relative">
+        <section id="tech-architecture" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10 relative">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -1575,7 +1557,7 @@ SELECT public.submit_answer_attempt(
         </section>
 
         {/* 10. SECTION 7: INTERAKTIV AI-CHATBOT (SAVOL-JAVOB EMULATORI) */}
-        <section id="ai-chatbot" className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10 relative">
+        <section id="ai-chatbot" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10 relative">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -1687,7 +1669,7 @@ SELECT public.submit_answer_attempt(
         </section>
 
         {/* 11. SECTION 8: /DEMO VIDEO CALLOUT & CTA */}
-        <section id="demo-cta" className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10 relative">
+        <section id="demo-cta" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10 relative">
           <motion.div
             whileHover={{ scale: 1.01 }}
             className="p-8 sm:p-14 rounded-3xl bg-gradient-to-r from-path/70 via-ink/70 to-ink/70 border-2 border-path/40 shadow-[0_0_80px_rgba(13,154,214,0.25)] text-center max-w-4xl mx-auto space-y-6 text-white backdrop-blur-2xl relative overflow-hidden"
@@ -1707,7 +1689,7 @@ SELECT public.submit_answer_attempt(
               Hakamlar va investorlar uçun platformaning töliq 1–5 daqiqalik dars jarayoni, diagnostikasi va işlaş mexanizmi aks etgan maxsus <strong>/demo</strong> sahifasi tayyorlandi.
             </p>
 
-            <div className="flex flex-wrap items-center justify-center gap-4 pt-4">
+            <div className="flex flex-wrap items-center gap-4 pt-4">
               <button
                 onClick={() => {
                   triggerCelebration();
