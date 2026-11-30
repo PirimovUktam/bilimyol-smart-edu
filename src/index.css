@@ -39,7 +39,7 @@
 
   /* --- Radii ------------------------------------------------------------ */
   --radius-chip: 0.625rem;
-  --radius-control: 0.875rem;
+  --radius-control: 0.625rem;
   --radius-card: 1.25rem;
   --radius-panel: 1.5rem;
 
@@ -129,70 +129,26 @@
   letter-spacing: -0.025em;
 }
 
-.heading-accent {
-  color: #22D3EE;
-  background: linear-gradient(135deg, #22D3EE 0%, #A855F7 52%, #EC4899 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-.heading-emerald {
-  color: #34D399;
-  background: linear-gradient(135deg, #34D399 0%, #22D3EE 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
+.heading-accent { color: var(--color-brand-dark); }
+.heading-emerald { color: var(--color-path); }
 .commonBtn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.5rem;
-  background-color: #5B21B6;
-  background-image: linear-gradient(135deg, #4338CA 0%, #6D28D9 52%, #9333EA 100%);
-  color: #FFFFFF;
+  gap: .5rem;
+  background: #4539a1;
+  color: white;
   border-radius: var(--radius-control);
   font-weight: 700;
-  box-shadow: 0 10px 24px -4px rgba(236, 72, 153, 0.42), 0 0 16px -4px rgba(139, 92, 246, 0.45);
-  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s ease, filter 0.2s ease;
   cursor: pointer;
 }
-
-.commonBtn:hover:not(:disabled) {
-  transform: translateY(-2px);
-  box-shadow: 0 14px 30px -4px rgba(236, 72, 153, 0.55), 0 0 22px -2px rgba(168, 85, 247, 0.55);
-  filter: brightness(1.06);
+.commonBtn:hover:not(:disabled) { background: #362c82; }
+.edtech-card, .edtech-card-hover {
+  border: 1px solid var(--color-hairline);
+  border-radius: 1rem;
+  background: var(--color-paper);
 }
-
-.commonBtn:active:not(:disabled) {
-  transform: translateY(0) scale(0.98);
-}
-
-.edtech-card {
-  background: linear-gradient(145deg, rgba(25, 30, 78, 0.88) 0%, rgba(16, 20, 56, 0.94) 100%);
-  border: 1px solid rgba(139, 92, 246, 0.28);
-  border-radius: 22px;
-  box-shadow: 0 18px 40px -10px rgba(4, 6, 22, 0.72), inset 0 1px 0 rgba(255, 255, 255, 0.08);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s ease, border-color 0.25s ease;
-}
-
-.edtech-card-hover {
-  background: linear-gradient(145deg, rgba(25, 30, 78, 0.88) 0%, rgba(16, 20, 56, 0.94) 100%);
-  border: 1px solid rgba(139, 92, 246, 0.28);
-  border-radius: 22px;
-  box-shadow: 0 18px 40px -10px rgba(4, 6, 22, 0.72), inset 0 1px 0 rgba(255, 255, 255, 0.08);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s ease, border-color 0.25s ease;
-}
-
-.edtech-card-hover:hover:not(:disabled) {
-  transform: translateY(-6px);
-  border-color: rgba(168, 85, 247, 0.6);
-  box-shadow: 0 22px 48px -10px rgba(124, 58, 237, 0.34), 0 0 24px -6px rgba(34, 211, 238, 0.2);
-}
+.edtech-card-hover:hover:not(:disabled) { border-color: var(--color-brand); }
 
 .font-mono-num {
   font-family: var(--font-mono);
@@ -329,24 +285,15 @@
 
 .workspace-shell {
   min-height: 100dvh;
-  background-color: #090C22;
-  background-image:
-    radial-gradient(45rem 32rem at 18% 8%, rgba(124, 58, 237, 0.22) 0%, transparent 65%),
-    radial-gradient(42rem 30rem at 88% 14%, rgba(6, 182, 212, 0.14) 0%, transparent 62%),
-    radial-gradient(48rem 34rem at 78% 72%, rgba(236, 72, 153, 0.15) 0%, transparent 65%),
-    linear-gradient(180deg, #090C22 0%, #0D1130 50%, #090C22 100%);
-  color: #F8FAFC;
+  background: var(--color-canvas);
+  color: var(--color-ink);
 }
 .workspace-content { min-width: 0; }
 .workspace-content main { min-height: 70dvh; }
 
 .welcome-path {
-  background:
-    radial-gradient(circle at 92% 12%, rgba(34, 211, 238, 0.32) 0%, transparent 55%),
-    radial-gradient(circle at 12% 88%, rgba(236, 72, 153, 0.26) 0%, transparent 52%),
-    linear-gradient(135deg, #131845 0%, #241963 52%, #4C1D95 100%);
-  border: 1px solid rgba(168, 85, 247, 0.36);
-  box-shadow: 0 24px 60px -16px rgba(124, 58, 237, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  background: #283c38;
+  color: white;
 }
 
 .learning-timeline { display: grid; gap: 0.875rem; }
@@ -427,13 +374,7 @@
 }
 
 .workspace-shell[data-view="dashboard"] {
-  background-color: #090C22;
-  background-image:
-    radial-gradient(45rem 32rem at 18% 8%, rgba(124, 58, 237, 0.22) 0%, transparent 65%),
-    radial-gradient(42rem 30rem at 88% 14%, rgba(6, 182, 212, 0.14) 0%, transparent 62%),
-    radial-gradient(48rem 34rem at 78% 72%, rgba(236, 72, 153, 0.15) 0%, transparent 65%),
-    linear-gradient(180deg, #090C22 0%, #0D1130 50%, #090C22 100%);
-  color: #F8FAFC;
+  background: var(--color-canvas);
 }
 
 .workspace-shell[data-view="dashboard"] footer {
@@ -524,54 +465,33 @@
   bottom: 22%;
   width: 4px;
   border-radius: 999px;
-  background: linear-gradient(180deg, #22D3EE 0%, #A855F7 50%, #EC4899 100%);
-  box-shadow: 0 0 12px #A855F7;
+  background: var(--color-brand);
 }
 
 .cosmos-card {
   position: relative;
-  background: linear-gradient(145deg, rgba(25, 30, 78, 0.86) 0%, rgba(16, 20, 56, 0.92) 100%);
-  border: 1px solid rgba(139, 92, 246, 0.26);
-  border-radius: 22px;
-  box-shadow:
-    0 18px 40px -10px rgba(4, 6, 22, 0.72),
-    inset 0 1px 0 rgba(255, 255, 255, 0.09);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease, box-shadow 0.25s ease;
+  border: 1px solid var(--color-hairline);
+  border-radius: 1rem;
+  background: var(--color-paper);
 }
 
 .cosmos-card-hover:hover {
-  transform: translateY(-4px);
-  border-color: rgba(168, 85, 247, 0.55);
-  box-shadow:
-    0 22px 48px -10px rgba(124, 58, 237, 0.32),
-    0 0 24px -6px rgba(34, 211, 238, 0.18),
-    inset 0 1px 0 rgba(255, 255, 255, 0.15);
+  border-color: var(--color-brand);
 }
 
 .cosmos-cta-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.625rem;
-  background: linear-gradient(95deg, #FF9447 0%, #EC4899 52%, #8B5CF6 100%);
-  color: #FFFFFF;
-  border-radius: 999px;
-  font-weight: 800;
-  box-shadow:
-    0 12px 28px -4px rgba(236, 72, 153, 0.5),
-    0 0 18px -2px rgba(139, 92, 246, 0.45),
-    inset 0 1px 0 rgba(255, 255, 255, 0.35);
-  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s ease, filter 0.2s ease;
+  gap: .625rem;
+  background: #4539a1;
+  color: white;
+  border-radius: var(--radius-control);
+  font-weight: 700;
   cursor: pointer;
 }
 .cosmos-cta-btn:hover:not(:disabled) {
-  transform: translateY(-2px) scale(1.01);
-  box-shadow:
-    0 16px 34px -4px rgba(236, 72, 153, 0.65),
-    0 0 24px 0 rgba(168, 85, 247, 0.55);
-  filter: brightness(1.06);
+  background: #362c82;
 }
 .cosmos-cta-btn:active:not(:disabled) {
   transform: translateY(0) scale(0.98);

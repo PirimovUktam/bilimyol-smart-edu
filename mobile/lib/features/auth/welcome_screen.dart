@@ -442,8 +442,6 @@ class _TourSlideView extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 14),
-          spec.visualBuilder(context),
-          const SizedBox(height: 20),
           Text(
             spec.title,
             style: AppTypography.ui(
@@ -464,6 +462,8 @@ class _TourSlideView extends StatelessWidget {
               height: 1.48,
             ),
           ),
+          const SizedBox(height: 20),
+          spec.visualBuilder(context),
         ],
       ),
     );
@@ -631,16 +631,6 @@ class _InteractiveLessonStage extends StatelessWidget {
             ],
           ),
           const SizedBox(height: 10),
-          SizedBox(
-            height: 124,
-            width: double.infinity,
-            child: _TourAssetFrame(
-              assetPath: 'assets/tour/tour_2_lesson.png',
-              stage: 1,
-              c: c,
-            ),
-          ),
-          const SizedBox(height: 12),
           Text(
             s.tourSlide2InteractiveHint,
             style: AppTypography.ui(
@@ -768,6 +758,17 @@ class _InteractiveLessonStage extends StatelessWidget {
               ),
             ],
           ],
+          const SizedBox(height: 12),
+          SizedBox(
+            height: 124,
+            width: double.infinity,
+            child: _TourAssetFrame(
+              assetPath: 'assets/tour/tour_2_lesson.png',
+              stage: 1,
+              c: c,
+            ),
+          ),
+          const SizedBox(height: 12),
         ],
       ),
     );

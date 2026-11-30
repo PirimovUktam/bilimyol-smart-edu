@@ -759,7 +759,6 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
             title: isRu
                 ? 'Темы и освоение'
                 : 'Mavzular va özlaştiriş',
-            highlightWord: isRu ? 'освоение' : 'özlaştiriş',
           ),
         ),
         const SizedBox(height: 12),
@@ -1061,7 +1060,6 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
                   pillText: s.skillsAnalysisPill,
                   title:
                       '${s.skillsAnalysisTitle} ${s.skillsAnalysisHighlight}',
-                  highlightWord: s.skillsAnalysisHighlight,
                 ),
               ),
               const SizedBox(height: 12),

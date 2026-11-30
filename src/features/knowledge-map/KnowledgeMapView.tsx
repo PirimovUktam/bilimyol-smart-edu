@@ -197,7 +197,7 @@ export function KnowledgeMapView({ onProceedToRoadmap, onStartPlacement, onChoos
           ) : <SectionState kind="loading" title={t('path.loading')} />}
 
           {entries.length ? (
-            <ol className="grid gap-5 lg:grid-cols-2">
+            <ol className="learning-timeline">
               {entries.map((skill, index) => {
                 const { node, score } = skill;
                 const isCompleted = node?.status === 'completed';
@@ -210,8 +210,9 @@ export function KnowledgeMapView({ onProceedToRoadmap, onStartPlacement, onChoos
                   }) ?? [];
 
                 return (
-                  <li key={skill.id} style={{ animationDelay: `${index * 80}ms` }} className="fade-up">
-                    <Card padding="md" className="edtech-card-hover flex h-full flex-col justify-between gap-4">
+                  <li key={skill.id} aria-current={node && node.id === path?.activeNodeId ? 'step' : undefined}>
+                    <span aria-hidden="true" className={'timeline-marker ' + (node && node.id === path?.activeNodeId ? 'timeline-current' : '')}><Icon className="size-4" /></span>
+                    <Card padding="md" className="flex min-w-0 flex-col gap-2">
                       {/* (a) Top: Icon & Status Badge */}
                       <div className="flex items-center justify-between gap-3">
                         <span
@@ -262,7 +263,7 @@ export function KnowledgeMapView({ onProceedToRoadmap, onStartPlacement, onChoos
                             return <Badge variant={variant} size="sm">{gapLabel}</Badge>;
                           })()}
                         </div>
-                        <p className="line-clamp-2 text-sm text-slatefine">{skill.description}</p>
+                        <p className="text-sm text-slatefine">{skill.description}</p>
                         <div className="space-y-1.5 pt-2">
                           {mathPilot && node?.mastery && !isLocked && (
                             <p className="text-xs font-semibold text-slatefine">
@@ -286,7 +287,7 @@ export function KnowledgeMapView({ onProceedToRoadmap, onStartPlacement, onChoos
                       </div>
 
                       {/* (c) Bottom: Meta Footer */}
-                      <div className="mt-auto flex flex-wrap items-center justify-between gap-2 border-t border-slate-100 pt-3 text-xs font-bold text-slatefine">
+                      <div className="mt-auto flex flex-wrap items-center justify-between gap-2 border-t border-hairline pt-3 text-xs font-bold text-slatefine">
                         <span>
                           {prerequisites.length > 0
                             ? t('path.related') + prerequisites.join(', ')

@@ -296,7 +296,6 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
                         child: EdTechSectionHeader(
                           pillText: s.progressPill,
                           title: s.progressSectionFull,
-                          highlightWord: s.progressSectionHighlight,
                         ),
                       ),
                       const SizedBox(height: 16),
@@ -657,7 +656,8 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
                       Container(
                         padding: const EdgeInsets.all(18),
                         decoration: BoxDecoration(
-                          gradient: c.heroGradient,
+                          color: c.paper,
+                          border: Border.all(color: c.hairline),
                           borderRadius: BorderRadius.circular(22),
                         ),
                         child: Row(
@@ -678,7 +678,7 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
                                     style: AppTypography.ui(
                                       fontSize: 15.5,
                                       fontWeight: FontWeight.w800,
-                                      color: Colors.white,
+                                      color: c.ink,
                                     ),
                                   ),
                                   const SizedBox(height: 4),
@@ -691,9 +691,7 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
                                         : s.progressBannerBodyIdle,
                                     style: AppTypography.ui(
                                       fontSize: 12.5,
-                                      color: Colors.white.withValues(
-                                        alpha: 0.9,
-                                      ),
+                                      color: c.graphite,
                                       height: 1.35,
                                     ),
                                   ),

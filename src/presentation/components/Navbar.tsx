@@ -13,7 +13,8 @@ import {
   Settings,
   Shield,
   Sparkles,
-  Trophy,
+  Map,
+  MessageCircle,
 } from 'lucide-react';
 import { useCourseStore } from '@/app/store/useCourseStore';
 import { useAuth } from '@/core/context/AuthContext';
@@ -30,15 +31,15 @@ const studyLinks = [
   { id: 'dashboard', label: 'common.home', icon: House },
   { id: 'course-selection', label: 'common.courses', icon: Layers },
   { id: 'roadmap', label: 'common.path', icon: Route },
-  { id: 'ai-tutor', label: 'common.tutor', icon: Sparkles },
+  { id: 'ai-tutor', label: 'common.tutor', icon: MessageCircle },
   { id: 'progress', label: 'common.progress', icon: ChartNoAxesCombined },
-  { id: 'knowledge-map', label: 'common.map', icon: Trophy },
+  { id: 'knowledge-map', label: 'common.map', icon: Map },
 ] as const;
 
 const mobileLinks = [
   { id: 'dashboard', label: 'common.home', icon: House },
   { id: 'roadmap', label: 'common.path', icon: Route },
-  { id: 'ai-tutor', label: 'common.tutor', icon: Sparkles },
+  { id: 'ai-tutor', label: 'common.tutor', icon: MessageCircle },
   { id: 'progress', label: 'common.progress', icon: ChartNoAxesCombined },
   { id: 'profile', label: 'common.profile', icon: Settings },
 ] as const;
@@ -81,7 +82,7 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
           : 'mt-4 flex min-h-11 w-full cursor-pointer items-center gap-2.5 rounded-2xl border border-hairline bg-paper px-3.5 text-left text-xs font-bold text-slatefine transition-all hover:border-hairline hover:bg-paper'
       }
     >
-      <span className="grid size-7 shrink-0 place-items-center rounded-lg bg-gradient-to-br from-[#8B5CF6] to-[#06B6D4] text-white shadow-xs">
+      <span className="grid size-7 shrink-0 place-items-center rounded-lg bg-[#4438a2] text-white shadow-xs">
         <BookOpen aria-hidden="true" className="size-3.5" />
       </span>
       <span className="max-w-32 truncate">{course?.title ?? t('common.chooseCourse')}</span>
@@ -125,31 +126,27 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
 
         <div className="mt-auto space-y-3 pt-5">
           {!isAdmin && (
-            <div className="relative overflow-hidden rounded-3xl border border-purple-400/30 bg-gradient-to-b from-[#231B59]/90 via-[#1A1545]/95 to-[#141138] p-4 shadow-[0_14px_34px_-8px_rgba(124,58,237,0.35)]">
-              <div
-                aria-hidden="true"
-                className="pointer-events-none absolute -top-8 -right-8 size-24 rounded-full bg-purple-500/25 blur-2xl"
-              />
+            <div className="border-t border-hairline px-2 pt-4">
               <div className="flex items-center justify-between gap-2">
-                <span className="inline-flex size-9 items-center justify-center rounded-xl bg-amber-400/15 text-amber-300 shadow-inner">
+                <span className="inline-flex size-9 items-center justify-center rounded-lg bg-sand text-graphite">
                   <Crown aria-hidden="true" className="size-5" />
                 </span>
-                <span className="inline-flex items-center gap-1 rounded-full border border-amber-400/35 bg-amber-400/15 px-2.5 py-0.5 text-[10px] font-extrabold text-amber-200">
+                <span className="inline-flex items-center gap-1 rounded-full border border-hairline bg-paper px-2.5 py-0.5 text-[10px] font-extrabold text-slatefine">
                   <Clock aria-hidden="true" className="size-3" />{t('dashboard.soon')}</span>
               </div>
-              <h3 className="mt-2.5 font-display text-base font-extrabold text-white">{t('dashboard.premium')}</h3>
-              <p className="mt-1 text-xs leading-relaxed text-indigo-200/80">{t('dashboard.premiumDescription')}</p>
+              <h3 className="mt-2.5 font-display text-base font-bold text-ink">{t('dashboard.premium')}</h3>
+              <p className="mt-1 text-xs leading-relaxed text-slatefine">{t('dashboard.premiumDescription')}</p>
               <button
                 type="button"
                 onClick={() => setPremiumSoonOpen(true)}
-                className="cosmos-cta-btn mt-3.5 w-full py-2.5 px-3.5 text-xs"
+                className="mt-3 inline-flex min-h-11 w-full items-center justify-between rounded-lg border border-hairline px-3 text-sm font-bold text-brand-dark hover:bg-sand"
               >{t('dashboard.subscribe')}<ArrowRight aria-hidden="true" className="size-3.5" />
               </button>
               {premiumSoonOpen && (
                 <p
                   role="status"
                   aria-live="polite"
-                  className="fade-up mt-2.5 flex items-center justify-center gap-1.5 rounded-xl border border-cyan-400/35 bg-cyan-500/15 px-3 py-2 text-center text-[11px] font-bold text-cyan-200"
+                  className="fade-up mt-2.5 flex items-center justify-center gap-1.5 rounded-xl border border-cyan-400/35 bg-cyan-500/15 px-3 py-2 text-center text-xs font-bold text-ink"
                 >
                   <Sparkles aria-hidden="true" className="size-3.5 shrink-0 text-cyan-300" />{t('dashboard.comingSoon')}</p>
               )}

@@ -35,24 +35,15 @@ export const Button: React.FC<ButtonProps> = ({
   };
 
   const variantStyles = {
-    primary:
-      'commonBtn bg-[#5B21B6] bg-gradient-to-r from-[#4338CA] via-[#6D28D9] to-[#9333EA] text-white border border-transparent shadow-[0_10px_24px_-4px_rgba(91,33,182,0.45)] hover:shadow-[0_14px_30px_-4px_rgba(109,40,217,0.58)] hover:-translate-y-0.5',
-    secondary:
-      'bg-sand hover:bg-muted text-ink shadow-sm border border-hairline',
-    gradient:
-      'commonBtn bg-[#4338CA] bg-gradient-to-r from-[#4338CA] via-[#6D28D9] to-[#0E7490] hover:brightness-105 text-white shadow-[0_10px_24px_-4px_rgba(79,70,229,0.5)] border-0 hover:-translate-y-0.5',
-    cyan:
-      'bg-gradient-to-r from-[#06B6D4] to-[#22D3EE] hover:brightness-105 text-white shadow-[0_8px_18px_-4px_rgba(34,211,238,0.42)] border-0 hover:-translate-y-0.5',
-    coral:
-      'bg-gradient-to-r from-[#EC4899] to-[#F43F5E] hover:brightness-105 text-white shadow-[0_8px_18px_-4px_rgba(236,72,153,0.42)] border-0 hover:-translate-y-0.5',
-    outline:
-      'bg-paper hover:bg-sand text-ink border border-hairline hover:border-brand shadow-2xs',
-    ghost:
-      'bg-transparent hover:bg-sand text-graphite hover:text-ink',
-    danger:
-      'bg-gradient-to-r from-[#EC4899] to-[#E11D48] hover:brightness-105 text-white shadow-[0_8px_18px_-4px_rgba(225,29,72,0.42)]',
-    success:
-      'bg-gradient-to-r from-[#10B981] to-[#059669] hover:brightness-105 text-white shadow-[0_8px_18px_-4px_rgba(16,185,129,0.42)] hover:-translate-y-0.5',
+    primary: 'commonBtn',
+    gradient: 'commonBtn',
+    secondary: 'border border-hairline bg-sand text-ink hover:bg-muted',
+    cyan: 'bg-teal-800 text-white hover:bg-teal-900',
+    coral: 'bg-rose-700 text-white hover:bg-rose-800',
+    outline: 'border border-hairline bg-paper text-ink hover:border-brand',
+    ghost: 'bg-transparent text-graphite hover:bg-sand hover:text-ink',
+    danger: 'bg-red-700 text-white hover:bg-red-800',
+    success: 'bg-emerald-800 text-white hover:bg-emerald-900',
   };
 
   return (

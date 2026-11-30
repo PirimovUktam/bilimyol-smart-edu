@@ -219,7 +219,7 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
       : locked
       ? 'bg-sand text-slatefine'
       : node.isReinforcement
-      ? 'bg-amber/15 text-[#FCD34D]'
+      ? 'bg-amber/15 text-brand-dark'
       : 'bg-brand/15 text-brand-dark';
 
     const showLockNotice = locked && lockedNoticeNodeId === node.id;
@@ -256,7 +256,7 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
         <Card
           onClick={locked ? () => setLockedNoticeNodeId(node.id) : undefined}
           className={
-            'edtech-card-hover flex min-w-0 flex-col justify-between gap-4 ' +
+            'flex min-w-0 flex-col justify-between gap-3 ' +
             (isActive ? 'ring-2 ring-brand/30 border-brand!' : '') +
             (locked ? ' cursor-pointer' : '')
           }
@@ -318,7 +318,7 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
               </p>
             )}
             {localizedNodeDesc && (
-              <p className="line-clamp-2 text-sm leading-relaxed text-slatefine">{localizedNodeDesc}</p>
+              <p className="text-sm leading-relaxed text-slatefine">{localizedNodeDesc}</p>
             )}
             {!node.mastery && (isActive || node.isReinforcement || node.routeStrategy === 'targeted_practice') && (
               <div className="rounded-xl border border-brand/25 bg-sand/70 px-3 py-2 text-xs leading-relaxed text-graphite">
@@ -370,7 +370,7 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
               <span className="inline-flex items-center gap-1">
                 <Clock aria-hidden="true" className="size-3.5 text-brand" />
                 {node.estimatedMinutes}{' '}{t('courses.minutes')}</span>
-              {!done && !locked && <span className="inline-flex items-center gap-1 text-[#FCD34D]">
+              {!done && !locked && <span className="inline-flex items-center gap-1 text-brand-dark">
                 <Zap aria-hidden="true" className="size-3.5" />
                 +20 XP
               </span>}

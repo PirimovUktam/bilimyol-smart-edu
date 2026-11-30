@@ -79,8 +79,8 @@ class AppTypography {
         height: 1.18,
       ),
       headlineLarge: ui(
-        fontSize: 26,
-        fontWeight: FontWeight.w800,
+        fontSize: 27,
+        fontWeight: FontWeight.w700,
         color: c.ink,
         letterSpacing: -0.4,
         height: 1.2,
@@ -101,7 +101,7 @@ class AppTypography {
       ),
       titleLarge: ui(
         fontSize: 18,
-        fontWeight: FontWeight.w800,
+        fontWeight: FontWeight.w700,
         color: c.ink,
         height: 1.3,
       ),

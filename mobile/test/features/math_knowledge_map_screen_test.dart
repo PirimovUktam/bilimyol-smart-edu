@@ -514,7 +514,7 @@ void main() {
       expect(find.text('Tayanç mavzu talab qilinadi'), findsOneWidget);
 
       await tester.scrollUntilVisible(
-        find.text('Birinçi maşqni boşlaş'),
+        find.text('Birinçi maşqni boşlaş').hitTestable(),
         -200,
       );
       await tester.tap(find.text('Birinçi maşqni boşlaş'));

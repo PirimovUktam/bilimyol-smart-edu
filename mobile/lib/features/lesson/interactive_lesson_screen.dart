@@ -256,7 +256,7 @@ class _InteractiveLessonScreenState
         leading: IconButton(
           icon: const Icon(Icons.close_rounded),
           tooltip: s.backToRoadmapTooltip,
-          constraints: const BoxConstraints(minWidth: 44, minHeight: 44),
+          constraints: const BoxConstraints(minWidth: 48, minHeight: 48),
           onPressed: () {
             ScaffoldMessenger.of(context).clearSnackBars();
             context.go('/roadmap');
@@ -264,9 +264,9 @@ class _InteractiveLessonScreenState
         ),
         actions: [
           IconButton(
-            icon: const Icon(Icons.auto_awesome_rounded),
+            icon: const Icon(Icons.chat_bubble_outline_rounded),
             tooltip: s.askYolchiTooltip,
-            constraints: const BoxConstraints(minWidth: 44, minHeight: 44),
+            constraints: const BoxConstraints(minWidth: 48, minHeight: 48),
             onPressed: () {
               ScaffoldMessenger.of(context).clearSnackBars();
               Navigator.of(context).push<void>(
@@ -283,7 +283,7 @@ class _InteractiveLessonScreenState
             IconButton(
               icon: const Icon(Icons.menu_book_rounded),
               tooltip: s.dictionaryTooltip,
-              constraints: const BoxConstraints(minWidth: 44, minHeight: 44),
+              constraints: const BoxConstraints(minWidth: 48, minHeight: 48),
               onPressed: () {
                 ScaffoldMessenger.of(context).clearSnackBars();
                 showModalBottomSheet<void>(
@@ -342,7 +342,7 @@ class _InteractiveLessonScreenState
                         borderRadius: BorderRadius.circular(999),
                         child: LinearProgressIndicator(
                           value: progress,
-                          minHeight: 6,
+                          minHeight: 4,
                           backgroundColor: c.hairline,
                           valueColor: AlwaysStoppedAnimation<Color>(c.brand),
                         ),
@@ -1842,7 +1842,7 @@ class _InteractiveLessonScreenState
                     ),
                   ),
                   icon: Icon(
-                    Icons.auto_awesome_rounded,
+                    Icons.chat_bubble_outline_rounded,
                     size: 16,
                     color: c.brand,
                   ),

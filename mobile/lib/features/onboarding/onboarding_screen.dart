@@ -354,7 +354,7 @@ class _LearningPlanFormState extends ConsumerState<_LearningPlanForm> {
                         : () => setState(() => _route = route),
                     child: Row(
                       children: [
-                        Icon(icon, color: c.brand),
+                        Icon(icon, color: route == _route ? c.brand : c.slatefine),
                         const SizedBox(width: 12),
                         Expanded(
                           child: Column(
@@ -386,6 +386,22 @@ class _LearningPlanFormState extends ConsumerState<_LearningPlanForm> {
                 ),
               ),
             const SizedBox(height: 14),
+            if (_route == _Start.diagnostic)
+              AppCard(
+                child: ListTile(
+                  leading: const Icon(Icons.fact_check_outlined),
+                  title: Text(s.entryTestFirst),
+                  subtitle: Text(s.entryTestExplain),
+                ),
+              )
+            else
+              SessionPreview(
+                course: widget.course,
+                profile: draft,
+                sample: _level == null,
+                strings: s,
+              ),
+            const SizedBox(height: 16),
             Text(s.entryGoal, style: Theme.of(context).textTheme.titleMedium),
             const SizedBox(height: 8),
             Wrap(
@@ -434,7 +450,7 @@ class _LearningPlanFormState extends ConsumerState<_LearningPlanForm> {
                           ? null
                           : () => setState(() => _minutes = time),
                       child: ConstrainedBox(
-                        constraints: const BoxConstraints(minHeight: 44),
+                        constraints: const BoxConstraints(minHeight: 48),
                         child: Container(
                           padding: const EdgeInsets.symmetric(
                             horizontal: 14,
@@ -484,22 +500,6 @@ class _LearningPlanFormState extends ConsumerState<_LearningPlanForm> {
               style: AppTypography.ui(fontSize: 12, color: c.graphite),
             ),
             const SizedBox(height: 12),
-            if (_route == _Start.diagnostic)
-              AppCard(
-                child: ListTile(
-                  leading: const Icon(Icons.fact_check_outlined),
-                  title: Text(s.entryTestFirst),
-                  subtitle: Text(s.entryTestExplain),
-                ),
-              )
-            else
-              SessionPreview(
-                course: widget.course,
-                profile: draft,
-                sample: _level == null,
-                strings: s,
-              ),
-            const SizedBox(height: 16),
             if (_error case final message?)
               Padding(
                 padding: const EdgeInsets.only(bottom: 10),

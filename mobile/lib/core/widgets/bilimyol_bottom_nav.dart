@@ -38,7 +38,7 @@ class BilimYolBottomNav extends StatelessWidget {
         route: '/roadmap',
       ),
       _NavItem(
-        icon: Icons.smart_toy_rounded,
+        icon: Icons.chat_bubble_outline_rounded,
         label: s.navAiTutor,
         route: '/ai-tutor',
       ),
@@ -63,14 +63,6 @@ class BilimYolBottomNav extends StatelessWidget {
             width: 1,
           ),
         ),
-        boxShadow: [
-          BoxShadow(
-            color: (c.isDark ? Colors.black : const Color(0xFF0F172A))
-                .withValues(alpha: c.isDark ? 0.28 : 0.05),
-            blurRadius: 24,
-            offset: const Offset(0, -6),
-          ),
-        ],
       ),
       child: SafeArea(
         top: false,
@@ -97,7 +89,7 @@ class BilimYolBottomNav extends StatelessWidget {
                       duration: disableAnimations
                           ? Duration.zero
                           : const Duration(milliseconds: 200),
-                      constraints: const BoxConstraints(minHeight: 44),
+                      constraints: const BoxConstraints(minHeight: 48),
                       margin: const EdgeInsets.symmetric(horizontal: 2),
                       padding: const EdgeInsets.symmetric(
                         horizontal: 2,

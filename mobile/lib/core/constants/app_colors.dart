@@ -6,30 +6,30 @@ class AppColors {
   static const Color primaryHover = Color(0xFF4636CB); // --color-brand-dark
   static const Color primaryLight = Color(0xFFEEF2FF);
 
-  static const Color secondary = Color(0xFF076B82); // --color-path (WCAG AA on #E0F7FA & #F5F6FC)
+  static const Color secondary = Color(0xFF076B82); // --color-path (WCAG AA on #E0F7FA & #F8F7F3)
   static const Color secondaryHover = Color(0xFF055466);
   static const Color secondaryLight = Color(0xFFE0F7FA);
 
   // Light Surface & Neutral Colors aligned with Web src/theme.css
-  static const Color background = Color(0xFFF5F6FC); // --color-canvas
+  static const Color background = Color(0xFFF8F7F3); // --color-canvas
   static const Color surface = Color(0xFFFFFFFF); // --color-paper
-  static const Color subtle = Color(0xFFEDF0FA); // --color-sand
-  static const Color mutedSurface = Color(0xFFE4E8F5); // --color-muted
+  static const Color subtle = Color(0xFFF0EFE9); // --color-sand
+  static const Color mutedSurface = Color(0xFFE7E6DF); // --color-muted
   static const Color surfaceDark = Color(0xFF0F172A);
-  static const Color cardBorder = Color(0xFFD5DBEA); // --color-hairline
+  static const Color cardBorder = Color(0xFFD8D7D0); // --color-hairline
 
   // Light Text Colors (WCAG AA compliant)
-  static const Color textPrimary = Color(0xFF171A2B); // --color-ink
-  static const Color textSecondary = Color(0xFF344056); // --color-graphite
+  static const Color textPrimary = Color(0xFF242426); // --color-ink
+  static const Color textSecondary = Color(0xFF42434A); // --color-graphite
   static const Color textMuted = Color(0xFF52617A); // --color-slatefine (6.27:1 on #FFFFFF)
-  static const Color textFaint = Color(0xFF576680); // --color-faint (5.10:1 on #EDF0FA, 5.81:1 on #FFFFFF)
+  static const Color textFaint = Color(0xFF576680); // --color-faint (5.10:1 on #F0EFE9, 5.81:1 on #FFFFFF)
 
   // Dark Palette Tokens aligned with Web :root[data-theme="dark"]
-  static const Color darkCanvas = Color(0xFF101426);
-  static const Color darkPaper = Color(0xFF1A2137);
-  static const Color darkSubtle = Color(0xFF242D46);
-  static const Color darkMutedSurface = Color(0xFF303B56);
-  static const Color darkHairline = Color(0xFF39445E);
+  static const Color darkCanvas = Color(0xFF17181C);
+  static const Color darkPaper = Color(0xFF222328);
+  static const Color darkSubtle = Color(0xFF2B2C32);
+  static const Color darkMutedSurface = Color(0xFF34353C);
+  static const Color darkHairline = Color(0xFF464850);
   static const Color darkInk = Color(0xFFEEF1FA);
   static const Color darkGraphite = Color(0xFFD3DCED);
   static const Color darkSlatefine = Color(0xFFAEBBD2);
@@ -64,7 +64,7 @@ class AppColors {
   );
 
   static const LinearGradient heroGradient = LinearGradient(
-    colors: [Color(0xFF101426), Color(0xFF1E1B4B), Color(0xFF4636CB)],
+    colors: [Color(0xFF17181C), Color(0xFF292735), Color(0xFF433C58)],
     begin: Alignment.topLeft,
     end: Alignment.bottomRight,
   );

@@ -57,10 +57,10 @@ class AppTheme {
         ),
       ),
       appBarTheme: AppBarTheme(
-        backgroundColor: c.paper.withValues(alpha: 0.94),
+        backgroundColor: c.paper,
         foregroundColor: c.ink,
         elevation: 0,
-        scrolledUnderElevation: 0.5,
+        scrolledUnderElevation: 0,
         centerTitle: false,
         iconTheme: IconThemeData(color: c.ink),
         titleTextStyle: AppTypography.ui(
@@ -73,9 +73,8 @@ class AppTheme {
         style: ElevatedButton.styleFrom(
           backgroundColor: c.ctaPrimary,
           foregroundColor: Colors.white,
-          elevation: 2,
-          shadowColor: c.ctaPrimary.withValues(alpha: 0.35),
-          minimumSize: const Size(0, 44),
+          elevation: 0,
+          minimumSize: const Size(0, 48),
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(14),
           ),
@@ -91,7 +90,7 @@ class AppTheme {
         style: FilledButton.styleFrom(
           backgroundColor: c.ctaPrimary,
           foregroundColor: Colors.white,
-          minimumSize: const Size(0, 44),
+          minimumSize: const Size(0, 48),
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(14),
           ),
@@ -107,7 +106,7 @@ class AppTheme {
         style: OutlinedButton.styleFrom(
           foregroundColor: c.ink,
           backgroundColor: c.paper,
-          minimumSize: const Size(0, 44),
+          minimumSize: const Size(0, 48),
           side: BorderSide(color: c.hairline, width: 1.2),
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(14),

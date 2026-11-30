@@ -6,7 +6,6 @@ import '../../app/providers.dart';
 import '../../core/l10n/app_strings.dart';
 import '../../core/theme/app_semantic_colors.dart';
 import '../../core/theme/app_typography.dart';
-import '../../core/widgets/app_badge.dart';
 import '../../core/widgets/app_button.dart';
 import '../../core/widgets/app_card.dart';
 import '../../core/widgets/bilim_yol_logo.dart';
@@ -26,18 +25,10 @@ class CourseSelectionScreen extends ConsumerWidget {
     final appLang = Localizations.maybeLocaleOf(context)?.languageCode;
     if (appLang == 'ru') return AppStrings.ru;
     if (appLang == 'uz') return AppStrings.uz;
-    return WidgetsBinding.instance.platformDispatcher.locale.languageCode == 'ru'
+    return WidgetsBinding.instance.platformDispatcher.locale.languageCode ==
+            'ru'
         ? AppStrings.ru
         : AppStrings.uz;
-  }
-
-  AppBadgeVariant _subjectBadgeVariant(SubjectType subject) {
-    return switch (subject) {
-      SubjectType.mathematics => AppBadgeVariant.blue,
-      SubjectType.english => AppBadgeVariant.rose,
-      SubjectType.it => AppBadgeVariant.teal,
-      SubjectType.logic => AppBadgeVariant.emerald,
-    };
   }
 
   @override
@@ -49,8 +40,8 @@ class CourseSelectionScreen extends ConsumerWidget {
     final activeCourse = state.activeCourse;
     final selectedId =
         activeCourse != null && hasStartedCourse(activeCourse, learner)
-            ? activeCourse.id
-            : null;
+        ? activeCourse.id
+        : null;
     final hasStartedAny = state.courses.any(
       (course) => hasStartedCourse(course, learner),
     );
@@ -67,19 +58,16 @@ class CourseSelectionScreen extends ConsumerWidget {
                 onPressed: () => context.pop(),
               )
             : hasStartedAny
-                ? IconButton(
-                    tooltip: s.back,
-                    constraints: const BoxConstraints(
-                      minWidth: 44,
-                      minHeight: 44,
-                    ),
-                    icon: const Icon(Icons.arrow_back_rounded),
-                    onPressed: () {
-                      ScaffoldMessenger.of(context).clearSnackBars();
-                      context.go('/dashboard');
-                    },
-                  )
-                : null,
+            ? IconButton(
+                tooltip: s.back,
+                constraints: const BoxConstraints(minWidth: 44, minHeight: 44),
+                icon: const Icon(Icons.arrow_back_rounded),
+                onPressed: () {
+                  ScaffoldMessenger.of(context).clearSnackBars();
+                  context.go('/dashboard');
+                },
+              )
+            : null,
         title: const BilimYolLogo(size: 28, showSubtitle: false),
       ),
       body: SafeArea(
@@ -94,7 +82,6 @@ class CourseSelectionScreen extends ConsumerWidget {
                   child: EdTechSectionHeader(
                     pillText: s.coursesCatalogPill,
                     title: '${s.coursesHeading} ${s.coursesHighlight}',
-                    highlightWord: s.coursesHighlight,
                     subtitle: s.coursesSubtitle,
                   ),
                 ),
@@ -182,7 +169,6 @@ class CourseSelectionScreen extends ConsumerWidget {
                                 false,
                           )
                           .length,
-                      subjectBadgeVariant: _subjectBadgeVariant(course.subject),
                       onSelect: () async {
                         await ref
                             .read(courseStateNotifierProvider.notifier)
@@ -193,8 +179,9 @@ class CourseSelectionScreen extends ConsumerWidget {
                             updated.activeCourse?.id != course.id) {
                           return;
                         }
-                        final profile =
-                            ref.read(learnerStateNotifierProvider).value;
+                        final profile = ref
+                            .read(learnerStateNotifierProvider)
+                            .value;
                         ScaffoldMessenger.of(context).clearSnackBars();
                         if (hasStartedCourse(course, profile)) {
                           context.go('/dashboard');
@@ -204,7 +191,7 @@ class CourseSelectionScreen extends ConsumerWidget {
                       },
                     ),
                   ),
-                  const SizedBox(height: 14),
+                  const SizedBox(height: 8),
                 ],
               ],
             ),
@@ -222,7 +209,6 @@ class _CourseCatalogCard extends StatelessWidget {
   final bool isSelected;
   final bool isBusy;
   final int completedLessons;
-  final AppBadgeVariant subjectBadgeVariant;
   final VoidCallback onSelect;
 
   const _CourseCatalogCard({
@@ -232,7 +218,6 @@ class _CourseCatalogCard extends StatelessWidget {
     required this.isSelected,
     required this.isBusy,
     required this.completedLessons,
-    required this.subjectBadgeVariant,
     required this.onSelect,
   });
 
@@ -264,178 +249,83 @@ class _CourseCatalogCard extends StatelessWidget {
       selected: isSelected,
       label: '$title, ${s.subjectBadgeLabel(course.subject)}',
       child: AppCard(
-        padding: EdgeInsets.zero,
-        borderColor: isSelected ? vis.accent : c.hairline,
-        borderWidth: isSelected ? 1.8 : 1.0,
+        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 14),
+        borderColor: isSelected ? c.brand : c.hairline,
         backgroundColor: isSelected
-            ? Color.alphaBlend(vis.softBg, c.paper)
+            ? Color.alphaBlend(c.brandSoft, c.paper)
             : c.paper,
         onTap: isBusy ? null : onSelect,
-        child: ClipRRect(
-          borderRadius: BorderRadius.circular(19),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              // Distinct top accent bar per subject
-              Container(height: 4, color: vis.accent),
-              Padding(
-                padding: const EdgeInsets.all(18),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    // Header: Subject Icon + Category/Selected Pill (overflow-safe)
-                    Row(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Container(
-                          padding: const EdgeInsets.all(11),
-                          decoration: BoxDecoration(
-                            color: vis.softBg,
-                            borderRadius: BorderRadius.circular(14),
-                            border: Border.all(color: vis.border),
-                          ),
-                          child: Icon(
-                            vis.icon,
-                            color: vis.accent,
-                            size: 24,
-                          ),
-                        ),
-                        const SizedBox(width: 12),
-                        Expanded(
-                          child: Align(
-                            alignment: AlignmentDirectional.topEnd,
-                            child: Wrap(
-                              spacing: 8,
-                              runSpacing: 6,
-                              crossAxisAlignment: WrapCrossAlignment.center,
-                              alignment: WrapAlignment.end,
-                              children: [
-                                AppBadge(
-                                  text: isSelected
-                                      ? s.selectedBadgeLabel
-                                      : s.subjectBadgeLabel(course.subject),
-                                  variant: isSelected
-                                      ? AppBadgeVariant.emerald
-                                      : subjectBadgeVariant,
-                                ),
-                                Icon(
-                                  isSelected
-                                      ? Icons.check_circle_rounded
-                                      : Icons.radio_button_unchecked,
-                                  size: 20,
-                                  color: isSelected
-                                      ? c.successText
-                                      : c.slatefine,
-                                  semanticLabel: isSelected
-                                      ? s.selectedBadgeLabel
-                                      : null,
-                                ),
-                              ],
-                            ),
-                          ),
-                        ),
-                      ],
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Container(
+              width: 40,
+              height: 40,
+              alignment: Alignment.center,
+              decoration: BoxDecoration(
+                color: vis.softBg,
+                borderRadius: BorderRadius.circular(12),
+              ),
+              child: Icon(vis.icon, size: 22, color: vis.accent),
+            ),
+            const SizedBox(width: 12),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    isSelected
+                        ? s.selectedBadgeLabel
+                        : s.subjectBadgeLabel(course.subject),
+                    style: Theme.of(context).textTheme.labelMedium,
+                  ),
+                  const SizedBox(height: 3),
+                  Text(title, style: Theme.of(context).textTheme.titleLarge),
+                  const SizedBox(height: 3),
+                  Text(
+                    description,
+                    style: AppTypography.ui(
+                      fontSize: 13,
+                      color: c.graphite,
+                      height: 1.35,
                     ),
-                    const SizedBox(height: 14),
-                    Text(
-                      title,
-                      style: AppTypography.ui(
-                        fontSize: 17,
-                        fontWeight: FontWeight.w800,
-                        color: c.ink,
+                  ),
+                  if (totalLessons > 0) ...[
+                    const SizedBox(height: 8),
+                    LinearProgressIndicator(
+                      value: progress,
+                      minHeight: 3,
+                      backgroundColor: c.subtle,
+                      valueColor: AlwaysStoppedAnimation<Color>(
+                        progress >= 0.8 ? c.successText : vis.accent,
                       ),
                     ),
                     const SizedBox(height: 5),
                     Text(
-                      description,
-                      maxLines: 2,
-                      overflow: TextOverflow.ellipsis,
-                      style: AppTypography.ui(
-                        fontSize: 13.5,
-                        color: c.graphite,
-                        height: 1.4,
+                      s.lessonsXpMeta(
+                        completedLessons,
+                        totalLessons,
+                        totalLessons * 20,
                       ),
-                    ),
-                    if (totalLessons > 0) ...[
-                      const SizedBox(height: 14),
-                      ClipRRect(
-                        borderRadius: BorderRadius.circular(999),
-                        child: LinearProgressIndicator(
-                          value: progress,
-                          minHeight: 6,
-                          backgroundColor: c.subtle,
-                          valueColor: AlwaysStoppedAnimation<Color>(
-                            progress >= 0.8 ? c.success : vis.accent,
-                          ),
-                        ),
-                      ),
-                    ],
-                    const SizedBox(height: 14),
-                    SizedBox(
-                      width: double.infinity,
-                      child: Wrap(
-                        spacing: 10,
-                        runSpacing: 10,
-                        alignment: WrapAlignment.spaceBetween,
-                        crossAxisAlignment: WrapCrossAlignment.center,
-                        children: [
-                          if (totalLessons > 0)
-                            Text(
-                              s.lessonsXpMeta(
-                                completedLessons,
-                                totalLessons,
-                                totalLessons * 20,
-                              ),
-                              style: AppTypography.mono(
-                                fontSize: 12,
-                                fontWeight: FontWeight.w700,
-                                color: c.slatefine,
-                              ),
-                            )
-                          else
-                            const SizedBox.shrink(),
-                          Container(
-                            constraints: const BoxConstraints(minHeight: 38),
-                            padding: const EdgeInsets.symmetric(
-                              horizontal: 14,
-                              vertical: 8,
-                            ),
-                            decoration: BoxDecoration(
-                              color: c.ctaPrimary,
-                              borderRadius: BorderRadius.circular(12),
-                            ),
-                            child: Row(
-                              mainAxisSize: MainAxisSize.min,
-                              children: [
-                                Flexible(
-                                  child: Text(
-                                    isSelected
-                                        ? s.continueLearning
-                                        : s.startNode,
-                                    style: AppTypography.ui(
-                                      fontSize: 12.5,
-                                      fontWeight: FontWeight.w700,
-                                      color: Colors.white,
-                                    ),
-                                  ),
-                                ),
-                                const SizedBox(width: 5),
-                                const Icon(
-                                  Icons.arrow_forward_rounded,
-                                  size: 14,
-                                  color: Colors.white,
-                                ),
-                              ],
-                            ),
-                          ),
-                        ],
+                      style: AppTypography.mono(
+                        fontSize: 11.5,
+                        color: c.slatefine,
                       ),
                     ),
                   ],
-                ),
+                ],
               ),
-            ],
-          ),
+            ),
+            const SizedBox(width: 8),
+            Icon(
+              isSelected
+                  ? Icons.check_circle_outline_rounded
+                  : Icons.chevron_right_rounded,
+              size: 20,
+              color: isSelected ? c.brand : c.slatefine,
+              semanticLabel: isSelected ? s.continueLearning : s.startNode,
+            ),
+          ],
         ),
       ),
     );

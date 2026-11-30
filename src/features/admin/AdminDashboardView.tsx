@@ -342,7 +342,7 @@ export const AdminDashboardView: React.FC = () => {
   const formError = statusMsg?.isError && <p role="alert" className="text-sm text-coral">{statusMsg.text}</p>;
 
   return (
-    <div className="max-w-6xl mx-auto px-4 py-8 space-y-8">
+    <div className="max-w-6xl mx-auto px-4 py-6 space-y-5 sm:px-6">
       {/* Header */}
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
@@ -384,14 +384,14 @@ export const AdminDashboardView: React.FC = () => {
       )}
 
       {/* Tab Navigation Navigation Bar */}
-      <div className="flex flex-wrap items-center gap-2 border-b border-border pb-3">
+      <div className="grid grid-cols-2 gap-1 rounded-xl border border-hairline bg-paper p-1 sm:inline-flex">
         <button
           aria-pressed={activeTab === 'courses'}
           onClick={() => startTransition(() => { setActiveTab('courses'); setPage(0); })}
-          className={`px-4 py-2 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer ${
+          className={`min-h-11 px-3 py-2 rounded-lg text-sm font-semibold transition-colors flex items-center gap-2 cursor-pointer ${
             activeTab === 'courses'
-              ? 'bg-brand text-white shadow-md shadow-brand/20'
-              : 'bg-secondary/60 text-muted-foreground hover:bg-secondary hover:text-foreground'
+              ? 'bg-sand text-brand-dark underline underline-offset-4 decoration-2'
+              : 'text-slatefine hover:bg-sand hover:text-ink'
           }`}
         >
           <BookOpen className="w-3.5 h-3.5" />
@@ -401,10 +401,10 @@ export const AdminDashboardView: React.FC = () => {
         <button
           aria-pressed={activeTab === 'skills'}
           onClick={() => startTransition(() => { setActiveTab('skills'); setPage(0); })}
-          className={`px-4 py-2 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer ${
+          className={`min-h-11 px-3 py-2 rounded-lg text-sm font-semibold transition-colors flex items-center gap-2 cursor-pointer ${
             activeTab === 'skills'
-              ? 'bg-path text-white shadow-md shadow-path/20'
-              : 'bg-secondary/60 text-muted-foreground hover:bg-secondary hover:text-foreground'
+              ? 'bg-sand text-brand-dark underline underline-offset-4 decoration-2'
+              : 'text-slatefine hover:bg-sand hover:text-ink'
           }`}
         >
           <Target className="w-3.5 h-3.5" />
@@ -414,10 +414,10 @@ export const AdminDashboardView: React.FC = () => {
         <button
           aria-pressed={activeTab === 'lessons'}
           onClick={() => startTransition(() => { setActiveTab('lessons'); setPage(0); })}
-          className={`px-4 py-2 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer ${
+          className={`min-h-11 px-3 py-2 rounded-lg text-sm font-semibold transition-colors flex items-center gap-2 cursor-pointer ${
             activeTab === 'lessons'
-              ? 'bg-mint text-white shadow-md shadow-mint/20'
-              : 'bg-secondary/60 text-muted-foreground hover:bg-secondary hover:text-foreground'
+              ? 'bg-sand text-brand-dark underline underline-offset-4 decoration-2'
+              : 'text-slatefine hover:bg-sand hover:text-ink'
           }`}
         >
           <FileText className="w-3.5 h-3.5" />
@@ -427,10 +427,10 @@ export const AdminDashboardView: React.FC = () => {
         <button
           aria-pressed={activeTab === 'questions'}
           onClick={() => startTransition(() => { setActiveTab('questions'); setPage(0); })}
-          className={`px-4 py-2 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer ${
+          className={`min-h-11 px-3 py-2 rounded-lg text-sm font-semibold transition-colors flex items-center gap-2 cursor-pointer ${
             activeTab === 'questions'
-              ? 'bg-amber-600 text-white shadow-md shadow-amber-600/20'
-              : 'bg-secondary/60 text-muted-foreground hover:bg-secondary hover:text-foreground'
+              ? 'bg-sand text-brand-dark underline underline-offset-4 decoration-2'
+              : 'text-slatefine hover:bg-sand hover:text-ink'
           }`}
         >
           <HelpCircle className="w-3.5 h-3.5" />

@@ -19,7 +19,7 @@ class AppCard extends StatelessWidget {
     this.backgroundColor,
     this.borderColor,
     this.borderWidth = 1.0,
-    this.borderRadius = 20,
+    this.borderRadius = 16,
     this.boxShadow,
   });
 
@@ -41,7 +41,7 @@ class AppCard extends StatelessWidget {
           color: borderColor ?? c.hairline,
           width: borderWidth,
         ),
-        boxShadow: boxShadow ?? c.cardShadow,
+        boxShadow: boxShadow,
       ),
       child: child,
     );

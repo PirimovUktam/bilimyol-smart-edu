@@ -25,21 +25,6 @@ export function WelcomeView({ onRegister, onLogin }: { onRegister: () => void; o
           </p>
         </div>
 
-        {/* Highlight Stats Row */}
-        <div className="flex flex-wrap items-center gap-2.5 pt-1">
-          <span className="inline-flex items-center gap-1.5 rounded-full border border-purple-400/30 bg-[#171C4B]/90 px-3.5 py-1.5 text-xs font-bold text-white shadow-2xs">
-            <Sparkles aria-hidden="true" className="size-3.5 text-cyan-200" />
-            {t('auth.diagnostics')}
-          </span>
-          <span className="inline-flex items-center gap-1.5 rounded-full border border-purple-400/30 bg-[#171C4B]/90 px-3.5 py-1.5 text-xs font-bold text-white shadow-2xs">
-            <Zap aria-hidden="true" className="size-3.5 text-emerald-400" />
-            {t('auth.alwaysTutor')}
-          </span>
-          <span className="inline-flex items-center gap-1.5 rounded-full border border-cyan-400/35 bg-[#171C4B]/90 px-3.5 py-1.5 text-xs font-bold text-cyan-200 shadow-2xs">
-            6 870 545 · +9,3%
-          </span>
-        </div>
-
         <div className="flex flex-wrap items-center gap-3 pt-1">
           <Button size="lg" onClick={onRegister} rightIcon={<ArrowRight aria-hidden="true" className="size-5" />}>
             {t('auth.register')}
@@ -55,13 +40,25 @@ export function WelcomeView({ onRegister, onLogin }: { onRegister: () => void; o
         >
           {t('auth.demo')}
         </button>
+        <div className="flex flex-wrap items-center gap-2.5 pt-1">
+          <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-slatefine">
+            <Sparkles aria-hidden="true" className="size-3.5 text-brand" />
+            {t('auth.diagnostics')}
+          </span>
+          <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-slatefine">
+            <Zap aria-hidden="true" className="size-3.5 text-brand" />
+            {t('auth.alwaysTutor')}
+          </span>
+          <span className="font-mono text-xs tabular-nums text-slatefine">
+            6 870 545 · +9,3%
+          </span>
+        </div>
       </section>
 
-      <section aria-label={t('auth.learningOrder')} className="welcome-path fade-up stagger-2 rounded-3xl p-6 text-white sm:p-8">
+      <section aria-label={t('auth.learningOrder')} className="fade-up stagger-2 min-w-0 border-t border-hairline pt-6 text-ink lg:border-t-0 lg:border-l lg:pt-0 lg:pl-12">
         <div className="mb-5 flex items-center justify-between gap-3">
           <div>
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3 py-1 text-xs font-bold tracking-wide text-indigo-100">
-              <Sparkles aria-hidden="true" className="size-3.5 text-sky-300" />
+            <span className="text-xs font-bold tracking-wide text-slatefine">
               {t('adaptive.cycleEyebrow')}
             </span>
             <h2 className="mt-2 font-display text-xl font-extrabold sm:text-2xl">{t('adaptive.cycleTitle')}</h2>
@@ -70,7 +67,7 @@ export function WelcomeView({ onRegister, onLogin }: { onRegister: () => void; o
             <YolchiAIMascot size="md" mood="explaining" />
           </div>
         </div>
-        <ol className="space-y-2.5">
+        <ol className="divide-y divide-hairline">
           {[
             { icon: Target, title: t('adaptive.stepDiagnostic'), description: t('adaptive.stepDiagnosticDesc') },
             { icon: Layers, title: t('adaptive.stepProfile'), description: t('adaptive.stepProfileDesc') },
@@ -80,23 +77,23 @@ export function WelcomeView({ onRegister, onLogin }: { onRegister: () => void; o
           ].map(({ icon: Icon, title, description }, index) => (
             <li
               key={title}
-              className="flex items-center gap-3 rounded-2xl border border-white/15 bg-white/10 p-3.5 backdrop-blur-xs transition-transform hover:-translate-y-0.5"
+              className="flex items-center gap-4 py-3"
             >
-              <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-indigo-400/25 text-white shadow-xs">
+              <span className="grid size-10 shrink-0 place-items-center rounded-full bg-sand text-brand-dark">
                 <Icon aria-hidden="true" className="size-4.5" />
               </span>
               <div className="min-w-0 flex-1">
                 <h3 className="font-display text-sm font-bold sm:text-base">{title}</h3>
-                <p className="text-xs text-indigo-100 sm:text-sm">{description}</p>
+                <p className="text-xs text-slatefine sm:text-sm">{description}</p>
               </div>
-              <span aria-hidden="true" className="font-mono text-xs font-bold text-sky-300">
+              <span aria-hidden="true" className="font-mono text-xs font-bold text-slatefine">
                 0{index + 1}
               </span>
             </li>
           ))}
         </ol>
-        <p className="mt-5 flex items-center gap-2 text-xs font-semibold text-emerald-200 sm:text-sm">
-          <Check aria-hidden="true" className="size-4 shrink-0 text-emerald-300" />
+        <p className="mt-5 flex items-center gap-2 text-xs font-semibold text-slatefine sm:text-sm">
+          <Check aria-hidden="true" className="size-4 shrink-0 text-mint" />
           {t('adaptive.cycleSubtitle')} · Explainable AI
         </p>
       </section>

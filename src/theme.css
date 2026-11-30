@@ -1,16 +1,17 @@
 /* Semantic surfaces shared by both modes. Decorative lesson artwork keeps its own palette. */
 :root {
-  --color-canvas: #f5f6fc;
+  --color-canvas: #f7f7f2;
   --color-paper: #ffffff;
-  --color-sand: #edf0fa;
+  --color-sand: #eef0e9;
   --color-muted: #e4e8f5;
-  --color-hairline: #d5dbea;
-  --color-ink: #171a2b;
+  --color-hairline: #d6d9d0;
+  --control-border: #858c80;
+  --color-ink: #202622;
   --color-graphite: #344056;
   --color-slatefine: #52617a;
   --color-faint: #63718b;
-  --color-brand: #5546e8;
-  --color-brand-dark: #4636cb;
+  --color-brand: #5044ae;
+  --color-brand-dark: #423591;
   --color-path: #087e98;
   --surface-canvas: var(--color-canvas);
   --surface-card: var(--color-paper);
@@ -21,7 +22,7 @@
   --ink-body: var(--color-graphite);
   --ink-muted: var(--color-slatefine);
   --ink-faint: var(--color-faint);
-  --surface-shadow: 0 8px 24px rgb(31 42 80 / .06);
+  --surface-shadow: 0 1px 3px rgb(30 38 34 / .06);
 }
 :root[data-theme="dark"] {
   --color-canvas: #101426;
@@ -29,6 +30,7 @@
   --color-sand: #242d46;
   --color-muted: #303b56;
   --color-hairline: #39445e;
+  --control-border: #7a86a1;
   --color-ink: #eef1fa;
   --color-graphite: #d3dced;
   --color-slatefine: #aebbd2;
@@ -62,7 +64,7 @@ html, body, .workspace-shell, .workspace-shell[data-view="dashboard"] {
   min-width: 2.75rem;
   min-height: 2.75rem;
   padding: .5rem .75rem;
-  border: 1px solid var(--color-hairline);
+  border: 1px solid var(--control-border);
   border-radius: .8rem;
   background: var(--color-paper);
   color: var(--color-ink);
@@ -72,18 +74,6 @@ html, body, .workspace-shell, .workspace-shell[data-view="dashboard"] {
 }
 .preference-control:hover { background: var(--color-sand); }
 .heading { color: var(--color-ink); }
-.heading-accent {
-  color: #4636cb;
-  background: linear-gradient(135deg, #4338CA 0%, #7C3AED 55%, #C026D3 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-:root[data-theme="dark"] .heading-accent {
-  color: #67E8F9;
-  background: linear-gradient(135deg, #22D3EE 0%, #A855F7 52%, #EC4899 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
 .highlight, .editorial-kicker { background: var(--color-sand); color: var(--color-brand-dark); border-color: var(--color-hairline); }
 .edtech-card, .edtech-card-hover, .cosmos-card {
   background: var(--color-paper);
@@ -91,7 +81,7 @@ html, body, .workspace-shell, .workspace-shell[data-view="dashboard"] {
   box-shadow: var(--surface-shadow);
   backdrop-filter: none;
 }
-.form-input { background: var(--color-paper); color: var(--color-ink); border-color: var(--color-hairline); }
+.form-input { background: var(--color-paper); color: var(--color-ink); border-color: var(--control-border); }
 .form-input::placeholder { color: var(--color-faint); }
 .form-input:focus { background: var(--color-paper); border-color: var(--color-brand); }
 .workspace-sidebar, .workspace-mobile-nav, .workspace-mobile-header {
