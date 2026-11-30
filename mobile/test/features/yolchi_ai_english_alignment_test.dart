@@ -208,6 +208,10 @@ void main() {
       await tester.pump();
       await tester.pump(const Duration(milliseconds: 100));
 
+      expect(find.text('Qadam 4 / 6'), findsOneWidget);
+      await tester.tap(find.text('Keyingi qadam'));
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 100));
       expect(find.text('Qadam 5 / 6'), findsOneWidget);
 
       // Immediately open AITutorScreen (NO 5s delay) and tap Send

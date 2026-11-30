@@ -308,9 +308,13 @@ void main() {
       await tester.pump();
       await tester.pump(const Duration(milliseconds: 100));
 
-      // Immediately on Step 3 (NO 5s delay): feedback is visible and does not obscure TEKSHIRISH
-      expect(find.text('Qadam 3 / 5'), findsOneWidget);
+      // Inline success banner is visible and does not block Keyingi qadam / Step 3 TEKSHIRISH
+      expect(find.text('Qadam 2 / 5'), findsOneWidget);
       expect(find.text('To‘g‘ri javob!'), findsOneWidget);
+      await tester.tap(find.text('Keyingi qadam'));
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 100));
+      expect(find.text('Qadam 3 / 5'), findsOneWidget);
 
       await tester.enterText(
         find.byKey(const Key('free_text_answer_input')),

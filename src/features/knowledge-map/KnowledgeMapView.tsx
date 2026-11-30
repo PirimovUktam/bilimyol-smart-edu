@@ -54,6 +54,7 @@ export function KnowledgeMapView({ onProceedToRoadmap, onStartPlacement, onChoos
     name: getLocalizedNodeTitle(node, language),
     description: getLocalizedNodeDescription(node, language),
     node,
+    nodes: [node],
     score: node.mastery?.answered ? Math.round(100 * node.mastery.correct / node.mastery.answered) : undefined,
     confidence: undefined,
   })) : skills.map((skill) => {
@@ -61,11 +62,17 @@ export function KnowledgeMapView({ onProceedToRoadmap, onStartPlacement, onChoos
     const resolvedConfidence = skillObj
       ? (skillObj.confidence ?? SkillScoringEngine.computeConfidence(skillObj.attemptCount ?? 2))
       : undefined;
+    const nodes = path?.nodes.filter((item) => !item.isReinforcement && item.skillId === skill.id) ?? [];
+    const primaryNode =
+      nodes.find((item) => item.id === path?.activeNodeId) ??
+      nodes.find((item) => item.status !== 'completed') ??
+      nodes[0];
     return {
       ...skill,
       name: getLocalizedSkillName(skill, language),
       description: getLocalizedSkillDescription(skill, language),
-      node: path?.nodes.find((item) => !item.isReinforcement && item.skillId === skill.id),
+      node: primaryNode,
+      nodes,
       score: skillObj?.score,
       confidence: resolvedConfidence,
     };
@@ -226,14 +233,19 @@ export function KnowledgeMapView({ onProceedToRoadmap, onStartPlacement, onChoos
           {entries.length ? (
             <ol className="grid gap-5 lg:grid-cols-2">
               {entries.map((skill, index) => {
-                const { node, score } = skill;
-                const isCompleted = node?.status === 'completed';
-                const isLocked = node?.status === 'locked';
+                const { node, nodes, score } = skill;
+                const totalNodesCount = nodes.length;
+                const completedNodesCount = nodes.filter((n) => n.status === 'completed').length;
+                const isCompleted = totalNodesCount > 0 && completedNodesCount === totalNodesCount;
+                const isLocked = totalNodesCount > 0 && nodes.every((n) => n.status === 'locked');
+                const isCurrent = nodes.some((n) => n.id === path?.activeNodeId);
                 const Icon = isLocked ? Lock : isCompleted ? Check : Compass;
+                const firstPendingNode = nodes.find((n) => n.status !== 'completed') ?? nodes[0];
                 const prerequisites =
-                  node?.prerequisites.flatMap((id) => {
+                  firstPendingNode?.prerequisites.flatMap((id) => {
                     const item = path?.nodes.find((candidate) => candidate.id === id);
-                    return item ? [getLocalizedNodeTitle(item, language)] : [];
+                    if (!item || (!mathPilot && item.skillId === skill.id)) return [];
+                    return [getLocalizedNodeTitle(item, language)];
                   }) ?? [];
 
                 return (
@@ -257,11 +269,15 @@ export function KnowledgeMapView({ onProceedToRoadmap, onStartPlacement, onChoos
                           variant={isCompleted ? 'emerald' : isLocked ? 'slate' : 'indigo'}
                           size="sm"
                         >
-                          {index + 1}{t('path.topicNumber')}{' '}{isCompleted
-                            ? ' · ' + t(node.mastery ? 'path.mastered' : 'path.completed')
+                          {index + 1}{t('path.topicNumber')}
+                          {totalNodesCount > 1
+                            ? ' · ' + t('knowledgeMap.nodesCompleted', { done: completedNodesCount, total: totalNodesCount })
+                            : ''}
+                          {isCompleted
+                            ? ' · ' + t(node?.mastery ? 'path.mastered' : 'path.completed')
                             : isLocked
                             ? ' · ' + t('path.locked')
-                            : node && node.id === path?.activeNodeId
+                            : isCurrent
                             ? ' · ' + t('path.currentTopic')
                             : ''}
                         </Badge>

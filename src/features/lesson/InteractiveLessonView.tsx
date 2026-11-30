@@ -172,6 +172,8 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
   const { activeCourse, activeCourseSkills } = useCourseStore();
   const { profile } = useLearnerStore();
   const { profile: account, isDemoMode } = useAuth();
+  const roadmap = useRoadmapStore((state) => state.roadmap);
+  const loadRoadmap = useRoadmapStore((state) => state.loadRoadmap);
   const {
     currentLesson,
     lessonSessionId,
@@ -216,6 +218,8 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
   const [help, setHelp] = useState<'tutor' | 'dictionary' | null>(null);
   const [tutorRetryNonce, setTutorRetryNonce] = useState(0);
   const restoredSessionKey = useRef<string | null>(null);
+  const requestedRoadmapKeyRef = useRef<string | null>(null);
+  const [settledRoadmapKey, setSettledRoadmapKey] = useState<string | null>(null);
   const textInputRef = useRef<HTMLInputElement | null>(null);
   const productiveInputRef = useRef<HTMLTextAreaElement | null>(null);
   const textInputId = useId();
@@ -317,11 +321,28 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
   useEffect(() => {
     if (!account || !currentLesson || currentLesson.id !== lessonId || currentLesson.courseId !== activeCourse?.id) return;
     const sessionKey = `${account.id}:${currentLesson.id}:${lessonSessionId}`;
+    if (currentLesson.requiresMastery && roadmap?.courseId !== currentLesson.courseId) {
+      if (requestedRoadmapKeyRef.current !== sessionKey) {
+        requestedRoadmapKeyRef.current = sessionKey;
+        void Promise.resolve(loadRoadmap(currentLesson.courseId))
+          .catch(() => undefined)
+          .finally(() => {
+            setSettledRoadmapKey(sessionKey);
+          });
+      }
+      if (settledRoadmapKey !== sessionKey) {
+        return;
+      }
+    }
     if (restoredSessionKey.current !== sessionKey) {
       restoredSessionKey.current = sessionKey;
-      const needsReview = currentLesson.requiresMastery && useRoadmapStore.getState().roadmap?.nodes.some(
-        (node) => node.targetLessonId === currentLesson.id && node.status === 'reinforcement'
-      );
+      const activeRoadmap = useRoadmapStore.getState().roadmap;
+      const needsReview =
+        currentLesson.requiresMastery &&
+        activeRoadmap?.courseId === currentLesson.courseId &&
+        activeRoadmap.nodes.some(
+          (node) => node.targetLessonId === currentLesson.id && node.status === 'reinforcement',
+        );
       const position = needsReview
         ? Math.max(0, currentLesson.steps.findIndex((step) => step.type === 'visual_example'))
         : readLessonPosition(account.id, currentLesson, answeredQuestionIds);
@@ -332,7 +353,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     }
     if (isCompleted) clearLessonPosition(account.id, currentLesson);
     else saveLessonPosition(account.id, currentLesson, currentStepIndex, answeredQuestionIds);
-  }, [account, currentLesson, lessonSessionId, lessonId, activeCourse?.id, currentStepIndex, isCompleted, answeredQuestionIds, goToStep]);
+  }, [account, currentLesson, lessonSessionId, lessonId, activeCourse?.id, currentStepIndex, isCompleted, answeredQuestionIds, goToStep, roadmap?.courseId, settledRoadmapKey, loadRoadmap]);
 
   const recentMistakeHints = useMemo(() => {
     const courseId = currentLesson?.courseId;

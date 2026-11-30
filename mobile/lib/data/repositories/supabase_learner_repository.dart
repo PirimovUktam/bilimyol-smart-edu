@@ -29,6 +29,13 @@ class SupabaseLearnerRepository extends ILearnerRepository {
   static int _safeInt(Object? raw, [int fallback = 0]) =>
       raw is num && raw.isFinite ? raw.toInt() : fallback;
 
+  static String _tashkentToday() => DateTime.now()
+      .toUtc()
+      .add(const Duration(hours: 5))
+      .toIso8601String()
+      .split('T')
+      .first;
+
   static String? _sanitizeAvatarUrl(Object? raw) {
     if (raw is! String) return null;
     final trimmed = raw.trim();
@@ -461,10 +468,10 @@ class SupabaseLearnerRepository extends ILearnerRepository {
         },
         courseLearningPlans: courseLearningPlans,
         xp: _safeInt(gamifyData?['xp']),
-        streakDays: _safeInt(gamifyData?['streak_days'], 1),
+        streakDays: _safeInt(gamifyData?['streak_days']),
         lastActiveDate:
             _nullableString(gamifyData?['last_activity_date']) ??
-            DateTime.now().toIso8601String().split('T').first,
+            _tashkentToday(),
         scoresByCourse: scoresByCourse,
         placementScoreByCourse: placementScoreByCourse,
         placementCefrByCourse: placementCefrByCourse,
@@ -1305,6 +1312,75 @@ class SupabaseLearnerRepository extends ILearnerRepository {
     } catch (_) {
       rethrow;
     }
+  }
+
+  @override
+  Future<void> recordSessionHeartbeat({
+    required String sessionId,
+    required String courseId,
+    String? lessonId,
+    required String platform,
+  }) async {
+    if (SupabaseConfig.isDemoModeActive) {
+      return _fallbackRepo.recordSessionHeartbeat(
+        sessionId: sessionId,
+        courseId: courseId,
+        lessonId: lessonId,
+        platform: platform,
+      );
+    }
+    final client = await _requireClientAsync();
+    if (client.auth.currentUser == null) {
+      throw StateError('Autentifikatsiyadan o‘tilmagan.');
+    }
+    await client.rpc<Object?>(
+      'record_session_heartbeat',
+      params: {
+        'p_session_id': sessionId,
+        'p_course_id': courseId,
+        'p_lesson_id': lessonId,
+        'p_platform': platform,
+      },
+    );
+  }
+
+  @override
+  Future<bool> getLearningReminders() async {
+    if (SupabaseConfig.isDemoModeActive) {
+      return _fallbackRepo.getLearningReminders();
+    }
+    final client = await _requireClientAsync();
+    final user = client.auth.currentUser;
+    if (user == null) {
+      throw StateError('Autentifikatsiyadan o‘tilmagan.');
+    }
+    final row = await client
+        .from('user_preferences')
+        .select('notifications_enabled')
+        .eq('user_id', user.id)
+        .maybeSingle();
+    if (row == null) return true;
+    final enabled = row['notifications_enabled'];
+    return enabled is bool ? enabled : true;
+  }
+
+  @override
+  Future<bool> setLearningReminders(bool enabled) async {
+    if (SupabaseConfig.isDemoModeActive) {
+      return _fallbackRepo.setLearningReminders(enabled);
+    }
+    final client = await _requireClientAsync();
+    if (client.auth.currentUser == null) {
+      throw StateError('Autentifikatsiyadan o‘tilmagan.');
+    }
+    final result = await client.rpc<Object?>(
+      'set_learning_reminders',
+      params: {'p_enabled': enabled},
+    );
+    if (result is! bool) {
+      throw StateError('Eslatma sozlamasi saqlanmadi.');
+    }
+    return result;
   }
 
   @override

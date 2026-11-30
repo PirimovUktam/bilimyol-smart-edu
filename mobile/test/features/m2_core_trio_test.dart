@@ -1118,9 +1118,9 @@ void main() {
       await tester.pumpAndSettle();
 
       expect(find.text('Davom etish'), findsOneWidget);
-      expect(find.text('0/10 dars'), findsNothing);
+      expect(find.text('0 dars'), findsNothing);
       expect(find.text('Ta’lim yo‘lini ochish'), findsNothing);
-      expect(find.textContaining('2/10 dars'), findsOneWidget);
+      expect(find.text('2 dars'), findsOneWidget);
     });
 
     testWidgets('Bare reset-password deep link without recovery session redirects to /login via GoRouter', (tester) async {

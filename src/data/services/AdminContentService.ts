@@ -3,8 +3,8 @@ import type { Json } from '@/core/config/database.types';
 import { fetchAllPostgrestPages } from '@/core/utils/postgrestPagination';
 import { Course } from '@/domain/entities/Course';
 import { Skill } from '@/domain/entities/Skill';
-import { Lesson } from '@/domain/entities/Lesson';
-import { Question } from '@/domain/entities/Question';
+import { Lesson, LessonStep, LessonStepType } from '@/domain/entities/Lesson';
+import { Question, QuestionType } from '@/domain/entities/Question';
 import { mapCourseSubject } from '@/data/repositories/SupabaseCourseRepository';
 import { isDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import { registerSessionResetHandler } from '@/core/runtime/sessionReset';
@@ -99,6 +99,219 @@ async function ensureDemoStores(): Promise<AdminDemoStores> {
     demoStoresPromise = pending;
   }
   return demoStoresPromise;
+}
+
+const VALID_LESSON_STEP_TYPES = new Set<LessonStepType>([
+  'concept',
+  'formula',
+  'visual_example',
+  'audio_simulation',
+  'interactive_question',
+  'flashcard',
+]);
+
+const VALID_QUESTION_TYPES = new Set<QuestionType>([
+  'multiple_choice',
+  'text_input',
+  'fill_blank',
+  'word_match',
+  'sentence_order',
+  'error_correction',
+  'conversation_completion',
+  'speaking_prompt',
+  'writing_prompt',
+]);
+
+function normalizeAdminText(value: unknown): string {
+  return typeof value === 'string'
+    ? value
+        .trim()
+        .replace(/[’‘`´\u02BB\u02BC]/g, "'")
+        .replace(/\s+/g, ' ')
+        .toLowerCase()
+    : '';
+}
+
+function isDummyStepPayload(step: Partial<LessonStep>): boolean {
+  const titleNorm = normalizeAdminText(step.title);
+  const contentNorm = normalizeAdminText(step.content);
+  if (contentNorm.includes('darsning nazariy qismi...')) {
+    return true;
+  }
+  if (titleNorm === 'asosiy tushuncha' && (!contentNorm || contentNorm === 'darsning nazariy qismi...')) {
+    return true;
+  }
+  return false;
+}
+
+function isDummyQuestionPayload(question: Partial<Question>): boolean {
+  const textNorm = normalizeAdminText(question.text);
+  const explanationNorm = normalizeAdminText(question.explanation);
+  const options = Array.isArray(question.options) ? question.options.map((o) => normalizeAdminText(o)) : [];
+  if (textNorm === "mavzuni to'liq o'zlashtirdingizmi?") {
+    return true;
+  }
+  if (explanationNorm === 'mustahkamlash savoli') {
+    return true;
+  }
+  if (options.some((o) => o === "ha, to'liq")) {
+    return true;
+  }
+  return false;
+}
+
+function validateLessonQuestion(question: unknown, label: string): Question {
+  if (!question || typeof question !== 'object' || Array.isArray(question)) {
+    throw new Error(`${label} obyekti noto‘g‘ri.`);
+  }
+  const q = question as Partial<Question>;
+  if (isDummyQuestionPayload(q)) {
+    throw new Error(`${label} ichida namuna (dummy) o‘zini baholash matnidan foydalanish taqiqlangan.`);
+  }
+  if (typeof q.id !== 'string' || !q.id.trim()) {
+    throw new Error(`${label} identifikatori (id) majburiy.`);
+  }
+  if (typeof q.text !== 'string' || !q.text.trim()) {
+    throw new Error(`${label} savol matni (text) majburiy.`);
+  }
+
+  const qType = q.questionType === undefined ? 'multiple_choice' : q.questionType;
+  if (typeof qType !== 'string' || !VALID_QUESTION_TYPES.has(qType as QuestionType)) {
+    throw new Error(`${label} turi (questionType) noto‘g‘ri.`);
+  }
+  if (qType === 'text_input' || qType === 'fill_blank') {
+    if (!Array.isArray(q.acceptedAnswers) || !q.acceptedAnswers.some((a) => typeof a === 'string' && a.trim().length > 0)) {
+      throw new Error(`${label} uchun kamida bitta to‘g‘ri javob (acceptedAnswers) kiritilishi shart.`);
+    }
+  } else if (qType === 'word_match') {
+    if (!Array.isArray(q.matchPairs) || q.matchPairs.length < 2) {
+      throw new Error(`${label} uchun kamida 2 ta moslashtirish juftligi (matchPairs) kerak.`);
+    }
+  } else if (qType === 'sentence_order') {
+    if (!Array.isArray(q.orderedTokens) || q.orderedTokens.length < 2) {
+      throw new Error(`${label} uchun kamida 2 ta so‘z bo‘lagi (orderedTokens) kerak.`);
+    }
+  } else if (qType === 'speaking_prompt' || qType === 'writing_prompt') {
+    const hasRubric = Array.isArray(q.rubricCriteria) && q.rubricCriteria.length >= 1;
+    const hasSample = typeof q.sampleResponse === 'string' && q.sampleResponse.trim().length > 0;
+    if (!hasRubric && !hasSample) {
+      throw new Error(`${label} uchun baholash mezoni (rubricCriteria) yoki namuna javob (sampleResponse) kerak.`);
+    }
+  } else {
+    if (
+      !Array.isArray(q.options) ||
+      q.options.length < 2 ||
+      q.options.some((opt) => typeof opt !== 'string' || opt.trim().length === 0)
+    ) {
+      throw new Error(`${label} uchun kamida 2 ta bo‘sh bo‘lmagan javob varianti (options) majburiy.`);
+    }
+    if (
+      typeof q.correctIndex !== 'number' ||
+      !Number.isInteger(q.correctIndex) ||
+      q.correctIndex < 0 ||
+      q.correctIndex >= q.options.length
+    ) {
+      throw new Error(`${label} uchun to‘g‘ri javob indeksi (correctIndex) variantlar oralig‘ida bo‘lishi shart.`);
+    }
+  }
+
+  return q as Question;
+}
+
+function validateAdminLessonPayload(lesson: Partial<AdminLessonRecord>): {
+  courseId: string;
+  skillId: string;
+  title: string;
+  steps: LessonStep[];
+  reinforcementExercise: Question | null;
+  isPublished: boolean;
+} {
+  const courseId = typeof lesson.courseId === 'string' ? lesson.courseId.trim() : '';
+  const skillId = typeof lesson.skillId === 'string' ? lesson.skillId.trim() : '';
+  const title = typeof lesson.title === 'string' ? lesson.title.trim() : '';
+  if (!title) {
+    throw new Error('Dars nomi kiritilishi shart.');
+  }
+  if (!courseId || !skillId) {
+    throw new Error('Dars uchun fan (courseId) va ko‘nikma (skillId) majburiy.');
+  }
+  if (!Array.isArray(lesson.steps)) {
+    throw new Error('Dars qadamlari (steps) massivi majburiy.');
+  }
+
+  const isPublished = lesson.isPublished ?? true;
+  const hasReinforcement = lesson.reinforcementExercise !== null && lesson.reinforcementExercise !== undefined;
+  const isUnpublishedDraftMetadataEdit = !isPublished && lesson.steps.length === 0 && !hasReinforcement;
+
+  if (lesson.steps.length === 0 && !isUnpublishedDraftMetadataEdit) {
+    throw new Error('Nashr qilinadigan darsda kamida bitta o‘quv qadami (step) bo‘lishi shart.');
+  }
+
+  const validatedSteps: LessonStep[] = lesson.steps.map((rawStep, index) => {
+    if (!rawStep || typeof rawStep !== 'object' || Array.isArray(rawStep)) {
+      throw new Error(`${index + 1}-qadam tuzilmasi noto‘g‘ri.`);
+    }
+    const step = rawStep as Partial<LessonStep>;
+    if (isDummyStepPayload(step)) {
+      throw new Error(`${index + 1}-qadamda namuna (dummy) matndan foydalanish taqiqlangan.`);
+    }
+    if (typeof step.id !== 'string' || !step.id.trim()) {
+      throw new Error(`${index + 1}-qadam identifikatori (id) majburiy.`);
+    }
+    if (typeof step.type !== 'string' || !VALID_LESSON_STEP_TYPES.has(step.type as LessonStepType)) {
+      throw new Error(`${index + 1}-qadam turi (type) noto‘g‘ri.`);
+    }
+    if (typeof step.title !== 'string' || !step.title.trim()) {
+      throw new Error(`${index + 1}-qadam sarlavhasi (title) majburiy.`);
+    }
+
+    const validatedInteractive =
+      step.type === 'interactive_question' &&
+      step.interactiveQuestion !== undefined &&
+      step.interactiveQuestion !== null
+        ? validateLessonQuestion(step.interactiveQuestion, `${index + 1}-qadam savoli`)
+        : undefined;
+
+    if (step.type === 'interactive_question') {
+      if (!validatedInteractive) {
+        throw new Error(`${index + 1}-qadam (interactive_question) uchun interaktiv savol majburiy.`);
+      }
+    } else if (step.type === 'flashcard') {
+      const hasContent = typeof step.content === 'string' && step.content.trim().length > 0;
+      const hasCards = Array.isArray(step.flashcards) && step.flashcards.length > 0;
+      if (!hasContent && !hasCards) {
+        throw new Error(`${index + 1}-qadam (flashcard) uchun matn yoki kartochkalar majburiy.`);
+      }
+    } else if (typeof step.content !== 'string' || !step.content.trim()) {
+      throw new Error(`${index + 1}-qadam matni (content) majburiy.`);
+    }
+
+    const { interactiveQuestion: _droppedInteractive, ...stepRest } = step as LessonStep;
+    return {
+      ...stepRest,
+      id: step.id.trim(),
+      stepNumber: typeof step.stepNumber === 'number' && step.stepNumber > 0 ? step.stepNumber : index + 1,
+      title: step.title.trim(),
+      content: typeof step.content === 'string' ? step.content : '',
+      ...(validatedInteractive ? { interactiveQuestion: validatedInteractive } : {}),
+    };
+  });
+
+  let validatedReinforcement: Question | null = null;
+  if (hasReinforcement) {
+    validatedReinforcement = validateLessonQuestion(lesson.reinforcementExercise, 'Mustahkamlash savoli');
+  } else if (isPublished) {
+    throw new Error('Nashr qilinadigan dars uchun haqiqiy mustahkamlash savoli (reinforcementExercise) majburiy.');
+  }
+
+  return {
+    courseId,
+    skillId,
+    title,
+    steps: validatedSteps,
+    reinforcementExercise: validatedReinforcement,
+    isPublished,
+  };
 }
 
 export class AdminContentService {
@@ -432,39 +645,28 @@ export class AdminContentService {
   }
 
   async saveLesson(lesson: Partial<AdminLessonRecord>): Promise<AdminLessonRecord> {
-    const id = lesson.id || `lesson_${Date.now()}`;
+    const isLiveSupabase = isSupabaseConfigured && !isDemoRuntimeActive();
+    if (isLiveSupabase) {
+      await this.requireAdminSession();
+    }
+
+    const validated = validateAdminLessonPayload(lesson);
+    const id = lesson.id?.trim() || `lesson_${Date.now()}`;
     const newLesson: AdminLessonRecord = {
       id,
-      courseId: lesson.courseId || 'course_math_01',
-      skillId: lesson.skillId || 'skill_math_functions',
-      title: lesson.title || 'Yangi Dars',
+      courseId: validated.courseId,
+      skillId: validated.skillId,
+      title: validated.title,
       estimatedMinutes: lesson.estimatedMinutes || 15,
       summary: lesson.summary || '',
-      steps: lesson.steps ?? [
-        {
-          id: `step_${Date.now()}_1`,
-          stepNumber: 1,
-          type: 'concept',
-          title: 'Asosiy tushuncha',
-          content: 'Darsning nazariy qismi...',
-        },
-      ],
-      reinforcementExercise: lesson.reinforcementExercise !== undefined ? lesson.reinforcementExercise : {
-        id: `q_reinf_${id}`,
-        courseId: lesson.courseId || 'course_math_01',
-        skillId: lesson.skillId || 'skill_math_functions',
-        text: 'Mavzuni to‘liq o‘zlashtirdingizmi?',
-        options: ['Ha, to‘liq', 'Qisman', 'Yana takrorlash kerak', 'Boshqatdan'],
-        difficulty: 'medium',
-        explanation: 'Mustahkamlash savoli',
-      },
-      isPublished: lesson.isPublished ?? true,
+      steps: validated.steps,
+      reinforcementExercise: validated.reinforcementExercise,
+      isPublished: validated.isPublished,
       isArchived: lesson.isArchived ?? false,
       updatedAt: new Date().toISOString(),
     };
 
-    if (isSupabaseConfigured && !isDemoRuntimeActive()) {
-      await this.requireAdminSession();
+    if (isLiveSupabase) {
       const { data, error } = await supabase.rpc('admin_save_lesson', { p_lesson: {
         id: newLesson.id,
         course_id: newLesson.courseId,
@@ -493,6 +695,33 @@ export class AdminContentService {
   async toggleLessonPublish(lessonId: string, isPublished: boolean): Promise<void> {
     if (isSupabaseConfigured && !isDemoRuntimeActive()) {
       await this.requireAdminSession();
+      if (isPublished) {
+        const { data: row, error: fetchError } = await supabase
+          .from('admin_lessons')
+          .select('id,course_id,skill_id,title,estimated_minutes,summary,steps,reinforcement_exercise,is_archived')
+          .eq('id', lessonId)
+          .single();
+        if (fetchError || !row) {
+          throw new Error(fetchError?.message ?? 'Dars topilmadi.');
+        }
+        validateAdminLessonPayload({
+          id: row.id,
+          courseId: row.course_id,
+          skillId: row.skill_id,
+          title: row.title,
+          estimatedMinutes: row.estimated_minutes ?? 15,
+          summary: row.summary ?? '',
+          steps: Array.isArray(row.steps) ? (row.steps as unknown as AdminLessonRecord['steps']) : [],
+          reinforcementExercise:
+            row.reinforcement_exercise &&
+            typeof row.reinforcement_exercise === 'object' &&
+            !Array.isArray(row.reinforcement_exercise)
+              ? (row.reinforcement_exercise as unknown as AdminLessonRecord['reinforcementExercise'])
+              : null,
+          isPublished: true,
+          isArchived: row.is_archived ?? false,
+        });
+      }
       const { error } = await supabase
         .from('lessons')
         .update({ is_published: isPublished, updated_at: new Date().toISOString() })
@@ -502,7 +731,14 @@ export class AdminContentService {
     }
     const stores = await ensureDemoStores();
     const l = stores.lessons.find((item) => item.id === lessonId);
-    if (l) l.isPublished = isPublished;
+    if (!l) {
+      if (isPublished) throw new Error('Dars topilmadi.');
+      return;
+    }
+    if (isPublished) {
+      validateAdminLessonPayload({ ...l, isPublished: true });
+    }
+    l.isPublished = isPublished;
   }
 
   async toggleLessonArchive(lessonId: string, isArchived: boolean): Promise<void> {

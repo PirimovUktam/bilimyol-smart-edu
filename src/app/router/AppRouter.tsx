@@ -16,6 +16,7 @@ import { useAuth, type AuthCallbackResult } from '@/core/context/AuthContext';
 import { isProtectedAuthReady } from '@/core/utils/authGuards';
 import { hasStartedCourse, pendingFoundationLesson } from '@/domain/personalization/learningStart';
 import { activeLearningTracker } from '@/core/services/ActiveLearningTracker';
+import { registerSessionResetHandler } from '@/core/runtime/sessionReset';
 import { Button } from '@/presentation/components/Button';
 import { withMotionPreferences } from '@/presentation/components/withMotionPreferences';
 
@@ -111,8 +112,7 @@ const views = [
 
 type AppView = typeof views[number];
 
-const readRoute = () => {
-  const { pathname, search, hash } = window.location;
+const readRouteFromParts = (pathname: string, search: string, hash: string) => {
   const path = pathname.toLowerCase().slice(1);
   const params = new URLSearchParams(search);
   const candidates = [path, params.get('view'), hash.slice(1).toLowerCase()];
@@ -122,8 +122,85 @@ const readRoute = () => {
   return { view, lessonId: view === 'lesson' ? params.get('lessonId') : null };
 };
 
+const readRoute = () =>
+  readRouteFromParts(window.location.pathname, window.location.search, window.location.hash);
+
 const standaloneViews = new Set<AppView>(['welcome', 'tour', 'login', 'register', 'forgot-password', 'reset-password', 'callback', 'pitch', 'demo']);
 const learningViews = new Set<AppView>(['lesson', 'placement', 'roadmap', 'knowledge-map', 'ai-tutor']);
+const RETURN_TO_STORAGE_KEY = 'bilimyol_return_to';
+const BLOCKED_RETURN_TO_VIEWS = new Set<AppView>([
+  'welcome',
+  'tour',
+  'login',
+  'register',
+  'forgot-password',
+  'reset-password',
+  'callback',
+  'pitch',
+  'demo',
+]);
+
+function parseSafeReturnTo(raw: string | null | undefined): {
+  relativeUrl: string;
+  view: AppView;
+  lessonId: string | null;
+} | null {
+  if (typeof raw !== 'string') return null;
+  const trimmed = raw.trim();
+  if (!trimmed.startsWith('/') || trimmed.startsWith('//') || trimmed.startsWith('/\\')) {
+    return null;
+  }
+  for (let i = 0; i < trimmed.length; i += 1) {
+    const code = trimmed.charCodeAt(i);
+    if (code <= 0x1f || code === 0x7f) return null;
+  }
+  try {
+    const parsed = new URL(trimmed, 'https://bilimyol.local');
+    if (parsed.origin !== 'https://bilimyol.local') return null;
+    const { view, lessonId } = readRouteFromParts(parsed.pathname, parsed.search, parsed.hash);
+    if (BLOCKED_RETURN_TO_VIEWS.has(view) || standaloneViews.has(view)) {
+      return null;
+    }
+    return {
+      relativeUrl: parsed.pathname + parsed.search + parsed.hash,
+      view,
+      lessonId,
+    };
+  } catch {
+    return null;
+  }
+}
+
+function saveReturnToFromLocation(): void {
+  const raw = window.location.pathname + window.location.search + window.location.hash;
+  const safe = parseSafeReturnTo(raw);
+  if (!safe) return;
+  try {
+    globalThis.sessionStorage?.setItem(RETURN_TO_STORAGE_KEY, safe.relativeUrl);
+  } catch {
+    /* Optional browser storage. */
+  }
+}
+
+function clearReturnTo(): void {
+  try {
+    globalThis.sessionStorage?.removeItem(RETURN_TO_STORAGE_KEY);
+  } catch {
+    /* Optional browser storage. */
+  }
+}
+
+function consumeReturnTo(): { relativeUrl: string; view: AppView; lessonId: string | null } | null {
+  try {
+    const raw = globalThis.sessionStorage?.getItem(RETURN_TO_STORAGE_KEY);
+    globalThis.sessionStorage?.removeItem(RETURN_TO_STORAGE_KEY);
+    return parseSafeReturnTo(raw);
+  } catch {
+    return null;
+  }
+}
+
+registerSessionResetHandler(() => clearReturnTo());
 
 export { type AppView };
 
@@ -214,17 +291,24 @@ export function AppRouter() {
       }
       if (!hasUsableAuth) return;
       if (isAdmin) {
+        clearReturnTo();
         navigate('admin', undefined, true);
         return;
       }
       if (setupError || (learnerId && readyLearner === learnerId && (isDemoMode || learnerProfile?.id === learnerId))) {
-        navigate(
-          setupError || (activeCourse && hasStartedCourse(activeCourse, learnerProfile))
-            ? 'dashboard'
-            : 'course-selection',
-          undefined,
-          true,
-        );
+        const canRestore = !setupError && Boolean(activeCourse && hasStartedCourse(activeCourse, learnerProfile));
+        const returnTarget = consumeReturnTo();
+        if (canRestore && returnTarget && returnTarget.view !== 'admin') {
+          navigate(returnTarget.view, returnTarget.lessonId ?? undefined, true);
+        } else {
+          navigate(
+            setupError || (activeCourse && hasStartedCourse(activeCourse, learnerProfile))
+              ? 'dashboard'
+              : 'course-selection',
+            undefined,
+            true,
+          );
+        }
       }
       return;
     }
@@ -233,11 +317,21 @@ export function AppRouter() {
       return;
     }
     if (isLoading || isShowcase || isTourView || view === 'reset-password') return;
-    if (!hasUsableAuth && isWorkspace) navigate('login', undefined, true);
-    else if (hasUsableAuth && !isWorkspace) {
-      if (isAdmin) navigate('admin', undefined, true);
-      else if (setupError || (learnerId && readyLearner === learnerId && (isDemoMode || learnerProfile?.id === learnerId))) {
-        navigate(setupError || (activeCourse && hasStartedCourse(activeCourse, learnerProfile)) ? 'dashboard' : 'course-selection', undefined, true);
+    if (!hasUsableAuth && isWorkspace) {
+      saveReturnToFromLocation();
+      navigate('login', undefined, true);
+    } else if (hasUsableAuth && !isWorkspace) {
+      if (isAdmin) {
+        clearReturnTo();
+        navigate('admin', undefined, true);
+      } else if (setupError || (learnerId && readyLearner === learnerId && (isDemoMode || learnerProfile?.id === learnerId))) {
+        const canRestore = !setupError && Boolean(activeCourse && hasStartedCourse(activeCourse, learnerProfile));
+        const returnTarget = consumeReturnTo();
+        if (canRestore && returnTarget && returnTarget.view !== 'admin') {
+          navigate(returnTarget.view, returnTarget.lessonId ?? undefined, true);
+        } else {
+          navigate(setupError || (activeCourse && hasStartedCourse(activeCourse, learnerProfile)) ? 'dashboard' : 'course-selection', undefined, true);
+        }
       }
     } else if (hasUsableAuth && isAdmin && view !== 'admin' && view !== 'profile') {
       navigate('admin', undefined, true);
@@ -247,7 +341,13 @@ export function AppRouter() {
   const courseId = activeCourse?.id;
   const trackLesson = useLessonStore((state) => {
     const current = state.currentLesson;
-    return view === 'lesson' && current?.courseId === courseId && current?.id === lessonId ? lessonId : null;
+    if (view !== 'lesson' || current?.courseId !== courseId || current?.id !== lessonId) {
+      return null;
+    }
+    if (current.isDeterministicFallback === true || current.id.startsWith('lesson_fallback_')) {
+      return null;
+    }
+    return lessonId;
   });
   const tracking = Boolean(learnerId && !isDemoMode && session && courseId && learningViews.has(view));
   useEffect(() => {
@@ -329,7 +429,7 @@ export function AppRouter() {
       case 'callback':
         return <LazyAuthCallbackView onSettled={setCallbackResult} onNavigateLogin={login} />;
       case 'profile':
-        return <LazyProfileView onSignOut={login} onChooseSubject={() => navigate('course-selection')}
+        return <LazyProfileView key={profile?.id ?? 'anon'} onSignOut={login} onChooseSubject={() => navigate('course-selection')}
           onOpenLearningPlan={() => navigate('onboarding')} onReplayTour={() => navigate('tour')} />;
       case 'course-selection':
         return <LazyCourseSelectionView onSelectCourse={(id) => {

@@ -101,8 +101,18 @@ class InMemoryLearnerRepository extends ILearnerRepository {
   final Set<String> _processedActionKeys = {};
   final Set<String> _recordedActivityDates = {};
   final Map<String, Map<String, _SkillBaseline>> _skillBaselines = {};
+  final Map<String, int> _heartbeatSecondsByDate = {};
+  final Map<String, DateTime> _sessionLastHeartbeatAt = {};
+  bool _learningRemindersEnabled = true;
 
   LearnerProfile _profile = _defaultProfile();
+
+  static String _tashkentToday() => DateTime.now()
+      .toUtc()
+      .add(const Duration(hours: 5))
+      .toIso8601String()
+      .split('T')
+      .first;
 
   static LearnerProfile _defaultProfile() => LearnerProfile(
     id: 'learner_mobile_01',
@@ -112,8 +122,8 @@ class InMemoryLearnerRepository extends ILearnerRepository {
     dailyMinutes: 15,
     initialLevel: InitialLevel.intermediate,
     xp: 0,
-    streakDays: 1,
-    lastActiveDate: DateTime.now().toIso8601String().split('T').first,
+    streakDays: 0,
+    lastActiveDate: '',
     scoresByCourse: {},
     completedLessonIds: [],
     completedNodeIds: [],
@@ -220,6 +230,19 @@ class InMemoryLearnerRepository extends ILearnerRepository {
         }
       }
 
+      final heartbeatJson = decoded['heartbeatSecondsByDate'];
+      final parsedHeartbeat = <String, int>{};
+      if (heartbeatJson is Map) {
+        for (final entry in heartbeatJson.entries) {
+          if (entry.key is String && entry.value is num) {
+            parsedHeartbeat[entry.key as String] = (entry.value as num).toInt();
+          }
+        }
+      }
+      final parsedReminders = decoded['learningReminders'] is bool
+          ? decoded['learningReminders'] as bool
+          : true;
+
       if (_hydrationEpoch != epoch) return;
       _profile = parsedProfile;
       _answerAttempts
@@ -237,6 +260,11 @@ class InMemoryLearnerRepository extends ILearnerRepository {
       _skillBaselines
         ..clear()
         ..addAll(parsedBaselines);
+      _heartbeatSecondsByDate
+        ..clear()
+        ..addAll(parsedHeartbeat);
+      _sessionLastHeartbeatAt.clear();
+      _learningRemindersEnabled = parsedReminders;
     } catch (_) {
       // Corrupt snapshot payloads are ignored safely so fresh demo state loads.
     } finally {
@@ -304,6 +332,8 @@ class InMemoryLearnerRepository extends ILearnerRepository {
                 skillEntry.key: skillEntry.value.toJson(),
             },
         },
+        'heartbeatSecondsByDate': _heartbeatSecondsByDate,
+        'learningReminders': _learningRemindersEnabled,
       };
       final encoded = jsonEncode(payload);
       await store.setDemoLearnerSnapshot(encoded);
@@ -913,7 +943,7 @@ class InMemoryLearnerRepository extends ILearnerRepository {
 
       final prevProfile = _profile;
       final prevWasDirty = _dirtySnapshotPendingPersist;
-      final today = DateTime.now().toIso8601String().split('T').first;
+      final today = _tashkentToday();
       final actionKey = isCorrect ? 'answer_correct_$questionId' : null;
       final attemptKeyMarker =
           explicitKey != null ? 'attempt_key:$explicitKey' : null;
@@ -1304,10 +1334,11 @@ class InMemoryLearnerRepository extends ILearnerRepository {
           lessonsCompleted += ev.lessonsCompleted;
         }
       }
+      final heartbeatMinutes = (_heartbeatSecondsByDate[dateStr] ?? 0) ~/ 60;
       result.add(
         DailyActivitySummary(
           date: dateStr,
-          activeMinutes: (questionsAnswered * 1.5).round(),
+          activeMinutes: (questionsAnswered * 1.5).round() + heartbeatMinutes,
           xpEarned: xpEarned,
           lessonsCompleted: lessonsCompleted,
           questionsAnswered: questionsAnswered,
@@ -1317,6 +1348,57 @@ class InMemoryLearnerRepository extends ILearnerRepository {
       );
     }
     return result;
+  }
+
+  @override
+  Future<void> recordSessionHeartbeat({
+    required String sessionId,
+    required String courseId,
+    String? lessonId,
+    required String platform,
+  }) {
+    return _runSerializedMutation((epoch) async {
+      await _ensureHydrated();
+      if (epoch != _hydrationEpoch) return;
+      final now = DateTime.now().toUtc();
+      final today = _tashkentToday();
+      final prev = _sessionLastHeartbeatAt[sessionId];
+      var addedSeconds = 0;
+      if (prev != null) {
+        final elapsed = now.difference(prev).inSeconds;
+        if (elapsed > 0 && elapsed <= 300) {
+          addedSeconds = elapsed.clamp(1, 60);
+        } else if (elapsed == 0) {
+          addedSeconds = 30;
+        }
+      }
+      _sessionLastHeartbeatAt[sessionId] = now;
+      if (addedSeconds > 0) {
+        _heartbeatSecondsByDate[today] =
+            (_heartbeatSecondsByDate[today] ?? 0) + addedSeconds;
+        _applyDailyActivityInMemory(today);
+        _markDirty();
+        await _persistSnapshot(expectedEpoch: epoch);
+      }
+    });
+  }
+
+  @override
+  Future<bool> getLearningReminders() async {
+    await _ensureHydrated();
+    return _learningRemindersEnabled;
+  }
+
+  @override
+  Future<bool> setLearningReminders(bool enabled) {
+    return _runSerializedMutation((epoch) async {
+      await _ensureHydrated();
+      if (epoch != _hydrationEpoch) return _learningRemindersEnabled;
+      _learningRemindersEnabled = enabled;
+      _markDirty();
+      await _persistSnapshot(expectedEpoch: epoch);
+      return _learningRemindersEnabled;
+    });
   }
 
   bool _addXpInMemory(int amount, [String? actionIdempotencyKey]) {
@@ -1351,7 +1433,7 @@ class InMemoryLearnerRepository extends ILearnerRepository {
   }
 
   bool _applyDailyActivityInMemory([String? dateStr]) {
-    final today = dateStr ?? DateTime.now().toIso8601String().split('T').first;
+    final today = dateStr ?? _tashkentToday();
     if (_recordedActivityDates.contains(today)) {
       return false;
     }
@@ -1363,7 +1445,9 @@ class InMemoryLearnerRepository extends ILearnerRepository {
     if (lastDate.isEmpty) {
       newStreak = 1;
     } else if (lastDate == today) {
-      // unchanged
+      if (newStreak <= 0) {
+        newStreak = 1;
+      }
     } else {
       try {
         final prevDt = DateTime.parse(lastDate);
@@ -1418,6 +1502,9 @@ class InMemoryLearnerRepository extends ILearnerRepository {
     _processedActionKeys.clear();
     _recordedActivityDates.clear();
     _skillBaselines.clear();
+    _heartbeatSecondsByDate.clear();
+    _sessionLastHeartbeatAt.clear();
+    _learningRemindersEnabled = true;
     final clearOp = _pendingClearChain.then(
       (_) => storage.clearDemoLearnerSnapshot(),
     );

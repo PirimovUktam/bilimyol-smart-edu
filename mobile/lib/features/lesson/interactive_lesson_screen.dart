@@ -1,5 +1,7 @@
 import 'dart:async';
+import 'dart:math' as math;
 
+import 'package:flutter/foundation.dart' show TargetPlatform, defaultTargetPlatform;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -20,6 +22,7 @@ import '../../core/widgets/math_formula_widget.dart';
 import '../../domain/entities/course.dart';
 import '../../domain/entities/lesson.dart';
 import '../../domain/entities/question.dart';
+import '../../domain/repositories/i_learner_repository.dart';
 import '../../domain/services/i_ai_tutor_service.dart';
 import '../../domain/usecases/submit_lesson_answer_use_case.dart';
 import '../ai_tutor/ai_tutor_screen.dart';
@@ -40,14 +43,186 @@ class InteractiveLessonScreen extends ConsumerStatefulWidget {
 }
 
 class _InteractiveLessonScreenState
-    extends ConsumerState<InteractiveLessonScreen> {
+    extends ConsumerState<InteractiveLessonScreen>
+    with WidgetsBindingObserver {
+  static final math.Random _uuidRandom = math.Random.secure();
   final TextEditingController _textController = TextEditingController();
   String? _lastTextStepKey;
   String? _inlineSuccessMessage;
   Timer? _successBannerTimer;
   bool _exitDialogOpen = false;
+  bool _completionDialogOpen = false;
+  Timer? _heartbeatTimer;
+  String? _heartbeatSessionId;
+  String? _heartbeatCourseId;
+  String? _heartbeatLessonId;
+  bool _heartbeatIsFormative = false;
+  bool _heartbeatActive = false;
+  bool _heartbeatDisposed = false;
+  ILearnerRepository? _heartbeatRepo;
+  ProviderSubscription<LessonSessionState>? _lessonSessionSub;
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addObserver(this);
+    _heartbeatRepo = ref.read(learnerRepositoryProvider);
+    _lessonSessionSub = ref.listenManual<LessonSessionState>(
+      lessonSessionNotifierProvider,
+      (_, next) => _syncHeartbeatForState(next),
+    );
+    _syncHeartbeatForState(ref.read(lessonSessionNotifierProvider));
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state == AppLifecycleState.paused ||
+        state == AppLifecycleState.inactive ||
+        state == AppLifecycleState.hidden ||
+        state == AppLifecycleState.detached) {
+      _flushCurrentHeartbeat();
+    }
+  }
+
+  static String _generateUuidV4() {
+    final bytes = List<int>.generate(16, (_) => _uuidRandom.nextInt(256));
+    bytes[6] = (bytes[6] & 0x0f) | 0x40;
+    bytes[8] = (bytes[8] & 0x3f) | 0x80;
+    String hex(int n) => n.toRadixString(16).padLeft(2, '0');
+    final h = bytes.map(hex).join();
+    return '${h.substring(0, 8)}-${h.substring(8, 12)}-${h.substring(12, 16)}-${h.substring(16, 20)}-${h.substring(20, 32)}';
+  }
+
+  static String _resolvePlatform() =>
+      defaultTargetPlatform == TargetPlatform.iOS ? 'ios' : 'android';
+
+  void _syncHeartbeatForState(LessonSessionState state) {
+    if (_heartbeatDisposed) return;
+    if (mounted) {
+      _heartbeatRepo = ref.read(learnerRepositoryProvider);
+    }
+    final lesson = state.lesson;
+    if (lesson == null || state.isLoading || state.isCompleted) {
+      if (_heartbeatActive) {
+        final sessionId = _heartbeatSessionId;
+        final courseId = _heartbeatCourseId;
+        final lessonId = _heartbeatLessonId;
+        _stopHeartbeatSession();
+        if (sessionId != null && courseId != null) {
+          unawaited(
+            _emitHeartbeat(
+              sessionId: sessionId,
+              courseId: courseId,
+              lessonId: lessonId,
+            ),
+          );
+        }
+      }
+      return;
+    }
+    final targetLessonId = lesson.isFormativePractice ? null : lesson.id;
+    if (_heartbeatActive &&
+        _heartbeatCourseId == lesson.courseId &&
+        _heartbeatLessonId == targetLessonId &&
+        _heartbeatIsFormative == lesson.isFormativePractice) {
+      return;
+    }
+    if (_heartbeatActive) {
+      final prevSessionId = _heartbeatSessionId;
+      final prevCourseId = _heartbeatCourseId;
+      final prevLessonId = _heartbeatLessonId;
+      _stopHeartbeatSession();
+      if (prevSessionId != null && prevCourseId != null) {
+        unawaited(
+          _emitHeartbeat(
+            sessionId: prevSessionId,
+            courseId: prevCourseId,
+            lessonId: prevLessonId,
+          ),
+        );
+      }
+    }
+    _startHeartbeatSession(
+      courseId: lesson.courseId,
+      lessonId: targetLessonId,
+      isFormative: lesson.isFormativePractice,
+    );
+  }
+
+  void _startHeartbeatSession({
+    required String courseId,
+    required String? lessonId,
+    required bool isFormative,
+  }) {
+    final sessionId = _generateUuidV4();
+    _heartbeatSessionId = sessionId;
+    _heartbeatCourseId = courseId;
+    _heartbeatLessonId = lessonId;
+    _heartbeatIsFormative = isFormative;
+    _heartbeatActive = true;
+    _heartbeatTimer?.cancel();
+    _heartbeatTimer = Timer.periodic(
+      const Duration(seconds: 30),
+      (_) => _flushCurrentHeartbeat(),
+    );
+    unawaited(
+      _emitHeartbeat(
+        sessionId: sessionId,
+        courseId: courseId,
+        lessonId: lessonId,
+      ),
+    );
+  }
+
+  void _stopHeartbeatSession() {
+    _heartbeatTimer?.cancel();
+    _heartbeatTimer = null;
+    _heartbeatActive = false;
+    _heartbeatSessionId = null;
+    _heartbeatCourseId = null;
+    _heartbeatLessonId = null;
+    _heartbeatIsFormative = false;
+  }
+
+  void _flushCurrentHeartbeat() {
+    if (!_heartbeatActive) return;
+    final sessionId = _heartbeatSessionId;
+    final courseId = _heartbeatCourseId;
+    final lessonId = _heartbeatLessonId;
+    if (sessionId == null || courseId == null) return;
+    unawaited(
+      _emitHeartbeat(
+        sessionId: sessionId,
+        courseId: courseId,
+        lessonId: lessonId,
+      ),
+    );
+  }
+
+  Future<void> _emitHeartbeat({
+    required String sessionId,
+    required String courseId,
+    required String? lessonId,
+  }) async {
+    final repo = _heartbeatRepo;
+    if (repo == null) return;
+    try {
+      await repo.recordSessionHeartbeat(
+        sessionId: sessionId,
+        courseId: courseId,
+        lessonId: lessonId,
+        platform: _resolvePlatform(),
+      );
+    } catch (_) {
+      return;
+    }
+    if (!_heartbeatDisposed && mounted) {
+      ref.invalidate(dailyActivityProvider);
+    }
+  }
 
   void _exitLessonToCallerOrRoadmap(BuildContext context) {
+    _flushCurrentHeartbeat();
     ScaffoldMessenger.of(context).clearSnackBars();
     if (context.canPop()) {
       final matches =
@@ -131,6 +306,24 @@ class _InteractiveLessonScreenState
 
   @override
   void dispose() {
+    _heartbeatDisposed = true;
+    _lessonSessionSub?.close();
+    _lessonSessionSub = null;
+    WidgetsBinding.instance.removeObserver(this);
+    final sessionId = _heartbeatSessionId;
+    final courseId = _heartbeatCourseId;
+    final lessonId = _heartbeatLessonId;
+    final wasActive = _heartbeatActive;
+    _stopHeartbeatSession();
+    if (wasActive && sessionId != null && courseId != null) {
+      unawaited(
+        _emitHeartbeat(
+          sessionId: sessionId,
+          courseId: courseId,
+          lessonId: lessonId,
+        ),
+      );
+    }
     _successBannerTimer?.cancel();
     _textController.dispose();
     super.dispose();
@@ -798,8 +991,7 @@ class _InteractiveLessonScreenState
                               : lessonState.selectedOptionIndex != null);
                       final canAdvanceAfterQuiz = q != null &&
                           lessonState.answerResult != null &&
-                          ((q.isSelfAssessed &&
-                                  lessonState.answerResult!.isCorrect) ||
+                          (lessonState.answerResult!.isCorrect ||
                               (lesson.requiresMastery &&
                                   lesson.alternateExercise == null));
                       final wrongRevealNonMastery =
@@ -1154,7 +1346,8 @@ class _InteractiveLessonScreenState
     final notifier = ref.read(lessonSessionNotifierProvider.notifier);
     final selectedIdx = lessonState.selectedOptionIndex;
     final result = lessonState.answerResult;
-    final reveal = result != null && !result.isCorrect;
+    final reveal =
+        result != null && (!result.isCorrect || !question.isSelfAssessed);
     final correctText = result?.correctOption ?? '';
     final isRu = lang == 'ru';
 
@@ -2059,7 +2252,89 @@ class _InteractiveLessonScreenState
     final lessonState = ref.read(lessonSessionNotifierProvider);
     final result = lessonState.answerResult;
     final lesson = lessonState.lesson;
-    if (result == null || result.isCorrect) return const SizedBox.shrink();
+    if (result == null) return const SizedBox.shrink();
+    if (result.isCorrect) {
+      if (question.isSelfAssessed) return const SizedBox.shrink();
+      final optionFeedback =
+          (result.optionFeedback != null &&
+                  result.optionFeedback!.trim().isNotEmpty)
+              ? result.optionFeedback!.trim()
+              : question
+                    .localizedOptionFeedback(result.selectedOption, lang)
+                    ?.trim();
+      final rawExplanation = question.localizedExplanation(lang).trim().isNotEmpty
+          ? question.localizedExplanation(lang).trim()
+          : result.explanation.trim();
+      final hasOptionFeedback =
+          optionFeedback != null && optionFeedback.isNotEmpty;
+      final hasExplanation =
+          rawExplanation.isNotEmpty && rawExplanation != optionFeedback;
+      if (!hasOptionFeedback && !hasExplanation) {
+        return const SizedBox.shrink();
+      }
+      final isRu = lang == 'ru';
+      return Semantics(
+        liveRegion: true,
+        child: Container(
+          width: double.infinity,
+          margin: const EdgeInsets.only(top: 10),
+          padding: const EdgeInsets.all(14),
+          decoration: BoxDecoration(
+            color: Color.alphaBlend(c.successSoft, c.paper),
+            borderRadius: BorderRadius.circular(14),
+            border: Border.all(color: c.success.withValues(alpha: 0.35)),
+          ),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Row(
+                children: [
+                  Icon(
+                    Icons.check_circle_rounded,
+                    size: 18,
+                    color: c.successText,
+                  ),
+                  const SizedBox(width: 8),
+                  Expanded(
+                    child: Text(
+                      isRu ? 'Пояснение' : 'Tushuntirish',
+                      style: AppTypography.ui(
+                        fontSize: 13,
+                        fontWeight: FontWeight.w800,
+                        color: c.successText,
+                      ),
+                    ),
+                  ),
+                ],
+              ),
+              if (hasOptionFeedback) ...[
+                const SizedBox(height: 6),
+                LearningTextWidget(
+                  text: optionFeedback,
+                  style: AppTypography.ui(
+                    fontSize: 12.5,
+                    fontWeight: FontWeight.w700,
+                    height: 1.4,
+                    color: c.ink,
+                  ),
+                ),
+              ],
+              if (hasExplanation) ...[
+                const SizedBox(height: 6),
+                LearningTextWidget(
+                  text: rawExplanation,
+                  style: AppTypography.ui(
+                    fontSize: 12.5,
+                    height: 1.4,
+                    color: c.graphite,
+                  ),
+                ),
+              ],
+            ],
+          ),
+        ),
+      );
+    }
     final isRu = lang == 'ru';
     final isTextOrRich = !question.usesOptionSelection;
     final localizedOpts = question.localizedOptions(lang);
@@ -2416,7 +2691,6 @@ class _InteractiveLessonScreenState
         );
       } else {
         _showInlineSuccess(s.correctAnswerToast);
-        await notifier.nextStep(uiLocale: lang);
       }
     }
   }
@@ -2438,34 +2712,169 @@ class _InteractiveLessonScreenState
       return;
     }
     if (ref.read(lessonSessionNotifierProvider).isCompleted) {
-      _showLessonCompleted(context);
+      unawaited(_showLessonCompleted(context));
     }
   }
 
-  void _showLessonCompleted(BuildContext context) {
+  Future<void> _showLessonCompleted(BuildContext context) async {
+    if (_completionDialogOpen || !mounted) return;
+    _completionDialogOpen = true;
+    _flushCurrentHeartbeat();
     final c = AppSemanticColors.of(context);
     final s = _resolveStrings(context);
-    final isFormative =
-        ref.read(lessonSessionNotifierProvider).lesson?.isFormativePractice ==
-        true;
-    final snackBg = c.isDark ? c.success : c.successText;
-    final snackFg = c.isDark ? c.canvas : Colors.white;
-    ScaffoldMessenger.of(context)
-      ..hideCurrentSnackBar()
-      ..showSnackBar(
-        SnackBar(
-          content: Text(
-            isFormative ? s.lessonFormativeCompletedBody : s.lessonCompletedToast,
-            style: AppTypography.ui(
-              fontSize: 13.5,
-              fontWeight: FontWeight.w700,
-              color: snackFg,
+    final lang = s.isRu ? 'ru' : 'uz';
+    final lessonState = ref.read(lessonSessionNotifierProvider);
+    final lesson = lessonState.lesson;
+    final isFormative = lesson?.isFormativePractice == true;
+    final profile = ref.read(learnerStateNotifierProvider).valueOrNull;
+    final xpLabel = isFormative
+        ? s.lessonFormativeXpBadge
+        : (profile != null ? s.lessonCompletedTotalXp(profile.xp) : '+20 XP');
+    final stepIdx = lesson != null && lesson.steps.isNotEmpty
+        ? lessonState.currentStepIndex.clamp(0, lesson.steps.length - 1)
+        : -1;
+    final lastQuestion = stepIdx >= 0
+        ? lesson!.steps[stepIdx].interactiveQuestion
+        : null;
+    final finalExplanation = !isFormative && lastQuestion != null
+        ? (lastQuestion.localizedExplanation(lang).trim().isNotEmpty
+              ? lastQuestion.localizedExplanation(lang).trim()
+              : (lessonState.answerResult?.explanation.trim() ?? ''))
+        : '';
+    try {
+      await showDialog<void>(
+        context: context,
+        barrierDismissible: false,
+        builder: (dialogCtx) => AlertDialog(
+          title: Row(
+            children: [
+              Icon(Icons.celebration_rounded, color: c.successText, size: 24),
+              const SizedBox(width: 10),
+              Expanded(
+                child: Text(
+                  isFormative
+                      ? s.lessonFormativeCompletedTitle
+                      : s.lessonCompletedModalTitle,
+                  style: AppTypography.ui(
+                    fontSize: 18,
+                    fontWeight: FontWeight.w800,
+                    color: c.ink,
+                  ),
+                ),
+              ),
+            ],
+          ),
+          content: SingleChildScrollView(
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                if (lesson != null) ...[
+                  Text(
+                    lesson.localizedTitle(lang),
+                    style: AppTypography.ui(
+                      fontSize: 14,
+                      fontWeight: FontWeight.w700,
+                      color: c.ink,
+                    ),
+                  ),
+                  const SizedBox(height: 8),
+                ],
+                Text(
+                  isFormative
+                      ? s.lessonFormativeCompletedBody
+                      : s.lessonCompletedToast,
+                  style: AppTypography.ui(
+                    fontSize: 13.5,
+                    height: 1.4,
+                    color: c.graphite,
+                  ),
+                ),
+                const SizedBox(height: 12),
+                Container(
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 10,
+                    vertical: 6,
+                  ),
+                  decoration: BoxDecoration(
+                    color: Color.alphaBlend(
+                      isFormative ? c.warningSoft : c.successSoft,
+                      c.paper,
+                    ),
+                    borderRadius: BorderRadius.circular(10),
+                    border: Border.all(
+                      color: (isFormative ? c.warning : c.success)
+                          .withValues(alpha: 0.35),
+                    ),
+                  ),
+                  child: Row(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      Icon(
+                        Icons.bolt_rounded,
+                        size: 16,
+                        color: isFormative ? c.warningText : c.successText,
+                      ),
+                      const SizedBox(width: 6),
+                      Flexible(
+                        child: Text(
+                          xpLabel,
+                          style: AppTypography.mono(
+                            fontSize: 12.5,
+                            fontWeight: FontWeight.w800,
+                            color: isFormative ? c.warningText : c.successText,
+                          ),
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+                if (finalExplanation.isNotEmpty) ...[
+                  const SizedBox(height: 12),
+                  Container(
+                    width: double.infinity,
+                    padding: const EdgeInsets.all(10),
+                    decoration: BoxDecoration(
+                      color: Color.alphaBlend(c.successSoft, c.paper),
+                      borderRadius: BorderRadius.circular(10),
+                      border: Border.all(
+                        color: c.success.withValues(alpha: 0.3),
+                      ),
+                    ),
+                    child: LearningTextWidget(
+                      text: finalExplanation,
+                      style: AppTypography.ui(
+                        fontSize: 12.5,
+                        height: 1.35,
+                        color: c.ink,
+                      ),
+                    ),
+                  ),
+                ],
+              ],
             ),
           ),
-          backgroundColor: snackBg,
+          actions: [
+            SizedBox(
+              width: double.infinity,
+              child: AppButton(
+                text: s.returnToRoadmap,
+                isFullWidth: true,
+                onPressed: () => Navigator.of(dialogCtx).pop(),
+              ),
+            ),
+          ],
         ),
       );
-    context.go('/roadmap');
+    } finally {
+      _completionDialogOpen = false;
+    }
+    if (!context.mounted) return;
+    if (GoRouter.maybeOf(context) != null) {
+      context.go('/roadmap');
+    } else {
+      Navigator.of(context).maybePop();
+    }
   }
 
   Widget _buildAnswerError(String message, AppSemanticColors c) {
@@ -2521,12 +2930,14 @@ class _InteractiveLessonScreenState
         ? lesson.alternateExercise!
         : lesson.reinforcementExercise;
 
+    final s = _resolveStrings(context);
     showModalBottomSheet<void>(
       context: context,
       isScrollControlled: true,
       backgroundColor: Colors.transparent,
       builder: (ctx) => ReinforcementSheet(
         question: targetQuestion,
+        completionActionLabel: s.backToLesson,
         onSubmit: (selectedIndex) async {
           if (!context.mounted ||
               !identical(
@@ -2567,19 +2978,7 @@ class _InteractiveLessonScreenState
             useAlternate: useAlternate,
           );
         },
-        onGoToDashboard: () {
-          Navigator.pop(ctx);
-          if (!context.mounted ||
-              !identical(
-                ref.read(lessonSessionNotifierProvider.notifier),
-                notifier,
-              ) ||
-              notifier.sessionGeneration != session ||
-              notifier.stepGeneration != step) {
-            return;
-          }
-          context.go('/roadmap');
-        },
+        onGoToDashboard: () => Navigator.of(ctx).pop(),
       ),
     );
   }

@@ -566,6 +566,8 @@ void main() {
       expect(container.read(lessonSessionNotifierProvider).isCompleted, isTrue);
       final profile = container.read(learnerStateNotifierProvider).value!;
       expect(profile.completedLessonIds, contains('lesson_eng_a1_m2_daily_life'));
+      await tester.tap(find.text('Yo‘l xaritasiga qaytish'));
+      await tester.pumpAndSettle();
       expect(find.text('Roadmap'), findsOneWidget);
     });
 
@@ -602,7 +604,7 @@ void main() {
       await tester.ensureVisible(checkBtn2);
       await tester.tap(checkBtn2);
       await tester.pumpAndSettle();
-      await tester.pump(const Duration(seconds: 5));
+      await tester.tap(find.text('Keyingi qadam'));
       await tester.pumpAndSettle();
 
       // Step 3: fillBlank (skill_eng_grammar)
@@ -610,7 +612,7 @@ void main() {
       await tester.pumpAndSettle();
       await tester.tap(find.text('TEKSHIRISH'));
       await tester.pumpAndSettle();
-      await tester.pump(const Duration(seconds: 5));
+      await tester.tap(find.text('Keyingi qadam'));
       await tester.pumpAndSettle();
 
       // Step 4: sentenceOrder (skill_eng_grammar)
@@ -622,7 +624,7 @@ void main() {
       }
       await tester.tap(find.text('TEKSHIRISH'));
       await tester.pumpAndSettle();
-      await tester.pump(const Duration(seconds: 5));
+      await tester.tap(find.text('Keyingi qadam'));
       await tester.pumpAndSettle();
 
       // Step 5: reading MCQ (skill_eng_reading)
@@ -636,6 +638,8 @@ void main() {
       expect(container.read(lessonSessionNotifierProvider).isCompleted, isTrue);
       final profile = container.read(learnerStateNotifierProvider).value!;
       expect(profile.completedLessonIds, contains('lesson_eng_a1_exit'));
+      await tester.tap(find.text('Yo‘l xaritasiga qaytish'));
+      await tester.pumpAndSettle();
       expect(find.text('Roadmap'), findsOneWidget);
     });
 
@@ -805,11 +809,12 @@ void main() {
         greaterThan(0),
       );
 
-      // Close sheet via Dashboard button
-      final dashBtn = find.text('Dashboardga O‘tish');
-      await tester.ensureVisible(dashBtn);
-      await tester.tap(dashBtn);
+      // Close sheet back to lesson
+      final returnBtn = find.text('Darsga qaytish');
+      await tester.ensureVisible(returnBtn);
+      await tester.tap(returnBtn);
       await tester.pumpAndSettle();
+      expect(find.byType(InteractiveLessonScreen), findsOneWidget);
     });
 
     testWidgets('ReinforcementSheet supports q_eng_a1_exit_reinf in RU dark mode and wordMatch/selfAssessed', (tester) async {

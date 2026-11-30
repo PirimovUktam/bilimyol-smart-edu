@@ -1012,6 +1012,18 @@ void main() {
           }
           await tester.pumpAndSettle();
 
+          expect(find.byType(AlertDialog), findsOneWidget);
+          await scrollAndTap(
+            tester,
+            find.descendant(
+              of: find.byType(AlertDialog),
+              matching: find.textContaining(
+                'Yo‘l xaritasiga qaytish',
+                findRichText: true,
+              ),
+            ),
+          );
+
           await tapBottomNav(tester, L10nExpect.navProgress);
           expect(find.textContaining('22 XP', findRichText: true), findsWidgets);
           expect(

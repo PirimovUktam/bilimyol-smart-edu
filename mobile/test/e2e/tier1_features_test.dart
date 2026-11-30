@@ -1211,7 +1211,26 @@ void main() {
             find.textContaining('Birinchi darsni boshlash', findRichText: true),
           );
 
-          await submitLessonQuiz(tester, correct: true);
+          await submitLessonQuiz(
+            tester,
+            correct: true,
+            dismissCompletionModal: false,
+          );
+          expect(find.byType(AlertDialog), findsOneWidget);
+          expect(
+            find.textContaining('Dars yakunlandi!', findRichText: true),
+            findsOneWidget,
+          );
+          await scrollAndTap(
+            tester,
+            find.descendant(
+              of: find.byType(AlertDialog),
+              matching: find.textContaining(
+                'Yo‘l xaritasiga qaytish',
+                findRichText: true,
+              ),
+            ),
+          );
           await tapBottomNav(tester, L10nExpect.navProgress);
 
           expect(
@@ -1611,7 +1630,26 @@ void main() {
             tester,
             find.textContaining('Birinchi darsni boshlash', findRichText: true),
           );
-          await submitLessonQuiz(tester, correct: true);
+          await submitLessonQuiz(
+            tester,
+            correct: true,
+            dismissCompletionModal: false,
+          );
+          expect(find.byType(AlertDialog), findsOneWidget);
+          expect(
+            find.textContaining('Dars yakunlandi!', findRichText: true),
+            findsOneWidget,
+          );
+          await scrollAndTap(
+            tester,
+            find.descendant(
+              of: find.byType(AlertDialog),
+              matching: find.textContaining(
+                'Yo‘l xaritasiga qaytish',
+                findRichText: true,
+              ),
+            ),
+          );
           await tapBottomNav(tester, L10nExpect.navProgress);
 
           expect(find.textContaining('1/4 Olingan', findRichText: true), findsOneWidget);

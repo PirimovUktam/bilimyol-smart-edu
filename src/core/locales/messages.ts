@@ -208,6 +208,7 @@ export const uz = {
     allSubjects: "Barcha fanlar",
     english: "Ingliz tili",
     todayGoal: "Bugungi maqsad",
+    todayGoalMinutes: "{done} / {target} daq",
     dailyPlan: "Kunlik reja:",
     min: "daq",
     tutorTitle: "AI Tutor · Yo‘lchi AI",
@@ -326,6 +327,11 @@ export const uz = {
     loading: "Sozlama yuklanmoqda…",
     showReminder: "Kunlik eslatmani ko‘rsatish",
     profile: "Profil",
+    resetDemo: "Demo maʼlumotlarni tiklash",
+    resetDemoDesc: "Barcha demo progress, XP va dars natijalarini boshlang‘ich holatga qaytaradi.",
+    resetDemoBtn: "Demo holatni tozalash",
+    resetDemoSuccess: "Demo maʼlumotlar boshlang‘ich holatga qaytarildi",
+    resetDemoError: "Demo maʼlumotlarni qaytarishda xatolik yuz berdi",
   },
   assessment: {
     pilotHandoff: "Bu natija tayanch mavzular bo‘yicha boshlang‘ich tasavvur beradi. Keyingi mavzular darsdagi mustaqil mashqlar va eslab qo‘llash tekshiruvidan so‘ng ochiladi.",
@@ -918,6 +924,9 @@ export const uz = {
     nodeListening: "Tinglab tushunish",
     replayFromProfile: "Tanishtiruvni qayta ko‘rish",
     replayFromProfileDesc: "BilimYo‘l qanday ishlashini uch sahnali qisqa namoyishda qayta ko‘ring.",
+  },
+  knowledgeMap: {
+    nodesCompleted: "{done}/{total} mavzu",
   },
 } as const;
 

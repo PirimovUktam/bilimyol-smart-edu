@@ -154,7 +154,9 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
                     profile.scoresByCourse[activeCourse?.id ?? ''] ?? {};
                 final overallScore = usesMathMastery(activeCourse?.id)
                     ? mathProgress
-                    : SkillScoringEngine.computeOverallScore(courseScores);
+                    : (courseScores.isNotEmpty
+                        ? SkillScoringEngine.computeOverallScore(courseScores)
+                        : null);
                 final completedLessons = profile.completedLessonIds.length;
                 final totalMinutes = activityList.fold<int>(
                   0,
@@ -164,6 +166,17 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
                   1,
                   (acc, d) => d.activeMinutes > acc ? d.activeMinutes : acc,
                 );
+                final totalQuestions = activityList.fold<int>(
+                  0,
+                  (acc, d) => acc + d.questionsAnswered,
+                );
+                final totalCorrect = activityList.fold<int>(
+                  0,
+                  (acc, d) => acc + d.correctAnswers,
+                );
+                final int? accuracyPercent = totalQuestions > 0
+                    ? ((totalCorrect * 100) / totalQuestions).round()
+                    : null;
                 final textScale = MediaQuery.textScalerOf(context).scale(1.0);
 
                 final statItems = [
@@ -229,7 +242,7 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
                     title: s.badge3DayStreakTitle,
                     desc: s.badge3DayStreakDesc,
                     icon: Icons.local_fire_department_rounded,
-                    earned: profile.streakDays >= 3,
+                    earned: profile.streakDays >= 7,
                   ),
                   (
                     title: s.badgeExpertTitle,
@@ -376,7 +389,7 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
                                   child: _buildActivityError(c, s),
                                 ),
                               )
-                            else if (activityList.isEmpty || totalMinutes == 0)
+                            else if (activityList.isEmpty)
                               ConstrainedBox(
                                 constraints: const BoxConstraints(
                                   minHeight: 110,
@@ -392,19 +405,99 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
                                   ),
                                 ),
                               )
-                            else if (_timeframe == 'week')
-                              _WeeklyBars(
-                                activity: activityList,
-                                maxMinutes: maxMinutes,
-                                c: c,
-                                s: s,
-                              )
-                            else
-                              _MonthlyBars(
-                                activity: activityList,
-                                maxMinutes: maxMinutes,
-                                c: c,
+                            else ...[
+                              if (_timeframe == 'week')
+                                _WeeklyBars(
+                                  activity: activityList,
+                                  maxMinutes: maxMinutes,
+                                  c: c,
+                                  s: s,
+                                )
+                              else
+                                _MonthlyBars(
+                                  activity: activityList,
+                                  maxMinutes: maxMinutes,
+                                  c: c,
+                                ),
+                              if (totalMinutes == 0) ...[
+                                const SizedBox(height: 10),
+                                Text(
+                                  s.progressEmptyActivity,
+                                  style: AppTypography.ui(
+                                    fontSize: 12,
+                                    color: c.slatefine,
+                                  ),
+                                ),
+                              ],
+                            ],
+                          ],
+                        ),
+                      ),
+                      const SizedBox(height: 20),
+
+                      // Exercise Accuracy Summary
+                      AppCard(
+                        padding: const EdgeInsets.all(18),
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              s.exerciseAccuracyTitle,
+                              style: AppTypography.ui(
+                                fontSize: 15.5,
+                                fontWeight: FontWeight.w800,
+                                color: c.ink,
                               ),
+                            ),
+                            const SizedBox(height: 10),
+                            if (isLoadingActivity)
+                              const SizedBox(
+                                height: 36,
+                                child: Center(
+                                  child: CircularProgressIndicator(),
+                                ),
+                              )
+                            else if (accuracyPercent == null)
+                              Text(
+                                s.progressNoAttempts,
+                                style: AppTypography.ui(
+                                  fontSize: 13,
+                                  color: c.slatefine,
+                                ),
+                              )
+                            else ...[
+                              Text(
+                                '$accuracyPercent%',
+                                style: AppTypography.mono(
+                                  fontSize: 26,
+                                  fontWeight: FontWeight.w800,
+                                  color: c.ink,
+                                ),
+                              ),
+                              const SizedBox(height: 8),
+                              ClipRRect(
+                                borderRadius: BorderRadius.circular(8),
+                                child: LinearProgressIndicator(
+                                  value: (accuracyPercent / 100).clamp(0.0, 1.0),
+                                  backgroundColor: c.subtle,
+                                  valueColor: AlwaysStoppedAnimation<Color>(
+                                    c.success,
+                                  ),
+                                  minHeight: 7,
+                                ),
+                              ),
+                              const SizedBox(height: 8),
+                              Text(
+                                s.accuracyBreakdown(
+                                  totalQuestions,
+                                  totalCorrect,
+                                ),
+                                style: AppTypography.ui(
+                                  fontSize: 12.5,
+                                  color: c.slatefine,
+                                ),
+                              ),
+                            ],
                           ],
                         ),
                       ),
@@ -428,14 +521,15 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
                             _SubjectBar(
                               title: s.localizedCourseTitle(mathCourse),
                               percent: mathProgress ??
-                                  ((profile.scoresByCourse[
-                                              mathMasteryCourse] !=
-                                          null)
+                                  ((profile.scoresByCourse[mathMasteryCourse]
+                                              ?.isNotEmpty ??
+                                          false)
                                       ? SkillScoringEngine.computeOverallScore(
                                           profile.scoresByCourse[
                                               mathMasteryCourse]!,
                                         )
-                                      : 0),
+                                      : null),
+                              notAssessedLabel: s.notAssessedLabel,
                               visual: subjectVisual(
                                 SubjectType.mathematics,
                                 c,
@@ -444,34 +538,40 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
                             const SizedBox(height: 12),
                             _SubjectBar(
                               title: s.localizedCourseTitle(engCourse),
-                              percent: (profile.scoresByCourse['course_eng_01'] !=
-                                      null)
+                              percent: (profile.scoresByCourse['course_eng_01']
+                                          ?.isNotEmpty ??
+                                      false)
                                   ? SkillScoringEngine.computeOverallScore(
                                       profile.scoresByCourse['course_eng_01']!,
                                     )
-                                  : 0,
+                                  : null,
+                              notAssessedLabel: s.notAssessedLabel,
                               visual: subjectVisual(SubjectType.english, c),
                             ),
                             const SizedBox(height: 12),
                             _SubjectBar(
                               title: s.localizedCourseTitle(itCourse),
-                              percent:
-                                  (profile.scoresByCourse['course_it'] != null)
-                                      ? SkillScoringEngine.computeOverallScore(
-                                          profile.scoresByCourse['course_it']!,
-                                        )
-                                      : 0,
+                              percent: (profile.scoresByCourse['course_it']
+                                          ?.isNotEmpty ??
+                                      false)
+                                  ? SkillScoringEngine.computeOverallScore(
+                                      profile.scoresByCourse['course_it']!,
+                                    )
+                                  : null,
+                              notAssessedLabel: s.notAssessedLabel,
                               visual: subjectVisual(SubjectType.it, c),
                             ),
                             const SizedBox(height: 12),
                             _SubjectBar(
                               title: s.localizedCourseTitle(logicCourse),
-                              percent: (profile.scoresByCourse['course_logic'] !=
-                                      null)
+                              percent: (profile.scoresByCourse['course_logic']
+                                          ?.isNotEmpty ??
+                                      false)
                                   ? SkillScoringEngine.computeOverallScore(
                                       profile.scoresByCourse['course_logic']!,
                                     )
-                                  : 0,
+                                  : null,
+                              notAssessedLabel: s.notAssessedLabel,
                               visual: subjectVisual(SubjectType.logic, c),
                             ),
                           ],
@@ -968,18 +1068,21 @@ class _StatTile extends StatelessWidget {
 
 class _SubjectBar extends StatelessWidget {
   final String title;
-  final int percent;
+  final int? percent;
+  final String notAssessedLabel;
   final SubjectVisual visual;
 
   const _SubjectBar({
     required this.title,
     required this.percent,
+    required this.notAssessedLabel,
     required this.visual,
   });
 
   @override
   Widget build(BuildContext context) {
     final c = AppSemanticColors.of(context);
+    final assessedPercent = percent;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
@@ -1012,20 +1115,33 @@ class _SubjectBar extends StatelessWidget {
             ),
             const SizedBox(width: 8),
             Text(
-              '$percent%',
+              assessedPercent == null ? '—' : '$assessedPercent%',
               style: AppTypography.mono(
                 fontSize: 13,
                 fontWeight: FontWeight.w800,
-                color: c.ink,
+                color: assessedPercent == null ? c.slatefine : c.ink,
               ),
             ),
           ],
         ),
+        if (assessedPercent == null) ...[
+          const SizedBox(height: 3),
+          Text(
+            notAssessedLabel,
+            style: AppTypography.ui(
+              fontSize: 11.5,
+              fontWeight: FontWeight.w600,
+              color: c.slatefine,
+            ),
+          ),
+        ],
         const SizedBox(height: 7),
         ClipRRect(
           borderRadius: BorderRadius.circular(8),
           child: LinearProgressIndicator(
-            value: (percent / 100).clamp(0.0, 1.0),
+            value: assessedPercent == null
+                ? 0.0
+                : (assessedPercent / 100).clamp(0.0, 1.0),
             backgroundColor: c.subtle,
             valueColor: AlwaysStoppedAnimation<Color>(visual.accent),
             minHeight: 7,

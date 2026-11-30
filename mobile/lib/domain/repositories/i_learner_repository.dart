@@ -376,6 +376,14 @@ abstract class ILearnerRepository {
 
   Future<List<AnswerAttemptRecord>> getAnswerAttempts([int limit = 10]);
   Future<List<DailyActivitySummary>> getDailyActivity([int days = 7]);
+  Future<void> recordSessionHeartbeat({
+    required String sessionId,
+    required String courseId,
+    String? lessonId,
+    required String platform,
+  });
+  Future<bool> getLearningReminders();
+  Future<bool> setLearningReminders(bool enabled);
   Future<int> addXp(int amount, [String? actionIdempotencyKey]);
   Future<int> recordDailyActivity([String? dateStr]);
   Future<void> clearLocalState();

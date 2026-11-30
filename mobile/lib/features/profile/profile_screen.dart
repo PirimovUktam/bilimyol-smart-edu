@@ -12,6 +12,7 @@ import '../../core/widgets/app_button.dart';
 import '../../core/widgets/app_card.dart';
 import '../../core/widgets/bilimyol_bottom_nav.dart';
 import '../../core/widgets/friendly_error_state.dart';
+import '../../domain/entities/learner_profile.dart';
 
 class ProfileScreen extends ConsumerStatefulWidget {
   const ProfileScreen({super.key});
@@ -23,6 +24,15 @@ class ProfileScreen extends ConsumerStatefulWidget {
 class _ProfileScreenState extends ConsumerState<ProfileScreen> {
   bool _isLoggingOut = false;
   bool _isResetting = false;
+  bool _savingPreferences = false;
+  bool _savingReminders = false;
+  bool _sendingReset = false;
+  String? _securityNotice;
+  bool _securityIsError = false;
+  OnboardingGoal? _selectedGoal;
+  int? _selectedMinutes;
+  OnboardingGoal? _syncedGoal;
+  int? _syncedMinutes;
 
   static AppStrings _resolveStrings(BuildContext context) {
     final localized = Localizations.of<AppStrings>(context, AppStrings);
@@ -110,6 +120,132 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
     }
   }
 
+  Future<void> _saveStudyPlan(
+    OnboardingGoal goal,
+    int dailyMinutes,
+  ) async {
+    if (_savingPreferences) return;
+    final s = _resolveStrings(context);
+    final messenger = ScaffoldMessenger.maybeOf(context);
+    setState(() => _savingPreferences = true);
+    try {
+      await ref
+          .read(learnerStateNotifierProvider.notifier)
+          .saveStudyPreferences(goal: goal, dailyMinutes: dailyMinutes);
+      if (mounted) {
+        _syncedGoal = goal;
+        _syncedMinutes = dailyMinutes;
+      }
+      if (messenger != null && messenger.mounted) {
+        messenger
+          ..hideCurrentSnackBar()
+          ..showSnackBar(
+            SnackBar(
+              content: Text(s.studyPlanSaveSuccess),
+              duration: const Duration(milliseconds: 900),
+            ),
+          );
+      }
+    } catch (_) {
+      if (messenger != null && messenger.mounted) {
+        messenger
+          ..hideCurrentSnackBar()
+          ..showSnackBar(SnackBar(content: Text(s.studyPlanSaveFailed)));
+      }
+    } finally {
+      if (mounted) setState(() => _savingPreferences = false);
+    }
+  }
+
+  Future<void> _toggleReminders(bool nextValue) async {
+    if (_savingReminders) return;
+    final s = _resolveStrings(context);
+    final messenger = ScaffoldMessenger.maybeOf(context);
+    setState(() => _savingReminders = true);
+    try {
+      await ref.read(learnerRepositoryProvider).setLearningReminders(nextValue);
+      ref.invalidate(learningRemindersProvider);
+    } catch (_) {
+      if (messenger != null && messenger.mounted) {
+        messenger
+          ..hideCurrentSnackBar()
+          ..showSnackBar(SnackBar(content: Text(s.learningRemindersFailed)));
+      }
+    } finally {
+      if (mounted) setState(() => _savingReminders = false);
+    }
+  }
+
+  Future<void> _sendPasswordReset(String email) async {
+    if (_sendingReset || _isLoggingOut) return;
+    final s = _resolveStrings(context);
+    setState(() {
+      _sendingReset = true;
+      _securityNotice = null;
+      _securityIsError = false;
+    });
+    try {
+      await ref.read(authRepositoryProvider).resetPasswordForEmail(email.trim());
+      if (!mounted) return;
+      setState(() {
+        _securityNotice = s.passwordResetSentNotice;
+        _securityIsError = false;
+      });
+    } catch (_) {
+      if (!mounted) return;
+      setState(() {
+        _securityNotice = s.passwordResetFailedNotice;
+        _securityIsError = true;
+      });
+    } finally {
+      if (mounted) setState(() => _sendingReset = false);
+    }
+  }
+
+  Future<void> _confirmAndSignOutGlobal() async {
+    if (_isLoggingOut || _sendingReset) return;
+    final s = _resolveStrings(context);
+    final confirmed = await showDialog<bool>(
+      context: context,
+      builder: (dialogCtx) => AlertDialog(
+        title: Text(s.logoutAllConfirmTitle),
+        content: Text(s.logoutAllConfirmBody),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.of(dialogCtx).pop(false),
+            child: Text(s.cancel),
+          ),
+          FilledButton(
+            onPressed: () => Navigator.of(dialogCtx).pop(true),
+            child: Text(s.logout),
+          ),
+        ],
+      ),
+    );
+    if (confirmed != true || !mounted) return;
+    final container = ProviderScope.containerOf(context, listen: false);
+    final authRepo = container.read(authRepositoryProvider);
+    setState(() {
+      _isLoggingOut = true;
+      _securityNotice = null;
+      _securityIsError = false;
+    });
+    try {
+      await authRepo.signOutGlobal();
+      await resetSessionState(container);
+      if (mounted) context.go('/login');
+    } catch (_) {
+      if (mounted) {
+        setState(() {
+          _securityNotice = s.signOutFailedError;
+          _securityIsError = true;
+        });
+      }
+    } finally {
+      if (mounted) setState(() => _isLoggingOut = false);
+    }
+  }
+
   @override
   Widget build(BuildContext context) {
     final c = AppSemanticColors.of(context);
@@ -160,6 +296,21 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
               ),
               data: (profile) {
                 final textScale = MediaQuery.textScalerOf(context).scale(1.0);
+                final isLearnerUser = !profile.isAdmin || demo;
+                if (_syncedGoal != profile.goal) {
+                  _syncedGoal = profile.goal;
+                  _selectedGoal = profile.goal;
+                }
+                if (_syncedMinutes != profile.dailyMinutes) {
+                  _syncedMinutes = profile.dailyMinutes;
+                  _selectedMinutes = profile.dailyMinutes;
+                }
+                final effectiveGoal = _selectedGoal ?? profile.goal;
+                final effectiveMinutes = _selectedMinutes ?? profile.dailyMinutes;
+                final remindersAsync = isLearnerUser
+                    ? ref.watch(learningRemindersProvider)
+                    : null;
+                final remindersEnabled = remindersAsync?.valueOrNull ?? true;
                 final statCards = [
                   _ProfileStatCard(
                     c: c,
@@ -454,6 +605,160 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
                       ),
                       const SizedBox(height: 12),
 
+                      if (isLearnerUser) ...[
+                        // Inline Study Plan Editor (goal & dailyMinutes)
+                        SizedBox(
+                          width: double.infinity,
+                          child: AppCard(
+                            padding: const EdgeInsets.all(16),
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: [
+                                Text(
+                                  s.studyPlanTitle,
+                                  style: AppTypography.ui(
+                                    fontSize: 14.5,
+                                    fontWeight: FontWeight.w800,
+                                    color: c.ink,
+                                  ),
+                                ),
+                                const SizedBox(height: 12),
+                                Text(
+                                  s.goalLabel,
+                                  style: AppTypography.ui(
+                                    fontSize: 13,
+                                    fontWeight: FontWeight.w700,
+                                    color: c.graphite,
+                                  ),
+                                ),
+                                const SizedBox(height: 8),
+                                Wrap(
+                                  spacing: 8,
+                                  runSpacing: 8,
+                                  children: [
+                                    _ChoiceChip(
+                                      c: c,
+                                      label: s.goalMastery,
+                                      selected:
+                                          effectiveGoal ==
+                                          OnboardingGoal.mastery,
+                                      onTap: () => setState(
+                                        () => _selectedGoal =
+                                            OnboardingGoal.mastery,
+                                      ),
+                                    ),
+                                    _ChoiceChip(
+                                      c: c,
+                                      label: s.goalExamPrep,
+                                      selected:
+                                          effectiveGoal ==
+                                          OnboardingGoal.examPrep,
+                                      onTap: () => setState(
+                                        () => _selectedGoal =
+                                            OnboardingGoal.examPrep,
+                                      ),
+                                    ),
+                                    _ChoiceChip(
+                                      c: c,
+                                      label: s.goalSkillsBoost,
+                                      selected:
+                                          effectiveGoal ==
+                                          OnboardingGoal.skillsBoost,
+                                      onTap: () => setState(
+                                        () => _selectedGoal =
+                                            OnboardingGoal.skillsBoost,
+                                      ),
+                                    ),
+                                  ],
+                                ),
+                                const SizedBox(height: 14),
+                                Text(
+                                  s.dailyTimeLabel,
+                                  style: AppTypography.ui(
+                                    fontSize: 13,
+                                    fontWeight: FontWeight.w700,
+                                    color: c.graphite,
+                                  ),
+                                ),
+                                const SizedBox(height: 8),
+                                Wrap(
+                                  spacing: 8,
+                                  runSpacing: 8,
+                                  children: [
+                                    for (final mins in const [15, 30, 60])
+                                      _ChoiceChip(
+                                        c: c,
+                                        label: s.minutesOption(mins),
+                                        selected: effectiveMinutes == mins,
+                                        onTap: () => setState(
+                                          () => _selectedMinutes = mins,
+                                        ),
+                                      ),
+                                  ],
+                                ),
+                                const SizedBox(height: 14),
+                                AppButton(
+                                  text: s.saveStudyPlanAction,
+                                  isFullWidth: true,
+                                  isLoading: _savingPreferences,
+                                  onPressed: () => _saveStudyPlan(
+                                    effectiveGoal,
+                                    effectiveMinutes,
+                                  ),
+                                ),
+                              ],
+                            ),
+                          ),
+                        ),
+                        const SizedBox(height: 12),
+
+                        // Learning Reminders Toggle
+                        AppCard(
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: 16,
+                            vertical: 12,
+                          ),
+                          child: Row(
+                            children: [
+                              Expanded(
+                                child: Column(
+                                  crossAxisAlignment: CrossAxisAlignment.start,
+                                  children: [
+                                    Text(
+                                      s.learningRemindersTitle,
+                                      style: AppTypography.ui(
+                                        fontSize: 14,
+                                        fontWeight: FontWeight.w700,
+                                        color: c.ink,
+                                      ),
+                                    ),
+                                    const SizedBox(height: 2),
+                                    Text(
+                                      s.learningRemindersDesc,
+                                      style: AppTypography.ui(
+                                        fontSize: 12,
+                                        color: c.slatefine,
+                                      ),
+                                    ),
+                                  ],
+                                ),
+                              ),
+                              const SizedBox(width: 8),
+                              Semantics(
+                                label: s.learningRemindersTitle,
+                                child: Switch.adaptive(
+                                  value: remindersEnabled,
+                                  onChanged: _savingReminders
+                                      ? null
+                                      : _toggleReminders,
+                                ),
+                              ),
+                            ],
+                          ),
+                        ),
+                        const SizedBox(height: 12),
+                      ],
+
                       // Course, Level & Tour Replay Actions
                       AppCard(
                         padding: EdgeInsets.zero,
@@ -512,6 +817,75 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
                                   context.go('/welcome?replay=1');
                                 },
                               ),
+                            ],
+                          ),
+                        ),
+                      ),
+                      const SizedBox(height: 12),
+
+                      // Account Security (Password Reset & Global Sign Out)
+                      SizedBox(
+                        width: double.infinity,
+                        child: AppCard(
+                          padding: const EdgeInsets.all(16),
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Text(
+                                s.accountSecurityTitle,
+                                style: AppTypography.ui(
+                                  fontSize: 14.5,
+                                  fontWeight: FontWeight.w800,
+                                  color: c.ink,
+                                ),
+                              ),
+                              const SizedBox(height: 10),
+                              if (demo)
+                                Text(
+                                  s.demoSecurityNote,
+                                  style: AppTypography.ui(
+                                    fontSize: 12.5,
+                                    color: c.slatefine,
+                                  ),
+                                )
+                              else ...[
+                                AppButton(
+                                  text: s.sendPasswordResetAction,
+                                  isFullWidth: true,
+                                  variant: AppButtonVariant.outline,
+                                  isLoading: _sendingReset,
+                                  onPressed:
+                                      (email == null ||
+                                          email.trim().isEmpty ||
+                                          _sendingReset ||
+                                          _isLoggingOut)
+                                      ? null
+                                      : () => _sendPasswordReset(email),
+                                ),
+                                const SizedBox(height: 10),
+                                AppButton(
+                                  text: s.logoutAllAction,
+                                  isFullWidth: true,
+                                  variant: AppButtonVariant.outline,
+                                  isLoading: _isLoggingOut,
+                                  onPressed: (_isLoggingOut || _sendingReset)
+                                      ? null
+                                      : _confirmAndSignOutGlobal,
+                                ),
+                              ],
+                              if (_securityNotice != null) ...[
+                                const SizedBox(height: 10),
+                                Text(
+                                  _securityNotice!,
+                                  style: AppTypography.ui(
+                                    fontSize: 12.5,
+                                    fontWeight: FontWeight.w600,
+                                    color: _securityIsError
+                                        ? c.errorText
+                                        : c.successText,
+                                  ),
+                                ),
+                              ],
                             ],
                           ),
                         ),

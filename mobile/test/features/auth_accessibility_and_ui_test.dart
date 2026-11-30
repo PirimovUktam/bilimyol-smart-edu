@@ -11,6 +11,7 @@ import 'package:bilimyol_mobile/core/audio/lesson_audio_controller.dart';
 import 'package:bilimyol_mobile/core/auth/demo_session.dart';
 import 'package:bilimyol_mobile/core/config/supabase_config.dart';
 import 'package:bilimyol_mobile/core/constants/app_colors.dart';
+import 'package:bilimyol_mobile/core/theme/app_semantic_colors.dart';
 import 'package:bilimyol_mobile/core/theme/app_theme.dart';
 import 'package:bilimyol_mobile/core/widgets/app_badge.dart';
 import 'package:bilimyol_mobile/core/widgets/app_button.dart';
@@ -1295,23 +1296,41 @@ void main() {
           await tester.pumpAndSettle();
           await tester.tap(find.text('TEKSHIRISH'));
           await tester.pumpAndSettle();
-          final snackBar = tester.widget<SnackBar>(find.byType(SnackBar));
-          final snackText = tester.widget<Text>(
+          final dialogWidget = tester.widget<AlertDialog>(
+            find.byType(AlertDialog),
+          );
+          final dialogTitleText = tester.widget<Text>(
+            find.text('Dars yakunlandi!'),
+          );
+          final dialogBodyText = tester.widget<Text>(
             find.text('To‘g‘ri javob! Dars muvaffaqiyatli yakunlandi.'),
           );
-          final snackCtx = tester.element(find.byType(SnackBar));
-          final snackBg =
-              snackBar.backgroundColor ??
-              Theme.of(snackCtx).snackBarTheme.backgroundColor!;
-          final snackFg =
-              snackText.style?.color ??
-              Theme.of(snackCtx).snackBarTheme.contentTextStyle?.color ??
-              Colors.white;
+          final dialogCtx = tester.element(find.byType(AlertDialog));
+          final dialogColors = AppSemanticColors.of(dialogCtx);
+          final dialogBg =
+              dialogWidget.backgroundColor ??
+              Theme.of(dialogCtx).dialogTheme.backgroundColor ??
+              dialogColors.paper;
+          final titleFg =
+              dialogTitleText.style?.color ??
+              Theme.of(dialogCtx).textTheme.titleLarge?.color ??
+              dialogColors.ink;
+          final bodyFg =
+              dialogBodyText.style?.color ??
+              Theme.of(dialogCtx).textTheme.bodyMedium?.color ??
+              dialogColors.graphite;
           expect(
-            _contrastRatio(snackFg, snackBg),
+            _contrastRatio(titleFg, dialogBg),
             greaterThanOrEqualTo(4.5),
-            reason: 'Completion SnackBar contrast in $modeLabel',
+            reason: 'Completion modal title contrast in $modeLabel',
           );
+          expect(
+            _contrastRatio(bodyFg, dialogBg),
+            greaterThanOrEqualTo(4.5),
+            reason: 'Completion modal body contrast in $modeLabel',
+          );
+          await tester.tap(find.text('Yo‘l xaritasiga qaytish'));
+          await tester.pumpAndSettle();
 
           // 2. YolchiBubble helpful, unhelpful, user timestamp & error bubble
           await tester.pumpWidget(

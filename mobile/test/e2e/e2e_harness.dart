@@ -1089,10 +1089,32 @@ Future<void> completePlacement(
 
 /// Advances through non-quiz steps of the open lesson, selects the correct or wrong
 /// quiz option via [lessonAnswerOracle], and taps 'TEKSHIRISH'.
+/// When [correct] is true and [dismissCompletionModal] is true, confirms the
+/// completion modal CTA ('Yo‘l xaritasiga qaytish' / 'Вернуться к карте пути')
+/// if displayed so the app navigates to `/roadmap`.
 Future<void> submitLessonQuiz(
   WidgetTester tester, {
   required bool correct,
+  bool dismissCompletionModal = true,
 }) async {
+  Future<void> maybeDismissCompletionDialog() async {
+    if (!correct || !dismissCompletionModal) return;
+    final dialog = find.byType(AlertDialog);
+    if (dialog.evaluate().isEmpty) return;
+    final uzCta = find.descendant(
+      of: dialog,
+      matching: find.textContaining('Yo‘l xaritasiga qaytish', findRichText: true),
+    );
+    final ruCta = find.descendant(
+      of: dialog,
+      matching: find.textContaining('Вернуться к карте пути', findRichText: true),
+    );
+    final cta = uzCta.evaluate().isNotEmpty ? uzCta : ruCta;
+    if (cta.evaluate().isNotEmpty) {
+      await scrollAndTap(tester, cta.first);
+    }
+  }
+
   for (var i = 0; i < 6; i++) {
     final checkBtn = find.textContaining('TEKSHIRISH', findRichText: true);
     if (checkBtn.evaluate().isNotEmpty) {
@@ -1114,6 +1136,7 @@ Future<void> submitLessonQuiz(
         await tester.enterText(freeTextFinder, textValue);
         await tester.pumpAndSettle();
         await scrollAndTap(tester, checkBtn);
+        await maybeDismissCompletionDialog();
         return;
       }
 
@@ -1135,6 +1158,7 @@ Future<void> submitLessonQuiz(
           await scrollAndTap(tester, find.text(rightValues[idx]).first);
         }
         await scrollAndTap(tester, checkBtn);
+        await maybeDismissCompletionDialog();
         return;
       }
 
@@ -1149,6 +1173,7 @@ Future<void> submitLessonQuiz(
         reason: 'Could not match current lesson quiz question in oracle',
       );
       await scrollAndTap(tester, checkBtn);
+      await maybeDismissCompletionDialog();
       return;
     }
     final nextStep = find.textContaining('Keyingi qadam', findRichText: true);

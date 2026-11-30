@@ -20,6 +20,7 @@ import '../../domain/entities/learning_path_node.dart';
 import '../../domain/personalization/adaptive_cycle_engine.dart';
 import '../../domain/personalization/learning_start.dart';
 import '../../domain/personalization/skill_scoring_engine.dart';
+import '../../domain/repositories/i_learner_repository.dart';
 import 'widgets/adaptive_cycle_card.dart';
 
 class DashboardScreen extends ConsumerStatefulWidget {
@@ -196,6 +197,23 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
             final overallScore = !mathPilot && courseScores.isNotEmpty
                 ? SkillScoringEngine.computeOverallScore(courseScores)
                 : progressPct;
+            final activityList =
+                ref.watch(dailyActivityProvider(7)).valueOrNull ??
+                const <DailyActivitySummary>[];
+            final todayTashkent = DateTime.now()
+                .toUtc()
+                .add(const Duration(hours: 5))
+                .toIso8601String()
+                .split('T')
+                .first;
+            final todayActiveMinutes = activityList
+                .where((d) => d.date == todayTashkent)
+                .fold<int>(0, (sum, d) => sum + d.activeMinutes);
+            final dailyGoalMinutes =
+                profile.dailyMinutes > 0 ? profile.dailyMinutes : 15;
+            final todayGoalPct = ((todayActiveMinutes * 100) / dailyGoalMinutes)
+                .round()
+                .clamp(0, 100);
             _ensureRoadmapLoaded(activeCourse.id);
             final validRoadmap =
                 currentPath != null && currentPath.courseId == activeCourse.id
@@ -644,7 +662,10 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
                                       ),
                                       const SizedBox(height: 2),
                                       Text(
-                                        '${s.lessonsRatio(doneCount, totalLessons)} · ${s.dailyMinutesLabel(profile.dailyMinutes)}',
+                                        s.todayGoalProgress(
+                                          todayActiveMinutes,
+                                          dailyGoalMinutes,
+                                        ),
                                         style: AppTypography.mono(
                                           fontSize: 12,
                                           fontWeight: FontWeight.w600,
@@ -664,7 +685,7 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
                                     borderRadius: BorderRadius.circular(999),
                                   ),
                                   child: Text(
-                                    '$progressPct%',
+                                    '$todayGoalPct%',
                                     style: AppTypography.mono(
                                       fontSize: 12.5,
                                       fontWeight: FontWeight.w800,
@@ -678,11 +699,13 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
                             ClipRRect(
                               borderRadius: BorderRadius.circular(999),
                               child: LinearProgressIndicator(
-                                value: (progressPct / 100).clamp(0.06, 1.0),
+                                value: todayGoalPct == 0
+                                    ? 0.0
+                                    : (todayGoalPct / 100).clamp(0.06, 1.0),
                                 minHeight: 8,
                                 backgroundColor: c.subtle,
                                 valueColor: AlwaysStoppedAnimation<Color>(
-                                  progressPct >= 100 ? c.success : c.brand,
+                                  todayGoalPct >= 100 ? c.success : c.brand,
                                 ),
                               ),
                             ),

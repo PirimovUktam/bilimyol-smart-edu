@@ -41,4 +41,6 @@ abstract class IAuthRepository {
   Future<void> cancelPasswordRecoveryAndSignOut();
 
   Future<void> signOutLocally();
+
+  Future<void> signOutGlobal();
 }

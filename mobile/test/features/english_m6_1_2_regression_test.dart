@@ -228,6 +228,10 @@ void main() {
         await tester.tap(find.text('TEKSHIRISH'));
         await tester.pumpAndSettle();
 
+        expect(find.byType(AlertDialog), findsOneWidget);
+        await tester.tap(find.text('Yo‘l xaritasiga qaytish'));
+        await tester.pumpAndSettle();
+
         expect(find.byType(RoadmapScreen), findsOneWidget);
 
         await tester.scrollUntilVisible(downstreamTitle, 200);

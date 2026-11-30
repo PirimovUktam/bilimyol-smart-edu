@@ -71,12 +71,50 @@ describe('Admin CMS Content Management (Bosqich 3)', () => {
       title: 'Tenglamalar Sistemasi Haqida',
       summary: 'Qo‘shish va o‘rniga qo‘yish usullari',
       estimatedMinutes: 20,
+      steps: [
+        {
+          id: `${lessonId}_step_1`,
+          stepNumber: 1,
+          type: 'concept',
+          title: 'Qo‘shish usuli',
+          content: 'Ikkita chiziqli tenglamani hadma-had qo‘shish orqali bitta noma’lumni yo‘qotish mumkin.',
+        },
+        {
+          id: `${lessonId}_step_2`,
+          stepNumber: 2,
+          type: 'interactive_question',
+          title: 'Amaliy mashq',
+          content: 'x + y = 5 va x - y = 1 sistemasini yeching.',
+          interactiveQuestion: {
+            id: `${lessonId}_q_1`,
+            courseId: 'course_math_01',
+            skillId: 'skill_math_functions',
+            text: 'x + y = 5 va x - y = 1 sistemasida x ning qiymati nechiga teng?',
+            options: ['2', '3', '4', '1'],
+            correctIndex: 1,
+            difficulty: 'easy',
+            explanation: 'Ikkala tenglamani qo‘shsak 2x = 6, demak x = 3.',
+          },
+        },
+      ],
+      reinforcementExercise: {
+        id: `${lessonId}_reinf_1`,
+        courseId: 'course_math_01',
+        skillId: 'skill_math_functions',
+        text: 'Agar x = 3 va x + y = 5 bo‘lsa, y nechiga teng?',
+        options: ['1', '2', '3', '4'],
+        correctIndex: 1,
+        difficulty: 'medium',
+        explanation: 'y = 5 - 3 = 2.',
+      },
       isPublished: true,
       isArchived: false,
     });
 
     expect(created.id).toBe(lessonId);
     expect(created.isPublished).toBe(true);
+    expect(created.steps).toHaveLength(2);
+    expect(created.reinforcementExercise?.correctIndex).toBe(1);
 
     // Toggle publish to false (draft)
     await adminContentService.toggleLessonPublish(lessonId, false);

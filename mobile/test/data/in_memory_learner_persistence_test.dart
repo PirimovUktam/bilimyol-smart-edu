@@ -725,6 +725,8 @@ void main() {
 
     test('PROBE_7_4: failed recordAnswerAttempt reverts streakDays, lastActiveDate, and recordedActivityDates under concurrent addXp', () async {
       final yesterday = DateTime.now()
+          .toUtc()
+          .add(const Duration(hours: 5))
           .subtract(const Duration(days: 1))
           .toIso8601String()
           .split('T')

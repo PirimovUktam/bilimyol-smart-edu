@@ -64,7 +64,25 @@
       ]
     },
     {
-      "source": "/((?!assets/).*)",
+      "source": "/lesson-media/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
+    },
+    {
+      "source": "/videos/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
+    },
+    {
+      "source": "/((?!assets/|lesson-media/|videos/).*)",
       "headers": [
         {
           "key": "Cache-Control",
@@ -75,7 +93,7 @@
   ],
   "rewrites": [
     {
-      "source": "/((?!assets/|images/|videos/|\\.well-known/|llms\\.txt|robots\\.txt|sitemap\\.xml|favicon\\.svg|icons\\.svg|preferences-init\\.js).*)",
+      "source": "/((?!assets/|images/|lesson-media/|videos/|\\.well-known/|llms\\.txt|robots\\.txt|sitemap\\.xml|favicon\\.svg|icons\\.svg|preferences-init\\.js).*)",
       "destination": "/index.html"
     }
   ]

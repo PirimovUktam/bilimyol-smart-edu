@@ -29,6 +29,7 @@ import { useRoadmapStore } from '@/app/store/useRoadmapStore';
 import { useLessonStore } from '@/app/store/useLessonStore';
 import { resolveNextLearningLesson } from '@/app/router/lessonResolution';
 import { useAuth } from '@/core/context/AuthContext';
+import { learningDate } from '@/core/utils/learningDate';
 import {
   foundationLessons,
   hasStartedCourse,
@@ -147,7 +148,7 @@ export function DashboardView({
     return () => {
       mounted = false;
     };
-  }, [account?.id, profile?.completedLessonIds.length, activityRetry]);
+  }, [account?.id, profile?.completedLessonIds.length, profile?.xp, profile?.lastActiveDate, activityRetry]);
 
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
@@ -173,6 +174,14 @@ export function DashboardView({
   ).length;
   const progressPct =
     requiredCount > 0 ? Math.round((100 * completed) / requiredCount) : 0;
+  const rawDailyMinutes = profile?.dailyMinutes ?? 15;
+  const dailyTargetMinutes = rawDailyMinutes > 0 ? rawDailyMinutes : 15;
+  const todayKey = learningDate(0);
+  const todayActivity = activity?.find((day) => day.date === todayKey);
+  const todayActiveMinutes = Math.max(0, todayActivity?.activeMinutes ?? 0);
+  const dailyGoalPct = dailyTargetMinutes > 0
+    ? Math.min(100, Math.round((todayActiveMinutes / dailyTargetMinutes) * 100))
+    : 0;
   const firstSteps = course ? foundationLessons(course) : [];
   const foundationPosition = foundation
     ? firstSteps.indexOf(foundation) + 1
@@ -947,28 +956,41 @@ export function DashboardView({
                   id="daily-goal-heading"
                   className="font-display text-base font-extrabold text-ink"
                 >{t('dashboard.todayGoal')}</h2>
-                <div className="mt-1 flex items-center justify-between gap-2">
-                  <p className="text-sm font-extrabold text-slatefine">
-                    {started && requiredCount
-                      ? t('dynamic.lessonCompletion', { done: completed, total: requiredCount })
-                      : t('dynamic.lessonCount', { count: 0 })}
+                {activityFailed ? (
+                  <div role="alert" className="mt-1 flex flex-wrap items-center justify-between gap-2 text-xs text-slatefine">
+                    <span>{t('progress.activityFailed')}</span>
+                    <button
+                      type="button"
+                      onClick={() => setActivityRetry((count) => count + 1)}
+                      className="cursor-pointer font-bold text-brand-dark hover:text-ink"
+                    >{t('courses.retry')}</button>
+                  </div>
+                ) : activity === null ? (
+                  <p role="status" className="mt-1 text-xs font-semibold text-slatefine">
+                    {t('common.loading')}
                   </p>
-                  <span className="rounded-lg bg-purple-500/25 px-2 py-0.5 font-mono text-xs font-extrabold text-brand-dark">
-                    {progressPct}%
-                  </span>
-                </div>
+                ) : (
+                  <div className="mt-1 flex items-center justify-between gap-2">
+                    <p className="text-sm font-extrabold text-slatefine">
+                      {t('dashboard.todayGoalMinutes', { done: todayActiveMinutes, target: dailyTargetMinutes })}
+                    </p>
+                    <span className="rounded-lg bg-purple-500/25 px-2 py-0.5 font-mono text-xs font-extrabold text-brand-dark">
+                      {dailyGoalPct}%
+                    </span>
+                  </div>
+                )}
               </div>
             </div>
 
             <div className="mt-4 h-2.5 w-full overflow-hidden rounded-full bg-sand">
               <div
                 className="h-full rounded-full bg-gradient-to-r from-[#EC4899] via-[#A855F7] to-[#22D3EE] transition-all duration-500"
-                style={{ width: `${progressPct}%` }}
+                style={{ width: `${activity === null || activityFailed ? 0 : dailyGoalPct}%` }}
               />
             </div>
 
             <div className="mt-3.5 flex flex-wrap items-center justify-between gap-2 border-t border-hairline pt-3 text-[11px] text-slatefine">
-              <span>{t('dashboard.dailyPlan')}{' '}{profile?.dailyMinutes ?? 15}{t('dashboard.min')}</span>
+              <span>{t('dashboard.dailyPlan')}{' '}{dailyTargetMinutes}{t('dashboard.min')}</span>
               <div className="flex items-center gap-2">
                 <button
                   type="button"

@@ -1009,9 +1009,19 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
             );
         final scores = knowledgeMap.scores;
         final weakestSkill = knowledgeMap.weakestSkill;
+        final strongestSkill = knowledgeMap.strongestSkill;
         final avgScore = knowledgeMap.averageScore;
         final weakestSkillObj =
             skills.where((sk) => sk.id == weakestSkill?.skillId).firstOrNull;
+        final strongestSkillObj =
+            skills.where((sk) => sk.id == strongestSkill?.skillId).firstOrNull;
+        final strongestSummary =
+            (strongestSkill != null && strongestSkillObj != null)
+            ? s.strongestSkillSummary(
+                strongestSkillObj.localizedName(s.isRu ? 'ru' : 'uz'),
+                strongestSkill.score,
+              )
+            : null;
 
         return SingleChildScrollView(
           padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 16),
@@ -1029,6 +1039,7 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
                 s: s,
                 percent: avgScore,
                 xp: profile.xp,
+                strongestSummary: strongestSummary,
               ),
               if (weakestSkill != null && weakestSkill.score < 50) ...[
                 const SizedBox(height: 16),
@@ -1071,18 +1082,34 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
                 final index = entry.$1;
                 final skill = entry.$2;
                 final scoreObj = scores[skill.id];
+                final isAssessed = scoreObj != null;
                 final score = scoreObj?.score ?? 0;
                 final isWeak =
-                    weakestSkill?.skillId == skill.id && score < 50;
-                final linkedNode = roadmapNodes
-                    .where((n) => n.skillId == skill.id)
-                    .firstOrNull;
+                    isAssessed &&
+                    weakestSkill?.skillId == skill.id &&
+                    score < 50;
+                final matchingNodes = roadmapNodes
+                    .where((n) => !n.isReinforcement && n.skillId == skill.id)
+                    .toList(growable: false);
+                final completedNodes = matchingNodes
+                    .where((n) => n.status == NodeStatus.completed)
+                    .length;
+                final linkedNode =
+                    matchingNodes
+                        .where((n) => n.status != NodeStatus.completed)
+                        .firstOrNull ??
+                    matchingNodes.firstOrNull;
 
                 final Color barColor;
                 final Color scoreTextColor;
                 final AppBadgeVariant masteryVariant;
                 final IconData masteryIcon;
-                if (score < 40) {
+                if (!isAssessed) {
+                  barColor = c.slatefine;
+                  scoreTextColor = c.slatefine;
+                  masteryVariant = AppBadgeVariant.slate;
+                  masteryIcon = Icons.remove_circle_outline_rounded;
+                } else if (score < 40) {
                   barColor = c.error;
                   scoreTextColor = c.errorText;
                   masteryVariant = AppBadgeVariant.rose;
@@ -1110,6 +1137,7 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
                 final showNodeBadge =
                     nodeMeta != null &&
                     !(!isWeak &&
+                        isAssessed &&
                         masteryVariant == AppBadgeVariant.emerald &&
                         nodeMeta.variant == AppBadgeVariant.emerald);
 
@@ -1144,10 +1172,13 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
                                       ),
                                     ),
                                     AppBadge(
-                                      text: s.masteryLabel(
-                                        score,
-                                        attemptCount: scoreObj?.attemptCount,
-                                      ),
+                                      text: isAssessed
+                                          ? s.masteryLabel(
+                                              score,
+                                              attemptCount:
+                                                  scoreObj.attemptCount,
+                                            )
+                                          : s.notAssessedLabel,
                                       variant: isWeak
                                           ? AppBadgeVariant.rose
                                           : masteryVariant,
@@ -1159,7 +1190,7 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
                                             : scoreTextColor,
                                       ),
                                     ),
-                                    if (scoreObj != null)
+                                    if (isAssessed)
                                       Builder(
                                         builder: (context) {
                                           final conf =
@@ -1176,6 +1207,14 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
                                           );
                                         },
                                       ),
+                                    if (matchingNodes.length > 1)
+                                      AppBadge(
+                                        text: s.lessonsRatio(
+                                          completedNodes,
+                                          matchingNodes.length,
+                                        ),
+                                        variant: AppBadgeVariant.slate,
+                                      ),
                                     if (showNodeBadge)
                                       AppBadge(
                                         text: nodeMeta.label,
@@ -1191,7 +1230,7 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
                               ),
                               const SizedBox(width: 10),
                               Text(
-                                '$score%',
+                                isAssessed ? '$score%' : '—',
                                 style: AppTypography.mono(
                                   fontSize: 16,
                                   fontWeight: FontWeight.w800,
@@ -1215,7 +1254,9 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
                           ClipRRect(
                             borderRadius: BorderRadius.circular(6),
                             child: LinearProgressIndicator(
-                              value: (score / 100).clamp(0.0, 1.0),
+                              value: isAssessed
+                                  ? (score / 100).clamp(0.0, 1.0)
+                                  : 0.0,
                               minHeight: 7,
                               backgroundColor: c.subtle,
                               valueColor: AlwaysStoppedAnimation<Color>(
@@ -1255,12 +1296,14 @@ class _KnowledgeOverviewHero extends StatelessWidget {
   final AppStrings s;
   final int percent;
   final int xp;
+  final String? strongestSummary;
 
   const _KnowledgeOverviewHero({
     required this.c,
     required this.s,
     required this.percent,
     required this.xp,
+    this.strongestSummary,
   });
 
   @override
@@ -1356,6 +1399,25 @@ class _KnowledgeOverviewHero extends StatelessWidget {
               height: 1.4,
             ),
           ),
+          if (strongestSummary != null) ...[
+            const SizedBox(height: 10),
+            Container(
+              padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+              decoration: BoxDecoration(
+                color: Colors.white.withValues(alpha: 0.14),
+                borderRadius: BorderRadius.circular(10),
+                border: Border.all(color: Colors.white.withValues(alpha: 0.24)),
+              ),
+              child: Text(
+                strongestSummary!,
+                style: AppTypography.ui(
+                  fontSize: 12,
+                  fontWeight: FontWeight.w700,
+                  color: Colors.white,
+                ),
+              ),
+            ),
+          ],
         ],
       ),
     );

@@ -93,6 +93,26 @@ class LearnerStateNotifier extends StateNotifier<AsyncValue<LearnerProfile>> {
     }
   }
 
+  Future<void> saveStudyPreferences({
+    required OnboardingGoal goal,
+    required int dailyMinutes,
+  }) async {
+    if (_isLoggedOutRemote) return;
+    final repo = ref.read(learnerRepositoryProvider);
+    final current = state.valueOrNull ?? await repo.getProfile();
+    final saved = await repo.updateProfile(
+      current.copyWith(goal: goal, dailyMinutes: dailyMinutes),
+      fields: const {
+        LearnerProfileField.goal,
+        LearnerProfileField.dailyMinutes,
+      },
+    );
+    if (mounted) {
+      state = AsyncValue.data(saved);
+      _syncHasStartedCourse(saved);
+    }
+  }
+
   void _syncHasStartedCourse(LearnerProfile profile) {
     final courseState = ref.read(courseStateNotifierProvider);
     final activeCourse = courseState.activeCourse ??
@@ -133,6 +153,7 @@ class LearnerStateNotifier extends StateNotifier<AsyncValue<LearnerProfile>> {
         clearPersistedAITutorChats(ref.read(localStorageServiceProvider)),
       );
       ref.invalidate(dailyActivityProvider);
+      ref.invalidate(learningRemindersProvider);
       ref.invalidate(knowledgeMapProvider);
       ref.invalidate(courseStateNotifierProvider);
       ref.invalidate(roadmapStateNotifierProvider);

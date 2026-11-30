@@ -169,4 +169,18 @@ class SupabaseAuthRepository implements IAuthRepository {
     await SupabaseConfig.forceLocalSignOutCleanup(storage: _storage);
     await SupabaseConfig.clearPasswordRecovery(storage: _storage);
   }
+
+  @override
+  Future<void> signOutGlobal() async {
+    demoSessionActive.value = false;
+    if (SupabaseConfig.client == null && SupabaseConfig.hasRemoteConfiguration) {
+      await ensureReady();
+    }
+    final client = SupabaseConfig.client;
+    if (client != null) {
+      await client.auth.signOut(scope: SignOutScope.global);
+    }
+    await SupabaseConfig.forceLocalSignOutCleanup(storage: _storage);
+    await SupabaseConfig.clearPasswordRecovery(storage: _storage);
+  }
 }

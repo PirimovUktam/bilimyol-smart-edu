@@ -207,27 +207,19 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
           profile?.scoresByCourse[effectiveCourseId]?[effectiveSkillId]?.score;
     }
 
-    var recentMistakes = const <String>[];
-    try {
-      final attempts = await ref
-          .read(learnerRepositoryProvider)
-          .getAnswerAttempts(12);
-      final mistakeLabels = <String>{};
-      for (final attempt in attempts) {
-        if (effectiveCourseId != null && attempt.courseId != effectiveCourseId) {
-          continue;
-        }
-        if (!attempt.isCorrect) {
-          final skillName = findSkillById(attempt.skillId)?.localizedName(lang);
-          if (skillName != null && skillName.trim().isNotEmpty) {
-            mistakeLabels.add(skillName);
-          }
-        }
-      }
-      recentMistakes = mistakeLabels.take(4).toList(growable: false);
-    } catch (_) {
-      recentMistakes = const [];
-    }
+    final recentMistakes = effectiveCourseId == null
+        ? const <String>[]
+        : (profile?.scoresByCourse[effectiveCourseId]?.values
+                  .where((item) => item.score < 70 || item.isWeakestFocus)
+                  .map((item) {
+                    final skillName =
+                        findSkillById(item.skillId)?.localizedName(lang) ??
+                        item.skillId;
+                    return '$skillName (${item.score}%)';
+                  })
+                  .take(4)
+                  .toList(growable: false) ??
+              const <String>[]);
 
     try {
       final service = ref.read(aiTutorServiceProvider);

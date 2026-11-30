@@ -319,6 +319,8 @@ class AppStrings {
   String get openRoadmap => _t('Ta’lim yo‘lini ochish', 'Открыть путь обучения');
   String lessonsRatio(int done, int total) =>
       _t('$done/$total dars', '$done/$total ур.');
+  String todayGoalProgress(int activeMinutes, int goalMinutes) =>
+      _t('$activeMinutes / $goalMinutes daq', '$activeMinutes / $goalMinutes мин');
   String dailyMinutesLabel(int minutes) =>
       _t('Kunlik $minutes daq', '$minutes мин/день');
   String get streakSubtitle => _t('ketma-ket', 'подряд');
@@ -413,6 +415,10 @@ class AppStrings {
     'To‘g‘ri javob! Dars muvaffaqiyatli yakunlandi.',
     'Правильный ответ! Урок успешно завершён.',
   );
+  String get lessonCompletedModalTitle =>
+      _t('Dars yakunlandi!', 'Урок завершён!');
+  String lessonCompletedTotalXp(int totalXp) =>
+      _t('Jami tajriba: $totalXp XP', 'Всего опыта: $totalXp XP');
   String get nextStepHint => _t('Endi nima qilish kerak?', 'Что делать дальше?');
   String get nextStepWrongGuidance => _t(
     'Xatoni Yo‘lchi AI bilan tahlil qiling yoki mavzuni mustahkamlang.',
@@ -555,6 +561,52 @@ class AppStrings {
       _t('Boshlash darajasini sozlash', 'Настроить уровень старта');
   String get demoResetAction =>
       _t('Namuna natijalarini tiklash', 'Сбросить демо-результаты');
+  String get learningRemindersTitle =>
+      _t('O‘quv eslatmalari', 'Учебные напоминания');
+  String get learningRemindersDesc => _t(
+    'Kunlik mashg‘ulot eslatmalarini olish',
+    'Получать напоминания о ежедневных занятиях',
+  );
+  String get learningRemindersFailed => _t(
+    'Eslatma sozlamasini saqlab bo‘lmadi.',
+    'Не удалось сохранить настройки напоминаний.',
+  );
+  String get studyPlanSaveSuccess =>
+      _t('O‘quv rejasi saqlandi.', 'План обучения сохранён.');
+  String get saveStudyPlanAction =>
+      _t('Rejani saqlash', 'Сохранить план');
+  String get studyPlanSaveFailed => _t(
+    'O‘quv rejasini saqlab bo‘lmadi.',
+    'Не удалось сохранить план обучения.',
+  );
+  String get accountSecurityTitle =>
+      _t('Hisob xavfsizligi', 'Безопасность аккаунта');
+  String get demoSecurityNote => _t(
+    'Namuna rejimida parol tiklash va global chiqish mavjud emas.',
+    'В демо-режиме сброс пароля и глобальный выход недоступны.',
+  );
+  String get sendPasswordResetAction => _t(
+    'Parolni tiklash xatini yuborish',
+    'Отправить письмо для сброса пароля',
+  );
+  String get passwordResetSentNotice => _t(
+    'Parolni tiklash havolasi emailingizga yuborildi.',
+    'Ссылка для сброса пароля отправлена на ваш email.',
+  );
+  String get passwordResetFailedNotice => _t(
+    'Parolni tiklash xatini yuborib bo‘lmadi.',
+    'Не удалось отправить письмо для сброса пароля.',
+  );
+  String get logoutAllAction =>
+      _t('Barcha qurilmalardan chiqish', 'Выйти со всех устройств');
+  String get logoutAllConfirmTitle => _t(
+    'Barcha qurilmalardan chiqilsinmi?',
+    'Выйти со всех устройств?',
+  );
+  String get logoutAllConfirmBody => _t(
+    'Barcha faol sessiyalar yakunlanadi va qaytadan kirishingiz kerak bo‘ladi.',
+    'Все активные сессии будут завершены, и вам потребуется войти снова.',
+  );
 
   // --- Catalog (/courses) ---
   String get coursesCatalogPill => _t('Fanlar katalogi', 'Каталог предметов');
@@ -785,6 +837,12 @@ class AppStrings {
   String get skillsAnalysisHighlight => _t('o‘zlashtirish', 'по темам');
   String get adaptiveRoadmapCta =>
       _t('Moslashuvchan Yo‘l Xaritasi', 'Персональный путь обучения');
+  String get notAssessedLabel =>
+      _t('Hali baholanmagan', 'Ещё не оценено');
+  String strongestSkillSummary(String name, int score) => _t(
+    'Eng kuchli ko‘nikma: $name ($score%)',
+    'Сильный навык: $name ($score%)',
+  );
   String get knowledgeMapEmptyPrompt => _t(
     'Ko‘nikmalar xaritasini ko‘rish uchun diagnostika yoki darsni boshlang.',
     'Пройдите диагностику или начните урок, чтобы увидеть карту навыков.',
@@ -835,6 +893,16 @@ class AppStrings {
     'Hali o‘quv faoliyati qayd etilmagan.',
     'Учебная активность пока не зафиксирована.',
   );
+  String get exerciseAccuracyTitle =>
+      _t('Mashqlar aniqligi', 'Точность упражнений');
+  String get progressNoAttempts => _t(
+    'Hali mashq javoblari qayd etilmagan.',
+    'Ответы на упражнения пока не зафиксированы.',
+  );
+  String accuracyBreakdown(int questions, int correct) => _t(
+    '$questions ta savoldan $correct tasi to‘g‘ri',
+    'Правильно $correct из $questions',
+  );
   String get progressActivityLoadFailed => _t(
     'O‘qish faoliyatini yuklab bo‘lmadi. Qayta urinib ko‘ring.',
     'Не удалось загрузить учебную активность. Попробуйте ещё раз.',
@@ -852,9 +920,9 @@ class AppStrings {
   String get badgeFirstStepDesc =>
       _t('Ilk darsni yakunlash', 'Завершить первый урок');
   String get badge3DayStreakTitle =>
-      _t('3 kunlik seriya', 'Серия 3 дня');
+      _t('7 kunlik seriya', 'Серия 7 дней');
   String get badge3DayStreakDesc =>
-      _t('3 kun ketma-ket o‘qish', 'Заниматься 3 дня подряд');
+      _t('7 kun ketma-ket o‘qish', 'Заниматься 7 дней подряд');
   String get badgeExpertTitle => _t('Bilimdon', 'Знаток');
   String get badgeExpertDesc =>
       _t('100+ XP to‘plash', 'Набрать 100+ XP');

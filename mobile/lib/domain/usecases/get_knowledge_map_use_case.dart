@@ -10,6 +10,7 @@ class KnowledgeMapData {
   final List<Skill> skills;
   final Map<String, SkillScore> scores;
   final SkillScore? weakestSkill;
+  final SkillScore? strongestSkill;
   final int averageScore;
 
   const KnowledgeMapData({
@@ -17,6 +18,7 @@ class KnowledgeMapData {
     required this.skills,
     required this.scores,
     this.weakestSkill,
+    this.strongestSkill,
     required this.averageScore,
   });
 }
@@ -42,9 +44,13 @@ class GetKnowledgeMapUseCase {
         : lessonScores;
 
     SkillScore? weakestSkill;
+    SkillScore? strongestSkill;
     for (final s in scores.values) {
       if (weakestSkill == null || s.score < weakestSkill.score) {
         weakestSkill = s;
+      }
+      if (strongestSkill == null || s.score > strongestSkill.score) {
+        strongestSkill = s;
       }
     }
 
@@ -53,6 +59,7 @@ class GetKnowledgeMapUseCase {
       skills: skills,
       scores: scores,
       weakestSkill: weakestSkill,
+      strongestSkill: strongestSkill,
       averageScore: SkillScoringEngine.computeOverallScore(scores),
     );
   }

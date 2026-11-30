@@ -210,6 +210,7 @@ export const ru: Translated<typeof uz> = {
     allSubjects: "Все предметы",
     english: "Английский язык",
     todayGoal: "Цель на сегодня",
+    todayGoalMinutes: "{done} / {target} мин",
     dailyPlan: "План на день:",
     min: "мин.",
     tutorTitle: "ИИ-наставник · Yo‘lchi AI",
@@ -328,6 +329,11 @@ export const ru: Translated<typeof uz> = {
     loading: "Загружаем настройки…",
     showReminder: "Показывать ежедневное напоминание",
     profile: "Профиль",
+    resetDemo: "Сбросить демо-данные",
+    resetDemoDesc: "Сбрасывает весь демо-прогресс, XP и результаты уроков к исходному состоянию.",
+    resetDemoBtn: "Сбросить демо",
+    resetDemoSuccess: "Демо-данные сброшены к исходному состоянию",
+    resetDemoError: "Ошибка при сбросе демо-данных",
   },
   assessment: {
     pilotHandoff: "Результат показывает начальные знания по базовым темам. Следующие темы открываются после самостоятельной практики и проверки по памяти.",
@@ -920,5 +926,8 @@ export const ru: Translated<typeof uz> = {
     nodeListening: "Аудирование",
     replayFromProfile: "Повторить обзор",
     replayFromProfileDesc: "Посмотрите короткий обзор из трёх сцен о том, как работает BilimYo‘l.",
+  },
+  knowledgeMap: {
+    nodesCompleted: "{done}/{total} тем",
   },
 };

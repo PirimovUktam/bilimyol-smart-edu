@@ -88,6 +88,7 @@ Future<void> resetSessionState(ProviderContainer container) async {
   container.invalidate(learnerRepositoryProvider);
   container.invalidate(learnerStateNotifierProvider);
   container.invalidate(dailyActivityProvider);
+  container.invalidate(learningRemindersProvider);
   container.invalidate(knowledgeMapProvider);
   container.invalidate(courseStateNotifierProvider);
   container.invalidate(roadmapStateNotifierProvider);
@@ -258,3 +259,12 @@ final dailyActivityProvider =
       final repo = ref.watch(learnerRepositoryProvider);
       return repo.getDailyActivity(days);
     });
+
+final learningRemindersProvider = FutureProvider<bool>((ref) async {
+  final scope = ref.watch(authSessionUserIdProvider);
+  final repo = ref.watch(learnerRepositoryProvider);
+  if (scope == null && repo.supportsServerPlacementPersistence) {
+    return true;
+  }
+  return repo.getLearningReminders();
+});

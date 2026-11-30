@@ -1,10 +1,12 @@
 import { translate as t } from '@/core/locales/useTranslation';
 import { useTranslation } from '@/core/locales/useTranslation';
 import { useEffect, useState, type FormEvent } from 'react';
-import { Bell, BookOpen, Compass, KeyRound, LogOut, Save, ShieldCheck, Sparkles } from 'lucide-react';
+import { Bell, BookOpen, Compass, KeyRound, LogOut, RotateCcw, Save, ShieldCheck, Sparkles } from 'lucide-react';
 import { useAuth } from '@/core/context/AuthContext';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useCourseStore } from '@/app/store/useCourseStore';
+import { useRoadmapStore } from '@/app/store/useRoadmapStore';
+import { useLessonStore } from '@/app/store/useLessonStore';
 import type { DailyTimeCommitment, InitialLevel, OnboardingGoal } from '@/core/types/common';
 import type { LearnerProfile } from '@/domain/entities/LearnerProfile';
 import type { Course } from '@/domain/entities/Course';
@@ -33,11 +35,44 @@ export function ProfileView({ onSignOut, onChooseSubject, onOpenLearningPlan, on
   const [profileError, setProfileError] = useState('');
   const [securityStatus, setSecurityStatus] = useState('');
   const [securityError, setSecurityError] = useState('');
+  const [demoResetStatus, setDemoResetStatus] = useState('');
+  const [demoResetError, setDemoResetError] = useState('');
+  const [resettingDemo, setResettingDemo] = useState(false);
   const [saving, setSaving] = useState(false);
   const [securityAction, setSecurityAction] = useState<'email' | 'exit' | null>(null);
   const [confirmExit, setConfirmExit] = useState(false);
   const isAdmin = profile?.role === 'admin';
   const name = [profile?.firstName, profile?.lastName].filter(Boolean).join(' ');
+
+  useEffect(() => {
+    setFirstName(profile?.firstName ?? '');
+    setLastName(profile?.lastName ?? '');
+  }, [profile?.id, profile?.firstName, profile?.lastName]);
+
+  useEffect(() => {
+    setProfileStatus('');
+    setProfileError('');
+    setSecurityStatus('');
+    setSecurityError('');
+    setDemoResetStatus('');
+    setDemoResetError('');
+  }, [profile?.id]);
+
+  const handleResetDemo = async () => {
+    setDemoResetStatus('');
+    setDemoResetError('');
+    setResettingDemo(true);
+    try {
+      await useLearnerStore.getState().resetAll();
+      useRoadmapStore.getState().clearSession();
+      useLessonStore.getState().clearSession();
+      setDemoResetStatus(t('profile.resetDemoSuccess'));
+    } catch {
+      setDemoResetError(t('profile.resetDemoError'));
+    } finally {
+      setResettingDemo(false);
+    }
+  };
 
   const saveProfile = async (event: FormEvent) => {
     event.preventDefault();
@@ -176,6 +211,30 @@ export function ProfileView({ onSignOut, onChooseSubject, onOpenLearningPlan, on
           )}
           <Feedback error={securityError} status={securityStatus} />
         </Card>
+
+        {isDemoMode && (
+          <Card className="fade-up stagger-4 space-y-4" padding="md">
+            <div>
+              <span className="highlight mb-1.5">{t('profile.demo')}</span>
+              <h2 className="heading flex items-center gap-2 text-lg font-extrabold">
+                <RotateCcw aria-hidden="true" className="size-5 text-brand" />
+                {t('profile.resetDemo')}
+              </h2>
+            </div>
+            <p className="text-sm text-slatefine">{t('profile.resetDemoDesc')}</p>
+            <Feedback error={demoResetError} status={demoResetStatus} />
+            <Button
+              type="button"
+              variant="outline"
+              isLoading={resettingDemo}
+              disabled={resettingDemo}
+              onClick={() => void handleResetDemo()}
+              leftIcon={<RotateCcw aria-hidden="true" className="size-4" />}
+            >
+              {t('profile.resetDemoBtn')}
+            </Button>
+          </Card>
+        )}
 
         {onReplayTour && (
           <Card className="fade-up stagger-4 space-y-4 lg:col-span-2" padding="md">

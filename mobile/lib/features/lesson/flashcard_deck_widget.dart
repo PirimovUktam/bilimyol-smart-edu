@@ -97,7 +97,7 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget>
     if (pool.length == 1) return true;
     final seen = <String>{};
     for (final card in pool) {
-      final path = LessonMedia.resolveAssetPath(card.imageSrc)?.trim() ?? '';
+      final path = LessonMedia.resolveImageAssetPath(card.imageSrc)?.trim() ?? '';
       if (path.isEmpty || !seen.add(path)) {
         return false;
       }
@@ -388,7 +388,9 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget>
 
   Future<void> _playCardAudio(LessonFlashcard card) async {
     final controller = _activeAudioController;
-    final assetPath = LessonMedia.resolveAssetPath(card.audioSrc);
+    final safeAudio = LessonMedia.sanitizeAudioSource(card.audioSrc);
+    final assetPath =
+        safeAudio == null ? null : LessonMedia.resolveAssetPath(safeAudio);
     if (controller == null || assetPath == null || !_canStartPlaybackNow()) {
       return;
     }
@@ -650,8 +652,10 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget>
     }
 
     final card = _queue.first;
-    final resolvedImage = LessonMedia.resolveAssetPath(card.imageSrc);
-    final resolvedAudio = LessonMedia.resolveAssetPath(card.audioSrc);
+    final resolvedImage = LessonMedia.resolveImageAssetPath(card.imageSrc);
+    final safeAudio = LessonMedia.sanitizeAudioSource(card.audioSrc);
+    final resolvedAudio =
+        safeAudio == null ? null : LessonMedia.resolveAssetPath(safeAudio);
     final srsRecord = srsMap[card.id];
     final meaning = isRu && card.backRu.trim().isNotEmpty
         ? card.backRu

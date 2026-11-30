@@ -35,6 +35,7 @@ let sessionToken = {};
 let evaluationToken = {};
 let nextLessonSessionId = 0;
 let activeLessonGenerationController: AbortController | null = null;
+let inFlightLesson: { lessonId: string; promise: Promise<void> } | null = null;
 
 function abortActiveLessonGeneration(): void {
   if (activeLessonGenerationController) {
@@ -286,8 +287,12 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       set({ isLoading: false, error: null });
       return;
     }
+    if (inFlightLesson && inFlightLesson.lessonId === lessonId) {
+      return inFlightLesson.promise;
+    }
 
     const requestToken = sessionToken = {};
+    inFlightLesson = null;
     evaluationToken = {};
     completionRequest = null;
     abortActiveLessonGeneration();
@@ -336,41 +341,53 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       consecutiveMistakeSkillId: null,
     });
 
-    try {
-      if (!hasText(lessonId)) throw new Error('Dars identifikatori noto‘g‘ri.');
-      if (!isCurrent()) return;
-      const startLessonUseCase = new StartLessonUseCase(supabaseLessonRepository);
-      const lesson = await startLessonUseCase.execute(lessonId);
-      if (!isCurrent()) return;
-      if (lesson.id !== lessonId) throw new Error('So‘ralgan dars o‘rniga boshqa dars qaytdi.');
-      const recovered = hydrateInitialLessonRecovery(lesson);
-      set({
-        currentLesson: lesson,
-        lessonSessionId: ++nextLessonSessionId,
-        isLoading: false,
-        error: null,
-        selectedAnswerIndex: recovered.selectedAnswerIndex,
-        answeredQuestionIds: recovered.answeredQuestionIds,
-        correctAnswerCount: recovered.answeredQuestionIds.length,
-      });
-    } catch (err: unknown) {
-      if (!isCurrent()) return;
-      if (err instanceof EntityNotFoundError) {
+    const entry: { lessonId: string; promise: Promise<void> } = {
+      lessonId,
+      promise: Promise.resolve(),
+    };
+    inFlightLesson = entry;
+    entry.promise = (async () => {
+      try {
+        if (!hasText(lessonId)) throw new Error('Dars identifikatori noto‘g‘ri.');
+        if (!isCurrent()) return;
+        const startLessonUseCase = new StartLessonUseCase(supabaseLessonRepository);
+        const lesson = await startLessonUseCase.execute(lessonId);
+        if (!isCurrent()) return;
+        if (lesson.id !== lessonId) throw new Error('So‘ralgan dars o‘rniga boshqa dars qaytdi.');
+        const recovered = hydrateInitialLessonRecovery(lesson);
+        set({
+          currentLesson: lesson,
+          lessonSessionId: ++nextLessonSessionId,
+          isLoading: false,
+          error: null,
+          selectedAnswerIndex: recovered.selectedAnswerIndex,
+          answeredQuestionIds: recovered.answeredQuestionIds,
+          correctAnswerCount: recovered.answeredQuestionIds.length,
+        });
+      } catch (err: unknown) {
+        if (!isCurrent()) return;
+        if (err instanceof EntityNotFoundError) {
+          set({
+            currentLesson: null,
+            lessonSessionId: 0,
+            isLoading: false,
+            error: `Dars topilmadi ("${lessonId}"). Iltimos, boshqa darsni tanlang yoki yangi dars yarating.`,
+          });
+          return;
+        }
+        const message = extractUnknownErrorMessage(err, 'Server javob bermadi');
         set({
           currentLesson: null,
-          lessonSessionId: 0,
           isLoading: false,
-          error: `Dars topilmadi ("${lessonId}"). Iltimos, boshqa darsni tanlang yoki yangi dars yarating.`,
+          error: `Darsni yuklashda xatolik yuz berdi: ${message}. Qayta urinib ko‘ring.`,
         });
-        return;
+      } finally {
+        if (inFlightLesson === entry) {
+          inFlightLesson = null;
+        }
       }
-      const message = extractUnknownErrorMessage(err, 'Server javob bermadi');
-      set({
-        currentLesson: null,
-        isLoading: false,
-        error: `Darsni yuklashda xatolik yuz berdi: ${message}. Qayta urinib ko‘ring.`,
-      });
-    }
+    })();
+    return entry.promise;
   },
 
   generateAILesson: async (
@@ -380,6 +397,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     difficulty?: 'easy' | 'medium' | 'hard' | number
   ): Promise<Lesson | null> => {
     const requestToken = sessionToken = {};
+    inFlightLesson = null;
     evaluationToken = {};
     completionRequest = null;
     abortActiveLessonGeneration();
@@ -642,6 +660,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
 
   cancelAILessonGeneration: (reason = 'cancelled') => {
     sessionToken = {};
+    inFlightLesson = null;
     evaluationToken = {};
     completionRequest = null;
     abortActiveLessonGeneration();
@@ -1090,6 +1109,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
 
   clearSession: () => {
     sessionToken = {};
+    inFlightLesson = null;
     evaluationToken = {};
     completionRequest = null;
     abortActiveLessonGeneration();
@@ -1116,6 +1136,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
 
   resetLessonState: () => {
     sessionToken = {};
+    inFlightLesson = null;
     evaluationToken = {};
     completionRequest = null;
     abortActiveLessonGeneration();

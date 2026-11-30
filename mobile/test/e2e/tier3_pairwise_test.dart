@@ -408,8 +408,12 @@ void main() {
         await solveReinforcementSheet(tester);
         await scrollAndTap(
           tester,
-          find.textContaining('Dashboardga O‘tish', findRichText: true),
+          find.textContaining('Darsga qaytish', findRichText: true),
         );
+        await scrollAndTap(tester, find.byIcon(Icons.close_rounded));
+        if (find.text('Chiqish').evaluate().isNotEmpty) {
+          await scrollAndTap(tester, find.text('Chiqish'));
+        }
 
         expect(
           find.textContaining('Mening ta’lim yo‘lim', findRichText: true),

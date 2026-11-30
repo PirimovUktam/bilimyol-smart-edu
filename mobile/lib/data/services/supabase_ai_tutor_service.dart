@@ -183,10 +183,6 @@ class SupabaseAITutorService implements IAITutorService {
     }
 
     final client = await SupabaseConfig.requireClientAsync();
-    final token = client.auth.currentSession?.accessToken;
-    if (token != null) {
-      headers['Authorization'] = 'Bearer $token';
-    }
     return client.functions
         .invoke('yolchi-tutor', headers: headers, body: body)
         .timeout(_requestTimeout);
@@ -446,22 +442,26 @@ class SupabaseAITutorService implements IAITutorService {
 
       final data = res.data;
       if (data is Map<String, dynamic> &&
-          data['isAiGenerated'] == true &&
-          data['isDeterministicFallback'] != true &&
           data['answer'] is String &&
           (data['answer'] as String).trim().isNotEmpty) {
+        final isDeterministic = data['isDeterministicFallback'] == true;
+        final isFallback = data['isFallback'] == true || isDeterministic;
         final rawProvider = (data['provider'] as String?)?.trim();
         final rawModel = (data['model'] as String?)?.trim();
+        final provider = (rawProvider != null && rawProvider.isNotEmpty)
+            ? rawProvider
+            : (isDeterministic ? 'deterministic-fallback' : 'unknown');
+        final model = (rawModel != null && rawModel.isNotEmpty)
+            ? rawModel
+            : (isDeterministic ? 'deterministic-fallback' : 'unknown');
         return AskTutorResponse(
           tutorName: _nonEmptyString(data['tutorName'], 'Yo‘lchi AI'),
           answer: data['answer'] as String,
           isAiGenerated: data['isAiGenerated'] == true,
-          isFallback: data['isFallback'] == true,
-          isDeterministicFallback: data['isDeterministicFallback'] == true,
-          provider: (rawProvider != null && rawProvider.isNotEmpty)
-              ? rawProvider
-              : 'unknown',
-          model: (rawModel != null && rawModel.isNotEmpty) ? rawModel : 'unknown',
+          isFallback: isFallback,
+          isDeterministicFallback: isDeterministic,
+          provider: provider,
+          model: model,
           status: (data['status'] as num?)?.toInt(),
           latencyMs: (data['latencyMs'] as num?)?.toInt(),
           errorCategory: data['errorCategory'] as String?,

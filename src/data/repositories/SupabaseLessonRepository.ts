@@ -193,6 +193,18 @@ const isValidReinforcementShape = (q: Question | undefined): q is Question => {
   return Array.isArray(q.options) && q.options.length >= 2;
 };
 
+const VALID_LESSON_STEP_TYPES = new Set<string>([
+  'concept',
+  'formula',
+  'visual_example',
+  'audio_simulation',
+  'interactive_question',
+  'flashcard',
+  'theory',
+  'summary',
+  'flashcard_drill',
+]);
+
 const sanitizeSteps = (steps: unknown, courseId: string, skillId: string, fallbackQuestion?: Question): Lesson['steps'] => {
   if (!Array.isArray(steps)) return [];
   return steps.filter(isPlainRecord).map((step, index) => {
@@ -208,11 +220,7 @@ const sanitizeSteps = (steps: unknown, courseId: string, skillId: string, fallba
     };
     const rawStepNum = step.stepNumber ?? step.step_number;
     const stepType =
-      step.type === 'theory' ||
-      step.type === 'visual_example' ||
-      step.type === 'interactive_question' ||
-      step.type === 'summary' ||
-      step.type === 'flashcard_drill'
+      typeof step.type === 'string' && VALID_LESSON_STEP_TYPES.has(step.type)
         ? step.type
         : 'theory';
     return {
@@ -427,9 +435,39 @@ export class SupabaseLessonRepository implements ILessonRepository {
         .maybeSingle();
 
       if (error) throw error;
-      if (!data) return null;
+      if (data) return mapLearnerLesson(data);
 
-      return mapLearnerLesson(data);
+      // 2. Check cached AI-generated lessons for non-Math courses (non-expired, no is_locked column)
+      if (courseId !== MATH_MASTERY_COURSE) {
+        const nowIso = new Date().toISOString();
+        const { data: genData, error: genError } = await supabase
+          .from('learner_generated_lessons')
+          .select('*')
+          .eq('course_id', courseId)
+          .eq('skill_id', skillId)
+          .or(`expires_at.is.null,expires_at.gt.${nowIso}`)
+          .order('created_at', { ascending: false })
+          .limit(1)
+          .maybeSingle();
+
+        if (genError) throw genError;
+        if (genData) return mapLearnerLesson(genData);
+      }
+
+      // 3. Check live runtime cache (excluding deterministic fallbacks)
+      const runtimeMatches = [...this.liveRuntimeLessons.values()].reverse();
+      for (const cached of runtimeMatches) {
+        if (
+          cached.courseId === courseId &&
+          cached.skillId === skillId &&
+          !cached.isDeterministicFallback &&
+          !cached.id.startsWith('lesson_fallback_')
+        ) {
+          return { ...cached };
+        }
+      }
+
+      return null;
     } catch (error) {
       console.warn('Error fetching Supabase lesson by course and skill:', error);
       throw error;

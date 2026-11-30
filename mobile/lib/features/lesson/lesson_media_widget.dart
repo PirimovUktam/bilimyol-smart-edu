@@ -242,8 +242,8 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget>
     final isRu = locale == 'ru';
     final isLargeText = MediaQuery.textScalerOf(context).scale(1.0) > 1.35;
     final imagePath = widget.media.kind == LessonMediaKind.image
-        ? widget.media.resolvedSourceAssetPath
-        : widget.media.resolvedPosterAssetPath;
+        ? LessonMedia.resolveImageAssetPath(widget.media.source)
+        : LessonMedia.resolveImageAssetPath(widget.media.posterImage);
     final imageAlt =
         widget.media.localizedPosterAlt(locale) ??
         widget.media.localizedTitle(locale);

@@ -236,6 +236,7 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
   private dailyBonusEvents: DailyBonusEvent[] = [];
   private processedActionKeys: Set<string> = new Set();
   private recordedActivityDates: Set<string> = new Set();
+  private dailyActiveSeconds: Record<string, number> = {};
   private skillBaselines: Record<string, Record<string, SkillBaselineEntry>> = {};
 
   constructor(private readonly tabStorage?: () => Storage) {
@@ -258,6 +259,15 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
         : [];
       this.processedActionKeys = new Set(normalizeStringArray(stored.processedActionKeys));
       this.recordedActivityDates = new Set(normalizeStringArray(stored.recordedActivityDates));
+      if (isPlainRecord(stored.dailyActiveSeconds)) {
+        const parsedSeconds: Record<string, number> = {};
+        for (const [dateKey, rawSeconds] of Object.entries(stored.dailyActiveSeconds)) {
+          if (typeof rawSeconds === 'number' && Number.isFinite(rawSeconds) && rawSeconds >= 0) {
+            parsedSeconds[dateKey] = Math.trunc(rawSeconds);
+          }
+        }
+        this.dailyActiveSeconds = parsedSeconds;
+      }
       if (isPlainRecord(stored.skillBaselines)) {
         const parsedBaselines: Record<string, Record<string, SkillBaselineEntry>> = {};
         for (const [courseId, rawCourseMap] of Object.entries(stored.skillBaselines)) {
@@ -288,6 +298,7 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
         dailyBonusEvents: this.dailyBonusEvents,
         processedActionKeys: [...this.processedActionKeys],
         recordedActivityDates: [...this.recordedActivityDates],
+        dailyActiveSeconds: this.dailyActiveSeconds,
         skillBaselines: this.skillBaselines,
       }));
     } catch { /* The demo still works when browser storage is unavailable. */ }
@@ -1071,7 +1082,7 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
 
       result.push({
         date: dateStr,
-        activeMinutes: 0,
+        activeMinutes: Math.floor((this.dailyActiveSeconds[dateStr] ?? 0) / 60),
         xpEarned,
         lessonsCompleted,
         questionsAnswered,
@@ -1095,10 +1106,25 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
     return this.profile.xp;
   }
 
-  async recordDailyActivity(dateStr?: string): Promise<number> {
-    const today = dateStr || new Date().toISOString().split('T')[0];
+  recordActiveSeconds(seconds: number, dateStr?: string): number {
+    const today = dateStr || learningDate(0);
+    if (typeof seconds === 'number' && Number.isFinite(seconds) && seconds > 0) {
+      this.dailyActiveSeconds[today] = (this.dailyActiveSeconds[today] ?? 0) + Math.trunc(seconds);
+      this.saveTabProgress();
+    }
+    return Math.floor((this.dailyActiveSeconds[today] ?? 0) / 60);
+  }
+
+  async recordDailyActivity(dateStr?: string, activeSecondsDelta = 0): Promise<number> {
+    const today = dateStr || learningDate(0);
+    const hasSecondsDelta =
+      typeof activeSecondsDelta === 'number' && Number.isFinite(activeSecondsDelta) && activeSecondsDelta > 0;
+    if (hasSecondsDelta) {
+      this.dailyActiveSeconds[today] = (this.dailyActiveSeconds[today] ?? 0) + Math.trunc(activeSecondsDelta);
+    }
 
     if (this.recordedActivityDates.has(today)) {
+      if (hasSecondsDelta) this.saveTabProgress();
       return this.profile.streakDays;
     }
 
@@ -1132,6 +1158,7 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
     this.dailyBonusEvents = [];
     this.processedActionKeys.clear();
     this.recordedActivityDates.clear();
+    this.dailyActiveSeconds = {};
     this.skillBaselines = {};
     this.saveTabProgress();
     return this.getProfile();

@@ -31,9 +31,43 @@ import {
 } from '@/app/services/adminCmsClient';
 import { getLocalizedCourseDescription, getLocalizedCourseTitle } from '../../domain/entities/Course';
 import { Skill } from '../../domain/entities/Skill';
+import type { LessonStep, LessonStepType } from '../../domain/entities/Lesson';
+import type { Question } from '../../domain/entities/Question';
 
 type AdminTab = 'courses' | 'skills' | 'lessons' | 'questions';
 type ListedLesson = Omit<AdminLessonRecord, 'steps' | 'reinforcementExercise'>;
+
+const STEP_TYPE_VALUES: LessonStepType[] = [
+  'concept',
+  'formula',
+  'visual_example',
+  'audio_simulation',
+  'flashcard',
+  'interactive_question',
+];
+
+function createEmptyLessonStep(stepNumber: number): LessonStep {
+  return {
+    id: `step_${Date.now()}_${stepNumber}`,
+    stepNumber,
+    type: 'concept',
+    title: '',
+    content: '',
+  };
+}
+
+function createEmptyLessonQuestion(id: string, courseId: string, skillId: string): Question {
+  return {
+    id,
+    courseId,
+    skillId,
+    text: '',
+    options: ['', '', '', ''],
+    correctIndex: 0,
+    difficulty: 'medium',
+    explanation: '',
+  };
+}
 
 export const AdminDashboardView: React.FC = () => {
   const { language, t } = useTranslation();
@@ -95,6 +129,8 @@ export const AdminDashboardView: React.FC = () => {
     title: '',
     summary: '',
     estimatedMinutes: 15,
+    steps: [],
+    reinforcementExercise: null,
     isPublished: true,
     isArchived: false,
   });
@@ -273,10 +309,47 @@ export const AdminDashboardView: React.FC = () => {
   // Handlers for Lessons CMS
   const handleSaveLesson = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!lessonForm.title?.trim() || !lessonForm.skillId) return;
+    if (!lessonForm.title?.trim() || !lessonForm.skillId) {
+      setStatusMsg({
+        text: language === 'ru' ? 'Заполните название урока и навык.' : 'Dars nomi va ko‘nikmani tanlang.',
+        isError: true,
+      });
+      return;
+    }
+    const courseId = lessonForm.courseId || 'course_math_01';
+    const skillId = lessonForm.skillId;
+    const syncedSteps = (lessonForm.steps ?? []).map((step, index) => {
+      const { interactiveQuestion: currentIq, ...stepWithoutIq } = step;
+      return {
+        ...stepWithoutIq,
+        stepNumber: index + 1,
+        ...(step.type === 'interactive_question' && currentIq
+          ? {
+              interactiveQuestion: {
+                ...currentIq,
+                courseId,
+                skillId,
+              },
+            }
+          : {}),
+      };
+    });
+    const syncedReinforcement = lessonForm.reinforcementExercise
+      ? {
+          ...lessonForm.reinforcementExercise,
+          courseId,
+          skillId,
+        }
+      : null;
     setIsSubmitting(true);
     try {
-      await adminContentService.saveLesson(lessonForm);
+      await adminContentService.saveLesson({
+        ...lessonForm,
+        courseId,
+        skillId,
+        steps: syncedSteps,
+        reinforcementExercise: syncedReinforcement,
+      });
       refresh();
       setShowLessonModal(false);
       setStatusMsg({ text: t('admin.lessonSaved'), isError: false });
@@ -704,13 +777,18 @@ export const AdminDashboardView: React.FC = () => {
               variant="primary"
               size="sm"
               onClick={() => {
+                const newLessonId = `lesson_${Date.now()}`;
+                const courseId = selectedCourseFilter || 'course_math_01';
+                setStatusMsg(null);
                 setLessonForm({
-                  id: `lesson_${Date.now()}`,
-                  courseId: selectedCourseFilter || 'course_math_01',
+                  id: newLessonId,
+                  courseId,
                   skillId: '',
                   title: '',
                   summary: '',
                   estimatedMinutes: 15,
+                  steps: [createEmptyLessonStep(1)],
+                  reinforcementExercise: createEmptyLessonQuestion(`q_reinf_${newLessonId}`, courseId, ''),
                   isPublished: true,
                   isArchived: false,
                 });
@@ -767,11 +845,18 @@ export const AdminDashboardView: React.FC = () => {
                   <div className="flex items-center gap-1.5">
                     <button
                       disabled={editingLesson}
+                      aria-label={t('admin.edit')}
+                      title={t('admin.edit')}
                       onClick={async () => {
                         setEditingLesson(true);
+                        setStatusMsg(null);
                         try {
                           const details = await adminContentService.getLessonDetails(l.id);
-                          setLessonForm({ ...l, ...details });
+                          setLessonForm({
+                            ...l,
+                            steps: details.steps,
+                            reinforcementExercise: details.reinforcementExercise,
+                          });
                           setShowLessonModal(true);
                         } catch {
                           setStatusMsg({ text: t('admin.loadFailed'), isError: true });
@@ -1128,13 +1213,14 @@ export const AdminDashboardView: React.FC = () => {
 
         {/* Lesson Modal */}
         {showLessonModal && (
-          <Modal isOpen onClose={() => setShowLessonModal(false)} title={t('admin.lessonDetails')} maxWidth="lg">
-              <form onSubmit={handleSaveLesson} className="space-y-3 text-xs">
+          <Modal isOpen onClose={() => setShowLessonModal(false)} title={t('admin.lessonDetails')} maxWidth="xl">
+              <form onSubmit={handleSaveLesson} className="space-y-4 text-xs">
                 {formError}
                 <div className="grid grid-cols-2 gap-2">
                   <div>
-                    <label className="font-bold text-foreground block mb-1">{t('admin.subject')}</label>
+                    <label htmlFor="admin-lesson-course" className="font-bold text-foreground block mb-1">{t('admin.subject')}</label>
                     <select
+                      id="admin-lesson-course"
                       value={lessonForm.courseId}
                       onChange={(e) => setLessonForm({ ...lessonForm, courseId: e.target.value, skillId: '' })}
                       className="w-full px-3 py-2 border border-border rounded-xl bg-secondary/50 outline-none"
@@ -1145,8 +1231,9 @@ export const AdminDashboardView: React.FC = () => {
                     </select>
                   </div>
                   <div>
-                    <label className="font-bold text-foreground block mb-1">{t('assessment.skill')}</label>
+                    <label htmlFor="admin-lesson-skill" className="font-bold text-foreground block mb-1">{t('assessment.skill')}</label>
                     <select
+                      id="admin-lesson-skill"
                       value={lessonForm.skillId || ''}
                       required
                       onChange={(e) => setLessonForm({ ...lessonForm, skillId: e.target.value })}
@@ -1160,21 +1247,23 @@ export const AdminDashboardView: React.FC = () => {
                   </div>
                 </div>
                 <div>
-                  <label className="font-bold text-foreground block mb-1">{t('admin.lessonRequired')}</label>
+                  <label htmlFor="admin-lesson-title" className="font-bold text-foreground block mb-1">{t('admin.lessonRequired')}</label>
                   <input
+                    id="admin-lesson-title"
                     type="text"
                     required
-                    value={lessonForm.title}
+                    value={lessonForm.title ?? ''}
                     onChange={(e) => setLessonForm({ ...lessonForm, title: e.target.value })}
                     className="w-full px-3 py-2 border border-border rounded-xl bg-secondary/50 outline-none font-bold"
                     placeholder={t('admin.linearExample')}
                   />
                 </div>
                 <div>
-                  <label className="font-bold text-foreground block mb-1">{t('admin.shortSummary')}</label>
+                  <label htmlFor="admin-lesson-summary" className="font-bold text-foreground block mb-1">{t('admin.shortSummary')}</label>
                   <textarea
+                    id="admin-lesson-summary"
                     rows={2}
-                    value={lessonForm.summary}
+                    value={lessonForm.summary ?? ''}
                     onChange={(e) => setLessonForm({ ...lessonForm, summary: e.target.value })}
                     className="w-full px-3 py-2 border border-border rounded-xl bg-secondary/50 outline-none"
                     placeholder={t('admin.lessonPlaceholder')}
@@ -1182,17 +1271,19 @@ export const AdminDashboardView: React.FC = () => {
                 </div>
                 <div className="grid grid-cols-2 gap-2">
                   <div>
-                    <label className="font-bold text-foreground block mb-1">{t('admin.estimatedTime')}</label>
+                    <label htmlFor="admin-lesson-minutes" className="font-bold text-foreground block mb-1">{t('admin.estimatedTime')}</label>
                     <input
+                      id="admin-lesson-minutes"
                       type="number"
-                      value={lessonForm.estimatedMinutes}
+                      value={lessonForm.estimatedMinutes ?? 15}
                       onChange={(e) => setLessonForm({ ...lessonForm, estimatedMinutes: Number(e.target.value) })}
                       className="w-full px-3 py-2 border border-border rounded-xl bg-secondary/50 outline-none"
                     />
                   </div>
                   <div>
-                    <label className="font-bold text-foreground block mb-1">{t('admin.publicationStatus')}</label>
+                    <label htmlFor="admin-lesson-published" className="font-bold text-foreground block mb-1">{t('admin.publicationStatus')}</label>
                     <select
+                      id="admin-lesson-published"
                       value={lessonForm.isPublished ? 'true' : 'false'}
                       onChange={(e) => setLessonForm({ ...lessonForm, isPublished: e.target.value === 'true' })}
                       className="w-full px-3 py-2 border border-border rounded-xl bg-secondary/50 outline-none"
@@ -1202,6 +1293,319 @@ export const AdminDashboardView: React.FC = () => {
                     </select>
                   </div>
                 </div>
+
+                {/* Structured Lesson Steps Editor */}
+                <div className="space-y-3 pt-3 border-t border-border">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="font-bold text-foreground">
+                      {language === 'ru'
+                        ? `Шаги урока (${lessonForm.steps?.length ?? 0})`
+                        : `Dars qadamlari (${lessonForm.steps?.length ?? 0})`}
+                    </span>
+                    <Button
+                      type="button"
+                      variant="outline"
+                      size="sm"
+                      onClick={() => {
+                        const nextSteps = [
+                          ...(lessonForm.steps ?? []),
+                          createEmptyLessonStep((lessonForm.steps?.length ?? 0) + 1),
+                        ];
+                        setLessonForm({ ...lessonForm, steps: nextSteps });
+                      }}
+                    >
+                      {language === 'ru' ? '+ Добавить шаг' : '+ Qadam qo‘shish'}
+                    </Button>
+                  </div>
+
+                  {(lessonForm.steps ?? []).length === 0 && (
+                    <p className="text-muted-foreground italic">
+                      {language === 'ru'
+                        ? 'Шаги ещё не добавлены. Опубликованный урок должен содержать минимум 1 шаг.'
+                        : 'Hali qadam qo‘shilmagan. Nashr qilinadigan darsda kamida 1 ta qadam bo‘lishi shart.'}
+                    </p>
+                  )}
+
+                  {(lessonForm.steps ?? []).map((step, sIdx) => {
+                    const stepNum = sIdx + 1;
+                    const updateStep = (patch: Partial<LessonStep>) => {
+                      const next = (lessonForm.steps ?? []).map((item, idx) =>
+                        idx === sIdx ? { ...item, ...patch, stepNumber: idx + 1 } : item,
+                      );
+                      setLessonForm({ ...lessonForm, steps: next });
+                    };
+                    return (
+                      <div key={step.id || sIdx} className="p-3 rounded-xl border border-border bg-secondary/20 space-y-2">
+                        <div className="flex items-center justify-between gap-2">
+                          <span className="font-bold text-foreground">
+                            {language === 'ru' ? `Шаг ${stepNum}` : `${stepNum}-qadam`}
+                          </span>
+                          <div className="flex items-center gap-2">
+                            <label htmlFor={`admin-lesson-step-type-${sIdx}`} className="sr-only">
+                              {language === 'ru' ? `Тип шага ${stepNum}` : `${stepNum}-qadam turi`}
+                            </label>
+                            <select
+                              id={`admin-lesson-step-type-${sIdx}`}
+                              value={step.type}
+                              onChange={(e) => {
+                                const nextType = e.target.value as LessonStepType;
+                                updateStep({
+                                  type: nextType,
+                                  interactiveQuestion:
+                                    nextType === 'interactive_question'
+                                      ? (step.interactiveQuestion ??
+                                        createEmptyLessonQuestion(
+                                          `q_step_${step.id || sIdx}`,
+                                          lessonForm.courseId || 'course_math_01',
+                                          lessonForm.skillId || '',
+                                        ))
+                                      : undefined,
+                                });
+                              }}
+                              className="px-2 py-1 border border-border rounded-lg bg-paper text-foreground outline-none"
+                            >
+                              {STEP_TYPE_VALUES.map((stepType) => (
+                                <option key={stepType} value={stepType}>{stepType}</option>
+                              ))}
+                            </select>
+                            <button
+                              type="button"
+                              onClick={() => {
+                                const next = (lessonForm.steps ?? [])
+                                  .filter((_, idx) => idx !== sIdx)
+                                  .map((item, idx) => ({ ...item, stepNumber: idx + 1 }));
+                                setLessonForm({ ...lessonForm, steps: next });
+                              }}
+                              className="px-2 py-1 rounded-lg text-coral hover:bg-coral/10 cursor-pointer"
+                            >
+                              {language === 'ru' ? 'Удалить' : 'Olib tashlash'}
+                            </button>
+                          </div>
+                        </div>
+
+                        <div>
+                          <label htmlFor={`admin-lesson-step-title-${sIdx}`} className="font-semibold text-foreground block mb-1">
+                            {language === 'ru' ? `Заголовок шага ${stepNum}` : `${stepNum}-qadam sarlavhasi`}
+                          </label>
+                          <input
+                            id={`admin-lesson-step-title-${sIdx}`}
+                            type="text"
+                            value={step.title}
+                            onChange={(e) => updateStep({ title: e.target.value })}
+                            className="w-full px-3 py-1.5 border border-border rounded-xl bg-paper outline-none"
+                          />
+                        </div>
+
+                        <div>
+                          <label htmlFor={`admin-lesson-step-content-${sIdx}`} className="font-semibold text-foreground block mb-1">
+                            {language === 'ru' ? `Текст шага ${stepNum}` : `${stepNum}-qadam matni`}
+                          </label>
+                          <textarea
+                            id={`admin-lesson-step-content-${sIdx}`}
+                            rows={2}
+                            value={step.content}
+                            onChange={(e) => updateStep({ content: e.target.value })}
+                            className="w-full px-3 py-1.5 border border-border rounded-xl bg-paper outline-none"
+                          />
+                        </div>
+
+                        {step.type === 'interactive_question' && (() => {
+                          const iq =
+                            step.interactiveQuestion ??
+                            createEmptyLessonQuestion(
+                              `q_step_${step.id || sIdx}`,
+                              lessonForm.courseId || 'course_math_01',
+                              lessonForm.skillId || '',
+                            );
+                          const iqType = iq.questionType ?? 'multiple_choice';
+                          const isMcqStepQuestion =
+                            iqType === 'multiple_choice' ||
+                            iqType === 'error_correction' ||
+                            iqType === 'conversation_completion';
+                          const hasStepOptions = Array.isArray(iq.options) && iq.options.length >= 2;
+                          const iqOptions = hasStepOptions ? iq.options : ['', '', '', ''];
+                          const updateIq = (patch: Partial<Question>) =>
+                            updateStep({ interactiveQuestion: { ...iq, ...patch } });
+                          return (
+                            <div className="pt-2 border-t border-border/60 space-y-2">
+                              <div>
+                                <label htmlFor={`admin-lesson-step-q-text-${sIdx}`} className="font-semibold text-foreground block mb-1">
+                                  {language === 'ru' ? `Интерактивный вопрос шага ${stepNum}` : `${stepNum}-qadam savoli`}
+                                </label>
+                                <input
+                                  id={`admin-lesson-step-q-text-${sIdx}`}
+                                  type="text"
+                                  value={iq.text ?? ''}
+                                  onChange={(e) => updateIq({ text: e.target.value })}
+                                  className="w-full px-3 py-1.5 border border-border rounded-xl bg-paper outline-none"
+                                />
+                              </div>
+                              {isMcqStepQuestion || hasStepOptions ? (
+                                <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
+                                  {iqOptions.map((opt, oIdx) => (
+                                    <div key={oIdx} className="flex items-center gap-1.5">
+                                      <input
+                                        type="radio"
+                                        name={`step-q-correct-${sIdx}`}
+                                        checked={(iq.correctIndex ?? 0) === oIdx}
+                                        onChange={() => updateIq({ correctIndex: oIdx })}
+                                        aria-label={language === 'ru' ? `Правильный вариант ${oIdx + 1}` : `To‘g‘ri variant ${oIdx + 1}`}
+                                      />
+                                      <input
+                                        type="text"
+                                        value={opt}
+                                        aria-label={language === 'ru' ? `Шаг ${stepNum} вариант ${oIdx + 1}` : `${stepNum}-qadam varianti ${oIdx + 1}`}
+                                        onChange={(e) => {
+                                          const nextOpts = [...iqOptions];
+                                          nextOpts[oIdx] = e.target.value;
+                                          updateIq({ options: nextOpts });
+                                        }}
+                                        className="flex-1 px-2.5 py-1 border border-border rounded-lg bg-paper outline-none"
+                                      />
+                                    </div>
+                                  ))}
+                                </div>
+                              ) : (
+                                <p className="text-muted-foreground italic">
+                                  {language === 'ru'
+                                    ? `Тип вопроса (${iqType}) не использует варианты ответа; текущая структура задания сохраняется.`
+                                    : `Savol turi (${iqType}) uchun variantlar talab qilinmaydi; mavjud topshiriq tuzilmasi saqlanadi.`}
+                                </p>
+                              )}
+                            </div>
+                          );
+                        })()}
+                      </div>
+                    );
+                  })}
+                </div>
+
+                {/* Structured Reinforcement Exercise Editor */}
+                <div className="space-y-2 pt-3 border-t border-border">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="font-bold text-foreground">
+                      {language === 'ru' ? 'Вопрос на закрепление' : 'Mustahkamlash savoli'}
+                    </span>
+                    {!lessonForm.reinforcementExercise ? (
+                      <Button
+                        type="button"
+                        variant="outline"
+                        size="sm"
+                        onClick={() =>
+                          setLessonForm({
+                            ...lessonForm,
+                            reinforcementExercise: createEmptyLessonQuestion(
+                              `q_reinf_${lessonForm.id || Date.now()}`,
+                              lessonForm.courseId || 'course_math_01',
+                              lessonForm.skillId || '',
+                            ),
+                          })
+                        }
+                      >
+                        {language === 'ru' ? '+ Добавить вопрос' : '+ Savol qo‘shish'}
+                      </Button>
+                    ) : (
+                      lessonForm.isPublished === false && (
+                        <button
+                          type="button"
+                          onClick={() => setLessonForm({ ...lessonForm, reinforcementExercise: null })}
+                          className="px-2 py-1 rounded-lg text-coral hover:bg-coral/10 cursor-pointer"
+                        >
+                          {language === 'ru' ? 'Убрать (черновик)' : 'Olib tashlash (qoralama)'}
+                        </button>
+                      )
+                    )}
+                  </div>
+
+                  {lessonForm.reinforcementExercise && (() => {
+                    const reinf = lessonForm.reinforcementExercise;
+                    const reinfType = reinf.questionType ?? 'multiple_choice';
+                    const isMcqReinf =
+                      reinfType === 'multiple_choice' ||
+                      reinfType === 'error_correction' ||
+                      reinfType === 'conversation_completion';
+                    const hasReinfOptions = Array.isArray(reinf.options) && reinf.options.length >= 2;
+                    const reinfOptions = hasReinfOptions ? reinf.options : ['', '', '', ''];
+                    const updateReinf = (patch: Partial<Question>) =>
+                      setLessonForm({
+                        ...lessonForm,
+                        reinforcementExercise: { ...reinf, ...patch },
+                      });
+                    return (
+                      <div className="p-3 rounded-xl border border-border bg-secondary/20 space-y-2">
+                        <div>
+                          <label htmlFor="admin-lesson-reinf-text" className="font-semibold text-foreground block mb-1">
+                            {language === 'ru' ? 'Текст вопроса закрепления' : 'Mustahkamlash savoli matni'}
+                          </label>
+                          <textarea
+                            id="admin-lesson-reinf-text"
+                            rows={2}
+                            value={reinf.text ?? ''}
+                            onChange={(e) => updateReinf({ text: e.target.value })}
+                            className="w-full px-3 py-1.5 border border-border rounded-xl bg-paper outline-none"
+                          />
+                        </div>
+
+                        {isMcqReinf || hasReinfOptions ? (
+                          <div className="space-y-1.5">
+                            <span className="font-semibold text-foreground block">{t('admin.options')}</span>
+                            {reinfOptions.map((opt, oIdx) => (
+                              <div key={oIdx} className="flex items-center gap-2">
+                                <input
+                                  type="radio"
+                                  name="lessonReinfCorrectRadio"
+                                  checked={(reinf.correctIndex ?? 0) === oIdx}
+                                  onChange={() => updateReinf({ correctIndex: oIdx })}
+                                  aria-label={
+                                    language === 'ru'
+                                      ? `Правильный ответ закрепления ${oIdx + 1}`
+                                      : `To‘g‘ri mustahkamlash javobi ${oIdx + 1}`
+                                  }
+                                  className="w-4 h-4 text-mint focus:ring-mint cursor-pointer"
+                                />
+                                <label htmlFor={`admin-lesson-reinf-opt-${oIdx}`} className="sr-only">
+                                  {language === 'ru' ? `Вариант закрепления ${oIdx + 1}` : `Mustahkamlash varianti ${oIdx + 1}`}
+                                </label>
+                                <input
+                                  id={`admin-lesson-reinf-opt-${oIdx}`}
+                                  type="text"
+                                  value={opt}
+                                  onChange={(e) => {
+                                    const nextOpts = [...reinfOptions];
+                                    nextOpts[oIdx] = e.target.value;
+                                    updateReinf({ options: nextOpts });
+                                  }}
+                                  className="flex-1 px-3 py-1.5 border border-border rounded-xl bg-paper outline-none"
+                                  placeholder={`Variant ${oIdx + 1}`}
+                                />
+                              </div>
+                            ))}
+                          </div>
+                        ) : (
+                          <p className="text-muted-foreground italic">
+                            {language === 'ru'
+                              ? `Тип вопроса (${reinfType}) не использует варианты ответа; текущая структура задания сохраняется.`
+                              : `Savol turi (${reinfType}) uchun variantlar talab qilinmaydi; mavjud topshiriq tuzilmasi saqlanadi.`}
+                          </p>
+                        )}
+
+                        <div>
+                          <label htmlFor="admin-lesson-reinf-explanation" className="font-semibold text-foreground block mb-1">
+                            {language === 'ru' ? 'Пояснение к закреплению' : 'Mustahkamlash tushuntirishi'}
+                          </label>
+                          <input
+                            id="admin-lesson-reinf-explanation"
+                            type="text"
+                            value={reinf.explanation ?? ''}
+                            onChange={(e) => updateReinf({ explanation: e.target.value })}
+                            className="w-full px-3 py-1.5 border border-border rounded-xl bg-paper outline-none"
+                          />
+                        </div>
+                      </div>
+                    );
+                  })()}
+                </div>
+
                 <div className="flex justify-end gap-2 pt-3">
                   <Button variant="ghost" type="button" onClick={() => setShowLessonModal(false)}>{t('courses.cancel')}</Button>
                   <Button variant="primary" type="submit" isLoading={isSubmitting}>{t('admin.saveLesson')}</Button>
