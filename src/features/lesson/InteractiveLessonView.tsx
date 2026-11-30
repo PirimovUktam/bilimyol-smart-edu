@@ -188,6 +188,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     correctAnswerCount,
     consecutiveMistakes,
     loadLesson,
+    cancelAILessonGeneration,
     clearSession,
     nextStep,
     prevStep,
@@ -368,7 +369,11 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
       <AILessonGeneratingCard
         topic={loadingLessonTitle}
         courseTitle={loadingCourseTitle}
-        onCancel={onBackToRoadmap}
+        onCancel={() => {
+          cancelAILessonGeneration();
+          onBackToRoadmap();
+        }}
+        onTimeout={() => cancelAILessonGeneration('timeout')}
         onRetry={() => loadLesson(lessonId)}
       />
     );
@@ -383,7 +388,10 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
         error={error || t('lesson.missing')}
         topic={(activeCourse ? getLocalizedCourseTitle(activeCourse, language) : '') || (language === 'ru' ? 'Урок' : 'Dars')}
         courseTitle={missingCourseTitle}
-        onCancel={onBackToRoadmap}
+        onCancel={() => {
+          cancelAILessonGeneration();
+          onBackToRoadmap();
+        }}
         onRetry={() => loadLesson(lessonId)}
       />
     );

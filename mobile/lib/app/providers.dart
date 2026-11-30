@@ -2190,6 +2190,10 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
 
       state = LessonSessionState(lesson: lesson);
       return lesson;
+    } on AITutorUnavailableException catch (error) {
+      if (!mounted || generation != _lessonGeneration) return null;
+      state = LessonSessionState(lesson: null, lessonError: error.message);
+      return null;
     } on FormatException catch (error) {
       if (!mounted || generation != _lessonGeneration) return null;
       state = LessonSessionState(lessonError: error.message);

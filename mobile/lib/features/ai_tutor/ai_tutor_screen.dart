@@ -306,14 +306,21 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
           );
       if (!mounted) return;
       if (generated == null) {
+        final lessonError = ref
+            .read(lessonSessionNotifierProvider)
+            .lessonError
+            ?.trim();
+        final fallbackText = lang == 'ru'
+            ? 'Не удалось создать практический урок.'
+            : 'AI amaliy darsni yaratib bo‘lmadi.';
         ScaffoldMessenger.of(context)
           ..hideCurrentSnackBar()
           ..showSnackBar(
             SnackBar(
               content: Text(
-                lang == 'ru'
-                    ? 'Не удалось создать практический урок.'
-                    : 'AI amaliy darsni yaratib bo‘lmadi.',
+                (lessonError != null && lessonError.isNotEmpty)
+                    ? lessonError
+                    : fallbackText,
               ),
             ),
           );

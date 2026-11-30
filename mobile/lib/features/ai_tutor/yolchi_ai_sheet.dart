@@ -12,6 +12,7 @@ import '../../core/widgets/app_card.dart';
 import '../../core/widgets/learning_text_widget.dart';
 import '../../core/widgets/yolchi_ai_mascot.dart';
 import '../../data/services/i_ai_tutor_service.dart';
+import '../../data/services/supabase_ai_tutor_service.dart';
 
 class YolchiAiSheet extends StatefulWidget {
   final Future<AIExplanationResponse> Function() loadExplanation;
@@ -120,6 +121,12 @@ class _YolchiAiSheetState extends State<YolchiAiSheet> {
                       );
                     }
                     if (explanation == null) {
+                      final error = snapshot.error;
+                      final errorMessage =
+                          error is AITutorUnavailableException &&
+                              error.message.trim().isNotEmpty
+                          ? error.message
+                          : s.yolchiExplanationLoadFailed;
                       return AppCard(
                         padding: const EdgeInsets.all(16),
                         backgroundColor: c.errorSoft,
@@ -128,7 +135,7 @@ class _YolchiAiSheetState extends State<YolchiAiSheet> {
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
                             Text(
-                              s.yolchiExplanationLoadFailed,
+                              errorMessage,
                               style: AppTypography.ui(
                                 fontSize: 14,
                                 fontWeight: FontWeight.w700,

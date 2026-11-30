@@ -24,6 +24,7 @@ import { PageHeader } from '@/presentation/components/PageHeader';
 import { YolchiAIMascot } from '@/presentation/components/YolchiAIMascot';
 
 const tutor = new GeminiAITutorService();
+const AI_TUTOR_TIMEOUT_MS = 25000;
 
 function formatChatProviderStatus(
   meta: AITutorTelemetry | null,
@@ -168,7 +169,7 @@ export function TutorConversation({
   const [messages, setMessages] = useState(() => readTutorHistory(conversation));
   const [draft, setDraft] = useState('');
   const [waiting, setWaiting] = useState(false);
-  const [failure, setFailure] = useState<{ prompt: string; error: MessageKey } | null>(null);
+  const [failure, setFailure] = useState<{ prompt: string; error: MessageKey; retryAfterSeconds?: number } | null>(null);
   const [lastResponseMeta, setLastResponseMeta] = useState<AITutorTelemetry | null>(null);
   const [quickPractice, setQuickPractice] = useState<{
     loading: boolean;
@@ -186,6 +187,8 @@ export function TutorConversation({
   const mounted = useRef(true);
   const busy = useRef(false);
   const streamRaf = useRef<number | null>(null);
+  const askControllerRef = useRef<AbortController | null>(null);
+  const questionControllerRef = useRef<AbortController | null>(null);
 
   const isReducedMotion = () =>
     typeof window === 'undefined' ||
@@ -202,6 +205,10 @@ export function TutorConversation({
     mounted.current = true;
     return () => {
       mounted.current = false;
+      askControllerRef.current?.abort();
+      askControllerRef.current = null;
+      questionControllerRef.current?.abort();
+      questionControllerRef.current = null;
       if (streamRaf.current != null) cancelAnimationFrame(streamRaf.current);
     };
   }, []);
@@ -258,6 +265,10 @@ export function TutorConversation({
       setDraft('');
     }
 
+    askControllerRef.current?.abort();
+    const controller = new AbortController();
+    askControllerRef.current = controller;
+
     try {
       const normalizedQuestionId = questionId?.trim() || undefined;
       const resolvedTopic = topic ?? courseTitle;
@@ -267,6 +278,8 @@ export function TutorConversation({
         courseId,
         skillId,
         lessonId,
+        signal: controller.signal,
+        timeoutMs: AI_TUTOR_TIMEOUT_MS,
         ...(normalizedQuestionId ? { questionId: normalizedQuestionId } : {}),
         ...(resolvedTopic ? { topic: resolvedTopic } : {}),
         ...(typeof score === 'number' ? { learnerScore: score } : {}),
@@ -275,7 +288,7 @@ export function TutorConversation({
         ...(questionSkillId ? { questionSkillId } : {}),
         history: prior.slice(-6).map(({ sender, text: value }) => ({ sender, text: value.slice(0, 800) })),
       });
-      if (mounted.current) {
+      if (mounted.current && !controller.signal.aborted) {
         const aiId = crypto.randomUUID();
         setLastResponseMeta({
           provider: response.provider,
@@ -290,11 +303,19 @@ export function TutorConversation({
         startStreamingReveal(aiId, response.answer);
       }
     } catch (error) {
-      if (mounted.current) setFailure({
-        prompt: text,
-        error: error instanceof GeminiAIServiceError ? error.messageKey : 'tutor.noResponse',
-      });
+      if (mounted.current && askControllerRef.current === controller) {
+        setFailure({
+          prompt: text,
+          error: error instanceof GeminiAIServiceError ? error.messageKey : 'tutor.noResponse',
+          ...(error instanceof GeminiAIServiceError && typeof error.retryAfterSeconds === 'number'
+            ? { retryAfterSeconds: error.retryAfterSeconds }
+            : {}),
+        });
+      }
     } finally {
+      if (askControllerRef.current === controller) {
+        askControllerRef.current = null;
+      }
       busy.current = false;
       if (mounted.current) setWaiting(false);
     }
@@ -329,17 +350,23 @@ export function TutorConversation({
         : typeof score === 'number' && score >= 80
           ? 'hard'
           : 'medium';
+    questionControllerRef.current?.abort();
+    const controller = new AbortController();
+    questionControllerRef.current = controller;
     try {
-      const generated = await tutor.generateQuestion({
-        courseId,
-        skillId,
-        skillName: skillName ?? topic,
-        difficulty,
-        language,
-        ...(typeof score === 'number' ? { learnerScore: score } : {}),
-        ...(recentMistakes?.length ? { recentMistakes } : {}),
-      });
-      if (!mounted.current) return;
+      const generated = await tutor.generateQuestion(
+        {
+          courseId,
+          skillId,
+          skillName: skillName ?? topic,
+          difficulty,
+          language,
+          ...(typeof score === 'number' ? { learnerScore: score } : {}),
+          ...(recentMistakes?.length ? { recentMistakes } : {}),
+        },
+        { signal: controller.signal, timeoutMs: AI_TUTOR_TIMEOUT_MS },
+      );
+      if (!mounted.current || controller.signal.aborted) return;
       setLastResponseMeta({
         provider: generated.provider,
         model: generated.model,
@@ -358,15 +385,23 @@ export function TutorConversation({
         error: null,
       });
     } catch (err) {
-      if (!mounted.current) return;
+      if (!mounted.current || questionControllerRef.current !== controller) return;
+      const retrySuffix =
+        err instanceof GeminiAIServiceError && typeof err.retryAfterSeconds === 'number' && err.retryAfterSeconds > 0
+          ? ` (${err.retryAfterSeconds} ${language === 'ru' ? 'сек.' : 's'})`
+          : '';
       setQuickPractice({
         loading: false,
         question: null,
         selectedIndex: null,
         submitting: false,
         result: null,
-        error: err instanceof GeminiAIServiceError ? t(err.messageKey) : t('tutor.noResponse'),
+        error: `${err instanceof GeminiAIServiceError ? t(err.messageKey) : t('tutor.noResponse')}${retrySuffix}`,
       });
+    } finally {
+      if (questionControllerRef.current === controller) {
+        questionControllerRef.current = null;
+      }
     }
   };
 
@@ -643,7 +678,12 @@ export function TutorConversation({
           )}
           {failure && (
             <div role="alert" className="rounded-2xl border border-coral/20 bg-rose-50 p-3.5 text-sm text-coral">
-              <p>{t(failure.error)}</p>
+              <p>
+                {t(failure.error)}
+                {typeof failure.retryAfterSeconds === 'number' && failure.retryAfterSeconds > 0
+                  ? ` (${failure.retryAfterSeconds} ${language === 'ru' ? 'сек.' : 's'})`
+                  : ''}
+              </p>
               <Button
                 className="mt-2"
                 variant="outline"

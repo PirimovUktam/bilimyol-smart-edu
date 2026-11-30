@@ -1,4 +1,8 @@
+import 'dart:async';
+import 'dart:io' show SocketException;
+
 import 'package:flutter/foundation.dart';
+import 'package:http/http.dart' as http show ClientException;
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'i_ai_tutor_service.dart';
 import 'demo_ai_tutor_service.dart';
@@ -14,21 +18,199 @@ class AITutorUnavailableException implements Exception {
   String toString() => message;
 }
 
+typedef TutorInvokeFunction =
+    Future<FunctionResponse> Function(
+      String functionName, {
+      Map<String, dynamic>? body,
+      Map<String, String>? headers,
+    });
+
 class SupabaseAITutorService implements IAITutorService {
+  static const Duration defaultRequestTimeout = Duration(milliseconds: 25000);
+
   final DemoAITutorService _fallbackService = DemoAITutorService();
+  final TutorInvokeFunction? _invokeFunction;
+  final Duration _requestTimeout;
+
+  SupabaseAITutorService({
+    this._invokeFunction,
+    this._requestTimeout = defaultRequestTimeout,
+  });
+
+  static String _nonEmptyString(Object? value, String fallback) {
+    if (value is String && value.trim().isNotEmpty) {
+      return value;
+    }
+    return fallback;
+  }
+
+  static int? _extractRetryAfterSeconds(dynamic details) {
+    if (details is Map) {
+      final raw =
+          details['retryAfterSeconds'] ?? details['retry_after_seconds'];
+      if (raw is num && raw > 0) return raw.ceil();
+      if (raw is String) {
+        final parsed = int.tryParse(raw.trim());
+        if (parsed != null && parsed > 0) return parsed;
+      }
+    }
+    return null;
+  }
+
+  static String? _extractLocalizedServerDetail(
+    dynamic details, {
+    required bool isRu,
+  }) {
+    if (details is! Map) return null;
+    final raw = details['error'] ?? details['message'];
+    if (raw is! String) return null;
+    final trimmed = raw.trim();
+    if (trimmed.isEmpty) return null;
+    final hasCyrillic = RegExp(r'[а-яА-ЯёЁ]').hasMatch(trimmed);
+    if (isRu) {
+      return hasCyrillic ? trimmed : null;
+    }
+    final lower = trimmed.toLowerCase();
+    const genericEnglish = {
+      'forbidden',
+      'access denied',
+      'unauthorized',
+      'rate limited',
+      'too many requests',
+      'service unavailable',
+      'bad request',
+      'internal server error',
+    };
+    if (genericEnglish.contains(lower) || hasCyrillic) return null;
+    return trimmed;
+  }
+
+  static AITutorUnavailableException _mapErrorToException(
+    Object err, {
+    required bool isRu,
+  }) {
+    if (err is AITutorUnavailableException) return err;
+
+    if (err is TimeoutException) {
+      return AITutorUnavailableException(
+        isRu
+            ? 'Yo‘lchi AI не успел ответить вовремя (25 с). Пожалуйста, попробуйте ещё раз.'
+            : 'Yo‘lchi AI javobi kutilgan vaqtdan oshdi (25 soniya). Iltimos, qayta urinib ko‘ring.',
+      );
+    }
+
+    if (err is FunctionException) {
+      if (err is FunctionsFetchException || err.status == 0) {
+        return AITutorUnavailableException(
+          isRu
+              ? 'Не удалось подключиться к Yo‘lchi AI. Проверьте интернет и попробуйте снова.'
+              : 'Yo‘lchi AI xizmatiga ulanib bo‘lmadi. Internetni tekshirib qayta urinib ko‘ring.',
+        );
+      }
+
+      final status = err.status;
+      switch (status) {
+        case 401:
+          return AITutorUnavailableException(
+            isRu
+                ? 'Срок действия сессии истёк. Пожалуйста, войдите в систему снова (401).'
+                : 'Sessiya muddati tugagan yoki tizimga kirilmagan. Qayta tizimga kiring (401).',
+          );
+        case 403:
+          final detail = _extractLocalizedServerDetail(
+            err.details,
+            isRu: isRu,
+          );
+          return AITutorUnavailableException(
+            detail ??
+                (isRu
+                    ? 'Доступ к этому действию AI ограничен (403).'
+                    : 'Ushbu AI amaliga ruxsat berilmadi (403).'),
+          );
+        case 429:
+          final retryAfter = _extractRetryAfterSeconds(err.details);
+          if (retryAfter != null) {
+            return AITutorUnavailableException(
+              isRu
+                  ? 'Превышен лимит запросов к Yo‘lchi AI. Повторите попытку через $retryAfter с (429).'
+                  : 'Yo‘lchi AI so‘rovlar limiti tugadi. $retryAfter soniyadan keyin qayta urinib ko‘ring (429).',
+            );
+          }
+          return AITutorUnavailableException(
+            isRu
+                ? 'Превышен лимит запросов к Yo‘lchi AI. Пожалуйста, попробуйте немного позже (429).'
+                : 'Yo‘lchi AI so‘rovlar limiti tugadi. Iltimos, birozdan keyin qayta urinib ko‘ring (429).',
+          );
+        case 503:
+          return AITutorUnavailableException(
+            isRu
+                ? 'Сервис Yo‘lchi AI временно недоступен. Попробуйте позже (503).'
+                : 'Yo‘lchi AI xizmati vaqtincha mavjud emas. Birozdan so‘ng qayta urinib ko‘ring (503).',
+          );
+        case 400:
+        case 422:
+          return AITutorUnavailableException(
+            isRu
+                ? 'Некорректный запрос к Yo‘lchi AI. Проверьте данные и повторите попытку ($status).'
+                : 'Yo‘lchi AI so‘rovi noto‘g‘ri tuzilgan. Ma’lumotlarni tekshirib qayta urinib ko‘ring ($status).',
+          );
+        default:
+          return AITutorUnavailableException(
+            isRu
+                ? 'Ошибка сервера Yo‘lchi AI (код $status). Пожалуйста, попробуйте позже.'
+                : 'Yo‘lchi AI server xatosi yuz berdi (kod $status). Iltimos, qayta urinib ko‘ring.',
+          );
+      }
+    }
+
+    if (err is SocketException || err is http.ClientException) {
+      return AITutorUnavailableException(
+        isRu
+            ? 'Не удалось подключиться к Yo‘lchi AI. Проверьте интернет и попробуйте снова.'
+            : 'Yo‘lchi AI xizmatiga ulanib bo‘lmadi. Internetni tekshirib qayta urinib ko‘ring.',
+      );
+    }
+
+    return AITutorUnavailableException(
+      isRu
+          ? 'Yo‘lchi AI сейчас не смог обработать запрос. Пожалуйста, попробуйте ещё раз.'
+          : 'Yo‘lchi AI hozircha so‘rovni bajara olmadi. Iltimos, qayta urinib ko‘ring.',
+    );
+  }
+
+  Future<FunctionResponse> _invokeTutor({
+    required String language,
+    required Map<String, dynamic> body,
+  }) {
+    final headers = <String, String>{'X-Tutor-Language': language};
+    final invoker = _invokeFunction;
+    if (invoker != null) {
+      return invoker(
+        'yolchi-tutor',
+        body: body,
+        headers: headers,
+      ).timeout(_requestTimeout);
+    }
+
+    final client = Supabase.instance.client;
+    final token = client.auth.currentSession?.accessToken;
+    if (token != null) {
+      headers['Authorization'] = 'Bearer $token';
+    }
+    return client.functions
+        .invoke('yolchi-tutor', headers: headers, body: body)
+        .timeout(_requestTimeout);
+  }
 
   @override
   Future<AIExplanationResponse> explainMistake(
     AIExplanationRequest request,
   ) async {
+    final isRu = request.language == 'ru';
+    final lang = isRu ? 'ru' : 'uz';
     try {
-      final client = Supabase.instance.client;
-      final session = client.auth.currentSession;
-      final token = session?.accessToken;
-
-      final res = await client.functions.invoke(
-        'yolchi-tutor',
-        headers: token != null ? {'Authorization': 'Bearer $token'} : {},
+      final res = await _invokeTutor(
+        language: lang,
         body: {
           'action': 'diagnose_mistake',
           'courseId': request.courseId,
@@ -40,7 +222,7 @@ class SupabaseAITutorService implements IAITutorService {
           'learnerName': request.learnerName,
           if (request.lessonId != null) 'lessonId': request.lessonId,
           if (request.topic != null) 'topic': request.topic,
-          'language': request.language == 'ru' ? 'ru' : 'uz',
+          'language': lang,
         },
       );
 
@@ -57,17 +239,29 @@ class SupabaseAITutorService implements IAITutorService {
             ? rawModel
             : (isDeterministic ? 'deterministic-fallback' : 'unknown');
         return AIExplanationResponse(
-          tutorName: data['tutorName'] ?? 'Yo‘lchi AI',
-          title: data['title'] ?? 'Xatoni tahlil qilish',
-          explanation:
-              data['explanation'] ??
-              'Siz tanlagan javob (${request.selectedOption}) to‘g‘ri emas.',
-          remediationStep:
-              data['remediationStep'] ??
-              'Mavzuni qadamma-qadam takrorlash tavsiya etiladi.',
-          suggestedAction:
-              data['suggestedAction'] ??
-              'Keling, ushbu mavzuni qisqa mashq bilan mustahkamlaymiz.',
+          tutorName: _nonEmptyString(data['tutorName'], 'Yo‘lchi AI'),
+          title: _nonEmptyString(
+            data['title'],
+            isRu ? 'Разбор ошибки' : 'Xatoni tahlil qilish',
+          ),
+          explanation: _nonEmptyString(
+            data['explanation'],
+            isRu
+                ? 'Выбранный вами ответ (${request.selectedOption}) неверный.'
+                : 'Siz tanlagan javob (${request.selectedOption}) to‘g‘ri emas.',
+          ),
+          remediationStep: _nonEmptyString(
+            data['remediationStep'],
+            isRu
+                ? 'Рекомендуется повторить тему шаг за шагом.'
+                : 'Mavzuni qadamma-qadam takrorlash tavsiya etiladi.',
+          ),
+          suggestedAction: _nonEmptyString(
+            data['suggestedAction'],
+            isRu
+                ? 'Давайте закрепим эту тему с помощью короткого упражнения.'
+                : 'Keling, ushbu mavzuni qisqa mashq bilan mustahkamlaymiz.',
+          ),
           isDeterministicFallback: isDeterministic,
           isFallback: isFallback,
           provider: provider,
@@ -78,9 +272,11 @@ class SupabaseAITutorService implements IAITutorService {
         );
       }
 
-      if (!SupabaseConfig.isDemoModeActive) {
-        throw const AITutorUnavailableException(
-          'Yo‘lchi AI hozircha javob bera olmadi. Iltimos, qayta urinib ko‘ring.',
+      if (!SupabaseConfig.isDemoModeActive || _invokeFunction != null) {
+        throw AITutorUnavailableException(
+          isRu
+              ? 'Yo‘lchi AI пока не смог ответить. Пожалуйста, попробуйте ещё раз.'
+              : 'Yo‘lchi AI hozircha javob bera olmadi. Iltimos, qayta urinib ko‘ring.',
         );
       }
       debugPrint(
@@ -88,11 +284,11 @@ class SupabaseAITutorService implements IAITutorService {
       );
       return _fallbackService.explainMistake(request);
     } catch (err) {
-      if (!SupabaseConfig.isDemoModeActive) {
-        if (err is AITutorUnavailableException) rethrow;
-        throw const AITutorUnavailableException(
-          'Yo‘lchi AI xizmatiga ulanib bo‘lmadi. Internetni tekshirib qayta urinib ko‘ring.',
-        );
+      final hasHttpServerStatus = err is FunctionException && err.status != 0;
+      if (!SupabaseConfig.isDemoModeActive ||
+          _invokeFunction != null ||
+          hasHttpServerStatus) {
+        throw _mapErrorToException(err, isRu: isRu);
       }
       debugPrint(
         '[AITutor] explainMistake failed ($err) — using deterministic fallback.',
@@ -105,14 +301,11 @@ class SupabaseAITutorService implements IAITutorService {
   Future<GeneratedLessonResponse> generateLesson(
     GenerateLessonRequest request,
   ) async {
+    final isRu = request.language == 'ru';
+    final lang = isRu ? 'ru' : 'uz';
     try {
-      final client = Supabase.instance.client;
-      final session = client.auth.currentSession;
-      final token = session?.accessToken;
-
-      final res = await client.functions.invoke(
-        'yolchi-tutor',
-        headers: token != null ? {'Authorization': 'Bearer $token'} : {},
+      final res = await _invokeTutor(
+        language: lang,
         body: {
           'action': 'generate_lesson',
           'courseId': request.courseId,
@@ -129,7 +322,7 @@ class SupabaseAITutorService implements IAITutorService {
             'learnerScore': request.learnerScore,
           if (request.recentMistakes.isNotEmpty)
             'recentMistakes': request.recentMistakes,
-          'language': request.language == 'ru' ? 'ru' : 'uz',
+          'language': lang,
         },
       );
 
@@ -148,16 +341,31 @@ class SupabaseAITutorService implements IAITutorService {
             ? rawModel
             : (isDeterministic ? 'deterministic-fallback' : 'unknown');
         return GeneratedLessonResponse(
-          lessonId: data['lessonId'] ?? 'lesson_gen_${request.skillId}',
-          courseId: data['courseId'] ?? request.courseId,
-          skillId: data['skillId'] ?? request.skillId,
-          topic: data['topic'] ?? (request.topic ?? request.skillId),
-          level: data['level'] ?? (request.level ?? 'intermediate'),
-          difficulty: data['difficulty'] ?? (request.difficulty ?? 'medium'),
-          title: data['title'] ?? 'Interaktiv dars',
-          summary: data['summary'] ?? '',
-          objective: data['objective'] ?? '',
-          estimatedMinutes: data['estimatedMinutes'] ?? 15,
+          lessonId: _nonEmptyString(
+            data['lessonId'],
+            'lesson_gen_${request.skillId}',
+          ),
+          courseId: _nonEmptyString(data['courseId'], request.courseId),
+          skillId: _nonEmptyString(data['skillId'], request.skillId),
+          topic: _nonEmptyString(
+            data['topic'],
+            request.topic ?? request.skillId,
+          ),
+          level: _nonEmptyString(
+            data['level'],
+            request.level ?? 'intermediate',
+          ),
+          difficulty: _nonEmptyString(
+            data['difficulty'],
+            request.difficulty ?? 'medium',
+          ),
+          title: _nonEmptyString(
+            data['title'],
+            isRu ? 'Интерактивный урок' : 'Interaktiv dars',
+          ),
+          summary: (data['summary'] as String?) ?? '',
+          objective: (data['objective'] as String?) ?? '',
+          estimatedMinutes: (data['estimatedMinutes'] as num?)?.toInt() ?? 15,
           steps: data['steps'] is List ? data['steps'] : const [],
           questions: data['questions'] is List ? data['questions'] : const [],
           isAiGenerated: data['isAiGenerated'] == true,
@@ -172,9 +380,11 @@ class SupabaseAITutorService implements IAITutorService {
         );
       }
 
-      if (!SupabaseConfig.isDemoModeActive) {
-        throw const AITutorUnavailableException(
-          'Dars kontenti hozircha yuklanmadi. Internetni tekshirib qayta urinib ko‘ring.',
+      if (!SupabaseConfig.isDemoModeActive || _invokeFunction != null) {
+        throw AITutorUnavailableException(
+          isRu
+              ? 'Учебный материал пока не загрузился. Пожалуйста, попробуйте ещё раз.'
+              : 'Dars kontenti hozircha yuklanmadi. Iltimos, qayta urinib ko‘ring.',
         );
       }
       debugPrint(
@@ -182,11 +392,11 @@ class SupabaseAITutorService implements IAITutorService {
       );
       return _fallbackService.generateLesson(request);
     } catch (err) {
-      if (!SupabaseConfig.isDemoModeActive) {
-        if (err is AITutorUnavailableException) rethrow;
-        throw const AITutorUnavailableException(
-          'Dars kontenti xizmatiga ulanib bo‘lmadi. Internetni tekshirib qayta urinib ko‘ring.',
-        );
+      final hasHttpServerStatus = err is FunctionException && err.status != 0;
+      if (!SupabaseConfig.isDemoModeActive ||
+          _invokeFunction != null ||
+          hasHttpServerStatus) {
+        throw _mapErrorToException(err, isRu: isRu);
       }
       debugPrint(
         '[AITutor] generateLesson failed ($err) — using deterministic fallback.',
@@ -198,6 +408,7 @@ class SupabaseAITutorService implements IAITutorService {
   @override
   Future<AskTutorResponse> askTutor(AskTutorRequest request) async {
     final isRu = request.language == 'ru';
+    final lang = isRu ? 'ru' : 'uz';
     final message = request.message.trim();
     if (message.isEmpty) {
       throw AITutorUnavailableException(
@@ -206,13 +417,8 @@ class SupabaseAITutorService implements IAITutorService {
     }
 
     try {
-      final client = Supabase.instance.client;
-      final session = client.auth.currentSession;
-      final token = session?.accessToken;
-
-      final res = await client.functions.invoke(
-        'yolchi-tutor',
-        headers: token != null ? {'Authorization': 'Bearer $token'} : {},
+      final res = await _invokeTutor(
+        language: lang,
         body: {
           'action': 'askTutor',
           'message': message,
@@ -236,7 +442,7 @@ class SupabaseAITutorService implements IAITutorService {
           if (request.learnerScore != null) 'learnerScore': request.learnerScore,
           if (request.recentMistakes.isNotEmpty)
             'recentMistakes': request.recentMistakes,
-          'language': isRu ? 'ru' : 'uz',
+          'language': lang,
           'history': [
             for (final turn in request.history)
               {'sender': turn.sender, 'text': turn.text},
@@ -253,7 +459,7 @@ class SupabaseAITutorService implements IAITutorService {
         final rawProvider = (data['provider'] as String?)?.trim();
         final rawModel = (data['model'] as String?)?.trim();
         return AskTutorResponse(
-          tutorName: data['tutorName'] ?? 'Yo‘lchi AI',
+          tutorName: _nonEmptyString(data['tutorName'], 'Yo‘lchi AI'),
           answer: data['answer'] as String,
           isAiGenerated: data['isAiGenerated'] == true,
           isFallback: data['isFallback'] == true,
@@ -277,11 +483,7 @@ class SupabaseAITutorService implements IAITutorService {
       rethrow;
     } catch (err) {
       debugPrint('[AITutor] askTutor failed: $err');
-      throw AITutorUnavailableException(
-        isRu
-            ? 'Не удалось подключиться к Yo‘lchi AI. Проверьте интернет и попробуйте снова.'
-            : 'Yo‘lchi AI xizmatiga ulanib bo‘lmadi. Internet aloqasini tekshirib qayta urinib ko‘ring.',
-      );
+      throw _mapErrorToException(err, isRu: isRu);
     }
   }
 }

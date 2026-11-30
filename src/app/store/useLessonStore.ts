@@ -26,12 +26,21 @@ import { clearLessonPosition } from '@/features/lesson/readingPosition';
 import { registerCourseInvalidationHandler, registerSessionResetHandler } from '@/core/runtime/sessionReset';
 
 const aiService = new GeminiAITutorService();
+const AI_LESSON_TIMEOUT_MS = 25000;
 
 // Identity tokens stay bounded and invalidate work even when the same lesson or
 // step is reopened before an earlier request settles.
 let sessionToken = {};
 let evaluationToken = {};
 let nextLessonSessionId = 0;
+let activeLessonGenerationController: AbortController | null = null;
+
+function abortActiveLessonGeneration(): void {
+  if (activeLessonGenerationController) {
+    activeLessonGenerationController.abort();
+    activeLessonGenerationController = null;
+  }
+}
 // Keep one persistence receipt for the active lesson session. Navigation can
 // discard UI work, but must not start a second RPC or repeat a confirmed write
 // when only the profile read-back needs retrying.
@@ -207,6 +216,7 @@ interface LessonState {
     topic: string,
     difficulty?: 'easy' | 'medium' | 'hard' | number
   ) => Promise<Lesson | null>;
+  cancelAILessonGeneration: (reason?: 'cancelled' | 'timeout') => void;
   clearError: () => void;
   nextStep: () => Promise<void>;
   prevStep: () => void;
@@ -261,6 +271,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     const requestToken = sessionToken = {};
     evaluationToken = {};
     completionRequest = null;
+    abortActiveLessonGeneration();
     const isCurrent = () => sessionToken === requestToken;
     const syncDemoLesson = hasText(lessonId)
       ? supabaseLessonRepository.getCachedDemoLessonSync?.(lessonId) ?? null
@@ -350,7 +361,12 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     const requestToken = sessionToken = {};
     evaluationToken = {};
     completionRequest = null;
+    abortActiveLessonGeneration();
+    const generationController = new AbortController();
+    activeLessonGenerationController = generationController;
     const isCurrent = () => sessionToken === requestToken;
+    const language = usePreferences.getState().language;
+    const isRu = language === 'ru';
     set({
       isLoading: true,
       error: null,
@@ -371,10 +387,13 @@ export const useLessonStore = create<LessonState>((set, get) => ({
 
     try {
       if (!hasText(courseId) || !hasText(skillId)) {
-        throw new Error('Dars uchun fan va ko‘nikma tanlanishi kerak.');
+        throw new Error(
+          isRu
+            ? 'Для создания урока выберите предмет и навык.'
+            : 'Dars uchun fan va ko‘nikma tanlanishi kerak.',
+        );
       }
       if (!isCurrent()) return null;
-      const language = usePreferences.getState().language;
       const learnerProfile = useLearnerStore.getState().profile;
       const courseSkills = useCourseStore.getState().activeCourseSkills;
       const courseScores = learnerProfile?.scoresByCourse?.[courseId] ?? {};
@@ -383,30 +402,48 @@ export const useLessonStore = create<LessonState>((set, get) => ({
         .filter((item) => item.score < 70 || item.isWeakestFocus)
         .map((item) => `${formatLocalizedSkillLabel(item.skillId, courseSkills, language)} (${item.score}%)`);
 
-      const response = await aiService.generateLesson({
-        courseId,
-        skillId,
-        topic,
-        difficulty,
-        language,
-        questionCount: 3,
-        ...(typeof learnerScore === 'number' ? { learnerScore } : {}),
-        ...(recentMistakes.length > 0 ? { recentMistakes } : {}),
-      });
+      const response = await aiService.generateLesson(
+        {
+          courseId,
+          skillId,
+          topic,
+          difficulty,
+          language,
+          questionCount: 3,
+          ...(typeof learnerScore === 'number' ? { learnerScore } : {}),
+          ...(recentMistakes.length > 0 ? { recentMistakes } : {}),
+        },
+        {
+          signal: generationController.signal,
+          timeoutMs: AI_LESSON_TIMEOUT_MS,
+        },
+      );
       if (!isCurrent()) return null;
 
       if (!response || !hasText(response.lessonId) || !hasText(response.title) ||
           !Array.isArray(response.steps) || response.steps.length === 0) {
-        throw new Error('AI xizmatidan yaroqli dars ma’lumotlari kelmadi.');
+        throw new Error(
+          isRu
+            ? 'Сервис ИИ вернул некорректные данные урока.'
+            : 'AI xizmatidan yaroqli dars ma’lumotlari kelmadi.',
+        );
       }
       if (response.courseId !== courseId || response.skillId !== skillId) {
-        throw new Error('Yaratilgan dars tanlangan fan yoki ko‘nikmaga mos kelmadi.');
+        throw new Error(
+          isRu
+            ? 'Созданный урок не соответствует выбранному предмету или навыку.'
+            : 'Yaratilgan dars tanlangan fan yoki ko‘nikmaga mos kelmadi.',
+        );
       }
       // Only assessment ids returned by the service can be submitted for scoring.
       if (!Array.isArray(response.questions) || response.questions.length === 0 ||
           response.questions.some((question) => !isValidAssessment(question, courseId, skillId)) ||
           new Set(response.questions.map((question) => question.id)).size !== response.questions.length) {
-        throw new Error('Darsning serverda baholanadigan savoli topilmadi.');
+        throw new Error(
+          isRu
+            ? 'В уроке не найдены проверяемые сервером вопросы.'
+            : 'Darsning serverda baholanadigan savoli topilmadi.',
+        );
       }
       const questions = response.questions.map((question): Question => {
         const safeMedia = readApprovedLessonMedia(question.media);
@@ -498,7 +535,11 @@ export const useLessonStore = create<LessonState>((set, get) => ({
             ((inlineQuestion.courseId !== undefined && inlineQuestion.courseId !== courseId) ||
               (inlineQuestion.skillId !== undefined && inlineQuestion.skillId !== skillId))
           ) {
-            throw new Error('Dars savoli tanlangan fan yoki server baholashiga mos kelmadi.');
+            throw new Error(
+              isRu
+                ? 'Вопрос урока не соответствует выбранному предмету или серверной оценке.'
+                : 'Dars savoli tanlangan fan yoki server baholashiga mos kelmadi.',
+            );
           }
           const byId = inlineQuestion?.id
             ? questions.find((candidate) => candidate.id === inlineQuestion.id)
@@ -511,7 +552,11 @@ export const useLessonStore = create<LessonState>((set, get) => ({
           const question = byId ?? byText ?? positional;
           interactiveSlot += 1;
           if (!question) {
-            throw new Error('Dars savoli tanlangan fan yoki server baholashiga mos kelmadi.');
+            throw new Error(
+              isRu
+                ? 'Вопрос урока не соответствует выбранному предмету или серверной оценке.'
+                : 'Dars savoli tanlangan fan yoki server baholashiga mos kelmadi.',
+            );
           }
           return { ...sanitizedStep, interactiveQuestion: question };
         }
@@ -546,13 +591,50 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     } catch (err: any) {
       if (!isCurrent()) return null;
       console.warn('[useLessonStore] generateAILesson error:', err);
-      const errorMessage = err?.message || 'Server javob bermadi yoki cheklovdan oshildi';
+      const isTimeoutOrAbort = Boolean(err?.isTimeout) || err?.name === 'AbortError';
+      if (isTimeoutOrAbort) {
+        set({
+          isLoading: false,
+          error: isRu
+            ? 'Время ожидания урока истекло. Повторите попытку.'
+            : 'Darsni shakllantirish uchun serverdan javob kutish vaqti tugadi (Timeout). Iltimos, qayta urinib ko‘ring.',
+        });
+        return null;
+      }
+      const fallbackReason = isRu
+        ? 'Сервер не ответил или превышен лимит запросов'
+        : 'Server javob bermadi yoki cheklovdan oshildi';
+      const errorMessage = err?.message || fallbackReason;
       set({
         isLoading: false,
-        error: `AI dars yaratishda xatolik yuz berdi: ${errorMessage}. Iltimos, qayta urinib ko‘ring.`,
+        error: isRu
+          ? `Не удалось создать ИИ-урок: ${errorMessage}. Пожалуйста, повторите попытку.`
+          : `AI dars yaratishda xatolik yuz berdi: ${errorMessage}. Iltimos, qayta urinib ko‘ring.`,
       });
       return null;
+    } finally {
+      if (activeLessonGenerationController === generationController) {
+        activeLessonGenerationController = null;
+      }
     }
+  },
+
+  cancelAILessonGeneration: (reason = 'cancelled') => {
+    sessionToken = {};
+    evaluationToken = {};
+    completionRequest = null;
+    abortActiveLessonGeneration();
+    if (reason === 'timeout') {
+      const isRu = usePreferences.getState().language === 'ru';
+      set({
+        isLoading: false,
+        error: isRu
+          ? 'Время ожидания урока истекло. Повторите попытку.'
+          : 'Darsni shakllantirish uchun serverdan javob kutish vaqti tugadi (Timeout). Iltimos, qayta urinib ko‘ring.',
+      });
+      return;
+    }
+    set({ isLoading: false });
   },
 
   nextStep: async () => {
@@ -1360,6 +1442,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     sessionToken = {};
     evaluationToken = {};
     completionRequest = null;
+    abortActiveLessonGeneration();
     clearNodeTestRecoveryMemoryIfHeadless();
     set({
       currentLesson: null,
@@ -1385,6 +1468,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     sessionToken = {};
     evaluationToken = {};
     completionRequest = null;
+    abortActiveLessonGeneration();
     clearNodeTestRecoveryMemoryIfHeadless();
     set({
       currentStepIndex: 0,

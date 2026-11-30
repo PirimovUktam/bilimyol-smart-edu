@@ -1,6 +1,6 @@
 import { translate as t } from '@/core/locales/useTranslation';
 import { useTranslation } from '@/core/locales/useTranslation';
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 import { Sparkles, AlertCircle, RefreshCw, ArrowLeft, Loader2, Target, Lightbulb, Zap } from 'lucide-react';
 import { Card } from '@/presentation/components/Card';
@@ -12,6 +12,7 @@ interface AILessonGeneratingCardProps {
   error?: string | null;
   onRetry?: () => void;
   onCancel?: () => void;
+  onTimeout?: () => void;
   timeoutMs?: number;
 }
 
@@ -21,16 +22,24 @@ export const AILessonGeneratingCard: React.FC<AILessonGeneratingCardProps> = ({
   error,
   onRetry,
   onCancel,
-  timeoutMs = 15000,
+  onTimeout,
+  timeoutMs = 25000,
 }) => {
   const { t } = useTranslation();
   const [isTimedOut, setIsTimedOut] = useState(false);
+  const onTimeoutRef = useRef(onTimeout);
+  onTimeoutRef.current = onTimeout;
 
   useEffect(() => {
-    if (error) return;
+    if (error) {
+      setIsTimedOut(false);
+      return;
+    }
 
+    setIsTimedOut(false);
     const timer = setTimeout(() => {
       setIsTimedOut(true);
+      onTimeoutRef.current?.();
     }, timeoutMs);
 
     return () => clearTimeout(timer);

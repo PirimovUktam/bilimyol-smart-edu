@@ -29,6 +29,8 @@ dist-ssr
 *.sw?
 .vercel
 .env*
+!.env.example
+!supabase/functions/.env.example
 .opencode/
 public/videos/*audio_temp/
 public/videos/temp_frames/

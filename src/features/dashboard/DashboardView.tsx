@@ -38,6 +38,7 @@ import {
 import { SkillScoringEngine } from '@/domain/personalization/SkillScoringEngine';
 import { getLocalizedCourseDescription, getLocalizedCourseTitle } from '@/domain/entities/Course';
 import { getLocalizedNodeDescription, getLocalizedNodeTitle } from '@/domain/entities/LearningPathNode';
+import { getLocalizedSkillName } from '@/domain/entities/Skill';
 import { AdaptiveCycleEngine, type AdaptiveStepKey } from '@/domain/personalization/AdaptiveCycleEngine';
 import { AdaptiveCyclePanel } from '@/features/adaptive/AdaptiveCyclePanel';
 import type { DailyActivitySummary } from '@/domain/repositories/ILearnerRepository';
@@ -96,6 +97,16 @@ export function DashboardView({
   const [activityFailed, setActivityFailed] = useState(false);
   const [activityRetry, setActivityRetry] = useState(0);
   const searchInputRef = useRef<HTMLInputElement>(null);
+  const generatingRef = useRef(false);
+
+  useEffect(() => {
+    return () => {
+      if (generatingRef.current) {
+        generatingRef.current = false;
+        useLessonStore.getState().cancelAILessonGeneration();
+      }
+    };
+  }, [courseId]);
 
   useEffect(() => {
     if (!premiumSoonOpen) return;
@@ -233,12 +244,13 @@ export function DashboardView({
           path?.nodes.find((node) => node.id === path.activeNodeId)?.skillId,
       ) ?? skills[0];
     if (!courseId || !skill || generating) return;
+    generatingRef.current = true;
     setGenerating(true);
     setGenerationError('');
     try {
       const lesson = await useLessonStore
         .getState()
-        .generateAILesson(courseId, skill.id, skill.name);
+        .generateAILesson(courseId, skill.id, getLocalizedSkillName(skill, language));
       if (useCourseStore.getState().activeCourse?.id !== courseId) return;
       if (lesson) onContinueLesson(lesson.id);
       else {
@@ -252,6 +264,7 @@ export function DashboardView({
         setGenerationError(t('dashboard.lessonFailed'));
       }
     } finally {
+      generatingRef.current = false;
       setGenerating(false);
     }
   };
