@@ -93,6 +93,7 @@ export function createTimeoutFetch(options?: {
 
     let timedOut = false;
     let cleanedUp = false;
+    let timer: ReturnType<typeof setTimeout> | undefined;
     let rejectBodyAbort: ((reason: unknown) => void) | null = null;
     const bodyAbortPromise = new Promise<never>((_resolve, reject) => {
       rejectBodyAbort = reject;
@@ -100,32 +101,35 @@ export function createTimeoutFetch(options?: {
     // Prevent unhandled rejection when response succeeds normally before timeout
     bodyAbortPromise.catch(() => {});
 
-    const timer = setTimeout(() => {
+    function cleanup(): void {
+      if (cleanedUp) return;
+      cleanedUp = true;
+      if (timer !== undefined) {
+        clearTimeout(timer);
+      }
+      if (callerSignal) {
+        callerSignal.removeEventListener('abort', onCallerAbort);
+      }
+    }
+
+    function onCallerAbort(): void {
+      cleanup();
+      const reason = callerSignal?.reason ?? new DOMException('Aborted', 'AbortError');
+      timeoutController.abort(reason);
+      rejectBodyAbort?.(reason);
+    }
+
+    timer = setTimeout(() => {
       timedOut = true;
+      cleanup();
       const timeoutReason = new DOMException(buildTimeoutError().message, 'TimeoutError');
       timeoutController.abort(timeoutReason);
       rejectBodyAbort?.(buildTimeoutError());
     }, timeoutMs);
     (timer as unknown as { unref?: () => void })?.unref?.();
 
-    const onCallerAbort = () => {
-      const reason = callerSignal?.reason ?? new DOMException('Aborted', 'AbortError');
-      timeoutController.abort(reason);
-      rejectBodyAbort?.(reason);
-    };
-
-    const cleanup = () => {
-      if (cleanedUp) return;
-      cleanedUp = true;
-      clearTimeout(timer);
-      if (callerSignal) {
-        callerSignal.removeEventListener('abort', onCallerAbort);
-      }
-    };
-
     if (callerSignal) {
       if (callerSignal.aborted) {
-        cleanup();
         onCallerAbort();
       } else {
         callerSignal.addEventListener('abort', onCallerAbort, { once: true });

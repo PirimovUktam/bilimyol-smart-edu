@@ -460,6 +460,60 @@ describe('W4-B1 Canonical Regression Suite (FIX-P1-36, FIX-P1-37, FIX-P1-42, FIX
       expect(bodyRejection).toBeTruthy();
     });
 
+    it('detaches callerSignal abort listener on timeout even when response.body is non-null and body methods are never called', async () => {
+      vi.useFakeTimers();
+      const callerController = new AbortController();
+      const addListenerSpy = vi.spyOn(callerController.signal, 'addEventListener');
+      const removeListenerSpy = vi.spyOn(callerController.signal, 'removeEventListener');
+
+      const timeoutFetch = supabaseModule.createTimeoutFetch({
+        defaultTimeoutMs: 15_000,
+        baseFetch: vi.fn(async (_input: RequestInfo | URL, init?: RequestInit) => {
+          const unreadStream = new ReadableStream<Uint8Array>({
+            start(controller) {
+              init?.signal?.addEventListener(
+                'abort',
+                () => {
+                  try {
+                    controller.error(init.signal?.reason ?? new DOMException('Aborted', 'AbortError'));
+                  } catch {
+                    // Stream may already be closed
+                  }
+                },
+                { once: true },
+              );
+            },
+          });
+          return new Response(unreadStream, {
+            status: 200,
+            headers: { 'content-type': 'application/json' },
+          });
+        }) as typeof fetch,
+      });
+
+      const response = await timeoutFetch('https://proj.supabase.co/rest/v1/profiles', {
+        signal: callerController.signal,
+      });
+      expect(response.status).toBe(200);
+      expect(addListenerSpy).toHaveBeenCalledTimes(1);
+      const registeredHandler = addListenerSpy.mock.calls[0]?.[1];
+
+      // Caller inspects response.status only and never calls .text() / .json()
+      await vi.advanceTimersByTimeAsync(15_100);
+
+      expect(removeListenerSpy).toHaveBeenCalledWith('abort', registeredHandler);
+
+      // Symmetric check: caller aborting after headers arrive clears the pending timer immediately
+      const clearTimeoutSpy = vi.spyOn(globalThis, 'clearTimeout');
+      const secondCaller = new AbortController();
+      const secondResponse = await timeoutFetch('https://proj.supabase.co/rest/v1/profiles', {
+        signal: secondCaller.signal,
+      });
+      expect(secondResponse.status).toBe(200);
+      secondCaller.abort();
+      expect(clearTimeoutSpy).toHaveBeenCalledTimes(1);
+    });
+
     it('paginates SupabaseCourseRepository.getPlacementQuestions() across >1,000 rows without truncation', async () => {
       setDemoRuntimeActive(false);
       vi.spyOn(supabaseModule, 'isSupabaseConfigured', 'get').mockReturnValue(true);

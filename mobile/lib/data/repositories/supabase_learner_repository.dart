@@ -1130,10 +1130,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
     if (SupabaseConfig.isDemoModeActive) {
       return _fallbackRepo.getAnswerAttempts(limit);
     }
-    final client = _clientOverride ?? SupabaseConfig.client;
-    if (client == null) {
-      throw StateError('Supabase ishga tushmadi. Qayta urinib ko‘ring.');
-    }
+    final client = await _requireClientAsync();
     final user = client.auth.currentUser;
     if (user == null) {
       throw Exception('Autentifikatsiyadan o‘tilmagan.');

@@ -341,6 +341,52 @@ void main() {
         throwsA(isA<StateError>()),
       );
       expect(ensureInitCalls, 1);
+
+      await expectLater(
+        () => repo.getAnswerAttempts(12),
+        throwsA(isA<StateError>()),
+      );
+      expect(ensureInitCalls, 2);
+
+      final recoveredClient = await _buildAuthenticatedClient((request) async {
+        if (request.url.path.endsWith('/rest/v1/answer_attempts')) {
+          return http.Response(
+            jsonEncode([
+              {
+                'id': 'att_rec_1',
+                'user_id': '00000000-0000-4000-8000-000000000101',
+                'course_id': 'course_math_01',
+                'skill_id': 'skill_math_addition',
+                'lesson_id': 'lesson_math_starter',
+                'question_id': 'q_math_1',
+                'selected_index': 1.0,
+                'selected_answer': '4',
+                'is_correct': true,
+                'created_at': '2026-11-30T10:05:00Z',
+              },
+            ]),
+            200,
+            request: request,
+            headers: const {'content-type': 'application/json'},
+          );
+        }
+        return http.Response('[]', 200, request: request);
+      });
+
+      SupabaseConfig.testEnsureInitializedHook = () async {
+        ensureInitCalls += 1;
+        await SupabaseConfig.bindClientForTesting(
+          recoveredClient,
+          storage: storage,
+        );
+        return true;
+      };
+
+      final attempts = await repo.getAnswerAttempts(12);
+      expect(ensureInitCalls, 3);
+      expect(attempts, hasLength(1));
+      expect(attempts.single.id, 'att_rec_1');
+      expect(attempts.single.selectedIndex, 1);
     });
   });
 
