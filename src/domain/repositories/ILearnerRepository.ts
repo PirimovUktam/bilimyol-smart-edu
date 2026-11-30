@@ -97,6 +97,12 @@ export interface DailyActivitySummary {
   accuracyPercent?: number;
 }
 
+export interface ProfileUpdateOptions {
+  isCurrent?: () => boolean;
+  skipPreRead?: boolean;
+  baseProfile?: LearnerProfile;
+}
+
 export interface ILearnerRepository {
   /**
    * In-memory repositories can persist roadmap-node completion locally. The
@@ -110,7 +116,7 @@ export interface ILearnerRepository {
   readonly supportsServerReinforcementPersistence?: boolean;
   getProfile(): Promise<LearnerProfile>;
   getCurrentProfile(): Promise<LearnerProfile>;
-  updateProfile(updates: Partial<LearnerProfile>): Promise<LearnerProfile>;
+  updateProfile(updates: Partial<LearnerProfile>, options?: ProfileUpdateOptions): Promise<LearnerProfile>;
   saveSkillScores(courseId: string, scores: Record<string, SkillScore>): Promise<void>;
   savePlacementAttempt(data: PlacementAttemptData): Promise<string>;
   evaluatePlacementAnswer(

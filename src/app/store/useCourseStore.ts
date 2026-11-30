@@ -132,19 +132,27 @@ export const useCourseStore = create<CourseState>((set, get) => {
         // Persist before committing the new active course. This keeps a
         // profile read that is already in flight from reverting a newer user
         // choice; the learner store also drops stale writes by operation.
-        const courseRepoAdapter = Object.assign({}, supabaseCourseRepository, {
-          getCourseById: async (id: string) => courses.find((item) => item.id === id) ?? null,
-        }) as ICourseRepository;
-        const learnerRepoAdapter = Object.assign({}, supabaseLearnerRepository, {
-          updateProfile: async (data: Partial<LearnerProfile>) => {
-            if (data.selectedCourseId) {
-              await useLearnerStore
-                .getState()
-                .setSelectedCourse(data.selectedCourseId, () => currentOperation === operation);
-            }
-            return (useLearnerStore.getState().profile ?? {}) as LearnerProfile;
+        const courseRepoAdapter = Object.assign(
+          Object.create(Object.getPrototypeOf(supabaseCourseRepository)),
+          supabaseCourseRepository,
+          {
+            getCourseById: async (id: string) => courses.find((item) => item.id === id) ?? null,
           },
-        }) as ILearnerRepository;
+        ) as ICourseRepository;
+        const learnerRepoAdapter = Object.assign(
+          Object.create(Object.getPrototypeOf(supabaseLearnerRepository)),
+          supabaseLearnerRepository,
+          {
+            updateProfile: async (data: Partial<LearnerProfile>) => {
+              if (data.selectedCourseId) {
+                await useLearnerStore
+                  .getState()
+                  .setSelectedCourse(data.selectedCourseId, () => currentOperation === operation);
+              }
+              return (useLearnerStore.getState().profile ?? {}) as LearnerProfile;
+            },
+          },
+        ) as ILearnerRepository;
         await new SelectCourseUseCase(courseRepoAdapter, learnerRepoAdapter).execute(activeCourse.id);
         if (currentOperation !== operation) return;
         persistCourseId(activeCourse.id);

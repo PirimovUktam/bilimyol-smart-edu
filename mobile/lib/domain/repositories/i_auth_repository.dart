@@ -29,7 +29,10 @@ abstract class IAuthRepository {
     required String email,
     required String password,
     required String firstName,
+    String lastName = '',
   });
+
+  Future<void> resendConfirmation(String email);
 
   Future<void> resetPasswordForEmail(String email);
 

@@ -26,6 +26,7 @@ class SupabaseConfig {
   );
   static const passwordRecoveryUrl =
       'uz.bilimyol.mobile://auth/reset-password';
+  static const authCallbackUri = 'uz.bilimyol.mobile://auth/callback';
 
   static bool? _isProductionEnvOverride;
 
@@ -78,6 +79,8 @@ class SupabaseConfig {
       ValueNotifier<bool>(false);
   static final ValueNotifier<int> _authStateRevisionNotifier =
       ValueNotifier<int>(0);
+  static final ValueNotifier<bool> _authCallbackPendingNotifier =
+      ValueNotifier<bool>(false);
 
   static ValueListenable<String?> get authUserIdListenable =>
       _authUserIdNotifier;
@@ -85,7 +88,10 @@ class SupabaseConfig {
       _recoveryActiveNotifier;
   static ValueListenable<int> get authStateRevisionListenable =>
       _authStateRevisionNotifier;
+  static ValueListenable<bool> get authCallbackPendingListenable =>
+      _authCallbackPendingNotifier;
   static bool get isRecoveryActive => _recoveryActiveNotifier.value;
+  static bool get isAuthCallbackPending => _authCallbackPendingNotifier.value;
 
   static StreamSubscription<AuthState>? _authSubscription;
   static SupabaseClient? _initializedClient;
@@ -139,10 +145,12 @@ class SupabaseConfig {
     final isAllowedTarget =
         (scheme == 'uz.bilimyol.mobile' &&
             host == 'auth' &&
-            uri.path == '/reset-password') ||
+            (uri.path == '/reset-password' || uri.path == '/callback')) ||
         (scheme == 'https' &&
             host == 'bilimyol.uz' &&
-            uri.path == '/reset-password');
+            (uri.path == '/reset-password' ||
+                uri.path == '/callback' ||
+                uri.path == '/auth/callback'));
     if (!isAllowedTarget) return false;
 
     Map<String, String> fragmentParams = const <String, String>{};
@@ -493,11 +501,13 @@ class SupabaseConfig {
       unawaited(storage.clearRecoveryUserId());
       activeSessionHasStartedCourse.value = false;
       _recoveryActiveNotifier.value = false;
+      _authCallbackPendingNotifier.value = false;
       _authUserIdNotifier.value = null;
       _authStateRevisionNotifier.value++;
       return;
     }
 
+    _authCallbackPendingNotifier.value = false;
     demoSessionActive.value = false;
     final userId = session.user.id;
     if (event == AuthChangeEvent.passwordRecovery) {
@@ -530,6 +540,12 @@ class SupabaseConfig {
     }
 
     _authUserIdNotifier.value = userId;
+    _authStateRevisionNotifier.value++;
+  }
+
+  @visibleForTesting
+  static void setAuthCallbackPendingForTesting(bool pending) {
+    _authCallbackPendingNotifier.value = pending;
     _authStateRevisionNotifier.value++;
   }
 

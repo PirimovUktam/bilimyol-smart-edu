@@ -70,11 +70,22 @@ class LearnerStateNotifier extends StateNotifier<AsyncValue<LearnerProfile>> {
     if (trimmed.isEmpty) {
       throw ArgumentError('Name must not be empty');
     }
+    final parts = trimmed.split(RegExp(r'\s+'));
+    final firstName = parts.first;
+    final lastName = parts.length > 1 ? parts.sublist(1).join(' ') : '';
     final repo = ref.read(learnerRepositoryProvider);
     final current = state.valueOrNull ?? await repo.getProfile();
     final saved = await repo.updateProfile(
-      current.copyWith(name: trimmed),
-      fields: const {LearnerProfileField.name},
+      current.copyWith(
+        name: trimmed,
+        firstName: firstName,
+        lastName: lastName,
+      ),
+      fields: const {
+        LearnerProfileField.name,
+        LearnerProfileField.firstName,
+        LearnerProfileField.lastName,
+      },
     );
     if (mounted) {
       state = AsyncValue.data(saved);
@@ -83,18 +94,29 @@ class LearnerStateNotifier extends StateNotifier<AsyncValue<LearnerProfile>> {
   }
 
   void _syncHasStartedCourse(LearnerProfile profile) {
-    final courses = ref.read(courseStateNotifierProvider).courses;
-    if (courses.isNotEmpty) {
-      activeSessionHasStartedCourse.value = courses.any(
-        (c) => hasStartedCourse(c, profile),
+    final courseState = ref.read(courseStateNotifierProvider);
+    final activeCourse = courseState.activeCourse ??
+        (profile.selectedCourseId.isEmpty
+            ? null
+            : courseState.courses
+                .where((c) => c.id == profile.selectedCourseId)
+                .firstOrNull);
+    if (activeCourse != null) {
+      activeSessionHasStartedCourse.value = hasStartedCourse(
+        activeCourse,
+        profile,
       );
+    } else if (courseState.courses.isNotEmpty ||
+        profile.selectedCourseId.isEmpty) {
+      activeSessionHasStartedCourse.value = false;
     } else {
+      final selectedId = profile.selectedCourseId;
       activeSessionHasStartedCourse.value =
-          profile.courseLevels.isNotEmpty ||
-          profile.scoresByCourse.values.any((m) => m.isNotEmpty) ||
-          profile.placementScoreByCourse.isNotEmpty ||
-          profile.placementCefrByCourse.isNotEmpty ||
-          profile.completedLessonIds.isNotEmpty;
+          profile.courseLevels.containsKey(selectedId) ||
+          profile.courseLearningPlans.containsKey(selectedId) ||
+          (profile.scoresByCourse[selectedId]?.isNotEmpty ?? false) ||
+          profile.placementScoreByCourse.containsKey(selectedId) ||
+          profile.placementCefrByCourse.containsKey(selectedId);
     }
   }
 

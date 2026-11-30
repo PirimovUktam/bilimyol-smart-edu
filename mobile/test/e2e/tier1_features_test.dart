@@ -388,11 +388,11 @@ void main() {
         );
 
         final fields = find.byType(TextField);
-        expect(fields, findsNWidgets(4));
+        expect(fields, findsNWidgets(5));
         await tester.enterText(fields.at(0), 'Aziza');
-        await tester.enterText(fields.at(1), 'aziza@misol.uz');
-        await tester.enterText(fields.at(2), 'parol123');
+        await tester.enterText(fields.at(2), 'aziza@misol.uz');
         await tester.enterText(fields.at(3), 'parol123');
+        await tester.enterText(fields.at(4), 'parol123');
 
         await scrollAndTap(
           tester,

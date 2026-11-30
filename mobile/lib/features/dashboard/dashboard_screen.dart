@@ -867,13 +867,41 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
                                       : c.hairline,
                                   padding: const EdgeInsets.all(14),
                                   onTap: () async {
-                                    await ref
+                                    final ok = await ref
                                         .read(
                                           courseStateNotifierProvider.notifier,
                                         )
                                         .selectCourse(course.id);
                                     if (!context.mounted) return;
-                                    if (!hasStartedCourse(course, profile)) {
+                                    if (!ok) {
+                                      final error = ref
+                                          .read(courseStateNotifierProvider)
+                                          .error;
+                                      if (error != null) {
+                                        ScaffoldMessenger.of(context)
+                                          ..hideCurrentSnackBar()
+                                          ..showSnackBar(
+                                            SnackBar(content: Text(error)),
+                                          );
+                                      }
+                                      return;
+                                    }
+                                    final refreshedState = ref.read(
+                                      courseStateNotifierProvider,
+                                    );
+                                    final selectedCourse =
+                                        refreshedState.activeCourse;
+                                    final refreshedProfile = ref
+                                        .read(learnerStateNotifierProvider)
+                                        .valueOrNull;
+                                    if (selectedCourse == null ||
+                                        selectedCourse.id != course.id) {
+                                      return;
+                                    }
+                                    if (!hasStartedCourse(
+                                      selectedCourse,
+                                      refreshedProfile,
+                                    )) {
                                       context.push('/onboarding');
                                     }
                                   },

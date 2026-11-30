@@ -330,9 +330,9 @@ void main() {
         await tapAnyVisible(tester, L10nExpect.registerLink);
         final regFields = find.byType(TextField);
         await tester.enterText(regFields.at(0), 'Ali');
-        await tester.enterText(regFields.at(1), 'ali@misol.uz');
-        await tester.enterText(regFields.at(2), 'parol123');
+        await tester.enterText(regFields.at(2), 'ali@misol.uz');
         await tester.enterText(regFields.at(3), 'parol123');
+        await tester.enterText(regFields.at(4), 'parol123');
         await scrollAndTap(
           tester,
           find.textContaining('Hisob Yaratish', findRichText: true),

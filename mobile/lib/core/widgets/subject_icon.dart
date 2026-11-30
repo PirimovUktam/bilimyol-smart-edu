@@ -7,6 +7,7 @@ IconData subjectIcon(SubjectType subject) => switch (subject) {
   SubjectType.english => Icons.headphones_outlined,
   SubjectType.it => Icons.code_rounded,
   SubjectType.logic => Icons.psychology_outlined,
+  SubjectType.other => Icons.auto_stories_outlined,
 };
 
 class SubjectVisual {
@@ -48,6 +49,12 @@ SubjectVisual subjectVisual(SubjectType subject, AppSemanticColors c) {
       accent: c.isDark ? c.success : c.successText,
       softBg: c.successSoft,
       border: (c.isDark ? c.success : c.successText).withValues(alpha: 0.28),
+      icon: subjectIcon(subject),
+    ),
+    SubjectType.other => SubjectVisual(
+      accent: c.graphite,
+      softBg: c.subtle,
+      border: c.hairline,
       icon: subjectIcon(subject),
     ),
   };

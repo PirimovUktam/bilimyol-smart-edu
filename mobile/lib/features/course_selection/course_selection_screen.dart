@@ -37,6 +37,7 @@ class CourseSelectionScreen extends ConsumerWidget {
       SubjectType.english => AppBadgeVariant.rose,
       SubjectType.it => AppBadgeVariant.teal,
       SubjectType.logic => AppBadgeVariant.emerald,
+      SubjectType.other => AppBadgeVariant.slate,
     };
   }
 
@@ -184,10 +185,10 @@ class CourseSelectionScreen extends ConsumerWidget {
                           .length,
                       subjectBadgeVariant: _subjectBadgeVariant(course.subject),
                       onSelect: () async {
-                        await ref
+                        final ok = await ref
                             .read(courseStateNotifierProvider.notifier)
                             .selectCourse(course.id);
-                        if (!context.mounted) return;
+                        if (!context.mounted || !ok) return;
                         final updated = ref.read(courseStateNotifierProvider);
                         if (updated.error != null ||
                             updated.activeCourse?.id != course.id) {

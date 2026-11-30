@@ -1697,7 +1697,17 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
           skillId={currentLesson.reinforcementExercise.skillId || currentLesson.skillId}
           lessonId={currentLesson.id}
           onSuccess={() => {
+            const targetCourseId = currentLesson.courseId;
             closeReinforcement();
+            void Promise.resolve(useLearnerStore.getState().loadProfile())
+              .catch(() => undefined)
+              .then(() => {
+                if (useCourseStore.getState().activeCourse?.id === targetCourseId) {
+                  return useRoadmapStore.getState().loadRoadmap(targetCourseId);
+                }
+                return undefined;
+              })
+              .catch(() => undefined);
             onFinish();
           }}
           onClose={closeReinforcement}

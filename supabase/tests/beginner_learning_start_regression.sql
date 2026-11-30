@@ -20,12 +20,15 @@ SELECT pg_temp.assert_condition((
 SELECT set_config('request.jwt.claim.sub', '00000000-0000-0000-0000-000000000601', true);
 SET LOCAL ROLE authenticated;
 SELECT public.save_course_learning_plan('course_math_01', 'mastery', 15, 'intermediate');
-UPDATE public.learner_profiles SET selected_course_id = 'course_eng_01' WHERE user_id = auth.uid();
 SELECT public.save_course_learning_plan('course_eng_01', 'mastery', 30, 'beginner');
 SELECT pg_temp.assert_condition((
-  SELECT course_levels = '{"course_math_01":"intermediate","course_eng_01":"beginner"}'::jsonb AND daily_minutes = 30
+  SELECT selected_course_id = 'course_eng_01'
+    AND course_levels = '{"course_math_01":"intermediate","course_eng_01":"beginner"}'::jsonb
+    AND course_learning_plans->'course_math_01' = '{"goal":"mastery","daily_minutes":15,"initial_level":"intermediate"}'::jsonb
+    AND course_learning_plans->'course_eng_01' = '{"goal":"mastery","daily_minutes":30,"initial_level":"beginner"}'::jsonb
+    AND daily_minutes = 30
   FROM public.learner_profiles WHERE user_id = auth.uid()
-), 'switching courses preserves both levels');
+), 'switching courses preserves both levels and per-course plans without 22023');
 SELECT pg_temp.assert_condition((
   SELECT steps->0->>'type' = 'concept' AND steps->1->>'type' = 'audio_simulation'
     AND steps->2->>'type' = 'flashcard' AND steps->3->>'type' = 'interactive_question'
@@ -37,9 +40,17 @@ SELECT pg_temp.assert_condition(NOT EXISTS (SELECT 1 FROM public.placement_attem
 
 DO $$
 BEGIN
+  -- Switching back via save_course_learning_plan succeeds atomically, and per-course plans stay isolated
+  PERFORM public.save_course_learning_plan('course_math_01', 'exam_prep', 60, 'beginner');
+  PERFORM pg_temp.assert_condition((
+    SELECT selected_course_id = 'course_math_01'
+      AND course_learning_plans->'course_math_01' = '{"goal":"exam_prep","daily_minutes":60,"initial_level":"beginner"}'::jsonb
+      AND course_learning_plans->'course_eng_01' = '{"goal":"mastery","daily_minutes":30,"initial_level":"beginner"}'::jsonb
+    FROM public.learner_profiles WHERE user_id = auth.uid()
+  ), 'cross-course save_course_learning_plan preserves prior course plan');
   BEGIN
-    PERFORM public.save_course_learning_plan('course_math_01', 'mastery', 15, 'beginner');
-    RAISE EXCEPTION 'ASSERT: a stale course selection was accepted';
+    PERFORM public.save_course_learning_plan('course_unknown_99', 'mastery', 15, 'beginner');
+    RAISE EXCEPTION 'ASSERT: an inactive or unknown course was accepted';
   EXCEPTION WHEN invalid_parameter_value THEN NULL; END;
   BEGIN
     PERFORM public.save_course_learning_plan('course_eng_01', 'mastery', 15, 'unrecognized');

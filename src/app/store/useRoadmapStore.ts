@@ -3,6 +3,7 @@ import { LearningPath, LearningPathNode } from '@/domain/entities/LearningPathNo
 import type { Lesson } from '@/domain/entities/Lesson';
 import { supabaseLessonRepository } from '@/data/repositories/SupabaseLessonRepository';
 import { supabaseLearnerRepository } from '@/data/repositories/SupabaseLearnerRepository';
+import type { ILearnerRepository } from '@/domain/repositories/ILearnerRepository';
 import { GetRoadmapUseCase } from '@/domain/usecases/GetRoadmapUseCase';
 import { SubmitReinforcementUseCase, ReinforcementResult } from '@/domain/usecases/SubmitReinforcementUseCase';
 import { Question } from '@/domain/entities/Question';
@@ -23,7 +24,7 @@ interface RoadmapState {
   error: string | null;
 
   clearSession: () => void;
-  loadRoadmap: (courseId: string) => Promise<void>;
+  loadRoadmap: (courseId: string, options?: { forceProfileRefresh?: boolean }) => Promise<void>;
   selectNode: (node: LearningPathNode) => void;
   resolvePracticeLesson: (
     courseId: string,
@@ -65,13 +66,24 @@ export const useRoadmapStore = create<RoadmapState>((set) => {
       set({ roadmap: null, selectedNode: null, isLoading: false, isUpdating: false, error: null });
     },
 
-    loadRoadmap: async (courseId: string) => {
+    loadRoadmap: async (courseId: string, options) => {
       const operation = {};
       currentOperation = operation;
       set({ isLoading: true, isUpdating: false, error: null });
       if (currentOperation !== operation) return;
       try {
-        const useCase = new GetRoadmapUseCase(supabaseLessonRepository, supabaseLearnerRepository);
+        const cachedProfile = !options?.forceProfileRefresh ? useLearnerStore.getState().profile : null;
+        const learnerRepo: ILearnerRepository = cachedProfile
+          ? (Object.assign(
+              Object.create(Object.getPrototypeOf(supabaseLearnerRepository)),
+              supabaseLearnerRepository,
+              {
+                getProfile: async () => cachedProfile,
+                getCurrentProfile: async () => cachedProfile,
+              },
+            ) as ILearnerRepository)
+          : supabaseLearnerRepository;
+        const useCase = new GetRoadmapUseCase(supabaseLessonRepository, learnerRepo);
         const roadmap = await useCase.execute(courseId);
         if (currentOperation !== operation) return;
         const activeNode =

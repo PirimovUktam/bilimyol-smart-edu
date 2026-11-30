@@ -42,9 +42,9 @@ void main() {
 
       final fields = find.byType(TextField);
       await tester.enterText(fields.at(0), 'Ali');
-      await tester.enterText(fields.at(1), 'ali@example.com');
-      await tester.enterText(fields.at(2), 'secret123');
+      await tester.enterText(fields.at(2), 'ali@example.com');
       await tester.enterText(fields.at(3), 'secret123');
+      await tester.enterText(fields.at(4), 'secret123');
       await tester.pump();
 
       final submitBtn = find.text('Hisob Yaratish');

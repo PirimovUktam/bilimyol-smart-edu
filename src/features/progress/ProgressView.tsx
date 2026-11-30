@@ -59,8 +59,8 @@ export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeM
   const courseId = activeCourse?.id;
   const mathPilot = usesMathMastery(courseId);
   useEffect(() => {
-    if (mathPilot && courseId) void useRoadmapStore.getState().loadRoadmap(courseId);
-  }, [courseId, mathPilot]);
+    if (courseId) void useRoadmapStore.getState().loadRoadmap(courseId);
+  }, [courseId]);
   const effectiveness = AdaptiveCycleEngine.measureEffectiveness({
     course: activeCourse,
     profile,

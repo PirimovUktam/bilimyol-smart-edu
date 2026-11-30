@@ -32,33 +32,50 @@ interface LearnerState {
   resetAll: () => Promise<void>;
 }
 
-export const useLearnerStore = create<LearnerState>((set) => {
-  // Replacing the identity invalidates every older read or write continuation.
-  let currentOperation: object | null = null;
+export const useLearnerStore = create<LearnerState>((set, get) => {
+  // Separate read and write revisions so concurrent profile reads never swallow write rejections.
+  let readRevision = 0;
+  let writeRevision = 0;
   let sessionEpoch = 0;
   let srsWriteChain: Promise<void> = Promise.resolve();
-  const applyProfile = async (
+
+  const applyRead = async (
     request: () => Promise<LearnerProfile>,
     isLoading = false,
-    isCurrent = () => true
   ) => {
-    if (!isCurrent()) return;
-    const operation = {};
-    currentOperation = operation;
+    const rev = ++readRevision;
+    const expectedEpoch = sessionEpoch;
+    const writeRevAtStart = writeRevision;
     set({ isLoading });
-    if (currentOperation !== operation || !isCurrent()) return;
     try {
       const profile = await request();
-      if (currentOperation !== operation) return;
-      if (!isCurrent()) {
+      if (sessionEpoch !== expectedEpoch || readRevision !== rev) return;
+      if (writeRevision !== writeRevAtStart) {
         set({ isLoading: false });
         return;
       }
       set({ profile, isLoading: false });
     } catch (err) {
-      if (currentOperation !== operation) return;
+      if (sessionEpoch !== expectedEpoch || readRevision !== rev) return;
       set({ isLoading: false });
-      if (!isCurrent()) return;
+      throw err;
+    }
+  };
+
+  const applyWrite = async (
+    request: () => Promise<LearnerProfile>,
+    isCurrent = () => true,
+  ) => {
+    if (!isCurrent()) return;
+    const rev = ++writeRevision;
+    const expectedEpoch = sessionEpoch;
+    try {
+      const profile = await request();
+      if (sessionEpoch !== expectedEpoch || !isCurrent() || writeRevision !== rev) return;
+      set({ profile, isLoading: false });
+    } catch (err) {
+      if (sessionEpoch !== expectedEpoch || !isCurrent()) return;
+      set({ isLoading: false });
       throw err;
     }
   };
@@ -68,23 +85,36 @@ export const useLearnerStore = create<LearnerState>((set) => {
     isLoading: false,
 
     loadProfile: async () => {
-      await applyProfile(() => supabaseLearnerRepository.getProfile(), true);
+      await applyRead(() => supabaseLearnerRepository.getProfile(), true);
     },
 
     setSelectedCourse: async (courseId: string, isCurrent) => {
       // Course selection can be replaced while its profile write is in flight.
-      await applyProfile(() => supabaseLearnerRepository.updateProfile({ selectedCourseId: courseId }), false, isCurrent);
+      const baseProfile = get().profile ?? undefined;
+      await applyWrite(
+        () =>
+          supabaseLearnerRepository.updateProfile(
+            { selectedCourseId: courseId },
+            { isCurrent, skipPreRead: true, baseProfile },
+          ),
+        isCurrent,
+      );
     },
 
     saveStudyPreferences: async (goal, dailyMinutes) => {
-      await applyProfile(() => supabaseLearnerRepository.updateProfile({
-        goal,
-        dailyMinutes,
-      }));
+      await applyWrite(() =>
+        supabaseLearnerRepository.updateProfile({
+          goal,
+          dailyMinutes,
+        }),
+      );
     },
 
     saveCourseLearningPlan: async (courseId, goal, dailyMinutes, initialLevel, isCurrent) => {
-      await applyProfile(() => supabaseLearnerRepository.saveCourseLearningPlan(courseId, goal, dailyMinutes, initialLevel), false, isCurrent);
+      await applyWrite(
+        () => supabaseLearnerRepository.saveCourseLearningPlan(courseId, goal, dailyMinutes, initialLevel),
+        isCurrent,
+      );
     },
 
     recordFlashcardSrs: async (courseId, cardId, rating, intervalsDays) => {
@@ -143,14 +173,15 @@ export const useLearnerStore = create<LearnerState>((set) => {
     },
 
     clearSession: () => {
-      currentOperation = null;
+      readRevision += 1;
+      writeRevision += 1;
       sessionEpoch += 1;
       set({ profile: null, isLoading: false });
     },
 
     resetAll: async () => {
       const resetUseCase = new ResetDemoUseCase(supabaseLearnerRepository);
-      await applyProfile(() => resetUseCase.execute());
+      await applyWrite(() => resetUseCase.execute());
     },
   };
 });

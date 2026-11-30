@@ -6,7 +6,9 @@ import { ACTIVE_COURSE_STORAGE_KEY, resetAllSessionStores } from '@/core/runtime
 import { isDemoRuntimeActive, setDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import { clearTutorHistory } from '@/core/runtime/tutorHistory';
 import { authError } from '@/core/utils/authErrors';
+import { parseAuthCallbackLocation, type ParsedAuthCallbackParams } from '@/core/utils/authCallback';
 import { isPlainRecord } from '@/core/utils/typeGuards';
+import { useLearnerStore } from '@/app/store/useLearnerStore';
 
 export interface UserProfile {
   id: string;
@@ -16,6 +18,12 @@ export interface UserProfile {
   avatarUrl?: string;
   role?: 'student' | 'admin';
 }
+
+export type AuthCallbackResult =
+  | { status: 'authenticated'; isPasswordRecovery: boolean; duplicate?: boolean }
+  | { status: 'error'; reason: 'expired' | 'malformed' | 'missing' | 'unavailable' | 'failed'; message?: string };
+
+const CALLBACK_DONE_STORAGE_KEY = 'bilimyol_auth_callback_done';
 
 interface AuthContextType {
   user: User | null;
@@ -32,6 +40,7 @@ interface AuthContextType {
   updatePassword: (newPassword: string) => Promise<{ error: Error | null }>;
   updateProfile: (data: Partial<UserProfile>) => Promise<{ error: Error | null }>;
   refreshProfile: () => Promise<UserProfile | null>;
+  completeAuthCallback: (location?: Pick<Location, 'pathname' | 'search' | 'hash'>) => Promise<AuthCallbackResult>;
   setDemoUser: () => void;
 }
 
@@ -290,6 +299,8 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   const recoveryUserId = useRef<string | null>(null);
   const recoveryStorageAvailable = useRef(true);
   const clearedRecoveryRef = useRef<ClearedRecoveryClaim | null>(null);
+  const callbackInFlightRef = useRef<Map<string, Promise<AuthCallbackResult>>>(new Map());
+  const processedCallbacksRef = useRef<Set<string>>(new Set());
 
   const setRecoveryUser = useCallback((userId: string | null) => {
     recoveryUserId.current = userId;
@@ -766,7 +777,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         },
       };
       if (typeof window !== 'undefined') {
-        signUpOptions.emailRedirectTo = window.location.origin;
+        signUpOptions.emailRedirectTo = `${window.location.origin}/callback`;
       }
 
       const { data: signUpData, error } = await supabase.auth.signUp({
@@ -862,8 +873,11 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     if (!isSupabaseConfigured) return { error: new LocalizedError('errors.unavailable') };
     try {
       const { error } = await supabase.auth.resend({
-        type: 'signup', email: email.trim(),
-        options: { emailRedirectTo: window.location.origin },
+        type: 'signup',
+        email: email.trim(),
+        options: {
+          emailRedirectTo: typeof window !== 'undefined' ? `${window.location.origin}/callback` : undefined,
+        },
       });
       return { error: error ? authError(error, 'errors.auth') : null };
     } catch {
@@ -908,9 +922,25 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
           : sanitizeAvatarUrl(profile.avatarUrl),
     };
 
+    const syncLearnerIdentity = (nextProfile: UserProfile) => {
+      const currentLearner = useLearnerStore.getState().profile;
+      if (currentLearner && currentLearner.id === nextProfile.id) {
+        useLearnerStore.setState({
+          profile: {
+            ...currentLearner,
+            name: nextProfile.firstName,
+            firstName: nextProfile.firstName,
+            lastName: nextProfile.lastName,
+            avatarUrl: nextProfile.avatarUrl ?? '',
+          },
+        });
+      }
+    };
+
     if (isDemoMode) {
       setProfile(updated);
       storeDemoProfile(updated);
+      syncLearnerIdentity(updated);
       return { error: null };
     }
     if (!isSupabaseConfigured) return { error: new LocalizedError('errors.unavailable') };
@@ -934,11 +964,209 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         return { error: staleActionError() };
       }
       setProfile(updated);
+      syncLearnerIdentity(updated);
       return { error: null };
     } catch {
       return { error: new LocalizedError('errors.profileSave') };
     }
   };
+
+  const completeAuthCallback = useCallback(
+    async (
+      locationOverride?: Pick<Location, 'pathname' | 'search' | 'hash'>,
+    ): Promise<AuthCallbackResult> => {
+      const targetLocation =
+        locationOverride ??
+        (typeof window !== 'undefined'
+          ? { pathname: window.location.pathname, search: window.location.search, hash: window.location.hash }
+          : { pathname: '/callback', search: '', hash: '' });
+
+      const parsed: ParsedAuthCallbackParams = parseAuthCallbackLocation(targetLocation);
+
+      if (parsed.kind === 'error') {
+        const detail = `${parsed.errorCode ?? ''} ${parsed.error ?? ''} ${parsed.errorDescription ?? ''}`.toLowerCase();
+        const reason =
+          detail.includes('expired') || detail.includes('otp_expired')
+            ? 'expired'
+            : detail.includes('invalid') || detail.includes('malformed')
+              ? 'malformed'
+              : 'failed';
+        return {
+          status: 'error',
+          reason,
+          ...(parsed.errorDescription ? { message: parsed.errorDescription } : {}),
+        };
+      }
+
+      if (parsed.kind === 'malformed') {
+        return { status: 'error', reason: 'malformed' };
+      }
+
+      if (!isSupabaseConfigured) {
+        return { status: 'error', reason: 'unavailable' };
+      }
+
+      const existingInFlight = callbackInFlightRef.current.get(parsed.signature);
+      if (existingInFlight) {
+        return existingInFlight;
+      }
+
+      const run = async (): Promise<AuthCallbackResult> => {
+        const hasSessionStorageProcessed = (): boolean => {
+          if (processedCallbacksRef.current.has(parsed.signature)) return true;
+          try {
+            return (
+              parsed.kind !== 'empty' &&
+              globalThis.sessionStorage?.getItem(CALLBACK_DONE_STORAGE_KEY) === parsed.signature
+            );
+          } catch {
+            return false;
+          }
+        };
+
+        const markProcessed = () => {
+          if (parsed.kind === 'empty') return;
+          processedCallbacksRef.current.add(parsed.signature);
+          try {
+            globalThis.sessionStorage?.setItem(CALLBACK_DONE_STORAGE_KEY, parsed.signature);
+          } catch { /* Optional storage guard */ }
+        };
+
+        const cleanUrlParams = () => {
+          if (parsed.kind === 'empty' || typeof window === 'undefined') return;
+          if (typeof window.history?.replaceState === 'function') {
+            const cleanPath =
+              targetLocation.pathname && targetLocation.pathname !== '/' ? targetLocation.pathname : '/callback';
+            window.history.replaceState(null, '', cleanPath);
+          }
+        };
+
+        const getCurrentSession = async (): Promise<Session | null> => {
+          if (typeof supabase.auth.getSession === 'function') {
+            const { data } = await supabase.auth.getSession();
+            return data?.session ?? null;
+          }
+          return activeSessionRef.current;
+        };
+
+        const alreadyProcessed = hasSessionStorageProcessed();
+        let resolvedSession = await getCurrentSession();
+
+        if (parsed.kind === 'empty') {
+          if (!resolvedSession?.user) {
+            return { status: 'error', reason: 'missing' };
+          }
+        } else if (alreadyProcessed) {
+          if (!resolvedSession?.user) {
+            return { status: 'error', reason: 'expired' };
+          }
+        } else {
+          const matchesImplicit =
+            parsed.kind === 'implicit_tokens' &&
+            Boolean(resolvedSession?.access_token && resolvedSession.access_token === parsed.accessToken);
+
+          if (
+            parsed.kind === 'otp_hash' ||
+            !resolvedSession?.user ||
+            (parsed.kind === 'implicit_tokens' && !matchesImplicit)
+          ) {
+            if (parsed.kind === 'pkce_code' && parsed.code) {
+              const { data, error } = await supabase.auth.exchangeCodeForSession(parsed.code);
+              if (error || !data?.session?.user) {
+                const msg = error?.message ?? '';
+                const reason = /expired/i.test(msg) ? 'expired' : 'failed';
+                return { status: 'error', reason, ...(msg ? { message: msg } : {}) };
+              }
+              resolvedSession = data.session;
+            } else if (parsed.kind === 'otp_hash' && parsed.tokenHash && parsed.type) {
+              const { data, error } = await supabase.auth.verifyOtp({
+                token_hash: parsed.tokenHash,
+                type: parsed.type as 'signup' | 'recovery' | 'magiclink' | 'email_change' | 'invite',
+              });
+              if (error || !data?.session?.user) {
+                const msg = error?.message ?? '';
+                const reason = /expired/i.test(msg) ? 'expired' : 'failed';
+                return { status: 'error', reason, ...(msg ? { message: msg } : {}) };
+              }
+              resolvedSession = data.session;
+            } else if (parsed.kind === 'implicit_tokens' && parsed.accessToken && parsed.refreshToken) {
+              const { data, error } = await supabase.auth.setSession({
+                access_token: parsed.accessToken,
+                refresh_token: parsed.refreshToken,
+              });
+              if (error || !data?.session?.user) {
+                const msg = error?.message ?? '';
+                const reason = /expired/i.test(msg) ? 'expired' : 'failed';
+                return { status: 'error', reason, ...(msg ? { message: msg } : {}) };
+              }
+              resolvedSession = data.session;
+            }
+          }
+          markProcessed();
+          cleanUrlParams();
+        }
+
+        if (!resolvedSession?.user) {
+          return { status: 'error', reason: 'failed' };
+        }
+
+        const recoveryState = resolveInitialOrEventRecoveryState({
+          event: parsed.type === 'recovery' ? 'PASSWORD_RECOVERY' : 'SIGNED_IN',
+          session: resolvedSession,
+          storedRecoveryUserId: getStoredRecoveryUserId(),
+          clearedToken: parsed.type === 'recovery' ? null : getActiveClearedRecovery(),
+        });
+        if (recoveryState.clearClearedMarker) {
+          clearClearedRecovery();
+        }
+        setRecoveryUser(recoveryState.recoveryUserId);
+
+        activeUserId.current = resolvedSession.user.id;
+        activeSessionRef.current = resolvedSession;
+        storeDemoProfile(null);
+        setDemoRuntimeActive(false);
+        setSession(resolvedSession);
+        setUser(resolvedSession.user);
+        setIsDemoMode(false);
+
+        const meta = (resolvedSession.user.user_metadata ?? {}) as Record<string, unknown>;
+        const metaFirst = typeof meta.first_name === 'string' ? meta.first_name : '';
+        const metaLast = typeof meta.last_name === 'string' ? meta.last_name : '';
+        try {
+          const resolvedProfile = await fetchProfile(
+            resolvedSession.user.id,
+            resolvedSession.user.email ?? '',
+            {
+              provisionIfMissing: { firstName: metaFirst, lastName: metaLast },
+              throwOnError: true,
+            },
+          );
+          if (!resolvedProfile) {
+            return { status: 'error', reason: 'failed' };
+          }
+        } catch (err) {
+          return {
+            status: 'error',
+            reason: 'failed',
+            message: err instanceof Error ? err.message : undefined,
+          };
+        }
+
+        return {
+          status: 'authenticated',
+          isPasswordRecovery: recoveryState.isPasswordRecovery,
+          ...(alreadyProcessed ? { duplicate: true } : {}),
+        };
+      };
+
+      const promise = run().finally(() => {
+        callbackInFlightRef.current.delete(parsed.signature);
+      });
+      callbackInFlightRef.current.set(parsed.signature, promise);
+      return promise;
+    },
+    [clearClearedRecovery, fetchProfile, getActiveClearedRecovery, getStoredRecoveryUserId, setRecoveryUser],
+  );
 
   const setDemoUser = () => {
     clearAuthState();
@@ -965,6 +1193,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         updatePassword,
         updateProfile,
         refreshProfile,
+        completeAuthCallback,
         setDemoUser,
       }}
     >

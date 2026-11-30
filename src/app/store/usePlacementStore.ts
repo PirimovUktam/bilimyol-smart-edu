@@ -3,6 +3,7 @@ import { Question, QuestionAnswerSubmission } from '@/domain/entities/Question';
 import type { AssessmentResult, PlacementSession } from '@/domain/entities/Assessment';
 import { supabaseCourseRepository } from '@/data/repositories/SupabaseCourseRepository';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
+import { useRoadmapStore } from '@/app/store/useRoadmapStore';
 import { supabaseLearnerRepository } from '@/data/repositories/SupabaseLearnerRepository';
 import { SubmitPlacementTestUseCase } from '@/domain/usecases/SubmitPlacementTestUseCase';
 import { AdaptiveQuestionSelector, AnswerHistoryItem } from '@/domain/personalization/AdaptiveQuestionSelector';
@@ -14,6 +15,8 @@ import {
 } from '@/domain/personalization/EnglishCefrPlacement';
 import { PLACEMENT_QUESTION_METADATA } from '@/data/datasources/placementMetadata';
 import { registerCourseInvalidationHandler, registerSessionResetHandler } from '@/core/runtime/sessionReset';
+import { message } from '@/core/locales/messages';
+import { usePreferences } from '@/core/preferences/preferences';
 
 /** Minimum interval between answer submissions (ms) to prevent rapid-fire abuse. */
 const MIN_SUBMIT_INTERVAL_MS = 800;
@@ -30,6 +33,7 @@ interface PlacementState {
   isSubmitting: boolean;
   isLoading: boolean;
   error: string | null;
+  notice: string | null;
   hasFinished: boolean;
   sessionId: string | null;
   canRetake: boolean;
@@ -87,6 +91,7 @@ async function sessionState(session: PlacementSession, isCurrent: () => boolean)
       placementSkillScoresByCourse: { ...(learner?.placementSkillScoresByCourse ?? {}), [result.courseId]: placementScores },
     }).catch(() => undefined);
     if (isCurrent()) await useLearnerStore.getState().loadProfile().catch(() => undefined);
+    if (isCurrent()) await useRoadmapStore.getState().loadRoadmap(result.courseId).catch(() => undefined);
     learner = useLearnerStore.getState().profile;
     return {
       allQuestions: [], currentQuestion: session.question, questionNumber: session.number,
@@ -102,9 +107,12 @@ async function sessionState(session: PlacementSession, isCurrent: () => boolean)
         recommendedNodeId,
         weakestSkillId: weakestCandidate,
       },
-      isLoading: false, isSubmitting: false,
+      isLoading: false, isSubmitting: false, notice: null,
       error: session.wasReset ? 'Savollar yangilandi yoki sessiya muddati tugadi. Diagnostika boshidan boshlandi.' : null,
     };
+  }
+  if (result && isCurrent()) {
+    await useRoadmapStore.getState().loadRoadmap(result.courseId).catch(() => undefined);
   }
   const nonEngScores = result
     ? (learner?.scoresByCourse[result.courseId] && Object.keys(learner.scoresByCourse[result.courseId]).length > 0
@@ -122,7 +130,7 @@ async function sessionState(session: PlacementSession, isCurrent: () => boolean)
           overallScore: result.overallScore ?? SkillScoringEngine.computeOverallScore(nonEngScores),
         }
       : null,
-    isLoading: false, isSubmitting: false,
+    isLoading: false, isSubmitting: false, notice: null,
     error: session.wasReset ? 'Savollar yangilandi yoki sessiya muddati tugadi. Diagnostika boshidan boshlandi.' : null,
   };
 }
@@ -156,6 +164,7 @@ export const usePlacementStore = create<PlacementState>((set, get) => ({
   isSubmitting: false,
   isLoading: false,
   error: null,
+  notice: null,
   hasFinished: false,
   sessionId: null,
   canRetake: false,
@@ -186,6 +195,7 @@ export const usePlacementStore = create<PlacementState>((set, get) => ({
         activeCourseId: courseId,
         isLoading: true,
         error: null,
+        notice: null,
         currentQuestion: null,
         assessmentResult: null,
         sessionId: null,
@@ -275,9 +285,13 @@ export const usePlacementStore = create<PlacementState>((set, get) => ({
 
     if (isSubmitting || !currentQuestion || totalQuestionsToAsk === 0) return false;
 
-    // Rate limiting: prevent rapid-fire submission abuse
+    // Rate limiting: prevent rapid-fire submission abuse on intermediate steps,
+    // but exempt the final confirmation step so fast test-takers never lose completion.
+    const isFinalStep = questionNumber >= totalQuestionsToAsk;
     const now = Date.now();
-    if (!sessionId && _lastSubmittedAt && now - _lastSubmittedAt < MIN_SUBMIT_INTERVAL_MS) {
+    if (!sessionId && !isFinalStep && _lastSubmittedAt && now - _lastSubmittedAt < MIN_SUBMIT_INTERVAL_MS) {
+      const lang = usePreferences.getState().language;
+      set({ notice: message(lang, 'assessment.fastTapNotice') });
       return false;
     }
 
@@ -291,7 +305,7 @@ export const usePlacementStore = create<PlacementState>((set, get) => ({
       return false;
     }
 
-    set({ isSubmitting: true, error: null });
+    set({ isSubmitting: true, error: null, notice: null });
     if (sessionId) {
       try {
         const session = await supabaseLearnerRepository.advancePlacement(currentQuestion.courseId, {
@@ -371,6 +385,8 @@ export const usePlacementStore = create<PlacementState>((set, get) => ({
         if (!isCurrent()) return false;
         await useLearnerStore.getState().loadProfile().catch(() => undefined);
         if (!isCurrent()) return false;
+        await useRoadmapStore.getState().loadRoadmap(currentQuestion.courseId).catch(() => undefined);
+        if (!isCurrent()) return false;
 
         set({
           history: updatedHistory,
@@ -381,6 +397,7 @@ export const usePlacementStore = create<PlacementState>((set, get) => ({
           canRetake: true,
           isSubmitting: false,
           error: null,
+          notice: null,
           _questionStartedAt: 0,
           _lastSubmittedAt: now,
         });
@@ -424,6 +441,7 @@ export const usePlacementStore = create<PlacementState>((set, get) => ({
       isSubmitting: false,
       isLoading: false,
       error: null,
+      notice: null,
       hasFinished: false,
       sessionId: null,
       canRetake: false,

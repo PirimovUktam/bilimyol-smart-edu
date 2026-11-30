@@ -4,6 +4,7 @@ import { SubmitLessonAnswerUseCase, type LessonAnswerResult } from '@/domain/use
 import { usePreferences } from '@/core/preferences/preferences';
 import { supabaseLearnerRepository } from '@/data/repositories/SupabaseLearnerRepository';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
+import { useRoadmapStore } from '@/app/store/useRoadmapStore';
 import {
   clearPendingAttempt,
   clearPersistedLessonProgress,
@@ -119,6 +120,9 @@ export async function executeLessonSubmission(
       throw new Error('Dars yakuni profilda tasdiqlanmadi. Qayta urinib ko‘ring.');
     }
     useLearnerStore.setState({ profile, isLoading: false });
+    if (expectCompletion && isCurrent()) {
+      await useRoadmapStore.getState().loadRoadmap(currentLesson.courseId).catch(() => undefined);
+    }
   };
 
   setState({

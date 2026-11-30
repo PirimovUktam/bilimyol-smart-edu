@@ -33,6 +33,7 @@ export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning 
   const submitting = usePlacementStore((state) => state.isSubmitting);
   const loading = usePlacementStore((state) => state.isLoading);
   const error = usePlacementStore((state) => state.error);
+  const notice = usePlacementStore((state) => state.notice);
   const result = usePlacementStore((state) => state.assessmentResult);
   const submissionsCount = usePlacementStore((state) => state.submissions.length);
   const canRetake = usePlacementStore((state) => state.canRetake);
@@ -155,6 +156,9 @@ export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning 
               <Button variant="outline" onClick={() => init(courseId, true)}>{t('assessment.retry')}</Button>
             )}
           </div>
+          {!canRetake && (
+            <p className="text-xs font-medium text-slatefine">{t('assessment.retakeCooldownNote')}</p>
+          )}
           {!!result.review?.length && (
             <details className="rounded-2xl border border-hairline bg-canvas/60 p-4">
               <summary className="cursor-pointer font-bold text-brand">{t('assessment.analysis')}</summary>
@@ -256,6 +260,11 @@ export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning 
                 </label>
               ))}
             </fieldset>
+            {notice && (
+              <p role="status" aria-live="polite" className="rounded-2xl border border-amber-200 bg-amber-50 p-3.5 text-sm font-medium text-amber-900">
+                {notice}
+              </p>
+            )}
             {error && (
               <div role="alert" className="space-y-2 rounded-2xl bg-rose-50 p-3.5 text-sm text-coral">
                 <p>{error}</p>

@@ -758,7 +758,7 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                 Text(
                   isLoadingQuestions
                       ? s.questionsLoadingDesc
-                      : s.errorSubtitle,
+                      : (placementState.error ?? s.errorSubtitle),
                   style: AppTypography.ui(fontSize: 13, color: c.slatefine),
                   textAlign: TextAlign.center,
                 ),

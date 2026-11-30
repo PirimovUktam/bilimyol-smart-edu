@@ -58,6 +58,7 @@ class SupabaseAuthRepository implements IAuthRepository {
     required String email,
     required String password,
     required String firstName,
+    String lastName = '',
   }) async {
     await ensureReady();
     final client = SupabaseConfig.requireClient();
@@ -85,15 +86,36 @@ class SupabaseAuthRepository implements IAuthRepository {
       SupabaseConfig.syncCurrentAuthState(storage: _storage);
     }
 
+    final trimmedFirst = firstName.trim();
+    final trimmedLast = lastName.trim();
+    final displayName = trimmedLast.isNotEmpty
+        ? '$trimmedFirst $trimmedLast'
+        : trimmedFirst;
     final response = await client.auth.signUp(
       email: email,
       password: password,
-      data: {'first_name': firstName},
+      emailRedirectTo: SupabaseConfig.authCallbackUri,
+      data: {
+        'first_name': trimmedFirst,
+        if (trimmedLast.isNotEmpty) 'last_name': trimmedLast,
+        'display_name': displayName,
+      },
     );
     SupabaseConfig.syncCurrentAuthState(storage: _storage);
     return AuthSignUpResult(
       hasActiveSession: response.session != null,
       userId: response.user?.id,
+    );
+  }
+
+  @override
+  Future<void> resendConfirmation(String email) async {
+    await ensureReady();
+    final client = SupabaseConfig.requireClient();
+    await client.auth.resend(
+      type: OtpType.signup,
+      email: email.trim(),
+      emailRedirectTo: SupabaseConfig.authCallbackUri,
     );
   }
 

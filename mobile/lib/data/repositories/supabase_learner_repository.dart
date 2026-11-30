@@ -6,6 +6,7 @@ import '../../domain/entities/learner_profile.dart';
 import '../../domain/entities/placement_session.dart';
 import '../../domain/entities/question.dart';
 import '../../domain/entities/skill_score.dart';
+import '../../domain/personalization/flashcard_srs_engine.dart';
 import '../../domain/personalization/skill_scoring_engine.dart';
 import '../../core/config/supabase_config.dart';
 import '../../core/network/postgrest_pagination.dart';
@@ -182,7 +183,9 @@ class SupabaseLearnerRepository extends ILearnerRepository {
       // Fetch user profile from public.profiles table
       var userProfile = await client
           .from('profiles')
-          .select('id, first_name, last_name, display_name, email, avatar_url')
+          .select(
+            'id, first_name, last_name, display_name, email, avatar_url, role',
+          )
           .eq('id', user.id)
           .maybeSingle();
 
@@ -229,7 +232,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
         userProfile = await client
             .from('profiles')
             .select(
-              'id, first_name, last_name, display_name, email, avatar_url',
+              'id, first_name, last_name, display_name, email, avatar_url, role',
             )
             .eq('id', user.id)
             .single();
@@ -334,6 +337,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
                 .select('id, target_lesson_id')
                 .inFilter('target_lesson_id', chunk)
                 .eq('is_active', true)
+                .eq('is_archived', false)
                 .order('id')
                 .range(from, to),
           ),
@@ -342,6 +346,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
           ...<String>{
             ...completedNodeIds,
             ...nodeRows
+                .where((row) => row['is_archived'] != true)
                 .map((row) => _safeString(row['id']))
                 .where((id) => id.isNotEmpty),
           },
@@ -354,9 +359,29 @@ class SupabaseLearnerRepository extends ILearnerRepository {
           .toList();
 
       final firstName =
-          _nullableString(userProfile['first_name']) ??
-          _nullableString(user.userMetadata?['first_name']) ??
-          (user.email != null ? user.email!.split('@').first : 'Foydalanuvchi');
+          (_nullableString(userProfile['first_name']) ??
+                  _nullableString(user.userMetadata?['first_name']) ??
+                  (user.email != null
+                      ? user.email!.split('@').first
+                      : 'Foydalanuvchi'))
+              .trim();
+      final lastName =
+          (_nullableString(userProfile['last_name']) ??
+                  _nullableString(user.userMetadata?['last_name']) ??
+                  '')
+              .trim();
+      final rawDisplayName =
+          (_nullableString(userProfile['display_name']) ??
+                  _nullableString(user.userMetadata?['display_name']) ??
+                  '')
+              .trim();
+      final resolvedName = rawDisplayName.isNotEmpty
+          ? rawDisplayName
+          : (lastName.isNotEmpty ? '$firstName $lastName' : firstName);
+      final rawRole = (_nullableString(userProfile['role']) ?? 'student')
+          .trim()
+          .toLowerCase();
+      final resolvedRole = rawRole == 'admin' ? 'admin' : 'student';
 
       final rawPlacementScoreMap = learnerData?['placement_score_by_course'];
       final placementScoreByCourse = <String, int>{
@@ -391,18 +416,39 @@ class SupabaseLearnerRepository extends ILearnerRepository {
         }
       }
 
-      final userSrs = await _readUserFlashcardSrs(user.id);
+      final remoteSrs = _parseFlashcardSrsMap(
+        learnerData?['flashcard_srs_by_course'],
+      );
+      final localSrs = await _readUserFlashcardSrs(user.id);
       if (client.auth.currentUser?.id != user.id) {
         throw StateError('Faol sessiya o‘zgargan. Qayta kiring.');
       }
+      final mergedSrs = FlashcardSrsEngine.mergeByCourse(remoteSrs, localSrs);
+      if (mergedSrs.isNotEmpty) {
+        await _writeUserFlashcardSrs(user.id, mergedSrs);
+      }
 
       final rawCourseLevels = learnerData?['course_levels'];
+      final rawLearningPlans = learnerData?['course_learning_plans'];
+      final courseLearningPlans = <String, CourseLearningPlan>{};
+      if (rawLearningPlans is Map) {
+        for (final entry in rawLearningPlans.entries) {
+          if (entry.key is String) {
+            final parsedPlan = CourseLearningPlan.tryFromJson(entry.value);
+            if (parsedPlan != null) {
+              courseLearningPlans[entry.key as String] = parsedPlan;
+            }
+          }
+        }
+      }
       return LearnerProfile(
         id: user.id,
-        name: firstName,
+        name: resolvedName,
+        firstName: firstName,
+        lastName: lastName,
+        role: resolvedRole,
         selectedCourseId:
-            _nullableString(learnerData?['selected_course_id']) ??
-            'course_math_01',
+            (_nullableString(learnerData?['selected_course_id']) ?? '').trim(),
         goal: _parseGoal(learnerData?['goal']),
         dailyMinutes: _safeInt(learnerData?['daily_minutes'], 15),
         initialLevel: _parseInitialLevel(learnerData?['initial_level']),
@@ -413,6 +459,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
                   InitialLevel.values.any((level) => level.name == entry.value))
                 entry.key as String: _parseInitialLevel(entry.value),
         },
+        courseLearningPlans: courseLearningPlans,
         xp: _safeInt(gamifyData?['xp']),
         streakDays: _safeInt(gamifyData?['streak_days'], 1),
         lastActiveDate:
@@ -422,7 +469,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
         placementScoreByCourse: placementScoreByCourse,
         placementCefrByCourse: placementCefrByCourse,
         placementSkillScoresByCourse: placementSkillScoresByCourse,
-        flashcardSrsByCourse: userSrs,
+        flashcardSrsByCourse: mergedSrs,
         completedLessonIds: completedLessonIds,
         completedNodeIds: completedNodeIds,
         completedReinforcementIds: completedReinfIds,
@@ -485,12 +532,39 @@ class SupabaseLearnerRepository extends ILearnerRepository {
     }
     final selected = fields ?? LearnerProfileField.values.toSet();
     final now = DateTime.now().toIso8601String();
-    if (selected.contains(LearnerProfileField.name)) {
+    if (selected.contains(LearnerProfileField.name) ||
+        selected.contains(LearnerProfileField.firstName) ||
+        selected.contains(LearnerProfileField.lastName)) {
+      final hasExplicitParts =
+          selected.contains(LearnerProfileField.firstName) ||
+          selected.contains(LearnerProfileField.lastName);
+      final trimmedName = updated.name.trim();
+      final nameParts = trimmedName.isEmpty
+          ? const <String>[]
+          : trimmedName.split(RegExp(r'\s+'));
+      final resolvedFirst = hasExplicitParts
+          ? (updated.firstName.trim().isNotEmpty
+                ? updated.firstName.trim()
+                : (nameParts.isNotEmpty ? nameParts.first : ''))
+          : (nameParts.isNotEmpty
+                ? nameParts.first
+                : updated.firstName.trim());
+      final resolvedLast = hasExplicitParts
+          ? updated.lastName.trim()
+          : (nameParts.length > 1
+                ? nameParts.sublist(1).join(' ')
+                : '');
+      final resolvedDisplay = trimmedName.isNotEmpty
+          ? trimmedName
+          : (resolvedLast.isNotEmpty
+                ? '$resolvedFirst $resolvedLast'
+                : resolvedFirst);
       await client
           .from('profiles')
           .update({
-            'first_name': updated.name,
-            'display_name': updated.name,
+            'first_name': resolvedFirst,
+            'last_name': resolvedLast,
+            'display_name': resolvedDisplay,
             'updated_at': now,
           })
           .eq('id', user.id)
@@ -510,7 +584,24 @@ class SupabaseLearnerRepository extends ILearnerRepository {
         },
       if (selected.contains(LearnerProfileField.initialLevel))
         'initial_level': updated.initialLevel.name,
+      if (selected.contains(LearnerProfileField.courseLevels))
+        'course_levels': {
+          for (final entry in updated.courseLevels.entries)
+            entry.key: entry.value.name,
+        },
+      if (selected.contains(LearnerProfileField.courseLearningPlans))
+        'course_learning_plans': {
+          for (final entry in updated.courseLearningPlans.entries)
+            entry.key: entry.value.toJson(),
+        },
+      if (selected.contains(LearnerProfileField.flashcardSrsByCourse))
+        'flashcard_srs_by_course': _serializeFlashcardSrsByCourse(
+          updated.flashcardSrsByCourse,
+        ),
     };
+    if (selected.contains(LearnerProfileField.flashcardSrsByCourse)) {
+      await _writeUserFlashcardSrs(user.id, updated.flashcardSrsByCourse);
+    }
     if (preferences.isNotEmpty) {
       await client.from('learner_profiles').upsert({
         ...preferences,
@@ -551,68 +642,112 @@ class SupabaseLearnerRepository extends ILearnerRepository {
             throw StateError('Faol sessiya o‘zgargan. Qayta kiring.');
           }
 
-          final currentByCourse = await _readUserFlashcardSrs(expectedUserId);
+          final remoteLearnerRow = await client
+              .from('learner_profiles')
+              .select('flashcard_srs_by_course')
+              .eq('user_id', expectedUserId)
+              .maybeSingle();
           if (client.auth.currentUser?.id != expectedUserId) {
             throw StateError('Faol sessiya o‘zgargan. Qayta kiring.');
           }
+          final remoteByCourse = _parseFlashcardSrsMap(
+            remoteLearnerRow?['flashcard_srs_by_course'],
+          );
+          final localByCourse = await _readUserFlashcardSrs(expectedUserId);
+          if (client.auth.currentUser?.id != expectedUserId) {
+            throw StateError('Faol sessiya o‘zgargan. Qayta kiring.');
+          }
+          final currentByCourse = FlashcardSrsEngine.mergeByCourse(
+            remoteByCourse,
+            localByCourse,
+          );
 
           final currentCourseMap = Map<String, FlashcardSrsRecord>.from(
             currentByCourse[courseId] ?? const {},
           );
-          final prev = currentCourseMap[cardId] ?? const FlashcardSrsRecord();
+          final prev = currentCourseMap[cardId];
           final nowUtc = DateTime.now().toUtc();
           final nowIso = nowUtc.toIso8601String();
-          final nextRecord = remembered
-              ? () {
-                  final nextBucket = (prev.intervalBucket + 1).clamp(1, 3);
-                  final nextReviewBucket = switch (nextBucket) {
-                    1 => 'daily',
-                    2 => '3_days',
-                    _ => 'mastered',
-                  };
-                  final nextDueAt = nowUtc
-                      .add(
-                        Duration(
-                          days: nextBucket == 1
-                              ? 1
-                              : nextBucket == 2
-                              ? 3
-                              : 7,
-                        ),
-                      )
-                      .toIso8601String();
-                  return FlashcardSrsRecord(
-                    status: 'remembered',
-                    reviewCount: prev.reviewCount + 1,
-                    intervalBucket: nextBucket,
-                    lastReviewedAt: nowIso,
-                    nextReviewBucket: nextReviewBucket,
-                    nextReviewAt: nextDueAt,
-                  );
-                }()
-              : FlashcardSrsRecord(
-                  status: 'need_practice',
-                  reviewCount: prev.reviewCount + 1,
-                  intervalBucket: 0,
-                  lastReviewedAt: nowIso,
-                  nextReviewBucket: 'session_next',
-                  nextReviewAt: nowIso,
-                );
+          final nextRecord = FlashcardSrsEngine.computeNext(
+            prev,
+            cardId: cardId,
+            remembered: remembered,
+            now: nowUtc,
+          );
           currentCourseMap[cardId] = nextRecord;
           final nextByCourse =
               Map<String, Map<String, FlashcardSrsRecord>>.from(currentByCourse)
                 ..[courseId] = currentCourseMap;
 
+          await client.from('learner_profiles').upsert({
+            'user_id': expectedUserId,
+            'flashcard_srs_by_course': _serializeFlashcardSrsByCourse(
+              nextByCourse,
+            ),
+            'updated_at': nowIso,
+          });
           await _writeUserFlashcardSrs(expectedUserId, nextByCourse);
           final remoteProfile = await getProfile();
           if (client.auth.currentUser?.id != expectedUserId ||
               remoteProfile.id != expectedUserId) {
             throw StateError('Faol sessiya o‘zgargan. Qayta kiring.');
           }
-          return remoteProfile.copyWith(flashcardSrsByCourse: nextByCourse);
+          return remoteProfile.copyWith(
+            flashcardSrsByCourse: FlashcardSrsEngine.mergeByCourse(
+              remoteProfile.flashcardSrsByCourse,
+              nextByCourse,
+            ),
+          );
         });
     _srsWriteChain = next.then<void>((_) {}, onError: (Object _) {});
     return next;
+  }
+
+  static Map<String, Map<String, FlashcardSrsRecord>> _parseFlashcardSrsMap(
+    Object? raw,
+  ) {
+    if (raw is! Map) return const {};
+    final result = <String, Map<String, FlashcardSrsRecord>>{};
+    for (final courseEntry in raw.entries) {
+      final courseId = courseEntry.key;
+      final rawCards = courseEntry.value;
+      if (courseId is String && rawCards is Map) {
+        final cardsMap = <String, FlashcardSrsRecord>{};
+        for (final cardEntry in rawCards.entries) {
+          final cardId = cardEntry.key;
+          final rawRecord = cardEntry.value;
+          if (cardId is String && rawRecord is Map) {
+            cardsMap[cardId] = FlashcardSrsRecord.fromJson(
+              Map<String, dynamic>.from(rawRecord),
+              fallbackCardId: cardId,
+            );
+          }
+        }
+        if (cardsMap.isNotEmpty) {
+          result[courseId] = cardsMap;
+        }
+      }
+    }
+    return result;
+  }
+
+  static Map<String, Map<String, Map<String, dynamic>>>
+  _serializeFlashcardSrsByCourse(
+    Map<String, Map<String, FlashcardSrsRecord>> srsByCourse,
+  ) {
+    return <String, Map<String, Map<String, dynamic>>>{
+      for (final courseEntry in srsByCourse.entries)
+        courseEntry.key: {
+          for (final cardEntry in courseEntry.value.entries)
+            cardEntry.key: cardEntry.value
+                .copyWith(
+                  cardId: cardEntry.value.cardId.isEmpty
+                      ? cardEntry.key
+                      : cardEntry.value.cardId,
+                )
+                .toJson(),
+        },
+    };
   }
 
   Future<Map<String, Map<String, FlashcardSrsRecord>>> _readUserFlashcardSrs(
@@ -623,29 +758,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
       return const {};
     }
     try {
-      final decoded = jsonDecode(raw);
-      if (decoded is! Map) return const {};
-      final result = <String, Map<String, FlashcardSrsRecord>>{};
-      for (final courseEntry in decoded.entries) {
-        final courseId = courseEntry.key;
-        final rawCards = courseEntry.value;
-        if (courseId is String && rawCards is Map) {
-          final cardsMap = <String, FlashcardSrsRecord>{};
-          for (final cardEntry in rawCards.entries) {
-            final cardId = cardEntry.key;
-            final rawRecord = cardEntry.value;
-            if (cardId is String && rawRecord is Map) {
-              cardsMap[cardId] = FlashcardSrsRecord.fromJson(
-                Map<String, dynamic>.from(rawRecord),
-              );
-            }
-          }
-          if (cardsMap.isNotEmpty) {
-            result[courseId] = cardsMap;
-          }
-        }
-      }
-      return result;
+      return _parseFlashcardSrsMap(jsonDecode(raw));
     } catch (_) {
       return const {};
     }
@@ -655,13 +768,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
     String userId,
     Map<String, Map<String, FlashcardSrsRecord>> srsByCourse,
   ) async {
-    final payload = <String, Map<String, Map<String, dynamic>>>{
-      for (final courseEntry in srsByCourse.entries)
-        courseEntry.key: {
-          for (final cardEntry in courseEntry.value.entries)
-            cardEntry.key: cardEntry.value.toJson(),
-        },
-    };
+    final payload = _serializeFlashcardSrsByCourse(srsByCourse);
     await _storage.setUserFlashcardSrsJson(userId, jsonEncode(payload));
   }
 
@@ -694,39 +801,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
     if (SupabaseConfig.isDemoModeActive) {
       return _fallbackRepo.savePlacementAttempt(data);
     }
-    try {
-      final client = await _requireClientAsync();
-      final user = client.auth.currentUser;
-      if (user == null) {
-        throw Exception('Autentifikatsiyadan o‘tilmagan.');
-      }
-
-      final result = await client
-          .rpc<Object?>(
-            'save_placement_attempt',
-            params: {
-              'p_course_id': data.courseId,
-              'p_submissions': data.submissions
-                  .map(
-                    (sub) => {
-                      'question_id': sub.questionId,
-                      'selected_index': sub.selectedIndex,
-                    },
-                  )
-                  .toList(),
-              'p_idempotency_key':
-                  'placement_${data.courseId}_${DateTime.now().toIso8601String().split('T').first}',
-            },
-          )
-          .eq('id', user.id);
-
-      if (result is! Map || result['attempt_id'] == null) {
-        throw Exception('Placement natijasini serverga saqlab bo‘lmadi.');
-      }
-      return result['attempt_id'].toString();
-    } catch (_) {
-      rethrow;
-    }
+    throw UnsupportedError('Use advance_placement session RPC in online mode');
   }
 
   @override
@@ -742,24 +817,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
         selectedIndex: selectedIndex,
       );
     }
-
-    final client = await _requireClientAsync();
-    if (client.auth.currentUser == null) {
-      throw StateError('Autentifikatsiyadan o‘tilmagan.');
-    }
-    final result = await client.rpc<Object?>(
-      'evaluate_placement_answer',
-      params: {
-        'p_course_id': courseId,
-        'p_question_id': questionId,
-        'p_selected_index': selectedIndex,
-      },
-    );
-
-    if (result is! Map || result['is_correct'] is! bool) {
-      throw Exception('Javobni serverda tekshirib bo‘lmadi.');
-    }
-    return PlacementAnswerEvaluation(isCorrect: result['is_correct'] == true);
+    throw UnsupportedError('Use advance_placement session RPC in online mode');
   }
 
   @override

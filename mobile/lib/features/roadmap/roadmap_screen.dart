@@ -29,6 +29,42 @@ class RoadmapScreen extends ConsumerStatefulWidget {
 }
 
 class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
+  bool _launchingLesson = false;
+
+  Future<void> _launchLesson(String lessonId, String lang) async {
+    if (_launchingLesson) return;
+    setState(() => _launchingLesson = true);
+    try {
+      ScaffoldMessenger.of(context).clearSnackBars();
+      await ref
+          .read(lessonSessionNotifierProvider.notifier)
+          .startLesson(lessonId, uiLocale: lang);
+      if (!mounted) return;
+      await context.push('/lesson');
+    } finally {
+      if (mounted) {
+        setState(() => _launchingLesson = false);
+      }
+    }
+  }
+
+  Future<void> _launchReinforcement(
+    LearningPathNode node,
+    List<LearningPathNode> allNodes,
+    String lang,
+  ) async {
+    if (_launchingLesson) return;
+    setState(() => _launchingLesson = true);
+    try {
+      ScaffoldMessenger.of(context).clearSnackBars();
+      await _openStandaloneReinforcementSheet(context, node, allNodes, lang);
+    } finally {
+      if (mounted) {
+        setState(() => _launchingLesson = false);
+      }
+    }
+  }
+
   @override
   void initState() {
     super.initState();
@@ -757,16 +793,9 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                     text: isRu ? 'Начать урок' : 'Darsni boshlash',
                     size: AppButtonSize.small,
                     variant: AppButtonVariant.primary,
-                    onPressed: () async {
-                      ScaffoldMessenger.of(context).clearSnackBars();
-                      await ref
-                          .read(lessonSessionNotifierProvider.notifier)
-                          .startLesson(
-                            placementTarget.lessonId,
-                            uiLocale: lang,
-                          );
-                      if (context.mounted) context.push('/lesson');
-                    },
+                    onPressed: _launchingLesson
+                        ? null
+                        : () => _launchLesson(placementTarget.lessonId, lang),
                   ),
                 ],
               ),
@@ -1497,35 +1526,28 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                             size: 14,
                             color: Colors.white,
                           ),
-                          onPressed: () async {
-                            ScaffoldMessenger.of(context).clearSnackBars();
-                            if (node.isReinforcement) {
-                              await _openStandaloneReinforcementSheet(
-                                context,
-                                node,
-                                nodeById.values.toList(),
-                                lang,
-                              );
-                              return;
-                            }
-                            await ref
-                                .read(lessonSessionNotifierProvider.notifier)
-                                .startLesson(target!, uiLocale: lang);
-                            if (context.mounted) context.push('/lesson');
-                          },
+                          onPressed: _launchingLesson
+                              ? null
+                              : () {
+                                  if (node.isReinforcement) {
+                                    _launchReinforcement(
+                                      node,
+                                      nodeById.values.toList(),
+                                      lang,
+                                    );
+                                    return;
+                                  }
+                                  _launchLesson(target!, lang);
+                                },
                         )
                       else if (isCompleted && target != null)
                         AppButton(
                           text: s.repeatNode,
                           size: AppButtonSize.small,
                           variant: AppButtonVariant.outline,
-                          onPressed: () async {
-                            ScaffoldMessenger.of(context).clearSnackBars();
-                            await ref
-                                .read(lessonSessionNotifierProvider.notifier)
-                                .startLesson(target, uiLocale: lang);
-                            if (context.mounted) context.push('/lesson');
-                          },
+                          onPressed: _launchingLesson
+                              ? null
+                              : () => _launchLesson(target, lang),
                         ),
                     ],
                   ),

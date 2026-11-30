@@ -24,10 +24,12 @@ import { Card } from '../../presentation/components/Card';
 import { Badge } from '../../presentation/components/Badge';
 import {
   adminContentService,
+  AdminCourseRecord,
+  AdminSkillRecord,
   AdminLessonRecord,
   AdminQuestionRecord,
 } from '@/app/services/adminCmsClient';
-import { Course, getLocalizedCourseDescription, getLocalizedCourseTitle } from '../../domain/entities/Course';
+import { getLocalizedCourseDescription, getLocalizedCourseTitle } from '../../domain/entities/Course';
 import { Skill } from '../../domain/entities/Skill';
 
 type AdminTab = 'courses' | 'skills' | 'lessons' | 'questions';
@@ -41,8 +43,8 @@ export const AdminDashboardView: React.FC = () => {
   const [statusMsg, setStatusMsg] = useState<{ text: string; isError: boolean } | null>(null);
 
   // CMS Content States
-  const [courses, setCourses] = useState<Course[]>([]);
-  const [skills, setSkills] = useState<Skill[]>([]);
+  const [courses, setCourses] = useState<AdminCourseRecord[]>([]);
+  const [skills, setSkills] = useState<AdminSkillRecord[]>([]);
   const [lessons, setLessons] = useState<ListedLesson[]>([]);
   const [questions, setQuestions] = useState<AdminQuestionRecord[]>([]);
   const [isCmsLoading, setIsCmsLoading] = useState(true);
@@ -61,7 +63,7 @@ export const AdminDashboardView: React.FC = () => {
 
   // Course Form Modal state
   const [showCourseModal, setShowCourseModal] = useState(false);
-  const [courseForm, setCourseForm] = useState<Partial<Course>>({
+  const [courseForm, setCourseForm] = useState<Partial<AdminCourseRecord>>({
     id: '',
     title: '',
     description: '',
@@ -69,17 +71,19 @@ export const AdminDashboardView: React.FC = () => {
     primaryColorHex: '#3550d6',
     secondaryColorHex: '#0d9ad6',
     isActive: true,
+    isArchived: false,
   });
 
   // Skill Form Modal state
   const [showSkillModal, setShowSkillModal] = useState(false);
-  const [skillForm, setSkillForm] = useState<Partial<Skill>>({
+  const [skillForm, setSkillForm] = useState<Partial<AdminSkillRecord>>({
     id: '',
     courseId: 'course_math_01',
     name: '',
     code: '',
     description: '',
     orderIndex: 1,
+    isArchived: false,
   });
 
   // Lesson Form Modal state
@@ -209,6 +213,15 @@ export const AdminDashboardView: React.FC = () => {
     }
   };
 
+  const handleToggleCourseArchive = async (courseId: string, current: boolean) => {
+    try {
+      await adminContentService.toggleCourseArchive(courseId, !current);
+      refresh();
+    } catch (err: unknown) {
+      setStatusMsg({ text: err instanceof Error ? err.message : t('admin.error'), isError: true });
+    }
+  };
+
   const handleDeleteCourse = async (courseId: string) => {
     if (!confirm(t('admin.confirmCourseDelete'))) return;
     try {
@@ -234,6 +247,15 @@ export const AdminDashboardView: React.FC = () => {
       setStatusMsg({ text: err instanceof Error ? err.message : t('admin.error'), isError: true });
     } finally {
       setIsSubmitting(false);
+    }
+  };
+
+  const handleToggleSkillArchive = async (skillId: string, current: boolean) => {
+    try {
+      await adminContentService.toggleSkillArchive(skillId, !current);
+      refresh();
+    } catch (err: unknown) {
+      setStatusMsg({ text: err instanceof Error ? err.message : t('admin.error'), isError: true });
     }
   };
 
@@ -325,6 +347,15 @@ export const AdminDashboardView: React.FC = () => {
       setStatusMsg({ text: err instanceof Error ? err.message : t('admin.error'), isError: true });
     } finally {
       setIsSubmitting(false);
+    }
+  };
+
+  const handleToggleQuestionArchive = async (questionId: string, current: boolean) => {
+    try {
+      await adminContentService.toggleQuestionArchive(questionId, !current);
+      refresh();
+    } catch (err: unknown) {
+      setStatusMsg({ text: err instanceof Error ? err.message : t('admin.error'), isError: true });
     }
   };
 
@@ -481,9 +512,12 @@ export const AdminDashboardView: React.FC = () => {
                     <span className="w-10 h-10 rounded-xl flex items-center justify-center font-bold text-white shadow-sm" style={{ backgroundColor: c.primaryColorHex }}>
                       <BookOpen className="w-5 h-5" />
                     </span>
-                    <Badge variant={c.isActive ? 'emerald' : 'slate'}>
-                      {c.isActive ? t('admin.visible') : t('admin.hidden')}
-                    </Badge>
+                    <div className="flex items-center gap-1.5">
+                      <Badge variant={c.isActive ? 'emerald' : 'slate'}>
+                        {c.isActive ? t('admin.visible') : t('admin.hidden')}
+                      </Badge>
+                      {c.isArchived && <Badge variant="rose">{t('admin.archived')}</Badge>}
+                    </div>
                   </div>
                   <h3 className="text-base font-bold text-foreground">{getLocalizedCourseTitle(c, language)}</h3>
                   <p className="text-xs text-muted-foreground mt-1 line-clamp-2">{getLocalizedCourseDescription(c, language) || t('admin.noDescription')}</p>
@@ -500,6 +534,15 @@ export const AdminDashboardView: React.FC = () => {
                 </div>
 
                 <div className="flex items-center justify-end gap-2 pt-4 border-t border-border mt-4">
+                  <button
+                    type="button"
+                    onClick={() => handleToggleCourseArchive(c.id, Boolean(c.isArchived))}
+                    className="p-1.5 rounded-lg border border-border hover:bg-secondary text-muted-foreground transition-colors cursor-pointer"
+                    title={c.isArchived ? t('admin.unarchive') : t('admin.archive')}
+                    aria-label={c.isArchived ? t('admin.unarchive') : t('admin.archive')}
+                  >
+                    <Archive className="w-3.5 h-3.5" />
+                  </button>
                   <Button
                     variant="outline"
                     size="sm"
@@ -584,7 +627,12 @@ export const AdminDashboardView: React.FC = () => {
                   {skills.map((s) => (
                     <tr key={s.id} className="hover:bg-secondary/20 transition-colors">
                       <td className="py-3 pl-2 font-bold text-foreground font-mono">#{s.orderIndex}</td>
-                      <td className="py-3 font-bold text-foreground">{s.name}</td>
+                      <td className="py-3 font-bold text-foreground">
+                        <div className="flex items-center gap-1.5">
+                          <span>{s.name}</span>
+                          {s.isArchived && <Badge variant="rose">{t('admin.archived')}</Badge>}
+                        </div>
+                      </td>
                       <td className="py-3">
                         <span className="px-2 py-0.5 rounded-md bg-secondary font-mono text-[11px] font-semibold">
                           {s.code}
@@ -593,6 +641,15 @@ export const AdminDashboardView: React.FC = () => {
                       <td className="py-3 text-muted-foreground max-w-xs truncate">{s.description || '—'}</td>
                       <td className="py-3 pr-2 text-right">
                         <div className="flex items-center justify-end gap-1.5">
+                          <button
+                            type="button"
+                            onClick={() => handleToggleSkillArchive(s.id, Boolean(s.isArchived))}
+                            className="p-1.5 rounded-lg border border-border hover:bg-secondary text-muted-foreground transition-colors cursor-pointer"
+                            title={s.isArchived ? t('admin.unarchive') : t('admin.archive')}
+                            aria-label={s.isArchived ? t('admin.unarchive') : t('admin.archive')}
+                          >
+                            <Archive className="w-3.5 h-3.5" />
+                          </button>
                           <button
                             onClick={() => {
                               setSkillForm({ ...s });
@@ -701,6 +758,7 @@ export const AdminDashboardView: React.FC = () => {
                       onClick={() => handleToggleArchive(l.id, l.isArchived)}
                       className="p-1.5 rounded-lg border border-border hover:bg-secondary text-muted-foreground transition-colors cursor-pointer"
                       title={l.isArchived ? t('admin.unarchive') : t('admin.archive')}
+                      aria-label={l.isArchived ? t('admin.unarchive') : t('admin.archive')}
                     >
                       <Archive className="w-3.5 h-3.5" />
                     </button>
@@ -819,6 +877,7 @@ export const AdminDashboardView: React.FC = () => {
                         {q.difficulty}
                       </Badge>
                       {q.isPlacement && <Badge variant="indigo">{t('admin.diagnostic')}</Badge>}
+                      {q.isArchived && <Badge variant="rose">{t('admin.archived')}</Badge>}
                       <span className="text-[11px] font-mono text-muted-foreground">({q.skillId})</span>
                     </div>
                     <p className="text-sm font-semibold text-foreground">{q.text}</p>
@@ -830,6 +889,15 @@ export const AdminDashboardView: React.FC = () => {
                   </div>
 
                   <div className="flex items-center gap-1">
+                    <button
+                      type="button"
+                      onClick={() => handleToggleQuestionArchive(q.id, Boolean(q.isArchived))}
+                      className="p-1.5 rounded-lg border border-border hover:bg-secondary text-muted-foreground transition-colors cursor-pointer"
+                      title={q.isArchived ? t('admin.unarchive') : t('admin.archive')}
+                      aria-label={q.isArchived ? t('admin.unarchive') : t('admin.archive')}
+                    >
+                      <Archive className="w-4 h-4" />
+                    </button>
                     <button
                       onClick={() => {
                         setQuestionForm({

@@ -74,7 +74,7 @@ describe('authoritative configured authentication actions', () => {
     vi.stubGlobal('window', { location: { origin: 'https://bilimyol.test' } });
     backend.resend.mockResolvedValueOnce({ error: { code: 'over_email_send_rate_limit' } });
     const result = await actions().resendConfirmation(' auth@example.invalid ');
-    expect(backend.resend).toHaveBeenCalledWith({ type: 'signup', email: user.email, options: { emailRedirectTo: 'https://bilimyol.test' } });
+    expect(backend.resend).toHaveBeenCalledWith({ type: 'signup', email: user.email, options: { emailRedirectTo: 'https://bilimyol.test/callback' } });
     expect(result.error?.message).toContain('Hozir xat yuborilmadi');
     expect(backend.query).not.toHaveBeenCalled();
   });

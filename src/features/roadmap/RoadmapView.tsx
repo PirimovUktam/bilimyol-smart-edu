@@ -80,7 +80,10 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
   }>({ cards: [], startEmpty: false });
   const flashcardDeckPromiseRef = useRef<Promise<EnglishFlashcardDeckModule> | null>(null);
   const srsHubOpenTokenRef = useRef(0);
+  const practiceTokenRef = useRef(0);
   const courseId = course?.id;
+  const activeCourseIdRef = useRef<string | undefined>(courseId);
+  activeCourseIdRef.current = courseId;
   const isEnglishCourse = courseId === 'course_eng_01';
 
   const loadFlashcardDeck = () => {
@@ -93,7 +96,11 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
 
   useEffect(() => {
     srsHubOpenTokenRef.current += 1;
+    practiceTokenRef.current += 1;
     if (courseId) void useRoadmapStore.getState().loadRoadmap(courseId);
+    setPractice(null);
+    setPracticeLoading(null);
+    setPracticeError('');
     setLockedNoticeNodeId(null);
     setShowSrsHub(false);
     setSrsHubLoading(false);
@@ -103,6 +110,7 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
     }
     return () => {
       srsHubOpenTokenRef.current += 1;
+      practiceTokenRef.current += 1;
     };
   }, [courseId, isEnglishCourse]);
 
@@ -200,6 +208,7 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
   };
 
   const loadPractice = async (node: LearningPathNode) => {
+    const token = ++practiceTokenRef.current;
     setPracticeLoading(node.id);
     setPracticeError('');
     try {
@@ -208,6 +217,13 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
       const linked = await useRoadmapStore
         .getState()
         .resolvePracticeLesson(node.courseId, node.skillId, targetLessonId);
+      if (
+        practiceTokenRef.current !== token ||
+        activeCourseIdRef.current !== node.courseId ||
+        useCourseStore.getState().activeCourse?.id !== node.courseId
+      ) {
+        return;
+      }
       if (
         !linked ||
         linked.courseId !== node.courseId ||
@@ -230,9 +246,17 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
           : undefined,
       });
     } catch {
-      setPracticeError(t('path.exerciseFailed'));
+      if (
+        practiceTokenRef.current === token &&
+        activeCourseIdRef.current === node.courseId &&
+        useCourseStore.getState().activeCourse?.id === node.courseId
+      ) {
+        setPracticeError(t('path.exerciseFailed'));
+      }
     } finally {
-      setPracticeLoading(null);
+      if (practiceTokenRef.current === token) {
+        setPracticeLoading(null);
+      }
     }
   };
 
@@ -904,11 +928,19 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
           reinforcementNodeId={practice.reinforcementNodeId}
           onClose={() => setPractice(null)}
           onSuccess={() => {
+            const targetCourseId = practice.question.courseId;
             setPractice(null);
             void useLearnerStore
               .getState()
               .loadProfile()
-              .catch(() => setPracticeError(t('path.refreshProfile')));
+              .catch(() => {
+                if (
+                  activeCourseIdRef.current === targetCourseId &&
+                  useCourseStore.getState().activeCourse?.id === targetCourseId
+                ) {
+                  setPracticeError(t('path.refreshProfile'));
+                }
+              });
           }}
         />
       )}

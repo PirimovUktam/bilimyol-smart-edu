@@ -53,8 +53,9 @@ class SupabaseCourseRepository implements ICourseRepository {
       case 'mathematics':
       case 'math':
       case 'matematika':
-      default:
         return SubjectType.mathematics;
+      default:
+        return SubjectType.other;
     }
   }
 
@@ -157,7 +158,11 @@ class SupabaseCourseRepository implements ICourseRepository {
     await _requireAuthenticated(client);
     final rows = await Future.wait<List<Map<String, dynamic>>>([
       fetchAllPostgrestPages((from, to) {
-        var courses = client.from('courses').select().eq('is_active', true);
+        var courses = client
+            .from('courses')
+            .select()
+            .eq('is_active', true)
+            .eq('is_archived', false);
         if (courseId != null) {
           courses = courses.eq('id', courseId);
         }
@@ -180,6 +185,7 @@ class SupabaseCourseRepository implements ICourseRepository {
       }
     }
     return rows[0]
+        .where((row) => row['is_archived'] != true)
         .map((row) => _course(row, byCourse[_str(row['id'])] ?? const []))
         .toList(growable: false);
   }
@@ -207,11 +213,15 @@ class SupabaseCourseRepository implements ICourseRepository {
             'order_index, icon_name',
           )
           .eq('course_id', courseId)
+          .eq('is_archived', false)
           .order('order_index')
           .order('id')
           .range(from, to),
     );
-    return rows.map(_skill).toList(growable: false);
+    return rows
+        .where((row) => row['is_archived'] != true)
+        .map(_skill)
+        .toList(growable: false);
   }
 
   @override
@@ -236,6 +246,9 @@ class SupabaseCourseRepository implements ICourseRepository {
           .order('created_at')
           .range(from, to),
     );
-    return rows.map(questionFromRow).toList(growable: false);
+    return rows
+        .where((row) => row['is_archived'] != true)
+        .map(questionFromRow)
+        .toList(growable: false);
   }
 }

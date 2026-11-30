@@ -245,8 +245,12 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
                                       AppBadge(
                                         text: demo
                                             ? s.profileBadgeDemo
-                                            : s.profileBadgeStudent,
-                                        variant: AppBadgeVariant.emerald,
+                                            : (profile.isAdmin
+                                                  ? s.profileBadgeAdmin
+                                                  : s.profileBadgeStudent),
+                                        variant: profile.isAdmin && !demo
+                                            ? AppBadgeVariant.amber
+                                            : AppBadgeVariant.emerald,
                                       ),
                                     ],
                                   ),
@@ -281,34 +285,76 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
                       ),
                       const SizedBox(height: 16),
 
-                      // Responsive Stats
-                      LayoutBuilder(
-                        builder: (context, constraints) {
-                          final rowLayout =
-                              constraints.maxWidth >= 320 && textScale < 1.35;
-                          if (rowLayout) {
-                            return Row(
+                      if (profile.isAdmin && !demo) ...[
+                        AppCard(
+                          padding: const EdgeInsets.all(16),
+                          borderColor: c.warning.withValues(alpha: 0.35),
+                          child: Row(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Icon(
+                                Icons.admin_panel_settings_outlined,
+                                color: c.warningText,
+                                size: 22,
+                              ),
+                              const SizedBox(width: 12),
+                              Expanded(
+                                child: Column(
+                                  crossAxisAlignment: CrossAxisAlignment.start,
+                                  children: [
+                                    Text(
+                                      s.adminMobileNoticeTitle,
+                                      style: AppTypography.ui(
+                                        fontSize: 14,
+                                        fontWeight: FontWeight.w800,
+                                        color: c.ink,
+                                      ),
+                                    ),
+                                    const SizedBox(height: 4),
+                                    Text(
+                                      s.adminMobileNoticeBody,
+                                      style: AppTypography.ui(
+                                        fontSize: 12.5,
+                                        color: c.graphite,
+                                      ),
+                                    ),
+                                  ],
+                                ),
+                              ),
+                            ],
+                          ),
+                        ),
+                        const SizedBox(height: 16),
+                      ] else ...[
+                        // Responsive Stats
+                        LayoutBuilder(
+                          builder: (context, constraints) {
+                            final rowLayout =
+                                constraints.maxWidth >= 320 && textScale < 1.35;
+                            if (rowLayout) {
+                              return Row(
+                                children: [
+                                  Expanded(child: statCards[0]),
+                                  const SizedBox(width: 8),
+                                  Expanded(child: statCards[1]),
+                                  const SizedBox(width: 8),
+                                  Expanded(child: statCards[2]),
+                                ],
+                              );
+                            }
+                            return Column(
                               children: [
-                                Expanded(child: statCards[0]),
-                                const SizedBox(width: 8),
-                                Expanded(child: statCards[1]),
-                                const SizedBox(width: 8),
-                                Expanded(child: statCards[2]),
+                                for (final (idx, card) in statCards.indexed) ...[
+                                  SizedBox(width: double.infinity, child: card),
+                                  if (idx < statCards.length - 1)
+                                    const SizedBox(height: 10),
+                                ],
                               ],
                             );
-                          }
-                          return Column(
-                            children: [
-                              for (final (idx, card) in statCards.indexed) ...[
-                                SizedBox(width: double.infinity, child: card),
-                                if (idx < statCards.length - 1)
-                                  const SizedBox(height: 10),
-                              ],
-                            ],
-                          );
-                        },
-                      ),
-                      const SizedBox(height: 22),
+                          },
+                        ),
+                        const SizedBox(height: 22),
+                      ],
 
                       Text(
                         s.learningSettings,
@@ -415,41 +461,43 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
                           type: MaterialType.transparency,
                           child: Column(
                             children: [
-                              ListTile(
-                                minTileHeight: 52,
-                                leading: const Icon(Icons.menu_book_outlined),
-                                title: Text(s.switchSubjectAction),
-                                trailing:
-                                    const Icon(Icons.chevron_right_rounded),
-                                onTap: () {
-                                  ScaffoldMessenger.of(context)
-                                      .clearSnackBars();
-                                  context.push('/courses');
-                                },
-                              ),
-                              if (activeCourse != null) ...[
-                                Divider(height: 1, color: c.hairline),
+                              if (!profile.isAdmin || demo) ...[
                                 ListTile(
                                   minTileHeight: 52,
-                                  leading: const Icon(Icons.tune_rounded),
-                                  title: Text(s.adjustStartLevelAction),
-                                  subtitle: Text(
-                                    s.localizedCourseTitle(activeCourse),
-                                    style: AppTypography.ui(
-                                      fontSize: 12.5,
-                                      color: c.slatefine,
-                                    ),
-                                  ),
+                                  leading: const Icon(Icons.menu_book_outlined),
+                                  title: Text(s.switchSubjectAction),
                                   trailing:
                                       const Icon(Icons.chevron_right_rounded),
                                   onTap: () {
                                     ScaffoldMessenger.of(context)
                                         .clearSnackBars();
-                                    context.push('/onboarding');
+                                    context.push('/courses');
                                   },
                                 ),
+                                if (activeCourse != null) ...[
+                                  Divider(height: 1, color: c.hairline),
+                                  ListTile(
+                                    minTileHeight: 52,
+                                    leading: const Icon(Icons.tune_rounded),
+                                    title: Text(s.adjustStartLevelAction),
+                                    subtitle: Text(
+                                      s.localizedCourseTitle(activeCourse),
+                                      style: AppTypography.ui(
+                                        fontSize: 12.5,
+                                        color: c.slatefine,
+                                      ),
+                                    ),
+                                    trailing:
+                                        const Icon(Icons.chevron_right_rounded),
+                                    onTap: () {
+                                      ScaffoldMessenger.of(context)
+                                          .clearSnackBars();
+                                      context.push('/onboarding');
+                                    },
+                                  ),
+                                ],
+                                Divider(height: 1, color: c.hairline),
                               ],
-                              Divider(height: 1, color: c.hairline),
                               ListTile(
                                 minTileHeight: 52,
                                 leading: const Icon(

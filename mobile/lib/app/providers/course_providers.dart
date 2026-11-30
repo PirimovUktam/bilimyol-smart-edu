@@ -37,8 +37,8 @@ class CourseStateNotifier extends StateNotifier<CourseState> {
   final Ref ref;
   final String? sessionScope;
   int _initGeneration = 0;
+  int _selectionGeneration = 0;
   Future<void>? _initFuture;
-  bool _isSelecting = false;
 
   bool get _isLoggedOutRemote =>
       sessionScope == null &&
@@ -109,9 +109,8 @@ class CourseStateNotifier extends StateNotifier<CourseState> {
         activeSkills: skills,
         isLoading: false,
       );
-      activeSessionHasStartedCourse.value = allCourses.any(
-        (c) => hasStartedCourse(c, profile),
-      );
+      activeSessionHasStartedCourse.value =
+          active != null && hasStartedCourse(active, profile);
 
       if (active != null) {
         ref.read(roadmapStateNotifierProvider.notifier).loadRoadmap(active.id);
@@ -128,24 +127,31 @@ class CourseStateNotifier extends StateNotifier<CourseState> {
     }
   }
 
-  Future<void> selectCourse(String courseId) async {
-    if (!mounted || _isSelecting || _isLoggedOutRemote) return;
-    _isSelecting = true;
+  Future<bool> selectCourse(String courseId) async {
+    if (!mounted || _isLoggedOutRemote) return false;
+    final generation = ++_selectionGeneration;
     try {
       final pendingInit = _initFuture;
       if (pendingInit != null) {
         await pendingInit;
-        if (!mounted) return;
+        if (!mounted || generation != _selectionGeneration) return false;
       }
       state = state.copyWith(isLoading: true);
       final courseRepo = ref.read(courseRepositoryProvider);
       final skills = await courseRepo.getSkillsByCourseId(courseId);
-      if (!mounted) return;
+      if (!mounted || generation != _selectionGeneration) return false;
+
       final selectUseCase = ref.read(selectCourseUseCaseProvider);
-      final course = await selectUseCase.execute(courseId);
-      if (!mounted) return;
-      await ref.read(learnerStateNotifierProvider.notifier).loadProfile();
-      if (!mounted) return;
+      final course = await selectUseCase.execute(
+        courseId,
+        isCurrent: () => mounted && generation == _selectionGeneration,
+      );
+      if (!mounted || generation != _selectionGeneration) return false;
+
+      await ref.read(learnerStateNotifierProvider.notifier).loadProfile(
+        isCurrent: () => mounted && generation == _selectionGeneration,
+      );
+      if (!mounted || generation != _selectionGeneration) return false;
 
       final previousCourseId = state.activeCourse?.id;
       state = state.copyWith(
@@ -153,14 +159,20 @@ class CourseStateNotifier extends StateNotifier<CourseState> {
         activeSkills: skills,
         isLoading: false,
       );
+      final refreshedProfile = ref.read(learnerStateNotifierProvider).valueOrNull;
+      activeSessionHasStartedCourse.value = hasStartedCourse(
+        course,
+        refreshedProfile,
+      );
       if (previousCourseId != null && previousCourseId != course.id) {
         ref.invalidate(placementStateNotifierProvider);
         ref.invalidate(lessonSessionNotifierProvider);
       }
 
       ref.read(roadmapStateNotifierProvider.notifier).loadRoadmap(course.id);
+      return true;
     } catch (_) {
-      if (!mounted) return;
+      if (!mounted || generation != _selectionGeneration) return false;
       state = state.copyWith(
         isLoading: false,
         error: (ref.read(appSettingsProvider).localeCode == 'ru' ||
@@ -168,8 +180,7 @@ class CourseStateNotifier extends StateNotifier<CourseState> {
             ? 'Не удалось выбрать предмет. Попробуйте снова.'
             : 'Kursni tanlab bo‘lmadi. Qayta urinib ko‘ring.',
       );
-    } finally {
-      _isSelecting = false;
+      return false;
     }
   }
 }

@@ -14,6 +14,7 @@ bool usesMathMastery(String? courseId) =>
 bool hasStartedCourse(Course course, LearnerProfile? profile) =>
     profile != null &&
     (profile.courseLevels.containsKey(course.id) ||
+        profile.courseLearningPlans.containsKey(course.id) ||
         (profile.scoresByCourse[course.id]?.isNotEmpty ?? false) ||
         profile.placementScoreByCourse.containsKey(course.id) ||
         profile.placementCefrByCourse.containsKey(course.id) ||

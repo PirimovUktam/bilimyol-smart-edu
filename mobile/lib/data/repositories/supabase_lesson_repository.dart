@@ -700,11 +700,13 @@ class SupabaseLessonRepository implements ILessonRepository {
           .select(roadmapNodesSelectColumns)
           .eq('course_id', courseId)
           .eq('is_active', true)
+          .eq('is_archived', false)
           .order('order_index')
           .order('id')
           .range(from, to),
     );
     return rows
+        .where((raw) => raw['is_archived'] != true)
         .map(
           (raw) => parseRoadmapNode(
             raw,

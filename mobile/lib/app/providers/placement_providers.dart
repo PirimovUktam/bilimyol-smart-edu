@@ -17,6 +17,7 @@ class PlacementState {
   final String? sessionId;
   final bool canRetake;
   final String? notice;
+  final String? error;
 
   const PlacementState({
     required this.courseId,
@@ -34,6 +35,7 @@ class PlacementState {
     this.sessionId,
     this.canRetake = false,
     this.notice,
+    this.error,
   });
 
   // Backward-compatible getters
@@ -57,6 +59,8 @@ class PlacementState {
     bool? canRetake,
     String? notice,
     bool clearNotice = false,
+    String? error,
+    bool clearError = false,
   }) {
     return PlacementState(
       courseId: courseId ?? this.courseId,
@@ -76,6 +80,7 @@ class PlacementState {
       sessionId: sessionId,
       canRetake: canRetake ?? this.canRetake,
       notice: clearNotice ? null : (notice ?? this.notice),
+      error: clearError ? null : (error ?? this.error),
     );
   }
 }
@@ -129,8 +134,13 @@ class PlacementStateNotifier extends StateNotifier<PlacementState> {
           restart: restart,
         );
         if (isCurrent()) await _applySession(courseId, session, isCurrent);
-      } catch (_) {
-        if (isCurrent()) state = state.copyWith(hasLoaded: true);
+      } catch (e) {
+        if (isCurrent()) {
+          state = state.copyWith(
+            hasLoaded: true,
+            error: _localizedLoadError(e),
+          );
+        }
       }
       return;
     }
@@ -140,8 +150,13 @@ class PlacementStateNotifier extends StateNotifier<PlacementState> {
       allQuestions = await ref
           .read(courseRepositoryProvider)
           .getPlacementQuestions(courseId);
-    } catch (_) {
-      if (isCurrent()) state = state.copyWith(hasLoaded: true);
+    } catch (e) {
+      if (isCurrent()) {
+        state = state.copyWith(
+          hasLoaded: true,
+          error: _localizedLoadError(e),
+        );
+      }
       return;
     }
     if (!isCurrent()) return;
@@ -174,6 +189,15 @@ class PlacementStateNotifier extends StateNotifier<PlacementState> {
       questionStartedAt: firstQ != null ? DateTime.now() : null,
       lastSubmittedAt: null,
     );
+  }
+
+  String _localizedLoadError(Object _) {
+    final isRu =
+        ref.read(appSettingsProvider).localeCode == 'ru' ||
+        _isRuPlatformLocale();
+    return isRu
+        ? 'Не удалось загрузить диагностику. Проверьте подключение и попробуйте снова.'
+        : 'Diagnostikani yuklab bo‘lmadi. Internet aloqasini tekshirib, qayta urinib ko‘ring.';
   }
 
   Future<void> _applySession(

@@ -452,6 +452,7 @@ void main() {
 
           for (final label in [
             'Ism *',
+            'Familiya (ixtiyoriy)',
             'Email *',
             'Parol *',
             'Parolni tasdiqlang *',
@@ -465,7 +466,7 @@ void main() {
           }
 
           final fields = tester.widgetList<TextField>(find.byType(TextField));
-          expect(fields.length, equals(4));
+          expect(fields.length, equals(5));
           for (final field in fields) {
             final dec = field.decoration!;
             final fill = dec.fillColor ?? theme.inputDecorationTheme.fillColor!;
@@ -536,7 +537,7 @@ void main() {
           await tester.pumpAndSettle();
           final registerFields =
               tester.widgetList<TextField>(find.byType(TextField));
-          expect(registerFields.length, equals(4));
+          expect(registerFields.length, equals(5));
           for (final field in registerFields) {
             final side = enabledSide(field);
             expect(
@@ -3658,9 +3659,9 @@ void main() {
             // 2. Short password
             final fields = find.byType(TextField);
             await tester.enterText(fields.at(0), 'Ali');
-            await tester.enterText(fields.at(1), 'ali@example.com');
-            await tester.enterText(fields.at(2), '123');
+            await tester.enterText(fields.at(2), 'ali@example.com');
             await tester.enterText(fields.at(3), '123');
+            await tester.enterText(fields.at(4), '123');
             await tester.ensureVisible(submitBtn);
             await tester.pumpAndSettle();
             await tester.tap(submitBtn);
@@ -3670,8 +3671,8 @@ void main() {
             );
 
             // 3. Mismatched password
-            await tester.enterText(fields.at(2), '123456');
-            await tester.enterText(fields.at(3), '654321');
+            await tester.enterText(fields.at(3), '123456');
+            await tester.enterText(fields.at(4), '654321');
             await tester.ensureVisible(submitBtn);
             await tester.pumpAndSettle();
             await tester.tap(submitBtn);

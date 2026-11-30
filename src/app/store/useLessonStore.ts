@@ -13,6 +13,7 @@ import { getLocalizedSkillName, type Skill } from '@/domain/entities/Skill';
 
 import { useCourseStore } from '@/app/store/useCourseStore';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
+import { useRoadmapStore } from '@/app/store/useRoadmapStore';
 import { executeLessonSubmission } from '@/app/store/lessonSubmissionRunner';
 import {
   clearNodeTestRecoveryMemoryIfHeadless,
@@ -707,6 +708,8 @@ export const useLessonStore = create<LessonState>((set, get) => ({
           throw new Error('Dars yakuni profilda tasdiqlanmadi. Qayta urinib ko‘ring.');
         }
         useLearnerStore.setState({ profile, isLoading: false });
+        if (!isCurrent()) return;
+        await useRoadmapStore.getState().loadRoadmap(currentLesson.courseId).catch(() => undefined);
         if (!isCurrent()) return;
       }
       const accountScope = resolveRecoveryAccountScope(useLearnerStore.getState().profile?.id || learnerId);

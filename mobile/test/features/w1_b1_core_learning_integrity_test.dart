@@ -14,6 +14,7 @@ import 'package:bilimyol_mobile/app/providers.dart';
 import 'package:bilimyol_mobile/core/auth/demo_session.dart';
 import 'package:bilimyol_mobile/core/auth/secure_auth_storage.dart';
 import 'package:bilimyol_mobile/core/config/supabase_config.dart';
+import 'package:bilimyol_mobile/core/l10n/app_strings.dart';
 import 'package:bilimyol_mobile/core/storage/local_storage_service.dart';
 import 'package:bilimyol_mobile/core/widgets/app_button.dart';
 import 'package:bilimyol_mobile/data/repositories/in_memory_course_repository.dart';
@@ -724,9 +725,9 @@ void main() {
 
         final fields = find.byType(TextField);
         await tester.enterText(fields.at(0), 'Sardor');
-        await tester.enterText(fields.at(1), 'half@example.invalid');
-        await tester.enterText(fields.at(2), 'ValidPass123');
+        await tester.enterText(fields.at(2), 'half@example.invalid');
         await tester.enterText(fields.at(3), 'ValidPass123');
+        await tester.enterText(fields.at(4), 'ValidPass123');
         await tester.pump(const Duration(milliseconds: 100));
 
         // Tap 1: signUp succeeds (session created), profile fetch fails -> stays on /register
@@ -1060,9 +1061,9 @@ void main() {
 
         final fields = find.byType(TextField);
         await tester.enterText(fields.at(0), 'Sardor');
-        await tester.enterText(fields.at(1), 'half@example.invalid');
-        await tester.enterText(fields.at(2), 'ValidPass123');
+        await tester.enterText(fields.at(2), 'half@example.invalid');
         await tester.enterText(fields.at(3), 'ValidPass123');
+        await tester.enterText(fields.at(4), 'ValidPass123');
         await tester.pump(const Duration(milliseconds: 100));
 
         // Tap 1: half@example.invalid creates session, profile load fails -> stays on /register
@@ -1073,16 +1074,19 @@ void main() {
         expect(client.auth.currentSession, isNotNull);
 
         // Tap 2: user edits email to other@example.invalid (which requires email confirmation)
-        await tester.enterText(fields.at(1), 'other@example.invalid');
+        await tester.enterText(fields.at(2), 'other@example.invalid');
         await tester.pump(const Duration(milliseconds: 100));
         await tester.tap(submitBtn);
         await tester.pump();
         await tester.pump(const Duration(milliseconds: 600));
 
-        expect(find.text('LOGIN_FOR_CONFIRM'), findsOneWidget);
+        expect(find.text(AppStrings.uz.registerEmailConfirmNotice), findsOneWidget);
         // Stale session for half@example.invalid MUST be cleared!
         expect(client.auth.currentSession, isNull);
         expect(SupabaseConfig.authUserIdListenable.value, isNull);
+        await tester.tap(find.text(AppStrings.uz.backToLoginAction));
+        await tester.pumpAndSettle();
+        expect(find.text('LOGIN_FOR_CONFIRM'), findsOneWidget);
       },
       timeout: const Timeout(Duration(seconds: 30)),
     );

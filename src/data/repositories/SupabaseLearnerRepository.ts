@@ -3,6 +3,7 @@ import {
   AnswerAttemptRecord,
   PlacementAttemptData,
   PlacementAnswerEvaluation,
+  ProfileUpdateOptions,
   ReinforcementCompletionContext,
   ReinforcementCompletionResult,
   SubmitAnswerAttemptRequest,
@@ -10,10 +11,14 @@ import {
   SubmitAnswerAttemptResult,
   DailyActivitySummary,
 } from '../../domain/repositories/ILearnerRepository';
-import { FlashcardSrsEntry, LearnerProfile } from '../../domain/entities/LearnerProfile';
+import { CourseLearningPlan, FlashcardSrsEntry, LearnerProfile } from '../../domain/entities/LearnerProfile';
 import { readApprovedLessonMedia } from '@/domain/entities/LessonMedia';
 import type { CefrLevelId } from '../../domain/entities/Question';
-import { computeNextFlashcardSrs } from '@/domain/personalization/FlashcardSrsEngine';
+import {
+  computeNextFlashcardSrs,
+  mergeFlashcardSrsByCourse,
+  sanitizeFlashcardSrsByCourse,
+} from '@/domain/personalization/FlashcardSrsEngine';
 import { SkillScoringEngine } from '@/domain/personalization/SkillScoringEngine';
 import type { PlacementSession } from '@/domain/entities/Assessment';
 import { learningDate } from '@/core/utils/learningDate';
@@ -137,59 +142,16 @@ function readLocalFlashcardSrs(userId: string): Record<string, Record<string, Fl
   try {
     const raw = window.localStorage.getItem(`${LOCAL_SRS_STORAGE_PREFIX}${userId}`);
     if (!raw) return {};
-    const parsed: unknown = JSON.parse(raw);
-    if (!isPlainRecord(parsed)) return {};
-
-    const sanitized: Record<string, Record<string, FlashcardSrsEntry>> = {};
-    for (const [courseId, rawDeck] of Object.entries(parsed)) {
-      if (!isPlainRecord(rawDeck)) continue;
-      const deck: Record<string, FlashcardSrsEntry> = {};
-      for (const [cardKey, rawCard] of Object.entries(rawDeck)) {
-        if (!isPlainRecord(rawCard)) continue;
-        const cardId = typeof rawCard.cardId === 'string' && rawCard.cardId.trim() ? rawCard.cardId : cardKey;
-        const status: FlashcardSrsEntry['status'] =
-          rawCard.status === 'remembered' ? 'remembered' : 'need_practice';
-        const intervalDays =
-          typeof rawCard.intervalDays === 'number' && Number.isFinite(rawCard.intervalDays)
-            ? Math.max(0, Math.trunc(rawCard.intervalDays))
-            : status === 'remembered'
-              ? 1
-              : 0;
-        const bucket: FlashcardSrsEntry['bucket'] =
-          rawCard.bucket === 'need_practice' ||
-          rawCard.bucket === 'learning' ||
-          rawCard.bucket === 'review' ||
-          rawCard.bucket === 'mastered'
-            ? rawCard.bucket
-            : status === 'need_practice'
-              ? 'need_practice'
-              : intervalDays >= 7
-                ? 'mastered'
-                : intervalDays >= 3
-                  ? 'review'
-                  : 'learning';
-        const nextReviewAt = typeof rawCard.nextReviewAt === 'string' ? rawCard.nextReviewAt : '';
-        const lastReviewedAt = typeof rawCard.lastReviewedAt === 'string' ? rawCard.lastReviewedAt : '';
-        const reviewCount =
-          typeof rawCard.reviewCount === 'number' && Number.isFinite(rawCard.reviewCount)
-            ? Math.max(0, Math.trunc(rawCard.reviewCount))
-            : 0;
-        deck[cardKey] = {
-          cardId,
-          status,
-          bucket,
-          reviewCount,
-          intervalDays,
-          lastReviewedAt,
-          nextReviewAt,
-        };
-      }
-      sanitized[courseId] = deck;
-    }
-    return sanitized;
+    return sanitizeFlashcardSrsByCourse(JSON.parse(raw) as unknown);
   } catch {
     return {};
   }
+}
+
+function staleProfileUpdateError(): Error {
+  const error = new Error('Stale profile update cancelled');
+  error.name = 'AbortError';
+  return error;
 }
 
 function writeLocalFlashcardSrs(
@@ -463,6 +425,30 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
 
       const normalizeLevel = (val: unknown): LearnerProfile['initialLevel'] =>
         val === 'beginner' || val === 'intermediate' || val === 'advanced' ? val : 'intermediate';
+      const normalizeGoal = (val: unknown): LearnerProfile['goal'] =>
+        val === 'exam_prep' ||
+        val === 'skills_boost' ||
+        val === 'mastery'
+          ? (val as LearnerProfile['goal'])
+          : val === 'school_support' || val === 'skill_upgrade'
+            ? 'skills_boost'
+            : val === 'olympiad'
+              ? 'exam_prep'
+              : 'mastery';
+      const normalizeDailyMinutes = (val: unknown): LearnerProfile['dailyMinutes'] =>
+        val === 15 || val === 30 || val === 60
+          ? (val as LearnerProfile['dailyMinutes'])
+          : val === 20
+            ? 30
+            : 15;
+
+      const extendedLearnerData = learnerData as
+        | (typeof learnerData & {
+            flashcard_srs_by_course?: unknown;
+            course_learning_plans?: unknown;
+          })
+        | null;
+
       const normalizedCourseLevels: Record<string, LearnerProfile['initialLevel']> = {};
       if (isPlainRecord(learnerData?.course_levels)) {
         for (const [cid, rawLvl] of Object.entries(learnerData.course_levels)) {
@@ -471,22 +457,30 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
           }
         }
       }
-      const normalizedGoal: LearnerProfile['goal'] =
-        learnerData?.goal === 'exam_prep' ||
-        learnerData?.goal === 'school_support' ||
-        learnerData?.goal === 'skill_upgrade' ||
-        learnerData?.goal === 'olympiad' ||
-        learnerData?.goal === 'mastery'
-          ? (learnerData.goal as LearnerProfile['goal'])
-          : 'mastery';
-      const normalizedDailyMinutes: LearnerProfile['dailyMinutes'] =
-        learnerData?.daily_minutes === 5 ||
-        learnerData?.daily_minutes === 10 ||
-        learnerData?.daily_minutes === 15 ||
-        learnerData?.daily_minutes === 20 ||
-        learnerData?.daily_minutes === 30
-          ? (learnerData.daily_minutes as LearnerProfile['dailyMinutes'])
-          : 15;
+
+      const courseLearningPlans: Record<string, CourseLearningPlan> = {};
+      if (isPlainRecord(extendedLearnerData?.course_learning_plans)) {
+        for (const [cid, rawPlan] of Object.entries(
+          extendedLearnerData.course_learning_plans as Record<string, unknown>,
+        )) {
+          if (!isPlainRecord(rawPlan)) continue;
+          courseLearningPlans[cid] = {
+            goal: normalizeGoal(rawPlan.goal),
+            dailyMinutes: normalizeDailyMinutes(rawPlan.daily_minutes ?? rawPlan.dailyMinutes),
+            initialLevel: normalizeLevel(rawPlan.initial_level ?? rawPlan.initialLevel),
+          };
+        }
+      }
+
+      const localSrs = readLocalFlashcardSrs(user.id);
+      const serverSrs = sanitizeFlashcardSrsByCourse(extendedLearnerData?.flashcard_srs_by_course);
+      const mergedSrs = mergeFlashcardSrsByCourse(localSrs, serverSrs);
+      if (Object.keys(serverSrs).length > 0) {
+        writeLocalFlashcardSrs(user.id, mergedSrs);
+      }
+
+      const normalizedGoal = normalizeGoal(learnerData?.goal);
+      const normalizedDailyMinutes = normalizeDailyMinutes(learnerData?.daily_minutes);
 
       return {
         id: user.id,
@@ -500,6 +494,7 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
         dailyMinutes: normalizedDailyMinutes,
         initialLevel: normalizeLevel(learnerData?.initial_level),
         courseLevels: normalizedCourseLevels,
+        ...(Object.keys(courseLearningPlans).length > 0 ? { courseLearningPlans } : {}),
         xp: gamifyData?.xp || 0,
         streakDays: gamifyData?.streak_days ?? 0,
         lastActiveDate: gamifyData?.last_activity_date ?? '',
@@ -510,7 +505,7 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
         completedLessonIds,
         completedNodeIds,
         completedReinforcementIds: (reinfRows || []).map((r) => r.reinforcement_node_id),
-        flashcardSrsByCourse: readLocalFlashcardSrs(user.id),
+        flashcardSrsByCourse: mergedSrs,
         createdAt: new Date(learnerData?.created_at || Date.now()).getTime(),
       };
     } catch (err) {
@@ -519,27 +514,45 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
     }
   }
 
-  async updateProfile(updates: Partial<LearnerProfile>): Promise<LearnerProfile> {
+  async updateProfile(updates: Partial<LearnerProfile>, options?: ProfileUpdateOptions): Promise<LearnerProfile> {
     if (isDemoRuntimeActive() || !isSupabaseConfigured) {
       return (await this.demoRepository()).updateProfile(updates);
     }
 
-    try {
-      const user = await this.requireAuthenticatedUser();
+    const ensureCurrent = () => {
+      if (options?.isCurrent && !options.isCurrent()) {
+        throw staleProfileUpdateError();
+      }
+    };
 
-      const currentProfile = await this.getProfile();
+    try {
+      ensureCurrent();
+      const user = await this.requireAuthenticatedUser();
+      ensureCurrent();
+
+      const hasIdentityUpdate =
+        updates.name !== undefined ||
+        updates.firstName !== undefined ||
+        updates.lastName !== undefined ||
+        updates.avatarUrl !== undefined;
+
+      const currentProfile =
+        options?.baseProfile ??
+        (!options?.skipPreRead || hasIdentityUpdate ? await this.getProfile() : undefined);
+
+      ensureCurrent();
 
       // Sync public.profiles if name/names/avatar are updated
-      if (updates.name !== undefined || updates.firstName !== undefined || updates.lastName !== undefined || updates.avatarUrl !== undefined) {
-        const newFirst = updates.firstName || updates.name || currentProfile.firstName || 'Foydalanuvchi';
-        const newLast = updates.lastName ?? currentProfile.lastName ?? '';
+      if (hasIdentityUpdate) {
+        const newFirst = updates.firstName || updates.name || currentProfile?.firstName || 'Foydalanuvchi';
+        const newLast = updates.lastName ?? currentProfile?.lastName ?? '';
         const newDisplay = newLast ? `${newFirst} ${newLast}` : newFirst;
 
         const { error: profileUpdateError } = await supabase.from('profiles').update({
           first_name: newFirst,
           last_name: newLast,
           display_name: newDisplay,
-          avatar_url: updates.avatarUrl ?? currentProfile.avatarUrl ?? null,
+          avatar_url: updates.avatarUrl ?? currentProfile?.avatarUrl ?? null,
           updated_at: new Date().toISOString(),
         }).eq('id', user.id);
         if (profileUpdateError) throw profileUpdateError;
@@ -552,7 +565,12 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
       if (updates.goal !== undefined) preferences.goal = updates.goal;
       if (updates.dailyMinutes !== undefined) preferences.daily_minutes = updates.dailyMinutes;
       if (updates.initialLevel !== undefined) preferences.initial_level = updates.initialLevel;
+      if (updates.flashcardSrsByCourse !== undefined) {
+        preferences.flashcard_srs_by_course = updates.flashcardSrsByCourse;
+        writeLocalFlashcardSrs(user.id, updates.flashcardSrsByCourse);
+      }
       if (Object.keys(preferences).length > 0) {
+        ensureCurrent();
         const { error: learnerUpdateError } = await supabase.from('learner_profiles').upsert({
           user_id: user.id,
           ...preferences,
@@ -573,6 +591,14 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
           placementSkillScoresByCourse:
             updates.placementSkillScoresByCourse ?? existingLocal.placementSkillScoresByCourse,
         });
+      }
+
+      if (options?.skipPreRead && options?.baseProfile) {
+        return {
+          ...options.baseProfile,
+          ...updates,
+          updatedAt: Date.now(),
+        };
       }
 
       // Report persisted values, never a locally merged success payload.
@@ -622,27 +648,7 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
       return (await this.demoRepository()).savePlacementAttempt(data);
     }
 
-    try {
-       await this.requireAuthenticatedUser();
-
-      const { data: result, error } = await supabase.rpc('save_placement_attempt', {
-        p_course_id: data.courseId,
-        p_submissions: data.submissions.map((submission) => ({
-          question_id: submission.questionId,
-          selected_index: submission.selectedIndex,
-        })),
-        p_idempotency_key: `placement_${data.courseId}_${new Date().toISOString().slice(0, 10)}`,
-      });
-
-      if (error || !result?.attempt_id) {
-        throw new Error(error?.message || 'Placement natijasini serverga saqlab bo‘lmadi.');
-      }
-
-      return String(result.attempt_id);
-    } catch (err) {
-      console.warn('Exception saving placement attempt to Supabase:', err);
-      throw err;
-    }
+    throw new Error('Unsupported operation: use advance_placement session RPC in online mode.');
   }
 
   async advancePlacement(courseId: string, answer?: { sessionId: string; questionId: string; selectedIndex: number },
@@ -764,17 +770,7 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
       return (await this.demoRepository()).evaluatePlacementAnswer(courseId, questionId, selectedIndex);
     }
 
-    const { data, error } = await supabase.rpc('evaluate_placement_answer', {
-      p_course_id: courseId,
-      p_question_id: questionId,
-      p_selected_index: selectedIndex,
-    });
-
-    if (error || !data || typeof data.is_correct !== 'boolean') {
-      throw new Error(error?.message || 'Javobni serverda tekshirib bo‘lmadi.');
-    }
-
-    return { isCorrect: Boolean(data.is_correct) };
+    throw new Error('Unsupported operation: use advance_placement session RPC in online mode.');
   }
 
   async markLessonCompleted(lessonId: string, courseId?: string | null): Promise<void> {
@@ -1108,6 +1104,18 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
       courseDeck[cardId] = computeNextFlashcardSrs(courseDeck[cardId], cardId, rating, new Date(), intervalsDays);
       byCourse[courseId] = courseDeck;
       writeLocalFlashcardSrs(profile.id, byCourse);
+      try {
+        const { error: srsError } = await supabase.from('learner_profiles').upsert({
+          user_id: profile.id,
+          flashcard_srs_by_course: byCourse as never,
+          updated_at: new Date().toISOString(),
+        });
+        if (srsError) {
+          console.warn('Error persisting flashcard SRS to Supabase:', srsError);
+        }
+      } catch (err) {
+        console.warn('Exception persisting flashcard SRS to Supabase:', err);
+      }
       return { ...profile, flashcardSrsByCourse: byCourse };
     };
 

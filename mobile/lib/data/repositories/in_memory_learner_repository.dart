@@ -345,6 +345,12 @@ class InMemoryLearnerRepository extends ILearnerRepository {
       } else {
         _profile = _profile.copyWith(
           name: fields.contains(LearnerProfileField.name) ? updated.name : null,
+          firstName: fields.contains(LearnerProfileField.firstName)
+              ? updated.firstName
+              : null,
+          lastName: fields.contains(LearnerProfileField.lastName)
+              ? updated.lastName
+              : null,
           selectedCourseId: fields.contains(LearnerProfileField.selectedCourse)
               ? updated.selectedCourseId
               : null,
@@ -357,6 +363,10 @@ class InMemoryLearnerRepository extends ILearnerRepository {
               : null,
           courseLevels: fields.contains(LearnerProfileField.courseLevels)
               ? updated.courseLevels
+              : null,
+          courseLearningPlans:
+              fields.contains(LearnerProfileField.courseLearningPlans)
+              ? updated.courseLearningPlans
               : null,
           placementScoreByCourse:
               fields.contains(LearnerProfileField.placementScoreByCourse)
@@ -1426,12 +1436,19 @@ class InMemoryLearnerRepository extends ILearnerRepository {
   static Map<String, dynamic> _profileToJson(LearnerProfile p) => {
     'id': p.id,
     'name': p.name,
+    'firstName': p.firstName,
+    'lastName': p.lastName,
+    'role': p.role,
     'selectedCourseId': p.selectedCourseId,
     'goal': p.goal.name,
     'dailyMinutes': p.dailyMinutes,
     'initialLevel': p.initialLevel.name,
     'courseLevels': {
       for (final entry in p.courseLevels.entries) entry.key: entry.value.name,
+    },
+    'courseLearningPlans': {
+      for (final entry in p.courseLearningPlans.entries)
+        entry.key: entry.value.toJson(),
     },
     'xp': p.xp,
     'streakDays': p.streakDays,
@@ -1564,9 +1581,26 @@ class InMemoryLearnerRepository extends ILearnerRepository {
       }
     }
 
+    final rawLearningPlans = json['courseLearningPlans'];
+    final courseLearningPlans = <String, CourseLearningPlan>{};
+    if (rawLearningPlans is Map) {
+      for (final entry in rawLearningPlans.entries) {
+        if (entry.key is String) {
+          final parsed = CourseLearningPlan.tryFromJson(entry.value);
+          if (parsed != null) {
+            courseLearningPlans[entry.key as String] = parsed;
+          }
+        }
+      }
+    }
+
     return LearnerProfile(
       id: json['id'] is String ? json['id'] as String : fallback.id,
       name: json['name'] is String ? json['name'] as String : fallback.name,
+      firstName:
+          json['firstName'] is String ? json['firstName'] as String : '',
+      lastName: json['lastName'] is String ? json['lastName'] as String : '',
+      role: json['role'] is String ? json['role'] as String : 'student',
       selectedCourseId: json['selectedCourseId'] is String
           ? json['selectedCourseId'] as String
           : fallback.selectedCourseId,
@@ -1583,6 +1617,7 @@ class InMemoryLearnerRepository extends ILearnerRepository {
           ) ??
           fallback.initialLevel,
       courseLevels: courseLevels,
+      courseLearningPlans: courseLearningPlans,
       xp: json['xp'] is num ? (json['xp'] as num).toInt() : fallback.xp,
       streakDays: json['streakDays'] is num
           ? (json['streakDays'] as num).toInt()

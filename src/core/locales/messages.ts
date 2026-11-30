@@ -380,6 +380,8 @@ export const uz = {
     cefrB2DeferredNote: "B2–C2 bosqichlari keyingi rivojlantirish bosqichida (DEFERRED) ochiladi; hozircha A1–B1 yo‘li to‘liq faol.",
     cefrScopeNote: "Bu ichki diagnostika natijasi bo‘lib, rasmiy xalqaro CEFR sertifikati o‘rnini bosmaydi.",
     wrongLabel: "Xato",
+    fastTapNotice: "Javob juda tez yuborildi. Keyingi savolni o‘qish uchun bir lahza kuting.",
+    retakeCooldownNote: "Diagnostikani kuniga bir marta qayta topshirish mumkin. Ertaga yana urinib ko‘rishingiz mumkin.",
   },
   path: {
     openStages: "Ochiq bosqichlar",
@@ -863,6 +865,13 @@ export const uz = {
     about: 'BilimYo‘l haqida', aiEducation: 'AI yordamida ta’lim', sloganStart: 'Darslik emas —', sloganEnd: 'shaxsiy ta’lim yo‘li.',
     introduction: 'Noldan boshlang yoki bilimingizga mos mavzuni tanlang. Qisqa darslar bilan o‘z sur’atingizda o‘rganing.',
     levelPath: 'Darajangizga mos ta’lim yo‘li', exercises: 'Interaktiv dars va mashqlar', explanations: 'Yo‘lchi AI bilan bosqichli tushuntirish',
+    callbackProcessing: "Tasdiqlash havolasi tekshirilmoqda…",
+    callbackSubtitle: "Hisobingiz va o‘quv rejangiz tayyorlanmoqda.",
+    callbackExpired: "Tasdiqlash havolasi muddati tugagan yoki allaqachon ishlatilgan.",
+    callbackMalformed: "Tasdiqlash havolasi noto‘g‘ri yoki to‘liq emas.",
+    callbackMissingParams: "Tasdiqlash parametrlari topilmadi.",
+    callbackFailed: "Hisobni tasdiqlab bo‘lmadi. Qayta urinib ko‘ring.",
+    callbackRetryHint: "Kirish sahifasiga o‘tib qayta kiring yoki yangi tasdiqlash xatini so‘rang.",
   },
   tour: {
     eyebrow: "BilimYo‘l bilan tanishing",

@@ -3,14 +3,18 @@ import 'dart:async';
 import '../entities/learner_profile.dart';
 import '../entities/placement_session.dart';
 import '../entities/skill_score.dart';
+import '../personalization/flashcard_srs_engine.dart';
 
 enum LearnerProfileField {
   name,
+  firstName,
+  lastName,
   selectedCourse,
   goal,
   dailyMinutes,
   initialLevel,
   courseLevels,
+  courseLearningPlans,
   placementScoreByCourse,
   placementCefrByCourse,
   placementSkillScoresByCourse,
@@ -235,45 +239,12 @@ abstract class ILearnerRepository {
     final currentCourseMap = Map<String, FlashcardSrsRecord>.from(
       current.flashcardSrsByCourse[courseId] ?? const {},
     );
-    final prev = currentCourseMap[cardId] ?? const FlashcardSrsRecord();
-    final nowUtc = DateTime.now().toUtc();
-    final nowIso = nowUtc.toIso8601String();
-    final nextRecord = remembered
-        ? () {
-            final nextBucket = (prev.intervalBucket + 1).clamp(1, 3);
-            final nextReviewBucket = switch (nextBucket) {
-              1 => 'daily',
-              2 => '3_days',
-              _ => 'mastered',
-            };
-            final nextDueAt = nowUtc
-                .add(
-                  Duration(
-                    days: nextBucket == 1
-                        ? 1
-                        : nextBucket == 2
-                        ? 3
-                        : 7,
-                  ),
-                )
-                .toIso8601String();
-            return FlashcardSrsRecord(
-              status: 'remembered',
-              reviewCount: prev.reviewCount + 1,
-              intervalBucket: nextBucket,
-              lastReviewedAt: nowIso,
-              nextReviewBucket: nextReviewBucket,
-              nextReviewAt: nextDueAt,
-            );
-          }()
-        : FlashcardSrsRecord(
-            status: 'need_practice',
-            reviewCount: prev.reviewCount + 1,
-            intervalBucket: 0,
-            lastReviewedAt: nowIso,
-            nextReviewBucket: 'session_next',
-            nextReviewAt: nowIso,
-          );
+    final prev = currentCourseMap[cardId];
+    final nextRecord = FlashcardSrsEngine.computeNext(
+      prev,
+      cardId: cardId,
+      remembered: remembered,
+    );
     currentCourseMap[cardId] = nextRecord;
     final nextByCourse = Map<String, Map<String, FlashcardSrsRecord>>.from(
       current.flashcardSrsByCourse,

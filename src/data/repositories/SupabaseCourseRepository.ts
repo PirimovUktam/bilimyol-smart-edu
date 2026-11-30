@@ -83,7 +83,7 @@ export class SupabaseCourseRepository implements ICourseRepository {
       await this.requireAuthenticatedUser();
       const [coursesData, lessonsData] = await Promise.all([
         fetchAllPostgrestPages<Record<string, unknown>>(
-          () => supabase.from('courses').select('*').eq('is_active', true).order('title') as never,
+          () => supabase.from('courses').select('*').eq('is_active', true).eq('is_archived', false).order('title') as never,
           undefined,
           undefined,
           'id',
@@ -98,16 +98,18 @@ export class SupabaseCourseRepository implements ICourseRepository {
         ids.push(lesson.id);
         byCourse.set(lesson.course_id, ids);
       }
-      return (coursesData ?? []).map((row) => {
-        const course = mapCourseRow(row);
-        const published = byCourse.get(course.id) ?? [];
-        return {
-          ...course,
-          lessons: published,
-          starterLessonId: course.starterLessonId && published.includes(course.starterLessonId) ? course.starterLessonId : undefined,
-          foundationLessonIds: course.foundationLessonIds?.filter((id) => published.includes(id)),
-        };
-      });
+      return (coursesData ?? [])
+        .filter((row) => row.is_archived !== true)
+        .map((row) => {
+          const course = mapCourseRow(row);
+          const published = byCourse.get(course.id) ?? [];
+          return {
+            ...course,
+            lessons: published,
+            starterLessonId: course.starterLessonId && published.includes(course.starterLessonId) ? course.starterLessonId : undefined,
+            foundationLessonIds: course.foundationLessonIds?.filter((id) => published.includes(id)),
+          };
+        });
     } catch (error) {
       console.warn('Error fetching Supabase courses:', error);
       throw error;
@@ -122,14 +124,14 @@ export class SupabaseCourseRepository implements ICourseRepository {
     try {
       await this.requireAuthenticatedUser();
       const [courseRes, lessonsData] = await Promise.all([
-        supabase.from('courses').select('*').eq('id', courseId).maybeSingle(),
+        supabase.from('courses').select('*').eq('id', courseId).eq('is_archived', false).maybeSingle(),
         fetchAllPostgrestPages<{ id: string }>(() =>
           supabase.from('learner_lessons').select('id').eq('course_id', courseId).order('id') as never,
         ),
       ]);
 
       if (courseRes.error) throw courseRes.error;
-      if (!courseRes.data) return null;
+      if (!courseRes.data || courseRes.data.is_archived === true) return null;
 
       const course = mapCourseRow(courseRes.data);
       const published = (lessonsData ?? []).map((l) => l.id as string);
@@ -161,13 +163,16 @@ export class SupabaseCourseRepository implements ICourseRepository {
             .from('skills')
             .select('*')
             .eq('course_id', courseId)
+            .eq('is_archived', false)
             .order('order_index', { ascending: true }) as never,
         undefined,
         undefined,
         'id',
       );
 
-      return data.map((s) => ({
+      return data
+        .filter((s) => s.is_archived !== true)
+        .map((s) => ({
         id: s.id,
         courseId: s.course_id,
         name: s.name,
@@ -206,7 +211,9 @@ export class SupabaseCourseRepository implements ICourseRepository {
           .order('id') as never,
       );
 
-      return data.map((q) => ({
+      return data
+        .filter((q) => (q as { is_archived?: boolean }).is_archived !== true)
+        .map((q) => ({
         id: q.id,
         courseId: q.course_id,
         skillId: q.skill_id,

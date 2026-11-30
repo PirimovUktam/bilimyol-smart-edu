@@ -234,6 +234,11 @@ function LearningPreferences({ learner, course, onChooseSubject, onOpenLearningP
   const [status, setStatus] = useState('');
   const [error, setError] = useState('');
 
+  useEffect(() => {
+    setGoal(learner.goal);
+    setMinutes(learner.dailyMinutes);
+  }, [learner.goal, learner.dailyMinutes]);
+
   const save = async (event: FormEvent) => {
     event.preventDefault();
     setStatus('');

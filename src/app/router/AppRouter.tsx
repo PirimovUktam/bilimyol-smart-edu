@@ -12,7 +12,7 @@ import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
 import { useLessonStore } from '@/app/store/useLessonStore';
 import { resolveNextLearningLesson } from '@/app/router/lessonResolution';
-import { useAuth } from '@/core/context/AuthContext';
+import { useAuth, type AuthCallbackResult } from '@/core/context/AuthContext';
 import { isProtectedAuthReady } from '@/core/utils/authGuards';
 import { hasStartedCourse, pendingFoundationLesson } from '@/domain/personalization/learningStart';
 import { activeLearningTracker } from '@/core/services/ActiveLearningTracker';
@@ -45,6 +45,9 @@ const LazyForgotPasswordView = lazy(() =>
 );
 const LazyResetPasswordView = lazy(() =>
   import('@/features/auth/ResetPasswordView').then((m) => ({ default: m.ResetPasswordView }))
+);
+const LazyAuthCallbackView = lazy(() =>
+  import('@/features/auth/AuthCallbackView').then((m) => ({ default: m.AuthCallbackView }))
 );
 
 // Route-level code-splitting for heavy, rarely-opened surfaces. The marketing
@@ -103,7 +106,7 @@ const RouteFallback = () => {
 const views = [
   'pitch', 'demo', 'tour', 'course-selection', 'onboarding', 'placement', 'knowledge-map',
   'roadmap', 'lesson', 'dashboard', 'ai-tutor', 'progress', 'login', 'register',
-  'forgot-password', 'reset-password', 'profile', 'admin', 'welcome',
+  'forgot-password', 'reset-password', 'callback', 'profile', 'admin', 'welcome',
 ] as const;
 
 type AppView = typeof views[number];
@@ -119,7 +122,7 @@ const readRoute = () => {
   return { view, lessonId: view === 'lesson' ? params.get('lessonId') : null };
 };
 
-const standaloneViews = new Set<AppView>(['welcome', 'tour', 'login', 'register', 'forgot-password', 'reset-password', 'pitch', 'demo']);
+const standaloneViews = new Set<AppView>(['welcome', 'tour', 'login', 'register', 'forgot-password', 'reset-password', 'callback', 'pitch', 'demo']);
 const learningViews = new Set<AppView>(['lesson', 'placement', 'roadmap', 'knowledge-map', 'ai-tutor']);
 
 export { type AppView };
@@ -159,6 +162,7 @@ export function AppRouter() {
   const [setupRetry, setSetupRetry] = useState(0);
   const [setupError, setSetupError] = useState(false);
   const [readyLearner, setReadyLearner] = useState<string | null>(null);
+  const [callbackResult, setCallbackResult] = useState<AuthCallbackResult | null>(null);
   const { profile, session, isDemoMode, isPasswordRecovery, isLoading } = useAuth();
   const hasUsableAuth = !isPasswordRecovery && isProtectedAuthReady(session, profile, isDemoMode);
   const isAdmin = profile?.role === 'admin';
@@ -196,6 +200,34 @@ export function AppRouter() {
   }, [learnerId, setupRetry]);
 
   useEffect(() => {
+    if (view !== 'callback' && callbackResult !== null) {
+      setCallbackResult(null);
+    }
+  }, [view, callbackResult]);
+
+  useEffect(() => {
+    if (view === 'callback') {
+      if (callbackResult?.status !== 'authenticated' || isLoading) return;
+      if (isPasswordRecovery) {
+        navigate('reset-password', undefined, true);
+        return;
+      }
+      if (!hasUsableAuth) return;
+      if (isAdmin) {
+        navigate('admin', undefined, true);
+        return;
+      }
+      if (setupError || (learnerId && readyLearner === learnerId && (isDemoMode || learnerProfile?.id === learnerId))) {
+        navigate(
+          setupError || (activeCourse && hasStartedCourse(activeCourse, learnerProfile))
+            ? 'dashboard'
+            : 'course-selection',
+          undefined,
+          true,
+        );
+      }
+      return;
+    }
     if (!isLoading && isPasswordRecovery && view !== 'reset-password') {
       navigate('reset-password', undefined, true);
       return;
@@ -210,7 +242,7 @@ export function AppRouter() {
     } else if (hasUsableAuth && isAdmin && view !== 'admin' && view !== 'profile') {
       navigate('admin', undefined, true);
     }
-  }, [isLoading, isShowcase, isTourView, isPasswordRecovery, hasUsableAuth, isWorkspace, isAdmin, isDemoMode, view, readyLearner, learnerId, setupError, activeCourse, learnerProfile, navigate]);
+  }, [isLoading, isShowcase, isTourView, isPasswordRecovery, hasUsableAuth, isWorkspace, isAdmin, isDemoMode, view, callbackResult, readyLearner, learnerId, setupError, activeCourse, learnerProfile, navigate]);
 
   const courseId = activeCourse?.id;
   const trackLesson = useLessonStore((state) => {
@@ -253,7 +285,7 @@ export function AppRouter() {
       );
     }
     if (isWorkspace && learnerId && view !== 'admin' && view !== 'profile' && (!learnerProfile || readyLearner !== learnerId)) return <RouteFallback />;
-    if (!isWorkspace && !isShowcase && !isTourView && view !== 'reset-password' && hasUsableAuth) return <RouteFallback />;
+    if (!isWorkspace && !isShowcase && !isTourView && view !== 'reset-password' && view !== 'callback' && hasUsableAuth) return <RouteFallback />;
 
     switch (view) {
       case 'welcome':
@@ -294,6 +326,8 @@ export function AppRouter() {
         return <LazyForgotPasswordView onNavigateLogin={login} />;
       case 'reset-password':
         return <LazyResetPasswordView onNavigateLogin={login} />;
+      case 'callback':
+        return <LazyAuthCallbackView onSettled={setCallbackResult} onNavigateLogin={login} />;
       case 'profile':
         return <LazyProfileView onSignOut={login} onChooseSubject={() => navigate('course-selection')}
           onOpenLearningPlan={() => navigate('onboarding')} onReplayTour={() => navigate('tour')} />;

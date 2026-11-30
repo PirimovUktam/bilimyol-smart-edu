@@ -678,6 +678,12 @@ void main() {
           SupabaseConfig.isAllowedAuthRedirectUri(
             Uri.parse('uz.bilimyol.mobile://auth/callback?code=123'),
           ),
+          isTrue,
+        );
+        expect(
+          SupabaseConfig.isAllowedAuthRedirectUri(
+            Uri.parse('uz.bilimyol.mobile://auth/callback'),
+          ),
           isFalse,
         );
         expect(

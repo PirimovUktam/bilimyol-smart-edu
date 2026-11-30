@@ -56,6 +56,7 @@ export interface Database {
         description_ru: string | null;
         order_index: number | null;
         icon_name: string | null;
+        is_archived: boolean | null;
         created_at: string | null;
       }>;
       lessons: GenericTable<{
@@ -115,6 +116,7 @@ export interface Database {
         audio_sim_speaker: string | null;
         is_placement: boolean | null;
         is_curated: boolean | null;
+        is_archived: boolean | null;
         created_at: string | null;
       }>;
       roadmap_nodes: GenericTable<{
@@ -127,7 +129,7 @@ export interface Database {
         description_ru: string | null;
         prerequisites: string[] | Json | null;
         required_score: number | null;
-        target_lesson_id: string | null;
+        target_lesson_id: string;
         estimated_minutes: number | null;
         order_index: number | null;
         cefr_level: string | null;
@@ -137,6 +139,7 @@ export interface Database {
         can_do_objective: string | null;
         can_do_objective_ru: string | null;
         is_active: boolean | null;
+        is_archived: boolean | null;
         is_optional: boolean | null;
       }>;
       learner_profiles: GenericTable<{
@@ -146,6 +149,15 @@ export interface Database {
         daily_minutes: number | null;
         initial_level: string | null;
         course_levels: Record<string, string> | null;
+        course_learning_plans: Record<
+          string,
+          {
+            goal: string;
+            daily_minutes: number;
+            initial_level: string;
+          }
+        > | null;
+        flashcard_srs_by_course: Record<string, Record<string, unknown>> | null;
         placement_score_by_course: Record<string, number> | null;
         placement_cefr_by_course: Record<string, string> | null;
         placement_skill_scores_by_course: Record<string, unknown> | null;
@@ -395,6 +407,22 @@ export interface Database {
       };
       admin_update_user_role: {
         Args: { p_user_id: string; p_role: string };
+        Returns: Record<string, unknown>;
+      };
+      admin_archive_course: {
+        Args: { p_course_id: string; p_archived?: boolean };
+        Returns: Record<string, unknown>;
+      };
+      admin_archive_skill: {
+        Args: { p_skill_id: string; p_archived?: boolean };
+        Returns: Record<string, unknown>;
+      };
+      admin_archive_question: {
+        Args: { p_question_id: string; p_archived?: boolean };
+        Returns: Record<string, unknown>;
+      };
+      admin_archive_lesson: {
+        Args: { p_lesson_id: string; p_archived?: boolean };
         Returns: Record<string, unknown>;
       };
     };

@@ -160,6 +160,36 @@ class AppStrings {
       _t('Yangi hisob yaratish', 'Создать новый аккаунт');
   String get firstNameLabel => _t('Ism *', 'Имя *');
   String get firstNameHint => _t('Ismingiz', 'Ваше имя');
+  String get lastNameLabel => _t('Familiya (ixtiyoriy)', 'Фамилия (необязательно)');
+  String get lastNameHint => _t('Familiyangiz', 'Ваша фамилия');
+  String get resendConfirmationAction => _t(
+    'Tasdiqlash xatini qayta yuborish',
+    'Отправить письмо повторно',
+  );
+  String resendCountdown(int seconds) => _t(
+    'Qayta yuborish (${seconds}s)',
+    'Повторить ($secondsс)',
+  );
+  String get resendAccepted => _t(
+    'Tasdiqlash xati qayta yuborildi. Emailingizni tekshiring.',
+    'Письмо подтверждения отправлено повторно. Проверьте почту.',
+  );
+  String get resendFailedError => _t(
+    'Tasdiqlash xatini yuborib bo‘lmadi. Birozdan so‘ng urinib ko‘ring.',
+    'Не удалось отправить письмо. Попробуйте чуть позже.',
+  );
+  String get authCallbackLoading => _t(
+    'Tasdiqlash havolasi tekshirilmoqda...',
+    'Проверка ссылки подтверждения...',
+  );
+  String get authCallbackErrorTitle => _t(
+    'Tasdiqlash havolasi yaroqsiz yoki muddati tugagan',
+    'Ссылка недействительна или устарела',
+  );
+  String get authCallbackErrorBody => _t(
+    'Kirish sahifasiga qayting va yangi tasdiqlash havolasini so‘rang.',
+    'Вернитесь ко входу и запросите новую ссылку подтверждения.',
+  );
   String get registerEmailLabel => _t('Email *', 'Email *');
   String get registerPasswordLabel => _t('Parol *', 'Пароль *');
   String get passwordMin6Hint =>
@@ -495,6 +525,15 @@ class AppStrings {
 
   String get profileBadgeDemo => _t('Namuna', 'Демо');
   String get profileBadgeStudent => _t('O‘quvchi', 'Ученик');
+  String get profileBadgeAdmin => _t('Administrator', 'Администратор');
+  String get adminMobileNoticeTitle => _t(
+    'Admin hisobi faol',
+    'Аккаунт администратора',
+  );
+  String get adminMobileNoticeBody => _t(
+    'Tizim va kontent boshqaruvi veb Admin panelida amalga oshiriladi. Mobil ilovada faqat profil sozlamalari mavjud.',
+    'Управление системой и контентом доступно только в веб-панели администратора.',
+  );
   String get profileDemoAccount => _t('Namuna hisobi', 'Демо-аккаунт');
   String get profileNoEmail =>
       _t('Elektron pochta ko‘rsatilmagan', 'Email не указан');
@@ -530,6 +569,7 @@ class AppStrings {
     SubjectType.english => _t('Xorijiy til', 'Иностранный язык'),
     SubjectType.it => _t('Dasturlash', 'Программирование'),
     SubjectType.logic => _t('Tafakkur', 'Логика и мышление'),
+    SubjectType.other => _t('Boshqa fan', 'Другой предмет'),
   };
   String localizedCourseTitle(Course course) {
     if (!isRu) return course.title;

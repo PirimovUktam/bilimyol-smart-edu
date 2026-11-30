@@ -10,6 +10,7 @@ import '../core/widgets/bilimyol_bottom_nav.dart';
 import '../domain/entities/lesson.dart';
 import '../domain/entities/question.dart';
 import '../domain/personalization/learning_start.dart';
+import '../features/auth/auth_callback_screen.dart';
 import '../features/auth/login_screen.dart';
 import '../features/auth/welcome_screen.dart';
 import '../features/auth/register_screen.dart';
@@ -41,6 +42,32 @@ const Set<String> _publicRoutes = {
   '/forgot-password',
 };
 
+bool _isResetPasswordRoute(String path, Uri uri) =>
+    path == '/reset-password' ||
+    (uri.scheme == 'uz.bilimyol.mobile' &&
+        uri.host == 'auth' &&
+        uri.path == '/reset-password');
+
+bool _isAuthCallbackRoute(String path, Uri uri) =>
+    path == '/auth/callback' ||
+    path == '/callback' ||
+    (uri.scheme == 'uz.bilimyol.mobile' &&
+        uri.host == 'auth' &&
+        uri.path == '/callback');
+
+bool _hasCallbackErrorParam(Uri uri) {
+  final qErr = uri.queryParameters['error'];
+  if (qErr != null && qErr.trim().isNotEmpty) return true;
+  if (uri.fragment.isNotEmpty) {
+    try {
+      final fParams = Uri.splitQueryString(uri.fragment);
+      final fErr = fParams['error'];
+      if (fErr != null && fErr.trim().isNotEmpty) return true;
+    } catch (_) {}
+  }
+  return false;
+}
+
 @visibleForTesting
 bool resolveAppHasStartedCourse(
   BuildContext context, {
@@ -52,15 +79,45 @@ bool resolveAppHasStartedCourse(
   }
   try {
     final container = ProviderScope.containerOf(context, listen: false);
-    final courses = container.read(courseStateNotifierProvider).courses;
+    final courseState = container.read(courseStateNotifierProvider);
+    final activeCourse = courseState.activeCourse;
     final profile = container.read(learnerStateNotifierProvider).valueOrNull;
-    if (courses.isNotEmpty && profile != null) {
-      return courses.any((c) => hasStartedCourse(c, profile));
+    if (profile != null) {
+      if (activeCourse != null) {
+        return hasStartedCourse(activeCourse, profile);
+      }
+      if (courseState.courses.isNotEmpty) {
+        final selectedId = profile.selectedCourseId;
+        if (selectedId.isEmpty) return false;
+        final selectedCourse = courseState.courses
+            .where((c) => c.id == selectedId)
+            .firstOrNull;
+        return selectedCourse != null &&
+            hasStartedCourse(selectedCourse, profile);
+      }
     }
   } catch (_) {
     // Standalone router tests without ProviderScope fall back to notifier.
   }
   return activeSessionHasStartedCourse.value;
+}
+
+@visibleForTesting
+bool resolveAppIsAdmin(
+  BuildContext context, {
+  required bool isSessionActive,
+  required bool recoveryActive,
+}) {
+  if (!isSessionActive || recoveryActive) {
+    return false;
+  }
+  try {
+    final container = ProviderScope.containerOf(context, listen: false);
+    final profile = container.read(learnerStateNotifierProvider).valueOrNull;
+    return profile?.isAdmin ?? false;
+  } catch (_) {
+    return false;
+  }
 }
 
 @visibleForTesting
@@ -75,6 +132,8 @@ String? resolveAppRedirect({
   required bool hasStartedAnyCourse,
   bool isHydratingProfile = false,
   bool isDemoAllowed = true,
+  bool isAuthCallbackPending = false,
+  bool isAdmin = false,
 }) {
   if (recoveryActive) {
     return path == '/reset-password' ? null : '/reset-password';
@@ -93,19 +152,37 @@ String? resolveAppRedirect({
       ? (isLoggedIn || effectiveDemoActive)
       : effectiveDemoActive;
   if (isSessionActive) {
+    if (isAdmin && !effectiveDemoActive) {
+      return path == '/profile' ? null : '/profile';
+    }
     final destination = hasStartedAnyCourse ? '/dashboard' : '/courses';
     if (path == '/' ||
         _publicRoutes.contains(path) ||
-        path == '/reset-password' ||
-        (uri.scheme == 'uz.bilimyol.mobile' && uri.path == '/reset-password')) {
+        _isResetPasswordRoute(path, uri) ||
+        _isAuthCallbackRoute(path, uri)) {
       return destination;
     }
     return null;
   }
 
-  if (path == '/reset-password' ||
-      (uri.scheme == 'uz.bilimyol.mobile' && uri.path == '/reset-password')) {
+  final hasAllowedCallbackUri =
+      isRemoteConfigured && SupabaseConfig.isAllowedAuthRedirectUri(uri);
+  final callbackInFlight = isAuthCallbackPending || hasAllowedCallbackUri;
+
+  if (_isResetPasswordRoute(path, uri)) {
+    if (callbackInFlight && !_hasCallbackErrorParam(uri)) {
+      return path == '/reset-password' ? null : '/reset-password';
+    }
     return '/login';
+  }
+
+  if (_isAuthCallbackRoute(path, uri)) {
+    if (callbackInFlight || _hasCallbackErrorParam(uri)) {
+      return (path == '/auth/callback' || path == '/callback')
+          ? null
+          : '/auth/callback';
+    }
+    return isTourCompleted ? '/login' : '/welcome';
   }
 
   final isPublic = _publicRoutes.contains(path);
@@ -129,6 +206,7 @@ final GoRouter appRouter = GoRouter(
   refreshListenable: Listenable.merge([
     SupabaseConfig.authUserIdListenable,
     SupabaseConfig.recoveryActiveListenable,
+    SupabaseConfig.authCallbackPendingListenable,
     SupabaseConfig.authStateRevisionListenable,
     demoSessionActive,
     productTourCompleted,
@@ -165,6 +243,12 @@ final GoRouter appRouter = GoRouter(
       ),
       isHydratingProfile: postLoginHydrating.value,
       isDemoAllowed: isDemoAllowed,
+      isAuthCallbackPending: SupabaseConfig.isAuthCallbackPending,
+      isAdmin: resolveAppIsAdmin(
+        context,
+        isSessionActive: isSessionActive,
+        recoveryActive: recoveryActive,
+      ),
     );
   },
   routes: [
@@ -191,6 +275,24 @@ final GoRouter appRouter = GoRouter(
     GoRoute(
       path: '/reset-password',
       builder: (context, state) => const ResetPasswordScreen(),
+    ),
+    GoRoute(
+      path: '/auth/callback',
+      builder: (context, state) => AuthCallbackScreen(
+        callbackUri: state.uri,
+        isPending:
+            SupabaseConfig.isAuthCallbackPending ||
+            SupabaseConfig.isAllowedAuthRedirectUri(state.uri),
+      ),
+    ),
+    GoRoute(
+      path: '/callback',
+      builder: (context, state) => AuthCallbackScreen(
+        callbackUri: state.uri,
+        isPending:
+            SupabaseConfig.isAuthCallbackPending ||
+            SupabaseConfig.isAllowedAuthRedirectUri(state.uri),
+      ),
     ),
     GoRoute(
       path: '/courses',

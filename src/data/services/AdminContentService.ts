@@ -9,6 +9,14 @@ import { mapCourseSubject } from '@/data/repositories/SupabaseCourseRepository';
 import { isDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import { registerSessionResetHandler } from '@/core/runtime/sessionReset';
 
+export interface AdminCourseRecord extends Course {
+  isArchived: boolean;
+}
+
+export interface AdminSkillRecord extends Skill {
+  isArchived: boolean;
+}
+
 export interface AdminLessonRecord extends Omit<Lesson, 'reinforcementExercise'> {
   reinforcementExercise: Lesson['reinforcementExercise'] | null;
   isPublished: boolean;
@@ -19,6 +27,7 @@ export interface AdminLessonRecord extends Omit<Lesson, 'reinforcementExercise'>
 
 export interface AdminQuestionRecord extends Question {
   isPlacement?: boolean;
+  isArchived?: boolean;
   createdAt?: string;
 }
 
@@ -31,8 +40,8 @@ function demoPage<T>(rows: T[], page: number) {
 }
 
 interface AdminDemoStores {
-  courses: Course[];
-  skills: Skill[];
+  courses: AdminCourseRecord[];
+  skills: AdminSkillRecord[];
   lessons: AdminLessonRecord[];
   questions: AdminQuestionRecord[];
 }
@@ -63,12 +72,13 @@ async function ensureDemoStores(): Promise<AdminDemoStores> {
             ...q,
             courseId,
             isPlacement: true,
+            isArchived: false,
           });
         }
       }
       const initialized: AdminDemoStores = {
-        courses: [...coursesMod.SEED_COURSES],
-        skills: [...skillsMod.SEED_SKILLS],
+        courses: coursesMod.SEED_COURSES.map((c) => ({ ...c, isArchived: false })),
+        skills: skillsMod.SEED_SKILLS.map((s) => ({ ...s, isArchived: false })),
         lessons: Object.values(lessonsMod.SEED_LESSONS).map((l) => ({
           ...l,
           isPublished: true,
@@ -107,15 +117,16 @@ export class AdminContentService {
   // =========================================================================
   // 1. COURSES MANAGEMENT (FANLAR)
   // =========================================================================
-  async getCourses(): Promise<Course[]> {
+  async getCourses(): Promise<AdminCourseRecord[]> {
     if (!isSupabaseConfigured || isDemoRuntimeActive()) {
       const stores = await ensureDemoStores();
       return stores.courses.map((c) => ({
         ...c,
+        isArchived: Boolean(c.isArchived),
         skills:
           c.skills.length > 0
             ? c.skills
-            : stores.skills.filter((s) => s.courseId === c.id).map((s) => s.id),
+            : stores.skills.filter((s) => s.courseId === c.id && !s.isArchived).map((s) => s.id),
         lessons:
           c.lessons.length > 0
             ? c.lessons
@@ -158,12 +169,13 @@ export class AdminContentService {
           ? { totalStudentsEstimate: c.total_students_estimate }
           : {}),
         isActive: typeof c.is_active === 'boolean' ? c.is_active : true,
+        isArchived: typeof c.is_archived === 'boolean' ? c.is_archived : false,
     }));
   }
 
-  async saveCourse(course: Partial<Course>): Promise<Course> {
+  async saveCourse(course: Partial<AdminCourseRecord>): Promise<AdminCourseRecord> {
     const id = course.id || `course_${Date.now()}`;
-    const newCourse: Course = {
+    const newCourse: AdminCourseRecord = {
       id,
       title: course.title || 'Yangi Fan',
       ...(course.titleRu ? { titleRu: course.titleRu } : {}),
@@ -181,6 +193,7 @@ export class AdminContentService {
         ? { totalStudentsEstimate: course.totalStudentsEstimate }
         : {}),
       isActive: course.isActive ?? true,
+      isArchived: course.isArchived ?? false,
     };
 
     if (isSupabaseConfigured && !isDemoRuntimeActive()) {
@@ -199,6 +212,7 @@ export class AdminContentService {
           ? { total_students_estimate: newCourse.totalStudentsEstimate }
           : {}),
         is_active: newCourse.isActive,
+        is_archived: newCourse.isArchived,
       });
       if (error) throw new Error(`Fan saqlashda xatolik: ${error.message}`);
       return newCourse;
@@ -213,11 +227,27 @@ export class AdminContentService {
     return newCourse;
   }
 
-  async deleteCourse(courseId: string): Promise<void> {
+  async toggleCourseArchive(courseId: string, isArchived: boolean): Promise<void> {
     if (isSupabaseConfigured && !isDemoRuntimeActive()) {
       await this.requireAdminSession();
-      const { error } = await supabase.from('courses').delete().eq('id', courseId);
-      if (error) throw new Error(`Fanni o‘chirishda xatolik: ${error.message}`);
+      const { error } = await supabase.rpc('admin_archive_course', {
+        p_course_id: courseId,
+        p_archived: isArchived,
+      });
+      if (error) throw new Error(`Fanni arxivlashda xatolik: ${error.message}`);
+      return;
+    }
+    const stores = await ensureDemoStores();
+    const c = stores.courses.find((item) => item.id === courseId);
+    if (c) {
+      c.isArchived = isArchived;
+      c.isActive = !isArchived;
+    }
+  }
+
+  async deleteCourse(courseId: string): Promise<void> {
+    if (isSupabaseConfigured && !isDemoRuntimeActive()) {
+      await this.toggleCourseArchive(courseId, true);
       return;
     }
     const stores = await ensureDemoStores();
@@ -230,15 +260,20 @@ export class AdminContentService {
   async getSkills(courseId: string, page = 0) {
     if (!isSupabaseConfigured || isDemoRuntimeActive()) {
       const stores = await ensureDemoStores();
-      return demoPage(stores.skills.filter((s) => s.courseId === courseId), page);
+      return demoPage(
+        stores.skills
+          .filter((s) => s.courseId === courseId)
+          .map((s) => ({ ...s, isArchived: Boolean(s.isArchived) })),
+        page,
+      );
     }
     await this.requireAdminSession();
     const { data, error } = await supabase.from('skills')
-      .select('id,course_id,name,code,description,order_index,icon_name')
+      .select('id,course_id,name,code,description,order_index,icon_name,is_archived')
       .eq('course_id', courseId).order('order_index').order('id')
       .range(page * pageSize, (page + 1) * pageSize);
     if (error && error.code !== 'PGRST103') throw new Error(error.message);
-    return pageOf<Skill>((data ?? []).map((s) => ({
+    return pageOf<AdminSkillRecord>((data ?? []).map((s) => ({
         id: s.id,
         courseId: s.course_id,
         name: s.name,
@@ -247,31 +282,37 @@ export class AdminContentService {
         order: s.order_index ?? 0,
         orderIndex: s.order_index ?? 0,
         iconName: s.icon_name || 'Target',
+        isArchived: s.is_archived ?? false,
     })));
   }
 
   async getSkillOptions(courseId: string): Promise<Pick<Skill, 'id' | 'name'>[]> {
     if (!isSupabaseConfigured || isDemoRuntimeActive()) {
       const stores = await ensureDemoStores();
-      return stores.skills.filter((skill) => skill.courseId === courseId);
+      return stores.skills.filter((skill) => skill.courseId === courseId && !skill.isArchived);
     }
     await this.requireAdminSession();
     const rows: Pick<Skill, 'id' | 'name'>[] = [];
     for (let offset = 0; ; offset += 100) {
-      const { data, error } = await supabase.from('skills').select('id,name').eq('course_id', courseId)
-        .order('order_index').order('id').range(offset, offset + 99);
+      const { data, error } = await supabase
+        .from('skills')
+        .select('id,name')
+        .eq('course_id', courseId)
+        .order('order_index')
+        .order('id')
+        .range(offset, offset + 99);
       if (error && error.code !== 'PGRST103') throw new Error(error.message);
       rows.push(...(data ?? []));
       if (!data || data.length < 100) return rows;
     }
   }
 
-  async saveSkill(skill: Partial<Skill>): Promise<Skill> {
+  async saveSkill(skill: Partial<AdminSkillRecord>): Promise<AdminSkillRecord> {
     const id = skill.id || `skill_${Date.now()}`;
     if (isSupabaseConfigured && !isDemoRuntimeActive()) {
       await this.requireAdminSession();
       const fallbackOrder = skill.order ?? skill.orderIndex ?? 1;
-      const newSkill: Skill = {
+      const newSkill: AdminSkillRecord = {
         id,
         courseId: skill.courseId || 'course_math_01',
         name: skill.name || 'Yangi Ko‘nikma',
@@ -280,6 +321,7 @@ export class AdminContentService {
         order: fallbackOrder,
         orderIndex: skill.orderIndex ?? skill.order ?? fallbackOrder,
         iconName: skill.iconName || 'Target',
+        isArchived: skill.isArchived ?? false,
       };
       const { error } = await supabase.from('skills').upsert({
         id: newSkill.id,
@@ -289,6 +331,7 @@ export class AdminContentService {
         description: newSkill.description,
         order_index: newSkill.orderIndex ?? newSkill.order,
         icon_name: newSkill.iconName,
+        is_archived: newSkill.isArchived,
       });
       if (error) throw new Error(`Ko‘nikma saqlashda xatolik: ${error.message}`);
       return newSkill;
@@ -296,7 +339,7 @@ export class AdminContentService {
 
     const stores = await ensureDemoStores();
     const defaultOrder = stores.skills.length + 1;
-    const newSkill: Skill = {
+    const newSkill: AdminSkillRecord = {
       id,
       courseId: skill.courseId || 'course_math_01',
       name: skill.name || 'Yangi Ko‘nikma',
@@ -305,6 +348,7 @@ export class AdminContentService {
       order: skill.order ?? skill.orderIndex ?? defaultOrder,
       orderIndex: skill.orderIndex ?? skill.order ?? defaultOrder,
       iconName: skill.iconName || 'Target',
+      isArchived: skill.isArchived ?? false,
     };
     const idx = stores.skills.findIndex((s) => s.id === id);
     if (idx >= 0) stores.skills[idx] = newSkill;
@@ -313,11 +357,24 @@ export class AdminContentService {
     return newSkill;
   }
 
-  async deleteSkill(skillId: string): Promise<void> {
+  async toggleSkillArchive(skillId: string, isArchived: boolean): Promise<void> {
     if (isSupabaseConfigured && !isDemoRuntimeActive()) {
       await this.requireAdminSession();
-      const { error } = await supabase.from('skills').delete().eq('id', skillId);
-      if (error) throw new Error(`Ko‘nikmani o‘chirishda xatolik: ${error.message}`);
+      const { error } = await supabase.rpc('admin_archive_skill', {
+        p_skill_id: skillId,
+        p_archived: isArchived,
+      });
+      if (error) throw new Error(`Ko‘nikmani arxivlashda xatolik: ${error.message}`);
+      return;
+    }
+    const stores = await ensureDemoStores();
+    const s = stores.skills.find((item) => item.id === skillId);
+    if (s) s.isArchived = isArchived;
+  }
+
+  async deleteSkill(skillId: string): Promise<void> {
+    if (isSupabaseConfigured && !isDemoRuntimeActive()) {
+      await this.toggleSkillArchive(skillId, true);
       return;
     }
     const stores = await ensureDemoStores();
@@ -451,10 +508,10 @@ export class AdminContentService {
   async toggleLessonArchive(lessonId: string, isArchived: boolean): Promise<void> {
     if (isSupabaseConfigured && !isDemoRuntimeActive()) {
       await this.requireAdminSession();
-      const { error } = await supabase
-        .from('lessons')
-        .update({ is_archived: isArchived, updated_at: new Date().toISOString() })
-        .eq('id', lessonId);
+      const { error } = await supabase.rpc('admin_archive_lesson', {
+        p_lesson_id: lessonId,
+        p_archived: isArchived,
+      });
       if (error) throw new Error(`Arxiv holatini o‘zgartirishda xatolik: ${error.message}`);
       return;
     }
@@ -465,9 +522,7 @@ export class AdminContentService {
 
   async deleteLesson(lessonId: string): Promise<void> {
     if (isSupabaseConfigured && !isDemoRuntimeActive()) {
-      await this.requireAdminSession();
-      const { error } = await supabase.from('lessons').delete().eq('id', lessonId);
-      if (error) throw new Error(`Darsni o‘chirishda xatolik: ${error.message}`);
+      await this.toggleLessonArchive(lessonId, true);
       return;
     }
     const stores = await ensureDemoStores();
@@ -480,13 +535,18 @@ export class AdminContentService {
   async getQuestions(courseId: string, skillId?: string, page = 0) {
     if (!isSupabaseConfigured || isDemoRuntimeActive()) {
       const stores = await ensureDemoStores();
-      return demoPage(stores.questions.filter((q) => q.courseId === courseId && (!skillId || q.skillId === skillId)), page);
+      return demoPage(
+        stores.questions
+          .filter((q) => q.courseId === courseId && (!skillId || q.skillId === skillId))
+          .map((q) => ({ ...q, isArchived: Boolean(q.isArchived) })),
+        page,
+      );
     }
     await this.requireAdminSession();
     // Answer keys are exposed only through the admin-only security-definer
     // view; learner-facing question reads never receive correct_index.
     let query = supabase.from('admin_questions')
-      .select('id,course_id,skill_id,text,options,correct_index,difficulty,explanation,formula_latex,is_placement,created_at')
+      .select('id,course_id,skill_id,text,options,correct_index,difficulty,explanation,formula_latex,is_placement,is_archived,created_at')
       .eq('course_id', courseId).order('created_at', { ascending: false }).order('id');
     if (skillId) query = query.eq('skill_id', skillId);
 
@@ -506,6 +566,7 @@ export class AdminContentService {
         explanation: q.explanation || '',
         formulaLatex: q.formula_latex || undefined,
         isPlacement: q.is_placement ?? false,
+        isArchived: q.is_archived ?? false,
         createdAt: q.created_at ?? undefined,
     })));
   }
@@ -523,6 +584,7 @@ export class AdminContentService {
       explanation: question.explanation || 'Pedagogik tushuntirish va to‘g‘ri yechim.',
       formulaLatex: question.formulaLatex || undefined,
       isPlacement: question.isPlacement ?? false,
+      isArchived: question.isArchived ?? false,
     };
 
     if (isSupabaseConfigured && !isDemoRuntimeActive()) {
@@ -551,11 +613,24 @@ export class AdminContentService {
     return newQuestion;
   }
 
-  async deleteQuestion(questionId: string): Promise<void> {
+  async toggleQuestionArchive(questionId: string, isArchived: boolean): Promise<void> {
     if (isSupabaseConfigured && !isDemoRuntimeActive()) {
       await this.requireAdminSession();
-      const { error } = await supabase.from('questions').delete().eq('id', questionId);
-      if (error) throw new Error(`Savolni o‘chirishda xatolik: ${error.message}`);
+      const { error } = await supabase.rpc('admin_archive_question', {
+        p_question_id: questionId,
+        p_archived: isArchived,
+      });
+      if (error) throw new Error(`Savolni arxivlashda xatolik: ${error.message}`);
+      return;
+    }
+    const stores = await ensureDemoStores();
+    const q = stores.questions.find((item) => item.id === questionId);
+    if (q) q.isArchived = isArchived;
+  }
+
+  async deleteQuestion(questionId: string): Promise<void> {
+    if (isSupabaseConfigured && !isDemoRuntimeActive()) {
+      await this.toggleQuestionArchive(questionId, true);
       return;
     }
     const stores = await ensureDemoStores();

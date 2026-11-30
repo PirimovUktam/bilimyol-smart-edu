@@ -1252,9 +1252,9 @@ void main() {
 
           final fields = find.byType(TextField);
           await tester.enterText(fields.at(0), 'Aziza');
-          await tester.enterText(fields.at(1), 'aziza@misol.uz');
-          await tester.enterText(fields.at(2), 'parol123');
-          await tester.enterText(fields.at(3), 'boshqa999');
+          await tester.enterText(fields.at(2), 'aziza@misol.uz');
+          await tester.enterText(fields.at(3), 'parol123');
+          await tester.enterText(fields.at(4), 'boshqa999');
 
           await scrollAndTap(
             tester,

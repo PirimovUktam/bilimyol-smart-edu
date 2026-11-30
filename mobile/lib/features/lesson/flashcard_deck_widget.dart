@@ -16,6 +16,7 @@ import '../../core/widgets/edtech_reveal.dart';
 import '../../domain/entities/learner_profile.dart';
 import '../../domain/entities/lesson.dart';
 import '../../domain/entities/lesson_media.dart';
+import '../../domain/personalization/flashcard_srs_engine.dart';
 
 enum FlashcardStudyMode {
   srsDue,
@@ -27,35 +28,7 @@ enum FlashcardStudyMode {
 }
 
 bool isFlashcardRecordDue(FlashcardSrsRecord? record, {DateTime? now}) {
-  if (record == null ||
-      record.status == 'new' ||
-      record.status == 'need_practice' ||
-      record.intervalBucket <= 0 ||
-      record.nextReviewBucket == 'now' ||
-      record.nextReviewBucket == 'session_next') {
-    return true;
-  }
-  final current = (now ?? DateTime.now()).toUtc();
-  if (record.nextReviewAt.trim().isNotEmpty) {
-    final dueAt = DateTime.tryParse(record.nextReviewAt);
-    if (dueAt != null) {
-      return !dueAt.toUtc().isAfter(current);
-    }
-  }
-  if (record.lastReviewedAt.trim().isEmpty) {
-    return false;
-  }
-  final lastAt = DateTime.tryParse(record.lastReviewedAt);
-  if (lastAt == null) {
-    return false;
-  }
-  final bucketDays = record.intervalBucket <= 1
-      ? 1
-      : record.intervalBucket == 2
-      ? 3
-      : 7;
-  final computedDue = lastAt.toUtc().add(Duration(days: bucketDays));
-  return !computedDue.isAfter(current);
+  return FlashcardSrsEngine.isDue(record, now: now);
 }
 
 class FlashcardDeckWidget extends ConsumerStatefulWidget {
