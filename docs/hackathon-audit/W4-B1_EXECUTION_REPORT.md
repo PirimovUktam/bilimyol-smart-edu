@@ -1,7 +1,7 @@
 # BilimYo‘l Smart Edu — Wave 4 · Batch `W4-B1` Execution Report
 
 - **Repository:** `PirimovUktam/bilimyol-smart-edu`
-- **Branch:** `fix/wave-4-b1-mobile-reliability-parity` (based on `W3-B3` `HEAD` `642bbe39f6acb62e3963c61c76bb4530cbec289a`, code commits `97f87ba` / `97f87bad2f45ce2c0fcd3302a39aea11a09d0e1c` + independent review hardening `c2fe407` / `c2fe407013c6005634ed4bd66cde4c42c0c0d912` + spot-check hardening `807d5fe` / `807d5fe602d04093b37c585239e14be50c7e4b1b`; docs & tracker commit follows immediately)
+- **Branch:** `fix/wave-4-b1-mobile-reliability-parity` (based on `W3-B3` `HEAD` `642bbe39f6acb62e3963c61c76bb4530cbec289a`, code commits `97f87ba` / `97f87bad2f45ce2c0fcd3302a39aea11a09d0e1c` + independent review hardening `c2fe407` / `c2fe407013c6005634ed4bd66cde4c42c0c0d912` + spot-check & Round 2 hardening `807d5fe` + `2c769b2` / `2c769b205967f26e0659e5bd7cae5a3e09d4a64e`; docs & tracker commit follows immediately)
 - **Audit Baseline (`READ-ONLY`, untouched):** `5c22343b2246dedcee7866cd11931c48346cf65c` (`49.28 / 100`, `121` total findings)
 - **Database Migrations:** `40` (no new migration required in `W4-B1`; historical `#1`–`#40` ending at `supabase/migrations/20261207000100_w3_b3_ai_reliability_governance.sql` untouched)
 
@@ -26,8 +26,8 @@ Full engineering details: [docs/implementation/wave-4/W4-B1_REPORT.md](file:///C
 
 ## 3. Verification Results
 
-- **Web, Build, Bundle Isolation & E2E:** `npm run typecheck` (`0`), `npm run typecheck:tests` (`0`), `npm run lint` (`0` errors, `9` pre-existing warnings), `npm test` (**`73/73` files, `478/478` tests passed** incl. **`13/13`** `w4_b1_reliability_navigation_architecture.test.tsx`), `npm run build` (`2407` modules, `index` `155.79 kB` / `46.27 kB` gzip, `0` errors; post-build `W0B2BundleAnswerKeyIsolation.test.ts` **`6/6`**), `npm run test:e2e` (**`4/4` Playwright E2E suites passed**).
-- **Flutter Mobile:** `flutter analyze --no-pub --fatal-infos` (**`No issues found!`** under `strict-casts`, `strict-inference`, `strict-raw-types`), `flutter test --no-pub -j 4` (**`618` passed, `2` env-gated skips in `test/integration/local_supabase_test.dart`, `0` failed**, incl. **`15/15`** `w4_b1_reliability_navigation_architecture_test.dart`).
+- **Web, Build, Bundle Isolation & E2E:** `npm run typecheck` (`0`), `npm run typecheck:tests` (`0`), `npm run lint` (`0` errors, `9` pre-existing warnings), `npm test` (**`73/73` files, `480/480` tests passed** incl. **`15/15`** `w4_b1_reliability_navigation_architecture.test.tsx`), `npm run build` (`2407` modules, `index` `155.87 kB` / `46.31 kB` gzip, `0` errors; post-build `W0B2BundleAnswerKeyIsolation.test.ts` **`6/6`**), `npm run test:e2e` (**`4/4` Playwright E2E suites passed**).
+- **Flutter Mobile:** `flutter analyze --no-pub --fatal-infos` (**`No issues found!`** under `strict-casts`, `strict-inference`, `strict-raw-types`), `flutter test --no-pub -j 4` (**`620` passed, `2` env-gated skips in `test/integration/local_supabase_test.dart`, `0` failed**, incl. **`17/17`** `w4_b1_reliability_navigation_architecture_test.dart`).
 - **Deno, Curricula, Hallmark & Hygiene:** `deno check --no-lock supabase/functions/yolchi-tutor/index.ts` (`0`), `deno test --no-lock --allow-env --allow-read supabase/functions/yolchi-tutor/` (**`46 passed | 0 failed`**), `validate-english-curriculum.mjs` (`0`), `verify-english-media.py` (`0`), `validate-all-curricula.mjs` (`0`), Hallmark `sloplint --tier floor` (`0 FAIL` on `AppErrorBoundary.tsx` & `RouteErrorBoundary.tsx`; `0` new violations vs `W3-B3`), `git diff --check` (`0`), `0` secrets, read-only audit (`5c22343b`) & `W3-B3` (`642bbe39`) worktrees untouched.
 
 ---
