@@ -1,7 +1,7 @@
 # BilimYo‘l Smart Edu — Wave 3 · Batch `W3-B2` Execution Report
 
 - **Repository:** `PirimovUktam/bilimyol-smart-edu`
-- **Branch:** `fix/wave-3-b2-ai-context-rate-limits` (based on `W3-B1` `HEAD` `f9c79ea01114c4972866b8a137271dd9b02a2c4b`, code commit `2cadf92` / `2cadf929a3e6fd2271acfbb17657aae85bd18cbb`; follow-up docs & tracker commit follows immediately; remote push `UNVERIFIED` until push completes)
+- **Branch:** `fix/wave-3-b2-ai-context-rate-limits` (based on `W3-B1` `HEAD` `f9c79ea01114c4972866b8a137271dd9b02a2c4b`, code commit `2cadf92` / `2cadf929a3e6fd2271acfbb17657aae85bd18cbb`; docs & tracker commit `f63d4a6e65f5572f0ce149f98f12a2c899c64e56`; pushed non-force to `origin` on 2026-11-30 and confirmed via `git ls-remote origin`; push-status docs update follows as a separate commit)
 - **Audit Baseline (`READ-ONLY`, untouched):** `5c22343b2246dedcee7866cd11931c48346cf65c` (`49.28 / 100`, `121` total findings)
 - **Migration `#39`:** `supabase/migrations/20261206000100_w3_b2_ai_context_and_mistake_parity.sql`
 
@@ -38,5 +38,6 @@ Full engineering details: [docs/implementation/wave-3/W3-B2_REPORT.md](file:///C
 
 ## 4. Remaining Caveats, Blocked & Open Scope
 
+- **Post-Push Follow-up (2026-11-30):** `math-pilot.ts` all-completed fallback now selects the most advanced reached topic instead of Grade 1 addition (`FIX-P1-30`); RED exit `1` → GREEN `deno test` **`33 passed | 0 failed`**; branch pushed non-force and confirmed via `git ls-remote origin`.
 - **Unverified / Blocked:** Staging/production Supabase, physical mobile devices, live `/browser` DevTools, and paid live Gemini/OpenAI/OpenCode calls remain `UNVERIFIED`. `FIX-P0-26` remains **`BLOCKED`** (`RELEASE SIGNING CREDENTIALS MISSING`).
 - **Cumulative Repository Totals:** **`62 / 121 FIXED_LOCAL`** (`23 P0`, `29 P1`, `10 P2`, `0 P3`), **`1 / 121 BLOCKED`** (`FIX-P0-26`), **`58 / 121 OPEN`** (`4 P0`, `26 P1`, `20 P2`, `8 P3`), `0 VERIFIED_STAGING`, `0 VERIFIED_PRODUCTION`. Baseline `49.28 / 100 (NO-GO)` and total `121` findings preserved; next assigned batch: **`W3-B3`** (`FIX-P1-26`, `FIX-P1-27`, `FIX-P1-29`, `FIX-P2-14` — untouched).

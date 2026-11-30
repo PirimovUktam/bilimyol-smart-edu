@@ -4,7 +4,7 @@
 - **Branch & Worktree:** `fix/wave-3-b2-ai-context-rate-limits` @ `C:\Users\user\.gemini\antigravity\worktrees\Bilimyol\fix_wave_3_b2_ai_context_rate_limits`
 - **Starting Commit (`W3-B1` HEAD):** `f9c79ea01114c4972866b8a137271dd9b02a2c4b` (`84b0384` W3-B1 code + `f9c79ea` docs/tracker)
 - **Code Commit:** `2cadf92` (`2cadf929a3e6fd2271acfbb17657aae85bd18cbb`; follow-up docs & tracker commit follows immediately)
-- **Remote Push Status:** Pending push of `fix/wave-3-b2-ai-context-rate-limits` to `origin` (`UNVERIFIED` until push completes)
+- **Remote Push Status:** Pushed (non-force) to `origin/fix/wave-3-b2-ai-context-rate-limits` on 2026-11-30 after the earlier `github.com:443` TLS timeout cleared; `git ls-remote origin` confirmed `f63d4a6e65f5572f0ce149f98f12a2c899c64e56` for the code+docs commits (`main` unchanged at `10148ca5b3fe4d838e08f192201b6b1a907e660f`, W3-B1 branch unchanged at `f9c79ea01114c4972866b8a137271dd9b02a2c4b`). This report-status update is a follow-up docs commit on the same branch.
 - **Audit Baseline (`READ-ONLY`, untouched):** `5c22343b2246dedcee7866cd11931c48346cf65c` (`49.28 / 100`, `121` total findings)
 - **Batch Scope (`5 / 5 FIXED_LOCAL`):** `FIX-P0-08`, `FIX-P0-17`, `FIX-P1-28`, `FIX-P1-30`, `FIX-P2-15`
 - **Next Assigned Batch (Untouched):** `W3-B3` (`FIX-P1-26`, `FIX-P1-27`, `FIX-P1-29`, `FIX-P2-14`)
@@ -101,6 +101,7 @@ Per `ORIGINAL_REQUEST.md` (`lines 316, 388, 464, 530, 563, 1110`) and `docs/impl
 
 ## 6. Remaining Limitations, Unverified Scope & Cumulative Totals
 
+- **Post-Push Follow-up (2026-11-30):** Fixed the remaining `math-pilot.ts` all-completed fallback (`matching[0]` → `matching.at(-1)`) so a learner who has completed every objective with no due review stays on the most advanced topic rather than regressing to Grade 1 addition (`FIX-P1-30`). RED: `math-pilot_test.ts` exit `1` (`Completed learner regressed to starter`); GREEN: `deno check` `0`, `deno test supabase/functions/yolchi-tutor/` **`33 passed | 0 failed`**. Hallmark floor FAILs in `InteractiveLessonView.tsx` (15) and `YolchiAIChatView.tsx` (1) were re-measured against base `f9c79ea0`: identical counts before and after W3-B2 (pre-existing, not introduced); the `YolchiAIChatView` focus FAIL is per-file only, a global `:focus-visible` rule exists in `src/index.css:102-106`, and the colour literals are pinned by existing contrast tests in `EnglishPlacementAdaptiveAndYolchi.test.tsx`, so they were left unchanged in this batch.
 - **Unverified Environments (`UNVERIFIED`):** Staging and production Supabase environments (Migration `#39` deployment & live RPC/Edge calls), live Docker `supabase start`, physical mobile devices/emulators, live `/browser` Chrome DevTools (`Playwright` headless Chromium used), and paid live Gemini/OpenAI/OpenCode API calls remain `UNVERIFIED` (local mocked/disposable suites used).
 - **Minor Documented Edge Case:** In `supabase/functions/yolchi-tutor/math-pilot.ts:44`, when 100% of Math Pilot nodes are `completed` and `review_due: false`, `selectMathObjective` returns `matching[0]` unless an explicit `lessonId` is supplied, whereas Web/Flutter `RouteEngine` return `''`.
 - **Blocked:** `FIX-P0-26` remains **`BLOCKED — RELEASE SIGNING CREDENTIALS MISSING`** from `W0-B4`.
