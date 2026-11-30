@@ -15,7 +15,10 @@ import { useLessonStore } from '@/app/store/useLessonStore';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { setDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import { SupabaseLearnerRepository } from '@/data/repositories/SupabaseLearnerRepository';
+import { SupabaseCourseRepository } from '@/data/repositories/SupabaseCourseRepository';
 import { AdminContentService } from '@/data/services/AdminContentService';
+import { GetKnowledgeMapUseCase } from '@/domain/usecases/GetKnowledgeMapUseCase';
+import { KnowledgeMapView } from '@/features/knowledge-map/KnowledgeMapView';
 import * as supabaseModule from '@/core/config/supabase';
 
 const REPO_ROOT = path.resolve(import.meta.dirname, '../..');
@@ -59,14 +62,19 @@ describe('W4-B1 Canonical Regression Suite (FIX-P1-36, FIX-P1-37, FIX-P1-42, FIX
     it('logs diagnostic details in componentDidCatch and provides a home-escape CTA that resets broken deep links without infinite reload', () => {
       window.history.replaceState({}, '', '/?view=lesson&lessonId=bad_missing_chunk');
       const errorSpy = vi.spyOn(console, 'error').mockImplementation(() => {});
+      let throwCount = 0;
 
-      function CrashingView(): React.ReactElement {
-        throw new Error('Chunk render failure on broken lesson link');
+      function UrlSensitiveRouteView(): React.ReactElement {
+        if (window.location.search.includes('lessonId=bad_missing_chunk')) {
+          throwCount += 1;
+          throw new Error('Chunk render failure on broken lesson link');
+        }
+        return <div>Home Route Recovered</div>;
       }
 
       render(
         <RouteErrorBoundary>
-          <CrashingView />
+          <UrlSensitiveRouteView />
         </RouteErrorBoundary>,
       );
 
@@ -78,13 +86,18 @@ describe('W4-B1 Canonical Regression Suite (FIX-P1-36, FIX-P1-37, FIX-P1-42, FIX
         args.some((arg) => typeof arg === 'string' && arg.includes('[RouteErrorBoundary]')),
       );
       expect(loggedByBoundary).toBe(true);
+      const throwsBeforeEscape = throwCount;
 
       fireEvent.click(backHomeBtn);
       expect(window.location.pathname).toBe('/');
       expect(window.location.search).toBe('');
+      expect(throwCount).toBe(throwsBeforeEscape);
+      expect(screen.getByText('Home Route Recovered')).toBeInTheDocument();
     });
 
-    it('catches root shell crashes in AppErrorBoundary and performs loop-safe one-shot recovery on vite:preloadError', () => {
+    it('catches root shell crashes in AppErrorBoundary (recovering on first home click) and performs 15s cooldown recovery on vite:preloadError', () => {
+      vi.useFakeTimers();
+      vi.setSystemTime(new Date('2026-11-30T10:00:00Z'));
       const errorSpy = vi.spyOn(console, 'error').mockImplementation(() => {});
       let reloadCount = 0;
       const disposeHandlers = installGlobalErrorHandlers({
@@ -99,29 +112,46 @@ describe('W4-B1 Canonical Regression Suite (FIX-P1-36, FIX-P1-37, FIX-P1-42, FIX
         expect(preloadEvent1.defaultPrevented).toBe(true);
         expect(reloadCount).toBe(1);
 
-        // Second consecutive preload failure within the cooldown window must NOT trigger infinite reload loop
+        // Second consecutive preload failure within the 15s cooldown window must NOT trigger infinite reload loop
+        vi.advanceTimersByTime(5_000);
         const preloadEvent2 = new Event('vite:preloadError', { cancelable: true });
         window.dispatchEvent(preloadEvent2);
         expect(preloadEvent2.defaultPrevented).toBe(true);
         expect(reloadCount).toBe(1);
 
-        function CrashingShell(): React.ReactElement {
-          throw new Error('AuthProvider shell boot crash');
+        // After >15s in a long-lived study tab, a subsequent deployment skew CAN recover once again
+        vi.advanceTimersByTime(16_000);
+        const preloadEvent3 = new Event('vite:preloadError', { cancelable: true });
+        window.dispatchEvent(preloadEvent3);
+        expect(preloadEvent3.defaultPrevented).toBe(true);
+        expect(reloadCount).toBe(2);
+
+        window.history.replaceState({}, '', '/?view=roadmap&brokenShell=1');
+        function UrlSensitiveShell(): React.ReactElement {
+          if (window.location.search.includes('brokenShell=1')) {
+            throw new Error('AuthProvider shell boot crash');
+          }
+          return <div>Root Shell Recovered</div>;
         }
 
         render(
           <AppErrorBoundary>
-            <CrashingShell />
+            <UrlSensitiveShell />
           </AppErrorBoundary>,
         );
 
         expect(screen.getByRole('alert')).toBeInTheDocument();
-        expect(screen.getByRole('button', { name: /Bosh sahifaga qaytish/i })).toBeInTheDocument();
+        const goHomeButton = screen.getByRole('button', { name: /Bosh sahifaga qaytish/i });
         expect(
           errorSpy.mock.calls.some((args) =>
             args.some((arg) => typeof arg === 'string' && arg.includes('[AppErrorBoundary]')),
           ),
         ).toBe(true);
+
+        fireEvent.click(goHomeButton);
+        expect(window.location.pathname).toBe('/');
+        expect(window.location.search).toBe('');
+        expect(screen.getByText('Root Shell Recovered')).toBeInTheDocument();
       } finally {
         disposeHandlers();
       }
@@ -396,6 +426,84 @@ describe('W4-B1 Canonical Regression Suite (FIX-P1-36, FIX-P1-37, FIX-P1-42, FIX
       expect(progressRanges.length).toBeGreaterThanOrEqual(3);
       expect(profile.completedLessonIds).toHaveLength(1250);
     });
+
+    it('aborts a response whose HTTP 200 headers arrive immediately but whose body stream stalls past 15s', async () => {
+      vi.useFakeTimers();
+      const stalledBodyFetch = supabaseModule.createTimeoutFetch({
+        defaultTimeoutMs: 15_000,
+        baseFetch: vi.fn(async (_input: RequestInfo | URL, init?: RequestInit) => {
+          const stalledStream = new ReadableStream<Uint8Array>({
+            start(controller) {
+              init?.signal?.addEventListener(
+                'abort',
+                () => {
+                  controller.error(init.signal?.reason ?? new DOMException('Aborted', 'AbortError'));
+                },
+                { once: true },
+              );
+            },
+          });
+          return new Response(stalledStream, {
+            status: 200,
+            headers: { 'content-type': 'application/json' },
+          });
+        }) as typeof fetch,
+      });
+
+      const response = await stalledBodyFetch('https://proj.supabase.co/rest/v1/rpc/submit_answer_attempt');
+      let bodyRejection: unknown = null;
+      const bodyPromise = response.text().catch((err) => {
+        bodyRejection = err;
+      });
+      await vi.advanceTimersByTimeAsync(15_100);
+      await bodyPromise;
+      expect(bodyRejection).toBeTruthy();
+    });
+
+    it('paginates SupabaseCourseRepository.getPlacementQuestions() across >1,000 rows without truncation', async () => {
+      setDemoRuntimeActive(false);
+      vi.spyOn(supabaseModule, 'isSupabaseConfigured', 'get').mockReturnValue(true);
+      vi.spyOn(supabaseModule.supabase.auth, 'getUser').mockResolvedValue({
+        data: { user: { id: 'student-scale-1' } as never },
+        error: null,
+      });
+
+      const allPlacementRows = Array.from({ length: 1250 }, (_, idx) => ({
+        id: `q_place_${String(idx).padStart(4, '0')}`,
+        course_id: 'course_eng_01',
+        skill_id: 'skill_eng_vocab',
+        text: `Question ${idx}`,
+        options: ['A', 'B', 'C', 'D'],
+        difficulty: 'easy',
+        is_placement: true,
+      }));
+      const rangeCalls: Array<[number, number]> = [];
+
+      vi.spyOn(supabaseModule.supabase, 'from').mockImplementation(((table: string) => {
+        expect(table).toBe('learner_questions');
+        const builder = {
+          select: () => builder,
+          eq: () => builder,
+          order: () => builder,
+          range: (from: number, to: number) => {
+            rangeCalls.push([from, to]);
+            const cappedEnd = Math.min(to, from + 999);
+            return Promise.resolve({
+              data: allPlacementRows.slice(from, cappedEnd + 1),
+              error: null,
+            });
+          },
+          then: (onFulfilled: (val: unknown) => unknown) =>
+            Promise.resolve({ data: allPlacementRows.slice(0, 1000), error: null }).then(onFulfilled),
+        };
+        return builder as never;
+      }) as never);
+
+      const repo = new SupabaseCourseRepository();
+      const questions = await repo.getPlacementQuestions('course_eng_01');
+      expect(rangeCalls.length).toBeGreaterThanOrEqual(3);
+      expect(questions).toHaveLength(1250);
+    });
   });
 
   describe('FIX-P2-19: Clean Architecture boundaries, isPlainRecord JSON guards & unified lesson submission', () => {
@@ -546,6 +654,93 @@ describe('W4-B1 Canonical Regression Suite (FIX-P1-36, FIX-P1-37, FIX-P1-42, FIX
       expect(res?.isCorrect).toBe(true);
       expect(useLessonStore.getState().consecutiveMistakes).toBe(0);
       expect(useLessonStore.getState().consecutiveMistakeSkillId).toBeNull();
+    });
+
+    it('wires GetKnowledgeMapUseCase onto the live KnowledgeMapView render path and leaves zero explicit any casts in production src/', () => {
+      const prodTsFiles = collectFilesRecursively(path.join(REPO_ROOT, 'src'), ['.ts', '.tsx']).filter(
+        (f) => !f.includes(`${path.sep}__tests__${path.sep}`),
+      );
+      const anyUsages: string[] = [];
+      for (const file of prodTsFiles) {
+        const lines = fs.readFileSync(file, 'utf8').split(/\r?\n/);
+        lines.forEach((line, index) => {
+          const trimmed = line.trim();
+          if (trimmed.startsWith('//') || trimmed.startsWith('*') || trimmed.startsWith('/*')) return;
+          if (/(?::\s*any\b|\bas\s+any\b|<\s*any\s*>)/.test(line)) {
+            anyUsages.push(`${path.relative(REPO_ROOT, file)}:${index + 1}`);
+          }
+        });
+      }
+      expect(anyUsages).toEqual([]);
+
+      setDemoRuntimeActive(true);
+      useCourseStore.setState({
+        activeCourse: {
+          id: 'course_it',
+          title: 'IT va Kodlash',
+          subject: 'it',
+          description: 'IT course',
+          iconName: 'Code',
+          primaryColor: '#4F46E5',
+          secondaryColor: '#818CF8',
+          skills: ['skill_it_python'],
+          lessons: ['lesson_it_python_01'],
+        },
+        activeCourseSkills: [
+          {
+            id: 'skill_it_python',
+            courseId: 'course_it',
+            name: 'Python asoslari',
+            code: 'IT_PY',
+            description: 'Python',
+            order: 1,
+            orderIndex: 1,
+            iconName: 'Code',
+          },
+        ],
+      });
+      useLearnerStore.setState({
+        profile: {
+          id: 'demo-km-1',
+          name: 'Student',
+          selectedCourseId: 'course_it',
+          scoresByCourse: {
+            course_it: {
+              skill_it_python: {
+                skillId: 'skill_it_python',
+                courseId: 'course_it',
+                score: 42,
+                masteryLevel: 'developing',
+                isWeakestFocus: true,
+                lastUpdated: 1000,
+              },
+            },
+          },
+          xp: 30,
+          streakDays: 1,
+          lastActiveDate: '2026-11-30',
+          completedLessonIds: [],
+          completedNodeIds: [],
+          completedReinforcementIds: [],
+          createdAt: 1000,
+        },
+        isLoading: false,
+      });
+
+      const buildMapSpy = vi.spyOn(
+        GetKnowledgeMapUseCase as unknown as { buildKnowledgeMap: (...args: unknown[]) => unknown },
+        'buildKnowledgeMap' as never,
+      );
+
+      render(
+        <KnowledgeMapView
+          onProceedToRoadmap={() => {}}
+          onStartPlacement={() => {}}
+          onChooseCourse={() => {}}
+        />,
+      );
+
+      expect(buildMapSpy).toHaveBeenCalled();
     });
   });
 });

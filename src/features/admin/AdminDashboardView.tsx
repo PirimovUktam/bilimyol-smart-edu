@@ -192,6 +192,9 @@ export const AdminDashboardView: React.FC = () => {
   // Handlers for Course CMS
   const handleSaveCourse = async (e: React.FormEvent) => {
     e.preventDefault();
+    const readAdminError = (err: unknown, fallback = t('admin.error')): string =>
+      err instanceof Error && err.message ? err.message : fallback;
+
     if (!courseForm.title?.trim()) return;
     setIsSubmitting(true);
     try {
@@ -199,8 +202,8 @@ export const AdminDashboardView: React.FC = () => {
       refresh();
       setShowCourseModal(false);
       setStatusMsg({ text: t('admin.courseSaved'), isError: false });
-    } catch (err: any) {
-      setStatusMsg({ text: err.message || t('admin.error'), isError: true });
+    } catch (err: unknown) {
+      setStatusMsg({ text: readAdminError(err), isError: true });
     } finally {
       setIsSubmitting(false);
     }
@@ -212,8 +215,8 @@ export const AdminDashboardView: React.FC = () => {
       await adminContentService.deleteCourse(courseId);
       refresh();
       setStatusMsg({ text: t('admin.courseDeleted'), isError: false });
-    } catch (err: any) {
-      setStatusMsg({ text: err.message, isError: true });
+    } catch (err: unknown) {
+      setStatusMsg({ text: err instanceof Error ? err.message : t('admin.error'), isError: true });
     }
   };
 
@@ -227,8 +230,8 @@ export const AdminDashboardView: React.FC = () => {
       refresh();
       setShowSkillModal(false);
       setStatusMsg({ text: t('admin.skillSaved'), isError: false });
-    } catch (err: any) {
-      setStatusMsg({ text: err.message, isError: true });
+    } catch (err: unknown) {
+      setStatusMsg({ text: err instanceof Error ? err.message : t('admin.error'), isError: true });
     } finally {
       setIsSubmitting(false);
     }
@@ -240,8 +243,8 @@ export const AdminDashboardView: React.FC = () => {
       await adminContentService.deleteSkill(skillId);
       refresh();
       setStatusMsg({ text: t('admin.skillDeleted'), isError: false });
-    } catch (err: any) {
-      setStatusMsg({ text: err.message, isError: true });
+    } catch (err: unknown) {
+      setStatusMsg({ text: err instanceof Error ? err.message : t('admin.error'), isError: true });
     }
   };
 
@@ -255,8 +258,8 @@ export const AdminDashboardView: React.FC = () => {
       refresh();
       setShowLessonModal(false);
       setStatusMsg({ text: t('admin.lessonSaved'), isError: false });
-    } catch (err: any) {
-      setStatusMsg({ text: err.message, isError: true });
+    } catch (err: unknown) {
+      setStatusMsg({ text: err instanceof Error ? err.message : t('admin.error'), isError: true });
     } finally {
       setIsSubmitting(false);
     }
@@ -266,8 +269,8 @@ export const AdminDashboardView: React.FC = () => {
     try {
       await adminContentService.toggleLessonPublish(lessonId, !current);
       refresh();
-    } catch (err: any) {
-      setStatusMsg({ text: err.message, isError: true });
+    } catch (err: unknown) {
+      setStatusMsg({ text: err instanceof Error ? err.message : t('admin.error'), isError: true });
     }
   };
 
@@ -275,8 +278,8 @@ export const AdminDashboardView: React.FC = () => {
     try {
       await adminContentService.toggleLessonArchive(lessonId, !current);
       refresh();
-    } catch (err: any) {
-      setStatusMsg({ text: err.message, isError: true });
+    } catch (err: unknown) {
+      setStatusMsg({ text: err instanceof Error ? err.message : t('admin.error'), isError: true });
     }
   };
 
@@ -286,8 +289,8 @@ export const AdminDashboardView: React.FC = () => {
       await adminContentService.deleteLesson(lessonId);
       refresh();
       setStatusMsg({ text: t('admin.lessonDeleted'), isError: false });
-    } catch (err: any) {
-      setStatusMsg({ text: err.message, isError: true });
+    } catch (err: unknown) {
+      setStatusMsg({ text: err instanceof Error ? err.message : t('admin.error'), isError: true });
     }
   };
 
@@ -318,8 +321,8 @@ export const AdminDashboardView: React.FC = () => {
       refresh();
       setShowQuestionModal(false);
       setStatusMsg({ text: t('admin.questionSaved'), isError: false });
-    } catch (err: any) {
-      setStatusMsg({ text: err.message, isError: true });
+    } catch (err: unknown) {
+      setStatusMsg({ text: err instanceof Error ? err.message : t('admin.error'), isError: true });
     } finally {
       setIsSubmitting(false);
     }
@@ -331,8 +334,8 @@ export const AdminDashboardView: React.FC = () => {
       await adminContentService.deleteQuestion(questionId);
       refresh();
       setStatusMsg({ text: t('admin.questionDeleted'), isError: false });
-    } catch (err: any) {
-      setStatusMsg({ text: err.message, isError: true });
+    } catch (err: unknown) {
+      setStatusMsg({ text: err instanceof Error ? err.message : t('admin.error'), isError: true });
     }
   };
 
@@ -1200,7 +1203,11 @@ export const AdminDashboardView: React.FC = () => {
                     <label className="font-bold text-foreground block mb-1">{t('admin.difficulty')}</label>
                     <select
                       value={questionForm.difficulty}
-                      onChange={(e) => setQuestionForm({ ...questionForm, difficulty: e.target.value as any })}
+                      onChange={(e) => {
+                        const nextDiff =
+                          e.target.value === 'easy' || e.target.value === 'hard' ? e.target.value : 'medium';
+                        setQuestionForm({ ...questionForm, difficulty: nextDiff });
+                      }}
                       className="w-full px-3 py-2 border border-border rounded-xl bg-secondary/50 outline-none"
                     >
                       <option value="easy">{t('admin.easy')}</option>

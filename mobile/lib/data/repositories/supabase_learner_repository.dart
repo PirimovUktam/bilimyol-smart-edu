@@ -50,9 +50,6 @@ class SupabaseLearnerRepository extends ILearnerRepository {
 
   LocalStorageService get _storage => _fallbackRepo.storage;
 
-  SupabaseClient get _client =>
-      _clientOverride ?? SupabaseConfig.requireClient();
-
   Future<SupabaseClient> _requireClientAsync() async =>
       _clientOverride ??
       await SupabaseConfig.requireClientAsync(storage: _storage);
@@ -449,7 +446,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
         initialLevel: initialLevel,
       );
     }
-    final client = _client;
+    final client = await _requireClientAsync();
     if (client.auth.currentUser == null) {
       throw StateError('Autentifikatsiyadan o‘tilmagan.');
     }
@@ -477,7 +474,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
     if (SupabaseConfig.isDemoModeActive) {
       return _fallbackRepo.updateProfile(updated, fields: fields);
     }
-    final client = _client;
+    final client = await _requireClientAsync();
     final user = client.auth.currentUser;
     if (user == null || updated.id != user.id) {
       throw StateError('Faol sessiya o‘zgargan. Qayta kiring.');
@@ -528,7 +525,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
     required String courseId,
     required String cardId,
     required bool remembered,
-  }) {
+  }) async {
     if (SupabaseConfig.isDemoModeActive) {
       return _fallbackRepo.recordFlashcardReview(
         courseId: courseId,
@@ -536,21 +533,22 @@ class SupabaseLearnerRepository extends ILearnerRepository {
         remembered: remembered,
       );
     }
-    final initialUser = _client.auth.currentUser;
+    final client = await _requireClientAsync();
+    final initialUser = client.auth.currentUser;
     if (initialUser == null) {
-      return Future.error(StateError('Autentifikatsiyadan o‘tilmagan.'));
+      throw StateError('Autentifikatsiyadan o‘tilmagan.');
     }
     final expectedUserId = initialUser.id;
     final next = _srsWriteChain
         .catchError((Object _) {})
         .then((_) async {
-          final activeUser = _client.auth.currentUser;
+          final activeUser = client.auth.currentUser;
           if (activeUser == null || activeUser.id != expectedUserId) {
             throw StateError('Faol sessiya o‘zgargan. Qayta kiring.');
           }
 
           final currentByCourse = await _readUserFlashcardSrs(expectedUserId);
-          if (_client.auth.currentUser?.id != expectedUserId) {
+          if (client.auth.currentUser?.id != expectedUserId) {
             throw StateError('Faol sessiya o‘zgargan. Qayta kiring.');
           }
 
@@ -603,7 +601,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
 
           await _writeUserFlashcardSrs(expectedUserId, nextByCourse);
           final remoteProfile = await getProfile();
-          if (_client.auth.currentUser?.id != expectedUserId ||
+          if (client.auth.currentUser?.id != expectedUserId ||
               remoteProfile.id != expectedUserId) {
             throw StateError('Faol sessiya o‘zgargan. Qayta kiring.');
           }
@@ -672,7 +670,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
       return _fallbackRepo.saveSkillScores(courseId, scores);
     }
     try {
-      final client = _client;
+      final client = await _requireClientAsync();
       final user = client.auth.currentUser;
       if (user == null) {
         throw Exception('Autentifikatsiyadan o‘tilmagan.');
@@ -693,7 +691,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
       return _fallbackRepo.savePlacementAttempt(data);
     }
     try {
-      final client = _client;
+      final client = await _requireClientAsync();
       final user = client.auth.currentUser;
       if (user == null) {
         throw Exception('Autentifikatsiyadan o‘tilmagan.');
@@ -741,7 +739,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
       );
     }
 
-    final client = _client;
+    final client = await _requireClientAsync();
     if (client.auth.currentUser == null) {
       throw StateError('Autentifikatsiyadan o‘tilmagan.');
     }
@@ -770,7 +768,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
       return _fallbackRepo.markLessonCompleted(lessonId, courseId: courseId);
     }
     try {
-      final client = _client;
+      final client = await _requireClientAsync();
       final user = client.auth.currentUser;
       if (user == null) {
         throw Exception('Autentifikatsiyadan o‘tilmagan.');
@@ -822,7 +820,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
         xpAwarded: xpAwarded,
       );
     }
-    final client = _client;
+    final client = await _requireClientAsync();
     final user = client.auth.currentUser;
     if (user == null) {
       throw Exception('Autentifikatsiyadan o‘tilmagan.');
@@ -886,10 +884,11 @@ class SupabaseLearnerRepository extends ILearnerRepository {
       );
     }
     try {
-      final client = _client;
+      final client = await _requireClientAsync();
       final user = client.auth.currentUser;
       if (user != null) {
         return _submitServerAnswer(
+          client: client,
           user: user,
           courseId: courseId,
           skillId: skillId,
@@ -927,12 +926,14 @@ class SupabaseLearnerRepository extends ILearnerRepository {
       );
     }
 
-    final user = _client.auth.currentUser;
+    final client = await _requireClientAsync();
+    final user = client.auth.currentUser;
     if (user == null) {
       throw Exception('Autentifikatsiyadan o‘tilmagan.');
     }
     try {
       return await _submitServerAnswer(
+        client: client,
         user: user,
         courseId: courseId,
         skillId: skillId,
@@ -966,11 +967,12 @@ class SupabaseLearnerRepository extends ILearnerRepository {
         selectedAnswer: selectedAnswer,
       );
     }
-    final user = _client.auth.currentUser;
+    final client = await _requireClientAsync();
+    final user = client.auth.currentUser;
     if (user == null) {
       throw Exception('Autentifikatsiyadan o‘tilmagan.');
     }
-    final result = await _client.rpc<Object?>(
+    final result = await client.rpc<Object?>(
       'submit_ai_practice_attempt',
       params: {
         'p_item_id': itemId,
@@ -997,6 +999,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
   }
 
   Future<AnswerAttemptRecord> _submitServerAnswer({
+    required SupabaseClient client,
     required User user,
     required String courseId,
     required String skillId,
@@ -1020,7 +1023,6 @@ class SupabaseLearnerRepository extends ILearnerRepository {
       }
     }
 
-    final client = _client;
     final payloadSig = '$selectedIndex:$selectedAnswer';
     final existingPending = await _storage.getPendingAttempt(
       accountScope: user.id,
@@ -1252,7 +1254,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
       return _fallbackRepo.addXp(amount, actionIdempotencyKey);
     }
     try {
-      final client = _client;
+      final client = await _requireClientAsync();
       final user = client.auth.currentUser;
       if (user == null) {
         throw Exception('Autentifikatsiyadan o‘tilmagan.');
@@ -1283,7 +1285,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
       return _fallbackRepo.recordDailyActivity(dateStr);
     }
     try {
-      final client = _client;
+      final client = await _requireClientAsync();
       final user = client.auth.currentUser;
       if (user == null) {
         throw Exception('Autentifikatsiyadan o‘tilmagan.');

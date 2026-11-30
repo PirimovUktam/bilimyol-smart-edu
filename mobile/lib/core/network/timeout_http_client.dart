@@ -32,6 +32,7 @@ class TimeoutHttpClient extends http.BaseClient {
   @override
   Future<http.StreamedResponse> send(http.BaseRequest request) async {
     final deadline = resolveTimeoutForUri(request.url);
+    final stopwatch = Stopwatch()..start();
     final response = await _inner.send(request).timeout(
       deadline,
       onTimeout: () => throw TimeoutException(
@@ -39,20 +40,76 @@ class TimeoutHttpClient extends http.BaseClient {
         deadline,
       ),
     );
-    final timedStream = response.stream.timeout(
-      deadline,
-      onTimeout: (sink) {
-        sink.addError(
-          TimeoutException(
-            'Server oqimi kutish vaqtidan oshdi (${deadline.inSeconds}s timeout).',
-            deadline,
-          ),
+    final remaining = deadline - stopwatch.elapsed;
+    if (remaining <= Duration.zero) {
+      unawaited(response.stream.listen((_) {}).cancel().catchError((Object _) {}));
+      throw TimeoutException(
+        'Server oqimi kutish vaqtidan oshdi (${deadline.inSeconds}s timeout).',
+        deadline,
+      );
+    }
+
+    late final StreamController<List<int>> controller;
+    StreamSubscription<List<int>>? subscription;
+    Timer? deadlineTimer;
+
+    void cancelTimer() {
+      deadlineTimer?.cancel();
+      deadlineTimer = null;
+    }
+
+    controller = StreamController<List<int>>(
+      onListen: () {
+        deadlineTimer = Timer(remaining, () {
+          final sub = subscription;
+          subscription = null;
+          if (sub != null) {
+            unawaited(sub.cancel().catchError((Object _) {}));
+          }
+          if (!controller.isClosed) {
+            controller.addError(
+              TimeoutException(
+                'Server oqimi kutish vaqtidan oshdi (${deadline.inSeconds}s timeout).',
+                deadline,
+              ),
+            );
+            unawaited(controller.close());
+          }
+        });
+
+        subscription = response.stream.listen(
+          (chunk) {
+            if (!controller.isClosed) {
+              controller.add(chunk);
+            }
+          },
+          onError: (Object error, StackTrace stackTrace) {
+            cancelTimer();
+            if (!controller.isClosed) {
+              controller.addError(error, stackTrace);
+            }
+          },
+          onDone: () {
+            cancelTimer();
+            if (!controller.isClosed) {
+              unawaited(controller.close());
+            }
+          },
+          cancelOnError: false,
         );
-        sink.close();
+      },
+      onPause: () => subscription?.pause(),
+      onResume: () => subscription?.resume(),
+      onCancel: () {
+        cancelTimer();
+        final sub = subscription;
+        subscription = null;
+        return sub?.cancel();
       },
     );
+
     return http.StreamedResponse(
-      timedStream,
+      controller.stream,
       response.statusCode,
       contentLength: response.contentLength,
       request: response.request,

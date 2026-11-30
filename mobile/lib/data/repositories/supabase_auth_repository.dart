@@ -128,6 +128,9 @@ class SupabaseAuthRepository implements IAuthRepository {
 
   @override
   Future<void> cancelPasswordRecoveryAndSignOut() async {
+    if (SupabaseConfig.client == null && SupabaseConfig.hasRemoteConfiguration) {
+      await ensureReady();
+    }
     final auth = SupabaseConfig.client?.auth;
     final session = auth?.currentSession;
     await auth?.signOut(scope: SignOutScope.local);

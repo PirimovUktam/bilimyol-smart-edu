@@ -91,6 +91,8 @@ class SupabaseConfig {
   static SupabaseClient? _clientOverride;
   static Future<void>? _initInFlight;
   static TimeoutHttpClient? _httpClient;
+  @visibleForTesting
+  static Future<bool> Function()? testEnsureInitializedHook;
   static SecureAuthStorageCoordinator? _activeStorageCoordinator;
   static LocalStorageService? _recoveryStorage;
   static String? _recoveryUserId;
@@ -232,9 +234,7 @@ class SupabaseConfig {
         persistSessionKey: persistSessionKey,
       );
       _activeStorageCoordinator = coordinator;
-      _httpClient?.close();
-      final httpClient = TimeoutHttpClient();
-      _httpClient = httpClient;
+      final httpClient = _httpClient ??= TimeoutHttpClient();
       final supabaseInstance = await Supabase.initialize(
         url: supabaseUrl,
         publishableKey: supabaseAnonKey,
@@ -262,6 +262,10 @@ class SupabaseConfig {
   /// Retries initialization safely if cold-boot initialization failed while
   /// remote credentials are present (`FIX-P1-36`).
   static Future<bool> ensureInitialized({LocalStorageService? storage}) async {
+    final testHook = testEnsureInitializedHook;
+    if (testHook != null) {
+      return testHook();
+    }
     if (_clientOverride != null) return true;
     if (isConfigured && _initializedClient != null) return true;
     final canAttemptRemoteInit =

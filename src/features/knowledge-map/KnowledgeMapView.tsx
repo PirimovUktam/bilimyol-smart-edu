@@ -11,6 +11,7 @@ import { getLocalizedSkillDescription, getLocalizedSkillName } from '@/domain/en
 import { SkillScoringEngine } from '@/domain/personalization/SkillScoringEngine';
 import { AdaptiveCycleEngine } from '@/domain/personalization/AdaptiveCycleEngine';
 import { usesMathMastery } from '@/domain/personalization/learningStart';
+import { GetKnowledgeMapUseCase } from '@/domain/usecases/GetKnowledgeMapUseCase';
 import { Badge } from '@/presentation/components/Badge';
 import { Button } from '@/presentation/components/Button';
 import { Card } from '@/presentation/components/Card';
@@ -39,12 +40,12 @@ export function KnowledgeMapView({ onProceedToRoadmap, onStartPlacement, onChoos
     }
   }, [courseId]);
 
-  const lessonScores = courseId ? profile?.scoresByCourse[courseId] ?? {} : {};
-  const placementSkillScores = courseId ? profile?.placementSkillScoresByCourse?.[courseId] ?? {} : {};
-  const scores =
-    courseId === 'course_eng_01'
-      ? { ...placementSkillScores, ...lessonScores }
-      : lessonScores;
+  const knowledgeMap = GetKnowledgeMapUseCase.buildKnowledgeMap({
+    courseId: courseId ?? '',
+    skills,
+    profile,
+  });
+  const scores = knowledgeMap.scores;
   const path = roadmap?.courseId === courseId ? roadmap : null;
   const mathPilot = usesMathMastery(courseId);
   const objectives = path?.nodes.filter((node) => node.mastery && !node.isOptional) ?? [];
@@ -75,7 +76,7 @@ export function KnowledgeMapView({ onProceedToRoadmap, onStartPlacement, onChoos
     ? (objectives.length
       ? Math.round(100 * objectives.filter((node) => node.status === 'completed').length / objectives.length)
       : 0)
-    : SkillScoringEngine.computeOverallScore(scores);
+    : knowledgeMap.overallScore;
   const diagnosticScores = Object.values(scores);
   const hasDiagnosticScores = diagnosticScores.length > 0;
   const hasPilotAnswers = mathPilot && (path?.nodes ?? []).some((node) => (node.mastery?.answered ?? 0) > 0);

@@ -38,13 +38,9 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
         if (courseId == null || courseId.isEmpty) return;
         WidgetsBinding.instance.addPostFrameCallback((_) {
           if (!mounted) return;
-          final currentRoadmapCourseId =
-              ref.read(roadmapStateNotifierProvider).valueOrNull?.courseId;
-          if (currentRoadmapCourseId != courseId) {
-            ref
-                .read(roadmapStateNotifierProvider.notifier)
-                .loadRoadmap(courseId);
-          }
+          ref
+              .read(roadmapStateNotifierProvider.notifier)
+              .ensureLoadedForCourse(courseId);
         });
       },
       fireImmediately: true,
@@ -95,6 +91,7 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
     final isRu = lang == 'ru';
     showModalBottomSheet<void>(
       context: context,
+      useRootNavigator: true,
       isScrollControlled: true,
       backgroundColor: c.paper,
       shape: const RoundedRectangleBorder(

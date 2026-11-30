@@ -193,14 +193,7 @@ class _InteractiveLessonScreenState
                 const SizedBox(height: 12),
                 AppButton(
                   text: s.returnToRoadmap,
-                  onPressed: () {
-                    ScaffoldMessenger.of(context).clearSnackBars();
-                    if (context.canPop()) {
-                      context.pop();
-                    } else {
-                      context.go('/roadmap');
-                    }
-                  },
+                  onPressed: () => _exitLessonToCallerOrRoadmap(context),
                 ),
               ],
             ),
@@ -224,14 +217,7 @@ class _InteractiveLessonScreenState
                 const SizedBox(height: 12),
                 AppButton(
                   text: s.returnToRoadmap,
-                  onPressed: () {
-                    ScaffoldMessenger.of(context).clearSnackBars();
-                    if (context.canPop()) {
-                      context.pop();
-                    } else {
-                      context.go('/roadmap');
-                    }
-                  },
+                  onPressed: () => _exitLessonToCallerOrRoadmap(context),
                 ),
               ],
             ),
@@ -282,10 +268,7 @@ class _InteractiveLessonScreenState
                 const SizedBox(height: 12),
                 AppButton(
                   text: s.returnToRoadmap,
-                  onPressed: () {
-                    ScaffoldMessenger.of(context).clearSnackBars();
-                    context.go('/roadmap');
-                  },
+                  onPressed: () => _exitLessonToCallerOrRoadmap(context),
                 ),
               ],
             ),
@@ -312,19 +295,19 @@ class _InteractiveLessonScreenState
       _textController.clear();
     }
 
-    final hasUnsavedProgress =
+    bool computeHasUnsavedProgress() =>
         ref.read(lessonSessionNotifierProvider.notifier).hasUnsavedProgress ||
         _textController.text.trim().isNotEmpty;
 
     return PopScope(
-      canPop: !hasUnsavedProgress,
+      canPop: false,
       onPopInvokedWithResult: (didPop, _) {
         if (didPop) return;
         unawaited(
           _handleLessonCloseAttempt(
             context,
             isRu: isRu,
-            hasUnsavedProgress: hasUnsavedProgress,
+            hasUnsavedProgress: computeHasUnsavedProgress(),
           ),
         );
       },
@@ -352,7 +335,7 @@ class _InteractiveLessonScreenState
               _handleLessonCloseAttempt(
                 context,
                 isRu: isRu,
-                hasUnsavedProgress: hasUnsavedProgress,
+                hasUnsavedProgress: computeHasUnsavedProgress(),
               ),
             );
           },

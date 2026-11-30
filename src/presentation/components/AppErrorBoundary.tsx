@@ -24,11 +24,10 @@ export class AppErrorBoundary extends Component<AppErrorBoundaryProps, AppErrorB
   }
 
   private handleGoHome = (): void => {
-    this.setState({ failed: false }, () => {
-      if (typeof window !== 'undefined') {
-        resetToHomeWithoutReload(window);
-      }
-    });
+    if (typeof window !== 'undefined') {
+      resetToHomeWithoutReload(window);
+    }
+    this.setState({ failed: false });
   };
 
   render() {

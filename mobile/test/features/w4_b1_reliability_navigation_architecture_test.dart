@@ -16,6 +16,10 @@ import 'package:bilimyol_mobile/core/theme/app_theme.dart';
 import 'package:bilimyol_mobile/core/widgets/bilimyol_bottom_nav.dart';
 import 'package:bilimyol_mobile/data/repositories/supabase_learner_repository.dart';
 import 'package:bilimyol_mobile/domain/entities/lesson_media.dart';
+import 'package:bilimyol_mobile/domain/entities/learning_path_node.dart';
+import 'package:bilimyol_mobile/domain/usecases/get_knowledge_map_use_case.dart';
+import 'package:bilimyol_mobile/domain/usecases/get_roadmap_use_case.dart';
+import 'package:bilimyol_mobile/features/knowledge_map/knowledge_map_screen.dart';
 import 'package:bilimyol_mobile/features/lesson/interactive_lesson_screen.dart';
 import 'package:bilimyol_mobile/features/lesson/lesson_media_widget.dart';
 import 'package:bilimyol_mobile/features/placement/placement_test_screen.dart';
@@ -317,6 +321,26 @@ void main() {
         () => repo.advancePlacement('course_math_01'),
         throwsA(isA<StateError>()),
       );
+
+      var ensureInitCalls = 0;
+      SupabaseConfig.testEnsureInitializedHook = () async {
+        ensureInitCalls += 1;
+        return false;
+      };
+      addTearDown(() => SupabaseConfig.testEnsureInitializedHook = null);
+
+      await expectLater(
+        () => repo.submitAnswerAttempt(
+          courseId: 'course_math_01',
+          skillId: 'skill_math_addition',
+          lessonId: 'lesson_math_starter',
+          questionId: 'q_math_1',
+          selectedIndex: 0,
+          selectedAnswer: '4',
+        ),
+        throwsA(isA<StateError>()),
+      );
+      expect(ensureInitCalls, 1);
     });
   });
 
@@ -351,12 +375,67 @@ void main() {
       await tester.tap(find.descendant(of: navFinder, matching: find.byIcon(Icons.alt_route_rounded)));
       await tester.pumpAndSettle();
 
+      // Switch to /knowledge-map inside Branch 1 -> must stay inside BilimYolShellScope and preserve AITutorScreen draft!
+      appRouter.go('/knowledge-map');
+      await tester.pumpAndSettle();
+      expect(find.byType(KnowledgeMapScreen), findsOneWidget);
+      expect(
+        BilimYolShellScope.isInShell(tester.element(find.byType(KnowledgeMapScreen))),
+        isTrue,
+      );
+
       // Switch back to AI Tutor tab via BilimYolBottomNav
       await tester.tap(find.descendant(of: navFinder, matching: find.byIcon(Icons.smart_toy_rounded)));
       await tester.pumpAndSettle();
 
       final restoredInput = tester.widget<TextField>(find.byType(TextField).first);
       expect(restoredInput.controller?.text, 'Draft question preserved in shell');
+    });
+
+    testWidgets('switching courses while RoadmapScreen is mounted in shell fires GetRoadmapUseCase once without duplicate post-frame storm', (tester) async {
+      SupabaseConfig.hasRemoteConfiguration = false;
+      demoSessionActive.value = true;
+      productTourCompleted.value = true;
+      activeSessionHasStartedCourse.value = true;
+      final storage = await LocalStorageService.load();
+      final roadmapCallsByCourse = <String, int>{};
+
+      final container = ProviderContainer(
+        overrides: [
+          localStorageServiceProvider.overrideWithValue(storage),
+          getRoadmapUseCaseProvider.overrideWith((ref) {
+            return _CountingRoadmapUseCase(
+              ref.watch(lessonRepositoryProvider),
+              ref.watch(learnerRepositoryProvider),
+              onExecute: (courseId) {
+                roadmapCallsByCourse[courseId] =
+                    (roadmapCallsByCourse[courseId] ?? 0) + 1;
+              },
+            );
+          }),
+        ],
+      );
+      addTearDown(container.dispose);
+
+      await tester.pumpWidget(
+        UncontrolledProviderScope(
+          container: container,
+          child: const BilimYolApp(),
+        ),
+      );
+      await tester.pumpAndSettle();
+
+      // Mount RoadmapScreen in Branch 1 and KnowledgeMapScreen in Branch 1, then return to Dashboard (Branch 0)
+      appRouter.go('/roadmap');
+      await tester.pumpAndSettle();
+      appRouter.go('/dashboard');
+      await tester.pumpAndSettle();
+
+      roadmapCallsByCourse.clear();
+      await container.read(courseStateNotifierProvider.notifier).selectCourse('course_it');
+      await tester.pumpAndSettle();
+
+      expect(roadmapCallsByCourse['course_it'], 1);
     });
 
     testWidgets('shows PopScope exit confirmation dialog on Android back gesture during active PlacementTestScreen', (tester) async {
@@ -489,7 +568,71 @@ void main() {
       expect(find.text('Forced Roadmap'), findsNothing);
     });
 
-    testWidgets('pauses LessonMediaWidget audio (pauseCalls == 1) when app enters AppLifecycleState.paused', (tester) async {
+    testWidgets('routes system-back on untouched Step 0 from non-shell /courses stack to /roadmap instead of /courses', (tester) async {
+      SupabaseConfig.hasRemoteConfiguration = false;
+      demoSessionActive.value = true;
+      final storage = await LocalStorageService.load();
+      final container = ProviderContainer(
+        overrides: [
+          localStorageServiceProvider.overrideWithValue(storage),
+        ],
+      );
+      addTearDown(container.dispose);
+
+      await container
+          .read(lessonSessionNotifierProvider.notifier)
+          .startLesson('lesson_math_starter');
+      // Stay at Step 0 (hasUnsavedProgress == false)
+
+      final router = GoRouter(
+        initialLocation: '/courses',
+        routes: [
+          GoRoute(
+            path: '/courses',
+            builder: (_, _) => const Scaffold(body: Text('Non-Shell Courses Setup')),
+          ),
+          GoRoute(
+            path: '/roadmap',
+            builder: (_, _) => const Scaffold(body: Text('Roadmap Shell Destination')),
+          ),
+          GoRoute(
+            path: '/lesson',
+            builder: (_, _) => const InteractiveLessonScreen(),
+          ),
+        ],
+      );
+
+      await tester.pumpWidget(
+        UncontrolledProviderScope(
+          container: container,
+          child: MaterialApp.router(
+            theme: AppTheme.lightTheme,
+            locale: const Locale('uz'),
+            supportedLocales: const [Locale('uz'), Locale('ru')],
+            localizationsDelegates: const [
+              AppStrings.delegate,
+              GlobalMaterialLocalizations.delegate,
+              GlobalWidgetsLocalizations.delegate,
+              GlobalCupertinoLocalizations.delegate,
+            ],
+            routerConfig: router,
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+
+      router.push('/lesson');
+      await tester.pumpAndSettle();
+      expect(find.byType(InteractiveLessonScreen), findsOneWidget);
+
+      await tester.binding.handlePopRoute();
+      await tester.pumpAndSettle();
+
+      expect(find.text('Roadmap Shell Destination'), findsOneWidget);
+      expect(find.text('Non-Shell Courses Setup'), findsNothing);
+    });
+
+    testWidgets('pauses LessonMediaWidget audio (pauseCalls == 1) when app enters AppLifecycleState.paused or TickerMode offstage', (tester) async {
       final fakeController = _FakeLessonAudioController();
       const media = LessonMedia(
         id: 'audio_lifecycle_1',
@@ -499,6 +642,8 @@ void main() {
         language: LessonMediaLanguage.en,
         durationSeconds: 5.8,
       );
+      final tickerEnabled = ValueNotifier<bool>(true);
+      addTearDown(tickerEnabled.dispose);
 
       await tester.pumpWidget(
         ProviderScope(
@@ -509,8 +654,14 @@ void main() {
           ],
           child: MaterialApp(
             theme: AppTheme.lightTheme,
-            home: const Scaffold(
-              body: LessonMediaWidget(media: media),
+            home: Scaffold(
+              body: ValueListenableBuilder<bool>(
+                valueListenable: tickerEnabled,
+                builder: (_, enabled, _) => TickerMode(
+                  enabled: enabled,
+                  child: const LessonMediaWidget(media: media),
+                ),
+              ),
             ),
           ),
         ),
@@ -525,6 +676,17 @@ void main() {
       await tester.pump();
 
       expect(fakeController.pauseCalls, 1);
+      expect(fakeController.state.isPlaying, isFalse);
+
+      // Resume playing, then move offstage via TickerMode(enabled: false) as IndexedStack does
+      tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.resumed);
+      await fakeController.play();
+      await tester.pump();
+      expect(fakeController.state.isPlaying, isTrue);
+
+      tickerEnabled.value = false;
+      await tester.pump();
+      expect(fakeController.pauseCalls, 2);
       expect(fakeController.state.isPlaying, isFalse);
     });
   });
@@ -665,6 +827,52 @@ void main() {
         () => client.get(Uri.parse('https://proj.supabase.co/rest/v1/profiles')),
         throwsA(isA<TimeoutException>()),
       );
+
+      // Slow-trickle mid-body stream (headers arrive immediately, chunks arrive every 35ms < 60ms idle, exceeding total 60ms deadline)
+      var upstreamCancelled = false;
+      late StreamController<List<int>> slowBodyController;
+      Timer? trickleTimer;
+      slowBodyController = StreamController<List<int>>(
+        onListen: () {
+          trickleTimer = Timer.periodic(const Duration(milliseconds: 30), (_) {
+            if (!slowBodyController.isClosed) {
+              slowBodyController.add(const [65]);
+            }
+          });
+        },
+        onCancel: () {
+          upstreamCancelled = true;
+          trickleTimer?.cancel();
+        },
+      );
+      addTearDown(() {
+        trickleTimer?.cancel();
+        if (!slowBodyController.isClosed) {
+          unawaited(slowBodyController.close());
+        }
+      });
+
+      final trickleClient = TimeoutHttpClient(
+        inner: MockClient.streaming((request, _) async {
+          return http.StreamedResponse(
+            slowBodyController.stream,
+            200,
+            request: request,
+          );
+        }),
+        requestTimeout: const Duration(milliseconds: 70),
+      );
+      addTearDown(trickleClient.close);
+
+      await expectLater(
+        () => trickleClient
+            .get(Uri.parse('https://proj.supabase.co/rest/v1/profiles'))
+            .timeout(const Duration(milliseconds: 250), onTimeout: () {
+              fail('Slow-trickle body bypassed total TimeoutHttpClient deadline!');
+            }),
+        throwsA(isA<TimeoutException>()),
+      );
+      expect(upstreamCancelled, isTrue);
     });
   });
 
@@ -785,5 +993,93 @@ void main() {
       expect(result.skills, isNotEmpty);
       expect(result.averageScore, greaterThanOrEqualTo(0));
     });
+
+    testWidgets('KnowledgeMapScreen delegates regular skill-map aggregation through getKnowledgeMapUseCaseProvider', (tester) async {
+      SupabaseConfig.hasRemoteConfiguration = false;
+      demoSessionActive.value = true;
+      final storage = await LocalStorageService.load();
+      var useCaseCalled = false;
+
+      final container = ProviderContainer(
+        overrides: [
+          localStorageServiceProvider.overrideWithValue(storage),
+          getKnowledgeMapUseCaseProvider.overrideWith((ref) {
+            return _SpyKnowledgeMapUseCase(
+              ref.watch(courseRepositoryProvider),
+              ref.watch(learnerRepositoryProvider),
+              onBuildCalled: () {
+                useCaseCalled = true;
+              },
+            );
+          }),
+        ],
+      );
+      addTearDown(container.dispose);
+
+      await container.read(courseStateNotifierProvider.notifier).selectCourse('course_it');
+      await container.read(learnerStateNotifierProvider.notifier).loadProfile();
+
+      await tester.pumpWidget(
+        UncontrolledProviderScope(
+          container: container,
+          child: MaterialApp(
+            theme: AppTheme.lightTheme,
+            locale: const Locale('uz'),
+            supportedLocales: const [Locale('uz'), Locale('ru')],
+            localizationsDelegates: const [
+              AppStrings.delegate,
+              GlobalMaterialLocalizations.delegate,
+              GlobalWidgetsLocalizations.delegate,
+              GlobalCupertinoLocalizations.delegate,
+            ],
+            home: const KnowledgeMapScreen(),
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+
+      expect(useCaseCalled, isTrue);
+    });
   });
+}
+
+class _SpyKnowledgeMapUseCase extends GetKnowledgeMapUseCase {
+  final VoidCallback onBuildCalled;
+
+  const _SpyKnowledgeMapUseCase(
+    super.courseRepository,
+    super.learnerRepository, {
+    required this.onBuildCalled,
+  });
+
+  @override
+  KnowledgeMapData buildFromLoadedState({
+    required String courseId,
+    required skills,
+    required profile,
+  }) {
+    onBuildCalled();
+    return super.buildFromLoadedState(
+      courseId: courseId,
+      skills: skills,
+      profile: profile,
+    );
+  }
+}
+
+class _CountingRoadmapUseCase extends GetRoadmapUseCase {
+  final void Function(String courseId) onExecute;
+
+  const _CountingRoadmapUseCase(
+    super.lessonRepository,
+    super.learnerRepository, {
+    required this.onExecute,
+  });
+
+  @override
+  Future<LearningPath> execute(String courseId) async {
+    onExecute(courseId);
+    await Future<void>.delayed(const Duration(milliseconds: 20));
+    return super.execute(courseId);
+  }
 }

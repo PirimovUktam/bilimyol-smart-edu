@@ -205,10 +205,6 @@ final GoRouter appRouter = GoRouter(
       builder: (context, state) => const PlacementTestScreen(),
     ),
     GoRoute(
-      path: '/knowledge-map',
-      builder: (context, state) => const KnowledgeMapScreen(),
-    ),
-    GoRoute(
       path: '/lesson',
       builder: (context, state) => const InteractiveLessonScreen(),
       routes: [
@@ -263,6 +259,10 @@ final GoRouter appRouter = GoRouter(
             GoRoute(
               path: '/roadmap',
               builder: (context, state) => const RoadmapScreen(),
+            ),
+            GoRoute(
+              path: '/knowledge-map',
+              builder: (context, state) => const KnowledgeMapScreen(),
             ),
           ],
         ),

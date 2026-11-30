@@ -50,6 +50,9 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget>
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
+    if (!TickerMode.valuesOf(context).enabled) {
+      _pauseIfPlaying();
+    }
     final route = ModalRoute.of<void>(context);
     if (route != _subscribedRoute) {
       if (_subscribedRoute != null) {

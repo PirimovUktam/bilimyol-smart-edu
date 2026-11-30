@@ -168,8 +168,9 @@ export const usePlacementStore = create<PlacementState>((set, get) => ({
       existing.activeCourseId === courseId &&
       !existing.isLoading &&
       !existing.error &&
-      ((existing.currentQuestion !== null && existing.currentQuestion.courseId === courseId) ||
-        (existing.assessmentResult !== null && existing.assessmentResult.courseId === courseId))
+      existing.assessmentResult === null &&
+      existing.currentQuestion !== null &&
+      existing.currentQuestion.courseId === courseId
     ) {
       return;
     }

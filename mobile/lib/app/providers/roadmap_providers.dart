@@ -5,7 +5,10 @@ class RoadmapStateNotifier extends StateNotifier<AsyncValue<LearningPath>> {
   final Ref ref;
   final String? sessionScope;
   int _loadGeneration = 0;
+  String? _inFlightCourseId;
   final Map<String, AnswerAttemptRecord> _pendingStandaloneAttempts = {};
+
+  String? get inFlightCourseId => _inFlightCourseId;
 
   bool get _isLoggedOutRemote =>
       sessionScope == null &&
@@ -24,23 +27,37 @@ class RoadmapStateNotifier extends StateNotifier<AsyncValue<LearningPath>> {
   RoadmapStateNotifier(this.ref, {this.sessionScope})
     : super(const AsyncValue.loading());
 
+  void ensureLoadedForCourse(String courseId, {bool force = false}) {
+    if (_isLoggedOutRemote || courseId.isEmpty) return;
+    if (!force &&
+        (_inFlightCourseId == courseId ||
+            state.valueOrNull?.courseId == courseId)) {
+      return;
+    }
+    unawaited(loadRoadmap(courseId));
+  }
+
   Future<void> loadRoadmap(String courseId) async {
     if (_isLoggedOutRemote) return;
     final generation = ++_loadGeneration;
+    _inFlightCourseId = courseId;
     state = const AsyncValue.loading();
     try {
       final roadmapUseCase = ref.read(getRoadmapUseCaseProvider);
       final path = await roadmapUseCase.execute(courseId);
       if (!mounted || generation != _loadGeneration) return;
+      _inFlightCourseId = null;
       state = AsyncValue.data(path);
     } catch (e, st) {
       if (!mounted || generation != _loadGeneration) return;
+      _inFlightCourseId = null;
       state = AsyncValue.error(e, st);
     }
   }
 
   void updateRoadmapDirect(LearningPath path) {
     _loadGeneration++;
+    _inFlightCourseId = null;
     state = AsyncValue.data(path);
   }
 

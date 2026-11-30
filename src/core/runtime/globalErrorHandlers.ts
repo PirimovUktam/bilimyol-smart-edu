@@ -1,8 +1,10 @@
 const PRELOAD_RECOVERY_STORAGE_KEY = 'bilimyol_vite_preload_recovered';
+export const PRELOAD_RECOVERY_COOLDOWN_MS = 15_000;
 
 export interface GlobalErrorHandlerOptions {
   reloadPage?: () => void;
   targetWindow?: Window;
+  cooldownMs?: number;
 }
 
 export function resetToHomeWithoutReload(targetWindow: Window = window): void {
@@ -16,8 +18,9 @@ export function resetToHomeWithoutReload(targetWindow: Window = window): void {
 
 /**
  * Installs window-level crash, unhandled-rejection, and Vite chunk preload-skew
- * handlers (`vite:preloadError`). Reloads at most once per pathname in a tab
- * session so deployment skew never causes an infinite reload loop.
+ * handlers (`vite:preloadError`). Reloads at most once per route within a 15s
+ * cooldown window so broken chunks never cause an infinite reload loop while
+ * subsequent deployments in long-lived study tabs can still recover.
  */
 export function installGlobalErrorHandlers(options?: GlobalErrorHandlerOptions): () => void {
   if (typeof window === 'undefined' && !options?.targetWindow) {
@@ -25,15 +28,36 @@ export function installGlobalErrorHandlers(options?: GlobalErrorHandlerOptions):
   }
   const win = options?.targetWindow ?? window;
   const reload = options?.reloadPage ?? (() => win.location.reload());
+  const cooldownMs = options?.cooldownMs ?? PRELOAD_RECOVERY_COOLDOWN_MS;
 
   const onPreloadError = (event: Event) => {
     event.preventDefault();
     const routeKey = `${win.location.pathname}${win.location.search}`;
+    const now = Date.now();
     let alreadyRecovered = false;
     try {
-      alreadyRecovered = win.sessionStorage.getItem(PRELOAD_RECOVERY_STORAGE_KEY) === routeKey;
+      const rawStored = win.sessionStorage.getItem(PRELOAD_RECOVERY_STORAGE_KEY);
+      if (rawStored) {
+        try {
+          const parsed: unknown = JSON.parse(rawStored);
+          if (
+            parsed !== null &&
+            typeof parsed === 'object' &&
+            (parsed as { routeKey?: unknown }).routeKey === routeKey &&
+            typeof (parsed as { timestamp?: unknown }).timestamp === 'number'
+          ) {
+            const elapsed = now - ((parsed as { timestamp: number }).timestamp);
+            alreadyRecovered = elapsed >= 0 && elapsed < cooldownMs;
+          }
+        } catch {
+          alreadyRecovered = rawStored === routeKey;
+        }
+      }
       if (!alreadyRecovered) {
-        win.sessionStorage.setItem(PRELOAD_RECOVERY_STORAGE_KEY, routeKey);
+        win.sessionStorage.setItem(
+          PRELOAD_RECOVERY_STORAGE_KEY,
+          JSON.stringify({ routeKey, timestamp: now }),
+        );
       }
     } catch {
       alreadyRecovered = true;

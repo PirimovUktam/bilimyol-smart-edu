@@ -30,7 +30,6 @@ class KnowledgeMapScreen extends ConsumerStatefulWidget {
 }
 
 class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
-  String? _requestedRoadmapCourseId;
   bool _isStartingLesson = false;
 
   @override
@@ -65,16 +64,9 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
     final resolvedCourseId =
         courseId ?? ref.read(courseStateNotifierProvider).activeCourse?.id;
     if (resolvedCourseId == null || resolvedCourseId.isEmpty) return;
-    final currentPath = ref.read(roadmapStateNotifierProvider).valueOrNull;
-    if (!force &&
-        (currentPath?.courseId == resolvedCourseId ||
-            _requestedRoadmapCourseId == resolvedCourseId)) {
-      return;
-    }
-    _requestedRoadmapCourseId = resolvedCourseId;
     ref
         .read(roadmapStateNotifierProvider.notifier)
-        .loadRoadmap(resolvedCourseId);
+        .ensureLoadedForCourse(resolvedCourseId, force: force);
   }
 
   Future<void> _startFirstExercise(
@@ -174,17 +166,6 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
     final activeCourse = courseState.activeCourse;
     final isMathPilot = usesMathMastery(activeCourse?.id);
     final isLargeText = MediaQuery.textScalerOf(context).scale(1.0) > 1.35;
-
-    ref.listen<String?>(
-      courseStateNotifierProvider.select((st) => st.activeCourse?.id),
-      (prev, nextId) {
-        if (nextId != null && nextId != prev && nextId != _requestedRoadmapCourseId) {
-          WidgetsBinding.instance.addPostFrameCallback(
-            (_) => _ensureRoadmapLoaded(courseId: nextId),
-          );
-        }
-      },
-    );
 
     final baseTitle = isRu ? s.knowledgeMapTitle : 'Bilim Xaritasi';
 
@@ -1018,24 +999,17 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
       ),
       data: (profile) {
         final courseId = activeCourse?.id ?? '';
-        final lessonScores =
-            profile.scoresByCourse[courseId] ?? const <String, SkillScore>{};
-        final scores = courseId == 'course_eng_01'
-            ? <String, SkillScore>{
-                ...?profile.placementSkillScoresByCourse[courseId],
-                ...lessonScores,
-              }
-            : lessonScores;
         final skills = courseState.activeSkills;
-
-        SkillScore? weakestSkill;
-        for (final score in scores.values) {
-          if (weakestSkill == null || score.score < weakestSkill.score) {
-            weakestSkill = score;
-          }
-        }
-
-        final avgScore = SkillScoringEngine.computeOverallScore(scores);
+        final knowledgeMap = ref
+            .watch(getKnowledgeMapUseCaseProvider)
+            .buildFromLoadedState(
+              courseId: courseId,
+              skills: skills,
+              profile: profile,
+            );
+        final scores = knowledgeMap.scores;
+        final weakestSkill = knowledgeMap.weakestSkill;
+        final avgScore = knowledgeMap.averageScore;
         final weakestSkillObj =
             skills.where((sk) => sk.id == weakestSkill?.skillId).firstOrNull;
 

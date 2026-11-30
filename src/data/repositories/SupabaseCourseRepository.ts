@@ -5,7 +5,7 @@ import { CefrLevelId, Question, QuestionType } from '@/domain/entities/Question'
 import { readApprovedLessonMedia } from '@/domain/entities/LessonMedia';
 import { SubjectType } from '@/core/types/common';
 import { isDemoRuntimeActive } from '@/core/runtime/demoRuntime';
-import { supabase, isSupabaseConfigured } from '@/core/config/supabase';
+import { supabase, isSupabaseConfigured, type Database } from '@/core/config/supabase';
 import { fetchAllPostgrestPages } from '@/core/utils/postgrestPagination';
 
 const normalizeSubjectValue = (value: string): SubjectType | null => {
@@ -152,14 +152,13 @@ export class SupabaseCourseRepository implements ICourseRepository {
 
     try {
       await this.requireAuthenticatedUser();
-      const { data, error } = await supabase
-        .from('skills')
-        .select('*')
-        .eq('course_id', courseId)
-        .order('order_index', { ascending: true });
-
-      if (error) throw error;
-      if (!data) return [];
+      const data = await fetchAllPostgrestPages<Database['public']['Tables']['skills']['Row']>(() =>
+        supabase
+          .from('skills')
+          .select('*')
+          .eq('course_id', courseId)
+          .order('order_index', { ascending: true }) as never,
+      );
 
       return data.map((s) => ({
         id: s.id,
@@ -189,16 +188,16 @@ export class SupabaseCourseRepository implements ICourseRepository {
       // configured deployment an auth/query failure is an error, never a
       // fallback to seed questions containing answer keys.
       await this.requireAuthenticatedUser();
-      const { data, error } = await supabase
-        .from('learner_questions')
-        .select(
-          'id, course_id, skill_id, skill_domain, cefr_level, topic, question_type, text, text_ru, context_snippet, context_snippet_ru, options, options_ru, media, difficulty, formula_latex, audio_sim_text, audio_sim_speaker, is_placement',
-        )
-        .eq('course_id', courseId)
-        .eq('is_placement', true);
-
-      if (error) throw error;
-      if (!data) return [];
+      const data = await fetchAllPostgrestPages<Database['public']['Views']['learner_questions']['Row']>(() =>
+        supabase
+          .from('learner_questions')
+          .select(
+            'id, course_id, skill_id, skill_domain, cefr_level, topic, question_type, text, text_ru, context_snippet, context_snippet_ru, options, options_ru, media, difficulty, formula_latex, audio_sim_text, audio_sim_speaker, is_placement',
+          )
+          .eq('course_id', courseId)
+          .eq('is_placement', true)
+          .order('id') as never,
+      );
 
       return data.map((q) => ({
         id: q.id,

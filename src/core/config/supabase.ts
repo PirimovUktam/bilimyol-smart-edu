@@ -82,26 +82,50 @@ export function createTimeoutFetch(options?: {
     const transport = options?.baseFetch ?? globalThis.fetch;
     const timeoutMs = resolveSupabaseRequestTimeoutMs(input, defaultTimeoutMs, aiFunctionTimeoutMs);
     const timeoutController = new AbortController();
-    const callerSignal = init?.signal ?? undefined;
+    const callerSignal =
+      init?.signal ??
+      (typeof Request !== 'undefined' && input instanceof Request ? input.signal : undefined);
+
+    const buildTimeoutError = () =>
+      new Error(
+        `Serverdan javob kutish vaqti tugadi (${Math.round(timeoutMs / 1000)}s timeout). Internet aloqasini tekshirib, qayta urinib ko‘ring.`,
+      );
 
     let timedOut = false;
+    let cleanedUp = false;
+    let rejectBodyAbort: ((reason: unknown) => void) | null = null;
+    const bodyAbortPromise = new Promise<never>((_resolve, reject) => {
+      rejectBodyAbort = reject;
+    });
+    // Prevent unhandled rejection when response succeeds normally before timeout
+    bodyAbortPromise.catch(() => {});
+
     const timer = setTimeout(() => {
       timedOut = true;
-      timeoutController.abort(
-        new DOMException(
-          `Serverdan javob kutish vaqti tugadi (${Math.round(timeoutMs / 1000)}s timeout). Internet aloqasini tekshirib, qayta urinib ko‘ring.`,
-          'TimeoutError',
-        ),
-      );
+      const timeoutReason = new DOMException(buildTimeoutError().message, 'TimeoutError');
+      timeoutController.abort(timeoutReason);
+      rejectBodyAbort?.(buildTimeoutError());
     }, timeoutMs);
+    (timer as unknown as { unref?: () => void })?.unref?.();
 
     const onCallerAbort = () => {
-      timeoutController.abort(callerSignal?.reason ?? new DOMException('Aborted', 'AbortError'));
+      const reason = callerSignal?.reason ?? new DOMException('Aborted', 'AbortError');
+      timeoutController.abort(reason);
+      rejectBodyAbort?.(reason);
+    };
+
+    const cleanup = () => {
+      if (cleanedUp) return;
+      cleanedUp = true;
+      clearTimeout(timer);
+      if (callerSignal) {
+        callerSignal.removeEventListener('abort', onCallerAbort);
+      }
     };
 
     if (callerSignal) {
       if (callerSignal.aborted) {
-        clearTimeout(timer);
+        cleanup();
         onCallerAbort();
       } else {
         callerSignal.addEventListener('abort', onCallerAbort, { once: true });
@@ -109,22 +133,34 @@ export function createTimeoutFetch(options?: {
     }
 
     try {
-      return await transport(input, {
+      const response = await transport(input, {
         ...init,
         signal: timeoutController.signal,
       });
+      if (!response.body) {
+        cleanup();
+        return response;
+      }
+      const bodyMethods = new Set(['text', 'json', 'arrayBuffer', 'blob', 'formData', 'bytes']);
+      return new Proxy(response, {
+        get(target, prop) {
+          const value = Reflect.get(target, prop, target);
+          if (typeof prop === 'string' && bodyMethods.has(prop) && typeof value === 'function') {
+            return (...args: unknown[]) =>
+              Promise.race([
+                (value as (...a: unknown[]) => Promise<unknown>).apply(target, args),
+                bodyAbortPromise,
+              ]).finally(cleanup);
+          }
+          return typeof value === 'function' ? value.bind(target) : value;
+        },
+      });
     } catch (err) {
+      cleanup();
       if (timedOut && !(err instanceof Error && err.message.includes('timeout'))) {
-        throw new Error(
-          `Serverdan javob kutish vaqti tugadi (${Math.round(timeoutMs / 1000)}s timeout). Internet aloqasini tekshirib, qayta urinib ko‘ring.`,
-        );
+        throw buildTimeoutError();
       }
       throw err;
-    } finally {
-      clearTimeout(timer);
-      if (callerSignal) {
-        callerSignal.removeEventListener('abort', onCallerAbort);
-      }
     }
   };
 }

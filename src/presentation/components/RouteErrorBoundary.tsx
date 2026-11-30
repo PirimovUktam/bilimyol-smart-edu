@@ -25,15 +25,12 @@ export class RouteErrorBoundary extends Component<RouteErrorBoundaryProps, Route
   }
 
   private handleGoHome = (): void => {
-    this.setState({ failed: false }, () => {
-      if (this.props.onGoHome) {
-        this.props.onGoHome();
-        return;
-      }
-      if (typeof window !== 'undefined') {
-        resetToHomeWithoutReload(window);
-      }
-    });
+    if (this.props.onGoHome) {
+      this.props.onGoHome();
+    } else if (typeof window !== 'undefined') {
+      resetToHomeWithoutReload(window);
+    }
+    this.setState({ failed: false });
   };
 
   render() {

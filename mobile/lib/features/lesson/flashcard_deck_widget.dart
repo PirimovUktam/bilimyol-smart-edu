@@ -188,6 +188,9 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget>
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
+    if (!TickerMode.valuesOf(context).enabled) {
+      _pauseAudioIfPlaying();
+    }
     final route = ModalRoute.of<void>(context);
     if (route != _subscribedRoute) {
       if (_subscribedRoute != null) {
