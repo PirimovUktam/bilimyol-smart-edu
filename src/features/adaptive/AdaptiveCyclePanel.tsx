@@ -26,7 +26,7 @@ import { Button } from '@/presentation/components/Button';
 
 const STEP_META: Record<
   AdaptiveStepKey,
-  { titleKey: MessageKey; descKey: MessageKey; accent: string; ring: string; badge: string }
+  { titleKey: MessageKey; descKey: MessageKey; ring: string; badge: string }
 > = {
   diagnostic: {
     titleKey: 'adaptive.stepDiagnostic',
