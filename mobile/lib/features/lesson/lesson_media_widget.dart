@@ -37,7 +37,16 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget>
   StreamSubscription<LessonAudioState>? _subscription;
   LessonAudioState _audioState = const LessonAudioState();
   ModalRoute<void>? _subscribedRoute;
+  bool _isRouteCovered = false;
   late bool _transcriptExpanded;
+
+  bool _canStartPlaybackNow() {
+    if (!mounted || _isRouteCovered || !TickerMode.valuesOf(context).enabled) {
+      return false;
+    }
+    final lifecycle = WidgetsBinding.instance.lifecycleState;
+    return lifecycle == null || lifecycle == AppLifecycleState.resumed;
+  }
 
   @override
   void initState() {
@@ -59,6 +68,7 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget>
         appRouteObserver.unsubscribe(this);
       }
       _subscribedRoute = route;
+      _isRouteCovered = route != null && !route.isCurrent;
       if (route != null) {
         appRouteObserver.subscribe(this, route);
       }
@@ -67,7 +77,7 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget>
 
   void _pauseIfPlaying() {
     final controller = _controller;
-    if (controller != null && controller.state.isPlaying) {
+    if (controller != null && controller.hasActivePlayback) {
       unawaited(controller.pause());
     }
   }
@@ -84,7 +94,13 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget>
 
   @override
   void didPushNext() {
+    _isRouteCovered = true;
     _pauseIfPlaying();
+  }
+
+  @override
+  void didPopNext() {
+    _isRouteCovered = false;
   }
 
   @override
@@ -195,14 +211,14 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget>
     if (controller == null) return;
     if (_audioState.isPlaying) {
       await controller.pause();
-    } else {
+    } else if (_canStartPlaybackNow()) {
       await controller.play();
     }
   }
 
   Future<void> _replay() async {
     final controller = _controller;
-    if (controller == null) return;
+    if (controller == null || !_canStartPlaybackNow()) return;
     await controller.replay();
   }
 

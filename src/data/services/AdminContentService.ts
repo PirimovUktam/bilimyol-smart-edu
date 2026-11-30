@@ -125,8 +125,15 @@ export class AdminContentService {
     await this.requireAdminSession();
     let data: Array<Record<string, unknown>>;
     try {
-      data = await fetchAllPostgrestPages<Record<string, unknown>>(() =>
-        supabase.from('courses').select('*').order('created_at', { ascending: false }) as never,
+      data = await fetchAllPostgrestPages<Record<string, unknown>>(
+        () =>
+          supabase
+            .from('courses')
+            .select('*')
+            .order('created_at', { ascending: false }) as never,
+        undefined,
+        undefined,
+        'id',
       );
     } catch {
       throw new Error('Fanlarni serverdan yuklab bo‘lmadi.');

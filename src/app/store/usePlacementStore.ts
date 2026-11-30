@@ -54,6 +54,7 @@ export const getTargetSkillsForCourse = (allQuestions: Question[]): string[] =>
 
 const QUESTIONS_PER_SKILL = 2;
 let placementRequestToken: object = {};
+let inFlightPlacementInit: { courseId: string; promise: Promise<void> } | null = null;
 
 async function sessionState(session: PlacementSession, isCurrent: () => boolean): Promise<Partial<PlacementState>> {
   const result = session.result;
@@ -162,6 +163,9 @@ export const usePlacementStore = create<PlacementState>((set, get) => ({
   _lastSubmittedAt: 0,
 
   initPlacement: async (courseId: string, restart = false) => {
+    if (!restart && inFlightPlacementInit?.courseId === courseId) {
+      return inFlightPlacementInit.promise;
+    }
     const existing = get();
     if (
       !restart &&
@@ -177,67 +181,79 @@ export const usePlacementStore = create<PlacementState>((set, get) => ({
 
     const requestToken = placementRequestToken = {};
     const isCurrent = () => placementRequestToken === requestToken;
-    set({
-      activeCourseId: courseId,
-      isLoading: true,
-      error: null,
-      currentQuestion: null,
-      assessmentResult: null,
-      sessionId: null,
-      canRetake: false,
-      hasFinished: false,
-      isSubmitting: false,
-    });
-
-    try {
-      if (supabaseLearnerRepository.supportsServerPlacementPersistence) {
-        const session = await supabaseLearnerRepository.advancePlacement(courseId, undefined, restart);
-        if (!isCurrent()) return;
-        const next = await sessionState(session, isCurrent);
-        if (isCurrent()) set({ ...next, activeCourseId: courseId });
-        return;
-      }
-      const allQuestions = await supabaseCourseRepository.getPlacementQuestions(courseId);
-      if (!isCurrent()) return;
-      const targetSkills = getTargetSkillsForCourse(allQuestions);
-      const totalQuestionsToAsk = getPlacementQuestionCount(allQuestions, targetSkills);
-      const firstQ = AdaptiveQuestionSelector.getNextQuestion(
-        allQuestions,
-        targetSkills,
-        [],
-        QUESTIONS_PER_SKILL
-      );
-      if (!isCurrent()) return;
-
+    const runInit = async () => {
       set({
         activeCourseId: courseId,
-        allQuestions,
-        currentQuestion: firstQ,
-        questionNumber: firstQ ? 1 : 0,
-        totalQuestionsToAsk,
-        history: [],
-        submissions: [],
-        assessmentResult: null,
-        isSubmitting: false,
-        isLoading: false,
-        error: firstQ ? null : 'Ushbu fan uchun diagnostika savollari topilmadi.',
-        hasFinished: false,
-        _questionStartedAt: firstQ ? Date.now() : 0,
-        _lastSubmittedAt: 0,
-      });
-    } catch (err) {
-      if (!isCurrent()) return;
-      set({
-        activeCourseId: courseId,
-        allQuestions: [],
+        isLoading: true,
+        error: null,
         currentQuestion: null,
-        questionNumber: 0,
-        totalQuestionsToAsk: 0,
-        isLoading: false,
-        isSubmitting: false,
+        assessmentResult: null,
+        sessionId: null,
+        canRetake: false,
         hasFinished: false,
-        error: err instanceof Error ? err.message : 'Diagnostika savollarini yuklashda xatolik yuz berdi.',
+        isSubmitting: false,
       });
+
+      try {
+        if (supabaseLearnerRepository.supportsServerPlacementPersistence) {
+          const session = await supabaseLearnerRepository.advancePlacement(courseId, undefined, restart);
+          if (!isCurrent()) return;
+          const next = await sessionState(session, isCurrent);
+          if (isCurrent()) set({ ...next, activeCourseId: courseId });
+          return;
+        }
+        const allQuestions = await supabaseCourseRepository.getPlacementQuestions(courseId);
+        if (!isCurrent()) return;
+        const targetSkills = getTargetSkillsForCourse(allQuestions);
+        const totalQuestionsToAsk = getPlacementQuestionCount(allQuestions, targetSkills);
+        const firstQ = AdaptiveQuestionSelector.getNextQuestion(
+          allQuestions,
+          targetSkills,
+          [],
+          QUESTIONS_PER_SKILL
+        );
+        if (!isCurrent()) return;
+
+        set({
+          activeCourseId: courseId,
+          allQuestions,
+          currentQuestion: firstQ,
+          questionNumber: firstQ ? 1 : 0,
+          totalQuestionsToAsk,
+          history: [],
+          submissions: [],
+          assessmentResult: null,
+          isSubmitting: false,
+          isLoading: false,
+          error: firstQ ? null : 'Ushbu fan uchun diagnostika savollari topilmadi.',
+          hasFinished: false,
+          _questionStartedAt: firstQ ? Date.now() : 0,
+          _lastSubmittedAt: 0,
+        });
+      } catch (err) {
+        if (!isCurrent()) return;
+        set({
+          activeCourseId: courseId,
+          allQuestions: [],
+          currentQuestion: null,
+          questionNumber: 0,
+          totalQuestionsToAsk: 0,
+          isLoading: false,
+          isSubmitting: false,
+          hasFinished: false,
+          error: err instanceof Error ? err.message : 'Diagnostika savollarini yuklashda xatolik yuz berdi.',
+        });
+      }
+    };
+
+    const trackedPromise = runInit();
+    inFlightPlacementInit = { courseId, promise: trackedPromise };
+    try {
+      await trackedPromise;
+    } finally {
+      if (inFlightPlacementInit?.promise === trackedPromise) {
+        inFlightPlacementInit = null;
+      }
     }
   },
 
@@ -395,6 +411,7 @@ export const usePlacementStore = create<PlacementState>((set, get) => ({
 
   resetPlacement: () => {
     placementRequestToken = {};
+    inFlightPlacementInit = null;
     set({
       activeCourseId: null,
       allQuestions: [],

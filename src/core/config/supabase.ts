@@ -146,19 +146,59 @@ export function createTimeoutFetch(options?: {
         return response;
       }
       const bodyMethods = new Set(['text', 'json', 'arrayBuffer', 'blob', 'formData', 'bytes']);
-      return new Proxy(response, {
-        get(target, prop) {
-          const value = Reflect.get(target, prop, target);
-          if (typeof prop === 'string' && bodyMethods.has(prop) && typeof value === 'function') {
-            return (...args: unknown[]) =>
-              Promise.race([
-                (value as (...a: unknown[]) => Promise<unknown>).apply(target, args),
-                bodyAbortPromise,
-              ]).finally(cleanup);
+      let activeBranches = 1;
+
+      const wrapResponse = (resp: Response): Response => {
+        let branchSettled = false;
+        const settleBranch = () => {
+          if (branchSettled) return;
+          branchSettled = true;
+          activeBranches -= 1;
+          if (activeBranches <= 0) {
+            cleanup();
           }
-          return typeof value === 'function' ? value.bind(target) : value;
-        },
-      });
+        };
+
+        return new Proxy(resp, {
+          get(target, prop) {
+            const value = Reflect.get(target, prop, target);
+            if (typeof prop === 'string' && bodyMethods.has(prop) && typeof value === 'function') {
+              return (...args: unknown[]) =>
+                Promise.race([
+                  (value as (...a: unknown[]) => Promise<unknown>).apply(target, args),
+                  bodyAbortPromise,
+                ]).finally(settleBranch);
+            }
+            if (prop === 'clone' && typeof value === 'function') {
+              return (...args: unknown[]) => {
+                const cloned = (value as (...a: unknown[]) => Response).apply(target, args);
+                if (!cloned?.body) {
+                  return cloned;
+                }
+                activeBranches += 1;
+                return wrapResponse(cloned);
+              };
+            }
+            if (prop === 'body' && value && typeof value === 'object') {
+              return new Proxy(value as ReadableStream<Uint8Array>, {
+                get(streamTarget, streamProp) {
+                  const streamVal = Reflect.get(streamTarget, streamProp, streamTarget);
+                  if (streamProp === 'cancel' && typeof streamVal === 'function') {
+                    return (...cancelArgs: unknown[]) =>
+                      Promise.resolve(
+                        (streamVal as (...a: unknown[]) => Promise<void>).apply(streamTarget, cancelArgs),
+                      ).finally(settleBranch);
+                  }
+                  return typeof streamVal === 'function' ? streamVal.bind(streamTarget) : streamVal;
+                },
+              });
+            }
+            return typeof value === 'function' ? value.bind(target) : value;
+          },
+        });
+      };
+
+      return wrapResponse(response);
     } catch (err) {
       cleanup();
       if (timedOut && !(err instanceof Error && err.message.includes('timeout'))) {

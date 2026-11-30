@@ -6,6 +6,7 @@ interface PostgrestPageResponse<T> {
 }
 
 interface RangeCapableQuery<T> extends PromiseLike<PostgrestPageResponse<T>> {
+  order?: (column: string, options?: { ascending?: boolean }) => RangeCapableQuery<T>;
   range?: (from: number, to: number) => PromiseLike<PostgrestPageResponse<T>>;
 }
 
@@ -18,6 +19,7 @@ export async function fetchAllPostgrestPages<T>(
   buildQuery: () => RangeCapableQuery<T>,
   pageSize: number = POSTGREST_PAGE_SIZE,
   maxPages: number = 100,
+  tieBreakerColumn?: string,
 ): Promise<T[]> {
   const safePageSize = Math.max(1, Math.min(pageSize, 900));
   const safeMaxPages = Math.max(1, maxPages);
@@ -25,7 +27,10 @@ export async function fetchAllPostgrestPages<T>(
   let offset = 0;
 
   for (let page = 0; page < safeMaxPages; page += 1) {
-    const query = buildQuery();
+    let query = buildQuery();
+    if (tieBreakerColumn && typeof query.order === 'function') {
+      query = query.order(tieBreakerColumn, { ascending: true });
+    }
     if (typeof query.range !== 'function') {
       const singlePass = await query;
       if (singlePass.error) throw singlePass.error;

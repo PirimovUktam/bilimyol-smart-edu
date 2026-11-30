@@ -4,6 +4,7 @@ import 'dart:io' show SocketException;
 
 import 'package:flutter/foundation.dart'
     show ValueListenable, ValueNotifier, visibleForTesting;
+import 'package:http/http.dart' as http show Client;
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../../domain/personalization/learning_runtime.dart';
@@ -93,6 +94,15 @@ class SupabaseConfig {
   static TimeoutHttpClient? _httpClient;
   @visibleForTesting
   static Future<bool> Function()? testEnsureInitializedHook;
+  @visibleForTesting
+  static ({
+    String url,
+    String anonKey,
+    LocalStorage? localStorage,
+    GotrueAsyncStorage? pkceAsyncStorage,
+    http.Client? httpClient,
+  })?
+  testRemoteInitOverride;
   static SecureAuthStorageCoordinator? _activeStorageCoordinator;
   static LocalStorageService? _recoveryStorage;
   static String? _recoveryUserId;
@@ -202,18 +212,22 @@ class SupabaseConfig {
       activeSessionHasStartedCourse.value = false;
     }
 
+    final initOverride = testRemoteInitOverride;
+    final effectiveUrl = initOverride?.url ?? supabaseUrl;
+    final effectiveAnonKey = initOverride?.anonKey ?? supabaseAnonKey;
+
     final hasValidCredentials =
-        isValidSupabaseUrl(supabaseUrl) &&
-        supabaseAnonKey.isNotEmpty &&
-        !supabaseUrl.contains('bilimyol-demo') &&
-        !supabaseAnonKey.contains('demo-anon-key') &&
-        !isServiceRoleKey(supabaseAnonKey);
+        isValidSupabaseUrl(effectiveUrl) &&
+        effectiveAnonKey.isNotEmpty &&
+        !effectiveUrl.contains('bilimyol-demo') &&
+        !effectiveAnonKey.contains('demo-anon-key') &&
+        !isServiceRoleKey(effectiveAnonKey);
     hasRemoteConfiguration = hasValidCredentials;
 
     if (!hasRemoteConfiguration) {
       isConfigured = false;
       _initializedClient = null;
-      if (isServiceRoleKey(supabaseAnonKey)) {
+      if (isServiceRoleKey(effectiveAnonKey)) {
         configurationError =
             'Privileged service_role key must never be bundled in the client.';
       } else if (isProductionEnv) {
@@ -227,22 +241,30 @@ class SupabaseConfig {
       return;
     }
 
+    var enteredSupabaseInit = false;
     try {
       final resolvedStorage = storage ?? await LocalStorageService.load();
-      final persistSessionKey = persistSessionKeyForUrl(supabaseUrl);
+      final persistSessionKey = persistSessionKeyForUrl(effectiveUrl);
       final coordinator = SecureAuthStorageCoordinator(
         persistSessionKey: persistSessionKey,
       );
       _activeStorageCoordinator = coordinator;
-      final httpClient = _httpClient ??= TimeoutHttpClient();
+      final httpClient =
+          initOverride?.httpClient ?? (_httpClient ??= TimeoutHttpClient());
+      enteredSupabaseInit = true;
       final supabaseInstance = await Supabase.initialize(
-        url: supabaseUrl,
-        publishableKey: supabaseAnonKey,
+        url: effectiveUrl,
+        publishableKey: effectiveAnonKey,
         httpClient: httpClient,
         authOptions: FlutterAuthClientOptions(
           authFlowType: AuthFlowType.pkce,
-          localStorage: SecureAuthLocalStorage(coordinator: coordinator),
-          pkceAsyncStorage: SecureGotrueAsyncStorage(coordinator: coordinator),
+          localStorage:
+              initOverride?.localStorage ??
+              SecureAuthLocalStorage(coordinator: coordinator),
+          pkceAsyncStorage:
+              initOverride?.pkceAsyncStorage ??
+              SecureGotrueAsyncStorage(coordinator: coordinator),
+          detectSessionInUri: initOverride == null,
           detectSessionInUriPredicate: isAllowedAuthRedirectUri,
         ),
       );
@@ -256,6 +278,14 @@ class SupabaseConfig {
       isConfigured = false;
       _initializedClient = null;
       configurationError = error.toString();
+      if (enteredSupabaseInit) {
+        try {
+          await Supabase.instance.dispose();
+        } catch (_) {
+          // Best-effort disposal of half-initialized Supabase singleton so a
+          // subsequent ensureInitialized() retry runs full auth initialization.
+        }
+      }
     }
   }
 
@@ -268,12 +298,15 @@ class SupabaseConfig {
     }
     if (_clientOverride != null) return true;
     if (isConfigured && _initializedClient != null) return true;
+    final initOverride = testRemoteInitOverride;
+    final effectiveUrl = initOverride?.url ?? supabaseUrl;
+    final effectiveAnonKey = initOverride?.anonKey ?? supabaseAnonKey;
     final canAttemptRemoteInit =
-        isValidSupabaseUrl(supabaseUrl) &&
-        supabaseAnonKey.isNotEmpty &&
-        !supabaseUrl.contains('bilimyol-demo') &&
-        !supabaseAnonKey.contains('demo-anon-key') &&
-        !isServiceRoleKey(supabaseAnonKey);
+        isValidSupabaseUrl(effectiveUrl) &&
+        effectiveAnonKey.isNotEmpty &&
+        !effectiveUrl.contains('bilimyol-demo') &&
+        !effectiveAnonKey.contains('demo-anon-key') &&
+        !isServiceRoleKey(effectiveAnonKey);
     if (!canAttemptRemoteInit) {
       return false;
     }
@@ -294,12 +327,12 @@ class SupabaseConfig {
     );
   }
 
-  /// Awaits [ensureInitialized] if remote configuration is available before
-  /// returning [requireClient].
+  /// Awaits [ensureInitialized] if [client] is not yet ready before returning
+  /// [requireClient].
   static Future<SupabaseClient> requireClientAsync({
     LocalStorageService? storage,
   }) async {
-    if (client == null && hasRemoteConfiguration) {
+    if (client == null) {
       await ensureInitialized(storage: storage);
     }
     return requireClient();

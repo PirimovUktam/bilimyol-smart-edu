@@ -161,7 +161,7 @@ class SupabaseCourseRepository implements ICourseRepository {
         if (courseId != null) {
           courses = courses.eq('id', courseId);
         }
-        return courses.order('created_at').range(from, to);
+        return courses.order('created_at').order('id').range(from, to);
       }),
       fetchAllPostgrestPages((from, to) {
         var lessons = client.from('learner_lessons').select('id, course_id');
@@ -208,6 +208,7 @@ class SupabaseCourseRepository implements ICourseRepository {
           )
           .eq('course_id', courseId)
           .order('order_index')
+          .order('id')
           .range(from, to),
     );
     return rows.map(_skill).toList(growable: false);

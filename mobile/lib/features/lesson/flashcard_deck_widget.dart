@@ -99,6 +99,16 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget>
   LessonAudioState _audioState = const LessonAudioState();
   String? _loadedAudioSource;
   ModalRoute<void>? _subscribedRoute;
+  bool _isRouteCovered = false;
+  int _playbackGuardEpoch = 0;
+
+  bool _canStartPlaybackNow() {
+    if (!mounted || _isRouteCovered || !TickerMode.valuesOf(context).enabled) {
+      return false;
+    }
+    final lifecycle = WidgetsBinding.instance.lifecycleState;
+    return lifecycle == null || lifecycle == AppLifecycleState.resumed;
+  }
 
   LessonAudioController? get _activeAudioController =>
       widget.audioController ?? _ownedAudioController;
@@ -197,6 +207,7 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget>
         appRouteObserver.unsubscribe(this);
       }
       _subscribedRoute = route;
+      _isRouteCovered = route != null && !route.isCurrent;
       if (route != null) {
         appRouteObserver.subscribe(this, route);
       }
@@ -204,8 +215,9 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget>
   }
 
   void _pauseAudioIfPlaying() {
+    _playbackGuardEpoch += 1;
     final controller = _activeAudioController;
-    if (controller != null && controller.state.isPlaying) {
+    if (controller != null && controller.hasActivePlayback) {
       unawaited(controller.pause());
     }
   }
@@ -222,7 +234,13 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget>
 
   @override
   void didPushNext() {
+    _isRouteCovered = true;
     _pauseAudioIfPlaying();
+  }
+
+  @override
+  void didPopNext() {
+    _isRouteCovered = false;
   }
 
   String _srsSignature(Map<String, FlashcardSrsRecord> srsMap) {
@@ -370,10 +388,15 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget>
 
   @override
   void dispose() {
+    _playbackGuardEpoch += 1;
     WidgetsBinding.instance.removeObserver(this);
     if (_subscribedRoute != null) {
       appRouteObserver.unsubscribe(this);
       _subscribedRoute = null;
+    }
+    final injected = widget.audioController;
+    if (injected != null && injected.hasActivePlayback) {
+      unawaited(injected.pause());
     }
     unawaited(_audioSub?.cancel());
     unawaited(_ownedAudioController?.dispose());
@@ -393,7 +416,10 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget>
   Future<void> _playCardAudio(LessonFlashcard card) async {
     final controller = _activeAudioController;
     final assetPath = LessonMedia.resolveAssetPath(card.audioSrc);
-    if (controller == null || assetPath == null) return;
+    if (controller == null || assetPath == null || !_canStartPlaybackNow()) {
+      return;
+    }
+    final startEpoch = _playbackGuardEpoch;
     if (_loadedAudioSource != assetPath ||
         _audioState.assetPath != assetPath ||
         _audioState.hasError) {
@@ -405,6 +431,8 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget>
       }
       await controller.loadAsset(assetPath);
       if (!mounted ||
+          startEpoch != _playbackGuardEpoch ||
+          !_canStartPlaybackNow() ||
           _activeAudioController != controller ||
           _queue.isEmpty ||
           _queue.first.id != card.id ||
@@ -416,6 +444,8 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget>
       }
     }
     if (!mounted ||
+        startEpoch != _playbackGuardEpoch ||
+        !_canStartPlaybackNow() ||
         _activeAudioController != controller ||
         _queue.isEmpty ||
         _queue.first.id != card.id ||

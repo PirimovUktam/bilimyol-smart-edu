@@ -701,6 +701,7 @@ class SupabaseLessonRepository implements ILessonRepository {
           .eq('course_id', courseId)
           .eq('is_active', true)
           .order('order_index')
+          .order('id')
           .range(from, to),
     );
     return rows

@@ -15,11 +15,13 @@ import 'package:bilimyol_mobile/core/storage/local_storage_service.dart';
 import 'package:bilimyol_mobile/core/theme/app_theme.dart';
 import 'package:bilimyol_mobile/core/widgets/bilimyol_bottom_nav.dart';
 import 'package:bilimyol_mobile/data/repositories/supabase_learner_repository.dart';
+import 'package:bilimyol_mobile/domain/entities/lesson.dart';
 import 'package:bilimyol_mobile/domain/entities/lesson_media.dart';
 import 'package:bilimyol_mobile/domain/entities/learning_path_node.dart';
 import 'package:bilimyol_mobile/domain/usecases/get_knowledge_map_use_case.dart';
 import 'package:bilimyol_mobile/domain/usecases/get_roadmap_use_case.dart';
 import 'package:bilimyol_mobile/features/knowledge_map/knowledge_map_screen.dart';
+import 'package:bilimyol_mobile/features/lesson/flashcard_deck_widget.dart';
 import 'package:bilimyol_mobile/features/lesson/interactive_lesson_screen.dart';
 import 'package:bilimyol_mobile/features/lesson/lesson_media_widget.dart';
 import 'package:bilimyol_mobile/features/placement/placement_test_screen.dart';
@@ -388,6 +390,52 @@ void main() {
       expect(attempts.single.id, 'att_rec_1');
       expect(attempts.single.selectedIndex, 1);
     });
+
+    test('disposes half-initialized Supabase.instance after failed Supabase.initialize so retry re-runs auth storage init', () async {
+      final storage = await LocalStorageService.load();
+      final flakyLocalStorage = _FlakyAuthLocalStorage(failFirstInit: true);
+      final memPkce = _InMemoryPkceStorage();
+      final noopHttpClient = MockClient(
+        (request) async => http.Response('{}', 200, request: request),
+      );
+      addTearDown(noopHttpClient.close);
+
+      SupabaseConfig.testEnsureInitializedHook = null;
+      await SupabaseConfig.bindClientForTesting(null);
+      SupabaseConfig.isConfigured = false;
+      SupabaseConfig.hasRemoteConfiguration = false;
+      SupabaseConfig.testRemoteInitOverride = (
+        url: 'https://retryprobe.supabase.co',
+        anonKey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYW5vbiJ9.sig',
+        localStorage: flakyLocalStorage,
+        pkceAsyncStorage: memPkce,
+        httpClient: noopHttpClient,
+      );
+      addTearDown(() async {
+        SupabaseConfig.testRemoteInitOverride = null;
+        await SupabaseConfig.bindClientForTesting(null);
+        SupabaseConfig.isConfigured = false;
+        SupabaseConfig.hasRemoteConfiguration = false;
+        try {
+          await Supabase.instance.dispose();
+        } catch (_) {}
+      });
+
+      // Attempt 1: cold-boot initialize fails inside supabaseAuth.initialize AFTER Supabase._init set isInitialized = true
+      await SupabaseConfig.initialize(storage: storage);
+      expect(SupabaseConfig.isConfigured, isFalse);
+      expect(SupabaseConfig.client, isNull);
+      expect(flakyLocalStorage.initCalls, 1);
+
+      // Reset hasRemoteConfiguration to false to also verify requireClientAsync initializes even before initialize() ran
+      SupabaseConfig.hasRemoteConfiguration = false;
+
+      // Attempt 2: requireClientAsync must dispose the half-initialized singleton and re-run supabaseAuth.initialize
+      final recovered = await SupabaseConfig.requireClientAsync(storage: storage);
+      expect(recovered, isNotNull);
+      expect(SupabaseConfig.isConfigured, isTrue);
+      expect(flakyLocalStorage.initCalls, 2);
+    });
   });
 
   group('FIX-P1-37: StatefulShellRoute tab preservation, PopScope guards & background audio pause', () {
@@ -735,6 +783,56 @@ void main() {
       expect(fakeController.pauseCalls, 2);
       expect(fakeController.state.isPlaying, isFalse);
     });
+
+    testWidgets('prevents FlashcardDeckWidget from starting playback in background when AppLifecycleState.paused fires during in-flight loadAsset', (tester) async {
+      final delayedController = _DelayedLoadAudioController();
+      addTearDown(delayedController.dispose);
+      const card = LessonFlashcard(
+        id: 'fc_bg_race_1',
+        front: 'Good morning',
+        backUz: 'Xayrli tong',
+        backRu: 'Доброе утро',
+        example: 'Good morning, teacher.',
+        audioSrc: '/lesson-media/english/a1-listening-lecture-time.wav',
+      );
+
+      await tester.pumpWidget(
+        ProviderScope(
+          child: MaterialApp(
+            theme: AppTheme.lightTheme,
+            home: Scaffold(
+              body: FlashcardDeckWidget(
+                courseId: 'course_eng_01',
+                flashcards: const [card],
+                audioController: delayedController,
+              ),
+            ),
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+
+      // Tap Play: starts async loadAsset, which has not resolved yet
+      await tester.tap(find.byIcon(Icons.volume_up_rounded));
+      await tester.pump();
+      expect(delayedController.loadPending, isTrue);
+      expect(delayedController.replayCalls, 0);
+
+      // App goes to background BEFORE loadAsset finishes
+      tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.paused);
+      await tester.pump();
+
+      // Now loadAsset finishes while app is still backgrounded
+      delayedController.completeLoad();
+      await tester.pump();
+
+      expect(delayedController.replayCalls, 0);
+      expect(delayedController.state.isPlaying, isFalse);
+
+      // Restore lifecycle state for subsequent tests
+      tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.resumed);
+      await tester.pump();
+    });
   });
 
   group('FIX-P1-42: PostgREST .range() pagination past max_rows = 1000 on Mobile', () {
@@ -747,9 +845,15 @@ void main() {
         (idx) => {'lesson_id': 'lesson_scale_${idx.toString().padLeft(4, '0')}'},
       );
       final rangeHeaders = <String>[];
+      final orderedTables = <String, List<String>>{};
 
       final client = await _buildAuthenticatedClient((request) async {
         final path = request.url.path;
+        final orderParam = request.url.queryParameters['order'];
+        if (orderParam != null && orderParam.isNotEmpty) {
+          final tableName = path.split('/').last;
+          (orderedTables[tableName] ??= <String>[]).add(orderParam);
+        }
         if (path.endsWith('/rest/v1/profiles')) {
           return http.Response(
             jsonEncode({
@@ -843,6 +947,10 @@ void main() {
 
       expect(rangeHeaders.length, greaterThanOrEqualTo(3));
       expect(profile.completedLessonIds.length, totalRows);
+      expect(orderedTables['learner_skill_scores'], isNotEmpty);
+      expect(orderedTables['lesson_progress'], isNotEmpty);
+      expect(orderedTables['reinforcement_attempts'], isNotEmpty);
+      expect(orderedTables['roadmap_nodes'], isNotEmpty);
     });
 
     test('TimeoutHttpClient resolves 15s REST / 25s AI function deadlines and aborts stalled requests', () async {
@@ -1127,5 +1235,94 @@ class _CountingRoadmapUseCase extends GetRoadmapUseCase {
     onExecute(courseId);
     await Future<void>.delayed(const Duration(milliseconds: 20));
     return super.execute(courseId);
+  }
+}
+
+class _DelayedLoadAudioController extends _FakeLessonAudioController {
+  Completer<void>? _loadCompleter;
+  int replayCalls = 0;
+
+  bool get loadPending => _loadCompleter != null && !_loadCompleter!.isCompleted;
+
+  void completeLoad() {
+    if (_loadCompleter != null && !_loadCompleter!.isCompleted) {
+      _loadCompleter!.complete();
+    }
+  }
+
+  @override
+  Future<void> loadAsset(String assetPath, {Duration? fallbackDuration}) async {
+    _emit(
+      LessonAudioState(
+        status: LessonAudioStatus.loading,
+        assetPath: assetPath,
+        duration: fallbackDuration ?? const Duration(seconds: 4),
+      ),
+    );
+    final completer = Completer<void>();
+    _loadCompleter = completer;
+    await completer.future;
+    _emit(
+      LessonAudioState(
+        status: LessonAudioStatus.ready,
+        assetPath: assetPath,
+        duration: fallbackDuration ?? const Duration(seconds: 4),
+      ),
+    );
+  }
+
+  @override
+  Future<void> replay() async {
+    replayCalls += 1;
+    await super.replay();
+  }
+}
+
+class _FlakyAuthLocalStorage extends LocalStorage {
+  bool failFirstInit;
+  int initCalls = 0;
+  String? _token;
+
+  _FlakyAuthLocalStorage({required this.failFirstInit});
+
+  @override
+  Future<void> initialize() async {
+    initCalls += 1;
+    if (failFirstInit && initCalls == 1) {
+      throw StateError('Transient Android Keystore lock during cold boot');
+    }
+  }
+
+  @override
+  Future<String?> accessToken() async => _token;
+
+  @override
+  Future<bool> hasAccessToken() async => _token != null;
+
+  @override
+  Future<void> persistSession(String persistSessionString) async {
+    _token = persistSessionString;
+  }
+
+  @override
+  Future<void> removePersistedSession() async {
+    _token = null;
+  }
+}
+
+class _InMemoryPkceStorage extends GotrueAsyncStorage {
+  final Map<String, String> _map = <String, String>{};
+
+  @override
+  Future<String?> getItem({required String key}) async => _map[key];
+
+  @override
+  Future<void> removeItem({required String key}) async {
+    _map.remove(key);
+  }
+
+  @override
+  Future<void> setItem({required String key, required String value}) async {
+    _map[key] = value;
   }
 }

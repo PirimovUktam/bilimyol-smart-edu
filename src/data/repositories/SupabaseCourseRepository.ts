@@ -82,8 +82,11 @@ export class SupabaseCourseRepository implements ICourseRepository {
     try {
       await this.requireAuthenticatedUser();
       const [coursesData, lessonsData] = await Promise.all([
-        fetchAllPostgrestPages<Record<string, unknown>>(() =>
-          supabase.from('courses').select('*').eq('is_active', true).order('title') as never,
+        fetchAllPostgrestPages<Record<string, unknown>>(
+          () => supabase.from('courses').select('*').eq('is_active', true).order('title') as never,
+          undefined,
+          undefined,
+          'id',
         ),
         fetchAllPostgrestPages<{ id: string; course_id: string }>(() =>
           supabase.from('learner_lessons').select('id, course_id').order('id') as never,
@@ -152,12 +155,16 @@ export class SupabaseCourseRepository implements ICourseRepository {
 
     try {
       await this.requireAuthenticatedUser();
-      const data = await fetchAllPostgrestPages<Database['public']['Tables']['skills']['Row']>(() =>
-        supabase
-          .from('skills')
-          .select('*')
-          .eq('course_id', courseId)
-          .order('order_index', { ascending: true }) as never,
+      const data = await fetchAllPostgrestPages<Database['public']['Tables']['skills']['Row']>(
+        () =>
+          supabase
+            .from('skills')
+            .select('*')
+            .eq('course_id', courseId)
+            .order('order_index', { ascending: true }) as never,
+        undefined,
+        undefined,
+        'id',
       );
 
       return data.map((s) => ({

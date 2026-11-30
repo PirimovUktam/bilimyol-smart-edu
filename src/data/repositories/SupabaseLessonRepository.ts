@@ -461,13 +461,17 @@ export class SupabaseLessonRepository implements ILessonRepository {
           },
         }));
       }
-      const data = await fetchAllPostgrestPages<Record<string, unknown>>(() =>
-        supabase
-          .from('roadmap_nodes')
-          .select('*')
-          .eq('course_id', courseId)
-          .eq('is_active', true)
-          .order('order_index', { ascending: true }) as never,
+      const data = await fetchAllPostgrestPages<Record<string, unknown>>(
+        () =>
+          supabase
+            .from('roadmap_nodes')
+            .select('*')
+            .eq('course_id', courseId)
+            .eq('is_active', true)
+            .order('order_index', { ascending: true }) as never,
+        undefined,
+        undefined,
+        'id',
       );
       if (!data.length) return [];
 

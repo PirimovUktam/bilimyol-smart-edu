@@ -125,6 +125,16 @@ abstract class LessonAudioController {
   Future<void> dispose();
 }
 
+extension LessonAudioControllerPlaybackState on LessonAudioController {
+  bool get hasActivePlayback {
+    final self = this;
+    if (self is JustAudioLessonController) {
+      return self.isActivelyPlayingOrBuffering;
+    }
+    return state.isPlaying;
+  }
+}
+
 class JustAudioLessonController implements LessonAudioController {
   final AudioPlayer _player;
   final StreamController<LessonAudioState> _stateController =
@@ -192,6 +202,9 @@ class JustAudioLessonController implements LessonAudioController {
 
   @override
   LessonAudioState get state => _state;
+
+  bool get isActivelyPlayingOrBuffering =>
+      _state.isPlaying || (!_disposed && _player.playing);
 
   @override
   Stream<LessonAudioState> get stateStream => _stateController.stream;

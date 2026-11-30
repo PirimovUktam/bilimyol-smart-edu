@@ -316,17 +316,27 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
           attempt_count?: number | null;
           confidence?: number | string | null;
         }>(() =>
-          supabase.from('learner_skill_scores').select('*').eq('user_id', user.id) as never,
+          supabase
+            .from('learner_skill_scores')
+            .select('*')
+            .eq('user_id', user.id)
+            .order('id', { ascending: true }) as never,
         ),
         fetchAllPostgrestPages<{ lesson_id: string; status: string }>(() =>
-          supabase.from('lesson_progress').select('lesson_id, status').eq('user_id', user.id).eq('status', 'completed') as never,
+          supabase
+            .from('lesson_progress')
+            .select('lesson_id, status')
+            .eq('user_id', user.id)
+            .eq('status', 'completed')
+            .order('lesson_id', { ascending: true }) as never,
         ),
         fetchAllPostgrestPages<{ reinforcement_node_id: string; is_correct: boolean }>(() =>
           supabase
             .from('reinforcement_attempts')
             .select('reinforcement_node_id, is_correct')
             .eq('user_id', user.id)
-            .eq('is_correct', true) as never,
+            .eq('is_correct', true)
+            .order('id', { ascending: true }) as never,
         ),
       ]);
       for (const response of [learner, gamification]) {
@@ -346,7 +356,8 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
                 .from('roadmap_nodes')
                 .select('id, target_lesson_id')
                 .in('target_lesson_id', chunk)
-                .eq('is_active', true) as never,
+                .eq('is_active', true)
+                .order('id', { ascending: true }) as never,
             ),
         );
         completedNodeIds = [

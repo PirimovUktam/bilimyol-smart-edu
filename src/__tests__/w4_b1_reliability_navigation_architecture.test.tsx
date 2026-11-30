@@ -514,6 +514,130 @@ describe('W4-B1 Canonical Regression Suite (FIX-P1-36, FIX-P1-37, FIX-P1-42, FIX
       expect(clearTimeoutSpy).toHaveBeenCalledTimes(1);
     });
 
+    it('enforces the transport deadline on response.clone().json() (GeminiAITutorService error path) and cleans up on response.body.cancel()', async () => {
+      vi.useFakeTimers();
+      const timeoutFetch = supabaseModule.createTimeoutFetch({
+        defaultTimeoutMs: 15_000,
+        aiFunctionTimeoutMs: 25_000,
+        baseFetch: vi.fn(async () => {
+          // Simulates a stalled error-body stream that ignores AbortSignal
+          const stalledStream = new ReadableStream<Uint8Array>({
+            start() {
+              // Never enqueues EOF and ignores signal
+            },
+          });
+          return new Response(stalledStream, {
+            status: 429,
+            headers: { 'content-type': 'application/json' },
+          });
+        }) as typeof fetch,
+      });
+
+      const errorResponse = await timeoutFetch('https://proj.supabase.co/functions/v1/yolchi-tutor');
+      expect(errorResponse.status).toBe(429);
+
+      let cloneRejection: unknown = null;
+      const cloneJsonPromise = errorResponse
+        .clone()
+        .json()
+        .catch((err: unknown) => {
+          cloneRejection = err;
+        });
+
+      await vi.advanceTimersByTimeAsync(25_100);
+      await cloneJsonPromise;
+
+      expect(cloneRejection).toBeInstanceOf(Error);
+      expect((cloneRejection as Error).message).toContain('25s timeout');
+
+      // Also verify response.body.cancel() on an uncloned response detaches callerSignal immediately
+      const callerController = new AbortController();
+      const removeListenerSpy = vi.spyOn(callerController.signal, 'removeEventListener');
+      const cancelableFetch = supabaseModule.createTimeoutFetch({
+        defaultTimeoutMs: 15_000,
+        baseFetch: vi.fn(async () => {
+          return new Response(new ReadableStream<Uint8Array>({ start() {} }), {
+            status: 200,
+            headers: { 'content-type': 'application/json' },
+          });
+        }) as typeof fetch,
+      });
+      const cancelRes = await cancelableFetch('https://proj.supabase.co/rest/v1/profiles', {
+        signal: callerController.signal,
+      });
+      await cancelRes.body?.cancel();
+      expect(removeListenerSpy).toHaveBeenCalledTimes(1);
+    });
+
+    it('orders paginated getProfile() tables deterministically before .range() and deduplicates concurrent usePlacementStore.initPlacement calls', async () => {
+      setDemoRuntimeActive(false);
+      vi.spyOn(supabaseModule, 'isSupabaseConfigured', 'get').mockReturnValue(true);
+      const userId = '00000000-0000-4000-8000-000000000089';
+      vi.spyOn(supabaseModule.supabase.auth, 'getUser').mockResolvedValue({
+        data: { user: { id: userId, email: 'order@test.uz', user_metadata: { first_name: 'Ali' } } as never },
+        error: null,
+      });
+
+      const orderedTables = new Map<string, string[]>();
+      vi.spyOn(supabaseModule.supabase, 'from').mockImplementation(((table: string) => {
+        const singleRow =
+          table === 'profiles'
+            ? { id: userId, first_name: 'Ali', last_name: '', display_name: 'Ali', email: 'order@test.uz' }
+            : table === 'learner_profiles'
+              ? { user_id: userId, selected_course_id: 'course_math_01', daily_minutes: 15, goal: 'mastery' }
+              : table === 'gamification_profiles'
+                ? { user_id: userId, xp: 50, streak_days: 2, last_activity_date: '2026-11-30' }
+                : null;
+        const rows = table === 'lesson_progress' ? [{ lesson_id: 'lesson_math_starter', status: 'completed' }] : [];
+        const builder = {
+          select: () => builder,
+          eq: () => builder,
+          in: () => builder,
+          order: (col: string) => {
+            const cols = orderedTables.get(table) ?? [];
+            cols.push(col);
+            orderedTables.set(table, cols);
+            return builder;
+          },
+          range: () => Promise.resolve({ data: rows, error: null }),
+          maybeSingle: () => Promise.resolve({ data: singleRow, error: null }),
+          single: () => Promise.resolve({ data: singleRow, error: null }),
+          then: (onFulfilled: (val: unknown) => unknown) =>
+            Promise.resolve({ data: rows, error: null }).then(onFulfilled),
+        };
+        return builder as never;
+      }) as never);
+
+      const repo = new SupabaseLearnerRepository();
+      await repo.getProfile();
+
+      expect(orderedTables.get('learner_skill_scores')?.length).toBeGreaterThanOrEqual(1);
+      expect(orderedTables.get('lesson_progress')?.length).toBeGreaterThanOrEqual(1);
+      expect(orderedTables.get('reinforcement_attempts')?.length).toBeGreaterThanOrEqual(1);
+      expect(orderedTables.get('roadmap_nodes')?.length).toBeGreaterThanOrEqual(1);
+
+      // Deduplicate concurrent non-restart initPlacement calls (e.g. React StrictMode double-mount)
+      setDemoRuntimeActive(true);
+      usePlacementStore.getState().resetPlacement();
+      let getQuestionsCalls = 0;
+      const origGetQuestions = SupabaseCourseRepository.prototype.getPlacementQuestions;
+      vi.spyOn(SupabaseCourseRepository.prototype, 'getPlacementQuestions').mockImplementation(async function (
+        this: SupabaseCourseRepository,
+        courseId: string,
+      ) {
+        getQuestionsCalls += 1;
+        await new Promise((r) => setTimeout(r, 15));
+        return origGetQuestions.call(this, courseId);
+      });
+
+      await Promise.all([
+        usePlacementStore.getState().initPlacement('course_math_01'),
+        usePlacementStore.getState().initPlacement('course_math_01'),
+      ]);
+      expect(getQuestionsCalls).toBe(1);
+      expect(usePlacementStore.getState().currentQuestion?.courseId).toBe('course_math_01');
+    });
+
     it('paginates SupabaseCourseRepository.getPlacementQuestions() across >1,000 rows without truncation', async () => {
       setDemoRuntimeActive(false);
       vi.spyOn(supabaseModule, 'isSupabaseConfigured', 'get').mockReturnValue(true);

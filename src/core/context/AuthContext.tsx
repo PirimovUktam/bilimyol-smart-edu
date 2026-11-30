@@ -6,6 +6,7 @@ import { ACTIVE_COURSE_STORAGE_KEY, resetAllSessionStores } from '@/core/runtime
 import { isDemoRuntimeActive, setDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import { clearTutorHistory } from '@/core/runtime/tutorHistory';
 import { authError } from '@/core/utils/authErrors';
+import { isPlainRecord } from '@/core/utils/typeGuards';
 
 export interface UserProfile {
   id: string;
@@ -84,7 +85,7 @@ function decodeJwtPayload(token: string | undefined | null): Record<string, unkn
       ? globalThis.atob(padded)
       : Buffer.from(padded, 'base64').toString('utf8');
     const parsed = JSON.parse(json) as unknown;
-    return parsed && typeof parsed === 'object' ? (parsed as Record<string, unknown>) : null;
+    return isPlainRecord(parsed) ? parsed : null;
   } catch {
     return null;
   }
@@ -119,7 +120,7 @@ function parseClearedToken(clearedToken?: ClearedRecoveryToken): ClearedRecovery
     if (trimmed.startsWith('{')) {
       try {
         const parsed = JSON.parse(trimmed) as unknown;
-        if (parsed && typeof parsed === 'object') return parsed as ClearedRecoveryClaim;
+        if (isPlainRecord(parsed)) return parsed as ClearedRecoveryClaim;
       } catch { /* Treat as raw access token when not JSON. */ }
     }
     return { accessToken: trimmed };

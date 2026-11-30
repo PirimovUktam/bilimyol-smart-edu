@@ -252,6 +252,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
             .from('learner_skill_scores')
             .select()
             .eq('user_id', user.id)
+            .order('id')
             .range(from, to),
       );
       final progressFuture = fetchAllPostgrestPages(
@@ -260,6 +261,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
             .select('lesson_id')
             .eq('user_id', user.id)
             .eq('status', 'completed')
+            .order('lesson_id')
             .range(from, to),
       );
       final reinfFuture = fetchAllPostgrestPages(
@@ -268,6 +270,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
             .select('reinforcement_node_id')
             .eq('user_id', user.id)
             .eq('is_correct', true)
+            .order('id')
             .range(from, to),
       );
 
@@ -331,6 +334,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
                 .select('id, target_lesson_id')
                 .inFilter('target_lesson_id', chunk)
                 .eq('is_active', true)
+                .order('id')
                 .range(from, to),
           ),
         );
