@@ -11,12 +11,15 @@ import {
   DailyActivitySummary,
 } from '../../domain/repositories/ILearnerRepository';
 import { FlashcardSrsEntry, LearnerProfile } from '../../domain/entities/LearnerProfile';
+import { readApprovedLessonMedia } from '@/domain/entities/LessonMedia';
 import type { CefrLevelId } from '../../domain/entities/Question';
 import { computeNextFlashcardSrs } from '@/domain/personalization/FlashcardSrsEngine';
 import { SkillScoringEngine } from '@/domain/personalization/SkillScoringEngine';
 import type { PlacementSession } from '@/domain/entities/Assessment';
 import { learningDate } from '@/core/utils/learningDate';
 import { generateAttemptUuid } from '@/core/utils/attemptUuid';
+import { fetchAllPostgrestPages, fetchInChunks } from '@/core/utils/postgrestPagination';
+import { isPlainRecord } from '@/core/utils/typeGuards';
 import { SkillScore } from '../../domain/entities/SkillScore';
 import type { InMemoryLearnerRepository } from './InMemoryLearnerRepository';
 import { supabaseLessonRepository } from './SupabaseLessonRepository';
@@ -58,8 +61,65 @@ function readLocalPlacementMeta(userId: string): LocalPlacementMeta {
   try {
     const raw = window.localStorage.getItem(`${LOCAL_PLACEMENT_STORAGE_PREFIX}${userId}`);
     if (!raw) return {};
-    const parsed = JSON.parse(raw) as unknown;
-    return parsed && typeof parsed === 'object' ? (parsed as LocalPlacementMeta) : {};
+    const parsed: unknown = JSON.parse(raw);
+    if (!isPlainRecord(parsed)) return {};
+
+    const placementScoreByCourse: Record<string, number> = {};
+    if (isPlainRecord(parsed.placementScoreByCourse)) {
+      for (const [cid, val] of Object.entries(parsed.placementScoreByCourse)) {
+        if (typeof val === 'number' && Number.isFinite(val)) {
+          placementScoreByCourse[cid] = SkillScoringEngine.clampScore(val);
+        }
+      }
+    }
+
+    const placementCefrByCourse: Record<string, CefrLevelId> = {};
+    if (isPlainRecord(parsed.placementCefrByCourse)) {
+      for (const [cid, val] of Object.entries(parsed.placementCefrByCourse)) {
+        if (typeof val === 'string' && val.trim()) {
+          placementCefrByCourse[cid] = val.trim() as CefrLevelId;
+        }
+      }
+    }
+
+    const placementSkillScoresByCourse: Record<string, Record<string, SkillScore>> = {};
+    if (isPlainRecord(parsed.placementSkillScoresByCourse)) {
+      for (const [cid, rawCourseMap] of Object.entries(parsed.placementSkillScoresByCourse)) {
+        if (!isPlainRecord(rawCourseMap)) continue;
+        const courseMap: Record<string, SkillScore> = {};
+        for (const [sid, rawScore] of Object.entries(rawCourseMap)) {
+          if (!isPlainRecord(rawScore) || typeof rawScore.score !== 'number') continue;
+          const clamped = SkillScoringEngine.clampScore(rawScore.score);
+          courseMap[sid] = {
+            skillId: typeof rawScore.skillId === 'string' ? rawScore.skillId : sid,
+            courseId: typeof rawScore.courseId === 'string' ? rawScore.courseId : cid,
+            score: clamped,
+            lastUpdated: typeof rawScore.lastUpdated === 'number' ? rawScore.lastUpdated : 0,
+            masteryLevel:
+              rawScore.masteryLevel === 'mastered' ||
+              rawScore.masteryLevel === 'proficient' ||
+              rawScore.masteryLevel === 'developing' ||
+              rawScore.masteryLevel === 'needs_remediation'
+                ? rawScore.masteryLevel
+                : SkillScoringEngine.getMasteryLevel(clamped),
+            isWeakestFocus: Boolean(rawScore.isWeakestFocus),
+            ...(typeof rawScore.attemptCount === 'number' ? { attemptCount: rawScore.attemptCount } : {}),
+            ...(rawScore.confidence === 'low' || rawScore.confidence === 'medium' || rawScore.confidence === 'high'
+              ? { confidence: rawScore.confidence }
+              : {}),
+          };
+        }
+        if (Object.keys(courseMap).length > 0) {
+          placementSkillScoresByCourse[cid] = courseMap;
+        }
+      }
+    }
+
+    return {
+      ...(Object.keys(placementScoreByCourse).length > 0 ? { placementScoreByCourse } : {}),
+      ...(Object.keys(placementCefrByCourse).length > 0 ? { placementCefrByCourse } : {}),
+      ...(Object.keys(placementSkillScoresByCourse).length > 0 ? { placementSkillScoresByCourse } : {}),
+    };
   } catch {
     return {};
   }
@@ -77,8 +137,56 @@ function readLocalFlashcardSrs(userId: string): Record<string, Record<string, Fl
   try {
     const raw = window.localStorage.getItem(`${LOCAL_SRS_STORAGE_PREFIX}${userId}`);
     if (!raw) return {};
-    const parsed = JSON.parse(raw) as unknown;
-    return parsed && typeof parsed === 'object' ? (parsed as Record<string, Record<string, FlashcardSrsEntry>>) : {};
+    const parsed: unknown = JSON.parse(raw);
+    if (!isPlainRecord(parsed)) return {};
+
+    const sanitized: Record<string, Record<string, FlashcardSrsEntry>> = {};
+    for (const [courseId, rawDeck] of Object.entries(parsed)) {
+      if (!isPlainRecord(rawDeck)) continue;
+      const deck: Record<string, FlashcardSrsEntry> = {};
+      for (const [cardKey, rawCard] of Object.entries(rawDeck)) {
+        if (!isPlainRecord(rawCard)) continue;
+        const cardId = typeof rawCard.cardId === 'string' && rawCard.cardId.trim() ? rawCard.cardId : cardKey;
+        const status: FlashcardSrsEntry['status'] =
+          rawCard.status === 'remembered' ? 'remembered' : 'need_practice';
+        const intervalDays =
+          typeof rawCard.intervalDays === 'number' && Number.isFinite(rawCard.intervalDays)
+            ? Math.max(0, Math.trunc(rawCard.intervalDays))
+            : status === 'remembered'
+              ? 1
+              : 0;
+        const bucket: FlashcardSrsEntry['bucket'] =
+          rawCard.bucket === 'need_practice' ||
+          rawCard.bucket === 'learning' ||
+          rawCard.bucket === 'review' ||
+          rawCard.bucket === 'mastered'
+            ? rawCard.bucket
+            : status === 'need_practice'
+              ? 'need_practice'
+              : intervalDays >= 7
+                ? 'mastered'
+                : intervalDays >= 3
+                  ? 'review'
+                  : 'learning';
+        const nextReviewAt = typeof rawCard.nextReviewAt === 'string' ? rawCard.nextReviewAt : '';
+        const lastReviewedAt = typeof rawCard.lastReviewedAt === 'string' ? rawCard.lastReviewedAt : '';
+        const reviewCount =
+          typeof rawCard.reviewCount === 'number' && Number.isFinite(rawCard.reviewCount)
+            ? Math.max(0, Math.trunc(rawCard.reviewCount))
+            : 0;
+        deck[cardKey] = {
+          cardId,
+          status,
+          bucket,
+          reviewCount,
+          intervalDays,
+          lastReviewedAt,
+          nextReviewAt,
+        };
+      }
+      sanitized[courseId] = deck;
+    }
+    return sanitized;
   } catch {
     return {};
   }
@@ -195,32 +303,52 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
         userProfileData = provisioned;
       }
 
-      const [learner, gamification, scores, progress, reinforcement] = await Promise.all([
+      const [learner, gamification, scoreRows, progressRows, reinfRows] = await Promise.all([
         supabase.from('learner_profiles').select('*').eq('user_id', user.id).maybeSingle(),
         supabase.from('gamification_profiles').select('*').eq('user_id', user.id).maybeSingle(),
-        supabase.from('learner_skill_scores').select('*').eq('user_id', user.id),
-        supabase.from('lesson_progress').select('lesson_id, status').eq('user_id', user.id).eq('status', 'completed'),
-        supabase.from('reinforcement_attempts').select('reinforcement_node_id, is_correct')
-          .eq('user_id', user.id).eq('is_correct', true),
+        fetchAllPostgrestPages<{
+          course_id: string;
+          skill_id: string;
+          score: number;
+          last_updated: string;
+          mastery_level: SkillScore['masteryLevel'];
+          is_weakest_focus: boolean;
+          attempt_count?: number | null;
+          confidence?: number | string | null;
+        }>(() =>
+          supabase.from('learner_skill_scores').select('*').eq('user_id', user.id) as never,
+        ),
+        fetchAllPostgrestPages<{ lesson_id: string; status: string }>(() =>
+          supabase.from('lesson_progress').select('lesson_id, status').eq('user_id', user.id).eq('status', 'completed') as never,
+        ),
+        fetchAllPostgrestPages<{ reinforcement_node_id: string; is_correct: boolean }>(() =>
+          supabase
+            .from('reinforcement_attempts')
+            .select('reinforcement_node_id, is_correct')
+            .eq('user_id', user.id)
+            .eq('is_correct', true) as never,
+        ),
       ]);
-      for (const response of [learner, gamification, scores, progress, reinforcement]) {
+      for (const response of [learner, gamification]) {
         if (response.error) throw response.error;
       }
       const learnerData = learner.data;
       const gamifyData = gamification.data;
-      const scoreRows = scores.data;
-      const progressRows = progress.data;
-      const reinfRows = reinforcement.data;
 
       const completedLessonIds = (progressRows || []).map((row) => row.lesson_id);
       let completedNodeIds = [...completedLessonIds];
       if (completedLessonIds.length > 0) {
-        const { data: nodeRows, error: nodeError } = await supabase
-          .from('roadmap_nodes')
-          .select('id, target_lesson_id')
-          .in('target_lesson_id', completedLessonIds)
-          .eq('is_active', true);
-        if (nodeError) throw nodeError;
+        const nodeRows = await fetchInChunks<string, { id: string; target_lesson_id: string | null }>(
+          completedLessonIds,
+          (chunk) =>
+            fetchAllPostgrestPages<{ id: string; target_lesson_id: string | null }>(() =>
+              supabase
+                .from('roadmap_nodes')
+                .select('id, target_lesson_id')
+                .in('target_lesson_id', chunk)
+                .eq('is_active', true) as never,
+            ),
+        );
         completedNodeIds = [
           ...new Set([
             ...completedNodeIds,
@@ -322,6 +450,33 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
         });
       }
 
+      const normalizeLevel = (val: unknown): LearnerProfile['initialLevel'] =>
+        val === 'beginner' || val === 'intermediate' || val === 'advanced' ? val : 'intermediate';
+      const normalizedCourseLevels: Record<string, LearnerProfile['initialLevel']> = {};
+      if (isPlainRecord(learnerData?.course_levels)) {
+        for (const [cid, rawLvl] of Object.entries(learnerData.course_levels)) {
+          if (rawLvl === 'beginner' || rawLvl === 'intermediate' || rawLvl === 'advanced') {
+            normalizedCourseLevels[cid] = rawLvl;
+          }
+        }
+      }
+      const normalizedGoal: LearnerProfile['goal'] =
+        learnerData?.goal === 'exam_prep' ||
+        learnerData?.goal === 'school_support' ||
+        learnerData?.goal === 'skill_upgrade' ||
+        learnerData?.goal === 'olympiad' ||
+        learnerData?.goal === 'mastery'
+          ? (learnerData.goal as LearnerProfile['goal'])
+          : 'mastery';
+      const normalizedDailyMinutes: LearnerProfile['dailyMinutes'] =
+        learnerData?.daily_minutes === 5 ||
+        learnerData?.daily_minutes === 10 ||
+        learnerData?.daily_minutes === 15 ||
+        learnerData?.daily_minutes === 20 ||
+        learnerData?.daily_minutes === 30
+          ? (learnerData.daily_minutes as LearnerProfile['dailyMinutes'])
+          : 15;
+
       return {
         id: user.id,
         name: firstName,
@@ -330,10 +485,10 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
         email: user.email || userProfileData?.email || '',
         avatarUrl: userProfileData?.avatar_url || '',
         selectedCourseId: learnerData?.selected_course_id || '',
-        goal: learnerData?.goal || 'mastery',
-        dailyMinutes: learnerData?.daily_minutes || 15,
-        initialLevel: learnerData?.initial_level || 'intermediate',
-        courseLevels: learnerData?.course_levels ?? {},
+        goal: normalizedGoal,
+        dailyMinutes: normalizedDailyMinutes,
+        initialLevel: normalizeLevel(learnerData?.initial_level),
+        courseLevels: normalizedCourseLevels,
         xp: gamifyData?.xp || 0,
         streakDays: gamifyData?.streak_days ?? 0,
         lastActiveDate: gamifyData?.last_activity_date ?? '',
@@ -481,84 +636,110 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
 
   async advancePlacement(courseId: string, answer?: { sessionId: string; questionId: string; selectedIndex: number },
     restart = false): Promise<PlacementSession> {
-    const { data, error } = await supabase.rpc('advance_placement', {
+    const { data: rawData, error } = await supabase.rpc('advance_placement', {
       p_course_id: courseId,
       ...(answer && { p_session_id: answer.sessionId, p_question_id: answer.questionId, p_selected_index: answer.selectedIndex }),
       ...(restart && { p_restart: true }),
     });
-    if (error || !data?.session_id || (!data.question && !data.result)) {
+    const data = isPlainRecord(rawData) ? rawData : null;
+    const rawQuestion = data && isPlainRecord(data.question) ? data.question : null;
+    const rawResult = data && isPlainRecord(data.result) ? data.result : null;
+    if (error || !data || typeof data.session_id !== 'string' || !data.session_id || (!rawQuestion && !rawResult)) {
       throw new Error(error?.code === '22023' || error?.code === '42501'
         ? error.message : 'Diagnostika bilan bog‘lanib bo‘lmadi. Qayta urinib ko‘ring.');
     }
-    const q = data.question;
-    const review = data.result?.answers.map((a: {
-      question_id: string; selected_index: number; is_correct: boolean; time_spent_seconds: number;
-      question_text: string; question_text_ru?: string; selected_option: string; selected_option_ru?: string;
-      correct_option: string; correct_option_ru?: string;
-      explanation: string; explanation_ru?: string;
-    }) => ({
-      questionId: a.question_id, selectedIndex: a.selected_index, isCorrect: a.is_correct,
-      timeSpentSeconds: a.time_spent_seconds, questionText: a.question_text,
-      ...(a.question_text_ru ? { questionTextRu: a.question_text_ru } : {}),
-      selectedOption: a.selected_option,
-      ...(a.selected_option_ru ? { selectedOptionRu: a.selected_option_ru } : {}),
-      correctOption: a.correct_option,
-      ...(a.correct_option_ru ? { correctOptionRu: a.correct_option_ru } : {}),
-      explanation: a.explanation,
-      ...(a.explanation_ru ? { explanationRu: a.explanation_ru } : {}),
+    const rawAnswers = rawResult && Array.isArray(rawResult.answers) ? rawResult.answers : [];
+    const review = rawAnswers.filter(isPlainRecord).map((a) => ({
+      questionId: String(a.question_id ?? ''),
+      selectedIndex: typeof a.selected_index === 'number' ? Math.trunc(a.selected_index) : 0,
+      isCorrect: Boolean(a.is_correct),
+      timeSpentSeconds: typeof a.time_spent_seconds === 'number' ? Math.trunc(a.time_spent_seconds) : 0,
+      questionText: typeof a.question_text === 'string' ? a.question_text : '',
+      ...(typeof a.question_text_ru === 'string' && a.question_text_ru ? { questionTextRu: a.question_text_ru } : {}),
+      selectedOption: typeof a.selected_option === 'string' ? a.selected_option : '',
+      ...(typeof a.selected_option_ru === 'string' && a.selected_option_ru ? { selectedOptionRu: a.selected_option_ru } : {}),
+      correctOption: typeof a.correct_option === 'string' ? a.correct_option : '',
+      ...(typeof a.correct_option_ru === 'string' && a.correct_option_ru ? { correctOptionRu: a.correct_option_ru } : {}),
+      explanation: typeof a.explanation === 'string' ? a.explanation : '',
+      ...(typeof a.explanation_ru === 'string' && a.explanation_ru ? { explanationRu: a.explanation_ru } : {}),
     }));
     const serverSkillScores: Record<string, SkillScore> = {};
-    if (data.result?.skill_scores && typeof data.result.skill_scores === 'object' && !Array.isArray(data.result.skill_scores)) {
-      for (const [sid, rawEntry] of Object.entries(data.result.skill_scores as Record<string, unknown>)) {
-        if (!rawEntry || typeof rawEntry !== 'object' || Array.isArray(rawEntry)) continue;
-        const entry = rawEntry as Record<string, unknown>;
-        const scoreVal = typeof entry.score === 'number' ? SkillScoringEngine.clampScore(entry.score) : 0;
-        const attCount = typeof entry.attempt_count === 'number'
-          ? entry.attempt_count
-          : typeof entry.attemptCount === 'number'
-            ? entry.attemptCount
+    const completedAtRaw = rawResult && typeof rawResult.completed_at === 'string' ? rawResult.completed_at : '';
+    if (rawResult && isPlainRecord(rawResult.skill_scores)) {
+      for (const [sid, rawEntry] of Object.entries(rawResult.skill_scores)) {
+        if (!isPlainRecord(rawEntry)) continue;
+        const scoreVal = typeof rawEntry.score === 'number' ? SkillScoringEngine.clampScore(rawEntry.score) : 0;
+        const attCount = typeof rawEntry.attempt_count === 'number'
+          ? Math.trunc(rawEntry.attempt_count)
+          : typeof rawEntry.attemptCount === 'number'
+            ? Math.trunc(rawEntry.attemptCount)
             : 2;
         serverSkillScores[sid] = {
           skillId: sid,
           courseId,
           score: scoreVal,
-          lastUpdated: Date.parse(data.result.completed_at) || Date.now(),
+          lastUpdated: Date.parse(completedAtRaw) || Date.now(),
           masteryLevel: SkillScoringEngine.getMasteryLevel(scoreVal),
-          isWeakestFocus: Boolean(entry.is_weakest_focus ?? entry.isWeakestFocus),
+          isWeakestFocus: Boolean(rawEntry.is_weakest_focus ?? rawEntry.isWeakestFocus),
           attemptCount: attCount,
           confidence: SkillScoringEngine.computeConfidence(attCount),
         };
       }
     }
+    const safeMedia = rawQuestion ? readApprovedLessonMedia(rawQuestion.media) : undefined;
+    const rawOptions = rawQuestion && Array.isArray(rawQuestion.options)
+      ? rawQuestion.options.filter((opt): opt is string => typeof opt === 'string')
+      : [];
+    const rawOptionsRu = rawQuestion && Array.isArray(rawQuestion.options_ru)
+      ? rawQuestion.options_ru.filter((opt): opt is string => typeof opt === 'string')
+      : [];
     return {
-      id: data.session_id, number: data.question_number, total: data.total_questions,
-      wasReset: data.reset, canRetake: data.can_retake,
-      question: q ? {
-        id: q.id, courseId: q.course_id, skillId: q.skill_id, text: q.text,
-        ...(q.text_ru ? { textRu: q.text_ru } : {}),
-        options: q.options,
-        ...(Array.isArray(q.options_ru) && q.options_ru.length > 0 ? { optionsRu: q.options_ru } : {}),
-        contextSnippet: q.context_snippet,
-        ...(q.context_snippet_ru ? { contextSnippetRu: q.context_snippet_ru } : {}),
-        formulaLatex: q.formula_latex,
-        audioSimText: q.audio_sim_text, audioSimSpeaker: q.audio_sim_speaker,
-        ...(q.media ? { media: q.media } : {}),
-        difficulty: 'medium', explanation: '',
+      id: data.session_id,
+      number: typeof data.question_number === 'number' ? Math.trunc(data.question_number) : 1,
+      total: typeof data.total_questions === 'number' ? Math.trunc(data.total_questions) : 8,
+      wasReset: Boolean(data.reset),
+      canRetake: Boolean(data.can_retake),
+      question: rawQuestion ? {
+        id: String(rawQuestion.id ?? ''),
+        courseId: String(rawQuestion.course_id ?? courseId),
+        skillId: String(rawQuestion.skill_id ?? ''),
+        text: typeof rawQuestion.text === 'string' ? rawQuestion.text : '',
+        ...(typeof rawQuestion.text_ru === 'string' && rawQuestion.text_ru ? { textRu: rawQuestion.text_ru } : {}),
+        options: rawOptions,
+        ...(rawOptionsRu.length > 0 ? { optionsRu: rawOptionsRu } : {}),
+        ...(typeof rawQuestion.context_snippet === 'string' && rawQuestion.context_snippet
+          ? { contextSnippet: rawQuestion.context_snippet }
+          : {}),
+        ...(typeof rawQuestion.context_snippet_ru === 'string' && rawQuestion.context_snippet_ru
+          ? { contextSnippetRu: rawQuestion.context_snippet_ru }
+          : {}),
+        ...(typeof rawQuestion.formula_latex === 'string' && rawQuestion.formula_latex
+          ? { formulaLatex: rawQuestion.formula_latex }
+          : {}),
+        ...(typeof rawQuestion.audio_sim_text === 'string' && rawQuestion.audio_sim_text
+          ? { audioSimText: rawQuestion.audio_sim_text }
+          : {}),
+        ...(typeof rawQuestion.audio_sim_speaker === 'string' && rawQuestion.audio_sim_speaker
+          ? { audioSimSpeaker: rawQuestion.audio_sim_speaker }
+          : {}),
+        ...(safeMedia ? { media: safeMedia } : {}),
+        difficulty: 'medium',
+        explanation: '',
       } : null,
-      result: data.result ? {
-        assessmentId: data.result.attempt_id,
+      result: rawResult ? {
+        assessmentId: String(rawResult.attempt_id ?? ''),
         courseId,
-        weakestSkillId: data.result.weakest_skill_id ?? '',
-        ...(typeof data.result.score === 'number' ? { overallScore: data.result.score } : {}),
-        ...(typeof data.result.placement_cefr === 'string' ? { placementCefr: data.result.placement_cefr as CefrLevelId } : {}),
-        ...(typeof data.result.assessed_cefr === 'string' ? { assessedCefr: data.result.assessed_cefr as CefrLevelId } : {}),
-        ...(data.result.unlocked_cefr_floor !== undefined
-          ? { unlockedCefrFloor: (data.result.unlocked_cefr_floor ?? null) as CefrLevelId | null }
+        weakestSkillId: typeof rawResult.weakest_skill_id === 'string' ? rawResult.weakest_skill_id : '',
+        ...(typeof rawResult.score === 'number' ? { overallScore: rawResult.score } : {}),
+        ...(typeof rawResult.placement_cefr === 'string' ? { placementCefr: rawResult.placement_cefr as CefrLevelId } : {}),
+        ...(typeof rawResult.assessed_cefr === 'string' ? { assessedCefr: rawResult.assessed_cefr as CefrLevelId } : {}),
+        ...(rawResult.unlocked_cefr_floor !== undefined
+          ? { unlockedCefrFloor: (rawResult.unlocked_cefr_floor ?? null) as CefrLevelId | null }
           : {}),
         ...(Object.keys(serverSkillScores).length > 0 ? { computedScores: serverSkillScores } : {}),
         submissions: review,
         review,
-        timestamp: Date.parse(data.result.completed_at),
+        timestamp: Date.parse(completedAtRaw) || Date.now(),
       } : null,
     };
   }
@@ -686,7 +867,10 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
       }
 
       let correctOption: string | undefined = data.is_correct ? request.selectedAnswer : undefined;
-      let explanation = data.explanation || 'Javob baholandi.';
+      let explanation =
+        typeof data.explanation === 'string' && data.explanation.trim().length > 0
+          ? data.explanation
+          : 'Javob baholandi.';
       if (!data.is_correct) {
         try {
           const { data: feedback } = await supabase.rpc('get_mistake_feedback', {
@@ -820,13 +1004,22 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
       const now = Date.now();
       const since = learningDate(days - 1, now);
 
-       const { data, error } = await supabase
-        .from('daily_learning_stats')
-        .select('activity_date, active_seconds, xp_earned, lessons_completed, questions_answered, correct_answers, accuracy_percent')
-        .eq('user_id', user.id)
-        .gte('activity_date', since)
-        .order('activity_date', { ascending: true });
-      if (error) throw error;
+      const data = await fetchAllPostgrestPages<{
+        activity_date: string;
+        active_seconds: number | null;
+        xp_earned: number | null;
+        lessons_completed: number | null;
+        questions_answered: number | null;
+        correct_answers: number | null;
+        accuracy_percent: number | null;
+      }>(() =>
+        supabase
+          .from('daily_learning_stats')
+          .select('activity_date, active_seconds, xp_earned, lessons_completed, questions_answered, correct_answers, accuracy_percent')
+          .eq('user_id', user.id)
+          .gte('activity_date', since)
+          .order('activity_date', { ascending: true }) as never,
+      );
 
       const byDate = new Map<string, DailyActivitySummary>();
       for (const row of data || []) {

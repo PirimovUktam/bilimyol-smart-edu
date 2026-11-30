@@ -7,10 +7,12 @@ import 'app/app.dart';
 import 'app/providers.dart';
 import 'core/auth/demo_session.dart';
 import 'core/config/supabase_config.dart';
+import 'core/errors/global_error_boundary.dart';
 import 'core/storage/local_storage_service.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
+  installGlobalErrorHandlers();
   GoogleFonts.config.allowRuntimeFetching = false;
 
   final storage = await LocalStorageService.load();

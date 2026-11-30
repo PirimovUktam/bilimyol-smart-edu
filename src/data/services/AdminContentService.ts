@@ -1,4 +1,6 @@
 import { supabase, isSupabaseConfigured } from '@/core/config/supabase';
+import type { Json } from '@/core/config/database.types';
+import { fetchAllPostgrestPages } from '@/core/utils/postgrestPagination';
 import { Course } from '@/domain/entities/Course';
 import { Skill } from '@/domain/entities/Skill';
 import { Lesson } from '@/domain/entities/Lesson';
@@ -121,28 +123,34 @@ export class AdminContentService {
       }));
     }
     await this.requireAdminSession();
-    const { data, error } = await supabase.from('courses').select('*').order('created_at', { ascending: false });
-    if (error) throw new Error('Fanlarni serverdan yuklab bo‘lmadi.');
-    return (data ?? []).map((c) => ({
-        id: c.id,
-        title: c.title,
+    let data: Array<Record<string, unknown>>;
+    try {
+      data = await fetchAllPostgrestPages<Record<string, unknown>>(() =>
+        supabase.from('courses').select('*').order('created_at', { ascending: false }) as never,
+      );
+    } catch {
+      throw new Error('Fanlarni serverdan yuklab bo‘lmadi.');
+    }
+    return data.map((c) => ({
+        id: String(c.id ?? ''),
+        title: String(c.title ?? ''),
         ...(typeof c.title_ru === 'string' && c.title_ru.trim().length > 0 ? { titleRu: c.title_ru } : {}),
-        subject: mapCourseSubject({ id: c.id, subject: c.subject }),
-        description: c.description || '',
+        subject: mapCourseSubject({ id: String(c.id ?? ''), subject: typeof c.subject === 'string' ? c.subject : null }),
+        description: typeof c.description === 'string' ? c.description : '',
         ...(typeof c.description_ru === 'string' && c.description_ru.trim().length > 0
           ? { descriptionRu: c.description_ru }
           : {}),
-        iconName: c.icon_name || 'BookOpen',
-        primaryColor: c.primary_color_hex || '#4F46E5',
-        secondaryColor: c.secondary_color_hex || '#818CF8',
-        primaryColorHex: c.primary_color_hex || '#4F46E5',
-        secondaryColorHex: c.secondary_color_hex || '#818CF8',
+        iconName: typeof c.icon_name === 'string' && c.icon_name ? c.icon_name : 'BookOpen',
+        primaryColor: typeof c.primary_color_hex === 'string' && c.primary_color_hex ? c.primary_color_hex : '#4F46E5',
+        secondaryColor: typeof c.secondary_color_hex === 'string' && c.secondary_color_hex ? c.secondary_color_hex : '#818CF8',
+        primaryColorHex: typeof c.primary_color_hex === 'string' && c.primary_color_hex ? c.primary_color_hex : '#4F46E5',
+        secondaryColorHex: typeof c.secondary_color_hex === 'string' && c.secondary_color_hex ? c.secondary_color_hex : '#818CF8',
         skills: [],
         lessons: [],
         ...(typeof c.total_students_estimate === 'number' && c.total_students_estimate > 0
           ? { totalStudentsEstimate: c.total_students_estimate }
           : {}),
-        isActive: c.is_active ?? true,
+        isActive: typeof c.is_active === 'boolean' ? c.is_active : true,
     }));
   }
 
@@ -227,10 +235,10 @@ export class AdminContentService {
         id: s.id,
         courseId: s.course_id,
         name: s.name,
-        code: s.code,
+        code: s.code || '',
         description: s.description || '',
         order: s.order_index ?? 0,
-        orderIndex: s.order_index,
+        orderIndex: s.order_index ?? 0,
         iconName: s.icon_name || 'Target',
     })));
   }
@@ -334,8 +342,8 @@ export class AdminContentService {
         summary: l.summary || '',
         isPublished: l.is_published ?? true,
         isArchived: l.is_archived ?? false,
-        createdAt: l.created_at,
-        updatedAt: l.updated_at,
+        createdAt: l.created_at ?? undefined,
+        updatedAt: l.updated_at ?? undefined,
     })));
   }
 
@@ -350,7 +358,13 @@ export class AdminContentService {
     const { data, error } = await supabase.from('admin_lessons')
       .select('steps,reinforcement_exercise').eq('id', lessonId).single();
     if (error || !data) throw new Error(error?.message ?? 'Dars topilmadi.');
-    return { steps: data.steps, reinforcementExercise: data.reinforcement_exercise };
+    return {
+      steps: Array.isArray(data.steps) ? (data.steps as unknown as AdminLessonRecord['steps']) : [],
+      reinforcementExercise:
+        data.reinforcement_exercise && typeof data.reinforcement_exercise === 'object' && !Array.isArray(data.reinforcement_exercise)
+          ? (data.reinforcement_exercise as unknown as AdminLessonRecord['reinforcementExercise'])
+          : null,
+    };
   }
 
   async saveLesson(lesson: Partial<AdminLessonRecord>): Promise<AdminLessonRecord> {
@@ -399,7 +413,7 @@ export class AdminContentService {
         is_published: newLesson.isPublished,
         is_archived: newLesson.isArchived,
         updated_at: newLesson.updatedAt,
-      } });
+      } as unknown as Json });
       if (error || data?.saved !== true) throw new Error(`Darsni saqlashda xatolik: ${error?.message || 'Server saqlashni tasdiqlamadi.'}`);
       return newLesson;
     }
@@ -477,12 +491,15 @@ export class AdminContentService {
         skillId: q.skill_id,
         text: q.text,
         options: Array.isArray(q.options) ? q.options : [],
-        correctIndex: q.correct_index,
-        difficulty: q.difficulty || 'medium',
+        correctIndex: q.correct_index ?? undefined,
+        difficulty:
+          q.difficulty === 'easy' || q.difficulty === 'medium' || q.difficulty === 'hard'
+            ? q.difficulty
+            : 'medium',
         explanation: q.explanation || '',
         formulaLatex: q.formula_latex || undefined,
         isPlacement: q.is_placement ?? false,
-        createdAt: q.created_at,
+        createdAt: q.created_at ?? undefined,
     })));
   }
 

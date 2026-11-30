@@ -1,10 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
-import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../../app/providers.dart';
-import '../../core/config/supabase_config.dart';
 import '../../core/l10n/app_strings.dart';
 import '../../core/theme/app_semantic_colors.dart';
 import '../../core/theme/app_typography.dart';
@@ -68,17 +66,19 @@ class _ResetPasswordScreenState extends State<ResetPasswordScreen> {
       _busy = true;
       _error = null;
     });
-    SupabaseConfig.setCompletingRecoverySignOut(true);
+    final authRepo = resolveAuthRepository(context);
+    setState(() {
+      _busy = true;
+      _error = null;
+    });
     try {
-      final client = SupabaseConfig.client;
-      if (client == null) {
-        throw StateError(s.authServiceOfflineShort);
+      if (!authRepo.isClientAvailable) {
+        final ready = await authRepo.ensureReady();
+        if (!ready) {
+          throw StateError(s.authServiceOfflineShort);
+        }
       }
-      await client.auth.updateUser(UserAttributes(password: _password.text));
-      final updatedSession = client.auth.currentSession;
-      await client.auth.signOut(scope: SignOutScope.local);
-      SupabaseConfig.syncCurrentAuthState();
-      await SupabaseConfig.clearPasswordRecovery(session: updatedSession);
+      await authRepo.completePasswordRecoveryAndSignOut(_password.text);
       await _resetProvidersIfMounted(container);
       if (mounted) {
         _password.clear();
@@ -100,7 +100,6 @@ class _ResetPasswordScreenState extends State<ResetPasswordScreen> {
         setState(() => _error = s.resetSaveFailedError);
       }
     } finally {
-      SupabaseConfig.setCompletingRecoverySignOut(false);
       if (mounted) setState(() => _busy = false);
     }
   }
@@ -108,16 +107,13 @@ class _ResetPasswordScreenState extends State<ResetPasswordScreen> {
   Future<void> _leave() async {
     final s = AppStrings.of(context);
     if (_busy) return;
+    final authRepo = resolveAuthRepository(context);
     setState(() {
       _busy = true;
       _error = null;
     });
     try {
-      final auth = SupabaseConfig.client?.auth;
-      final session = auth?.currentSession;
-      await auth?.signOut(scope: SignOutScope.local);
-      SupabaseConfig.syncCurrentAuthState();
-      await SupabaseConfig.clearPasswordRecovery(session: session);
+      await authRepo.cancelPasswordRecoveryAndSignOut();
       await _resetProvidersIfMounted();
       if (mounted) context.go('/login');
     } catch (_) {

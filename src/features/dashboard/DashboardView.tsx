@@ -42,7 +42,6 @@ import { getLocalizedSkillName } from '@/domain/entities/Skill';
 import { AdaptiveCycleEngine, type AdaptiveStepKey } from '@/domain/personalization/AdaptiveCycleEngine';
 import { AdaptiveCyclePanel } from '@/features/adaptive/AdaptiveCyclePanel';
 import type { DailyActivitySummary } from '@/domain/repositories/ILearnerRepository';
-import { supabaseLearnerRepository } from '@/data/repositories/SupabaseLearnerRepository';
 import { Avatar } from '@/presentation/components/Avatar';
 import { Button } from '@/presentation/components/Button';
 import { WeeklyActivity } from '@/presentation/components/WeeklyActivity';
@@ -118,7 +117,7 @@ export function DashboardView({
   useEffect(() => {
     if (!accountId) return;
     let active = true;
-    void supabaseLearnerRepository.getLearningReminders().then(
+    void useLearnerStore.getState().getLearningReminders().then(
       (enabled) => { if (active) setReminders({ accountId, enabled }); },
       () => { if (active) setReminders(null); },
     );
@@ -137,7 +136,7 @@ export function DashboardView({
   useEffect(() => {
     let mounted = true;
     setActivityFailed(false);
-    void supabaseLearnerRepository.getDailyActivity(7).then(
+    void useLearnerStore.getState().getDailyActivity(7).then(
       (days) => {
         if (mounted) setActivity(days);
       },

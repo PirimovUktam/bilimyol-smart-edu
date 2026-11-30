@@ -1,5 +1,6 @@
 import { create } from 'zustand';
 import { LearningPath, LearningPathNode } from '@/domain/entities/LearningPathNode';
+import type { Lesson } from '@/domain/entities/Lesson';
 import { supabaseLessonRepository } from '@/data/repositories/SupabaseLessonRepository';
 import { supabaseLearnerRepository } from '@/data/repositories/SupabaseLearnerRepository';
 import { GetRoadmapUseCase } from '@/domain/usecases/GetRoadmapUseCase';
@@ -24,6 +25,11 @@ interface RoadmapState {
   clearSession: () => void;
   loadRoadmap: (courseId: string) => Promise<void>;
   selectNode: (node: LearningPathNode) => void;
+  resolvePracticeLesson: (
+    courseId: string,
+    skillId: string,
+    targetLessonId?: string,
+  ) => Promise<Lesson | null>;
   completeReinforcement: (
     courseId: string,
     skillId: string,
@@ -92,6 +98,13 @@ export const useRoadmapStore = create<RoadmapState>((set) => {
 
     selectNode: (node) => {
       set({ selectedNode: node });
+    },
+
+    resolvePracticeLesson: async (courseId, skillId, targetLessonId) => {
+      if (targetLessonId) {
+        return supabaseLessonRepository.getLessonById(targetLessonId);
+      }
+      return supabaseLessonRepository.getLessonByCourseAndSkill(courseId, skillId);
     },
 
     completeReinforcement: async (

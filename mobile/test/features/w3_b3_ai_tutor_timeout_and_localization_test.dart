@@ -339,7 +339,11 @@ void main() {
             if (action == 'generate_lesson') {
               return const FunctionResponse(
                 status: 200,
-                data: {'title': 'Урок', 'steps': [], 'questions': []},
+                data: {
+                  'title': 'Урок',
+                  'steps': <Object?>[],
+                  'questions': <Object?>[],
+                },
               );
             }
             return const FunctionResponse(

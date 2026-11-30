@@ -1234,7 +1234,7 @@ void main() {
           'completedReinforcementIds': <String>[],
           'createdAt': 1,
         },
-        'history': const [],
+        'history': const <Object?>[],
       });
       SharedPreferences.setMockInitialValues({
         LocalStorageService.productTourCompletedKey: true,

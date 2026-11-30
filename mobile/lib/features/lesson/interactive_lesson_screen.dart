@@ -5,7 +5,9 @@ import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../app/curriculum_catalog.dart';
 import '../../app/providers.dart';
+import '../../app/router.dart' show appRouter;
 import '../../core/l10n/app_strings.dart';
 import '../../core/theme/app_semantic_colors.dart';
 import '../../core/theme/app_typography.dart';
@@ -15,11 +17,10 @@ import '../../core/widgets/app_card.dart';
 import '../../core/widgets/friendly_error_state.dart';
 import '../../core/widgets/learning_text_widget.dart';
 import '../../core/widgets/math_formula_widget.dart';
-import '../../data/datasources/math_pilot_sources_data.dart';
-import '../../data/services/i_ai_tutor_service.dart';
 import '../../domain/entities/course.dart';
 import '../../domain/entities/lesson.dart';
 import '../../domain/entities/question.dart';
+import '../../domain/services/i_ai_tutor_service.dart';
 import '../../domain/usecases/submit_lesson_answer_use_case.dart';
 import '../ai_tutor/ai_tutor_screen.dart';
 import '../ai_tutor/yolchi_ai_sheet.dart';
@@ -44,6 +45,76 @@ class _InteractiveLessonScreenState
   String? _lastTextStepKey;
   String? _inlineSuccessMessage;
   Timer? _successBannerTimer;
+  bool _exitDialogOpen = false;
+
+  void _exitLessonToCallerOrRoadmap(BuildContext context) {
+    ScaffoldMessenger.of(context).clearSnackBars();
+    if (context.canPop()) {
+      final matches =
+          GoRouter.of(context).routerDelegate.currentConfiguration.matches;
+      final previousLocation = matches.length >= 2
+          ? matches[matches.length - 2].matchedLocation
+          : '';
+      const nonShellSetupRoutes = {
+        '/welcome',
+        '/login',
+        '/register',
+        '/forgot-password',
+        '/reset-password',
+        '/courses',
+        '/onboarding',
+        '/placement',
+      };
+      if (!nonShellSetupRoutes.contains(previousLocation)) {
+        context.pop();
+        return;
+      }
+    }
+    context.go('/roadmap');
+  }
+
+  Future<void> _handleLessonCloseAttempt(
+    BuildContext context, {
+    required bool isRu,
+    required bool hasUnsavedProgress,
+  }) async {
+    if (!hasUnsavedProgress) {
+      _exitLessonToCallerOrRoadmap(context);
+      return;
+    }
+    if (_exitDialogOpen || !mounted) return;
+    setState(() => _exitDialogOpen = true);
+    bool? shouldExit;
+    try {
+      shouldExit = await showDialog<bool>(
+        context: context,
+        builder: (dialogCtx) => AlertDialog(
+          title: Text(isRu ? 'Выйти из урока?' : 'Darsdan chiqasizmi?'),
+          content: Text(
+            isRu
+                ? 'Текущий шаг урока ещё не завершён. Вы уверены, что хотите закрыть урок?'
+                : 'Dars jarayoni hali yakunlanmadi. Darsdan chiqishni tasdiqlaysizmi?',
+          ),
+          actions: [
+            TextButton(
+              onPressed: () => Navigator.of(dialogCtx).pop(false),
+              child: Text(isRu ? 'Остаться' : 'Darsda qolish'),
+            ),
+            TextButton(
+              onPressed: () => Navigator.of(dialogCtx).pop(true),
+              child: Text(isRu ? 'Выйти' : 'Chiqish'),
+            ),
+          ],
+        ),
+      );
+    } finally {
+      if (mounted) {
+        setState(() => _exitDialogOpen = false);
+      }
+    }
+    if (!context.mounted || shouldExit != true) return;
+    _exitLessonToCallerOrRoadmap(context);
+  }
 
   static AppStrings _resolveStrings(BuildContext context) {
     final registered = Localizations.of<AppStrings>(context, AppStrings);
@@ -241,7 +312,23 @@ class _InteractiveLessonScreenState
       _textController.clear();
     }
 
-    return Scaffold(
+    final hasUnsavedProgress =
+        ref.read(lessonSessionNotifierProvider.notifier).hasUnsavedProgress ||
+        _textController.text.trim().isNotEmpty;
+
+    return PopScope(
+      canPop: !hasUnsavedProgress,
+      onPopInvokedWithResult: (didPop, _) {
+        if (didPop) return;
+        unawaited(
+          _handleLessonCloseAttempt(
+            context,
+            isRu: isRu,
+            hasUnsavedProgress: hasUnsavedProgress,
+          ),
+        );
+      },
+      child: Scaffold(
       appBar: AppBar(
         toolbarHeight: isLargeText ? 64 : null,
         title: isLargeText
@@ -261,8 +348,13 @@ class _InteractiveLessonScreenState
           tooltip: s.backToRoadmapTooltip,
           constraints: const BoxConstraints(minWidth: 44, minHeight: 44),
           onPressed: () {
-            ScaffoldMessenger.of(context).clearSnackBars();
-            context.go('/roadmap');
+            unawaited(
+              _handleLessonCloseAttempt(
+                context,
+                isRu: isRu,
+                hasUnsavedProgress: hasUnsavedProgress,
+              ),
+            );
           },
         ),
         actions: [
@@ -272,14 +364,26 @@ class _InteractiveLessonScreenState
             constraints: const BoxConstraints(minWidth: 44, minHeight: 44),
             onPressed: () {
               ScaffoldMessenger.of(context).clearSnackBars();
-              Navigator.of(context).push<void>(
-                MaterialPageRoute(
-                  builder: (_) => AITutorScreen(
-                    lesson: lesson,
-                    activeQuestion: currentStep.interactiveQuestion,
+              if (identical(GoRouter.maybeOf(context), appRouter)) {
+                unawaited(
+                  context.push(
+                    '/lesson/ai-tutor',
+                    extra: (
+                      lesson: lesson,
+                      activeQuestion: currentStep.interactiveQuestion,
+                    ),
                   ),
-                ),
-              );
+                );
+              } else {
+                Navigator.of(context).push<void>(
+                  MaterialPageRoute<void>(
+                    builder: (_) => AITutorScreen(
+                      lesson: lesson,
+                      activeQuestion: currentStep.interactiveQuestion,
+                    ),
+                  ),
+                );
+              }
             },
           ),
           if (activeCourse?.subject == SubjectType.english)
@@ -837,6 +941,7 @@ class _InteractiveLessonScreenState
             ),
           ),
         ),
+      ),
       ),
     );
   }
@@ -2242,7 +2347,7 @@ class _InteractiveLessonScreenState
     final effectiveSkillId = question.skillId.trim().isNotEmpty
         ? question.skillId
         : (activeLesson?.skillId ?? '');
-    showModalBottomSheet(
+    showModalBottomSheet<void>(
       context: context,
       isScrollControlled: true,
       builder: (sheet) => YolchiAiSheet(
@@ -2433,7 +2538,7 @@ class _InteractiveLessonScreenState
         ? lesson.alternateExercise!
         : lesson.reinforcementExercise;
 
-    showModalBottomSheet(
+    showModalBottomSheet<void>(
       context: context,
       isScrollControlled: true,
       backgroundColor: Colors.transparent,

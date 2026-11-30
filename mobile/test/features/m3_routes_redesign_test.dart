@@ -26,7 +26,6 @@ import 'package:bilimyol_mobile/data/repositories/in_memory_learner_repository.d
 import 'package:bilimyol_mobile/data/repositories/in_memory_lesson_repository.dart';
 import 'package:bilimyol_mobile/data/services/demo_ai_tutor_service.dart';
 import 'package:bilimyol_mobile/data/services/i_ai_tutor_service.dart';
-import 'package:bilimyol_mobile/data/services/supabase_ai_tutor_service.dart';
 import 'package:bilimyol_mobile/domain/entities/course.dart';
 import 'package:bilimyol_mobile/domain/entities/learner_profile.dart';
 import 'package:bilimyol_mobile/domain/entities/learning_path_node.dart';

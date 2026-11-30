@@ -36,7 +36,16 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
   @override
   void initState() {
     super.initState();
-    WidgetsBinding.instance.addPostFrameCallback((_) => _ensureRoadmapLoaded());
+    ref.listenManual<String?>(
+      courseStateNotifierProvider.select((s) => s.activeCourse?.id),
+      (_, nextCourseId) {
+        if (nextCourseId == null || nextCourseId.isEmpty) return;
+        WidgetsBinding.instance.addPostFrameCallback((_) {
+          _ensureRoadmapLoaded(courseId: nextCourseId);
+        });
+      },
+      fireImmediately: true,
+    );
   }
 
   String _resolveLang(BuildContext context) {
@@ -202,7 +211,9 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
           ),
         ],
       ),
-      bottomNavigationBar: const BilimYolBottomNav(currentIndex: 1),
+      bottomNavigationBar: BilimYolShellScope.isInShell(context)
+          ? null
+          : const BilimYolBottomNav(currentIndex: 1),
       body: SafeArea(
         child: Center(
           child: ConstrainedBox(

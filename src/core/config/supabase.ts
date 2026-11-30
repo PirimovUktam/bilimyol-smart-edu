@@ -1,4 +1,11 @@
 import { createClient, SupabaseClient } from '@supabase/supabase-js';
+import type { Database } from './database.types';
+import { configureLearningRuntime } from '@/domain/personalization/learningRuntime';
+
+export type { Database } from './database.types';
+
+export const DEFAULT_HTTP_TIMEOUT_MS = 15_000;
+export const AI_FUNCTION_TIMEOUT_MS = 25_000;
 
 export const isProduction = import.meta.env.PROD;
 export const rawSupabaseUrl = import.meta.env.VITE_SUPABASE_URL || '';
@@ -35,12 +42,92 @@ export function isServiceRoleKey(rawKey: string): boolean {
   }
 }
 
-export const isSupabaseConfigured = Boolean(
+const initialConfigured = Boolean(
   rawSupabaseKey &&
     !isServiceRoleKey(rawSupabaseKey) &&
     (isValidSupabaseUrl(rawSupabaseUrl) ||
       (import.meta.env.DEV && /^http:\/\/(?:127\.0\.0\.1|localhost):\d+\/?$/.test(rawSupabaseUrl))),
 );
+
+export const isSupabaseConfigured: boolean = initialConfigured;
+
+function resolveRequestUrl(input: RequestInfo | URL): string {
+  if (typeof input === 'string') return input;
+  if (input instanceof URL) return input.href;
+  if (typeof Request !== 'undefined' && input instanceof Request) return input.url;
+  return String((input as { url?: unknown })?.url ?? '');
+}
+
+export function resolveSupabaseRequestTimeoutMs(
+  input: RequestInfo | URL,
+  defaultTimeoutMs = DEFAULT_HTTP_TIMEOUT_MS,
+  aiFunctionTimeoutMs = AI_FUNCTION_TIMEOUT_MS,
+): number {
+  const url = resolveRequestUrl(input);
+  if (/\/functions\/v1\/(?:yolchi-tutor\b|[^/?#]+)/i.test(url)) {
+    return aiFunctionTimeoutMs;
+  }
+  return defaultTimeoutMs;
+}
+
+export function createTimeoutFetch(options?: {
+  defaultTimeoutMs?: number;
+  aiFunctionTimeoutMs?: number;
+  baseFetch?: typeof fetch;
+}): typeof fetch {
+  const defaultTimeoutMs = options?.defaultTimeoutMs ?? DEFAULT_HTTP_TIMEOUT_MS;
+  const aiFunctionTimeoutMs = options?.aiFunctionTimeoutMs ?? AI_FUNCTION_TIMEOUT_MS;
+
+  return async (input: RequestInfo | URL, init?: RequestInit): Promise<Response> => {
+    const transport = options?.baseFetch ?? globalThis.fetch;
+    const timeoutMs = resolveSupabaseRequestTimeoutMs(input, defaultTimeoutMs, aiFunctionTimeoutMs);
+    const timeoutController = new AbortController();
+    const callerSignal = init?.signal ?? undefined;
+
+    let timedOut = false;
+    const timer = setTimeout(() => {
+      timedOut = true;
+      timeoutController.abort(
+        new DOMException(
+          `Serverdan javob kutish vaqti tugadi (${Math.round(timeoutMs / 1000)}s timeout). Internet aloqasini tekshirib, qayta urinib ko‘ring.`,
+          'TimeoutError',
+        ),
+      );
+    }, timeoutMs);
+
+    const onCallerAbort = () => {
+      timeoutController.abort(callerSignal?.reason ?? new DOMException('Aborted', 'AbortError'));
+    };
+
+    if (callerSignal) {
+      if (callerSignal.aborted) {
+        clearTimeout(timer);
+        onCallerAbort();
+      } else {
+        callerSignal.addEventListener('abort', onCallerAbort, { once: true });
+      }
+    }
+
+    try {
+      return await transport(input, {
+        ...init,
+        signal: timeoutController.signal,
+      });
+    } catch (err) {
+      if (timedOut && !(err instanceof Error && err.message.includes('timeout'))) {
+        throw new Error(
+          `Serverdan javob kutish vaqti tugadi (${Math.round(timeoutMs / 1000)}s timeout). Internet aloqasini tekshirib, qayta urinib ko‘ring.`,
+        );
+      }
+      throw err;
+    } finally {
+      clearTimeout(timer);
+      if (callerSignal) {
+        callerSignal.removeEventListener('abort', onCallerAbort);
+      }
+    }
+  };
+}
 
 // Fail closed: when env is missing or malformed, do NOT silently fall back to a
 // hardcoded production project — that would attach the app to real production
@@ -72,12 +159,18 @@ if (typeof window !== 'undefined') {
   }
 }
 
-export const supabase: SupabaseClient = createClient(supabaseUrl, supabaseAnonKey, {
+export const supabase: SupabaseClient<Database> = createClient<Database>(supabaseUrl, supabaseAnonKey, {
   auth: {
     flowType: 'pkce',
     persistSession: true,
     autoRefreshToken: true,
     detectSessionInUrl: true,
   },
+  global: {
+    fetch: createTimeoutFetch(),
+  },
 });
 
+configureLearningRuntime({
+  isRemoteConfigured: () => isSupabaseConfigured,
+});

@@ -11,8 +11,7 @@ import '../../core/widgets/app_button.dart';
 import '../../core/widgets/app_card.dart';
 import '../../core/widgets/learning_text_widget.dart';
 import '../../core/widgets/yolchi_ai_mascot.dart';
-import '../../data/services/i_ai_tutor_service.dart';
-import '../../data/services/supabase_ai_tutor_service.dart';
+import '../../domain/services/i_ai_tutor_service.dart';
 
 class YolchiAiSheet extends StatefulWidget {
   final Future<AIExplanationResponse> Function() loadExplanation;

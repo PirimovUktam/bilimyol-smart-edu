@@ -34,12 +34,16 @@ export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning 
   const loading = usePlacementStore((state) => state.isLoading);
   const error = usePlacementStore((state) => state.error);
   const result = usePlacementStore((state) => state.assessmentResult);
+  const submissionsCount = usePlacementStore((state) => state.submissions.length);
   const canRetake = usePlacementStore((state) => state.canRetake);
   const [selection, setSelection] = useState<number | null>(null);
   const [confirm, setConfirm] = useState(false);
   const courseId = course?.id;
   const mathPilot = usesMathMastery(courseId);
   const finalQuestion = number >= total;
+  const hasUnsavedPlacementProgress = Boolean(
+    !result && question !== null && (submissionsCount > 0 || number > 1 || selection !== null),
+  );
   const init = (id: string, restart = false) => {
     setSelection(null);
     setConfirm(false);
@@ -48,8 +52,19 @@ export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning 
 
   useEffect(() => {
     if (courseId) init(courseId);
-    return () => usePlacementStore.getState().resetPlacement();
   }, [courseId]);
+
+  useEffect(() => {
+    if (!hasUnsavedPlacementProgress || typeof window === 'undefined') return;
+    const handleBeforeUnload = (event: BeforeUnloadEvent) => {
+      event.preventDefault();
+      event.returnValue = '';
+    };
+    window.addEventListener('beforeunload', handleBeforeUnload);
+    return () => {
+      window.removeEventListener('beforeunload', handleBeforeUnload);
+    };
+  }, [hasUnsavedPlacementProgress]);
 
   const submit = async () => {
     if (selection == null || submitting) return;

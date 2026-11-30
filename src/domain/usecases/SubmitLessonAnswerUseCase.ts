@@ -1,6 +1,5 @@
 import { ILearnerRepository } from '../repositories/ILearnerRepository';
-import { isSupabaseConfigured } from '@/core/config/supabase';
-import { isDemoRuntimeActive } from '@/core/runtime/demoRuntime';
+import { isLiveServerRuntimeExpected } from '../personalization/learningRuntime';
 import { generateAttemptUuid } from '@/core/utils/attemptUuid';
 import {
   Question,
@@ -66,7 +65,7 @@ export class SubmitLessonAnswerUseCase {
         xpAwarded = serverResult.xpAwarded;
       } else {
         const isLiveExpected =
-          (!isDemoRuntimeActive() && isSupabaseConfigured) ||
+          isLiveServerRuntimeExpected() ||
           this.learnerRepo.supportsServerPlacementPersistence === true ||
           this.learnerRepo.supportsServerReinforcementPersistence === true;
         if (
@@ -94,7 +93,7 @@ export class SubmitLessonAnswerUseCase {
         });
       }
     } else {
-      const isLiveExpected = !isDemoRuntimeActive() && isSupabaseConfigured;
+      const isLiveExpected = isLiveServerRuntimeExpected();
       if (isLiveExpected || typeof question.correctIndex !== 'number') {
         throw new Error('Server baholash shartnomasi mavjud emas.');
       }

@@ -15,7 +15,6 @@ import 'package:bilimyol_mobile/core/config/supabase_config.dart';
 import 'package:bilimyol_mobile/core/widgets/app_card.dart';
 import 'package:bilimyol_mobile/data/services/demo_ai_tutor_service.dart';
 import 'package:bilimyol_mobile/data/services/i_ai_tutor_service.dart';
-import 'package:bilimyol_mobile/data/services/supabase_ai_tutor_service.dart';
 
 enum ViewportPreset {
   mobile390(Size(390, 844)),

@@ -121,7 +121,9 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
           ),
         ],
       ),
-      bottomNavigationBar: const BilimYolBottomNav(currentIndex: 0),
+      bottomNavigationBar: BilimYolShellScope.isInShell(context)
+          ? null
+          : const BilimYolBottomNav(currentIndex: 0),
       body: SafeArea(
         child: learner.when(
           loading: () => const Center(child: CircularProgressIndicator()),

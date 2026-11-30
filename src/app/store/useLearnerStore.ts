@@ -1,5 +1,11 @@
 import { create } from 'zustand';
 import { LearnerProfile } from '@/domain/entities/LearnerProfile';
+import {
+  DailyActivitySummary,
+  SubmitAIPracticeAttemptRequest,
+  SubmitAnswerAttemptResult,
+} from '@/domain/repositories/ILearnerRepository';
+import { ResetDemoUseCase } from '@/domain/usecases/ResetDemoUseCase';
 import { OnboardingGoal, DailyTimeCommitment, InitialLevel } from '@/core/types/common';
 import { supabaseLearnerRepository } from '@/data/repositories/SupabaseLearnerRepository';
 import { registerSessionResetHandler } from '@/core/runtime/sessionReset';
@@ -18,6 +24,10 @@ interface LearnerState {
     rating: 'need_practice' | 'remembered',
     intervalsDays?: readonly number[],
   ) => Promise<void>;
+  getDailyActivity: (days?: number) => Promise<DailyActivitySummary[]>;
+  getLearningReminders: () => Promise<boolean>;
+  setLearningReminders: (enabled: boolean) => Promise<boolean>;
+  submitAIPracticeAttempt: (request: SubmitAIPracticeAttemptRequest) => Promise<SubmitAnswerAttemptResult>;
   clearSession: () => void;
   resetAll: () => Promise<void>;
 }
@@ -116,6 +126,22 @@ export const useLearnerStore = create<LearnerState>((set) => {
       await next;
     },
 
+    getDailyActivity: async (days = 7) => {
+      return supabaseLearnerRepository.getDailyActivity(days);
+    },
+
+    getLearningReminders: async () => {
+      return supabaseLearnerRepository.getLearningReminders();
+    },
+
+    setLearningReminders: async (enabled: boolean) => {
+      return supabaseLearnerRepository.setLearningReminders(enabled);
+    },
+
+    submitAIPracticeAttempt: async (request: SubmitAIPracticeAttemptRequest) => {
+      return supabaseLearnerRepository.submitAIPracticeAttempt(request);
+    },
+
     clearSession: () => {
       currentOperation = null;
       sessionEpoch += 1;
@@ -123,7 +149,8 @@ export const useLearnerStore = create<LearnerState>((set) => {
     },
 
     resetAll: async () => {
-      await applyProfile(() => supabaseLearnerRepository.resetAll());
+      const resetUseCase = new ResetDemoUseCase(supabaseLearnerRepository);
+      await applyProfile(() => resetUseCase.execute());
     },
   };
 });

@@ -1,12 +1,19 @@
 import type { Course } from '@/domain/entities/Course';
 import type { LearnerProfile } from '@/domain/entities/LearnerProfile';
-import { isSupabaseConfigured } from '@/core/config/supabase';
-import { isDemoRuntimeActive } from '@/core/runtime/demoRuntime';
+import { isRemoteMathMasteryRuntimeEnabled } from './learningRuntime';
 
 export const MATH_MASTERY_COURSE = 'course_math_01';
 
-export function usesMathMastery(courseId: string | undefined): boolean {
-  return courseId === MATH_MASTERY_COURSE && isSupabaseConfigured && !isDemoRuntimeActive();
+export interface LearningStartOptions {
+  isRemoteMathMastery?: boolean;
+}
+
+export function usesMathMastery(
+  courseId: string | undefined,
+  options?: LearningStartOptions,
+): boolean {
+  const remoteEnabled = options?.isRemoteMathMastery ?? isRemoteMathMasteryRuntimeEnabled();
+  return courseId === MATH_MASTERY_COURSE && remoteEnabled;
 }
 
 export function hasStartedCourse(course: Course, profile: LearnerProfile | null): boolean {
@@ -23,8 +30,14 @@ export function foundationLessons(course: Course): string[] {
   return course.starterLessonId ? [course.starterLessonId] : [];
 }
 
-export function pendingFoundationLesson(course: Course | null, profile: LearnerProfile | null): string | null {
-  if (!course || usesMathMastery(course.id) || profile?.courseLevels?.[course.id] !== 'beginner') return null;
+export function pendingFoundationLesson(
+  course: Course | null,
+  profile: LearnerProfile | null,
+  options?: LearningStartOptions,
+): string | null {
+  if (!course || usesMathMastery(course.id, options) || profile?.courseLevels?.[course.id] !== 'beginner') {
+    return null;
+  }
   const placedCefr = profile?.placementCefrByCourse?.[course.id];
   if (placedCefr === 'A1' || placedCefr === 'A2' || placedCefr === 'B1') return null;
   return foundationLessons(course).find((id) => !profile.completedLessonIds.includes(id)) ?? null;

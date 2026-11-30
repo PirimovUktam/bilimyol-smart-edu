@@ -1,7 +1,10 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../app/curriculum_catalog.dart';
 import '../../app/providers.dart';
 import '../../core/l10n/app_strings.dart';
 import '../../core/theme/app_semantic_colors.dart';
@@ -11,7 +14,6 @@ import '../../core/widgets/app_button.dart';
 import '../../core/widgets/app_card.dart';
 import '../../core/widgets/learning_text_widget.dart';
 import '../../core/widgets/math_formula_widget.dart';
-import '../../data/datasources/english/cefr_skeleton_data.dart';
 import '../../domain/entities/question.dart';
 import '../../domain/personalization/learning_start.dart';
 import '../lesson/audio_sim_wave_widget.dart';
@@ -29,7 +31,53 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
   int? _selectedOption;
   bool _submitInFlight = false;
   bool _confirmDialogOpen = false;
+  bool _exitDialogOpen = false;
   String? _submitError;
+
+  Future<void> _handleExitAttempt(
+    BuildContext context,
+    String lang,
+  ) async {
+    if (_exitDialogOpen || !mounted) return;
+    setState(() => _exitDialogOpen = true);
+    bool? shouldExit;
+    try {
+      final isRu = lang == 'ru';
+      shouldExit = await showDialog<bool>(
+        context: context,
+        builder: (dialogCtx) => AlertDialog(
+          title: Text(
+            isRu ? 'Прервать диагностику?' : 'Diagnostikani to‘xtatasizmi?',
+          ),
+          content: Text(
+            isRu
+                ? 'Вы ещё не завершили диагностику. Вы уверены, что хотите выйти?'
+                : 'Diagnostika hali yakunlanmadi. Rostdan ham sahifadan chiqmoqchimisiz?',
+          ),
+          actions: [
+            TextButton(
+              onPressed: () => Navigator.of(dialogCtx).pop(false),
+              child: Text(isRu ? 'Остаться' : 'Davom etish'),
+            ),
+            TextButton(
+              onPressed: () => Navigator.of(dialogCtx).pop(true),
+              child: Text(isRu ? 'Выйти' : 'Chiqish'),
+            ),
+          ],
+        ),
+      );
+    } finally {
+      if (mounted) {
+        setState(() => _exitDialogOpen = false);
+      }
+    }
+    if (!context.mounted || shouldExit != true) return;
+    if (context.canPop()) {
+      context.pop();
+    } else {
+      context.go('/roadmap');
+    }
+  }
 
   @override
   void initState() {
@@ -42,7 +90,7 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
           if (mounted &&
               ref.read(courseStateNotifierProvider).activeCourse?.id ==
                   courseId) {
-            _load(courseId);
+            _load(courseId, preserveExisting: true);
           }
         });
       },
@@ -78,14 +126,32 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
     if (mounted) context.go('/knowledge-map');
   }
 
-  void _load(String courseId, {bool restart = false}) {
+  void _load(
+    String courseId, {
+    bool restart = false,
+    bool preserveExisting = false,
+  }) {
+    final existing = ref.read(placementStateNotifierProvider);
+    final keepSelection =
+        !restart &&
+        preserveExisting &&
+        existing.hasLoaded &&
+        existing.courseId == courseId &&
+        !existing.isSubmitting &&
+        (existing.currentQuestion != null || existing.result != null);
     setState(() {
-      _selectedOption = null;
+      if (!keepSelection) {
+        _selectedOption = null;
+      }
       _submitError = null;
     });
     ref
         .read(placementStateNotifierProvider.notifier)
-        .loadQuestions(courseId, restart: restart);
+        .loadQuestions(
+          courseId,
+          restart: restart,
+          preserveExisting: !restart && preserveExisting,
+        );
   }
 
   Future<void> _submit(
@@ -754,7 +820,13 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
           )
         : null;
 
-    return Scaffold(
+    return PopScope(
+      canPop: false,
+      onPopInvokedWithResult: (didPop, _) {
+        if (didPop) return;
+        unawaited(_handleExitAttempt(context, lang));
+      },
+      child: Scaffold(
       appBar: AppBar(
         toolbarHeight: isLargeText ? 144 : null,
         title: Text(
@@ -1302,6 +1374,7 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
             ),
           ),
         ),
+      ),
       ),
     );
   }

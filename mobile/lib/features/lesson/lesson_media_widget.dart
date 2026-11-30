@@ -7,6 +7,7 @@ import 'package:google_fonts/google_fonts.dart';
 import '../../app/providers.dart';
 import '../../core/audio/lesson_audio_controller.dart';
 import '../../core/constants/app_colors.dart';
+import '../../core/navigation/app_route_observer.dart';
 import '../../core/widgets/app_badge.dart';
 import '../../core/widgets/app_card.dart';
 import '../../core/widgets/edtech_reveal.dart';
@@ -28,19 +29,59 @@ class LessonMediaWidget extends ConsumerStatefulWidget {
   ConsumerState<LessonMediaWidget> createState() => _LessonMediaWidgetState();
 }
 
-class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget> {
+class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget>
+    with WidgetsBindingObserver, RouteAware {
   static const List<double> _speedOptions = [0.75, 1.0, 1.25, 1.5];
 
   LessonAudioController? _controller;
   StreamSubscription<LessonAudioState>? _subscription;
   LessonAudioState _audioState = const LessonAudioState();
+  ModalRoute<void>? _subscribedRoute;
   late bool _transcriptExpanded;
 
   @override
   void initState() {
     super.initState();
+    WidgetsBinding.instance.addObserver(this);
     _transcriptExpanded = widget.initiallyExpandTranscript;
     _initAudioIfNeeded();
+  }
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final route = ModalRoute.of<void>(context);
+    if (route != _subscribedRoute) {
+      if (_subscribedRoute != null) {
+        appRouteObserver.unsubscribe(this);
+      }
+      _subscribedRoute = route;
+      if (route != null) {
+        appRouteObserver.subscribe(this, route);
+      }
+    }
+  }
+
+  void _pauseIfPlaying() {
+    final controller = _controller;
+    if (controller != null && controller.state.isPlaying) {
+      unawaited(controller.pause());
+    }
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state == AppLifecycleState.inactive ||
+        state == AppLifecycleState.paused ||
+        state == AppLifecycleState.hidden ||
+        state == AppLifecycleState.detached) {
+      _pauseIfPlaying();
+    }
+  }
+
+  @override
+  void didPushNext() {
+    _pauseIfPlaying();
   }
 
   @override
@@ -118,6 +159,11 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget> {
 
   @override
   void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
+    if (_subscribedRoute != null) {
+      appRouteObserver.unsubscribe(this);
+      _subscribedRoute = null;
+    }
     unawaited(_subscription?.cancel());
     unawaited(_controller?.dispose());
     super.dispose();

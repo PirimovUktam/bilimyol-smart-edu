@@ -8,6 +8,7 @@ import 'package:google_fonts/google_fonts.dart';
 import '../../app/providers.dart';
 import '../../core/audio/lesson_audio_controller.dart';
 import '../../core/constants/app_colors.dart';
+import '../../core/navigation/app_route_observer.dart';
 import '../../core/widgets/app_badge.dart';
 import '../../core/widgets/app_button.dart';
 import '../../core/widgets/app_card.dart';
@@ -82,7 +83,8 @@ class FlashcardDeckWidget extends ConsumerStatefulWidget {
       _FlashcardDeckWidgetState();
 }
 
-class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
+class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget>
+    with WidgetsBindingObserver, RouteAware {
   late List<LessonFlashcard> _queue;
   late FlashcardStudyMode _studyMode;
   final Set<String> _reviewedIds = <String>{};
@@ -96,6 +98,7 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
   StreamSubscription<LessonAudioState>? _audioSub;
   LessonAudioState _audioState = const LessonAudioState();
   String? _loadedAudioSource;
+  ModalRoute<void>? _subscribedRoute;
 
   LessonAudioController? get _activeAudioController =>
       widget.audioController ?? _ownedAudioController;
@@ -174,11 +177,49 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
   @override
   void initState() {
     super.initState();
+    WidgetsBinding.instance.addObserver(this);
     _studyMode = widget.standaloneSrsMode
         ? FlashcardStudyMode.srsDue
         : FlashcardStudyMode.enToNative;
     _queue = _buildQueueForMode(_studyMode);
     _initAudioController();
+  }
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final route = ModalRoute.of<void>(context);
+    if (route != _subscribedRoute) {
+      if (_subscribedRoute != null) {
+        appRouteObserver.unsubscribe(this);
+      }
+      _subscribedRoute = route;
+      if (route != null) {
+        appRouteObserver.subscribe(this, route);
+      }
+    }
+  }
+
+  void _pauseAudioIfPlaying() {
+    final controller = _activeAudioController;
+    if (controller != null && controller.state.isPlaying) {
+      unawaited(controller.pause());
+    }
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state == AppLifecycleState.inactive ||
+        state == AppLifecycleState.paused ||
+        state == AppLifecycleState.hidden ||
+        state == AppLifecycleState.detached) {
+      _pauseAudioIfPlaying();
+    }
+  }
+
+  @override
+  void didPushNext() {
+    _pauseAudioIfPlaying();
   }
 
   String _srsSignature(Map<String, FlashcardSrsRecord> srsMap) {
@@ -326,6 +367,11 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
 
   @override
   void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
+    if (_subscribedRoute != null) {
+      appRouteObserver.unsubscribe(this);
+      _subscribedRoute = null;
+    }
     unawaited(_audioSub?.cancel());
     unawaited(_ownedAudioController?.dispose());
     super.dispose();

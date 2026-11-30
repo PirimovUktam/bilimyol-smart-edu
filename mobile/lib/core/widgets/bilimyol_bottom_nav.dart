@@ -4,10 +4,40 @@ import '../l10n/app_strings.dart';
 import '../theme/app_semantic_colors.dart';
 import '../theme/app_typography.dart';
 
+/// Marks widgets rendered inside the persistent `StatefulShellRoute.indexedStack`
+/// shell so individual tab screens omit duplicate inner bottom bars while
+/// standalone widget tests continue rendering their own [BilimYolBottomNav].
+class BilimYolShellScope extends InheritedWidget {
+  final int currentIndex;
+  final ValueChanged<int> onSelectTab;
+
+  const BilimYolShellScope({
+    super.key,
+    required this.currentIndex,
+    required this.onSelectTab,
+    required super.child,
+  });
+
+  static BilimYolShellScope? maybeOf(BuildContext context) {
+    return context.dependOnInheritedWidgetOfExactType<BilimYolShellScope>();
+  }
+
+  static bool isInShell(BuildContext context) => maybeOf(context) != null;
+
+  @override
+  bool updateShouldNotify(BilimYolShellScope oldWidget) =>
+      oldWidget.currentIndex != currentIndex;
+}
+
 class BilimYolBottomNav extends StatelessWidget {
   final int currentIndex;
+  final ValueChanged<int>? onTapIndex;
 
-  const BilimYolBottomNav({super.key, required this.currentIndex});
+  const BilimYolBottomNav({
+    super.key,
+    required this.currentIndex,
+    this.onTapIndex,
+  });
 
   static AppStrings _resolveStrings(BuildContext context) {
     final localized = Localizations.of<AppStrings>(context, AppStrings);
@@ -24,6 +54,7 @@ class BilimYolBottomNav extends StatelessWidget {
   Widget build(BuildContext context) {
     final c = AppSemanticColors.of(context);
     final s = _resolveStrings(context);
+    final shellScope = BilimYolShellScope.maybeOf(context);
     final disableAnimations =
         MediaQuery.maybeDisableAnimationsOf(context) ?? false;
     final items = [
@@ -88,7 +119,10 @@ class BilimYolBottomNav extends StatelessWidget {
                   button: true,
                   child: InkWell(
                     onTap: () {
-                      if (!isSelected) {
+                      final tapHandler = onTapIndex ?? shellScope?.onSelectTab;
+                      if (tapHandler != null) {
+                        tapHandler(index);
+                      } else if (!isSelected) {
                         context.go(item.route);
                       }
                     },

@@ -5,7 +5,6 @@ import 'package:go_router/go_router.dart';
 import '../../app/providers.dart';
 import '../../core/auth/auth_error_message.dart';
 import '../../core/auth/demo_session.dart';
-import '../../core/config/supabase_config.dart';
 import '../../core/l10n/app_strings.dart';
 import '../../core/storage/local_storage_service.dart';
 import '../../core/theme/app_semantic_colors.dart';
@@ -59,10 +58,14 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
       return;
     }
 
-    final client = SupabaseConfig.client;
-    if (client == null) {
-      setState(() => _errorMsg = s.authServiceOfflineShort);
-      return;
+    final authRepo = resolveAuthRepository(context);
+    if (!authRepo.isClientAvailable) {
+      final ready = await authRepo.ensureReady();
+      if (!mounted) return;
+      if (!ready) {
+        setState(() => _errorMsg = s.authServiceOfflineShort);
+        return;
+      }
     }
 
     final container = ProviderScope.containerOf(context, listen: false);
@@ -73,11 +76,12 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
 
     postLoginHydrating.value = true;
     try {
-      await client.auth.signInWithPassword(email: email, password: password);
-      demoSessionActive.value = false;
-      SupabaseConfig.syncCurrentAuthState();
+      await authRepo.signInWithPassword(email: email, password: password);
       container.invalidate(authSessionUserIdProvider);
+      container.invalidate(authRepositoryProvider);
       container.invalidate(learnerStateNotifierProvider);
+      container.invalidate(dailyActivityProvider);
+      container.invalidate(knowledgeMapProvider);
       container.invalidate(courseStateNotifierProvider);
       container.invalidate(roadmapStateNotifierProvider);
       container.invalidate(placementStateNotifierProvider);
@@ -105,7 +109,8 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
   }
 
   Future<void> _handleQuickDemo() async {
-    if (SupabaseConfig.isProductionEnv || SupabaseConfig.hasRemoteConfiguration) {
+    final authRepo = resolveAuthRepository(context);
+    if (authRepo.isProductionEnv || authRepo.hasRemoteConfiguration) {
       return;
     }
     final storage = ref.read(localStorageServiceProvider);
@@ -386,8 +391,10 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                         ),
                         const SizedBox(height: 14),
 
-                        if (!SupabaseConfig.isProductionEnv &&
-                            !SupabaseConfig.hasRemoteConfiguration) ...[
+                        if (!resolveAuthRepository(context).isProductionEnv &&
+                            !resolveAuthRepository(
+                              context,
+                            ).hasRemoteConfiguration) ...[
                           Row(
                             children: [
                               Expanded(child: Divider(color: c.hairline)),

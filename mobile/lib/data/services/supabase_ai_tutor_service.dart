@@ -8,16 +8,6 @@ import 'i_ai_tutor_service.dart';
 import 'demo_ai_tutor_service.dart';
 import '../../core/config/supabase_config.dart';
 
-/// Raised when the AI edge function is reachable but refuses or fails the chat
-/// request. Chat has no deterministic fallback content, so the UI must surface
-/// a clear, recoverable error instead of pretending the AI answered.
-class AITutorUnavailableException implements Exception {
-  final String message;
-  const AITutorUnavailableException(this.message);
-  @override
-  String toString() => message;
-}
-
 typedef TutorInvokeFunction =
     Future<FunctionResponse> Function(
       String functionName, {
@@ -181,7 +171,7 @@ class SupabaseAITutorService implements IAITutorService {
   Future<FunctionResponse> _invokeTutor({
     required String language,
     required Map<String, dynamic> body,
-  }) {
+  }) async {
     final headers = <String, String>{'X-Tutor-Language': language};
     final invoker = _invokeFunction;
     if (invoker != null) {
@@ -192,7 +182,7 @@ class SupabaseAITutorService implements IAITutorService {
       ).timeout(_requestTimeout);
     }
 
-    final client = Supabase.instance.client;
+    final client = await SupabaseConfig.requireClientAsync();
     final token = client.auth.currentSession?.accessToken;
     if (token != null) {
       headers['Authorization'] = 'Bearer $token';
@@ -366,8 +356,12 @@ class SupabaseAITutorService implements IAITutorService {
           summary: (data['summary'] as String?) ?? '',
           objective: (data['objective'] as String?) ?? '',
           estimatedMinutes: (data['estimatedMinutes'] as num?)?.toInt() ?? 15,
-          steps: data['steps'] is List ? data['steps'] : const [],
-          questions: data['questions'] is List ? data['questions'] : const [],
+          steps: data['steps'] is List
+              ? data['steps'] as List<dynamic>
+              : const <dynamic>[],
+          questions: data['questions'] is List
+              ? data['questions'] as List<dynamic>
+              : const <dynamic>[],
           isAiGenerated: data['isAiGenerated'] == true,
           isFallback: isFallback,
           isDeterministicFallback: isDeterministic,

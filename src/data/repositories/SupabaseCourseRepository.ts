@@ -6,6 +6,7 @@ import { readApprovedLessonMedia } from '@/domain/entities/LessonMedia';
 import { SubjectType } from '@/core/types/common';
 import { isDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import { supabase, isSupabaseConfigured } from '@/core/config/supabase';
+import { fetchAllPostgrestPages } from '@/core/utils/postgrestPagination';
 
 const normalizeSubjectValue = (value: string): SubjectType | null => {
   const v = value.trim().toLowerCase();
@@ -80,18 +81,21 @@ export class SupabaseCourseRepository implements ICourseRepository {
 
     try {
       await this.requireAuthenticatedUser();
-      const [courses, lessons] = await Promise.all([
-        supabase.from('courses').select('*').eq('is_active', true).order('title'),
-        supabase.from('learner_lessons').select('id, course_id').order('id'),
+      const [coursesData, lessonsData] = await Promise.all([
+        fetchAllPostgrestPages<Record<string, unknown>>(() =>
+          supabase.from('courses').select('*').eq('is_active', true).order('title') as never,
+        ),
+        fetchAllPostgrestPages<{ id: string; course_id: string }>(() =>
+          supabase.from('learner_lessons').select('id, course_id').order('id') as never,
+        ),
       ]);
-      if (courses.error || lessons.error) throw courses.error ?? lessons.error;
       const byCourse = new Map<string, string[]>();
-      for (const lesson of lessons.data ?? []) {
+      for (const lesson of lessonsData ?? []) {
         const ids = byCourse.get(lesson.course_id) ?? [];
         ids.push(lesson.id);
         byCourse.set(lesson.course_id, ids);
       }
-      return (courses.data ?? []).map((row) => {
+      return (coursesData ?? []).map((row) => {
         const course = mapCourseRow(row);
         const published = byCourse.get(course.id) ?? [];
         return {
@@ -114,16 +118,18 @@ export class SupabaseCourseRepository implements ICourseRepository {
 
     try {
       await this.requireAuthenticatedUser();
-      const [courseRes, lessonsRes] = await Promise.all([
+      const [courseRes, lessonsData] = await Promise.all([
         supabase.from('courses').select('*').eq('id', courseId).maybeSingle(),
-        supabase.from('learner_lessons').select('id').eq('course_id', courseId).order('id'),
+        fetchAllPostgrestPages<{ id: string }>(() =>
+          supabase.from('learner_lessons').select('id').eq('course_id', courseId).order('id') as never,
+        ),
       ]);
 
       if (courseRes.error) throw courseRes.error;
       if (!courseRes.data) return null;
 
       const course = mapCourseRow(courseRes.data);
-      const published = (lessonsRes.data ?? []).map((l) => l.id as string);
+      const published = (lessonsData ?? []).map((l) => l.id as string);
       return {
         ...course,
         lessons: published,
@@ -160,11 +166,11 @@ export class SupabaseCourseRepository implements ICourseRepository {
         courseId: s.course_id,
         name: s.name,
         ...(typeof s.name_ru === 'string' && s.name_ru ? { nameRu: s.name_ru } : {}),
-        code: s.code,
+        code: s.code || '',
         description: s.description || '',
         ...(typeof s.description_ru === 'string' && s.description_ru ? { descriptionRu: s.description_ru } : {}),
         order: s.order_index ?? 0,
-        orderIndex: s.order_index,
+        orderIndex: s.order_index ?? 0,
         iconName: s.icon_name || 'Target',
       }));
     } catch (error) {
@@ -198,7 +204,10 @@ export class SupabaseCourseRepository implements ICourseRepository {
         id: q.id,
         courseId: q.course_id,
         skillId: q.skill_id,
-        skillDomain: typeof q.skill_domain === 'string' && q.skill_domain ? q.skill_domain : undefined,
+        skillDomain:
+          typeof q.skill_domain === 'string' && q.skill_domain
+            ? (q.skill_domain as Question['skillDomain'])
+            : undefined,
         cefrLevel: typeof q.cefr_level === 'string' && q.cefr_level ? (q.cefr_level as CefrLevelId) : undefined,
         topic: typeof q.topic === 'string' && q.topic ? q.topic : undefined,
         questionType:
@@ -215,7 +224,10 @@ export class SupabaseCourseRepository implements ICourseRepository {
         // The answer key is intentionally not exposed to the learner client.
         correctIndex: undefined,
         media: readApprovedLessonMedia(q.media),
-        difficulty: q.difficulty || 'medium',
+        difficulty:
+          q.difficulty === 'easy' || q.difficulty === 'medium' || q.difficulty === 'hard'
+            ? q.difficulty
+            : 'medium',
         explanation: '',
         formulaLatex: q.formula_latex || undefined,
         audioSimText: q.audio_sim_text || undefined,

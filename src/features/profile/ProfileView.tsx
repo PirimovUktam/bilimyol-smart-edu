@@ -5,7 +5,6 @@ import { Bell, BookOpen, Compass, KeyRound, LogOut, Save, ShieldCheck, Sparkles 
 import { useAuth } from '@/core/context/AuthContext';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useCourseStore } from '@/app/store/useCourseStore';
-import { supabaseLearnerRepository } from '@/data/repositories/SupabaseLearnerRepository';
 import type { DailyTimeCommitment, InitialLevel, OnboardingGoal } from '@/core/types/common';
 import type { LearnerProfile } from '@/domain/entities/LearnerProfile';
 import type { Course } from '@/domain/entities/Course';
@@ -321,7 +320,7 @@ function ReminderPreferences() {
   useEffect(() => {
     let active = true;
     setError('');
-    void supabaseLearnerRepository.getLearningReminders().then(
+    void useLearnerStore.getState().getLearningReminders().then(
       (value) => { if (active) setEnabled(value); },
       () => { if (active) setError(t('profile.reminderLoadFailed')); },
     );
@@ -332,7 +331,7 @@ function ReminderPreferences() {
     setSaving(true);
     setError('');
     try {
-      setEnabled(await supabaseLearnerRepository.setLearningReminders(next));
+      setEnabled(await useLearnerStore.getState().setLearningReminders(next));
     } catch {
       setError(t('profile.reminderSaveFailed'));
     } finally {

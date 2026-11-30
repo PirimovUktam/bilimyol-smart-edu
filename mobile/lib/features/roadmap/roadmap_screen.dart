@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../app/curriculum_catalog.dart';
 import '../../app/providers.dart';
 import '../../core/l10n/app_strings.dart';
 import '../../core/theme/app_semantic_colors.dart';
@@ -13,40 +14,12 @@ import '../../core/widgets/bilimyol_bottom_nav.dart';
 import '../../core/widgets/edtech_reveal.dart';
 import '../../core/widgets/edtech_section_header.dart';
 import '../../core/widgets/friendly_error_state.dart';
-import '../../data/datasources/english/a1_lessons_data.dart';
-import '../../data/datasources/english/a2_lessons_data.dart';
-import '../../data/datasources/english/b1_lessons_data.dart';
-import '../../data/datasources/english/cefr_skeleton_data.dart';
 import '../../domain/entities/learner_profile.dart';
 import '../../domain/entities/learning_path_node.dart';
 import '../../domain/entities/lesson.dart';
 import '../../domain/personalization/skill_scoring_engine.dart';
 import '../lesson/flashcard_deck_widget.dart';
 import '../reinforcement/reinforcement_sheet.dart';
-
-const List<LessonFlashcard> _englishAllFlashcards = [
-  ...a1AllFlashcards,
-  ...a2AllFlashcards,
-  ...b1AllFlashcards,
-];
-
-final Map<String, String> _englishCardLessonIdMap = _buildCardLessonIdMap();
-
-Map<String, String> _buildCardLessonIdMap() {
-  final map = <String, String>{};
-  for (final lesson in [
-    ...a1LessonsData.values,
-    ...a2LessonsData.values,
-    ...b1LessonsData.values,
-  ]) {
-    for (final step in lesson.steps) {
-      for (final card in step.flashcards ?? const <LessonFlashcard>[]) {
-        map[card.id] = lesson.id;
-      }
-    }
-  }
-  return map;
-}
 
 class RoadmapScreen extends ConsumerStatefulWidget {
   const RoadmapScreen({super.key});
@@ -59,15 +32,23 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
   @override
   void initState() {
     super.initState();
-    WidgetsBinding.instance.addPostFrameCallback((_) {
-      if (!mounted) return;
-      final activeCourse = ref.read(courseStateNotifierProvider).activeCourse;
-      if (activeCourse != null) {
-        ref
-            .read(roadmapStateNotifierProvider.notifier)
-            .loadRoadmap(activeCourse.id);
-      }
-    });
+    ref.listenManual<String?>(
+      courseStateNotifierProvider.select((s) => s.activeCourse?.id),
+      (_, courseId) {
+        if (courseId == null || courseId.isEmpty) return;
+        WidgetsBinding.instance.addPostFrameCallback((_) {
+          if (!mounted) return;
+          final currentRoadmapCourseId =
+              ref.read(roadmapStateNotifierProvider).valueOrNull?.courseId;
+          if (currentRoadmapCourseId != courseId) {
+            ref
+                .read(roadmapStateNotifierProvider.notifier)
+                .loadRoadmap(courseId);
+          }
+        });
+      },
+      fireImmediately: true,
+    );
   }
 
   String _resolveLang(BuildContext context) {
@@ -96,13 +77,13 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
             node.targetLessonId!.trim().isNotEmpty)
           node.targetLessonId!,
     };
-    final filtered = _englishAllFlashcards.where((card) {
-      final lessonId = _englishCardLessonIdMap[card.id];
+    final filtered = englishCatalogAllFlashcards.where((card) {
+      final lessonId = englishCatalogCardLessonIdMap[card.id];
       return lessonId == null || unlockedLessonIds.contains(lessonId);
     }).toList();
     return filtered.isNotEmpty
         ? filtered
-        : _englishAllFlashcards.take(2).toList();
+        : englishCatalogAllFlashcards.take(2).toList();
   }
 
   void _openSrsFlashcardsModal(
@@ -353,7 +334,9 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
           ),
         ],
       ),
-      bottomNavigationBar: const BilimYolBottomNav(currentIndex: 1),
+      bottomNavigationBar: BilimYolShellScope.isInShell(context)
+          ? null
+          : const BilimYolBottomNav(currentIndex: 1),
       body: SafeArea(
         child: Center(
           child: ConstrainedBox(
@@ -815,8 +798,8 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                     const SizedBox(height: 2),
                     Text(
                       isRu
-                          ? 'Закрепляйте ${_englishAllFlashcards.length} карточек $wiredRangeLabel по режиму SRS • ${unlockedFlashcards.length} открыто'
-                          : '$wiredRangeLabel bosqichlaridagi ${_englishAllFlashcards.length} ta so‘z va iborani SRS asosida takrorlang • ${unlockedFlashcards.length} ta ochiq',
+                          ? 'Закрепляйте ${englishCatalogAllFlashcards.length} карточек $wiredRangeLabel по режиму SRS • ${unlockedFlashcards.length} открыто'
+                          : '$wiredRangeLabel bosqichlaridagi ${englishCatalogAllFlashcards.length} ta so‘z va iborani SRS asosida takrorlang • ${unlockedFlashcards.length} ta ochiq',
                       style: AppTypography.ui(
                         fontSize: 11.5,
                         color: c.graphite,

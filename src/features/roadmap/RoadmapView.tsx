@@ -21,9 +21,12 @@ import { useCourseStore } from '@/app/store/useCourseStore';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
 import { resolveNextLearningLesson, resolveRoadmapNodeLessonId } from '@/app/router/lessonResolution';
-import { ENGLISH_FLASHCARD_SRS_META } from '@/data/datasources/english/flashcardSrsMeta';
-import { ENGLISH_CEFR_LEVELS } from '@/data/datasources/english/curriculum';
-import { supabaseLessonRepository } from '@/data/repositories/SupabaseLessonRepository';
+import {
+  ENGLISH_CEFR_LEVELS,
+  ENGLISH_FLASHCARD_SRS_META,
+  type EnglishFlashcardDeckModule,
+  loadEnglishFlashcardDeck,
+} from '@/app/curriculum/englishCatalog';
 import type { LessonFlashcard } from '@/domain/entities/Lesson';
 import type { LearningPathNode } from '@/domain/entities/LearningPathNode';
 import type { CefrLevelId, Question } from '@/domain/entities/Question';
@@ -75,13 +78,13 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
     cards: LessonFlashcard[];
     startEmpty: boolean;
   }>({ cards: [], startEmpty: false });
-  const flashcardDeckPromiseRef = useRef<Promise<typeof import('@/data/datasources/english/flashcards')> | null>(null);
+  const flashcardDeckPromiseRef = useRef<Promise<EnglishFlashcardDeckModule> | null>(null);
   const srsHubOpenTokenRef = useRef(0);
   const courseId = course?.id;
   const isEnglishCourse = courseId === 'course_eng_01';
 
   const loadFlashcardDeck = () => {
-    flashcardDeckPromiseRef.current ??= import('@/data/datasources/english/flashcards').catch((err) => {
+    flashcardDeckPromiseRef.current ??= loadEnglishFlashcardDeck().catch((err) => {
       flashcardDeckPromiseRef.current = null;
       throw err;
     });
@@ -202,9 +205,9 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
     try {
       const baseNode = resolveRoadmapPracticeBaseNode(nodes, node);
       const targetLessonId = node.targetLessonId || baseNode?.targetLessonId;
-      const linked = targetLessonId
-        ? await supabaseLessonRepository.getLessonById(targetLessonId)
-        : await supabaseLessonRepository.getLessonByCourseAndSkill(node.courseId, node.skillId);
+      const linked = await useRoadmapStore
+        .getState()
+        .resolvePracticeLesson(node.courseId, node.skillId, targetLessonId);
       if (
         !linked ||
         linked.courseId !== node.courseId ||

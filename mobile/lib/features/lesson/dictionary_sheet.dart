@@ -78,16 +78,16 @@ class _DictionarySheetState extends State<DictionarySheet> {
       final definitions = <({String part, String text, String? example})>[];
       String? phonetic;
       if (body is List) {
-        for (final item in body.take(4).whereType<Map>()) {
+        for (final item in body.take(4).whereType<Map<Object?, Object?>>()) {
           final pronunciation = item['phonetic'];
           if (pronunciation is String) phonetic ??= pronunciation;
           final meanings = item['meanings'];
           if (meanings is! List) continue;
-          for (final meaning in meanings.take(6).whereType<Map>()) {
+          for (final meaning in meanings.take(6).whereType<Map<Object?, Object?>>()) {
             final options = meaning['definitions'];
             if (options is! List) continue;
             final entry = options
-                .whereType<Map>()
+                .whereType<Map<Object?, Object?>>()
                 .where(
                   (value) =>
                       value['definition'] is String &&

@@ -5,20 +5,17 @@ import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../app/curriculum_catalog.dart';
 import '../../app/providers.dart';
-import '../../core/config/supabase_config.dart';
 import '../../core/l10n/app_strings.dart';
 import '../../core/theme/app_semantic_colors.dart';
 import '../../core/theme/app_typography.dart';
 import '../../core/widgets/app_badge.dart';
 import '../../core/widgets/bilimyol_bottom_nav.dart';
 import '../../core/widgets/yolchi_ai_mascot.dart';
-import '../../data/datasources/demo_ai_data.dart';
-import '../../data/datasources/lessons_data.dart';
-import '../../data/services/i_ai_tutor_service.dart';
-import '../../data/services/supabase_ai_tutor_service.dart';
 import '../../domain/entities/lesson.dart';
 import '../../domain/entities/question.dart';
+import '../../domain/services/i_ai_tutor_service.dart';
 import '../lesson/interactive_lesson_screen.dart';
 import 'ai_tutor_chat_provider.dart';
 import 'yolchi_bubble.dart';
@@ -393,7 +390,7 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
         chatState.lastLatencyMs,
       );
       statusVariant = AppBadgeVariant.emerald;
-    } else if (SupabaseConfig.isDemoModeActive) {
+    } else if (ref.watch(authRepositoryProvider).isDemoModeActive) {
       statusLabel = chatState.lastIsFallback
           ? '${s.aiTutorStatusDemo} · ${s.aiTutorStatusOfflineFallback}'
           : s.aiTutorStatusDemo;
@@ -506,7 +503,8 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
                 ),
             ],
           ),
-          bottomNavigationBar: widget.lesson == null
+          bottomNavigationBar:
+              (widget.lesson == null && !BilimYolShellScope.isInShell(context))
               ? const BilimYolBottomNav(currentIndex: 2)
               : null,
           body: SafeArea(

@@ -11,7 +11,6 @@ import { AdaptiveCycleEngine } from '@/domain/personalization/AdaptiveCycleEngin
 import { usesMathMastery } from '@/domain/personalization/learningStart';
 import { SkillScoringEngine } from '@/domain/personalization/SkillScoringEngine';
 import type { DailyActivitySummary } from '@/domain/repositories/ILearnerRepository';
-import { supabaseLearnerRepository } from '@/data/repositories/SupabaseLearnerRepository';
 import { Badge } from '@/presentation/components/Badge';
 import { Button } from '@/presentation/components/Button';
 import { Card } from '@/presentation/components/Card';
@@ -42,12 +41,12 @@ export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeM
     let active = true;
     setActivity(null);
     setFailed(false);
-    void supabaseLearnerRepository.getDailyActivity(period).then(
+    void useLearnerStore.getState().getDailyActivity(period).then(
       (days) => { if (active) setActivity(days); },
       () => { if (active) setFailed(true); },
     );
     return () => { active = false; };
-  }, [period, retry]);
+  }, [period, retry, profile]);
 
   const totals = activity?.reduce((total, day) => ({
     questions: total.questions + (day.questionsAnswered ?? 0),

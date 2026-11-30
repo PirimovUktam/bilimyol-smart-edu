@@ -9,9 +9,8 @@ import { useLessonStore } from '@/app/store/useLessonStore';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
 import { useAuth } from '@/core/context/AuthContext';
 import { readTutorHistory, writeTutorHistory, type TutorMessage } from '@/core/runtime/tutorHistory';
-import { supabaseLearnerRepository } from '@/data/repositories/SupabaseLearnerRepository';
-import { GeminiAITutorService, GeminiAIServiceError } from '@/data/services/GeminiAITutorService';
-import type { AITutorTelemetry, GeneratedQuestionResponse } from '@/data/services/IAITutorService';
+import { aiTutorClient, GeminiAIServiceError } from '@/app/services/aiTutorClient';
+import type { AITutorTelemetry, GeneratedQuestionResponse } from '@/domain/services/IAITutorService';
 import type { SubmitAnswerAttemptResult } from '@/domain/repositories/ILearnerRepository';
 import { getLocalizedSkillName } from '@/domain/entities/Skill';
 import type { MessageKey } from '@/core/locales/messages';
@@ -23,7 +22,7 @@ import { Formula, LearningText } from '@/presentation/components/LearningText';
 import { PageHeader } from '@/presentation/components/PageHeader';
 import { YolchiAIMascot } from '@/presentation/components/YolchiAIMascot';
 
-const tutor = new GeminiAITutorService();
+const tutor = aiTutorClient;
 const AI_TUTOR_TIMEOUT_MS = 25000;
 
 function formatChatProviderStatus(
@@ -410,7 +409,7 @@ export function TutorConversation({
     if (!activeQuestion || quickPractice.submitting || quickPractice.result) return;
     setQuickPractice((prev) => (prev ? { ...prev, selectedIndex, submitting: true, error: null } : prev));
     try {
-      const result = await supabaseLearnerRepository.submitAIPracticeAttempt({
+      const result = await useLearnerStore.getState().submitAIPracticeAttempt({
         itemId: activeQuestion.practiceItemId ?? activeQuestion.id,
         selectedIndex,
         courseId: activeQuestion.courseId,

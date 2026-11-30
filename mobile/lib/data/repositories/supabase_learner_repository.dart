@@ -8,6 +8,7 @@ import '../../domain/entities/question.dart';
 import '../../domain/entities/skill_score.dart';
 import '../../domain/personalization/skill_scoring_engine.dart';
 import '../../core/config/supabase_config.dart';
+import '../../core/network/postgrest_pagination.dart';
 import '../../core/storage/local_storage_service.dart';
 import '../../core/utils/attempt_uuid.dart';
 import 'in_memory_learner_repository.dart';
@@ -18,6 +19,14 @@ class SupabaseLearnerRepository extends ILearnerRepository {
     r'^https://[^\s<>"]+$',
     caseSensitive: false,
   );
+
+  static String _safeString(Object? raw, [String fallback = '']) =>
+      raw is String ? raw : (raw?.toString() ?? fallback);
+
+  static String? _nullableString(Object? raw) => raw is String ? raw : null;
+
+  static int _safeInt(Object? raw, [int fallback = 0]) =>
+      raw is num && raw.isFinite ? raw.toInt() : fallback;
 
   static String? _sanitizeAvatarUrl(Object? raw) {
     if (raw is! String) return null;
@@ -42,7 +51,11 @@ class SupabaseLearnerRepository extends ILearnerRepository {
   LocalStorageService get _storage => _fallbackRepo.storage;
 
   SupabaseClient get _client =>
-      _clientOverride ?? SupabaseConfig.client ?? Supabase.instance.client;
+      _clientOverride ?? SupabaseConfig.requireClient();
+
+  Future<SupabaseClient> _requireClientAsync() async =>
+      _clientOverride ??
+      await SupabaseConfig.requireClientAsync(storage: _storage);
 
   @override
   bool get supportsNodeCompletion => SupabaseConfig.isDemoModeActive;
@@ -62,11 +75,11 @@ class SupabaseLearnerRepository extends ILearnerRepository {
     int? selectedIndex,
     bool restart = false,
   }) async {
-    final client = _client;
+    final client = await _requireClientAsync();
     if (client.auth.currentUser == null) {
       throw StateError('Autentifikatsiyadan o‘tilmagan.');
     }
-    final data = await client.rpc(
+    final Object? rawData = await client.rpc<Object?>(
       'advance_placement',
       params: {
         'p_course_id': courseId,
@@ -77,52 +90,68 @@ class SupabaseLearnerRepository extends ILearnerRepository {
         },
         if (restart) 'p_restart': true,
       },
-    ) as Map<String, dynamic>;
-    final question = data['question'] as Map<String, dynamic>?;
-    final result = data['result'] as Map<String, dynamic>?;
+    );
+    if (rawData is! Map) {
+      throw const FormatException('Malformed advance_placement response.');
+    }
+    final data = Map<String, dynamic>.from(rawData);
+    final rawQuestion = data['question'];
+    final question = rawQuestion is Map
+        ? Map<String, dynamic>.from(rawQuestion)
+        : null;
+    final rawResult = data['result'];
+    final result = rawResult is Map
+        ? Map<String, dynamic>.from(rawResult)
+        : null;
     Map<String, SkillScore>? parsedResultSkills;
     if (result != null && result['skill_scores'] is Map) {
       parsedResultSkills = _parseSkillScoreMap(
         courseId,
-        result['skill_scores'] as Map,
+        result['skill_scores'] as Map<Object?, Object?>,
       );
     }
+    final rawAnswers = result != null && result['answers'] is List
+        ? result['answers'] as List<Object?>
+        : const <Object?>[];
     return PlacementSession(
-      id: data['session_id'] as String,
-      questionNumber: data['question_number'] as int,
-      totalQuestions: data['total_questions'] as int,
+      id: _safeString(data['session_id']),
+      questionNumber: _safeInt(data['question_number'], 1),
+      totalQuestions: _safeInt(data['total_questions'], 8),
       question: question == null
           ? null
           : SupabaseCourseRepository.questionFromRow(question),
       result: result == null
           ? null
           : CompletedPlacement(
-              attemptId: result['attempt_id'] as String,
-              weakestSkillId: result['weakest_skill_id'] as String? ?? '',
+              attemptId: _safeString(result['attempt_id']),
+              weakestSkillId: _nullableString(result['weakest_skill_id']) ?? '',
               overallScore: (result['score'] as num?)?.toInt(),
-              placementCefr: result['placement_cefr'] as String?,
-              assessedCefr: result['assessed_cefr'] as String?,
-              unlockedCefrFloor: result['unlocked_cefr_floor'] as String?,
+              placementCefr: _nullableString(result['placement_cefr']),
+              assessedCefr: _nullableString(result['assessed_cefr']),
+              unlockedCefrFloor: _nullableString(result['unlocked_cefr_floor']),
               skillScores: parsedResultSkills,
-              completedAt: DateTime.parse(result['completed_at'] as String),
-              review: (result['answers'] as List)
+              completedAt:
+                  DateTime.tryParse(_safeString(result['completed_at'])) ??
+                  DateTime.now(),
+              review: rawAnswers
+                  .whereType<Map<Object?, Object?>>()
                   .map((answer) {
-                    final row = answer as Map<String, dynamic>;
+                    final row = Map<String, dynamic>.from(answer);
                     return PlacementReview(
                       submission: QuestionAnswerSubmission(
-                        questionId: row['question_id'] as String,
-                        selectedIndex: row['selected_index'] as int,
-                        isCorrect: row['is_correct'] as bool,
-                        timeSpentSeconds: row['time_spent_seconds'] as int,
+                        questionId: _safeString(row['question_id']),
+                        selectedIndex: _safeInt(row['selected_index']),
+                        isCorrect: row['is_correct'] == true,
+                        timeSpentSeconds: _safeInt(row['time_spent_seconds']),
                       ),
-                      question: row['question_text'] as String,
-                      questionRu: row['question_text_ru'] as String?,
-                      selected: row['selected_option'] as String,
-                      selectedRu: row['selected_option_ru'] as String?,
-                      correct: row['correct_option'] as String,
-                      correctRu: row['correct_option_ru'] as String?,
-                      explanation: row['explanation'] as String,
-                      explanationRu: row['explanation_ru'] as String?,
+                      question: _safeString(row['question_text']),
+                      questionRu: _nullableString(row['question_text_ru']),
+                      selected: _safeString(row['selected_option']),
+                      selectedRu: _nullableString(row['selected_option_ru']),
+                      correct: _safeString(row['correct_option']),
+                      correctRu: _nullableString(row['correct_option_ru']),
+                      explanation: _nullableString(row['explanation']) ?? '',
+                      explanationRu: _nullableString(row['explanation_ru']),
                     );
                   })
                   .toList(growable: false),
@@ -147,7 +176,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
       return _fallbackRepo.getProfile();
     }
     try {
-      final client = _client;
+      final client = await _requireClientAsync();
       final user = client.auth.currentUser;
       if (user == null) {
         throw Exception('Autentifikatsiyadan o‘tilmagan.');
@@ -163,9 +192,9 @@ class SupabaseLearnerRepository extends ILearnerRepository {
       if (userProfile == null ||
           userProfile['first_name'] == null ||
           userProfile['first_name'] == 'Foydalanuvchi') {
-        final metaFirst = (user.userMetadata?['first_name'] as String? ?? '')
+        final metaFirst = (_nullableString(user.userMetadata?['first_name']) ?? '')
             .trim();
-        final metaLast = (user.userMetadata?['last_name'] as String? ?? '')
+        final metaLast = (_nullableString(user.userMetadata?['last_name']) ?? '')
             .trim();
         final resolvedFirst = metaFirst.isNotEmpty
             ? metaFirst
@@ -177,7 +206,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
             ? '$resolvedFirst $resolvedLast'
             : resolvedFirst;
 
-        final editableProfile = {
+        final editableProfile = <String, dynamic>{
           'first_name': resolvedFirst,
           'last_name': resolvedLast,
           'display_name': resolvedDisplay,
@@ -209,44 +238,65 @@ class SupabaseLearnerRepository extends ILearnerRepository {
             .single();
       }
 
-      // Fetch learner profile
-      final learnerData = await client
+      // Execute independent learner queries concurrently and paginate multi-row
+      // tables past PostgREST max_rows = 1000 (`FIX-P1-37` + `FIX-P1-42`).
+      final learnerFuture = client
           .from('learner_profiles')
           .select()
           .eq('user_id', user.id)
           .maybeSingle();
-
-      // Fetch gamification profile
-      final gamifyData = await client
+      final gamifyFuture = client
           .from('gamification_profiles')
           .select()
           .eq('user_id', user.id)
           .maybeSingle();
+      final scoresFuture = fetchAllPostgrestPages(
+        (from, to) => client
+            .from('learner_skill_scores')
+            .select()
+            .eq('user_id', user.id)
+            .range(from, to),
+      );
+      final progressFuture = fetchAllPostgrestPages(
+        (from, to) => client
+            .from('lesson_progress')
+            .select('lesson_id')
+            .eq('user_id', user.id)
+            .eq('status', 'completed')
+            .range(from, to),
+      );
+      final reinfFuture = fetchAllPostgrestPages(
+        (from, to) => client
+            .from('reinforcement_attempts')
+            .select('reinforcement_node_id')
+            .eq('user_id', user.id)
+            .eq('is_correct', true)
+            .range(from, to),
+      );
 
-      // Fetch skill scores
-      final scoreRows = await client
-          .from('learner_skill_scores')
-          .select()
-          .eq('user_id', user.id);
+      final parallelResults = await Future.wait<Object?>([
+        learnerFuture,
+        gamifyFuture,
+        scoresFuture,
+        progressFuture,
+        reinfFuture,
+      ]);
 
-      // Fetch completed lessons
-      final progressRows = await client
-          .from('lesson_progress')
-          .select('lesson_id')
-          .eq('user_id', user.id)
-          .eq('status', 'completed');
-
-      // Fetch completed reinforcements
-      final reinfRows = await client
-          .from('reinforcement_attempts')
-          .select('reinforcement_node_id')
-          .eq('user_id', user.id)
-          .eq('is_correct', true);
+      final learnerData = parallelResults[0] is Map
+          ? Map<String, dynamic>.from(parallelResults[0] as Map<Object?, Object?>)
+          : null;
+      final gamifyData = parallelResults[1] is Map
+          ? Map<String, dynamic>.from(parallelResults[1] as Map<Object?, Object?>)
+          : null;
+      final scoreRows = parallelResults[2] as List<Map<String, dynamic>>;
+      final progressRows = parallelResults[3] as List<Map<String, dynamic>>;
+      final reinfRows = parallelResults[4] as List<Map<String, dynamic>>;
 
       final Map<String, Map<String, SkillScore>> scoresByCourse = {};
       for (final row in scoreRows) {
-        final courseId = row['course_id'] as String;
-        final skillId = row['skill_id'] as String;
+        final courseId = _safeString(row['course_id']);
+        final skillId = _safeString(row['skill_id']);
+        if (courseId.isEmpty || skillId.isEmpty) continue;
         final attemptCount = (row['attempt_count'] as num?)?.toInt();
         final confidence = _parseConfidence(
           row['confidence'],
@@ -256,10 +306,12 @@ class SupabaseLearnerRepository extends ILearnerRepository {
         scoresByCourse[courseId]![skillId] = SkillScore(
           skillId: skillId,
           courseId: courseId,
-          score: (row['score'] as num).toInt(),
-          lastUpdated: DateTime.parse(
-            row['last_updated'],
-          ).millisecondsSinceEpoch,
+          score: _safeInt(row['score']),
+          lastUpdated:
+              DateTime.tryParse(
+                _safeString(row['last_updated']),
+              )?.millisecondsSinceEpoch ??
+              0,
           masteryLevel: _parseMasteryLevel(row['mastery_level']),
           isWeakestFocus: row['is_weakest_focus'] == true,
           attemptCount: attemptCount,
@@ -267,55 +319,59 @@ class SupabaseLearnerRepository extends ILearnerRepository {
         );
       }
 
-      final completedLessonIds =
-          (progressRows as List?)
-              ?.map((e) => e['lesson_id'] as String)
-              .toList() ??
-          [];
+      final completedLessonIds = progressRows
+          .map((e) => _safeString(e['lesson_id']))
+          .where((id) => id.isNotEmpty)
+          .toList();
 
       var completedNodeIds = List<String>.from(completedLessonIds);
       if (completedLessonIds.isNotEmpty) {
-        final nodeRows = await client
-            .from('roadmap_nodes')
-            .select('id, target_lesson_id')
-            .inFilter('target_lesson_id', completedLessonIds)
-            .eq('is_active', true);
+        final nodeRows = await fetchPostgrestInChunks<String>(
+          completedLessonIds,
+          (chunk) => fetchAllPostgrestPages(
+            (from, to) => client
+                .from('roadmap_nodes')
+                .select('id, target_lesson_id')
+                .inFilter('target_lesson_id', chunk)
+                .eq('is_active', true)
+                .range(from, to),
+          ),
+        );
         completedNodeIds = [
           ...<String>{
             ...completedNodeIds,
-            ...(nodeRows as List).map((row) => row['id'] as String),
+            ...nodeRows
+                .map((row) => _safeString(row['id']))
+                .where((id) => id.isNotEmpty),
           },
         ];
       }
 
-      final completedReinfIds =
-          (reinfRows as List?)
-              ?.map((e) => e['reinforcement_node_id'] as String)
-              .toList() ??
-          [];
+      final completedReinfIds = reinfRows
+          .map((e) => _safeString(e['reinforcement_node_id']))
+          .where((id) => id.isNotEmpty)
+          .toList();
 
       final firstName =
-          userProfile['first_name'] as String? ??
-          user.userMetadata?['first_name'] as String? ??
+          _nullableString(userProfile['first_name']) ??
+          _nullableString(user.userMetadata?['first_name']) ??
           (user.email != null ? user.email!.split('@').first : 'Foydalanuvchi');
 
+      final rawPlacementScoreMap = learnerData?['placement_score_by_course'];
       final placementScoreByCourse = <String, int>{
-        for (final entry
-            in (learnerData?['placement_score_by_course']
-                        as Map<String, dynamic>? ??
-                    {})
-                .entries)
-          if (entry.value is num) entry.key: (entry.value as num).toInt(),
+        if (rawPlacementScoreMap is Map)
+          for (final entry in rawPlacementScoreMap.entries)
+            if (entry.key is String && entry.value is num)
+              entry.key as String: (entry.value as num).toInt(),
       };
+      final rawPlacementCefrMap = learnerData?['placement_cefr_by_course'];
       final placementCefrByCourse = <String, String>{
-        for (final entry
-            in (learnerData?['placement_cefr_by_course']
-                        as Map<String, dynamic>? ??
-                    {})
-                .entries)
-          if (entry.value is String &&
-              (entry.value as String).trim().isNotEmpty)
-            entry.key: (entry.value as String).trim(),
+        if (rawPlacementCefrMap is Map)
+          for (final entry in rawPlacementCefrMap.entries)
+            if (entry.key is String &&
+                entry.value is String &&
+                (entry.value as String).trim().isNotEmpty)
+              entry.key as String: (entry.value as String).trim(),
       };
       final placementSkillScoresByCourse = <String, Map<String, SkillScore>>{};
       final rawPlacementSkills =
@@ -325,7 +381,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
           if (entry.key is String && entry.value is Map) {
             final parsed = _parseSkillScoreMap(
               entry.key as String,
-              entry.value as Map,
+              entry.value as Map<Object?, Object?>,
             );
             if (parsed.isNotEmpty) {
               placementSkillScoresByCourse[entry.key as String] = parsed;
@@ -339,25 +395,27 @@ class SupabaseLearnerRepository extends ILearnerRepository {
         throw StateError('Faol sessiya o‘zgargan. Qayta kiring.');
       }
 
+      final rawCourseLevels = learnerData?['course_levels'];
       return LearnerProfile(
         id: user.id,
         name: firstName,
         selectedCourseId:
-            learnerData?['selected_course_id'] ?? 'course_math_01',
+            _nullableString(learnerData?['selected_course_id']) ??
+            'course_math_01',
         goal: _parseGoal(learnerData?['goal']),
-        dailyMinutes: (learnerData?['daily_minutes'] as num?)?.toInt() ?? 15,
+        dailyMinutes: _safeInt(learnerData?['daily_minutes'], 15),
         initialLevel: _parseInitialLevel(learnerData?['initial_level']),
         courseLevels: {
-          for (final entry
-              in (learnerData?['course_levels'] as Map<String, dynamic>? ?? {})
-                  .entries)
-            if (InitialLevel.values.any((level) => level.name == entry.value))
-              entry.key: _parseInitialLevel(entry.value),
+          if (rawCourseLevels is Map)
+            for (final entry in rawCourseLevels.entries)
+              if (entry.key is String &&
+                  InitialLevel.values.any((level) => level.name == entry.value))
+                entry.key as String: _parseInitialLevel(entry.value),
         },
-        xp: gamifyData?['xp'] ?? 0,
-        streakDays: gamifyData?['streak_days'] ?? 1,
+        xp: _safeInt(gamifyData?['xp']),
+        streakDays: _safeInt(gamifyData?['streak_days'], 1),
         lastActiveDate:
-            gamifyData?['last_activity_date'] ??
+            _nullableString(gamifyData?['last_activity_date']) ??
             DateTime.now().toIso8601String().split('T').first,
         scoresByCourse: scoresByCourse,
         placementScoreByCourse: placementScoreByCourse,
@@ -395,7 +453,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
     if (client.auth.currentUser == null) {
       throw StateError('Autentifikatsiyadan o‘tilmagan.');
     }
-    await client.rpc(
+    await client.rpc<Object?>(
       'save_course_learning_plan',
       params: {
         'p_course_id': courseId,
@@ -620,7 +678,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
         throw Exception('Autentifikatsiyadan o‘tilmagan.');
       }
 
-      await client.rpc(
+      await client.rpc<Object?>(
         'recalculate_skill_scores',
         params: {'p_course_id': courseId},
       );
@@ -642,7 +700,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
       }
 
       final result = await client
-          .rpc(
+          .rpc<Object?>(
             'save_placement_attempt',
             params: {
               'p_course_id': data.courseId,
@@ -687,7 +745,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
     if (client.auth.currentUser == null) {
       throw StateError('Autentifikatsiyadan o‘tilmagan.');
     }
-    final result = await client.rpc(
+    final result = await client.rpc<Object?>(
       'evaluate_placement_answer',
       params: {
         'p_course_id': courseId,
@@ -721,7 +779,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
         throw ArgumentError('Darsni saqlash uchun courseId talab qilinadi.');
       }
 
-      final result = await client.rpc(
+      final result = await client.rpc<Object?>(
         'complete_lesson',
         params: {'p_lesson_id': lessonId, 'p_course_id': courseId},
       );
@@ -772,7 +830,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
 
     // A signed-in completion must not fall back to demo state: that would make
     // the UI report success while the required remote row was not persisted.
-    final result = await client.rpc(
+    final result = await client.rpc<Object?>(
       'complete_reinforcement',
       params: {
         'p_reinforcement_node_id': reinforcementId,
@@ -912,7 +970,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
     if (user == null) {
       throw Exception('Autentifikatsiyadan o‘tilmagan.');
     }
-    final result = await _client.rpc(
+    final result = await _client.rpc<Object?>(
       'submit_ai_practice_attempt',
       params: {
         'p_item_id': itemId,
@@ -932,7 +990,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
       selectedAnswer: selectedAnswer,
       isCorrect: result['is_correct'] == true,
       timestamp: DateTime.now().millisecondsSinceEpoch,
-      explanation: result['explanation'] as String?,
+      explanation: _nullableString(result['explanation']),
       xpAwarded: 0,
       alreadyProcessed: false,
     );
@@ -998,7 +1056,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
       );
     }
 
-    final rpcRes = await client.rpc(
+    final rpcRes = await client.rpc<Object?>(
       'submit_answer_attempt',
       params: {
         'p_user_id': user.id,
@@ -1029,7 +1087,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
     String? feedbackExplanation;
     if (data['is_correct'] == false) {
       try {
-        final feedback = await client.rpc('get_mistake_feedback', params: {
+        final feedback = await client.rpc<Object?>('get_mistake_feedback', params: {
           'p_course_id': courseId, 'p_skill_id': skillId, 'p_question_id': questionId,
         });
         if (feedback is Map) {
@@ -1057,7 +1115,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
       timestamp: DateTime.now().millisecondsSinceEpoch,
       // The scoring RPC intentionally never returns the answer key.
       correctOption: correctOption,
-      explanation: feedbackExplanation ?? data['explanation'] as String?,
+      explanation: feedbackExplanation ?? _nullableString(data['explanation']),
       newSkillScore: (data['new_skill_score'] as num?)?.toInt(),
       xpAwarded: (data['xp_awarded'] as num?)?.toInt() ?? 0,
       alreadyProcessed: data['already_processed'] == true,
@@ -1079,7 +1137,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
       throw Exception('Autentifikatsiyadan o‘tilmagan.');
     }
 
-    final rows = await client
+    final Object rows = await client
         .from('answer_attempts')
         .select(
           'id, user_id, course_id, skill_id, lesson_id, question_id, '
@@ -1088,22 +1146,25 @@ class SupabaseLearnerRepository extends ILearnerRepository {
         .eq('user_id', user.id)
         .order('created_at', ascending: false)
         .limit(limit);
-    return (rows as List)
-        .whereType<Map>()
+    if (rows is! List) return const <AnswerAttemptRecord>[];
+    return rows
+        .whereType<Map<Object?, Object?>>()
         .map<AnswerAttemptRecord>((raw) {
           final row = Map<String, dynamic>.from(raw);
           return AnswerAttemptRecord(
-            id: row['id'].toString(),
-            courseId: row['course_id'] as String,
-            skillId: row['skill_id'] as String,
-            lessonId: row['lesson_id']?.toString() ?? 'general',
-            questionId: row['question_id'] as String,
-            selectedIndex: (row['selected_index'] as num).toInt(),
-            selectedAnswer: row['selected_answer'] as String? ?? '',
+            id: _safeString(row['id']),
+            courseId: _safeString(row['course_id']),
+            skillId: _safeString(row['skill_id']),
+            lessonId: _nullableString(row['lesson_id']) ?? 'general',
+            questionId: _safeString(row['question_id']),
+            selectedIndex: _safeInt(row['selected_index']),
+            selectedAnswer: _nullableString(row['selected_answer']) ?? '',
             isCorrect: row['is_correct'] == true,
-            timestamp: DateTime.parse(
-              row['created_at'] as String,
-            ).millisecondsSinceEpoch,
+            timestamp:
+                DateTime.tryParse(
+                  _safeString(row['created_at']),
+                )?.millisecondsSinceEpoch ??
+                0,
           );
         })
         .toList(growable: false);
@@ -1115,7 +1176,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
       return _fallbackRepo.getDailyActivity(days);
     }
     try {
-      final client = _client;
+      final client = await _requireClientAsync();
       final user = client.auth.currentUser;
       if (user == null) {
         throw Exception('Autentifikatsiyadan o‘tilmagan.');
@@ -1130,28 +1191,32 @@ class SupabaseLearnerRepository extends ILearnerRepository {
           .split('T')
           .first;
 
-      final rows = await client
-          .from('daily_learning_stats')
-          .select(
-            'activity_date, active_seconds, xp_earned, lessons_completed, '
-            'questions_answered, correct_answers, accuracy_percent',
-          )
-          .eq('user_id', user.id)
-          .gte('activity_date', since)
-          .order('activity_date', ascending: true);
+      final rows = await fetchAllPostgrestPages(
+        (from, to) => client
+            .from('daily_learning_stats')
+            .select(
+              'activity_date, active_seconds, xp_earned, lessons_completed, '
+              'questions_answered, correct_answers, accuracy_percent',
+            )
+            .eq('user_id', user.id)
+            .gte('activity_date', since)
+            .order('activity_date', ascending: true)
+            .range(from, to),
+      );
 
       final byDate = <String, DailyActivitySummary>{};
-      for (final row in (rows as List)) {
-        final date = row['activity_date'] as String;
-        final qAns = (row['questions_answered'] as num?)?.toInt() ?? 0;
-        final cAns = (row['correct_answers'] as num?)?.toInt() ?? 0;
+      for (final row in rows) {
+        final date = _safeString(row['activity_date']);
+        if (date.isEmpty) continue;
+        final qAns = _safeInt(row['questions_answered']);
+        final cAns = _safeInt(row['correct_answers']);
         final acc = (row['accuracy_percent'] as num?)?.toInt() ??
             (qAns > 0 ? ((cAns * 100) / qAns).round() : 0);
         byDate[date] = DailyActivitySummary(
           date: date,
-          activeMinutes: ((row['active_seconds'] as num?)?.toInt() ?? 0) ~/ 60,
-          xpEarned: (row['xp_earned'] as num?)?.toInt() ?? 0,
-          lessonsCompleted: (row['lessons_completed'] as num?)?.toInt() ?? 0,
+          activeMinutes: _safeInt(row['active_seconds']) ~/ 60,
+          xpEarned: _safeInt(row['xp_earned']),
+          lessonsCompleted: _safeInt(row['lessons_completed']),
           questionsAnswered: qAns,
           correctAnswers: cAns,
           accuracyPercent: acc,
@@ -1192,7 +1257,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
       if (user == null) {
         throw Exception('Autentifikatsiyadan o‘tilmagan.');
       }
-      final result = await client.rpc(
+      final result = await client.rpc<Object?>(
         'award_xp',
         params: {
           'p_amount': amount,
@@ -1223,7 +1288,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
       if (user == null) {
         throw Exception('Autentifikatsiyadan o‘tilmagan.');
       }
-      final result = await client.rpc(
+      final result = await client.rpc<Object?>(
         'record_learning_activity',
         params: {'p_activity_date': today},
       );

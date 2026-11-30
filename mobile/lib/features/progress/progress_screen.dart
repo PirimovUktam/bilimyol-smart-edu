@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../app/curriculum_catalog.dart';
 import '../../app/providers.dart';
 import '../../core/l10n/app_strings.dart';
 import '../../core/theme/app_semantic_colors.dart';
@@ -13,7 +14,6 @@ import '../../core/widgets/edtech_section_header.dart';
 import '../../core/widgets/friendly_error_state.dart';
 import '../../core/widgets/subject_icon.dart';
 import '../../core/widgets/yolchi_ai_mascot.dart';
-import '../../data/datasources/courses_data.dart';
 import '../../domain/entities/course.dart';
 import '../../domain/personalization/learning_start.dart';
 import '../../domain/personalization/skill_scoring_engine.dart';
@@ -28,44 +28,8 @@ class ProgressScreen extends ConsumerStatefulWidget {
 
 class _ProgressScreenState extends ConsumerState<ProgressScreen> {
   String _timeframe = 'week';
-  List<DailyActivitySummary> _activity = [];
-  bool _isLoadingActivity = true;
-  bool _activityFailed = false;
-  int _activityGeneration = 0;
 
-  @override
-  void initState() {
-    super.initState();
-    _loadActivity();
-  }
-
-  Future<void> _loadActivity() async {
-    final generation = ++_activityGeneration;
-    if (!mounted) return;
-    setState(() => _isLoadingActivity = true);
-    final days = _timeframe == 'week' ? 7 : 30;
-    try {
-      final repo = ref.read(learnerRepositoryProvider);
-      final data = await repo.getDailyActivity(days);
-      if (mounted && generation == _activityGeneration) {
-        setState(() {
-          _activity = data;
-          _activityFailed = false;
-        });
-      }
-    } catch (_) {
-      if (mounted && generation == _activityGeneration) {
-        setState(() {
-          _activity = [];
-          _activityFailed = true;
-        });
-      }
-    } finally {
-      if (mounted && generation == _activityGeneration) {
-        setState(() => _isLoadingActivity = false);
-      }
-    }
-  }
+  int get _activityDays => _timeframe == 'week' ? 7 : 30;
 
   static AppStrings _resolveStrings(BuildContext context) {
     final localized = Localizations.of<AppStrings>(context, AppStrings);
@@ -88,6 +52,11 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
     final s = _resolveStrings(context);
     final courseState = ref.watch(courseStateNotifierProvider);
     final learnerAsync = ref.watch(learnerStateNotifierProvider);
+    final activityAsync = ref.watch(dailyActivityProvider(_activityDays));
+    final activityList = activityAsync.valueOrNull ?? const <DailyActivitySummary>[];
+    final isLoadingActivity =
+        activityAsync.isLoading && !activityAsync.hasValue;
+    final activityFailed = activityAsync.hasError && !activityAsync.hasValue;
     final activeCourse = courseState.activeCourse;
     final mathPilot = usesMathMastery(mathMasteryCourse);
     final path =
@@ -107,7 +76,6 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
           setState(
             () => _timeframe = _timeframe == 'week' ? 'month' : 'week',
           );
-          _loadActivity();
         },
         child: ConstrainedBox(
           constraints: const BoxConstraints(minHeight: 44),
@@ -166,7 +134,9 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
             ),
         ],
       ),
-      bottomNavigationBar: const BilimYolBottomNav(currentIndex: 3),
+      bottomNavigationBar: BilimYolShellScope.isInShell(context)
+          ? null
+          : const BilimYolBottomNav(currentIndex: 3),
       body: SafeArea(
         child: Center(
           child: ConstrainedBox(
@@ -186,11 +156,11 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
                     ? mathProgress
                     : SkillScoringEngine.computeOverallScore(courseScores);
                 final completedLessons = profile.completedLessonIds.length;
-                final totalMinutes = _activity.fold<int>(
+                final totalMinutes = activityList.fold<int>(
                   0,
                   (acc, d) => acc + d.activeMinutes,
                 );
-                final maxMinutes = _activity.fold<int>(
+                final maxMinutes = activityList.fold<int>(
                   1,
                   (acc, d) => d.activeMinutes > acc ? d.activeMinutes : acc,
                 );
@@ -371,15 +341,15 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
                                 ],
                               ),
                             ),
-                            if (!_isLoadingActivity &&
-                                !_activityFailed &&
-                                _activity.isNotEmpty &&
+                            if (!isLoadingActivity &&
+                                !activityFailed &&
+                                activityList.isNotEmpty &&
                                 totalMinutes > 0 &&
                                 _timeframe == 'month') ...[
                               const SizedBox(height: 6),
                               Text(
                                 s.studyTimeSummary(
-                                  _activity.length,
+                                  activityList.length,
                                   totalMinutes,
                                 ),
                                 style: AppTypography.mono(
@@ -390,14 +360,14 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
                               ),
                             ],
                             const SizedBox(height: 14),
-                            if (_isLoadingActivity)
+                            if (isLoadingActivity)
                               const SizedBox(
                                 height: 130,
                                 child: Center(
                                   child: CircularProgressIndicator(),
                                 ),
                               )
-                            else if (_activityFailed)
+                            else if (activityFailed)
                               ConstrainedBox(
                                 constraints: const BoxConstraints(
                                   minHeight: 130,
@@ -406,7 +376,7 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
                                   child: _buildActivityError(c, s),
                                 ),
                               )
-                            else if (_activity.isEmpty || totalMinutes == 0)
+                            else if (activityList.isEmpty || totalMinutes == 0)
                               ConstrainedBox(
                                 constraints: const BoxConstraints(
                                   minHeight: 110,
@@ -424,14 +394,14 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
                               )
                             else if (_timeframe == 'week')
                               _WeeklyBars(
-                                activity: _activity,
+                                activity: activityList,
                                 maxMinutes: maxMinutes,
                                 c: c,
                                 s: s,
                               )
                             else
                               _MonthlyBars(
-                                activity: _activity,
+                                activity: activityList,
                                 maxMinutes: maxMinutes,
                                 c: c,
                               ),
@@ -728,7 +698,7 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
         ),
         const SizedBox(height: 4),
         TextButton(
-          onPressed: _loadActivity,
+          onPressed: () => ref.invalidate(dailyActivityProvider(_activityDays)),
           style: TextButton.styleFrom(
             minimumSize: const Size(44, 44),
           ),

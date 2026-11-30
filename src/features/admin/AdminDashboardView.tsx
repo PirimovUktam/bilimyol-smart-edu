@@ -26,7 +26,7 @@ import {
   adminContentService,
   AdminLessonRecord,
   AdminQuestionRecord,
-} from '../../data/services/AdminContentService';
+} from '@/app/services/adminCmsClient';
 import { Course, getLocalizedCourseDescription, getLocalizedCourseTitle } from '../../domain/entities/Course';
 import { Skill } from '../../domain/entities/Skill';
 

@@ -1,7 +1,15 @@
+import '@/app/config/runtimeStatus';
 import { create } from 'zustand';
 import { Course } from '@/domain/entities/Course';
 import { Skill } from '@/domain/entities/Skill';
+import type { LearnerProfile } from '@/domain/entities/LearnerProfile';
+import type { ICourseRepository } from '@/domain/repositories/ICourseRepository';
+import type { ILearnerRepository } from '@/domain/repositories/ILearnerRepository';
+import { GetKnowledgeMapUseCase, type KnowledgeMapData } from '@/domain/usecases/GetKnowledgeMapUseCase';
+import { SelectCourseUseCase } from '@/domain/usecases/SelectCourseUseCase';
+import { EntityNotFoundError } from '@/core/errors/DomainError';
 import { supabaseCourseRepository } from '@/data/repositories/SupabaseCourseRepository';
+import { supabaseLearnerRepository } from '@/data/repositories/SupabaseLearnerRepository';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import {
   ACTIVE_COURSE_STORAGE_KEY,
@@ -48,11 +56,12 @@ interface CourseState {
   error: string | null;
   loadCourses: () => Promise<void>;
   selectCourseById: (courseId: string) => Promise<void>;
+  loadKnowledgeMap: (courseId: string) => Promise<KnowledgeMapData>;
   clearSession: () => void;
 }
 
-const courseSelectionError = (courseId: string): Error =>
-  new Error(`Kurs topilmadi: "${courseId}". Mavjud kurslardan birini tanlang.`);
+const courseSelectionError = (courseId: string): EntityNotFoundError =>
+  new EntityNotFoundError('Kurs', courseId);
 
 const invalidateCourseScopedState = (): void => {
   invalidateCourseScopedStores();
@@ -123,7 +132,20 @@ export const useCourseStore = create<CourseState>((set, get) => {
         // Persist before committing the new active course. This keeps a
         // profile read that is already in flight from reverting a newer user
         // choice; the learner store also drops stale writes by operation.
-        await useLearnerStore.getState().setSelectedCourse(activeCourse.id, () => currentOperation === operation);
+        const courseRepoAdapter = Object.assign({}, supabaseCourseRepository, {
+          getCourseById: async (id: string) => courses.find((item) => item.id === id) ?? null,
+        }) as ICourseRepository;
+        const learnerRepoAdapter = Object.assign({}, supabaseLearnerRepository, {
+          updateProfile: async (data: Partial<LearnerProfile>) => {
+            if (data.selectedCourseId) {
+              await useLearnerStore
+                .getState()
+                .setSelectedCourse(data.selectedCourseId, () => currentOperation === operation);
+            }
+            return (useLearnerStore.getState().profile ?? {}) as LearnerProfile;
+          },
+        }) as ILearnerRepository;
+        await new SelectCourseUseCase(courseRepoAdapter, learnerRepoAdapter).execute(activeCourse.id);
         if (currentOperation !== operation) return;
         persistCourseId(activeCourse.id);
         if (currentOperation !== operation) return;
@@ -136,6 +158,11 @@ export const useCourseStore = create<CourseState>((set, get) => {
         set({ isLoading: false, error: err instanceof Error ? err.message : 'Kursni tanlashda xatolik yuz berdi.' });
         throw err;
       }
+    },
+
+    loadKnowledgeMap: async (courseId: string) => {
+      const useCase = new GetKnowledgeMapUseCase(supabaseCourseRepository, supabaseLearnerRepository);
+      return useCase.execute(courseId);
     },
   };
 });

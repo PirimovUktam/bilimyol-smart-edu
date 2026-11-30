@@ -874,7 +874,7 @@ void main() {
                   'goal': 'mastery',
                   'daily_minutes': 15,
                   'initial_level': 'beginner',
-                  'course_levels': {},
+                  'course_levels': <String, String>{},
                 }),
                 200,
                 request: req,

@@ -6,8 +6,10 @@ import 'package:flutter/foundation.dart'
     show ValueListenable, ValueNotifier, visibleForTesting;
 import 'package:supabase_flutter/supabase_flutter.dart';
 
+import '../../domain/personalization/learning_runtime.dart';
 import '../auth/demo_session.dart';
 import '../auth/secure_auth_storage.dart';
+import '../network/timeout_http_client.dart';
 import '../storage/local_storage_service.dart';
 
 class SupabaseConfig {
@@ -24,12 +26,25 @@ class SupabaseConfig {
   static const passwordRecoveryUrl =
       'uz.bilimyol.mobile://auth/reset-password';
 
-  @visibleForTesting
-  static bool? isProductionEnvOverride;
+  static bool? _isProductionEnvOverride;
 
-  static bool get isProductionEnv =>
-      isProductionEnvOverride ??
-      (appEnv.trim().toLowerCase() == 'production');
+  @visibleForTesting
+  static bool? get isProductionEnvOverride => _isProductionEnvOverride;
+
+  @visibleForTesting
+  static set isProductionEnvOverride(bool? value) {
+    _isProductionEnvOverride = value;
+    LearningRuntimeConfig.isProductionEnv =
+        value ?? (appEnv.trim().toLowerCase() == 'production');
+  }
+
+  static bool get isProductionEnv {
+    final resolved =
+        _isProductionEnvOverride ??
+        (appEnv.trim().toLowerCase() == 'production');
+    LearningRuntimeConfig.isProductionEnv = resolved;
+    return resolved;
+  }
 
   static bool get isDemoModeAllowed => !isProductionEnv;
 
@@ -41,10 +56,20 @@ class SupabaseConfig {
 
   static bool isConfigured = false;
 
+  static bool _hasRemoteConfiguration = false;
+
   /// True when real backend credentials were supplied, even if client
   /// initialization failed. This prevents an online outage from being treated
   /// as demo mode and exposing bundled answer keys or accepting local scores.
-  static bool hasRemoteConfiguration = false;
+  static bool get hasRemoteConfiguration => _hasRemoteConfiguration;
+
+  static set hasRemoteConfiguration(bool value) {
+    _hasRemoteConfiguration = value;
+    LearningRuntimeConfig.hasRemoteConfiguration = value;
+    LearningRuntimeConfig.isProductionEnv =
+        _isProductionEnvOverride ??
+        (appEnv.trim().toLowerCase() == 'production');
+  }
 
   static final ValueNotifier<String?> _authUserIdNotifier =
       ValueNotifier<String?>(null);
@@ -62,7 +87,10 @@ class SupabaseConfig {
   static bool get isRecoveryActive => _recoveryActiveNotifier.value;
 
   static StreamSubscription<AuthState>? _authSubscription;
+  static SupabaseClient? _initializedClient;
   static SupabaseClient? _clientOverride;
+  static Future<void>? _initInFlight;
+  static TimeoutHttpClient? _httpClient;
   static SecureAuthStorageCoordinator? _activeStorageCoordinator;
   static LocalStorageService? _recoveryStorage;
   static String? _recoveryUserId;
@@ -151,7 +179,21 @@ class SupabaseConfig {
     return lower.contains('service_role');
   }
 
-  static Future<void> initialize({LocalStorageService? storage}) async {
+  static Future<void> initialize({LocalStorageService? storage}) {
+    final existing = _initInFlight;
+    if (existing != null) {
+      return existing;
+    }
+    final future = _performInitialize(storage: storage);
+    _initInFlight = future;
+    return future.whenComplete(() {
+      if (identical(_initInFlight, future)) {
+        _initInFlight = null;
+      }
+    });
+  }
+
+  static Future<void> _performInitialize({LocalStorageService? storage}) async {
     configurationError = null;
     if (isProductionEnv) {
       demoSessionActive.value = false;
@@ -168,6 +210,7 @@ class SupabaseConfig {
 
     if (!hasRemoteConfiguration) {
       isConfigured = false;
+      _initializedClient = null;
       if (isServiceRoleKey(supabaseAnonKey)) {
         configurationError =
             'Privileged service_role key must never be bundled in the client.';
@@ -178,6 +221,10 @@ class SupabaseConfig {
       return;
     }
 
+    if (isConfigured && _initializedClient != null) {
+      return;
+    }
+
     try {
       final resolvedStorage = storage ?? await LocalStorageService.load();
       final persistSessionKey = persistSessionKeyForUrl(supabaseUrl);
@@ -185,9 +232,13 @@ class SupabaseConfig {
         persistSessionKey: persistSessionKey,
       );
       _activeStorageCoordinator = coordinator;
-      await Supabase.initialize(
+      _httpClient?.close();
+      final httpClient = TimeoutHttpClient();
+      _httpClient = httpClient;
+      final supabaseInstance = await Supabase.initialize(
         url: supabaseUrl,
         publishableKey: supabaseAnonKey,
+        httpClient: httpClient,
         authOptions: FlutterAuthClientOptions(
           authFlowType: AuthFlowType.pkce,
           localStorage: SecureAuthLocalStorage(coordinator: coordinator),
@@ -195,15 +246,59 @@ class SupabaseConfig {
           detectSessionInUriPredicate: isAllowedAuthRedirectUri,
         ),
       );
+      _initializedClient = supabaseInstance.client;
       isConfigured = true;
       await _attachAuthListener(
-        Supabase.instance.client.auth,
+        supabaseInstance.client.auth,
         storage: resolvedStorage,
       );
     } catch (error) {
       isConfigured = false;
+      _initializedClient = null;
       configurationError = error.toString();
     }
+  }
+
+  /// Retries initialization safely if cold-boot initialization failed while
+  /// remote credentials are present (`FIX-P1-36`).
+  static Future<bool> ensureInitialized({LocalStorageService? storage}) async {
+    if (_clientOverride != null) return true;
+    if (isConfigured && _initializedClient != null) return true;
+    final canAttemptRemoteInit =
+        isValidSupabaseUrl(supabaseUrl) &&
+        supabaseAnonKey.isNotEmpty &&
+        !supabaseUrl.contains('bilimyol-demo') &&
+        !supabaseAnonKey.contains('demo-anon-key') &&
+        !isServiceRoleKey(supabaseAnonKey);
+    if (!canAttemptRemoteInit) {
+      return false;
+    }
+    await initialize(storage: storage);
+    return client != null;
+  }
+
+  /// Returns an active [SupabaseClient] or throws a recoverable [StateError]
+  /// instead of `_AssertionError` from `Supabase.instance.client`.
+  static SupabaseClient requireClient() {
+    final active = client;
+    if (active != null) return active;
+    final detail = configurationError?.trim();
+    throw StateError(
+      (detail != null && detail.isNotEmpty)
+          ? 'Supabase ishga tushmadi: $detail'
+          : 'Supabase ishga tushmadi. Qayta urinib ko‘ring.',
+    );
+  }
+
+  /// Awaits [ensureInitialized] if remote configuration is available before
+  /// returning [requireClient].
+  static Future<SupabaseClient> requireClientAsync({
+    LocalStorageService? storage,
+  }) async {
+    if (client == null && hasRemoteConfiguration) {
+      await ensureInitialized(storage: storage);
+    }
+    return requireClient();
   }
 
   @visibleForTesting
@@ -557,10 +652,6 @@ class SupabaseConfig {
   static SupabaseClient? get client {
     if (_clientOverride != null) return _clientOverride;
     if (!isConfigured) return null;
-    try {
-      return Supabase.instance.client;
-    } catch (_) {
-      return null;
-    }
+    return _initializedClient;
   }
 }

@@ -19,6 +19,7 @@ import { registerCourseInvalidationHandler, registerSessionResetHandler } from '
 const MIN_SUBMIT_INTERVAL_MS = 800;
 
 interface PlacementState {
+  activeCourseId: string | null;
   allQuestions: Question[];
   currentQuestion: Question | null;
   questionNumber: number;
@@ -143,6 +144,7 @@ export const getPlacementQuestionCount = (
 };
 
 export const usePlacementStore = create<PlacementState>((set, get) => ({
+  activeCourseId: null,
   allQuestions: [],
   currentQuestion: null,
   questionNumber: 1,
@@ -160,17 +162,38 @@ export const usePlacementStore = create<PlacementState>((set, get) => ({
   _lastSubmittedAt: 0,
 
   initPlacement: async (courseId: string, restart = false) => {
+    const existing = get();
+    if (
+      !restart &&
+      existing.activeCourseId === courseId &&
+      !existing.isLoading &&
+      !existing.error &&
+      ((existing.currentQuestion !== null && existing.currentQuestion.courseId === courseId) ||
+        (existing.assessmentResult !== null && existing.assessmentResult.courseId === courseId))
+    ) {
+      return;
+    }
+
     const requestToken = placementRequestToken = {};
     const isCurrent = () => placementRequestToken === requestToken;
-    set({ isLoading: true, error: null, currentQuestion: null, assessmentResult: null,
-      sessionId: null, canRetake: false, hasFinished: false, isSubmitting: false });
+    set({
+      activeCourseId: courseId,
+      isLoading: true,
+      error: null,
+      currentQuestion: null,
+      assessmentResult: null,
+      sessionId: null,
+      canRetake: false,
+      hasFinished: false,
+      isSubmitting: false,
+    });
 
     try {
       if (supabaseLearnerRepository.supportsServerPlacementPersistence) {
         const session = await supabaseLearnerRepository.advancePlacement(courseId, undefined, restart);
         if (!isCurrent()) return;
         const next = await sessionState(session, isCurrent);
-        if (isCurrent()) set(next);
+        if (isCurrent()) set({ ...next, activeCourseId: courseId });
         return;
       }
       const allQuestions = await supabaseCourseRepository.getPlacementQuestions(courseId);
@@ -186,6 +209,7 @@ export const usePlacementStore = create<PlacementState>((set, get) => ({
       if (!isCurrent()) return;
 
       set({
+        activeCourseId: courseId,
         allQuestions,
         currentQuestion: firstQ,
         questionNumber: firstQ ? 1 : 0,
@@ -203,6 +227,7 @@ export const usePlacementStore = create<PlacementState>((set, get) => ({
     } catch (err) {
       if (!isCurrent()) return;
       set({
+        activeCourseId: courseId,
         allQuestions: [],
         currentQuestion: null,
         questionNumber: 0,
@@ -370,6 +395,7 @@ export const usePlacementStore = create<PlacementState>((set, get) => ({
   resetPlacement: () => {
     placementRequestToken = {};
     set({
+      activeCourseId: null,
       allQuestions: [],
       currentQuestion: null,
       questionNumber: 1,

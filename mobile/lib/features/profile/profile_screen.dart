@@ -4,7 +4,6 @@ import 'package:go_router/go_router.dart';
 
 import '../../app/providers.dart';
 import '../../core/auth/demo_session.dart';
-import '../../core/config/supabase_config.dart';
 import '../../core/l10n/app_strings.dart';
 import '../../core/theme/app_semantic_colors.dart';
 import '../../core/theme/app_typography.dart';
@@ -100,13 +99,10 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
   Future<void> _handleLogout() async {
     if (_isLoggingOut) return;
     final container = ProviderScope.containerOf(context, listen: false);
+    final authRepo = container.read(authRepositoryProvider);
     setState(() => _isLoggingOut = true);
     try {
-      demoSessionActive.value = false;
-      await SupabaseConfig.forceLocalSignOutCleanup(
-        storage: container.read(localStorageServiceProvider),
-      );
-      await SupabaseConfig.clearPasswordRecovery();
+      await authRepo.signOutLocally();
       await resetSessionState(container);
       if (mounted) context.go('/login');
     } finally {
@@ -121,9 +117,10 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
     final settings = ref.watch(appSettingsProvider);
     final learnerAsync = ref.watch(learnerStateNotifierProvider);
     final courseState = ref.watch(courseStateNotifierProvider);
+    final authRepo = ref.watch(authRepositoryProvider);
     final activeCourse = courseState.activeCourse;
     final demo = demoSessionActive.value;
-    final email = SupabaseConfig.client?.auth.currentUser?.email;
+    final email = authRepo.currentUserEmail;
     final canPop =
         GoRouter.maybeOf(context)?.canPop() ?? Navigator.canPop(context);
     final isLargeText = MediaQuery.textScalerOf(context).scale(1.0) > 1.35;
@@ -146,7 +143,9 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
               )
             : null,
       ),
-      bottomNavigationBar: const BilimYolBottomNav(currentIndex: 4),
+      bottomNavigationBar: BilimYolShellScope.isInShell(context)
+          ? null
+          : const BilimYolBottomNav(currentIndex: 4),
       body: SafeArea(
         child: Center(
           child: ConstrainedBox(

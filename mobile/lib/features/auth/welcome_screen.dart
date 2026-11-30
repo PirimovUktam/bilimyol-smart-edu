@@ -4,9 +4,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../app/curriculum_catalog.dart';
 import '../../app/providers.dart';
 import '../../core/auth/demo_session.dart';
-import '../../core/config/supabase_config.dart';
 import '../../core/l10n/app_strings.dart';
 import '../../core/theme/app_semantic_colors.dart';
 import '../../core/theme/app_typography.dart';
@@ -14,7 +14,6 @@ import '../../core/widgets/app_button.dart';
 import '../../core/widgets/app_card.dart';
 import '../../core/widgets/bilim_yol_logo.dart';
 import '../../core/widgets/yolchi_ai_mascot.dart';
-import '../../data/datasources/lessons_data.dart';
 import '../../domain/entities/question.dart';
 
 class WelcomeScreen extends ConsumerStatefulWidget {
@@ -44,10 +43,10 @@ class _WelcomeScreenState extends ConsumerState<WelcomeScreen> {
     try {
       await ref.read(appSettingsProvider.notifier).completeProductTour();
       if (!mounted) return;
+      final authRepo = resolveAuthRepository(context);
       final hasActiveSession =
-          (!SupabaseConfig.isProductionEnv && demoSessionActive.value) ||
-          (SupabaseConfig.hasRemoteConfiguration &&
-              SupabaseConfig.client?.auth.currentUser != null);
+          (!authRepo.isProductionEnv && demoSessionActive.value) ||
+          (authRepo.hasRemoteConfiguration && authRepo.currentUserId != null);
       if (widget.isReplay && hasActiveSession) {
         if (context.canPop()) {
           context.pop();

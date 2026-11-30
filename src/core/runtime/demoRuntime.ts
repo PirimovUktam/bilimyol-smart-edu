@@ -1,3 +1,5 @@
+import { configureLearningRuntime } from '@/domain/personalization/learningRuntime';
+
 /**
  * Process-local demo runtime state.
  *
@@ -13,3 +15,7 @@ export const isDemoRuntimeActive = (): boolean => demoRuntimeActive;
 export const setDemoRuntimeActive = (active: boolean): void => {
   demoRuntimeActive = active;
 };
+
+configureLearningRuntime({
+  isDemoActive: isDemoRuntimeActive,
+});

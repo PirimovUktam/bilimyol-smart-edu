@@ -3,7 +3,7 @@ import { useTranslation } from '@/core/locales/useTranslation';
 import { useState, type FormEvent } from 'react';
 import { AlertCircle, ArrowRight, Play } from 'lucide-react';
 import { useAuth } from '@/core/context/AuthContext';
-import { isSupabaseConfigured } from '@/core/config/supabase';
+import { isRemoteBackendConfigured } from '@/app/config/runtimeStatus';
 import { Button } from '@/presentation/components/Button';
 import { PasswordInput } from '@/presentation/components/PasswordInput';
 import { AuthLayout } from './AuthLayout';
@@ -42,7 +42,7 @@ export function LoginView({ onNavigateRegister, onNavigateForgotPassword }: Logi
         {error && <p role="alert" className="flex items-start gap-2 rounded-xl border border-coral/20 bg-rose-50 p-3 text-sm text-coral">
           <AlertCircle aria-hidden="true" className="mt-0.5 size-4 shrink-0" />{displayError(error, t)}
         </p>}
-        {!isSupabaseConfigured && (
+        {!isRemoteBackendConfigured() && (
           <p className="rounded-xl bg-sand p-3 text-sm text-slatefine">{t('auth.unavailable')}</p>
         )}
         <div>

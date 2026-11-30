@@ -1,6 +1,7 @@
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../../core/config/supabase_config.dart';
+import '../../core/network/postgrest_pagination.dart';
 import '../../domain/entities/course.dart';
 import '../../domain/entities/lesson_media.dart';
 import '../../domain/entities/question.dart';
@@ -16,13 +17,8 @@ import 'in_memory_course_repository.dart';
 class SupabaseCourseRepository implements ICourseRepository {
   final InMemoryCourseRepository _fallback = InMemoryCourseRepository();
 
-  SupabaseClient _requireClient() {
-    final client = SupabaseConfig.client;
-    if (client == null) {
-      throw StateError('Supabase ishga tushmadi. Qayta urinib ko‘ring.');
-    }
-    return client;
-  }
+  Future<SupabaseClient> _requireClient() =>
+      SupabaseConfig.requireClientAsync();
 
   Future<void> _requireAuthenticated(SupabaseClient client) async {
     final user = client.auth.currentUser;
@@ -30,6 +26,11 @@ class SupabaseCourseRepository implements ICourseRepository {
       throw StateError('Autentifikatsiyadan o‘tilmagan.');
     }
   }
+
+  static String _str(Object? value, [String fallback = '']) =>
+      value is String ? value : (value?.toString() ?? fallback);
+
+  static String? _nullableStr(Object? value) => value is String ? value : null;
 
   static List<String> _strings(Object? value) {
     if (value is! List) return const [];
@@ -74,17 +75,17 @@ class SupabaseCourseRepository implements ICourseRepository {
   }
 
   static Course _course(Map<String, dynamic> row, List<String> lessons) {
-    final starter = row['starter_lesson_id'] as String?;
+    final starter = _nullableStr(row['starter_lesson_id']);
     return Course(
-      id: row['id'] as String,
-      title: row['title'] as String? ?? '',
-      titleRu: row['title_ru'] as String?,
+      id: _str(row['id']),
+      title: _nullableStr(row['title']) ?? '',
+      titleRu: _nullableStr(row['title_ru']),
       subject: _subject(row['subject']),
-      description: row['description'] as String? ?? '',
-      descriptionRu: row['description_ru'] as String?,
-      iconName: row['icon_name'] as String? ?? 'book',
-      primaryColorHex: row['primary_color_hex'] as String? ?? '#2563EB',
-      secondaryColorHex: row['secondary_color_hex'] as String? ?? '#3B82F6',
+      description: _nullableStr(row['description']) ?? '',
+      descriptionRu: _nullableStr(row['description_ru']),
+      iconName: _nullableStr(row['icon_name']) ?? 'book',
+      primaryColorHex: _nullableStr(row['primary_color_hex']) ?? '#2563EB',
+      secondaryColorHex: _nullableStr(row['secondary_color_hex']) ?? '#3B82F6',
       skills: _strings(row['skills']),
       lessons: lessons,
       starterLessonId: starter != null && lessons.contains(starter)
@@ -100,33 +101,35 @@ class SupabaseCourseRepository implements ICourseRepository {
 
   static Skill _skill(Map<String, dynamic> row) {
     return Skill(
-      id: row['id'] as String,
-      courseId: row['course_id'] as String,
-      name: row['name'] as String? ?? '',
-      nameRu: row['name_ru'] as String?,
-      code: row['code'] as String? ?? '',
-      description: row['description'] as String? ?? '',
-      descriptionRu: row['description_ru'] as String?,
+      id: _str(row['id']),
+      courseId: _str(row['course_id']),
+      name: _nullableStr(row['name']) ?? '',
+      nameRu: _nullableStr(row['name_ru']),
+      code: _nullableStr(row['code']) ?? '',
+      description: _nullableStr(row['description']) ?? '',
+      descriptionRu: _nullableStr(row['description_ru']),
       order: (row['order_index'] as num?)?.toInt() ?? 0,
-      iconName: row['icon_name'] as String? ?? 'target',
+      iconName: _nullableStr(row['icon_name']) ?? 'target',
     );
   }
 
   static Question questionFromRow(Map<String, dynamic> row) {
     return Question(
-      id: row['id'] as String,
-      courseId: row['course_id'] as String,
-      skillId: row['skill_id'] as String,
-      skillDomain: row['skill_domain'] as String? ?? row['skillDomain'] as String?,
-      cefrLevel: row['cefr_level'] as String? ?? row['cefrLevel'] as String?,
-      topic: row['topic'] as String?,
-      isPlacement: row['is_placement'] as bool? ?? false,
-      text: row['text'] as String? ?? '',
-      textRu: row['text_ru'] as String? ?? row['textRu'] as String?,
-      contextSnippet: row['context_snippet'] as String?,
+      id: _str(row['id']),
+      courseId: _str(row['course_id']),
+      skillId: _str(row['skill_id']),
+      skillDomain:
+          _nullableStr(row['skill_domain']) ?? _nullableStr(row['skillDomain']),
+      cefrLevel:
+          _nullableStr(row['cefr_level']) ?? _nullableStr(row['cefrLevel']),
+      topic: _nullableStr(row['topic']),
+      isPlacement: row['is_placement'] == true,
+      text: _nullableStr(row['text']) ?? '',
+      textRu: _nullableStr(row['text_ru']) ?? _nullableStr(row['textRu']),
+      contextSnippet: _nullableStr(row['context_snippet']),
       contextSnippetRu:
-          row['context_snippet_ru'] as String? ??
-          row['contextSnippetRu'] as String?,
+          _nullableStr(row['context_snippet_ru']) ??
+          _nullableStr(row['contextSnippetRu']),
       options: _strings(row['options']),
       optionsRu: _strings(row['options_ru'] ?? row['optionsRu']),
       // learner_questions deliberately has no answer-key column. A negative
@@ -135,9 +138,9 @@ class SupabaseCourseRepository implements ICourseRepository {
       media: LessonMedia.tryParse(row['media']),
       difficulty: _difficulty(row['difficulty']),
       explanation: '',
-      formulaLatex: row['formula_latex'] as String?,
-      audioSimText: row['audio_sim_text'] as String?,
-      audioSimSpeaker: row['audio_sim_speaker'] as String?,
+      formulaLatex: _nullableStr(row['formula_latex']),
+      audioSimText: _nullableStr(row['audio_sim_text']),
+      audioSimSpeaker: _nullableStr(row['audio_sim_speaker']),
     );
   }
 
@@ -150,25 +153,34 @@ class SupabaseCourseRepository implements ICourseRepository {
   }
 
   Future<List<Course>> _readCourses([String? courseId]) async {
-    final client = _requireClient();
+    final client = await _requireClient();
     await _requireAuthenticated(client);
-    var courses = client.from('courses').select().eq('is_active', true);
-    var lessons = client.from('learner_lessons').select('id, course_id');
-    if (courseId != null) {
-      courses = courses.eq('id', courseId);
-      lessons = lessons.eq('course_id', courseId);
-    }
-    final rows = await Future.wait([
-      courses.order('created_at'),
-      lessons.order('id'),
+    final rows = await Future.wait<List<Map<String, dynamic>>>([
+      fetchAllPostgrestPages((from, to) {
+        var courses = client.from('courses').select().eq('is_active', true);
+        if (courseId != null) {
+          courses = courses.eq('id', courseId);
+        }
+        return courses.order('created_at').range(from, to);
+      }),
+      fetchAllPostgrestPages((from, to) {
+        var lessons = client.from('learner_lessons').select('id, course_id');
+        if (courseId != null) {
+          lessons = lessons.eq('course_id', courseId);
+        }
+        return lessons.order('id').range(from, to);
+      }),
     ]);
     final byCourse = <String, List<String>>{};
     for (final lesson in rows[1]) {
-      final id = lesson['course_id'] as String;
-      (byCourse[id] ??= []).add(lesson['id'] as String);
+      final cid = _str(lesson['course_id']);
+      final lid = _str(lesson['id']);
+      if (cid.isNotEmpty && lid.isNotEmpty) {
+        (byCourse[cid] ??= []).add(lid);
+      }
     }
     return rows[0]
-        .map((row) => _course(row, byCourse[row['id']] ?? const []))
+        .map((row) => _course(row, byCourse[_str(row['id'])] ?? const []))
         .toList(growable: false);
   }
 
@@ -185,20 +197,20 @@ class SupabaseCourseRepository implements ICourseRepository {
     if (SupabaseConfig.isDemoModeActive) {
       return _fallback.getSkillsByCourseId(courseId);
     }
-    final client = _requireClient();
+    final client = await _requireClient();
     await _requireAuthenticated(client);
-    final rows = await client
-        .from('skills')
-        .select(
-          'id, course_id, name, name_ru, code, description, description_ru, '
-          'order_index, icon_name',
-        )
-        .eq('course_id', courseId)
-        .order('order_index');
-    return (rows as List)
-        .whereType<Map>()
-        .map((row) => _skill(Map<String, dynamic>.from(row)))
-        .toList(growable: false);
+    final rows = await fetchAllPostgrestPages(
+      (from, to) => client
+          .from('skills')
+          .select(
+            'id, course_id, name, name_ru, code, description, description_ru, '
+            'order_index, icon_name',
+          )
+          .eq('course_id', courseId)
+          .order('order_index')
+          .range(from, to),
+    );
+    return rows.map(_skill).toList(growable: false);
   }
 
   @override
@@ -206,23 +218,23 @@ class SupabaseCourseRepository implements ICourseRepository {
     if (SupabaseConfig.isDemoModeActive) {
       return _fallback.getPlacementQuestions(courseId);
     }
-    final client = _requireClient();
+    final client = await _requireClient();
     await _requireAuthenticated(client);
-    final rows = await client
-        .from('learner_questions')
-        .select(
-          'id, course_id, skill_id, skill_domain, cefr_level, topic, '
-          'question_type, text, text_ru, context_snippet, context_snippet_ru, '
-          'options, options_ru, media, '
-          'difficulty, formula_latex, audio_sim_text, audio_sim_speaker, '
-          'is_placement',
-        )
-        .eq('course_id', courseId)
-        .eq('is_placement', true)
-        .order('created_at');
-    return (rows as List)
-        .whereType<Map>()
-        .map((row) => questionFromRow(Map<String, dynamic>.from(row)))
-        .toList(growable: false);
+    final rows = await fetchAllPostgrestPages(
+      (from, to) => client
+          .from('learner_questions')
+          .select(
+            'id, course_id, skill_id, skill_domain, cefr_level, topic, '
+            'question_type, text, text_ru, context_snippet, context_snippet_ru, '
+            'options, options_ru, media, '
+            'difficulty, formula_latex, audio_sim_text, audio_sim_speaker, '
+            'is_placement',
+          )
+          .eq('course_id', courseId)
+          .eq('is_placement', true)
+          .order('created_at')
+          .range(from, to),
+    );
+    return rows.map(questionFromRow).toList(growable: false);
   }
 }

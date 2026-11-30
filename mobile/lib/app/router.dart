@@ -5,6 +5,10 @@ import 'providers.dart';
 import '../core/auth/demo_session.dart';
 import '../core/config/supabase_config.dart';
 import '../core/l10n/app_strings.dart';
+import '../core/navigation/app_route_observer.dart';
+import '../core/widgets/bilimyol_bottom_nav.dart';
+import '../domain/entities/lesson.dart';
+import '../domain/entities/question.dart';
 import '../domain/personalization/learning_start.dart';
 import '../features/auth/login_screen.dart';
 import '../features/auth/welcome_screen.dart';
@@ -21,6 +25,14 @@ import '../features/lesson/interactive_lesson_screen.dart';
 import '../features/dashboard/dashboard_screen.dart';
 import '../features/progress/progress_screen.dart';
 import '../features/ai_tutor/ai_tutor_screen.dart';
+
+export '../core/navigation/app_route_observer.dart' show appRouteObserver;
+
+final GlobalKey<NavigatorState> rootNavigatorKey = GlobalKey<NavigatorState>(
+  debugLabel: 'bilimyolRootNavigator',
+);
+
+typedef LessonAITutorRouteExtra = ({Lesson? lesson, Question? activeQuestion});
 
 const Set<String> _publicRoutes = {
   '/welcome',
@@ -111,7 +123,9 @@ String? resolveAppRedirect({
 }
 
 final GoRouter appRouter = GoRouter(
+  navigatorKey: rootNavigatorKey,
   initialLocation: '/welcome',
+  observers: [appRouteObserver],
   refreshListenable: Listenable.merge([
     SupabaseConfig.authUserIdListenable,
     SupabaseConfig.recoveryActiveListenable,
@@ -179,10 +193,6 @@ final GoRouter appRouter = GoRouter(
       builder: (context, state) => const ResetPasswordScreen(),
     ),
     GoRoute(
-      path: '/profile',
-      builder: (context, state) => const ProfileScreen(),
-    ),
-    GoRoute(
       path: '/courses',
       builder: (context, state) => const CourseSelectionScreen(),
     ),
@@ -199,24 +209,88 @@ final GoRouter appRouter = GoRouter(
       builder: (context, state) => const KnowledgeMapScreen(),
     ),
     GoRoute(
-      path: '/roadmap',
-      builder: (context, state) => const RoadmapScreen(),
-    ),
-    GoRoute(
       path: '/lesson',
       builder: (context, state) => const InteractiveLessonScreen(),
+      routes: [
+        GoRoute(
+          parentNavigatorKey: rootNavigatorKey,
+          path: 'ai-tutor',
+          builder: (context, state) {
+            final extra = state.extra;
+            if (extra is LessonAITutorRouteExtra) {
+              return AITutorScreen(
+                lesson: extra.lesson,
+                activeQuestion: extra.activeQuestion,
+              );
+            }
+            return const AITutorScreen();
+          },
+        ),
+      ],
     ),
-    GoRoute(
-      path: '/dashboard',
-      builder: (context, state) => const DashboardScreen(),
-    ),
-    GoRoute(
-      path: '/progress',
-      builder: (context, state) => const ProgressScreen(),
-    ),
-    GoRoute(
-      path: '/ai-tutor',
-      builder: (context, state) => const AITutorScreen(),
+    StatefulShellRoute.indexedStack(
+      builder: (context, state, navigationShell) {
+        void selectBranch(int index) {
+          navigationShell.goBranch(
+            index,
+            initialLocation: index == navigationShell.currentIndex,
+          );
+        }
+
+        return BilimYolShellScope(
+          currentIndex: navigationShell.currentIndex,
+          onSelectTab: selectBranch,
+          child: Scaffold(
+            body: navigationShell,
+            bottomNavigationBar: BilimYolBottomNav(
+              currentIndex: navigationShell.currentIndex,
+              onTapIndex: selectBranch,
+            ),
+          ),
+        );
+      },
+      branches: [
+        StatefulShellBranch(
+          routes: [
+            GoRoute(
+              path: '/dashboard',
+              builder: (context, state) => const DashboardScreen(),
+            ),
+          ],
+        ),
+        StatefulShellBranch(
+          routes: [
+            GoRoute(
+              path: '/roadmap',
+              builder: (context, state) => const RoadmapScreen(),
+            ),
+          ],
+        ),
+        StatefulShellBranch(
+          routes: [
+            GoRoute(
+              path: '/ai-tutor',
+              builder: (context, state) => const AITutorScreen(),
+            ),
+          ],
+        ),
+        StatefulShellBranch(
+          routes: [
+            GoRoute(
+              path: '/progress',
+              builder: (context, state) => const ProgressScreen(),
+            ),
+          ],
+        ),
+        StatefulShellBranch(
+          routes: [
+            GoRoute(
+              path: '/profile',
+              builder: (context, state) => const ProfileScreen(),
+            ),
+          ],
+        ),
+      ],
     ),
   ],
   errorBuilder: (context, state) {
@@ -241,7 +315,9 @@ final GoRouter appRouter = GoRouter(
               const SizedBox(height: 12),
               ElevatedButton(
                 onPressed: () => context.go(
-                  activeSessionHasStartedCourse.value ? '/dashboard' : '/courses',
+                  activeSessionHasStartedCourse.value
+                      ? '/dashboard'
+                      : '/courses',
                 ),
                 child: Text(s.goHomeBtn),
               ),

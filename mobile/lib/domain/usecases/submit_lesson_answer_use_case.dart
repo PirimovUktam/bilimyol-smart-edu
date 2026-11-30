@@ -1,8 +1,8 @@
 import 'dart:collection';
 import 'dart:convert';
-import '../../core/config/supabase_config.dart';
 import '../../core/utils/attempt_uuid.dart';
 import '../entities/question.dart';
+import '../personalization/learning_runtime.dart';
 import '../personalization/starter_question_feedback.dart';
 import '../repositories/i_learner_repository.dart';
 
@@ -266,7 +266,7 @@ class SubmitLessonAnswerUseCase {
         : question.id;
 
     AnswerAttemptRecord attempt;
-    if (!SupabaseConfig.isDemoModeActive || question.correctIndex < 0) {
+    if (!LearningRuntimeConfig.isDemoModeActive || question.correctIndex < 0) {
       attempt = await learnerRepository.submitAIPracticeAttempt(
         itemId: itemId,
         selectedIndex: selectedIndex,

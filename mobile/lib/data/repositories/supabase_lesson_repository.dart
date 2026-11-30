@@ -1,6 +1,7 @@
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../../core/config/supabase_config.dart';
+import '../../core/network/postgrest_pagination.dart';
 import '../../domain/entities/learning_path_node.dart';
 import '../../domain/entities/lesson.dart';
 import '../../domain/entities/lesson_media.dart';
@@ -15,13 +16,8 @@ class SupabaseLessonRepository implements ILessonRepository {
 
   final InMemoryLessonRepository _fallback = InMemoryLessonRepository();
 
-  SupabaseClient _requireClient() {
-    final client = SupabaseConfig.client;
-    if (client == null) {
-      throw StateError('Supabase ishga tushmadi. Qayta urinib ko‘ring.');
-    }
-    return client;
-  }
+  Future<SupabaseClient> _requireClient() =>
+      SupabaseConfig.requireClientAsync();
 
   Future<void> _requireAuthenticated(SupabaseClient client) async {
     if (client.auth.currentUser == null) {
@@ -91,7 +87,7 @@ class SupabaseLessonRepository implements ILessonRepository {
   static List<WordMatchPair> _matchPairs(Object? raw) {
     if (raw is! List) return const [];
     return raw
-        .whereType<Map>()
+        .whereType<Map<Object?, Object?>>()
         .map((item) => WordMatchPair.fromJson(Map<String, dynamic>.from(item)))
         .where((p) => p.id.isNotEmpty && p.left.isNotEmpty && p.right.isNotEmpty)
         .toList(growable: false);
@@ -100,7 +96,7 @@ class SupabaseLessonRepository implements ILessonRepository {
   static List<RubricCriterion> _rubricCriteria(Object? raw) {
     if (raw is! List) return const [];
     return raw
-        .whereType<Map>()
+        .whereType<Map<Object?, Object?>>()
         .map(
           (item) => RubricCriterion.fromJson(Map<String, dynamic>.from(item)),
         )
@@ -240,7 +236,7 @@ class SupabaseLessonRepository implements ILessonRepository {
           raw['descriptionRu'] as String? ?? raw['description_ru'] as String?,
       variables: variables is List
           ? variables
-              .whereType<Map>()
+              .whereType<Map<Object?, Object?>>()
               .map(
                 (item) => Map<String, String>.from(
                   item.map(
@@ -265,7 +261,7 @@ class SupabaseLessonRepository implements ILessonRepository {
       b: (raw['b'] as num?)?.toDouble(),
       points: points is List
           ? points
-              .whereType<Map>()
+              .whereType<Map<Object?, Object?>>()
               .map((point) => Map<String, dynamic>.from(point))
               .toList(growable: false)
           : null,
@@ -279,7 +275,7 @@ class SupabaseLessonRepository implements ILessonRepository {
   static List<LessonFlashcard>? _flashcards(Object? value) {
     if (value is! List) return null;
     final items = value
-        .whereType<Map>()
+        .whereType<Map<Object?, Object?>>()
         .map((item) {
           final raw = Map<String, dynamic>.from(item);
           final safeAudioSrc = LessonMedia.sanitizeAudioSource(
@@ -368,7 +364,7 @@ class SupabaseLessonRepository implements ILessonRepository {
   }) {
     if (value is! List) return const [];
     return value
-        .whereType<Map>()
+        .whereType<Map<Object?, Object?>>()
         .toList(growable: false)
         .asMap()
         .entries
@@ -492,7 +488,7 @@ class SupabaseLessonRepository implements ILessonRepository {
       requiresMastery: raw['requires_mastery'] == true ||
           raw['requiresMastery'] == true ||
           (raw['steps'] is List &&
-              (raw['steps'] as List).whereType<Map>().any(
+              (raw['steps'] as List).whereType<Map<Object?, Object?>>().any(
                 (step) =>
                     step['masteryCheckpoint'] == 'application' ||
                     step['masteryCheckpoint'] == 'retrieval',
@@ -532,7 +528,7 @@ class SupabaseLessonRepository implements ILessonRepository {
     if (SupabaseConfig.isDemoModeActive) {
       return _fallback.getLessonById(lessonId);
     }
-    final client = _requireClient();
+    final client = await _requireClient();
     await _requireAuthenticated(client);
     return await _getCuratedLessonById(client, lessonId) ??
         await _getGeneratedLessonById(client, lessonId);
@@ -546,7 +542,7 @@ class SupabaseLessonRepository implements ILessonRepository {
     if (SupabaseConfig.isDemoModeActive) {
       return _fallback.getLessonByCourseAndSkill(courseId, skillId);
     }
-    final client = _requireClient();
+    final client = await _requireClient();
     await _requireAuthenticated(client);
     final query = client
         .from('learner_lessons')
@@ -680,23 +676,37 @@ class SupabaseLessonRepository implements ILessonRepository {
     if (SupabaseConfig.isDemoModeActive) {
       return _fallback.getBaseRoadmapNodes(courseId);
     }
-    final client = _requireClient();
+    final client = await _requireClient();
     await _requireAuthenticated(client);
-    final Object? rows = courseId == mathMasteryCourse ? await client.rpc('get_math_progression') : await client
-        .from('roadmap_nodes')
-        .select(roadmapNodesSelectColumns)
-        .eq('course_id', courseId)
-        .eq('is_active', true)
-        .order('order_index');
-    if (rows is! List || (courseId == mathMasteryCourse && rows.isEmpty)) {
-      throw const FormatException('Ta’lim yo‘li ma’lumotlari kelmadi.');
+    if (courseId == mathMasteryCourse) {
+      final Object? rows = await client.rpc<Object?>('get_math_progression');
+      if (rows is! List || rows.isEmpty) {
+        throw const FormatException('Ta’lim yo‘li ma’lumotlari kelmadi.');
+      }
+      return rows
+          .whereType<Map<Object?, Object?>>()
+          .map(
+            (raw) => parseRoadmapNode(
+              Map<String, dynamic>.from(raw),
+              fallbackCourseId: courseId,
+            ),
+          )
+          .toList(growable: false);
     }
 
+    final rows = await fetchAllPostgrestPages(
+      (from, to) => client
+          .from('roadmap_nodes')
+          .select(roadmapNodesSelectColumns)
+          .eq('course_id', courseId)
+          .eq('is_active', true)
+          .order('order_index')
+          .range(from, to),
+    );
     return rows
-        .whereType<Map>()
         .map(
           (raw) => parseRoadmapNode(
-            Map<String, dynamic>.from(raw),
+            raw,
             fallbackCourseId: courseId,
           ),
         )

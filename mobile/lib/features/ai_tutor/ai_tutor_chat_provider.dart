@@ -6,7 +6,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../app/providers.dart';
 import '../../core/storage/local_storage_service.dart';
-import '../../data/services/i_ai_tutor_service.dart';
+import '../../domain/services/i_ai_tutor_service.dart';
 
 typedef AITutorChatScope = ({String userId, String courseId});
 
@@ -129,7 +129,7 @@ class AITutorChatState {
       final rawMsgs = raw['messages'];
       final messages = rawMsgs is List
           ? rawMsgs
-                .whereType<Map>()
+                .whereType<Map<Object?, Object?>>()
                 .map(
                   (m) =>
                       AITutorChatMessage.fromJson(Map<String, dynamic>.from(m)),
@@ -140,7 +140,7 @@ class AITutorChatState {
       final rawHistory = raw['history'];
       final history = rawHistory is List
           ? rawHistory
-                .whereType<Map>()
+                .whereType<Map<Object?, Object?>>()
                 .map(
                   (h) => (
                     sender: (h['sender'] as String?) ?? 'user',

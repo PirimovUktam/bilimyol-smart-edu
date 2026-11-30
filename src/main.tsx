@@ -4,6 +4,9 @@ import './index.css'
 import './theme.css'
 import App from './App'
 import { usePreferences } from './core/preferences/preferences'
+import { installGlobalErrorHandlers } from './core/runtime/globalErrorHandlers'
+
+installGlobalErrorHandlers()
 
 const fonts = document.querySelector<HTMLLinkElement>('#bilimyol-fonts')
 if (fonts) {

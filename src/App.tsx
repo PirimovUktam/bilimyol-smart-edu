@@ -1,13 +1,16 @@
 import { AuthProvider } from './core/context/AuthContext';
 import { AppRouter } from './app/router/AppRouter';
+import { AppErrorBoundary } from './presentation/components/AppErrorBoundary';
 import { PreferencesBar } from './presentation/components/PreferencesBar';
 
 export function App() {
   return (
-    <AuthProvider>
-      <PreferencesBar />
-      <AppRouter />
-    </AuthProvider>
+    <AppErrorBoundary>
+      <AuthProvider>
+        <PreferencesBar />
+        <AppRouter />
+      </AuthProvider>
+    </AppErrorBoundary>
   );
 }
 

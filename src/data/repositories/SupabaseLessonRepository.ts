@@ -9,6 +9,8 @@ import { LearningPathNode } from '@/domain/entities/LearningPathNode';
 import { isDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import { registerSessionResetHandler } from '@/core/runtime/sessionReset';
 import { supabase, isSupabaseConfigured } from '@/core/config/supabase';
+import { fetchAllPostgrestPages } from '@/core/utils/postgrestPagination';
+import { isPlainRecord } from '@/core/utils/typeGuards';
 import { LocalizedError } from '@/core/locales/LocalizedError';
 import { MATH_MASTERY_COURSE } from '@/domain/personalization/learningStart';
 import type { InMemoryLessonRepository } from './InMemoryLessonRepository';
@@ -54,7 +56,8 @@ const normalizeQuestionType = (rawType: unknown): QuestionType | undefined =>
     ? (rawType as QuestionType)
     : undefined;
 
-const sanitizeQuestion = (raw: any, courseId: string, skillId: string): Question => {
+const sanitizeQuestion = (rawInput: unknown, courseId: string, skillId: string): Question => {
+  const raw: Record<string, unknown> = isPlainRecord(rawInput) ? rawInput : {};
   const questionType = normalizeQuestionType(raw.questionType || raw.question_type);
   const rawEvalMode = raw.evaluationMode || raw.evaluation_mode;
   const evaluationMode =
@@ -66,89 +69,114 @@ const sanitizeQuestion = (raw: any, courseId: string, skillId: string): Question
       ? rawEvalMode
       : undefined;
   const media = readApprovedLessonMedia(raw.media);
-  const matchPairs = Array.isArray(raw.matchPairs || raw.match_pairs)
-    ? (raw.matchPairs || raw.match_pairs).filter(
-        (pair: any) => pair && typeof pair.id === 'string' && typeof pair.left === 'string' && typeof pair.right === 'string'
+  const rawPairs = raw.matchPairs || raw.match_pairs;
+  const matchPairs = Array.isArray(rawPairs)
+    ? rawPairs
+        .filter(
+          (pair): pair is { id: string; left: string; right: string; rightRu?: string } =>
+            isPlainRecord(pair) &&
+            typeof pair.id === 'string' &&
+            typeof pair.left === 'string' &&
+            typeof pair.right === 'string',
+        )
+    : undefined;
+  const rawOrdered = raw.orderedTokens || raw.ordered_tokens;
+  const orderedTokens = Array.isArray(rawOrdered)
+    ? rawOrdered.filter((token: unknown): token is string => typeof token === 'string')
+    : undefined;
+  const rawRubric = raw.rubricCriteria || raw.rubric_criteria;
+  const rubricCriteria = Array.isArray(rawRubric)
+    ? rawRubric.filter(
+        (crit): crit is { id: string; labelUz: string; labelRu: string } =>
+          isPlainRecord(crit) &&
+          typeof crit.id === 'string' &&
+          typeof crit.labelUz === 'string' &&
+          typeof crit.labelRu === 'string',
       )
     : undefined;
-  const orderedTokens = Array.isArray(raw.orderedTokens || raw.ordered_tokens)
-    ? (raw.orderedTokens || raw.ordered_tokens).filter((token: unknown): token is string => typeof token === 'string')
+  const rawDialogue = raw.dialogueContext || raw.dialogue_context;
+  const dialogueContext = Array.isArray(rawDialogue)
+    ? rawDialogue.filter((line: unknown): line is string => typeof line === 'string')
     : undefined;
-  const rubricCriteria = Array.isArray(raw.rubricCriteria || raw.rubric_criteria)
-    ? (raw.rubricCriteria || raw.rubric_criteria).filter(
-        (crit: any) => crit && typeof crit.id === 'string' && typeof crit.labelUz === 'string' && typeof crit.labelRu === 'string'
-      )
+  const rawDialogueRu = raw.dialogueContextRu || raw.dialogue_context_ru;
+  const dialogueContextRu = Array.isArray(rawDialogueRu)
+    ? rawDialogueRu.filter((line: unknown): line is string => typeof line === 'string')
     : undefined;
-  const dialogueContext = Array.isArray(raw.dialogueContext || raw.dialogue_context)
-    ? (raw.dialogueContext || raw.dialogue_context).filter((line: unknown): line is string => typeof line === 'string')
-    : undefined;
-  const dialogueContextRu = Array.isArray(raw.dialogueContextRu || raw.dialogue_context_ru)
-    ? (raw.dialogueContextRu || raw.dialogue_context_ru).filter((line: unknown): line is string => typeof line === 'string')
-    : undefined;
-  const optionsRu = Array.isArray(raw.optionsRu || raw.options_ru)
-    ? (raw.optionsRu || raw.options_ru).filter((opt: unknown): opt is string => typeof opt === 'string')
+  const rawOptionsRu = raw.optionsRu || raw.options_ru;
+  const optionsRu = Array.isArray(rawOptionsRu)
+    ? rawOptionsRu.filter((opt: unknown): opt is string => typeof opt === 'string')
     : undefined;
 
+  const rawSkillVal = raw.skillId || raw.skill_id;
   const resolvedSkillId =
-    typeof (raw.skillId || raw.skill_id) === 'string' && (raw.skillId || raw.skill_id).trim().length > 0
-      ? (raw.skillId || raw.skill_id).trim()
+    typeof rawSkillVal === 'string' && rawSkillVal.trim().length > 0
+      ? rawSkillVal.trim()
       : skillId;
 
+  const pickStr = (a: unknown, b?: unknown): string | undefined => {
+    if (typeof a === 'string' && a.length > 0) return a;
+    if (typeof b === 'string' && b.length > 0) return b;
+    return undefined;
+  };
+  const difficultyRaw = raw.difficulty;
+  const difficulty: Question['difficulty'] =
+    difficultyRaw === 'easy' || difficultyRaw === 'medium' || difficultyRaw === 'hard'
+      ? difficultyRaw
+      : 'medium';
+
   return {
-    id: raw.id,
-    ...(typeof (raw.practiceItemId || raw.practice_item_id) === 'string'
-      ? { practiceItemId: raw.practiceItemId || raw.practice_item_id }
+    id: typeof raw.id === 'string' ? raw.id : '',
+    ...(pickStr(raw.practiceItemId, raw.practice_item_id)
+      ? { practiceItemId: pickStr(raw.practiceItemId, raw.practice_item_id) }
       : {}),
     courseId,
     skillId: resolvedSkillId,
-    ...(typeof (raw.skillDomain || raw.skill_domain) === 'string'
-      ? { skillDomain: raw.skillDomain || raw.skill_domain }
+    ...(pickStr(raw.skillDomain, raw.skill_domain)
+      ? { skillDomain: pickStr(raw.skillDomain, raw.skill_domain) }
       : {}),
-    ...(typeof (raw.cefrLevel || raw.cefr_level) === 'string'
-      ? { cefrLevel: raw.cefrLevel || raw.cefr_level }
+    ...(pickStr(raw.cefrLevel, raw.cefr_level)
+      ? { cefrLevel: pickStr(raw.cefrLevel, raw.cefr_level) as Question['cefrLevel'] }
       : {}),
     ...(typeof raw.topic === 'string' ? { topic: raw.topic } : {}),
-    text: raw.text,
-    ...(typeof (raw.textRu || raw.text_ru) === 'string' ? { textRu: raw.textRu || raw.text_ru } : {}),
-    contextSnippet: raw.contextSnippet || raw.context_snippet || undefined,
-    ...(typeof (raw.contextSnippetRu || raw.context_snippet_ru) === 'string'
-      ? { contextSnippetRu: raw.contextSnippetRu || raw.context_snippet_ru }
+    text: typeof raw.text === 'string' ? raw.text : '',
+    ...(pickStr(raw.textRu, raw.text_ru) ? { textRu: pickStr(raw.textRu, raw.text_ru) } : {}),
+    contextSnippet: pickStr(raw.contextSnippet, raw.context_snippet),
+    ...(pickStr(raw.contextSnippetRu, raw.context_snippet_ru)
+      ? { contextSnippetRu: pickStr(raw.contextSnippetRu, raw.context_snippet_ru) }
       : {}),
     questionType,
     ...(evaluationMode ? { evaluationMode } : {}),
-    formulaLatex: raw.formulaLatex || raw.formula_latex || undefined,
-    audioSimText: raw.audioSimText || raw.audio_sim_text || undefined,
-    audioSimSpeaker: raw.audioSimSpeaker || raw.audio_sim_speaker || undefined,
-    options: Array.isArray(raw.options) ? raw.options : [],
+    formulaLatex: pickStr(raw.formulaLatex, raw.formula_latex),
+    audioSimText: pickStr(raw.audioSimText, raw.audio_sim_text),
+    audioSimSpeaker: pickStr(raw.audioSimSpeaker, raw.audio_sim_speaker),
+    options: Array.isArray(raw.options)
+      ? raw.options.filter((opt): opt is string => typeof opt === 'string')
+      : [],
     ...(optionsRu && optionsRu.length > 0 ? { optionsRu } : {}),
-    ...(typeof (raw.blankTemplate || raw.blank_template) === 'string'
-      ? { blankTemplate: raw.blankTemplate || raw.blank_template }
+    ...(pickStr(raw.blankTemplate, raw.blank_template)
+      ? { blankTemplate: pickStr(raw.blankTemplate, raw.blank_template) }
       : {}),
-    ...(typeof (raw.sentenceWithError || raw.sentence_with_error) === 'string'
-      ? { sentenceWithError: raw.sentenceWithError || raw.sentence_with_error }
+    ...(pickStr(raw.sentenceWithError, raw.sentence_with_error)
+      ? { sentenceWithError: pickStr(raw.sentenceWithError, raw.sentence_with_error) }
       : {}),
     ...(dialogueContext && dialogueContext.length > 0 ? { dialogueContext } : {}),
     ...(dialogueContextRu && dialogueContextRu.length > 0 ? { dialogueContextRu } : {}),
     ...(matchPairs && matchPairs.length > 0 ? { matchPairs } : {}),
     ...(orderedTokens && orderedTokens.length > 0 ? { orderedTokens } : {}),
-    ...(typeof (raw.sampleResponse || raw.sample_response) === 'string'
-      ? { sampleResponse: raw.sampleResponse || raw.sample_response }
+    ...(pickStr(raw.sampleResponse, raw.sample_response)
+      ? { sampleResponse: pickStr(raw.sampleResponse, raw.sample_response) }
       : {}),
     ...(rubricCriteria && rubricCriteria.length > 0 ? { rubricCriteria } : {}),
-    ...(typeof (raw.selfAssessmentNoticeUz || raw.self_assessment_notice_uz) === 'string'
-      ? { selfAssessmentNoticeUz: raw.selfAssessmentNoticeUz || raw.self_assessment_notice_uz }
+    ...(pickStr(raw.selfAssessmentNoticeUz, raw.self_assessment_notice_uz)
+      ? { selfAssessmentNoticeUz: pickStr(raw.selfAssessmentNoticeUz, raw.self_assessment_notice_uz) }
       : {}),
-    ...(typeof (raw.selfAssessmentNoticeRu || raw.self_assessment_notice_ru) === 'string'
-      ? { selfAssessmentNoticeRu: raw.selfAssessmentNoticeRu || raw.self_assessment_notice_ru }
+    ...(pickStr(raw.selfAssessmentNoticeRu, raw.self_assessment_notice_ru)
+      ? { selfAssessmentNoticeRu: pickStr(raw.selfAssessmentNoticeRu, raw.self_assessment_notice_ru) }
       : {}),
-    difficulty: raw.difficulty || 'medium',
+    difficulty,
     explanation: '',
-    wrongFeedback: typeof (raw.wrongFeedback || raw.wrong_feedback) === 'string'
-      ? (raw.wrongFeedback || raw.wrong_feedback)
-      : undefined,
-    wrongFeedbackRu: typeof (raw.wrongFeedbackRu || raw.wrong_feedback_ru) === 'string'
-      ? (raw.wrongFeedbackRu || raw.wrong_feedback_ru)
-      : undefined,
+    wrongFeedback: pickStr(raw.wrongFeedback, raw.wrong_feedback),
+    wrongFeedbackRu: pickStr(raw.wrongFeedbackRu, raw.wrong_feedback_ru),
     ...(media ? { media } : {}),
   };
 };
@@ -167,29 +195,51 @@ const isValidReinforcementShape = (q: Question | undefined): q is Question => {
 
 const sanitizeSteps = (steps: unknown, courseId: string, skillId: string, fallbackQuestion?: Question): Lesson['steps'] => {
   if (!Array.isArray(steps)) return [];
-  return steps.map((step: any, index) => {
+  return steps.filter(isPlainRecord).map((step, index) => {
     const rawQuestion = step.interactiveQuestion || step.interactive_question;
+    const rawNotes = step.highlightNotes || step.highlight_notes;
+    const rawNotesRu = step.highlightNotesRu || step.highlight_notes_ru;
+    const rawFormula = step.formulaData || step.formula_data;
+    const rawVisual = step.visualModelData || step.visual_model_data;
+    const pickStr = (a: unknown, b?: unknown): string | undefined => {
+      if (typeof a === 'string' && a.length > 0) return a;
+      if (typeof b === 'string' && b.length > 0) return b;
+      return undefined;
+    };
+    const rawStepNum = step.stepNumber ?? step.step_number;
+    const stepType =
+      step.type === 'theory' ||
+      step.type === 'visual_example' ||
+      step.type === 'interactive_question' ||
+      step.type === 'summary' ||
+      step.type === 'flashcard_drill'
+        ? step.type
+        : 'theory';
     return {
-      id: step.id,
-      stepNumber: step.stepNumber ?? step.step_number ?? index + 1,
-      type: step.type,
-      title: step.title,
-      ...(typeof (step.titleRu || step.title_ru) === 'string' ? { titleRu: step.titleRu || step.title_ru } : {}),
-      subtitle: step.subtitle,
-      ...(typeof (step.subtitleRu || step.subtitle_ru) === 'string' ? { subtitleRu: step.subtitleRu || step.subtitle_ru } : {}),
-      content: step.content,
-      ...(typeof (step.contentRu || step.content_ru) === 'string' ? { contentRu: step.contentRu || step.content_ru } : {}),
-      highlightNotes: step.highlightNotes || step.highlight_notes,
-      ...(Array.isArray(step.highlightNotesRu || step.highlight_notes_ru)
-        ? { highlightNotesRu: step.highlightNotesRu || step.highlight_notes_ru }
+      id: typeof step.id === 'string' ? step.id : `step_${index + 1}`,
+      stepNumber: typeof rawStepNum === 'number' && Number.isFinite(rawStepNum) ? rawStepNum : index + 1,
+      type: stepType as Lesson['steps'][number]['type'],
+      title: typeof step.title === 'string' ? step.title : '',
+      ...(pickStr(step.titleRu, step.title_ru) ? { titleRu: pickStr(step.titleRu, step.title_ru) } : {}),
+      subtitle: typeof step.subtitle === 'string' ? step.subtitle : undefined,
+      ...(pickStr(step.subtitleRu, step.subtitle_ru) ? { subtitleRu: pickStr(step.subtitleRu, step.subtitle_ru) } : {}),
+      content: typeof step.content === 'string' ? step.content : '',
+      ...(pickStr(step.contentRu, step.content_ru) ? { contentRu: pickStr(step.contentRu, step.content_ru) } : {}),
+      highlightNotes: Array.isArray(rawNotes)
+        ? rawNotes.filter((item): item is string => typeof item === 'string')
+        : undefined,
+      ...(Array.isArray(rawNotesRu)
+        ? { highlightNotesRu: rawNotesRu.filter((item): item is string => typeof item === 'string') }
         : {}),
-      formulaData: step.formulaData || step.formula_data,
-      visualModelData: step.visualModelData || step.visual_model_data,
+      formulaData: isPlainRecord(rawFormula) ? (rawFormula as unknown as Lesson['steps'][number]['formulaData']) : undefined,
+      visualModelData: isPlainRecord(rawVisual)
+        ? (rawVisual as unknown as Lesson['steps'][number]['visualModelData'])
+        : undefined,
       flashcards: sanitizeFlashcards(step.flashcards),
       masteryCheckpoint: step.masteryCheckpoint === 'application' || step.masteryCheckpoint === 'retrieval'
         ? step.masteryCheckpoint : undefined,
       media: readApprovedLessonMedia(step.media),
-      interactiveQuestion: rawQuestion
+      interactiveQuestion: isPlainRecord(rawQuestion)
         ? sanitizeQuestion(rawQuestion, courseId, skillId)
         : (step.type === 'interactive_question' || index === steps.length - 1) ? fallbackQuestion : undefined,
     };
@@ -197,20 +247,26 @@ const sanitizeSteps = (steps: unknown, courseId: string, skillId: string, fallba
 };
 
 /** Maps safe views without inventing unscorable synthetic question ids. */
-export function mapLearnerLesson(row: any): Lesson {
+export function mapLearnerLesson(rowInput: unknown): Lesson {
+  if (!isPlainRecord(rowInput)) {
+    throw new Error('Dars ma’lumoti yaroqsiz formatda qaytdi.');
+  }
+  const row = rowInput;
   if (row.is_locked === true) throw new LocalizedError('lesson.prerequisites');
-  const firstQuestion = Array.isArray(row.questions) && row.questions.length > 0
-    ? sanitizeQuestion(row.questions[0], row.course_id, row.skill_id) : undefined;
-  const steps = sanitizeSteps(row.steps, row.course_id, row.skill_id, firstQuestion);
+  const courseId = typeof row.course_id === 'string' ? row.course_id : String(row.courseId ?? '');
+  const skillId = typeof row.skill_id === 'string' ? row.skill_id : String(row.skillId ?? '');
+  const firstQuestion = Array.isArray(row.questions) && row.questions.length > 0 && isPlainRecord(row.questions[0])
+    ? sanitizeQuestion(row.questions[0], courseId, skillId) : undefined;
+  const steps = sanitizeSteps(row.steps, courseId, skillId, firstQuestion);
   const rawReinf = row.reinforcement_exercise || row.reinforcementExercise;
-  const reinforcementExercise = rawReinf
-    ? sanitizeQuestion(rawReinf, row.course_id, row.skill_id)
+  const reinforcementExercise = isPlainRecord(rawReinf)
+    ? sanitizeQuestion(rawReinf, courseId, skillId)
     : firstQuestion || steps.find((step) => step.interactiveQuestion)?.interactiveQuestion;
   if (!isValidReinforcementShape(reinforcementExercise)) {
     throw new Error('Darsning serverda baholanadigan savoli topilmadi.');
   }
   const rawAlt = row.alternate_exercise || row.alternateExercise;
-  const alternateExercise = rawAlt ? sanitizeQuestion(rawAlt, row.course_id, row.skill_id) : undefined;
+  const alternateExercise = isPlainRecord(rawAlt) ? sanitizeQuestion(rawAlt, courseId, skillId) : undefined;
   const isDeterministicFallback =
     row.is_fallback === true ||
     row.isFallback === true ||
@@ -230,36 +286,45 @@ export function mapLearnerLesson(row: any): Lesson {
     isDeterministicFallback ||
     String(row.id ?? '').startsWith('lesson_ai_') ||
     String(row.id ?? '').startsWith('lesson_fallback_');
+  const pickStr = (a: unknown, b?: unknown): string | undefined => {
+    if (typeof a === 'string' && a.length > 0) return a;
+    if (typeof b === 'string' && b.length > 0) return b;
+    return undefined;
+  };
   return {
-    id: row.id,
-    courseId: row.course_id,
-    skillId: row.skill_id,
-    ...(typeof (row.skill_domain || row.skillDomain) === 'string' ? { skillDomain: row.skill_domain || row.skillDomain } : {}),
-    ...(typeof (row.communicative_focus || row.communicativeFocus) === 'string'
-      ? { communicativeFocus: row.communicative_focus || row.communicativeFocus }
+    id: typeof row.id === 'string' ? row.id : String(row.id ?? ''),
+    courseId,
+    skillId,
+    ...(pickStr(row.skill_domain, row.skillDomain) ? { skillDomain: pickStr(row.skill_domain, row.skillDomain) } : {}),
+    ...(pickStr(row.communicative_focus, row.communicativeFocus)
+      ? { communicativeFocus: pickStr(row.communicative_focus, row.communicativeFocus) }
       : {}),
-    ...(typeof (row.cefr_level || row.cefrLevel) === 'string' ? { cefrLevel: row.cefr_level || row.cefrLevel } : {}),
-    ...(typeof (row.module_id || row.moduleId) === 'string' ? { moduleId: row.module_id || row.moduleId } : {}),
-    ...(typeof (row.unit_id || row.unitId) === 'string' ? { unitId: row.unit_id || row.unitId } : {}),
-    ...(typeof (row.can_do_objective || row.canDoObjective) === 'string'
-      ? { canDoObjective: row.can_do_objective || row.canDoObjective }
+    ...(pickStr(row.cefr_level, row.cefrLevel)
+      ? { cefrLevel: pickStr(row.cefr_level, row.cefrLevel) as Lesson['cefrLevel'] }
       : {}),
-    ...(typeof (row.can_do_objective_ru || row.canDoObjectiveRu) === 'string'
-      ? { canDoObjectiveRu: row.can_do_objective_ru || row.canDoObjectiveRu }
+    ...(pickStr(row.module_id, row.moduleId) ? { moduleId: pickStr(row.module_id, row.moduleId) } : {}),
+    ...(pickStr(row.unit_id, row.unitId) ? { unitId: pickStr(row.unit_id, row.unitId) } : {}),
+    ...(pickStr(row.can_do_objective, row.canDoObjective)
+      ? { canDoObjective: pickStr(row.can_do_objective, row.canDoObjective) }
       : {}),
-    ...(Array.isArray(row.prerequisites) ? { prerequisites: row.prerequisites } : {}),
-    title: row.title,
-    ...(typeof (row.title_ru || row.titleRu) === 'string' ? { titleRu: row.title_ru || row.titleRu } : {}),
-    estimatedMinutes: row.estimated_minutes || 15,
-    summary: row.summary || '',
-    ...(typeof (row.summary_ru || row.summaryRu) === 'string' ? { summaryRu: row.summary_ru || row.summaryRu } : {}),
-    ...(typeof (row.official_cefr_disclaimer_uz || row.officialCefrDisclaimerUz) === 'string'
-      ? { officialCefrDisclaimerUz: row.official_cefr_disclaimer_uz || row.officialCefrDisclaimerUz }
+    ...(pickStr(row.can_do_objective_ru, row.canDoObjectiveRu)
+      ? { canDoObjectiveRu: pickStr(row.can_do_objective_ru, row.canDoObjectiveRu) }
       : {}),
-    ...(typeof (row.official_cefr_disclaimer_ru || row.officialCefrDisclaimerRu) === 'string'
-      ? { officialCefrDisclaimerRu: row.official_cefr_disclaimer_ru || row.officialCefrDisclaimerRu }
+    ...(Array.isArray(row.prerequisites)
+      ? { prerequisites: row.prerequisites.filter((p): p is string => typeof p === 'string') }
       : {}),
-    ...(row.pedagogy17 && typeof row.pedagogy17 === 'object' ? { pedagogy17: row.pedagogy17 } : {}),
+    title: typeof row.title === 'string' ? row.title : '',
+    ...(pickStr(row.title_ru, row.titleRu) ? { titleRu: pickStr(row.title_ru, row.titleRu) } : {}),
+    estimatedMinutes: typeof row.estimated_minutes === 'number' && row.estimated_minutes > 0 ? row.estimated_minutes : 15,
+    summary: typeof row.summary === 'string' ? row.summary : '',
+    ...(pickStr(row.summary_ru, row.summaryRu) ? { summaryRu: pickStr(row.summary_ru, row.summaryRu) } : {}),
+    ...(pickStr(row.official_cefr_disclaimer_uz, row.officialCefrDisclaimerUz)
+      ? { officialCefrDisclaimerUz: pickStr(row.official_cefr_disclaimer_uz, row.officialCefrDisclaimerUz) }
+      : {}),
+    ...(pickStr(row.official_cefr_disclaimer_ru, row.officialCefrDisclaimerRu)
+      ? { officialCefrDisclaimerRu: pickStr(row.official_cefr_disclaimer_ru, row.officialCefrDisclaimerRu) }
+      : {}),
+    ...(isPlainRecord(row.pedagogy17) ? { pedagogy17: row.pedagogy17 as unknown as Lesson['pedagogy17'] } : {}),
     steps,
     requiresMastery: Boolean(row.requires_mastery || row.requiresMastery || steps.some((step) => step.masteryCheckpoint)),
     reinforcementExercise,
@@ -382,7 +447,7 @@ export class SupabaseLessonRepository implements ILessonRepository {
         const { data, error } = await supabase.rpc('get_math_progression');
         if (error) throw error;
         if (!Array.isArray(data) || !data.length) throw new LocalizedError('path.failed');
-        return (data as MathProgressionRow[]).map((n) => ({
+        return (data as unknown as MathProgressionRow[]).map((n) => ({
           id: n.id, courseId: n.course_id, skillId: n.skill_id, title: n.title,
           ...(typeof n.title_ru === 'string' && n.title_ru ? { titleRu: n.title_ru } : {}),
           description: n.description,
@@ -396,41 +461,67 @@ export class SupabaseLessonRepository implements ILessonRepository {
           },
         }));
       }
-      const { data, error } = await supabase
-        .from('roadmap_nodes')
-        .select('*')
-        .eq('course_id', courseId)
-        .eq('is_active', true)
-        .order('order_index', { ascending: true });
+      const data = await fetchAllPostgrestPages<Record<string, unknown>>(() =>
+        supabase
+          .from('roadmap_nodes')
+          .select('*')
+          .eq('course_id', courseId)
+          .eq('is_active', true)
+          .order('order_index', { ascending: true }) as never,
+      );
+      if (!data.length) return [];
 
-      if (error) throw error;
-      if (!data) return [];
+      const pickNodeStr = (a: unknown, b?: unknown): string | undefined => {
+        if (typeof a === 'string' && a.length > 0) return a;
+        if (typeof b === 'string' && b.length > 0) return b;
+        return undefined;
+      };
 
       return data.map((n) => ({
-        id: n.id,
-        courseId: n.course_id,
-        skillId: n.skill_id,
-        ...(typeof (n.skill_domain || n.skillDomain) === 'string' ? { skillDomain: n.skill_domain || n.skillDomain } : {}),
-        ...(typeof (n.cefr_level || n.cefrLevel) === 'string' ? { cefrLevel: n.cefr_level || n.cefrLevel } : {}),
-        ...(typeof (n.module_id || n.moduleId) === 'string' ? { moduleId: n.module_id || n.moduleId } : {}),
-        ...(typeof (n.module_title || n.moduleTitle) === 'string' ? { moduleTitle: n.module_title || n.moduleTitle } : {}),
-        ...(typeof (n.module_title_ru || n.moduleTitleRu) === 'string' ? { moduleTitleRu: n.module_title_ru || n.moduleTitleRu } : {}),
-        ...(typeof (n.unit_id || n.unitId) === 'string' ? { unitId: n.unit_id || n.unitId } : {}),
-        ...(typeof (n.can_do_objective || n.canDoObjective) === 'string' ? { canDoObjective: n.can_do_objective || n.canDoObjective } : {}),
-        ...(typeof (n.can_do_objective_ru || n.canDoObjectiveRu) === 'string' ? { canDoObjectiveRu: n.can_do_objective_ru || n.canDoObjectiveRu } : {}),
-        ...(typeof (n.node_kind || n.nodeKind) === 'string' ? { nodeKind: n.node_kind || n.nodeKind } : {}),
-        ...(typeof (n.is_checkpoint ?? n.isCheckpoint) === 'boolean' ? { isCheckpoint: n.is_checkpoint ?? n.isCheckpoint } : {}),
-        ...(typeof (n.has_rich_exercise ?? n.hasRichExercise) === 'boolean' ? { hasRichExercise: n.has_rich_exercise ?? n.hasRichExercise } : {}),
-        ...(typeof (n.task_kind || n.taskKind) === 'string' ? { taskKind: n.task_kind || n.taskKind } : {}),
-        title: n.title,
-        ...(typeof (n.title_ru || n.titleRu) === 'string' ? { titleRu: n.title_ru || n.titleRu } : {}),
-        description: n.description || '',
-        ...(typeof (n.description_ru || n.descriptionRu) === 'string' ? { descriptionRu: n.description_ru || n.descriptionRu } : {}),
-        prerequisites: Array.isArray(n.prerequisites) ? n.prerequisites : [],
-        requiredScore: n.required_score ?? 50,
-        isReinforcement: n.is_reinforcement ?? false,
-        targetLessonId: n.target_lesson_id || undefined,
-        estimatedMinutes: n.estimated_minutes ?? 15,
+        id: String(n.id ?? ''),
+        courseId: String(n.course_id ?? courseId),
+        skillId: String(n.skill_id ?? ''),
+        ...(pickNodeStr(n.skill_domain, n.skillDomain) ? { skillDomain: pickNodeStr(n.skill_domain, n.skillDomain) } : {}),
+        ...(pickNodeStr(n.cefr_level, n.cefrLevel)
+          ? { cefrLevel: pickNodeStr(n.cefr_level, n.cefrLevel) as LearningPathNode['cefrLevel'] }
+          : {}),
+        ...(pickNodeStr(n.module_id, n.moduleId) ? { moduleId: pickNodeStr(n.module_id, n.moduleId) } : {}),
+        ...(pickNodeStr(n.module_title, n.moduleTitle) ? { moduleTitle: pickNodeStr(n.module_title, n.moduleTitle) } : {}),
+        ...(pickNodeStr(n.module_title_ru, n.moduleTitleRu)
+          ? { moduleTitleRu: pickNodeStr(n.module_title_ru, n.moduleTitleRu) }
+          : {}),
+        ...(pickNodeStr(n.unit_id, n.unitId) ? { unitId: pickNodeStr(n.unit_id, n.unitId) } : {}),
+        ...(pickNodeStr(n.can_do_objective, n.canDoObjective)
+          ? { canDoObjective: pickNodeStr(n.can_do_objective, n.canDoObjective) }
+          : {}),
+        ...(pickNodeStr(n.can_do_objective_ru, n.canDoObjectiveRu)
+          ? { canDoObjectiveRu: pickNodeStr(n.can_do_objective_ru, n.canDoObjectiveRu) }
+          : {}),
+        ...(pickNodeStr(n.node_kind, n.nodeKind)
+          ? { nodeKind: pickNodeStr(n.node_kind, n.nodeKind) as LearningPathNode['nodeKind'] }
+          : {}),
+        ...(typeof (n.is_checkpoint ?? n.isCheckpoint) === 'boolean'
+          ? { isCheckpoint: Boolean(n.is_checkpoint ?? n.isCheckpoint) }
+          : {}),
+        ...(typeof (n.has_rich_exercise ?? n.hasRichExercise) === 'boolean'
+          ? { hasRichExercise: Boolean(n.has_rich_exercise ?? n.hasRichExercise) }
+          : {}),
+        ...(pickNodeStr(n.task_kind, n.taskKind)
+          ? { taskKind: pickNodeStr(n.task_kind, n.taskKind) as LearningPathNode['taskKind'] }
+          : {}),
+        title: typeof n.title === 'string' ? n.title : '',
+        ...(pickNodeStr(n.title_ru, n.titleRu) ? { titleRu: pickNodeStr(n.title_ru, n.titleRu) } : {}),
+        description: typeof n.description === 'string' ? n.description : '',
+        ...(pickNodeStr(n.description_ru, n.descriptionRu)
+          ? { descriptionRu: pickNodeStr(n.description_ru, n.descriptionRu) }
+          : {}),
+        prerequisites: Array.isArray(n.prerequisites)
+          ? n.prerequisites.filter((p): p is string => typeof p === 'string')
+          : [],
+        requiredScore: typeof n.required_score === 'number' ? n.required_score : 50,
+        isReinforcement: typeof n.is_reinforcement === 'boolean' ? n.is_reinforcement : false,
+        targetLessonId: typeof n.target_lesson_id === 'string' && n.target_lesson_id ? n.target_lesson_id : undefined,
+        estimatedMinutes: typeof n.estimated_minutes === 'number' ? n.estimated_minutes : 15,
         order: Number(n.order_index ?? 0),
         orderIndex: Number(n.order_index ?? 0),
         status: 'locked' as const,

@@ -1,14 +1,14 @@
 import { useTranslation } from '@/core/locales/useTranslation';
 import { useEffect, useRef, useState } from 'react';
-import type { AIExplanationResponse } from '@/data/services/IAITutorService';
-import { GeminiAIServiceError, GeminiAITutorService } from '@/data/services/GeminiAITutorService';
+import type { AIExplanationResponse } from '@/domain/services/IAITutorService';
+import { aiTutorClient, GeminiAIServiceError } from '@/app/services/aiTutorClient';
 import type { Question } from '@/domain/entities/Question';
 import type { LessonAnswerResult } from '@/domain/usecases/SubmitLessonAnswerUseCase';
 import { Button } from '@/presentation/components/Button';
 import { LearningText } from '@/presentation/components/LearningText';
 import { Modal } from '@/presentation/components/Modal';
 
-const tutor = new GeminiAITutorService();
+const tutor = aiTutorClient;
 const AI_TUTOR_TIMEOUT_MS = 25000;
 
 interface YolchiAIPanelProps {

@@ -1,11 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
-import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../../app/providers.dart';
 import '../../core/auth/auth_error_message.dart';
-import '../../core/config/supabase_config.dart';
 import '../../core/l10n/app_strings.dart';
 import '../../core/theme/app_semantic_colors.dart';
 import '../../core/theme/app_typography.dart';
@@ -103,14 +101,18 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
       return;
     }
 
-    final client = SupabaseConfig.client;
-    if (client == null) {
-      _setError(
-        SupabaseConfig.hasRemoteConfiguration
-            ? s.authServiceUnavailable
-            : s.demoNoRegisterError,
-      );
-      return;
+    final authRepo = resolveAuthRepository(context);
+    if (!authRepo.isClientAvailable) {
+      final ready = await authRepo.ensureReady();
+      if (!mounted) return;
+      if (!ready) {
+        _setError(
+          authRepo.hasRemoteConfiguration
+              ? s.authServiceUnavailable
+              : s.demoNoRegisterError,
+        );
+        return;
+      }
     }
 
     final container = ProviderScope.containerOf(context, listen: false);
@@ -120,41 +122,26 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
     });
 
     try {
-      final existingSession = client.auth.currentSession;
-      final hasMatchingActiveSession =
-          !SupabaseConfig.isRecoveryActive &&
-          existingSession != null &&
-          existingSession.user.email?.trim().toLowerCase() ==
-              email.toLowerCase();
+      final res = await authRepo.signUp(
+        email: email,
+        password: password,
+        firstName: firstName,
+      );
 
-      if (!hasMatchingActiveSession) {
-        if (!SupabaseConfig.isRecoveryActive && existingSession != null) {
-          // Purge stale half-signed-up session for a different email before
-          // attempting registration so a failed or confirmation-gated signup
-          // never leaves the prior account authenticated.
-          try {
-            await client.auth.signOut(scope: SignOutScope.local);
-          } catch (_) {}
-          SupabaseConfig.syncCurrentAuthState();
-        }
-        final res = await client.auth.signUp(
-          email: email,
-          password: password,
-          data: {'first_name': firstName},
+      if (!res.hasActiveSession) {
+        if (!mounted) return;
+        setState(() => _isLoading = false);
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(content: Text(s.registerEmailConfirmNotice)),
         );
-
-        if (res.session == null) {
-          if (!mounted) return;
-          setState(() => _isLoading = false);
-          ScaffoldMessenger.of(context).showSnackBar(
-            SnackBar(content: Text(s.registerEmailConfirmNotice)),
-          );
-          context.go('/login');
-          return;
-        }
+        context.go('/login');
+        return;
       }
 
-      SupabaseConfig.syncCurrentAuthState();
+      container.invalidate(authSessionUserIdProvider);
+      container.invalidate(authRepositoryProvider);
+      container.invalidate(dailyActivityProvider);
+      container.invalidate(knowledgeMapProvider);
       container.invalidate(courseStateNotifierProvider);
       container.invalidate(roadmapStateNotifierProvider);
       container.invalidate(placementStateNotifierProvider);

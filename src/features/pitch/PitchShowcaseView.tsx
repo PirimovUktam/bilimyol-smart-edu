@@ -36,12 +36,12 @@ import {
 } from 'lucide-react';
 import { BilimYolLogo } from '@/presentation/components/BilimYolLogo';
 import { YolchiAIMascot } from '@/presentation/components/YolchiAIMascot';
-import { isSupabaseConfigured } from '@/core/config/supabase';
+import { isRemoteBackendConfigured } from '@/app/config/runtimeStatus';
+import { aiTutorClient, GeminiAIServiceError } from '@/app/services/aiTutorClient';
 import { isDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import { useTranslation } from '@/core/locales/useTranslation';
 import type { MessageKey } from '@/core/locales/messages';
-import { GeminiAIServiceError, GeminiAITutorService } from '@/data/services/GeminiAITutorService';
-import type { AITutorTelemetry, IAITutorService } from '@/data/services/IAITutorService';
+import type { AITutorTelemetry, IAITutorService } from '@/domain/services/IAITutorService';
 
 interface PitchShowcaseViewProps {
   onNavigateDemo: () => void;
@@ -123,8 +123,8 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
   const [activeRoadmapStage, setActiveRoadmapStage] = useState<RoadmapStage>('now');
 
   // Real Yo'lchi AI chatbot state
-  const tutorService = useMemo(() => aiTutorService ?? new GeminiAITutorService(), [aiTutorService]);
-  const isLocalDemoMode = isDemoRuntimeActive() || !isSupabaseConfigured;
+  const tutorService = useMemo(() => aiTutorService ?? aiTutorClient, [aiTutorService]);
+  const isLocalDemoMode = isDemoRuntimeActive() || !isRemoteBackendConfigured();
   const [chatMessages, setChatMessages] = useState<ChatMessageItem[]>([
     {
       role: 'assistant',

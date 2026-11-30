@@ -1,3 +1,4 @@
+import '@/app/config/runtimeStatus';
 import { Course } from '@/domain/entities/Course';
 import { LearningPath, LearningPathNode } from '@/domain/entities/LearningPathNode';
 import type { LearnerProfile } from '@/domain/entities/LearnerProfile';
