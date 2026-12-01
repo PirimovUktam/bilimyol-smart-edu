@@ -377,6 +377,9 @@ class _InteractiveLessonScreenState
   void _showInlineSuccess(String message) {
     _successBannerTimer?.cancel();
     setState(() => _inlineSuccessMessage = message);
+    final disableAnimations =
+        MediaQuery.maybeDisableAnimationsOf(context) ?? false;
+    if (disableAnimations) return;
     _successBannerTimer = Timer(const Duration(seconds: 3), () {
       if (!mounted) return;
       setState(() => _inlineSuccessMessage = null);
@@ -619,7 +622,7 @@ class _InteractiveLessonScreenState
         leading: IconButton(
           icon: const Icon(Icons.close_rounded),
           tooltip: s.backToRoadmapTooltip,
-          constraints: const BoxConstraints(minWidth: 44, minHeight: 44),
+          constraints: const BoxConstraints(minWidth: 48, minHeight: 48),
           onPressed: () {
             unawaited(
               _handleLessonCloseAttempt(
@@ -634,7 +637,7 @@ class _InteractiveLessonScreenState
           IconButton(
             icon: const Icon(Icons.auto_awesome_rounded),
             tooltip: s.askYolchiTooltip,
-            constraints: const BoxConstraints(minWidth: 44, minHeight: 44),
+            constraints: const BoxConstraints(minWidth: 48, minHeight: 48),
             onPressed: () {
               ScaffoldMessenger.of(context).clearSnackBars();
               if (identical(GoRouter.maybeOf(context), appRouter)) {
@@ -663,7 +666,7 @@ class _InteractiveLessonScreenState
             IconButton(
               icon: const Icon(Icons.menu_book_rounded),
               tooltip: s.dictionaryTooltip,
-              constraints: const BoxConstraints(minWidth: 44, minHeight: 44),
+              constraints: const BoxConstraints(minWidth: 48, minHeight: 48),
               onPressed: () {
                 ScaffoldMessenger.of(context).clearSnackBars();
                 showModalBottomSheet<void>(
@@ -756,12 +759,16 @@ class _InteractiveLessonScreenState
                           ),
                           const SizedBox(width: 8),
                           Expanded(
-                            child: Text(
-                              _inlineSuccessMessage!,
-                              style: AppTypography.ui(
-                                fontSize: 12.5,
-                                fontWeight: FontWeight.w700,
-                                color: c.ink,
+                            child: Semantics(
+                              container: true,
+                              liveRegion: true,
+                              child: Text(
+                                _inlineSuccessMessage!,
+                                style: AppTypography.ui(
+                                  fontSize: 12.5,
+                                  fontWeight: FontWeight.w700,
+                                  color: c.ink,
+                                ),
                               ),
                             ),
                           ),
@@ -830,13 +837,16 @@ class _InteractiveLessonScreenState
                           ),
                           const SizedBox(height: 6),
                         ],
-                        Text(
-                          currentStep.localizedTitle(lang),
-                          style: AppTypography.ui(
-                            fontSize: 20,
-                            fontWeight: FontWeight.w800,
-                            color: c.ink,
-                            height: 1.22,
+                        Semantics(
+                          header: true,
+                          child: Text(
+                            currentStep.localizedTitle(lang),
+                            style: AppTypography.ui(
+                              fontSize: 20,
+                              fontWeight: FontWeight.w800,
+                              color: c.ink,
+                              height: 1.22,
+                            ),
                           ),
                         ),
                         if (currentStep.localizedSubtitle(lang) != null) ...[
@@ -945,7 +955,16 @@ class _InteractiveLessonScreenState
                                 children: [
                                   Text(
                                     currentStep.formulaData!
-                                        .localizedDescription(lang),
+                                            .localizedDescription(lang)
+                                            .trim()
+                                            .isNotEmpty
+                                        ? currentStep.formulaData!
+                                              .localizedDescription(lang)
+                                        : (lesson.courseId == 'course_math_01'
+                                              ? (isRu ? 'Формула' : 'Formula')
+                                              : (isRu
+                                                    ? 'Правило / Пример'
+                                                    : 'Qoida / Misol')),
                                     style: AppTypography.ui(
                                       fontSize: 13,
                                       fontWeight: FontWeight.w600,
@@ -1107,7 +1126,8 @@ class _InteractiveLessonScreenState
                                 style: ElevatedButton.styleFrom(
                                   backgroundColor: c.ctaPrimary,
                                   foregroundColor: Colors.white,
-                                  minimumSize: const Size(44, 48),
+                                  minimumSize: const Size(48, 48),
+                                  tapTargetSize: MaterialTapTargetSize.padded,
                                   padding: const EdgeInsets.symmetric(
                                     horizontal: 14,
                                     vertical: 14,
@@ -1629,6 +1649,7 @@ class _InteractiveLessonScreenState
                 color: c.ink,
               ),
               decoration: InputDecoration(
+                labelText: isRu ? 'Ваш ответ' : 'Javobingiz',
                 hintText: question.mode == QuestionMode.fillBlank
                     ? (isRu
                           ? 'Введите пропущенное слово...'
@@ -1680,6 +1701,7 @@ class _InteractiveLessonScreenState
                 color: c.ink,
               ),
               decoration: InputDecoration(
+                labelText: isRu ? 'Ваш ответ' : 'Javobingiz',
                 hintText: question.mode == QuestionMode.speakingPrompt
                     ? (isEnglishCourse
                           ? (isRu
@@ -2050,6 +2072,10 @@ class _InteractiveLessonScreenState
             if (lessonState.selectedMatchPairs.isNotEmpty) ...[
               const SizedBox(width: 8),
               TextButton(
+                style: TextButton.styleFrom(
+                  minimumSize: const Size(48, 48),
+                  tapTargetSize: MaterialTapTargetSize.padded,
+                ),
                 onPressed: lessonState.isSubmittingAnswer
                     ? null
                     : notifier.clearMatchPairs,
@@ -2064,64 +2090,83 @@ class _InteractiveLessonScreenState
           final matchedRight = lessonState.selectedMatchPairs[pair.id];
           return Padding(
             padding: const EdgeInsets.only(bottom: 8),
-            child: InkWell(
-              onTap: lessonState.isSubmittingAnswer
-                  ? null
-                  : () => notifier.selectMatchLeft(pair.id),
-              borderRadius: BorderRadius.circular(12),
-              child: Container(
-                width: double.infinity,
-                padding: const EdgeInsets.symmetric(
-                  horizontal: 12,
-                  vertical: 10,
-                ),
-                decoration: BoxDecoration(
-                  color: isActive
-                      ? Color.alphaBlend(c.brandSoft, c.paper)
-                      : matchedRight != null
-                      ? Color.alphaBlend(c.successSoft, c.paper)
-                      : c.subtle,
-                  borderRadius: BorderRadius.circular(12),
-                  border: Border.all(
-                    color: isActive
-                        ? c.brand
-                        : matchedRight != null
-                        ? c.successText
-                        : c.hairline,
-                    width: isActive ? 1.8 : 1.0,
+            child: Semantics(
+              button: true,
+              selected: isActive,
+              child: InkWell(
+                onTap: lessonState.isSubmittingAnswer
+                    ? null
+                    : () => notifier.selectMatchLeft(pair.id),
+                borderRadius: BorderRadius.circular(12),
+                child: Container(
+                  width: double.infinity,
+                  constraints: const BoxConstraints(minHeight: 48),
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 12,
+                    vertical: 10,
                   ),
-                ),
-                child: Row(
-                  children: [
-                    Expanded(
-                      child: Text(
-                        pair.left,
-                        style: AppTypography.ui(
-                          fontSize: 13.5,
-                          fontWeight: FontWeight.w700,
-                          color: c.ink,
-                        ),
-                      ),
+                  decoration: BoxDecoration(
+                    color: isActive
+                        ? Color.alphaBlend(c.brandSoft, c.paper)
+                        : matchedRight != null
+                        ? Color.alphaBlend(c.successSoft, c.paper)
+                        : c.subtle,
+                    borderRadius: BorderRadius.circular(12),
+                    border: Border.all(
+                      color: isActive
+                          ? c.brand
+                          : matchedRight != null
+                          ? c.successText
+                          : c.hairline,
+                      width: isActive ? 1.8 : 1.0,
                     ),
-                    if (matchedRight != null) ...[
+                  ),
+                  child: Row(
+                    children: [
                       Icon(
-                        Icons.arrow_forward_rounded,
-                        size: 16,
-                        color: c.ink,
+                        matchedRight != null
+                            ? Icons.check_circle_rounded
+                            : isActive
+                            ? Icons.radio_button_checked_rounded
+                            : Icons.radio_button_unchecked_rounded,
+                        size: 18,
+                        color: matchedRight != null
+                            ? c.successText
+                            : isActive
+                            ? c.brand
+                            : c.slatefine,
                       ),
-                      const SizedBox(width: 6),
-                      Flexible(
+                      const SizedBox(width: 8),
+                      Expanded(
                         child: Text(
-                          rightLabelByCanonical[matchedRight] ?? matchedRight,
+                          pair.left,
                           style: AppTypography.ui(
-                            fontSize: 13,
-                            fontWeight: FontWeight.w800,
-                            color: c.successText,
+                            fontSize: 13.5,
+                            fontWeight: FontWeight.w700,
+                            color: c.ink,
                           ),
                         ),
                       ),
+                      if (matchedRight != null) ...[
+                        Icon(
+                          Icons.arrow_forward_rounded,
+                          size: 16,
+                          color: c.ink,
+                        ),
+                        const SizedBox(width: 6),
+                        Flexible(
+                          child: Text(
+                            rightLabelByCanonical[matchedRight] ?? matchedRight,
+                            style: AppTypography.ui(
+                              fontSize: 13,
+                              fontWeight: FontWeight.w800,
+                              color: c.successText,
+                            ),
+                          ),
+                        ),
+                      ],
                     ],
-                  ],
+                  ),
                 ),
               ),
             ),
@@ -2141,34 +2186,45 @@ class _InteractiveLessonScreenState
                 final used = lessonState.selectedMatchPairs.values.contains(
                   rightText,
                 );
-                return ActionChip(
-                  label: ConstrainedBox(
-                    constraints: BoxConstraints(maxWidth: maxLabelWidth),
-                    child: Builder(
-                      builder: (chipCtx) => DefaultTextStyle(
-                        style: DefaultTextStyle.of(chipCtx).style,
-                        softWrap: true,
-                        maxLines: null,
-                        overflow: TextOverflow.visible,
-                        child: Text(
-                          displayRight,
+                return Semantics(
+                  selected: used,
+                  child: ActionChip(
+                    materialTapTargetSize: MaterialTapTargetSize.padded,
+                    avatar: used
+                        ? Icon(
+                            Icons.check_circle_rounded,
+                            size: 16,
+                            color: c.brand,
+                          )
+                        : null,
+                    label: ConstrainedBox(
+                      constraints: BoxConstraints(maxWidth: maxLabelWidth),
+                      child: Builder(
+                        builder: (chipCtx) => DefaultTextStyle(
+                          style: DefaultTextStyle.of(chipCtx).style,
                           softWrap: true,
+                          maxLines: null,
                           overflow: TextOverflow.visible,
-                          style: AppTypography.ui(
-                            fontSize: 13,
-                            fontWeight: FontWeight.w700,
-                            color: c.ink,
+                          child: Text(
+                            displayRight,
+                            softWrap: true,
+                            overflow: TextOverflow.visible,
+                            style: AppTypography.ui(
+                              fontSize: 13,
+                              fontWeight: FontWeight.w700,
+                              color: c.ink,
+                            ),
                           ),
                         ),
                       ),
                     ),
+                    backgroundColor: used
+                        ? Color.alphaBlend(c.brandSoft, c.paper)
+                        : c.paper,
+                    onPressed: lessonState.isSubmittingAnswer
+                        ? null
+                        : () => notifier.selectMatchRight(rightText),
                   ),
-                  backgroundColor: used
-                      ? Color.alphaBlend(c.brandSoft, c.paper)
-                      : c.paper,
-                  onPressed: lessonState.isSubmittingAnswer
-                      ? null
-                      : () => notifier.selectMatchRight(rightText),
                 );
               }).toList(),
             );
@@ -2224,6 +2280,10 @@ class _InteractiveLessonScreenState
             if (lessonState.selectedOrderTokens.isNotEmpty) ...[
               const SizedBox(width: 8),
               TextButton(
+                style: TextButton.styleFrom(
+                  minimumSize: const Size(48, 48),
+                  tapTargetSize: MaterialTapTargetSize.padded,
+                ),
                 onPressed: lessonState.isSubmittingAnswer
                     ? null
                     : notifier.resetOrderTokens,
@@ -2371,6 +2431,7 @@ class _InteractiveLessonScreenState
       }
       final isRu = lang == 'ru';
       return Semantics(
+        container: true,
         liveRegion: true,
         child: Container(
           width: double.infinity,
@@ -2472,67 +2533,76 @@ class _InteractiveLessonScreenState
     final hasRepeatedMistake =
         skillMistakeStreak >= 2 || questionMistakeStreak >= 2;
 
-    return Semantics(
-      liveRegion: true,
-      child: Container(
-        width: double.infinity,
-        margin: const EdgeInsets.only(top: 10),
-        padding: const EdgeInsets.all(14),
-        decoration: BoxDecoration(
-          color: Color.alphaBlend(c.errorSoft, c.paper),
-          borderRadius: BorderRadius.circular(14),
-          border: Border.all(color: c.error.withValues(alpha: 0.3)),
-        ),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Text(
-              isTextOrRich
-                  ? (isRu
-                        ? 'Ваш ответ: ${result.selectedOption}'
-                        : 'Sizning javobingiz: ${result.selectedOption}')
-                  : s.youSelected(displaySelectedOption),
-              style: AppTypography.ui(
-                fontSize: 12.5,
-                fontWeight: FontWeight.w700,
-                color: c.errorText,
-              ),
+    return Container(
+      width: double.infinity,
+      margin: const EdgeInsets.only(top: 10),
+      padding: const EdgeInsets.all(14),
+      decoration: BoxDecoration(
+        color: Color.alphaBlend(c.errorSoft, c.paper),
+        borderRadius: BorderRadius.circular(14),
+        border: Border.all(color: c.error.withValues(alpha: 0.3)),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Semantics(
+            container: true,
+            liveRegion: true,
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  isTextOrRich
+                      ? (isRu
+                            ? 'Ваш ответ: ${result.selectedOption}'
+                            : 'Sizning javobingiz: ${result.selectedOption}')
+                      : s.youSelected(displaySelectedOption),
+                  style: AppTypography.ui(
+                    fontSize: 12.5,
+                    fontWeight: FontWeight.w700,
+                    color: c.errorText,
+                  ),
+                ),
+                if (!isTextOrRich &&
+                    correctText.isNotEmpty &&
+                    correctText != '—') ...[
+                  const SizedBox(height: 3),
+                  Text(
+                    s.correctAnswerIs(correctText),
+                    style: AppTypography.ui(
+                      fontSize: 13,
+                      fontWeight: FontWeight.w800,
+                      color: c.successText,
+                    ),
+                  ),
+                ],
+                if (wrongFeedback != null) ...[
+                  const SizedBox(height: 6),
+                  LearningTextWidget(
+                    text: wrongFeedback,
+                    style: AppTypography.ui(
+                      fontSize: 12.5,
+                      fontWeight: FontWeight.w700,
+                      height: 1.4,
+                      color: c.ink,
+                    ),
+                  ),
+                ],
+                if (explanation.trim().isNotEmpty &&
+                    explanation != wrongFeedback) ...[
+                  const SizedBox(height: 6),
+                  LearningTextWidget(
+                    text: explanation,
+                    style: AppTypography.ui(
+                      fontSize: 12.5,
+                      height: 1.4,
+                      color: c.graphite,
+                    ),
+                  ),
+                ],
+              ],
             ),
-            if (!isTextOrRich && correctText.isNotEmpty && correctText != '—') ...[
-              const SizedBox(height: 3),
-              Text(
-                s.correctAnswerIs(correctText),
-                style: AppTypography.ui(
-                  fontSize: 13,
-                  fontWeight: FontWeight.w800,
-                  color: c.successText,
-                ),
-              ),
-            ],
-            if (wrongFeedback != null) ...[
-              const SizedBox(height: 6),
-              LearningTextWidget(
-                text: wrongFeedback,
-                style: AppTypography.ui(
-                  fontSize: 12.5,
-                  fontWeight: FontWeight.w700,
-                  height: 1.4,
-                  color: c.ink,
-                ),
-              ),
-            ],
-            if (explanation.trim().isNotEmpty &&
-                explanation != wrongFeedback) ...[
-              const SizedBox(height: 6),
-              LearningTextWidget(
-                text: explanation,
-                style: AppTypography.ui(
-                  fontSize: 12.5,
-                  height: 1.4,
-                  color: c.graphite,
-                ),
-              ),
-            ],
+          ),
             if (hasRepeatedMistake) ...[
               const SizedBox(height: 10),
               Container(
@@ -2627,7 +2697,8 @@ class _InteractiveLessonScreenState
                 OutlinedButton.icon(
                   onPressed: () => _openMistakeAnalysis(question, result, lang),
                   style: OutlinedButton.styleFrom(
-                    minimumSize: const Size(44, 44),
+                    minimumSize: const Size(48, 48),
+                    tapTargetSize: MaterialTapTargetSize.padded,
                     padding: const EdgeInsets.symmetric(
                       horizontal: 12,
                       vertical: 10,
@@ -2646,7 +2717,8 @@ class _InteractiveLessonScreenState
                         .read(lessonSessionNotifierProvider.notifier)
                         .reviewWorkedExample(),
                     style: FilledButton.styleFrom(
-                      minimumSize: const Size(44, 44),
+                      minimumSize: const Size(48, 48),
+                      tapTargetSize: MaterialTapTargetSize.padded,
                       padding: const EdgeInsets.symmetric(
                         horizontal: 12,
                         vertical: 10,
@@ -2661,7 +2733,8 @@ class _InteractiveLessonScreenState
                   FilledButton.tonalIcon(
                     onPressed: () => _openReinforcementModal(context),
                     style: FilledButton.styleFrom(
-                      minimumSize: const Size(44, 44),
+                      minimumSize: const Size(48, 48),
+                      tapTargetSize: MaterialTapTargetSize.padded,
                       padding: const EdgeInsets.symmetric(
                         horizontal: 12,
                         vertical: 10,
@@ -2675,7 +2748,8 @@ class _InteractiveLessonScreenState
                     onPressed: () =>
                         _openReinforcementModal(context, useAlternate: true),
                     style: TextButton.styleFrom(
-                      minimumSize: const Size(44, 44),
+                      minimumSize: const Size(48, 48),
+                      tapTargetSize: MaterialTapTargetSize.padded,
                     ),
                     child: Text(isRu ? 'Повторить упражнение' : 'Qayta mashq'),
                   ),
@@ -2683,7 +2757,6 @@ class _InteractiveLessonScreenState
             ),
           ],
         ),
-      ),
     );
   }
 
@@ -2976,6 +3049,7 @@ class _InteractiveLessonScreenState
 
   Widget _buildAnswerError(String message, AppSemanticColors c) {
     return Semantics(
+      container: true,
       liveRegion: true,
       child: Container(
         width: double.infinity,

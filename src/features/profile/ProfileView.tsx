@@ -10,6 +10,7 @@ import { useLessonStore } from '@/app/store/useLessonStore';
 import type { DailyTimeCommitment, InitialLevel, OnboardingGoal } from '@/core/types/common';
 import type { LearnerProfile } from '@/domain/entities/LearnerProfile';
 import type { Course } from '@/domain/entities/Course';
+import { getLocalizedCourseTitle } from '@/domain/entities/Course';
 import { Avatar } from '@/presentation/components/Avatar';
 import { Badge } from '@/presentation/components/Badge';
 import { Button } from '@/presentation/components/Button';
@@ -133,7 +134,7 @@ export function ProfileView({ onSignOut, onChooseSubject, onOpenLearningPlan, on
           <div className="flex flex-wrap items-center gap-2">
             <h2 className="heading break-words text-xl font-extrabold">{name || t('courses.student')}</h2>
             <Badge variant="emerald" size="sm">
-              {isDemoMode ? 'Namuna' : isAdmin ? 'Admin' : t('courses.student')}
+              {isDemoMode ? t('profile.demoBadge') : isAdmin ? 'Admin' : t('courses.student')}
             </Badge>
           </div>
           <p className="break-all text-sm font-medium text-slatefine">{profile?.email}</p>
@@ -285,7 +286,7 @@ const levels: Record<InitialLevel, string> = { get beginner() { return t('course
 function LearningPreferences({ learner, course, onChooseSubject, onOpenLearningPlan }: {
   learner: LearnerProfile; course: Course | null; onChooseSubject: () => void; onOpenLearningPlan: () => void;
 }) {
-  const { t } = useTranslation();
+  const { language, t } = useTranslation();
   const [goal, setGoal] = useState(learner.goal);
   const [minutes, setMinutes] = useState(learner.dailyMinutes);
   const level = course ? learner.courseLevels?.[course.id] : undefined;
@@ -324,13 +325,13 @@ function LearningPreferences({ learner, course, onChooseSubject, onOpenLearningP
       <div className="flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-hairline bg-canvas/80 p-3">
         <span className="inline-flex items-center gap-2 text-sm font-bold text-ink">
           <BookOpen aria-hidden="true" className="size-4 shrink-0 text-brand" />
-          {course?.title ?? t('profile.noSubject')}
+          {course ? getLocalizedCourseTitle(course, language) : t('profile.noSubject')}
         </span>
         <div className="flex flex-wrap gap-1.5">
           <Button variant="ghost" size="sm" onClick={onChooseSubject}>{t('profile.switchSubject')}</Button>
           {course && (
             <Button variant="outline" size="sm" onClick={onOpenLearningPlan}>
-              {level ? levels[level] + ' · Darajani sozlash' : t('profile.chooseLevel')}
+              {level ? `${levels[level]} · ${t('profile.adjustLevel')}` : t('profile.chooseLevel')}
             </Button>
           )}
         </div>

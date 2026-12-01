@@ -148,16 +148,24 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                 Row(
                   children: [
                     Expanded(
-                      child: Text(
-                        isRu ? 'Повторение SRS' : 'SRS Takrorlash',
-                        style: AppTypography.ui(
-                          fontSize: 18,
-                          fontWeight: FontWeight.w800,
-                          color: c.ink,
+                      child: Semantics(
+                        header: true,
+                        child: Text(
+                          isRu ? 'Повторение SRS' : 'SRS Takrorlash',
+                          style: AppTypography.ui(
+                            fontSize: 18,
+                            fontWeight: FontWeight.w800,
+                            color: c.ink,
+                          ),
                         ),
                       ),
                     ),
                     IconButton(
+                      tooltip: AppStrings.forCode(lang).close,
+                      constraints: const BoxConstraints(
+                        minWidth: 48,
+                        minHeight: 48,
+                      ),
                       onPressed: () => Navigator.of(sheetCtx).pop(),
                       icon: const Icon(Icons.close_rounded),
                     ),
@@ -314,8 +322,8 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
     final String msg;
     if (isUpcoming) {
       msg = isRu
-          ? 'Уровень ${level.cefrLevel} появится на следующем этапе (DEFERRED). Пока завершите модули A1–B1.'
-          : '${level.cefrLevel} bosqichi keyingi bosqichda (DEFERRED) qo‘shiladi. Hozircha A1–B1 darslarini yakunlang.';
+          ? 'Уровень ${level.cefrLevel} появится на следующем этапе. Пока завершите модули A1–B1.'
+          : '${level.cefrLevel} bosqichi keyingi bosqichda qo‘shiladi. Hozircha A1–B1 darslarini yakunlang.';
     } else {
       final prereqTitles = level.prerequisites
           .map((id) => nodeById[id]?.localizedTitle(lang))
@@ -362,7 +370,7 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
           IconButton(
             icon: const Icon(Icons.hub_rounded),
             tooltip: s.knowledgeMapTitle,
-            constraints: const BoxConstraints(minWidth: 44, minHeight: 44),
+            constraints: const BoxConstraints(minWidth: 48, minHeight: 48),
             onPressed: () => context.go('/knowledge-map'),
           ),
         ],
@@ -399,7 +407,7 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                               onTap: () => context.go('/knowledge-map'),
                               borderRadius: BorderRadius.circular(12),
                               child: Container(
-                                constraints: const BoxConstraints(minHeight: 44),
+                                constraints: const BoxConstraints(minHeight: 48),
                                 padding: const EdgeInsets.symmetric(
                                   horizontal: 8,
                                   vertical: 8,
@@ -423,7 +431,7 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                             button: true,
                             selected: true,
                             child: Container(
-                              constraints: const BoxConstraints(minHeight: 44),
+                              constraints: const BoxConstraints(minHeight: 48),
                               padding: const EdgeInsets.symmetric(
                                 horizontal: 8,
                                 vertical: 8,
@@ -781,8 +789,8 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                   const SizedBox(height: 4),
                   Text(
                     isRu
-                        ? 'Результат диагностики открыл стартовый урок. Уровни B2–C2 ожидаются на следующем этапе (DEFERRED).'
-                        : 'Diagnostika natijasi boshlang‘ich darsni tavsiya qildi. B2–C2 bosqichlari keyingi bosqichda (DEFERRED) qo‘shiladi.',
+                        ? 'Результат диагностики открыл стартовый урок. Уровни B2–C2 ожидаются на следующем этапе.'
+                        : 'Diagnostika natijasi boshlang‘ich darsni tavsiya qildi. B2–C2 bosqichlari keyingi bosqichda qo‘shiladi.',
                     style: AppTypography.ui(
                       fontSize: 11.5,
                       color: c.graphite,
@@ -1133,18 +1141,12 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
             ),
             const SizedBox(height: 10),
 
-            // Upcoming CEFR Levels (B2..C2 — DEFERRED)
+            // Upcoming CEFR Levels (B2..C2)
             for (final lvl in plannedLevels)
               Padding(
                 padding: const EdgeInsets.only(bottom: 12),
                 child: AppCard(
                   padding: EdgeInsets.zero,
-                  onTap: () => _showLockedCefrSnackBar(
-                    context,
-                    lvl,
-                    isRu,
-                    isUpcoming: true,
-                  ),
                   child: Material(
                     type: MaterialType.transparency,
                     child: ExpansionTile(
@@ -1191,9 +1193,7 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                             ),
                           ),
                           AppBadge(
-                            text: isRu
-                                ? 'Скоро (DEFERRED)'
-                                : 'Keyingi bosqich (DEFERRED)',
+                            text: isRu ? 'Скоро' : 'Keyingi bosqich',
                             variant: AppBadgeVariant.slate,
                           ),
                         ],
@@ -1506,12 +1506,14 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                             color: c.slatefine,
                           ),
                           const SizedBox(width: 4),
-                          Text(
-                            s.minutesDuration(node.estimatedMinutes),
-                            style: AppTypography.mono(
-                              fontSize: 11.5,
-                              color: c.slatefine,
-                              fontWeight: FontWeight.w600,
+                          Flexible(
+                            child: Text(
+                              s.minutesDuration(node.estimatedMinutes),
+                              style: AppTypography.mono(
+                                fontSize: 11.5,
+                                color: c.slatefine,
+                                fontWeight: FontWeight.w600,
+                              ),
                             ),
                           ),
                         ],

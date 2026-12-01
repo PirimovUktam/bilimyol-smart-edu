@@ -155,14 +155,17 @@ class _ResetPasswordScreenState extends State<ResetPasswordScreen> {
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.stretch,
                         children: [
-                          Text(
-                            _saved
-                                ? s.passwordUpdatedHeading
-                                : s.newPasswordHeading,
-                            style: AppTypography.ui(
-                              fontSize: 20,
-                              fontWeight: FontWeight.w800,
-                              color: c.ink,
+                          Semantics(
+                            header: true,
+                            child: Text(
+                              _saved
+                                  ? s.passwordUpdatedHeading
+                                  : s.newPasswordHeading,
+                              style: AppTypography.ui(
+                                fontSize: 20,
+                                fontWeight: FontWeight.w800,
+                                color: c.ink,
+                              ),
                             ),
                           ),
                           const SizedBox(height: 16),
@@ -184,8 +187,8 @@ class _ResetPasswordScreenState extends State<ResetPasswordScreen> {
                                       ? s.passwordHideTooltip
                                       : s.passwordShowTooltip,
                                   constraints: const BoxConstraints(
-                                    minWidth: 44,
-                                    minHeight: 44,
+                                    minWidth: 48,
+                                    minHeight: 48,
                                   ),
                                   onPressed: () =>
                                       setState(() => _visible = !_visible),
@@ -236,7 +239,8 @@ class _ResetPasswordScreenState extends State<ResetPasswordScreen> {
                           TextButton(
                             onPressed: _busy ? null : _leave,
                             style: TextButton.styleFrom(
-                              minimumSize: const Size(44, 44),
+                              minimumSize: const Size(48, 48),
+                              tapTargetSize: MaterialTapTargetSize.padded,
                               foregroundColor: c.brand,
                             ),
                             child: Text(

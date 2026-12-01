@@ -63,7 +63,7 @@ class CourseSelectionScreen extends ConsumerWidget {
         leading: canPop
             ? IconButton(
                 tooltip: s.back,
-                constraints: const BoxConstraints(minWidth: 44, minHeight: 44),
+                constraints: const BoxConstraints(minWidth: 48, minHeight: 48),
                 icon: const Icon(Icons.arrow_back_rounded),
                 onPressed: () => context.pop(),
               )
@@ -71,8 +71,8 @@ class CourseSelectionScreen extends ConsumerWidget {
                 ? IconButton(
                     tooltip: s.back,
                     constraints: const BoxConstraints(
-                      minWidth: 44,
-                      minHeight: 44,
+                      minWidth: 48,
+                      minHeight: 48,
                     ),
                     icon: const Icon(Icons.arrow_back_rounded),
                     onPressed: () {
@@ -260,19 +260,16 @@ class _CourseCatalogCard extends StatelessWidget {
         ? course.localizedDescription(lang)
         : rawDescription;
 
-    return Semantics(
-      button: true,
-      selected: isSelected,
-      label: '$title, ${s.subjectBadgeLabel(course.subject)}',
-      child: AppCard(
-        padding: EdgeInsets.zero,
-        borderColor: isSelected ? vis.accent : c.hairline,
-        borderWidth: isSelected ? 1.8 : 1.0,
-        backgroundColor: isSelected
-            ? Color.alphaBlend(vis.softBg, c.paper)
-            : c.paper,
-        onTap: isBusy ? null : onSelect,
-        child: ClipRRect(
+    return AppCard(
+      padding: EdgeInsets.zero,
+      borderColor: isSelected ? vis.accent : c.hairline,
+      borderWidth: isSelected ? 1.8 : 1.0,
+      backgroundColor: isSelected
+          ? Color.alphaBlend(vis.softBg, c.paper)
+          : c.paper,
+      semanticSelected: isSelected,
+      onTap: isBusy ? null : onSelect,
+      child: ClipRRect(
           borderRadius: BorderRadius.circular(19),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -327,9 +324,6 @@ class _CourseCatalogCard extends StatelessWidget {
                                   color: isSelected
                                       ? c.successText
                                       : c.slatefine,
-                                  semanticLabel: isSelected
-                                      ? s.selectedBadgeLabel
-                                      : null,
                                 ),
                               ],
                             ),
@@ -438,7 +432,6 @@ class _CourseCatalogCard extends StatelessWidget {
             ],
           ),
         ),
-      ),
     );
   }
 }
@@ -483,7 +476,8 @@ class _InlineErrorBanner extends StatelessWidget {
           TextButton(
             onPressed: onRetry,
             style: TextButton.styleFrom(
-              minimumSize: const Size(44, 44),
+              minimumSize: const Size(48, 48),
+              tapTargetSize: MaterialTapTargetSize.padded,
               foregroundColor: c.errorText,
             ),
             child: Text(

@@ -8,13 +8,6 @@ import { installGlobalErrorHandlers } from './core/runtime/globalErrorHandlers'
 
 installGlobalErrorHandlers()
 
-const fonts = document.querySelector<HTMLLinkElement>('#bilimyol-fonts')
-if (fonts) {
-  const applyFonts = () => { fonts.media = 'all' }
-  if (fonts.sheet) applyFonts()
-  else fonts.addEventListener('load', applyFonts, { once: true })
-}
-
 async function mount() {
   const { language, setLanguage } = usePreferences.getState()
   if (language === 'ru') {

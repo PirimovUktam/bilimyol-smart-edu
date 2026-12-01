@@ -144,7 +144,6 @@ class AppStrings {
   String get emailLabel => _t('Email manzilingiz', 'Ваш email');
   String get emailHint => 'nomingiz@misol.uz';
   String get passwordLabel => _t('Parol', 'Пароль');
-  String get passwordPlaceholder => '••••••••';
   String get passwordShowTooltip =>
       _t('Parolni ko‘rsatish', 'Показать пароль');
   String get passwordHideTooltip => _t('Parolni yashirish', 'Скрыть пароль');
@@ -336,6 +335,8 @@ class AppStrings {
   String get startLevelBtn => _t('Boshlash darajasi', 'Уровень старта');
   String get optionalDiagnosticBtn =>
       _t('Ixtiyoriy diagnostika', 'Диагностика');
+  String get startDiagnosticBtn =>
+      _t('Diagnostika testini boshlash', 'Пройти диагностику');
   String get lessonLoadFailed => _t(
     'Dars yuklanmadi. Qayta urinib ko‘ring.',
     'Урок не загрузился. Попробуйте снова.',

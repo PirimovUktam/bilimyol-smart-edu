@@ -553,9 +553,11 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
   const revealAnswers = hasSubmittedCurrent && Boolean(lastAnswerResult);
   const hideCorrectSpoiler = isTextQuestion || isWordMatch || isSentenceOrder || isSelfAssessed;
 
+  const isMathCourse = (currentLesson.courseId || activeCourse?.id) === 'course_math_01';
+  const formulaLabel = isMathCourse ? t('lesson.formula') : t('lesson.ruleAndExample');
   const stepCategoryLabels = {
     concept: { label: t('lesson.stepConcept'), icon: BookOpen },
-    formula: { label: t('lesson.formula'), icon: FileText },
+    formula: { label: formulaLabel, icon: FileText },
     visual_example: { label: t('lesson.stepExample'), icon: Lightbulb },
     audio_simulation: { label: t('lesson.stepListening'), icon: FileText },
     flashcard: { label: t('lesson.flashcard'), icon: Layers },
@@ -876,8 +878,9 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                 <span className="highlight">{t('lesson.step')}{' '}{currentStep.stepNumber}
                 </span>
                 {localizedStepSubtitle && (
-                  <span className="font-mono text-xs text-slatefine font-medium">
-                    // {localizedStepSubtitle}
+                  <span className="font-mono text-xs text-slatefine font-medium inline-flex items-center gap-1.5">
+                    <span aria-hidden="true">·</span>
+                    <span>{localizedStepSubtitle}</span>
                   </span>
                 )}
               </div>
@@ -932,7 +935,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
               return (
                 <div className="p-6 bg-navy text-white rounded-xl border border-slate-700/80 space-y-4 shadow-md">
                   <div className="text-center space-y-1">
-                    <span className="font-mono text-[10px] text-slate-300 uppercase tracking-widest font-bold">{t('lesson.formula')}</span>
+                    <span className="font-mono text-[10px] text-slate-300 uppercase tracking-widest font-bold">{formulaLabel}</span>
                     <div className="text-2xl sm:text-3xl font-mono font-bold text-cyan-300 py-1">
                       <Formula source={formulaLatex} display />
                     </div>
@@ -1816,7 +1819,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
               <React.Suspense key={tutorRetryNonce} fallback={<p role="status" className="py-4 text-sm text-slatefine">{t('shell.pageLoading')}</p>}>
                 <LazyTutorConversation compact
                   conversation={[account?.id, currentLesson.courseId, currentLesson.id].join('/')}
-                  courseId={currentLesson.courseId} courseTitle={activeCourse.title} skillId={currentLesson.skillId}
+                  courseId={currentLesson.courseId} courseTitle={getLocalizedCourseTitle(activeCourse, language)} skillId={currentLesson.skillId}
                   lessonId={currentLesson.id}
                   topic={localizedLessonTitle} score={savedScore}
                   questionId={interactiveQ?.id || undefined}

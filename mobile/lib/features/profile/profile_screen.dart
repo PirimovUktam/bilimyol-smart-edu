@@ -273,7 +273,7 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
         leading: canPop
             ? IconButton(
                 tooltip: s.back,
-                constraints: const BoxConstraints(minWidth: 44, minHeight: 44),
+                constraints: const BoxConstraints(minWidth: 48, minHeight: 48),
                 icon: const Icon(Icons.arrow_back_rounded),
                 onPressed: () => context.pop(),
               )
@@ -421,8 +421,8 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
                             IconButton(
                               tooltip: s.editNameAction,
                               constraints: const BoxConstraints(
-                                minWidth: 44,
-                                minHeight: 44,
+                                minWidth: 48,
+                                minHeight: 48,
                               ),
                               icon: Icon(
                                 Icons.edit_outlined,
@@ -1011,7 +1011,7 @@ class _ChoiceChip extends StatelessWidget {
         onTap: onTap,
         borderRadius: BorderRadius.circular(12),
         child: ConstrainedBox(
-          constraints: const BoxConstraints(minHeight: 44),
+          constraints: const BoxConstraints(minWidth: 48, minHeight: 48),
           child: Container(
             padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
             decoration: BoxDecoration(

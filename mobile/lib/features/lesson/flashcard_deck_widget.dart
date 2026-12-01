@@ -3,12 +3,12 @@ import 'dart:math';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:google_fonts/google_fonts.dart';
 
 import '../../app/providers.dart';
 import '../../core/audio/lesson_audio_controller.dart';
 import '../../core/constants/app_colors.dart';
 import '../../core/navigation/app_route_observer.dart';
+import '../../core/theme/app_typography.dart';
 import '../../core/widgets/app_badge.dart';
 import '../../core/widgets/app_button.dart';
 import '../../core/widgets/app_card.dart';
@@ -506,11 +506,11 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget>
       case FlashcardStudyMode.nativeToEn:
         return isRu ? 'Ru → En' : 'Uz → En';
       case FlashcardStudyMode.audioToWord:
-        return 'Audio → Word';
+        return isRu ? 'Аудио → Слово' : 'Audio → Word';
       case FlashcardStudyMode.imageToWord:
-        return 'Image → Word';
+        return isRu ? 'Картинка → Слово' : 'Image → Word';
       case FlashcardStudyMode.randomPractice:
-        return 'Random';
+        return isRu ? 'Случайные' : 'Random';
     }
   }
 
@@ -544,9 +544,10 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget>
         children: modes.map((mode) {
           final selected = _studyMode == mode;
           return ChoiceChip(
+            materialTapTargetSize: MaterialTapTargetSize.padded,
             label: Text(
               _modeLabel(mode, isRu),
-              style: GoogleFonts.plusJakartaSans(
+              style: AppTypography.ui(
                 fontSize: 11.5,
                 fontWeight: FontWeight.w700,
               ),
@@ -607,7 +608,7 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget>
                 isRu
                     ? 'Все карточки повторены!'
                     : 'Barcha kartochkalar ko‘rib chiqildi!',
-                style: GoogleFonts.plusJakartaSans(
+                style: AppTypography.ui(
                   fontSize: 16,
                   fontWeight: FontWeight.w800,
                   color: AppColors.textPrimaryColor(context),
@@ -618,7 +619,7 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget>
                 isRu
                     ? 'Все карточки для текущего интервала SRS повторены. Вы можете запустить случайную тренировку или перейти к уроку.'
                     : 'Joriy SRS navbatidagi barcha kartochkalar bajarildi. Tasodifiy mashqni boshlashingiz yoki keyingi qadamga o‘tishingiz mumkin.',
-                style: GoogleFonts.plusJakartaSans(
+                style: AppTypography.ui(
                   fontSize: 13,
                   height: 1.4,
                   color: AppColors.textSecondaryColor(context),
@@ -731,44 +732,40 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget>
             ),
             const SizedBox(height: 14),
 
-            if (resolvedImage != null) ...[
-              Semantics(
-                image: true,
-                label: altText,
-                child: ClipRRect(
-                  borderRadius: BorderRadius.circular(14),
-                  child: SizedBox(
-                    height: 150,
-                    width: double.infinity,
-                    child: Image.asset(
-                      resolvedImage,
-                      fit: BoxFit.cover,
-                      semanticLabel: altText,
-                      errorBuilder: (_, _, _) => Container(
-                        color: AppColors.subtleSurface(context),
-                        padding: const EdgeInsets.all(12),
-                        alignment: Alignment.center,
-                        child: Column(
-                          mainAxisSize: MainAxisSize.min,
-                          children: [
-                            Icon(
-                              Icons.image_not_supported_outlined,
+            if (resolvedImage != null && (!isAudioPrompt || _isRevealed)) ...[
+              ClipRRect(
+                borderRadius: BorderRadius.circular(14),
+                child: SizedBox(
+                  height: 150,
+                  width: double.infinity,
+                  child: Image.asset(
+                    resolvedImage,
+                    fit: BoxFit.cover,
+                    semanticLabel: altText,
+                    errorBuilder: (_, _, _) => Container(
+                      color: AppColors.subtleSurface(context),
+                      padding: const EdgeInsets.all(12),
+                      alignment: Alignment.center,
+                      child: Column(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Icon(
+                            Icons.image_not_supported_outlined,
+                            color: AppColors.textMutedColor(context),
+                          ),
+                          const SizedBox(height: 6),
+                          Text(
+                            altText,
+                            textAlign: TextAlign.center,
+                            maxLines: 3,
+                            overflow: TextOverflow.ellipsis,
+                            style: AppTypography.ui(
+                              fontSize: 12,
+                              fontWeight: FontWeight.w600,
                               color: AppColors.textMutedColor(context),
                             ),
-                            const SizedBox(height: 6),
-                            Text(
-                              altText,
-                              textAlign: TextAlign.center,
-                              maxLines: 3,
-                              overflow: TextOverflow.ellipsis,
-                              style: GoogleFonts.plusJakartaSans(
-                                fontSize: 12,
-                                fontWeight: FontWeight.w600,
-                                color: AppColors.textMutedColor(context),
-                              ),
-                            ),
-                          ],
-                        ),
+                          ),
+                        ],
                       ),
                     ),
                   ),
@@ -795,7 +792,7 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget>
                     Text(
                       altText,
                       textAlign: TextAlign.center,
-                      style: GoogleFonts.plusJakartaSans(
+                      style: AppTypography.ui(
                         fontSize: 12.5,
                         fontWeight: FontWeight.w600,
                         color: AppColors.textMutedColor(context),
@@ -814,7 +811,7 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget>
                 Expanded(
                   child: Text(
                     promptText,
-                    style: GoogleFonts.plusJakartaSans(
+                    style: AppTypography.ui(
                       fontSize: 20,
                       fontWeight: FontWeight.w800,
                       color: AppColors.textPrimaryColor(context),
@@ -824,24 +821,18 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget>
                 if (resolvedAudio != null &&
                     (!isNativePrompt || _isRevealed)) ...[
                   const SizedBox(width: 8),
-                  Semantics(
-                    button: true,
-                    label: isRu
+                  IconButton.filledTonal(
+                    style: IconButton.styleFrom(
+                      minimumSize: const Size(48, 48),
+                      backgroundColor: AppColors.primaryTint(context),
+                    ),
+                    tooltip: isRu
                         ? 'Прослушать произношение'
                         : 'Talaffuzni tinglash',
-                    child: IconButton.filledTonal(
-                      style: IconButton.styleFrom(
-                        minimumSize: const Size(48, 48),
-                        backgroundColor: AppColors.primaryTint(context),
-                      ),
-                      tooltip: isRu
-                          ? 'Прослушать произношение'
-                          : 'Talaffuzni tinglash',
-                      onPressed: () => _playCardAudio(card),
-                      icon: Icon(
-                        Icons.volume_up_rounded,
-                        color: AppColors.primaryAccentOnSurface(context),
-                      ),
+                    onPressed: () => _playCardAudio(card),
+                    icon: Icon(
+                      Icons.volume_up_rounded,
+                      color: AppColors.primaryAccentOnSurface(context),
                     ),
                   ),
                 ],
@@ -855,7 +846,7 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget>
                     (isRu
                         ? 'Аудио недоступно.'
                         : 'Talaffuz audiosini ijro etib bo‘lmadi.'),
-                style: GoogleFonts.plusJakartaSans(
+                style: AppTypography.ui(
                   fontSize: 12,
                   color: Theme.of(context).colorScheme.error,
                   fontWeight: FontWeight.w600,
@@ -877,68 +868,72 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget>
                 onPressed: _reveal,
               )
             else ...[
-              Container(
-                width: double.infinity,
-                padding: const EdgeInsets.all(14),
-                decoration: BoxDecoration(
-                  color: AppColors.subtleSurface(context),
-                  borderRadius: BorderRadius.circular(14),
-                  border: Border.all(color: AppColors.borderColor(context)),
-                ),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      answerHeading,
-                      style: GoogleFonts.plusJakartaSans(
-                        fontSize: 15,
-                        fontWeight: FontWeight.w800,
-                        color: AppColors.textPrimaryColor(context),
-                      ),
-                    ),
-                    if ((card.ipa != null && card.ipa!.trim().isNotEmpty) ||
-                        (card.ipaAmE != null &&
-                            card.ipaAmE!.trim().isNotEmpty)) ...[
-                      const SizedBox(height: 8),
-                      Wrap(
-                        spacing: 8,
-                        runSpacing: 6,
-                        children: [
-                          if (card.ipa != null && card.ipa!.trim().isNotEmpty)
-                            AppBadge(
-                              text: card.ipa!,
-                              variant: AppBadgeVariant.slate,
-                            ),
-                          if (card.ipaAmE != null &&
-                              card.ipaAmE!.trim().isNotEmpty &&
-                              card.ipaAmE!.trim() != card.ipa?.trim())
-                            AppBadge(
-                              text: card.ipaAmE!,
-                              variant: AppBadgeVariant.slate,
-                            ),
-                        ],
-                      ),
-                    ],
-                    const SizedBox(height: 10),
-                    Text(
-                      card.example,
-                      style: GoogleFonts.plusJakartaSans(
-                        fontSize: 13.5,
-                        fontWeight: FontWeight.w700,
-                        color: AppColors.primaryAccentOnSurface(context),
-                      ),
-                    ),
-                    if (exampleTranslation.trim().isNotEmpty) ...[
-                      const SizedBox(height: 4),
+              Semantics(
+                container: true,
+                liveRegion: true,
+                child: Container(
+                  width: double.infinity,
+                  padding: const EdgeInsets.all(14),
+                  decoration: BoxDecoration(
+                    color: AppColors.subtleSurface(context),
+                    borderRadius: BorderRadius.circular(14),
+                    border: Border.all(color: AppColors.borderColor(context)),
+                  ),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
                       Text(
-                        exampleTranslation,
-                        style: GoogleFonts.plusJakartaSans(
-                          fontSize: 12.5,
-                          color: AppColors.textMutedColor(context),
+                        answerHeading,
+                        style: AppTypography.ui(
+                          fontSize: 15,
+                          fontWeight: FontWeight.w800,
+                          color: AppColors.textPrimaryColor(context),
                         ),
                       ),
+                      if ((card.ipa != null && card.ipa!.trim().isNotEmpty) ||
+                          (card.ipaAmE != null &&
+                              card.ipaAmE!.trim().isNotEmpty)) ...[
+                        const SizedBox(height: 8),
+                        Wrap(
+                          spacing: 8,
+                          runSpacing: 6,
+                          children: [
+                            if (card.ipa != null && card.ipa!.trim().isNotEmpty)
+                              AppBadge(
+                                text: card.ipa!,
+                                variant: AppBadgeVariant.slate,
+                              ),
+                            if (card.ipaAmE != null &&
+                                card.ipaAmE!.trim().isNotEmpty &&
+                                card.ipaAmE!.trim() != card.ipa?.trim())
+                              AppBadge(
+                                text: card.ipaAmE!,
+                                variant: AppBadgeVariant.slate,
+                              ),
+                          ],
+                        ),
+                      ],
+                      const SizedBox(height: 10),
+                      Text(
+                        card.example,
+                        style: AppTypography.ui(
+                          fontSize: 13.5,
+                          fontWeight: FontWeight.w700,
+                          color: AppColors.primaryAccentOnSurface(context),
+                        ),
+                      ),
+                      if (exampleTranslation.trim().isNotEmpty) ...[
+                        const SizedBox(height: 4),
+                        Text(
+                          exampleTranslation,
+                          style: AppTypography.ui(
+                            fontSize: 12.5,
+                            color: AppColors.textMutedColor(context),
+                          ),
+                        ),
+                      ],
                     ],
-                  ],
+                  ),
                 ),
               ),
               const SizedBox(height: 14),

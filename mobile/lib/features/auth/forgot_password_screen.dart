@@ -110,7 +110,7 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
         ),
         leading: IconButton(
           tooltip: s.back,
-          constraints: const BoxConstraints(minWidth: 44, minHeight: 44),
+          constraints: const BoxConstraints(minWidth: 48, minHeight: 48),
           icon: const Icon(Icons.arrow_back_rounded),
           onPressed: _goBack,
         ),
@@ -127,14 +127,17 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
                 children: [
                   const Center(child: BilimYolLogo(size: 38)),
                   const SizedBox(height: 16),
-                  Text(
-                    s.forgotPasswordHeading,
-                    textAlign: TextAlign.center,
-                    style: AppTypography.ui(
-                      fontSize: 22,
-                      fontWeight: FontWeight.w800,
-                      color: c.ink,
-                      letterSpacing: -0.3,
+                  Semantics(
+                    header: true,
+                    child: Text(
+                      s.forgotPasswordHeading,
+                      textAlign: TextAlign.center,
+                      style: AppTypography.ui(
+                        fontSize: 22,
+                        fontWeight: FontWeight.w800,
+                        color: c.ink,
+                        letterSpacing: -0.3,
+                      ),
                     ),
                   ),
                   const SizedBox(height: 6),
@@ -199,15 +202,6 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
                         : Column(
                             crossAxisAlignment: CrossAxisAlignment.stretch,
                             children: [
-                              Text(
-                                s.emailLabel,
-                                style: AppTypography.ui(
-                                  fontSize: 12,
-                                  fontWeight: FontWeight.w700,
-                                  color: c.graphite,
-                                ),
-                              ),
-                              const SizedBox(height: 6),
                               TextField(
                                 controller: _emailController,
                                 keyboardType: TextInputType.emailAddress,
@@ -227,6 +221,7 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
                                   color: c.ink,
                                 ),
                                 decoration: InputDecoration(
+                                  labelText: s.emailLabel,
                                   hintText: s.emailHint,
                                   prefixIcon: Icon(
                                     Icons.mail_outline_rounded,

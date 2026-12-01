@@ -2,12 +2,12 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:google_fonts/google_fonts.dart';
 
 import '../../app/providers.dart';
 import '../../core/audio/lesson_audio_controller.dart';
 import '../../core/constants/app_colors.dart';
 import '../../core/navigation/app_route_observer.dart';
+import '../../core/theme/app_typography.dart';
 import '../../core/widgets/app_badge.dart';
 import '../../core/widgets/app_card.dart';
 import '../../core/widgets/edtech_reveal.dart';
@@ -315,7 +315,7 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget>
             const SizedBox(height: 10),
             Text(
               widget.media.localizedTitle(locale),
-              style: GoogleFonts.plusJakartaSans(
+              style: AppTypography.ui(
                 fontSize: 15,
                 fontWeight: FontWeight.w800,
                 color: AppColors.textPrimaryColor(context),
@@ -325,52 +325,48 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget>
             // Illustration / Poster image
             if (imagePath != null) ...[
               const SizedBox(height: 12),
-              Semantics(
-                image: true,
-                label: imageAlt,
-                child: ClipRRect(
-                  borderRadius: BorderRadius.circular(14),
-                  child: AspectRatio(
-                    aspectRatio: 4 / 3,
-                    child: Image.asset(
-                      imagePath,
-                      width: double.infinity,
-                      fit: BoxFit.cover,
-                      semanticLabel: imageAlt,
-                      errorBuilder: (context, _, _) {
-                        return Container(
-                          width: double.infinity,
-                          padding: const EdgeInsets.all(16),
-                          decoration: BoxDecoration(
-                            color: AppColors.subtleSurface(context),
-                            borderRadius: BorderRadius.circular(14),
-                            border: Border.all(
-                              color: AppColors.borderColor(context),
-                            ),
+              ClipRRect(
+                borderRadius: BorderRadius.circular(14),
+                child: AspectRatio(
+                  aspectRatio: 4 / 3,
+                  child: Image.asset(
+                    imagePath,
+                    width: double.infinity,
+                    fit: BoxFit.cover,
+                    semanticLabel: imageAlt,
+                    errorBuilder: (context, _, _) {
+                      return Container(
+                        width: double.infinity,
+                        padding: const EdgeInsets.all(16),
+                        decoration: BoxDecoration(
+                          color: AppColors.subtleSurface(context),
+                          borderRadius: BorderRadius.circular(14),
+                          border: Border.all(
+                            color: AppColors.borderColor(context),
                           ),
-                          child: Column(
-                            mainAxisAlignment: MainAxisAlignment.center,
-                            children: [
-                              Icon(
-                                Icons.image_not_supported_outlined,
-                                size: 32,
+                        ),
+                        child: Column(
+                          mainAxisAlignment: MainAxisAlignment.center,
+                          children: [
+                            Icon(
+                              Icons.image_not_supported_outlined,
+                              size: 32,
+                              color: AppColors.textMutedColor(context),
+                            ),
+                            const SizedBox(height: 8),
+                            Text(
+                              imageAlt,
+                              textAlign: TextAlign.center,
+                              style: AppTypography.ui(
+                                fontSize: 12.5,
+                                fontWeight: FontWeight.w600,
                                 color: AppColors.textMutedColor(context),
                               ),
-                              const SizedBox(height: 8),
-                              Text(
-                                imageAlt,
-                                textAlign: TextAlign.center,
-                                style: GoogleFonts.plusJakartaSans(
-                                  fontSize: 12.5,
-                                  fontWeight: FontWeight.w600,
-                                  color: AppColors.textMutedColor(context),
-                                ),
-                              ),
-                            ],
-                          ),
-                        );
-                      },
-                    ),
+                            ),
+                          ],
+                        ),
+                      );
+                    },
                   ),
                 ),
               ),
@@ -386,58 +382,50 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget>
                   borderRadius: BorderRadius.circular(16),
                   border: Border.all(color: AppColors.borderColor(context)),
                 ),
-                child: Builder(
-                  builder: (context) {
-                    final playButton = Semantics(
-                      button: true,
-                      label: _audioState.isPlaying
+                child: LayoutBuilder(
+                  builder: (context, constraints) {
+                    final stackSlider =
+                        isLargeText || constraints.maxWidth < 360;
+                    final playButton = IconButton.filled(
+                      style: IconButton.styleFrom(
+                        backgroundColor: AppColors.primary,
+                        foregroundColor: Colors.white,
+                        minimumSize: const Size(48, 48),
+                      ),
+                      tooltip: _audioState.isPlaying
                           ? (isRu ? 'Пауза' : 'Pauza')
                           : (isRu ? 'Слушать' : 'Tinglash'),
-                      child: IconButton.filled(
-                        style: IconButton.styleFrom(
-                          backgroundColor: AppColors.primary,
-                          foregroundColor: Colors.white,
-                          minimumSize: const Size(48, 48),
-                        ),
-                        tooltip: _audioState.isPlaying
-                            ? (isRu ? 'Пауза' : 'Pauza')
-                            : (isRu ? 'Слушать' : 'Tinglash'),
-                        onPressed: _audioState.isLoading
-                            ? null
-                            : _togglePlayPause,
-                        icon: _audioState.isLoading
-                            ? const SizedBox(
-                                width: 20,
-                                height: 20,
-                                child: CircularProgressIndicator(
-                                  strokeWidth: 2.2,
-                                  color: Colors.white,
-                                ),
-                              )
-                            : Icon(
-                                _audioState.isPlaying
-                                    ? Icons.pause_rounded
-                                    : Icons.play_arrow_rounded,
-                                size: 26,
+                      onPressed: _audioState.isLoading
+                          ? null
+                          : _togglePlayPause,
+                      icon: _audioState.isLoading
+                          ? const SizedBox(
+                              width: 20,
+                              height: 20,
+                              child: CircularProgressIndicator(
+                                strokeWidth: 2.2,
+                                color: Colors.white,
                               ),
-                      ),
+                            )
+                          : Icon(
+                              _audioState.isPlaying
+                                  ? Icons.pause_rounded
+                                  : Icons.play_arrow_rounded,
+                              size: 26,
+                            ),
                     );
-                    final replayButton = Semantics(
-                      button: true,
-                      label: isRu ? 'Повторить' : 'Qayta tinglash',
-                      child: IconButton.outlined(
-                        style: IconButton.styleFrom(
-                          minimumSize: const Size(48, 48),
-                          side: BorderSide(
-                            color: AppColors.borderColor(context),
-                          ),
+                    final replayButton = IconButton.outlined(
+                      style: IconButton.styleFrom(
+                        minimumSize: const Size(48, 48),
+                        side: BorderSide(
+                          color: AppColors.borderColor(context),
                         ),
-                        tooltip: isRu ? 'Повторить' : 'Qayta tinglash',
-                        onPressed: _audioState.isLoading ? null : _replay,
-                        icon: Icon(
-                          Icons.replay_rounded,
-                          color: AppColors.primaryAccentOnSurface(context),
-                        ),
+                      ),
+                      tooltip: isRu ? 'Повторить' : 'Qayta tinglash',
+                      onPressed: _audioState.isLoading ? null : _replay,
+                      icon: Icon(
+                        Icons.replay_rounded,
+                        color: AppColors.primaryAccentOnSurface(context),
                       ),
                     );
                     final sliderControl = SliderTheme(
@@ -456,6 +444,9 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget>
                         max: (totalMs > 0 ? totalMs : 1).toDouble(),
                         activeColor: AppColors.primaryAccentOnSurface(context),
                         inactiveColor: AppColors.borderColor(context),
+                        semanticFormatterCallback: (ms) => _formatDuration(
+                          Duration(milliseconds: ms.round()),
+                        ),
                         onChanged: totalMs > 0
                             ? (value) => _controller?.seek(
                                 Duration(milliseconds: value.round()),
@@ -466,7 +457,10 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget>
                     final timestampLabel = Text(
                       '${_formatDuration(_audioState.position)} / ${_formatDuration(totalDuration)}',
                       maxLines: isLargeText ? null : 1,
-                      style: GoogleFonts.plusJakartaSans(
+                      overflow: isLargeText
+                          ? TextOverflow.visible
+                          : TextOverflow.ellipsis,
+                      style: AppTypography.ui(
                         fontSize: 11.5,
                         fontWeight: FontWeight.w700,
                         color: AppColors.textMutedColor(context),
@@ -498,7 +492,7 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget>
                             ),
                             child: Text(
                               '${_audioState.speed}x',
-                              style: GoogleFonts.plusJakartaSans(
+                              style: AppTypography.ui(
                                 fontSize: 12,
                                 fontWeight: FontWeight.w800,
                                 color: AppColors.textPrimaryColor(context),
@@ -518,7 +512,7 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget>
                           (isRu
                               ? 'Не удалось воспроизвести аудио. Откройте текст ниже.'
                               : 'Audioni ijro etib bo‘lmadi. Pastdagi matnli bayondan foydalaning.'),
-                      style: GoogleFonts.plusJakartaSans(
+                      style: AppTypography.ui(
                         fontSize: 12,
                         fontWeight: FontWeight.w600,
                         color: AppColors.errorTextOnTint(context),
@@ -531,7 +525,7 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget>
                       onPressed: _loadCurrentMedia,
                       child: Text(
                         isRu ? 'Повторить' : 'Qayta urinish',
-                        style: GoogleFonts.plusJakartaSans(
+                        style: AppTypography.ui(
                           fontSize: 12,
                           fontWeight: FontWeight.w800,
                           color: AppColors.isDark(context)
@@ -543,7 +537,7 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget>
 
                     return Column(
                       children: [
-                        if (isLargeText) ...[
+                        if (stackSlider) ...[
                           Row(
                             children: [
                               playButton,
@@ -580,11 +574,7 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget>
                                       ),
                                       child: Align(
                                         alignment: Alignment.centerLeft,
-                                        child: FittedBox(
-                                          fit: BoxFit.scaleDown,
-                                          alignment: Alignment.centerLeft,
-                                          child: timestampLabel,
-                                        ),
+                                        child: timestampLabel,
                                       ),
                                     ),
                                   ],
@@ -606,7 +596,7 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget>
                                 color: AppColors.error.withValues(alpha: 0.35),
                               ),
                             ),
-                            child: isLargeText
+                            child: stackSlider
                                 ? Column(
                                     crossAxisAlignment:
                                         CrossAxisAlignment.stretch,
@@ -680,7 +670,7 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget>
                           Expanded(
                             child: Text(
                               isRu ? 'Текст' : 'Matnli bayon',
-                              style: GoogleFonts.plusJakartaSans(
+                              style: AppTypography.ui(
                                 fontSize: 13,
                                 fontWeight: FontWeight.w700,
                                 color: AppColors.textPrimaryColor(context),
@@ -719,7 +709,7 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget>
               const SizedBox(height: 10),
               Text(
                 widget.media.attribution!.trim(),
-                style: GoogleFonts.plusJakartaSans(
+                style: AppTypography.ui(
                   fontSize: 11.5,
                   fontWeight: FontWeight.w500,
                   color: AppColors.textMutedColor(context),
@@ -766,7 +756,7 @@ class _SpeakerTranscriptBody extends StatelessWidget {
     if (match == null) {
       return Text(
         line,
-        style: GoogleFonts.plusJakartaSans(
+        style: AppTypography.ui(
           fontSize: 13.5,
           height: 1.45,
           color: AppColors.textPrimaryColor(context),
@@ -780,7 +770,7 @@ class _SpeakerTranscriptBody extends StatelessWidget {
         children: [
           TextSpan(
             text: '$speaker: ',
-            style: GoogleFonts.plusJakartaSans(
+            style: AppTypography.ui(
               fontSize: 13.5,
               fontWeight: FontWeight.w800,
               color: AppColors.primaryAccentOnSurface(context),
@@ -788,7 +778,7 @@ class _SpeakerTranscriptBody extends StatelessWidget {
           ),
           TextSpan(
             text: utterance,
-            style: GoogleFonts.plusJakartaSans(
+            style: AppTypography.ui(
               fontSize: 13.5,
               height: 1.45,
               color: AppColors.textPrimaryColor(context),

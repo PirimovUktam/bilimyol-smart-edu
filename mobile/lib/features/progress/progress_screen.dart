@@ -68,8 +68,8 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
     final isLargeText = MediaQuery.textScalerOf(context).scale(1.0) > 1.35;
 
     final timeframeToggle = Semantics(
+      container: true,
       button: true,
-      label: _timeframe == 'week' ? s.timeframeWeek : s.timeframeMonth,
       child: InkWell(
         borderRadius: BorderRadius.circular(12),
         onTap: () {
@@ -78,7 +78,7 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
           );
         },
         child: ConstrainedBox(
-          constraints: const BoxConstraints(minHeight: 44),
+          constraints: const BoxConstraints(minWidth: 48, minHeight: 48),
           child: Container(
             padding: const EdgeInsets.symmetric(
               horizontal: 12,
@@ -418,6 +418,7 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
                                   activity: activityList,
                                   maxMinutes: maxMinutes,
                                   c: c,
+                                  s: s,
                                 ),
                               if (totalMinutes == 0) ...[
                                 const SizedBox(height: 10),
@@ -800,7 +801,8 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
         TextButton(
           onPressed: () => ref.invalidate(dailyActivityProvider(_activityDays)),
           style: TextButton.styleFrom(
-            minimumSize: const Size(44, 44),
+            minimumSize: const Size(48, 48),
+            tapTargetSize: MaterialTapTargetSize.padded,
           ),
           child: Text(s.retry),
         ),
@@ -827,93 +829,127 @@ class _WeeklyBars extends StatelessWidget {
     final weekdays = s.shortWeekdays;
     final textScale = MediaQuery.textScalerOf(context).scale(1.0);
     final totalHeight = 88.0 + 48.0 * textScale.clamp(1.0, 2.5);
+    final unit = s.isRu ? 'мин' : 'daq';
+
+    Widget buildDayColumn(DailyActivitySummary d) {
+      final hrs = d.activeMinutes / 60.0;
+      final peak = d.activeMinutes == maxMinutes && maxMinutes > 0;
+      final heightRatio =
+          maxMinutes == 0 ? 0.0 : (d.activeMinutes / maxMinutes);
+      final date = DateTime.tryParse(d.date);
+      final dayLabel = date != null ? weekdays[date.weekday % 7] : '';
+      final desiredBarHeight =
+          76 * heightRatio + (d.activeMinutes > 0 ? 6 : 2);
+      final semanticLabel = dayLabel.isNotEmpty
+          ? '$dayLabel: ${d.activeMinutes} $unit'
+          : '${d.date}: ${d.activeMinutes} $unit';
+
+      return Semantics(
+        label: semanticLabel,
+        excludeSemantics: true,
+        child: Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 2),
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.end,
+            children: [
+              Text(
+                hrs.toStringAsFixed(1),
+                maxLines: 1,
+                softWrap: false,
+                style: AppTypography.mono(
+                  fontSize: 10,
+                  fontWeight: FontWeight.w700,
+                  color: peak ? c.brand : c.slatefine,
+                ),
+              ),
+              const SizedBox(height: 4),
+              Expanded(
+                child: Align(
+                  alignment: Alignment.bottomCenter,
+                  child: LayoutBuilder(
+                    builder: (context, constraints) {
+                      final maxBarHeight = constraints.maxHeight;
+                      final barHeight = desiredBarHeight > maxBarHeight
+                          ? maxBarHeight
+                          : desiredBarHeight;
+                      return Container(
+                        width: 24,
+                        height: barHeight,
+                        decoration: BoxDecoration(
+                          gradient: LinearGradient(
+                            colors: peak
+                                ? [
+                                    c.isDark ? c.brandStrong : c.ctaPrimary,
+                                    c.path,
+                                  ]
+                                : [
+                                    c.path,
+                                    c.isDark
+                                        ? c.brand
+                                        : c.brand.withValues(alpha: 0.72),
+                                  ],
+                            begin: Alignment.topCenter,
+                            end: Alignment.bottomCenter,
+                          ),
+                          borderRadius: const BorderRadius.vertical(
+                            top: Radius.circular(7),
+                          ),
+                        ),
+                      );
+                    },
+                  ),
+                ),
+              ),
+              const SizedBox(height: 6),
+              Text(
+                dayLabel,
+                maxLines: 1,
+                softWrap: false,
+                style: AppTypography.ui(
+                  fontSize: 10.5,
+                  fontWeight: FontWeight.w700,
+                  color: c.graphite,
+                ),
+              ),
+            ],
+          ),
+        ),
+      );
+    }
+
     return SizedBox(
       height: totalHeight,
-      child: Row(
-        crossAxisAlignment: CrossAxisAlignment.end,
-        children: activity.map((d) {
-          final hrs = d.activeMinutes / 60.0;
-          final peak = d.activeMinutes == maxMinutes && maxMinutes > 0;
-          final heightRatio =
-              maxMinutes == 0 ? 0.0 : (d.activeMinutes / maxMinutes);
-          final date = DateTime.tryParse(d.date);
-          final dayLabel = date != null ? weekdays[date.weekday % 7] : '';
-          final desiredBarHeight =
-              76 * heightRatio + (d.activeMinutes > 0 ? 6 : 2);
+      child: LayoutBuilder(
+        builder: (context, constraints) {
+          final count = activity.length;
+          final minColWidth = (34.0 * textScale).clamp(36.0, 96.0);
+          final needsHorizontalScroll =
+              count > 0 && constraints.maxWidth < minColWidth * count;
 
-          return Expanded(
-            child: Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 2),
-              child: Column(
-                mainAxisAlignment: MainAxisAlignment.end,
-                children: [
-                  FittedBox(
-                    fit: BoxFit.scaleDown,
-                    child: Text(
-                      hrs.toStringAsFixed(1),
-                      style: AppTypography.mono(
-                        fontSize: 10,
-                        fontWeight: FontWeight.w700,
-                        color: peak ? c.brand : c.slatefine,
+          if (needsHorizontalScroll) {
+            return SingleChildScrollView(
+              scrollDirection: Axis.horizontal,
+              child: Row(
+                crossAxisAlignment: CrossAxisAlignment.end,
+                children: activity
+                    .map(
+                      (d) => SizedBox(
+                        width: minColWidth,
+                        child: buildDayColumn(d),
                       ),
-                    ),
-                  ),
-                  const SizedBox(height: 4),
-                  Expanded(
-                    child: Align(
-                      alignment: Alignment.bottomCenter,
-                      child: LayoutBuilder(
-                        builder: (context, constraints) {
-                          final maxBarHeight = constraints.maxHeight;
-                          final barHeight = desiredBarHeight > maxBarHeight
-                              ? maxBarHeight
-                              : desiredBarHeight;
-                          return Container(
-                            width: 24,
-                            height: barHeight,
-                            decoration: BoxDecoration(
-                              gradient: LinearGradient(
-                                colors: peak
-                                    ? [
-                                        c.isDark ? c.brandStrong : c.ctaPrimary,
-                                        c.path,
-                                      ]
-                                    : [
-                                        c.path,
-                                        c.isDark
-                                            ? c.brand
-                                            : c.brand.withValues(alpha: 0.72),
-                                      ],
-                                begin: Alignment.topCenter,
-                                end: Alignment.bottomCenter,
-                              ),
-                              borderRadius: const BorderRadius.vertical(
-                                top: Radius.circular(7),
-                              ),
-                            ),
-                          );
-                        },
-                      ),
-                    ),
-                  ),
-                  const SizedBox(height: 6),
-                  FittedBox(
-                    fit: BoxFit.scaleDown,
-                    child: Text(
-                      dayLabel,
-                      maxLines: 1,
-                      style: AppTypography.ui(
-                        fontSize: 10.5,
-                        fontWeight: FontWeight.w700,
-                        color: c.graphite,
-                      ),
-                    ),
-                  ),
-                ],
+                    )
+                    .toList(),
               ),
-            ),
+            );
+          }
+
+          return Row(
+            crossAxisAlignment: CrossAxisAlignment.end,
+            children: activity
+                .map((d) => Expanded(child: buildDayColumn(d)))
+                .toList(),
           );
-        }).toList(),
+        },
       ),
     );
   }
@@ -923,16 +959,19 @@ class _MonthlyBars extends StatelessWidget {
   final List<DailyActivitySummary> activity;
   final int maxMinutes;
   final AppSemanticColors c;
+  final AppStrings s;
 
   const _MonthlyBars({
     required this.activity,
     required this.maxMinutes,
     required this.c,
+    required this.s,
   });
 
   @override
   Widget build(BuildContext context) {
     final len = activity.length;
+    final unit = s.isRu ? 'мин' : 'daq';
     final labelIndices = <int>{};
     if (len > 0) {
       for (var i = 0; i < 6; i++) {
@@ -953,20 +992,27 @@ class _MonthlyBars extends StatelessWidget {
               final heightRatio =
                   maxMinutes == 0 ? 0.0 : (d.activeMinutes / maxMinutes);
               return Expanded(
-                child: Padding(
-                  padding: const EdgeInsets.symmetric(horizontal: 1),
-                  child: Align(
-                    alignment: Alignment.bottomCenter,
-                    child: Container(
-                      height: 90 * heightRatio + (d.activeMinutes > 0 ? 5 : 2),
-                      decoration: BoxDecoration(
-                        color: d.activeMinutes == 0
-                            ? c.subtle
-                            : peak
-                                ? c.ctaPrimary
-                                : c.path,
-                        borderRadius: const BorderRadius.vertical(
-                          top: Radius.circular(4),
+                child: Semantics(
+                  label: '${d.date}: ${d.activeMinutes} $unit',
+                  child: Padding(
+                    padding: const EdgeInsets.symmetric(horizontal: 1),
+                    child: Align(
+                      alignment: Alignment.bottomCenter,
+                      child: Container(
+                        height:
+                            90 * heightRatio + (d.activeMinutes > 0 ? 5 : 3),
+                        decoration: BoxDecoration(
+                          color: d.activeMinutes == 0
+                              ? c.slatefine.withValues(alpha: 0.45)
+                              : peak
+                                  ? c.ctaPrimary
+                                  : c.path,
+                          border: d.activeMinutes == 0
+                              ? Border.all(color: c.slatefine, width: 1)
+                              : null,
+                          borderRadius: const BorderRadius.vertical(
+                            top: Radius.circular(4),
+                          ),
                         ),
                       ),
                     ),

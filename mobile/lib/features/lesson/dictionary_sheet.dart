@@ -149,7 +149,7 @@ class _DictionarySheetState extends State<DictionarySheet> {
                 ),
                 IconButton(
                   tooltip: s.dictionaryCloseTooltip,
-                  constraints: const BoxConstraints(minWidth: 44, minHeight: 44),
+                  constraints: const BoxConstraints(minWidth: 48, minHeight: 48),
                   onPressed: () => Navigator.pop(context),
                   icon: const Icon(Icons.close),
                 ),

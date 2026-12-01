@@ -46,31 +46,40 @@ class EdTechSectionHeader extends StatelessWidget {
       }
     }
 
-    final titleWidget = Text.rich(
-      TextSpan(
-        style: AppTypography.ui(
-          fontSize: 24,
-          fontWeight: FontWeight.w800,
-          color: c.ink,
-          height: 1.2,
-          letterSpacing: -0.4,
+    final titleWidget = Semantics(
+      header: true,
+      child: Text.rich(
+        TextSpan(
+          style: AppTypography.ui(
+            fontSize: 24,
+            fontWeight: FontWeight.w800,
+            color: c.ink,
+            height: 1.2,
+            letterSpacing: -0.4,
+          ),
+          children: [
+            if (before.isNotEmpty) TextSpan(text: before),
+            if (accent.isNotEmpty)
+              TextSpan(
+                text: accent,
+                style: TextStyle(color: c.brand),
+              ),
+            if (after.isNotEmpty) TextSpan(text: after),
+          ],
         ),
-        children: [
-          if (before.isNotEmpty) TextSpan(text: before),
-          if (accent.isNotEmpty)
-            TextSpan(
-              text: accent,
-              style: TextStyle(color: c.brand),
-            ),
-          if (after.isNotEmpty) TextSpan(text: after),
-        ],
       ),
     );
+
+    final hasPill = pillText != null && pillText!.isNotEmpty;
+    final hasSubtitle = subtitle != null && subtitle!.isNotEmpty;
+    if (!hasPill && trailing == null && !hasSubtitle) {
+      return titleWidget;
+    }
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        if (pillText != null && pillText!.isNotEmpty) ...[
+        if (hasPill) ...[
           Container(
             padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
             decoration: BoxDecoration(
@@ -133,7 +142,7 @@ class EdTechSectionHeader extends StatelessWidget {
               );
             },
           ),
-        if (subtitle != null && subtitle!.isNotEmpty) ...[
+        if (hasSubtitle) ...[
           const SizedBox(height: 6),
           Text(
             subtitle!,

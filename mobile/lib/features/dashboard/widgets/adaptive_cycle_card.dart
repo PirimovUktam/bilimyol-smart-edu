@@ -141,6 +141,7 @@ class AdaptiveCycleCard extends StatelessWidget {
                         ? constraints.maxWidth
                         : tileWidth,
                     child: Semantics(
+                      container: true,
                       button: true,
                       selected: isActive,
                       label:
@@ -148,8 +149,9 @@ class AdaptiveCycleCard extends StatelessWidget {
                       child: InkWell(
                         onTap: () => onStepAction(step.key),
                         borderRadius: BorderRadius.circular(14),
-                        child: ConstrainedBox(
-                          constraints: const BoxConstraints(minHeight: 48),
+                        child: ExcludeSemantics(
+                          child: ConstrainedBox(
+                            constraints: const BoxConstraints(minHeight: 48),
                           child: Container(
                             padding: const EdgeInsets.all(12),
                             decoration: BoxDecoration(
@@ -228,6 +230,7 @@ class AdaptiveCycleCard extends StatelessWidget {
                           ),
                         ),
                       ),
+                    ),
                     ),
                   );
                 }).toList(growable: false),

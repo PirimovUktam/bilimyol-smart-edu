@@ -93,6 +93,8 @@ class AppButton extends StatelessWidget {
       gradient = null;
       shadows = null;
       borderSide = BorderSide(color: c.slatefine, width: 1.0);
+    } else if (isDisabled && variant == AppButtonVariant.ghost) {
+      foregroundColor = c.faint;
     }
 
     final double verticalPadding = size == AppButtonSize.small
@@ -113,6 +115,18 @@ class AppButton extends StatelessWidget {
         ? 15.5
         : 14;
 
+    Widget wrapIcon(Widget icon) {
+      final themed = IconTheme.merge(
+        data: IconThemeData(color: foregroundColor),
+        child: icon,
+      );
+      if (!isDisabled) return themed;
+      return ColorFiltered(
+        colorFilter: ColorFilter.mode(foregroundColor, BlendMode.srcIn),
+        child: themed,
+      );
+    }
+
     final Widget buttonContent = Row(
       mainAxisSize: isFullWidth ? MainAxisSize.max : MainAxisSize.min,
       mainAxisAlignment: MainAxisAlignment.center,
@@ -128,7 +142,7 @@ class AppButton extends StatelessWidget {
           ),
           const SizedBox(width: 8),
         ] else if (leftIcon != null) ...[
-          leftIcon!,
+          wrapIcon(leftIcon!),
           const SizedBox(width: 8),
         ],
         Flexible(
@@ -144,7 +158,7 @@ class AppButton extends StatelessWidget {
         ),
         if (!isLoading && rightIcon != null) ...[
           const SizedBox(width: 8),
-          rightIcon!,
+          wrapIcon(rightIcon!),
         ],
       ],
     );

@@ -111,7 +111,7 @@ void main() {
           find.textContaining('Noldan boshlayman', findRichText: true),
         );
         expect(
-          find.textContaining('Ixtiyoriy diagnostika', findRichText: true),
+          find.textContaining('Diagnostika testini boshlash', findRichText: true),
           findsNothing,
         );
         await scrollAndTap(

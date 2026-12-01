@@ -39,6 +39,7 @@ export class RouteErrorBoundary extends Component<RouteErrorBoundaryProps, Route
       <div className="learning-page space-y-4">
         <SectionState
           kind="error"
+          headingLevel="h1"
           title={t('shell.openFailed')}
           description={t('shell.reloadDescription')}
           onRetry={() => window.location.reload()}

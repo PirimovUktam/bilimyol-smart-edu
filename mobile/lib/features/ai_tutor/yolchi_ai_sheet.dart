@@ -133,12 +133,16 @@ class _YolchiAiSheetState extends State<YolchiAiSheet> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Text(
-                              errorMessage,
-                              style: AppTypography.ui(
-                                fontSize: 14,
-                                fontWeight: FontWeight.w700,
-                                color: c.errorText,
+                            Semantics(
+                              container: true,
+                              liveRegion: true,
+                              child: Text(
+                                errorMessage,
+                                style: AppTypography.ui(
+                                  fontSize: 14,
+                                  fontWeight: FontWeight.w700,
+                                  color: c.errorText,
+                                ),
                               ),
                             ),
                             const SizedBox(height: 8),
@@ -149,7 +153,8 @@ class _YolchiAiSheetState extends State<YolchiAiSheet> {
                                 });
                               },
                               style: TextButton.styleFrom(
-                                minimumSize: const Size(44, 44),
+                                minimumSize: const Size(48, 48),
+                                tapTargetSize: MaterialTapTargetSize.padded,
                                 padding: const EdgeInsets.symmetric(
                                   horizontal: 10,
                                 ),
@@ -166,123 +171,127 @@ class _YolchiAiSheetState extends State<YolchiAiSheet> {
                         explanation.isFallback ||
                         explanation.provider.trim().toLowerCase() ==
                             'deterministic-fallback';
-                    return Column(
-                      crossAxisAlignment: CrossAxisAlignment.stretch,
-                      children: [
-                        AppCard(
-                          padding: const EdgeInsets.all(16),
-                          backgroundColor: c.subtle,
-                          child: Column(
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            children: [
-                              AppBadge(
-                                text: isFallbackExplanation
-                                    ? s.yolchiReadyExplanation
-                                    : () {
-                                        final p = explanation.provider.trim().toLowerCase();
-                                        final providerLabel = p == 'gemini'
-                                            ? 'Gemini'
-                                            : p == 'opencode'
-                                                ? 'OpenCode'
-                                                : (p.isNotEmpty && p != 'unknown')
-                                                    ? explanation.provider
-                                                    : s.yolchiAiExplanation;
-                                        final m = explanation.model?.trim();
-                                        if (m != null &&
-                                            m.isNotEmpty &&
-                                            m != 'unknown' &&
-                                            m != 'deterministic-fallback') {
-                                          return '$providerLabel · $m';
-                                        }
-                                        return providerLabel;
-                                      }(),
-                                variant: isFallbackExplanation
-                                    ? AppBadgeVariant.amber
-                                    : AppBadgeVariant.blue,
-                              ),
-                              const SizedBox(height: 10),
-                              Text(
-                                explanation.title,
-                                style: AppTypography.ui(
-                                  fontSize: 15.5,
-                                  fontWeight: FontWeight.w800,
-                                  color: c.ink,
-                                ),
-                              ),
-                              const SizedBox(height: 6),
-                              LearningTextWidget(
-                                text: explanation.explanation,
-                                style: AppTypography.ui(
-                                  fontSize: 13.5,
-                                  color: c.graphite,
-                                  height: 1.45,
-                                ),
-                              ),
-                            ],
-                          ),
-                        ),
-                        if (explanation.remediationStep.trim().isNotEmpty) ...[
-                          const SizedBox(height: 10),
+                    return Semantics(
+                      container: true,
+                      liveRegion: true,
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        children: [
                           AppCard(
-                            padding: const EdgeInsets.all(14),
-                            backgroundColor: c.pathSoft,
-                            borderColor: c.path.withValues(alpha: 0.3),
-                            child: Row(
+                            padding: const EdgeInsets.all(16),
+                            backgroundColor: c.subtle,
+                            child: Column(
                               crossAxisAlignment: CrossAxisAlignment.start,
                               children: [
-                                Icon(
-                                  Icons.lightbulb_rounded,
-                                  size: 18,
-                                  color: c.path,
+                                AppBadge(
+                                  text: isFallbackExplanation
+                                      ? s.yolchiReadyExplanation
+                                      : () {
+                                          final p = explanation.provider.trim().toLowerCase();
+                                          final providerLabel = p == 'gemini'
+                                              ? 'Gemini'
+                                              : p == 'opencode'
+                                                  ? 'OpenCode'
+                                                  : (p.isNotEmpty && p != 'unknown')
+                                                      ? explanation.provider
+                                                      : s.yolchiAiExplanation;
+                                          final m = explanation.model?.trim();
+                                          if (m != null &&
+                                              m.isNotEmpty &&
+                                              m != 'unknown' &&
+                                              m != 'deterministic-fallback') {
+                                            return '$providerLabel · $m';
+                                          }
+                                          return providerLabel;
+                                        }(),
+                                  variant: isFallbackExplanation
+                                      ? AppBadgeVariant.amber
+                                      : AppBadgeVariant.blue,
                                 ),
-                                const SizedBox(width: 8),
-                                Expanded(
-                                  child: Column(
-                                    crossAxisAlignment:
-                                        CrossAxisAlignment.start,
-                                    children: [
-                                      Text(
-                                        s.nextStep,
-                                        style: AppTypography.ui(
-                                          fontSize: 11.5,
-                                          fontWeight: FontWeight.w800,
-                                          color: c.path,
-                                        ),
-                                      ),
-                                      const SizedBox(height: 2),
-                                      LearningTextWidget(
-                                        text: explanation.remediationStep,
-                                        style: AppTypography.ui(
-                                          fontSize: 13,
-                                          fontWeight: FontWeight.w600,
-                                          color: c.ink,
-                                          height: 1.35,
-                                        ),
-                                      ),
-                                    ],
+                                const SizedBox(height: 10),
+                                Text(
+                                  explanation.title,
+                                  style: AppTypography.ui(
+                                    fontSize: 15.5,
+                                    fontWeight: FontWeight.w800,
+                                    color: c.ink,
+                                  ),
+                                ),
+                                const SizedBox(height: 6),
+                                LearningTextWidget(
+                                  text: explanation.explanation,
+                                  style: AppTypography.ui(
+                                    fontSize: 13.5,
+                                    color: c.graphite,
+                                    height: 1.45,
                                   ),
                                 ),
                               ],
                             ),
                           ),
-                        ],
-                        if (explanation.suggestedAction.trim().isNotEmpty) ...[
-                          const SizedBox(height: 10),
-                          AppCard(
-                            padding: const EdgeInsets.all(14),
-                            backgroundColor: c.subtle,
-                            child: Text(
-                              explanation.suggestedAction,
-                              style: AppTypography.ui(
-                                fontSize: 13,
-                                fontWeight: FontWeight.w600,
-                                color: c.graphite,
-                                height: 1.35,
+                          if (explanation.remediationStep.trim().isNotEmpty) ...[
+                            const SizedBox(height: 10),
+                            AppCard(
+                              padding: const EdgeInsets.all(14),
+                              backgroundColor: c.pathSoft,
+                              borderColor: c.path.withValues(alpha: 0.3),
+                              child: Row(
+                                crossAxisAlignment: CrossAxisAlignment.start,
+                                children: [
+                                  Icon(
+                                    Icons.lightbulb_rounded,
+                                    size: 18,
+                                    color: c.path,
+                                  ),
+                                  const SizedBox(width: 8),
+                                  Expanded(
+                                    child: Column(
+                                      crossAxisAlignment:
+                                          CrossAxisAlignment.start,
+                                      children: [
+                                        Text(
+                                          s.nextStep,
+                                          style: AppTypography.ui(
+                                            fontSize: 11.5,
+                                            fontWeight: FontWeight.w800,
+                                            color: c.path,
+                                          ),
+                                        ),
+                                        const SizedBox(height: 2),
+                                        LearningTextWidget(
+                                          text: explanation.remediationStep,
+                                          style: AppTypography.ui(
+                                            fontSize: 13,
+                                            fontWeight: FontWeight.w600,
+                                            color: c.ink,
+                                            height: 1.35,
+                                          ),
+                                        ),
+                                      ],
+                                    ),
+                                  ),
+                                ],
                               ),
                             ),
-                          ),
+                          ],
+                          if (explanation.suggestedAction.trim().isNotEmpty) ...[
+                            const SizedBox(height: 10),
+                            AppCard(
+                              padding: const EdgeInsets.all(14),
+                              backgroundColor: c.subtle,
+                              child: Text(
+                                explanation.suggestedAction,
+                                style: AppTypography.ui(
+                                  fontSize: 13,
+                                  fontWeight: FontWeight.w600,
+                                  color: c.graphite,
+                                  height: 1.35,
+                                ),
+                              ),
+                            ),
+                          ],
                         ],
-                      ],
+                      ),
                     );
                   },
                 ),
@@ -297,7 +306,8 @@ class _YolchiAiSheetState extends State<YolchiAiSheet> {
                 TextButton(
                   onPressed: () => Navigator.pop(context),
                   style: TextButton.styleFrom(
-                    minimumSize: const Size(44, 44),
+                    minimumSize: const Size(48, 48),
+                    tapTargetSize: MaterialTapTargetSize.padded,
                     foregroundColor: c.slatefine,
                   ),
                   child: Text(s.backToLesson),

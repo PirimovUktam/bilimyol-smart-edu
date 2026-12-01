@@ -323,7 +323,8 @@ describe('M5.1 English Placement, Adaptive/SRS, Deferred B2-C2 & Yolchi AI', () 
       </AuthProvider>,
     );
     expect(resultHtml).toContain('CEFR daraja: B1');
-    expect(resultHtml).toContain('DEFERRED');
+    expect(resultHtml).toContain('B2–C2');
+    expect(resultHtml).not.toContain('(DEFERRED)');
   });
 
   it('supports placement-aware A2/B1 entry, 50-69 targeted practice, 2x-mistake remedial UI, and Deferred B2-C2 display', async () => {
@@ -424,7 +425,8 @@ describe('M5.1 English Placement, Adaptive/SRS, Deferred B2-C2 & Yolchi AI', () 
       </AuthProvider>,
     );
     expect(roadmapHtml).toContain('CEFR darajalari · A1–B1');
-    expect(roadmapHtml).toContain('Keyingi bosqich (DEFERRED)');
+    expect(roadmapHtml).toContain('Keyingi bosqichda');
+    expect(roadmapHtml).not.toContain('(DEFERRED)');
     expect(roadmapHtml).toContain('var(--status-amber-fg)');
     expect(roadmapHtml).not.toContain('text-[#FCD34D]');
     expect(roadmapHtml).not.toContain('text-[#6EE7B7]');

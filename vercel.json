@@ -5,7 +5,7 @@
       "headers": [
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'self' 'sha256-NMOvvzIWlaKdJUDhB/aSRzi78z1q62f6kxRDYqRDnRM='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https:; media-src 'self' blob:; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.dictionaryapi.dev; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+          "value": "default-src 'self'; script-src 'self' 'sha256-NMOvvzIWlaKdJUDhB/aSRzi78z1q62f6kxRDYqRDnRM='; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; media-src 'self' blob:; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.dictionaryapi.dev; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
         },
         {
           "key": "Cross-Origin-Opener-Policy",
@@ -64,6 +64,15 @@
       ]
     },
     {
+      "source": "/fonts/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
       "source": "/lesson-media/(.*)",
       "headers": [
         {
@@ -82,7 +91,7 @@
       ]
     },
     {
-      "source": "/((?!assets/|lesson-media/|videos/).*)",
+      "source": "/((?!assets/|fonts/|lesson-media/|videos/).*)",
       "headers": [
         {
           "key": "Cache-Control",
@@ -93,7 +102,7 @@
   ],
   "rewrites": [
     {
-      "source": "/((?!assets/|images/|lesson-media/|videos/|\\.well-known/|llms\\.txt|robots\\.txt|sitemap\\.xml|favicon\\.svg|icons\\.svg|preferences-init\\.js).*)",
+      "source": "/((?!assets/|fonts/|images/|lesson-media/|videos/|\\.well-known/|llms\\.txt|robots\\.txt|sitemap\\.xml|favicon\\.svg|icons\\.svg|preferences-init\\.js).*)",
       "destination": "/index.html"
     }
   ]

@@ -459,10 +459,17 @@ void main() {
             'Parolni tasdiqlang *',
           ]) {
             final text = tester.widget<Text>(find.text(label));
+            final labelColor =
+                text.style?.color ?? theme.inputDecorationTheme.labelStyle!.color!;
             expect(
-              _contrastRatio(text.style!.color!, surface),
+              _contrastRatio(labelColor, surface),
               greaterThanOrEqualTo(4.5),
               reason: '$label contrast on $surface in $modeLabel',
+            );
+            expect(
+              _contrastRatio(labelColor, subtle),
+              greaterThanOrEqualTo(4.5),
+              reason: '$label contrast on $subtle in $modeLabel',
             );
           }
 
@@ -494,8 +501,15 @@ void main() {
             equals(bg),
           );
           final emailLabel = tester.widget<Text>(find.text('Email manzilingiz'));
+          final emailLabelColor =
+              emailLabel.style?.color ??
+              theme.inputDecorationTheme.labelStyle!.color!;
           expect(
-            _contrastRatio(emailLabel.style!.color!, surface),
+            _contrastRatio(emailLabelColor, surface),
+            greaterThanOrEqualTo(4.5),
+          );
+          expect(
+            _contrastRatio(emailLabelColor, subtle),
             greaterThanOrEqualTo(4.5),
           );
           final forgotField = tester.widget<TextField>(find.byType(TextField));

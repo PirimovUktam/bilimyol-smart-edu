@@ -104,7 +104,7 @@ export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning 
             </div>
           </div>
           <p className="text-sm font-semibold text-slatefine">
-            {result.submissions.filter((answer) => answer.isCorrect).length} / {result.submissions.length}{t('assessment.correctCount')}</p>
+            {result.submissions.filter((answer) => answer.isCorrect).length} / {result.submissions.length}{' '}{t('assessment.correctCount')}</p>
           {courseId === 'course_eng_01' && result.placementCefr && (
             <div className="space-y-2 rounded-2xl border border-brand/25 bg-sand/70 p-4">
               <div className="flex flex-wrap items-center gap-2">

@@ -37,6 +37,7 @@ export class AppErrorBoundary extends Component<AppErrorBoundaryProps, AppErrorB
         <div className="learning-page mx-auto max-w-xl space-y-4">
           <SectionState
             kind="error"
+            headingLevel="h1"
             title={t('shell.openFailed')}
             description={t('shell.reloadDescription')}
             onRetry={() => window.location.reload()}

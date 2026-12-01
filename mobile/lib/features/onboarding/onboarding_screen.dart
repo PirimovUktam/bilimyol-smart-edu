@@ -244,9 +244,11 @@ class _LearningPlanFormState extends ConsumerState<_LearningPlanForm> {
     return Center(
       child: ConstrainedBox(
         constraints: const BoxConstraints(maxWidth: 620),
-        child: ListView(
+        child: SingleChildScrollView(
           padding: const EdgeInsets.fromLTRB(20, 16, 20, 28),
-          children: [
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
             EdTechReveal(
               index: 0,
               child: Column(
@@ -281,13 +283,16 @@ class _LearningPlanFormState extends ConsumerState<_LearningPlanForm> {
                     ),
                   ),
                   const SizedBox(height: 12),
-                  Text(
-                    s.onboardingQuestion,
-                    style: AppTypography.ui(
-                      fontSize: 24,
-                      fontWeight: FontWeight.w800,
-                      color: c.ink,
-                      height: 1.2,
+                  Semantics(
+                    header: true,
+                    child: Text(
+                      s.onboardingQuestion,
+                      style: AppTypography.ui(
+                        fontSize: 24,
+                        fontWeight: FontWeight.w800,
+                        color: c.ink,
+                        height: 1.2,
+                      ),
                     ),
                   ),
                   const SizedBox(height: 6),
@@ -306,87 +311,83 @@ class _LearningPlanFormState extends ConsumerState<_LearningPlanForm> {
             for (final (idx, choice) in levelChoices.indexed) ...[
               EdTechReveal(
                 index: idx + 1,
-                child: Semantics(
-                  button: true,
-                  selected: _level == choice.level,
-                  inMutuallyExclusiveGroup: true,
-                  label: '${choice.title}, ${choice.pill}',
-                  child: AppCard(
-                    padding: const EdgeInsets.all(14),
-                    borderColor:
-                        _level == choice.level ? c.brand : c.hairline,
-                    borderWidth: _level == choice.level ? 1.8 : 1.0,
-                    backgroundColor: _level == choice.level
-                        ? Color.alphaBlend(c.brandSoft, c.paper)
-                        : c.paper,
-                    onTap: _saving
-                        ? null
-                        : () => setState(() => _level = choice.level),
-                    child: Row(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Padding(
-                          padding: const EdgeInsets.only(top: 2),
-                          child: Icon(
-                            _level == choice.level
-                                ? Icons.radio_button_checked
-                                : Icons.radio_button_unchecked,
-                            color: _level == choice.level
-                                ? c.brand
-                                : c.slatefine,
-                            size: 22,
-                          ),
+                child: AppCard(
+                  padding: const EdgeInsets.all(14),
+                  borderColor:
+                      _level == choice.level ? c.brand : c.hairline,
+                  borderWidth: _level == choice.level ? 1.8 : 1.0,
+                  backgroundColor: _level == choice.level
+                      ? Color.alphaBlend(c.brandSoft, c.paper)
+                      : c.paper,
+                  semanticSelected: _level == choice.level,
+                  semanticInMutuallyExclusiveGroup: true,
+                  onTap: _saving
+                      ? null
+                      : () => setState(() => _level = choice.level),
+                  child: Row(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Padding(
+                        padding: const EdgeInsets.only(top: 2),
+                        child: Icon(
+                          _level == choice.level
+                              ? Icons.radio_button_checked
+                              : Icons.radio_button_unchecked,
+                          color: _level == choice.level
+                              ? c.brand
+                              : c.slatefine,
+                          size: 22,
                         ),
-                        const SizedBox(width: 12),
-                        Expanded(
-                          child: Column(
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            children: [
-                              Wrap(
-                                spacing: 8,
-                                runSpacing: 6,
-                                crossAxisAlignment: WrapCrossAlignment.center,
-                                children: [
-                                  Text(
-                                    choice.title,
-                                    style: AppTypography.ui(
-                                      fontSize: 15,
-                                      fontWeight: FontWeight.w800,
-                                      color: c.ink,
-                                    ),
+                      ),
+                      const SizedBox(width: 12),
+                      Expanded(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Wrap(
+                              spacing: 8,
+                              runSpacing: 6,
+                              crossAxisAlignment: WrapCrossAlignment.center,
+                              children: [
+                                Text(
+                                  choice.title,
+                                  style: AppTypography.ui(
+                                    fontSize: 15,
+                                    fontWeight: FontWeight.w800,
+                                    color: c.ink,
                                   ),
-                                  AppBadge(
-                                    text: choice.pill,
-                                    variant: choice.badgeVariant,
-                                    icon: Icon(
-                                      choice.icon,
-                                      size: 12,
-                                      color: switch (choice.badgeVariant) {
-                                        AppBadgeVariant.emerald =>
-                                          c.successText,
-                                        AppBadgeVariant.teal => c.path,
-                                        _ => c.isDark
-                                            ? c.brandStrong
-                                            : c.brand,
-                                      },
-                                    ),
-                                  ),
-                                ],
-                              ),
-                              const SizedBox(height: 5),
-                              Text(
-                                choice.detail,
-                                style: AppTypography.ui(
-                                  fontSize: 13,
-                                  color: c.graphite,
-                                  height: 1.4,
                                 ),
+                                AppBadge(
+                                  text: choice.pill,
+                                  variant: choice.badgeVariant,
+                                  icon: Icon(
+                                    choice.icon,
+                                    size: 12,
+                                    color: switch (choice.badgeVariant) {
+                                      AppBadgeVariant.emerald =>
+                                        c.successText,
+                                      AppBadgeVariant.teal => c.path,
+                                      _ => c.isDark
+                                          ? c.brandStrong
+                                          : c.brand,
+                                    },
+                                  ),
+                                ),
+                              ],
+                            ),
+                            const SizedBox(height: 5),
+                            Text(
+                              choice.detail,
+                              style: AppTypography.ui(
+                                fontSize: 13,
+                                color: c.graphite,
+                                height: 1.4,
                               ),
-                            ],
-                          ),
+                            ),
+                          ],
                         ),
-                      ],
-                    ),
+                      ),
+                    ],
                   ),
                 ),
               ),
@@ -447,7 +448,7 @@ class _LearningPlanFormState extends ConsumerState<_LearningPlanForm> {
                           ? null
                           : () => setState(() => _minutes = time),
                       child: ConstrainedBox(
-                        constraints: const BoxConstraints(minHeight: 44),
+                        constraints: const BoxConstraints(minHeight: 48),
                         child: Container(
                           padding: const EdgeInsets.symmetric(
                             horizontal: 14,
@@ -533,6 +534,7 @@ class _LearningPlanFormState extends ConsumerState<_LearningPlanForm> {
               Padding(
                 padding: const EdgeInsets.only(bottom: 10),
                 child: Semantics(
+                  container: true,
                   liveRegion: true,
                   child: Container(
                     padding: const EdgeInsets.all(12),
@@ -552,25 +554,34 @@ class _LearningPlanFormState extends ConsumerState<_LearningPlanForm> {
                   ),
                 ),
               ),
-            AppButton(
-              text: beginner && hasPendingStarter
-                  ? s.startFirstLesson
-                  : s.openRoadmap,
-              isFullWidth: true,
-              size: AppButtonSize.large,
-              isLoading: _saving,
-              onPressed: _level == null ? null : _start,
-            ),
             if (_level != null && !beginner) ...[
-              const SizedBox(height: 10),
               AppButton(
-                text: s.optionalDiagnosticBtn,
+                text: s.startDiagnosticBtn,
                 isFullWidth: true,
-                variant: AppButtonVariant.outline,
+                size: AppButtonSize.large,
+                variant: AppButtonVariant.primary,
+                isLoading: _saving,
                 onPressed: _saving ? null : () => _start(diagnostic: true),
               ),
+              const SizedBox(height: 10),
+              AppButton(
+                text: s.openRoadmap,
+                isFullWidth: true,
+                variant: AppButtonVariant.outline,
+                onPressed: _saving ? null : _start,
+              ),
+            ] else
+              AppButton(
+                text: beginner && hasPendingStarter
+                    ? s.startFirstLesson
+                    : s.openRoadmap,
+                isFullWidth: true,
+                size: AppButtonSize.large,
+                isLoading: _saving,
+                onPressed: _level == null ? null : _start,
+              ),
             ],
-          ],
+          ),
         ),
       ),
     );

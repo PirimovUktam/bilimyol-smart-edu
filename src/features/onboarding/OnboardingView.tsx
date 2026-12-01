@@ -6,6 +6,7 @@ import { useCourseStore } from '@/app/store/useCourseStore';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import type { DailyTimeCommitment, InitialLevel, OnboardingGoal } from '@/core/types/common';
 import { foundationLessons } from '@/domain/personalization/learningStart';
+import { getLocalizedCourseTitle } from '@/domain/entities/Course';
 import { Button } from '@/presentation/components/Button';
 import { Card } from '@/presentation/components/Card';
 import { PageHeader } from '@/presentation/components/PageHeader';
@@ -43,7 +44,7 @@ export function OnboardingView({ onComplete, onBack }: {
   onComplete: (courseId: string, level: InitialLevel, diagnostic: boolean) => void;
   onBack: () => void;
 }) {
-  const { t } = useTranslation();
+  const { t, language } = useTranslation();
   const course = useCourseStore((state) => state.activeCourse);
   const profile = useLearnerStore((state) => state.profile);
   const [level, setLevel] = useState<InitialLevel | null>(course ? profile?.courseLevels?.[course.id] ?? null : null);
@@ -81,7 +82,7 @@ export function OnboardingView({ onComplete, onBack }: {
   return (
     <div className="learning-page max-w-200 space-y-6">
       <PageHeader
-        eyebrow={course?.title ?? t('courses.start')}
+        eyebrow={course ? getLocalizedCourseTitle(course, language) : t('courses.start')}
         title={t('courses.plan')}
         highlightWord={t('courses.planHighlight')}
         description={t('courses.planDescription')}
@@ -93,7 +94,13 @@ export function OnboardingView({ onComplete, onBack }: {
         </Card>
       ) : (
         <Card className="fade-up stagger-1 space-y-6" padding="md">
-          <form className="space-y-6" onSubmit={(event) => { event.preventDefault(); void submit('learn'); }}>
+          <form
+            className="space-y-6"
+            onSubmit={(event) => {
+              event.preventDefault();
+              void submit(level !== null && level !== 'beginner' ? 'diagnostic' : 'learn');
+            }}
+          >
             <fieldset disabled={pending !== null} className="space-y-3">
               <legend className="heading mb-3 text-lg font-extrabold">{t('courses.startWhere')}</legend>
               {levels.map((option, index) => {
@@ -132,7 +139,7 @@ export function OnboardingView({ onComplete, onBack }: {
             </fieldset>
 
             <details className="rounded-2xl border border-hairline bg-canvas/60 p-4">
-              <summary className="cursor-pointer text-sm font-bold text-brand">{t('courses.goalTime')}</summary>
+              <summary className="min-h-11 flex cursor-pointer items-center text-sm font-bold text-brand">{t('courses.goalTime')}</summary>
               <div className="mt-4 grid gap-4 sm:grid-cols-2">
                 <div>
                   <label htmlFor="start-goal" className="mb-1.5 block text-sm font-bold">{t('courses.goal')}</label>
@@ -172,7 +179,7 @@ export function OnboardingView({ onComplete, onBack }: {
               <p className="flex items-center gap-2 rounded-2xl bg-sand p-3.5 text-sm font-medium text-brand-dark">
                 <Sparkles aria-hidden="true" className="size-4 shrink-0 text-brand" />
                 {nextFoundation
-                  ? `${foundation.length} ta boshlang‘ich dars sizni asosiy mavzularga tayyorlaydi.`
+                  ? t('courses.foundationPrepNote', { count: foundation.length })
                   : t('courses.availableTopics')}
               </p>
             )}
@@ -183,28 +190,38 @@ export function OnboardingView({ onComplete, onBack }: {
             )}
 
             <div className="flex flex-wrap items-center gap-2.5 pt-1">
-              <Button
-                type="submit"
-                disabled={level === null || pending === 'diagnostic'}
-                isLoading={pending === 'learn'}
-                leftIcon={<BookOpen aria-hidden="true" className="size-4" />}
-                rightIcon={<ArrowRight aria-hidden="true" className="size-4" />}
-              >
-                {level === 'beginner' && nextFoundation
-                  ? nextFoundation === foundation[0]
-                    ? t('courses.firstLesson')
-                    : t('courses.continueFoundation')
-                  : t('courses.openPath')}
-              </Button>
-              {level !== null && level !== 'beginner' && (
+              {level !== null && level !== 'beginner' ? (
+                <>
+                  <Button
+                    type="submit"
+                    isLoading={pending === 'diagnostic'}
+                    disabled={pending === 'learn'}
+                    leftIcon={<ClipboardCheck aria-hidden="true" className="size-4" />}
+                    rightIcon={<ArrowRight aria-hidden="true" className="size-4" />}
+                  >{t('courses.startDiagnostic')}</Button>
+                  <Button
+                    type="button"
+                    variant="outline"
+                    isLoading={pending === 'learn'}
+                    disabled={pending === 'diagnostic'}
+                    leftIcon={<BookOpen aria-hidden="true" className="size-4" />}
+                    onClick={() => void submit('learn')}
+                  >{t('courses.openPath')}</Button>
+                </>
+              ) : (
                 <Button
-                  type="button"
-                  variant="outline"
-                  isLoading={pending === 'diagnostic'}
-                  disabled={pending === 'learn'}
-                  leftIcon={<ClipboardCheck aria-hidden="true" className="size-4" />}
-                  onClick={() => void submit('diagnostic')}
-                >{t('courses.optionalDiagnostic')}</Button>
+                  type="submit"
+                  disabled={level === null || pending === 'diagnostic'}
+                  isLoading={pending === 'learn'}
+                  leftIcon={<BookOpen aria-hidden="true" className="size-4" />}
+                  rightIcon={<ArrowRight aria-hidden="true" className="size-4" />}
+                >
+                  {level === 'beginner' && nextFoundation
+                    ? nextFoundation === foundation[0]
+                      ? t('courses.firstLesson')
+                      : t('courses.continueFoundation')
+                    : t('courses.openPath')}
+                </Button>
               )}
               <Button
                 type="button"

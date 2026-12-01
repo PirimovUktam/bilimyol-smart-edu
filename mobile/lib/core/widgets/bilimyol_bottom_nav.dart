@@ -57,6 +57,7 @@ class BilimYolBottomNav extends StatelessWidget {
     final shellScope = BilimYolShellScope.maybeOf(context);
     final disableAnimations =
         MediaQuery.maybeDisableAnimationsOf(context) ?? false;
+    final isLargeText = MediaQuery.textScalerOf(context).scale(1.0) > 1.35;
     final items = [
       _NavItem(
         icon: Icons.home_rounded,
@@ -131,11 +132,11 @@ class BilimYolBottomNav extends StatelessWidget {
                       duration: disableAnimations
                           ? Duration.zero
                           : const Duration(milliseconds: 200),
-                      constraints: const BoxConstraints(minHeight: 44),
+                      constraints: const BoxConstraints(minHeight: 48),
                       margin: const EdgeInsets.symmetric(horizontal: 2),
-                      padding: const EdgeInsets.symmetric(
+                      padding: EdgeInsets.symmetric(
                         horizontal: 2,
-                        vertical: 6,
+                        vertical: isLargeText ? 4 : 6,
                       ),
                       decoration: BoxDecoration(
                         color: isSelected ? c.brandSoft : Colors.transparent,
@@ -143,6 +144,7 @@ class BilimYolBottomNav extends StatelessWidget {
                       ),
                       child: Column(
                         mainAxisSize: MainAxisSize.min,
+                        mainAxisAlignment: MainAxisAlignment.center,
                         children: [
                           Icon(
                             item.icon,
@@ -150,19 +152,17 @@ class BilimYolBottomNav extends StatelessWidget {
                             color: isSelected ? c.brand : c.slatefine,
                           ),
                           const SizedBox(height: 3),
-                          FittedBox(
-                            fit: BoxFit.scaleDown,
-                            child: Text(
-                              item.label,
-                              maxLines: 1,
-                              overflow: TextOverflow.ellipsis,
-                              style: AppTypography.ui(
-                                fontSize: 10,
-                                fontWeight: isSelected
-                                    ? FontWeight.w800
-                                    : FontWeight.w600,
-                                color: isSelected ? c.brand : c.slatefine,
-                              ),
+                          Text(
+                            item.label,
+                            textAlign: TextAlign.center,
+                            maxLines: isLargeText ? 2 : 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: AppTypography.ui(
+                              fontSize: 10,
+                              fontWeight: isSelected
+                                  ? FontWeight.w800
+                                  : FontWeight.w600,
+                              color: isSelected ? c.brand : c.slatefine,
                             ),
                           ),
                         ],

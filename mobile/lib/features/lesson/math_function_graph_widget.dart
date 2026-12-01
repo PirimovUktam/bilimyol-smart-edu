@@ -410,23 +410,29 @@ class _MathFunctionGraphWidgetState extends State<MathFunctionGraphWidget> {
           const SizedBox(height: 12),
 
           // 4-Quadrant Custom Painted Coordinate System Canvas
-          SizedBox(
-            height: 184,
-            width: double.infinity,
-            child: ClipRRect(
-              borderRadius: BorderRadius.circular(12),
-              child: CustomPaint(
+          Semantics(
+            image: true,
+            label:
+                '${s.interactiveGraphTitle}: ${spec.displayExpr}, x = ${_fmtNum(clampedX)}, y = ${_fmtNum(yValue)}',
+            excludeSemantics: true,
+            child: SizedBox(
+              height: 184,
+              width: double.infinity,
+              child: ClipRRect(
+                borderRadius: BorderRadius.circular(12),
+                child: CustomPaint(
                   painter: _GraphPainter(
-                  spec: spec,
-                  points: displayPoints,
-                  xMin: xMin,
-                  xMax: xMax,
-                  yMin: yMin,
-                  yMax: yMax,
-                  yStep: yStep,
-                  currentX: clampedX,
-                  currentY: yValue,
-                  c: c,
+                    spec: spec,
+                    points: displayPoints,
+                    xMin: xMin,
+                    xMax: xMax,
+                    yMin: yMin,
+                    yMax: yMax,
+                    yStep: yStep,
+                    currentX: clampedX,
+                    currentY: yValue,
+                    c: c,
+                  ),
                 ),
               ),
             ),
@@ -455,6 +461,8 @@ class _MathFunctionGraphWidgetState extends State<MathFunctionGraphWidget> {
                 divisions: divisions,
                 activeColor: c.brand,
                 inactiveColor: c.hairline,
+                semanticFormatterCallback: (val) =>
+                    'x = ${_fmtNum(val)}, y = ${_fmtNum(spec.evaluate(val))}',
                 onChanged: (val) => setState(() => _currentX = val),
               );
 

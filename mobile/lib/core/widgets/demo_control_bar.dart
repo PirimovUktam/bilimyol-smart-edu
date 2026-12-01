@@ -98,7 +98,8 @@ class _DemoControlBarState extends ConsumerState<DemoControlBar> {
               foregroundColor: c.ink,
               backgroundColor: c.paper,
               padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
-              minimumSize: const Size(44, 36),
+              minimumSize: const Size(48, 48),
+              tapTargetSize: MaterialTapTargetSize.padded,
               side: BorderSide(color: c.hairline),
               shape: RoundedRectangleBorder(
                 borderRadius: BorderRadius.circular(10),

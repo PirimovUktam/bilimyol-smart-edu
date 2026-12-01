@@ -98,7 +98,13 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
   void _scrollToBottom({bool force = false}) {
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (mounted) {
-        scrollToBottomSmart(_scrollController, force: force);
+        final disableAnimations =
+            MediaQuery.maybeDisableAnimationsOf(context) ?? false;
+        scrollToBottomSmart(
+          _scrollController,
+          force: force,
+          disableAnimations: disableAnimations,
+        );
       }
     });
   }
@@ -479,8 +485,8 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
                   icon: const Icon(Icons.auto_stories_rounded),
                   tooltip: s.isRu ? 'Практический урок' : 'AI amaliy dars',
                   constraints: const BoxConstraints(
-                    minWidth: 44,
-                    minHeight: 44,
+                    minWidth: 48,
+                    minHeight: 48,
                   ),
                   onPressed: _isGeneratingLesson
                       ? null
@@ -571,7 +577,8 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
                               alignment: AlignmentDirectional.centerStart,
                               child: TextButton.icon(
                                 style: TextButton.styleFrom(
-                                  minimumSize: const Size(44, 44),
+                                  minimumSize: const Size(48, 48),
+                                  tapTargetSize: MaterialTapTargetSize.padded,
                                   foregroundColor: c.isDark
                                       ? c.brandStrong
                                       : c.brand,
@@ -609,59 +616,58 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
                         crossAxisAlignment: CrossAxisAlignment.end,
                         children: [
                           Expanded(
-                            child: Semantics(
-                              textField: true,
-                              label: s.aiTutorInputHint,
-                              child: Container(
-                                padding: const EdgeInsets.symmetric(
-                                  horizontal: 14,
-                                  vertical: 2,
+                            child: Container(
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: 14,
+                                vertical: 2,
+                              ),
+                              decoration: BoxDecoration(
+                                color: c.subtle,
+                                borderRadius: BorderRadius.circular(24),
+                                border: Border.all(color: c.hairline),
+                              ),
+                              child: TextField(
+                                controller: _controller,
+                                maxLength: 4000,
+                                minLines: 1,
+                                maxLines: isUltraTight
+                                    ? 1
+                                    : (keyboardOpen || isCompactVertical
+                                          ? 2
+                                          : 4),
+                                textInputAction: TextInputAction.send,
+                                style: AppTypography.ui(
+                                  fontSize: 13.5,
+                                  color: c.ink,
                                 ),
-                                decoration: BoxDecoration(
-                                  color: c.subtle,
-                                  borderRadius: BorderRadius.circular(24),
-                                  border: Border.all(color: c.hairline),
-                                ),
-                                child: TextField(
-                                  controller: _controller,
-                                  maxLength: 4000,
-                                  minLines: 1,
-                                  maxLines: isUltraTight
-                                      ? 1
-                                      : (keyboardOpen || isCompactVertical
-                                            ? 2
-                                            : 4),
-                                  textInputAction: TextInputAction.send,
-                                  style: AppTypography.ui(
+                                decoration: InputDecoration(
+                                  counterText: '',
+                                  filled: false,
+                                  isDense: isUltraTight,
+                                  contentPadding: EdgeInsets.symmetric(
+                                    vertical: isUltraTight ? 4 : 8,
+                                  ),
+                                  labelText: s.aiTutorInputHint,
+                                  labelStyle: AppTypography.ui(
                                     fontSize: 13.5,
-                                    color: c.ink,
+                                    color: c.slatefine,
                                   ),
-                                  decoration: InputDecoration(
-                                    counterText: '',
-                                    filled: false,
-                                    contentPadding: EdgeInsets.symmetric(
-                                      vertical: isUltraTight ? 6 : 10,
-                                    ),
-                                    hintText: s.aiTutorInputHint,
-                                    hintStyle: AppTypography.ui(
-                                      fontSize: 13.5,
-                                      color: c.slatefine,
-                                    ),
-                                    border: InputBorder.none,
-                                    enabledBorder: InputBorder.none,
-                                    focusedBorder: InputBorder.none,
-                                  ),
-                                  onSubmitted: (_) => _sendMessage(),
+                                  border: InputBorder.none,
+                                  enabledBorder: InputBorder.none,
+                                  focusedBorder: InputBorder.none,
                                 ),
+                                onSubmitted: (_) => _sendMessage(),
                               ),
                             ),
                           ),
                           const SizedBox(width: 8),
                           Semantics(
                             button: true,
+                            enabled: !_isSending,
                             label: s.aiTutorSendTooltip,
                             child: Tooltip(
                               message: s.aiTutorSendTooltip,
+                              excludeFromSemantics: true,
                               child: Material(
                                 type: MaterialType.transparency,
                                 shape: const CircleBorder(),
@@ -672,8 +678,8 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
                                       : () => _sendMessage(),
                                   customBorder: const CircleBorder(),
                                   child: Container(
-                                    width: 44,
-                                    height: 44,
+                                    width: 48,
+                                    height: 48,
                                     decoration: BoxDecoration(
                                       gradient: LinearGradient(
                                         colors: _isSending

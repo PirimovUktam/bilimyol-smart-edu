@@ -506,10 +506,20 @@ export function TutorConversation({
                     t('tutor.demoAnswers'),
                     t('tutor.offlineFallback'),
                   );
+                  const isFallbackStatus = Boolean(
+                    lastResponseMeta?.isDeterministicFallback ||
+                    lastResponseMeta?.isFallback ||
+                    lastResponseMeta?.provider === 'deterministic-fallback',
+                  );
                   return statusLabel ? (
                     <span
                       data-testid="tutor-provider-status"
-                      className="rounded-full border border-hairline bg-paper px-2.5 py-0.5 text-[11px] font-semibold text-slatefine"
+                      className={
+                        'rounded-full border px-2.5 py-0.5 text-[11px] font-semibold ' +
+                        (isFallbackStatus
+                          ? 'border-[var(--status-amber-border)] bg-[var(--status-amber-bg)] text-[var(--status-amber-fg)]'
+                          : 'border-hairline bg-paper text-slatefine')
+                      }
                     >
                       {statusLabel}
                     </span>
@@ -558,7 +568,7 @@ export function TutorConversation({
               <p className="mx-auto mt-2 max-w-sm text-sm text-slatefine">{t('tutor.promptDescription')}</p>
               <div className={'mt-5 flex flex-wrap justify-center gap-2 ' + (compact ? '' : 'xl:hidden')}>
                 {prompts.map(({ title }) => (
-                  <Button key={title} size="sm" variant="outline" disabled={waiting || quickPractice?.loading} onClick={() => handleQuickPrompt(title)}>
+                  <Button key={title} size="sm" className="min-h-11" variant="outline" disabled={waiting || quickPractice?.loading} onClick={() => handleQuickPrompt(title)}>
                     {title}
                   </Button>
                 ))}
@@ -600,7 +610,7 @@ export function TutorConversation({
                   type="button"
                   aria-label={t('courses.close')}
                   onClick={() => setQuickPractice(null)}
-                  className="inline-flex size-7 cursor-pointer items-center justify-center rounded-lg text-slatefine hover:bg-sand hover:text-ink"
+                  className="inline-flex min-h-11 min-w-11 cursor-pointer items-center justify-center rounded-lg text-slatefine hover:bg-sand hover:text-ink"
                 >
                   <X aria-hidden="true" className="size-4" />
                 </button>
@@ -635,7 +645,7 @@ export function TutorConversation({
                           type="button"
                           disabled={quickPractice.submitting || Boolean(quickPractice.result)}
                           onClick={() => void submitQuickPracticeOption(idx)}
-                          className={`flex min-h-10 cursor-pointer items-center gap-2 rounded-xl border px-3 py-2 text-left text-xs font-semibold transition-colors ${
+                          className={`flex min-h-11 cursor-pointer items-center gap-2 rounded-xl border px-3 py-2 text-left text-xs font-semibold transition-colors ${
                             isCorrectResult
                               ? 'border-mint bg-mint/15 text-ink'
                               : isWrongResult

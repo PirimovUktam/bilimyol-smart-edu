@@ -4,18 +4,26 @@ import '../../core/theme/app_semantic_colors.dart';
 import '../../core/theme/app_typography.dart';
 import '../../core/widgets/learning_text_widget.dart';
 
-void scrollToBottomSmart(ScrollController controller, {bool force = false}) {
+void scrollToBottomSmart(
+  ScrollController controller, {
+  bool force = false,
+  bool disableAnimations = false,
+}) {
   if (!controller.hasClients) return;
 
   final maxScroll = controller.position.maxScrollExtent;
   final currentScroll = controller.position.pixels;
 
   if (force || maxScroll - currentScroll <= 120) {
-    controller.animateTo(
-      maxScroll,
-      duration: const Duration(milliseconds: 150),
-      curve: Curves.easeOutCubic,
-    );
+    if (disableAnimations) {
+      controller.jumpTo(maxScroll);
+    } else {
+      controller.animateTo(
+        maxScroll,
+        duration: const Duration(milliseconds: 150),
+        curve: Curves.easeOutCubic,
+      );
+    }
   }
 }
 
@@ -107,68 +115,86 @@ class YolchiBubble extends StatelessWidget {
                       : CrossAxisAlignment.end,
                   mainAxisSize: MainAxisSize.min,
                   children: [
-                    LearningTextWidget(
-                      text: message,
-                      onDarkBackground: !isYolchi,
-                      style: AppTypography.ui(
-                        color: textColor,
-                        fontSize: 14.5,
-                        height: 1.45,
-                        letterSpacing: 0.1,
+                    Semantics(
+                      container: isYolchi && !isStreaming,
+                      liveRegion: isYolchi && !isStreaming,
+                      child: LearningTextWidget(
+                        text: message,
+                        onDarkBackground: !isYolchi,
+                        style: AppTypography.ui(
+                          color: textColor,
+                          fontSize: 14.5,
+                          height: 1.45,
+                          letterSpacing: 0.1,
+                        ),
+                        trailingSpan: isStreaming
+                            ? WidgetSpan(
+                                alignment: PlaceholderAlignment.middle,
+                                child: _StreamingCursor(color: c.brand),
+                              )
+                            : null,
                       ),
-                      trailingSpan: isStreaming
-                          ? WidgetSpan(
-                              alignment: PlaceholderAlignment.middle,
-                              child: _StreamingCursor(color: c.brand),
-                            )
-                          : null,
                     ),
                     if (showHelpfulAction &&
                         isYolchi &&
                         !isError &&
                         !isStreaming) ...[
-                      const SizedBox(height: 8),
-                      InkWell(
-                        onTap: onToggleHelpful,
-                        borderRadius: BorderRadius.circular(999),
-                        child: Container(
-                          padding: const EdgeInsets.symmetric(
-                            horizontal: 10,
-                            vertical: 5,
-                          ),
-                          decoration: BoxDecoration(
-                            color: helpfulBg,
-                            borderRadius: BorderRadius.circular(999),
-                            border: Border.all(color: helpfulBorder),
-                          ),
-                          child: Row(
-                            mainAxisSize: MainAxisSize.min,
-                            children: [
-                              Icon(
-                                isHelpful
-                                    ? Icons.thumb_up_alt_rounded
-                                    : Icons.thumb_up_outlined,
-                                size: 13,
-                                color: helpfulFg,
-                              ),
-                              const SizedBox(width: 5),
-                              Flexible(
-                                child: Text(
-                                  uiLocale == 'ru'
-                                      ? (isHelpful
-                                            ? 'Отмечено полезным'
-                                            : 'Полезный ответ')
-                                      : (isHelpful
-                                            ? 'Foydali deb belgilandi'
-                                            : 'Foydali javob'),
-                                  style: AppTypography.ui(
-                                    fontSize: 11.5,
-                                    fontWeight: FontWeight.w700,
-                                    color: helpfulFg,
-                                  ),
+                      const SizedBox(height: 4),
+                      Semantics(
+                        button: true,
+                        selected: isHelpful,
+                        child: InkWell(
+                          onTap: onToggleHelpful,
+                          borderRadius: BorderRadius.circular(999),
+                          child: ConstrainedBox(
+                            constraints: const BoxConstraints(
+                              minHeight: 48,
+                              minWidth: 48,
+                            ),
+                            child: Center(
+                              widthFactor: 1.0,
+                              heightFactor: 1.0,
+                              child: Container(
+                                padding: const EdgeInsets.symmetric(
+                                  horizontal: 10,
+                                  vertical: 6,
+                                ),
+                                decoration: BoxDecoration(
+                                  color: helpfulBg,
+                                  borderRadius: BorderRadius.circular(999),
+                                  border: Border.all(color: helpfulBorder),
+                                ),
+                                child: Row(
+                                  mainAxisSize: MainAxisSize.min,
+                                  children: [
+                                    Icon(
+                                      isHelpful
+                                          ? Icons.thumb_up_alt_rounded
+                                          : Icons.thumb_up_outlined,
+                                      size: 13,
+                                      color: helpfulFg,
+                                    ),
+                                    const SizedBox(width: 5),
+                                    Flexible(
+                                      child: Text(
+                                        uiLocale == 'ru'
+                                            ? (isHelpful
+                                                  ? 'Отмечено полезным'
+                                                  : 'Полезный ответ')
+                                            : (isHelpful
+                                                  ? 'Foydali deb belgilandi'
+                                                  : 'Foydali javob'),
+                                        style: AppTypography.ui(
+                                          fontSize: 11.5,
+                                          fontWeight: FontWeight.w700,
+                                          color: helpfulFg,
+                                        ),
+                                      ),
+                                    ),
+                                  ],
                                 ),
                               ),
-                            ],
+                            ),
                           ),
                         ),
                       ),
@@ -192,26 +218,26 @@ class YolchiBubble extends StatelessWidget {
       ),
     );
 
-    if (disableAnimations) {
-      return KeyedSubtree(key: ValueKey(id), child: bubbleContent);
-    }
+    final Widget animatedBubble = disableAnimations
+        ? KeyedSubtree(key: ValueKey(id), child: bubbleContent)
+        : TweenAnimationBuilder<double>(
+            key: ValueKey(id),
+            tween: Tween(begin: 0.0, end: 1.0),
+            duration: const Duration(milliseconds: 260),
+            curve: Curves.easeOutCubic,
+            child: bubbleContent,
+            builder: (context, value, child) {
+              return Opacity(
+                opacity: value.clamp(0.0, 1.0),
+                child: Transform.translate(
+                  offset: Offset(0, (1 - value) * 14),
+                  child: child,
+                ),
+              );
+            },
+          );
 
-    return TweenAnimationBuilder<double>(
-      key: ValueKey(id),
-      tween: Tween(begin: 0.0, end: 1.0),
-      duration: const Duration(milliseconds: 260),
-      curve: Curves.easeOutCubic,
-      child: bubbleContent,
-      builder: (context, value, child) {
-        return Opacity(
-          opacity: value.clamp(0.0, 1.0),
-          child: Transform.translate(
-            offset: Offset(0, (1 - value) * 14),
-            child: child,
-          ),
-        );
-      },
-    );
+    return animatedBubble;
   }
 
   Widget _buildAvatar(AppSemanticColors c, bool disableAnimations) {

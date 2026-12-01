@@ -240,6 +240,7 @@ export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeM
                 <Button
                   key={days}
                   size="sm"
+                  className="min-h-11"
                   variant={period === days ? 'primary' : 'ghost'}
                   aria-pressed={period === days}
                   onClick={() => setPeriod(days)}
@@ -266,7 +267,7 @@ export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeM
           </div>
           {accuracy == null ? (
             <p className="text-sm leading-relaxed text-slatefine">
-              {totals ? t('progress.noAttempts') : 'Hisoblanmoqda…'}
+              {totals ? t('progress.noAttempts') : t('progress.calculating')}
             </p>
           ) : (
             <div className="space-y-3">
@@ -301,7 +302,7 @@ export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeM
                       <strong className="heading font-extrabold">{getLocalizedCourseTitle(course, language)}</strong>
                       {course.lessons.length > 0 && (
                         <Badge variant="indigo" size="sm">
-                          {lessonCount} / {course.lessons.length}{t('courses.lesson')}</Badge>
+                          {lessonCount} / {course.lessons.length}{' '}{t('courses.lesson')}</Badge>
                       )}
                     </div>
                     {scored ? (
@@ -373,13 +374,13 @@ export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeM
                   <Trophy aria-hidden="true" className="size-5" />
                 </span>
                 <Badge variant={earned ? 'emerald' : 'slate'} size="sm">
-                  {earned ? 'Erishildi' : t('progress.locked')}
+                  {earned ? t('progress.earned') : t('progress.locked')}
                 </Badge>
               </div>
               <div>
                 <h3 className="heading font-extrabold">{title}</h3>
                 <p className="mt-1 text-xs text-slatefine">
-                  {description} · {earned ? 'Erishildi' : t('progress.locked')}
+                  {description} · {earned ? t('progress.earned') : t('progress.locked')}
                 </p>
               </div>
             </Card>

@@ -110,7 +110,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
   onNavigateAiTutor,
   aiTutorService,
 }) => {
-  const { t } = useTranslation();
+  const { t, language } = useTranslation();
   // Top scroll progress bar
   const { scrollYProgress } = useScroll();
   const scaleX = useSpring(scrollYProgress, {
@@ -191,7 +191,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
       }
       const response = await tutorService.askTutor({
         message: q,
-        language: 'uz',
+        language,
         signal: controller.signal,
         timeoutMs: ASK_TIMEOUT_MS,
       });
@@ -331,7 +331,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                   triggerCelebration();
                   onNavigateDemo();
                 }}
-                className="text-pitch-cyan hover:text-white underline font-black cursor-pointer ml-1 text-xs inline-flex items-center gap-1 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-pitch-cyan"
+                className="min-h-11 px-2 text-pitch-cyan hover:text-white underline font-black cursor-pointer ml-1 text-xs inline-flex items-center gap-1 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-pitch-cyan"
               >
                 <span>Demo sahifasini ochish</span>
                 <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
@@ -354,42 +354,42 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
               <button
                 type="button"
                 onClick={() => scrollToSection('problem-solution')}
-                className="px-3 py-1.5 rounded-xl hover:bg-white/10 hover:text-white transition-colors cursor-pointer flex items-center gap-1.5 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-pitch-cyan"
+                className="min-h-11 px-3 py-1.5 rounded-xl hover:bg-white/10 hover:text-white transition-colors cursor-pointer flex items-center gap-1.5 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-pitch-cyan"
               >
                 <Flame className="w-3.5 h-3.5 text-rose-300" aria-hidden="true" /> Muammo va Yechim
               </button>
               <button
                 type="button"
                 onClick={() => scrollToSection('team-section')}
-                className="px-3 py-1.5 rounded-xl hover:bg-white/10 hover:text-white transition-colors cursor-pointer flex items-center gap-1.5 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-pitch-cyan"
+                className="min-h-11 px-3 py-1.5 rounded-xl hover:bg-white/10 hover:text-white transition-colors cursor-pointer flex items-center gap-1.5 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-pitch-cyan"
               >
                 <Users className="w-3.5 h-3.5 text-pitch-cyan" aria-hidden="true" /> Jamoa
               </button>
               <button
                 type="button"
                 onClick={() => scrollToSection('milestones-section')}
-                className="px-3 py-1.5 rounded-xl hover:bg-white/10 hover:text-white transition-colors cursor-pointer flex items-center gap-1.5 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-pitch-cyan"
+                className="min-h-11 px-3 py-1.5 rounded-xl hover:bg-white/10 hover:text-white transition-colors cursor-pointer flex items-center gap-1.5 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-pitch-cyan"
               >
                 <Target className="w-3.5 h-3.5 text-pitch-cyan" aria-hidden="true" /> Milestones
               </button>
               <button
                 type="button"
                 onClick={() => scrollToSection('monetization-section')}
-                className="px-3 py-1.5 rounded-xl hover:bg-white/10 hover:text-emerald-300 transition-colors cursor-pointer flex items-center gap-1.5 text-emerald-300 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-pitch-cyan"
+                className="min-h-11 px-3 py-1.5 rounded-xl hover:bg-white/10 hover:text-emerald-300 transition-colors cursor-pointer flex items-center gap-1.5 text-emerald-300 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-pitch-cyan"
               >
                 <DollarSign className="w-3.5 h-3.5" aria-hidden="true" /> 59 900 so‘m
               </button>
               <button
                 type="button"
                 onClick={() => scrollToSection('tech-architecture')}
-                className="hidden xl:flex px-3 py-1.5 rounded-xl hover:bg-white/10 hover:text-white transition-colors cursor-pointer items-center gap-1.5 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-pitch-cyan"
+                className="hidden xl:flex min-h-11 px-3 py-1.5 rounded-xl hover:bg-white/10 hover:text-white transition-colors cursor-pointer items-center gap-1.5 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-pitch-cyan"
               >
                 <Terminal className="w-3.5 h-3.5 text-amber-400" aria-hidden="true" /> Arxitektura
               </button>
               <button
                 type="button"
                 onClick={() => scrollToSection('ai-chatbot')}
-                className="hidden xl:flex px-3 py-1.5 rounded-xl hover:bg-white/10 hover:text-white transition-colors cursor-pointer items-center gap-1.5 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-pitch-cyan"
+                className="hidden xl:flex min-h-11 px-3 py-1.5 rounded-xl hover:bg-white/10 hover:text-white transition-colors cursor-pointer items-center gap-1.5 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-pitch-cyan"
               >
                 <Sparkles className="w-3.5 h-3.5 text-pitch-cyan" aria-hidden="true" /> AI Bot
               </button>
@@ -402,7 +402,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                   triggerCelebration();
                   onNavigateDemo();
                 }}
-                className="px-4 py-2 rounded-xl bg-pitch-cyan hover:bg-pitch-cyan/90 text-slate-950 font-black text-xs shadow-btn flex items-center gap-1.5 whitespace-nowrap cursor-pointer transition-transform hover:scale-105 active:scale-95 focus-visible:outline-2 focus-visible:outline-pitch-cyan"
+                className="min-h-11 px-4 py-2 rounded-xl bg-pitch-cyan hover:bg-pitch-cyan/90 text-slate-950 font-black text-xs shadow-btn flex items-center gap-1.5 whitespace-nowrap cursor-pointer transition-transform hover:scale-105 active:scale-95 focus-visible:outline-2 focus-visible:outline-pitch-cyan"
               >
                 <Play className="w-3.5 h-3.5 fill-current" aria-hidden="true" /> Demo Video
               </button>
@@ -767,7 +767,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                     href="https://github.com/pirimovuktam"
                     target="_blank"
                     rel="noreferrer"
-                    className="text-slate-300 hover:text-white flex items-center gap-1 font-bold transition-colors focus-visible:outline-2 focus-visible:outline-path"
+                    className="inline-flex min-h-11 items-center gap-1 px-1 text-slate-300 hover:text-white font-bold transition-colors focus-visible:outline-2 focus-visible:outline-path"
                   >
                     <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" /> GitHub
                   </a>
@@ -775,7 +775,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                     href="https://t.me/pirimovuktam"
                     target="_blank"
                     rel="noreferrer"
-                    className="text-pitch-cyan hover:underline flex items-center gap-1 font-bold focus-visible:outline-2 focus-visible:outline-pitch-cyan"
+                    className="inline-flex min-h-11 items-center gap-1 px-1 text-pitch-cyan hover:underline font-bold focus-visible:outline-2 focus-visible:outline-pitch-cyan"
                   >
                     <MessageSquare className="w-3.5 h-3.5" aria-hidden="true" /> Telegram
                   </a>
@@ -1537,8 +1537,9 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
               <div className="flex flex-wrap items-center gap-1.5 text-xs">
                 <button
                   type="button"
+                  aria-pressed={activeApiTab === 'diagnostics'}
                   onClick={() => setActiveApiTab('diagnostics')}
-                  className={`px-3 py-1.5 rounded-lg transition-colors cursor-pointer whitespace-nowrap focus-visible:outline-2 focus-visible:outline-pitch-cyan ${
+                  className={`min-h-11 px-3 py-1.5 rounded-lg transition-colors cursor-pointer whitespace-nowrap focus-visible:outline-2 focus-visible:outline-pitch-cyan ${
                     activeApiTab === 'diagnostics'
                       ? 'bg-pitch-cyan/20 text-pitch-cyan border border-pitch-cyan/50 font-bold'
                       : 'text-slate-300 hover:text-white'
@@ -1548,8 +1549,9 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                 </button>
                 <button
                   type="button"
+                  aria-pressed={activeApiTab === 'lessons'}
                   onClick={() => setActiveApiTab('lessons')}
-                  className={`px-3 py-1.5 rounded-lg transition-colors cursor-pointer whitespace-nowrap focus-visible:outline-2 focus-visible:outline-pitch-cyan ${
+                  className={`min-h-11 px-3 py-1.5 rounded-lg transition-colors cursor-pointer whitespace-nowrap focus-visible:outline-2 focus-visible:outline-pitch-cyan ${
                     activeApiTab === 'lessons'
                       ? 'bg-brand/20 text-pitch-cyan border border-brand/50 font-bold'
                       : 'text-slate-300 hover:text-white'
@@ -1559,8 +1561,9 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                 </button>
                 <button
                   type="button"
+                  aria-pressed={activeApiTab === 'scoring'}
                   onClick={() => setActiveApiTab('scoring')}
-                  className={`px-3 py-1.5 rounded-lg transition-colors cursor-pointer whitespace-nowrap focus-visible:outline-2 focus-visible:outline-pitch-cyan ${
+                  className={`min-h-11 px-3 py-1.5 rounded-lg transition-colors cursor-pointer whitespace-nowrap focus-visible:outline-2 focus-visible:outline-pitch-cyan ${
                     activeApiTab === 'scoring'
                       ? 'bg-amber-500/20 text-amber-300 border border-amber-500/50 font-bold'
                       : 'text-slate-300 hover:text-white'
@@ -1708,7 +1711,7 @@ SELECT public.submit_answer_attempt(
               <button
                 type="button"
                 onClick={onNavigateAiTutor}
-                className="text-xs text-pitch-cyan hover:text-white underline font-bold flex items-center gap-1 whitespace-nowrap cursor-pointer focus-visible:outline-2 focus-visible:outline-pitch-cyan"
+                className="min-h-11 px-2 text-xs text-pitch-cyan hover:text-white underline font-bold flex items-center gap-1 whitespace-nowrap cursor-pointer focus-visible:outline-2 focus-visible:outline-pitch-cyan"
               >
                 <span>To‘liq ekranda ochish</span>
                 <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
@@ -1716,7 +1719,7 @@ SELECT public.submit_answer_attempt(
             </div>
 
             {/* Chat Body */}
-            <div role="log" aria-label="Yo‘lchi AI suhbat tarixi" aria-live="polite" className="p-5 space-y-4 max-h-80 overflow-y-auto bg-black/40">
+            <div role="log" aria-label={language === 'ru' ? 'История диалога Yo‘lchi AI' : 'Yo‘lchi AI suhbat tarixi'} aria-live="polite" className="p-5 space-y-4 max-h-80 overflow-y-auto bg-black/40">
               {chatMessages.map((msg, idx) => (
                 <div
                   key={idx}
@@ -1749,7 +1752,7 @@ SELECT public.submit_answer_attempt(
                   <button
                     type="button"
                     onClick={handleCancelQuestion}
-                    className="px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 border border-white/15 text-xs font-semibold text-slate-200 inline-flex items-center gap-1.5 cursor-pointer transition-colors focus-visible:outline-2 focus-visible:outline-path"
+                    className="min-h-11 px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 border border-white/15 text-xs font-semibold text-slate-200 inline-flex items-center gap-1.5 cursor-pointer transition-colors focus-visible:outline-2 focus-visible:outline-path"
                   >
                     <XCircle className="w-3.5 h-3.5 text-rose-300" aria-hidden="true" />
                     <span>Bekor qilish</span>
@@ -1783,7 +1786,7 @@ SELECT public.submit_answer_attempt(
                       type="button"
                       onClick={() => void handleSendQuestion(chatError.prompt, true)}
                       disabled={isBotThinking}
-                      className="px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-xs font-bold text-white inline-flex items-center gap-1.5 cursor-pointer transition-colors disabled:opacity-50 disabled:cursor-not-allowed focus-visible:outline-2 focus-visible:outline-path"
+                      className="min-h-11 px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-xs font-bold text-white inline-flex items-center gap-1.5 cursor-pointer transition-colors disabled:opacity-50 disabled:cursor-not-allowed focus-visible:outline-2 focus-visible:outline-path"
                     >
                       <RefreshCw className="w-3.5 h-3.5" aria-hidden="true" />
                       <span>Qayta urinish</span>
@@ -1792,7 +1795,7 @@ SELECT public.submit_answer_attempt(
                       <button
                         type="button"
                         onClick={onNavigateAiTutor}
-                        className="px-3 py-1.5 rounded-xl bg-pitch-cyan hover:bg-pitch-cyan/90 text-xs font-bold text-slate-950 inline-flex items-center gap-1.5 cursor-pointer transition-colors focus-visible:outline-2 focus-visible:outline-pitch-cyan"
+                        className="min-h-11 px-3 py-1.5 rounded-xl bg-pitch-cyan hover:bg-pitch-cyan/90 text-xs font-bold text-slate-950 inline-flex items-center gap-1.5 cursor-pointer transition-colors focus-visible:outline-2 focus-visible:outline-pitch-cyan"
                       >
                         <span>Hisobga kirish</span>
                       </button>
@@ -1812,7 +1815,7 @@ SELECT public.submit_answer_attempt(
                     key={idx}
                     disabled={isBotThinking}
                     onClick={() => void handleSendQuestion(promptText)}
-                    className="text-left text-xs px-3 py-1.5 rounded-xl bg-white/[0.04] hover:bg-white/10 border border-white/10 text-slate-300 hover:text-white shadow-sm transition-colors cursor-pointer inline-flex items-center gap-1.5 disabled:opacity-50 disabled:cursor-not-allowed focus-visible:outline-2 focus-visible:outline-path"
+                    className="min-h-11 text-left text-xs px-3 py-1.5 rounded-xl bg-white/[0.04] hover:bg-white/10 border border-white/10 text-slate-300 hover:text-white shadow-sm transition-colors cursor-pointer inline-flex items-center gap-1.5 disabled:opacity-50 disabled:cursor-not-allowed focus-visible:outline-2 focus-visible:outline-path"
                   >
                     <Lightbulb className="w-3.5 h-3.5 text-amber-300 shrink-0" aria-hidden="true" />
                     <span>{promptText}</span>
@@ -1831,7 +1834,7 @@ SELECT public.submit_answer_attempt(
             >
               <input
                 type="text"
-                aria-label="Yo‘lchi AI ga savol yozing"
+                aria-label={language === 'ru' ? 'Напишите вопрос Yo‘lchi AI' : 'Yo‘lchi AI ga savol yozing'}
                 value={inputQuestion}
                 onChange={(e) => setInputQuestion(e.target.value)}
                 onKeyDown={(e) => {
@@ -1840,14 +1843,14 @@ SELECT public.submit_answer_attempt(
                     void handleSendQuestion();
                   }
                 }}
-                placeholder="Yo‘lchi AI ga ixtiyoriy savol bering…"
+                placeholder={language === 'ru' ? 'Задайте любой вопрос Yo‘lchi AI…' : 'Yo‘lchi AI ga ixtiyoriy savol bering…'}
                 className="flex-1 h-11 min-w-0 bg-pitch-surface border-2 border-pitch-cyan/60 rounded-xl px-4 text-xs text-white placeholder-slate-400 focus-visible:outline-2 focus-visible:outline-pitch-cyan focus:border-pitch-cyan focus:bg-slate-900"
               />
               <button
                 type="submit"
-                aria-label="Savolni yuborish"
+                aria-label={language === 'ru' ? 'Отправить вопрос' : 'Savolni yuborish'}
                 disabled={isBotThinking || !inputQuestion.trim()}
-                className="h-11 px-4 bg-pitch-cyan hover:bg-pitch-cyan/90 text-slate-950 rounded-xl font-bold transition-colors cursor-pointer shadow-md inline-flex items-center justify-center disabled:opacity-50 disabled:cursor-not-allowed focus-visible:outline-2 focus-visible:outline-pitch-cyan"
+                className="h-11 min-w-11 px-4 bg-pitch-cyan hover:bg-pitch-cyan/90 text-slate-950 rounded-xl font-bold transition-colors cursor-pointer shadow-md inline-flex items-center justify-center disabled:opacity-50 disabled:cursor-not-allowed focus-visible:outline-2 focus-visible:outline-pitch-cyan"
               >
                 <Send className="w-4 h-4" aria-hidden="true" />
               </button>
@@ -1910,14 +1913,14 @@ SELECT public.submit_answer_attempt(
           <p className="text-xs text-slate-400 max-w-xl mx-auto">
             BilimYo‘l Smart Edu: Pitch Day 3.0 (AIFU) ishtirokchisi. Barcha huquqlar himoyalangan © 2026.
           </p>
-          <div className="flex flex-wrap items-center justify-center gap-6 text-xs font-bold text-pitch-cyan">
-            <button type="button" onClick={onNavigateDemo} className="hover:underline cursor-pointer focus-visible:outline-2 focus-visible:outline-pitch-cyan">
+          <div className="flex flex-wrap items-center justify-center gap-4 text-xs font-bold text-pitch-cyan">
+            <button type="button" onClick={onNavigateDemo} className="inline-flex min-h-11 items-center px-2 hover:underline cursor-pointer focus-visible:outline-2 focus-visible:outline-pitch-cyan">
               /demo Sahifasi
             </button>
-            <button type="button" onClick={onNavigateApp} className="hover:underline cursor-pointer focus-visible:outline-2 focus-visible:outline-pitch-cyan">
+            <button type="button" onClick={onNavigateApp} className="inline-flex min-h-11 items-center px-2 hover:underline cursor-pointer focus-visible:outline-2 focus-visible:outline-pitch-cyan">
               Jonli Prototip
             </button>
-            <a href="https://pitch-day.uz" target="_blank" rel="noreferrer" className="hover:underline focus-visible:outline-2 focus-visible:outline-pitch-cyan">
+            <a href="https://pitch-day.uz" target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center px-2 hover:underline focus-visible:outline-2 focus-visible:outline-pitch-cyan">
               pitch-day.uz Rasmiy Sayti
             </a>
           </div>

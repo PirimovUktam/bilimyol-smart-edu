@@ -102,7 +102,7 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
       aria-label={t('common.switchCourse')}
       className={
         compact
-          ? 'flex min-h-10 min-w-0 items-center gap-1 rounded-full border border-hairline bg-paper px-2 py-1 text-xs font-bold text-ink shadow-xs transition-transform active:scale-95 sm:min-h-11 sm:gap-1.5 sm:px-3'
+          ? 'flex min-h-11 min-w-0 items-center gap-1 rounded-full border border-hairline bg-paper px-2 py-1 text-xs font-bold text-ink shadow-xs transition-transform active:scale-95 sm:gap-1.5 sm:px-3'
           : 'mt-4 flex min-h-11 w-full cursor-pointer items-center gap-2.5 rounded-2xl border border-hairline bg-paper px-3.5 text-left text-xs font-bold text-ink transition-all hover:bg-sand'
       }
     >
@@ -175,7 +175,7 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
               <button
                 type="button"
                 onClick={() => setPremiumSoonOpen(true)}
-                className="cosmos-cta-btn mt-3.5 w-full py-2.5 px-3.5 text-xs"
+                className="cosmos-cta-btn mt-3.5 min-h-11 w-full py-2.5 px-3.5 text-xs"
               >{t('dashboard.subscribe')}<ArrowRight aria-hidden="true" className="size-3.5" />
               </button>
               {premiumSoonOpen && (
@@ -214,7 +214,7 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
           type="button"
           aria-label={t('shell.home')}
           onClick={() => select(home)}
-          className="min-w-0 shrink-0 cursor-pointer text-left"
+          className="inline-flex min-h-11 min-w-0 shrink-0 cursor-pointer items-center text-left"
         >
           <BilimYolLogo size="sm" compact variant="auto" showSubtitle={false} />
         </button>
@@ -223,7 +223,7 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
             <button
               type="button"
               onClick={() => select('profile')}
-              className="min-h-10 px-2.5 text-xs font-bold text-ink"
+              className="min-h-11 px-2.5 text-xs font-bold text-ink"
             >{t('profile.profile')}</button>
           ) : (
             subjectButton(true)
@@ -266,7 +266,7 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
             <button
               type="button"
               onClick={() => setPremiumSoonOpen(false)}
-              className="cursor-pointer rounded-lg px-2 py-1 text-xs font-bold text-slatefine hover:bg-sand hover:text-ink"
+              className="inline-flex min-h-11 min-w-11 cursor-pointer items-center justify-center rounded-lg px-2 py-1 text-xs font-bold text-slatefine hover:bg-sand hover:text-ink"
             >{t('courses.close')}</button>
           </div>
         </div>

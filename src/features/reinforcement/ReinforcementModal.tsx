@@ -219,7 +219,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                   <div>
                     <div className="editorial-kicker">
                       <span>{t('assessment.remediation')}</span>
-                      <span>//</span>
+                      <span aria-hidden="true">·</span>
                       <span>{t('assessment.reinforcementTitle')}</span>
                     </div>
                     <h3 className="font-display text-xl font-bold text-ink">{t('assessment.apply')}</h3>
@@ -227,12 +227,13 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                 </div>
 
                 <button
+                  type="button"
                   onClick={onClose}
                   aria-label={t('courses.close')}
                   disabled={isUpdating}
-                  className="p-1.5 rounded-lg text-slatefine hover:text-ink hover:bg-sand transition-colors cursor-pointer"
+                  className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg text-slatefine hover:text-ink hover:bg-sand transition-colors cursor-pointer"
                 >
-                  <X className="w-5 h-5" />
+                  <X aria-hidden="true" className="w-5 h-5" />
                 </button>
               </div>
 
@@ -345,7 +346,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                         return (
                           <label
                             key={crit.id}
-                            className="flex cursor-pointer items-center gap-2 rounded-lg border border-hairline bg-canvas px-3 py-2 text-xs font-medium text-ink"
+                            className="flex min-h-11 cursor-pointer items-center gap-2 rounded-lg border border-hairline bg-canvas px-3 py-2 text-xs font-medium text-ink"
                           >
                             <input
                               type="checkbox"
@@ -465,7 +466,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                         key={`${sIdx}-${pos}`}
                         type="button"
                         onClick={() => setPickedTokenIndices((prev) => prev.filter((_, i) => i !== pos))}
-                        className="min-h-10 cursor-pointer rounded-lg border border-brand/40 bg-brand/15 px-3 py-1 text-xs font-bold text-brand-dark"
+                        className="min-h-11 cursor-pointer rounded-lg border border-brand/40 bg-brand/15 px-3 py-1 text-xs font-bold text-brand-dark"
                       >
                         {shuffledOrder[sIdx]?.token}
                       </button>
@@ -480,7 +481,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                           type="button"
                           disabled={picked || isUpdating}
                           onClick={() => setPickedTokenIndices((prev) => [...prev, sIdx])}
-                          className={`min-h-10 cursor-pointer rounded-lg border px-3 py-1.5 text-xs font-bold ${
+                          className={`min-h-11 cursor-pointer rounded-lg border px-3 py-1.5 text-xs font-bold ${
                             picked ? 'border-hairline bg-sand text-slatefine opacity-45' : 'border-hairline bg-paper text-ink hover:bg-sand'
                           }`}
                         >
@@ -517,6 +518,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                       <button
                         key={idx}
                         type="button"
+                        aria-pressed={isSelected}
                         onClick={() => {
                           setSelectedIdx(idx);
                           setFeedbackState('answering');
@@ -562,7 +564,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
               })()}
 
               {feedbackState === 'incorrect' && (
-                <div className="p-3.5 bg-coral/10 border border-coral/30 rounded-xl space-y-2">
+                <div role="alert" className="p-3.5 bg-coral/10 border border-coral/30 rounded-xl space-y-2">
                   <div className="flex flex-col sm:flex-row sm:items-center gap-2">
                     {isChoiceMode && selectedIdx !== null && (
                       <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-coral/15 border border-coral/30 font-mono text-[11px] font-bold text-ink">
@@ -615,7 +617,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                 <CheckCircle2 className="w-8 h-8 text-emerald-300 stroke-[2.5]" />
               </div>
 
-              <div className="space-y-1">
+              <div role="status" className="space-y-1">
                 <div className="editorial-kicker justify-center text-[var(--status-emerald-fg)] bg-[var(--status-emerald-bg)] border-[var(--status-emerald-border)]">
                   <span>{t('assessment.confirmed')}</span>
                 </div>

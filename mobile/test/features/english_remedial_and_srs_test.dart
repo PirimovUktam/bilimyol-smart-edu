@@ -248,7 +248,7 @@ void main() {
       await tester.tap(find.byIcon(Icons.close_rounded));
       await tester.pumpAndSettle();
 
-      // Scroll to B2-C2 DEFERRED tiles and tap B2 -> no raw 'node_eng_b1_exit' leaked
+      // Scroll to B2-C2 upcoming tiles and tap B2 -> no raw 'node_eng_b1_exit' or '(DEFERRED)' leaked
       final scrollable = find.byType(Scrollable).first;
       await tester.scrollUntilVisible(
         find.text('B2 — O‘rtadan yuqori daraja'),
@@ -256,12 +256,14 @@ void main() {
         scrollable: scrollable,
         maxScrolls: 80,
       );
-      expect(find.text('Keyingi bosqich (DEFERRED)'), findsWidgets);
+      expect(find.text('Keyingi bosqich'), findsWidgets);
+      expect(find.textContaining('(DEFERRED)'), findsNothing);
       await tester.tap(find.text('B2 — O‘rtadan yuqori daraja'));
       await tester.pumpAndSettle();
       expect(find.byType(SnackBar), findsOneWidget);
       expect(find.textContaining('node_eng_b1_exit'), findsNothing);
-      expect(find.textContaining('DEFERRED'), findsWidgets);
+      expect(find.textContaining('keyingi bosqichda'), findsWidgets);
+      expect(find.textContaining('DEFERRED'), findsNothing);
     },
   );
 

@@ -170,8 +170,8 @@ class _WelcomeScreenState extends ConsumerState<WelcomeScreen> {
                           },
                           child: Container(
                             constraints: const BoxConstraints(
-                              minWidth: 44,
-                              minHeight: 44,
+                              minWidth: 48,
+                              minHeight: 48,
                             ),
                             padding: const EdgeInsets.symmetric(
                               horizontal: 10,
@@ -203,11 +203,10 @@ class _WelcomeScreenState extends ConsumerState<WelcomeScreen> {
                       final themeBtn = IconButton(
                         tooltip: s.tourThemeToggleTooltip,
                         constraints: const BoxConstraints(
-                          minWidth: 44,
-                          minHeight: 44,
+                          minWidth: 48,
+                          minHeight: 48,
                         ),
                         padding: EdgeInsets.zero,
-                        visualDensity: VisualDensity.compact,
                         onPressed: () {
                           final nextMode = c.isDark
                               ? ThemeMode.light
@@ -228,12 +227,12 @@ class _WelcomeScreenState extends ConsumerState<WelcomeScreen> {
                       final skipBtn = TextButton(
                         onPressed: _isCompleting ? null : _completeTour,
                         style: TextButton.styleFrom(
-                          minimumSize: const Size(44, 44),
+                          minimumSize: const Size(48, 48),
                           padding: const EdgeInsets.symmetric(
                             horizontal: 8,
                             vertical: 8,
                           ),
-                          tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                          tapTargetSize: MaterialTapTargetSize.padded,
                           foregroundColor: c.slatefine,
                         ),
                         child: Text(
@@ -444,14 +443,17 @@ class _TourSlideView extends StatelessWidget {
           const SizedBox(height: 14),
           spec.visualBuilder(context),
           const SizedBox(height: 20),
-          Text(
-            spec.title,
-            style: AppTypography.ui(
-              fontSize: 26,
-              fontWeight: FontWeight.w800,
-              color: c.ink,
-              letterSpacing: -0.5,
-              height: 1.18,
+          Semantics(
+            header: true,
+            child: Text(
+              spec.title,
+              style: AppTypography.ui(
+                fontSize: 26,
+                fontWeight: FontWeight.w800,
+                color: c.ink,
+                letterSpacing: -0.5,
+                height: 1.18,
+              ),
             ),
           ),
           const SizedBox(height: 10),
@@ -677,7 +679,7 @@ class _InteractiveLessonStage extends StatelessWidget {
                     child: ConstrainedBox(
                       constraints: const BoxConstraints(
                         minWidth: 56,
-                        minHeight: 44,
+                        minHeight: 48,
                       ),
                       child: Container(
                         padding: const EdgeInsets.symmetric(

@@ -67,20 +67,28 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
     setState(() => _errorMsg = message);
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (!mounted) return;
+      final disableAnimations =
+          MediaQuery.maybeDisableAnimationsOf(context) ?? false;
       final errCtx = _errorKey.currentContext;
       if (errCtx != null) {
         Scrollable.ensureVisible(
           errCtx,
-          duration: const Duration(milliseconds: 250),
+          duration: disableAnimations
+              ? Duration.zero
+              : const Duration(milliseconds: 250),
           curve: Curves.easeOut,
           alignment: 0.1,
         );
       } else if (_scrollController.hasClients) {
-        _scrollController.animateTo(
-          0,
-          duration: const Duration(milliseconds: 250),
-          curve: Curves.easeOut,
-        );
+        if (disableAnimations) {
+          _scrollController.jumpTo(0);
+        } else {
+          _scrollController.animateTo(
+            0,
+            duration: const Duration(milliseconds: 250),
+            curve: Curves.easeOut,
+          );
+        }
       }
     });
   }
@@ -246,7 +254,7 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
         ),
         leading: IconButton(
           tooltip: s.back,
-          constraints: const BoxConstraints(minWidth: 44, minHeight: 44),
+          constraints: const BoxConstraints(minWidth: 48, minHeight: 48),
           icon: const Icon(Icons.arrow_back_rounded),
           onPressed: () {
             if (context.canPop()) {
@@ -270,14 +278,17 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
                 children: [
                   const Center(child: BilimYolLogo(size: 38)),
                   const SizedBox(height: 16),
-                  Text(
-                    s.registerHeading,
-                    textAlign: TextAlign.center,
-                    style: AppTypography.ui(
-                      fontSize: 22,
-                      fontWeight: FontWeight.w800,
-                      color: c.ink,
-                      letterSpacing: -0.3,
+                  Semantics(
+                    header: true,
+                    child: Text(
+                      s.registerHeading,
+                      textAlign: TextAlign.center,
+                      style: AppTypography.ui(
+                        fontSize: 22,
+                        fontWeight: FontWeight.w800,
+                        color: c.ink,
+                        letterSpacing: -0.3,
+                      ),
                     ),
                   ),
                   const SizedBox(height: 18),
@@ -331,12 +342,16 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
                                 if (_resendFeedbackIsError)
                                   AuthErrorBanner(message: _resendFeedback!)
                                 else
-                                  Text(
-                                    _resendFeedback!,
-                                    style: AppTypography.ui(
-                                      fontSize: 13,
-                                      fontWeight: FontWeight.w600,
-                                      color: c.successText,
+                                  Semantics(
+                                    container: true,
+                                    liveRegion: true,
+                                    child: Text(
+                                      _resendFeedback!,
+                                      style: AppTypography.ui(
+                                        fontSize: 13,
+                                        fontWeight: FontWeight.w600,
+                                        color: c.successText,
+                                      ),
                                     ),
                                   ),
                               ],
@@ -372,15 +387,6 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
                                 const SizedBox(height: 16),
                               ],
 
-                              Text(
-                                s.firstNameLabel,
-                                style: AppTypography.ui(
-                                  fontSize: 12,
-                                  fontWeight: FontWeight.w700,
-                                  color: c.graphite,
-                                ),
-                              ),
-                              const SizedBox(height: 6),
                               TextField(
                                 controller: _firstNameController,
                                 textInputAction: TextInputAction.next,
@@ -396,6 +402,7 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
                                   color: c.ink,
                                 ),
                                 decoration: InputDecoration(
+                                  labelText: s.firstNameLabel,
                                   hintText: s.firstNameHint,
                                   prefixIcon: Icon(
                                     Icons.person_outline_rounded,
@@ -406,15 +413,6 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
                               ),
                               const SizedBox(height: 14),
 
-                              Text(
-                                s.lastNameLabel,
-                                style: AppTypography.ui(
-                                  fontSize: 12,
-                                  fontWeight: FontWeight.w700,
-                                  color: c.graphite,
-                                ),
-                              ),
-                              const SizedBox(height: 6),
                               TextField(
                                 controller: _lastNameController,
                                 textInputAction: TextInputAction.next,
@@ -430,6 +428,7 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
                                   color: c.ink,
                                 ),
                                 decoration: InputDecoration(
+                                  labelText: s.lastNameLabel,
                                   hintText: s.lastNameHint,
                                   prefixIcon: Icon(
                                     Icons.badge_outlined,
@@ -440,15 +439,6 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
                               ),
                               const SizedBox(height: 14),
 
-                        Text(
-                          s.registerEmailLabel,
-                          style: AppTypography.ui(
-                            fontSize: 12,
-                            fontWeight: FontWeight.w700,
-                            color: c.graphite,
-                          ),
-                        ),
-                        const SizedBox(height: 6),
                         TextField(
                           controller: _emailController,
                           keyboardType: TextInputType.emailAddress,
@@ -465,6 +455,7 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
                             color: c.ink,
                           ),
                           decoration: InputDecoration(
+                            labelText: s.registerEmailLabel,
                             hintText: s.emailHint,
                             prefixIcon: Icon(
                               Icons.mail_outline_rounded,
@@ -475,15 +466,6 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
                         ),
                         const SizedBox(height: 14),
 
-                        Text(
-                          s.registerPasswordLabel,
-                          style: AppTypography.ui(
-                            fontSize: 12,
-                            fontWeight: FontWeight.w700,
-                            color: c.graphite,
-                          ),
-                        ),
-                        const SizedBox(height: 6),
                         TextField(
                           controller: _passwordController,
                           obscureText: !_passwordVisible,
@@ -500,6 +482,7 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
                             color: c.ink,
                           ),
                           decoration: InputDecoration(
+                            labelText: s.registerPasswordLabel,
                             hintText: s.passwordMin6Hint,
                             prefixIcon: Icon(
                               Icons.lock_outline_rounded,
@@ -511,8 +494,8 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
                                   ? s.passwordHideTooltip
                                   : s.passwordShowTooltip,
                               constraints: const BoxConstraints(
-                                minWidth: 44,
-                                minHeight: 44,
+                                minWidth: 48,
+                                minHeight: 48,
                               ),
                               onPressed: () => setState(
                                 () => _passwordVisible = !_passwordVisible,
@@ -528,15 +511,6 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
                         ),
                         const SizedBox(height: 14),
 
-                        Text(
-                          s.confirmPasswordLabel,
-                          style: AppTypography.ui(
-                            fontSize: 12,
-                            fontWeight: FontWeight.w700,
-                            color: c.graphite,
-                          ),
-                        ),
-                        const SizedBox(height: 6),
                         TextField(
                           controller: _confirmPasswordController,
                           obscureText: !_confirmVisible,
@@ -556,7 +530,8 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
                             color: c.ink,
                           ),
                           decoration: InputDecoration(
-                            hintText: s.confirmPasswordHint,
+                            labelText: s.confirmPasswordLabel,
+                            hintText: s.isRu ? null : s.confirmPasswordHint,
                             prefixIcon: Icon(
                               Icons.lock_outline_rounded,
                               size: 18,
@@ -567,8 +542,8 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
                                   ? s.passwordHideTooltip
                                   : s.passwordShowTooltip,
                               constraints: const BoxConstraints(
-                                minWidth: 44,
-                                minHeight: 44,
+                                minWidth: 48,
+                                minHeight: 48,
                               ),
                               onPressed: () => setState(
                                 () => _confirmVisible = !_confirmVisible,
@@ -619,7 +594,8 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
                                 }
                               },
                               style: TextButton.styleFrom(
-                                minimumSize: const Size(44, 44),
+                                minimumSize: const Size(48, 48),
+                                tapTargetSize: MaterialTapTargetSize.padded,
                                 foregroundColor: c.brand,
                               ),
                               child: Text(

@@ -126,16 +126,30 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
         q.correctIndex >= 0 && q.correctIndex < q.options.length;
     final correctText = hasValidCorrectIdx ? q.options[q.correctIndex] : '';
 
-    return Container(
-      decoration: BoxDecoration(
-        color: c.paper,
-        borderRadius: const BorderRadius.vertical(top: Radius.circular(24)),
-      ),
-      padding: const EdgeInsets.fromLTRB(20, 16, 20, 24),
-      child: SafeArea(
-        top: false,
-        child: SingleChildScrollView(
-          child: Column(
+    final bottomInset = MediaQuery.viewInsetsOf(context).bottom;
+    final viewportHeight = MediaQuery.sizeOf(context).height;
+    final upperHeight = viewportHeight * 0.92;
+    final lowerHeight = upperHeight < 160.0 ? upperHeight : 160.0;
+    final maxSheetHeight = (viewportHeight - bottomInset).clamp(
+      lowerHeight,
+      upperHeight,
+    );
+
+    return Padding(
+      padding: EdgeInsets.only(bottom: bottomInset),
+      child: ConstrainedBox(
+        constraints: BoxConstraints(maxHeight: maxSheetHeight),
+        child: Container(
+          decoration: BoxDecoration(
+            color: c.paper,
+            borderRadius: const BorderRadius.vertical(top: Radius.circular(24)),
+          ),
+          padding: const EdgeInsets.fromLTRB(20, 16, 20, 24),
+          child: SafeArea(
+            top: false,
+            child: SingleChildScrollView(
+              keyboardDismissBehavior: ScrollViewKeyboardDismissBehavior.onDrag,
+              child: Column(
             mainAxisSize: MainAxisSize.min,
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
@@ -325,6 +339,7 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                       children: List.generate(
                         selectedTokens.length,
                         (i) => InputChip(
+                          materialTapTargetSize: MaterialTapTargetSize.padded,
                           label: Text(selectedTokens[i]),
                           onPressed: _isSubmitting
                               ? null
@@ -345,6 +360,7 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                       final token = bankTokens[bankIdx];
                       final isPicked = _selectedTokenIndices.contains(bankIdx);
                       return ActionChip(
+                        materialTapTargetSize: MaterialTapTargetSize.padded,
                         label: Text(token),
                         onPressed: (_isSubmitting || isPicked)
                             ? null
@@ -376,6 +392,10 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                       if (_matchedPairs.isNotEmpty) ...[
                         const SizedBox(width: 8),
                         TextButton(
+                          style: TextButton.styleFrom(
+                            minimumSize: const Size(48, 48),
+                            tapTargetSize: MaterialTapTargetSize.padded,
+                          ),
                           onPressed: _isSubmitting
                               ? null
                               : () => setState(() {
@@ -395,77 +415,96 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                     final matchedRight = _matchedPairs[pair.id];
                     return Padding(
                       padding: const EdgeInsets.only(bottom: 8),
-                      child: InkWell(
-                        onTap: _isSubmitting
-                            ? null
-                            : () => setState(() {
-                                  _activeMatchLeftId = pair.id;
-                                  _result = null;
-                                  _error = null;
-                                }),
-                        borderRadius: BorderRadius.circular(12),
-                        child: Container(
-                          width: double.infinity,
-                          padding: const EdgeInsets.symmetric(
-                            horizontal: 12,
-                            vertical: 10,
-                          ),
-                          decoration: BoxDecoration(
-                            color: isActive
-                                ? Color.alphaBlend(c.brandSoft, c.paper)
-                                : matchedRight != null
-                                    ? Color.alphaBlend(c.successSoft, c.paper)
-                                    : c.subtle,
-                            borderRadius: BorderRadius.circular(12),
-                            border: Border.all(
-                              color: isActive
-                                  ? c.brand
-                                  : matchedRight != null
-                                      ? c.success
-                                      : c.hairline,
-                              width: isActive ? 1.8 : 1.0,
+                      child: Semantics(
+                        button: true,
+                        selected: isActive,
+                        child: InkWell(
+                          onTap: _isSubmitting
+                              ? null
+                              : () => setState(() {
+                                    _activeMatchLeftId = pair.id;
+                                    _result = null;
+                                    _error = null;
+                                  }),
+                          borderRadius: BorderRadius.circular(12),
+                          child: Container(
+                            width: double.infinity,
+                            constraints: const BoxConstraints(minHeight: 48),
+                            padding: const EdgeInsets.symmetric(
+                              horizontal: 12,
+                              vertical: 10,
                             ),
-                          ),
-                          child: Row(
-                            children: [
-                              Expanded(
-                                child: Text(
-                                  pair.left,
-                                  style: AppTypography.ui(
-                                    fontSize: 13.5,
-                                    fontWeight: FontWeight.w700,
-                                    color: c.ink,
-                                  ),
-                                ),
+                            decoration: BoxDecoration(
+                              color: isActive
+                                  ? Color.alphaBlend(c.brandSoft, c.paper)
+                                  : matchedRight != null
+                                      ? Color.alphaBlend(c.successSoft, c.paper)
+                                      : c.subtle,
+                              borderRadius: BorderRadius.circular(12),
+                              border: Border.all(
+                                color: isActive
+                                    ? c.brand
+                                    : matchedRight != null
+                                        ? c.success
+                                        : c.hairline,
+                                width: isActive ? 1.8 : 1.0,
                               ),
-                              if (matchedRight != null) ...[
+                            ),
+                            child: Row(
+                              children: [
                                 Icon(
-                                  Icons.arrow_forward_rounded,
-                                  size: 16,
-                                  color: c.successText,
+                                  matchedRight != null
+                                      ? Icons.check_circle_rounded
+                                      : isActive
+                                      ? Icons.radio_button_checked_rounded
+                                      : Icons.radio_button_unchecked_rounded,
+                                  size: 18,
+                                  color: matchedRight != null
+                                      ? c.successText
+                                      : isActive
+                                      ? c.brand
+                                      : c.slatefine,
                                 ),
-                                const SizedBox(width: 6),
-                                Flexible(
+                                const SizedBox(width: 8),
+                                Expanded(
                                   child: Text(
-                                    q.matchPairs
-                                        .firstWhere(
-                                          (p) => p.right == matchedRight,
-                                          orElse: () => WordMatchPair(
-                                            id: '',
-                                            left: '',
-                                            right: matchedRight,
-                                          ),
-                                        )
-                                        .localizedRight(lang),
+                                    pair.left,
                                     style: AppTypography.ui(
-                                      fontSize: 13,
-                                      fontWeight: FontWeight.w800,
-                                      color: c.successText,
+                                      fontSize: 13.5,
+                                      fontWeight: FontWeight.w700,
+                                      color: c.ink,
                                     ),
                                   ),
                                 ),
+                                if (matchedRight != null) ...[
+                                  Icon(
+                                    Icons.arrow_forward_rounded,
+                                    size: 16,
+                                    color: c.successText,
+                                  ),
+                                  const SizedBox(width: 6),
+                                  Flexible(
+                                    child: Text(
+                                      q.matchPairs
+                                          .firstWhere(
+                                            (p) => p.right == matchedRight,
+                                            orElse: () => WordMatchPair(
+                                              id: '',
+                                              left: '',
+                                              right: matchedRight,
+                                            ),
+                                          )
+                                          .localizedRight(lang),
+                                      style: AppTypography.ui(
+                                        fontSize: 13,
+                                        fontWeight: FontWeight.w800,
+                                        color: c.successText,
+                                      ),
+                                    ),
+                                  ),
+                                ],
                               ],
-                            ],
+                            ),
                           ),
                         ),
                       ),
@@ -485,42 +524,54 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                           final rightText = pair.right;
                           final displayRight = pair.localizedRight(lang);
                           final used = _matchedPairs.values.contains(rightText);
-                          return ActionChip(
-                            label: Text(
-                              displayRight,
-                              style: AppTypography.ui(
-                                fontSize: 13,
-                                fontWeight: FontWeight.w700,
-                                color: c.ink,
+                          return Semantics(
+                            selected: used,
+                            child: ActionChip(
+                              materialTapTargetSize:
+                                  MaterialTapTargetSize.padded,
+                              avatar: used
+                                  ? Icon(
+                                      Icons.check_circle_rounded,
+                                      size: 16,
+                                      color: c.brand,
+                                    )
+                                  : null,
+                              label: Text(
+                                displayRight,
+                                style: AppTypography.ui(
+                                  fontSize: 13,
+                                  fontWeight: FontWeight.w700,
+                                  color: c.ink,
+                                ),
                               ),
-                            ),
-                            backgroundColor: used
-                                ? Color.alphaBlend(c.brandSoft, c.paper)
-                                : c.paper,
-                            onPressed: _isSubmitting
-                                ? null
-                                : () => setState(() {
-                                      var targetLeftId = _activeMatchLeftId;
-                                      if (targetLeftId == null) {
-                                        for (final pair in q.matchPairs) {
-                                          if (!_matchedPairs.containsKey(
-                                            pair.id,
-                                          )) {
-                                            targetLeftId = pair.id;
-                                            break;
+                              backgroundColor: used
+                                  ? Color.alphaBlend(c.brandSoft, c.paper)
+                                  : c.paper,
+                              onPressed: _isSubmitting
+                                  ? null
+                                  : () => setState(() {
+                                        var targetLeftId = _activeMatchLeftId;
+                                        if (targetLeftId == null) {
+                                          for (final pair in q.matchPairs) {
+                                            if (!_matchedPairs.containsKey(
+                                              pair.id,
+                                            )) {
+                                              targetLeftId = pair.id;
+                                              break;
+                                            }
                                           }
+                                          targetLeftId ??= q.matchPairs.isNotEmpty
+                                              ? q.matchPairs.first.id
+                                              : null;
                                         }
-                                        targetLeftId ??= q.matchPairs.isNotEmpty
-                                            ? q.matchPairs.first.id
-                                            : null;
-                                      }
-                                      if (targetLeftId != null) {
-                                        _matchedPairs[targetLeftId] = rightText;
-                                        _activeMatchLeftId = null;
-                                        _result = null;
-                                        _error = null;
-                                      }
-                                    }),
+                                        if (targetLeftId != null) {
+                                          _matchedPairs[targetLeftId] = rightText;
+                                          _activeMatchLeftId = null;
+                                          _result = null;
+                                          _error = null;
+                                        }
+                                      }),
+                            ),
                           );
                         })
                         .toList(),
@@ -536,6 +587,7 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                       _error = null;
                     }),
                     decoration: InputDecoration(
+                      labelText: isRu ? 'Ваш ответ' : 'Javobingiz',
                       hintText: q.courseId == 'course_eng_01'
                           ? (isRu
                                 ? 'Напишите ваш ответ на английском...'
@@ -646,6 +698,7 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                       _error = null;
                     }),
                     decoration: InputDecoration(
+                      labelText: isRu ? 'Ваш ответ' : 'Javobingiz',
                       hintText: isRu ? 'Введите ответ...' : 'Javobni yozing...',
                       border: OutlineInputBorder(
                         borderRadius: BorderRadius.circular(12),
@@ -832,33 +885,59 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                       final effectiveExplanation = serverExplanation.isNotEmpty
                           ? serverExplanation
                           : localWrongHint;
-                      return Container(
-                        width: double.infinity,
-                        padding: const EdgeInsets.all(12),
-                        decoration: BoxDecoration(
-                          color: c.errorSoft,
-                          borderRadius: BorderRadius.circular(12),
-                          border: Border.all(
-                            color: c.error.withValues(alpha: 0.35),
+                      return Semantics(
+                        container: true,
+                        liveRegion: true,
+                        child: Container(
+                          width: double.infinity,
+                          padding: const EdgeInsets.all(12),
+                          decoration: BoxDecoration(
+                            color: c.errorSoft,
+                            borderRadius: BorderRadius.circular(12),
+                            border: Border.all(
+                              color: c.error.withValues(alpha: 0.35),
+                            ),
                           ),
-                        ),
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            if (q.usesOptionSelection) ...[
-                              if (displaySelectedChoiceText.isNotEmpty)
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              if (q.usesOptionSelection) ...[
+                                if (displaySelectedChoiceText.isNotEmpty)
+                                  Text(
+                                    s.youSelected(displaySelectedChoiceText),
+                                    style: AppTypography.ui(
+                                      fontSize: 12.5,
+                                      fontWeight: FontWeight.w700,
+                                      color: c.errorText,
+                                    ),
+                                  ),
+                                if (displayCorrectText.isNotEmpty) ...[
+                                  const SizedBox(height: 3),
+                                  Text(
+                                    s.correctAnswerIs(displayCorrectText),
+                                    style: AppTypography.ui(
+                                      fontSize: 12.5,
+                                      fontWeight: FontWeight.w800,
+                                      color: c.successText,
+                                    ),
+                                  ),
+                                ],
+                              ] else if (isOrder &&
+                                  orderCorrectText.isNotEmpty) ...[
                                 Text(
-                                  s.youSelected(displaySelectedChoiceText),
+                                  isRu
+                                      ? 'Правильный порядок: $orderCorrectText'
+                                      : 'To‘g‘ri tartib: $orderCorrectText',
                                   style: AppTypography.ui(
                                     fontSize: 12.5,
-                                    fontWeight: FontWeight.w700,
-                                    color: c.errorText,
+                                    fontWeight: FontWeight.w800,
+                                    color: c.successText,
                                   ),
                                 ),
-                              if (displayCorrectText.isNotEmpty) ...[
-                                const SizedBox(height: 3),
+                              ] else if ((isText || isWordMatch) &&
+                                  serverCorrect.isNotEmpty) ...[
                                 Text(
-                                  s.correctAnswerIs(displayCorrectText),
+                                  s.correctAnswerIs(serverCorrect),
                                   style: AppTypography.ui(
                                     fontSize: 12.5,
                                     fontWeight: FontWeight.w800,
@@ -866,41 +945,19 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                                   ),
                                 ),
                               ],
-                            ] else if (isOrder &&
-                                orderCorrectText.isNotEmpty) ...[
-                              Text(
-                                isRu
-                                    ? 'Правильный порядок: $orderCorrectText'
-                                    : 'To‘g‘ri tartib: $orderCorrectText',
-                                style: AppTypography.ui(
-                                  fontSize: 12.5,
-                                  fontWeight: FontWeight.w800,
-                                  color: c.successText,
+                              if (effectiveExplanation.isNotEmpty) ...[
+                                const SizedBox(height: 6),
+                                LearningTextWidget(
+                                  text: effectiveExplanation,
+                                  style: AppTypography.ui(
+                                    fontSize: 12.5,
+                                    height: 1.4,
+                                    color: c.graphite,
+                                  ),
                                 ),
-                              ),
-                            ] else if ((isText || isWordMatch) &&
-                                serverCorrect.isNotEmpty) ...[
-                              Text(
-                                s.correctAnswerIs(serverCorrect),
-                                style: AppTypography.ui(
-                                  fontSize: 12.5,
-                                  fontWeight: FontWeight.w800,
-                                  color: c.successText,
-                                ),
-                              ),
+                              ],
                             ],
-                            if (effectiveExplanation.isNotEmpty) ...[
-                              const SizedBox(height: 6),
-                              LearningTextWidget(
-                                text: effectiveExplanation,
-                                style: AppTypography.ui(
-                                  fontSize: 12.5,
-                                  height: 1.4,
-                                  color: c.graphite,
-                                ),
-                              ),
-                            ],
-                          ],
+                          ),
                         ),
                       );
                     },
@@ -971,6 +1028,7 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                 if (_error != null) ...[
                   const SizedBox(height: 10),
                   Semantics(
+                    container: true,
                     liveRegion: true,
                     child: Text(
                       _error!,
@@ -984,223 +1042,233 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                 ],
               ] else ...[
                 // SUCCESS CELEBRATION VIEW
-                TweenAnimationBuilder<double>(
-                  duration: disableAnimations
-                      ? Duration.zero
-                      : const Duration(milliseconds: 450),
-                  curve: Curves.easeOutBack,
-                  tween: Tween(
-                    begin: disableAnimations ? 1.0 : 0.75,
-                    end: 1.0,
-                  ),
-                  builder: (context, scale, child) =>
-                      Transform.scale(scale: scale, child: child),
-                  child: Center(
-                    child: Container(
-                      width: 60,
-                      height: 60,
-                      decoration: BoxDecoration(
-                        color: c.successSoft,
-                        shape: BoxShape.circle,
-                        border: Border.all(color: c.success, width: 2),
-                      ),
-                      child: Icon(
-                        Icons.celebration_rounded,
-                        color: c.successText,
-                        size: 30,
-                      ),
-                    ),
-                  ),
-                ),
-                const SizedBox(height: 14),
-                Center(
-                  child: Text(
-                    s.greatResultTitle,
-                    textAlign: TextAlign.center,
-                    style: AppTypography.ui(
-                      fontSize: 20,
-                      fontWeight: FontWeight.w800,
-                      color: c.ink,
-                    ),
-                  ),
-                ),
-                const SizedBox(height: 4),
-                Center(
-                  child: Text(
-                    s.reinforcementSuccessBody,
-                    style: AppTypography.ui(
-                      fontSize: 13,
-                      color: c.slatefine,
-                    ),
-                    textAlign: TextAlign.center,
-                  ),
-                ),
-                const SizedBox(height: 18),
-
-                // Score Boost Card
-                AppCard(
-                  backgroundColor: c.subtle,
-                  padding: const EdgeInsets.all(18),
+                Semantics(
+                  container: true,
+                  liveRegion: true,
                   child: Column(
+                    mainAxisSize: MainAxisSize.min,
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
-                      Wrap(
-                        alignment: WrapAlignment.center,
-                        crossAxisAlignment: WrapCrossAlignment.center,
-                        spacing: 18,
-                        runSpacing: 10,
-                        children: [
-                          Column(
-                            mainAxisSize: MainAxisSize.min,
-                            children: [
-                              Text(
-                                isRu ? 'Прежний балл' : s.oldScoreLabel,
-                                style: AppTypography.ui(
-                                  fontSize: 11.5,
-                                  color: c.slatefine,
-                                ),
-                              ),
-                              Text(
-                                '${_result!.oldScore}%',
-                                style: AppTypography.mono(
-                                  fontSize: 22,
-                                  fontWeight: FontWeight.w800,
-                                  color: c.errorText,
-                                ),
-                              ),
-                            ],
+                      TweenAnimationBuilder<double>(
+                        duration: disableAnimations
+                            ? Duration.zero
+                            : const Duration(milliseconds: 450),
+                        curve: Curves.easeOutBack,
+                        tween: Tween(
+                          begin: disableAnimations ? 1.0 : 0.75,
+                          end: 1.0,
+                        ),
+                        builder: (context, scale, child) =>
+                            Transform.scale(scale: scale, child: child),
+                        child: Center(
+                          child: Container(
+                            width: 60,
+                            height: 60,
+                            decoration: BoxDecoration(
+                              color: c.successSoft,
+                              shape: BoxShape.circle,
+                              border: Border.all(color: c.success, width: 2),
+                            ),
+                            child: Icon(
+                              Icons.celebration_rounded,
+                              color: c.successText,
+                              size: 30,
+                            ),
                           ),
-                          Icon(
-                            Icons.arrow_forward_rounded,
-                            color: c.path,
-                            size: 24,
-                          ),
-                          Column(
-                            mainAxisSize: MainAxisSize.min,
-                            children: [
-                              Text(
-                                isRu ? 'Новый балл' : s.newScoreLabel,
-                                style: AppTypography.ui(
-                                  fontSize: 11.5,
-                                  color: c.slatefine,
-                                ),
-                              ),
-                              Text(
-                                '${_result!.newScore}%',
-                                style: AppTypography.mono(
-                                  fontSize: 24,
-                                  fontWeight: FontWeight.w800,
-                                  color: c.successText,
-                                ),
-                              ),
-                            ],
-                          ),
-                        ],
+                        ),
                       ),
-                      const SizedBox(height: 12),
-                      Container(
-                        padding: const EdgeInsets.symmetric(
-                          horizontal: 10,
-                          vertical: 5,
-                        ),
-                        decoration: BoxDecoration(
-                          color: c.warningSoft,
-                          borderRadius: BorderRadius.circular(8),
-                          border: Border.all(
-                            color: c.warning.withValues(alpha: 0.35),
+                      const SizedBox(height: 14),
+                      Center(
+                        child: Text(
+                          s.greatResultTitle,
+                          textAlign: TextAlign.center,
+                          style: AppTypography.ui(
+                            fontSize: 20,
+                            fontWeight: FontWeight.w800,
+                            color: c.ink,
                           ),
                         ),
+                      ),
+                      const SizedBox(height: 4),
+                      Center(
+                        child: Text(
+                          s.reinforcementSuccessBody,
+                          style: AppTypography.ui(
+                            fontSize: 13,
+                            color: c.slatefine,
+                          ),
+                          textAlign: TextAlign.center,
+                        ),
+                      ),
+                      const SizedBox(height: 18),
+
+                      // Score Boost Card
+                      AppCard(
+                        backgroundColor: c.subtle,
+                        padding: const EdgeInsets.all(18),
+                        child: Column(
+                          children: [
+                            Wrap(
+                              alignment: WrapAlignment.center,
+                              crossAxisAlignment: WrapCrossAlignment.center,
+                              spacing: 18,
+                              runSpacing: 10,
+                              children: [
+                                Column(
+                                  mainAxisSize: MainAxisSize.min,
+                                  children: [
+                                    Text(
+                                      isRu ? 'Прежний балл' : s.oldScoreLabel,
+                                      style: AppTypography.ui(
+                                        fontSize: 11.5,
+                                        color: c.slatefine,
+                                      ),
+                                    ),
+                                    Text(
+                                      '${_result!.oldScore}%',
+                                      style: AppTypography.mono(
+                                        fontSize: 22,
+                                        fontWeight: FontWeight.w800,
+                                        color: c.errorText,
+                                      ),
+                                    ),
+                                  ],
+                                ),
+                                Icon(
+                                  Icons.arrow_forward_rounded,
+                                  color: c.path,
+                                  size: 24,
+                                ),
+                                Column(
+                                  mainAxisSize: MainAxisSize.min,
+                                  children: [
+                                    Text(
+                                      isRu ? 'Новый балл' : s.newScoreLabel,
+                                      style: AppTypography.ui(
+                                        fontSize: 11.5,
+                                        color: c.slatefine,
+                                      ),
+                                    ),
+                                    Text(
+                                      '${_result!.newScore}%',
+                                      style: AppTypography.mono(
+                                        fontSize: 24,
+                                        fontWeight: FontWeight.w800,
+                                        color: c.successText,
+                                      ),
+                                    ),
+                                  ],
+                                ),
+                              ],
+                            ),
+                            const SizedBox(height: 12),
+                            Container(
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: 10,
+                                vertical: 5,
+                              ),
+                              decoration: BoxDecoration(
+                                color: c.warningSoft,
+                                borderRadius: BorderRadius.circular(8),
+                                border: Border.all(
+                                  color: c.warning.withValues(alpha: 0.35),
+                                ),
+                              ),
+                              child: Row(
+                                mainAxisSize: MainAxisSize.min,
+                                children: [
+                                  Icon(
+                                    Icons.bolt_rounded,
+                                    size: 16,
+                                    color: c.warningText,
+                                  ),
+                                  const SizedBox(width: 4),
+                                  Flexible(
+                                    child: Text(
+                                      s.xpAddedBadge(_result!.xpAwarded),
+                                      style: AppTypography.mono(
+                                        fontSize: 12,
+                                        fontWeight: FontWeight.w700,
+                                        color: c.warningText,
+                                      ),
+                                    ),
+                                  ),
+                                ],
+                              ),
+                            ),
+                          ],
+                        ),
+                      ),
+                      const SizedBox(height: 14),
+
+                      AppCard(
+                        backgroundColor: c.brandSoft,
+                        borderColor: c.brand.withValues(alpha: 0.3),
+                        padding: const EdgeInsets.all(12),
                         child: Row(
-                          mainAxisSize: MainAxisSize.min,
                           children: [
                             Icon(
-                              Icons.bolt_rounded,
-                              size: 16,
-                              color: c.warningText,
+                              Icons.lock_open_rounded,
+                              color: c.isDark ? c.brandStrong : c.brand,
+                              size: 20,
                             ),
-                            const SizedBox(width: 4),
-                            Flexible(
+                            const SizedBox(width: 10),
+                            Expanded(
                               child: Text(
-                                s.xpAddedBadge(_result!.xpAwarded),
-                                style: AppTypography.mono(
-                                  fontSize: 12,
+                                s.nextTopicUnlockedMsg,
+                                style: AppTypography.ui(
+                                  fontSize: 12.5,
                                   fontWeight: FontWeight.w700,
-                                  color: c.warningText,
+                                  color: c.isDark ? c.brandStrong : c.brand,
                                 ),
                               ),
                             ),
                           ],
                         ),
                       ),
-                    ],
-                  ),
-                ),
-                const SizedBox(height: 14),
+                      const SizedBox(height: 18),
 
-                AppCard(
-                  backgroundColor: c.brandSoft,
-                  borderColor: c.brand.withValues(alpha: 0.3),
-                  padding: const EdgeInsets.all(12),
-                  child: Row(
-                    children: [
-                      Icon(
-                        Icons.lock_open_rounded,
-                        color: c.isDark ? c.brandStrong : c.brand,
-                        size: 20,
-                      ),
-                      const SizedBox(width: 10),
-                      Expanded(
-                        child: Text(
-                          s.nextTopicUnlockedMsg,
-                          style: AppTypography.ui(
-                            fontSize: 12.5,
-                            fontWeight: FontWeight.w700,
-                            color: c.isDark ? c.brandStrong : c.brand,
+                      if (isSelfAssessed &&
+                          q.sampleResponse != null &&
+                          q.sampleResponse!.trim().isNotEmpty) ...[
+                        Container(
+                          width: double.infinity,
+                          padding: const EdgeInsets.all(12),
+                          decoration: BoxDecoration(
+                            color: c.successSoft,
+                            borderRadius: BorderRadius.circular(12),
+                            border: Border.all(
+                              color: c.success.withValues(alpha: 0.4),
+                            ),
+                          ),
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Text(
+                                isRu ? 'Пример ответа:' : 'Namuna javob:',
+                                style: AppTypography.ui(
+                                  fontSize: 11.5,
+                                  fontWeight: FontWeight.w800,
+                                  color: c.successText,
+                                ),
+                              ),
+                              const SizedBox(height: 4),
+                              Text(
+                                q.sampleResponse!,
+                                style: AppTypography.ui(
+                                  fontSize: 13,
+                                  fontWeight: FontWeight.w600,
+                                  color: c.ink,
+                                ),
+                              ),
+                            ],
                           ),
                         ),
-                      ),
-                    ],
-                  ),
-                ),
-                const SizedBox(height: 18),
-
-                if (isSelfAssessed &&
-                    q.sampleResponse != null &&
-                    q.sampleResponse!.trim().isNotEmpty) ...[
-                  Container(
-                    width: double.infinity,
-                    padding: const EdgeInsets.all(12),
-                    decoration: BoxDecoration(
-                      color: c.successSoft,
-                      borderRadius: BorderRadius.circular(12),
-                      border: Border.all(
-                        color: c.success.withValues(alpha: 0.4),
-                      ),
-                    ),
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Text(
-                          isRu ? 'Пример ответа:' : 'Namuna javob:',
-                          style: AppTypography.ui(
-                            fontSize: 11.5,
-                            fontWeight: FontWeight.w800,
-                            color: c.successText,
-                          ),
-                        ),
-                        const SizedBox(height: 4),
-                        Text(
-                          q.sampleResponse!,
-                          style: AppTypography.ui(
-                            fontSize: 13,
-                            fontWeight: FontWeight.w600,
-                            color: c.ink,
-                          ),
-                        ),
+                        const SizedBox(height: 14),
                       ],
-                    ),
+                    ],
                   ),
-                  const SizedBox(height: 14),
-                ],
+                ),
 
                 AppButton(
                   text:
@@ -1219,6 +1287,8 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
             ],
           ),
         ),
+      ),
+      ),
       ),
     );
   }

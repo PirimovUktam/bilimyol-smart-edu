@@ -12,6 +12,7 @@ class AppCard extends StatelessWidget {
   final List<BoxShadow>? boxShadow;
   final bool? semanticSelected;
   final String? semanticLabel;
+  final bool? semanticInMutuallyExclusiveGroup;
 
   const AppCard({
     super.key,
@@ -25,6 +26,7 @@ class AppCard extends StatelessWidget {
     this.boxShadow,
     this.semanticSelected,
     this.semanticLabel,
+    this.semanticInMutuallyExclusiveGroup,
   });
 
   @override
@@ -48,6 +50,7 @@ class AppCard extends StatelessWidget {
         container: true,
         button: true,
         selected: semanticSelected,
+        inMutuallyExclusiveGroup: semanticInMutuallyExclusiveGroup,
         label: semanticLabel,
         child: AnimatedContainer(
           duration: disableAnimations

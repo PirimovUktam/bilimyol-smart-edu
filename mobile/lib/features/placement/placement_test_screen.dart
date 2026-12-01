@@ -427,8 +427,8 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                           const SizedBox(height: 8),
                           Text(
                             isRu
-                                ? 'Уровни B2–C2 появятся на следующем этапе (DEFERRED). Сейчас доступен маршрут A1–B1.'
-                                : 'B2–C2 darajalari keyingi bosqichda (DEFERRED) qo‘shiladi. Hozircha A1–B1 yo‘nalishida boshlashingiz mumkin.',
+                                ? 'Уровни B2–C2 появятся на следующем этапе. Сейчас доступен маршрут A1–B1.'
+                                : 'B2–C2 darajalari keyingi bosqichda qo‘shiladi. Hozircha A1–B1 yo‘nalishida boshlashingiz mumkin.',
                             style: AppTypography.ui(
                               fontSize: 12.5,
                               color: c.graphite,
@@ -806,7 +806,8 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
         ? TextButton.icon(
             onPressed: disableInteraction ? null : _runQuickDemo,
             style: TextButton.styleFrom(
-              minimumSize: const Size(44, 44),
+              minimumSize: const Size(48, 48),
+              tapTargetSize: MaterialTapTargetSize.padded,
               padding: const EdgeInsets.symmetric(horizontal: 10),
             ),
             icon: const Icon(Icons.bolt_rounded, size: 16),
@@ -915,6 +916,7 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                       : Padding(
                           padding: const EdgeInsets.only(bottom: 12),
                           child: Semantics(
+                            container: true,
                             liveRegion: true,
                             child: Container(
                               width: double.infinity,
@@ -1178,26 +1180,27 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                       ? null
                       : Padding(
                           padding: const EdgeInsets.only(top: 10),
-                          child: Semantics(
-                            liveRegion: true,
-                            child: Container(
-                              width: double.infinity,
-                              padding: const EdgeInsets.symmetric(
-                                horizontal: 14,
-                                vertical: 10,
+                          child: Container(
+                            width: double.infinity,
+                            padding: const EdgeInsets.symmetric(
+                              horizontal: 14,
+                              vertical: 10,
+                            ),
+                            decoration: BoxDecoration(
+                              color: c.errorSoft,
+                              borderRadius: BorderRadius.circular(12),
+                              border: Border.all(
+                                color: c.error.withValues(alpha: 0.45),
                               ),
-                              decoration: BoxDecoration(
-                                color: c.errorSoft,
-                                borderRadius: BorderRadius.circular(12),
-                                border: Border.all(
-                                  color: c.error.withValues(alpha: 0.45),
-                                ),
-                              ),
-                              child: Column(
-                                crossAxisAlignment: CrossAxisAlignment.start,
-                                mainAxisSize: MainAxisSize.min,
-                                children: [
-                                  Row(
+                            ),
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              mainAxisSize: MainAxisSize.min,
+                              children: [
+                                Semantics(
+                                  container: true,
+                                  liveRegion: true,
+                                  child: Row(
                                     crossAxisAlignment:
                                         CrossAxisAlignment.start,
                                     children: [
@@ -1219,36 +1222,38 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                                       ),
                                     ],
                                   ),
-                                  const SizedBox(height: 4),
-                                  Align(
-                                    alignment: AlignmentDirectional.centerStart,
-                                    child: TextButton(
-                                      onPressed: disableInteraction
-                                          ? null
-                                          : () => _load(
-                                              activeCourse?.id ??
-                                                  placementState.courseId,
-                                            ),
-                                      style: TextButton.styleFrom(
-                                        minimumSize: const Size(44, 44),
-                                        padding: const EdgeInsets.symmetric(
-                                          horizontal: 10,
-                                          vertical: 8,
-                                        ),
-                                        foregroundColor: c.errorText,
+                                ),
+                                const SizedBox(height: 4),
+                                Align(
+                                  alignment: AlignmentDirectional.centerStart,
+                                  child: TextButton(
+                                    onPressed: disableInteraction
+                                        ? null
+                                        : () => _load(
+                                            activeCourse?.id ??
+                                                placementState.courseId,
+                                          ),
+                                    style: TextButton.styleFrom(
+                                      minimumSize: const Size(48, 48),
+                                      tapTargetSize:
+                                          MaterialTapTargetSize.padded,
+                                      padding: const EdgeInsets.symmetric(
+                                        horizontal: 10,
+                                        vertical: 8,
                                       ),
-                                      child: Text(
-                                        s.reloadSession,
-                                        style: AppTypography.ui(
-                                          fontSize: 12.5,
-                                          fontWeight: FontWeight.w800,
-                                          color: c.errorText,
-                                        ),
+                                      foregroundColor: c.errorText,
+                                    ),
+                                    child: Text(
+                                      s.reloadSession,
+                                      style: AppTypography.ui(
+                                        fontSize: 12.5,
+                                        fontWeight: FontWeight.w800,
+                                        color: c.errorText,
                                       ),
                                     ),
                                   ),
-                                ],
-                              ),
+                                ),
+                              ],
                             ),
                           ),
                         );
@@ -1263,13 +1268,17 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                           placementState.sessionId == null && elapsedMs < 800
                           ? (800 - elapsedMs).clamp(0, 800)
                           : 0;
-                      final beginProgress = remainingMs == 0
+                      final disableAnimations =
+                          MediaQuery.maybeDisableAnimationsOf(context) ?? false;
+                      final beginProgress = remainingMs == 0 || disableAnimations
                           ? 1.0
                           : (1.0 - remainingMs / 800.0).clamp(0.0, 1.0);
                       return TweenAnimationBuilder<double>(
                         key: ValueKey(lastSubmit?.microsecondsSinceEpoch ?? 0),
                         tween: Tween<double>(begin: beginProgress, end: 1.0),
-                        duration: Duration(milliseconds: remainingMs),
+                        duration: disableAnimations
+                            ? Duration.zero
+                            : Duration(milliseconds: remainingMs),
                         builder: (context, cooldownProgress, _) {
                           final inCooldown = cooldownProgress < 1.0;
                           return Column(
@@ -1299,7 +1308,6 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                                 rightIcon: const Icon(
                                   Icons.arrow_forward_rounded,
                                   size: 18,
-                                  color: Colors.white,
                                 ),
                                 onPressed:
                                     _selectedOption == null ||

@@ -25,11 +25,16 @@ class _AudioSimWaveWidgetState extends State<AudioSimWaveWidget> {
   double _progress = 0.0;
   Timer? _timer;
 
-  void _togglePlay() {
-    setState(() => _isPlaying = !_isPlaying);
+  void _togglePlay(bool disableAnimations) {
+    setState(() {
+      _isPlaying = !_isPlaying;
+      if (disableAnimations) {
+        _progress = _isPlaying ? 1.0 : 0.0;
+      }
+    });
 
-    if (_isPlaying) {
-      _timer?.cancel();
+    _timer?.cancel();
+    if (_isPlaying && !disableAnimations) {
       _timer = Timer.periodic(const Duration(milliseconds: 100), (t) {
         if (!mounted) {
           t.cancel();
@@ -44,8 +49,6 @@ class _AudioSimWaveWidgetState extends State<AudioSimWaveWidget> {
           }
         });
       });
-    } else {
-      _timer?.cancel();
     }
   }
 
@@ -111,13 +114,15 @@ class _AudioSimWaveWidgetState extends State<AudioSimWaveWidget> {
                 ),
               ),
               IconButton.filled(
-                tooltip: s.audioPlayerLabel,
-                constraints: const BoxConstraints(minWidth: 44, minHeight: 44),
+                tooltip: _isPlaying
+                    ? (s.isRu ? 'Пауза' : 'To‘xtatish')
+                    : (s.isRu ? 'Воспроизвести' : 'Tinglash'),
+                constraints: const BoxConstraints(minWidth: 48, minHeight: 48),
                 style: IconButton.styleFrom(
                   backgroundColor: c.path,
                   foregroundColor: c.isDark ? c.canvas : Colors.white,
                 ),
-                onPressed: _togglePlay,
+                onPressed: () => _togglePlay(disableAnimations),
                 icon: Icon(
                   _isPlaying ? Icons.pause_rounded : Icons.play_arrow_rounded,
                   color: c.isDark ? c.canvas : Colors.white,

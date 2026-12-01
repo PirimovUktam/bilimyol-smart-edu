@@ -379,7 +379,7 @@ export function AppRouter() {
     if (isWorkspace && learnerId && view !== 'admin' && view !== 'profile' && setupError) {
       return (
         <div className="learning-page">
-          <SectionState kind="error" title={t('shell.workspaceFailed')}
+          <SectionState kind="error" headingLevel="h1" title={t('shell.workspaceFailed')}
             description={t('shell.workspaceRetry')}
             onRetry={() => setSetupRetry((attempt) => attempt + 1)} />
         </div>
@@ -461,7 +461,7 @@ export function AppRouter() {
       case 'lesson':
         return lessonId ? <LazyInteractiveLessonView key={lessonId} lessonId={lessonId}
           onFinish={openRoadmap} onBackToRoadmap={openRoadmap} />
-          : <div className="learning-page"><SectionState title={t('shell.lessonMissing')}
+          : <div className="learning-page"><SectionState headingLevel="h1" title={t('shell.lessonMissing')}
             description={t('shell.chooseLesson')} />
             <Button className="mt-4" onClick={openRoadmap}>{t('lesson.backPath')}</Button></div>;
       case 'dashboard':
@@ -479,7 +479,7 @@ export function AppRouter() {
       case 'admin':
         return isAdmin ? <LazyAdminDashboardView /> : (
           <div className="learning-page">
-            <SectionState kind="error" title={t('shell.restricted')} description={t('shell.adminOnly')} />
+            <SectionState kind="error" headingLevel="h1" title={t('shell.restricted')} description={t('shell.adminOnly')} />
             <Button className="mt-4" onClick={() => navigate('dashboard')}>{t('shell.backHome')}</Button>
           </div>
         );

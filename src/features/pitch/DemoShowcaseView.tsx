@@ -25,6 +25,7 @@ import {
 import { Button } from '@/presentation/components/Button';
 import { BilimYolLogo } from '@/presentation/components/BilimYolLogo';
 import { YolchiAIMascot } from '@/presentation/components/YolchiAIMascot';
+import { useTranslation } from '@/core/locales/useTranslation';
 
 interface DemoShowcaseViewProps {
   onNavigateCourses: () => void;
@@ -149,10 +150,20 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
   const [videoError, setVideoError] = useState<string | null>(null);
 
   // Simulation state
+  const { language } = useTranslation();
   const [isPlaying, setIsPlaying] = useState(true);
   const [currentSeconds, setCurrentSeconds] = useState(25);
   const [isMuted, setIsMuted] = useState(false);
   const [activeChapterIndex, setActiveChapterIndex] = useState(0);
+
+  const seekSimulation = (nextSeconds: number) => {
+    const clamped = Math.max(0, Math.min(TOTAL_DURATION_SECONDS, Math.floor(nextSeconds)));
+    setCurrentSeconds(clamped);
+    const foundIndex = DEMO_CHAPTERS.findLastIndex((c) => clamped >= c.secondsStart);
+    if (foundIndex !== -1) {
+      setActiveChapterIndex(foundIndex);
+    }
+  };
 
   // Simulation timer
   useEffect(() => {
@@ -249,8 +260,9 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
 
           <div className="flex items-center gap-3">
             <button
+              type="button"
               onClick={onNavigatePitch}
-              className="text-xs font-bold text-slatefine hover:text-ink transition-colors cursor-pointer"
+              className="inline-flex min-h-11 items-center px-2 text-xs font-bold text-slatefine hover:text-ink transition-colors cursor-pointer"
             >
               ← Pitch Day 3.0 Taqdimotiga Qaytish
             </button>
@@ -283,25 +295,29 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
           {/* Mode Switcher Tabs */}
           <div className="inline-flex p-1 rounded-2xl bg-sand border border-hairline">
             <button
+              type="button"
+              aria-pressed={playerMode === 'video'}
               onClick={() => setPlayerMode('video')}
-              className={`flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer ${
+              className={`flex min-h-11 items-center gap-2 px-4 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer ${
                 playerMode === 'video'
                   ? 'bg-[#0E7490] text-white shadow-md font-black'
                   : 'text-slatefine hover:text-ink'
               }`}
             >
-              <Video className="w-3.5 h-3.5" />
+              <Video className="w-3.5 h-3.5" aria-hidden="true" />
               <span>1. Haqiqiy MP4 Video Pleer (16:9 Ovozli)</span>
             </button>
             <button
+              type="button"
+              aria-pressed={playerMode === 'simulation'}
               onClick={() => setPlayerMode('simulation')}
-              className={`flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer ${
+              className={`flex min-h-11 items-center gap-2 px-4 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer ${
                 playerMode === 'simulation'
                   ? 'bg-[var(--cta-primary)] text-white shadow-md font-black'
                   : 'text-slatefine hover:text-ink'
               }`}
             >
-              <Smartphone className="w-3.5 h-3.5" />
+              <Smartphone className="w-3.5 h-3.5" aria-hidden="true" />
               <span>2. Interaktiv Qadamlar Simulyatori</span>
             </button>
           </div>
@@ -329,10 +345,10 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
               <a
                 href="/videos/bilimyol-pitch-demo.mp4"
                 download="bilimyol-pitch-demo.mp4"
-                className="px-2.5 py-1 rounded bg-paper hover:bg-sand text-ink border border-hairline text-[11px] font-bold flex items-center gap-1 transition-colors shadow-sm"
+                className="min-h-11 px-3 py-1 rounded-lg bg-paper hover:bg-sand text-ink border border-hairline text-[11px] font-bold inline-flex items-center gap-1 transition-colors shadow-sm"
                 title="Videoni yuklab olish"
               >
-                <Download className="w-3 h-3" />
+                <Download className="w-3 h-3" aria-hidden="true" />
                 <span>MP4</span>
               </a>
             </div>
@@ -375,34 +391,35 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
                 {/* Big Center Play Overlay Button when paused */}
                 {!isVideoPlaying && !videoError && (
                   <button
+                    type="button"
                     onClick={handleToggleVideoPlay}
                     className="absolute inset-0 m-auto w-20 h-20 rounded-full bg-[#22D3EE] hover:bg-[#38BDF8] text-slate-950 flex items-center justify-center shadow-2xl shadow-cyan-400/40 transition-all hover:scale-110 cursor-pointer z-20 backdrop-blur-sm"
-                    title="Videoni qo‘yish"
-                    aria-label="Videoni ijro etish"
+                    title={language === 'ru' ? 'Воспроизвести видео' : 'Videoni qo‘yish'}
+                    aria-label={language === 'ru' ? 'Воспроизвести видео' : 'Videoni ijro etish'}
                   >
-                    <Play className="w-9 h-9 fill-current ml-1" />
+                    <Play className="w-9 h-9 fill-current ml-1" aria-hidden="true" />
                   </button>
                 )}
 
                 {/* Error Banner Fallback if decoding error occurs */}
                 {videoError && (
                   <div className="absolute inset-0 bg-slate-950/95 p-6 flex flex-col items-center justify-center text-center space-y-4 z-30">
-                    <AlertCircle className="w-12 h-12 text-amber-400" />
+                    <AlertCircle className="w-12 h-12 text-amber-400" aria-hidden="true" />
                     <p className="text-xs text-slate-200 max-w-xs">{videoError}</p>
                     <div className="flex flex-wrap gap-2 justify-center">
                       <Button
                         size="sm"
                         variant="primary"
                         onClick={handleToggleVideoPlay}
-                        className="bg-[#22D3EE] hover:bg-[#38BDF8] text-slate-950 font-bold text-xs"
+                        className="min-h-11 bg-[#22D3EE] hover:bg-[#38BDF8] text-slate-950 font-bold text-xs"
                       >
-                        <RefreshCw className="w-3.5 h-3.5 mr-1" /> Qayta urinish
+                        <RefreshCw className="w-3.5 h-3.5 mr-1" aria-hidden="true" /> Qayta urinish
                       </Button>
                       <a
                         href="/videos/bilimyol-pitch-demo.mp4"
                         target="_blank"
                         rel="noreferrer"
-                        className="px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-xs text-white font-bold inline-flex items-center gap-1"
+                        className="min-h-11 px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-xs text-white font-bold inline-flex items-center gap-1"
                       >
                         Alohida ochish ↗
                       </a>
@@ -415,33 +432,35 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
               <div className="w-full max-w-xl mt-4 p-3 rounded-2xl bg-white/5 border border-white/10 flex flex-wrap items-center justify-between gap-3 text-xs">
                 <div className="flex items-center gap-2">
                   <button
+                    type="button"
                     onClick={handleToggleVideoPlay}
-                    className="px-4 py-2 rounded-xl bg-[#22D3EE] hover:bg-[#38BDF8] text-slate-950 font-black flex items-center gap-1.5 cursor-pointer shadow-md transition-all active:scale-95"
+                    className="min-h-11 px-4 py-2 rounded-xl bg-[#22D3EE] hover:bg-[#38BDF8] text-slate-950 font-black flex items-center gap-1.5 cursor-pointer shadow-md transition-all active:scale-95"
                   >
                     {isVideoPlaying ? (
                       <>
-                        <Pause className="w-4 h-4 fill-current" />
+                        <Pause className="w-4 h-4 fill-current" aria-hidden="true" />
                         <span>To‘xtatish</span>
                       </>
                     ) : (
                       <>
-                        <Play className="w-4 h-4 fill-current" />
+                        <Play className="w-4 h-4 fill-current" aria-hidden="true" />
                         <span>▶ Videoni Qo‘yish</span>
                       </>
                     )}
                   </button>
 
                   <button
+                    type="button"
                     onClick={() => {
                       if (videoRef.current) {
                         videoRef.current.currentTime = 0;
                         videoRef.current.play().then(() => setIsVideoPlaying(true)).catch(() => {});
                       }
                     }}
-                    className="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/10 text-slate-200 font-bold flex items-center gap-1 cursor-pointer transition-colors"
+                    className="min-h-11 px-3 py-2 rounded-xl bg-white/5 hover:bg-white/10 text-slate-200 font-bold flex items-center gap-1 cursor-pointer transition-colors"
                     title="Boshidan ijro etish"
                   >
-                    <RotateCcw className="w-3.5 h-3.5" />
+                    <RotateCcw className="w-3.5 h-3.5" aria-hidden="true" />
                     <span>Boshiga</span>
                   </button>
                 </div>
@@ -456,7 +475,7 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
                     href="/videos/bilimyol-pitch-demo.mp4"
                     target="_blank"
                     rel="noreferrer"
-                    className="hover:text-white underline text-slate-300 font-semibold"
+                    className="inline-flex min-h-11 items-center px-1 hover:text-white underline text-slate-300 font-semibold"
                   >
                     Yangi tabda ochish ↗
                   </a>
@@ -484,9 +503,9 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
                         <span className="text-xs text-cyan-300 font-bold uppercase tracking-wider">
                           1-Qadam: Fan Tanlash
                         </span>
-                        <h3 className="text-2xl sm:text-3xl font-black text-white">
+                        <h2 className="text-2xl sm:text-3xl font-black text-white">
                           Matematika, Ingliz tili, IT va Mantiq Kurslari
-                        </h3>
+                        </h2>
                         <p className="text-xs text-slate-300">
                           O‘quvchi platformaga kirgach, o‘rganmoqchi bo‘lgan fanini tanlaydi va o‘z maqsadini belgilaydi.
                         </p>
@@ -510,9 +529,9 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
                         <span className="text-xs text-cyan-300 font-bold uppercase tracking-wider">
                           2-Qadam: Adaptiv Diagnostika
                         </span>
-                        <h3 className="text-2xl sm:text-3xl font-black text-white">
+                        <h2 className="text-2xl sm:text-3xl font-black text-white">
                           8 Savol orqali Bo‘shliqlarni Aniqlash
-                        </h3>
+                        </h2>
                         <p className="text-xs text-slate-300">
                           Standart test emas, har bir javobga qarab qiyinlik darajasi o‘zgaruvchi aqlli placement test.
                         </p>
@@ -536,9 +555,9 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
                         <span className="text-xs text-cyan-300 font-bold uppercase tracking-wider">
                           3-Qadam: Shaxsiy Ta’lim Yo‘li
                         </span>
-                        <h3 className="text-2xl sm:text-3xl font-black text-white">
+                        <h2 className="text-2xl sm:text-3xl font-black text-white">
                           0-100% Ko‘nikmalar Xaritasi (Knowledge Map)
-                        </h3>
+                        </h2>
                         <p className="text-xs text-slate-300">
                           O‘quvchining zaif nuqtalari aniqlanib, bosqichma-bosqich o‘zlashtirish yo‘li tuziladi.
                         </p>
@@ -560,9 +579,9 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
                         <span className="text-xs text-cyan-300 font-bold uppercase tracking-wider">
                           4-Qadam: Interaktiv Dars
                         </span>
-                        <h3 className="text-2xl sm:text-3xl font-black text-white">
+                        <h2 className="text-2xl sm:text-3xl font-black text-white">
                           Nazariya, Misol va Amaliy Mashq
-                        </h3>
+                        </h2>
                         <p className="text-xs text-slate-300">
                           Tushuncha beriladi, misollar ko‘rsatiladi va o‘quvchi javob yuborib o‘zlashtirishni tekshiradi.
                         </p>
@@ -586,9 +605,9 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
                         <span className="text-xs text-emerald-300 font-bold uppercase tracking-wider">
                           5-Qadam: Server-Side Scoring & Anti-Cheat
                         </span>
-                        <h3 className="text-2xl sm:text-3xl font-black text-white">
+                        <h2 className="text-2xl sm:text-3xl font-black text-white">
                           Serverda Xolis Tekshiruv & +20 XP
-                        </h3>
+                        </h2>
                         <p className="text-xs text-slate-300">
                           Javoblar server RPC orqali xolis tekshiriladi, ballar va XP xavfsiz hisoblanadi.
                         </p>
@@ -612,9 +631,9 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
                         <span className="text-xs text-cyan-300 font-bold uppercase tracking-wider">
                           6-Qadam: Yo‘lchi AI Mentori
                         </span>
-                        <h3 className="text-2xl sm:text-3xl font-black text-white">
+                        <h2 className="text-2xl sm:text-3xl font-black text-white">
                           Xatolikni Pedagogik Tushuntirish
-                        </h3>
+                        </h2>
                         <p className="text-xs text-slate-300">
                           Yo‘lchi AI (Gemini 3.6 Flash) tayyor javobni emas, xatoning tub sababini tushuntiradi.
                         </p>
@@ -638,9 +657,9 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
                         <span className="text-xs text-amber-300 font-bold uppercase tracking-wider">
                           2-Qadam: O‘quv Maqsadi
                         </span>
-                        <h3 className="text-2xl sm:text-3xl font-black text-white">
+                        <h2 className="text-2xl sm:text-3xl font-black text-white">
                           Daraja, Maqsad va Kunlik Vaqtni Tanlash
-                        </h3>
+                        </h2>
                         <p className="text-xs text-slate-300">
                           Boshlang‘ich daraja, o‘quv maqsadi va kunlik vaqt byudjeti (15 / 30 / 60 daqiqa) tanlanadi.
                         </p>
@@ -664,9 +683,9 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
                         <span className="text-xs text-cyan-300 font-bold uppercase tracking-wider">
                           4-Qadam: Ko‘nikmalar Xaritasi
                         </span>
-                        <h3 className="text-2xl sm:text-3xl font-black text-white">
+                        <h2 className="text-2xl sm:text-3xl font-black text-white">
                           0-100% Bilim Matritsasi (Knowledge Map)
-                        </h3>
+                        </h2>
                         <p className="text-xs text-slate-300">
                           Har bir mavzuning o‘zlashtirish foizi va zaif/kuchli nuqtalar aniq tahlil qilinadi.
                         </p>
@@ -690,9 +709,9 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
                         <span className="text-xs text-emerald-300 font-bold uppercase tracking-wider">
                           10-Qadam: O‘quvchi Dashboardi
                         </span>
-                        <h3 className="text-2xl sm:text-3xl font-black text-white">
+                        <h2 className="text-2xl sm:text-3xl font-black text-white">
                           Bilim O‘sishi, Streak va Natijalar
-                        </h3>
+                        </h2>
                         <p className="text-xs text-slate-300">
                           Har bir darsdan so‘ng o‘quvchining bilim darajasi real vaqtda yangilanadi.
                         </p>
@@ -716,9 +735,9 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
                         <span className="text-xs text-cyan-300 font-bold uppercase tracking-wider">
                           11-Qadam: Xulosa
                         </span>
-                        <h3 className="text-2xl sm:text-3xl font-black text-white">
+                        <h2 className="text-2xl sm:text-3xl font-black text-white">
                           BilimYo‘l — Darslik emas, shaxsiy ta’lim yo‘li
-                        </h3>
+                        </h2>
                         <p className="text-xs text-slate-300">
                           Pitch Day 3.0 uchun tayyorlangan milliy sun’iy intellekt ta’lim platformasi.
                         </p>
@@ -737,19 +756,43 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
               <div className="p-4 bg-sand border-t border-hairline space-y-3">
                 <div className="space-y-1">
                   <div
-                    className="w-full h-2.5 bg-muted hover:h-3.5 rounded-full cursor-pointer relative transition-all"
+                    role="slider"
+                    tabIndex={0}
+                    aria-label={language === 'ru' ? 'Шкала времени демо' : 'Demo vaqt chizig‘i'}
+                    aria-valuemin={0}
+                    aria-valuemax={TOTAL_DURATION_SECONDS}
+                    aria-valuenow={currentSeconds}
+                    aria-valuetext={`${formatTime(currentSeconds)} / ${formatTime(TOTAL_DURATION_SECONDS)}`}
+                    className="w-full py-3 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand rounded-lg"
                     onClick={(e) => {
                       const rect = e.currentTarget.getBoundingClientRect();
-                      const clickX = e.clientX - rect.left;
-                      const ratio = clickX / rect.width;
-                      setCurrentSeconds(Math.floor(ratio * TOTAL_DURATION_SECONDS));
+                      const clickX = Math.max(0, Math.min(rect.width, e.clientX - rect.left));
+                      const ratio = rect.width > 0 ? clickX / rect.width : 0;
+                      seekSimulation(ratio * TOTAL_DURATION_SECONDS);
+                    }}
+                    onKeyDown={(e) => {
+                      if (e.key === 'ArrowRight' || e.key === 'ArrowUp') {
+                        e.preventDefault();
+                        seekSimulation(currentSeconds + 5);
+                      } else if (e.key === 'ArrowLeft' || e.key === 'ArrowDown') {
+                        e.preventDefault();
+                        seekSimulation(currentSeconds - 5);
+                      } else if (e.key === 'Home') {
+                        e.preventDefault();
+                        seekSimulation(0);
+                      } else if (e.key === 'End') {
+                        e.preventDefault();
+                        seekSimulation(TOTAL_DURATION_SECONDS);
+                      }
                     }}
                   >
-                    <div
-                      className="h-full bg-gradient-to-r from-[#0E7490] to-[#4F46E5] rounded-full relative"
-                      style={{ width: `${(currentSeconds / TOTAL_DURATION_SECONDS) * 100}%` }}
-                    >
-                      <span className="absolute right-0 top-1/2 -translate-y-1/2 w-3.5 h-3.5 rounded-full bg-paper shadow-md border border-hairline" />
+                    <div className="w-full h-2.5 bg-muted hover:h-3.5 rounded-full relative transition-all">
+                      <div
+                        className="h-full bg-gradient-to-r from-[#0E7490] to-[#4F46E5] rounded-full relative"
+                        style={{ width: `${(currentSeconds / TOTAL_DURATION_SECONDS) * 100}%` }}
+                      >
+                        <span className="absolute right-0 top-1/2 -translate-y-1/2 w-3.5 h-3.5 rounded-full bg-paper shadow-md border border-hairline" />
+                      </div>
                     </div>
                   </div>
 
@@ -763,29 +806,34 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
                 <div className="flex items-center justify-between pt-1">
                   <div className="flex items-center gap-3">
                     <button
+                      type="button"
+                      aria-label={isPlaying ? (language === 'ru' ? 'Пауза' : 'Pauza') : (language === 'ru' ? 'Воспроизвести' : 'Ijro etish')}
                       onClick={() => setIsPlaying(!isPlaying)}
-                      className="p-2.5 rounded-xl bg-[#0E7490] hover:bg-[#155E75] text-white font-bold transition-all cursor-pointer shadow-sm"
+                      className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-xl bg-[#0E7490] hover:bg-[#155E75] text-white font-bold transition-all cursor-pointer shadow-sm"
                     >
-                      {isPlaying ? <Pause className="w-4 h-4 fill-current" /> : <Play className="w-4 h-4 fill-current" />}
+                      {isPlaying ? <Pause className="w-4 h-4 fill-current" aria-hidden="true" /> : <Play className="w-4 h-4 fill-current" aria-hidden="true" />}
                     </button>
 
                     <button
+                      type="button"
+                      aria-label={language === 'ru' ? 'Начать сначала' : 'Qayta boshlash'}
                       onClick={() => {
-                        setCurrentSeconds(0);
-                        setActiveChapterIndex(0);
+                        seekSimulation(0);
                         setIsPlaying(true);
                       }}
-                      className="p-2.5 rounded-xl bg-paper hover:bg-sand text-ink border border-hairline shadow-sm transition-colors cursor-pointer"
-                      title="Qayta boshlash"
+                      className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-xl bg-paper hover:bg-sand text-ink border border-hairline shadow-sm transition-colors cursor-pointer"
+                      title={language === 'ru' ? 'Начать сначала' : 'Qayta boshlash'}
                     >
-                      <RotateCcw className="w-4 h-4" />
+                      <RotateCcw className="w-4 h-4" aria-hidden="true" />
                     </button>
 
                     <button
+                      type="button"
+                      aria-label={isMuted ? (language === 'ru' ? 'Включить звук' : 'Ovozni yoqish') : (language === 'ru' ? 'Выключить звук' : 'Ovozni o‘chirish')}
                       onClick={() => setIsMuted(!isMuted)}
-                      className="p-2.5 rounded-xl bg-paper hover:bg-sand text-ink border border-hairline shadow-sm transition-colors cursor-pointer"
+                      className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-xl bg-paper hover:bg-sand text-ink border border-hairline shadow-sm transition-colors cursor-pointer"
                     >
-                      {isMuted ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
+                      {isMuted ? <VolumeX className="w-4 h-4" aria-hidden="true" /> : <Volume2 className="w-4 h-4" aria-hidden="true" />}
                     </button>
                   </div>
 
@@ -805,13 +853,15 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
 
         {/* CHAPTERS NAVIGATION CARDS */}
         <div className="space-y-3">
-          <div className="text-xs font-bold text-slatefine uppercase tracking-wider">
+          <h2 className="text-xs font-bold text-slatefine uppercase tracking-wider">
             Video Bo‘limlari va Vaqt Belgilari (Timeline)
-          </div>
+          </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 xl:grid-cols-7 gap-2.5">
             {DEMO_CHAPTERS.map((ch, idx) => (
               <button
                 key={idx}
+                type="button"
+                aria-pressed={activeChapterIndex === idx}
                 onClick={() => handleJumpToChapter(idx)}
                 className={`p-3 rounded-2xl text-left border transition-all cursor-pointer flex flex-col justify-between ${
                   activeChapterIndex === idx
@@ -821,7 +871,7 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
               >
                 <div>
                   <span className="text-[10px] text-path font-bold block">{ch.timestamp}</span>
-                  <h4 className="text-xs font-bold text-ink mt-1 leading-tight">{ch.title}</h4>
+                  <span className="block text-xs font-bold text-ink mt-1 leading-tight">{ch.title}</span>
                 </div>
                 <span className="text-[10px] text-slatefine mt-2 block font-medium">
                   {activeChapterIndex === idx ? '▶ Faol' : 'Ko‘rish →'}

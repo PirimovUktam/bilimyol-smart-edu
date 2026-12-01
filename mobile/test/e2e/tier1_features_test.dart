@@ -627,7 +627,7 @@ void main() {
             );
           }
           expect(
-            find.textContaining('Ixtiyoriy diagnostika', findRichText: true),
+            find.textContaining('Diagnostika testini boshlash', findRichText: true),
             findsNothing,
           );
           expect(starterCta, findsOneWidget);
@@ -679,7 +679,7 @@ void main() {
             findRichText: true,
           );
           final diagCta = find.textContaining(
-            'Ixtiyoriy diagnostika',
+            'Diagnostika testini boshlash',
             findRichText: true,
           );
           final verticalScrollable = find.byWidgetPredicate(

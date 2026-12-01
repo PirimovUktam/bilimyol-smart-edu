@@ -944,7 +944,7 @@ Future<void> selectCourse(WidgetTester tester, String courseTitle) async {
 }
 
 /// On /onboarding, selects a non-beginner level ('Asoslarini bilaman' or
-/// 'Chuqurroq mashq qilmoqchiman') and settles before tapping 'Ixtiyoriy diagnostika'.
+/// 'Chuqurroq mashq qilmoqchiman') and settles before tapping 'Diagnostika testini boshlash'.
 Future<void> openOptionalDiagnostic(WidgetTester tester) async {
   final intermediate = find.textContaining(
     'Asoslarini bilaman',
@@ -960,7 +960,7 @@ Future<void> openOptionalDiagnostic(WidgetTester tester) async {
   await scrollAndTap(tester, levelFinder);
   await scrollAndTap(
     tester,
-    find.textContaining('Ixtiyoriy diagnostika', findRichText: true),
+    find.textContaining('Diagnostika testini boshlash', findRichText: true),
   );
 }
 

@@ -403,7 +403,7 @@ export function DashboardView({
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder={t('dashboard.searchPlaceholder')}
               aria-label={t('dashboard.searchLabel')}
-              className="min-w-0 flex-1 bg-transparent text-xs sm:text-sm text-ink placeholder:text-slatefine focus:outline-none"
+              className="min-h-11 min-w-0 flex-1 bg-transparent text-xs sm:text-sm text-ink placeholder:text-slatefine focus:outline-none"
             />
             <kbd className="hidden rounded-lg border border-hairline bg-paper px-2 py-0.5 font-mono text-[10px] font-semibold text-slatefine sm:inline-block">
               Ctrl K
@@ -476,12 +476,12 @@ export function DashboardView({
                       setShowNotifications(false);
                       onOpenOnboarding();
                     }}
-                    className="cursor-pointer rounded-xl bg-[var(--status-purple-bg)] px-3 py-1.5 text-xs font-bold text-[var(--status-purple-fg)] hover:opacity-90"
+                    className="inline-flex min-h-11 items-center cursor-pointer rounded-xl bg-[var(--status-purple-bg)] px-3.5 py-1.5 text-xs font-bold text-[var(--status-purple-fg)] hover:opacity-90"
                   >{t('dashboard.configure')}</button>
                   <button
                     type="button"
                     onClick={() => setShowNotifications(false)}
-                    className="cursor-pointer rounded-xl px-2.5 py-1.5 text-xs font-semibold text-slatefine hover:text-ink"
+                    className="inline-flex min-h-11 items-center cursor-pointer rounded-xl px-3 py-1.5 text-xs font-semibold text-slatefine hover:text-ink"
                   >{t('courses.close')}</button>
                 </div>
               </div>
@@ -704,7 +704,7 @@ export function DashboardView({
                   <button
                     type="button"
                     onClick={onOpenRoadmap}
-                    className="cursor-pointer rounded-full border border-white/20 bg-white/10 px-4 py-2.5 text-xs font-bold text-indigo-100 backdrop-blur-xs transition-colors hover:bg-white/20"
+                    className="inline-flex min-h-11 items-center cursor-pointer rounded-full border border-white/20 bg-white/10 px-4 py-2.5 text-xs font-bold text-indigo-100 backdrop-blur-xs transition-colors hover:bg-white/20"
                   >{t('dashboard.pathCount')}{' '}{completed}/{requiredCount})
                   </button>
                 )}
@@ -751,7 +751,7 @@ export function DashboardView({
                     role="tab"
                     aria-selected={courseTab === key}
                     onClick={() => setCourseTab(key)}
-                    className={`cursor-pointer rounded-full px-3.5 py-1.5 text-xs font-bold transition-all ${
+                    className={`min-h-11 cursor-pointer rounded-full px-3.5 py-2 text-xs font-bold transition-all ${
                       courseTab === key
                         ? 'bg-[var(--cta-primary)] text-white shadow-xs'
                         : 'text-slatefine hover:bg-sand hover:text-ink'
@@ -993,7 +993,7 @@ export function DashboardView({
                     <button
                       type="button"
                       onClick={() => setActivityRetry((count) => count + 1)}
-                      className="cursor-pointer font-bold text-brand-dark hover:text-ink"
+                      className="inline-flex min-h-11 items-center px-2 cursor-pointer font-bold text-brand-dark hover:text-ink"
                     >{t('courses.retry')}</button>
                   </div>
                 ) : activity === null ? (
@@ -1021,20 +1021,20 @@ export function DashboardView({
             </div>
 
             <div className="mt-3.5 flex flex-wrap items-center justify-between gap-2 border-t border-hairline pt-3 text-[11px] text-slatefine">
-              <span>{t('dashboard.dailyPlan')}{' '}{dailyTargetMinutes}{t('dashboard.min')}</span>
-              <div className="flex items-center gap-2">
+              <span>{t('dashboard.dailyPlan')}{' '}{dailyTargetMinutes}{' '}{t('dashboard.min')}</span>
+              <div className="flex items-center gap-1">
                 <button
                   type="button"
                   onClick={onOpenOnboarding}
-                  className="cursor-pointer font-bold text-brand-dark hover:text-ink"
+                  className="inline-flex min-h-11 items-center cursor-pointer px-1.5 font-bold text-brand-dark hover:text-ink"
                 >{t('dashboard.configure')}</button>
                 {started && (
                   <>
-                    <span>·</span>
+                    <span aria-hidden="true">·</span>
                     <button
                       type="button"
                       onClick={onStartPlacement}
-                      className="cursor-pointer font-bold text-path hover:text-ink"
+                      className="inline-flex min-h-11 items-center cursor-pointer px-1.5 font-bold text-path hover:text-ink"
                     >{t('courses.optionalDiagnostic')}</button>
                   </>
                 )}
@@ -1066,7 +1066,7 @@ export function DashboardView({
                 type="button"
                 aria-label={t('dashboard.ask')}
                 onClick={onOpenAITutor}
-                className="grid size-10 shrink-0 cursor-pointer place-items-center rounded-full bg-gradient-to-br from-[#A855F7] to-[#6366F1] text-white shadow-lg shadow-purple-500/40 transition-transform hover:scale-105"
+                className="grid size-11 shrink-0 cursor-pointer place-items-center rounded-full bg-gradient-to-br from-[#A855F7] to-[#6366F1] text-white shadow-lg shadow-purple-500/40 transition-transform hover:scale-105"
               >
                 <ArrowRight aria-hidden="true" className="size-4.5" />
               </button>
@@ -1090,7 +1090,7 @@ export function DashboardView({
                 type="button"
                 aria-label={t('dashboard.viewResults')}
                 onClick={onOpenProgress}
-                className="grid size-8 cursor-pointer place-items-center rounded-full border border-hairline bg-sand text-slatefine transition-colors hover:bg-sand hover:text-ink"
+                className="grid size-11 cursor-pointer place-items-center rounded-full border border-hairline bg-sand text-slatefine transition-colors hover:bg-sand hover:text-ink"
               >
                 <ArrowRight aria-hidden="true" className="size-4" />
               </button>
@@ -1179,7 +1179,7 @@ export function DashboardView({
                     ? onContinueLesson(nextId)
                     : onOpenRoadmap()
                 }
-                className="relative z-10 grid size-10 cursor-pointer place-items-center rounded-full bg-white/90 text-[#4F46E5] shadow-lg transition-transform hover:scale-105"
+                className="relative z-10 grid size-11 cursor-pointer place-items-center rounded-full bg-white/90 text-[#4F46E5] shadow-lg transition-transform hover:scale-105"
               >
                 <Play aria-hidden="true" className="size-4 fill-[#4F46E5]" />
               </button>
@@ -1215,9 +1215,9 @@ export function DashboardView({
                       ? onContinueLesson(nextId)
                       : onOpenRoadmap()
                   }
-                  className="grid size-8 shrink-0 cursor-pointer place-items-center rounded-full bg-[var(--cta-primary)] text-white shadow-sm"
+                  className="grid size-11 shrink-0 cursor-pointer place-items-center rounded-full bg-[var(--cta-primary)] text-white shadow-sm"
                 >
-                  <Play aria-hidden="true" className="size-3.5 fill-white" />
+                  <Play aria-hidden="true" className="size-4 fill-white" />
                 </button>
               </div>
 
@@ -1227,7 +1227,7 @@ export function DashboardView({
                     type="button"
                     disabled={generating}
                     onClick={() => void generate()}
-                    className="cursor-pointer text-xs font-bold text-path hover:text-ink disabled:opacity-50"
+                    className="inline-flex min-h-11 items-center cursor-pointer text-xs font-bold text-path hover:text-ink disabled:opacity-50"
                   >
                     {generating
                       ? t('dashboard.generating')

@@ -17,6 +17,7 @@ try {
     'tests/e2e/journey.mjs',
     'tests/e2e/pitch-chatbot.mjs',
     'tests/e2e/w5-b1-a11y-contrast-chrome.mjs',
+    'tests/e2e/w5-b2-a11y-mobile-ux.mjs',
   ]) {
     const run = spawn(process.execPath, [script], {
       stdio: 'inherit',

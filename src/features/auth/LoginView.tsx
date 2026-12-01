@@ -53,7 +53,7 @@ export function LoginView({ onNavigateRegister, onNavigateForgotPassword }: Logi
         <div>
           <div className="mb-1.5 flex flex-wrap items-center justify-between gap-2">
             <label htmlFor="login-password" className="text-sm font-bold">{t('auth.password')}</label>
-            <button type="button" className="cursor-pointer text-xs font-bold text-brand-dark hover:underline"
+            <button type="button" className="inline-flex min-h-11 items-center cursor-pointer px-1 text-xs font-bold text-brand-dark hover:underline"
               onClick={onNavigateForgotPassword}>{t('auth.forgot')}</button>
           </div>
           <PasswordInput id="login-password" required autoComplete="current-password" placeholder={t('auth.passwordPlaceholder')}
@@ -71,7 +71,7 @@ export function LoginView({ onNavigateRegister, onNavigateForgotPassword }: Logi
         leftIcon={<Play aria-hidden="true" className="size-4 text-brand" />}>{t('auth.demo')}</Button>
       <p className="mt-2 text-center text-xs leading-relaxed text-slatefine">{t('auth.demoStorage')}</p>
       <p className="mt-5 text-center text-sm text-slatefine">
-        {t('auth.noAccount')} <button type="button" className="cursor-pointer font-bold text-brand-dark hover:underline"
+        {t('auth.noAccount')} <button type="button" className="inline-flex min-h-11 items-center cursor-pointer px-1 font-bold text-brand-dark hover:underline"
           onClick={onNavigateRegister}>{t('auth.register')}</button>
       </p>
     </AuthLayout>

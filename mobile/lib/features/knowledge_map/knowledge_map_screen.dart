@@ -187,7 +187,7 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
           IconButton(
             icon: const Icon(Icons.alt_route_rounded),
             tooltip: s.navRoadmap,
-            constraints: const BoxConstraints(minWidth: 44, minHeight: 44),
+            constraints: const BoxConstraints(minWidth: 48, minHeight: 48),
             onPressed: () => context.go('/roadmap'),
           ),
         ],
@@ -363,7 +363,7 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
                 button: true,
                 selected: true,
                 child: Container(
-                  constraints: const BoxConstraints(minHeight: 44),
+                  constraints: const BoxConstraints(minHeight: 48),
                   padding: const EdgeInsets.symmetric(
                     horizontal: 8,
                     vertical: 8,
@@ -393,7 +393,7 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
                   onTap: () => context.go('/roadmap'),
                   borderRadius: BorderRadius.circular(12),
                   child: Container(
-                    constraints: const BoxConstraints(minHeight: 44),
+                    constraints: const BoxConstraints(minHeight: 48),
                     padding: const EdgeInsets.symmetric(
                       horizontal: 8,
                       vertical: 8,
