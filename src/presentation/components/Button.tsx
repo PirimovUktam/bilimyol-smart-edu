@@ -36,23 +36,23 @@ export const Button: React.FC<ButtonProps> = ({
 
   const variantStyles = {
     primary:
-      'commonBtn bg-[#5B21B6] bg-gradient-to-r from-[#4338CA] via-[#6D28D9] to-[#9333EA] text-white border border-transparent shadow-[0_10px_24px_-4px_rgba(91,33,182,0.45)] hover:shadow-[0_14px_30px_-4px_rgba(109,40,217,0.58)] hover:-translate-y-0.5',
+      'commonBtn bg-[var(--cta-primary)] bg-gradient-to-r from-[#4338CA] via-[#4F46E5] to-[#6D28D9] text-white border border-transparent shadow-[0_10px_24px_-4px_rgba(79,70,229,0.38)] hover:shadow-[0_14px_30px_-4px_rgba(79,70,229,0.52)] hover:-translate-y-0.5',
     secondary:
       'bg-sand hover:bg-muted text-ink shadow-sm border border-hairline',
     gradient:
-      'commonBtn bg-[#4338CA] bg-gradient-to-r from-[#4338CA] via-[#6D28D9] to-[#0E7490] hover:brightness-105 text-white shadow-[0_10px_24px_-4px_rgba(79,70,229,0.5)] border-0 hover:-translate-y-0.5',
+      'commonBtn bg-[#4338CA] bg-gradient-to-r from-[#4338CA] via-[#5B21B6] to-[#0E7490] hover:brightness-105 text-white shadow-[0_10px_24px_-4px_rgba(79,70,229,0.45)] border-0 hover:-translate-y-0.5',
     cyan:
-      'bg-gradient-to-r from-[#06B6D4] to-[#22D3EE] hover:brightness-105 text-white shadow-[0_8px_18px_-4px_rgba(34,211,238,0.42)] border-0 hover:-translate-y-0.5',
+      'bg-[#0E7490] bg-gradient-to-r from-[#0E7490] to-[#0F766E] hover:brightness-105 text-white shadow-[0_8px_18px_-4px_rgba(14,116,144,0.36)] border-0 hover:-translate-y-0.5',
     coral:
-      'bg-gradient-to-r from-[#EC4899] to-[#F43F5E] hover:brightness-105 text-white shadow-[0_8px_18px_-4px_rgba(236,72,153,0.42)] border-0 hover:-translate-y-0.5',
+      'bg-[#BE123C] bg-gradient-to-r from-[#BE123C] to-[#9F1239] hover:brightness-105 text-white shadow-[0_8px_18px_-4px_rgba(190,18,60,0.38)] border-0 hover:-translate-y-0.5',
     outline:
       'bg-paper hover:bg-sand text-ink border border-hairline hover:border-brand shadow-2xs',
     ghost:
       'bg-transparent hover:bg-sand text-graphite hover:text-ink',
     danger:
-      'bg-gradient-to-r from-[#EC4899] to-[#E11D48] hover:brightness-105 text-white shadow-[0_8px_18px_-4px_rgba(225,29,72,0.42)]',
+      'bg-[#BE123C] bg-gradient-to-r from-[#BE123C] to-[#9F1239] hover:brightness-105 text-white shadow-[0_8px_18px_-4px_rgba(190,18,60,0.38)]',
     success:
-      'bg-gradient-to-r from-[#10B981] to-[#059669] hover:brightness-105 text-white shadow-[0_8px_18px_-4px_rgba(16,185,129,0.42)] hover:-translate-y-0.5',
+      'bg-[#047857] bg-gradient-to-r from-[#047857] to-[#065F46] hover:brightness-105 text-white shadow-[0_8px_18px_-4px_rgba(4,120,87,0.38)] hover:-translate-y-0.5',
   };
 
   return (

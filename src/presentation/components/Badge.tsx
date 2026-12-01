@@ -16,13 +16,13 @@ export const Badge: React.FC<BadgeProps> = ({
   className = '',
 }) => {
   const variantStyles = {
-    blue: 'bg-brand/15 text-brand-dark border-brand/30',
-    indigo: 'bg-brand/15 text-brand-dark border-brand/30',
-    teal: 'bg-path/15 text-[#67E8F9] border-path/30',
-    amber: 'bg-amber/15 text-[#FCD34D] border-amber/30',
-    rose: 'bg-coral/15 text-[#FDA4AF] border-coral/30',
-    emerald: 'bg-mint/15 text-[#6EE7B7] border-mint/30',
-    purple: 'bg-[#6d28d9]/15 text-[#C4B5FD] border-[#6d28d9]/30',
+    blue: 'bg-[var(--status-blue-bg)] text-[var(--status-blue-fg)] border-[var(--status-blue-border)]',
+    indigo: 'bg-[var(--status-blue-bg)] text-[var(--status-blue-fg)] border-[var(--status-blue-border)]',
+    teal: 'bg-[var(--status-teal-bg)] text-[var(--status-teal-fg)] border-[var(--status-teal-border)]',
+    amber: 'bg-[var(--status-amber-bg)] text-[var(--status-amber-fg)] border-[var(--status-amber-border)]',
+    rose: 'bg-[var(--status-rose-bg)] text-[var(--status-rose-fg)] border-[var(--status-rose-border)]',
+    emerald: 'bg-[var(--status-emerald-bg)] text-[var(--status-emerald-fg)] border-[var(--status-emerald-border)]',
+    purple: 'bg-[var(--status-purple-bg)] text-[var(--status-purple-fg)] border-[var(--status-purple-border)]',
     slate: 'bg-sand text-graphite border-hairline',
   };
 

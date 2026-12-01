@@ -18,6 +18,7 @@ import { hasStartedCourse, pendingFoundationLesson } from '@/domain/personalizat
 import { activeLearningTracker } from '@/core/services/ActiveLearningTracker';
 import { registerSessionResetHandler } from '@/core/runtime/sessionReset';
 import { Button } from '@/presentation/components/Button';
+import { PreferencesBar } from '@/presentation/components/PreferencesBar';
 import { withMotionPreferences } from '@/presentation/components/withMotionPreferences';
 
 import { SectionState } from '@/presentation/components/SectionState';
@@ -494,25 +495,28 @@ export function AppRouter() {
     !tourCompleted &&
     isRootWelcomeEntry(window.location);
   return (
-    <div className={showNavigation ? 'workspace-shell bg-canvas text-ink' : 'min-h-screen bg-canvas text-ink'}
-      data-learner={showNavigation && !isAdmin ? '' : undefined}
-      data-view={view}>
-      {showNavigation && (
-        <Suspense fallback={null}>
-          <LazyNavbar currentView={view} onNavigate={navigate} />
-        </Suspense>
-      )}
-      <div className={isWorkspace ? 'workspace-content' : undefined}>
-        {isWorkspace && <a href="#main-content" className="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:rounded-xl focus:bg-paper focus:p-3">{t('shell.skip')}</a>}
-        <main ref={main} id="main-content" tabIndex={-1} className="focus:outline-none">
-          <RouteErrorBoundary key={view + (lessonId ?? '')}>
-            <Suspense fallback={<RouteFallback />}>{renderView()}</Suspense>
-          </RouteErrorBoundary>
-        </main>
-        {!isShowcase && !isTourView && !isShowingFirstVisitTour && (
-          <footer className="border-t border-hairline px-4 py-5 text-center text-xs text-slatefine">{t('shell.footer')}</footer>
+    <>
+      {!showNavigation && <PreferencesBar />}
+      <div className={showNavigation ? 'workspace-shell bg-canvas text-ink' : 'min-h-screen bg-canvas text-ink'}
+        data-learner={showNavigation && !isAdmin ? '' : undefined}
+        data-view={view}>
+        {showNavigation && (
+          <Suspense fallback={null}>
+            <LazyNavbar currentView={view} onNavigate={navigate} />
+          </Suspense>
         )}
+        <div className={isWorkspace ? 'workspace-content' : undefined}>
+          {isWorkspace && <a href="#main-content" className="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:rounded-xl focus:bg-paper focus:p-3">{t('shell.skip')}</a>}
+          <main ref={main} id="main-content" tabIndex={-1} className="focus:outline-none">
+            <RouteErrorBoundary key={view + (lessonId ?? '')}>
+              <Suspense fallback={<RouteFallback />}>{renderView()}</Suspense>
+            </RouteErrorBoundary>
+          </main>
+          {!isShowcase && !isTourView && !isShowingFirstVisitTour && (
+            <footer className="border-t border-hairline px-4 py-5 text-center text-xs text-slatefine">{t('shell.footer')}</footer>
+          )}
+        </div>
       </div>
-    </div>
+    </>
   );
 }

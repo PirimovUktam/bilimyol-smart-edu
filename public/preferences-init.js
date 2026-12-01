@@ -10,4 +10,5 @@
   document.documentElement.classList.toggle('dark', theme === 'dark');
   document.documentElement.lang = language;
   document.documentElement.style.colorScheme = theme;
+  document.querySelector?.('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#101426' : '#F5F6FC');
 })();

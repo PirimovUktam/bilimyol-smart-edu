@@ -44,6 +44,7 @@ import { AdaptiveCycleEngine, type AdaptiveStepKey } from '@/domain/personalizat
 import { AdaptiveCyclePanel } from '@/features/adaptive/AdaptiveCyclePanel';
 import type { DailyActivitySummary } from '@/domain/repositories/ILearnerRepository';
 import { Avatar } from '@/presentation/components/Avatar';
+import { Badge } from '@/presentation/components/Badge';
 import { Button } from '@/presentation/components/Button';
 import { WeeklyActivity } from '@/presentation/components/WeeklyActivity';
 
@@ -475,7 +476,7 @@ export function DashboardView({
                       setShowNotifications(false);
                       onOpenOnboarding();
                     }}
-                    className="cursor-pointer rounded-xl bg-purple-500/25 px-3 py-1.5 text-xs font-bold text-brand-dark hover:bg-purple-500/35"
+                    className="cursor-pointer rounded-xl bg-[var(--status-purple-bg)] px-3 py-1.5 text-xs font-bold text-[var(--status-purple-fg)] hover:opacity-90"
                   >{t('dashboard.configure')}</button>
                   <button
                     type="button"
@@ -489,8 +490,8 @@ export function DashboardView({
 
           {/* Streak Pill */}
           <div className="flex h-11 items-center gap-2 rounded-2xl border border-hairline bg-paper px-3.5">
-            <span className="grid size-7 place-items-center rounded-xl bg-gradient-to-br from-amber-400/25 to-orange-500/25 text-amber-400">
-              <Flame aria-hidden="true" className="size-4 fill-amber-400" />
+            <span className="grid size-7 place-items-center rounded-xl bg-[var(--status-amber-bg)] text-[var(--status-amber-fg)]">
+              <Flame aria-hidden="true" className="size-4 fill-current" />
             </span>
             <div className="leading-tight">
               <p className="text-xs font-extrabold text-ink">
@@ -508,7 +509,7 @@ export function DashboardView({
           >
             <Avatar
               name={name}
-              className="size-8! bg-gradient-to-br! from-purple-500! to-pink-500! text-white!"
+              className="size-8 bg-gradient-to-br from-[#4F46E5] to-[#BE123C] text-white"
             />
             <div className="text-left leading-tight">
               <p className="max-w-28 truncate text-xs font-extrabold text-ink">
@@ -681,7 +682,7 @@ export function DashboardView({
                 <Button
                   variant="gradient"
                   size="lg"
-                  className="cosmos-cta-btn border-0! px-6! py-3! text-sm! font-extrabold! text-white!"
+                  className="cosmos-cta-btn border-0 px-6 py-3 text-sm font-extrabold text-white"
                   isLoading={started && !foundation && roadmapLoading && !path}
                   rightIcon={<ArrowRight aria-hidden="true" className="size-4.5" />}
                   onClick={() =>
@@ -717,11 +718,20 @@ export function DashboardView({
 
           {/* MENING KURSLARIM SECTION */}
           <section aria-labelledby="my-courses-heading" className="fade-up stagger-2 space-y-3.5">
-            <div className="flex flex-wrap items-center justify-between gap-2">
-              <h2
-                id="my-courses-heading"
-                className="font-display text-lg font-extrabold tracking-tight text-ink sm:text-xl"
-              >{t('dashboard.myCourses')}</h2>
+            <div className="flex flex-wrap items-end justify-between gap-3">
+              <div className="space-y-1.5">
+                <span className="highlight">
+                  <Sparkles aria-hidden="true" className="size-3.5 shrink-0" />
+                  {t('dashboard.coursesPill')}
+                </span>
+                <h2
+                  id="my-courses-heading"
+                  className="heading text-lg font-extrabold tracking-tight sm:text-xl"
+                >
+                  {t('dashboard.myCoursesPrefix')}{' '}
+                  <span className="heading-accent">{t('dashboard.myCoursesHighlight')}</span>
+                </h2>
+              </div>
 
               <div
                 role="tablist"
@@ -741,9 +751,9 @@ export function DashboardView({
                     role="tab"
                     aria-selected={courseTab === key}
                     onClick={() => setCourseTab(key)}
-                    className={`cursor-pointer rounded-full px-3.5 py-1 text-xs font-bold transition-all ${
+                    className={`cursor-pointer rounded-full px-3.5 py-1.5 text-xs font-bold transition-all ${
                       courseTab === key
-                        ? 'bg-gradient-to-r from-[#8B5CF6] to-[#6366F1] text-white shadow-md shadow-purple-500/30'
+                        ? 'bg-[var(--cta-primary)] text-white shadow-xs'
                         : 'text-slatefine hover:bg-sand hover:text-ink'
                     }`}
                   >
@@ -753,25 +763,25 @@ export function DashboardView({
               </div>
             </div>
 
-            <div className="grid gap-3.5 sm:grid-cols-2 lg:grid-cols-3">
-              {displayedCourses.map(({ course: c, total, done, pct, isCurrent }) => {
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {displayedCourses.map(({ course: c, total, done, pct, isCurrent }, idx) => {
                 const isMath = c.subject === 'mathematics';
                 const isEng = c.subject === 'english';
                 const isIt = c.subject === 'it';
 
                 const iconBoxClass = isMath
-                  ? 'from-blue-500 to-indigo-600 shadow-blue-500/30'
+                  ? 'from-[#4338CA] to-[#4F46E5]'
                   : isEng
-                  ? 'from-rose-500 to-pink-600 shadow-rose-500/30'
+                  ? 'from-[#BE123C] to-[#9F1239]'
                   : isIt
-                  ? 'from-cyan-500 to-blue-600 shadow-cyan-500/30'
-                  : 'from-purple-500 to-indigo-600 shadow-purple-500/30';
+                  ? 'from-[#0E7490] to-[#0369A1]'
+                  : 'from-[#6D28D9] to-[#4338CA]';
 
                 const barClass = isMath
-                  ? 'from-emerald-400 to-cyan-400'
+                  ? 'from-[#047857] to-[#0E7490]'
                   : isEng
-                  ? 'from-amber-400 to-orange-500'
-                  : 'from-cyan-400 to-purple-500';
+                  ? 'from-[#B45309] to-[#BE123C]'
+                  : 'from-[#0E7490] to-[#4F46E5]';
 
                 const IconComp = isMath
                   ? Calculator
@@ -781,47 +791,63 @@ export function DashboardView({
                   ? Code2
                   : Atom;
 
+                const localizedTitle = getLocalizedCourseTitle(c, language);
+                const localizedDesc = getLocalizedCourseDescription(c, language);
+
                 return (
                   <article
                     key={c.id}
-                    className={`cosmos-card cosmos-card-hover flex flex-col justify-between p-4 ${
-                      isCurrent ? 'ring-1 ring-purple-400/50' : ''
+                    style={{ animationDelay: `${idx * 100}ms` }}
+                    className={`fade-up edtech-card-hover flex flex-col justify-between gap-4 p-4 ${
+                      isCurrent ? 'ring-2 ring-brand/30 border-brand' : ''
                     }`}
                   >
-                    <div className="flex items-start gap-3">
+                    {/* (a) Top: Colored Icon Container + Category/Active Badge */}
+                    <div className="flex items-center justify-between gap-2">
                       <span
-                        className={`grid size-11 shrink-0 place-items-center rounded-2xl bg-gradient-to-br ${iconBoxClass} text-white shadow-lg`}
+                        className={`grid size-11 shrink-0 place-items-center rounded-2xl bg-gradient-to-br ${iconBoxClass} text-white shadow-sm`}
                       >
-                        <IconComp aria-hidden="true" className="size-5.5" />
+                        <IconComp aria-hidden="true" className="size-5" />
                       </span>
-                      <div className="min-w-0 flex-1">
-                        <div className="flex items-center justify-between gap-1">
-                          <h3 className="truncate font-display text-sm font-extrabold text-ink">
-                            {getLocalizedCourseTitle(c, language)}
-                          </h3>
-                          <span className="shrink-0 font-mono text-xs font-extrabold text-slatefine">
-                            {pct}%
-                          </span>
+                      <Badge variant={isCurrent ? 'emerald' : 'indigo'} size="sm">
+                        {isCurrent ? t('dashboard.activeCourse') : t('dashboard.mainCourse')}
+                      </Badge>
+                    </div>
+
+                    {/* (b) Middle: Title, 2-line Description & Visual Progress */}
+                    <div className="min-w-0 space-y-2">
+                      <h3 className="truncate font-display text-base font-extrabold text-ink">
+                        {localizedTitle}
+                      </h3>
+                      <p className="line-clamp-2 text-xs leading-relaxed text-slatefine">
+                        {localizedDesc}
+                      </p>
+                      <div className="space-y-1 pt-1">
+                        <div className="flex items-center justify-between text-[11px] font-bold text-slatefine">
+                          <span>{t('courses.mastery')}</span>
+                          <span className="font-mono-num text-ink">{pct}%</span>
                         </div>
-                        <p className="mt-0.5 truncate text-[11px] font-medium text-slatefine">
-                          {done}/{total}{' '}{t('dashboard.lessonCount')}{' '}{isCurrent ? t('dashboard.activeCourse') : t('dashboard.mainCourse')}
-                        </p>
+                        <div className="h-2 w-full overflow-hidden rounded-full bg-sand">
+                          <div
+                            className={`h-full rounded-full bg-gradient-to-r ${barClass} transition-all duration-500`}
+                            style={{ width: `${pct}%` }}
+                          />
+                        </div>
                       </div>
                     </div>
 
-                    <div className="mt-4 flex items-center gap-3">
-                      <div className="h-2 flex-1 overflow-hidden rounded-full bg-sand">
-                        <div
-                          className={`h-full rounded-full bg-gradient-to-r ${barClass} transition-all duration-500`}
-                          style={{ width: `${pct}%` }}
-                        />
-                      </div>
+                    {/* (c) Bottom: Meta-data & .commonBtn Action */}
+                    <div className="flex items-center justify-between gap-2 border-t border-hairline pt-3">
+                      <span className="font-mono-num text-xs font-bold text-slatefine">
+                        {done}/{total} {t('dashboard.lessonCount').replace(/\s*·\s*$/, '')}
+                      </span>
                       <button
                         type="button"
-                        aria-label={t('dynamic.openCourse', { title: getLocalizedCourseTitle(c, language) })}
+                        aria-label={t('dynamic.openCourse', { title: localizedTitle })}
                         onClick={() => void handleCourseAction(c.id)}
-                        className="grid size-8 shrink-0 cursor-pointer place-items-center rounded-full bg-gradient-to-br from-[#8B5CF6] to-[#6366F1] text-white shadow-md shadow-purple-500/35 transition-transform hover:scale-105"
+                        className="commonBtn min-h-11 px-3.5 py-2 text-xs"
                       >
+                        <span>{isCurrent ? t('courses.continue') : t('dynamic.select')}</span>
                         <Play aria-hidden="true" className="size-3.5 fill-white" />
                       </button>
                     </div>
@@ -833,15 +859,20 @@ export function DashboardView({
 
           {/* FANLAR SECTION */}
           <section aria-labelledby="subjects-heading" className="fade-up stagger-3 space-y-3.5">
-            <div className="flex items-center justify-between gap-2">
-              <h2
-                id="subjects-heading"
-                className="font-display text-lg font-extrabold tracking-tight text-ink sm:text-xl"
-              >{t('dashboard.subjects')}</h2>
+            <div className="flex flex-wrap items-end justify-between gap-2">
+              <div className="space-y-1.5">
+                <span className="highlight">{t('dashboard.subjectsPill')}</span>
+                <h2
+                  id="subjects-heading"
+                  className="heading text-lg font-extrabold tracking-tight sm:text-xl"
+                >
+                  <span className="heading-accent">{t('dashboard.subjects')}</span>
+                </h2>
+              </div>
               <button
                 type="button"
                 onClick={onOpenCourses}
-                className="inline-flex cursor-pointer items-center gap-1.5 rounded-full border border-hairline bg-paper px-3.5 py-1.5 text-xs font-bold text-slatefine transition-colors hover:border-hairline hover:text-ink"
+                className="inline-flex min-h-11 cursor-pointer items-center gap-1.5 rounded-full border border-hairline bg-paper px-3.5 py-1.5 text-xs font-bold text-slatefine transition-colors hover:bg-sand hover:text-ink"
               >{t('dashboard.allSubjects')}<ArrowRight aria-hidden="true" className="size-3.5" />
               </button>
             </div>
@@ -852,8 +883,8 @@ export function DashboardView({
                   id: 'sub_math',
                   label: t('admin.mathematics'),
                   symbol: 'π',
-                  gradient: 'from-[#2E3888]/90 to-[#1D245B]/95 border-indigo-400/35',
-                  badgeBg: 'bg-indigo-500/30 text-slatefine',
+                  gradient: 'from-[#2E3888] to-[#1D245B] border-indigo-400/40',
+                  badgeBg: 'bg-white/15 text-indigo-100',
                   onClick: () => {
                     const target = courses.find((c) => c.subject === 'mathematics');
                     if (target) void handleCourseAction(target.id);
@@ -864,8 +895,8 @@ export function DashboardView({
                   id: 'sub_eng',
                   label: t('dashboard.english'),
                   symbol: 'Aa',
-                  gradient: 'from-[#6B2B5C]/90 to-[#3D1B44]/95 border-pink-400/35',
-                  badgeBg: 'bg-rose-500/30 text-rose-200',
+                  gradient: 'from-[#6B2B5C] to-[#3D1B44] border-pink-400/40',
+                  badgeBg: 'bg-white/15 text-rose-100',
                   onClick: () => {
                     const target = courses.find((c) => c.subject === 'english');
                     if (target) void handleCourseAction(target.id);
@@ -876,8 +907,8 @@ export function DashboardView({
                   id: 'sub_it',
                   label: 'IT',
                   symbol: '</>',
-                  gradient: 'from-[#243B82]/90 to-[#172556]/95 border-sky-400/35',
-                  badgeBg: 'bg-sky-500/30 text-sky-200',
+                  gradient: 'from-[#243B82] to-[#172556] border-sky-400/40',
+                  badgeBg: 'bg-white/15 text-sky-100',
                   onClick: () => {
                     const target = courses.find((c) => c.subject === 'it');
                     if (target) void handleCourseAction(target.id);
@@ -888,8 +919,8 @@ export function DashboardView({
                   id: 'sub_logic',
                   label: t('admin.logic'),
                   icon: Atom,
-                  gradient: 'from-[#1D4E6E]/90 to-[#14324A]/95 border-cyan-400/35',
-                  badgeBg: 'bg-cyan-500/30 text-path',
+                  gradient: 'from-[#1D4E6E] to-[#14324A] border-cyan-400/40',
+                  badgeBg: 'bg-white/15 text-cyan-100',
                   onClick: () => {
                     const target = courses.find((c) => c.subject === 'logic');
                     if (target) void handleCourseAction(target.id);
@@ -900,17 +931,17 @@ export function DashboardView({
                   id: 'sub_diag',
                   label: t('auth.diagnostics'),
                   icon: FlaskConical,
-                  gradient: 'from-[#4B2882]/90 to-[#2B1954]/95 border-hairline',
-                  badgeBg: 'bg-purple-500/30 text-brand-dark',
+                  gradient: 'from-[#4B2882] to-[#2B1954] border-purple-400/40',
+                  badgeBg: 'bg-white/15 text-purple-100',
                   onClick: onStartPlacement,
                 },
                 {
                   id: 'sub_map',
                   label: t('path.map'),
                   icon: Compass,
-                  gradient: 'from-[#1A5E4E]/90 to-[#123D35]/95 border-emerald-400/35',
-                  badgeBg: 'bg-emerald-500/30 text-emerald-200',
-                  onClick: onOpenRoadmap,
+                  gradient: 'from-[#1A5E4E] to-[#123D35] border-emerald-400/40',
+                  badgeBg: 'bg-white/15 text-emerald-100',
+                  onClick: onOpenKnowledgeMap ?? onOpenRoadmap,
                 },
               ].map((tile) => {
                 const TileIcon = tile.icon;
@@ -948,7 +979,7 @@ export function DashboardView({
             className="cosmos-card fade-up stagger-2 p-5"
           >
             <div className="flex items-center gap-3.5">
-              <span className="grid size-12 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-pink-500/25 via-purple-500/25 to-indigo-500/25 text-pink-300 ring-1 ring-pink-400/30">
+              <span className="grid size-12 shrink-0 place-items-center rounded-2xl bg-[var(--status-rose-bg)] text-[var(--status-rose-fg)] ring-1 ring-[var(--status-rose-border)]">
                 <Target aria-hidden="true" className="size-6" />
               </span>
               <div className="min-w-0 flex-1">
@@ -974,7 +1005,7 @@ export function DashboardView({
                     <p className="text-sm font-extrabold text-slatefine">
                       {t('dashboard.todayGoalMinutes', { done: todayActiveMinutes, target: dailyTargetMinutes })}
                     </p>
-                    <span className="rounded-lg bg-purple-500/25 px-2 py-0.5 font-mono text-xs font-extrabold text-brand-dark">
+                    <span className="rounded-lg bg-[var(--status-purple-bg)] px-2 py-0.5 font-mono text-xs font-extrabold text-[var(--status-purple-fg)]">
                       {dailyGoalPct}%
                     </span>
                   </div>
@@ -1049,7 +1080,7 @@ export function DashboardView({
           >
             <div className="flex items-center justify-between gap-2">
               <div className="flex items-center gap-2.5">
-                <Trophy aria-hidden="true" className="size-5 text-amber-400" />
+                <Trophy aria-hidden="true" className="size-5 text-[var(--status-amber-fg)]" />
                 <h2
                   id="achievements-heading"
                   className="font-display text-base font-extrabold text-ink"
@@ -1184,7 +1215,7 @@ export function DashboardView({
                       ? onContinueLesson(nextId)
                       : onOpenRoadmap()
                   }
-                  className="grid size-8 shrink-0 cursor-pointer place-items-center rounded-full bg-gradient-to-br from-[#8B5CF6] to-[#6366F1] text-white shadow-md shadow-purple-500/35"
+                  className="grid size-8 shrink-0 cursor-pointer place-items-center rounded-full bg-[var(--cta-primary)] text-white shadow-sm"
                 >
                   <Play aria-hidden="true" className="size-3.5 fill-white" />
                 </button>
@@ -1205,7 +1236,7 @@ export function DashboardView({
                 </div>
               )}
               {generationError && (
-                <p role="alert" className="text-xs text-rose-300">
+                <p role="alert" className="text-xs font-semibold text-[var(--status-rose-fg)]">
                   {generationError}
                 </p>
               )}
@@ -1232,9 +1263,9 @@ export function DashboardView({
               <svg viewBox="0 0 100 100" aria-hidden="true" className="-rotate-90 size-full">
                 <defs>
                   <linearGradient id="cosmosDonutGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stopColor="#10B981" />
-                    <stop offset="50%" stopColor="#22D3EE" />
-                    <stop offset="100%" stopColor="#A855F7" />
+                    <stop offset="0%" stopColor="#047857" />
+                    <stop offset="50%" stopColor="#0E7490" />
+                    <stop offset="100%" stopColor="#4F46E5" />
                   </linearGradient>
                 </defs>
                 <circle
@@ -1242,7 +1273,7 @@ export function DashboardView({
                   cy="50"
                   r="40"
                   fill="none"
-                  stroke="rgba(255,255,255,0.08)"
+                  stroke="var(--color-muted)"
                   strokeWidth="10"
                 />
                 <circle

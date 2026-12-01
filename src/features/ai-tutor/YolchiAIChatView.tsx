@@ -676,7 +676,7 @@ export function TutorConversation({
             </div>
           )}
           {failure && (
-            <div role="alert" className="rounded-2xl border border-coral/20 bg-rose-50 p-3.5 text-sm text-coral">
+            <div role="alert" className="rounded-2xl border border-[var(--status-rose-border)] bg-[var(--status-rose-bg)] p-3.5 text-sm text-[var(--status-rose-fg)]">
               <p>
                 {t(failure.error)}
                 {typeof failure.retryAfterSeconds === 'number' && failure.retryAfterSeconds > 0
@@ -722,7 +722,7 @@ export function TutorConversation({
               type="submit"
               label={t('tutor.send')}
               disabled={!draft.trim() || waiting}
-              className="commonBtn !size-11 !p-0 text-white!"
+              className="commonBtn size-11 p-0 text-white"
             >
               <Send aria-hidden="true" className="size-5" />
             </IconButton>

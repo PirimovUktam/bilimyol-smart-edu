@@ -94,10 +94,10 @@ export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeM
       />
 
       <div className="grid grid-cols-2 gap-4 xl:grid-cols-4">
-        <Stat icon={Clock} tone="bg-indigo-50 text-brand" label={t('progress.studyTime')} value={totals ? t('dynamic.minutes', { count: totals.minutes }) : '—'} index={0} />
-        <Stat icon={BookOpenCheck} tone="bg-emerald-50 text-mint" label={t('progress.completedLessons')} value={String(completed.size)} index={1} />
-        <Stat icon={Flame} tone="bg-amber-50 text-amber-600" label={t('progress.streak')} value={t('dynamic.days', { count: profile?.streakDays ?? 0 })} index={2} />
-        <Stat icon={Zap} tone="bg-sky-50 text-path" label={t('progress.xp')} value={String(profile?.xp ?? 0)} index={3} />
+        <Stat icon={Clock} tone="bg-[var(--status-blue-bg)] text-[var(--status-blue-fg)]" label={t('progress.studyTime')} value={totals ? t('dynamic.minutes', { count: totals.minutes }) : '—'} index={0} />
+        <Stat icon={BookOpenCheck} tone="bg-[var(--status-emerald-bg)] text-[var(--status-emerald-fg)]" label={t('progress.completedLessons')} value={String(completed.size)} index={1} />
+        <Stat icon={Flame} tone="bg-[var(--status-amber-bg)] text-[var(--status-amber-fg)]" label={t('progress.streak')} value={t('dynamic.days', { count: profile?.streakDays ?? 0 })} index={2} />
+        <Stat icon={Zap} tone="bg-[var(--status-teal-bg)] text-[var(--status-teal-fg)]" label={t('progress.xp')} value={String(profile?.xp ?? 0)} index={3} />
       </div>
 
       {/* ADAPTIVE CYCLE EFFECTIVENESS & COMPETITIVE ADVANTAGE */}
@@ -365,7 +365,9 @@ export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeM
                 <span
                   className={
                     'grid size-11 place-items-center rounded-2xl ' +
-                    (earned ? 'bg-amber-50 text-amber-600' : 'bg-slate-100 text-faint')
+                    (earned
+                      ? 'bg-[var(--status-amber-bg)] text-[var(--status-amber-fg)]'
+                      : 'bg-sand text-slatefine')
                   }
                 >
                   <Trophy aria-hidden="true" className="size-5" />

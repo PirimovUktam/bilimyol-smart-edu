@@ -230,7 +230,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                   onClick={onClose}
                   aria-label={t('courses.close')}
                   disabled={isUpdating}
-                  className="p-1.5 rounded-lg text-slate-400 hover:text-graphite hover:bg-sand transition-colors cursor-pointer"
+                  className="p-1.5 rounded-lg text-slatefine hover:text-ink hover:bg-sand transition-colors cursor-pointer"
                 >
                   <X className="w-5 h-5" />
                 </button>
@@ -525,9 +525,9 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                         disabled={isUpdating}
                         className={`p-4 rounded-xl border text-left font-mono font-bold text-sm transition-all cursor-pointer flex items-center justify-between ${
                           isCorrectOption
-                            ? 'border-mint/50 bg-mint/10 ring-2 ring-mint/30 text-[#6EE7B7]'
+                            ? 'border-[var(--status-emerald-border)] bg-[var(--status-emerald-bg)] ring-2 ring-mint/30 text-[var(--status-emerald-fg)]'
                             : isWrongPick
-                            ? 'border-coral/50 bg-coral/10 ring-2 ring-coral/25 text-[#FDA4AF]'
+                            ? 'border-[var(--status-rose-border)] bg-[var(--status-rose-bg)] ring-2 ring-coral/25 text-[var(--status-rose-fg)]'
                             : isSelected
                             ? 'border-brand ring-2 ring-brand/40 bg-sand shadow-xs text-ink'
                             : 'border-hairline bg-canvas hover:border-brand/40 hover:bg-paper text-graphite'
@@ -536,11 +536,11 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                         <div className="flex items-center gap-3">
                           <span className={`w-6 h-6 rounded flex items-center justify-center text-xs ${
                             isCorrectOption
-                              ? 'bg-mint text-white'
+                              ? 'bg-[#047857] text-white'
                               : isWrongPick
-                              ? 'bg-coral text-white'
+                              ? 'bg-[#BE123C] text-white'
                               : isSelected
-                              ? 'bg-brand text-white'
+                              ? 'bg-[var(--cta-primary)] text-white'
                               : 'bg-hairline text-ink'
                           }`}>
                             {letter}
@@ -612,11 +612,11 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
               className="text-center space-y-6 py-4 pt-2"
             >
               <div className="w-16 h-16 rounded-2xl bg-navy text-white flex items-center justify-center mx-auto shadow-lg">
-                <CheckCircle2 className="w-8 h-8 text-mint stroke-[2.5]" />
+                <CheckCircle2 className="w-8 h-8 text-emerald-300 stroke-[2.5]" />
               </div>
 
               <div className="space-y-1">
-                <div className="editorial-kicker justify-center text-mint">
+                <div className="editorial-kicker justify-center text-[var(--status-emerald-fg)] bg-[var(--status-emerald-bg)] border-[var(--status-emerald-border)]">
                   <span>{t('assessment.confirmed')}</span>
                 </div>
                 <h3 className="font-display text-2xl font-extrabold text-ink mt-1">{t('assessment.reinforced')}</h3>
@@ -626,37 +626,37 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
               {/* Score Transition Banner */}
               <div className="p-6 bg-navy rounded-xl text-white space-y-4 max-w-md mx-auto shadow-xl border border-slate-800">
                 <div className="flex items-center justify-between font-mono text-xs">
-                  <span className="text-slate-400">{t('assessment.mastery')}</span>
-                  <span className="font-bold px-2 py-0.5 rounded bg-emerald-500/20 text-mint border border-emerald-500/30">
+                  <span className="text-slate-300">{t('assessment.mastery')}</span>
+                  <span className="font-bold px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
                     +{scoreTransition ? Math.max(0, scoreTransition.newScore - scoreTransition.oldScore) : 0}{t('assessment.growth')}</span>
                 </div>
 
                 <div className="flex items-center justify-center gap-6">
                   <div className="text-center font-mono">
-                    <span className="text-[10px] text-slate-400 block mb-0.5 uppercase tracking-wider">{t('assessment.previous')}</span>
-                    <span className="text-2xl font-bold text-coral line-through">
+                    <span className="text-[10px] text-slate-300 block mb-0.5 uppercase tracking-wider">{t('assessment.previous')}</span>
+                    <span className="text-2xl font-bold text-rose-300 line-through">
                       {scoreTransition?.oldScore}%
                     </span>
                   </div>
 
-                  <ArrowRight className="w-5 h-5 text-slatefine" />
+                  <ArrowRight className="w-5 h-5 text-slate-300" />
 
                   <div className="text-center font-mono">
-                    <span className="text-[10px] text-slate-400 block mb-0.5 uppercase tracking-wider">{t('assessment.new')}</span>
-                    <span className="text-3xl font-extrabold text-mint">
+                    <span className="text-[10px] text-slate-300 block mb-0.5 uppercase tracking-wider">{t('assessment.new')}</span>
+                    <span className="text-3xl font-extrabold text-emerald-300">
                       {scoreTransition?.newScore}%
                     </span>
                   </div>
                 </div>
 
-                <div className="pt-3 border-t border-slate-800 flex items-center justify-between font-mono text-[11px] text-slate-300">
+                <div className="pt-3 border-t border-slate-800 flex items-center justify-between font-mono text-[11px] text-slate-200">
                   <span className="flex items-center gap-1.5 text-amber-300 font-bold">
                     <Award className="w-4 h-4" /> +{scoreTransition?.xpAwarded ?? 0}{t('assessment.xp')}</span>
-                  <span className="flex items-center gap-1.5 text-mint font-bold">{t('assessment.saved')}</span>
+                  <span className="flex items-center gap-1.5 text-emerald-300 font-bold">{t('assessment.saved')}</span>
                 </div>
               </div>
 
-              <p className="rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-2 text-xs font-bold text-mint max-w-md mx-auto">
+              <p className="rounded-xl border border-[var(--status-emerald-border)] bg-[var(--status-emerald-bg)] px-3.5 py-2 text-xs font-bold text-[var(--status-emerald-fg)] max-w-md mx-auto">
                 {t('adaptive.reinforceImpact')}
               </p>
 

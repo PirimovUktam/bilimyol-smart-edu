@@ -98,7 +98,7 @@ export function ProductTourView({
             size="sm"
             showSubtitle={false}
             variant="auto"
-            className="min-w-0 shrink gap-2! [&_span]:whitespace-nowrap [&_span.uppercase]:hidden sm:[&_span.uppercase]:inline-block"
+            className="min-w-0 shrink gap-2 [&_span]:whitespace-nowrap [&_span.uppercase]:hidden sm:[&_span.uppercase]:inline-block"
           />
 
           <div className="flex shrink-0 items-center gap-1.5 sm:gap-3">

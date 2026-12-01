@@ -284,7 +284,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
   const providerStatusLabel = formatPitchProviderStatus(lastResponseMeta, isLocalDemoMode);
 
   return (
-    <div className="min-h-screen bg-pitch-bg text-slate-100 selection:bg-path selection:text-white relative overflow-x-clip font-sans">
+    <div className="min-h-screen bg-pitch-bg text-slate-100 selection:bg-[var(--cta-primary)] selection:text-white relative overflow-x-clip font-sans">
       {/* 0. FIXED TOP SCROLL PROGRESS BAR */}
       <motion.div
         style={{ scaleX }}
@@ -356,7 +356,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                 onClick={() => scrollToSection('problem-solution')}
                 className="px-3 py-1.5 rounded-xl hover:bg-white/10 hover:text-white transition-colors cursor-pointer flex items-center gap-1.5 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-pitch-cyan"
               >
-                <Flame className="w-3.5 h-3.5 text-coral" aria-hidden="true" /> Muammo va Yechim
+                <Flame className="w-3.5 h-3.5 text-rose-300" aria-hidden="true" /> Muammo va Yechim
               </button>
               <button
                 type="button"
@@ -552,15 +552,15 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
               <div className="space-y-5">
                 <div className="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-coral/20">
                   <div className="flex items-center gap-3">
-                    <div className="w-11 h-11 rounded-2xl bg-coral/20 border border-coral/40 text-coral flex items-center justify-center font-black text-lg">
+                    <div className="w-11 h-11 rounded-2xl bg-coral/20 border border-coral/40 text-rose-300 flex items-center justify-center font-black text-lg">
                       01
                     </div>
                     <div>
                       <h3 className="text-xl sm:text-2xl font-black text-white">Ta’limda ehtiyoj: har bir o‘quvchiga mos yo‘l</h3>
-                      <p className="text-xs text-coral mt-0.5">Bir sinfda tayyorgarlik, tezlik va bilim bo‘shliqlari turlicha</p>
+                      <p className="text-xs text-rose-300 mt-0.5">Bir sinfda tayyorgarlik, tezlik va bilim bo‘shliqlari turlicha</p>
                     </div>
                   </div>
-                  <span className="text-xs font-bold px-2.5 py-1 rounded-full bg-coral/15 text-coral border border-coral/30">
+                  <span className="text-xs font-bold px-2.5 py-1 rounded-full bg-coral/15 text-rose-300 border border-coral/30">
                     Dolzarblik: 20 ball
                   </span>
                 </div>
@@ -583,7 +583,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                     className="p-4 sm:p-5 rounded-2xl bg-white/[0.03] border border-coral/20 hover:border-coral/50 hover:bg-coral/20 transition-colors"
                   >
                     <div className="flex items-center gap-2.5 mb-1">
-                      <span className="w-6 h-6 rounded-lg bg-coral/20 text-coral font-mono font-black text-xs flex items-center justify-center border border-coral/30">
+                      <span className="w-6 h-6 rounded-lg bg-coral/20 text-rose-300 font-mono font-black text-xs flex items-center justify-center border border-coral/30">
                         01
                       </span>
                       <h4 className="font-bold text-sm text-white">Bir xil temp</h4>
@@ -598,7 +598,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                     className="p-4 sm:p-5 rounded-2xl bg-white/[0.03] border border-coral/20 hover:border-coral/50 hover:bg-coral/20 transition-colors"
                   >
                     <div className="flex items-center gap-2.5 mb-1">
-                      <span className="w-6 h-6 rounded-lg bg-coral/20 text-coral font-mono font-black text-xs flex items-center justify-center border border-coral/30">
+                      <span className="w-6 h-6 rounded-lg bg-coral/20 text-rose-300 font-mono font-black text-xs flex items-center justify-center border border-coral/30">
                         02
                       </span>
                       <h4 className="font-bold text-sm text-white">Bo‘shliq kech aniqlanadi</h4>
@@ -613,7 +613,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                     className="p-4 sm:p-5 rounded-2xl bg-white/[0.03] border border-coral/20 hover:border-coral/50 hover:bg-coral/20 transition-colors"
                   >
                     <div className="flex items-center gap-2.5 mb-1">
-                      <span className="w-6 h-6 rounded-lg bg-coral/20 text-coral font-mono font-black text-xs flex items-center justify-center border border-coral/30">
+                      <span className="w-6 h-6 rounded-lg bg-coral/20 text-rose-300 font-mono font-black text-xs flex items-center justify-center border border-coral/30">
                         03
                       </span>
                       <h4 className="font-bold text-sm text-white">Individual reja uchun vaqt kam</h4>
@@ -625,7 +625,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                 </div>
               </div>
 
-              <div className="mt-6 pt-4 border-t border-coral/20 flex items-center justify-between text-xs text-coral">
+              <div className="mt-6 pt-4 border-t border-coral/20 flex items-center justify-between text-xs text-rose-300">
                 <span>Natija: past o‘zlashtirish va motivatsiya yo‘qolishi</span>
                 <span className="font-bold">An’anaviy statik model</span>
               </div>
@@ -780,7 +780,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                     <MessageSquare className="w-3.5 h-3.5" aria-hidden="true" /> Telegram
                   </a>
                 </div>
-                <span className="text-xs text-mint font-bold bg-mint/15 px-2 py-0.5 rounded-md border border-mint/40">
+                <span className="text-xs text-emerald-300 font-bold bg-mint/15 px-2 py-0.5 rounded-md border border-mint/40">
                   Web, Mobile va SQL Tests
                 </span>
               </div>
@@ -799,7 +799,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                       alt="Abdurauf Normuminov"
                       className="w-20 h-20 rounded-2xl object-cover ring-2 ring-path shadow-lg"
                     />
-                    <span className="absolute -bottom-2 -right-2 px-2 py-0.5 rounded-full bg-brand text-white text-xs font-black shadow-sm inline-flex items-center gap-1">
+                    <span className="absolute -bottom-2 -right-2 px-2 py-0.5 rounded-full bg-[#4F46E5] text-white text-xs font-black shadow-sm inline-flex items-center gap-1">
                       <Rocket className="w-3 h-3" aria-hidden="true" /> Growth
                     </span>
                   </div>
@@ -857,10 +857,10 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                     </span>
                   </div>
                   <div>
-                    <h3 className="text-xl font-bold text-white group-hover:text-mint transition-colors">
+                    <h3 className="text-xl font-bold text-white group-hover:text-emerald-300 transition-colors">
                       Hamdamova Dildora
                     </h3>
-                    <p className="text-xs text-mint font-bold mt-0.5">Education & Product Lead</p>
+                    <p className="text-xs text-emerald-300 font-bold mt-0.5">Education & Product Lead</p>
                     <span className="inline-block mt-1 text-xs text-slate-400">Pedagogika va Mahsulot</span>
                   </div>
                 </div>
@@ -872,7 +872,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                 <div className="mt-5 pt-4 border-t border-white/10 space-y-2">
                   <div className="text-xs text-slate-400 font-bold">Asosiy ko‘nikmalar:</div>
                   <div className="flex flex-wrap gap-1.5 text-xs">
-                    <span className="px-2.5 py-1 rounded-lg bg-mint/20 text-mint border border-mint/40 font-semibold">Adaptiv Kurikulum</span>
+                    <span className="px-2.5 py-1 rounded-lg bg-mint/20 text-emerald-300 border border-mint/40 font-semibold">Adaptiv Kurikulum</span>
                     <span className="px-2.5 py-1 rounded-lg bg-slate-800 text-slate-300 border border-slate-700">Bloom Taksonomiyasi</span>
                     <span className="px-2.5 py-1 rounded-lg bg-slate-800 text-slate-300 border border-slate-700">Diagnostik Metodika</span>
                     <span className="px-2.5 py-1 rounded-lg bg-slate-800 text-slate-300 border border-slate-700">O‘quvchi UX & Psixologiyasi</span>
@@ -882,11 +882,11 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
               </div>
 
               <div className="mt-6 flex items-center justify-between pt-4 border-t border-white/10 text-xs">
-                <div className="flex items-center gap-2 text-mint font-bold">
+                <div className="flex items-center gap-2 text-emerald-300 font-bold">
                   <Brain className="w-3.5 h-3.5" aria-hidden="true" />
                   <span>Pedagogical Standards</span>
                 </div>
-                <span className="text-xs text-mint font-bold bg-mint/15 px-2 py-0.5 rounded-md border border-mint/40">
+                <span className="text-xs text-emerald-300 font-bold bg-mint/15 px-2 py-0.5 rounded-md border border-mint/40">
                   100% Moslik
                 </span>
               </div>
@@ -1064,7 +1064,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
               >
                 <div>
                   <div className="flex items-center justify-between mb-2">
-                    <span className="text-xs font-black text-coral">1-bosqich</span>
+                    <span className="text-xs font-black text-rose-300">1-bosqich</span>
                   </div>
                   <h3 className="text-base font-black text-white">Hozir</h3>
                   <ul className="mt-3 space-y-1.5 text-xs text-slate-300 leading-snug list-disc pl-4">
@@ -1073,7 +1073,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                     <li>Dastlabki foydalanuvchilar</li>
                   </ul>
                 </div>
-                <div className="mt-4 pt-3 border-t border-white/10 text-xs text-coral font-bold flex items-center justify-between">
+                <div className="mt-4 pt-3 border-t border-white/10 text-xs text-rose-300 font-bold flex items-center justify-between">
                   <span>Jonli ishlamoqda</span>
                   <span>Okt 2026</span>
                 </div>
@@ -1146,7 +1146,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
               >
                 <div>
                   <div className="flex items-center justify-between mb-2">
-                    <span className="text-xs font-black text-mint">4-bosqich</span>
+                    <span className="text-xs font-black text-emerald-300">4-bosqich</span>
                   </div>
                   <h3 className="text-base font-black text-white">3 yil</h3>
                   <ul className="mt-3 space-y-1.5 text-xs text-slate-300 leading-snug list-disc pl-4">
@@ -1155,7 +1155,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                     <li>Yangi fanlar, regional expansion</li>
                   </ul>
                 </div>
-                <div className="mt-4 pt-3 border-t border-white/10 text-xs text-mint font-bold flex items-center justify-between">
+                <div className="mt-4 pt-3 border-t border-white/10 text-xs text-emerald-300 font-bold flex items-center justify-between">
                   <span>Respublika va Region</span>
                   <span>2029-yil</span>
                 </div>
@@ -1195,15 +1195,15 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                       1-Bosqich: HOZIR (MVP + Pilot Bosqich)
                     </h3>
                     <p className="text-xs text-slate-400 mt-1 flex flex-wrap items-center gap-3">
-                      <span className="flex items-center gap-1 font-semibold text-coral">
+                      <span className="flex items-center gap-1 font-semibold text-rose-300">
                         <Calendar className="w-3.5 h-3.5" aria-hidden="true" /> 12-Sentabr - 11-Oktyabr 2026 (Pitch Day 3.0)
                       </span>
-                      <span className="flex items-center gap-1 font-bold text-mint bg-mint/15 px-2 py-0.5 rounded border border-mint/40">
+                      <span className="flex items-center gap-1 font-bold text-emerald-300 bg-mint/15 px-2 py-0.5 rounded border border-mint/40">
                         <DollarSign className="w-3.5 h-3.5" aria-hidden="true" /> Asoschilar mablag‘i
                       </span>
                     </p>
                   </div>
-                  <span className="px-3.5 py-1.5 rounded-full bg-coral/20 text-coral border border-coral/40 text-xs font-black self-start sm:self-auto">
+                  <span className="px-3.5 py-1.5 rounded-full bg-coral/20 text-rose-300 border border-coral/40 text-xs font-black self-start sm:self-auto">
                     100% Jonli Ishlamoqda
                   </span>
                 </div>
@@ -1215,7 +1215,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-1">
                   <div className="p-4 rounded-2xl bg-white/[0.03] border border-white/10 space-y-1">
                     <div className="text-xs font-black text-white flex items-center gap-1.5">
-                      <CheckCircle2 className="w-4 h-4 text-coral" aria-hidden="true" /> MVP + Pilot
+                      <CheckCircle2 className="w-4 h-4 text-rose-300" aria-hidden="true" /> MVP + Pilot
                     </div>
                     <p className="text-xs text-slate-400">
                       Matematika, Ingliz tili, IT va Mantiq fanlari integratsiyalangan; Vitest, Flutter va PostgreSQL avtotestlari bilan tekshiriladi.
@@ -1224,7 +1224,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
 
                   <div className="p-4 rounded-2xl bg-white/[0.03] border border-white/10 space-y-1">
                     <div className="text-xs font-black text-white flex items-center gap-1.5">
-                      <CheckCircle2 className="w-4 h-4 text-coral" aria-hidden="true" /> Moslashuvchan Oqim
+                      <CheckCircle2 className="w-4 h-4 text-rose-300" aria-hidden="true" /> Moslashuvchan Oqim
                     </div>
                     <p className="text-xs text-slate-400">
                       Asosiy o‘rganishning moslashuvchan oqimi: diagnostika, bilim matritsasi (0-100%) va individual dars.
@@ -1233,7 +1233,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
 
                   <div className="p-4 rounded-2xl bg-white/[0.03] border border-white/10 space-y-1">
                     <div className="text-xs font-black text-white flex items-center gap-1.5">
-                      <CheckCircle2 className="w-4 h-4 text-coral" aria-hidden="true" /> Dastlabki Foydalanuvchilar
+                      <CheckCircle2 className="w-4 h-4 text-rose-300" aria-hidden="true" /> Dastlabki Foydalanuvchilar
                     </div>
                     <p className="text-xs text-slate-400">
                       Dastlabki o‘quvchilar va repetitorlar platformani test qilmoqda, haftalik fikr-mulohazalar yig‘ilmoqda.
@@ -1351,7 +1351,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                       4-Bosqich: 3 YIL (Respublika Masshtabi va Regional Ekspansiya)
                     </h3>
                     <p className="text-xs text-slate-400 mt-1 flex flex-wrap items-center gap-3">
-                      <span className="flex items-center gap-1 font-semibold text-mint">
+                      <span className="flex items-center gap-1 font-semibold text-emerald-300">
                         <Calendar className="w-3.5 h-3.5" aria-hidden="true" /> Uzoq Muddatli Strategik Maqsad (Target)
                       </span>
                       <span className="flex items-center gap-1 text-slate-400 text-xs">
@@ -1359,7 +1359,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                       </span>
                     </p>
                   </div>
-                  <span className="px-3.5 py-1.5 rounded-full bg-mint/15 text-mint border border-mint/40 text-xs font-black self-start sm:self-auto">
+                  <span className="px-3.5 py-1.5 rounded-full bg-mint/15 text-emerald-300 border border-mint/40 text-xs font-black self-start sm:self-auto">
                     Kengayish Bosqichi
                   </span>
                 </div>
@@ -1371,7 +1371,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                   <div className="p-4 rounded-2xl bg-white/[0.03] border border-white/10 space-y-1">
                     <div className="text-xs font-black text-white flex items-center gap-1.5">
-                      <Globe className="w-4 h-4 text-mint" aria-hidden="true" /> O‘zbekiston Bo‘ylab Masshtab
+                      <Globe className="w-4 h-4 text-emerald-300" aria-hidden="true" /> O‘zbekiston Bo‘ylab Masshtab
                     </div>
                     <p className="text-xs text-slate-400">
                       Barcha viloyatlar va tuman maktablari o‘quvchilariga yetib borish, keng qamrovli B2C auditoriya.
@@ -1381,7 +1381,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                   <div className="p-4 rounded-2xl bg-white/[0.03] border border-white/10 space-y-1">
                     <div className="text-xs font-black text-white flex items-center justify-between gap-1.5">
                       <span className="flex items-center gap-1.5">
-                        <Briefcase className="w-4 h-4 text-mint" aria-hidden="true" /> B2B: Maktab va O‘quv Markazi
+                        <Briefcase className="w-4 h-4 text-emerald-300" aria-hidden="true" /> B2B: Maktab va O‘quv Markazi
                       </span>
                       <span className="text-xs font-bold px-2 py-0.5 rounded bg-amber-500/15 text-amber-300 border border-amber-500/30">
                         Phase 2 Roadmap
@@ -1394,7 +1394,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
 
                   <div className="p-4 rounded-2xl bg-white/[0.03] border border-white/10 space-y-1">
                     <div className="text-xs font-black text-white flex items-center gap-1.5">
-                      <Layers className="w-4 h-4 text-mint" aria-hidden="true" /> Yangi Fanlar va Regional
+                      <Layers className="w-4 h-4 text-emerald-300" aria-hidden="true" /> Yangi Fanlar va Regional
                     </div>
                     <p className="text-xs text-slate-400">
                       Fizika, Kimyo, Biologiya, IT fanlari qo‘shilishi hamda Markaziy Osiyo bozorlariga regional chiqish.
@@ -1430,12 +1430,12 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-white mt-1">
                   B2C Freemium va Premium Obuna
                 </h3>
-                <p className="text-mint text-xs font-bold mt-1">
+                <p className="text-emerald-300 text-xs font-bold mt-1">
                   Biznes va daromad strukturasi
                 </p>
               </div>
               <div className="self-start md:self-auto">
-                <span className="px-4 py-1.5 rounded-full bg-mint/20 text-mint border border-mint/40 text-xs font-black">
+                <span className="px-4 py-1.5 rounded-full bg-mint/20 text-emerald-300 border border-mint/40 text-xs font-black">
                   B2C Live MVP · B2B SaaS (Phase 2 Roadmap)
                 </span>
               </div>
@@ -1447,7 +1447,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                 whileHover={{ scale: 1.02 }}
                 className="lg:col-span-5 p-8 rounded-3xl bg-black/80 border-2 border-mint/70 shadow-editorial text-center space-y-3 relative group"
               >
-                <div className="text-xs font-black text-mint">
+                <div className="text-xs font-black text-emerald-300">
                   Premium obuna
                 </div>
                 <div className="text-5xl sm:text-6xl font-black text-white tracking-tight">
@@ -1460,7 +1460,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                   Oddiy repetitorning bitta darsi narxiga butun 1 oylik cheksiz shaxsiy repetitor va Yo‘lchi AI mentori.
                 </div>
                 <div className="pt-2">
-                  <span className="inline-block px-3 py-1 rounded-full bg-mint/20 border border-mint/50 text-xs text-mint font-bold">
+                  <span className="inline-block px-3 py-1 rounded-full bg-mint/20 border border-mint/50 text-xs text-emerald-300 font-bold">
                     Foydalanuvchilar uchun 10x arzonroq
                   </span>
                 </div>
@@ -1469,7 +1469,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
               {/* Right Value Propositions */}
               <div className="lg:col-span-7 space-y-4">
                 <div className="p-4 sm:p-5 rounded-2xl bg-white/[0.03] border-l-4 border-mint border-r border-t border-b border-white/10 space-y-1">
-                  <div className="text-xs font-bold text-mint">
+                  <div className="text-xs font-bold text-emerald-300">
                     Kim to‘laydi?
                   </div>
                   <div className="text-sm sm:text-base font-semibold text-white">
@@ -1481,7 +1481,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                 </div>
 
                 <div className="p-4 sm:p-5 rounded-2xl bg-white/[0.03] border-l-4 border-mint border-r border-t border-b border-white/10 space-y-1">
-                  <div className="text-xs font-bold text-mint">
+                  <div className="text-xs font-bold text-emerald-300">
                     Nima uchun to‘laydi?
                   </div>
                   <div className="text-sm sm:text-base font-semibold text-white">
@@ -1493,7 +1493,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                 </div>
 
                 <div className="p-4 sm:p-5 rounded-2xl bg-white/[0.03] border-l-4 border-mint border-r border-t border-b border-white/10 space-y-1">
-                  <div className="text-xs font-bold text-mint">
+                  <div className="text-xs font-bold text-emerald-300">
                     Free (Bepul) rejada nima bor?
                   </div>
                   <div className="text-sm sm:text-base font-semibold text-white">
@@ -1529,7 +1529,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
             {/* Terminal Header */}
             <div className="p-4 bg-slate-900/90 border-b border-white/10 flex flex-wrap items-center justify-between gap-3">
               <div className="flex items-center gap-2">
-                <Terminal className="w-4 h-4 text-path" aria-hidden="true" />
+                <Terminal className="w-4 h-4 text-pitch-cyan" aria-hidden="true" />
                 <span className="font-mono text-xs text-slate-300 font-bold">bilimyol-core-api</span>
               </div>
 
@@ -1751,7 +1751,7 @@ SELECT public.submit_answer_attempt(
                     onClick={handleCancelQuestion}
                     className="px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 border border-white/15 text-xs font-semibold text-slate-200 inline-flex items-center gap-1.5 cursor-pointer transition-colors focus-visible:outline-2 focus-visible:outline-path"
                   >
-                    <XCircle className="w-3.5 h-3.5 text-coral" aria-hidden="true" />
+                    <XCircle className="w-3.5 h-3.5 text-rose-300" aria-hidden="true" />
                     <span>Bekor qilish</span>
                   </button>
                 </div>
@@ -1764,7 +1764,7 @@ SELECT public.submit_answer_attempt(
                   className="p-4 rounded-2xl bg-rose-950/70 border border-coral/50 text-xs sm:text-sm text-rose-100 space-y-3"
                 >
                   <div className="flex items-start gap-2">
-                    <AlertTriangle className="w-4 h-4 text-coral shrink-0 mt-0.5" aria-hidden="true" />
+                    <AlertTriangle className="w-4 h-4 text-rose-300 shrink-0 mt-0.5" aria-hidden="true" />
                     <div className="space-y-1">
                       <p className="font-semibold">
                         {chatError.isTimeout

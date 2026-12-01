@@ -39,7 +39,7 @@ export function ForgotPasswordView({ onNavigateLogin }: { onNavigateLogin: () =>
         </div>
       ) : (
         <form onSubmit={submit} className="space-y-4">
-          {error && <p role="alert" className="rounded-xl bg-rose-50 p-3 text-sm text-coral">{displayError(error, t)}</p>}
+          {error && <p role="alert" className="rounded-xl border border-[var(--status-rose-border)] bg-[var(--status-rose-bg)] p-3 text-sm font-medium text-[var(--status-rose-fg)]">{displayError(error, t)}</p>}
           <label className="block text-sm font-bold">{t('auth.email')}
             <input type="email" className="form-input mt-1.5 px-3.5 font-normal" autoComplete="email" required
               placeholder={t('auth.emailPlaceholder')} value={email} onChange={(event) => setEmail(event.target.value)} />

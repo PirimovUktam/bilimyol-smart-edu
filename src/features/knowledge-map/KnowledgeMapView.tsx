@@ -123,6 +123,26 @@ export function KnowledgeMapView({ onProceedToRoadmap, onStartPlacement, onChoos
           <Button onClick={onProceedToRoadmap} rightIcon={<ArrowRight aria-hidden="true" className="size-4" />}>{t('path.path')}</Button>
         }
       />
+
+      <nav
+        aria-label={t('path.viewSwitcher')}
+        className="inline-flex w-full max-w-md rounded-2xl border border-hairline bg-paper p-1 shadow-2xs"
+      >
+        <button
+          type="button"
+          onClick={onProceedToRoadmap}
+          className="min-h-11 flex-1 cursor-pointer rounded-xl px-4 py-2 text-xs font-bold text-slatefine transition-colors hover:bg-sand hover:text-ink sm:text-sm"
+        >
+          {t('path.path')}
+        </button>
+        <button
+          type="button"
+          aria-current="page"
+          className="min-h-11 flex-1 cursor-pointer rounded-xl bg-[var(--cta-primary)] px-4 py-2 text-xs font-extrabold text-white shadow-xs transition-colors sm:text-sm"
+        >
+          {t('path.map')}
+        </button>
+      </nav>
       {!course ? (
         <Card className="space-y-4">
           <SectionState title={t('courses.chooseFirst')} />
@@ -257,10 +277,10 @@ export function KnowledgeMapView({ onProceedToRoadmap, onStartPlacement, onChoos
                           className={
                             'grid size-11 shrink-0 place-items-center rounded-2xl ' +
                             (isCompleted
-                              ? 'bg-emerald-50 text-mint'
+                              ? 'bg-[var(--status-emerald-bg)] text-[var(--status-emerald-fg)]'
                               : isLocked
-                              ? 'bg-slate-100 text-slatefine'
-                              : 'bg-indigo-50 text-brand')
+                              ? 'bg-sand text-slatefine'
+                              : 'bg-[var(--status-blue-bg)] text-[var(--status-blue-fg)]')
                           }
                         >
                           <Icon aria-hidden="true" className="size-5" />

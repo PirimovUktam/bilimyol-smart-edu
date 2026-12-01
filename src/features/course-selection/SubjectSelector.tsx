@@ -22,11 +22,11 @@ interface SubjectSelectorProps {
 }
 
 const subjects: Record<Course['subject'], { icon: LucideIcon; tone: string; category: string }> = {
-  mathematics: { icon: Calculator, tone: 'bg-gradient-to-br from-indigo-500/30 to-purple-600/30 text-indigo-200 ring-1 ring-purple-400/40', get category() { return t('courses.science'); } },
-  english: { icon: Headphones, tone: 'bg-gradient-to-br from-pink-500/30 to-rose-600/30 text-pink-200 ring-1 ring-pink-400/40', get category() { return t('courses.foreign'); } },
-  it: { icon: Code2, tone: 'bg-gradient-to-br from-cyan-500/30 to-blue-600/30 text-cyan-200 ring-1 ring-cyan-400/40', get category() { return t('shell.programming'); } },
-  logic: { icon: Brain, tone: 'bg-gradient-to-br from-amber-500/30 to-orange-600/30 text-amber-200 ring-1 ring-amber-400/40', get category() { return t('shell.thinking'); } },
-  other: { icon: BookOpen, tone: 'bg-gradient-to-br from-emerald-500/30 to-teal-600/30 text-emerald-200 ring-1 ring-emerald-400/40', get category() { return t('courses.general'); } },
+  mathematics: { icon: Calculator, tone: 'bg-[var(--status-blue-bg)] text-[var(--status-blue-fg)] border border-[var(--status-blue-border)]', get category() { return t('courses.science'); } },
+  english: { icon: Headphones, tone: 'bg-[var(--status-rose-bg)] text-[var(--status-rose-fg)] border border-[var(--status-rose-border)]', get category() { return t('courses.foreign'); } },
+  it: { icon: Code2, tone: 'bg-[var(--status-teal-bg)] text-[var(--status-teal-fg)] border border-[var(--status-teal-border)]', get category() { return t('shell.programming'); } },
+  logic: { icon: Brain, tone: 'bg-[var(--status-amber-bg)] text-[var(--status-amber-fg)] border border-[var(--status-amber-border)]', get category() { return t('shell.thinking'); } },
+  other: { icon: BookOpen, tone: 'bg-[var(--status-emerald-bg)] text-[var(--status-emerald-fg)] border border-[var(--status-emerald-border)]', get category() { return t('courses.general'); } },
 };
 
 export function SubjectSelector({
@@ -41,7 +41,7 @@ export function SubjectSelector({
   return (
     <div className={'space-y-4 ' + className} aria-busy={Boolean(isLoading)}>
       {error && (
-        <p role="alert" className="rounded-2xl border border-coral/25 bg-rose-50 p-3.5 text-sm font-semibold text-coral">
+        <p role="alert" className="rounded-2xl border border-[var(--status-rose-border)] bg-[var(--status-rose-bg)] p-3.5 text-sm font-semibold text-[var(--status-rose-fg)]">
           {error}
         </p>
       )}
@@ -73,10 +73,10 @@ export function SubjectSelector({
               aria-pressed={selected}
               aria-label={t('dynamic.selectSubject', { title: courseTitle }) + (selected ? t('dynamic.selectedSuffix') : '')}
               onClick={() => void onSelect(course.id)}
-              style={{ animationDelay: `${index * 90}ms` }}
+              style={{ animationDelay: `${index * 100}ms` }}
               className={
                 'fade-up edtech-card-hover group flex min-w-0 cursor-pointer flex-col justify-between p-5 text-left disabled:cursor-not-allowed disabled:opacity-65 ' +
-                (selected ? 'border-purple-400! bg-purple-500/15! ring-2 ring-purple-400/40' : '')
+                (selected ? 'border-brand bg-[var(--status-purple-bg)] ring-2 ring-brand/35' : '')
               }
             >
               {/* (a) Top: Colored Icon Container + Category/Selection Badge */}
@@ -85,12 +85,12 @@ export function SubjectSelector({
                   <Icon aria-hidden="true" className="size-6" />
                 </span>
                 {selected ? (
-                  <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500/20 border border-emerald-400/40 px-3 py-1 text-[11px] font-bold text-emerald-300">
+                  <span className="inline-flex items-center gap-1 rounded-full bg-[var(--status-emerald-bg)] border border-[var(--status-emerald-border)] px-3 py-1 text-[11px] font-bold text-[var(--status-emerald-fg)]">
                     <Check aria-hidden="true" className="size-3.5" />
                     <span>{t('courses.selected')}</span>
                   </span>
                 ) : (
-                  <span className="highlight !py-1 !px-2.5 !text-[11px]">
+                  <span className="highlight py-1 px-2.5 text-[11px]">
                     {category}
                   </span>
                 )}
@@ -130,7 +130,7 @@ export function SubjectSelector({
                       : t('courses.noLessonCount')}
                   </span>
                 </span>
-                <span className="commonBtn !px-3.5 !py-2 text-xs">
+                <span className="commonBtn px-3.5 py-2 text-xs">
                   <span>{selected ? t('courses.continue') : t('dynamic.select')}</span>
                   <ArrowRight aria-hidden="true" className="size-3.5 transition-transform group-hover:translate-x-0.5" />
                 </span>

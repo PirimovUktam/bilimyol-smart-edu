@@ -695,19 +695,19 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       return;
     }
     if (get().isEvaluatingAnswer) return;
-    if (!currentLesson.requiresMastery && !hasPassedRequiredQuestions(currentLesson, get().answeredQuestionIds)) {
-      set({ error: 'Darsni yakunlash uchun barcha yaroqli sinov savollariga to‘g‘ri javob bering. Savol yetishmasa, darsni qayta oching.' });
+    const isRu = usePreferences.getState().language === 'ru';
+    const unansweredMessage = isRu
+      ? 'Для завершения урока правильно ответьте на все вопросы. Перейдите к неотвеченным шагам.'
+      : 'Darsni yakunlash uchun barcha yaroqli sinov savollariga to‘g‘ri javob bering. Savol yetishmasa, darsni qayta oching.';
+    if (!hasPassedRequiredQuestions(currentLesson, get().answeredQuestionIds)) {
+      set({ error: unansweredMessage });
       return;
     }
     const activeQuestion = currentLesson.steps[currentStepIndex].interactiveQuestion;
-    const isAnsweredSelfAssessed = Boolean(
-      activeQuestion &&
-      (activeQuestion.questionType === 'speaking_prompt' || activeQuestion.questionType === 'writing_prompt') &&
-      get().answeredQuestionIds.includes(activeQuestion.id)
-    );
-    // Final quizzes keep their existing submitAnswer completion flow; answered
-    // self-assessed prompts allow reviewing the model/rubric before completing.
-    if (activeQuestion && !isAnsweredSelfAssessed) return;
+    if (activeQuestion && !get().answeredQuestionIds.includes(activeQuestion.id)) {
+      set({ error: unansweredMessage });
+      return;
+    }
 
     const requestSession = sessionToken;
     const requestEvaluation = evaluationToken = {};

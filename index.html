@@ -2,12 +2,12 @@
 <html lang="uz" data-theme="light" class="h-full antialiased">
   <head>
     <meta charset="UTF-8" />
-    <script>(()=>{let t='light',l='uz';try{if(localStorage.getItem('bilimyol.theme')==='dark')t='dark';if(localStorage.getItem('bilimyol.language')==='ru')l='ru'}catch{}document.documentElement.dataset.theme=t;document.documentElement.classList.toggle('dark',t==='dark');document.documentElement.lang=l;document.documentElement.style.colorScheme=t})();</script>
+    <meta name="theme-color" content="#F5F6FC" />
+    <script>(()=>{let t='light',l='uz';try{if(localStorage.getItem('bilimyol.theme')==='dark')t='dark';if(localStorage.getItem('bilimyol.language')==='ru')l='ru'}catch{}document.documentElement.dataset.theme=t;document.documentElement.classList.toggle('dark',t==='dark');document.documentElement.lang=l;document.documentElement.style.colorScheme=t;document.querySelector?.('meta[name="theme-color"]')?.setAttribute('content',t==='dark'?'#101426':'#F5F6FC')})();</script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>BilimYo‘l Smart Edu — Shaxsiylashtirilgan Ta'lim Platformasi</title>
     <meta name="description" content="BilimYo‘l Smart Edu — Sun'iy intellekt va moslashuvchan yo‘l xaritasi asosida har bir o‘quvchiga individual bilim beruvchi zamonaviy platforma." />
-    <meta name="theme-color" content="#090C22" />
     <meta property="og:title" content="BilimYo‘l Smart Edu — Shaxsiy ta'lim yo‘li" />
     <meta property="og:description" content="AI yordamida shaxsiylashtirilgan ta'lim: diagnostika, adaptiv yo‘l, interaktiv darslar va Yo‘lchi AI mentori." />
     <meta property="og:type" content="website" />
@@ -21,7 +21,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link id="bilimyol-fonts" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" media="print">
   </head>
-  <body class="h-full min-h-screen selection:bg-[#8B5CF6] selection:text-white">
+  <body class="h-full min-h-screen selection:bg-[#4F46E5] selection:text-white">
     <div id="root" class="min-h-screen flex flex-col"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

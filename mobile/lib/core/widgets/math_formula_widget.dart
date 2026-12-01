@@ -14,6 +14,7 @@ class MathFormulaWidget extends StatelessWidget {
   final bool centered;
   final double fontSize;
   final Color? color;
+  final String? semanticLabel;
 
   const MathFormulaWidget({
     super.key,
@@ -22,7 +23,25 @@ class MathFormulaWidget extends StatelessWidget {
     this.centered = false,
     this.fontSize = 16,
     this.color,
+    this.semanticLabel,
   });
+
+  static String _readableFormulaLabel(String raw) {
+    return raw
+        .replaceAll(r'\times', ' × ')
+        .replaceAll(r'\cdot', ' · ')
+        .replaceAll(r'\div', ' ÷ ')
+        .replaceAll(r'\pm', ' ± ')
+        .replaceAll(r'\le', ' ≤ ')
+        .replaceAll(r'\ge', ' ≥ ')
+        .replaceAll(r'\neq', ' ≠ ')
+        .replaceAll(r'\frac', '')
+        .replaceAll(r'\sqrt', 'sqrt')
+        .replaceAll('{', '(')
+        .replaceAll('}', ')')
+        .replaceAll(RegExp(r'\s+'), ' ')
+        .trim();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -56,10 +75,15 @@ class MathFormulaWidget extends StatelessWidget {
       ),
     );
 
-    final scrollable = SingleChildScrollView(
-      scrollDirection: Axis.horizontal,
-      physics: const BouncingScrollPhysics(),
-      child: mathWidget,
+    final scrollable = Semantics(
+      container: true,
+      label: semanticLabel ?? _readableFormulaLabel(trimmed),
+      excludeSemantics: true,
+      child: SingleChildScrollView(
+        scrollDirection: Axis.horizontal,
+        physics: const BouncingScrollPhysics(),
+        child: mathWidget,
+      ),
     );
 
     if (centered) {

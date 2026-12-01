@@ -53,24 +53,24 @@ const STEP_META: Record<
     titleKey: 'adaptive.stepPractice',
     descKey: 'adaptive.stepPracticeDesc',
     accent: 'from-amber-500 to-orange-500 text-white',
-    ring: 'border-amber-500/40 bg-amber-500/10',
-    badge: 'text-amber-600',
+    ring: 'border-[var(--status-amber-border)] bg-[var(--status-amber-bg)]',
+    badge: 'text-[var(--status-amber-fg)]',
   },
   progress: {
     titleKey: 'adaptive.stepProgress',
     descKey: 'adaptive.stepProgressDesc',
     accent: 'from-emerald-500 to-teal-600 text-white',
-    ring: 'border-emerald-500/40 bg-emerald-500/10',
-    badge: 'text-mint',
+    ring: 'border-[var(--status-emerald-border)] bg-[var(--status-emerald-bg)]',
+    badge: 'text-[var(--status-emerald-fg)]',
   },
 };
 
 const FACTOR_META: Record<ExplainableFactorKey, { icon: LucideIcon; labelKey: MessageKey; tone: string }> = {
-  goal: { icon: Target, labelKey: 'adaptive.factorGoal', tone: 'text-brand bg-brand/10 border-brand/20' },
-  skill_profile: { icon: Compass, labelKey: 'adaptive.factorSkillProfile', tone: 'text-path bg-path/10 border-path/25' },
-  knowledge_level: { icon: Gauge, labelKey: 'adaptive.factorKnowledgeLevel', tone: 'text-mint bg-mint/10 border-mint/25' },
-  error_pattern: { icon: AlertCircle, labelKey: 'adaptive.factorErrorPattern', tone: 'text-coral bg-coral/10 border-coral/25' },
-  learning_speed: { icon: Zap, labelKey: 'adaptive.factorLearningSpeed', tone: 'text-amber-600 bg-amber-500/10 border-amber-500/25' },
+  goal: { icon: Target, labelKey: 'adaptive.factorGoal', tone: 'text-[var(--status-blue-fg)] bg-[var(--status-blue-bg)] border-[var(--status-blue-border)]' },
+  skill_profile: { icon: Compass, labelKey: 'adaptive.factorSkillProfile', tone: 'text-[var(--status-teal-fg)] bg-[var(--status-teal-bg)] border-[var(--status-teal-border)]' },
+  knowledge_level: { icon: Gauge, labelKey: 'adaptive.factorKnowledgeLevel', tone: 'text-[var(--status-emerald-fg)] bg-[var(--status-emerald-bg)] border-[var(--status-emerald-border)]' },
+  error_pattern: { icon: AlertCircle, labelKey: 'adaptive.factorErrorPattern', tone: 'text-[var(--status-rose-fg)] bg-[var(--status-rose-bg)] border-[var(--status-rose-border)]' },
+  learning_speed: { icon: Zap, labelKey: 'adaptive.factorLearningSpeed', tone: 'text-[var(--status-amber-fg)] bg-[var(--status-amber-bg)] border-[var(--status-amber-border)]' },
   daily_time: { icon: Clock, labelKey: 'adaptive.factorDailyTime', tone: 'text-brand-dark bg-sand border-hairline' },
 };
 
@@ -152,9 +152,9 @@ export function AdaptiveCyclePanel({
                     className={
                       'rounded-full px-2 py-0.5 text-[10px] font-extrabold uppercase tracking-wide ' +
                       (isActive
-                        ? 'bg-brand/15 text-brand'
+                        ? 'bg-[var(--status-blue-bg)] text-[var(--status-blue-fg)]'
                         : isCompleted
-                        ? 'bg-mint/15 text-mint'
+                        ? 'bg-[var(--status-emerald-bg)] text-[var(--status-emerald-fg)]'
                         : 'bg-sand text-slatefine')
                     }
                   >

@@ -95,7 +95,7 @@ export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning 
       ) : result ? (
         <Card className="fade-up space-y-5" padding="md">
           <div className="flex items-center gap-3">
-            <span className="grid size-12 place-items-center rounded-2xl bg-emerald-50 text-mint">
+            <span className="grid size-12 place-items-center rounded-2xl bg-[var(--status-emerald-bg)] text-[var(--status-emerald-fg)]">
               <ClipboardCheck aria-hidden="true" className="size-7" />
             </span>
             <div>
@@ -261,12 +261,12 @@ export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning 
               ))}
             </fieldset>
             {notice && (
-              <p role="status" aria-live="polite" className="rounded-2xl border border-amber-200 bg-amber-50 p-3.5 text-sm font-medium text-amber-900">
+              <p role="status" aria-live="polite" className="rounded-2xl border border-[var(--status-amber-border)] bg-[var(--status-amber-bg)] p-3.5 text-sm font-medium text-[var(--status-amber-fg)]">
                 {notice}
               </p>
             )}
             {error && (
-              <div role="alert" className="space-y-2 rounded-2xl bg-rose-50 p-3.5 text-sm text-coral">
+              <div role="alert" className="space-y-2 rounded-2xl border border-[var(--status-rose-border)] bg-[var(--status-rose-bg)] p-3.5 text-sm text-[var(--status-rose-fg)]">
                 <p>{error}</p>
                 <Button variant="ghost" size="sm" onClick={() => init(courseId)}>{t('assessment.reload')}</Button>
               </div>

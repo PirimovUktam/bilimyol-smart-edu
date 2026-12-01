@@ -80,7 +80,7 @@ export function DictionaryLookup() {
       </label>
       <Button type="submit" isLoading={loading} disabled={!word.trim()} leftIcon={<Search aria-hidden="true" className="size-4" />}>{t('tutor.searchWord')}</Button>
     </form>
-    {error && <p role="alert" className="rounded-xl bg-rose-50 p-3 text-sm text-coral">{error}</p>}
+    {error && <p role="alert" className="rounded-xl border border-[var(--status-rose-border)] bg-[var(--status-rose-bg)] p-3 text-sm font-medium text-[var(--status-rose-fg)]">{error}</p>}
     {result && <section aria-live="polite" className="rounded-card border border-hairline bg-canvas p-4">
       <h3 lang="en" className="font-display text-xl font-bold">{result.word} <span className="text-sm text-slatefine">{result.entry.phonetic}</span></h3>
       <ol lang="en" className="mt-3 space-y-3">{result.entry.definitions.map(({ partOfSpeech, definition, example }, index) => <li key={index}>

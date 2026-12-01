@@ -496,7 +496,7 @@ export const AdminDashboardView: React.FC = () => {
           onClick={() => startTransition(() => { setActiveTab('courses'); setPage(0); })}
           className={`px-4 py-2 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer ${
             activeTab === 'courses'
-              ? 'bg-brand text-white shadow-md shadow-brand/20'
+              ? 'bg-[var(--cta-primary)] text-white shadow-md shadow-brand/20'
               : 'bg-secondary/60 text-muted-foreground hover:bg-secondary hover:text-foreground'
           }`}
         >
@@ -509,7 +509,7 @@ export const AdminDashboardView: React.FC = () => {
           onClick={() => startTransition(() => { setActiveTab('skills'); setPage(0); })}
           className={`px-4 py-2 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer ${
             activeTab === 'skills'
-              ? 'bg-path text-white shadow-md shadow-path/20'
+              ? 'bg-[#0E7490] text-white shadow-md shadow-path/20'
               : 'bg-secondary/60 text-muted-foreground hover:bg-secondary hover:text-foreground'
           }`}
         >
@@ -522,7 +522,7 @@ export const AdminDashboardView: React.FC = () => {
           onClick={() => startTransition(() => { setActiveTab('lessons'); setPage(0); })}
           className={`px-4 py-2 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer ${
             activeTab === 'lessons'
-              ? 'bg-mint text-white shadow-md shadow-mint/20'
+              ? 'bg-[#047857] text-white shadow-md shadow-mint/20'
               : 'bg-secondary/60 text-muted-foreground hover:bg-secondary hover:text-foreground'
           }`}
         >
@@ -535,7 +535,7 @@ export const AdminDashboardView: React.FC = () => {
           onClick={() => startTransition(() => { setActiveTab('questions'); setPage(0); })}
           className={`px-4 py-2 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer ${
             activeTab === 'questions'
-              ? 'bg-amber-600 text-white shadow-md shadow-amber-600/20'
+              ? 'bg-[#B45309] text-white shadow-md shadow-amber-600/20'
               : 'bg-secondary/60 text-muted-foreground hover:bg-secondary hover:text-foreground'
           }`}
         >
@@ -825,8 +825,8 @@ export const AdminDashboardView: React.FC = () => {
                       onClick={() => handleTogglePublish(l.id, l.isPublished)}
                       className={`px-2.5 py-1 rounded-lg text-xs font-bold border transition-colors flex items-center gap-1 cursor-pointer ${
                         l.isPublished
-                          ? 'bg-amber-50 text-amber-700 border-amber-200 hover:bg-amber-100'
-                          : 'bg-mint/10 text-mint border-mint/25 hover:bg-mint/10'
+                          ? 'bg-[var(--status-amber-bg)] text-[var(--status-amber-fg)] border-[var(--status-amber-border)] hover:opacity-90'
+                          : 'bg-[var(--status-emerald-bg)] text-[var(--status-emerald-fg)] border-[var(--status-emerald-border)] hover:opacity-90'
                       }`}
                     >
                       {l.isPublished ? <EyeOff className="w-3.5 h-3.5" /> : <Eye className="w-3.5 h-3.5" />}
@@ -967,7 +967,7 @@ export const AdminDashboardView: React.FC = () => {
                     </div>
                     <p className="text-sm font-semibold text-foreground">{q.text}</p>
                     {q.formulaLatex && (
-                      <div className="text-xs font-mono text-brand bg-brand/50 px-2 py-0.5 rounded mt-1 inline-block">
+                      <div className="text-xs font-mono text-[var(--status-blue-fg)] bg-[var(--status-blue-bg)] px-2 py-0.5 rounded mt-1 inline-block">
                         {q.formulaLatex}
                       </div>
                     )}

@@ -47,7 +47,7 @@ export function RegisterView({ onNavigateLogin }: { onNavigateLogin: () => void 
         </p><ConfirmationResend email={email} /></div>
       ) : (
         <form onSubmit={submit} className="space-y-4">
-          {error && <p role="alert" className="rounded-xl bg-rose-50 p-3 text-sm text-coral">{displayError(error, t)}</p>}
+          {error && <p role="alert" className="rounded-xl border border-[var(--status-rose-border)] bg-[var(--status-rose-bg)] p-3 text-sm font-medium text-[var(--status-rose-fg)]">{displayError(error, t)}</p>}
           <div className="grid gap-3 sm:grid-cols-2">
             <label className="block text-sm font-bold">{t('auth.firstName')}
               <input className="form-input mt-1.5 px-3.5 font-normal" value={firstName}

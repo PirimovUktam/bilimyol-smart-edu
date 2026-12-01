@@ -85,9 +85,9 @@ export const AILessonGeneratingCard: React.FC<AILessonGeneratingCardProps> = ({
               <div className="space-y-2">
                 <h2 className="text-xl sm:text-2xl font-black text-ink tracking-tight">{t('lesson.openFailed')}</h2>
                 <p className="text-xs font-semibold text-slatefine">
-                  {courseTitle} • <span className="text-slate-700">{topic}</span>
+                  {courseTitle} • <span className="text-ink">{topic}</span>
                 </p>
-                <div className="p-3.5 rounded-2xl bg-rose-50/80 border border-rose-200/90 text-coral text-xs font-medium text-left leading-relaxed">
+                <div className="p-3.5 rounded-2xl bg-[var(--status-rose-bg)] border border-[var(--status-rose-border)] text-[var(--status-rose-fg)] text-xs font-medium text-left leading-relaxed">
                   {displayErrorMessage}
                 </div>
               </div>
@@ -122,7 +122,7 @@ export const AILessonGeneratingCard: React.FC<AILessonGeneratingCardProps> = ({
                 <div>
                   <h2 className="text-2xl font-black text-ink tracking-tight">{t('lesson.generating')}</h2>
                   <p className="text-xs font-semibold text-slatefine mt-1">
-                    {courseTitle} • <span className="text-blue-600 font-bold">{topic}</span>
+                    {courseTitle} • <span className="text-brand font-bold">{topic}</span>
                   </p>
                 </div>
               </div>
@@ -130,11 +130,11 @@ export const AILessonGeneratingCard: React.FC<AILessonGeneratingCardProps> = ({
               {/* Indeterminate Animated Progress Bar */}
               <div className="space-y-2">
                 <div className="flex items-center justify-between text-xs font-bold text-slatefine">
-                  <span className="flex items-center gap-1.5 text-blue-600">
+                  <span className="flex items-center gap-1.5 text-brand">
                     <Loader2 className="w-3.5 h-3.5 animate-spin" />{t('lesson.analyzing')}</span>
-                  <span className="text-slate-400 font-semibold text-[11px]">{t('lesson.wait')}</span>
+                  <span className="text-slatefine font-semibold text-[11px]">{t('lesson.wait')}</span>
                 </div>
-                <div className="h-2.5 w-full bg-slate-100 rounded-full overflow-hidden relative">
+                <div className="h-2.5 w-full bg-sand rounded-full overflow-hidden relative">
                   <motion.div
                     className="absolute top-0 bottom-0 w-1/3 bg-gradient-to-r from-blue-600 via-brand to-path rounded-full"
                     animate={{
@@ -151,17 +151,17 @@ export const AILessonGeneratingCard: React.FC<AILessonGeneratingCardProps> = ({
               </div>
 
               {/* Pedagogical Feature Pills */}
-              <div className="pt-4 border-t border-slate-100 grid grid-cols-1 gap-2 text-xs font-semibold text-slate-700">
+              <div className="pt-4 border-t border-hairline grid grid-cols-1 gap-2 text-xs font-semibold text-ink">
                 <div className="flex items-center gap-2">
                   <Target className="w-4 h-4 text-mint shrink-0" />
                   <span>{t('lesson.matched')}</span>
                 </div>
                 <div className="flex items-center gap-2">
-                  <Lightbulb className="w-4 h-4 text-amber-500 shrink-0" />
+                  <Lightbulb className="w-4 h-4 text-amber shrink-0" />
                   <span>{t('lesson.examples')}</span>
                 </div>
                 <div className="flex items-center gap-2">
-                  <Zap className="w-4 h-4 text-blue-600 shrink-0" />
+                  <Zap className="w-4 h-4 text-brand shrink-0" />
                   <span>{t('lesson.finalQuiz')}</span>
                 </div>
               </div>
@@ -172,7 +172,7 @@ export const AILessonGeneratingCard: React.FC<AILessonGeneratingCardProps> = ({
                   <button
                     type="button"
                     onClick={onCancel}
-                    className="text-xs text-slate-400 hover:text-slate-700 font-semibold transition-colors cursor-pointer"
+                    className="text-xs text-slatefine hover:text-ink font-semibold transition-colors cursor-pointer"
                   >{t('lesson.cancelWait')}</button>
                 </div>
               )}

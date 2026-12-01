@@ -56,7 +56,7 @@ export function ResetPasswordView({ onNavigateLogin }: { onNavigateLogin: () => 
 
   return (
     <AuthLayout title={t('auth.setPassword')} subtitle={t('auth.setPasswordDescription')}>
-      {error && <p role="alert" className="mb-4 rounded-xl bg-rose-50 p-3 text-sm text-coral">{displayError(error, t)}</p>}
+      {error && <p role="alert" className="mb-4 rounded-xl border border-[var(--status-rose-border)] bg-[var(--status-rose-bg)] p-3 text-sm font-medium text-[var(--status-rose-fg)]">{displayError(error, t)}</p>}
       {done ? (
         <p role="status" className="flex items-center gap-2 rounded-xl bg-mint/8 p-3 text-sm font-bold text-mint">
           <CheckCircle2 aria-hidden="true" className="size-5 shrink-0" />{t('auth.passwordUpdated')}

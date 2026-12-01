@@ -127,8 +127,8 @@ export function ProfileView({ onSignOut, onChooseSubject, onOpenLearningPlan, on
         description={t('profile.description')}
       />
 
-      <Card className="fade-up stagger-1 flex flex-wrap items-center gap-4 bg-gradient-to-r from-white via-white to-indigo-50/50" padding="md">
-        <Avatar name={name} className="size-15! text-lg! shadow-sm" />
+      <Card className="fade-up stagger-1 flex flex-wrap items-center gap-4 bg-paper border-hairline" padding="md">
+        <Avatar name={name} className="size-15 text-lg shadow-sm" />
         <div className="min-w-0 flex-1 space-y-1">
           <div className="flex flex-wrap items-center gap-2">
             <h2 className="heading break-words text-xl font-extrabold">{name || t('courses.student')}</h2>
@@ -433,7 +433,7 @@ function ReminderPreferences() {
 }
 
 function Feedback({ error, status }: { error: string; status: string }) {
-  if (error) return <p role="alert" className="rounded-2xl bg-rose-50 p-3.5 text-sm text-coral">{error}</p>;
-  if (status) return <p role="status" className="rounded-2xl bg-mint/10 p-3.5 text-sm font-semibold text-[#059669]">{status}</p>;
+  if (error) return <p role="alert" className="rounded-2xl border border-[var(--status-rose-border)] bg-[var(--status-rose-bg)] p-3.5 text-sm font-semibold text-[var(--status-rose-fg)]">{error}</p>;
+  if (status) return <p role="status" className="rounded-2xl border border-[var(--status-emerald-border)] bg-[var(--status-emerald-bg)] p-3.5 text-sm font-semibold text-[var(--status-emerald-fg)]">{status}</p>;
   return null;
 }

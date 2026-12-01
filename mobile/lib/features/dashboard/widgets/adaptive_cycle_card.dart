@@ -172,7 +172,9 @@ class AdaptiveCycleCard extends StatelessWidget {
                                       ),
                                       decoration: BoxDecoration(
                                         color: isDone
-                                            ? c.success
+                                            ? (c.isDark
+                                                ? c.success
+                                                : c.successText)
                                             : c.ctaPrimary,
                                         borderRadius: BorderRadius.circular(8),
                                       ),
@@ -181,7 +183,9 @@ class AdaptiveCycleCard extends StatelessWidget {
                                         style: AppTypography.mono(
                                           fontSize: 11,
                                           fontWeight: FontWeight.w800,
-                                          color: Colors.white,
+                                          color: isDone && c.isDark
+                                              ? c.canvas
+                                              : Colors.white,
                                         ),
                                       ),
                                     ),

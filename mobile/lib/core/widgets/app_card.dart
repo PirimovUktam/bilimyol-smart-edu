@@ -10,6 +10,8 @@ class AppCard extends StatelessWidget {
   final double borderWidth;
   final double borderRadius;
   final List<BoxShadow>? boxShadow;
+  final bool? semanticSelected;
+  final String? semanticLabel;
 
   const AppCard({
     super.key,
@@ -21,6 +23,8 @@ class AppCard extends StatelessWidget {
     this.borderWidth = 1.0,
     this.borderRadius = 20,
     this.boxShadow,
+    this.semanticSelected,
+    this.semanticLabel,
   });
 
   @override
@@ -28,36 +32,75 @@ class AppCard extends StatelessWidget {
     final c = AppSemanticColors.of(context);
     final disableAnimations =
         MediaQuery.maybeDisableAnimationsOf(context) ?? false;
-    final Widget cardBody = AnimatedContainer(
+    final radius = BorderRadius.circular(borderRadius);
+    final border = Border.all(
+      color: borderColor ?? c.hairline,
+      width: borderWidth,
+    );
+    final shadows = boxShadow ?? c.cardShadow;
+    final fillColor = backgroundColor ?? c.paper;
+
+    if (onTap != null) {
+      final effectivePadding = EdgeInsets.all(borderWidth).add(
+        padding ?? EdgeInsets.zero,
+      );
+      return Semantics(
+        container: true,
+        button: true,
+        selected: semanticSelected,
+        label: semanticLabel,
+        child: AnimatedContainer(
+          duration: disableAnimations
+              ? Duration.zero
+              : const Duration(milliseconds: 220),
+          curve: Curves.easeOutCubic,
+          decoration: BoxDecoration(
+            borderRadius: radius,
+            boxShadow: shadows,
+          ),
+          foregroundDecoration: BoxDecoration(
+            borderRadius: radius,
+            border: border,
+          ),
+          child: Material(
+            color: Colors.transparent,
+            borderRadius: radius,
+            clipBehavior: Clip.antiAlias,
+            child: Ink(
+              decoration: BoxDecoration(
+                color: fillColor,
+                borderRadius: radius,
+              ),
+              child: InkWell(
+                onTap: onTap,
+                borderRadius: radius,
+                splashFactory: disableAnimations
+                    ? NoSplash.splashFactory
+                    : null,
+                child: Padding(
+                  padding: effectivePadding,
+                  child: child,
+                ),
+              ),
+            ),
+          ),
+        ),
+      );
+    }
+
+    return AnimatedContainer(
       duration: disableAnimations
           ? Duration.zero
           : const Duration(milliseconds: 220),
       curve: Curves.easeOutCubic,
       padding: padding,
       decoration: BoxDecoration(
-        color: backgroundColor ?? c.paper,
-        borderRadius: BorderRadius.circular(borderRadius),
-        border: Border.all(
-          color: borderColor ?? c.hairline,
-          width: borderWidth,
-        ),
-        boxShadow: boxShadow ?? c.cardShadow,
+        color: fillColor,
+        borderRadius: radius,
+        border: border,
+        boxShadow: shadows,
       ),
       child: child,
     );
-
-    if (onTap != null) {
-      return Material(
-        color: Colors.transparent,
-        borderRadius: BorderRadius.circular(borderRadius),
-        child: InkWell(
-          onTap: onTap,
-          borderRadius: BorderRadius.circular(borderRadius),
-          child: cardBody,
-        ),
-      );
-    }
-
-    return cardBody;
   }
 }

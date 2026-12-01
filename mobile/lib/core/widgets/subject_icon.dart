@@ -33,9 +33,9 @@ SubjectVisual subjectVisual(SubjectType subject, AppSemanticColors c) {
       icon: subjectIcon(subject),
     ),
     SubjectType.english => SubjectVisual(
-      accent: c.isDark ? const Color(0xFFFB7185) : const Color(0xFFE11D48),
+      accent: c.isDark ? const Color(0xFFFB7185) : c.errorText,
       softBg: c.isDark ? const Color(0x26FB7185) : const Color(0x1AE11D48),
-      border: (c.isDark ? const Color(0xFFFB7185) : const Color(0xFFE11D48))
+      border: (c.isDark ? const Color(0xFFFB7185) : c.errorText)
           .withValues(alpha: 0.28),
       icon: subjectIcon(subject),
     ),

@@ -66,7 +66,7 @@ class AppButton extends StatelessWidget {
       case AppButtonVariant.outline:
         backgroundColor = c.paper;
         foregroundColor = c.ink;
-        borderSide = BorderSide(color: c.hairline, width: 1.2);
+        borderSide = BorderSide(color: c.slatefine, width: 1.2);
         break;
       case AppButtonVariant.ghost:
         backgroundColor = Colors.transparent;
@@ -84,6 +84,15 @@ class AppButton extends StatelessWidget {
           ),
         ];
         break;
+    }
+
+    final isDisabled = onPressed == null && !isLoading;
+    if (isDisabled && variant != AppButtonVariant.ghost) {
+      backgroundColor = c.subtle;
+      foregroundColor = c.slatefine;
+      gradient = null;
+      shadows = null;
+      borderSide = BorderSide(color: c.slatefine, width: 1.0);
     }
 
     final double verticalPadding = size == AppButtonSize.small
@@ -140,33 +149,59 @@ class AppButton extends StatelessWidget {
       ],
     );
 
-    return SizedBox(
-      width: isFullWidth ? double.infinity : null,
-      child: Material(
-        color: gradient == null ? backgroundColor : Colors.transparent,
-        borderRadius: BorderRadius.circular(14),
-        child: InkWell(
-          onTap: isLoading ? null : onPressed,
-          borderRadius: BorderRadius.circular(14),
-          child: AnimatedContainer(
-            duration: disableAnimations
-                ? Duration.zero
-                : const Duration(milliseconds: 200),
-            constraints: const BoxConstraints(minHeight: 44),
-            padding: EdgeInsets.symmetric(
-              vertical: verticalPadding,
-              horizontal: horizontalPadding,
+    final radius = BorderRadius.circular(14);
+
+    return Semantics(
+      container: true,
+      button: true,
+      enabled: !isLoading && onPressed != null,
+      child: SizedBox(
+        width: isFullWidth ? double.infinity : null,
+        child: AnimatedContainer(
+          duration: disableAnimations
+              ? Duration.zero
+              : const Duration(milliseconds: 200),
+          decoration: BoxDecoration(
+            borderRadius: radius,
+            boxShadow: onPressed == null ? null : shadows,
+          ),
+          child: Material(
+            color: Colors.transparent,
+            borderRadius: radius,
+            clipBehavior: Clip.antiAlias,
+            child: Ink(
+              decoration: BoxDecoration(
+                color: gradient == null ? backgroundColor : null,
+                gradient: gradient,
+                borderRadius: radius,
+                border: borderSide != null
+                    ? Border.all(
+                        color: borderSide.color,
+                        width: borderSide.width,
+                      )
+                    : null,
+              ),
+              child: InkWell(
+                onTap: isLoading ? null : onPressed,
+                borderRadius: radius,
+                splashFactory: disableAnimations
+                    ? NoSplash.splashFactory
+                    : null,
+                child: ConstrainedBox(
+                  constraints: const BoxConstraints(
+                    minWidth: 48,
+                    minHeight: 48,
+                  ),
+                  child: Padding(
+                    padding: EdgeInsets.symmetric(
+                      vertical: verticalPadding,
+                      horizontal: horizontalPadding,
+                    ),
+                    child: buttonContent,
+                  ),
+                ),
+              ),
             ),
-            decoration: BoxDecoration(
-              color: gradient == null ? backgroundColor : null,
-              gradient: gradient,
-              borderRadius: BorderRadius.circular(14),
-              border: borderSide != null
-                  ? Border.all(color: borderSide.color, width: borderSide.width)
-                  : null,
-              boxShadow: onPressed == null ? null : shadows,
-            ),
-            child: buttonContent,
           ),
         ),
       ),

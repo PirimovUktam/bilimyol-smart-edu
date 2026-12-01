@@ -289,12 +289,12 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
     });
 
     const iconBoxTone = done
-      ? 'bg-mint/15 text-[#6EE7B7]'
+      ? 'bg-[var(--status-emerald-bg)] text-[var(--status-emerald-fg)]'
       : locked
       ? 'bg-sand text-slatefine'
       : node.isReinforcement
-      ? 'bg-amber/15 text-[#FCD34D]'
-      : 'bg-brand/15 text-brand-dark';
+      ? 'bg-[var(--status-amber-bg)] text-[var(--status-amber-fg)]'
+      : 'bg-[var(--status-blue-bg)] text-[var(--status-blue-fg)]';
 
     const showLockNotice = locked && lockedNoticeNodeId === node.id;
     const isCheckpointNode = node.nodeKind === 'unit_checkpoint' || node.nodeKind === 'level_assessment';
@@ -321,7 +321,7 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
             (isActive
               ? 'timeline-current'
               : done
-              ? 'bg-emerald-500! text-white! border-emerald-500!'
+              ? 'timeline-done'
               : '')
           }
         >
@@ -331,7 +331,7 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
           onClick={locked ? () => setLockedNoticeNodeId(node.id) : undefined}
           className={
             'edtech-card-hover flex min-w-0 flex-col justify-between gap-4 ' +
-            (isActive ? 'ring-2 ring-brand/30 border-brand!' : '') +
+            (isActive ? 'ring-2 ring-brand/30 border-brand' : '') +
             (locked ? ' cursor-pointer' : '')
           }
           padding="md"
@@ -444,7 +444,7 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
               <span className="inline-flex items-center gap-1">
                 <Clock aria-hidden="true" className="size-3.5 text-brand" />
                 {node.estimatedMinutes}{' '}{t('courses.minutes')}</span>
-              {!done && !locked && <span className="inline-flex items-center gap-1 text-[#FCD34D]">
+              {!done && !locked && <span className="inline-flex items-center gap-1 text-[var(--status-amber-fg)]">
                 <Zap aria-hidden="true" className="size-3.5" />
                 +20 XP
               </span>}
@@ -706,6 +706,28 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
         }
       />
 
+      {ready && (
+        <nav
+          aria-label={t('path.viewSwitcher')}
+          className="inline-flex w-full max-w-md rounded-2xl border border-hairline bg-paper p-1 shadow-2xs"
+        >
+          <button
+            type="button"
+            aria-current="page"
+            className="min-h-11 flex-1 cursor-pointer rounded-xl bg-[var(--cta-primary)] px-4 py-2 text-xs font-extrabold text-white shadow-xs transition-colors sm:text-sm"
+          >
+            {t('path.path')}
+          </button>
+          <button
+            type="button"
+            onClick={onOpenKnowledgeMap}
+            className="min-h-11 flex-1 cursor-pointer rounded-xl px-4 py-2 text-xs font-bold text-slatefine transition-colors hover:bg-sand hover:text-ink sm:text-sm"
+          >
+            {t('path.map')}
+          </button>
+        </nav>
+      )}
+
       {!course ? (
         <Card className="space-y-4">
           <SectionState title={t('courses.chooseFirst')} />
@@ -732,11 +754,11 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
                 const current = id === foundation;
                 return (
                   <li key={id} aria-current={current ? 'step' : undefined} style={{ animationDelay: `${index * 80}ms` }} className="fade-up">
-                    <span className={'timeline-marker ' + (current ? 'timeline-current' : done ? 'bg-emerald-500! text-white! border-emerald-500!' : '')}>
+                    <span className={'timeline-marker ' + (current ? 'timeline-current' : done ? 'timeline-done' : '')}>
                       {done ? <Check aria-hidden="true" className="size-4" /> : index + 1}
                     </span>
                     <Card
-                      className={'edtech-card-hover flex min-w-0 flex-wrap items-center justify-between gap-4 ' + (current ? 'ring-2 ring-brand/30 border-brand!' : '')}
+                      className={'edtech-card-hover flex min-w-0 flex-wrap items-center justify-between gap-4 ' + (current ? 'ring-2 ring-brand/30 border-brand' : '')}
                       padding="sm"
                     >
                       <div className="space-y-1">
@@ -815,7 +837,7 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
               {lesson && (
                 <Button
                   variant="outline"
-                  className="min-h-11 w-fit border-white bg-white text-brand hover:bg-indigo-50"
+                  className="min-h-11 w-fit border-white bg-white text-[#4338CA] hover:bg-indigo-50"
                   onClick={() => onStartLesson(lesson)}
                   rightIcon={<ArrowRight aria-hidden="true" className="size-4" />}
                 >{t('courses.continue')}</Button>

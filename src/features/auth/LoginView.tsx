@@ -39,7 +39,7 @@ export function LoginView({ onNavigateRegister, onNavigateForgotPassword }: Logi
   return (
     <AuthLayout title={t('auth.welcome')} subtitle={t('auth.loginDescription')}>
       <form onSubmit={submit} className="space-y-4">
-        {error && <p role="alert" className="flex items-start gap-2 rounded-xl border border-coral/20 bg-rose-50 p-3 text-sm text-coral">
+        {error && <p role="alert" className="flex items-start gap-2 rounded-xl border border-[var(--status-rose-border)] bg-[var(--status-rose-bg)] p-3 text-sm font-medium text-[var(--status-rose-fg)]">
           <AlertCircle aria-hidden="true" className="mt-0.5 size-4 shrink-0" />{displayError(error, t)}
         </p>}
         {!isRemoteBackendConfigured() && (

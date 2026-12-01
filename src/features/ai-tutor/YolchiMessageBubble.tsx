@@ -117,7 +117,7 @@ export const YolchiMessageBubble = memo(({
       {!isYolchi && (
         <div
           aria-hidden="true"
-          className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-slate-100 text-slate-600"
+          className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-sand text-slatefine"
         >
           <User size={18} />
         </div>
@@ -139,11 +139,11 @@ export const YolchiTypingIndicator = () => (
   >
     <div
       aria-hidden="true"
-      className="flex h-7 w-7 items-center justify-center rounded-lg bg-indigo-50 text-indigo-600"
+      className="flex h-7 w-7 items-center justify-center rounded-lg bg-[var(--status-blue-bg)] text-[var(--status-blue-fg)]"
     >
       <Bot size={14} />
     </div>
-    <div className="flex items-center gap-1.5 rounded-2xl bg-slate-100 px-3.5 py-2">
+    <div className="flex items-center gap-1.5 rounded-2xl bg-sand px-3.5 py-2">
       {[0, 0.18, 0.36].map((delay, index) => (
         <motion.span
           key={index}
@@ -154,7 +154,7 @@ export const YolchiTypingIndicator = () => (
             delay,
             ease: 'easeInOut',
           }}
-          className="h-1.5 w-1.5 rounded-full bg-indigo-500"
+          className="h-1.5 w-1.5 rounded-full bg-brand"
         />
       ))}
     </div>

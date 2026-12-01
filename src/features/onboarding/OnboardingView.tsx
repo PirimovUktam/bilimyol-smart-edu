@@ -120,7 +120,7 @@ export function OnboardingView({ onComplete, onBack }: {
                     <span className="min-w-0 flex-1">
                       <span className="flex flex-wrap items-center justify-between gap-2">
                         <span className="heading text-sm font-extrabold">{option.label}</span>
-                        <span className="highlight !py-0.5 !px-2.5 !text-[10px]">{option.badge}</span>
+                        <span className="highlight py-0.5 px-2.5 text-[10px]">{option.badge}</span>
                       </span>
                       <span className="mt-1 block break-words text-sm leading-relaxed text-slatefine">
                         {option.description}
@@ -177,7 +177,7 @@ export function OnboardingView({ onComplete, onBack }: {
               </p>
             )}
             {error && (
-              <p role="alert" className="rounded-2xl bg-rose-50 p-3.5 text-sm text-coral">
+              <p role="alert" className="rounded-2xl border border-[var(--status-rose-border)] bg-[var(--status-rose-bg)] p-3.5 text-sm font-medium text-[var(--status-rose-fg)]">
                 {error}
               </p>
             )}

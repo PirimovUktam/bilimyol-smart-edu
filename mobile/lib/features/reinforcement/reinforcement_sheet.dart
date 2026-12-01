@@ -287,7 +287,8 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                           height: 1.35,
                         ),
                       ),
-                      if (q.formulaLatex != null) ...[
+                      if (q.formulaLatex != null &&
+                          q.formulaLatex!.trim().isNotEmpty) ...[
                         const SizedBox(height: 10),
                         Container(
                           width: double.infinity,
@@ -297,7 +298,7 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                             borderRadius: BorderRadius.circular(10),
                           ),
                           child: MathFormulaWidget(
-                            latex: q.formulaLatex!,
+                            latex: q.formulaLatex!.trim(),
                             centered: true,
                             fontSize: 15.5,
                           ),

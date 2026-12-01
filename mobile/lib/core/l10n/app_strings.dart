@@ -343,6 +343,7 @@ class AppStrings {
   String get continueLearning => _t('Davom etish', 'Продолжить');
   String get todayGoal => _t('Bugungi maqsad', 'Цель на сегодня');
   String get myCourses => _t('Mening kurslarim', 'Мои курсы');
+  String get myCoursesPill => _t('O‘quv yo‘nalishlari', 'Учебные направления');
   String get tabActive => _t('Aktiv', 'Активные');
   String get tabRecommended => _t('Tavsiya', 'Рекомендуем');
   String get tabAll => _t('Barchasi', 'Все');
@@ -397,6 +398,10 @@ class AppStrings {
   String get crossCourseLessonError => _t(
     'Ushbu dars boshqa fanga tegishli va ko‘rsatilmaydi.\nIltimos, yo‘nalishingizni tanlab qayta urinib ko‘ring.',
     'Этот урок относится к другому предмету и не может быть показан.\nПожалуйста, выберите ваш предмет и попробуйте снова.',
+  );
+  String switchCourseAndOpen(String courseName) => _t(
+    '$courseName faniga o‘tish va darsni ochish',
+    'Перейти к «$courseName» и открыть урок',
   );
   String stepOf(int current, int total) =>
       _t('Qadam $current / $total', 'Шаг $current / $total');

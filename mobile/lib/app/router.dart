@@ -308,7 +308,9 @@ final GoRouter appRouter = GoRouter(
     ),
     GoRoute(
       path: '/lesson',
-      builder: (context, state) => const InteractiveLessonScreen(),
+      builder: (context, state) => InteractiveLessonScreen(
+        initialLessonId: state.uri.queryParameters['lessonId'],
+      ),
       routes: [
         GoRoute(
           parentNavigatorKey: rootNavigatorKey,

@@ -169,7 +169,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
   onBackToRoadmap,
 }) => {
   const { language, t } = useTranslation();
-  const { activeCourse, activeCourseSkills } = useCourseStore();
+  const { activeCourse, activeCourseSkills, courses, selectCourseById } = useCourseStore();
   const { profile } = useLearnerStore();
   const { profile: account, isDemoMode } = useAuth();
   const roadmap = useRoadmapStore((state) => state.roadmap);
@@ -217,6 +217,10 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
   const [hasSubmittedCurrent, setHasSubmittedCurrent] = useState<boolean>(false);
   const [help, setHelp] = useState<'tutor' | 'dictionary' | null>(null);
   const [tutorRetryNonce, setTutorRetryNonce] = useState(0);
+  const [visitedStepIndices, setVisitedStepIndices] = useState<Set<number>>(() => new Set([0]));
+  const [switchingCourse, setSwitchingCourse] = useState(false);
+  const [switchCourseError, setSwitchCourseError] = useState<string | null>(null);
+  const activeLessonIdRef = useRef<string | null>(lessonId);
   const restoredSessionKey = useRef<string | null>(null);
   const requestedRoadmapKeyRef = useRef<string | null>(null);
   const [settledRoadmapKey, setSettledRoadmapKey] = useState<string | null>(null);
@@ -226,6 +230,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
   const productiveInputId = useId();
 
   useEffect(() => {
+    activeLessonIdRef.current = lessonId;
     loadLesson(lessonId);
     setPickedOption(null);
     setTextAnswer('');
@@ -235,10 +240,25 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     setCheckedRubricIds([]);
     setLocalInputError(null);
     setHasSubmittedCurrent(false);
+    setVisitedStepIndices(new Set([0]));
+    setSwitchingCourse(false);
+    setSwitchCourseError(null);
     // Leaving the lesson invalidates pending completion/profile work as well
     // as answer evaluation, even when no other lesson is opened next.
-    return () => clearSession();
+    return () => {
+      activeLessonIdRef.current = null;
+      clearSession();
+    };
   }, [lessonId, loadLesson, clearSession]);
+
+  useEffect(() => {
+    setVisitedStepIndices((prev) => {
+      if (prev.has(currentStepIndex)) return prev;
+      const next = new Set(prev);
+      next.add(currentStepIndex);
+      return next;
+    });
+  }, [currentStepIndex]);
 
   const activeQuestionId = currentLesson?.steps[currentStepIndex]?.interactiveQuestion?.id ?? '';
 
@@ -378,7 +398,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     ].slice(0, 3);
   }, [activeCourseSkills, currentLesson?.courseId, currentStep, interactiveQ, language, lastAnswerResult, profile?.scoresByCourse]);
 
-  if (isLoading) {
+  if (isLoading || (switchingCourse && !currentLesson)) {
     const loadingCourseTitle = activeCourse
       ? getLocalizedCourseTitle(activeCourse, language)
       : t('admin.subject');
@@ -418,17 +438,70 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     );
   }
 
-  // Cross-course isolation: refuse to render a lesson from a different course.
+  // Cross-course isolation: refuse to render a lesson from a different course,
+  // while offering a 1-tap course switch + reopen CTA so deep links are never a dead-end.
   if (!activeCourse || isLessonCourseMismatch(currentLesson, activeCourse)) {
+    const lessonCourse = courses.find((c) => c.id === currentLesson.courseId);
+    const targetCourseTitle = lessonCourse
+      ? getLocalizedCourseTitle(lessonCourse, language)
+      : currentLesson.courseId;
+    const handleSwitchToLessonCourse = async () => {
+      if (switchingCourse) return;
+      const targetCourseId = currentLesson.courseId;
+      const targetLessonId = lessonId;
+      setSwitchingCourse(true);
+      setSwitchCourseError(null);
+      try {
+        await selectCourseById(targetCourseId);
+        if (activeLessonIdRef.current !== targetLessonId) return;
+        if (useCourseStore.getState().activeCourse?.id !== targetCourseId) {
+          setSwitchCourseError(t('lesson.switchCourseFailed'));
+          return;
+        }
+        await loadLesson(targetLessonId);
+      } catch {
+        if (activeLessonIdRef.current === targetLessonId) {
+          setSwitchCourseError(t('lesson.switchCourseFailed'));
+        }
+      } finally {
+        if (activeLessonIdRef.current === targetLessonId) {
+          setSwitchingCourse(false);
+        }
+      }
+    };
+
     return (
       <div className="max-w-md mx-auto px-4 py-16 text-center">
-        <Card className="p-8 border-amber-200 bg-amber-50/50 shadow-lg">
-          <div className="w-14 h-14 rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center mx-auto mb-4">
-            <BookOpen className="w-8 h-8" />
+        <Card className="p-8 border-[var(--status-amber-border)] bg-[var(--status-amber-bg)] shadow-lg">
+          <div className="w-14 h-14 rounded-2xl bg-paper border border-[var(--status-amber-border)] text-[var(--status-amber-fg)] flex items-center justify-center mx-auto mb-4">
+            <BookOpen className="w-8 h-8" aria-hidden="true" />
           </div>
-          <h2 className="text-xl font-bold text-ink mb-2">{t('lesson.wrongCourse')}</h2>
-          <p className="text-sm text-slatefine mb-6">{t('lesson.wrongCourseDescription')}</p>
-          <Button variant="primary" onClick={onBackToRoadmap}>{t('lesson.backRoadmap')}</Button>
+          <h1 className="heading text-xl font-bold text-ink mb-2">{t('lesson.wrongCourse')}</h1>
+          <p className="text-sm text-graphite mb-6">{t('lesson.wrongCourseDescription')}</p>
+          {switchCourseError && (
+            <p
+              role="alert"
+              className="mb-4 rounded-xl border border-[var(--status-rose-border)] bg-[var(--status-rose-bg)] px-3 py-2 text-xs font-semibold text-[var(--status-rose-fg)]"
+            >
+              {switchCourseError}
+            </p>
+          )}
+          <div className="flex flex-col gap-2.5">
+            {lessonCourse && (
+              <Button
+                variant="primary"
+                isLoading={switchingCourse}
+                disabled={switchingCourse}
+                onClick={() => void handleSwitchToLessonCourse()}
+                rightIcon={<ArrowRight className="w-4 h-4" aria-hidden="true" />}
+              >
+                {t('lesson.switchCourseAndOpen', { course: targetCourseTitle })}
+              </Button>
+            )}
+            <Button variant="outline" disabled={switchingCourse} onClick={onBackToRoadmap}>
+              {t('lesson.backRoadmap')}
+            </Button>
+          </div>
         </Card>
       </div>
     );
@@ -443,6 +516,12 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
   const approvedStepMedia = currentStep.media ? readApprovedLessonMedia(currentStep.media) : undefined;
   const approvedQuestionMedia = interactiveQ?.media ? readApprovedLessonMedia(interactiveQ.media) : undefined;
   const isFinalStep = currentStepIndex === currentLesson.steps.length - 1;
+  const firstUnansweredQuizStepIdx = currentLesson.steps.findIndex((st, idx) => {
+    const q = st.interactiveQuestion;
+    if (!q || idx === currentStepIndex) return false;
+    return !answeredQuestionIds.includes(q.id);
+  });
+  const hasEarlierUnansweredQuiz = firstUnansweredQuizStepIdx >= 0;
   const qType = interactiveQ?.questionType ?? 'multiple_choice';
   const isTextQuestion = qType === 'text_input' || qType === 'fill_blank';
   const isFillBlank = qType === 'fill_blank';
@@ -709,9 +788,9 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
       )}
       {/* Honest disclosure when the AI edge function failed and a deterministic demo lesson is shown */}
       {currentLesson.isDeterministicFallback && (
-        <div className="p-4 bg-amber-50 border border-amber-200 rounded-2xl flex items-start gap-3">
-          <AlertTriangle className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" />
-          <div className="text-xs sm:text-sm text-amber-900 font-medium leading-relaxed">{t('lesson.demoNotice')}</div>
+        <div className="p-4 bg-[var(--status-amber-bg)] border border-[var(--status-amber-border)] rounded-2xl flex items-start gap-3">
+          <AlertTriangle className="w-5 h-5 text-[var(--status-amber-fg)] shrink-0 mt-0.5" aria-hidden="true" />
+          <div className="text-xs sm:text-sm text-[var(--status-amber-fg)] font-medium leading-relaxed">{t('lesson.demoNotice')}</div>
         </div>
       )}
       {isFormative && (
@@ -722,7 +801,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
       )}
 
       {error && (
-        <div role="alert" className="p-4 bg-amber-50 border border-amber-200 rounded-2xl text-sm text-amber-900">
+        <div aria-hidden="true" className="p-4 bg-[var(--status-amber-bg)] border border-[var(--status-amber-border)] rounded-2xl text-sm font-medium text-[var(--status-amber-fg)]">
           {error}
         </div>
       )}
@@ -747,26 +826,35 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
       {!isFoundation && <nav aria-label={t('lesson.steps')} className="flex flex-wrap items-center gap-2">
         {currentLesson.steps.map((st, idx) => {
           const isActive = currentStepIndex === idx;
-          const isPassed = currentStepIndex > idx;
+          const isPassed = st.interactiveQuestion
+            ? answeredQuestionIds.includes(st.interactiveQuestion.id)
+            : !isActive && visitedStepIndices.has(idx);
           const catInfo = st.interactiveQuestion ? stepCategoryLabels.interactive_question : (stepCategoryLabels[st.type] ?? stepCategoryLabels.concept);
           const IconComp = catInfo.icon;
 
           return (
             <button
               key={st.id}
+              type="button"
               aria-current={isActive ? 'step' : undefined}
+              data-step-passed={isPassed ? 'true' : 'false'}
               onClick={() => goToStep(idx)}
               className={`flex min-h-11 items-center gap-2 px-4 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer border ${
                 isActive
                   ? 'commonBtn border-transparent'
                   : isPassed
-                  ? 'bg-mint/15 text-[#6EE7B7] border-mint/30 hover:bg-mint/20'
+                  ? 'bg-[var(--status-emerald-bg)] text-[var(--status-emerald-fg)] border-[var(--status-emerald-border)] hover:opacity-90'
                   : 'bg-paper text-slatefine border-hairline hover:bg-sand/50 hover:border-brand/30'
               }`}
             >
-              <IconComp className={`w-3.5 h-3.5 ${isActive ? 'text-white' : isPassed ? 'text-mint' : 'text-brand'}`} />
+              <IconComp className={`w-3.5 h-3.5 ${isActive ? 'text-white' : isPassed ? 'text-[var(--status-emerald-fg)]' : 'text-brand'}`} />
               <span>{catInfo.label}</span>
-              {isPassed && <CheckCircle2 className="w-3.5 h-3.5 text-mint ml-0.5" />}
+              {isPassed && (
+                <CheckCircle2
+                  aria-hidden="true"
+                  className={`w-3.5 h-3.5 ml-0.5 ${isActive ? 'text-white' : 'text-[var(--status-emerald-fg)]'}`}
+                />
+              )}
             </button>
           );
         })}
@@ -844,8 +932,8 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
               return (
                 <div className="p-6 bg-navy text-white rounded-xl border border-slate-700/80 space-y-4 shadow-md">
                   <div className="text-center space-y-1">
-                    <span className="font-mono text-[10px] text-slate-400 uppercase tracking-widest font-bold">{t('lesson.formula')}</span>
-                    <div className="text-2xl sm:text-3xl font-mono font-bold text-path py-1">
+                    <span className="font-mono text-[10px] text-slate-300 uppercase tracking-widest font-bold">{t('lesson.formula')}</span>
+                    <div className="text-2xl sm:text-3xl font-mono font-bold text-cyan-300 py-1">
                       <Formula source={formulaLatex} display />
                     </div>
                     <p className="text-xs text-slate-300">{formulaDesc}</p>
@@ -1260,11 +1348,11 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                               <span
                                 className={`w-7 h-7 rounded-lg flex items-center justify-center font-mono font-bold text-xs shrink-0 ${
                                   isCorrectOption
-                                    ? 'bg-mint text-white'
+                                    ? 'bg-[#047857] text-white'
                                     : isWrongPick
-                                    ? 'bg-coral text-white'
+                                    ? 'bg-[#BE123C] text-white'
                                     : isSelected
-                                    ? 'bg-brand text-white shadow-xs'
+                                    ? 'bg-[var(--cta-primary)] text-white shadow-xs'
                                     : 'bg-sand text-ink border border-hairline'
                                 }`}
                               >
@@ -1273,10 +1361,10 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                               <span className="font-mono font-bold text-ink text-sm">{displayOpt}</span>
                             </div>
                             {isCorrectOption ? (
-                              <span className="font-mono text-[10px] font-bold px-2 py-0.5 rounded bg-mint/15 text-[#6EE7B7] border border-mint/30 shrink-0 uppercase tracking-wider flex items-center gap-1">
+                              <span className="font-mono text-[10px] font-bold px-2 py-0.5 rounded bg-[var(--status-emerald-bg)] text-[var(--status-emerald-fg)] border border-[var(--status-emerald-border)] shrink-0 uppercase tracking-wider flex items-center gap-1">
                                 <CheckCircle2 className="w-3 h-3" />{t('lesson.correctAnswer')}</span>
                             ) : isWrongPick ? (
-                              <span className="font-mono text-[10px] font-bold px-2 py-0.5 rounded bg-coral/15 text-[#FDA4AF] border border-coral/30 shrink-0 uppercase tracking-wider flex items-center gap-1">
+                              <span className="font-mono text-[10px] font-bold px-2 py-0.5 rounded bg-[var(--status-rose-bg)] text-[var(--status-rose-fg)] border border-[var(--status-rose-border)] shrink-0 uppercase tracking-wider flex items-center gap-1">
                                 <XCircle className="w-3 h-3" />{t('lesson.youSelected')}</span>
                             ) : isSelected ? (
                               <span className="font-mono text-[10px] font-bold px-2 py-0.5 rounded bg-sand text-brand-dark border border-brand/30 shrink-0 uppercase tracking-wider">{t('lesson.selected')}</span>
@@ -1482,10 +1570,10 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                           <div
                             role="status"
                             aria-live="polite"
-                            className="space-y-2 rounded-2xl border border-amber-500/40 bg-amber-500/10 px-4 py-3 text-xs sm:text-sm"
+                            className="space-y-2 rounded-2xl border border-[var(--status-amber-border)] bg-[var(--status-amber-bg)] px-4 py-3 text-xs sm:text-sm"
                           >
                             <div className="flex flex-wrap items-center justify-between gap-2">
-                              <span className="inline-flex items-center gap-1.5 font-extrabold text-[#FCD34D]">
+                              <span className="inline-flex items-center gap-1.5 font-extrabold text-[var(--status-amber-fg)]">
                                 <AlertTriangle className="size-4 shrink-0" aria-hidden="true" />
                                 {t('lesson.repeatedMistakeTitle', { count: consecutiveMistakes })}
                               </span>
@@ -1534,6 +1622,17 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                   </motion.div>
                 )}
 
+                {/* Inline Error Near Action Bar */}
+                {error && (
+                  <div
+                    role="alert"
+                    data-testid="lesson-inline-error"
+                    className="p-3.5 bg-[var(--status-amber-bg)] border border-[var(--status-amber-border)] rounded-2xl text-xs sm:text-sm font-medium text-[var(--status-amber-fg)]"
+                  >
+                    {error}
+                  </div>
+                )}
+
                 {/* Quiz Submission Button */}
                 <div className="pt-2 flex justify-end">
                   {!hasSubmittedCurrent ? (
@@ -1561,12 +1660,22 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                         <Button
                           variant="gradient"
                           size="md"
-                          onClick={nextStep}
+                          onClick={() => {
+                            if (isFinalStep && hasEarlierUnansweredQuiz) {
+                              goToStep(firstUnansweredQuizStepIdx);
+                            } else {
+                              void nextStep();
+                            }
+                          }}
                           isLoading={isCompletingLesson}
                           rightIcon={<ArrowRight className="w-4 h-4" />}
                           className="min-h-11 flex-1 sm:flex-none font-black"
                         >
-                          {isSelfAssessed && isFinalStep ? t('lesson.complete') : t('lesson.nextQuestion')}
+                          {isFinalStep && hasEarlierUnansweredQuiz
+                            ? t('lesson.goToUnanswered')
+                            : isFinalStep
+                            ? t('lesson.complete')
+                            : t('lesson.nextQuestion')}
                         </Button>
                       )}
                     </div>
@@ -1577,28 +1686,51 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
 
             {/* Navigation Buttons for Standard Content Steps */}
             {!interactiveQ && (
-              <div className="pt-6 border-t border-hairline flex flex-wrap items-center justify-between gap-2">
-                <Button
-                  variant="ghost"
-                  size="md"
-                  onClick={prevStep}
-                  disabled={currentStepIndex === 0}
-                  leftIcon={<ArrowLeft className="w-4 h-4" />}
-                  className="min-h-11"
-                >{t('lesson.previous')}</Button>
+              <div className="pt-6 border-t border-hairline space-y-3">
+                {error && (
+                  <div
+                    role="alert"
+                    data-testid="lesson-inline-error"
+                    className="p-3.5 bg-[var(--status-amber-bg)] border border-[var(--status-amber-border)] rounded-2xl text-xs sm:text-sm font-medium text-[var(--status-amber-fg)]"
+                  >
+                    {error}
+                  </div>
+                )}
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <Button
+                    variant="ghost"
+                    size="md"
+                    onClick={prevStep}
+                    disabled={currentStepIndex === 0}
+                    leftIcon={<ArrowLeft className="w-4 h-4" />}
+                    className="min-h-11"
+                  >{t('lesson.previous')}</Button>
 
-                <Button
-                  variant="primary"
-                  size="md"
-                  onClick={nextStep}
-                  disabled={isCompletingLesson || isEvaluatingAnswer || isCompleted}
-                  isLoading={isCompletingLesson}
-                  aria-busy={isCompletingLesson}
-                  rightIcon={<ArrowRight className="w-5 h-5" />}
-                  className="min-h-11"
-                >
-                  {isCompletingLesson ? t('lesson.saving') : isFinalStep ? (error ? t('courses.retry') : t('lesson.complete')) : t('lesson.nextStep')}
-                </Button>
+                  <Button
+                    variant="primary"
+                    size="md"
+                    onClick={() => {
+                      if (isFinalStep && hasEarlierUnansweredQuiz) {
+                        goToStep(firstUnansweredQuizStepIdx);
+                      } else {
+                        void nextStep();
+                      }
+                    }}
+                    disabled={isCompletingLesson || isEvaluatingAnswer || isCompleted}
+                    isLoading={isCompletingLesson}
+                    aria-busy={isCompletingLesson}
+                    rightIcon={<ArrowRight className="w-5 h-5" />}
+                    className="min-h-11"
+                  >
+                    {isCompletingLesson
+                      ? t('lesson.saving')
+                      : isFinalStep && hasEarlierUnansweredQuiz
+                      ? t('lesson.goToUnanswered')
+                      : isFinalStep
+                      ? (error ? t('courses.retry') : t('lesson.complete'))
+                      : t('lesson.nextStep')}
+                  </Button>
+                </div>
               </div>
             )}
 

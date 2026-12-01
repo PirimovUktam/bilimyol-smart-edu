@@ -6,12 +6,14 @@ import '../../app/providers.dart';
 import '../../core/l10n/app_strings.dart';
 import '../../core/theme/app_semantic_colors.dart';
 import '../../core/theme/app_typography.dart';
+import '../../core/widgets/app_badge.dart';
 import '../../core/widgets/app_button.dart';
 import '../../core/widgets/app_card.dart';
 import '../../core/widgets/bilim_yol_logo.dart';
 import '../../core/widgets/bilimyol_bottom_nav.dart';
 import '../../core/widgets/demo_control_bar.dart';
 import '../../core/widgets/edtech_reveal.dart';
+import '../../core/widgets/edtech_section_header.dart';
 import '../../core/widgets/friendly_error_state.dart';
 import '../../core/widgets/subject_icon.dart';
 import '../../core/widgets/yolchi_ai_mascot.dart';
@@ -107,14 +109,17 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
       lessonSessionNotifierProvider.select((state) => state.isLoading),
     );
 
+    final appBarTextScale = MediaQuery.textScalerOf(context).scale(1.0);
+
     return Scaffold(
       appBar: AppBar(
+        toolbarHeight: appBarTextScale > 1.35 ? 68 : null,
         title: const BilimYolLogo(size: 30, showSubtitle: false),
         actions: [
           IconButton(
             icon: Icon(Icons.swap_horiz_rounded, color: c.ink),
             tooltip: s.switchSubjectTooltip,
-            constraints: const BoxConstraints(minWidth: 44, minHeight: 44),
+            constraints: const BoxConstraints(minWidth: 48, minHeight: 48),
             onPressed: () {
               ScaffoldMessenger.of(context).clearSnackBars();
               context.go('/courses');
@@ -344,27 +349,23 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
                         builder: (context, constraints) {
                           final stack =
                               textScale >= 1.35 || constraints.maxWidth < 315;
-                          final searchField = Semantics(
-                            textField: true,
-                            label: s.searchCoursesHint,
-                            child: TextField(
-                              onChanged: (v) =>
-                                  setState(() => _searchQuery = v),
-                              style: AppTypography.ui(
-                                fontSize: 13.5,
-                                fontWeight: FontWeight.w500,
-                                color: c.ink,
+                          final searchField = TextField(
+                            onChanged: (v) =>
+                                setState(() => _searchQuery = v),
+                            style: AppTypography.ui(
+                              fontSize: 13.5,
+                              fontWeight: FontWeight.w500,
+                              color: c.ink,
+                            ),
+                            decoration: InputDecoration(
+                              filled: true,
+                              fillColor: c.paper,
+                              prefixIcon: Icon(
+                                Icons.search_rounded,
+                                size: 19,
+                                color: c.slatefine,
                               ),
-                              decoration: InputDecoration(
-                                filled: true,
-                                fillColor: c.paper,
-                                prefixIcon: Icon(
-                                  Icons.search_rounded,
-                                  size: 19,
-                                  color: c.slatefine,
-                                ),
-                                hintText: s.searchCoursesHint,
-                              ),
+                              hintText: s.searchCoursesHint,
                             ),
                           );
 
@@ -574,8 +575,13 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
                               style: ElevatedButton.styleFrom(
                                 backgroundColor: Colors.white,
                                 foregroundColor: const Color(0xFF171A2B),
+                                disabledBackgroundColor: Colors.white
+                                    .withValues(alpha: 0.85),
+                                disabledForegroundColor: const Color(
+                                  0xFF171A2B,
+                                ),
                                 elevation: 0,
-                                minimumSize: const Size(44, 48),
+                                minimumSize: const Size(48, 48),
                                 padding: const EdgeInsets.symmetric(
                                   horizontal: 20,
                                   vertical: 12,
@@ -705,7 +711,9 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
                                 minHeight: 8,
                                 backgroundColor: c.subtle,
                                 valueColor: AlwaysStoppedAnimation<Color>(
-                                  todayGoalPct >= 100 ? c.success : c.brand,
+                                  todayGoalPct >= 100
+                                      ? (c.isDark ? c.success : c.successText)
+                                      : c.brand,
                                 ),
                               ),
                             ),
@@ -781,32 +789,42 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
+                          EdTechSectionHeader(
+                            pillText: s.myCoursesPill,
+                            title: s.myCourses,
+                          ),
+                          const SizedBox(height: 10),
                           Wrap(
-                            spacing: 10,
-                            runSpacing: 8,
-                            alignment: WrapAlignment.spaceBetween,
-                            crossAxisAlignment: WrapCrossAlignment.center,
+                            spacing: 6,
+                            runSpacing: 6,
                             children: [
-                              Text(
-                                s.myCourses,
-                                style: AppTypography.ui(
-                                  fontSize: 17,
-                                  fontWeight: FontWeight.w800,
-                                  color: c.ink,
-                                ),
-                              ),
-                              Wrap(
-                                spacing: 6,
-                                runSpacing: 6,
-                                children: [
-                                  for (final entry in [
-                                    (0, s.tabActive),
-                                    (1, s.tabRecommended),
-                                    (2, s.tabAll),
-                                  ])
-                                    Semantics(
-                                      button: true,
-                                      selected: _courseTabIndex == entry.$1,
+                              for (final entry in [
+                                (0, s.tabActive),
+                                (1, s.tabRecommended),
+                                (2, s.tabAll),
+                              ])
+                                Semantics(
+                                  container: true,
+                                  button: true,
+                                  selected: _courseTabIndex == entry.$1,
+                                  child: Material(
+                                    color: Colors.transparent,
+                                    borderRadius: BorderRadius.circular(999),
+                                    clipBehavior: Clip.antiAlias,
+                                    child: Ink(
+                                      decoration: BoxDecoration(
+                                        color: _courseTabIndex == entry.$1
+                                            ? c.ctaPrimary
+                                            : c.subtle,
+                                        borderRadius: BorderRadius.circular(
+                                          999,
+                                        ),
+                                        border: Border.all(
+                                          color: _courseTabIndex == entry.$1
+                                              ? c.ctaPrimary
+                                              : c.slatefine,
+                                        ),
+                                      ),
                                       child: InkWell(
                                         onTap: () => setState(
                                           () => _courseTabIndex = entry.$1,
@@ -816,44 +834,35 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
                                         ),
                                         child: ConstrainedBox(
                                           constraints: const BoxConstraints(
-                                            minHeight: 44,
+                                            minWidth: 48,
+                                            minHeight: 48,
                                           ),
-                                          child: Container(
+                                          child: Padding(
                                             padding: const EdgeInsets.symmetric(
                                               horizontal: 14,
                                               vertical: 10,
                                             ),
-                                            decoration: BoxDecoration(
-                                              color:
-                                                  _courseTabIndex == entry.$1
-                                                  ? c.ctaPrimary
-                                                  : c.subtle,
-                                              borderRadius:
-                                                  BorderRadius.circular(999),
-                                              border: Border.all(
-                                                color:
-                                                    _courseTabIndex == entry.$1
-                                                    ? c.ctaPrimary
-                                                    : c.hairline,
-                                              ),
-                                            ),
-                                            child: Text(
-                                              entry.$2,
-                                              style: AppTypography.ui(
-                                                fontSize: 12,
-                                                fontWeight: FontWeight.w700,
-                                                color:
-                                                    _courseTabIndex == entry.$1
-                                                    ? Colors.white
-                                                    : c.graphite,
+                                            child: Center(
+                                              widthFactor: 1,
+                                              child: Text(
+                                                entry.$2,
+                                                style: AppTypography.ui(
+                                                  fontSize: 12,
+                                                  fontWeight: FontWeight.w700,
+                                                  color:
+                                                      _courseTabIndex ==
+                                                          entry.$1
+                                                      ? Colors.white
+                                                      : c.graphite,
+                                                ),
                                               ),
                                             ),
                                           ),
                                         ),
                                       ),
                                     ),
-                                ],
-                              ),
+                                  ),
+                                ),
                             ],
                           ),
                           const SizedBox(height: 12),
@@ -871,6 +880,13 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
                           else
                             ...filteredCourses.map((Course course) {
                               final visual = subjectVisual(course.subject, c);
+                              final badgeVariant = switch (course.subject) {
+                                SubjectType.mathematics => AppBadgeVariant.blue,
+                                SubjectType.english => AppBadgeVariant.teal,
+                                SubjectType.it => AppBadgeVariant.emerald,
+                                SubjectType.logic => AppBadgeVariant.amber,
+                                SubjectType.other => AppBadgeVariant.slate,
+                              };
                               final cTotal = course.lessons.length;
                               final cDone = course.lessons
                                   .where(
@@ -882,13 +898,15 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
                                   ? ((100 * cDone) / cTotal).round()
                                   : 0;
                               final isSelected = course.id == activeCourse.id;
+                              final isLargeText = textScale > 1.35;
                               return Padding(
-                                padding: const EdgeInsets.only(bottom: 10),
+                                padding: const EdgeInsets.only(bottom: 12),
                                 child: AppCard(
+                                  semanticSelected: isSelected,
                                   borderColor: isSelected
                                       ? visual.accent.withValues(alpha: 0.45)
                                       : c.hairline,
-                                  padding: const EdgeInsets.all(14),
+                                  padding: const EdgeInsets.all(16),
                                   onTap: () async {
                                     final ok = await ref
                                         .read(
@@ -928,96 +946,211 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
                                       context.push('/onboarding');
                                     }
                                   },
-                                  child: Row(
+                                  child: Column(
+                                    crossAxisAlignment:
+                                        CrossAxisAlignment.start,
                                     children: [
-                                      Container(
-                                        width: 44,
-                                        height: 44,
-                                        decoration: BoxDecoration(
-                                          color: visual.softBg,
-                                          borderRadius: BorderRadius.circular(
-                                            13,
+                                      // Tier 1: Icon + Category & Active Badges
+                                      Row(
+                                        crossAxisAlignment:
+                                            CrossAxisAlignment.center,
+                                        children: [
+                                          Container(
+                                            width: 44,
+                                            height: 44,
+                                            decoration: BoxDecoration(
+                                              color: visual.softBg,
+                                              borderRadius:
+                                                  BorderRadius.circular(13),
+                                              border: Border.all(
+                                                color: visual.border,
+                                              ),
+                                            ),
+                                            child: Icon(
+                                              visual.icon,
+                                              size: 22,
+                                              color: visual.accent,
+                                            ),
                                           ),
-                                          border: Border.all(
-                                            color: visual.border,
-                                          ),
-                                        ),
-                                        child: Icon(
-                                          visual.icon,
-                                          size: 22,
-                                          color: visual.accent,
-                                        ),
-                                      ),
-                                      const SizedBox(width: 12),
-                                      Expanded(
-                                        child: Column(
-                                          crossAxisAlignment:
-                                              CrossAxisAlignment.start,
-                                          children: [
-                                            Row(
-                                              mainAxisAlignment:
-                                                  MainAxisAlignment
-                                                      .spaceBetween,
+                                          const SizedBox(width: 12),
+                                          Expanded(
+                                            child: Wrap(
+                                              spacing: 6,
+                                              runSpacing: 6,
+                                              crossAxisAlignment:
+                                                  WrapCrossAlignment.center,
                                               children: [
-                                                Expanded(
-                                                  child: Text(
-                                                    s.localizedCourseTitle(
-                                                      course,
-                                                    ),
-                                                    maxLines: 1,
-                                                    overflow:
-                                                        TextOverflow.ellipsis,
-                                                    style: AppTypography.ui(
-                                                      fontSize: 15,
-                                                      fontWeight:
-                                                          FontWeight.w800,
-                                                      color: c.ink,
-                                                    ),
+                                                AppBadge(
+                                                  text: s.subjectBadgeLabel(
+                                                    course.subject,
                                                   ),
+                                                  variant: badgeVariant,
                                                 ),
-                                                const SizedBox(width: 8),
-                                                Text(
-                                                  '$cPct%',
-                                                  style: AppTypography.mono(
-                                                    fontSize: 12.5,
-                                                    fontWeight: FontWeight.w800,
-                                                    color: visual.accent,
+                                                if (isSelected)
+                                                  AppBadge(
+                                                    text: s.selectedBadgeLabel,
+                                                    variant:
+                                                        AppBadgeVariant.emerald,
                                                   ),
-                                                ),
                                               ],
                                             ),
-                                            const SizedBox(height: 6),
-                                            ClipRRect(
-                                              borderRadius:
-                                                  BorderRadius.circular(999),
-                                              child: LinearProgressIndicator(
-                                                value: (cPct / 100).clamp(
-                                                  0.06,
-                                                  1.0,
+                                          ),
+                                        ],
+                                      ),
+                                      const SizedBox(height: 12),
+
+                                      // Tier 2: Title, 2-line Description & Progress
+                                      Text(
+                                        s.localizedCourseTitle(course),
+                                        maxLines: isLargeText ? null : 2,
+                                        overflow: isLargeText
+                                            ? TextOverflow.visible
+                                            : TextOverflow.ellipsis,
+                                        style: AppTypography.ui(
+                                          fontSize: 16,
+                                          fontWeight: FontWeight.w800,
+                                          color: c.ink,
+                                        ),
+                                      ),
+                                      const SizedBox(height: 4),
+                                      Text(
+                                        s.localizedCourseDescription(course),
+                                        maxLines: isLargeText ? null : 2,
+                                        overflow: isLargeText
+                                            ? TextOverflow.visible
+                                            : TextOverflow.ellipsis,
+                                        style: AppTypography.ui(
+                                          fontSize: 12.5,
+                                          color: c.slatefine,
+                                          height: 1.4,
+                                        ),
+                                      ),
+                                      const SizedBox(height: 10),
+                                      Row(
+                                        mainAxisAlignment:
+                                            MainAxisAlignment.spaceBetween,
+                                        children: [
+                                          Flexible(
+                                            child: Text(
+                                              s.progressLabel,
+                                              maxLines: isLargeText ? null : 1,
+                                              overflow: isLargeText
+                                                  ? TextOverflow.visible
+                                                  : TextOverflow.ellipsis,
+                                              style: AppTypography.ui(
+                                                fontSize: 11.5,
+                                                fontWeight: FontWeight.w600,
+                                                color: c.slatefine,
+                                              ),
+                                            ),
+                                          ),
+                                          const SizedBox(width: 8),
+                                          Text(
+                                            '$cPct%',
+                                            style: AppTypography.mono(
+                                              fontSize: 12.5,
+                                              fontWeight: FontWeight.w800,
+                                              color: visual.accent,
+                                            ),
+                                          ),
+                                        ],
+                                      ),
+                                      const SizedBox(height: 6),
+                                      ClipRRect(
+                                        borderRadius: BorderRadius.circular(
+                                          999,
+                                        ),
+                                        child: LinearProgressIndicator(
+                                          value: cPct == 0
+                                              ? 0.0
+                                              : (cPct / 100).clamp(0.06, 1.0),
+                                          semanticsLabel: s.progressLabel,
+                                          semanticsValue: '$cPct%',
+                                          minHeight: 6,
+                                          backgroundColor: c.subtle,
+                                          valueColor:
+                                              AlwaysStoppedAnimation<Color>(
+                                                visual.accent,
+                                              ),
+                                        ),
+                                      ),
+                                      const SizedBox(height: 12),
+
+                                      // Tier 3: Meta + Clear Action CTA
+                                      Container(
+                                        width: double.infinity,
+                                        padding: const EdgeInsets.only(top: 10),
+                                        decoration: BoxDecoration(
+                                          border: Border(
+                                            top: BorderSide(color: c.hairline),
+                                          ),
+                                        ),
+                                        child: Wrap(
+                                          spacing: 8,
+                                          runSpacing: 8,
+                                          alignment: WrapAlignment.spaceBetween,
+                                          crossAxisAlignment:
+                                              WrapCrossAlignment.center,
+                                          children: [
+                                            Text(
+                                              s.lessonsRatio(cDone, cTotal),
+                                              style: AppTypography.mono(
+                                                fontSize: 12,
+                                                fontWeight: FontWeight.w700,
+                                                color: c.slatefine,
+                                              ),
+                                            ),
+                                            Container(
+                                              padding:
+                                                  const EdgeInsets.symmetric(
+                                                    horizontal: 12,
+                                                    vertical: 7,
+                                                  ),
+                                              decoration: BoxDecoration(
+                                                color: isSelected
+                                                    ? c.ctaPrimary
+                                                    : visual.softBg,
+                                                borderRadius:
+                                                    BorderRadius.circular(12),
+                                                border: Border.all(
+                                                  color: isSelected
+                                                      ? c.ctaPrimary
+                                                      : visual.border,
                                                 ),
-                                                minHeight: 6,
-                                                backgroundColor: c.subtle,
-                                                valueColor:
-                                                    AlwaysStoppedAnimation<
-                                                      Color
-                                                    >(visual.accent),
+                                              ),
+                                              child: Row(
+                                                mainAxisSize: MainAxisSize.min,
+                                                children: [
+                                                  Flexible(
+                                                    child: Text(
+                                                      isSelected
+                                                          ? s.continueLearning
+                                                          : s.startNode,
+                                                      maxLines: 1,
+                                                      overflow:
+                                                          TextOverflow.ellipsis,
+                                                      style: AppTypography.ui(
+                                                        fontSize: 12,
+                                                        fontWeight:
+                                                            FontWeight.w700,
+                                                        color: isSelected
+                                                            ? Colors.white
+                                                            : visual.accent,
+                                                      ),
+                                                    ),
+                                                  ),
+                                                  const SizedBox(width: 4),
+                                                  Icon(
+                                                    Icons.arrow_forward_rounded,
+                                                    size: 14,
+                                                    color: isSelected
+                                                        ? Colors.white
+                                                        : visual.accent,
+                                                  ),
+                                                ],
                                               ),
                                             ),
                                           ],
-                                        ),
-                                      ),
-                                      const SizedBox(width: 10),
-                                      Container(
-                                        width: 44,
-                                        height: 44,
-                                        decoration: BoxDecoration(
-                                          color: visual.softBg,
-                                          shape: BoxShape.circle,
-                                        ),
-                                        child: Icon(
-                                          Icons.play_arrow_rounded,
-                                          size: 22,
-                                          color: visual.accent,
                                         ),
                                       ),
                                     ],

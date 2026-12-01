@@ -2005,16 +2005,16 @@ void main() {
           await tester.ensureVisible(srsBtnTextFinder);
           await tester.pumpAndSettle();
           final srsBtnText = tester.widget<Text>(srsBtnTextFinder);
-          final srsBtnContainer = tester.widget<AnimatedContainer>(
+          final srsBtnInk = tester.widget<Ink>(
             find
                 .ancestor(
                   of: srsBtnTextFinder,
-                  matching: find.byType(AnimatedContainer),
+                  matching: find.byType(Ink),
                 )
                 .first,
           );
           final srsBtnBg =
-              (srsBtnContainer.decoration! as BoxDecoration).color!;
+              (srsBtnInk.decoration! as BoxDecoration).color!;
           expect(
             _contrastRatio(srsBtnText.style!.color!, srsBtnBg),
             greaterThanOrEqualTo(4.5),
@@ -2238,18 +2238,18 @@ void main() {
             reason: 'FlashcardDeckWidget exampleTranslation in $modeLabel',
           );
           final remBtnTextFinder = find.text('Eslab qoldim');
-          final remBtnContainer = tester.widget<AnimatedContainer>(
+          final remBtnInk = tester.widget<Ink>(
             find
                 .ancestor(
                   of: remBtnTextFinder,
-                  matching: find.byType(AnimatedContainer),
+                  matching: find.byType(Ink),
                 )
                 .first,
           );
           expect(
             _contrastRatio(
               tester.widget<Text>(remBtnTextFinder).style!.color!,
-              (remBtnContainer.decoration! as BoxDecoration).color!,
+              (remBtnInk.decoration! as BoxDecoration).color!,
             ),
             greaterThanOrEqualTo(4.5),
             reason: 'FlashcardDeckWidget AppButtonVariant.secondary in $modeLabel',

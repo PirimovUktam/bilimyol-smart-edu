@@ -35,7 +35,12 @@ import 'lesson_media_widget.dart';
 import 'math_function_graph_widget.dart';
 
 class InteractiveLessonScreen extends ConsumerStatefulWidget {
-  const InteractiveLessonScreen({super.key});
+  final String? initialLessonId;
+
+  const InteractiveLessonScreen({
+    super.key,
+    this.initialLessonId,
+  });
 
   @override
   ConsumerState<InteractiveLessonScreen> createState() =>
@@ -48,6 +53,9 @@ class _InteractiveLessonScreenState
   static final math.Random _uuidRandom = math.Random.secure();
   final TextEditingController _textController = TextEditingController();
   String? _lastTextStepKey;
+  String? _requestedInitialLessonId;
+  bool _pendingInitialLoad = false;
+  bool _switchingCourse = false;
   String? _inlineSuccessMessage;
   Timer? _successBannerTimer;
   bool _exitDialogOpen = false;
@@ -62,6 +70,34 @@ class _InteractiveLessonScreenState
   ILearnerRepository? _heartbeatRepo;
   ProviderSubscription<LessonSessionState>? _lessonSessionSub;
 
+  void _maybeLoadInitialLesson() {
+    final targetId = widget.initialLessonId?.trim();
+    if (targetId == null || targetId.isEmpty) return;
+    if (_requestedInitialLessonId == targetId) return;
+    final current = ref.read(lessonSessionNotifierProvider);
+    if (current.lesson?.id == targetId && !current.isLoading) {
+      _requestedInitialLessonId = targetId;
+      return;
+    }
+    _requestedInitialLessonId = targetId;
+    _pendingInitialLoad = true;
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
+      if (_pendingInitialLoad) {
+        setState(() => _pendingInitialLoad = false);
+      }
+      if (_requestedInitialLessonId != targetId) return;
+      final latest = ref.read(lessonSessionNotifierProvider);
+      if (latest.lesson?.id == targetId && !latest.isLoading) return;
+      final lang = _resolveStrings(context).isRu ? 'ru' : 'uz';
+      unawaited(
+        ref
+            .read(lessonSessionNotifierProvider.notifier)
+            .startLesson(targetId, uiLocale: lang),
+      );
+    });
+  }
+
   @override
   void initState() {
     super.initState();
@@ -72,6 +108,15 @@ class _InteractiveLessonScreenState
       (_, next) => _syncHeartbeatForState(next),
     );
     _syncHeartbeatForState(ref.read(lessonSessionNotifierProvider));
+    _maybeLoadInitialLesson();
+  }
+
+  @override
+  void didUpdateWidget(covariant InteractiveLessonScreen oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.initialLessonId != widget.initialLessonId) {
+      _maybeLoadInitialLesson();
+    }
   }
 
   @override
@@ -354,7 +399,9 @@ class _InteractiveLessonScreenState
     final lang = s.isRu ? 'ru' : 'uz';
     final isRu = s.isRu;
 
-    if (lessonState.isLoading) {
+    if (lessonState.isLoading ||
+        _pendingInitialLoad ||
+        (_switchingCourse && lesson == null)) {
       return Scaffold(
         appBar: AppBar(title: Text(s.lessonLabel)),
         body: const Center(child: CircularProgressIndicator()),
@@ -395,24 +442,74 @@ class _InteractiveLessonScreenState
       );
     }
 
-    // Cross-course isolation: refuse to render a lesson from a different course.
-    final activeCourse = ref.watch(courseStateNotifierProvider).activeCourse;
+    // Cross-course isolation: refuse to render a lesson from a different course,
+    // while giving learners a safe 1-tap course switch + reload path.
+    final courseState = ref.watch(courseStateNotifierProvider);
+    final activeCourse = courseState.activeCourse;
     if (activeCourse != null && lesson.courseId != activeCourse.id) {
+      Course? targetCourse;
+      for (final candidate in courseState.courses) {
+        if (candidate.id == lesson.courseId) {
+          targetCourse = candidate;
+          break;
+        }
+      }
+      final targetCourseName = targetCourse != null
+          ? s.localizedCourseTitle(targetCourse)
+          : lesson.courseId;
       return Scaffold(
         appBar: AppBar(title: Text(s.lessonLabel)),
-        body: Center(
-          child: Padding(
-            padding: const EdgeInsets.all(24),
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                Text(s.crossCourseLessonError, textAlign: TextAlign.center),
-                const SizedBox(height: 12),
-                AppButton(
-                  text: s.returnToRoadmap,
-                  onPressed: () => _exitLessonToCallerOrRoadmap(context),
-                ),
-              ],
+        body: SafeArea(
+          child: Center(
+            child: SingleChildScrollView(
+              padding: const EdgeInsets.all(24),
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Text(s.crossCourseLessonError, textAlign: TextAlign.center),
+                  const SizedBox(height: 16),
+                  AppButton(
+                    text: s.switchCourseAndOpen(targetCourseName),
+                    isLoading: _switchingCourse,
+                    onPressed: _switchingCourse
+                        ? null
+                        : () async {
+                            setState(() => _switchingCourse = true);
+                            try {
+                              final ok = await ref
+                                  .read(courseStateNotifierProvider.notifier)
+                                  .selectCourse(lesson.courseId);
+                              if (!context.mounted) return;
+                              if (!ok) {
+                                ScaffoldMessenger.of(context)
+                                  ..hideCurrentSnackBar()
+                                  ..showSnackBar(
+                                    SnackBar(
+                                      content: Text(s.courseSelectError),
+                                    ),
+                                  );
+                                return;
+                              }
+                              await ref
+                                  .read(lessonSessionNotifierProvider.notifier)
+                                  .startLesson(lesson.id, uiLocale: lang);
+                            } finally {
+                              if (mounted) {
+                                setState(() => _switchingCourse = false);
+                              }
+                            }
+                          },
+                  ),
+                  const SizedBox(height: 10),
+                  AppButton(
+                    variant: AppButtonVariant.outline,
+                    text: s.returnToRoadmap,
+                    onPressed: _switchingCourse
+                        ? null
+                        : () => _exitLessonToCallerOrRoadmap(context),
+                  ),
+                ],
+              ),
             ),
           ),
         ),
@@ -677,8 +774,8 @@ class _InteractiveLessonScreenState
                             ),
                             padding: EdgeInsets.zero,
                             constraints: const BoxConstraints(
-                              minWidth: 28,
-                              minHeight: 28,
+                              minWidth: 48,
+                              minHeight: 48,
                             ),
                             tooltip: isRu ? 'Закрыть' : 'Yopish',
                           ),
@@ -1164,7 +1261,7 @@ class _InteractiveLessonScreenState
         child: Material(
           type: MaterialType.transparency,
           child: Theme(
-            data: ThemeData(dividerColor: Colors.transparent),
+            data: Theme.of(context).copyWith(dividerColor: Colors.transparent),
             child: ExpansionTile(
             tilePadding: const EdgeInsets.symmetric(horizontal: 14, vertical: 2),
             childrenPadding: const EdgeInsets.fromLTRB(14, 0, 14, 14),

@@ -20,6 +20,7 @@ import { useAuth } from '@/core/context/AuthContext';
 import type { AppView } from '@/app/router/AppRouter';
 import { Avatar } from './Avatar';
 import { BilimYolLogo } from './BilimYolLogo';
+import { PreferenceControls } from './PreferencesBar';
 
 interface NavbarProps {
   currentView: AppView;
@@ -45,11 +46,34 @@ const mobileLinks = [
 
 const adminLink = { id: 'admin', label: 'common.admin', icon: Shield } as const;
 
+function useIsDesktopWorkspace(): boolean {
+  const read = () =>
+    typeof window !== 'undefined' && typeof window.matchMedia === 'function'
+      ? window.matchMedia('(min-width: 64rem)').matches
+      : false;
+  const [isDesktop, setIsDesktop] = useState(read);
+
+  useEffect(() => {
+    if (typeof window === 'undefined' || typeof window.matchMedia !== 'function') return;
+    const mq = window.matchMedia('(min-width: 64rem)');
+    const onChange = (event: MediaQueryListEvent) => setIsDesktop(event.matches);
+    setIsDesktop(mq.matches);
+    if (typeof mq.addEventListener === 'function') {
+      mq.addEventListener('change', onChange);
+      return () => mq.removeEventListener('change', onChange);
+    }
+    return undefined;
+  }, []);
+
+  return isDesktop;
+}
+
 export function Navbar({ currentView, onNavigate }: NavbarProps) {
   const { t } = useTranslation();
   const { profile } = useAuth();
   const course = useCourseStore((state) => state.activeCourse);
   const [premiumSoonOpen, setPremiumSoonOpen] = useState(false);
+  const isDesktop = useIsDesktopWorkspace();
   const isAdmin = profile?.role === 'admin';
 
   useEffect(() => {
@@ -57,6 +81,7 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
     const timer = window.setTimeout(() => setPremiumSoonOpen(false), 4200);
     return () => window.clearTimeout(timer);
   }, [premiumSoonOpen]);
+
   const name = profile
     ? [profile.firstName, profile.lastName].filter(Boolean).join(' ')
     : t('profile.profile');
@@ -77,17 +102,19 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
       aria-label={t('common.switchCourse')}
       className={
         compact
-          ? 'flex min-h-11 min-w-0 items-center gap-1.5 rounded-full border border-hairline bg-paper px-3.5 text-xs font-bold text-slatefine shadow-sm transition-transform active:scale-95'
-          : 'mt-4 flex min-h-11 w-full cursor-pointer items-center gap-2.5 rounded-2xl border border-hairline bg-paper px-3.5 text-left text-xs font-bold text-slatefine transition-all hover:border-hairline hover:bg-paper'
+          ? 'flex min-h-10 min-w-0 items-center gap-1 rounded-full border border-hairline bg-paper px-2 py-1 text-xs font-bold text-ink shadow-xs transition-transform active:scale-95 sm:min-h-11 sm:gap-1.5 sm:px-3'
+          : 'mt-4 flex min-h-11 w-full cursor-pointer items-center gap-2.5 rounded-2xl border border-hairline bg-paper px-3.5 text-left text-xs font-bold text-ink transition-all hover:bg-sand'
       }
     >
-      <span className="grid size-7 shrink-0 place-items-center rounded-lg bg-gradient-to-br from-[#8B5CF6] to-[#06B6D4] text-white shadow-xs">
+      <span className="grid size-6 shrink-0 place-items-center rounded-lg bg-gradient-to-br from-[#4F46E5] to-[#0E7490] text-white shadow-xs sm:size-7">
         <BookOpen aria-hidden="true" className="size-3.5" />
       </span>
-      <span className="max-w-32 truncate">{course?.title ?? t('common.chooseCourse')}</span>
+      <span className={compact ? 'max-w-14 truncate sm:max-w-32' : 'max-w-32 truncate'}>
+        {course?.title ?? t('common.chooseCourse')}
+      </span>
       <ChevronDown
         aria-hidden="true"
-        className="ml-auto size-4 shrink-0 text-brand-dark"
+        className="ml-auto size-3.5 shrink-0 text-brand-dark sm:size-4"
       />
     </button>
   );
@@ -124,6 +151,12 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
         </nav>
 
         <div className="mt-auto space-y-3 pt-5">
+          {isDesktop && (
+            <div className="rounded-2xl border border-hairline bg-canvas p-2">
+              <PreferenceControls />
+            </div>
+          )}
+
           {!isAdmin && (
             <div className="relative overflow-hidden rounded-3xl border border-purple-400/30 bg-gradient-to-b from-[#231B59]/90 via-[#1A1545]/95 to-[#141138] p-4 shadow-[0_14px_34px_-8px_rgba(124,58,237,0.35)]">
               <div
@@ -138,7 +171,7 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
                   <Clock aria-hidden="true" className="size-3" />{t('dashboard.soon')}</span>
               </div>
               <h3 className="mt-2.5 font-display text-base font-extrabold text-white">{t('dashboard.premium')}</h3>
-              <p className="mt-1 text-xs leading-relaxed text-indigo-200/80">{t('dashboard.premiumDescription')}</p>
+              <p className="mt-1 text-xs leading-relaxed text-indigo-100/90">{t('dashboard.premiumDescription')}</p>
               <button
                 type="button"
                 onClick={() => setPremiumSoonOpen(true)}
@@ -161,11 +194,11 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
             aria-label={t('common.profile')}
             aria-current={section === 'profile' ? 'page' : undefined}
             onClick={() => select('profile')}
-            className="workspace-nav-link gap-3! border border-hairline bg-paper p-2.5!"
+            className="workspace-nav-link gap-3 border border-hairline bg-paper p-2.5"
           >
             <Avatar
               name={name}
-              className="bg-purple-500/25! text-brand-dark!"
+              className="bg-[var(--status-purple-bg)] text-[var(--status-purple-fg)]"
             />
             <span className="min-w-0 flex-1 truncate text-ink">{name}</span>
             <Settings
@@ -181,19 +214,22 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
           type="button"
           aria-label={t('shell.home')}
           onClick={() => select(home)}
-          className="min-w-0 cursor-pointer text-left"
+          className="min-w-0 shrink-0 cursor-pointer text-left"
         >
-          <BilimYolLogo size="sm" variant="auto" showSubtitle={false} />
+          <BilimYolLogo size="sm" compact variant="auto" showSubtitle={false} />
         </button>
-        {isAdmin ? (
-          <button
-            type="button"
-            onClick={() => select('profile')}
-            className="min-h-11 px-3 text-sm font-bold text-ink"
-          >{t('profile.profile')}</button>
-        ) : (
-          subjectButton(true)
-        )}
+        <div className="flex min-w-0 items-center gap-1.5">
+          {isAdmin ? (
+            <button
+              type="button"
+              onClick={() => select('profile')}
+              className="min-h-10 px-2.5 text-xs font-bold text-ink"
+            >{t('profile.profile')}</button>
+          ) : (
+            subjectButton(true)
+          )}
+          {!isDesktop && <PreferenceControls compact />}
+        </div>
       </header>
 
       {!isAdmin && (
@@ -217,10 +253,10 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
         <div
           role="dialog"
           aria-label={t('dashboard.premiumNotice')}
-          className="fade-up fixed right-4 bottom-20 z-50 max-w-sm rounded-2xl border border-hairline bg-paper p-4 text-ink shadow-[0_20px_50px_rgba(4,6,22,0.85)] backdrop-blur-xl lg:top-6 lg:right-6 lg:bottom-auto"
+          className="fade-up fixed right-4 bottom-20 z-50 max-w-sm rounded-2xl border border-hairline bg-paper p-4 text-ink shadow-[0_20px_50px_rgba(4,6,22,0.45)] lg:top-6 lg:right-6 lg:bottom-auto"
         >
           <div className="flex items-start gap-3">
-            <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-gradient-to-br from-amber-400/25 to-purple-500/25 text-amber-300 ring-1 ring-amber-400/35">
+            <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-[var(--status-amber-bg)] text-[var(--status-amber-fg)] ring-1 ring-[var(--status-amber-border)]">
               <Crown aria-hidden="true" className="size-5" />
             </span>
             <div className="min-w-0 flex-1">

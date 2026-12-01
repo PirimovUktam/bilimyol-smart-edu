@@ -351,7 +351,7 @@ export function FlashcardDeck({
               onClick={() => handleSelectMode(mode.id)}
               className={`min-h-11 cursor-pointer rounded-xl border px-3 py-2 text-xs font-bold transition-colors ${
                 active
-                  ? 'border-brand bg-brand text-white'
+                  ? 'border-[var(--cta-primary)] bg-[var(--cta-primary)] text-white'
                   : 'border-hairline bg-paper text-ink hover:bg-sand'
               }`}
             >
