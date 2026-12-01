@@ -1,0 +1,14 @@
+{
+  "id": "/",
+  "name": "BilimYöl Smart Edu",
+  "short_name": "BilimYöl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f7f2",
+  "theme_color": "#f7f7f2",
+  "icons": [
+    { "src": "/images/bilimyol-icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/images/bilimyol-icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

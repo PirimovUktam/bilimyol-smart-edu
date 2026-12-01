@@ -5,6 +5,7 @@ import 'app/app.dart';
 import 'app/providers.dart';
 import 'core/auth/demo_session.dart';
 import 'core/config/supabase_config.dart';
+import 'core/notifications/native_notifications.dart';
 import 'core/storage/local_storage_service.dart';
 
 void main() async {
@@ -13,6 +14,7 @@ void main() async {
 
   await SupabaseConfig.initialize();
   final storage = await LocalStorageService.load();
+  final notifications = await NativeNotifications.initialize(storage);
 
   productTourCompleted.value = storage.getProductTourCompletedSync();
   if (!SupabaseConfig.hasRemoteConfiguration) {
@@ -50,6 +52,7 @@ void main() async {
       overrides: [
         localStorageServiceProvider.overrideWithValue(storage),
         initialAppSettingsProvider.overrideWithValue(initialSettings),
+        nativeNotificationsProvider.overrideWithValue(notifications),
       ],
       child: const BilimYolApp(),
     ),

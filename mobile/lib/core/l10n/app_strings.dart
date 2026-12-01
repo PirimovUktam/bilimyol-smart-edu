@@ -492,6 +492,32 @@ class AppStrings {
   String get themeLight => _t('Yoruğ', 'Светлая');
   String get themeDark => _t('Qoronği', 'Тёмная');
   String get logout => _t('Hisobdan çiqiş', 'Выйти');
+  String get notificationsLabel => _t('Bildirişnomalar', 'Уведомления');
+  String get accountReminder =>
+      _t('Kunlik öquv eslatmasi', 'Ежедневное напоминание');
+  String get accountReminderTime => _t(
+    'Maqsad bajarilmasa, Toshkent vaqti bilan 19:00 da eslatamiz.',
+    'Если цель не выполнена, напомним в 19:00 по Ташкенту.',
+  );
+  String get deviceNotifications =>
+      _t('Şu qurilmada körsatiş', 'Показывать на этом устройстве');
+  String get notificationTest =>
+      _t('Sinov bildirişnomasini yuboriş', 'Отправить тестовое уведомление');
+  String get notificationTestSent =>
+      _t('Sinov bildirişnomasi yuborildi.', 'Тестовое уведомление отправлено.');
+  String get notificationUnavailable => _t(
+    'Bu ilova nusxasida qurilma bildirişnomalari sozlanmagan.',
+    'В этой сборке уведомления на устройстве не настроены.',
+  );
+  String get notificationPermissionDenied => _t(
+    'Bildirişnomalarga telefon sozlamalarida ruxsat bering.',
+    'Разрешите уведомления в настройках телефона.',
+  );
+  String get notificationRequestFailed => _t(
+    'Bildirişnoma amali bajarilmadi. Qayta urinib köring.',
+    'Не удалось выполнить действие. Попробуйте ещё раз.',
+  );
+
 
   String get profileBadgeDemo => _t('Namuna', 'Демо');
   String get profileBadgeStudent => _t('Öquvçi', 'Ученик');

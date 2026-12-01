@@ -49,6 +49,26 @@ flutter run --dart-define-from-file=supabase_env.json
 
 `supabase_env.json` gitignore qilingan — maxfiy kalitlar commit qilinmaydi.
 
+### Telefon bildirişnomalari
+
+Mobil build sozlamasiga `SUPABASE_URL` va `SUPABASE_ANON_KEY` bilan birga
+Firebase loyihasining ommaviy mijoz qiymatlarini qo‘şing.
+
+| Qurilma | Build qiymatlari |
+|---|---|
+| Android va iOS | `FIREBASE_PROJECT_ID`, `FIREBASE_MESSAGING_SENDER_ID` |
+| Android | `FIREBASE_ANDROID_API_KEY`, `FIREBASE_ANDROID_APP_ID`. Firebase package name — `uz.bilimyol.bilimyol_mobile`. |
+| iOS 15+ | `FIREBASE_IOS_API_KEY`, `FIREBASE_IOS_APP_ID`. iOS bundle ID — `uz.bilimyol.bilimyolMobile`. Boshqa bundle ID ishlatilsa, `FIREBASE_IOS_BUNDLE_ID` va Xcode target qiymati mos bo‘lsin. |
+
+Firebase HTTP v1 xizmat hisobi kaliti serverda turadi. iOS uchun Apple
+Developer’dagi Push Notifications va Firebase’ga APNs kaliti kerak.
+[Firebase sozlamasi](https://firebase.google.com/docs/cloud-messaging/flutter/get-started)
+
+Hisobga kiring va Profil’da **Şu qurilmada körsatiş** ni yoqing. **Sinov
+bildirişnomasini yuboriş** orqali bildirişnomani ilova ochiq, fonda va yopiq
+holatlarda sinang. Bosganda bildirishnomaga mos dars yoki ta’lim yo‘li ochiladi.
+Kunlik eslatma sozlamasi vebda ham shu hisobga tegishli.
+
 ---
 
 ## Fanlar (törtala fan töliq işlaydi)
