@@ -12,10 +12,12 @@ import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
 import { useLessonStore } from '@/app/store/useLessonStore';
 import { resolveNextLearningLesson } from '@/app/router/lessonResolution';
+import { isNotificationLessonInCourse, keepPendingNotification, readPendingNotification } from '@/app/router/notificationDestination';
 import { useAuth } from '@/core/context/AuthContext';
 import { isProtectedAuthReady } from '@/core/utils/authGuards';
 import { hasStartedCourse } from '@/domain/personalization/learningStart';
 import { activeLearningTracker } from '@/core/services/ActiveLearningTracker';
+import { refreshWebPush } from '@/core/services/webPush';
 import { Button } from '@/presentation/components/Button';
 import { withMotionPreferences } from '@/presentation/components/withMotionPreferences';
 import { InteractiveLessonView } from '@/features/lesson/InteractiveLessonView';
@@ -131,8 +133,9 @@ const learningViews = new Set<AppView>(['lesson', 'placement', 'roadmap', 'knowl
 export { type AppView };
 
 export function AppRouter() {
-  const { t } = useTranslation();
+  const { t, language } = useTranslation();
   const [{ view, lessonId, planOrigin }, setRoute] = useState(readRoute);
+  const [notification, setNotification] = useState(() => readPendingNotification(window.location.search));
   const main = useRef<HTMLElement>(null);
   const navigate = useCallback((next: AppView, id?: string, replace = false) => {
     const nextLesson = next === 'lesson' ? id ?? null : null;
@@ -184,7 +187,15 @@ export function AppRouter() {
     navigate(hasUsableAuth ? 'profile' : 'welcome');
   }, [hasUsableAuth, navigate]);
   const learnerId = hasUsableAuth && !isAdmin && !isPasswordRecovery ? profile?.id : undefined;
+  const pushAccount = !isDemoMode && learnerId === session?.user.id ? learnerId : undefined;
+  const waitingForNotification = notification != null && notification.recipient === pushAccount;
   const home: AppView = isAdmin ? 'admin' : 'dashboard';
+
+  useEffect(() => {
+    if (pushAccount) void refreshWebPush(pushAccount, language).catch(() => {});
+  }, [pushAccount, language]);
+
+  useEffect(() => keepPendingNotification(notification), [notification]);
 
   useEffect(() => {
     let disposed = false;
@@ -204,18 +215,50 @@ export function AppRouter() {
   }, [learnerId, setupRetry]);
 
   useEffect(() => {
+    if (!notification || isLoading || !hasUsableAuth || isPasswordRecovery) return;
+    if (!waitingForNotification) {
+      setNotification(null);
+      return;
+    }
+    if (readyLearner !== pushAccount) return;
+    let disposed = false;
+
+    void (async () => {
+      const store = useCourseStore.getState();
+      const course = store.courses.find(item => item.id === notification.courseId);
+      try {
+        if (course && store.activeCourse?.id !== course.id) await store.selectCourseById(course.id);
+        if (disposed) return;
+        if (notification.courseId && useCourseStore.getState().activeCourse?.id !== notification.courseId) {
+          navigate('course-selection', undefined, true);
+        } else if (notification.kind === 'lesson' && course && isNotificationLessonInCourse(notification, course)) {
+          navigate('lesson', notification.lessonId, true);
+        } else {
+          navigate('roadmap', undefined, true);
+        }
+      } catch {
+        if (!disposed) navigate('course-selection', undefined, true);
+      } finally {
+        if (!disposed) setNotification(null);
+      }
+    })();
+    return () => { disposed = true; };
+  }, [notification, waitingForNotification, isLoading, hasUsableAuth, isPasswordRecovery, readyLearner, pushAccount, navigate]);
+
+  useEffect(() => {
     if (isLoading || isShowcase || isTourView || view === 'reset-password') return;
     if (isPasswordRecovery) navigate('reset-password', undefined, true);
-    else if (!hasUsableAuth && isWorkspace) navigate('login', undefined, true);
+    else if (!hasUsableAuth && (isWorkspace || (notification && view === 'welcome'))) navigate('login', undefined, true);
     else if (hasUsableAuth && !isWorkspace) {
       if (isAdmin) navigate('admin', undefined, true);
+      else if (waitingForNotification && !setupError) return;
       else if (setupError || (learnerId && readyLearner === learnerId && (isDemoMode || learnerProfile?.id === learnerId))) {
         navigate(setupError || (activeCourse && hasStartedCourse(activeCourse, learnerProfile)) ? 'dashboard' : 'course-selection', undefined, true);
       }
     } else if (hasUsableAuth && isAdmin && view !== 'admin' && view !== 'profile') {
       navigate('admin', undefined, true);
     }
-  }, [isLoading, isShowcase, isTourView, isPasswordRecovery, hasUsableAuth, isWorkspace, isAdmin, isDemoMode, view, readyLearner, learnerId, setupError, activeCourse, learnerProfile, navigate]);
+  }, [isLoading, isShowcase, isTourView, isPasswordRecovery, hasUsableAuth, isWorkspace, isAdmin, isDemoMode, view, readyLearner, learnerId, setupError, activeCourse, learnerProfile, navigate, notification, waitingForNotification]);
 
   const courseId = activeCourse?.id;
   const trackLesson = useLessonStore((state) => {
@@ -262,7 +305,7 @@ export function AppRouter() {
 
     switch (view) {
       case 'welcome':
-        if (isLoading || isPasswordRecovery) return <RouteFallback />;
+        if (isLoading || isPasswordRecovery || notification) return <RouteFallback />;
         if (!tourCompleted && isRootWelcomeEntry(window.location)) {
           return (
             <ProductTourView
@@ -364,6 +407,7 @@ export function AppRouter() {
     !isLoading &&
     !hasUsableAuth &&
     !isPasswordRecovery &&
+    !notification &&
     !tourCompleted &&
     isRootWelcomeEntry(window.location);
   return (

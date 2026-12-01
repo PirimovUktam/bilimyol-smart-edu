@@ -7,6 +7,7 @@ import '../../app/providers.dart';
 import '../../core/auth/demo_session.dart';
 import '../../core/config/supabase_config.dart';
 import '../../core/l10n/app_strings.dart';
+import '../../core/notifications/native_notifications.dart';
 import '../../core/theme/app_semantic_colors.dart';
 import '../../core/theme/app_typography.dart';
 import '../../core/widgets/app_badge.dart';
@@ -14,6 +15,7 @@ import '../../core/widgets/app_button.dart';
 import '../../core/widgets/app_card.dart';
 import '../../core/widgets/bilimyol_bottom_nav.dart';
 import '../../core/widgets/friendly_error_state.dart';
+import 'notification_settings.dart';
 
 class ProfileScreen extends ConsumerStatefulWidget {
   const ProfileScreen({super.key});
@@ -114,6 +116,11 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
     try {
       final auth = SupabaseConfig.client?.auth;
       if (auth == null) throw StateError('No auth client.');
+      try {
+        await ref.read(nativeNotificationsProvider)?.disable();
+      } on Object {
+        // Device cleanup must not block account sign-out.
+      }
       await auth.signOut(scope: SignOutScope.local);
       container.invalidate(learnerStateNotifierProvider);
       container.invalidate(courseStateNotifierProvider);
@@ -424,6 +431,12 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
                         ),
                       ),
                       const SizedBox(height: 12),
+
+                      if (!demo &&
+                          SupabaseConfig.client?.auth.currentUser != null) ...[
+                        const NotificationSettings(),
+                        const SizedBox(height: 12),
+                      ],
 
                       // Course, Level & Tour Replay Actions
                       AppCard(

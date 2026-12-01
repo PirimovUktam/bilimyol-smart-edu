@@ -42,6 +42,9 @@ dependencies:
   shared_preferences: ^2.5.5
   http: 1.6.0
   just_audio: ^0.10.6
+  firebase_core: ^5.2.0
+  firebase_messaging: ^17.1.0
+  flutter_local_notifications: 21.0.0
 
 dev_dependencies:
   flutter_test:

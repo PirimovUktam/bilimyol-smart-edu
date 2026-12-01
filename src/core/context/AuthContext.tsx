@@ -10,6 +10,7 @@ import { usePlacementStore } from '@/app/store/usePlacementStore';
 import { isDemoRuntimeActive, setDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import { clearTutorHistory } from '@/core/runtime/tutorHistory';
 import { authError } from '@/core/utils/authErrors';
+import { disableWebPush } from '@/core/services/webPush';
 
 export interface UserProfile {
   id: string;
@@ -496,6 +497,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     const request = authAction.current;
     signingOut.current = request;
     try {
+      if (session) await disableWebPush(session.user.id).catch(() => {});
       const result = await supabase.auth.signOut({ scope });
       if (result?.error) throw new LocalizedError('auth.logoutFailed');
       if (authAction.current === request) clearAuthState();

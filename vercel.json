@@ -75,7 +75,7 @@
   ],
   "rewrites": [
     {
-      "source": "/((?!assets/|images/|videos/|\\.well-known/|llms\\.txt|robots\\.txt|sitemap\\.xml|favicon\\.svg|icons\\.svg|preferences-init\\.js).*)",
+      "source": "/((?!assets/|images/|videos/|\\.well-known/|llms\\.txt|robots\\.txt|sitemap\\.xml|favicon\\.svg|icons\\.svg|preferences-init\\.js|notifications-sw\\.js|manifest\\.webmanifest).*)",
       "destination": "/index.html"
     }
   ]

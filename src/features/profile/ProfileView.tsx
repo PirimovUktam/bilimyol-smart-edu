@@ -6,6 +6,7 @@ import { useAuth } from '@/core/context/AuthContext';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useCourseStore } from '@/app/store/useCourseStore';
 import { supabaseLearnerRepository } from '@/data/repositories/SupabaseLearnerRepository';
+import { disableWebPush, enableWebPush, getWebPushStatus, testWebPush, type WebPushStatus } from '@/core/services/webPush';
 import type { DailyTimeCommitment, InitialLevel, OnboardingGoal } from '@/core/types/common';
 import type { LearnerProfile } from '@/domain/entities/LearnerProfile';
 import type { Course } from '@/domain/entities/Course';
@@ -25,7 +26,7 @@ interface ProfileViewProps {
 
 export function ProfileView({ onSignOut, onChooseSubject, onOpenLearningPlan, onReplayTour }: ProfileViewProps) {
   const { t } = useTranslation();
-  const { profile, updateProfile, signOut, resetPassword, isDemoMode } = useAuth();
+  const { profile, session, updateProfile, signOut, resetPassword, isDemoMode } = useAuth();
   const learner = useLearnerStore((state) => state.profile);
   const course = useCourseStore((state) => state.activeCourse);
   const [firstName, setFirstName] = useState(profile?.firstName ?? '');
@@ -152,7 +153,7 @@ export function ProfileView({ onSignOut, onChooseSubject, onOpenLearningPlan, on
           />
         )}
 
-        {!isAdmin && <ReminderPreferences />}
+        {!isAdmin && <ReminderPreferences accountId={isDemoMode ? undefined : session?.user.id} />}
 
         <section className="fade-up stagger-4 space-y-3 border-b border-hairline py-5">
           <div>
@@ -311,7 +312,7 @@ function LearningPreferences({ learner, course, onChooseSubject, onOpenLearningP
   );
 }
 
-function ReminderPreferences() {
+function ReminderPreferences({ accountId }: { accountId?: string }) {
   const { t } = useTranslation();
   const [enabled, setEnabled] = useState<boolean | null>(null);
   const [saving, setSaving] = useState(false);
@@ -347,7 +348,7 @@ function ReminderPreferences() {
         <h2 className="heading flex items-center gap-2 text-lg font-extrabold">
           <Bell aria-hidden="true" className="size-5 text-brand" />{t('profile.reminders')}</h2>
       </div>
-      <p className="text-sm text-slatefine">{t('profile.reminderDescription')}</p>
+      <p className="text-sm text-slatefine">{t(accountId ? 'profile.reminderDescription' : 'profile.reminderDemoDescription')}</p>
       {enabled == null ? (
         error ? (
           <Button variant="outline" onClick={() => setRetry((value) => value + 1)}>{t('courses.retry')}</Button>
@@ -365,7 +366,73 @@ function ReminderPreferences() {
           />{' '}{t('profile.showReminder')}</label>
       )}
       <Feedback error={error} status="" />
+      {accountId && enabled != null && <DevicePushPreferences key={accountId} accountId={accountId} remindersEnabled={enabled} />}
     </section>
+  );
+}
+
+function DevicePushPreferences({ accountId, remindersEnabled }: { accountId: string; remindersEnabled: boolean }) {
+  const { t, language } = useTranslation();
+  const [status, setStatus] = useState<WebPushStatus | null>(null);
+  const [action, setAction] = useState<'enable' | 'disable' | 'test' | null>(null);
+  const [error, setError] = useState(false);
+  const [testSent, setTestSent] = useState(false);
+
+  useEffect(() => {
+    let active = true;
+    const sync = () => void getWebPushStatus(accountId).then(
+      (value) => { if (active) setStatus(value); },
+      () => { if (active) setStatus('unsupported'); },
+    );
+    sync();
+    window.addEventListener('focus', sync);
+    return () => {
+      active = false;
+      window.removeEventListener('focus', sync);
+    };
+  }, [accountId]);
+
+  const updateDevice = async (next: NonNullable<typeof action>) => {
+    setAction(next);
+    setError(false);
+    setTestSent(false);
+    try {
+      if (next === 'enable') await enableWebPush(accountId, language);
+      else if (next === 'disable') await disableWebPush(accountId);
+      else {
+        await testWebPush(accountId);
+        setTestSent(true);
+      }
+    } catch {
+      setError(true);
+    } finally {
+      setStatus(await getWebPushStatus(accountId).catch(() => 'unsupported' as const));
+      setAction(null);
+    }
+  };
+
+  const message = status === 'unsupported' ? 'profile.pushUnsupported'
+    : status === 'blocked' ? 'profile.pushBlocked'
+    : !remindersEnabled ? 'profile.pushRemindersOff'
+    : status === 'enabled' ? 'profile.pushEnabled' : 'profile.pushDescription';
+
+  return (
+    <div className="space-y-2 border-t border-hairline pt-3">
+      <h3 className="text-sm font-bold">{t('profile.pushTitle')}</h3>
+      <p role="status" className="text-sm text-slatefine">{t(status === null ? 'profile.loading' : message)}</p>
+      <div className="flex flex-wrap gap-2">
+        {status === 'disabled' && remindersEnabled && <Button
+          variant="outline" disabled={action !== null} isLoading={action === 'enable'}
+          onClick={() => void updateDevice('enable')}>{t('profile.pushEnable')}</Button>}
+        {status === 'enabled' && <>
+          <Button variant="outline" disabled={action !== null} isLoading={action === 'disable'}
+            onClick={() => void updateDevice('disable')}>{t('profile.pushDisable')}</Button>
+          {remindersEnabled && <Button variant="outline" disabled={action !== null} isLoading={action === 'test'}
+            onClick={() => void updateDevice('test')}>{t('profile.pushTest')}</Button>}
+        </>}
+      </div>
+      <Feedback error={error ? t('profile.pushError') : ''} status={testSent ? t('profile.pushTestSent') : ''} />
+    </div>
   );
 }
 
