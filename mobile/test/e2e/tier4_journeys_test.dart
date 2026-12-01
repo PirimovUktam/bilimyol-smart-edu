@@ -532,7 +532,7 @@ void main() {
         );
         final editTarget = editIcon.evaluate().isNotEmpty ? editIcon : editBtn;
         await scrollAndTap(tester, editTarget);
-        await tester.enterText(find.byType(TextField).last, 'Madina');
+        await tester.enterText(find.byType(TextField).first, 'Madina');
         await tapAnyVisible(tester, L10nExpect.saveCandidates);
         expect(find.textContaining('Madina', findRichText: true), findsWidgets);
 

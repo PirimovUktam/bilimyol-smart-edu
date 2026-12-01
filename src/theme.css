@@ -84,6 +84,7 @@ html, body, .workspace-shell, .workspace-shell[data-view="dashboard"] {
 .form-input { background: var(--color-paper); color: var(--color-ink); border-color: var(--control-border); }
 .form-input::placeholder { color: var(--color-faint); }
 .form-input:focus { background: var(--color-paper); border-color: var(--color-brand); }
+.profile-settings :is(button, input, select):focus-visible { outline: 2px solid var(--color-path); outline-offset: 2px; }
 .workspace-sidebar, .workspace-mobile-nav, .workspace-mobile-header {
   background: var(--color-paper);
   color: var(--color-ink);

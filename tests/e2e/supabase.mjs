@@ -233,6 +233,29 @@ try {
 
   await click('Profil', page);
   await waitFor(heading('Profil'));
+  const username = 'qa_' + randomUUID().replaceAll('-', '').slice(0, 12);
+  const firstName = main.getByLabel('Ism', { exact: true });
+  const lastName = main.getByLabel('Familiya', { exact: true });
+  const usernameField = main.getByLabel('Foydalanuvçi nomi (ixtiyoriy)', { exact: true });
+  await firstName.fill('Sinovçi Ali');
+  await lastName.fill('Karimov');
+  await usernameField.fill(username.toUpperCase());
+  await click('Profilni saqlaş', main);
+  await waitFor(main.getByText('Profil saqlandi.'));
+  const savedIdentity = await owner.from('profiles').select('first_name,last_name,username').eq('id', ownerId).single();
+  assert.deepEqual(savedIdentity.data, { first_name: 'Sinovçi Ali', last_name: 'Karimov', username });
+  await page.reload({ waitUntil: 'domcontentloaded' });
+  await waitFor(usernameField);
+  assert.equal(await firstName.inputValue(), 'Sinovçi Ali');
+  assert.equal(await lastName.inputValue(), 'Karimov');
+  assert.equal(await usernameField.inputValue(), username);
+  await usernameField.fill('');
+  await click('Profilni saqlaş', main);
+  await waitFor(main.getByText('Profil saqlandi.'));
+  const clearedIdentity = await owner.from('profiles').select('username').eq('id', ownerId).single();
+  assert.equal(clearedIdentity.data?.username, null);
+  console.log('PASS profile identity, normalized username, reload persistence, and optional removal');
+
   await page.getByLabel('Kunlik vaqt', { exact: true }).selectOption('30');
   await click('Sozlamalarni saqlaş', main);
   await waitFor(main.getByText('Örganiş sozlamalari saqlandi.'));

@@ -349,6 +349,34 @@ class LearnerStateNotifier extends StateNotifier<AsyncValue<LearnerProfile>> {
     }
   }
 
+  Future<void> updatePersonalDetails({
+    required String firstName,
+    required String lastName,
+    required String username,
+  }) async {
+    final first = firstName.trim();
+    final handle = username.trim().toLowerCase();
+    if (first.isEmpty) throw ArgumentError.value(firstName, 'firstName');
+    if (handle.isNotEmpty && !isValidProfileUsername(handle)) {
+      throw ArgumentError.value(username, 'username');
+    }
+    final repo = ref.read(learnerRepositoryProvider);
+    final current = state.valueOrNull ?? await repo.getProfile();
+    final saved = await repo.updateProfile(
+      current.copyWith(
+        name: first,
+        lastName: lastName.trim(),
+        username: handle,
+        clearUsername: handle.isEmpty,
+      ),
+      fields: const {LearnerProfileField.personalDetails},
+    );
+    if (!mounted) return;
+    ++_loadGeneration;
+    state = AsyncValue.data(saved);
+    _syncHasStartedCourse(saved);
+  }
+
   void _syncHasStartedCourse(LearnerProfile profile) {
     final courses = ref.read(courseStateNotifierProvider).courses;
     if (courses.isNotEmpty) {

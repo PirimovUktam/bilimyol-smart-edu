@@ -296,8 +296,14 @@ class InMemoryLearnerRepository extends ILearnerRepository {
       if (fields == null) {
         _profile = updated;
       } else {
+        final personal = fields.contains(LearnerProfileField.personalDetails);
         _profile = _profile.copyWith(
-          name: fields.contains(LearnerProfileField.name) ? updated.name : null,
+          name: personal || fields.contains(LearnerProfileField.name)
+              ? updated.name
+              : null,
+          lastName: personal ? updated.lastName : null,
+          username: personal ? updated.username : null,
+          clearUsername: personal && updated.username == null,
           selectedCourseId: fields.contains(LearnerProfileField.selectedCourse)
               ? updated.selectedCourseId
               : null,
@@ -925,6 +931,9 @@ class InMemoryLearnerRepository extends ILearnerRepository {
   static Map<String, dynamic> _profileToJson(LearnerProfile p) => {
     'id': p.id,
     'name': p.name,
+    'lastName': p.lastName,
+    'username': p.username,
+    'avatarUrl': p.avatarUrl,
     'selectedCourseId': p.selectedCourseId,
     'goal': p.goal.name,
     'dailyMinutes': p.dailyMinutes,
@@ -1040,6 +1049,9 @@ class InMemoryLearnerRepository extends ILearnerRepository {
     return LearnerProfile(
       id: json['id'] is String ? json['id'] as String : fallback.id,
       name: json['name'] is String ? json['name'] as String : fallback.name,
+      lastName: json['lastName'] is String ? json['lastName'] as String : '',
+      username: json['username'] is String ? json['username'] as String : null,
+      avatarUrl: json['avatarUrl'] is String ? json['avatarUrl'] as String : null,
       selectedCourseId: json['selectedCourseId'] is String
           ? json['selectedCourseId'] as String
           : fallback.selectedCourseId,

@@ -4,12 +4,16 @@ enum OnboardingGoal { mastery, examPrep, skillsBoost }
 
 enum InitialLevel { beginner, intermediate, advanced }
 
+bool isValidProfileUsername(String value) =>
+    RegExp(r'^[a-z0-9_]{3,24}$').hasMatch(value);
+
 class FlashcardSrsRecord {
   final String status; // 'new' | 'need_practice' | 'remembered'
   final int reviewCount;
   final int intervalBucket; // 0, 1, 2, 3+
   final String lastReviewedAt;
-  final String nextReviewBucket; // 'now' | 'session_next' | 'daily' | '3_days' | 'mastered'
+  final String
+  nextReviewBucket; // 'now' | 'session_next' | 'daily' | '3_days' | 'mastered'
   final String nextReviewAt;
 
   const FlashcardSrsRecord({
@@ -70,6 +74,9 @@ class FlashcardSrsRecord {
 class LearnerProfile {
   final String id;
   final String name;
+  final String lastName;
+  final String? username;
+  final String? avatarUrl;
   final String selectedCourseId;
   final OnboardingGoal goal;
   final int dailyMinutes;
@@ -92,6 +99,9 @@ class LearnerProfile {
   const LearnerProfile({
     required this.id,
     required this.name,
+    this.lastName = '',
+    this.username,
+    this.avatarUrl,
     required this.selectedCourseId,
     required this.goal,
     required this.dailyMinutes,
@@ -110,9 +120,15 @@ class LearnerProfile {
     required this.createdAt,
   });
 
+  String get fullName =>
+      [name, lastName].where((part) => part.isNotEmpty).join(' ');
+
   LearnerProfile copyWith({
     String? id,
     String? name,
+    String? lastName,
+    String? username,
+    bool clearUsername = false,
     String? selectedCourseId,
     OnboardingGoal? goal,
     int? dailyMinutes,
@@ -133,6 +149,9 @@ class LearnerProfile {
     return LearnerProfile(
       id: id ?? this.id,
       name: name ?? this.name,
+      lastName: lastName ?? this.lastName,
+      username: clearUsername ? null : username ?? this.username,
+      avatarUrl: avatarUrl,
       selectedCourseId: selectedCourseId ?? this.selectedCourseId,
       goal: goal ?? this.goal,
       dailyMinutes: dailyMinutes ?? this.dailyMinutes,

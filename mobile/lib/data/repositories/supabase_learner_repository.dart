@@ -14,6 +14,8 @@ import 'in_memory_learner_repository.dart';
 import 'supabase_course_repository.dart';
 
 class SupabaseLearnerRepository extends ILearnerRepository {
+  static const _profileColumns =
+      'id, first_name, last_name, display_name, email, avatar_url, username';
   final InMemoryLearnerRepository _fallbackRepo;
   Future<void> _srsWriteChain = Future<void>.value();
   ({String scope, String key})? _pendingMasteryAnswer;
@@ -113,14 +115,11 @@ class SupabaseLearnerRepository extends ILearnerRepository {
       // Fetch user profile from public.profiles table
       var userProfile = await client
           .from('profiles')
-          .select('id, first_name, last_name, display_name, email, avatar_url')
+          .select(_profileColumns)
           .eq('id', user.id)
           .maybeSingle();
 
-      if (userProfile == null ||
-          userProfile['first_name'] == null ||
-          userProfile['first_name'] == 'Foydalanuvchi' ||
-          userProfile['first_name'] == 'Foydalanuvçi') {
+      if (userProfile == null) {
         final metaFirst = (user.userMetadata?['first_name'] as String? ?? '')
             .trim();
         final metaLast = (user.userMetadata?['last_name'] as String? ?? '')
@@ -135,34 +134,20 @@ class SupabaseLearnerRepository extends ILearnerRepository {
             ? '$resolvedFirst $resolvedLast'
             : resolvedFirst;
 
-        final editableProfile = {
+        await client.from('profiles').upsert({
+          'id': user.id,
+          'email': user.email ?? '',
           'first_name': resolvedFirst,
           'last_name': resolvedLast,
           'display_name': resolvedDisplay,
           'avatar_url': user.userMetadata?['avatar_url'],
           'updated_at': DateTime.now().toIso8601String(),
-        };
-        if (userProfile != null) {
-          await client
-              .from('profiles')
-              .update(editableProfile)
-              .eq('id', user.id);
-        } else {
-          await client
-              .from('profiles')
-              .upsert(
-                {'id': user.id, 'email': user.email ?? '', ...editableProfile},
-                onConflict: 'id',
-                ignoreDuplicates: true,
-              );
-        }
+        }, onConflict: 'id', ignoreDuplicates: true);
         // A signup trigger or concurrent reader may have provisioned the row.
         // Read back the winner instead of manufacturing a local profile.
         userProfile = await client
             .from('profiles')
-            .select(
-              'id, first_name, last_name, display_name, email, avatar_url',
-            )
+            .select(_profileColumns)
             .eq('id', user.id)
             .single();
       }
@@ -269,9 +254,15 @@ class SupabaseLearnerRepository extends ILearnerRepository {
             entry.key: (entry.value as String).trim(),
       };
 
+      if (client.auth.currentUser?.id != user.id) {
+        throw StateError('Faol sessiya özgargan. Qayta kiring.');
+      }
       return LearnerProfile(
         id: user.id,
         name: firstName,
+        lastName: userProfile['last_name'] as String? ?? '',
+        username: userProfile['username'] as String?,
+        avatarUrl: userProfile['avatar_url'] as String?,
         selectedCourseId:
             learnerData?['selected_course_id'] ?? 'course_math_01',
         goal: _parseGoal(learnerData?['goal']),
@@ -285,7 +276,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
               entry.key: _parseInitialLevel(entry.value),
         },
         xp: gamifyData?['xp'] ?? 0,
-        streakDays: gamifyData?['streak_days'] ?? 1,
+        streakDays: gamifyData?['streak_days'] ?? 0,
         lastActiveDate:
             gamifyData?['last_activity_date'] ??
             DateTime.now().toIso8601String().split('T').first,
@@ -350,17 +341,24 @@ class SupabaseLearnerRepository extends ILearnerRepository {
     }
     final selected = fields ?? LearnerProfileField.values.toSet();
     final now = DateTime.now().toIso8601String();
-    if (selected.contains(LearnerProfileField.name)) {
-      await client
+    final personal =
+        fields?.contains(LearnerProfileField.personalDetails) ?? false;
+    if (personal || selected.contains(LearnerProfileField.name)) {
+      final saved = await client
           .from('profiles')
           .update({
             'first_name': updated.name,
-            'display_name': updated.name,
+            'display_name': updated.fullName,
+            if (personal) 'last_name': updated.lastName,
+            if (personal) 'username': updated.username,
             'updated_at': now,
           })
           .eq('id', user.id)
           .select('id')
-          .single();
+          .maybeSingle();
+      if (saved?['id'] != user.id) {
+        throw StateError('Profile update affected no rows.');
+      }
     }
     final preferences = <String, dynamic>{
       if (selected.contains(LearnerProfileField.selectedCourse))

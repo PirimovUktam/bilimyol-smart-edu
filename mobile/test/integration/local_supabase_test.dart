@@ -163,6 +163,20 @@ void main() {
           .eq('id', signup.user!.id)
           .single();
       expect(profile, {'first_name': 'Flutter', 'last_name': 'Sinov'});
+      final identity = await repo.getProfile();
+      expect(identity.lastName, 'Sinov');
+      final renamed = await repo.updateProfile(
+        identity.copyWith(name: 'Flutter QA', username: 'qa_$stamp'),
+        fields: {LearnerProfileField.personalDetails},
+      );
+      expect(renamed.fullName, 'Flutter QA Sinov');
+      expect(renamed.username, 'qa_$stamp');
+      final cleared = await repo.updateProfile(
+        renamed.copyWith(clearUsername: true),
+        fields: {LearnerProfileField.personalDetails},
+      );
+      expect(cleared.username, isNull);
+      expect(cleared.lastName, 'Sinov');
 
       const englishId = 'course_eng_01';
       final math = await repo.saveCourseLearningPlan(

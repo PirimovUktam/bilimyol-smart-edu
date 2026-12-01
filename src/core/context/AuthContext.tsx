@@ -16,6 +16,7 @@ export interface UserProfile {
   id: string;
   firstName: string;
   lastName: string;
+  username: string | null;
   email: string;
   avatarUrl?: string;
   role?: 'student' | 'admin';
@@ -34,7 +35,7 @@ interface AuthContextType {
   resetPassword: (email: string) => Promise<{ error: Error | null }>;
   resendConfirmation: (email: string) => Promise<{ error: Error | null }>;
   updatePassword: (newPassword: string) => Promise<{ error: Error | null }>;
-  updateProfile: (data: Partial<UserProfile>) => Promise<{ error: Error | null }>;
+  updateProfile: (data: Partial<Pick<UserProfile, 'firstName' | 'lastName' | 'username' | 'avatarUrl'>>) => Promise<{ error: Error | null }>;
   refreshProfile: () => Promise<UserProfile | null>;
   setDemoUser: () => void;
 }
@@ -43,12 +44,15 @@ const defaultDemoProfile: UserProfile = {
   id: 'guest_user_01',
   firstName: 'Foydalanuvçi',
   lastName: '',
+  username: null,
   email: 'guest@bilimyol.uz',
   avatarUrl: '',
   role: 'student',
 };
 
 const DEMO_SESSION_KEY = 'bilimyol_demo_session';
+const profileColumns = 'id, first_name, last_name, display_name, username, email, avatar_url, role';
+const usernamePattern = /^[a-z0-9_]{3,24}$/;
 
 function readDemoProfile(): UserProfile | null {
   try {
@@ -59,6 +63,7 @@ function readDemoProfile(): UserProfile | null {
         ...defaultDemoProfile,
         firstName: typeof profile.firstName === 'string' ? profile.firstName : defaultDemoProfile.firstName,
         lastName: typeof profile.lastName === 'string' ? profile.lastName : '',
+        username: typeof profile.username === 'string' && usernamePattern.test(profile.username) ? profile.username : null,
       };
     }
   } catch { /* The demo is still available if browser storage cannot be read. */ }
@@ -173,7 +178,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       // trigger-created row, but the role is always read from the database.
       let { data, error } = await supabase
         .from('profiles')
-        .select('id, first_name, last_name, display_name, email, avatar_url, role')
+        .select(profileColumns)
         .eq('id', userId)
         .maybeSingle();
 
@@ -206,7 +211,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
 
         const { data: provisioned, error: readError } = await supabase
           .from('profiles')
-          .select('id, first_name, last_name, display_name, email, avatar_url, role')
+          .select(profileColumns)
           .eq('id', userId)
           .maybeSingle();
 
@@ -225,6 +230,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
           id: data.id,
           firstName: resolvedFirst,
           lastName: data.last_name || '',
+          username: data.username ?? null,
           email: data.email || email,
           avatarUrl: data.avatar_url || '',
           role: userRole,
@@ -556,14 +562,20 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     }
   };
 
-  const updateProfile = async (data: Partial<UserProfile>) => {
+  const updateProfile: AuthContextType['updateProfile'] = async (data) => {
     if (!profile) return { error: new LocalizedError('errors.profileMissing') };
-    if (isSupabaseConfigured && !isDemoMode && profile.id !== activeUserId.current) return { error: staleActionError() };
+    if (isSupabaseConfigured && !isDemoMode && (profile.id !== activeUserId.current || signingOut.current !== null)) {
+      return { error: staleActionError() };
+    }
+
+    const username = data.username?.trim().toLowerCase() || null;
+    if (username && !usernamePattern.test(username)) return { error: new LocalizedError('profile.usernameInvalid') };
 
     const updated = {
       ...profile,
       firstName: data.firstName ?? profile.firstName,
       lastName: data.lastName ?? profile.lastName,
+      username: data.username === undefined ? profile.username : username,
       avatarUrl: data.avatarUrl ?? profile.avatarUrl,
     };
 
@@ -576,26 +588,38 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
 
     const request = profileRequest.current;
     const action = authAction.current;
+    const isCurrent = () => request === profileRequest.current && action === authAction.current
+      && profile.id === activeUserId.current && signingOut.current === null;
     try {
-      const { error } = await supabase
+      const { data: saved, error } = await supabase
         .from('profiles')
         .update({
-          first_name: updated.firstName,
-          last_name: updated.lastName,
-          display_name: updated.lastName ? `${updated.firstName} ${updated.lastName}` : updated.firstName,
-          avatar_url: updated.avatarUrl,
+          ...(data.firstName !== undefined && { first_name: updated.firstName }),
+          ...(data.lastName !== undefined && { last_name: updated.lastName }),
+          ...((data.firstName !== undefined || data.lastName !== undefined) && {
+            display_name: [updated.firstName, updated.lastName].filter(Boolean).join(' '),
+          }),
+          ...(data.username !== undefined && { username: updated.username }),
+          ...(data.avatarUrl !== undefined && { avatar_url: updated.avatarUrl }),
           updated_at: new Date().toISOString(),
         })
-        .eq('id', profile.id);
+        .eq('id', profile.id)
+        .select('id, first_name, last_name, username, avatar_url')
+        .maybeSingle();
 
-      if (error) return { error: new LocalizedError('errors.profileSave') };
-      if (request !== profileRequest.current || action !== authAction.current || profile.id !== activeUserId.current) {
-        return { error: staleActionError() };
-      }
-      setProfile(updated);
+      if (!isCurrent()) return { error: staleActionError() };
+      if (error?.code === '23505' && data.username !== undefined) return { error: new LocalizedError('profile.usernameTaken') };
+      if (error || saved?.id !== profile.id) return { error: new LocalizedError('errors.profileSave') };
+      setProfile((current) => current?.id === profile.id ? {
+        ...current,
+        firstName: saved.first_name || updated.firstName,
+        lastName: saved.last_name ?? '',
+        username: saved.username ?? null,
+        avatarUrl: saved.avatar_url ?? '',
+      } : current);
       return { error: null };
     } catch {
-      return { error: new LocalizedError('errors.profileSave') };
+      return { error: isCurrent() ? new LocalizedError('errors.profileSave') : staleActionError() };
     }
   };
 

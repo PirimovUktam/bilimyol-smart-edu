@@ -17,6 +17,7 @@ import '../../data/datasources/courses_data.dart';
 import '../../domain/entities/course.dart';
 import '../../domain/personalization/learning_start.dart';
 import '../../domain/personalization/skill_scoring_engine.dart';
+import 'progress_badges.dart';
 import '../../domain/repositories/i_learner_repository.dart';
 
 class ProgressScreen extends ConsumerStatefulWidget {
@@ -248,32 +249,7 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
                   seedCourses[3],
                 );
 
-                final badges = [
-                  (
-                    title: s.badgeFirstStepTitle,
-                    desc: s.badgeFirstStepDesc,
-                    icon: Icons.flag_rounded,
-                    earned: completedLessons >= 1,
-                  ),
-                  (
-                    title: s.badge3DayStreakTitle,
-                    desc: s.badge3DayStreakDesc,
-                    icon: Icons.local_fire_department_rounded,
-                    earned: profile.streakDays >= 3,
-                  ),
-                  (
-                    title: s.badgeExpertTitle,
-                    desc: s.badgeExpertDesc,
-                    icon: Icons.auto_awesome_rounded,
-                    earned: profile.xp >= 100,
-                  ),
-                  (
-                    title: s.badgeMasterTitle,
-                    desc: s.badgeMasterDesc,
-                    icon: Icons.workspace_premium_rounded,
-                    earned: completedLessons >= 5,
-                  ),
-                ];
+                final badges = progressBadges(profile, s);
                 final earnedCount = badges.where((b) => b.earned).length;
 
                 return SingleChildScrollView(

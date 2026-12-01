@@ -722,7 +722,7 @@ void main() {
       }
     });
 
-    testWidgets('ProfileScreen edits name, switches uz/ru & Light/Dark, and replays Product Tour preserving XP', (tester) async {
+    testWidgets('ProfileScreen saves personal details, changes preferences and replays Product Tour preserving XP', (tester) async {
       SharedPreferences.setMockInitialValues({'bilimyol.product_tour_completed': true});
       final storage = await LocalStorageService.load();
       demoSessionActive.value = true;
@@ -795,14 +795,31 @@ void main() {
       );
       await tester.pumpAndSettle();
 
-      // 1. Edit name
+      // 1. Save personal details and verify them after local hydration.
       await tester.tap(find.byIcon(Icons.edit_outlined));
       await tester.pumpAndSettle();
-      await tester.enterText(find.byType(TextField).last, 'Azizbek');
+      expect(find.byType(TextField), findsNWidgets(3));
+      await tester.enterText(find.byType(TextField).at(0), 'Azizbek');
+      await tester.enterText(find.byType(TextField).at(1), 'Karimov');
+      await tester.enterText(find.byType(TextField).at(2), ' Aziz_01 ');
       await tester.tap(find.text(AppStrings.uz.save));
       await tester.pumpAndSettle();
-      expect(find.text('Azizbek'), findsOneWidget);
-      expect(container.read(learnerStateNotifierProvider).value?.name, 'Azizbek');
+      expect(find.text('Azizbek Karimov'), findsOneWidget);
+      final restored = await InMemoryLearnerRepository(storage: storage)
+          .getProfile();
+      expect(restored.name, 'Azizbek');
+      expect(restored.lastName, 'Karimov');
+      expect(restored.username, 'aziz_01');
+
+      await tester.tap(find.byIcon(Icons.edit_outlined));
+      await tester.pumpAndSettle();
+      await tester.enterText(find.byType(TextField).at(2), '');
+      await tester.tap(find.text(AppStrings.uz.save));
+      await tester.pumpAndSettle();
+      final cleared = await InMemoryLearnerRepository(storage: storage)
+          .getProfile();
+      expect(cleared.username, isNull);
+      expect(cleared.lastName, 'Karimov');
       await tester.pump(const Duration(seconds: 5));
       await tester.pumpAndSettle();
 
