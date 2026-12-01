@@ -16,6 +16,8 @@ SET selected_course_id = 'course_logic', daily_minutes = 15
 WHERE user_id IN ('00000000-0000-0000-0000-000000000551', '00000000-0000-0000-0000-000000000552', '00000000-0000-0000-0000-000000000553');
 INSERT INTO public.lesson_progress (user_id, course_id, lesson_id)
 VALUES ('00000000-0000-0000-0000-000000000551', 'course_logic', 'lesson_logic_starter');
+INSERT INTO public.learning_sessions (user_id, course_id, lesson_id, started_at, last_heartbeat_at, platform)
+VALUES ('00000000-0000-0000-0000-000000000553', 'course_logic', 'lesson_logic_starter', now(), now(), 'web');
 UPDATE public.user_preferences SET notifications_enabled = false
 WHERE user_id = '00000000-0000-0000-0000-000000000552';
 INSERT INTO public.daily_learning_stats (user_id, activity_date, active_seconds)
@@ -42,6 +44,9 @@ SELECT pg_temp.assert_condition(
 SELECT pg_temp.assert_condition(
  (SELECT lesson_id FROM public.learning_push_target('00000000-0000-0000-0000-000000000552')) IS NULL,
  'learners without an in-progress lesson route to their roadmap');
+SELECT pg_temp.assert_condition(
+ (SELECT lesson_id FROM public.learning_push_target('00000000-0000-0000-0000-000000000553')) = 'lesson_logic_starter',
+ 'last known lesson from a reading session can be resumed');
 SELECT pg_temp.assert_condition(
  (SELECT count(*) FROM public.claim_learning_push_reminders(true, true, '2026-12-01T13:55:00Z')) = 0,
  'nothing sent before 19:00 Tashkent time');
