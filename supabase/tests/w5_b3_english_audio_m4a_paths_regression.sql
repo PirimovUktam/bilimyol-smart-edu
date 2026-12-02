@@ -21,7 +21,8 @@ BEGIN
   SELECT count(*) INTO v_lessons_wav
   FROM public.lessons
   WHERE steps::text LIKE '%/lesson-media/english/%.wav%'
-     OR COALESCE(reinforcement_exercise::text, '') LIKE '%/lesson-media/english/%.wav%';
+     OR COALESCE(reinforcement_exercise::text, '') LIKE '%/lesson-media/english/%.wav%'
+     OR COALESCE(alternate_exercise::text, '') LIKE '%/lesson-media/english/%.wav%';
 
   IF v_lessons_wav <> 0 THEN
     RAISE EXCEPTION 'W5-B3 FAIL: expected 0 .wav references in public.lessons, got %', v_lessons_wav;

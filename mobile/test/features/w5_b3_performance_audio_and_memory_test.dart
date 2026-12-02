@@ -129,6 +129,7 @@ class _SpyLazyAudioPlayer extends Fake implements AudioPlayer {
   int stopCalls = 0;
   int disposeCalls = 0;
   bool _playing = false;
+  bool throwOnSetAsset = false;
   final List<Duration> seekedPositions = [];
   final List<String> callLog = [];
   Completer<Duration?>? setAssetGate;
@@ -167,6 +168,9 @@ class _SpyLazyAudioPlayer extends Fake implements AudioPlayer {
   }) async {
     setAssetCalls += 1;
     callLog.add('setAsset');
+    if (throwOnSetAsset) {
+      throw PlayerException(1, 'Simulated transient setAsset error', null);
+    }
     final d = setAssetGate != null
         ? await setAssetGate!.future
         : const Duration(seconds: 6);
@@ -216,6 +220,11 @@ class _SpyLazyAudioPlayer extends Fake implements AudioPlayer {
     stopCalls += 1;
     _playing = false;
     _playerStateStream.add(PlayerState(false, ProcessingState.idle));
+  }
+
+  void emitCompletedState() {
+    _playing = false;
+    _playerStateStream.add(PlayerState(false, ProcessingState.completed));
   }
 
   @override
@@ -818,6 +827,90 @@ void main() {
         expect(
           replayPlayer.callLog,
           equals(<String>['setAsset', 'seek:0', 'play']),
+        );
+      },
+    );
+
+    test(
+      'lazy-prepared controller recovers on play()/replay() after transient setAsset error, preserves ready on mid-decode pause(), and honors post-completion seek() before play()',
+      () async {
+        // 1. Transient setAsset error on lazy play() -> tapping Play again retries & preserves pre-play seek
+        final retryPlayer = _SpyLazyAudioPlayer()..throwOnSetAsset = true;
+        final retryController = JustAudioLessonController(player: retryPlayer);
+        addTearDown(retryController.dispose);
+
+        await retryController.prepareAssetLazy(
+          'assets/lesson_media/english/a1-starter-dialogue.m4a',
+          fallbackDuration: const Duration(seconds: 6),
+        );
+        await retryController.seek(const Duration(milliseconds: 2500));
+        await retryController.play();
+        expect(retryController.state.hasError, isTrue);
+        expect(retryPlayer.setAssetCalls, equals(1));
+        expect(retryPlayer.playCalls, equals(0));
+
+        // Now transient error clears and user taps Play again
+        retryPlayer.throwOnSetAsset = false;
+        await retryController.play();
+        expect(retryController.state.hasError, isFalse);
+        expect(retryController.state.isPlaying, isTrue);
+        expect(retryPlayer.setAssetCalls, equals(2));
+        expect(retryPlayer.playCalls, equals(1));
+        expect(
+          retryPlayer.callLog,
+          equals(<String>['setAsset', 'setAsset', 'seek:2500', 'play']),
+        );
+
+        // 2. Mid-decode pause() on lazy-prepared asset restores ready (not idle) and keeps play() retryable even if aborted setAsset fails
+        final pausePlayer = _SpyLazyAudioPlayer()
+          ..setAssetGate = Completer<Duration?>();
+        final pauseController = JustAudioLessonController(player: pausePlayer);
+        addTearDown(pauseController.dispose);
+
+        await pauseController.prepareAssetLazy(
+          'assets/lesson_media/english/a1-starter-dialogue.m4a',
+          fallbackDuration: const Duration(seconds: 6),
+        );
+        final inFlightPlay = pauseController.play();
+        await Future<void>.delayed(Duration.zero);
+        expect(pauseController.state.status, equals(LessonAudioStatus.loading));
+
+        await pauseController.pause();
+        expect(pauseController.state.status, equals(LessonAudioStatus.ready));
+
+        pausePlayer.setAssetGate!.completeError(
+          PlayerInterruptedException('Interrupted while paused'),
+        );
+        await inFlightPlay;
+        expect(pauseController.state.status, equals(LessonAudioStatus.ready));
+
+        pausePlayer.setAssetGate = null;
+        await pauseController.play();
+        expect(pauseController.state.isPlaying, isTrue);
+        expect(pausePlayer.playCalls, equals(1));
+
+        // 3. Post-completion seek(2500ms) followed by play() resumes at 2500ms instead of resetting to 0:00
+        retryPlayer.emitCompletedState();
+        await Future<void>.delayed(Duration.zero);
+        expect(
+          retryController.state.status,
+          equals(LessonAudioStatus.completed),
+        );
+
+        retryPlayer.callLog.clear();
+        await retryController.seek(const Duration(milliseconds: 2500));
+        expect(
+          retryController.state.status,
+          equals(LessonAudioStatus.paused),
+        );
+        await retryController.play();
+        expect(
+          retryPlayer.callLog,
+          equals(<String>['seek:2500', 'play']),
+        );
+        expect(
+          retryController.state.position,
+          equals(const Duration(milliseconds: 2500)),
         );
       },
     );

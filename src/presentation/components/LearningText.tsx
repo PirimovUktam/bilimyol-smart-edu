@@ -1,55 +1,7 @@
 import { Fragment, memo, useEffect, useState } from 'react';
-import type KatexNamespace from 'katex';
 import { CodeBlock } from './CodeBlock';
 import { isCodeLikeContent } from './codeDetection';
-
-let katexInstance: typeof KatexNamespace | null = null;
-let katexLoadPromise: Promise<typeof KatexNamespace> | null = null;
-const formulaHtmlCache = new Map<string, string>();
-const MAX_FORMULA_CACHE_ENTRIES = 512;
-
-async function ensureKatexLoaded(): Promise<typeof KatexNamespace> {
-  if (katexInstance) return katexInstance;
-  if (!katexLoadPromise) {
-    katexLoadPromise = import('katex').then((mod) => {
-      katexInstance = (mod.default ?? mod) as typeof KatexNamespace;
-      return katexInstance;
-    });
-  }
-  return katexLoadPromise;
-}
-
-if (!import.meta.env.PROD && import.meta.env.VITEST) {
-  await ensureKatexLoaded();
-}
-
-function renderFormulaCached(
-  katexLib: typeof KatexNamespace,
-  source: string,
-  display: boolean,
-): string {
-  const cacheKey = `${display ? 'D' : 'I'}:${source}`;
-  const existing = formulaHtmlCache.get(cacheKey);
-  if (existing !== undefined) return existing;
-
-  const html = katexLib.renderToString(source, {
-    output: 'mathml',
-    displayMode: display,
-    trust: false,
-    strict: 'ignore',
-    maxExpand: 150,
-    maxSize: 16,
-  });
-
-  if (formulaHtmlCache.size >= MAX_FORMULA_CACHE_ENTRIES) {
-    const oldestKey = formulaHtmlCache.keys().next().value;
-    if (oldestKey !== undefined) {
-      formulaHtmlCache.delete(oldestKey);
-    }
-  }
-  formulaHtmlCache.set(cacheKey, html);
-  return html;
-}
+import { ensureKatexLoaded, getLoadedKatex, renderFormulaCached } from './katexRuntime';
 
 export const Formula = memo(function Formula({
   source,
@@ -58,7 +10,7 @@ export const Formula = memo(function Formula({
   source: string;
   display?: boolean;
 }) {
-  const [, setKatexReady] = useState(() => katexInstance !== null);
+  const [katexReady, setKatexReady] = useState(() => getLoadedKatex() !== null);
   const needsKatex =
     typeof source === 'string' &&
     source.length > 0 &&
@@ -66,15 +18,23 @@ export const Formula = memo(function Formula({
     !isCodeLikeContent(source);
 
   useEffect(() => {
-    if (!needsKatex || katexInstance !== null) return;
+    if (!needsKatex || katexReady) return;
+    if (getLoadedKatex() !== null) {
+      setKatexReady(true);
+      return;
+    }
     let cancelled = false;
-    void ensureKatexLoaded().then(() => {
-      if (!cancelled) setKatexReady(true);
-    });
+    void ensureKatexLoaded()
+      .then(() => {
+        if (!cancelled) setKatexReady(true);
+      })
+      .catch(() => {
+        /* Fallback <code> remains rendered on chunk failure; next mount retries cleanly. */
+      });
     return () => {
       cancelled = true;
     };
-  }, [needsKatex]);
+  }, [needsKatex, katexReady]);
 
   if (typeof source !== 'string' || !source) return null;
   const className = display
@@ -94,12 +54,13 @@ export const Formula = memo(function Formula({
   }
 
   if (source.length > 2000) return <code className={className}>{source}</code>;
-  if (!katexInstance) {
+  const loadedKatex = getLoadedKatex();
+  if (!loadedKatex) {
     return <code className={className}>{source}</code>;
   }
 
   try {
-    const html = renderFormulaCached(katexInstance, source, display);
+    const html = renderFormulaCached(loadedKatex, source, display);
     return <span className={className} dangerouslySetInnerHTML={{ __html: html }} />;
   } catch {
     return <code className={className}>{source}</code>;
@@ -164,11 +125,17 @@ export const LearningText = memo(function LearningText({
     return <Formula key={index} source={rawMath} display={display} />;
   });
 
-  if (inline) {
-    return <span className={className || undefined}>{rendered}</span>;
+  if (inline && !hasBlockToken) {
+    return (
+      <span className={`min-w-0 break-words whitespace-pre-wrap ${className}`.trim()}>
+        {rendered}
+      </span>
+    );
   }
-  if (hasBlockToken) {
-    return <div className={['whitespace-pre-line', className].filter(Boolean).join(' ')}>{rendered}</div>;
-  }
-  return <span className={['whitespace-pre-line', className].filter(Boolean).join(' ')}>{rendered}</span>;
+
+  return (
+    <div className={`min-w-0 break-words whitespace-pre-wrap leading-relaxed ${className}`.trim()}>
+      {rendered}
+    </div>
+  );
 });

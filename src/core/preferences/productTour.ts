@@ -83,6 +83,10 @@ export async function preloadProductTourIfInitialEntry(): Promise<void> {
   const isExplicitTour = pathname === '/tour' || viewParam === 'tour';
   const isFirstVisitRoot = !hasCompletedProductTour() && isRootWelcomeEntry(window.location);
   if (!isExplicitTour && !isFirstVisitRoot) return;
-  const mod = await import('@/features/tour/ProductTourView');
-  preloadedProductTourView = mod.ProductTourView;
+  try {
+    const mod = await import('@/features/tour/ProductTourView');
+    preloadedProductTourView = mod.ProductTourView;
+  } catch {
+    /* Fall back to React <Suspense> / RouteErrorBoundary inside App on chunk failure. */
+  }
 }

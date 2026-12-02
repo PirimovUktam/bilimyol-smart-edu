@@ -120,6 +120,7 @@ export function FlashcardDeck({
   const [audioUnavailable, setAudioUnavailable] = useState(false);
   const [statusMessage, setStatusMessage] = useState('');
   const audioRef = useRef<HTMLAudioElement | null>(null);
+  const audioSrcRef = useRef<string>('');
   const audioGenRef = useRef(0);
   const ratedCurrentRevealRef = useRef(false);
 
@@ -135,7 +136,9 @@ export function FlashcardDeck({
         /* Safe reset when metadata has not loaded yet. */
       }
       if (releaseElement) {
+        audioRef.current.removeAttribute?.('src');
         audioRef.current = null;
+        audioSrcRef.current = '';
       }
     }
   };
@@ -203,8 +206,9 @@ export function FlashcardDeck({
         audio.onerror = null;
         audio.pause();
       }
-      if (audio.src !== audioSrc) {
+      if (audioSrcRef.current !== audioSrc) {
         audio.src = audioSrc;
+        audioSrcRef.current = audioSrc;
       }
       try {
         audio.currentTime = 0;

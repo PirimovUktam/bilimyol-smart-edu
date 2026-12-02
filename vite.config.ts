@@ -27,7 +27,7 @@ export default defineConfig({
             {
               name: 'app-shell',
               minShareCount: 2,
-              test: /src[\\/](?:app|core|presentation|domain[\\/]entities|domain[\\/]personalization)[\\/](?!.*(?:Navbar|LearningText|Modal|withMotionPreferences|messages\.ru|AdaptiveCyclePanel|AdaptiveCycleEngine|WeeklyActivity|usePlacementStore))/,
+              test: /src[\\/](?:app|core|presentation|domain[\\/]entities|domain[\\/]personalization)[\\/](?!.*(?:Navbar|LearningText|katexRuntime|Modal|withMotionPreferences|messages\.ru|AdaptiveCyclePanel|AdaptiveCycleEngine|WeeklyActivity|usePlacementStore))/,
               priority: 18,
             },
             { name: 'flashcards-meta', test: /src[\\/]data[\\/]datasources[\\/]english[\\/]flashcardSrsMeta\.ts/, priority: 18 },

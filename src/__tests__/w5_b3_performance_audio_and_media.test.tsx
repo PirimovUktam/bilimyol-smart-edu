@@ -14,7 +14,8 @@ import { FlashcardDeck } from '@/features/lesson/FlashcardDeck';
 import { LessonMediaPlayer } from '@/features/lesson/LessonMediaPlayer';
 import { DemoShowcaseView } from '@/features/pitch/DemoShowcaseView';
 import { PitchShowcaseView } from '@/features/pitch/PitchShowcaseView';
-import { Formula } from '@/presentation/components/LearningText';
+import { Formula, LearningText } from '@/presentation/components/LearningText';
+import { configureKatexLoaderForTests } from '@/presentation/components/katexRuntime';
 import type { LessonFlashcard } from '@/domain/entities/Lesson';
 import type { LessonMedia } from '@/domain/entities/LessonMedia';
 
@@ -143,6 +144,27 @@ describe('W5-B3 Web Performance, Audio, Re-Render & Media Hygiene Regression Sui
       const engLoaderBlock = demoLessonRepoSrc.match(/async function ensureEngLevelLoaded[\s\S]*?^\}/m)?.[0] ?? '';
       expect(engLoaderBlock).toBeTruthy();
       expect(engLoaderBlock).not.toMatch(/stemLessons/);
+    });
+
+    it('guards preloadProductTourIfInitialEntry against transient chunk import errors so createRoot never aborts', async () => {
+      vi.resetModules();
+      const origHref = window.location.href;
+      window.history.replaceState(null, '', '/');
+      localStorage.removeItem('product_tour_completed');
+      vi.doMock('@/features/tour/ProductTourView', () =>
+        Promise.reject(new Error('Simulated Slow-4G tour chunk network error')),
+      );
+      try {
+        const { preloadProductTourIfInitialEntry, getPreloadedProductTourView } = await import(
+          '@/core/preferences/productTour'
+        );
+        await expect(preloadProductTourIfInitialEntry()).resolves.toBeUndefined();
+        expect(getPreloadedProductTourView()).toBeNull();
+      } finally {
+        vi.doUnmock('@/features/tour/ProductTourView');
+        window.history.replaceState(null, '', origHref);
+        vi.resetModules();
+      }
     });
 
     it('lazily initializes Supabase client across live services/repositories when cold guest boot deferred vendor-supabase', async () => {
@@ -280,6 +302,86 @@ describe('W5-B3 Web Performance, Audio, Re-Render & Media Hygiene Regression Sui
       }
     });
 
+    it('upgrades Formula from fallback <code> to MathML when katex resolves between render and passive effect, recovers from transient import failure, and preserves LearningText overflow/block semantics', async () => {
+      // 1. LearningText preserves W2-B3 break-words + whitespace-pre-wrap and avoids invalid <span><div>...</div></span> nesting
+      const { container: proseContainer } = render(
+        <LearningText text={'a = 1   +   2'} />,
+      );
+      const blockRoot = proseContainer.firstElementChild;
+      expect(blockRoot?.tagName).toBe('DIV');
+      expect(blockRoot?.className).toContain('break-words');
+      expect(blockRoot?.className).toContain('whitespace-pre-wrap');
+
+      const { container: inlineCodeBlockContainer } = render(
+        <LearningText inline text={'Example:\n```python\nx = 1\n```'} />,
+      );
+      expect(inlineCodeBlockContainer.firstElementChild?.tagName).toBe('DIV');
+
+      // 2. Simulate cold production state (katexInstance === null) where katexLoadPromise resolves right after Formula's render body (before passive useEffect) AND transient import failure recovery
+      let importerCalls = 0;
+      let shouldFailImport = true;
+      let resolveSecondImport: ((mod: { default: typeof katex }) => void) | null = null;
+      configureKatexLoaderForTests(() => {
+        importerCalls += 1;
+        if (shouldFailImport) {
+          shouldFailImport = false;
+          return Promise.reject(new Error('Simulated Slow-4G chunk drop'));
+        }
+        return new Promise<{ default: typeof katex }>((resolve) => {
+          resolveSecondImport = resolve;
+        });
+      });
+
+      try {
+        // First mount triggers transient import('katex') failure -> must not permanently poison katexLoadPromise
+        const firstMount = render(<Formula source="x^2 + 1" />);
+        await act(async () => {
+          await Promise.resolve();
+          await Promise.resolve();
+        });
+        expect(importerCalls).toBe(1);
+        firstMount.unmount();
+
+        // Now mount Formula A (starts 2nd import('katex'))
+        const mountA = render(<Formula source="\\frac{1}{2}" />);
+        expect(mountA.container.querySelector('code')).not.toBeNull();
+        expect(importerCalls).toBe(2);
+        expect(resolveSecondImport).not.toBeNull();
+
+        // Resolve katex inside a sibling component's render phase AFTER Formula B renders with katexInstance === null, BEFORE Formula B's passive useEffect runs!
+        function TriggerPreEffectResolve() {
+          resolveSecondImport?.({ default: katex });
+          return null;
+        }
+        const mountB = render(
+          <div>
+            <Formula source="\\frac{3}{4}" />
+            <TriggerPreEffectResolve />
+          </div>,
+        );
+
+        await act(async () => {
+          await Promise.resolve();
+          await Promise.resolve();
+          await new Promise((r) => setTimeout(r, 0));
+        });
+
+        expect(mountA.container.querySelector('math')).not.toBeNull();
+        expect(mountB.container.querySelector('math')).not.toBeNull();
+        expect(mountB.container.querySelector('code')).toBeNull();
+
+        mountA.unmount();
+        mountB.unmount();
+      } finally {
+        configureKatexLoaderForTests(() => Promise.resolve({ default: katex }));
+        const warm = render(<Formula source="1+1" />);
+        await act(async () => {
+          await Promise.resolve();
+        });
+        warm.unmount();
+      }
+    });
+
     it('uses atomic/useShallow selectors, memoizes CMS cards, conditionally mounts modals, animates transform x instead of left, and avoids sync scrollHeight layout thrashing', () => {
       const lessonViewSrc = fs.readFileSync(
         path.resolve(ROOT, 'src/features/lesson/InteractiveLessonView.tsx'),
@@ -394,14 +496,28 @@ describe('W5-B3 Web Performance, Audio, Re-Render & Media Hygiene Regression Sui
     it('reuses a single HTMLAudioElement instance across multiple FlashcardDeck pronunciation taps and cleans up on unmount', () => {
       let audioConstructions = 0;
       let pauseCalls = 0;
+      let srcAssignments = 0;
       const OriginalAudio = globalThis.Audio;
       class MockAudio {
         preload = 'auto';
-        src = '';
+        private _rawAttrSrc = '';
         currentTime = 0;
         constructor(src?: string) {
           audioConstructions += 1;
           if (src) this.src = src;
+        }
+        get src(): string {
+          return this._rawAttrSrc ? `http://localhost:3000${this._rawAttrSrc}` : '';
+        }
+        set src(val: string) {
+          srcAssignments += 1;
+          this._rawAttrSrc = val;
+        }
+        getAttribute(name: string): string | null {
+          return name === 'src' ? (this._rawAttrSrc || null) : null;
+        }
+        removeAttribute(name: string): void {
+          if (name === 'src') this._rawAttrSrc = '';
         }
         play() {
           return Promise.resolve();
@@ -434,6 +550,7 @@ describe('W5-B3 Web Performance, Audio, Re-Render & Media Hygiene Regression Sui
         fireEvent.click(audioBtn!);
 
         expect(audioConstructions).toBe(1);
+        expect(srcAssignments).toBe(1);
         unmount();
         expect(pauseCalls).toBeGreaterThanOrEqual(1);
       } finally {

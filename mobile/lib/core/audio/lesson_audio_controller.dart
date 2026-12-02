@@ -366,6 +366,7 @@ class JustAudioLessonController implements LessonAudioController {
 
   @override
   Future<void> loadAsset(String assetPath, {Duration? fallbackDuration}) async {
+    _isLazyPrepared = false;
     _pendingSeekPosition = null;
     await _loadAssetInternal(
       assetPath,
@@ -382,7 +383,6 @@ class JustAudioLessonController implements LessonAudioController {
     if (_disposed) return;
     final generation = ++_loadGeneration;
     _assetLoaded = false;
-    _isLazyPrepared = false;
     _pendingAssetPath = assetPath;
     _pendingFallbackDuration = fallbackDuration;
     final desiredSpeed = _state.speed;
@@ -428,6 +428,7 @@ class JustAudioLessonController implements LessonAudioController {
         if (_disposed || generation != _loadGeneration) return;
       }
       _assetLoaded = true;
+      _isLazyPrepared = false;
       _emit(
         _state.copyWith(
           status: LessonAudioStatus.ready,
@@ -584,6 +585,7 @@ class JustAudioLessonController implements LessonAudioController {
     _pendingPlay = false;
     LessonAudioFocusCoordinator.instance.releaseFocus(this);
     if (_state.status == LessonAudioStatus.loading && !_assetLoaded) {
+      _loadGeneration++;
       _emit(
         _state.copyWith(
           status: _isLazyPrepared
@@ -672,8 +674,17 @@ class JustAudioLessonController implements LessonAudioController {
     _pendingSeekPosition = null;
     try {
       await _player?.seek(clamped);
-      if (!_disposed && _state.position != clamped) {
-        _emit(_state.copyWith(position: clamped));
+      if (!_disposed) {
+        final nextStatus =
+            _state.status == LessonAudioStatus.completed &&
+                (total == null || clamped < total)
+            ? (clamped > Duration.zero
+                  ? LessonAudioStatus.paused
+                  : LessonAudioStatus.ready)
+            : _state.status;
+        if (_state.position != clamped || nextStatus != _state.status) {
+          _emit(_state.copyWith(status: nextStatus, position: clamped));
+        }
       }
     } catch (_) {
       // Ignore seek errors on unloaded player.
@@ -942,7 +953,13 @@ class FakeLessonAudioController implements LessonAudioController {
     final clamped = position < Duration.zero
         ? Duration.zero
         : (position > total ? total : position);
-    _emit(_state.copyWith(position: clamped));
+    final nextStatus =
+        _state.status == LessonAudioStatus.completed && clamped < total
+        ? (clamped > Duration.zero
+              ? LessonAudioStatus.paused
+              : LessonAudioStatus.ready)
+        : _state.status;
+    _emit(_state.copyWith(status: nextStatus, position: clamped));
   }
 
   @override
