@@ -1,7 +1,7 @@
 import { LocalizedError, displayError } from '@/core/locales/LocalizedError';
 import { useTranslation } from '@/core/locales/useTranslation';
 import { useState, type FormEvent } from 'react';
-import { ArrowLeft, ArrowRight, MailCheck } from 'lucide-react';
+import { ArrowLeft, ArrowRight, MailCheck, Play } from 'lucide-react';
 import { useAuth } from '@/core/context/AuthContext';
 import { Button } from '@/presentation/components/Button';
 import { PasswordInput } from '@/presentation/components/PasswordInput';
@@ -10,7 +10,7 @@ import { ConfirmationResend } from './ConfirmationResend';
 
 export function RegisterView({ onNavigateLogin }: { onNavigateLogin: () => void }) {
   const { t } = useTranslation();
-  const { signUp } = useAuth();
+  const { signUp, setDemoUser } = useAuth();
   const [firstName, setFirstName] = useState('');
   const [lastName, setLastName] = useState('');
   const [email, setEmail] = useState('');
@@ -42,9 +42,13 @@ export function RegisterView({ onNavigateLogin }: { onNavigateLogin: () => void 
     <AuthLayout title={needsConfirmation ? t('auth.checkInbox') : t('auth.createAccount')}
       subtitle={needsConfirmation ? t('auth.confirmDescription') : t('auth.startPath')}>
       {needsConfirmation ? (
-        <div><p role="status" className="flex items-center gap-2 rounded-xl bg-mint/8 p-3 text-sm text-mint">
-          <MailCheck aria-hidden="true" className="size-5 shrink-0" /><span className="break-all">{email}</span>
-        </p><ConfirmationResend email={email} /></div>
+        <div>
+          <p role="status" className="flex items-center gap-2 rounded-xl bg-mint/8 p-3 text-sm text-mint">
+            <MailCheck aria-hidden="true" className="size-5 shrink-0" />
+            <span className="break-all">{email}</span>
+          </p>
+          <ConfirmationResend email={email} />
+        </div>
       ) : (
         <form onSubmit={submit} className="space-y-4">
           {error && <p role="alert" className="rounded-xl border border-[var(--status-rose-border)] bg-[var(--status-rose-bg)] p-3 text-sm font-medium text-[var(--status-rose-fg)]">{displayError(error, t)}</p>}
@@ -76,6 +80,20 @@ export function RegisterView({ onNavigateLogin }: { onNavigateLogin: () => void 
             rightIcon={<ArrowRight aria-hidden="true" className="size-4" />}>{t('auth.register')}</Button>
         </form>
       )}
+      <div className="my-5 flex items-center gap-3 text-xs text-slatefine" aria-hidden="true">
+        <span className="h-px flex-1 bg-hairline" /> {t('auth.or')} <span className="h-px flex-1 bg-hairline" />
+      </div>
+      <Button
+        type="button"
+        variant="outline"
+        className="w-full"
+        disabled={isSubmitting}
+        onClick={setDemoUser}
+        leftIcon={<Play aria-hidden="true" className="size-4 text-brand" />}
+      >
+        {t('auth.demo')}
+      </Button>
+      <p className="mt-2 text-center text-xs leading-relaxed text-slatefine">{t('auth.demoStorage')}</p>
       <Button type="button" variant="ghost" className="mt-4 w-full" onClick={onNavigateLogin}
         leftIcon={<ArrowLeft aria-hidden="true" className="size-4" />}>{t('auth.backLogin')}</Button>
     </AuthLayout>

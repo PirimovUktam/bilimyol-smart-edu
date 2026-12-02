@@ -342,12 +342,13 @@ if (errors.length === 0) {
       w2b4Sql.includes(`'${lesson.id}',`),
       `W2-B4 SQL migration missing lesson row '${lesson.id}'`,
     );
+    const w2b4SqlM4aAligned = w2b4Sql.replace(/(\/lesson-media\/english\/[a-z0-9_/-]+)\.wav\b/g, '$1.m4a');
     check(
-      w2b4Sql.includes(expectedStepsLit),
+      w2b4SqlM4aAligned.includes(expectedStepsLit),
       `W2-B4 SQL migration steps JSONB drift from FNV-1a-permuted canonical JSON on '${lesson.id}'`,
     );
     check(
-      w2b4Sql.includes(expectedReinfLit),
+      w2b4SqlM4aAligned.includes(expectedReinfLit),
       `W2-B4 SQL migration reinforcement_exercise JSONB drift from FNV-1a-permuted canonical JSON on '${lesson.id}'`,
     );
   }

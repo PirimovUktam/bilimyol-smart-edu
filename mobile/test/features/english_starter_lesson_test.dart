@@ -556,7 +556,7 @@ void main() {
       await tester.pumpAndSettle();
       expect(
         fakeController.loadedAssets,
-        contains('assets/lesson_media/english/a1-starter-whats-your-name.wav'),
+        contains('assets/lesson_media/english/a1-starter-whats-your-name.m4a'),
       );
 
       // Reveal first card -> re-queue with "Yana mashq qilaman"
@@ -890,7 +890,7 @@ void main() {
       // Step 2: real media widget with illustration & audio
       expect(find.text('Aziza va Ben tanishuv dialogi'), findsOneWidget);
       expect(find.text('English'), findsOneWidget);
-      expect(audioControllers.first.loadedAssets, contains('assets/lesson_media/english/a1-starter-dialogue.wav'));
+      expect(audioControllers.first.loadedAssets, contains('assets/lesson_media/english/a1-starter-dialogue.m4a'));
       final playIcon = find.byIcon(Icons.play_arrow_rounded);
       await tester.ensureVisible(playIcon);
       await tester.pumpAndSettle();
@@ -1120,7 +1120,7 @@ void main() {
       expect(listMedia, isNotNull);
       expect(listMedia!.isApproved, isTrue);
       expect(listMedia.language, LessonMediaLanguage.en);
-      expect(listMedia.source, '/lesson-media/english/a1-listening-lecture-time.wav');
+      expect(listMedia.source, '/lesson-media/english/a1-listening-lecture-time.m4a');
       expect(listMedia.durationSeconds, closeTo(5.813, 0.01));
       expect(listMedia.transcript, contains('in the afternoon'));
 

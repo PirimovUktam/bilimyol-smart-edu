@@ -123,14 +123,20 @@ export function FlashcardDeck({
   const audioGenRef = useRef(0);
   const ratedCurrentRevealRef = useRef(false);
 
-  const stopAudio = () => {
+  const stopAudio = (releaseElement = false) => {
     audioGenRef.current += 1;
     if (audioRef.current) {
       audioRef.current.onended = null;
       audioRef.current.onerror = null;
       audioRef.current.pause();
-      audioRef.current.currentTime = 0;
-      audioRef.current = null;
+      try {
+        audioRef.current.currentTime = 0;
+      } catch {
+        /* Safe reset when metadata has not loaded yet. */
+      }
+      if (releaseElement) {
+        audioRef.current = null;
+      }
     }
   };
 
@@ -146,7 +152,7 @@ export function FlashcardDeck({
     setAudioUnavailable(false);
     setStatusMessage('');
     return () => {
-      stopAudio();
+      stopAudio(true);
     };
   }, [cardsKey, startEmptyWhenAllDone]);
 
@@ -187,15 +193,24 @@ export function FlashcardDeck({
     const gen = ++audioGenRef.current;
     setAudioUnavailable(false);
     try {
-      if (audioRef.current) {
-        audioRef.current.onended = null;
-        audioRef.current.onerror = null;
-        audioRef.current.pause();
-        audioRef.current.currentTime = 0;
-        audioRef.current = null;
+      let audio = audioRef.current;
+      if (!audio) {
+        audio = new Audio();
+        audio.preload = 'none';
+        audioRef.current = audio;
+      } else {
+        audio.onended = null;
+        audio.onerror = null;
+        audio.pause();
       }
-      const audio = new Audio(audioSrc);
-      audioRef.current = audio;
+      if (audio.src !== audioSrc) {
+        audio.src = audioSrc;
+      }
+      try {
+        audio.currentTime = 0;
+      } catch {
+        /* Metadata not yet loaded; browser starts at 0 automatically. */
+      }
       audio.onerror = () => {
         if (audioGenRef.current === gen) {
           setAudioUnavailable(true);
@@ -462,6 +477,10 @@ export function FlashcardDeck({
                 <img
                   src={activeCard.imageSrc}
                   alt={localizedAlt}
+                  width={800}
+                  height={600}
+                  loading="lazy"
+                  decoding="async"
                   onError={() => setImageFailed(true)}
                   className="max-h-56 w-full object-cover"
                 />

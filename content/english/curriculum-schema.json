@@ -55,12 +55,12 @@
     },
     "CanonicalMediaSource": {
       "type": "string",
-      "pattern": "^/lesson-media/english/(?:[a-z0-9_-]+/)*[a-z0-9_-]+\\.(wav|png)$",
-      "description": "Canonical runtime media path (.wav audio or .png image for Web + Flutter compatibility)."
+      "pattern": "^/lesson-media/english/(?:[a-z0-9_-]+/)*[a-z0-9_-]+\\.(m4a|png)$",
+      "description": "Canonical runtime media path (.m4a audio or .png image for Web + Flutter compatibility)."
     },
     "CanonicalAudioSource": {
       "type": "string",
-      "pattern": "^/lesson-media/english/(?:[a-z0-9_-]+/)*[a-z0-9_-]+\\.wav$"
+      "pattern": "^/lesson-media/english/(?:[a-z0-9_-]+/)*[a-z0-9_-]+\\.m4a$"
     },
     "CanonicalImageSource": {
       "type": "string",

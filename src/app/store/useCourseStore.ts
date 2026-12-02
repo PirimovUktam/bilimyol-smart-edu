@@ -54,7 +54,7 @@ interface CourseState {
   activeCourseSkills: Skill[];
   isLoading: boolean;
   error: string | null;
-  loadCourses: () => Promise<void>;
+  loadCourses: (waitForProfile?: Promise<unknown>) => Promise<void>;
   selectCourseById: (courseId: string) => Promise<void>;
   loadKnowledgeMap: (courseId: string) => Promise<KnowledgeMapData>;
   clearSession: () => void;
@@ -82,13 +82,16 @@ export const useCourseStore = create<CourseState>((set, get) => {
       set({ courses: [], activeCourse: null, activeCourseSkills: [], isLoading: false, error: null });
     },
 
-    loadCourses: async () => {
+    loadCourses: async (waitForProfile?: Promise<unknown>) => {
       const operation = {};
       currentOperation = operation;
       set({ isLoading: true, error: null });
       if (currentOperation !== operation) return;
       try {
         const courses = await supabaseCourseRepository.getAllCourses();
+        if (waitForProfile) {
+          await waitForProfile;
+        }
         if (currentOperation !== operation) return;
         // The server profile is authoritative once it is available. Local
         // storage is only the reload/offline fallback while the profile loads.

@@ -165,28 +165,22 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
     }
   };
 
-  // Simulation timer
+  // Simulation timer (pure state updater; chapter sync happens cleanly via effect below)
   useEffect(() => {
-    let interval: NodeJS.Timeout | null = null;
-    if (playerMode === 'simulation' && isPlaying) {
-      interval = setInterval(() => {
-        setCurrentSeconds((prev) => {
-          if (prev >= TOTAL_DURATION_SECONDS) {
-            return 0;
-          }
-          const next = prev + 1;
-          const foundIndex = DEMO_CHAPTERS.findLastIndex((c) => next >= c.secondsStart);
-          if (foundIndex !== -1 && foundIndex !== activeChapterIndex) {
-            setActiveChapterIndex(foundIndex);
-          }
-          return next;
-        });
-      }, 1000);
+    if (playerMode !== 'simulation' || !isPlaying) return undefined;
+    const interval = setInterval(() => {
+      setCurrentSeconds((prev) => (prev >= TOTAL_DURATION_SECONDS ? 0 : prev + 1));
+    }, 1000);
+    return () => clearInterval(interval);
+  }, [playerMode, isPlaying]);
+
+  useEffect(() => {
+    if (playerMode !== 'simulation' || !isPlaying) return;
+    const foundIndex = DEMO_CHAPTERS.findLastIndex((c) => currentSeconds >= c.secondsStart);
+    if (foundIndex !== -1) {
+      setActiveChapterIndex((prev) => (prev === foundIndex ? prev : foundIndex));
     }
-    return () => {
-      if (interval) clearInterval(interval);
-    };
-  }, [playerMode, isPlaying, activeChapterIndex]);
+  }, [playerMode, isPlaying, currentSeconds]);
 
   const formatTime = (secs: number) => {
     const m = Math.floor(secs / 60);
@@ -364,7 +358,7 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
                   poster="/videos/bilimyol-pitch-demo-poster.jpg"
                   controls
                   playsInline
-                  preload="auto"
+                  preload="metadata"
                   className="w-full h-full object-contain bg-black text-white cursor-pointer"
                   onClick={handleToggleVideoPlay}
                   onPlay={() => {

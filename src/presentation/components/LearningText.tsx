@@ -1,11 +1,85 @@
-import { Fragment } from 'react';
-import katex from 'katex';
+import { Fragment, memo, useEffect, useState } from 'react';
+import type KatexNamespace from 'katex';
 import { CodeBlock } from './CodeBlock';
 import { isCodeLikeContent } from './codeDetection';
 
-export function Formula({ source, display = false }: { source: string; display?: boolean }) {
+let katexInstance: typeof KatexNamespace | null = null;
+let katexLoadPromise: Promise<typeof KatexNamespace> | null = null;
+const formulaHtmlCache = new Map<string, string>();
+const MAX_FORMULA_CACHE_ENTRIES = 512;
+
+async function ensureKatexLoaded(): Promise<typeof KatexNamespace> {
+  if (katexInstance) return katexInstance;
+  if (!katexLoadPromise) {
+    katexLoadPromise = import('katex').then((mod) => {
+      katexInstance = (mod.default ?? mod) as typeof KatexNamespace;
+      return katexInstance;
+    });
+  }
+  return katexLoadPromise;
+}
+
+if (!import.meta.env.PROD && import.meta.env.VITEST) {
+  await ensureKatexLoaded();
+}
+
+function renderFormulaCached(
+  katexLib: typeof KatexNamespace,
+  source: string,
+  display: boolean,
+): string {
+  const cacheKey = `${display ? 'D' : 'I'}:${source}`;
+  const existing = formulaHtmlCache.get(cacheKey);
+  if (existing !== undefined) return existing;
+
+  const html = katexLib.renderToString(source, {
+    output: 'mathml',
+    displayMode: display,
+    trust: false,
+    strict: 'ignore',
+    maxExpand: 150,
+    maxSize: 16,
+  });
+
+  if (formulaHtmlCache.size >= MAX_FORMULA_CACHE_ENTRIES) {
+    const oldestKey = formulaHtmlCache.keys().next().value;
+    if (oldestKey !== undefined) {
+      formulaHtmlCache.delete(oldestKey);
+    }
+  }
+  formulaHtmlCache.set(cacheKey, html);
+  return html;
+}
+
+export const Formula = memo(function Formula({
+  source,
+  display = false,
+}: {
+  source: string;
+  display?: boolean;
+}) {
+  const [, setKatexReady] = useState(() => katexInstance !== null);
+  const needsKatex =
+    typeof source === 'string' &&
+    source.length > 0 &&
+    source.length <= 2000 &&
+    !isCodeLikeContent(source);
+
+  useEffect(() => {
+    if (!needsKatex || katexInstance !== null) return;
+    let cancelled = false;
+    void ensureKatexLoaded().then(() => {
+      if (!cancelled) setKatexReady(true);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [needsKatex]);
+
   if (typeof source !== 'string' || !source) return null;
-  const className = display ? 'block max-w-full overflow-x-auto py-2 text-center' : 'inline-block max-w-full align-middle';
+  const className = display
+    ? 'block max-w-full overflow-x-auto py-2 text-center'
+    : 'inline-block max-w-full align-middle';
 
   // Strict separation: HTML, CSS, or programming code must NEVER enter KaTeX math mode.
   if (isCodeLikeContent(source)) {
@@ -20,27 +94,24 @@ export function Formula({ source, display = false }: { source: string; display?:
   }
 
   if (source.length > 2000) return <code className={className}>{source}</code>;
+  if (!katexInstance) {
+    return <code className={className}>{source}</code>;
+  }
+
   try {
-    const html = katex.renderToString(source, {
-      output: 'mathml',
-      displayMode: display,
-      trust: false,
-      strict: 'ignore',
-      maxExpand: 150,
-      maxSize: 16,
-    });
+    const html = renderFormulaCached(katexInstance, source, display);
     return <span className={className} dangerouslySetInnerHTML={{ __html: html }} />;
   } catch {
     return <code className={className}>{source}</code>;
   }
-}
+});
 
 // Match fenced blocks and inline backticks BEFORE $math$ so backticked code
 // containing '$' is never misinterpreted as KaTeX math.
 const markup =
   /(```[^\n`]*\r?\n[\s\S]*?(?:```|$)|`[^\n`]+`|\$\$[\s\S]+?\$\$|\$[^\n$]+\$)/g;
 
-export function LearningText({
+export const LearningText = memo(function LearningText({
   text,
   inline = false,
   className = '',
@@ -88,23 +159,16 @@ export function LearningText({
         </code>
       );
     }
-    if (part.startsWith('$$')) {
-      return <Formula key={index} source={part.slice(2, -2)} display />;
-    }
-    return <Formula key={index} source={part.slice(1, -1)} />;
+    const display = part.startsWith('$$') && !inline;
+    const rawMath = part.startsWith('$$') ? part.slice(2, -2).trim() : part.slice(1, -1);
+    return <Formula key={index} source={rawMath} display={display} />;
   });
 
-  if (inline && !hasBlockToken) {
-    return (
-      <span className={`min-w-0 break-words whitespace-pre-wrap ${className}`.trim()}>
-        {rendered}
-      </span>
-    );
+  if (inline) {
+    return <span className={className || undefined}>{rendered}</span>;
   }
-
-  return (
-    <div className={`min-w-0 break-words whitespace-pre-wrap leading-relaxed ${className}`.trim()}>
-      {rendered}
-    </div>
-  );
-}
+  if (hasBlockToken) {
+    return <div className={['whitespace-pre-line', className].filter(Boolean).join(' ')}>{rendered}</div>;
+  }
+  return <span className={['whitespace-pre-line', className].filter(Boolean).join(' ')}>{rendered}</span>;
+});

@@ -116,23 +116,52 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
 
   const path = roadmap?.courseId === courseId ? roadmap : null;
   const nodes = useMemo(() => path?.nodes ?? [], [path?.nodes]);
-  const topics = nodes.filter((node) => !node.isReinforcement && !node.isOptional);
-  const policy = topics.find((node) => node.mastery);
-  const completed = topics.filter((node) => node.status === 'completed').length;
-  const lesson = resolveNextLearningLesson(course, profile, path);
-  const foundation = pendingFoundationLesson(course, profile);
-  const foundationPath = course ? foundationLessons(course) : [];
+  const topics = useMemo(() => nodes.filter((node) => !node.isReinforcement && !node.isOptional), [nodes]);
+  const policy = useMemo(() => topics.find((node) => node.mastery), [topics]);
+  const completed = useMemo(() => topics.filter((node) => node.status === 'completed').length, [topics]);
+  const lesson = useMemo(() => resolveNextLearningLesson(course, profile, path), [course, profile, path]);
+  const foundation = useMemo(() => pendingFoundationLesson(course, profile), [course, profile]);
+  const foundationPath = useMemo(() => (course ? foundationLessons(course) : []), [course]);
   const ready = Boolean(course && hasStartedCourse(course, profile));
-  const foundationCompleted = foundationPath.filter((id) => profile?.completedLessonIds.includes(id)).length;
-  const shown = nodes.filter((node) => filter === 'all' || (filter === 'active'
-    ? node.status !== 'locked' && (node.status !== 'completed' || node.mastery?.reviewDue) : node.status === 'completed'));
-  const courseScores = courseId ? profile?.scoresByCourse[courseId] ?? {} : {};
-  const adaptiveCycle = path
-    ? AdaptiveCycleEngine.evaluateCycle({ course, profile, skills, skillScores: courseScores, roadmap: path, locale: language })
-    : null;
-  const adaptiveRec = path
-    ? RecommendationEngine.generateRecommendation(courseId ?? '', skills, courseScores, path, profile, language)
-    : null;
+  const foundationCompleted = useMemo(
+    () => foundationPath.filter((id) => profile?.completedLessonIds.includes(id)).length,
+    [foundationPath, profile?.completedLessonIds],
+  );
+  const shown = useMemo(
+    () =>
+      nodes.filter((node) =>
+        filter === 'all' ||
+        (filter === 'active'
+          ? node.status !== 'locked' && (node.status !== 'completed' || node.mastery?.reviewDue)
+          : node.status === 'completed'),
+      ),
+    [nodes, filter],
+  );
+  const courseScores = useMemo(
+    () => (courseId ? profile?.scoresByCourse[courseId] ?? {} : {}),
+    [courseId, profile?.scoresByCourse],
+  );
+  const adaptiveCycle = useMemo(
+    () =>
+      path
+        ? AdaptiveCycleEngine.evaluateCycle({
+            course,
+            profile,
+            skills,
+            skillScores: courseScores,
+            roadmap: path,
+            locale: language,
+          })
+        : null,
+    [course, profile, skills, courseScores, path, language],
+  );
+  const adaptiveRec = useMemo(
+    () =>
+      path
+        ? RecommendationEngine.generateRecommendation(courseId ?? '', skills, courseScores, path, profile, language)
+        : null,
+    [courseId, skills, courseScores, path, profile, language],
+  );
 
   const englishSrsMap = useMemo(
     () => (isEnglishCourse ? (profile?.flashcardSrsByCourse?.['course_eng_01'] ?? {}) : {}),

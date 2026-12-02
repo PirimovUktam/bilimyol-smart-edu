@@ -13,6 +13,7 @@ import '../../core/theme/app_typography.dart';
 import '../../core/widgets/app_button.dart';
 import '../../core/widgets/app_card.dart';
 import '../../core/widgets/bilim_yol_logo.dart';
+import '../../core/widgets/capped_asset_image.dart';
 import '../../core/widgets/yolchi_ai_mascot.dart';
 import '../../domain/entities/question.dart';
 
@@ -808,8 +809,10 @@ class _GrowthMapStage extends StatelessWidget {
                       fallbackChild: Stack(
                         children: [
                           Positioned.fill(
-                            child: CustomPaint(
-                              painter: _KnowledgePathPainter(stage: 2, c: c),
+                            child: RepaintBoundary(
+                              child: CustomPaint(
+                                painter: _KnowledgePathPainter(stage: 2, c: c),
+                              ),
                             ),
                           ),
                           const Positioned(
@@ -1112,16 +1115,32 @@ class _TourAssetFrame extends StatelessWidget {
       ),
       child: ClipRRect(
         borderRadius: BorderRadius.circular(17),
-        child: Image.asset(
-          assetPath,
-          fit: BoxFit.cover,
-          alignment: Alignment.center,
-          filterQuality: FilterQuality.medium,
-          errorBuilder: (_, _, _) =>
-              fallbackChild ??
-              CustomPaint(
-                painter: _KnowledgePathPainter(stage: stage, c: c),
+        child: LayoutBuilder(
+          builder: (context, constraints) {
+            final dpr = MediaQuery.devicePixelRatioOf(context).clamp(1.0, 3.0);
+            final logicalWidth = constraints.maxWidth.isFinite &&
+                    constraints.maxWidth > 0
+                ? constraints.maxWidth
+                : 360.0;
+            final targetCacheWidth =
+                (logicalWidth * dpr).round().clamp(240, 1080);
+            return Image(
+              image: CappedAssetImage(
+                assetPath,
+                maxDecodeWidth: targetCacheWidth,
               ),
+              fit: BoxFit.cover,
+              alignment: Alignment.center,
+              filterQuality: FilterQuality.medium,
+              errorBuilder: (_, _, _) =>
+                  fallbackChild ??
+                  RepaintBoundary(
+                    child: CustomPaint(
+                      painter: _KnowledgePathPainter(stage: stage, c: c),
+                    ),
+                  ),
+            );
+          },
         ),
       ),
     );

@@ -1,4 +1,5 @@
 import 'dart:async';
+
 import 'package:flutter/material.dart';
 
 import '../../core/l10n/app_strings.dart';
@@ -22,32 +23,35 @@ class AudioSimWaveWidget extends StatefulWidget {
 
 class _AudioSimWaveWidgetState extends State<AudioSimWaveWidget> {
   bool _isPlaying = false;
-  double _progress = 0.0;
+  final ValueNotifier<double> _progressNotifier = ValueNotifier<double>(0.0);
   Timer? _timer;
 
   void _togglePlay(bool disableAnimations) {
+    final nextPlaying = !_isPlaying;
     setState(() {
-      _isPlaying = !_isPlaying;
-      if (disableAnimations) {
-        _progress = _isPlaying ? 1.0 : 0.0;
-      }
+      _isPlaying = nextPlaying;
     });
+    if (disableAnimations) {
+      _progressNotifier.value = nextPlaying ? 1.0 : 0.0;
+    }
 
     _timer?.cancel();
-    if (_isPlaying && !disableAnimations) {
+    if (nextPlaying && !disableAnimations) {
       _timer = Timer.periodic(const Duration(milliseconds: 100), (t) {
         if (!mounted) {
           t.cancel();
           return;
         }
-        setState(() {
-          _progress += 0.02;
-          if (_progress >= 1.0) {
-            _progress = 0.0;
+        final next = _progressNotifier.value + 0.02;
+        if (next >= 1.0) {
+          _timer?.cancel();
+          _progressNotifier.value = 0.0;
+          setState(() {
             _isPlaying = false;
-            _timer?.cancel();
-          }
-        });
+          });
+        } else {
+          _progressNotifier.value = next;
+        }
       });
     }
   }
@@ -55,6 +59,7 @@ class _AudioSimWaveWidgetState extends State<AudioSimWaveWidget> {
   @override
   void dispose() {
     _timer?.cancel();
+    _progressNotifier.dispose();
     super.dispose();
   }
 
@@ -132,49 +137,53 @@ class _AudioSimWaveWidgetState extends State<AudioSimWaveWidget> {
           ),
           const SizedBox(height: 14),
 
-          // Simulated Audio Waveform Bars (responsive across widths)
-          SizedBox(
-            height: 48,
-            child: Row(
-              mainAxisAlignment: MainAxisAlignment.spaceBetween,
-              crossAxisAlignment: CrossAxisAlignment.center,
-              children: List.generate(24, (idx) {
-                final barProgress = idx / 24;
-                final isPassed = barProgress <= _progress;
-                const heights = [
-                  12.0,
-                  24.0,
-                  32.0,
-                  16.0,
-                  28.0,
-                  40.0,
-                  20.0,
-                  30.0,
-                  14.0,
-                  36.0,
-                  22.0,
-                  18.0,
-                ];
-                final h = heights[idx % heights.length];
-                final targetH = (_isPlaying && !disableAnimations)
-                    ? (h * (0.6 + 0.4 * (idx % 3))).clamp(10.0, 46.0)
-                    : h * 0.7;
+          // Simulated Audio Waveform Bars isolated in RepaintBoundary + ValueListenableBuilder
+          RepaintBoundary(
+            child: SizedBox(
+              height: 48,
+              child: ValueListenableBuilder<double>(
+                valueListenable: _progressNotifier,
+                builder: (context, progress, _) {
+                  return Row(
+                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                    crossAxisAlignment: CrossAxisAlignment.center,
+                    children: List.generate(24, (idx) {
+                      final barProgress = idx / 24;
+                      final isPassed = barProgress <= progress;
+                      const heights = [
+                        12.0,
+                        24.0,
+                        32.0,
+                        16.0,
+                        28.0,
+                        40.0,
+                        20.0,
+                        30.0,
+                        14.0,
+                        36.0,
+                        22.0,
+                        18.0,
+                      ];
+                      final h = heights[idx % heights.length];
+                      final targetH = (_isPlaying && !disableAnimations)
+                          ? (h * (0.6 + 0.4 * (idx % 3))).clamp(10.0, 46.0)
+                          : h * 0.7;
 
-                return Flexible(
-                  child: AnimatedContainer(
-                    duration: disableAnimations
-                        ? Duration.zero
-                        : const Duration(milliseconds: 150),
-                    width: 5,
-                    height: targetH,
-                    margin: const EdgeInsets.symmetric(horizontal: 1),
-                    decoration: BoxDecoration(
-                      color: isPassed ? c.path : c.hairline,
-                      borderRadius: BorderRadius.circular(3),
-                    ),
-                  ),
-                );
-              }),
+                      return Flexible(
+                        child: Container(
+                          width: 5,
+                          height: targetH,
+                          margin: const EdgeInsets.symmetric(horizontal: 1),
+                          decoration: BoxDecoration(
+                            color: isPassed ? c.path : c.hairline,
+                            borderRadius: BorderRadius.circular(3),
+                          ),
+                        ),
+                      );
+                    }),
+                  );
+                },
+              ),
             ),
           ),
           const SizedBox(height: 12),

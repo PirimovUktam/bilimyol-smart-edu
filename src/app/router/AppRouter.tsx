@@ -1,8 +1,8 @@
 import { useTranslation } from '@/core/locales/useTranslation';
 import { useState, useEffect, useCallback, useRef, Suspense, lazy } from 'react';
 import { WelcomeView } from '@/features/auth/WelcomeView';
-import { ProductTourView } from '@/features/tour/ProductTourView';
 import {
+  getPreloadedProductTourView,
   hasCompletedProductTour,
   isRootWelcomeEntry,
   markProductTourCompleted,
@@ -28,9 +28,13 @@ import type { ComponentType } from 'react';
 function lazyAnimated<Props extends object>(load: () => Promise<ComponentType<Props>>) {
   return lazy(async () => {
     const View = await load();
-    return { default: withMotionPreferences(View) };
+    return { default: await withMotionPreferences(View) };
   });
 }
+
+const LazyProductTourView = lazy(() =>
+  import('@/features/tour/ProductTourView').then((m) => ({ default: m.ProductTourView }))
+);
 
 // Navigation & auth forms are only needed when entering auth or logged-in workspace.
 const LazyNavbar = lazy(() =>
@@ -54,8 +58,8 @@ const LazyAuthCallbackView = lazy(() =>
 
 // Route-level code-splitting for heavy, rarely-opened surfaces. The marketing
 // slides (~2.7k lines) and the admin panel only load when actually visited.
-const LazyPitchShowcaseView = lazyAnimated(() =>
-  import('@/features/pitch/PitchShowcaseView').then((m) => m.PitchShowcaseView)
+const LazyPitchShowcaseView = lazy(() =>
+  import('@/features/pitch/PitchShowcaseView').then((m) => ({ default: m.PitchShowcaseView }))
 );
 const LazyDemoShowcaseView = lazyAnimated(() =>
   import('@/features/pitch/DemoShowcaseView').then((m) => m.DemoShowcaseView)
@@ -98,11 +102,23 @@ const LazyProfileView = lazy(() =>
 );
 
 
+const NavbarSkeleton = () => (
+  <>
+    <aside aria-hidden="true" className="workspace-sidebar" />
+    <header aria-hidden="true" className="workspace-mobile-header">
+      <div className="min-h-11 w-full" />
+    </header>
+    <div aria-hidden="true" className="workspace-mobile-nav min-h-15" />
+  </>
+);
+
 const RouteFallback = () => {
   const { t } = useTranslation();
   return (
-  <div className="learning-page"><SectionState kind="loading" title={t('shell.pageLoading')} /></div>
-);
+    <div className="learning-page min-h-[75dvh]">
+      <SectionState kind="loading" title={t('shell.pageLoading')} />
+    </div>
+  );
 };
 
 const views = [
@@ -261,14 +277,31 @@ export function AppRouter() {
   const home: AppView = isAdmin ? 'admin' : 'dashboard';
 
   useEffect(() => {
+    if (view === 'dashboard') {
+      void import('@/presentation/components/Navbar');
+      void import('@/features/dashboard/DashboardView');
+    } else if (view === 'roadmap') {
+      void import('@/presentation/components/Navbar');
+      void import('@/features/roadmap/RoadmapView');
+    } else if (view === 'lesson') {
+      void import('@/features/lesson/InteractiveLessonView');
+    } else if (view === 'tour' || (view === 'welcome' && !tourCompleted && isRootWelcomeEntry(window.location))) {
+      void import('@/features/tour/ProductTourView');
+    }
+  }, [view, tourCompleted]);
+
+  useEffect(() => {
     let disposed = false;
     setSetupError(false);
     setReadyLearner(null);
     if (!learnerId) return;
     void (async () => {
       try {
-        await useLearnerStore.getState().loadProfile();
-        if (!disposed) await useCourseStore.getState().loadCourses();
+        const profilePromise = useLearnerStore.getState().loadProfile();
+        await Promise.all([
+          profilePromise,
+          useCourseStore.getState().loadCourses(profilePromise),
+        ]);
         if (!disposed) setReadyLearner(learnerId);
       } catch {
         if (!disposed) setSetupError(true);
@@ -392,8 +425,10 @@ export function AppRouter() {
       case 'welcome':
         if (isLoading || isPasswordRecovery) return <RouteFallback />;
         if (!tourCompleted && isRootWelcomeEntry(window.location)) {
+          const PreloadedTour = getPreloadedProductTourView();
+          const TourComponent = PreloadedTour ?? LazyProductTourView;
           return (
-            <ProductTourView
+            <TourComponent
               mode="first-visit"
               onComplete={finishFirstVisitTour}
               onSkip={finishFirstVisitTour}
@@ -401,15 +436,18 @@ export function AppRouter() {
           );
         }
         return <WelcomeView onRegister={() => navigate('register')} onLogin={() => navigate('login')} />;
-      case 'tour':
+      case 'tour': {
         if (isLoading) return <RouteFallback />;
+        const PreloadedTour = getPreloadedProductTourView();
+        const TourComponent = PreloadedTour ?? LazyProductTourView;
         return (
-          <ProductTourView
+          <TourComponent
             mode="replay"
             onComplete={finishReplayTour}
             onSkip={finishReplayTour}
           />
         );
+      }
       case 'pitch':
         return <LazyPitchShowcaseView onNavigateDemo={() => navigate('demo')}
           onNavigateApp={() => navigate(hasUsableAuth ? home : 'login')}
@@ -487,6 +525,7 @@ export function AppRouter() {
   };
 
   const showNavigation = isWorkspace && hasUsableAuth && view !== 'lesson';
+  const reserveWorkspaceNavigation = isWorkspace && view !== 'lesson' && (hasUsableAuth || isLoading);
   const isShowingFirstVisitTour =
     view === 'welcome' &&
     !isLoading &&
@@ -496,15 +535,17 @@ export function AppRouter() {
     isRootWelcomeEntry(window.location);
   return (
     <>
-      {!showNavigation && <PreferencesBar />}
-      <div className={showNavigation ? 'workspace-shell bg-canvas text-ink' : 'min-h-screen bg-canvas text-ink'}
-        data-learner={showNavigation && !isAdmin ? '' : undefined}
+      {!reserveWorkspaceNavigation && <PreferencesBar />}
+      <div className={reserveWorkspaceNavigation ? 'workspace-shell bg-canvas text-ink' : 'min-h-screen bg-canvas text-ink'}
+        data-learner={reserveWorkspaceNavigation && !isAdmin ? '' : undefined}
         data-view={view}>
-        {showNavigation && (
-          <Suspense fallback={null}>
+        {showNavigation ? (
+          <Suspense fallback={<NavbarSkeleton />}>
             <LazyNavbar currentView={view} onNavigate={navigate} />
           </Suspense>
-        )}
+        ) : reserveWorkspaceNavigation ? (
+          <NavbarSkeleton />
+        ) : null}
         <div className={isWorkspace ? 'workspace-content' : undefined}>
           {isWorkspace && <a href="#main-content" className="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:rounded-xl focus:bg-paper focus:p-3">{t('shell.skip')}</a>}
           <main ref={main} id="main-content" tabIndex={-1} className="focus:outline-none">

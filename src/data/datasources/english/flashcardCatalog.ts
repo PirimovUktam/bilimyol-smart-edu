@@ -31,7 +31,7 @@ export function decodeFlashcardRows(rows: readonly CompactFlashcardRow[]): Engli
       example: r[10],
       exampleUz: r[11],
       exampleRu: r[12],
-      ...(r[13] ? { audioSrc: MEDIA + r[13] + '.wav' } : {}),
+      ...(r[13] ? { audioSrc: MEDIA + r[13] + '.m4a' } : {}),
       ...(IMGS[r[14]] ? { imageSrc: MEDIA + IMGS[r[14]] + '.png' } : {}),
       ...(r[15] ? { alt: r[15] } : {}),
       ...(r[16] ? { altRu: r[16] } : {}),

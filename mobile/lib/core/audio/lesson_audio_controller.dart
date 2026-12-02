@@ -1,5 +1,6 @@
 import 'dart:async';
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:just_audio/just_audio.dart';
 
@@ -125,6 +126,49 @@ abstract class LessonAudioController {
   Future<void> dispose();
 }
 
+/// Enforces exclusive single-stream audio playback across all lesson media
+/// cards, quiz prompts, and flashcard decks (`FIX-P1-53`).
+class LessonAudioFocusCoordinator {
+  LessonAudioFocusCoordinator._();
+
+  static final LessonAudioFocusCoordinator instance =
+      LessonAudioFocusCoordinator._();
+
+  LessonAudioController? _activeController;
+
+  LessonAudioController? get activeController => _activeController;
+
+  Future<void> claimFocus(LessonAudioController requester) async {
+    final previous = _activeController;
+    _activeController = requester;
+    if (previous != null && !identical(previous, requester)) {
+      if (previous.hasActivePlayback) {
+        try {
+          await previous.pause();
+        } catch (_) {
+          // Best-effort pause on displaced controller.
+        }
+      }
+    }
+  }
+
+  void releaseFocus(LessonAudioController controller) {
+    if (identical(_activeController, controller)) {
+      _activeController = null;
+    }
+  }
+}
+
+final Expando<_FallbackPositionBridge> _fallbackPositionBridges =
+    Expando<_FallbackPositionBridge>('lessonAudioPositionBridge');
+
+class _FallbackPositionBridge {
+  final ValueNotifier<Duration> notifier;
+  final StreamSubscription<LessonAudioState> subscription;
+
+  _FallbackPositionBridge(this.notifier, this.subscription);
+}
+
 extension LessonAudioControllerPlaybackState on LessonAudioController {
   bool get hasActivePlayback {
     final self = this;
@@ -133,23 +177,82 @@ extension LessonAudioControllerPlaybackState on LessonAudioController {
     }
     return state.isPlaying;
   }
+
+  /// Prepares metadata without eagerly decoding native audio until playback
+  /// starts (`FIX-P1-53`), while keeping custom `LessonAudioController`
+  /// implementations backwards-compatible.
+  Future<void> prepareAsset(String assetPath, {Duration? fallbackDuration}) {
+    final self = this;
+    if (self is JustAudioLessonController) {
+      return self.prepareAssetLazy(assetPath, fallbackDuration: fallbackDuration);
+    }
+    return loadAsset(assetPath, fallbackDuration: fallbackDuration);
+  }
+
+  /// Fine-grained leaf listenable for playback position (`Slider` & timestamp)
+  /// so `5Hz` `positionStream` ticks do not rebuild full cards (`FIX-P1-53`).
+  ValueListenable<Duration> get positionListenable {
+    final self = this;
+    if (self is JustAudioLessonController) {
+      return self.positionNotifier;
+    }
+    if (self is FakeLessonAudioController) {
+      return self.positionNotifier;
+    }
+    var bridge = _fallbackPositionBridges[self];
+    if (bridge == null) {
+      final notifier = ValueNotifier<Duration>(self.state.position);
+      final sub = self.stateStream.listen(
+        (next) {
+          if (notifier.value != next.position) {
+            notifier.value = next.position;
+          }
+        },
+        onDone: notifier.dispose,
+      );
+      bridge = _FallbackPositionBridge(notifier, sub);
+      _fallbackPositionBridges[self] = bridge;
+    }
+    return bridge.notifier;
+  }
 }
 
 class JustAudioLessonController implements LessonAudioController {
-  final AudioPlayer _player;
+  AudioPlayer? _player;
   final StreamController<LessonAudioState> _stateController =
       StreamController<LessonAudioState>.broadcast();
+  final ValueNotifier<Duration> positionNotifier = ValueNotifier<Duration>(
+    Duration.zero,
+  );
   final List<StreamSubscription<dynamic>> _subscriptions = [];
 
   LessonAudioState _state = const LessonAudioState();
+  String? _pendingAssetPath;
+  Duration? _pendingFallbackDuration;
+  bool _isLazyPrepared = false;
   bool _assetLoaded = false;
   bool _disposed = false;
   int _loadGeneration = 0;
 
-  JustAudioLessonController({AudioPlayer? player})
-    : _player = player ?? AudioPlayer() {
+  JustAudioLessonController({AudioPlayer? player}) {
+    if (player != null) {
+      _attachPlayer(player);
+    }
+  }
+
+  AudioPlayer _ensurePlayer() {
+    final existing = _player;
+    if (existing != null) return existing;
+    final created = AudioPlayer();
+    _attachPlayer(created);
+    return created;
+  }
+
+  void _attachPlayer(AudioPlayer player) {
+    _player = player;
     _subscriptions.add(
-      _player.positionStream.listen((position) {
+      player.positionStream.listen((position) {
+        if (_disposed) return;
         final duration = _state.duration;
         final clamped = duration != null && position > duration
             ? duration
@@ -158,25 +261,28 @@ class JustAudioLessonController implements LessonAudioController {
       }),
     );
     _subscriptions.add(
-      _player.durationStream.listen((duration) {
+      player.durationStream.listen((duration) {
+        if (_disposed) return;
         if (duration != null && duration > Duration.zero) {
           _emit(_state.copyWith(duration: duration));
         }
       }),
     );
     _subscriptions.add(
-      _player.speedStream.listen((speed) {
+      player.speedStream.listen((speed) {
+        if (_disposed) return;
         _emit(_state.copyWith(speed: speed));
       }),
     );
     _subscriptions.add(
-      _player.playerStateStream.listen((playerState) {
-        if (_state.status == LessonAudioStatus.error) return;
+      player.playerStateStream.listen((playerState) {
+        if (_disposed || _state.status == LessonAudioStatus.error) return;
         final processing = playerState.processingState;
         if (processing == ProcessingState.loading ||
             processing == ProcessingState.buffering) {
           _emit(_state.copyWith(status: LessonAudioStatus.loading));
         } else if (processing == ProcessingState.completed) {
+          LessonAudioFocusCoordinator.instance.releaseFocus(this);
           _emit(
             _state.copyWith(
               status: LessonAudioStatus.completed,
@@ -204,7 +310,7 @@ class JustAudioLessonController implements LessonAudioController {
   LessonAudioState get state => _state;
 
   bool get isActivelyPlayingOrBuffering =>
-      _state.isPlaying || (!_disposed && _player.playing);
+      _state.isPlaying || (!_disposed && (_player?.playing ?? false));
 
   @override
   Stream<LessonAudioState> get stateStream => _stateController.stream;
@@ -212,9 +318,39 @@ class JustAudioLessonController implements LessonAudioController {
   void _emit(LessonAudioState next) {
     if (_disposed) return;
     _state = next;
+    if (positionNotifier.value != next.position) {
+      positionNotifier.value = next.position;
+    }
     if (!_stateController.isClosed) {
       _stateController.add(next);
     }
+  }
+
+  Future<void> prepareAssetLazy(
+    String assetPath, {
+    Duration? fallbackDuration,
+  }) async {
+    if (_disposed) return;
+    _loadGeneration++;
+    _assetLoaded = false;
+    _isLazyPrepared = true;
+    _pendingAssetPath = assetPath;
+    _pendingFallbackDuration = fallbackDuration;
+    if (_player != null && (_player!.playing || _state.isPlaying)) {
+      try {
+        await _player!.stop();
+      } catch (_) {}
+    }
+    LessonAudioFocusCoordinator.instance.releaseFocus(this);
+    _emit(
+      _state.copyWith(
+        status: LessonAudioStatus.ready,
+        assetPath: assetPath,
+        position: Duration.zero,
+        duration: fallbackDuration,
+        clearError: true,
+      ),
+    );
   }
 
   @override
@@ -222,6 +358,10 @@ class JustAudioLessonController implements LessonAudioController {
     if (_disposed) return;
     final generation = ++_loadGeneration;
     _assetLoaded = false;
+    _isLazyPrepared = false;
+    _pendingAssetPath = assetPath;
+    _pendingFallbackDuration = fallbackDuration;
+    final desiredSpeed = _state.speed;
     _emit(
       _state.copyWith(
         status: LessonAudioStatus.loading,
@@ -232,7 +372,14 @@ class JustAudioLessonController implements LessonAudioController {
       ),
     );
     try {
-      final loadedDuration = await _player.setAsset(assetPath);
+      final player = _ensurePlayer();
+      final loadedDuration = await player.setAsset(assetPath);
+      if (_disposed || generation != _loadGeneration) return;
+      if ((desiredSpeed - 1.0).abs() > 0.001) {
+        try {
+          await player.setSpeed(desiredSpeed);
+        } catch (_) {}
+      }
       if (_disposed || generation != _loadGeneration) return;
       _assetLoaded = true;
       _emit(
@@ -241,6 +388,7 @@ class JustAudioLessonController implements LessonAudioController {
           position: Duration.zero,
           duration: loadedDuration ?? fallbackDuration,
           assetPath: assetPath,
+          speed: desiredSpeed,
           clearError: true,
         ),
       );
@@ -292,18 +440,40 @@ class JustAudioLessonController implements LessonAudioController {
     }
   }
 
+  Future<bool> _ensureLoadedForPlayback() async {
+    if (_disposed) return false;
+    if (_assetLoaded && _state.assetPath != null) return true;
+    final pending = _pendingAssetPath ?? _state.assetPath;
+    if (pending == null) return false;
+    await loadAsset(
+      pending,
+      fallbackDuration: _pendingFallbackDuration ?? _state.duration,
+    );
+    return !_disposed && _assetLoaded && !_state.hasError;
+  }
+
   @override
   Future<void> play() async {
-    if (_disposed || !_assetLoaded || _state.assetPath == null) return;
+    if (_disposed) return;
+    if (!_assetLoaded) {
+      if (_state.hasError && !_isLazyPrepared) return;
+      final ok = await _ensureLoadedForPlayback();
+      if (!ok) return;
+    }
+    if (_state.assetPath == null) return;
+    await LessonAudioFocusCoordinator.instance.claimFocus(this);
+    if (_disposed) return;
     if (_state.hasError) {
       _emit(_state.copyWith(status: LessonAudioStatus.ready, clearError: true));
     }
     try {
+      final player = _ensurePlayer();
       if (_state.status == LessonAudioStatus.completed) {
-        await _player.seek(Duration.zero);
+        await player.seek(Duration.zero);
       }
-      await _player.play();
+      await player.play();
     } on PlayerException catch (e) {
+      LessonAudioFocusCoordinator.instance.releaseFocus(this);
       _emit(
         _state.copyWith(
           status: LessonAudioStatus.error,
@@ -312,6 +482,7 @@ class JustAudioLessonController implements LessonAudioController {
         ),
       );
     } on PlatformException catch (e) {
+      LessonAudioFocusCoordinator.instance.releaseFocus(this);
       _emit(
         _state.copyWith(
           status: LessonAudioStatus.error,
@@ -320,6 +491,7 @@ class JustAudioLessonController implements LessonAudioController {
         ),
       );
     } catch (_) {
+      LessonAudioFocusCoordinator.instance.releaseFocus(this);
       _emit(
         _state.copyWith(
           status: LessonAudioStatus.error,
@@ -333,8 +505,11 @@ class JustAudioLessonController implements LessonAudioController {
   @override
   Future<void> pause() async {
     if (_disposed) return;
+    LessonAudioFocusCoordinator.instance.releaseFocus(this);
+    final player = _player;
+    if (player == null) return;
     try {
-      await _player.pause();
+      await player.pause();
     } catch (_) {
       // Ignore pause errors if player is not ready.
     }
@@ -342,14 +517,24 @@ class JustAudioLessonController implements LessonAudioController {
 
   @override
   Future<void> replay() async {
-    if (_disposed || !_assetLoaded || _state.assetPath == null) return;
+    if (_disposed) return;
+    if (!_assetLoaded) {
+      if (_state.hasError && !_isLazyPrepared) return;
+      final ok = await _ensureLoadedForPlayback();
+      if (!ok) return;
+    }
+    if (_state.assetPath == null) return;
+    await LessonAudioFocusCoordinator.instance.claimFocus(this);
+    if (_disposed) return;
     if (_state.hasError) {
       _emit(_state.copyWith(status: LessonAudioStatus.ready, clearError: true));
     }
     try {
-      await _player.seek(Duration.zero);
-      await _player.play();
+      final player = _ensurePlayer();
+      await player.seek(Duration.zero);
+      await player.play();
     } catch (_) {
+      LessonAudioFocusCoordinator.instance.releaseFocus(this);
       _emit(
         _state.copyWith(
           status: LessonAudioStatus.error,
@@ -363,8 +548,16 @@ class JustAudioLessonController implements LessonAudioController {
   @override
   Future<void> seek(Duration position) async {
     if (_disposed) return;
+    if (!_assetLoaded) {
+      final total = _state.duration ?? _pendingFallbackDuration;
+      final clamped = position < Duration.zero
+          ? Duration.zero
+          : (total != null && position > total ? total : position);
+      _emit(_state.copyWith(position: clamped));
+      return;
+    }
     try {
-      await _player.seek(position);
+      await _player?.seek(position);
     } catch (_) {
       // Ignore seek errors on unloaded player.
     }
@@ -373,8 +566,13 @@ class JustAudioLessonController implements LessonAudioController {
   @override
   Future<void> setSpeed(double speed) async {
     if (_disposed) return;
+    final player = _player;
+    if (player == null || !_assetLoaded) {
+      _emit(_state.copyWith(speed: speed));
+      return;
+    }
     try {
-      await _player.setSpeed(speed);
+      await player.setSpeed(speed);
       _emit(_state.copyWith(speed: speed));
     } catch (_) {
       // Ignore speed errors on unsupported backends.
@@ -384,13 +582,16 @@ class JustAudioLessonController implements LessonAudioController {
   @override
   Future<void> stop() async {
     if (_disposed) return;
+    LessonAudioFocusCoordinator.instance.releaseFocus(this);
     final stopGen = ++_loadGeneration;
     try {
-      await _player.stop();
+      if (_player != null) {
+        await _player!.stop();
+      }
       if (_disposed || stopGen != _loadGeneration) return;
       _emit(
         _state.copyWith(
-          status: _assetLoaded
+          status: (_assetLoaded || _isLazyPrepared)
               ? LessonAudioStatus.ready
               : LessonAudioStatus.idle,
           position: Duration.zero,
@@ -407,15 +608,21 @@ class JustAudioLessonController implements LessonAudioController {
     if (_disposed) return;
     _disposed = true;
     _loadGeneration++;
+    LessonAudioFocusCoordinator.instance.releaseFocus(this);
     for (final sub in _subscriptions) {
       await sub.cancel();
     }
     _subscriptions.clear();
+    final player = _player;
+    _player = null;
     try {
-      await _player.dispose();
+      if (player != null) {
+        await player.dispose();
+      }
     } catch (_) {
       // Ignore player dispose errors so state stream always closes cleanly.
     } finally {
+      positionNotifier.dispose();
       await _stateController.close();
     }
   }
@@ -439,6 +646,9 @@ class FakeLessonAudioController implements LessonAudioController {
 
   final StreamController<LessonAudioState> _stateController =
       StreamController<LessonAudioState>.broadcast();
+  final ValueNotifier<Duration> positionNotifier = ValueNotifier<Duration>(
+    Duration.zero,
+  );
   LessonAudioState _state = const LessonAudioState();
   Timer? _timer;
   bool _assetLoaded = false;
@@ -462,6 +672,9 @@ class FakeLessonAudioController implements LessonAudioController {
   void _emit(LessonAudioState next) {
     if (_disposed) return;
     _state = next;
+    if (positionNotifier.value != next.position) {
+      positionNotifier.value = next.position;
+    }
     if (!_stateController.isClosed) {
       _stateController.add(next);
     }
@@ -530,7 +743,10 @@ class FakeLessonAudioController implements LessonAudioController {
     if (!_assetLoaded || (failOnLoad && _state.hasError)) {
       return;
     }
+    await LessonAudioFocusCoordinator.instance.claimFocus(this);
+    if (_disposed) return;
     if (failOnPlay) {
+      LessonAudioFocusCoordinator.instance.releaseFocus(this);
       _emit(
         _state.copyWith(
           status: LessonAudioStatus.error,
@@ -556,6 +772,7 @@ class FakeLessonAudioController implements LessonAudioController {
   @override
   Future<void> pause() async {
     if (_disposed) return;
+    LessonAudioFocusCoordinator.instance.releaseFocus(this);
     _cancelTimer();
     pauseCalls++;
     if (_state.status == LessonAudioStatus.playing) {
@@ -571,7 +788,10 @@ class FakeLessonAudioController implements LessonAudioController {
     if (!_assetLoaded || (failOnLoad && _state.hasError)) {
       return;
     }
+    await LessonAudioFocusCoordinator.instance.claimFocus(this);
+    if (_disposed) return;
     if (failOnPlay) {
+      LessonAudioFocusCoordinator.instance.releaseFocus(this);
       _emit(
         _state.copyWith(
           status: LessonAudioStatus.error,
@@ -612,6 +832,7 @@ class FakeLessonAudioController implements LessonAudioController {
   @override
   Future<void> stop() async {
     if (_disposed) return;
+    LessonAudioFocusCoordinator.instance.releaseFocus(this);
     _loadGeneration++;
     _cancelTimer();
     _emit(
@@ -632,6 +853,7 @@ class FakeLessonAudioController implements LessonAudioController {
   }
 
   void emitCompleted() {
+    LessonAudioFocusCoordinator.instance.releaseFocus(this);
     _cancelTimer();
     _emit(
       _state.copyWith(
@@ -642,6 +864,7 @@ class FakeLessonAudioController implements LessonAudioController {
   }
 
   void emitError(String message) {
+    LessonAudioFocusCoordinator.instance.releaseFocus(this);
     _cancelTimer();
     _emit(
       _state.copyWith(
@@ -655,9 +878,11 @@ class FakeLessonAudioController implements LessonAudioController {
   Future<void> dispose() async {
     if (_disposed) return;
     _disposed = true;
+    LessonAudioFocusCoordinator.instance.releaseFocus(this);
     _loadGeneration++;
     _cancelTimer();
     disposeCalls++;
+    positionNotifier.dispose();
     await _stateController.close();
   }
 }

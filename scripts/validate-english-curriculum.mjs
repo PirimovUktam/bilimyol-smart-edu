@@ -525,7 +525,7 @@ if (fs.existsSync(placementPath)) {
     if (q.skillId === 'skill_eng_listening') {
       assert(Boolean(q.media), `${q.id}: listening placement item requires media`);
       if (q.media) {
-        const expectedSource = `/lesson-media/english/placement/${q.id}.wav`;
+        const expectedSource = `/lesson-media/english/placement/${q.id}.m4a`;
         assert(q.media.source === expectedSource, `${q.id}: media.source '${q.media.source}' !== '${expectedSource}'`);
         const manifestAudio = placementAudioBySource.get(q.media.source);
         assert(Boolean(manifestAudio), `${q.id}: media.source '${q.media.source}' missing from placement-media.json`);

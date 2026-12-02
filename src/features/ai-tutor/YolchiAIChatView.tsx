@@ -1,6 +1,6 @@
 import { translate as t } from '@/core/locales/useTranslation';
 import { useTranslation } from '@/core/locales/useTranslation';
-import { useCallback, useEffect, useLayoutEffect, useRef, useState, type FormEvent } from 'react';
+import { useCallback, useEffect, useRef, useState, type FormEvent } from 'react';
 import { AnimatePresence } from 'framer-motion';
 import { ArrowDown, ArrowRight, BookOpen, CheckCircle2, HelpCircle, Lightbulb, Plus, RefreshCw, Send, ShieldCheck, Sparkles, X, XCircle } from 'lucide-react';
 import { useCourseStore } from '@/app/store/useCourseStore';
@@ -212,9 +212,19 @@ export function TutorConversation({
     };
   }, []);
 
-  useLayoutEffect(() => {
-    const element = stream.current;
-    if (followLatest.current && element) element.scrollTop = element.scrollHeight;
+  useEffect(() => {
+    if (!followLatest.current) return;
+    const rafId = requestAnimationFrame(() => {
+      const element = stream.current;
+      if (followLatest.current && element) {
+        if (typeof element.scrollTo === 'function') {
+          element.scrollTo({ top: element.scrollHeight });
+        } else {
+          element.scrollTop = element.scrollHeight;
+        }
+      }
+    });
+    return () => cancelAnimationFrame(rafId);
   }, [messages, waiting, failure, streamingState]);
 
   const keep = useCallback((next: TutorMessage[]) => {
@@ -232,15 +242,24 @@ export function TutorConversation({
     const totalLen = fullText.length;
     const startTime = performance.now();
     const durationMs = Math.min(480, Math.max(180, totalLen * 3.5));
+    let lastEmitAt = startTime;
 
     setStreamingState({ id, visibleLength: Math.min(12, totalLen) });
 
     const tick = (now: number) => {
       if (!mounted.current) return;
       const progress = Math.min(1, (now - startTime) / durationMs);
-      const nextLen = Math.max(12, Math.floor(totalLen * progress));
       if (progress < 1) {
-        setStreamingState({ id, visibleLength: nextLen });
+        // Throttle React state updates to ~30Hz (every >= 32ms) instead of 60-120Hz layout churn
+        if (now - lastEmitAt >= 32) {
+          lastEmitAt = now;
+          const nextLen = Math.max(12, Math.floor(totalLen * progress));
+          setStreamingState((prev) =>
+            prev && prev.id === id && prev.visibleLength === nextLen
+              ? prev
+              : { id, visibleLength: nextLen },
+          );
+        }
         streamRaf.current = requestAnimationFrame(tick);
       } else {
         setStreamingState(null);

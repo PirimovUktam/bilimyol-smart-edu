@@ -12,11 +12,42 @@ import { LearnerProfile } from '@/domain/entities/LearnerProfile';
 import { SkillScore } from '@/domain/entities/SkillScore';
 import { computeNextFlashcardSrs } from '@/domain/personalization/FlashcardSrsEngine';
 import { SkillScoringEngine } from '@/domain/personalization/SkillScoringEngine';
-import { PLACEMENT_QUESTIONS } from '@/data/datasources/questions';
-import { SEED_LESSONS } from '@/data/datasources/lessons';
 import { SEED_ROADMAP_NODES } from '@/data/datasources/roadmaps';
-import { STARTER_LESSONS } from '@/data/datasources/starterLessons';
+import type { Lesson } from '@/domain/entities/Lesson';
 import { getQuestionAnswerKey } from '@/core/runtime/questionAnswerKeys';
+
+const STARTER_LESSON_IDS = new Set([
+  'lesson_math_starter',
+  'lesson_eng_starter',
+  'lesson_it_starter',
+  'lesson_logic_starter',
+  'lesson_math_foundation_02',
+  'lesson_eng_foundation_02',
+  'lesson_it_foundation_02',
+  'lesson_logic_foundation_02',
+]);
+
+let cachedPlacementQuestions: Record<string, Question[]> | null = null;
+let cachedAllSeedLessons: Record<string, Lesson> | null = null;
+let gradingCatalogPromise: Promise<void> | null = null;
+
+async function ensureGradingCatalogLoaded(): Promise<void> {
+  if (cachedPlacementQuestions && cachedAllSeedLessons) return;
+  if (!gradingCatalogPromise) {
+    gradingCatalogPromise = Promise.all([
+      import('@/data/datasources/questions'),
+      import('@/data/datasources/lessons'),
+    ]).then(([qMod, lMod]) => {
+      cachedPlacementQuestions = qMod.PLACEMENT_QUESTIONS;
+      cachedAllSeedLessons = lMod.SEED_LESSONS;
+    });
+  }
+  await gradingCatalogPromise;
+}
+
+if (import.meta.env.MODE === 'test') {
+  await ensureGradingCatalogLoaded();
+}
 import { learningDate } from '@/core/utils/learningDate';
 import {
   Question,
@@ -355,7 +386,7 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
 
     if (deduplicateByQuestion) {
       latestByQuestion.forEach((entry, qid) => {
-        const isStarter = Boolean(entry.lessonId && STARTER_LESSONS[entry.lessonId]);
+        const isStarter = Boolean(entry.lessonId && STARTER_LESSON_IDS.has(entry.lessonId));
         const weight = isStarter ? 0.5 : 1.0;
         if (!isStarter) {
           hasNonStarterAttempt = true;
@@ -377,7 +408,7 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
         if (entry.isCorrect) correct += 1;
       });
       for (const a of postBaselineAttempts) {
-        const isStarter = Boolean(a.lessonId && STARTER_LESSONS[a.lessonId]);
+        const isStarter = Boolean(a.lessonId && STARTER_LESSON_IDS.has(a.lessonId));
         const weight = isStarter ? 0.5 : 1.0;
         if (!isStarter) {
           hasNonStarterAttempt = true;
@@ -453,7 +484,7 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
               a.courseId === 'course_eng_01' &&
               a.skillId === skillId &&
               a.lessonId !== 'placement_test' &&
-              !(a.lessonId && STARTER_LESSONS[a.lessonId])
+              !(a.lessonId && STARTER_LESSON_IDS.has(a.lessonId))
           );
           if (!hasPriorCurriculumAttempt) {
             delete nextEngScores[skillId];
@@ -527,7 +558,8 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
     questionId: string,
     selectedIndex: number
   ): Promise<{ isCorrect: boolean }> {
-    const question = PLACEMENT_QUESTIONS[courseId]?.find((item) => item.id === questionId);
+    await ensureGradingCatalogLoaded();
+    const question = cachedPlacementQuestions?.[courseId]?.find((item) => item.id === questionId);
     return { isCorrect: question?.correctIndex === selectedIndex };
   }
 
@@ -626,20 +658,24 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
   }
 
   private findQuestionById(questionId: string): Question | undefined {
-    for (const qList of Object.values(PLACEMENT_QUESTIONS)) {
-      const found = qList.find((q) => q.id === questionId);
-      if (found) return found;
+    if (cachedPlacementQuestions) {
+      for (const qList of Object.values(cachedPlacementQuestions)) {
+        const found = qList.find((q) => q.id === questionId);
+        if (found) return found;
+      }
     }
-    for (const lesson of Object.values(SEED_LESSONS)) {
-      if (lesson.reinforcementExercise && lesson.reinforcementExercise.id === questionId) {
-        return lesson.reinforcementExercise;
-      }
-      if (lesson.alternateExercise && lesson.alternateExercise.id === questionId) {
-        return lesson.alternateExercise;
-      }
-      for (const step of lesson.steps) {
-        if (step.interactiveQuestion && step.interactiveQuestion.id === questionId) {
-          return step.interactiveQuestion;
+    if (cachedAllSeedLessons) {
+      for (const lesson of Object.values(cachedAllSeedLessons)) {
+        if (lesson.reinforcementExercise && lesson.reinforcementExercise.id === questionId) {
+          return lesson.reinforcementExercise;
+        }
+        if (lesson.alternateExercise && lesson.alternateExercise.id === questionId) {
+          return lesson.alternateExercise;
+        }
+        for (const step of lesson.steps) {
+          if (step.interactiveQuestion && step.interactiveQuestion.id === questionId) {
+            return step.interactiveQuestion;
+          }
         }
       }
     }
@@ -647,6 +683,7 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
   }
 
   async submitAnswerAttempt(request: SubmitAnswerAttemptRequest): Promise<SubmitAnswerAttemptResult> {
+    await ensureGradingCatalogLoaded();
     if (request.idempotencyKey !== undefined) {
       if (!request.idempotencyKey.trim()) {
         throw new Error('Idempotency kaliti bo‘sh satr bo‘lishi mumkin emas.');

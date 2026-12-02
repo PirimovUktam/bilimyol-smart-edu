@@ -163,7 +163,7 @@ export function registerTests() {
         await advanceLessonStep(page, /Birga misol ko‘ramiz/i);
 
         const main = page.getByRole('main');
-        const starterAudio = main.locator('audio[src="/lesson-media/english/a1-starter-dialogue.wav"]');
+        const starterAudio = main.locator('audio[src="/lesson-media/english/a1-starter-dialogue.m4a"]');
         await starterAudio.waitFor({ state: 'visible' });
         const starterLangCount = await main.locator('[lang="en"]').count();
         assert.ok(starterLangCount >= 1, 'Expected [lang="en"] transcript block in starter lesson.');
@@ -171,7 +171,7 @@ export function registerTests() {
         await openDirectEnglishLesson(page, baseUrl, 'lesson_eng_listening_01');
         await advanceLessonStep(page, /2\. Audio Xabarni Tinglash/i);
         await main
-          .locator('audio[src="/lesson-media/english/a1-listening-lecture-time.wav"]')
+          .locator('audio[src="/lesson-media/english/a1-listening-lecture-time.m4a"]')
           .waitFor({ state: 'visible' });
         await main.locator('details summary', { hasText: 'Matnli bayon' }).click();
         await main.locator('[lang="en"]', { hasText: /in the afternoon/i }).waitFor({ state: 'visible' });
@@ -278,7 +278,7 @@ export function registerTests() {
             const audioSrc = (await audioLocator.first().getAttribute('src')) ?? '';
             assert.match(
               audioSrc,
-              /^\/lesson-media\/english\/placement\/q_eng_place_listening_.*\.wav$/i,
+              /^\/lesson-media\/english\/placement\/q_eng_place_listening_.*.m4a$/i,
               `T1-F2-03 (M5): Expected real offline placement WAV src, got "${audioSrc}"`,
             );
             await page.waitForFunction(() => {
@@ -432,10 +432,10 @@ export function registerTests() {
         await advanceLessonStep(page, /Birga misol ko‘ramiz/i);
 
         const main = page.getByRole('main');
-        const audio = main.locator('audio[src="/lesson-media/english/a1-starter-dialogue.wav"]');
+        const audio = main.locator('audio[src="/lesson-media/english/a1-starter-dialogue.m4a"]');
         await audio.waitFor({ state: 'visible' });
         await page.waitForFunction(() => {
-          const el = document.querySelector('audio[src="/lesson-media/english/a1-starter-dialogue.wav"]');
+          const el = document.querySelector('audio[src="/lesson-media/english/a1-starter-dialogue.m4a"]');
           return Boolean(el && Number.isFinite(el.duration) && el.duration > 4);
         });
 
@@ -662,7 +662,7 @@ export function registerTests() {
 
         const main = page.getByRole('main');
         await main
-          .locator('audio[src="/lesson-media/english/a1-listening-lecture-time.wav"]')
+          .locator('audio[src="/lesson-media/english/a1-listening-lecture-time.m4a"]')
           .waitFor({ state: 'visible' });
 
         const details = main.locator('details');
@@ -1507,7 +1507,7 @@ export function registerTests() {
         await advanceLessonStep(page, /Разберём пример вместе/i);
 
         const main = page.getByRole('main');
-        await main.locator('audio[src="/lesson-media/english/a1-starter-dialogue.wav"]').waitFor({ state: 'visible' });
+        await main.locator('audio[src="/lesson-media/english/a1-starter-dialogue.m4a"]').waitFor({ state: 'visible' });
         await main.locator('summary', { hasText: 'Текстовая расшифровка' }).click();
         await main.locator('[lang="en"]').getByText('Aziza:').waitFor({ state: 'visible' });
 

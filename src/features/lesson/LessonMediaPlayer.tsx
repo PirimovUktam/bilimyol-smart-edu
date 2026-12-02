@@ -137,7 +137,10 @@ export function LessonMediaPlayer({ media, accountId, lessonId }: {
             <img
               src={illustrationSrc}
               alt={illustrationAlt}
+              width={800}
+              height={600}
               loading="lazy"
+              decoding="async"
               onError={() => setImageFailed(true)}
               className="max-h-72 w-full object-cover sm:max-h-80"
             />

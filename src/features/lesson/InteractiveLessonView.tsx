@@ -1,7 +1,15 @@
 import { useTranslation } from '@/core/locales/useTranslation';
 import React, { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
-import confetti from 'canvas-confetti';
+import { shallow } from 'zustand/vanilla/shallow';
+
+function useShallow<S, U>(selector: (state: S) => U): (state: S) => U {
+  const prev = useRef<U>(undefined as unknown as U);
+  return (state) => {
+    const next = selector(state);
+    return shallow(prev.current, next) ? prev.current : (prev.current = next);
+  };
+}
 import {
   BookOpen,
   ArrowRight,
@@ -169,8 +177,15 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
   onBackToRoadmap,
 }) => {
   const { language, t } = useTranslation();
-  const { activeCourse, activeCourseSkills, courses, selectCourseById } = useCourseStore();
-  const { profile } = useLearnerStore();
+  const { activeCourse, activeCourseSkills, courses, selectCourseById } = useCourseStore(
+    useShallow((state) => ({
+      activeCourse: state.activeCourse,
+      activeCourseSkills: state.activeCourseSkills,
+      courses: state.courses,
+      selectCourseById: state.selectCourseById,
+    })),
+  );
+  const profile = useLearnerStore((state) => state.profile);
   const { profile: account, isDemoMode } = useAuth();
   const roadmap = useRoadmapStore((state) => state.roadmap);
   const loadRoadmap = useRoadmapStore((state) => state.loadRoadmap);
@@ -205,7 +220,40 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     openReinforcement,
     closeReinforcement,
     closeAIPanel,
-  } = useLessonStore();
+  } = useLessonStore(
+    useShallow((state) => ({
+      currentLesson: state.currentLesson,
+      lessonSessionId: state.lessonSessionId,
+      currentStepIndex: state.currentStepIndex,
+      isLoading: state.isLoading,
+      error: state.error,
+      isEvaluatingAnswer: state.isEvaluatingAnswer,
+      isCompletingLesson: state.isCompletingLesson,
+      lastAnswerResult: state.lastAnswerResult,
+      showAIPanel: state.showAIPanel,
+      showReinforcementModal: state.showReinforcementModal,
+      isCompleted: state.isCompleted,
+      answeredQuestionIds: state.answeredQuestionIds,
+      correctAnswerCount: state.correctAnswerCount,
+      consecutiveMistakes: state.consecutiveMistakes,
+      loadLesson: state.loadLesson,
+      cancelAILessonGeneration: state.cancelAILessonGeneration,
+      clearSession: state.clearSession,
+      nextStep: state.nextStep,
+      prevStep: state.prevStep,
+      goToStep: state.goToStep,
+      submitAnswer: state.submitAnswer,
+      submitTextAnswer: state.submitTextAnswer,
+      submitStructuredAnswer: state.submitStructuredAnswer,
+      submitSelfAssessment: state.submitSelfAssessment,
+      switchToAlternateExercise: state.switchToAlternateExercise,
+      clearAnswerResult: state.clearAnswerResult,
+      openAIPanel: state.openAIPanel,
+      openReinforcement: state.openReinforcement,
+      closeReinforcement: state.closeReinforcement,
+      closeAIPanel: state.closeAIPanel,
+    })),
+  );
 
   const [pickedOption, setPickedOption] = useState<number | null>(null);
   const [textAnswer, setTextAnswer] = useState<string>('');
@@ -566,12 +614,17 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
 
   const celebrateSuccess = () => {
     sounds.playSuccess();
-    confetti({
-      particleCount: 70,
-      spread: 70,
-      origin: { y: 0.7 },
-      colors: ['#5546E8', '#2563EB', '#10B981', '#F59E0B'], disableForReducedMotion: true,
-    });
+    void import('canvas-confetti')
+      .then((mod) =>
+        mod.default({
+          particleCount: 70,
+          spread: 70,
+          origin: { y: 0.7 },
+          colors: ['#5546E8', '#2563EB', '#10B981', '#F59E0B'],
+          disableForReducedMotion: true,
+        }),
+      )
+      .catch(() => {});
   };
 
   const handleSelectQuizOption = (idx: number) => {
@@ -1845,7 +1898,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
       />}
 
       {/* Reinforcement Exercise Modal */}
-      {!isFormative && (
+      {!isFormative && showReinforcementModal && (
         <ReinforcementModal
           isOpen={showReinforcementModal}
           question={currentLesson.reinforcementExercise}
@@ -1870,19 +1923,21 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
         />
       )}
 
-      <LessonCompletionModal
-        isOpen={isCompleted}
-        correctCount={correctAnswerCount}
-        totalCount={currentLesson.steps.filter((step) => Boolean(step.interactiveQuestion)).length}
-        lessonTitle={localizedLessonTitle}
-        skill={isFormative ? undefined : completedSkill}
-        mastery={isFormative ? false : currentLesson.requiresMastery}
-        formativeOnly={isFormative}
-        onProceedToNext={() => {
-          useLessonStore.getState().resetLessonState();
-          onFinish();
-        }}
-      />
+      {isCompleted && (
+        <LessonCompletionModal
+          isOpen={isCompleted}
+          correctCount={correctAnswerCount}
+          totalCount={currentLesson.steps.filter((step) => Boolean(step.interactiveQuestion)).length}
+          lessonTitle={localizedLessonTitle}
+          skill={isFormative ? undefined : completedSkill}
+          mastery={isFormative ? false : currentLesson.requiresMastery}
+          formativeOnly={isFormative}
+          onProceedToNext={() => {
+            useLessonStore.getState().resetLessonState();
+            onFinish();
+          }}
+        />
+      )}
     </div>
   );
 };

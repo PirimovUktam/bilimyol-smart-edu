@@ -70,7 +70,10 @@ void _assertDiskMediaAssetMatches(String canonicalSource, String repoRoot) {
     reason: 'Byte mismatch between Flutter and Web asset for $canonicalSource',
   );
 
-  if (canonicalSource.endsWith('.wav')) {
+  if (canonicalSource.endsWith('.m4a')) {
+    expect(webBytes.length, greaterThan(256));
+    expect(String.fromCharCodes(webBytes.sublist(4, 8)), 'ftyp');
+  } else if (canonicalSource.endsWith('.wav')) {
     expect(webBytes.length, greaterThan(44));
     expect(String.fromCharCodes(webBytes.sublist(0, 4)), 'RIFF');
     expect(String.fromCharCodes(webBytes.sublist(8, 12)), 'WAVE');

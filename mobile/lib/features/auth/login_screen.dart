@@ -77,10 +77,12 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
     postLoginHydrating.value = true;
     try {
       await authRepo.signInWithPassword(email: email, password: password);
+      demoSessionActive.value = false;
       container.invalidate(authSessionUserIdProvider);
       container.invalidate(authRepositoryProvider);
       container.invalidate(learnerStateNotifierProvider);
       container.invalidate(dailyActivityProvider);
+      container.invalidate(learningRemindersProvider);
       container.invalidate(knowledgeMapProvider);
       container.invalidate(courseStateNotifierProvider);
       container.invalidate(roadmapStateNotifierProvider);
@@ -110,11 +112,26 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
 
   Future<void> _handleQuickDemo() async {
     final authRepo = resolveAuthRepository(context);
-    if (authRepo.isProductionEnv || authRepo.hasRemoteConfiguration) {
+    if (!authRepo.isDemoModeAllowed) {
       return;
     }
     final storage = ref.read(localStorageServiceProvider);
-    final profile = ref.read(learnerStateNotifierProvider).valueOrNull;
+    final wasAlreadyDemo = demoSessionActive.value;
+    demoSessionActive.value = true;
+    ref.invalidate(authSessionUserIdProvider);
+    ref.invalidate(authRepositoryProvider);
+    ref.invalidate(learnerStateNotifierProvider);
+    ref.invalidate(dailyActivityProvider);
+    ref.invalidate(learningRemindersProvider);
+    ref.invalidate(knowledgeMapProvider);
+    ref.invalidate(courseStateNotifierProvider);
+    ref.invalidate(roadmapStateNotifierProvider);
+    ref.invalidate(placementStateNotifierProvider);
+    ref.invalidate(lessonSessionNotifierProvider);
+
+    final profile = wasAlreadyDemo
+        ? ref.read(learnerStateNotifierProvider).valueOrNull
+        : null;
     final courses = ref.read(courseStateNotifierProvider).courses;
     var hasStarted =
         (profile != null &&
@@ -132,7 +149,6 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
       hasStarted = hasStartedCourseInDemoSnapshot(asyncSnapshot);
     }
     activeSessionHasStartedCourse.value = hasStarted;
-    demoSessionActive.value = true;
     context.go(hasStarted ? '/dashboard' : '/courses');
   }
 
@@ -372,10 +388,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                         ),
                         const SizedBox(height: 14),
 
-                        if (!resolveAuthRepository(context).isProductionEnv &&
-                            !resolveAuthRepository(
-                              context,
-                            ).hasRemoteConfiguration) ...[
+                        if (resolveAuthRepository(context).isDemoModeAllowed) ...[
                           Row(
                             children: [
                               Expanded(child: Divider(color: c.hairline)),

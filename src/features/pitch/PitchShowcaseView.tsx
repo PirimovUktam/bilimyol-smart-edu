@@ -1,6 +1,4 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { motion, useScroll, useSpring } from 'framer-motion';
-import confetti from 'canvas-confetti';
 import {
   Sparkles,
   ArrowRight,
@@ -111,13 +109,34 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
   aiTutorService,
 }) => {
   const { t, language } = useTranslation();
-  // Top scroll progress bar
-  const { scrollYProgress } = useScroll();
-  const scaleX = useSpring(scrollYProgress, {
-    stiffness: 120,
-    damping: 30,
-    restDelta: 0.001,
-  });
+  const progressBarRef = useRef<HTMLDivElement | null>(null);
+
+  useEffect(() => {
+    let rafId = 0;
+    const syncScrollProgress = () => {
+      rafId = 0;
+      const bar = progressBarRef.current;
+      if (!bar) return;
+      const doc = document.documentElement;
+      const maxScroll = Math.max(1, doc.scrollHeight - window.innerHeight);
+      const ratio = Math.min(1, Math.max(0, window.scrollY / maxScroll));
+      bar.style.transform = `scaleX(${ratio.toFixed(4)})`;
+    };
+    const onScroll = () => {
+      if (rafId !== 0) return;
+      rafId = window.requestAnimationFrame(syncScrollProgress);
+    };
+    syncScrollProgress();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll, { passive: true });
+    return () => {
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', onScroll);
+      if (rafId !== 0) {
+        window.cancelAnimationFrame(rafId);
+      }
+    };
+  }, []);
 
   // Roadmap active stage (Slide 06)
   const [activeRoadmapStage, setActiveRoadmapStage] = useState<RoadmapStage>('now');
@@ -262,16 +281,18 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
   };
 
   const triggerCelebration = () => {
-    try {
-      confetti({
-        particleCount: 70,
-        spread: 80,
-        origin: { y: 0.65 },
-        colors: ['#0d9ad6', '#3550d6', '#069669', '#f59f00', '#dc2828'],
+    void import('canvas-confetti')
+      .then(({ default: confetti }) => {
+        confetti({
+          particleCount: 70,
+          spread: 80,
+          origin: { y: 0.65 },
+          colors: ['#0d9ad6', '#3550d6', '#069669', '#f59f00', '#dc2828'],
+        });
+      })
+      .catch(() => {
+        // safe fallback
       });
-    } catch {
-      // safe fallback
-    }
   };
 
   const scrollToSection = (id: string) => {
@@ -286,9 +307,10 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
   return (
     <div className="min-h-screen bg-pitch-bg text-slate-100 selection:bg-[var(--cta-primary)] selection:text-white relative overflow-x-clip font-sans">
       {/* 0. FIXED TOP SCROLL PROGRESS BAR */}
-      <motion.div
-        style={{ scaleX }}
-        className="fixed top-0 left-0 right-0 h-1 bg-path origin-left z-50 shadow-btn"
+      <div
+        ref={progressBarRef}
+        style={{ transform: 'scaleX(0)' }}
+        className="fixed top-0 left-0 right-0 h-1 bg-path origin-left z-50 shadow-btn will-change-transform"
       />
 
       {/* 0. DYNAMIC COSMIC BACKGROUND */}
@@ -412,12 +434,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
 
         {/* 3. HERO SECTION */}
         <section className="pt-16 pb-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto text-center relative">
-          <motion.div
-            initial={{ opacity: 0, y: 24 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
-            className="space-y-6 max-w-4xl mx-auto"
-          >
+          <div className="space-y-6 max-w-4xl mx-auto">
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-pitch-surface border border-pitch-cyan/40 text-pitch-cyan text-xs font-bold shadow-editorial backdrop-blur-md">
               <Sparkles className="w-3.5 h-3.5 text-pitch-cyan motion-safe:animate-spin motion-reduce:animate-none" style={{ animationDuration: '6s' }} aria-hidden="true" />
               <span>O‘zbekiston EdTech Bozorida 1-Raqamli AI Ta’lim Ekotizimi</span>
@@ -463,10 +480,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
 
             {/* Quick Metrics Bar */}
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-12 max-w-5xl mx-auto">
-              <motion.div
-                whileHover={{ y: -4, scale: 1.02 }}
-                className="p-5 rounded-2xl bg-white/[0.04] border border-pitch-cyan/30 backdrop-blur-xl shadow-editorial text-left group"
-              >
+              <div className="p-5 rounded-2xl bg-white/[0.04] border border-pitch-cyan/30 backdrop-blur-xl shadow-editorial text-left group transition-transform duration-200 hover:-translate-y-1.5">
                 <div className="text-xs font-bold text-pitch-cyan flex items-center justify-between">
                   <span>Bozor auditoriyasi</span>
                   <Users className="w-3.5 h-3.5 text-pitch-cyan" aria-hidden="true" />
@@ -475,12 +489,9 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                   6 870 545
                 </div>
                 <div className="text-xs text-slate-400 mt-1 font-medium">2025-yilda umumta’lim o‘quvchilari (+9,3%)</div>
-              </motion.div>
+              </div>
 
-              <motion.div
-                whileHover={{ y: -4, scale: 1.02 }}
-                className="p-5 rounded-2xl bg-white/[0.04] border border-mint/30 backdrop-blur-xl shadow-editorial text-left group"
-              >
+              <div className="p-5 rounded-2xl bg-white/[0.04] border border-mint/30 backdrop-blur-xl shadow-editorial text-left group transition-transform duration-200 hover:-translate-y-1.5">
                 <div className="text-xs font-bold text-emerald-300 flex items-center justify-between">
                   <span>Adaptiv sikl</span>
                   <CheckCircle2 className="w-3.5 h-3.5 text-emerald-300" aria-hidden="true" />
@@ -489,12 +500,9 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                   5 Bosqich
                 </div>
                 <div className="text-xs text-slate-400 mt-1 font-medium">Diagnostika, Bo‘shliq, Yo‘l, Mashq, Progress</div>
-              </motion.div>
+              </div>
 
-              <motion.div
-                whileHover={{ y: -4, scale: 1.02 }}
-                className="p-5 rounded-2xl bg-white/[0.04] border border-brand/30 backdrop-blur-xl shadow-editorial text-left group"
-              >
+              <div className="p-5 rounded-2xl bg-white/[0.04] border border-brand/30 backdrop-blur-xl shadow-editorial text-left group transition-transform duration-200 hover:-translate-y-1.5">
                 <div className="text-xs font-bold text-pitch-cyan flex items-center justify-between">
                   <span>Explainable AI</span>
                   <Clock className="w-3.5 h-3.5 text-pitch-cyan" aria-hidden="true" />
@@ -503,12 +511,9 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                   6 Mezon
                 </div>
                 <div className="text-xs text-slate-400 mt-1 font-medium">Maqsad, Profil, Daraja, Xato, Tezlik, Vaqt</div>
-              </motion.div>
+              </div>
 
-              <motion.div
-                whileHover={{ y: -4, scale: 1.02 }}
-                className="p-5 rounded-2xl bg-white/[0.04] border border-brand/30 backdrop-blur-xl shadow-editorial text-left group"
-              >
+              <div className="p-5 rounded-2xl bg-white/[0.04] border border-brand/30 backdrop-blur-xl shadow-editorial text-left group transition-transform duration-200 hover:-translate-y-1.5">
                 <div className="text-xs font-bold text-pitch-cyan flex items-center justify-between">
                   <span>Tayyorlik</span>
                   <Award className="w-3.5 h-3.5 text-pitch-cyan" aria-hidden="true" />
@@ -517,38 +522,26 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                   MVP
                 </div>
                 <div className="text-xs text-slate-400 mt-1 font-medium">React 19 va Flutter Mobile ishlaydi</div>
-              </motion.div>
+              </div>
             </div>
-          </motion.div>
+          </div>
         </section>
 
         {/* 4. SECTION 1: MUAMMO (SLIDE 01) & YECHIM (SLIDE 02) */}
         <section id="problem-solution" className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto relative">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: '-60px' }}
-            transition={{ duration: 0.6 }}
-            className="text-center max-w-3xl mx-auto mb-16"
-          >
+          <div className="text-center max-w-3xl mx-auto mb-16">
             <h2 className="text-3xl sm:text-5xl font-black text-white mt-3 tracking-tight min-w-0 break-words">
               01 Ta’limda ehtiyoj va 02 Adaptiv ta’lim sikli
             </h2>
             <p className="text-slate-300 text-sm sm:text-base mt-3 max-w-2xl mx-auto">
               Ta’lim bor, lekin har bir o‘quvchi uchun moslashtirilgan yo‘l yetishmaydi. Bir sinfda tayyorgarlik, tezlik va bilim bo‘shliqlari turlicha.
             </p>
-          </motion.div>
+          </div>
 
           {/* Side-by-Side Comparison Grid */}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch relative">
             {/* SLIDE 01: THE PROBLEM */}
-            <motion.div
-              initial={{ opacity: 0, x: -30 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true, margin: '-60px' }}
-              transition={{ duration: 0.6 }}
-              className="p-8 sm:p-10 rounded-3xl bg-slate-900/95 border border-coral/30 backdrop-blur-2xl shadow-editorial relative overflow-hidden flex flex-col justify-between group"
-            >
+            <div className="p-8 sm:p-10 rounded-3xl bg-slate-900/95 border border-coral/30 backdrop-blur-2xl shadow-editorial relative overflow-hidden flex flex-col justify-between group">
               <div className="space-y-5">
                 <div className="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-coral/20">
                   <div className="flex items-center gap-3">
@@ -578,10 +571,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                 </div>
 
                 <div className="space-y-3.5">
-                  <motion.div
-                    whileHover={{ x: 6 }}
-                    className="p-4 sm:p-5 rounded-2xl bg-white/[0.03] border border-coral/20 hover:border-coral/50 hover:bg-coral/20 transition-colors"
-                  >
+                  <div className="p-4 sm:p-5 rounded-2xl bg-white/[0.03] border border-coral/20 hover:border-coral/50 hover:bg-coral/20 transition-colors transition-transform duration-200 hover:translate-x-1.5">
                     <div className="flex items-center gap-2.5 mb-1">
                       <span className="w-6 h-6 rounded-lg bg-coral/20 text-rose-300 font-mono font-black text-xs flex items-center justify-center border border-coral/30">
                         01
@@ -591,12 +581,9 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                     <p className="text-xs text-slate-300 leading-relaxed pl-8">
                       Kimdir tez o‘zlashtiradi, kimdir ko‘proq mustahkamlashga muhtoj. Umumiy dars rejasi bir o‘quvchi uchun juda oson, boshqasi uchun murakkab.
                     </p>
-                  </motion.div>
+                  </div>
 
-                  <motion.div
-                    whileHover={{ x: 6 }}
-                    className="p-4 sm:p-5 rounded-2xl bg-white/[0.03] border border-coral/20 hover:border-coral/50 hover:bg-coral/20 transition-colors"
-                  >
+                  <div className="p-4 sm:p-5 rounded-2xl bg-white/[0.03] border border-coral/20 hover:border-coral/50 hover:bg-coral/20 transition-colors transition-transform duration-200 hover:translate-x-1.5">
                     <div className="flex items-center gap-2.5 mb-1">
                       <span className="w-6 h-6 rounded-lg bg-coral/20 text-rose-300 font-mono font-black text-xs flex items-center justify-center border border-coral/30">
                         02
@@ -606,12 +593,9 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                     <p className="text-xs text-slate-300 leading-relaxed pl-8">
                       Tayanch mavzu to‘liq tushunilmay, keyingi bosqichga o‘tilishi mumkin. Bilim bo‘shlig‘i o‘z vaqtida aniqlanmasa, keyingi mavzularni o‘zlashtirish qiyinlashadi.
                     </p>
-                  </motion.div>
+                  </div>
 
-                  <motion.div
-                    whileHover={{ x: 6 }}
-                    className="p-4 sm:p-5 rounded-2xl bg-white/[0.03] border border-coral/20 hover:border-coral/50 hover:bg-coral/20 transition-colors"
-                  >
+                  <div className="p-4 sm:p-5 rounded-2xl bg-white/[0.03] border border-coral/20 hover:border-coral/50 hover:bg-coral/20 transition-colors transition-transform duration-200 hover:translate-x-1.5">
                     <div className="flex items-center gap-2.5 mb-1">
                       <span className="w-6 h-6 rounded-lg bg-coral/20 text-rose-300 font-mono font-black text-xs flex items-center justify-center border border-coral/30">
                         03
@@ -621,7 +605,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                     <p className="text-xs text-slate-300 leading-relaxed pl-8">
                       O‘qituvchining har bir o‘quvchiga alohida tahlil va doimiy qayta tuziladigan reja berish vaqti cheklangan.
                     </p>
-                  </motion.div>
+                  </div>
                 </div>
               </div>
 
@@ -629,16 +613,10 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                 <span>Natija: past o‘zlashtirish va motivatsiya yo‘qolishi</span>
                 <span className="font-bold">An’anaviy statik model</span>
               </div>
-            </motion.div>
+            </div>
 
             {/* SLIDE 02: THE SOLUTION (5-STEP ADAPTIVE LOOP) */}
-            <motion.div
-              initial={{ opacity: 0, x: 30 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true, margin: '-60px' }}
-              transition={{ duration: 0.6 }}
-              className="p-8 sm:p-10 rounded-3xl bg-slate-900/95 border-2 border-pitch-cyan/40 backdrop-blur-2xl shadow-paper relative overflow-hidden flex flex-col justify-between group"
-            >
+            <div className="p-8 sm:p-10 rounded-3xl bg-slate-900/95 border-2 border-pitch-cyan/40 backdrop-blur-2xl shadow-paper relative overflow-hidden flex flex-col justify-between group">
               <div className="absolute top-0 left-0 right-0 h-[2px] bg-pitch-cyan" />
 
               <div className="space-y-5">
@@ -697,38 +675,33 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                 <span className="font-bold">Sikl har bir yangi natijadan so‘ng yangilanadi</span>
                 <span className="font-bold text-emerald-300">Explainable AI</span>
               </div>
-            </motion.div>
+            </div>
           </div>
         </section>
 
         {/* 5. SECTION 2: JAMOA (AXION TEAM: 3 ASOSIY USTUN) */}
         <section id="team-section" className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10 relative">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: '-60px' }}
-            transition={{ duration: 0.6 }}
-            className="text-center max-w-3xl mx-auto mb-16"
-          >
+          <div className="text-center max-w-3xl mx-auto mb-16">
             <h2 className="text-3xl sm:text-5xl font-black text-white mt-3 tracking-tight min-w-0 break-words">
               Axion Jamoa: 3 Ta Asosiy Ustun
             </h2>
             <p className="text-slate-300 text-sm sm:text-base mt-3">
               Texnologik arxitektura, biznes o‘sish strategiyasi va pedagogik metodologiyani yagona maqsad atrofida birlashtirgan asoschilar jamoasi.
             </p>
-          </motion.div>
+          </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {/* Member 1: Founder & Lead Developer */}
-            <motion.div
-              whileHover={{ y: -8, scale: 1.02 }}
-              className="p-7 sm:p-8 rounded-3xl bg-slate-900/80 border-2 border-path/40 backdrop-blur-xl shadow-editorial flex flex-col justify-between group relative overflow-hidden"
-            >
+            <div className="p-7 sm:p-8 rounded-3xl bg-slate-900/80 border-2 border-path/40 backdrop-blur-xl shadow-editorial flex flex-col justify-between group relative overflow-hidden transition-transform duration-200 hover:-translate-y-1.5">
               <div>
                 <div className="flex items-center gap-4 mb-5">
                   <div className="relative">
                     <img
                       src="/images/team/oktam_pirimov.jpg"
+                      width={80}
+                      height={80}
+                      loading="lazy"
+                      decoding="async"
                       alt="Pirimov O‘ktam"
                       className="w-20 h-20 rounded-2xl object-cover ring-2 ring-pitch-cyan shadow-lg"
                     />
@@ -784,18 +757,19 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                   Web, Mobile va SQL Tests
                 </span>
               </div>
-            </motion.div>
+            </div>
 
             {/* Member 2: Business & Growth Lead */}
-            <motion.div
-              whileHover={{ y: -8, scale: 1.02 }}
-              className="p-7 sm:p-8 rounded-3xl bg-slate-900/80 border-2 border-brand/40 backdrop-blur-xl shadow-editorial flex flex-col justify-between group relative overflow-hidden"
-            >
+            <div className="p-7 sm:p-8 rounded-3xl bg-slate-900/80 border-2 border-brand/40 backdrop-blur-xl shadow-editorial flex flex-col justify-between group relative overflow-hidden transition-transform duration-200 hover:-translate-y-1.5">
               <div>
                 <div className="flex items-center gap-4 mb-5">
                   <div className="relative">
                     <img
                       src="/images/team/abdurauf_normuminov.jpg"
+                      width={80}
+                      height={80}
+                      loading="lazy"
+                      decoding="async"
                       alt="Abdurauf Normuminov"
                       className="w-20 h-20 rounded-2xl object-cover ring-2 ring-path shadow-lg"
                     />
@@ -837,18 +811,19 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                   B2B va B2C Focus
                 </span>
               </div>
-            </motion.div>
+            </div>
 
             {/* Member 3: Education & Product Lead */}
-            <motion.div
-              whileHover={{ y: -8, scale: 1.02 }}
-              className="p-7 sm:p-8 rounded-3xl bg-slate-900/80 border-2 border-mint/40 backdrop-blur-xl shadow-editorial flex flex-col justify-between group relative overflow-hidden"
-            >
+            <div className="p-7 sm:p-8 rounded-3xl bg-slate-900/80 border-2 border-mint/40 backdrop-blur-xl shadow-editorial flex flex-col justify-between group relative overflow-hidden transition-transform duration-200 hover:-translate-y-1.5">
               <div>
                 <div className="flex items-center gap-4 mb-5">
                   <div className="relative">
                     <img
                       src="/images/team/dildora_hamdamova.jpg"
+                      width={80}
+                      height={80}
+                      loading="lazy"
+                      decoding="async"
                       alt="Hamdamova Dildora"
                       className="w-20 h-20 rounded-2xl object-cover ring-2 ring-mint shadow-lg"
                     />
@@ -890,7 +865,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                   100% Moslik
                 </span>
               </div>
-            </motion.div>
+            </div>
           </div>
 
           {/* Technology Stack Carousel */}
@@ -920,20 +895,14 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
 
         {/* 6. SECTION 3: BIZNING USTUNLIGIMIZ & EXPLAINABLE AI (6 INPUTS) */}
         <section id="why-us-section" className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10 relative">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: '-60px' }}
-            transition={{ duration: 0.6 }}
-            className="text-center max-w-3xl mx-auto mb-14"
-          >
+          <div className="text-center max-w-3xl mx-auto mb-14">
             <h2 className="text-3xl sm:text-5xl font-black text-white mt-3 tracking-tight min-w-0 break-words">
               Explainable AI va Raqobatbardosh Ustunlik
             </h2>
             <p className="text-slate-300 text-sm sm:text-base mt-3">
               Yo‘lchi AI 6 ta shaxsiylashtirish mezoni asosida shaffof tavsiya beradi va har bir adaptiv siklning real samaradorligini o‘lchaydi.
             </p>
-          </motion.div>
+          </div>
 
           {/* 6 Personalization Inputs Showcase */}
               <div className="mb-10 p-6 rounded-3xl bg-slate-900/75 border border-white/10 backdrop-blur-xl">
@@ -964,10 +933,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            <motion.div
-              whileHover={{ y: -6 }}
-              className="p-6 rounded-3xl bg-slate-900/70 border border-pitch-cyan/30 backdrop-blur-xl shadow-editorial transition-colors"
-            >
+            <div className="p-6 rounded-3xl bg-slate-900/70 border border-pitch-cyan/30 backdrop-blur-xl shadow-editorial transition-colors transition-transform duration-200 hover:-translate-y-1.5">
               <div className="w-12 h-12 rounded-2xl bg-pitch-cyan/20 text-pitch-cyan flex items-center justify-center mb-4 border border-pitch-cyan/40">
                 <CheckCircle2 className="w-6 h-6" aria-hidden="true" />
               </div>
@@ -975,12 +941,9 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
               <p className="text-xs text-slate-300 leading-relaxed">
                 Bir xil darslik o‘rniga o‘quvchining maqsadi, boshlang‘ich darajasi va kunlik vaqtiga mos shaxsiy yo‘l xaritasi tuziladi.
               </p>
-            </motion.div>
+            </div>
 
-            <motion.div
-              whileHover={{ y: -6 }}
-              className="p-6 rounded-3xl bg-slate-900/70 border border-brand/30 backdrop-blur-xl shadow-editorial transition-colors"
-            >
+            <div className="p-6 rounded-3xl bg-slate-900/70 border border-brand/30 backdrop-blur-xl shadow-editorial transition-colors transition-transform duration-200 hover:-translate-y-1.5">
               <div className="w-12 h-12 rounded-2xl bg-brand/20 text-pitch-cyan flex items-center justify-center mb-4 border border-brand/40">
                 <Brain className="w-6 h-6" aria-hidden="true" />
               </div>
@@ -988,12 +951,9 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
               <p className="text-xs text-slate-300 leading-relaxed">
                 Jarayon bitta savol bilan tugamaydi: har bir javob va xato keyingi dars hamda mustahkamlash tavsiyasini avtomatik yangilaydi.
               </p>
-            </motion.div>
+            </div>
 
-            <motion.div
-              whileHover={{ y: -6 }}
-              className="p-6 rounded-3xl bg-slate-900/70 border border-mint/30 backdrop-blur-xl shadow-editorial transition-colors"
-            >
+            <div className="p-6 rounded-3xl bg-slate-900/70 border border-mint/30 backdrop-blur-xl shadow-editorial transition-colors transition-transform duration-200 hover:-translate-y-1.5">
               <div className="w-12 h-12 rounded-2xl bg-mint/20 text-emerald-300 flex items-center justify-center mb-4 border border-mint/40">
                 <ShieldCheck className="w-6 h-6" aria-hidden="true" />
               </div>
@@ -1004,12 +964,9 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
               <p className="text-xs text-slate-300 leading-relaxed">
                 O‘quvchi hozirgi MVPda nima uchun aynan shu mavzu tavsiya etilganini 6 ta mezon bo‘yicha shaffof tushuntirish bilan ko‘radi; o‘qituvchi XAI ko‘rinishi Phase 2 Roadmap bosqichida chiqariladi.
               </p>
-            </motion.div>
+            </div>
 
-            <motion.div
-              whileHover={{ y: -6 }}
-              className="p-6 rounded-3xl bg-slate-900/70 border border-brand/30 backdrop-blur-xl shadow-editorial transition-colors"
-            >
+            <div className="p-6 rounded-3xl bg-slate-900/70 border border-brand/30 backdrop-blur-xl shadow-editorial transition-colors transition-transform duration-200 hover:-translate-y-1.5">
               <div className="w-12 h-12 rounded-2xl bg-brand/20 text-pitch-cyan flex items-center justify-center mb-4 border border-brand/40">
                 <TrendingUp className="w-6 h-6" aria-hidden="true" />
               </div>
@@ -1017,26 +974,20 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
               <p className="text-xs text-slate-300 leading-relaxed">
                 Real-time analytics boshlang‘ich va joriy o‘zlashtirish (+Δ%), yopilgan bo‘shliqlar hamda server-side anti-cheat natijalarini o‘lchaydi.
               </p>
-            </motion.div>
+            </div>
           </div>
         </section>
 
         {/* 7. SECTION 4: MILESTONES (SLIDE 06) */}
         <section id="milestones-section" className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10 relative">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: '-60px' }}
-            transition={{ duration: 0.6 }}
-            className="text-center max-w-3xl mx-auto mb-16"
-          >
+          <div className="text-center max-w-3xl mx-auto mb-16">
             <h2 className="text-3xl sm:text-5xl font-black text-white mt-3 tracking-tight min-w-0 break-words">
               Milestones: Maqsadlar va KPI
             </h2>
             <p className="text-slate-300 text-sm sm:text-base mt-3">
               <strong className="text-white">Hozir, 6 oy, 1 yil va 3 yil.</strong> Raqamlar konservativ prognoz asosida ishlab chiqilgan.
             </p>
-          </motion.div>
+          </div>
 
           {/* VISUAL TIMELINE BAR (SLIDE 06 ASOSIDA) */}
           <div className="max-w-5xl mx-auto mb-10 p-6 sm:p-8 rounded-3xl bg-slate-900/90 border border-white/10 text-white shadow-editorial relative overflow-hidden backdrop-blur-2xl">
@@ -1188,7 +1139,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
           {/* DETAILED STAGE EXPLORATION CARD */}
           <div className="p-8 sm:p-10 rounded-3xl bg-slate-900/80 border border-white/10 max-w-5xl mx-auto shadow-editorial backdrop-blur-2xl mb-12">
             {activeRoadmapStage === 'now' && (
-              <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="space-y-6">
+              <div className="space-y-6">
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-white/10 pb-4">
                   <div>
                     <h3 className="text-xl font-black text-white">
@@ -1240,11 +1191,11 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                     </p>
                   </div>
                 </div>
-              </motion.div>
+              </div>
             )}
 
             {activeRoadmapStage === '6months' && (
-              <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="space-y-6">
+              <div className="space-y-6">
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-white/10 pb-4">
                   <div>
                     <h3 className="text-xl font-black text-white">
@@ -1293,11 +1244,11 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                     <div className="text-xs text-slate-400">Phase 2 Roadmap</div>
                   </div>
                 </div>
-              </motion.div>
+              </div>
             )}
 
             {activeRoadmapStage === '1year' && (
-              <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="space-y-6">
+              <div className="space-y-6">
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-white/10 pb-4">
                   <div>
                     <h3 className="text-xl font-black text-white">
@@ -1340,11 +1291,11 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                     <div className="text-xs text-slate-400 mt-0.5">O‘zini-o‘zi to‘liq qoplash</div>
                   </div>
                 </div>
-              </motion.div>
+              </div>
             )}
 
             {activeRoadmapStage === '3years' && (
-              <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="space-y-6">
+              <div className="space-y-6">
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-white/10 pb-4">
                   <div>
                     <h3 className="text-xl font-black text-white">
@@ -1401,27 +1352,21 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                     </p>
                   </div>
                 </div>
-              </motion.div>
+              </div>
             )}
           </div>
         </section>
 
         {/* 8. SECTION 5: MONETIZATSIYA VA UNIT ECONOMICS (SLIDE 03 ASOSIDA) */}
         <section id="monetization-section" className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10 relative">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: '-60px' }}
-            transition={{ duration: 0.6 }}
-            className="text-center max-w-3xl mx-auto mb-16"
-          >
+          <div className="text-center max-w-3xl mx-auto mb-16">
             <h2 className="text-3xl sm:text-5xl font-black text-white mt-3 tracking-tight min-w-0 break-words">
               Monetizatsiya va Unit Economics
             </h2>
             <p className="text-slate-300 text-sm sm:text-base mt-3">
               Freemiumdan Premium obunaga. To‘lovchi: o‘quvchi va oilalar ({ROADMAP_STATUS_LABELS.b2c}) hamda maktablar ({ROADMAP_STATUS_LABELS.b2b}).
             </p>
-          </motion.div>
+          </div>
 
           {/* Keynote-Grade Pricing Box */}
           <div className="max-w-5xl mx-auto p-8 sm:p-12 rounded-3xl bg-slate-900/95 border-2 border-mint/40 text-white shadow-editorial relative overflow-hidden backdrop-blur-2xl">
@@ -1443,10 +1388,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
 
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               {/* Left Keynote Price Card */}
-              <motion.div
-                whileHover={{ scale: 1.02 }}
-                className="lg:col-span-5 p-8 rounded-3xl bg-black/80 border-2 border-mint/70 shadow-editorial text-center space-y-3 relative group"
-              >
+              <div className="lg:col-span-5 p-8 rounded-3xl bg-black/80 border-2 border-mint/70 shadow-editorial text-center space-y-3 relative group transition-transform duration-200 hover:scale-[1.01]">
                 <div className="text-xs font-black text-emerald-300">
                   Premium obuna
                 </div>
@@ -1464,7 +1406,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                     Foydalanuvchilar uchun 10x arzonroq
                   </span>
                 </div>
-              </motion.div>
+              </div>
 
               {/* Right Value Propositions */}
               <div className="lg:col-span-7 space-y-4">
@@ -1510,20 +1452,14 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
 
         {/* 9. SECTION 6: TEXNOLOGIK ARXITEKTURA & INTERAKTIV KOD KONSOLE */}
         <section id="tech-architecture" className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10 relative">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: '-60px' }}
-            transition={{ duration: 0.6 }}
-            className="text-center max-w-3xl mx-auto mb-16"
-          >
+          <div className="text-center max-w-3xl mx-auto mb-16">
             <h2 className="text-3xl sm:text-5xl font-black text-white mt-3 tracking-tight min-w-0 break-words">
               Arxitektura va Jonli API Konsoli
             </h2>
             <p className="text-slate-300 text-sm sm:text-base mt-3">
               Hakamlar va texnik ekspertlar uchun tizimning server arxitekturasi va real Edge kod namunalari.
             </p>
-          </motion.div>
+          </div>
 
           <div className="max-w-4xl mx-auto rounded-3xl bg-slate-950 border border-white/10 overflow-hidden shadow-editorial backdrop-blur-2xl">
             {/* Terminal Header */}
@@ -1674,20 +1610,14 @@ SELECT public.submit_answer_attempt(
 
         {/* 10. SECTION 7: INTERAKTIV YO‘LCHI AI CHATBOT */}
         <section id="ai-chatbot" className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10 relative">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: '-60px' }}
-            transition={{ duration: 0.6 }}
-            className="text-center max-w-3xl mx-auto mb-16"
-          >
+          <div className="text-center max-w-3xl mx-auto mb-16">
             <h2 className="text-3xl sm:text-5xl font-black text-white mt-3 tracking-tight min-w-0 break-words">
               Yo‘lchi AI Bilan Jonli Muloqot
             </h2>
             <p className="text-slate-300 text-sm sm:text-base mt-3">
               Yo‘lchi AI bilan hoziroq real backend orqali sinab ko‘ring yoki quyidagi namunaviy savollarni bosing.
             </p>
-          </motion.div>
+          </div>
 
           <div className="max-w-3xl mx-auto rounded-3xl bg-slate-900/90 border border-white/15 overflow-hidden shadow-editorial backdrop-blur-2xl">
             {/* Chat Header */}
@@ -1860,10 +1790,7 @@ SELECT public.submit_answer_attempt(
 
         {/* 11. SECTION 8: /DEMO VIDEO CALLOUT & CTA */}
         <section id="demo-cta" className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10 relative">
-          <motion.div
-            whileHover={{ scale: 1.01 }}
-            className="p-8 sm:p-14 rounded-3xl bg-pitch-surface border-2 border-pitch-cyan/40 shadow-paper text-center max-w-4xl mx-auto space-y-6 text-white backdrop-blur-2xl relative overflow-hidden"
-          >
+          <div className="p-8 sm:p-14 rounded-3xl bg-pitch-surface border-2 border-pitch-cyan/40 shadow-paper text-center max-w-4xl mx-auto space-y-6 text-white backdrop-blur-2xl relative overflow-hidden transition-transform duration-200 hover:scale-[1.01]">
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 text-pitch-cyan text-xs font-black backdrop-blur-md border border-white/15">
               <Play className="w-3.5 h-3.5 fill-current" aria-hidden="true" />
               6-talab: /demo sahifasi tayyor
@@ -1902,7 +1829,7 @@ SELECT public.submit_answer_attempt(
                 <span className="text-white font-bold">Jonli Prototip</span>
               </button>
             </div>
-          </motion.div>
+          </div>
         </section>
 
         {/* 12. FOOTER & FINAL CALL TO ACTION */}

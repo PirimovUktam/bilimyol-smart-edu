@@ -2748,7 +2748,11 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
       const flutterSha256 = createHash('sha256').update(flutterBytes).digest('hex');
       expect(flutterSha256, `SHA-256 mismatch for ${source}`).toBe(webSha256);
 
-      if (source.endsWith('.wav')) {
+      if (source.endsWith('.m4a')) {
+        expect(webBytes.length).toBeGreaterThan(256);
+        expect(webBytes.subarray(4, 8).toString('ascii')).toBe('ftyp');
+        verifiedWavs += 1;
+      } else if (source.endsWith('.wav')) {
         expect(webBytes.length).toBeGreaterThan(44);
         expect(webBytes.subarray(0, 4).toString('ascii')).toBe('RIFF');
         expect(webBytes.subarray(8, 12).toString('ascii')).toBe('WAVE');

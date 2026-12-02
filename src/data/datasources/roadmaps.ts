@@ -1,5 +1,5 @@
 import { LearningPathNode } from '@/domain/entities/LearningPathNode';
-import { ENGLISH_ALL_ROADMAP_NODES } from './english';
+import { ENGLISH_ALL_ROADMAP_NODES } from './english/roadmapNodes';
 
 export const SEED_ROADMAP_NODES: Record<string, LearningPathNode[]> = {
   course_math_01: [

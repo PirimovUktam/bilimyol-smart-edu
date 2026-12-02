@@ -440,7 +440,7 @@ export function registerTests() {
             const audioSrc = (await main.locator('audio').first().getAttribute('src')) ?? '';
             assert.match(
               audioSrc,
-              /^\/lesson-media\/english\/placement\/q_eng_place_listening_.*\.wav$/i,
+              /^\/lesson-media\/english\/placement\/q_eng_place_listening_.*\.m4a$/i,
               `T2-F2-05 (M5): Expected real placement WAV src, got "${audioSrc}"`,
             );
             const details = main.locator('details');

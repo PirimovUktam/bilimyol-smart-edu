@@ -1,8 +1,85 @@
 import { ILessonRepository } from '@/domain/repositories/ILessonRepository';
 import { Lesson } from '@/domain/entities/Lesson';
 import { LearningPathNode } from '@/domain/entities/LearningPathNode';
-import { SEED_LESSONS } from '../datasources/lessons';
 import { SEED_ROADMAP_NODES } from '../datasources/roadmaps';
+
+type LessonMap = Record<string, Lesson>;
+
+const cachedSeedLessons: Map<string, Lesson> = new Map();
+let stemLoaded = false;
+let engA1Loaded = false;
+let engA2Loaded = false;
+let engB1Loaded = false;
+
+async function ensureStemLoaded(): Promise<void> {
+  if (stemLoaded) return;
+  const { STEM_LESSONS } = await import('../datasources/stemLessons');
+  for (const [id, lesson] of Object.entries(STEM_LESSONS)) {
+    cachedSeedLessons.set(id, lesson);
+  }
+  stemLoaded = true;
+}
+
+async function ensureEngLevelLoaded(level: 'a1' | 'a2' | 'b1'): Promise<void> {
+  if (level === 'a1' && engA1Loaded) return;
+  if (level === 'a2' && engA2Loaded) return;
+  if (level === 'b1' && engB1Loaded) return;
+
+  const [{ permuteLesson }, rawMap] = await Promise.all([
+    import('../datasources/stemLessons'),
+    level === 'a1'
+      ? import('../datasources/english/a1').then((m) => m.ENGLISH_A1_LESSONS as LessonMap)
+      : level === 'a2'
+      ? import('../datasources/english/a2').then((m) => m.ENGLISH_A2_LESSONS as LessonMap)
+      : import('../datasources/english/b1').then((m) => m.ENGLISH_B1_LESSONS as LessonMap),
+  ]);
+  for (const [id, lesson] of Object.entries(rawMap)) {
+    cachedSeedLessons.set(id, permuteLesson(lesson));
+  }
+  if (level === 'a1') engA1Loaded = true;
+  if (level === 'a2') engA2Loaded = true;
+  if (level === 'b1') engB1Loaded = true;
+}
+
+async function ensureLessonShardLoaded(lessonId: string): Promise<void> {
+  if (cachedSeedLessons.has(lessonId)) return;
+  if (lessonId.startsWith('lesson_eng_a2_')) {
+    await ensureEngLevelLoaded('a2');
+  } else if (lessonId.startsWith('lesson_eng_b1_')) {
+    await ensureEngLevelLoaded('b1');
+  } else if (lessonId.startsWith('lesson_eng_')) {
+    await ensureEngLevelLoaded('a1');
+    if (!cachedSeedLessons.has(lessonId)) {
+      await ensureStemLoaded();
+    }
+  } else {
+    await ensureStemLoaded();
+    if (!cachedSeedLessons.has(lessonId)) {
+      await Promise.all([
+        ensureEngLevelLoaded('a1'),
+        ensureEngLevelLoaded('a2'),
+        ensureEngLevelLoaded('b1'),
+      ]);
+    }
+  }
+}
+
+async function ensureCourseLessonsLoaded(courseId: string): Promise<void> {
+  if (courseId === 'course_eng_01') {
+    await Promise.all([
+      ensureEngLevelLoaded('a1'),
+      ensureEngLevelLoaded('a2'),
+      ensureEngLevelLoaded('b1'),
+      ensureStemLoaded(),
+    ]);
+  } else {
+    await ensureStemLoaded();
+  }
+}
+
+if (import.meta.env.MODE === 'test') {
+  await ensureCourseLessonsLoaded('course_eng_01');
+}
 
 export class InMemoryLessonRepository implements ILessonRepository {
   private runtimeLessons: Map<string, Lesson> = new Map();
@@ -11,12 +88,17 @@ export class InMemoryLessonRepository implements ILessonRepository {
     if (this.runtimeLessons.has(lessonId)) {
       return { ...this.runtimeLessons.get(lessonId)! };
     }
-    const lesson = SEED_LESSONS[lessonId];
+    const lesson = cachedSeedLessons.get(lessonId);
     return lesson ? { ...lesson } : null;
   }
 
   async getLessonById(lessonId: string): Promise<Lesson | null> {
-    return this.getLessonByIdSync(lessonId);
+    if (this.runtimeLessons.has(lessonId)) {
+      return { ...this.runtimeLessons.get(lessonId)! };
+    }
+    await ensureLessonShardLoaded(lessonId);
+    const lesson = cachedSeedLessons.get(lessonId);
+    return lesson ? { ...lesson } : null;
   }
 
   async getLessonByCourseAndSkill(courseId: string, skillId: string): Promise<Lesson | null> {
@@ -25,10 +107,13 @@ export class InMemoryLessonRepository implements ILessonRepository {
         return { ...l };
       }
     }
-    const lesson = Object.values(SEED_LESSONS).find(
-      (l) => l.courseId === courseId && l.skillId === skillId
-    );
-    return lesson ? { ...lesson } : null;
+    await ensureCourseLessonsLoaded(courseId);
+    for (const l of cachedSeedLessons.values()) {
+      if (l.courseId === courseId && l.skillId === skillId) {
+        return { ...l };
+      }
+    }
+    return null;
   }
 
   async getBaseRoadmapNodes(courseId: string): Promise<LearningPathNode[]> {
@@ -46,4 +131,3 @@ export class InMemoryLessonRepository implements ILessonRepository {
 }
 
 export const inMemoryLessonRepository = new InMemoryLessonRepository();
-

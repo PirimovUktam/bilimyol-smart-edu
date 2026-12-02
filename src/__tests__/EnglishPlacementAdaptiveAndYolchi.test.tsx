@@ -281,7 +281,7 @@ describe('M5.1 English Placement, Adaptive/SRS, Deferred B2-C2 & Yolchi AI', () 
       </AuthProvider>,
     );
     expect(htmlUz).toContain('<audio');
-    expect(htmlUz).toContain('src="/lesson-media/english/placement/q_eng_place_listening_a1.wav"');
+    expect(htmlUz).toContain('src="/lesson-media/english/placement/q_eng_place_listening_a1.m4a"');
     expect(htmlUz).toContain('Matnli bayon');
     expect(htmlUz).not.toContain('<details open');
 

@@ -1,7 +1,15 @@
 import { useTranslation } from '@/core/locales/useTranslation';
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
-import confetti from 'canvas-confetti';
+import { shallow } from 'zustand/vanilla/shallow';
+
+function useShallow<S, U>(selector: (state: S) => U): (state: S) => U {
+  const prev = useRef<U>(undefined as unknown as U);
+  return (state) => {
+    const next = selector(state);
+    return shallow(prev.current, next) ? prev.current : (prev.current = next);
+  };
+}
 import { CheckCircle2, XCircle, Award, ArrowRight, Zap, X } from 'lucide-react';
 import {
   Question,
@@ -41,8 +49,15 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
   onClose,
 }) => {
   const { language, t } = useTranslation();
-  const { profile: account } = useLearnerStore();
-  const { completeReinforcement, isUpdating, roadmap, error: submissionError } = useRoadmapStore();
+  const account = useLearnerStore((state) => state.profile);
+  const { completeReinforcement, isUpdating, roadmap, error: submissionError } = useRoadmapStore(
+    useShallow((state) => ({
+      completeReinforcement: state.completeReinforcement,
+      isUpdating: state.isUpdating,
+      roadmap: state.roadmap,
+      error: state.error,
+    })),
+  );
 
   const [selectedIdx, setSelectedIdx] = useState<number | null>(null);
   const [textInput, setTextInput] = useState('');
@@ -180,12 +195,16 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
       setTimeout(() => sounds.playUnlock(), 300);
 
       // Trigger Confetti
-      confetti({
-        particleCount: 80,
-        spread: 70,
-        origin: { y: 0.6 },
-        disableForReducedMotion: true,
-      });
+      void import('canvas-confetti')
+        .then((mod) =>
+          mod.default({
+            particleCount: 80,
+            spread: 70,
+            origin: { y: 0.6 },
+            disableForReducedMotion: true,
+          }),
+        )
+        .catch(() => {});
 
       setScoreTransition({
         oldScore: result.oldScore,

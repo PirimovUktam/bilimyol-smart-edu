@@ -136,9 +136,9 @@ export const AILessonGeneratingCard: React.FC<AILessonGeneratingCardProps> = ({
                 </div>
                 <div className="h-2.5 w-full bg-sand rounded-full overflow-hidden relative">
                   <motion.div
-                    className="absolute top-0 bottom-0 w-1/3 bg-gradient-to-r from-blue-600 via-brand to-path rounded-full"
+                    className="absolute top-0 bottom-0 left-0 w-1/3 will-change-transform bg-gradient-to-r from-blue-600 via-brand to-path rounded-full"
                     animate={{
-                      left: ['-35%', '100%'],
+                      x: ['-105%', '305%'],
                     }}
                     transition={{
                       repeat: Infinity,

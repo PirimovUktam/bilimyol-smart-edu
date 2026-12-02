@@ -65,3 +65,24 @@ export function isRootWelcomeEntry(
   if (hash && hash !== 'welcome' && !hash.includes('=')) return false;
   return true;
 }
+
+import type { ComponentType } from 'react';
+import type { ProductTourViewProps } from '@/features/tour/ProductTourView';
+
+let preloadedProductTourView: ComponentType<ProductTourViewProps> | null = null;
+
+export function getPreloadedProductTourView(): ComponentType<ProductTourViewProps> | null {
+  return preloadedProductTourView;
+}
+
+export async function preloadProductTourIfInitialEntry(): Promise<void> {
+  if (typeof window === 'undefined') return;
+  const pathname = window.location.pathname.toLowerCase();
+  const params = new URLSearchParams(window.location.search);
+  const viewParam = params.get('view')?.toLowerCase();
+  const isExplicitTour = pathname === '/tour' || viewParam === 'tour';
+  const isFirstVisitRoot = !hasCompletedProductTour() && isRootWelcomeEntry(window.location);
+  if (!isExplicitTour && !isFirstVisitRoot) return;
+  const mod = await import('@/features/tour/ProductTourView');
+  preloadedProductTourView = mod.ProductTourView;
+}

@@ -1,4 +1,4 @@
-import { supabase } from '../config/supabase';
+import * as supabaseModule from '../config/supabase';
 
 interface TrackingSession {
   sessionId: string;
@@ -110,10 +110,11 @@ class ActiveLearningTracker {
 
   private async dispatchHeartbeat(tracking: TrackingSession, flush: boolean): Promise<void> {
     try {
-      const { data: { session } } = await supabase.auth.getSession();
+      const client = supabaseModule.supabase ?? (await supabaseModule.ensureSupabaseClient());
+      const { data: { session } } = await client.auth.getSession();
       if (!session) return;
       if (!flush && this.tracking && this.tracking.sessionId !== tracking.sessionId) return;
-      await supabase.rpc('record_session_heartbeat', {
+      await client.rpc('record_session_heartbeat', {
         p_session_id: tracking.sessionId,
         p_course_id: tracking.courseId,
         p_lesson_id: tracking.lessonId,

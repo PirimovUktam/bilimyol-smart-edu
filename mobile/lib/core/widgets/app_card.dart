@@ -91,11 +91,7 @@ class AppCard extends StatelessWidget {
       );
     }
 
-    return AnimatedContainer(
-      duration: disableAnimations
-          ? Duration.zero
-          : const Duration(milliseconds: 220),
-      curve: Curves.easeOutCubic,
+    return Container(
       padding: padding,
       decoration: BoxDecoration(
         color: fillColor,

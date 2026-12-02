@@ -40,7 +40,7 @@ describe('Subject-Lesson Alignment & AI Loading Regression Suite', () => {
     expect(audioStep).toBeDefined();
     expect(audioStep?.title).toContain('Audio');
     expect(audioStep?.media?.language).toBe('en');
-    expect(audioStep?.media?.source).toBe('/lesson-media/english/a1-listening-lecture-time.wav');
+    expect(audioStep?.media?.source).toBe('/lesson-media/english/a1-listening-lecture-time.m4a');
     expect(audioStep?.media?.transcript).toContain('in the afternoon');
   });
 

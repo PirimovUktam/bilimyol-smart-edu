@@ -1,7 +1,9 @@
 import type { ComponentType } from 'react';
-import { MotionConfig } from 'framer-motion';
 
-export function withMotionPreferences<Props extends object>(View: ComponentType<Props>) {
+export async function withMotionPreferences<Props extends object>(
+  View: ComponentType<Props>,
+): Promise<ComponentType<Props>> {
+  const { MotionConfig } = await import('framer-motion');
   return function AnimatedRoute(props: Props) {
     return (
       <MotionConfig reducedMotion="user">

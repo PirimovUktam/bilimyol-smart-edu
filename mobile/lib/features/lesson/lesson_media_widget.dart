@@ -10,6 +10,7 @@ import '../../core/navigation/app_route_observer.dart';
 import '../../core/theme/app_typography.dart';
 import '../../core/widgets/app_badge.dart';
 import '../../core/widgets/app_card.dart';
+import '../../core/widgets/capped_asset_image.dart';
 import '../../core/widgets/edtech_reveal.dart';
 import '../../domain/entities/lesson_media.dart';
 
@@ -136,6 +137,18 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget>
     }
   }
 
+  bool _shouldRebuildCardForAudioState(
+    LessonAudioState prev,
+    LessonAudioState next,
+  ) {
+    return prev.status != next.status ||
+        prev.duration != next.duration ||
+        prev.speed != next.speed ||
+        prev.assetPath != next.assetPath ||
+        prev.errorCode != next.errorCode ||
+        prev.errorMessage != next.errorMessage;
+  }
+
   void _initAudioIfNeeded() {
     if (widget.media.kind != LessonMediaKind.audio) return;
     final controller = ref.read(lessonAudioControllerFactoryProvider)();
@@ -143,14 +156,16 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget>
     _audioState = controller.state;
     _subscription = controller.stateStream.listen((nextState) {
       if (!mounted) return;
-      setState(() {
-        _audioState = nextState;
-      });
+      final prev = _audioState;
+      _audioState = nextState;
+      if (_shouldRebuildCardForAudioState(prev, nextState)) {
+        setState(() {});
+      }
     });
     _loadCurrentMedia();
   }
 
-  Future<void> _loadCurrentMedia() async {
+  Future<void> _loadCurrentMedia({bool eagerDecode = false}) async {
     if (widget.media.kind != LessonMediaKind.audio || !widget.media.isApproved) {
       return;
     }
@@ -173,7 +188,14 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget>
     final fallbackDuration = widget.media.durationSeconds != null
         ? Duration(milliseconds: (widget.media.durationSeconds! * 1000).round())
         : null;
-    await controller.loadAsset(assetPath, fallbackDuration: fallbackDuration);
+    if (eagerDecode) {
+      await controller.loadAsset(assetPath, fallbackDuration: fallbackDuration);
+    } else {
+      await controller.prepareAsset(
+        assetPath,
+        fallbackDuration: fallbackDuration,
+      );
+    }
   }
 
   @override
@@ -212,6 +234,8 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget>
     if (_audioState.isPlaying) {
       await controller.pause();
     } else if (_canStartPlaybackNow()) {
+      await LessonAudioFocusCoordinator.instance.claimFocus(controller);
+      if (!mounted || !_canStartPlaybackNow()) return;
       await controller.play();
     }
   }
@@ -219,6 +243,8 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget>
   Future<void> _replay() async {
     final controller = _controller;
     if (controller == null || !_canStartPlaybackNow()) return;
+    await LessonAudioFocusCoordinator.instance.claimFocus(controller);
+    if (!mounted || !_canStartPlaybackNow()) return;
     await controller.replay();
   }
 
@@ -256,9 +282,9 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget>
         ? _audioState.duration!
         : fallbackDuration;
     final totalMs = totalDuration.inMilliseconds;
-    final posMs = totalMs > 0
-        ? _audioState.position.inMilliseconds.clamp(0, totalMs)
-        : 0;
+    final positionListenable =
+        _controller?.positionListenable ??
+        ValueNotifier<Duration>(_audioState.position);
 
     return EdTechReveal(
       index: 1,
@@ -329,42 +355,60 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget>
                 borderRadius: BorderRadius.circular(14),
                 child: AspectRatio(
                   aspectRatio: 4 / 3,
-                  child: Image.asset(
-                    imagePath,
-                    width: double.infinity,
-                    fit: BoxFit.cover,
-                    semanticLabel: imageAlt,
-                    errorBuilder: (context, _, _) {
-                      return Container(
-                        width: double.infinity,
-                        padding: const EdgeInsets.all(16),
-                        decoration: BoxDecoration(
-                          color: AppColors.subtleSurface(context),
-                          borderRadius: BorderRadius.circular(14),
-                          border: Border.all(
-                            color: AppColors.borderColor(context),
-                          ),
+                  child: LayoutBuilder(
+                    builder: (context, imgConstraints) {
+                      final dpr = MediaQuery.devicePixelRatioOf(
+                        context,
+                      ).clamp(1.0, 3.0);
+                      final logicalWidth =
+                          imgConstraints.maxWidth.isFinite &&
+                              imgConstraints.maxWidth > 0
+                          ? imgConstraints.maxWidth
+                          : 360.0;
+                      final targetCacheWidth = (logicalWidth * dpr)
+                          .round()
+                          .clamp(240, 1080);
+                      return Image(
+                        image: CappedAssetImage(
+                          imagePath,
+                          maxDecodeWidth: targetCacheWidth,
                         ),
-                        child: Column(
-                          mainAxisAlignment: MainAxisAlignment.center,
-                          children: [
-                            Icon(
-                              Icons.image_not_supported_outlined,
-                              size: 32,
-                              color: AppColors.textMutedColor(context),
-                            ),
-                            const SizedBox(height: 8),
-                            Text(
-                              imageAlt,
-                              textAlign: TextAlign.center,
-                              style: AppTypography.ui(
-                                fontSize: 12.5,
-                                fontWeight: FontWeight.w600,
-                                color: AppColors.textMutedColor(context),
+                        width: double.infinity,
+                        fit: BoxFit.cover,
+                        semanticLabel: imageAlt,
+                        errorBuilder: (context, _, _) {
+                          return Container(
+                            width: double.infinity,
+                            padding: const EdgeInsets.all(16),
+                            decoration: BoxDecoration(
+                              color: AppColors.subtleSurface(context),
+                              borderRadius: BorderRadius.circular(14),
+                              border: Border.all(
+                                color: AppColors.borderColor(context),
                               ),
                             ),
-                          ],
-                        ),
+                            child: Column(
+                              mainAxisAlignment: MainAxisAlignment.center,
+                              children: [
+                                Icon(
+                                  Icons.image_not_supported_outlined,
+                                  size: 32,
+                                  color: AppColors.textMutedColor(context),
+                                ),
+                                const SizedBox(height: 8),
+                                Text(
+                                  imageAlt,
+                                  textAlign: TextAlign.center,
+                                  style: AppTypography.ui(
+                                    fontSize: 12.5,
+                                    fontWeight: FontWeight.w600,
+                                    color: AppColors.textMutedColor(context),
+                                  ),
+                                ),
+                              ],
+                            ),
+                          );
+                        },
                       );
                     },
                   ),
@@ -428,44 +472,71 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget>
                         color: AppColors.primaryAccentOnSurface(context),
                       ),
                     );
-                    final sliderControl = SliderTheme(
-                      data: SliderTheme.of(context).copyWith(
-                        trackHeight: 4,
-                        thumbShape: const RoundSliderThumbShape(
-                          enabledThumbRadius: 7,
-                        ),
-                        overlayShape: const RoundSliderOverlayShape(
-                          overlayRadius: 16,
-                        ),
-                      ),
-                      child: Slider(
-                        value: posMs.toDouble(),
-                        min: 0,
-                        max: (totalMs > 0 ? totalMs : 1).toDouble(),
-                        activeColor: AppColors.primaryAccentOnSurface(context),
-                        inactiveColor: AppColors.borderColor(context),
-                        semanticFormatterCallback: (ms) => _formatDuration(
-                          Duration(milliseconds: ms.round()),
-                        ),
-                        onChanged: totalMs > 0
-                            ? (value) => _controller?.seek(
-                                Duration(milliseconds: value.round()),
-                              )
-                            : null,
-                      ),
-                    );
-                    final timestampLabel = Text(
-                      '${_formatDuration(_audioState.position)} / ${_formatDuration(totalDuration)}',
-                      maxLines: isLargeText ? null : 1,
-                      overflow: isLargeText
-                          ? TextOverflow.visible
-                          : TextOverflow.ellipsis,
-                      style: AppTypography.ui(
-                        fontSize: 11.5,
-                        fontWeight: FontWeight.w700,
-                        color: AppColors.textMutedColor(context),
-                      ),
-                    );
+                    final positionProgressColumn =
+                        ValueListenableBuilder<Duration>(
+                          valueListenable: positionListenable,
+                          builder: (context, livePosition, _) {
+                            final posMs = totalMs > 0
+                                ? livePosition.inMilliseconds.clamp(0, totalMs)
+                                : 0;
+                            final sliderControl = SliderTheme(
+                              data: SliderTheme.of(context).copyWith(
+                                trackHeight: 4,
+                                thumbShape: const RoundSliderThumbShape(
+                                  enabledThumbRadius: 7,
+                                ),
+                                overlayShape: const RoundSliderOverlayShape(
+                                  overlayRadius: 16,
+                                ),
+                              ),
+                              child: Slider(
+                                value: posMs.toDouble(),
+                                min: 0,
+                                max: (totalMs > 0 ? totalMs : 1).toDouble(),
+                                activeColor: AppColors.primaryAccentOnSurface(
+                                  context,
+                                ),
+                                inactiveColor: AppColors.borderColor(context),
+                                semanticFormatterCallback: (ms) =>
+                                    _formatDuration(
+                                      Duration(milliseconds: ms.round()),
+                                    ),
+                                onChanged: totalMs > 0
+                                    ? (value) => _controller?.seek(
+                                        Duration(milliseconds: value.round()),
+                                      )
+                                    : null,
+                              ),
+                            );
+                            final timestampLabel = Text(
+                              '${_formatDuration(livePosition)} / ${_formatDuration(totalDuration)}',
+                              maxLines: isLargeText ? null : 1,
+                              overflow: isLargeText
+                                  ? TextOverflow.visible
+                                  : TextOverflow.ellipsis,
+                              style: AppTypography.ui(
+                                fontSize: 11.5,
+                                fontWeight: FontWeight.w700,
+                                color: AppColors.textMutedColor(context),
+                              ),
+                            );
+                            return Column(
+                              crossAxisAlignment: CrossAxisAlignment.stretch,
+                              children: [
+                                sliderControl,
+                                Padding(
+                                  padding: const EdgeInsets.symmetric(
+                                    horizontal: 8,
+                                  ),
+                                  child: Align(
+                                    alignment: Alignment.centerLeft,
+                                    child: timestampLabel,
+                                  ),
+                                ),
+                              ],
+                            );
+                          },
+                        );
                     final speedButton = Semantics(
                       button: true,
                       label: isRu ? 'Скорость воспроизведения' : 'Tezlik',
@@ -522,7 +593,7 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget>
                       style: TextButton.styleFrom(
                         minimumSize: const Size(48, 48),
                       ),
-                      onPressed: _loadCurrentMedia,
+                      onPressed: () => _loadCurrentMedia(eagerDecode: true),
                       child: Text(
                         isRu ? 'Повторить' : 'Qayta urinish',
                         style: AppTypography.ui(
@@ -548,14 +619,7 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget>
                             ],
                           ),
                           const SizedBox(height: 6),
-                          sliderControl,
-                          Padding(
-                            padding: const EdgeInsets.symmetric(horizontal: 8),
-                            child: Align(
-                              alignment: Alignment.centerLeft,
-                              child: timestampLabel,
-                            ),
-                          ),
+                          positionProgressColumn,
                         ] else
                           Row(
                             children: [
@@ -563,23 +627,7 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget>
                               const SizedBox(width: 8),
                               replayButton,
                               const SizedBox(width: 8),
-                              Expanded(
-                                child: Column(
-                                  crossAxisAlignment: CrossAxisAlignment.stretch,
-                                  children: [
-                                    sliderControl,
-                                    Padding(
-                                      padding: const EdgeInsets.symmetric(
-                                        horizontal: 8,
-                                      ),
-                                      child: Align(
-                                        alignment: Alignment.centerLeft,
-                                        child: timestampLabel,
-                                      ),
-                                    ),
-                                  ],
-                                ),
-                              ),
+                              Expanded(child: positionProgressColumn),
                               const SizedBox(width: 8),
                               speedButton,
                             ],

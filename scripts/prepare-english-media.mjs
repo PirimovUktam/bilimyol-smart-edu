@@ -325,12 +325,43 @@ try {
       const webOut = path.join(webDir, item.filename);
       const flutterOut = path.join(flutterDir, item.filename);
 
-      fs.writeFileSync(webOut, outWave);
-      fs.writeFileSync(flutterOut, outWave);
+      if (item.filename.toLowerCase().endsWith('.m4a')) {
+        const tmpWav = path.join(tmpDir, `${item.id}__combined.wav`);
+        fs.writeFileSync(tmpWav, outWave);
+        execFileSync(
+          'ffmpeg',
+          [
+            '-y',
+            '-loglevel',
+            'error',
+            '-i',
+            tmpWav,
+            '-map_metadata',
+            '-1',
+            '-c:a',
+            'aac',
+            '-b:a',
+            '64k',
+            '-ar',
+            String(manifest.sampleRate),
+            '-ac',
+            String(manifest.channels),
+            '-movflags',
+            '+faststart',
+            webOut,
+          ],
+          { stdio: 'inherit' },
+        );
+        fs.copyFileSync(webOut, flutterOut);
+      } else {
+        fs.writeFileSync(webOut, outWave);
+        fs.writeFileSync(flutterOut, outWave);
+      }
 
+      const writtenSize = fs.statSync(webOut).size;
       item.durationSeconds = Math.round((combined.length / manifest.sampleRate) * 1000) / 1000;
       console.log(
-        `[audio] ${item.filename}: ${combined.length} frames, ${item.durationSeconds.toFixed(3)}s (${outWave.length} bytes)`,
+        `[audio] ${item.filename}: ${combined.length} frames, ${item.durationSeconds.toFixed(3)}s (${writtenSize} bytes)`,
       );
     }
   } finally {

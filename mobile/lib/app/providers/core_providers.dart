@@ -194,7 +194,10 @@ final getKnowledgeMapUseCaseProvider = Provider<GetKnowledgeMapUseCase>(
 );
 
 final knowledgeMapProvider =
-    FutureProvider.family<KnowledgeMapData, String>((ref, courseId) async {
+    FutureProvider.autoDispose.family<KnowledgeMapData, String>((
+      ref,
+      courseId,
+    ) async {
       ref.watch(authSessionUserIdProvider);
       ref.watch(
         learnerStateNotifierProvider.select((s) {
@@ -242,7 +245,10 @@ final resetDemoUseCaseProvider = Provider<ResetDemoUseCase>(
 /// auth session scope updates, keeping `ProgressScreen` live inside
 /// `StatefulShellRoute.indexedStack` without relying on `initState()`.
 final dailyActivityProvider =
-    FutureProvider.family<List<DailyActivitySummary>, int>((ref, days) async {
+    FutureProvider.family<List<DailyActivitySummary>, int>((
+      ref,
+      days,
+    ) async {
       ref.watch(authSessionUserIdProvider);
       ref.watch(
         learnerStateNotifierProvider.select((s) {

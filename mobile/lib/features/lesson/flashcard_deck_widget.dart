@@ -12,6 +12,7 @@ import '../../core/theme/app_typography.dart';
 import '../../core/widgets/app_badge.dart';
 import '../../core/widgets/app_button.dart';
 import '../../core/widgets/app_card.dart';
+import '../../core/widgets/capped_asset_image.dart';
 import '../../core/widgets/edtech_reveal.dart';
 import '../../domain/entities/learner_profile.dart';
 import '../../domain/entities/lesson.dart';
@@ -344,6 +345,16 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget>
     _audioState = const LessonAudioState();
   }
 
+  bool _shouldRebuildForAudioState(
+    LessonAudioState prev,
+    LessonAudioState next,
+  ) {
+    return prev.status != next.status ||
+        prev.assetPath != next.assetPath ||
+        prev.errorCode != next.errorCode ||
+        prev.errorMessage != next.errorMessage;
+  }
+
   void _initAudioController() {
     final controller =
         widget.audioController ?? ref.read(lessonAudioControllerFactoryProvider)();
@@ -353,9 +364,11 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget>
     _audioState = controller.state;
     _audioSub = controller.stateStream.listen((next) {
       if (!mounted) return;
-      setState(() {
-        _audioState = next;
-      });
+      final prev = _audioState;
+      _audioState = next;
+      if (_shouldRebuildForAudioState(prev, next)) {
+        setState(() {});
+      }
     });
   }
 
@@ -418,6 +431,16 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget>
         return;
       }
     }
+    if (!mounted ||
+        startEpoch != _playbackGuardEpoch ||
+        !_canStartPlaybackNow() ||
+        _activeAudioController != controller ||
+        _queue.isEmpty ||
+        _queue.first.id != card.id ||
+        controller.state.hasError) {
+      return;
+    }
+    await LessonAudioFocusCoordinator.instance.claimFocus(controller);
     if (!mounted ||
         startEpoch != _playbackGuardEpoch ||
         !_canStartPlaybackNow() ||
@@ -738,36 +761,54 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget>
                 child: SizedBox(
                   height: 150,
                   width: double.infinity,
-                  child: Image.asset(
-                    resolvedImage,
-                    fit: BoxFit.cover,
-                    semanticLabel: altText,
-                    errorBuilder: (_, _, _) => Container(
-                      color: AppColors.subtleSurface(context),
-                      padding: const EdgeInsets.all(12),
-                      alignment: Alignment.center,
-                      child: Column(
-                        mainAxisSize: MainAxisSize.min,
-                        children: [
-                          Icon(
-                            Icons.image_not_supported_outlined,
-                            color: AppColors.textMutedColor(context),
+                  child: LayoutBuilder(
+                    builder: (context, imgConstraints) {
+                      final dpr = MediaQuery.devicePixelRatioOf(
+                        context,
+                      ).clamp(1.0, 3.0);
+                      final logicalWidth =
+                          imgConstraints.maxWidth.isFinite &&
+                              imgConstraints.maxWidth > 0
+                          ? imgConstraints.maxWidth
+                          : 360.0;
+                      final targetCacheWidth = (logicalWidth * dpr)
+                          .round()
+                          .clamp(240, 1080);
+                      return Image(
+                        image: CappedAssetImage(
+                          resolvedImage,
+                          maxDecodeWidth: targetCacheWidth,
+                        ),
+                        fit: BoxFit.cover,
+                        semanticLabel: altText,
+                        errorBuilder: (_, _, _) => Container(
+                          color: AppColors.subtleSurface(context),
+                          padding: const EdgeInsets.all(12),
+                          alignment: Alignment.center,
+                          child: Column(
+                            mainAxisSize: MainAxisSize.min,
+                            children: [
+                              Icon(
+                                Icons.image_not_supported_outlined,
+                                color: AppColors.textMutedColor(context),
+                              ),
+                              const SizedBox(height: 6),
+                              Text(
+                                altText,
+                                textAlign: TextAlign.center,
+                                maxLines: 3,
+                                overflow: TextOverflow.ellipsis,
+                                style: AppTypography.ui(
+                                  fontSize: 12,
+                                  fontWeight: FontWeight.w600,
+                                  color: AppColors.textMutedColor(context),
+                                ),
+                              ),
+                            ],
                           ),
-                          const SizedBox(height: 6),
-                          Text(
-                            altText,
-                            textAlign: TextAlign.center,
-                            maxLines: 3,
-                            overflow: TextOverflow.ellipsis,
-                            style: AppTypography.ui(
-                              fontSize: 12,
-                              fontWeight: FontWeight.w600,
-                              color: AppColors.textMutedColor(context),
-                            ),
-                          ),
-                        ],
-                      ),
-                    ),
+                        ),
+                      );
+                    },
                   ),
                 ),
               ),

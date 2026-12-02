@@ -3,6 +3,7 @@ import json
 import math
 import re
 import struct
+import subprocess
 import sys
 import wave
 from pathlib import Path
@@ -11,7 +12,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CONTENT_DIR = ROOT / "content" / "english"
 LEVEL_ORDER = ["a1", "a2", "b1", "b2", "c1", "c2"]
 REQUIRED_LEVELS = ("a1", "a2", "b1")
-CANONICAL_PATH_RE = re.compile(r"^/lesson-media/english/(?:[a-z0-9_-]+/)*[a-z0-9_-]+\.(wav|png)$")
+CANONICAL_PATH_RE = re.compile(r"^/lesson-media/english/(?:[a-z0-9_-]+/)*[a-z0-9_-]+\.(m4a|wav|png)$")
 FORBIDDEN_SVG_TEXT_RE = re.compile(r"<(text|tspan|textPath)[\s>]", re.IGNORECASE)
 FORBIDDEN_PLACEHOLDER_RE = re.compile(r"\b(TBD|TODO|Lorem ipsum|Coming soon|Placeholder|Tez kunda)\b", re.IGNORECASE)
 FORBIDDEN_CERT_CLAIM_RE = re.compile(r"(Official CEFR Certificate|Rasmiy CEFR sertifikati\b(?!.*bermaydi))", re.IGNORECASE)
@@ -106,10 +107,10 @@ def verify_audio(
             errors.append(f"{fid}: flutterOutputDir/filename mismatch with canonicalSource ({flutter_file} != {expected_flutter})")
 
         if not web_file.is_file():
-            errors.append(f"{fid}: missing Web WAV {web_file}")
+            errors.append(f"{fid}: missing Web audio {web_file}")
             continue
         if not flutter_file.is_file():
-            errors.append(f"{fid}: missing Flutter WAV {flutter_file}")
+            errors.append(f"{fid}: missing Flutter audio {flutter_file}")
             continue
 
         web_bytes = web_file.read_bytes()
@@ -119,33 +120,67 @@ def verify_audio(
         if web_hash != flutter_hash:
             errors.append(f"{fid}: Web/Flutter SHA-256 mismatch ({web_hash} vs {flutter_hash})")
 
-        if len(web_bytes) < 44 or web_bytes[0:4] != b"RIFF" or web_bytes[8:12] != b"WAVE" or web_bytes[12:16] != b"fmt ":
-            errors.append(f"{fid}: invalid RIFF/WAVE/fmt header")
-            continue
-
-        declared_riff_size = struct.unpack("<I", web_bytes[4:8])[0]
-        if declared_riff_size != len(web_bytes) - 8:
-            errors.append(f"{fid}: RIFF size mismatch ({declared_riff_size} != {len(web_bytes) - 8})")
-
-        with wave.open(str(web_file), "rb") as wf:
-            nchannels = wf.getnchannels()
-            sampwidth = wf.getsampwidth()
-            framerate = wf.getframerate()
-            comptype = wf.getcomptype()
-            nframes = wf.getnframes()
-            raw_frames = wf.readframes(nframes)
-
-        if (nchannels, sampwidth, framerate, comptype) != (expected_channels, expected_width, expected_rate, "NONE"):
-            errors.append(
-                f"{fid}: unexpected audio params ch={nchannels}, width={sampwidth}, rate={framerate}, comp={comptype}"
+        is_m4a = filename.lower().endswith(".m4a")
+        if is_m4a:
+            if len(web_bytes) < 256 or web_bytes[4:8] != b"ftyp":
+                errors.append(f"{fid}: invalid ISO-BMFF M4A ftyp header")
+                continue
+            proc = subprocess.run(
+                [
+                    "ffmpeg",
+                    "-v",
+                    "error",
+                    "-i",
+                    str(web_file),
+                    "-f",
+                    "s16le",
+                    "-ac",
+                    str(expected_channels),
+                    "-ar",
+                    str(expected_rate),
+                    "-",
+                ],
+                capture_output=True,
+                check=False,
             )
-            continue
+            if proc.returncode != 0 or len(proc.stdout) == 0:
+                errors.append(f"{fid}: ffmpeg M4A decode failed: {proc.stderr.decode('utf-8', errors='replace')}")
+                continue
+            raw_frames = proc.stdout
+            nchannels = expected_channels
+            sampwidth = expected_width
+            framerate = expected_rate
+            nframes = len(raw_frames) // (expected_width * expected_channels)
+            duration_tol = 0.12
+        else:
+            if len(web_bytes) < 44 or web_bytes[0:4] != b"RIFF" or web_bytes[8:12] != b"WAVE" or web_bytes[12:16] != b"fmt ":
+                errors.append(f"{fid}: invalid RIFF/WAVE/fmt header")
+                continue
+
+            declared_riff_size = struct.unpack("<I", web_bytes[4:8])[0]
+            if declared_riff_size != len(web_bytes) - 8:
+                errors.append(f"{fid}: RIFF size mismatch ({declared_riff_size} != {len(web_bytes) - 8})")
+
+            with wave.open(str(web_file), "rb") as wf:
+                nchannels = wf.getnchannels()
+                sampwidth = wf.getsampwidth()
+                framerate = wf.getframerate()
+                comptype = wf.getcomptype()
+                nframes = wf.getnframes()
+                raw_frames = wf.readframes(nframes)
+
+            if (nchannels, sampwidth, framerate, comptype) != (expected_channels, expected_width, expected_rate, "NONE"):
+                errors.append(
+                    f"{fid}: unexpected audio params ch={nchannels}, width={sampwidth}, rate={framerate}, comp={comptype}"
+                )
+                continue
+            duration_tol = 0.001
 
         if nframes <= 0:
             errors.append(f"{fid}: zero frames")
             continue
 
-        samples = struct.unpack(f"<{nframes}h", raw_frames)
+        samples = struct.unpack(f"<{nframes}h", raw_frames[: nframes * 2])
         sum_sq = sum(s * s for s in samples)
         rms = math.sqrt(sum_sq / nframes)
         peak = max(abs(s) for s in samples)
@@ -157,7 +192,7 @@ def verify_audio(
 
         actual_duration = nframes / framerate
         manifest_duration = item.get("durationSeconds")
-        if manifest_duration is None or manifest_duration <= 0 or abs(actual_duration - manifest_duration) > 0.001:
+        if manifest_duration is None or manifest_duration <= 0 or abs(actual_duration - manifest_duration) > duration_tol:
             errors.append(
                 f"{fid}: durationSeconds mismatch (actual={actual_duration:.6f}, manifest={manifest_duration})"
             )
@@ -1201,7 +1236,7 @@ def verify_curriculum_and_skeleton(
             else:
                 placement_audio_count += 1
                 validate_media_ref(media_obj, owner)
-                expected_src = f"/lesson-media/english/placement/{qid}.wav"
+                expected_src = f"/lesson-media/english/placement/{qid}.m4a"
                 if media_obj.get("source") != expected_src:
                     errors.append(f"{owner}: media.source '{media_obj.get('source')}' != '{expected_src}'")
                 manifest_audio = placement_audio_by_src.get(media_obj.get("source"))

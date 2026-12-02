@@ -420,18 +420,20 @@ class _MathFunctionGraphWidgetState extends State<MathFunctionGraphWidget> {
               width: double.infinity,
               child: ClipRRect(
                 borderRadius: BorderRadius.circular(12),
-                child: CustomPaint(
-                  painter: _GraphPainter(
-                    spec: spec,
-                    points: displayPoints,
-                    xMin: xMin,
-                    xMax: xMax,
-                    yMin: yMin,
-                    yMax: yMax,
-                    yStep: yStep,
-                    currentX: clampedX,
-                    currentY: yValue,
-                    c: c,
+                child: RepaintBoundary(
+                  child: CustomPaint(
+                    painter: _GraphPainter(
+                      spec: spec,
+                      points: displayPoints,
+                      xMin: xMin,
+                      xMax: xMax,
+                      yMin: yMin,
+                      yMax: yMax,
+                      yStep: yStep,
+                      currentX: clampedX,
+                      currentY: yValue,
+                      c: c,
+                    ),
                   ),
                 ),
               ),

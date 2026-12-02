@@ -1,4 +1,4 @@
-import { createClient, SupabaseClient } from '@supabase/supabase-js';
+import type { SupabaseClient } from '@supabase/supabase-js';
 import type { Database } from './database.types';
 import { configureLearningRuntime } from '@/domain/personalization/learningRuntime';
 
@@ -239,17 +239,33 @@ if (typeof window !== 'undefined') {
   }
 }
 
-export const supabase: SupabaseClient<Database> = createClient<Database>(supabaseUrl, supabaseAnonKey, {
-  auth: {
-    flowType: 'pkce',
-    persistSession: true,
-    autoRefreshToken: true,
-    detectSessionInUrl: true,
-  },
-  global: {
-    fetch: createTimeoutFetch(),
-  },
-});
+export let supabase: SupabaseClient<Database> = null as unknown as SupabaseClient<Database>;
+let supabaseInitPromise: Promise<SupabaseClient<Database>> | null = null;
+
+export async function ensureSupabaseClient(): Promise<SupabaseClient<Database>> {
+  if (supabase) return supabase;
+  if (!supabaseInitPromise) {
+    supabaseInitPromise = import('@supabase/supabase-js').then(({ createClient }) => {
+      supabase = createClient<Database>(supabaseUrl, supabaseAnonKey, {
+        auth: {
+          flowType: 'pkce',
+          persistSession: true,
+          autoRefreshToken: true,
+          detectSessionInUrl: true,
+        },
+        global: {
+          fetch: createTimeoutFetch(),
+        },
+      });
+      return supabase;
+    });
+  }
+  return supabaseInitPromise;
+}
+
+if (!import.meta.env.PROD && import.meta.env.VITEST) {
+  await ensureSupabaseClient();
+}
 
 configureLearningRuntime({
   isRemoteConfigured: () => isSupabaseConfigured,

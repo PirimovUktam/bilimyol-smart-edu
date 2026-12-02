@@ -236,7 +236,7 @@ try {
   assert(imgMeta.alt.trim().length > 10, 'Starter illustration must have meaningful alt text');
   assertions += 2;
 
-  await verifyAudioPlayPauseReplay(page, main, '/lesson-media/english/a1-starter-dialogue.wav', {
+  await verifyAudioPlayPauseReplay(page, main, '/lesson-media/english/a1-starter-dialogue.m4a', {
     keyboardReplay: true,
   });
 
@@ -286,7 +286,7 @@ try {
   await fcAudioBtn1.waitFor({ state: 'visible' });
   const fcAudio1Promise = page.waitForResponse(
     (res) =>
-      res.url().includes('/lesson-media/english/a1-starter-whats-your-name.wav') &&
+      res.url().includes('/lesson-media/english/a1-starter-whats-your-name.m4a') &&
       (res.status() === 200 || res.status() === 206)
   );
   await fcAudioBtn1.focus();
@@ -321,7 +321,7 @@ try {
   await main.getByRole('heading', { name: 'Nice to meet you.' }).waitFor({ state: 'visible' });
   const fcAudio2Promise = page.waitForResponse(
     (res) =>
-      res.url().includes('/lesson-media/english/a1-starter-nice-to-meet-you.wav') &&
+      res.url().includes('/lesson-media/english/a1-starter-nice-to-meet-you.m4a') &&
       (res.status() === 200 || res.status() === 206)
   );
   await click(/Talaffuzni tinglash/);
@@ -429,7 +429,7 @@ try {
   await heading('1. Tinglab tushunish strategiyasi');
   await click('Keyingi qadam');
   await heading('2. Audio Xabarni Tinglash');
-  await verifyAudioPlayPauseReplay(page, main, '/lesson-media/english/a1-listening-lecture-time.wav');
+  await verifyAudioPlayPauseReplay(page, main, '/lesson-media/english/a1-listening-lecture-time.m4a');
   await main.locator('summary', { hasText: 'Matnli bayon' }).click();
   await main.getByText(/in the afternoon/).waitFor({ state: 'visible' });
   assertions += 2;

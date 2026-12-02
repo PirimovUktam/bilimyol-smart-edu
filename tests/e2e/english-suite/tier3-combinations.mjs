@@ -31,7 +31,7 @@ export function registerTests() {
 
         await advanceLessonStep(page, /Birga misol ko‘ramiz/i);
         const main = page.getByRole('main');
-        await main.locator('audio[src="/lesson-media/english/a1-starter-dialogue.wav"]').waitFor({ state: 'visible' });
+        await main.locator('audio[src="/lesson-media/english/a1-starter-dialogue.m4a"]').waitFor({ state: 'visible' });
         await main.getByRole('button', { name: 'Qayta tinglash' }).click();
 
         const img = main.locator('img[src="/lesson-media/english/a1-starter-greeting.png"]');
@@ -157,7 +157,7 @@ export function registerTests() {
 
         await advanceLessonStep(page, /Birga misol ko‘ramiz|Разберём пример|Посмотрим пример|Пример/i);
         const main = page.getByRole('main');
-        await main.locator('audio[src="/lesson-media/english/a1-starter-dialogue.wav"]').waitFor({ state: 'visible' });
+        await main.locator('audio[src="/lesson-media/english/a1-starter-dialogue.m4a"]').waitFor({ state: 'visible' });
         await main.getByRole('button', { name: 'Повторить' }).waitFor({ state: 'visible' });
         await main.getByLabel('Скорость воспроизведения').waitFor({ state: 'visible' });
         await main.locator('summary', { hasText: 'Текстовая расшифровка' }).click();

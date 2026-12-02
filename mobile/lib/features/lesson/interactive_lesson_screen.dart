@@ -397,7 +397,51 @@ class _InteractiveLessonScreenState
   Widget build(BuildContext context) {
     final c = AppSemanticColors.of(context);
     final s = _resolveStrings(context);
-    final lessonState = ref.watch(lessonSessionNotifierProvider);
+    final lessonSlice = ref.watch(
+      lessonSessionNotifierProvider.select(
+        (st) => (
+          lesson: st.lesson,
+          isLoading: st.isLoading,
+          isCompleted: st.isCompleted,
+          currentStepIndex: st.currentStepIndex,
+          selectedOptionIndex: st.selectedOptionIndex,
+          selectedMatchPairs: st.selectedMatchPairs,
+          activeMatchLeftId: st.activeMatchLeftId,
+          selectedOrderTokens: st.selectedOrderTokens,
+          checkedRubricIds: st.checkedRubricIds,
+          answerResult: st.answerResult,
+          officialXpAwarded: st.officialXpAwarded,
+          consecutiveMistakesBySkill: st.consecutiveMistakesBySkill,
+          consecutiveMistakesByQuestion: st.consecutiveMistakesByQuestion,
+          isSubmittingAnswer: st.isSubmittingAnswer,
+          showReinforcementSheet: st.showReinforcementSheet,
+          reinforcementResult: st.reinforcementResult,
+          answerError: st.answerError,
+          lessonError: st.lessonError,
+        ),
+      ),
+    );
+    final lessonState = LessonSessionState(
+      lesson: lessonSlice.lesson,
+      isLoading: lessonSlice.isLoading,
+      isCompleted: lessonSlice.isCompleted,
+      currentStepIndex: lessonSlice.currentStepIndex,
+      selectedOptionIndex: lessonSlice.selectedOptionIndex,
+      textAnswer: '',
+      selectedMatchPairs: lessonSlice.selectedMatchPairs,
+      activeMatchLeftId: lessonSlice.activeMatchLeftId,
+      selectedOrderTokens: lessonSlice.selectedOrderTokens,
+      checkedRubricIds: lessonSlice.checkedRubricIds,
+      answerResult: lessonSlice.answerResult,
+      officialXpAwarded: lessonSlice.officialXpAwarded,
+      consecutiveMistakesBySkill: lessonSlice.consecutiveMistakesBySkill,
+      consecutiveMistakesByQuestion: lessonSlice.consecutiveMistakesByQuestion,
+      isSubmittingAnswer: lessonSlice.isSubmittingAnswer,
+      showReinforcementSheet: lessonSlice.showReinforcementSheet,
+      reinforcementResult: lessonSlice.reinforcementResult,
+      answerError: lessonSlice.answerError,
+      lessonError: lessonSlice.lessonError,
+    );
     final lesson = lessonState.lesson;
     final lang = s.isRu ? 'ru' : 'uz';
     final isRu = s.isRu;
@@ -447,11 +491,15 @@ class _InteractiveLessonScreenState
 
     // Cross-course isolation: refuse to render a lesson from a different course,
     // while giving learners a safe 1-tap course switch + reload path.
-    final courseState = ref.watch(courseStateNotifierProvider);
-    final activeCourse = courseState.activeCourse;
+    final courseSlice = ref.watch(
+      courseStateNotifierProvider.select(
+        (st) => (activeCourse: st.activeCourse, courses: st.courses),
+      ),
+    );
+    final activeCourse = courseSlice.activeCourse;
     if (activeCourse != null && lesson.courseId != activeCourse.id) {
       Course? targetCourse;
-      for (final candidate in courseState.courses) {
+      for (final candidate in courseSlice.courses) {
         if (candidate.id == lesson.courseId) {
           targetCourse = candidate;
           break;
@@ -577,15 +625,14 @@ class _InteractiveLessonScreenState
     final currentStep = lesson.steps[currentStepIndex];
     final totalSteps = lesson.steps.length;
     final progress = (currentStepIndex + 1) / totalSteps;
-    final stepKey = '${lesson.id}:${currentStep.id}';
+    final stepKey =
+        '${lesson.id}:${currentStep.id}:${currentStep.interactiveQuestion?.id ?? ''}';
     if (_lastTextStepKey != stepKey) {
       _lastTextStepKey = stepKey;
-      if (_textController.text != lessonState.textAnswer) {
-        _textController.text = lessonState.textAnswer;
+      final restoredText = ref.read(lessonSessionNotifierProvider).textAnswer;
+      if (_textController.text != restoredText) {
+        _textController.text = restoredText;
       }
-    } else if (lessonState.textAnswer.isEmpty &&
-        _textController.text.isNotEmpty) {
-      _textController.clear();
     }
 
     bool computeHasUnsavedProgress() =>
@@ -1093,18 +1140,6 @@ class _InteractiveLessonScreenState
                   child: LayoutBuilder(
                     builder: (context, constraints) {
                       final q = currentStep.interactiveQuestion;
-                      final hasQuizInput = q != null &&
-                          ((q.usesTextEvaluation || q.isSelfAssessed)
-                              ? lessonState.textAnswer.trim().isNotEmpty
-                              : q.mode == QuestionMode.wordMatch
-                              ? lessonState.selectedMatchPairs.values.any(
-                                  (v) => v.trim().isNotEmpty,
-                                )
-                              : q.mode == QuestionMode.sentenceOrder
-                              ? lessonState.selectedOrderTokens.any(
-                                  (t) => t.trim().isNotEmpty,
-                                )
-                              : lessonState.selectedOptionIndex != null);
                       final canAdvanceAfterQuiz = q != null &&
                           lessonState.answerResult != null &&
                           (lessonState.answerResult!.isCorrect ||
@@ -1114,60 +1149,86 @@ class _InteractiveLessonScreenState
                           !lesson.requiresMastery &&
                           lessonState.answerResult != null &&
                           !lessonState.answerResult!.isCorrect;
-                      final quizCtaDisabled =
-                          ((!hasQuizInput || lessonState.isSubmittingAnswer) &&
-                              !canAdvanceAfterQuiz) ||
-                          (!canAdvanceAfterQuiz && wrongRevealNonMastery);
 
                       final primaryAction = q != null
-                          ? SizedBox(
-                              width: double.infinity,
-                              child: ElevatedButton(
-                                style: ElevatedButton.styleFrom(
-                                  backgroundColor: c.ctaPrimary,
-                                  foregroundColor: Colors.white,
-                                  minimumSize: const Size(48, 48),
-                                  tapTargetSize: MaterialTapTargetSize.padded,
-                                  padding: const EdgeInsets.symmetric(
-                                    horizontal: 14,
-                                    vertical: 14,
-                                  ),
-                                  shape: RoundedRectangleBorder(
-                                    borderRadius: BorderRadius.circular(14),
-                                  ),
-                                  elevation: 2,
-                                ),
-                                onPressed: quizCtaDisabled
-                                    ? null
-                                    : canAdvanceAfterQuiz
-                                    ? () => _handleNextStep(context)
-                                    : () => _handleQuizSubmit(context, lang),
-                                child: lessonState.isSubmittingAnswer
-                                    ? const SizedBox(
-                                        width: 20,
-                                        height: 20,
-                                        child: CircularProgressIndicator(
-                                          color: Colors.white,
-                                          strokeWidth: 2,
+                          ? Consumer(
+                              builder: (context, leafRef, _) {
+                                final hasQuizInput =
+                                    (q.usesTextEvaluation || q.isSelfAssessed)
+                                    ? leafRef.watch(
+                                        lessonSessionNotifierProvider.select(
+                                          (st) =>
+                                              st.textAnswer.trim().isNotEmpty,
                                         ),
                                       )
-                                    : Text(
-                                        canAdvanceAfterQuiz
-                                            ? (currentStepIndex < totalSteps - 1
-                                                  ? s.nextStep
-                                                  : s.lessonFinish)
-                                            : s.checkAnswer,
-                                        textAlign: TextAlign.center,
-                                        style: AppTypography.ui(
-                                          fontSize: 14,
-                                          fontWeight: FontWeight.w800,
-                                          letterSpacing: 0.4,
-                                          color: quizCtaDisabled
-                                              ? c.slatefine
-                                              : Colors.white,
-                                        ),
+                                    : q.mode == QuestionMode.wordMatch
+                                    ? lessonState.selectedMatchPairs.values.any(
+                                        (v) => v.trim().isNotEmpty,
+                                      )
+                                    : q.mode == QuestionMode.sentenceOrder
+                                    ? lessonState.selectedOrderTokens.any(
+                                        (t) => t.trim().isNotEmpty,
+                                      )
+                                    : lessonState.selectedOptionIndex != null;
+                                final quizCtaDisabled =
+                                    ((!hasQuizInput ||
+                                            lessonState.isSubmittingAnswer) &&
+                                        !canAdvanceAfterQuiz) ||
+                                    (!canAdvanceAfterQuiz &&
+                                        wrongRevealNonMastery);
+                                return SizedBox(
+                                  width: double.infinity,
+                                  child: ElevatedButton(
+                                    style: ElevatedButton.styleFrom(
+                                      backgroundColor: c.ctaPrimary,
+                                      foregroundColor: Colors.white,
+                                      minimumSize: const Size(48, 48),
+                                      tapTargetSize:
+                                          MaterialTapTargetSize.padded,
+                                      padding: const EdgeInsets.symmetric(
+                                        horizontal: 14,
+                                        vertical: 14,
                                       ),
-                              ),
+                                      shape: RoundedRectangleBorder(
+                                        borderRadius: BorderRadius.circular(14),
+                                      ),
+                                      elevation: 2,
+                                    ),
+                                    onPressed: quizCtaDisabled
+                                        ? null
+                                        : canAdvanceAfterQuiz
+                                        ? () => _handleNextStep(context)
+                                        : () =>
+                                              _handleQuizSubmit(context, lang),
+                                    child: lessonState.isSubmittingAnswer
+                                        ? const SizedBox(
+                                            width: 20,
+                                            height: 20,
+                                            child: CircularProgressIndicator(
+                                              color: Colors.white,
+                                              strokeWidth: 2,
+                                            ),
+                                          )
+                                        : Text(
+                                            canAdvanceAfterQuiz
+                                                ? (currentStepIndex <
+                                                          totalSteps - 1
+                                                      ? s.nextStep
+                                                      : s.lessonFinish)
+                                                : s.checkAnswer,
+                                            textAlign: TextAlign.center,
+                                            style: AppTypography.ui(
+                                              fontSize: 14,
+                                              fontWeight: FontWeight.w800,
+                                              letterSpacing: 0.4,
+                                              color: quizCtaDisabled
+                                                  ? c.slatefine
+                                                  : Colors.white,
+                                            ),
+                                          ),
+                                  ),
+                                );
+                              },
                             )
                           : AppButton(
                               text: currentStepIndex < totalSteps - 1
@@ -1455,7 +1516,51 @@ class _InteractiveLessonScreenState
     AppSemanticColors c,
     AppStrings s,
   ) {
-    final lessonState = ref.watch(lessonSessionNotifierProvider);
+    final lessonSlice = ref.watch(
+      lessonSessionNotifierProvider.select(
+        (st) => (
+          lesson: st.lesson,
+          isLoading: st.isLoading,
+          isCompleted: st.isCompleted,
+          currentStepIndex: st.currentStepIndex,
+          selectedOptionIndex: st.selectedOptionIndex,
+          selectedMatchPairs: st.selectedMatchPairs,
+          activeMatchLeftId: st.activeMatchLeftId,
+          selectedOrderTokens: st.selectedOrderTokens,
+          checkedRubricIds: st.checkedRubricIds,
+          answerResult: st.answerResult,
+          officialXpAwarded: st.officialXpAwarded,
+          consecutiveMistakesBySkill: st.consecutiveMistakesBySkill,
+          consecutiveMistakesByQuestion: st.consecutiveMistakesByQuestion,
+          isSubmittingAnswer: st.isSubmittingAnswer,
+          showReinforcementSheet: st.showReinforcementSheet,
+          reinforcementResult: st.reinforcementResult,
+          answerError: st.answerError,
+          lessonError: st.lessonError,
+        ),
+      ),
+    );
+    final lessonState = LessonSessionState(
+      lesson: lessonSlice.lesson,
+      isLoading: lessonSlice.isLoading,
+      isCompleted: lessonSlice.isCompleted,
+      currentStepIndex: lessonSlice.currentStepIndex,
+      selectedOptionIndex: lessonSlice.selectedOptionIndex,
+      textAnswer: '',
+      selectedMatchPairs: lessonSlice.selectedMatchPairs,
+      activeMatchLeftId: lessonSlice.activeMatchLeftId,
+      selectedOrderTokens: lessonSlice.selectedOrderTokens,
+      checkedRubricIds: lessonSlice.checkedRubricIds,
+      answerResult: lessonSlice.answerResult,
+      officialXpAwarded: lessonSlice.officialXpAwarded,
+      consecutiveMistakesBySkill: lessonSlice.consecutiveMistakesBySkill,
+      consecutiveMistakesByQuestion: lessonSlice.consecutiveMistakesByQuestion,
+      isSubmittingAnswer: lessonSlice.isSubmittingAnswer,
+      showReinforcementSheet: lessonSlice.showReinforcementSheet,
+      reinforcementResult: lessonSlice.reinforcementResult,
+      answerError: lessonSlice.answerError,
+      lessonError: lessonSlice.lessonError,
+    );
     final lesson = lessonState.lesson;
     final isEnglishCourse = lesson != null
         ? lesson.courseId == 'course_eng_01'

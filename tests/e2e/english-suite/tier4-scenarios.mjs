@@ -55,7 +55,7 @@ export function registerTests() {
           true,
           'Expected Tashkent greeting illustration loaded.',
         );
-        await main.locator('audio[src="/lesson-media/english/a1-starter-dialogue.wav"]').waitFor({ state: 'visible' });
+        await main.locator('audio[src="/lesson-media/english/a1-starter-dialogue.m4a"]').waitFor({ state: 'visible' });
         await main.getByRole('button', { name: 'Qayta tinglash' }).click();
         await main.locator('summary', { hasText: 'Matnli bayon' }).click();
         await main.locator('[lang="en"]').getByText('Aziza:').waitFor({ state: 'visible' });
@@ -221,7 +221,7 @@ export function registerTests() {
         const main = page.getByRole('main');
         await openRoadmapNodeLesson(page, /^Listening$/i);
         await advanceLessonStep(page, /2\. Audio Xabarni Tinglash/i);
-        await main.locator('audio[src="/lesson-media/english/a1-listening-lecture-time.wav"]').waitFor({ state: 'visible' });
+        await main.locator('audio[src="/lesson-media/english/a1-listening-lecture-time.m4a"]').waitFor({ state: 'visible' });
         await main.locator('summary', { hasText: 'Matnli bayon' }).click();
         await main.locator('[lang="en"]').getByText(/in the afternoon/i).waitFor({ state: 'visible' });
         await completeMcqLesson(page, '15:15 (quarter past three)');
@@ -452,7 +452,7 @@ export function registerTests() {
         // Step 1 -> Step 2: real WAV audio + speaker transcript
         await advanceLessonStep(page);
         await main
-          .locator('audio[src="/lesson-media/english/b1/b1-m1-travel-dialogue.wav"]')
+          .locator('audio[src="/lesson-media/english/b1/b1-m1-travel-dialogue.m4a"]')
           .waitFor({ state: 'visible' });
         await main.locator('summary', { hasText: 'Matnli bayon' }).click();
         await main.locator('[lang="en"]').getByText('Sardor:').first().waitFor({ state: 'visible' });
@@ -530,7 +530,7 @@ export function registerTests() {
         await u1Btn.click();
         await advanceLessonStep(page);
         await main
-          .locator('audio[src="/lesson-media/english/b1/b1-u1-cp-hotel-dialogue.wav"]')
+          .locator('audio[src="/lesson-media/english/b1/b1-u1-cp-hotel-dialogue.m4a"]')
           .waitFor({ state: 'visible' });
         await advanceLessonStep(page);
         await main
@@ -541,7 +541,7 @@ export function registerTests() {
 
         // 4. Complete integrated B1 exit assessment (listening + reading + text_input + sentence_order)
         await openDirectEnglishLesson(page, baseUrl, 'lesson_eng_b1_exit');
-        await main.locator('audio[src="/lesson-media/english/b1/b1-exit-dialogue.wav"]').waitFor({ state: 'visible' });
+        await main.locator('audio[src="/lesson-media/english/b1/b1-exit-dialogue.m4a"]').waitFor({ state: 'visible' });
         await main.locator('summary', { hasText: 'Matnli bayon' }).click();
         await main.locator('[lang="en"]').getByText('Malika:').first().waitFor({ state: 'visible' });
         await advanceLessonStep(page);
@@ -639,7 +639,7 @@ export function registerTests() {
 
         await advanceLessonStep(page, /Birga misol ko‘ramiz|Разберём пример|Посмотрим пример|Пример/i);
         const main = page.getByRole('main');
-        await main.locator('audio[src="/lesson-media/english/a1-starter-dialogue.wav"]').waitFor({ state: 'visible' });
+        await main.locator('audio[src="/lesson-media/english/a1-starter-dialogue.m4a"]').waitFor({ state: 'visible' });
         await advanceLessonStep(page, /Iboralarni eslab qolamiz|Запоминаем фразы|Карточки/i);
         await advanceToExerciseStep(page);
         await submitFreeTextAnswer(page, "I'm Sam");
