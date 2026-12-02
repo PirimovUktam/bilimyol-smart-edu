@@ -100,13 +100,6 @@ class _WelcomeScreenState extends ConsumerState<WelcomeScreen> {
     final disableAnimations =
         MediaQuery.maybeDisableAnimationsOf(context) ?? false;
 
-    final starterLesson = seedLessons['lesson_math_starter'];
-    final Question? miniQuestion =
-        starterLesson?.steps
-            .where((step) => step.interactiveQuestion != null)
-            .map((step) => step.interactiveQuestion!)
-            .firstOrNull;
-
     final slides = [
       _TourSlideSpec(
         stage: 0,
@@ -124,10 +117,8 @@ class _WelcomeScreenState extends ConsumerState<WelcomeScreen> {
         visualBuilder: (context) => _InteractiveLessonStage(
           c: c,
           s: s,
-          lessonTitle: s.tourSlide2MiniLessonTitle(
-            starterLesson?.title ?? s.lessonLabel,
-          ),
-          question: miniQuestion,
+          lessonTitle: s.tourSlide2MiniLessonTitle(tourMiniLessonTitleUz),
+          question: tourMiniQuestion,
           selectedIndex: _miniQuizSelectedIndex,
           onSelect: (idx) => setState(() => _miniQuizSelectedIndex = idx),
         ),

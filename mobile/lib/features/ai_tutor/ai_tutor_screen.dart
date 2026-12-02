@@ -180,13 +180,15 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
     final activeNode = (roadmap != null && roadmap.courseId == effectiveCourseId)
         ? roadmap.nodes.where((n) => n.id == roadmap.activeNodeId).firstOrNull
         : null;
+    final authRepo = ref.read(authRepositoryProvider);
+    final allowDemoSeedLookup = authRepo.isDemoModeActive;
     final effectiveLesson =
         widget.lesson ??
         (lessonState.lesson?.courseId == effectiveCourseId
             ? lessonState.lesson
             : null) ??
-        (activeNode?.targetLessonId != null
-            ? seedLessons[activeNode!.targetLessonId!]
+        (allowDemoSeedLookup && activeNode?.targetLessonId != null
+            ? SeedLessonCatalog.byId(activeNode!.targetLessonId!)
             : null);
     final resolvedQuestion =
         widget.activeQuestion ??

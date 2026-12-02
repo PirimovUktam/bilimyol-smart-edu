@@ -4,6 +4,7 @@ import 'english/a1_lessons_data.dart';
 import 'english/a2_lessons_data.dart';
 import 'english/b1_lessons_data.dart';
 import '../../domain/entities/question.dart';
+import 'seed_lesson_tracker.dart';
 import 'starter_lessons_data.dart';
 
 Question _permuteQuestion(Question question) {
@@ -37,6 +38,7 @@ LessonStep _permuteStepQuestions(LessonStep step) {
 }
 
 Lesson _permuteLessonQuestions(Lesson lesson) {
+  recordSeedLessonPermutation(lesson.id);
   return Lesson(
     id: lesson.id,
     courseId: lesson.courseId,
@@ -2197,3 +2199,26 @@ final Map<String, Lesson> _rawSeedLessons = {
 final Map<String, Lesson> seedLessons = _rawSeedLessons.map(
   (id, lesson) => MapEntry(id, _permuteLessonQuestions(lesson)),
 );
+
+class SeedLessonCatalog {
+  SeedLessonCatalog._();
+
+  static final Map<String, Lesson> _singlePermutedCache = <String, Lesson>{};
+
+  static Lesson? byId(String lessonId) {
+    final cached = _singlePermutedCache[lessonId];
+    if (cached != null) return cached;
+    final raw =
+        a1LessonsData[lessonId] ??
+        a2LessonsData[lessonId] ??
+        b1LessonsData[lessonId] ??
+        ((lessonId.endsWith('_starter') || lessonId.contains('_foundation_'))
+            ? starterLessons[lessonId]
+            : null) ??
+        _rawSeedLessons[lessonId];
+    if (raw == null) return null;
+    final permuted = _permuteLessonQuestions(raw);
+    _singlePermutedCache[lessonId] = permuted;
+    return permuted;
+  }
+}

@@ -212,7 +212,7 @@ void registerTier2Tests() {
         await enterDemoMode(tester);
         await selectCourse(tester, 'course_eng_01');
         await tapText(tester, 'Asoslarini bilaman');
-        await tapText(tester, 'Ixtiyoriy diagnostika');
+        await tapText(tester, 'Diagnostika testini boshlash');
 
         expect(find.text('Savol 1 / 8'), findsOneWidget);
         await tapText(tester, 'Keyingi Savol');
@@ -231,7 +231,7 @@ void registerTier2Tests() {
         await enterDemoMode(tester);
         await selectCourse(tester, 'course_eng_01');
         await tapText(tester, 'Asoslarini bilaman');
-        await tapText(tester, 'Ixtiyoriy diagnostika');
+        await tapText(tester, 'Diagnostika testini boshlash');
 
         await answerCurrentPlacementQuestion(tester, preferCorrect: true);
         await answerCurrentPlacementQuestion(tester, preferCorrect: true);
@@ -258,13 +258,13 @@ void registerTier2Tests() {
         );
 
         await selectCourse(tester, 'course_eng_01');
-        if (find.text('Ixtiyoriy diagnostika').evaluate().isNotEmpty) {
-          await tapText(tester, 'Ixtiyoriy diagnostika');
+        if (find.text('Diagnostika testini boshlash').evaluate().isNotEmpty) {
+          await tapText(tester, 'Diagnostika testini boshlash');
         } else {
           await tapText(tester, 'Profil', scroll: false);
           await tapText(tester, 'Boshlash darajasini sozlash');
           await tapText(tester, 'Asoslarini bilaman');
-          await tapText(tester, 'Ixtiyoriy diagnostika');
+          await tapText(tester, 'Diagnostika testini boshlash');
         }
 
         // Complete placement cleanly and verify independent mastery scores stay isolated.
@@ -305,7 +305,7 @@ void registerTier2Tests() {
         await enterDemoMode(tester);
         await selectCourse(tester, 'course_eng_01');
         await tapText(tester, 'Asoslarini bilaman');
-        await tapText(tester, 'Ixtiyoriy diagnostika');
+        await tapText(tester, 'Diagnostika testini boshlash');
 
         for (var step = 1; step <= 8; step++) {
           await answerCurrentPlacementQuestion(tester, preferCorrect: false);
@@ -335,7 +335,7 @@ void registerTier2Tests() {
         await enterDemoMode(tester);
         await selectCourse(tester, 'course_eng_01');
         await tapText(tester, 'Asoslarini bilaman');
-        await tapText(tester, 'Ixtiyoriy diagnostika');
+        await tapText(tester, 'Diagnostika testini boshlash');
 
         for (var step = 1; step <= 8; step++) {
           await answerCurrentPlacementQuestion(tester, preferCorrect: true);
@@ -372,7 +372,7 @@ void registerTier2Tests() {
         await enterDemoMode(tester);
         await selectCourse(tester, 'course_eng_01');
         await tapText(tester, 'Asoslarini bilaman');
-        await tapText(tester, 'Ixtiyoriy diagnostika');
+        await tapText(tester, 'Diagnostika testini boshlash');
 
         var verifiedListening = false;
         for (var step = 1; step <= 12; step++) {
@@ -894,7 +894,7 @@ void registerTier2Tests() {
         expect(find.text('Mening ta’lim yo‘lim'), findsOneWidget);
         expect(find.byType(InteractiveLessonScreen), findsNothing);
         expect(
-          find.textContaining('B2 bosqichi keyingi bosqichda (DEFERRED) qo‘shiladi'),
+          find.textContaining('B2 bosqichi keyingi bosqichda qo‘shiladi'),
           findsOneWidget,
         );
         verifyNoExceptions(tester);

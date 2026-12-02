@@ -272,17 +272,29 @@ void main() {
         );
 
         await tester.pump(const Duration(milliseconds: 50));
-        final earlyOpacity = tester.widget<Opacity>(find.byType(Opacity));
+        expect(find.byType(Opacity), findsNothing);
+        final earlyFade = tester.widget<FadeTransition>(
+          find.descendant(
+            of: find.byType(EdTechReveal),
+            matching: find.byType(FadeTransition),
+          ),
+        );
         expect(
-          earlyOpacity.opacity,
+          earlyFade.opacity.value,
           equals(0.0),
           reason:
               'EdTechReveal(index: 2) must delay start instead of fading immediately at 50ms',
         );
 
         await tester.pumpAndSettle();
-        final finalOpacity = tester.widget<Opacity>(find.byType(Opacity));
-        expect(finalOpacity.opacity, equals(1.0));
+        expect(find.byType(Opacity), findsNothing);
+        final finalFade = tester.widget<FadeTransition>(
+          find.descendant(
+            of: find.byType(EdTechReveal),
+            matching: find.byType(FadeTransition),
+          ),
+        );
+        expect(finalFade.opacity.value, equals(1.0));
 
         await tester.pumpWidget(
           const MaterialApp(

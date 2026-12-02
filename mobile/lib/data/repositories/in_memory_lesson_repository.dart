@@ -11,7 +11,7 @@ class InMemoryLessonRepository implements ILessonRepository {
     // Seed lessons contain answer keys for demo mode only. Once Supabase is
     // configured (or in production), outages must not reveal seed data.
     if (!SupabaseConfig.isDemoModeActive) return null;
-    return seedLessons[lessonId];
+    return SeedLessonCatalog.byId(lessonId);
   }
 
   @override

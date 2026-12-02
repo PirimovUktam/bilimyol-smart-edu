@@ -129,6 +129,8 @@ class _SpyLazyAudioPlayer extends Fake implements AudioPlayer {
   int stopCalls = 0;
   int disposeCalls = 0;
   bool _playing = false;
+  final List<Duration> seekedPositions = [];
+  final List<String> callLog = [];
   Completer<Duration?>? setAssetGate;
 
   final StreamController<Duration> _positionStream =
@@ -164,11 +166,15 @@ class _SpyLazyAudioPlayer extends Fake implements AudioPlayer {
     dynamic tag,
   }) async {
     setAssetCalls += 1;
+    callLog.add('setAsset');
     final d = setAssetGate != null
         ? await setAssetGate!.future
         : const Duration(seconds: 6);
     if (!_durationStream.isClosed) {
       _durationStream.add(d);
+    }
+    if (!_positionStream.isClosed) {
+      _positionStream.add(initialPosition ?? Duration.zero);
     }
     if (!_playerStateStream.isClosed) {
       _playerStateStream.add(PlayerState(false, ProcessingState.ready));
@@ -179,6 +185,7 @@ class _SpyLazyAudioPlayer extends Fake implements AudioPlayer {
   @override
   Future<void> play() async {
     playCalls += 1;
+    callLog.add('play');
     _playing = true;
     _playerStateStream.add(PlayerState(true, ProcessingState.ready));
   }
@@ -186,13 +193,17 @@ class _SpyLazyAudioPlayer extends Fake implements AudioPlayer {
   @override
   Future<void> pause() async {
     pauseCalls += 1;
+    callLog.add('pause');
     _playing = false;
     _playerStateStream.add(PlayerState(false, ProcessingState.ready));
   }
 
   @override
   Future<void> seek(Duration? position, {int? index}) async {
-    _positionStream.add(position ?? Duration.zero);
+    final resolved = position ?? Duration.zero;
+    seekedPositions.add(resolved);
+    callLog.add('seek:${resolved.inMilliseconds}');
+    _positionStream.add(resolved);
   }
 
   @override
@@ -214,6 +225,60 @@ class _SpyLazyAudioPlayer extends Fake implements AudioPlayer {
     await _durationStream.close();
     await _speedStream.close();
     await _playerStateStream.close();
+  }
+}
+
+class _RevealLifecycleRecorder {
+  int initStateCount = 0;
+  int deactivateCount = 0;
+  int disposeCount = 0;
+}
+
+class _RevealProbeChild extends StatefulWidget {
+  final _RevealLifecycleRecorder recorder;
+  final String label;
+
+  const _RevealProbeChild({
+    required this.recorder,
+    required this.label,
+  });
+
+  @override
+  State<_RevealProbeChild> createState() => _RevealProbeChildState();
+}
+
+class _RevealProbeChildState extends State<_RevealProbeChild> {
+  int taps = 0;
+
+  @override
+  void initState() {
+    super.initState();
+    widget.recorder.initStateCount += 1;
+  }
+
+  @override
+  void deactivate() {
+    widget.recorder.deactivateCount += 1;
+    super.deactivate();
+  }
+
+  @override
+  void dispose() {
+    widget.recorder.disposeCount += 1;
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return GestureDetector(
+      behavior: HitTestBehavior.opaque,
+      onTap: () => setState(() => taps += 1),
+      child: SizedBox(
+        width: 160,
+        height: 48,
+        child: Center(child: Text('${widget.label}:$taps')),
+      ),
+    );
   }
 }
 
@@ -630,6 +695,132 @@ void main() {
         expect(controllerB.state.isPlaying, isTrue);
       },
     );
+
+    testWidgets(
+      'seeking before first lazy play() preserves pre-play position and seeks native AudioPlayer before play()',
+      (tester) async {
+        final spyPlayer = _SpyLazyAudioPlayer();
+        final controller = JustAudioLessonController(player: spyPlayer);
+        addTearDown(controller.dispose);
+
+        const media = LessonMedia(
+          id: 'media_preplay_seek',
+          kind: LessonMediaKind.audio,
+          title: 'Pre-play Seek Clip',
+          language: LessonMediaLanguage.en,
+          reviewStatus: LessonMediaReviewStatus.approved,
+          transcript: 'Aziza: See you at half past two.',
+          durationSeconds: 6.0,
+          source: '/lesson-media/english/a1-starter-dialogue.m4a',
+        );
+
+        await tester.pumpWidget(
+          ProviderScope(
+            overrides: [
+              lessonAudioControllerFactoryProvider.overrideWithValue(
+                () => controller,
+              ),
+            ],
+            child: const MaterialApp(
+              home: Scaffold(
+                body: SingleChildScrollView(
+                  child: LessonMediaWidget(media: media),
+                ),
+              ),
+            ),
+          ),
+        );
+        await tester.pumpAndSettle();
+
+        expect(spyPlayer.setAssetCalls, equals(0));
+        expect(controller.state.status, equals(LessonAudioStatus.ready));
+
+        // User drags/moves the Slider to 2.5s BEFORE first playback
+        final slider = tester.widget<Slider>(find.byType(Slider));
+        expect(slider.onChanged, isNotNull);
+        slider.onChanged!(2500);
+        await tester.pump();
+
+        expect(spyPlayer.setAssetCalls, equals(0));
+        expect(
+          controller.state.position,
+          equals(const Duration(milliseconds: 2500)),
+        );
+        expect(
+          controller.positionListenable.value,
+          equals(const Duration(milliseconds: 2500)),
+        );
+
+        // Now tap Play -> lazy setAsset MUST seek to 2500ms before play() and preserve position!
+        await tester.tap(find.byIcon(Icons.play_arrow_rounded));
+        await tester.pumpAndSettle();
+
+        expect(spyPlayer.setAssetCalls, equals(1));
+        expect(
+          spyPlayer.seekedPositions,
+          contains(const Duration(milliseconds: 2500)),
+        );
+        expect(
+          spyPlayer.callLog,
+          equals(<String>['setAsset', 'seek:2500', 'play']),
+        );
+        expect(
+          controller.state.position,
+          equals(const Duration(milliseconds: 2500)),
+        );
+        expect(
+          controller.positionListenable.value,
+          equals(const Duration(milliseconds: 2500)),
+        );
+
+        // Edge cases: negative/overflow seek clamping before load, mid-decode seek update, and replay() reset
+        final edgePlayer = _SpyLazyAudioPlayer()
+          ..setAssetGate = Completer<Duration?>();
+        final edgeController = JustAudioLessonController(player: edgePlayer);
+        addTearDown(edgeController.dispose);
+
+        await edgeController.prepareAssetLazy(
+          'assets/lesson_media/english/a1-starter-dialogue.m4a',
+          fallbackDuration: const Duration(seconds: 6),
+        );
+        await edgeController.seek(const Duration(seconds: -3));
+        expect(edgeController.state.position, equals(Duration.zero));
+        await edgeController.seek(const Duration(seconds: 99));
+        expect(edgeController.state.position, equals(const Duration(seconds: 6)));
+
+        await edgeController.seek(const Duration(milliseconds: 1800));
+        final edgePlayFuture = edgeController.play();
+        await tester.pump();
+        // Mid-decode seek while setAsset is still awaiting
+        await edgeController.seek(const Duration(milliseconds: 4200));
+        edgePlayer.setAssetGate!.complete(const Duration(seconds: 6));
+        await tester.pump();
+        await edgePlayFuture;
+        expect(
+          edgePlayer.callLog,
+          equals(<String>['setAsset', 'seek:4200', 'play']),
+        );
+        expect(
+          edgeController.state.position,
+          equals(const Duration(milliseconds: 4200)),
+        );
+
+        // Pre-play seek followed by replay() must reset to Duration.zero
+        final replayPlayer = _SpyLazyAudioPlayer();
+        final replayController = JustAudioLessonController(player: replayPlayer);
+        addTearDown(replayController.dispose);
+        await replayController.prepareAssetLazy(
+          'assets/lesson_media/english/a1-starter-dialogue.m4a',
+          fallbackDuration: const Duration(seconds: 6),
+        );
+        await replayController.seek(const Duration(milliseconds: 3000));
+        await replayController.replay();
+        expect(
+          replayPlayer.callLog,
+          equals(<String>['setAsset', 'seek:0', 'play']),
+        );
+      },
+    );
   });
 
   group('FIX-P2-28: Keystroke Rebuild Isolation, Virtualized Slivers, Static AppCard, FadeTransition, RepaintBoundary & ResizeImage', () {
@@ -957,6 +1148,162 @@ void main() {
           ).hasMatch(lessonScreenSrc),
           isTrue,
         );
+      },
+    );
+
+    testWidgets(
+      'EdTechReveal (index == 0 and index >= 1) runs stateful child initState once (1) and dispose 0 times across waiting -> animating -> completed with 0 Opacity saveLayer and 0 active Tickers after completion',
+      (tester) async {
+        final recorder0 = _RevealLifecycleRecorder();
+        final recorder2 = _RevealLifecycleRecorder();
+
+        await tester.pumpWidget(
+          MaterialApp(
+            home: MediaQuery(
+              data: const MediaQueryData(disableAnimations: false),
+              child: Scaffold(
+                body: Column(
+                  children: [
+                    EdTechReveal(
+                      index: 0,
+                      child: _RevealProbeChild(
+                        recorder: recorder0,
+                        label: 'immediate',
+                      ),
+                    ),
+                    EdTechReveal(
+                      index: 2,
+                      child: _RevealProbeChild(
+                        recorder: recorder2,
+                        label: 'staggered',
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ),
+        );
+
+        // Initial mount (t = 0ms): 0 Opacity widgets, stateful children initialized once
+        expect(
+          find.descendant(
+            of: find.byType(EdTechReveal),
+            matching: find.byType(Opacity),
+          ),
+          findsNothing,
+        );
+        expect(recorder0.initStateCount, equals(1));
+        expect(recorder0.disposeCount, equals(0));
+        expect(recorder2.initStateCount, equals(1));
+        expect(recorder2.disposeCount, equals(0));
+
+        // Mutate child state during waiting phase (t = 50ms, index == 2 still at opacity 0.0)
+        await tester.pump(const Duration(milliseconds: 50));
+        final fadeTransitionsAt50 = tester
+            .widgetList<FadeTransition>(
+              find.descendant(
+                of: find.byType(EdTechReveal),
+                matching: find.byType(FadeTransition),
+              ),
+            )
+            .toList();
+        expect(fadeTransitionsAt50.length, equals(2));
+        expect(fadeTransitionsAt50[1].opacity.value, equals(0.0));
+        expect(
+          find.descendant(
+            of: find.byType(EdTechReveal),
+            matching: find.byType(Opacity),
+          ),
+          findsNothing,
+        );
+
+        await tester.tap(find.text('staggered:0'));
+        await tester.pump();
+        expect(find.text('staggered:1'), findsOneWidget);
+
+        // Advance into active animation phase for index == 2 (t = 300ms)
+        await tester.pump(const Duration(milliseconds: 250));
+        expect(
+          find.descendant(
+            of: find.byType(EdTechReveal),
+            matching: find.byType(Opacity),
+          ),
+          findsNothing,
+        );
+        expect(recorder0.initStateCount, equals(1));
+        expect(recorder0.deactivateCount, equals(0));
+        expect(recorder0.disposeCount, equals(0));
+        expect(recorder2.initStateCount, equals(1));
+        expect(recorder2.deactivateCount, equals(0));
+        expect(recorder2.disposeCount, equals(0));
+        expect(find.text('staggered:1'), findsOneWidget);
+
+        // Complete all animations and verify 0 Opacity saveLayer, 0 child remounts, and 0 active Tickers
+        await tester.pumpAndSettle();
+        expect(
+          find.descendant(
+            of: find.byType(EdTechReveal),
+            matching: find.byType(Opacity),
+          ),
+          findsNothing,
+        );
+        final fadeTransitionsDone = tester
+            .widgetList<FadeTransition>(
+              find.descendant(
+                of: find.byType(EdTechReveal),
+                matching: find.byType(FadeTransition),
+              ),
+            )
+            .toList();
+        expect(fadeTransitionsDone[0].opacity.value, equals(1.0));
+        expect(fadeTransitionsDone[1].opacity.value, equals(1.0));
+
+        expect(recorder0.initStateCount, equals(1));
+        expect(recorder0.deactivateCount, equals(0));
+        expect(recorder0.disposeCount, equals(0));
+        expect(recorder2.initStateCount, equals(1));
+        expect(recorder2.deactivateCount, equals(0));
+        expect(recorder2.disposeCount, equals(0));
+        expect(find.text('staggered:1'), findsOneWidget);
+
+        // Verify 0 active Tickers remain after completion
+        expect(tester.binding.hasScheduledFrame, isFalse);
+
+        // Dynamic MediaQuery disableAnimations toggle must ALSO preserve child Element/State
+        await tester.pumpWidget(
+          MaterialApp(
+            home: MediaQuery(
+              data: const MediaQueryData(disableAnimations: true),
+              child: Scaffold(
+                body: Column(
+                  children: [
+                    EdTechReveal(
+                      index: 0,
+                      child: _RevealProbeChild(
+                        recorder: recorder0,
+                        label: 'immediate',
+                      ),
+                    ),
+                    EdTechReveal(
+                      index: 2,
+                      child: _RevealProbeChild(
+                        recorder: recorder2,
+                        label: 'staggered',
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ),
+        );
+        await tester.pump();
+        expect(recorder0.initStateCount, equals(1));
+        expect(recorder0.disposeCount, equals(0));
+        expect(recorder2.initStateCount, equals(1));
+        expect(recorder2.disposeCount, equals(0));
+        expect(find.text('staggered:1'), findsOneWidget);
       },
     );
   });

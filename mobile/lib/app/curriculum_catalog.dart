@@ -1,7 +1,9 @@
+import '../core/utils/question_option_order.dart';
 import '../data/datasources/english/a1_lessons_data.dart' show a1AllFlashcards;
 import '../data/datasources/english/a2_lessons_data.dart' show a2AllFlashcards;
 import '../data/datasources/english/b1_lessons_data.dart' show b1AllFlashcards;
 import '../domain/entities/lesson.dart';
+import '../domain/entities/question.dart';
 
 export '../data/datasources/courses_data.dart' show seedCourses;
 export '../data/datasources/demo_ai_data.dart'
@@ -17,7 +19,8 @@ export '../data/datasources/english/cefr_skeleton_data.dart'
         cefrPreA1RationaleUz,
         cefrPreA1TargetLevel,
         cefrSkeletonLevels;
-export '../data/datasources/lessons_data.dart' show seedLessons;
+export '../data/datasources/lessons_data.dart'
+    show SeedLessonCatalog, seedLessons;
 export '../data/datasources/math_pilot_sources_data.dart'
     show
         MathPilotSourceAttribution,
@@ -81,3 +84,21 @@ const Map<String, String> englishCatalogCardLessonIdMap = <String, String>{
   'fc_eng_b1_m4_3': 'lesson_eng_b1_m4_decisions',
   'fc_eng_b1_m4_4': 'lesson_eng_b1_m4_decisions',
 };
+
+const String tourMiniLessonTitleUz = 'Qo‘shish va ayirishdan boshlaymiz';
+
+const Question _rawTourMiniQuestion = Question(
+  id: 'q_lesson_math_starter_quiz',
+  courseId: 'course_math_01',
+  skillId: 'skill_math_algebra',
+  text: '4 ta qalamga yana 2 ta qalam qo‘shilsa, jami nechta bo‘ladi?',
+  textRu: 'Если к 4 карандашам добавить ещё 2 карандаша, сколько станет всего?',
+  options: ['2', '4', '6', '8'],
+  correctIndex: 2,
+  difficulty: QuestionDifficulty.easy,
+  explanation: '4 ta va 2 ta qalamni birlashtiramiz. 4 + 2 = 6.',
+  explanationRu: 'Объединяем 4 и 2 карандаша: 4 + 2 = 6.',
+  wrongFeedbackRu: 'Объедините два количества сложением: прибавьте 2 к 4.',
+);
+
+final Question tourMiniQuestion = permuteQuestionOptions(_rawTourMiniQuestion);

@@ -229,6 +229,7 @@ class JustAudioLessonController implements LessonAudioController {
   LessonAudioState _state = const LessonAudioState();
   String? _pendingAssetPath;
   Duration? _pendingFallbackDuration;
+  Duration? _pendingSeekPosition;
   bool _isLazyPrepared = false;
   bool _assetLoaded = false;
   bool _pendingPlay = false;
@@ -255,6 +256,9 @@ class JustAudioLessonController implements LessonAudioController {
     _subscriptions.add(
       player.positionStream.listen((position) {
         if (_disposed) return;
+        if (!_assetLoaded && _pendingSeekPosition != null) {
+          return;
+        }
         final duration = _state.duration;
         final clamped = duration != null && position > duration
             ? duration
@@ -342,6 +346,7 @@ class JustAudioLessonController implements LessonAudioController {
     _isLazyPrepared = true;
     _pendingAssetPath = assetPath;
     _pendingFallbackDuration = fallbackDuration;
+    _pendingSeekPosition = null;
     if (_player != null && (_player!.playing || _state.isPlaying)) {
       try {
         await _player!.stop();
@@ -361,6 +366,19 @@ class JustAudioLessonController implements LessonAudioController {
 
   @override
   Future<void> loadAsset(String assetPath, {Duration? fallbackDuration}) async {
+    _pendingSeekPosition = null;
+    await _loadAssetInternal(
+      assetPath,
+      fallbackDuration: fallbackDuration,
+      preservePendingSeek: false,
+    );
+  }
+
+  Future<void> _loadAssetInternal(
+    String assetPath, {
+    Duration? fallbackDuration,
+    required bool preservePendingSeek,
+  }) async {
     if (_disposed) return;
     final generation = ++_loadGeneration;
     _assetLoaded = false;
@@ -368,11 +386,14 @@ class JustAudioLessonController implements LessonAudioController {
     _pendingAssetPath = assetPath;
     _pendingFallbackDuration = fallbackDuration;
     final desiredSpeed = _state.speed;
+    final preservedPosition = preservePendingSeek
+        ? (_pendingSeekPosition ?? Duration.zero)
+        : Duration.zero;
     _emit(
       _state.copyWith(
         status: LessonAudioStatus.loading,
         assetPath: assetPath,
-        position: Duration.zero,
+        position: preservedPosition,
         duration: fallbackDuration,
         clearError: true,
       ),
@@ -387,12 +408,31 @@ class JustAudioLessonController implements LessonAudioController {
         } catch (_) {}
       }
       if (_disposed || generation != _loadGeneration) return;
+      final effectiveDuration = loadedDuration ?? fallbackDuration;
+      var initialPosition = Duration.zero;
+      if (preservePendingSeek && _pendingSeekPosition != null) {
+        final requested = _pendingSeekPosition!;
+        initialPosition = requested < Duration.zero
+            ? Duration.zero
+            : (effectiveDuration != null &&
+                      effectiveDuration > Duration.zero &&
+                      requested > effectiveDuration
+                  ? effectiveDuration
+                  : requested);
+      }
+      _pendingSeekPosition = null;
+      if (initialPosition > Duration.zero) {
+        try {
+          await player.seek(initialPosition);
+        } catch (_) {}
+        if (_disposed || generation != _loadGeneration) return;
+      }
       _assetLoaded = true;
       _emit(
         _state.copyWith(
           status: LessonAudioStatus.ready,
-          position: Duration.zero,
-          duration: loadedDuration ?? fallbackDuration,
+          position: initialPosition,
+          duration: effectiveDuration,
           assetPath: assetPath,
           speed: desiredSpeed,
           clearError: true,
@@ -446,14 +486,17 @@ class JustAudioLessonController implements LessonAudioController {
     }
   }
 
-  Future<bool> _ensureLoadedForPlayback() async {
+  Future<bool> _ensureLoadedForPlayback({
+    required bool preservePendingSeek,
+  }) async {
     if (_disposed) return false;
     if (_assetLoaded && _state.assetPath != null) return true;
     final pending = _pendingAssetPath ?? _state.assetPath;
     if (pending == null) return false;
-    await loadAsset(
+    await _loadAssetInternal(
       pending,
       fallbackDuration: _pendingFallbackDuration ?? _state.duration,
+      preservePendingSeek: preservePendingSeek,
     );
     return !_disposed && _assetLoaded && !_state.hasError;
   }
@@ -476,7 +519,7 @@ class JustAudioLessonController implements LessonAudioController {
       if (!isPlayCurrent()) return;
 
       if (!_assetLoaded) {
-        final ok = await _ensureLoadedForPlayback();
+        final ok = await _ensureLoadedForPlayback(preservePendingSeek: true);
         if (!ok || !isPlayCurrent()) {
           if (!ok) {
             LessonAudioFocusCoordinator.instance.releaseFocus(this);
@@ -577,7 +620,8 @@ class JustAudioLessonController implements LessonAudioController {
       if (!isPlayCurrent()) return;
 
       if (!_assetLoaded) {
-        final ok = await _ensureLoadedForPlayback();
+        _pendingSeekPosition = null;
+        final ok = await _ensureLoadedForPlayback(preservePendingSeek: false);
         if (!ok || !isPlayCurrent()) {
           if (!ok) {
             LessonAudioFocusCoordinator.instance.releaseFocus(this);
@@ -614,16 +658,23 @@ class JustAudioLessonController implements LessonAudioController {
   @override
   Future<void> seek(Duration position) async {
     if (_disposed) return;
+    final total = _state.duration ?? _pendingFallbackDuration;
+    final clamped = position < Duration.zero
+        ? Duration.zero
+        : (total != null && total > Duration.zero && position > total
+              ? total
+              : position);
     if (!_assetLoaded) {
-      final total = _state.duration ?? _pendingFallbackDuration;
-      final clamped = position < Duration.zero
-          ? Duration.zero
-          : (total != null && position > total ? total : position);
+      _pendingSeekPosition = clamped;
       _emit(_state.copyWith(position: clamped));
       return;
     }
+    _pendingSeekPosition = null;
     try {
-      await _player?.seek(position);
+      await _player?.seek(clamped);
+      if (!_disposed && _state.position != clamped) {
+        _emit(_state.copyWith(position: clamped));
+      }
     } catch (_) {
       // Ignore seek errors on unloaded player.
     }
@@ -650,6 +701,7 @@ class JustAudioLessonController implements LessonAudioController {
     if (_disposed) return;
     _playGeneration++;
     _pendingPlay = false;
+    _pendingSeekPosition = null;
     LessonAudioFocusCoordinator.instance.releaseFocus(this);
     final stopGen = ++_loadGeneration;
     try {
@@ -676,6 +728,7 @@ class JustAudioLessonController implements LessonAudioController {
     if (_disposed) return;
     _disposed = true;
     _pendingPlay = false;
+    _pendingSeekPosition = null;
     _playGeneration++;
     _loadGeneration++;
     LessonAudioFocusCoordinator.instance.releaseFocus(this);

@@ -12,6 +12,7 @@ import 'package:bilimyol_mobile/app/router.dart';
 import 'package:bilimyol_mobile/core/audio/lesson_audio_controller.dart';
 import 'package:bilimyol_mobile/core/auth/demo_session.dart';
 import 'package:bilimyol_mobile/core/config/supabase_config.dart';
+import 'package:bilimyol_mobile/core/storage/local_storage_service.dart';
 import 'package:bilimyol_mobile/core/widgets/app_card.dart';
 import 'package:bilimyol_mobile/data/services/demo_ai_tutor_service.dart';
 import 'package:bilimyol_mobile/data/services/i_ai_tutor_service.dart';
@@ -41,10 +42,18 @@ const Map<String, List<String>> _courseTitleCandidates = {
 
 const List<String> _demoEntryLabels = [
   'Namuna hisobi bilan kirish',
+  'Войти в демо-режим',
   'Войти в деморежим',
 ];
 
+const List<String> _tourSkipLabels = [
+  'O‘tkazib yuborish',
+  'Пропустить',
+];
+
 const List<String> _courseSelectionHeadings = [
+  'O‘rganmoqchi bo‘lgan faningizni tanlang',
+  'Выберите направление для обучения',
   'Qaysi fanni o‘rganishni istaysiz?',
   'Какой предмет вы хотите изучать?',
 ];
@@ -139,7 +148,9 @@ Future<void> pumpBilimYolApp(
     // reset SharedPreferences' private singleton completer explicitly here.
     // ignore: invalid_use_of_visible_for_testing_member
     SharedPreferences.setMockInitialValues(initialPrefs);
+    await LocalStorageService.load();
     demoSessionActive.value = false;
+    activeSessionHasStartedCourse.value = false;
     appRouter.go('/welcome');
   }
 
@@ -242,6 +253,12 @@ Future<void> enterDemoMode(
   WidgetTester tester, {
   bool settle = true,
 }) async {
+  final skipTour = findTextAny(_tourSkipLabels);
+  if (skipTour.evaluate().isNotEmpty) {
+    await _revealFinder(tester, skipTour);
+    await tester.tap(skipTour.first);
+    await _pumpAfterAction(tester, settle: settle);
+  }
   final demoFinder = findTextAny(_demoEntryLabels);
   await _revealFinder(tester, demoFinder);
   await tester.tap(demoFinder.first);
@@ -1183,6 +1200,8 @@ Future<void> completeEnglishPlacementToB1(
   await tapTextAny(
     tester,
     const [
+      'Diagnostika testini boshlash',
+      'Пройти диагностику',
       'Ixtiyoriy diagnostika',
       'Дополнительная диагностика',
       'Необязательная диагностика',
@@ -1253,7 +1272,7 @@ Future<Finder> findRoadmapNodeCard(
 Finder findDeferredCefrCard(String level) => find.ancestor(
   of: find.text(level),
   matching: find.ancestor(
-    of: findTextAny(const ['Keyingi bosqich (DEFERRED)', 'Скоро (DEFERRED)']),
+    of: findTextAny(const ['Keyingi bosqich', 'Скоро']),
     matching: find.byType(AppCard),
   ),
 );
