@@ -263,6 +263,10 @@ export async function ensureSupabaseClient(): Promise<SupabaseClient<Database>> 
   return supabaseInitPromise;
 }
 
+export async function getSupabaseClient(): Promise<SupabaseClient<Database>> {
+  return supabase ?? ensureSupabaseClient();
+}
+
 if (!import.meta.env.PROD && import.meta.env.VITEST) {
   await ensureSupabaseClient();
 }

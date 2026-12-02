@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'dart:io';
 
+import 'package:bilimyol_mobile/app/curriculum_catalog.dart';
 import 'package:bilimyol_mobile/app/providers.dart';
 import 'package:bilimyol_mobile/core/audio/lesson_audio_controller.dart';
 import 'package:bilimyol_mobile/core/auth/demo_session.dart';
@@ -10,6 +11,9 @@ import 'package:bilimyol_mobile/core/widgets/app_card.dart';
 import 'package:bilimyol_mobile/core/widgets/capped_asset_image.dart';
 import 'package:bilimyol_mobile/core/widgets/edtech_reveal.dart';
 import 'package:bilimyol_mobile/core/widgets/yolchi_ai_mascot.dart';
+import 'package:bilimyol_mobile/data/datasources/english/a1_lessons_data.dart';
+import 'package:bilimyol_mobile/data/datasources/english/a2_lessons_data.dart';
+import 'package:bilimyol_mobile/data/datasources/english/b1_lessons_data.dart';
 import 'package:bilimyol_mobile/data/datasources/starter_lessons_data.dart';
 import 'package:bilimyol_mobile/data/repositories/in_memory_course_repository.dart';
 import 'package:bilimyol_mobile/data/repositories/in_memory_learner_repository.dart';
@@ -35,6 +39,12 @@ import 'package:shared_preferences/shared_preferences.dart';
 File _resolveRepoDir(String relativeFromRepoRoot) {
   final fromMobile = Directory('../$relativeFromRepoRoot');
   if (fromMobile.existsSync()) return File(fromMobile.path);
+  return File(relativeFromRepoRoot);
+}
+
+File _resolveRepoFile(String relativeFromRepoRoot) {
+  final fromMobile = File('../$relativeFromRepoRoot');
+  if (fromMobile.existsSync()) return fromMobile;
   return File(relativeFromRepoRoot);
 }
 
@@ -119,6 +129,7 @@ class _SpyLazyAudioPlayer extends Fake implements AudioPlayer {
   int stopCalls = 0;
   int disposeCalls = 0;
   bool _playing = false;
+  Completer<Duration?>? setAssetGate;
 
   final StreamController<Duration> _positionStream =
       StreamController<Duration>.broadcast();
@@ -153,9 +164,15 @@ class _SpyLazyAudioPlayer extends Fake implements AudioPlayer {
     dynamic tag,
   }) async {
     setAssetCalls += 1;
-    const d = Duration(seconds: 6);
-    _durationStream.add(d);
-    _playerStateStream.add(PlayerState(false, ProcessingState.ready));
+    final d = setAssetGate != null
+        ? await setAssetGate!.future
+        : const Duration(seconds: 6);
+    if (!_durationStream.isClosed) {
+      _durationStream.add(d);
+    }
+    if (!_playerStateStream.isClosed) {
+      _playerStateStream.add(PlayerState(false, ProcessingState.ready));
+    }
     return d;
   }
 
@@ -516,6 +533,103 @@ void main() {
         expect(find.textContaining('0:03'), findsWidgets);
       },
     );
+
+    testWidgets(
+      'pausing or backgrounding while async setAsset is in flight cancels playback (0 play() calls after decode resolves)',
+      (tester) async {
+        final spyPlayer = _SpyLazyAudioPlayer()
+          ..setAssetGate = Completer<Duration?>();
+        const media = LessonMedia(
+          id: 'media_inflight_pause',
+          kind: LessonMediaKind.audio,
+          title: 'Async Decode Guard',
+          language: LessonMediaLanguage.en,
+          reviewStatus: LessonMediaReviewStatus.approved,
+          transcript: 'Speaker: Testing background race.',
+          durationSeconds: 6.0,
+          source: '/lesson-media/english/a1-starter-dialogue.m4a',
+        );
+
+        final controller = JustAudioLessonController(player: spyPlayer);
+        addTearDown(controller.dispose);
+
+        await tester.pumpWidget(
+          ProviderScope(
+            overrides: [
+              lessonAudioControllerFactoryProvider.overrideWithValue(
+                () => controller,
+              ),
+            ],
+            child: const MaterialApp(
+              home: Scaffold(
+                body: SingleChildScrollView(
+                  child: LessonMediaWidget(media: media),
+                ),
+              ),
+            ),
+          ),
+        );
+        await tester.pumpAndSettle();
+
+        // Tap Play -> enters async setAsset
+        await tester.tap(find.byIcon(Icons.play_arrow_rounded));
+        await tester.pump();
+        expect(spyPlayer.setAssetCalls, equals(1));
+        expect(spyPlayer.playCalls, equals(0));
+
+        // Simulate app backgrounding BEFORE setAsset completes
+        tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.paused);
+        await tester.pump();
+
+        // Now resolve native setAsset -> playback MUST NOT start in background!
+        spyPlayer.setAssetGate!.complete(const Duration(seconds: 6));
+        await tester.pumpAndSettle();
+
+        expect(spyPlayer.playCalls, equals(0));
+        expect(controller.state.isPlaying, isFalse);
+      },
+    );
+
+    test(
+      'starting Controller B while Controller A is awaiting setAsset keeps Controller B playing and aborts Controller A',
+      () async {
+        final playerA = _SpyLazyAudioPlayer()
+          ..setAssetGate = Completer<Duration?>();
+        final playerB = _SpyLazyAudioPlayer();
+        final controllerA = JustAudioLessonController(player: playerA);
+        final controllerB = JustAudioLessonController(player: playerB);
+        addTearDown(controllerA.dispose);
+        addTearDown(controllerB.dispose);
+
+        await controllerA.prepareAssetLazy(
+          'assets/lesson_media/english/a1-starter-dialogue.m4a',
+          fallbackDuration: const Duration(seconds: 6),
+        );
+        await controllerB.prepareAssetLazy(
+          'assets/lesson_media/english/a1-listening-lecture-time.m4a',
+          fallbackDuration: const Duration(seconds: 6),
+        );
+
+        final playAFuture = controllerA.play();
+        await Future<void>.delayed(Duration.zero);
+        expect(playerA.setAssetCalls, equals(1));
+        expect(playerA.playCalls, equals(0));
+
+        // User taps Play on B while A is still decoding
+        await controllerB.play();
+        expect(playerB.playCalls, equals(1));
+        expect(controllerB.state.isPlaying, isTrue);
+
+        // Now A's slow setAsset resolves -> A must abort and MUST NOT steal focus from B!
+        playerA.setAssetGate!.complete(const Duration(seconds: 6));
+        await playAFuture;
+
+        expect(playerA.playCalls, equals(0));
+        expect(controllerA.state.isPlaying, isFalse);
+        expect(playerB.pauseCalls, equals(0));
+        expect(controllerB.state.isPlaying, isTrue);
+      },
+    );
   });
 
   group('FIX-P2-28: Keystroke Rebuild Isolation, Virtualized Slivers, Static AppCard, FadeTransition, RepaintBoundary & ResizeImage', () {
@@ -797,6 +911,52 @@ void main() {
         await tester.pumpAndSettle();
         final tourImage = tester.widget<Image>(find.byType(Image).first);
         expect(tourImage.image, isA<CappedAssetImage>());
+      },
+    );
+
+    test(
+      'englishCatalogCardLessonIdMap maps all 49 English flashcards as a compile-time const without inflating a1/a2/b1 Lesson maps, and InteractiveLessonScreen narrows listenManual via .select',
+      () {
+        final expectedMap = <String, String>{};
+        for (final lesson in [
+          ...a1LessonsData.values,
+          ...a2LessonsData.values,
+          ...b1LessonsData.values,
+        ]) {
+          for (final step in lesson.steps) {
+            for (final card in step.flashcards ?? const <Never>[]) {
+              expectedMap[card.id] = lesson.id;
+            }
+          }
+        }
+        expect(englishCatalogCardLessonIdMap.length, equals(49));
+        expect(englishCatalogCardLessonIdMap, equals(expectedMap));
+
+        final catalogSrc = _resolveRepoFile(
+          'mobile/lib/app/curriculum_catalog.dart',
+        ).readAsStringSync();
+        expect(
+          catalogSrc.contains('a1LessonsData') ||
+              catalogSrc.contains('a2LessonsData') ||
+              catalogSrc.contains('b1LessonsData'),
+          isFalse,
+        );
+        expect(
+          catalogSrc.contains(
+            'const Map<String, String> englishCatalogCardLessonIdMap',
+          ),
+          isTrue,
+        );
+
+        final lessonScreenSrc = _resolveRepoFile(
+          'mobile/lib/features/lesson/interactive_lesson_screen.dart',
+        ).readAsStringSync();
+        expect(
+          RegExp(
+            r'ref\.listenManual\(\s*lessonSessionNotifierProvider\.select\(',
+          ).hasMatch(lessonScreenSrc),
+          isTrue,
+        );
       },
     );
   });

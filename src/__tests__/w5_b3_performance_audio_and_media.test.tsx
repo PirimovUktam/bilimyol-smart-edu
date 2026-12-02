@@ -114,7 +114,7 @@ describe('W5-B3 Web Performance, Audio, Re-Render & Media Hygiene Regression Sui
       30000,
     );
 
-    it('mounts createRoot without awaiting Russian locale network fetch and renders NavbarSkeleton + parallel profile/course boot', () => {
+    it('mounts createRoot without awaiting Russian locale network fetch, isolates courses/english/stem shards, and renders NavbarSkeleton + parallel profile/course boot', () => {
       const mainSrc = fs.readFileSync(path.resolve(ROOT, 'src/main.tsx'), 'utf8');
       // Must NOT block createRoot behind `await setLanguage`
       expect(mainSrc).not.toMatch(/await\s+setLanguage\([\s\S]*?createRoot/);
@@ -123,6 +123,94 @@ describe('W5-B3 Web Performance, Audio, Re-Render & Media Hygiene Regression Sui
       expect(routerSrc).not.toMatch(/<Suspense\s+fallback=\{null\}\s*>\s*<LazyNavbar/);
       expect(routerSrc).toMatch(/NavbarSkeleton/);
       expect(routerSrc).toMatch(/Promise\.all\(\s*\[/);
+
+      // SEED_COURSES must not pull 630+ kB of English A1-B1 curriculum JSON on non-English or Dashboard routes
+      const coursesSrc = fs.readFileSync(path.resolve(ROOT, 'src/data/datasources/courses.ts'), 'utf8');
+      expect(coursesSrc).not.toMatch(/from\s+['"]\.\/english(?:\/a1)?['"]/);
+
+      // InMemoryCourseRepository must lazy-load PLACEMENT_QUESTIONS only on getPlacementQuestions()
+      const demoCourseRepoSrc = fs.readFileSync(
+        path.resolve(ROOT, 'src/data/repositories/InMemoryCourseRepository.ts'),
+        'utf8',
+      );
+      expect(demoCourseRepoSrc).not.toMatch(/^import\s+\{[^}]*PLACEMENT_QUESTIONS[^}]*\}\s+from/m);
+
+      // English lesson loading must NOT pull stemLessons.ts (146 kB) just to permute options
+      const demoLessonRepoSrc = fs.readFileSync(
+        path.resolve(ROOT, 'src/data/repositories/InMemoryLessonRepository.ts'),
+        'utf8',
+      );
+      const engLoaderBlock = demoLessonRepoSrc.match(/async function ensureEngLevelLoaded[\s\S]*?^\}/m)?.[0] ?? '';
+      expect(engLoaderBlock).toBeTruthy();
+      expect(engLoaderBlock).not.toMatch(/stemLessons/);
+    });
+
+    it('lazily initializes Supabase client across live services/repositories when cold guest boot deferred vendor-supabase', async () => {
+      const supabaseConfigSrc = fs.readFileSync(path.resolve(ROOT, 'src/core/config/supabase.ts'), 'utf8');
+      expect(supabaseConfigSrc).toMatch(/export\s+async\s+function\s+getSupabaseClient\b/);
+
+      for (const relFile of [
+        'src/data/services/GeminiAITutorService.ts',
+        'src/data/repositories/SupabaseCourseRepository.ts',
+        'src/data/repositories/SupabaseLearnerRepository.ts',
+        'src/data/repositories/SupabaseLessonRepository.ts',
+        'src/data/services/AdminContentService.ts',
+      ]) {
+        const src = fs.readFileSync(path.resolve(ROOT, relFile), 'utf8');
+        // Live repositories/services must resolve client via getSupabaseClient / ensureSupabaseClient
+        // rather than importing and dereferencing a cold-boot null `supabase` binding directly.
+        expect(src).toMatch(/getSupabaseClient|ensureSupabaseClient/);
+        expect(src).not.toMatch(/^import\s+\{[^}]*\bsupabase\b[^}]*\}\s+from/m);
+      }
+
+      const authSrc = fs.readFileSync(path.resolve(ROOT, 'src/core/context/AuthContext.tsx'), 'utf8');
+      expect(authSrc).toMatch(/readStorageWithFallback\(RECOVERY_USER_STORAGE_KEY\)/);
+
+      // Runtime proof: cold guest boot (supabase initially null, isSupabaseConfigured true)
+      // lazily resolves getSupabaseClient() instead of throwing TypeError on null.functions
+      vi.resetModules();
+      const invokeSpy = vi.fn().mockResolvedValue({
+        data: {
+          tutorName: 'Yo‘lchi AI',
+          answer: 'Lazy client initialized!',
+          isAiGenerated: true,
+          provider: 'gemini',
+          model: 'gemini-2.5-flash',
+          status: 200,
+        },
+        error: null,
+      });
+      const lazyClient = { functions: { invoke: invokeSpy } };
+      let currentClient: typeof lazyClient | null = null;
+      vi.doMock('@/core/config/supabase', () => ({
+        isSupabaseConfigured: true,
+        get supabase() {
+          return currentClient;
+        },
+        getSupabaseClient: vi.fn(async () => {
+          currentClient = lazyClient;
+          return lazyClient;
+        }),
+      }));
+      vi.doMock('@/core/runtime/demoRuntime', () => ({
+        isDemoRuntimeActive: () => false,
+      }));
+      try {
+        const { GeminiAITutorService } = await import('@/data/services/GeminiAITutorService');
+        const svc = new GeminiAITutorService();
+        const res = await svc.askTutor({
+          courseId: 'course_math_01',
+          skillId: 'skill_math_functions',
+          message: 'Salom!',
+          language: 'uz',
+        });
+        expect(res.answer).toBe('Lazy client initialized!');
+        expect(invokeSpy).toHaveBeenCalledTimes(1);
+      } finally {
+        vi.doUnmock('@/core/config/supabase');
+        vi.doUnmock('@/core/runtime/demoRuntime');
+        vi.resetModules();
+      }
     });
   });
 
@@ -169,28 +257,30 @@ describe('W5-B3 Web Performance, Audio, Re-Render & Media Hygiene Regression Sui
 
     it('memoizes Formula rendering so parent re-renders invoke katex.renderToString 0 extra times for identical LaTeX', () => {
       const spy = vi.spyOn(katex, 'renderToString');
+      const uniqueLatex = `y = 2x - 4 + \\frac{1}{${Date.now()}}`;
       try {
         function Host({ count }: { count: number }) {
           return (
             <div data-count={count}>
-              <Formula source="y = 2x - 4 + \frac{1}{2}" display />
+              <Formula source={uniqueLatex} display />
             </div>
           );
         }
 
-        const { rerender } = render(<Host count={1} />);
+        const { container, rerender } = render(<Host count={1} />);
         const callsAfterFirstMount = spy.mock.calls.length;
-        expect(callsAfterFirstMount).toBeLessThanOrEqual(1);
+        expect(callsAfterFirstMount).toBe(1);
+        expect(container.querySelector('math')).not.toBeNull();
 
         rerender(<Host count={2} />);
         rerender(<Host count={3} />);
-        expect(spy.mock.calls.length).toBe(callsAfterFirstMount);
+        expect(spy.mock.calls.length).toBe(1);
       } finally {
         spy.mockRestore();
       }
     });
 
-    it('uses atomic/useShallow selectors, conditionally mounts modals, animates transform x instead of left, and avoids sync scrollHeight layout thrashing', () => {
+    it('uses atomic/useShallow selectors, memoizes CMS cards, conditionally mounts modals, animates transform x instead of left, and avoids sync scrollHeight layout thrashing', () => {
       const lessonViewSrc = fs.readFileSync(
         path.resolve(ROOT, 'src/features/lesson/InteractiveLessonView.tsx'),
         'utf8',
@@ -200,6 +290,13 @@ describe('W5-B3 Web Performance, Audio, Re-Render & Media Hygiene Regression Sui
       expect(lessonViewSrc).not.toMatch(/\buseLearnerStore\(\s*\)/);
       expect(lessonViewSrc).not.toMatch(/\buseLessonStore\(\s*\)/);
       expect(lessonViewSrc).toMatch(/showReinforcementModal\s*&&[\s\S]{0,120}<ReinforcementModal/);
+
+      const adminViewSrc = fs.readFileSync(
+        path.resolve(ROOT, 'src/features/admin/AdminDashboardView.tsx'),
+        'utf8',
+      );
+      const adminMemoMatches = adminViewSrc.match(/\b(?:React\.)?memo(?:<[^>]+>)?\(/g) ?? [];
+      expect(adminMemoMatches.length).toBeGreaterThanOrEqual(4);
 
       const aiCardSrc = fs.readFileSync(
         path.resolve(ROOT, 'src/features/lesson/AILessonGeneratingCard.tsx'),

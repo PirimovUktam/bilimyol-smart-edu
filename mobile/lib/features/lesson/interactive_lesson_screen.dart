@@ -68,7 +68,7 @@ class _InteractiveLessonScreenState
   bool _heartbeatActive = false;
   bool _heartbeatDisposed = false;
   ILearnerRepository? _heartbeatRepo;
-  ProviderSubscription<LessonSessionState>? _lessonSessionSub;
+  ProviderSubscription<Object?>? _lessonSessionSub;
 
   void _maybeLoadInitialLesson() {
     final targetId = widget.initialLessonId?.trim();
@@ -103,9 +103,11 @@ class _InteractiveLessonScreenState
     super.initState();
     WidgetsBinding.instance.addObserver(this);
     _heartbeatRepo = ref.read(learnerRepositoryProvider);
-    _lessonSessionSub = ref.listenManual<LessonSessionState>(
-      lessonSessionNotifierProvider,
-      (_, next) => _syncHeartbeatForState(next),
+    _lessonSessionSub = ref.listenManual(
+      lessonSessionNotifierProvider.select(
+        (s) => (lesson: s.lesson, isLoading: s.isLoading, isCompleted: s.isCompleted),
+      ),
+      (_, _) => _syncHeartbeatForState(ref.read(lessonSessionNotifierProvider)),
     );
     _syncHeartbeatForState(ref.read(lessonSessionNotifierProvider));
     _maybeLoadInitialLesson();

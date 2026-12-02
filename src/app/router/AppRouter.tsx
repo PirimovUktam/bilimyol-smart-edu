@@ -37,9 +37,20 @@ const LazyProductTourView = lazy(() =>
 );
 
 // Navigation & auth forms are only needed when entering auth or logged-in workspace.
-const LazyNavbar = lazy(() =>
-  import('@/presentation/components/Navbar').then((m) => ({ default: m.Navbar }))
-);
+type NavbarComponent = typeof import('@/presentation/components/Navbar')['Navbar'];
+let preloadedNavbar: NavbarComponent | null = null;
+let navbarLoadPromise: Promise<{ default: NavbarComponent }> | null = null;
+function loadNavbarModule(): Promise<{ default: NavbarComponent }> {
+  navbarLoadPromise ??= import('@/presentation/components/Navbar').then((m) => {
+    preloadedNavbar = m.Navbar;
+    return { default: m.Navbar };
+  });
+  return navbarLoadPromise;
+}
+if (!import.meta.env.PROD && import.meta.env.VITEST) {
+  void loadNavbarModule();
+}
+const LazyNavbar = lazy(loadNavbarModule);
 const LazyLoginView = lazy(() =>
   import('@/features/auth/LoginView').then((m) => ({ default: m.LoginView }))
 );
@@ -277,18 +288,19 @@ export function AppRouter() {
   const home: AppView = isAdmin ? 'admin' : 'dashboard';
 
   useEffect(() => {
+    if ((isWorkspace && view !== 'lesson') || view === 'login' || view === 'register') {
+      void loadNavbarModule();
+    }
     if (view === 'dashboard') {
-      void import('@/presentation/components/Navbar');
       void import('@/features/dashboard/DashboardView');
     } else if (view === 'roadmap') {
-      void import('@/presentation/components/Navbar');
       void import('@/features/roadmap/RoadmapView');
     } else if (view === 'lesson') {
       void import('@/features/lesson/InteractiveLessonView');
     } else if (view === 'tour' || (view === 'welcome' && !tourCompleted && isRootWelcomeEntry(window.location))) {
       void import('@/features/tour/ProductTourView');
     }
-  }, [view, tourCompleted]);
+  }, [isWorkspace, view, tourCompleted]);
 
   useEffect(() => {
     let disposed = false;
@@ -533,6 +545,7 @@ export function AppRouter() {
     !isPasswordRecovery &&
     !tourCompleted &&
     isRootWelcomeEntry(window.location);
+  const ResolvedNavbar = preloadedNavbar;
   return (
     <>
       {!reserveWorkspaceNavigation && <PreferencesBar />}
@@ -540,9 +553,13 @@ export function AppRouter() {
         data-learner={reserveWorkspaceNavigation && !isAdmin ? '' : undefined}
         data-view={view}>
         {showNavigation ? (
-          <Suspense fallback={<NavbarSkeleton />}>
-            <LazyNavbar currentView={view} onNavigate={navigate} />
-          </Suspense>
+          ResolvedNavbar ? (
+            <ResolvedNavbar currentView={view} onNavigate={navigate} />
+          ) : (
+            <Suspense fallback={<NavbarSkeleton />}>
+              <LazyNavbar currentView={view} onNavigate={navigate} />
+            </Suspense>
+          )
         ) : reserveWorkspaceNavigation ? (
           <NavbarSkeleton />
         ) : null}

@@ -306,8 +306,8 @@ function hasPersistedOrCallbackSupabaseAuth(): boolean {
     }
   } catch { /* Ignore location read errors in non-browser harnesses. */ }
   try {
+    if (readStorageWithFallback(RECOVERY_USER_STORAGE_KEY)) return true;
     if (typeof localStorage !== 'undefined') {
-      if (localStorage.getItem(RECOVERY_USER_STORAGE_KEY)) return true;
       for (let i = 0; i < localStorage.length; i++) {
         const key = localStorage.key(i);
         if (key && /^sb-.*-auth-token$/i.test(key)) {

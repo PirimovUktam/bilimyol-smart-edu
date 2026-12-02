@@ -1,5 +1,5 @@
 import { translate, useTranslation } from '@/core/locales/useTranslation';
-import React, { useEffect, useRef, useState, useTransition } from 'react';
+import React, { memo, useCallback, useEffect, useRef, useState, useTransition } from 'react';
 import {
   ShieldAlert,
   PlusCircle,
@@ -73,6 +73,358 @@ function createEmptyLessonQuestion(id: string, courseId: string, skillId: string
     explanation: '',
   };
 }
+
+type TranslateFn = ReturnType<typeof useTranslation>['t'];
+
+interface AdminCourseCardProps {
+  course: AdminCourseRecord;
+  language: 'uz' | 'ru';
+  t: TranslateFn;
+  onToggleArchive: (courseId: string, currentArchived: boolean) => void;
+  onEdit: (course: AdminCourseRecord) => void;
+  onDelete: (courseId: string) => void;
+}
+
+const AdminCourseCard = memo<AdminCourseCardProps>(function AdminCourseCard({
+  course: c,
+  language,
+  t,
+  onToggleArchive,
+  onEdit,
+  onDelete,
+}) {
+  return (
+    <Card className="p-5 border-hairline flex flex-col justify-between hover:shadow-md transition-shadow">
+      <div>
+        <div className="flex items-center justify-between mb-3">
+          <span
+            className="w-10 h-10 rounded-xl flex items-center justify-center font-bold text-white shadow-sm"
+            style={{ backgroundColor: c.primaryColorHex }}
+          >
+            <BookOpen className="w-5 h-5" aria-hidden="true" />
+          </span>
+          <div className="flex items-center gap-1.5">
+            <Badge variant={c.isActive ? 'emerald' : 'slate'}>
+              {c.isActive ? t('admin.visible') : t('admin.hidden')}
+            </Badge>
+            {c.isArchived && <Badge variant="rose">{t('admin.archived')}</Badge>}
+          </div>
+        </div>
+        <h3 className="text-base font-bold text-ink">{getLocalizedCourseTitle(c, language)}</h3>
+        <p className="text-xs text-slatefine mt-1 line-clamp-2">
+          {getLocalizedCourseDescription(c, language) || t('admin.noDescription')}
+        </p>
+        <div className="mt-4 flex items-center gap-3 text-xs text-slatefine font-mono">
+          <span>ID: {c.id}</span>
+          {c.lessons.length > 0 ? (
+            <span>• {t('dynamic.lessonCount', { count: c.lessons.length })}</span>
+          ) : c.skills.length > 0 ? (
+            <span>
+              • {t('admin.skillsCount')}
+              {c.skills.length})
+            </span>
+          ) : (
+            <span>• {c.subject}</span>
+          )}
+        </div>
+      </div>
+
+      <div className="flex items-center justify-end gap-2 pt-4 border-t border-hairline mt-4">
+        <button
+          type="button"
+          onClick={() => onToggleArchive(c.id, Boolean(c.isArchived))}
+          className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg border border-hairline hover:bg-sand text-slatefine transition-colors cursor-pointer"
+          title={c.isArchived ? t('admin.unarchive') : t('admin.archive')}
+          aria-label={c.isArchived ? t('admin.unarchive') : t('admin.archive')}
+        >
+          <Archive className="w-4 h-4" aria-hidden="true" />
+        </button>
+        <Button
+          variant="outline"
+          size="sm"
+          onClick={() => onEdit(c)}
+          className="min-h-11 gap-1 text-xs"
+        >
+          <Edit3 className="w-3.5 h-3.5" aria-hidden="true" />
+          {t('admin.edit')}
+        </Button>
+        <Button
+          variant="ghost"
+          size="sm"
+          aria-label={t('admin.delete')}
+          title={t('admin.delete')}
+          onClick={() => onDelete(c.id)}
+          className="min-h-11 min-w-11 text-coral hover:bg-coral/5 dark:hover:bg-coral/30 gap-1 text-xs"
+        >
+          <Trash2 className="w-4 h-4" aria-hidden="true" />
+        </Button>
+      </div>
+    </Card>
+  );
+});
+
+interface AdminSkillRowProps {
+  skill: AdminSkillRecord;
+  t: TranslateFn;
+  onToggleArchive: (skillId: string, currentArchived: boolean) => void;
+  onEdit: (skill: AdminSkillRecord) => void;
+  onDelete: (skillId: string) => void;
+}
+
+const AdminSkillRow = memo<AdminSkillRowProps>(function AdminSkillRow({
+  skill: s,
+  t,
+  onToggleArchive,
+  onEdit,
+  onDelete,
+}) {
+  return (
+    <tr className="hover:bg-sand/40 transition-colors">
+      <td className="py-3 pl-2 font-bold text-ink font-mono">#{s.orderIndex}</td>
+      <td className="py-3 font-bold text-ink">
+        <div className="flex items-center gap-1.5">
+          <span>{s.name}</span>
+          {s.isArchived && <Badge variant="rose">{t('admin.archived')}</Badge>}
+        </div>
+      </td>
+      <td className="py-3">
+        <span className="px-2 py-0.5 rounded-md bg-sand font-mono text-[11px] font-semibold text-ink">
+          {s.code}
+        </span>
+      </td>
+      <td className="py-3 text-slatefine max-w-xs truncate">{s.description || '—'}</td>
+      <td className="py-3 pr-2 text-right">
+        <div className="flex items-center justify-end gap-1.5">
+          <button
+            type="button"
+            onClick={() => onToggleArchive(s.id, Boolean(s.isArchived))}
+            className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg border border-hairline hover:bg-sand text-slatefine transition-colors cursor-pointer"
+            title={s.isArchived ? t('admin.unarchive') : t('admin.archive')}
+            aria-label={s.isArchived ? t('admin.unarchive') : t('admin.archive')}
+          >
+            <Archive className="w-4 h-4" aria-hidden="true" />
+          </button>
+          <button
+            type="button"
+            aria-label={t('admin.edit')}
+            title={t('admin.edit')}
+            onClick={() => onEdit(s)}
+            className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg hover:bg-sand text-brand transition-colors cursor-pointer"
+          >
+            <Edit3 className="w-4 h-4" aria-hidden="true" />
+          </button>
+          <button
+            type="button"
+            aria-label={t('admin.delete')}
+            title={t('admin.delete')}
+            onClick={() => onDelete(s.id)}
+            className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg hover:bg-coral/5 text-coral transition-colors cursor-pointer"
+          >
+            <Trash2 className="w-4 h-4" aria-hidden="true" />
+          </button>
+        </div>
+      </td>
+    </tr>
+  );
+});
+
+interface AdminLessonCardProps {
+  lesson: ListedLesson;
+  editingLesson: boolean;
+  t: TranslateFn;
+  onTogglePublish: (lessonId: string, currentPublished: boolean) => void;
+  onToggleArchive: (lessonId: string, currentArchived: boolean) => void;
+  onEdit: (lesson: ListedLesson) => void;
+  onDelete: (lessonId: string) => void;
+}
+
+const AdminLessonCard = memo<AdminLessonCardProps>(function AdminLessonCard({
+  lesson: l,
+  editingLesson,
+  t,
+  onTogglePublish,
+  onToggleArchive,
+  onEdit,
+  onDelete,
+}) {
+  return (
+    <Card className="p-5 border-hairline flex flex-col justify-between hover:shadow-md transition-shadow">
+      <div>
+        <div className="flex items-center justify-between mb-2">
+          <span className="text-xs font-mono text-slatefine">
+            {t('admin.duration')}
+            {l.estimatedMinutes} {t('courses.minutes')}
+          </span>
+          <div className="flex items-center gap-1.5">
+            <Badge variant={l.isPublished ? 'emerald' : 'slate'}>
+              {l.isPublished ? t('admin.published') : t('admin.draftHidden')}
+            </Badge>
+            {l.isArchived && <Badge variant="rose">{t('admin.archived')}</Badge>}
+          </div>
+        </div>
+        <h3 className="text-base font-bold text-ink">{l.title}</h3>
+        <p className="text-xs text-slatefine mt-1 line-clamp-2">{l.summary || t('admin.noSummary')}</p>
+      </div>
+
+      <div className="flex items-center justify-between pt-4 border-t border-hairline mt-4">
+        <div className="flex items-center gap-1.5">
+          <button
+            type="button"
+            onClick={() => onTogglePublish(l.id, l.isPublished)}
+            className={`min-h-11 px-3 py-1 rounded-lg text-xs font-bold border transition-colors flex items-center gap-1 cursor-pointer ${
+              l.isPublished
+                ? 'bg-[var(--status-amber-bg)] text-[var(--status-amber-fg)] border-[var(--status-amber-border)] hover:opacity-90'
+                : 'bg-[var(--status-emerald-bg)] text-[var(--status-emerald-fg)] border-[var(--status-emerald-border)] hover:opacity-90'
+            }`}
+          >
+            {l.isPublished ? (
+              <EyeOff className="w-3.5 h-3.5" aria-hidden="true" />
+            ) : (
+              <Eye className="w-3.5 h-3.5" aria-hidden="true" />
+            )}
+            <span>{l.isPublished ? t('admin.draftAction') : t('admin.publish')}</span>
+          </button>
+          <button
+            type="button"
+            onClick={() => onToggleArchive(l.id, l.isArchived)}
+            className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg border border-hairline hover:bg-sand text-slatefine transition-colors cursor-pointer"
+            title={l.isArchived ? t('admin.unarchive') : t('admin.archive')}
+            aria-label={l.isArchived ? t('admin.unarchive') : t('admin.archive')}
+          >
+            <Archive className="w-4 h-4" aria-hidden="true" />
+          </button>
+        </div>
+
+        <div className="flex items-center gap-1.5">
+          <button
+            type="button"
+            disabled={editingLesson}
+            aria-label={t('admin.edit')}
+            title={t('admin.edit')}
+            onClick={() => onEdit(l)}
+            className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg hover:bg-sand text-brand transition-colors cursor-pointer"
+          >
+            <Edit3 className="w-4 h-4" aria-hidden="true" />
+          </button>
+          <button
+            type="button"
+            aria-label={t('admin.delete')}
+            title={t('admin.delete')}
+            onClick={() => onDelete(l.id)}
+            className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg hover:bg-coral/5 text-coral transition-colors cursor-pointer"
+          >
+            <Trash2 className="w-4 h-4" aria-hidden="true" />
+          </button>
+        </div>
+      </div>
+    </Card>
+  );
+});
+
+interface AdminQuestionCardProps {
+  question: AdminQuestionRecord;
+  index: number;
+  t: TranslateFn;
+  onToggleArchive: (questionId: string, currentArchived: boolean) => void;
+  onEdit: (question: AdminQuestionRecord) => void;
+  onDelete: (questionId: string) => void;
+}
+
+const AdminQuestionCard = memo<AdminQuestionCardProps>(function AdminQuestionCard({
+  question: q,
+  index: qIdx,
+  t,
+  onToggleArchive,
+  onEdit,
+  onDelete,
+}) {
+  return (
+    <Card className="p-4 border-hairline space-y-3 hover:border-brand/25 transition-colors">
+      <div className="flex items-start justify-between gap-4">
+        <div>
+          <div className="flex items-center gap-2 mb-1">
+            <span className="font-mono text-xs font-bold text-slatefine">#{qIdx + 1}</span>
+            <Badge variant={q.difficulty === 'easy' ? 'emerald' : q.difficulty === 'hard' ? 'rose' : 'amber'}>
+              {q.difficulty}
+            </Badge>
+            {q.isPlacement && <Badge variant="indigo">{t('admin.diagnostic')}</Badge>}
+            {q.isArchived && <Badge variant="rose">{t('admin.archived')}</Badge>}
+            <span className="text-[11px] font-mono text-slatefine">({q.skillId})</span>
+          </div>
+          <p className="text-sm font-semibold text-ink">{q.text}</p>
+          {q.formulaLatex && (
+            <div className="text-xs font-mono text-[var(--status-blue-fg)] bg-[var(--status-blue-bg)] px-2 py-0.5 rounded mt-1 inline-block">
+              {q.formulaLatex}
+            </div>
+          )}
+        </div>
+
+        <div className="flex items-center gap-1">
+          <button
+            type="button"
+            onClick={() => onToggleArchive(q.id, Boolean(q.isArchived))}
+            className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg border border-hairline hover:bg-sand text-slatefine transition-colors cursor-pointer"
+            title={q.isArchived ? t('admin.unarchive') : t('admin.archive')}
+            aria-label={q.isArchived ? t('admin.unarchive') : t('admin.archive')}
+          >
+            <Archive className="w-4 h-4" aria-hidden="true" />
+          </button>
+          <button
+            type="button"
+            aria-label={t('admin.edit')}
+            title={t('admin.edit')}
+            onClick={() => onEdit(q)}
+            className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg hover:bg-sand text-brand cursor-pointer"
+          >
+            <Edit3 className="w-4 h-4" aria-hidden="true" />
+          </button>
+          <button
+            type="button"
+            aria-label={t('admin.delete')}
+            title={t('admin.delete')}
+            onClick={() => onDelete(q.id)}
+            className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg hover:bg-coral/5 text-coral cursor-pointer"
+          >
+            <Trash2 className="w-4 h-4" aria-hidden="true" />
+          </button>
+        </div>
+      </div>
+
+      {/* Question Options */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs pt-1">
+        {q.options.map((opt, oIdx) => {
+          const isCorrect = q.correctIndex === oIdx;
+          return (
+            <div
+              key={oIdx}
+              className={`p-2 rounded-lg border flex items-center justify-between ${
+                isCorrect
+                  ? 'bg-[var(--status-emerald-bg)] border-[var(--status-emerald-border)] font-bold text-[var(--status-emerald-fg)]'
+                  : 'bg-sand/50 border-hairline text-ink'
+              }`}
+            >
+              <span>
+                {String.fromCharCode(65 + oIdx)}) {opt}
+              </span>
+              {isCorrect && (
+                <span className="flex items-center gap-0.5 text-[var(--status-emerald-fg)] text-[10px] font-black uppercase">
+                  <Check className="w-3.5 h-3.5" aria-hidden="true" />
+                  {t('assessment.correct')}
+                </span>
+              )}
+            </div>
+          );
+        })}
+      </div>
+
+      {q.explanation && (
+        <p className="text-[11px] text-slatefine italic border-t border-hairline/50 pt-2">
+          💡 <strong>{t('admin.explanation')}</strong> {q.explanation}
+        </p>
+      )}
+    </Card>
+  );
+});
 
 export const AdminDashboardView: React.FC = () => {
   const { language, t } = useTranslation();
@@ -195,24 +547,62 @@ export const AdminDashboardView: React.FC = () => {
     return () => { active = false; };
   }, [reload]);
 
+  const prevListScopeRef = useRef<string>('');
   useEffect(() => {
+    const scopeKey = `${activeTab}|${selectedCourseFilter}|${selectedSkillFilter}|${page}`;
+    const scopeChanged = prevListScopeRef.current !== scopeKey;
+    prevListScopeRef.current = scopeKey;
     setListFailed(false);
-    setHasMore(false);
-    setSkills([]);
-    setLessons([]);
-    setQuestions([]);
+    if (scopeChanged) {
+      setHasMore(false);
+      setSkills([]);
+      setLessons([]);
+      setQuestions([]);
+    }
     if (activeTab === 'courses' || !selectedCourseFilter) {
       setIsCmsLoading(false);
       return;
     }
     let active = true;
-    setIsCmsLoading(true);
-    const update = <Row,>(setRows: (rows: Row[]) => void) => ({ rows, hasMore }: { rows: Row[]; hasMore: boolean }) => {
-      if (!active) return;
-      if (!rows.length && page > 0) { setPage(page - 1); return; }
-      setRows(rows);
-      setHasMore(hasMore);
+    if (scopeChanged) {
+      setIsCmsLoading(true);
+    }
+    const reconcileRows = <Row extends { id: string }>(prev: Row[], next: Row[]): Row[] => {
+      if (prev.length === 0) return next;
+      const prevById = new Map(prev.map((item) => [item.id, item]));
+      return next.map((item) => {
+        const existing = prevById.get(item.id);
+        if (!existing) return item;
+        const keys = Object.keys(item) as Array<keyof Row>;
+        const prevKeys = Object.keys(existing) as Array<keyof Row>;
+        if (
+          keys.length === prevKeys.length &&
+          keys.every((k) => {
+            const a = existing[k];
+            const b = item[k];
+            if (Object.is(a, b)) return true;
+            if (Array.isArray(a) && Array.isArray(b)) {
+              return a.length === b.length && a.every((v, idx) => Object.is(v, b[idx]));
+            }
+            return false;
+          })
+        ) {
+          return existing;
+        }
+        return item;
+      });
     };
+    const update =
+      <Row extends { id: string }>(setRows: React.Dispatch<React.SetStateAction<Row[]>>) =>
+      ({ rows, hasMore }: { rows: Row[]; hasMore: boolean }) => {
+        if (!active) return;
+        if (!rows.length && page > 0) {
+          setPage(page - 1);
+          return;
+        }
+        setRows((prev) => reconcileRows(prev, rows));
+        setHasMore(hasMore);
+      };
     const request = activeTab === 'skills'
       ? adminContentService.getSkills(selectedCourseFilter, page).then(update(setSkills))
       : activeTab === 'lessons'
@@ -257,23 +647,32 @@ export const AdminDashboardView: React.FC = () => {
     }
   };
 
-  const handleToggleCourseArchive = async (courseId: string, current: boolean) => {
+  const handleToggleCourseArchive = useCallback(async (courseId: string, current: boolean) => {
     try {
       await adminContentService.toggleCourseArchive(courseId, !current);
+      setCourses((prev) =>
+        prev.map((c) => (c.id === courseId ? { ...c, isArchived: !current, isActive: current } : c)),
+      );
       refresh();
     } catch (err: unknown) {
       setStatusMsg({ text: err instanceof Error ? err.message : t('admin.error'), isError: true });
     }
-  };
+  }, [t]);
 
-  const handleDeleteCourse = (courseId: string) => {
+  const handleEditCourse = useCallback((c: AdminCourseRecord) => {
+    setCourseForm({ ...c });
+    setStatusMsg(null);
+    setShowCourseModal(true);
+  }, []);
+
+  const handleDeleteCourse = useCallback((courseId: string) => {
     setStatusMsg(null);
     setPendingDelete({
       kind: 'course',
       id: courseId,
       message: t('admin.confirmCourseDelete'),
     });
-  };
+  }, [t]);
 
   // Handlers for Skills CMS
   const handleSaveSkill = async (e: React.FormEvent) => {
@@ -292,23 +691,29 @@ export const AdminDashboardView: React.FC = () => {
     }
   };
 
-  const handleToggleSkillArchive = async (skillId: string, current: boolean) => {
+  const handleToggleSkillArchive = useCallback(async (skillId: string, current: boolean) => {
     try {
       await adminContentService.toggleSkillArchive(skillId, !current);
+      setSkills((prev) => prev.map((s) => (s.id === skillId ? { ...s, isArchived: !current } : s)));
       refresh();
     } catch (err: unknown) {
       setStatusMsg({ text: err instanceof Error ? err.message : t('admin.error'), isError: true });
     }
-  };
+  }, [t]);
 
-  const handleDeleteSkill = (skillId: string) => {
+  const handleEditSkill = useCallback((s: AdminSkillRecord) => {
+    setSkillForm({ ...s });
+    setShowSkillModal(true);
+  }, []);
+
+  const handleDeleteSkill = useCallback((skillId: string) => {
     setStatusMsg(null);
     setPendingDelete({
       kind: 'skill',
       id: skillId,
       message: t('admin.confirmSkillDelete'),
     });
-  };
+  }, [t]);
 
   // Handlers for Lessons CMS
   const handleSaveLesson = async (e: React.FormEvent) => {
@@ -364,32 +769,52 @@ export const AdminDashboardView: React.FC = () => {
     }
   };
 
-  const handleTogglePublish = async (lessonId: string, current: boolean) => {
+  const handleTogglePublish = useCallback(async (lessonId: string, current: boolean) => {
     try {
       await adminContentService.toggleLessonPublish(lessonId, !current);
+      setLessons((prev) => prev.map((l) => (l.id === lessonId ? { ...l, isPublished: !current } : l)));
       refresh();
     } catch (err: unknown) {
       setStatusMsg({ text: err instanceof Error ? err.message : t('admin.error'), isError: true });
     }
-  };
+  }, [t]);
 
-  const handleToggleArchive = async (lessonId: string, current: boolean) => {
+  const handleToggleArchive = useCallback(async (lessonId: string, current: boolean) => {
     try {
       await adminContentService.toggleLessonArchive(lessonId, !current);
+      setLessons((prev) => prev.map((l) => (l.id === lessonId ? { ...l, isArchived: !current } : l)));
       refresh();
     } catch (err: unknown) {
       setStatusMsg({ text: err instanceof Error ? err.message : t('admin.error'), isError: true });
     }
-  };
+  }, [t]);
 
-  const handleDeleteLesson = (lessonId: string) => {
+  const handleEditLesson = useCallback(async (l: ListedLesson) => {
+    setEditingLesson(true);
+    setStatusMsg(null);
+    try {
+      const details = await adminContentService.getLessonDetails(l.id);
+      setLessonForm({
+        ...l,
+        steps: details.steps,
+        reinforcementExercise: details.reinforcementExercise,
+      });
+      setShowLessonModal(true);
+    } catch {
+      setStatusMsg({ text: t('admin.loadFailed'), isError: true });
+    } finally {
+      setEditingLesson(false);
+    }
+  }, [t]);
+
+  const handleDeleteLesson = useCallback((lessonId: string) => {
     setStatusMsg(null);
     setPendingDelete({
       kind: 'lesson',
       id: lessonId,
       message: t('admin.confirmLessonDelete'),
     });
-  };
+  }, [t]);
 
   // Handlers for Questions CMS
   const handleSaveQuestion = async (e: React.FormEvent) => {
@@ -425,23 +850,43 @@ export const AdminDashboardView: React.FC = () => {
     }
   };
 
-  const handleToggleQuestionArchive = async (questionId: string, current: boolean) => {
+  const handleToggleQuestionArchive = useCallback(async (questionId: string, current: boolean) => {
     try {
       await adminContentService.toggleQuestionArchive(questionId, !current);
+      setQuestions((prev) => prev.map((q) => (q.id === questionId ? { ...q, isArchived: !current } : q)));
       refresh();
     } catch (err: unknown) {
       setStatusMsg({ text: err instanceof Error ? err.message : t('admin.error'), isError: true });
     }
-  };
+  }, [t]);
 
-  const handleDeleteQuestion = (questionId: string) => {
+  const handleEditQuestion = useCallback((q: AdminQuestionRecord) => {
+    setQuestionForm({
+      id: q.id,
+      courseId: q.courseId,
+      skillId: q.skillId,
+      text: q.text,
+      option0: q.options[0] || '',
+      option1: q.options[1] || '',
+      option2: q.options[2] || '',
+      option3: q.options[3] || '',
+      correctIndex: typeof q.correctIndex === 'number' ? q.correctIndex : 0,
+      difficulty: (q.difficulty as 'easy' | 'medium' | 'hard') || 'medium',
+      explanation: q.explanation || '',
+      formulaLatex: q.formulaLatex || '',
+      isPlacement: q.isPlacement ?? false,
+    });
+    setShowQuestionModal(true);
+  }, []);
+
+  const handleDeleteQuestion = useCallback((questionId: string) => {
     setStatusMsg(null);
     setPendingDelete({
       kind: 'question',
       id: questionId,
       message: t('admin.confirmQuestionDelete'),
     });
-  };
+  }, [t]);
 
   const handleConfirmDelete = async () => {
     if (!pendingDelete || deletingRef.current) return;
@@ -633,66 +1078,15 @@ export const AdminDashboardView: React.FC = () => {
           ) : (
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
               {courses.map((c) => (
-                <Card key={c.id} className="p-5 border-hairline flex flex-col justify-between hover:shadow-md transition-shadow">
-                  <div>
-                    <div className="flex items-center justify-between mb-3">
-                      <span className="w-10 h-10 rounded-xl flex items-center justify-center font-bold text-white shadow-sm" style={{ backgroundColor: c.primaryColorHex }}>
-                        <BookOpen className="w-5 h-5" aria-hidden="true" />
-                      </span>
-                      <div className="flex items-center gap-1.5">
-                        <Badge variant={c.isActive ? 'emerald' : 'slate'}>
-                          {c.isActive ? t('admin.visible') : t('admin.hidden')}
-                        </Badge>
-                        {c.isArchived && <Badge variant="rose">{t('admin.archived')}</Badge>}
-                      </div>
-                    </div>
-                    <h3 className="text-base font-bold text-ink">{getLocalizedCourseTitle(c, language)}</h3>
-                    <p className="text-xs text-slatefine mt-1 line-clamp-2">{getLocalizedCourseDescription(c, language) || t('admin.noDescription')}</p>
-                    <div className="mt-4 flex items-center gap-3 text-xs text-slatefine font-mono">
-                      <span>ID: {c.id}</span>
-                      {c.lessons.length > 0 ? (
-                        <span>• {t('dynamic.lessonCount', { count: c.lessons.length })}</span>
-                      ) : c.skills.length > 0 ? (
-                        <span>• {t('admin.skillsCount')}{c.skills.length})</span>
-                      ) : (
-                        <span>• {c.subject}</span>
-                      )}
-                    </div>
-                  </div>
-
-                  <div className="flex items-center justify-end gap-2 pt-4 border-t border-hairline mt-4">
-                    <button
-                      type="button"
-                      onClick={() => handleToggleCourseArchive(c.id, Boolean(c.isArchived))}
-                      className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg border border-hairline hover:bg-sand text-slatefine transition-colors cursor-pointer"
-                      title={c.isArchived ? t('admin.unarchive') : t('admin.archive')}
-                      aria-label={c.isArchived ? t('admin.unarchive') : t('admin.archive')}
-                    >
-                      <Archive className="w-4 h-4" aria-hidden="true" />
-                    </button>
-                    <Button
-                      variant="outline"
-                      size="sm"
-                      onClick={() => {
-                        setCourseForm({ ...c });
-                        setStatusMsg(null);
-                        setShowCourseModal(true);
-                      }}
-                      className="min-h-11 gap-1 text-xs"
-                    >
-                      <Edit3 className="w-3.5 h-3.5" aria-hidden="true" />{t('admin.edit')}</Button>
-                    <Button
-                      variant="ghost"
-                      size="sm"
-                      aria-label={t('admin.delete')}
-                      title={t('admin.delete')}
-                      onClick={() => handleDeleteCourse(c.id)}
-                      className="min-h-11 min-w-11 text-coral hover:bg-coral/5 dark:hover:bg-coral/30 gap-1 text-xs"
-                    >
-                      <Trash2 className="w-4 h-4" aria-hidden="true" />
-                    </Button>
-                  </div>
-                </Card>
+                <AdminCourseCard
+                  key={c.id}
+                  course={c}
+                  language={language}
+                  t={t}
+                  onToggleArchive={handleToggleCourseArchive}
+                  onEdit={handleEditCourse}
+                  onDelete={handleDeleteCourse}
+                />
               ))}
             </div>
           )}
@@ -756,55 +1150,14 @@ export const AdminDashboardView: React.FC = () => {
                 </thead>
                 <tbody className="divide-y divide-hairline/40">
                   {skills.map((s) => (
-                    <tr key={s.id} className="hover:bg-sand/40 transition-colors">
-                      <td className="py-3 pl-2 font-bold text-ink font-mono">#{s.orderIndex}</td>
-                      <td className="py-3 font-bold text-ink">
-                        <div className="flex items-center gap-1.5">
-                          <span>{s.name}</span>
-                          {s.isArchived && <Badge variant="rose">{t('admin.archived')}</Badge>}
-                        </div>
-                      </td>
-                      <td className="py-3">
-                        <span className="px-2 py-0.5 rounded-md bg-sand font-mono text-[11px] font-semibold text-ink">
-                          {s.code}
-                        </span>
-                      </td>
-                      <td className="py-3 text-slatefine max-w-xs truncate">{s.description || '—'}</td>
-                      <td className="py-3 pr-2 text-right">
-                        <div className="flex items-center justify-end gap-1.5">
-                          <button
-                            type="button"
-                            onClick={() => handleToggleSkillArchive(s.id, Boolean(s.isArchived))}
-                            className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg border border-hairline hover:bg-sand text-slatefine transition-colors cursor-pointer"
-                            title={s.isArchived ? t('admin.unarchive') : t('admin.archive')}
-                            aria-label={s.isArchived ? t('admin.unarchive') : t('admin.archive')}
-                          >
-                            <Archive className="w-4 h-4" aria-hidden="true" />
-                          </button>
-                          <button
-                            type="button"
-                            aria-label={t('admin.edit')}
-                            title={t('admin.edit')}
-                            onClick={() => {
-                              setSkillForm({ ...s });
-                              setShowSkillModal(true);
-                            }}
-                            className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg hover:bg-sand text-brand transition-colors cursor-pointer"
-                          >
-                            <Edit3 className="w-4 h-4" aria-hidden="true" />
-                          </button>
-                          <button
-                            type="button"
-                            aria-label={t('admin.delete')}
-                            title={t('admin.delete')}
-                            onClick={() => handleDeleteSkill(s.id)}
-                            className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg hover:bg-coral/5 text-coral transition-colors cursor-pointer"
-                          >
-                            <Trash2 className="w-4 h-4" aria-hidden="true" />
-                          </button>
-                        </div>
-                      </td>
-                    </tr>
+                    <AdminSkillRow
+                      key={s.id}
+                      skill={s}
+                      t={t}
+                      onToggleArchive={handleToggleSkillArchive}
+                      onEdit={handleEditSkill}
+                      onDelete={handleDeleteSkill}
+                    />
                   ))}
                 </tbody>
               </table>
@@ -871,84 +1224,16 @@ export const AdminDashboardView: React.FC = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {lessons.map((l) => (
-              <Card key={l.id} className="p-5 border-hairline flex flex-col justify-between hover:shadow-md transition-shadow">
-                <div>
-                  <div className="flex items-center justify-between mb-2">
-                    <span className="text-xs font-mono text-slatefine">{t('admin.duration')}{l.estimatedMinutes} {t('courses.minutes')}</span>
-                    <div className="flex items-center gap-1.5">
-                      <Badge variant={l.isPublished ? 'emerald' : 'slate'}>
-                        {l.isPublished ? t('admin.published') : t('admin.draftHidden')}
-                      </Badge>
-                      {l.isArchived && <Badge variant="rose">{t('admin.archived')}</Badge>}
-                    </div>
-                  </div>
-                  <h3 className="text-base font-bold text-ink">{l.title}</h3>
-                  <p className="text-xs text-slatefine mt-1 line-clamp-2">{l.summary || t('admin.noSummary')}</p>
-
-                </div>
-
-                <div className="flex items-center justify-between pt-4 border-t border-hairline mt-4">
-                  <div className="flex items-center gap-1.5">
-                    <button
-                      type="button"
-                      onClick={() => handleTogglePublish(l.id, l.isPublished)}
-                      className={`min-h-11 px-3 py-1 rounded-lg text-xs font-bold border transition-colors flex items-center gap-1 cursor-pointer ${
-                        l.isPublished
-                          ? 'bg-[var(--status-amber-bg)] text-[var(--status-amber-fg)] border-[var(--status-amber-border)] hover:opacity-90'
-                          : 'bg-[var(--status-emerald-bg)] text-[var(--status-emerald-fg)] border-[var(--status-emerald-border)] hover:opacity-90'
-                      }`}
-                    >
-                      {l.isPublished ? <EyeOff className="w-3.5 h-3.5" aria-hidden="true" /> : <Eye className="w-3.5 h-3.5" aria-hidden="true" />}
-                      <span>{l.isPublished ? t('admin.draftAction') : t('admin.publish')}</span>
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => handleToggleArchive(l.id, l.isArchived)}
-                      className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg border border-hairline hover:bg-sand text-slatefine transition-colors cursor-pointer"
-                      title={l.isArchived ? t('admin.unarchive') : t('admin.archive')}
-                      aria-label={l.isArchived ? t('admin.unarchive') : t('admin.archive')}
-                    >
-                      <Archive className="w-4 h-4" aria-hidden="true" />
-                    </button>
-                  </div>
-
-                  <div className="flex items-center gap-1.5">
-                    <button
-                      type="button"
-                      disabled={editingLesson}
-                      aria-label={t('admin.edit')}
-                      title={t('admin.edit')}
-                      onClick={async () => {
-                        setEditingLesson(true);
-                        setStatusMsg(null);
-                        try {
-                          const details = await adminContentService.getLessonDetails(l.id);
-                          setLessonForm({
-                            ...l,
-                            steps: details.steps,
-                            reinforcementExercise: details.reinforcementExercise,
-                          });
-                          setShowLessonModal(true);
-                        } catch {
-                          setStatusMsg({ text: t('admin.loadFailed'), isError: true });
-                        } finally { setEditingLesson(false); }
-                      }}
-                      className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg hover:bg-sand text-brand transition-colors cursor-pointer"
-                    >
-                      <Edit3 className="w-4 h-4" aria-hidden="true" />
-                    </button>
-                    <button
-                      type="button"
-                      aria-label={t('admin.delete')}
-                      title={t('admin.delete')}
-                      onClick={() => handleDeleteLesson(l.id)}
-                      className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg hover:bg-coral/5 text-coral transition-colors cursor-pointer"
-                    >
-                      <Trash2 className="w-4 h-4" aria-hidden="true" />
-                    </button>
-                  </div>
-                </div>
-              </Card>
+              <AdminLessonCard
+                key={l.id}
+                lesson={l}
+                editingLesson={editingLesson}
+                t={t}
+                onTogglePublish={handleTogglePublish}
+                onToggleArchive={handleToggleArchive}
+                onEdit={handleEditLesson}
+                onDelete={handleDeleteLesson}
+              />
             ))}
           </div>
 
@@ -1031,107 +1316,15 @@ export const AdminDashboardView: React.FC = () => {
 
           <div className="space-y-3">
             {questions.map((q, qIdx) => (
-              <Card key={q.id} className="p-4 border-hairline space-y-3 hover:border-brand/25 transition-colors">
-                <div className="flex items-start justify-between gap-4">
-                  <div>
-                    <div className="flex items-center gap-2 mb-1">
-                      <span className="font-mono text-xs font-bold text-slatefine">#{qIdx + 1}</span>
-                      <Badge
-                        variant={q.difficulty === 'easy' ? 'emerald' : q.difficulty === 'hard' ? 'rose' : 'amber'}
-                      >
-                        {q.difficulty}
-                      </Badge>
-                      {q.isPlacement && <Badge variant="indigo">{t('admin.diagnostic')}</Badge>}
-                      {q.isArchived && <Badge variant="rose">{t('admin.archived')}</Badge>}
-                      <span className="text-[11px] font-mono text-slatefine">({q.skillId})</span>
-                    </div>
-                    <p className="text-sm font-semibold text-ink">{q.text}</p>
-                    {q.formulaLatex && (
-                      <div className="text-xs font-mono text-[var(--status-blue-fg)] bg-[var(--status-blue-bg)] px-2 py-0.5 rounded mt-1 inline-block">
-                        {q.formulaLatex}
-                      </div>
-                    )}
-                  </div>
-
-                  <div className="flex items-center gap-1">
-                    <button
-                      type="button"
-                      onClick={() => handleToggleQuestionArchive(q.id, Boolean(q.isArchived))}
-                      className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg border border-hairline hover:bg-sand text-slatefine transition-colors cursor-pointer"
-                      title={q.isArchived ? t('admin.unarchive') : t('admin.archive')}
-                      aria-label={q.isArchived ? t('admin.unarchive') : t('admin.archive')}
-                    >
-                      <Archive className="w-4 h-4" aria-hidden="true" />
-                    </button>
-                    <button
-                      type="button"
-                      aria-label={t('admin.edit')}
-                      title={t('admin.edit')}
-                      onClick={() => {
-                        setQuestionForm({
-                          id: q.id,
-                          courseId: q.courseId,
-                          skillId: q.skillId,
-                          text: q.text,
-                          option0: q.options[0] || '',
-                          option1: q.options[1] || '',
-                          option2: q.options[2] || '',
-                          option3: q.options[3] || '',
-                          correctIndex: typeof q.correctIndex === 'number' ? q.correctIndex : 0,
-                          difficulty: (q.difficulty as 'easy' | 'medium' | 'hard') || 'medium',
-                          explanation: q.explanation || '',
-                          formulaLatex: q.formulaLatex || '',
-                          isPlacement: q.isPlacement ?? false,
-                        });
-                        setShowQuestionModal(true);
-                      }}
-                      className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg hover:bg-sand text-brand cursor-pointer"
-                    >
-                      <Edit3 className="w-4 h-4" aria-hidden="true" />
-                    </button>
-                    <button
-                      type="button"
-                      aria-label={t('admin.delete')}
-                      title={t('admin.delete')}
-                      onClick={() => handleDeleteQuestion(q.id)}
-                      className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg hover:bg-coral/5 text-coral cursor-pointer"
-                    >
-                      <Trash2 className="w-4 h-4" aria-hidden="true" />
-                    </button>
-                  </div>
-                </div>
-
-                {/* Question Options */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs pt-1">
-                  {q.options.map((opt, oIdx) => {
-                    const isCorrect = q.correctIndex === oIdx;
-                    return (
-                      <div
-                        key={oIdx}
-                        className={`p-2 rounded-lg border flex items-center justify-between ${
-                          isCorrect
-                            ? 'bg-[var(--status-emerald-bg)] border-[var(--status-emerald-border)] font-bold text-[var(--status-emerald-fg)]'
-                            : 'bg-sand/50 border-hairline text-ink'
-                        }`}
-                      >
-                        <span>
-                          {String.fromCharCode(65 + oIdx)}) {opt}
-                        </span>
-                        {isCorrect && (
-                          <span className="flex items-center gap-0.5 text-[var(--status-emerald-fg)] text-[10px] font-black uppercase">
-                            <Check className="w-3.5 h-3.5" aria-hidden="true" />{t('assessment.correct')}</span>
-                        )}
-                      </div>
-                    );
-                  })}
-                </div>
-
-                {q.explanation && (
-                  <p className="text-[11px] text-slatefine italic border-t border-hairline/50 pt-2">
-                    💡 <strong>{t('admin.explanation')}</strong> {q.explanation}
-                  </p>
-                )}
-              </Card>
+              <AdminQuestionCard
+                key={q.id}
+                question={q}
+                index={qIdx}
+                t={t}
+                onToggleArchive={handleToggleQuestionArchive}
+                onEdit={handleEditQuestion}
+                onDelete={handleDeleteQuestion}
+              />
             ))}
 
             {showCmsLoading ? (

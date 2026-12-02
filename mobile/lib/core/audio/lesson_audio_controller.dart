@@ -231,8 +231,10 @@ class JustAudioLessonController implements LessonAudioController {
   Duration? _pendingFallbackDuration;
   bool _isLazyPrepared = false;
   bool _assetLoaded = false;
+  bool _pendingPlay = false;
   bool _disposed = false;
   int _loadGeneration = 0;
+  int _playGeneration = 0;
 
   JustAudioLessonController({AudioPlayer? player}) {
     if (player != null) {
@@ -310,7 +312,9 @@ class JustAudioLessonController implements LessonAudioController {
   LessonAudioState get state => _state;
 
   bool get isActivelyPlayingOrBuffering =>
-      _state.isPlaying || (!_disposed && (_player?.playing ?? false));
+      _pendingPlay ||
+      _state.isPlaying ||
+      (!_disposed && (_player?.playing ?? false));
 
   @override
   Stream<LessonAudioState> get stateStream => _stateController.stream;
@@ -332,6 +336,8 @@ class JustAudioLessonController implements LessonAudioController {
   }) async {
     if (_disposed) return;
     _loadGeneration++;
+    _playGeneration++;
+    _pendingPlay = false;
     _assetLoaded = false;
     _isLazyPrepared = true;
     _pendingAssetPath = assetPath;
@@ -455,57 +461,95 @@ class JustAudioLessonController implements LessonAudioController {
   @override
   Future<void> play() async {
     if (_disposed) return;
-    if (!_assetLoaded) {
-      if (_state.hasError && !_isLazyPrepared) return;
-      final ok = await _ensureLoadedForPlayback();
-      if (!ok) return;
-    }
-    if (_state.assetPath == null) return;
-    await LessonAudioFocusCoordinator.instance.claimFocus(this);
-    if (_disposed) return;
-    if (_state.hasError) {
-      _emit(_state.copyWith(status: LessonAudioStatus.ready, clearError: true));
-    }
+    if (!_assetLoaded && _state.hasError && !_isLazyPrepared) return;
+    if ((_pendingAssetPath ?? _state.assetPath) == null) return;
+
+    final playGen = ++_playGeneration;
+    _pendingPlay = true;
+    bool isPlayCurrent() =>
+        !_disposed &&
+        playGen == _playGeneration &&
+        identical(LessonAudioFocusCoordinator.instance.activeController, this);
+
     try {
+      await LessonAudioFocusCoordinator.instance.claimFocus(this);
+      if (!isPlayCurrent()) return;
+
+      if (!_assetLoaded) {
+        final ok = await _ensureLoadedForPlayback();
+        if (!ok || !isPlayCurrent()) {
+          if (!ok) {
+            LessonAudioFocusCoordinator.instance.releaseFocus(this);
+          }
+          return;
+        }
+      }
+      if (_state.assetPath == null || !isPlayCurrent()) return;
+      if (_state.hasError) {
+        _emit(_state.copyWith(status: LessonAudioStatus.ready, clearError: true));
+      }
       final player = _ensurePlayer();
       if (_state.status == LessonAudioStatus.completed) {
         await player.seek(Duration.zero);
+        if (!isPlayCurrent()) return;
       }
       await player.play();
     } on PlayerException catch (e) {
       LessonAudioFocusCoordinator.instance.releaseFocus(this);
-      _emit(
-        _state.copyWith(
-          status: LessonAudioStatus.error,
-          errorMessage: e.message ?? 'Audio ijro etilmadi.',
-          errorCode: LessonAudioErrorCode.playFailed,
-        ),
-      );
+      if (!_disposed && playGen == _playGeneration) {
+        _emit(
+          _state.copyWith(
+            status: LessonAudioStatus.error,
+            errorMessage: e.message ?? 'Audio ijro etilmadi.',
+            errorCode: LessonAudioErrorCode.playFailed,
+          ),
+        );
+      }
     } on PlatformException catch (e) {
       LessonAudioFocusCoordinator.instance.releaseFocus(this);
-      _emit(
-        _state.copyWith(
-          status: LessonAudioStatus.error,
-          errorMessage: e.message ?? 'Audio ijro etilmadi.',
-          errorCode: LessonAudioErrorCode.playFailed,
-        ),
-      );
+      if (!_disposed && playGen == _playGeneration) {
+        _emit(
+          _state.copyWith(
+            status: LessonAudioStatus.error,
+            errorMessage: e.message ?? 'Audio ijro etilmadi.',
+            errorCode: LessonAudioErrorCode.playFailed,
+          ),
+        );
+      }
     } catch (_) {
       LessonAudioFocusCoordinator.instance.releaseFocus(this);
-      _emit(
-        _state.copyWith(
-          status: LessonAudioStatus.error,
-          errorMessage: 'Audio ijro etilmadi.',
-          errorCode: LessonAudioErrorCode.playFailed,
-        ),
-      );
+      if (!_disposed && playGen == _playGeneration) {
+        _emit(
+          _state.copyWith(
+            status: LessonAudioStatus.error,
+            errorMessage: 'Audio ijro etilmadi.',
+            errorCode: LessonAudioErrorCode.playFailed,
+          ),
+        );
+      }
+    } finally {
+      if (playGen == _playGeneration) {
+        _pendingPlay = false;
+      }
     }
   }
 
   @override
   Future<void> pause() async {
     if (_disposed) return;
+    _playGeneration++;
+    _pendingPlay = false;
     LessonAudioFocusCoordinator.instance.releaseFocus(this);
+    if (_state.status == LessonAudioStatus.loading && !_assetLoaded) {
+      _emit(
+        _state.copyWith(
+          status: _isLazyPrepared
+              ? LessonAudioStatus.ready
+              : LessonAudioStatus.idle,
+        ),
+      );
+      return;
+    }
     final player = _player;
     if (player == null) return;
     try {
@@ -518,30 +562,52 @@ class JustAudioLessonController implements LessonAudioController {
   @override
   Future<void> replay() async {
     if (_disposed) return;
-    if (!_assetLoaded) {
-      if (_state.hasError && !_isLazyPrepared) return;
-      final ok = await _ensureLoadedForPlayback();
-      if (!ok) return;
-    }
-    if (_state.assetPath == null) return;
-    await LessonAudioFocusCoordinator.instance.claimFocus(this);
-    if (_disposed) return;
-    if (_state.hasError) {
-      _emit(_state.copyWith(status: LessonAudioStatus.ready, clearError: true));
-    }
+    if (!_assetLoaded && _state.hasError && !_isLazyPrepared) return;
+    if ((_pendingAssetPath ?? _state.assetPath) == null) return;
+
+    final playGen = ++_playGeneration;
+    _pendingPlay = true;
+    bool isPlayCurrent() =>
+        !_disposed &&
+        playGen == _playGeneration &&
+        identical(LessonAudioFocusCoordinator.instance.activeController, this);
+
     try {
+      await LessonAudioFocusCoordinator.instance.claimFocus(this);
+      if (!isPlayCurrent()) return;
+
+      if (!_assetLoaded) {
+        final ok = await _ensureLoadedForPlayback();
+        if (!ok || !isPlayCurrent()) {
+          if (!ok) {
+            LessonAudioFocusCoordinator.instance.releaseFocus(this);
+          }
+          return;
+        }
+      }
+      if (_state.assetPath == null || !isPlayCurrent()) return;
+      if (_state.hasError) {
+        _emit(_state.copyWith(status: LessonAudioStatus.ready, clearError: true));
+      }
       final player = _ensurePlayer();
       await player.seek(Duration.zero);
+      if (!isPlayCurrent()) return;
       await player.play();
     } catch (_) {
       LessonAudioFocusCoordinator.instance.releaseFocus(this);
-      _emit(
-        _state.copyWith(
-          status: LessonAudioStatus.error,
-          errorMessage: 'Audio qayta ijro etilmadi.',
-          errorCode: LessonAudioErrorCode.replayFailed,
-        ),
-      );
+      if (!_disposed && playGen == _playGeneration) {
+        _emit(
+          _state.copyWith(
+            status: LessonAudioStatus.error,
+            errorMessage: 'Audio qayta ijro etilmadi.',
+            errorCode: LessonAudioErrorCode.replayFailed,
+          ),
+        );
+      }
+    } finally {
+      if (playGen == _playGeneration) {
+        _pendingPlay = false;
+      }
     }
   }
 
@@ -582,6 +648,8 @@ class JustAudioLessonController implements LessonAudioController {
   @override
   Future<void> stop() async {
     if (_disposed) return;
+    _playGeneration++;
+    _pendingPlay = false;
     LessonAudioFocusCoordinator.instance.releaseFocus(this);
     final stopGen = ++_loadGeneration;
     try {
@@ -607,6 +675,8 @@ class JustAudioLessonController implements LessonAudioController {
   Future<void> dispose() async {
     if (_disposed) return;
     _disposed = true;
+    _pendingPlay = false;
+    _playGeneration++;
     _loadGeneration++;
     LessonAudioFocusCoordinator.instance.releaseFocus(this);
     for (final sub in _subscriptions) {

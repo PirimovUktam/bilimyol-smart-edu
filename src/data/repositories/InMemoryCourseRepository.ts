@@ -4,7 +4,6 @@ import { Skill } from '@/domain/entities/Skill';
 import { Question } from '@/domain/entities/Question';
 import { SEED_COURSES } from '../datasources/courses';
 import { SEED_SKILLS } from '../datasources/skills';
-import { PLACEMENT_QUESTIONS } from '../datasources/questions';
 
 export class InMemoryCourseRepository implements ICourseRepository {
   async getAllCourses(): Promise<Course[]> {
@@ -21,6 +20,7 @@ export class InMemoryCourseRepository implements ICourseRepository {
   }
 
   async getPlacementQuestions(courseId: string): Promise<Question[]> {
+    const { PLACEMENT_QUESTIONS } = await import('../datasources/questions');
     return PLACEMENT_QUESTIONS[courseId] ? [...PLACEMENT_QUESTIONS[courseId]] : [];
   }
 }

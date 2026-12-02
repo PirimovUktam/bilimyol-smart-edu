@@ -30,7 +30,8 @@ import type { InMemoryLearnerRepository } from './InMemoryLearnerRepository';
 import { supabaseLessonRepository } from './SupabaseLessonRepository';
 import { isDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import { registerSessionResetHandler } from '@/core/runtime/sessionReset';
-import { supabase, isSupabaseConfigured } from '../../core/config/supabase';
+import * as supabaseConfig from '../../core/config/supabase';
+import { isSupabaseConfigured } from '../../core/config/supabase';
 
 /**
  * Resolves which course a lesson belongs to: explicit caller context first,
@@ -168,10 +169,15 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
   private demoReminders = true;
   private srsQueue: Promise<unknown> = Promise.resolve();
 
+  private async getClient() {
+    return supabaseConfig.supabase ?? supabaseConfig.getSupabaseClient();
+  }
+
   async getLearningReminders(): Promise<boolean> {
     if (isDemoRuntimeActive() || !isSupabaseConfigured) return this.demoReminders;
     const user = await this.requireAuthenticatedUser();
-    const { data, error } = await supabase.from('user_preferences').select('notifications_enabled')
+    const client = await this.getClient();
+    const { data, error } = await client.from('user_preferences').select('notifications_enabled')
       .eq('user_id', user.id).maybeSingle();
     if (error) throw error;
     return data?.notifications_enabled ?? true;
@@ -182,7 +188,8 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
       this.demoReminders = enabled;
       return enabled;
     }
-    const { data, error } = await supabase.rpc('set_learning_reminders', { p_enabled: enabled });
+    const client = await this.getClient();
+    const { data, error } = await client.rpc('set_learning_reminders', { p_enabled: enabled });
     if (error || typeof data !== 'boolean') throw error ?? new Error('Eslatma sozlamasi saqlanmadi.');
     return data;
   }
@@ -208,7 +215,8 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
   }
 
   private async requireAuthenticatedUser() {
-    const { data, error } = await supabase.auth.getUser();
+    const client = await this.getClient();
+    const { data, error } = await client.auth.getUser();
     if (error) throw error;
     if (!data.user) throw new Error('Autentifikatsiyadan o‘tilmagan.');
     return data.user;
@@ -225,9 +233,10 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
 
     try {
       const user = await this.requireAuthenticatedUser();
+      const client = await this.getClient();
 
       // Fetch user profile from public.profiles table
-      let { data: userProfileData, error: profileError } = await supabase
+      let { data: userProfileData, error: profileError } = await client
         .from('profiles')
         .select('id, first_name, last_name, display_name, email, avatar_url, created_at, updated_at')
         .eq('id', user.id)
@@ -251,14 +260,14 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
         // Existing profiles permit only safe-column UPDATE. A normal upsert
         // also updates id/email and fails the anti-escalation column grants.
         const provision = userProfileData
-          ? supabase.from('profiles').update(editableProfile).eq('id', user.id)
-          : supabase.from('profiles').upsert(
+          ? client.from('profiles').update(editableProfile).eq('id', user.id)
+          : client.from('profiles').upsert(
               { id: user.id, email: user.email || '', ...editableProfile },
               { onConflict: 'id', ignoreDuplicates: true }
             );
         const { error: provisionError } = await provision;
         if (provisionError) throw provisionError;
-        const { data: provisioned, error: readError } = await supabase.from('profiles')
+        const { data: provisioned, error: readError } = await client.from('profiles')
           .select('id, first_name, last_name, display_name, email, avatar_url, created_at, updated_at')
           .eq('id', user.id).single();
         if (readError) throw readError;
@@ -266,8 +275,8 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
       }
 
       const [learner, gamification, scoreRows, progressRows, reinfRows] = await Promise.all([
-        supabase.from('learner_profiles').select('*').eq('user_id', user.id).maybeSingle(),
-        supabase.from('gamification_profiles').select('*').eq('user_id', user.id).maybeSingle(),
+        client.from('learner_profiles').select('*').eq('user_id', user.id).maybeSingle(),
+        client.from('gamification_profiles').select('*').eq('user_id', user.id).maybeSingle(),
         fetchAllPostgrestPages<{
           course_id: string;
           skill_id: string;
@@ -278,14 +287,14 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
           attempt_count?: number | null;
           confidence?: number | string | null;
         }>(() =>
-          supabase
+          client
             .from('learner_skill_scores')
             .select('*')
             .eq('user_id', user.id)
             .order('id', { ascending: true }) as never,
         ),
         fetchAllPostgrestPages<{ lesson_id: string; status: string }>(() =>
-          supabase
+          client
             .from('lesson_progress')
             .select('lesson_id, status')
             .eq('user_id', user.id)
@@ -293,7 +302,7 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
             .order('lesson_id', { ascending: true }) as never,
         ),
         fetchAllPostgrestPages<{ reinforcement_node_id: string; is_correct: boolean }>(() =>
-          supabase
+          client
             .from('reinforcement_attempts')
             .select('reinforcement_node_id, is_correct')
             .eq('user_id', user.id)
@@ -314,7 +323,7 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
           completedLessonIds,
           (chunk) =>
             fetchAllPostgrestPages<{ id: string; target_lesson_id: string | null }>(() =>
-              supabase
+              client
                 .from('roadmap_nodes')
                 .select('id, target_lesson_id')
                 .in('target_lesson_id', chunk)
@@ -528,6 +537,7 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
     try {
       ensureCurrent();
       const user = await this.requireAuthenticatedUser();
+      const client = await this.getClient();
       ensureCurrent();
 
       const hasIdentityUpdate =
@@ -548,7 +558,7 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
         const newLast = updates.lastName ?? currentProfile?.lastName ?? '';
         const newDisplay = newLast ? `${newFirst} ${newLast}` : newFirst;
 
-        const { error: profileUpdateError } = await supabase.from('profiles').update({
+        const { error: profileUpdateError } = await client.from('profiles').update({
           first_name: newFirst,
           last_name: newLast,
           display_name: newDisplay,
@@ -571,7 +581,7 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
       }
       if (Object.keys(preferences).length > 0) {
         ensureCurrent();
-        const { error: learnerUpdateError } = await supabase.from('learner_profiles').upsert({
+        const { error: learnerUpdateError } = await client.from('learner_profiles').upsert({
           user_id: user.id,
           ...preferences,
           updated_at: new Date().toISOString(),
@@ -618,7 +628,8 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
         goal, dailyMinutes, initialLevel, courseLevels: { ...profile.courseLevels, [courseId]: initialLevel },
       });
     }
-    const { error } = await supabase.rpc('save_course_learning_plan', {
+    const client = await this.getClient();
+    const { error } = await client.rpc('save_course_learning_plan', {
       p_course_id: courseId, p_goal: goal, p_daily_minutes: dailyMinutes, p_level: initialLevel,
     });
     if (error) throw new Error(error.message);
@@ -631,9 +642,10 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
     }
 
     try {
-       await this.requireAuthenticatedUser();
+      await this.requireAuthenticatedUser();
+      const client = await this.getClient();
 
-      const { error } = await supabase.rpc('recalculate_skill_scores', {
+      const { error } = await client.rpc('recalculate_skill_scores', {
         p_course_id: courseId,
       });
       if (error) throw error;
@@ -653,7 +665,8 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
 
   async advancePlacement(courseId: string, answer?: { sessionId: string; questionId: string; selectedIndex: number },
     restart = false): Promise<PlacementSession> {
-    const { data: rawData, error } = await supabase.rpc('advance_placement', {
+    const client = await this.getClient();
+    const { data: rawData, error } = await client.rpc('advance_placement', {
       p_course_id: courseId,
       ...(answer && { p_session_id: answer.sessionId, p_question_id: answer.questionId, p_selected_index: answer.selectedIndex }),
       ...(restart && { p_restart: true }),
@@ -781,13 +794,14 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
 
     try {
       await this.requireAuthenticatedUser();
+      const client = await this.getClient();
 
       const resolvedCourseId = await resolveLessonCourseId(lessonId, courseId);
       if (!resolvedCourseId) {
         throw new Error(`Dars kursi aniqlanmadi: ${lessonId}`);
       }
 
-      const { data, error } = await supabase.rpc('complete_lesson', {
+      const { data, error } = await client.rpc('complete_lesson', {
         p_lesson_id: lessonId,
         p_course_id: resolvedCourseId,
       });
@@ -814,7 +828,8 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
     }
 
     try {
-      const { data, error } = await supabase.rpc('complete_reinforcement', {
+      const client = await this.getClient();
+      const { data, error } = await client.rpc('complete_reinforcement', {
         p_reinforcement_node_id: reinforcementId,
         p_course_id: context.courseId,
         p_skill_id: context.skillId,
@@ -851,6 +866,7 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
 
     try {
       const user = await this.requireAuthenticatedUser();
+      const client = await this.getClient();
       if (request.idempotencyKey && request.idempotencyKey.length > 128) {
         throw new Error('Idempotency kaliti uzunligi 128 belgidan oshmasligi shart.');
       }
@@ -858,7 +874,7 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
         throw new Error('Javob matni 4000 belgidan oshmasligi shart.');
       }
 
-      const { data, error } = await supabase.rpc('submit_answer_attempt', {
+      const { data, error } = await client.rpc('submit_answer_attempt', {
         p_user_id: user.id,
         p_course_id: request.courseId,
         p_skill_id: request.skillId,
@@ -880,7 +896,7 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
           : 'Javob baholandi.';
       if (!data.is_correct) {
         try {
-          const { data: feedback } = await supabase.rpc('get_mistake_feedback', {
+          const { data: feedback } = await client.rpc('get_mistake_feedback', {
             p_course_id: request.courseId,
             p_skill_id: request.skillId,
             p_question_id: request.questionId,
@@ -917,12 +933,13 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
     }
 
     await this.requireAuthenticatedUser();
+    const client = await this.getClient();
     const itemId = request.itemId?.trim();
     if (!itemId) {
       throw new Error('Amaliy mashq identifikatori yetishmaydi.');
     }
 
-    const { data, error } = await supabase.rpc('submit_ai_practice_attempt', {
+    const { data, error } = await client.rpc('submit_ai_practice_attempt', {
       p_item_id: itemId,
       p_selected_index: request.selectedIndex,
     });
@@ -947,11 +964,12 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
     if (isDemoRuntimeActive() || !isSupabaseConfigured) return (await this.demoRepository()).recordAnswerAttempt(attempt);
 
     try {
-      const { data: { user } } = await supabase.auth.getUser();
+      const client = await this.getClient();
+      const { data: { user } } = await client.auth.getUser();
       if (!user) throw new Error('Autentifikatsiyadan o‘tilmagan.');
 
       // Invoke server-side RPC if available
-      const { data, error } = await supabase.rpc('submit_answer_attempt', {
+      const { data, error } = await client.rpc('submit_answer_attempt', {
         p_user_id: user.id,
         p_course_id: attempt.courseId,
         p_skill_id: attempt.skillId,
@@ -979,7 +997,8 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
   async getAnswerAttempts(limit: number = 10): Promise<AnswerAttemptRecord[]> {
     if (isDemoRuntimeActive() || !isSupabaseConfigured) return (await this.demoRepository()).getAnswerAttempts(limit);
     const user = await this.requireAuthenticatedUser();
-    const { data, error } = await supabase
+    const client = await this.getClient();
+    const { data, error } = await client
       .from('answer_attempts')
       .select('id, user_id, course_id, skill_id, lesson_id, question_id, selected_index, selected_answer, is_correct, created_at')
       .eq('user_id', user.id)
@@ -1007,6 +1026,7 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
 
     try {
       const user = await this.requireAuthenticatedUser();
+      const client = await this.getClient();
 
       const now = Date.now();
       const since = learningDate(days - 1, now);
@@ -1020,7 +1040,7 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
         correct_answers: number | null;
         accuracy_percent: number | null;
       }>(() =>
-        supabase
+        client
           .from('daily_learning_stats')
           .select('activity_date, active_seconds, xp_earned, lessons_completed, questions_answered, correct_answers, accuracy_percent')
           .eq('user_id', user.id)
@@ -1066,7 +1086,8 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
 
   async addXp(amount: number, actionIdempotencyKey?: string): Promise<number> {
     if (isDemoRuntimeActive() || !isSupabaseConfigured) return (await this.demoRepository()).addXp(amount, actionIdempotencyKey);
-    const { data, error } = await supabase.rpc('award_xp', {
+    const client = await this.getClient();
+    const { data, error } = await client.rpc('award_xp', {
       p_amount: amount,
       p_action_key: actionIdempotencyKey || `xp_${Date.now()}`,
     });
@@ -1076,7 +1097,8 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
 
   async recordDailyActivity(dateStr?: string): Promise<number> {
     if (isDemoRuntimeActive() || !isSupabaseConfigured) return (await this.demoRepository()).recordDailyActivity(dateStr);
-    const { data, error } = await supabase.rpc('record_learning_activity', {
+    const client = await this.getClient();
+    const { data, error } = await client.rpc('record_learning_activity', {
       p_activity_date: dateStr || null,
     });
     if (error || !data) throw error || new Error('Kunlik faollik serverda saqlanmadi.');
@@ -1099,13 +1121,14 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
         return (await this.demoRepository()).recordFlashcardSrs(courseId, cardId, rating, intervalsDays);
       }
       const profile = await this.getProfile();
+      const client = await this.getClient();
       const byCourse = { ...(profile.flashcardSrsByCourse ?? {}) };
       const courseDeck = { ...(byCourse[courseId] ?? {}) };
       courseDeck[cardId] = computeNextFlashcardSrs(courseDeck[cardId], cardId, rating, new Date(), intervalsDays);
       byCourse[courseId] = courseDeck;
       writeLocalFlashcardSrs(profile.id, byCourse);
       try {
-        const { error: srsError } = await supabase.from('learner_profiles').upsert({
+        const { error: srsError } = await client.from('learner_profiles').upsert({
           user_id: profile.id,
           flashcard_srs_by_course: byCourse as never,
           updated_at: new Date().toISOString(),

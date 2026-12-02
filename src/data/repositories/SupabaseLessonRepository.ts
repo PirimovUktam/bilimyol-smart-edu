@@ -8,7 +8,8 @@ import { Question, QuestionType } from '@/domain/entities/Question';
 import { LearningPathNode } from '@/domain/entities/LearningPathNode';
 import { isDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import { registerSessionResetHandler } from '@/core/runtime/sessionReset';
-import { supabase, isSupabaseConfigured } from '@/core/config/supabase';
+import * as supabaseConfig from '@/core/config/supabase';
+import { isSupabaseConfigured } from '@/core/config/supabase';
 import { fetchAllPostgrestPages } from '@/core/utils/postgrestPagination';
 import { isPlainRecord } from '@/core/utils/typeGuards';
 import { LocalizedError } from '@/core/locales/LocalizedError';
@@ -359,10 +360,12 @@ export class SupabaseLessonRepository implements ILessonRepository {
     return this.demoRepoPromise;
   }
 
-  private async requireAuthenticatedUser(): Promise<void> {
-    const { data, error } = await supabase.auth.getUser();
+  private async requireAuthenticatedUser() {
+    const client = supabaseConfig.supabase ?? (await supabaseConfig.getSupabaseClient());
+    const { data, error } = await client.auth.getUser();
     if (error) throw error;
     if (!data.user) throw new Error('Autentifikatsiyadan o‘tilmagan.');
+    return client;
   }
 
   getCachedDemoLessonSync(lessonId: string): Lesson | null {
@@ -378,10 +381,10 @@ export class SupabaseLessonRepository implements ILessonRepository {
     }
 
     try {
-      await this.requireAuthenticatedUser();
+      const client = await this.requireAuthenticatedUser();
       // 1. Check the learner-safe curated lesson view. The raw lessons table
       // contains answer keys in JSONB and is never queried by learners.
-      const { data: lessonRow, error: lessonError } = await supabase
+      const { data: lessonRow, error: lessonError } = await client
         .from('learner_lessons')
         .select('*')
         .eq('id', lessonId)
@@ -393,7 +396,7 @@ export class SupabaseLessonRepository implements ILessonRepository {
       }
 
       // 2. Check generated_lessons cache table
-      const { data: genRow, error: generatedError } = await supabase
+      const { data: genRow, error: generatedError } = await client
         .from('learner_generated_lessons')
         .select('*')
         .eq('id', lessonId)
@@ -422,8 +425,8 @@ export class SupabaseLessonRepository implements ILessonRepository {
     }
 
     try {
-      await this.requireAuthenticatedUser();
-      const query = supabase
+      const client = await this.requireAuthenticatedUser();
+      const query = client
         .from('learner_lessons')
         .select('*')
         .eq('course_id', courseId)
@@ -440,7 +443,7 @@ export class SupabaseLessonRepository implements ILessonRepository {
       // 2. Check cached AI-generated lessons for non-Math courses (non-expired, no is_locked column)
       if (courseId !== MATH_MASTERY_COURSE) {
         const nowIso = new Date().toISOString();
-        const { data: genData, error: genError } = await supabase
+        const { data: genData, error: genError } = await client
           .from('learner_generated_lessons')
           .select('*')
           .eq('course_id', courseId)
@@ -480,9 +483,9 @@ export class SupabaseLessonRepository implements ILessonRepository {
     }
 
     try {
-      await this.requireAuthenticatedUser();
+      const client = await this.requireAuthenticatedUser();
       if (courseId === MATH_MASTERY_COURSE) {
-        const { data, error } = await supabase.rpc('get_math_progression');
+        const { data, error } = await client.rpc('get_math_progression');
         if (error) throw error;
         if (!Array.isArray(data) || !data.length) throw new LocalizedError('path.failed');
         return (data as unknown as MathProgressionRow[]).map((n) => ({
@@ -501,7 +504,7 @@ export class SupabaseLessonRepository implements ILessonRepository {
       }
       const data = await fetchAllPostgrestPages<Record<string, unknown>>(
         () =>
-          supabase
+          client
             .from('roadmap_nodes')
             .select('*')
             .eq('course_id', courseId)

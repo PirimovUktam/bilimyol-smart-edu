@@ -231,7 +231,7 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget>
   Future<void> _togglePlayPause() async {
     final controller = _controller;
     if (controller == null) return;
-    if (_audioState.isPlaying) {
+    if (_audioState.isPlaying || controller.hasActivePlayback) {
       await controller.pause();
     } else if (_canStartPlaybackNow()) {
       await LessonAudioFocusCoordinator.instance.claimFocus(controller);

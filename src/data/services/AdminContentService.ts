@@ -1,4 +1,5 @@
-import { supabase, isSupabaseConfigured } from '@/core/config/supabase';
+import * as supabaseConfig from '@/core/config/supabase';
+import { isSupabaseConfigured } from '@/core/config/supabase';
 import type { Json } from '@/core/config/database.types';
 import { fetchAllPostgrestPages } from '@/core/utils/postgrestPagination';
 import { Course } from '@/domain/entities/Course';
@@ -315,8 +316,13 @@ function validateAdminLessonPayload(lesson: Partial<AdminLessonRecord>): {
 }
 
 export class AdminContentService {
+  private async getClient() {
+    return supabaseConfig.supabase ?? supabaseConfig.getSupabaseClient();
+  }
+
   async requireAdminSession(): Promise<void> {
-    const { data, error } = await supabase.auth.getUser();
+    const client = await this.getClient();
+    const { data, error } = await client.auth.getUser();
     if (error) {
       throw error instanceof Error
         ? error
@@ -347,11 +353,12 @@ export class AdminContentService {
       }));
     }
     await this.requireAdminSession();
+    const client = await this.getClient();
     let data: Array<Record<string, unknown>>;
     try {
       data = await fetchAllPostgrestPages<Record<string, unknown>>(
         () =>
-          supabase
+          client
             .from('courses')
             .select('*')
             .order('created_at', { ascending: false }) as never,
@@ -411,7 +418,8 @@ export class AdminContentService {
 
     if (isSupabaseConfigured && !isDemoRuntimeActive()) {
       await this.requireAdminSession();
-      const { error } = await supabase.from('courses').upsert({
+      const client = await this.getClient();
+      const { error } = await client.from('courses').upsert({
         id: newCourse.id,
         title: newCourse.title,
         ...(newCourse.titleRu ? { title_ru: newCourse.titleRu } : {}),
@@ -443,7 +451,8 @@ export class AdminContentService {
   async toggleCourseArchive(courseId: string, isArchived: boolean): Promise<void> {
     if (isSupabaseConfigured && !isDemoRuntimeActive()) {
       await this.requireAdminSession();
-      const { error } = await supabase.rpc('admin_archive_course', {
+      const client = await this.getClient();
+      const { error } = await client.rpc('admin_archive_course', {
         p_course_id: courseId,
         p_archived: isArchived,
       });
@@ -481,7 +490,8 @@ export class AdminContentService {
       );
     }
     await this.requireAdminSession();
-    const { data, error } = await supabase.from('skills')
+    const client = await this.getClient();
+    const { data, error } = await client.from('skills')
       .select('id,course_id,name,code,description,order_index,icon_name,is_archived')
       .eq('course_id', courseId).order('order_index').order('id')
       .range(page * pageSize, (page + 1) * pageSize);
@@ -505,9 +515,10 @@ export class AdminContentService {
       return stores.skills.filter((skill) => skill.courseId === courseId && !skill.isArchived);
     }
     await this.requireAdminSession();
+    const client = await this.getClient();
     const rows: Pick<Skill, 'id' | 'name'>[] = [];
     for (let offset = 0; ; offset += 100) {
-      const { data, error } = await supabase
+      const { data, error } = await client
         .from('skills')
         .select('id,name')
         .eq('course_id', courseId)
@@ -524,6 +535,7 @@ export class AdminContentService {
     const id = skill.id || `skill_${Date.now()}`;
     if (isSupabaseConfigured && !isDemoRuntimeActive()) {
       await this.requireAdminSession();
+      const client = await this.getClient();
       const fallbackOrder = skill.order ?? skill.orderIndex ?? 1;
       const newSkill: AdminSkillRecord = {
         id,
@@ -536,7 +548,7 @@ export class AdminContentService {
         iconName: skill.iconName || 'Target',
         isArchived: skill.isArchived ?? false,
       };
-      const { error } = await supabase.from('skills').upsert({
+      const { error } = await client.from('skills').upsert({
         id: newSkill.id,
         course_id: newSkill.courseId,
         name: newSkill.name,
@@ -573,7 +585,8 @@ export class AdminContentService {
   async toggleSkillArchive(skillId: string, isArchived: boolean): Promise<void> {
     if (isSupabaseConfigured && !isDemoRuntimeActive()) {
       await this.requireAdminSession();
-      const { error } = await supabase.rpc('admin_archive_skill', {
+      const client = await this.getClient();
+      const { error } = await client.rpc('admin_archive_skill', {
         p_skill_id: skillId,
         p_archived: isArchived,
       });
@@ -603,9 +616,10 @@ export class AdminContentService {
       return demoPage(stores.lessons.filter((l) => l.courseId === courseId), page);
     }
     await this.requireAdminSession();
+    const client = await this.getClient();
     // Learner access uses learner_lessons; CMS reads use the role-gated view
     // so answer-key JSON never travels to ordinary authenticated clients.
-    const { data, error } = await supabase.from('admin_lessons')
+    const { data, error } = await client.from('admin_lessons')
       .select('id,course_id,skill_id,title,estimated_minutes,summary,is_published,is_archived,created_at,updated_at')
       .eq('course_id', courseId).order('created_at', { ascending: false }).order('id')
       .range(page * pageSize, (page + 1) * pageSize);
@@ -632,7 +646,8 @@ export class AdminContentService {
       return { steps: lesson.steps, reinforcementExercise: lesson.reinforcementExercise };
     }
     await this.requireAdminSession();
-    const { data, error } = await supabase.from('admin_lessons')
+    const client = await this.getClient();
+    const { data, error } = await client.from('admin_lessons')
       .select('steps,reinforcement_exercise').eq('id', lessonId).single();
     if (error || !data) throw new Error(error?.message ?? 'Dars topilmadi.');
     return {
@@ -667,7 +682,8 @@ export class AdminContentService {
     };
 
     if (isLiveSupabase) {
-      const { data, error } = await supabase.rpc('admin_save_lesson', { p_lesson: {
+      const client = await this.getClient();
+      const { data, error } = await client.rpc('admin_save_lesson', { p_lesson: {
         id: newLesson.id,
         course_id: newLesson.courseId,
         skill_id: newLesson.skillId,
@@ -695,8 +711,9 @@ export class AdminContentService {
   async toggleLessonPublish(lessonId: string, isPublished: boolean): Promise<void> {
     if (isSupabaseConfigured && !isDemoRuntimeActive()) {
       await this.requireAdminSession();
+      const client = await this.getClient();
       if (isPublished) {
-        const { data: row, error: fetchError } = await supabase
+        const { data: row, error: fetchError } = await client
           .from('admin_lessons')
           .select('id,course_id,skill_id,title,estimated_minutes,summary,steps,reinforcement_exercise,is_archived')
           .eq('id', lessonId)
@@ -722,7 +739,7 @@ export class AdminContentService {
           isArchived: row.is_archived ?? false,
         });
       }
-      const { error } = await supabase
+      const { error } = await client
         .from('lessons')
         .update({ is_published: isPublished, updated_at: new Date().toISOString() })
         .eq('id', lessonId);
@@ -744,7 +761,8 @@ export class AdminContentService {
   async toggleLessonArchive(lessonId: string, isArchived: boolean): Promise<void> {
     if (isSupabaseConfigured && !isDemoRuntimeActive()) {
       await this.requireAdminSession();
-      const { error } = await supabase.rpc('admin_archive_lesson', {
+      const client = await this.getClient();
+      const { error } = await client.rpc('admin_archive_lesson', {
         p_lesson_id: lessonId,
         p_archived: isArchived,
       });
@@ -779,9 +797,10 @@ export class AdminContentService {
       );
     }
     await this.requireAdminSession();
+    const client = await this.getClient();
     // Answer keys are exposed only through the admin-only security-definer
     // view; learner-facing question reads never receive correct_index.
-    let query = supabase.from('admin_questions')
+    let query = client.from('admin_questions')
       .select('id,course_id,skill_id,text,options,correct_index,difficulty,explanation,formula_latex,is_placement,is_archived,created_at')
       .eq('course_id', courseId).order('created_at', { ascending: false }).order('id');
     if (skillId) query = query.eq('skill_id', skillId);
@@ -825,7 +844,8 @@ export class AdminContentService {
 
     if (isSupabaseConfigured && !isDemoRuntimeActive()) {
       await this.requireAdminSession();
-      const { data, error } = await supabase.rpc('admin_save_question', { p_question: {
+      const client = await this.getClient();
+      const { data, error } = await client.rpc('admin_save_question', { p_question: {
         id: newQuestion.id,
         course_id: newQuestion.courseId,
         skill_id: newQuestion.skillId,
@@ -852,7 +872,8 @@ export class AdminContentService {
   async toggleQuestionArchive(questionId: string, isArchived: boolean): Promise<void> {
     if (isSupabaseConfigured && !isDemoRuntimeActive()) {
       await this.requireAdminSession();
-      const { error } = await supabase.rpc('admin_archive_question', {
+      const client = await this.getClient();
+      const { error } = await client.rpc('admin_archive_question', {
         p_question_id: questionId,
         p_archived: isArchived,
       });

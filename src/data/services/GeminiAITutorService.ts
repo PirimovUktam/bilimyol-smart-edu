@@ -15,7 +15,8 @@ import type { DemoAITutorService } from './DemoAITutorService';
 import { isDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import { LocalizedError } from '@/core/locales/LocalizedError';
 import type { MessageKey } from '@/core/locales/messages';
-import { supabase, isSupabaseConfigured } from '../../core/config/supabase';
+import * as supabaseConfig from '../../core/config/supabase';
+import { isSupabaseConfigured } from '../../core/config/supabase';
 
 export const DEFAULT_TUTOR_TIMEOUT_MS = 25000;
 
@@ -280,6 +281,7 @@ export class GeminiAITutorService implements IAITutorService {
     }, effectiveTimeoutMs);
 
     try {
+      const supabase = supabaseConfig.supabase ?? (await supabaseConfig.getSupabaseClient());
       const invokePromise = supabase.functions.invoke('yolchi-tutor', {
         body,
         headers: { 'X-Tutor-Language': language },

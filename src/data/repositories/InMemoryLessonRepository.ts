@@ -1,9 +1,33 @@
 import { ILessonRepository } from '@/domain/repositories/ILessonRepository';
 import { Lesson } from '@/domain/entities/Lesson';
 import { LearningPathNode } from '@/domain/entities/LearningPathNode';
+import { permuteQuestionOptions } from '@/core/utils/questionOptionOrder';
 import { SEED_ROADMAP_NODES } from '../datasources/roadmaps';
 
 type LessonMap = Record<string, Lesson>;
+
+const UNPERMUTED_QUESTION_IDS = new Set([
+  'q_eng_a1_u1_cp_main',
+  'q_lesson_it_starter_quiz',
+]);
+
+const permuteQuestion = <T extends Lesson['reinforcementExercise']>(question: T): T =>
+  UNPERMUTED_QUESTION_IDS.has(question.id) ? question : permuteQuestionOptions(question);
+
+const permuteLessonLocal = (lesson: Lesson): Lesson => ({
+  ...lesson,
+  steps: lesson.steps.map((step) =>
+    step.interactiveQuestion
+      ? { ...step, interactiveQuestion: permuteQuestion(step.interactiveQuestion) }
+      : step,
+  ),
+  reinforcementExercise: lesson.reinforcementExercise
+    ? permuteQuestion(lesson.reinforcementExercise)
+    : lesson.reinforcementExercise,
+  alternateExercise: lesson.alternateExercise
+    ? permuteQuestion(lesson.alternateExercise)
+    : lesson.alternateExercise,
+});
 
 const cachedSeedLessons: Map<string, Lesson> = new Map();
 let stemLoaded = false;
@@ -25,16 +49,14 @@ async function ensureEngLevelLoaded(level: 'a1' | 'a2' | 'b1'): Promise<void> {
   if (level === 'a2' && engA2Loaded) return;
   if (level === 'b1' && engB1Loaded) return;
 
-  const [{ permuteLesson }, rawMap] = await Promise.all([
-    import('../datasources/stemLessons'),
+  const rawMap =
     level === 'a1'
-      ? import('../datasources/english/a1').then((m) => m.ENGLISH_A1_LESSONS as LessonMap)
+      ? await import('../datasources/english/a1').then((m) => m.ENGLISH_A1_LESSONS as LessonMap)
       : level === 'a2'
-      ? import('../datasources/english/a2').then((m) => m.ENGLISH_A2_LESSONS as LessonMap)
-      : import('../datasources/english/b1').then((m) => m.ENGLISH_B1_LESSONS as LessonMap),
-  ]);
+      ? await import('../datasources/english/a2').then((m) => m.ENGLISH_A2_LESSONS as LessonMap)
+      : await import('../datasources/english/b1').then((m) => m.ENGLISH_B1_LESSONS as LessonMap);
   for (const [id, lesson] of Object.entries(rawMap)) {
-    cachedSeedLessons.set(id, permuteLesson(lesson));
+    cachedSeedLessons.set(id, permuteLessonLocal(lesson));
   }
   if (level === 'a1') engA1Loaded = true;
   if (level === 'a2') engA2Loaded = true;

@@ -5,7 +5,8 @@ import { CefrLevelId, Question, QuestionType } from '@/domain/entities/Question'
 import { readApprovedLessonMedia } from '@/domain/entities/LessonMedia';
 import { SubjectType } from '@/core/types/common';
 import { isDemoRuntimeActive } from '@/core/runtime/demoRuntime';
-import { supabase, isSupabaseConfigured, type Database } from '@/core/config/supabase';
+import * as supabaseConfig from '@/core/config/supabase';
+import { isSupabaseConfigured, type Database } from '@/core/config/supabase';
 import { fetchAllPostgrestPages } from '@/core/utils/postgrestPagination';
 
 const normalizeSubjectValue = (value: string): SubjectType | null => {
@@ -68,10 +69,16 @@ export class SupabaseCourseRepository implements ICourseRepository {
     return (await import('./InMemoryCourseRepository')).inMemoryCourseRepository;
   }
 
-  private async requireAuthenticatedUser(): Promise<void> {
-    const { data, error } = await supabase.auth.getUser();
+  private async getClient() {
+    return supabaseConfig.supabase ?? supabaseConfig.getSupabaseClient();
+  }
+
+  private async requireAuthenticatedUser() {
+    const client = await this.getClient();
+    const { data, error } = await client.auth.getUser();
     if (error) throw error;
     if (!data.user) throw new Error('Autentifikatsiyadan o‘tilmagan.');
+    return client;
   }
 
   async getAllCourses(): Promise<Course[]> {
@@ -80,16 +87,16 @@ export class SupabaseCourseRepository implements ICourseRepository {
     }
 
     try {
-      await this.requireAuthenticatedUser();
+      const client = await this.requireAuthenticatedUser();
       const [coursesData, lessonsData] = await Promise.all([
         fetchAllPostgrestPages<Record<string, unknown>>(
-          () => supabase.from('courses').select('*').eq('is_active', true).eq('is_archived', false).order('title') as never,
+          () => client.from('courses').select('*').eq('is_active', true).eq('is_archived', false).order('title') as never,
           undefined,
           undefined,
           'id',
         ),
         fetchAllPostgrestPages<{ id: string; course_id: string }>(() =>
-          supabase.from('learner_lessons').select('id, course_id').order('id') as never,
+          client.from('learner_lessons').select('id, course_id').order('id') as never,
         ),
       ]);
       const byCourse = new Map<string, string[]>();
@@ -122,11 +129,11 @@ export class SupabaseCourseRepository implements ICourseRepository {
     }
 
     try {
-      await this.requireAuthenticatedUser();
+      const client = await this.requireAuthenticatedUser();
       const [courseRes, lessonsData] = await Promise.all([
-        supabase.from('courses').select('*').eq('id', courseId).eq('is_archived', false).maybeSingle(),
+        client.from('courses').select('*').eq('id', courseId).eq('is_archived', false).maybeSingle(),
         fetchAllPostgrestPages<{ id: string }>(() =>
-          supabase.from('learner_lessons').select('id').eq('course_id', courseId).order('id') as never,
+          client.from('learner_lessons').select('id').eq('course_id', courseId).order('id') as never,
         ),
       ]);
 
@@ -156,10 +163,10 @@ export class SupabaseCourseRepository implements ICourseRepository {
     }
 
     try {
-      await this.requireAuthenticatedUser();
+      const client = await this.requireAuthenticatedUser();
       const data = await fetchAllPostgrestPages<Database['public']['Tables']['skills']['Row']>(
         () =>
-          supabase
+          client
             .from('skills')
             .select('*')
             .eq('course_id', courseId)
@@ -199,9 +206,9 @@ export class SupabaseCourseRepository implements ICourseRepository {
       // Placement content is read only from the learner-safe view. In a
       // configured deployment an auth/query failure is an error, never a
       // fallback to seed questions containing answer keys.
-      await this.requireAuthenticatedUser();
+      const client = await this.requireAuthenticatedUser();
       const data = await fetchAllPostgrestPages<Database['public']['Views']['learner_questions']['Row']>(() =>
-        supabase
+        client
           .from('learner_questions')
           .select(
             'id, course_id, skill_id, skill_domain, cefr_level, topic, question_type, text, text_ru, context_snippet, context_snippet_ru, options, options_ru, media, difficulty, formula_latex, audio_sim_text, audio_sim_speaker, is_placement',
