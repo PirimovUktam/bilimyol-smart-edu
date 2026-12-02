@@ -16,6 +16,7 @@ import { PageHeader } from '@/presentation/components/PageHeader';
 import { Progress } from '@/presentation/components/Progress';
 import { SectionState } from '@/presentation/components/SectionState';
 import { WeeklyActivity } from '@/presentation/components/WeeklyActivity';
+import { getLearningAchievements } from './achievements';
 
 interface ProgressViewProps {
   onContinueLesson: () => void;
@@ -72,11 +73,7 @@ export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeM
       id: node.id, name: node.title, score: Math.round(100 * node.mastery.correct / node.mastery.answered),
     }] : []) ?? [] : skills.flatMap((skill) =>
     scores[skill.id] ? [{ ...skill, score: scores[skill.id].score }] : [])).sort((a, b) => b.score - a.score);
-  const achievements = [
-    { title: t('progress.firstStep'), description: t('progress.firstLesson'), earned: completed.size >= 1 },
-    { title: t('progress.regular'), description: t('progress.sevenDays'), earned: (profile?.streakDays ?? 0) >= 7 },
-    { title: t('progress.fiveMilestones'), description: t('progress.fiveLessons'), earned: completed.size >= 5 },
-  ];
+  const achievements = getLearningAchievements(completed.size, profile?.streakDays ?? 0);
 
   return (
     <div className="learning-page space-y-6 sm:space-y-8">
@@ -342,9 +339,9 @@ export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeM
                 </Badge>
               </div>
               <div>
-                <h3 className="heading font-extrabold">{title}</h3>
+                <h3 className="heading font-extrabold">{t(title)}</h3>
                 <p className="mt-1 text-xs text-slatefine">
-                  {description} · {earned ? 'Erişildi' : t('progress.locked')}
+                  {t(description)} · {earned ? 'Erişildi' : t('progress.locked')}
                 </p>
               </div>
             </Card>

@@ -4,18 +4,31 @@ import 'package:go_router/go_router.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../../app/providers.dart';
+import '../../core/auth/auth_error_message.dart';
 import '../../core/auth/demo_session.dart';
 import '../../core/config/supabase_config.dart';
 import '../../core/l10n/app_strings.dart';
 import '../../core/notifications/native_notifications.dart';
 import '../../core/theme/app_semantic_colors.dart';
-import '../../core/theme/app_typography.dart';
-import '../../core/widgets/app_badge.dart';
 import '../../core/widgets/app_button.dart';
 import '../../core/widgets/app_card.dart';
 import '../../core/widgets/bilimyol_bottom_nav.dart';
 import '../../core/widgets/friendly_error_state.dart';
+import '../../domain/entities/course.dart';
+import '../../domain/entities/learner_profile.dart';
+import '../progress/progress_badges.dart';
 import 'notification_settings.dart';
+
+AppStrings _profileStrings(BuildContext context) {
+  return Localizations.of<AppStrings>(context, AppStrings) ??
+      switch (Localizations.maybeLocaleOf(context)?.languageCode) {
+        'ru' => AppStrings.ru,
+        'uz' => AppStrings.uz,
+        _ => AppStrings.forCode(
+          WidgetsBinding.instance.platformDispatcher.locale.languageCode,
+        ),
+      };
+}
 
 class ProfileScreen extends ConsumerStatefulWidget {
   const ProfileScreen({super.key});
@@ -27,74 +40,42 @@ class ProfileScreen extends ConsumerStatefulWidget {
 class _ProfileScreenState extends ConsumerState<ProfileScreen> {
   bool _isLoggingOut = false;
   bool _isResetting = false;
+  bool _isSendingReset = false;
 
-  static AppStrings _resolveStrings(BuildContext context) {
-    final localized = Localizations.of<AppStrings>(context, AppStrings);
-    if (localized != null) return localized;
-    final appLang = Localizations.maybeLocaleOf(context)?.languageCode;
-    if (appLang == 'ru') return AppStrings.ru;
-    if (appLang == 'uz') return AppStrings.uz;
-    return WidgetsBinding.instance.platformDispatcher.locale.languageCode == 'ru'
-        ? AppStrings.ru
-        : AppStrings.uz;
-  }
-
-  Future<void> _showEditNameDialog(String currentName) async {
-    final s = _resolveStrings(context);
-    final messenger = ScaffoldMessenger.maybeOf(context);
-    await showDialog<void>(
+  Future<void> _editProfile(LearnerProfile profile) async {
+    final s = _profileStrings(context);
+    final learner = ref.read(learnerStateNotifierProvider.notifier);
+    final saved = await showDialog<bool>(
       context: context,
-      builder: (_) => _EditNameDialog(
-        initialName: currentName,
-        s: s,
-        onSaveName: (trimmed) => ref
-            .read(learnerStateNotifierProvider.notifier)
-            .updateDisplayName(trimmed),
-        onSaved: () {
-          if (messenger != null && messenger.mounted) {
-            messenger
-              ..hideCurrentSnackBar()
-              ..showSnackBar(
-                SnackBar(
-                  content: Text(s.editNameSaved),
-                  duration: const Duration(milliseconds: 800),
-                ),
-              );
-          }
-        },
+      builder: (_) => _EditProfileDialog(
+        profile: profile,
+        onSave: learner.updatePersonalDetails,
       ),
     );
+    if (saved == true && mounted) _showMessage(s.profileSaved);
+  }
+
+  void _showMessage(String message) {
+    ScaffoldMessenger.of(context)
+      ..hideCurrentSnackBar()
+      ..showSnackBar(SnackBar(content: Text(message)));
   }
 
   Future<void> _resetDemo() async {
     if (_isResetting) return;
-    final messenger = ScaffoldMessenger.maybeOf(context);
-    final s = _resolveStrings(context);
+    final s = _profileStrings(context);
     setState(() => _isResetting = true);
     try {
       await ref.read(learnerStateNotifierProvider.notifier).resetAll();
       if (mounted) {
-        if (messenger != null && messenger.mounted) {
-          messenger
-            ..hideCurrentSnackBar()
-            ..showSnackBar(
-              SnackBar(
-                content: Text(s.demoResetSuccess),
-                duration: const Duration(milliseconds: 800),
-              ),
-            );
-        }
+        _showMessage(s.demoResetSuccess);
         context.go('/courses');
       }
-    } on Object catch (_) {
+    } on Object {
       if (mounted && ref.read(learnerStateNotifierProvider).hasError) {
         await ref.read(learnerStateNotifierProvider.notifier).loadProfile();
       }
-      if (messenger != null && messenger.mounted) {
-        messenger
-          ..hideCurrentSnackBar()
-          ..showSnackBar(SnackBar(content: Text(s.demoResetFailed)));
-      }
+      if (mounted) _showMessage(s.demoResetFailed);
     } finally {
       if (mounted) setState(() => _isResetting = false);
     }
@@ -102,16 +83,15 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
 
   Future<void> _handleLogout() async {
     if (_isLoggingOut) return;
-    final s = _resolveStrings(context);
+    final s = _profileStrings(context);
+    final container = ProviderScope.containerOf(context, listen: false);
     if (demoSessionActive.value) {
-      final container = ProviderScope.containerOf(context, listen: false);
       container.invalidate(placementStateNotifierProvider);
       container.invalidate(lessonSessionNotifierProvider);
       demoSessionActive.value = false;
       context.go('/login');
       return;
     }
-    final container = ProviderScope.containerOf(context, listen: false);
     setState(() => _isLoggingOut = true);
     try {
       final auth = SupabaseConfig.client?.auth;
@@ -128,600 +108,651 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
       container.invalidate(placementStateNotifierProvider);
       container.invalidate(lessonSessionNotifierProvider);
       if (mounted) context.go('/login');
-    } catch (_) {
-      if (mounted) {
-        ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(content: Text(s.signOutFailedError)),
-        );
-      }
+    } on Object {
+      if (mounted) _showMessage(s.signOutFailedError);
     } finally {
       if (mounted) setState(() => _isLoggingOut = false);
     }
   }
 
+  Future<void> _sendPasswordReset() async {
+    final auth = SupabaseConfig.client?.auth;
+    final user = auth?.currentUser;
+    final email = user?.email;
+    if (_isSendingReset || auth == null || email == null) return;
+    final s = _profileStrings(context);
+    final confirmed = await showDialog<bool>(
+      context: context,
+      builder: (context) => AlertDialog(
+        title: Text(s.profileResetPassword),
+        content: Text(s.profileResetLinkPrompt(email)),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.of(context).pop(false),
+            child: Text(s.cancel),
+          ),
+          FilledButton(
+            onPressed: () => Navigator.of(context).pop(true),
+            child: Text(s.sendResetLinkAction),
+          ),
+        ],
+      ),
+    );
+    if (!mounted || confirmed != true || auth.currentUser?.id != user?.id) {
+      return;
+    }
+    setState(() => _isSendingReset = true);
+    try {
+      await auth.resetPasswordForEmail(
+        email,
+        redirectTo: SupabaseConfig.passwordRecoveryUrl,
+      );
+      if (mounted) _showMessage(s.resetLinkSentBody(email));
+    } on Object catch (error) {
+      if (mounted) _showMessage(authErrorMessage(error, strings: s));
+    } finally {
+      if (mounted) setState(() => _isSendingReset = false);
+    }
+  }
+
+  void _open(String path) {
+    ScaffoldMessenger.of(context).clearSnackBars();
+    context.push(path);
+  }
+
   @override
   Widget build(BuildContext context) {
-    final c = AppSemanticColors.of(context);
-    final s = _resolveStrings(context);
+    final s = _profileStrings(context);
+    final learner = ref.watch(learnerStateNotifierProvider);
+    final activeCourse = ref.watch(
+      courseStateNotifierProvider.select((state) => state.activeCourse),
+    );
     final settings = ref.watch(appSettingsProvider);
-    final learnerAsync = ref.watch(learnerStateNotifierProvider);
-    final courseState = ref.watch(courseStateNotifierProvider);
-    final activeCourse = courseState.activeCourse;
     final demo = demoSessionActive.value;
-    final email = SupabaseConfig.client?.auth.currentUser?.email;
-    final canPop =
-        GoRouter.maybeOf(context)?.canPop() ?? Navigator.canPop(context);
-    final isLargeText = MediaQuery.textScalerOf(context).scale(1.0) > 1.35;
+    final user = demo ? null : SupabaseConfig.client?.auth.currentUser;
+    final largeText = MediaQuery.textScalerOf(context).scale(1) > 1.35;
 
     return Scaffold(
       appBar: AppBar(
-        toolbarHeight: isLargeText ? 96 : null,
+        toolbarHeight: largeText ? 96 : null,
         title: Text(
           s.myProfile,
           softWrap: true,
-          maxLines: isLargeText ? null : 1,
-          overflow: isLargeText ? TextOverflow.visible : TextOverflow.ellipsis,
+          maxLines: largeText ? null : 1,
+          overflow: largeText ? TextOverflow.visible : TextOverflow.ellipsis,
         ),
-        leading: canPop
-            ? IconButton(
-                tooltip: s.back,
-                constraints: const BoxConstraints(minWidth: 44, minHeight: 44),
-                icon: const Icon(Icons.arrow_back_rounded),
-                onPressed: () => context.pop(),
-              )
-            : null,
       ),
       bottomNavigationBar: const BilimYolBottomNav(currentIndex: 4),
       body: SafeArea(
         child: Center(
           child: ConstrainedBox(
-            constraints: const BoxConstraints(maxWidth: 680),
-            child: learnerAsync.when(
+            constraints: const BoxConstraints(maxWidth: 1040),
+            child: learner.when(
               loading: () => const Center(child: CircularProgressIndicator()),
               error: (_, _) => FriendlyErrorState(
                 message: s.profileLoadFailed,
-                onRetry: () => ref
+                onRetry: ref
                     .read(learnerStateNotifierProvider.notifier)
-                    .loadProfile(),
+                    .loadProfile,
               ),
-              data: (profile) {
-                final textScale = MediaQuery.textScalerOf(context).scale(1.0);
-                final statCards = [
-                  _ProfileStatCard(
-                    c: c,
-                    icon: Icons.bolt_rounded,
-                    iconColor: c.warningText,
-                    value: '${profile.xp} XP',
-                    label: s.statXpLabel,
-                  ),
-                  _ProfileStatCard(
-                    c: c,
-                    icon: Icons.local_fire_department_rounded,
-                    iconColor: c.errorText,
-                    value: s.streakDays(profile.streakDays),
-                    label: s.statStreakLabel,
-                  ),
-                  _ProfileStatCard(
-                    c: c,
-                    icon: Icons.school_rounded,
-                    iconColor: c.isDark ? c.brandStrong : c.brand,
-                    value: activeCourse != null
-                        ? s.localizedCourseTitle(activeCourse)
-                        : '—',
-                    label: s.statSubjectLabel,
-                    isMono: false,
-                  ),
-                ];
-
-                return SingleChildScrollView(
-                  padding: const EdgeInsets.symmetric(
-                    horizontal: 20,
-                    vertical: 16,
-                  ),
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
+              data: (profile) => LayoutBuilder(
+                builder: (context, constraints) {
+                  final main = Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    spacing: 16,
                     children: [
-                      // User Identity Card + Edit Name
-                      AppCard(
-                        padding: const EdgeInsets.all(18),
-                        child: Row(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Container(
-                              width: 54,
-                              height: 54,
-                              decoration: BoxDecoration(
-                                color: c.ctaPrimary,
-                                borderRadius: BorderRadius.circular(16),
-                              ),
-                              child: Center(
-                                child: Text(
-                                  profile.name.isNotEmpty
-                                      ? profile.name[0].toUpperCase()
-                                      : 'O',
-                                  style: AppTypography.ui(
-                                    fontSize: 22,
-                                    fontWeight: FontWeight.w800,
-                                    color: Colors.white,
-                                  ),
-                                ),
-                              ),
-                            ),
-                            const SizedBox(width: 14),
-                            Expanded(
-                              child: Column(
-                                crossAxisAlignment: CrossAxisAlignment.start,
-                                children: [
-                                  Wrap(
-                                    spacing: 8,
-                                    runSpacing: 6,
-                                    crossAxisAlignment:
-                                        WrapCrossAlignment.center,
-                                    children: [
-                                      Text(
-                                        profile.name,
-                                        style: AppTypography.ui(
-                                          fontSize: 17,
-                                          fontWeight: FontWeight.w800,
-                                          color: c.ink,
-                                        ),
-                                      ),
-                                      AppBadge(
-                                        text: demo
-                                            ? s.profileBadgeDemo
-                                            : s.profileBadgeStudent,
-                                        variant: AppBadgeVariant.emerald,
-                                      ),
-                                    ],
-                                  ),
-                                  const SizedBox(height: 4),
-                                  Text(
-                                    demo
-                                        ? s.profileDemoAccount
-                                        : (email ?? s.profileNoEmail),
-                                    style: AppTypography.ui(
-                                      fontSize: 12.5,
-                                      color: c.slatefine,
-                                    ),
-                                  ),
-                                ],
-                              ),
-                            ),
-                            IconButton(
-                              tooltip: s.editNameAction,
-                              constraints: const BoxConstraints(
-                                minWidth: 44,
-                                minHeight: 44,
-                              ),
-                              icon: Icon(
-                                Icons.edit_outlined,
-                                color: c.isDark ? c.brandStrong : c.brand,
-                              ),
-                              onPressed: () =>
-                                  _showEditNameDialog(profile.name),
-                            ),
-                          ],
-                        ),
-                      ),
-                      const SizedBox(height: 16),
-
-                      // Responsive Stats
-                      LayoutBuilder(
-                        builder: (context, constraints) {
-                          final rowLayout =
-                              constraints.maxWidth >= 320 && textScale < 1.35;
-                          if (rowLayout) {
-                            return Row(
-                              children: [
-                                Expanded(child: statCards[0]),
-                                const SizedBox(width: 8),
-                                Expanded(child: statCards[1]),
-                                const SizedBox(width: 8),
-                                Expanded(child: statCards[2]),
-                              ],
-                            );
-                          }
-                          return Column(
-                            children: [
-                              for (final (idx, card) in statCards.indexed) ...[
-                                SizedBox(width: double.infinity, child: card),
-                                if (idx < statCards.length - 1)
-                                  const SizedBox(height: 10),
-                              ],
-                            ],
-                          );
-                        },
-                      ),
-                      const SizedBox(height: 22),
-
-                      Text(
-                        s.learningSettings,
-                        style: AppTypography.ui(
-                          fontSize: 17,
-                          fontWeight: FontWeight.w800,
-                          color: c.ink,
-                        ),
-                      ),
-                      const SizedBox(height: 10),
-
-                      // Preferences: Language & Theme
-                      SizedBox(
-                        width: double.infinity,
-                        child: AppCard(
-                          padding: const EdgeInsets.all(16),
-                          child: Column(
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            children: [
-                              Text(
-                                s.languageLabel,
-                                style: AppTypography.ui(
-                                  fontSize: 13,
-                                  fontWeight: FontWeight.w700,
-                                  color: c.graphite,
-                                ),
-                              ),
-                              const SizedBox(height: 8),
-                              Wrap(
-                                spacing: 8,
-                                runSpacing: 8,
-                                children: [
-                                  _ChoiceChip(
-                                    c: c,
-                                    label: s.languageUz,
-                                    selected: settings.localeCode == 'uz',
-                                    onTap: () => ref
-                                        .read(appSettingsProvider.notifier)
-                                        .setLocale('uz'),
-                                  ),
-                                  _ChoiceChip(
-                                    c: c,
-                                    label: s.languageRu,
-                                    selected: settings.localeCode == 'ru',
-                                    onTap: () => ref
-                                        .read(appSettingsProvider.notifier)
-                                        .setLocale('ru'),
-                                  ),
-                                ],
-                              ),
-                              const SizedBox(height: 16),
-                              Text(
-                                s.themeLabel,
-                                style: AppTypography.ui(
-                                  fontSize: 13,
-                                  fontWeight: FontWeight.w700,
-                                  color: c.graphite,
-                                ),
-                              ),
-                              const SizedBox(height: 8),
-                              Wrap(
-                                spacing: 8,
-                                runSpacing: 8,
-                                children: [
-                                  _ChoiceChip(
-                                    c: c,
-                                    label: s.themeSystem,
-                                    selected:
-                                        settings.themeMode == ThemeMode.system,
-                                    onTap: () => ref
-                                        .read(appSettingsProvider.notifier)
-                                        .setThemeMode(ThemeMode.system),
-                                  ),
-                                  _ChoiceChip(
-                                    c: c,
-                                    label: s.themeLight,
-                                    selected:
-                                        settings.themeMode == ThemeMode.light,
-                                    onTap: () => ref
-                                        .read(appSettingsProvider.notifier)
-                                        .setThemeMode(ThemeMode.light),
-                                  ),
-                                  _ChoiceChip(
-                                    c: c,
-                                    label: s.themeDark,
-                                    selected:
-                                        settings.themeMode == ThemeMode.dark,
-                                    onTap: () => ref
-                                        .read(appSettingsProvider.notifier)
-                                        .setThemeMode(ThemeMode.dark),
-                                  ),
-                                ],
-                              ),
-                            ],
-                          ),
-                        ),
-                      ),
-                      const SizedBox(height: 12),
-
-                      if (!demo &&
-                          SupabaseConfig.client?.auth.currentUser != null) ...[
-                        const NotificationSettings(),
-                        const SizedBox(height: 12),
-                      ],
-
-                      // Course, Level & Tour Replay Actions
-                      AppCard(
-                        padding: EdgeInsets.zero,
-                        child: Material(
-                          type: MaterialType.transparency,
-                          child: Column(
-                            children: [
-                              ListTile(
-                                minTileHeight: 52,
-                                leading: const Icon(Icons.menu_book_outlined),
-                                title: Text(s.switchSubjectAction),
-                                trailing:
-                                    const Icon(Icons.chevron_right_rounded),
-                                onTap: () {
-                                  ScaffoldMessenger.of(context)
-                                      .clearSnackBars();
-                                  context.push('/courses');
-                                },
-                              ),
-                              if (activeCourse != null) ...[
-                                Divider(height: 1, color: c.hairline),
-                                ListTile(
-                                  minTileHeight: 52,
-                                  leading: const Icon(Icons.tune_rounded),
-                                  title: Text(s.adjustStartLevelAction),
-                                  subtitle: Text(
-                                    s.localizedCourseTitle(activeCourse),
-                                    style: AppTypography.ui(
-                                      fontSize: 12.5,
-                                      color: c.slatefine,
-                                    ),
-                                  ),
-                                  trailing:
-                                      const Icon(Icons.chevron_right_rounded),
-                                  onTap: () {
-                                    ScaffoldMessenger.of(context)
-                                        .clearSnackBars();
-                                    context.push('/onboarding');
-                                  },
-                                ),
-                              ],
-                              Divider(height: 1, color: c.hairline),
-                              ListTile(
-                                minTileHeight: 52,
-                                leading: const Icon(
-                                  Icons.play_circle_outline_rounded,
-                                ),
-                                title: Text(s.tourReplayAction),
-                                trailing:
-                                    const Icon(Icons.chevron_right_rounded),
-                                onTap: () {
-                                  ScaffoldMessenger.maybeOf(context)
-                                      ?.hideCurrentSnackBar();
-                                  context.go('/welcome?replay=1');
-                                },
-                              ),
-                            ],
-                          ),
-                        ),
-                      ),
-                      const SizedBox(height: 22),
-
-                      if (demo) ...[
-                        AppButton(
-                          text: s.demoResetAction,
-                          isFullWidth: true,
-                          variant: AppButtonVariant.outline,
-                          leftIcon: Icon(
-                            Icons.refresh_rounded,
-                            size: 16,
-                            color: c.warningText,
-                          ),
-                          isLoading: _isResetting,
-                          onPressed: _resetDemo,
-                        ),
-                        const SizedBox(height: 10),
-                      ],
-                      AppButton(
-                        text: s.logout,
-                        isFullWidth: true,
-                        variant: AppButtonVariant.danger,
-                        leftIcon: const Icon(
-                          Icons.logout_rounded,
-                          size: 16,
-                          color: Colors.white,
-                        ),
-                        isLoading: _isLoggingOut,
-                        onPressed: _handleLogout,
-                      ),
-                      const SizedBox(height: 20),
+                      _personal(profile, demo: demo),
+                      _learning(profile, activeCourse),
+                      _progress(profile),
                     ],
+                  );
+                  final account = _account(
+                    settings,
+                    demo: demo,
+                    signedIn: user != null,
+                    email: user?.email,
+                  );
+                  return SingleChildScrollView(
+                    padding: const EdgeInsets.fromLTRB(16, 16, 16, 24),
+                    child: constraints.maxWidth >= 760 && !largeText
+                        ? Row(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            spacing: 16,
+                            children: [
+                              Expanded(child: main),
+                              Expanded(child: account),
+                            ],
+                          )
+                        : Column(
+                            crossAxisAlignment: CrossAxisAlignment.stretch,
+                            spacing: 16,
+                            children: [main, account],
+                          ),
+                  );
+                },
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+
+  Widget _personal(LearnerProfile profile, {required bool demo}) {
+    final s = _profileStrings(context);
+    final theme = Theme.of(context);
+    final c = AppSemanticColors.of(context);
+    final uri = Uri.tryParse(profile.avatarUrl ?? '');
+    final avatar =
+        uri != null &&
+            uri.hasAuthority &&
+            (uri.scheme == 'https' || uri.scheme == 'http')
+        ? NetworkImage(uri.toString())
+        : null;
+    final initials = [profile.name, profile.lastName]
+        .map((name) => name.trim())
+        .where((name) => name.isNotEmpty)
+        .map((name) => name.characters.first.toUpperCase())
+        .join();
+
+    return _ProfileSection(
+      title: s.profilePersonal,
+      action: IconButton(
+        tooltip: s.profileEdit,
+        icon: const Icon(Icons.edit_outlined),
+        onPressed: () => _editProfile(profile),
+      ),
+      children: [
+        Row(
+          children: [
+            ExcludeSemantics(
+              child: CircleAvatar(
+                radius: 27,
+                backgroundColor: c.brandSoft,
+                foregroundColor: c.isDark ? c.brandStrong : c.brand,
+                foregroundImage: avatar,
+                onForegroundImageError: avatar == null ? null : (_, _) {},
+                child: initials.isEmpty
+                    ? const Icon(Icons.person_outline)
+                    : Text(
+                        initials,
+                        style: const TextStyle(fontWeight: FontWeight.w700),
+                      ),
+              ),
+            ),
+            const SizedBox(width: 12),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(profile.fullName, style: theme.textTheme.titleLarge),
+                  if (demo)
+                    Text(
+                      s.profileDemoAccount,
+                      style: TextStyle(color: c.slatefine),
+                    ),
+                ],
+              ),
+            ),
+          ],
+        ),
+        const Divider(),
+        _ProfileValue(label: s.profileFirstName, value: profile.name),
+        _ProfileValue(
+          label: s.profileLastName,
+          value: profile.lastName.isEmpty ? s.profileNotSet : profile.lastName,
+        ),
+        _ProfileValue(
+          label: s.profileUsername,
+          value: profile.username == null
+              ? s.profileNotSet
+              : '@${profile.username}',
+        ),
+      ],
+    );
+  }
+
+  Widget _learning(LearnerProfile profile, Course? course) {
+    final s = _profileStrings(context);
+    final level = switch (profile.courseLevels[course?.id]) {
+      InitialLevel.beginner => s.levelPillBeginner,
+      InitialLevel.intermediate => s.levelPillIntermediate,
+      InitialLevel.advanced => s.levelPillAdvanced,
+      null => s.profileNotSet,
+    };
+    final goal = switch (profile.goal) {
+      OnboardingGoal.mastery => s.entryMastery,
+      OnboardingGoal.examPrep => s.entryExamPrep,
+      OnboardingGoal.skillsBoost => s.entrySkillsBoost,
+    };
+
+    return _ProfileSection(
+      title: s.profileLearning,
+      children: [
+        _ProfileValue(
+          label: s.statSubjectLabel,
+          value: course == null
+              ? s.profileNotSet
+              : s.localizedCourseTitle(course),
+        ),
+        _ProfileValue(
+          label: s.profileLevel,
+          value: profile.placementCefrByCourse[course?.id] ?? level,
+        ),
+        _ProfileValue(label: s.goalLabel, value: goal),
+        _ProfileValue(
+          label: s.dailyTimeLabel,
+          value: s.minutesOption(profile.dailyMinutes),
+        ),
+        const Divider(),
+        _ProfileAction(
+          icon: Icons.menu_book_outlined,
+          label: s.switchSubjectAction,
+          onTap: () => _open('/courses'),
+        ),
+        if (course != null)
+          _ProfileAction(
+            icon: Icons.tune_rounded,
+            label: s.studyPlanTitle,
+            onTap: () => _open('/onboarding'),
+          ),
+      ],
+    );
+  }
+
+  Widget _progress(LearnerProfile profile) {
+    final s = _profileStrings(context);
+    final badges = progressBadges(profile, s);
+    final earned = badges.where((badge) => badge.earned).toList();
+
+    return _ProfileSection(
+      title: s.progressOverview,
+      children: [
+        _ProfileValue(
+          label: s.statCompletedLessons,
+          value: '${profile.completedLessonIds.length}',
+        ),
+        _ProfileValue(label: s.statXpTotal, value: '${profile.xp} XP'),
+        _ProfileValue(
+          label: s.statStreak,
+          value: s.streakDays(profile.streakDays),
+        ),
+        const Divider(),
+        _ProfileValue(
+          label: s.achievementsTitle,
+          value: s.achievementsEarned(earned.length, badges.length),
+        ),
+        if (earned.isNotEmpty)
+          Wrap(
+            spacing: 8,
+            runSpacing: 6,
+            children: [
+              for (final badge in earned)
+                Chip(
+                  avatar: Icon(badge.icon, size: 17),
+                  label: Text(badge.title),
+                ),
+            ],
+          ),
+        _ProfileAction(
+          icon: Icons.insights_outlined,
+          label: s.profileViewProgress,
+          onTap: () => _open('/progress'),
+        ),
+      ],
+    );
+  }
+
+  Widget _account(
+    AppSettingsState settings, {
+    required bool demo,
+    required bool signedIn,
+    required String? email,
+  }) {
+    final s = _profileStrings(context);
+    final c = AppSemanticColors.of(context);
+    final notifier = ref.read(appSettingsProvider.notifier);
+
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      spacing: 16,
+      children: [
+        _ProfileSection(
+          title: s.profileAccount,
+          children: [
+            _PreferenceOptions(
+              label: s.languageLabel,
+              choices: [
+                ChoiceChip(
+                  label: Text(s.languageUz),
+                  selected: settings.localeCode == 'uz',
+                  onSelected: (_) => notifier.setLocale('uz'),
+                ),
+                ChoiceChip(
+                  label: Text(s.languageRu),
+                  selected: settings.localeCode == 'ru',
+                  onSelected: (_) => notifier.setLocale('ru'),
+                ),
+              ],
+            ),
+            _PreferenceOptions(
+              label: s.themeLabel,
+              choices: [
+                for (final (mode, title) in [
+                  (ThemeMode.system, s.themeSystem),
+                  (ThemeMode.light, s.themeLight),
+                  (ThemeMode.dark, s.themeDark),
+                ])
+                  ChoiceChip(
+                    label: Text(title),
+                    selected: settings.themeMode == mode,
+                    onSelected: (_) => notifier.setThemeMode(mode),
                   ),
-                );
+              ],
+            ),
+            if (signedIn) ...[
+              const Divider(),
+              Text(
+                s.profileSecurity,
+                style: Theme.of(context).textTheme.titleSmall,
+              ),
+              _ProfileValue(
+                label: s.emailLabel,
+                value: email ?? s.profileNoEmail,
+              ),
+              if (email != null)
+                _ProfileAction(
+                  icon: Icons.lock_outline_rounded,
+                  label: s.profileResetPassword,
+                  onTap: _isSendingReset ? null : _sendPasswordReset,
+                ),
+            ],
+            const Divider(),
+            _ProfileAction(
+              icon: Icons.play_circle_outline_rounded,
+              label: s.tourReplayAction,
+              onTap: () {
+                ScaffoldMessenger.of(context).hideCurrentSnackBar();
+                context.go('/welcome?replay=1');
               },
             ),
-          ),
+          ],
         ),
-      ),
+        if (signedIn) const NotificationSettings(),
+        if (demo)
+          AppButton(
+            text: s.demoResetAction,
+            isFullWidth: true,
+            variant: AppButtonVariant.outline,
+            leftIcon: Icon(
+              Icons.refresh_rounded,
+              size: 18,
+              color: c.warningText,
+            ),
+            isLoading: _isResetting,
+            onPressed: _resetDemo,
+          ),
+        AppButton(
+          text: s.logout,
+          isFullWidth: true,
+          variant: AppButtonVariant.danger,
+          leftIcon: const Icon(
+            Icons.logout_rounded,
+            size: 18,
+            color: Colors.white,
+          ),
+          isLoading: _isLoggingOut,
+          onPressed: _handleLogout,
+        ),
+      ],
     );
   }
 }
 
-class _ProfileStatCard extends StatelessWidget {
-  final AppSemanticColors c;
-  final IconData icon;
-  final Color iconColor;
-  final String value;
-  final String label;
-  final bool isMono;
-
-  const _ProfileStatCard({
-    required this.c,
-    required this.icon,
-    required this.iconColor,
-    required this.value,
-    required this.label,
-    this.isMono = true,
+class _ProfileSection extends StatelessWidget {
+  const _ProfileSection({
+    required this.title,
+    required this.children,
+    this.action,
   });
 
-  @override
-  Widget build(BuildContext context) {
-    final isLargeText = MediaQuery.textScalerOf(context).scale(1.0) > 1.35;
-    return AppCard(
-      padding: const EdgeInsets.all(12),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Icon(icon, color: iconColor, size: 18),
-          const SizedBox(height: 6),
-          Text(
-            value,
-            softWrap: true,
-            maxLines: isLargeText ? null : 2,
-            overflow: isLargeText ? TextOverflow.visible : TextOverflow.ellipsis,
-            style: (isMono ? AppTypography.mono : AppTypography.ui)(
-              fontSize: isMono ? 14.5 : 13,
-              fontWeight: FontWeight.w800,
-              color: c.ink,
-              height: 1.2,
-            ),
-          ),
-          const SizedBox(height: 2),
-          Text(
-            label,
-            softWrap: true,
-            maxLines: isLargeText ? null : 1,
-            overflow: isLargeText ? TextOverflow.visible : TextOverflow.ellipsis,
-            style: AppTypography.ui(
-              fontSize: 11,
-              color: c.slatefine,
-            ),
-          ),
-        ],
-      ),
-    );
-  }
-}
-
-class _ChoiceChip extends StatelessWidget {
-  final AppSemanticColors c;
-  final String label;
-  final bool selected;
-  final VoidCallback onTap;
-
-  const _ChoiceChip({
-    required this.c,
-    required this.label,
-    required this.selected,
-    required this.onTap,
-  });
+  final String title;
+  final List<Widget> children;
+  final Widget? action;
 
   @override
-  Widget build(BuildContext context) {
-    return Semantics(
-      button: true,
-      selected: selected,
-      inMutuallyExclusiveGroup: true,
-      child: InkWell(
-        onTap: onTap,
-        borderRadius: BorderRadius.circular(12),
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(minHeight: 44),
-          child: Container(
-            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
-            decoration: BoxDecoration(
-              color: selected ? c.ctaPrimary : c.subtle,
-              borderRadius: BorderRadius.circular(12),
-              border: Border.all(
-                color: selected ? c.ctaPrimary : c.hairline,
+  Widget build(BuildContext context) => AppCard(
+    child: Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      spacing: 8,
+      children: [
+        Row(
+          children: [
+            Expanded(
+              child: Semantics(
+                header: true,
+                child: Text(
+                  title,
+                  style: Theme.of(context).textTheme.titleMedium,
+                ),
               ),
             ),
-            child: Text(
-              label,
-              style: AppTypography.ui(
-                fontSize: 13,
-                fontWeight: FontWeight.w700,
-                color: selected ? Colors.white : c.ink,
-              ),
-            ),
-          ),
+            ?action,
+          ],
         ),
-      ),
-    );
-  }
-}
-
-class _EditNameDialog extends StatefulWidget {
-  final String initialName;
-  final AppStrings s;
-  final Future<void> Function(String trimmed) onSaveName;
-  final VoidCallback onSaved;
-
-  const _EditNameDialog({
-    required this.initialName,
-    required this.s,
-    required this.onSaveName,
-    required this.onSaved,
-  });
-
-  @override
-  State<_EditNameDialog> createState() => _EditNameDialogState();
-}
-
-class _EditNameDialogState extends State<_EditNameDialog> {
-  late final TextEditingController _controller = TextEditingController(
-    text: widget.initialName,
+        ...children,
+      ],
+    ),
   );
-  String? _errorText;
+}
+
+class _ProfileValue extends StatelessWidget {
+  const _ProfileValue({required this.label, required this.value});
+
+  final String label;
+  final String value;
+
+  @override
+  Widget build(BuildContext context) {
+    final c = AppSemanticColors.of(context);
+    final labelText = Text(label, style: TextStyle(color: c.graphite));
+    final valueText = Text(
+      value,
+      style: const TextStyle(fontWeight: FontWeight.w600),
+    );
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        if (constraints.maxWidth < 240 ||
+            MediaQuery.textScalerOf(context).scale(1) > 1.35) {
+          return Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [labelText, valueText],
+          );
+        }
+        return Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          spacing: 8,
+          children: [
+            Expanded(child: labelText),
+            Expanded(
+              child: Align(alignment: Alignment.centerRight, child: valueText),
+            ),
+          ],
+        );
+      },
+    );
+  }
+}
+
+class _ProfileAction extends StatelessWidget {
+  const _ProfileAction({required this.icon, required this.label, this.onTap});
+
+  final IconData icon;
+  final String label;
+  final VoidCallback? onTap;
+
+  @override
+  Widget build(BuildContext context) => Material(
+    type: MaterialType.transparency,
+    child: ListTile(
+      contentPadding: EdgeInsets.zero,
+      minTileHeight: 48,
+      leading: Icon(icon, color: AppSemanticColors.of(context).graphite),
+      title: Text(label),
+      trailing: const Icon(Icons.chevron_right_rounded),
+      enabled: onTap != null,
+      onTap: onTap,
+    ),
+  );
+}
+
+class _PreferenceOptions extends StatelessWidget {
+  const _PreferenceOptions({required this.label, required this.choices});
+
+  final String label;
+  final List<Widget> choices;
+
+  @override
+  Widget build(BuildContext context) => Column(
+    crossAxisAlignment: CrossAxisAlignment.start,
+    spacing: 4,
+    children: [
+      Text(label, style: Theme.of(context).textTheme.titleSmall),
+      Wrap(spacing: 8, runSpacing: 4, children: choices),
+    ],
+  );
+}
+
+class _EditProfileDialog extends StatefulWidget {
+  const _EditProfileDialog({required this.profile, required this.onSave});
+
+  final LearnerProfile profile;
+  final Future<void> Function({
+    required String firstName,
+    required String lastName,
+    required String username,
+  })
+  onSave;
+
+  @override
+  State<_EditProfileDialog> createState() => _EditProfileDialogState();
+}
+
+class _EditProfileDialogState extends State<_EditProfileDialog> {
+  final _form = GlobalKey<FormState>();
+  late final _first = TextEditingController(text: widget.profile.name);
+  late final _last = TextEditingController(text: widget.profile.lastName);
+  late final _username = TextEditingController(
+    text: widget.profile.username ?? '',
+  );
   bool _saving = false;
+  String? _issue;
+  String? _usernameIssue;
 
   @override
   void dispose() {
-    _controller.dispose();
+    _first.dispose();
+    _last.dispose();
+    _username.dispose();
     super.dispose();
   }
 
   Future<void> _submit() async {
-    final trimmed = _controller.text.trim();
-    if (trimmed.isEmpty) {
-      setState(() => _errorText = widget.s.editNameEmptyError);
-      return;
-    }
+    if (_saving || !_form.currentState!.validate()) return;
+    final s = _profileStrings(context);
     setState(() {
       _saving = true;
-      _errorText = null;
+      _issue = null;
+      _usernameIssue = null;
     });
     try {
-      await widget.onSaveName(trimmed);
+      await widget.onSave(
+        firstName: _first.text,
+        lastName: _last.text,
+        username: _username.text,
+      );
+      if (mounted) Navigator.of(context).pop(true);
+    } on Object catch (error) {
       if (!mounted) return;
-      Navigator.of(context).pop();
-      widget.onSaved();
-    } catch (_) {
-      if (mounted) {
-        setState(() {
-          _saving = false;
-          _errorText = widget.s.editNameFailed;
-        });
-      }
+      final taken = error is PostgrestException && error.code == '23505';
+      setState(() {
+        _saving = false;
+        if (taken) {
+          _usernameIssue = s.profileUsernameTaken;
+        } else {
+          _issue = s.profileSaveFailed;
+        }
+      });
     }
   }
 
   @override
   Widget build(BuildContext context) {
+    final s = _profileStrings(context);
     return AlertDialog(
-      title: Text(widget.s.editNameDialogTitle),
-      content: TextField(
-        controller: _controller,
-        autofocus: true,
-        textInputAction: TextInputAction.done,
-        decoration: InputDecoration(
-          labelText: widget.s.editNameFieldLabel,
-          errorText: _errorText,
+      title: Text(s.profileEdit),
+      scrollable: true,
+      content: Form(
+        key: _form,
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          spacing: 12,
+          children: [
+            TextFormField(
+              controller: _first,
+              enabled: !_saving,
+              textCapitalization: TextCapitalization.words,
+              textInputAction: TextInputAction.next,
+              decoration: InputDecoration(labelText: s.profileFirstName),
+              validator: (value) =>
+                  value!.trim().isEmpty ? s.editNameEmptyError : null,
+            ),
+            TextFormField(
+              controller: _last,
+              enabled: !_saving,
+              textCapitalization: TextCapitalization.words,
+              textInputAction: TextInputAction.next,
+              decoration: InputDecoration(labelText: s.profileLastName),
+            ),
+            TextFormField(
+              controller: _username,
+              enabled: !_saving,
+              forceErrorText: _usernameIssue,
+              decoration: InputDecoration(
+                labelText: s.profileUsername,
+                helperText: s.profileUsernameHint,
+                helperMaxLines: 3,
+              ),
+              validator: (value) {
+                final handle = value!.trim().toLowerCase();
+                return handle.isEmpty || isValidProfileUsername(handle)
+                    ? null
+                    : s.profileUsernameHint;
+              },
+              onChanged: (_) {
+                if (_usernameIssue != null) {
+                  setState(() => _usernameIssue = null);
+                }
+              },
+              onFieldSubmitted: (_) => _submit(),
+            ),
+            if (_issue case final issue?)
+              Semantics(
+                liveRegion: true,
+                child: Text(
+                  issue,
+                  style: TextStyle(color: Theme.of(context).colorScheme.error),
+                ),
+              ),
+          ],
         ),
-        onSubmitted: (_) => _saving ? null : _submit(),
       ),
       actions: [
         TextButton(
           onPressed: _saving ? null : () => Navigator.of(context).pop(),
-          child: Text(widget.s.cancel),
+          child: Text(s.cancel),
         ),
-        FilledButton(
-          onPressed: _saving ? null : _submit,
-          child: Text(widget.s.save),
-        ),
+        FilledButton(onPressed: _saving ? null : _submit, child: Text(s.save)),
       ],
     );
   }

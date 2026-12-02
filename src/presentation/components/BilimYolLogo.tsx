@@ -82,7 +82,7 @@ export const BilimYolLogo: React.FC<BilimYolLogoProps> = ({
             Bilim<span className={isDark ? 'text-indigo-200' : 'text-brand-dark'}>Yöl</span>
           </span>
           <span
-            className={`px-1.5 py-0.5 text-[10px] font-extrabold tracking-wider uppercase rounded-md shadow-2xs ${
+            className={`px-1.5 py-0.5 text-[11px] font-bold tracking-normal normal-case rounded-md shadow-2xs ${
               isDark
                 ? 'bg-white/10 text-indigo-100 border border-white/20'
                 : 'bg-brand/8 text-brand-dark border border-brand/20'

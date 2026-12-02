@@ -829,11 +829,11 @@ void main() {
             _contrastRatio(demoLabel.style!.color!, surface),
             greaterThanOrEqualTo(4.5),
           );
-          final schoolIcon = tester.widget<Icon>(
-            find.byIcon(Icons.school_rounded),
+          final courseActionIcon = tester.widget<Icon>(
+            find.byIcon(Icons.menu_book_outlined),
           );
           expect(
-            _contrastRatio(schoolIcon.color!, surface),
+            _contrastRatio(courseActionIcon.color!, surface),
             greaterThanOrEqualTo(3.0),
           );
 

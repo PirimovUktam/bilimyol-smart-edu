@@ -1,21 +1,27 @@
-import { translate as t } from '@/core/locales/useTranslation';
-import { useTranslation } from '@/core/locales/useTranslation';
 import { useEffect, useState, type FormEvent } from 'react';
-import { Bell, BookOpen, Compass, KeyRound, LogOut, Save, ShieldCheck, Sparkles } from 'lucide-react';
-import { useAuth } from '@/core/context/AuthContext';
+import {
+  Bell, BookOpen, ChartNoAxesCombined, ChevronRight, Compass, KeyRound, LogOut, Settings2, ShieldCheck,
+  Trophy, UserRound, type LucideIcon,
+} from 'lucide-react';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useCourseStore } from '@/app/store/useCourseStore';
-import { supabaseLearnerRepository } from '@/data/repositories/SupabaseLearnerRepository';
+import { useAuth, type UserProfile } from '@/core/context/AuthContext';
+import { LocalizedError } from '@/core/locales/LocalizedError';
+import type { MessageKey } from '@/core/locales/messages';
+import { useTranslation } from '@/core/locales/useTranslation';
+import { usePreferences } from '@/core/preferences/preferences';
 import { disableWebPush, enableWebPush, getWebPushStatus, testWebPush, type WebPushStatus } from '@/core/services/webPush';
 import type { DailyTimeCommitment, InitialLevel, OnboardingGoal } from '@/core/types/common';
-import type { LearnerProfile } from '@/domain/entities/LearnerProfile';
+import { supabaseLearnerRepository } from '@/data/repositories/SupabaseLearnerRepository';
 import type { Course } from '@/domain/entities/Course';
+import type { LearnerProfile } from '@/domain/entities/LearnerProfile';
+import { getLearningAchievements } from '@/features/progress/achievements';
 import { Avatar } from '@/presentation/components/Avatar';
-import { Badge } from '@/presentation/components/Badge';
 import { Button } from '@/presentation/components/Button';
-import { Card } from '@/presentation/components/Card';
 import { Modal } from '@/presentation/components/Modal';
 import { PageHeader } from '@/presentation/components/PageHeader';
+import { Progress } from '@/presentation/components/Progress';
+import './profile.css';
 
 interface ProfileViewProps {
   onSignOut: () => void;
@@ -24,39 +30,290 @@ interface ProfileViewProps {
   onReplayTour?: () => void;
 }
 
+const sectionClass = 'min-w-0 space-y-5 rounded-2xl border border-hairline bg-paper p-4 shadow-[var(--surface-shadow)] sm:p-6';
+
 export function ProfileView({ onSignOut, onChooseSubject, onOpenLearningPlan, onReplayTour }: ProfileViewProps) {
   const { t } = useTranslation();
-  const { profile, session, updateProfile, signOut, resetPassword, isDemoMode } = useAuth();
+  const { profile, isDemoMode } = useAuth();
   const learner = useLearnerStore((state) => state.profile);
-  const course = useCourseStore((state) => state.activeCourse);
-  const [firstName, setFirstName] = useState(profile?.firstName ?? '');
-  const [lastName, setLastName] = useState(profile?.lastName ?? '');
-  const [profileStatus, setProfileStatus] = useState('');
-  const [profileError, setProfileError] = useState('');
-  const [securityStatus, setSecurityStatus] = useState('');
-  const [securityError, setSecurityError] = useState('');
-  const [saving, setSaving] = useState(false);
-  const [securityAction, setSecurityAction] = useState<'email' | 'exit' | null>(null);
-  const [confirmExit, setConfirmExit] = useState(false);
-  const isAdmin = profile?.role === 'admin';
-  const name = [profile?.firstName, profile?.lastName].filter(Boolean).join(' ');
+  const activeCourse = useCourseStore((state) => state.activeCourse);
 
-  const saveProfile = async (event: FormEvent) => {
+  if (!profile) return null;
+  const isAdmin = profile.role === 'admin';
+  const currentLearner = isDemoMode || learner?.id === profile.id ? learner : null;
+  const course = currentLearner ? activeCourse : null;
+
+  return (
+    <div className="learning-page profile-settings max-w-[72rem]! space-y-5 sm:space-y-6">
+      <PageHeader title={t('profile.profile')} />
+      <div key={profile.id} className="grid gap-4 sm:gap-5 lg:grid-cols-2">
+        <PersonalDetails profile={profile} isDemoMode={isDemoMode} />
+        {!isAdmin && (
+          <>
+            <LearningPreferences
+              learner={currentLearner}
+              course={course}
+              onChooseSubject={onChooseSubject}
+              onOpenLearningPlan={onOpenLearningPlan}
+            />
+            <LearningProgress learner={currentLearner} course={course} />
+          </>
+        )}
+        <AccountSettings onSignOut={onSignOut} onReplayTour={onReplayTour} />
+      </div>
+    </div>
+  );
+}
+
+function SectionHeading({ id, icon: Icon, title }: { id: string; icon: LucideIcon; title: string }) {
+  return (
+    <h2 id={id} className="heading flex items-center gap-3 text-lg leading-snug font-extrabold">
+      <span className="grid size-9 shrink-0 place-items-center rounded-xl bg-brand/10 text-brand-dark">
+        <Icon aria-hidden="true" className="size-4.5" />
+      </span>
+      {title}
+    </h2>
+  );
+}
+
+function ProfileAvatar({ name, source }: { name: string; source?: string }) {
+  const [failed, setFailed] = useState(false);
+  let avatarUrl: string | undefined;
+  if (source && !failed) {
+    try {
+      const url = new URL(source);
+      if (['https:', 'http:'].includes(url.protocol) && !url.username && !url.password) avatarUrl = url.href;
+    } catch { /* Show initials if the profile has an invalid image URL. */ }
+  }
+  return avatarUrl
+    ? <img src={avatarUrl} alt="" referrerPolicy="no-referrer" className="size-14 shrink-0 rounded-full object-cover" onError={() => setFailed(true)} />
+    : <Avatar name={name} className="size-14! rounded-full! text-lg!" />;
+}
+
+type DetailsDraft = Pick<UserProfile, 'firstName' | 'lastName' | 'username'>;
+
+function PersonalDetails({ profile, isDemoMode }: { profile: UserProfile; isDemoMode: boolean }) {
+  const { t } = useTranslation();
+  const { updateProfile } = useAuth();
+  const [draft, setDraft] = useState<Partial<DetailsDraft>>({});
+  const [result, setResult] = useState<{ kind: 'error' | 'saved'; key: MessageKey } | null>(null);
+  const [saving, setSaving] = useState(false);
+  const details = { ...profile, ...draft };
+  const name = [profile.firstName, profile.lastName].filter(Boolean).join(' ') || t('courses.student');
+
+  const edit = (field: keyof DetailsDraft, value: string) => {
+    setDraft((current) => ({ ...current, [field]: value }));
+    setResult(null);
+  };
+
+  const save = async (event: FormEvent) => {
     event.preventDefault();
-    setProfileStatus('');
-    setProfileError('');
-    if (!firstName.trim()) return setProfileError(t('profile.nameRequired'));
+    setResult(null);
+    if (!details.firstName.trim()) {
+      setResult({ kind: 'error', key: 'profile.nameRequired' });
+      return;
+    }
     setSaving(true);
     try {
-      const { error } = await updateProfile({ firstName: firstName.trim(), lastName: lastName.trim() });
-      if (error) setProfileError(error.message);
-      else setProfileStatus(t('profile.saved'));
+      const namesEdited = draft.firstName !== undefined || draft.lastName !== undefined;
+      const { error } = await updateProfile({
+        ...(namesEdited && { firstName: details.firstName.trim(), lastName: details.lastName.trim() }),
+        ...(draft.username !== undefined && { username: draft.username }),
+      });
+      if (error) setResult({ kind: 'error', key: error instanceof LocalizedError ? error.messageKey : 'profile.failed' });
+      else {
+        setDraft({});
+        setResult({ kind: 'saved', key: 'profile.saved' });
+      }
     } catch {
-      setProfileError(t('profile.failed'));
+      setResult({ kind: 'error', key: 'profile.failed' });
     } finally {
       setSaving(false);
     }
   };
+
+  return (
+    <section className={sectionClass} aria-labelledby="profile-personal">
+      <SectionHeading id="profile-personal" icon={UserRound} title={t('profile.personal')} />
+      <div className="flex items-center gap-3.5 rounded-xl border border-hairline bg-sand/65 px-3 py-3">
+        <ProfileAvatar key={profile.avatarUrl} name={name} source={profile.avatarUrl} />
+        <div className="min-w-0">
+          <p className="wrap-break-word font-extrabold text-ink">{name}</p>
+          <p className="wrap-anywhere text-sm text-slatefine">{profile.email}</p>
+          {isDemoMode && <p className="mt-0.5 text-xs font-semibold text-brand-dark">{t('profile.demo')}</p>}
+        </div>
+      </div>
+      <form onSubmit={save} className="space-y-4">
+        <fieldset disabled={saving} className="grid min-w-0 gap-3.5 sm:grid-cols-2">
+          <label className="block min-w-0 text-sm font-bold">{t('profile.firstName')}
+            <input className="form-input mt-1.5 px-3 font-normal" required maxLength={80} autoComplete="given-name"
+              value={details.firstName} onChange={(event) => edit('firstName', event.target.value)} />
+          </label>
+          <label className="block min-w-0 text-sm font-bold">{t('profile.lastName')}
+            <input className="form-input mt-1.5 px-3 font-normal" maxLength={80} autoComplete="family-name"
+              value={details.lastName} onChange={(event) => edit('lastName', event.target.value)} />
+          </label>
+          <div className="min-w-0 sm:col-span-2">
+            <label htmlFor="profile-username" className="block text-sm font-bold">{t('profile.username')}</label>
+            <input id="profile-username" className="form-input mt-1.5 px-3" maxLength={24} autoComplete="username"
+              autoCapitalize="none" spellCheck={false} aria-describedby="profile-username-hint"
+              aria-invalid={result?.key === 'profile.usernameInvalid' || result?.key === 'profile.usernameTaken'}
+              value={details.username ?? ''} onChange={(event) => edit('username', event.target.value)} />
+            <p id="profile-username-hint" className="mt-1.5 text-xs text-slatefine">{t('profile.usernameHint')}</p>
+          </div>
+        </fieldset>
+        <Feedback
+          error={result?.kind === 'error' ? t(result.key) : ''}
+          status={result?.kind === 'saved' ? t(result.key) : ''}
+        />
+        <Button type="submit" isLoading={saving}>{t('profile.save')}</Button>
+      </form>
+    </section>
+  );
+}
+
+const goals = {
+  mastery: 'profile.mastery', exam_prep: 'courses.exam', skills_boost: 'profile.skills',
+} as const satisfies Record<OnboardingGoal, MessageKey>;
+const levels = {
+  beginner: 'courses.beginner', intermediate: 'profile.intermediate', advanced: 'profile.advanced',
+} as const satisfies Record<InitialLevel, MessageKey>;
+
+function LearningPreferences({ learner, course, onChooseSubject, onOpenLearningPlan }: {
+  learner: LearnerProfile | null; course: Course | null; onChooseSubject: () => void; onOpenLearningPlan: () => void;
+}) {
+  const { t } = useTranslation();
+  const level = course ? learner?.courseLevels?.[course.id] : undefined;
+  const cefr = course ? learner?.placementCefrByCourse?.[course.id] : undefined;
+
+  return (
+    <section className={sectionClass} aria-labelledby="profile-learning">
+      <SectionHeading id="profile-learning" icon={BookOpen} title={t('profile.learning')} />
+      <dl className="divide-y divide-hairline rounded-xl border border-hairline bg-sand/65 px-3">
+        <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 py-2.5">
+          <div className="min-w-0">
+            <dt className="text-xs font-semibold text-slatefine">{t('profile.currentSubject')}</dt>
+            <dd className="wrap-break-word text-sm font-bold">{course?.title ?? t('profile.noSubject')}</dd>
+          </div>
+          <Button variant="outline" size="sm" onClick={onChooseSubject}>{t('profile.switchSubject')}</Button>
+        </div>
+        <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 py-2.5">
+          <div className="min-w-0">
+            <dt className="text-xs font-semibold text-slatefine">{t('assessment.level')}</dt>
+            <dd className="text-sm font-bold">{cefr ?? (level ? t(levels[level]) : t('profile.noLevel'))}</dd>
+          </div>
+          {course && (
+            <Button variant="outline" size="sm" onClick={onOpenLearningPlan}>
+              {t(level || cefr ? 'profile.changeLevel' : 'profile.chooseLevel')}
+            </Button>
+          )}
+        </div>
+      </dl>
+      {learner && <StudyPreferences learner={learner} />}
+    </section>
+  );
+}
+
+function StudyPreferences({ learner }: { learner: LearnerProfile }) {
+  const { t } = useTranslation();
+  const [draft, setDraft] = useState<{ goal: OnboardingGoal; dailyMinutes: DailyTimeCommitment } | null>(null);
+  const [saving, setSaving] = useState(false);
+  const [result, setResult] = useState<'saved' | 'failed' | null>(null);
+  const { goal, dailyMinutes } = draft ?? learner;
+
+  const save = async (event: FormEvent) => {
+    event.preventDefault();
+    setResult(null);
+    setSaving(true);
+    try {
+      await useLearnerStore.getState().saveStudyPreferences(goal, dailyMinutes);
+      const saved = useLearnerStore.getState().profile;
+      if (saved?.id !== learner.id || saved.goal !== goal || saved.dailyMinutes !== dailyMinutes) {
+        setResult('failed');
+      } else {
+        setDraft(null);
+        setResult('saved');
+      }
+    } catch {
+      setResult('failed');
+    } finally {
+      setSaving(false);
+    }
+  };
+
+  return (
+    <form onSubmit={save} className="space-y-4">
+      <fieldset disabled={saving} className="grid min-w-0 gap-3.5 sm:grid-cols-[minmax(0,1.55fr)_minmax(0,1fr)]">
+        <div className="min-w-0">
+          <label htmlFor="profile-goal" className="block text-sm font-bold">{t('courses.goal')}</label>
+          <select id="profile-goal" className="form-input mt-1.5 px-3 font-normal" value={goal}
+            onChange={(event) => { setDraft({ goal: event.target.value as OnboardingGoal, dailyMinutes }); setResult(null); }}>
+            {Object.entries(goals).map(([value, key]) => <option key={value} value={value}>{t(key)}</option>)}
+          </select>
+        </div>
+        <div className="min-w-0">
+          <label htmlFor="profile-daily-minutes" className="block text-sm font-bold">{t('courses.dailyTime')}</label>
+          <select id="profile-daily-minutes" className="form-input mt-1.5 px-3 font-normal" value={dailyMinutes}
+            onChange={(event) => { setDraft({ goal, dailyMinutes: Number(event.target.value) as DailyTimeCommitment }); setResult(null); }}>
+            {[15, 30, 60].map((value) => <option key={value} value={value}>{value}{' '}{t('courses.minutes')}</option>)}
+          </select>
+        </div>
+      </fieldset>
+      <Feedback error={result === 'failed' ? t('profile.preferencesFailed') : ''}
+        status={result === 'saved' ? t('profile.preferencesSaved') : ''} />
+      <Button type="submit" variant="outline" isLoading={saving}>{t('profile.saveSettings')}</Button>
+    </form>
+  );
+}
+
+function LearningProgress({ learner, course }: { learner: LearnerProfile | null; course: Course | null }) {
+  const { t } = useTranslation();
+  const completed = new Set(learner?.completedLessonIds);
+  const courseLessons = course?.lessons ?? [];
+  const count = courseLessons.filter((lessonId) => completed.has(lessonId)).length;
+  const percentage = courseLessons.length ? Math.round(100 * count / courseLessons.length) : 0;
+  const earned = getLearningAchievements(completed.size, learner?.streakDays ?? 0).filter((item) => item.earned);
+
+  return (
+    <section className={sectionClass + ' lg:col-span-2'} aria-labelledby="profile-progress">
+      <SectionHeading id="profile-progress" icon={ChartNoAxesCombined} title={t('profile.progress')} />
+      <div className="grid gap-4 sm:grid-cols-2 sm:gap-6">
+        <div className="min-w-0 space-y-2">
+          <div className="flex items-baseline justify-between gap-2">
+            <h3 className="wrap-break-word text-sm font-bold">{course?.title ?? t('profile.noSubject')}</h3>
+            <p className="text-lg font-extrabold text-brand-dark tabular-nums">{percentage}%</p>
+          </div>
+          <Progress value={percentage} size="sm" ariaLabel={t('profile.progress')} />
+          {courseLessons.length > 0 && (
+            <p className="text-xs text-slatefine">{t('profile.progressCount', { completed: count, total: courseLessons.length })}</p>
+          )}
+        </div>
+        <div className="min-w-0 space-y-2 border-t border-hairline pt-3 sm:border-t-0 sm:border-l sm:pt-0 sm:pl-6">
+          <h3 className="text-sm font-bold">{t('progress.achievements')}</h3>
+          {earned.length ? (
+            <ul className="flex flex-wrap gap-2">
+              {earned.map(({ title, description }) => (
+                <li key={title} title={t(description)} className="inline-flex items-center gap-1.5 rounded-lg border border-hairline bg-sand px-2.5 py-1.5 text-xs font-semibold text-ink">
+                  <Trophy aria-hidden="true" className="size-3.5 shrink-0 text-brand-dark" />
+                  {t(title)}
+                </li>
+              ))}
+            </ul>
+          ) : <p className="text-sm text-slatefine">{t('profile.noAchievements')}</p>}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function AccountSettings({ onSignOut, onReplayTour }: Pick<ProfileViewProps, 'onSignOut' | 'onReplayTour'>) {
+  const { t } = useTranslation();
+  const { profile, session, signOut, resetPassword, isDemoMode } = useAuth();
+  const [securityStatus, setSecurityStatus] = useState('');
+  const [securityError, setSecurityError] = useState('');
+  const [securityAction, setSecurityAction] = useState<'email' | 'exit' | null>(null);
+  const [confirmExit, setConfirmExit] = useState(false);
+  const isAdmin = profile?.role === 'admin';
 
   const requestRecovery = async () => {
     if (!profile?.email) return;
@@ -73,6 +330,7 @@ export function ProfileView({ onSignOut, onChooseSubject, onOpenLearningPlan, on
   };
 
   const exit = async (scope: 'local' | 'global') => {
+    setSecurityStatus('');
     setSecurityError('');
     setSecurityAction('exit');
     try {
@@ -87,228 +345,103 @@ export function ProfileView({ onSignOut, onChooseSubject, onOpenLearningPlan, on
   };
 
   return (
-    <div className="learning-page space-y-6 sm:space-y-8">
-      <PageHeader
-        eyebrow={isDemoMode ? t('profile.demo') : t('profile.settings')}
-        title={t('profile.profile')}
-        description={t('profile.description')}
-      />
-
-      <Card className="fade-up stagger-1 flex flex-wrap items-center gap-4 border-l-4! border-l-brand!" padding="md">
-        <Avatar name={name} className="size-15! text-lg! shadow-sm" />
-        <div className="min-w-0 flex-1 space-y-1">
-          <div className="flex flex-wrap items-center gap-2">
-            <h2 className="heading break-words text-xl font-extrabold">{name || t('courses.student')}</h2>
-            <Badge variant="emerald" size="sm">
-              {isDemoMode ? 'Namuna' : isAdmin ? 'Admin' : t('courses.student')}
-            </Badge>
-          </div>
-          <p className="break-all text-sm font-medium text-slatefine">{profile?.email}</p>
-        </div>
-        <Button
-          variant="outline"
-          isLoading={securityAction === 'exit'}
-          disabled={securityAction !== null}
-          onClick={() => void exit('local')}
-          leftIcon={<LogOut aria-hidden="true" className="size-4" />}
-        >{t('profile.logout')}</Button>
-      </Card>
-
-      <div className="grid items-start gap-x-8 rounded-2xl border border-hairline bg-paper px-4 sm:px-6 lg:grid-cols-2">
-        <section className="fade-up stagger-2 space-y-3 border-b border-hairline py-5">
-          <div>
-            <span className="mb-1 inline-flex items-center gap-1.5 text-xs font-semibold text-slatefine">{t('profile.card')}</span>
-            <h2 className="heading text-lg font-extrabold">{t('profile.personal')}{' '}<span className="heading-accent">{t('profile.details')}</span>
-            </h2>
-          </div>
-          <form onSubmit={saveProfile} className="space-y-3.5">
-            <label className="block text-sm font-bold">{t('profile.firstName')}<input
-                className="form-input mt-1.5 px-3.5 font-normal"
-                required
-                maxLength={80}
-                autoComplete="given-name"
-                value={firstName}
-                onChange={(event) => setFirstName(event.target.value)}
-              />
-            </label>
-            <label className="block text-sm font-bold">{t('profile.lastName')}<input
-                className="form-input mt-1.5 px-3.5 font-normal"
-                maxLength={80}
-                autoComplete="family-name"
-                value={lastName}
-                onChange={(event) => setLastName(event.target.value)}
-              />
-            </label>
-            <Feedback error={profileError} status={profileStatus} />
-            <Button type="submit" isLoading={saving} leftIcon={<Save aria-hidden="true" className="size-4" />}>{t('profile.save')}</Button>
-          </form>
-        </section>
-
-        {!isAdmin && learner && (
-          <LearningPreferences
-            learner={learner}
-            course={course}
-            onChooseSubject={onChooseSubject}
-            onOpenLearningPlan={onOpenLearningPlan}
-          />
-        )}
-
-        {!isAdmin && <ReminderPreferences accountId={isDemoMode ? undefined : session?.user.id} />}
-
-        <section className="fade-up stagger-4 space-y-3 border-b border-hairline py-5">
-          <div>
-            <span className="mb-1 inline-flex items-center gap-1.5 text-xs font-semibold text-slatefine">{t('profile.protection')}</span>
-            <h2 className="heading flex items-center gap-2 text-lg font-extrabold">
-              <ShieldCheck aria-hidden="true" className="size-5 text-brand" />{t('profile.account')}{' '}<span className="heading-accent">{t('profile.security')}</span>
-            </h2>
-          </div>
-          {isDemoMode ? (
-            <p className="text-sm text-slatefine">{t('profile.demoSecurity')}</p>
-          ) : (
-            <div className="flex flex-wrap gap-2.5">
-              <Button
-                variant="outline"
-                isLoading={securityAction === 'email'}
-                disabled={securityAction !== null}
-                onClick={() => void requestRecovery()}
-                leftIcon={<KeyRound aria-hidden="true" className="size-4" />}
-              >{t('profile.password')}</Button>
-              <Button variant="ghost" onClick={() => setConfirmExit(true)} disabled={securityAction !== null}>{t('profile.logoutAll')}</Button>
-            </div>
-          )}
-          <Feedback error={securityError} status={securityStatus} />
-        </section>
-
-        {onReplayTour && (
-          <section className="fade-up stagger-4 space-y-3 border-b border-hairline py-5 lg:col-span-2">
-            <div className="flex flex-wrap items-center justify-between gap-4">
-              <div className="space-y-1">
-                <span className="mb-1 inline-flex items-center gap-1.5 text-xs font-semibold text-slatefine">
-                  <Compass aria-hidden="true" className="size-3.5" />{t('tour.eyebrow')}
-                </span>
-                <h2 className="heading text-lg font-extrabold">{t('tour.replayFromProfile')}</h2>
-                <p className="text-sm text-slatefine">{t('tour.replayFromProfileDesc')}</p>
-              </div>
-              <Button
-                variant="outline"
-                onClick={onReplayTour}
-                leftIcon={<Compass aria-hidden="true" className="size-4" />}
-              >
-                {t('tour.replayFromProfile')}
+    <section className={sectionClass + ' lg:col-span-2'} aria-labelledby="profile-account">
+      <SectionHeading id="profile-account" icon={Settings2} title={t('profile.settings')} />
+      <div className={'grid items-start gap-5 sm:gap-6 ' + (isAdmin ? 'lg:grid-cols-2' : 'lg:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)_minmax(0,1fr)]')}>
+        <div className="min-w-0 space-y-3">
+          <h3 className="flex items-center gap-2 text-sm font-extrabold">
+            <ShieldCheck aria-hidden="true" className="size-4 shrink-0 text-brand-dark" />{t('profile.security')}
+          </h3>
+          {isDemoMode ? <p className="text-sm text-slatefine">{t('profile.demoSecurity')}</p> : (
+            <div className="flex flex-wrap gap-2">
+              <Button variant="outline" size="sm" isLoading={securityAction === 'email'} disabled={securityAction !== null}
+                onClick={() => void requestRecovery()} leftIcon={<KeyRound aria-hidden="true" className="size-4" />}>
+                {t('profile.password')}
+              </Button>
+              <Button variant="outline" size="sm" disabled={securityAction !== null} onClick={() => setConfirmExit(true)}>
+                {t('profile.logoutAll')}
               </Button>
             </div>
-          </section>
+          )}
+          <Button variant="ghost" size="sm" isLoading={securityAction === 'exit'} disabled={securityAction !== null}
+            onClick={() => void exit('local')} leftIcon={<LogOut aria-hidden="true" className="size-4" />}>
+            {t('profile.logout')}
+          </Button>
+          <Feedback error={securityError} status={securityStatus} />
+        </div>
+
+        {!isAdmin && (
+          <ReminderPreferences accountId={isDemoMode ? undefined : session?.user.id} />
         )}
+
+        <AppearancePreferences />
       </div>
 
-      <Modal
-        isOpen={confirmExit}
-        title={t('profile.logoutAllConfirm')}
-        maxWidth="sm"
-        dismissable={securityAction !== 'exit'}
-        onClose={() => setConfirmExit(false)}
-      >
+      {onReplayTour && (
+        <div className="border-t border-hairline pt-3">
+          <Button variant="ghost" size="sm" onClick={onReplayTour}
+            leftIcon={<Compass aria-hidden="true" className="size-4" />}
+            rightIcon={<ChevronRight aria-hidden="true" className="size-4" />}>
+            {t('tour.replayFromProfile')}
+          </Button>
+        </div>
+      )}
+
+      <Modal isOpen={confirmExit} title={t('profile.logoutAllConfirm')} maxWidth="sm"
+        dismissable={securityAction !== 'exit'} onClose={() => setConfirmExit(false)}>
         <p className="mb-4 text-sm leading-relaxed text-slatefine">{t('profile.logoutAllDescription')}</p>
         <div className="flex flex-wrap justify-end gap-2">
           <Button variant="ghost" disabled={securityAction === 'exit'} onClick={() => setConfirmExit(false)}>{t('courses.cancel')}</Button>
           <Button variant="danger" isLoading={securityAction === 'exit'} onClick={() => void exit('global')}>{t('profile.logout')}</Button>
         </div>
       </Modal>
-    </div>
+    </section>
   );
 }
 
-const goals: Record<OnboardingGoal, string> = {
-  get mastery() { return t('profile.mastery'); },
-  get exam_prep() { return t('courses.exam'); },
-  get skills_boost() { return t('profile.skills'); },
-};
-const levels: Record<InitialLevel, string> = { get beginner() { return t('courses.beginner'); }, get intermediate() { return t('profile.intermediate'); }, get advanced() { return t('profile.advanced'); } };
+const accountColumn = 'min-w-0 space-y-3 border-t border-hairline pt-4 lg:border-t-0 lg:border-l lg:pt-0 lg:pl-5';
 
-function LearningPreferences({ learner, course, onChooseSubject, onOpenLearningPlan }: {
-  learner: LearnerProfile; course: Course | null; onChooseSubject: () => void; onOpenLearningPlan: () => void;
-}) {
+function AppearancePreferences() {
   const { t } = useTranslation();
-  const [goal, setGoal] = useState(learner.goal);
-  const [minutes, setMinutes] = useState(learner.dailyMinutes);
-  const level = course ? learner.courseLevels?.[course.id] : undefined;
-  const [saving, setSaving] = useState(false);
-  const [status, setStatus] = useState('');
-  const [error, setError] = useState('');
+  const { theme, language, setTheme, setLanguage } = usePreferences();
+  const [changingLanguage, setChangingLanguage] = useState(false);
+  const [failed, setFailed] = useState(false);
 
-  const save = async (event: FormEvent) => {
-    event.preventDefault();
-    setStatus('');
-    setError('');
-    setSaving(true);
+  const changeLanguage = async (next: 'uz' | 'ru') => {
+    setChangingLanguage(true);
+    setFailed(false);
     try {
-      await useLearnerStore.getState().saveStudyPreferences(goal, minutes);
-      setStatus(t('profile.preferencesSaved'));
+      await setLanguage(next);
     } catch {
-      setError(t('profile.preferencesFailed'));
+      setFailed(true);
     } finally {
-      setSaving(false);
+      setChangingLanguage(false);
     }
   };
 
   return (
-    <section className="fade-up stagger-3 space-y-3 border-b border-hairline py-5">
-      <div>
-        <span className="mb-1 inline-flex items-center gap-1.5 text-xs font-semibold text-slatefine">
-          <Sparkles aria-hidden="true" className="size-3.5" />{t('profile.customization')}</span>
-        <h2 className="heading text-lg font-extrabold">{t('profile.learning')}{' '}<span className="heading-accent">{t('profile.preferences')}</span>
-        </h2>
-      </div>
-      <div className="flex flex-wrap items-center justify-between gap-2 border-y border-hairline py-2">
-        <span className="inline-flex items-center gap-2 text-sm font-bold text-ink">
-          <BookOpen aria-hidden="true" className="size-4 shrink-0 text-brand" />
-          {course?.title ?? t('profile.noSubject')}
-        </span>
-        <div className="flex flex-wrap gap-1.5">
-          <Button variant="ghost" size="sm" onClick={onChooseSubject}>{t('profile.switchSubject')}</Button>
-          {course && (
-            <Button variant="outline" size="sm" onClick={onOpenLearningPlan}>
-              {level ? levels[level] + ' · Darajani sozlaş' : t('profile.chooseLevel')}
-            </Button>
-          )}
-        </div>
-      </div>
-      <form onSubmit={save} className="grid gap-3.5 sm:grid-cols-2">
-        <div className="text-sm sm:col-span-2">
-          <label className="font-bold" htmlFor="profile-goal">{t('courses.goal')}</label>
-          <select
-            id="profile-goal"
-            className="form-input mt-1.5 px-3"
-            value={goal}
-            onChange={(event) => setGoal(event.target.value as OnboardingGoal)}
-          >
-            {Object.entries(goals).map(([value, label]) => (
-              <option key={value} value={value}>
-                {label}
-              </option>
-            ))}
+    <div className={accountColumn}>
+      <h3 className="text-sm font-extrabold">{t('profile.appearance')}</h3>
+      <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-1">
+        <div className="min-w-0">
+          <label className="block text-sm font-bold" htmlFor="profile-language">{t('common.language')}</label>
+          <select id="profile-language" className="form-input mt-1.5 px-3 font-normal" value={language} disabled={changingLanguage}
+            onChange={(event) => void changeLanguage(event.target.value === 'ru' ? 'ru' : 'uz')}>
+            <option value="uz">Özbekça</option>
+            <option value="ru">Русский</option>
           </select>
         </div>
-        <div className="text-sm">
-          <label className="font-bold" htmlFor="profile-daily-minutes">{t('courses.dailyTime')}</label>
-          <select
-            id="profile-daily-minutes"
-            className="form-input mt-1.5 px-3"
-            value={minutes}
-            onChange={(event) => setMinutes(Number(event.target.value) as DailyTimeCommitment)}
-          >
-            {[15, 30, 60].map((value) => (
-              <option key={value} value={value}>
-                {value}{' '}{t('courses.minutes')}</option>
-            ))}
+        <div className="min-w-0">
+          <label className="block text-sm font-bold" htmlFor="profile-theme">{t('profile.theme')}</label>
+          <select id="profile-theme" className="form-input mt-1.5 px-3 font-normal" value={theme}
+            onChange={(event) => setTheme(event.target.value === 'dark' ? 'dark' : 'light')}>
+            <option value="light">{t('profile.lightTheme')}</option>
+            <option value="dark">{t('profile.darkTheme')}</option>
           </select>
         </div>
-        <div className="space-y-3 sm:col-span-2">
-          <Feedback error={error} status={status} />
-          <Button type="submit" isLoading={saving}>{t('profile.saveSettings')}</Button>
-        </div>
-      </form>
-    </section>
+      </div>
+      {failed && <Feedback error={t('profile.languageFailed')} status="" />}
+    </div>
   );
 }
 
@@ -316,42 +449,40 @@ function ReminderPreferences({ accountId }: { accountId?: string }) {
   const { t } = useTranslation();
   const [enabled, setEnabled] = useState<boolean | null>(null);
   const [saving, setSaving] = useState(false);
-  const [error, setError] = useState('');
+  const [error, setError] = useState<MessageKey | null>(null);
   const [retry, setRetry] = useState(0);
 
   useEffect(() => {
     let active = true;
-    setError('');
+    setError(null);
     void supabaseLearnerRepository.getLearningReminders().then(
       (value) => { if (active) setEnabled(value); },
-      () => { if (active) setError(t('profile.reminderLoadFailed')); },
+      () => { if (active) setError('profile.reminderLoadFailed'); },
     );
     return () => { active = false; };
-  }, [retry, t]);
+  }, [retry]);
 
   const toggle = async (next: boolean) => {
     setSaving(true);
-    setError('');
+    setError(null);
     try {
       setEnabled(await supabaseLearnerRepository.setLearningReminders(next));
     } catch {
-      setError(t('profile.reminderSaveFailed'));
+      setError('profile.reminderSaveFailed');
     } finally {
       setSaving(false);
     }
   };
 
   return (
-    <section className="fade-up stagger-3 space-y-3 border-b border-hairline py-5">
-      <div>
-        <span className="mb-1 inline-flex items-center gap-1.5 text-xs font-semibold text-slatefine">{t('profile.notification')}</span>
-        <h2 className="heading flex items-center gap-2 text-lg font-extrabold">
-          <Bell aria-hidden="true" className="size-5 text-brand" />{t('profile.reminders')}</h2>
-      </div>
+    <div className={accountColumn}>
+      <h3 className="flex items-center gap-2 text-sm font-extrabold">
+        <Bell aria-hidden="true" className="size-4 shrink-0 text-brand-dark" />{t('profile.notification')}
+      </h3>
       <p className="text-sm text-slatefine">{t(accountId ? 'profile.reminderDescription' : 'profile.reminderDemoDescription')}</p>
       {enabled == null ? (
         error ? (
-          <Button variant="outline" onClick={() => setRetry((value) => value + 1)}>{t('courses.retry')}</Button>
+          <Button variant="outline" size="sm" onClick={() => setRetry((value) => value + 1)}>{t('courses.retry')}</Button>
         ) : (
           <p role="status" className="text-sm text-slatefine">{t('profile.loading')}</p>
         )
@@ -361,13 +492,13 @@ function ReminderPreferences({ accountId }: { accountId?: string }) {
             type="checkbox"
             checked={enabled}
             disabled={saving}
-            className="size-5 accent-brand"
+            className="size-5 shrink-0 accent-brand"
             onChange={(event) => void toggle(event.target.checked)}
           />{' '}{t('profile.showReminder')}</label>
       )}
-      <Feedback error={error} status="" />
+      <Feedback error={error ? t(error) : ''} status="" />
       {accountId && enabled != null && <DevicePushPreferences key={accountId} accountId={accountId} remindersEnabled={enabled} />}
-    </section>
+    </div>
   );
 }
 
@@ -418,16 +549,16 @@ function DevicePushPreferences({ accountId, remindersEnabled }: { accountId: str
 
   return (
     <div className="space-y-2 border-t border-hairline pt-3">
-      <h3 className="text-sm font-bold">{t('profile.pushTitle')}</h3>
+      <h4 className="text-sm font-bold">{t('profile.pushTitle')}</h4>
       <p role="status" className="text-sm text-slatefine">{t(status === null ? 'profile.loading' : message)}</p>
       <div className="flex flex-wrap gap-2">
         {status === 'disabled' && remindersEnabled && <Button
-          variant="outline" disabled={action !== null} isLoading={action === 'enable'}
+          variant="outline" size="sm" disabled={action !== null} isLoading={action === 'enable'}
           onClick={() => void updateDevice('enable')}>{t('profile.pushEnable')}</Button>}
         {status === 'enabled' && <>
-          <Button variant="outline" disabled={action !== null} isLoading={action === 'disable'}
+          <Button variant="outline" size="sm" disabled={action !== null} isLoading={action === 'disable'}
             onClick={() => void updateDevice('disable')}>{t('profile.pushDisable')}</Button>
-          {remindersEnabled && <Button variant="outline" disabled={action !== null} isLoading={action === 'test'}
+          {remindersEnabled && <Button variant="outline" size="sm" disabled={action !== null} isLoading={action === 'test'}
             onClick={() => void updateDevice('test')}>{t('profile.pushTest')}</Button>}
         </>}
       </div>
@@ -437,7 +568,7 @@ function DevicePushPreferences({ accountId, remindersEnabled }: { accountId: str
 }
 
 function Feedback({ error, status }: { error: string; status: string }) {
-  if (error) return <p role="alert" className="rounded-2xl bg-rose-50 p-3.5 text-sm text-coral">{error}</p>;
-  if (status) return <p role="status" className="rounded-2xl bg-mint/10 p-3.5 text-sm font-semibold text-[#059669]">{status}</p>;
+  if (error) return <p role="alert" className="rounded-xl border border-coral/25 bg-coral/10 px-3 py-2 text-sm font-semibold text-ink">{error}</p>;
+  if (status) return <p role="status" className="rounded-xl border border-brand/20 bg-brand/10 px-3 py-2 text-sm font-semibold text-brand-dark">{status}</p>;
   return null;
 }

@@ -4,6 +4,7 @@ import '../entities/skill_score.dart';
 
 enum LearnerProfileField {
   name,
+  personalDetails,
   selectedCourse,
   goal,
   dailyMinutes,

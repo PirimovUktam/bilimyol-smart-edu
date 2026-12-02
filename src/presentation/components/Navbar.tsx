@@ -131,7 +131,7 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
                 <span className="inline-flex size-9 items-center justify-center rounded-lg bg-sand text-graphite">
                   <Crown aria-hidden="true" className="size-5" />
                 </span>
-                <span className="inline-flex items-center gap-1 rounded-full border border-hairline bg-paper px-2.5 py-0.5 text-[10px] font-extrabold text-slatefine">
+                <span className="inline-flex items-center gap-1 rounded-full border border-hairline bg-paper px-2.5 py-0.5 text-xs font-semibold text-slatefine">
                   <Clock aria-hidden="true" className="size-3" />{t('dashboard.soon')}</span>
               </div>
               <h3 className="mt-2.5 font-display text-base font-bold text-ink">{t('dashboard.premium')}</h3>

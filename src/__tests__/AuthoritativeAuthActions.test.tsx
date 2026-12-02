@@ -25,7 +25,7 @@ function actions() {
   return result;
 }
 const user = { id: 'auth-user', email: 'auth@example.invalid', user_metadata: { role: 'admin', first_name: 'Forged' } };
-const row = { id: user.id, email: user.email, first_name: 'Ali', last_name: 'Vali', avatar_url: '', role: 'student' };
+const row = { id: user.id, email: user.email, first_name: 'Ali', last_name: 'Vali', username: 'ali_01', avatar_url: '', role: 'student' };
 
 beforeEach(() => {
   vi.resetAllMocks();
@@ -82,7 +82,7 @@ describe('authoritative configured authentication actions', () => {
   it('uses the database role, never signup metadata, after sign-in', async () => {
     const result = await actions().signIn(user.email, 'not-a-real-password');
     expect(result.error).toBeNull();
-    expect(result.profile).toMatchObject({ id: user.id, firstName: 'Ali', role: 'student' });
+    expect(result.profile).toMatchObject({ id: user.id, firstName: 'Ali', username: 'ali_01', role: 'student' });
     expect(localStorage.getItem('bilimyol_auth_session')).toBeNull();
   });
 

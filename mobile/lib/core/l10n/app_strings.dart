@@ -482,6 +482,35 @@ class AppStrings {
 
   // --- Profile & Settings ---
   String get myProfile => _t('Profilim', 'Мой профиль');
+  String get profilePersonal => _t('Şaxsiy ma’lumotlar', 'Личные данные');
+  String get profileAccount => _t('Hisob sozlamalari', 'Настройки аккаунта');
+  String get profileLearning => _t('Örganiş', 'Обучение');
+  String get profileLevel => _t('Joriy daraja', 'Текущий уровень');
+  String get profileNotSet => _t('Belgilanmagan', 'Не указано');
+  String get profileFirstName => _t('Ism', 'Имя');
+  String get profileLastName => _t('Familiya', 'Фамилия');
+  String get profileUsername => _t('Foydalanuvçi nomi', 'Имя пользователя');
+  String get profileUsernameHint => _t(
+    'Ixtiyoriy. 3–24 ta lotin harfi, raqam yoki pastki çiziq.',
+    'Необязательно. 3–24 латинские буквы, цифры или знаки подчёркивания.',
+  );
+  String get profileUsernameTaken => _t(
+    'Bu foydalanuvçi nomi band.',
+    'Это имя пользователя уже занято.',
+  );
+  String get profileEdit => _t('Ma’lumotlarni tahrirlaş', 'Изменить данные');
+  String get profileSaved => _t('Ma’lumotlar saqlandi.', 'Данные сохранены.');
+  String get profileSaveFailed => _t(
+    'Ma’lumotlarni saqlab bölmadi. Qayta urinib köring.',
+    'Не удалось сохранить данные. Попробуйте ещё раз.',
+  );
+  String get profileSecurity => _t('Xavfsizlik', 'Безопасность');
+  String get profileResetPassword => _t('Parolni özgartiriş', 'Изменить пароль');
+  String profileResetLinkPrompt(String email) => _t(
+    'Parolni özgartiriş havolasini $email manziliga yuboramiz.',
+    'Отправим ссылку для смены пароля на $email.',
+  );
+  String get profileViewProgress => _t('Batafsil natijalar', 'Подробнее о прогрессе');
   String get learningSettings =>
       _t('Öquv sozlamalari', 'Настройки обучения');
   String get languageLabel => _t('Ilova tili', 'Язык приложения');
