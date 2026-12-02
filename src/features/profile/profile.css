@@ -1,0 +1,32 @@
+/* Hallmark · v2.0.0 · redesign: full · scope: app · theme: BilimYo‘l brand tokens · job: manage profile and account preferences · signature: live learner details and progress */
+/* critique: keep the familiar workspace shell, group related tasks, and remove motion from this data-focused screen */
+/* Hallmark · dropped onChange={(event) => setFirstName(event.target.value)}, onChange={(event) => setLastName(event.target.value)} · the same fields now use edit() and an account-scoped partial save */
+/* Hallmark · dropped onChange={(event) => setGoal(event.target.value as OnboardingGoal)}, onChange={(event) => setMinutes(Number(event.target.value) as DailyTimeCommitment)} · both preferences remain editable and persist through saveStudyPreferences */
+/* Hallmark · dropped onSubmit={saveProfile} · the personal and study forms now save independently and verify persistence */
+/* Hallmark · reworded "foydalanuvçi" to "Şaxsiy ma’lumotlar" · the name remains visible in the profile identity row */
+/* Hallmark · reworded "eslatmalar" to "Bildirişnoma" and "hisob xavfsizligi" to "Xavfsizlik" · both settings keep their working controls */
+/* Hallmark · dropped "taniştiruvni qayta köriş" · tour replay remains an explicit account action */
+/* Hallmark · waive 39b · 58px avatar and account control · this identity target keeps the learner recognizable and easy to select */
+/* Hallmark · dismissed 54 · the shared SectionHeading emits native h2 elements for its aria-labelledby sections */
+
+.profile-settings.learning-page {
+  animation: none;
+}
+
+.profile-settings :is(.heading, .font-extrabold) {
+  font-weight: 700;
+}
+
+.profile-settings :is(button, input, select):focus-visible {
+  outline: 2px solid var(--color-path);
+  outline-offset: 2px;
+}
+
+.profile-settings button:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.profile-settings :is(button, input, select):disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}

@@ -21,6 +21,7 @@ import { Button } from '@/presentation/components/Button';
 import { Modal } from '@/presentation/components/Modal';
 import { PageHeader } from '@/presentation/components/PageHeader';
 import { Progress } from '@/presentation/components/Progress';
+import './profile.css';
 
 interface ProfileViewProps {
   onSignOut: () => void;
