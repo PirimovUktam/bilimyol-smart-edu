@@ -45,7 +45,9 @@ export function LoginView({ onNavigateRegister, onNavigateForgotPassword }: Logi
           <AlertCircle aria-hidden="true" className="mt-0.5 size-4 shrink-0" />{displayError(error, t)}
         </p>}
         {!isRemoteBackendConfigured() && (
-          <p className="rounded-xl bg-sand p-3 text-sm text-slatefine">{t('auth.unavailable')}</p>
+          <p className="rounded-xl bg-sand p-3 text-sm text-slatefine">
+            {t(demoModeAllowed ? 'auth.unavailable' : 'auth.unavailableProduction')}
+          </p>
         )}
         <div>
           <label htmlFor="login-email" className="mb-1.5 block text-sm font-bold">{t('auth.email')}</label>

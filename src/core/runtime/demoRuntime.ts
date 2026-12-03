@@ -8,8 +8,10 @@ export interface WebDemoEnvInput {
   mode?: string;
   appEnv?: string;
   vercelEnv?: string;
+  buildVercelEnv?: string;
 }
 
+const PRODUCTION_ENV_TOKENS = new Set(['production', 'prod']);
 const NON_PRODUCTION_APP_ENVS = new Set(['development', 'preview', 'test', 'e2e']);
 const NON_PRODUCTION_VERCEL_ENVS = new Set(['development', 'preview']);
 const NON_PRODUCTION_BUILD_MODES = new Set([
@@ -31,20 +33,30 @@ function toBoolFlag(raw?: boolean | string): boolean {
  * Pure policy check for whether the Web Demo flow is permitted in the active
  * environment. Fails closed in production builds unless an explicit
  * non-production preview/development/E2E environment is active, and explicit
- * production flags always take precedence.
+ * production flags (from either build-time VERCEL_ENV or VITE_* env vars)
+ * always take precedence.
  */
 export function resolveWebDemoModeAllowed(env: WebDemoEnvInput): boolean {
   const appEnv = normalizeEnvToken(env.appEnv);
   const vercelEnv = normalizeEnvToken(env.vercelEnv);
+  const buildVercelEnv = normalizeEnvToken(env.buildVercelEnv);
   const mode = normalizeEnvToken(env.mode);
 
-  // Explicit production signals always win — fail closed unconditionally.
-  if (appEnv === 'production' || vercelEnv === 'production') {
+  // Explicit production signals from any source always win — fail closed unconditionally.
+  if (
+    PRODUCTION_ENV_TOKENS.has(appEnv) ||
+    PRODUCTION_ENV_TOKENS.has(vercelEnv) ||
+    PRODUCTION_ENV_TOKENS.has(buildVercelEnv)
+  ) {
     return false;
   }
 
   // Explicit Preview / local development / E2E environment tags.
-  if (NON_PRODUCTION_APP_ENVS.has(appEnv) || NON_PRODUCTION_VERCEL_ENVS.has(vercelEnv)) {
+  if (
+    NON_PRODUCTION_APP_ENVS.has(appEnv) ||
+    NON_PRODUCTION_VERCEL_ENVS.has(vercelEnv) ||
+    NON_PRODUCTION_VERCEL_ENVS.has(buildVercelEnv)
+  ) {
     return true;
   }
 
@@ -53,7 +65,7 @@ export function resolveWebDemoModeAllowed(env: WebDemoEnvInput): boolean {
     return NON_PRODUCTION_BUILD_MODES.has(mode);
   }
 
-  if (mode === 'production') {
+  if (PRODUCTION_ENV_TOKENS.has(mode)) {
     return false;
   }
 
@@ -65,9 +77,7 @@ export function isWebDemoModeAllowed(): boolean {
   const buildVercelEnv =
     typeof __BILIMYOL_VERCEL_ENV__ === 'string' ? __BILIMYOL_VERCEL_ENV__ : '';
   const runtimeVercelEnv =
-    typeof metaEnv.VITE_VERCEL_ENV === 'string' && metaEnv.VITE_VERCEL_ENV.trim()
-      ? metaEnv.VITE_VERCEL_ENV
-      : buildVercelEnv;
+    typeof metaEnv.VITE_VERCEL_ENV === 'string' ? metaEnv.VITE_VERCEL_ENV : '';
 
   return resolveWebDemoModeAllowed({
     prod: metaEnv.PROD,
@@ -75,6 +85,7 @@ export function isWebDemoModeAllowed(): boolean {
     mode: typeof metaEnv.MODE === 'string' ? metaEnv.MODE : '',
     appEnv: typeof metaEnv.VITE_APP_ENV === 'string' ? metaEnv.VITE_APP_ENV : '',
     vercelEnv: runtimeVercelEnv,
+    buildVercelEnv,
   });
 }
 

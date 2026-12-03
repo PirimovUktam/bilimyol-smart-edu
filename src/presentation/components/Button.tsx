@@ -5,6 +5,7 @@ const TEXT_SIZE_RE = /^text-(?:xs|sm|base|lg|xl|\d+xl|\[[\d.]|\(length:)/;
 const FONT_WEIGHT_RE = /^font-(?:thin|extralight|light|normal|medium|semibold|bold|extrabold|black|\d{3})$/;
 const FONT_FAMILY_RE = /^font-(?:sans|serif|mono|display)$/;
 const BORDER_WIDTH_RE = /^border(?:-[0248]|-\[\d|-[trblxy](?:-[0248])?)?$/;
+const BG_GRADIENT_IMAGE_RE = /^bg-(?:gradient-|linear-|radial-|conic-)/;
 
 function classifyButtonToken(token: string): string | null {
   if (/^min-h-/.test(token)) return 'min-h';
@@ -24,6 +25,10 @@ function classifyButtonToken(token: string): string | null {
   }
   if (FONT_WEIGHT_RE.test(token)) return 'font-weight';
   if (FONT_FAMILY_RE.test(token)) return 'font-family';
+  if (BG_GRADIENT_IMAGE_RE.test(token)) return 'bg-image';
+  if (/^from-/.test(token)) return 'gradient-from';
+  if (/^via-/.test(token)) return 'gradient-via';
+  if (/^to-/.test(token)) return 'gradient-to';
   if (/^bg-(?!gradient-|linear-|radial-|conic-|clip-|origin-|size-|position-|repeat|no-repeat|cover|contain|fixed|local|scroll)/.test(token)) {
     return 'bg-color';
   }
@@ -38,10 +43,12 @@ function mergeButtonClasses(...inputs: ClassValue[]): string {
   const tokens = clsx(inputs).split(/\s+/).filter(Boolean);
   const lastIndexByGroup = new Map<string, number>();
   let lastSolidBgIndex = -1;
+  let lastBgImageIndex = -1;
   tokens.forEach((token, idx) => {
     const group = classifyButtonToken(token);
     if (group) lastIndexByGroup.set(group, idx);
     if (group === 'bg-color') lastSolidBgIndex = idx;
+    if (group === 'bg-image') lastBgImageIndex = idx;
   });
 
   const result: string[] = [];
@@ -50,7 +57,13 @@ function mergeButtonClasses(...inputs: ClassValue[]): string {
     if (group && lastIndexByGroup.get(group) !== idx) return;
     if (
       lastSolidBgIndex > idx &&
-      /^(?:bg-gradient-|from-|via-|to-)/.test(token)
+      (group === 'bg-image' || group === 'gradient-from' || group === 'gradient-via' || group === 'gradient-to')
+    ) {
+      return;
+    }
+    if (
+      lastBgImageIndex > idx &&
+      (group === 'gradient-from' || group === 'gradient-via' || group === 'gradient-to')
     ) {
       return;
     }

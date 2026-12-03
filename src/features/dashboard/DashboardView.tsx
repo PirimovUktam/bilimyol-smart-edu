@@ -26,8 +26,16 @@ import {
 import { useCourseStore } from '@/app/store/useCourseStore';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
-import { useLessonStore } from '@/app/store/useLessonStore';
 import { resolveNextLearningLesson } from '@/app/router/lessonResolution';
+
+type LessonStoreHook = typeof import('@/app/store/useLessonStore')['useLessonStore'];
+let loadedLessonStore: LessonStoreHook | null = null;
+async function loadLessonStore(): Promise<LessonStoreHook> {
+  if (!loadedLessonStore) {
+    loadedLessonStore = (await import('@/app/store/useLessonStore')).useLessonStore;
+  }
+  return loadedLessonStore;
+}
 import { useAuth } from '@/core/context/AuthContext';
 import { learningDate } from '@/core/utils/learningDate';
 import {
@@ -104,7 +112,7 @@ export function DashboardView({
     return () => {
       if (generatingRef.current) {
         generatingRef.current = false;
-        useLessonStore.getState().cancelAILessonGeneration();
+        loadedLessonStore?.getState().cancelAILessonGeneration();
       }
     };
   }, [courseId]);
@@ -257,14 +265,16 @@ export function DashboardView({
     setGenerating(true);
     setGenerationError('');
     try {
-      const lesson = await useLessonStore
+      const lessonStore = await loadLessonStore();
+      if (!generatingRef.current || useCourseStore.getState().activeCourse?.id !== courseId) return;
+      const lesson = await lessonStore
         .getState()
         .generateAILesson(courseId, skill.id, getLocalizedSkillName(skill, language));
       if (useCourseStore.getState().activeCourse?.id !== courseId) return;
       if (lesson) onContinueLesson(lesson.id);
       else {
         setGenerationError(
-          useLessonStore.getState().error ??
+          lessonStore.getState().error ??
             t('dashboard.lessonFailed'),
         );
       }
@@ -394,7 +404,7 @@ export function DashboardView({
       <div className="relative flex flex-wrap items-center justify-between gap-3">
         {/* Search Bar */}
         <div className="relative min-w-0 flex-1 sm:max-w-md lg:max-w-lg">
-          <div className="flex h-11 items-center gap-2.5 rounded-2xl border border-hairline bg-paper px-3.5 shadow-inner backdrop-blur-md focus-within:border-hairline">
+          <div className="flex h-11 items-center gap-2.5 rounded-2xl border border-hairline bg-paper px-3.5 shadow-inner focus-within:border-hairline">
             <Search aria-hidden="true" className="size-4 shrink-0 text-slatefine" />
             <input
               ref={searchInputRef}
@@ -649,7 +659,7 @@ export function DashboardView({
 
             <div className="relative z-10 max-w-xl space-y-4">
               <div className="flex flex-wrap items-center gap-2">
-                <span className="inline-flex items-center gap-1.5 rounded-full border border-cyan-300/30 bg-cyan-400/15 px-3 py-1 text-xs font-bold text-cyan-200 backdrop-blur-xs">
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-cyan-300/30 bg-cyan-400/15 px-3 py-1 text-xs font-bold text-cyan-200">
                   <Compass aria-hidden="true" className="size-3.5" />
                   {started && course ? getLocalizedCourseTitle(course, language) : t('dashboard.startingPath')}
                 </span>
@@ -704,7 +714,7 @@ export function DashboardView({
                   <button
                     type="button"
                     onClick={onOpenRoadmap}
-                    className="inline-flex min-h-11 items-center cursor-pointer rounded-full border border-white/20 bg-white/10 px-4 py-2.5 text-xs font-bold text-indigo-100 backdrop-blur-xs transition-colors hover:bg-white/20"
+                    className="inline-flex min-h-11 items-center cursor-pointer rounded-full border border-white/20 bg-white/10 px-4 py-2.5 text-xs font-bold text-indigo-100 transition-colors hover:bg-white/20"
                   >{t('dashboard.pathCount')}{' '}{completed}/{requiredCount})
                   </button>
                 )}

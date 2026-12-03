@@ -88,6 +88,7 @@ describe('W5-B3 Web Demo Production Isolation (development, Preview & production
           mode?: string;
           appEnv?: string;
           vercelEnv?: string;
+          buildVercelEnv?: string;
         }) => boolean;
       }
     ).resolveWebDemoModeAllowed;
@@ -100,19 +101,32 @@ describe('W5-B3 Web Demo Production Isolation (development, Preview & production
 
     // Preview & isolated E2E builds: allowed
     expect(resolveFn!({ prod: true, dev: false, mode: 'production', vercelEnv: 'preview' })).toBe(true);
+    expect(resolveFn!({ prod: true, dev: false, mode: 'production', buildVercelEnv: 'preview' })).toBe(true);
     expect(resolveFn!({ prod: true, dev: false, mode: 'production', appEnv: 'preview' })).toBe(true);
     expect(resolveFn!({ prod: true, dev: false, mode: 'preview' })).toBe(true);
     expect(resolveFn!({ prod: true, dev: false, mode: 'e2e-offline' })).toBe(true);
     expect(resolveFn!({ prod: true, dev: false, mode: 'e2e-english-starter' })).toBe(true);
 
-    // Production: strictly fail-closed
+    // Production: strictly fail-closed (even when non-production overrides conflict)
     expect(resolveFn!({ prod: true, dev: false, mode: 'production' })).toBe(false);
     expect(resolveFn!({ prod: true, dev: false, mode: 'production', vercelEnv: 'production' })).toBe(false);
     expect(resolveFn!({ prod: true, dev: false, mode: 'production', appEnv: 'production' })).toBe(false);
+    expect(resolveFn!({ prod: true, dev: false, mode: 'production', appEnv: 'prod' })).toBe(false);
+    expect(resolveFn!({ prod: true, dev: false, mode: 'production', vercelEnv: 'prod' })).toBe(false);
     expect(resolveFn!({ prod: true, dev: false, mode: 'test' })).toBe(false);
     expect(resolveFn!({ prod: false, dev: true, mode: 'development', appEnv: 'production' })).toBe(false);
     expect(resolveFn!({ prod: true, dev: false, mode: 'preview', vercelEnv: 'production' })).toBe(false);
     expect(resolveFn!({ prod: true, dev: false, mode: 'production', appEnv: 'preview', vercelEnv: 'production' })).toBe(false);
+    expect(
+      resolveFn!({
+        prod: true,
+        dev: false,
+        mode: 'production',
+        buildVercelEnv: 'production',
+        vercelEnv: 'preview',
+        appEnv: 'development',
+      }),
+    ).toBe(false);
   });
 
   it('exposes and activates Web Demo in development and Preview configurations across RegisterView, LoginView, and WelcomeView', () => {
@@ -223,7 +237,7 @@ describe('W5-B3 Web Demo Production Isolation (development, Preview & production
     demoRuntime.setDemoRuntimeActive(true);
     expect(demoRuntime.isDemoRuntimeActive()).toBe(false);
 
-    // 5. LoginView & WelcomeView must render 0 Demo buttons in production
+    // 5. LoginView & WelcomeView must render 0 Demo buttons (and no "try demo" notice) in production
     const login = render(
       <AuthProvider>
         <LoginView onNavigateRegister={() => {}} onNavigateForgotPassword={() => {}} />
@@ -234,6 +248,7 @@ describe('W5-B3 Web Demo Production Isolation (development, Preview & production
         DEMO_BUTTON_RE.test(b.textContent || ''),
       ),
     ).toEqual([]);
+    expect(login.container.textContent || '').not.toMatch(/namuna rejimida|деморежим/i);
     login.unmount();
 
     const welcome = render(
@@ -317,5 +332,33 @@ describe('W5-B3 Web Demo Production Isolation (development, Preview & production
     expect(btnClass).toContain('text-left');
     expect(btnClass).toContain('border-dashed');
     btnRender.unmount();
+
+    const gradRender = render(
+      <Button variant="primary" className="bg-linear-to-r from-emerald-600 to-teal-600">
+        Gradient
+      </Button>,
+    );
+    const gradClass = gradRender.container.querySelector('button')?.className ?? '';
+    expect(gradClass).toContain('bg-linear-to-r');
+    expect(gradClass).toContain('from-emerald-600');
+    expect(gradClass).toContain('to-teal-600');
+    expect(gradClass).not.toContain('bg-gradient-to-r');
+    expect(gradClass).not.toContain('from-[#4338CA]');
+    expect(gradClass).not.toContain('via-[#4F46E5]');
+    expect(gradClass).not.toContain('to-[#6D28D9]');
+    gradRender.unmount();
+
+    const solidOverLinearRender = render(
+      <Button variant="primary" className="bg-linear-to-r from-emerald-600 to-teal-600 bg-white text-ink">
+        Solid
+      </Button>,
+    );
+    const solidClass = solidOverLinearRender.container.querySelector('button')?.className ?? '';
+    expect(solidClass).toContain('bg-white');
+    expect(solidClass).toContain('text-ink');
+    expect(solidClass).not.toContain('bg-linear-to-r');
+    expect(solidClass).not.toContain('bg-gradient-to-r');
+    expect(solidClass).not.toContain('from-emerald-600');
+    solidOverLinearRender.unmount();
   });
 });

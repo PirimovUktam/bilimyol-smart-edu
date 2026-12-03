@@ -1,7 +1,7 @@
 import { translate as t } from '@/core/locales/useTranslation';
 import { useTranslation } from '@/core/locales/useTranslation';
 import React, { useEffect, useRef, useState } from 'react';
-import { motion } from 'framer-motion';
+import { motion, MotionConfig } from 'framer-motion';
 import { Sparkles, AlertCircle, RefreshCw, ArrowLeft, Loader2, Target, Lightbulb, Zap } from 'lucide-react';
 import { Card } from '@/presentation/components/Card';
 import { Button } from '@/presentation/components/Button';
@@ -58,6 +58,7 @@ export const AILessonGeneratingCard: React.FC<AILessonGeneratingCardProps> = ({
   };
 
   return (
+    <MotionConfig reducedMotion="user">
     <div className="min-h-[70vh] flex items-center justify-center px-4 py-8">
       <motion.div
         initial={{ opacity: 0, scale: 0.96 }}
@@ -181,5 +182,6 @@ export const AILessonGeneratingCard: React.FC<AILessonGeneratingCardProps> = ({
         </Card>
       </motion.div>
     </div>
+    </MotionConfig>
   );
 };

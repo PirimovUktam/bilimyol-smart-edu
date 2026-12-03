@@ -13,10 +13,12 @@ const LESSON_SHARD_PREFIX = 'virtual:bilimyol-lesson-shard/';
 const RESOLVED_LESSON_SHARD_PREFIX = '\0virtual:bilimyol-lesson-shard/';
 
 function bilimyolLessonShardsPlugin(): Plugin {
-  const lessonMap = new Map<string, { isEnglish: boolean; json: string }>();
+  const lessonMap = new Map<string, { shardKey: string; json: string }>();
+  const shardKeyToEntry = new Map<string, { json: string }>();
 
   const loadAllLessons = () => {
     lessonMap.clear();
+    shardKeyToEntry.clear();
     const sources: Array<{ file: string; isEnglish: boolean }> = [
       { file: 'content/math/curriculum.json', isEnglish: false },
       { file: 'content/it/curriculum.json', isEnglish: false },
@@ -33,10 +35,16 @@ function bilimyolLessonShardsPlugin(): Plugin {
       };
       for (const lesson of parsed.lessons ?? []) {
         if (lesson && typeof lesson.id === 'string' && lesson.id) {
-          lessonMap.set(lesson.id, {
-            isEnglish: src.isEnglish,
-            json: JSON.stringify(lesson),
-          });
+          const safeId = lesson.id.replace(/[^a-zA-Z0-9_-]/g, '_');
+          const chunkPrefix = src.isEnglish ? 'demo-english-shard-' : 'lessons-shard-';
+          let shardKey = `${chunkPrefix}${safeId}`;
+          let suffix = 1;
+          while (shardKeyToEntry.has(shardKey)) {
+            shardKey = `${chunkPrefix}${safeId}_${suffix++}`;
+          }
+          const json = JSON.stringify(lesson);
+          lessonMap.set(lesson.id, { shardKey, json });
+          shardKeyToEntry.set(shardKey, { json });
         }
       }
     }
@@ -59,10 +67,8 @@ function bilimyolLessonShardsPlugin(): Plugin {
       if (id === RESOLVED_LESSON_SHARDS_ID) {
         const cases: string[] = [];
         for (const [lessonId, meta] of lessonMap.entries()) {
-          const safeId = lessonId.replace(/[^a-zA-Z0-9_-]/g, '_');
-          const chunkPrefix = meta.isEnglish ? 'demo-english-shard-' : 'lessons-shard-';
           cases.push(
-            `    case ${JSON.stringify(lessonId)}: return import(${JSON.stringify(`${LESSON_SHARD_PREFIX}${chunkPrefix}${safeId}`)}).then((m) => m.default);`,
+            `    case ${JSON.stringify(lessonId)}: return import(${JSON.stringify(`${LESSON_SHARD_PREFIX}${meta.shardKey}`)}).then((m) => m.default);`,
           );
         }
         return [
@@ -76,8 +82,7 @@ function bilimyolLessonShardsPlugin(): Plugin {
       }
       if (id.startsWith(RESOLVED_LESSON_SHARD_PREFIX)) {
         const key = id.slice(RESOLVED_LESSON_SHARD_PREFIX.length);
-        const lessonId = key.replace(/^(?:demo-english-shard-|lessons-shard-)/, '');
-        const entry = lessonMap.get(lessonId);
+        const entry = shardKeyToEntry.get(key);
         if (!entry) return 'export default null;';
         return `export default ${entry.json};`;
       }
@@ -119,17 +124,17 @@ export default defineConfig({
             },
             {
               name: 'app-shell',
-              test: /(?:virtual:bilimyol-lesson-shards|src[\\/](?:core[\\/](?!.*(?:messages\.ru|questionAnswerKeys))|app[\\/](?:config|router|store[\\/]use(?:Course|Learner)Store\.ts)|domain[\\/](?:personalization[\\/](?:learningRuntime|learningStart)\.ts|entities[\\/](?:Course|Skill)\.ts)|presentation[\\/]components[\\/](?:Button|BilimYolLogo|PreferencesBar|SectionState|PageHeader|Badge|Card|Progress|IconButton|Avatar|Modal|YolchiAIMascot|AppErrorBoundary|RouteErrorBoundary|withMotionPreferences)\.tsx))/,
+              test: /(?:virtual:bilimyol-lesson-shards|src[\\/](?:core[\\/](?!.*(?:messages\.ru|questionAnswerKeys))|app[\\/](?:config|router|store[\\/]use(?:Course|Learner)Store\.ts)|domain[\\/](?:personalization[\\/](?:learningRuntime|learningStart)\.ts|entities[\\/](?:Course|Skill|Question)\.ts)|presentation[\\/]components[\\/](?:Button|BilimYolLogo|PreferencesBar|SectionState|PageHeader|Badge|Card|Progress|IconButton|Avatar|Modal|YolchiAIMascot|AppErrorBoundary|RouteErrorBoundary|withMotionPreferences)\.tsx))/,
               priority: 19,
             },
             {
               name: 'adaptive-shared',
-              test: /src[\\/](?:app[\\/]store[\\/]useRoadmapStore\.ts|domain[\\/](?:personalization[\\/](?:AdaptiveCycleEngine|RouteEngine|SkillScoringEngine|FlashcardSrsEngine)|usecases[\\/]GetRoadmapUseCase)\.ts|features[\\/]adaptive[\\/]AdaptiveCyclePanel\.tsx|presentation[\\/]components[\\/]WeeklyActivity\.tsx)/,
+              test: /src[\\/](?:app[\\/]store[\\/]useRoadmapStore\.ts|domain[\\/](?:entities[\\/]LearningPathNode|personalization[\\/](?:AdaptiveCycleEngine|RouteEngine|SkillScoringEngine|FlashcardSrsEngine)|usecases[\\/]GetRoadmapUseCase)\.ts|features[\\/](?:adaptive[\\/]AdaptiveCyclePanel\.tsx|reinforcement[\\/]reinforcementNodeId\.ts)|presentation[\\/]components[\\/]WeeklyActivity\.tsx)/,
               priority: 18,
             },
             {
               name: 'lesson-shared',
-              test: /(?:node_modules[\\/]zustand[\\/]vanilla[\\/]shallow|src[\\/](?:app[\\/]store[\\/]useLessonStore\.ts|domain[\\/](?:entities[\\/](?:Question|LessonMedia|Lesson|LearningPathNode)|usecases[\\/]StartLessonUseCase)\.ts|features[\\/]lesson[\\/](?:lessonRecoveryStorage|readingPosition)\.ts|features[\\/]lesson[\\/](?:LessonMediaPlayer|FlashcardDeck)\.tsx|presentation[\\/]components[\\/](?:LearningText|CodeBlock|codeDetection|katexRuntime)\.(?:ts|tsx)))/,
+              test: /(?:node_modules[\\/]zustand[\\/]vanilla[\\/]shallow|src[\\/](?:app[\\/]store[\\/]useLessonStore\.ts|domain[\\/](?:entities[\\/](?:LessonMedia|Lesson)|usecases[\\/]StartLessonUseCase)\.ts|features[\\/]lesson[\\/](?:lessonRecoveryStorage|readingPosition)\.ts|features[\\/]lesson[\\/](?:LessonMediaPlayer|FlashcardDeck)\.tsx|presentation[\\/]components[\\/](?:LearningText|CodeBlock|codeDetection|katexRuntime)\.(?:ts|tsx)))/,
               priority: 18,
             },
             {

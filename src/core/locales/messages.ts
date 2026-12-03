@@ -885,6 +885,7 @@ export const uz = {
     forgot: 'Unutdingizmi?', login: 'Kirish', register: 'Ro‘yxatdan o‘tish', noAccount: 'Hisobingiz yo‘qmi?',
     or: 'yoki', demo: 'Namuna hisobi bilan kirish', demoStorage: 'Namuna natijalari brauzer xotirasida saqlanadi.',
     unavailable: 'Bu muhitda hisob xizmati ulanmagan. Ilovani namuna rejimida sinab ko‘ring.',
+    unavailableProduction: 'Hisob xizmati vaqtincha mavjud emas. Keyinroq qayta urinib ko‘ring.',
     hidePassword: 'Parolni yashirish', showPassword: 'Parolni ko‘rsatish',
     about: 'BilimYo‘l haqida', aiEducation: 'AI yordamida ta’lim', sloganStart: 'Darslik emas —', sloganEnd: 'shaxsiy ta’lim yo‘li.',
     introduction: 'Noldan boshlang yoki bilimingizga mos mavzuni tanlang. Qisqa darslar bilan o‘z sur’atingizda o‘rganing.',

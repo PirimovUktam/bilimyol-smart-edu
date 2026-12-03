@@ -69,8 +69,9 @@ async function verifyProductionVariant(browser, label, outDir, envOverrides) {
   try {
     const context = await browser.newContext({ viewport: { width: 1280, height: 800 } });
     await context.addInitScript(() => {
-      localStorage.setItem('bilimyol_tour_seen_v1', 'true');
-      localStorage.setItem('bilimyol_preferences', JSON.stringify({ language: 'uz', theme: 'light' }));
+      localStorage.setItem('bilimyol.product_tour_completed', 'true');
+      localStorage.setItem('bilimyol.language', 'uz');
+      localStorage.setItem('bilimyol.theme', 'light');
     });
     const page = await context.newPage();
     const demoChunkRequests = [];
@@ -80,9 +81,21 @@ async function verifyProductionVariant(browser, label, outDir, envOverrides) {
       }
     });
 
-    // 1. /, /login, /register must render 0 Demo buttons
+    // 1. /, /login, /register must render 0 Demo buttons (and / must actually render WelcomeView, not ProductTourView)
     for (const routePath of ['/', '/login', '/register']) {
       await page.goto(`${baseUrl}${routePath}`, { waitUntil: 'networkidle' });
+      if (routePath === '/') {
+        const hasWelcomeCta = await page
+          .getByRole('button', { name: /Kirish/i })
+          .first()
+          .isVisible()
+          .catch(() => false);
+        assert.equal(
+          hasWelcomeCta,
+          true,
+          `[${label}] Expected WelcomeView (with Kirish button) to render on /, not ProductTourView`,
+        );
+      }
       const demoButtons = await page.evaluate(() => {
         const re = /Namuna hisobi|Демо|Demo/i;
         return Array.from(document.querySelectorAll('button'))
@@ -94,7 +107,27 @@ async function verifyProductionVariant(browser, label, outDir, envOverrides) {
         [],
         `[${label}] Expected 0 Demo buttons on ${routePath}, found: ${JSON.stringify(demoButtons)}`,
       );
+      if (routePath === '/login') {
+        const bodyText = await page.evaluate(() => document.body.innerText || '');
+        assert.equal(
+          /namuna rejimida|деморежим/i.test(bodyText),
+          false,
+          `[${label}] Expected /login not to instruct users to try demo mode in production`,
+        );
+      }
     }
+
+    // 1b. Public /demo showcase must not activate Demo auth session or load InMemory-demo-core
+    await page.goto(`${baseUrl}/demo`, { waitUntil: 'networkidle' });
+    const demoSessionAfterShowcase = await page.evaluate(
+      (key) => sessionStorage.getItem(key),
+      DEMO_SESSION_KEY,
+    );
+    assert.equal(
+      demoSessionAfterShowcase,
+      null,
+      `[${label}] Visiting /demo showcase must not create ${DEMO_SESSION_KEY} in production`,
+    );
 
     // 2. Forged bilimyol_demo_session must be purged and redirected to /login on all protected deep links
     for (const protectedPath of [
@@ -154,8 +187,9 @@ async function verifyPreviewVariant(browser) {
   try {
     const context = await browser.newContext({ viewport: { width: 1280, height: 800 } });
     await context.addInitScript(() => {
-      localStorage.setItem('bilimyol_tour_seen_v1', 'true');
-      localStorage.setItem('bilimyol_preferences', JSON.stringify({ language: 'uz', theme: 'light' }));
+      localStorage.setItem('bilimyol.product_tour_completed', 'true');
+      localStorage.setItem('bilimyol.language', 'uz');
+      localStorage.setItem('bilimyol.theme', 'light');
     });
     const page = await context.newPage();
 
@@ -190,6 +224,11 @@ try {
     VERCEL_ENV: 'production',
     VITE_APP_ENV: 'preview', // Even conflicting VITE_APP_ENV=preview must fail closed when VERCEL_ENV=production!
     VITE_VERCEL_ENV: '',
+  });
+  await verifyProductionVariant(browser, 'production-vercel-conflict', 'dist-demo-iso-prod-vercel-conflict', {
+    VERCEL_ENV: 'production',
+    VITE_APP_ENV: 'development',
+    VITE_VERCEL_ENV: 'preview', // Even conflicting VITE_VERCEL_ENV=preview + VITE_APP_ENV=development must fail closed when VERCEL_ENV=production!
   });
   await verifyPreviewVariant(browser);
   console.log('ALL compiled Production & Preview Demo isolation checks PASSED.');

@@ -228,10 +228,8 @@ export function prefetchInitialRoute(): void {
   }
 
   if (view === 'dashboard') {
-    void loadNavbarModule().catch(() => undefined);
     void loadDashboardViewModule().catch(() => undefined);
   } else if (view === 'roadmap') {
-    void loadNavbarModule().catch(() => undefined);
     void loadRoadmapViewModule().catch(() => undefined);
   } else if (view === 'lesson') {
     void loadInteractiveLessonViewModule().catch(() => undefined);
@@ -259,5 +257,9 @@ export function prefetchInitialRoute(): void {
         .then((m) => m.useLessonStore.getState().loadLesson(lessonId))
         .catch(() => undefined);
     }
+  }
+
+  if (view === 'dashboard' || view === 'roadmap') {
+    void loadNavbarModule().catch(() => undefined);
   }
 }

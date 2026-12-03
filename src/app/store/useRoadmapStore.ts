@@ -1,20 +1,14 @@
 import { create } from 'zustand';
-import { LearningPath, LearningPathNode } from '@/domain/entities/LearningPathNode';
+import type { LearningPath, LearningPathNode } from '@/domain/entities/LearningPathNode';
 import type { Lesson } from '@/domain/entities/Lesson';
 import type { ILearnerRepository } from '@/domain/repositories/ILearnerRepository';
 import type { ILessonRepository } from '@/domain/repositories/ILessonRepository';
 import type { SupabaseLessonRepository } from '@/data/repositories/SupabaseLessonRepository';
 import { GetRoadmapUseCase } from '@/domain/usecases/GetRoadmapUseCase';
 import type { ReinforcementResult } from '@/domain/usecases/SubmitReinforcementUseCase';
-import { Question } from '@/domain/entities/Question';
+import type { Question } from '@/domain/entities/Question';
 import { isDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
-import {
-  clearPendingAttempt,
-  getOrCreatePendingAttempt,
-  markPendingAttemptGraded,
-  resolveRecoveryAccountScope,
-} from '@/features/lesson/lessonRecoveryStorage';
 import {
   registerCourseInvalidationHandler,
   registerSessionResetHandler,
@@ -26,22 +20,27 @@ type RoadmapRepositories = {
   learnerRepo: ILearnerRepository;
 };
 
+type LessonRecoveryStorageMod = typeof import('@/features/lesson/lessonRecoveryStorage');
+
 let cachedSupabaseRoadmapRepos: RoadmapRepositories | null = null;
 let cachedSubmitReinforcementUseCase:
   | (typeof import('@/domain/usecases/SubmitReinforcementUseCase'))['SubmitReinforcementUseCase']
   | null = null;
+let cachedLessonRecoveryStorage: LessonRecoveryStorageMod | null = null;
 
 if (!import.meta.env.PROD && import.meta.env.VITEST) {
   void Promise.all([
     import('@/data/repositories/SupabaseLessonRepository'),
     import('@/data/repositories/SupabaseLearnerRepository'),
     import('@/domain/usecases/SubmitReinforcementUseCase'),
-  ]).then(([lessonMod, learnerMod, reinfMod]) => {
+    import('@/features/lesson/lessonRecoveryStorage'),
+  ]).then(([lessonMod, learnerMod, reinfMod, recoveryMod]) => {
     cachedSupabaseRoadmapRepos = {
       lessonRepo: lessonMod.supabaseLessonRepository,
       learnerRepo: learnerMod.supabaseLearnerRepository,
     };
     cachedSubmitReinforcementUseCase = reinfMod.SubmitReinforcementUseCase;
+    cachedLessonRecoveryStorage = recoveryMod;
   });
 }
 
@@ -214,6 +213,33 @@ export const useRoadmapStore = create<RoadmapState>((set) => {
       set({ isUpdating: true, isLoading: false, error: null });
       try {
         if (currentOperation !== operation) throw reinforcementCancelled();
+        const syncRepos = getActiveRoadmapRepositoriesSync();
+        let SubmitReinforcementUseCase = cachedSubmitReinforcementUseCase;
+        let recoveryMod = cachedLessonRecoveryStorage;
+        let lessonRepo: ILessonRepository;
+        let learnerRepo: ILearnerRepository;
+        if (SubmitReinforcementUseCase && recoveryMod && syncRepos) {
+          lessonRepo = syncRepos.lessonRepo;
+          learnerRepo = syncRepos.learnerRepo;
+        } else {
+          const [reinfMod, loadedRecovery, repos] = await Promise.all([
+            import('@/domain/usecases/SubmitReinforcementUseCase'),
+            recoveryMod ? Promise.resolve(recoveryMod) : import('@/features/lesson/lessonRecoveryStorage'),
+            getRoadmapRepositories(),
+          ]);
+          SubmitReinforcementUseCase = reinfMod.SubmitReinforcementUseCase;
+          recoveryMod = loadedRecovery;
+          cachedLessonRecoveryStorage = loadedRecovery;
+          lessonRepo = repos.lessonRepo;
+          learnerRepo = repos.learnerRepo;
+        }
+        if (currentOperation !== operation) throw reinforcementCancelled();
+        const {
+          clearPendingAttempt,
+          getOrCreatePendingAttempt,
+          markPendingAttemptGraded,
+          resolveRecoveryAccountScope,
+        } = recoveryMod;
         const accountScope = resolveRecoveryAccountScope(useLearnerStore.getState().profile?.id);
         const qType = reinforcementQuestion.questionType ?? 'multiple_choice';
         const isChoiceType =
@@ -230,22 +256,6 @@ export const useRoadmapStore = create<RoadmapState>((set) => {
           selectedIndex: isChoiceType ? selectedIndex : 0,
           selectedText: selectedAnswerOverride,
         });
-        const syncRepos = getActiveRoadmapRepositoriesSync();
-        let SubmitReinforcementUseCase = cachedSubmitReinforcementUseCase;
-        let lessonRepo: ILessonRepository;
-        let learnerRepo: ILearnerRepository;
-        if (SubmitReinforcementUseCase && syncRepos) {
-          lessonRepo = syncRepos.lessonRepo;
-          learnerRepo = syncRepos.learnerRepo;
-        } else {
-          const [reinfMod, repos] = await Promise.all([
-            import('@/domain/usecases/SubmitReinforcementUseCase'),
-            getRoadmapRepositories(),
-          ]);
-          SubmitReinforcementUseCase = reinfMod.SubmitReinforcementUseCase;
-          lessonRepo = repos.lessonRepo;
-          learnerRepo = repos.learnerRepo;
-        }
         const useCase = new SubmitReinforcementUseCase(learnerRepo, lessonRepo);
         const result = await useCase.execute(
           courseId,

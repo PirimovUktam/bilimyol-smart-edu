@@ -249,7 +249,26 @@ describe('W5-B3 Web Performance, Audio, Re-Render & Media Hygiene Regression Sui
         expect(learningPageBlock).not.toMatch(/animation:\s*fadeUp/i);
 
         const roadmapSrc = fs.readFileSync(path.resolve(ROOT, 'src/features/roadmap/RoadmapView.tsx'), 'utf8');
-        expect(roadmapSrc).not.toMatch(/^import\s+\{[^}]*ReinforcementModal[^}]*\}\s+from/m);
+        expect(roadmapSrc).not.toMatch(/^import\s+\{[^}]*\bReinforcementModal\b[^}]*\}\s+from/m);
+        expect(roadmapSrc).not.toMatch(/^import\s+\{[^}]*\bFlashcardDeck\b[^}]*\}\s+from/m);
+
+        const dashboardSrc = fs.readFileSync(path.resolve(ROOT, 'src/features/dashboard/DashboardView.tsx'), 'utf8');
+        expect(dashboardSrc).not.toMatch(/^import\s+\{[^}]*useLessonStore[^}]*\}\s+from/m);
+
+        const roadmapStoreSrc = fs.readFileSync(path.resolve(ROOT, 'src/app/store/useRoadmapStore.ts'), 'utf8');
+        expect(roadmapStoreSrc).not.toMatch(/^import\s+\{[^}]*lessonRecoveryStorage|from\s+['"]@\/features\/lesson\/lessonRecoveryStorage['"]/m);
+
+        const appRouterSrc = fs.readFileSync(path.resolve(ROOT, 'src/app/router/AppRouter.tsx'), 'utf8');
+        expect(appRouterSrc).not.toMatch(/useState<string \| null>\(\(\)\s*=>\s*getCompletedWorkspaceBootstrapLearnerId\(\)\)/);
+
+        // Every framer-motion entry/standalone surface must keep <MotionConfig reducedMotion="user">
+        // because withMotionPreferences no longer eagerly imports framer-motion on CSS-only routes.
+        const aiCardSrc = fs.readFileSync(path.resolve(ROOT, 'src/features/lesson/AILessonGeneratingCard.tsx'), 'utf8');
+        expect(aiCardSrc).toMatch(/<MotionConfig\s+reducedMotion=["']user["']/);
+        const tutorSrc = fs.readFileSync(path.resolve(ROOT, 'src/features/ai-tutor/YolchiAIChatView.tsx'), 'utf8');
+        const tutorConvIdx = tutorSrc.indexOf('export function TutorConversation(');
+        expect(tutorConvIdx).toBeGreaterThan(-1);
+        expect(tutorSrc.slice(tutorConvIdx)).toMatch(/<MotionConfig\s+reducedMotion=["']user["']/);
 
         const lessonSrc = fs.readFileSync(path.resolve(ROOT, 'src/features/lesson/InteractiveLessonView.tsx'), 'utf8');
         expect(lessonSrc).not.toMatch(/from\s+['"]framer-motion['"]/);
@@ -298,6 +317,17 @@ describe('W5-B3 Web Performance, Audio, Re-Render & Media Hygiene Regression Sui
           expect(engShard).toBeDefined();
           expect(gzipSync(fs.readFileSync(path.join(assetsDir, mathShard!)), { level: 9 }).length).toBeLessThan(10 * 1024);
           expect(gzipSync(fs.readFileSync(path.join(assetsDir, engShard!)), { level: 9 }).length).toBeLessThan(10 * 1024);
+
+          // Dashboard, Roadmap, adaptive-shared, and InMemory-demo-core must NOT statically pull lesson-shared on initial load.
+          const lessonSharedFile = assetFiles.find((f) => f.startsWith('lesson-shared-') && f.endsWith('.js'));
+          expect(lessonSharedFile).toBeDefined();
+          for (const prefix of ['DashboardView-', 'RoadmapView-', 'adaptive-shared-', 'InMemory-demo-core-']) {
+            const chunkFile = assetFiles.find((f) => f.startsWith(prefix) && f.endsWith('.js'));
+            expect(chunkFile, `Expected ${prefix} chunk`).toBeDefined();
+            const chunkJs = fs.readFileSync(path.join(assetsDir, chunkFile!), 'utf8');
+            const staticImports = [...chunkJs.matchAll(/(?:from\s*|(?:\bimport(?!\s*\()))["']\.\/([^"']+\.js)["']/g)].map((m) => m[1]);
+            expect(staticImports, `${chunkFile} must not statically import ${lessonSharedFile}`).not.toContain(lessonSharedFile);
+          }
         } finally {
           fs.rmSync(tmpDir, { recursive: true, force: true });
         }

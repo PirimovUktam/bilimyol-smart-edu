@@ -231,6 +231,15 @@ registerSessionResetHandler(() => clearReturnTo());
 
 export { type AppView };
 
+const isViewModulePreloaded = (targetView: AppView): boolean =>
+  targetView === 'dashboard'
+    ? Boolean(getPreloadedDashboardView() && getPreloadedNavbar())
+    : targetView === 'roadmap'
+      ? Boolean(getPreloadedRoadmapView() && getPreloadedNavbar())
+      : targetView === 'lesson'
+        ? Boolean(getPreloadedInteractiveLessonView())
+        : true;
+
 export function AppRouter() {
   const { t } = useTranslation();
   const [{ view, lessonId }, setRoute] = useState(readRoute);
@@ -265,7 +274,12 @@ export function AppRouter() {
   const learnerProfile = useLearnerStore((state) => state.profile);
   const [setupRetry, setSetupRetry] = useState(0);
   const [setupError, setSetupError] = useState(false);
-  const [readyLearner, setReadyLearner] = useState<string | null>(() => getCompletedWorkspaceBootstrapLearnerId());
+  const [readyLearner, setReadyLearner] = useState<string | null>(() => {
+    const completedId = getCompletedWorkspaceBootstrapLearnerId();
+    return completedId && isViewModulePreloaded(view) && useLearnerStore.getState().profile
+      ? completedId
+      : null;
+  });
   const [callbackResult, setCallbackResult] = useState<AuthCallbackResult | null>(null);
   const { profile, session, isDemoMode, isPasswordRecovery, isLoading } = useAuth();
   const effectiveDemoMode = isDemoMode && isWebDemoModeAllowed();
@@ -312,14 +326,7 @@ export function AppRouter() {
       return;
     }
     const activeView = viewRef.current;
-    const isActiveViewPreloaded =
-      activeView === 'dashboard'
-        ? Boolean(getPreloadedDashboardView())
-        : activeView === 'roadmap'
-          ? Boolean(getPreloadedRoadmapView())
-          : activeView === 'lesson'
-            ? Boolean(getPreloadedInteractiveLessonView())
-            : true;
+    const isActiveViewPreloaded = isViewModulePreloaded(activeView);
     if (
       setupRetry === 0 &&
       isActiveViewPreloaded &&
@@ -335,12 +342,14 @@ export function AppRouter() {
         const { profilePromise, coursesPromise } = getOrStartWorkspaceBootstrap(learnerId, setupRetry > 0);
         const viewPreloadPromise =
           activeView === 'dashboard'
-            ? loadDashboardViewModule().catch(() => undefined)
+            ? Promise.all([loadDashboardViewModule(), loadNavbarModule()]).catch(() => undefined)
             : activeView === 'roadmap'
-              ? loadRoadmapViewModule().catch(() => undefined)
+              ? Promise.all([loadRoadmapViewModule(), loadNavbarModule()]).catch(() => undefined)
               : activeView === 'lesson'
                 ? loadInteractiveLessonViewModule().catch(() => undefined)
-                : Promise.resolve();
+                : !standaloneViews.has(activeView)
+                  ? loadNavbarModule().catch(() => undefined)
+                  : Promise.resolve();
         await Promise.all([
           profilePromise,
           coursesPromise,
@@ -578,6 +587,12 @@ export function AppRouter() {
     }
   };
 
+  const isWorkspaceBootstrapping =
+    isWorkspace &&
+    Boolean(learnerId) &&
+    view !== 'admin' &&
+    view !== 'profile' &&
+    (!learnerProfile || readyLearner !== learnerId);
   const showNavigation = isWorkspace && hasUsableAuth && view !== 'lesson';
   const reserveWorkspaceNavigation = isWorkspace && view !== 'lesson' && (hasUsableAuth || isLoading);
   const isShowingFirstVisitTour =
@@ -597,6 +612,8 @@ export function AppRouter() {
         {showNavigation ? (
           ResolvedNavbar ? (
             <ResolvedNavbar currentView={view} onNavigate={navigate} />
+          ) : isWorkspaceBootstrapping ? (
+            <NavbarSkeleton />
           ) : (
             <Suspense fallback={<NavbarSkeleton />}>
               <LazyNavbar currentView={view} onNavigate={navigate} />

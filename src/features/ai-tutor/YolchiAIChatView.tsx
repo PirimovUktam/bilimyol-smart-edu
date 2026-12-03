@@ -471,6 +471,7 @@ export function TutorConversation({
   };
 
   return (
+    <MotionConfig reducedMotion="user">
     <div className={compact ? 'grid min-w-0' : 'grid items-start gap-5 xl:grid-cols-[17rem_minmax(0,1fr)]'}>
       {!compact && (
         <aside className="fade-up stagger-1 order-2 space-y-4 xl:order-1" aria-label={t('tutor.context')}>
@@ -762,5 +763,6 @@ export function TutorConversation({
         </form>
       </section>
     </div>
+    </MotionConfig>
   );
 }

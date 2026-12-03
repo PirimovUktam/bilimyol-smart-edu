@@ -1,6 +1,6 @@
 import { translate as t } from '@/core/locales/useTranslation';
 import { useTranslation } from '@/core/locales/useTranslation';
-import { Suspense, lazy, useEffect, useMemo, useRef, useState } from 'react';
+import { Suspense, lazy, startTransition, useEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowRight,
   Award,
@@ -35,14 +35,17 @@ import { foundationLessons, hasStartedCourse, pendingFoundationLesson } from '@/
 import { AdaptiveCycleEngine } from '@/domain/personalization/AdaptiveCycleEngine';
 import { RecommendationEngine } from '@/domain/personalization/RecommendationEngine';
 import { AdaptiveCyclePanel } from '@/features/adaptive/AdaptiveCyclePanel';
-import { FlashcardDeck } from '@/features/lesson/FlashcardDeck';
 import { resolveRoadmapPracticeBaseNode } from '@/features/reinforcement/reinforcementNodeId';
 
 type ReinforcementModalComponent =
   typeof import('@/features/reinforcement/ReinforcementModal')['ReinforcementModal'];
+type FlashcardDeckComponent =
+  typeof import('@/features/lesson/FlashcardDeck')['FlashcardDeck'];
 
 let preloadedReinforcementModal: ReinforcementModalComponent | null = null;
 let reinforcementModalPromise: Promise<{ default: ReinforcementModalComponent }> | null = null;
+let preloadedFlashcardDeck: FlashcardDeckComponent | null = null;
+let flashcardDeckComponentPromise: Promise<{ default: FlashcardDeckComponent }> | null = null;
 
 function loadReinforcementModal(): Promise<{ default: ReinforcementModalComponent }> {
   reinforcementModalPromise ??= import('@/features/reinforcement/ReinforcementModal')
@@ -57,10 +60,25 @@ function loadReinforcementModal(): Promise<{ default: ReinforcementModalComponen
   return reinforcementModalPromise;
 }
 
+function loadFlashcardDeckComponent(): Promise<{ default: FlashcardDeckComponent }> {
+  flashcardDeckComponentPromise ??= import('@/features/lesson/FlashcardDeck')
+    .then((m) => {
+      preloadedFlashcardDeck = m.FlashcardDeck;
+      return { default: m.FlashcardDeck };
+    })
+    .catch((err) => {
+      flashcardDeckComponentPromise = null;
+      throw err;
+    });
+  return flashcardDeckComponentPromise;
+}
+
 const LazyReinforcementModal = lazy(loadReinforcementModal);
+const LazyFlashcardDeck = lazy(loadFlashcardDeckComponent);
 
 if (!import.meta.env.PROD && import.meta.env.VITEST) {
   void loadReinforcementModal();
+  void loadFlashcardDeckComponent();
 }
 import { Badge } from '@/presentation/components/Badge';
 import { Button } from '@/presentation/components/Button';
@@ -102,6 +120,9 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
     cards: LessonFlashcard[];
     startEmpty: boolean;
   }>({ cards: [], startEmpty: false });
+  const [showDeferredCefrLevels, setShowDeferredCefrLevels] = useState(
+    () => typeof window === 'undefined' || Boolean(import.meta.env.VITEST),
+  );
   const flashcardDeckPromiseRef = useRef<Promise<EnglishFlashcardDeckModule> | null>(null);
   const srsHubOpenTokenRef = useRef(0);
   const practiceTokenRef = useRef(0);
@@ -136,7 +157,7 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
           () => {
             void loadFlashcardDeck().catch(() => undefined);
           },
-          { timeout: 2500 },
+          { timeout: 5000 },
         );
         cancelIdle = () => window.cancelIdleCallback(idleId);
       } else {
@@ -149,6 +170,24 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
       practiceTokenRef.current += 1;
     };
   }, [courseId, isEnglishCourse]);
+
+  useEffect(() => {
+    if (!isEnglishCourse || showDeferredCefrLevels) return;
+    if (typeof window === 'undefined' || typeof window.requestAnimationFrame !== 'function') {
+      setShowDeferredCefrLevels(true);
+      return;
+    }
+    let raf2 = 0;
+    const raf1 = window.requestAnimationFrame(() => {
+      raf2 = window.requestAnimationFrame(() => {
+        startTransition(() => setShowDeferredCefrLevels(true));
+      });
+    });
+    return () => {
+      window.cancelAnimationFrame(raf1);
+      if (raf2) window.cancelAnimationFrame(raf2);
+    };
+  }, [isEnglishCourse, showDeferredCefrLevels]);
 
   const path = roadmap?.courseId === courseId ? roadmap : null;
   const nodes = useMemo(() => path?.nodes ?? [], [path?.nodes]);
@@ -248,7 +287,10 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
     setSrsHubLoading(true);
     setSrsHubError('');
     try {
-      const { ENGLISH_FLASHCARD_BY_ID } = await loadFlashcardDeck();
+      const [{ ENGLISH_FLASHCARD_BY_ID }] = await Promise.all([
+        loadFlashcardDeck(),
+        loadFlashcardDeckComponent(),
+      ]);
       if (srsHubOpenTokenRef.current !== token) return;
       const hasDue = dueEnglishFlashcards.length > 0;
       const orderedMeta = hasDue ? dueEnglishFlashcards : unlockedEnglishFlashcards;
@@ -605,6 +647,9 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
           if (filter !== 'all' && levelNodes.length === 0 && !isA1) {
             return null;
           }
+          if (!isA1 && filter === 'all' && !showDeferredCefrLevels) {
+            return null;
+          }
 
           return (
             <section
@@ -897,6 +942,14 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
                   isLoading={srsHubLoading}
                   leftIcon={<Layers aria-hidden="true" className="size-4" />}
                   className="min-h-11 w-fit border-white/60 bg-white/15 text-white hover:bg-white/25"
+                  onMouseEnter={() => {
+                    void loadFlashcardDeck().catch(() => undefined);
+                    void loadFlashcardDeckComponent().catch(() => undefined);
+                  }}
+                  onFocus={() => {
+                    void loadFlashcardDeck().catch(() => undefined);
+                    void loadFlashcardDeckComponent().catch(() => undefined);
+                  }}
                   onClick={() => void handleToggleSrsHub()}
                 >
                   {t('path.srsHubButton')} ({dueEnglishFlashcards.length})
@@ -942,16 +995,23 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
                   {t('path.srsCloseHub')}
                 </Button>
               </div>
-              <FlashcardDeck
-                cards={srsHubSession.cards}
-                srsMap={englishSrsMap}
-                startEmptyWhenAllDone={srsHubSession.startEmpty}
-                onRateCard={(cardId, rating, intervalsDays) => {
-                  void useLearnerStore
-                    .getState()
-                    .recordFlashcardSrs('course_eng_01', cardId, rating, intervalsDays);
-                }}
-              />
+              {(() => {
+                const FlashcardDeckComp = preloadedFlashcardDeck ?? LazyFlashcardDeck;
+                return (
+                  <Suspense fallback={<p role="status" className="py-4 text-sm text-slatefine">{t('shell.pageLoading')}</p>}>
+                    <FlashcardDeckComp
+                      cards={srsHubSession.cards}
+                      srsMap={englishSrsMap}
+                      startEmptyWhenAllDone={srsHubSession.startEmpty}
+                      onRateCard={(cardId, rating, intervalsDays) => {
+                        void useLearnerStore
+                          .getState()
+                          .recordFlashcardSrs('course_eng_01', cardId, rating, intervalsDays);
+                      }}
+                    />
+                  </Suspense>
+                );
+              })()}
             </section>
           )}
 
