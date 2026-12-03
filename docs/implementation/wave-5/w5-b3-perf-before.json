@@ -1,0 +1,588 @@
+{
+  "generatedAt": "2026-12-03T17:34:09.500Z",
+  "bundle": {
+    "totalAssetCount": 73,
+    "totalRawBytes": 2922266,
+    "totalGzipBytes": 793284,
+    "totalBrotliBytes": 672363,
+    "initialAssetCount": 6,
+    "initialRawBytes": 646616,
+    "initialGzipBytes": 170002,
+    "initialBrotliBytes": 143836,
+    "initialJsRawBytes": 467732,
+    "initialJsGzipBytes": 145325,
+    "initialJsBrotliBytes": 124676,
+    "initialCssRawBytes": 178884,
+    "initialCssGzipBytes": 24677,
+    "initialAssets": [
+      {
+        "name": "index-Cg_sMoCa.js",
+        "ext": ".js",
+        "rawBytes": 27440,
+        "gzipBytes": 8476,
+        "brotliBytes": 7589
+      },
+      {
+        "name": "rolldown-runtime-WkwZ5CU-.js",
+        "ext": ".js",
+        "rawBytes": 599,
+        "gzipBytes": 368,
+        "brotliBytes": 327
+      },
+      {
+        "name": "vendor-react-BJ3YLJIa.js",
+        "ext": ".js",
+        "rawBytes": 189518,
+        "gzipBytes": 58825,
+        "brotliBytes": 50706
+      },
+      {
+        "name": "app-shell-JNE-KrNY.js",
+        "ext": ".js",
+        "rawBytes": 231209,
+        "gzipBytes": 71226,
+        "brotliBytes": 60429
+      },
+      {
+        "name": "vendor-icons-CVCRdkTW.js",
+        "ext": ".js",
+        "rawBytes": 18966,
+        "gzipBytes": 6430,
+        "brotliBytes": 5625
+      },
+      {
+        "name": "index-D4KeK_yW.css",
+        "ext": ".css",
+        "rawBytes": 178884,
+        "gzipBytes": 24677,
+        "brotliBytes": 19160
+      }
+    ],
+    "top15LazyAssets": [
+      {
+        "name": "vendor-katex-B-LInNAB.js",
+        "ext": ".js",
+        "rawBytes": 259253,
+        "gzipBytes": 76653,
+        "brotliBytes": 63386
+      },
+      {
+        "name": "demo-english-a1-DtHg1arj.js",
+        "ext": ".js",
+        "rawBytes": 223943,
+        "gzipBytes": 55591,
+        "brotliBytes": 44364
+      },
+      {
+        "name": "vendor-supabase-Wau4X5jo.js",
+        "ext": ".js",
+        "rawBytes": 208337,
+        "gzipBytes": 53351,
+        "brotliBytes": 45317
+      },
+      {
+        "name": "demo-english-b1-BdxaJjq_.js",
+        "ext": ".js",
+        "rawBytes": 185690,
+        "gzipBytes": 51477,
+        "brotliBytes": 40406
+      },
+      {
+        "name": "demo-english-a2-B0sWsVDO.js",
+        "ext": ".js",
+        "rawBytes": 152977,
+        "gzipBytes": 39742,
+        "brotliBytes": 32308
+      },
+      {
+        "name": "lessons-stem-BOvl4WEE.js",
+        "ext": ".js",
+        "rawBytes": 146810,
+        "gzipBytes": 36925,
+        "brotliBytes": 31636
+      },
+      {
+        "name": "vendor-motion-BZL9L0ic.js",
+        "ext": ".js",
+        "rawBytes": 127601,
+        "gzipBytes": 41623,
+        "brotliBytes": 36932
+      },
+      {
+        "name": "questions-D9110sxw.js",
+        "ext": ".js",
+        "rawBytes": 86202,
+        "gzipBytes": 25281,
+        "brotliBytes": 21903
+      },
+      {
+        "name": "PitchShowcaseView-BEnlRn0m.js",
+        "ext": ".js",
+        "rawBytes": 81859,
+        "gzipBytes": 16084,
+        "brotliBytes": 13890
+      },
+      {
+        "name": "AdminDashboardView-C9BUWmt-.js",
+        "ext": ".js",
+        "rawBytes": 72292,
+        "gzipBytes": 14417,
+        "brotliBytes": 12742
+      },
+      {
+        "name": "english-qSCaz109.js",
+        "ext": ".js",
+        "rawBytes": 72094,
+        "gzipBytes": 12864,
+        "brotliBytes": 10753
+      },
+      {
+        "name": "DemoAITutorService-DX8Sx7cb.js",
+        "ext": ".js",
+        "rawBytes": 66685,
+        "gzipBytes": 20644,
+        "brotliBytes": 17984
+      },
+      {
+        "name": "InteractiveLessonView-ugYaFDYh.js",
+        "ext": ".js",
+        "rawBytes": 65840,
+        "gzipBytes": 18803,
+        "brotliBytes": 16602
+      },
+      {
+        "name": "messages.ru-Cgx7nuAz.js",
+        "ext": ".js",
+        "rawBytes": 58605,
+        "gzipBytes": 16668,
+        "brotliBytes": 14108
+      },
+      {
+        "name": "roadmaps-CDnMtdBA.js",
+        "ext": ".js",
+        "rawBytes": 41059,
+        "gzipBytes": 8623,
+        "brotliBytes": 7353
+      }
+    ]
+  },
+  "assets": {
+    "webEnglishAudioWavCount": 0,
+    "webEnglishAudioM4aCount": 71,
+    "webEnglishAudioBytes": 3561920,
+    "flutterEnglishAudioWavCount": 0,
+    "flutterEnglishAudioM4aCount": 71,
+    "flutterEnglishAudioBytes": 3561920,
+    "publicImagesCount": 3,
+    "publicImagesBytes": 16638,
+    "teamAvatarCount": 3,
+    "teamAvatarBytes": 16638,
+    "flutterPngCount": 18,
+    "flutterTourDiskBytes": 1654002,
+    "flutterDecodedRgbaFullBytes": 33546240,
+    "flutterDecodedRgbaCacheWidthBytes": 32567472,
+    "pngDetails": [
+      {
+        "file": "mobile/assets/lesson_media/english/a1/a1-everyday-objects.png",
+        "diskBytes": 25094,
+        "width": 800,
+        "height": 600,
+        "rgbaFullBytes": 1920000,
+        "rgbaWithCacheWidthBytes": 1920000
+      },
+      {
+        "file": "mobile/assets/lesson_media/english/a1/a1-m1-morning-greeting.png",
+        "diskBytes": 68431,
+        "width": 800,
+        "height": 600,
+        "rgbaFullBytes": 1920000,
+        "rgbaWithCacheWidthBytes": 1920000
+      },
+      {
+        "file": "mobile/assets/lesson_media/english/a1/a1-m2-school-classroom.png",
+        "diskBytes": 37307,
+        "width": 800,
+        "height": 600,
+        "rgbaFullBytes": 1920000,
+        "rgbaWithCacheWidthBytes": 1920000
+      },
+      {
+        "file": "mobile/assets/lesson_media/english/a1/a1-m3-clock-times.png",
+        "diskBytes": 47385,
+        "width": 800,
+        "height": 600,
+        "rgbaFullBytes": 1920000,
+        "rgbaWithCacheWidthBytes": 1920000
+      },
+      {
+        "file": "mobile/assets/lesson_media/english/a1/a1-m4-home-study.png",
+        "diskBytes": 79464,
+        "width": 800,
+        "height": 600,
+        "rgbaFullBytes": 1920000,
+        "rgbaWithCacheWidthBytes": 1920000
+      },
+      {
+        "file": "mobile/assets/lesson_media/english/a1/a1-vocab-room-prepositions.png",
+        "diskBytes": 70978,
+        "width": 800,
+        "height": 600,
+        "rgbaFullBytes": 1920000,
+        "rgbaWithCacheWidthBytes": 1920000
+      },
+      {
+        "file": "mobile/assets/lesson_media/english/a1-starter-greeting.png",
+        "diskBytes": 112184,
+        "width": 800,
+        "height": 600,
+        "rgbaFullBytes": 1920000,
+        "rgbaWithCacheWidthBytes": 1920000
+      },
+      {
+        "file": "mobile/assets/lesson_media/english/a2/a2-m1-city-map.png",
+        "diskBytes": 37163,
+        "width": 800,
+        "height": 600,
+        "rgbaFullBytes": 1920000,
+        "rgbaWithCacheWidthBytes": 1920000
+      },
+      {
+        "file": "mobile/assets/lesson_media/english/a2/a2-m2-shop-comparison.png",
+        "diskBytes": 42583,
+        "width": 800,
+        "height": 600,
+        "rgbaFullBytes": 1920000,
+        "rgbaWithCacheWidthBytes": 1920000
+      },
+      {
+        "file": "mobile/assets/lesson_media/english/a2/a2-m3-weekend-calendar.png",
+        "diskBytes": 27944,
+        "width": 800,
+        "height": 600,
+        "rgbaFullBytes": 1920000,
+        "rgbaWithCacheWidthBytes": 1920000
+      },
+      {
+        "file": "mobile/assets/lesson_media/english/a2/a2-m4-station-message.png",
+        "diskBytes": 33626,
+        "width": 800,
+        "height": 600,
+        "rgbaFullBytes": 1920000,
+        "rgbaWithCacheWidthBytes": 1920000
+      },
+      {
+        "file": "mobile/assets/lesson_media/english/b1/b1-m1-travel-boarding.png",
+        "diskBytes": 80573,
+        "width": 800,
+        "height": 600,
+        "rgbaFullBytes": 1920000,
+        "rgbaWithCacheWidthBytes": 1920000
+      },
+      {
+        "file": "mobile/assets/lesson_media/english/b1/b1-m2-work-problem.png",
+        "diskBytes": 100526,
+        "width": 800,
+        "height": 600,
+        "rgbaFullBytes": 1920000,
+        "rgbaWithCacheWidthBytes": 1920000
+      },
+      {
+        "file": "mobile/assets/lesson_media/english/b1/b1-m3-story-timeline.png",
+        "diskBytes": 100467,
+        "width": 800,
+        "height": 600,
+        "rgbaFullBytes": 1920000,
+        "rgbaWithCacheWidthBytes": 1920000
+      },
+      {
+        "file": "mobile/assets/lesson_media/english/b1/b1-m4-decision-board.png",
+        "diskBytes": 74164,
+        "width": 800,
+        "height": 600,
+        "rgbaFullBytes": 1920000,
+        "rgbaWithCacheWidthBytes": 1920000
+      },
+      {
+        "file": "mobile/assets/tour/tour_1_start.png",
+        "diskBytes": 506612,
+        "width": 768,
+        "height": 515,
+        "rgbaFullBytes": 1582080,
+        "rgbaWithCacheWidthBytes": 1255824
+      },
+      {
+        "file": "mobile/assets/tour/tour_2_lesson.png",
+        "diskBytes": 562473,
+        "width": 768,
+        "height": 515,
+        "rgbaFullBytes": 1582080,
+        "rgbaWithCacheWidthBytes": 1255824
+      },
+      {
+        "file": "mobile/assets/tour/tour_3_growth.png",
+        "diskBytes": 584917,
+        "width": 768,
+        "height": 515,
+        "rgbaFullBytes": 1582080,
+        "rgbaWithCacheWidthBytes": 1255824
+      }
+    ]
+  },
+  "routes": [
+    {
+      "routeId": "tour_cold",
+      "path": "/",
+      "profile": "desktop",
+      "fcp": 276,
+      "lcp": 276,
+      "cls": 0,
+      "tbt": 0,
+      "maxLongTask": 0,
+      "inpProxy": 56,
+      "jsTransferBytes": 152389,
+      "mediaTransferBytes": 0,
+      "totalTransferBytes": 306388,
+      "loadedJsChunkCount": 6
+    },
+    {
+      "routeId": "tour_cold",
+      "path": "/",
+      "profile": "mobile_slow4g_4xcpu",
+      "fcp": 2780,
+      "lcp": 2780,
+      "cls": 0,
+      "tbt": 0,
+      "maxLongTask": 301,
+      "inpProxy": 216,
+      "jsTransferBytes": 152389,
+      "mediaTransferBytes": 0,
+      "totalTransferBytes": 306388,
+      "loadedJsChunkCount": 6
+    },
+    {
+      "routeId": "welcome_landing",
+      "path": "/",
+      "profile": "desktop",
+      "fcp": 260,
+      "lcp": 328,
+      "cls": 0,
+      "tbt": 0,
+      "maxLongTask": 0,
+      "inpProxy": 96,
+      "jsTransferBytes": 147699,
+      "mediaTransferBytes": 0,
+      "totalTransferBytes": 301698,
+      "loadedJsChunkCount": 5
+    },
+    {
+      "routeId": "welcome_landing",
+      "path": "/",
+      "profile": "mobile_slow4g_4xcpu",
+      "fcp": 2672,
+      "lcp": 3108,
+      "cls": 0,
+      "tbt": 0,
+      "maxLongTask": 321,
+      "inpProxy": 176,
+      "jsTransferBytes": 147699,
+      "mediaTransferBytes": 0,
+      "totalTransferBytes": 301698,
+      "loadedJsChunkCount": 5
+    },
+    {
+      "routeId": "pitch_showcase",
+      "path": "/pitch",
+      "profile": "desktop",
+      "fcp": 156,
+      "lcp": 196,
+      "cls": 0,
+      "tbt": 62,
+      "maxLongTask": 112,
+      "inpProxy": null,
+      "jsTransferBytes": 164313,
+      "mediaTransferBytes": 17436,
+      "totalTransferBytes": 335748,
+      "loadedJsChunkCount": 6
+    },
+    {
+      "routeId": "pitch_showcase",
+      "path": "/pitch",
+      "profile": "mobile_slow4g_4xcpu",
+      "fcp": 2284,
+      "lcp": 2284,
+      "cls": 0,
+      "tbt": 1073,
+      "maxLongTask": 1123,
+      "inpProxy": 416,
+      "jsTransferBytes": 164313,
+      "mediaTransferBytes": 0,
+      "totalTransferBytes": 318312,
+      "loadedJsChunkCount": 6
+    },
+    {
+      "routeId": "demo_showcase",
+      "path": "/demo",
+      "profile": "desktop",
+      "fcp": 232,
+      "lcp": 276,
+      "cls": 0,
+      "tbt": 0,
+      "maxLongTask": 63,
+      "inpProxy": 72,
+      "jsTransferBytes": 198751,
+      "mediaTransferBytes": 270154,
+      "totalTransferBytes": 592689,
+      "loadedJsChunkCount": 8
+    },
+    {
+      "routeId": "demo_showcase",
+      "path": "/demo",
+      "profile": "mobile_slow4g_4xcpu",
+      "fcp": 2260,
+      "lcp": 2632,
+      "cls": 0,
+      "tbt": 8,
+      "maxLongTask": 296,
+      "inpProxy": 224,
+      "jsTransferBytes": 198751,
+      "mediaTransferBytes": 0,
+      "totalTransferBytes": 322535,
+      "loadedJsChunkCount": 8
+    },
+    {
+      "routeId": "dashboard_demo",
+      "path": "/?view=dashboard",
+      "profile": "desktop",
+      "fcp": 232,
+      "lcp": 1388,
+      "cls": 0.0494,
+      "tbt": 0,
+      "maxLongTask": 72,
+      "inpProxy": 24,
+      "jsTransferBytes": 193794,
+      "mediaTransferBytes": 0,
+      "totalTransferBytes": 328725,
+      "loadedJsChunkCount": 16
+    },
+    {
+      "routeId": "dashboard_demo",
+      "path": "/?view=dashboard",
+      "profile": "mobile_slow4g_4xcpu",
+      "fcp": 2112,
+      "lcp": 4824,
+      "cls": 0.0702,
+      "tbt": 9,
+      "maxLongTask": 262,
+      "inpProxy": 56,
+      "jsTransferBytes": 193794,
+      "mediaTransferBytes": 0,
+      "totalTransferBytes": 328725,
+      "loadedJsChunkCount": 16
+    },
+    {
+      "routeId": "roadmap_eng_31nodes",
+      "path": "/?view=roadmap",
+      "profile": "desktop",
+      "fcp": 168,
+      "lcp": 824,
+      "cls": 0.0546,
+      "tbt": 53,
+      "maxLongTask": 93,
+      "inpProxy": 40,
+      "jsTransferBytes": 284996,
+      "mediaTransferBytes": 0,
+      "totalTransferBytes": 419927,
+      "loadedJsChunkCount": 28
+    },
+    {
+      "routeId": "roadmap_eng_31nodes",
+      "path": "/?view=roadmap",
+      "profile": "mobile_slow4g_4xcpu",
+      "fcp": 2020,
+      "lcp": 4904,
+      "cls": 0.0702,
+      "tbt": 547,
+      "maxLongTask": 298,
+      "inpProxy": 96,
+      "jsTransferBytes": 275152,
+      "mediaTransferBytes": 0,
+      "totalTransferBytes": 410083,
+      "loadedJsChunkCount": 27
+    },
+    {
+      "routeId": "lesson_math_graph",
+      "path": "/?view=lesson&lessonId=lesson_math_functions_03",
+      "profile": "desktop",
+      "fcp": 236,
+      "lcp": 820,
+      "cls": 0.0197,
+      "tbt": 5,
+      "maxLongTask": 73,
+      "inpProxy": 32,
+      "jsTransferBytes": 364123,
+      "mediaTransferBytes": 0,
+      "totalTransferBytes": 518122,
+      "loadedJsChunkCount": 23
+    },
+    {
+      "routeId": "lesson_math_graph",
+      "path": "/?view=lesson&lessonId=lesson_math_functions_03",
+      "profile": "mobile_slow4g_4xcpu",
+      "fcp": 2412,
+      "lcp": 5296,
+      "cls": 0.0521,
+      "tbt": 431,
+      "maxLongTask": 361,
+      "inpProxy": 184,
+      "jsTransferBytes": 364123,
+      "mediaTransferBytes": 0,
+      "totalTransferBytes": 518122,
+      "loadedJsChunkCount": 23
+    },
+    {
+      "routeId": "lesson_eng_audio_fc",
+      "path": "/?view=lesson&lessonId=lesson_eng_a1_m1_greetings",
+      "profile": "desktop",
+      "fcp": 212,
+      "lcp": 864,
+      "cls": 0.0242,
+      "tbt": 0,
+      "maxLongTask": 57,
+      "inpProxy": 32,
+      "jsTransferBytes": 305658,
+      "mediaTransferBytes": 0,
+      "totalTransferBytes": 459657,
+      "loadedJsChunkCount": 22
+    },
+    {
+      "routeId": "lesson_eng_audio_fc",
+      "path": "/?view=lesson&lessonId=lesson_eng_a1_m1_greetings",
+      "profile": "mobile_slow4g_4xcpu",
+      "fcp": 2312,
+      "lcp": 5264,
+      "cls": 0.0638,
+      "tbt": 409,
+      "maxLongTask": 270,
+      "inpProxy": 136,
+      "jsTransferBytes": 305658,
+      "mediaTransferBytes": 0,
+      "totalTransferBytes": 459657,
+      "loadedJsChunkCount": 22
+    },
+    {
+      "routeId": "welcome_landing_ru",
+      "path": "/",
+      "profile": "mobile_slow4g_4xcpu",
+      "fcp": 2560,
+      "lcp": 2560,
+      "cls": 0,
+      "tbt": 31,
+      "maxLongTask": 275,
+      "inpProxy": 80,
+      "jsTransferBytes": 164755,
+      "mediaTransferBytes": 0,
+      "totalTransferBytes": 318754,
+      "loadedJsChunkCount": 6
+    }
+  ]
+}
