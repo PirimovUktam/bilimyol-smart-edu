@@ -2,19 +2,15 @@ import { create } from 'zustand';
 import { Lesson, LessonStep, isFormativeAILesson } from '@/domain/entities/Lesson';
 import { readApprovedLessonMedia, sanitizeFlashcards } from '@/domain/entities/LessonMedia';
 import { Question, normalizeFreeTextAnswer } from '@/domain/entities/Question';
-import { supabaseLessonRepository } from '@/data/repositories/SupabaseLessonRepository';
-import { supabaseLearnerRepository } from '@/data/repositories/SupabaseLearnerRepository';
-import { GeminiAITutorService } from '@/data/services/GeminiAITutorService';
-import { SubmitLessonAnswerUseCase, LessonAnswerResult } from '@/domain/usecases/SubmitLessonAnswerUseCase';
+import type { LessonAnswerResult } from '@/domain/usecases/SubmitLessonAnswerUseCase';
 import { StartLessonUseCase } from '@/domain/usecases/StartLessonUseCase';
 import { EntityNotFoundError } from '@/core/errors/DomainError';
 import { usePreferences } from '@/core/preferences/preferences';
+import { isDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import { getLocalizedSkillName, type Skill } from '@/domain/entities/Skill';
 
 import { useCourseStore } from '@/app/store/useCourseStore';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
-import { useRoadmapStore } from '@/app/store/useRoadmapStore';
-import { executeLessonSubmission } from '@/app/store/lessonSubmissionRunner';
 import {
   clearNodeTestRecoveryMemoryIfHeadless,
   clearPendingAttempt,
@@ -24,9 +20,92 @@ import {
   resolveRecoveryAccountScope,
 } from '@/features/lesson/lessonRecoveryStorage';
 import { clearLessonPosition } from '@/features/lesson/readingPosition';
-import { registerCourseInvalidationHandler, registerSessionResetHandler } from '@/core/runtime/sessionReset';
+import {
+  registerCourseInvalidationHandler,
+  registerSessionResetHandler,
+  setActiveTrackedLessonSnapshot,
+} from '@/core/runtime/sessionReset';
 
-const aiService = new GeminiAITutorService();
+import type { ILessonRepository } from '@/domain/repositories/ILessonRepository';
+
+type CachedLessonRepository = ILessonRepository & {
+  saveLesson: (lesson: Lesson) => Promise<void>;
+  getCachedDemoLessonSync?: (id: string) => Lesson | null;
+  getLessonByIdSync?: (id: string) => Lesson | null;
+};
+
+type CachedLearnerRepository =
+  | Awaited<typeof import('@/data/repositories/SupabaseLearnerRepository')>['supabaseLearnerRepository']
+  | ReturnType<Awaited<typeof import('@/data/repositories/InMemoryDemoFacade')>['getDemoLearnerRepository']>;
+
+let cachedDemoLessonRepo: CachedLessonRepository | null = null;
+let cachedSupabaseLessonRepo: CachedLessonRepository | null = null;
+let cachedSupabaseLearnerRepo: CachedLearnerRepository | null = null;
+let cachedExecuteLessonSubmission:
+  | (typeof import('@/app/store/lessonSubmissionRunner'))['executeLessonSubmission']
+  | null = null;
+
+let vitestPreloadPromise: Promise<void> | null = null;
+
+if (!import.meta.env.PROD && import.meta.env.VITEST) {
+  vitestPreloadPromise = Promise.all([
+    import('@/data/repositories/SupabaseLessonRepository'),
+    import('@/data/repositories/SupabaseLearnerRepository'),
+    import('@/app/store/lessonSubmissionRunner'),
+  ]).then(([lessonMod, learnerMod, runnerMod]) => {
+    cachedSupabaseLessonRepo = lessonMod.supabaseLessonRepository;
+    cachedSupabaseLearnerRepo = learnerMod.supabaseLearnerRepository;
+    cachedExecuteLessonSubmission = runnerMod.executeLessonSubmission;
+  });
+}
+
+function getActiveLessonRepositorySync(): CachedLessonRepository | null {
+  if (!import.meta.env.VITEST && isDemoRuntimeActive()) {
+    return cachedDemoLessonRepo;
+  }
+  return cachedSupabaseLessonRepo;
+}
+
+function getActiveLearnerRepositorySync(): CachedLearnerRepository | null {
+  if (!import.meta.env.VITEST && isDemoRuntimeActive()) {
+    return null;
+  }
+  return cachedSupabaseLearnerRepo;
+}
+
+async function getLessonRepository(): Promise<CachedLessonRepository> {
+  if (!import.meta.env.VITEST && isDemoRuntimeActive()) {
+    if (!cachedDemoLessonRepo) {
+      cachedDemoLessonRepo = (await import('@/data/repositories/InMemoryDemoFacade')).inMemoryLessonRepository;
+    }
+    return cachedDemoLessonRepo;
+  }
+  if (!cachedSupabaseLessonRepo) {
+    cachedSupabaseLessonRepo = (await import('@/data/repositories/SupabaseLessonRepository')).supabaseLessonRepository;
+  }
+  return cachedSupabaseLessonRepo;
+}
+
+async function getLearnerRepository(): Promise<CachedLearnerRepository> {
+  if (!import.meta.env.VITEST && isDemoRuntimeActive()) {
+    return (await import('@/data/repositories/InMemoryDemoFacade')).getDemoLearnerRepository();
+  }
+  if (!cachedSupabaseLearnerRepo) {
+    cachedSupabaseLearnerRepo = (await import('@/data/repositories/SupabaseLearnerRepository')).supabaseLearnerRepository;
+  }
+  return cachedSupabaseLearnerRepo;
+}
+
+let aiServiceInstance: InstanceType<
+  typeof import('@/data/services/GeminiAITutorService')['GeminiAITutorService']
+> | null = null;
+async function getAIService() {
+  if (!aiServiceInstance) {
+    const { GeminiAITutorService } = await import('@/data/services/GeminiAITutorService');
+    aiServiceInstance = new GeminiAITutorService();
+  }
+  return aiServiceInstance;
+}
 const AI_LESSON_TIMEOUT_MS = 25000;
 
 // Identity tokens stay bounded and invalidate work even when the same lesson or
@@ -104,10 +183,14 @@ const persistCompletion = (lesson: Lesson, session: object): Promise<void> => {
   if (completionRequest?.session === session && completionRequest.lesson === lesson) {
     return completionRequest.promise;
   }
+  const syncLearnerRepo = getActiveLearnerRepositorySync();
   const request = {
     session,
     lesson,
-    promise: supabaseLearnerRepository.markLessonCompleted(lesson.id, lesson.courseId).catch((error) => {
+    promise: (syncLearnerRepo
+      ? syncLearnerRepo.markLessonCompleted(lesson.id, lesson.courseId)
+      : getLearnerRepository().then((repo) => repo.markLessonCompleted(lesson.id, lesson.courseId))
+    ).catch((error) => {
       if (completionRequest === request) completionRequest = null;
       throw error;
     }),
@@ -216,6 +299,7 @@ interface LessonState {
   lessonSessionId: number;
   currentStepIndex: number;
   isLoading: boolean;
+  isGeneratingAI: boolean;
   error: string | null;
   isEvaluatingAnswer: boolean;
   isCompletingLesson: boolean;
@@ -266,6 +350,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
   lessonSessionId: 0,
   currentStepIndex: 0,
   isLoading: false,
+  isGeneratingAI: false,
   error: null,
   isEvaluatingAnswer: false,
   isCompletingLesson: false,
@@ -297,13 +382,17 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     completionRequest = null;
     abortActiveLessonGeneration();
     const isCurrent = () => sessionToken === requestToken;
-    const syncDemoLesson = hasText(lessonId)
-      ? supabaseLessonRepository.getCachedDemoLessonSync?.(lessonId) ?? null
-      : null;
+    const syncDemoLesson =
+      !import.meta.env.VITEST && isDemoRuntimeActive() && hasText(lessonId)
+        ? (cachedDemoLessonRepo?.getLessonByIdSync?.(lessonId) ??
+          cachedDemoLessonRepo?.getCachedDemoLessonSync?.(lessonId) ??
+          null)
+        : null;
     if (syncDemoLesson && syncDemoLesson.id === lessonId) {
       const recovered = hydrateInitialLessonRecovery(syncDemoLesson);
       set({
         isLoading: false,
+        isGeneratingAI: false,
         error: null,
         currentLesson: syncDemoLesson,
         lessonSessionId: ++nextLessonSessionId,
@@ -324,6 +413,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     }
     set({
       isLoading: true,
+      isGeneratingAI: false,
       error: null,
       currentLesson: null,
       lessonSessionId: 0,
@@ -350,8 +440,12 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       try {
         if (!hasText(lessonId)) throw new Error('Dars identifikatori noto‘g‘ri.');
         if (!isCurrent()) return;
-        const startLessonUseCase = new StartLessonUseCase(supabaseLessonRepository);
+        const lessonRepo = getActiveLessonRepositorySync() ?? (await getLessonRepository());
+        const startLessonUseCase = new StartLessonUseCase(lessonRepo);
         const lesson = await startLessonUseCase.execute(lessonId);
+        if (!import.meta.env.PROD && import.meta.env.VITEST && vitestPreloadPromise) {
+          await vitestPreloadPromise;
+        }
         if (!isCurrent()) return;
         if (lesson.id !== lessonId) throw new Error('So‘ralgan dars o‘rniga boshqa dars qaytdi.');
         const recovered = hydrateInitialLessonRecovery(lesson);
@@ -408,6 +502,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     const isRu = language === 'ru';
     set({
       isLoading: true,
+      isGeneratingAI: true,
       error: null,
       currentLesson: null,
       currentStepIndex: 0,
@@ -441,6 +536,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
         .filter((item) => item.score < 70 || item.isWeakestFocus)
         .map((item) => `${formatLocalizedSkillLabel(item.skillId, courseSkills, language)} (${item.score}%)`);
 
+      const aiService = await getAIService();
       const response = await aiService.generateLesson(
         {
           courseId,
@@ -621,11 +717,12 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       // fallbacks so recovery retries live generation cleanly.
       if (!isCurrent()) return null;
       if (!isDeterministicFallback && !lessonEntity.id.startsWith('lesson_fallback_')) {
-        await supabaseLessonRepository.saveLesson(lessonEntity);
+        const lessonRepo = await getLessonRepository();
+        await lessonRepo.saveLesson(lessonEntity);
         if (!isCurrent()) return null;
       }
 
-      set({ currentLesson: lessonEntity, lessonSessionId: ++nextLessonSessionId, isLoading: false, error: null });
+      set({ currentLesson: lessonEntity, lessonSessionId: ++nextLessonSessionId, isLoading: false, isGeneratingAI: false, error: null });
       return isCurrent() ? lessonEntity : null;
     } catch (err: unknown) {
       if (!isCurrent()) return null;
@@ -634,6 +731,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       if (isTimeoutOrAbort) {
         set({
           isLoading: false,
+          isGeneratingAI: false,
           error: isRu
             ? 'Время ожидания урока истекло. Повторите попытку.'
             : 'Darsni shakllantirish uchun serverdan javob kutish vaqti tugadi (Timeout). Iltimos, qayta urinib ko‘ring.',
@@ -646,6 +744,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       const errorMessage = extractUnknownErrorMessage(err, fallbackReason);
       set({
         isLoading: false,
+        isGeneratingAI: false,
         error: isRu
           ? `Не удалось создать ИИ-урок: ${errorMessage}. Пожалуйста, повторите попытку.`
           : `AI dars yaratishda xatolik yuz berdi: ${errorMessage}. Iltimos, qayta urinib ko‘ring.`,
@@ -668,13 +767,14 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       const isRu = usePreferences.getState().language === 'ru';
       set({
         isLoading: false,
+        isGeneratingAI: false,
         error: isRu
           ? 'Время ожидания урока истекло. Повторите попытку.'
           : 'Darsni shakllantirish uchun serverdan javob kutish vaqti tugadi (Timeout). Iltimos, qayta urinib ko‘ring.',
       });
       return;
     }
-    set({ isLoading: false });
+    set({ isLoading: false, isGeneratingAI: false });
   },
 
   nextStep: async () => {
@@ -721,13 +821,15 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       if (!isFormative) {
         await persistCompletion(currentLesson, requestSession);
         if (!isCurrent()) return;
-        const profile = await supabaseLearnerRepository.getProfile();
+        const learnerRepo = getActiveLearnerRepositorySync() ?? (await getLearnerRepository());
+        const profile = await learnerRepo.getProfile();
         if (!isCurrent()) return;
         if ((learnerId && profile.id !== learnerId) || !profile.completedLessonIds.includes(currentLesson.id)) {
           throw new Error('Dars yakuni profilda tasdiqlanmadi. Qayta urinib ko‘ring.');
         }
         useLearnerStore.setState({ profile, isLoading: false });
         if (!isCurrent()) return;
+        const { useRoadmapStore } = await import('@/app/store/useRoadmapStore');
         await useRoadmapStore.getState().loadRoadmap(currentLesson.courseId).catch(() => undefined);
         if (!isCurrent()) return;
       }
@@ -799,6 +901,9 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     const isCurrent = () => sessionToken === requestSession && evaluationToken === requestEvaluation &&
       get().currentLesson === currentLesson && get().currentStepIndex === currentStepIndex;
 
+    const executeLessonSubmission =
+      cachedExecuteLessonSubmission ??
+      (await import('@/app/store/lessonSubmissionRunner')).executeLessonSubmission;
     return executeLessonSubmission({
       currentLesson,
       currentStepIndex,
@@ -843,6 +948,9 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     const isCurrent = () => sessionToken === requestSession && evaluationToken === requestEvaluation &&
       get().currentLesson === currentLesson && get().currentStepIndex === currentStepIndex;
 
+    const executeLessonSubmission =
+      cachedExecuteLessonSubmission ??
+      (await import('@/app/store/lessonSubmissionRunner')).executeLessonSubmission;
     return executeLessonSubmission({
       currentLesson,
       currentStepIndex,
@@ -865,6 +973,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       },
       evaluate: async ({ useCase, isFormative, pending, language }) => {
         if (isFormative) {
+          const { SubmitLessonAnswerUseCase } = await import('@/domain/usecases/SubmitLessonAnswerUseCase');
           const formativeUseCase = new SubmitLessonAnswerUseCase();
           const formativeResult = await formativeUseCase.executeText(
             question,
@@ -936,6 +1045,9 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     const isCurrent = () => sessionToken === requestSession && evaluationToken === requestEvaluation &&
       get().currentLesson === currentLesson && get().currentStepIndex === currentStepIndex;
 
+    const executeLessonSubmission =
+      cachedExecuteLessonSubmission ??
+      (await import('@/app/store/lessonSubmissionRunner')).executeLessonSubmission;
     return executeLessonSubmission({
       currentLesson,
       currentStepIndex,
@@ -966,6 +1078,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
           orderedTokens: payload.orderedTokens,
         };
         if (isFormative) {
+          const { SubmitLessonAnswerUseCase } = await import('@/domain/usecases/SubmitLessonAnswerUseCase');
           const formativeUseCase = new SubmitLessonAnswerUseCase();
           const formativeResult = await formativeUseCase.executeStructured(
             question,
@@ -1008,6 +1121,9 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       criteria: [...checkedCriteriaIds].sort(),
     })}`;
 
+    const executeLessonSubmission =
+      cachedExecuteLessonSubmission ??
+      (await import('@/app/store/lessonSubmissionRunner')).executeLessonSubmission;
     return executeLessonSubmission({
       currentLesson,
       currentStepIndex,
@@ -1033,6 +1149,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       },
       evaluate: async ({ useCase, isFormative, pending, language }) => {
         if (isFormative) {
+          const { SubmitLessonAnswerUseCase } = await import('@/domain/usecases/SubmitLessonAnswerUseCase');
           const formativeUseCase = new SubmitLessonAnswerUseCase();
           const formativeResult = await formativeUseCase.executeSelfAssessed(
             question,
@@ -1119,6 +1236,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       lessonSessionId: 0,
       currentStepIndex: 0,
       isLoading: false,
+      isGeneratingAI: false,
       error: null,
       isEvaluatingAnswer: false,
       isCompletingLesson: false,
@@ -1159,6 +1277,19 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     });
   },
 }));
+
+useLessonStore.subscribe((state) => {
+  const current = state.currentLesson;
+  setActiveTrackedLessonSnapshot(
+    current
+      ? {
+          id: current.id,
+          courseId: current.courseId,
+          isDeterministicFallback: current.isDeterministicFallback,
+        }
+      : null,
+  );
+});
 
 registerSessionResetHandler(() => useLessonStore.getState().clearSession());
 registerCourseInvalidationHandler(() => useLessonStore.getState().clearSession());

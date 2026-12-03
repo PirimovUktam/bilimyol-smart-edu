@@ -421,13 +421,16 @@ process.env.VITE_SUPABASE_ANON_KEY = '';
 
 const { build, preview } = await import('vite');
 const fullOutDir = path.join(rootDir, outDir);
-await build({ mode: 'production', build: { outDir } });
+// Use Vite 'preview' mode (identical minified/tree-shaken production build,
+// with non-production Preview Demo mode enabled while production builds stay fail-closed).
+const benchMode = 'preview';
+await build({ mode: benchMode, build: { outDir } });
 
 const bundleReport = measureBundle(fullOutDir);
 const assetReport = measureMediaAndFlutterAssets();
 
 const server = await preview({
-  mode: 'production',
+  mode: benchMode,
   build: { outDir },
   preview: { host, port, strictPort: true },
 });

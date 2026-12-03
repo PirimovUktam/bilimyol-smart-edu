@@ -1,6 +1,5 @@
 import { useTranslation } from '@/core/locales/useTranslation';
 import React, { useEffect, useRef, useState } from 'react';
-import { motion } from 'framer-motion';
 import { shallow } from 'zustand/vanilla/shallow';
 
 function useShallow<S, U>(selector: (state: S) => U): (state: S) => U {
@@ -627,11 +626,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
             </div>
           ) : (
             /* Success & Score Update Screen */
-            <motion.div
-              initial={{ opacity: 0, scale: 0.95 }}
-              animate={{ opacity: 1, scale: 1 }}
-              className="text-center space-y-6 py-4 pt-2"
-            >
+            <div className="fade-up text-center space-y-6 py-4 pt-2">
               <div className="w-16 h-16 rounded-2xl bg-navy text-white flex items-center justify-center mx-auto shadow-lg">
                 <CheckCircle2 className="w-8 h-8 text-emerald-300 stroke-[2.5]" />
               </div>
@@ -699,7 +694,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                   className="w-full sm:w-auto px-8 font-bold"
                 >{t('courses.continue')}</Button>
               </div>
-            </motion.div>
+            </div>
           )}
       </div>
     </Modal>

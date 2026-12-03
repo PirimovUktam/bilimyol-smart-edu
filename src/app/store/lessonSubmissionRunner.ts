@@ -4,7 +4,6 @@ import { SubmitLessonAnswerUseCase, type LessonAnswerResult } from '@/domain/use
 import { usePreferences } from '@/core/preferences/preferences';
 import { supabaseLearnerRepository } from '@/data/repositories/SupabaseLearnerRepository';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
-import { useRoadmapStore } from '@/app/store/useRoadmapStore';
 import {
   clearPendingAttempt,
   clearPersistedLessonProgress,
@@ -121,6 +120,7 @@ export async function executeLessonSubmission(
     }
     useLearnerStore.setState({ profile, isLoading: false });
     if (expectCompletion && isCurrent()) {
+      const { useRoadmapStore } = await import('@/app/store/useRoadmapStore');
       await useRoadmapStore.getState().loadRoadmap(currentLesson.courseId).catch(() => undefined);
     }
   };

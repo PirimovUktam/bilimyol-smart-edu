@@ -20,13 +20,16 @@ async function getClient() {
   }
   return client;
 }
-import { ACTIVE_COURSE_STORAGE_KEY, resetAllSessionStores } from '@/core/runtime/sessionReset';
-import { isDemoRuntimeActive, setDemoRuntimeActive } from '@/core/runtime/demoRuntime';
+import {
+  ACTIVE_COURSE_STORAGE_KEY,
+  notifyLearnerIdentityUpdated,
+  resetAllSessionStores,
+} from '@/core/runtime/sessionReset';
+import { isDemoRuntimeActive, isWebDemoModeAllowed, setDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import { clearTutorHistory } from '@/core/runtime/tutorHistory';
 import { authError } from '@/core/utils/authErrors';
 import { parseAuthCallbackLocation, type ParsedAuthCallbackParams } from '@/core/utils/authCallback';
 import { isPlainRecord } from '@/core/utils/typeGuards';
-import { useLearnerStore } from '@/app/store/useLearnerStore';
 
 export interface UserProfile {
   id: string;
@@ -258,6 +261,10 @@ function writeStorageWithFallback(key: string, value: string | null): boolean {
 const DEMO_SESSION_KEY = 'bilimyol_demo_session';
 
 function readDemoProfile(): UserProfile | null {
+  if (!isWebDemoModeAllowed()) {
+    storeDemoProfile(null);
+    return null;
+  }
   try {
     const stored = JSON.parse(sessionStorage.getItem(DEMO_SESSION_KEY) ?? 'null');
     const profile = stored?.profile;
@@ -274,8 +281,11 @@ function readDemoProfile(): UserProfile | null {
 
 function storeDemoProfile(profile: UserProfile | null) {
   try {
-    if (profile) sessionStorage.setItem(DEMO_SESSION_KEY, JSON.stringify({ profile, isDemoMode: true }));
-    else sessionStorage.removeItem(DEMO_SESSION_KEY);
+    if (profile && isWebDemoModeAllowed()) {
+      sessionStorage.setItem(DEMO_SESSION_KEY, JSON.stringify({ profile, isDemoMode: true }));
+    } else {
+      sessionStorage.removeItem(DEMO_SESSION_KEY);
+    }
   } catch { /* A demo can still run in the current page. */ }
 }
 
@@ -1000,18 +1010,13 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     };
 
     const syncLearnerIdentity = (nextProfile: UserProfile) => {
-      const currentLearner = useLearnerStore.getState().profile;
-      if (currentLearner && currentLearner.id === nextProfile.id) {
-        useLearnerStore.setState({
-          profile: {
-            ...currentLearner,
-            name: nextProfile.firstName,
-            firstName: nextProfile.firstName,
-            lastName: nextProfile.lastName,
-            avatarUrl: nextProfile.avatarUrl ?? '',
-          },
-        });
-      }
+      notifyLearnerIdentityUpdated({
+        id: nextProfile.id,
+        firstName: nextProfile.firstName,
+        lastName: nextProfile.lastName,
+        email: nextProfile.email,
+        avatarUrl: nextProfile.avatarUrl,
+      });
     };
 
     if (isDemoModeRef.current) {
@@ -1248,6 +1253,12 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   );
 
   const setDemoUser = useCallback(() => {
+    if (!isWebDemoModeAllowed()) {
+      storeDemoProfile(null);
+      setDemoRuntimeActive(false);
+      setIsDemoMode(false);
+      return;
+    }
     clearAuthState();
     setDemoRuntimeActive(true);
     setProfile(defaultDemoProfile);

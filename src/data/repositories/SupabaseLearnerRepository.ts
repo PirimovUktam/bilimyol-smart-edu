@@ -197,8 +197,8 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
   private fallbackRepo?: Promise<InMemoryLearnerRepository>;
 
   private demoRepository() {
-    this.fallbackRepo ??= import('./InMemoryLearnerRepository').then((module) =>
-      new module.InMemoryLearnerRepository(typeof window === 'undefined' ? undefined : () => window.sessionStorage),
+    this.fallbackRepo ??= import('./InMemoryDemoFacade').then((module) =>
+      module.getDemoLearnerRepository(),
     );
     return this.fallbackRepo;
   }

@@ -1,7 +1,7 @@
 import { translate as t } from '@/core/locales/useTranslation';
 import { useTranslation } from '@/core/locales/useTranslation';
 import { useCallback, useEffect, useRef, useState, type FormEvent } from 'react';
-import { AnimatePresence } from 'framer-motion';
+import { AnimatePresence, MotionConfig } from 'framer-motion';
 import { ArrowDown, ArrowRight, BookOpen, CheckCircle2, HelpCircle, Lightbulb, Plus, RefreshCw, Send, ShieldCheck, Sparkles, X, XCircle } from 'lucide-react';
 import { useCourseStore } from '@/app/store/useCourseStore';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
@@ -97,6 +97,7 @@ export function YolchiAIChatView({ onStartLesson }: { onStartLesson: () => void 
     : [];
   const conversation = (profile?.id ?? 'guest') + '/' + (courseId ?? 'general');
   return (
+    <MotionConfig reducedMotion="user">
     <div className="learning-page space-y-4 sm:space-y-8">
       <PageHeader
         eyebrow={t('tutor.mentor')}
@@ -130,6 +131,7 @@ export function YolchiAIChatView({ onStartLesson }: { onStartLesson: () => void 
         isDemoMode={isDemoMode}
       />
     </div>
+    </MotionConfig>
   );
 }
 

@@ -66,7 +66,7 @@ export const mapCourseRow = (c: Record<string, unknown>): Course => ({
 
 export class SupabaseCourseRepository implements ICourseRepository {
   private async demoRepository() {
-    return (await import('./InMemoryCourseRepository')).inMemoryCourseRepository;
+    return (await import('./InMemoryDemoFacade')).inMemoryCourseRepository;
   }
 
   private async getClient() {

@@ -350,7 +350,7 @@ export class SupabaseLessonRepository implements ILessonRepository {
   private liveRuntimeLessons = new Map<string, Lesson>();
 
   private demoRepository(): Promise<InMemoryLessonRepository> {
-    this.demoRepoPromise ??= import('./InMemoryLessonRepository').then((module) => {
+    this.demoRepoPromise ??= import('./InMemoryDemoFacade').then((module) => {
       this.demoRepoInstance = module.inMemoryLessonRepository;
       return module.inMemoryLessonRepository;
     }).catch((err) => {

@@ -37,7 +37,7 @@ function renderSplitHeading(title: string, highlightWord?: string) {
 
 export function PageHeader({ title, description, eyebrow, highlightWord, action }: PageHeaderProps) {
   return (
-    <header className="fade-up flex flex-wrap items-end justify-between gap-4">
+    <header className="flex flex-wrap items-end justify-between gap-4">
       <div className="min-w-0">
         {eyebrow && (
           <div className="mb-2.5">

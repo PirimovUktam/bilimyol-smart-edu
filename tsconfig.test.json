@@ -9,6 +9,7 @@
     ]
   },
   "include": [
+    "src/vite-env.d.ts",
     "src/test/**/*.ts",
     "src/test/**/*.tsx",
     "src/__tests__/W0B4*.ts",
@@ -32,7 +33,9 @@
     "src/__tests__/w5_b1_*.ts",
     "src/__tests__/w5_b1_*.tsx",
     "src/__tests__/w5_b2_*.ts",
-    "src/__tests__/w5_b2_*.tsx"
+    "src/__tests__/w5_b2_*.tsx",
+    "src/__tests__/w5_b3_*.ts",
+    "src/__tests__/w5_b3_*.tsx"
   ],
   "exclude": []
 }

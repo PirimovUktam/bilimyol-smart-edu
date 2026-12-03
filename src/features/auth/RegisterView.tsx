@@ -3,6 +3,7 @@ import { useTranslation } from '@/core/locales/useTranslation';
 import { useState, type FormEvent } from 'react';
 import { ArrowLeft, ArrowRight, MailCheck, Play } from 'lucide-react';
 import { useAuth } from '@/core/context/AuthContext';
+import { isWebDemoModeAllowed } from '@/core/runtime/demoRuntime';
 import { Button } from '@/presentation/components/Button';
 import { PasswordInput } from '@/presentation/components/PasswordInput';
 import { AuthLayout } from './AuthLayout';
@@ -11,6 +12,7 @@ import { ConfirmationResend } from './ConfirmationResend';
 export function RegisterView({ onNavigateLogin }: { onNavigateLogin: () => void }) {
   const { t } = useTranslation();
   const { signUp, setDemoUser } = useAuth();
+  const demoModeAllowed = isWebDemoModeAllowed();
   const [firstName, setFirstName] = useState('');
   const [lastName, setLastName] = useState('');
   const [email, setEmail] = useState('');
@@ -80,20 +82,24 @@ export function RegisterView({ onNavigateLogin }: { onNavigateLogin: () => void 
             rightIcon={<ArrowRight aria-hidden="true" className="size-4" />}>{t('auth.register')}</Button>
         </form>
       )}
-      <div className="my-5 flex items-center gap-3 text-xs text-slatefine" aria-hidden="true">
-        <span className="h-px flex-1 bg-hairline" /> {t('auth.or')} <span className="h-px flex-1 bg-hairline" />
-      </div>
-      <Button
-        type="button"
-        variant="outline"
-        className="w-full"
-        disabled={isSubmitting}
-        onClick={setDemoUser}
-        leftIcon={<Play aria-hidden="true" className="size-4 text-brand" />}
-      >
-        {t('auth.demo')}
-      </Button>
-      <p className="mt-2 text-center text-xs leading-relaxed text-slatefine">{t('auth.demoStorage')}</p>
+      {demoModeAllowed && (
+        <>
+          <div className="my-5 flex items-center gap-3 text-xs text-slatefine" aria-hidden="true">
+            <span className="h-px flex-1 bg-hairline" /> {t('auth.or')} <span className="h-px flex-1 bg-hairline" />
+          </div>
+          <Button
+            type="button"
+            variant="outline"
+            className="w-full"
+            disabled={isSubmitting}
+            onClick={setDemoUser}
+            leftIcon={<Play aria-hidden="true" className="size-4 text-brand" />}
+          >
+            {t('auth.demo')}
+          </Button>
+          <p className="mt-2 text-center text-xs leading-relaxed text-slatefine">{t('auth.demoStorage')}</p>
+        </>
+      )}
       <Button type="button" variant="ghost" className="mt-4 w-full" onClick={onNavigateLogin}
         leftIcon={<ArrowLeft aria-hidden="true" className="size-4" />}>{t('auth.backLogin')}</Button>
     </AuthLayout>

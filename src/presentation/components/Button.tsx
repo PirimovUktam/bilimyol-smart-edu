@@ -1,9 +1,62 @@
 import React from 'react';
 import { clsx, type ClassValue } from 'clsx';
-import { twMerge } from 'tailwind-merge';
 
-function cn(...inputs: ClassValue[]) {
-  return twMerge(clsx(inputs));
+const TEXT_SIZE_RE = /^text-(?:xs|sm|base|lg|xl|\d+xl|\[[\d.]|\(length:)/;
+const FONT_WEIGHT_RE = /^font-(?:thin|extralight|light|normal|medium|semibold|bold|extrabold|black|\d{3})$/;
+const FONT_FAMILY_RE = /^font-(?:sans|serif|mono|display)$/;
+const BORDER_WIDTH_RE = /^border(?:-[0248]|-\[\d|-[trblxy](?:-[0248])?)?$/;
+
+function classifyButtonToken(token: string): string | null {
+  if (/^min-h-/.test(token)) return 'min-h';
+  if (/^px-/.test(token)) return 'px';
+  if (/^py-/.test(token)) return 'py';
+  if (/^gap-/.test(token)) return 'gap';
+  if (/^rounded(?:-|$)/.test(token)) return 'rounded';
+  if (/^shadow(?:-|$)/.test(token)) return 'shadow';
+  if (/^hover:shadow(?:-|$)/.test(token)) return 'hover:shadow';
+  if (/^hover:bg-/.test(token)) return 'hover:bg';
+  if (/^hover:text-/.test(token)) return 'hover:text';
+  if (/^hover:border-/.test(token)) return 'hover:border';
+  if (token === 'flex' || token === 'inline-flex') return 'display';
+  if (TEXT_SIZE_RE.test(token)) return 'text-size';
+  if (/^text-(?!left$|center$|right$|justify$|start$|end$|wrap$|nowrap$|balance$|pretty$|clip$|ellipsis$)/.test(token)) {
+    return 'text-color';
+  }
+  if (FONT_WEIGHT_RE.test(token)) return 'font-weight';
+  if (FONT_FAMILY_RE.test(token)) return 'font-family';
+  if (/^bg-(?!gradient-|linear-|radial-|conic-|clip-|origin-|size-|position-|repeat|no-repeat|cover|contain|fixed|local|scroll)/.test(token)) {
+    return 'bg-color';
+  }
+  if (BORDER_WIDTH_RE.test(token)) return 'border-width';
+  if (/^border-(?!solid$|dashed$|dotted$|double$|hidden$|none$|collapse$|separate$|spacing-)/.test(token)) {
+    return 'border-color';
+  }
+  return null;
+}
+
+function mergeButtonClasses(...inputs: ClassValue[]): string {
+  const tokens = clsx(inputs).split(/\s+/).filter(Boolean);
+  const lastIndexByGroup = new Map<string, number>();
+  let lastSolidBgIndex = -1;
+  tokens.forEach((token, idx) => {
+    const group = classifyButtonToken(token);
+    if (group) lastIndexByGroup.set(group, idx);
+    if (group === 'bg-color') lastSolidBgIndex = idx;
+  });
+
+  const result: string[] = [];
+  tokens.forEach((token, idx) => {
+    const group = classifyButtonToken(token);
+    if (group && lastIndexByGroup.get(group) !== idx) return;
+    if (
+      lastSolidBgIndex > idx &&
+      /^(?:bg-gradient-|from-|via-|to-)/.test(token)
+    ) {
+      return;
+    }
+    result.push(token);
+  });
+  return result.join(' ');
 }
 
 interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
@@ -58,7 +111,7 @@ export const Button: React.FC<ButtonProps> = ({
   return (
     <button
       type="button"
-      className={cn(baseStyles, sizeStyles[size], variantStyles[variant], className)}
+      className={mergeButtonClasses(baseStyles, sizeStyles[size], variantStyles[variant], className)}
       disabled={disabled || isLoading}
       aria-busy={isLoading || undefined}
       {...props}

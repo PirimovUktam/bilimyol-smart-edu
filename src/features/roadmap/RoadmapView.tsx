@@ -1,6 +1,6 @@
 import { translate as t } from '@/core/locales/useTranslation';
 import { useTranslation } from '@/core/locales/useTranslation';
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { Suspense, lazy, useEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowRight,
   Award,
@@ -36,8 +36,32 @@ import { AdaptiveCycleEngine } from '@/domain/personalization/AdaptiveCycleEngin
 import { RecommendationEngine } from '@/domain/personalization/RecommendationEngine';
 import { AdaptiveCyclePanel } from '@/features/adaptive/AdaptiveCyclePanel';
 import { FlashcardDeck } from '@/features/lesson/FlashcardDeck';
-import { ReinforcementModal } from '@/features/reinforcement/ReinforcementModal';
 import { resolveRoadmapPracticeBaseNode } from '@/features/reinforcement/reinforcementNodeId';
+
+type ReinforcementModalComponent =
+  typeof import('@/features/reinforcement/ReinforcementModal')['ReinforcementModal'];
+
+let preloadedReinforcementModal: ReinforcementModalComponent | null = null;
+let reinforcementModalPromise: Promise<{ default: ReinforcementModalComponent }> | null = null;
+
+function loadReinforcementModal(): Promise<{ default: ReinforcementModalComponent }> {
+  reinforcementModalPromise ??= import('@/features/reinforcement/ReinforcementModal')
+    .then((m) => {
+      preloadedReinforcementModal = m.ReinforcementModal;
+      return { default: m.ReinforcementModal };
+    })
+    .catch((err) => {
+      reinforcementModalPromise = null;
+      throw err;
+    });
+  return reinforcementModalPromise;
+}
+
+const LazyReinforcementModal = lazy(loadReinforcementModal);
+
+if (!import.meta.env.PROD && import.meta.env.VITEST) {
+  void loadReinforcementModal();
+}
 import { Badge } from '@/presentation/components/Badge';
 import { Button } from '@/presentation/components/Button';
 import { Card } from '@/presentation/components/Card';
@@ -105,10 +129,22 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
     setShowSrsHub(false);
     setSrsHubLoading(false);
     setSrsHubError('');
+    let cancelIdle: (() => void) | null = null;
     if (isEnglishCourse) {
-      void loadFlashcardDeck().catch(() => undefined);
+      if (typeof window !== 'undefined' && typeof window.requestIdleCallback === 'function') {
+        const idleId = window.requestIdleCallback(
+          () => {
+            void loadFlashcardDeck().catch(() => undefined);
+          },
+          { timeout: 2500 },
+        );
+        cancelIdle = () => window.cancelIdleCallback(idleId);
+      } else {
+        void loadFlashcardDeck().catch(() => undefined);
+      }
     }
     return () => {
+      cancelIdle?.();
       srsHubOpenTokenRef.current += 1;
       practiceTokenRef.current += 1;
     };
@@ -243,9 +279,12 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
     try {
       const baseNode = resolveRoadmapPracticeBaseNode(nodes, node);
       const targetLessonId = node.targetLessonId || baseNode?.targetLessonId;
-      const linked = await useRoadmapStore
-        .getState()
-        .resolvePracticeLesson(node.courseId, node.skillId, targetLessonId);
+      const [linked] = await Promise.all([
+        useRoadmapStore
+          .getState()
+          .resolvePracticeLesson(node.courseId, node.skillId, targetLessonId),
+        loadReinforcementModal(),
+      ]);
       if (
         practiceTokenRef.current !== token ||
         activeCourseIdRef.current !== node.courseId ||
@@ -831,7 +870,7 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
         <SectionState kind="loading" title={t('path.loading')} />
       ) : (
         <>
-          <section className="learning-hero fade-up stagger-1 grid items-center gap-5 rounded-3xl p-6 sm:grid-cols-[minmax(0,1fr)_auto] sm:p-8">
+          <section className="learning-hero grid items-center gap-5 rounded-3xl p-6 sm:grid-cols-[minmax(0,1fr)_auto] sm:p-8">
             <div className="min-w-0 space-y-2.5">
               <span className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3 py-1 text-xs font-bold text-indigo-100">
                 <Sparkles aria-hidden="true" className="size-3.5 text-sky-300" />
@@ -969,32 +1008,37 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
           )}
         </>
       )}
-      {practice && (
-        <ReinforcementModal
-          isOpen
-          question={practice.question}
-          courseId={practice.question.courseId}
-          skillId={practice.question.skillId}
-          lessonId={practice.lessonId}
-          reinforcementNodeId={practice.reinforcementNodeId}
-          onClose={() => setPractice(null)}
-          onSuccess={() => {
-            const targetCourseId = practice.question.courseId;
-            setPractice(null);
-            void useLearnerStore
-              .getState()
-              .loadProfile()
-              .catch(() => {
-                if (
-                  activeCourseIdRef.current === targetCourseId &&
-                  useCourseStore.getState().activeCourse?.id === targetCourseId
-                ) {
-                  setPracticeError(t('path.refreshProfile'));
-                }
-              });
-          }}
-        />
-      )}
+      {practice && (() => {
+        const ReinforcementModalComp = preloadedReinforcementModal ?? LazyReinforcementModal;
+        return (
+          <Suspense fallback={null}>
+            <ReinforcementModalComp
+              isOpen
+              question={practice.question}
+              courseId={practice.question.courseId}
+              skillId={practice.question.skillId}
+              lessonId={practice.lessonId}
+              reinforcementNodeId={practice.reinforcementNodeId}
+              onClose={() => setPractice(null)}
+              onSuccess={() => {
+                const targetCourseId = practice.question.courseId;
+                setPractice(null);
+                void useLearnerStore
+                  .getState()
+                  .loadProfile()
+                  .catch(() => {
+                    if (
+                      activeCourseIdRef.current === targetCourseId &&
+                      useCourseStore.getState().activeCourse?.id === targetCourseId
+                    ) {
+                      setPracticeError(t('path.refreshProfile'));
+                    }
+                  });
+              }}
+            />
+          </Suspense>
+        );
+      })()}
     </div>
   );
 }

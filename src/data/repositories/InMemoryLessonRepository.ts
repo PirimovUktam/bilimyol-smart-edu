@@ -2,6 +2,7 @@ import { ILessonRepository } from '@/domain/repositories/ILessonRepository';
 import { Lesson } from '@/domain/entities/Lesson';
 import { LearningPathNode } from '@/domain/entities/LearningPathNode';
 import { permuteQuestionOptions } from '@/core/utils/questionOptionOrder';
+import { loadDemoLessonShard } from 'virtual:bilimyol-lesson-shards';
 import { SEED_ROADMAP_NODES } from '../datasources/roadmaps';
 
 type LessonMap = Record<string, Lesson>;
@@ -65,6 +66,15 @@ async function ensureEngLevelLoaded(level: 'a1' | 'a2' | 'b1'): Promise<void> {
 
 async function ensureLessonShardLoaded(lessonId: string): Promise<void> {
   if (cachedSeedLessons.has(lessonId)) return;
+  try {
+    const sharded = await loadDemoLessonShard(lessonId);
+    if (sharded && sharded.id === lessonId) {
+      cachedSeedLessons.set(lessonId, permuteLessonLocal(sharded));
+      return;
+    }
+  } catch {
+    /* Fall back to level/subject curriculum modules below. */
+  }
   if (lessonId.startsWith('lesson_eng_a2_')) {
     await ensureEngLevelLoaded('a2');
   } else if (lessonId.startsWith('lesson_eng_b1_')) {

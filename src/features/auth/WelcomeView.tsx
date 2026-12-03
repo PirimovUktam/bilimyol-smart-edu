@@ -1,6 +1,7 @@
 import { useTranslation } from '@/core/locales/useTranslation';
 import { ArrowRight, BarChart3, BookOpen, Check, Compass, Layers, Sparkles, Target, Zap } from 'lucide-react';
 import { useAuth } from '@/core/context/AuthContext';
+import { isWebDemoModeAllowed } from '@/core/runtime/demoRuntime';
 import { BilimYolLogo } from '@/presentation/components/BilimYolLogo';
 import { Button } from '@/presentation/components/Button';
 import { YolchiAIMascot } from '@/presentation/components/YolchiAIMascot';
@@ -8,9 +9,10 @@ import { YolchiAIMascot } from '@/presentation/components/YolchiAIMascot';
 export function WelcomeView({ onRegister, onLogin }: { onRegister: () => void; onLogin: () => void }) {
   const { t } = useTranslation();
   const { setDemoUser } = useAuth();
+  const demoModeAllowed = isWebDemoModeAllowed();
   return (
     <div className="welcome-page mx-auto grid min-h-[88dvh] w-full max-w-304 content-center gap-8 px-5 py-8 sm:px-9 lg:grid-cols-2 lg:items-center lg:gap-14">
-      <section className="fade-up min-w-0 space-y-6" aria-labelledby="welcome-title">
+      <section className="min-w-0 space-y-6" aria-labelledby="welcome-title">
         <BilimYolLogo variant="auto" />
         <div>
           <p className="highlight mb-3.5">
@@ -48,13 +50,15 @@ export function WelcomeView({ onRegister, onLogin }: { onRegister: () => void; o
             {t('auth.login')}
           </Button>
         </div>
-        <button
-          type="button"
-          className="min-h-11 cursor-pointer rounded-lg px-1 text-sm font-bold text-brand-dark underline decoration-brand-dark/50 underline-offset-4 transition-colors hover:text-brand hover:decoration-brand"
-          onClick={setDemoUser}
-        >
-          {t('auth.demo')}
-        </button>
+        {demoModeAllowed && (
+          <button
+            type="button"
+            className="min-h-11 cursor-pointer rounded-lg px-1 text-sm font-bold text-brand-dark underline decoration-brand-dark/50 underline-offset-4 transition-colors hover:text-brand hover:decoration-brand"
+            onClick={setDemoUser}
+          >
+            {t('auth.demo')}
+          </button>
+        )}
       </section>
 
       <section aria-label={t('auth.learningOrder')} className="welcome-path fade-up stagger-2 rounded-3xl p-6 text-white sm:p-8">

@@ -1,6 +1,5 @@
 import { useTranslation } from '@/core/locales/useTranslation';
 import React, { useEffect, useId, useMemo, useState } from 'react';
-import { motion, useReducedMotion } from 'framer-motion';
 
 export interface GraphPoint {
   x: number;
@@ -169,7 +168,10 @@ export const MathFunctionGraph: React.FC<MathFunctionGraphProps> = ({
   b: bProp,
 }) => {
   const { t } = useTranslation();
-  const prefersReducedMotion = useReducedMotion();
+  const prefersReducedMotion =
+    typeof window !== 'undefined' &&
+    typeof window.matchMedia === 'function' &&
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const sliderId = useId();
 
   const parsed = useMemo(
@@ -426,14 +428,16 @@ export const MathFunctionGraph: React.FC<MathFunctionGraphProps> = ({
           ))}
 
           {/* Active User Slider Point */}
-          <motion.circle
+          <circle
             cx={toSvgX(clampedX)}
             cy={toSvgY(currentY)}
             r="7.5"
             fill="#f59e0b"
             stroke="#ffffff"
             strokeWidth="2.5"
-            transition={prefersReducedMotion ? { duration: 0 } : { duration: 0.16, ease: 'easeOut' }}
+            style={{
+              transition: prefersReducedMotion ? 'none' : 'cx 160ms ease-out, cy 160ms ease-out',
+            }}
             className="drop-shadow-lg"
           />
         </svg>

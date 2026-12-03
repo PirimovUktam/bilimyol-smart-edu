@@ -391,7 +391,7 @@ export function DashboardView({
       {/* =====================================================================
           TOP NAVBAR ROW: Search (Ctrl+K), Notifications, Streak, User Profile
          ===================================================================== */}
-      <div className="fade-up relative flex flex-wrap items-center justify-between gap-3">
+      <div className="relative flex flex-wrap items-center justify-between gap-3">
         {/* Search Bar */}
         <div className="relative min-w-0 flex-1 sm:max-w-md lg:max-w-lg">
           <div className="flex h-11 items-center gap-2.5 rounded-2xl border border-hairline bg-paper px-3.5 shadow-inner backdrop-blur-md focus-within:border-hairline">
@@ -536,7 +536,7 @@ export function DashboardView({
           {/* HERO BANNER */}
           <section
             aria-labelledby="continue-heading"
-            className="fade-up stagger-1 relative overflow-hidden rounded-3xl border border-purple-400/35 bg-gradient-to-r from-[#141A4E] via-[#261C69] to-[#3B1D7E] p-6 sm:p-8 shadow-[0_24px_60px_-12px_rgba(124,58,237,0.45)]"
+            className="relative overflow-hidden rounded-3xl border border-purple-400/35 bg-gradient-to-r from-[#141A4E] via-[#261C69] to-[#3B1D7E] p-6 sm:p-8 shadow-[0_24px_60px_-12px_rgba(124,58,237,0.45)]"
           >
             {/* Cosmic Illustration Backdrop (Mountain Peak + Glowing Winding Path + Sunburst) */}
             <svg

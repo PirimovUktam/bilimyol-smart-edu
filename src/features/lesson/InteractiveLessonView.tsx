@@ -1,6 +1,5 @@
 import { useTranslation } from '@/core/locales/useTranslation';
 import React, { useEffect, useId, useMemo, useRef, useState } from 'react';
-import { motion } from 'framer-motion';
 import { shallow } from 'zustand/vanilla/shallow';
 
 function useShallow<S, U>(selector: (state: S) => U): (state: S) => U {
@@ -48,13 +47,8 @@ import { Badge } from '@/presentation/components/Badge';
 import { Button } from '@/presentation/components/Button';
 import { Card } from '@/presentation/components/Card';
 import { MathFunctionGraph } from './MathFunctionGraph';
-import { AudioSimWave } from './AudioSimWave';
-import { AILessonGeneratingCard } from './AILessonGeneratingCard';
-import { LessonCompletionModal } from './LessonCompletionModal';
 import { LessonMediaPlayer } from './LessonMediaPlayer';
 import { FlashcardDeck } from './FlashcardDeck';
-import { YolchiAIPanel } from '../ai-tutor/YolchiAIPanel';
-import { ReinforcementModal } from '../reinforcement/ReinforcementModal';
 import { sounds } from '@/core/utils/soundEffects';
 import { Formula, LearningText } from '@/presentation/components/LearningText';
 import { CodeBlock } from '@/presentation/components/CodeBlock';
@@ -62,6 +56,47 @@ import { isCodeLikeContent } from '@/presentation/components/codeDetection';
 import { PageHeader } from '@/presentation/components/PageHeader';
 import { Progress } from '@/presentation/components/Progress';
 import { Modal } from '@/presentation/components/Modal';
+
+type AILessonGeneratingCardComponent = typeof import('./AILessonGeneratingCard')['AILessonGeneratingCard'];
+type ReinforcementModalComponent = typeof import('../reinforcement/ReinforcementModal')['ReinforcementModal'];
+let preloadedAILessonGeneratingCard: AILessonGeneratingCardComponent | null = null;
+let preloadedReinforcementModal: ReinforcementModalComponent | null = null;
+
+const LazyAILessonGeneratingCard = React.lazy(() =>
+  import('./AILessonGeneratingCard').then((m) => {
+    preloadedAILessonGeneratingCard = m.AILessonGeneratingCard;
+    return { default: m.AILessonGeneratingCard };
+  }),
+);
+const LazyReinforcementModal = React.lazy(() =>
+  import('../reinforcement/ReinforcementModal').then((m) => {
+    preloadedReinforcementModal = m.ReinforcementModal;
+    return { default: m.ReinforcementModal };
+  }),
+);
+const LazyLessonCompletionModal = React.lazy(() =>
+  import('./LessonCompletionModal').then((m) => ({ default: m.LessonCompletionModal })),
+);
+const LazyYolchiAIPanel = React.lazy(() =>
+  import('../ai-tutor/YolchiAIPanel').then((m) => ({ default: m.YolchiAIPanel })),
+);
+const LazyDictionaryLookup = React.lazy(() =>
+  import('@/features/dictionary/DictionaryLookup').then((m) => ({ default: m.DictionaryLookup })),
+);
+const LazyAudioSimWave = React.lazy(() =>
+  import('./AudioSimWave').then((m) => ({ default: m.AudioSimWave })),
+);
+
+if (!import.meta.env.PROD && import.meta.env.VITEST) {
+  void Promise.all([
+    import('./AILessonGeneratingCard').then((m) => {
+      preloadedAILessonGeneratingCard = m.AILessonGeneratingCard;
+    }),
+    import('../reinforcement/ReinforcementModal').then((m) => {
+      preloadedReinforcementModal = m.ReinforcementModal;
+    }),
+  ]);
+}
 let lazyTutorLoadFailed = false;
 
 function createLazyTutorConversation() {
@@ -134,7 +169,6 @@ class TutorModalErrorBoundary extends React.Component<
 }
 import { clearLessonPosition, readLessonPosition, saveLessonPosition } from './readingPosition';
 import { readPendingAttempt, resolveRecoveryAccountScope } from './lessonRecoveryStorage';
-import { DictionaryLookup } from '@/features/dictionary/DictionaryLookup';
 
 function hashString(value: string): number {
   let h = 2166136261;
@@ -194,6 +228,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     lessonSessionId,
     currentStepIndex,
     isLoading,
+    isGeneratingAI,
     error,
     isEvaluatingAnswer,
     isCompletingLesson,
@@ -226,6 +261,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
       lessonSessionId: state.lessonSessionId,
       currentStepIndex: state.currentStepIndex,
       isLoading: state.isLoading,
+      isGeneratingAI: state.isGeneratingAI,
       error: state.error,
       isEvaluatingAnswer: state.isEvaluatingAnswer,
       isCompletingLesson: state.isCompletingLesson,
@@ -446,7 +482,19 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     ].slice(0, 3);
   }, [activeCourseSkills, currentLesson?.courseId, currentStep, interactiveQ, language, lastAnswerResult, profile?.scoresByCourse]);
 
+  const AILessonGeneratingCardView = preloadedAILessonGeneratingCard ?? LazyAILessonGeneratingCard;
+  const ReinforcementModal = preloadedReinforcementModal ?? LazyReinforcementModal;
+
   if (isLoading || (switchingCourse && !currentLesson)) {
+    if (!isGeneratingAI) {
+      return (
+        <div className="learning-page max-w-240 min-h-[75dvh] space-y-5" aria-busy="true">
+          <p role="status" className="py-12 text-center text-sm font-semibold text-slatefine">
+            {t('shell.pageLoading')}
+          </p>
+        </div>
+      );
+    }
     const loadingCourseTitle = activeCourse
       ? getLocalizedCourseTitle(activeCourse, language)
       : t('admin.subject');
@@ -455,16 +503,18 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
         ? ((language === 'ru' && currentLesson.titleRu) ? currentLesson.titleRu : currentLesson.title)
         : loadingCourseTitle || t('lesson.analysis');
     return (
-      <AILessonGeneratingCard
-        topic={loadingLessonTitle}
-        courseTitle={loadingCourseTitle}
-        onCancel={() => {
-          cancelAILessonGeneration();
-          onBackToRoadmap();
-        }}
-        onTimeout={() => cancelAILessonGeneration('timeout')}
-        onRetry={() => loadLesson(lessonId)}
-      />
+      <React.Suspense fallback={<div className="learning-page min-h-[75dvh]" />}>
+        <AILessonGeneratingCardView
+          topic={loadingLessonTitle}
+          courseTitle={loadingCourseTitle}
+          onCancel={() => {
+            cancelAILessonGeneration();
+            onBackToRoadmap();
+          }}
+          onTimeout={() => cancelAILessonGeneration('timeout')}
+          onRetry={() => loadLesson(lessonId)}
+        />
+      </React.Suspense>
     );
   }
 
@@ -473,16 +523,18 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
       ? getLocalizedCourseTitle(activeCourse, language)
       : t('admin.subject');
     return (
-      <AILessonGeneratingCard
-        error={error || t('lesson.missing')}
-        topic={(activeCourse ? getLocalizedCourseTitle(activeCourse, language) : '') || (language === 'ru' ? 'Урок' : 'Dars')}
-        courseTitle={missingCourseTitle}
-        onCancel={() => {
-          cancelAILessonGeneration();
-          onBackToRoadmap();
-        }}
-        onRetry={() => loadLesson(lessonId)}
-      />
+      <React.Suspense fallback={<div className="learning-page min-h-[75dvh]" />}>
+        <AILessonGeneratingCardView
+          error={error || t('lesson.missing')}
+          topic={(activeCourse ? getLocalizedCourseTitle(activeCourse, language) : '') || (language === 'ru' ? 'Урок' : 'Dars')}
+          courseTitle={missingCourseTitle}
+          onCancel={() => {
+            cancelAILessonGeneration();
+            onBackToRoadmap();
+          }}
+          onRetry={() => loadLesson(lessonId)}
+        />
+      </React.Suspense>
     );
   }
 
@@ -918,12 +970,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
       <Progress value={100 * (currentStepIndex + 1) / currentLesson.steps.length} ariaLabel={t('lesson.steps')} size="sm" />
 
       {/* Step Content Card */}
-      <motion.div
-        key={currentStep.id}
-        initial={{ opacity: 0, y: 10 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.18 }}
-      >
+      <div key={currentStep.id}>
           <div className="edtech-card p-5 sm:p-8 space-y-6">
             {/* Step Header */}
             <div className="space-y-1.5">
@@ -1068,10 +1115,12 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
 
             {/* Step Audio Simulator (if any; never on active interactive assessments) */}
             {!approvedStepMedia && !interactiveQ && currentStep.visualModelData?.type === 'audio_wave' && (
-              <AudioSimWave
-                transcript={currentStep.visualModelData.audioTranscript || ''}
-                speakerName={currentStep.visualModelData.speakerName || t('lesson.audio')}
-              />
+              <React.Suspense fallback={null}>
+                <LazyAudioSimWave
+                  transcript={currentStep.visualModelData.audioTranscript || ''}
+                  speakerName={currentStep.visualModelData.speakerName || t('lesson.audio')}
+                />
+              </React.Suspense>
             )}
 
             {/* Step Flashcard Deck (if any) */}
@@ -1523,12 +1572,10 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
 
                 {/* Real-time Inline AI Explanation Card for deterministic exercises */}
                 {!isSelfAssessed && lastAnswerResult && (
-                  <motion.div
+                  <div
                     role="status"
                     aria-live="polite"
-                    initial={{ opacity: 0, y: 10 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    className={`p-5 rounded-3xl border-2 space-y-3 ${
+                    className={`fade-up p-5 rounded-3xl border-2 space-y-3 ${
                       lastAnswerResult.isCorrect
                         ? 'bg-paper border-mint/40 text-ink'
                         : 'bg-paper border-coral/40 text-ink shadow-sm'
@@ -1675,7 +1722,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                       </div>
                     );
                     })()}
-                  </motion.div>
+                  </div>
                 )}
 
                 {/* Inline Error Near Action Bar */}
@@ -1843,7 +1890,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
               </aside>
             )}
           </div>
-      </motion.div>
+      </div>
 
       {help && (
         <Modal
@@ -1882,24 +1929,32 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                   isDemoMode={isDemoMode} />
               </React.Suspense>
             </TutorModalErrorBoundary>
-          ) : <DictionaryLookup />}
+          ) : (
+            <React.Suspense fallback={<p role="status" className="py-4 text-sm text-slatefine">{t('shell.pageLoading')}</p>}>
+              <LazyDictionaryLookup />
+            </React.Suspense>
+          )}
         </Modal>
       )}
 
       {/* Yo'lchi AI Feedback Panel */}
-      {showAIPanel && lastAnswerResult && interactiveQ && <YolchiAIPanel
-        question={interactiveQ}
-        answer={lastAnswerResult}
-        lessonId={currentLesson.id}
-        learnerScore={savedScore}
-        recentMistakes={recentMistakeHints}
-        onProceedToReinforcement={(currentLesson.requiresMastery || isFormative) ? reviewWorkedExample : openReinforcement}
-        onClose={closeAIPanel}
-      />}
+      {showAIPanel && lastAnswerResult && interactiveQ && (
+        <React.Suspense fallback={null}>
+          <LazyYolchiAIPanel
+            question={interactiveQ}
+            answer={lastAnswerResult}
+            lessonId={currentLesson.id}
+            learnerScore={savedScore}
+            recentMistakes={recentMistakeHints}
+            onProceedToReinforcement={(currentLesson.requiresMastery || isFormative) ? reviewWorkedExample : openReinforcement}
+            onClose={closeAIPanel}
+          />
+        </React.Suspense>
+      )}
 
       {/* Reinforcement Exercise Modal */}
       {!isFormative && showReinforcementModal && (
-        <ReinforcementModal
+        <React.Suspense fallback={null}><ReinforcementModal
           isOpen={showReinforcementModal}
           question={currentLesson.reinforcementExercise}
           courseId={currentLesson.courseId}
@@ -1920,23 +1975,25 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
             onFinish();
           }}
           onClose={closeReinforcement}
-        />
+        /></React.Suspense>
       )}
 
       {isCompleted && (
-        <LessonCompletionModal
-          isOpen={isCompleted}
-          correctCount={correctAnswerCount}
-          totalCount={currentLesson.steps.filter((step) => Boolean(step.interactiveQuestion)).length}
-          lessonTitle={localizedLessonTitle}
-          skill={isFormative ? undefined : completedSkill}
-          mastery={isFormative ? false : currentLesson.requiresMastery}
-          formativeOnly={isFormative}
-          onProceedToNext={() => {
-            useLessonStore.getState().resetLessonState();
-            onFinish();
-          }}
-        />
+        <React.Suspense fallback={null}>
+          <LazyLessonCompletionModal
+            isOpen={isCompleted}
+            correctCount={correctAnswerCount}
+            totalCount={currentLesson.steps.filter((step) => Boolean(step.interactiveQuestion)).length}
+            lessonTitle={localizedLessonTitle}
+            skill={isFormative ? undefined : completedSkill}
+            mastery={isFormative ? false : currentLesson.requiresMastery}
+            formativeOnly={isFormative}
+            onProceedToNext={() => {
+              useLessonStore.getState().resetLessonState();
+              onFinish();
+            }}
+          />
+        </React.Suspense>
       )}
     </div>
   );

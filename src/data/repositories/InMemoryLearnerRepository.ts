@@ -263,6 +263,7 @@ interface SkillBaselineEntry {
 export class InMemoryLearnerRepository implements ILearnerRepository {
   readonly supportsNodeCompletion = true;
   private profile: LearnerProfile = createDefaultProfile();
+  private demoReminders = true;
   private answerAttempts: AnswerAttemptRecord[] = [];
   private dailyBonusEvents: DailyBonusEvent[] = [];
   private processedActionKeys: Set<string> = new Set();
@@ -333,6 +334,30 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
         skillBaselines: this.skillBaselines,
       }));
     } catch { /* The demo still works when browser storage is unavailable. */ }
+  }
+
+  async getLearningReminders(): Promise<boolean> {
+    return this.demoReminders;
+  }
+
+  async setLearningReminders(enabled: boolean): Promise<boolean> {
+    this.demoReminders = enabled;
+    return enabled;
+  }
+
+  async saveCourseLearningPlan(
+    courseId: string,
+    goal: LearnerProfile['goal'],
+    dailyMinutes: LearnerProfile['dailyMinutes'],
+    initialLevel: LearnerProfile['initialLevel'],
+  ): Promise<LearnerProfile> {
+    const profile = await this.getProfile();
+    return this.updateProfile({
+      goal,
+      dailyMinutes,
+      initialLevel,
+      courseLevels: { ...profile.courseLevels, [courseId]: initialLevel },
+    });
   }
 
   async getCurrentProfile(): Promise<LearnerProfile> {
@@ -1191,6 +1216,7 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
 
   async resetAll(): Promise<LearnerProfile> {
     this.profile = createDefaultProfile();
+    this.demoReminders = true;
     this.answerAttempts = [];
     this.dailyBonusEvents = [];
     this.processedActionKeys.clear();

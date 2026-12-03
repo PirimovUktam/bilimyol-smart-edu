@@ -1,5 +1,5 @@
 import { useTranslation } from '@/core/locales/useTranslation';
-import { useState, useEffect, useCallback, useRef, Suspense, lazy } from 'react';
+import { useState, useEffect, useCallback, useRef, useSyncExternalStore, Suspense, lazy } from 'react';
 import { WelcomeView } from '@/features/auth/WelcomeView';
 import {
   getPreloadedProductTourView,
@@ -9,14 +9,30 @@ import {
 } from '@/core/preferences/productTour';
 import { useCourseStore } from '@/app/store/useCourseStore';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
-import { useRoadmapStore } from '@/app/store/useRoadmapStore';
-import { useLessonStore } from '@/app/store/useLessonStore';
 import { resolveNextLearningLesson } from '@/app/router/lessonResolution';
+import {
+  getCompletedWorkspaceBootstrapLearnerId,
+  getOrStartWorkspaceBootstrap,
+  getPreloadedDashboardView,
+  getPreloadedInteractiveLessonView,
+  getPreloadedNavbar,
+  getPreloadedRoadmapView,
+  loadDashboardViewModule,
+  loadInteractiveLessonViewModule,
+  loadNavbarModule,
+  loadRoadmapViewModule,
+} from '@/app/router/routePrefetch';
 import { useAuth, type AuthCallbackResult } from '@/core/context/AuthContext';
+import { isWebDemoModeAllowed } from '@/core/runtime/demoRuntime';
 import { isProtectedAuthReady } from '@/core/utils/authGuards';
 import { hasStartedCourse, pendingFoundationLesson } from '@/domain/personalization/learningStart';
 import { activeLearningTracker } from '@/core/services/ActiveLearningTracker';
-import { registerSessionResetHandler } from '@/core/runtime/sessionReset';
+import {
+  getActiveTrackedLessonSnapshot,
+  getCachedRoadmapSnapshot,
+  registerSessionResetHandler,
+  subscribeActiveTrackedLesson,
+} from '@/core/runtime/sessionReset';
 import { Button } from '@/presentation/components/Button';
 import { PreferencesBar } from '@/presentation/components/PreferencesBar';
 import { withMotionPreferences } from '@/presentation/components/withMotionPreferences';
@@ -37,19 +53,6 @@ const LazyProductTourView = lazy(() =>
 );
 
 // Navigation & auth forms are only needed when entering auth or logged-in workspace.
-type NavbarComponent = typeof import('@/presentation/components/Navbar')['Navbar'];
-let preloadedNavbar: NavbarComponent | null = null;
-let navbarLoadPromise: Promise<{ default: NavbarComponent }> | null = null;
-function loadNavbarModule(): Promise<{ default: NavbarComponent }> {
-  navbarLoadPromise ??= import('@/presentation/components/Navbar').then((m) => {
-    preloadedNavbar = m.Navbar;
-    return { default: m.Navbar };
-  });
-  return navbarLoadPromise;
-}
-if (!import.meta.env.PROD && import.meta.env.VITEST) {
-  void loadNavbarModule();
-}
 const LazyNavbar = lazy(loadNavbarModule);
 const LazyLoginView = lazy(() =>
   import('@/features/auth/LoginView').then((m) => ({ default: m.LoginView }))
@@ -93,15 +96,11 @@ const LazyPlacementTestView = lazy(() =>
 const LazyKnowledgeMapView = lazy(() =>
   import('@/features/knowledge-map/KnowledgeMapView').then((m) => ({ default: m.KnowledgeMapView }))
 );
-const LazyRoadmapView = lazyAnimated(() =>
-  import('@/features/roadmap/RoadmapView').then((m) => m.RoadmapView)
-);
+const LazyRoadmapView = lazy(loadRoadmapViewModule);
 const LazyInteractiveLessonView = lazyAnimated(() =>
   import('@/features/lesson/InteractiveLessonView').then((m) => m.InteractiveLessonView)
 );
-const LazyDashboardView = lazy(() =>
-  import('@/features/dashboard/DashboardView').then((m) => ({ default: m.DashboardView }))
-);
+const LazyDashboardView = lazy(loadDashboardViewModule);
 const LazyYolchiAIChatView = lazyAnimated(() =>
   import('@/features/ai-tutor/YolchiAIChatView').then((m) => m.YolchiAIChatView)
 );
@@ -126,7 +125,7 @@ const NavbarSkeleton = () => (
 const RouteFallback = () => {
   const { t } = useTranslation();
   return (
-    <div className="learning-page min-h-[75dvh]">
+    <div className="learning-page min-h-[100dvh]">
       <SectionState kind="loading" title={t('shell.pageLoading')} />
     </div>
   );
@@ -266,10 +265,11 @@ export function AppRouter() {
   const learnerProfile = useLearnerStore((state) => state.profile);
   const [setupRetry, setSetupRetry] = useState(0);
   const [setupError, setSetupError] = useState(false);
-  const [readyLearner, setReadyLearner] = useState<string | null>(null);
+  const [readyLearner, setReadyLearner] = useState<string | null>(() => getCompletedWorkspaceBootstrapLearnerId());
   const [callbackResult, setCallbackResult] = useState<AuthCallbackResult | null>(null);
   const { profile, session, isDemoMode, isPasswordRecovery, isLoading } = useAuth();
-  const hasUsableAuth = !isPasswordRecovery && isProtectedAuthReady(session, profile, isDemoMode);
+  const effectiveDemoMode = isDemoMode && isWebDemoModeAllowed();
+  const hasUsableAuth = !isPasswordRecovery && isProtectedAuthReady(session, profile, effectiveDemoMode);
   const isAdmin = profile?.role === 'admin';
   const isShowcase = view === 'demo' || view === 'pitch';
   const isTourView = view === 'tour';
@@ -286,17 +286,19 @@ export function AppRouter() {
   }, [hasUsableAuth, navigate]);
   const learnerId = hasUsableAuth && !isAdmin && !isPasswordRecovery ? profile?.id : undefined;
   const home: AppView = isAdmin ? 'admin' : 'dashboard';
+  const viewRef = useRef<AppView>(view);
+  viewRef.current = view;
 
   useEffect(() => {
     if ((isWorkspace && view !== 'lesson') || view === 'login' || view === 'register') {
       void loadNavbarModule();
     }
     if (view === 'dashboard') {
-      void import('@/features/dashboard/DashboardView');
+      void loadDashboardViewModule();
     } else if (view === 'roadmap') {
-      void import('@/features/roadmap/RoadmapView');
+      void loadRoadmapViewModule();
     } else if (view === 'lesson') {
-      void import('@/features/lesson/InteractiveLessonView');
+      void loadInteractiveLessonViewModule();
     } else if (view === 'tour' || (view === 'welcome' && !tourCompleted && isRootWelcomeEntry(window.location))) {
       void import('@/features/tour/ProductTourView');
     }
@@ -305,14 +307,44 @@ export function AppRouter() {
   useEffect(() => {
     let disposed = false;
     setSetupError(false);
+    if (!learnerId) {
+      setReadyLearner(null);
+      return;
+    }
+    const activeView = viewRef.current;
+    const isActiveViewPreloaded =
+      activeView === 'dashboard'
+        ? Boolean(getPreloadedDashboardView())
+        : activeView === 'roadmap'
+          ? Boolean(getPreloadedRoadmapView())
+          : activeView === 'lesson'
+            ? Boolean(getPreloadedInteractiveLessonView())
+            : true;
+    if (
+      setupRetry === 0 &&
+      isActiveViewPreloaded &&
+      getCompletedWorkspaceBootstrapLearnerId() === learnerId &&
+      useLearnerStore.getState().profile
+    ) {
+      setReadyLearner(learnerId);
+      return;
+    }
     setReadyLearner(null);
-    if (!learnerId) return;
     void (async () => {
       try {
-        const profilePromise = useLearnerStore.getState().loadProfile();
+        const { profilePromise, coursesPromise } = getOrStartWorkspaceBootstrap(learnerId, setupRetry > 0);
+        const viewPreloadPromise =
+          activeView === 'dashboard'
+            ? loadDashboardViewModule().catch(() => undefined)
+            : activeView === 'roadmap'
+              ? loadRoadmapViewModule().catch(() => undefined)
+              : activeView === 'lesson'
+                ? loadInteractiveLessonViewModule().catch(() => undefined)
+                : Promise.resolve();
         await Promise.all([
           profilePromise,
-          useCourseStore.getState().loadCourses(profilePromise),
+          coursesPromise,
+          viewPreloadPromise,
         ]);
         if (!disposed) setReadyLearner(learnerId);
       } catch {
@@ -341,7 +373,7 @@ export function AppRouter() {
         navigate('admin', undefined, true);
         return;
       }
-      if (setupError || (learnerId && readyLearner === learnerId && (isDemoMode || learnerProfile?.id === learnerId))) {
+      if (setupError || (learnerId && readyLearner === learnerId && (effectiveDemoMode || learnerProfile?.id === learnerId))) {
         const canRestore = !setupError && Boolean(activeCourse && hasStartedCourse(activeCourse, learnerProfile));
         const returnTarget = consumeReturnTo();
         if (canRestore && returnTarget && returnTarget.view !== 'admin') {
@@ -370,7 +402,7 @@ export function AppRouter() {
       if (isAdmin) {
         clearReturnTo();
         navigate('admin', undefined, true);
-      } else if (setupError || (learnerId && readyLearner === learnerId && (isDemoMode || learnerProfile?.id === learnerId))) {
+      } else if (setupError || (learnerId && readyLearner === learnerId && (effectiveDemoMode || learnerProfile?.id === learnerId))) {
         const canRestore = !setupError && Boolean(activeCourse && hasStartedCourse(activeCourse, learnerProfile));
         const returnTarget = consumeReturnTo();
         if (canRestore && returnTarget && returnTarget.view !== 'admin') {
@@ -382,20 +414,24 @@ export function AppRouter() {
     } else if (hasUsableAuth && isAdmin && view !== 'admin' && view !== 'profile') {
       navigate('admin', undefined, true);
     }
-  }, [isLoading, isShowcase, isTourView, isPasswordRecovery, hasUsableAuth, isWorkspace, isAdmin, isDemoMode, view, callbackResult, readyLearner, learnerId, setupError, activeCourse, learnerProfile, navigate]);
+  }, [isLoading, isShowcase, isTourView, isPasswordRecovery, hasUsableAuth, isWorkspace, isAdmin, effectiveDemoMode, view, callbackResult, readyLearner, learnerId, setupError, activeCourse, learnerProfile, navigate]);
 
   const courseId = activeCourse?.id;
-  const trackLesson = useLessonStore((state) => {
-    const current = state.currentLesson;
-    if (view !== 'lesson' || current?.courseId !== courseId || current?.id !== lessonId) {
+  const activeTrackedLesson = useSyncExternalStore(
+    subscribeActiveTrackedLesson,
+    getActiveTrackedLessonSnapshot,
+    getActiveTrackedLessonSnapshot,
+  );
+  const trackLesson = (() => {
+    if (view !== 'lesson' || activeTrackedLesson?.courseId !== courseId || activeTrackedLesson?.id !== lessonId) {
       return null;
     }
-    if (current.isDeterministicFallback === true || current.id.startsWith('lesson_fallback_')) {
+    if (activeTrackedLesson.isDeterministicFallback === true || activeTrackedLesson.id.startsWith('lesson_fallback_')) {
       return null;
     }
     return lessonId;
-  });
-  const tracking = Boolean(learnerId && !isDemoMode && session && courseId && learningViews.has(view));
+  })();
+  const tracking = Boolean(learnerId && !effectiveDemoMode && session && courseId && learningViews.has(view));
   useEffect(() => {
     if (!tracking || !courseId) return;
     activeLearningTracker.start(courseId);
@@ -407,11 +443,11 @@ export function AppRouter() {
   }, [tracking, courseId, trackLesson]);
 
   const startLesson = (id: string) => {
-    void useLessonStore.getState().loadLesson(id);
+    void import('@/app/store/useLessonStore').then((m) => m.useLessonStore.getState().loadLesson(id));
     navigate('lesson', id);
   };
   const continueLesson = (id?: string) => {
-    const target = id ?? resolveNextLearningLesson(activeCourse, learnerProfile, useRoadmapStore.getState().roadmap);
+    const target = id ?? resolveNextLearningLesson(activeCourse, learnerProfile, getCachedRoadmapSnapshot());
     if (target) startLesson(target);
     else navigate('roadmap');
   };
@@ -504,23 +540,29 @@ export function AppRouter() {
         return <LazyKnowledgeMapView onProceedToRoadmap={openRoadmap}
           onStartPlacement={() => navigate('placement')} onChooseCourse={() => navigate('course-selection')}
           onStartLesson={continueLesson} />;
-      case 'roadmap':
-        return <LazyRoadmapView onStartLesson={startLesson} onOpenKnowledgeMap={openKnowledgeMap}
+      case 'roadmap': {
+        const RoadmapComp = getPreloadedRoadmapView() ?? LazyRoadmapView;
+        return <RoadmapComp onStartLesson={startLesson} onOpenKnowledgeMap={openKnowledgeMap}
           onChooseCourse={() => navigate('course-selection')} onConfigure={() => navigate('onboarding')}
           onStartPlacement={() => navigate('placement')} />;
-      case 'lesson':
-        return lessonId ? <LazyInteractiveLessonView key={lessonId} lessonId={lessonId}
+      }
+      case 'lesson': {
+        const LessonComp = getPreloadedInteractiveLessonView() ?? LazyInteractiveLessonView;
+        return lessonId ? <LessonComp key={lessonId} lessonId={lessonId}
           onFinish={openRoadmap} onBackToRoadmap={openRoadmap} />
           : <div className="learning-page"><SectionState headingLevel="h1" title={t('shell.lessonMissing')}
             description={t('shell.chooseLesson')} />
             <Button className="mt-4" onClick={openRoadmap}>{t('lesson.backPath')}</Button></div>;
-      case 'dashboard':
-        return <LazyDashboardView onContinueLesson={continueLesson} onOpenRoadmap={openRoadmap}
+      }
+      case 'dashboard': {
+        const DashboardComp = getPreloadedDashboardView() ?? LazyDashboardView;
+        return <DashboardComp onContinueLesson={continueLesson} onOpenRoadmap={openRoadmap}
           onOpenKnowledgeMap={openKnowledgeMap}
           onOpenCourses={() => navigate('course-selection')}
           onOpenOnboarding={() => navigate('onboarding')}
           onStartPlacement={() => navigate('placement')} onOpenAITutor={() => navigate('ai-tutor')}
           onOpenProgress={() => navigate('progress')} onOpenProfile={() => navigate('profile')} />;
+      }
       case 'ai-tutor':
         return <LazyYolchiAIChatView key={profile?.id} onStartLesson={() => continueLesson()} />;
       case 'progress':
@@ -545,7 +587,7 @@ export function AppRouter() {
     !isPasswordRecovery &&
     !tourCompleted &&
     isRootWelcomeEntry(window.location);
-  const ResolvedNavbar = preloadedNavbar;
+  const ResolvedNavbar = getPreloadedNavbar();
   return (
     <>
       {!reserveWorkspaceNavigation && <PreferencesBar />}
@@ -565,7 +607,7 @@ export function AppRouter() {
         ) : null}
         <div className={isWorkspace ? 'workspace-content' : undefined}>
           {isWorkspace && <a href="#main-content" className="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:rounded-xl focus:bg-paper focus:p-3">{t('shell.skip')}</a>}
-          <main ref={main} id="main-content" tabIndex={-1} className="focus:outline-none">
+          <main ref={main} id="main-content" tabIndex={-1} className={isWorkspace ? 'min-h-[100dvh] focus:outline-none' : 'focus:outline-none'}>
             <RouteErrorBoundary key={view + (lessonId ?? '')}>
               <Suspense fallback={<RouteFallback />}>{renderView()}</Suspense>
             </RouteErrorBoundary>

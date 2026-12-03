@@ -5,12 +5,10 @@ import { Skill } from '@/domain/entities/Skill';
 import type { LearnerProfile } from '@/domain/entities/LearnerProfile';
 import type { ICourseRepository } from '@/domain/repositories/ICourseRepository';
 import type { ILearnerRepository } from '@/domain/repositories/ILearnerRepository';
-import { GetKnowledgeMapUseCase, type KnowledgeMapData } from '@/domain/usecases/GetKnowledgeMapUseCase';
-import { SelectCourseUseCase } from '@/domain/usecases/SelectCourseUseCase';
+import type { KnowledgeMapData } from '@/domain/usecases/GetKnowledgeMapUseCase';
 import { EntityNotFoundError } from '@/core/errors/DomainError';
-import { supabaseCourseRepository } from '@/data/repositories/SupabaseCourseRepository';
-import { supabaseLearnerRepository } from '@/data/repositories/SupabaseLearnerRepository';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
+import { isDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import {
   ACTIVE_COURSE_STORAGE_KEY,
   invalidateCourseScopedStores,
@@ -18,6 +16,20 @@ import {
 } from '@/core/runtime/sessionReset';
 
 export { ACTIVE_COURSE_STORAGE_KEY };
+
+async function getCourseRepository() {
+  if (!import.meta.env.VITEST && isDemoRuntimeActive()) {
+    return (await import('@/data/repositories/InMemoryDemoFacade')).inMemoryCourseRepository;
+  }
+  return (await import('@/data/repositories/SupabaseCourseRepository')).supabaseCourseRepository;
+}
+
+async function getLearnerRepository() {
+  if (!import.meta.env.VITEST && isDemoRuntimeActive()) {
+    return (await import('@/data/repositories/InMemoryDemoFacade')).getDemoLearnerRepository();
+  }
+  return (await import('@/data/repositories/SupabaseLearnerRepository')).supabaseLearnerRepository;
+}
 
 /**
  * Single source of truth for the active course:
@@ -88,7 +100,8 @@ export const useCourseStore = create<CourseState>((set, get) => {
       set({ isLoading: true, error: null });
       if (currentOperation !== operation) return;
       try {
-        const courses = await supabaseCourseRepository.getAllCourses();
+        const courseRepository = await getCourseRepository();
+        const courses = await courseRepository.getAllCourses();
         if (waitForProfile) {
           await waitForProfile;
         }
@@ -98,7 +111,7 @@ export const useCourseStore = create<CourseState>((set, get) => {
         const profile = useLearnerStore.getState().profile;
         const preferredId = profile ? profile.selectedCourseId || null : readPersistedCourseId();
         const activeCourse = resolveInitialCourse(courses, preferredId);
-        const skills = activeCourse ? await supabaseCourseRepository.getSkillsByCourseId(activeCourse.id) : [];
+        const skills = activeCourse ? await courseRepository.getSkillsByCourseId(activeCourse.id) : [];
         if (currentOperation !== operation) return;
         const previousCourseId = get().activeCourse?.id || null;
         if (previousCourseId !== (activeCourse?.id || null) && previousCourseId !== null) {
@@ -118,7 +131,12 @@ export const useCourseStore = create<CourseState>((set, get) => {
       currentOperation = operation;
       set({ isLoading: true, error: null });
       try {
-        const courses = get().courses.length > 0 ? get().courses : await supabaseCourseRepository.getAllCourses();
+        const [courseRepository, learnerRepository, { SelectCourseUseCase }] = await Promise.all([
+          getCourseRepository(),
+          getLearnerRepository(),
+          import('@/domain/usecases/SelectCourseUseCase'),
+        ]);
+        const courses = get().courses.length > 0 ? get().courses : await courseRepository.getAllCourses();
         if (currentOperation !== operation) return;
         // A selection is valid only when it resolves to the exact canonical
         // course returned by the repository. Never silently substitute the
@@ -129,22 +147,22 @@ export const useCourseStore = create<CourseState>((set, get) => {
           set({ courses, isLoading: false, error: error.message });
           throw error;
         }
-        const skills = await supabaseCourseRepository.getSkillsByCourseId(activeCourse.id);
+        const skills = await courseRepository.getSkillsByCourseId(activeCourse.id);
         if (currentOperation !== operation) return;
 
         // Persist before committing the new active course. This keeps a
         // profile read that is already in flight from reverting a newer user
         // choice; the learner store also drops stale writes by operation.
         const courseRepoAdapter = Object.assign(
-          Object.create(Object.getPrototypeOf(supabaseCourseRepository)),
-          supabaseCourseRepository,
+          Object.create(Object.getPrototypeOf(courseRepository)),
+          courseRepository,
           {
             getCourseById: async (id: string) => courses.find((item) => item.id === id) ?? null,
           },
         ) as ICourseRepository;
         const learnerRepoAdapter = Object.assign(
-          Object.create(Object.getPrototypeOf(supabaseLearnerRepository)),
-          supabaseLearnerRepository,
+          Object.create(Object.getPrototypeOf(learnerRepository)),
+          learnerRepository,
           {
             updateProfile: async (data: Partial<LearnerProfile>) => {
               if (data.selectedCourseId) {
@@ -172,7 +190,12 @@ export const useCourseStore = create<CourseState>((set, get) => {
     },
 
     loadKnowledgeMap: async (courseId: string) => {
-      const useCase = new GetKnowledgeMapUseCase(supabaseCourseRepository, supabaseLearnerRepository);
+      const [courseRepository, learnerRepository, { GetKnowledgeMapUseCase }] = await Promise.all([
+        getCourseRepository(),
+        getLearnerRepository(),
+        import('@/domain/usecases/GetKnowledgeMapUseCase'),
+      ]);
+      const useCase = new GetKnowledgeMapUseCase(courseRepository, learnerRepository);
       return useCase.execute(courseId);
     },
   };

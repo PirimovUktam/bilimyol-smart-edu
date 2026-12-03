@@ -5,10 +5,43 @@ import {
   SubmitAIPracticeAttemptRequest,
   SubmitAnswerAttemptResult,
 } from '@/domain/repositories/ILearnerRepository';
-import { ResetDemoUseCase } from '@/domain/usecases/ResetDemoUseCase';
 import { OnboardingGoal, DailyTimeCommitment, InitialLevel } from '@/core/types/common';
-import { supabaseLearnerRepository } from '@/data/repositories/SupabaseLearnerRepository';
-import { registerSessionResetHandler } from '@/core/runtime/sessionReset';
+import { isDemoRuntimeActive } from '@/core/runtime/demoRuntime';
+import {
+  registerLearnerIdentitySyncHandler,
+  registerSessionResetHandler,
+} from '@/core/runtime/sessionReset';
+
+type LearnerRepoLike =
+  | Awaited<typeof import('@/data/repositories/SupabaseLearnerRepository')>['supabaseLearnerRepository']
+  | ReturnType<Awaited<typeof import('@/data/repositories/InMemoryDemoFacade')>['getDemoLearnerRepository']>;
+
+let cachedDemoLearnerRepo: LearnerRepoLike | null = null;
+let cachedSupabaseLearnerRepo: LearnerRepoLike | null = null;
+
+if (!import.meta.env.PROD && import.meta.env.VITEST) {
+  void import('@/data/repositories/SupabaseLearnerRepository').then((m) => {
+    cachedSupabaseLearnerRepo = m.supabaseLearnerRepository;
+  });
+}
+
+function getActiveLearnerRepositorySync(): LearnerRepoLike | null {
+  if (!import.meta.env.VITEST && isDemoRuntimeActive()) {
+    return cachedDemoLearnerRepo;
+  }
+  return cachedSupabaseLearnerRepo;
+}
+
+async function getLearnerRepository(): Promise<LearnerRepoLike> {
+  if (!import.meta.env.VITEST && isDemoRuntimeActive()) {
+    cachedDemoLearnerRepo = (await import('@/data/repositories/InMemoryDemoFacade')).getDemoLearnerRepository();
+    return cachedDemoLearnerRepo;
+  }
+  if (!cachedSupabaseLearnerRepo) {
+    cachedSupabaseLearnerRepo = (await import('@/data/repositories/SupabaseLearnerRepository')).supabaseLearnerRepository;
+  }
+  return cachedSupabaseLearnerRepo;
+}
 
 interface LearnerState {
   profile: LearnerProfile | null;
@@ -85,44 +118,54 @@ export const useLearnerStore = create<LearnerState>((set, get) => {
     isLoading: false,
 
     loadProfile: async () => {
-      await applyRead(() => supabaseLearnerRepository.getProfile(), true);
+      await applyRead(async () => {
+        const repo = getActiveLearnerRepositorySync() ?? (await getLearnerRepository());
+        return repo.getProfile();
+      }, true);
     },
 
     setSelectedCourse: async (courseId: string, isCurrent) => {
       // Course selection can be replaced while its profile write is in flight.
       const baseProfile = get().profile ?? undefined;
       await applyWrite(
-        () =>
-          supabaseLearnerRepository.updateProfile(
+        async () => {
+          const repo = getActiveLearnerRepositorySync() ?? (await getLearnerRepository());
+          return repo.updateProfile(
             { selectedCourseId: courseId },
             { isCurrent, skipPreRead: true, baseProfile },
-          ),
+          );
+        },
         isCurrent,
       );
     },
 
     saveStudyPreferences: async (goal, dailyMinutes) => {
-      await applyWrite(() =>
-        supabaseLearnerRepository.updateProfile({
+      await applyWrite(async () => {
+        const repo = getActiveLearnerRepositorySync() ?? (await getLearnerRepository());
+        return repo.updateProfile({
           goal,
           dailyMinutes,
-        }),
-      );
+        });
+      });
     },
 
     saveCourseLearningPlan: async (courseId, goal, dailyMinutes, initialLevel, isCurrent) => {
       await applyWrite(
-        () => supabaseLearnerRepository.saveCourseLearningPlan(courseId, goal, dailyMinutes, initialLevel),
+        async () => {
+          const repo = getActiveLearnerRepositorySync() ?? (await getLearnerRepository());
+          return repo.saveCourseLearningPlan(courseId, goal, dailyMinutes, initialLevel);
+        },
         isCurrent,
       );
     },
 
     recordFlashcardSrs: async (courseId, cardId, rating, intervalsDays) => {
-      if (typeof supabaseLearnerRepository.recordFlashcardSrs !== 'function') return;
       const expectedEpoch = sessionEpoch;
+      const repo = getActiveLearnerRepositorySync() ?? (await getLearnerRepository());
+      if (sessionEpoch !== expectedEpoch || typeof repo.recordFlashcardSrs !== 'function') return;
       const runSrs = async () => {
         if (sessionEpoch !== expectedEpoch) return;
-        const updatedProfile = await supabaseLearnerRepository.recordFlashcardSrs!(
+        const updatedProfile = await repo.recordFlashcardSrs!(
           courseId,
           cardId,
           rating,
@@ -157,22 +200,27 @@ export const useLearnerStore = create<LearnerState>((set, get) => {
     },
 
     getDailyActivity: async (days = 7) => {
-      return supabaseLearnerRepository.getDailyActivity(days);
+      const repo = getActiveLearnerRepositorySync() ?? (await getLearnerRepository());
+      return repo.getDailyActivity(days);
     },
 
     getLearningReminders: async () => {
-      return supabaseLearnerRepository.getLearningReminders();
+      const repo = getActiveLearnerRepositorySync() ?? (await getLearnerRepository());
+      return repo.getLearningReminders();
     },
 
     setLearningReminders: async (enabled: boolean) => {
-      return supabaseLearnerRepository.setLearningReminders(enabled);
+      const repo = getActiveLearnerRepositorySync() ?? (await getLearnerRepository());
+      return repo.setLearningReminders(enabled);
     },
 
     submitAIPracticeAttempt: async (request: SubmitAIPracticeAttemptRequest) => {
-      return supabaseLearnerRepository.submitAIPracticeAttempt(request);
+      const repo = getActiveLearnerRepositorySync() ?? (await getLearnerRepository());
+      return repo.submitAIPracticeAttempt(request);
     },
 
     clearSession: () => {
+      cachedDemoLearnerRepo = null;
       readRevision += 1;
       writeRevision += 1;
       sessionEpoch += 1;
@@ -180,10 +228,28 @@ export const useLearnerStore = create<LearnerState>((set, get) => {
     },
 
     resetAll: async () => {
-      const resetUseCase = new ResetDemoUseCase(supabaseLearnerRepository);
+      const [{ ResetDemoUseCase }, repo] = await Promise.all([
+        import('@/domain/usecases/ResetDemoUseCase'),
+        getLearnerRepository(),
+      ]);
+      const resetUseCase = new ResetDemoUseCase(repo);
       await applyWrite(() => resetUseCase.execute());
     },
   };
 });
 
 registerSessionResetHandler(() => useLearnerStore.getState().clearSession());
+registerLearnerIdentitySyncHandler((nextProfile) => {
+  const currentLearner = useLearnerStore.getState().profile;
+  if (currentLearner && currentLearner.id === nextProfile.id) {
+    useLearnerStore.setState({
+      profile: {
+        ...currentLearner,
+        name: nextProfile.firstName,
+        firstName: nextProfile.firstName,
+        lastName: nextProfile.lastName,
+        avatarUrl: nextProfile.avatarUrl ?? '',
+      },
+    });
+  }
+});

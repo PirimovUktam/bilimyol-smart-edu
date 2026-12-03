@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion, AnimatePresence, MotionConfig } from 'framer-motion';
 import {
   Play,
   Pause,
@@ -233,6 +233,7 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
   };
 
   return (
+    <MotionConfig reducedMotion="user">
     <div className="min-h-screen bg-canvas text-ink selection:bg-[var(--cta-primary)] selection:text-white">
       {/* Background Decorative Mesh Gradients */}
       <div className="fixed inset-0 pointer-events-none overflow-hidden z-0">
@@ -990,5 +991,6 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
         </section>
       </div>
     </div>
+    </MotionConfig>
   );
 };

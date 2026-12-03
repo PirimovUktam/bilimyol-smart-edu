@@ -8,7 +8,7 @@ import React, { useState } from 'react';
 import { describe, expect, it, vi } from 'vitest';
 import { act, fireEvent, render } from '@testing-library/react';
 import katex from 'katex';
-import { AuthProvider, useAuth, type AuthContextType } from '@/core/context/AuthContext';
+import { AuthProvider, useAuth } from '@/core/context/AuthContext';
 import { RegisterView } from '@/features/auth/RegisterView';
 import { FlashcardDeck } from '@/features/lesson/FlashcardDeck';
 import { LessonMediaPlayer } from '@/features/lesson/LessonMediaPlayer';
@@ -234,11 +234,81 @@ describe('W5-B3 Web Performance, Audio, Re-Render & Media Hygiene Regression Sui
         vi.resetModules();
       }
     });
+
+    it(
+      'eliminates Wave-1 font preload contention, keeps initial preloaded JS <= 120 KiB gz without tailwind-merge/lesson-stores, removes framer-motion & eager ReinforcementModal from Roadmap/Lesson, and emits per-lesson shards',
+      async () => {
+        const indexHtml = fs.readFileSync(path.resolve(ROOT, 'index.html'), 'utf8');
+        expect(indexHtml).not.toMatch(/rel=["']preload["'][^>]*Inter-latin\.woff2/i);
+        expect(indexHtml).not.toMatch(/rel=["']preload["'][^>]*PlusJakartaSans-latin\.woff2/i);
+
+        const indexCss = fs.readFileSync(path.resolve(ROOT, 'src/index.css'), 'utf8');
+        expect(indexCss).toMatch(/Plus Jakarta Sans Fallback/);
+        expect(indexCss).toMatch(/size-adjust:/);
+        const learningPageBlock = indexCss.match(/\.learning-page\s*\{[^}]*\}/)?.[0] ?? '';
+        expect(learningPageBlock).not.toMatch(/animation:\s*fadeUp/i);
+
+        const roadmapSrc = fs.readFileSync(path.resolve(ROOT, 'src/features/roadmap/RoadmapView.tsx'), 'utf8');
+        expect(roadmapSrc).not.toMatch(/^import\s+\{[^}]*ReinforcementModal[^}]*\}\s+from/m);
+
+        const lessonSrc = fs.readFileSync(path.resolve(ROOT, 'src/features/lesson/InteractiveLessonView.tsx'), 'utf8');
+        expect(lessonSrc).not.toMatch(/from\s+['"]framer-motion['"]/);
+        expect(lessonSrc).not.toMatch(/^import\s+\{[^}]*ReinforcementModal[^}]*\}\s+from/m);
+
+        const graphSrc = fs.readFileSync(path.resolve(ROOT, 'src/features/lesson/MathFunctionGraph.tsx'), 'utf8');
+        expect(graphSrc).not.toMatch(/from\s+['"]framer-motion['"]/);
+
+        const buttonSrc = fs.readFileSync(path.resolve(ROOT, 'src/presentation/components/Button.tsx'), 'utf8');
+        const progressSrc = fs.readFileSync(path.resolve(ROOT, 'src/presentation/components/Progress.tsx'), 'utf8');
+        expect(buttonSrc).not.toMatch(/tailwind-merge/);
+        expect(progressSrc).not.toMatch(/tailwind-merge/);
+
+        const { execFileSync } = await import('node:child_process');
+        const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'bilimyol-w5b3-lcp-build-'));
+        try {
+          execFileSync(
+            process.execPath,
+            [path.resolve(ROOT, 'node_modules/vite/bin/vite.js'), 'build', '--mode', 'preview', '--outDir', tmpDir, '--emptyOutDir'],
+            {
+              cwd: ROOT,
+              env: { ...process.env, NODE_ENV: 'production', VITEST: '' },
+              stdio: 'pipe',
+            },
+          );
+
+          const html = fs.readFileSync(path.join(tmpDir, 'index.html'), 'utf8');
+          const initialJsHrefs = [
+            ...[...html.matchAll(/<script\b[^>]*?\bsrc=["']([^"']+\.js)["']/gi)].map((m) => m[1]),
+            ...[...html.matchAll(/<link\b[^>]*?\brel=["']modulepreload["'][^>]*?\bhref=["']([^"']+\.js)["']/gi)].map((m) => m[1]),
+            ...[...html.matchAll(/<link\b[^>]*?\bhref=["']([^"']+\.js)["'][^>]*?\brel=["']modulepreload["']/gi)].map((m) => m[1]),
+          ];
+          const uniqueJsHrefs = [...new Set(initialJsHrefs)];
+          let totalInitialJsGzip = 0;
+          for (const href of uniqueJsHrefs) {
+            const raw = fs.readFileSync(path.join(tmpDir, href.replace(/^\//, '')));
+            totalInitialJsGzip += gzipSync(raw, { level: 9 }).length;
+          }
+          expect(totalInitialJsGzip).toBeLessThanOrEqual(120 * 1024);
+
+          const assetsDir = path.join(tmpDir, 'assets');
+          const assetFiles = fs.readdirSync(assetsDir);
+          const mathShard = assetFiles.find((f) => f.startsWith('lessons-shard-lesson_math_functions_03-'));
+          const engShard = assetFiles.find((f) => f.startsWith('demo-english-shard-lesson_eng_a1_m1_greetings-'));
+          expect(mathShard).toBeDefined();
+          expect(engShard).toBeDefined();
+          expect(gzipSync(fs.readFileSync(path.join(assetsDir, mathShard!)), { level: 9 }).length).toBeLessThan(10 * 1024);
+          expect(gzipSync(fs.readFileSync(path.join(assetsDir, engShard!)), { level: 9 }).length).toBeLessThan(10 * 1024);
+        } finally {
+          fs.rmSync(tmpDir, { recursive: true, force: true });
+        }
+      },
+      30000,
+    );
   });
 
   describe('FIX-P2-27: Web React Re-Render & Main-Thread Reflow Churn', () => {
     it('memoizes AuthContext provider value and callbacks across unrelated parent re-renders', () => {
-      const capturedValues: AuthContextType[] = [];
+      const capturedValues: Array<ReturnType<typeof useAuth>> = [];
 
       function ConsumerProbe() {
         const ctx = useAuth();
@@ -433,7 +503,14 @@ describe('W5-B3 Web Performance, Audio, Re-Render & Media Hygiene Regression Sui
     });
 
     it('uses preload="metadata" on /demo video and sets width, height, loading="lazy", and decoding="async" on all 5 JSX <img> elements', () => {
-      const demoRender = render(<DemoShowcaseView onNavigatePitch={() => {}} onNavigateApp={() => {}} />);
+      const demoRender = render(
+        <DemoShowcaseView
+          onNavigateCourses={() => {}}
+          onNavigateDashboard={() => {}}
+          onNavigateAiTutor={() => {}}
+          onNavigatePitch={() => {}}
+        />,
+      );
       const video = demoRender.container.querySelector('video');
       expect(video).not.toBeNull();
       expect(video?.getAttribute('preload')).toBe('metadata');

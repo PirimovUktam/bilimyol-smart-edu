@@ -1,10 +1,5 @@
 import React from 'react';
-import { clsx, type ClassValue } from 'clsx';
-import { twMerge } from 'tailwind-merge';
-
-function cn(...inputs: ClassValue[]) {
-  return twMerge(clsx(inputs));
-}
+import { clsx } from 'clsx';
 
 interface ProgressProps {
   value: number; // 0–100
@@ -36,7 +31,7 @@ export const Progress: React.FC<ProgressProps> = ({
 }) => {
   const pct = Math.max(0, Math.min(100, Math.round(value)));
   return (
-    <div className={cn('w-full', className)}>
+    <div className={clsx('w-full', className)}>
       {showLabel && (
         <div className="mb-1.5 flex items-center justify-between text-xs font-bold text-slatefine">
           <span>{ariaLabel}</span>
@@ -44,7 +39,7 @@ export const Progress: React.FC<ProgressProps> = ({
         </div>
       )}
       <div
-        className={cn('w-full overflow-hidden rounded-full bg-sand ring-1 ring-hairline inset-shadow-2xs', heights[size])}
+        className={clsx('w-full overflow-hidden rounded-full bg-sand ring-1 ring-hairline inset-shadow-2xs', heights[size])}
         role="progressbar"
         aria-label={ariaLabel}
         aria-valuemin={0}
@@ -52,7 +47,7 @@ export const Progress: React.FC<ProgressProps> = ({
         aria-valuenow={pct}
       >
         <div
-          className={cn('h-full rounded-full transition-[width] duration-500 ease-out motion-reduce:transition-none', toneStyles[tone])}
+          className={clsx('h-full rounded-full transition-[width] duration-500 ease-out motion-reduce:transition-none', toneStyles[tone])}
           style={{ width: `${pct}%` }}
         />
       </div>
