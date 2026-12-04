@@ -1157,9 +1157,14 @@ When writing Uzbek, apply O‘/o‘ → Ö/ö, G‘/g‘ → Ğ/ğ, Sh/sh → Ş
   if (accept) {
     // OpenCode's free chat tier is restricted to OpenCode clients.
     const google = candidates.find(({ kind }) => kind === "gemini");
-    const model = Deno.env.get("GEMINI_CHAT_MODEL")?.trim() || "gemini-3.5-flash-lite";
+    const preferred = Deno.env.get("GEMINI_CHAT_MODEL")?.trim() || "gemini-3.5-flash-lite";
+    const googleModels = [...new Set([preferred, "gemini-3.1-flash-lite"])];
     candidates = [
-      ...(google ? [{ ...google, model, url: `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent` }] : []),
+      ...(google ? googleModels.map((model) => ({
+        ...google,
+        model,
+        url: `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`,
+      })) : []),
       ...candidates.filter(({ kind, model }) => kind !== "gemini" && !model.endsWith("-free")),
     ];
   }
