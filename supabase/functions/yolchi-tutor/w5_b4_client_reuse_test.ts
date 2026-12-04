@@ -107,9 +107,9 @@ Deno.test("W5-B4 FIX-P1-50: yolchi-tutor reuses stateless service SupabaseClient
       return new Response("[]", { status: 200, headers: { "Content-Type": "application/json" } });
     }
 
-    // Mock Gemini provider response
+    // Mock Gemini provider response matching strict Edge structural schemas
     const bodyText = init?.body ? String(init.body) : "";
-    if (bodyText.includes("misconceptionTitle")) {
+    if (bodyText.includes("remediationStep") || bodyText.includes("diagnose_mistake") || bodyText.includes("questionText")) {
       return new Response(
         JSON.stringify({
           candidates: [
@@ -118,11 +118,10 @@ Deno.test("W5-B4 FIX-P1-50: yolchi-tutor reuses stateless service SupabaseClient
                 parts: [
                   {
                     text: JSON.stringify({
-                      misconceptionTitle: "Greeting confusion",
-                      explanation: "Hello means salom.",
-                      guidedHint: "Check opening words.",
-                      miniRule: "Hello = greeting.",
-                      recommendedAction: "Review vocabulary.",
+                      title: "Salomlashish xatosi tahlili",
+                      explanation: "Hello so‘zi salomlashish uchun ishlatiladi, Bye esa xayrlashish uchun.",
+                      remediationStep: "Salomlashish so‘zlarini qayta ko‘rib chiqing.",
+                      suggestedAction: "Lug‘at kartochkalarini mashq qiling.",
                     }),
                   },
                 ],
@@ -147,12 +146,23 @@ Deno.test("W5-B4 FIX-P1-50: yolchi-tutor reuses stateless service SupabaseClient
                     objective: "Master greetings",
                     estimatedMinutes: 10,
                     steps: [
-                      { id: "s1", type: "concept", title: "Greetings", content: "Hello and Hi are common greetings." },
+                      {
+                        id: "s1",
+                        type: "explanation",
+                        title: "Greetings Intro",
+                        content: "Hello and Good morning are polite English greetings used every day.",
+                      },
                       {
                         id: "s2",
+                        type: "worked_example",
+                        title: "Dialogue Example",
+                        content: "Aziza says: Hello! Rustam replies: Good morning, Aziza!",
+                      },
+                      {
+                        id: "s3",
                         type: "interactive_question",
                         title: "Check 1",
-                        content: "Try Q1",
+                        content: "Choose the greeting word.",
                         interactiveQuestion: {
                           id: "q1",
                           text: "Which word means salom?",
@@ -173,15 +183,15 @@ Deno.test("W5-B4 FIX-P1-50: yolchi-tutor reuses stateless service SupabaseClient
                       {
                         id: "q2",
                         text: "Which word means rahmat?",
-                        options: ["Thanks", "Bye", "Morning", "No"],
-                        correctIndex: 0,
+                        options: ["Bye", "Thanks", "Morning", "No"],
+                        correctIndex: 1,
                         explanation: "Thanks means rahmat.",
                       },
                       {
                         id: "q3",
                         text: "Which word means xayr?",
-                        options: ["Goodbye", "Hello", "Please", "Yes"],
-                        correctIndex: 0,
+                        options: ["Hello", "Please", "Goodbye", "Yes"],
+                        correctIndex: 2,
                         explanation: "Goodbye means xayr.",
                       },
                     ],
@@ -217,6 +227,8 @@ Deno.test("W5-B4 FIX-P1-50: yolchi-tutor reuses stateless service SupabaseClient
       }),
     );
     assertEquals(diagRes.status, 200, "diagnose_mistake HTTP 200");
+    const diagBody = await diagRes.json() as Record<string, unknown>;
+    assertEquals(diagBody.isFallback, false, "diagnose_mistake executes primary AI path without invalid_output fallback");
     assertEquals(getStats().serviceClientsCreated, 1, "diagnose_mistake allocates 1 cached service client");
     assertEquals(getStats().learnerClientsCreated, 0, "diagnose_mistake allocates 0 learner clients");
 
@@ -238,6 +250,8 @@ Deno.test("W5-B4 FIX-P1-50: yolchi-tutor reuses stateless service SupabaseClient
       }),
     );
     assertEquals(lessonRes.status, 200, "generate_lesson HTTP 200");
+    const lessonBody = await lessonRes.json() as Record<string, unknown>;
+    assertEquals(lessonBody.isFallback, false, "generate_lesson executes primary AI persistence path without fallback");
     assertEquals(
       getStats().serviceClientsCreated,
       1,
@@ -245,12 +259,36 @@ Deno.test("W5-B4 FIX-P1-50: yolchi-tutor reuses stateless service SupabaseClient
     );
     assertEquals(getStats().learnerClientsCreated, 1, "generate_lesson allocates 1 per-request JWT learner client");
 
-    // Verify 0 N+1 questions writes and exactly 1 batched ai_practice_items write of 3 items
+    // Verify primary generated_lessons persistence, 0 N+1 questions writes, and 1 batched ai_practice_items write of 3 items
+    const genLessonWrites = dbWrites.filter((w) => w.table === "generated_lessons");
+    assertEquals(genLessonWrites.length, 1, "1 primary generated_lessons insert");
     const questionTableWrites = dbWrites.filter((w) => w.table === "questions");
     assertEquals(questionTableWrites.length, 0, "0 writes to public.questions");
     const practiceWrites = dbWrites.filter((w) => w.table === "ai_practice_items");
     assertEquals(practiceWrites.length, 1, "1 single batch insert to ai_practice_items");
     assert(Array.isArray(practiceWrites[0].rows) && practiceWrites[0].rows.length === 3, "batch insert contains all 3 items");
+
+    // 3. Concurrent multi-user requests reuse 1 service client while isolating per-request learner JWTs
+    const [resA, resB] = await Promise.all([
+      handleTutorRequest(
+        new Request("https://edge.local/yolchi-tutor", {
+          method: "POST",
+          headers: { Authorization: "Bearer learner-jwt-user-A", "Content-Type": "application/json" },
+          body: JSON.stringify({ action: "generate_lesson", courseId: "course_eng_01", skillId: "skill_eng_vocab", questionCount: 3, language: "uz" }),
+        }),
+      ),
+      handleTutorRequest(
+        new Request("https://edge.local/yolchi-tutor", {
+          method: "POST",
+          headers: { Authorization: "Bearer learner-jwt-user-B", "Content-Type": "application/json" },
+          body: JSON.stringify({ action: "generate_lesson", courseId: "course_eng_01", skillId: "skill_eng_vocab", questionCount: 3, language: "uz" }),
+        }),
+      ),
+    ]);
+    assertEquals(resA.status, 200, "concurrent user A HTTP 200");
+    assertEquals(resB.status, 200, "concurrent user B HTTP 200");
+    assertEquals(getStats().serviceClientsCreated, 1, "service client singleton stays at 1 under concurrency");
+    assertEquals(getStats().learnerClientsCreated, 3, "each generate_lesson request receives its own isolated learner client");
   } finally {
     globalThis.fetch = originalFetch;
     resetCache();

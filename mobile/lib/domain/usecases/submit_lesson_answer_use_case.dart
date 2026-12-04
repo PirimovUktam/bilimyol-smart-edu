@@ -15,6 +15,9 @@ class LessonAnswerResult {
   final int? newSkillScore;
   final int xpAwarded;
   final int? totalXp;
+  final int? totalAttempts;
+  final bool alreadyProcessed;
+  final String? idempotencyKey;
 
   const LessonAnswerResult({
     required this.isCorrect,
@@ -25,6 +28,9 @@ class LessonAnswerResult {
     this.newSkillScore,
     this.xpAwarded = 0,
     this.totalXp,
+    this.totalAttempts,
+    this.alreadyProcessed = false,
+    this.idempotencyKey,
   });
 }
 
@@ -91,6 +97,9 @@ class SubmitLessonAnswerUseCase {
         newSkillScore: attempt.newSkillScore,
         xpAwarded: attempt.xpAwarded,
         totalXp: attempt.totalXp,
+        totalAttempts: attempt.totalAttempts,
+        alreadyProcessed: attempt.alreadyProcessed,
+        idempotencyKey: attempt.idempotencyKey ?? resolvedKey,
       );
     }
 
@@ -150,6 +159,9 @@ class SubmitLessonAnswerUseCase {
         newSkillScore: attempt.newSkillScore,
         xpAwarded: attempt.xpAwarded,
         totalXp: attempt.totalXp,
+        totalAttempts: attempt.totalAttempts,
+        alreadyProcessed: attempt.alreadyProcessed,
+        idempotencyKey: attempt.idempotencyKey ?? resolvedKey,
       );
     }
 
@@ -196,6 +208,9 @@ class SubmitLessonAnswerUseCase {
         newSkillScore: attempt.newSkillScore,
         xpAwarded: attempt.xpAwarded,
         totalXp: attempt.totalXp,
+        totalAttempts: attempt.totalAttempts,
+        alreadyProcessed: attempt.alreadyProcessed,
+        idempotencyKey: attempt.idempotencyKey ?? resolvedKey,
       );
     }
 
@@ -225,6 +240,9 @@ class SubmitLessonAnswerUseCase {
         newSkillScore: attempt.newSkillScore,
         xpAwarded: attempt.xpAwarded,
         totalXp: attempt.totalXp,
+        totalAttempts: attempt.totalAttempts,
+        alreadyProcessed: attempt.alreadyProcessed,
+        idempotencyKey: attempt.idempotencyKey ?? resolvedKey,
       );
     }
 
@@ -268,6 +286,9 @@ class SubmitLessonAnswerUseCase {
       newSkillScore: attempt.newSkillScore,
       xpAwarded: attempt.xpAwarded,
       totalXp: attempt.totalXp,
+      totalAttempts: attempt.totalAttempts,
+      alreadyProcessed: attempt.alreadyProcessed,
+      idempotencyKey: attempt.idempotencyKey ?? resolvedKey,
     );
   }
 

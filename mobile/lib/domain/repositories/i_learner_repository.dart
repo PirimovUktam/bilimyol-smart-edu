@@ -36,6 +36,7 @@ class AnswerAttemptRecord {
   final int? newSkillScore;
   final int xpAwarded;
   final int? totalXp;
+  final int? totalAttempts;
   final bool alreadyProcessed;
   final String? idempotencyKey;
 
@@ -54,6 +55,7 @@ class AnswerAttemptRecord {
     this.newSkillScore,
     this.xpAwarded = 0,
     this.totalXp,
+    this.totalAttempts,
     this.alreadyProcessed = false,
     this.idempotencyKey,
   });
@@ -138,6 +140,9 @@ mixin LearnerProfileCacheCapable {
     int? newSkillScore,
     int xpAwarded = 0,
     int? totalXp,
+    int? totalAttempts,
+    bool alreadyProcessed = false,
+    String? idempotencyKey,
   }) => null;
 }
 

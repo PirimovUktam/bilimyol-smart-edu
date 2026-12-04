@@ -47,6 +47,9 @@ class LearnerStateNotifier extends StateNotifier<AsyncValue<LearnerProfile>> {
     int? newSkillScore,
     int xpAwarded = 0,
     int? totalXp,
+    int? totalAttempts,
+    bool alreadyProcessed = false,
+    String? idempotencyKey,
   }) {
     if (_isLoggedOutRemote || !mounted) return;
     final repo = ref.read(learnerRepositoryProvider);
@@ -57,6 +60,9 @@ class LearnerStateNotifier extends StateNotifier<AsyncValue<LearnerProfile>> {
             newSkillScore: newSkillScore,
             xpAwarded: xpAwarded,
             totalXp: totalXp,
+            totalAttempts: totalAttempts,
+            alreadyProcessed: alreadyProcessed,
+            idempotencyKey: idempotencyKey,
           )
         : null;
     final current = state.valueOrNull;
@@ -73,7 +79,11 @@ class LearnerStateNotifier extends StateNotifier<AsyncValue<LearnerProfile>> {
         current.scoresByCourse[courseId] ?? const {},
       );
       final prevSkill = prevCourseScores[skillId];
-      final nextAttempts = (prevSkill?.attemptCount ?? 0) + 1;
+      final nextAttempts = (totalAttempts != null && totalAttempts > 0)
+          ? totalAttempts
+          : alreadyProcessed
+              ? ((prevSkill?.attemptCount ?? 1) < 1 ? 1 : (prevSkill?.attemptCount ?? 1))
+              : (prevSkill?.attemptCount ?? 0) + 1;
       prevCourseScores[skillId] = SkillScore(
         skillId: skillId,
         courseId: courseId,
@@ -93,7 +103,7 @@ class LearnerStateNotifier extends StateNotifier<AsyncValue<LearnerProfile>> {
       };
     }
     final nextProfile = current.copyWith(
-      xp: totalXp ?? (current.xp + xpAwarded),
+      xp: totalXp ?? (alreadyProcessed ? current.xp : (current.xp + xpAwarded)),
       scoresByCourse: nextScoresByCourse,
     );
     state = AsyncValue.data(nextProfile);

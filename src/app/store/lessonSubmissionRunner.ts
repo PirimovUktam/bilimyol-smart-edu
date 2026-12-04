@@ -121,14 +121,27 @@ export async function executeLessonSubmission(
     if (!existingProfile || (learnerId && existingProfile.id !== learnerId)) {
       return false;
     }
+    const repoPatched = supabaseLearnerRepository.getCachedProfile();
+    if (repoPatched && repoPatched.id === existingProfile.id) {
+      useLearnerStore.setState({ profile: repoPatched, isLoading: false });
+      return true;
+    }
     const clampedScore = SkillScoringEngine.clampScore(res.newSkillScore);
     const prevCourseScores = existingProfile.scoresByCourse[currentLesson.courseId] ?? {};
     const prevSkill = prevCourseScores[question.skillId];
-    const nextAttemptCount = (prevSkill?.attemptCount ?? 0) + 1;
+    const isReplay = res.alreadyProcessed === true;
+    const nextAttemptCount =
+      typeof res.totalAttempts === 'number' && Number.isFinite(res.totalAttempts) && res.totalAttempts > 0
+        ? Math.max(1, Math.trunc(res.totalAttempts))
+        : isReplay
+          ? Math.max(1, prevSkill?.attemptCount ?? 1)
+          : (prevSkill?.attemptCount ?? 0) + 1;
     const nextXp =
       typeof res.totalXp === 'number' && Number.isFinite(res.totalXp)
         ? res.totalXp
-        : existingProfile.xp + (typeof res.xpAwarded === 'number' ? res.xpAwarded : 0);
+        : isReplay
+          ? existingProfile.xp
+          : existingProfile.xp + (typeof res.xpAwarded === 'number' ? res.xpAwarded : 0);
     const patchedProfile = {
       ...existingProfile,
       xp: nextXp,
@@ -149,7 +162,6 @@ export async function executeLessonSubmission(
         },
       },
     };
-    supabaseLearnerRepository.applyAnswerAttemptDelta?.(currentLesson.courseId, question.skillId, res);
     useLearnerStore.setState({ profile: patchedProfile, isLoading: false });
     return true;
   };

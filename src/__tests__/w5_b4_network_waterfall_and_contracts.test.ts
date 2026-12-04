@@ -290,10 +290,83 @@ describe('W5-B4 FIX-P1-50 & FIX-P2-26 Web Network Waterfall & Contract Regressio
     expect(mockBackend.tableQueries).toHaveLength(0);
     expect(mockBackend.getUser).not.toHaveBeenCalled();
 
-    // Verify local LearnerStore state updated immediately from authoritative RPC delta
+    // Verify local LearnerStore & repository cachedProfile updated ONCE (no double-counted attemptCount or XP)
     const patchedProfile = useLearnerStore.getState().profile;
     expect(patchedProfile?.xp).toBe(130);
     expect(patchedProfile?.scoresByCourse.course_eng_01?.skill_eng_vocab?.score).toBe(68);
+    expect(patchedProfile?.scoresByCourse.course_eng_01?.skill_eng_vocab?.attemptCount).toBe(3);
+    expect(
+      supabaseLearnerRepository.getCachedProfile()?.scoresByCourse.course_eng_01?.skill_eng_vocab?.attemptCount,
+    ).toBe(3);
+  });
+
+  it('FIX-P1-50: idempotent already_processed replay and missing total_xp never double-increment attemptCount or xpAwarded, and completion invalidates cachedProfile', async () => {
+    const repo = new SupabaseLearnerRepository();
+    await repo.getProfile();
+
+    mockBackend.rpc.mockImplementationOnce(async (fn: string, args: Record<string, unknown> = {}) => {
+      mockBackend.rpcCalls.push({ fn, args });
+      return {
+        data: {
+          is_correct: true,
+          new_skill_score: 72,
+          xp_awarded: 2,
+          // total_xp intentionally omitted to verify single-application of xp_awarded
+          explanation: 'Good',
+          already_processed: false,
+        },
+        error: null,
+      };
+    });
+
+    const firstRes = await repo.submitAnswerAttempt({
+      courseId: 'course_eng_01',
+      skillId: 'skill_eng_vocab',
+      lessonId: 'lesson_eng_w5b4',
+      questionId: 'q_eng_1',
+      selectedIndex: 1,
+      selectedAnswer: 'Hello',
+      idempotencyKey: 'idem-single-once',
+    });
+    // Calling applyAnswerAttemptDelta again with same idempotencyKey must be a no-op
+    repo.applyAnswerAttemptDelta('course_eng_01', 'skill_eng_vocab', {
+      ...firstRes,
+      idempotencyKey: 'idem-single-once',
+    });
+
+    expect(repo.getCachedProfile()?.xp).toBe(122);
+    expect(repo.getCachedProfile()?.scoresByCourse.course_eng_01?.skill_eng_vocab?.attemptCount).toBe(3);
+
+    // Replay with already_processed: true must NOT increment attemptCount or xp
+    mockBackend.rpc.mockImplementationOnce(async (fn: string, args: Record<string, unknown> = {}) => {
+      mockBackend.rpcCalls.push({ fn, args });
+      return {
+        data: {
+          is_correct: true,
+          new_skill_score: 72,
+          xp_awarded: 0,
+          explanation: 'Already recorded',
+          already_processed: true,
+        },
+        error: null,
+      };
+    });
+    await repo.submitAnswerAttempt({
+      courseId: 'course_eng_01',
+      skillId: 'skill_eng_vocab',
+      lessonId: 'lesson_eng_w5b4',
+      questionId: 'q_eng_1',
+      selectedIndex: 1,
+      selectedAnswer: 'Hello',
+      idempotencyKey: 'idem-replay-key',
+    });
+    expect(repo.getCachedProfile()?.xp).toBe(122);
+    expect(repo.getCachedProfile()?.scoresByCourse.course_eng_01?.skill_eng_vocab?.attemptCount).toBe(3);
+
+    // Completing a lesson invalidates cachedProfile so subsequent reads re-hydrate completedLessonIds
+    mockBackend.rpc.mockImplementationOnce(async () => ({ data: { completed: true, xp_awarded: 20 }, error: null }));
+    await repo.markLessonCompleted('lesson_eng_w5b4', 'course_eng_01');
+    expect(repo.getCachedProfile()).toBeNull();
   });
 
   it('FIX-P1-50: 10 consecutive flashcard swipes after hydration perform 0 remote getProfile() SELECT waterfalls (only 1 upsert per swipe)', async () => {

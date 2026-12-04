@@ -160,11 +160,16 @@ BEGIN
     AND NOT has_column_privilege('authenticated', 'public.lessons', 'sanitized_steps', 'SELECT')
     AND NOT has_column_privilege('authenticated', 'public.lessons', 'sanitized_reinforcement_exercise', 'SELECT')
     AND NOT has_column_privilege('authenticated', 'public.lessons', 'sanitized_alternate_exercise', 'SELECT')
-    AND NOT has_column_privilege('anon', 'public.lessons', 'sanitized_steps', 'SELECT'),
-    'FIX-P1-51: column-level privileges keep sanitized_* on public.lessons inaccessible to anon/authenticated direct table queries'
+    AND NOT has_column_privilege('anon', 'public.lessons', 'sanitized_steps', 'SELECT')
+    AND NOT has_table_privilege('authenticated', 'public.generated_lessons', 'SELECT')
+    AND NOT has_column_privilege('authenticated', 'public.generated_lessons', 'sanitized_steps', 'SELECT')
+    AND NOT has_column_privilege('authenticated', 'public.generated_lessons', 'sanitized_questions', 'SELECT')
+    AND NOT has_column_privilege('anon', 'public.generated_lessons', 'sanitized_steps', 'SELECT')
+    AND to_regclass('public.idx_answer_attempts_user_course_skill_q_first') IS NOT NULL,
+    'FIX-P1-51: column-level privileges keep sanitized_* on public.lessons & public.generated_lessons inaccessible to anon/authenticated and covering first_per_q index exists'
   );
 
-  -- Insert & update write-time sanitization trigger check
+  -- Insert & update write-time sanitization trigger check (including direct sanitized_* tamper resistance)
   INSERT INTO public.lessons (
     id, course_id, skill_id, title, summary, estimated_minutes, steps, reinforcement_exercise, alternate_exercise
   ) VALUES (
@@ -199,6 +204,20 @@ BEGIN
        FROM public.lessons
       WHERE id = 'lesson_w5b4_trigger_probe'),
     'FIX-P1-51: BEFORE UPDATE trigger refreshes sanitized_steps when base steps change'
+  );
+
+  -- Direct sanitized_steps tamper probe must re-compute from authoritative steps instead of leaking secrets
+  UPDATE public.lessons
+  SET sanitized_steps = '[{"id":"s2","type":"interactive_question","interactiveQuestion":{"id":"q2","correctIndex":1,"explanation":"TamperedLeak"}}]'::jsonb
+  WHERE id = 'lesson_w5b4_trigger_probe';
+
+  PERFORM pg_temp.assert_w5_b4(
+    (SELECT (sanitized_steps->0->'interactiveQuestion'->>'text') = 'Updated'
+        AND NOT (sanitized_steps->0->'interactiveQuestion' ? 'correctIndex')
+        AND NOT (sanitized_steps->0->'interactiveQuestion' ? 'explanation')
+       FROM public.lessons
+      WHERE id = 'lesson_w5b4_trigger_probe'),
+    'FIX-P1-51: direct UPDATE of sanitized_steps cannot bypass trg_lessons_sync_sanitized_content'
   );
 
   -- Check SECURITY DEFINER RPCs have lock_timeout & statement_timeout configured
@@ -246,7 +265,39 @@ BEGIN
   PERFORM pg_temp.assert_w5_b4(
     v_plan_text NOT LIKE '%unlocked_math_lesson_ids%'
     AND v_plan_text NOT LIKE '%math_progression%',
-    'FIX-P1-47: SELECT id, course_id FROM public.learner_lessons prunes unlocked_math_lesson_ids() completely (0 math_progression calls)'
+    'FIX-P1-47: SELECT id, course_id FROM public.learner_lessons prunes unlocked_math_lesson_ids_arr() completely (0 math_progression calls)'
+  );
+
+  -- 4a-bis. Non-Math course queries with steps + is_locked projected NEVER execute unlocked_math_lesson_ids_arr() (0 loops)
+  EXECUTE $q$EXPLAIN (ANALYZE, FORMAT JSON) SELECT id, course_id, title, steps, is_locked FROM public.learner_lessons WHERE course_id = 'course_eng_01'$q$
+  INTO v_plan;
+  v_plan_text := v_plan::text;
+
+  PERFORM pg_temp.assert_w5_b4(
+    v_plan_text NOT LIKE '%"Function Name": "unlocked_math_lesson_ids"%'
+    AND NOT jsonb_path_exists(
+      v_plan,
+      '$.** ? ((@."Parent Relationship" == "InitPlan" || @."Parent Relationship" == "SubPlan") && @."Actual Loops" > 0)'
+    ),
+    'FIX-P1-47: English learner_lessons query with steps/is_locked projected executes 0 loops of Math progression'
+  );
+
+  -- 4a-ter. Full SELECT * across all courses evaluates single InitPlan once (Actual Loops = 1, never per-row N+1)
+  EXECUTE 'EXPLAIN (ANALYZE, FORMAT JSON) SELECT * FROM public.learner_lessons'
+  INTO v_plan;
+  v_plan_text := v_plan::text;
+
+  PERFORM pg_temp.assert_w5_b4(
+    v_plan_text NOT LIKE '%"Function Name": "unlocked_math_lesson_ids"%'
+    AND NOT jsonb_path_exists(
+      v_plan,
+      '$.** ? ((@."Parent Relationship" == "InitPlan" || @."Parent Relationship" == "SubPlan") && @."Actual Loops" > 1)'
+    )
+    AND NOT jsonb_path_exists(
+      v_plan,
+      '$.** ? (@."Subplan Name" == "InitPlan 2")'
+    ),
+    'FIX-P1-47: full SELECT * FROM public.learner_lessons evaluates single unlocked_math_lesson_ids_arr() InitPlan once (never duplicated or per-row N+1)'
   );
 
   -- 4b. Full SELECT * preserves locked Math redaction & unlocked starter sanitization

@@ -19,6 +19,8 @@ export interface LessonAnswerResult {
   overallScore?: number;
   xpAwarded?: number;
   totalXp?: number;
+  totalAttempts?: number;
+  alreadyProcessed?: boolean;
 }
 
 export class SubmitLessonAnswerUseCase {
@@ -40,6 +42,8 @@ export class SubmitLessonAnswerUseCase {
     let overallScore: number | undefined;
     let xpAwarded: number | undefined;
     let totalXp: number | undefined;
+    let totalAttempts: number | undefined;
+    let alreadyProcessed: boolean | undefined;
 
     if (this.learnerRepo) {
       if (typeof this.learnerRepo.submitAnswerAttempt === 'function') {
@@ -66,6 +70,8 @@ export class SubmitLessonAnswerUseCase {
         overallScore = serverResult.overallScore;
         xpAwarded = serverResult.xpAwarded;
         totalXp = serverResult.totalXp;
+        totalAttempts = serverResult.totalAttempts;
+        alreadyProcessed = serverResult.alreadyProcessed;
       } else {
         const isLiveExpected =
           isLiveServerRuntimeExpected() ||
@@ -117,6 +123,8 @@ export class SubmitLessonAnswerUseCase {
       overallScore,
       xpAwarded,
       totalXp,
+      totalAttempts,
+      alreadyProcessed,
     };
   }
 
@@ -173,6 +181,8 @@ export class SubmitLessonAnswerUseCase {
     let overallScore: number | undefined;
     let xpAwarded: number | undefined;
     let totalXp: number | undefined;
+    let totalAttempts: number | undefined;
+    let alreadyProcessed: boolean | undefined;
 
     if (this.learnerRepo && typeof this.learnerRepo.submitAnswerAttempt === 'function') {
       const serverResult = await this.learnerRepo.submitAnswerAttempt({
@@ -194,6 +204,8 @@ export class SubmitLessonAnswerUseCase {
       overallScore = serverResult.overallScore;
       xpAwarded = serverResult.xpAwarded;
       totalXp = serverResult.totalXp;
+      totalAttempts = serverResult.totalAttempts;
+      alreadyProcessed = serverResult.alreadyProcessed;
     } else {
       isCorrect = matchesAcceptedAnswer(trimmed, question.acceptedAnswers ?? [], question.evaluationMode);
       explanation = isCorrect
@@ -210,6 +222,8 @@ export class SubmitLessonAnswerUseCase {
       overallScore,
       xpAwarded,
       totalXp,
+      totalAttempts,
+      alreadyProcessed,
     };
   }
 
@@ -232,6 +246,8 @@ export class SubmitLessonAnswerUseCase {
     let overallScore: number | undefined;
     let xpAwarded: number | undefined;
     let totalXp: number | undefined;
+    let totalAttempts: number | undefined;
+    let alreadyProcessed: boolean | undefined;
 
     if (this.learnerRepo && typeof this.learnerRepo.submitAnswerAttempt === 'function') {
       const serverResult = await this.learnerRepo.submitAnswerAttempt({
@@ -252,6 +268,8 @@ export class SubmitLessonAnswerUseCase {
       overallScore = serverResult.overallScore;
       xpAwarded = serverResult.xpAwarded;
       totalXp = serverResult.totalXp;
+      totalAttempts = serverResult.totalAttempts;
+      alreadyProcessed = serverResult.alreadyProcessed;
     } else {
       if (qType === 'word_match') {
         isCorrect = evaluateWordMatch(payload.matchPairs ?? {}, question.matchPairs ?? []);
@@ -276,6 +294,8 @@ export class SubmitLessonAnswerUseCase {
       overallScore,
       xpAwarded,
       totalXp,
+      totalAttempts,
+      alreadyProcessed,
     };
   }
 
@@ -297,6 +317,8 @@ export class SubmitLessonAnswerUseCase {
     let overallScore: number | undefined;
     let xpAwarded: number | undefined;
     let totalXp: number | undefined;
+    let totalAttempts: number | undefined;
+    let alreadyProcessed: boolean | undefined;
 
     if (this.learnerRepo && typeof this.learnerRepo.submitAnswerAttempt === 'function') {
       const serverResult = await this.learnerRepo.submitAnswerAttempt({
@@ -317,6 +339,8 @@ export class SubmitLessonAnswerUseCase {
       overallScore = serverResult.overallScore;
       xpAwarded = serverResult.xpAwarded;
       totalXp = serverResult.totalXp;
+      totalAttempts = serverResult.totalAttempts;
+      alreadyProcessed = serverResult.alreadyProcessed;
     } else {
       isCorrect = trimmed.length > 0;
       explanation = isCorrect
@@ -333,6 +357,8 @@ export class SubmitLessonAnswerUseCase {
       overallScore,
       xpAwarded,
       totalXp,
+      totalAttempts,
+      alreadyProcessed,
     };
   }
 }

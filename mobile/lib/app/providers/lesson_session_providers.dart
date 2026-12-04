@@ -178,6 +178,9 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
     if (r.newSkillScore != null) 'newSkillScore': r.newSkillScore,
     'xpAwarded': r.xpAwarded,
     if (r.totalXp != null) 'totalXp': r.totalXp,
+    if (r.totalAttempts != null) 'totalAttempts': r.totalAttempts,
+    'alreadyProcessed': r.alreadyProcessed,
+    if (r.idempotencyKey != null) 'idempotencyKey': r.idempotencyKey,
   };
 
   static LessonAnswerResult? _lessonResultFromJson(Object? raw) {
@@ -209,6 +212,13 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
       totalXp: raw['totalXp'] is num
           ? (raw['totalXp'] as num).toInt()
           : null,
+      totalAttempts: raw['totalAttempts'] is num
+          ? (raw['totalAttempts'] as num).toInt()
+          : null,
+      alreadyProcessed: raw['alreadyProcessed'] == true,
+      idempotencyKey: raw['idempotencyKey'] is String
+          ? raw['idempotencyKey'] as String
+          : null,
     );
   }
 
@@ -227,6 +237,7 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
     if (a.newSkillScore != null) 'newSkillScore': a.newSkillScore,
     'xpAwarded': a.xpAwarded,
     if (a.totalXp != null) 'totalXp': a.totalXp,
+    if (a.totalAttempts != null) 'totalAttempts': a.totalAttempts,
     'alreadyProcessed': a.alreadyProcessed,
     if (a.idempotencyKey != null) 'idempotencyKey': a.idempotencyKey,
   };
@@ -275,6 +286,9 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
       xpAwarded:
           raw['xpAwarded'] is num ? (raw['xpAwarded'] as num).toInt() : 0,
       totalXp: raw['totalXp'] is num ? (raw['totalXp'] as num).toInt() : null,
+      totalAttempts: raw['totalAttempts'] is num
+          ? (raw['totalAttempts'] as num).toInt()
+          : null,
       alreadyProcessed: raw['alreadyProcessed'] == true,
       idempotencyKey: raw['idempotencyKey'] is String
           ? raw['idempotencyKey'] as String
@@ -1124,11 +1138,15 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
         questionId: question.id,
       );
       if (!_isCurrent(session, step, generation)) return;
+      String? submittedAttemptId;
       if (result == null &&
           existingPending != null &&
           existingPending['payloadSig'] == inputKey &&
           existingPending['status'] == 'graded') {
         result = _lessonResultFromJson(existingPending['cachedLessonResult']);
+        if (existingPending['attemptId'] is String) {
+          submittedAttemptId = (existingPending['attemptId'] as String).trim();
+        }
       }
       if (result == null) {
         final String attemptId;
@@ -1140,6 +1158,7 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
         } else {
           attemptId = generateAttemptUuidV4();
         }
+        submittedAttemptId = attemptId;
         final submittingData = <String, dynamic>{
           'managedBySession': true,
           'attemptId': attemptId,
@@ -1316,15 +1335,20 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
         if (isServerAuthoritative &&
             !lesson.isFormativePractice &&
             result.newSkillScore != null) {
-          ref
-              .read(learnerStateNotifierProvider.notifier)
-              .applyAnswerAttemptDelta(
-                courseId: lesson.courseId,
-                skillId: question.skillId,
-                newSkillScore: result.newSkillScore,
-                xpAwarded: result.xpAwarded,
-                totalXp: result.totalXp,
-              );
+          if (justSubmitted) {
+            ref
+                .read(learnerStateNotifierProvider.notifier)
+                .applyAnswerAttemptDelta(
+                  courseId: lesson.courseId,
+                  skillId: question.skillId,
+                  newSkillScore: result.newSkillScore,
+                  xpAwarded: result.xpAwarded,
+                  totalXp: result.totalXp,
+                  totalAttempts: result.totalAttempts,
+                  alreadyProcessed: result.alreadyProcessed,
+                  idempotencyKey: result.idempotencyKey ?? submittedAttemptId,
+                );
+          }
         } else {
           await ref
               .read(learnerStateNotifierProvider.notifier)

@@ -155,6 +155,9 @@ class SubmitReinforcementUseCase {
                   newSkillScore: answerAttempt.newSkillScore,
                   xpAwarded: answerAttempt.xpAwarded,
                   totalXp: answerAttempt.totalXp,
+                  totalAttempts: answerAttempt.totalAttempts,
+                  alreadyProcessed: answerAttempt.alreadyProcessed,
+                  idempotencyKey: answerAttempt.idempotencyKey ?? resolvedKey,
                 ) ??
                 profile)
           : await learnerRepository.getProfile();

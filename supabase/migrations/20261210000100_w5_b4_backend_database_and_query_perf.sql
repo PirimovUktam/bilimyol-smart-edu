@@ -71,6 +71,10 @@ CREATE INDEX IF NOT EXISTS idx_answer_attempts_user_course_skill_q_latest
   ON public.answer_attempts (user_id, course_id, skill_id, question_id, created_at DESC, id DESC)
   INCLUDE (lesson_id, is_correct);
 
+CREATE INDEX IF NOT EXISTS idx_answer_attempts_user_course_skill_q_first
+  ON public.answer_attempts (user_id, course_id, skill_id, question_id, created_at ASC, id ASC)
+  INCLUDE (lesson_id, is_correct);
+
 CREATE INDEX IF NOT EXISTS idx_answer_attempts_user_course_q_latest
   ON public.answer_attempts (user_id, course_id, question_id, created_at DESC, id DESC)
   INCLUDE (is_correct);
@@ -191,7 +195,7 @@ REVOKE ALL (sanitized_steps, sanitized_reinforcement_exercise, sanitized_alterna
   ON public.lessons FROM PUBLIC, anon, authenticated;
 
 REVOKE ALL (sanitized_steps, sanitized_questions)
-  ON public.generated_lessons FROM PUBLIC, anon;
+  ON public.generated_lessons FROM PUBLIC, anon, authenticated;
 
 CREATE OR REPLACE FUNCTION bilimyol_private.sync_lessons_sanitized_content()
 RETURNS trigger
@@ -219,7 +223,8 @@ REVOKE ALL ON FUNCTION bilimyol_private.sync_lessons_sanitized_content() FROM PU
 
 DROP TRIGGER IF EXISTS trg_lessons_sync_sanitized_content ON public.lessons;
 CREATE TRIGGER trg_lessons_sync_sanitized_content
-  BEFORE INSERT OR UPDATE OF steps, reinforcement_exercise, alternate_exercise
+  BEFORE INSERT OR UPDATE OF steps, reinforcement_exercise, alternate_exercise,
+    sanitized_steps, sanitized_reinforcement_exercise, sanitized_alternate_exercise
   ON public.lessons
   FOR EACH ROW
   EXECUTE FUNCTION bilimyol_private.sync_lessons_sanitized_content();
@@ -246,7 +251,7 @@ REVOKE ALL ON FUNCTION bilimyol_private.sync_generated_lessons_sanitized_content
 
 DROP TRIGGER IF EXISTS trg_generated_lessons_sync_sanitized_content ON public.generated_lessons;
 CREATE TRIGGER trg_generated_lessons_sync_sanitized_content
-  BEFORE INSERT OR UPDATE OF steps, questions
+  BEFORE INSERT OR UPDATE OF steps, questions, sanitized_steps, sanitized_questions
   ON public.generated_lessons
   FOR EACH ROW
   EXECUTE FUNCTION bilimyol_private.sync_generated_lessons_sanitized_content();
@@ -282,9 +287,138 @@ WHERE sanitized_steps IS NULL
    OR sanitized_questions IS NULL;
 
 -- ============================================================================
--- 3. Math Progression: Single-Retrieval review_due Fix & Fast Historical Mastery
+-- 3. Math Progression: Single-Retrieval review_due Fix & O(A) Historical Mastery
 --    (FIX-P1-47)
 -- ============================================================================
+
+CREATE OR REPLACE FUNCTION bilimyol_private.math_lesson_ever_mastered(
+  p_uid uuid,
+  p_lesson_id text,
+  p_min_items integer,
+  p_min_accuracy integer,
+  p_min_checkpoints integer
+)
+RETURNS boolean
+LANGUAGE plpgsql
+STABLE
+SET search_path TO ''
+AS $function$
+DECLARE
+  v_rec RECORD;
+  v_seen JSONB := '{}'::pg_catalog.jsonb;
+  v_cp_counts JSONB := '{}'::pg_catalog.jsonb;
+  v_prev TEXT;
+  v_prev_cp INT;
+  v_answered INT := 0;
+  v_correct INT := 0;
+  v_checkpoints INT := 0;
+BEGIN
+  IF p_uid IS NULL OR p_lesson_id IS NULL THEN
+    RETURN false;
+  END IF;
+
+  FOR v_rec IN
+    SELECT a.question_id, item.checkpoint, COALESCE(a.is_correct, false) AS is_correct
+    FROM bilimyol_private.math_pilot_items item
+    JOIN public.answer_attempts a
+      ON a.user_id = p_uid
+     AND a.course_id = 'course_math_01'
+     AND a.skill_id = item.skill_id
+     AND a.lesson_id = item.lesson_id
+     AND a.question_id = item.question_id
+    WHERE item.lesson_id = p_lesson_id
+    ORDER BY a.created_at ASC, a.id ASC
+  LOOP
+    v_prev := v_seen ->> v_rec.question_id;
+    IF v_prev IS NULL THEN
+      v_answered := v_answered + 1;
+      IF v_rec.is_correct THEN
+        v_correct := v_correct + 1;
+        v_prev_cp := COALESCE((v_cp_counts ->> v_rec.checkpoint)::INT, 0);
+        IF v_prev_cp = 0 THEN
+          v_checkpoints := v_checkpoints + 1;
+        END IF;
+        v_cp_counts := pg_catalog.jsonb_set(
+          v_cp_counts,
+          ARRAY[v_rec.checkpoint],
+          pg_catalog.to_jsonb(v_prev_cp + 1),
+          true
+        );
+      END IF;
+      v_seen := pg_catalog.jsonb_set(
+        v_seen,
+        ARRAY[v_rec.question_id],
+        pg_catalog.to_jsonb(v_rec.is_correct),
+        true
+      );
+    ELSIF (v_prev = 'true') IS DISTINCT FROM v_rec.is_correct THEN
+      IF v_rec.is_correct THEN
+        v_correct := v_correct + 1;
+        v_prev_cp := COALESCE((v_cp_counts ->> v_rec.checkpoint)::INT, 0);
+        IF v_prev_cp = 0 THEN
+          v_checkpoints := v_checkpoints + 1;
+        END IF;
+        v_cp_counts := pg_catalog.jsonb_set(
+          v_cp_counts,
+          ARRAY[v_rec.checkpoint],
+          pg_catalog.to_jsonb(v_prev_cp + 1),
+          true
+        );
+      ELSE
+        v_correct := v_correct - 1;
+        v_prev_cp := COALESCE((v_cp_counts ->> v_rec.checkpoint)::INT, 0) - 1;
+        IF v_prev_cp <= 0 THEN
+          v_checkpoints := v_checkpoints - 1;
+          v_prev_cp := 0;
+        END IF;
+        v_cp_counts := pg_catalog.jsonb_set(
+          v_cp_counts,
+          ARRAY[v_rec.checkpoint],
+          pg_catalog.to_jsonb(v_prev_cp),
+          true
+        );
+      END IF;
+      v_seen := pg_catalog.jsonb_set(
+        v_seen,
+        ARRAY[v_rec.question_id],
+        pg_catalog.to_jsonb(v_rec.is_correct),
+        true
+      );
+    END IF;
+
+    IF v_rec.is_correct
+       AND v_answered >= p_min_items
+       AND 100 * v_correct >= p_min_accuracy * v_answered
+       AND v_checkpoints >= p_min_checkpoints
+    THEN
+      RETURN true;
+    END IF;
+  END LOOP;
+
+  RETURN false;
+END;
+$function$;
+
+REVOKE ALL ON FUNCTION bilimyol_private.math_lesson_ever_mastered(uuid, text, integer, integer, integer)
+  FROM PUBLIC, anon, authenticated;
+
+CREATE OR REPLACE FUNCTION public.unlocked_math_lesson_ids_arr()
+RETURNS text[]
+LANGUAGE sql
+STABLE
+SECURITY DEFINER
+SET search_path TO ''
+SET lock_timeout TO '3s'
+SET statement_timeout TO '8s'
+AS $function$
+  SELECT COALESCE(pg_catalog.array_agg(u.target_lesson_id), '{}'::text[])
+  FROM public.unlocked_math_lesson_ids() AS u(target_lesson_id);
+$function$;
+
+REVOKE ALL ON FUNCTION public.unlocked_math_lesson_ids_arr()
+  FROM PUBLIC, anon;
+GRANT EXECUTE ON FUNCTION public.unlocked_math_lesson_ids_arr()
+  TO authenticated, service_role;
 
 CREATE OR REPLACE FUNCTION bilimyol_private.math_progression(p_uid uuid)
 RETURNS TABLE(
@@ -399,37 +533,12 @@ AS $function$
           AND 100 * e.correct >= pol.min_accuracy * e.answered
           AND e.checkpoints >= pol.min_checkpoints
         THEN true
-        ELSE EXISTS (
-          SELECT 1
-          FROM bilimyol_private.math_pilot_items mpi_ref
-          JOIN public.answer_attempts ref_a
-            ON ref_a.user_id = p_uid
-           AND ref_a.course_id = 'course_math_01'
-           AND ref_a.skill_id = mpi_ref.skill_id
-           AND ref_a.lesson_id = mpi_ref.lesson_id
-           AND ref_a.question_id = mpi_ref.question_id
-           AND ref_a.is_correct = true
-          WHERE mpi_ref.lesson_id = obj.target_lesson_id
-            AND (
-              SELECT
-                pg_catalog.count(snap.id)::INT >= pol.min_items
-                AND 100 * (pg_catalog.count(snap.id) FILTER (WHERE snap.is_correct)::INT) >= pol.min_accuracy * (pg_catalog.count(snap.id)::INT)
-                AND (pg_catalog.count(DISTINCT item.checkpoint) FILTER (WHERE snap.is_correct)::INT) >= pol.min_checkpoints
-              FROM bilimyol_private.math_pilot_items item
-              LEFT JOIN LATERAL (
-                SELECT a_in.id, a_in.is_correct
-                FROM public.answer_attempts a_in
-                WHERE a_in.user_id = p_uid
-                  AND a_in.course_id = 'course_math_01'
-                  AND a_in.skill_id = item.skill_id
-                  AND a_in.lesson_id = item.lesson_id
-                  AND a_in.question_id = item.question_id
-                  AND (a_in.created_at, a_in.id) <= (ref_a.created_at, ref_a.id)
-                ORDER BY a_in.created_at DESC, a_in.id DESC
-                LIMIT 1
-              ) snap ON true
-              WHERE item.lesson_id = obj.target_lesson_id
-            )
+        ELSE bilimyol_private.math_lesson_ever_mastered(
+          p_uid,
+          obj.target_lesson_id,
+          pol.min_items,
+          pol.min_accuracy,
+          pol.min_checkpoints
         )
       END AS ever_mastered
     FROM objectives obj
@@ -719,27 +828,43 @@ SELECT
   l.estimated_minutes,
   l.requires_mastery,
   CASE
-    WHEN l.course_id = 'course_math_01'::text AND NOT (l.id = ANY (mu.unlocked_ids)) THEN '[]'::pg_catalog.jsonb
+    WHEN l.course_id = 'course_math_01'::text THEN
+      CASE
+        WHEN l.id = ANY (mu.unlocked_ids) THEN COALESCE(l.sanitized_steps, '[]'::pg_catalog.jsonb)
+        ELSE '[]'::pg_catalog.jsonb
+      END
     ELSE COALESCE(l.sanitized_steps, '[]'::pg_catalog.jsonb)
   END AS steps,
   CASE
-    WHEN NOT (l.course_id = 'course_math_01'::text AND NOT (l.id = ANY (mu.unlocked_ids))) THEN l.sanitized_reinforcement_exercise
-    ELSE NULL::pg_catalog.jsonb
+    WHEN l.course_id = 'course_math_01'::text THEN
+      CASE
+        WHEN l.id = ANY (mu.unlocked_ids) THEN l.sanitized_reinforcement_exercise
+        ELSE NULL::pg_catalog.jsonb
+      END
+    ELSE l.sanitized_reinforcement_exercise
   END AS reinforcement_exercise,
   CASE
-    WHEN NOT (l.course_id = 'course_math_01'::text AND NOT (l.id = ANY (mu.unlocked_ids))) THEN l.sanitized_alternate_exercise
-    ELSE NULL::pg_catalog.jsonb
+    WHEN l.course_id = 'course_math_01'::text THEN
+      CASE
+        WHEN l.id = ANY (mu.unlocked_ids) THEN l.sanitized_alternate_exercise
+        ELSE NULL::pg_catalog.jsonb
+      END
+    ELSE l.sanitized_alternate_exercise
   END AS alternate_exercise,
   l.is_published,
   l.is_archived,
   l.created_at,
   l.updated_at,
-  (l.course_id = 'course_math_01'::text AND NOT (l.id = ANY (mu.unlocked_ids))) AS is_locked
+  CASE
+    WHEN l.course_id = 'course_math_01'::text THEN NOT (l.id = ANY (mu.unlocked_ids))
+    ELSE false
+  END AS is_locked
 FROM public.lessons l
-LEFT JOIN (
-  SELECT COALESCE(pg_catalog.array_agg(u.target_lesson_id), '{}'::text[]) AS unlocked_ids
-  FROM public.unlocked_math_lesson_ids() AS u(target_lesson_id)
-) mu ON l.course_id = 'course_math_01'::text
+LEFT JOIN LATERAL (
+  SELECT (SELECT public.unlocked_math_lesson_ids_arr()) AS unlocked_ids
+  WHERE l.course_id = 'course_math_01'::text
+  LIMIT 1
+) mu ON true
 WHERE l.is_published
   AND NOT l.is_archived
   AND EXISTS (

@@ -89,8 +89,9 @@ export class SubmitReinforcementUseCase {
       if (this.learnerRepo.supportsServerReinforcementPersistence) {
         if (typeof answerResult.newSkillScore === 'number') {
           const clamped = SkillScoringEngine.clampScore(answerResult.newSkillScore);
+          const repoCached = this.learnerRepo.getCachedProfile?.();
           const patched =
-            this.learnerRepo.applyAnswerAttemptDelta?.(courseId, skillId, answerResult) ?? {
+            (repoCached && repoCached.id === profile.id ? repoCached : null) ?? {
               ...profile,
               scoresByCourse: {
                 ...profile.scoresByCourse,

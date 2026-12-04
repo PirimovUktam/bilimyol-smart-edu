@@ -349,6 +349,18 @@ void main() {
             ?.score,
         equals(68),
       );
+      // Must increment attemptCount once (2 -> 3), never double-counting (+2) across repo + notifier
+      expect(
+        updatedProfile?.scoresByCourse['course_eng_01']?['skill_eng_vocab']
+            ?.attemptCount,
+        equals(3),
+      );
+      expect(
+        learnerRepo.cachedProfile
+            ?.scoresByCourse['course_eng_01']?['skill_eng_vocab']
+            ?.attemptCount,
+        equals(3),
+      );
     },
   );
 

@@ -118,7 +118,14 @@ export interface ILearnerRepository {
   applyAnswerAttemptDelta?(
     courseId: string,
     skillId: string,
-    delta: { newSkillScore?: number; xpAwarded?: number; totalXp?: number },
+    delta: {
+      newSkillScore?: number;
+      xpAwarded?: number;
+      totalXp?: number;
+      totalAttempts?: number;
+      alreadyProcessed?: boolean;
+      idempotencyKey?: string;
+    },
   ): LearnerProfile | null;
   getProfile(): Promise<LearnerProfile>;
   getCurrentProfile(): Promise<LearnerProfile>;

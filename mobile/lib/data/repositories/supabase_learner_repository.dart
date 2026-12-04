@@ -60,6 +60,7 @@ class SupabaseLearnerRepository extends ILearnerRepository
   Future<void> _srsWriteChain = Future<void>.value();
   Future<LearnerProfile>? _inFlightProfile;
   LearnerProfile? _cachedProfile;
+  String? _lastDeltaIdempotencyKey;
 
   SupabaseLearnerRepository({
     LocalStorageService? storage,
@@ -94,9 +95,16 @@ class SupabaseLearnerRepository extends ILearnerRepository
     int? newSkillScore,
     int xpAwarded = 0,
     int? totalXp,
+    int? totalAttempts,
+    bool alreadyProcessed = false,
+    String? idempotencyKey,
   }) {
     final prev = _cachedProfile;
     if (prev == null || SupabaseConfig.isDemoModeActive) return null;
+    final cleanKey = idempotencyKey?.trim() ?? '';
+    if (cleanKey.isNotEmpty && cleanKey == _lastDeltaIdempotencyKey) {
+      return _cachedProfile;
+    }
     var nextScoresByCourse = prev.scoresByCourse;
     if (newSkillScore != null) {
       final clamped = newSkillScore.clamp(0, 100);
@@ -104,7 +112,11 @@ class SupabaseLearnerRepository extends ILearnerRepository
         prev.scoresByCourse[courseId] ?? const {},
       );
       final prevSkill = prevCourseScores[skillId];
-      final nextAttempts = (prevSkill?.attemptCount ?? 0) + 1;
+      final nextAttempts = (totalAttempts != null && totalAttempts > 0)
+          ? totalAttempts
+          : alreadyProcessed
+              ? ((prevSkill?.attemptCount ?? 1) < 1 ? 1 : (prevSkill?.attemptCount ?? 1))
+              : (prevSkill?.attemptCount ?? 0) + 1;
       prevCourseScores[skillId] = SkillScore(
         skillId: skillId,
         courseId: courseId,
@@ -123,11 +135,14 @@ class SupabaseLearnerRepository extends ILearnerRepository
         courseId: prevCourseScores,
       };
     }
-    final nextXp = totalXp ?? (prev.xp + xpAwarded);
+    final nextXp = totalXp ?? (alreadyProcessed ? prev.xp : (prev.xp + xpAwarded));
     _cachedProfile = prev.copyWith(
       xp: nextXp,
       scoresByCourse: nextScoresByCourse,
     );
+    if (cleanKey.isNotEmpty) {
+      _lastDeltaIdempotencyKey = cleanKey;
+    }
     return _cachedProfile;
   }
 
@@ -167,6 +182,10 @@ class SupabaseLearnerRepository extends ILearnerRepository
     final result = rawResult is Map
         ? Map<String, dynamic>.from(rawResult)
         : null;
+    if (result != null) {
+      _cachedProfile = null;
+      _lastDeltaIdempotencyKey = null;
+    }
     Map<String, SkillScore>? parsedResultSkills;
     if (result != null && result['skill_scores'] is Map) {
       parsedResultSkills = _parseSkillScoreMap(
@@ -263,6 +282,7 @@ class SupabaseLearnerRepository extends ILearnerRepository
       }
       if (_cachedProfile != null && _cachedProfile!.id != user.id) {
         _cachedProfile = null;
+        _lastDeltaIdempotencyKey = null;
       }
 
       // Fetch user profile from public.profiles table
@@ -602,6 +622,7 @@ class SupabaseLearnerRepository extends ILearnerRepository
         createdAt: DateTime.now().millisecondsSinceEpoch,
       );
       _cachedProfile = builtProfile;
+      _lastDeltaIdempotencyKey = null;
       return builtProfile;
     } catch (_) {
       // An authenticated user's failed remote read must not be replaced by a
@@ -913,6 +934,8 @@ class SupabaseLearnerRepository extends ILearnerRepository
         'recalculate_skill_scores',
         params: {'p_course_id': courseId},
       );
+      _cachedProfile = null;
+      _lastDeltaIdempotencyKey = null;
     } catch (_) {
       rethrow;
     }
@@ -968,6 +991,8 @@ class SupabaseLearnerRepository extends ILearnerRepository
       if (result is! Map || result['completed'] != true) {
         throw StateError('Dars yakuni serverda tasdiqlanmadi.');
       }
+      _cachedProfile = null;
+      _lastDeltaIdempotencyKey = null;
     } catch (_) {
       rethrow;
     }
@@ -1038,6 +1063,8 @@ class SupabaseLearnerRepository extends ILearnerRepository
       return value.toInt();
     }
 
+    _cachedProfile = null;
+    _lastDeltaIdempotencyKey = null;
     return ReinforcementCompletionResult(
       oldScore: readInteger('old_score', max: 100),
       newScore: readInteger('new_score', max: 100),
@@ -1292,12 +1319,17 @@ class SupabaseLearnerRepository extends ILearnerRepository
     final parsedNewSkillScore = (data['new_skill_score'] as num?)?.toInt();
     final parsedXpAwarded = (data['xp_awarded'] as num?)?.toInt() ?? 0;
     final parsedTotalXp = (data['total_xp'] as num?)?.toInt();
+    final parsedTotalAttempts = (data['total_attempts'] as num?)?.toInt();
+    final parsedAlreadyProcessed = data['already_processed'] == true;
     applyAnswerAttemptDelta(
       courseId: courseId,
       skillId: skillId,
       newSkillScore: parsedNewSkillScore,
       xpAwarded: parsedXpAwarded,
       totalXp: parsedTotalXp,
+      totalAttempts: parsedTotalAttempts,
+      alreadyProcessed: parsedAlreadyProcessed,
+      idempotencyKey: requestKey,
     );
     return AnswerAttemptRecord(
       id: 'server_${DateTime.now().microsecondsSinceEpoch}',
@@ -1315,7 +1347,8 @@ class SupabaseLearnerRepository extends ILearnerRepository
       newSkillScore: parsedNewSkillScore,
       xpAwarded: parsedXpAwarded,
       totalXp: parsedTotalXp,
-      alreadyProcessed: data['already_processed'] == true,
+      totalAttempts: parsedTotalAttempts,
+      alreadyProcessed: parsedAlreadyProcessed,
       idempotencyKey: requestKey,
     );
   }
@@ -1579,6 +1612,7 @@ class SupabaseLearnerRepository extends ILearnerRepository
     _srsWriteChain = Future<void>.value();
     _inFlightProfile = null;
     _cachedProfile = null;
+    _lastDeltaIdempotencyKey = null;
     await _fallbackRepo.resetAll();
   }
 
