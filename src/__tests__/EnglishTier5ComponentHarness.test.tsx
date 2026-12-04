@@ -281,8 +281,9 @@ describe('Tier 5 Component Hook Harness Regressions', () => {
     // Initial mount loads lesson_eng_a1_exit; second render mimics React re-rendering with loaded lesson
     renderView();
     renderView();
+    await vi.waitFor(() => expect(useLessonStore.getState().currentLesson?.id).toBe('lesson_eng_a1_exit'));
+    renderView();
     const exitLesson = useLessonStore.getState().currentLesson!;
-    expect(exitLesson.id).toBe('lesson_eng_a1_exit');
 
     const firstQStep = exitLesson.steps.findIndex((s) => Boolean(s.interactiveQuestion));
     const secondQStep = exitLesson.steps.findIndex((s, i) => i > firstQStep && Boolean(s.interactiveQuestion));
