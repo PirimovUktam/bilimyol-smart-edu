@@ -23,7 +23,7 @@ import { SkillScoringEngine } from '@/domain/personalization/SkillScoringEngine'
 import type { PlacementSession } from '@/domain/entities/Assessment';
 import { learningDate } from '@/core/utils/learningDate';
 import { generateAttemptUuid } from '@/core/utils/attemptUuid';
-import { fetchAllPostgrestPages, fetchInChunks } from '@/core/utils/postgrestPagination';
+import { fetchAllPostgrestPages } from '@/core/utils/postgrestPagination';
 import { isPlainRecord } from '@/core/utils/typeGuards';
 import { SkillScore } from '../../domain/entities/SkillScore';
 import type { InMemoryLearnerRepository } from './InMemoryLearnerRepository';
@@ -195,6 +195,8 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
   }
 
   private fallbackRepo?: Promise<InMemoryLearnerRepository>;
+  private inFlightProfile?: Promise<LearnerProfile>;
+  private cachedProfile: LearnerProfile | null = null;
 
   private demoRepository() {
     this.fallbackRepo ??= import('./InMemoryDemoFacade').then((module) =>
@@ -216,10 +218,73 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
 
   private async requireAuthenticatedUser() {
     const client = await this.getClient();
+    if (typeof client.auth?.getSession === 'function') {
+      const { data: sessionData, error: sessionError } = await client.auth.getSession();
+      if (!sessionError && sessionData?.session?.user) {
+        const sessionUser = sessionData.session.user;
+        if (this.cachedProfile && this.cachedProfile.id !== sessionUser.id) {
+          this.cachedProfile = null;
+        }
+        return sessionUser;
+      }
+    }
     const { data, error } = await client.auth.getUser();
     if (error) throw error;
     if (!data.user) throw new Error('Autentifikatsiyadan o‘tilmagan.');
+    if (this.cachedProfile && this.cachedProfile.id !== data.user.id) {
+      this.cachedProfile = null;
+    }
     return data.user;
+  }
+
+  getCachedProfile(): LearnerProfile | null {
+    if (isDemoRuntimeActive() || !isSupabaseConfigured) return null;
+    return this.cachedProfile;
+  }
+
+  applyAnswerAttemptDelta(
+    courseId: string,
+    skillId: string,
+    delta: { newSkillScore?: number; xpAwarded?: number; totalXp?: number },
+  ): LearnerProfile | null {
+    if (!this.cachedProfile) return null;
+    const prev = this.cachedProfile;
+    const prevCourseScores = prev.scoresByCourse[courseId] ?? {};
+    const prevSkill = prevCourseScores[skillId];
+    const resolvedScore =
+      typeof delta.newSkillScore === 'number' && Number.isFinite(delta.newSkillScore)
+        ? SkillScoringEngine.clampScore(delta.newSkillScore)
+        : prevSkill?.score;
+    const nextAttemptCount = (prevSkill?.attemptCount ?? 0) + 1;
+    const nextScoresByCourse =
+      resolvedScore !== undefined
+        ? {
+            ...prev.scoresByCourse,
+            [courseId]: {
+              ...prevCourseScores,
+              [skillId]: {
+                skillId,
+                courseId,
+                score: resolvedScore,
+                lastUpdated: Date.now(),
+                masteryLevel: SkillScoringEngine.getMasteryLevel(resolvedScore),
+                isWeakestFocus: prevSkill?.isWeakestFocus ?? false,
+                attemptCount: nextAttemptCount,
+                confidence: SkillScoringEngine.computeConfidence(nextAttemptCount),
+              },
+            },
+          }
+        : prev.scoresByCourse;
+    const nextXp =
+      typeof delta.totalXp === 'number' && Number.isFinite(delta.totalXp)
+        ? delta.totalXp
+        : prev.xp + (typeof delta.xpAwarded === 'number' ? delta.xpAwarded : 0);
+    this.cachedProfile = {
+      ...prev,
+      xp: nextXp,
+      scoresByCourse: nextScoresByCourse,
+    };
+    return this.cachedProfile;
   }
 
   async getCurrentProfile(): Promise<LearnerProfile> {
@@ -230,7 +295,19 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
     if (isDemoRuntimeActive() || !isSupabaseConfigured) {
       return (await this.demoRepository()).getProfile();
     }
+    if (this.inFlightProfile) {
+      return this.inFlightProfile;
+    }
+    const loadPromise = this.fetchProfileFromServer().finally(() => {
+      if (this.inFlightProfile === loadPromise) {
+        this.inFlightProfile = undefined;
+      }
+    });
+    this.inFlightProfile = loadPromise;
+    return loadPromise;
+  }
 
+  private async fetchProfileFromServer(): Promise<LearnerProfile> {
     try {
       const user = await this.requireAuthenticatedUser();
       const client = await this.getClient();
@@ -274,7 +351,15 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
         userProfileData = provisioned;
       }
 
-      const [learner, gamification, scoreRows, progressRows, reinfRows] = await Promise.all([
+      const completedNodesRpcPromise: Promise<{ data: unknown; error: unknown }> =
+        typeof client.rpc === 'function'
+          ? Promise.resolve(client.rpc('get_completed_roadmap_node_ids')).then(
+              (res) => ({ data: res?.data ?? null, error: res?.error ?? null }),
+              (err) => ({ data: null, error: err }),
+            )
+          : Promise.resolve({ data: null, error: 'rpc_unavailable' });
+
+      const [learner, gamification, scoreRows, progressRows, reinfRows, completedNodesRpc] = await Promise.all([
         client.from('learner_profiles').select('*').eq('user_id', user.id).maybeSingle(),
         client.from('gamification_profiles').select('*').eq('user_id', user.id).maybeSingle(),
         fetchAllPostgrestPages<{
@@ -309,6 +394,7 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
             .eq('is_correct', true)
             .order('id', { ascending: true }) as never,
         ),
+        completedNodesRpcPromise,
       ]);
       for (const response of [learner, gamification]) {
         if (response.error) throw response.error;
@@ -319,24 +405,44 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
       const completedLessonIds = (progressRows || []).map((row) => row.lesson_id);
       let completedNodeIds = [...completedLessonIds];
       if (completedLessonIds.length > 0) {
-        const nodeRows = await fetchInChunks<string, { id: string; target_lesson_id: string | null }>(
-          completedLessonIds,
-          (chunk) =>
-            fetchAllPostgrestPages<{ id: string; target_lesson_id: string | null }>(() =>
-              client
-                .from('roadmap_nodes')
-                .select('id, target_lesson_id')
-                .in('target_lesson_id', chunk)
-                .eq('is_active', true)
-                .order('id', { ascending: true }) as never,
-            ),
-        );
-        completedNodeIds = [
-          ...new Set([
-            ...completedNodeIds,
-            ...(nodeRows || []).map((row) => row.id),
-          ]),
-        ];
+        const rpcNodeIds =
+          !completedNodesRpc.error && Array.isArray(completedNodesRpc.data)
+            ? (completedNodesRpc.data as unknown[])
+                .map((entry) =>
+                  typeof entry === 'string'
+                    ? entry
+                    : isPlainRecord(entry) && typeof entry.node_id === 'string'
+                      ? entry.node_id
+                      : isPlainRecord(entry) && typeof entry.id === 'string'
+                        ? entry.id
+                        : '',
+                )
+                .filter((id) => id.length > 0)
+            : [];
+        if (rpcNodeIds.length > 0) {
+          completedNodeIds = [...new Set([...completedNodeIds, ...rpcNodeIds])];
+        } else {
+          // Safe constant-URL fallback when RPC is unavailable in table-only test mocks
+          const completedLessonSet = new Set(completedLessonIds);
+          const allActiveNodes = await fetchAllPostgrestPages<{
+            id: string;
+            target_lesson_id: string | null;
+          }>(() =>
+            client
+              .from('roadmap_nodes')
+              .select('id, target_lesson_id')
+              .eq('is_active', true)
+              .order('id', { ascending: true }) as never,
+          );
+          completedNodeIds = [
+            ...new Set([
+              ...completedNodeIds,
+              ...(allActiveNodes || [])
+                .filter((row) => Boolean(row.target_lesson_id && completedLessonSet.has(row.target_lesson_id)))
+                .map((row) => row.id),
+            ]),
+          ];
+        }
       }
 
       const scoresByCourse: Record<string, Record<string, SkillScore>> = {};
@@ -490,8 +596,19 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
 
       const normalizedGoal = normalizeGoal(learnerData?.goal);
       const normalizedDailyMinutes = normalizeDailyMinutes(learnerData?.daily_minutes);
+      const rawLastActiveDate =
+        typeof gamifyData?.last_activity_date === 'string'
+          ? gamifyData.last_activity_date.slice(0, 10)
+          : '';
+      const rawStreakDays = gamifyData?.streak_days ?? 0;
+      const effectiveStreakDays =
+        rawLastActiveDate &&
+        /^\d{4}-\d{2}-\d{2}$/.test(rawLastActiveDate) &&
+        rawLastActiveDate < learningDate(1)
+          ? 0
+          : rawStreakDays;
 
-      return {
+      const builtProfile: LearnerProfile = {
         id: user.id,
         name: firstName,
         firstName,
@@ -505,7 +622,7 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
         courseLevels: normalizedCourseLevels,
         ...(Object.keys(courseLearningPlans).length > 0 ? { courseLearningPlans } : {}),
         xp: gamifyData?.xp || 0,
-        streakDays: gamifyData?.streak_days ?? 0,
+        streakDays: effectiveStreakDays,
         lastActiveDate: gamifyData?.last_activity_date ?? '',
         scoresByCourse,
         placementScoreByCourse: mergedPlacementScore,
@@ -517,6 +634,8 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
         flashcardSrsByCourse: mergedSrs,
         createdAt: new Date(learnerData?.created_at || Date.now()).getTime(),
       };
+      this.cachedProfile = builtProfile;
+      return builtProfile;
     } catch (err) {
       console.warn('Error fetching Supabase learner profile:', err);
       throw err;
@@ -604,11 +723,13 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
       }
 
       if (options?.skipPreRead && options?.baseProfile) {
-        return {
+        const mergedProfile: LearnerProfile = {
           ...options.baseProfile,
           ...updates,
           updatedAt: Date.now(),
         };
+        this.cachedProfile = mergedProfile;
+        return mergedProfile;
       }
 
       // Report persisted values, never a locally merged success payload.
@@ -920,7 +1041,8 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
         alreadyProcessed: Boolean(data.already_processed),
       };
 
-       return result;
+      this.applyAnswerAttemptDelta(request.courseId, request.skillId, result);
+      return result;
     } catch (err) {
       console.warn('Exception during submitAnswerAttempt RPC:', err);
       throw err;
@@ -1120,9 +1242,11 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
       if (isDemoRuntimeActive() || !isSupabaseConfigured) {
         return (await this.demoRepository()).recordFlashcardSrs(courseId, cardId, rating, intervalsDays);
       }
-      const profile = await this.getProfile();
+      const profile = this.cachedProfile ?? (await this.getProfile());
       const client = await this.getClient();
-      const byCourse = { ...(profile.flashcardSrsByCourse ?? {}) };
+      const localSrs = readLocalFlashcardSrs(profile.id);
+      const mergedBase = mergeFlashcardSrsByCourse(localSrs, profile.flashcardSrsByCourse ?? {});
+      const byCourse = { ...mergedBase };
       const courseDeck = { ...(byCourse[courseId] ?? {}) };
       courseDeck[cardId] = computeNextFlashcardSrs(courseDeck[cardId], cardId, rating, new Date(), intervalsDays);
       byCourse[courseId] = courseDeck;
@@ -1139,7 +1263,11 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
       } catch (err) {
         console.warn('Exception persisting flashcard SRS to Supabase:', err);
       }
-      return { ...profile, flashcardSrsByCourse: byCourse };
+      const updatedProfile: LearnerProfile = { ...profile, flashcardSrsByCourse: byCourse };
+      if (this.cachedProfile?.id === profile.id) {
+        this.cachedProfile = updatedProfile;
+      }
+      return updatedProfile;
     };
 
     const next = this.srsQueue.then(run, run);
@@ -1149,6 +1277,8 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
 
   clearSessionState(): void {
     this.fallbackRepo = undefined;
+    this.inFlightProfile = undefined;
+    this.cachedProfile = null;
     this.demoReminders = true;
     this.srsQueue = Promise.resolve();
     try {

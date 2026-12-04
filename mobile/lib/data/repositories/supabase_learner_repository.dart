@@ -15,7 +15,8 @@ import '../../core/utils/attempt_uuid.dart';
 import 'in_memory_learner_repository.dart';
 import 'supabase_course_repository.dart';
 
-class SupabaseLearnerRepository extends ILearnerRepository {
+class SupabaseLearnerRepository extends ILearnerRepository
+    with LearnerProfileCacheCapable {
   static final RegExp _httpsAvatarRegex = RegExp(
     r'^https://[^\s<>"]+$',
     caseSensitive: false,
@@ -36,6 +37,14 @@ class SupabaseLearnerRepository extends ILearnerRepository {
       .split('T')
       .first;
 
+  static String _tashkentYesterday() => DateTime.now()
+      .toUtc()
+      .add(const Duration(hours: 5))
+      .subtract(const Duration(days: 1))
+      .toIso8601String()
+      .split('T')
+      .first;
+
   static String? _sanitizeAvatarUrl(Object? raw) {
     if (raw is! String) return null;
     final trimmed = raw.trim();
@@ -49,6 +58,8 @@ class SupabaseLearnerRepository extends ILearnerRepository {
   final InMemoryLearnerRepository _fallbackRepo;
   final SupabaseClient? _clientOverride;
   Future<void> _srsWriteChain = Future<void>.value();
+  Future<LearnerProfile>? _inFlightProfile;
+  LearnerProfile? _cachedProfile;
 
   SupabaseLearnerRepository({
     LocalStorageService? storage,
@@ -71,6 +82,54 @@ class SupabaseLearnerRepository extends ILearnerRepository {
 
   @override
   bool get supportsPlacementSessions => !SupabaseConfig.isDemoModeActive;
+
+  @override
+  LearnerProfile? get cachedProfile =>
+      SupabaseConfig.isDemoModeActive ? null : _cachedProfile;
+
+  @override
+  LearnerProfile? applyAnswerAttemptDelta({
+    required String courseId,
+    required String skillId,
+    int? newSkillScore,
+    int xpAwarded = 0,
+    int? totalXp,
+  }) {
+    final prev = _cachedProfile;
+    if (prev == null || SupabaseConfig.isDemoModeActive) return null;
+    var nextScoresByCourse = prev.scoresByCourse;
+    if (newSkillScore != null) {
+      final clamped = newSkillScore.clamp(0, 100);
+      final prevCourseScores = Map<String, SkillScore>.from(
+        prev.scoresByCourse[courseId] ?? const {},
+      );
+      final prevSkill = prevCourseScores[skillId];
+      final nextAttempts = (prevSkill?.attemptCount ?? 0) + 1;
+      prevCourseScores[skillId] = SkillScore(
+        skillId: skillId,
+        courseId: courseId,
+        score: clamped,
+        lastUpdated: DateTime.now().millisecondsSinceEpoch,
+        masteryLevel: SkillScoringEngine.getMasteryLevel(
+          clamped,
+          attemptCount: nextAttempts,
+        ),
+        isWeakestFocus: prevSkill?.isWeakestFocus ?? false,
+        attemptCount: nextAttempts,
+        confidence: SkillScoringEngine.computeConfidence(nextAttempts),
+      );
+      nextScoresByCourse = {
+        ...prev.scoresByCourse,
+        courseId: prevCourseScores,
+      };
+    }
+    final nextXp = totalXp ?? (prev.xp + xpAwarded);
+    _cachedProfile = prev.copyWith(
+      xp: nextXp,
+      scoresByCourse: nextScoresByCourse,
+    );
+    return _cachedProfile;
+  }
 
   @override
   Future<PlacementSession> advancePlacement(
@@ -180,11 +239,30 @@ class SupabaseLearnerRepository extends ILearnerRepository {
     if (SupabaseConfig.isDemoModeActive) {
       return _fallbackRepo.getProfile();
     }
+    final activeLoad = _inFlightProfile;
+    if (activeLoad != null) {
+      return activeLoad;
+    }
+    final loadFuture = _fetchProfileFromServer();
+    _inFlightProfile = loadFuture;
+    try {
+      return await loadFuture;
+    } finally {
+      if (identical(_inFlightProfile, loadFuture)) {
+        _inFlightProfile = null;
+      }
+    }
+  }
+
+  Future<LearnerProfile> _fetchProfileFromServer() async {
     try {
       final client = await _requireClientAsync();
       final user = client.auth.currentUser;
       if (user == null) {
         throw Exception('Autentifikatsiyadan o‘tilmagan.');
+      }
+      if (_cachedProfile != null && _cachedProfile!.id != user.id) {
+        _cachedProfile = null;
       }
 
       // Fetch user profile from public.profiles table
@@ -283,6 +361,9 @@ class SupabaseLearnerRepository extends ILearnerRepository {
             .order('id')
             .range(from, to),
       );
+      final completedNodesRpcFuture = client
+          .rpc<Object?>('get_completed_roadmap_node_ids')
+          .then<Object?>((val) => val, onError: (Object _) => null);
 
       final parallelResults = await Future.wait<Object?>([
         learnerFuture,
@@ -290,6 +371,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
         scoresFuture,
         progressFuture,
         reinfFuture,
+        completedNodesRpcFuture,
       ]);
 
       final learnerData = parallelResults[0] is Map
@@ -301,6 +383,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
       final scoreRows = parallelResults[2] as List<Map<String, dynamic>>;
       final progressRows = parallelResults[3] as List<Map<String, dynamic>>;
       final reinfRows = parallelResults[4] as List<Map<String, dynamic>>;
+      final completedNodesRpc = parallelResults[5];
 
       final Map<String, Map<String, SkillScore>> scoresByCourse = {};
       for (final row in scoreRows) {
@@ -336,28 +419,52 @@ class SupabaseLearnerRepository extends ILearnerRepository {
 
       var completedNodeIds = List<String>.from(completedLessonIds);
       if (completedLessonIds.isNotEmpty) {
-        final nodeRows = await fetchPostgrestInChunks<String>(
-          completedLessonIds,
-          (chunk) => fetchAllPostgrestPages(
+        final rpcNodeIds = completedNodesRpc is List
+            ? completedNodesRpc
+                  .map((entry) {
+                    if (entry is String) return entry.trim();
+                    if (entry is Map) {
+                      return _safeString(entry['node_id'] ?? entry['id']).trim();
+                    }
+                    return '';
+                  })
+                  .where((id) => id.isNotEmpty)
+                  .toList()
+            : const <String>[];
+        if (rpcNodeIds.isNotEmpty) {
+          completedNodeIds = [
+            ...<String>{
+              ...completedNodeIds,
+              ...rpcNodeIds,
+            },
+          ];
+        } else {
+          final completedLessonSet = completedLessonIds.toSet();
+          final allNodeRows = await fetchAllPostgrestPages(
             (from, to) => client
                 .from('roadmap_nodes')
                 .select('id, target_lesson_id')
-                .inFilter('target_lesson_id', chunk)
                 .eq('is_active', true)
                 .eq('is_archived', false)
                 .order('id')
                 .range(from, to),
-          ),
-        );
-        completedNodeIds = [
-          ...<String>{
-            ...completedNodeIds,
-            ...nodeRows
-                .where((row) => row['is_archived'] != true)
-                .map((row) => _safeString(row['id']))
-                .where((id) => id.isNotEmpty),
-          },
-        ];
+          );
+          completedNodeIds = [
+            ...<String>{
+              ...completedNodeIds,
+              ...allNodeRows
+                  .where(
+                    (row) =>
+                        row['is_archived'] != true &&
+                        completedLessonSet.contains(
+                          _safeString(row['target_lesson_id']),
+                        ),
+                  )
+                  .map((row) => _safeString(row['id']))
+                  .where((id) => id.isNotEmpty),
+            },
+          ];
+        }
       }
 
       final completedReinfIds = reinfRows
@@ -448,7 +555,21 @@ class SupabaseLearnerRepository extends ILearnerRepository {
           }
         }
       }
-      return LearnerProfile(
+      final rawLastActivityDate = _nullableString(
+        gamifyData?['last_activity_date'],
+      );
+      final rawStreakDays = _safeInt(gamifyData?['streak_days']);
+      final effectiveStreakDays =
+          (rawLastActivityDate != null &&
+              rawLastActivityDate.length >= 10 &&
+              rawLastActivityDate
+                      .substring(0, 10)
+                      .compareTo(_tashkentYesterday()) <
+                  0)
+          ? 0
+          : rawStreakDays;
+
+      final builtProfile = LearnerProfile(
         id: user.id,
         name: resolvedName,
         firstName: firstName,
@@ -468,10 +589,8 @@ class SupabaseLearnerRepository extends ILearnerRepository {
         },
         courseLearningPlans: courseLearningPlans,
         xp: _safeInt(gamifyData?['xp']),
-        streakDays: _safeInt(gamifyData?['streak_days']),
-        lastActiveDate:
-            _nullableString(gamifyData?['last_activity_date']) ??
-            _tashkentToday(),
+        streakDays: effectiveStreakDays,
+        lastActiveDate: rawLastActivityDate ?? _tashkentToday(),
         scoresByCourse: scoresByCourse,
         placementScoreByCourse: placementScoreByCourse,
         placementCefrByCourse: placementCefrByCourse,
@@ -482,6 +601,8 @@ class SupabaseLearnerRepository extends ILearnerRepository {
         completedReinforcementIds: completedReinfIds,
         createdAt: DateTime.now().millisecondsSinceEpoch,
       );
+      _cachedProfile = builtProfile;
+      return builtProfile;
     } catch (_) {
       // An authenticated user's failed remote read must not be replaced by a
       // previous/demo profile. Let the caller render a retry state instead.
@@ -649,23 +770,20 @@ class SupabaseLearnerRepository extends ILearnerRepository {
             throw StateError('Faol sessiya o‘zgargan. Qayta kiring.');
           }
 
-          final remoteLearnerRow = await client
-              .from('learner_profiles')
-              .select('flashcard_srs_by_course')
-              .eq('user_id', expectedUserId)
-              .maybeSingle();
-          if (client.auth.currentUser?.id != expectedUserId) {
+          final baseProfile = (_cachedProfile != null &&
+                  _cachedProfile!.id == expectedUserId)
+              ? _cachedProfile!
+              : await getProfile();
+          if (client.auth.currentUser?.id != expectedUserId ||
+              baseProfile.id != expectedUserId) {
             throw StateError('Faol sessiya o‘zgargan. Qayta kiring.');
           }
-          final remoteByCourse = _parseFlashcardSrsMap(
-            remoteLearnerRow?['flashcard_srs_by_course'],
-          );
           final localByCourse = await _readUserFlashcardSrs(expectedUserId);
           if (client.auth.currentUser?.id != expectedUserId) {
             throw StateError('Faol sessiya o‘zgargan. Qayta kiring.');
           }
           final currentByCourse = FlashcardSrsEngine.mergeByCourse(
-            remoteByCourse,
+            baseProfile.flashcardSrsByCourse,
             localByCourse,
           );
 
@@ -694,17 +812,14 @@ class SupabaseLearnerRepository extends ILearnerRepository {
             'updated_at': nowIso,
           });
           await _writeUserFlashcardSrs(expectedUserId, nextByCourse);
-          final remoteProfile = await getProfile();
-          if (client.auth.currentUser?.id != expectedUserId ||
-              remoteProfile.id != expectedUserId) {
+          if (client.auth.currentUser?.id != expectedUserId) {
             throw StateError('Faol sessiya o‘zgargan. Qayta kiring.');
           }
-          return remoteProfile.copyWith(
-            flashcardSrsByCourse: FlashcardSrsEngine.mergeByCourse(
-              remoteProfile.flashcardSrsByCourse,
-              nextByCourse,
-            ),
+          final updatedProfile = baseProfile.copyWith(
+            flashcardSrsByCourse: nextByCourse,
           );
+          _cachedProfile = updatedProfile;
+          return updatedProfile;
         });
     _srsWriteChain = next.then<void>((_) {}, onError: (Object _) {});
     return next;
@@ -1174,6 +1289,16 @@ class SupabaseLearnerRepository extends ILearnerRepository {
         // The graded answer is saved even when the additional feedback read fails.
       }
     }
+    final parsedNewSkillScore = (data['new_skill_score'] as num?)?.toInt();
+    final parsedXpAwarded = (data['xp_awarded'] as num?)?.toInt() ?? 0;
+    final parsedTotalXp = (data['total_xp'] as num?)?.toInt();
+    applyAnswerAttemptDelta(
+      courseId: courseId,
+      skillId: skillId,
+      newSkillScore: parsedNewSkillScore,
+      xpAwarded: parsedXpAwarded,
+      totalXp: parsedTotalXp,
+    );
     return AnswerAttemptRecord(
       id: 'server_${DateTime.now().microsecondsSinceEpoch}',
       courseId: courseId,
@@ -1187,8 +1312,9 @@ class SupabaseLearnerRepository extends ILearnerRepository {
       // The scoring RPC intentionally never returns the answer key.
       correctOption: correctOption,
       explanation: feedbackExplanation ?? _nullableString(data['explanation']),
-      newSkillScore: (data['new_skill_score'] as num?)?.toInt(),
-      xpAwarded: (data['xp_awarded'] as num?)?.toInt() ?? 0,
+      newSkillScore: parsedNewSkillScore,
+      xpAwarded: parsedXpAwarded,
+      totalXp: parsedTotalXp,
       alreadyProcessed: data['already_processed'] == true,
       idempotencyKey: requestKey,
     );
@@ -1451,6 +1577,8 @@ class SupabaseLearnerRepository extends ILearnerRepository {
   @override
   Future<void> clearLocalState() async {
     _srsWriteChain = Future<void>.value();
+    _inFlightProfile = null;
+    _cachedProfile = null;
     await _fallbackRepo.resetAll();
   }
 

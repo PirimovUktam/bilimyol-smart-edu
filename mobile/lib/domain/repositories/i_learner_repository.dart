@@ -35,6 +35,7 @@ class AnswerAttemptRecord {
   final String? explanation;
   final int? newSkillScore;
   final int xpAwarded;
+  final int? totalXp;
   final bool alreadyProcessed;
   final String? idempotencyKey;
 
@@ -52,6 +53,7 @@ class AnswerAttemptRecord {
     this.explanation,
     this.newSkillScore,
     this.xpAwarded = 0,
+    this.totalXp,
     this.alreadyProcessed = false,
     this.idempotencyKey,
   });
@@ -125,6 +127,18 @@ class DailyActivitySummary {
     this.correctAnswers = 0,
     this.accuracyPercent = 0,
   });
+}
+
+mixin LearnerProfileCacheCapable {
+  LearnerProfile? get cachedProfile => null;
+
+  LearnerProfile? applyAnswerAttemptDelta({
+    required String courseId,
+    required String skillId,
+    int? newSkillScore,
+    int xpAwarded = 0,
+    int? totalXp,
+  }) => null;
 }
 
 abstract class ILearnerRepository {

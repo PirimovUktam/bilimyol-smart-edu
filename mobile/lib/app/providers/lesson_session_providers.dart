@@ -175,6 +175,9 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
     'correctOption': r.correctOption,
     'explanation': r.explanation,
     if (r.optionFeedback != null) 'optionFeedback': r.optionFeedback,
+    if (r.newSkillScore != null) 'newSkillScore': r.newSkillScore,
+    'xpAwarded': r.xpAwarded,
+    if (r.totalXp != null) 'totalXp': r.totalXp,
   };
 
   static LessonAnswerResult? _lessonResultFromJson(Object? raw) {
@@ -197,6 +200,15 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
       optionFeedback: raw['optionFeedback'] is String
           ? raw['optionFeedback'] as String
           : null,
+      newSkillScore: raw['newSkillScore'] is num
+          ? (raw['newSkillScore'] as num).toInt()
+          : null,
+      xpAwarded: raw['xpAwarded'] is num
+          ? (raw['xpAwarded'] as num).toInt()
+          : 0,
+      totalXp: raw['totalXp'] is num
+          ? (raw['totalXp'] as num).toInt()
+          : null,
     );
   }
 
@@ -214,6 +226,7 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
     if (a.explanation != null) 'explanation': a.explanation,
     if (a.newSkillScore != null) 'newSkillScore': a.newSkillScore,
     'xpAwarded': a.xpAwarded,
+    if (a.totalXp != null) 'totalXp': a.totalXp,
     'alreadyProcessed': a.alreadyProcessed,
     if (a.idempotencyKey != null) 'idempotencyKey': a.idempotencyKey,
   };
@@ -261,6 +274,7 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
           : null,
       xpAwarded:
           raw['xpAwarded'] is num ? (raw['xpAwarded'] as num).toInt() : 0,
+      totalXp: raw['totalXp'] is num ? (raw['totalXp'] as num).toInt() : null,
       alreadyProcessed: raw['alreadyProcessed'] == true,
       idempotencyKey: raw['idempotencyKey'] is String
           ? raw['idempotencyKey'] as String
@@ -424,14 +438,17 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
         );
       }
       if (!mounted || generation != _lessonGeneration) return;
-      final roadmap = ref.read(roadmapStateNotifierProvider).valueOrNull;
       final needsReview =
           lesson.requiresMastery &&
-          (roadmap?.nodes.any(
-                (node) =>
-                    node.targetLessonId == lesson.id &&
-                    node.status == NodeStatus.reinforcement,
-              ) ??
+          (ref
+                  .read(roadmapStateNotifierProvider)
+                  .valueOrNull
+                  ?.nodes
+                  .any(
+                    (node) =>
+                        node.targetLessonId == lesson.id &&
+                        node.status == NodeStatus.reinforcement,
+                  ) ??
               false);
       final int rawRestoredStep;
       if (alreadyCompleted) {
@@ -1292,15 +1309,33 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
         updatedQuestionStreaks[question.id] =
             (updatedQuestionStreaks[question.id] ?? 0) + 1;
       }
+      final isServerAuthoritative = ref
+          .read(learnerRepositoryProvider)
+          .supportsServerPlacementPersistence;
       if (!completedOnFinalStep) {
-        await ref
-            .read(learnerStateNotifierProvider.notifier)
-            .loadProfile(
-              isCurrent: () => _isCurrent(session, step, generation),
-            );
-        if (!_isCurrent(session, step, generation)) return;
+        if (isServerAuthoritative &&
+            !lesson.isFormativePractice &&
+            result.newSkillScore != null) {
+          ref
+              .read(learnerStateNotifierProvider.notifier)
+              .applyAnswerAttemptDelta(
+                courseId: lesson.courseId,
+                skillId: question.skillId,
+                newSkillScore: result.newSkillScore,
+                xpAwarded: result.xpAwarded,
+                totalXp: result.totalXp,
+              );
+        } else {
+          await ref
+              .read(learnerStateNotifierProvider.notifier)
+              .loadProfile(
+                isCurrent: () => _isCurrent(session, step, generation),
+              );
+          if (!_isCurrent(session, step, generation)) return;
+        }
       }
-      if (!roadmapRefreshed) {
+      if (!roadmapRefreshed &&
+          (!isServerAuthoritative || completedOnFinalStep)) {
         final activeCourseId =
             ref.read(courseStateNotifierProvider).activeCourse?.id;
         if (activeCourseId == null || activeCourseId == lesson.courseId) {

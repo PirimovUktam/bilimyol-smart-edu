@@ -12,6 +12,9 @@ class LessonAnswerResult {
   final String correctOption;
   final String explanation;
   final String? optionFeedback;
+  final int? newSkillScore;
+  final int xpAwarded;
+  final int? totalXp;
 
   const LessonAnswerResult({
     required this.isCorrect,
@@ -19,6 +22,9 @@ class LessonAnswerResult {
     required this.correctOption,
     required this.explanation,
     this.optionFeedback,
+    this.newSkillScore,
+    this.xpAwarded = 0,
+    this.totalXp,
   });
 }
 
@@ -82,6 +88,9 @@ class SubmitLessonAnswerUseCase {
             ? (attempt.explanation ?? question.localizedExplanation(uiLocale))
             : (attempt.explanation ?? wrongExplanation),
         optionFeedback: starterFeedback,
+        newSkillScore: attempt.newSkillScore,
+        xpAwarded: attempt.xpAwarded,
+        totalXp: attempt.totalXp,
       );
     }
 
@@ -138,6 +147,9 @@ class SubmitLessonAnswerUseCase {
         optionFeedback: !attempt.isCorrect && partialHint.isNotEmpty
             ? feedbackText
             : null,
+        newSkillScore: attempt.newSkillScore,
+        xpAwarded: attempt.xpAwarded,
+        totalXp: attempt.totalXp,
       );
     }
 
@@ -181,6 +193,9 @@ class SubmitLessonAnswerUseCase {
         optionFeedback: !attempt.isCorrect && partialHint.isNotEmpty
             ? feedbackText
             : null,
+        newSkillScore: attempt.newSkillScore,
+        xpAwarded: attempt.xpAwarded,
+        totalXp: attempt.totalXp,
       );
     }
 
@@ -207,6 +222,9 @@ class SubmitLessonAnswerUseCase {
         selectedOption: responseText,
         correctOption: '',
         explanation: attempt.explanation ?? question.localizedExplanation(uiLocale),
+        newSkillScore: attempt.newSkillScore,
+        xpAwarded: attempt.xpAwarded,
+        totalXp: attempt.totalXp,
       );
     }
 
@@ -247,6 +265,9 @@ class SubmitLessonAnswerUseCase {
       optionFeedback: isCorrect
           ? null
           : question.localizedOptionFeedback(selectedOption, uiLocale),
+      newSkillScore: attempt.newSkillScore,
+      xpAwarded: attempt.xpAwarded,
+      totalXp: attempt.totalXp,
     );
   }
 

@@ -75,6 +75,12 @@ export class SupabaseCourseRepository implements ICourseRepository {
 
   private async requireAuthenticatedUser() {
     const client = await this.getClient();
+    if (typeof client.auth?.getSession === 'function') {
+      const { data: sessionData, error: sessionError } = await client.auth.getSession();
+      if (!sessionError && sessionData?.session?.user) {
+        return client;
+      }
+    }
     const { data, error } = await client.auth.getUser();
     if (error) throw error;
     if (!data.user) throw new Error('Autentifikatsiyadan o‘tilmagan.');

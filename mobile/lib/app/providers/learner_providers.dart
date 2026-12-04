@@ -41,6 +41,65 @@ class LearnerStateNotifier extends StateNotifier<AsyncValue<LearnerProfile>> {
     }
   }
 
+  void applyAnswerAttemptDelta({
+    required String courseId,
+    required String skillId,
+    int? newSkillScore,
+    int xpAwarded = 0,
+    int? totalXp,
+  }) {
+    if (_isLoggedOutRemote || !mounted) return;
+    final repo = ref.read(learnerRepositoryProvider);
+    final repoPatched = repo is LearnerProfileCacheCapable
+        ? (repo as LearnerProfileCacheCapable).applyAnswerAttemptDelta(
+            courseId: courseId,
+            skillId: skillId,
+            newSkillScore: newSkillScore,
+            xpAwarded: xpAwarded,
+            totalXp: totalXp,
+          )
+        : null;
+    final current = state.valueOrNull;
+    if (repoPatched != null && (current == null || current.id == repoPatched.id)) {
+      state = AsyncValue.data(repoPatched);
+      _syncHasStartedCourse(repoPatched);
+      return;
+    }
+    if (current == null) return;
+    var nextScoresByCourse = current.scoresByCourse;
+    if (newSkillScore != null) {
+      final clamped = newSkillScore.clamp(0, 100);
+      final prevCourseScores = Map<String, SkillScore>.from(
+        current.scoresByCourse[courseId] ?? const {},
+      );
+      final prevSkill = prevCourseScores[skillId];
+      final nextAttempts = (prevSkill?.attemptCount ?? 0) + 1;
+      prevCourseScores[skillId] = SkillScore(
+        skillId: skillId,
+        courseId: courseId,
+        score: clamped,
+        lastUpdated: DateTime.now().millisecondsSinceEpoch,
+        masteryLevel: SkillScoringEngine.getMasteryLevel(
+          clamped,
+          attemptCount: nextAttempts,
+        ),
+        isWeakestFocus: prevSkill?.isWeakestFocus ?? false,
+        attemptCount: nextAttempts,
+        confidence: SkillScoringEngine.computeConfidence(nextAttempts),
+      );
+      nextScoresByCourse = {
+        ...current.scoresByCourse,
+        courseId: prevCourseScores,
+      };
+    }
+    final nextProfile = current.copyWith(
+      xp: totalXp ?? (current.xp + xpAwarded),
+      scoresByCourse: nextScoresByCourse,
+    );
+    state = AsyncValue.data(nextProfile);
+    _syncHasStartedCourse(nextProfile);
+  }
+
   Future<void> updateOnboarding({
     required String courseId,
     required OnboardingGoal goal,

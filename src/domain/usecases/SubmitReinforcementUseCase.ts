@@ -54,7 +54,7 @@ export class SubmitReinforcementUseCase {
     // The learner payload is intentionally answer-key-free. Evaluation must
     // go through the repository's server-authoritative contract; never trust a
     // client-side correctIndex (or default to one when it is absent).
-    const profile = await this.learnerRepo.getProfile();
+    const profile = this.learnerRepo.getCachedProfile?.() ?? (await this.learnerRepo.getProfile());
     const courseScores = profile.scoresByCourse[courseId] || {};
     const hadPriorSkillScore = Object.prototype.hasOwnProperty.call(courseScores, skillId);
     const currentSkillScore = courseScores[skillId]?.score ?? 0;
@@ -85,9 +85,33 @@ export class SubmitReinforcementUseCase {
     const isCorrect = answerResult.isCorrect;
 
     if (!isCorrect) {
-      const currentProfile = this.learnerRepo.supportsServerReinforcementPersistence
-        ? await this.learnerRepo.getProfile()
-        : profile;
+      let currentProfile = profile;
+      if (this.learnerRepo.supportsServerReinforcementPersistence) {
+        if (typeof answerResult.newSkillScore === 'number') {
+          const clamped = SkillScoringEngine.clampScore(answerResult.newSkillScore);
+          const patched =
+            this.learnerRepo.applyAnswerAttemptDelta?.(courseId, skillId, answerResult) ?? {
+              ...profile,
+              scoresByCourse: {
+                ...profile.scoresByCourse,
+                [courseId]: {
+                  ...(profile.scoresByCourse[courseId] ?? {}),
+                  [skillId]: {
+                    skillId,
+                    courseId,
+                    score: clamped,
+                    lastUpdated: Date.now(),
+                    masteryLevel: SkillScoringEngine.getMasteryLevel(clamped),
+                    isWeakestFocus: profile.scoresByCourse[courseId]?.[skillId]?.isWeakestFocus ?? false,
+                  },
+                },
+              },
+            };
+          currentProfile = patched;
+        } else {
+          currentProfile = await this.learnerRepo.getProfile();
+        }
+      }
       const currentScores = resolveEffectiveScores(currentProfile);
       const baseNodes = await this.lessonRepo.getBaseRoadmapNodes(courseId);
       const currentRoadmap = RouteEngine.adaptRoadmap(
@@ -127,8 +151,10 @@ export class SubmitReinforcementUseCase {
       if (!completion) {
         throw new Error('Mustahkamlash server natijasi yetishmaydi.');
       }
-      const updatedProfile = await this.learnerRepo.getProfile();
-      const baseNodes = await this.lessonRepo.getBaseRoadmapNodes(courseId);
+      const [updatedProfile, baseNodes] = await Promise.all([
+        this.learnerRepo.getProfile(),
+        this.lessonRepo.getBaseRoadmapNodes(courseId),
+      ]);
       return {
         isCorrect: true,
         oldScore: completion.oldScore,

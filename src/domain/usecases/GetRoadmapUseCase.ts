@@ -10,10 +10,12 @@ export class GetRoadmapUseCase {
   ) {}
 
   async execute(courseId: string): Promise<LearningPath> {
+    const profilePromise = this.learnerRepo.getProfile();
+    profilePromise.catch(() => undefined);
     const baseNodes = await this.lessonRepo.getBaseRoadmapNodes(courseId);
     if (baseNodes.some((node) => node.mastery)) {
       try {
-        const profile = await this.learnerRepo.getProfile();
+        const profile = await profilePromise;
         const combinedScores = {
           ...(profile.placementSkillScoresByCourse?.[courseId] ?? {}),
           ...(profile.scoresByCourse[courseId] ?? {}),
@@ -26,7 +28,7 @@ export class GetRoadmapUseCase {
         return RouteEngine.adaptRoadmap(courseId, baseNodes, {}, [], []);
       }
     }
-    const profile = await this.learnerRepo.getProfile();
+    const profile = await profilePromise;
     const scores =
       courseId !== 'course_eng_01'
         ? {

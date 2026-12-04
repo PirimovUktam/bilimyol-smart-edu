@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import '../repositories/i_lesson_repository.dart';
 import '../repositories/i_learner_repository.dart';
 import '../entities/learning_path_node.dart';
@@ -11,10 +13,12 @@ class GetRoadmapUseCase {
   const GetRoadmapUseCase(this.lessonRepository, this.learnerRepository);
 
   Future<LearningPath> execute(String courseId) async {
+    final profileFuture = learnerRepository.getProfile();
+    unawaited(profileFuture.then<void>((_) {}, onError: (Object _) {}));
     final baseNodes = await lessonRepository.getBaseRoadmapNodes(courseId);
     if (baseNodes.any((node) => node.serverMastery)) {
       try {
-        final profile = await learnerRepository.getProfile();
+        final profile = await profileFuture;
         final combinedScores = <String, SkillScore>{
           ...(profile.placementSkillScoresByCourse[courseId] ?? const {}),
           ...(profile.scoresByCourse[courseId] ?? const {}),
@@ -38,7 +42,7 @@ class GetRoadmapUseCase {
         );
       }
     }
-    final profile = await learnerRepository.getProfile();
+    final profile = await profileFuture;
     final scores = courseId == 'course_eng_01'
         ? (profile.scoresByCourse[courseId] ?? const <String, SkillScore>{})
         : <String, SkillScore>{

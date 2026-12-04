@@ -1,0 +1,263 @@
+import * as tutorModule from "./index.ts";
+
+function assert(cond: unknown, msg: string): asserts cond {
+  if (!cond) throw new Error(`ASSERT FAILED: ${msg}`);
+}
+
+function assertEquals<T>(actual: T, expected: T, msg = "Assertion failed"): void {
+  if (actual !== expected) {
+    throw new Error(`${msg}: expected ${JSON.stringify(expected)}, got ${JSON.stringify(actual)}`);
+  }
+}
+
+Deno.test("W5-B4 FIX-P1-50: yolchi-tutor reuses stateless service SupabaseClient across requests/stages, skips learner client on diagnose_mistake, and batch-inserts ai_practice_items (0 N+1 questions.upsert)", async () => {
+  const mod = tutorModule as Record<string, unknown>;
+  assert(
+    typeof mod.getSupabaseClientAllocationStats === "function" &&
+      typeof mod.resetSupabaseClientCacheForTests === "function",
+    "yolchi-tutor must export getSupabaseClientAllocationStats and resetSupabaseClientCacheForTests for client-reuse verification",
+  );
+
+  const resetCache = mod.resetSupabaseClientCacheForTests as () => void;
+  const getStats = mod.getSupabaseClientAllocationStats as () => {
+    serviceClientsCreated: number;
+    learnerClientsCreated: number;
+  };
+  const handleTutorRequest = tutorModule.handleTutorRequest;
+
+  const prevEnv = new Map<string, string | undefined>();
+  const envKeys = [
+    "SUPABASE_URL",
+    "SUPABASE_SERVICE_ROLE_KEY",
+    "SUPABASE_ANON_KEY",
+    "GEMINI_API_KEY",
+    "GEMINI_MODEL",
+  ];
+  for (const key of envKeys) {
+    prevEnv.set(key, Deno.env.get(key));
+    Deno.env.delete(key);
+  }
+  Deno.env.set("SUPABASE_URL", "https://mock-w5b4.supabase.local");
+  Deno.env.set("SUPABASE_SERVICE_ROLE_KEY", "w5b4-service-role-key");
+  Deno.env.set("SUPABASE_ANON_KEY", "w5b4-anon-key");
+  Deno.env.set("GEMINI_API_KEY", "w5b4-gemini-key");
+  Deno.env.set("GEMINI_MODEL", "gemini-2.5-flash");
+
+  const dbWrites: { table: string; rows: unknown }[] = [];
+  const originalFetch = globalThis.fetch;
+
+  globalThis.fetch = async (input: string | URL | Request, init?: RequestInit): Promise<Response> => {
+    const reqUrl = typeof input === "string" ? input : input instanceof URL ? input.toString() : input.url;
+    const url = new URL(reqUrl);
+
+    if (url.origin === "https://mock-w5b4.supabase.local") {
+      if (url.pathname === "/auth/v1/user") {
+        return new Response(
+          JSON.stringify({ id: "00000000-0000-0000-0000-0000000005b4", email: "w5b4@example.invalid" }),
+          { status: 200, headers: { "Content-Type": "application/json" } },
+        );
+      }
+      if (url.pathname.startsWith("/rest/v1/rpc/")) {
+        const rpc = url.pathname.replace("/rest/v1/rpc/", "");
+        if (rpc === "consume_tutor_quota") {
+          return new Response("true", { status: 200, headers: { "Content-Type": "application/json" } });
+        }
+        if (rpc === "tutor_mistake_context") {
+          return new Response(
+            JSON.stringify({
+              questionText: "Choose greeting",
+              selectedOption: "Bye",
+              correctOption: "Hello",
+              explanation: "Hello is a greeting.",
+            }),
+            { status: 200, headers: { "Content-Type": "application/json" } },
+          );
+        }
+        return new Response("null", { status: 200, headers: { "Content-Type": "application/json" } });
+      }
+      if (url.pathname === "/rest/v1/courses") {
+        return new Response(
+          JSON.stringify({ id: "course_eng_01", title: "Ingliz tili", description: "English" }),
+          { status: 200, headers: { "Content-Type": "application/json" } },
+        );
+      }
+      if (url.pathname === "/rest/v1/skills") {
+        return new Response(
+          JSON.stringify({ id: "skill_eng_vocab", course_id: "course_eng_01", name: "Vocabulary", description: "Words" }),
+          { status: 200, headers: { "Content-Type": "application/json" } },
+        );
+      }
+      if (url.pathname === "/rest/v1/generated_lessons") {
+        if ((init?.method ?? "GET").toUpperCase() === "GET") {
+          return new Response("null", { status: 200, headers: { "Content-Type": "application/json" } });
+        }
+        const parsed = init?.body ? JSON.parse(String(init.body)) : null;
+        dbWrites.push({ table: "generated_lessons", rows: parsed });
+        return new Response(JSON.stringify([parsed]), { status: 201, headers: { "Content-Type": "application/json" } });
+      }
+      if (url.pathname === "/rest/v1/ai_practice_items" || url.pathname === "/rest/v1/questions") {
+        const tbl = url.pathname.replace("/rest/v1/", "");
+        const parsed = init?.body ? JSON.parse(String(init.body)) : null;
+        dbWrites.push({ table: tbl, rows: parsed });
+        return new Response(JSON.stringify(Array.isArray(parsed) ? parsed : [parsed]), {
+          status: 201,
+          headers: { "Content-Type": "application/json" },
+        });
+      }
+      return new Response("[]", { status: 200, headers: { "Content-Type": "application/json" } });
+    }
+
+    // Mock Gemini provider response
+    const bodyText = init?.body ? String(init.body) : "";
+    if (bodyText.includes("misconceptionTitle")) {
+      return new Response(
+        JSON.stringify({
+          candidates: [
+            {
+              content: {
+                parts: [
+                  {
+                    text: JSON.stringify({
+                      misconceptionTitle: "Greeting confusion",
+                      explanation: "Hello means salom.",
+                      guidedHint: "Check opening words.",
+                      miniRule: "Hello = greeting.",
+                      recommendedAction: "Review vocabulary.",
+                    }),
+                  },
+                ],
+              },
+            },
+          ],
+        }),
+        { status: 200, headers: { "Content-Type": "application/json" } },
+      );
+    }
+
+    return new Response(
+      JSON.stringify({
+        candidates: [
+          {
+            content: {
+              parts: [
+                {
+                  text: JSON.stringify({
+                    title: "English Greetings Practice",
+                    summary: "Greeting basics",
+                    objective: "Master greetings",
+                    estimatedMinutes: 10,
+                    steps: [
+                      { id: "s1", type: "concept", title: "Greetings", content: "Hello and Hi are common greetings." },
+                      {
+                        id: "s2",
+                        type: "interactive_question",
+                        title: "Check 1",
+                        content: "Try Q1",
+                        interactiveQuestion: {
+                          id: "q1",
+                          text: "Which word means salom?",
+                          options: ["Hello", "Goodbye", "Night", "Thanks"],
+                          correctIndex: 0,
+                          explanation: "Hello means salom.",
+                        },
+                      },
+                    ],
+                    questions: [
+                      {
+                        id: "q1",
+                        text: "Which word means salom?",
+                        options: ["Hello", "Goodbye", "Night", "Thanks"],
+                        correctIndex: 0,
+                        explanation: "Hello means salom.",
+                      },
+                      {
+                        id: "q2",
+                        text: "Which word means rahmat?",
+                        options: ["Thanks", "Bye", "Morning", "No"],
+                        correctIndex: 0,
+                        explanation: "Thanks means rahmat.",
+                      },
+                      {
+                        id: "q3",
+                        text: "Which word means xayr?",
+                        options: ["Goodbye", "Hello", "Please", "Yes"],
+                        correctIndex: 0,
+                        explanation: "Goodbye means xayr.",
+                      },
+                    ],
+                  }),
+                },
+              ],
+            },
+          },
+        ],
+      }),
+      { status: 200, headers: { "Content-Type": "application/json" } },
+    );
+  };
+
+  try {
+    resetCache();
+
+    // 1. diagnose_mistake should create 1 service client and 0 learner clients
+    const diagRes = await handleTutorRequest(
+      new Request("https://edge.local/yolchi-tutor", {
+        method: "POST",
+        headers: {
+          Authorization: "Bearer learner-jwt-1",
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          action: "diagnose_mistake",
+          courseId: "course_eng_01",
+          skillId: "skill_eng_vocab",
+          questionId: "q_eng_1",
+          language: "uz",
+        }),
+      }),
+    );
+    assertEquals(diagRes.status, 200, "diagnose_mistake HTTP 200");
+    assertEquals(getStats().serviceClientsCreated, 1, "diagnose_mistake allocates 1 cached service client");
+    assertEquals(getStats().learnerClientsCreated, 0, "diagnose_mistake allocates 0 learner clients");
+
+    // 2. generate_lesson (cache check + auth + quota + batch persistence + logging) reuses the SAME 1 service client!
+    const lessonRes = await handleTutorRequest(
+      new Request("https://edge.local/yolchi-tutor", {
+        method: "POST",
+        headers: {
+          Authorization: "Bearer learner-jwt-1",
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          action: "generate_lesson",
+          courseId: "course_eng_01",
+          skillId: "skill_eng_vocab",
+          questionCount: 3,
+          language: "uz",
+        }),
+      }),
+    );
+    assertEquals(lessonRes.status, 200, "generate_lesson HTTP 200");
+    assertEquals(
+      getStats().serviceClientsCreated,
+      1,
+      "generate_lesson reuses the single cached service client across auth, cache check, persistence, and logging",
+    );
+    assertEquals(getStats().learnerClientsCreated, 1, "generate_lesson allocates 1 per-request JWT learner client");
+
+    // Verify 0 N+1 questions writes and exactly 1 batched ai_practice_items write of 3 items
+    const questionTableWrites = dbWrites.filter((w) => w.table === "questions");
+    assertEquals(questionTableWrites.length, 0, "0 writes to public.questions");
+    const practiceWrites = dbWrites.filter((w) => w.table === "ai_practice_items");
+    assertEquals(practiceWrites.length, 1, "1 single batch insert to ai_practice_items");
+    assert(Array.isArray(practiceWrites[0].rows) && practiceWrites[0].rows.length === 3, "batch insert contains all 3 items");
+  } finally {
+    globalThis.fetch = originalFetch;
+    resetCache();
+    for (const key of envKeys) {
+      const old = prevEnv.get(key);
+      if (old === undefined) Deno.env.delete(key);
+      else Deno.env.set(key, old);
+    }
+  }
+});

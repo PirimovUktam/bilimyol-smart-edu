@@ -114,6 +114,12 @@ export interface ILearnerRepository {
   readonly supportsServerPlacementPersistence?: boolean;
   /** Reinforcement RPCs persist authoritative scores, rewards and completion. */
   readonly supportsServerReinforcementPersistence?: boolean;
+  getCachedProfile?(): LearnerProfile | null;
+  applyAnswerAttemptDelta?(
+    courseId: string,
+    skillId: string,
+    delta: { newSkillScore?: number; xpAwarded?: number; totalXp?: number },
+  ): LearnerProfile | null;
   getProfile(): Promise<LearnerProfile>;
   getCurrentProfile(): Promise<LearnerProfile>;
   updateProfile(updates: Partial<LearnerProfile>, options?: ProfileUpdateOptions): Promise<LearnerProfile>;

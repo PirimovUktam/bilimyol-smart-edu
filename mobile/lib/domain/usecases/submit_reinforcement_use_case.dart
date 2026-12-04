@@ -101,7 +101,11 @@ class SubmitReinforcementUseCase {
       serializedAnswer = reinforcementQuestion.options[selectedIndex];
       effectiveIndex = selectedIndex;
     }
-    final profile = await learnerRepository.getProfile();
+    final cacheCapable = learnerRepository is LearnerProfileCacheCapable
+        ? learnerRepository as LearnerProfileCacheCapable
+        : null;
+    final profile =
+        cacheCapable?.cachedProfile ?? await learnerRepository.getProfile();
     final courseScores = profile.scoresByCourse[courseId] ?? {};
     final hadPriorSkillScore = courseScores.containsKey(skillId);
     final currentSkillScore = courseScores[skillId]?.score ?? 0;
@@ -142,7 +146,18 @@ class SubmitReinforcementUseCase {
     final isCorrect = answerAttempt.isCorrect;
 
     if (!isCorrect) {
-      final currentProfile = await learnerRepository.getProfile();
+      final currentProfile =
+          (learnerRepository.supportsServerReinforcementPersistence &&
+              answerAttempt.newSkillScore != null)
+          ? (cacheCapable?.applyAnswerAttemptDelta(
+                  courseId: courseId,
+                  skillId: skillId,
+                  newSkillScore: answerAttempt.newSkillScore,
+                  xpAwarded: answerAttempt.xpAwarded,
+                  totalXp: answerAttempt.totalXp,
+                ) ??
+                profile)
+          : await learnerRepository.getProfile();
       final currentScores = resolveEffectiveScores(
         currentProfile.placementSkillScoresByCourse,
         currentProfile.scoresByCourse,
@@ -174,7 +189,10 @@ class SubmitReinforcementUseCase {
 
     // Calculate all persistence context before writing the completion row
     // (preserving multi-skill parent remediation parity with Web & SQL).
-    final postAttemptProfile = await learnerRepository.getProfile();
+    final postAttemptProfile =
+        learnerRepository.supportsServerReinforcementPersistence
+        ? (cacheCapable?.cachedProfile ?? profile)
+        : await learnerRepository.getProfile();
     final baseNodes = await lessonRepository.getBaseRoadmapNodes(courseId);
     final parentBase = baseNodes
         .where(

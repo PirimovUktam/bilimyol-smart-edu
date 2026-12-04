@@ -41,6 +41,59 @@ const LOCAL_DEV_ORIGINS = [
   "http://127.0.0.1:4173",
 ];
 
+let cachedServiceClientKey: string | null = null;
+let cachedServiceClient: SupabaseClient | null = null;
+let serviceClientsCreatedCount = 0;
+let learnerClientsCreatedCount = 0;
+
+export function getServiceSupabaseClient(
+  supabaseUrl: string,
+  supabaseServiceKey: string,
+): SupabaseClient {
+  const cacheKey = `${supabaseUrl}::${supabaseServiceKey}`;
+  if (cachedServiceClient && cachedServiceClientKey === cacheKey) {
+    return cachedServiceClient;
+  }
+  serviceClientsCreatedCount += 1;
+  cachedServiceClientKey = cacheKey;
+  cachedServiceClient = createClient(supabaseUrl, supabaseServiceKey, {
+    auth: { persistSession: false, autoRefreshToken: false },
+    global: {
+      fetch: (input: RequestInfo | URL, init?: RequestInit) => globalThis.fetch(input, init),
+    },
+  });
+  return cachedServiceClient;
+}
+
+function createLearnerSupabaseClient(
+  supabaseUrl: string,
+  anonKey: string,
+  token: string,
+): SupabaseClient {
+  learnerClientsCreatedCount += 1;
+  return createClient(supabaseUrl, anonKey, {
+    global: { headers: { Authorization: `Bearer ${token}` } },
+    auth: { persistSession: false, autoRefreshToken: false },
+  });
+}
+
+export function getSupabaseClientAllocationStats(): {
+  serviceClientsCreated: number;
+  learnerClientsCreated: number;
+} {
+  return {
+    serviceClientsCreated: serviceClientsCreatedCount,
+    learnerClientsCreated: learnerClientsCreatedCount,
+  };
+}
+
+export function resetSupabaseClientCacheForTests(): void {
+  cachedServiceClientKey = null;
+  cachedServiceClient = null;
+  serviceClientsCreatedCount = 0;
+  learnerClientsCreatedCount = 0;
+}
+
 function isProductionEnvironment(): boolean {
   const env = (Deno.env.get("APP_ENV") || Deno.env.get("ENVIRONMENT") || "").trim().toLowerCase();
   return env === "production";
@@ -776,9 +829,7 @@ export async function handleTutorRequestWithOptions(
       throw new TutorHttpError(503, tutorMessage(activeLang, "service_unconfigured"), { errorCategory: "unconfigured" });
     }
 
-    service = createClient(supabaseUrl, supabaseServiceKey, {
-      auth: { persistSession: false, autoRefreshToken: false },
-    });
+    service = getServiceSupabaseClient(supabaseUrl, supabaseServiceKey);
     const { data: { user } } = await service.auth.getUser(token);
     if (!user) throw new TutorHttpError(401, tutorMessage(activeLang, "session_expired"));
     auditUserId = user.id;
@@ -813,10 +864,11 @@ export async function handleTutorRequestWithOptions(
       throw new TutorHttpError(422, tutorMessage(activeLang, "math_draft_blocked"));
     }
 
-    const learner = createClient(supabaseUrl, anonKey, {
-      global: { headers: { Authorization: `Bearer ${token}` } },
-      auth: { persistSession: false, autoRefreshToken: false },
-    });
+    let lazyLearner: SupabaseClient | null = null;
+    const getLearnerClient = (): SupabaseClient => {
+      lazyLearner ??= createLearnerSupabaseClient(supabaseUrl, anonKey, token);
+      return lazyLearner;
+    };
 
     const validatedLearnerScore = normalizeLearnerScore(payload.learnerScore);
     const validatedQuestionCount = normalizeQuestionCount(payload.questionCount);
@@ -885,7 +937,7 @@ export async function handleTutorRequestWithOptions(
             learnerScore: validatedLearnerScore,
             recentMistakes: validatedRecentMistakes,
           },
-          learner,
+          getLearnerClient(),
           user.id,
           service,
           execCtx,
@@ -915,6 +967,7 @@ export async function handleTutorRequestWithOptions(
       } else {
         const courseId = payload.courseId as string;
         const skillId = payload.skillId as string;
+        const learner = getLearnerClient();
         const [, skill] = await Promise.all([
           getCourse(learner, courseId, activeLang),
           getSkill(learner, courseId, skillId, activeLang),
@@ -1492,7 +1545,7 @@ async function handleGenerateLesson(
   // 1. Scoped Cache Check: Isolated by provider, model, generation_mode, user, context, language, TTL, and non-fallback flag
   if (supabaseUrl && supabaseServiceKey && primaryCandidate) {
     try {
-      const supabase = createClient(supabaseUrl, supabaseServiceKey);
+      const supabase = getServiceSupabaseClient(supabaseUrl, supabaseServiceKey);
       const nowIso = new Date().toISOString();
       const expectedCacheScope = `${primaryCandidate.provider}:${primaryCandidate.model}:lesson:${userId}:${payload.courseId}:${payload.skillId}:${normalizedTopic}:${normalizedLevel}:${normalizedDifficulty}:${resolvedLang}`;
       const { data: cachedLesson } = await supabase
@@ -1762,7 +1815,7 @@ Talab etiladigan savollar soni: ${questionCount}${recentMistakesLine}`;
     if (!supabaseUrl || !supabaseServiceKey) {
       throw new Error("Darsni saqlash uchun Supabase konfiguratsiyasi yetishmaydi.");
     }
-    const supabase = createClient(supabaseUrl, supabaseServiceKey);
+    const supabase = getServiceSupabaseClient(supabaseUrl, supabaseServiceKey);
     const cacheScope = `${aiCall.provider}:${aiCall.model}:lesson:${userId}:${payload.courseId}:${payload.skillId}:${normalizedTopic}:${normalizedLevel}:${normalizedDifficulty}:${resolvedLang}`;
     const expiresAt = new Date(Date.now() + LESSON_CACHE_TTL_MS).toISOString();
 
@@ -2133,7 +2186,7 @@ O‘quvchi balli: ${payload.learnerScore ?? 50}%${recentMistakesLine}`;
       difficulty: payload.difficulty,
       formula_latex: safeFormulaLatex,
     });
-    const supabase = createClient(supabaseUrl, supabaseServiceKey);
+    const supabase = getServiceSupabaseClient(supabaseUrl, supabaseServiceKey);
     const { error: questionError } = await supabase.from("ai_practice_items").insert({
       id: questionId,
       lesson_id: null,
@@ -2311,7 +2364,7 @@ ${payload.mistakeExplanation ? `Xato izohi: ${payload.mistakeExplanation}\n` : "
       difficulty: "easy",
       formula_latex: safeReinfFormulaLatex,
     });
-    const supabase = createClient(supabaseUrl, supabaseServiceKey);
+    const supabase = getServiceSupabaseClient(supabaseUrl, supabaseServiceKey);
     const { error: questionError } = await supabase.from("ai_practice_items").insert({
       id: questionId,
       lesson_id: null,
@@ -3643,7 +3696,7 @@ async function getDeterministicLessonForClient(
 
   if (supabaseUrl && supabaseServiceKey && userId && userId !== "anonymous") {
     try {
-      const db = createClient(supabaseUrl, supabaseServiceKey);
+      const db = getServiceSupabaseClient(supabaseUrl, supabaseServiceKey);
       const { error } = await db.from("ai_practice_items").insert(practiceItems);
       if (error) {
         console.warn("[Yo‘lchi AI] Fallback practice items insert skipped");
@@ -3709,7 +3762,7 @@ async function getPersistedDeterministicQuestionFallback(
 
   if (supabaseUrl && supabaseServiceKey && userId && userId !== "anonymous") {
     try {
-      const client = createClient(supabaseUrl, supabaseServiceKey);
+      const client = getServiceSupabaseClient(supabaseUrl, supabaseServiceKey);
       const { error } = await client.from("ai_practice_items").insert({
         id: practiceId,
         lesson_id: null,

@@ -425,6 +425,10 @@ export interface Database {
         Args: { p_lesson_id: string; p_archived?: boolean };
         Returns: Record<string, unknown>;
       };
+      get_completed_roadmap_node_ids: {
+        Args: Record<PropertyKey, never>;
+        Returns: string[];
+      };
     };
     Enums: Record<string, never>;
     CompositeTypes: Record<string, never>;

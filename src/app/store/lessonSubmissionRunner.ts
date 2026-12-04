@@ -1,6 +1,7 @@
 import { Lesson, isFormativeAILesson } from '@/domain/entities/Lesson';
 import { Question } from '@/domain/entities/Question';
 import { SubmitLessonAnswerUseCase, type LessonAnswerResult } from '@/domain/usecases/SubmitLessonAnswerUseCase';
+import { SkillScoringEngine } from '@/domain/personalization/SkillScoringEngine';
 import { usePreferences } from '@/core/preferences/preferences';
 import { supabaseLearnerRepository } from '@/data/repositories/SupabaseLearnerRepository';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
@@ -108,6 +109,51 @@ export async function executeLessonSubmission(
   const accountScope = resolveRecoveryAccountScope(learnerId);
   const isFormative = isFormativeAILesson(currentLesson);
 
+  const applyLocalAttemptDelta = (res: LessonAnswerResult): boolean => {
+    if (!isCurrent() || isFormative) return true;
+    if (
+      supabaseLearnerRepository.supportsServerReinforcementPersistence !== true ||
+      typeof res.newSkillScore !== 'number'
+    ) {
+      return false;
+    }
+    const existingProfile = useLearnerStore.getState().profile;
+    if (!existingProfile || (learnerId && existingProfile.id !== learnerId)) {
+      return false;
+    }
+    const clampedScore = SkillScoringEngine.clampScore(res.newSkillScore);
+    const prevCourseScores = existingProfile.scoresByCourse[currentLesson.courseId] ?? {};
+    const prevSkill = prevCourseScores[question.skillId];
+    const nextAttemptCount = (prevSkill?.attemptCount ?? 0) + 1;
+    const nextXp =
+      typeof res.totalXp === 'number' && Number.isFinite(res.totalXp)
+        ? res.totalXp
+        : existingProfile.xp + (typeof res.xpAwarded === 'number' ? res.xpAwarded : 0);
+    const patchedProfile = {
+      ...existingProfile,
+      xp: nextXp,
+      scoresByCourse: {
+        ...existingProfile.scoresByCourse,
+        [currentLesson.courseId]: {
+          ...prevCourseScores,
+          [question.skillId]: {
+            skillId: question.skillId,
+            courseId: currentLesson.courseId,
+            score: clampedScore,
+            lastUpdated: Date.now(),
+            masteryLevel: SkillScoringEngine.getMasteryLevel(clampedScore),
+            isWeakestFocus: prevSkill?.isWeakestFocus ?? false,
+            attemptCount: nextAttemptCount,
+            confidence: SkillScoringEngine.computeConfidence(nextAttemptCount),
+          },
+        },
+      },
+    };
+    supabaseLearnerRepository.applyAnswerAttemptDelta?.(currentLesson.courseId, question.skillId, res);
+    useLearnerStore.setState({ profile: patchedProfile, isLoading: false });
+    return true;
+  };
+
   const refreshProfile = async (expectCompletion = false) => {
     if (!isCurrent() || isFormative) return;
     const profile = await supabaseLearnerRepository.getProfile();
@@ -200,7 +246,9 @@ export async function executeLessonSubmission(
         await persistCompletion(currentLesson, requestSession);
         if (!isCurrent()) return null;
       }
-      await refreshProfile(!isFormative && completed);
+      if (completed || !applyLocalAttemptDelta(result)) {
+        await refreshProfile(!isFormative && completed);
+      }
       if (!isCurrent()) return null;
       clearPendingAttempt(accountScope, currentLesson.courseId, currentLesson.id, question.id);
       if (completed) {
@@ -221,7 +269,9 @@ export async function executeLessonSubmission(
         error: null,
       });
     } else {
-      await refreshProfile();
+      if (!applyLocalAttemptDelta(result)) {
+        await refreshProfile();
+      }
       clearPendingAttempt(accountScope, currentLesson.courseId, currentLesson.id, question.id);
       if (!isCurrent()) return null;
       const snapshot = getState();

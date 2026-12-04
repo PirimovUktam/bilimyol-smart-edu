@@ -18,6 +18,7 @@ export interface LessonAnswerResult {
   newSkillScore?: number;
   overallScore?: number;
   xpAwarded?: number;
+  totalXp?: number;
 }
 
 export class SubmitLessonAnswerUseCase {
@@ -38,6 +39,7 @@ export class SubmitLessonAnswerUseCase {
     let newSkillScore: number | undefined;
     let overallScore: number | undefined;
     let xpAwarded: number | undefined;
+    let totalXp: number | undefined;
 
     if (this.learnerRepo) {
       if (typeof this.learnerRepo.submitAnswerAttempt === 'function') {
@@ -63,6 +65,7 @@ export class SubmitLessonAnswerUseCase {
         newSkillScore = serverResult.newSkillScore;
         overallScore = serverResult.overallScore;
         xpAwarded = serverResult.xpAwarded;
+        totalXp = serverResult.totalXp;
       } else {
         const isLiveExpected =
           isLiveServerRuntimeExpected() ||
@@ -113,6 +116,7 @@ export class SubmitLessonAnswerUseCase {
       newSkillScore,
       overallScore,
       xpAwarded,
+      totalXp,
     };
   }
 
@@ -168,6 +172,7 @@ export class SubmitLessonAnswerUseCase {
     let newSkillScore: number | undefined;
     let overallScore: number | undefined;
     let xpAwarded: number | undefined;
+    let totalXp: number | undefined;
 
     if (this.learnerRepo && typeof this.learnerRepo.submitAnswerAttempt === 'function') {
       const serverResult = await this.learnerRepo.submitAnswerAttempt({
@@ -188,6 +193,7 @@ export class SubmitLessonAnswerUseCase {
       newSkillScore = serverResult.newSkillScore;
       overallScore = serverResult.overallScore;
       xpAwarded = serverResult.xpAwarded;
+      totalXp = serverResult.totalXp;
     } else {
       isCorrect = matchesAcceptedAnswer(trimmed, question.acceptedAnswers ?? [], question.evaluationMode);
       explanation = isCorrect
@@ -203,6 +209,7 @@ export class SubmitLessonAnswerUseCase {
       newSkillScore,
       overallScore,
       xpAwarded,
+      totalXp,
     };
   }
 
@@ -224,6 +231,7 @@ export class SubmitLessonAnswerUseCase {
     let newSkillScore: number | undefined;
     let overallScore: number | undefined;
     let xpAwarded: number | undefined;
+    let totalXp: number | undefined;
 
     if (this.learnerRepo && typeof this.learnerRepo.submitAnswerAttempt === 'function') {
       const serverResult = await this.learnerRepo.submitAnswerAttempt({
@@ -243,6 +251,7 @@ export class SubmitLessonAnswerUseCase {
       newSkillScore = serverResult.newSkillScore;
       overallScore = serverResult.overallScore;
       xpAwarded = serverResult.xpAwarded;
+      totalXp = serverResult.totalXp;
     } else {
       if (qType === 'word_match') {
         isCorrect = evaluateWordMatch(payload.matchPairs ?? {}, question.matchPairs ?? []);
@@ -266,6 +275,7 @@ export class SubmitLessonAnswerUseCase {
       newSkillScore,
       overallScore,
       xpAwarded,
+      totalXp,
     };
   }
 
@@ -286,6 +296,7 @@ export class SubmitLessonAnswerUseCase {
     let newSkillScore: number | undefined;
     let overallScore: number | undefined;
     let xpAwarded: number | undefined;
+    let totalXp: number | undefined;
 
     if (this.learnerRepo && typeof this.learnerRepo.submitAnswerAttempt === 'function') {
       const serverResult = await this.learnerRepo.submitAnswerAttempt({
@@ -305,6 +316,7 @@ export class SubmitLessonAnswerUseCase {
       newSkillScore = serverResult.newSkillScore;
       overallScore = serverResult.overallScore;
       xpAwarded = serverResult.xpAwarded;
+      totalXp = serverResult.totalXp;
     } else {
       isCorrect = trimmed.length > 0;
       explanation = isCorrect
@@ -320,6 +332,7 @@ export class SubmitLessonAnswerUseCase {
       newSkillScore,
       overallScore,
       xpAwarded,
+      totalXp,
     };
   }
 }

@@ -90,7 +90,10 @@ class CourseStateNotifier extends StateNotifier<CourseState> {
       // Restore the persisted course selection (server/local profile truth)
       // instead of always resetting to courses[0].
       final learnerRepo = ref.read(learnerRepositoryProvider);
-      final profile = await learnerRepo.getProfile();
+      final cached = learnerRepo is LearnerProfileCacheCapable
+          ? (learnerRepo as LearnerProfileCacheCapable).cachedProfile
+          : null;
+      final profile = cached ?? await learnerRepo.getProfile();
       if (!mounted || generation != _initGeneration) return;
       final selectedId = profile.selectedCourseId;
       final active = selectedId.isEmpty
