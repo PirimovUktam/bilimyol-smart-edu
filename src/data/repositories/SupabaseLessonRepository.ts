@@ -12,7 +12,7 @@ import { supabase, isSupabaseConfigured } from '@/core/config/supabase';
 import { updatedUzbekSpelling, updatedCourseText } from '@/core/locales/uzbekAlphabet';
 import { LocalizedError } from '@/core/locales/LocalizedError';
 import { MATH_MASTERY_COURSE } from '@/domain/personalization/learningStart';
-import { inMemoryLessonRepository } from './InMemoryLessonRepository';
+import type { InMemoryLessonRepository } from './InMemoryLessonRepository';
 
 interface MathProgressionRow {
   id: string;
@@ -269,8 +269,14 @@ export function mapLearnerLesson(row: any): Lesson {
 }
 
 export class SupabaseLessonRepository implements ILessonRepository {
+  private demoLessons: InMemoryLessonRepository | null = null;
+
   private async demoRepository() {
-    return inMemoryLessonRepository;
+    if (!this.demoLessons) {
+      const { inMemoryLessonRepository } = await import('./InMemoryLessonRepository');
+      this.demoLessons = inMemoryLessonRepository;
+    }
+    return this.demoLessons;
   }
 
   private async requireAuthenticatedUser(): Promise<void> {
@@ -283,7 +289,7 @@ export class SupabaseLessonRepository implements ILessonRepository {
     if (!isDemoRuntimeActive() && isSupabaseConfigured) {
       return null;
     }
-    return inMemoryLessonRepository.getLessonByIdSync(lessonId);
+    return this.demoLessons?.getLessonByIdSync(lessonId) ?? null;
   }
 
   async getLessonById(lessonId: string): Promise<Lesson | null> {
