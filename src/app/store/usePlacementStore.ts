@@ -11,7 +11,6 @@ import {
   computeEnglishPlacementCefr,
   getEnglishPlacementEntryNodeId,
 } from '@/domain/personalization/EnglishCefrPlacement';
-import { PLACEMENT_QUESTIONS } from '@/data/datasources/questions';
 
 /** Minimum interval between answer submissions (ms) to prevent rapid-fire abuse. */
 const MIN_SUBMIT_INTERVAL_MS = 800;
@@ -57,6 +56,8 @@ async function sessionState(session: PlacementSession, isCurrent: () => boolean)
   if (result && isCurrent()) await useLearnerStore.getState().loadProfile().catch(() => undefined);
   let learner = useLearnerStore.getState().profile;
   if (result && result.courseId === 'course_eng_01' && isCurrent()) {
+    const { PLACEMENT_QUESTIONS } = await import('@/data/datasources/questions');
+    if (!isCurrent()) return {};
     const engBank = PLACEMENT_QUESTIONS['course_eng_01'] ?? [];
     const placementScores = SkillScoringEngine.computePlacementScores(result.courseId, engBank, result.submissions);
     const overallScore = SkillScoringEngine.computeOverallScore(placementScores);
