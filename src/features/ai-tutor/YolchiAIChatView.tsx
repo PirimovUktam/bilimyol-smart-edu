@@ -7,7 +7,7 @@ import { useCourseStore } from '@/app/store/useCourseStore';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useLessonStore } from '@/app/store/useLessonStore';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
-import { useAuth } from '@/core/context/AuthContext';
+import { useAuth } from '@/core/context/useAuth';
 import { readTutorHistory, writeTutorHistory, type TutorMessage } from '@/core/runtime/tutorHistory';
 import { aiTutorClient, GeminiAIServiceError } from '@/app/services/aiTutorClient';
 import type { AITutorTelemetry, GeneratedQuestionResponse } from '@/domain/services/IAITutorService';

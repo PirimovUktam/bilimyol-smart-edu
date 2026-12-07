@@ -167,5 +167,21 @@ export default defineConfig({
     testTimeout: 15000,
     // Local snapshots and worktree copies are not part of this test suite.
     exclude: ['**/node_modules/**', '**/dist/**', 'artifacts/**', '.claude/**', '**/.claude/**', '.agents/**', '**/.agents/**'],
+    coverage: {
+      provider: 'v8',
+      include: ['src/**/*.{ts,tsx}'],
+      exclude: ['src/__tests__/**', 'src/test/**', 'src/**/*.test.{ts,tsx}', 'src/**/*.d.ts'],
+      reporter: ['text-summary', 'json-summary', 'lcov'],
+      reportsDirectory: 'coverage/web',
+      // Floor set just below the measured W6-B1 baseline (lines 80.70%,
+      // statements 77.84%, functions 72.71%, branches 69.62%) so coverage can
+      // only ratchet up; raise these when the baseline improves.
+      thresholds: {
+        lines: 80,
+        statements: 77,
+        functions: 72,
+        branches: 69,
+      },
+    },
   },
 });

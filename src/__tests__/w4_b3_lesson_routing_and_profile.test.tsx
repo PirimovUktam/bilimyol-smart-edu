@@ -72,6 +72,7 @@ import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useLessonStore } from '@/app/store/useLessonStore';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
 import * as AuthContextModule from '@/core/context/AuthContext';
+import * as UseAuthModule from '@/core/context/useAuth';
 import { usePreferences } from '@/core/preferences/preferences';
 import { setDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import { resetAllSessionStores } from '@/core/runtime/sessionReset';
@@ -504,7 +505,7 @@ describe('W4-B3 FIX-P2-20 Web Lesson Routing, Vercel Config, and Profile Parity'
       clearSession: vi.fn(),
     });
 
-    vi.spyOn(AuthContextModule, 'useAuth').mockReturnValue({
+    vi.spyOn(UseAuthModule, 'useAuth').mockReturnValue({
       user: null,
       session: null,
       profile: {
@@ -570,7 +571,7 @@ describe('W4-B3 FIX-P2-20 Web Lesson Routing, Vercel Config, and Profile Parity'
       clearSession: vi.fn(),
     });
 
-    vi.spyOn(AuthContextModule, 'useAuth').mockReturnValue({
+    vi.spyOn(UseAuthModule, 'useAuth').mockReturnValue({
       user: null,
       session: null,
       profile: {
@@ -663,7 +664,7 @@ describe('W4-B3 FIX-P2-20 Web Lesson Routing, Vercel Config, and Profile Parity'
       clearSession: vi.fn(),
     });
 
-    vi.spyOn(AuthContextModule, 'useAuth').mockReturnValue({
+    vi.spyOn(UseAuthModule, 'useAuth').mockReturnValue({
       user: null,
       session: null,
       profile: {
@@ -884,7 +885,7 @@ describe('W4-B3 FIX-P2-20 Web Lesson Routing, Vercel Config, and Profile Parity'
       setDemoUser: vi.fn(),
     };
 
-    const useAuthSpy = vi.spyOn(AuthContextModule, 'useAuth').mockReturnValue(authStub);
+    const useAuthSpy = vi.spyOn(UseAuthModule, 'useAuth').mockReturnValue(authStub);
 
     const { rerender } = render(
       <ProfileView

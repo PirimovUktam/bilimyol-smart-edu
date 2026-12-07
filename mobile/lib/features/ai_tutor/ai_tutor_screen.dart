@@ -36,9 +36,14 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
   bool _isSending = false;
   bool _isGeneratingLesson = false;
   int _requestGeneration = 0;
-  String? _streamingMessageId;
-  int _streamingVisibleLength = 0;
+  // Typewriter reveal state lives in leaf-scoped notifiers so each tick only
+  // rebuilds the streaming YolchiBubble, never the whole AITutorScreen/Scaffold.
+  final ValueNotifier<String?> _streamingMessageId = ValueNotifier<String?>(null);
+  final ValueNotifier<int> _streamingVisibleLength = ValueNotifier<int>(0);
   Timer? _streamingTimer;
+  bool _revealScrollScheduled = false;
+
+  static const Duration _streamingTick = Duration(milliseconds: 32);
 
   AITutorChatScope _resolveChatScope({required bool watch}) {
     final authScope = watch
@@ -83,6 +88,9 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
   @override
   void dispose() {
     _streamingTimer?.cancel();
+    _streamingTimer = null;
+    _streamingMessageId.dispose();
+    _streamingVisibleLength.dispose();
     _controller.dispose();
     _scrollController.dispose();
     super.dispose();
@@ -103,46 +111,58 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
         scrollToBottomSmart(
           _scrollController,
           force: force,
-          disableAnimations: disableAnimations,
+          // While a reveal is growing the list every tick, animating toward a
+          // moving maxScrollExtent would be immediately superseded; jump instead.
+          disableAnimations:
+              disableAnimations || _streamingMessageId.value != null,
         );
       }
     });
   }
 
+  /// Keeps the growing streaming bubble pinned to the bottom with a single
+  /// post-frame `jumpTo` per frame instead of stacking 150ms `animateTo` calls.
+  void _followRevealToBottom() {
+    if (_revealScrollScheduled) return;
+    _revealScrollScheduled = true;
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      _revealScrollScheduled = false;
+      if (!mounted) return;
+      scrollToBottomSmart(_scrollController, disableAnimations: true);
+    });
+  }
+
   void _startStreamingReveal(String msgId, String fullText) {
     _streamingTimer?.cancel();
+    _streamingTimer = null;
     final disableAnimations =
         MediaQuery.maybeDisableAnimationsOf(context) ?? false;
     if (disableAnimations || fullText.length <= 16) {
-      setState(() {
-        _streamingMessageId = null;
-      });
+      _streamingMessageId.value = null;
       return;
     }
 
-    setState(() {
-      _streamingMessageId = msgId;
-      _streamingVisibleLength = 12.clamp(0, fullText.length);
-    });
+    _streamingVisibleLength.value = 12.clamp(0, fullText.length);
+    _streamingMessageId.value = msgId;
 
-    final step = ((fullText.length / 18).ceil()).clamp(4, 28);
-    _streamingTimer = Timer.periodic(const Duration(milliseconds: 16), (timer) {
+    // 32ms ticks with a doubled step keep the ~0.3s reveal duration of the
+    // previous 16ms/60Hz timer while halving the work per second.
+    final step = ((fullText.length / 9).ceil()).clamp(8, 56);
+    _streamingTimer = Timer.periodic(_streamingTick, (timer) {
       if (!mounted) {
         timer.cancel();
         return;
       }
-      final nextLen = _streamingVisibleLength + step;
+      final nextLen = _streamingVisibleLength.value + step;
       if (nextLen >= fullText.length) {
         timer.cancel();
-        setState(() {
-          _streamingMessageId = null;
-        });
+        _streamingTimer = null;
+        _streamingVisibleLength.value = fullText.length;
+        _streamingMessageId.value = null;
         _scrollToBottom(force: true);
       } else {
-        setState(() {
-          _streamingVisibleLength = nextLen;
-        });
-        _scrollToBottom(force: false);
+        _streamingVisibleLength.value = nextLen;
+        _followRevealToBottom();
       }
     });
   }
@@ -538,31 +558,59 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
                           final resolvedText = msg.id == 'welcome_0'
                               ? s.aiTutorWelcomeMessage
                               : msg.text;
-                          final isStreaming = _streamingMessageId == msg.id;
-                          final visibleText = isStreaming
-                              ? resolvedText.substring(
-                                  0,
-                                  _streamingVisibleLength.clamp(
-                                    0,
-                                    resolvedText.length,
-                                  ),
-                                )
-                              : resolvedText;
-                          return YolchiBubble(
-                            key: ValueKey(msg.id),
-                            id: msg.id,
-                            message: visibleText,
-                            isYolchi: msg.isAI,
-                            isStreaming: isStreaming,
-                            isError: msg.isError,
-                            time: msg.time,
-                            uiLocale: lang,
-                            showHelpfulAction:
-                                msg.isAI && !msg.isError && msg.id != 'welcome_0',
-                            isHelpful:
-                                chatState.helpfulMessageIds.contains(msg.id),
-                            onToggleHelpful: () =>
-                                chatNotifier.toggleHelpful(msg.id),
+                          YolchiBubble buildBubble({
+                            required String text,
+                            required bool isStreaming,
+                          }) {
+                            return YolchiBubble(
+                              key: ValueKey(msg.id),
+                              id: msg.id,
+                              message: text,
+                              isYolchi: msg.isAI,
+                              isStreaming: isStreaming,
+                              isError: msg.isError,
+                              time: msg.time,
+                              uiLocale: lang,
+                              showHelpfulAction: msg.isAI &&
+                                  !msg.isError &&
+                                  msg.id != 'welcome_0',
+                              isHelpful:
+                                  chatState.helpfulMessageIds.contains(msg.id),
+                              onToggleHelpful: () =>
+                                  chatNotifier.toggleHelpful(msg.id),
+                            );
+                          }
+
+                          if (!msg.isAI) {
+                            return buildBubble(
+                              text: resolvedText,
+                              isStreaming: false,
+                            );
+                          }
+                          return ValueListenableBuilder<String?>(
+                            valueListenable: _streamingMessageId,
+                            builder: (context, streamingId, _) {
+                              if (streamingId != msg.id) {
+                                return buildBubble(
+                                  text: resolvedText,
+                                  isStreaming: false,
+                                );
+                              }
+                              return ValueListenableBuilder<int>(
+                                valueListenable: _streamingVisibleLength,
+                                builder: (context, visibleLength, _) =>
+                                    buildBubble(
+                                      text: resolvedText.substring(
+                                        0,
+                                        visibleLength.clamp(
+                                          0,
+                                          resolvedText.length,
+                                        ),
+                                      ),
+                                      isStreaming: true,
+                                    ),
+                              );
+                            },
                           );
                         },
                       );

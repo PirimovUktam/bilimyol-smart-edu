@@ -13,7 +13,7 @@ import {
   getPreloadedInteractiveLessonView,
   loadInteractiveLessonViewModule,
 } from '@/app/router/routePrefetch';
-import * as AuthContextModule from '@/core/context/AuthContext';
+import * as UseAuthModule from '@/core/context/useAuth';
 import { activeLearningTracker } from '@/core/services/ActiveLearningTracker';
 import { SubmitReinforcementUseCase } from '@/domain/usecases/SubmitReinforcementUseCase';
 import { GetRoadmapUseCase } from '@/domain/usecases/GetRoadmapUseCase';
@@ -1206,7 +1206,7 @@ describe('W5-B4 FIX-P1-50 & FIX-P2-26 Web Network Waterfall & Contract Regressio
       error: null,
     });
 
-    vi.spyOn(AuthContextModule, 'useAuth').mockReturnValue({
+    vi.spyOn(UseAuthModule, 'useAuth').mockReturnValue({
       user: { id: 'user-w5b4', email: 'aziza@example.invalid' } as never,
       session: { access_token: 'jwt-w5b4', user: { id: 'user-w5b4' } } as never,
       profile: {
@@ -1451,7 +1451,7 @@ describe('W5-B4 FIX-P1-50 & FIX-P2-26 Web Network Waterfall & Contract Regressio
       const { useCourseStore: isolatedCourseStore } = await import('@/app/store/useCourseStore');
       const { useLessonStore: isolatedLessonStore } = await import('@/app/store/useLessonStore');
       const { useRoadmapStore: isolatedRoadmapStore } = await import('@/app/store/useRoadmapStore');
-      const AuthCtxIso = await import('@/core/context/AuthContext');
+      const AuthCtxIso = await import('@/core/context/useAuth');
       const { AppRouter: IsolatedAppRouter } = await import('@/app/router/AppRouter');
       const {
         clearWorkspaceBootstrap: isolatedClearBootstrap,

@@ -14,32 +14,70 @@ concurrency:
 
 jobs:
   web:
-    name: Web — typecheck, lint, tests, build, e2e
+    name: Web — typecheck, lint, validators, coverage, build, e2e
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
+    env:
+      # Deterministic location for E2E logs/screenshots (uploaded only on failure).
+      QA_SCREENSHOT_DIR: artifacts/e2e/screenshots/journey
+      TOUR_RENDER_DIR: artifacts/e2e/screenshots/product-tour
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           # Node 22+ is required: @supabase/realtime-js needs a native WebSocket.
           node-version: 22
           cache: npm
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: '3.12'
       - name: Install dependencies
         run: npm ci
       - name: Type check
         run: npm run typecheck
       - name: Type check tests
         run: npm run typecheck:tests
-      - name: Lint
+      - name: Lint (warnings are errors)
         run: npm run lint
-      - name: Unit / integration tests
-        run: npm test
+      - name: English curriculum schema validator
+        run: npm run validate:english
+      - name: All-subject curriculum validator
+        run: npm run validate:curricula
+      - name: English media verifier
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends ffmpeg
+          npm run verify:english-media
+      - name: Unit / integration tests with coverage floor
+        run: npm run test:coverage
+      - name: Upload Web coverage report
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: web-coverage
+          path: coverage/web
+          if-no-files-found: warn
+          retention-days: 14
       - name: Production build
         run: npm run build
       - name: Install Playwright (chromium)
         run: npx playwright install --with-deps chromium
       - name: End-to-end learning journey
-        run: npm run test:e2e
+        shell: bash
+        run: |
+          set -o pipefail
+          mkdir -p artifacts/e2e/logs
+          npm run test:e2e 2>&1 | tee artifacts/e2e/logs/test-e2e.log
+      - name: Upload E2E logs and screenshots
+        if: failure()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: e2e-failure-artifacts
+          path: artifacts/e2e
+          if-no-files-found: warn
+          retention-days: 14
 
   edge-functions:
     name: Edge Functions — deno check, deno test
@@ -63,8 +101,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 22
           cache: npm
@@ -107,8 +147,10 @@ jobs:
       run:
         working-directory: mobile
     steps:
-      - uses: actions/checkout@v4
-      - uses: subosito/flutter-action@v2
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
         with:
           # Pin the toolchain the project is developed against. A newer beta
           # introduces material.dart deprecation infos that fail `analyze`.
@@ -119,8 +161,11 @@ jobs:
         run: flutter pub get --enforce-lockfile
       - name: Analyze (strict)
         run: flutter analyze --fatal-infos
-      - name: Tests
-        run: flutter test
+      - name: Tests with coverage
+        run: flutter test --coverage
+      - name: Flutter line-coverage floor
+        # Floor set just below the measured W6-B1 baseline (87.49% lines); see scripts/check-lcov-floor.mjs.
+        run: node ../scripts/check-lcov-floor.mjs coverage/lcov.info 87
 
   mobile-release:
     name: Mobile — signed production APK release
@@ -132,7 +177,9 @@ jobs:
       run:
         working-directory: mobile
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
       - name: Check required release secrets
         id: release_gate
         shell: bash
@@ -186,7 +233,7 @@ jobs:
             fi
           fi
           echo "ready=true" >> "$GITHUB_OUTPUT"
-      - uses: subosito/flutter-action@v2
+      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
         if: steps.release_gate.outputs.ready == 'true'
         with:
           flutter-version: '3.45.0-0.1.pre'
@@ -255,7 +302,7 @@ jobs:
           fi
       - name: Upload release APK artifact
         if: steps.release_gate.outputs.ready == 'true' && github.event_name == 'push' && github.ref == 'refs/heads/main'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: bilimyol-mobile-release-apk
           path: mobile/build/app/outputs/flutter-apk/app-release.apk

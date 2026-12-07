@@ -31,7 +31,7 @@ import { useCourseStore } from '@/app/store/useCourseStore';
 import { foundationLessons } from '@/domain/personalization/learningStart';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
-import { useAuth } from '@/core/context/AuthContext';
+import { useAuth } from '@/core/context/useAuth';
 import { isLessonCourseMismatch } from '@/app/router/lessonResolution';
 import { getLocalizedCourseTitle } from '@/domain/entities/Course';
 import { isFormativeAILesson } from '@/domain/entities/Lesson';

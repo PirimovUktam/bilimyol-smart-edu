@@ -1,6 +1,6 @@
 import { useTranslation } from '@/core/locales/useTranslation';
 import { ArrowRight, BarChart3, BookOpen, Check, Compass, Layers, Sparkles, Target, Zap } from 'lucide-react';
-import { useAuth } from '@/core/context/AuthContext';
+import { useAuth } from '@/core/context/useAuth';
 import { isWebDemoModeAllowed } from '@/core/runtime/demoRuntime';
 import { BilimYolLogo } from '@/presentation/components/BilimYolLogo';
 import { Button } from '@/presentation/components/Button';

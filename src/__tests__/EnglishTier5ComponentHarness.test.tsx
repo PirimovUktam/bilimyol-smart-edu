@@ -95,7 +95,7 @@ vi.mock('@/core/locales/useTranslation', () => ({
     message('uz', key, values),
 }));
 
-vi.mock('@/core/context/AuthContext', () => ({
+vi.mock('@/core/context/useAuth', () => ({
   useAuth: () => ({
     profile: { id: 'guest_user_01', role: 'learner' },
     session: null,

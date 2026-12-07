@@ -36,7 +36,7 @@ async function loadLessonStore(): Promise<LessonStoreHook> {
   }
   return loadedLessonStore;
 }
-import { useAuth } from '@/core/context/AuthContext';
+import { useAuth } from '@/core/context/useAuth';
 import { learningDate } from '@/core/utils/learningDate';
 import {
   foundationLessons,

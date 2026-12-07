@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { ArrowLeft } from 'lucide-react';
-import { useAuth, type AuthCallbackResult } from '@/core/context/AuthContext';
+import { useAuth, type AuthCallbackResult } from '@/core/context/useAuth';
 import { useTranslation } from '@/core/locales/useTranslation';
 import { Button } from '@/presentation/components/Button';
 import { SectionState } from '@/presentation/components/SectionState';

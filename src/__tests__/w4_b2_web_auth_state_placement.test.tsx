@@ -236,10 +236,8 @@ vi.mock('../core/config/supabase', () => ({
   },
 }));
 
-import {
-  AuthProvider,
-  useAuth,
-} from '../core/context/AuthContext';
+import { AuthProvider } from '../core/context/AuthContext';
+import { useAuth } from '../core/context/useAuth';
 import { parseAuthCallbackLocation } from '../core/utils/authCallback';
 import { AppRouter } from '../app/router/AppRouter';
 import { SupabaseLearnerRepository, supabaseLearnerRepository } from '../data/repositories/SupabaseLearnerRepository';

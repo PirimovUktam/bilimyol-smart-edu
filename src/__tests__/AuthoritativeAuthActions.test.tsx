@@ -1,7 +1,8 @@
 import React from 'react';
 import { renderToString } from 'react-dom/server';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { AuthProvider, useAuth } from '../core/context/AuthContext';
+import { AuthProvider } from '../core/context/AuthContext';
+import { useAuth } from '../core/context/useAuth';
 import { isDemoRuntimeActive, setDemoRuntimeActive } from '../core/runtime/demoRuntime';
 
 const backend = vi.hoisted(() => ({

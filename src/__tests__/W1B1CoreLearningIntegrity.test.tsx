@@ -416,7 +416,8 @@ describe('W1-B1 Core Learning Integrity (FIX-P0-24, FIX-P1-55, FIX-P2-23)', () =
       },
     }));
 
-    const { AuthProvider, useAuth } = await import('@/core/context/AuthContext');
+    const { AuthProvider } = await import('@/core/context/AuthContext');
+    const { useAuth } = await import('@/core/context/useAuth');
     let captured!: ReturnType<typeof useAuth>;
     function Probe() {
       captured = useAuth();

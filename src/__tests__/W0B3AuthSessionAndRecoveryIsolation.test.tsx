@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import type { Session } from '@supabase/supabase-js';
+import type { AuthContextType } from '@/core/context/useAuth';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
 function makeJwt(payload: Record<string, unknown>): string {
@@ -209,7 +210,7 @@ describe('W0-B3 Web PKCE, /reset-password lock, logout cache purge & admin getUs
 
   afterEach(() => {
     vi.doUnmock('@/core/config/supabase');
-    vi.doUnmock('@/core/context/AuthContext');
+    vi.doUnmock('@/core/context/useAuth');
     vi.doUnmock('@/core/locales/useTranslation');
     vi.unstubAllGlobals();
     vi.resetModules();
@@ -336,6 +337,7 @@ describe('W0-B3 Web PKCE, /reset-password lock, logout cache purge & admin getUs
     }));
 
     const authMod = await import('@/core/context/AuthContext');
+    const recoveryMod = await import('@/core/context/authRecoveryState');
     expect(authMod.RECOVERY_USER_STORAGE_KEY).toBe('bilimyol_recovery_user_id');
 
     const recoverySession = makeSession(
@@ -361,10 +363,10 @@ describe('W0-B3 Web PKCE, /reset-password lock, logout cache purge & admin getUs
     );
 
     // Pure helper checks
-    expect(authMod.hasUnresolvedRecoveryAmrClaim(recoverySession)).toBe(true);
-    expect(authMod.hasUnresolvedRecoveryAmrClaim(normalPasswordSession)).toBe(false);
+    expect(recoveryMod.hasUnresolvedRecoveryAmrClaim(recoverySession)).toBe(true);
+    expect(recoveryMod.hasUnresolvedRecoveryAmrClaim(normalPasswordSession)).toBe(false);
     expect(
-      authMod.hasUnresolvedRecoveryAmrClaim(
+      recoveryMod.hasUnresolvedRecoveryAmrClaim(
         makeSession('user-rec', 'user-rec@bilimyol.test', [
           { method: 'recovery', timestamp: 100 },
           { method: 'password', timestamp: 200 },
@@ -372,14 +374,14 @@ describe('W0-B3 Web PKCE, /reset-password lock, logout cache purge & admin getUs
       ),
     ).toBe(false);
     expect(
-      authMod.resolveInitialOrEventRecoveryState({
+      recoveryMod.resolveInitialOrEventRecoveryState({
         event: 'INITIAL_SESSION',
         session: recoverySession,
         storedRecoveryUserId: 'user-rec',
       }),
     ).toMatchObject({ isPasswordRecovery: true, recoveryUserId: 'user-rec' });
     expect(
-      authMod.resolveInitialOrEventRecoveryState({
+      recoveryMod.resolveInitialOrEventRecoveryState({
         event: 'INITIAL_SESSION',
         session: normalPasswordSession,
         storedRecoveryUserId: null,
@@ -392,7 +394,7 @@ describe('W0-B3 Web PKCE, /reset-password lock, logout cache purge & admin getUs
     const renderTab1 = () => {
       const el = withReactHookDispatcher(reactMod, hooksTab1, () =>
         authMod.AuthProvider({ children: null }),
-      ) as { props: { value: ReturnType<typeof authMod.useAuth> } };
+      ) as { props: { value: AuthContextType } };
       hooksTab1.flushEffects();
       return el.props.value;
     };
@@ -414,7 +416,7 @@ describe('W0-B3 Web PKCE, /reset-password lock, logout cache purge & admin getUs
     const renderF5 = () => {
       const el = withReactHookDispatcher(reactMod, hooksF5, () =>
         authMod.AuthProvider({ children: null }),
-      ) as { props: { value: ReturnType<typeof authMod.useAuth> } };
+      ) as { props: { value: AuthContextType } };
       hooksF5.flushEffects();
       return el.props.value;
     };
@@ -429,7 +431,7 @@ describe('W0-B3 Web PKCE, /reset-password lock, logout cache purge & admin getUs
     const renderTab2 = () => {
       const el = withReactHookDispatcher(reactMod, hooksTab2, () =>
         authMod.AuthProvider({ children: null }),
-      ) as { props: { value: ReturnType<typeof authMod.useAuth> } };
+      ) as { props: { value: AuthContextType } };
       hooksTab2.flushEffects();
       return el.props.value;
     };
@@ -467,7 +469,7 @@ describe('W0-B3 Web PKCE, /reset-password lock, logout cache purge & admin getUs
     const renderNormal = () => {
       const el = withReactHookDispatcher(reactMod, hooksNormal, () =>
         authMod.AuthProvider({ children: null }),
-      ) as { props: { value: ReturnType<typeof authMod.useAuth> } };
+      ) as { props: { value: AuthContextType } };
       hooksNormal.flushEffects();
       return el.props.value;
     };
@@ -511,7 +513,7 @@ describe('W0-B3 Web PKCE, /reset-password lock, logout cache purge & admin getUs
     const renderFallback = () => {
       const el = withReactHookDispatcher(reactMod, hooksFallback, () =>
         authMod.AuthProvider({ children: null }),
-      ) as { props: { value: ReturnType<typeof authMod.useAuth> } };
+      ) as { props: { value: AuthContextType } };
       hooksFallback.flushEffects();
       return el.props.value;
     };
@@ -553,7 +555,7 @@ describe('W0-B3 Web PKCE, /reset-password lock, logout cache purge & admin getUs
       updatePassword: vi.fn(async () => ({ error: null })),
     };
 
-    vi.doMock('@/core/context/AuthContext', () => ({
+    vi.doMock('@/core/context/useAuth', () => ({
       useAuth: () => authMockState,
     }));
     vi.doMock('@/core/locales/useTranslation', () => ({
@@ -566,12 +568,13 @@ describe('W0-B3 Web PKCE, /reset-password lock, logout cache purge & admin getUs
     const reactMod = await import('react');
     const routerMod = await import('@/app/router/AppRouter');
     const resetViewMod = await import('@/features/auth/ResetPasswordView');
+    const recoveryExitMod = await import('@/features/auth/recoveryExit');
 
     // Pure helper contract for ResetPasswordView exit sign-out
-    expect(resetViewMod.shouldSignOutOnRecoveryExit({ isPasswordRecovery: true, done: false, hasSession: false })).toBe(true);
-    expect(resetViewMod.shouldSignOutOnRecoveryExit({ isPasswordRecovery: false, done: true, hasSession: false })).toBe(true);
-    expect(resetViewMod.shouldSignOutOnRecoveryExit({ isPasswordRecovery: false, done: false, hasSession: true })).toBe(true);
-    expect(resetViewMod.shouldSignOutOnRecoveryExit({ isPasswordRecovery: false, done: false, hasSession: false })).toBe(false);
+    expect(recoveryExitMod.shouldSignOutOnRecoveryExit({ isPasswordRecovery: true, done: false, hasSession: false })).toBe(true);
+    expect(recoveryExitMod.shouldSignOutOnRecoveryExit({ isPasswordRecovery: false, done: true, hasSession: false })).toBe(true);
+    expect(recoveryExitMod.shouldSignOutOnRecoveryExit({ isPasswordRecovery: false, done: false, hasSession: true })).toBe(true);
+    expect(recoveryExitMod.shouldSignOutOnRecoveryExit({ isPasswordRecovery: false, done: false, hasSession: false })).toBe(false);
 
     // Frame-1 AppRouter check on /admin while isPasswordRecovery = true: must NOT render AdminDashboardView and must redirect to /reset-password
     const hooksAdmin = createHookDispatcher();

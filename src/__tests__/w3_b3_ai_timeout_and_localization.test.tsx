@@ -42,7 +42,7 @@ vi.mock('@/core/config/supabase', () => ({
   },
 }));
 
-vi.mock('@/core/context/AuthContext', () => ({
+vi.mock('@/core/context/useAuth', () => ({
   useAuth: () => ({
     user: null,
     session: null,

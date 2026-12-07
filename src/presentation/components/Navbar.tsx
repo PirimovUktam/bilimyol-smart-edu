@@ -16,7 +16,7 @@ import {
   Trophy,
 } from 'lucide-react';
 import { useCourseStore } from '@/app/store/useCourseStore';
-import { useAuth } from '@/core/context/AuthContext';
+import { useAuth } from '@/core/context/useAuth';
 import type { AppView } from '@/app/router/AppRouter';
 import { Avatar } from './Avatar';
 import { BilimYolLogo } from './BilimYolLogo';

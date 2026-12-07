@@ -646,7 +646,7 @@ describe('W0-B2 UI async lifecycle & error boundary resilience', () => {
   afterEach(() => {
     vi.doUnmock('@/data/datasources/english/flashcards');
     vi.doUnmock('@/features/ai-tutor/YolchiAIChatView');
-    vi.doUnmock('@/core/context/AuthContext');
+    vi.doUnmock('@/core/context/useAuth');
     vi.unstubAllGlobals();
     vi.resetModules();
   });
@@ -917,7 +917,7 @@ describe('W0-B2 UI async lifecycle & error boundary resilience', () => {
       },
     }));
 
-    vi.doMock('@/core/context/AuthContext', () => ({
+    vi.doMock('@/core/context/useAuth', () => ({
       useAuth: () => ({ account: { id: 'student-1', role: 'student', firstName: 'Ali', lastName: 'Vali' } }),
     }));
 

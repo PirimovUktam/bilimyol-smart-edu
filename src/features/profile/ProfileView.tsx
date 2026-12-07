@@ -2,7 +2,7 @@ import { translate as t } from '@/core/locales/useTranslation';
 import { useTranslation } from '@/core/locales/useTranslation';
 import { useEffect, useState, type FormEvent } from 'react';
 import { Bell, BookOpen, Compass, KeyRound, LogOut, RotateCcw, Save, ShieldCheck, Sparkles } from 'lucide-react';
-import { useAuth } from '@/core/context/AuthContext';
+import { useAuth } from '@/core/context/useAuth';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useCourseStore } from '@/app/store/useCourseStore';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';

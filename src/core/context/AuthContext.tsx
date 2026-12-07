@@ -1,5 +1,5 @@
 import { LocalizedError } from '@/core/locales/LocalizedError';
-import React, { createContext, useContext, useEffect, useState, useCallback, useMemo, useRef } from 'react';
+import React, { useEffect, useState, useCallback, useMemo, useRef } from 'react';
 import type { User, Session } from '@supabase/supabase-js';
 import * as supabaseModule from '../config/supabase';
 import { isSupabaseConfigured } from '../config/supabase';
@@ -29,41 +29,33 @@ import { isDemoRuntimeActive, isWebDemoModeAllowed, setDemoRuntimeActive } from 
 import { clearTutorHistory } from '@/core/runtime/tutorHistory';
 import { authError } from '@/core/utils/authErrors';
 import { parseAuthCallbackLocation, type ParsedAuthCallbackParams } from '@/core/utils/authCallback';
-import { isPlainRecord } from '@/core/utils/typeGuards';
+import {
+  AuthContext,
+  type AuthCallbackResult,
+  type AuthContextType,
+  type UserProfile,
+} from './authContextValue';
+import {
+  decodeJwtPayload,
+  extractAmrEntries,
+  parseClearedToken,
+  resolveInitialOrEventRecoveryState,
+  type ClearedRecoveryClaim,
+  type ClearedRecoveryToken,
+} from './authRecoveryState';
 
-export interface UserProfile {
-  id: string;
-  firstName: string;
-  lastName: string;
-  email: string;
-  avatarUrl?: string;
-  role?: 'student' | 'admin';
-}
-
-export type AuthCallbackResult =
-  | { status: 'authenticated'; isPasswordRecovery: boolean; duplicate?: boolean }
-  | { status: 'error'; reason: 'expired' | 'malformed' | 'missing' | 'unavailable' | 'failed'; message?: string };
+// Type-only re-exports keep existing `import type { ... } from '@/core/context/AuthContext'`
+// call sites working; runtime helpers live in non-component modules (useAuth.ts,
+// authRecoveryState.ts) so this file only exports the AuthProvider component (Fast Refresh).
+export type { AuthCallbackResult, UserProfile } from './authContextValue';
+export type {
+  ClearedRecoveryClaim,
+  ClearedRecoveryToken,
+  ResolveRecoveryStateInput,
+  ResolveRecoveryStateResult,
+} from './authRecoveryState';
 
 const CALLBACK_DONE_STORAGE_KEY = 'bilimyol_auth_callback_done';
-
-interface AuthContextType {
-  user: User | null;
-  session: Session | null;
-  profile: UserProfile | null;
-  isLoading: boolean;
-  isDemoMode: boolean;
-  isPasswordRecovery: boolean;
-  signIn: (email: string, password: string) => Promise<{ error: Error | null; profile?: UserProfile | null }>;
-  signUp: (email: string, password: string, firstName: string, lastName: string) => Promise<{ error: Error | null; requiresEmailConfirmation?: boolean }>;
-  signOut: (scope?: 'local' | 'global') => Promise<void>;
-  resetPassword: (email: string) => Promise<{ error: Error | null }>;
-  resendConfirmation: (email: string) => Promise<{ error: Error | null }>;
-  updatePassword: (newPassword: string) => Promise<{ error: Error | null }>;
-  updateProfile: (data: Partial<UserProfile>) => Promise<{ error: Error | null }>;
-  refreshProfile: () => Promise<UserProfile | null>;
-  completeAuthCallback: (location?: Pick<Location, 'pathname' | 'search' | 'hash'>) => Promise<AuthCallbackResult>;
-  setDemoUser: () => void;
-}
 
 const defaultDemoProfile: UserProfile = {
   id: 'guest_user_01',
@@ -76,150 +68,6 @@ const defaultDemoProfile: UserProfile = {
 
 export const RECOVERY_USER_STORAGE_KEY = 'bilimyol_recovery_user_id';
 const CLEARED_RECOVERY_STORAGE_KEY = 'bilimyol_recovery_cleared_claim';
-
-export interface ClearedRecoveryClaim {
-  userId?: string;
-  accessToken?: string;
-  recoveryTimestamp?: number;
-  clearedAt?: number;
-}
-
-export type ClearedRecoveryToken = string | number | ClearedRecoveryClaim | null;
-
-export interface ResolveRecoveryStateInput {
-  event: string;
-  session: Session | null;
-  storedRecoveryUserId: string | null;
-  clearedToken?: ClearedRecoveryToken;
-}
-
-export interface ResolveRecoveryStateResult {
-  isPasswordRecovery: boolean;
-  recoveryUserId: string | null;
-  clearClearedMarker: boolean;
-}
-
-interface NormalizedAmrEntry {
-  method: string;
-  timestamp: number;
-}
-
-function decodeJwtPayload(token: string | undefined | null): Record<string, unknown> | null {
-  if (!token || typeof token !== 'string') return null;
-  const parts = token.split('.');
-  if (parts.length < 2) return null;
-  try {
-    const normalized = parts[1].replace(/-/g, '+').replace(/_/g, '/');
-    const padded = normalized.padEnd(normalized.length + ((4 - (normalized.length % 4)) % 4), '=');
-    const json = typeof globalThis.atob === 'function'
-      ? globalThis.atob(padded)
-      : Buffer.from(padded, 'base64').toString('utf8');
-    const parsed = JSON.parse(json) as unknown;
-    return isPlainRecord(parsed) ? parsed : null;
-  } catch {
-    return null;
-  }
-}
-
-function extractAmrEntries(session: Session | null, payload: Record<string, unknown> | null): NormalizedAmrEntry[] {
-  const rawAmr = payload?.amr ?? (session as { amr?: unknown } | null)?.amr;
-  if (!Array.isArray(rawAmr)) return [];
-  const entries: NormalizedAmrEntry[] = [];
-  for (const item of rawAmr) {
-    if (typeof item === 'string' && item) {
-      entries.push({ method: item, timestamp: 0 });
-    } else if (item && typeof item === 'object' && typeof (item as { method?: unknown }).method === 'string') {
-      const ts = (item as { timestamp?: unknown }).timestamp;
-      entries.push({
-        method: (item as { method: string }).method,
-        timestamp: typeof ts === 'number' && Number.isFinite(ts) ? ts : 0,
-      });
-    }
-  }
-  return entries;
-}
-
-function parseClearedToken(clearedToken?: ClearedRecoveryToken): ClearedRecoveryClaim | null {
-  if (clearedToken === undefined || clearedToken === null) return null;
-  if (typeof clearedToken === 'number' && Number.isFinite(clearedToken)) {
-    return { clearedAt: clearedToken };
-  }
-  if (typeof clearedToken === 'string') {
-    const trimmed = clearedToken.trim();
-    if (!trimmed) return null;
-    if (trimmed.startsWith('{')) {
-      try {
-        const parsed = JSON.parse(trimmed) as unknown;
-        if (isPlainRecord(parsed)) return parsed as ClearedRecoveryClaim;
-      } catch { /* Treat as raw access token when not JSON. */ }
-    }
-    return { accessToken: trimmed };
-  }
-  if (typeof clearedToken === 'object') return clearedToken;
-  return null;
-}
-
-export function hasUnresolvedRecoveryAmrClaim(
-  session: Session | null,
-  clearedToken?: ClearedRecoveryToken,
-): boolean {
-  if (!session?.user?.id) return false;
-  const payload = decodeJwtPayload(session.access_token);
-  const entries = extractAmrEntries(session, payload);
-  const recoveryEntries = entries.filter((entry) => entry.method === 'recovery');
-  if (recoveryEntries.length === 0) return false;
-
-  const latestRecoveryTs = Math.max(...recoveryEntries.map((entry) => entry.timestamp));
-  const hasNewerPasswordAuth = entries.some(
-    (entry) => entry.method === 'password' && entry.timestamp > latestRecoveryTs,
-  );
-  if (hasNewerPasswordAuth) return false;
-
-  const cleared = parseClearedToken(clearedToken);
-  if (cleared && (!cleared.userId || cleared.userId === session.user.id)) {
-    if (cleared.accessToken && session.access_token === cleared.accessToken) {
-      return false;
-    }
-    if (
-      typeof cleared.recoveryTimestamp === 'number' &&
-      Number.isFinite(cleared.recoveryTimestamp) &&
-      latestRecoveryTs > 0 &&
-      latestRecoveryTs <= cleared.recoveryTimestamp
-    ) {
-      return false;
-    }
-    if (typeof cleared.clearedAt === 'number' && Number.isFinite(cleared.clearedAt)) {
-      if (latestRecoveryTs > 0 && latestRecoveryTs <= cleared.clearedAt) {
-        return false;
-      }
-      const iat = typeof payload?.iat === 'number' && Number.isFinite(payload.iat) ? payload.iat : undefined;
-      if (latestRecoveryTs === 0 && (iat === undefined || iat <= cleared.clearedAt)) {
-        return false;
-      }
-    }
-  }
-
-  return true;
-}
-
-export function resolveInitialOrEventRecoveryState({
-  event,
-  session,
-  storedRecoveryUserId,
-  clearedToken,
-}: ResolveRecoveryStateInput): ResolveRecoveryStateResult {
-  if (event === 'SIGNED_OUT' || !session?.user?.id) {
-    return { isPasswordRecovery: false, recoveryUserId: null, clearClearedMarker: false };
-  }
-  const userId = session.user.id;
-  if (event === 'PASSWORD_RECOVERY') {
-    return { isPasswordRecovery: true, recoveryUserId: userId, clearClearedMarker: true };
-  }
-  if (storedRecoveryUserId === userId || hasUnresolvedRecoveryAmrClaim(session, clearedToken)) {
-    return { isPasswordRecovery: true, recoveryUserId: userId, clearClearedMarker: false };
-  }
-  return { isPasswordRecovery: false, recoveryUserId: null, clearClearedMarker: false };
-}
 
 function readStorageWithFallback(key: string): string | null {
   try {
@@ -330,8 +178,6 @@ function hasPersistedOrCallbackSupabaseAuth(): boolean {
   }
   return false;
 }
-
-const AuthContext = createContext<AuthContextType | undefined>(undefined);
 
 export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [needsBootAuthCheck] = useState<boolean>(() => hasPersistedOrCallbackSupabaseAuth());
@@ -1312,10 +1158,3 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   );
 };
 
-export const useAuth = () => {
-  const context = useContext(AuthContext);
-  if (!context) {
-    throw new Error('useAuth must be used within an AuthProvider');
-  }
-  return context;
-};
