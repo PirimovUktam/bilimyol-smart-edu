@@ -1,5 +1,6 @@
 import 'dart:async';
 
+import 'package:flutter/foundation.dart' show ValueListenable;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -40,10 +41,28 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
   // rebuilds the streaming YolchiBubble, never the whole AITutorScreen/Scaffold.
   final ValueNotifier<String?> _streamingMessageId = ValueNotifier<String?>(null);
   final ValueNotifier<int> _streamingVisibleLength = ValueNotifier<int>(0);
+  AITutorChatScope? _activeChatScope;
+  AITutorChatScope? _streamingScope;
   Timer? _streamingTimer;
   bool _revealScrollScheduled = false;
 
   static const Duration _streamingTick = Duration(milliseconds: 32);
+
+  void _stopStreamingReveal({bool deferNotify = false}) {
+    _streamingTimer?.cancel();
+    _streamingTimer = null;
+    _streamingScope = null;
+    if (_streamingMessageId.value == null) return;
+    if (deferNotify) {
+      scheduleMicrotask(() {
+        if (mounted && _streamingScope == null && _streamingMessageId.value != null) {
+          _streamingMessageId.value = null;
+        }
+      });
+    } else {
+      _streamingMessageId.value = null;
+    }
+  }
 
   AITutorChatScope _resolveChatScope({required bool watch}) {
     final authScope = watch
@@ -132,31 +151,51 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
     });
   }
 
-  void _startStreamingReveal(String msgId, String fullText) {
+  void _startStreamingReveal(
+    String msgId,
+    String fullText,
+    AITutorChatScope scope,
+  ) {
     _streamingTimer?.cancel();
     _streamingTimer = null;
     final disableAnimations =
         MediaQuery.maybeDisableAnimationsOf(context) ?? false;
     if (disableAnimations || fullText.length <= 16) {
+      _streamingScope = null;
       _streamingMessageId.value = null;
       return;
     }
 
-    _streamingVisibleLength.value = 12.clamp(0, fullText.length);
+    _streamingScope = scope;
+    _streamingVisibleLength.value = _clampUtf16Boundary(
+      fullText,
+      12.clamp(0, fullText.length),
+    );
     _streamingMessageId.value = msgId;
 
     // 32ms ticks with a doubled step keep the ~0.3s reveal duration of the
     // previous 16ms/60Hz timer while halving the work per second.
     final step = ((fullText.length / 9).ceil()).clamp(8, 56);
     _streamingTimer = Timer.periodic(_streamingTick, (timer) {
-      if (!mounted) {
+      if (!mounted || _streamingScope != _activeChatScope) {
         timer.cancel();
+        if (identical(_streamingTimer, timer)) {
+          _streamingTimer = null;
+          _streamingScope = null;
+          if (mounted) {
+            _streamingMessageId.value = null;
+          }
+        }
         return;
       }
-      final nextLen = _streamingVisibleLength.value + step;
+      final nextLen = _clampUtf16Boundary(
+        fullText,
+        (_streamingVisibleLength.value + step).clamp(0, fullText.length),
+      );
       if (nextLen >= fullText.length) {
         timer.cancel();
         _streamingTimer = null;
+        _streamingScope = null;
         _streamingVisibleLength.value = fullText.length;
         _streamingMessageId.value = null;
         _scrollToBottom(force: true);
@@ -170,6 +209,7 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
   Future<void> _sendMessage({String? prompt, bool retry = false}) async {
     final query = (prompt ?? _controller.text).trim();
     if (query.isEmpty || _isSending) return;
+    _stopStreamingReveal();
     final requestGeneration = ++_requestGeneration;
     final chatScope = _resolveChatScope(watch: false);
     final chatNotifier = ref.read(aiTutorChatHistoryProvider(chatScope).notifier);
@@ -276,7 +316,7 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
       setState(() {
         _isSending = false;
       });
-      _startStreamingReveal(aiMsgId, response.answer);
+      _startStreamingReveal(aiMsgId, response.answer, chatScope);
     } on AITutorUnavailableException catch (e) {
       if (!mounted || requestGeneration != _requestGeneration) return;
       chatNotifier.addErrorMessage(
@@ -367,6 +407,10 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
     final courseState = ref.watch(courseStateNotifierProvider);
     final course = courseState.activeCourse;
     final chatScope = _resolveChatScope(watch: true);
+    if (_activeChatScope != null && _activeChatScope != chatScope) {
+      _stopStreamingReveal(deferNotify: true);
+    }
+    _activeChatScope = chatScope;
     final chatState = ref.watch(aiTutorChatHistoryProvider(chatScope));
     final chatNotifier = ref.read(aiTutorChatHistoryProvider(chatScope).notifier);
     final messages = <AITutorChatMessage>[
@@ -587,30 +631,16 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
                               isStreaming: false,
                             );
                           }
-                          return ValueListenableBuilder<String?>(
-                            valueListenable: _streamingMessageId,
-                            builder: (context, streamingId, _) {
-                              if (streamingId != msg.id) {
-                                return buildBubble(
-                                  text: resolvedText,
-                                  isStreaming: false,
-                                );
-                              }
-                              return ValueListenableBuilder<int>(
-                                valueListenable: _streamingVisibleLength,
-                                builder: (context, visibleLength, _) =>
-                                    buildBubble(
-                                      text: resolvedText.substring(
-                                        0,
-                                        visibleLength.clamp(
-                                          0,
-                                          resolvedText.length,
-                                        ),
-                                      ),
-                                      isStreaming: true,
-                                    ),
-                              );
-                            },
+                          return _StreamingYolchiBubble(
+                            key: ValueKey('stream_slot_${msg.id}'),
+                            messageId: msg.id,
+                            fullText: resolvedText,
+                            streamingMessageId: _streamingMessageId,
+                            streamingVisibleLength: _streamingVisibleLength,
+                            builder: (text, isStreaming) => buildBubble(
+                              text: text,
+                              isStreaming: isStreaming,
+                            ),
                           );
                         },
                       );
@@ -872,5 +902,119 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
         ),
       ),
     );
+  }
+}
+
+/// Adjusts a UTF-16 code-unit offset so `String.substring(0, end)` never cuts
+/// between a high surrogate (`0xD800..0xDBFF`) and its trailing low surrogate.
+int _clampUtf16Boundary(String text, int rawEnd) {
+  var end = rawEnd.clamp(0, text.length);
+  if (end > 0 && end < text.length) {
+    final prev = text.codeUnitAt(end - 1);
+    final next = text.codeUnitAt(end);
+    if (prev >= 0xD800 && prev <= 0xDBFF && next >= 0xDC00 && next <= 0xDFFF) {
+      end += 1;
+    }
+  }
+  return end;
+}
+
+/// Subscribes to [streamingVisibleLength] only while this bubble's [messageId]
+/// is active and renders its child at a constant widget-tree depth so the
+/// underlying [YolchiBubble] `Element` (and entrance `TweenAnimationBuilder`)
+/// is never unmounted/remounted when streaming finishes.
+class _StreamingYolchiBubble extends StatefulWidget {
+  const _StreamingYolchiBubble({
+    super.key,
+    required this.messageId,
+    required this.fullText,
+    required this.streamingMessageId,
+    required this.streamingVisibleLength,
+    required this.builder,
+  });
+
+  final String messageId;
+  final String fullText;
+  final ValueListenable<String?> streamingMessageId;
+  final ValueListenable<int> streamingVisibleLength;
+  final Widget Function(String visibleText, bool isStreaming) builder;
+
+  @override
+  State<_StreamingYolchiBubble> createState() => _StreamingYolchiBubbleState();
+}
+
+class _StreamingYolchiBubbleState extends State<_StreamingYolchiBubble> {
+  bool _isStreaming = false;
+  bool _listeningToLength = false;
+
+  @override
+  void initState() {
+    super.initState();
+    widget.streamingMessageId.addListener(_handleStreamingIdChanged);
+    _syncStreamingState(notify: false);
+  }
+
+  @override
+  void didUpdateWidget(covariant _StreamingYolchiBubble oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.streamingMessageId != widget.streamingMessageId) {
+      oldWidget.streamingMessageId.removeListener(_handleStreamingIdChanged);
+      widget.streamingMessageId.addListener(_handleStreamingIdChanged);
+    }
+    if (oldWidget.streamingVisibleLength != widget.streamingVisibleLength &&
+        _listeningToLength) {
+      oldWidget.streamingVisibleLength.removeListener(_handleLengthChanged);
+      widget.streamingVisibleLength.addListener(_handleLengthChanged);
+    }
+    _syncStreamingState(notify: false);
+  }
+
+  @override
+  void dispose() {
+    widget.streamingMessageId.removeListener(_handleStreamingIdChanged);
+    if (_listeningToLength) {
+      widget.streamingVisibleLength.removeListener(_handleLengthChanged);
+      _listeningToLength = false;
+    }
+    super.dispose();
+  }
+
+  void _handleStreamingIdChanged() => _syncStreamingState(notify: true);
+
+  void _handleLengthChanged() {
+    if (_isStreaming && mounted) {
+      setState(() {});
+    }
+  }
+
+  void _syncStreamingState({required bool notify}) {
+    final nextStreaming = widget.streamingMessageId.value == widget.messageId;
+    if (nextStreaming && !_listeningToLength) {
+      widget.streamingVisibleLength.addListener(_handleLengthChanged);
+      _listeningToLength = true;
+    } else if (!nextStreaming && _listeningToLength) {
+      widget.streamingVisibleLength.removeListener(_handleLengthChanged);
+      _listeningToLength = false;
+    }
+    if (nextStreaming != _isStreaming) {
+      _isStreaming = nextStreaming;
+      if (notify && mounted) {
+        setState(() {});
+      }
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final visibleText = _isStreaming
+        ? widget.fullText.substring(
+            0,
+            _clampUtf16Boundary(
+              widget.fullText,
+              widget.streamingVisibleLength.value,
+            ),
+          )
+        : widget.fullText;
+    return widget.builder(visibleText, _isStreaming);
   }
 }

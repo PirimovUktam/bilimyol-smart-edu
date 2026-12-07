@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:bilimyol_mobile/app/providers.dart';
 import 'package:bilimyol_mobile/core/config/supabase_config.dart';
 import 'package:bilimyol_mobile/core/l10n/app_strings.dart';
@@ -92,6 +94,60 @@ YolchiBubble? _answerBubble(WidgetTester tester) {
   return bubbles.isEmpty ? null : bubbles.last;
 }
 
+Element? _answerBubbleElement(WidgetTester tester) {
+  final elements = tester
+      .elementList(find.byType(YolchiBubble))
+      .where((el) {
+        final w = el.widget as YolchiBubble;
+        return w.isYolchi && w.id != 'welcome_0';
+      })
+      .toList();
+  return elements.isEmpty ? null : elements.last;
+}
+
+bool _hasLoneUtf16Surrogate(String text) {
+  for (var i = 0; i < text.length; i++) {
+    final unit = text.codeUnitAt(i);
+    if (unit >= 0xD800 && unit <= 0xDBFF) {
+      if (i + 1 >= text.length) return true;
+      final next = text.codeUnitAt(i + 1);
+      if (next < 0xDC00 || next > 0xDFFF) return true;
+      i++;
+    } else if (unit >= 0xDC00 && unit <= 0xDFFF) {
+      return true;
+    }
+  }
+  return false;
+}
+
+class _SequencedTutorService implements IAITutorService {
+  _SequencedTutorService(this.responses);
+
+  final List<Future<String> Function()> responses;
+  int _call = 0;
+
+  @override
+  Future<AskTutorResponse> askTutor(AskTutorRequest request) async {
+    final provider = responses[_call < responses.length ? _call : responses.length - 1];
+    _call++;
+    return AskTutorResponse(
+      tutorName: 'Yo‘lchi AI',
+      answer: await provider(),
+      provider: 'gemini',
+      model: 'gemini-3.6-flash',
+    );
+  }
+
+  @override
+  Future<AIExplanationResponse> explainMistake(AIExplanationRequest request) =>
+      throw UnimplementedError();
+
+  @override
+  Future<GeneratedLessonResponse> generateLesson(
+    GenerateLessonRequest request,
+  ) => throw UnimplementedError();
+}
+
 Future<void> _send(WidgetTester tester, String prompt) async {
   await tester.enterText(find.byType(TextField).first, prompt);
   await tester.pump();
@@ -131,6 +187,7 @@ void main() {
 
       final seenPrefixLengths = <int>{};
       var sawStreaming = false;
+      Element? streamingElement;
       var overlappingScrollAnimations = 0;
       for (var i = 0; i < 400; i++) {
         await tester.pump(const Duration(milliseconds: 16));
@@ -138,6 +195,7 @@ void main() {
         if (bubble == null) continue;
         if (bubble.isStreaming) {
           sawStreaming = true;
+          streamingElement ??= _answerBubbleElement(tester);
           if (scrollable.position.isScrollingNotifier.value) {
             overlappingScrollAnimations++;
           }
@@ -148,10 +206,18 @@ void main() {
           break;
         }
       }
+      final finalElement = _answerBubbleElement(tester);
       await tester.pumpAndSettle();
       widgets.debugOnRebuildDirtyWidget = null;
 
       expect(sawStreaming, isTrue, reason: 'long answers must still reveal progressively');
+      expect(
+        identical(streamingElement, finalElement),
+        isTrue,
+        reason:
+            'completing a reveal must keep the same YolchiBubble Element mounted '
+            'instead of unmounting/remounting and re-playing the entrance animation',
+      );
       expect(
         seenPrefixLengths.length,
         greaterThan(3),
@@ -205,6 +271,116 @@ void main() {
       expect(_answerBubble(tester)?.isStreaming, isTrue);
 
       await tester.pumpWidget(const SizedBox.shrink());
+      await tester.pump(const Duration(seconds: 2));
+      expect(tester.takeException(), isNull);
+    },
+  );
+
+  testWidgets(
+    'FIX-P2-21: streaming reveal never splits UTF-16 emoji surrogate pairs',
+    (tester) async {
+      // High surrogate lands right at index 11 (initial slice length 12 cuts mid-pair).
+      const emojiAnswer = 'Salom dost 👋🎉🚀 Present Simple qoidasi: '
+          'har kuni takrorlanadigan ish-harakatlar 🎯✨📚 va umumiy haqiqatlar 🌟🔥!';
+      await _pumpTutor(tester, answer: emojiAnswer);
+
+      await _send(tester, 'Emoji bilan tushuntir');
+      await tester.pump();
+
+      var sawStreaming = false;
+      for (var i = 0; i < 200; i++) {
+        await tester.pump(const Duration(milliseconds: 16));
+        final bubble = _answerBubble(tester);
+        if (bubble == null) continue;
+        expect(
+          _hasLoneUtf16Surrogate(bubble.message),
+          isFalse,
+          reason: 'reveal emitted unpaired UTF-16 surrogate at length ${bubble.message.length}',
+        );
+        if (bubble.isStreaming) {
+          sawStreaming = true;
+        } else if (sawStreaming) {
+          break;
+        }
+      }
+      await tester.pumpAndSettle();
+      expect(sawStreaming, isTrue);
+      expect(_answerBubble(tester)?.message, emojiAnswer);
+    },
+  );
+
+  testWidgets(
+    'FIX-P2-21: rapid second message and course switch stop an in-flight reveal cleanly',
+    (tester) async {
+      SupabaseConfig.hasRemoteConfiguration = false;
+      SharedPreferences.setMockInitialValues({});
+      const firstAnswer =
+          'Birinchi javob: Present Simple odatiy harakatlarni, jadval asosidagi '
+          'voqealarni va umumiy haqiqatlarni ifodalaydi. Masalan: She reads every day.';
+      const secondAnswer =
+          'Ikkinchi javob: Present Continuous hozirgi ayni paytda davom etayotgan '
+          'harakatlarni ifodalaydi. Masalan: She is reading a book right now.';
+      final secondReplyGate = Completer<String>();
+      final container = ProviderContainer(
+        overrides: [
+          authSessionUserIdProvider.overrideWithValue('user_w6_b1_stream_2'),
+          aiTutorServiceProvider.overrideWithValue(
+            _SequencedTutorService([
+              () async => firstAnswer,
+              () => secondReplyGate.future,
+            ]),
+          ),
+        ],
+      );
+      addTearDown(container.dispose);
+      await container.read(learnerStateNotifierProvider.notifier).loadProfile();
+      await container.read(courseStateNotifierProvider.notifier).init();
+      await container
+          .read(courseStateNotifierProvider.notifier)
+          .selectCourse('course_eng_01');
+
+      await tester.pumpWidget(
+        UncontrolledProviderScope(
+          container: container,
+          child: MaterialApp(
+            theme: AppTheme.lightTheme,
+            locale: const Locale('uz'),
+            supportedLocales: AppStrings.supportedLocales,
+            localizationsDelegates: AppStrings.localizationsDelegates,
+            home: const AITutorScreen(),
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+
+      await _send(tester, 'Birinchi savol');
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 32));
+      expect(_answerBubble(tester)?.isStreaming, isTrue);
+
+      // Start a second message mid-reveal: previous reply must finalize immediately
+      // even while the second askTutor call is still in flight.
+      await _send(tester, 'Ikkinchi savol');
+      await tester.pump();
+      final bubblesWhilePending = tester
+          .widgetList<YolchiBubble>(find.byType(YolchiBubble))
+          .where((b) => b.isYolchi && b.id != 'welcome_0')
+          .toList();
+      expect(bubblesWhilePending, hasLength(1));
+      expect(bubblesWhilePending.first.isStreaming, isFalse);
+      expect(bubblesWhilePending.first.message, firstAnswer);
+
+      // Complete the second response so a new reveal starts, then switch course mid-reveal.
+      secondReplyGate.complete(secondAnswer);
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 32));
+      expect(_answerBubble(tester)?.isStreaming, isTrue);
+      expect(secondAnswer.startsWith(_answerBubble(tester)!.message), isTrue);
+
+      await container
+          .read(courseStateNotifierProvider.notifier)
+          .selectCourse('course_math_01');
+      await tester.pump();
       await tester.pump(const Duration(seconds: 2));
       expect(tester.takeException(), isNull);
     },
