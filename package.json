@@ -12,6 +12,8 @@
     "test": "vitest run",
     "test:e2e": "node tests/e2e/run.mjs && node tests/e2e/w4-b2-auth-callback-switch.mjs",
     "test:e2e:supabase": "node tests/e2e/supabase.mjs",
+    "check:edge": "deno check --no-lock supabase/functions/yolchi-tutor/fallbacks.ts supabase/functions/yolchi-tutor/index.ts supabase/functions/yolchi-tutor/learner-content.ts supabase/functions/yolchi-tutor/math-pilot.ts",
+    "test:edge": "deno test --no-lock --allow-env --allow-read supabase/functions/yolchi-tutor/",
     "preview": "vite preview"
   },
   "dependencies": {

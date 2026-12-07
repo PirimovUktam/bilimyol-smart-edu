@@ -41,6 +41,23 @@ jobs:
       - name: End-to-end learning journey
         run: npm run test:e2e
 
+  edge-functions:
+    name: Edge Functions — deno check, deno test
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: denoland/setup-deno@22d081ff2d3a40755e97629de92e3bcbfa7cf2ed # v2.0.5
+        with:
+          # Match the Deno toolchain the yolchi-tutor function is developed against.
+          deno-version: '2.8.1'
+      - name: Type check edge function modules
+        run: npm run check:edge
+      - name: Edge function unit tests
+        run: npm run test:edge
+
   supabase-journey:
     name: Supabase — Auth, persisted learning and database regressions
     runs-on: ubuntu-latest
