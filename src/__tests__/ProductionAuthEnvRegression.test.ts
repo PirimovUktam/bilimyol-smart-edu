@@ -113,7 +113,6 @@ afterEach(async () => {
   setDemoRuntimeActive(false);
   vi.unstubAllGlobals();
   vi.unstubAllEnvs();
-  vi.doUnmock('@/core/context/useAuth');
   vi.doUnmock('@/presentation/components/Navbar');
   vi.doUnmock('@/features/dashboard/DashboardView');
   vi.doUnmock('@/features/admin/AdminDashboardView');
@@ -170,6 +169,14 @@ describe('Production Auth & Supabase Env Regression Tests', () => {
     vi.stubEnv('VITE_SUPABASE_ANON_KEY', 'sb_secret_should_never_ship');
     const privileged = await vi.importActual<typeof import('../core/config/supabase')>('../core/config/supabase');
     expect(privileged.isSupabaseConfigured).toBe(false);
+    expect(privileged.isServiceRoleKey('sb_service_role_key')).toBe(true);
+    const base64UrlServiceRole = Buffer.from(
+      JSON.stringify({ role: 'service_role', pad: '>>>???~~~>>>???' }),
+      'utf8',
+    ).toString('base64url');
+    expect(base64UrlServiceRole).toContain('-');
+    expect(base64UrlServiceRole).toContain('_');
+    expect(privileged.isServiceRoleKey(`eyJhbGciOiJIUzI1NiJ9.${base64UrlServiceRole}.sig`)).toBe(true);
     expect(privileged.isValidSupabaseUrl('https://evil.example.com')).toBe(false);
 
     // Loopback http:// is rejected in production builds and allowed only in DEV or dedicated e2e-supabase mode (with demo disabled).
@@ -231,17 +238,19 @@ describe('Production Auth & Supabase Env Regression Tests', () => {
       vi.stubGlobal('__BILIMYOL_APP_ENV__', '');
     }
 
-    vi.resetModules();
-    vi.stubEnv('VITE_APP_ENV', 'production');
-    const byViteAppEnv = await vi.importActual<typeof import('../core/config/supabase')>('../core/config/supabase');
-    expect(byViteAppEnv.isSupabaseConfigured).toBe(false);
-    vi.stubEnv('VITE_APP_ENV', '');
+    for (const prodToken of ['production', 'prod']) {
+      vi.resetModules();
+      vi.stubEnv('VITE_APP_ENV', prodToken);
+      const byViteAppEnv = await vi.importActual<typeof import('../core/config/supabase')>('../core/config/supabase');
+      expect(byViteAppEnv.isSupabaseConfigured, `VITE_APP_ENV=${prodToken}`).toBe(false);
+      vi.stubEnv('VITE_APP_ENV', '');
 
-    vi.resetModules();
-    vi.stubEnv('VITE_VERCEL_ENV', 'production');
-    const byViteVercelEnv = await vi.importActual<typeof import('../core/config/supabase')>('../core/config/supabase');
-    expect(byViteVercelEnv.isSupabaseConfigured).toBe(false);
-    vi.stubEnv('VITE_VERCEL_ENV', '');
+      vi.resetModules();
+      vi.stubEnv('VITE_VERCEL_ENV', prodToken);
+      const byViteVercelEnv = await vi.importActual<typeof import('../core/config/supabase')>('../core/config/supabase');
+      expect(byViteVercelEnv.isSupabaseConfigured, `VITE_VERCEL_ENV=${prodToken}`).toBe(false);
+      vi.stubEnv('VITE_VERCEL_ENV', '');
+    }
 
     vi.resetModules();
     vi.stubGlobal('__BILIMYOL_VERCEL_ENV__', 'preview');
@@ -353,7 +362,6 @@ describe('AppRouter auth guards (real router, mocked identity only)', () => {
 
   async function routeAs(auth: Partial<AuthContextType>, url: string) {
     vi.resetModules();
-    vi.doMock('@/core/context/useAuth', () => ({ useAuth: () => ({ ...baseAuth, ...auth }) }));
     // Keep lazy child views instant so background routePrefetch imports never outlive jsdom teardown.
     vi.doMock('@/presentation/components/Navbar', () => ({ Navbar: () => null }));
     vi.doMock('@/features/dashboard/DashboardView', () => ({ DashboardView: () => null }));
@@ -364,8 +372,11 @@ describe('AppRouter auth guards (real router, mocked identity only)', () => {
     vi.doMock('@/features/pitch/DemoShowcaseView', () => ({ DemoShowcaseView: () => null }));
     localStorage.setItem('bilimyol_product_tour_completed', 'true');
     window.history.replaceState(null, '', url);
+    const { AuthContext } = await import('@/core/context/authContextValue');
     const { AppRouter } = await import('@/app/router/AppRouter');
-    const view = render(createElement(AppRouter));
+    const view = render(
+      createElement(AuthContext.Provider, { value: { ...baseAuth, ...auth } }, createElement(AppRouter)),
+    );
     const location = () => window.location.pathname + window.location.search;
     return { act, fireEvent, waitFor, view, location };
   }

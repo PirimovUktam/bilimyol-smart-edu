@@ -94,19 +94,75 @@ function bilimyolLessonShardsPlugin(): Plugin {
 const PRODUCTION_ENV_TOKENS = new Set(['production', 'prod']);
 const PRODUCTION_ENV_KEYS = ['VERCEL_ENV', 'VITE_VERCEL_ENV', 'APP_ENV', 'VITE_APP_ENV'] as const;
 
+function isProductionEnvToken(raw: string | undefined): boolean {
+  return typeof raw === 'string' && PRODUCTION_ENV_TOKENS.has(raw.trim().toLowerCase());
+}
+
 function hasExplicitProductionEnvToken(env: Record<string, string | undefined>): boolean {
-  return PRODUCTION_ENV_KEYS.some((key) => {
-    const raw = env[key];
-    return typeof raw === 'string' && PRODUCTION_ENV_TOKENS.has(raw.trim().toLowerCase());
-  });
+  return PRODUCTION_ENV_KEYS.some((key) => isProductionEnvToken(env[key]));
+}
+
+function readDotenvProductionFlags(mode: string, rootDir: string): Record<string, string> {
+  const result: Record<string, string> = {};
+  const candidates = ['.env', '.env.local', `.env.${mode}`, `.env.${mode}.local`];
+  const keySet = new Set<string>(PRODUCTION_ENV_KEYS);
+  for (const name of candidates) {
+    const filePath = path.join(rootDir, name);
+    if (!fs.existsSync(filePath)) continue;
+    for (const rawLine of fs.readFileSync(filePath, 'utf8').split(/\r\n|\n|\r/)) {
+      const trimmed = rawLine.trim();
+      if (!trimmed || trimmed.startsWith('#')) continue;
+      const line = trimmed.startsWith('export ') ? trimmed.slice(7).trim() : trimmed;
+      const eq = line.indexOf('=');
+      if (eq <= 0) continue;
+      const key = line.slice(0, eq).trim();
+      if (!keySet.has(key)) continue;
+      let val = line.slice(eq + 1).trim();
+      if (
+        (val.startsWith('"') && val.endsWith('"') && val.length >= 2) ||
+        (val.startsWith("'") && val.endsWith("'") && val.length >= 2)
+      ) {
+        val = val.slice(1, -1);
+      } else {
+        const hash = val.indexOf(' #');
+        if (hash >= 0) val = val.slice(0, hash);
+      }
+      if (isProductionEnvToken(val)) {
+        result[key] = val.trim();
+      }
+    }
+  }
+  return result;
+}
+
+function resolveEnvWithProdPrecedence(
+  key: (typeof PRODUCTION_ENV_KEYS)[number],
+  dotenvProdFlags: Record<string, string>,
+  fileEnv: Record<string, string | undefined>,
+  procEnv: Record<string, string | undefined>,
+): string {
+  const procVal = procEnv[key];
+  const fileVal = fileEnv[key];
+  const dotenvProdVal = dotenvProdFlags[key];
+  if (isProductionEnvToken(procVal)) return procVal!.trim();
+  if (isProductionEnvToken(dotenvProdVal)) return dotenvProdVal;
+  if (isProductionEnvToken(fileVal)) return fileVal!.trim();
+  if (typeof procVal === 'string' && procVal.trim() !== '') return procVal;
+  return typeof fileVal === 'string' ? fileVal : '';
 }
 
 // https://vite.dev/config/
 export default defineConfig(({ mode }) => {
   const isVitest = Boolean(process.env.VITEST);
   const fileEnv = loadEnv(mode, ROOT_DIR, '');
-  const combinedEnv: Record<string, string | undefined> = { ...fileEnv, ...process.env };
-  const explicitProdEnv = hasExplicitProductionEnvToken(combinedEnv);
+  // Vite's loadEnv() skips .env* entries whenever process.env has the same key
+  // (including empty string VERCEL_ENV="" on POSIX or VERCEL_ENV=preview). Read
+  // the raw .env* files independently so explicit production flags always win.
+  const dotenvProdFlags = readDotenvProductionFlags(mode, ROOT_DIR);
+  const explicitProdEnv =
+    hasExplicitProductionEnvToken(dotenvProdFlags) ||
+    hasExplicitProductionEnvToken(fileEnv) ||
+    hasExplicitProductionEnvToken(process.env);
 
   if (!isVitest && mode === 'e2e-supabase' && explicitProdEnv) {
     throw new Error(
@@ -129,8 +185,12 @@ export default defineConfig(({ mode }) => {
       ...(isVitest
         ? {}
         : {
-            __BILIMYOL_VERCEL_ENV__: JSON.stringify(combinedEnv.VERCEL_ENV ?? ''),
-            __BILIMYOL_APP_ENV__: JSON.stringify(combinedEnv.APP_ENV ?? ''),
+            __BILIMYOL_VERCEL_ENV__: JSON.stringify(
+              resolveEnvWithProdPrecedence('VERCEL_ENV', dotenvProdFlags, fileEnv, process.env),
+            ),
+            __BILIMYOL_APP_ENV__: JSON.stringify(
+              resolveEnvWithProdPrecedence('APP_ENV', dotenvProdFlags, fileEnv, process.env),
+            ),
           }),
     },
   resolve: {
