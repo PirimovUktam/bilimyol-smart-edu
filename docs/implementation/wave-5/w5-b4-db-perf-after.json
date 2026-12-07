@@ -1,34 +1,34 @@
 {
   "mode": "after",
-  "capturedAt": "2026-12-04T17:31:02.201Z",
-  "baseOrHeadSha": "c3422a155fb24afe0949e4982980d5bde1664426",
+  "capturedAt": "2026-12-07T07:04:58.216Z",
+  "baseOrHeadSha": "f7df2e388a7714635e57b8700647d3c006b77be4",
   "pgVersion": "PostgreSQL 17.11 on x86_64-windows, compiled by msvc-19.44.35228, 64-bit",
   "migrationCount": 43,
   "unindexedFkCount": 0,
   "w5b4RegressionSuiteStatus": "GREEN",
-  "w5b4RegressionStderrPreview": "psql:C:/Users/user/.gemini/antigravity/worktrees/Bilimyol/fix_wave_5_b4_backend_database_integrity/supabase/tests/w5_b4_backend_database_and_query_perf_regression.sql:72: NOTICE:  [PASS] FIX-P1-47 / FIX-P1-51: 0 unindexed foreign keys remain across public and bilimyol_private (found: 0 [])\r\npsql:C:/Users/user/.gemini/antigravity/worktrees/Bilimyol/fix_wave_5_b4_backend_database_integrity/supabase/",
+  "w5b4RegressionStderrPreview": "BEGIN\r\nCREATE FUNCTION\r\nDO\r\nDO\r\nDO\r\nINSERT 0 5\r\nSET\r\nDO\r\nRESET\r\nUPDATE 5\r\nSET\r\nDO\r\nRESET\r\nSET\r\nDO\r\nRESET\r\nUPDATE 5\r\nSET\r\nDO\r\nRESET\r\nDO\r\nDO\r\nSET\r\nDO\r\nRESET\r\nUPDATE 1\r\nSET\r\nDO\r\nRESET\r\nROLLBACK\r\n",
   "syntheticDatasetCounts": {
     "users": 200,
-    "answerAttemptsTotal": 40010,
-    "answerAttemptsUser1": 2501,
-    "questionsTotal": 2073,
+    "answerAttemptsTotal": 40000,
+    "answerAttemptsUser1": 2500,
+    "questionsTotal": 2087,
     "generatedLessons": 400,
-    "placementAnswers": 10008,
-    "dailyLearningStatsTotal": 4983,
+    "placementAnswers": 10000,
+    "dailyLearningStatsTotal": 4903,
     "learningSessions": 4000
   },
   "placementExamPlusSubmitScanDelta": {
     "questions": {
       "seq_scan_delta": 0,
-      "idx_scan_delta": 174
+      "idx_scan_delta": 220
     },
     "placement_attempts": {
       "seq_scan_delta": 0,
-      "idx_scan_delta": 15
+      "idx_scan_delta": 16
     },
     "answer_attempts": {
       "seq_scan_delta": 0,
-      "idx_scan_delta": 81
+      "idx_scan_delta": 28
     },
     "generated_lessons": {
       "seq_scan_delta": 0,
@@ -36,15 +36,15 @@
     },
     "lessons": {
       "seq_scan_delta": 0,
-      "idx_scan_delta": 54
+      "idx_scan_delta": 33
     }
   },
   "explainPlans": [
     {
       "name": "Q1a_learner_lessons_course_catalogue_id_course_only",
-      "planningMs": 12.142,
-      "executionMs": 0.903,
-      "sharedHitBlocks": 48,
+      "planningMs": 4.92,
+      "executionMs": 0.749,
+      "sharedHitBlocks": 41,
       "sharedReadBlocks": 0,
       "rootNode": "Subquery Scan",
       "actualRows": 59,
@@ -76,9 +76,9 @@
     },
     {
       "name": "Q1b_learner_lessons_math_catalogue_with_is_locked",
-      "planningMs": 7.811,
-      "executionMs": 92.057,
-      "sharedHitBlocks": 3135,
+      "planningMs": 5.106,
+      "executionMs": 44.379,
+      "sharedHitBlocks": 3319,
       "sharedReadBlocks": 0,
       "rootNode": "Subquery Scan",
       "actualRows": 11,
@@ -105,15 +105,15 @@
         }
       ],
       "functionScans": [],
-      "subPlans": 1,
-      "initPlanExecutedLoops": 1,
+      "subPlans": 0,
+      "initPlanExecutedLoops": 0,
       "triggers": []
     },
     {
       "name": "Q1c_learner_lessons_english_catalogue_with_steps_and_is_locked",
-      "planningMs": 20.909,
-      "executionMs": 0.675,
-      "sharedHitBlocks": 31,
+      "planningMs": 5.642,
+      "executionMs": 0.64,
+      "sharedHitBlocks": 32,
       "sharedReadBlocks": 0,
       "rootNode": "Subquery Scan",
       "actualRows": 33,
@@ -140,15 +140,15 @@
         }
       ],
       "functionScans": [],
-      "subPlans": 1,
+      "subPlans": 0,
       "initPlanExecutedLoops": 0,
       "triggers": []
     },
     {
       "name": "Q2_learner_lessons_all_lessons_full_projection",
-      "planningMs": 33,
-      "executionMs": 135.746,
-      "sharedHitBlocks": 3175,
+      "planningMs": 6.407,
+      "executionMs": 42.31,
+      "sharedHitBlocks": 3353,
       "sharedReadBlocks": 0,
       "rootNode": "Hash Join",
       "actualRows": 59,
@@ -174,24 +174,24 @@
       ],
       "indexScans": [],
       "functionScans": [],
-      "subPlans": 1,
-      "initPlanExecutedLoops": 1,
+      "subPlans": 0,
+      "initPlanExecutedLoops": 0,
       "triggers": []
     },
     {
       "name": "Q3_learner_generated_lessons_400_rows",
-      "planningMs": 2.838,
-      "executionMs": 3.471,
-      "sharedHitBlocks": 58,
+      "planningMs": 3.024,
+      "executionMs": 1.058,
+      "sharedHitBlocks": 65,
       "sharedReadBlocks": 0,
       "rootNode": "Subquery Scan",
-      "actualRows": 400,
+      "actualRows": 232,
       "seqScans": [
         {
           "rel": "generated_lessons",
           "loops": 1,
-          "rows": 400,
-          "filterRemoved": 0
+          "rows": 232,
+          "filterRemoved": 168
         }
       ],
       "indexScans": [],
@@ -203,8 +203,8 @@
     {
       "name": "Q4_get_math_progression_rpc_heavy_user",
       "planningMs": 0.024,
-      "executionMs": 132.043,
-      "sharedHitBlocks": 3635,
+      "executionMs": 43.268,
+      "sharedHitBlocks": 3821,
       "sharedReadBlocks": 0,
       "rootNode": "Result",
       "actualRows": 1,
@@ -217,9 +217,24 @@
     },
     {
       "name": "Q5_submit_answer_attempt_rpc_heavy_user",
-      "planningMs": 0.029,
-      "executionMs": 288.9,
-      "sharedHitBlocks": 5323,
+      "planningMs": 0.017,
+      "executionMs": 81.024,
+      "sharedHitBlocks": 4304,
+      "sharedReadBlocks": 0,
+      "rootNode": "Result",
+      "actualRows": 1,
+      "seqScans": [],
+      "indexScans": [],
+      "functionScans": [],
+      "subPlans": 0,
+      "initPlanExecutedLoops": 0,
+      "triggers": []
+    },
+    {
+      "name": "Q5b_submit_answer_attempt_eng_retry",
+      "planningMs": 0.021,
+      "executionMs": 88.419,
+      "sharedHitBlocks": 4116,
       "sharedReadBlocks": 0,
       "rootNode": "Result",
       "actualRows": 1,
@@ -232,9 +247,9 @@
     },
     {
       "name": "Q6_advance_placement_start_rpc",
-      "planningMs": 0.028,
-      "executionMs": 95.83,
-      "sharedHitBlocks": 2692,
+      "planningMs": 0.021,
+      "executionMs": 35.975,
+      "sharedHitBlocks": 2106,
       "sharedReadBlocks": 0,
       "rootNode": "Result",
       "actualRows": 1,
@@ -247,20 +262,45 @@
     },
     {
       "name": "Q7_inner_placement_question_lookup",
-      "planningMs": 10.466,
-      "executionMs": 0.435,
-      "sharedHitBlocks": 3,
+      "planningMs": 11.011,
+      "executionMs": 0.809,
+      "sharedHitBlocks": 22,
       "sharedReadBlocks": 0,
       "rootNode": "Limit",
       "actualRows": 1,
-      "seqScans": [],
+      "seqScans": [
+        {
+          "rel": "demo_placement_question_ids",
+          "loops": 1,
+          "rows": 59,
+          "filterRemoved": 0
+        },
+        {
+          "rel": "skills",
+          "loops": 1,
+          "rows": 4,
+          "filterRemoved": 10
+        },
+        {
+          "rel": "skills",
+          "loops": 1,
+          "rows": 4,
+          "filterRemoved": 10
+        },
+        {
+          "rel": "courses",
+          "loops": 4,
+          "rows": 1,
+          "filterRemoved": 3
+        }
+      ],
       "indexScans": [
         {
           "type": "Index Only Scan",
           "index": "idx_questions_active_placement",
           "rel": "questions",
-          "loops": 1,
-          "rows": 1
+          "loops": 4,
+          "rows": 14
         }
       ],
       "functionScans": [],
@@ -270,11 +310,11 @@
     },
     {
       "name": "Q8_inner_answer_attempts_distinct_on_recalc",
-      "planningMs": 10.6,
-      "executionMs": 3.778,
-      "sharedHitBlocks": 37,
+      "planningMs": 3.542,
+      "executionMs": 2.162,
+      "sharedHitBlocks": 41,
       "sharedReadBlocks": 0,
-      "rootNode": "Result",
+      "rootNode": "Aggregate",
       "actualRows": 600,
       "seqScans": [],
       "indexScans": [
@@ -293,9 +333,9 @@
     },
     {
       "name": "Q9_inner_award_xp_prior_correct_question_check",
-      "planningMs": 6.724,
-      "executionMs": 0.495,
-      "sharedHitBlocks": 3,
+      "planningMs": 5.115,
+      "executionMs": 0.157,
+      "sharedHitBlocks": 2,
       "sharedReadBlocks": 0,
       "rootNode": "Result",
       "actualRows": 1,
@@ -306,19 +346,19 @@
           "index": "idx_answer_attempts_user_question_correct",
           "rel": "answer_attempts",
           "loops": 1,
-          "rows": 1
+          "rows": 0
         }
       ],
       "functionScans": [],
-      "subPlans": 1,
-      "initPlanExecutedLoops": 1,
+      "subPlans": 0,
+      "initPlanExecutedLoops": 0,
       "triggers": []
     },
     {
       "name": "Q10_complete_lesson_non_math_heavy_user",
-      "planningMs": 0.03,
-      "executionMs": 66.16,
-      "sharedHitBlocks": 2069,
+      "planningMs": 0.018,
+      "executionMs": 17.345,
+      "sharedHitBlocks": 1220,
       "sharedReadBlocks": 0,
       "rootNode": "Result",
       "actualRows": 1,
@@ -331,8 +371,8 @@
     },
     {
       "name": "Q11_cascade_delete_auth_user_fk_triggers",
-      "planningMs": 1.421,
-      "executionMs": 82.635,
+      "planningMs": 1.779,
+      "executionMs": 34.071,
       "sharedHitBlocks": 58,
       "sharedReadBlocks": 0,
       "rootNode": "ModifyTable",
@@ -351,194 +391,194 @@
       "initPlanExecutedLoops": 0,
       "triggers": [
         {
-          "Trigger Name": "RI_ConstraintTrigger_a_16459",
+          "Trigger Name": "RI_ConstraintTrigger_a_27254",
           "Constraint Name": "mfa_factors_user_id_fkey",
           "Relation": "users",
-          "Time": 1.259,
+          "Time": 1.601,
           "Calls": 1
         },
         {
-          "Trigger Name": "RI_ConstraintTrigger_a_16476",
+          "Trigger Name": "RI_ConstraintTrigger_a_27272",
           "Constraint Name": "profiles_id_fkey",
           "Relation": "users",
-          "Time": 6.145,
+          "Time": 2.694,
           "Calls": 1
         },
         {
-          "Trigger Name": "RI_ConstraintTrigger_a_16534",
+          "Trigger Name": "RI_ConstraintTrigger_a_27330",
           "Constraint Name": "learner_profiles_user_id_fkey",
           "Relation": "users",
-          "Time": 2.783,
+          "Time": 1.25,
           "Calls": 1
         },
         {
-          "Trigger Name": "RI_ConstraintTrigger_a_16559",
+          "Trigger Name": "RI_ConstraintTrigger_a_27355",
           "Constraint Name": "learner_skill_scores_user_id_fkey",
           "Relation": "users",
-          "Time": 1.838,
+          "Time": 1.344,
           "Calls": 1
         },
         {
-          "Trigger Name": "RI_ConstraintTrigger_a_16584",
+          "Trigger Name": "RI_ConstraintTrigger_a_27380",
           "Constraint Name": "placement_attempts_user_id_fkey",
           "Relation": "users",
-          "Time": 3.183,
+          "Time": 2.018,
           "Calls": 1
         },
         {
-          "Trigger Name": "RI_ConstraintTrigger_a_16613",
+          "Trigger Name": "RI_ConstraintTrigger_a_27409",
           "Constraint Name": "placement_answers_user_id_fkey",
           "Relation": "users",
-          "Time": 2.696,
+          "Time": 1.895,
           "Calls": 1
         },
         {
-          "Trigger Name": "RI_ConstraintTrigger_a_16658",
+          "Trigger Name": "RI_ConstraintTrigger_a_27454",
           "Constraint Name": "lesson_progress_user_id_fkey",
           "Relation": "users",
-          "Time": 4.634,
+          "Time": 0.929,
           "Calls": 1
         },
         {
-          "Trigger Name": "RI_ConstraintTrigger_a_16678",
+          "Trigger Name": "RI_ConstraintTrigger_a_27474",
           "Constraint Name": "lesson_attempts_user_id_fkey",
           "Relation": "users",
-          "Time": 2.034,
+          "Time": 0.696,
           "Calls": 1
         },
         {
-          "Trigger Name": "RI_ConstraintTrigger_a_16692",
+          "Trigger Name": "RI_ConstraintTrigger_a_27488",
           "Constraint Name": "answer_attempts_user_id_fkey",
           "Relation": "users",
-          "Time": 10.508,
+          "Time": 4.926,
           "Calls": 1
         },
         {
-          "Trigger Name": "RI_ConstraintTrigger_a_16707",
+          "Trigger Name": "RI_ConstraintTrigger_a_27503",
           "Constraint Name": "ai_recommendations_user_id_fkey",
           "Relation": "users",
-          "Time": 7.621,
+          "Time": 0.975,
           "Calls": 1
         },
         {
-          "Trigger Name": "RI_ConstraintTrigger_a_16734",
+          "Trigger Name": "RI_ConstraintTrigger_a_27530",
           "Constraint Name": "reinforcement_attempts_user_id_fkey",
           "Relation": "users",
-          "Time": 1.246,
+          "Time": 1.201,
           "Calls": 1
         },
         {
-          "Trigger Name": "RI_ConstraintTrigger_a_16757",
+          "Trigger Name": "RI_ConstraintTrigger_a_27553",
           "Constraint Name": "gamification_profiles_user_id_fkey",
           "Relation": "users",
-          "Time": 4.493,
+          "Time": 0.572,
           "Calls": 1
         },
         {
-          "Trigger Name": "RI_ConstraintTrigger_a_16773",
+          "Trigger Name": "RI_ConstraintTrigger_a_27569",
           "Constraint Name": "daily_activity_user_id_fkey",
           "Relation": "users",
-          "Time": 2.995,
+          "Time": 0.682,
           "Calls": 1
         },
         {
-          "Trigger Name": "RI_ConstraintTrigger_a_16789",
+          "Trigger Name": "RI_ConstraintTrigger_a_27585",
           "Constraint Name": "user_preferences_user_id_fkey",
           "Relation": "users",
-          "Time": 1.068,
+          "Time": 0.631,
           "Calls": 1
         },
         {
-          "Trigger Name": "RI_ConstraintTrigger_a_16910",
+          "Trigger Name": "RI_ConstraintTrigger_a_27706",
           "Constraint Name": "learning_sessions_user_id_fkey",
           "Relation": "users",
-          "Time": 4.671,
+          "Time": 1.434,
           "Calls": 1
         },
         {
-          "Trigger Name": "RI_ConstraintTrigger_a_16934",
+          "Trigger Name": "RI_ConstraintTrigger_a_27730",
           "Constraint Name": "daily_learning_stats_user_id_fkey",
           "Relation": "users",
-          "Time": 1.605,
+          "Time": 1.14,
           "Calls": 1
         },
         {
-          "Trigger Name": "RI_ConstraintTrigger_a_17098",
+          "Trigger Name": "RI_ConstraintTrigger_a_27894",
           "Constraint Name": "generated_lessons_created_by_fkey",
           "Relation": "users",
-          "Time": 11.678,
+          "Time": 2.188,
           "Calls": 1
         },
         {
-          "Trigger Name": "RI_ConstraintTrigger_a_17199",
+          "Trigger Name": "RI_ConstraintTrigger_a_27995",
           "Constraint Name": "gamification_events_user_id_fkey",
           "Relation": "users",
-          "Time": 2.782,
+          "Time": 0.728,
           "Calls": 1
         },
         {
-          "Trigger Name": "RI_ConstraintTrigger_a_17234",
+          "Trigger Name": "RI_ConstraintTrigger_a_28030",
           "Constraint Name": "tutor_rate_limits_user_id_fkey",
           "Relation": "users",
-          "Time": 0.597,
+          "Time": 0.519,
           "Calls": 1
         },
         {
-          "Trigger Name": "RI_ConstraintTrigger_a_17265",
+          "Trigger Name": "RI_ConstraintTrigger_a_28061",
           "Constraint Name": "placement_sessions_user_id_fkey",
           "Relation": "users",
-          "Time": 0.675,
+          "Time": 0.697,
           "Calls": 1
         },
         {
-          "Trigger Name": "RI_ConstraintTrigger_a_17375",
+          "Trigger Name": "RI_ConstraintTrigger_a_28171",
           "Constraint Name": "daily_question_outcomes_user_id_fkey",
           "Relation": "users",
-          "Time": 0.523,
+          "Time": 0.548,
           "Calls": 1
         },
         {
-          "Trigger Name": "RI_ConstraintTrigger_a_17886",
+          "Trigger Name": "RI_ConstraintTrigger_a_28682",
           "Constraint Name": "ai_practice_items_user_id_fkey",
           "Relation": "users",
-          "Time": 2.338,
+          "Time": 0.972,
           "Calls": 1
         },
         {
-          "Trigger Name": "RI_ConstraintTrigger_a_17915",
+          "Trigger Name": "RI_ConstraintTrigger_a_28711",
           "Constraint Name": "ai_tutor_logs_user_id_fkey",
           "Relation": "users",
-          "Time": 0.894,
+          "Time": 0.86,
           "Calls": 1
         },
         {
-          "Trigger Name": "RI_ConstraintTrigger_a_17985",
+          "Trigger Name": "RI_ConstraintTrigger_a_28781",
           "Constraint Name": "tutor_daily_limits_user_id_fkey",
           "Relation": "users",
-          "Time": 0.467,
+          "Time": 0.525,
           "Calls": 1
         },
         {
-          "Trigger Name": "RI_ConstraintTrigger_a_18008",
+          "Trigger Name": "RI_ConstraintTrigger_a_28804",
           "Constraint Name": "tutor_active_leases_user_id_fkey",
           "Relation": "users",
-          "Time": 1.542,
+          "Time": 0.592,
           "Calls": 1
         },
         {
-          "Trigger Name": "RI_ConstraintTrigger_a_16608",
+          "Trigger Name": "RI_ConstraintTrigger_a_27404",
           "Constraint Name": "placement_answers_attempt_id_fkey",
           "Relation": "placement_attempts",
-          "Time": 1.043,
-          "Calls": 6
+          "Time": 0.865,
+          "Calls": 7
         }
       ]
     },
     {
       "name": "Q12_cascade_delete_question_fk_triggers",
-      "planningMs": 2.411,
-      "executionMs": 4.25,
-      "sharedHitBlocks": 9,
+      "planningMs": 2.596,
+      "executionMs": 2.445,
+      "sharedHitBlocks": 8,
       "sharedReadBlocks": 0,
       "rootNode": "ModifyTable",
       "actualRows": 0,
@@ -557,13 +597,21 @@
       "initPlanExecutedLoops": 0,
       "triggers": [
         {
-          "Trigger Name": "RI_ConstraintTrigger_a_18039",
+          "Trigger Name": "RI_ConstraintTrigger_a_28835",
           "Constraint Name": "placement_answers_question_id_fkey",
           "Relation": "questions",
-          "Time": 3.488,
+          "Time": 1.715,
           "Calls": 1
         }
       ]
     }
-  ]
+  ],
+  "concurrencyStress": {
+    "workers": 8,
+    "totalTransactions": 80,
+    "deadlocks": 0,
+    "errors": 0,
+    "recordedAttempts": 40,
+    "recordedSessions": 4
+  }
 }
