@@ -34,7 +34,7 @@ const localUrl = (key) => {
 const isPrivilegedSupabaseKey = (rawKey) => {
   const trimmed = rawKey.trim();
   if (!trimmed) return false;
-  if (/^sb_secret_/i.test(trimmed) || /\bservice_role\b/i.test(trimmed)) return true;
+  if (/^sb_secret_/i.test(trimmed) || /service_role/i.test(trimmed)) return true;
   const parts = trimmed.split('.');
   if (parts.length !== 3) return false;
   try {
@@ -514,7 +514,9 @@ try {
   }
   const safeMessage = String(error?.message ?? '')
     .split('\n')[0]
-    .replace(/\?[^\s"']+/g, '?<redacted>');
+    .replace(/(https?:\/\/)[^/\s@"']+@/gi, '$1<redacted>@')
+    .replace(/\?[^\s"'#]+/g, '?<redacted>')
+    .replace(/#[^\s"']+/g, '#<redacted>');
   console.error('Configured journey failed:', error?.name ?? 'Error', safeMessage);
   console.error('Visible headings:', await main.getByRole('heading').allTextContents());
   console.error('Backend errors:', failedRequests);

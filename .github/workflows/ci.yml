@@ -188,17 +188,24 @@ jobs:
           E2E_MAIL_URL="$(jq -er '.MAILPIT_URL // .INBUCKET_URL' <<< "$status")"
           E2E_APP_URL=http://127.0.0.1:3000
           export E2E_SUPABASE_URL E2E_SUPABASE_ANON_KEY E2E_MAIL_URL E2E_APP_URL
-          loopback_http_re='^http://(127\.0\.0\.1|localhost):[0-9]+/?$'
-          loopback_db_re='^postgres(ql)?://([^/@?]+@)?(127\.0\.0\.1|localhost)(:[0-9]+)?(/[^?]*)?(\?.*)?$'
-          if [[ ! "$E2E_SUPABASE_URL" =~ $loopback_http_re ]]; then
+          loopback_http_re='^http://(127\.0\.0\.1|localhost):([0-9]{1,5})/?$'
+          loopback_db_re='^postgres(ql)?://([^/@?#]+@)?(127\.0\.0\.1|localhost)(:([0-9]{1,5}))?(/[^?#]*)?(\?[^#]*)?$'
+          db_host_override_re='[?&]((host|hostaddr|service)=|[^=&]*%[^=&]*=)'
+          if [[ ! "$E2E_SUPABASE_URL" =~ $loopback_http_re ]] || (( 10#${BASH_REMATCH[2]} < 1 || 10#${BASH_REMATCH[2]} > 65535 )); then
             echo "::error::Refusing to run CI admin setup against non-loopback E2E_SUPABASE_URL."
             exit 1
           fi
-          if [[ ! "$E2E_MAIL_URL" =~ $loopback_http_re ]]; then
+          if [[ ! "$E2E_MAIL_URL" =~ $loopback_http_re ]] || (( 10#${BASH_REMATCH[2]} < 1 || 10#${BASH_REMATCH[2]} > 65535 )); then
             echo "::error::Refusing to run CI journey against non-loopback E2E_MAIL_URL."
             exit 1
           fi
-          if [[ ! "$db" =~ $loopback_db_re ]]; then
+          lower_db="$(printf '%s' "$db" | tr '[:upper:]' '[:lower:]')"
+          if [[ ! "$lower_db" =~ $loopback_db_re ]]; then
+            echo "::error::Refusing to run CI SQL setup against non-loopback DB_URL."
+            exit 1
+          fi
+          db_port="${BASH_REMATCH[5]:-}"
+          if [[ "$lower_db" =~ $db_host_override_re ]] || { [[ -n "$db_port" ]] && (( 10#$db_port < 1 || 10#$db_port > 65535 )); }; then
             echo "::error::Refusing to run CI SQL setup against non-loopback DB_URL."
             exit 1
           fi
@@ -211,7 +218,7 @@ jobs:
           echo "::add-mask::$admin_password"
           jq -n --arg email "$admin_email" --arg password "$admin_password" \
             '{email:$email,password:$password,data:{first_name:"CI",last_name:"Admin"}}' | \
-            curl --fail --silent --show-error -X POST "$E2E_SUPABASE_URL/auth/v1/signup" \
+            curl --fail --silent --show-error -X POST "${E2E_SUPABASE_URL%/}/auth/v1/signup" \
               -H "apikey: $E2E_SUPABASE_ANON_KEY" \
               -H "Content-Type: application/json" \
               --data-binary @- \

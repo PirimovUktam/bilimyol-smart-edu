@@ -367,4 +367,48 @@ describe('W6-B1 CRITICAL-3: Math Mastery 80% completion vs unattempted & non-mas
       expect(useLessonStore.getState().currentStepIndex).toBe(1);
     });
   });
+
+  it('surfaces server complete_lesson rejection when a requiresMastery lesson has 5/5 attempted but < 80% accuracy (3/5 correct)', async () => {
+    const lesson = makeMasteryLesson('lesson_math_mastery_60');
+    const serverMessage =
+      'Darsni yakunlash uchun ikkala tekshiruvdagi mashqlarni bajaring va ishlangan misolni qayta ko‘ring.';
+    backend.loadLesson.mockResolvedValue(lesson);
+    backend.submitAnswerAttempt.mockImplementation(async ({ questionId }: { questionId: string }) => {
+      const isCorrect = questionId !== 'q_mastery_4' && questionId !== 'q_mastery_5';
+      return {
+        isCorrect,
+        explanation: isCorrect ? 'To‘g‘ri.' : 'Ishlangan misolni ko‘rib chiqing va qayta urinib ko‘ring.',
+        newSkillScore: 60,
+        overallScore: 60,
+        xpAwarded: isCorrect ? 2 : 0,
+      };
+    });
+    backend.markLessonCompleted.mockRejectedValue(new Error(serverMessage));
+
+    await useLessonStore.getState().loadLesson(lesson.id);
+    for (let stepIdx = 1; stepIdx <= 5; stepIdx += 1) {
+      useLessonStore.getState().goToStep(stepIdx);
+      await useLessonStore.getState().submitAnswer(stepIdx >= 4 ? 1 : 0);
+    }
+    useLessonStore.getState().goToStep(6);
+
+    render(
+      <AuthProvider>
+        <InteractiveLessonView lessonId={lesson.id} onFinish={() => {}} onBackToRoadmap={() => {}} />
+      </AuthProvider>,
+    );
+
+    const stepNav = await screen.findByRole('navigation', { name: 'Dars qadamlari' });
+    const stepButtons = Array.from(stepNav.querySelectorAll('button'));
+    expect(stepButtons[3].getAttribute('data-step-passed')).toBe('true');
+    expect(stepButtons[4].getAttribute('data-step-passed')).toBe('false');
+    expect(stepButtons[5].getAttribute('data-step-passed')).toBe('false');
+
+    fireEvent.click(screen.getByRole('button', { name: 'Darsni yakunlash' }));
+    await waitFor(() => {
+      expect(backend.markLessonCompleted).toHaveBeenCalledWith(lesson.id, 'course_math_01');
+      expect(screen.getByTestId('lesson-inline-error')).toHaveTextContent(serverMessage);
+    });
+    expect(useLessonStore.getState().isCompleted).toBe(false);
+  });
 });

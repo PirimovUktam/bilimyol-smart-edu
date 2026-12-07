@@ -3,6 +3,7 @@
 // `flutter test --coverage`, which has no built-in threshold support).
 // Usage: node scripts/check-lcov-floor.mjs <path/to/lcov.info> <minLinePercent>
 import { readFileSync } from 'node:fs';
+import path from 'node:path';
 
 function usageError() {
   console.error('Usage: node scripts/check-lcov-floor.mjs <lcov.info> <minLinePercent 0-100>');
@@ -25,19 +26,34 @@ if (typeof lcovPath !== 'string' || lcovPath.trim() === '' || typeof minArg !== 
 if (!/^\d+(?:\.\d+)?$/.test(minArg)) {
   usageError();
 }
+const [minIntPart, minFracPart = ''] = minArg.split('.');
+const minFracScale = 10n ** BigInt(minFracPart.length);
+const minScaled = BigInt(minIntPart) * minFracScale + BigInt(minFracPart || '0');
 const min = Number(minArg);
-if (!Number.isFinite(min) || min < 0 || min > 100) {
+if (!Number.isFinite(min) || minScaled < 0n || minScaled > 100n * minFracScale) {
   usageError();
 }
 
+const KNOWN_IN_RECORD_PREFIXES = [
+  'VER:',
+  'FN:',
+  'FNL:',
+  'FNA:',
+  'FNDA:',
+  'FNF:',
+  'FNH:',
+  'BRDA:',
+  'BRF:',
+  'BRH:',
+];
+
 function parseCount(raw, label, lineNumber) {
-  const trimmed = raw.trim();
-  if (!/^\d+$/.test(trimmed)) {
+  if (!/^\d+$/.test(raw)) {
     fail(`Malformed ${label} record at line ${lineNumber} in ${lcovPath}: ${JSON.stringify(raw)}`);
   }
-  const value = Number(trimmed);
+  const value = Number(raw);
   if (!Number.isSafeInteger(value) || value < 0) {
-    fail(`Invalid ${label} count at line ${lineNumber} in ${lcovPath}: ${trimmed}`);
+    fail(`Invalid ${label} count at line ${lineNumber} in ${lcovPath}: ${raw}`);
   }
   return value;
 }
@@ -61,13 +77,17 @@ let currentFound = null;
 let currentHit = null;
 let currentDaLines = new Map();
 
-const lines = rawContent.split(/\r?\n/);
+const lines = rawContent.split(/\r\n|\n|\r/);
 for (let i = 0; i < lines.length; i += 1) {
   const line = lines[i].trim();
   if (line === '') continue;
   const lineNumber = i + 1;
 
-  if (line.startsWith('SF:')) {
+  if (line.startsWith('TN:')) {
+    if (inRecord) {
+      fail(`Unexpected TN: record inside open SF:..end_of_record at line ${lineNumber} in ${lcovPath} (open file: ${currentFile}).`);
+    }
+  } else if (line.startsWith('SF:')) {
     if (inRecord) {
       fail(`Nested SF: record before end_of_record at line ${lineNumber} in ${lcovPath} (open file: ${currentFile}).`);
     }
@@ -75,7 +95,10 @@ for (let i = 0; i < lines.length; i += 1) {
     if (sfPath === '') {
       fail(`Empty SF: path at line ${lineNumber} in ${lcovPath}.`);
     }
-    const normalizedPath = sfPath.replace(/\\/g, '/');
+    const normalizedPath = path.posix.normalize(sfPath.replace(/\\/g, '/'));
+    if (normalizedPath === '' || normalizedPath === '.' || normalizedPath.endsWith('/')) {
+      fail(`Invalid SF: path at line ${lineNumber} in ${lcovPath}: ${JSON.stringify(sfPath)}`);
+    }
     if (seenFiles.has(normalizedPath)) {
       fail(`Duplicate SF: record for ${sfPath} at line ${lineNumber} in ${lcovPath}.`);
     }
@@ -147,7 +170,7 @@ for (let i = 0; i < lines.length; i += 1) {
           `Corrupt LCOV record for ${currentFile} ending at line ${lineNumber} in ${lcovPath}: LH (${currentHit}) > LF (${currentFound}).`,
         );
       }
-      if (daFound > 0 && (currentFound !== daFound || currentHit !== daHit)) {
+      if (currentFound !== daFound || currentHit !== daHit) {
         fail(
           `Mismatched LF/LH vs DA counts for ${currentFile} ending at line ${lineNumber} in ${lcovPath}: LF=${currentFound}/LH=${currentHit} vs DA found=${daFound}/hit=${daHit}.`,
         );
@@ -172,6 +195,12 @@ for (let i = 0; i < lines.length; i += 1) {
     currentFound = null;
     currentHit = null;
     currentDaLines = new Map();
+  } else if (KNOWN_IN_RECORD_PREFIXES.some((prefix) => line.startsWith(prefix))) {
+    if (!inRecord) {
+      fail(`Orphan LCOV record outside SF:..end_of_record at line ${lineNumber} in ${lcovPath}: ${JSON.stringify(line)}`);
+    }
+  } else {
+    fail(`Unrecognized LCOV record at line ${lineNumber} in ${lcovPath}: ${JSON.stringify(line)}`);
   }
 }
 
@@ -183,8 +212,9 @@ if (files === 0 || found === 0 || hit > found) {
 }
 
 const pct = (hit / found) * 100;
-const summary = `Line coverage: ${pct.toFixed(2)}% (${hit}/${found} lines, ${files} files); floor ${min}%`;
-if (!Number.isFinite(pct) || pct < min) {
+const meetsFloor = BigInt(hit) * 100n * minFracScale >= minScaled * BigInt(found);
+const summary = `Line coverage: ${pct.toFixed(2)}% (${hit}/${found} lines, ${files} files); floor ${minArg}%`;
+if (!Number.isFinite(pct) || !meetsFloor) {
   fail(`FAIL ${summary}`);
 }
 console.log(`PASS ${summary}`);

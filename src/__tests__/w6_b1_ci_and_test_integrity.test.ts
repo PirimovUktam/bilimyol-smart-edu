@@ -232,8 +232,25 @@ describe('W6-B1 FIX-P1-43: Test & CI blind-spot elimination', () => {
     expect(supabaseE2e).toContain("click('Test Savollari', main)");
     expect(supabaseE2e).not.toContain('Darsliklar (');
     expect(supabaseE2e).not.toContain('Test Banki (');
+    expect(job).toContain('hostaddr');
+    expect(job).toContain('${E2E_SUPABASE_URL%/}/auth/v1/signup');
     expect(supabaseE2e).toContain('Ishlangan misolni ko‘rib chiqing va qayta urinib ko‘ring.');
     expect(supabaseE2e).not.toContain("getByText('To‘g‘ri javob: 7'");
+    expect(supabaseE2e).toContain('#<redacted>');
+    expect(supabaseE2e).toContain('$1<redacted>@');
+
+    const badKeyProbe = spawnSync(process.execPath, [path.join(repoRoot, 'tests/e2e/supabase.mjs')], {
+      encoding: 'utf8',
+      env: {
+        PATH: process.env.PATH,
+        E2E_APP_URL: 'http://127.0.0.1:3000',
+        E2E_SUPABASE_URL: 'http://127.0.0.1:54321',
+        E2E_MAIL_URL: 'http://127.0.0.1:54324',
+        E2E_SUPABASE_ANON_KEY: 'sb_service_role_key',
+      },
+    });
+    expect(badKeyProbe.status).toBe(1);
+    expect(badKeyProbe.stderr).toContain('service_role');
   });
 
   it('replaces tautological cases in the three Stage 8 audit test files', () => {
@@ -287,9 +304,21 @@ describe('W6-B1 FIX-P2-21: scripts/check-lcov-floor.mjs fails closed on invalid 
     }
   }
 
-  it('passes valid LF/LH, DA-only, DA+checksum, identical deduplicated DA, and matching DA+LF/LH records', () => {
-    expect(runFloor('SF:a.dart\nLF:100\nLH:87\nend_of_record\n', '87').status).toBe(0);
-    expect(runFloor('SF:a.dart\nLF:100\nLH:86\nend_of_record\n', '87').status).toBe(1);
+  function makeRecord(file: string, totalLines: number, hitLines: number, includeSummary = true): string {
+    const da = Array.from({ length: totalLines }, (_, idx) => `DA:${idx + 1},${idx < hitLines ? 1 : 0}`);
+    const summary = includeSummary ? [`LF:${totalLines}`, `LH:${hitLines}`] : [];
+    return [`SF:${file}`, ...da, ...summary, 'end_of_record', ''].join('\n');
+  }
+
+  it('passes valid matching DA+LF/LH, DA-only, DA+checksum, identical deduplicated DA, empty LF:0/LH:0, and exact decimal boundaries', () => {
+    expect(runFloor(makeRecord('a.dart', 100, 87), '87').status).toBe(0);
+    expect(runFloor(makeRecord('a.dart', 100, 86), '87').status).toBe(1);
+    // Exact BigInt comparison avoids IEEE-754 false failures such as (29 / 100) * 100 === 28.999999999999996.
+    expect(runFloor(makeRecord('a.dart', 100, 29), '29').status).toBe(0);
+    expect(runFloor(makeRecord('a.dart', 100, 57), '57').status).toBe(0);
+    expect(runFloor(makeRecord('a.dart', 100, 58), '58').status).toBe(0);
+    expect(runFloor(makeRecord('a.dart', 100, 28), '29').status).toBe(1);
+    expect(runFloor('TN:suite\nSF:empty.dart\nLF:0\nLH:0\nend_of_record\n' + makeRecord('a.dart', 4, 4), '100').status).toBe(0);
     expect(runFloor('SF:a.dart\nDA:1,2\nDA:2,0\nDA:3,1\nDA:4,5,deadbeef\nend_of_record\n', '75').status).toBe(0);
     expect(runFloor('SF:a.dart\nDA:1,2\nDA:2,0\nDA:3,1\nDA:4,5\nend_of_record\n', '75.1').status).toBe(1);
     expect(runFloor('SF:a.dart\nDA:1,1\nDA:2,0\nLF:2\nLH:1\nend_of_record\n', '50').status).toBe(0);
@@ -301,9 +330,23 @@ describe('W6-B1 FIX-P2-21: scripts/check-lcov-floor.mjs fails closed on invalid 
     expect(spawnSync(process.execPath, [scriptPath, 'a.info'], { encoding: 'utf8' }).status).toBe(2);
     expect(spawnSync(process.execPath, [scriptPath, 'a.info', '87', 'extra'], { encoding: 'utf8' }).status).toBe(2);
 
-    for (const badFloor of ['', '   ', '0x50', '1e1', '+87', '-1', '101', 'NaN', 'Infinity', '87.', '.5', ' 87']) {
+    for (const badFloor of [
+      '',
+      '   ',
+      '0x50',
+      '1e1',
+      '+87',
+      '-1',
+      '101',
+      '100.00000000000000001',
+      'NaN',
+      'Infinity',
+      '87.',
+      '.5',
+      ' 87',
+    ]) {
       expect(
-        runFloor('SF:a.dart\nLF:100\nLH:100\nend_of_record\n', badFloor).status,
+        runFloor(makeRecord('a.dart', 1, 1), badFloor).status,
         `expected exit 2 for floor ${JSON.stringify(badFloor)}`,
       ).toBe(2);
     }
@@ -318,29 +361,43 @@ describe('W6-B1 FIX-P2-21: scripts/check-lcov-floor.mjs fails closed on invalid 
   it('fails closed on all malformed and bypass LCOV record structures', () => {
     const cases: Array<[string, string]> = [
       ['empty file', ''],
-      ['NaN LF', 'SF:a.dart\nLF:abc\nLH:10\nend_of_record\n'],
-      ['NaN LH', 'SF:a.dart\nLF:10\nLH:xyz\nend_of_record\n'],
+      ['ghost LF/LH without DA lines inflating 0% file', 'SF:real.dart\nDA:1,0\nDA:2,0\nLF:2\nLH:0\nend_of_record\nSF:ghost.dart\nLF:100\nLH:100\nend_of_record\n'],
+      ['LF/LH without DA lines standalone', 'SF:a.dart\nLF:100\nLH:100\nend_of_record\n'],
+      ['NaN LF', 'SF:a.dart\nDA:1,1\nLF:abc\nLH:1\nend_of_record\n'],
+      ['NaN LH', 'SF:a.dart\nDA:1,1\nLF:1\nLH:xyz\nend_of_record\n'],
       ['negative counts', 'SF:a.dart\nLF:-10\nLH:-10\nend_of_record\n'],
-      ['decimal LF', 'SF:a.dart\nLF:10.5\nLH:10\nend_of_record\n'],
+      ['decimal LF', 'SF:a.dart\nDA:1,1\nLF:1.5\nLH:1\nend_of_record\n'],
+      ['space after LF colon', 'SF:a.dart\nDA:1,1\nLF: 1\nLH:1\nend_of_record\n'],
       ['unsafe integer LF', 'SF:a.dart\nLF:9007199254740992\nLH:1\nend_of_record\n'],
-      ['per-record LH > LF', 'SF:a.dart\nLF:10\nLH:15\nend_of_record\n'],
-      ['per-record LH > LF hidden by second file', 'SF:a.dart\nLF:10\nLH:15\nend_of_record\nSF:b.dart\nLF:100\nLH:80\nend_of_record\n'],
-      ['leading whitespace hiding LF/LH/end_of_record', 'SF:a.dart\n  LF:100  \n  LH:0  \n  end_of_record  \n'],
-      ['leading whitespace hiding LH > LF', 'SF:a.dart\nLF:10\n  LH:20  \n  end_of_record  \n'],
-      ['empty SF path', 'SF:\nLF:10\nLH:10\nend_of_record\n'],
-      ['whitespace SF path', 'SF:   \nLF:10\nLH:10\nend_of_record\n'],
-      ['duplicate SF path', 'SF:a.dart\nLF:10\nLH:10\nend_of_record\nSF:a.dart\nLF:10\nLH:10\nend_of_record\n'],
-      ['duplicate SF slash variant', 'SF:lib/a.dart\nLF:10\nLH:10\nend_of_record\nSF:lib\\a.dart\nLF:10\nLH:10\nend_of_record\n'],
-      ['nested SF before end_of_record', 'SF:a.dart\nLF:10\nLH:10\nSF:b.dart\nLF:10\nLH:10\nend_of_record\n'],
-      ['unclosed trailing record', 'SF:a.dart\nLF:10\nLH:10\n'],
-      ['orphan LF outside record', 'LF:10\nLH:10\nSF:a.dart\nLF:10\nLH:10\nend_of_record\n'],
-      ['orphan LH outside record', 'LH:10\nSF:a.dart\nLF:10\nLH:10\nend_of_record\n'],
-      ['orphan DA outside record', 'DA:1,1\nSF:a.dart\nLF:1\nLH:1\nend_of_record\n'],
-      ['orphan end_of_record', 'end_of_record\nSF:a.dart\nLF:1\nLH:1\nend_of_record\n'],
-      ['duplicate LF inside record', 'SF:a.dart\nLF:10\nLF:10\nLH:10\nend_of_record\n'],
-      ['duplicate LH inside record', 'SF:a.dart\nLF:10\nLH:10\nLH:10\nend_of_record\n'],
-      ['unpaired LF without LH', 'SF:a.dart\nLF:10\nend_of_record\n'],
-      ['unpaired LH without LF', 'SF:a.dart\nLH:10\nend_of_record\n'],
+      ['per-record LH > LF', 'SF:a.dart\nDA:1,1\nLF:1\nLH:2\nend_of_record\n'],
+      ['per-record LH > LF hidden by second file', 'SF:a.dart\nDA:1,1\nLF:1\nLH:2\nend_of_record\n' + makeRecord('b.dart', 10, 10)],
+      ['leading whitespace hiding LF/LH/end_of_record', 'SF:a.dart\n  DA:1,0  \n  LF:1  \n  LH:0  \n  end_of_record  \n'],
+      ['leading whitespace hiding LH > LF', 'SF:a.dart\nDA:1,1\nLF:1\n  LH:2  \n  end_of_record  \n'],
+      ['empty SF path', 'SF:\nDA:1,1\nLF:1\nLH:1\nend_of_record\n'],
+      ['whitespace SF path', 'SF:   \nDA:1,1\nLF:1\nLH:1\nend_of_record\n'],
+      ['dot SF path', 'SF:./\nDA:1,1\nLF:1\nLH:1\nend_of_record\n'],
+      ['bare dot SF path', 'SF:.\nDA:1,1\nLF:1\nLH:1\nend_of_record\n'],
+      ['directory SF path', 'SF:lib/\nDA:1,1\nLF:1\nLH:1\nend_of_record\n'],
+      ['duplicate SF path', makeRecord('a.dart', 1, 1) + makeRecord('a.dart', 1, 1)],
+      ['duplicate SF slash variant', makeRecord('lib/a.dart', 1, 1) + makeRecord('lib\\a.dart', 1, 1)],
+      ['duplicate SF via ./ prefix', makeRecord('lib/a.dart', 1, 1) + makeRecord('./lib/a.dart', 1, 1)],
+      ['duplicate SF via double slash //', makeRecord('lib/a.dart', 1, 1) + makeRecord('lib//a.dart', 1, 1)],
+      ['duplicate SF via dot-dot x/../', makeRecord('lib/a.dart', 1, 1) + makeRecord('lib/x/../a.dart', 1, 1)],
+      ['standalone CR smuggling DA inside TN', 'SF:lib/a.dart\nTN:foo\rDA:2,0\nDA:1,1\nLF:1\nLH:1\nend_of_record\n'],
+      ['TN inside open SF record', 'SF:lib/a.dart\nTN:bad\nDA:1,1\nLF:1\nLH:1\nend_of_record\n'],
+      ['spaced directive DA :2,0', 'SF:lib/a.dart\nDA:1,1\nDA :2,0\nLF:1\nLH:1\nend_of_record\n'],
+      ['orphan FN outside record', 'FN:1,main\n' + makeRecord('a.dart', 1, 1)],
+      ['unrecognized trailing directive', 'SF:a.dart\nDA:1,1\nLF:1\nLH:1\nend_of_record trailing\n'],
+      ['nested SF before end_of_record', 'SF:a.dart\nDA:1,1\nLF:1\nLH:1\n' + makeRecord('b.dart', 1, 1)],
+      ['unclosed trailing record', 'SF:a.dart\nDA:1,1\nLF:1\nLH:1\n'],
+      ['orphan LF outside record', 'LF:1\nLH:1\n' + makeRecord('a.dart', 1, 1)],
+      ['orphan LH outside record', 'LH:1\n' + makeRecord('a.dart', 1, 1)],
+      ['orphan DA outside record', 'DA:1,1\n' + makeRecord('a.dart', 1, 1)],
+      ['orphan end_of_record', 'end_of_record\n' + makeRecord('a.dart', 1, 1)],
+      ['duplicate LF inside record', 'SF:a.dart\nDA:1,1\nLF:1\nLF:1\nLH:1\nend_of_record\n'],
+      ['duplicate LH inside record', 'SF:a.dart\nDA:1,1\nLF:1\nLH:1\nLH:1\nend_of_record\n'],
+      ['unpaired LF without LH', 'SF:a.dart\nDA:1,1\nLF:1\nend_of_record\n'],
+      ['unpaired LH without LF', 'SF:a.dart\nDA:1,1\nLH:1\nend_of_record\n'],
       ['cumulative overflow past MAX_SAFE_INTEGER', 'SF:a.dart\nLF:9007199254740991\nLH:9007199254740991\nend_of_record\nSF:b.dart\nLF:1\nLH:1\nend_of_record\n'],
       ['malformed DA missing hits', 'SF:a.dart\nDA:1\nend_of_record\n'],
       ['malformed DA trailing comma', 'SF:a.dart\nDA:1,1,\nend_of_record\n'],
