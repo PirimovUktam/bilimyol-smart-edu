@@ -19,6 +19,7 @@ export interface TrackedLessonSnapshot {
 const sessionResetHandlers = new Set<() => void>();
 const courseInvalidationHandlers = new Set<() => void>();
 const learnerIdentitySyncHandlers = new Set<(identity: LearnerIdentityUpdate) => void>();
+const sessionHeartbeatHandlers = new Set<(heartbeatPayload?: unknown) => void>();
 const trackedLessonListeners = new Set<() => void>();
 
 let trackedLessonSnapshot: TrackedLessonSnapshot | null = null;
@@ -77,6 +78,25 @@ export function notifyLearnerIdentityUpdated(identity: LearnerIdentityUpdate): v
       handler(identity);
     } catch (error) {
       console.warn('Learner identity sync handler failed:', error);
+    }
+  }
+}
+
+export function registerSessionHeartbeatHandler(
+  handler: (heartbeatPayload?: unknown) => void,
+): () => void {
+  sessionHeartbeatHandlers.add(handler);
+  return () => {
+    sessionHeartbeatHandlers.delete(handler);
+  };
+}
+
+export function notifySessionHeartbeatCompleted(heartbeatPayload?: unknown): void {
+  for (const handler of sessionHeartbeatHandlers) {
+    try {
+      handler(heartbeatPayload);
+    } catch (error) {
+      console.warn('Session heartbeat handler failed:', error);
     }
   }
 }

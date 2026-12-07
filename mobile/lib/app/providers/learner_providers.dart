@@ -41,6 +41,15 @@ class LearnerStateNotifier extends StateNotifier<AsyncValue<LearnerProfile>> {
     }
   }
 
+  void syncProfileSnapshot(LearnerProfile nextProfile) {
+    if (_isLoggedOutRemote || !mounted) return;
+    final current = state.valueOrNull;
+    if (current != null && current.id != nextProfile.id) return;
+    _loadGeneration++;
+    state = AsyncValue.data(nextProfile);
+    _syncHasStartedCourse(nextProfile);
+  }
+
   void applyAnswerAttemptDelta({
     required String courseId,
     required String skillId,
@@ -48,6 +57,9 @@ class LearnerStateNotifier extends StateNotifier<AsyncValue<LearnerProfile>> {
     int xpAwarded = 0,
     int? totalXp,
     int? totalAttempts,
+    int? effectiveAttemptCount,
+    int? streakDays,
+    String? lastActiveDate,
     bool alreadyProcessed = false,
     String? idempotencyKey,
   }) {
@@ -61,12 +73,16 @@ class LearnerStateNotifier extends StateNotifier<AsyncValue<LearnerProfile>> {
             xpAwarded: xpAwarded,
             totalXp: totalXp,
             totalAttempts: totalAttempts,
+            effectiveAttemptCount: effectiveAttemptCount,
+            streakDays: streakDays,
+            lastActiveDate: lastActiveDate,
             alreadyProcessed: alreadyProcessed,
             idempotencyKey: idempotencyKey,
           )
         : null;
     final current = state.valueOrNull;
     if (repoPatched != null && (current == null || current.id == repoPatched.id)) {
+      _loadGeneration++;
       state = AsyncValue.data(repoPatched);
       _syncHasStartedCourse(repoPatched);
       return;
@@ -79,11 +95,15 @@ class LearnerStateNotifier extends StateNotifier<AsyncValue<LearnerProfile>> {
         current.scoresByCourse[courseId] ?? const {},
       );
       final prevSkill = prevCourseScores[skillId];
-      final nextAttempts = (totalAttempts != null && totalAttempts > 0)
-          ? totalAttempts
+      final prevAttempts = prevSkill?.attemptCount ?? 0;
+      final nextAttempts =
+          (effectiveAttemptCount != null && effectiveAttemptCount > 0)
+          ? effectiveAttemptCount
+          : (totalAttempts != null && totalAttempts > 0)
+          ? (totalAttempts > prevAttempts ? totalAttempts : prevAttempts)
           : alreadyProcessed
-              ? ((prevSkill?.attemptCount ?? 1) < 1 ? 1 : (prevSkill?.attemptCount ?? 1))
-              : (prevSkill?.attemptCount ?? 0) + 1;
+          ? (prevAttempts < 1 ? 1 : prevAttempts)
+          : prevAttempts + 1;
       prevCourseScores[skillId] = SkillScore(
         skillId: skillId,
         courseId: courseId,
@@ -93,19 +113,67 @@ class LearnerStateNotifier extends StateNotifier<AsyncValue<LearnerProfile>> {
           clamped,
           attemptCount: nextAttempts,
         ),
-        isWeakestFocus: prevSkill?.isWeakestFocus ?? false,
+        isWeakestFocus: false,
         attemptCount: nextAttempts,
         confidence: SkillScoringEngine.computeConfidence(nextAttempts),
       );
+      final sortedSkillIds = prevCourseScores.keys.toList()..sort();
+      var minScore = 101;
+      String? weakestId;
+      for (final sid in sortedSkillIds) {
+        final s = prevCourseScores[sid]!.score;
+        if (s < minScore) {
+          minScore = s;
+          weakestId = sid;
+        }
+      }
+      final recomputedCourseScores = <String, SkillScore>{
+        for (final entry in prevCourseScores.entries)
+          entry.key: SkillScore(
+            skillId: entry.value.skillId,
+            courseId: entry.value.courseId,
+            score: entry.value.score,
+            lastUpdated: entry.value.lastUpdated,
+            masteryLevel: entry.value.masteryLevel,
+            isWeakestFocus: minScore < 80 && entry.key == weakestId,
+            attemptCount: entry.value.attemptCount,
+            confidence: entry.value.confidence,
+          ),
+      };
       nextScoresByCourse = {
         ...current.scoresByCourse,
-        courseId: prevCourseScores,
+        courseId: recomputedCourseScores,
       };
     }
+    final nowTashkent = DateTime.now().toUtc().add(const Duration(hours: 5));
+    final today = nowTashkent.toIso8601String().split('T').first;
+    final yesterday = nowTashkent
+        .subtract(const Duration(days: 1))
+        .toIso8601String()
+        .split('T')
+        .first;
+    final prevLast = current.lastActiveDate.trim().split('T').first;
+    final nextStreak = alreadyProcessed
+        ? current.streakDays
+        : (streakDays != null && streakDays >= 0)
+        ? streakDays
+        : prevLast == today
+        ? (current.streakDays < 1 ? 1 : current.streakDays)
+        : prevLast == yesterday
+        ? current.streakDays + 1
+        : 1;
+    final nextLastDate = alreadyProcessed
+        ? current.lastActiveDate
+        : (lastActiveDate != null && lastActiveDate.trim().isNotEmpty)
+        ? lastActiveDate.trim().split('T').first
+        : today;
     final nextProfile = current.copyWith(
       xp: totalXp ?? (alreadyProcessed ? current.xp : (current.xp + xpAwarded)),
+      streakDays: nextStreak,
+      lastActiveDate: nextLastDate,
       scoresByCourse: nextScoresByCourse,
     );
+    _loadGeneration++;
     state = AsyncValue.data(nextProfile);
     _syncHasStartedCourse(nextProfile);
   }

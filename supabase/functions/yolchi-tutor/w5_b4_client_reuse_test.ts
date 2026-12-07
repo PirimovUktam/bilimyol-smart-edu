@@ -43,17 +43,38 @@ Deno.test("W5-B4 FIX-P1-50: yolchi-tutor reuses stateless service SupabaseClient
   Deno.env.set("GEMINI_API_KEY", "w5b4-gemini-key");
   Deno.env.set("GEMINI_MODEL", "gemini-2.5-flash");
 
-  const dbWrites: { table: string; rows: unknown }[] = [];
+  const dbWrites: { table: string; rows: unknown; authHeader: string }[] = [];
+  const supabaseRequests: { pathname: string; method: string; authHeader: string; apikeyHeader: string }[] = [];
   const originalFetch = globalThis.fetch;
+
+  const readHeader = (input: string | URL | Request, init: RequestInit | undefined, name: string): string => {
+    const h = new Headers(input instanceof Request ? input.headers : undefined);
+    if (init?.headers) {
+      const initHeaders = new Headers(init.headers);
+      initHeaders.forEach((v, k) => h.set(k, v));
+    }
+    return h.get(name) ?? "";
+  };
 
   globalThis.fetch = async (input: string | URL | Request, init?: RequestInit): Promise<Response> => {
     const reqUrl = typeof input === "string" ? input : input instanceof URL ? input.toString() : input.url;
     const url = new URL(reqUrl);
 
     if (url.origin === "https://mock-w5b4.supabase.local") {
+      const authHeader = readHeader(input, init, "authorization");
+      const apikeyHeader = readHeader(input, init, "apikey");
+      const method = (init?.method ?? (input instanceof Request ? input.method : "GET")).toUpperCase();
+      supabaseRequests.push({ pathname: url.pathname, method, authHeader, apikeyHeader });
+
       if (url.pathname === "/auth/v1/user") {
+        const userByToken =
+          authHeader === "Bearer learner-jwt-user-A"
+            ? { id: "00000000-0000-0000-0000-0000000005aa", email: "user-a@example.invalid" }
+            : authHeader === "Bearer learner-jwt-user-B"
+              ? { id: "00000000-0000-0000-0000-0000000005bb", email: "user-b@example.invalid" }
+              : { id: "00000000-0000-0000-0000-0000000005b4", email: "w5b4@example.invalid" };
         return new Response(
-          JSON.stringify({ id: "00000000-0000-0000-0000-0000000005b4", email: "w5b4@example.invalid" }),
+          JSON.stringify(userByToken),
           { status: 200, headers: { "Content-Type": "application/json" } },
         );
       }
@@ -92,13 +113,13 @@ Deno.test("W5-B4 FIX-P1-50: yolchi-tutor reuses stateless service SupabaseClient
           return new Response("null", { status: 200, headers: { "Content-Type": "application/json" } });
         }
         const parsed = init?.body ? JSON.parse(String(init.body)) : null;
-        dbWrites.push({ table: "generated_lessons", rows: parsed });
+        dbWrites.push({ table: "generated_lessons", rows: parsed, authHeader });
         return new Response(JSON.stringify([parsed]), { status: 201, headers: { "Content-Type": "application/json" } });
       }
       if (url.pathname === "/rest/v1/ai_practice_items" || url.pathname === "/rest/v1/questions") {
         const tbl = url.pathname.replace("/rest/v1/", "");
         const parsed = init?.body ? JSON.parse(String(init.body)) : null;
-        dbWrites.push({ table: tbl, rows: parsed });
+        dbWrites.push({ table: tbl, rows: parsed, authHeader });
         return new Response(JSON.stringify(Array.isArray(parsed) ? parsed : [parsed]), {
           status: 201,
           headers: { "Content-Type": "application/json" },
@@ -289,6 +310,36 @@ Deno.test("W5-B4 FIX-P1-50: yolchi-tutor reuses stateless service SupabaseClient
     assertEquals(resB.status, 200, "concurrent user B HTTP 200");
     assertEquals(getStats().serviceClientsCreated, 1, "service client singleton stays at 1 under concurrency");
     assertEquals(getStats().learnerClientsCreated, 3, "each generate_lesson request receives its own isolated learner client");
+
+    // Verify distinct user IDs & outbound Authorization headers across learner vs service requests
+    const serviceWrites = dbWrites.filter((w) => w.table === "generated_lessons" || w.table === "ai_practice_items");
+    assert(
+      serviceWrites.every((w) => w.authHeader === "Bearer w5b4-service-role-key"),
+      "all privileged generated_lessons / ai_practice_items writes use service_role Authorization header",
+    );
+    const learnerCourseReads = supabaseRequests.filter((r) => r.pathname === "/rest/v1/courses");
+    assert(
+      learnerCourseReads.some((r) => r.authHeader === "Bearer learner-jwt-user-A") &&
+        learnerCourseReads.some((r) => r.authHeader === "Bearer learner-jwt-user-B"),
+      "learner client requests carry isolated per-user Authorization Bearer JWT headers",
+    );
+    const createdBySet = new Set(
+      dbWrites
+        .filter((w) => w.table === "generated_lessons")
+        .map((w) => (w.rows as Record<string, unknown>)?.created_by),
+    );
+    assert(
+      createdBySet.has("00000000-0000-0000-0000-0000000005aa") &&
+        createdBySet.has("00000000-0000-0000-0000-0000000005bb"),
+      "concurrent user A and user B persist distinct created_by UUIDs without cross-user leakage",
+    );
+
+    const indexSource = await Deno.readTextFile(new URL("./index.ts", import.meta.url));
+    const detectMatches = indexSource.match(/detectSessionInUrl:\s*false/g) ?? [];
+    assert(
+      detectMatches.length >= 2,
+      "both service and learner Supabase clients explicitly configure detectSessionInUrl: false",
+    );
   } finally {
     globalThis.fetch = originalFetch;
     resetCache();

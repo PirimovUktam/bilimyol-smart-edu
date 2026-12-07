@@ -50,6 +50,12 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
           .startLesson(lessonId, uiLocale: lang);
       if (!mounted) return;
       await context.push('/lesson');
+      if (mounted) {
+        ref
+            .read(lessonSessionNotifierProvider.notifier)
+            .syncRoadmapOnLessonExitIfNeeded()
+            .ignore();
+      }
     } finally {
       if (mounted) {
         setState(() => _launchingLesson = false);

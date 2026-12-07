@@ -13,7 +13,13 @@ class GetRoadmapUseCase {
   const GetRoadmapUseCase(this.lessonRepository, this.learnerRepository);
 
   Future<LearningPath> execute(String courseId) async {
-    final profileFuture = learnerRepository.getProfile();
+    final cacheCapable = learnerRepository is LearnerProfileCacheCapable
+        ? learnerRepository as LearnerProfileCacheCapable
+        : null;
+    final warmProfile = cacheCapable?.cachedProfile;
+    final profileFuture = warmProfile != null
+        ? Future.value(warmProfile)
+        : learnerRepository.getProfile();
     unawaited(profileFuture.then<void>((_) {}, onError: (Object _) {}));
     final baseNodes = await lessonRepository.getBaseRoadmapNodes(courseId);
     if (baseNodes.any((node) => node.serverMastery)) {

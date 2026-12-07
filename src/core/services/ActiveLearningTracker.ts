@@ -1,4 +1,5 @@
 import * as supabaseModule from '../config/supabase';
+import { notifySessionHeartbeatCompleted } from '@/core/runtime/sessionReset';
 
 interface TrackingSession {
   sessionId: string;
@@ -114,12 +115,18 @@ class ActiveLearningTracker {
       const { data: { session } } = await client.auth.getSession();
       if (!session) return;
       if (!flush && this.tracking && this.tracking.sessionId !== tracking.sessionId) return;
-      await client.rpc('record_session_heartbeat', {
-        p_session_id: tracking.sessionId,
-        p_course_id: tracking.courseId,
-        p_lesson_id: tracking.lessonId,
-        p_platform: 'web',
-      });
+      const { data: heartbeatData, error: heartbeatError } = await client.rpc(
+        'record_session_heartbeat',
+        {
+          p_session_id: tracking.sessionId,
+          p_course_id: tracking.courseId,
+          p_lesson_id: tracking.lessonId,
+          p_platform: 'web',
+        },
+      );
+      if (!heartbeatError) {
+        notifySessionHeartbeatCompleted(heartbeatData);
+      }
     } catch {
       // Background telemetry does not interrupt a lesson.
     }

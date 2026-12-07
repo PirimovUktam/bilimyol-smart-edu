@@ -20,6 +20,9 @@ export interface LessonAnswerResult {
   xpAwarded?: number;
   totalXp?: number;
   totalAttempts?: number;
+  effectiveAttemptCount?: number;
+  streakDays?: number;
+  lastActiveDate?: string;
   alreadyProcessed?: boolean;
 }
 
@@ -43,6 +46,9 @@ export class SubmitLessonAnswerUseCase {
     let xpAwarded: number | undefined;
     let totalXp: number | undefined;
     let totalAttempts: number | undefined;
+    let effectiveAttemptCount: number | undefined;
+    let streakDays: number | undefined;
+    let lastActiveDate: string | undefined;
     let alreadyProcessed: boolean | undefined;
 
     if (this.learnerRepo) {
@@ -71,6 +77,9 @@ export class SubmitLessonAnswerUseCase {
         xpAwarded = serverResult.xpAwarded;
         totalXp = serverResult.totalXp;
         totalAttempts = serverResult.totalAttempts;
+        effectiveAttemptCount = serverResult.effectiveAttemptCount;
+        streakDays = serverResult.streakDays;
+        lastActiveDate = serverResult.lastActiveDate;
         alreadyProcessed = serverResult.alreadyProcessed;
       } else {
         const isLiveExpected =
@@ -124,6 +133,9 @@ export class SubmitLessonAnswerUseCase {
       xpAwarded,
       totalXp,
       totalAttempts,
+      effectiveAttemptCount,
+      streakDays,
+      lastActiveDate,
       alreadyProcessed,
     };
   }
@@ -182,6 +194,9 @@ export class SubmitLessonAnswerUseCase {
     let xpAwarded: number | undefined;
     let totalXp: number | undefined;
     let totalAttempts: number | undefined;
+    let effectiveAttemptCount: number | undefined;
+    let streakDays: number | undefined;
+    let lastActiveDate: string | undefined;
     let alreadyProcessed: boolean | undefined;
 
     if (this.learnerRepo && typeof this.learnerRepo.submitAnswerAttempt === 'function') {
@@ -205,6 +220,9 @@ export class SubmitLessonAnswerUseCase {
       xpAwarded = serverResult.xpAwarded;
       totalXp = serverResult.totalXp;
       totalAttempts = serverResult.totalAttempts;
+      effectiveAttemptCount = serverResult.effectiveAttemptCount;
+      streakDays = serverResult.streakDays;
+      lastActiveDate = serverResult.lastActiveDate;
       alreadyProcessed = serverResult.alreadyProcessed;
     } else {
       isCorrect = matchesAcceptedAnswer(trimmed, question.acceptedAnswers ?? [], question.evaluationMode);
@@ -223,6 +241,9 @@ export class SubmitLessonAnswerUseCase {
       xpAwarded,
       totalXp,
       totalAttempts,
+      effectiveAttemptCount,
+      streakDays,
+      lastActiveDate,
       alreadyProcessed,
     };
   }
@@ -247,6 +268,9 @@ export class SubmitLessonAnswerUseCase {
     let xpAwarded: number | undefined;
     let totalXp: number | undefined;
     let totalAttempts: number | undefined;
+    let effectiveAttemptCount: number | undefined;
+    let streakDays: number | undefined;
+    let lastActiveDate: string | undefined;
     let alreadyProcessed: boolean | undefined;
 
     if (this.learnerRepo && typeof this.learnerRepo.submitAnswerAttempt === 'function') {
@@ -269,6 +293,9 @@ export class SubmitLessonAnswerUseCase {
       xpAwarded = serverResult.xpAwarded;
       totalXp = serverResult.totalXp;
       totalAttempts = serverResult.totalAttempts;
+      effectiveAttemptCount = serverResult.effectiveAttemptCount;
+      streakDays = serverResult.streakDays;
+      lastActiveDate = serverResult.lastActiveDate;
       alreadyProcessed = serverResult.alreadyProcessed;
     } else {
       if (qType === 'word_match') {
@@ -295,6 +322,9 @@ export class SubmitLessonAnswerUseCase {
       xpAwarded,
       totalXp,
       totalAttempts,
+      effectiveAttemptCount,
+      streakDays,
+      lastActiveDate,
       alreadyProcessed,
     };
   }
@@ -318,6 +348,9 @@ export class SubmitLessonAnswerUseCase {
     let xpAwarded: number | undefined;
     let totalXp: number | undefined;
     let totalAttempts: number | undefined;
+    let effectiveAttemptCount: number | undefined;
+    let streakDays: number | undefined;
+    let lastActiveDate: string | undefined;
     let alreadyProcessed: boolean | undefined;
 
     if (this.learnerRepo && typeof this.learnerRepo.submitAnswerAttempt === 'function') {
@@ -340,6 +373,9 @@ export class SubmitLessonAnswerUseCase {
       xpAwarded = serverResult.xpAwarded;
       totalXp = serverResult.totalXp;
       totalAttempts = serverResult.totalAttempts;
+      effectiveAttemptCount = serverResult.effectiveAttemptCount;
+      streakDays = serverResult.streakDays;
+      lastActiveDate = serverResult.lastActiveDate;
       alreadyProcessed = serverResult.alreadyProcessed;
     } else {
       isCorrect = trimmed.length > 0;
@@ -358,6 +394,9 @@ export class SubmitLessonAnswerUseCase {
       xpAwarded,
       totalXp,
       totalAttempts,
+      effectiveAttemptCount,
+      streakDays,
+      lastActiveDate,
       alreadyProcessed,
     };
   }

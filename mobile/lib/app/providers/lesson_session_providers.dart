@@ -126,6 +126,7 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
   final Map<String, AnswerAttemptRecord> _pendingReinforcementAttempts = {};
   ReinforcementResult? _completedReinforcement;
   String? _lastLessonId;
+  bool _hasUnrefreshedServerAttempt = false;
 
   bool get _isLoggedOutRemote =>
       sessionScope == null &&
@@ -179,6 +180,10 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
     'xpAwarded': r.xpAwarded,
     if (r.totalXp != null) 'totalXp': r.totalXp,
     if (r.totalAttempts != null) 'totalAttempts': r.totalAttempts,
+    if (r.effectiveAttemptCount != null)
+      'effectiveAttemptCount': r.effectiveAttemptCount,
+    if (r.streakDays != null) 'streakDays': r.streakDays,
+    if (r.lastActiveDate != null) 'lastActiveDate': r.lastActiveDate,
     'alreadyProcessed': r.alreadyProcessed,
     if (r.idempotencyKey != null) 'idempotencyKey': r.idempotencyKey,
   };
@@ -215,6 +220,15 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
       totalAttempts: raw['totalAttempts'] is num
           ? (raw['totalAttempts'] as num).toInt()
           : null,
+      effectiveAttemptCount: raw['effectiveAttemptCount'] is num
+          ? (raw['effectiveAttemptCount'] as num).toInt()
+          : null,
+      streakDays: raw['streakDays'] is num
+          ? (raw['streakDays'] as num).toInt()
+          : null,
+      lastActiveDate: raw['lastActiveDate'] is String
+          ? raw['lastActiveDate'] as String
+          : null,
       alreadyProcessed: raw['alreadyProcessed'] == true,
       idempotencyKey: raw['idempotencyKey'] is String
           ? raw['idempotencyKey'] as String
@@ -238,6 +252,10 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
     'xpAwarded': a.xpAwarded,
     if (a.totalXp != null) 'totalXp': a.totalXp,
     if (a.totalAttempts != null) 'totalAttempts': a.totalAttempts,
+    if (a.effectiveAttemptCount != null)
+      'effectiveAttemptCount': a.effectiveAttemptCount,
+    if (a.streakDays != null) 'streakDays': a.streakDays,
+    if (a.lastActiveDate != null) 'lastActiveDate': a.lastActiveDate,
     'alreadyProcessed': a.alreadyProcessed,
     if (a.idempotencyKey != null) 'idempotencyKey': a.idempotencyKey,
   };
@@ -288,6 +306,15 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
       totalXp: raw['totalXp'] is num ? (raw['totalXp'] as num).toInt() : null,
       totalAttempts: raw['totalAttempts'] is num
           ? (raw['totalAttempts'] as num).toInt()
+          : null,
+      effectiveAttemptCount: raw['effectiveAttemptCount'] is num
+          ? (raw['effectiveAttemptCount'] as num).toInt()
+          : null,
+      streakDays: raw['streakDays'] is num
+          ? (raw['streakDays'] as num).toInt()
+          : null,
+      lastActiveDate: raw['lastActiveDate'] is String
+          ? raw['lastActiveDate'] as String
           : null,
       alreadyProcessed: raw['alreadyProcessed'] == true,
       idempotencyKey: raw['idempotencyKey'] is String
@@ -408,6 +435,7 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
     _pendingSubmittedResults.clear();
     _pendingReinforcementAttempts.clear();
     _completedReinforcement = null;
+    _hasUnrefreshedServerAttempt = false;
     _lastLessonId = lessonId;
     final resolvedLocale = _resolveLocale(uiLocale);
     state = const LessonSessionState(isLoading: true);
@@ -595,6 +623,7 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
     _pendingSubmittedResults.clear();
     _pendingReinforcementAttempts.clear();
     _completedReinforcement = null;
+    _hasUnrefreshedServerAttempt = false;
     _lastLessonId = null;
     final resolvedLocale = _resolveLocale(uiLocale);
     state = const LessonSessionState(isLoading: true);
@@ -1331,10 +1360,14 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
       final isServerAuthoritative = ref
           .read(learnerRepositoryProvider)
           .supportsServerPlacementPersistence;
-      if (!completedOnFinalStep) {
-        if (isServerAuthoritative &&
-            !lesson.isFormativePractice &&
-            result.newSkillScore != null) {
+      if (isServerAuthoritative &&
+          !lesson.isFormativePractice &&
+          justSubmitted &&
+          !completedOnFinalStep) {
+        _hasUnrefreshedServerAttempt = true;
+      }
+      if (!completedOnFinalStep && !lesson.isFormativePractice) {
+        if (isServerAuthoritative && result.newSkillScore != null) {
           if (justSubmitted) {
             ref
                 .read(learnerStateNotifierProvider.notifier)
@@ -1345,6 +1378,9 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
                   xpAwarded: result.xpAwarded,
                   totalXp: result.totalXp,
                   totalAttempts: result.totalAttempts,
+                  effectiveAttemptCount: result.effectiveAttemptCount,
+                  streakDays: result.streakDays,
+                  lastActiveDate: result.lastActiveDate,
                   alreadyProcessed: result.alreadyProcessed,
                   idempotencyKey: result.idempotencyKey ?? submittedAttemptId,
                 );
@@ -1358,11 +1394,13 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
           if (!_isCurrent(session, step, generation)) return;
         }
       }
-      if (!roadmapRefreshed &&
+      if (!lesson.isFormativePractice &&
+          !roadmapRefreshed &&
           (!isServerAuthoritative || completedOnFinalStep)) {
         final activeCourseId =
             ref.read(courseStateNotifierProvider).activeCourse?.id;
         if (activeCourseId == null || activeCourseId == lesson.courseId) {
+          _hasUnrefreshedServerAttempt = false;
           await ref
               .read(roadmapStateNotifierProvider.notifier)
               .loadRoadmap(lesson.courseId);
@@ -1388,7 +1426,7 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
       );
     } catch (_) {
       if (!_isCurrent(session, step, generation)) return;
-      if (justSubmitted) {
+      if (justSubmitted && !lesson.isFormativePractice) {
         await ref
             .read(learnerStateNotifierProvider.notifier)
             .loadProfile(
@@ -1402,6 +1440,22 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
             ? 'Не удалось проверить ответ. Проверьте интернет и попробуйте снова.'
             : 'Javobni tekshirib bo‘lmadi. Internetni tekshirib, qayta urinib ko‘ring.',
       );
+    }
+  }
+
+  Future<void> syncRoadmapOnLessonExitIfNeeded() async {
+    if (!_hasUnrefreshedServerAttempt || _isLoggedOutRemote) return;
+    final lesson = state.lesson;
+    _hasUnrefreshedServerAttempt = false;
+    if (lesson == null || lesson.isFormativePractice || state.isCompleted) {
+      return;
+    }
+    final activeCourseId =
+        ref.read(courseStateNotifierProvider).activeCourse?.id;
+    if (activeCourseId == null || activeCourseId == lesson.courseId) {
+      await ref
+          .read(roadmapStateNotifierProvider.notifier)
+          .loadRoadmap(lesson.courseId);
     }
   }
 
@@ -1500,17 +1554,20 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
       accountId: _accountId,
     );
     if (!_isCurrent(session, step, answer)) return false;
-    await ref
-        .read(learnerStateNotifierProvider.notifier)
-        .loadProfile(isCurrent: () => _isCurrent(session, step, answer));
-    if (!_isCurrent(session, step, answer)) return false;
-    final activeCourseId =
-        ref.read(courseStateNotifierProvider).activeCourse?.id;
-    if (activeCourseId == null || activeCourseId == lesson.courseId) {
+    _hasUnrefreshedServerAttempt = false;
+    if (!lesson.isFormativePractice) {
       await ref
-          .read(roadmapStateNotifierProvider.notifier)
-          .loadRoadmap(lesson.courseId);
+          .read(learnerStateNotifierProvider.notifier)
+          .loadProfile(isCurrent: () => _isCurrent(session, step, answer));
       if (!_isCurrent(session, step, answer)) return false;
+      final activeCourseId =
+          ref.read(courseStateNotifierProvider).activeCourse?.id;
+      if (activeCourseId == null || activeCourseId == lesson.courseId) {
+        await ref
+            .read(roadmapStateNotifierProvider.notifier)
+            .loadRoadmap(lesson.courseId);
+        if (!_isCurrent(session, step, answer)) return false;
+      }
     }
     state = state.copyWith(isCompleted: true);
     return true;
@@ -1618,6 +1675,14 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
         );
         if (!_isCurrent(session, step, generation)) return null;
       }
+      final existingRoadmap =
+          ref.read(roadmapStateNotifierProvider).valueOrNull;
+      final preloadedBaseNodes = (existingRoadmap != null &&
+              existingRoadmap.courseId == courseId)
+          ? existingRoadmap.nodes
+              .where((n) => !n.isReinforcement)
+              .toList(growable: false)
+          : null;
       final submitReinfUseCase = ref.read(submitReinforcementUseCaseProvider);
       final result = await submitReinfUseCase.execute(
         courseId: courseId,
@@ -1631,6 +1696,7 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
         checkedCriteriaIds: checkedCriteriaIds,
         idempotencyKey: attemptId,
         cachedAttempt: cachedAttempt,
+        baseNodes: preloadedBaseNodes,
         onAttemptGraded: (attempt) {
           _pendingReinforcementAttempts[reinfCacheKey] = attempt;
           unawaited(
@@ -1667,17 +1733,29 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
           ref.read(courseStateNotifierProvider).activeCourse?.id;
       if (result.isCorrect &&
           (activeCourseId == null || activeCourseId == courseId)) {
+        _hasUnrefreshedServerAttempt = false;
         ref
             .read(roadmapStateNotifierProvider.notifier)
             .updateRoadmapDirect(result.updatedRoadmap);
         if (!_isCurrent(session, step, generation)) return null;
       }
-      await ref
-          .read(learnerStateNotifierProvider.notifier)
-          .loadProfile(
-            isCurrent: () => _isCurrent(session, step, generation),
-          );
-      if (!_isCurrent(session, step, generation)) return null;
+      final learnerRepo = ref.read(learnerRepositoryProvider);
+      final syncedProfile = result.updatedProfile ??
+          (learnerRepo is LearnerProfileCacheCapable
+              ? (learnerRepo as LearnerProfileCacheCapable).cachedProfile
+              : null);
+      if (syncedProfile != null) {
+        ref
+            .read(learnerStateNotifierProvider.notifier)
+            .syncProfileSnapshot(syncedProfile);
+      } else if (result.isCorrect) {
+        await ref
+            .read(learnerStateNotifierProvider.notifier)
+            .loadProfile(
+              isCurrent: () => _isCurrent(session, step, generation),
+            );
+        if (!_isCurrent(session, step, generation)) return null;
+      }
 
       return result;
     } catch (_) {

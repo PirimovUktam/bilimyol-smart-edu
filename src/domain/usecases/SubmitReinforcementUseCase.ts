@@ -1,11 +1,37 @@
 import { ILearnerRepository, SubmitAnswerAttemptResult } from '../repositories/ILearnerRepository';
 import { ILessonRepository } from '../repositories/ILessonRepository';
+import { LearnerProfile } from '../entities/LearnerProfile';
 import { Question } from '../entities/Question';
+import { SkillScore } from '../entities/SkillScore';
 import { SkillScoringEngine } from '../personalization/SkillScoringEngine';
 import { ProgressEngine } from '../personalization/ProgressEngine';
 import { RouteEngine } from '../personalization/RouteEngine';
-import { LearningPath } from '../entities/LearningPathNode';
+import { LearningPath, LearningPathNode } from '../entities/LearningPathNode';
 import { generateAttemptUuid } from '@/core/utils/attemptUuid';
+import { learningDate } from '@/core/utils/learningDate';
+
+function recomputeCourseWeakestFocus(
+  courseMap: Record<string, SkillScore>,
+): Record<string, SkillScore> {
+  const sortedIds = Object.keys(courseMap).sort();
+  let minScore = 101;
+  let weakestId: string | null = null;
+  for (const sid of sortedIds) {
+    const entry = courseMap[sid];
+    if (entry && entry.score < minScore) {
+      minScore = entry.score;
+      weakestId = sid;
+    }
+  }
+  const next: Record<string, SkillScore> = {};
+  for (const [sid, entry] of Object.entries(courseMap)) {
+    next[sid] = {
+      ...entry,
+      isWeakestFocus: minScore < 80 && sid === weakestId,
+    };
+  }
+  return next;
+}
 
 export interface ReinforcementResult {
   isCorrect: boolean;
@@ -13,6 +39,7 @@ export interface ReinforcementResult {
   newScore: number;
   xpAwarded: number;
   updatedRoadmap: LearningPath;
+  updatedProfile?: LearnerProfile;
   /** Present when the attempt was wrong — surfaced to the learner as feedback. */
   correctOption?: string;
   explanation?: string;
@@ -36,6 +63,7 @@ export class SubmitReinforcementUseCase {
       idempotencyKey?: string;
       cachedAttemptResult?: SubmitAnswerAttemptResult;
       onAttemptGraded?: (result: SubmitAnswerAttemptResult) => void;
+      baseNodes?: LearningPathNode[];
     },
   ): Promise<ReinforcementResult> {
     if (reinforcementQuestion.courseId !== courseId || reinforcementQuestion.skillId !== skillId) {
@@ -90,22 +118,58 @@ export class SubmitReinforcementUseCase {
         if (typeof answerResult.newSkillScore === 'number') {
           const clamped = SkillScoringEngine.clampScore(answerResult.newSkillScore);
           const repoCached = this.learnerRepo.getCachedProfile?.();
+          const prevSkill = profile.scoresByCourse[courseId]?.[skillId];
+          const isReplay = answerResult.alreadyProcessed === true;
+          const nextAttemptCount =
+            typeof answerResult.effectiveAttemptCount === 'number' &&
+            Number.isFinite(answerResult.effectiveAttemptCount) &&
+            answerResult.effectiveAttemptCount > 0
+              ? Math.max(1, Math.trunc(answerResult.effectiveAttemptCount))
+              : typeof answerResult.totalAttempts === 'number' &&
+                  Number.isFinite(answerResult.totalAttempts) &&
+                  answerResult.totalAttempts > 0
+                ? Math.max(1, prevSkill?.attemptCount ?? 0, Math.trunc(answerResult.totalAttempts))
+                : isReplay
+                  ? Math.max(1, prevSkill?.attemptCount ?? 1)
+                  : (prevSkill?.attemptCount ?? 0) + 1;
+          const today = learningDate(0);
+          const yesterday = learningDate(1);
+          const prevLast = (profile.lastActiveDate || '').slice(0, 10);
+          const nextStreakDays = isReplay
+            ? profile.streakDays
+            : typeof answerResult.streakDays === 'number' && Number.isFinite(answerResult.streakDays)
+              ? Math.max(0, Math.trunc(answerResult.streakDays))
+              : prevLast === today
+                ? Math.max(profile.streakDays, 1)
+                : prevLast === yesterday
+                  ? profile.streakDays + 1
+                  : 1;
+          const nextLastActiveDate = isReplay
+            ? profile.lastActiveDate
+            : typeof answerResult.lastActiveDate === 'string' && answerResult.lastActiveDate.trim()
+              ? answerResult.lastActiveDate.trim().slice(0, 10)
+              : today;
+          const updatedCourseScores = recomputeCourseWeakestFocus({
+            ...(profile.scoresByCourse[courseId] ?? {}),
+            [skillId]: {
+              skillId,
+              courseId,
+              score: clamped,
+              lastUpdated: Date.now(),
+              masteryLevel: SkillScoringEngine.getMasteryLevel(clamped, nextAttemptCount),
+              isWeakestFocus: false,
+              attemptCount: nextAttemptCount,
+              confidence: SkillScoringEngine.computeConfidence(nextAttemptCount),
+            },
+          });
           const patched =
             (repoCached && repoCached.id === profile.id ? repoCached : null) ?? {
               ...profile,
+              streakDays: nextStreakDays,
+              lastActiveDate: nextLastActiveDate,
               scoresByCourse: {
                 ...profile.scoresByCourse,
-                [courseId]: {
-                  ...(profile.scoresByCourse[courseId] ?? {}),
-                  [skillId]: {
-                    skillId,
-                    courseId,
-                    score: clamped,
-                    lastUpdated: Date.now(),
-                    masteryLevel: SkillScoringEngine.getMasteryLevel(clamped),
-                    isWeakestFocus: profile.scoresByCourse[courseId]?.[skillId]?.isWeakestFocus ?? false,
-                  },
-                },
+                [courseId]: updatedCourseScores,
               },
             };
           currentProfile = patched;
@@ -114,7 +178,11 @@ export class SubmitReinforcementUseCase {
         }
       }
       const currentScores = resolveEffectiveScores(currentProfile);
-      const baseNodes = await this.lessonRepo.getBaseRoadmapNodes(courseId);
+      const preloadedNodes = attemptOptions?.baseNodes?.filter((n) => !n.isReinforcement);
+      const baseNodes =
+        preloadedNodes && preloadedNodes.length > 0
+          ? preloadedNodes
+          : await this.lessonRepo.getBaseRoadmapNodes(courseId);
       const currentRoadmap = RouteEngine.adaptRoadmap(
         courseId,
         baseNodes,
@@ -133,6 +201,7 @@ export class SubmitReinforcementUseCase {
         newScore: currentScores[skillId]?.score ?? 0,
         xpAwarded: 0,
         updatedRoadmap: currentRoadmap,
+        updatedProfile: currentProfile,
         correctOption: answerResult.correctOption,
         explanation: answerResult.explanation,
       };
@@ -152,15 +221,22 @@ export class SubmitReinforcementUseCase {
       if (!completion) {
         throw new Error('Mustahkamlash server natijasi yetishmaydi.');
       }
+      const preloadedNonMastery = attemptOptions?.baseNodes?.filter((n) => !n.isReinforcement);
+      const canReusePreloaded =
+        Boolean(preloadedNonMastery && preloadedNonMastery.length > 0) &&
+        !preloadedNonMastery!.some((n) => Boolean(n.mastery));
       const [updatedProfile, baseNodes] = await Promise.all([
         this.learnerRepo.getProfile(),
-        this.lessonRepo.getBaseRoadmapNodes(courseId),
+        canReusePreloaded
+          ? Promise.resolve(preloadedNonMastery!)
+          : this.lessonRepo.getBaseRoadmapNodes(courseId),
       ]);
       return {
         isCorrect: true,
         oldScore: completion.oldScore,
         newScore: completion.newScore,
         xpAwarded: completion.alreadyProcessed ? 0 : completion.xpAwarded,
+        updatedProfile,
         updatedRoadmap: RouteEngine.adaptRoadmap(
           courseId,
           baseNodes,
@@ -233,24 +309,35 @@ export class SubmitReinforcementUseCase {
 
     // 4. Save new score (and remediate parent node's weak skill when exercise skill differs)
     const now = Date.now();
+    const exerciseAttemptCount = Math.max(
+      1,
+      postAttemptProfile.scoresByCourse[courseId]?.[skillId]?.attemptCount ??
+        courseScores[skillId]?.attemptCount ??
+        1,
+    );
     const scoresToSave: Record<string, typeof courseScores[string]> = {
       [skillId]: {
         skillId,
         courseId,
         score: exerciseNewScore,
         lastUpdated: now,
-        masteryLevel: SkillScoringEngine.getMasteryLevel(exerciseNewScore),
+        masteryLevel: SkillScoringEngine.getMasteryLevel(exerciseNewScore, exerciseAttemptCount),
         isWeakestFocus: false,
+        attemptCount: exerciseAttemptCount,
+        confidence: SkillScoringEngine.computeConfidence(exerciseAttemptCount),
       },
     };
     if (remediateParent && parentBase) {
+      const parentAttemptCount = Math.max(1, parentExisting?.attemptCount ?? 1);
       scoresToSave[parentBase.skillId] = {
         skillId: parentBase.skillId,
         courseId,
         score: parentNewScore,
         lastUpdated: now,
-        masteryLevel: SkillScoringEngine.getMasteryLevel(parentNewScore),
+        masteryLevel: SkillScoringEngine.getMasteryLevel(parentNewScore, parentAttemptCount),
         isWeakestFocus: false,
+        attemptCount: parentAttemptCount,
+        confidence: SkillScoringEngine.computeConfidence(parentAttemptCount),
       };
     }
 
@@ -283,6 +370,7 @@ export class SubmitReinforcementUseCase {
       newScore: reportedNewScore,
       xpAwarded,
       updatedRoadmap,
+      updatedProfile,
     };
   }
 }

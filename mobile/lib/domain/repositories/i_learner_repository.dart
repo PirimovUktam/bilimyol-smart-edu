@@ -37,6 +37,9 @@ class AnswerAttemptRecord {
   final int xpAwarded;
   final int? totalXp;
   final int? totalAttempts;
+  final int? effectiveAttemptCount;
+  final int? streakDays;
+  final String? lastActiveDate;
   final bool alreadyProcessed;
   final String? idempotencyKey;
 
@@ -56,6 +59,9 @@ class AnswerAttemptRecord {
     this.xpAwarded = 0,
     this.totalXp,
     this.totalAttempts,
+    this.effectiveAttemptCount,
+    this.streakDays,
+    this.lastActiveDate,
     this.alreadyProcessed = false,
     this.idempotencyKey,
   });
@@ -141,6 +147,9 @@ mixin LearnerProfileCacheCapable {
     int xpAwarded = 0,
     int? totalXp,
     int? totalAttempts,
+    int? effectiveAttemptCount,
+    int? streakDays,
+    String? lastActiveDate,
     bool alreadyProcessed = false,
     String? idempotencyKey,
   }) => null;

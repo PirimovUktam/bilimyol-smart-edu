@@ -4,6 +4,7 @@ import 'dart:convert';
 import '../../core/utils/attempt_uuid.dart';
 import '../repositories/i_learner_repository.dart';
 import '../repositories/i_lesson_repository.dart';
+import '../entities/learner_profile.dart';
 import '../entities/question.dart';
 import '../entities/skill_score.dart';
 import '../entities/learning_path_node.dart';
@@ -17,6 +18,7 @@ class ReinforcementResult {
   final int newScore;
   final int xpAwarded;
   final LearningPath updatedRoadmap;
+  final LearnerProfile? updatedProfile;
   final String? correctOption;
   final String? explanation;
 
@@ -26,6 +28,7 @@ class ReinforcementResult {
     required this.newScore,
     required this.xpAwarded,
     required this.updatedRoadmap,
+    this.updatedProfile,
     this.correctOption,
     this.explanation,
   });
@@ -53,6 +56,7 @@ class SubmitReinforcementUseCase {
     String? idempotencyKey,
     AnswerAttemptRecord? cachedAttempt,
     void Function(AnswerAttemptRecord)? onAttemptGraded,
+    List<LearningPathNode>? baseNodes,
   }) async {
     if (courseId.isEmpty ||
         skillId.isEmpty ||
@@ -156,6 +160,9 @@ class SubmitReinforcementUseCase {
                   xpAwarded: answerAttempt.xpAwarded,
                   totalXp: answerAttempt.totalXp,
                   totalAttempts: answerAttempt.totalAttempts,
+                  effectiveAttemptCount: answerAttempt.effectiveAttemptCount,
+                  streakDays: answerAttempt.streakDays,
+                  lastActiveDate: answerAttempt.lastActiveDate,
                   alreadyProcessed: answerAttempt.alreadyProcessed,
                   idempotencyKey: answerAttempt.idempotencyKey ?? resolvedKey,
                 ) ??
@@ -168,10 +175,15 @@ class SubmitReinforcementUseCase {
       final actualScore = currentScores[skillId]?.score ??
           answerAttempt.newSkillScore ??
           currentSkillScore;
-      final baseNodes = await lessonRepository.getBaseRoadmapNodes(courseId);
+      final preloaded = baseNodes
+          ?.where((n) => !n.isReinforcement)
+          .toList(growable: false);
+      final resolvedBaseNodes = (preloaded != null && preloaded.isNotEmpty)
+          ? preloaded
+          : await lessonRepository.getBaseRoadmapNodes(courseId);
       final currentRoadmap = RouteEngine.adaptRoadmap(
         courseId: courseId,
-        baseNodes: baseNodes,
+        baseNodes: resolvedBaseNodes,
         skillScores: currentScores,
         completedNodeIds: currentProfile.completedNodeIds,
         completedReinforcementIds: currentProfile.completedReinforcementIds,
@@ -185,19 +197,68 @@ class SubmitReinforcementUseCase {
         newScore: actualScore,
         xpAwarded: 0,
         updatedRoadmap: currentRoadmap,
+        updatedProfile: currentProfile,
         correctOption: answerAttempt.correctOption,
         explanation: answerAttempt.explanation,
       );
     }
 
+    if (learnerRepository.supportsServerReinforcementPersistence) {
+      final completion = await learnerRepository.markReinforcementCompleted(
+        reinforcementId: reinforcementNodeId,
+        courseId: courseId,
+        skillId: skillId,
+        questionId: reinforcementQuestion.id,
+        beforeScore: currentSkillScore,
+        afterScore: currentSkillScore,
+        xpAwarded: 0,
+      );
+      if (completion == null) {
+        throw StateError('Server reinforcement completion result is missing.');
+      }
+      final preloadedNonMastery = baseNodes
+          ?.where((n) => !n.isReinforcement)
+          .toList(growable: false);
+      final canReusePreloaded =
+          preloadedNonMastery != null &&
+          preloadedNonMastery.isNotEmpty &&
+          !preloadedNonMastery.any((n) => n.serverMastery);
+      final profileFuture = learnerRepository.getProfile();
+      final nodesFuture = canReusePreloaded
+          ? Future<List<LearningPathNode>>.value(preloadedNonMastery)
+          : lessonRepository.getBaseRoadmapNodes(courseId);
+      final results = await Future.wait<Object>([profileFuture, nodesFuture]);
+      final persistedProfile = results[0] as LearnerProfile;
+      final resolvedBaseNodes = results[1] as List<LearningPathNode>;
+      return ReinforcementResult(
+        isCorrect: true,
+        oldScore: completion.oldScore,
+        newScore: completion.newScore,
+        xpAwarded: completion.alreadyProcessed ? 0 : completion.xpAwarded,
+        updatedProfile: persistedProfile,
+        updatedRoadmap: RouteEngine.adaptRoadmap(
+          courseId: courseId,
+          baseNodes: resolvedBaseNodes,
+          skillScores: resolveEffectiveScores(
+            persistedProfile.placementSkillScoresByCourse,
+            persistedProfile.scoresByCourse,
+          ),
+          completedNodeIds: persistedProfile.completedNodeIds,
+          completedReinforcementIds: persistedProfile.completedReinforcementIds,
+          placementCefrTier: persistedProfile.placementCefrByCourse[courseId],
+          goal: persistedProfile.goal,
+          dailyMinutes: persistedProfile.dailyMinutes,
+        ),
+      );
+    }
+
     // Calculate all persistence context before writing the completion row
     // (preserving multi-skill parent remediation parity with Web & SQL).
-    final postAttemptProfile =
-        learnerRepository.supportsServerReinforcementPersistence
-        ? (cacheCapable?.cachedProfile ?? profile)
-        : await learnerRepository.getProfile();
-    final baseNodes = await lessonRepository.getBaseRoadmapNodes(courseId);
-    final parentBase = baseNodes
+    final postAttemptProfile = await learnerRepository.getProfile();
+    final resolvedBaseNodes = await lessonRepository.getBaseRoadmapNodes(
+      courseId,
+    );
+    final parentBase = resolvedBaseNodes
         .where(
           (n) =>
               !n.isReinforcement &&
@@ -254,7 +315,7 @@ class SubmitReinforcementUseCase {
 
     // The repository must persist the remote row or throw; success is not
     // reported when the Supabase write fails.
-    final completion = await learnerRepository.markReinforcementCompleted(
+    await learnerRepository.markReinforcementCompleted(
       reinforcementId: reinforcementNodeId,
       courseId: courseId,
       skillId: skillId,
@@ -264,42 +325,26 @@ class SubmitReinforcementUseCase {
       xpAwarded: xpAwarded,
     );
 
-    if (learnerRepository.supportsServerReinforcementPersistence) {
-      if (completion == null) {
-        throw StateError('Server reinforcement completion result is missing.');
-      }
-      final persistedProfile = await learnerRepository.getProfile();
-      return ReinforcementResult(
-        isCorrect: true,
-        oldScore: completion.oldScore,
-        newScore: completion.newScore,
-        xpAwarded: completion.alreadyProcessed ? 0 : completion.xpAwarded,
-        updatedRoadmap: RouteEngine.adaptRoadmap(
-          courseId: courseId,
-          baseNodes: baseNodes,
-          skillScores: resolveEffectiveScores(
-            persistedProfile.placementSkillScoresByCourse,
-            persistedProfile.scoresByCourse,
-          ),
-          completedNodeIds: persistedProfile.completedNodeIds,
-          completedReinforcementIds: persistedProfile.completedReinforcementIds,
-          placementCefrTier: persistedProfile.placementCefrByCourse[courseId],
-          goal: persistedProfile.goal,
-          dailyMinutes: persistedProfile.dailyMinutes,
-        ),
-      );
-    }
-
     // Save the new skill score (and remediate parent node's weak skill when exercise skill differs).
     final now = DateTime.now().millisecondsSinceEpoch;
+    final exerciseAttempts =
+        (postAttemptProfile.scoresByCourse[courseId]?[skillId]?.attemptCount ??
+                courseScores[skillId]?.attemptCount ??
+                1)
+            .clamp(1, 1000000);
     final scoresToSave = <String, SkillScore>{
       skillId: SkillScore(
         skillId: skillId,
         courseId: courseId,
         score: exerciseNewScore,
         lastUpdated: now,
-        masteryLevel: SkillScoringEngine.getMasteryLevel(exerciseNewScore),
+        masteryLevel: SkillScoringEngine.getMasteryLevel(
+          exerciseNewScore,
+          attemptCount: exerciseAttempts,
+        ),
         isWeakestFocus: false,
+        attemptCount: exerciseAttempts,
+        confidence: SkillScoringEngine.computeConfidence(exerciseAttempts),
       ),
       if (remediateParent)
         parentBase.skillId: SkillScore(
@@ -307,7 +352,10 @@ class SubmitReinforcementUseCase {
           courseId: courseId,
           score: parentNewScore,
           lastUpdated: now,
-          masteryLevel: SkillScoringEngine.getMasteryLevel(parentNewScore),
+          masteryLevel: SkillScoringEngine.getMasteryLevel(
+            parentNewScore,
+            attemptCount: (parentExisting.attemptCount ?? 1).clamp(1, 1000000),
+          ),
           isWeakestFocus: false,
         ),
     };
@@ -331,7 +379,7 @@ class SubmitReinforcementUseCase {
 
     final updatedRoadmap = RouteEngine.adaptRoadmap(
       courseId: courseId,
-      baseNodes: baseNodes,
+      baseNodes: resolvedBaseNodes,
       skillScores: updatedScores,
       completedNodeIds: finalProfile.completedNodeIds,
       completedReinforcementIds: finalProfile.completedReinforcementIds,
@@ -346,6 +394,7 @@ class SubmitReinforcementUseCase {
       newScore: reportedNewScore,
       xpAwarded: xpAwarded,
       updatedRoadmap: updatedRoadmap,
+      updatedProfile: finalProfile,
     );
   }
 }

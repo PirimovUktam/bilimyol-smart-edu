@@ -22,8 +22,14 @@ BEGIN;
 --    (FIX-P1-47, FIX-P1-51, FIX-P2-30)
 -- ============================================================================
 
--- Remove duplicate index on daily_learning_stats (covered by UNIQUE (user_id, activity_date))
+-- Remove duplicate / superseded Round 1 draft & historical B-tree indexes
 DROP INDEX IF EXISTS public.idx_daily_stats_user_date;
+DROP INDEX IF EXISTS public.idx_learning_sessions_user_heartbeat;
+DROP INDEX IF EXISTS public.idx_answer_attempts_user_course_skill_q_first;
+DROP INDEX IF EXISTS public.idx_answer_attempts_user_math_checkpoint;
+DROP INDEX IF EXISTS public.idx_questions_placement_lookup;
+DROP INDEX IF EXISTS public.idx_answer_attempts_user_course_q_latest;
+DROP INDEX IF EXISTS public.idx_placement_attempts_user_completed_desc;
 
 -- bilimyol_private FK & log indexes
 CREATE INDEX IF NOT EXISTS idx_ai_tutor_logs_user_created
@@ -59,10 +65,6 @@ CREATE INDEX IF NOT EXISTS idx_answer_attempts_skill_id
 CREATE INDEX IF NOT EXISTS idx_answer_attempts_user_created_desc
   ON public.answer_attempts (user_id, created_at DESC);
 
-CREATE INDEX IF NOT EXISTS idx_answer_attempts_user_math_checkpoint
-  ON public.answer_attempts (user_id, course_id, skill_id, lesson_id, question_id, created_at DESC, id DESC)
-  INCLUDE (is_correct);
-
 CREATE INDEX IF NOT EXISTS idx_answer_attempts_user_course_lesson_sq_latest
   ON public.answer_attempts (user_id, course_id, lesson_id, skill_id, question_id, created_at DESC, id DESC)
   INCLUDE (is_correct);
@@ -70,14 +72,6 @@ CREATE INDEX IF NOT EXISTS idx_answer_attempts_user_course_lesson_sq_latest
 CREATE INDEX IF NOT EXISTS idx_answer_attempts_user_course_skill_q_latest
   ON public.answer_attempts (user_id, course_id, skill_id, question_id, created_at DESC, id DESC)
   INCLUDE (lesson_id, is_correct);
-
-CREATE INDEX IF NOT EXISTS idx_answer_attempts_user_course_skill_q_first
-  ON public.answer_attempts (user_id, course_id, skill_id, question_id, created_at ASC, id ASC)
-  INCLUDE (lesson_id, is_correct);
-
-CREATE INDEX IF NOT EXISTS idx_answer_attempts_user_course_q_latest
-  ON public.answer_attempts (user_id, course_id, question_id, created_at DESC, id DESC)
-  INCLUDE (is_correct);
 
 CREATE INDEX IF NOT EXISTS idx_answer_attempts_user_question_correct
   ON public.answer_attempts (user_id, question_id)
@@ -110,9 +104,6 @@ CREATE INDEX IF NOT EXISTS idx_learner_skill_scores_skill_id
 CREATE INDEX IF NOT EXISTS idx_learning_sessions_course_id
   ON public.learning_sessions (course_id);
 
-CREATE INDEX IF NOT EXISTS idx_learning_sessions_user_heartbeat
-  ON public.learning_sessions (user_id, last_heartbeat_at DESC);
-
 CREATE INDEX IF NOT EXISTS idx_lesson_attempts_user_id
   ON public.lesson_attempts (user_id);
 
@@ -135,9 +126,6 @@ CREATE INDEX IF NOT EXISTS idx_placement_answers_user_id
 CREATE INDEX IF NOT EXISTS idx_placement_attempts_user_course_completed
   ON public.placement_attempts (user_id, course_id, completed_at DESC, id DESC);
 
-CREATE INDEX IF NOT EXISTS idx_placement_attempts_user_completed_desc
-  ON public.placement_attempts (user_id, completed_at DESC);
-
 CREATE INDEX IF NOT EXISTS idx_placement_attempts_course_weakest_skill
   ON public.placement_attempts (course_id, weakest_skill_id);
 
@@ -147,9 +135,6 @@ CREATE INDEX IF NOT EXISTS idx_placement_attempts_weakest_skill_id
 -- public.questions FK & placement/catalogue hot-path indexes
 CREATE INDEX IF NOT EXISTS idx_questions_skill_id
   ON public.questions (skill_id);
-
-CREATE INDEX IF NOT EXISTS idx_questions_placement_lookup
-  ON public.questions (course_id, is_placement, is_archived, skill_id, difficulty, id);
 
 CREATE INDEX IF NOT EXISTS idx_questions_active_placement
   ON public.questions (course_id, skill_id, difficulty, id)
@@ -386,8 +371,7 @@ BEGIN
       );
     END IF;
 
-    IF v_rec.is_correct
-       AND v_answered >= p_min_items
+    IF v_answered >= p_min_items
        AND 100 * v_correct >= p_min_accuracy * v_answered
        AND v_checkpoints >= p_min_checkpoints
     THEN
@@ -412,13 +396,62 @@ SET lock_timeout TO '3s'
 SET statement_timeout TO '8s'
 AS $function$
   SELECT COALESCE(pg_catalog.array_agg(u.target_lesson_id), '{}'::text[])
-  FROM public.unlocked_math_lesson_ids() AS u(target_lesson_id);
+  FROM public.unlocked_math_lesson_ids() AS u(target_lesson_id)
+  WHERE u.target_lesson_id IS NOT NULL;
 $function$;
 
 REVOKE ALL ON FUNCTION public.unlocked_math_lesson_ids_arr()
   FROM PUBLIC, anon;
 GRANT EXECUTE ON FUNCTION public.unlocked_math_lesson_ids_arr()
   TO authenticated, service_role;
+
+CREATE OR REPLACE FUNCTION public.can_open_math_lesson(p_lesson_id text)
+RETURNS boolean
+LANGUAGE sql
+STABLE
+SECURITY DEFINER
+SET search_path TO ''
+SET lock_timeout TO '3s'
+SET statement_timeout TO '8s'
+AS $function$
+  SELECT CASE
+    WHEN p_lesson_id IS NULL OR NULLIF(pg_catalog.btrim(p_lesson_id), '') IS NULL THEN false
+    WHEN EXISTS (
+      SELECT 1
+      FROM bilimyol_private.math_pilot_objectives o
+      WHERE o.target_lesson_id = p_lesson_id
+        AND COALESCE(pg_catalog.jsonb_array_length(o.prerequisites), 0) = 0
+    ) THEN true
+    WHEN EXISTS (
+      SELECT 1
+      FROM public.lessons l
+      WHERE l.id = p_lesson_id
+        AND l.course_id = 'course_math_01'
+        AND l.is_published
+        AND NOT l.is_archived
+        AND NOT l.requires_mastery
+        AND NOT EXISTS (
+          SELECT 1
+          FROM bilimyol_private.math_pilot_objectives o
+          WHERE o.target_lesson_id = l.id
+        )
+    ) THEN true
+    WHEN EXISTS (
+      SELECT 1
+      FROM bilimyol_private.math_pilot_objectives o
+      WHERE o.target_lesson_id = p_lesson_id
+    ) THEN EXISTS (
+      SELECT 1
+      FROM bilimyol_private.math_progression(auth.uid()) mp
+      WHERE mp.target_lesson_id = p_lesson_id
+        AND mp.status <> 'locked'
+    )
+    ELSE false
+  END;
+$function$;
+
+REVOKE ALL ON FUNCTION public.can_open_math_lesson(text) FROM PUBLIC, anon;
+GRANT EXECUTE ON FUNCTION public.can_open_math_lesson(text) TO authenticated, service_role;
 
 CREATE OR REPLACE FUNCTION bilimyol_private.math_progression(p_uid uuid)
 RETURNS TABLE(
@@ -830,7 +863,7 @@ SELECT
   CASE
     WHEN l.course_id = 'course_math_01'::text THEN
       CASE
-        WHEN l.id = ANY (mu.unlocked_ids) THEN COALESCE(l.sanitized_steps, '[]'::pg_catalog.jsonb)
+        WHEN COALESCE(l.id = ANY (mu.unlocked_ids), false) THEN COALESCE(l.sanitized_steps, '[]'::pg_catalog.jsonb)
         ELSE '[]'::pg_catalog.jsonb
       END
     ELSE COALESCE(l.sanitized_steps, '[]'::pg_catalog.jsonb)
@@ -838,7 +871,7 @@ SELECT
   CASE
     WHEN l.course_id = 'course_math_01'::text THEN
       CASE
-        WHEN l.id = ANY (mu.unlocked_ids) THEN l.sanitized_reinforcement_exercise
+        WHEN COALESCE(l.id = ANY (mu.unlocked_ids), false) THEN l.sanitized_reinforcement_exercise
         ELSE NULL::pg_catalog.jsonb
       END
     ELSE l.sanitized_reinforcement_exercise
@@ -846,7 +879,7 @@ SELECT
   CASE
     WHEN l.course_id = 'course_math_01'::text THEN
       CASE
-        WHEN l.id = ANY (mu.unlocked_ids) THEN l.sanitized_alternate_exercise
+        WHEN COALESCE(l.id = ANY (mu.unlocked_ids), false) THEN l.sanitized_alternate_exercise
         ELSE NULL::pg_catalog.jsonb
       END
     ELSE l.sanitized_alternate_exercise
@@ -856,7 +889,7 @@ SELECT
   l.created_at,
   l.updated_at,
   CASE
-    WHEN l.course_id = 'course_math_01'::text THEN NOT (l.id = ANY (mu.unlocked_ids))
+    WHEN l.course_id = 'course_math_01'::text THEN NOT COALESCE(l.id = ANY (mu.unlocked_ids), false)
     ELSE false
   END AS is_locked
 FROM public.lessons l
@@ -893,6 +926,7 @@ AS $function$
   FROM public.roadmap_nodes rn
   JOIN public.lesson_progress lp
     ON lp.lesson_id = rn.target_lesson_id
+   AND lp.course_id = rn.course_id
   WHERE lp.user_id = (SELECT auth.uid())
     AND lp.status = 'completed'
     AND rn.is_active = true
@@ -1086,7 +1120,7 @@ BEGIN
     WHERE pa.user_id = v_uid
       AND pa.completed_at >= (v_today::timestamp AT TIME ZONE 'Asia/Tashkent')
   ) THEN
-    IF v_last IS NOT NULL AND v_last < v_today - 1 THEN
+    IF v_last IS NULL OR v_last < v_today - 1 THEN
       IF v_streak <> 0 THEN
         UPDATE public.gamification_profiles
         SET streak_days = 0,
@@ -1466,6 +1500,297 @@ AS $function$
   LIMIT 1;
 $function$;
 
+CREATE OR REPLACE FUNCTION bilimyol_private.compute_placement_skill_scores(
+  p_course_id text,
+  p_submissions jsonb
+)
+RETURNS jsonb
+LANGUAGE plpgsql
+STABLE
+SET search_path TO ''
+AS $function$
+DECLARE
+  v_rec RECORD;
+  v_weakest_skill_id TEXT := NULL;
+  v_skill_map JSONB := '{}'::pg_catalog.jsonb;
+  v_overall_score INT := 0;
+  v_now_ms BIGINT := (EXTRACT(EPOCH FROM pg_catalog.now()) * 1000)::BIGINT;
+BEGIN
+  FOR v_rec IN
+    WITH dedup AS (
+      SELECT DISTINCT ON (item->>'question_id')
+        item->>'question_id' AS question_id,
+        (item->>'selected_index')::INT AS selected_index,
+        ord
+      FROM pg_catalog.jsonb_array_elements(COALESCE(p_submissions, '[]'::pg_catalog.jsonb)) WITH ORDINALITY AS s(item, ord)
+      ORDER BY item->>'question_id', ord DESC
+    ),
+    weighted AS (
+      SELECT
+        q.skill_id,
+        (d.selected_index = q.correct_index) AS is_correct,
+        CASE q.difficulty
+          WHEN 'easy' THEN 0.75
+          WHEN 'hard' THEN 1.25
+          ELSE 1.00
+        END AS item_weight
+      FROM dedup d
+      CROSS JOIN LATERAL (
+        SELECT q_in.skill_id, q_in.correct_index, q_in.difficulty
+        FROM public.questions q_in
+        WHERE q_in.id = d.question_id
+          AND q_in.course_id = p_course_id
+        LIMIT 1
+      ) q
+    ),
+    by_skill AS (
+      SELECT
+        w.skill_id,
+        pg_catalog.count(*)::INT AS attempt_count,
+        GREATEST(
+          0,
+          LEAST(
+            100,
+            CASE
+              WHEN pg_catalog.sum(CASE WHEN w.is_correct THEN w.item_weight ELSE LEAST(w.item_weight, 1.00) END) > 0
+                THEN pg_catalog.round(
+                  (
+                    pg_catalog.sum(CASE WHEN w.is_correct THEN w.item_weight ELSE 0 END)
+                    / pg_catalog.sum(CASE WHEN w.is_correct THEN w.item_weight ELSE LEAST(w.item_weight, 1.00) END)
+                  ) * 100.0
+                )::INT
+              ELSE 0
+            END
+          )
+        ) AS skill_score
+      FROM weighted w
+      GROUP BY w.skill_id
+    )
+    SELECT
+      bs.skill_id,
+      bs.attempt_count,
+      bs.skill_score,
+      pg_catalog.min(bs.skill_score) OVER () AS min_score,
+      pg_catalog.sum(bs.skill_score) OVER ()::INT AS sum_scores,
+      pg_catalog.count(*) OVER ()::INT AS skill_count,
+      pg_catalog.first_value(bs.skill_id) OVER (ORDER BY bs.skill_score ASC, bs.skill_id ASC) AS min_skill_id
+    FROM by_skill bs
+    ORDER BY bs.skill_id ASC
+  LOOP
+    IF v_rec.min_score < 80 THEN
+      v_weakest_skill_id := v_rec.min_skill_id;
+    ELSE
+      v_weakest_skill_id := NULL;
+    END IF;
+
+    IF v_rec.skill_count > 0 THEN
+      v_overall_score := pg_catalog.round(v_rec.sum_scores::NUMERIC / v_rec.skill_count::NUMERIC)::INT;
+    END IF;
+
+    v_skill_map := v_skill_map || pg_catalog.jsonb_build_object(
+      v_rec.skill_id,
+      pg_catalog.jsonb_build_object(
+        'skillId', v_rec.skill_id,
+        'courseId', p_course_id,
+        'score', v_rec.skill_score,
+        'lastUpdated', v_now_ms,
+        'masteryLevel', bilimyol_private.get_mastery_level(v_rec.skill_score, v_rec.attempt_count),
+        'isWeakestFocus', (v_weakest_skill_id IS NOT NULL AND v_rec.skill_id = v_weakest_skill_id),
+        'attemptCount', v_rec.attempt_count,
+        'confidence', bilimyol_private.compute_confidence_label(v_rec.attempt_count)
+      )
+    );
+  END LOOP;
+
+  RETURN pg_catalog.jsonb_build_object(
+    'overall_score', v_overall_score,
+    'weakest_skill_id', v_weakest_skill_id,
+    'skill_scores', v_skill_map
+  );
+END;
+$function$;
+
+REVOKE ALL ON FUNCTION bilimyol_private.compute_placement_skill_scores(text, jsonb)
+  FROM PUBLIC, anon, authenticated, service_role;
+
+CREATE OR REPLACE FUNCTION bilimyol_private.evaluate_english_placement_cefr(
+  p_user_id uuid,
+  p_submissions jsonb
+)
+RETURNS jsonb
+LANGUAGE plpgsql
+STABLE
+SET search_path TO ''
+AS $function$
+DECLARE
+  v_a1_total INT := 0;
+  v_a1_correct INT := 0;
+  v_a2_total INT := 0;
+  v_a2_correct INT := 0;
+  v_b1_total INT := 0;
+  v_b1_correct INT := 0;
+  v_total INT := 0;
+  v_correct INT := 0;
+  v_a1_acc NUMERIC := 0;
+  v_a2_acc NUMERIC := 0;
+  v_b1_acc NUMERIC := 0;
+  v_higher_total INT := 0;
+  v_higher_correct INT := 0;
+  v_higher_acc NUMERIC := 0;
+  v_overall_acc NUMERIC := 0;
+  v_assessed TEXT := 'Pre-A1';
+  v_floor TEXT := NULL;
+  v_effective TEXT := 'Pre-A1';
+  v_assessed_rank INT := 0;
+  v_floor_rank INT := -1;
+BEGIN
+  IF p_user_id IS NOT NULL THEN
+    IF EXISTS (
+      SELECT 1
+      FROM public.lesson_progress lp
+      LEFT JOIN public.roadmap_nodes rn
+        ON rn.target_lesson_id = lp.lesson_id AND rn.course_id = 'course_eng_01'
+      WHERE lp.user_id = p_user_id
+        AND lp.course_id = 'course_eng_01'
+        AND lp.status = 'completed'
+        AND (
+          rn.id IN ('node_eng_b1_exit', 'node_eng_a2_exit')
+          OR lp.lesson_id IN ('lesson_eng_b1_exit_assessment', 'lesson_eng_a2_exit_assessment')
+        )
+    ) THEN
+      v_floor := 'B1';
+    ELSIF EXISTS (
+      SELECT 1
+      FROM public.lesson_progress lp
+      LEFT JOIN public.roadmap_nodes rn
+        ON rn.target_lesson_id = lp.lesson_id AND rn.course_id = 'course_eng_01'
+      WHERE lp.user_id = p_user_id
+        AND lp.course_id = 'course_eng_01'
+        AND lp.status = 'completed'
+        AND (
+          rn.id = 'node_eng_a1_exit'
+          OR lp.lesson_id = 'lesson_eng_a1_exit_assessment'
+        )
+    ) THEN
+      v_floor := 'A2';
+    END IF;
+  END IF;
+
+  WITH dedup AS (
+    SELECT DISTINCT ON (item->>'question_id')
+      item->>'question_id' AS question_id,
+      (item->>'selected_index')::INT AS selected_index,
+      ord
+    FROM pg_catalog.jsonb_array_elements(COALESCE(p_submissions, '[]'::pg_catalog.jsonb)) WITH ORDINALITY AS s(item, ord)
+    ORDER BY item->>'question_id', ord DESC
+  ),
+  banded AS (
+    SELECT
+      CASE
+        WHEN q.cefr_level IN ('B1', 'B2', 'C1', 'C2') THEN 'B1'
+        WHEN q.cefr_level = 'A2' THEN 'A2'
+        WHEN q.cefr_level IN ('Pre-A1', 'A1') THEN 'A1'
+        WHEN q.difficulty = 'easy' THEN 'A1'
+        WHEN q.difficulty = 'hard' THEN 'B1'
+        ELSE 'A2'
+      END AS band,
+      (d.selected_index = q.correct_index) AS is_correct
+    FROM dedup d
+    CROSS JOIN LATERAL (
+      SELECT q_in.cefr_level, q_in.difficulty, q_in.correct_index
+      FROM public.questions q_in
+      WHERE q_in.id = d.question_id
+        AND q_in.course_id = 'course_eng_01'
+      LIMIT 1
+    ) q
+  )
+  SELECT
+    pg_catalog.count(*)::INT,
+    pg_catalog.count(*) FILTER (WHERE is_correct)::INT,
+    pg_catalog.count(*) FILTER (WHERE band = 'A1')::INT,
+    pg_catalog.count(*) FILTER (WHERE band = 'A1' AND is_correct)::INT,
+    pg_catalog.count(*) FILTER (WHERE band = 'A2')::INT,
+    pg_catalog.count(*) FILTER (WHERE band = 'A2' AND is_correct)::INT,
+    pg_catalog.count(*) FILTER (WHERE band = 'B1')::INT,
+    pg_catalog.count(*) FILTER (WHERE band = 'B1' AND is_correct)::INT
+  INTO
+    v_total, v_correct,
+    v_a1_total, v_a1_correct,
+    v_a2_total, v_a2_correct,
+    v_b1_total, v_b1_correct
+  FROM banded;
+
+  IF v_total = 0 THEN
+    v_assessed := 'Pre-A1';
+  ELSE
+    v_overall_acc := v_correct::NUMERIC / v_total::NUMERIC;
+    v_higher_total := v_a2_total + v_b1_total;
+    v_higher_correct := v_a2_correct + v_b1_correct;
+    v_higher_acc := CASE
+      WHEN v_higher_total > 0 THEN v_higher_correct::NUMERIC / v_higher_total::NUMERIC
+      ELSE v_overall_acc
+    END;
+    v_a2_acc := CASE
+      WHEN v_a2_total > 0 THEN v_a2_correct::NUMERIC / v_a2_total::NUMERIC
+      ELSE v_higher_acc
+    END;
+    v_a1_acc := CASE
+      WHEN v_a1_total > 0 THEN v_a1_correct::NUMERIC / v_a1_total::NUMERIC
+      WHEN v_a2_total > 0 THEN v_a2_acc
+      ELSE v_overall_acc
+    END;
+    v_b1_acc := CASE
+      WHEN v_b1_total > 0 THEN v_b1_correct::NUMERIC / v_b1_total::NUMERIC
+      ELSE 0
+    END;
+
+    IF v_overall_acc >= 0.875
+       AND v_a1_acc >= 0.75
+       AND v_higher_acc >= 0.75
+       AND v_b1_total >= 2
+       AND v_b1_acc >= 0.5 THEN
+      v_assessed := 'B1';
+    ELSIF (v_overall_acc >= 0.625 AND v_a1_acc >= 0.5 AND v_a2_acc >= 0.5)
+          OR (v_a2_total >= 3 AND v_a2_acc >= 0.75 AND v_a1_acc >= 0.5) THEN
+      v_assessed := 'A2';
+    ELSIF v_overall_acc >= 0.375 THEN
+      v_assessed := 'A1';
+    ELSE
+      v_assessed := 'Pre-A1';
+    END IF;
+  END IF;
+
+  v_assessed_rank := CASE v_assessed
+    WHEN 'Pre-A1' THEN 0
+    WHEN 'A1' THEN 1
+    WHEN 'A2' THEN 2
+    WHEN 'B1' THEN 3
+    ELSE 1
+  END;
+
+  v_floor_rank := CASE v_floor
+    WHEN 'A1' THEN 1
+    WHEN 'A2' THEN 2
+    WHEN 'B1' THEN 3
+    ELSE -1
+  END;
+
+  v_effective := CASE
+    WHEN v_floor IS NOT NULL AND v_floor_rank > v_assessed_rank THEN v_floor
+    ELSE v_assessed
+  END;
+
+  RETURN pg_catalog.jsonb_build_object(
+    'assessed_cefr', v_assessed,
+    'unlocked_cefr_floor', v_floor,
+    'effective_cefr', v_effective
+  );
+END;
+$function$;
+
+REVOKE ALL ON FUNCTION bilimyol_private.evaluate_english_placement_cefr(uuid, jsonb)
+  FROM PUBLIC, anon, authenticated, service_role;
+
 CREATE OR REPLACE FUNCTION public.advance_placement(
   p_course_id text,
   p_session_id uuid DEFAULT NULL::uuid,
@@ -1517,14 +1842,24 @@ BEGIN
     AND (v_session.completed_at AT TIME ZONE 'Asia/Tashkent')::date < v_today;
 
   IF v_session.completed_at IS NULL OR v_new_session THEN
-    PERFORM 1 FROM bilimyol_private.placement_question_bank WHERE course_id = p_course_id FOR SHARE;
-    SELECT COALESCE(pg_catalog.sum(LEAST(question_count, 2)), 0), pg_catalog.md5(pg_catalog.string_agg(revision, '|' ORDER BY skill_id))
+    WITH locked_bank AS MATERIALIZED (
+      SELECT q.*
+      FROM bilimyol_private.placement_question_bank q
+      WHERE q.course_id = p_course_id
+      FOR SHARE
+    )
+    SELECT
+      COALESCE(pg_catalog.sum(LEAST(bank.question_count, 2)), 0),
+      pg_catalog.md5(pg_catalog.string_agg(bank.revision, '|' ORDER BY bank.skill_id))
     INTO v_total, v_revision
     FROM (
-      SELECT q.skill_id, pg_catalog.count(*) AS question_count, pg_catalog.md5(pg_catalog.string_agg(pg_catalog.md5(pg_catalog.to_jsonb(q)::TEXT), '|' ORDER BY q.id)) AS revision
-      FROM bilimyol_private.placement_question_bank q
-      JOIN public.skills s ON s.id = q.skill_id AND s.course_id = p_course_id
-      WHERE q.course_id = p_course_id
+      SELECT
+        q.skill_id,
+        pg_catalog.count(*) AS question_count,
+        pg_catalog.md5(
+          pg_catalog.string_agg(pg_catalog.md5(pg_catalog.to_jsonb(q)::TEXT), '|' ORDER BY q.id)
+        ) AS revision
+      FROM locked_bank q
       GROUP BY q.skill_id
     ) bank;
     IF v_total NOT BETWEEN 1 AND 100 THEN
@@ -1626,6 +1961,123 @@ BEGIN
   );
 END;
 $function$;
+
+DROP FUNCTION IF EXISTS bilimyol_private.is_choice_question(text, text);
+
+CREATE OR REPLACE FUNCTION bilimyol_private.is_choice_question(
+  p_course_id text,
+  p_question_id text,
+  p_lesson_id text DEFAULT NULL::text
+)
+RETURNS boolean
+LANGUAGE plpgsql
+STABLE
+SET search_path TO ''
+AS $function$
+DECLARE
+  v_qtype TEXT;
+  v_clean_lesson TEXT := NULLIF(pg_catalog.btrim(COALESCE(p_lesson_id, '')), '');
+  v_target_lesson_id TEXT := NULL;
+  v_reinf_skill TEXT := NULL;
+BEGIN
+  SELECT COALESCE(NULLIF(q.question_type, ''), 'multiple_choice')
+  INTO v_qtype
+  FROM public.questions q
+  WHERE q.id = p_question_id
+    AND q.course_id = p_course_id
+    AND q.is_curated = true
+    AND q.id !~ '^(q_ai_|q_gen_|q_reinf_|q_fallback_|ai_q_)'
+  LIMIT 1;
+
+  IF v_qtype IS NULL AND v_clean_lesson IS NOT NULL THEN
+    IF pg_catalog.starts_with(v_clean_lesson, 'reinf_') THEN
+      SELECT rn.skill_id
+      INTO v_reinf_skill
+      FROM public.roadmap_nodes rn
+      WHERE rn.course_id = p_course_id
+        AND rn.is_active
+        AND (
+          v_clean_lesson = 'reinf_' || rn.id
+          OR (rn.is_reinforcement AND v_clean_lesson = rn.id)
+        )
+      ORDER BY rn.order_index ASC, rn.id ASC
+      LIMIT 1;
+
+      IF v_reinf_skill IS NOT NULL THEN
+        SELECT rt.target_lesson_id
+        INTO v_target_lesson_id
+        FROM bilimyol_private.resolve_reinforcement_target(p_course_id, v_reinf_skill, v_clean_lesson) rt
+        LIMIT 1;
+      ELSIF pg_catalog.starts_with(v_clean_lesson, 'reinf_lesson_') THEN
+        v_target_lesson_id := NULLIF(pg_catalog.btrim(pg_catalog.substr(v_clean_lesson, 14)), '');
+      END IF;
+    ELSIF v_clean_lesson NOT IN ('placement_test', 'general', 'lesson_general') THEN
+      v_target_lesson_id := v_clean_lesson;
+    END IF;
+
+    IF v_target_lesson_id IS NOT NULL THEN
+      SELECT COALESCE(
+        NULLIF(COALESCE(cand.elem->>'questionType', cand.elem->>'question_type', cand.elem->>'mode', ''), ''),
+        'multiple_choice'
+      )
+      INTO v_qtype
+      FROM public.lessons l
+      CROSS JOIN LATERAL (
+        SELECT COALESCE(step_elem->'interactiveQuestion', step_elem->'interactive_question') AS elem
+        FROM pg_catalog.jsonb_array_elements(
+          CASE WHEN pg_catalog.jsonb_typeof(l.steps) = 'array' THEN l.steps ELSE '[]'::pg_catalog.jsonb END
+        ) AS step_elem
+        UNION ALL
+        SELECT l.reinforcement_exercise AS elem
+        WHERE pg_catalog.jsonb_typeof(l.reinforcement_exercise) = 'object'
+        UNION ALL
+        SELECT l.alternate_exercise AS elem
+        WHERE pg_catalog.jsonb_typeof(l.alternate_exercise) = 'object'
+      ) cand
+      WHERE l.id = v_target_lesson_id
+        AND l.course_id = p_course_id
+        AND pg_catalog.jsonb_typeof(cand.elem) = 'object'
+        AND cand.elem->>'id' = p_question_id
+      LIMIT 1;
+    END IF;
+  END IF;
+
+  IF v_qtype IS NULL THEN
+    SELECT COALESCE(
+      NULLIF(COALESCE(cand.elem->>'questionType', cand.elem->>'question_type', cand.elem->>'mode', ''), ''),
+      'multiple_choice'
+    )
+    INTO v_qtype
+    FROM public.lessons l
+    CROSS JOIN LATERAL (
+      SELECT COALESCE(step_elem->'interactiveQuestion', step_elem->'interactive_question') AS elem
+      FROM pg_catalog.jsonb_array_elements(
+        CASE WHEN pg_catalog.jsonb_typeof(l.steps) = 'array' THEN l.steps ELSE '[]'::pg_catalog.jsonb END
+      ) AS step_elem
+      UNION ALL
+      SELECT l.reinforcement_exercise AS elem
+      WHERE pg_catalog.jsonb_typeof(l.reinforcement_exercise) = 'object'
+      UNION ALL
+      SELECT l.alternate_exercise AS elem
+      WHERE pg_catalog.jsonb_typeof(l.alternate_exercise) = 'object'
+    ) cand
+    WHERE l.course_id = p_course_id
+      AND (v_target_lesson_id IS NULL OR l.id <> v_target_lesson_id)
+      AND pg_catalog.jsonb_typeof(cand.elem) = 'object'
+      AND cand.elem->>'id' = p_question_id
+    LIMIT 1;
+  END IF;
+
+  RETURN COALESCE(v_qtype, 'multiple_choice') IN (
+    'multiple_choice',
+    'error_correction',
+    'conversation_completion'
+  );
+END;
+$function$;
+
+REVOKE ALL ON FUNCTION bilimyol_private.is_choice_question(text, text, text)
+  FROM PUBLIC, anon, authenticated, service_role;
 
 CREATE OR REPLACE FUNCTION bilimyol_private.recalculate_course_skill_scores_for_user(
   p_user_id uuid,
@@ -1777,55 +2229,45 @@ BEGIN
     END IF;
 
     IF p_course_id = 'course_eng_01' THEN
-      WITH post_attempts AS MATERIALIZED (
+      WITH grouped_q AS (
         SELECT
-          aa.id,
           aa.question_id,
-          aa.lesson_id,
-          aa.is_correct,
-          aa.created_at,
-          (
-            aa.lesson_id IN ('lesson_math_starter', 'lesson_eng_starter', 'lesson_it_starter', 'lesson_logic_starter')
-            OR (v_starter_lesson_id IS NOT NULL AND aa.lesson_id = v_starter_lesson_id)
-          ) AS is_starter
+          pg_catalog.count(*)::INT AS q_attempts,
+          (pg_catalog.array_agg(aa.is_correct ORDER BY aa.created_at DESC, aa.id DESC))[1] AS latest_is_correct,
+          (pg_catalog.array_agg(aa.is_correct ORDER BY aa.created_at DESC, aa.id DESC))[pg_catalog.count(*)] AS first_is_correct,
+          (pg_catalog.array_agg(aa.lesson_id ORDER BY aa.created_at DESC, aa.id DESC))[1] AS latest_lesson_id
         FROM public.answer_attempts aa
         WHERE aa.user_id = p_user_id
           AND aa.course_id = p_course_id
           AND aa.skill_id = v_skill.skill_id
           AND aa.lesson_id <> 'placement_test'
           AND (v_latest_plc_at IS NULL OR aa.created_at > v_latest_plc_at)
-      ),
-      latest_per_q AS (
-        SELECT DISTINCT ON (pa.question_id)
-          pa.question_id,
-          pa.is_correct AS latest_is_correct,
-          pa.is_starter
-        FROM post_attempts pa
-        ORDER BY pa.question_id, pa.created_at DESC, pa.id DESC
-      ),
-      first_per_q AS (
-        SELECT DISTINCT ON (pa.question_id)
-          pa.question_id,
-          pa.is_correct AS first_is_correct
-        FROM post_attempts pa
-        ORDER BY pa.question_id, pa.created_at ASC, pa.id ASC
+        GROUP BY aa.question_id
       ),
       per_question AS (
         SELECT
-          lq.question_id,
-          lq.latest_is_correct,
-          lq.is_starter,
-          fq.first_is_correct,
+          gq.question_id,
+          gq.q_attempts,
+          gq.latest_is_correct,
+          gq.first_is_correct,
+          (
+            gq.latest_lesson_id IN ('lesson_math_starter', 'lesson_eng_starter', 'lesson_it_starter', 'lesson_logic_starter')
+            OR (v_starter_lesson_id IS NOT NULL AND gq.latest_lesson_id = v_starter_lesson_id)
+          ) AS is_starter,
           CASE
-            WHEN lq.latest_is_correct AND NOT fq.first_is_correct AND NOT lq.is_starter
-            THEN bilimyol_private.is_choice_question(p_course_id, lq.question_id)
+            WHEN gq.latest_is_correct
+              AND NOT gq.first_is_correct
+              AND NOT (
+                gq.latest_lesson_id IN ('lesson_math_starter', 'lesson_eng_starter', 'lesson_it_starter', 'lesson_logic_starter')
+                OR (v_starter_lesson_id IS NOT NULL AND gq.latest_lesson_id = v_starter_lesson_id)
+              )
+            THEN bilimyol_private.is_choice_question(p_course_id, gq.question_id, gq.latest_lesson_id)
             ELSE false
           END AS is_choice
-        FROM latest_per_q lq
-        JOIN first_per_q fq ON fq.question_id = lq.question_id
+        FROM grouped_q gq
       )
       SELECT
-        (SELECT pg_catalog.count(*)::INT FROM post_attempts),
+        COALESCE(pg_catalog.sum(pq.q_attempts), 0)::INT,
         pg_catalog.count(*)::INT,
         pg_catalog.count(*) FILTER (WHERE pq.latest_is_correct)::INT,
         COALESCE(pg_catalog.bool_or(NOT pq.is_starter), false),
@@ -1859,12 +2301,12 @@ BEGIN
       END IF;
 
       IF v_post_count = 0 THEN
-        WITH prior_curriculum AS MATERIALIZED (
+        WITH prior_grouped AS (
           SELECT
-            aa.id,
             aa.question_id,
-            aa.is_correct,
-            aa.created_at
+            (pg_catalog.array_agg(aa.is_correct ORDER BY aa.created_at DESC, aa.id DESC))[1] AS latest_is_correct,
+            (pg_catalog.array_agg(aa.is_correct ORDER BY aa.created_at DESC, aa.id DESC))[pg_catalog.count(*)] AS first_is_correct,
+            (pg_catalog.array_agg(aa.lesson_id ORDER BY aa.created_at DESC, aa.id DESC))[1] AS latest_lesson_id
           FROM public.answer_attempts aa
           WHERE aa.user_id = p_user_id
             AND aa.course_id = p_course_id
@@ -1874,33 +2316,19 @@ BEGIN
               aa.lesson_id IN ('lesson_math_starter', 'lesson_eng_starter', 'lesson_it_starter', 'lesson_logic_starter')
               OR (v_starter_lesson_id IS NOT NULL AND aa.lesson_id = v_starter_lesson_id)
             )
-        ),
-        prior_latest AS (
-          SELECT DISTINCT ON (pc.question_id)
-            pc.question_id,
-            pc.is_correct AS latest_is_correct
-          FROM prior_curriculum pc
-          ORDER BY pc.question_id, pc.created_at DESC, pc.id DESC
-        ),
-        prior_first AS (
-          SELECT DISTINCT ON (pc.question_id)
-            pc.question_id,
-            pc.is_correct AS first_is_correct
-          FROM prior_curriculum pc
-          ORDER BY pc.question_id, pc.created_at ASC, pc.id ASC
+          GROUP BY aa.question_id
         ),
         prior_per_q AS (
           SELECT
-            pl.question_id,
-            pl.latest_is_correct,
-            pf.first_is_correct,
+            pg.question_id,
+            pg.latest_is_correct,
+            pg.first_is_correct,
             CASE
-              WHEN pl.latest_is_correct AND NOT pf.first_is_correct
-              THEN bilimyol_private.is_choice_question(p_course_id, pl.question_id)
+              WHEN pg.latest_is_correct AND NOT pg.first_is_correct
+              THEN bilimyol_private.is_choice_question(p_course_id, pg.question_id, pg.latest_lesson_id)
               ELSE false
             END AS is_choice
-          FROM prior_latest pl
-          JOIN prior_first pf ON pf.question_id = pl.question_id
+          FROM prior_grouped pg
         )
         SELECT
           pg_catalog.count(*)::INT,
@@ -1933,43 +2361,49 @@ BEGIN
         );
       END IF;
     ELSE
-      WITH post_attempts AS (
+      WITH grouped_non_eng AS (
         SELECT
-          aa.id,
           aa.question_id,
-          aa.lesson_id,
-          aa.is_correct,
-          aa.created_at,
-          (
-            aa.lesson_id IN ('lesson_math_starter', 'lesson_eng_starter', 'lesson_it_starter', 'lesson_logic_starter')
-            OR (v_starter_lesson_id IS NOT NULL AND aa.lesson_id = v_starter_lesson_id)
-          ) AS is_starter
+          pg_catalog.count(*)::INT AS q_attempts,
+          (pg_catalog.array_agg(aa.is_correct ORDER BY aa.created_at DESC, aa.id DESC))[1] AS latest_is_correct,
+          pg_catalog.bool_or(
+            NOT (
+              aa.lesson_id IN ('lesson_math_starter', 'lesson_eng_starter', 'lesson_it_starter', 'lesson_logic_starter')
+              OR (v_starter_lesson_id IS NOT NULL AND aa.lesson_id = v_starter_lesson_id)
+            )
+          ) AS has_non_starter,
+          COALESCE(pg_catalog.sum(
+            CASE
+              WHEN aa.lesson_id IN ('lesson_math_starter', 'lesson_eng_starter', 'lesson_it_starter', 'lesson_logic_starter')
+                OR (v_starter_lesson_id IS NOT NULL AND aa.lesson_id = v_starter_lesson_id)
+              THEN 0.5
+              ELSE 1.0
+            END
+          ), 0) AS q_weighted_total,
+          COALESCE(pg_catalog.sum(
+            CASE
+              WHEN NOT aa.is_correct THEN 0
+              WHEN aa.lesson_id IN ('lesson_math_starter', 'lesson_eng_starter', 'lesson_it_starter', 'lesson_logic_starter')
+                OR (v_starter_lesson_id IS NOT NULL AND aa.lesson_id = v_starter_lesson_id)
+              THEN 0.5
+              ELSE 1.0
+            END
+          ), 0) AS q_weighted_correct
         FROM public.answer_attempts aa
         WHERE aa.user_id = p_user_id
           AND aa.course_id = p_course_id
           AND aa.skill_id = v_skill.skill_id
           AND aa.lesson_id <> 'placement_test'
           AND (v_latest_plc_at IS NULL OR aa.created_at > v_latest_plc_at)
-      ),
-      per_question AS (
-        SELECT DISTINCT ON (pa.question_id)
-          pa.question_id,
-          pa.is_correct AS latest_is_correct
-        FROM post_attempts pa
-        ORDER BY pa.question_id, pa.created_at DESC, pa.id DESC
+        GROUP BY aa.question_id
       )
       SELECT
+        COALESCE(pg_catalog.sum(gne.q_attempts), 0)::INT,
         pg_catalog.count(*)::INT,
-        COALESCE((SELECT pg_catalog.count(*)::INT FROM per_question), 0),
-        COALESCE((SELECT pg_catalog.count(*) FILTER (WHERE latest_is_correct)::INT FROM per_question), 0),
-        COALESCE(pg_catalog.bool_or(NOT pa.is_starter), false),
-        COALESCE(pg_catalog.sum(CASE WHEN pa.is_starter THEN 0.5 ELSE 1.0 END), 0),
-        COALESCE(pg_catalog.sum(
-          CASE
-            WHEN pa.is_correct THEN (CASE WHEN pa.is_starter THEN 0.5 ELSE 1.0 END)
-            ELSE 0
-          END
-        ), 0)
+        pg_catalog.count(*) FILTER (WHERE gne.latest_is_correct)::INT,
+        COALESCE(pg_catalog.bool_or(gne.has_non_starter), false),
+        COALESCE(pg_catalog.sum(gne.q_weighted_total), 0),
+        COALESCE(pg_catalog.sum(gne.q_weighted_correct), 0)
       INTO
         v_post_count,
         v_unique_total,
@@ -1977,7 +2411,7 @@ BEGIN
         v_has_non_starter,
         v_weighted_total,
         v_weighted_correct
-      FROM post_attempts pa;
+      FROM grouped_non_eng gne;
 
       IF v_post_count = 0 THEN
         v_score := COALESCE(v_prior_score, 0);
@@ -2077,6 +2511,662 @@ BEGIN
   RETURN v_result;
 END;
 $function$;
+
+CREATE OR REPLACE FUNCTION bilimyol_private.submit_answer_attempt(
+  p_user_id uuid,
+  p_course_id text,
+  p_skill_id text,
+  p_lesson_id text,
+  p_question_id text,
+  p_selected_index integer,
+  p_selected_text text,
+  p_idempotency_key text DEFAULT NULL::text
+)
+RETURNS jsonb
+LANGUAGE plpgsql
+SECURITY DEFINER
+SET search_path TO ''
+SET lock_timeout TO '3s'
+SET statement_timeout TO '8s'
+AS $function$
+DECLARE
+  v_caller_uid UUID;
+  v_lang TEXT := 'uz';
+  v_existing_id UUID;
+  v_existing_is_correct BOOLEAN;
+  v_question_course TEXT;
+  v_question_skill TEXT;
+  v_q_body JSONB;
+  v_explanation TEXT;
+  v_fb_key TEXT;
+  v_fb_entry JSONB;
+  v_fb_text TEXT;
+  v_is_correct BOOLEAN := false;
+  v_recalc JSONB;
+  v_unique_total INT := 0;
+  v_unique_correct INT := 0;
+  v_effective_count INT := 1;
+  v_new_skill_score INT := 0;
+  v_overall_score INT := 0;
+  v_xp_delta INT := 0;
+  v_pending_answer_xp INT := 0;
+  v_total_xp INT := 0;
+  v_streak_days INT := 0;
+  v_last_activity_date DATE := NULL;
+  v_award JSONB;
+  v_activity_res JSONB;
+  v_eff_idempotency TEXT;
+  v_clean_text TEXT;
+  v_today DATE;
+  v_daily_total INT := 0;
+  v_daily_correct INT := 0;
+  v_daily_accuracy INT := 0;
+  v_reinf_target RECORD;
+  v_replay_lesson_id TEXT := NULL;
+  v_wrong_count INT := 0;
+  v_hide_mistake_spoiler BOOLEAN := false;
+  v_math_answered INT := 0;
+  v_math_correct INT := 0;
+  v_math_checkpoints INT := 0;
+  v_math_pol RECORD;
+  v_q_row RECORD;
+BEGIN
+  v_caller_uid := auth.uid();
+  IF v_caller_uid IS NULL THEN
+    RAISE EXCEPTION 'Xavfsizlik qoidasi: javob topshirish uchun autentifikatsiya talab qilinadi.'
+      USING ERRCODE = '42501';
+  END IF;
+  IF p_user_id IS DISTINCT FROM v_caller_uid THEN
+    RAISE EXCEPTION 'Xavfsizlik qoidasi: boshqa foydalanuvchi nomidan javob topshirish taqiqlanadi.'
+      USING ERRCODE = '42501';
+  END IF;
+
+  SELECT CASE
+    WHEN EXISTS (
+      SELECT 1 FROM public.user_preferences up
+      WHERE up.user_id = p_user_id AND pg_catalog.lower(COALESCE(up.language, 'uz')) = 'ru'
+    ) THEN 'ru'
+    ELSE 'uz'
+  END INTO v_lang;
+
+  v_today := (pg_catalog.now() AT TIME ZONE 'Asia/Tashkent')::date;
+  IF NULLIF(pg_catalog.btrim(p_course_id), '') IS NULL
+     OR NULLIF(pg_catalog.btrim(p_skill_id), '') IS NULL
+     OR NULLIF(pg_catalog.btrim(p_lesson_id), '') IS NULL
+     OR NULLIF(pg_catalog.btrim(p_question_id), '') IS NULL
+     OR p_selected_index IS NULL
+     OR p_selected_index < 0
+     OR p_selected_index > 100 THEN
+    RAISE EXCEPTION 'Javob konteksti yoki indeksi noto‘g‘ri.' USING ERRCODE = '22023';
+  END IF;
+
+  IF p_question_id ~ '^(q_ai_|q_gen_|q_reinf_|q_fallback_|ai_q_)' THEN
+    RAISE EXCEPTION 'AI amaliy mashq savollari rasmiy reytingga kiritilmaydi.' USING ERRCODE = '22023';
+  END IF;
+
+  IF pg_catalog.char_length(p_course_id) > 64
+     OR pg_catalog.char_length(p_skill_id) > 64
+     OR pg_catalog.char_length(p_lesson_id) > 160
+     OR pg_catalog.char_length(p_question_id) > 160 THEN
+    RAISE EXCEPTION 'Javob identifikatorlari ruxsat etilgan hajmdan oshib ketdi.' USING ERRCODE = '23514';
+  END IF;
+
+  v_clean_text := COALESCE(p_selected_text, '');
+  IF pg_catalog.char_length(v_clean_text) > 4000 THEN
+    RAISE EXCEPTION 'Javob matni 4000 belgidan oshmasligi shart.' USING ERRCODE = '23514';
+  END IF;
+
+  IF p_idempotency_key IS NOT NULL THEN
+    IF pg_catalog.btrim(p_idempotency_key) = '' THEN
+      RAISE EXCEPTION 'Idempotency kaliti bo‘sh satr bo‘lishi mumkin emas.' USING ERRCODE = '22023';
+    END IF;
+    IF pg_catalog.char_length(p_idempotency_key) > 128 THEN
+      RAISE EXCEPTION 'Idempotency kaliti uzunligi 128 belgidan oshmasligi shart.' USING ERRCODE = '23514';
+    END IF;
+    v_eff_idempotency := p_idempotency_key;
+  ELSE
+    v_eff_idempotency := NULL;
+  END IF;
+
+  IF NOT EXISTS (
+    SELECT 1 FROM public.skills s
+    WHERE s.id = p_skill_id AND s.course_id = p_course_id
+  ) THEN
+    RAISE EXCEPTION 'Ko‘nikma kurs bilan mos emas.' USING ERRCODE = '22023';
+  END IF;
+
+  PERFORM pg_catalog.pg_advisory_xact_lock(
+    pg_catalog.hashtextextended('learning:' || p_user_id::TEXT, 0)
+  );
+
+  IF v_eff_idempotency IS NOT NULL THEN
+    PERFORM pg_catalog.pg_advisory_xact_lock(
+      pg_catalog.hashtextextended(p_user_id::TEXT || ':' || v_eff_idempotency, 0)
+    );
+
+    SELECT aa.id, aa.is_correct
+    INTO v_existing_id, v_existing_is_correct
+    FROM public.answer_attempts aa
+    WHERE aa.user_id = p_user_id AND aa.idempotency_key = v_eff_idempotency
+    LIMIT 1;
+
+    IF v_existing_id IS NOT NULL THEN
+      IF EXISTS (
+        SELECT 1 FROM public.answer_attempts aa
+        WHERE aa.id = v_existing_id
+          AND (
+            aa.course_id IS DISTINCT FROM p_course_id
+            OR aa.skill_id IS DISTINCT FROM p_skill_id
+            OR aa.lesson_id IS DISTINCT FROM p_lesson_id
+            OR aa.question_id IS DISTINCT FROM p_question_id
+            OR aa.selected_index IS DISTINCT FROM p_selected_index
+            OR aa.selected_answer IS DISTINCT FROM v_clean_text
+          )
+      ) THEN
+        RAISE EXCEPTION 'Idempotency kaliti boshqa javob uchun ishlatilgan.' USING ERRCODE = '22023';
+      END IF;
+
+      SELECT COALESCE(lss.score, 50), GREATEST(1, COALESCE(lss.attempt_count, 1))
+      INTO v_new_skill_score, v_effective_count
+      FROM public.learner_skill_scores lss
+      WHERE lss.user_id = p_user_id AND lss.course_id = p_course_id AND lss.skill_id = p_skill_id;
+
+      SELECT COALESCE(pg_catalog.round(pg_catalog.avg(lss.score))::INT, 50)
+      INTO v_overall_score
+      FROM public.learner_skill_scores lss
+      WHERE lss.user_id = p_user_id AND lss.course_id = p_course_id;
+
+      SELECT
+        COALESCE(gp.xp, 0),
+        CASE
+          WHEN gp.last_activity_date IS NULL OR gp.last_activity_date < v_today - 1 THEN 0
+          ELSE COALESCE(gp.streak_days, 0)
+        END,
+        gp.last_activity_date
+      INTO v_total_xp, v_streak_days, v_last_activity_date
+      FROM public.gamification_profiles gp
+      WHERE gp.user_id = p_user_id;
+
+      IF v_existing_is_correct = true THEN
+        SELECT COALESCE(
+          CASE WHEN v_lang = 'ru' THEN NULLIF(pg_catalog.btrim(COALESCE(q.explanation_ru, '')), '') END,
+          q.explanation
+        )
+        INTO v_explanation
+        FROM public.questions q
+        WHERE q.id = p_question_id
+          AND NOT q.is_placement
+          AND q.is_curated = true
+          AND q.id !~ '^(q_ai_|q_gen_|q_reinf_|q_fallback_|ai_q_)'
+        LIMIT 1;
+
+        IF NULLIF(pg_catalog.btrim(COALESCE(v_explanation, '')), '') IS NULL THEN
+          IF pg_catalog.starts_with(p_lesson_id, 'reinf_') THEN
+            SELECT rt.target_lesson_id
+            INTO v_replay_lesson_id
+            FROM bilimyol_private.resolve_reinforcement_target(p_course_id, p_skill_id, p_lesson_id) rt
+            LIMIT 1;
+          ELSE
+            v_replay_lesson_id := p_lesson_id;
+          END IF;
+
+          IF v_replay_lesson_id IS NOT NULL THEN
+            SELECT COALESCE(
+              CASE WHEN v_lang = 'ru' THEN NULLIF(pg_catalog.btrim(COALESCE(items.elem->>'explanationRu', items.elem->>'explanation_ru', '')), '') END,
+              items.elem->>'explanation'
+            )
+            INTO v_explanation
+            FROM public.lessons l
+            CROSS JOIN LATERAL (
+              SELECT COALESCE(step_elem->'interactiveQuestion', step_elem->'interactive_question') AS elem
+              FROM pg_catalog.jsonb_array_elements(
+                CASE WHEN pg_catalog.jsonb_typeof(l.steps) = 'array' THEN l.steps ELSE '[]'::pg_catalog.jsonb END
+              ) AS step_elem
+              UNION ALL
+              SELECT l.reinforcement_exercise AS elem
+              WHERE pg_catalog.jsonb_typeof(l.reinforcement_exercise) = 'object'
+              UNION ALL
+              SELECT l.alternate_exercise AS elem
+              WHERE pg_catalog.jsonb_typeof(l.alternate_exercise) = 'object'
+            ) items
+            WHERE l.id = v_replay_lesson_id
+              AND l.course_id = p_course_id
+              AND l.is_published
+              AND NOT l.is_archived
+              AND pg_catalog.jsonb_typeof(items.elem) = 'object'
+              AND items.elem->>'id' = p_question_id
+              AND NULLIF(pg_catalog.btrim(COALESCE(
+                CASE WHEN v_lang = 'ru' THEN NULLIF(pg_catalog.btrim(COALESCE(items.elem->>'explanationRu', items.elem->>'explanation_ru', '')), '') END,
+                items.elem->>'explanation',
+                ''
+              )), '') IS NOT NULL
+            LIMIT 1;
+          END IF;
+
+          IF NULLIF(pg_catalog.btrim(COALESCE(v_explanation, '')), '') IS NULL THEN
+            SELECT COALESCE(
+              CASE WHEN v_lang = 'ru' THEN NULLIF(pg_catalog.btrim(COALESCE(items.elem->>'explanationRu', items.elem->>'explanation_ru', '')), '') END,
+              items.elem->>'explanation'
+            )
+            INTO v_explanation
+            FROM public.lessons l
+            CROSS JOIN LATERAL (
+              SELECT COALESCE(step_elem->'interactiveQuestion', step_elem->'interactive_question') AS elem
+              FROM pg_catalog.jsonb_array_elements(
+                CASE WHEN pg_catalog.jsonb_typeof(l.steps) = 'array' THEN l.steps ELSE '[]'::pg_catalog.jsonb END
+              ) AS step_elem
+              UNION ALL
+              SELECT l.reinforcement_exercise AS elem
+              WHERE pg_catalog.jsonb_typeof(l.reinforcement_exercise) = 'object'
+              UNION ALL
+              SELECT l.alternate_exercise AS elem
+              WHERE pg_catalog.jsonb_typeof(l.alternate_exercise) = 'object'
+            ) items
+            WHERE l.course_id = p_course_id
+              AND (v_replay_lesson_id IS NULL OR l.id <> v_replay_lesson_id)
+              AND l.is_published
+              AND NOT l.is_archived
+              AND pg_catalog.jsonb_typeof(items.elem) = 'object'
+              AND items.elem->>'id' = p_question_id
+              AND NULLIF(pg_catalog.btrim(COALESCE(
+                CASE WHEN v_lang = 'ru' THEN NULLIF(pg_catalog.btrim(COALESCE(items.elem->>'explanationRu', items.elem->>'explanation_ru', '')), '') END,
+                items.elem->>'explanation',
+                ''
+              )), '') IS NOT NULL
+            LIMIT 1;
+          END IF;
+        END IF;
+      ELSE
+        v_explanation := CASE
+          WHEN v_lang = 'ru' THEN 'Ответ уже был зафиксирован.'
+          ELSE 'Javob avval qayd etilgan.'
+        END;
+      END IF;
+
+      RETURN pg_catalog.jsonb_build_object(
+        'is_correct', v_existing_is_correct,
+        'explanation', COALESCE(
+          NULLIF(pg_catalog.btrim(COALESCE(v_explanation, '')), ''),
+          CASE WHEN v_lang = 'ru' THEN 'Ответ уже был зафиксирован.' ELSE 'Javob avval qayd etilgan.' END
+        ),
+        'new_skill_score', COALESCE(v_new_skill_score, 50),
+        'overall_score', COALESCE(v_overall_score, 50),
+        'xp_awarded', 0,
+        'total_xp', COALESCE(v_total_xp, 0),
+        'effective_attempt_count', GREATEST(1, COALESCE(v_effective_count, 1)),
+        'streak_days', COALESCE(v_streak_days, 0),
+        'last_activity_date', v_last_activity_date,
+        'already_processed', true
+      );
+    END IF;
+  END IF;
+
+  IF pg_catalog.starts_with(p_lesson_id, 'reinf_') THEN
+    SELECT rt.canonical_reinf_id, rt.target_lesson_id, rt.required_score
+    INTO v_reinf_target
+    FROM bilimyol_private.resolve_reinforcement_target(p_course_id, p_skill_id, p_lesson_id) rt
+    LIMIT 1;
+
+    IF v_reinf_target.target_lesson_id IS NULL THEN
+      RAISE EXCEPTION 'Mustahkamlash tuguni kurs va ko‘nikmaga mos emas.' USING ERRCODE = '22023';
+    END IF;
+
+    SELECT l.course_id,
+           COALESCE(NULLIF(COALESCE(cand.elem->>'skillId', cand.elem->>'skill_id'), ''), l.skill_id) AS resolved_skill,
+           cand.elem AS resolved_body,
+           COALESCE(
+             CASE WHEN v_lang = 'ru' THEN NULLIF(pg_catalog.btrim(COALESCE(cand.elem->>'explanationRu', cand.elem->>'explanation_ru', '')), '') END,
+             cand.elem->>'explanation'
+           ) AS resolved_exp
+    INTO v_question_course, v_question_skill, v_q_body, v_explanation
+    FROM public.lessons l
+    CROSS JOIN LATERAL (
+      SELECT l.reinforcement_exercise AS elem
+      WHERE pg_catalog.jsonb_typeof(l.reinforcement_exercise) = 'object'
+      UNION ALL
+      SELECT l.alternate_exercise AS elem
+      WHERE pg_catalog.jsonb_typeof(l.alternate_exercise) = 'object'
+    ) cand
+    WHERE l.id = v_reinf_target.target_lesson_id
+      AND l.course_id = p_course_id
+      AND l.is_published
+      AND NOT l.is_archived
+      AND cand.elem->>'id' = p_question_id
+    LIMIT 1;
+
+    IF v_question_course IS NULL THEN
+      RAISE EXCEPTION 'Savol ushbu mustahkamlash mashqiga tegishli emas.' USING ERRCODE = '22023';
+    END IF;
+  ELSE
+    SELECT l.course_id,
+           COALESCE(NULLIF(COALESCE(cand.elem->>'skillId', cand.elem->>'skill_id'), ''), l.skill_id) AS resolved_skill,
+           cand.elem AS resolved_body,
+           COALESCE(
+             CASE WHEN v_lang = 'ru' THEN NULLIF(pg_catalog.btrim(COALESCE(cand.elem->>'explanationRu', cand.elem->>'explanation_ru', '')), '') END,
+             cand.elem->>'explanation'
+           ) AS resolved_exp
+    INTO v_question_course, v_question_skill, v_q_body, v_explanation
+    FROM public.lessons l
+    CROSS JOIN LATERAL (
+      SELECT COALESCE(step_elem->'interactiveQuestion', step_elem->'interactive_question') AS elem
+      FROM pg_catalog.jsonb_array_elements(
+        CASE WHEN pg_catalog.jsonb_typeof(l.steps) = 'array' THEN l.steps ELSE '[]'::pg_catalog.jsonb END
+      ) AS step_elem
+      UNION ALL
+      SELECT l.alternate_exercise AS elem
+      WHERE pg_catalog.jsonb_typeof(l.alternate_exercise) = 'object'
+      UNION ALL
+      SELECT l.reinforcement_exercise AS elem
+      WHERE pg_catalog.jsonb_typeof(l.reinforcement_exercise) = 'object'
+        AND NOT EXISTS (
+          SELECT 1
+          FROM pg_catalog.jsonb_array_elements(
+            CASE WHEN pg_catalog.jsonb_typeof(l.steps) = 'array' THEN l.steps ELSE '[]'::pg_catalog.jsonb END
+          ) AS s_chk
+          WHERE NULLIF(COALESCE(s_chk->'interactiveQuestion', s_chk->'interactive_question')->>'id', '') IS NOT NULL
+        )
+    ) cand
+    WHERE l.id = p_lesson_id
+      AND l.is_published
+      AND NOT l.is_archived
+      AND pg_catalog.jsonb_typeof(cand.elem) = 'object'
+      AND cand.elem->>'id' = p_question_id
+    LIMIT 1;
+  END IF;
+
+  IF v_question_course IS NULL THEN
+    RAISE EXCEPTION 'Savol dars tarkibida yoki chop etilgan bazada topilmadi.' USING ERRCODE = '22023';
+  END IF;
+  IF v_question_course <> p_course_id OR v_question_skill <> p_skill_id THEN
+    RAISE EXCEPTION 'Savol kurs yoki ko‘nikma kontekstiga mos emas.' USING ERRCODE = '22023';
+  END IF;
+
+  IF COALESCE(v_q_body->>'correct_index', v_q_body->>'correctIndex') IS NULL
+     AND COALESCE(NULLIF(COALESCE(v_q_body->>'questionType', v_q_body->>'question_type', v_q_body->>'mode', ''), ''), 'multiple_choice')
+         IN ('multiple_choice', 'error_correction', 'conversation_completion') THEN
+    SELECT q.correct_index,
+           COALESCE(
+             CASE WHEN v_lang = 'ru' THEN NULLIF(pg_catalog.btrim(COALESCE(q.explanation_ru, '')), '') END,
+             q.explanation
+           ) AS explanation,
+           q.options,
+           q.options_ru,
+           q.wrong_feedback,
+           q.wrong_feedback_ru,
+           q.mistake_feedback_by_option
+    INTO v_q_row
+    FROM public.questions q
+    WHERE q.id = p_question_id
+      AND NOT q.is_placement
+      AND q.is_curated = true
+      AND q.id !~ '^(q_ai_|q_gen_|q_reinf_|q_fallback_|ai_q_)'
+      AND q.course_id = v_question_course
+      AND q.skill_id = v_question_skill;
+
+    IF FOUND THEN
+      v_q_body := COALESCE(v_q_body, '{}'::pg_catalog.jsonb)
+        || pg_catalog.jsonb_build_object(
+             'correct_index', v_q_row.correct_index,
+             'options', COALESCE(v_q_body->'options', v_q_row.options),
+             'optionsRu', COALESCE(v_q_body->'optionsRu', v_q_row.options_ru),
+             'wrongFeedback', COALESCE(v_q_body->>'wrongFeedback', v_q_row.wrong_feedback),
+             'wrongFeedbackRu', COALESCE(v_q_body->>'wrongFeedbackRu', v_q_row.wrong_feedback_ru),
+             'mistakeFeedbackByOption', COALESCE(v_q_body->'mistakeFeedbackByOption', v_q_row.mistake_feedback_by_option)
+           );
+      v_explanation := COALESCE(NULLIF(v_explanation, ''), v_q_row.explanation);
+    END IF;
+  END IF;
+
+  v_is_correct := bilimyol_private.grade_question_attempt(v_q_body, p_selected_index, v_clean_text);
+  IF NOT v_is_correct THEN
+    v_fb_key := COALESCE(
+      NULLIF(pg_catalog.btrim(COALESCE(v_q_body->'options'->>p_selected_index, '')), ''),
+      NULLIF(pg_catalog.btrim(v_clean_text), '')
+    );
+    IF v_fb_key IS NOT NULL THEN
+      v_fb_entry := COALESCE(
+        COALESCE(v_q_body->'mistakeFeedbackByOption', v_q_body->'mistake_feedback_by_option')->v_fb_key,
+        CASE
+          WHEN NULLIF(pg_catalog.btrim(v_clean_text), '') IS NOT NULL
+          THEN COALESCE(v_q_body->'mistakeFeedbackByOption', v_q_body->'mistake_feedback_by_option')->pg_catalog.btrim(v_clean_text)
+        END
+      );
+      IF pg_catalog.jsonb_typeof(v_fb_entry) = 'object' THEN
+        v_fb_text := COALESCE(
+          NULLIF(pg_catalog.btrim(COALESCE(v_fb_entry->>v_lang, '')), ''),
+          NULLIF(pg_catalog.btrim(COALESCE(v_fb_entry->>'uz', '')), '')
+        );
+      ELSIF pg_catalog.jsonb_typeof(v_fb_entry) = 'string' THEN
+        v_fb_text := NULLIF(pg_catalog.btrim(v_fb_entry #>> '{}'), '');
+      END IF;
+    END IF;
+
+    v_explanation := COALESCE(
+      v_fb_text,
+      CASE
+        WHEN v_lang = 'ru' THEN NULLIF(pg_catalog.btrim(COALESCE(v_q_body->>'wrongFeedbackRu', v_q_body->>'wrong_feedback_ru', '')), '')
+      END,
+      NULLIF(pg_catalog.btrim(COALESCE(v_q_body->>'wrongFeedback', v_q_body->>'wrong_feedback', '')), ''),
+      NULLIF(pg_catalog.btrim(COALESCE(v_explanation, '')), '')
+    );
+  END IF;
+
+  INSERT INTO public.answer_attempts (
+    user_id, course_id, skill_id, lesson_id, question_id,
+    selected_index, selected_answer, is_correct, idempotency_key, created_at
+  )
+  VALUES (
+    p_user_id, p_course_id, p_skill_id, p_lesson_id, p_question_id,
+    p_selected_index, v_clean_text, v_is_correct, v_eff_idempotency,
+    GREATEST(
+      pg_catalog.clock_timestamp(),
+      COALESCE(
+        (SELECT pg_catalog.max(aa_prev.created_at) + interval '1 microsecond'
+         FROM public.answer_attempts aa_prev
+         WHERE aa_prev.user_id = p_user_id),
+        pg_catalog.clock_timestamp()
+      ),
+      COALESCE(
+        (SELECT pg_catalog.max(ra_prev.created_at) + interval '1 microsecond'
+         FROM public.reinforcement_attempts ra_prev
+         WHERE ra_prev.user_id = p_user_id),
+        pg_catalog.clock_timestamp()
+      ),
+      COALESCE(
+        (SELECT pg_catalog.max(pa_prev.completed_at) + interval '1 microsecond'
+         FROM public.placement_attempts pa_prev
+         WHERE pa_prev.user_id = p_user_id),
+        pg_catalog.clock_timestamp()
+      )
+    )
+  )
+  ON CONFLICT (user_id, idempotency_key) WHERE idempotency_key IS NOT NULL DO NOTHING;
+
+  IF NOT FOUND AND v_eff_idempotency IS NOT NULL THEN
+    RETURN bilimyol_private.submit_answer_attempt(
+      p_user_id, p_course_id, p_skill_id, p_lesson_id, p_question_id,
+      p_selected_index, p_selected_text, p_idempotency_key
+    );
+  END IF;
+
+  v_recalc := bilimyol_private.recalculate_course_skill_scores_for_user(p_user_id, p_course_id);
+  v_new_skill_score := COALESCE(
+    (v_recalc->p_skill_id->>'score')::INT,
+    CASE WHEN v_is_correct THEN 55 ELSE 0 END
+  );
+  v_unique_total := COALESCE((v_recalc->p_skill_id->>'unique_total')::INT, 1);
+  v_unique_correct := COALESCE((v_recalc->p_skill_id->>'unique_correct')::INT, CASE WHEN v_is_correct THEN 1 ELSE 0 END);
+  v_effective_count := GREATEST(
+    1,
+    COALESCE((v_recalc->p_skill_id->>'attempt_count')::INT, v_unique_total, 1)
+  );
+
+  SELECT COALESCE(pg_catalog.round(pg_catalog.avg(lss.score))::INT, v_new_skill_score)
+  INTO v_overall_score
+  FROM public.learner_skill_scores lss
+  WHERE lss.user_id = p_user_id AND lss.course_id = p_course_id;
+
+  IF v_is_correct AND NOT EXISTS (
+    SELECT 1 FROM public.gamification_events ge
+    WHERE ge.user_id = p_user_id AND ge.action_key = 'answer_correct_' || p_question_id
+  ) THEN
+    v_pending_answer_xp := 2;
+  END IF;
+
+  INSERT INTO bilimyol_private.daily_question_outcomes (
+    user_id, activity_date, question_id, is_correct, updated_at
+  )
+  VALUES (
+    p_user_id, v_today, p_question_id, v_is_correct, pg_catalog.now()
+  )
+  ON CONFLICT (user_id, activity_date, question_id) DO UPDATE SET
+    is_correct = EXCLUDED.is_correct,
+    updated_at = EXCLUDED.updated_at;
+
+  SELECT pg_catalog.count(*)::INT,
+         pg_catalog.count(*) FILTER (WHERE dqo.is_correct)::INT
+  INTO v_daily_total, v_daily_correct
+  FROM bilimyol_private.daily_question_outcomes dqo
+  WHERE dqo.user_id = p_user_id AND dqo.activity_date = v_today;
+
+  v_daily_accuracy := CASE
+    WHEN v_daily_total > 0
+    THEN pg_catalog.round((v_daily_correct::NUMERIC * 100) / v_daily_total::NUMERIC)::INT
+    ELSE 0
+  END;
+
+  INSERT INTO public.daily_learning_stats (
+    user_id, activity_date, questions_answered, correct_answers,
+    accuracy_percent, xp_earned, overall_score, updated_at
+  )
+  VALUES (
+    p_user_id, v_today, v_daily_total, v_daily_correct,
+    v_daily_accuracy, v_pending_answer_xp, v_overall_score, pg_catalog.now()
+  )
+  ON CONFLICT (user_id, activity_date) DO UPDATE SET
+    questions_answered = EXCLUDED.questions_answered,
+    correct_answers = EXCLUDED.correct_answers,
+    accuracy_percent = EXCLUDED.accuracy_percent,
+    xp_earned = public.daily_learning_stats.xp_earned + EXCLUDED.xp_earned,
+    overall_score = v_overall_score,
+    updated_at = pg_catalog.now();
+
+  IF v_is_correct THEN
+    v_award := bilimyol_private.award_xp(p_user_id, 2, 'answer_correct_' || p_question_id);
+    v_xp_delta := CASE WHEN (v_award->>'awarded')::BOOLEAN THEN 2 ELSE 0 END;
+  ELSE
+    v_xp_delta := 0;
+  END IF;
+
+  v_activity_res := public.record_learning_activity(v_today);
+
+  SELECT
+    COALESCE(gp.xp, 0),
+    COALESCE(gp.streak_days, (v_activity_res->>'streak_days')::INT, 1),
+    COALESCE(gp.last_activity_date, v_today)
+  INTO v_total_xp, v_streak_days, v_last_activity_date
+  FROM public.gamification_profiles gp
+  WHERE gp.user_id = p_user_id;
+
+  IF NOT v_is_correct AND p_course_id = 'course_math_01' AND EXISTS (
+    SELECT 1 FROM bilimyol_private.math_pilot_items mpi
+    WHERE mpi.lesson_id = p_lesson_id AND mpi.question_id = p_question_id
+  ) THEN
+    SELECT pg_catalog.count(*)::INT
+    INTO v_wrong_count
+    FROM public.answer_attempts aa
+    WHERE aa.user_id = p_user_id
+      AND aa.course_id = p_course_id
+      AND aa.skill_id = p_skill_id
+      AND aa.lesson_id = p_lesson_id
+      AND aa.question_id = p_question_id
+      AND aa.is_correct = false;
+
+    IF v_wrong_count < 2
+       AND NOT EXISTS (
+         SELECT 1
+         FROM public.lesson_progress lp
+         WHERE lp.user_id = p_user_id
+           AND lp.course_id = 'course_math_01'
+           AND lp.lesson_id = p_lesson_id
+           AND lp.status = 'completed'
+       )
+    THEN
+      SELECT pol.min_items, pol.min_accuracy, pol.min_checkpoints
+      INTO v_math_pol
+      FROM bilimyol_private.math_pilot_policy pol
+      LIMIT 1;
+
+      SELECT
+        pg_catalog.count(a.id)::INT,
+        pg_catalog.count(a.id) FILTER (WHERE a.is_correct)::INT,
+        pg_catalog.count(DISTINCT item.checkpoint) FILTER (WHERE a.is_correct)::INT
+      INTO v_math_answered, v_math_correct, v_math_checkpoints
+      FROM bilimyol_private.math_pilot_items item
+      LEFT JOIN LATERAL (
+        SELECT attempt.id, attempt.is_correct
+        FROM public.answer_attempts attempt
+        WHERE attempt.user_id = p_user_id
+          AND attempt.course_id = 'course_math_01'
+          AND attempt.skill_id = item.skill_id
+          AND attempt.lesson_id = item.lesson_id
+          AND attempt.question_id = item.question_id
+        ORDER BY attempt.created_at DESC, attempt.id DESC
+        LIMIT 1
+      ) a ON true
+      WHERE item.lesson_id = p_lesson_id;
+
+      IF (v_math_answered - v_math_correct < 2)
+         AND NOT (
+           v_math_answered >= v_math_pol.min_items
+           AND 100 * v_math_correct >= v_math_pol.min_accuracy * v_math_answered
+           AND v_math_checkpoints >= v_math_pol.min_checkpoints
+         )
+         AND NOT (
+           v_math_answered >= v_math_pol.min_items
+           AND bilimyol_private.math_lesson_ever_mastered(
+             p_user_id,
+             p_lesson_id,
+             v_math_pol.min_items,
+             v_math_pol.min_accuracy,
+             v_math_pol.min_checkpoints
+           )
+         )
+      THEN
+        v_hide_mistake_spoiler := true;
+      END IF;
+    END IF;
+  END IF;
+
+  RETURN pg_catalog.jsonb_build_object(
+    'is_correct', v_is_correct,
+    'explanation', CASE
+      WHEN v_hide_mistake_spoiler THEN CASE
+        WHEN v_lang = 'ru' THEN 'Изучите разобранный пример и попробуйте ещё раз.'
+        ELSE 'Ishlangan misolni ko‘rib chiqing va qayta urinib ko‘ring.'
+      END
+      ELSE COALESCE(
+        v_explanation,
+        CASE WHEN v_lang = 'ru' THEN 'Верное решение.' ELSE 'To‘g‘ri yechim.' END
+      )
+    END,
+    'new_skill_score', v_new_skill_score,
+    'overall_score', v_overall_score,
+    'xp_awarded', v_xp_delta,
+    'total_xp', COALESCE(v_total_xp, 0),
+    'total_attempts', v_unique_total,
+    'correct_attempts', v_unique_correct,
+    'effective_attempt_count', v_effective_count,
+    'streak_days', COALESCE(v_streak_days, 1),
+    'last_activity_date', COALESCE(v_last_activity_date, v_today),
+    'already_processed', false
+  );
+END;
+$function$;
+
+REVOKE ALL ON FUNCTION bilimyol_private.submit_answer_attempt(
+  uuid, text, text, text, text, integer, text, text
+) FROM PUBLIC, anon, authenticated, service_role;
 
 -- ============================================================================
 -- 8. RPC & Role Statement / Lock Timeout Guardrails (FIX-P1-51)

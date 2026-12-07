@@ -139,6 +139,13 @@ class RoadmapStateNotifier extends StateNotifier<AsyncValue<LearningPath>> {
       if (!mounted) return null;
     }
 
+    final existingRoadmap = state.valueOrNull;
+    final preloadedBaseNodes = (existingRoadmap != null &&
+            existingRoadmap.courseId == courseId)
+        ? existingRoadmap.nodes
+            .where((n) => !n.isReinforcement)
+            .toList(growable: false)
+        : null;
     final submitUseCase = ref.read(submitReinforcementUseCaseProvider);
     final result = await submitUseCase.execute(
       courseId: courseId,
@@ -152,6 +159,7 @@ class RoadmapStateNotifier extends StateNotifier<AsyncValue<LearningPath>> {
       checkedCriteriaIds: checkedCriteriaIds,
       idempotencyKey: attemptId,
       cachedAttempt: cachedAttempt,
+      baseNodes: preloadedBaseNodes,
       onAttemptGraded: (attempt) {
         _pendingStandaloneAttempts[cacheKey] = attempt;
         unawaited(
@@ -182,10 +190,22 @@ class RoadmapStateNotifier extends StateNotifier<AsyncValue<LearningPath>> {
     if (!mounted) return null;
     final activeCourseId =
         ref.read(courseStateNotifierProvider).activeCourse?.id;
-    if (activeCourseId == null || activeCourseId == courseId) {
+    if (result.isCorrect &&
+        (activeCourseId == null || activeCourseId == courseId)) {
       updateRoadmapDirect(result.updatedRoadmap);
     }
-    await ref.read(learnerStateNotifierProvider.notifier).loadProfile();
+    final learnerRepo = ref.read(learnerRepositoryProvider);
+    final syncedProfile = result.updatedProfile ??
+        (learnerRepo is LearnerProfileCacheCapable
+            ? (learnerRepo as LearnerProfileCacheCapable).cachedProfile
+            : null);
+    if (syncedProfile != null) {
+      ref
+          .read(learnerStateNotifierProvider.notifier)
+          .syncProfileSnapshot(syncedProfile);
+    } else if (result.isCorrect) {
+      await ref.read(learnerStateNotifierProvider.notifier).loadProfile();
+    }
     return result;
   }
 }

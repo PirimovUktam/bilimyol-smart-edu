@@ -1085,7 +1085,7 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
                 setPractice(null);
                 void useLearnerStore
                   .getState()
-                  .loadProfile()
+                  .loadProfile({ preferCached: true })
                   .catch(() => {
                     if (
                       activeCourseIdRef.current === targetCourseId &&

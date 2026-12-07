@@ -1963,7 +1963,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
           onSuccess={() => {
             const targetCourseId = currentLesson.courseId;
             closeReinforcement();
-            void Promise.resolve(useLearnerStore.getState().loadProfile())
+            void Promise.resolve(useLearnerStore.getState().loadProfile({ preferCached: true }))
               .catch(() => undefined)
               .then(() => {
                 if (useCourseStore.getState().activeCourse?.id === targetCourseId) {

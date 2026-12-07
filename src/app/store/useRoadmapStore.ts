@@ -104,7 +104,7 @@ const reinforcementCancelled = (): Error => {
   return error;
 };
 
-export const useRoadmapStore = create<RoadmapState>((set) => {
+export const useRoadmapStore = create<RoadmapState>((set, get) => {
   // Loads and reinforcement results replace the same roadmap: latest action wins.
   let currentOperation: object | null = null;
   let pendingReinforcement: { courseId: string; operation: object } | null = null;
@@ -143,11 +143,20 @@ export const useRoadmapStore = create<RoadmapState>((set) => {
                 Object.create(Object.getPrototypeOf(baseLearnerRepo)),
                 baseLearnerRepo,
                 {
+                  getCachedProfile: () => cachedProfile,
                   getProfile: async () => cachedProfile,
                   getCurrentProfile: async () => cachedProfile,
                 },
               ) as ILearnerRepository)
-            : baseLearnerRepo;
+            : options?.forceProfileRefresh
+              ? (Object.assign(
+                  Object.create(Object.getPrototypeOf(baseLearnerRepo)),
+                  baseLearnerRepo,
+                  {
+                    getCachedProfile: () => null,
+                  },
+                ) as ILearnerRepository)
+              : baseLearnerRepo;
           const useCase = new GetRoadmapUseCase(lessonRepo, learnerRepo);
           const roadmap = await useCase.execute(courseId);
           if (currentOperation !== operation) return;
@@ -256,6 +265,11 @@ export const useRoadmapStore = create<RoadmapState>((set) => {
           selectedIndex: isChoiceType ? selectedIndex : 0,
           selectedText: selectedAnswerOverride,
         });
+        const existingRoadmap = get().roadmap;
+        const preloadedBaseNodes =
+          existingRoadmap && existingRoadmap.courseId === courseId
+            ? existingRoadmap.nodes.filter((n) => !n.isReinforcement)
+            : undefined;
         const useCase = new SubmitReinforcementUseCase(learnerRepo, lessonRepo);
         const result = await useCase.execute(
           courseId,
@@ -272,10 +286,16 @@ export const useRoadmapStore = create<RoadmapState>((set) => {
             onAttemptGraded: (serverResult) => {
               markPendingAttemptGraded(pendingAttempt, { serverResult });
             },
+            baseNodes: preloadedBaseNodes,
           },
         );
         if (currentOperation !== operation) throw reinforcementCancelled();
         clearPendingAttempt(accountScope, courseId, reinforcementNodeId, reinforcementQuestion.id);
+
+        const syncedProfile = result.updatedProfile ?? learnerRepo.getCachedProfile?.() ?? null;
+        if (syncedProfile) {
+          useLearnerStore.getState().syncProfileSnapshot(syncedProfile);
+        }
 
         if (result.isCorrect) {
           setCachedRoadmapSnapshot(result.updatedRoadmap);

@@ -165,8 +165,17 @@ BEGIN
     AND NOT has_column_privilege('authenticated', 'public.generated_lessons', 'sanitized_steps', 'SELECT')
     AND NOT has_column_privilege('authenticated', 'public.generated_lessons', 'sanitized_questions', 'SELECT')
     AND NOT has_column_privilege('anon', 'public.generated_lessons', 'sanitized_steps', 'SELECT')
-    AND to_regclass('public.idx_answer_attempts_user_course_skill_q_first') IS NOT NULL,
-    'FIX-P1-51: column-level privileges keep sanitized_* on public.lessons & public.generated_lessons inaccessible to anon/authenticated and covering first_per_q index exists'
+    AND to_regclass('public.idx_answer_attempts_user_course_skill_q_latest') IS NOT NULL
+    AND to_regclass('public.idx_answer_attempts_user_course_lesson_sq_latest') IS NOT NULL
+    AND to_regclass('public.idx_questions_active_placement') IS NOT NULL
+    AND to_regclass('public.idx_sessions_user_heartbeat') IS NOT NULL
+    AND to_regclass('public.idx_learning_sessions_user_heartbeat') IS NULL
+    AND to_regclass('public.idx_answer_attempts_user_course_skill_q_first') IS NULL
+    AND to_regclass('public.idx_answer_attempts_user_math_checkpoint') IS NULL
+    AND to_regclass('public.idx_questions_placement_lookup') IS NULL
+    AND to_regclass('public.idx_answer_attempts_user_course_q_latest') IS NULL
+    AND to_regclass('public.idx_placement_attempts_user_completed_desc') IS NULL,
+    'FIX-P1-51: column-level privileges keep sanitized_* inaccessible to anon/authenticated and redundant duplicate B-tree indexes are pruned'
   );
 
   -- Insert & update write-time sanitization trigger check (including direct sanitized_* tamper resistance)
@@ -246,7 +255,9 @@ $$;
 INSERT INTO auth.users (id, email, raw_user_meta_data) VALUES
   ('00000000-0000-0000-0000-00000000b541', 'w5b4-math-learner@example.invalid', '{}'),
   ('00000000-0000-0000-0000-00000000b542', 'w5b4-streak-learner@example.invalid', '{}'),
-  ('00000000-0000-0000-0000-00000000b543', 'w5b4-roadmap-500@example.invalid', '{}');
+  ('00000000-0000-0000-0000-00000000b543', 'w5b4-roadmap-500@example.invalid', '{}'),
+  ('00000000-0000-0000-0000-00000000b544', 'w5b4-math-4of5-mastery@example.invalid', '{}'),
+  ('00000000-0000-0000-0000-00000000b545', 'w5b4-eng-retry-perf@example.invalid', '{}');
 
 SET LOCAL ROLE authenticated;
 DO $$
@@ -318,9 +329,9 @@ END;
 $$;
 RESET ROLE;
 
--- Age all 5 attempts back by 8 days so review_due = true
+-- Age all 5 attempts back by 8 days while preserving relative chronological ordering
 UPDATE public.answer_attempts
-SET created_at = now() - interval '8 days'
+SET created_at = created_at - interval '8 days'
 WHERE user_id = '00000000-0000-0000-0000-00000000b541';
 
 SET LOCAL ROLE authenticated;
@@ -358,9 +369,145 @@ BEGIN
     AND v_nodes->0->>'status' = 'completed',
     'FIX-P1-47: single correct retrieval check immediately clears sticky review_due without requiring all retrieval items to be re-answered'
   );
+
+  -- 4d. can_open_math_lesson('lesson_math_starter') short-circuits without evaluating math_progression
+  PERFORM pg_temp.assert_w5_b4(
+    public.can_open_math_lesson('lesson_math_starter') = true
+    AND public.can_open_math_lesson('lesson_math_prealgebra_bridge') = true
+    AND public.can_open_math_lesson('lesson_math_graphs_03') = false,
+    'FIX-P1-47 / FIX-P1-51: can_open_math_lesson preserves starter/bridge openability and downstream pilot lock'
+  );
 END;
 $$;
 RESET ROLE;
+
+-- 4e. FIX-P1-47 / W1-B4 (FIX-P1-17): 4/5 mastery with 5th item WRONG -> 8d elapsed -> Day-8 slip (4/5 -> 3/5) keeps ever_mastered = true & downstream unlocked
+SET LOCAL ROLE authenticated;
+DO $$
+DECLARE
+  v_nodes JSONB;
+BEGIN
+  PERFORM set_config('request.jwt.claim.sub', '00000000-0000-0000-0000-00000000b544', true);
+
+  -- Items 1..4 correct, item 5 WRONG -> 4/5 = 80% (>= 80%, 5 items, 2 checkpoints -> mastered!)
+  PERFORM public.submit_answer_attempt(auth.uid(), 'course_math_01', 'skill_math_addition', 'lesson_math_starter', 'q_pilot_lesson_math_starter_1', 0, '', 'w5b4-4of5-1');
+  PERFORM public.submit_answer_attempt(auth.uid(), 'course_math_01', 'skill_math_addition', 'lesson_math_starter', 'q_pilot_lesson_math_starter_2', 2, '', 'w5b4-4of5-2');
+  PERFORM public.submit_answer_attempt(auth.uid(), 'course_math_01', 'skill_math_addition', 'lesson_math_starter', 'q_pilot_lesson_math_starter_3', 1, '', 'w5b4-4of5-3');
+  PERFORM public.submit_answer_attempt(auth.uid(), 'course_math_01', 'skill_math_addition', 'lesson_math_starter', 'q_pilot_lesson_math_starter_4', 2, '', 'w5b4-4of5-4');
+  PERFORM public.submit_answer_attempt(auth.uid(), 'course_math_01', 'skill_math_addition', 'lesson_math_starter', 'q_pilot_lesson_math_starter_5', 1, '', 'w5b4-4of5-5-wrong');
+  PERFORM public.complete_lesson('lesson_math_starter', 'course_math_01');
+
+  v_nodes := public.get_math_progression();
+  PERFORM pg_temp.assert_w5_b4(
+    v_nodes->0->>'status' = 'completed'
+    AND v_nodes->1->>'status' <> 'locked',
+    'FIX-P1-47: 4/5 with 5th item wrong achieves initial Math mastery and unlocks node_math_multiplication'
+  );
+END;
+$$;
+RESET ROLE;
+
+UPDATE public.answer_attempts
+SET created_at = created_at - interval '8 days'
+WHERE user_id = '00000000-0000-0000-0000-00000000b544';
+
+SET LOCAL ROLE authenticated;
+DO $$
+DECLARE
+  v_nodes JSONB;
+BEGIN
+  PERFORM set_config('request.jwt.claim.sub', '00000000-0000-0000-0000-00000000b544', true);
+
+  -- Day-8 review slip on item 4 drops score 4/5 -> 3/5 (60% < 80%): ever_mastered MUST remain true so node_math_multiplication stays unlocked!
+  PERFORM public.submit_answer_attempt(
+    auth.uid(), 'course_math_01', 'skill_math_addition', 'lesson_math_starter',
+    'q_pilot_lesson_math_starter_4', 0, '', 'w5b4-4of5-day8-slip'
+  );
+  v_nodes := public.get_math_progression();
+  PERFORM pg_temp.assert_w5_b4(
+    v_nodes->0->>'status' = 'reinforcement'
+    AND v_nodes->1->>'id' = 'node_math_multiplication'
+    AND v_nodes->1->>'status' <> 'locked'
+    AND public.can_open_math_lesson('lesson_math_foundation_02') = true,
+    'FIX-P1-47: 4/5 (5th item wrong) historical mastery survives Day-8 review slip (4/5 -> 3/5) without re-locking downstream Math nodes'
+  );
+END;
+$$;
+RESET ROLE;
+
+-- 4f. FIX-P1-51 & FIX-P1-50: English spoiled-choice retry executes 0 Seq Scans on public.lessons
+--     and submit_answer_attempt returns authoritative streak_days, last_activity_date, and effective_attempt_count
+DO $$
+DECLARE
+  v_eng_lesson_id TEXT;
+  v_eng_skill_id TEXT;
+  v_eng_qid TEXT;
+  v_eng_correct INT;
+  v_eng_wrong INT;
+  v_seq_before BIGINT;
+  v_seq_after BIGINT;
+  v_res_wrong JSONB;
+  v_res_right JSONB;
+  v_res_replay JSONB;
+  v_today DATE := (now() AT TIME ZONE 'Asia/Tashkent')::date;
+BEGIN
+  SELECT l.id,
+         COALESCE(NULLIF(COALESCE(q.elem->>'skillId', q.elem->>'skill_id'), ''), l.skill_id),
+         q.elem->>'id',
+         COALESCE((q.elem->>'correctIndex')::int, (q.elem->>'correct_index')::int, 0)
+  INTO v_eng_lesson_id, v_eng_skill_id, v_eng_qid, v_eng_correct
+  FROM public.lessons l
+  CROSS JOIN LATERAL (
+    SELECT COALESCE(s->'interactiveQuestion', s->'interactive_question') AS elem
+    FROM jsonb_array_elements(l.steps) s
+  ) q
+  WHERE l.course_id = 'course_eng_01'
+    AND l.is_published
+    AND NOT l.is_archived
+    AND jsonb_typeof(q.elem) = 'object'
+    AND COALESCE(NULLIF(COALESCE(q.elem->>'questionType', q.elem->>'question_type', q.elem->>'mode', ''), ''), 'multiple_choice') = 'multiple_choice'
+    AND jsonb_typeof(q.elem->'options') = 'array'
+    AND jsonb_array_length(q.elem->'options') >= 2
+  ORDER BY l.id
+  LIMIT 1;
+
+  v_eng_wrong := CASE WHEN v_eng_correct = 0 THEN 1 ELSE 0 END;
+
+  EXECUTE 'SET LOCAL ROLE authenticated';
+  PERFORM set_config('request.jwt.claim.sub', '00000000-0000-0000-0000-00000000b545', true);
+
+  SELECT COALESCE(seq_scan, 0) INTO v_seq_before FROM pg_stat_user_tables WHERE schemaname = 'public' AND relname = 'lessons';
+
+  v_res_wrong := public.submit_answer_attempt(
+    auth.uid(), 'course_eng_01', v_eng_skill_id, v_eng_lesson_id, v_eng_qid, v_eng_wrong, '', 'w5b4-eng-retry-w'
+  );
+  v_res_right := public.submit_answer_attempt(
+    auth.uid(), 'course_eng_01', v_eng_skill_id, v_eng_lesson_id, v_eng_qid, v_eng_correct, '', 'w5b4-eng-retry-r'
+  );
+  v_res_replay := public.submit_answer_attempt(
+    auth.uid(), 'course_eng_01', v_eng_skill_id, v_eng_lesson_id, v_eng_qid, v_eng_correct, '', 'w5b4-eng-retry-r'
+  );
+
+  SELECT COALESCE(seq_scan, 0) INTO v_seq_after FROM pg_stat_user_tables WHERE schemaname = 'public' AND relname = 'lessons';
+  EXECUTE 'RESET ROLE';
+
+  PERFORM pg_temp.assert_w5_b4(
+    (v_res_right->>'is_correct')::boolean = true
+    AND (v_res_right->>'streak_days')::int = 1
+    AND (v_res_right->>'last_activity_date')::date = v_today
+    AND (v_res_right->>'effective_attempt_count')::int >= 1
+    AND (v_res_replay->>'already_processed')::boolean = true
+    AND (v_res_replay->>'streak_days')::int = 1
+    AND (v_res_replay->>'effective_attempt_count')::int >= 1,
+    'FIX-P1-50 / FIX-P2-26: submit_answer_attempt returns authoritative streak_days, last_activity_date, and effective_attempt_count on fresh and replay calls'
+  );
+
+  PERFORM pg_temp.assert_w5_b4(
+    v_seq_after = v_seq_before,
+    'FIX-P1-51: English spoiled-choice retry + idempotent replay executes 0 Seq Scans on public.lessons (delta: ' || (v_seq_after - v_seq_before) || ')'
+  );
+END;
+$$;
 
 -- ============================================================================
 -- 5. FIX-P1-50: get_completed_roadmap_node_ids() server-side join (no .in(...) HTTP 414)
@@ -461,6 +608,21 @@ BEGIN
     (v_res->>'streak_days')::int = 0
     AND (SELECT streak_days FROM public.gamification_profiles WHERE user_id = auth.uid()) = 0,
     'FIX-P2-26: record_learning_activity decays stale multi-day streak_days to 0 when no activity exists today'
+  );
+
+  -- Also verify v_last IS NULL with non-zero streak_days decays to 0 when no activity exists today
+  RESET ROLE;
+  UPDATE public.gamification_profiles
+  SET streak_days = 4,
+      last_activity_date = NULL
+  WHERE user_id = '00000000-0000-0000-0000-00000000b542';
+  SET LOCAL ROLE authenticated;
+  PERFORM set_config('request.jwt.claim.sub', '00000000-0000-0000-0000-00000000b542', true);
+  v_res := public.record_learning_activity(v_tashkent_today);
+  PERFORM pg_temp.assert_w5_b4(
+    (v_res->>'streak_days')::int = 0
+    AND (SELECT streak_days FROM public.gamification_profiles WHERE user_id = auth.uid()) = 0,
+    'FIX-P2-26: record_learning_activity decays streak_days to 0 when last_activity_date IS NULL and no activity exists today'
   );
 
   -- Verify record_session_heartbeat uses unified 'learning:' advisory lock (not disjoint 'heartbeat:')

@@ -327,14 +327,15 @@ class RouteEngine {
         prioritizedRemediation ??
         selectedCandidate ??
         fallbackSkipped ??
-        (adaptedNodes.isNotEmpty ? adaptedNodes.first : baseNodes.first);
+        adaptedNodes.firstOrNull ??
+        baseNodes.firstOrNull;
 
     return LearningPath(
       id: 'roadmap_$courseId',
       courseId: courseId,
       title: 'Moslashuvchan Yo‘l Xaritasi',
       nodes: adaptedNodes,
-      activeNodeId: activeNode.id,
+      activeNodeId: activeNode?.id ?? '',
       updatedAt: DateTime.now().millisecondsSinceEpoch,
     );
   }

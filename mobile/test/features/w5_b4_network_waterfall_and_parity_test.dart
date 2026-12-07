@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:convert';
 
 import 'package:bilimyol_mobile/app/providers.dart';
@@ -8,8 +9,10 @@ import 'package:bilimyol_mobile/data/repositories/in_memory_course_repository.da
 import 'package:bilimyol_mobile/data/repositories/in_memory_lesson_repository.dart';
 import 'package:bilimyol_mobile/data/repositories/supabase_learner_repository.dart';
 import 'package:bilimyol_mobile/domain/entities/learner_profile.dart';
+import 'package:bilimyol_mobile/domain/entities/learning_path_node.dart';
 import 'package:bilimyol_mobile/domain/entities/lesson.dart';
 import 'package:bilimyol_mobile/domain/entities/question.dart';
+import 'package:bilimyol_mobile/domain/entities/skill_score.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
@@ -451,4 +454,477 @@ void main() {
       expect(profileTableRequests.length, equals(1));
     },
   );
+
+  test(
+    'ADV-CRIT-01 & DB-MAJ-03 (Flutter): cachedProfile guards active currentUser.id and concurrent getProfile() + markLessonCompleted() bumps _cacheEpoch without coalescing onto pre-completion future',
+    () async {
+      final recorded = <http.Request>[];
+      final preCompletionGate = Completer<void>();
+      var completedOnServer = false;
+
+      final client = await _buildAuthedClient((req) async {
+        recorded.add(req);
+        final path = req.url.path;
+        if (path.endsWith('/rest/v1/lesson_progress')) {
+          if (!completedOnServer) {
+            await preCompletionGate.future;
+            return jsonResp(req, <Object>[]);
+          }
+          return jsonResp(req, [
+            {'lesson_id': 'lesson_done_1'},
+          ]);
+        }
+        if (path.endsWith('/rest/v1/rpc/complete_lesson')) {
+          completedOnServer = true;
+          return jsonResp(req, {'completed': true, 'xp_awarded': 20});
+        }
+        if (path.endsWith('/rest/v1/rpc/get_completed_roadmap_node_ids')) {
+          return jsonResp(req, completedOnServer ? ['node_done_1'] : <String>[]);
+        }
+        return buildRestHandler(<http.Request>[])(req);
+      });
+      await SupabaseConfig.bindClientForTesting(client);
+      final prefs = await SharedPreferences.getInstance();
+      final storage = LocalStorageService(prefs: prefs);
+      final learnerRepo = SupabaseLearnerRepository(
+        storage: storage,
+        client: client,
+      );
+
+      final preReadFuture = learnerRepo.getProfile();
+      await pumpEventQueue();
+
+      await learnerRepo.markLessonCompleted(
+        'lesson_done_1',
+        courseId: 'course_eng_01',
+      );
+
+      // Post-completion getProfile() MUST NOT coalesce onto preReadFuture!
+      final postProfile = await learnerRepo.getProfile();
+      expect(postProfile.completedLessonIds, contains('lesson_done_1'));
+
+      // Now let slow pre-completion read finish — must NOT overwrite _cachedProfile!
+      preCompletionGate.complete();
+      await preReadFuture;
+      expect(
+        learnerRepo.cachedProfile?.completedLessonIds,
+        contains('lesson_done_1'),
+      );
+
+      // Signing out invalidates currentUser -> cachedProfile getter MUST return null!
+      await client.auth.signOut(scope: SignOutScope.local);
+      expect(learnerRepo.cachedProfile, isNull);
+    },
+  );
+
+  test(
+    'CODE-MAJ-04 & CODE-MAJ-03 (Flutter): empty [] get_completed_roadmap_node_ids incurs 0 roadmap_nodes GETs, and brand-new user (streakDays=0, lastActiveDate=today) advances streak 0 -> 1 + recomputes isWeakestFocus & preserves attemptCount >= 2',
+    () async {
+      final recorded = <http.Request>[];
+      final client = await _buildAuthedClient((req) async {
+        recorded.add(req);
+        final path = req.url.path;
+        if (path.endsWith('/rest/v1/gamification_profiles')) {
+          // Brand-new provisioned user: null last_activity_date, streak_days = 0
+          return jsonResp(req, {
+            'user_id': userId,
+            'xp': 0,
+            'streak_days': 0,
+            'last_activity_date': null,
+          });
+        }
+        if (path.endsWith('/rest/v1/learner_skill_scores')) {
+          return jsonResp(req, [
+            {
+              'id': 1,
+              'course_id': 'course_eng_01',
+              'skill_id': 'skill_eng_vocab',
+              'score': 45,
+              'last_updated': '2026-12-01T00:00:00Z',
+              'mastery_level': 'developing',
+              'is_weakest_focus': true,
+              'attempt_count': 2,
+            },
+            {
+              'id': 2,
+              'course_id': 'course_eng_01',
+              'skill_id': 'skill_eng_grammar',
+              'score': 64,
+              'last_updated': '2026-12-01T00:00:00Z',
+              'mastery_level': 'proficient',
+              'is_weakest_focus': false,
+              'attempt_count': 2,
+            },
+          ]);
+        }
+        if (path.endsWith('/rest/v1/rpc/get_completed_roadmap_node_ids')) {
+          // Starter lesson completed, 0 roadmap nodes completed -> empty []
+          return jsonResp(req, <String>[]);
+        }
+        if (path.endsWith('/rest/v1/rpc/submit_answer_attempt')) {
+          return jsonResp(req, {
+            'is_correct': true,
+            'new_skill_score': 85,
+            'xp_awarded': 2,
+            'total_xp': 2,
+            'total_attempts': 1,
+            'explanation': 'Correct',
+          });
+        }
+        return buildRestHandler(<http.Request>[], completedLessonCount: 1)(req);
+      });
+      await SupabaseConfig.bindClientForTesting(client);
+      final prefs = await SharedPreferences.getInstance();
+      final storage = LocalStorageService(prefs: prefs);
+      final learnerRepo = SupabaseLearnerRepository(
+        storage: storage,
+        client: client,
+      );
+
+      final initial = await learnerRepo.getProfile();
+      expect(initial.streakDays, equals(0));
+      expect(
+        recorded.where((r) => r.url.path.endsWith('/rest/v1/roadmap_nodes')),
+        isEmpty,
+      );
+
+      await learnerRepo.submitAnswerAttempt(
+        courseId: 'course_eng_01',
+        skillId: 'skill_eng_vocab',
+        lessonId: 'lesson_eng_a1_1',
+        questionId: 'q_eng_1',
+        selectedIndex: 1,
+        selectedAnswer: 'Hello',
+      );
+
+      final patched = learnerRepo.cachedProfile!;
+      expect(patched.streakDays, equals(1));
+      final vocab = patched.scoresByCourse['course_eng_01']!['skill_eng_vocab']!;
+      final grammar =
+          patched.scoresByCourse['course_eng_01']!['skill_eng_grammar']!;
+      expect(vocab.attemptCount, equals(2));
+      expect(vocab.masteryLevel, equals(MasteryLevel.proficient));
+      expect(vocab.isWeakestFocus, isFalse);
+      expect(grammar.isWeakestFocus, isTrue);
+    },
+  );
+
+  test(
+    'CODE-MAJ-01 & ADV-MAJ-02 (Flutter): standalone reinforcement executes 0 getProfile on wrong / 1x on correct (preserving roadmap state on wrong), formative practice skips getProfile, and non-completed lesson exit refreshes roadmap',
+    () async {
+      final recorded = <http.Request>[];
+      var getMathProgressionCalls = 0;
+      final client = await _buildAuthedClient((req) async {
+        recorded.add(req);
+        final path = req.url.path;
+        if (path.endsWith('/rest/v1/rpc/complete_reinforcement')) {
+          return jsonResp(req, {
+            'old_score': 38,
+            'new_score': 72,
+            'xp_awarded': 15,
+            'already_processed': false,
+          });
+        }
+        if (path.endsWith('/rest/v1/rpc/submit_ai_practice_attempt')) {
+          return jsonResp(req, {
+            'is_correct': true,
+            'explanation': 'Formative feedback',
+          });
+        }
+        if (path.endsWith('/rest/v1/rpc/get_math_progression')) {
+          getMathProgressionCalls++;
+          return jsonResp(req, [
+            {
+              'id': 'node_math_addition',
+              'course_id': 'course_math_01',
+              'skill_id': 'skill_math_addition',
+              'title': 'Qo‘shish',
+              'description': 'Asoslar',
+              'prerequisites': <String>[],
+              'target_lesson_id': 'lesson_math_starter',
+              'estimated_minutes': 8,
+              'order_index': 1,
+              'status': 'completed',
+              'mastery_state': 'mastered',
+              'answered': 5,
+              'correct': 5,
+              'required_items': 5,
+              'required_score': 80,
+              'passed_checkpoints': 2,
+              'required_checkpoints': 2,
+              'review_due': false,
+              'is_optional': false,
+            },
+          ]);
+        }
+        return buildRestHandler(<http.Request>[])(req);
+      });
+      await SupabaseConfig.bindClientForTesting(client);
+      final prefs = await SharedPreferences.getInstance();
+      final storage = LocalStorageService(prefs: prefs);
+      final learnerRepo = SupabaseLearnerRepository(
+        storage: storage,
+        client: client,
+      );
+
+      const reinfQ = Question(
+        id: 'q_reinf_1',
+        courseId: 'course_eng_01',
+        skillId: 'skill_eng_vocab',
+        text: 'Choose greeting',
+        options: ['Bye', 'Hello'],
+        correctIndex: -1,
+        difficulty: QuestionDifficulty.easy,
+        explanation: '',
+      );
+      const aiQ = Question(
+        id: 'ai_q_formative_1',
+        practiceItemId: 'ai_q_formative_1',
+        courseId: 'course_eng_01',
+        skillId: 'skill_eng_vocab',
+        text: 'Practice item',
+        options: ['A', 'B'],
+        correctIndex: -1,
+        difficulty: QuestionDifficulty.easy,
+        explanation: '',
+      );
+      const formativeLesson = Lesson(
+        id: 'lesson_ai_formative_1',
+        courseId: 'course_eng_01',
+        skillId: 'skill_eng_vocab',
+        title: 'AI Practice',
+        estimatedMinutes: 5,
+        summary: 'Formative',
+        isFormativeOnly: true,
+        reinforcementExercise: aiQ,
+        steps: [
+          LessonStep(
+            id: 's_ai_1',
+            stepNumber: 1,
+            type: LessonStepType.interactiveQuestion,
+            title: 'Practice',
+            content: '',
+            interactiveQuestion: aiQ,
+          ),
+        ],
+      );
+      const twoStepCurated = Lesson(
+        id: 'lesson_eng_exit_sync',
+        courseId: 'course_eng_01',
+        skillId: 'skill_eng_vocab',
+        title: 'Two Step',
+        estimatedMinutes: 5,
+        summary: 'Curated',
+        reinforcementExercise: reinfQ,
+        steps: [
+          LessonStep(
+            id: 's_c_1',
+            stepNumber: 1,
+            type: LessonStepType.interactiveQuestion,
+            title: 'Step 1',
+            content: '',
+            interactiveQuestion: reinfQ,
+          ),
+          LessonStep(
+            id: 's_c_2',
+            stepNumber: 2,
+            type: LessonStepType.interactiveQuestion,
+            title: 'Step 2',
+            content: '',
+            interactiveQuestion: reinfQ,
+          ),
+        ],
+      );
+
+      final customLessonRepo = _MultiCustomLessonRepository([
+        formativeLesson,
+        twoStepCurated,
+      ]);
+
+      final container = ProviderContainer(
+        overrides: [
+          localStorageServiceProvider.overrideWithValue(storage),
+          authSessionUserIdProvider.overrideWithValue(userId),
+          learnerRepositoryProvider.overrideWithValue(learnerRepo),
+          courseRepositoryProvider.overrideWithValue(InMemoryCourseRepository()),
+          lessonRepositoryProvider.overrideWithValue(customLessonRepo),
+        ],
+      );
+      addTearDown(container.dispose);
+
+      await container.read(learnerStateNotifierProvider.notifier).loadProfile();
+      await pumpEventQueue();
+      final preloadedRoadmap = LearningPath(
+        id: 'roadmap_course_eng_01',
+        courseId: 'course_eng_01',
+        title: 'Ingliz tili',
+        activeNodeId: 'reinf_node_eng_1',
+        updatedAt: 1,
+        nodes: const [
+          LearningPathNode(
+            id: 'node_eng_1',
+            courseId: 'course_eng_01',
+            skillId: 'skill_eng_vocab',
+            title: 'Greetings',
+            description: 'Greetings',
+            prerequisites: [],
+            requiredScore: 70,
+            isReinforcement: false,
+            estimatedMinutes: 5,
+            order: 1,
+            status: NodeStatus.reinforcement,
+            targetLessonId: 'lesson_eng_exit_sync',
+          ),
+          LearningPathNode(
+            id: 'reinf_node_eng_1',
+            courseId: 'course_eng_01',
+            skillId: 'skill_eng_vocab',
+            title: 'Greetings Practice',
+            description: 'Practice',
+            prerequisites: [],
+            requiredScore: 70,
+            estimatedMinutes: 5,
+            order: 2,
+            isReinforcement: true,
+            status: NodeStatus.reinforcement,
+            targetLessonId: 'lesson_eng_exit_sync',
+          ),
+        ],
+      );
+      container
+          .read(roadmapStateNotifierProvider.notifier)
+          .updateRoadmapDirect(preloadedRoadmap);
+
+      // 1. Wrong standalone reinforcement: 0 GET/getProfile calls, roadmap state NOT overwritten, LearnerStateNotifier synced!
+      recorded.clear();
+      final wrongRes = await container
+          .read(roadmapStateNotifierProvider.notifier)
+          .submitStandaloneReinforcement(
+            courseId: 'course_eng_01',
+            skillId: 'skill_eng_vocab',
+            reinforcementNodeId: 'reinf_node_eng_1',
+            question: reinfQ,
+            selectedIndex: 0,
+          );
+      expect(wrongRes?.isCorrect, isFalse);
+      expect(
+        recorded.where((r) => r.url.path.endsWith('/rest/v1/profiles')),
+        isEmpty,
+      );
+      expect(
+        identical(
+          container.read(roadmapStateNotifierProvider).valueOrNull,
+          preloadedRoadmap,
+        ),
+        isTrue,
+      );
+      expect(
+        container
+            .read(learnerStateNotifierProvider)
+            .valueOrNull
+            ?.scoresByCourse['course_eng_01']?['skill_eng_vocab']
+            ?.score,
+        equals(38),
+      );
+
+      // 2. Correct standalone reinforcement: 1x getProfile (never 2x!)
+      recorded.clear();
+      final rightRes = await container
+          .read(roadmapStateNotifierProvider.notifier)
+          .submitStandaloneReinforcement(
+            courseId: 'course_eng_01',
+            skillId: 'skill_eng_vocab',
+            reinforcementNodeId: 'reinf_node_eng_1',
+            question: reinfQ,
+            selectedIndex: 1,
+          );
+      expect(rightRes?.isCorrect, isTrue);
+      expect(
+        recorded.where((r) => r.url.path.endsWith('/rest/v1/profiles')).length,
+        equals(1),
+      );
+
+      // 3. Formative AI practice lesson (1 step -> final step completion): 0 getProfile HTTP GETs!
+      await container
+          .read(lessonSessionNotifierProvider.notifier)
+          .startLesson(formativeLesson.id);
+      await pumpEventQueue();
+      recorded.clear();
+
+      container.read(lessonSessionNotifierProvider.notifier).selectOption(0);
+      await container
+          .read(lessonSessionNotifierProvider.notifier)
+          .submitInteractiveQuiz();
+      expect(
+        recorded.where((r) => r.url.path.endsWith('/rest/v1/profiles')),
+        isEmpty,
+      );
+      expect(container.read(lessonSessionNotifierProvider).isCompleted, isTrue);
+
+      // 4. Non-completed curated lesson exit after >=1 server attempt refreshes roadmap!
+      await container
+          .read(lessonSessionNotifierProvider.notifier)
+          .startLesson(twoStepCurated.id);
+      await pumpEventQueue();
+      customLessonRepo.baseRoadmapNodesCalls = 0;
+
+      // Answer step 1 wrong (drops vocab score to 38 < 50% -> needs reinf_ node on roadmap!)
+      container.read(lessonSessionNotifierProvider.notifier).selectOption(0);
+      await container
+          .read(lessonSessionNotifierProvider.notifier)
+          .submitInteractiveQuiz();
+      expect(customLessonRepo.baseRoadmapNodesCalls, equals(0));
+
+      // Exiting /lesson without completing triggers roadmap refresh with 0 extra getProfile GETs!
+      recorded.clear();
+      await container
+          .read(lessonSessionNotifierProvider.notifier)
+          .syncRoadmapOnLessonExitIfNeeded();
+      expect(customLessonRepo.baseRoadmapNodesCalls, equals(1));
+      expect(
+        recorded.where((r) => r.url.path.endsWith('/rest/v1/profiles')),
+        isEmpty,
+      );
+      expect(getMathProgressionCalls, equals(0));
+    },
+  );
+}
+
+class _MultiCustomLessonRepository extends InMemoryLessonRepository {
+  final List<Lesson> customLessons;
+  int baseRoadmapNodesCalls = 0;
+
+  _MultiCustomLessonRepository(this.customLessons);
+
+  @override
+  Future<Lesson?> getLessonById(String lessonId) async {
+    for (final l in customLessons) {
+      if (l.id == lessonId) return l;
+    }
+    return super.getLessonById(lessonId);
+  }
+
+  @override
+  Future<List<LearningPathNode>> getBaseRoadmapNodes(String courseId) async {
+    baseRoadmapNodesCalls++;
+    if (courseId == 'course_eng_01') {
+      return const [
+        LearningPathNode(
+          id: 'node_eng_1',
+          courseId: 'course_eng_01',
+          skillId: 'skill_eng_vocab',
+          title: 'Greetings',
+          description: 'Greetings',
+          prerequisites: [],
+          requiredScore: 70,
+          isReinforcement: false,
+          estimatedMinutes: 5,
+          order: 1,
+          status: NodeStatus.available,
+          targetLessonId: 'lesson_eng_exit_sync',
+        ),
+      ];
+    }
+    return super.getBaseRoadmapNodes(courseId);
+  }
 }

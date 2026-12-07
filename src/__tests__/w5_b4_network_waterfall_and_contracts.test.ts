@@ -3,8 +3,10 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { SupabaseLearnerRepository, supabaseLearnerRepository } from '@/data/repositories/SupabaseLearnerRepository';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useLessonStore } from '@/app/store/useLessonStore';
+import { useRoadmapStore } from '@/app/store/useRoadmapStore';
 import { SubmitReinforcementUseCase } from '@/domain/usecases/SubmitReinforcementUseCase';
 import { GetRoadmapUseCase } from '@/domain/usecases/GetRoadmapUseCase';
+import { learningDate } from '@/core/utils/learningDate';
 import type { Lesson } from '@/domain/entities/Lesson';
 import type { Question } from '@/domain/entities/Question';
 import type { ILessonRepository } from '@/domain/repositories/ILessonRepository';
@@ -498,5 +500,516 @@ describe('W5-B4 FIX-P1-50 & FIX-P2-26 Web Network Waterfall & Contract Regressio
     const repo = new SupabaseLearnerRepository();
     const profile = await repo.getProfile();
     expect(profile.streakDays).toBe(0);
+  });
+
+  it('ADV-CRIT-01 & DB-MAJ-03: cross-account session switch & clearSessionState isolate cachedProfile/localStorage, abort stale SRS/updateProfile writes, and prevent pre-completion inFlightProfile coalescing', async () => {
+    const repo = new SupabaseLearnerRepository();
+
+    // 1. Slow User A getProfile() started before clearSessionState + User B login must NEVER write localStorage or poison cachedProfile
+    let releaseUserA!: () => void;
+    const gateUserA = new Promise<void>((r) => {
+      releaseUserA = r;
+    });
+
+    mockBackend.from.mockImplementationOnce((table: string) => {
+      if (table === 'profiles') {
+        return {
+          select: () => ({
+            eq: () => ({
+              maybeSingle: async () => {
+                await gateUserA;
+                return {
+                  data: {
+                    id: 'user-w5b4',
+                    first_name: 'Aziza',
+                    last_name: 'A',
+                    display_name: 'Aziza A',
+                    email: 'a@example.invalid',
+                    avatar_url: null,
+                    created_at: '2026-12-01T00:00:00Z',
+                    updated_at: '2026-12-01T00:00:00Z',
+                  },
+                  error: null,
+                };
+              },
+            }),
+          }),
+        };
+      }
+      return buildPostgrestTableMock(table);
+    });
+
+    const staleUserAPromise = repo.getProfile().catch((e: unknown) => e);
+
+    // Switch account to user-B and clear session state while User A is suspended
+    repo.clearSessionState();
+    mockBackend.getSession.mockResolvedValue({
+      data: {
+        session: {
+          access_token: 'jwt-user-B',
+          user: {
+            id: 'user-B',
+            email: 'b@example.invalid',
+            user_metadata: { first_name: 'Bobur', last_name: 'B' },
+          },
+        },
+      },
+      error: null,
+    });
+    mockBackend.from.mockImplementation((table: string) => {
+      if (table === 'profiles') {
+        return {
+          select: () => ({
+            eq: () => ({
+              maybeSingle: async () => ({
+                data: {
+                  id: 'user-B',
+                  first_name: 'Bobur',
+                  last_name: 'B',
+                  display_name: 'Bobur B',
+                  email: 'b@example.invalid',
+                  avatar_url: null,
+                  created_at: '2026-12-01T00:00:00Z',
+                  updated_at: '2026-12-01T00:00:00Z',
+                },
+                error: null,
+              }),
+            }),
+          }),
+        };
+      }
+      if (table === 'learner_profiles') {
+        return {
+          select: () => ({
+            eq: () => ({
+              maybeSingle: async () => ({
+                data: {
+                  user_id: 'user-B',
+                  selected_course_id: 'course_it',
+                  daily_minutes: 30,
+                  initial_level: 'intermediate',
+                  flashcard_srs_by_course: { course_it: { card_b: { cardId: 'card_b', box: 2, nextReviewAt: '2026-12-10T00:00:00Z', lastReviewedAt: '2026-12-01T00:00:00Z', reviewCount: 1, lapseCount: 0 } } },
+                  placement_score_by_course: { course_it: 75 },
+                  placement_cefr_by_course: {},
+                  placement_skill_scores_by_course: {},
+                },
+                error: null,
+              }),
+            }),
+          }),
+          upsert: (payload: unknown) => {
+            mockBackend.tableQueries.push({ table, op: 'upsert', filters: [JSON.stringify(payload)] });
+            return Promise.resolve({ error: null });
+          },
+        };
+      }
+      return buildPostgrestTableMock(table);
+    });
+
+    const profileB = await repo.getProfile();
+    expect(profileB.id).toBe('user-B');
+    useLearnerStore.setState({ profile: profileB, isLoading: false });
+
+    // Now let stale User A finish — must NOT overwrite cachedProfile or write User A localStorage
+    releaseUserA();
+    await staleUserAPromise;
+    expect(repo.getCachedProfile()?.id).toBe('user-B');
+    expect(localStorage.getItem('bilimyol_srs:user-w5b4')).toBeNull();
+    expect(localStorage.getItem('bilimyol_placement:user-w5b4')).toBeNull();
+
+    // 2. useLearnerStore.recordFlashcardSrs must NEVER overwrite state.profile if updatedProfile belongs to another user
+    const fakeMismatchRepo = vi
+      .spyOn(supabaseLearnerRepository, 'recordFlashcardSrs')
+      .mockResolvedValueOnce({ ...profileB, id: 'foreign-user-X', name: 'Intruder' });
+    await useLearnerStore.getState().recordFlashcardSrs('course_it', 'card_1', 'remembered');
+    expect(useLearnerStore.getState().profile?.id).toBe('user-B');
+    expect(useLearnerStore.getState().profile?.name).toBe('Bobur');
+    fakeMismatchRepo.mockRestore();
+
+    // 2b. Repository recordFlashcardSrs (cachedProfile === null) must abort BEFORE localStorage/upsert if session switches mid-await
+    const srsRaceRepo = new SupabaseLearnerRepository();
+    let releaseSrsRead!: () => void;
+    const srsReadGate = new Promise<void>((r) => {
+      releaseSrsRead = r;
+    });
+    mockBackend.getSession.mockResolvedValue({
+      data: {
+        session: {
+          access_token: 'jwt-user-A',
+          user: { id: 'user-A-srs', email: 'a@example.invalid', user_metadata: { first_name: 'A' } },
+        },
+      },
+      error: null,
+    });
+    mockBackend.from.mockImplementationOnce((table: string) => {
+      if (table === 'profiles') {
+        return {
+          select: () => ({
+            eq: () => ({
+              maybeSingle: async () => {
+                await srsReadGate;
+                return {
+                  data: {
+                    id: 'user-A-srs',
+                    first_name: 'A',
+                    last_name: '',
+                    display_name: 'A',
+                    email: 'a@example.invalid',
+                    avatar_url: null,
+                    created_at: '2026-12-01T00:00:00Z',
+                    updated_at: '2026-12-01T00:00:00Z',
+                  },
+                  error: null,
+                };
+              },
+            }),
+          }),
+        };
+      }
+      return buildPostgrestTableMock(table);
+    });
+    mockBackend.tableQueries.length = 0;
+    const staleSrsPromise = srsRaceRepo
+      .recordFlashcardSrs('course_eng_01', 'card_stale', 'remembered')
+      .catch((e: unknown) => e);
+    await new Promise((r) => setTimeout(r, 10));
+    srsRaceRepo.clearSessionState();
+    mockBackend.getSession.mockResolvedValue({
+      data: {
+        session: {
+          access_token: 'jwt-user-B',
+          user: { id: 'user-B', email: 'b@example.invalid', user_metadata: { first_name: 'Bobur' } },
+        },
+      },
+      error: null,
+    });
+    releaseSrsRead();
+    const staleSrsErr = await staleSrsPromise;
+    expect(staleSrsErr).toBeInstanceOf(Error);
+    expect(localStorage.getItem('bilimyol_srs:user-A-srs')).toBeNull();
+    expect(mockBackend.tableQueries.filter((q) => q.table === 'learner_profiles' && q.op === 'upsert')).toHaveLength(0);
+
+    // 2c. Repository updateProfile(skipPreRead: true) must re-check sessionEpoch AFTER upsert and never overwrite cachedProfile for new user
+    let releaseUpsert!: () => void;
+    const upsertGate = new Promise<void>((r) => {
+      releaseUpsert = r;
+    });
+    mockBackend.from.mockImplementationOnce((table: string) => {
+      if (table === 'learner_profiles') {
+        return {
+          upsert: async () => {
+            await upsertGate;
+            return { error: null };
+          },
+        };
+      }
+      return buildPostgrestTableMock(table);
+    });
+    const staleUpdatePromise = srsRaceRepo
+      .updateProfile(
+        { selectedCourseId: 'course_math_01' },
+        { skipPreRead: true, baseProfile: profileB },
+      )
+      .catch((e: unknown) => e);
+    await new Promise((r) => setTimeout(r, 10));
+    srsRaceRepo.clearSessionState();
+    releaseUpsert();
+    const staleUpdateErr = await staleUpdatePromise;
+    expect(staleUpdateErr).toBeInstanceOf(Error);
+    expect(srsRaceRepo.getCachedProfile()).toBeNull();
+
+    // 3. Concurrent pre-completion getProfile() + markLessonCompleted() must NOT coalesce onto stale pre-completion promise
+    let releasePreCompletionRead!: () => void;
+    const preCompletionGate = new Promise<void>((r) => {
+      releasePreCompletionRead = r;
+    });
+    let lessonCompletedOnServer = false;
+
+    mockBackend.from.mockImplementation((table: string) => {
+      if (table === 'lesson_progress') {
+        return {
+          select: () => ({
+            eq: () => ({
+              eq: () => ({
+                order: () => ({
+                  range: async () => {
+                    if (!lessonCompletedOnServer) {
+                      await preCompletionGate;
+                      return { data: [], error: null };
+                    }
+                    return {
+                      data: [{ lesson_id: 'lesson_it_done', status: 'completed' }],
+                      error: null,
+                    };
+                  },
+                }),
+              }),
+            }),
+          }),
+        };
+      }
+      return buildPostgrestTableMock(table);
+    });
+    mockBackend.getSession.mockResolvedValue({
+      data: {
+        session: {
+          access_token: 'jwt-w5b4',
+          user: { id: 'user-w5b4', email: 'aziza@example.invalid', user_metadata: { first_name: 'Aziza' } },
+        },
+      },
+      error: null,
+    });
+
+    const raceRepo = new SupabaseLearnerRepository();
+    const preCompletionRead = raceRepo.getProfile();
+    // Wait a tick so preCompletionRead enters lesson_progress await
+    await new Promise((r) => setTimeout(r, 10));
+
+    mockBackend.rpc.mockImplementationOnce(async () => {
+      lessonCompletedOnServer = true;
+      return { data: { completed: true, xp_awarded: 20 }, error: null };
+    });
+    await raceRepo.markLessonCompleted('lesson_it_done', 'course_it');
+
+    // Fresh getProfile() right after markLessonCompleted MUST NOT coalesce onto preCompletionRead!
+    const postCompletionProfile = await raceRepo.getProfile();
+    expect(postCompletionProfile.completedLessonIds).toContain('lesson_it_done');
+
+    // Release slow pre-completion read — must NOT overwrite cachedProfile with empty completedLessonIds
+    releasePreCompletionRead();
+    await preCompletionRead;
+    expect(raceRepo.getCachedProfile()?.completedLessonIds).toContain('lesson_it_done');
+  });
+
+  it('CODE-MAJ-04: empty [] get_completed_roadmap_node_ids() incurs 0 fallback roadmap_nodes queries, and error fallback filters is_archived=false', async () => {
+    mockBackend.from.mockImplementation((table: string) =>
+      buildPostgrestTableMock(table, { completedLessonCount: 1 }),
+    );
+    mockBackend.rpc.mockImplementation(async (fn: string, args: Record<string, unknown> = {}) => {
+      mockBackend.rpcCalls.push({ fn, args });
+      if (fn === 'get_completed_roadmap_node_ids') {
+        return { data: [], error: null };
+      }
+      return { data: null, error: null };
+    });
+
+    const repo = new SupabaseLearnerRepository();
+    const starterProfile = await repo.getProfile();
+    expect(starterProfile.completedLessonIds).toHaveLength(1);
+    const roadmapQueriesOnEmptySuccess = mockBackend.tableQueries.filter((q) => q.table === 'roadmap_nodes');
+    expect(roadmapQueriesOnEmptySuccess).toHaveLength(0);
+
+    // When RPC fails, fallback MUST filter eq:is_archived=false
+    repo.clearSessionState();
+    mockBackend.tableQueries = [];
+    mockBackend.rpc.mockImplementation(async (fn: string, args: Record<string, unknown> = {}) => {
+      mockBackend.rpcCalls.push({ fn, args });
+      if (fn === 'get_completed_roadmap_node_ids') {
+        return { data: null, error: { message: 'function missing' } };
+      }
+      return { data: null, error: null };
+    });
+    await repo.getProfile();
+    const fallbackNodeQueries = mockBackend.tableQueries.filter((q) => q.table === 'roadmap_nodes');
+    expect(fallbackNodeQueries.length).toBeGreaterThanOrEqual(1);
+    expect(fallbackNodeQueries[0].filters).toContain('eq:is_archived=false');
+  });
+
+  it('CODE-MAJ-03 & ADV-MAJ-01: applyAnswerAttemptDelta updates streak/lastActiveDate, preserves post-placement attemptCount >= 2, keeps <4-attempt >=80 score at proficient, and recomputes isWeakestFocus', async () => {
+    const yesterday = learningDate(1);
+    const today = learningDate(0);
+    mockBackend.from.mockImplementation((table: string) => {
+      if (table === 'learner_skill_scores') {
+        return {
+          select: () => ({
+            eq: () => ({
+              order: () => ({
+                range: async () => ({
+                  data: [
+                    {
+                      id: 1,
+                      course_id: 'course_eng_01',
+                      skill_id: 'skill_eng_vocab',
+                      score: 45,
+                      last_updated: '2026-12-01T00:00:00Z',
+                      mastery_level: 'developing',
+                      is_weakest_focus: true,
+                      attempt_count: 2,
+                    },
+                    {
+                      id: 2,
+                      course_id: 'course_eng_01',
+                      skill_id: 'skill_eng_grammar',
+                      score: 62,
+                      last_updated: '2026-12-01T00:00:00Z',
+                      mastery_level: 'proficient',
+                      is_weakest_focus: false,
+                      attempt_count: 2,
+                    },
+                  ],
+                  error: null,
+                }),
+              }),
+            }),
+          }),
+        };
+      }
+      return buildPostgrestTableMock(table, { lastActivityDate: yesterday, streakDays: 5 });
+    });
+
+    const repo = new SupabaseLearnerRepository();
+    await repo.getProfile();
+
+    // First post-placement lesson answer returns total_attempts: 1 and new_skill_score: 85 (still < 4 attempts!)
+    mockBackend.rpc.mockImplementationOnce(async () => ({
+      data: {
+        is_correct: true,
+        new_skill_score: 85,
+        xp_awarded: 2,
+        total_xp: 122,
+        total_attempts: 1,
+        effective_attempt_count: 2,
+        explanation: 'Correct',
+        already_processed: false,
+      },
+      error: null,
+    }));
+
+    await repo.submitAnswerAttempt({
+      courseId: 'course_eng_01',
+      skillId: 'skill_eng_vocab',
+      lessonId: 'lesson_eng_a1_1',
+      questionId: 'q_eng_1',
+      selectedIndex: 1,
+      selectedAnswer: 'Hello',
+      idempotencyKey: 'idem-post-placement-1',
+    });
+
+    const patched = repo.getCachedProfile()!;
+    // Streak advances 5 -> 6 on yesterday -> today
+    expect(patched.streakDays).toBe(6);
+    expect(patched.lastActiveDate.slice(0, 10)).toBe(today);
+    // Post-placement attemptCount must NOT regress 2 -> 1, and masteryLevel at score 85 with <4 attempts must be 'proficient'
+    const vocab = patched.scoresByCourse.course_eng_01.skill_eng_vocab;
+    const grammar = patched.scoresByCourse.course_eng_01.skill_eng_grammar;
+    expect(vocab.attemptCount).toBe(2);
+    expect(vocab.masteryLevel).toBe('proficient');
+    // Weakest focus shifts from vocab (85) to grammar (62 < 80)
+    expect(vocab.isWeakestFocus).toBe(false);
+    expect(grammar.isWeakestFocus).toBe(true);
+  });
+
+  it('CODE-MAJ-01 & CODE-MAJ-02: useRoadmapStore.completeReinforcement syncs useLearnerStore on wrong & correct attempts without duplicate getProfile() waterfalls', async () => {
+    const initial = await supabaseLearnerRepository.getProfile();
+    useLearnerStore.setState({ profile: initial, isLoading: false });
+    useRoadmapStore.setState({
+      roadmap: {
+        id: 'roadmap_course_eng_01',
+        courseId: 'course_eng_01',
+        title: 'Ingliz tili',
+        activeNodeId: 'reinf_node_eng_1',
+        updatedAt: Date.now(),
+        nodes: [
+          {
+            id: 'node_eng_1',
+            courseId: 'course_eng_01',
+            skillId: 'skill_eng_vocab',
+            title: 'Greetings',
+            description: 'Greetings',
+            prerequisites: [],
+            requiredScore: 70,
+            status: 'reinforcement',
+            isReinforcement: false,
+            targetLessonId: 'lesson_eng_1',
+            estimatedMinutes: 5,
+            order: 1,
+          },
+          {
+            id: 'reinf_node_eng_1',
+            courseId: 'course_eng_01',
+            skillId: 'skill_eng_vocab',
+            title: 'Greetings Practice',
+            description: 'Practice',
+            prerequisites: [],
+            requiredScore: 70,
+            status: 'reinforcement',
+            isReinforcement: true,
+            targetLessonId: 'lesson_eng_1',
+            estimatedMinutes: 5,
+            order: 2,
+          },
+        ],
+      },
+      selectedNode: null,
+      isLoading: false,
+      isUpdating: false,
+      error: null,
+    });
+
+    const reinfQ: Question = {
+      id: 'q_reinf_store_1',
+      courseId: 'course_eng_01',
+      skillId: 'skill_eng_vocab',
+      text: 'Choose greeting',
+      options: ['Wrong', 'Hello'],
+      difficulty: 'easy',
+    };
+
+    mockBackend.tableQueries = [];
+    mockBackend.rpcCalls = [];
+
+    // 1. Wrong attempt: 0 getProfile SELECTs, 0 roadmap_nodes SELECTs, and useLearnerStore.profile synced immediately!
+    const wrongRes = await useRoadmapStore
+      .getState()
+      .completeReinforcement('course_eng_01', 'skill_eng_vocab', 'reinf_node_eng_1', reinfQ, 0);
+    expect(wrongRes.isCorrect).toBe(false);
+    expect(mockBackend.tableQueries).toHaveLength(0);
+    expect(useLearnerStore.getState().profile?.scoresByCourse.course_eng_01?.skill_eng_vocab?.score).toBe(38);
+
+    // 2. Correct attempt + loadProfile({ preferCached: true }): 1x getProfile total (never 2x!)
+    mockBackend.tableQueries = [];
+    mockBackend.rpcCalls = [];
+    mockBackend.rpc.mockImplementation(async (fn: string, args: Record<string, unknown> = {}) => {
+      mockBackend.rpcCalls.push({ fn, args });
+      if (fn === 'submit_answer_attempt') {
+        return {
+          data: {
+            is_correct: true,
+            new_skill_score: 70,
+            xp_awarded: 2,
+            total_xp: 122,
+            explanation: 'Great',
+          },
+          error: null,
+        };
+      }
+      if (fn === 'complete_reinforcement') {
+        return {
+          data: {
+            old_score: 38,
+            new_score: 72,
+            xp_awarded: 15,
+            already_processed: false,
+          },
+          error: null,
+        };
+      }
+      if (fn === 'get_completed_roadmap_node_ids') {
+        return { data: ['node_eng_1'], error: null };
+      }
+      return { data: null, error: null };
+    });
+
+    const correctRes = await useRoadmapStore
+      .getState()
+      .completeReinforcement('course_eng_01', 'skill_eng_vocab', 'reinf_node_eng_1', reinfQ, 1);
+    expect(correctRes.isCorrect).toBe(true);
+
+    // Simulate RoadmapView / InteractiveLessonView onSuccess calling loadProfile({ preferCached: true })
+    await useLearnerStore.getState().loadProfile({ preferCached: true });
+
+    const profileTableReads = mockBackend.tableQueries.filter((q) => q.table === 'profiles');
+    expect(profileTableReads).toHaveLength(1);
+    expect(mockBackend.tableQueries.filter((q) => q.table === 'roadmap_nodes')).toHaveLength(0);
   });
 });

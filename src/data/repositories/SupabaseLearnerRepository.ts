@@ -29,7 +29,11 @@ import { SkillScore } from '../../domain/entities/SkillScore';
 import type { InMemoryLearnerRepository } from './InMemoryLearnerRepository';
 import { supabaseLessonRepository } from './SupabaseLessonRepository';
 import { isDemoRuntimeActive } from '@/core/runtime/demoRuntime';
-import { registerSessionResetHandler } from '@/core/runtime/sessionReset';
+import {
+  registerLearnerIdentitySyncHandler,
+  registerSessionHeartbeatHandler,
+  registerSessionResetHandler,
+} from '@/core/runtime/sessionReset';
 import * as supabaseConfig from '../../core/config/supabase';
 import { isSupabaseConfigured } from '../../core/config/supabase';
 
@@ -96,6 +100,8 @@ function readLocalPlacementMeta(userId: string): LocalPlacementMeta {
         for (const [sid, rawScore] of Object.entries(rawCourseMap)) {
           if (!isPlainRecord(rawScore) || typeof rawScore.score !== 'number') continue;
           const clamped = SkillScoringEngine.clampScore(rawScore.score);
+          const rawAttemptCount =
+            typeof rawScore.attemptCount === 'number' ? rawScore.attemptCount : undefined;
           courseMap[sid] = {
             skillId: typeof rawScore.skillId === 'string' ? rawScore.skillId : sid,
             courseId: typeof rawScore.courseId === 'string' ? rawScore.courseId : cid,
@@ -107,9 +113,9 @@ function readLocalPlacementMeta(userId: string): LocalPlacementMeta {
               rawScore.masteryLevel === 'developing' ||
               rawScore.masteryLevel === 'needs_remediation'
                 ? rawScore.masteryLevel
-                : SkillScoringEngine.getMasteryLevel(clamped),
+                : SkillScoringEngine.getMasteryLevel(clamped, rawAttemptCount),
             isWeakestFocus: Boolean(rawScore.isWeakestFocus),
-            ...(typeof rawScore.attemptCount === 'number' ? { attemptCount: rawScore.attemptCount } : {}),
+            ...(rawAttemptCount !== undefined ? { attemptCount: rawAttemptCount } : {}),
             ...(rawScore.confidence === 'low' || rawScore.confidence === 'medium' || rawScore.confidence === 'high'
               ? { confidence: rawScore.confidence }
               : {}),
@@ -165,6 +171,29 @@ function writeLocalFlashcardSrs(
   } catch { /* Device storage is optional. */ }
 }
 
+function recomputeCourseWeakestFocus(
+  courseMap: Record<string, SkillScore>,
+): Record<string, SkillScore> {
+  const sortedIds = Object.keys(courseMap).sort();
+  let minScore = 101;
+  let weakestId: string | null = null;
+  for (const sid of sortedIds) {
+    const entry = courseMap[sid];
+    if (entry && entry.score < minScore) {
+      minScore = entry.score;
+      weakestId = sid;
+    }
+  }
+  const next: Record<string, SkillScore> = {};
+  for (const [sid, entry] of Object.entries(courseMap)) {
+    next[sid] = {
+      ...entry,
+      isWeakestFocus: minScore < 80 && sid === weakestId,
+    };
+  }
+  return next;
+}
+
 export class SupabaseLearnerRepository implements ILearnerRepository {
   private demoReminders = true;
   private srsQueue: Promise<unknown> = Promise.resolve();
@@ -198,6 +227,97 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
   private inFlightProfile?: Promise<LearnerProfile>;
   private cachedProfile: LearnerProfile | null = null;
   private lastDeltaIdempotencyKey: string | null = null;
+  private sessionEpoch = 0;
+  private mutationEpoch = 0;
+  private activeSessionUserId: string | null = null;
+
+  private syncActiveSessionUser(userId: string): void {
+    if (this.activeSessionUserId !== null && this.activeSessionUserId !== userId) {
+      this.sessionEpoch += 1;
+      this.mutationEpoch += 1;
+      this.inFlightProfile = undefined;
+      this.cachedProfile = null;
+      this.lastDeltaIdempotencyKey = null;
+    } else if (this.cachedProfile && this.cachedProfile.id !== userId) {
+      this.mutationEpoch += 1;
+      this.inFlightProfile = undefined;
+      this.cachedProfile = null;
+      this.lastDeltaIdempotencyKey = null;
+    }
+    this.activeSessionUserId = userId;
+  }
+
+  syncIdentityId(userId: string): void {
+    if (!userId) return;
+    this.syncActiveSessionUser(userId);
+  }
+
+  invalidateProfileCache(): void {
+    this.mutationEpoch += 1;
+    this.inFlightProfile = undefined;
+    this.cachedProfile = null;
+    this.lastDeltaIdempotencyKey = null;
+  }
+
+  notifySessionHeartbeat(payload?: unknown): void {
+    const addedSeconds =
+      isPlainRecord(payload) && typeof payload.added_active_seconds === 'number'
+        ? payload.added_active_seconds
+        : null;
+    if (addedSeconds !== null && addedSeconds <= 0) {
+      return;
+    }
+    const today = learningDate(0);
+    if (
+      this.cachedProfile &&
+      !this.inFlightProfile &&
+      this.cachedProfile.streakDays >= 1 &&
+      (this.cachedProfile.lastActiveDate || '').slice(0, 10) === today
+    ) {
+      return;
+    }
+    this.invalidateProfileCache();
+  }
+
+  private async verifySameSession(
+    expectedSessionEpoch: number,
+    expectedUserId: string,
+  ): Promise<boolean> {
+    if (this.sessionEpoch !== expectedSessionEpoch) return false;
+    if (this.activeSessionUserId !== null && this.activeSessionUserId !== expectedUserId) {
+      return false;
+    }
+    const client = await this.getClient();
+    if (typeof client.auth?.getSession === 'function') {
+      const sessionRes = await client.auth.getSession();
+      if (sessionRes && !sessionRes.error && sessionRes.data?.session?.user) {
+        const liveId = sessionRes.data.session.user.id;
+        this.syncActiveSessionUser(liveId);
+        return this.sessionEpoch === expectedSessionEpoch && liveId === expectedUserId;
+      }
+      if (
+        sessionRes &&
+        !sessionRes.error &&
+        sessionRes.data &&
+        sessionRes.data.session === null &&
+        this.activeSessionUserId !== null
+      ) {
+        if (typeof client.auth?.getUser === 'function') {
+          const userRes = await client.auth.getUser().catch(() => null);
+          const fallbackId = userRes?.data?.user?.id ?? null;
+          if (!fallbackId || fallbackId !== expectedUserId) {
+            return false;
+          }
+        } else {
+          return false;
+        }
+      }
+    }
+    return (
+      this.sessionEpoch === expectedSessionEpoch &&
+      (this.activeSessionUserId === null || this.activeSessionUserId === expectedUserId)
+    );
+  }
 
   private demoRepository() {
     this.fallbackRepo ??= import('./InMemoryDemoFacade').then((module) =>
@@ -220,28 +340,31 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
   private async requireAuthenticatedUser() {
     const client = await this.getClient();
     if (typeof client.auth?.getSession === 'function') {
-      const { data: sessionData, error: sessionError } = await client.auth.getSession();
-      if (!sessionError && sessionData?.session?.user) {
-        const sessionUser = sessionData.session.user;
-        if (this.cachedProfile && this.cachedProfile.id !== sessionUser.id) {
-          this.cachedProfile = null;
-          this.lastDeltaIdempotencyKey = null;
-        }
+      const sessionRes = await client.auth.getSession();
+      if (sessionRes && !sessionRes.error && sessionRes.data?.session?.user) {
+        const sessionUser = sessionRes.data.session.user;
+        this.syncActiveSessionUser(sessionUser.id);
         return sessionUser;
       }
     }
     const { data, error } = await client.auth.getUser();
     if (error) throw error;
     if (!data.user) throw new Error('Autentifikatsiyadan o‘tilmagan.');
-    if (this.cachedProfile && this.cachedProfile.id !== data.user.id) {
-      this.cachedProfile = null;
-      this.lastDeltaIdempotencyKey = null;
-    }
+    this.syncActiveSessionUser(data.user.id);
     return data.user;
   }
 
   getCachedProfile(): LearnerProfile | null {
     if (isDemoRuntimeActive() || !isSupabaseConfigured) return null;
+    if (!this.cachedProfile) return null;
+    if (
+      this.activeSessionUserId !== null &&
+      this.cachedProfile.id !== this.activeSessionUserId
+    ) {
+      this.cachedProfile = null;
+      this.lastDeltaIdempotencyKey = null;
+      return null;
+    }
     return this.cachedProfile;
   }
 
@@ -253,16 +376,25 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
       xpAwarded?: number;
       totalXp?: number;
       totalAttempts?: number;
+      effectiveAttemptCount?: number;
+      streakDays?: number;
+      lastActiveDate?: string;
       alreadyProcessed?: boolean;
       idempotencyKey?: string;
     },
   ): LearnerProfile | null {
-    if (!this.cachedProfile) return null;
+    const prev = this.getCachedProfile();
+    if (!prev) {
+      this.mutationEpoch += 1;
+      this.inFlightProfile = undefined;
+      return null;
+    }
     const cleanKey = typeof delta.idempotencyKey === 'string' ? delta.idempotencyKey.trim() : '';
     if (cleanKey && cleanKey === this.lastDeltaIdempotencyKey) {
-      return this.cachedProfile;
+      return prev;
     }
-    const prev = this.cachedProfile;
+    this.mutationEpoch += 1;
+    this.inFlightProfile = undefined;
     const prevCourseScores = prev.scoresByCourse[courseId] ?? {};
     const prevSkill = prevCourseScores[skillId];
     const resolvedScore =
@@ -271,30 +403,34 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
         : prevSkill?.score;
     const isReplay = delta.alreadyProcessed === true;
     const nextAttemptCount =
-      typeof delta.totalAttempts === 'number' &&
-      Number.isFinite(delta.totalAttempts) &&
-      delta.totalAttempts > 0
-        ? Math.max(1, Math.trunc(delta.totalAttempts))
-        : isReplay
-          ? Math.max(1, prevSkill?.attemptCount ?? 1)
-          : (prevSkill?.attemptCount ?? 0) + 1;
+      typeof delta.effectiveAttemptCount === 'number' &&
+      Number.isFinite(delta.effectiveAttemptCount) &&
+      delta.effectiveAttemptCount > 0
+        ? Math.max(1, Math.trunc(delta.effectiveAttemptCount))
+        : typeof delta.totalAttempts === 'number' &&
+            Number.isFinite(delta.totalAttempts) &&
+            delta.totalAttempts > 0
+          ? Math.max(1, prevSkill?.attemptCount ?? 0, Math.trunc(delta.totalAttempts))
+          : isReplay
+            ? Math.max(1, prevSkill?.attemptCount ?? 1)
+            : (prevSkill?.attemptCount ?? 0) + 1;
     const nextScoresByCourse =
       resolvedScore !== undefined
         ? {
             ...prev.scoresByCourse,
-            [courseId]: {
+            [courseId]: recomputeCourseWeakestFocus({
               ...prevCourseScores,
               [skillId]: {
                 skillId,
                 courseId,
                 score: resolvedScore,
                 lastUpdated: Date.now(),
-                masteryLevel: SkillScoringEngine.getMasteryLevel(resolvedScore),
-                isWeakestFocus: prevSkill?.isWeakestFocus ?? false,
+                masteryLevel: SkillScoringEngine.getMasteryLevel(resolvedScore, nextAttemptCount),
+                isWeakestFocus: false,
                 attemptCount: nextAttemptCount,
                 confidence: SkillScoringEngine.computeConfidence(nextAttemptCount),
               },
-            },
+            }),
           }
         : prev.scoresByCourse;
     const nextXp =
@@ -303,9 +439,28 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
         : isReplay
           ? prev.xp
           : prev.xp + (typeof delta.xpAwarded === 'number' ? delta.xpAwarded : 0);
+    const today = learningDate(0);
+    const yesterday = learningDate(1);
+    const prevLast = (prev.lastActiveDate || '').slice(0, 10);
+    const nextStreakDays = isReplay
+      ? prev.streakDays
+      : typeof delta.streakDays === 'number' && Number.isFinite(delta.streakDays)
+        ? Math.max(0, Math.trunc(delta.streakDays))
+        : prevLast === today
+          ? Math.max(prev.streakDays, 1)
+          : prevLast === yesterday
+            ? prev.streakDays + 1
+            : 1;
+    const nextLastActiveDate = isReplay
+      ? prev.lastActiveDate
+      : typeof delta.lastActiveDate === 'string' && delta.lastActiveDate.trim()
+        ? delta.lastActiveDate.trim().slice(0, 10)
+        : today;
     this.cachedProfile = {
       ...prev,
       xp: nextXp,
+      streakDays: nextStreakDays,
+      lastActiveDate: nextLastActiveDate,
       scoresByCourse: nextScoresByCourse,
     };
     if (cleanKey) {
@@ -336,7 +491,14 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
 
   private async fetchProfileFromServer(): Promise<LearnerProfile> {
     try {
+      const initialSessionEpoch = this.sessionEpoch;
       const user = await this.requireAuthenticatedUser();
+      const expectedSessionEpoch = this.sessionEpoch;
+      const expectedMutationEpoch = this.mutationEpoch;
+      const expectedUserId = user.id;
+      if (expectedSessionEpoch !== initialSessionEpoch && this.activeSessionUserId !== expectedUserId) {
+        throw staleProfileUpdateError();
+      }
       const client = await this.getClient();
 
       // Fetch user profile from public.profiles table
@@ -432,21 +594,18 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
       const completedLessonIds = (progressRows || []).map((row) => row.lesson_id);
       let completedNodeIds = [...completedLessonIds];
       if (completedLessonIds.length > 0) {
-        const rpcNodeIds =
-          !completedNodesRpc.error && Array.isArray(completedNodesRpc.data)
-            ? (completedNodesRpc.data as unknown[])
-                .map((entry) =>
-                  typeof entry === 'string'
-                    ? entry
-                    : isPlainRecord(entry) && typeof entry.node_id === 'string'
-                      ? entry.node_id
-                      : isPlainRecord(entry) && typeof entry.id === 'string'
-                        ? entry.id
-                        : '',
-                )
-                .filter((id) => id.length > 0)
-            : [];
-        if (rpcNodeIds.length > 0) {
+        if (!completedNodesRpc.error && Array.isArray(completedNodesRpc.data)) {
+          const rpcNodeIds = (completedNodesRpc.data as unknown[])
+            .map((entry) =>
+              typeof entry === 'string'
+                ? entry
+                : isPlainRecord(entry) && typeof entry.node_id === 'string'
+                  ? entry.node_id
+                  : isPlainRecord(entry) && typeof entry.id === 'string'
+                    ? entry.id
+                    : '',
+            )
+            .filter((id) => id.length > 0);
           completedNodeIds = [...new Set([...completedNodeIds, ...rpcNodeIds])];
         } else {
           // Safe constant-URL fallback when RPC is unavailable in table-only test mocks
@@ -459,6 +618,7 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
               .from('roadmap_nodes')
               .select('id, target_lesson_id')
               .eq('is_active', true)
+              .eq('is_archived', false)
               .order('id', { ascending: true }) as never,
           );
           completedNodeIds = [
@@ -537,12 +697,19 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
                 : typeof entry.attempt_count === 'number'
                   ? entry.attempt_count
                   : undefined;
+            const rawMastery = entry.masteryLevel ?? entry.mastery_level;
             parsedCourseMap[sid] = {
               skillId: sid,
               courseId: cid,
               score: scoreVal,
               lastUpdated: typeof entry.lastUpdated === 'number' ? entry.lastUpdated : new Date(learnerData?.updated_at || Date.now()).getTime(),
-              masteryLevel: SkillScoringEngine.getMasteryLevel(scoreVal),
+              masteryLevel:
+                rawMastery === 'mastered' ||
+                rawMastery === 'proficient' ||
+                rawMastery === 'developing' ||
+                rawMastery === 'needs_remediation'
+                  ? rawMastery
+                  : SkillScoringEngine.getMasteryLevel(scoreVal, attCount),
               isWeakestFocus: Boolean(entry.isWeakestFocus ?? entry.is_weakest_focus),
               ...(attCount !== undefined ? { attemptCount: attCount, confidence: SkillScoringEngine.computeConfidence(attCount) } : {}),
             };
@@ -557,7 +724,17 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
       const mergedPlacementCefr = { ...(localPlacement.placementCefrByCourse ?? {}), ...dbPlacementCefr };
       const mergedPlacementSkillScores = { ...(localPlacement.placementSkillScoresByCourse ?? {}), ...dbPlacementSkillScores };
 
-      if (Object.keys(dbPlacementScore).length > 0 || Object.keys(dbPlacementCefr).length > 0 || Object.keys(dbPlacementSkillScores).length > 0) {
+      if (!(await this.verifySameSession(expectedSessionEpoch, expectedUserId))) {
+        throw staleProfileUpdateError();
+      }
+      const isMutationCurrent = this.mutationEpoch === expectedMutationEpoch;
+
+      if (
+        isMutationCurrent &&
+        (Object.keys(dbPlacementScore).length > 0 ||
+          Object.keys(dbPlacementCefr).length > 0 ||
+          Object.keys(dbPlacementSkillScores).length > 0)
+      ) {
         writeLocalPlacementMeta(user.id, {
           placementScoreByCourse: mergedPlacementScore,
           placementCefrByCourse: mergedPlacementCefr,
@@ -617,7 +794,7 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
       const localSrs = readLocalFlashcardSrs(user.id);
       const serverSrs = sanitizeFlashcardSrsByCourse(extendedLearnerData?.flashcard_srs_by_course);
       const mergedSrs = mergeFlashcardSrsByCourse(localSrs, serverSrs);
-      if (Object.keys(serverSrs).length > 0) {
+      if (this.mutationEpoch === expectedMutationEpoch && Object.keys(serverSrs).length > 0) {
         writeLocalFlashcardSrs(user.id, mergedSrs);
       }
 
@@ -661,11 +838,20 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
         flashcardSrsByCourse: mergedSrs,
         createdAt: new Date(learnerData?.created_at || Date.now()).getTime(),
       };
+      if (!(await this.verifySameSession(expectedSessionEpoch, expectedUserId))) {
+        throw staleProfileUpdateError();
+      }
+      if (this.mutationEpoch !== expectedMutationEpoch) {
+        const newerCached = this.getCachedProfile();
+        return newerCached && newerCached.id === expectedUserId ? newerCached : builtProfile;
+      }
       this.cachedProfile = builtProfile;
       this.lastDeltaIdempotencyKey = null;
       return builtProfile;
     } catch (err) {
-      console.warn('Error fetching Supabase learner profile:', err);
+      if (!(err instanceof Error && err.name === 'AbortError')) {
+        console.warn('Error fetching Supabase learner profile:', err);
+      }
       throw err;
     }
   }
@@ -684,8 +870,13 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
     try {
       ensureCurrent();
       const user = await this.requireAuthenticatedUser();
+      const expectedSessionEpoch = this.sessionEpoch;
+      const expectedUserId = user.id;
       const client = await this.getClient();
       ensureCurrent();
+      if (!(await this.verifySameSession(expectedSessionEpoch, expectedUserId))) {
+        throw staleProfileUpdateError();
+      }
 
       const hasIdentityUpdate =
         updates.name !== undefined ||
@@ -698,6 +889,12 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
         (!options?.skipPreRead || hasIdentityUpdate ? await this.getProfile() : undefined);
 
       ensureCurrent();
+      if (!(await this.verifySameSession(expectedSessionEpoch, expectedUserId))) {
+        throw staleProfileUpdateError();
+      }
+
+      this.mutationEpoch += 1;
+      this.inFlightProfile = undefined;
 
       // Sync public.profiles if name/names/avatar are updated
       if (hasIdentityUpdate) {
@@ -724,16 +921,29 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
       if (updates.initialLevel !== undefined) preferences.initial_level = updates.initialLevel;
       if (updates.flashcardSrsByCourse !== undefined) {
         preferences.flashcard_srs_by_course = updates.flashcardSrsByCourse;
-        writeLocalFlashcardSrs(user.id, updates.flashcardSrsByCourse);
       }
       if (Object.keys(preferences).length > 0) {
         ensureCurrent();
+        if (!(await this.verifySameSession(expectedSessionEpoch, expectedUserId))) {
+          throw staleProfileUpdateError();
+        }
         const { error: learnerUpdateError } = await client.from('learner_profiles').upsert({
           user_id: user.id,
           ...preferences,
           updated_at: new Date().toISOString(),
         });
         if (learnerUpdateError) throw learnerUpdateError;
+      }
+
+      ensureCurrent();
+      if (!(await this.verifySameSession(expectedSessionEpoch, expectedUserId))) {
+        throw staleProfileUpdateError();
+      }
+      this.mutationEpoch += 1;
+      this.inFlightProfile = undefined;
+
+      if (updates.flashcardSrsByCourse !== undefined) {
+        writeLocalFlashcardSrs(user.id, updates.flashcardSrsByCourse);
       }
 
       if (
@@ -750,20 +960,25 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
         });
       }
 
-      if (options?.skipPreRead && options?.baseProfile) {
+      if (options?.skipPreRead && options?.baseProfile && options.baseProfile.id === expectedUserId) {
         const mergedProfile: LearnerProfile = {
           ...options.baseProfile,
           ...updates,
           updatedAt: Date.now(),
         };
         this.cachedProfile = mergedProfile;
+        this.lastDeltaIdempotencyKey = null;
         return mergedProfile;
       }
 
+      this.cachedProfile = null;
+      this.lastDeltaIdempotencyKey = null;
       // Report persisted values, never a locally merged success payload.
       return await this.getProfile();
     } catch (err) {
-      console.warn('Error updating Supabase learner profile:', err);
+      if (!(err instanceof Error && err.name === 'AbortError')) {
+        console.warn('Error updating Supabase learner profile:', err);
+      }
       throw err;
     }
   }
@@ -782,6 +997,7 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
       p_course_id: courseId, p_goal: goal, p_daily_minutes: dailyMinutes, p_level: initialLevel,
     });
     if (error) throw new Error(error.message);
+    this.invalidateProfileCache();
     return this.getProfile();
   }
 
@@ -798,8 +1014,7 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
         p_course_id: courseId,
       });
       if (error) throw error;
-      this.cachedProfile = null;
-      this.lastDeltaIdempotencyKey = null;
+      this.invalidateProfileCache();
     } catch (err) {
       console.warn('Error recalculating skill scores in Supabase:', err);
       throw err;
@@ -830,8 +1045,7 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
         ? error.message : 'Diagnostika bilan bog‘lanib bo‘lmadi. Qayta urinib ko‘ring.');
     }
     if (rawResult) {
-      this.cachedProfile = null;
-      this.lastDeltaIdempotencyKey = null;
+      this.invalidateProfileCache();
     }
     const rawAnswers = rawResult && Array.isArray(rawResult.answers) ? rawResult.answers : [];
     const review = rawAnswers.filter(isPlainRecord).map((a) => ({
@@ -859,12 +1073,19 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
           : typeof rawEntry.attemptCount === 'number'
             ? Math.trunc(rawEntry.attemptCount)
             : 2;
+        const rawMastery = rawEntry.mastery_level ?? rawEntry.masteryLevel;
         serverSkillScores[sid] = {
           skillId: sid,
           courseId,
           score: scoreVal,
           lastUpdated: Date.parse(completedAtRaw) || Date.now(),
-          masteryLevel: SkillScoringEngine.getMasteryLevel(scoreVal),
+          masteryLevel:
+            rawMastery === 'mastered' ||
+            rawMastery === 'proficient' ||
+            rawMastery === 'developing' ||
+            rawMastery === 'needs_remediation'
+              ? rawMastery
+              : SkillScoringEngine.getMasteryLevel(scoreVal, attCount),
           isWeakestFocus: Boolean(rawEntry.is_weakest_focus ?? rawEntry.isWeakestFocus),
           attemptCount: attCount,
           confidence: SkillScoringEngine.computeConfidence(attCount),
@@ -961,8 +1182,7 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
         p_course_id: resolvedCourseId,
       });
       if (error || data?.completed !== true) throw error || new Error('Dars yakuni serverda tasdiqlanmadi.');
-      this.cachedProfile = null;
-      this.lastDeltaIdempotencyKey = null;
+      this.invalidateProfileCache();
     } catch (err) {
       console.warn('Error marking lesson completed in Supabase:', err);
       throw err;
@@ -1004,8 +1224,7 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
       ) {
         throw new Error('Mustahkamlash server natijasi noto‘g‘ri.');
       }
-      this.cachedProfile = null;
-      this.lastDeltaIdempotencyKey = null;
+      this.invalidateProfileCache();
       return {
         oldScore: data.old_score,
         newScore: data.new_score,
@@ -1076,7 +1295,14 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
         xpAwarded: typeof data.xp_awarded === 'number' ? data.xp_awarded : 0,
         totalXp: typeof data.total_xp === 'number' ? data.total_xp : undefined,
         totalAttempts: typeof data.total_attempts === 'number' ? data.total_attempts : undefined,
+        effectiveAttemptCount:
+          typeof data.effective_attempt_count === 'number' ? data.effective_attempt_count : undefined,
         correctAttempts: typeof data.correct_attempts === 'number' ? data.correct_attempts : undefined,
+        streakDays: typeof data.streak_days === 'number' ? data.streak_days : undefined,
+        lastActiveDate:
+          typeof data.last_activity_date === 'string' && data.last_activity_date.trim()
+            ? data.last_activity_date.trim().slice(0, 10)
+            : undefined,
         alreadyProcessed: Boolean(data.already_processed),
       };
 
@@ -1128,9 +1354,9 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
     if (isDemoRuntimeActive() || !isSupabaseConfigured) return (await this.demoRepository()).recordAnswerAttempt(attempt);
 
     try {
+      const user = await this.requireAuthenticatedUser();
       const client = await this.getClient();
-      const { data: { user } } = await client.auth.getUser();
-      if (!user) throw new Error('Autentifikatsiyadan o‘tilmagan.');
+      const effectiveKey = attempt.idempotencyKey || generateAttemptUuid();
 
       // Invoke server-side RPC if available
       const { data, error } = await client.rpc('submit_answer_attempt', {
@@ -1141,10 +1367,26 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
         p_question_id: attempt.questionId,
         p_selected_index: attempt.selectedIndex,
         p_selected_text: attempt.selectedAnswer,
-        p_idempotency_key: attempt.idempotencyKey || generateAttemptUuid(),
+        p_idempotency_key: effectiveKey,
       });
 
       if (error || !data) throw new Error(error?.message || 'Javob serverda saqlanmadi.');
+
+      this.applyAnswerAttemptDelta(attempt.courseId, attempt.skillId, {
+        newSkillScore: typeof data.new_skill_score === 'number' ? data.new_skill_score : undefined,
+        xpAwarded: typeof data.xp_awarded === 'number' ? data.xp_awarded : undefined,
+        totalXp: typeof data.total_xp === 'number' ? data.total_xp : undefined,
+        totalAttempts: typeof data.total_attempts === 'number' ? data.total_attempts : undefined,
+        effectiveAttemptCount:
+          typeof data.effective_attempt_count === 'number' ? data.effective_attempt_count : undefined,
+        streakDays: typeof data.streak_days === 'number' ? data.streak_days : undefined,
+        lastActiveDate:
+          typeof data.last_activity_date === 'string' && data.last_activity_date.trim()
+            ? data.last_activity_date.trim().slice(0, 10)
+            : undefined,
+        alreadyProcessed: Boolean(data.already_processed),
+        idempotencyKey: effectiveKey,
+      });
 
       return {
         ...attempt,
@@ -1256,8 +1498,7 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
       p_action_key: actionIdempotencyKey || `xp_${Date.now()}`,
     });
     if (error || !data) throw error || new Error('XP serverda saqlanmadi.');
-    this.cachedProfile = null;
-    this.lastDeltaIdempotencyKey = null;
+    this.invalidateProfileCache();
     return Number(data.xp || 0);
   }
 
@@ -1268,8 +1509,7 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
       p_activity_date: dateStr || null,
     });
     if (error || !data) throw error || new Error('Kunlik faollik serverda saqlanmadi.');
-    this.cachedProfile = null;
-    this.lastDeltaIdempotencyKey = null;
+    this.invalidateProfileCache();
     return Number(data.streak_days || 0);
   }
 
@@ -1284,22 +1524,49 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
     rating: 'need_practice' | 'remembered',
     intervalsDays?: readonly number[],
   ): Promise<LearnerProfile> {
+    if (isDemoRuntimeActive() || !isSupabaseConfigured) {
+      return (await this.demoRepository()).recordFlashcardSrs(courseId, cardId, rating, intervalsDays);
+    }
+    const initialSessionEpoch = this.sessionEpoch;
+    const expectedUserId =
+      this.getCachedProfile()?.id ?? (await this.requireAuthenticatedUser()).id;
+    const expectedSessionEpoch = this.sessionEpoch;
+    if (
+      expectedSessionEpoch !== initialSessionEpoch &&
+      this.activeSessionUserId !== expectedUserId
+    ) {
+      throw staleProfileUpdateError();
+    }
+
     const run = async (): Promise<LearnerProfile> => {
       if (isDemoRuntimeActive() || !isSupabaseConfigured) {
         return (await this.demoRepository()).recordFlashcardSrs(courseId, cardId, rating, intervalsDays);
       }
-      const profile = this.cachedProfile ?? (await this.getProfile());
+      if (!(await this.verifySameSession(expectedSessionEpoch, expectedUserId))) {
+        throw staleProfileUpdateError();
+      }
+      const cached = this.getCachedProfile();
+      const profile =
+        cached && cached.id === expectedUserId ? cached : await this.getProfile();
+      if (
+        profile.id !== expectedUserId ||
+        !(await this.verifySameSession(expectedSessionEpoch, expectedUserId))
+      ) {
+        throw staleProfileUpdateError();
+      }
       const client = await this.getClient();
-      const localSrs = readLocalFlashcardSrs(profile.id);
+      const localSrs = readLocalFlashcardSrs(expectedUserId);
       const mergedBase = mergeFlashcardSrsByCourse(localSrs, profile.flashcardSrsByCourse ?? {});
       const byCourse = { ...mergedBase };
       const courseDeck = { ...(byCourse[courseId] ?? {}) };
       courseDeck[cardId] = computeNextFlashcardSrs(courseDeck[cardId], cardId, rating, new Date(), intervalsDays);
       byCourse[courseId] = courseDeck;
-      writeLocalFlashcardSrs(profile.id, byCourse);
+      writeLocalFlashcardSrs(expectedUserId, byCourse);
+      this.mutationEpoch += 1;
+      this.inFlightProfile = undefined;
       try {
         const { error: srsError } = await client.from('learner_profiles').upsert({
-          user_id: profile.id,
+          user_id: expectedUserId,
           flashcard_srs_by_course: byCourse as never,
           updated_at: new Date().toISOString(),
         });
@@ -1310,7 +1577,10 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
         console.warn('Exception persisting flashcard SRS to Supabase:', err);
       }
       const updatedProfile: LearnerProfile = { ...profile, flashcardSrsByCourse: byCourse };
-      if (this.cachedProfile?.id === profile.id) {
+      if (
+        (await this.verifySameSession(expectedSessionEpoch, expectedUserId)) &&
+        this.cachedProfile?.id === expectedUserId
+      ) {
         this.cachedProfile = updatedProfile;
       }
       return updatedProfile;
@@ -1322,6 +1592,9 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
   }
 
   clearSessionState(): void {
+    this.sessionEpoch += 1;
+    this.mutationEpoch += 1;
+    this.activeSessionUserId = null;
     this.fallbackRepo = undefined;
     this.inFlightProfile = undefined;
     this.cachedProfile = null;
@@ -1338,4 +1611,10 @@ export const supabaseLearnerRepository = new SupabaseLearnerRepository();
 
 registerSessionResetHandler(() => {
   supabaseLearnerRepository.clearSessionState();
+});
+registerLearnerIdentitySyncHandler((identity) => {
+  supabaseLearnerRepository.syncIdentityId(identity.id);
+});
+registerSessionHeartbeatHandler((heartbeatPayload) => {
+  supabaseLearnerRepository.notifySessionHeartbeat(heartbeatPayload);
 });

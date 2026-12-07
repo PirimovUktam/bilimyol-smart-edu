@@ -46,7 +46,8 @@ async function getLearnerRepository(): Promise<LearnerRepoLike> {
 interface LearnerState {
   profile: LearnerProfile | null;
   isLoading: boolean;
-  loadProfile: () => Promise<void>;
+  loadProfile: (options?: { preferCached?: boolean }) => Promise<void>;
+  syncProfileSnapshot: (nextProfile: LearnerProfile) => void;
   setSelectedCourse: (courseId: string, isCurrent?: () => boolean) => Promise<void>;
   saveStudyPreferences: (goal: OnboardingGoal, dailyMinutes: DailyTimeCommitment) => Promise<void>;
   saveCourseLearningPlan: (courseId: string, goal: OnboardingGoal, dailyMinutes: DailyTimeCommitment,
@@ -117,11 +118,44 @@ export const useLearnerStore = create<LearnerState>((set, get) => {
     profile: null,
     isLoading: false,
 
-    loadProfile: async () => {
+    loadProfile: async (options) => {
+      if (options?.preferCached) {
+        const syncRepo = getActiveLearnerRepositorySync();
+        const cached =
+          syncRepo &&
+          'getCachedProfile' in syncRepo &&
+          typeof syncRepo.getCachedProfile === 'function'
+            ? syncRepo.getCachedProfile()
+            : null;
+        if (cached) {
+          const current = get().profile;
+          if (!current || current.id === cached.id) {
+            writeRevision += 1;
+            set({ profile: cached, isLoading: false });
+            return;
+          }
+        }
+      }
       await applyRead(async () => {
         const repo = getActiveLearnerRepositorySync() ?? (await getLearnerRepository());
+        if (options?.preferCached) {
+          const cached =
+            'getCachedProfile' in repo && typeof repo.getCachedProfile === 'function'
+              ? repo.getCachedProfile()
+              : null;
+          if (cached) return cached;
+        }
         return repo.getProfile();
       }, true);
+    },
+
+    syncProfileSnapshot: (nextProfile: LearnerProfile) => {
+      const current = get().profile;
+      if (current && current.id !== nextProfile.id) {
+        return;
+      }
+      writeRevision += 1;
+      set({ profile: nextProfile, isLoading: false });
     },
 
     setSelectedCourse: async (courseId: string, isCurrent) => {
@@ -173,7 +207,11 @@ export const useLearnerStore = create<LearnerState>((set, get) => {
         );
         if (sessionEpoch !== expectedEpoch) return;
         set((state) => {
-          if (!state.profile || state.profile.id !== updatedProfile.id) {
+          if (state.profile && state.profile.id !== updatedProfile.id) {
+            return state;
+          }
+          writeRevision += 1;
+          if (!state.profile) {
             return { profile: updatedProfile };
           }
           const mergedSrsByCourse = {

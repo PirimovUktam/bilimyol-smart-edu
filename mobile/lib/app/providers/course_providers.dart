@@ -84,17 +84,20 @@ class CourseStateNotifier extends StateNotifier<CourseState> {
     state = state.copyWith(isLoading: true);
     try {
       final courseRepo = ref.read(courseRepositoryProvider);
-      final allCourses = await courseRepo.getAllCourses();
-      if (!mounted || generation != _initGeneration) return;
-
-      // Restore the persisted course selection (server/local profile truth)
-      // instead of always resetting to courses[0].
       final learnerRepo = ref.read(learnerRepositoryProvider);
       final cached = learnerRepo is LearnerProfileCacheCapable
           ? (learnerRepo as LearnerProfileCacheCapable).cachedProfile
           : null;
-      final profile = cached ?? await learnerRepo.getProfile();
+      final initResults = await Future.wait<Object>([
+        courseRepo.getAllCourses(),
+        cached != null ? Future.value(cached) : learnerRepo.getProfile(),
+      ]);
       if (!mounted || generation != _initGeneration) return;
+
+      // Restore the persisted course selection (server/local profile truth)
+      // instead of always resetting to courses[0].
+      final allCourses = initResults[0] as List<Course>;
+      final profile = initResults[1] as LearnerProfile;
       final selectedId = profile.selectedCourseId;
       final active = selectedId.isEmpty
           ? null

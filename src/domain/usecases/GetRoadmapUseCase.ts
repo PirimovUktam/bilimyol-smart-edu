@@ -10,7 +10,10 @@ export class GetRoadmapUseCase {
   ) {}
 
   async execute(courseId: string): Promise<LearningPath> {
-    const profilePromise = this.learnerRepo.getProfile();
+    const cachedProfile = this.learnerRepo.getCachedProfile?.() ?? null;
+    const profilePromise = cachedProfile
+      ? Promise.resolve(cachedProfile)
+      : this.learnerRepo.getProfile();
     profilePromise.catch(() => undefined);
     const baseNodes = await this.lessonRepo.getBaseRoadmapNodes(courseId);
     if (baseNodes.some((node) => node.mastery)) {

@@ -16,6 +16,9 @@ class LessonAnswerResult {
   final int xpAwarded;
   final int? totalXp;
   final int? totalAttempts;
+  final int? effectiveAttemptCount;
+  final int? streakDays;
+  final String? lastActiveDate;
   final bool alreadyProcessed;
   final String? idempotencyKey;
 
@@ -29,6 +32,9 @@ class LessonAnswerResult {
     this.xpAwarded = 0,
     this.totalXp,
     this.totalAttempts,
+    this.effectiveAttemptCount,
+    this.streakDays,
+    this.lastActiveDate,
     this.alreadyProcessed = false,
     this.idempotencyKey,
   });
@@ -98,6 +104,9 @@ class SubmitLessonAnswerUseCase {
         xpAwarded: attempt.xpAwarded,
         totalXp: attempt.totalXp,
         totalAttempts: attempt.totalAttempts,
+        effectiveAttemptCount: attempt.effectiveAttemptCount,
+        streakDays: attempt.streakDays,
+        lastActiveDate: attempt.lastActiveDate,
         alreadyProcessed: attempt.alreadyProcessed,
         idempotencyKey: attempt.idempotencyKey ?? resolvedKey,
       );
@@ -160,6 +169,9 @@ class SubmitLessonAnswerUseCase {
         xpAwarded: attempt.xpAwarded,
         totalXp: attempt.totalXp,
         totalAttempts: attempt.totalAttempts,
+        effectiveAttemptCount: attempt.effectiveAttemptCount,
+        streakDays: attempt.streakDays,
+        lastActiveDate: attempt.lastActiveDate,
         alreadyProcessed: attempt.alreadyProcessed,
         idempotencyKey: attempt.idempotencyKey ?? resolvedKey,
       );
@@ -209,6 +221,9 @@ class SubmitLessonAnswerUseCase {
         xpAwarded: attempt.xpAwarded,
         totalXp: attempt.totalXp,
         totalAttempts: attempt.totalAttempts,
+        effectiveAttemptCount: attempt.effectiveAttemptCount,
+        streakDays: attempt.streakDays,
+        lastActiveDate: attempt.lastActiveDate,
         alreadyProcessed: attempt.alreadyProcessed,
         idempotencyKey: attempt.idempotencyKey ?? resolvedKey,
       );
@@ -241,6 +256,9 @@ class SubmitLessonAnswerUseCase {
         xpAwarded: attempt.xpAwarded,
         totalXp: attempt.totalXp,
         totalAttempts: attempt.totalAttempts,
+        effectiveAttemptCount: attempt.effectiveAttemptCount,
+        streakDays: attempt.streakDays,
+        lastActiveDate: attempt.lastActiveDate,
         alreadyProcessed: attempt.alreadyProcessed,
         idempotencyKey: attempt.idempotencyKey ?? resolvedKey,
       );
@@ -287,6 +305,9 @@ class SubmitLessonAnswerUseCase {
       xpAwarded: attempt.xpAwarded,
       totalXp: attempt.totalXp,
       totalAttempts: attempt.totalAttempts,
+      effectiveAttemptCount: attempt.effectiveAttemptCount,
+      streakDays: attempt.streakDays,
+      lastActiveDate: attempt.lastActiveDate,
       alreadyProcessed: attempt.alreadyProcessed,
       idempotencyKey: attempt.idempotencyKey ?? resolvedKey,
     );

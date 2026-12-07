@@ -57,7 +57,7 @@ export function getServiceSupabaseClient(
   serviceClientsCreatedCount += 1;
   cachedServiceClientKey = cacheKey;
   cachedServiceClient = createClient(supabaseUrl, supabaseServiceKey, {
-    auth: { persistSession: false, autoRefreshToken: false },
+    auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false },
     global: {
       fetch: (input: RequestInfo | URL, init?: RequestInit) => globalThis.fetch(input, init),
     },
@@ -72,8 +72,11 @@ function createLearnerSupabaseClient(
 ): SupabaseClient {
   learnerClientsCreatedCount += 1;
   return createClient(supabaseUrl, anonKey, {
-    global: { headers: { Authorization: `Bearer ${token}` } },
-    auth: { persistSession: false, autoRefreshToken: false },
+    global: {
+      headers: { Authorization: `Bearer ${token}` },
+      fetch: (input: RequestInfo | URL, init?: RequestInit) => globalThis.fetch(input, init),
+    },
+    auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false },
   });
 }
 

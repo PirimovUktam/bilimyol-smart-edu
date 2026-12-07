@@ -68,6 +68,9 @@ export interface SubmitAnswerAttemptResult {
   totalXp?: number;
   totalAttempts?: number;
   correctAttempts?: number;
+  effectiveAttemptCount?: number;
+  streakDays?: number;
+  lastActiveDate?: string;
   alreadyProcessed?: boolean;
 }
 
@@ -115,6 +118,7 @@ export interface ILearnerRepository {
   /** Reinforcement RPCs persist authoritative scores, rewards and completion. */
   readonly supportsServerReinforcementPersistence?: boolean;
   getCachedProfile?(): LearnerProfile | null;
+  invalidateProfileCache?(): void;
   applyAnswerAttemptDelta?(
     courseId: string,
     skillId: string,
@@ -123,6 +127,9 @@ export interface ILearnerRepository {
       xpAwarded?: number;
       totalXp?: number;
       totalAttempts?: number;
+      effectiveAttemptCount?: number;
+      streakDays?: number;
+      lastActiveDate?: string;
       alreadyProcessed?: boolean;
       idempotencyKey?: string;
     },

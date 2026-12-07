@@ -293,7 +293,13 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
               }
               if (ref.read(lessonSessionNotifierProvider).lesson?.id ==
                   lessonId) {
-                context.push('/lesson');
+                await context.push('/lesson');
+                if (context.mounted) {
+                  ref
+                      .read(lessonSessionNotifierProvider.notifier)
+                      .syncRoadmapOnLessonExitIfNeeded()
+                      .ignore();
+                }
               } else {
                 ScaffoldMessenger.of(context).showSnackBar(
                   SnackBar(content: Text(s.lessonLoadFailed)),

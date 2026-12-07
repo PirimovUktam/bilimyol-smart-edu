@@ -429,6 +429,10 @@ export interface Database {
         Args: Record<PropertyKey, never>;
         Returns: string[];
       };
+      unlocked_math_lesson_ids_arr: {
+        Args: Record<PropertyKey, never>;
+        Returns: string[];
+      };
     };
     Enums: Record<string, never>;
     CompositeTypes: Record<string, never>;

@@ -1,7 +1,9 @@
 import { Lesson, isFormativeAILesson } from '@/domain/entities/Lesson';
 import { Question } from '@/domain/entities/Question';
 import { SubmitLessonAnswerUseCase, type LessonAnswerResult } from '@/domain/usecases/SubmitLessonAnswerUseCase';
+import { SkillScore } from '@/domain/entities/SkillScore';
 import { SkillScoringEngine } from '@/domain/personalization/SkillScoringEngine';
+import { learningDate } from '@/core/utils/learningDate';
 import { usePreferences } from '@/core/preferences/preferences';
 import { supabaseLearnerRepository } from '@/data/repositories/SupabaseLearnerRepository';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
@@ -123,7 +125,7 @@ export async function executeLessonSubmission(
     }
     const repoPatched = supabaseLearnerRepository.getCachedProfile();
     if (repoPatched && repoPatched.id === existingProfile.id) {
-      useLearnerStore.setState({ profile: repoPatched, isLoading: false });
+      useLearnerStore.getState().syncProfileSnapshot(repoPatched);
       return true;
     }
     const clampedScore = SkillScoringEngine.clampScore(res.newSkillScore);
@@ -131,38 +133,80 @@ export async function executeLessonSubmission(
     const prevSkill = prevCourseScores[question.skillId];
     const isReplay = res.alreadyProcessed === true;
     const nextAttemptCount =
-      typeof res.totalAttempts === 'number' && Number.isFinite(res.totalAttempts) && res.totalAttempts > 0
-        ? Math.max(1, Math.trunc(res.totalAttempts))
-        : isReplay
-          ? Math.max(1, prevSkill?.attemptCount ?? 1)
-          : (prevSkill?.attemptCount ?? 0) + 1;
+      typeof res.effectiveAttemptCount === 'number' &&
+      Number.isFinite(res.effectiveAttemptCount) &&
+      res.effectiveAttemptCount > 0
+        ? Math.max(1, Math.trunc(res.effectiveAttemptCount))
+        : typeof res.totalAttempts === 'number' &&
+            Number.isFinite(res.totalAttempts) &&
+            res.totalAttempts > 0
+          ? Math.max(1, prevSkill?.attemptCount ?? 0, Math.trunc(res.totalAttempts))
+          : isReplay
+            ? Math.max(1, prevSkill?.attemptCount ?? 1)
+            : (prevSkill?.attemptCount ?? 0) + 1;
     const nextXp =
       typeof res.totalXp === 'number' && Number.isFinite(res.totalXp)
         ? res.totalXp
         : isReplay
           ? existingProfile.xp
           : existingProfile.xp + (typeof res.xpAwarded === 'number' ? res.xpAwarded : 0);
+    const today = learningDate(0);
+    const yesterday = learningDate(1);
+    const prevLast = (existingProfile.lastActiveDate || '').slice(0, 10);
+    const nextStreakDays = isReplay
+      ? existingProfile.streakDays
+      : typeof res.streakDays === 'number' && Number.isFinite(res.streakDays)
+        ? Math.max(0, Math.trunc(res.streakDays))
+        : prevLast === today
+          ? Math.max(existingProfile.streakDays, 1)
+          : prevLast === yesterday
+            ? existingProfile.streakDays + 1
+            : 1;
+    const nextLastActiveDate = isReplay
+      ? existingProfile.lastActiveDate
+      : typeof res.lastActiveDate === 'string' && res.lastActiveDate.trim()
+        ? res.lastActiveDate.trim().slice(0, 10)
+        : today;
+    const rawCourseScores: Record<string, SkillScore> = {
+      ...prevCourseScores,
+      [question.skillId]: {
+        skillId: question.skillId,
+        courseId: currentLesson.courseId,
+        score: clampedScore,
+        lastUpdated: Date.now(),
+        masteryLevel: SkillScoringEngine.getMasteryLevel(clampedScore, nextAttemptCount),
+        isWeakestFocus: false,
+        attemptCount: nextAttemptCount,
+        confidence: SkillScoringEngine.computeConfidence(nextAttemptCount),
+      },
+    };
+    const sortedSkillIds = Object.keys(rawCourseScores).sort();
+    let minScore = 101;
+    let weakestSkillId: string | null = null;
+    for (const sid of sortedSkillIds) {
+      if (rawCourseScores[sid].score < minScore) {
+        minScore = rawCourseScores[sid].score;
+        weakestSkillId = sid;
+      }
+    }
+    const nextCourseScores: Record<string, SkillScore> = {};
+    for (const [sid, entry] of Object.entries(rawCourseScores)) {
+      nextCourseScores[sid] = {
+        ...entry,
+        isWeakestFocus: minScore < 80 && sid === weakestSkillId,
+      };
+    }
     const patchedProfile = {
       ...existingProfile,
       xp: nextXp,
+      streakDays: nextStreakDays,
+      lastActiveDate: nextLastActiveDate,
       scoresByCourse: {
         ...existingProfile.scoresByCourse,
-        [currentLesson.courseId]: {
-          ...prevCourseScores,
-          [question.skillId]: {
-            skillId: question.skillId,
-            courseId: currentLesson.courseId,
-            score: clampedScore,
-            lastUpdated: Date.now(),
-            masteryLevel: SkillScoringEngine.getMasteryLevel(clampedScore),
-            isWeakestFocus: prevSkill?.isWeakestFocus ?? false,
-            attemptCount: nextAttemptCount,
-            confidence: SkillScoringEngine.computeConfidence(nextAttemptCount),
-          },
-        },
+        [currentLesson.courseId]: nextCourseScores,
       },
     };
-    useLearnerStore.setState({ profile: patchedProfile, isLoading: false });
+    useLearnerStore.getState().syncProfileSnapshot(patchedProfile);
     return true;
   };
 
@@ -176,7 +220,7 @@ export async function executeLessonSubmission(
     ) {
       throw new Error('Dars yakuni profilda tasdiqlanmadi. Qayta urinib ko‘ring.');
     }
-    useLearnerStore.setState({ profile, isLoading: false });
+    useLearnerStore.getState().syncProfileSnapshot(profile);
     if (expectCompletion && isCurrent()) {
       const { useRoadmapStore } = await import('@/app/store/useRoadmapStore');
       await useRoadmapStore.getState().loadRoadmap(currentLesson.courseId).catch(() => undefined);

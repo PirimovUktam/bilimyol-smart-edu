@@ -270,6 +270,10 @@ class _InteractiveLessonScreenState
 
   void _exitLessonToCallerOrRoadmap(BuildContext context) {
     _flushCurrentHeartbeat();
+    ref
+        .read(lessonSessionNotifierProvider.notifier)
+        .syncRoadmapOnLessonExitIfNeeded()
+        .ignore();
     ScaffoldMessenger.of(context).clearSnackBars();
     if (context.canPop()) {
       final matches =
