@@ -301,13 +301,22 @@ export async function executeLessonSubmission(
       markPendingAttemptGraded(pending, { lessonResult: result });
     }
 
+    const validQuestionIds = collectLessonQuestionIds(currentLesson);
+    const mergeAttemptedQuestionIds = (extraIds: readonly string[]): string[] => {
+      const persistedAttempted = readPersistedAttemptedQuestionIds(
+        accountScope,
+        currentLesson.courseId,
+        currentLesson.id,
+        validQuestionIds,
+      );
+      return [...new Set([...getState().attemptedQuestionIds, ...persistedAttempted, ...extraIds])];
+    };
+
     if (result.isCorrect) {
       const existingIds = getState().answeredQuestionIds;
       const answeredQuestionIds = existingIds.includes(question.id)
         ? existingIds
         : [...existingIds, question.id];
-      const existingAttempted = getState().attemptedQuestionIds;
-      const attemptedQuestionIds = [...new Set([...existingAttempted, ...answeredQuestionIds])];
       writePersistedAnsweredQuestionIds(
         accountScope,
         currentLesson.courseId,
@@ -327,10 +336,11 @@ export async function executeLessonSubmission(
         await refreshProfile(!isFormative && completed);
       }
       if (!isCurrent()) return null;
+      const attemptedQuestionIds = mergeAttemptedQuestionIds(answeredQuestionIds);
       clearPendingAttempt(accountScope, currentLesson.courseId, currentLesson.id, question.id);
       if (completed) {
         clearPersistedLessonProgress(accountScope, currentLesson.courseId, currentLesson.id, [
-          ...collectLessonQuestionIds(currentLesson),
+          ...validQuestionIds,
         ]);
         clearLessonPosition(learnerId, currentLesson);
       }
@@ -347,15 +357,12 @@ export async function executeLessonSubmission(
         error: null,
       });
     } else {
-      const existingAttempted = getState().attemptedQuestionIds;
-      const attemptedQuestionIds = existingAttempted.includes(question.id)
-        ? existingAttempted
-        : [...existingAttempted, question.id];
+      const nextAttemptedQuestionIds = mergeAttemptedQuestionIds([question.id]);
       writePersistedAttemptedQuestionIds(
         accountScope,
         currentLesson.courseId,
         currentLesson.id,
-        attemptedQuestionIds,
+        nextAttemptedQuestionIds,
       );
       if (!applyLocalAttemptDelta(result)) {
         await refreshProfile();
@@ -363,6 +370,7 @@ export async function executeLessonSubmission(
       clearPendingAttempt(accountScope, currentLesson.courseId, currentLesson.id, question.id);
       if (!isCurrent()) return null;
       const snapshot = getState();
+      const attemptedQuestionIds = mergeAttemptedQuestionIds(nextAttemptedQuestionIds);
       const nextMistakeCount =
         snapshot.consecutiveMistakeSkillId === question.skillId
           ? snapshot.consecutiveMistakes + 1

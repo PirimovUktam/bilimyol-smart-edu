@@ -102,65 +102,64 @@ function hasExplicitProductionEnvToken(env: Record<string, string | undefined>):
   return PRODUCTION_ENV_KEYS.some((key) => isProductionEnvToken(env[key]));
 }
 
-function readDotenvProductionFlags(mode: string, rootDir: string): Record<string, string> {
-  const result: Record<string, string> = {};
-  const candidates = ['.env', '.env.local', `.env.${mode}`, `.env.${mode}.local`];
-  const keySet = new Set<string>(PRODUCTION_ENV_KEYS);
-  for (const name of candidates) {
-    const filePath = path.join(rootDir, name);
-    if (!fs.existsSync(filePath)) continue;
-    for (const rawLine of fs.readFileSync(filePath, 'utf8').split(/\r\n|\n|\r/)) {
-      const trimmed = rawLine.trim();
-      if (!trimmed || trimmed.startsWith('#')) continue;
-      const line = trimmed.startsWith('export ') ? trimmed.slice(7).trim() : trimmed;
-      const eq = line.indexOf('=');
-      if (eq <= 0) continue;
-      const key = line.slice(0, eq).trim();
-      if (!keySet.has(key)) continue;
-      let val = line.slice(eq + 1).trim();
-      if (
-        (val.startsWith('"') && val.endsWith('"') && val.length >= 2) ||
-        (val.startsWith("'") && val.endsWith("'") && val.length >= 2)
-      ) {
-        val = val.slice(1, -1);
+function loadUnshadowedDotenvEnv(
+  mode: string,
+  rootDir: string,
+  fallbackFileEnv: Record<string, string>,
+): Record<string, string> {
+  const prodKeySet = new Set<string>(PRODUCTION_ENV_KEYS);
+  const saved = new Map<string, string | undefined>();
+  for (const envKey of Object.keys(process.env)) {
+    if (
+      prodKeySet.has(envKey) ||
+      (process.platform === 'win32' && prodKeySet.has(envKey.toUpperCase()))
+    ) {
+      saved.set(envKey, process.env[envKey]);
+      delete process.env[envKey];
+    }
+  }
+  if (saved.size === 0) {
+    return fallbackFileEnv;
+  }
+  try {
+    return loadEnv(mode, rootDir, '');
+  } finally {
+    for (const [envKey, prevVal] of saved.entries()) {
+      if (prevVal === undefined) {
+        delete process.env[envKey];
       } else {
-        const hash = val.indexOf(' #');
-        if (hash >= 0) val = val.slice(0, hash);
-      }
-      if (isProductionEnvToken(val)) {
-        result[key] = val.trim();
+        process.env[envKey] = prevVal;
       }
     }
   }
-  return result;
 }
 
 function resolveEnvWithProdPrecedence(
   key: (typeof PRODUCTION_ENV_KEYS)[number],
-  dotenvProdFlags: Record<string, string>,
+  dotenvEnv: Record<string, string | undefined>,
   fileEnv: Record<string, string | undefined>,
   procEnv: Record<string, string | undefined>,
 ): string {
   const procVal = procEnv[key];
   const fileVal = fileEnv[key];
-  const dotenvProdVal = dotenvProdFlags[key];
+  const dotenvVal = dotenvEnv[key];
   if (isProductionEnvToken(procVal)) return procVal!.trim();
-  if (isProductionEnvToken(dotenvProdVal)) return dotenvProdVal;
+  if (isProductionEnvToken(dotenvVal)) return dotenvVal!.trim();
   if (isProductionEnvToken(fileVal)) return fileVal!.trim();
-  if (typeof procVal === 'string' && procVal.trim() !== '') return procVal;
-  return typeof fileVal === 'string' ? fileVal : '';
+  return typeof procVal === 'string' ? procVal : '';
 }
 
-// https://vite.dev/config/
-export default defineConfig(({ mode }) => {
-  const isVitest = Boolean(process.env.VITEST);
-  const fileEnv = loadEnv(mode, ROOT_DIR, '');
+export function resolveViteEnvDefine(mode: string, rootDir = ROOT_DIR): Record<string, string> {
+  const isVitest = process.env.VITEST === 'true';
+  const fileEnv = loadEnv(mode, rootDir, '');
   // Vite's loadEnv() skips .env* entries whenever process.env has the same key
-  // (including empty string VERCEL_ENV="" on POSIX or VERCEL_ENV=preview). Read
-  // the raw .env* files independently so explicit production flags always win.
-  const dotenvProdFlags = readDotenvProductionFlags(mode, ROOT_DIR);
+  // (including empty string VERCEL_ENV="" on POSIX or VERCEL_ENV=preview). Run a
+  // synchronous second loadEnv() with shadowed PRODUCTION_ENV_KEYS temporarily
+  // removed (restored in finally) so Vite's own dotenv + dotenv-expand parsing
+  // applies uniformly across all syntaxes and explicit production flags always win.
+  const dotenvEnv = loadUnshadowedDotenvEnv(mode, rootDir, fileEnv);
   const explicitProdEnv =
-    hasExplicitProductionEnvToken(dotenvProdFlags) ||
+    hasExplicitProductionEnvToken(dotenvEnv) ||
     hasExplicitProductionEnvToken(fileEnv) ||
     hasExplicitProductionEnvToken(process.env);
 
@@ -175,24 +174,29 @@ export default defineConfig(({ mode }) => {
     isVitest || (!explicitProdEnv && (mode === 'development' || mode === 'e2e-supabase'));
 
   return {
+    __BILIMYOL_LOOPBACK_BUILD_ALLOWED__: JSON.stringify(allowLoopbackBuild),
+    ...(isVitest
+      ? {}
+      : {
+          __BILIMYOL_VERCEL_ENV__: JSON.stringify(
+            resolveEnvWithProdPrecedence('VERCEL_ENV', dotenvEnv, fileEnv, process.env),
+          ),
+          __BILIMYOL_APP_ENV__: JSON.stringify(
+            resolveEnvWithProdPrecedence('APP_ENV', dotenvEnv, fileEnv, process.env),
+          ),
+        }),
+  };
+}
+
+// https://vite.dev/config/
+export default defineConfig(({ mode }) => {
+  return {
     plugins: [
       bilimyolLessonShardsPlugin(),
       tailwindcss(),
       react(),
     ],
-    define: {
-      __BILIMYOL_LOOPBACK_BUILD_ALLOWED__: JSON.stringify(allowLoopbackBuild),
-      ...(isVitest
-        ? {}
-        : {
-            __BILIMYOL_VERCEL_ENV__: JSON.stringify(
-              resolveEnvWithProdPrecedence('VERCEL_ENV', dotenvProdFlags, fileEnv, process.env),
-            ),
-            __BILIMYOL_APP_ENV__: JSON.stringify(
-              resolveEnvWithProdPrecedence('APP_ENV', dotenvProdFlags, fileEnv, process.env),
-            ),
-          }),
-    },
+    define: resolveViteEnvDefine(mode, ROOT_DIR),
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url)),

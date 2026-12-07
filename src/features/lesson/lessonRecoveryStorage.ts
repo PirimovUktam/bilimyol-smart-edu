@@ -294,7 +294,11 @@ export function writePersistedAttemptedQuestionIds(
 ): void {
   const existing = readStoredLessonProgress(accountId, courseId, lessonId);
   const uniqueAnswered = sanitizeIdList(existing?.answeredQuestionIds);
-  const uniqueAttempted = sanitizeIdList([...uniqueAnswered, ...attemptedQuestionIds]);
+  const uniqueAttempted = sanitizeIdList([
+    ...sanitizeIdList(existing?.attemptedQuestionIds),
+    ...uniqueAnswered,
+    ...attemptedQuestionIds,
+  ]);
   if (uniqueAnswered.length === 0 && uniqueAttempted.length === 0) {
     removeRaw(lessonProgressKey(accountId, courseId, lessonId));
     return;

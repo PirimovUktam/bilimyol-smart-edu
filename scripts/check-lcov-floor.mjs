@@ -91,12 +91,31 @@ for (let i = 0; i < lines.length; i += 1) {
     if (inRecord) {
       fail(`Nested SF: record before end_of_record at line ${lineNumber} in ${lcovPath} (open file: ${currentFile}).`);
     }
+    const rawSfPath = lines[i].trimStart().slice(3);
     const sfPath = line.slice(3).trim();
     if (sfPath === '') {
       fail(`Empty SF: path at line ${lineNumber} in ${lcovPath}.`);
     }
-    const normalizedPath = path.posix.normalize(sfPath.replace(/\\/g, '/'));
-    if (normalizedPath === '' || normalizedPath === '.' || normalizedPath.endsWith('/')) {
+    const posixRawPath = sfPath.replace(/\\/g, '/');
+    let hasControlChar = false;
+    for (let idx = 0; idx < rawSfPath.length; idx += 1) {
+      const code = rawSfPath.charCodeAt(idx);
+      if (code <= 0x1f || code === 0x7f) {
+        hasControlChar = true;
+        break;
+      }
+    }
+    if (hasControlChar || /(?:^|\/)\.\.?$/.test(posixRawPath)) {
+      fail(`Invalid SF: path at line ${lineNumber} in ${lcovPath}: ${JSON.stringify(sfPath)}`);
+    }
+    const normalizedPath = path.posix.normalize(posixRawPath);
+    if (
+      normalizedPath === '' ||
+      normalizedPath === '.' ||
+      normalizedPath === '..' ||
+      normalizedPath.startsWith('../') ||
+      normalizedPath.endsWith('/')
+    ) {
       fail(`Invalid SF: path at line ${lineNumber} in ${lcovPath}: ${JSON.stringify(sfPath)}`);
     }
     if (seenFiles.has(normalizedPath)) {
@@ -120,6 +139,9 @@ for (let i = 0; i < lines.length; i += 1) {
       fail(`Malformed DA: checksum at line ${lineNumber} in ${lcovPath}: ${JSON.stringify(line)}`);
     }
     const daLine = parseCount(parts[0], 'DA line', lineNumber);
+    if (daLine < 1) {
+      fail(`Invalid DA line number at line ${lineNumber} in ${lcovPath}: ${daLine} (expected >= 1).`);
+    }
     const daHits = parseCount(parts[1], 'DA hits', lineNumber);
     if (currentDaLines.has(daLine)) {
       const prevHits = currentDaLines.get(daLine);

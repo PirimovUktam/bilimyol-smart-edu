@@ -26,7 +26,7 @@ import {
   MessageSquare,
   ShieldCheck,
 } from 'lucide-react';
-import { useLessonStore } from '@/app/store/useLessonStore';
+import { useLessonStore, usesOnlineMathMasteryAttemptGate } from '@/app/store/useLessonStore';
 import { useCourseStore } from '@/app/store/useCourseStore';
 import { foundationLessons } from '@/domain/personalization/learningStart';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
@@ -440,6 +440,16 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     setCheckedRubricIds([]);
   }, [currentStepIndex, activeQuestionId, currentLesson, account?.id, profile?.id, interactiveQ?.questionType, shuffledOrderTokens]);
 
+  const allowAttemptedMasteryGate =
+    !isDemoMode && usesOnlineMathMasteryAttemptGate(currentLesson);
+  const satisfiedQuestionIdList = useMemo(
+    () =>
+      allowAttemptedMasteryGate
+        ? [...new Set([...answeredQuestionIds, ...attemptedQuestionIds])]
+        : answeredQuestionIds,
+    [allowAttemptedMasteryGate, answeredQuestionIds, attemptedQuestionIds],
+  );
+
   useEffect(() => {
     if (!account || !currentLesson || currentLesson.id !== lessonId || currentLesson.courseId !== activeCourse?.id) return;
     const sessionKey = `${account.id}:${currentLesson.id}:${lessonSessionId}`;
@@ -467,15 +477,15 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
         );
       const position = needsReview
         ? Math.max(0, currentLesson.steps.findIndex((step) => step.type === 'visual_example'))
-        : readLessonPosition(account.id, currentLesson, answeredQuestionIds);
+        : readLessonPosition(account.id, currentLesson, satisfiedQuestionIdList);
       if (position !== currentStepIndex) {
         goToStep(position);
         return;
       }
     }
     if (isCompleted) clearLessonPosition(account.id, currentLesson);
-    else saveLessonPosition(account.id, currentLesson, currentStepIndex, answeredQuestionIds);
-  }, [account, currentLesson, lessonSessionId, lessonId, activeCourse?.id, currentStepIndex, isCompleted, answeredQuestionIds, goToStep, roadmap?.courseId, settledRoadmapKey, loadRoadmap]);
+    else saveLessonPosition(account.id, currentLesson, currentStepIndex, satisfiedQuestionIdList);
+  }, [account, currentLesson, lessonSessionId, lessonId, activeCourse?.id, currentStepIndex, isCompleted, satisfiedQuestionIdList, goToStep, roadmap?.courseId, settledRoadmapKey, loadRoadmap]);
 
   const recentMistakeHints = useMemo(() => {
     const courseId = currentLesson?.courseId;
@@ -631,9 +641,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
   const approvedStepMedia = currentStep.media ? readApprovedLessonMedia(currentStep.media) : undefined;
   const approvedQuestionMedia = interactiveQ?.media ? readApprovedLessonMedia(interactiveQ.media) : undefined;
   const isFinalStep = currentStepIndex === currentLesson.steps.length - 1;
-  const satisfiedQuestionIds = currentLesson.requiresMastery
-    ? new Set([...answeredQuestionIds, ...attemptedQuestionIds])
-    : new Set(answeredQuestionIds);
+  const satisfiedQuestionIds = new Set(satisfiedQuestionIdList);
   const firstUnansweredQuizStepIdx = currentLesson.steps.findIndex((st, idx) => {
     const q = st.interactiveQuestion;
     if (!q || idx === currentStepIndex) return false;

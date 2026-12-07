@@ -144,6 +144,16 @@ function collectLessonQuestionIds(lesson: Lesson): Set<string> {
   return ids;
 }
 
+export function usesOnlineMathMasteryAttemptGate(
+  lesson: Pick<Lesson, 'courseId' | 'requiresMastery'> | null | undefined,
+): boolean {
+  return (
+    lesson?.courseId === 'course_math_01' &&
+    Boolean(lesson.requiresMastery) &&
+    !isDemoRuntimeActive()
+  );
+}
+
 function hydrateInitialLessonRecovery(lesson: Lesson): {
   answeredQuestionIds: string[];
   attemptedQuestionIds: string[];
@@ -814,10 +824,11 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     const unansweredMessage = isRu
       ? 'Для завершения урока правильно ответьте на все вопросы. Перейдите к неотвеченным шагам.'
       : 'Darsni yakunlash uchun barcha yaroqli sinov savollariga to‘g‘ri javob bering. Savol yetishmasa, darsni qayta oching.';
-    // Mastery lessons (e.g. Math pilot: 80% / 4 of 5 + 2 checkpoints) are graded
+    // Online Math pilot mastery lessons (80% / 4 of 5 + 2 checkpoints) are graded
     // authoritatively by server complete_lesson; require every quiz item to be
-    // attempted (not skipped), while non-mastery lessons still require all correct.
-    const requiredSatisfiedIds = currentLesson.requiresMastery
+    // attempted (not skipped). English mastery exams, Demo runtime, and all
+    // non-mastery lessons still require every quiz item to be answered correctly.
+    const requiredSatisfiedIds = usesOnlineMathMasteryAttemptGate(currentLesson)
       ? [...new Set([...get().answeredQuestionIds, ...get().attemptedQuestionIds])]
       : get().answeredQuestionIds;
     if (!hasPassedRequiredQuestions(currentLesson, requiredSatisfiedIds)) {

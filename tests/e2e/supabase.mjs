@@ -212,8 +212,9 @@ try {
   assert.equal(await main.getByText(/To‘g‘ri javob:/).count(), 0);
   await main.getByText('1', { exact: true }).click();
   await click(/Tekshirish/i, main);
-  // Per FIX-P0-28 (bilimyol_private.resolve_mistake_context), the 1st wrong attempt
-  // on a math-pilot item withholds correctOption and returns a guidance hint.
+  // Per FIX-P0-28 (bilimyol_private.submit_answer_attempt; resolve_mistake_context
+  // backs diagnose_mistake), the 1st wrong attempt on a math-pilot item withholds
+  // correctOption and returns a guidance hint.
   await waitFor(main.getByText('Ishlangan misolni ko‘rib chiqing va qayta urinib ko‘ring.', { exact: true }));
   assert.equal(
     await main.getByText(/To‘g‘ri javob:/).count(),
@@ -411,15 +412,25 @@ try {
   await allowExpectedBackendFailure(
     (pathname, status) => pathname.endsWith('/functions/v1/yolchi-tutor') && status === 503,
     async () => {
-      await Promise.all([
+      const [initialTutorResponse] = await Promise.all([
         page.waitForResponse(isTutorResponse),
         click('Savolni yuborish', main),
       ]);
+      assert.equal(
+        initialTutorResponse.status(),
+        503,
+        'Unconfigured yolchi-tutor chat request must return HTTP 503.',
+      );
       await waitFor(main.getByRole('button', { name: 'Qayta urinish' }));
-      await Promise.all([
+      const [retryTutorResponse] = await Promise.all([
         page.waitForResponse(isTutorResponse),
         click('Qayta urinish', main),
       ]);
+      assert.equal(
+        retryTutorResponse.status(),
+        503,
+        'Retried unconfigured yolchi-tutor chat request must return HTTP 503.',
+      );
       await waitFor(main.getByRole('button', { name: 'Qayta urinish' }));
     },
   );
@@ -494,7 +505,23 @@ try {
     const invisible = await outsider.from('courses').select('id').eq('title', title);
     assert.deepEqual(invisible.data, []);
     await click('Darslar', main);
+    await waitFor(main.getByRole('button', { name: 'Darslar', exact: true, pressed: true }));
+    await waitFor(main.getByRole('button', { name: 'Yangi Dars Qo‘shish', exact: true }));
+    await main.locator('div[aria-busy="false"]').waitFor({ state: 'attached', timeout: 15000 });
+    await main.getByRole('status').filter({ hasText: 'Yuklanmoqda…' }).waitFor({ state: 'hidden', timeout: 15000 });
+    assert.equal(
+      await main.getByText('Kontentni yuklab bo‘lmadi. Qayta urinib ko‘ring.', { exact: true }).count(),
+      0,
+    );
     await click('Test Savollari', main);
+    await waitFor(main.getByRole('button', { name: 'Test Savollari', exact: true, pressed: true }));
+    await waitFor(main.getByRole('button', { name: 'Yangi Savol Qo‘shish', exact: true }));
+    await main.locator('div[aria-busy="false"]').waitFor({ state: 'attached', timeout: 15000 });
+    await main.getByRole('status').filter({ hasText: 'Yuklanmoqda…' }).waitFor({ state: 'hidden', timeout: 15000 });
+    assert.equal(
+      await main.getByText('Kontentni yuklab bo‘lmadi. Qayta urinib ko‘ring.', { exact: true }).count(),
+      0,
+    );
     console.log('PASS authenticated CMS creates a real inactive course with its selected subject');
   }
   assert.deepEqual(
@@ -514,7 +541,8 @@ try {
   }
   const safeMessage = String(error?.message ?? '')
     .split('\n')[0]
-    .replace(/(https?:\/\/)[^/\s@"']+@/gi, '$1<redacted>@')
+    .replace(/((?:https?|wss?):\/\/)[^/\s"']+@/gi, '$1<redacted>@')
+    .replace(/\bBearer\s+\S+/gi, 'Bearer <redacted>')
     .replace(/\?[^\s"'#]+/g, '?<redacted>')
     .replace(/#[^\s"']+/g, '#<redacted>');
   console.error('Configured journey failed:', error?.name ?? 'Error', safeMessage);

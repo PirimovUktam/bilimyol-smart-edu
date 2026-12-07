@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
+import { resolveViteEnvDefine } from '../../vite.config';
 
 const repoRoot = path.resolve(import.meta.dirname, '../..');
 
@@ -236,8 +237,33 @@ describe('W6-B1 FIX-P1-43: Test & CI blind-spot elimination', () => {
     expect(job).toContain('${E2E_SUPABASE_URL%/}/auth/v1/signup');
     expect(supabaseE2e).toContain('Ishlangan misolni ko‘rib chiqing va qayta urinib ko‘ring.');
     expect(supabaseE2e).not.toContain("getByText('To‘g‘ri javob: 7'");
+    expect(supabaseE2e).toContain('bilimyol_private.submit_answer_attempt');
+    expect(supabaseE2e).toContain('initialTutorResponse.status()');
+    expect(supabaseE2e).toContain('retryTutorResponse.status()');
+    expect(supabaseE2e).toContain("name: 'Darslar', exact: true, pressed: true");
+    expect(supabaseE2e).toContain("name: 'Test Savollari', exact: true, pressed: true");
+    expect(supabaseE2e).toContain('div[aria-busy="false"]');
     expect(supabaseE2e).toContain('#<redacted>');
     expect(supabaseE2e).toContain('$1<redacted>@');
+    expect(supabaseE2e).toContain('Bearer <redacted>');
+
+    expect(supabaseE2e).toContain(
+      ".replace(/((?:https?|wss?):\\/\\/)[^/\\s\"']+@/gi, '$1<redacted>@')",
+    );
+    expect(supabaseE2e).toContain(".replace(/\\bBearer\\s+\\S+/gi, 'Bearer <redacted>')");
+    const redactSample = (raw: string) =>
+      raw
+        .split('\n')[0]
+        .replace(/((?:https?|wss?):\/\/)[^/\s"']+@/gi, '$1<redacted>@')
+        .replace(/\bBearer\s+\S+/gi, 'Bearer <redacted>')
+        .replace(/\?[^\s"'#]+/g, '?<redacted>')
+        .replace(/#[^\s"']+/g, '#<redacted>');
+    expect(redactSample('https://user:p@ss@host.test/cb?code=secret#access_token=abc')).toBe(
+      'https://<redacted>@host.test/cb?<redacted>#<redacted>',
+    );
+    expect(redactSample('wss://admin:s3cr@t@127.0.0.1:54321/realtime Authorization: Bearer eyJ.secret.sig')).toBe(
+      'wss://<redacted>@127.0.0.1:54321/realtime Authorization: Bearer <redacted>',
+    );
 
     const badKeyProbe = spawnSync(process.execPath, [path.join(repoRoot, 'tests/e2e/supabase.mjs')], {
       encoding: 'utf8',
@@ -323,6 +349,8 @@ describe('W6-B1 FIX-P2-21: scripts/check-lcov-floor.mjs fails closed on invalid 
     expect(runFloor('SF:a.dart\nDA:1,2\nDA:2,0\nDA:3,1\nDA:4,5\nend_of_record\n', '75.1').status).toBe(1);
     expect(runFloor('SF:a.dart\nDA:1,1\nDA:2,0\nLF:2\nLH:1\nend_of_record\n', '50').status).toBe(0);
     expect(runFloor('SF:a.dart\nDA:1,1\nDA:1,1\nLF:1\nLH:1\nend_of_record\n', '100').status).toBe(0);
+    expect(runFloor(makeRecord('lib/.hidden.dart', 2, 2), '100').status).toBe(0);
+    expect(runFloor(makeRecord('lib/a..dart', 2, 2), '100').status).toBe(0);
   });
 
   it('rejects bad argv arity, non-decimal floor args, and missing/unreadable files cleanly without stack traces', () => {
@@ -409,9 +437,135 @@ describe('W6-B1 FIX-P2-21: scripts/check-lcov-floor.mjs fails closed on invalid 
       ['DA vs LF/LH hit mismatch', 'SF:a.dart\nDA:1,0\nDA:2,0\nLF:2\nLH:2\nend_of_record\n'],
       ['DA vs LF/LH found mismatch', 'SF:a.dart\nDA:1,1\nLF:10\nLH:10\nend_of_record\n'],
       ['DA present with zeroed LF/LH', 'SF:a.dart\nDA:1,1\nLF:0\nLH:0\nend_of_record\n'],
+      ['zero DA line number DA:0,1', 'SF:a.dart\nDA:0,1\nLF:1\nLH:1\nend_of_record\n'],
+      ['zero DA line number DA:0,0', 'SF:a.dart\nDA:0,0\nLF:1\nLH:0\nend_of_record\n'],
+      ['SF path with NUL control char', 'SF:lib/a\x00.dart\nDA:1,1\nLF:1\nLH:1\nend_of_record\n'],
+      ['SF path with ESC control char', 'SF:lib/a\x1b.dart\nDA:1,1\nLF:1\nLH:1\nend_of_record\n'],
+      ['SF path with DEL control char', 'SF:lib/a\x7f.dart\nDA:1,1\nLF:1\nLH:1\nend_of_record\n'],
+      ['SF path with embedded tab', 'SF:lib/\ta.dart\nDA:1,1\nLF:1\nLH:1\nend_of_record\n'],
+      ['SF path with trailing tab', 'SF:lib/a.dart\t\nDA:1,1\nLF:1\nLH:1\nend_of_record\n'],
+      ['SF path with trailing /.', 'SF:lib/.\nDA:1,1\nLF:1\nLH:1\nend_of_record\n'],
+      ['SF path with trailing /..', 'SF:lib/sub/..\nDA:1,1\nLF:1\nLH:1\nend_of_record\n'],
+      ['SF path with trailing backslash \\..', 'SF:lib\\sub\\..\nDA:1,1\nLF:1\nLH:1\nend_of_record\n'],
+      ['SF path bare ..', 'SF:..\nDA:1,1\nLF:1\nLH:1\nend_of_record\n'],
+      ['SF path starting with ../', 'SF:../secret.dart\nDA:1,1\nLF:1\nLH:1\nend_of_record\n'],
+      ['SF path normalizing to ../', 'SF:lib/../../secret.dart\nDA:1,1\nLF:1\nLH:1\nend_of_record\n'],
+      ['SF path root /..', 'SF:/..\nDA:1,1\nLF:1\nLH:1\nend_of_record\n'],
+      ['SF path root /.', 'SF:/.\nDA:1,1\nLF:1\nLH:1\nend_of_record\n'],
     ];
     for (const [label, content] of cases) {
       expect(runFloor(content, '87').status, `expected exit 1 for ${label}`).toBe(1);
     }
+  });
+});
+
+describe('W6-B1 vite.config.ts build-time env precedence & fail-closed defines', () => {
+  const ENV_KEYS = ['VITEST', 'VERCEL_ENV', 'VITE_VERCEL_ENV', 'APP_ENV', 'VITE_APP_ENV', 'TARGET'] as const;
+
+  function withEnvAndDotenv<T>(
+    envOverrides: Partial<Record<(typeof ENV_KEYS)[number], string | undefined>>,
+    dotenvFiles: Record<string, string>,
+    run: (dir: string) => T,
+  ): T {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'bilimyol-vite-env-'));
+    for (const [name, content] of Object.entries(dotenvFiles)) {
+      fs.writeFileSync(path.join(dir, name), content, 'utf8');
+    }
+    const saved = new Map<string, string | undefined>();
+    for (const key of ENV_KEYS) {
+      if (Object.prototype.hasOwnProperty.call(process.env, key)) {
+        saved.set(key, process.env[key]);
+      } else {
+        saved.set(key, undefined);
+      }
+      delete process.env[key];
+    }
+    for (const [key, val] of Object.entries(envOverrides)) {
+      if (val !== undefined) {
+        process.env[key] = val;
+      }
+    }
+    try {
+      return run(dir);
+    } finally {
+      for (const [key, prev] of saved.entries()) {
+        if (prev === undefined) {
+          delete process.env[key];
+        } else {
+          process.env[key] = prev;
+        }
+      }
+      fs.rmSync(dir, { recursive: true, force: true });
+    }
+  }
+
+  it('treats only VITEST==="true" as Vitest mode and fails closed when VITEST="false"', () => {
+    withEnvAndDotenv({ VITEST: 'false' }, {}, (dir) => {
+      const def = resolveViteEnvDefine('production', dir);
+      expect(def.__BILIMYOL_LOOPBACK_BUILD_ALLOWED__).toBe('false');
+      expect(def.__BILIMYOL_VERCEL_ENV__).toBe('""');
+      expect(def.__BILIMYOL_APP_ENV__).toBe('""');
+    });
+
+    withEnvAndDotenv({ VITEST: 'false', VERCEL_ENV: 'production' }, {}, (dir) => {
+      expect(() => resolveViteEnvDefine('e2e-supabase', dir)).toThrow(/Refusing e2e-supabase loopback build/);
+    });
+
+    withEnvAndDotenv({ VITEST: 'true', VERCEL_ENV: 'production' }, {}, (dir) => {
+      const def = resolveViteEnvDefine('production', dir);
+      expect(def.__BILIMYOL_LOOPBACK_BUILD_ALLOWED__).toBe('true');
+      expect(def.__BILIMYOL_VERCEL_ENV__).toBeUndefined();
+      expect(def.__BILIMYOL_APP_ENV__).toBeUndefined();
+    });
+  });
+
+  it('enforces shadowed .env* production flags across Vite dotenv/dotenv-expand syntaxes and restores process.env', () => {
+    const syntaxes: Array<[string, string]> = [
+      ['quoted inline comment', 'VERCEL_ENV="production" # c\n'],
+      ['tight inline comment', 'VERCEL_ENV=production#tight\n'],
+      ['backticks', 'VERCEL_ENV=`production`\n'],
+      ['variable expansion', 'TARGET=production\nVERCEL_ENV=$TARGET\n'],
+      ['multiline quoted', 'VERCEL_ENV="\nproduction\n"\n'],
+      ['export statement', 'export VERCEL_ENV=prod\n'],
+    ];
+
+    for (const [label, body] of syntaxes) {
+      for (const shadowVal of ['preview', '']) {
+        withEnvAndDotenv({ VITEST: 'false', VERCEL_ENV: shadowVal }, { '.env': body }, (dir) => {
+          expect(
+            () => resolveViteEnvDefine('e2e-supabase', dir),
+            `expected e2e-supabase refusal for ${label} shadowed by ${JSON.stringify(shadowVal)}`,
+          ).toThrow(/Refusing e2e-supabase loopback build/);
+          expect(Object.prototype.hasOwnProperty.call(process.env, 'VERCEL_ENV')).toBe(true);
+          expect(process.env.VERCEL_ENV).toBe(shadowVal);
+
+          const prodDef = resolveViteEnvDefine('development', dir);
+          expect(prodDef.__BILIMYOL_LOOPBACK_BUILD_ALLOWED__).toBe('false');
+          expect(['"production"', '"prod"']).toContain(prodDef.__BILIMYOL_VERCEL_ENV__);
+          expect(process.env.VERCEL_ENV).toBe(shadowVal);
+        });
+      }
+    }
+  });
+
+  it('never leaks unprefixed non-prod .env* VERCEL_ENV/APP_ENV values into defines while preserving process.env preview', () => {
+    withEnvAndDotenv(
+      { VITEST: 'false' },
+      { '.env': 'VERCEL_ENV=preview\nAPP_ENV=development\n' },
+      (dir) => {
+        const def = resolveViteEnvDefine('production', dir);
+        expect(def.__BILIMYOL_LOOPBACK_BUILD_ALLOWED__).toBe('false');
+        expect(def.__BILIMYOL_VERCEL_ENV__).toBe('""');
+        expect(def.__BILIMYOL_APP_ENV__).toBe('""');
+        expect('VERCEL_ENV' in process.env).toBe(false);
+        expect('APP_ENV' in process.env).toBe(false);
+      },
+    );
+
+    withEnvAndDotenv({ VITEST: 'false', VERCEL_ENV: 'preview', APP_ENV: 'preview' }, {}, (dir) => {
+      const def = resolveViteEnvDefine('production', dir);
+      expect(def.__BILIMYOL_VERCEL_ENV__).toBe('"preview"');
+      expect(def.__BILIMYOL_APP_ENV__).toBe('"preview"');
+    });
   });
 });
