@@ -5,6 +5,7 @@ import 'package:bilimyol_mobile/core/config/supabase_config.dart';
 import 'package:bilimyol_mobile/core/l10n/app_strings.dart';
 import 'package:bilimyol_mobile/core/theme/app_theme.dart';
 import 'package:bilimyol_mobile/domain/services/i_ai_tutor_service.dart';
+import 'package:bilimyol_mobile/features/ai_tutor/ai_tutor_chat_provider.dart';
 import 'package:bilimyol_mobile/features/ai_tutor/ai_tutor_screen.dart';
 import 'package:bilimyol_mobile/features/ai_tutor/yolchi_bubble.dart';
 import 'package:flutter/material.dart';
@@ -383,6 +384,220 @@ void main() {
       await tester.pump();
       await tester.pump(const Duration(seconds: 2));
       expect(tester.takeException(), isNull);
+    },
+  );
+
+  testWidgets(
+    'FIX-P2-21: cross-scope switch between identical msg_2 ids never flashes truncated text on frame 0',
+    (tester) async {
+      const userId = 'user_w6_b1_cross_scope';
+      const mathAnswer =
+          'Matematika javobi: chiziqli tenglamani yechish uchun noma’lumni chap '
+          'tomonda, ozod hadlarni o‘ng tomonda jamlab, koeffitsiyentga bo‘lamiz.';
+      const engAnswer =
+          'English answer: Present Simple expresses habits, routines, schedules, '
+          'and general truths across everyday communication.';
+      SupabaseConfig.hasRemoteConfiguration = false;
+      SharedPreferences.setMockInitialValues({});
+      final container = ProviderContainer(
+        overrides: [
+          authSessionUserIdProvider.overrideWithValue(userId),
+          aiTutorServiceProvider.overrideWithValue(
+            _FixedAnswerTutorService(engAnswer),
+          ),
+        ],
+      );
+      addTearDown(container.dispose);
+      await container.read(learnerStateNotifierProvider.notifier).loadProfile();
+      await container.read(courseStateNotifierProvider.notifier).init();
+
+      // Pre-seed course_math_01 with a completed turn whose AI message has id msg_2.
+      const mathScope = (userId: userId, courseId: 'course_math_01');
+      final mathNotifier = container.read(
+        aiTutorChatHistoryProvider(mathScope).notifier,
+      );
+      mathNotifier.addUserMessage(text: 'Tenglama nima?', time: '10:00');
+      final mathAiId = mathNotifier.addAiMessage(
+        response: const AskTutorResponse(
+          tutorName: 'Yo‘lchi AI',
+          answer: mathAnswer,
+          provider: 'gemini',
+          model: 'gemini-3.6-flash',
+        ),
+        time: '10:00',
+        userPromptForHistory: 'Tenglama nima?',
+      );
+      expect(mathAiId, 'msg_2');
+
+      await container
+          .read(courseStateNotifierProvider.notifier)
+          .selectCourse('course_eng_01');
+      await tester.pumpWidget(
+        UncontrolledProviderScope(
+          container: container,
+          child: MaterialApp(
+            theme: AppTheme.lightTheme,
+            locale: const Locale('uz'),
+            supportedLocales: AppStrings.supportedLocales,
+            localizationsDelegates: AppStrings.localizationsDelegates,
+            home: const AITutorScreen(),
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+
+      await _send(tester, 'Explain Present Simple');
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 32));
+      final engBubble = _answerBubble(tester)!;
+      expect(engBubble.id, 'msg_2');
+      expect(engBubble.isStreaming, isTrue);
+      expect(engBubble.message.length, lessThan(engAnswer.length));
+
+      // Switch to course_math_01 and inspect the VERY FIRST frame (no extra microtask/timer drain).
+      await container
+          .read(courseStateNotifierProvider.notifier)
+          .selectCourse('course_math_01');
+      await tester.pump();
+      final mathBubbleFrame0 = _answerBubble(tester)!;
+      expect(mathBubbleFrame0.id, 'msg_2');
+      expect(
+        mathBubbleFrame0.isStreaming,
+        isFalse,
+        reason: 'completed msg_2 in another scope must never inherit active streaming state',
+      );
+      expect(
+        mathBubbleFrame0.message,
+        mathAnswer,
+        reason: 'completed msg_2 in another scope must not flash truncated on frame 0',
+      );
+      await tester.pumpAndSettle();
+    },
+  );
+
+  testWidgets(
+    'FIX-P2-21: user scrolled up > 120px stays scrolled up after streaming reveal completes',
+    (tester) async {
+      final container = await _pumpTutor(tester, answer: _longAnswer);
+      const engScope = (userId: 'user_w6_b1_stream', courseId: 'course_eng_01');
+      final notifier = container.read(
+        aiTutorChatHistoryProvider(engScope).notifier,
+      );
+      for (var i = 0; i < 6; i++) {
+        notifier.addUserMessage(text: 'Oldingi savol $i', time: '09:0$i');
+        notifier.addAiMessage(
+          response: AskTutorResponse(
+            tutorName: 'Yo‘lchi AI',
+            answer: 'Oldingi batafsil javob $i: ' * 12,
+            provider: 'gemini',
+            model: 'gemini-3.6-flash',
+          ),
+          time: '09:0$i',
+          userPromptForHistory: 'Oldingi savol $i',
+        );
+      }
+      await tester.pumpAndSettle();
+
+      final scrollable = tester.state<ScrollableState>(
+        find
+            .descendant(
+              of: find.byType(ListView),
+              matching: find.byType(Scrollable),
+            )
+            .first,
+      );
+      // Scroll to the bottom of the existing history first so ListView.builder
+      // measures the real maxScrollExtent before sending a new message.
+      for (var i = 0; i < 6; i++) {
+        scrollable.position.jumpTo(scrollable.position.maxScrollExtent);
+        await tester.pump();
+      }
+
+      await _send(tester, 'Yangi uzun savol');
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 32));
+      await tester.pump();
+      expect(_answerBubble(tester)?.isStreaming, isTrue);
+      expect(scrollable.position.maxScrollExtent, greaterThan(250));
+      scrollable.position.jumpTo(0);
+      await tester.pump();
+      expect(scrollable.position.maxScrollExtent - scrollable.position.pixels, greaterThan(120));
+
+      for (var i = 0; i < 400; i++) {
+        await tester.pump(const Duration(milliseconds: 16));
+      }
+      await tester.pumpAndSettle();
+      expect(
+        scrollable.position.maxScrollExtent - scrollable.position.pixels,
+        greaterThan(120),
+        reason: 'reveal completion must not hijack a user who scrolled up > 120px',
+      );
+      expect(scrollable.position.pixels, lessThan(40));
+
+      // Scroll back down manually and confirm the reply finished cleanly.
+      for (var i = 0; i < 6; i++) {
+        scrollable.position.jumpTo(scrollable.position.maxScrollExtent);
+        await tester.pump();
+      }
+      expect(_answerBubble(tester)?.isStreaming, isFalse);
+      expect(_answerBubble(tester)?.message, _longAnswer);
+    },
+  );
+
+  testWidgets(
+    'FIX-P2-21: toggling reduced motion mid-stream finishes the reveal on the next tick',
+    (tester) async {
+      final reducedMotion = ValueNotifier<bool>(false);
+      addTearDown(reducedMotion.dispose);
+      SupabaseConfig.hasRemoteConfiguration = false;
+      SharedPreferences.setMockInitialValues({});
+      final container = ProviderContainer(
+        overrides: [
+          authSessionUserIdProvider.overrideWithValue('user_w6_b1_rm'),
+          aiTutorServiceProvider.overrideWithValue(
+            _FixedAnswerTutorService(_longAnswer),
+          ),
+        ],
+      );
+      addTearDown(container.dispose);
+      await container.read(learnerStateNotifierProvider.notifier).loadProfile();
+      await container.read(courseStateNotifierProvider.notifier).init();
+      await container
+          .read(courseStateNotifierProvider.notifier)
+          .selectCourse('course_eng_01');
+
+      await tester.pumpWidget(
+        UncontrolledProviderScope(
+          container: container,
+          child: ValueListenableBuilder<bool>(
+            valueListenable: reducedMotion,
+            builder: (context, disable, _) => MaterialApp(
+              theme: AppTheme.lightTheme,
+              locale: const Locale('uz'),
+              supportedLocales: AppStrings.supportedLocales,
+              localizationsDelegates: AppStrings.localizationsDelegates,
+              builder: (context, child) => MediaQuery(
+                data: MediaQuery.of(context).copyWith(disableAnimations: disable),
+                child: child!,
+              ),
+              home: const AITutorScreen(),
+            ),
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+
+      await _send(tester, 'Present Simple');
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 32));
+      expect(_answerBubble(tester)?.isStreaming, isTrue);
+
+      reducedMotion.value = true;
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 32));
+      expect(_answerBubble(tester)?.isStreaming, isFalse);
+      expect(_answerBubble(tester)?.message, _longAnswer);
+      await tester.pumpAndSettle();
     },
   );
 }

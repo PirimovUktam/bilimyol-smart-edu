@@ -345,6 +345,86 @@ void main() {
   });
 
   group('SupabaseLearnerRepository (mock HTTP)', () {
+    test('getProfile maps first_name, last_name, display_name fallback, and role authoritatively', () async {
+      Map<String, Object?> activeProfileRow = {
+        'id': 'learner-1',
+        'first_name': 'Flutter',
+        'last_name': 'Sinov',
+        'display_name': '',
+        'email': 'learner-1@example.test',
+        'avatar_url': '',
+        'role': 'student',
+      };
+      final backend = await _bind((request) {
+        switch (request.url.path) {
+          case '/rest/v1/profiles':
+            return _json(request, activeProfileRow);
+          case '/rest/v1/learner_profiles':
+            return _json(request, {
+              'user_id': 'learner-1',
+              'selected_course_id': 'course_eng_01',
+              'goal': 'mastery',
+              'daily_minutes': 20,
+              'initial_level': 'beginner',
+              'course_levels': {'course_eng_01': 'beginner'},
+            });
+          case '/rest/v1/gamification_profiles':
+            return _json(request, {
+              'user_id': 'learner-1',
+              'xp': 28,
+              'streak_days': 2,
+            });
+          case '/rest/v1/learner_skill_scores':
+          case '/rest/v1/lesson_progress':
+          case '/rest/v1/reinforcement_attempts':
+          case '/rest/v1/rpc/get_completed_roadmap_node_ids':
+            return _json(request, <Object?>[]);
+        }
+        return _json(request, {'message': 'unexpected ${request.url.path}'}, 404);
+      }, signedInUser: 'learner-1');
+
+      final composed = await SupabaseLearnerRepository().getProfile();
+      expect(composed.name, 'Flutter Sinov');
+      expect(composed.firstName, 'Flutter');
+      expect(composed.lastName, 'Sinov');
+      expect(composed.role, 'student');
+      expect(composed.xp, 28);
+      for (final request in backend.requests.where((r) => r.url.path.startsWith('/rest/'))) {
+        expect(request.headers['Authorization'], startsWith('Bearer '));
+        expect(request.headers['Authorization'], isNot('Bearer w6b1-anon-key'));
+      }
+
+      activeProfileRow = {
+        'id': 'learner-1',
+        'first_name': 'Ali',
+        'last_name': 'Valiyev',
+        'display_name': 'Ustoz Ali',
+        'email': 'learner-1@example.test',
+        'avatar_url': '',
+        'role': '  ADMIN  ',
+      };
+      final adminProfile = await SupabaseLearnerRepository().getProfile();
+      expect(adminProfile.name, 'Ustoz Ali');
+      expect(adminProfile.firstName, 'Ali');
+      expect(adminProfile.lastName, 'Valiyev');
+      expect(adminProfile.role, 'admin');
+
+      activeProfileRow = {
+        'id': 'learner-1',
+        'first_name': 'Dilnoza',
+        'last_name': '',
+        'display_name': null,
+        'email': 'learner-1@example.test',
+        'avatar_url': '',
+        'role': 'superadmin',
+      };
+      final coerced = await SupabaseLearnerRepository().getProfile();
+      expect(coerced.name, 'Dilnoza');
+      expect(coerced.firstName, 'Dilnoza');
+      expect(coerced.lastName, '');
+      expect(coerced.role, 'student');
+    });
+
     test('savePlacementAttempt throws UnsupportedError in online mode (must use advance_placement)', () async {
       final backend = await _bind((request) => _json(request, {}), signedInUser: 'learner-1');
 
