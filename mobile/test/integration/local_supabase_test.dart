@@ -27,22 +27,32 @@ const requireIntegration = bool.fromEnvironment(
 String? localIntegrationConfigError({
   required bool runFlag,
   required String supabaseUrl,
+  required String supabaseAnonKey,
   required String mailboxUrl,
 }) {
   if (!runFlag) return 'BILIMYOL_RUN_LOCAL_INTEGRATION is not true';
-  final backend = Uri.tryParse(supabaseUrl);
+  final backend = Uri.tryParse(supabaseUrl.trim());
   if (backend == null || !_isLoopback(backend)) {
-    return 'SUPABASE_URL must be a loopback http URL (got "$supabaseUrl")';
+    return 'SUPABASE_URL must be a loopback http URL without credentials (got "$supabaseUrl")';
   }
-  final mail = Uri.tryParse(mailboxUrl);
+  final cleanKey = supabaseAnonKey.trim();
+  if (cleanKey.isEmpty || cleanKey.contains('demo-anon-key')) {
+    return 'SUPABASE_ANON_KEY must be set to the disposable local anon/publishable key';
+  }
+  if (SupabaseConfig.isServiceRoleKey(cleanKey)) {
+    return 'SUPABASE_ANON_KEY must not be a privileged service_role or sb_secret_ key';
+  }
+  final mail = Uri.tryParse(mailboxUrl.trim());
   if (mail == null || !_isLoopback(mail)) {
-    return 'BILIMYOL_LOCAL_MAILBOX must be a loopback http URL (got "$mailboxUrl")';
+    return 'BILIMYOL_LOCAL_MAILBOX must be a loopback http URL without credentials (got "$mailboxUrl")';
   }
   return null;
 }
 
 bool _isLoopback(Uri uri) =>
-    uri.scheme == 'http' && ['127.0.0.1', 'localhost'].contains(uri.host);
+    uri.scheme == 'http' &&
+    uri.userInfo.isEmpty &&
+    ['127.0.0.1', 'localhost'].contains(uri.host);
 
 Future<Uri> _mailVerificationLink(
   HttpClient http,
@@ -152,6 +162,7 @@ void main() {
       final error = localIntegrationConfigError(
         runFlag: enabled,
         supabaseUrl: SupabaseConfig.supabaseUrl,
+        supabaseAnonKey: SupabaseConfig.supabaseAnonKey,
         mailboxUrl: mailbox,
       );
       expect(
@@ -167,15 +178,31 @@ void main() {
         : 'Only enforced when BILIMYOL_REQUIRE_LOCAL_INTEGRATION=true (CI).',
   );
 
-  test('localIntegrationConfigError rejects missing flags and non-loopback hosts', () {
+  test('localIntegrationConfigError rejects missing flags, bad keys, credentials, and non-loopback hosts', () {
+    const sampleAnonKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYW5vbiJ9.sig';
     expect(
-      localIntegrationConfigError(runFlag: false, supabaseUrl: '', mailboxUrl: ''),
+      localIntegrationConfigError(
+        runFlag: false,
+        supabaseUrl: '',
+        supabaseAnonKey: '',
+        mailboxUrl: '',
+      ),
       contains('BILIMYOL_RUN_LOCAL_INTEGRATION'),
     );
     expect(
       localIntegrationConfigError(
         runFlag: true,
         supabaseUrl: 'https://prod-project.supabase.co',
+        supabaseAnonKey: sampleAnonKey,
+        mailboxUrl: 'http://127.0.0.1:54324',
+      ),
+      contains('SUPABASE_URL'),
+    );
+    expect(
+      localIntegrationConfigError(
+        runFlag: true,
+        supabaseUrl: 'http://user:pass@127.0.0.1:54321',
+        supabaseAnonKey: sampleAnonKey,
         mailboxUrl: 'http://127.0.0.1:54324',
       ),
       contains('SUPABASE_URL'),
@@ -184,6 +211,25 @@ void main() {
       localIntegrationConfigError(
         runFlag: true,
         supabaseUrl: 'http://127.0.0.1:54321',
+        supabaseAnonKey: '   ',
+        mailboxUrl: 'http://127.0.0.1:54324',
+      ),
+      contains('SUPABASE_ANON_KEY'),
+    );
+    expect(
+      localIntegrationConfigError(
+        runFlag: true,
+        supabaseUrl: 'http://127.0.0.1:54321',
+        supabaseAnonKey: 'sb_secret_not_allowed',
+        mailboxUrl: 'http://127.0.0.1:54324',
+      ),
+      contains('service_role'),
+    );
+    expect(
+      localIntegrationConfigError(
+        runFlag: true,
+        supabaseUrl: 'http://127.0.0.1:54321',
+        supabaseAnonKey: sampleAnonKey,
         mailboxUrl: '',
       ),
       contains('BILIMYOL_LOCAL_MAILBOX'),
@@ -192,6 +238,7 @@ void main() {
       localIntegrationConfigError(
         runFlag: true,
         supabaseUrl: 'http://127.0.0.1:54321',
+        supabaseAnonKey: sampleAnonKey,
         mailboxUrl: 'http://localhost:54324',
       ),
       isNull,

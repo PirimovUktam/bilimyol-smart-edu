@@ -187,7 +187,23 @@ Deno.test("W6-B1 FIX-P1-43: generate_lesson looks up the cache by the exact comp
       assertEquals(lookup.get("generation_model"), "eq.gemini-3.6-flash", "cache is scoped to the default model");
 
       const leaked = [...collectKeys(body)].filter((key) =>
-        ["correctIndex", "correct_index", "correctOption", "correct_option", "correct_option_id", "explanation"].includes(key)
+        [
+          "correctIndex",
+          "correct_index",
+          "correctOption",
+          "correct_option",
+          "correctOptionId",
+          "correct_option_id",
+          "correctAnswer",
+          "correct_answer",
+          "answerIndex",
+          "answer_index",
+          "acceptedAnswers",
+          "accepted_answers",
+          "orderedTokens",
+          "ordered_tokens",
+          "explanation",
+        ].includes(key)
       );
       assertEquals(leaked.join(","), "", "learner response must not expose answer keys");
       const questions = body.questions as Array<Record<string, unknown>>;

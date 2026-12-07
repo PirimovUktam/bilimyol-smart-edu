@@ -1064,20 +1064,24 @@ export function registerTests() {
         );
         await checkBtn.click();
 
+        const feedbackBanner = main
+          .getByRole('status')
+          .filter({ hasText: /Javobni ko‘rib chiqamiz/i });
         await helpers.expectVisibleFast(
-          main.getByText(/Javobni ko‘rib chiqamiz|tartib|mos|izoh/i),
-          'T2-F5-05 (M2): Expected targeted error hint after partial/misordered sentence_order or word_match submission.',
+          feedbackBanner,
+          'T2-F5-05 (M2): Expected targeted error feedback banner after partial/misordered sentence_order or word_match submission.',
           FAST_TIMEOUT,
         );
         assert.equal(await main.getByText('To‘g‘ri javob!').count(), 0);
 
-        const retryBtn = main.getByRole('button', { name: /Qayta urinish|Tozalash/i }).first();
+        const retryBtn = main.getByRole('button', { name: /^Qayta urinish$/i }).first();
         await helpers.expectVisibleFast(
           retryBtn,
-          'T2-F5-05 (M2): Expected retry/reset button without locking out learner.',
+          'T2-F5-05 (M2): Expected Qayta urinish button without locking out learner.',
           FAST_TIMEOUT,
         );
         await retryBtn.click();
+        await feedbackBanner.waitFor({ state: 'hidden', timeout: FAST_TIMEOUT });
         assert.equal(
           await tokens.first().isEnabled(),
           true,

@@ -79,7 +79,13 @@ async function switchSubject(name) {
 async function signup(account) {
   await page.goto(app, { waitUntil: 'domcontentloaded' });
   const skipTourBtn = page.getByRole('button', { name: 'O‘tkazib yuborish', exact: true });
-  if (await skipTourBtn.isVisible().catch(() => false)) {
+  const registerBtn = page.getByRole('button', { name: 'Ro‘yxatdan o‘tish', exact: true });
+  // ProductTourView is lazy-loaded on first visit; race both entry CTAs before deciding.
+  const entry = await Promise.race([
+    skipTourBtn.waitFor({ state: 'visible', timeout: 15000 }).then(() => 'tour'),
+    registerBtn.waitFor({ state: 'visible', timeout: 15000 }).then(() => 'welcome'),
+  ]);
+  if (entry === 'tour') {
     await skipTourBtn.click();
   }
   await click('Ro‘yxatdan o‘tish');
@@ -174,10 +180,17 @@ try {
   await click(/Tekshirish/i, main);
   await waitFor(main.getByText('To‘g‘ri javob: 7', { exact: true }));
   assert.equal(diagnosisRequests.length, 0, 'Scoring does not depend on AI.');
+  const isTutorResponse = (response) => {
+    const url = new URL(response.url());
+    return url.origin === backend && url.pathname.endsWith('/functions/v1/yolchi-tutor');
+  };
   await allowExpectedBackendFailure(
     (pathname) => pathname.endsWith('/functions/v1/yolchi-tutor'),
     async () => {
-      await click('Yo‘lchi AI tahlili', main);
+      await Promise.all([
+        page.waitForResponse(isTutorResponse),
+        click('Yo‘lchi AI tahlili', main),
+      ]);
       const diagnosisPanel = page.getByRole('dialog', { name: 'Yo‘lchi bilan xato tahlili' });
       await waitFor(diagnosisPanel.getByText('Tayyor izoh', { exact: true }));
       assert.equal(diagnosisRequests.length, 1);
@@ -236,6 +249,7 @@ try {
   const engCompleteDialog = page.getByRole('dialog', { name: /Dars.*yakunlandi/i });
   await waitFor(engCompleteDialog);
   await click('Ta’lim yo‘liga o‘tish', engCompleteDialog);
+  await engCompleteDialog.waitFor({ state: 'hidden', timeout: 15000 });
   const engAttempt = await owner
     .from('answer_attempts')
     .select('question_id,is_correct')
@@ -317,7 +331,13 @@ try {
   await allowExpectedBackendFailure(
     (pathname, status) => pathname.endsWith('/auth/v1/token') && status === 400,
     async () => {
-      await login(first, 'Wrong-' + randomUUID());
+      await Promise.all([
+        page.waitForResponse((response) => {
+          const url = new URL(response.url());
+          return url.origin === backend && url.pathname.endsWith('/auth/v1/token') && response.status() === 400;
+        }),
+        login(first, 'Wrong-' + randomUUID()),
+      ]);
       await waitFor(main.getByRole('alert').getByText('Email yoki parol xato.'));
     },
   );
@@ -346,9 +366,15 @@ try {
   await allowExpectedBackendFailure(
     (pathname) => pathname.endsWith('/functions/v1/yolchi-tutor'),
     async () => {
-      await click('Savolni yuborish', main);
+      await Promise.all([
+        page.waitForResponse(isTutorResponse),
+        click('Savolni yuborish', main),
+      ]);
       await waitFor(main.getByRole('button', { name: 'Qayta urinish' }));
-      await click('Qayta urinish', main);
+      await Promise.all([
+        page.waitForResponse(isTutorResponse),
+        click('Qayta urinish', main),
+      ]);
       await waitFor(main.getByRole('button', { name: 'Qayta urinish' }));
     },
   );
@@ -395,7 +421,10 @@ try {
   }
   if (process.env.E2E_ADMIN_EMAIL && process.env.E2E_ADMIN_PASSWORD) {
     const staff = { email: process.env.E2E_ADMIN_EMAIL, password: process.env.E2E_ADMIN_PASSWORD };
-    await page.evaluate(() => localStorage.clear());
+    await page.evaluate(() => {
+      localStorage.clear();
+      sessionStorage.clear();
+    });
     await page.goto(app + '/login', { waitUntil: 'domcontentloaded' });
     await login(staff);
     await waitFor(heading(/Administrator Konsoli/));

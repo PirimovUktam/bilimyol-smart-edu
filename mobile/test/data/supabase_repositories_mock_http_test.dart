@@ -12,6 +12,8 @@ import 'package:bilimyol_mobile/data/repositories/supabase_learner_repository.da
 import 'package:bilimyol_mobile/data/repositories/supabase_lesson_repository.dart';
 import 'package:bilimyol_mobile/domain/entities/course.dart';
 import 'package:bilimyol_mobile/domain/entities/learner_profile.dart';
+import 'package:bilimyol_mobile/domain/entities/lesson.dart';
+import 'package:bilimyol_mobile/domain/entities/question.dart';
 import 'package:bilimyol_mobile/domain/repositories/i_learner_repository.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
@@ -253,6 +255,84 @@ void main() {
       },
     );
 
+    test('getLessonById maps a curated learner_lessons row without hitting generated view and masks answer keys', () async {
+      final backend = await _bind((request) {
+        if (request.url.path == '/rest/v1/learner_lessons') {
+          return _json(request, {
+            'id': 'lesson_eng_starter',
+            'course_id': 'course_eng_01',
+            'skill_id': 'skill_eng_vocab',
+            'title': 'Birinchi inglizcha so‘zlar',
+            'title_ru': 'Первые английские слова',
+            'summary': 'Salomlashish',
+            'estimated_minutes': 5,
+            'is_locked': false,
+            'steps': [
+              {
+                'id': 'step_1',
+                'stepNumber': 1,
+                'type': 'concept',
+                'title': 'Asosiy tushuncha',
+                'content': 'Hello = salom',
+              },
+              {
+                'id': 'step_2',
+                'stepNumber': 2,
+                'type': 'interactive_question',
+                'title': 'Mashq',
+                'content': 'Tanishtiring',
+                'interactiveQuestion': {
+                  'id': 'q_lesson_eng_starter_quiz',
+                  'questionType': 'text_input',
+                  'text': 'Introduce yourself as Sam.',
+                  'options': <String>[],
+                  'difficulty': 'easy',
+                },
+              },
+            ],
+            'reinforcement_exercise': {
+              'id': 'q_lesson_eng_starter_practice',
+              'text': 'Reply politely',
+              'options': ['Goodbye.', 'Nice to meet you.'],
+              'difficulty': 'easy',
+            },
+          });
+        }
+        return _json(request, {'message': 'unexpected ${request.url.path}'}, 404);
+      }, signedInUser: 'learner-1');
+
+      final lesson = await SupabaseLessonRepository().getLessonById('lesson_eng_starter');
+
+      expect(lesson, isNotNull);
+      expect(lesson!.id, 'lesson_eng_starter');
+      expect(lesson.courseId, 'course_eng_01');
+      expect(lesson.titleRu, 'Первые английские слова');
+      expect(lesson.steps, hasLength(2));
+      expect(lesson.steps.first.type, LessonStepType.concept);
+      expect(lesson.steps.last.interactiveQuestion?.id, 'q_lesson_eng_starter_quiz');
+      expect(lesson.steps.last.interactiveQuestion?.mode, QuestionMode.textInput);
+      expect(lesson.reinforcementExercise.correctIndex, -1);
+      expect(backend.rest('learner_lessons'), hasLength(1));
+      expect(backend.rest('learner_generated_lessons'), isEmpty);
+    });
+
+    test('getLessonById propagates PostgREST 500 instead of falling back to seed lessons', () async {
+      await _bind(
+        (request) => _json(request, {
+          'code': 'XX000',
+          'message': 'database failure',
+          'details': null,
+          'hint': null,
+        }, 500),
+        signedInUser: 'learner-1',
+      );
+
+      await expectLater(
+        SupabaseLessonRepository().getLessonById('lesson_eng_starter'),
+        throwsA(isA<PostgrestException>()),
+      );
+    });
+
     test('getLessonById requires an authenticated session', () async {
       final backend = await _bind((request) => _json(request, []));
 
@@ -310,6 +390,42 @@ void main() {
         throwsA(isA<StateError>()),
       );
       expect(backend.requests.where((r) => r.url.path.startsWith('/rest/')), isEmpty);
+    });
+
+    test('saveCourseLearningPlan forwards mapped RPC params with learner JWT and propagates PostgREST errors', () async {
+      Map<String, dynamic>? capturedParams;
+      String? capturedAuth;
+      await _bind((request) {
+        if (request.url.path == '/rest/v1/rpc/save_course_learning_plan') {
+          capturedParams = jsonDecode(request.body) as Map<String, dynamic>;
+          capturedAuth = request.headers['Authorization'];
+          return _json(request, {
+            'code': '42501',
+            'message': 'row-level security policy violation',
+            'details': null,
+            'hint': null,
+          }, 403);
+        }
+        return _json(request, {'message': 'unexpected ${request.url.path}'}, 404);
+      }, signedInUser: 'learner-1');
+
+      await expectLater(
+        SupabaseLearnerRepository().saveCourseLearningPlan(
+          courseId: 'course_eng_01',
+          goal: OnboardingGoal.examPrep,
+          dailyMinutes: 30,
+          initialLevel: InitialLevel.intermediate,
+        ),
+        throwsA(isA<PostgrestException>()),
+      );
+      expect(capturedParams, {
+        'p_course_id': 'course_eng_01',
+        'p_goal': 'exam_prep',
+        'p_daily_minutes': 30,
+        'p_level': 'intermediate',
+      });
+      expect(capturedAuth, startsWith('Bearer '));
+      expect(capturedAuth, isNot('Bearer w6b1-anon-key'));
     });
 
     test('saveCourseLearningPlan rejects unauthenticated callers without hitting network', () async {

@@ -1,4 +1,4 @@
-import { describe, it, expect, beforeEach, vi } from 'vitest';
+import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest';
 import { InMemoryCourseRepository } from '../data/repositories/InMemoryCourseRepository';
 import { InMemoryLessonRepository } from '../data/repositories/InMemoryLessonRepository';
 import { supabaseLessonRepository } from '../data/repositories/SupabaseLessonRepository';
@@ -19,6 +19,10 @@ describe('Subject-Lesson Alignment & AI Loading Regression Suite', () => {
     useLessonStore.getState().resetLessonState();
     useLessonStore.getState().clearError();
     vi.clearAllMocks();
+  });
+
+  afterEach(() => {
+    vi.restoreAllMocks();
   });
 
   // 1. Ingliz tili tanlash -> ingliz tili mazmuni va to'g'ri course ID

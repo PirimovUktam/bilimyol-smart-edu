@@ -47,8 +47,10 @@ jobs:
         run: npm run validate:curricula
       - name: English media verifier
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq --no-install-recommends ffmpeg
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq --no-install-recommends ffmpeg
+          fi
           npm run verify:english-media
       - name: Unit / integration tests with coverage floor
         run: npm run test:coverage
@@ -174,12 +176,17 @@ jobs:
             -H "Content-Type: application/json" \
             -d "$(jq -n --arg email "$admin_email" --arg password "$admin_password" '{email:$email,password:$password,data:{first_name:"CI",last_name:"Admin"}}')" \
             > /dev/null
-          psql "$db" -v ON_ERROR_STOP=1 -v admin_email="$admin_email" -c \
-            "UPDATE auth.users SET email_confirmed_at = COALESCE(email_confirmed_at, now()) WHERE lower(email) = lower(:'admin_email');"
-          promote_ok="$(psql "$db" -v ON_ERROR_STOP=1 -v admin_email="$admin_email" -tAc \
-            "SELECT COALESCE((public.promote_user_to_admin(:'admin_email')->>'success')::boolean, false);")"
-          if [ "$promote_ok" != "t" ]; then
-            echo "::error::Failed to promote disposable CI admin account via promote_user_to_admin."
+          updated_admin_rows="$(psql "$db" -v ON_ERROR_STOP=1 -v admin_email="$admin_email" -q -tA \
+            <<< "WITH updated AS (UPDATE auth.users SET email_confirmed_at = COALESCE(email_confirmed_at, now()) WHERE lower(email) = lower(:'admin_email') RETURNING 1) SELECT count(*) FROM updated;")"
+          if [ "$updated_admin_rows" != "1" ]; then
+            echo "::error::Expected 1 auth.users row for disposable CI admin, updated ${updated_admin_rows:-0}."
+            exit 1
+          fi
+          promote_json="$(psql "$db" -v ON_ERROR_STOP=1 -v admin_email="$admin_email" -q -tA \
+            <<< "SELECT public.promote_user_to_admin(:'admin_email')::text;")"
+          if [ "$(jq -r '.success // false' <<< "$promote_json")" != "true" ]; then
+            promote_msg="$(jq -r '.message // "unknown error"' <<< "$promote_json" 2>/dev/null || echo 'invalid JSON response')"
+            echo "::error::Failed to promote disposable CI admin account via promote_user_to_admin: $promote_msg"
             exit 1
           fi
           # Build the compiled bundle in dedicated loopback-only e2e-supabase mode (demo stays disabled)

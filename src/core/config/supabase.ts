@@ -4,6 +4,8 @@ import { configureLearningRuntime } from '@/domain/personalization/learningRunti
 
 export type { Database } from './database.types';
 
+declare const __BILIMYOL_VERCEL_ENV__: string | undefined;
+
 export const DEFAULT_HTTP_TIMEOUT_MS = 15_000;
 export const AI_FUNCTION_TIMEOUT_MS = 25_000;
 
@@ -42,9 +44,15 @@ export function isServiceRoleKey(rawKey: string): boolean {
   }
 }
 
-const isLoopbackUrl = /^http:\/\/(?:127\.0\.0\.1|localhost):\d+\/?$/.test(rawSupabaseUrl);
+// Keep loopback matching behind compile-time DEV / e2e-supabase guards so
+// Rolldown dead-code-eliminates loopback URL code from production bundles, and
+// fail closed unconditionally on Vercel production deployments.
 const allowLoopbackSupabase =
-  (import.meta.env.DEV || import.meta.env.MODE === 'e2e-supabase') && isLoopbackUrl;
+  (import.meta.env.DEV ||
+    (import.meta.env.MODE === 'e2e-supabase' &&
+      (typeof __BILIMYOL_VERCEL_ENV__ !== 'string' ||
+        __BILIMYOL_VERCEL_ENV__.trim().toLowerCase() !== 'production'))) &&
+  /^http:\/\/(?:127\.0\.0\.1|localhost):\d+\/?$/.test(rawSupabaseUrl.trim());
 
 const initialConfigured = Boolean(
   rawSupabaseKey &&
@@ -219,8 +227,8 @@ export function createTimeoutFetch(options?: {
 const FALLBACK_URL = 'https://invalid-not-configured.supabase.co';
 const FALLBACK_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.e30.mock-anon-key';
 
-const supabaseUrl = isSupabaseConfigured ? rawSupabaseUrl : FALLBACK_URL;
-const supabaseAnonKey = isSupabaseConfigured ? rawSupabaseKey : FALLBACK_KEY;
+const supabaseUrl = isSupabaseConfigured ? rawSupabaseUrl.trim() : FALLBACK_URL;
+const supabaseAnonKey = isSupabaseConfigured ? rawSupabaseKey.trim() : FALLBACK_KEY;
 
 export const supabaseProjectRef = supabaseUrl.replace(/^https?:\/\//, '').split('.')[0];
 

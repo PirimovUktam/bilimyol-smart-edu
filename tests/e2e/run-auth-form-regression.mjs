@@ -17,9 +17,10 @@ process.env.VITE_SUPABASE_URL = 'https://w6b1-auth-form.supabase.co';
 process.env.VITE_SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYW5vbiJ9.mock';
 
 const { build, preview } = await import('vite');
-await build({ mode, build: { outDir } });
-const server = await preview({ mode, build: { outDir }, preview: { host, port, strictPort: true } });
+let server = null;
 try {
+  await build({ mode, build: { outDir } });
+  server = await preview({ mode, build: { outDir }, preview: { host, port, strictPort: true } });
   const run = spawn(process.execPath, ['tests/e2e/auth-form-regression.mjs'], {
     stdio: 'inherit',
     env: { ...process.env, E2E_APP_URL: `http://${host}:${port}` },
@@ -27,7 +28,9 @@ try {
   const [exit] = await once(run, 'exit');
   process.exitCode = exit ?? 1;
 } finally {
-  server.httpServer.closeAllConnections?.();
-  await new Promise((resolve) => server.httpServer.close(resolve));
+  if (server) {
+    server.httpServer.closeAllConnections?.();
+    await new Promise((resolve) => server.httpServer.close(resolve));
+  }
   await rm(outDir, { recursive: true, force: true });
 }

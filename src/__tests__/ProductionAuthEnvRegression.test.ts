@@ -147,10 +147,23 @@ describe('Production Auth & Supabase Env Regression Tests', () => {
 
     vi.resetModules();
     vi.stubEnv('MODE', 'e2e-supabase');
+    vi.stubEnv('VITE_SUPABASE_URL', '  http://127.0.0.1:54321  ');
     const e2eLoopback = await vi.importActual<typeof import('../core/config/supabase')>('../core/config/supabase');
     const { resolveWebDemoModeAllowed } = await import('../core/runtime/demoRuntime');
     expect(e2eLoopback.isSupabaseConfigured).toBe(true);
     expect(resolveWebDemoModeAllowed({ prod: true, dev: false, mode: 'e2e-supabase' })).toBe(false);
+
+    // Explicit Vercel production deployment flag must override e2e-supabase loopback mode.
+    vi.resetModules();
+    vi.stubGlobal('__BILIMYOL_VERCEL_ENV__', 'production');
+    const vercelProdLoopback = await vi.importActual<typeof import('../core/config/supabase')>('../core/config/supabase');
+    expect(vercelProdLoopback.isSupabaseConfigured).toBe(false);
+
+    vi.resetModules();
+    vi.stubGlobal('__BILIMYOL_VERCEL_ENV__', 'preview');
+    const vercelPreviewLoopback = await vi.importActual<typeof import('../core/config/supabase')>('../core/config/supabase');
+    expect(vercelPreviewLoopback.isSupabaseConfigured).toBe(true);
+    expect(vercelPreviewLoopback.supabaseProjectRef).toBe('127');
   });
 
   it('C: Role comes strictly from public.profiles, never from the email or signup metadata', async () => {

@@ -1,4 +1,6 @@
+import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 
@@ -212,5 +214,58 @@ describe('W6-B1 FIX-P1-43: Test & CI blind-spot elimination', () => {
     const authAudit = readRepoFile('src/__tests__/ProductionAuthEnvRegression.test.ts');
     expect(authAudit).toContain('AppRouter');
     expect(authAudit).toContain('AuthProvider');
+  });
+
+  it('never passes psql :variable interpolation inside -c/--command strings in ci.yml', () => {
+    const job = extractJobBlock(ci, 'supabase-journey').replace(/\\\r?\n\s*/g, ' ');
+    // PostgreSQL psql does not interpolate :'var' inside -c "..." strings; SQL must be fed via stdin.
+    const psqlLines = job.split(/\r?\n/).filter((line) => /\bpsql\b/.test(line));
+    expect(psqlLines.length).toBeGreaterThan(0);
+    for (const line of psqlLines) {
+      if (/(?:^|\s)(?:-[A-Za-z]*c\b|--command\b)/.test(line)) {
+        expect(line, `psql -c does not interpolate :var: ${line}`).not.toMatch(/:'[A-Za-z_]\w*'/);
+      }
+    }
+    expect(job).toMatch(/\bpsql\b[^\n]*(?:<<<|<<-?'?\w+'?)/);
+  });
+
+  it('guards supabase.mjs against lazy ProductTour hydration and async retry-response races', () => {
+    const supabaseE2e = readRepoFile('tests/e2e/supabase.mjs');
+    // signup() must wait for either the tour skip button or the register button before inspecting visibility.
+    expect(supabaseE2e).toMatch(/Promise\.race\(\[[\s\S]*skipTourBtn[\s\S]*\]\)/);
+    // Retrying yolchi-tutor inside allowExpectedBackendFailure must await the HTTP response before exiting the scope.
+    expect(supabaseE2e).toMatch(/allowExpectedBackendFailure[\s\S]*waitForResponse[\s\S]*Qayta urinish/);
+    // Switching to admin must clear both localStorage and sessionStorage.
+    expect(supabaseE2e).toContain('sessionStorage.clear()');
+  });
+});
+
+describe('W6-B1 FIX-P2-21: scripts/check-lcov-floor.mjs fails closed on invalid inputs', () => {
+  const scriptPath = path.join(repoRoot, 'scripts/check-lcov-floor.mjs');
+
+  function runFloor(lcovContent: string, minArg: string) {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'bilimyol-lcov-'));
+    const file = path.join(dir, 'lcov.info');
+    fs.writeFileSync(file, lcovContent, 'utf8');
+    try {
+      return spawnSync(process.execPath, [scriptPath, file, minArg], { encoding: 'utf8' });
+    } finally {
+      fs.rmSync(dir, { recursive: true, force: true });
+    }
+  }
+
+  it('passes at/above floor and fails below floor', () => {
+    expect(runFloor('SF:a.dart\nLF:100\nLH:87\nend_of_record\n', '87').status).toBe(0);
+    expect(runFloor('SF:a.dart\nLF:100\nLH:86\nend_of_record\n', '87').status).toBe(1);
+  });
+
+  it('fails closed on NaN records, LH > LF, negative counts, empty files, and blank floor args', () => {
+    expect(runFloor('SF:a.dart\nLF:abc\nLH:10\nend_of_record\n', '87').status).toBe(1);
+    expect(runFloor('SF:a.dart\nLF:10\nLH:xyz\nend_of_record\n', '87').status).toBe(1);
+    expect(runFloor('SF:a.dart\nLF:10\nLH:15\nend_of_record\n', '87').status).toBe(1);
+    expect(runFloor('SF:a.dart\nLF:-10\nLH:-10\nend_of_record\n', '87').status).toBe(1);
+    expect(runFloor('', '87').status).toBe(1);
+    expect(runFloor('SF:a.dart\nLF:100\nLH:1\nend_of_record\n', '').status).toBe(2);
+    expect(runFloor('SF:a.dart\nLF:100\nLH:1\nend_of_record\n', '   ').status).toBe(2);
   });
 });
