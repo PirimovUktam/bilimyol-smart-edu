@@ -5,6 +5,8 @@ import { configureLearningRuntime } from '@/domain/personalization/learningRunti
 export type { Database } from './database.types';
 
 declare const __BILIMYOL_VERCEL_ENV__: string | undefined;
+declare const __BILIMYOL_APP_ENV__: string | undefined;
+declare const __BILIMYOL_LOOPBACK_BUILD_ALLOWED__: boolean;
 
 export const DEFAULT_HTTP_TIMEOUT_MS = 15_000;
 export const AI_FUNCTION_TIMEOUT_MS = 25_000;
@@ -44,18 +46,45 @@ export function isServiceRoleKey(rawKey: string): boolean {
   }
 }
 
-// Keep loopback matching behind compile-time DEV / e2e-supabase guards so
-// Rolldown dead-code-eliminates loopback URL code from production bundles, and
-// fail closed unconditionally on Vercel production deployments.
-const allowLoopbackSupabase =
-  (import.meta.env.DEV ||
-    (import.meta.env.MODE === 'e2e-supabase' &&
-      (typeof __BILIMYOL_VERCEL_ENV__ !== 'string' ||
-        __BILIMYOL_VERCEL_ENV__.trim().toLowerCase() !== 'production'))) &&
-  /^http:\/\/(?:127\.0\.0\.1|localhost):\d+\/?$/.test(rawSupabaseUrl.trim());
+const PRODUCTION_ENV_TOKENS = new Set(['production', 'prod']);
+
+function isProductionEnvToken(raw: unknown): boolean {
+  return typeof raw === 'string' && PRODUCTION_ENV_TOKENS.has(raw.trim().toLowerCase());
+}
+
+function isLoopbackSupabaseUrl(url: string): boolean {
+  const match = /^http:\/\/(?:127\.0\.0\.1|localhost):(\d+)\/?$/.exec(url.trim());
+  if (!match) return false;
+  const port = Number(match[1]);
+  return Number.isInteger(port) && port >= 1 && port <= 65535;
+}
+
+function isLoopbackModeAllowed(): boolean {
+  const metaEnv = import.meta.env as Record<string, string | boolean | undefined>;
+  const buildVercelEnv = typeof __BILIMYOL_VERCEL_ENV__ === 'string' ? __BILIMYOL_VERCEL_ENV__ : '';
+  const buildAppEnv = typeof __BILIMYOL_APP_ENV__ === 'string' ? __BILIMYOL_APP_ENV__ : '';
+  if (
+    isProductionEnvToken(buildVercelEnv) ||
+    isProductionEnvToken(buildAppEnv) ||
+    isProductionEnvToken(metaEnv.VITE_VERCEL_ENV) ||
+    isProductionEnvToken(metaEnv.VITE_APP_ENV)
+  ) {
+    return false;
+  }
+  return metaEnv.DEV === true || metaEnv.DEV === 'true' || metaEnv.MODE === 'e2e-supabase';
+}
+
+// Keep loopback matching behind a compile-time boolean so Rolldown
+// dead-code-eliminates loopback URL parsing from both client and unminified SSR
+// production bundles, and fail closed unconditionally when any production env
+// token ('production' | 'prod') is set across VERCEL_ENV / VITE_VERCEL_ENV /
+// APP_ENV / VITE_APP_ENV.
+const allowLoopbackSupabase = __BILIMYOL_LOOPBACK_BUILD_ALLOWED__
+  ? isLoopbackModeAllowed() && isLoopbackSupabaseUrl(rawSupabaseUrl)
+  : false;
 
 const initialConfigured = Boolean(
-  rawSupabaseKey &&
+  rawSupabaseKey.trim() &&
     !isServiceRoleKey(rawSupabaseKey) &&
     (isValidSupabaseUrl(rawSupabaseUrl) || allowLoopbackSupabase),
 );

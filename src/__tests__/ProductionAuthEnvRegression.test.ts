@@ -3,7 +3,7 @@
 // resolver, AuthProvider actions, AppRouter guards) instead of re-implementing
 // the rule inline in the test.
 import { createElement } from 'react';
-import { renderToString } from 'react-dom/server';
+import { act, cleanup, fireEvent, render, waitFor } from '@testing-library/react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import type { AuthContextType, UserProfile } from '../core/context/useAuth';
 
@@ -16,6 +16,8 @@ const backend = vi.hoisted(() => ({
   signIn: vi.fn(),
   signOut: vi.fn(),
   getUser: vi.fn(),
+  getSession: vi.fn(),
+  onAuthStateChange: vi.fn(),
 }));
 
 vi.mock('../core/config/supabase', () => ({
@@ -24,7 +26,13 @@ vi.mock('../core/config/supabase', () => ({
   },
   supabase: {
     from: backend.from,
-    auth: { signInWithPassword: backend.signIn, signOut: backend.signOut, getUser: backend.getUser },
+    auth: {
+      signInWithPassword: backend.signIn,
+      signOut: backend.signOut,
+      getUser: backend.getUser,
+      getSession: backend.getSession,
+      onAuthStateChange: backend.onAuthStateChange,
+    },
   },
 }));
 
@@ -57,16 +65,30 @@ function memoryStorage(): Storage {
   };
 }
 
-async function renderAuthActions(): Promise<AuthContextType> {
+interface MountedAuthHandle {
+  readonly current: AuthContextType;
+  unmount: () => void;
+}
+
+async function renderAuthActions(): Promise<MountedAuthHandle> {
   const { AuthProvider } = await import('../core/context/AuthContext');
   const { useAuth } = await import('../core/context/useAuth');
-  let captured!: AuthContextType;
+  const currentAuth: { value: AuthContextType | null } = { value: null };
   function Capture() {
-    captured = useAuth();
+    currentAuth.value = useAuth();
     return null;
   }
-  renderToString(createElement(AuthProvider, null, createElement(Capture)));
-  return captured;
+  const view = render(createElement(AuthProvider, null, createElement(Capture)));
+  await act(async () => {
+    await Promise.resolve();
+  });
+  return {
+    get current() {
+      if (!currentAuth.value) throw new Error('AuthProvider context was not captured.');
+      return currentAuth.value;
+    },
+    unmount: () => view.unmount(),
+  };
 }
 
 beforeEach(() => {
@@ -79,11 +101,14 @@ beforeEach(() => {
   backend.eq.mockReturnValue({ maybeSingle: backend.maybeSingle });
   backend.signIn.mockResolvedValue({ data: { user, session: { user, access_token: 'jwt' } }, error: null });
   backend.getUser.mockResolvedValue({ data: { user }, error: null });
+  backend.getSession.mockResolvedValue({ data: { session: null }, error: null });
+  backend.onAuthStateChange.mockReturnValue({ data: { subscription: { unsubscribe: vi.fn() } } });
   backend.signOut.mockResolvedValue({ error: null });
   vi.spyOn(console, 'warn').mockImplementation(() => {});
 });
 
 afterEach(async () => {
+  cleanup();
   const { setDemoRuntimeActive } = await import('../core/runtime/demoRuntime');
   setDemoRuntimeActive(false);
   vi.unstubAllGlobals();
@@ -112,22 +137,34 @@ describe('Production Auth & Supabase Env Regression Tests', () => {
 
     backend.configured = false;
     const auth = await renderAuthActions();
-    const result = await auth.signIn('student@example.uz', 'not-a-real-password');
+    let result!: Awaited<ReturnType<AuthContextType['signIn']>>;
+    await act(async () => {
+      result = await auth.current.signIn('student@example.uz', 'not-a-real-password');
+    });
     expect(result.error).toBeInstanceOf(Error);
     expect(result.profile).toBeUndefined();
     expect(backend.signIn).not.toHaveBeenCalled();
-    expect(auth.profile).toBeNull();
-    expect(auth.isDemoMode).toBe(false);
+    expect(auth.current.profile).toBeNull();
+    expect(auth.current.isDemoMode).toBe(false);
     expect(localStorage.getItem('bilimyol_auth_session')).toBeNull();
+    auth.unmount();
   });
 
-  it('B: A valid hosted env configures the client and derives the project ref; privileged keys are refused', async () => {
+  it('B: A valid hosted env configures the client and derives the project ref; privileged, blank, and smuggled configs are refused', async () => {
+    const sampleAnonKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYW5vbiJ9.signature';
     vi.resetModules();
     vi.stubEnv('VITE_SUPABASE_URL', 'https://abcdefgh.supabase.co');
-    vi.stubEnv('VITE_SUPABASE_ANON_KEY', 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYW5vbiJ9.signature');
+    vi.stubEnv('VITE_SUPABASE_ANON_KEY', sampleAnonKey);
     const config = await vi.importActual<typeof import('../core/config/supabase')>('../core/config/supabase');
     expect(config.isSupabaseConfigured).toBe(true);
     expect(config.supabaseProjectRef).toBe('abcdefgh');
+
+    // Whitespace-only anon key must fail closed rather than calling createClient(url, '').
+    vi.resetModules();
+    vi.stubEnv('VITE_SUPABASE_URL', 'https://abcdefgh.supabase.co');
+    vi.stubEnv('VITE_SUPABASE_ANON_KEY', '   \t\n  ');
+    const blankKey = await vi.importActual<typeof import('../core/config/supabase')>('../core/config/supabase');
+    expect(blankKey.isSupabaseConfigured).toBe(false);
 
     vi.resetModules();
     vi.stubEnv('VITE_SUPABASE_ANON_KEY', 'sb_secret_should_never_ship');
@@ -141,7 +178,7 @@ describe('Production Auth & Supabase Env Regression Tests', () => {
     vi.stubEnv('DEV', false);
     vi.stubEnv('MODE', 'production');
     vi.stubEnv('VITE_SUPABASE_URL', 'http://127.0.0.1:54321');
-    vi.stubEnv('VITE_SUPABASE_ANON_KEY', 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYW5vbiJ9.signature');
+    vi.stubEnv('VITE_SUPABASE_ANON_KEY', sampleAnonKey);
     const prodLoopback = await vi.importActual<typeof import('../core/config/supabase')>('../core/config/supabase');
     expect(prodLoopback.isSupabaseConfigured).toBe(false);
 
@@ -153,11 +190,58 @@ describe('Production Auth & Supabase Env Regression Tests', () => {
     expect(e2eLoopback.isSupabaseConfigured).toBe(true);
     expect(resolveWebDemoModeAllowed({ prod: true, dev: false, mode: 'e2e-supabase' })).toBe(false);
 
-    // Explicit Vercel production deployment flag must override e2e-supabase loopback mode.
+    // Boundary ports: 1 and 65535 are accepted; 0, 65536, portless, and smuggled URLs are rejected.
+    for (const validUrl of ['http://127.0.0.1:1', 'http://localhost:65535/']) {
+      vi.resetModules();
+      vi.stubEnv('VITE_SUPABASE_URL', validUrl);
+      const validLoopback = await vi.importActual<typeof import('../core/config/supabase')>('../core/config/supabase');
+      expect(validLoopback.isSupabaseConfigured, `expected ${validUrl} to be allowed`).toBe(true);
+    }
+    for (const invalidUrl of [
+      'http://127.0.0.1:0',
+      'http://127.0.0.1:65536',
+      'http://localhost:99999',
+      'http://127.0.0.1',
+      'http://127.0.0.1.evil.com:54321',
+      'http://localhost.evil.com:54321',
+      'http://user:pass@127.0.0.1:54321',
+      'http://127.0.0.1:54321/path',
+      'http://[::1]:54321',
+    ]) {
+      vi.resetModules();
+      vi.stubEnv('VITE_SUPABASE_URL', invalidUrl);
+      const rejected = await vi.importActual<typeof import('../core/config/supabase')>('../core/config/supabase');
+      expect(rejected.isSupabaseConfigured, `expected ${invalidUrl} to fail closed`).toBe(false);
+    }
+
+    // Explicit production tokens ('production' / 'prod') across VERCEL_ENV, VITE_VERCEL_ENV,
+    // APP_ENV, and VITE_APP_ENV must override e2e-supabase loopback mode.
+    vi.stubEnv('VITE_SUPABASE_URL', 'http://127.0.0.1:54321');
+    for (const prodToken of ['production', 'prod', '  PRODUCTION  ']) {
+      vi.resetModules();
+      vi.stubGlobal('__BILIMYOL_VERCEL_ENV__', prodToken);
+      const byVercel = await vi.importActual<typeof import('../core/config/supabase')>('../core/config/supabase');
+      expect(byVercel.isSupabaseConfigured, `VERCEL_ENV=${prodToken}`).toBe(false);
+      vi.stubGlobal('__BILIMYOL_VERCEL_ENV__', '');
+
+      vi.resetModules();
+      vi.stubGlobal('__BILIMYOL_APP_ENV__', prodToken);
+      const byAppEnv = await vi.importActual<typeof import('../core/config/supabase')>('../core/config/supabase');
+      expect(byAppEnv.isSupabaseConfigured, `APP_ENV=${prodToken}`).toBe(false);
+      vi.stubGlobal('__BILIMYOL_APP_ENV__', '');
+    }
+
     vi.resetModules();
-    vi.stubGlobal('__BILIMYOL_VERCEL_ENV__', 'production');
-    const vercelProdLoopback = await vi.importActual<typeof import('../core/config/supabase')>('../core/config/supabase');
-    expect(vercelProdLoopback.isSupabaseConfigured).toBe(false);
+    vi.stubEnv('VITE_APP_ENV', 'production');
+    const byViteAppEnv = await vi.importActual<typeof import('../core/config/supabase')>('../core/config/supabase');
+    expect(byViteAppEnv.isSupabaseConfigured).toBe(false);
+    vi.stubEnv('VITE_APP_ENV', '');
+
+    vi.resetModules();
+    vi.stubEnv('VITE_VERCEL_ENV', 'production');
+    const byViteVercelEnv = await vi.importActual<typeof import('../core/config/supabase')>('../core/config/supabase');
+    expect(byViteVercelEnv.isSupabaseConfigured).toBe(false);
+    vi.stubEnv('VITE_VERCEL_ENV', '');
 
     vi.resetModules();
     vi.stubGlobal('__BILIMYOL_VERCEL_ENV__', 'preview');
@@ -168,9 +252,15 @@ describe('Production Auth & Supabase Env Regression Tests', () => {
 
   it('C: Role comes strictly from public.profiles, never from the email or signup metadata', async () => {
     backend.maybeSingle.mockResolvedValueOnce({ data: profileRow('student'), error: null });
-    const asStudent = await (await renderAuthActions()).signIn(user.email, 'not-a-real-password');
+    const studentAuth = await renderAuthActions();
+    let asStudent!: Awaited<ReturnType<AuthContextType['signIn']>>;
+    await act(async () => {
+      asStudent = await studentAuth.current.signIn(user.email, 'not-a-real-password');
+    });
     expect(asStudent.error).toBeNull();
     expect(asStudent.profile).toMatchObject({ id: user.id, role: 'student' });
+    expect(studentAuth.current.profile).toMatchObject({ id: user.id, role: 'student' });
+    studentAuth.unmount();
 
     backend.maybeSingle.mockResolvedValueOnce({
       data: { ...profileRow('admin'), email: 'plain.teacher@example.uz' },
@@ -180,8 +270,14 @@ describe('Production Auth & Supabase Env Regression Tests', () => {
       data: { user: { ...user, email: 'plain.teacher@example.uz', user_metadata: {} }, session: { user } },
       error: null,
     });
-    const asAdmin = await (await renderAuthActions()).signIn('plain.teacher@example.uz', 'not-a-real-password');
+    const adminAuth = await renderAuthActions();
+    let asAdmin!: Awaited<ReturnType<AuthContextType['signIn']>>;
+    await act(async () => {
+      asAdmin = await adminAuth.current.signIn('plain.teacher@example.uz', 'not-a-real-password');
+    });
     expect(asAdmin.profile).toMatchObject({ id: user.id, role: 'admin' });
+    expect(adminAuth.current.profile).toMatchObject({ id: user.id, role: 'admin' });
+    adminAuth.unmount();
   });
 
   it('F: Config fingerprint is published on window with real metadata', async () => {
@@ -197,18 +293,27 @@ describe('Production Auth & Supabase Env Regression Tests', () => {
 
   it('G: Self-profile query uses the direct identity predicate (profiles.id = auth user id)', async () => {
     backend.maybeSingle.mockResolvedValueOnce({ data: profileRow('student'), error: null });
-    await (await renderAuthActions()).signIn(user.email, 'not-a-real-password');
+    const auth = await renderAuthActions();
+    await act(async () => {
+      await auth.current.signIn(user.email, 'not-a-real-password');
+    });
     expect(backend.from).toHaveBeenCalledWith('profiles');
     expect(backend.eq).toHaveBeenCalledWith('id', user.id);
     expect(backend.eq).not.toHaveBeenCalledWith('email', expect.anything());
+    expect(auth.current.profile).toMatchObject({ id: user.id, role: 'student' });
+    auth.unmount();
   });
 
   it('J: Explicit demo activation sets isDemoMode, persists only the guest profile, and restores it per tab', async () => {
     backend.configured = false;
     const { isDemoRuntimeActive } = await import('../core/runtime/demoRuntime');
     const auth = await renderAuthActions();
-    auth.setDemoUser();
+    act(() => {
+      auth.current.setDemoUser();
+    });
     expect(isDemoRuntimeActive()).toBe(true);
+    expect(auth.current.isDemoMode).toBe(true);
+    expect(auth.current.profile).toMatchObject({ id: 'guest_user_01', role: 'student' });
     const stored = JSON.parse(sessionStorage.getItem('bilimyol_demo_session') ?? 'null') as {
       isDemoMode: boolean;
       profile: UserProfile;
@@ -216,11 +321,13 @@ describe('Production Auth & Supabase Env Regression Tests', () => {
     expect(stored?.isDemoMode).toBe(true);
     expect(stored?.profile).toMatchObject({ id: 'guest_user_01', role: 'student' });
     expect(localStorage.getItem('bilimyol_auth_session')).toBeNull();
+    auth.unmount();
 
     const restored = await renderAuthActions();
-    expect(restored.isDemoMode).toBe(true);
-    expect(restored.profile).toMatchObject({ id: 'guest_user_01', role: 'student' });
-    expect(restored.session).toBeNull();
+    expect(restored.current.isDemoMode).toBe(true);
+    expect(restored.current.profile).toMatchObject({ id: 'guest_user_01', role: 'student' });
+    expect(restored.current.session).toBeNull();
+    restored.unmount();
   });
 });
 
@@ -258,10 +365,9 @@ describe('AppRouter auth guards (real router, mocked identity only)', () => {
     localStorage.setItem('bilimyol_product_tour_completed', 'true');
     window.history.replaceState(null, '', url);
     const { AppRouter } = await import('@/app/router/AppRouter');
-    const testing = await import('@testing-library/react');
-    const view = testing.render(createElement(AppRouter));
+    const view = render(createElement(AppRouter));
     const location = () => window.location.pathname + window.location.search;
-    return { ...testing, view, location };
+    return { act, fireEvent, waitFor, view, location };
   }
 
   const sessionFor = (id: string) => ({ access_token: 'jwt', user: { id } }) as unknown as AuthContextType['session'];

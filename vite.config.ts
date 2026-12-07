@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { defineConfig } from 'vitest/config';
-import type { Plugin } from 'vite';
+import { loadEnv, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 import { fileURLToPath, URL } from 'url';
@@ -91,16 +91,48 @@ function bilimyolLessonShardsPlugin(): Plugin {
   };
 }
 
+const PRODUCTION_ENV_TOKENS = new Set(['production', 'prod']);
+const PRODUCTION_ENV_KEYS = ['VERCEL_ENV', 'VITE_VERCEL_ENV', 'APP_ENV', 'VITE_APP_ENV'] as const;
+
+function hasExplicitProductionEnvToken(env: Record<string, string | undefined>): boolean {
+  return PRODUCTION_ENV_KEYS.some((key) => {
+    const raw = env[key];
+    return typeof raw === 'string' && PRODUCTION_ENV_TOKENS.has(raw.trim().toLowerCase());
+  });
+}
+
 // https://vite.dev/config/
-export default defineConfig({
-  plugins: [
-    bilimyolLessonShardsPlugin(),
-    tailwindcss(),
-    react(),
-  ],
-  define: {
-    __BILIMYOL_VERCEL_ENV__: JSON.stringify(process.env.VERCEL_ENV ?? ''),
-  },
+export default defineConfig(({ mode }) => {
+  const isVitest = Boolean(process.env.VITEST);
+  const fileEnv = loadEnv(mode, ROOT_DIR, '');
+  const combinedEnv: Record<string, string | undefined> = { ...fileEnv, ...process.env };
+  const explicitProdEnv = hasExplicitProductionEnvToken(combinedEnv);
+
+  if (!isVitest && mode === 'e2e-supabase' && explicitProdEnv) {
+    throw new Error(
+      'Refusing e2e-supabase loopback build while a production environment flag ' +
+        '(VERCEL_ENV, VITE_VERCEL_ENV, APP_ENV, or VITE_APP_ENV) is active.',
+    );
+  }
+
+  const allowLoopbackBuild =
+    isVitest || (!explicitProdEnv && (mode === 'development' || mode === 'e2e-supabase'));
+
+  return {
+    plugins: [
+      bilimyolLessonShardsPlugin(),
+      tailwindcss(),
+      react(),
+    ],
+    define: {
+      __BILIMYOL_LOOPBACK_BUILD_ALLOWED__: JSON.stringify(allowLoopbackBuild),
+      ...(isVitest
+        ? {}
+        : {
+            __BILIMYOL_VERCEL_ENV__: JSON.stringify(combinedEnv.VERCEL_ENV ?? ''),
+            __BILIMYOL_APP_ENV__: JSON.stringify(combinedEnv.APP_ENV ?? ''),
+          }),
+    },
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url)),
@@ -170,7 +202,13 @@ export default defineConfig({
     coverage: {
       provider: 'v8',
       include: ['src/**/*.{ts,tsx}'],
-      exclude: ['src/__tests__/**', 'src/test/**', 'src/**/*.test.{ts,tsx}', 'src/**/*.d.ts'],
+      exclude: [
+        'src/__tests__/**',
+        'src/test/**',
+        'src/**/*.test.{ts,tsx}',
+        'src/**/*.spec.{ts,tsx}',
+        'src/**/*.d.ts',
+      ],
       reporter: ['text-summary', 'json-summary', 'lcov'],
       reportsDirectory: 'coverage/web',
       // Floor set just below the measured W6-B1 baseline (lines 80.70%,
@@ -184,4 +222,5 @@ export default defineConfig({
       },
     },
   },
+  };
 });
