@@ -97,8 +97,10 @@ Future<Uri> _mailVerificationLink(
       )) {
         continue;
       }
+      final messageId = rawMessage['ID']?.toString().trim();
+      if (messageId == null || messageId.isEmpty) continue;
       final body = await jsonAt(
-        mail.resolve('/api/v1/message/${rawMessage['ID']}'),
+        mail.resolve('/api/v1/message/$messageId'),
       );
       final html = (body['HTML'] as String? ?? '').replaceAll('&amp;', '&');
       final link = RegExp(
@@ -339,8 +341,8 @@ void main() {
       final backend = Uri.parse(trimmedSupabaseUrl);
       HttpOverrides.global = null;
       SharedPreferences.setMockInitialValues({});
-      await SupabaseConfig.initialize();
       addTearDown(SupabaseConfig.resetForTesting);
+      await SupabaseConfig.initialize();
       final stamp = DateTime.now().microsecondsSinceEpoch;
       final tutorEmail = 'flutter-ai-qa$stamp@example.test';
       final tutorPassword = 'QA-local-$stamp';
@@ -419,9 +421,9 @@ void main() {
       final mail = Uri.parse(trimmedMailbox);
       HttpOverrides.global = null;
       SharedPreferences.setMockInitialValues({});
+      addTearDown(SupabaseConfig.resetForTesting);
       await SupabaseConfig.initialize();
       expect(SupabaseConfig.isConfigured, isTrue);
-      addTearDown(SupabaseConfig.resetForTesting);
 
       final http = HttpClient();
       addTearDown(() => http.close(force: true));

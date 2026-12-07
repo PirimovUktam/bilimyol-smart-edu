@@ -600,4 +600,97 @@ void main() {
       await tester.pumpAndSettle();
     },
   );
+
+  testWidgets(
+    'FIX-P2-21: user scrolled up > 120px while askTutor is pending is not hijacked when reply arrives',
+    (tester) async {
+      SupabaseConfig.hasRemoteConfiguration = false;
+      SharedPreferences.setMockInitialValues({});
+      final replyGate = Completer<String>();
+      const userId = 'user_w6_b1_pending_scroll';
+      final container = ProviderContainer(
+        overrides: [
+          authSessionUserIdProvider.overrideWithValue(userId),
+          aiTutorServiceProvider.overrideWithValue(
+            _SequencedTutorService([() => replyGate.future]),
+          ),
+        ],
+      );
+      addTearDown(container.dispose);
+      await container.read(learnerStateNotifierProvider.notifier).loadProfile();
+      await container.read(courseStateNotifierProvider.notifier).init();
+      await container
+          .read(courseStateNotifierProvider.notifier)
+          .selectCourse('course_eng_01');
+      const engScope = (userId: userId, courseId: 'course_eng_01');
+      final notifier = container.read(
+        aiTutorChatHistoryProvider(engScope).notifier,
+      );
+      for (var i = 0; i < 6; i++) {
+        notifier.addUserMessage(text: 'Oldingi savol $i', time: '09:0$i');
+        notifier.addAiMessage(
+          response: AskTutorResponse(
+            tutorName: 'Yo‘lchi AI',
+            answer: 'Oldingi batafsil javob $i: ' * 12,
+            provider: 'gemini',
+            model: 'gemini-3.6-flash',
+          ),
+          time: '09:0$i',
+          userPromptForHistory: 'Oldingi savol $i',
+        );
+      }
+
+      await tester.pumpWidget(
+        UncontrolledProviderScope(
+          container: container,
+          child: MaterialApp(
+            theme: AppTheme.lightTheme,
+            locale: const Locale('uz'),
+            supportedLocales: AppStrings.supportedLocales,
+            localizationsDelegates: AppStrings.localizationsDelegates,
+            home: const AITutorScreen(),
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+
+      final scrollable = tester.state<ScrollableState>(
+        find
+            .descendant(
+              of: find.byType(ListView),
+              matching: find.byType(Scrollable),
+            )
+            .first,
+      );
+      for (var i = 0; i < 6; i++) {
+        scrollable.position.jumpTo(scrollable.position.maxScrollExtent);
+        await tester.pump();
+      }
+
+      await _send(tester, 'Kutilayotgan savol');
+      await tester.pump();
+      // User scrolls to top (> 120px above bottom) before the HTTP reply returns.
+      expect(scrollable.position.maxScrollExtent, greaterThan(250));
+      scrollable.position.jumpTo(0);
+      await tester.pump();
+      expect(
+        scrollable.position.maxScrollExtent - scrollable.position.pixels,
+        greaterThan(120),
+      );
+
+      replyGate.complete(_longAnswer);
+      await tester.pump();
+      for (var i = 0; i < 400; i++) {
+        await tester.pump(const Duration(milliseconds: 16));
+      }
+      await tester.pumpAndSettle();
+
+      expect(
+        scrollable.position.maxScrollExtent - scrollable.position.pixels,
+        greaterThan(120),
+        reason: 'reply arrival must not hijack a user who scrolled up while waiting',
+      );
+      expect(scrollable.position.pixels, lessThan(40));
+    },
+  );
 }

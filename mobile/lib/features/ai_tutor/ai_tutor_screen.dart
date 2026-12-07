@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/foundation.dart' show ValueListenable;
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart' show ScrollDirection;
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -128,8 +129,9 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
   }
 
   void _scrollToBottom({bool force = false}) {
+    final expectedScope = _activeChatScope;
     WidgetsBinding.instance.addPostFrameCallback((_) {
-      if (mounted) {
+      if (mounted && _activeChatScope == expectedScope) {
         final disableAnimations =
             MediaQuery.maybeDisableAnimationsOf(context) ?? false;
         scrollToBottomSmart(
@@ -149,9 +151,10 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
   void _followRevealToBottom() {
     if (_revealScrollScheduled) return;
     _revealScrollScheduled = true;
+    final expectedScope = _activeChatScope;
     WidgetsBinding.instance.addPostFrameCallback((_) {
       _revealScrollScheduled = false;
-      if (!mounted) return;
+      if (!mounted || _activeChatScope != expectedScope) return;
       scrollToBottomSmart(_scrollController, disableAnimations: true);
     });
   }
@@ -161,12 +164,9 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
     String fullText,
     AITutorChatScope scope,
   ) {
+    if (scope != _activeChatScope) return;
     _streamingTimer?.cancel();
     _streamingTimer = null;
-    if (scope != _activeChatScope) {
-      _streamingTarget.value = null;
-      return;
-    }
     final disableAnimations =
         MediaQuery.maybeDisableAnimationsOf(context) ?? false;
     if (disableAnimations || fullText.length <= 16) {
@@ -218,6 +218,17 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
     });
   }
 
+  bool _shouldFollowReplyScroll(double pixelsAtSend) {
+    if (!_scrollController.hasClients) return true;
+    final pos = _scrollController.position;
+    if (pos.maxScrollExtent - pos.pixels <= 120) return true;
+    // Keep following when the post-send animateTo is still advancing downward
+    // and the learner has not scrolled upward away from the bottom.
+    return pos.isScrollingNotifier.value &&
+        pos.pixels >= pixelsAtSend &&
+        pos.userScrollDirection != ScrollDirection.forward;
+  }
+
   Future<void> _sendMessage({String? prompt, bool retry = false}) async {
     final query = (prompt ?? _controller.text).trim();
     if (query.isEmpty || _isSending) return;
@@ -229,6 +240,8 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
       ref.read(aiTutorChatHistoryProvider(chatScope)).history,
     );
 
+    final pixelsAtSend =
+        _scrollController.hasClients ? _scrollController.position.pixels : 0.0;
     chatNotifier.addUserMessage(
       text: query,
       time: _now(),
@@ -301,6 +314,7 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
                   .toList(growable: false) ??
               const <String>[]);
 
+    var wasNearBottomBeforeReply = true;
     try {
       final service = ref.read(aiTutorServiceProvider);
       final response = await service.askTutor(
@@ -320,6 +334,7 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
         ),
       );
       if (!mounted || requestGeneration != _requestGeneration) return;
+      wasNearBottomBeforeReply = _shouldFollowReplyScroll(pixelsAtSend);
       final aiMsgId = chatNotifier.addAiMessage(
         response: response,
         time: _now(),
@@ -331,6 +346,7 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
       _startStreamingReveal(aiMsgId, response.answer, chatScope);
     } on AITutorUnavailableException catch (e) {
       if (!mounted || requestGeneration != _requestGeneration) return;
+      wasNearBottomBeforeReply = _shouldFollowReplyScroll(pixelsAtSend);
       chatNotifier.addErrorMessage(
         text: e.message,
         time: _now(),
@@ -341,6 +357,7 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
       });
     } catch (_) {
       if (!mounted || requestGeneration != _requestGeneration) return;
+      wasNearBottomBeforeReply = _shouldFollowReplyScroll(pixelsAtSend);
       chatNotifier.addErrorMessage(
         text: s.aiTutorGenericError,
         time: _now(),
@@ -350,7 +367,7 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
         _isSending = false;
       });
     }
-    if (chatScope == _activeChatScope) {
+    if (chatScope == _activeChatScope && wasNearBottomBeforeReply) {
       _scrollToBottom(force: true);
     }
   }
