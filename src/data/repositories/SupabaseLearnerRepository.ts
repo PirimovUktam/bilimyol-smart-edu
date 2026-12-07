@@ -1562,7 +1562,7 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
       courseDeck[cardId] = computeNextFlashcardSrs(courseDeck[cardId], cardId, rating, new Date(), intervalsDays);
       byCourse[courseId] = courseDeck;
       writeLocalFlashcardSrs(expectedUserId, byCourse);
-      this.mutationEpoch += 1;
+      const srsMutationEpoch = ++this.mutationEpoch;
       this.inFlightProfile = undefined;
       try {
         const { error: srsError } = await client.from('learner_profiles').upsert({
@@ -1576,14 +1576,23 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
       } catch (err) {
         console.warn('Exception persisting flashcard SRS to Supabase:', err);
       }
-      const updatedProfile: LearnerProfile = { ...profile, flashcardSrsByCourse: byCourse };
-      if (
-        (await this.verifySameSession(expectedSessionEpoch, expectedUserId)) &&
-        this.cachedProfile?.id === expectedUserId
-      ) {
-        this.cachedProfile = updatedProfile;
+      if (!(await this.verifySameSession(expectedSessionEpoch, expectedUserId))) {
+        throw staleProfileUpdateError();
       }
-      return updatedProfile;
+      const currentCached = this.getCachedProfile();
+      if (currentCached && currentCached.id === expectedUserId) {
+        const nextSrs =
+          this.mutationEpoch === srsMutationEpoch
+            ? byCourse
+            : mergeFlashcardSrsByCourse(byCourse, currentCached.flashcardSrsByCourse ?? {});
+        const mergedProfile: LearnerProfile = {
+          ...currentCached,
+          flashcardSrsByCourse: nextSrs,
+        };
+        this.cachedProfile = mergedProfile;
+        return mergedProfile;
+      }
+      return { ...profile, flashcardSrsByCourse: byCourse };
     };
 
     const next = this.srsQueue.then(run, run);

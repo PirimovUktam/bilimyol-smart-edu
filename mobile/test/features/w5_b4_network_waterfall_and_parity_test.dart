@@ -886,6 +886,118 @@ void main() {
         isEmpty,
       );
       expect(getMathProgressionCalls, equals(0));
+
+      // 5. In-lesson wrong reinforcement attempt (with 0 regular step quiz attempts) MUST also refresh roadmap on lesson exit!
+      await container
+          .read(lessonSessionNotifierProvider.notifier)
+          .startLesson(twoStepCurated.id);
+      await pumpEventQueue();
+      customLessonRepo.baseRoadmapNodesCalls = 0;
+
+      container.read(lessonSessionNotifierProvider.notifier).openReinforcement();
+      final inLessonWrongReinf = await container
+          .read(lessonSessionNotifierProvider.notifier)
+          .submitReinforcement(0);
+      expect(inLessonWrongReinf?.isCorrect, isFalse);
+      expect(customLessonRepo.baseRoadmapNodesCalls, equals(0));
+
+      await container
+          .read(lessonSessionNotifierProvider.notifier)
+          .syncRoadmapOnLessonExitIfNeeded();
+      expect(customLessonRepo.baseRoadmapNodesCalls, equals(1));
+    },
+  );
+
+  test(
+    'ADV-CRIT-01b (Flutter): in-flight recordFlashcardReview upsert never clobbers newer applyAnswerAttemptDelta or resurrects invalidated post-completion cache',
+    () async {
+      final recorded = <http.Request>[];
+      Completer<void>? srsUpsertGate;
+      final client = await _buildAuthedClient((req) async {
+        recorded.add(req);
+        final path = req.url.path;
+        if (req.method == 'POST' && path.endsWith('/rest/v1/learner_profiles')) {
+          final gate = srsUpsertGate;
+          if (gate != null && !gate.isCompleted) {
+            await gate.future;
+          }
+          return jsonResp(req, <Object>[]);
+        }
+        if (path.endsWith('/rest/v1/rpc/complete_lesson')) {
+          return jsonResp(req, {'completed': true, 'xp_awarded': 20});
+        }
+        return buildRestHandler(<http.Request>[])(req);
+      });
+      await SupabaseConfig.bindClientForTesting(client);
+      final prefs = await SharedPreferences.getInstance();
+      final storage = LocalStorageService(prefs: prefs);
+      final learnerRepo = SupabaseLearnerRepository(
+        storage: storage,
+        client: client,
+      );
+
+      await learnerRepo.getProfile();
+
+      // Case A: submitAnswerAttempt resolves while recordFlashcardReview upsert is in flight
+      srsUpsertGate = Completer<void>();
+      final srsFuture1 = learnerRepo.recordFlashcardReview(
+        courseId: 'course_eng_01',
+        cardId: 'card_race_1',
+        remembered: true,
+      );
+      await pumpEventQueue();
+
+      await learnerRepo.submitAnswerAttempt(
+        courseId: 'course_eng_01',
+        skillId: 'skill_eng_vocab',
+        lessonId: 'lesson_eng_w5b4',
+        questionId: 'q_eng_1',
+        selectedIndex: 1,
+        selectedAnswer: 'Hello',
+      );
+      expect(learnerRepo.cachedProfile?.xp, equals(130));
+      expect(
+        learnerRepo.cachedProfile
+            ?.scoresByCourse['course_eng_01']?['skill_eng_vocab']
+            ?.score,
+        equals(68),
+      );
+
+      srsUpsertGate.complete();
+      final srsRes1 = await srsFuture1;
+
+      expect(learnerRepo.cachedProfile?.xp, equals(130));
+      expect(
+        learnerRepo.cachedProfile
+            ?.scoresByCourse['course_eng_01']?['skill_eng_vocab']
+            ?.score,
+        equals(68),
+      );
+      expect(
+        learnerRepo.cachedProfile
+            ?.flashcardSrsByCourse['course_eng_01']?['card_race_1'],
+        isNotNull,
+      );
+      expect(srsRes1.xp, equals(130));
+
+      // Case B: markLessonCompleted invalidates cache while recordFlashcardReview upsert is in flight
+      srsUpsertGate = Completer<void>();
+      final srsFuture2 = learnerRepo.recordFlashcardReview(
+        courseId: 'course_eng_01',
+        cardId: 'card_race_2',
+        remembered: true,
+      );
+      await pumpEventQueue();
+
+      await learnerRepo.markLessonCompleted(
+        'lesson_eng_w5b4',
+        courseId: 'course_eng_01',
+      );
+      expect(learnerRepo.cachedProfile, isNull);
+
+      srsUpsertGate.complete();
+      await srsFuture2;
+      expect(learnerRepo.cachedProfile, isNull);
     },
   );
 }

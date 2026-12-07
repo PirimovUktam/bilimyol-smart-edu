@@ -1012,4 +1012,80 @@ describe('W5-B4 FIX-P1-50 & FIX-P2-26 Web Network Waterfall & Contract Regressio
     expect(profileTableReads).toHaveLength(1);
     expect(mockBackend.tableQueries.filter((q) => q.table === 'roadmap_nodes')).toHaveLength(0);
   });
+
+  it('ADV-CRIT-01b: in-flight recordFlashcardSrs upsert never clobbers newer same-user applyAnswerAttemptDelta or post-completion cache invalidation', async () => {
+    const repo = new SupabaseLearnerRepository();
+    await repo.getProfile();
+
+    // Case A: submitAnswerAttempt completes while recordFlashcardSrs upsert is in flight
+    let releaseSrsUpsert1!: () => void;
+    const srsUpsertGate1 = new Promise<void>((r) => {
+      releaseSrsUpsert1 = r;
+    });
+    mockBackend.from.mockImplementationOnce((table: string) => {
+      if (table === 'learner_profiles') {
+        return {
+          upsert: async (payload: unknown) => {
+            mockBackend.tableQueries.push({ table, op: 'upsert', filters: [JSON.stringify(payload)] });
+            await srsUpsertGate1;
+            return { error: null };
+          },
+        };
+      }
+      return buildPostgrestTableMock(table);
+    });
+
+    const srsPromise1 = repo.recordFlashcardSrs('course_eng_01', 'card_race_1', 'remembered');
+    await new Promise((r) => setTimeout(r, 10));
+
+    await repo.submitAnswerAttempt({
+      courseId: 'course_eng_01',
+      skillId: 'skill_eng_vocab',
+      lessonId: 'lesson_eng_w5b4',
+      questionId: 'q_eng_1',
+      selectedIndex: 1,
+      selectedAnswer: 'Hello',
+      idempotencyKey: 'idem-concurrent-srs-quiz',
+    });
+    expect(repo.getCachedProfile()?.xp).toBe(130);
+    expect(repo.getCachedProfile()?.scoresByCourse.course_eng_01?.skill_eng_vocab?.score).toBe(68);
+
+    releaseSrsUpsert1();
+    const srsResult1 = await srsPromise1;
+
+    // Must preserve newer xp=130 & score=68 AND merge card_race_1 SRS!
+    expect(repo.getCachedProfile()?.xp).toBe(130);
+    expect(repo.getCachedProfile()?.scoresByCourse.course_eng_01?.skill_eng_vocab?.score).toBe(68);
+    expect(repo.getCachedProfile()?.flashcardSrsByCourse?.course_eng_01?.card_race_1?.status).toBe('remembered');
+    expect(repo.getCachedProfile()?.flashcardSrsByCourse?.course_eng_01?.card_race_1?.reviewCount).toBe(1);
+    expect(srsResult1.xp).toBe(130);
+
+    // Case B: markLessonCompleted invalidates cache while recordFlashcardSrs upsert is in flight
+    let releaseSrsUpsert2!: () => void;
+    const srsUpsertGate2 = new Promise<void>((r) => {
+      releaseSrsUpsert2 = r;
+    });
+    mockBackend.from.mockImplementationOnce((table: string) => {
+      if (table === 'learner_profiles') {
+        return {
+          upsert: async () => {
+            await srsUpsertGate2;
+            return { error: null };
+          },
+        };
+      }
+      return buildPostgrestTableMock(table);
+    });
+
+    const srsPromise2 = repo.recordFlashcardSrs('course_eng_01', 'card_race_2', 'remembered');
+    await new Promise((r) => setTimeout(r, 10));
+
+    mockBackend.rpc.mockImplementationOnce(async () => ({ data: { completed: true, xp_awarded: 20 }, error: null }));
+    await repo.markLessonCompleted('lesson_eng_w5b4', 'course_eng_01');
+    expect(repo.getCachedProfile()).toBeNull();
+
+    releaseSrsUpsert2();
+    await srsPromise2;
+    expect(repo.getCachedProfile()).toBeNull();
+  });
 });

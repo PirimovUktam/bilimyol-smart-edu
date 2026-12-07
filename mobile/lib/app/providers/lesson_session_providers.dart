@@ -1729,6 +1729,7 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
       state = state.copyWith(reinforcementResult: result);
       if (!_isCurrent(session, step, generation)) return null;
 
+      final learnerRepo = ref.read(learnerRepositoryProvider);
       final activeCourseId =
           ref.read(courseStateNotifierProvider).activeCourse?.id;
       if (result.isCorrect &&
@@ -1738,8 +1739,11 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
             .read(roadmapStateNotifierProvider.notifier)
             .updateRoadmapDirect(result.updatedRoadmap);
         if (!_isCurrent(session, step, generation)) return null;
+      } else if (!result.isCorrect &&
+          !lesson.isFormativePractice &&
+          learnerRepo.supportsServerPlacementPersistence) {
+        _hasUnrefreshedServerAttempt = true;
       }
-      final learnerRepo = ref.read(learnerRepositoryProvider);
       final syncedProfile = result.updatedProfile ??
           (learnerRepo is LearnerProfileCacheCapable
               ? (learnerRepo as LearnerProfileCacheCapable).cachedProfile

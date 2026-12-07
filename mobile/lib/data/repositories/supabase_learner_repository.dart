@@ -962,7 +962,7 @@ class SupabaseLearnerRepository extends ILearnerRepository
               Map<String, Map<String, FlashcardSrsRecord>>.from(currentByCourse)
                 ..[courseId] = currentCourseMap;
 
-          _cacheEpoch++;
+          final srsCacheEpoch = ++_cacheEpoch;
           _inFlightProfile = null;
           await client.from('learner_profiles').upsert({
             'user_id': expectedUserId,
@@ -980,11 +980,23 @@ class SupabaseLearnerRepository extends ILearnerRepository
               client.auth.currentUser?.id != expectedUserId) {
             throw StateError('Faol sessiya o‘zgargan. Qayta kiring.');
           }
-          final updatedProfile = baseProfile.copyWith(
+          final currentCached = cachedProfile;
+          if (currentCached != null && currentCached.id == expectedUserId) {
+            final nextSrs = _cacheEpoch == srsCacheEpoch
+                ? nextByCourse
+                : FlashcardSrsEngine.mergeByCourse(
+                    currentCached.flashcardSrsByCourse,
+                    nextByCourse,
+                  );
+            final mergedProfile = currentCached.copyWith(
+              flashcardSrsByCourse: nextSrs,
+            );
+            _cachedProfile = mergedProfile;
+            return mergedProfile;
+          }
+          return baseProfile.copyWith(
             flashcardSrsByCourse: nextByCourse,
           );
-          _cachedProfile = updatedProfile;
-          return updatedProfile;
         });
     _srsWriteChain = next.then<void>((_) {}, onError: (Object _) {});
     return next;
