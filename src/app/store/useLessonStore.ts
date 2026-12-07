@@ -17,6 +17,7 @@ import {
   clearPersistedLessonProgress,
   readPendingAttempt,
   readPersistedAnsweredQuestionIds,
+  readPersistedAttemptedQuestionIds,
   resolveRecoveryAccountScope,
 } from '@/features/lesson/lessonRecoveryStorage';
 import { clearLessonPosition } from '@/features/lesson/readingPosition';
@@ -145,6 +146,7 @@ function collectLessonQuestionIds(lesson: Lesson): Set<string> {
 
 function hydrateInitialLessonRecovery(lesson: Lesson): {
   answeredQuestionIds: string[];
+  attemptedQuestionIds: string[];
   selectedAnswerIndex: number | null;
 } {
   const profile = useLearnerStore.getState().profile;
@@ -152,9 +154,15 @@ function hydrateInitialLessonRecovery(lesson: Lesson): {
   const questionIds = collectLessonQuestionIds(lesson);
   if (profile?.completedLessonIds?.includes(lesson.id)) {
     clearPersistedLessonProgress(accountScope, lesson.courseId, lesson.id, [...questionIds]);
-    return { answeredQuestionIds: [], selectedAnswerIndex: null };
+    return { answeredQuestionIds: [], attemptedQuestionIds: [], selectedAnswerIndex: null };
   }
   const answeredQuestionIds = readPersistedAnsweredQuestionIds(
+    accountScope,
+    lesson.courseId,
+    lesson.id,
+    questionIds,
+  );
+  const attemptedQuestionIds = readPersistedAttemptedQuestionIds(
     accountScope,
     lesson.courseId,
     lesson.id,
@@ -166,6 +174,7 @@ function hydrateInitialLessonRecovery(lesson: Lesson): {
     : null;
   return {
     answeredQuestionIds,
+    attemptedQuestionIds,
     selectedAnswerIndex: typeof pending?.selectedIndex === 'number' ? pending.selectedIndex : null,
   };
 }
@@ -309,6 +318,7 @@ interface LessonState {
   showReinforcementModal: boolean;
   isCompleted: boolean;
   answeredQuestionIds: string[];
+  attemptedQuestionIds: string[];
   correctAnswerCount: number;
   consecutiveMistakes: number;
   consecutiveMistakeSkillId: string | null;
@@ -360,6 +370,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
   showReinforcementModal: false,
   isCompleted: false,
   answeredQuestionIds: [],
+  attemptedQuestionIds: [],
   correctAnswerCount: 0,
   consecutiveMistakes: 0,
   consecutiveMistakeSkillId: null,
@@ -405,6 +416,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
         showReinforcementModal: false,
         isCompleted: false,
         answeredQuestionIds: recovered.answeredQuestionIds,
+        attemptedQuestionIds: recovered.attemptedQuestionIds,
         correctAnswerCount: recovered.answeredQuestionIds.length,
         consecutiveMistakes: 0,
         consecutiveMistakeSkillId: null,
@@ -426,6 +438,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       showReinforcementModal: false,
       isCompleted: false,
       answeredQuestionIds: [],
+      attemptedQuestionIds: [],
       correctAnswerCount: 0,
       consecutiveMistakes: 0,
       consecutiveMistakeSkillId: null,
@@ -456,6 +469,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
           error: null,
           selectedAnswerIndex: recovered.selectedAnswerIndex,
           answeredQuestionIds: recovered.answeredQuestionIds,
+          attemptedQuestionIds: recovered.attemptedQuestionIds,
           correctAnswerCount: recovered.answeredQuestionIds.length,
         });
       } catch (err: unknown) {
@@ -514,6 +528,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       showReinforcementModal: false,
       isCompleted: false,
       answeredQuestionIds: [],
+      attemptedQuestionIds: [],
       correctAnswerCount: 0,
       consecutiveMistakes: 0,
       consecutiveMistakeSkillId: null,
@@ -799,12 +814,18 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     const unansweredMessage = isRu
       ? 'Для завершения урока правильно ответьте на все вопросы. Перейдите к неотвеченным шагам.'
       : 'Darsni yakunlash uchun barcha yaroqli sinov savollariga to‘g‘ri javob bering. Savol yetishmasa, darsni qayta oching.';
-    if (!hasPassedRequiredQuestions(currentLesson, get().answeredQuestionIds)) {
+    // Mastery lessons (e.g. Math pilot: 80% / 4 of 5 + 2 checkpoints) are graded
+    // authoritatively by server complete_lesson; require every quiz item to be
+    // attempted (not skipped), while non-mastery lessons still require all correct.
+    const requiredSatisfiedIds = currentLesson.requiresMastery
+      ? [...new Set([...get().answeredQuestionIds, ...get().attemptedQuestionIds])]
+      : get().answeredQuestionIds;
+    if (!hasPassedRequiredQuestions(currentLesson, requiredSatisfiedIds)) {
       set({ error: unansweredMessage });
       return;
     }
     const activeQuestion = currentLesson.steps[currentStepIndex].interactiveQuestion;
-    if (activeQuestion && !get().answeredQuestionIds.includes(activeQuestion.id)) {
+    if (activeQuestion && !requiredSatisfiedIds.includes(activeQuestion.id)) {
       set({ error: unansweredMessage });
       return;
     }
@@ -1246,6 +1267,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       showReinforcementModal: false,
       isCompleted: false,
       answeredQuestionIds: [],
+      attemptedQuestionIds: [],
       correctAnswerCount: 0,
       consecutiveMistakes: 0,
       consecutiveMistakeSkillId: null,
@@ -1271,6 +1293,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       showReinforcementModal: false,
       isCompleted: false,
       answeredQuestionIds: [],
+      attemptedQuestionIds: [],
       correctAnswerCount: 0,
       consecutiveMistakes: 0,
       consecutiveMistakeSkillId: null,

@@ -111,7 +111,7 @@ if (!import.meta.env.PROD && import.meta.env.VITEST) {
     import('../reinforcement/ReinforcementModal').then((m) => {
       preloadedReinforcementModal = m.ReinforcementModal;
     }),
-  ]);
+  ]).catch(() => {});
 }
 let lazyTutorLoadFailed = false;
 
@@ -253,6 +253,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     showReinforcementModal,
     isCompleted,
     answeredQuestionIds,
+    attemptedQuestionIds,
     correctAnswerCount,
     consecutiveMistakes,
     loadLesson,
@@ -286,6 +287,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
       showReinforcementModal: state.showReinforcementModal,
       isCompleted: state.isCompleted,
       answeredQuestionIds: state.answeredQuestionIds,
+      attemptedQuestionIds: state.attemptedQuestionIds,
       correctAnswerCount: state.correctAnswerCount,
       consecutiveMistakes: state.consecutiveMistakes,
       loadLesson: state.loadLesson,
@@ -629,10 +631,13 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
   const approvedStepMedia = currentStep.media ? readApprovedLessonMedia(currentStep.media) : undefined;
   const approvedQuestionMedia = interactiveQ?.media ? readApprovedLessonMedia(interactiveQ.media) : undefined;
   const isFinalStep = currentStepIndex === currentLesson.steps.length - 1;
+  const satisfiedQuestionIds = currentLesson.requiresMastery
+    ? new Set([...answeredQuestionIds, ...attemptedQuestionIds])
+    : new Set(answeredQuestionIds);
   const firstUnansweredQuizStepIdx = currentLesson.steps.findIndex((st, idx) => {
     const q = st.interactiveQuestion;
     if (!q || idx === currentStepIndex) return false;
-    return !answeredQuestionIds.includes(q.id);
+    return !satisfiedQuestionIds.has(q.id);
   });
   const hasEarlierUnansweredQuiz = firstUnansweredQuizStepIdx >= 0;
   const qType = interactiveQ?.questionType ?? 'multiple_choice';

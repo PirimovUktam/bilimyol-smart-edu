@@ -13,9 +13,11 @@ import {
   getOrCreatePendingAttempt,
   markPendingAttemptGraded,
   readPersistedAnsweredQuestionIds,
+  readPersistedAttemptedQuestionIds,
   resolveRecoveryAccountScope,
   type DurablePendingAttempt,
   writePersistedAnsweredQuestionIds,
+  writePersistedAttemptedQuestionIds,
 } from '@/features/lesson/lessonRecoveryStorage';
 import { clearLessonPosition } from '@/features/lesson/readingPosition';
 
@@ -24,6 +26,7 @@ export interface LessonSubmissionStoreSnapshot {
   currentStepIndex: number;
   isCompleted: boolean;
   answeredQuestionIds: string[];
+  attemptedQuestionIds: string[];
   consecutiveMistakes: number;
   consecutiveMistakeSkillId: string | null;
 }
@@ -35,6 +38,7 @@ export interface LessonSubmissionPatch {
   showAIPanel?: boolean;
   isCompleted?: boolean;
   answeredQuestionIds?: string[];
+  attemptedQuestionIds?: string[];
   correctAnswerCount?: number;
   consecutiveMistakes?: number;
   consecutiveMistakeSkillId?: string | null;
@@ -276,6 +280,19 @@ export async function executeLessonSubmission(
               markPendingAttemptGraded(pending, { lessonResult: result });
               return null;
             }
+          } else {
+            const persistedAttempted = [
+              ...new Set([
+                ...readPersistedAttemptedQuestionIds(accountScope, currentLesson.courseId, currentLesson.id),
+                question.id,
+              ]),
+            ];
+            writePersistedAttemptedQuestionIds(
+              accountScope,
+              currentLesson.courseId,
+              currentLesson.id,
+              persistedAttempted,
+            );
           }
           clearPendingAttempt(accountScope, currentLesson.courseId, currentLesson.id, question.id);
         }
@@ -289,6 +306,8 @@ export async function executeLessonSubmission(
       const answeredQuestionIds = existingIds.includes(question.id)
         ? existingIds
         : [...existingIds, question.id];
+      const existingAttempted = getState().attemptedQuestionIds;
+      const attemptedQuestionIds = [...new Set([...existingAttempted, ...answeredQuestionIds])];
       writePersistedAnsweredQuestionIds(
         accountScope,
         currentLesson.courseId,
@@ -321,12 +340,23 @@ export async function executeLessonSubmission(
         ...(allowImmediateCompletion ? { isCompleted: completed } : {}),
         showAIPanel: false,
         answeredQuestionIds,
+        attemptedQuestionIds,
         correctAnswerCount: answeredQuestionIds.length,
         consecutiveMistakes: 0,
         consecutiveMistakeSkillId: null,
         error: null,
       });
     } else {
+      const existingAttempted = getState().attemptedQuestionIds;
+      const attemptedQuestionIds = existingAttempted.includes(question.id)
+        ? existingAttempted
+        : [...existingAttempted, question.id];
+      writePersistedAttemptedQuestionIds(
+        accountScope,
+        currentLesson.courseId,
+        currentLesson.id,
+        attemptedQuestionIds,
+      );
       if (!applyLocalAttemptDelta(result)) {
         await refreshProfile();
       }
@@ -341,6 +371,7 @@ export async function executeLessonSubmission(
         lastAnswerResult: result,
         isEvaluatingAnswer: false,
         showAIPanel: false,
+        attemptedQuestionIds,
         consecutiveMistakes: nextMistakeCount,
         consecutiveMistakeSkillId: question.skillId,
         error: null,
