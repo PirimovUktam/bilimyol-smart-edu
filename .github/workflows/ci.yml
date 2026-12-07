@@ -16,7 +16,7 @@ jobs:
   web:
     name: Web — typecheck, lint, validators, coverage, build, e2e
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
     env:
       # Deterministic location for E2E logs/screenshots (uploaded only on failure).
       QA_SCREENSHOT_DIR: artifacts/e2e/screenshots/journey
@@ -70,6 +70,30 @@ jobs:
           set -o pipefail
           mkdir -p artifacts/e2e/logs
           npm run test:e2e 2>&1 | tee artifacts/e2e/logs/test-e2e.log
+      - name: End-to-end auth form regression
+        shell: bash
+        run: |
+          set -o pipefail
+          mkdir -p artifacts/e2e/logs
+          npm run test:e2e:auth-forms 2>&1 | tee artifacts/e2e/logs/test-e2e-auth-forms.log
+      - name: End-to-end production vs preview demo isolation
+        shell: bash
+        run: |
+          set -o pipefail
+          mkdir -p artifacts/e2e/logs
+          npm run test:e2e:demo-isolation 2>&1 | tee artifacts/e2e/logs/test-e2e-demo-isolation.log
+      - name: End-to-end English starter journey
+        shell: bash
+        run: |
+          set -o pipefail
+          mkdir -p artifacts/e2e/logs
+          npm run test:e2e:english-starter 2>&1 | tee artifacts/e2e/logs/test-e2e-english-starter.log
+      - name: End-to-end English curriculum suite
+        shell: bash
+        run: |
+          set -o pipefail
+          mkdir -p artifacts/e2e/logs artifacts/e2e/screenshots/english-suite
+          npm run test:e2e:english-suite 2>&1 | tee artifacts/e2e/logs/test-e2e-english-suite.log
       - name: Upload E2E logs and screenshots
         if: failure()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
@@ -99,7 +123,9 @@ jobs:
   supabase-journey:
     name: Supabase — Auth, persisted learning and database regressions
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 35
+    env:
+      QA_SCREENSHOT_DIR: artifacts/e2e/screenshots/supabase
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
@@ -108,17 +134,26 @@ jobs:
         with:
           node-version: 22
           cache: npm
+      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
+        with:
+          flutter-version: '3.45.0-0.1.pre'
+          channel: beta
+          cache: true
       - uses: supabase/setup-cli@b60b5899c73b63a2d2d651b1e90db8d4c9392f51 # v1.6.0
         with:
           version: 2.114.0
       - run: npm ci
+      - name: Install Flutter dependencies (enforced lockfile)
+        working-directory: mobile
+        run: flutter pub get --enforce-lockfile
       - run: npx playwright install --with-deps chromium
       - name: Start disposable backend
         run: supabase start
-      - name: Database and browser integration
+      - name: Database, browser preview, and Flutter SDK integration
         shell: bash
         run: |
           set -euo pipefail
+          mkdir -p artifacts/e2e/logs artifacts/e2e/screenshots/supabase
           status="$(supabase status --output json)"
           db="$(jq -er '.DB_URL' <<< "$status")"
           export E2E_SUPABASE_URL="$(jq -er '.API_URL' <<< "$status")"
@@ -128,13 +163,54 @@ jobs:
           for test in supabase/tests/*_regression.sql supabase/tests/retired_relationship_absence.sql; do
             psql "$db" -v ON_ERROR_STOP=1 -f "$test"
           done
+          # Seed a disposable confirmed admin so Admin CMS E2E never skips in CI.
+          admin_email="admin+$(node -e 'console.log(crypto.randomUUID())')@example.test"
+          admin_password="Admin-$(node -e 'console.log(crypto.randomUUID())')"
+          export E2E_ADMIN_EMAIL="$admin_email"
+          export E2E_ADMIN_PASSWORD="$admin_password"
+          export E2E_REQUIRE_ADMIN=true
+          curl --fail --silent --show-error -X POST "$E2E_SUPABASE_URL/auth/v1/signup" \
+            -H "apikey: $E2E_SUPABASE_ANON_KEY" \
+            -H "Content-Type: application/json" \
+            -d "$(jq -n --arg email "$admin_email" --arg password "$admin_password" '{email:$email,password:$password,data:{first_name:"CI",last_name:"Admin"}}')" \
+            > /dev/null
+          psql "$db" -v ON_ERROR_STOP=1 -v admin_email="$admin_email" -c \
+            "UPDATE auth.users SET email_confirmed_at = COALESCE(email_confirmed_at, now()) WHERE lower(email) = lower(:'admin_email');"
+          promote_ok="$(psql "$db" -v ON_ERROR_STOP=1 -v admin_email="$admin_email" -tAc \
+            "SELECT COALESCE((public.promote_user_to_admin(:'admin_email')->>'success')::boolean, false);")"
+          if [ "$promote_ok" != "t" ]; then
+            echo "::error::Failed to promote disposable CI admin account via promote_user_to_admin."
+            exit 1
+          fi
+          # Build the compiled bundle in dedicated loopback-only e2e-supabase mode (demo stays disabled)
+          # and serve it via vite preview instead of the dev server.
           VITE_SUPABASE_URL="$E2E_SUPABASE_URL" \
             VITE_SUPABASE_ANON_KEY="$E2E_SUPABASE_ANON_KEY" \
-            npm run dev -- --host 127.0.0.1 --port 3000 --strictPort > /tmp/bilimyol-vite.log 2>&1 &
+            npm run build -- --mode e2e-supabase
+          npm run preview -- --mode e2e-supabase --host 127.0.0.1 --port 3000 --strictPort \
+            > artifacts/e2e/logs/supabase-preview.log 2>&1 &
           app_pid=$!
           trap 'kill "$app_pid" 2>/dev/null || true' EXIT
           curl --fail --retry 20 --retry-connrefused --retry-delay 1 --silent "$E2E_APP_URL" -o /dev/null
-          npm run test:e2e:supabase
+          npm run test:e2e:supabase 2>&1 | tee artifacts/e2e/logs/test-e2e-supabase.log
+          # Run Flutter local_supabase_test.dart with mandatory non-skip guard enabled.
+          (
+            cd mobile
+            flutter test test/integration/local_supabase_test.dart \
+              --dart-define=SUPABASE_URL="$E2E_SUPABASE_URL" \
+              --dart-define=SUPABASE_ANON_KEY="$E2E_SUPABASE_ANON_KEY" \
+              --dart-define=BILIMYOL_LOCAL_MAILBOX="$E2E_MAIL_URL" \
+              --dart-define=BILIMYOL_RUN_LOCAL_INTEGRATION=true \
+              --dart-define=BILIMYOL_REQUIRE_LOCAL_INTEGRATION=true
+          ) 2>&1 | tee artifacts/e2e/logs/flutter-local-supabase.log
+      - name: Upload Supabase journey failure artifacts
+        if: failure()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: supabase-journey-failure-artifacts
+          path: artifacts/e2e
+          if-no-files-found: warn
+          retention-days: 14
       - name: Stop disposable backend
         if: always()
         run: supabase stop --no-backup

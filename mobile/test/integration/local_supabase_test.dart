@@ -17,6 +17,29 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 const enabled = bool.fromEnvironment('BILIMYOL_RUN_LOCAL_INTEGRATION');
 const tutorEnabled = bool.fromEnvironment('BILIMYOL_RUN_LOCAL_AI_INTEGRATION');
 const mailbox = String.fromEnvironment('BILIMYOL_LOCAL_MAILBOX');
+// CI sets this so a misconfigured job FAILS instead of silently skipping the
+// database journey (W6-B1 FIX-P1-43). Local developer runs stay opt-in.
+const requireIntegration = bool.fromEnvironment(
+  'BILIMYOL_REQUIRE_LOCAL_INTEGRATION',
+);
+
+/// Returns the reason the disposable-backend journey cannot run, or null.
+String? localIntegrationConfigError({
+  required bool runFlag,
+  required String supabaseUrl,
+  required String mailboxUrl,
+}) {
+  if (!runFlag) return 'BILIMYOL_RUN_LOCAL_INTEGRATION is not true';
+  final backend = Uri.tryParse(supabaseUrl);
+  if (backend == null || !_isLoopback(backend)) {
+    return 'SUPABASE_URL must be a loopback http URL (got "$supabaseUrl")';
+  }
+  final mail = Uri.tryParse(mailboxUrl);
+  if (mail == null || !_isLoopback(mail)) {
+    return 'BILIMYOL_LOCAL_MAILBOX must be a loopback http URL (got "$mailboxUrl")';
+  }
+  return null;
+}
 
 bool _isLoopback(Uri uri) =>
     uri.scheme == 'http' && ['127.0.0.1', 'localhost'].contains(uri.host);
@@ -122,6 +145,58 @@ Future<Uri> _recoveryRedirect(
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
+
+  test(
+    'CI guard: a required local integration run is fully configured (never skips)',
+    () {
+      final error = localIntegrationConfigError(
+        runFlag: enabled,
+        supabaseUrl: SupabaseConfig.supabaseUrl,
+        mailboxUrl: mailbox,
+      );
+      expect(
+        error,
+        isNull,
+        reason:
+            'BILIMYOL_REQUIRE_LOCAL_INTEGRATION=true but the Supabase journey '
+            'would be skipped or misrouted: $error',
+      );
+    },
+    skip: requireIntegration
+        ? false
+        : 'Only enforced when BILIMYOL_REQUIRE_LOCAL_INTEGRATION=true (CI).',
+  );
+
+  test('localIntegrationConfigError rejects missing flags and non-loopback hosts', () {
+    expect(
+      localIntegrationConfigError(runFlag: false, supabaseUrl: '', mailboxUrl: ''),
+      contains('BILIMYOL_RUN_LOCAL_INTEGRATION'),
+    );
+    expect(
+      localIntegrationConfigError(
+        runFlag: true,
+        supabaseUrl: 'https://prod-project.supabase.co',
+        mailboxUrl: 'http://127.0.0.1:54324',
+      ),
+      contains('SUPABASE_URL'),
+    );
+    expect(
+      localIntegrationConfigError(
+        runFlag: true,
+        supabaseUrl: 'http://127.0.0.1:54321',
+        mailboxUrl: '',
+      ),
+      contains('BILIMYOL_LOCAL_MAILBOX'),
+    );
+    expect(
+      localIntegrationConfigError(
+        runFlag: true,
+        supabaseUrl: 'http://127.0.0.1:54321',
+        mailboxUrl: 'http://localhost:54324',
+      ),
+      isNull,
+    );
+  });
 
   test(
     'Flutter tutor uses an authenticated lesson context with the real provider',
@@ -318,6 +393,8 @@ void main() {
       );
       expect(signedIn.user?.id, signup.user?.id);
     },
-    skip: enabled ? false : 'Requires disposable local Supabase and Mailpit.',
+    skip: (enabled || requireIntegration)
+        ? false
+        : 'Requires disposable local Supabase and Mailpit.',
   );
 }

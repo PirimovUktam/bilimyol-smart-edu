@@ -251,7 +251,7 @@ describe('W5-B4 FIX-P1-50 & FIX-P2-26 Web Network Waterfall & Contract Regressio
 
   it('FIX-P1-50: non-final lesson quiz submission executes 1 RPC RTT with 0 redundant getProfile() or auth.getUser() network calls', async () => {
     const initialProfile = await supabaseLearnerRepository.getProfile();
-    useLearnerStore.setState({ profile: initialProfile, isLoading: false, error: null });
+    useLearnerStore.setState({ profile: initialProfile, isLoading: false });
 
     const q1: Question = {
       id: 'q_eng_1',
@@ -260,6 +260,7 @@ describe('W5-B4 FIX-P1-50 & FIX-P2-26 Web Network Waterfall & Contract Regressio
       text: 'Choose greeting',
       options: ['Bye', 'Hello'],
       difficulty: 'easy',
+      explanation: '',
     };
     const q2: Question = {
       id: 'q_eng_2',
@@ -268,6 +269,7 @@ describe('W5-B4 FIX-P1-50 & FIX-P2-26 Web Network Waterfall & Contract Regressio
       text: 'Choose farewell',
       options: ['Hello', 'Goodbye'],
       difficulty: 'easy',
+      explanation: '',
     };
     const multiStepLesson: Lesson = {
       id: 'lesson_eng_w5b4',
@@ -275,12 +277,20 @@ describe('W5-B4 FIX-P1-50 & FIX-P2-26 Web Network Waterfall & Contract Regressio
       skillId: 'skill_eng_vocab',
       title: 'Greetings',
       summary: 'Summary',
-      difficulty: 'easy',
       estimatedMinutes: 5,
       steps: [
-        { id: 'step_1', type: 'interactive_question', title: 'Q1', content: '', interactiveQuestion: q1 },
-        { id: 'step_2', type: 'interactive_question', title: 'Q2', content: '', interactiveQuestion: q2 },
+        { id: 'step_1', stepNumber: 1, type: 'interactive_question', title: 'Q1', content: '', interactiveQuestion: q1 },
+        { id: 'step_2', stepNumber: 2, type: 'interactive_question', title: 'Q2', content: '', interactiveQuestion: q2 },
       ],
+      reinforcementExercise: {
+        id: 'q_reinf_w5b4_multistep',
+        courseId: 'course_eng_01',
+        skillId: 'skill_eng_vocab',
+        text: 'Reinforce greeting',
+        options: ['Wrong', 'Hello'],
+        difficulty: 'easy',
+        explanation: '',
+      },
     };
 
     useLessonStore.setState({
@@ -491,6 +501,7 @@ describe('W5-B4 FIX-P1-50 & FIX-P2-26 Web Network Waterfall & Contract Regressio
       text: 'Choose greeting',
       options: ['Wrong', 'Hello'],
       difficulty: 'easy',
+      explanation: '',
     };
 
     const res = await useCase.execute('course_eng_01', 'skill_eng_vocab', 'reinf_node_1', reinfQ, 0);
@@ -968,6 +979,7 @@ describe('W5-B4 FIX-P1-50 & FIX-P2-26 Web Network Waterfall & Contract Regressio
       text: 'Choose greeting',
       options: ['Wrong', 'Hello'],
       difficulty: 'easy',
+      explanation: '',
     };
 
     mockBackend.tableQueries = [];
@@ -1124,11 +1136,10 @@ describe('W5-B4 FIX-P1-50 & FIX-P2-26 Web Network Waterfall & Contract Regressio
           id: 'course_eng_01',
           title: 'Ingliz tili',
           description: 'English',
-          category: 'language',
+          subject: 'english',
           iconName: 'BookOpen',
-          colorTheme: 'indigo',
-          totalLessons: 10,
-          estimatedHours: 5,
+          primaryColor: '#4F46E5',
+          secondaryColor: '#818CF8',
           skills: [],
           lessons: [],
         },
@@ -1137,11 +1148,10 @@ describe('W5-B4 FIX-P1-50 & FIX-P2-26 Web Network Waterfall & Contract Regressio
         id: 'course_eng_01',
         title: 'Ingliz tili',
         description: 'English',
-        category: 'language',
+        subject: 'english',
         iconName: 'BookOpen',
-        colorTheme: 'indigo',
-        totalLessons: 10,
-        estimatedHours: 5,
+        primaryColor: '#4F46E5',
+        secondaryColor: '#818CF8',
         skills: [],
         lessons: [],
       },
@@ -1170,6 +1180,7 @@ describe('W5-B4 FIX-P1-50 & FIX-P2-26 Web Network Waterfall & Contract Regressio
       text: 'Choose greeting',
       options: ['Bye', 'Hello'],
       difficulty: 'easy',
+      explanation: '',
     };
     const routerLesson: Lesson = {
       id: 'lesson_eng_router_stability',
@@ -1177,11 +1188,19 @@ describe('W5-B4 FIX-P1-50 & FIX-P2-26 Web Network Waterfall & Contract Regressio
       skillId: 'skill_eng_vocab',
       title: 'Router Stability Lesson',
       summary: 'Summary',
-      difficulty: 'easy',
       estimatedMinutes: 5,
       steps: [
-        { id: 'step_1', type: 'interactive_question', title: 'Q1', content: '', interactiveQuestion: q1 },
+        { id: 'step_1', stepNumber: 1, type: 'interactive_question', title: 'Q1', content: '', interactiveQuestion: q1 },
       ],
+      reinforcementExercise: {
+        id: 'q_reinf_w5b4_router',
+        courseId: 'course_eng_01',
+        skillId: 'skill_eng_vocab',
+        text: 'Reinforce greeting',
+        options: ['Wrong', 'Hello'],
+        difficulty: 'easy',
+        explanation: '',
+      },
     };
 
     const loadLessonSpy = vi.fn(async (id: string) => {
@@ -1358,6 +1377,7 @@ describe('W5-B4 FIX-P1-50 & FIX-P2-26 Web Network Waterfall & Contract Regressio
         text: 'Choose greeting',
         options: ['Wrong', 'Hello'],
         difficulty: 'easy',
+        explanation: '',
       },
       0,
     );
@@ -1394,6 +1414,7 @@ describe('W5-B4 FIX-P1-50 & FIX-P2-26 Web Network Waterfall & Contract Regressio
         text: 'Choose greeting',
         options: ['Wrong', 'Hello'],
         difficulty: 'easy',
+        explanation: '',
       },
       0,
     );
@@ -1477,16 +1498,17 @@ describe('W5-B4 FIX-P1-50 & FIX-P2-26 Web Network Waterfall & Contract Regressio
         streakDays: 3,
         lastActiveDate: today,
         selectedCourseId: 'course_eng_01',
-        goal: 'general' as const,
+        goal: 'mastery' as const,
         dailyMinutes: 15 as const,
-        learningReminders: true,
+        initialLevel: 'beginner' as const,
+        createdAt: 0,
         completedNodeIds: ['node_eng_1'],
         completedReinforcementIds: [],
         completedLessonIds: ['lesson_eng_starter'],
         courseLevels: { course_eng_01: 'beginner' as const },
         courseLearningPlans: {
           course_eng_01: {
-            goal: 'general' as const,
+            goal: 'mastery' as const,
             dailyMinutes: 15 as const,
             initialLevel: 'beginner' as const,
           },
@@ -1527,11 +1549,10 @@ describe('W5-B4 FIX-P1-50 & FIX-P2-26 Web Network Waterfall & Contract Regressio
         id: 'course_eng_01',
         title: 'Ingliz tili',
         description: 'English',
-        category: 'language' as const,
+        subject: 'english' as const,
         iconName: 'BookOpen',
-        colorTheme: 'indigo' as const,
-        totalLessons: 10,
-        estimatedHours: 5,
+        primaryColor: '#4F46E5',
+        secondaryColor: '#818CF8',
         skills: [],
         lessons: [],
       };
@@ -1555,11 +1576,11 @@ describe('W5-B4 FIX-P1-50 & FIX-P2-26 Web Network Waterfall & Contract Regressio
         skillId: 'skill_eng_vocab',
         title: 'Reinforcement Modal Stability',
         summary: 'Summary',
-        difficulty: 'easy',
         estimatedMinutes: 5,
         steps: [
           {
             id: 'step_1',
+            stepNumber: 1,
             type: 'interactive_question',
             title: 'Q1',
             content: '',
@@ -1570,6 +1591,7 @@ describe('W5-B4 FIX-P1-50 & FIX-P2-26 Web Network Waterfall & Contract Regressio
               text: 'Pick greeting',
               options: ['Bye', 'Hello'],
               difficulty: 'easy',
+              explanation: '',
             },
           },
         ],
@@ -1580,6 +1602,7 @@ describe('W5-B4 FIX-P1-50 & FIX-P2-26 Web Network Waterfall & Contract Regressio
           text: 'Reinforce greeting',
           options: ['Wrong', 'Hello'],
           difficulty: 'easy',
+          explanation: '',
         },
       };
 
@@ -1722,9 +1745,10 @@ describe('W5-B4 FIX-P1-50 & FIX-P2-26 Web Network Waterfall & Contract Regressio
       streakDays: 3,
       lastActiveDate: learningDate(0),
       selectedCourseId: 'course_eng_01',
-      goal: 'general' as const,
+      goal: 'mastery' as const,
       dailyMinutes: 15 as const,
-      learningReminders: true,
+      initialLevel: 'beginner' as const,
+      createdAt: 0,
       completedNodeIds: [],
       completedReinforcementIds: [],
       completedLessonIds: [],

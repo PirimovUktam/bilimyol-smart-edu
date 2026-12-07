@@ -42,11 +42,14 @@ export function isServiceRoleKey(rawKey: string): boolean {
   }
 }
 
+const isLoopbackUrl = /^http:\/\/(?:127\.0\.0\.1|localhost):\d+\/?$/.test(rawSupabaseUrl);
+const allowLoopbackSupabase =
+  (import.meta.env.DEV || import.meta.env.MODE === 'e2e-supabase') && isLoopbackUrl;
+
 const initialConfigured = Boolean(
   rawSupabaseKey &&
     !isServiceRoleKey(rawSupabaseKey) &&
-    (isValidSupabaseUrl(rawSupabaseUrl) ||
-      (import.meta.env.DEV && /^http:\/\/(?:127\.0\.0\.1|localhost):\d+\/?$/.test(rawSupabaseUrl))),
+    (isValidSupabaseUrl(rawSupabaseUrl) || allowLoopbackSupabase),
 );
 
 export const isSupabaseConfigured: boolean = initialConfigured;

@@ -254,6 +254,9 @@ describe('W4-B1 Canonical Regression Suite (FIX-P1-36, FIX-P1-37, FIX-P1-42, FIX
           id: '00000000-0000-4000-8000-000000000099',
           name: 'Timeout Tester',
           selectedCourseId: 'course_it',
+          goal: 'mastery',
+          dailyMinutes: 15,
+          initialLevel: 'beginner',
           scoresByCourse: {},
           xp: 0,
           streakDays: 0,
@@ -882,6 +885,9 @@ describe('W4-B1 Canonical Regression Suite (FIX-P1-36, FIX-P1-37, FIX-P1-42, FIX
           id: 'demo-km-1',
           name: 'Student',
           selectedCourseId: 'course_it',
+          goal: 'mastery',
+          dailyMinutes: 15,
+          initialLevel: 'beginner',
           scoresByCourse: {
             course_it: {
               skill_it_python: {

@@ -8,7 +8,7 @@ vi.mock('zustand', async (importOriginal) => {
   const React = await import('react');
   return {
     ...actual,
-    create: ((createState: Parameters<typeof actual.create>[0]) => {
+    create: ((createState?: import('zustand').StateCreator<unknown>) => {
       if (!createState) return actual.create;
       const api = actual.create(createState);
       return Object.assign(
@@ -20,7 +20,8 @@ vi.mock('zustand', async (importOriginal) => {
           ),
         api,
       );
-    }) as typeof actual.create,
+      // Runtime stand-in for the overloaded generic create(); the double cast is confined to this mock boundary.
+    }) as unknown as typeof actual.create,
   };
 });
 
@@ -944,7 +945,6 @@ describe('M5.1 English Placement, Adaptive/SRS, Deferred B2-C2 & Yolchi AI', () 
       questionId: 'q_eng_place_grammar_a1',
       selectedIndex: 0,
       selectedAnswer: 'is',
-      isCorrect: true,
     });
     const afterPlacementAttempt = await memRepo.getProfile();
     expect(afterPlacementAttempt.scoresByCourse['course_eng_01']).toBeUndefined();
@@ -1003,6 +1003,7 @@ describe('M5.1 English Placement, Adaptive/SRS, Deferred B2-C2 & Yolchi AI', () 
       lastAnswerResult: {
         isCorrect: false,
         selectedOption: 'Sam',
+        correctOption: '',
         explanation: 'Write a full sentence.',
       },
       consecutiveMistakes: 2,

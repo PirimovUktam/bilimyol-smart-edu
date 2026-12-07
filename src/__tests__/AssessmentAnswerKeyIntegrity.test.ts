@@ -149,8 +149,8 @@ describe('Curriculum answer-key integrity & scorable AI content', () => {
     });
     const generated = lesson.questions[0];
 
-    expect((generated as Record<string, unknown>).correctIndex).toBeUndefined();
-    expect((generated as Record<string, unknown>).explanation).toBeUndefined();
+    expect(Reflect.get(generated, 'correctIndex')).toBeUndefined();
+    expect(Reflect.get(generated, 'explanation')).toBeUndefined();
 
     const clientQuestion: Question = {
       id: generated.id,
@@ -185,7 +185,7 @@ describe('Curriculum answer-key integrity & scorable AI content', () => {
       skillId: 'skill_logic_patterns',
       difficulty: 'medium',
     });
-    expect((fallback as Record<string, unknown>).correctIndex).toBeUndefined();
+    expect(Reflect.get(fallback, 'correctIndex')).toBeUndefined();
 
     const clientQuestion: Question = {
       id: fallback.id,

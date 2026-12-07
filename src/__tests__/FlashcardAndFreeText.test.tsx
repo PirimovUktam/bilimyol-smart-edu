@@ -94,7 +94,6 @@ describe('InMemoryLearnerRepository free-text grading, retries & persistence', (
       questionId: question.id,
       selectedIndex: 0,
       selectedAnswer: 'Sam',
-      timeSpentSeconds: 3,
       language: 'uz',
     });
     expect(directWrong.isCorrect).toBe(false);
@@ -106,7 +105,6 @@ describe('InMemoryLearnerRepository free-text grading, retries & persistence', (
       questionId: question.id,
       selectedIndex: 0,
       selectedAnswer: 'Sam',
-      timeSpentSeconds: 3,
       language: 'uz',
     });
     expect(directRepeatWrong.isCorrect).toBe(false);
@@ -121,7 +119,6 @@ describe('InMemoryLearnerRepository free-text grading, retries & persistence', (
       questionId: question.id,
       selectedIndex: 0,
       selectedAnswer: "I'm Sam",
-      timeSpentSeconds: 3,
       language: 'uz',
     });
     expect(directCorrect.isCorrect).toBe(true);

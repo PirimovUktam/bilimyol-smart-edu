@@ -2010,7 +2010,7 @@ interface NormalizedRoadmapNode {
   taskKind?: string;
   title: string;
   titleRu?: string;
-  description: string;
+  description?: string;
   descriptionRu?: string;
   prerequisites: string[];
   requiredScore: number;

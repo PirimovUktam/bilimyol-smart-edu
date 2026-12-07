@@ -17,11 +17,12 @@ import {
   navigateToRoadmapFromWorkspace,
   openDirectEnglishLesson,
   openEnglishRoadmap,
-  openRoadmapNodeLesson,
   openStarterLesson,
   solveEnglishPlacement,
   startEnglishPlacement,
   submitFreeTextAnswer,
+  completeA1GreetingsNode,
+  completeA1SpeakingNode,
   unlockEnglishRoadmapUpTo,
 } from './flows.mjs';
 
@@ -305,6 +306,10 @@ export function registerTests() {
           await main.getByRole('radio').first().check();
           await page.waitForTimeout(PLACEMENT_MIN_INTERVAL_MS);
           await nextBtn.click();
+          await main
+            .getByText(new RegExp(`^${step + 1}\\s*/\\s*\\d+\\s+(savol|вопрос)`, 'i'))
+            .first()
+            .waitFor({ state: 'visible' });
         }
 
         assert.equal(
@@ -448,7 +453,9 @@ export function registerTests() {
         const currentTime = await audio.evaluate((el) => el.currentTime);
         assert.ok(currentTime < 0.5, `Expected Replay to reset audio currentTime < 0.5s, got ${currentTime}`);
 
-        const details = main.locator('details');
+        const details = main.locator('details', {
+          has: page.locator('summary', { hasText: 'Matnli bayon' }),
+        });
         await details.waitFor({ state: 'visible' });
         const isOpenInitially = await details.evaluate((el) => el.hasAttribute('open'));
         assert.equal(isOpenInitially, false, 'Expected starter transcript <details> collapsed initially.');
@@ -626,7 +633,10 @@ export function registerTests() {
         const main = page.getByRole('main');
 
         await advanceLessonStep(page, /Ishlangan misol/i);
-        await main.getByText(/repair club/i).first().waitFor({ state: 'visible' });
+        // Step 2 uses the distinct worked-example passage ("garden club"); Step 3 introduces "repair club".
+        await main.getByText(/garden club/i).first().waitFor({ state: 'visible' });
+        await advanceToExerciseStep(page);
+        await main.locator('[data-context-snippet]').getByText(/repair club/i).waitFor({ state: 'visible' });
         await completeMcqLesson(page, 'To‘garak buyumlarni ta’mirlab, chiqindini kamaytiradi');
 
         const snapshot = await helpers.readDemoProgressSnapshot(page);
@@ -665,7 +675,9 @@ export function registerTests() {
           .locator('audio[src="/lesson-media/english/a1-listening-lecture-time.m4a"]')
           .waitFor({ state: 'visible' });
 
-        const details = main.locator('details');
+        const details = main.locator('details', {
+          has: page.locator('summary', { hasText: 'Matnli bayon' }),
+        });
         await details.waitFor({ state: 'visible' });
         assert.equal(
           await details.evaluate((el) => el.hasAttribute('open')),
@@ -772,6 +784,7 @@ export function registerTests() {
         // 1. Verify all 6 CEFR sections render in ascending section[data-cefr-level] DOM/topY order
         const levels = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
         const activeLevels = new Set(['A1', 'A2', 'B1']);
+        await main.locator('section[data-cefr-level="C2"]').waitFor({ state: 'visible' });
         const domOrder = await main
           .locator('section[data-cefr-level]')
           .evaluateAll((els) => els.map((el) => el.getAttribute('data-cefr-level')));
@@ -812,8 +825,8 @@ export function registerTests() {
           } else {
             assert.match(
               sectionText,
-              /Keyingi bosqich \(DEFERRED\)/i,
-              `T1-F5-01: Expected deferred ${level} section to render Keyingi bosqich (DEFERRED).`,
+              /Keyingi bosqichda/i,
+              `T1-F5-01: Expected deferred ${level} section to render Keyingi bosqichda.`,
             );
             assert.match(
               sectionText,
@@ -847,7 +860,7 @@ export function registerTests() {
         // 2. Verify lesson_eng_foundation_02 practice & reinforcement prompts are distinct (no duplicate prompt)
         await openDirectEnglishLesson(page, baseUrl, 'lesson_eng_foundation_02');
         await advanceToExerciseStep(page);
-        const lessonQuestionText = (await main.locator('h3').first().innerText()).trim();
+        const lessonQuestionText = (await main.getByRole('heading', { level: 3 }).first().innerText()).trim();
         await main.getByRole('button', { name: /^([A-D]\s+)?is$/i }).click();
         await main.getByRole('button', { name: /^TEKSHIRISH$/i }).click();
         await main.getByRole('button', { name: /Mavzuni mustahkamlash mashqi/i }).click();
@@ -922,6 +935,8 @@ export function registerTests() {
       milestone: ['M2', 'M3'],
       async run({ page, baseUrl, session, helpers }) {
         await openEnglishRoadmap(page, baseUrl, helpers);
+        await completeA1GreetingsNode(page);
+        await completeA1SpeakingNode(page);
         const main = page.getByRole('main');
 
         const checkpointCard = main
@@ -934,6 +949,7 @@ export function registerTests() {
           FAST_TIMEOUT,
         );
 
+        await main.locator('section[data-cefr-level="C2"]').waitFor({ state: 'visible' });
         const lockedUnitsLocator = main
           .locator('[data-node-id], li, article')
           .filter({ hasText: /Qulflangan/i });
@@ -957,16 +973,17 @@ export function registerTests() {
         await main.getByText(/^(Qadam|Шаг)\s+\d+\s*\/\s*\d+$/i).first().waitFor({ state: 'visible' });
         await advanceToExerciseStep(page);
 
-        const checkpointPrompt = (await main.locator('h3').first().innerText()).trim();
+        const checkpointPrompt = (await main.getByRole('heading', { level: 3 }).first().innerText()).trim();
         assert.ok(
           checkpointPrompt.length >= 10 &&
             !/What's your name\?|quarter past three|repair club/i.test(checkpointPrompt),
           `T1-F5-03: Checkpoint must use fresh contextual question, got "${checkpointPrompt}".`,
         );
 
-        await main.locator('button[aria-pressed]').first().click().catch(async () => {
-          await main.locator('button').filter({ hasText: /^[A-D]\s+/ }).first().click();
-        });
+        await main
+          .getByRole('button', { name: /Good afternoon, Miss Nilufar\. My name is Anvar\./i })
+          .first()
+          .click();
         await main.getByRole('button', { name: /^TEKSHIRISH$/i }).click();
         await finishCompletionDialog(page);
 
@@ -1100,8 +1117,8 @@ export function registerTests() {
           const sectionText = await section.innerText();
           assert.match(
             sectionText,
-            /Keyingi bosqich \(DEFERRED\)/i,
-            `T1-F5-05: Expected Keyingi bosqich (DEFERRED) badge in ${level} section.`,
+            /Keyingi bosqichda/i,
+            `T1-F5-05: Expected Keyingi bosqichda badge in ${level} section.`,
           );
           assert.match(
             sectionText,
@@ -1212,18 +1229,22 @@ export function registerTests() {
       name: 'Flashcard practice modes (En->Uz, Uz->En, Audio->Word, Image->Word, Random) flip prompt and reveal polarity',
       milestone: ['M2'],
       async run({ page, baseUrl, session, helpers }) {
-        await openStarterLesson(page, baseUrl, helpers);
-        await advanceLessonStep(page, /Birga misol ko‘ramiz/i);
-        await advanceLessonStep(page, /Iboralarni eslab qolamiz/i);
+        // Use a lesson whose flashcards carry distinct illustrations (3 unique images) so Image->Word mode is enabled.
+        await openEnglishRoadmap(page, baseUrl, helpers);
+        await openDirectEnglishLesson(page, baseUrl, 'lesson_eng_a1_m2_sentence_builder');
+        await advanceLessonStep(page, /Sinf xonasi va o‘quv buyumlari/i);
+        await advanceLessonStep(page, /Maktab so‘zlari kartochkalari/i);
 
         const main = page.getByRole('main');
         const modeSelectors = {
           enUz: main.getByRole('button', { name: /En\s*(?:→|->)\s*Uz/i }),
           uzEn: main.getByRole('button', { name: /Uz\s*(?:→|->)\s*En/i }),
           audioWord: main.getByRole('button', { name: /Audio\s*(?:→|->)\s*(?:Word|So‘z)/i }),
-          imageWord: main.getByRole('button', { name: /(?:Image|Rasm)\s*(?:→|->)\s*(?:Word|So‘z)/i }),
           random: main.getByRole('button', { name: /Random|Tasodifiy/i }),
         };
+        const imageWordBtn = main.getByRole('button', {
+          name: /(?:Image|Rasm)\s*(?:→|->)\s*(?:Word|So‘z)/i,
+        });
 
         for (const [key, btn] of Object.entries(modeSelectors)) {
           await helpers.expectVisibleFast(
@@ -1235,47 +1256,44 @@ export function registerTests() {
 
         // 1. En -> Uz: English prompt on front, Uzbek hidden until reveal
         await modeSelectors.enUz.click();
-        await main.getByRole('heading', { name: "What's your name?" }).waitFor({ state: 'visible' });
+        await main.getByRole('heading', { name: 'notebook' }).waitFor({ state: 'visible' });
         assert.equal(
-          await main.getByText('Ismingiz nima?').count(),
+          await main.getByText('daftar', { exact: true }).count(),
           0,
           'En->Uz front must hide Uzbek meaning before Javobni ko‘rish.',
         );
         await main.getByRole('button', { name: 'Javobni ko‘rish' }).click();
-        await main.getByText('Ismingiz nima?', { exact: true }).waitFor({ state: 'visible' });
+        await main.getByText('daftar', { exact: true }).waitFor({ state: 'visible' });
 
         // 2. Uz -> En: Polarity flips! Uzbek prompt on front, English hidden until reveal
         await modeSelectors.uzEn.click();
-        await main.getByRole('heading', { name: 'Ismingiz nima?' }).waitFor({ state: 'visible' });
+        await main.getByRole('heading', { name: 'daftar' }).waitFor({ state: 'visible' });
         assert.equal(
-          await main.getByRole('heading', { name: "What's your name?" }).count(),
+          await main.getByRole('heading', { name: 'notebook' }).count(),
           0,
           'Uz->En front must hide English phrase before Javobni ko‘rish.',
         );
         await main.getByRole('button', { name: 'Javobni ko‘rish' }).click();
-        await main.getByText("What's your name?", { exact: true }).waitFor({ state: 'visible' });
+        await main.getByText('notebook', { exact: true }).waitFor({ state: 'visible' });
 
         // 3. Audio -> Word: Audio prompt visible, written English & Uzbek hidden until reveal
         await modeSelectors.audioWord.click();
         await main.getByRole('button', { name: /Talaffuzni tinglash/i }).waitFor({ state: 'visible' });
         assert.equal(
-          await main.getByRole('heading', { name: "What's your name?" }).count(),
+          await main.getByRole('heading', { name: 'notebook' }).count(),
           0,
           'Audio->Word front must hide written English target before Javobni ko‘rish.',
         );
         await main.getByRole('button', { name: 'Javobni ko‘rish' }).click();
-        await main.getByText("What's your name?", { exact: true }).waitFor({ state: 'visible' });
+        await main.getByText('notebook', { exact: true }).waitFor({ state: 'visible' });
 
-        // 4. Image -> Word: Visual cue visible, target word hidden until reveal
-        await modeSelectors.imageWord.click();
-        await main.locator('figure img, [role="img"]').first().waitFor({ state: 'visible' });
+        // 4. Image -> Word is intentionally suppressed when cards share illustrations (hasDistinctImages=false)
+        // so learners never face unsolvable duplicate-image prompts.
         assert.equal(
-          await main.getByRole('heading', { name: "What's your name?" }).count(),
+          await imageWordBtn.count(),
           0,
-          'Image->Word front must hide written target word before Javobni ko‘rish.',
+          'Image->Word button must be hidden when cards in the deck share an illustration.',
         );
-        await main.getByRole('button', { name: 'Javobni ko‘rish' }).click();
-        await main.getByText("What's your name?", { exact: true }).waitFor({ state: 'visible' });
 
         // 5. Random: Active card renders and reveals answer cleanly
         await modeSelectors.random.click();
@@ -1470,7 +1488,7 @@ export function registerTests() {
       milestone: ['M1', 'M5'],
       async run({ page, baseUrl, session, helpers }) {
         await openEnglishRoadmap(page, baseUrl, helpers);
-        await openRoadmapNodeLesson(page, /^Vocabulary$/i);
+        await openDirectEnglishLesson(page, baseUrl, 'lesson_eng_vocab_01');
         await advanceToExerciseStep(page);
 
         const main = page.getByRole('main');

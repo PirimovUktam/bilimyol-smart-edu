@@ -1,5 +1,7 @@
 import assert from 'node:assert/strict';
 import { randomUUID } from 'node:crypto';
+import { mkdir } from 'node:fs/promises';
+import path from 'node:path';
 import { chromium } from 'playwright';
 import { createClient } from '@supabase/supabase-js';
 
@@ -26,13 +28,31 @@ await page.route('https://fonts.googleapis.com/**', (route) => route.abort());
 await page.route('https://fonts.gstatic.com/**', (route) => route.abort());
 const errors = [];
 const failedRequests = [];
+const unexpectedFailedRequests = [];
+const expectedFailureScopes = [];
 const placementRequests = [];
 const diagnosisRequests = [];
+
+async function allowExpectedBackendFailure(matcher, run) {
+  expectedFailureScopes.push(matcher);
+  try {
+    return await run();
+  } finally {
+    const idx = expectedFailureScopes.lastIndexOf(matcher);
+    if (idx !== -1) expectedFailureScopes.splice(idx, 1);
+  }
+}
+
 page.on('pageerror', (error) => errors.push(error.name));
 page.on('response', (response) => {
   const url = new URL(response.url());
   if (url.origin === backend && response.status() >= 400) {
-    failedRequests.push(url.pathname + ' ' + response.status());
+    const entry = `${url.pathname} ${response.status()}`;
+    failedRequests.push(entry);
+    const isExpected = expectedFailureScopes.some((matcher) => matcher(url.pathname, response.status()));
+    if (!isExpected) {
+      unexpectedFailedRequests.push(entry);
+    }
   }
 });
 page.on('request', (request) => {
@@ -154,11 +174,16 @@ try {
   await click(/Tekshirish/i, main);
   await waitFor(main.getByText('To‘g‘ri javob: 7', { exact: true }));
   assert.equal(diagnosisRequests.length, 0, 'Scoring does not depend on AI.');
-  await click('Yo‘lchi AI tahlili', main);
-  const diagnosisPanel = page.getByRole('dialog', { name: 'Yo‘lchi bilan xato tahlili' });
-  await waitFor(diagnosisPanel.getByText('Tayyor izoh', { exact: true }));
-  assert.equal(diagnosisRequests.length, 1);
-  await click('Yopish', diagnosisPanel);
+  await allowExpectedBackendFailure(
+    (pathname) => pathname.endsWith('/functions/v1/yolchi-tutor'),
+    async () => {
+      await click('Yo‘lchi AI tahlili', main);
+      const diagnosisPanel = page.getByRole('dialog', { name: 'Yo‘lchi bilan xato tahlili' });
+      await waitFor(diagnosisPanel.getByText('Tayyor izoh', { exact: true }));
+      assert.equal(diagnosisRequests.length, 1);
+      await click('Yopish', diagnosisPanel);
+    },
+  );
   await click('Ishlangan misolga qaytish', main);
   await waitFor(heading('Birga misol ko‘ramiz'));
   await goToFirstAssessment();
@@ -197,6 +222,39 @@ try {
   console.log('PASS math remediation, two checkpoints, first prerequisite unlock and persisted XP');
 
   await switchSubject(/Ingliz tili fanini tanlash/);
+  // Live non-MCQ rich English exercise submission (text_input in lesson_eng_starter)
+  await click('Davom etish', main);
+  await waitFor(heading('Birinchi inglizcha so‘zlar'));
+  await waitFor(heading('Birga misol ko‘ramiz'));
+  await click('Keyingi qadam', main);
+  await waitFor(heading('Iboralarni eslab qolamiz'));
+  await click('Keyingi qadam', main);
+  await waitFor(heading('O‘rganganingizni sinab ko‘ring'));
+  await main.getByRole('textbox', { name: /Javobingizni ingliz tilida yozing/ }).fill("I'm Sam");
+  await click(/Tekshirish/i, main);
+  await waitFor(main.getByText('To‘g‘ri javob!', { exact: true }));
+  const engCompleteDialog = page.getByRole('dialog', { name: /Dars.*yakunlandi/i });
+  await waitFor(engCompleteDialog);
+  await click('Ta’lim yo‘liga o‘tish', engCompleteDialog);
+  const engAttempt = await owner
+    .from('answer_attempts')
+    .select('question_id,is_correct')
+    .eq('user_id', ownerId)
+    .eq('question_id', 'q_lesson_eng_starter_quiz')
+    .order('created_at', { ascending: false })
+    .limit(1)
+    .single();
+  assert.deepEqual(engAttempt.data, { question_id: 'q_lesson_eng_starter_quiz', is_correct: true });
+  const engCompleted = await owner
+    .from('lesson_progress')
+    .select('lesson_id,status')
+    .eq('user_id', ownerId)
+    .eq('lesson_id', 'lesson_eng_starter')
+    .single();
+  assert.deepEqual(engCompleted.data, { lesson_id: 'lesson_eng_starter', status: 'completed' });
+  console.log('PASS live rich English text_input grading and completion persisted');
+
+  await click('Bosh sahifa', nav);
   await click(/Ixtiyoriy diagnostika/, main);
   await waitFor(heading('Boshlang‘ich diagnostika'));
   const step = (number) => main.getByText(number + ' / 8 savol', { exact: true });
@@ -224,6 +282,7 @@ try {
   await click('Natijani ko‘rish', main);
   await click('Topshirish', confirmation);
   await waitFor(heading('Diagnostika yakunlandi'));
+  await waitFor(main.getByText(/CEFR daraja:\s*(Pre-A1|A1|A2|B1)/));
   await main.getByText('Javoblar tahlili', { exact: true }).click();
   await waitFor(main.getByText(/Siz belgilagan javob/).first());
 
@@ -255,8 +314,13 @@ try {
   await waitFor(heading('Xush kelibsiz!'));
   await page.reload({ waitUntil: 'domcontentloaded' });
   await waitFor(heading('Xush kelibsiz!'));
-  await login(first, 'Wrong-' + randomUUID());
-  await waitFor(main.getByRole('alert').getByText('Email yoki parol xato.'));
+  await allowExpectedBackendFailure(
+    (pathname, status) => pathname.endsWith('/auth/v1/token') && status === 400,
+    async () => {
+      await login(first, 'Wrong-' + randomUUID());
+      await waitFor(main.getByRole('alert').getByText('Email yoki parol xato.'));
+    },
+  );
   await waitFor(heading('Xush kelibsiz!'));
   console.log('PASS preferences and logout persisted, and invalid credentials keep the welcome screen');
 
@@ -279,10 +343,15 @@ try {
   await click('Yo‘lchi AI', nav);
   await waitFor(heading('Yo‘lchi AI'));
   await page.getByRole('textbox', { name: 'Yo‘lchi AI ga savol yozing' }).fill('Chiziqli tenglama qanday yechiladi?');
-  await click('Savolni yuborish', main);
-  await waitFor(main.getByRole('button', { name: 'Qayta urinish' }));
-  await click('Qayta urinish', main);
-  await waitFor(main.getByRole('button', { name: 'Qayta urinish' }));
+  await allowExpectedBackendFailure(
+    (pathname) => pathname.endsWith('/functions/v1/yolchi-tutor'),
+    async () => {
+      await click('Savolni yuborish', main);
+      await waitFor(main.getByRole('button', { name: 'Qayta urinish' }));
+      await click('Qayta urinish', main);
+      await waitFor(main.getByRole('button', { name: 'Qayta urinish' }));
+    },
+  );
   assert.equal(await main.getByText('Chiziqli tenglama qanday yechiladi?', { exact: true }).count(), 1);
   console.log('PASS unavailable AI is retryable and does not invent a chat answer');
 
@@ -317,6 +386,13 @@ try {
   assert.equal(diagnosis.error?.context?.status, 403);
   console.log('PASS cross-user RLS, admin isolation, impersonated scoring and pre-answer AI diagnosis denied');
 
+  const requireAdmin = process.env.E2E_REQUIRE_ADMIN === 'true';
+  if (requireAdmin) {
+    assert(
+      process.env.E2E_ADMIN_EMAIL && process.env.E2E_ADMIN_PASSWORD,
+      'E2E_REQUIRE_ADMIN=true requires E2E_ADMIN_EMAIL and E2E_ADMIN_PASSWORD (Admin CMS E2E must not be skipped in CI).',
+    );
+  }
   if (process.env.E2E_ADMIN_EMAIL && process.env.E2E_ADMIN_PASSWORD) {
     const staff = { email: process.env.E2E_ADMIN_EMAIL, password: process.env.E2E_ADMIN_PASSWORD };
     await page.evaluate(() => localStorage.clear());
@@ -347,12 +423,25 @@ try {
     await click(/Test Banki \(/, main);
     console.log('PASS authenticated CMS creates a real inactive course with its selected subject');
   }
+  assert.deepEqual(
+    unexpectedFailedRequests,
+    [],
+    `Unexpected backend >=400 responses: ${unexpectedFailedRequests.join(', ')}`,
+  );
   assert.deepEqual(errors, [], 'No browser exceptions.');
 } catch (error) {
   // Do not print request bodies, recovery URLs or auth tokens in test logs.
+  const shotDir = process.env.QA_SCREENSHOT_DIR || 'artifacts/e2e/screenshots/supabase';
+  try {
+    await mkdir(shotDir, { recursive: true });
+    await page.screenshot({ path: path.join(shotDir, 'supabase-journey-failure.png'), fullPage: true });
+  } catch {
+    /* Best-effort diagnostic artifact capture. */
+  }
   console.error('Configured journey failed:', error.name, error.message.split('\n')[0]);
   console.error('Visible headings:', await main.getByRole('heading').allTextContents());
   console.error('Backend errors:', failedRequests);
+  console.error('Unexpected backend errors:', unexpectedFailedRequests);
   process.exitCode = 1;
 } finally {
   await browser.close();

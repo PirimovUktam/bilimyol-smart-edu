@@ -524,7 +524,10 @@ describe('W3-B3 Web AI Timeouts, AbortController Cancellation & RU Localization'
             courseId: 'course_eng_01',
             name: 'Vocabulary',
             nameRu: 'Словарный запас',
+            code: 'ENG_VOCAB',
+            description: 'Vocabulary',
             order: 1,
+            iconName: 'BookOpen',
           },
         ],
       });

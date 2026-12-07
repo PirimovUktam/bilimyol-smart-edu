@@ -136,3 +136,81 @@ describe('W6-B1 FIX-P2-21: CI supply-chain & quality hygiene', () => {
     expect(web).toMatch(/if:\s*failure\(\)\s*\n\s+uses:\s*actions\/upload-artifact@[0-9a-f]{40}/);
   });
 });
+
+describe('W6-B1 FIX-P1-43: Test & CI blind-spot elimination', () => {
+  const ci = readRepoFile('.github/workflows/ci.yml');
+  const scripts = readPackageScripts();
+
+  it('includes all src/__tests__ and src/**/*.test.{ts,tsx} files in tsconfig.test.json with empty exclude', () => {
+    const tsconfig = JSON.parse(readRepoFile('tsconfig.test.json')) as {
+      include?: string[];
+      exclude?: string[];
+    };
+    expect(tsconfig.include).toEqual(
+      expect.arrayContaining([
+        'src/__tests__/**/*.ts',
+        'src/__tests__/**/*.tsx',
+        'src/**/*.test.ts',
+        'src/**/*.test.tsx',
+      ]),
+    );
+    expect(tsconfig.exclude ?? []).toEqual([]);
+  });
+
+  it('wires previously orphaned Playwright E2E scripts into package.json and CI web job', () => {
+    const expectedScripts = [
+      'tests/e2e/english-starter.mjs',
+      'tests/e2e/run-auth-form-regression.mjs',
+      'tests/e2e/english-suite/run.mjs',
+      'tests/e2e/w5-b3-demo-production-isolation.mjs',
+    ];
+    const allScriptText = Object.values(scripts).join('\n');
+    for (const file of expectedScripts) {
+      expect(allScriptText, `${file} must be wired into package.json`).toContain(file);
+    }
+    const web = extractJobBlock(ci, 'web');
+    expect(web).toContain('npm run test:e2e');
+    for (const npmCmd of [
+      'test:e2e:english-starter',
+      'test:e2e:auth-forms',
+      'test:e2e:english-suite',
+      'test:e2e:demo-isolation',
+    ]) {
+      expect(scripts[npmCmd], `missing npm script ${npmCmd}`).toBeDefined();
+      expect(web, `web job must run ${npmCmd}`).toContain(npmCmd);
+    }
+  });
+
+  it('hardens supabase-journey with vite build + preview, seeded admin E2E, failure uploads, and required Flutter integration test', () => {
+    const job = extractJobBlock(ci, 'supabase-journey');
+    expect(job).not.toContain('npm run dev');
+    expect(job).toContain('npm run build');
+    expect(job).toContain('npm run preview');
+    expect(job).toContain('promote_user_to_admin');
+    expect(job).toContain('E2E_ADMIN_EMAIL');
+    expect(job).toContain('E2E_ADMIN_PASSWORD');
+    expect(job).toContain('E2E_REQUIRE_ADMIN=true');
+    expect(job).toContain('BILIMYOL_REQUIRE_LOCAL_INTEGRATION=true');
+    expect(job).toContain('local_supabase_test.dart');
+    expect(job).toMatch(/if:\s*failure\(\)\s*\n\s+uses:\s*actions\/upload-artifact@[0-9a-f]{40}/);
+
+    const supabaseE2e = readRepoFile('tests/e2e/supabase.mjs');
+    expect(supabaseE2e).toContain('CEFR daraja:');
+    expect(supabaseE2e).toContain('q_lesson_eng_starter_quiz');
+    expect(supabaseE2e).toContain('unexpectedFailedRequests');
+    expect(supabaseE2e).toContain('E2E_REQUIRE_ADMIN');
+  });
+
+  it('replaces tautological cases in the three Stage 8 audit test files', () => {
+    const geminiAudit = readRepoFile('src/__tests__/ProductionGeminiEdgeFunctionAudit.test.ts');
+    expect(geminiAudit).not.toContain("const defaultModel = 'gemini-3.6-flash'");
+    expect(geminiAudit).not.toContain('Client Sanitization Simulation');
+    expect(geminiAudit).toContain('stripAnswerKeys');
+    expect(readRepoFile('supabase/functions/yolchi-tutor/w6_b1_audit_real_invocations_test.ts')).toContain(
+      'handleTutorRequest',
+    );
+    const authAudit = readRepoFile('src/__tests__/ProductionAuthEnvRegression.test.ts');
+    expect(authAudit).toContain('AppRouter');
+    expect(authAudit).toContain('AuthProvider');
+  });
+});

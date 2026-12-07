@@ -35,6 +35,7 @@ vi.mock('@/core/config/supabase', async () => {
   };
 });
 
+import type { UserResponse } from '@supabase/supabase-js';
 import { supabase } from '@/core/config/supabase';
 import { adminContentService, clearAdminDemoStores } from '@/data/services/AdminContentService';
 import { mapLearnerLesson } from '@/data/repositories/SupabaseLessonRepository';
@@ -316,10 +317,11 @@ describe('W4-B3 FIX-P2-03: Admin CMS Schema Validation & Structured Lesson Edito
     it('enforces requireAdminSession() via supabase.auth.getUser() before payload validation in live saveLesson', async () => {
       mockBackend.configured = true;
       setDemoRuntimeActive(false);
-      const getUserSpy = vi.spyOn(supabase.auth, 'getUser').mockResolvedValue({
-        data: { user: null },
-        error: null,
-      });
+      const getUserSpy = vi.spyOn(supabase.auth, 'getUser').mockResolvedValue(
+        // Defensive branch: neither a user nor an AuthError (outside supabase-js's declared
+        // UserResponse union), so the cast is confined to this deliberate edge case.
+        { data: { user: null }, error: null } as unknown as UserResponse,
+      );
 
       await expect(
         adminContentService.saveLesson({
