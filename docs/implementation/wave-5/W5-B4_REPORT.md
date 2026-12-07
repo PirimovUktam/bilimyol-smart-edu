@@ -3,7 +3,7 @@
 - **Repository:** `PirimovUktam/bilimyol-smart-edu`
 - **Branch & Worktree:** `fix/wave-5-b4-backend-database-integrity` @ `C:\Users\user\.gemini\antigravity\worktrees\Bilimyol\fix_wave_5_b4_backend_database_integrity`
 - **Starting Commit (`W5-B3` HEAD):** `beb71edc1bbe12ffab2ae6758c22f4daa569dbcd`
-- **Implementation Commits:** `b00bb94` (`b00bb94178e9c25257091c661aa9f32c71f3da2e`; `24` files changed, `+4,289 / -113`) + Round 1 hardening `c3422a1` (`c3422a155fb24afe0949e4982980d5bde1664426`; `16` files changed, `+577 / -88`) + **Round 2 external-review remediation `f7df2e3` (`f7df2e388a7714635e57b8700647d3c006b77be4`; `32` files changed, `+3,658 / -375`) + Round 2 skeptical hardening `77d624e` (`77d624e872b26627bc5cbe1f8e337daa0ab3eb6e`; `5` files changed, `+226 / -13`; `35` cumulative code, migration & test files across `beb71ed..77d624e`; separate documentation & ledger commit follows immediately)**
+- **Implementation Commits:** `b00bb94` (`b00bb94178e9c25257091c661aa9f32c71f3da2e`; `24` files changed, `+4,289 / -113`) + Round 1 hardening `c3422a1` (`c3422a155fb24afe0949e4982980d5bde1664426`; `16` files changed, `+577 / -88`) + Round 2 external-review remediation `f7df2e3` (`f7df2e388a7714635e57b8700647d3c006b77be4`; `32` files changed, `+3,658 / -375`) + Round 2 skeptical hardening `77d624e` (`77d624e872b26627bc5cbe1f8e337daa0ab3eb6e`; `5` files changed, `+226 / -13`) + **Round 3 router identity stability & minor polish `afdf5f8` (`afdf5f825ba2caf4f9145c71de085962b6939626`; `9` files changed, `+692 / -81`; `37` cumulative code, migration & test files across `beb71ed..afdf5f8`; separate documentation & ledger commit follows immediately)**
 - **Audit Baseline (`READ-ONLY`, untouched):** `5c22343b2246dedcee7866cd11931c48346cf65c` (`49.28 / 100`, `121` total findings)
 - **Database Migrations & Lockfiles:** `43` migrations (`+1` forward-only idempotent migration `supabase/migrations/20261210000100_w5_b4_backend_database_and_query_perf.sql` + SQL regression suite `supabase/tests/w5_b4_backend_database_and_query_perf_regression.sql`; `42` historical migrations untouched); `package-lock.json` and `mobile/pubspec.lock` untouched (`0` new npm or pub packages)
 - **Batch Scope (`5 / 5 FIXED_LOCAL`, `0` Blocked in Batch):** `FIX-P1-47`, `FIX-P1-50`, `FIX-P1-51`, `FIX-P2-26`, `FIX-P2-30`
@@ -25,7 +25,7 @@ All 5 findings were extracted verbatim from `C:\Users\user\.gemini\antigravity\w
 
 ---
 
-## 2. Detailed Engineering Remediations (`5 / 5 FIXED_LOCAL`, Commits `b00bb94` + `c3422a1` + `f7df2e3` + `77d624e`)
+## 2. Detailed Engineering Remediations (`5 / 5 FIXED_LOCAL`, Commits `b00bb94` + `c3422a1` + `f7df2e3` + `77d624e` + `afdf5f8`)
 
 ### 2.1 `FIX-P1-47` (`SEC9-06`) — `public.learner_lessons` Join-Pruning & `0`-Loop Non-Math `InitPlan`, `can_open_math_lesson` Short-Circuit, `36 -> 0` Unindexed FKs & `math_progression` `review_due` / `O(A)` `4/5`-Safe Historical Mastery Fix
 
@@ -34,7 +34,7 @@ All 5 findings were extracted verbatim from `C:\Users\user\.gemini\antigravity\w
    - Added `public.unlocked_math_lesson_ids_arr()` (`TEXT[]`, filtering `WHERE u.target_lesson_id IS NOT NULL`, `STABLE SECURITY DEFINER`, `SET search_path TO ''`, `SET lock_timeout TO '3s'`, `SET statement_timeout TO '8s'`, granted to `authenticated, service_role` only) and rewrote `public.learner_lessons` to join `LEFT JOIN LATERAL (SELECT (SELECT public.unlocked_math_lesson_ids_arr()) AS unlocked_ids WHERE l.course_id = 'course_math_01'::text LIMIT 1) mu ON true` with `COALESCE(l.id = ANY (mu.unlocked_ids), false)` / `NOT COALESCE(l.id = ANY (mu.unlocked_ids), false)` null-safe `CASE WHEN l.course_id = 'course_math_01'::text THEN ... ELSE ... END` branches on `steps`, `reinforcement_exercise`, `alternate_exercise`, and `is_locked`.
    - Short-circuited `public.can_open_math_lesson(p_lesson_id)` so `'lesson_math_starter'` and published non-`requires_mastery` Math lessons return `true` immediately via `lessons_pkey` without invoking `bilimyol_private.math_progression(auth.uid())`.
    - **Measured Result:**
-     - When `steps` / `is_locked` are omitted (`Q1a` `SELECT id, course_id FROM public.learner_lessons`), `LIMIT 1` proves uniqueness so PostgreSQL's `remove_useless_joins` prunes `mu` completely (**`0` `InitPlan`s, `0` function scans; `15,486.458 ms -> 0.749 ms`, `498,383 -> 41` buffer hits, `-99.992%` buffer reads**).
+     - When `steps` / `is_locked` are omitted (`Q1a` `SELECT id, course_id FROM public.learner_lessons`), PostgreSQL's targetlist `InitPlan` / unused subquery output pruning (`remove_unused_subquery_outputs` + `LIMIT 1` join elimination inside the `security_barrier = true` subquery) prunes `mu.unlocked_ids` and `mu` completely (**`0` `InitPlan`s, `0` function scans; `15,486.458 ms -> 0.749 ms`, `498,383 -> 41` buffer hits, `-99.992%` buffer reads**).
      - On non-Math courses even with `steps` and `is_locked` projected (`Q1c` `WHERE course_id = 'course_eng_01'`), `One-Time Filter: l.course_id = 'course_math_01'` short-circuits `InitPlan 1` to **`0` executed loops (`14,204.841 ms -> 0.640 ms`, `498,759 -> 32` buffer hits, `-99.994%` buffer reads)**.
      - On Math (`Q1b`) and full cross-course `SELECT *` (`Q2`), all 4 lock-gated columns share a **single** uncorrelated `InitPlan 1` (`subPlans = 1`, `loops = 1`), cutting `Q1b` from **`16,231.776 ms` (`498,330` hits) to `44.379 ms` (`3,319` hits, `-99.33%` buffer hits)** and `Q2` from **`13,082.430 ms` (`499,153` hits) to `42.310 ms` (`3,353` hits, `-99.33%` buffer hits)**.
    - Updated `SupabaseCourseRepository.ts` and `SupabaseLessonRepository.ts` `requireAuthenticatedUser()` to reuse cached local `client.auth.getSession()` before falling back to `client.auth.getUser()`, avoiding redundant `/auth/v1/user` RTTs on read-only catalog/lesson fetches while PostgREST enforces JWT validity server-side.
@@ -54,10 +54,11 @@ All 5 findings were extracted verbatim from `C:\Users\user\.gemini\antigravity\w
 1. **Cross-Account Session Isolation, Pre-Mutation Coalescing Guards & `writeRevision`-Safe Store Sync (`SupabaseLearnerRepository.ts`, `useLearnerStore.ts`, `lessonSubmissionRunner.ts`, `sessionReset.ts`, `supabase_learner_repository.dart`, `learner_providers.dart`):**
    - Added monotonic `sessionEpoch` + `mutationEpoch` + `activeSessionUserId` on Web `SupabaseLearnerRepository` (wired via `registerSessionResetHandler`, `registerLearnerIdentitySyncHandler`, and `registerSessionHeartbeatHandler` in `src/core/runtime/sessionReset.ts` so `ActiveLearningTracker.ts` stays decoupled from `SupabaseLearnerRepository.ts` with `0` Rollup `INEFFECTIVE_DYNAMIC_IMPORT` warnings) and `_sessionEpoch` + `_cacheEpoch` + `_activeUserId` + live `client.auth.currentUser?.id` validation on Mobile `SupabaseLearnerRepository`.
    - Every server mutation (`markLessonCompleted`, `advancePlacement`, `markReinforcementCompleted`, `saveSkillScores`, `addXp`, `recordDailyActivity`, `notifySessionHeartbeat` / `recordSessionHeartbeat`, `updateProfile`, `applyAnswerAttemptDelta`, `recordFlashcardSrs`) invalidates or guards `_inFlightProfile` / `_cachedProfile`, preventing `refreshProfile(true)` after `markLessonCompleted` from coalescing onto a pre-completion `inFlightProfile` and preventing slow pre-logout `fetchProfileFromServer()`, `updateProfile()`, or `recordFlashcardSrs()` calls from leaking `User A` state into `User B` (`localStorage`, `cachedProfile`, or `learner_profiles.upsert`).
-   - Added `syncProfileSnapshot(profile)` on Web `useLearnerStore` (bumping `writeRevision` and refusing cross-user overwrites) and Mobile `LearnerStateNotifier` (bumping `_loadGeneration`), plus cross-user guard in `useLearnerStore.recordFlashcardSrs`, so older in-flight `loadProfile()` reads cannot clobber newer quiz or reinforcement deltas.
+   - Added `syncProfileSnapshot(profile)` on Web `useLearnerStore` (bumping `writeRevision` and refusing cross-user overwrites) and Mobile `LearnerStateNotifier` (bumping `_loadGeneration`), plus cross-user guards, generation bumps, and `flashcardSrsByCourse` merges onto `state.profile` / `state.valueOrNull` in Web `useLearnerStore.recordFlashcardSrs` and Mobile `LearnerStateNotifier.recordFlashcardReview`, so older in-flight `loadProfile()` reads or SRS responses cannot clobber newer quiz or reinforcement deltas.
+   - Locked resolved preloaded-vs-lazy component references per mounted route/navbar instance in `src/app/router/AppRouter.tsx` (`StableProductTourRoute`, `StableRoadmapRoute`, `StableInteractiveLessonRoute`, `StableDashboardRoute`, `StableNavbarSlot` + `adoptPreloadedInteractiveLessonView` in `src/app/router/routePrefetch.ts`) so `useLearnerStore.getState().syncProfileSnapshot(...)` re-renders never swap `Lazy*` to unwrapped preloaded components mid-mount, never unmount `<InteractiveLessonView>` (preventing duplicate `learner_lessons` `GET` waterfalls and preserving quiz feedback state), and preserve `W5-B3` `FIX-P1-52` synchronous first-paint when already preloaded.
 
 2. **Non-Final Online Quiz Submission (`8–12` Web / `17–24` Flutter Requests -> `1` RPC, Full Streak / `attemptCount` / `masteryLevel` / `isWeakestFocus` Parity):**
-   - Extended `bilimyol_private.submit_answer_attempt` backward-compatibly to return authoritative `effective_attempt_count`, `streak_days`, and `last_activity_date`, and updated `applyAnswerAttemptDelta(...)` + `SubmitLessonAnswerUseCase` + `lessonSubmissionRunner.ts` + `SubmitReinforcementUseCase` (Web & Mobile) to patch cached `xp`, `streakDays`, `lastActiveDate` (`Asia/Tashkent` progression including brand-new Mobile learner `0 -> 1` streak when `getProfile()` defaulted `lastActiveDate` to today), `attemptCount` (`rpcEffectiveAttemptCount ?? Math.max(prevAttemptCount, totalAttempts)` so post-placement `attemptCount >= 2` never regresses `2 -> 1`), 2-argument `SkillScoringEngine.getMasteryLevel(score, nextAttemptCount)` across all Web & Mobile sites (`< 4` attempts stays `'proficient'`, never premature `'mastered'`), and course-wide `isWeakestFocus` (`minScore < 80 && skillId === weakestSkillId`).
+   - Extended `bilimyol_private.submit_answer_attempt` backward-compatibly to return authoritative `effective_attempt_count`, `streak_days`, and `last_activity_date`, and updated `applyAnswerAttemptDelta(...)` + `SubmitLessonAnswerUseCase` + `lessonSubmissionRunner.ts` + `SubmitReinforcementUseCase` (Web & Mobile) to patch cached `xp`, `streakDays`, `lastActiveDate` (`Asia/Tashkent` progression including brand-new Mobile learner `0 -> 1` streak when `getProfile()` defaulted `lastActiveDate` to today, and reading authoritative `streakDays` / `lastActiveDate` ahead of `isReplay` / `alreadyProcessed` so dropped-response first-of-day idempotent retries sync local streak immediately while omitted replay fields never double-increment), `attemptCount` (`rpcEffectiveAttemptCount ?? Math.max(prevAttemptCount, totalAttempts)` so post-placement `attemptCount >= 2` never regresses `2 -> 1`), 2-argument `SkillScoringEngine.getMasteryLevel(score, nextAttemptCount)` across all Web & Mobile sites (`< 4` attempts stays `'proficient'`, never premature `'mastered'`), and course-wide `isWeakestFocus` (`minScore < 80 && skillId === weakestSkillId`).
    - Online non-final curated quiz steps execute **exactly `1` RPC (`submit_answer_attempt`)** on correct answers (`2` RPCs on wrong answers due to authoritative anti-spoiler `get_mistake_feedback`), with **`0` `getProfile()` bursts, `0` `loadRoadmap()` waterfalls, and `0` redundant `auth.getUser()` network calls**.
    - On Flutter `LessonSessionNotifier`, formative AI practice lessons (`lesson.isFormativePractice`) skip `loadProfile()` / `loadRoadmap()` (`0` `getProfile()` calls, matching Web parity), and exiting `/lesson` after `>= 1` server-graded attempt without completing the final step (including in-lesson wrong reinforcement attempts) triggers `syncRoadmapOnLessonExitIfNeeded()` (`interactive_lesson_screen.dart`, `roadmap_screen.dart`, `dashboard_screen.dart`) so cleared `reviewDue`, partial Math mastery progress, and `< 50%` `reinf_*` nodes appear immediately.
 
@@ -71,7 +72,7 @@ All 5 findings were extracted verbatim from `C:\Users\user\.gemini\antigravity\w
 5. **Concurrent `getProfile()` Coalescing, Warm-Cache `GetRoadmapUseCase`, Reinforcement Waterfall Removal & Cold-Init Parallelization:**
    - Coalesced concurrent `getProfile()` callers onto `1` in-flight round-trip (`3` concurrent callers -> `1` round-trip).
    - Updated Web & Mobile `GetRoadmapUseCase` to reuse a warm `cachedProfile` when available and otherwise run `getProfile()` concurrently with `getBaseRoadmapNodes(courseId)`.
-   - Eliminated duplicate `loadProfile()` waterfalls in Web & Mobile reinforcement flows (`useRoadmapStore.ts`, `RoadmapView.tsx`, `InteractiveLessonView.tsx`, `SubmitReinforcementUseCase.ts`, `roadmap_providers.dart`, `lesson_session_providers.dart`, `submit_reinforcement_use_case.dart`): wrong reinforcement attempts execute **`1` RPC (`submit_answer_attempt`) + `0` `getProfile()` / `0` `roadmap_nodes` `GET`s** (reusing pre-loaded `baseNodes` and syncing `useLearnerStore` / `LearnerStateNotifier` via `syncProfileSnapshot` without clobbering `roadmap_providers` on wrong attempts), while correct reinforcement completions sync the refreshed profile directly (`0` second `loadProfile()` waterfall, while `RoadmapView`/`InteractiveLessonView` `onSuccess` calls `loadProfile({ preferCached: true })`).
+   - Eliminated duplicate `loadProfile()` waterfalls in Web & Mobile reinforcement flows (`useRoadmapStore.ts`, `RoadmapView.tsx`, `InteractiveLessonView.tsx`, `SubmitReinforcementUseCase.ts`, `roadmap_providers.dart`, `lesson_session_providers.dart`, `submit_reinforcement_use_case.dart`): wrong reinforcement attempts execute **`2` RPCs (`submit_answer_attempt` + `get_mistake_feedback`) + `0` `getProfile()` / `0` `roadmap_nodes` `GET`s** (reusing pre-loaded `baseNodes` and syncing `useLearnerStore` / `LearnerStateNotifier` via `syncProfileSnapshot` without clobbering `roadmap_providers` on wrong attempts), while correct reinforcement completions sync the refreshed profile directly (`0` second `loadProfile()` waterfall, while `RoadmapView`/`InteractiveLessonView` `onSuccess` calls `loadProfile({ preferCached: true })`).
    - Parallelized Mobile cold-init `CourseStateNotifier._runInit` (`Future.wait` over `getAllCourses()` + `getProfile()`).
 
 6. **Edge `yolchi-tutor/index.ts` Client Reuse & Multi-JWT Isolation:**
@@ -131,11 +132,11 @@ All 5 findings were extracted verbatim from `C:\Users\user\.gemini\antigravity\w
 
 ---
 
-## 3. Before (`beb71ed`) vs After (`f7df2e3`) Empirical Performance & Query Plan Evidence
+## 3. Before (`beb71ed`) vs After (`f7df2e3` / `afdf5f8`) Empirical Performance & Query Plan Evidence
 
 ### 3.1 Complete 15-Query PostgreSQL `17.11` `EXPLAIN (ANALYZE, BUFFERS)` & Scan Delta Benchmark
 
-Captured on disposable PostgreSQL `17.11` with an identical realistic synthetic dataset (`200` users, `40,010` `answer_attempts` incl. `2,501` on heavy user `0001` with `20` post-placement non-starter English spoiled-choice retries, `2,073` `questions`, `400` `generated_lessons`, `10,008` `placement_answers`, `4,983` `daily_learning_stats`, `4,000` `learning_sessions`). Raw machine outputs are preserved verbatim in [`docs/implementation/wave-5/w5-b4-db-perf-before.json`](./w5-b4-db-perf-before.json) (`42` migrations, `beb71ed`) and [`docs/implementation/wave-5/w5-b4-db-perf-after.json`](./w5-b4-db-perf-after.json) (`43` migrations, `f7df2e3`):
+Captured on disposable PostgreSQL `17.11` with an identical realistic synthetic dataset (`200` users, `40,000` `answer_attempts` incl. `2,500` on heavy user `0001` with `20` post-placement non-starter English spoiled-choice retries, `2,087` `questions`, `400` `generated_lessons`, `10,000` `placement_answers`, `4,903` `daily_learning_stats`, `4,000` `learning_sessions`). Raw machine outputs are preserved verbatim in [`docs/implementation/wave-5/w5-b4-db-perf-before.json`](./w5-b4-db-perf-before.json) (`42` migrations, `beb71ed`) and [`docs/implementation/wave-5/w5-b4-db-perf-after.json`](./w5-b4-db-perf-after.json) (`43` migrations, `f7df2e3`; SQL migration `#43` unchanged in `afdf5f8`):
 
 | Benchmark Metric / Query (`15 / 15` Benchmarked Queries Included) | Before (`beb71ed`, `42` migrations) | After (`f7df2e3`, `43` migrations) | Measured Improvement |
 |---|---:|---:|---:|
@@ -146,7 +147,7 @@ Captured on disposable PostgreSQL `17.11` with an identical realistic synthetic 
 | **`Q1c` `SELECT id, ..., steps, is_locked FROM public.learner_lessons WHERE course_id = 'course_eng_01'`** | `14,204.841 ms` (`498,759` hits; `unlocked_math` forced) | **`0.640 ms` (`32` hits; `1` `InitPlan`, `loops=0`)** | **`22,195×` faster (`-99.994%` buffer hits, `0` Math loops)** |
 | **`Q2` `SELECT * FROM public.learner_lessons` (`59` published lessons)** | `13,082.430 ms` (`499,153` hits) | **`42.310 ms` (`3,353` hits; `1` `InitPlan`, `loops=1`)** | **`309.2×` faster (`-99.33%` buffer hits)** |
 | **`Q3` `SELECT ... FROM public.learner_generated_lessons` (`400` rows)** | `81.012 ms` (`267` hits; recursive `sanitize_learner_content`) | **`1.058 ms` (`65` hits; pre-sanitized columns)** | **`76.6×` faster (`-75.7%` buffer hits)** |
-| **`Q4` `SELECT public.get_math_progression()` (`2,501`-attempt user)** | `15,540.008 ms` (`498,829` hits) | **`43.268 ms` (`3,821` hits; `O(A)` `math_lesson_ever_mastered`)** | **`359.2×` faster (`-99.23%` buffer hits)** |
+| **`Q4` `SELECT public.get_math_progression()` (`2,500`-attempt user)** | `15,540.008 ms` (`498,829` hits) | **`43.268 ms` (`3,821` hits; `O(A)` `math_lesson_ever_mastered`)** | **`359.2×` faster (`-99.23%` buffer hits)** |
 | **`Q5` `SELECT public.submit_answer_attempt(...)` (Math heavy user)** | `32,433.430 ms` (`1,026,849` hits; `2×` `math_progression`) | **`81.024 ms` (`4,304` hits; single-lesson check + single-pass recalc)** | **`400.3×` faster (`-99.58%` buffer hits)** |
 | **`Q5b` `SELECT public.submit_answer_attempt(...)` (English `20` spoiled-choice retries)** | `13,374.910 ms` (`575,679` hits; `lessons` `Seq Scan`s + `O(N^2)` recalc) | **`88.419 ms` (`4,116` hits; `0` `lessons` `Seq Scan`s, `lessons_pkey`)** | **`151.3×` faster (`-99.29%` buffer hits)** |
 | **`Q6` `SELECT public.advance_placement('course_eng_01', ..., true)`** | `63.889 ms` (`2,529` hits; `Seq Scan`s on `questions`) | **`35.975 ms` (`2,106` hits; single `locked_bank` + `0` `Seq Scan`s)** | **`1.78×` faster (`-16.7%` buffer hits, `0` `Seq Scan`s)** |
@@ -159,14 +160,14 @@ Captured on disposable PostgreSQL `17.11` with an identical realistic synthetic 
 
 ### 3.2 Client & Edge Network RTT / Request Waterfall Measurements
 
-Verified deterministically via instrumented Supabase/HTTP request spies in `src/__tests__/w5_b4_network_waterfall_and_contracts.test.ts` (`12/12`), `mobile/test/features/w5_b4_network_waterfall_and_parity_test.dart` (`7/7`), and `supabase/functions/yolchi-tutor/w5_b4_client_reuse_test.ts` (`1/1` primary-AI + multi-JWT header-verified flow):
+Verified deterministically via instrumented Supabase/HTTP request spies in `src/__tests__/w5_b4_network_waterfall_and_contracts.test.ts` (`14/14`), `mobile/test/features/w5_b4_network_waterfall_and_parity_test.dart` (`8/8`), and `supabase/functions/yolchi-tutor/w5_b4_client_reuse_test.ts` (`1/1` primary-AI + multi-JWT header-verified flow):
 
-| User / Edge Flow | Baseline (`W5-B3` `beb71ed`) | After (`W5-B4` `f7df2e3`) | Delta |
+| User / Edge Flow | Baseline (`W5-B3` `beb71ed`) | After (`W5-B4` `afdf5f8`) | Delta |
 |---|---|---|---|
-| **Web Online Non-Final Quiz Submit (Correct Answer)** | `8–12` requests (`submit_answer_attempt` + `auth.getUser` + `6–7` `getProfile` table `SELECT`s) | **`1` RPC (`submit_answer_attempt`; `0` `SELECT`s, `0` `auth.getUser`)** | **`-88%` to `-92%` network requests (`1` RTT)** |
+| **Web Online Non-Final Quiz Submit (Correct Answer)** | `8–12` requests (`submit_answer_attempt` + `auth.getUser` + `6–7` `getProfile` table `SELECT`s) | **`1` RPC (`submit_answer_attempt`; `0` `SELECT`s, `0` `auth.getUser`, `0` router remounts)** | **`-88%` to `-92%` network requests (`1` RTT)** |
 | **Web Online Non-Final Quiz Submit (Wrong Answer)** | `9–13` requests (`submit_answer_attempt` + `get_mistake_feedback` + `getProfile` `SELECT`s) | **`2` RPCs (`submit_answer_attempt` + `get_mistake_feedback`; `0` `getProfile` `SELECT`s)** | **`0` profile reload waterfall** |
 | **Flutter Online Non-Final Quiz Submit (Correct Answer)** | `17–24` HTTP requests (`submit_answer_attempt` + `loadProfile` + `loadRoadmap`) | **`1` HTTP POST (`submit_answer_attempt`; `0` `GET`s)** | **`-94%` to `-96%` HTTP requests (`1` RTT)** |
-| **Web & Flutter Wrong Reinforcement Attempt (`completeReinforcement` / `submitReinforcement`)** | `7–14` HTTP requests (`submit_answer_attempt` + `1–2×` `getProfile` + `roadmap_nodes` `GET`) | **`1` RPC (`submit_answer_attempt`; `0` `getProfile` `GET`s, `0` `roadmap_nodes` `GET`s when `baseNodes` loaded, store synced via `syncProfileSnapshot`)** | **`-86%` to `-93%` requests (`1` RTT)** |
+| **Web & Flutter Wrong Reinforcement Attempt (`completeReinforcement` / `submitReinforcement`)** | `7–14` HTTP requests (`submit_answer_attempt` + `get_mistake_feedback` + `1–2×` `getProfile` + `roadmap_nodes` `GET`) | **`2` RPCs (`submit_answer_attempt` + `get_mistake_feedback`; `0` `getProfile` `GET`s, `0` `roadmap_nodes` `GET`s when `baseNodes` loaded, store synced via `syncProfileSnapshot`)** | **`-71%` to `-86%` requests (`0` `getProfile` / `roadmap_nodes` `GET`s)** |
 | **Web & Flutter Correct Reinforcement Completion** | `13–15` HTTP requests (`2×` `getProfile()` bursts after RPCs) | **`2` RPCs + `1×` `getProfile()` synced directly into store/notifier (`0` duplicate `loadProfile()` burst)** | **`-40%` to `-47%` post-RPC requests** |
 | **Flutter Formative AI Practice Step & Completion (`isFormativePractice`)** | `1–2×` `loadProfile()` + `loadRoadmap()` waterfalls on `0`-XP formative practice | **`1` `submit_ai_practice_attempt` RPC (`0` `getProfile()` / `0` `loadRoadmap()` waterfalls)** | **`-100%` profile/roadmap reload waterfalls** |
 | **Web & Flutter `10` Consecutive Flashcard SRS Swipes (Hydrated)** | `70–90` ops (`10` `getProfile()` bursts + pre-reads + `10` upserts) | **`0` `SELECT`/`GET`s + `10` `learner_profiles` upserts (`1` write/swipe)** | **`-100%` `getProfile()` waterfalls** |
@@ -176,7 +177,7 @@ Verified deterministically via instrumented Supabase/HTTP request spies in `src/
 
 ---
 
-## 4. Changed Files (`35` Cumulative Code, Migration & Test Files Across `beb71ed..77d624e`; `32` Updated in `f7df2e3`, `5` Hardened in `77d624e`)
+## 4. Changed Files (`37` Cumulative Code, Migration & Test Files Across `beb71ed..afdf5f8`; `9` Updated in Round 3 `afdf5f8`)
 
 - **Database, Config & Edge (`5` files):**
   - `supabase/migrations/20261210000100_w5_b4_backend_database_and_query_perf.sql` *(Migration `#43`, strictly monotonic successor to `20261209000100`; updated in `f7df2e3`)*
@@ -184,59 +185,61 @@ Verified deterministically via instrumented Supabase/HTTP request spies in `src/
   - `supabase/config.toml` *(added in `b00bb94`)*
   - `supabase/functions/yolchi-tutor/index.ts` *(updated in `f7df2e3`)*
   - `supabase/functions/yolchi-tutor/w5_b4_client_reuse_test.ts` *(updated in `f7df2e3`)*
-- **Web (`16` files):**
+- **Web (`18` files):**
+  - `src/app/router/AppRouter.tsx` *(updated in `afdf5f8`)*
+  - `src/app/router/routePrefetch.ts` *(updated in `afdf5f8`)*
   - `src/core/config/database.types.ts` *(updated in `f7df2e3`)*
   - `src/core/runtime/sessionReset.ts` *(updated in `f7df2e3`)*
   - `src/core/services/ActiveLearningTracker.ts` *(updated in `f7df2e3`)*
   - `src/domain/repositories/ILearnerRepository.ts` *(updated in `f7df2e3`)*
   - `src/domain/usecases/GetRoadmapUseCase.ts` *(updated in `f7df2e3`)*
   - `src/domain/usecases/SubmitLessonAnswerUseCase.ts` *(updated in `f7df2e3`)*
-  - `src/domain/usecases/SubmitReinforcementUseCase.ts` *(updated in `f7df2e3`)*
-  - `src/data/repositories/SupabaseLearnerRepository.ts` *(updated in `f7df2e3`)*
+  - `src/domain/usecases/SubmitReinforcementUseCase.ts` *(updated in `afdf5f8`)*
+  - `src/data/repositories/SupabaseLearnerRepository.ts` *(updated in `afdf5f8`)*
   - `src/data/repositories/SupabaseCourseRepository.ts` *(updated in `b00bb94`)*
   - `src/data/repositories/SupabaseLessonRepository.ts` *(updated in `b00bb94`)*
-  - `src/app/store/useLearnerStore.ts` *(updated in `f7df2e3`)*
+  - `src/app/store/useLearnerStore.ts` *(updated in `77d624e`)*
   - `src/app/store/useRoadmapStore.ts` *(updated in `f7df2e3`)*
-  - `src/app/store/lessonSubmissionRunner.ts` *(updated in `f7df2e3`)*
+  - `src/app/store/lessonSubmissionRunner.ts` *(updated in `afdf5f8`)*
   - `src/features/roadmap/RoadmapView.tsx` *(updated in `f7df2e3`)*
   - `src/features/lesson/InteractiveLessonView.tsx` *(updated in `f7df2e3`)*
-  - `src/__tests__/w5_b4_network_waterfall_and_contracts.test.ts` *(updated in `f7df2e3`)*
+  - `src/__tests__/w5_b4_network_waterfall_and_contracts.test.ts` *(updated in `afdf5f8`)*
 - **Flutter Mobile (`14` files):**
   - `mobile/lib/domain/repositories/i_learner_repository.dart` *(updated in `f7df2e3`)*
   - `mobile/lib/domain/personalization/route_engine.dart` *(updated in `f7df2e3`)*
   - `mobile/lib/domain/usecases/get_roadmap_use_case.dart` *(updated in `f7df2e3`)*
   - `mobile/lib/domain/usecases/submit_lesson_answer_use_case.dart` *(updated in `f7df2e3`)*
   - `mobile/lib/domain/usecases/submit_reinforcement_use_case.dart` *(updated in `f7df2e3`)*
-  - `mobile/lib/data/repositories/supabase_learner_repository.dart` *(updated in `f7df2e3`)*
+  - `mobile/lib/data/repositories/supabase_learner_repository.dart` *(updated in `afdf5f8`)*
   - `mobile/lib/app/providers/course_providers.dart` *(updated in `f7df2e3`)*
-  - `mobile/lib/app/providers/learner_providers.dart` *(updated in `f7df2e3`)*
+  - `mobile/lib/app/providers/learner_providers.dart` *(updated in `afdf5f8`)*
   - `mobile/lib/app/providers/roadmap_providers.dart` *(updated in `f7df2e3`)*
-  - `mobile/lib/app/providers/lesson_session_providers.dart` *(updated in `f7df2e3`)*
+  - `mobile/lib/app/providers/lesson_session_providers.dart` *(updated in `77d624e`)*
   - `mobile/lib/features/lesson/interactive_lesson_screen.dart` *(updated in `f7df2e3`)*
   - `mobile/lib/features/roadmap/roadmap_screen.dart` *(updated in `f7df2e3`)*
   - `mobile/lib/features/dashboard/dashboard_screen.dart` *(updated in `f7df2e3`)*
-  - `mobile/test/features/w5_b4_network_waterfall_and_parity_test.dart` *(updated in `f7df2e3`)*
+  - `mobile/test/features/w5_b4_network_waterfall_and_parity_test.dart` *(updated in `afdf5f8`)*
 
 ---
 
-## 5. Full Post-Edit Verification Matrix (`77d624e`)
+## 5. Full Post-Edit Verification Matrix (`afdf5f8`)
 
 | Layer | Exact Command / Gate | Exit Code | Verified Result & Counts |
 |---|---|---|---|
 | **PostgreSQL `17.11` Fresh Install, Round 1->2 Upgrade, Idempotency, Rollback, `seed.sql` & Concurrency** | Disposable PG `17.11` (`cloud_default` + `legacy_grant`, `43` migrations + Round 1 `c3422a1` -> Round 2 `f7df2e3` `#43` upgrade + `2x` re-apply of `#43` + `24` `supabase/tests/*.sql` suites + transactional rollback + `seed.sql` + 8-worker/`80`-tx stress) | `0` | **`43/43` strictly monotonic migrations + Round 1->2 upgrade (`0` pruned indexes remaining) + `2x` idempotency + `24/24` SQL regression suites passed across BOTH postures (`48/48` runs) + rollback `PASS` + `seed.sql` `PASS` + 8-worker/`80`-tx concurrency (`deadlocks: 0`, `errors: 0`, `recordedAttempts: 40`, `recordedSessions: 4`) + `0` leftover `postgres` processes** |
 | **Deno Edge Function** | `deno check --no-lock supabase/functions/yolchi-tutor/index.ts`, `deno test --no-lock --allow-env --allow-read supabase/functions/yolchi-tutor/` | `0` / `0` | `0` typecheck errors; **`47 passed | 0 failed`** across all `7` Edge test suites (incl. multi-JWT & `Authorization` header assertions in `w5_b4_client_reuse_test.ts`) |
 | **Web Typecheck & Lint** | `npm run typecheck`, `npm run typecheck:tests`, `npm run lint` | `0` / `0` / `0` | `0` TS errors (`tsc -b` & `tsconfig.test.json`); `0` lint errors (`9` pre-existing Fast-Refresh warnings across `290` files) |
-| **Web Full Vitest** | `npx vitest run --maxWorkers=4` | `0` | **`84/84` test files, `576/576` tests passed (`0` failed)**, incl. **`12/12`** `w5_b4_network_waterfall_and_contracts.test.ts`, **`7/7`** `EnglishTier5Hardening.test.tsx`, **`15/15`** `w4_b1`, & **`7/7`** `w4_b2` |
-| **Web Production Build & Bundle Isolation** | `npm run build`, `npx vitest run src/__tests__/W0B2BundleAnswerKeyIsolation.test.ts` | `0` / `0` | `✓ built in 2.67s` (`0` errors, `0` `INEFFECTIVE_DYNAMIC_IMPORT` warnings); post-build `W0B2BundleAnswerKeyIsolation.test.ts` **`6/6` passed** |
+| **Web Full Vitest** | `npx vitest run --maxWorkers=4` | `0` | **`84/84` test files, `578/578` tests passed (`0` failed)**, incl. **`14/14`** `w5_b4_network_waterfall_and_contracts.test.ts`, **`15/15`** `w5_b3_performance_audio_and_media.test.tsx`, **`7/7`** `EnglishTier5Hardening.test.tsx`, **`15/15`** `w4_b1`, & **`15/15`** `w4_b2` |
+| **Web Production Build & Bundle Isolation** | `npm run build`, `npx vitest run src/__tests__/W0B2BundleAnswerKeyIsolation.test.ts` | `0` / `0` | `✓ built in 4.63s` (`2472` modules, `0` errors, `0` `INEFFECTIVE_DYNAMIC_IMPORT` warnings); post-build `W0B2BundleAnswerKeyIsolation.test.ts` **`6/6` passed** |
 | **Curricula & Media Validators** | `node scripts/validate-english-curriculum.mjs`, `python scripts/verify-english-media.py`, `node scripts/validate-all-curricula.mjs` | `0` / `0` / `0` | All English, Math, IT, Logic & media integrity gates passed |
-| **Web Playwright E2E** | `npm run test:e2e` | `0` | **All Playwright E2E suites passed** (`product-tour`, `journey`, `pitch-chatbot`, `w5-b1`, `w5-b2`, `pilot-knowledge-map`, `w4-b2-auth-callback-switch` Scenarios A/B/C) |
+| **Web Playwright E2E** | `node tests/e2e/pilot-knowledge-map.mjs` (`5×`), `npm run test:e2e` | `0` / `0` | **`5 / 5` consecutive `pilot-knowledge-map.mjs` runs passed** + **full `npm run test:e2e` passed** (`product-tour`, `journey`, `pitch-chatbot`, `w5-b1`, `w5-b2`, `pilot-knowledge-map`, `w4-b2-auth-callback-switch` Scenarios A/B/C); `CLS 0.0000–0.0087 < 0.1` & `5`-asset `<= 105.5 KiB` gz initial bundle preserved |
 | **Flutter Static Analysis** | `flutter analyze --no-pub --fatal-infos` | `0` | **`No issues found!`** |
-| **Flutter Full Suite** | `flutter test --no-pub -j 4` | `0` | **`701` passed, `2` pre-existing env-gated skips (`test/integration/local_supabase_test.dart`), `0` failed**, incl. **`7/7`** `w5_b4_network_waterfall_and_parity_test.dart` |
+| **Flutter Full Suite** | `flutter test --no-pub -j 4` | `0` | **`702` passed, `2` pre-existing env-gated skips (`test/integration/local_supabase_test.dart`), `0` failed**, incl. **`8/8`** `w5_b4_network_waterfall_and_parity_test.dart` |
 | **Git, Secret & Lockfile Hygiene** | `git diff --check`, secret regex scan, `git status` across all worktrees | `0` | `0` whitespace errors, `0` leaked secrets, `0` historical migration or existing test edits, `package-lock.json` & `mobile/pubspec.lock` untouched |
 
 ---
 
-## 6. Section 6 Independent Review Audit Trail (External Round 2 Re-Review Status: `PENDING_ROUND_2_RE_REVIEW`)
+## 6. Section 6 Independent Review Audit Trail (External Round 3 Delta Status: `PENDING_ROUND_3_DELTA_RE_REVIEW`)
 
 Per Section 6 of the `W5-B4` specification (*"Reviewer xulosasini implementer o‘zicha `APPROVE` deb belgilamasin"*):
 
@@ -251,7 +254,14 @@ Per Section 6 of the `W5-B4` specification (*"Reviewer xulosasini implementer o�
    - **`CODE-MAJ-03` / `ADV-MAJ-01`:** Returned `effective_attempt_count`, `streak_days`, and `last_activity_date` from `submit_answer_attempt` and synced `streakDays` (incl. Mobile brand-new user `0 -> 1`), `nextAttemptCount` (preserving post-placement `>= 2`), 2-arg `SkillScoringEngine.getMasteryLevel(score, nextAttemptCount)`, and `isWeakestFocus` across Web & Mobile delta paths.
    - **`CODE-MAJ-01` / `CODE-MAJ-02` / `CODE-MAJ-04` / `ADV-MAJ-02` / `CODE-MIN-02..03`:** Checked RPC success instead of `length > 0` on empty `[]` `get_completed_roadmap_node_ids()` (`0` fallback `roadmap_nodes` `GET`s) + Web `.eq('is_archived', false)`, eliminated duplicate reinforcement `loadProfile()` waterfalls (`baseNodes` reuse + `syncProfileSnapshot`), skipped `loadProfile`/`loadRoadmap` on Mobile `isFormativePractice`, added `syncRoadmapOnLessonExitIfNeeded()` on `/lesson` exit, parallelized Mobile `CourseStateNotifier._runInit`, added `unlocked_math_lesson_ids_arr` to `database.types.ts`, and added `detectSessionInUrl: false` + multi-JWT header tests on `yolchi-tutor`.
    - **`CODE-MAJ-05` / `DB-MAJ-04` / `ADV-MAJ-04`:** Replaced all non-canonical evidence IDs & filenames with canonical `EV-061`, `EV-063`, `EV-067`, `EV-069` and real migration `file:line` citations, included all `15/15` benchmarked queries (`Q1a`..`Q12` + `Q5b`) with complete `executionMs` and `sharedHitBlocks`, and aligned all prose descriptions 1:1 with shipped code.
-3. **External 3-Reviewer Round 2 Verdict Status:** **`PENDING_ROUND_2_RE_REVIEW`** (awaiting external re-audit by Reviewer #1, Reviewer #2, and Reviewer #3; never self-approved).
+3. **Round 2 External 3-Reviewer Re-Audit (`8d1b12970081272ca776066138cb1ffdcbbf6819`):**
+   - **Reviewer #1 — Independent Code Reviewer (`ccd72b37-a8e2-4265-8a00-695dba682f98`):** `APPROVE` (`0` Critical, `0` Major, minor polish observations)
+   - **Reviewer #2 — Independent Database/Performance Reviewer (`222b24db-7b7e-4f3a-ad58-03a7df58d8d2`):** `APPROVE` (`0` Critical, `0` Major, minor polish observations)
+   - **Reviewer #3 — Independent Adversarial Challenger (`cd6a27b3-58e9-4665-a3ab-fbfbc4c5aa8f`):** `APPROVE` (`0` Critical, `0` Major, minor polish observations)
+4. **Round 3 Router Component-Identity Fix & Minor Polish (`afdf5f8`) — `PENDING_ROUND_3_DELTA_RE_REVIEW`:**
+   - Resolved in-SPA `AppRouter.tsx` preloaded-vs-lazy component-reference swap (`getPreloadedInteractiveLessonView() ?? LazyInteractiveLessonView` unmounting `<InteractiveLessonView>` and firing duplicate `learner_lessons` `GET`s on `syncProfileSnapshot` re-renders, discovered via `tests/e2e/pilot-knowledge-map.mjs:314` tracing) by locking component references per mounted route/navbar instance (`Stable*Route` / `StableNavbarSlot` + `adoptPreloadedInteractiveLessonView`) while preserving `W5-B3` `FIX-P1-52` synchronous first-paint (`5/5` consecutive `pilot-knowledge-map.mjs` runs + `14/14` `w5_b4` Vitest `GREEN`).
+   - Folded in Round 2 minor polish items: `[MINOR-NEW-01]` (`LearnerStateNotifier.recordFlashcardReview` cross-user guard, `_loadGeneration++`, and `flashcardSrsByCourse` merge), `[ADV-R2-MIN-03]` (authoritative `streakDays` / `lastActiveDate` read ahead of `isReplay` / `alreadyProcessed` across Web & Mobile), and `[MINOR-R2-01]` / `[ADV-R2-MIN-04]` (`2`-RPC wrong reinforcement prose, `Q1a` `remove_unused_subquery_outputs` targetlist `InitPlan` pruning explanation, and exact `w5-b4-db-perf-{before,after}.json` synthetic seed counts).
+   - **External Round 3 Delta Verdict Status:** **`PENDING_ROUND_3_DELTA_RE_REVIEW`** (never self-approved).
 
 ---
 
