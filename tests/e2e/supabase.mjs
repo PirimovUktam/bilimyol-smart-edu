@@ -6,18 +6,52 @@ import { chromium } from 'playwright';
 import { createClient } from '@supabase/supabase-js';
 
 const localUrl = (key) => {
-  if (!process.env[key]) throw new Error(key + ' must point to a running disposable local test service.');
-  const url = new URL(process.env[key]);
-  if (url.protocol !== 'http:' || !['127.0.0.1', 'localhost'].includes(url.hostname) || url.username || url.password) {
-    throw new Error(key + ' must point to a disposable loopback service.');
+  const raw = process.env[key]?.trim();
+  if (!raw) throw new Error(key + ' must point to a running disposable local test service.');
+  let url;
+  try {
+    url = new URL(raw);
+  } catch {
+    // Do not echo raw input so malformed credentialed URLs never leak into CI logs.
+    throw new Error(key + ' is not a valid URL.');
+  }
+  const match = /^http:\/\/(?:127\.0\.0\.1|localhost):(\d+)\/?$/.exec(raw);
+  const port = match ? Number(match[1]) : Number.NaN;
+  if (
+    !match ||
+    url.protocol !== 'http:' ||
+    !['127.0.0.1', 'localhost'].includes(url.hostname) ||
+    !Number.isInteger(port) ||
+    port < 1 ||
+    port > 65535 ||
+    url.username ||
+    url.password
+  ) {
+    throw new Error(key + ' must point to a disposable loopback service with an explicit port and no credentials.');
   }
   return url.origin;
+};
+const isPrivilegedSupabaseKey = (rawKey) => {
+  const trimmed = rawKey.trim();
+  if (!trimmed) return false;
+  if (/^sb_secret_/i.test(trimmed) || /\bservice_role\b/i.test(trimmed)) return true;
+  const parts = trimmed.split('.');
+  if (parts.length !== 3) return false;
+  try {
+    const base64 = parts[1].replace(/-/g, '+').replace(/_/g, '/');
+    const padded = base64.padEnd(base64.length + ((4 - (base64.length % 4)) % 4), '=');
+    const payload = JSON.parse(Buffer.from(padded, 'base64').toString('utf8'));
+    return typeof payload?.role === 'string' && payload.role.trim().toLowerCase() === 'service_role';
+  } catch {
+    return false;
+  }
 };
 const app = localUrl('E2E_APP_URL');
 const backend = localUrl('E2E_SUPABASE_URL');
 const mail = localUrl('E2E_MAIL_URL');
-const key = process.env.E2E_SUPABASE_ANON_KEY;
+const key = process.env.E2E_SUPABASE_ANON_KEY?.trim();
 assert(key, 'A loopback Supabase anonymous key is required.');
+assert(!isPrivilegedSupabaseKey(key), 'E2E_SUPABASE_ANON_KEY must not be a privileged sb_secret_ or service_role key.');
 const api = () => createClient(backend, key, { auth: { autoRefreshToken: false, persistSession: false } });
 const learner = () => ({ email: 'qa+' + randomUUID() + '@example.test', password: 'QA-' + randomUUID() });
 const waitFor = (locator) => locator.waitFor({ state: 'visible', timeout: 15000 });
@@ -178,25 +212,36 @@ try {
   assert.equal(await main.getByText(/To‘g‘ri javob:/).count(), 0);
   await main.getByText('1', { exact: true }).click();
   await click(/Tekshirish/i, main);
-  await waitFor(main.getByText('To‘g‘ri javob: 7', { exact: true }));
+  // Per FIX-P0-28 (bilimyol_private.resolve_mistake_context), the 1st wrong attempt
+  // on a math-pilot item withholds correctOption and returns a guidance hint.
+  await waitFor(main.getByText('Ishlangan misolni ko‘rib chiqing va qayta urinib ko‘ring.', { exact: true }));
+  assert.equal(
+    await main.getByText(/To‘g‘ri javob:/).count(),
+    0,
+    'First wrong math-pilot attempt must withhold the correct answer (anti-spoiler).',
+  );
   assert.equal(diagnosisRequests.length, 0, 'Scoring does not depend on AI.');
   const isTutorResponse = (response) => {
     const url = new URL(response.url());
-    return url.origin === backend && url.pathname.endsWith('/functions/v1/yolchi-tutor');
+    return (
+      url.origin === backend &&
+      url.pathname.endsWith('/functions/v1/yolchi-tutor') &&
+      response.request().method() === 'POST'
+    );
   };
-  await allowExpectedBackendFailure(
-    (pathname) => pathname.endsWith('/functions/v1/yolchi-tutor'),
-    async () => {
-      await Promise.all([
-        page.waitForResponse(isTutorResponse),
-        click('Yo‘lchi AI tahlili', main),
-      ]);
-      const diagnosisPanel = page.getByRole('dialog', { name: 'Yo‘lchi bilan xato tahlili' });
-      await waitFor(diagnosisPanel.getByText('Tayyor izoh', { exact: true }));
-      assert.equal(diagnosisRequests.length, 1);
-      await click('Yopish', diagnosisPanel);
-    },
+  const [diagnosisResponse] = await Promise.all([
+    page.waitForResponse(isTutorResponse),
+    click('Yo‘lchi AI tahlili', main),
+  ]);
+  assert.equal(
+    diagnosisResponse.status(),
+    200,
+    'Unconfigured diagnose_mistake must return HTTP 200 deterministic fallback.',
   );
+  const diagnosisPanel = page.getByRole('dialog', { name: 'Yo‘lchi bilan xato tahlili' });
+  await waitFor(diagnosisPanel.getByText('Tayyor izoh', { exact: true }));
+  assert.equal(diagnosisRequests.length, 1);
+  await click('Yopish', diagnosisPanel);
   await click('Ishlangan misolga qaytish', main);
   await waitFor(heading('Birga misol ko‘ramiz'));
   await goToFirstAssessment();
@@ -364,7 +409,7 @@ try {
   await waitFor(heading('Yo‘lchi AI'));
   await page.getByRole('textbox', { name: 'Yo‘lchi AI ga savol yozing' }).fill('Chiziqli tenglama qanday yechiladi?');
   await allowExpectedBackendFailure(
-    (pathname) => pathname.endsWith('/functions/v1/yolchi-tutor'),
+    (pathname, status) => pathname.endsWith('/functions/v1/yolchi-tutor') && status === 503,
     async () => {
       await Promise.all([
         page.waitForResponse(isTutorResponse),
@@ -448,8 +493,8 @@ try {
     assert.deepEqual(course.data, { subject: 'logic', is_active: false });
     const invisible = await outsider.from('courses').select('id').eq('title', title);
     assert.deepEqual(invisible.data, []);
-    await click(/Darsliklar \(/, main);
-    await click(/Test Banki \(/, main);
+    await click('Darslar', main);
+    await click('Test Savollari', main);
     console.log('PASS authenticated CMS creates a real inactive course with its selected subject');
   }
   assert.deepEqual(
@@ -467,7 +512,10 @@ try {
   } catch {
     /* Best-effort diagnostic artifact capture. */
   }
-  console.error('Configured journey failed:', error.name, error.message.split('\n')[0]);
+  const safeMessage = String(error?.message ?? '')
+    .split('\n')[0]
+    .replace(/\?[^\s"']+/g, '?<redacted>');
+  console.error('Configured journey failed:', error?.name ?? 'Error', safeMessage);
   console.error('Visible headings:', await main.getByRole('heading').allTextContents());
   console.error('Backend errors:', failedRequests);
   console.error('Unexpected backend errors:', unexpectedFailedRequests);

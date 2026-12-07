@@ -250,7 +250,7 @@ export function registerTests() {
         );
         assert.match(
           resultText,
-          /Keyingi bosqich \(DEFERRED\)|B2–C2/i,
+          /Keyingi bosqichda|B2–C2/i,
           'T1-F2-02 (M5): Expected B2–C2 deferred note on English placement completion.',
         );
         assertCleanSession(session, 'T1-F2-02');
@@ -342,7 +342,7 @@ export function registerTests() {
         );
         assert.match(
           resultText,
-          /Keyingi bosqich \(DEFERRED\)|B2–C2/i,
+          /Keyingi bosqichda|B2–C2/i,
           'T1-F2-04 (M5): Expected B2–C2 deferred note on capped B1 placement result.',
         );
 
@@ -1226,10 +1226,10 @@ export function registerTests() {
     },
     {
       id: 'T1-F6-03',
-      name: 'Flashcard practice modes (En->Uz, Uz->En, Audio->Word, Image->Word, Random) flip prompt and reveal polarity',
+      name: 'Flashcard practice modes (En->Uz, Uz->En, Audio->Word, Random) flip prompt and reveal polarity; Image->Word stays hidden on shared illustrations',
       milestone: ['M2'],
       async run({ page, baseUrl, session, helpers }) {
-        // Use a lesson whose flashcards carry distinct illustrations (3 unique images) so Image->Word mode is enabled.
+        // Use a lesson whose flashcards share an illustration (hasDistinctImages=false) so Image->Word suppression is verified alongside active modes.
         await openEnglishRoadmap(page, baseUrl, helpers);
         await openDirectEnglishLesson(page, baseUrl, 'lesson_eng_a1_m2_sentence_builder');
         await advanceLessonStep(page, /Sinf xonasi va o‘quv buyumlari/i);

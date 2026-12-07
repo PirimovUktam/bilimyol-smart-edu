@@ -113,14 +113,18 @@ describe('W6-B1 FIX-P2-21: CI supply-chain & quality hygiene', () => {
     }
   });
 
-  it('tracks Web coverage with an enforced floor and Flutter coverage, uploading reports', () => {
+  // NOTE: Do NOT add upload-artifact to mobile-test; W0B4ReleasePipelineAndSecurity.test.ts:62
+  // intentionally forbids upload-artifact in the secret-free mobile-test job.
+  it('enforces Web coverage floor (uploading Web reports) and Flutter LCOV floor (without mobile-test artifact upload)', () => {
     expect(scripts['test:coverage']).toBe('vitest run --coverage');
     const pkg = JSON.parse(readRepoFile('package.json')) as {
       devDependencies: Record<string, string>;
     };
     expect(pkg.devDependencies['@vitest/coverage-v8']).toMatch(/^\d+\.\d+\.\d+$/);
+    expect(pkg.devDependencies.vitest).toBe(pkg.devDependencies['@vitest/coverage-v8']);
     const viteConfig = readRepoFile('vite.config.ts');
     expect(viteConfig).toMatch(/provider:\s*'v8'/);
+    expect(viteConfig).toContain("'src/**/*.spec.{ts,tsx}'");
     for (const metric of ['lines', 'statements', 'functions', 'branches']) {
       expect(viteConfig).toMatch(new RegExp(`thresholds:[\\s\\S]*${metric}:\\s*\\d+`));
     }
@@ -130,6 +134,17 @@ describe('W6-B1 FIX-P2-21: CI supply-chain & quality hygiene', () => {
     const mobile = extractJobBlock(ci, 'mobile-test');
     expect(mobile).toContain('flutter test --coverage');
     expect(mobile).toMatch(/check-lcov-floor\.mjs\s+coverage\/lcov\.info\s+\d+/);
+    expect(mobile).not.toContain('upload-artifact');
+  });
+
+  it('runs a fast workflow-lint CI job with SHA-256-verified actionlint v1.7.12', () => {
+    const lintJob = extractJobBlock(ci, 'workflow-lint');
+    expect(lintJob, 'ci.yml must define a workflow-lint job').not.toBe('');
+    expect(lintJob).toMatch(/timeout-minutes:\s*5\b/);
+    expect(lintJob).toContain('1.7.12');
+    expect(lintJob).toContain('8aca8db96f1b94770f1b0d72b6dddcb1ebb8123cb3712530b08cc387b349a3d8');
+    expect(lintJob).toContain('sha256sum -c');
+    expect(lintJob).toContain('./actionlint .github/workflows/ci.yml');
   });
 
   it('uploads E2E logs and screenshots only when a web job step fails', () => {
@@ -143,7 +158,7 @@ describe('W6-B1 FIX-P1-43: Test & CI blind-spot elimination', () => {
   const ci = readRepoFile('.github/workflows/ci.yml');
   const scripts = readPackageScripts();
 
-  it('includes all src/__tests__ and src/**/*.test.{ts,tsx} files in tsconfig.test.json with empty exclude', () => {
+  it('includes all src/__tests__, src/**/*.test.{ts,tsx}, and src/**/*.spec.{ts,tsx} files in tsconfig.test.json with empty exclude', () => {
     const tsconfig = JSON.parse(readRepoFile('tsconfig.test.json')) as {
       include?: string[];
       exclude?: string[];
@@ -154,6 +169,8 @@ describe('W6-B1 FIX-P1-43: Test & CI blind-spot elimination', () => {
         'src/__tests__/**/*.tsx',
         'src/**/*.test.ts',
         'src/**/*.test.tsx',
+        'src/**/*.spec.ts',
+        'src/**/*.spec.tsx',
       ]),
     );
     expect(tsconfig.exclude ?? []).toEqual([]);
@@ -183,11 +200,17 @@ describe('W6-B1 FIX-P1-43: Test & CI blind-spot elimination', () => {
     }
   });
 
-  it('hardens supabase-journey with vite build + preview, seeded admin E2E, failure uploads, and required Flutter integration test', () => {
+  it('hardens supabase-journey with vite build + direct preview, loopback guards, masked admin creds, failure uploads, and required Flutter integration test', () => {
     const job = extractJobBlock(ci, 'supabase-journey');
     expect(job).not.toContain('npm run dev');
     expect(job).toContain('npm run build');
-    expect(job).toContain('npm run preview');
+    expect(job).toContain('./node_modules/.bin/vite preview');
+    expect(job).toContain('wait "$app_pid"');
+    expect(job).not.toMatch(/export\s+E2E_\w+="\$\(/);
+    expect(job).toContain('::add-mask::$admin_password');
+    expect(job).toContain('--data-binary @-');
+    expect(job).not.toContain('export E2E_ADMIN_PASSWORD=');
+    expect(job).not.toContain('export E2E_ADMIN_EMAIL=');
     expect(job).toContain('promote_user_to_admin');
     expect(job).toContain('E2E_ADMIN_EMAIL');
     expect(job).toContain('E2E_ADMIN_PASSWORD');
@@ -201,6 +224,16 @@ describe('W6-B1 FIX-P1-43: Test & CI blind-spot elimination', () => {
     expect(supabaseE2e).toContain('q_lesson_eng_starter_quiz');
     expect(supabaseE2e).toContain('unexpectedFailedRequests');
     expect(supabaseE2e).toContain('E2E_REQUIRE_ADMIN');
+    expect(supabaseE2e).toContain("response.request().method() === 'POST'");
+    expect(supabaseE2e).toContain('status === 503');
+    expect(supabaseE2e).toContain('sb_secret_');
+    expect(supabaseE2e).toContain('service_role');
+    expect(supabaseE2e).toContain("click('Darslar', main)");
+    expect(supabaseE2e).toContain("click('Test Savollari', main)");
+    expect(supabaseE2e).not.toContain('Darsliklar (');
+    expect(supabaseE2e).not.toContain('Test Banki (');
+    expect(supabaseE2e).toContain('Ishlangan misolni ko‘rib chiqing va qayta urinib ko‘ring.');
+    expect(supabaseE2e).not.toContain("getByText('To‘g‘ri javob: 7'");
   });
 
   it('replaces tautological cases in the three Stage 8 audit test files', () => {
@@ -254,18 +287,74 @@ describe('W6-B1 FIX-P2-21: scripts/check-lcov-floor.mjs fails closed on invalid 
     }
   }
 
-  it('passes at/above floor and fails below floor', () => {
+  it('passes valid LF/LH, DA-only, DA+checksum, identical deduplicated DA, and matching DA+LF/LH records', () => {
     expect(runFloor('SF:a.dart\nLF:100\nLH:87\nend_of_record\n', '87').status).toBe(0);
     expect(runFloor('SF:a.dart\nLF:100\nLH:86\nend_of_record\n', '87').status).toBe(1);
+    expect(runFloor('SF:a.dart\nDA:1,2\nDA:2,0\nDA:3,1\nDA:4,5,deadbeef\nend_of_record\n', '75').status).toBe(0);
+    expect(runFloor('SF:a.dart\nDA:1,2\nDA:2,0\nDA:3,1\nDA:4,5\nend_of_record\n', '75.1').status).toBe(1);
+    expect(runFloor('SF:a.dart\nDA:1,1\nDA:2,0\nLF:2\nLH:1\nend_of_record\n', '50').status).toBe(0);
+    expect(runFloor('SF:a.dart\nDA:1,1\nDA:1,1\nLF:1\nLH:1\nend_of_record\n', '100').status).toBe(0);
   });
 
-  it('fails closed on NaN records, LH > LF, negative counts, empty files, and blank floor args', () => {
-    expect(runFloor('SF:a.dart\nLF:abc\nLH:10\nend_of_record\n', '87').status).toBe(1);
-    expect(runFloor('SF:a.dart\nLF:10\nLH:xyz\nend_of_record\n', '87').status).toBe(1);
-    expect(runFloor('SF:a.dart\nLF:10\nLH:15\nend_of_record\n', '87').status).toBe(1);
-    expect(runFloor('SF:a.dart\nLF:-10\nLH:-10\nend_of_record\n', '87').status).toBe(1);
-    expect(runFloor('', '87').status).toBe(1);
-    expect(runFloor('SF:a.dart\nLF:100\nLH:1\nend_of_record\n', '').status).toBe(2);
-    expect(runFloor('SF:a.dart\nLF:100\nLH:1\nend_of_record\n', '   ').status).toBe(2);
+  it('rejects bad argv arity, non-decimal floor args, and missing/unreadable files cleanly without stack traces', () => {
+    expect(spawnSync(process.execPath, [scriptPath], { encoding: 'utf8' }).status).toBe(2);
+    expect(spawnSync(process.execPath, [scriptPath, 'a.info'], { encoding: 'utf8' }).status).toBe(2);
+    expect(spawnSync(process.execPath, [scriptPath, 'a.info', '87', 'extra'], { encoding: 'utf8' }).status).toBe(2);
+
+    for (const badFloor of ['', '   ', '0x50', '1e1', '+87', '-1', '101', 'NaN', 'Infinity', '87.', '.5', ' 87']) {
+      expect(
+        runFloor('SF:a.dart\nLF:100\nLH:100\nend_of_record\n', badFloor).status,
+        `expected exit 2 for floor ${JSON.stringify(badFloor)}`,
+      ).toBe(2);
+    }
+
+    const missingPath = path.join(os.tmpdir(), `bilimyol-missing-${Date.now()}.info`);
+    const missing = spawnSync(process.execPath, [scriptPath, missingPath, '87'], { encoding: 'utf8' });
+    expect(missing.status).toBe(1);
+    expect(missing.stderr).not.toContain('at Object.');
+    expect(missing.stderr).not.toContain('node:fs');
+  });
+
+  it('fails closed on all malformed and bypass LCOV record structures', () => {
+    const cases: Array<[string, string]> = [
+      ['empty file', ''],
+      ['NaN LF', 'SF:a.dart\nLF:abc\nLH:10\nend_of_record\n'],
+      ['NaN LH', 'SF:a.dart\nLF:10\nLH:xyz\nend_of_record\n'],
+      ['negative counts', 'SF:a.dart\nLF:-10\nLH:-10\nend_of_record\n'],
+      ['decimal LF', 'SF:a.dart\nLF:10.5\nLH:10\nend_of_record\n'],
+      ['unsafe integer LF', 'SF:a.dart\nLF:9007199254740992\nLH:1\nend_of_record\n'],
+      ['per-record LH > LF', 'SF:a.dart\nLF:10\nLH:15\nend_of_record\n'],
+      ['per-record LH > LF hidden by second file', 'SF:a.dart\nLF:10\nLH:15\nend_of_record\nSF:b.dart\nLF:100\nLH:80\nend_of_record\n'],
+      ['leading whitespace hiding LF/LH/end_of_record', 'SF:a.dart\n  LF:100  \n  LH:0  \n  end_of_record  \n'],
+      ['leading whitespace hiding LH > LF', 'SF:a.dart\nLF:10\n  LH:20  \n  end_of_record  \n'],
+      ['empty SF path', 'SF:\nLF:10\nLH:10\nend_of_record\n'],
+      ['whitespace SF path', 'SF:   \nLF:10\nLH:10\nend_of_record\n'],
+      ['duplicate SF path', 'SF:a.dart\nLF:10\nLH:10\nend_of_record\nSF:a.dart\nLF:10\nLH:10\nend_of_record\n'],
+      ['duplicate SF slash variant', 'SF:lib/a.dart\nLF:10\nLH:10\nend_of_record\nSF:lib\\a.dart\nLF:10\nLH:10\nend_of_record\n'],
+      ['nested SF before end_of_record', 'SF:a.dart\nLF:10\nLH:10\nSF:b.dart\nLF:10\nLH:10\nend_of_record\n'],
+      ['unclosed trailing record', 'SF:a.dart\nLF:10\nLH:10\n'],
+      ['orphan LF outside record', 'LF:10\nLH:10\nSF:a.dart\nLF:10\nLH:10\nend_of_record\n'],
+      ['orphan LH outside record', 'LH:10\nSF:a.dart\nLF:10\nLH:10\nend_of_record\n'],
+      ['orphan DA outside record', 'DA:1,1\nSF:a.dart\nLF:1\nLH:1\nend_of_record\n'],
+      ['orphan end_of_record', 'end_of_record\nSF:a.dart\nLF:1\nLH:1\nend_of_record\n'],
+      ['duplicate LF inside record', 'SF:a.dart\nLF:10\nLF:10\nLH:10\nend_of_record\n'],
+      ['duplicate LH inside record', 'SF:a.dart\nLF:10\nLH:10\nLH:10\nend_of_record\n'],
+      ['unpaired LF without LH', 'SF:a.dart\nLF:10\nend_of_record\n'],
+      ['unpaired LH without LF', 'SF:a.dart\nLH:10\nend_of_record\n'],
+      ['cumulative overflow past MAX_SAFE_INTEGER', 'SF:a.dart\nLF:9007199254740991\nLH:9007199254740991\nend_of_record\nSF:b.dart\nLF:1\nLH:1\nend_of_record\n'],
+      ['malformed DA missing hits', 'SF:a.dart\nDA:1\nend_of_record\n'],
+      ['malformed DA trailing comma', 'SF:a.dart\nDA:1,1,\nend_of_record\n'],
+      ['negative DA line', 'SF:a.dart\nDA:-1,1\nend_of_record\n'],
+      ['negative DA hits', 'SF:a.dart\nDA:1,-1\nend_of_record\n'],
+      ['unsafe DA hits', 'SF:a.dart\nDA:1,9007199254740992\nend_of_record\n'],
+      ['inconsistent duplicate DA', 'SF:a.dart\nDA:1,0\nDA:1,1\nend_of_record\n'],
+      ['padded duplicate DA mismatching LF/LH', 'SF:a.dart\nDA:1,1\nDA:1,1\nLF:2\nLH:2\nend_of_record\n'],
+      ['DA vs LF/LH hit mismatch', 'SF:a.dart\nDA:1,0\nDA:2,0\nLF:2\nLH:2\nend_of_record\n'],
+      ['DA vs LF/LH found mismatch', 'SF:a.dart\nDA:1,1\nLF:10\nLH:10\nend_of_record\n'],
+      ['DA present with zeroed LF/LH', 'SF:a.dart\nDA:1,1\nLF:0\nLH:0\nend_of_record\n'],
+    ];
+    for (const [label, content] of cases) {
+      expect(runFloor(content, '87').status, `expected exit 1 for ${label}`).toBe(1);
+    }
   });
 });

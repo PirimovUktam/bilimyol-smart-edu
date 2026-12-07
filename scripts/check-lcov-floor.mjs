@@ -4,60 +4,187 @@
 // Usage: node scripts/check-lcov-floor.mjs <path/to/lcov.info> <minLinePercent>
 import { readFileSync } from 'node:fs';
 
-const [, , lcovPath, minArg] = process.argv;
-const trimmedMin = typeof minArg === 'string' ? minArg.trim() : '';
-const min = trimmedMin === '' ? Number.NaN : Number(trimmedMin);
-if (!lcovPath || !Number.isFinite(min) || min < 0 || min > 100) {
+function usageError() {
   console.error('Usage: node scripts/check-lcov-floor.mjs <lcov.info> <minLinePercent 0-100>');
   process.exit(2);
+}
+
+function fail(message) {
+  console.error(message);
+  process.exit(1);
+}
+
+if (process.argv.length !== 4) {
+  usageError();
+}
+
+const [, , lcovPath, minArg] = process.argv;
+if (typeof lcovPath !== 'string' || lcovPath.trim() === '' || typeof minArg !== 'string') {
+  usageError();
+}
+if (!/^\d+(?:\.\d+)?$/.test(minArg)) {
+  usageError();
+}
+const min = Number(minArg);
+if (!Number.isFinite(min) || min < 0 || min > 100) {
+  usageError();
 }
 
 function parseCount(raw, label, lineNumber) {
   const trimmed = raw.trim();
   if (!/^\d+$/.test(trimmed)) {
-    console.error(`Malformed ${label} record at line ${lineNumber} in ${lcovPath}: ${JSON.stringify(raw)}`);
-    process.exit(1);
+    fail(`Malformed ${label} record at line ${lineNumber} in ${lcovPath}: ${JSON.stringify(raw)}`);
   }
   const value = Number(trimmed);
   if (!Number.isSafeInteger(value) || value < 0) {
-    console.error(`Invalid ${label} count at line ${lineNumber} in ${lcovPath}: ${trimmed}`);
-    process.exit(1);
+    fail(`Invalid ${label} count at line ${lineNumber} in ${lcovPath}: ${trimmed}`);
   }
   return value;
 }
 
+let rawContent;
+try {
+  rawContent = readFileSync(lcovPath, 'utf8');
+} catch (err) {
+  const code = err && typeof err === 'object' && 'code' in err ? String(err.code) : '';
+  const detail = err instanceof Error ? err.message : String(err);
+  fail(`Unable to read LCOV file ${lcovPath}${code ? ` (${code})` : ''}: ${detail}`);
+}
+
+const seenFiles = new Set();
 let found = 0;
 let hit = 0;
 let files = 0;
+let inRecord = false;
+let currentFile = null;
 let currentFound = null;
 let currentHit = null;
-const lines = readFileSync(lcovPath, 'utf8').split(/\r?\n/);
+let currentDaLines = new Map();
+
+const lines = rawContent.split(/\r?\n/);
 for (let i = 0; i < lines.length; i += 1) {
-  const line = lines[i];
+  const line = lines[i].trim();
+  if (line === '') continue;
   const lineNumber = i + 1;
+
   if (line.startsWith('SF:')) {
-    files += 1;
+    if (inRecord) {
+      fail(`Nested SF: record before end_of_record at line ${lineNumber} in ${lcovPath} (open file: ${currentFile}).`);
+    }
+    const sfPath = line.slice(3).trim();
+    if (sfPath === '') {
+      fail(`Empty SF: path at line ${lineNumber} in ${lcovPath}.`);
+    }
+    const normalizedPath = sfPath.replace(/\\/g, '/');
+    if (seenFiles.has(normalizedPath)) {
+      fail(`Duplicate SF: record for ${sfPath} at line ${lineNumber} in ${lcovPath}.`);
+    }
+    seenFiles.add(normalizedPath);
+    inRecord = true;
+    currentFile = sfPath;
     currentFound = null;
     currentHit = null;
+    currentDaLines = new Map();
+  } else if (line.startsWith('DA:')) {
+    if (!inRecord) {
+      fail(`Orphan DA: record outside SF:..end_of_record at line ${lineNumber} in ${lcovPath}.`);
+    }
+    const parts = line.slice(3).split(',');
+    if (parts.length !== 2 && parts.length !== 3) {
+      fail(`Malformed DA: record at line ${lineNumber} in ${lcovPath}: ${JSON.stringify(line)}`);
+    }
+    if (parts.length === 3 && parts[2].trim() === '') {
+      fail(`Malformed DA: checksum at line ${lineNumber} in ${lcovPath}: ${JSON.stringify(line)}`);
+    }
+    const daLine = parseCount(parts[0], 'DA line', lineNumber);
+    const daHits = parseCount(parts[1], 'DA hits', lineNumber);
+    if (currentDaLines.has(daLine)) {
+      const prevHits = currentDaLines.get(daLine);
+      if (prevHits !== daHits) {
+        fail(
+          `Inconsistent duplicate DA: record for line ${daLine} in ${currentFile} at line ${lineNumber} (${prevHits} vs ${daHits}).`,
+        );
+      }
+    } else {
+      currentDaLines.set(daLine, daHits);
+    }
   } else if (line.startsWith('LF:')) {
+    if (!inRecord) {
+      fail(`Orphan LF: record outside SF:..end_of_record at line ${lineNumber} in ${lcovPath}.`);
+    }
+    if (currentFound !== null) {
+      fail(`Duplicate LF: record in ${currentFile} at line ${lineNumber} in ${lcovPath}.`);
+    }
     currentFound = parseCount(line.slice(3), 'LF', lineNumber);
-    found += currentFound;
   } else if (line.startsWith('LH:')) {
+    if (!inRecord) {
+      fail(`Orphan LH: record outside SF:..end_of_record at line ${lineNumber} in ${lcovPath}.`);
+    }
+    if (currentHit !== null) {
+      fail(`Duplicate LH: record in ${currentFile} at line ${lineNumber} in ${lcovPath}.`);
+    }
     currentHit = parseCount(line.slice(3), 'LH', lineNumber);
-    hit += currentHit;
-  } else if (line === 'end_of_record' && currentFound !== null && currentHit !== null && currentHit > currentFound) {
-    console.error(`Corrupt LCOV record ending at line ${lineNumber} in ${lcovPath}: LH (${currentHit}) > LF (${currentFound})`);
-    process.exit(1);
+  } else if (line === 'end_of_record') {
+    if (!inRecord) {
+      fail(`Orphan end_of_record outside SF:..end_of_record at line ${lineNumber} in ${lcovPath}.`);
+    }
+    if ((currentFound === null) !== (currentHit === null)) {
+      fail(
+        `Unpaired LF:/LH: record in ${currentFile} ending at line ${lineNumber} in ${lcovPath} (LF=${currentFound}, LH=${currentHit}).`,
+      );
+    }
+    const daFound = currentDaLines.size;
+    let daHit = 0;
+    for (const count of currentDaLines.values()) {
+      if (count > 0) daHit += 1;
+    }
+
+    let recordFound;
+    let recordHit;
+    if (currentFound !== null && currentHit !== null) {
+      if (currentHit > currentFound) {
+        fail(
+          `Corrupt LCOV record for ${currentFile} ending at line ${lineNumber} in ${lcovPath}: LH (${currentHit}) > LF (${currentFound}).`,
+        );
+      }
+      if (daFound > 0 && (currentFound !== daFound || currentHit !== daHit)) {
+        fail(
+          `Mismatched LF/LH vs DA counts for ${currentFile} ending at line ${lineNumber} in ${lcovPath}: LF=${currentFound}/LH=${currentHit} vs DA found=${daFound}/hit=${daHit}.`,
+        );
+      }
+      recordFound = currentFound;
+      recordHit = currentHit;
+    } else {
+      recordFound = daFound;
+      recordHit = daHit;
+    }
+
+    const nextFound = found + recordFound;
+    const nextHit = hit + recordHit;
+    if (!Number.isSafeInteger(nextFound) || !Number.isSafeInteger(nextHit)) {
+      fail(`Cumulative line count overflow at ${currentFile} (line ${lineNumber}) in ${lcovPath}.`);
+    }
+    found = nextFound;
+    hit = nextHit;
+    files += 1;
+    inRecord = false;
+    currentFile = null;
+    currentFound = null;
+    currentHit = null;
+    currentDaLines = new Map();
   }
 }
-if (files === 0 || found === 0 || hit > found) {
-  console.error(`Invalid or empty line records in ${lcovPath} (files=${files}, hit=${hit}, found=${found}).`);
-  process.exit(1);
+
+if (inRecord) {
+  fail(`Unclosed LCOV record for ${currentFile} at end of file in ${lcovPath}.`);
 }
+if (files === 0 || found === 0 || hit > found) {
+  fail(`Invalid or empty line records in ${lcovPath} (files=${files}, hit=${hit}, found=${found}).`);
+}
+
 const pct = (hit / found) * 100;
 const summary = `Line coverage: ${pct.toFixed(2)}% (${hit}/${found} lines, ${files} files); floor ${min}%`;
 if (!Number.isFinite(pct) || pct < min) {
-  console.error(`FAIL ${summary}`);
-  process.exit(1);
+  fail(`FAIL ${summary}`);
 }
 console.log(`PASS ${summary}`);

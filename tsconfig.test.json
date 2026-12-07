@@ -15,7 +15,9 @@
     "src/__tests__/**/*.ts",
     "src/__tests__/**/*.tsx",
     "src/**/*.test.ts",
-    "src/**/*.test.tsx"
+    "src/**/*.test.tsx",
+    "src/**/*.spec.ts",
+    "src/**/*.spec.tsx"
   ],
   "exclude": []
 }

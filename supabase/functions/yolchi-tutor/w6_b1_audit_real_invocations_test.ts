@@ -196,6 +196,7 @@ Deno.test("W6-B1 FIX-P1-43: generate_lesson looks up the cache by the exact comp
           "correct_option_id",
           "correctAnswer",
           "correct_answer",
+          "answer",
           "answerIndex",
           "answer_index",
           "acceptedAnswers",
