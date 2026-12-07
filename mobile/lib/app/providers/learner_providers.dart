@@ -153,19 +153,20 @@ class LearnerStateNotifier extends StateNotifier<AsyncValue<LearnerProfile>> {
         .split('T')
         .first;
     final prevLast = current.lastActiveDate.trim().split('T').first;
-    final nextStreak = alreadyProcessed
-        ? current.streakDays
-        : (streakDays != null && streakDays >= 0)
+    final nextStreak = (streakDays != null && streakDays >= 0)
         ? streakDays
+        : alreadyProcessed
+        ? current.streakDays
         : prevLast == today
         ? (current.streakDays < 1 ? 1 : current.streakDays)
         : prevLast == yesterday
         ? current.streakDays + 1
         : 1;
-    final nextLastDate = alreadyProcessed
-        ? current.lastActiveDate
-        : (lastActiveDate != null && lastActiveDate.trim().isNotEmpty)
+    final nextLastDate =
+        (lastActiveDate != null && lastActiveDate.trim().isNotEmpty)
         ? lastActiveDate.trim().split('T').first
+        : alreadyProcessed
+        ? current.lastActiveDate
         : today;
     final nextProfile = current.copyWith(
       xp: totalXp ?? (alreadyProcessed ? current.xp : (current.xp + xpAwarded)),
@@ -378,8 +379,29 @@ class LearnerStateNotifier extends StateNotifier<AsyncValue<LearnerProfile>> {
       cardId: cardId,
       remembered: remembered,
     );
-    if (!mounted) return;
-    state = AsyncValue.data(updated);
+    if (!mounted || _isLoggedOutRemote) return;
+    final current = state.valueOrNull;
+    if (current != null && current.id != updated.id) return;
+    if (sessionScope != null && sessionScope != updated.id) return;
+    _loadGeneration++;
+    if (current == null) {
+      state = AsyncValue.data(updated);
+      _syncHasStartedCourse(updated);
+      return;
+    }
+    final mergedSrsByCourse = <String, Map<String, FlashcardSrsRecord>>{
+      for (final entry in current.flashcardSrsByCourse.entries)
+        entry.key: Map<String, FlashcardSrsRecord>.from(entry.value),
+    };
+    for (final entry in updated.flashcardSrsByCourse.entries) {
+      mergedSrsByCourse[entry.key] = <String, FlashcardSrsRecord>{
+        ...(current.flashcardSrsByCourse[entry.key] ?? const {}),
+        ...entry.value,
+      };
+    }
+    state = AsyncValue.data(
+      current.copyWith(flashcardSrsByCourse: mergedSrsByCourse),
+    );
   }
 }
 

@@ -215,19 +215,20 @@ class SupabaseLearnerRepository extends ILearnerRepository
     final today = _tashkentToday();
     final yesterday = _tashkentYesterday();
     final prevLast = prev.lastActiveDate.trim().split('T').first;
-    final nextStreak = alreadyProcessed
-        ? prev.streakDays
-        : (streakDays != null && streakDays >= 0)
+    final nextStreak = (streakDays != null && streakDays >= 0)
         ? streakDays
+        : alreadyProcessed
+        ? prev.streakDays
         : prevLast == today
         ? (prev.streakDays < 1 ? 1 : prev.streakDays)
         : prevLast == yesterday
         ? prev.streakDays + 1
         : 1;
-    final nextLastDate = alreadyProcessed
-        ? prev.lastActiveDate
-        : (lastActiveDate != null && lastActiveDate.trim().isNotEmpty)
+    final nextLastDate =
+        (lastActiveDate != null && lastActiveDate.trim().isNotEmpty)
         ? lastActiveDate.trim().split('T').first
+        : alreadyProcessed
+        ? prev.lastActiveDate
         : today;
     _cachedProfile = prev.copyWith(
       xp: nextXp,

@@ -6,6 +6,7 @@ import 'package:bilimyol_mobile/core/auth/demo_session.dart';
 import 'package:bilimyol_mobile/core/config/supabase_config.dart';
 import 'package:bilimyol_mobile/core/storage/local_storage_service.dart';
 import 'package:bilimyol_mobile/data/repositories/in_memory_course_repository.dart';
+import 'package:bilimyol_mobile/data/repositories/in_memory_learner_repository.dart';
 import 'package:bilimyol_mobile/data/repositories/in_memory_lesson_repository.dart';
 import 'package:bilimyol_mobile/data/repositories/supabase_learner_repository.dart';
 import 'package:bilimyol_mobile/domain/entities/learner_profile.dart';
@@ -1000,6 +1001,231 @@ void main() {
       expect(learnerRepo.cachedProfile, isNull);
     },
   );
+
+  test(
+    'MINOR-NEW-01 & ADV-R2-MIN-03 (Flutter): LearnerStateNotifier.recordFlashcardReview guards cross-user updates & merges flashcardSrsByCourse without clobbering newer state, and already_processed retry syncs authoritative streakDays/lastActiveDate',
+    () async {
+      final nowTashkent = DateTime.now().toUtc().add(const Duration(hours: 5));
+      final today = nowTashkent.toIso8601String().split('T').first;
+      final yesterday = nowTashkent
+          .subtract(const Duration(days: 1))
+          .toIso8601String()
+          .split('T')
+          .first;
+
+      // Part 1: ADV-R2-MIN-03 — dropped-response first-of-day retry (already_processed: true with authoritative streak_days=6 & last_activity_date=today)
+      final recorded = <http.Request>[];
+      final client = await _buildAuthedClient((req) async {
+        final path = req.url.path;
+        if (path.endsWith('/rest/v1/rpc/submit_answer_attempt')) {
+          return jsonResp(req, {
+            'is_correct': true,
+            'new_skill_score': 68,
+            'xp_awarded': 0,
+            'total_xp': 122,
+            'effective_attempt_count': 3,
+            'streak_days': 6,
+            'last_activity_date': today,
+            'explanation': 'Already recorded',
+            'already_processed': true,
+          });
+        }
+        return buildRestHandler(
+          recorded,
+          lastActivityDate: yesterday,
+          streakDays: 5,
+        )(req);
+      });
+      await SupabaseConfig.bindClientForTesting(client);
+      final prefs = await SharedPreferences.getInstance();
+      final storage = LocalStorageService(prefs: prefs);
+      final learnerRepo = SupabaseLearnerRepository(
+        storage: storage,
+        client: client,
+      );
+
+      final hydrated = await learnerRepo.getProfile();
+      expect(hydrated.streakDays, equals(5));
+      expect(hydrated.lastActiveDate, equals(yesterday));
+
+      await learnerRepo.submitAnswerAttemptIdempotent(
+        courseId: 'course_eng_01',
+        skillId: 'skill_eng_vocab',
+        lessonId: 'lesson_eng_w5b4',
+        questionId: 'q_eng_1',
+        selectedIndex: 1,
+        selectedAnswer: 'Hello',
+        idempotencyKey: 'idem-flutter-first-of-day-retry',
+      );
+      expect(learnerRepo.cachedProfile?.xp, equals(122));
+      expect(learnerRepo.cachedProfile?.streakDays, equals(6));
+      expect(learnerRepo.cachedProfile?.lastActiveDate, equals(today));
+
+      // Part 2: MINOR-NEW-01 & standalone LearnerStateNotifier.applyAnswerAttemptDelta
+      final fakeRepo = _ControlledSrsLearnerRepository(
+        initialProfile: hydrated,
+      );
+      final container = ProviderContainer(
+        overrides: [
+          authSessionUserIdProvider.overrideWithValue(hydrated.id),
+          learnerRepositoryProvider.overrideWithValue(fakeRepo),
+          courseRepositoryProvider.overrideWithValue(
+            InMemoryCourseRepository(),
+          ),
+          lessonRepositoryProvider.overrideWithValue(
+            InMemoryLessonRepository(),
+          ),
+        ],
+      );
+      addTearDown(container.dispose);
+
+      await container.read(learnerStateNotifierProvider.notifier).loadProfile();
+      expect(
+        container.read(learnerStateNotifierProvider).valueOrNull?.streakDays,
+        equals(5),
+      );
+
+      // Standalone notifier applyAnswerAttemptDelta (non-LearnerProfileCacheCapable repo) also honors authoritative streakDays on alreadyProcessed: true
+      container
+          .read(learnerStateNotifierProvider.notifier)
+          .applyAnswerAttemptDelta(
+            courseId: 'course_eng_01',
+            skillId: 'skill_eng_vocab',
+            newSkillScore: 70,
+            xpAwarded: 0,
+            totalXp: 145,
+            effectiveAttemptCount: 3,
+            streakDays: 6,
+            lastActiveDate: today,
+            alreadyProcessed: true,
+            idempotencyKey: 'idem-notifier-retry',
+          );
+      expect(
+        container.read(learnerStateNotifierProvider).valueOrNull?.xp,
+        equals(145),
+      );
+      expect(
+        container.read(learnerStateNotifierProvider).valueOrNull?.streakDays,
+        equals(6),
+      );
+      expect(
+        container
+            .read(learnerStateNotifierProvider)
+            .valueOrNull
+            ?.lastActiveDate,
+        equals(today),
+      );
+
+      // Start an in-flight loadProfile() + in-flight recordFlashcardReview(), update notifier state mid-flight, and verify:
+      // a) recordFlashcardReview merges flashcardSrsByCourse onto newer state (preserving xp=160, streakDays=6)
+      // b) recordFlashcardReview bumps _loadGeneration so the older in-flight loadProfile() cannot overwrite it
+      // c) cross-user recordFlashcardReview response is rejected
+      fakeRepo.profileGate = Completer<LearnerProfile>();
+      final staleLoadFuture = container
+          .read(learnerStateNotifierProvider.notifier)
+          .loadProfile();
+      await pumpEventQueue();
+
+      fakeRepo.srsGate = Completer<LearnerProfile>();
+      final srsFuture = container
+          .read(learnerStateNotifierProvider.notifier)
+          .recordFlashcardReview(
+            courseId: 'course_eng_01',
+            cardId: 'card_notifier_merge',
+            remembered: true,
+          );
+      await pumpEventQueue();
+
+      // Newer snapshot arrives while recordFlashcardReview is awaiting
+      final newerSnapshot = container
+          .read(learnerStateNotifierProvider)
+          .valueOrNull!
+          .copyWith(xp: 160);
+      container
+          .read(learnerStateNotifierProvider.notifier)
+          .syncProfileSnapshot(newerSnapshot);
+
+      // Resolve recordFlashcardReview with older xp=120 + new SRS deck
+      fakeRepo.srsGate!.complete(
+        hydrated.copyWith(
+          xp: 120,
+          flashcardSrsByCourse: {
+            'course_eng_01': {
+              'card_notifier_merge': const FlashcardSrsRecord(
+                cardId: 'card_notifier_merge',
+                status: 'remembered',
+                reviewCount: 1,
+                intervalDays: 1,
+              ),
+            },
+          },
+        ),
+      );
+      await srsFuture;
+
+      final afterMerge =
+          container.read(learnerStateNotifierProvider).valueOrNull!;
+      expect(afterMerge.xp, equals(160));
+      expect(afterMerge.streakDays, equals(6));
+      expect(
+        afterMerge
+            .flashcardSrsByCourse['course_eng_01']?['card_notifier_merge']
+            ?.status,
+        equals('remembered'),
+      );
+
+      // Older loadProfile finishes after recordFlashcardReview — must NOT clobber merged SRS or xp=160
+      fakeRepo.profileGate!.complete(hydrated);
+      await staleLoadFuture;
+      expect(
+        container.read(learnerStateNotifierProvider).valueOrNull?.xp,
+        equals(160),
+      );
+      expect(
+        container
+            .read(learnerStateNotifierProvider)
+            .valueOrNull
+            ?.flashcardSrsByCourse['course_eng_01']?['card_notifier_merge']
+            ?.status,
+        equals('remembered'),
+      );
+
+      // Foreign-user recordFlashcardReview result must be ignored
+      fakeRepo.srsGate = Completer<LearnerProfile>()
+        ..complete(
+          hydrated.copyWith(
+            id: 'foreign-user-intruder',
+            name: 'Intruder',
+            flashcardSrsByCourse: {
+              'course_eng_01': {
+                'intruder_card': const FlashcardSrsRecord(
+                  cardId: 'intruder_card',
+                  status: 'remembered',
+                ),
+              },
+            },
+          ),
+        );
+      await container
+          .read(learnerStateNotifierProvider.notifier)
+          .recordFlashcardReview(
+            courseId: 'course_eng_01',
+            cardId: 'intruder_card',
+            remembered: true,
+          );
+      expect(
+        container.read(learnerStateNotifierProvider).valueOrNull?.id,
+        equals(hydrated.id),
+      );
+      expect(
+        container
+            .read(learnerStateNotifierProvider)
+            .valueOrNull
+            ?.flashcardSrsByCourse['course_eng_01']?['intruder_card'],
+        isNull,
+      );
+    },
+  );
 }
 
 class _MultiCustomLessonRepository extends InMemoryLessonRepository {
@@ -1038,5 +1264,38 @@ class _MultiCustomLessonRepository extends InMemoryLessonRepository {
       ];
     }
     return super.getBaseRoadmapNodes(courseId);
+  }
+}
+
+class _ControlledSrsLearnerRepository extends InMemoryLearnerRepository {
+  final LearnerProfile initialProfile;
+  Completer<LearnerProfile>? profileGate;
+  Completer<LearnerProfile>? srsGate;
+
+  _ControlledSrsLearnerRepository({required this.initialProfile});
+
+  @override
+  bool get supportsServerPlacementPersistence => true;
+
+  @override
+  Future<LearnerProfile> getProfile() async {
+    final gate = profileGate;
+    if (gate != null) {
+      return gate.future;
+    }
+    return initialProfile;
+  }
+
+  @override
+  Future<LearnerProfile> recordFlashcardReview({
+    required String courseId,
+    required String cardId,
+    required bool remembered,
+  }) async {
+    final gate = srsGate;
+    if (gate != null) {
+      return gate.future;
+    }
+    return initialProfile;
   }
 }

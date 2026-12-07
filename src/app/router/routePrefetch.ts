@@ -77,6 +77,14 @@ export function getPreloadedInteractiveLessonView(): InteractiveLessonComponent 
   return preloadedInteractiveLessonView;
 }
 
+export function adoptPreloadedInteractiveLessonView(
+  view: InteractiveLessonComponent,
+): InteractiveLessonComponent {
+  preloadedInteractiveLessonView = view;
+  interactiveLessonLoadPromise ??= Promise.resolve({ default: view });
+  return view;
+}
+
 export function loadInteractiveLessonViewModule(): Promise<{ default: InteractiveLessonComponent }> {
   interactiveLessonLoadPromise ??= import('@/features/lesson/InteractiveLessonView')
     .then((m) => {

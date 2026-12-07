@@ -11,6 +11,7 @@ import { useCourseStore } from '@/app/store/useCourseStore';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { resolveNextLearningLesson } from '@/app/router/lessonResolution';
 import {
+  adoptPreloadedInteractiveLessonView,
   getCompletedWorkspaceBootstrapLearnerId,
   getOrStartWorkspaceBootstrap,
   getPreloadedDashboardView,
@@ -39,7 +40,7 @@ import { withMotionPreferences } from '@/presentation/components/withMotionPrefe
 
 import { SectionState } from '@/presentation/components/SectionState';
 import { RouteErrorBoundary } from '@/presentation/components/RouteErrorBoundary';
-import type { ComponentType } from 'react';
+import type { ComponentProps, ComponentType } from 'react';
 
 function lazyAnimated<Props extends object>(load: () => Promise<ComponentType<Props>>) {
   return lazy(async () => {
@@ -98,7 +99,9 @@ const LazyKnowledgeMapView = lazy(() =>
 );
 const LazyRoadmapView = lazy(loadRoadmapViewModule);
 const LazyInteractiveLessonView = lazyAnimated(() =>
-  import('@/features/lesson/InteractiveLessonView').then((m) => m.InteractiveLessonView)
+  import('@/features/lesson/InteractiveLessonView').then((m) =>
+    adoptPreloadedInteractiveLessonView(m.InteractiveLessonView),
+  )
 );
 const LazyDashboardView = lazy(loadDashboardViewModule);
 const LazyYolchiAIChatView = lazyAnimated(() =>
@@ -128,6 +131,53 @@ const RouteFallback = () => {
     <div className="learning-page min-h-[100dvh]">
       <SectionState kind="loading" title={t('shell.pageLoading')} />
     </div>
+  );
+};
+
+type ProductTourRouteProps = ComponentProps<typeof LazyProductTourView>;
+const StableProductTourRoute = (props: ProductTourRouteProps) => {
+  const [TourComponent] = useState<ComponentType<ProductTourRouteProps>>(
+    () => getPreloadedProductTourView() ?? LazyProductTourView,
+  );
+  return <TourComponent {...props} />;
+};
+
+type RoadmapRouteProps = ComponentProps<typeof LazyRoadmapView>;
+const StableRoadmapRoute = (props: RoadmapRouteProps) => {
+  const [RoadmapComponent] = useState<ComponentType<RoadmapRouteProps>>(
+    () => getPreloadedRoadmapView() ?? LazyRoadmapView,
+  );
+  return <RoadmapComponent {...props} />;
+};
+
+type InteractiveLessonRouteProps = ComponentProps<typeof LazyInteractiveLessonView>;
+const StableInteractiveLessonRoute = (props: InteractiveLessonRouteProps) => {
+  const [LessonComponent] = useState<ComponentType<InteractiveLessonRouteProps>>(
+    () => getPreloadedInteractiveLessonView() ?? LazyInteractiveLessonView,
+  );
+  return <LessonComponent {...props} />;
+};
+
+type DashboardRouteProps = ComponentProps<typeof LazyDashboardView>;
+const StableDashboardRoute = (props: DashboardRouteProps) => {
+  const [DashboardComponent] = useState<ComponentType<DashboardRouteProps>>(
+    () => getPreloadedDashboardView() ?? LazyDashboardView,
+  );
+  return <DashboardComponent {...props} />;
+};
+
+type NavbarRouteProps = ComponentProps<typeof LazyNavbar>;
+const StableNavbarSlot = (props: NavbarRouteProps) => {
+  const [PreloadedNavbar] = useState<ComponentType<NavbarRouteProps> | null>(() =>
+    getPreloadedNavbar(),
+  );
+  if (PreloadedNavbar) {
+    return <PreloadedNavbar {...props} />;
+  }
+  return (
+    <Suspense fallback={<NavbarSkeleton />}>
+      <LazyNavbar {...props} />
+    </Suspense>
   );
 };
 
@@ -482,10 +532,9 @@ export function AppRouter() {
       case 'welcome':
         if (isLoading || isPasswordRecovery) return <RouteFallback />;
         if (!tourCompleted && isRootWelcomeEntry(window.location)) {
-          const PreloadedTour = getPreloadedProductTourView();
-          const TourComponent = PreloadedTour ?? LazyProductTourView;
           return (
-            <TourComponent
+            <StableProductTourRoute
+              key="first-visit"
               mode="first-visit"
               onComplete={finishFirstVisitTour}
               onSkip={finishFirstVisitTour}
@@ -495,10 +544,9 @@ export function AppRouter() {
         return <WelcomeView onRegister={() => navigate('register')} onLogin={() => navigate('login')} />;
       case 'tour': {
         if (isLoading) return <RouteFallback />;
-        const PreloadedTour = getPreloadedProductTourView();
-        const TourComponent = PreloadedTour ?? LazyProductTourView;
         return (
-          <TourComponent
+          <StableProductTourRoute
+            key="replay"
             mode="replay"
             onComplete={finishReplayTour}
             onSkip={finishReplayTour}
@@ -549,29 +597,23 @@ export function AppRouter() {
         return <LazyKnowledgeMapView onProceedToRoadmap={openRoadmap}
           onStartPlacement={() => navigate('placement')} onChooseCourse={() => navigate('course-selection')}
           onStartLesson={continueLesson} />;
-      case 'roadmap': {
-        const RoadmapComp = getPreloadedRoadmapView() ?? LazyRoadmapView;
-        return <RoadmapComp onStartLesson={startLesson} onOpenKnowledgeMap={openKnowledgeMap}
+      case 'roadmap':
+        return <StableRoadmapRoute onStartLesson={startLesson} onOpenKnowledgeMap={openKnowledgeMap}
           onChooseCourse={() => navigate('course-selection')} onConfigure={() => navigate('onboarding')}
           onStartPlacement={() => navigate('placement')} />;
-      }
-      case 'lesson': {
-        const LessonComp = getPreloadedInteractiveLessonView() ?? LazyInteractiveLessonView;
-        return lessonId ? <LessonComp key={lessonId} lessonId={lessonId}
+      case 'lesson':
+        return lessonId ? <StableInteractiveLessonRoute key={lessonId} lessonId={lessonId}
           onFinish={openRoadmap} onBackToRoadmap={openRoadmap} />
           : <div className="learning-page"><SectionState headingLevel="h1" title={t('shell.lessonMissing')}
             description={t('shell.chooseLesson')} />
             <Button className="mt-4" onClick={openRoadmap}>{t('lesson.backPath')}</Button></div>;
-      }
-      case 'dashboard': {
-        const DashboardComp = getPreloadedDashboardView() ?? LazyDashboardView;
-        return <DashboardComp onContinueLesson={continueLesson} onOpenRoadmap={openRoadmap}
+      case 'dashboard':
+        return <StableDashboardRoute onContinueLesson={continueLesson} onOpenRoadmap={openRoadmap}
           onOpenKnowledgeMap={openKnowledgeMap}
           onOpenCourses={() => navigate('course-selection')}
           onOpenOnboarding={() => navigate('onboarding')}
           onStartPlacement={() => navigate('placement')} onOpenAITutor={() => navigate('ai-tutor')}
           onOpenProgress={() => navigate('progress')} onOpenProfile={() => navigate('profile')} />;
-      }
       case 'ai-tutor':
         return <LazyYolchiAIChatView key={profile?.id} onStartLesson={() => continueLesson()} />;
       case 'progress':
@@ -602,7 +644,6 @@ export function AppRouter() {
     !isPasswordRecovery &&
     !tourCompleted &&
     isRootWelcomeEntry(window.location);
-  const ResolvedNavbar = getPreloadedNavbar();
   return (
     <>
       {!reserveWorkspaceNavigation && <PreferencesBar />}
@@ -610,14 +651,10 @@ export function AppRouter() {
         data-learner={reserveWorkspaceNavigation && !isAdmin ? '' : undefined}
         data-view={view}>
         {showNavigation ? (
-          ResolvedNavbar ? (
-            <ResolvedNavbar currentView={view} onNavigate={navigate} />
-          ) : isWorkspaceBootstrapping ? (
+          isWorkspaceBootstrapping && !getPreloadedNavbar() ? (
             <NavbarSkeleton />
           ) : (
-            <Suspense fallback={<NavbarSkeleton />}>
-              <LazyNavbar currentView={view} onNavigate={navigate} />
-            </Suspense>
+            <StableNavbarSlot currentView={view} onNavigate={navigate} />
           )
         ) : reserveWorkspaceNavigation ? (
           <NavbarSkeleton />

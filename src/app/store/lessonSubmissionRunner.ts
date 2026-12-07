@@ -153,20 +153,22 @@ export async function executeLessonSubmission(
     const today = learningDate(0);
     const yesterday = learningDate(1);
     const prevLast = (existingProfile.lastActiveDate || '').slice(0, 10);
-    const nextStreakDays = isReplay
-      ? existingProfile.streakDays
-      : typeof res.streakDays === 'number' && Number.isFinite(res.streakDays)
-        ? Math.max(0, Math.trunc(res.streakDays))
-        : prevLast === today
-          ? Math.max(existingProfile.streakDays, 1)
-          : prevLast === yesterday
-            ? existingProfile.streakDays + 1
-            : 1;
-    const nextLastActiveDate = isReplay
-      ? existingProfile.lastActiveDate
-      : typeof res.lastActiveDate === 'string' && res.lastActiveDate.trim()
+    const nextStreakDays =
+      typeof res.streakDays === 'number' && Number.isFinite(res.streakDays) && res.streakDays >= 0
+        ? Math.trunc(res.streakDays)
+        : isReplay
+          ? existingProfile.streakDays
+          : prevLast === today
+            ? Math.max(existingProfile.streakDays, 1)
+            : prevLast === yesterday
+              ? existingProfile.streakDays + 1
+              : 1;
+    const nextLastActiveDate =
+      typeof res.lastActiveDate === 'string' && res.lastActiveDate.trim()
         ? res.lastActiveDate.trim().slice(0, 10)
-        : today;
+        : isReplay
+          ? existingProfile.lastActiveDate
+          : today;
     const rawCourseScores: Record<string, SkillScore> = {
       ...prevCourseScores,
       [question.skillId]: {

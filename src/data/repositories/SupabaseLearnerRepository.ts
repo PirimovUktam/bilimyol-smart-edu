@@ -442,20 +442,22 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
     const today = learningDate(0);
     const yesterday = learningDate(1);
     const prevLast = (prev.lastActiveDate || '').slice(0, 10);
-    const nextStreakDays = isReplay
-      ? prev.streakDays
-      : typeof delta.streakDays === 'number' && Number.isFinite(delta.streakDays)
-        ? Math.max(0, Math.trunc(delta.streakDays))
-        : prevLast === today
-          ? Math.max(prev.streakDays, 1)
-          : prevLast === yesterday
-            ? prev.streakDays + 1
-            : 1;
-    const nextLastActiveDate = isReplay
-      ? prev.lastActiveDate
-      : typeof delta.lastActiveDate === 'string' && delta.lastActiveDate.trim()
+    const nextStreakDays =
+      typeof delta.streakDays === 'number' && Number.isFinite(delta.streakDays) && delta.streakDays >= 0
+        ? Math.trunc(delta.streakDays)
+        : isReplay
+          ? prev.streakDays
+          : prevLast === today
+            ? Math.max(prev.streakDays, 1)
+            : prevLast === yesterday
+              ? prev.streakDays + 1
+              : 1;
+    const nextLastActiveDate =
+      typeof delta.lastActiveDate === 'string' && delta.lastActiveDate.trim()
         ? delta.lastActiveDate.trim().slice(0, 10)
-        : today;
+        : isReplay
+          ? prev.lastActiveDate
+          : today;
     this.cachedProfile = {
       ...prev,
       xp: nextXp,

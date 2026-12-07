@@ -135,20 +135,24 @@ export class SubmitReinforcementUseCase {
           const today = learningDate(0);
           const yesterday = learningDate(1);
           const prevLast = (profile.lastActiveDate || '').slice(0, 10);
-          const nextStreakDays = isReplay
-            ? profile.streakDays
-            : typeof answerResult.streakDays === 'number' && Number.isFinite(answerResult.streakDays)
-              ? Math.max(0, Math.trunc(answerResult.streakDays))
-              : prevLast === today
-                ? Math.max(profile.streakDays, 1)
-                : prevLast === yesterday
-                  ? profile.streakDays + 1
-                  : 1;
-          const nextLastActiveDate = isReplay
-            ? profile.lastActiveDate
-            : typeof answerResult.lastActiveDate === 'string' && answerResult.lastActiveDate.trim()
+          const nextStreakDays =
+            typeof answerResult.streakDays === 'number' &&
+            Number.isFinite(answerResult.streakDays) &&
+            answerResult.streakDays >= 0
+              ? Math.trunc(answerResult.streakDays)
+              : isReplay
+                ? profile.streakDays
+                : prevLast === today
+                  ? Math.max(profile.streakDays, 1)
+                  : prevLast === yesterday
+                    ? profile.streakDays + 1
+                    : 1;
+          const nextLastActiveDate =
+            typeof answerResult.lastActiveDate === 'string' && answerResult.lastActiveDate.trim()
               ? answerResult.lastActiveDate.trim().slice(0, 10)
-              : today;
+              : isReplay
+                ? profile.lastActiveDate
+                : today;
           const updatedCourseScores = recomputeCourseWeakestFocus({
             ...(profile.scoresByCourse[courseId] ?? {}),
             [skillId]: {

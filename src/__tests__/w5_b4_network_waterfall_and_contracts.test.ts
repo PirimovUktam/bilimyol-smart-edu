@@ -1,9 +1,20 @@
 // @vitest-environment jsdom
+import React from 'react';
+import { act, cleanup, render, waitFor } from '@testing-library/react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { SupabaseLearnerRepository, supabaseLearnerRepository } from '@/data/repositories/SupabaseLearnerRepository';
+import { useCourseStore } from '@/app/store/useCourseStore';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useLessonStore } from '@/app/store/useLessonStore';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
+import { AppRouter } from '@/app/router/AppRouter';
+import {
+  clearWorkspaceBootstrap,
+  getPreloadedInteractiveLessonView,
+  loadInteractiveLessonViewModule,
+} from '@/app/router/routePrefetch';
+import * as AuthContextModule from '@/core/context/AuthContext';
+import { activeLearningTracker } from '@/core/services/ActiveLearningTracker';
 import { SubmitReinforcementUseCase } from '@/domain/usecases/SubmitReinforcementUseCase';
 import { GetRoadmapUseCase } from '@/domain/usecases/GetRoadmapUseCase';
 import { learningDate } from '@/core/utils/learningDate';
@@ -42,6 +53,8 @@ vi.mock('@/core/config/supabase', () => ({
 
 vi.mock('@/core/runtime/demoRuntime', () => ({
   isDemoRuntimeActive: () => false,
+  isWebDemoModeAllowed: () => false,
+  setDemoRuntimeActive: vi.fn(),
 }));
 
 function buildPostgrestTableMock(
@@ -230,6 +243,8 @@ describe('W5-B4 FIX-P1-50 & FIX-P2-26 Web Network Waterfall & Contract Regressio
   });
 
   afterEach(() => {
+    cleanup();
+    clearWorkspaceBootstrap();
     supabaseLearnerRepository.clearSessionState();
     vi.restoreAllMocks();
   });
@@ -456,7 +471,7 @@ describe('W5-B4 FIX-P1-50 & FIX-P2-26 Web Network Waterfall & Contract Regressio
     expect(getProfileStartedBeforeNodesResolved).toBe(true);
   });
 
-  it('FIX-P1-50: wrong reinforcement attempt with hydrated profile executes 1 submit_answer_attempt RPC and 0 getProfile() waterfalls', async () => {
+  it('FIX-P1-50: wrong reinforcement attempt with hydrated profile executes 2 RPCs (submit_answer_attempt + get_mistake_feedback) and 0 getProfile() waterfalls', async () => {
     const repo = new SupabaseLearnerRepository();
     await repo.getProfile();
 
@@ -1087,5 +1102,266 @@ describe('W5-B4 FIX-P1-50 & FIX-P2-26 Web Network Waterfall & Contract Regressio
     releaseSrsUpsert2();
     await srsPromise2;
     expect(repo.getCachedProfile()).toBeNull();
+  });
+
+  it('FIX-P1-50 (Round 3): mounting AppRouter lesson while getPreloadedInteractiveLessonView() is null, resolving loadInteractiveLessonViewModule(), and calling syncProfileSnapshot never unmounts InteractiveLessonView or re-calls loadLesson', async () => {
+    expect(getPreloadedInteractiveLessonView()).toBeNull();
+
+    const startTrackerSpy = vi.spyOn(activeLearningTracker, 'start').mockImplementation(() => {});
+    const stopTrackerSpy = vi.spyOn(activeLearningTracker, 'stop').mockImplementation(() => {});
+    const setLessonTrackerSpy = vi.spyOn(activeLearningTracker, 'setLesson').mockImplementation(() => {});
+
+    const initialProfile = await supabaseLearnerRepository.getProfile();
+    const startedProfile = {
+      ...initialProfile,
+      selectedCourseId: 'course_eng_01',
+      courseLevels: { course_eng_01: 'beginner' as const },
+    };
+    useLearnerStore.setState({ profile: startedProfile, isLoading: false });
+    useCourseStore.setState({
+      courses: [
+        {
+          id: 'course_eng_01',
+          title: 'Ingliz tili',
+          description: 'English',
+          category: 'language',
+          iconName: 'BookOpen',
+          colorTheme: 'indigo',
+          totalLessons: 10,
+          estimatedHours: 5,
+          skills: [],
+          lessons: [],
+        },
+      ],
+      activeCourse: {
+        id: 'course_eng_01',
+        title: 'Ingliz tili',
+        description: 'English',
+        category: 'language',
+        iconName: 'BookOpen',
+        colorTheme: 'indigo',
+        totalLessons: 10,
+        estimatedHours: 5,
+        skills: [],
+        lessons: [],
+      },
+      activeCourseSkills: [],
+      isLoading: false,
+      error: null,
+    });
+
+    vi.spyOn(useCourseStore.getState(), 'loadCourses').mockResolvedValue(undefined);
+    vi.spyOn(useLearnerStore.getState(), 'loadProfile').mockImplementation(async () => {
+      useLearnerStore.setState({ profile: startedProfile, isLoading: false });
+    });
+    useRoadmapStore.setState({
+      roadmap: null,
+      selectedNode: null,
+      isLoading: false,
+      isUpdating: false,
+      error: null,
+    });
+    vi.spyOn(useRoadmapStore.getState(), 'loadRoadmap').mockResolvedValue(undefined);
+
+    const q1: Question = {
+      id: 'q_eng_router_1',
+      courseId: 'course_eng_01',
+      skillId: 'skill_eng_vocab',
+      text: 'Choose greeting',
+      options: ['Bye', 'Hello'],
+      difficulty: 'easy',
+    };
+    const routerLesson: Lesson = {
+      id: 'lesson_eng_router_stability',
+      courseId: 'course_eng_01',
+      skillId: 'skill_eng_vocab',
+      title: 'Router Stability Lesson',
+      summary: 'Summary',
+      difficulty: 'easy',
+      estimatedMinutes: 5,
+      steps: [
+        { id: 'step_1', type: 'interactive_question', title: 'Q1', content: '', interactiveQuestion: q1 },
+      ],
+    };
+
+    const loadLessonSpy = vi.fn(async (id: string) => {
+      useLessonStore.setState({
+        currentLesson: { ...routerLesson, id },
+        currentStepIndex: 0,
+        isLoading: false,
+        isGeneratingAI: false,
+        isCompleted: false,
+        error: null,
+      });
+    });
+    const clearSessionSpy = vi.fn();
+    useLessonStore.setState({
+      loadLesson: loadLessonSpy,
+      clearSession: clearSessionSpy,
+      currentLesson: null,
+      currentStepIndex: 0,
+      isLoading: false,
+      isGeneratingAI: false,
+      isCompleted: false,
+      error: null,
+    });
+
+    vi.spyOn(AuthContextModule, 'useAuth').mockReturnValue({
+      user: { id: 'user-w5b4', email: 'aziza@example.invalid' } as never,
+      session: { access_token: 'jwt-w5b4', user: { id: 'user-w5b4' } } as never,
+      profile: {
+        id: 'user-w5b4',
+        firstName: 'Aziza',
+        lastName: 'Karimova',
+        email: 'aziza@example.invalid',
+        role: 'student',
+      },
+      isLoading: false,
+      isDemoMode: false,
+      isPasswordRecovery: false,
+      signIn: vi.fn(),
+      signUp: vi.fn(),
+      signOut: vi.fn(),
+      resetPassword: vi.fn(),
+      resendConfirmation: vi.fn(),
+      updatePassword: vi.fn(),
+      updateProfile: vi.fn(),
+      refreshProfile: vi.fn(),
+      completeAuthCallback: vi.fn(),
+      setDemoUser: vi.fn(),
+    });
+
+    // 1. Boot on course-selection workspace surface so readyLearner settles WITHOUT preloading InteractiveLessonView
+    window.history.replaceState({}, '', '/?view=course-selection');
+    const view = render(React.createElement(AppRouter));
+
+    await waitFor(
+      () => {
+        expect(view.container.textContent).not.toContain('Sahifa yuklanmoqda');
+      },
+      { timeout: 10000 },
+    );
+    expect(getPreloadedInteractiveLessonView()).toBeNull();
+
+    // 2. Navigate in-SPA to lesson while getPreloadedInteractiveLessonView() is still null
+    act(() => {
+      window.history.pushState({}, '', '/?view=lesson&lessonId=lesson_eng_router_stability');
+      window.dispatchEvent(new PopStateEvent('popstate'));
+    });
+
+    await waitFor(
+      () => {
+        expect(loadLessonSpy).toHaveBeenCalledTimes(1);
+      },
+      { timeout: 10000 },
+    );
+    await loadInteractiveLessonViewModule();
+    expect(getPreloadedInteractiveLessonView()).not.toBeNull();
+    expect(clearSessionSpy).toHaveBeenCalledTimes(0);
+
+    // 3. Simulate non-final quiz submission syncing learner profile -> triggers AppRouter re-render
+    act(() => {
+      useLearnerStore.getState().syncProfileSnapshot({
+        ...startedProfile,
+        xp: startedProfile.xp + 10,
+      });
+    });
+
+    // Must NOT unmount/remount InteractiveLessonView or fire a second loadLesson fetch!
+    expect(clearSessionSpy).toHaveBeenCalledTimes(0);
+    expect(loadLessonSpy).toHaveBeenCalledTimes(1);
+
+    // 4. Navigating to a second lesson AFTER preloadedInteractiveLessonView is populated renders synchronously in 1 commit (0 Suspense RouteFallback delay — W5-B3 FIX-P1-52 preserved)
+    act(() => {
+      window.history.pushState({}, '', '/?view=lesson&lessonId=lesson_eng_router_second');
+      window.dispatchEvent(new PopStateEvent('popstate'));
+    });
+    expect(clearSessionSpy).toHaveBeenCalledTimes(1);
+    expect(loadLessonSpy).toHaveBeenCalledTimes(2);
+    expect(loadLessonSpy).toHaveBeenLastCalledWith('lesson_eng_router_second');
+
+    startTrackerSpy.mockRestore();
+    stopTrackerSpy.mockRestore();
+    setLessonTrackerSpy.mockRestore();
+  });
+
+  it('ADV-R2-MIN-03: authoritative streakDays and lastActiveDate sync immediately on dropped-response first-of-day already_processed retry while omitted replay fields never double-increment', async () => {
+    const yesterday = learningDate(1);
+    const today = learningDate(0);
+    mockBackend.from.mockImplementation((table: string) =>
+      buildPostgrestTableMock(table, { lastActivityDate: yesterday, streakDays: 5 }),
+    );
+
+    const repo = new SupabaseLearnerRepository();
+    const baseProfile = await repo.getProfile();
+    expect(baseProfile.streakDays).toBe(5);
+    expect(baseProfile.lastActiveDate).toBe(yesterday);
+
+    // 1. Dropped-response retry: server already committed streak=6 & today, returns already_processed: true with authoritative streak_days & last_activity_date
+    mockBackend.rpc.mockImplementationOnce(async () => ({
+      data: {
+        is_correct: true,
+        new_skill_score: 68,
+        xp_awarded: 0,
+        total_xp: 122,
+        effective_attempt_count: 3,
+        streak_days: 6,
+        last_activity_date: today,
+        explanation: 'Already recorded',
+        already_processed: true,
+      },
+      error: null,
+    }));
+
+    await repo.submitAnswerAttempt({
+      courseId: 'course_eng_01',
+      skillId: 'skill_eng_vocab',
+      lessonId: 'lesson_eng_w5b4',
+      questionId: 'q_eng_1',
+      selectedIndex: 1,
+      selectedAnswer: 'Hello',
+      idempotencyKey: 'idem-first-of-day-retry',
+    });
+
+    expect(repo.getCachedProfile()?.xp).toBe(122);
+    expect(repo.getCachedProfile()?.streakDays).toBe(6);
+    expect(repo.getCachedProfile()?.lastActiveDate).toBe(today);
+
+    // 2. SubmitReinforcementUseCase wrong-attempt retry when getCachedProfile is unavailable also honors authoritative streakDays/lastActiveDate on already_processed: true
+    const statelessLearnerRepo = {
+      supportsServerReinforcementPersistence: true,
+      getProfile: vi.fn(async () => baseProfile),
+      submitAnswerAttempt: vi.fn(async () => ({
+        isCorrect: false,
+        newSkillScore: 38,
+        xpAwarded: 0,
+        totalXp: 120,
+        effectiveAttemptCount: 3,
+        streakDays: 6,
+        lastActiveDate: today,
+        alreadyProcessed: true,
+        explanation: 'Retry explanation',
+      })),
+    } as unknown as SupabaseLearnerRepository;
+    const mockLessonRepo = {
+      getBaseRoadmapNodes: vi.fn(async () => []),
+    } as unknown as ILessonRepository;
+    const reinfUseCase = new SubmitReinforcementUseCase(statelessLearnerRepo, mockLessonRepo);
+    const reinfRes = await reinfUseCase.execute(
+      'course_eng_01',
+      'skill_eng_vocab',
+      'reinf_node_1',
+      {
+        id: 'q_reinf_retry',
+        courseId: 'course_eng_01',
+        skillId: 'skill_eng_vocab',
+        text: 'Choose greeting',
+        options: ['Wrong', 'Hello'],
+        difficulty: 'easy',
+      },
+      0,
+    );
+    expect(reinfRes.updatedProfile?.streakDays).toBe(6);
+    expect(reinfRes.updatedProfile?.lastActiveDate).toBe(today);
   });
 });
