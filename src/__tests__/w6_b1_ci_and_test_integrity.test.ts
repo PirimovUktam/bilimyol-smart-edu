@@ -4,6 +4,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { resolveViteEnvDefine } from '../../vite.config';
+import { resolveWebDemoModeAllowed } from '@/core/runtime/demoRuntime';
 
 const repoRoot = path.resolve(import.meta.dirname, '../..');
 
@@ -242,6 +243,9 @@ describe('W6-B1 FIX-P1-43: Test & CI blind-spot elimination', () => {
     expect(supabaseE2e).toContain('retryTutorResponse.status()');
     expect(supabaseE2e).toContain("name: 'Darslar', exact: true, pressed: true");
     expect(supabaseE2e).toContain("name: 'Test Savollari', exact: true, pressed: true");
+    expect(supabaseE2e).toContain('/rest/v1/admin_lessons');
+    expect(supabaseE2e).toContain('/rest/v1/admin_questions');
+    expect(supabaseE2e).toContain('/rest/v1/skills');
     expect(supabaseE2e).toContain('div[aria-busy="false"]');
     expect(supabaseE2e).toContain('#<redacted>');
     expect(supabaseE2e).toContain('$1<redacted>@');
@@ -351,6 +355,8 @@ describe('W6-B1 FIX-P2-21: scripts/check-lcov-floor.mjs fails closed on invalid 
     expect(runFloor('SF:a.dart\nDA:1,1\nDA:1,1\nLF:1\nLH:1\nend_of_record\n', '100').status).toBe(0);
     expect(runFloor(makeRecord('lib/.hidden.dart', 2, 2), '100').status).toBe(0);
     expect(runFloor(makeRecord('lib/a..dart', 2, 2), '100').status).toBe(0);
+    expect(runFloor(makeRecord('C:\\src\\a.dart', 2, 2), '100').status).toBe(0);
+    expect(runFloor(makeRecord('/abs/src/a.dart', 2, 2), '100').status).toBe(0);
   });
 
   it('rejects bad argv arity, non-decimal floor args, and missing/unreadable files cleanly without stack traces', () => {
@@ -452,10 +458,23 @@ describe('W6-B1 FIX-P2-21: scripts/check-lcov-floor.mjs fails closed on invalid 
       ['SF path normalizing to ../', 'SF:lib/../../secret.dart\nDA:1,1\nLF:1\nLH:1\nend_of_record\n'],
       ['SF path root /..', 'SF:/..\nDA:1,1\nLF:1\nLH:1\nend_of_record\n'],
       ['SF path root /.', 'SF:/.\nDA:1,1\nLF:1\nLH:1\nend_of_record\n'],
+      ['SF path POSIX root escape /../secret.dart', 'SF:/../secret.dart\nDA:1,1\nLF:1\nLH:1\nend_of_record\n'],
+      ['SF path POSIX nested root escape /a/../../secret.dart', 'SF:/a/../../secret.dart\nDA:1,1\nLF:1\nLH:1\nend_of_record\n'],
+      ['SF path bare Windows drive C:', 'SF:C:\nDA:1,1\nLF:1\nLH:1\nend_of_record\n'],
+      ['SF path Windows drive-relative C:.', 'SF:C:.\nDA:1,1\nLF:1\nLH:1\nend_of_record\n'],
+      ['SF path Windows drive-relative C:..', 'SF:C:..\nDA:1,1\nLF:1\nLH:1\nend_of_record\n'],
+      ['SF path Windows drive-relative escape C:../secret.dart', 'SF:C:../secret.dart\nDA:1,1\nLF:1\nLH:1\nend_of_record\n'],
+      ['SF path Windows drive escape C:/../secret.dart', 'SF:C:/../secret.dart\nDA:1,1\nLF:1\nLH:1\nend_of_record\n'],
+      ['SF path Windows backslash drive escape C:\\..\\secret.dart', 'SF:C:\\..\\secret.dart\nDA:1,1\nLF:1\nLH:1\nend_of_record\n'],
+      ['SF path Windows nested drive escape C:/a/../../secret.dart', 'SF:C:/a/../../secret.dart\nDA:1,1\nLF:1\nLH:1\nend_of_record\n'],
+      ['duplicate SF Windows drive letter case', makeRecord('C:\\src\\a.dart', 1, 1) + makeRecord('c:/src/a.dart', 1, 1)],
     ];
     for (const [label, content] of cases) {
       expect(runFloor(content, '87').status, `expected exit 1 for ${label}`).toBe(1);
     }
+    const trailingTabResult = runFloor('SF:lib/a.dart\t\nDA:1,1\nLF:1\nLH:1\nend_of_record\n', '87');
+    expect(trailingTabResult.status).toBe(1);
+    expect(trailingTabResult.stderr).toContain('\\t');
   });
 });
 
@@ -527,6 +546,9 @@ describe('W6-B1 vite.config.ts build-time env precedence & fail-closed defines',
       ['variable expansion', 'TARGET=production\nVERCEL_ENV=$TARGET\n'],
       ['multiline quoted', 'VERCEL_ENV="\nproduction\n"\n'],
       ['export statement', 'export VERCEL_ENV=prod\n'],
+      ['tab-padded value', 'VERCEL_ENV=\tproduction\t\n'],
+      ['tab around equals', 'VERCEL_ENV\t=\tproduction\n'],
+      ['quoted tab inline comment', 'VERCEL_ENV="production"\t# c\n'],
     ];
 
     for (const [label, body] of syntaxes) {
@@ -567,5 +589,64 @@ describe('W6-B1 vite.config.ts build-time env precedence & fail-closed defines',
       expect(def.__BILIMYOL_VERCEL_ENV__).toBe('"preview"');
       expect(def.__BILIMYOL_APP_ENV__).toBe('"preview"');
     });
+  });
+
+  it('seals shadowed .env* VITE_VERCEL_ENV/VITE_APP_ENV prod flags and fails closed on buildAppEnv=production', () => {
+    for (const viteKey of ['VITE_VERCEL_ENV', 'VITE_APP_ENV'] as const) {
+      withEnvAndDotenv(
+        { VITEST: 'false', [viteKey]: 'preview' },
+        { '.env': `${viteKey}=production\n` },
+        (dir) => {
+          const def = resolveViteEnvDefine('production', dir);
+          expect(def.__BILIMYOL_LOOPBACK_BUILD_ALLOWED__).toBe('false');
+          expect(def[`import.meta.env.${viteKey}`]).toBe('"production"');
+        },
+      );
+
+      withEnvAndDotenv(
+        { VITEST: 'false', [viteKey]: '' },
+        { '.env': `${viteKey}=preview\n` },
+        (dir) => {
+          const def = resolveViteEnvDefine('production', dir);
+          expect(def[`import.meta.env.${viteKey}`]).toBeUndefined();
+        },
+      );
+    }
+
+    expect(
+      resolveWebDemoModeAllowed({
+        prod: true,
+        dev: false,
+        mode: 'production',
+        buildVercelEnv: 'preview',
+        buildAppEnv: 'production',
+      }),
+    ).toBe(false);
+    expect(
+      resolveWebDemoModeAllowed({
+        prod: true,
+        dev: false,
+        mode: 'production',
+        vercelEnv: 'preview',
+        buildAppEnv: 'prod',
+      }),
+    ).toBe(false);
+    // Non-production unprefixed buildAppEnv must never enable Web Demo mode on its own.
+    expect(
+      resolveWebDemoModeAllowed({
+        prod: true,
+        dev: false,
+        mode: 'production',
+        buildAppEnv: 'development',
+      }),
+    ).toBe(false);
+    expect(
+      resolveWebDemoModeAllowed({
+        prod: true,
+        dev: false,
+        mode: 'production',
+        buildAppEnv: 'preview',
+      }),
+    ).toBe(false);
   });
 });

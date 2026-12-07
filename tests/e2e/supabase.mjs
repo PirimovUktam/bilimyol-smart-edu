@@ -504,7 +504,22 @@ try {
     assert.deepEqual(course.data, { subject: 'logic', is_active: false });
     const invisible = await outsider.from('courses').select('id').eq('title', title);
     assert.deepEqual(invisible.data, []);
-    await click('Darslar', main);
+    const isBackendGet = (suffix) => (response) => {
+      const url = new URL(response.url());
+      return (
+        url.origin === backend &&
+        url.pathname.endsWith(suffix) &&
+        response.request().method() === 'GET'
+      );
+    };
+    const [lessonsResponse] = await Promise.all([
+      page.waitForResponse(isBackendGet('/rest/v1/admin_lessons')),
+      click('Darslar', main),
+    ]);
+    assert(
+      lessonsResponse.status() < 400,
+      `Admin CMS Darslar request failed with HTTP ${lessonsResponse.status()}.`,
+    );
     await waitFor(main.getByRole('button', { name: 'Darslar', exact: true, pressed: true }));
     await waitFor(main.getByRole('button', { name: 'Yangi Dars Qo‘shish', exact: true }));
     await main.locator('div[aria-busy="false"]').waitFor({ state: 'attached', timeout: 15000 });
@@ -513,7 +528,19 @@ try {
       await main.getByText('Kontentni yuklab bo‘lmadi. Qayta urinib ko‘ring.', { exact: true }).count(),
       0,
     );
-    await click('Test Savollari', main);
+    const [questionsResponse, skillOptionsResponse] = await Promise.all([
+      page.waitForResponse(isBackendGet('/rest/v1/admin_questions')),
+      page.waitForResponse(isBackendGet('/rest/v1/skills')),
+      click('Test Savollari', main),
+    ]);
+    assert(
+      questionsResponse.status() < 400,
+      `Admin CMS Test Savollari request failed with HTTP ${questionsResponse.status()}.`,
+    );
+    assert(
+      skillOptionsResponse.status() < 400,
+      `Admin CMS skill options request failed with HTTP ${skillOptionsResponse.status()}.`,
+    );
     await waitFor(main.getByRole('button', { name: 'Test Savollari', exact: true, pressed: true }));
     await waitFor(main.getByRole('button', { name: 'Yangi Savol Qo‘shish', exact: true }));
     await main.locator('div[aria-busy="false"]').waitFor({ state: 'attached', timeout: 15000 });

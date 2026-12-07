@@ -53,6 +53,7 @@ export interface ExecuteLessonSubmissionParams {
   allowImmediateCompletion: boolean;
   requestSession: object;
   isCurrent: () => boolean;
+  isSameSession?: () => boolean;
   getState: () => LessonSubmissionStoreSnapshot;
   setState: (patch: LessonSubmissionPatch) => void;
   persistCompletion: (lesson: Lesson, session: object) => Promise<void>;
@@ -100,6 +101,7 @@ export async function executeLessonSubmission(
     allowImmediateCompletion,
     requestSession,
     isCurrent,
+    isSameSession,
     getState,
     setState,
     persistCompletion,
@@ -253,16 +255,42 @@ export async function executeLessonSubmission(
     });
     const language = usePreferences.getState().language;
     let result: LessonAnswerResult;
+    const validQuestionIds = collectLessonQuestionIds(currentLesson);
+    const mergeAnsweredQuestionIds = (extraIds: readonly string[]): string[] => {
+      const persistedAnswered = readPersistedAnsweredQuestionIds(
+        accountScope,
+        currentLesson.courseId,
+        currentLesson.id,
+        validQuestionIds,
+      );
+      return [...new Set([...getState().answeredQuestionIds, ...persistedAnswered, ...extraIds])];
+    };
+    const mergeAttemptedQuestionIds = (extraIds: readonly string[]): string[] => {
+      const persistedAttempted = readPersistedAttemptedQuestionIds(
+        accountScope,
+        currentLesson.courseId,
+        currentLesson.id,
+        validQuestionIds,
+      );
+      return [...new Set([...getState().attemptedQuestionIds, ...persistedAttempted, ...extraIds])];
+    };
+
     if (pending.status === 'graded' && pending.cachedLessonResult) {
       result = pending.cachedLessonResult;
     } else {
       result = await evaluate({ useCase, isFormative, pending, language });
       if (!isCurrent()) {
         if (resolveRecoveryAccountScope(useLearnerStore.getState().profile?.id) === accountScope) {
+          const canSyncSameSession = Boolean(isSameSession?.()) && !getState().isCompleted;
           if (result.isCorrect) {
             const persistedAnswered = [
               ...new Set([
-                ...readPersistedAnsweredQuestionIds(accountScope, currentLesson.courseId, currentLesson.id),
+                ...readPersistedAnsweredQuestionIds(
+                  accountScope,
+                  currentLesson.courseId,
+                  currentLesson.id,
+                  validQuestionIds,
+                ),
                 question.id,
               ]),
             ];
@@ -272,6 +300,15 @@ export async function executeLessonSubmission(
               currentLesson.id,
               persistedAnswered,
             );
+            if (canSyncSameSession) {
+              const syncedAnswered = mergeAnsweredQuestionIds(persistedAnswered);
+              const syncedAttempted = mergeAttemptedQuestionIds(syncedAnswered);
+              setState({
+                answeredQuestionIds: syncedAnswered,
+                attemptedQuestionIds: syncedAttempted,
+                correctAnswerCount: syncedAnswered.length,
+              });
+            }
             if (
               allowImmediateCompletion &&
               shouldCompleteLesson(currentStepIndex, currentLesson.steps.length) &&
@@ -283,7 +320,12 @@ export async function executeLessonSubmission(
           } else {
             const persistedAttempted = [
               ...new Set([
-                ...readPersistedAttemptedQuestionIds(accountScope, currentLesson.courseId, currentLesson.id),
+                ...readPersistedAttemptedQuestionIds(
+                  accountScope,
+                  currentLesson.courseId,
+                  currentLesson.id,
+                  validQuestionIds,
+                ),
                 question.id,
               ]),
             ];
@@ -293,6 +335,11 @@ export async function executeLessonSubmission(
               currentLesson.id,
               persistedAttempted,
             );
+            if (canSyncSameSession) {
+              setState({
+                attemptedQuestionIds: mergeAttemptedQuestionIds(persistedAttempted),
+              });
+            }
           }
           clearPendingAttempt(accountScope, currentLesson.courseId, currentLesson.id, question.id);
         }
@@ -301,32 +348,18 @@ export async function executeLessonSubmission(
       markPendingAttemptGraded(pending, { lessonResult: result });
     }
 
-    const validQuestionIds = collectLessonQuestionIds(currentLesson);
-    const mergeAttemptedQuestionIds = (extraIds: readonly string[]): string[] => {
-      const persistedAttempted = readPersistedAttemptedQuestionIds(
-        accountScope,
-        currentLesson.courseId,
-        currentLesson.id,
-        validQuestionIds,
-      );
-      return [...new Set([...getState().attemptedQuestionIds, ...persistedAttempted, ...extraIds])];
-    };
-
     if (result.isCorrect) {
-      const existingIds = getState().answeredQuestionIds;
-      const answeredQuestionIds = existingIds.includes(question.id)
-        ? existingIds
-        : [...existingIds, question.id];
+      const nextAnsweredQuestionIds = mergeAnsweredQuestionIds([question.id]);
       writePersistedAnsweredQuestionIds(
         accountScope,
         currentLesson.courseId,
         currentLesson.id,
-        answeredQuestionIds,
+        nextAnsweredQuestionIds,
       );
       const completed =
         allowImmediateCompletion &&
         shouldCompleteLesson(currentStepIndex, currentLesson.steps.length) &&
-        hasPassedRequiredQuestions(currentLesson, answeredQuestionIds);
+        hasPassedRequiredQuestions(currentLesson, nextAnsweredQuestionIds);
       if (completed && !getState().isCompleted && !isFormative) {
         if (!isCurrent()) return null;
         await persistCompletion(currentLesson, requestSession);
@@ -336,6 +369,7 @@ export async function executeLessonSubmission(
         await refreshProfile(!isFormative && completed);
       }
       if (!isCurrent()) return null;
+      const answeredQuestionIds = mergeAnsweredQuestionIds(nextAnsweredQuestionIds);
       const attemptedQuestionIds = mergeAttemptedQuestionIds(answeredQuestionIds);
       clearPendingAttempt(accountScope, currentLesson.courseId, currentLesson.id, question.id);
       if (completed) {

@@ -105,19 +105,26 @@ for (let i = 0; i < lines.length; i += 1) {
         break;
       }
     }
-    if (hasControlChar || /(?:^|\/)\.\.?$/.test(posixRawPath)) {
-      fail(`Invalid SF: path at line ${lineNumber} in ${lcovPath}: ${JSON.stringify(sfPath)}`);
+    const driveMatch = /^[A-Za-z]:/.exec(posixRawPath);
+    const drivePrefix = driveMatch ? driveMatch[0].toUpperCase() : '';
+    const pathBody = driveMatch ? posixRawPath.slice(2) : posixRawPath;
+    if (hasControlChar || pathBody === '' || /(?:^|\/)\.\.?$/.test(pathBody)) {
+      fail(
+        `Invalid SF: path at line ${lineNumber} in ${lcovPath}: ${JSON.stringify(hasControlChar ? rawSfPath : sfPath)}`,
+      );
     }
-    const normalizedPath = path.posix.normalize(posixRawPath);
+    const isRooted = pathBody.startsWith('/');
+    const normalizedBody = path.posix.normalize(isRooted ? pathBody.replace(/^\/+/, '') : pathBody);
     if (
-      normalizedPath === '' ||
-      normalizedPath === '.' ||
-      normalizedPath === '..' ||
-      normalizedPath.startsWith('../') ||
-      normalizedPath.endsWith('/')
+      normalizedBody === '' ||
+      normalizedBody === '.' ||
+      normalizedBody === '..' ||
+      normalizedBody.startsWith('../') ||
+      normalizedBody.endsWith('/')
     ) {
       fail(`Invalid SF: path at line ${lineNumber} in ${lcovPath}: ${JSON.stringify(sfPath)}`);
     }
+    const normalizedPath = `${drivePrefix}${isRooted ? '/' : ''}${normalizedBody}`;
     if (seenFiles.has(normalizedPath)) {
       fail(`Duplicate SF: record for ${sfPath} at line ${lineNumber} in ${lcovPath}.`);
     }

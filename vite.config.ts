@@ -173,6 +173,20 @@ export function resolveViteEnvDefine(mode: string, rootDir = ROOT_DIR): Record<s
   const allowLoopbackBuild =
     isVitest || (!explicitProdEnv && (mode === 'development' || mode === 'e2e-supabase'));
 
+  const shadowedViteProdDefines: Record<string, string> = {};
+  if (!isVitest) {
+    for (const viteKey of ['VITE_VERCEL_ENV', 'VITE_APP_ENV'] as const) {
+      const prodVal = isProductionEnvToken(dotenvEnv[viteKey])
+        ? dotenvEnv[viteKey]!.trim()
+        : isProductionEnvToken(fileEnv[viteKey])
+          ? fileEnv[viteKey]!.trim()
+          : '';
+      if (prodVal && !isProductionEnvToken(process.env[viteKey])) {
+        shadowedViteProdDefines[`import.meta.env.${viteKey}`] = JSON.stringify(prodVal);
+      }
+    }
+  }
+
   return {
     __BILIMYOL_LOOPBACK_BUILD_ALLOWED__: JSON.stringify(allowLoopbackBuild),
     ...(isVitest
@@ -184,6 +198,7 @@ export function resolveViteEnvDefine(mode: string, rootDir = ROOT_DIR): Record<s
           __BILIMYOL_APP_ENV__: JSON.stringify(
             resolveEnvWithProdPrecedence('APP_ENV', dotenvEnv, fileEnv, process.env),
           ),
+          ...shadowedViteProdDefines,
         }),
   };
 }

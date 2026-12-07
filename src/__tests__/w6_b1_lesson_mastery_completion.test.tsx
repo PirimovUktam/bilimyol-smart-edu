@@ -32,7 +32,9 @@ import { AuthProvider } from '@/core/context/AuthContext';
 import { AuthContext, type AuthContextType } from '@/core/context/authContextValue';
 import { setDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import {
+  readPersistedAnsweredQuestionIds,
   readPersistedAttemptedQuestionIds,
+  writePersistedAnsweredQuestionIds,
   writePersistedAttemptedQuestionIds,
 } from '@/features/lesson/lessonRecoveryStorage';
 import { usePreferences } from '@/core/preferences/preferences';
@@ -776,5 +778,118 @@ describe('W6-B1 CRITICAL-3: Math Mastery 80% completion vs unattempted & non-mas
     expect(
       readPersistedAttemptedQuestionIds('learner_w6_mastery', 'course_math_01', lesson.id),
     ).toEqual(expect.arrayContaining(['q_mastery_1', 'q_mastery_2', 'q_mastery_3']));
+  });
+
+  it('merges disjoint answeredQuestionIds writes and preserves out-of-band !isCurrent() correct and trailing wrong completions', async () => {
+    writePersistedAnsweredQuestionIds('learner_w6_mastery', 'course_math_01', 'lesson_ans_merge', ['q_mastery_1']);
+    writePersistedAnsweredQuestionIds('learner_w6_mastery', 'course_math_01', 'lesson_ans_merge', ['q_mastery_2']);
+    expect(
+      readPersistedAnsweredQuestionIds('learner_w6_mastery', 'course_math_01', 'lesson_ans_merge'),
+    ).toEqual(['q_mastery_1', 'q_mastery_2']);
+
+    const lesson = makeMasteryLesson('lesson_math_trailing_oob');
+    backend.loadLesson.mockResolvedValue(lesson);
+
+    let resolveQ1Wrong!: (val: {
+      isCorrect: boolean;
+      explanation: string;
+      newSkillScore: number;
+      overallScore: number;
+      xpAwarded: number;
+    }) => void;
+    let resolveQ2Right!: (val: {
+      isCorrect: boolean;
+      explanation: string;
+      newSkillScore: number;
+      overallScore: number;
+      xpAwarded: number;
+    }) => void;
+    const q1Promise = new Promise<{
+      isCorrect: boolean;
+      explanation: string;
+      newSkillScore: number;
+      overallScore: number;
+      xpAwarded: number;
+    }>((resolve) => {
+      resolveQ1Wrong = resolve;
+    });
+    const q2Promise = new Promise<{
+      isCorrect: boolean;
+      explanation: string;
+      newSkillScore: number;
+      overallScore: number;
+      xpAwarded: number;
+    }>((resolve) => {
+      resolveQ2Right = resolve;
+    });
+
+    backend.submitAnswerAttempt.mockImplementation(({ questionId }: { questionId: string }) => {
+      if (questionId === 'q_mastery_1') return q1Promise;
+      if (questionId === 'q_mastery_2') return q2Promise;
+      return Promise.resolve({
+        isCorrect: true,
+        explanation: 'To‘g‘ri.',
+        newSkillScore: 80,
+        overallScore: 80,
+        xpAwarded: 2,
+      });
+    });
+
+    await useLessonStore.getState().loadLesson(lesson.id);
+    // Start Q1 (slow wrong) and Q2 (slow right), then navigate ahead to Q3..Q5.
+    useLessonStore.getState().goToStep(1);
+    const pendingQ1 = useLessonStore.getState().submitAnswer(1);
+    await waitFor(() => expect(backend.submitAnswerAttempt).toHaveBeenCalledTimes(1));
+
+    useLessonStore.getState().goToStep(2);
+    const pendingQ2 = useLessonStore.getState().submitAnswer(0);
+    await waitFor(() => expect(backend.submitAnswerAttempt).toHaveBeenCalledTimes(2));
+
+    // Resolve Q2 right out-of-band before submitting Q3 right in-session: Q2 must stay in answeredQuestionIds.
+    useLessonStore.getState().goToStep(3);
+    resolveQ2Right({
+      isCorrect: true,
+      explanation: 'To‘g‘ri.',
+      newSkillScore: 60,
+      overallScore: 60,
+      xpAwarded: 2,
+    });
+    expect(await pendingQ2).toBeNull();
+    // Simulate a cross-tab persisted attempted ID written after loadLesson (not yet in memory).
+    writePersistedAttemptedQuestionIds('learner_w6_mastery', 'course_math_01', lesson.id, ['q_mastery_4']);
+    expect((await useLessonStore.getState().submitAnswer(0))?.isCorrect).toBe(true);
+    expect(useLessonStore.getState().answeredQuestionIds).toEqual(
+      expect.arrayContaining(['q_mastery_2', 'q_mastery_3']),
+    );
+    expect(useLessonStore.getState().attemptedQuestionIds).toEqual(
+      expect.arrayContaining(['q_mastery_2', 'q_mastery_3', 'q_mastery_4']),
+    );
+    expect(
+      readPersistedAnsweredQuestionIds('learner_w6_mastery', 'course_math_01', lesson.id),
+    ).toEqual(expect.arrayContaining(['q_mastery_2', 'q_mastery_3']));
+
+    // Finish Q4 and Q5 right, move to trailing summary step (index 6) BEFORE Q1 wrong resolves.
+    useLessonStore.getState().goToStep(4);
+    expect((await useLessonStore.getState().submitAnswer(0))?.isCorrect).toBe(true);
+    useLessonStore.getState().goToStep(5);
+    expect((await useLessonStore.getState().submitAnswer(0))?.isCorrect).toBe(true);
+    useLessonStore.getState().goToStep(6);
+
+    // Resolve Q1 wrong LAST with NO subsequent submission; same-session state must unlock nextStep().
+    resolveQ1Wrong({
+      isCorrect: false,
+      explanation: 'Xato.',
+      newSkillScore: 80,
+      overallScore: 80,
+      xpAwarded: 0,
+    });
+    expect(await pendingQ1).toBeNull();
+    expect(useLessonStore.getState().attemptedQuestionIds).toEqual(
+      expect.arrayContaining(['q_mastery_1', 'q_mastery_2', 'q_mastery_3', 'q_mastery_4', 'q_mastery_5']),
+    );
+
+    await useLessonStore.getState().nextStep();
+    expect(backend.markLessonCompleted).toHaveBeenCalledWith(lesson.id, 'course_math_01');
+    expect(useLessonStore.getState().isCompleted).toBe(true);
   });
 });

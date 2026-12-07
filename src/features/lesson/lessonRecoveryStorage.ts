@@ -268,8 +268,11 @@ export function writePersistedAnsweredQuestionIds(
   lessonId: string,
   answeredQuestionIds: readonly string[],
 ): void {
-  const uniqueAnswered = sanitizeIdList(answeredQuestionIds);
   const existing = readStoredLessonProgress(accountId, courseId, lessonId);
+  const uniqueAnswered = sanitizeIdList([
+    ...sanitizeIdList(existing?.answeredQuestionIds),
+    ...answeredQuestionIds,
+  ]);
   const uniqueAttempted = sanitizeIdList([
     ...sanitizeIdList(existing?.attemptedQuestionIds),
     ...uniqueAnswered,
