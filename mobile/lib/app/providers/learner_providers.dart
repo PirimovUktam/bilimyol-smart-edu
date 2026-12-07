@@ -41,10 +41,20 @@ class LearnerStateNotifier extends StateNotifier<AsyncValue<LearnerProfile>> {
     }
   }
 
+  bool _matchesSessionProfileId(String profileId) {
+    final current = state.valueOrNull;
+    if (current != null && current.id != profileId) return false;
+    if (sessionScope != null &&
+        sessionScope != 'demo' &&
+        sessionScope != profileId) {
+      return false;
+    }
+    return true;
+  }
+
   void syncProfileSnapshot(LearnerProfile nextProfile) {
     if (_isLoggedOutRemote || !mounted) return;
-    final current = state.valueOrNull;
-    if (current != null && current.id != nextProfile.id) return;
+    if (!_matchesSessionProfileId(nextProfile.id)) return;
     _loadGeneration++;
     state = AsyncValue.data(nextProfile);
     _syncHasStartedCourse(nextProfile);
@@ -81,7 +91,7 @@ class LearnerStateNotifier extends StateNotifier<AsyncValue<LearnerProfile>> {
           )
         : null;
     final current = state.valueOrNull;
-    if (repoPatched != null && (current == null || current.id == repoPatched.id)) {
+    if (repoPatched != null && _matchesSessionProfileId(repoPatched.id)) {
       _loadGeneration++;
       state = AsyncValue.data(repoPatched);
       _syncHasStartedCourse(repoPatched);
@@ -380,25 +390,18 @@ class LearnerStateNotifier extends StateNotifier<AsyncValue<LearnerProfile>> {
       remembered: remembered,
     );
     if (!mounted || _isLoggedOutRemote) return;
+    if (!_matchesSessionProfileId(updated.id)) return;
     final current = state.valueOrNull;
-    if (current != null && current.id != updated.id) return;
-    if (sessionScope != null && sessionScope != updated.id) return;
     _loadGeneration++;
     if (current == null) {
       state = AsyncValue.data(updated);
       _syncHasStartedCourse(updated);
       return;
     }
-    final mergedSrsByCourse = <String, Map<String, FlashcardSrsRecord>>{
-      for (final entry in current.flashcardSrsByCourse.entries)
-        entry.key: Map<String, FlashcardSrsRecord>.from(entry.value),
-    };
-    for (final entry in updated.flashcardSrsByCourse.entries) {
-      mergedSrsByCourse[entry.key] = <String, FlashcardSrsRecord>{
-        ...(current.flashcardSrsByCourse[entry.key] ?? const {}),
-        ...entry.value,
-      };
-    }
+    final mergedSrsByCourse = FlashcardSrsEngine.mergeByCourse(
+      updated.flashcardSrsByCourse,
+      current.flashcardSrsByCourse,
+    );
     state = AsyncValue.data(
       current.copyWith(flashcardSrsByCourse: mergedSrsByCourse),
     );

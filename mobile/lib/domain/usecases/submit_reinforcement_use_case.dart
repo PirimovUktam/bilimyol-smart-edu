@@ -150,24 +150,119 @@ class SubmitReinforcementUseCase {
     final isCorrect = answerAttempt.isCorrect;
 
     if (!isCorrect) {
-      final currentProfile =
-          (learnerRepository.supportsServerReinforcementPersistence &&
-              answerAttempt.newSkillScore != null)
-          ? (cacheCapable?.applyAnswerAttemptDelta(
-                  courseId: courseId,
-                  skillId: skillId,
-                  newSkillScore: answerAttempt.newSkillScore,
-                  xpAwarded: answerAttempt.xpAwarded,
-                  totalXp: answerAttempt.totalXp,
-                  totalAttempts: answerAttempt.totalAttempts,
-                  effectiveAttemptCount: answerAttempt.effectiveAttemptCount,
-                  streakDays: answerAttempt.streakDays,
-                  lastActiveDate: answerAttempt.lastActiveDate,
-                  alreadyProcessed: answerAttempt.alreadyProcessed,
-                  idempotencyKey: answerAttempt.idempotencyKey ?? resolvedKey,
-                ) ??
-                profile)
-          : await learnerRepository.getProfile();
+      final LearnerProfile currentProfile;
+      if (learnerRepository.supportsServerReinforcementPersistence &&
+          answerAttempt.newSkillScore != null) {
+        final repoPatched = cacheCapable?.applyAnswerAttemptDelta(
+          courseId: courseId,
+          skillId: skillId,
+          newSkillScore: answerAttempt.newSkillScore,
+          xpAwarded: answerAttempt.xpAwarded,
+          totalXp: answerAttempt.totalXp,
+          totalAttempts: answerAttempt.totalAttempts,
+          effectiveAttemptCount: answerAttempt.effectiveAttemptCount,
+          streakDays: answerAttempt.streakDays,
+          lastActiveDate: answerAttempt.lastActiveDate,
+          alreadyProcessed: answerAttempt.alreadyProcessed,
+          idempotencyKey: answerAttempt.idempotencyKey ?? resolvedKey,
+        );
+        if (repoPatched != null && repoPatched.id == profile.id) {
+          currentProfile = repoPatched;
+        } else {
+          final clamped = answerAttempt.newSkillScore!.clamp(0, 100);
+          final prevCourseScores = Map<String, SkillScore>.from(
+            profile.scoresByCourse[courseId] ?? const {},
+          );
+          final prevSkill = prevCourseScores[skillId];
+          final prevAttempts = prevSkill?.attemptCount ?? 0;
+          final isReplay = answerAttempt.alreadyProcessed;
+          final nextAttempts = (answerAttempt.effectiveAttemptCount != null &&
+                  answerAttempt.effectiveAttemptCount! > 0)
+              ? answerAttempt.effectiveAttemptCount!
+              : (answerAttempt.totalAttempts != null &&
+                      answerAttempt.totalAttempts! > 0)
+                  ? (answerAttempt.totalAttempts! > prevAttempts
+                      ? answerAttempt.totalAttempts!
+                      : prevAttempts)
+                  : isReplay
+                      ? (prevAttempts < 1 ? 1 : prevAttempts)
+                      : prevAttempts + 1;
+          prevCourseScores[skillId] = SkillScore(
+            skillId: skillId,
+            courseId: courseId,
+            score: clamped,
+            lastUpdated: DateTime.now().millisecondsSinceEpoch,
+            masteryLevel: SkillScoringEngine.getMasteryLevel(
+              clamped,
+              attemptCount: nextAttempts,
+            ),
+            isWeakestFocus: false,
+            attemptCount: nextAttempts,
+            confidence: SkillScoringEngine.computeConfidence(nextAttempts),
+          );
+          final sortedSkillIds = prevCourseScores.keys.toList()..sort();
+          var minScore = 101;
+          String? weakestId;
+          for (final sid in sortedSkillIds) {
+            final s = prevCourseScores[sid]!.score;
+            if (s < minScore) {
+              minScore = s;
+              weakestId = sid;
+            }
+          }
+          final recomputedCourseScores = <String, SkillScore>{
+            for (final entry in prevCourseScores.entries)
+              entry.key: SkillScore(
+                skillId: entry.value.skillId,
+                courseId: entry.value.courseId,
+                score: entry.value.score,
+                lastUpdated: entry.value.lastUpdated,
+                masteryLevel: entry.value.masteryLevel,
+                isWeakestFocus: minScore < 80 && entry.key == weakestId,
+                attemptCount: entry.value.attemptCount,
+                confidence: entry.value.confidence,
+              ),
+          };
+          final nowTashkent =
+              DateTime.now().toUtc().add(const Duration(hours: 5));
+          final today = nowTashkent.toIso8601String().split('T').first;
+          final yesterday = nowTashkent
+              .subtract(const Duration(days: 1))
+              .toIso8601String()
+              .split('T')
+              .first;
+          final prevLast = profile.lastActiveDate.trim().split('T').first;
+          final nextStreak =
+              (answerAttempt.streakDays != null && answerAttempt.streakDays! >= 0)
+                  ? answerAttempt.streakDays!
+                  : isReplay
+                      ? profile.streakDays
+                      : prevLast == today
+                          ? (profile.streakDays < 1 ? 1 : profile.streakDays)
+                          : prevLast == yesterday
+                              ? profile.streakDays + 1
+                              : 1;
+          final nextLastDate = (answerAttempt.lastActiveDate != null &&
+                  answerAttempt.lastActiveDate!.trim().isNotEmpty)
+              ? answerAttempt.lastActiveDate!.trim().split('T').first
+              : isReplay
+                  ? profile.lastActiveDate
+                  : today;
+          final nextXp = answerAttempt.totalXp ??
+              (isReplay ? profile.xp : (profile.xp + answerAttempt.xpAwarded));
+          currentProfile = profile.copyWith(
+            xp: nextXp,
+            streakDays: nextStreak,
+            lastActiveDate: nextLastDate,
+            scoresByCourse: {
+              ...profile.scoresByCourse,
+              courseId: recomputedCourseScores,
+            },
+          );
+        }
+      } else {
+        currentProfile = await learnerRepository.getProfile();
+      }
       final currentScores = resolveEffectiveScores(
         currentProfile.placementSkillScoresByCourse,
         currentProfile.scoresByCourse,

@@ -1363,5 +1363,401 @@ describe('W5-B4 FIX-P1-50 & FIX-P2-26 Web Network Waterfall & Contract Regressio
     );
     expect(reinfRes.updatedProfile?.streakDays).toBe(6);
     expect(reinfRes.updatedProfile?.lastActiveDate).toBe(today);
+
+    // 3. SubmitReinforcementUseCase wrong-attempt fallback also syncs authoritative totalXp when it differs from baseProfile.xp
+    const statelessDiffXpRepo = {
+      supportsServerReinforcementPersistence: true,
+      getProfile: vi.fn(async () => baseProfile),
+      submitAnswerAttempt: vi.fn(async () => ({
+        isCorrect: false,
+        newSkillScore: 38,
+        xpAwarded: 0,
+        totalXp: 135,
+        effectiveAttemptCount: 3,
+        streakDays: 6,
+        lastActiveDate: today,
+        alreadyProcessed: true,
+        explanation: 'Retry explanation with updated totalXp',
+      })),
+    } as unknown as SupabaseLearnerRepository;
+    const reinfDiffXpRes = await new SubmitReinforcementUseCase(
+      statelessDiffXpRepo,
+      mockLessonRepo,
+    ).execute(
+      'course_eng_01',
+      'skill_eng_vocab',
+      'reinf_node_1',
+      {
+        id: 'q_reinf_retry',
+        courseId: 'course_eng_01',
+        skillId: 'skill_eng_vocab',
+        text: 'Choose greeting',
+        options: ['Wrong', 'Hello'],
+        difficulty: 'easy',
+      },
+      0,
+    );
+    expect(reinfDiffXpRes.updatedProfile?.xp).toBe(135);
+  });
+
+  it('FIX-P1-50 (Round 3 Hardening): InteractiveLessonView ReinforcementModal never unmounts on syncProfileSnapshot when initially lazy-mounted, StableNavbarSlot stays single-mounted across /profile -> /dashboard -> /lesson -> /roadmap, and useLearnerStore.recordFlashcardSrs preserves newer per-card SRS entries', async () => {
+    // Part A: Production first-open simulation where preloadedReinforcementModal starts null in InteractiveLessonView
+    vi.resetModules();
+    let resolveModalChunk!: (mod: {
+      ReinforcementModal: React.ComponentType<{ isOpen: boolean }>;
+    }) => void;
+    let modalMounts = 0;
+    let modalUnmounts = 0;
+    const TrackedReinforcementModal: React.ComponentType<{ isOpen: boolean }> = () => {
+      const [draftNote] = React.useState('wrong-feedback-preserved');
+      React.useEffect(() => {
+        modalMounts += 1;
+        return () => {
+          modalUnmounts += 1;
+        };
+      }, []);
+      return React.createElement('div', { 'data-testid': 'tracked-reinf-modal' }, draftNote);
+    };
+    vi.doMock('@/features/reinforcement/ReinforcementModal', () => {
+      return new Promise<{ ReinforcementModal: React.ComponentType<{ isOpen: boolean }> }>((r) => {
+        resolveModalChunk = r;
+      });
+    });
+
+    let resolveNavbarChunk!: (mod: { Navbar: React.ComponentType<{ currentView: string }> }) => void;
+    let navbarMounts = 0;
+    let navbarUnmounts = 0;
+    const TrackedNavbar: React.ComponentType<{ currentView: string }> = ({ currentView }) => {
+      React.useEffect(() => {
+        navbarMounts += 1;
+        return () => {
+          navbarUnmounts += 1;
+        };
+      }, []);
+      return React.createElement('nav', { 'data-testid': 'tracked-navbar' }, `nav:${currentView}`);
+    };
+    vi.doMock('@/presentation/components/Navbar', () => {
+      return new Promise<{ Navbar: React.ComponentType<{ currentView: string }> }>((r) => {
+        resolveNavbarChunk = r;
+      });
+    });
+
+    try {
+      const ReactIso = (await import('react')).default;
+      const { InteractiveLessonView: IsolatedLessonView } = await import(
+        '@/features/lesson/InteractiveLessonView'
+      );
+      const { useLearnerStore: isolatedLearnerStore } = await import('@/app/store/useLearnerStore');
+      const { useCourseStore: isolatedCourseStore } = await import('@/app/store/useCourseStore');
+      const { useLessonStore: isolatedLessonStore } = await import('@/app/store/useLessonStore');
+      const { useRoadmapStore: isolatedRoadmapStore } = await import('@/app/store/useRoadmapStore');
+      const AuthCtxIso = await import('@/core/context/AuthContext');
+      const { AppRouter: IsolatedAppRouter } = await import('@/app/router/AppRouter');
+      const {
+        clearWorkspaceBootstrap: isolatedClearBootstrap,
+        getPreloadedNavbar: isolatedGetPreloadedNavbar,
+      } = await import('@/app/router/routePrefetch');
+      const { activeLearningTracker: isolatedTracker } = await import(
+        '@/core/services/ActiveLearningTracker'
+      );
+
+      const startIsoSpy = vi.spyOn(isolatedTracker, 'start').mockImplementation(() => {});
+      const stopIsoSpy = vi.spyOn(isolatedTracker, 'stop').mockImplementation(() => {});
+      const setLessonIsoSpy = vi.spyOn(isolatedTracker, 'setLesson').mockImplementation(() => {});
+
+      const today = learningDate(0);
+      const baseLearner = {
+        id: 'user-w5b4',
+        name: 'Aziza',
+        firstName: 'Aziza',
+        lastName: 'Karimova',
+        email: 'aziza@example.invalid',
+        avatarUrl: '',
+        xp: 120,
+        streakDays: 3,
+        lastActiveDate: today,
+        selectedCourseId: 'course_eng_01',
+        goal: 'general' as const,
+        dailyMinutes: 15 as const,
+        learningReminders: true,
+        completedNodeIds: ['node_eng_1'],
+        completedReinforcementIds: [],
+        completedLessonIds: ['lesson_eng_starter'],
+        courseLevels: { course_eng_01: 'beginner' as const },
+        courseLearningPlans: {
+          course_eng_01: {
+            goal: 'general' as const,
+            dailyMinutes: 15 as const,
+            initialLevel: 'beginner' as const,
+          },
+        },
+        placementScoreByCourse: {},
+        placementCefrByCourse: {},
+        placementSkillScoresByCourse: {},
+        scoresByCourse: {},
+        flashcardSrsByCourse: {},
+      };
+
+      vi.spyOn(AuthCtxIso, 'useAuth').mockReturnValue({
+        user: { id: 'user-w5b4', email: 'aziza@example.invalid' } as never,
+        session: { access_token: 'jwt-w5b4', user: { id: 'user-w5b4' } } as never,
+        profile: {
+          id: 'user-w5b4',
+          firstName: 'Aziza',
+          lastName: 'Karimova',
+          email: 'aziza@example.invalid',
+          role: 'student',
+        },
+        isLoading: false,
+        isDemoMode: false,
+        isPasswordRecovery: false,
+        signIn: vi.fn(),
+        signUp: vi.fn(),
+        signOut: vi.fn(),
+        resetPassword: vi.fn(),
+        resendConfirmation: vi.fn(),
+        updatePassword: vi.fn(),
+        updateProfile: vi.fn(),
+        refreshProfile: vi.fn(),
+        completeAuthCallback: vi.fn(),
+        setDemoUser: vi.fn(),
+      });
+
+      const engCourse = {
+        id: 'course_eng_01',
+        title: 'Ingliz tili',
+        description: 'English',
+        category: 'language' as const,
+        iconName: 'BookOpen',
+        colorTheme: 'indigo' as const,
+        totalLessons: 10,
+        estimatedHours: 5,
+        skills: [],
+        lessons: [],
+      };
+      isolatedCourseStore.setState({
+        courses: [engCourse],
+        activeCourse: engCourse,
+        activeCourseSkills: [],
+        isLoading: false,
+        error: null,
+      });
+      vi.spyOn(isolatedCourseStore.getState(), 'loadCourses').mockResolvedValue(undefined);
+      isolatedLearnerStore.setState({ profile: baseLearner, isLoading: false });
+      vi.spyOn(isolatedLearnerStore.getState(), 'loadProfile').mockImplementation(async () => {
+        isolatedLearnerStore.setState({ profile: baseLearner, isLoading: false });
+      });
+      vi.spyOn(isolatedRoadmapStore.getState(), 'loadRoadmap').mockResolvedValue(undefined);
+
+      const lessonWithReinf: Lesson = {
+        id: 'lesson_reinf_stability',
+        courseId: 'course_eng_01',
+        skillId: 'skill_eng_vocab',
+        title: 'Reinforcement Modal Stability',
+        summary: 'Summary',
+        difficulty: 'easy',
+        estimatedMinutes: 5,
+        steps: [
+          {
+            id: 'step_1',
+            type: 'interactive_question',
+            title: 'Q1',
+            content: '',
+            interactiveQuestion: {
+              id: 'q_step_1',
+              courseId: 'course_eng_01',
+              skillId: 'skill_eng_vocab',
+              text: 'Pick greeting',
+              options: ['Bye', 'Hello'],
+              difficulty: 'easy',
+            },
+          },
+        ],
+        reinforcementExercise: {
+          id: 'q_reinf_1',
+          courseId: 'course_eng_01',
+          skillId: 'skill_eng_vocab',
+          text: 'Reinforce greeting',
+          options: ['Wrong', 'Hello'],
+          difficulty: 'easy',
+        },
+      };
+
+      isolatedLessonStore.setState({
+        currentLesson: lessonWithReinf,
+        currentStepIndex: 0,
+        isLoading: false,
+        isGeneratingAI: false,
+        isCompleted: false,
+        showReinforcementModal: true,
+        error: null,
+        loadLesson: vi.fn(async () => {}),
+        clearSession: vi.fn(),
+      });
+
+      const modalView = render(
+        ReactIso.createElement(IsolatedLessonView, {
+          lessonId: 'lesson_reinf_stability',
+          onFinish: () => {},
+          onBackToRoadmap: () => {},
+        }),
+      );
+
+      // Modal opened while preloadedReinforcementModal was null -> resolve dynamic chunk now
+      await act(async () => {
+        resolveModalChunk({ ReinforcementModal: TrackedReinforcementModal });
+      });
+      await waitFor(() => {
+        expect(modalMounts).toBe(1);
+      });
+      expect(modalUnmounts).toBe(0);
+
+      // Wrong reinforcement attempt calls syncProfileSnapshot -> must NOT unmount/remount open ReinforcementModal!
+      act(() => {
+        isolatedLearnerStore.getState().syncProfileSnapshot({
+          ...baseLearner,
+          xp: baseLearner.xp + 5,
+        });
+      });
+      expect(modalUnmounts).toBe(0);
+      expect(modalMounts).toBe(1);
+      expect(modalView.container.textContent).toContain('wrong-feedback-preserved');
+      modalView.unmount();
+      cleanup();
+
+      // Part B: StableNavbarSlot transitions across /profile (getPreloadedNavbar() === null) -> /?view=dashboard -> /?view=lesson -> /?view=roadmap
+      isolatedClearBootstrap();
+      expect(isolatedGetPreloadedNavbar()).toBeNull();
+      window.history.replaceState({}, '', '/?view=profile');
+      const routerView = render(ReactIso.createElement(IsolatedAppRouter));
+      expect(navbarMounts).toBe(0);
+
+      await act(async () => {
+        resolveNavbarChunk({ Navbar: TrackedNavbar });
+      });
+      await waitFor(() => {
+        expect(navbarMounts).toBe(1);
+      });
+      expect(navbarUnmounts).toBe(0);
+      expect(routerView.getByTestId('tracked-navbar').textContent).toBe('nav:profile');
+
+      // Navigate /profile -> /?view=dashboard: Navbar stays mounted without double-mounting
+      act(() => {
+        window.history.pushState({}, '', '/?view=dashboard');
+        window.dispatchEvent(new PopStateEvent('popstate'));
+      });
+      await waitFor(() => {
+        expect(routerView.getByTestId('tracked-navbar').textContent).toBe('nav:dashboard');
+      });
+      expect(navbarMounts).toBe(1);
+      expect(navbarUnmounts).toBe(0);
+
+      // Navigate /?view=dashboard -> /?view=lesson: Navbar unmounts cleanly on full-screen lesson
+      act(() => {
+        window.history.pushState({}, '', '/?view=lesson&lessonId=lesson_reinf_stability');
+        window.dispatchEvent(new PopStateEvent('popstate'));
+      });
+      expect(navbarUnmounts).toBe(1);
+
+      // Navigate /?view=lesson -> /?view=roadmap: preloaded Navbar mounts synchronously in 1 commit (0 skeleton stickiness)
+      act(() => {
+        window.history.pushState({}, '', '/?view=roadmap');
+        window.dispatchEvent(new PopStateEvent('popstate'));
+      });
+      expect(navbarMounts).toBe(2);
+      expect(routerView.getByTestId('tracked-navbar').textContent).toBe('nav:roadmap');
+      routerView.unmount();
+      cleanup();
+
+      startIsoSpy.mockRestore();
+      stopIsoSpy.mockRestore();
+      setLessonIsoSpy.mockRestore();
+    } finally {
+      vi.doUnmock('@/features/reinforcement/ReinforcementModal');
+      vi.doUnmock('@/presentation/components/Navbar');
+      vi.resetModules();
+    }
+
+    // Part C: useLearnerStore.recordFlashcardSrs preserves newer per-card SRS entries in state.profile instead of clobbering them with stale deck entries
+    const { supabaseLearnerRepository: activeRepo } = await import(
+      '@/data/repositories/SupabaseLearnerRepository'
+    );
+    const { useLearnerStore: freshLearnerStore } = await import('@/app/store/useLearnerStore');
+    const staleCardBObj = {
+      cardId: 'card_B',
+      status: 'need_practice' as const,
+      bucket: 'need_practice' as const,
+      reviewCount: 1,
+      intervalDays: 0,
+      lastReviewedAt: '2026-12-07T10:00:00.000Z',
+      nextReviewAt: '2026-12-07T10:00:00.000Z',
+    };
+    const newerCardBObj = {
+      cardId: 'card_B',
+      status: 'remembered' as const,
+      bucket: 'review' as const,
+      reviewCount: 3,
+      intervalDays: 3,
+      lastReviewedAt: '2026-12-07T12:00:00.000Z',
+      nextReviewAt: '2026-12-10T12:00:00.000Z',
+    };
+    const newCardAObj = {
+      cardId: 'card_A',
+      status: 'remembered' as const,
+      bucket: 'learning' as const,
+      reviewCount: 1,
+      intervalDays: 1,
+      lastReviewedAt: '2026-12-07T12:01:00.000Z',
+      nextReviewAt: '2026-12-08T12:01:00.000Z',
+    };
+
+    const srsBaseProfile = {
+      id: 'user-w5b4',
+      name: 'Aziza',
+      firstName: 'Aziza',
+      lastName: 'Karimova',
+      email: 'aziza@example.invalid',
+      avatarUrl: '',
+      xp: 120,
+      streakDays: 3,
+      lastActiveDate: learningDate(0),
+      selectedCourseId: 'course_eng_01',
+      goal: 'general' as const,
+      dailyMinutes: 15 as const,
+      learningReminders: true,
+      completedNodeIds: [],
+      completedReinforcementIds: [],
+      completedLessonIds: [],
+      courseLevels: {},
+      courseLearningPlans: {},
+      placementScoreByCourse: {},
+      placementCefrByCourse: {},
+      placementSkillScoresByCourse: {},
+      scoresByCourse: {},
+      flashcardSrsByCourse: {
+        course_eng_01: {
+          card_B: newerCardBObj,
+        },
+      },
+    };
+    freshLearnerStore.setState({ profile: srsBaseProfile, isLoading: false });
+    const recordSrsSpy = vi.spyOn(activeRepo, 'recordFlashcardSrs').mockResolvedValueOnce({
+      ...srsBaseProfile,
+      flashcardSrsByCourse: {
+        course_eng_01: {
+          card_A: newCardAObj,
+          card_B: staleCardBObj,
+        },
+      },
+    });
+    await freshLearnerStore.getState().recordFlashcardSrs('course_eng_01', 'card_A', 'remembered');
+    recordSrsSpy.mockRestore();
+
+    expect(
+      freshLearnerStore.getState().profile?.flashcardSrsByCourse?.course_eng_01?.card_A?.status,
+    ).toBe('remembered');
+    expect(
+      freshLearnerStore.getState().profile?.flashcardSrsByCourse?.course_eng_01?.card_B,
+    ).toEqual(newerCardBObj);
   });
 });

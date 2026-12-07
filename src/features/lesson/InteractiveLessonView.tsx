@@ -87,6 +87,22 @@ const LazyAudioSimWave = React.lazy(() =>
   import('./AudioSimWave').then((m) => ({ default: m.AudioSimWave })),
 );
 
+type AILessonGeneratingCardProps = React.ComponentProps<typeof LazyAILessonGeneratingCard>;
+const StableAILessonGeneratingCard = (props: AILessonGeneratingCardProps) => {
+  const [CardComponent] = React.useState<React.ComponentType<AILessonGeneratingCardProps>>(
+    () => preloadedAILessonGeneratingCard ?? LazyAILessonGeneratingCard,
+  );
+  return <CardComponent {...props} />;
+};
+
+type LessonReinforcementModalProps = React.ComponentProps<typeof LazyReinforcementModal>;
+const ReinforcementModal = (props: LessonReinforcementModalProps) => {
+  const [ModalComponent] = React.useState<React.ComponentType<LessonReinforcementModalProps>>(
+    () => preloadedReinforcementModal ?? LazyReinforcementModal,
+  );
+  return <ModalComponent {...props} />;
+};
+
 if (!import.meta.env.PROD && import.meta.env.VITEST) {
   void Promise.all([
     import('./AILessonGeneratingCard').then((m) => {
@@ -482,9 +498,6 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     ].slice(0, 3);
   }, [activeCourseSkills, currentLesson?.courseId, currentStep, interactiveQ, language, lastAnswerResult, profile?.scoresByCourse]);
 
-  const AILessonGeneratingCardView = preloadedAILessonGeneratingCard ?? LazyAILessonGeneratingCard;
-  const ReinforcementModal = preloadedReinforcementModal ?? LazyReinforcementModal;
-
   if (isLoading || (switchingCourse && !currentLesson)) {
     if (!isGeneratingAI) {
       return (
@@ -504,7 +517,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
         : loadingCourseTitle || t('lesson.analysis');
     return (
       <React.Suspense fallback={<div className="learning-page min-h-[75dvh]" />}>
-        <AILessonGeneratingCardView
+        <StableAILessonGeneratingCard
           topic={loadingLessonTitle}
           courseTitle={loadingCourseTitle}
           onCancel={() => {
@@ -524,7 +537,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
       : t('admin.subject');
     return (
       <React.Suspense fallback={<div className="learning-page min-h-[75dvh]" />}>
-        <AILessonGeneratingCardView
+        <StableAILessonGeneratingCard
           error={error || t('lesson.missing')}
           topic={(activeCourse ? getLocalizedCourseTitle(activeCourse, language) : '') || (language === 'ru' ? 'Урок' : 'Dars')}
           courseTitle={missingCourseTitle}

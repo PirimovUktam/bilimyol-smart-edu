@@ -24,6 +24,7 @@ import '../domain/entities/question.dart';
 import '../domain/entities/skill.dart';
 import '../domain/entities/skill_score.dart';
 import '../domain/personalization/adaptive_question_selector.dart';
+import '../domain/personalization/flashcard_srs_engine.dart';
 import '../domain/personalization/learning_start.dart';
 import '../domain/personalization/skill_scoring_engine.dart';
 import '../domain/personalization/starter_question_feedback.dart';

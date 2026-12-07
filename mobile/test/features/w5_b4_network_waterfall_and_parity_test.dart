@@ -14,6 +14,8 @@ import 'package:bilimyol_mobile/domain/entities/learning_path_node.dart';
 import 'package:bilimyol_mobile/domain/entities/lesson.dart';
 import 'package:bilimyol_mobile/domain/entities/question.dart';
 import 'package:bilimyol_mobile/domain/entities/skill_score.dart';
+import 'package:bilimyol_mobile/domain/repositories/i_learner_repository.dart';
+import 'package:bilimyol_mobile/domain/usecases/submit_reinforcement_use_case.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
@@ -1226,6 +1228,258 @@ void main() {
       );
     },
   );
+
+  test(
+    'Round 3 Hardening (Flutter): SubmitReinforcementUseCase wrong-attempt patches delta when cacheCapable is unavailable, recordFlashcardReview preserves newer per-card SRS entries, and AsyncLoading notifier blocks foreign sessionScope syncProfileSnapshot',
+    () async {
+      final nowTashkent = DateTime.now().toUtc().add(const Duration(hours: 5));
+      final today = nowTashkent.toIso8601String().split('T').first;
+      final yesterday = nowTashkent
+          .subtract(const Duration(days: 1))
+          .toIso8601String()
+          .split('T')
+          .first;
+
+      final template = await InMemoryLearnerRepository().getProfile();
+      final seededProfile = template.copyWith(
+        id: 'user-b-scoped',
+        name: 'Aziza',
+        firstName: 'Aziza',
+        lastName: 'Karimova',
+        xp: 120,
+        streakDays: 5,
+        lastActiveDate: yesterday,
+        selectedCourseId: 'course_eng_01',
+        scoresByCourse: {
+          'course_eng_01': {
+            'skill_eng_vocab': const SkillScore(
+              skillId: 'skill_eng_vocab',
+              courseId: 'course_eng_01',
+              score: 55,
+              lastUpdated: 1000,
+              masteryLevel: MasteryLevel.developing,
+              isWeakestFocus: true,
+              attemptCount: 2,
+              confidence: ConfidenceLevel.low,
+            ),
+          },
+        },
+      );
+
+      // Part 1: Non-LearnerProfileCacheCapable server-authoritative repository on wrong reinforcement attempt
+      final statelessRepo = _StatelessServerReinforcementLearnerRepository(
+        initialProfile: seededProfile,
+        gradedAttempt: AnswerAttemptRecord(
+          id: 'att_reinf_stateless',
+          courseId: 'course_eng_01',
+          skillId: 'skill_eng_vocab',
+          lessonId: 'reinf_node_eng_1',
+          questionId: 'q_reinf_stateless',
+          selectedIndex: 0,
+          selectedAnswer: 'Wrong',
+          isCorrect: false,
+          timestamp: 2000,
+          explanation: 'Retry explanation',
+          newSkillScore: 38,
+          xpAwarded: 0,
+          totalXp: 135,
+          effectiveAttemptCount: 3,
+          streakDays: 6,
+          lastActiveDate: today,
+          alreadyProcessed: true,
+          idempotencyKey: 'idem-reinf-stateless',
+        ),
+      );
+      final useCase = SubmitReinforcementUseCase(
+        statelessRepo,
+        InMemoryLessonRepository(),
+      );
+      final reinfRes = await useCase.execute(
+        courseId: 'course_eng_01',
+        skillId: 'skill_eng_vocab',
+        reinforcementNodeId: 'reinf_node_eng_1',
+        reinforcementQuestion: const Question(
+          id: 'q_reinf_stateless',
+          courseId: 'course_eng_01',
+          skillId: 'skill_eng_vocab',
+          text: 'Choose greeting',
+          options: ['Wrong', 'Hello'],
+          correctIndex: 1,
+          difficulty: QuestionDifficulty.easy,
+          explanation: '',
+        ),
+        selectedIndex: 0,
+        baseNodes: const [
+          LearningPathNode(
+            id: 'node_eng_1',
+            courseId: 'course_eng_01',
+            skillId: 'skill_eng_vocab',
+            title: 'Greetings',
+            description: 'Greetings',
+            prerequisites: [],
+            requiredScore: 70,
+            isReinforcement: false,
+            estimatedMinutes: 5,
+            order: 1,
+            status: NodeStatus.available,
+            targetLessonId: 'lesson_eng_starter',
+          ),
+        ],
+      );
+      expect(statelessRepo.getProfileCalls, equals(1));
+      expect(reinfRes.newScore, equals(38));
+      expect(reinfRes.updatedProfile?.xp, equals(135));
+      expect(reinfRes.updatedProfile?.streakDays, equals(6));
+      expect(reinfRes.updatedProfile?.lastActiveDate, equals(today));
+      expect(
+        reinfRes.updatedProfile
+            ?.scoresByCourse['course_eng_01']?['skill_eng_vocab']
+            ?.score,
+        equals(38),
+      );
+
+      // Part 2: AsyncLoading notifier (state.valueOrNull == null) blocks foreign-user syncProfileSnapshot via sessionScope
+      final loadingGateRepo = _ControlledSrsLearnerRepository(
+        initialProfile: seededProfile,
+      )..profileGate = Completer<LearnerProfile>();
+      final container = ProviderContainer(
+        overrides: [
+          authSessionUserIdProvider.overrideWithValue('user-b-scoped'),
+          learnerRepositoryProvider.overrideWithValue(loadingGateRepo),
+          courseRepositoryProvider.overrideWithValue(
+            InMemoryCourseRepository(),
+          ),
+          lessonRepositoryProvider.overrideWithValue(
+            InMemoryLessonRepository(),
+          ),
+        ],
+      );
+      addTearDown(container.dispose);
+
+      expect(
+        container.read(learnerStateNotifierProvider).valueOrNull,
+        isNull,
+      );
+      container
+          .read(learnerStateNotifierProvider.notifier)
+          .syncProfileSnapshot(
+            seededProfile.copyWith(id: 'user-a-stale', name: 'Stale User A'),
+          );
+      expect(
+        container.read(learnerStateNotifierProvider).valueOrNull,
+        isNull,
+      );
+
+      // Complete initial load for user-b-scoped with a newer card_B SRS entry
+      const newerCardB = FlashcardSrsRecord(
+        cardId: 'card_B',
+        status: 'remembered',
+        bucket: 'review',
+        reviewCount: 3,
+        intervalDays: 3,
+        intervalBucket: 2,
+        lastReviewedAt: '2026-12-07T12:00:00.000Z',
+        nextReviewBucket: '3_days',
+        nextReviewAt: '2026-12-10T12:00:00.000Z',
+      );
+      const staleCardB = FlashcardSrsRecord(
+        cardId: 'card_B',
+        status: 'need_practice',
+        bucket: 'need_practice',
+        reviewCount: 1,
+        intervalDays: 0,
+        intervalBucket: 0,
+        lastReviewedAt: '2026-12-07T10:00:00.000Z',
+        nextReviewBucket: 'session_next',
+        nextReviewAt: '2026-12-07T10:00:00.000Z',
+      );
+      const newCardA = FlashcardSrsRecord(
+        cardId: 'card_A',
+        status: 'remembered',
+        bucket: 'learning',
+        reviewCount: 1,
+        intervalDays: 1,
+        intervalBucket: 1,
+        lastReviewedAt: '2026-12-07T12:01:00.000Z',
+        nextReviewBucket: 'daily',
+        nextReviewAt: '2026-12-08T12:01:00.000Z',
+      );
+
+      loadingGateRepo.profileGate!.complete(
+        seededProfile.copyWith(
+          flashcardSrsByCourse: {
+            'course_eng_01': {'card_B': newerCardB},
+          },
+        ),
+      );
+      await pumpEventQueue();
+      expect(
+        container.read(learnerStateNotifierProvider).valueOrNull?.id,
+        equals('user-b-scoped'),
+      );
+
+      // Part 3: recordFlashcardReview returning stale card_B alongside new card_A must NOT regress card_B
+      loadingGateRepo.srsGate = Completer<LearnerProfile>()
+        ..complete(
+          seededProfile.copyWith(
+            flashcardSrsByCourse: {
+              'course_eng_01': {
+                'card_A': newCardA,
+                'card_B': staleCardB,
+              },
+            },
+          ),
+        );
+      await container
+          .read(learnerStateNotifierProvider.notifier)
+          .recordFlashcardReview(
+            courseId: 'course_eng_01',
+            cardId: 'card_A',
+            remembered: true,
+          );
+
+      final mergedDeck = container
+          .read(learnerStateNotifierProvider)
+          .valueOrNull
+          ?.flashcardSrsByCourse['course_eng_01'];
+      expect(mergedDeck?['card_A']?.status, equals('remembered'));
+      expect(mergedDeck?['card_B']?.status, equals('remembered'));
+      expect(mergedDeck?['card_B']?.reviewCount, equals(3));
+      expect(
+        mergedDeck?['card_B']?.lastReviewedAt,
+        equals('2026-12-07T12:00:00.000Z'),
+      );
+
+      // Part 4: Real Demo Mode (demoSessionActive = true -> authSessionUserIdProvider == 'demo' while profile.id == 'learner_mobile_01') must NOT drop recordFlashcardReview or syncProfileSnapshot updates
+      demoSessionActive.value = true;
+      addTearDown(() => demoSessionActive.value = false);
+      final demoContainer = ProviderContainer();
+      addTearDown(demoContainer.dispose);
+      expect(demoContainer.read(authSessionUserIdProvider), equals('demo'));
+      await demoContainer
+          .read(learnerStateNotifierProvider.notifier)
+          .loadProfile();
+      expect(
+        demoContainer.read(learnerStateNotifierProvider).valueOrNull?.id,
+        equals('learner_mobile_01'),
+      );
+      await demoContainer
+          .read(learnerStateNotifierProvider.notifier)
+          .recordFlashcardReview(
+            courseId: 'course_eng_01',
+            cardId: 'card_demo_scope_check',
+            remembered: true,
+          );
+      expect(
+        demoContainer
+            .read(learnerStateNotifierProvider)
+            .valueOrNull
+            ?.flashcardSrsByCourse['course_eng_01']?['card_demo_scope_check']
+            ?.status,
+        equals('remembered'),
+      );
+    },
+  );
 }
 
 class _MultiCustomLessonRepository extends InMemoryLessonRepository {
@@ -1297,5 +1551,39 @@ class _ControlledSrsLearnerRepository extends InMemoryLearnerRepository {
       return gate.future;
     }
     return initialProfile;
+  }
+}
+
+class _StatelessServerReinforcementLearnerRepository
+    extends InMemoryLearnerRepository {
+  final LearnerProfile initialProfile;
+  final AnswerAttemptRecord gradedAttempt;
+  int getProfileCalls = 0;
+
+  _StatelessServerReinforcementLearnerRepository({
+    required this.initialProfile,
+    required this.gradedAttempt,
+  });
+
+  @override
+  bool get supportsServerReinforcementPersistence => true;
+
+  @override
+  Future<LearnerProfile> getProfile() async {
+    getProfileCalls += 1;
+    return initialProfile;
+  }
+
+  @override
+  Future<AnswerAttemptRecord> submitAnswerAttemptIdempotent({
+    required String courseId,
+    required String skillId,
+    required String lessonId,
+    required String questionId,
+    required int selectedIndex,
+    String? selectedAnswer,
+    String? idempotencyKey,
+  }) async {
+    return gradedAttempt;
   }
 }

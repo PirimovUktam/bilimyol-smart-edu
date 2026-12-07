@@ -166,9 +166,16 @@ export class SubmitReinforcementUseCase {
               confidence: SkillScoringEngine.computeConfidence(nextAttemptCount),
             },
           });
+          const nextXp =
+            typeof answerResult.totalXp === 'number' && Number.isFinite(answerResult.totalXp)
+              ? Math.max(0, Math.trunc(answerResult.totalXp))
+              : isReplay
+                ? profile.xp
+                : profile.xp + (answerResult.xpAwarded ?? 0);
           const patched =
             (repoCached && repoCached.id === profile.id ? repoCached : null) ?? {
               ...profile,
+              xp: nextXp,
               streakDays: nextStreakDays,
               lastActiveDate: nextLastActiveDate,
               scoresByCourse: {

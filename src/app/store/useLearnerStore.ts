@@ -1,5 +1,6 @@
 import { create } from 'zustand';
 import { LearnerProfile } from '@/domain/entities/LearnerProfile';
+import { mergeFlashcardSrsByCourse } from '@/domain/personalization/FlashcardSrsEngine';
 import {
   DailyActivitySummary,
   SubmitAIPracticeAttemptRequest,
@@ -214,16 +215,10 @@ export const useLearnerStore = create<LearnerState>((set, get) => {
           if (!state.profile) {
             return { profile: updatedProfile };
           }
-          const mergedSrsByCourse = {
-            ...(state.profile.flashcardSrsByCourse ?? {}),
-            ...(updatedProfile.flashcardSrsByCourse ?? {}),
-          };
-          for (const [cid, deck] of Object.entries(updatedProfile.flashcardSrsByCourse ?? {})) {
-            mergedSrsByCourse[cid] = {
-              ...(state.profile.flashcardSrsByCourse?.[cid] ?? {}),
-              ...deck,
-            };
-          }
+          const mergedSrsByCourse = mergeFlashcardSrsByCourse(
+            state.profile.flashcardSrsByCourse ?? {},
+            updatedProfile.flashcardSrsByCourse ?? {},
+          );
           return {
             profile: {
               ...state.profile,
