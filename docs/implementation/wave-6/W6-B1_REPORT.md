@@ -154,7 +154,7 @@ Key defects caught & fixed through independent review before merge/push:
 ## 7. Residual Non-Blocking Risks, Blocked & Updated Ledger Totals
 
 - **Non-blocking Minor follow-ups (documented transparently):**
-  1. `tests/e2e/supabase.mjs:571`: on synthetic slashless URLs containing `@` in `?`/`#` (`https://host.test?email=a@b.com&code=SECRET`), `[^/\s"']+@` consumes `?`/`#` before lines `573–574`; tighten to `[^/\s"'?#]+@` when touching `supabase.mjs` (all real Supabase/Mailpit URLs include `/`).
+  1. ~~`tests/e2e/supabase.mjs:571`: tighten `[^/\s"']+@` to `[^/\s"'?#]+@`.~~ **RESOLVED in `43b8bbc`** (live CI remediation commit below, covered by `w6_b1_ci_and_test_integrity.test.ts`).
   2. `deno --no-lock` in `package.json` (`MIN-03`): intentionally deferred to `W6-B3` (`FIX-P2-25`).
   3. Windows-only lowercase `process.env.vite_vercel_env` / `vite_app_env` define asymmetry (`vite.config.ts:178-187`; Linux CI/Vercel are case-sensitive).
   4. `useLessonStore.ts` `isSameSession` strict reference check vs `switchToAlternateExercise()` shallow clone (storage still retains out-of-band attempts) and `lessonSubmissionRunner.ts:366,371,405` late `!isCurrent()` exits.
@@ -166,4 +166,43 @@ Key defects caught & fixed through independent review before merge/push:
   - **`13 / 121 OPEN`** (`0 P0`, `2 P1`, `3 P2`, `8 P3` — `W6-B2` `1`, `W6-B3` `6`, `W6-B4` `6`)
   - **`0 / 121 VERIFIED_STAGING`**, **`0 / 121 VERIFIED_PRODUCTION`**
   - Baseline composite audit score **`49.28 / 100` (`NO-GO`)** preserved unchanged.
-- **Next Batch:** **`W6-B2`** (`FIX-P1-54`) — NOT started here; stopping cleanly after `W6-B1`.
+- **Next Batch:** **`W6-B2`** (`FIX-P1-54`) — branched cleanly from the verified `W6-B1` remote HEAD (`fix/wave-6-b2-apple-platform-readiness`).
+
+---
+
+## 8. Live Ubuntu GitHub Actions CI Verification (`Draft PR #18 — Unmerged`)
+
+- **Draft Pull Request (CI verification only — NOT merged):** `https://github.com/PirimovUktam/bilimyol-smart-edu/pull/18` (`fix/wave-6-b1-product-integrity` → `fix/wave-5-b4-backend-database-integrity`, base `7333bfcb67f5e76fac70ab3b69fb3e7abf63bf5c`).
+
+### 8.1 Initial Run #1 — `48011201186` (commit `a5b3e444db187563257ea26f512a75700fc51c2d`) — `FAILURE`
+
+Run URL: `https://github.com/PirimovUktam/bilimyol-smart-edu/actions/runs/48011201186`
+
+| Job | Conclusion | Duration | Job URL | Notes |
+|---|---|---|---|---|
+| `workflow-lint` | **`SUCCESS`** | `6s` | `.../runs/48011201186/job/147289308381` | SHA-256 verified `actionlint v1.7.12` passed. |
+| `mobile-test` | **`SUCCESS`** | `4m57s` | `.../runs/48011201186/job/147289307957` | `--enforce-lockfile`, `flutter analyze --fatal-infos`, `flutter test --coverage`, LCOV floor `87%` passed. |
+| `mobile-release` | **`SUCCESS`** *(gated)* | `6s` | `.../runs/48011201186/job/147291693685` | Cleanly skipped signed APK build (`BLOCKED` on missing `FIX-P0-26` release signing secrets; no debug signing). |
+| `edge-functions` | **`FAILURE`** | `11s` | `.../runs/48011201186/job/147289308365` | Deno 2.8.1 auto-discovered root `package.json`/`tsconfig.json` and failed looking up `node_modules/@types/node` (absent in secret-free runner). |
+| `web` | **`FAILURE`** | `3m57s` | `.../runs/48011201186/job/147289308415` | Real production bug: `main.tsx` non-blocking `setLanguage('ru', false)` wrote `'ru'` over `'ru'` after `loadRussian()` resolved (`Object.is` no-op in Zustand), leaving `useTranslation()` stuck in Uzbek fallback after reload (`journey.mjs:265`). |
+| `supabase-journey` | **`FAILURE`** | `4m0s` | `.../runs/48011201186/job/147289308370` | `supabase.mjs:353` asserted legacy unweighted `correct * 100 / 8` instead of `compute_placement_skill_scores` difficulty-weighted per-skill average (`easy=0.75`, `medium=1.00`, `hard=1.25`). |
+
+### 8.2 Root-Cause Fix Commit — `43b8bbcbcbd35ae44a4c83c17d53d1f0b6a643f4`
+
+- `src/core/locales/messages.ts`, `src/core/preferences/preferences.ts`, `src/core/locales/useTranslation.ts`: exposed `isRussianLoaded()` + `russianLoaded` store flag so non-blocking `loadRussian()` notifies every `useTranslation()` subscriber without blocking initial LCP (`W5-B3` `FIX-P1-52` preserved). Added RTL regression suite `src/__tests__/RussianReloadRehydration.test.tsx` (`2` tests).
+- `package.json`: isolated `check:edge` and `test:edge` with `--no-config --no-npm --no-lock` so Edge Function type-checking/tests never pull root Web `node_modules/@types/node` or `vite/client`.
+- `tests/e2e/supabase.mjs`: verified exact integer `roundHalfUp` average over `placement_skill_scores_by_course.course_eng_01` for learners (preserving anti-spoiler `NOT is_placement` RLS) **and** independently verified exact difficulty-weighted per-skill & overall scores against `admin_questions` (`easy=3/4`, `medium=4/4`, `hard=5/4`) in the mandatory `E2E_REQUIRE_ADMIN=true` admin block; tightened URL authority redaction regex to `[^/\s"'?#]+@` and appended safe scalar-only `AssertionError` actual/expected details.
+- `src/__tests__/w6_b1_ci_and_test_integrity.test.ts`: added regression guards for `--no-config`/`--no-npm`, tightened redaction regex, and weighted placement assertion.
+
+### 8.3 Final Verification Run #2 — `48014772746` (commit `43b8bbcbcbd35ae44a4c83c17d53d1f0b6a643f4`) — **`6 / 6 SUCCESS`**
+
+Run URL: `https://github.com/PirimovUktam/bilimyol-smart-edu/actions/runs/48014772746`
+
+| Job | Conclusion | Duration | Job URL |
+|---|---|---|---|
+| `workflow-lint` (`CI — actionlint workflow validation`) | **`SUCCESS`** | `5s` | `https://github.com/PirimovUktam/bilimyol-smart-edu/actions/runs/48014772746/job/147301047948` |
+| `edge-functions` (`Edge Functions — deno check, deno test`) | **`SUCCESS`** | `13s` | `https://github.com/PirimovUktam/bilimyol-smart-edu/actions/runs/48014772746/job/147301047549` |
+| `supabase-journey` (`Supabase — Auth, persisted learning and database regressions`) | **`SUCCESS`** | `4m11s` | `https://github.com/PirimovUktam/bilimyol-smart-edu/actions/runs/48014772746/job/147301047798` |
+| `mobile-test` (`Mobile — lockfile pub get, strict analyze, tests`) | **`SUCCESS`** | `5m16s` | `https://github.com/PirimovUktam/bilimyol-smart-edu/actions/runs/48014772746/job/147301047885` |
+| `web` (`Web — typecheck, lint, validators, coverage, build, e2e`) | **`SUCCESS`** | `11m59s` | `https://github.com/PirimovUktam/bilimyol-smart-edu/actions/runs/48014772746/job/147301047978` |
+| `mobile-release` (`Mobile — signed production APK release`) | **`SUCCESS`** *(gated — `FIX-P0-26` release signing secrets missing → honestly `BLOCKED`)* | `8s` | `https://github.com/PirimovUktam/bilimyol-smart-edu/actions/runs/48014772746/job/147303551088` |
