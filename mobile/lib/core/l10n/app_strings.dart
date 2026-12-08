@@ -990,6 +990,33 @@ class AppStrings {
     'Yo‘lchi AI bilan bog‘lanishda xatolik yuz berdi. Qayta urinib ko‘ring.',
     'Не удалось связаться с Yo‘lchi AI. Попробуйте ещё раз.',
   );
+
+  // --- Force Update Gate (FIX-P1-54) ---
+  String get forceUpdateBadge =>
+      _t('Majburiy yangilanish', 'Обязательное обновление');
+  String get forceUpdateTitleLead =>
+      _t('Davom etish uchun ilovani', 'Обновите приложение, чтобы');
+  String get forceUpdateTitleAccent => _t('yangilang', 'продолжить');
+  String forceUpdateBody(String storeName) => _t(
+    'Ushbu versiya endi qo‘llab-quvvatlanmaydi. Barqaror ishlash va yangi imkoniyatlar uchun $storeName orqali oxirgi versiyani o‘rnating.',
+    'Эта версия больше не поддерживается. Для стабильной работы и новых функций установите последнюю версию из $storeName.',
+  );
+  String get forceUpdateCurrentLabel =>
+      _t('Joriy versiya', 'Текущая версия');
+  String get forceUpdateRequiredLabel =>
+      _t('Minimal talab', 'Минимальная версия');
+  String forceUpdateManualStoreHint(String storeName) => _t(
+    '$storeName ilovasini ochib, «BilimYo‘l Smart Edu» yangilanishini o‘rnating.',
+    'Откройте $storeName и установите обновление «BilimYo‘l Smart Edu».',
+  );
+  String get forceUpdateAction =>
+      _t('Ilovani yangilash', 'Обновить приложение');
+  String get forceUpdateRetryAction =>
+      _t('Qayta tekshirish', 'Проверить снова');
+  String get forceUpdateLinkCopied => _t(
+    'Do‘kon havolasi nusxalandi. Brauzerga joylashtirib oching.',
+    'Ссылка на магазин скопирована. Вставьте её в браузер.',
+  );
 }
 
 class _AppStringsDelegate extends LocalizationsDelegate<AppStrings> {

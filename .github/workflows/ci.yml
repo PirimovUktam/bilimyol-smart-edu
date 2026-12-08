@@ -163,8 +163,8 @@ jobs:
           cache: npm
       - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
         with:
-          flutter-version: '3.45.0-0.1.pre'
-          channel: beta
+          flutter-version: '3.44.9'
+          channel: stable
           cache: true
       - uses: supabase/setup-cli@b60b5899c73b63a2d2d651b1e90db8d4c9392f51 # v1.6.0
         with:
@@ -285,10 +285,10 @@ jobs:
           persist-credentials: false
       - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
         with:
-          # Pin the toolchain the project is developed against. A newer beta
-          # introduces material.dart deprecation infos that fail `analyze`.
-          flutter-version: '3.45.0-0.1.pre'
-          channel: beta
+          # Pin to the latest verified Flutter 3.44 stable patch (Dart 3.12.2,
+          # W6-B2 FIX-P1-54) matching pubspec.yaml `sdk: ^3.12.0` / `flutter: ">=3.44.0"`.
+          flutter-version: '3.44.9'
+          channel: stable
           cache: true
       - name: Install dependencies (enforced lockfile)
         run: flutter pub get --enforce-lockfile
@@ -300,8 +300,46 @@ jobs:
         # Floor set just below the measured W6-B1 baseline (87.49% lines); see scripts/check-lcov-floor.mjs.
         run: node ../scripts/check-lcov-floor.mjs coverage/lcov.info 87
 
+  mobile-ios-build:
+    name: Mobile — unsigned iOS release build & privacy manifest check
+    needs: mobile-test
+    runs-on: macos-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: mobile
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
+        with:
+          flutter-version: '3.44.9'
+          channel: stable
+          cache: true
+      - name: Lint iOS Info.plist and PrivacyInfo.xcprivacy
+        shell: bash
+        run: |
+          set -euo pipefail
+          plutil -lint ios/Runner/Info.plist ios/Runner/PrivacyInfo.xcprivacy
+      - name: Install dependencies (enforced lockfile)
+        run: flutter pub get --enforce-lockfile
+      - name: Build unsigned iOS release bundle (no codesign)
+        run: flutter build ios --release --no-codesign
+      - name: Verify PrivacyInfo.xcprivacy & export compliance inside Runner.app
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -f build/ios/iphoneos/Runner.app/PrivacyInfo.xcprivacy
+          plutil -lint build/ios/iphoneos/Runner.app/PrivacyInfo.xcprivacy
+          export_flag="$(/usr/libexec/PlistBuddy -c 'Print :ITSAppUsesNonExemptEncryption' build/ios/iphoneos/Runner.app/Info.plist)"
+          if [ "$export_flag" != "false" ]; then
+            echo "::error::Expected ITSAppUsesNonExemptEncryption=false in Runner.app/Info.plist, got '${export_flag}'."
+            exit 1
+          fi
+
   mobile-release:
-    name: Mobile — signed production APK release
+    name: Mobile — signed production APK & AAB release
     needs: mobile-test
     if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
@@ -369,8 +407,8 @@ jobs:
       - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
         if: steps.release_gate.outputs.ready == 'true'
         with:
-          flutter-version: '3.45.0-0.1.pre'
-          channel: beta
+          flutter-version: '3.44.9'
+          channel: stable
           cache: true
       - name: Install dependencies (enforced lockfile)
         if: steps.release_gate.outputs.ready == 'true'
@@ -387,7 +425,7 @@ jobs:
           SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
         run: |
           set -euo pipefail
-          mkdir -p "$RUNNER_TEMP/debug-info"
+          mkdir -p "$RUNNER_TEMP/debug-info" "$RUNNER_TEMP/debug-info-aab"
           printf '%s' "$ANDROID_KEYSTORE_BASE64" | tr -d '\r\n ' | base64 -d > "$RUNNER_TEMP/release-keystore.jks"
           escaped_store_password="${ANDROID_KEYSTORE_PASSWORD//\\/\\\\}"
           escaped_key_alias="${ANDROID_KEY_ALIAS//\\/\\\\}"
@@ -399,11 +437,20 @@ jobs:
             printf 'keyPassword=%s\n' "$escaped_key_password"
           } > "$RUNNER_TEMP/key.properties"
           chmod 600 "$RUNNER_TEMP/release-keystore.jks" "$RUNNER_TEMP/key.properties"
+          raw_version="$(grep -E '^version:[[:space:]]*[0-9]+\.[0-9]+\.[0-9]+\+[0-9]+[[:space:]]*$' pubspec.yaml | head -n 1 | sed -E 's/^version:[[:space:]]*//; s/[[:space:]]*$//')"
+          app_version_name="${raw_version%%+*}"
+          app_build_number="${raw_version##*+}"
+          if [ -z "$app_version_name" ] || [ -z "$app_build_number" ]; then
+            echo "::error::Could not parse version: X.Y.Z+N from mobile/pubspec.yaml."
+            exit 1
+          fi
           jq -n \
             --arg app_env "production" \
+            --arg app_version_name "$app_version_name" \
+            --arg app_build_number "$app_build_number" \
             --arg supabase_url "$SUPABASE_URL" \
             --arg supabase_anon_key "$SUPABASE_ANON_KEY" \
-            '{APP_ENV: $app_env, SUPABASE_URL: $supabase_url, SUPABASE_ANON_KEY: $supabase_anon_key}' \
+            '{APP_ENV: $app_env, APP_VERSION_NAME: $app_version_name, APP_BUILD_NUMBER: $app_build_number, SUPABASE_URL: $supabase_url, SUPABASE_ANON_KEY: $supabase_anon_key}' \
             > "$RUNNER_TEMP/dart-defines.json"
           chmod 600 "$RUNNER_TEMP/dart-defines.json"
       - name: Build signed and obfuscated production APK
@@ -415,12 +462,22 @@ jobs:
           --dart-define-from-file="$RUNNER_TEMP/dart-defines.json"
           --obfuscate
           --split-debug-info="$RUNNER_TEMP/debug-info"
-      - name: Verify APK signature is not debug keystore
+      - name: Build signed and obfuscated production AAB (Google Play)
+        if: steps.release_gate.outputs.ready == 'true'
+        env:
+          ANDROID_KEY_PROPERTIES_PATH: ${{ runner.temp }}/key.properties
+        run: >
+          flutter build appbundle --release
+          --dart-define-from-file="$RUNNER_TEMP/dart-defines.json"
+          --obfuscate
+          --split-debug-info="$RUNNER_TEMP/debug-info-aab"
+      - name: Verify APK & AAB signatures are not debug keystore
         if: steps.release_gate.outputs.ready == 'true'
         shell: bash
         run: |
           set -euo pipefail
           apk_path="build/app/outputs/flutter-apk/app-release.apk"
+          aab_path="build/app/outputs/bundle/release/app-release.aab"
           sdk_root="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-/usr/local/lib/android/sdk}}"
           apksigner_bin="$(find "$sdk_root/build-tools" -maxdepth 2 -type f -name apksigner 2>/dev/null | sort -V | tail -n 1 || true)"
           if [ -z "$apksigner_bin" ] || [ ! -x "$apksigner_bin" ]; then
@@ -433,6 +490,12 @@ jobs:
             echo "::error::Release APK must not be signed with the Android Debug certificate."
             exit 1
           fi
+          aab_cert_info="$(keytool -printcert -jarfile "$aab_path")"
+          echo "$aab_cert_info"
+          if echo "$aab_cert_info" | grep -qi "Android Debug"; then
+            echo "::error::Release AAB must not be signed with the Android Debug certificate."
+            exit 1
+          fi
       - name: Upload release APK artifact
         if: steps.release_gate.outputs.ready == 'true' && github.event_name == 'push' && github.ref == 'refs/heads/main'
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
@@ -441,8 +504,16 @@ jobs:
           path: mobile/build/app/outputs/flutter-apk/app-release.apk
           if-no-files-found: error
           retention-days: 30
+      - name: Upload release AAB artifact
+        if: steps.release_gate.outputs.ready == 'true' && github.event_name == 'push' && github.ref == 'refs/heads/main'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: bilimyol-mobile-release-aab
+          path: mobile/build/app/outputs/bundle/release/app-release.aab
+          if-no-files-found: error
+          retention-days: 30
       - name: Clean up temporary secret files
         if: always()
         shell: bash
         run: |
-          rm -rf "$RUNNER_TEMP/release-keystore.jks" "$RUNNER_TEMP/key.properties" "$RUNNER_TEMP/dart-defines.json" "$RUNNER_TEMP/debug-info"
+          rm -rf "$RUNNER_TEMP/release-keystore.jks" "$RUNNER_TEMP/key.properties" "$RUNNER_TEMP/dart-defines.json" "$RUNNER_TEMP/debug-info" "$RUNNER_TEMP/debug-info-aab"

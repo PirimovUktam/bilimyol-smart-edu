@@ -274,3 +274,23 @@ final learningRemindersProvider = FutureProvider<bool>((ref) async {
   }
   return repo.getLearningReminders();
 });
+
+/// Opt-in flag enabling [appVersionGateProvider] checks inside widget tests.
+final appVersionGateEnforcedInTestsProvider = Provider<bool>((ref) => false);
+
+final appVersionGateServiceProvider = Provider<AppVersionGateService>((ref) {
+  return const AppVersionGateService();
+});
+
+/// Checks `public.app_client_config.min_supported_build` once on launch and
+/// whenever manually refreshed from `ForceUpdateScreen` (`FIX-P1-54`).
+final appVersionGateProvider = FutureProvider<AppVersionGateDecision>((
+  ref,
+) async {
+  if (_isFlutterTestBinding() &&
+      !ref.watch(appVersionGateEnforcedInTestsProvider)) {
+    return const AppVersionGateDecision.upToDate();
+  }
+  final service = ref.watch(appVersionGateServiceProvider);
+  return service.checkVersionGate();
+});

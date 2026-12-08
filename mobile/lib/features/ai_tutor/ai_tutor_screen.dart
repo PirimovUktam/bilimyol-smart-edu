@@ -897,8 +897,8 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
                             children: [
                               buildMessageList(shrinkWrap: true),
                               if (_isSending) const YolchiTypingIndicator(),
-                              ?retryButton,
-                              ?chipsStrip,
+                              if (retryButton != null) retryButton,
+                              if (chipsStrip != null) chipsStrip,
                               composer,
                             ],
                           ),
@@ -921,8 +921,8 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
                           ),
                         Expanded(child: buildMessageList(shrinkWrap: false)),
                         if (_isSending) const YolchiTypingIndicator(),
-                        ?retryButton,
-                        ?chipsStrip,
+                        if (retryButton != null) retryButton,
+                        if (chipsStrip != null) chipsStrip,
                         composer,
                       ],
                     );

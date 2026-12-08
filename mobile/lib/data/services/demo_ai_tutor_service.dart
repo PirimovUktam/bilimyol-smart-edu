@@ -1483,13 +1483,13 @@ class DemoAITutorService implements IAITutorService {
       final masteryNote = masteryParts.isEmpty ? null : masteryParts.join(' ');
 
       final scaffoldHints = <String>[
-        ?safeWrongFeedback,
+        if (safeWrongFeedback != null) safeWrongFeedback,
         if (safeHighlights.isNotEmpty) safeHighlights.join(' • '),
         if (safeWrongFeedback == null &&
             safeHighlights.isEmpty &&
             safeCanDo != null)
           safeCanDo,
-        ?masteryNote,
+        if (masteryNote != null) masteryNote,
       ];
 
       String assembled;

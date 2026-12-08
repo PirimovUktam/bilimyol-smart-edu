@@ -1344,14 +1344,14 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                               crossAxisAlignment: CrossAxisAlignment.start,
                               children: [
                                 progressHeader,
-                                ?noticeBanner,
+                                if (noticeBanner != null) noticeBanner,
                                 questionCard,
                               ],
                             ),
                             Column(
                               crossAxisAlignment: CrossAxisAlignment.start,
                               children: [
-                                ?errorBanner,
+                                if (errorBanner != null) errorBanner,
                                 const SizedBox(height: 12),
                                 submitButton,
                                 const SizedBox(height: 8),
@@ -1367,11 +1367,11 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       progressHeader,
-                      ?noticeBanner,
+                      if (noticeBanner != null) noticeBanner,
                       Expanded(
                         child: SingleChildScrollView(child: questionCard),
                       ),
-                      ?errorBanner,
+                      if (errorBanner != null) errorBanner,
                       const SizedBox(height: 12),
                       submitButton,
                       const SizedBox(height: 8),

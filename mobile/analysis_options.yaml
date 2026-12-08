@@ -8,3 +8,5 @@ analyzer:
 
 linter:
   rules:
+    # Keep classic `if (x != null) x,` collection elements instead of `?x` shorthand (FIX-P1-54).
+    use_null_aware_elements: false
