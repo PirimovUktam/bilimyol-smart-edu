@@ -65,10 +65,10 @@ BEGIN
   );
 
   PERFORM pg_temp.assert_w6_b3(
-    (SELECT count(*) FROM public.learner_profiles WHERE user_id = v_uid) = 1
+    (SELECT count(*) FROM public.learner_profiles WHERE user_id = v_uid AND selected_course_id IS NULL) = 1
     AND (SELECT count(*) FROM public.gamification_profiles WHERE user_id = v_uid AND xp = 0 AND streak_days = 0) = 1
     AND (SELECT count(*) FROM public.user_preferences WHERE user_id = v_uid AND language = 'uz') = 1,
-    'handle_new_user atomically provisions learner_profiles, gamification_profiles (0 XP, 0 streak), and user_preferences'
+    'handle_new_user atomically provisions learner_profiles (selected_course_id NULL for onboarding), gamification_profiles (0 XP, 0 streak), and user_preferences'
   );
 END;
 $$;

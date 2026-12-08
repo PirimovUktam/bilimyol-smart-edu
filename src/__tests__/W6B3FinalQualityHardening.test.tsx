@@ -685,33 +685,16 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
       expect(ci).toContain('verify-ci-pg-dual-posture.sh');
     });
 
-    it('verifies live PostgREST OpenAPI + get_schema_contract_status end-to-end against loopback server (healthy PASS vs drifted FAIL)', async () => {
-      let serveDrifted = false;
-      const requiredOpenApiPaths = [
-        '/learner_lessons',
-        '/learner_questions',
-        '/learner_generated_lessons',
-        '/rpc/advance_placement',
-        '/rpc/can_open_math_lesson',
-        '/rpc/complete_lesson',
-        '/rpc/complete_reinforcement',
-        '/rpc/get_app_client_config',
-        '/rpc/get_completed_roadmap_node_ids',
-        '/rpc/get_math_progression',
-        '/rpc/get_mistake_feedback',
-        '/rpc/get_schema_contract_status',
-        '/rpc/record_learning_activity',
-        '/rpc/record_session_heartbeat',
-        '/rpc/save_course_learning_plan',
-        '/rpc/submit_ai_practice_attempt',
-        '/rpc/submit_answer_attempt',
-      ];
+    it('verifies live PostgREST follow-privileges anon OpenAPI + get_schema_contract_status end-to-end against loopback server (healthy PASS vs drifted/leaked FAIL)', async () => {
+      let mode: 'healthy' | 'drifted_version' | 'leaked_admin' = 'healthy';
+      // Real PostgREST openapi-mode="follow-privileges" under anon only lists anon-executable RPCs
+      // (authenticated-only RPCs/views are verified inside SECURITY DEFINER get_schema_contract_status).
+      const anonOpenApiPaths = ['/rpc/get_app_client_config', '/rpc/get_schema_contract_status'];
 
       const server = http.createServer((req, res) => {
         if (req.method === 'GET' && req.url === '/rest/v1/') {
-          const activePaths = serveDrifted
-            ? requiredOpenApiPaths.filter((p) => p !== '/rpc/get_math_progression')
-            : requiredOpenApiPaths;
+          const activePaths =
+            mode === 'leaked_admin' ? [...anonOpenApiPaths, '/admin_lessons'] : anonOpenApiPaths;
           res.writeHead(200, { 'Content-Type': 'application/openapi+json' });
           res.end(
             JSON.stringify({
@@ -724,11 +707,11 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
           res.writeHead(200, { 'Content-Type': 'application/json' });
           res.end(
             JSON.stringify({
-              schema_version: serveDrifted ? '20261018000001' : '20261212000100',
+              schema_version: mode === 'drifted_version' ? '20261018000001' : '20261212000100',
               min_client_schema_version: '20261211000100',
-              required_rpcs_present: !serveDrifted,
+              required_rpcs_present: mode !== 'drifted_version',
               required_views_present: true,
-              missing_contracts: serveDrifted ? ['rpc:public.get_math_progression()'] : [],
+              missing_contracts: mode === 'drifted_version' ? ['rpc:public.get_math_progression()'] : [],
             }),
           );
           return;
@@ -768,10 +751,15 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
         expect(healthyRun.code, healthyRun.output).toBe(0);
         expect(healthyRun.output).toContain('[OK live-schema-contract] remote_version=20261212000100');
 
-        serveDrifted = true;
+        mode = 'drifted_version';
         const driftedRun = await runLiveCli();
         expect(driftedRun.code).toBe(1);
         expect(driftedRun.output).toContain('[FAIL schema-contract]');
+
+        mode = 'leaked_admin';
+        const leakedRun = await runLiveCli();
+        expect(leakedRun.code).toBe(1);
+        expect(leakedRun.output).toContain('anon privilege leak');
       } finally {
         await new Promise<void>((resolve) => server.close(() => resolve()));
       }

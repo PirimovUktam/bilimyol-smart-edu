@@ -14,10 +14,14 @@
  *
  *   2. Live Read-Only Pre-Cutover / CI Gate (`--live --url <SUPABASE_URL> --anon-key <ANON_KEY>`):
  *      - Fails closed immediately (0 network calls) if a `service_role` or `sb_secret_*` key is supplied.
- *      - Queries `GET /rest/v1/` (`Accept: application/openapi+json`) and
- *        `POST /rest/v1/rpc/get_schema_contract_status` (`{}`) strictly read-only.
- *      - Verifies all required public RPCs & learner views exist in PostgREST OpenAPI and
- *        `get_schema_contract_status()` reports `schema_version >= EXPECTED_SUPABASE_SCHEMA_VERSION`,
+ *      - Queries `GET /rest/v1/` (`Accept: application/openapi+json`) under `anon`
+ *        (`openapi-mode = "follow-privileges"`): verifies `anon`-callable bootstrap RPCs
+ *        (`/rpc/get_app_client_config`, `/rpc/get_schema_contract_status`) are exposed while
+ *        privileged admin/internal surfaces (`/admin_lessons`, `/ai_practice_items`,
+ *        `/rpc/handle_new_user`) remain unexposed to `anon`.
+ *      - Queries `POST /rest/v1/rpc/get_schema_contract_status` (`{}`) strictly read-only
+ *        to verify all `authenticated` + `anon` RPC signatures and `security_barrier` views exist
+ *        in `pg_catalog` with `schema_version >= EXPECTED_SUPABASE_SCHEMA_VERSION`,
  *        `required_rpcs_present === true`, `required_views_present === true`, and `missing_contracts === []`.
  */
 
@@ -45,10 +49,18 @@ const REQUIRED_PUBLIC_RPCS = [
   'submit_answer_attempt',
 ];
 
-const REQUIRED_OPENAPI_VIEWS = [
-  'learner_lessons',
-  'learner_questions',
-  'learner_generated_lessons',
+const REQUIRED_ANON_OPENAPI_RPCS = [
+  'get_app_client_config',
+  'get_schema_contract_status',
+];
+
+const FORBIDDEN_ANON_OPENAPI_PATHS = [
+  '/admin_lessons',
+  '/admin_questions',
+  '/ai_practice_items',
+  '/rpc/admin_save_lesson',
+  '/rpc/handle_new_user',
+  '/rpc/promote_user_to_admin',
 ];
 
 function walkSourceFiles(dir, extensions) {
@@ -261,18 +273,20 @@ async function runLiveVerification(rawUrl, rawAnonKey, expectedVersion) {
   const pathSet = new Set(paths);
 
   const missingOpenApi = [];
-  for (const rpc of REQUIRED_PUBLIC_RPCS) {
+  for (const rpc of REQUIRED_ANON_OPENAPI_RPCS) {
     if (!pathSet.has(`/rpc/${rpc}`)) {
       missingOpenApi.push(`/rpc/${rpc}`);
     }
   }
-  for (const view of REQUIRED_OPENAPI_VIEWS) {
-    if (!pathSet.has(`/${view}`)) {
-      missingOpenApi.push(`/${view}`);
-    }
-  }
   if (missingOpenApi.length > 0) {
-    throw new Error(`Live PostgREST OpenAPI drift — missing paths: ${missingOpenApi.join(', ')}`);
+    throw new Error(`Live PostgREST anon OpenAPI drift — missing public bootstrap RPCs: ${missingOpenApi.join(', ')}`);
+  }
+
+  const leakedAnonPaths = FORBIDDEN_ANON_OPENAPI_PATHS.filter((forbidden) => pathSet.has(forbidden));
+  if (leakedAnonPaths.length > 0) {
+    throw new Error(
+      `Live PostgREST anon privilege leak — restricted paths exposed to anon OpenAPI: ${leakedAnonPaths.join(', ')}`,
+    );
   }
 
   // 2. Read-only get_schema_contract_status RPC check
@@ -332,5 +346,5 @@ async function main() {
 
 main().catch((err) => {
   console.error(`[FAIL schema-contract] ${err instanceof Error ? err.message : String(err)}`);
-  process.exit(1);
+  process.exitCode = 1;
 });

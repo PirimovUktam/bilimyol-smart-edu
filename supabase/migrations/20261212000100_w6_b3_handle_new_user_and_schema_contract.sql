@@ -32,7 +32,6 @@ DECLARE
   v_display_name TEXT;
   v_avatar_url TEXT;
   v_email TEXT;
-  v_valid_course_id TEXT;
 BEGIN
   v_first_name := COALESCE(
     NULLIF(pg_catalog.left(pg_catalog.btrim(COALESCE(NEW.raw_user_meta_data->>'first_name', '')), 120), ''),
@@ -91,18 +90,13 @@ BEGIN
     avatar_url = COALESCE(public.profiles.avatar_url, EXCLUDED.avatar_url),
     updated_at = pg_catalog.now();
 
-  SELECT c.id
-  INTO v_valid_course_id
-  FROM public.courses c
-  WHERE c.id = 'course_math_01'
-    AND COALESCE(c.is_archived, false) = false
-  LIMIT 1;
-
+  -- Provision learner_profiles with selected_course_id = NULL so brand-new
+  -- signups still enter explicit subject Onboarding while eliminating missing-row races.
   INSERT INTO public.learner_profiles (
     user_id, selected_course_id, goal, daily_minutes, initial_level, created_at, updated_at
   )
   VALUES (
-    NEW.id, v_valid_course_id, 'mastery', 15, 'intermediate', pg_catalog.now(), pg_catalog.now()
+    NEW.id, NULL, 'mastery', 15, 'intermediate', pg_catalog.now(), pg_catalog.now()
   )
   ON CONFLICT (user_id) DO NOTHING;
 

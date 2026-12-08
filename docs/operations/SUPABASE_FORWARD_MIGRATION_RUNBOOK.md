@@ -22,8 +22,8 @@ npm run verify:schema-contract -- \
 ```
 
 What `--live` verifies (read-only HTTP `GET`/`POST` only, zero table mutations):
-1. `GET /rest/v1/` (`Accept: application/openapi+json`) exposes every required public RPC (`advance_placement`, `get_math_progression`, `can_open_math_lesson`, `submit_answer_attempt`, `submit_ai_practice_attempt`, `complete_lesson`, `complete_reinforcement`, `get_mistake_feedback`, `record_session_heartbeat`, `record_learning_activity`, `save_course_learning_plan`, `get_completed_roadmap_node_ids`, `get_app_client_config`, `get_schema_contract_status`) and learner view (`learner_lessons`, `learner_questions`, `learner_generated_lessons`).
-2. `POST /rest/v1/rpc/get_schema_contract_status` returns HTTP `200` with:
+1. `GET /rest/v1/` (`Accept: application/openapi+json`) under `anon` (`openapi-mode = "follow-privileges"`) exposes `anon`-callable bootstrap RPCs (`/rpc/get_app_client_config`, `/rpc/get_schema_contract_status`) while keeping restricted surfaces (`/admin_lessons`, `/admin_questions`, `/ai_practice_items`, `/rpc/admin_save_lesson`, `/rpc/handle_new_user`, `/rpc/promote_user_to_admin`) hidden from `anon`.
+2. `POST /rest/v1/rpc/get_schema_contract_status` (`SECURITY DEFINER`, `search_path = ''`) inspects `pg_catalog` directly and returns HTTP `200` confirming all 13 required `authenticated`/`anon` RPC signatures (`advance_placement`, `get_math_progression`, `can_open_math_lesson`, `submit_answer_attempt`, `submit_ai_practice_attempt`, `complete_lesson`, `complete_reinforcement`, `get_mistake_feedback`, `record_session_heartbeat`, `record_learning_activity`, `save_course_learning_plan`, `get_completed_roadmap_node_ids`, `get_app_client_config`) and all 5 views (`learner_lessons`, `learner_questions`, `learner_generated_lessons`, `admin_lessons`, `admin_questions`) with:
    - `schema_version >= "20261212000100"`
    - `required_rpcs_present === true`
    - `required_views_present === true` (including `security_barrier=true` on owner-executed views)
