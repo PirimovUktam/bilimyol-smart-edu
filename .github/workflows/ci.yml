@@ -163,7 +163,7 @@ jobs:
           cache: npm
       - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
         with:
-          flutter-version: '3.44.9'
+          flutter-version: '3.47.9'
           channel: stable
           cache: true
       - uses: supabase/setup-cli@b60b5899c73b63a2d2d651b1e90db8d4c9392f51 # v1.6.0
@@ -285,9 +285,9 @@ jobs:
           persist-credentials: false
       - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
         with:
-          # Pin to the latest verified Flutter 3.44 stable patch (Dart 3.12.2,
-          # W6-B2 FIX-P1-54) matching pubspec.yaml `sdk: ^3.12.0` / `flutter: ">=3.44.0"`.
-          flutter-version: '3.44.9'
+          # Pin to verified Flutter 3.47.9 stable (Dart 3.13.7, W6-B2 FIX-P1-54)
+          # matching pubspec.lock SDK pins and pubspec.yaml `sdk: ^3.12.0` / `flutter: ">=3.44.0"`.
+          flutter-version: '3.47.9'
           channel: stable
           cache: true
       - name: Install dependencies (enforced lockfile)
@@ -314,7 +314,7 @@ jobs:
           persist-credentials: false
       - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
         with:
-          flutter-version: '3.44.9'
+          flutter-version: '3.47.9'
           channel: stable
           cache: true
       - name: Lint iOS Info.plist and PrivacyInfo.xcprivacy
@@ -326,12 +326,17 @@ jobs:
         run: flutter pub get --enforce-lockfile
       - name: Build unsigned iOS release bundle (no codesign)
         run: flutter build ios --release --no-codesign
-      - name: Verify PrivacyInfo.xcprivacy & export compliance inside Runner.app
+      - name: Verify PrivacyInfo.xcprivacy, bundle ID & export compliance inside Runner.app
         shell: bash
         run: |
           set -euo pipefail
           test -f build/ios/iphoneos/Runner.app/PrivacyInfo.xcprivacy
           plutil -lint build/ios/iphoneos/Runner.app/PrivacyInfo.xcprivacy
+          bundle_id="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' build/ios/iphoneos/Runner.app/Info.plist)"
+          if [ "$bundle_id" != "uz.bilimyol.mobile" ]; then
+            echo "::error::Expected CFBundleIdentifier=uz.bilimyol.mobile in Runner.app/Info.plist, got '${bundle_id}'."
+            exit 1
+          fi
           export_flag="$(/usr/libexec/PlistBuddy -c 'Print :ITSAppUsesNonExemptEncryption' build/ios/iphoneos/Runner.app/Info.plist)"
           if [ "$export_flag" != "false" ]; then
             echo "::error::Expected ITSAppUsesNonExemptEncryption=false in Runner.app/Info.plist, got '${export_flag}'."
@@ -369,13 +374,13 @@ jobs:
              [ -z "$ANDROID_KEY_PASSWORD" ] || \
              [ -z "$SUPABASE_URL" ] || \
              [ -z "$SUPABASE_ANON_KEY" ]; then
-            echo "BLOCKED — RELEASE SIGNING CREDENTIALS MISSING: skipping signed release APK build and upload."
+            echo "BLOCKED — RELEASE SIGNING CREDENTIALS MISSING: skipping signed release APK & AAB build and upload."
             echo "ready=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           trimmed_anon_key="$(printf '%s' "$SUPABASE_ANON_KEY" | sed -e 's/^[[:space:]]*//' -e 's/[[:space:]]*$//')"
           if [ -z "$trimmed_anon_key" ]; then
-            echo "BLOCKED — RELEASE SIGNING CREDENTIALS MISSING: skipping signed release APK build and upload."
+            echo "BLOCKED — RELEASE SIGNING CREDENTIALS MISSING: skipping signed release APK & AAB build and upload."
             echo "ready=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
@@ -407,7 +412,7 @@ jobs:
       - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
         if: steps.release_gate.outputs.ready == 'true'
         with:
-          flutter-version: '3.44.9'
+          flutter-version: '3.47.9'
           channel: stable
           cache: true
       - name: Install dependencies (enforced lockfile)
@@ -437,7 +442,7 @@ jobs:
             printf 'keyPassword=%s\n' "$escaped_key_password"
           } > "$RUNNER_TEMP/key.properties"
           chmod 600 "$RUNNER_TEMP/release-keystore.jks" "$RUNNER_TEMP/key.properties"
-          raw_version="$(grep -E '^version:[[:space:]]*[0-9]+\.[0-9]+\.[0-9]+\+[0-9]+[[:space:]]*$' pubspec.yaml | head -n 1 | sed -E 's/^version:[[:space:]]*//; s/[[:space:]]*$//')"
+          raw_version="$(grep -E '^version:[[:space:]]*[0-9]+\.[0-9]+\.[0-9]+(-[A-Za-z0-9.-]+)?\+[0-9]+[[:space:]]*(#.*)?$' pubspec.yaml | head -n 1 | sed -E 's/^version:[[:space:]]*//; s/[[:space:]]*#.*$//; s/[[:space:]]*$//' || true)"
           app_version_name="${raw_version%%+*}"
           app_build_number="${raw_version##*+}"
           if [ -z "$app_version_name" ] || [ -z "$app_build_number" ]; then
@@ -490,8 +495,23 @@ jobs:
             echo "::error::Release APK must not be signed with the Android Debug certificate."
             exit 1
           fi
+          # Note: Google Play upload keystores are standardly self-signed, where
+          # `jarsigner -strict` exits 4 on self-signed cert warnings. Plain
+          # `jarsigner -verify` cryptographically verifies all entry digests
+          # (exiting non-zero on tampering), and the explicit checks below fail
+          # closed on unsigned archives or unsigned extra entries.
+          aab_verify_out="$(jarsigner -verify "$aab_path")"
+          echo "$aab_verify_out"
+          if ! echo "$aab_verify_out" | grep -Eq '^jar verified\.$' || echo "$aab_verify_out" | grep -qi "unsigned"; then
+            echo "::error::jarsigner did not confirm a fully signed, valid AAB at ${aab_path}."
+            exit 1
+          fi
           aab_cert_info="$(keytool -printcert -jarfile "$aab_path")"
           echo "$aab_cert_info"
+          if echo "$aab_cert_info" | grep -qi "Not a signed jar file" || ! echo "$aab_cert_info" | grep -q "Owner:"; then
+            echo "::error::Release AAB is missing a valid signing certificate."
+            exit 1
+          fi
           if echo "$aab_cert_info" | grep -qi "Android Debug"; then
             echo "::error::Release AAB must not be signed with the Android Debug certificate."
             exit 1

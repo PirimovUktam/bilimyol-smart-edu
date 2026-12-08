@@ -1194,9 +1194,11 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
           'payloadSig': inputKey,
           'status': 'submitting',
           'selectedIndex': selectedIndex,
-          'selectedText': ?selectedText,
-          'matchedPairs': ?matchedPairsSnapshot,
-          'orderedTokens': ?orderedTokensSnapshot,
+          if (selectedText != null) 'selectedText': selectedText,
+          if (matchedPairsSnapshot != null)
+            'matchedPairs': matchedPairsSnapshot,
+          if (orderedTokensSnapshot != null)
+            'orderedTokens': orderedTokensSnapshot,
           'updatedAt': DateTime.now().millisecondsSinceEpoch,
         };
         await storage.setPendingAttempt(
@@ -1657,10 +1659,11 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
         'payloadSig': reinfInputSig,
         'status': cachedAttempt != null ? 'graded' : 'submitting',
         'selectedIndex': selectedIndex,
-        'selectedText': ?selectedText,
-        'matchedPairs': ?matchedPairs,
-        'orderedTokens': ?orderedTokens,
-        'checkedCriteriaIds': ?sortedReinfCriteria,
+        if (selectedText != null) 'selectedText': selectedText,
+        if (matchedPairs != null) 'matchedPairs': matchedPairs,
+        if (orderedTokens != null) 'orderedTokens': orderedTokens,
+        if (sortedReinfCriteria != null)
+          'checkedCriteriaIds': sortedReinfCriteria,
         if (cachedAttempt != null)
           'cachedAttempt': _attemptRecordToJson(cachedAttempt),
         'updatedAt': DateTime.now().millisecondsSinceEpoch,

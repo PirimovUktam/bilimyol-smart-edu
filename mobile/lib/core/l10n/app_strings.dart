@@ -1017,6 +1017,10 @@ class AppStrings {
     'Do‘kon havolasi nusxalandi. Brauzerga joylashtirib oching.',
     'Ссылка на магазин скопирована. Вставьте её в браузер.',
   );
+  String get forceUpdateRetryFailed => _t(
+    'Server bilan bog‘lanib bo‘lmadi. Internet aloqasini tekshirib, qayta urinib ko‘ring.',
+    'Не удалось связаться с сервером. Проверьте подключение к интернету и попробуйте снова.',
+  );
 }
 
 class _AppStringsDelegate extends LocalizationsDelegate<AppStrings> {

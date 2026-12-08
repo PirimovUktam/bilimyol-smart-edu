@@ -34,14 +34,14 @@ CREATE TABLE IF NOT EXISTS public.app_client_config (
   CONSTRAINT app_client_config_version_check
     CHECK (
       pg_catalog.char_length(min_supported_version) BETWEEN 1 AND 32
-      AND min_supported_version ~ '^[0-9]+(\.[0-9]+){1,2}(-[A-Za-z0-9.-]+)?$'
+      AND min_supported_version ~ '\A[0-9]+(\.[0-9]+){1,2}(-[A-Za-z0-9.-]+)?\Z'
     ),
   CONSTRAINT app_client_config_store_url_check
     CHECK (
       store_url = ''
       OR (
         pg_catalog.char_length(store_url) <= 512
-        AND store_url ~ '^https://(play\.google\.com|apps\.apple\.com|(www\.)?bilimyol\.uz)(/[A-Za-z0-9._~:/?#@!$&''()*+,;=%-]*)?$'
+        AND store_url ~ '\Ahttps://(play\.google\.com|apps\.apple\.com|(www\.)?bilimyol\.uz)(/[A-Za-z0-9._~:/?#@!$&''()*+,;=%-]*)?\Z'
       )
     ),
   CONSTRAINT app_client_config_message_uz_len_check
@@ -141,11 +141,15 @@ AS $$
     'updated_at', c.updated_at
   )
   FROM public.app_client_config c
-  WHERE c.platform = pg_catalog.lower(pg_catalog.btrim(COALESCE(p_platform, '')))
+  WHERE p_platform IS NOT NULL
+    AND pg_catalog.char_length(p_platform) <= 32
+    AND c.platform = pg_catalog.lower(pg_catalog.btrim(p_platform))
   LIMIT 1;
 $$;
 
 REVOKE ALL ON FUNCTION public.get_app_client_config(TEXT) FROM PUBLIC, anon, authenticated;
 GRANT EXECUTE ON FUNCTION public.get_app_client_config(TEXT) TO anon, authenticated, service_role;
+
+NOTIFY pgrst, 'reload schema';
 
 COMMIT;

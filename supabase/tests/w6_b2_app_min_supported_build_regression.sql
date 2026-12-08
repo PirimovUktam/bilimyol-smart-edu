@@ -118,6 +118,45 @@ BEGIN
     v_failed := true;
   END;
   PERFORM pg_temp.assert_w6_b2(v_failed, 'CHECK rejects explicit port in store_url');
+
+  -- Additional parity probes matching Dart AppVersionConfig.parseAllowedStoreUri
+  DECLARE
+    v_bad_url TEXT;
+    v_bad_urls TEXT[] := ARRAY[
+      'https://play.google.com/store' || E'\n',
+      'https://play.google.com/store' || E'\r\n',
+      ' https://play.google.com/store',
+      'https://play.google.com/store ',
+      'https://play.google.com\@evil.example',
+      'https:\\play.google.com/store',
+      'https://@play.google.com/store',
+      'https://play.google.com:443/store',
+      'https://play.google.com:/store',
+      'HTTPS://PLAY.GOOGLE.COM/store',
+      'https://play.google.com?id=1',
+      'https://play.google.com#top',
+      'https://play.google.com/store' || E'\t' || 'x',
+      'https://play.google.com/' || repeat('a', 500)
+    ];
+  BEGIN
+    FOREACH v_bad_url IN ARRAY v_bad_urls LOOP
+      v_failed := false;
+      BEGIN
+        UPDATE public.app_client_config SET store_url = v_bad_url WHERE platform = 'ios';
+      EXCEPTION WHEN check_violation THEN
+        v_failed := true;
+      END;
+      PERFORM pg_temp.assert_w6_b2(v_failed, 'CHECK rejects malformed store_url: ' || left(replace(replace(v_bad_url, E'\n', '<LF>'), E'\r', '<CR>'), 48));
+    END LOOP;
+  END;
+
+  v_failed := false;
+  BEGIN
+    UPDATE public.app_client_config SET min_supported_version = '1.0.0' || E'\n' WHERE platform = 'ios';
+  EXCEPTION WHEN check_violation THEN
+    v_failed := true;
+  END;
+  PERFORM pg_temp.assert_w6_b2(v_failed, 'CHECK rejects trailing LF in min_supported_version');
 END;
 $$;
 
@@ -206,6 +245,7 @@ BEGIN
   PERFORM pg_temp.assert_w6_b2(v_payload->>'platform' = 'android', 'anon can fetch android config via case-insensitive RPC');
   PERFORM pg_temp.assert_w6_b2(public.get_app_client_config('desktop') IS NULL, 'unknown platform returns NULL');
   PERFORM pg_temp.assert_w6_b2(public.get_app_client_config(NULL) IS NULL, 'NULL platform returns NULL');
+  PERFORM pg_temp.assert_w6_b2(public.get_app_client_config(repeat('a', 10000)) IS NULL, 'oversized p_platform short-circuits to NULL');
 
   v_denied := false;
   BEGIN

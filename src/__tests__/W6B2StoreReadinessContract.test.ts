@@ -113,6 +113,9 @@ describe('W6-B2 FIX-P1-54: Apple PrivacyInfo.xcprivacy, Export Compliance & Xcod
 
     const manifest = readRepoFile('mobile/android/app/src/main/AndroidManifest.xml');
     expect(manifest).toContain('android:scheme="uz.bilimyol.mobile"');
+    expect(manifest).toMatch(
+      /<queries>[\s\S]*android\.intent\.action\.VIEW[\s\S]*android:scheme="https"[\s\S]*<\/queries>/,
+    );
 
     // Never serve fake placeholder Universal Links / App Links files in public/.well-known/.
     const wellKnownDir = path.join(repoRoot, 'public/.well-known');
@@ -126,7 +129,7 @@ describe('W6-B2 FIX-P1-54: Apple PrivacyInfo.xcprivacy, Export Compliance & Xcod
 });
 
 describe('W6-B2 FIX-P1-54: Stable Flutter SDK Pin, Null-Aware Syntax Removal, & Store CI Jobs', () => {
-  it('uses a non-beta Dart/Flutter SDK constraint, real description, and zero ?null-aware collection elements in mobile/lib', () => {
+  it('uses a non-beta Dart/Flutter SDK constraint, real description, Flutter 3.47.9 lockfile parity, and zero ?null-aware collection elements across mobile/lib and mobile/test', () => {
     const pubspec = readRepoFile('mobile/pubspec.yaml');
     expect(pubspec).not.toContain('A new Flutter project.');
     expect(pubspec).not.toMatch(/sdk:\s*.*(beta|dev|pre)/i);
@@ -135,14 +138,35 @@ describe('W6-B2 FIX-P1-54: Stable Flutter SDK Pin, Null-Aware Syntax Removal, & 
 
     const pubspecLock = readRepoFile('mobile/pubspec.lock');
     expect(pubspecLock).not.toMatch(/dart:\s*".*(beta|dev|pre)/i);
+    // Verify lockfile satisfies Flutter 3.47.9 stable SDK caret minimums (`meta: ^1.18.3`, `vector_math: ^2.4.0`).
+    const metaVersion = pubspecLock.match(/^ {2}meta:\r?\n(?: {4}.+\r?\n)*? {4}version: "([^"]+)"/m)?.[1];
+    const vmVersion = pubspecLock.match(/^ {2}vector_math:\r?\n(?: {4}.+\r?\n)*? {4}version: "([^"]+)"/m)?.[1];
+    expect(metaVersion).toBeDefined();
+    expect(vmVersion).toBeDefined();
+    const parseSemver = (v: string) => v.split('.').map((n) => Number.parseInt(n, 10));
+    const [mmMaj, mmMin, mmPat] = parseSemver(metaVersion!);
+    expect(mmMaj === 1 && (mmMin > 18 || (mmMin === 18 && mmPat >= 3))).toBe(true);
+    const [vmMaj, vmMin] = parseSemver(vmVersion!);
+    expect(vmMaj === 2 && vmMin >= 4).toBe(true);
 
-    const dartFiles = collectDartFiles(path.join(repoRoot, 'mobile/lib'));
-    expect(dartFiles.length).toBeGreaterThan(50);
+    const dartFiles = [
+      ...collectDartFiles(path.join(repoRoot, 'mobile/lib')),
+      ...collectDartFiles(path.join(repoRoot, 'mobile/test')),
+    ];
+    expect(dartFiles.length).toBeGreaterThan(80);
     const offenders: string[] = [];
     for (const file of dartFiles) {
       const lines = fs.readFileSync(file, 'utf8').split(/\r?\n/);
       lines.forEach((line, idx) => {
-        if (/^\s*\?[a-zA-Z_]/.test(line)) {
+        const code = line.replace(/\/\/.*$/, '');
+        // Match leading list `?ident`, inline `[?ident` / `, ?ident`, or map value `: ?ident`
+        // while excluding ternary `cond ? a : b` and string literals.
+        const strippedStrings = code.replace(/'(?:\\.|[^'\\])*'|"(?:\\.|[^"\\])*"/g, "''");
+        if (
+          /^\s*\?[a-zA-Z_]/.test(strippedStrings) ||
+          /[[,]\s*\?[a-zA-Z_]/.test(strippedStrings) ||
+          /:\s*\?[a-zA-Z_]/.test(strippedStrings)
+        ) {
           offenders.push(`${path.relative(repoRoot, file)}:${idx + 1}: ${line.trim()}`);
         }
       });
@@ -150,18 +174,22 @@ describe('W6-B2 FIX-P1-54: Stable Flutter SDK Pin, Null-Aware Syntax Removal, & 
     expect(offenders, `Remove beta ?null-aware elements: ${offenders.join('; ')}`).toEqual([]);
   });
 
-  it('pins CI Flutter jobs to stable channel, adds Google Play .aab build + non-debug signature verification, and adds secret-free macOS iOS --no-codesign CI build', () => {
+  it('pins CI Flutter jobs to stable 3.47.9, cryptographically verifies .aab via jarsigner, and adds secret-free macOS iOS --no-codesign CI build', () => {
     const ci = readRepoFile('.github/workflows/ci.yml');
     expect(ci).not.toMatch(/channel:\s*beta\b/);
     expect(ci).not.toContain('3.45.0-0.1.pre');
     expect(ci).toMatch(/channel:\s*stable\b/);
-    expect(ci).toMatch(/flutter-version:\s*'3\.44\.9'/);
+    expect(ci).toMatch(/flutter-version:\s*'3\.47\.9'/);
 
     const mobileRelease = extractJobBlock(ci, 'mobile-release');
     expect(mobileRelease).toContain('flutter build appbundle --release');
     expect(mobileRelease).toContain('app-release.aab');
     expect(mobileRelease).toContain('bilimyol-mobile-release-aab');
-    expect(mobileRelease).toMatch(/keytool\s+-printcert\s+-jarfile|jarsigner/);
+    expect(mobileRelease).toContain('jarsigner -verify "$aab_path"');
+    expect(mobileRelease).toContain('^jar verified\\.$');
+    expect(mobileRelease).toContain('grep -qi "unsigned"');
+    expect(mobileRelease).toContain('Not a signed jar file');
+    expect(mobileRelease).toContain('Owner:');
 
     const iosBuild = extractJobBlock(ci, 'mobile-ios-build');
     expect(iosBuild, 'ci.yml must define a mobile-ios-build job').not.toBe('');
@@ -171,6 +199,7 @@ describe('W6-B2 FIX-P1-54: Stable Flutter SDK Pin, Null-Aware Syntax Removal, & 
     expect(iosBuild).toContain('flutter pub get --enforce-lockfile');
     expect(iosBuild).toContain('flutter build ios --release --no-codesign');
     expect(iosBuild).toContain('build/ios/iphoneos/Runner.app/PrivacyInfo.xcprivacy');
+    expect(iosBuild).toContain('CFBundleIdentifier');
     expect(iosBuild).toContain('ITSAppUsesNonExemptEncryption');
     expect(iosBuild).not.toContain('ANDROID_KEYSTORE_BASE64');
     expect(iosBuild).not.toContain('SUPABASE_SERVICE_ROLE');
@@ -186,5 +215,6 @@ describe('W6-B2 FIX-P1-54: Stable Flutter SDK Pin, Null-Aware Syntax Removal, & 
     expect(migration).toContain('(SELECT public.is_admin())');
     expect(migration).toContain('public.get_app_client_config');
     expect(migration).toContain("SET search_path = ''");
+    expect(migration).toContain("NOTIFY pgrst, 'reload schema';");
   });
 });

@@ -11,9 +11,12 @@ typedef AppClientConfigFetcher = Future<Object?> Function(String platform);
 /// Evaluates whether the installed mobile binary satisfies the backend
 /// `min_supported_build` requirement (`FIX-P1-54`).
 ///
-/// Intentionally fails open when unconfigured, running in offline Demo mode,
+/// On cold boot, returns a non-authoritative (`isAuthoritative: false`)
+/// `upToDate` fallback when unconfigured, running in offline Demo mode,
 /// targeting non-mobile hosts, or encountering transient network/timeout errors
-/// so learners are never locked out during offline study.
+/// so learners are never locked out during offline study. Callers holding a
+/// previously confirmed (`isAuthoritative: true`) `forceUpdateRequired` state
+/// keep the block until a new authoritative server verdict arrives.
 class AppVersionGateService {
   final int currentBuildNumber;
   final String currentVersionName;
@@ -33,6 +36,7 @@ class AppVersionGateService {
     final fallback = AppVersionGateDecision.upToDate(
       currentBuild: currentBuildNumber,
       currentVersionName: currentVersionName,
+      isAuthoritative: false,
     );
     if (kIsWeb && platformOverride == null) {
       return fallback;

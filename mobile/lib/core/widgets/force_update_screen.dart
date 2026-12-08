@@ -15,7 +15,10 @@ typedef StoreUrlLauncher = Future<bool> Function(Uri uri);
 /// is older than `public.app_client_config.min_supported_build` (`FIX-P1-54`).
 class ForceUpdateScreen extends StatefulWidget {
   final AppVersionGateDecision decision;
-  final Future<void> Function() onRetry;
+
+  /// Re-queries the backend version policy. Returns `true` when an
+  /// authoritative server verdict was received, or `false` when offline/failed.
+  final Future<bool> Function() onRetry;
   final StoreUrlLauncher? onOpenStore;
 
   const ForceUpdateScreen({
@@ -33,16 +36,18 @@ class _ForceUpdateScreenState extends State<ForceUpdateScreen> {
   bool _isChecking = false;
   bool _isOpeningStore = false;
   String? _statusNotice;
+  bool _statusIsError = false;
 
   Future<bool> _defaultLaunch(Uri uri) {
     return launchUrl(uri, mode: LaunchMode.externalApplication);
   }
 
-  Future<void> _handleOpenStore(Uri storeUri, AppStrings s) async {
+  Future<void> _handleOpenStore(Uri storeUri, String storeName) async {
     if (_isOpeningStore) return;
     setState(() {
       _isOpeningStore = true;
       _statusNotice = null;
+      _statusIsError = false;
     });
     var opened = false;
     try {
@@ -51,17 +56,23 @@ class _ForceUpdateScreenState extends State<ForceUpdateScreen> {
     } catch (_) {
       opened = false;
     }
+    if (!mounted) return;
     if (!opened) {
+      var copied = false;
       try {
         await Clipboard.setData(ClipboardData(text: storeUri.toString()));
+        copied = true;
       } catch (_) {
-        // Ignore clipboard denial on restricted runtimes.
+        copied = false;
       }
-      if (mounted) {
-        setState(() {
-          _statusNotice = s.forceUpdateLinkCopied;
-        });
-      }
+      if (!mounted) return;
+      final freshStrings = AppStrings.of(context);
+      setState(() {
+        _statusNotice = copied
+            ? freshStrings.forceUpdateLinkCopied
+            : freshStrings.forceUpdateManualStoreHint(storeName);
+        _statusIsError = !copied;
+      });
     }
     if (mounted) {
       setState(() {
@@ -75,13 +86,22 @@ class _ForceUpdateScreenState extends State<ForceUpdateScreen> {
     setState(() {
       _isChecking = true;
       _statusNotice = null;
+      _statusIsError = false;
     });
+    var verified = false;
     try {
-      await widget.onRetry();
+      verified = await widget.onRetry();
+    } catch (_) {
+      verified = false;
     } finally {
       if (mounted) {
+        final freshStrings = AppStrings.of(context);
         setState(() {
           _isChecking = false;
+          if (!verified) {
+            _statusNotice = freshStrings.forceUpdateRetryFailed;
+            _statusIsError = true;
+          }
         });
       }
     }
@@ -249,7 +269,9 @@ class _ForceUpdateScreenState extends State<ForceUpdateScreen> {
                               vertical: 10,
                             ),
                             decoration: BoxDecoration(
-                              color: c.successSoft,
+                              color: _statusIsError
+                                  ? c.errorSoft
+                                  : c.successSoft,
                               borderRadius: BorderRadius.circular(12),
                             ),
                             child: Text(
@@ -258,7 +280,9 @@ class _ForceUpdateScreenState extends State<ForceUpdateScreen> {
                               style: AppTypography.ui(
                                 fontSize: 13,
                                 fontWeight: FontWeight.w600,
-                                color: c.successText,
+                                color: _statusIsError
+                                    ? c.errorText
+                                    : c.successText,
                               ),
                             ),
                           ),
@@ -275,7 +299,8 @@ class _ForceUpdateScreenState extends State<ForceUpdateScreen> {
                             Icons.open_in_new_rounded,
                             size: 18,
                           ),
-                          onPressed: () => _handleOpenStore(storeUri, s),
+                          onPressed: () =>
+                              _handleOpenStore(storeUri, storeName),
                         ),
                         const SizedBox(height: 10),
                       ],
@@ -317,6 +342,7 @@ class _VersionMetaRow extends StatelessWidget {
   Widget build(BuildContext context) {
     final c = AppSemanticColors.of(context);
     return Row(
+      crossAxisAlignment: CrossAxisAlignment.start,
       mainAxisAlignment: MainAxisAlignment.spaceBetween,
       children: [
         Flexible(
@@ -330,12 +356,15 @@ class _VersionMetaRow extends StatelessWidget {
           ),
         ),
         const SizedBox(width: 12),
-        Text(
-          value,
-          style: AppTypography.ui(
-            fontSize: 13,
-            fontWeight: FontWeight.w700,
-            color: valueColor,
+        Flexible(
+          child: Text(
+            value,
+            textAlign: TextAlign.end,
+            style: AppTypography.ui(
+              fontSize: 13,
+              fontWeight: FontWeight.w700,
+              color: valueColor,
+            ),
           ),
         ),
       ],

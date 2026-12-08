@@ -119,10 +119,10 @@ class RoadmapStateNotifier extends StateNotifier<AsyncValue<LearningPath>> {
       'payloadSig': inputSig,
       'status': cachedAttempt != null ? 'graded' : 'submitting',
       'selectedIndex': selectedIndex,
-      'selectedText': ?selectedText,
-      'matchedPairs': ?matchedPairs,
-      'orderedTokens': ?orderedTokens,
-      'checkedCriteriaIds': ?sortedCriteria,
+      if (selectedText != null) 'selectedText': selectedText,
+      if (matchedPairs != null) 'matchedPairs': matchedPairs,
+      if (orderedTokens != null) 'orderedTokens': orderedTokens,
+      if (sortedCriteria != null) 'checkedCriteriaIds': sortedCriteria,
       if (cachedAttempt != null)
         'cachedAttempt':
             LessonSessionNotifier._attemptRecordToJson(cachedAttempt),

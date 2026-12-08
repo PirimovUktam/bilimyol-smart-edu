@@ -1,4 +1,7 @@
 #include "Generated.xcconfig"
 // Optional gitignored local/CI Apple signing override (supply real DEVELOPMENT_TEAM,
 // CODE_SIGN_STYLE, and PROVISIONING_PROFILE_SPECIFIER outside version control).
+// Note: Flutter's template shares Release.xcconfig with the Profile build configuration;
+// scope manual distribution overrides with `[config=Release]` inside Signing.xcconfig
+// if running `flutter run --profile` on a physical device.
 #include? "Signing.xcconfig"
