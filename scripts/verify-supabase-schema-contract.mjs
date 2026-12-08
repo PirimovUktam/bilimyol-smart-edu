@@ -33,20 +33,33 @@ const ROOT_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'
 const FORWARD_BASELINE_PREFIX = '20261124000100';
 
 const REQUIRED_PUBLIC_RPCS = [
+  'admin_archive_course',
+  'admin_archive_lesson',
+  'admin_archive_question',
+  'admin_archive_skill',
+  'admin_save_lesson',
+  'admin_save_question',
+  'admin_update_user_role',
   'advance_placement',
   'can_open_math_lesson',
   'complete_lesson',
   'complete_reinforcement',
+  'consume_tutor_quota',
   'get_app_client_config',
   'get_completed_roadmap_node_ids',
   'get_math_progression',
   'get_mistake_feedback',
   'get_schema_contract_status',
+  'log_ai_tutor_event',
+  'recalculate_skill_scores',
   'record_learning_activity',
   'record_session_heartbeat',
+  'release_tutor_quota_slot',
   'save_course_learning_plan',
+  'set_learning_reminders',
   'submit_ai_practice_attempt',
   'submit_answer_attempt',
+  'tutor_mistake_context',
 ];
 
 const REQUIRED_ANON_OPENAPI_RPCS = [
@@ -98,15 +111,100 @@ function isPrivilegedSupabaseKey(rawKey) {
   }
 }
 
-function stripSqlComments(sql) {
+function stripSqlCommentsToText(sql) {
   return sql
     .replace(/\/\*[\s\S]*?\*\//g, '')
     .split(/\r?\n/)
-    .map((line) => line.replace(/--.*$/, '').trim())
+    .map((line) => line.replace(/--.*$/, ''))
+    .join('\n');
+}
+
+function stripSqlComments(sql) {
+  return stripSqlCommentsToText(sql)
+    .split(/\r?\n/)
+    .map((line) => line.trim())
     .filter(Boolean);
 }
 
-function runStaticVerification() {
+function normalizeSqlArgTypes(rawArgs) {
+  const trimmed = String(rawArgs ?? '').trim();
+  if (!trimmed) return '';
+  const parts = [];
+  let depth = 0;
+  let current = '';
+  for (let i = 0; i < trimmed.length; i += 1) {
+    const ch = trimmed[i];
+    if (ch === '(') depth += 1;
+    else if (ch === ')') depth = Math.max(0, depth - 1);
+    if (ch === ',' && depth === 0) {
+      parts.push(current);
+      current = '';
+    } else {
+      current += ch;
+    }
+  }
+  if (current.trim()) parts.push(current);
+
+  return parts
+    .map((rawPart) => {
+      let p = rawPart
+        .replace(/\bDEFAULT\b[\s\S]*$/i, '')
+        .replace(/=\s*[^,]+$/i, '')
+        .trim()
+        .replace(/^(?:IN|OUT|INOUT|VARIADIC)\s+/i, '')
+        .trim();
+      const tokens = p.split(/\s+/).filter(Boolean);
+      const typeStr = (tokens.length >= 2 ? tokens.slice(1).join(' ') : tokens[0] || '')
+        .toLowerCase()
+        .replace(/^pg_catalog\./, '')
+        .replace(/\bint4\b|\bint\b/g, 'integer')
+        .replace(/\bbool\b/g, 'boolean')
+        .replace(/\btimestamptz\b/g, 'timestamp with time zone')
+        .replace(/\s+/g, ' ')
+        .trim();
+      return typeStr;
+    })
+    .filter(Boolean)
+    .join(',');
+}
+
+export function computeActivePublicFunctionsFromSqlList(sqlList) {
+  const overloadsByFn = new Map();
+  const fnLifecycleRe =
+    /\b(CREATE\s+(?:OR\s+REPLACE\s+)?FUNCTION|DROP\s+FUNCTION(?:\s+IF\s+EXISTS)?)\s+([a-zA-Z0-9_]+\.)?([a-zA-Z0-9_]+)\s*(?:\(([\s\S]*?)\))?/gi;
+
+  for (const rawSql of sqlList) {
+    const cleanSql = stripSqlCommentsToText(rawSql);
+    for (const m of cleanSql.matchAll(fnLifecycleRe)) {
+      const verb = m[1].toUpperCase();
+      const schemaPrefix = (m[2] || 'public.').replace(/\.$/, '').toLowerCase();
+      if (schemaPrefix !== 'public') continue;
+
+      const fnName = m[3].toLowerCase();
+      const hasParenArgs = m[4] !== undefined;
+      const sigKey = hasParenArgs ? normalizeSqlArgTypes(m[4]) : '*';
+
+      if (verb.startsWith('CREATE')) {
+        if (!overloadsByFn.has(fnName)) overloadsByFn.set(fnName, new Set());
+        overloadsByFn.get(fnName).add(sigKey);
+      } else if (verb.startsWith('DROP')) {
+        if (!hasParenArgs || sigKey === '*') {
+          overloadsByFn.delete(fnName);
+        } else if (overloadsByFn.has(fnName)) {
+          const set = overloadsByFn.get(fnName);
+          set.delete(sigKey);
+          if (set.size === 0) {
+            overloadsByFn.delete(fnName);
+          }
+        }
+      }
+    }
+  }
+
+  return new Set(overloadsByFn.keys());
+}
+
+export function runStaticVerification() {
   const migrationsDir = path.join(ROOT_DIR, 'supabase', 'migrations');
   const migrationFiles = fs
     .readdirSync(migrationsDir)
@@ -118,11 +216,7 @@ function runStaticVerification() {
   }
 
   let prevTimestamp = '';
-  const definedPublicFunctions = new Set();
-  const droppedPublicFunctions = new Set();
-
-  const createFnRe = /CREATE\s+(?:OR\s+REPLACE\s+)?FUNCTION\s+(?:public\.)?([a-zA-Z0-9_]+)\s*\(/gi;
-  const dropFnRe = /DROP\s+FUNCTION\s+(?:IF\s+EXISTS\s+)?(?:public\.)?([a-zA-Z0-9_]+)\s*(?:\(|;)/gi;
+  const migrationSqlList = [];
 
   for (const file of migrationFiles) {
     const match = /^(\d{14})_[a-z0-9_]+\.sql$/.exec(file);
@@ -136,14 +230,7 @@ function runStaticVerification() {
     prevTimestamp = ts;
 
     const rawSql = fs.readFileSync(path.join(migrationsDir, file), 'utf8');
-    for (const m of rawSql.matchAll(dropFnRe)) {
-      droppedPublicFunctions.add(m[1].toLowerCase());
-    }
-    for (const m of rawSql.matchAll(createFnRe)) {
-      const fn = m[1].toLowerCase();
-      definedPublicFunctions.add(fn);
-      droppedPublicFunctions.delete(fn);
-    }
+    migrationSqlList.push(rawSql);
 
     if (ts >= FORWARD_BASELINE_PREFIX) {
       const statements = stripSqlComments(rawSql);
@@ -159,6 +246,8 @@ function runStaticVerification() {
       }
     }
   }
+
+  const definedPublicFunctions = computeActivePublicFunctionsFromSqlList(migrationSqlList);
 
   const latestMigrationVersion = prevTimestamp;
   const schemaContractPath = path.join(ROOT_DIR, 'src', 'core', 'config', 'schemaContract.ts');
@@ -179,10 +268,11 @@ function runStaticVerification() {
     }
   }
 
-  // Scan Web & Flutter production source for `.rpc('name')` calls
+  // Scan Web, Flutter, and Edge Function production source for `.rpc('name')` calls
   const clientFiles = [
     ...walkSourceFiles(path.join(ROOT_DIR, 'src'), ['.ts', '.tsx']),
     ...walkSourceFiles(path.join(ROOT_DIR, 'mobile', 'lib'), ['.dart']),
+    ...walkSourceFiles(path.join(ROOT_DIR, 'supabase', 'functions'), ['.ts']),
   ];
   const rpcCallRe = /\.rpc(?:<[^>]*>)?\(\s*['"]([a-zA-Z0-9_]+)['"]/g;
   const retiredIntentionalGuards = new Set(['save_placement_attempt', 'evaluate_placement_answer']);
@@ -309,7 +399,11 @@ async function runLiveVerification(rawUrl, rawAnonKey, expectedVersion) {
       `Schema version drift: remote schema_version="${remoteVersion}" < required "${expectedVersion}".`,
     );
   }
-  if (statusPayload.required_rpcs_present !== true || statusPayload.required_views_present !== true) {
+  if (
+    statusPayload.required_rpcs_present !== true ||
+    statusPayload.required_views_present !== true ||
+    ('required_tables_present' in statusPayload && statusPayload.required_tables_present !== true)
+  ) {
     throw new Error(
       `Remote schema contract unhealthy: ${JSON.stringify(statusPayload)}`,
     );
@@ -344,7 +438,13 @@ async function main() {
   }
 }
 
-main().catch((err) => {
-  console.error(`[FAIL schema-contract] ${err instanceof Error ? err.message : String(err)}`);
-  process.exitCode = 1;
-});
+const isCliEntrypoint =
+  typeof process.argv[1] === 'string' &&
+  path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+
+if (isCliEntrypoint) {
+  main().catch((err) => {
+    console.error(`[FAIL schema-contract] ${err instanceof Error ? err.message : String(err)}`);
+    process.exitCode = 1;
+  });
+}

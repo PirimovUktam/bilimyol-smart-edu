@@ -1550,7 +1550,7 @@ async function handleGenerateLesson(
       const supabase = getServiceSupabaseClient(supabaseUrl, supabaseServiceKey);
       const nowIso = new Date().toISOString();
       const expectedCacheScope = `${primaryCandidate.provider}:${primaryCandidate.model}:lesson:${userId}:${payload.courseId}:${payload.skillId}:${normalizedTopic}:${normalizedLevel}:${normalizedDifficulty}:${resolvedLang}`;
-      const { data: cachedLesson } = await supabase
+      const { data: cachedLesson, error: cacheError } = await supabase
         .from("generated_lessons")
         .select("*")
         .eq("course_id", payload.courseId)
@@ -1570,7 +1570,9 @@ async function handleGenerateLesson(
         .limit(1)
         .maybeSingle();
 
-      if (
+      if (cacheError) {
+        console.warn("[Yo‘lchi AI] Cache check skipped");
+      } else if (
         cachedLesson &&
         cachedLesson.is_fallback !== true &&
         cachedLesson.generation_model !== "deterministic-fallback" &&

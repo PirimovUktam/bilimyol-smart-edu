@@ -83,5 +83,55 @@ void main() {
         ..sort();
       expect(domains, equals(['127.0.0.1', 'localhost']));
     });
+
+    test('FIX-P1-13: every active Flutter client.rpc(...) call is covered by the canonical schema contract and migration #45', () {
+      final mobileRoot = _resolveMobileRoot();
+      final repoRoot = mobileRoot.parent;
+      final libDir = Directory('${mobileRoot.path}/lib');
+      expect(libDir.existsSync(), isTrue);
+
+      const retiredStubRpcs = <String>{
+        'award_xp',
+        'evaluate_placement_answer',
+        'save_placement_attempt',
+      };
+      final rpcCallPattern = RegExp(r'''\.rpc(?:<[^>]*>)?\(\s*['"]([a-zA-Z0-9_]+)['"]''');
+      final activeMobileRpcs = <String>{};
+
+      for (final entity in libDir.listSync(recursive: true)) {
+        if (entity is! File || !entity.path.endsWith('.dart')) continue;
+        final src = entity.readAsStringSync();
+        for (final match in rpcCallPattern.allMatches(src)) {
+          final rpcName = match.group(1);
+          if (rpcName != null && !retiredStubRpcs.contains(rpcName)) {
+            activeMobileRpcs.add(rpcName);
+          }
+        }
+      }
+      expect(activeMobileRpcs.length, greaterThanOrEqualTo(14));
+
+      final schemaContractFile = File('${repoRoot.path}/src/core/config/schemaContract.ts');
+      final migration45File = File(
+        '${repoRoot.path}/supabase/migrations/20261212000100_w6_b3_handle_new_user_and_schema_contract.sql',
+      );
+      expect(schemaContractFile.existsSync(), isTrue);
+      expect(migration45File.existsSync(), isTrue);
+
+      final schemaContractSrc = schemaContractFile.readAsStringSync();
+      final migration45Src = migration45File.readAsStringSync();
+
+      for (final rpcName in activeMobileRpcs) {
+        expect(
+          schemaContractSrc.contains("'$rpcName'"),
+          isTrue,
+          reason: 'Active Flutter RPC "$rpcName" must be listed in REQUIRED_PUBLIC_RPCS (schemaContract.ts)',
+        );
+        expect(
+          migration45Src.contains('public.$rpcName('),
+          isTrue,
+          reason: 'Active Flutter RPC "$rpcName" must be verified by public.get_schema_contract_status() in migration #45',
+        );
+      }
+    });
   });
 }

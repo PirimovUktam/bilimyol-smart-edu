@@ -139,7 +139,16 @@
       ]
     },
     {
-      "source": "/((?!assets/|fonts/|images/|lesson-media/|videos/).*)",
+      "source": "/(favicon\\.svg|icons\\.svg|apple-touch-icon\\.png|icon-192\\.png|icon-512\\.png|og-image\\.png)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600, stale-while-revalidate=86400"
+        }
+      ]
+    },
+    {
+      "source": "/((?!assets/|fonts/|images/|lesson-media/|videos/|\\.well-known/|llms\\.txt|manifest\\.webmanifest|favicon\\.svg|icons\\.svg|apple-touch-icon\\.png|icon-192\\.png|icon-512\\.png|og-image\\.png).*)",
       "headers": [
         {
           "key": "Cache-Control",

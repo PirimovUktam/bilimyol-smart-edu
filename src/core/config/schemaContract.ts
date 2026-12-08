@@ -4,20 +4,33 @@ export const EXPECTED_SUPABASE_SCHEMA_VERSION = '20261212000100';
 export const MIN_REQUIRED_SUPABASE_SCHEMA_VERSION = '20261211000100';
 
 export const REQUIRED_PUBLIC_RPCS = [
+  'admin_archive_course',
+  'admin_archive_lesson',
+  'admin_archive_question',
+  'admin_archive_skill',
+  'admin_save_lesson',
+  'admin_save_question',
+  'admin_update_user_role',
   'advance_placement',
   'can_open_math_lesson',
   'complete_lesson',
   'complete_reinforcement',
+  'consume_tutor_quota',
   'get_app_client_config',
   'get_completed_roadmap_node_ids',
   'get_math_progression',
   'get_mistake_feedback',
   'get_schema_contract_status',
+  'log_ai_tutor_event',
+  'recalculate_skill_scores',
   'record_learning_activity',
   'record_session_heartbeat',
+  'release_tutor_quota_slot',
   'save_course_learning_plan',
+  'set_learning_reminders',
   'submit_ai_practice_attempt',
   'submit_answer_attempt',
+  'tutor_mistake_context',
 ] as const;
 
 export const REQUIRED_PUBLIC_VIEWS = [
@@ -71,6 +84,10 @@ export function evaluateSchemaContractStatus(
 
   if (payload.required_views_present !== true) {
     reasons.push('Remote database reported required_views_present !== true.');
+  }
+
+  if ('required_tables_present' in payload && payload.required_tables_present !== true) {
+    reasons.push('Remote database reported required_tables_present !== true.');
   }
 
   if (Array.isArray(payload.missing_contracts) && payload.missing_contracts.length > 0) {

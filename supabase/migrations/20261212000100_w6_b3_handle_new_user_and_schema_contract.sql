@@ -144,24 +144,39 @@ DECLARE
   v_missing TEXT[] := ARRAY[]::TEXT[];
   v_rpcs_ok BOOLEAN := true;
   v_views_ok BOOLEAN := true;
+  v_tables_ok BOOLEAN := true;
   v_sig TEXT;
   v_view TEXT;
+  v_col TEXT;
   v_relkind "char";
   v_reloptions TEXT[];
   v_required_rpcs CONSTANT TEXT[] := ARRAY[
+    'public.admin_archive_course(text,boolean)',
+    'public.admin_archive_lesson(text,boolean)',
+    'public.admin_archive_question(text,boolean)',
+    'public.admin_archive_skill(text,boolean)',
+    'public.admin_save_lesson(jsonb)',
+    'public.admin_save_question(jsonb)',
+    'public.admin_update_user_role(uuid,text)',
     'public.advance_placement(text,uuid,text,integer,boolean)',
     'public.can_open_math_lesson(text)',
     'public.complete_lesson(text,text)',
     'public.complete_reinforcement(text,text,text,text,integer)',
+    'public.consume_tutor_quota(uuid,boolean,text,text)',
     'public.get_app_client_config(text)',
     'public.get_completed_roadmap_node_ids()',
     'public.get_math_progression()',
     'public.get_mistake_feedback(text,text,text)',
+    'public.log_ai_tutor_event(text,uuid,text,text,text,text,text,boolean,integer,integer,text,integer,integer,integer,integer)',
+    'public.recalculate_skill_scores(text)',
     'public.record_learning_activity(date)',
     'public.record_session_heartbeat(uuid,text,text,text)',
+    'public.release_tutor_quota_slot(uuid,text,integer,integer,integer)',
     'public.save_course_learning_plan(text,text,integer,text)',
+    'public.set_learning_reminders(boolean)',
     'public.submit_ai_practice_attempt(text,integer)',
-    'public.submit_answer_attempt(uuid,text,text,text,text,integer,text,text)'
+    'public.submit_answer_attempt(uuid,text,text,text,text,integer,text,text)',
+    'public.tutor_mistake_context(uuid,text,text,text,text)'
   ];
   v_required_views CONSTANT TEXT[] := ARRAY[
     'learner_lessons',
@@ -175,6 +190,13 @@ DECLARE
     'learner_generated_lessons',
     'admin_lessons',
     'admin_questions'
+  ];
+  v_required_learner_cols CONSTANT TEXT[] := ARRAY[
+    'course_levels',
+    'course_learning_plans',
+    'flashcard_srs_by_course',
+    'placement_cefr_by_course',
+    'placement_score_by_course'
   ];
 BEGIN
   FOREACH v_sig IN ARRAY v_required_rpcs LOOP
@@ -203,11 +225,42 @@ BEGIN
     END IF;
   END LOOP;
 
+  IF pg_catalog.to_regclass('public.app_client_config') IS NULL THEN
+    v_tables_ok := false;
+    v_missing := pg_catalog.array_append(v_missing, 'table:public.app_client_config');
+  END IF;
+  IF pg_catalog.to_regclass('public.ai_practice_items') IS NULL THEN
+    v_tables_ok := false;
+    v_missing := pg_catalog.array_append(v_missing, 'table:public.ai_practice_items');
+  END IF;
+  IF pg_catalog.to_regclass('bilimyol_private.ai_tutor_logs') IS NULL THEN
+    v_tables_ok := false;
+    v_missing := pg_catalog.array_append(v_missing, 'table:bilimyol_private.ai_tutor_logs');
+  END IF;
+
+  FOREACH v_col IN ARRAY v_required_learner_cols LOOP
+    IF NOT EXISTS (
+      SELECT 1
+      FROM pg_catalog.pg_attribute a
+      JOIN pg_catalog.pg_class c ON c.oid = a.attrelid
+      JOIN pg_catalog.pg_namespace n ON n.oid = c.relnamespace
+      WHERE n.nspname = 'public'
+        AND c.relname = 'learner_profiles'
+        AND a.attname = v_col
+        AND a.attnum > 0
+        AND NOT a.attisdropped
+    ) THEN
+      v_tables_ok := false;
+      v_missing := pg_catalog.array_append(v_missing, 'column:public.learner_profiles.' || v_col);
+    END IF;
+  END LOOP;
+
   RETURN pg_catalog.jsonb_build_object(
     'schema_version', '20261212000100',
     'min_client_schema_version', '20261211000100',
     'required_rpcs_present', v_rpcs_ok,
     'required_views_present', v_views_ok,
+    'required_tables_present', v_tables_ok,
     'missing_contracts', pg_catalog.to_jsonb(v_missing)
   );
 END;

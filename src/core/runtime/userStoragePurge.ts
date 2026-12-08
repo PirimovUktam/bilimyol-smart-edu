@@ -1,23 +1,45 @@
 const LOCAL_SRS_PREFIX = 'bilimyol_srs:';
 const LOCAL_PLACEMENT_PREFIX = 'bilimyol_placement:';
-const LOCAL_MEDIA_PREFIX = 'bilimyol-media:';
+const TUPLE_USER_STORAGE_PREFIXES = [
+  'bilimyol-media:',
+  'bilimyol-reading:',
+  'bilimyol-lesson-progress:',
+  'bilimyol-pending-attempt:',
+] as const;
+
+type UserStoragePurgeListener = (targetUserId: string | null, purgeAll: boolean) => void;
+const userStoragePurgeListeners = new Set<UserStoragePurgeListener>();
+
+export function registerUserStoragePurgeListener(listener: UserStoragePurgeListener): () => void {
+  userStoragePurgeListeners.add(listener);
+  return () => {
+    userStoragePurgeListeners.delete(listener);
+  };
+}
 
 export interface PurgeUserStorageOptions {
   /**
    * When true (explicit shared-PC logout), removes all user-scoped
-   * `bilimyol_srs:*`, `bilimyol_placement:*`, and `bilimyol-media:*` entries
-   * from browser storage regardless of UUID while preserving device-level UI
-   * preferences (`bilimyol.theme`, `bilimyol.language`, `product_tour_completed`).
+   * `bilimyol_srs:*`, `bilimyol_placement:*`, `bilimyol-media:*`,
+   * `bilimyol-reading:*`, `bilimyol-lesson-progress:*`, and
+   * `bilimyol-pending-attempt:*` entries from browser storage regardless of UUID
+   * while preserving device-level UI preferences (`bilimyol.theme`,
+   * `bilimyol.language`, `product_tour_completed`).
    */
   purgeAllUserTraces?: boolean;
 }
 
-function matchesMediaKeyForUser(key: string, targetUserId: string | null, purgeAll: boolean): boolean {
-  if (!key.startsWith(LOCAL_MEDIA_PREFIX)) return false;
+export function matchesTupleStorageKeyForUser(
+  key: string,
+  targetUserId: string | null,
+  purgeAll: boolean,
+): boolean {
+  const matchedPrefix = TUPLE_USER_STORAGE_PREFIXES.find((prefix) => key.startsWith(prefix));
+  if (!matchedPrefix) return false;
   if (purgeAll) return true;
   if (!targetUserId) return false;
 
-  const rawPayload = key.slice(LOCAL_MEDIA_PREFIX.length);
+  const rawPayload = key.slice(matchedPrefix.length);
   try {
     const parsed: unknown = JSON.parse(rawPayload);
     return Array.isArray(parsed) && typeof parsed[0] === 'string' && parsed[0] === targetUserId;
@@ -48,7 +70,7 @@ function purgeSingleStorage(
         keysToRemove.push(key);
         continue;
       }
-      if (matchesMediaKeyForUser(key, trimmedUserId, purgeAll)) {
+      if (matchesTupleStorageKeyForUser(key, trimmedUserId, purgeAll)) {
         keysToRemove.push(key);
       }
     }
@@ -82,5 +104,12 @@ export function purgeUserScopedBrowserStorage(
     purgeSingleStorage(globalThis.sessionStorage, trimmedUserId, purgeAll);
   } catch {
     // sessionStorage getter itself can throw SecurityError in sandboxed contexts.
+  }
+  for (const listener of userStoragePurgeListeners) {
+    try {
+      listener(trimmedUserId, purgeAll);
+    } catch {
+      // Best-effort listener cleanup.
+    }
   }
 }

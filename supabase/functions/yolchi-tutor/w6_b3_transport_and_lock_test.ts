@@ -85,7 +85,11 @@ function installBaseSupabaseMockFetch(options: {
         );
       }
 
-      if (url.pathname.startsWith("/rest/v1/generated_lessons") && options.onCacheQuery) {
+      if (
+        url.pathname.startsWith("/rest/v1/generated_lessons") &&
+        (init?.method ?? "GET").toUpperCase() === "GET" &&
+        options.onCacheQuery
+      ) {
         return await options.onCacheQuery();
       }
 
@@ -420,12 +424,18 @@ Deno.test("W6-B3 FIX-P2-25: provider https:// enforcement and redacted cache err
     assertEquals(normalizeHttpsBaseUrl("http://cleartext-provider.example/v1"), null);
     assertEquals(buildProviderChain().length, 0, "Cleartext http:// AI_BASE_URL & OPENCODE_BASE_URL must be rejected");
 
-    // Now configure a valid HTTPS provider so cache lookup executes and throws a raw error containing secretDiag
+    // Now configure a valid HTTPS provider so cache lookup executes and returns a PostgREST error containing secretDiag
     Deno.env.set("GEMINI_API_KEY", "gemini-valid-key");
     const mock = installBaseSupabaseMockFetch({
-      onCacheQuery: () => {
-        throw new Error(`PostgREST failure: ${secretDiag}`);
-      },
+      onCacheQuery: () =>
+        new Response(
+          JSON.stringify({
+            code: "XX000",
+            details: secretDiag,
+            message: `PostgREST cache failure: ${secretDiag}`,
+          }),
+          { status: 500, headers: { "Content-Type": "application/json" } },
+        ),
       onUpstreamFetch: () =>
         new Response(
           JSON.stringify({
@@ -437,16 +447,31 @@ Deno.test("W6-B3 FIX-P2-25: provider https:// enforcement and redacted cache err
                       text: JSON.stringify({
                         title: "Python asoslari",
                         steps: [
-                          { title: "1-qadam", content: "Python o‘zgaruvchisi qiymat saqlaydi." },
-                          { title: "2-qadam", content: "x = 5 deb yozamiz." },
-                          { title: "3-qadam", content: "print(x) ekranga 5 chiqaradi." },
+                          { id: "step_1", stepNumber: 1, type: "concept", title: "1-qadam", content: "Python o‘zgaruvchisi qiymat saqlaydi." },
+                          { id: "step_2", stepNumber: 2, type: "visual_example", title: "2-qadam", content: "x = 5 deb yozamiz." },
+                          { id: "step_3", stepNumber: 3, type: "interactive_question", title: "3-qadam", content: "print(x) ekranga 5 chiqaradi." },
                         ],
                         questions: [
                           {
+                            id: "q1",
                             text: "x = 5; print(x) nimani chiqaradi?",
                             options: ["5", "x", "0", "Xato"],
                             correctIndex: 0,
                             explanation: "x ning qiymati 5.",
+                          },
+                          {
+                            id: "q2",
+                            text: "y = 2 + 3; print(y) nimani chiqaradi?",
+                            options: ["5", "23", "2", "3"],
+                            correctIndex: 0,
+                            explanation: "2 + 3 = 5.",
+                          },
+                          {
+                            id: "q3",
+                            text: "type(5) qaysi turga tegishli?",
+                            options: ["int", "str", "list", "dict"],
+                            correctIndex: 0,
+                            explanation: "5 butun son (int).",
                           },
                         ],
                       }),
@@ -477,7 +502,10 @@ Deno.test("W6-B3 FIX-P2-25: provider https:// enforcement and redacted cache err
         }),
       );
       assertEquals(res.status, 200);
+      const resBody = await res.json();
+      assertEquals(resBody.isDeterministicFallback, false, "Valid Gemini lesson must succeed after cache error");
       const joinedLogs = capturedLogs.join("\n");
+      assert(joinedLogs.includes("Cache check skipped"), "Cache error handler must emit redacted skip warning");
       assert(!joinedLogs.includes(secretDiag), "Cache error handler must never log raw error messages/secrets");
     } finally {
       mock.restore();

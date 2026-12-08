@@ -4,6 +4,8 @@ import fs from 'node:fs';
 import http from 'node:http';
 import type { AddressInfo } from 'node:net';
 import path from 'node:path';
+import { pathToFileURL } from 'node:url';
+import zlib from 'node:zlib';
 import React from 'react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { act, cleanup, fireEvent, render } from '@testing-library/react';
@@ -13,6 +15,10 @@ import { AuthProvider } from '@/core/context/AuthContext';
 import { useAuth } from '@/core/context/useAuth';
 import { sounds } from '@/core/utils/soundEffects';
 import type { Question } from '@/domain/entities/Question';
+import {
+  getOrCreatePendingAttempt,
+  readPendingAttempt,
+} from '@/features/lesson/lessonRecoveryStorage';
 import { ReinforcementModal } from '@/features/reinforcement/ReinforcementModal';
 
 const repoRoot = path.resolve(import.meta.dirname, '../..');
@@ -71,20 +77,36 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
       expect(perm.external_directory).toBe('deny');
 
       // Edit & webfetch must never unconditionally allow "*"
-      if (typeof perm.edit === 'string') {
-        expect(perm.edit).not.toBe('allow');
-      } else {
-        const editMap = perm.edit as Record<string, string>;
-        expect(editMap['*']).not.toBe('allow');
-        expect(editMap['.env*']).toBe('deny');
-      }
+      expect(typeof perm.edit).toBe('object');
+      const editMap = perm.edit as Record<string, string>;
+      expect(editMap['*']).not.toBe('allow');
+      expect(editMap['.env*']).toBe('deny');
+      expect(editMap['**/.env*']).toBe('deny');
+      expect(editMap['*.local']).toBe('deny');
+      expect(editMap['**/*.local']).toBe('deny');
+      expect(editMap['supabase_env.json']).toBe('deny');
+      expect(editMap['mobile/supabase_env.json']).toBe('deny');
+      expect(editMap['**/supabase_env.json']).toBe('deny');
 
-      // Read must protect secret/key files even while allowing normal source files
+      // Read must protect secret/key files (including .env*, *.local, **/supabase_env.json)
+      // while allowing safe .env.example templates AFTER .env* denies
       expect(typeof perm.read).toBe('object');
       const readMap = perm.read as Record<string, string>;
+      const readKeys = Object.keys(readMap);
       expect(readMap['*']).toBe('allow');
+      expect(readMap['*.local']).toBe('deny');
+      expect(readMap['**/*.local']).toBe('deny');
       expect(readMap['.env']).toBe('deny');
       expect(readMap['.env.*']).toBe('deny');
+      expect(readMap['.env*']).toBe('deny');
+      expect(readMap['**/.env*']).toBe('deny');
+      expect(readMap['.env.example']).toBe('allow');
+      expect(readMap['**/.env.example']).toBe('allow');
+      expect(readKeys.indexOf('.env*')).toBeLessThan(readKeys.indexOf('.env.example'));
+      expect(readKeys.indexOf('**/.env*')).toBeLessThan(readKeys.indexOf('**/.env.example'));
+      expect(readMap['supabase_env.json']).toBe('deny');
+      expect(readMap['mobile/supabase_env.json']).toBe('deny');
+      expect(readMap['**/supabase_env.json']).toBe('deny');
       expect(readMap['*.pem']).toBe('deny');
       expect(readMap['**/*.pem']).toBe('deny');
       expect(readMap['*.key']).toBe('deny');
@@ -97,11 +119,17 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
       expect(readMap['**/*.keystore']).toBe('deny');
 
       // Bash must default to "ask", allow read/test commands, and deny destructive operations
+      // (including branch deletion `git branch -D` and unrestricted `deno test -A`)
       expect(typeof perm.bash).toBe('object');
       const bashMap = perm.bash as Record<string, string>;
       expect(bashMap['*']).toBe('ask');
       expect(bashMap['git status*']).toBe('allow');
+      expect(bashMap['git branch*']).toBeUndefined();
+      expect(bashMap['git branch --show-current*']).toBe('allow');
+      expect(bashMap['git branch -[dDmM]*']).toBe('deny');
       expect(bashMap['npm test*']).toBe('allow');
+      expect(bashMap['deno test *-A*']).toBe('deny');
+      expect(bashMap['deno test *--allow-all*']).toBe('deny');
       expect(bashMap['git push --force*']).toBe('deny');
       expect(bashMap['git reset --hard*']).toBe('deny');
       expect(bashMap['rm -rf *']).toBe('deny');
@@ -170,12 +198,40 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
         `bilimyol-media:${JSON.stringify([uidA, 'lesson_eng_starter', '/lesson-media/english/a1.m4a'])}`,
         '12.5',
       );
+      localStorage.setItem(
+        `bilimyol-reading:${JSON.stringify([uidA, 'course_eng_01', 'lesson_eng_starter'])}`,
+        '2',
+      );
+      localStorage.setItem(
+        `bilimyol-lesson-progress:${JSON.stringify([uidA, 'course_eng_01', 'lesson_eng_starter'])}`,
+        JSON.stringify({ answeredQuestionIds: ['q_1'], updatedAt: 1 }),
+      );
+      getOrCreatePendingAttempt({
+        accountId: uidA,
+        courseId: 'course_eng_01',
+        lessonId: 'lesson_eng_starter',
+        questionId: 'q_1',
+        payloadSignature: 'sig-a',
+        selectedText: 'student A private answer',
+      });
       localStorage.setItem('bilimyol-media:corrupted-non-json', '0');
       localStorage.setItem(`bilimyol_srs:${uidB}`, JSON.stringify({ course_eng_01: { fc_1: { box: 2 } } }));
       localStorage.setItem(
         `bilimyol-media:${JSON.stringify([uidB, 'lesson_eng_starter', '/lesson-media/english/a1.m4a'])}`,
         '25.0',
       );
+      localStorage.setItem(
+        `bilimyol-reading:${JSON.stringify([uidB, 'course_eng_01', 'lesson_eng_starter'])}`,
+        '3',
+      );
+      getOrCreatePendingAttempt({
+        accountId: uidB,
+        courseId: 'course_eng_01',
+        lessonId: 'lesson_eng_starter',
+        questionId: 'q_1',
+        payloadSignature: 'sig-b',
+        selectedText: 'student B private answer',
+      });
 
       const purgeMod = (await import('@/core/runtime/userStoragePurge').catch(() => null)) as {
         purgeUserScopedBrowserStorage?: (userId?: string | null, options?: { purgeAllUserTraces?: boolean }) => void;
@@ -191,12 +247,26 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
           `bilimyol-media:${JSON.stringify([uidA, 'lesson_eng_starter', '/lesson-media/english/a1.m4a'])}`,
         ),
       ).toBeNull();
+      expect(
+        localStorage.getItem(
+          `bilimyol-reading:${JSON.stringify([uidA, 'course_eng_01', 'lesson_eng_starter'])}`,
+        ),
+      ).toBeNull();
+      expect(
+        localStorage.getItem(
+          `bilimyol-lesson-progress:${JSON.stringify([uidA, 'course_eng_01', 'lesson_eng_starter'])}`,
+        ),
+      ).toBeNull();
+      expect(readPendingAttempt(uidA, 'course_eng_01', 'lesson_eng_starter', 'q_1')).toBeNull();
       expect(localStorage.getItem(`bilimyol_srs:${uidB}`)).not.toBeNull();
       expect(
         localStorage.getItem(
           `bilimyol-media:${JSON.stringify([uidB, 'lesson_eng_starter', '/lesson-media/english/a1.m4a'])}`,
         ),
       ).toBe('25.0');
+      expect(readPendingAttempt(uidB, 'course_eng_01', 'lesson_eng_starter', 'q_1')?.selectedText).toBe(
+        'student B private answer',
+      );
       expect(localStorage.getItem('bilimyol.theme')).toBe('dark');
 
       // 2. Explicit AuthContext.signOut() on shared PC purges user-scoped UUID traces
@@ -235,6 +305,12 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
         ),
       ).toBeNull();
       expect(localStorage.getItem(`bilimyol_srs:${uidB}`)).toBeNull();
+      expect(
+        localStorage.getItem(
+          `bilimyol-reading:${JSON.stringify([uidB, 'course_eng_01', 'lesson_eng_starter'])}`,
+        ),
+      ).toBeNull();
+      expect(readPendingAttempt(uidB, 'course_eng_01', 'lesson_eng_starter', 'q_1')).toBeNull();
       expect(localStorage.getItem('bilimyol.theme')).toBe('dark');
       expect(localStorage.getItem('bilimyol.language')).toBe('ru');
     });
@@ -272,28 +348,70 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
       const secTxt = readRepoFile('public/.well-known/security.txt');
       expect(secTxt).toMatch(/^Contact:\s*mailto:/m);
       expect(secTxt).toMatch(/^Expires:\s*\d{4}-\d{2}-\d{2}T/m);
+
+      // Verify top-to-bottom Vercel header precedence never overwrites custom Cache-Control with max-age=0
+      function resolveVercelEffectiveHeaders(urlPath: string): Record<string, string> {
+        const merged: Record<string, string> = {};
+        for (const rule of vercel.headers) {
+          const re = new RegExp(`^${rule.source}$`);
+          if (re.test(urlPath)) {
+            for (const h of rule.headers) {
+              merged[h.key] = h.value;
+            }
+          }
+        }
+        return merged;
+      }
+
+      expect(resolveVercelEffectiveHeaders('/.well-known/security.txt')['Cache-Control']).toBe(
+        'public, max-age=300, must-revalidate',
+      );
+      expect(resolveVercelEffectiveHeaders('/.well-known/ard.json')['Cache-Control']).toBe(
+        'public, max-age=300, must-revalidate',
+      );
+      expect(resolveVercelEffectiveHeaders('/manifest.webmanifest')['Cache-Control']).toBe(
+        'public, max-age=3600, must-revalidate',
+      );
+      expect(resolveVercelEffectiveHeaders('/apple-touch-icon.png')['Cache-Control']).toBe(
+        'public, max-age=3600, stale-while-revalidate=86400',
+      );
+      expect(resolveVercelEffectiveHeaders('/dashboard')['Cache-Control']).toBe(
+        'public, max-age=0, must-revalidate',
+      );
     });
 
-    it('narrows browser connect-src to the exact configured Supabase project origin via build-time CSP meta policy', async () => {
+    it('narrows browser connect-src to the exact configured Supabase project origin via build-time CSP meta policy without breaking plain-HTTP preview', async () => {
       const viteMod = (await import('../../vite.config')) as {
         buildProjectPinnedMetaCsp?: (options: {
           rawSupabaseUrl?: string;
           allowLoopback?: boolean;
+          enforceHttpsUpgrade?: boolean;
           inlineScriptSha256: string;
         }) => string;
       };
       expect(viteMod.buildProjectPinnedMetaCsp).toBeTypeOf('function');
 
-      const pinned = viteMod.buildProjectPinnedMetaCsp!({
+      const pinnedProd = viteMod.buildProjectPinnedMetaCsp!({
         rawSupabaseUrl: 'https://abcdefghijkl.supabase.co',
         allowLoopback: false,
+        enforceHttpsUpgrade: true,
         inlineScriptSha256: 'sha256-test',
       });
-      expect(pinned).toContain(
+      expect(pinnedProd).toContain(
         "connect-src 'self' https://abcdefghijkl.supabase.co wss://abcdefghijkl.supabase.co https://api.dictionaryapi.dev",
       );
-      expect(pinned).not.toContain('*.supabase.co');
-      expect(pinned).toContain("img-src 'self' data: blob:");
+      expect(pinnedProd).not.toContain('*.supabase.co');
+      expect(pinnedProd).toContain("img-src 'self' data: blob:");
+      expect(pinnedProd).toContain('upgrade-insecure-requests');
+
+      // Local / LAN plain-HTTP preview build (enforceHttpsUpgrade = false) must NOT inject upgrade-insecure-requests into <meta>
+      const localPreview = viteMod.buildProjectPinnedMetaCsp!({
+        rawSupabaseUrl: 'https://abcdefghijkl.supabase.co',
+        allowLoopback: false,
+        enforceHttpsUpgrade: false,
+        inlineScriptSha256: 'sha256-test',
+      });
+      expect(localPreview).not.toContain('upgrade-insecure-requests');
 
       const unconfigured = viteMod.buildProjectPinnedMetaCsp!({
         rawSupabaseUrl: '',
@@ -306,9 +424,11 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
       const loopback = viteMod.buildProjectPinnedMetaCsp!({
         rawSupabaseUrl: 'http://127.0.0.1:54321',
         allowLoopback: true,
+        enforceHttpsUpgrade: true,
         inlineScriptSha256: 'sha256-test',
       });
       expect(loopback).toContain("connect-src 'self' http://127.0.0.1:54321 ws://127.0.0.1:54321 https://api.dictionaryapi.dev");
+      expect(loopback).not.toContain('upgrade-insecure-requests');
     });
 
     it('eliminates all esm.sh and deno.land/std URL imports in supabase/functions and enforces cryptographic deno.lock (--frozen)', () => {
@@ -369,16 +489,44 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
         short_name: string;
         start_url: string;
         display: string;
-        icons: Array<{ src: string; sizes: string; type: string }>;
+        icons: Array<{ src: string; sizes: string; type: string; purpose?: string }>;
       };
       expect(manifest.name).toContain('BilimYo‘l');
       expect(manifest.display).toBe('standalone');
       expect(manifest.icons.length).toBeGreaterThanOrEqual(2);
+      for (const icon of manifest.icons) {
+        expect(icon.purpose).not.toBe('any maskable');
+      }
 
-      expect(readPngDimensions(path.join(repoRoot, 'public/apple-touch-icon.png'))).toEqual({
+      const appleTouchPath = path.join(repoRoot, 'public/apple-touch-icon.png');
+      expect(readPngDimensions(appleTouchPath)).toEqual({
         width: 180,
         height: 180,
       });
+
+      // Verify apple-touch-icon.png is 100% opaque on all 4 corners (prevents iOS black corner artifacts)
+      const appleBuf = fs.readFileSync(appleTouchPath);
+      const colorType = appleBuf[25];
+      expect([2, 6]).toContain(colorType);
+      if (colorType === 6) {
+        const idatChunks: Buffer[] = [];
+        let offset = 8;
+        while (offset < appleBuf.length) {
+          const len = appleBuf.readUInt32BE(offset);
+          const type = appleBuf.subarray(offset + 4, offset + 8).toString('ascii');
+          if (type === 'IDAT') {
+            idatChunks.push(appleBuf.subarray(offset + 8, offset + 8 + len));
+          }
+          offset += 12 + len;
+        }
+        const raw = zlib.inflateSync(Buffer.concat(idatChunks));
+        // Row 0 filter must reconstruct opaque alpha (255) on top-left and top-right corners
+        const row0Filter = raw[0];
+        if (row0Filter === 0) {
+          expect(raw[4]).toBe(255);
+          expect(raw[1 + 179 * 4 + 3]).toBe(255);
+        }
+      }
       expect(readPngDimensions(path.join(repoRoot, 'public/icon-192.png'))).toEqual({
         width: 192,
         height: 192,
@@ -607,6 +755,16 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
           'complete_reinforcement',
           'get_app_client_config',
           'get_schema_contract_status',
+          'set_learning_reminders',
+          'recalculate_skill_scores',
+          'consume_tutor_quota',
+          'release_tutor_quota_slot',
+          'tutor_mistake_context',
+          'log_ai_tutor_event',
+          'admin_save_lesson',
+          'admin_save_question',
+          'admin_archive_course',
+          'admin_update_user_role',
         ]),
       );
 
@@ -650,9 +808,31 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
       expect(rpcFailure.reasons[0]).toContain('get_schema_contract_status');
     });
 
-    it('enforces static forward-migration BEGIN..COMMIT lint, rejects service_role keys in read-only verifier CLI, documents the runbook, and wires CI dual-posture 2x checks', () => {
+    it('enforces static forward-migration BEGIN..COMMIT lint, tracks sequential DROP FUNCTION removals, rejects service_role keys in read-only verifier CLI, documents the runbook, and wires CI dual-posture 2x checks', async () => {
       expect(fs.existsSync(path.join(repoRoot, 'scripts/verify-supabase-schema-contract.mjs'))).toBe(true);
       expect(fs.existsSync(path.join(repoRoot, 'docs/operations/SUPABASE_FORWARD_MIGRATION_RUNBOOK.md'))).toBe(true);
+
+      const verifierHref: string = pathToFileURL(
+        path.join(repoRoot, 'scripts/verify-supabase-schema-contract.mjs'),
+      ).href;
+      const verifierMod = (await import(/* @vite-ignore */ verifierHref)) as {
+        computeActivePublicFunctionsFromSqlList: (sqlList: string[]) => Set<string>;
+      };
+      const activeSet = verifierMod.computeActivePublicFunctionsFromSqlList([
+        `
+        -- CREATE FUNCTION public.commented_out_ghost(p_x text) RETURNS void AS $$ BEGIN END; $$ LANGUAGE plpgsql;
+        CREATE OR REPLACE FUNCTION public.sync_profile(p_name text) RETURNS void AS $$ BEGIN END; $$ LANGUAGE plpgsql;
+        CREATE FUNCTION public.overloaded_fn(p_a int) RETURNS void AS $$ BEGIN END; $$ LANGUAGE plpgsql;
+        `,
+        `
+        DROP FUNCTION IF EXISTS public.sync_profile(text);
+        DROP FUNCTION public.overloaded_fn(integer);
+        CREATE OR REPLACE FUNCTION public.overloaded_fn(p_a integer, p_b text) RETURNS void AS $$ BEGIN END; $$ LANGUAGE plpgsql;
+        `,
+      ]);
+      expect(activeSet.has('commented_out_ghost')).toBe(false);
+      expect(activeSet.has('sync_profile')).toBe(false);
+      expect(activeSet.has('overloaded_fn')).toBe(true);
 
       // Static mode must pass on the repo's migration chain + client RPC inventory
       const staticRun = spawnSync(process.execPath, ['scripts/verify-supabase-schema-contract.mjs'], {

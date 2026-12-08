@@ -208,16 +208,18 @@ BEGIN
     v_status->>'schema_version' = '20261212000100'
     AND (v_status->>'required_rpcs_present')::boolean = true
     AND (v_status->>'required_views_present')::boolean = true
+    AND (v_status->>'required_tables_present')::boolean = true
     AND jsonb_array_length(v_status->'missing_contracts') = 0,
-    'anon get_schema_contract_status reports healthy 20261212000100 contract with 0 missing contracts'
+    'anon get_schema_contract_status reports healthy 20261212000100 contract across all 26 RPCs, 5 views, and Wave 1-6 tables/columns'
   );
 END;
 $$;
 RESET ROLE;
 
--- Simulate view security_barrier drift inside a savepoint and verify detection
+-- Simulate view security_barrier drift and RPC signature drift inside savepoints and verify detection
 SAVEPOINT sp_drift_probe;
 ALTER VIEW public.learner_lessons RESET (security_barrier);
+DROP FUNCTION public.set_learning_reminders(boolean);
 SET LOCAL ROLE authenticated;
 DO $$
 DECLARE
@@ -226,8 +228,10 @@ BEGIN
   v_status := public.get_schema_contract_status();
   PERFORM pg_temp.assert_w6_b3(
     (v_status->>'required_views_present')::boolean = false
-    AND v_status->'missing_contracts' @> '["view_security_barrier:public.learner_lessons"]'::jsonb,
-    'get_schema_contract_status detects missing security_barrier on public.learner_lessons fail-closed'
+    AND (v_status->>'required_rpcs_present')::boolean = false
+    AND v_status->'missing_contracts' @> '["view_security_barrier:public.learner_lessons"]'::jsonb
+    AND v_status->'missing_contracts' @> '["rpc:public.set_learning_reminders(boolean)"]'::jsonb,
+    'get_schema_contract_status detects missing security_barrier and missing RPC signature fail-closed'
   );
 END;
 $$;

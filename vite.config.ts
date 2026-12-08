@@ -205,6 +205,7 @@ function resolveBuildTimestamp(): string {
 export function buildProjectPinnedMetaCsp(options: {
   rawSupabaseUrl?: string;
   allowLoopback?: boolean;
+  enforceHttpsUpgrade?: boolean;
   inlineScriptSha256: string;
 }): string {
   const trimmedUrl = (options.rawSupabaseUrl ?? '').trim();
@@ -238,7 +239,7 @@ export function buildProjectPinnedMetaCsp(options: {
     "base-uri 'self'",
     "form-action 'self'",
   ];
-  if (!options.allowLoopback) {
+  if (options.enforceHttpsUpgrade === true && !options.allowLoopback) {
     directives.push('upgrade-insecure-requests');
   }
   return directives.join('; ');
@@ -263,6 +264,7 @@ function bilimyolProjectPinnedCspPlugin(mode: string, rootDir = ROOT_DIR): Plugi
       const cspContent = buildProjectPinnedMetaCsp({
         rawSupabaseUrl,
         allowLoopback,
+        enforceHttpsUpgrade: explicitProdEnv,
         inlineScriptSha256: inlineSha,
       });
       const escaped = cspContent.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
