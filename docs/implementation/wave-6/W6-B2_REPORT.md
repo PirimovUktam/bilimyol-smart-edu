@@ -10,7 +10,8 @@
 - **Code Commits:**
   1. `5bb0a6b987a9da4988145ffbe03b313d303210d5` — `feat(w6-b2): remediate FIX-P1-54 iOS privacy manifest, stable SDK pin, AAB/iOS CI, and min_supported_build gate` (`23` files, `+1,881 / -29`)
   2. `74215c7211ad576e150058de74209073980234e4` — `fix(w6-b2): address all Round 1 review findings (3.47.9 lock parity, jarsigner AAB check, SQL-Dart URL parity, sticky force-update gate)` (`20` files, `+701 / -151`)
-- **Batch Verdict:** **`FIXED_LOCAL`** *(unanimous **`3 / 3 APPROVE`** independent Round 2 review; real Apple signing credentials, Universal Links/App Links `.well-known` certs, and live `macos-latest` GitHub Actions execution remain honestly **`BLOCKED` / `UNVERIFIED`** as documented in §3).*
+- **Batch Verdict:** **`FIXED_LOCAL`** *(unanimous **`3 / 3 APPROVE`** independent Round 2 review; real Apple signing credentials and Universal Links/App Links `.well-known` certs remain honestly **`BLOCKED` / `UNVERIFIED`** as documented in §3).*
+- **Round 3 (live CI, Draft PR [`#19`](https://github.com/PirimovUktam/bilimyol-smart-edu/pull/19)):** **W6-B2 integration verification `GREEN`** — GitHub Actions Run [`#48130935720`](https://github.com/PirimovUktam/bilimyol-smart-edu/actions/runs/48130935720) on `6608b433fb7f93f8d4a124d7530452d740484b2e`: `7 / 7` jobs `success`, including the real `macos-latest` unsigned iOS release build. `mobile-release` only passed its credential gate (`BLOCKED — RELEASE SIGNING CREDENTIALS MISSING`); `FIX-P0-26` stays `BLOCKED`. See §7.
 
 ---
 
@@ -48,8 +49,8 @@ No credentials, Team IDs, certificates, or keystore fingerprints were fabricated
 | **Apple `DEVELOPMENT_TEAM`, Distribution Cert & Provisioning Profile** | **`BLOCKED`** *(external credentials)* | Requires real Apple Developer Program account (`10`-char Team ID, Apple Distribution `.p12`, App Store Connect profile for `uz.bilimyol.mobile`). Provide via gitignored `mobile/ios/Flutter/Signing.xcconfig` (scope manual overrides with `[config=Release]`) or CI `xcodebuild` export options outside version control. |
 | **iOS Universal Links (`public/.well-known/apple-app-site-association`)** | **`BLOCKED`** *(external Apple Team ID)* | Deliberately **NOT** published in `public/.well-known/` with a fake `<TEAMID>.uz.bilimyol.mobile` placeholder (only valid `agent-card.json` and `ard.json` exist). Once real Team ID exists, publish `application/json` AASA matching `/callback`, `/auth/callback`, `/reset-password` and add `applinks:bilimyol.uz` to `Runner.entitlements`. |
 | **Android App Links (`public/.well-known/assetlinks.json`)** | **`BLOCKED`** *(external keystore SHA-256; `FIX-P0-26`)* | Deliberately **NOT** published in `public/.well-known/` with a fake certificate fingerprint. Extract real SHA-256 from the production Play App Signing certificate (`FIX-P0-26`) before publishing. |
-| **Local macOS / Xcode `flutter build ios --release --no-codesign`** | **`UNVERIFIED` locally** *(Windows host)* | Host OS is Windows (no macOS/Xcode/`plutil`). Verified structurally via Python `plistlib`, balanced `project.pbxproj` parser (`62` unique UUIDs, `0` duplicates), and SwiftPM iOS deployment-target audit (`.iOS("12.0")`–`13.0`). Live compilation is wired into GitHub Actions `mobile-ios-build` (`macos-latest`, `Flutter 3.47.9` `stable`). |
-| **Live GitHub Actions CI for `W6-B2` (`Flutter 3.47.9` `stable`)** | **`UNVERIFIED` on runner** *(branch push only)* | Verified `18/18` SDK dependency specs directly against tag `3.47.9` + `@Deprecated` count parity (`583 == 583`, `material/` `165 == 165`) + local `actionlint v1.7.12` `EXIT=0`. Live runner execution activates when a PR is opened from `fix/wave-6-b2-apple-platform-readiness`. |
+| **Local macOS / Xcode `flutter build ios --release --no-codesign`** | **`UNVERIFIED` locally** *(Windows host)*; **`VERIFIED` on GitHub `macos-latest` runner** (Round 3, §7.5) | Host OS is Windows (no macOS/Xcode/`plutil`). Verified structurally via Python `plistlib`, balanced `project.pbxproj` parser (`62` unique UUIDs, `0` duplicates), and SwiftPM iOS deployment-target audit (`.iOS("12.0")`–`13.0`). Live unsigned compilation passed in Run [`#48130935720`](https://github.com/PirimovUktam/bilimyol-smart-edu/actions/runs/48130935720/job/147710568428) (`Runner.app` `33.2MB`). |
+| **Live GitHub Actions CI for `W6-B2` (`Flutter 3.47.9` `stable`)** | **`GREEN`** *(Round 3, Draft PR `#19`)* | Run [`#48130935720`](https://github.com/PirimovUktam/bilimyol-smart-edu/actions/runs/48130935720) on `6608b43`: `7/7` jobs `success`. See §7. |
 | **Production Android Release Keystore (`FIX-P0-26`)** | **`BLOCKED`** *(unchanged from `W0-B4`)* | Missing `ANDROID_KEYSTORE_*` / `SUPABASE_*` GitHub Secrets. Local Gradle release build fails closed without keystore; ephemeral `$env:TEMP` QA keystore `.aab` dry-run succeeded (`69.41 MB`) and was deleted immediately. |
 | **Third-Party Crash Reporting SDK (Sentry / Crashlytics)** | **`UNVERIFIED` / external vendor** | Local `FlutterError.onError`, `PlatformDispatcher.instance.onError`, and `ErrorWidget.builder` hooks are already active (`FIX-P1-36`, `global_error_boundary.dart`). Third-party DSN / Firebase project credentials are not fabricated. |
 
@@ -95,3 +96,87 @@ No credentials, Team IDs, certificates, or keystore fingerprints were fabricated
 - **`0 / 121` `VERIFIED_STAGING`**, **`0 / 121` `VERIFIED_PRODUCTION`**
 - **Baseline Score:** **`49.28 / 100` (`NO-GO`)** preserved unchanged.
 - **Next Batch:** **`W6-B3`** (`FIX-P1-13`, `FIX-P2-07`, `FIX-P2-24`, `FIX-P2-25`, `FIX-P3-06`, `FIX-P3-08`) — not started here.
+
+---
+
+## 7. Round 3 — Live CI Failures, Fixes and macOS iOS Build (Draft PR `#19`)
+
+Draft PR [`#19`](https://github.com/PirimovUktam/bilimyol-smart-edu/pull/19) (`fix/wave-6-b2-apple-platform-readiness` → `fix/wave-6-b1-product-integrity`) is used only for integration CI. It is not merged. `main` (`d14bb6a70776ff13e037e6dbdd2fd3302b9a2083`) is untouched. No staging or production deploy was made, and no migration was applied to a staging or production database.
+
+### 7.1 Previous failure — Run [`#48094345106`](https://github.com/PirimovUktam/bilimyol-smart-edu/actions/runs/48094345106) on `ed703c6`
+
+| Job | Result | Root cause |
+|---|---|---|
+| `mobile-test` | `failure` | Flutter `3.47.9` (Dart `3.13.7`) analyzer `--fatal-infos` reported 3 × `unawaited_return_in_try_block`: `supabase_learner_repository.dart:1255:9` (`_submitServerAnswer`), `supabase_ai_tutor_service.dart:271:7` (`_fallbackService.explainMistake`), `:383:7` (`_fallbackService.generateLesson`). A future returned without `await` inside `try` lets its async error bypass `catch`. |
+| `supabase-journey` | `failure` | First signup confirmation showed `Hisobni tasdiqlab bo‘lmadi` with **zero** backend `>=400` responses. Root cause: on `/callback`, `completeAuthCallback`'s authoritative `fetchProfile` was superseded by a newer same-account read (supabase-js `detectSessionInUrl` `INITIAL_SESSION` / `SIGNED_IN` listener or `initAuth`). `fetchProfile` returns `null` for a superseded read without an error, and the callback mapped that `null` to `reason: 'failed'`. The failure is order-dependent, so W6-B1 runs passed. |
+| `web` | `cancelled` | Infrastructure: `apt-get install ffmpeg` on the new `ubuntu26/20261129.15` image took 38 min (15:30:55 → 16:09:05), so the job hit `timeout-minutes: 40`. Not a code defect; it did not recur. |
+| `mobile-ios-build`, `mobile-release` | `skipped` | `needs: mobile-test`. |
+
+### 7.2 Fixes (`ed703c6..6608b43`, fast-forward pushes only)
+
+| Commit | Change |
+|---|---|
+| `1d8e294d58f279051fa0fc11ab51f72853cd8881` | Mobile: `return await` at the 3 analyzer sites; error mapping, demo-only deterministic fallback and remote no-fallback semantics unchanged. Optional `@visibleForTesting fallbackService` constructor seam. No lint disabled, no `ignore`. Flutter `3.47.9` `pub get` migration of `mobile/analysis_options.yaml` (excludes only `build/**` and the 6 platform host folders; `0` tracked `.dart` files there). New `mobile/test/features/w6_b2_async_try_error_handling_test.dart` (`10` tests). First web attempt: bounded profile re-read. |
+| `37d8ce259df7e33df5f972c8c3defcbac97379e6` | Web: replaced the re-read loop (Adversarial QA `REQUEST_CHANGES`) with read ownership. `completeAuthCallback` claims `callbackProfileOwner` synchronously with `activeUserId`; same-account listener events and `initAuth` skip their competing read; ownership is released in `finally`. One read; real errors are never swallowed or retried. |
+| `05fe993dbb45013cdcfa4bba8129ce490080421b` | Web: ownership is cleared on account change, `invalidatePendingAuth` (sign-out / `clearAuthState`) and `beginAuthAction`; the listener skip also requires `!changedAccount`. An A-B-A switch still loads A's profile. |
+| `6608b433fb7f93f8d4a124d7530452d740484b2e` | Test robustness: Run [`#48125888520`](https://github.com/PirimovUktam/bilimyol-smart-edu/actions/runs/48125888520) failed `tests/e2e/w4-b2-auth-callback-switch.mjs:536` before any auth step. An instant `isVisible()` probe ran before the lazy `ProductTourView` rendered. It now races both entry CTAs, like `tests/e2e/supabase.mjs`. No assertion changed. |
+
+The `/callback` race is documented as **integration hardening**. It is separate from `FIX-P1-54` and does not change the 121-finding ledger. The backend `>=400` gate in `tests/e2e/supabase.mjs` is unchanged.
+
+### 7.3 Regression tests
+
+- **Flutter** `w6_b2_async_try_error_handling_test.dart` (`10/10`): server RPC `500` → `PostgrestException` with exactly one RPC call and no local success; async `ArgumentError` rethrown with no RPC; signed-out learner → auth error; demo no-payload fallback used once; deterministic fallback error routed through `catch` and surfaced (`explainCalls == 2`, `lessonCalls == 2`); demo transport failure → fallback once; demo HTTP `500` and remote `503` keep localized mapping with `0` fallback calls. Without the fix, the fallback-error tests fail (`Expected: <2>, Actual: <1>`).
+- **Web** `src/__tests__/W6B2AuthCallbackProfileRace.test.tsx` (`6/6`): `INITIAL_SESSION` + `SIGNED_IN` + `TOKEN_REFRESHED` mid-read → `authenticated` with one profile read; mount-time `initAuth` race → one read; account switch → `failed`, reads `[callback, other]`, no callback profile attached; real read error → not retried, message contains `Profilni serverdan o‘qib bo‘lmadi`; A-B-A → reads `[A, B, A]`, final profile A; ownership released afterwards. The race cases fail on `ed703c6` (`{ status: 'error', reason: 'failed' }`, the exact CI symptom) and on `1d8e294`.
+
+### 7.4 Local verification (Windows host, Flutter `3.47.9` stable, revision `c197ca5199`, Dart `3.13.7`)
+
+| Check | Result |
+|---|---|
+| `flutter pub get --enforce-lockfile` | `PASS` |
+| `flutter analyze --fatal-infos` | `PASS` (`No issues found!`) |
+| `flutter test --coverage` | `PASS` (`751` passed, `2` skipped) |
+| `node scripts/check-lcov-floor.mjs mobile/coverage/lcov.info 87` | `PASS` (`87.98%`, `18735/21295` lines, `119` files) |
+| `npm run typecheck`, `npm run typecheck:tests`, `npm run lint` | `PASS` (`0` warnings, `0` errors) |
+| Auth / callback Vitest (`W6B2AuthCallbackProfileRace`, `w4_b2_web_auth_state_placement`, `W0B3AuthSessionAndRecoveryIsolation`) | `PASS` (`26/26`) |
+| W6-B2 contract `W6B2StoreReadinessContract.test.ts` | `PASS` |
+| Full `npm run test:coverage` on Windows | `2` timing-only failures under parallel load (`w6_b1_ci_and_test_integrity` `15000ms` timeout; `EnglishTier5ComponentHarness`), different per run; both pass in isolation (`74/74`). The Linux CI `web` job is green. |
+| `node tests/e2e/w4-b2-auth-callback-switch.mjs` | `PASS` (Scenario A; Scenario B & C) |
+| PostgreSQL `17.11` migration `#44` regression (`cloud_default` + `legacy_grants`) | `PASS` — `44/44` migrations × 2, `#44` 2× idempotency (`7:9` preserved), `25/25` SQL suites × 2 = **`50/50`** |
+| `actionlint 1.7.12` on `.github/workflows/ci.yml` | `PASS` (`EXIT=0`) |
+
+### 7.5 Live GitHub Actions — final Run [`#48130935720`](https://github.com/PirimovUktam/bilimyol-smart-edu/actions/runs/48130935720) on `6608b43` (`success`)
+
+| Job | Result | Duration | URL |
+|---|---|---|---|
+| `workflow-lint` | `success` | 0.1 min | [job](https://github.com/PirimovUktam/bilimyol-smart-edu/actions/runs/48130935720/job/147706614783) |
+| `web` | `success` | 12.6 min | [job](https://github.com/PirimovUktam/bilimyol-smart-edu/actions/runs/48130935720/job/147706615302) |
+| `edge-functions` | `success` | 0.2 min | [job](https://github.com/PirimovUktam/bilimyol-smart-edu/actions/runs/48130935720/job/147706615387) |
+| `supabase-journey` | `success` (`10/10` journeys `PASS`, no unexpected backend `>=400`; Flutter local Supabase `3` passed, `1` skipped) | 4.0 min | [job](https://github.com/PirimovUktam/bilimyol-smart-edu/actions/runs/48130935720/job/147706615228) |
+| `mobile-test` | `success` | 5.5 min | [job](https://github.com/PirimovUktam/bilimyol-smart-edu/actions/runs/48130935720/job/147706615552) |
+| `mobile-ios-build` | `success` | 6.6 min | [job](https://github.com/PirimovUktam/bilimyol-smart-edu/actions/runs/48130935720/job/147710568428) |
+| `mobile-release` | `success` — credential gate only: `BLOCKED — RELEASE SIGNING CREDENTIALS MISSING`; no APK/AAB built | 0.1 min | [job](https://github.com/PirimovUktam/bilimyol-smart-edu/actions/runs/48130935720/job/147710568507) |
+
+**Real macOS iOS build** (`macos-latest` → image `macos-26-arm64/20261130.0538`): `plutil -lint` `ios/Runner/Info.plist: OK`, `ios/Runner/PrivacyInfo.xcprivacy: OK`; `flutter pub get --enforce-lockfile` passed; `flutter build ios --release --no-codesign` → `Xcode build done. 151.1s`, `✓ Built build/ios/iphoneos/Runner.app (33.2MB)`; `build/ios/iphoneos/Runner.app/PrivacyInfo.xcprivacy: OK`; the `CFBundleIdentifier=uz.bilimyol.mobile` and `ITSAppUsesNonExemptEncryption=false` checks passed. The build is unsigned; it is not an App Store or TestFlight artifact.
+
+Intermediate runs, for the record:
+- Run [`#48122551725`](https://github.com/PirimovUktam/bilimyol-smart-edu/actions/runs/48122551725) on `1d8e294`: `mobile-test`, `supabase-journey`, `web`, `edge-functions`, `workflow-lint` and `mobile-release` (gate only) `success`; `mobile-ios-build` was queued and then cancelled by the next push (`cancel-in-progress`).
+- Run [`#48125888520`](https://github.com/PirimovUktam/bilimyol-smart-edu/actions/runs/48125888520) on `05fe993`: `web` `failure` (the E2E entry race fixed in `6608b43`); `mobile-ios-build` `cancelled` after 15 min with annotation `The job was not acquired by Runner of type hosted even after multiple attempts` (GitHub macOS arm64 capacity, no steps executed). All other jobs passed.
+
+### 7.6 Independent review (Round 3)
+
+| Track | Subagent | `1d8e294` | Final delta (`37d8ce2`, `05fe993`, `6608b43`) |
+|---|---|---|---|
+| Architecture (`code-reviewer`) | `abf91ed5-0739-4147-9f78-963086da603f` | `APPROVE` (`0` Crit, `0` Maj, `4` Min) | `APPROVE` (`0` Crit, `0` Maj) |
+| Security & Data Integrity (`spec-reviewer`) | `af0fcb53-9fee-4d70-b8be-af03ee56ce9c` | `APPROVE` (`0` Crit, `0` Maj, `3` Min) | `APPROVE`; its stale-owner Minor was fixed in `05fe993` |
+| Adversarial QA (`final-reviewer`) | `0cb570f5-6ef7-4df7-a2e5-77928b019c5b` | `REQUEST_CHANGES` (`2` Maj: staggered 3-way supersession could exhaust the re-reads; superseded real errors swallowed and retried) | `APPROVE`; both Majors `ADDRESSED`; `6608b43` adds no assertion weakening |
+
+No Critical or Major finding remains open.
+
+### 7.7 Remaining risks
+
+- **`FIX-P0-26` stays `BLOCKED`.** Android production keystore and Apple Developer signing credentials are not configured. No placeholder or fake secrets were added.
+- **Accepted Minor:** in demo mode only, if the deterministic fallback itself throws, the `catch` calls it a second time and the raw error surfaces. The fallback is local, pure and synchronous. Tests pin this behaviour.
+- **Not owner-aware:** `refreshProfile` is used only by `lessonSubmissionRunner.ts:402`, never during `/callback`. If it were called mid-callback, the result would fail closed, as before.
+- **CI infrastructure:** `macos-latest` arm64 capacity can delay or cancel `mobile-ios-build` before any step runs (seen in `#48125888520`). The ubuntu26 apt mirror slowness seen in `#48094345106` did not recur.
+- **Local Windows only:** the full Vitest suite shows load-dependent timeouts under parallel execution. These are not reproduced on Linux CI.
+- **Staging / production:** `UNVERIFIED`. Baseline score `49.28 / 100` (`NO-GO`) is preserved.
