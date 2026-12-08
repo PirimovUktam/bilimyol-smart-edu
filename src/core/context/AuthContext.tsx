@@ -27,6 +27,7 @@ import {
 } from '@/core/runtime/sessionReset';
 import { isDemoRuntimeActive, isWebDemoModeAllowed, setDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import { clearTutorHistory } from '@/core/runtime/tutorHistory';
+import { purgeUserScopedBrowserStorage } from '@/core/runtime/userStoragePurge';
 import { authError } from '@/core/utils/authErrors';
 import { parseAuthCallbackLocation, type ParsedAuthCallbackParams } from '@/core/utils/authCallback';
 import {
@@ -274,13 +275,17 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     callbackProfileOwner.current = null;
   }, []);
 
-  const clearAuthState = useCallback(() => {
+  const clearAuthState = useCallback((options?: { purgeAllUserTraces?: boolean }) => {
+    const departingUserId = activeUserId.current ?? profileRef.current?.id ?? null;
     invalidatePendingAuth();
     activeUserId.current = null;
     activeSessionRef.current = null;
     setDemoRuntimeActive(false);
     storeDemoProfile(null);
     clearSessionStores();
+    purgeUserScopedBrowserStorage(departingUserId, {
+      purgeAllUserTraces: options?.purgeAllUserTraces === true,
+    });
     setUser(null);
     setSession(null);
     setProfile(null);
@@ -290,6 +295,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   }, [clearSessionStores, invalidatePendingAuth, setRecoveryUser]);
 
   const beginAuthAction = useCallback((email: string) => {
+    const departingUserId = activeUserId.current ?? profileRef.current?.id ?? null;
     const request = ++authAction.current;
     authRevision.current++;
     profileRequest.current++;
@@ -299,7 +305,10 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     pendingAuth.current = { request, email: email.toLowerCase().trim() };
     authOperations.current.set(request, pendingAuth.current.email);
     // A previous account's data must not render while another login is pending.
-    if (activeUserId.current || profileRef.current) clearSessionStores();
+    if (departingUserId) {
+      clearSessionStores();
+      purgeUserScopedBrowserStorage(departingUserId);
+    }
     activeUserId.current = null;
     activeSessionRef.current = null;
     setUser(null);
@@ -464,7 +473,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         )) return;
         authRevision.current++;
         if (event === 'SIGNED_OUT' || !newSession?.user) {
-          clearAuthState();
+          clearAuthState({ purgeAllUserTraces: event === 'SIGNED_OUT' });
           return;
         }
 
@@ -488,10 +497,16 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
           setRecoveryUser(null);
         }
         if (changedAccount) {
+          const previousUserId = activeUserId.current ?? profileRef.current?.id ?? null;
           profileRequest.current++;
           // Any in-flight /callback read is superseded by this account change.
           callbackProfileOwner.current = null;
-          if (activeUserId.current || isDemoRuntimeActive()) clearSessionStores();
+          if (previousUserId || isDemoRuntimeActive()) {
+            clearSessionStores();
+            if (previousUserId && previousUserId !== newSession.user.id) {
+              purgeUserScopedBrowserStorage(previousUserId);
+            }
+          }
           setProfile(null);
         }
         activeUserId.current = newSession.user.id;
@@ -772,7 +787,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
 
   const signOut = useCallback(async (scope: 'local' | 'global' = 'local') => {
     if (!isSupabaseConfigured || isDemoModeRef.current) {
-      clearAuthState();
+      clearAuthState({ purgeAllUserTraces: true });
       return;
     }
     const request = authAction.current;
@@ -790,7 +805,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       }
     } finally {
       if (authAction.current === request) {
-        clearAuthState();
+        clearAuthState({ purgeAllUserTraces: true });
       }
       if (signingOut.current === request) {
         signingOut.current = null;
@@ -1067,6 +1082,12 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         setRecoveryUser(recoveryState.recoveryUserId);
 
         const callbackUserId = resolvedSession.user.id;
+        const previousCallbackUserId = activeUserId.current ?? profileRef.current?.id ?? null;
+        if (previousCallbackUserId && previousCallbackUserId !== callbackUserId) {
+          clearSessionStores();
+          purgeUserScopedBrowserStorage(previousCallbackUserId);
+          setProfile(null);
+        }
         activeUserId.current = callbackUserId;
         // Claim the profile read synchronously with activeUserId so a later
         // same-account SIGNED_IN / INITIAL_SESSION / initAuth read cannot
@@ -1120,7 +1141,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       callbackInFlightRef.current.set(parsed.signature, promise);
       return promise;
     },
-    [clearClearedRecovery, fetchProfile, getActiveClearedRecovery, getStoredRecoveryUserId, setRecoveryUser],
+    [clearClearedRecovery, clearSessionStores, fetchProfile, getActiveClearedRecovery, getStoredRecoveryUserId, setRecoveryUser],
   );
 
   const setDemoUser = useCallback(() => {

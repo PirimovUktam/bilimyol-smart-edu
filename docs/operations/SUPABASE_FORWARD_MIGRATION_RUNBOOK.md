@@ -1,0 +1,76 @@
+# BilimYo‘l Smart Edu — Supabase Forward-Only Migration & Pre-Cutover Schema Verification Runbook (`FIX-P1-13` & `FIX-P2-24`)
+
+## 1. Purpose & Scope
+
+This runbook prevents production/staging schema drift between the deployed Web (`Vercel`) and Mobile (`Android` / `iOS`) clients and the hosted Supabase PostgreSQL database (`FIX-P1-13`), and enforces atomic, forward-only, `2x`-idempotent SQL deployments (`FIX-P2-24`).
+
+- **Current Expected Client Schema Contract Version:** `20261212000100` (`Migration #45`, `W6-B3`).
+- **Historical Audit Baseline Observation (`AUDIT.md`):** Prior to Wave 0–6 remediation, `AUDIT.md` recorded the hosted Supabase DB at `20261018000001` (`Migration #19`). Deploying client builds expecting `20261106+` / `20261212000100` RPCs (`get_math_progression`, `advance_placement`, `get_app_client_config`, `get_schema_contract_status`, `submit_ai_practice_attempt`) without first applying forward migrations `#20..#45` will cause PostgREST `PGRST202` (`404`) or signature errors.
+- **Verification Posture:** Until an authorized operator with staging/production environment variables runs the read-only verifier below, hosted Supabase Cloud parity remains strictly recorded as **`UNVERIFIED`**.
+
+---
+
+## 2. Strictly Read-Only Pre-Cutover Drift Check (Zero Writes, Public Anon Key Only)
+
+Before promoting any Web preview build or publishing Mobile binaries, verify the target Supabase project using **only** its public `anon` / publishable key (**never** pass `service_role` or `sb_secret_*`; the script refuses privileged keys fail-closed before making any network call):
+
+```bash
+npm run verify:schema-contract -- \
+  --live \
+  --url "https://<project-ref>.supabase.co" \
+  --anon-key "<public-anon-or-publishable-key>"
+```
+
+What `--live` verifies (read-only HTTP `GET`/`POST` only, zero table mutations):
+1. `GET /rest/v1/` (`Accept: application/openapi+json`) exposes every required public RPC (`advance_placement`, `get_math_progression`, `can_open_math_lesson`, `submit_answer_attempt`, `submit_ai_practice_attempt`, `complete_lesson`, `complete_reinforcement`, `get_mistake_feedback`, `record_session_heartbeat`, `record_learning_activity`, `save_course_learning_plan`, `get_completed_roadmap_node_ids`, `get_app_client_config`, `get_schema_contract_status`) and learner view (`learner_lessons`, `learner_questions`, `learner_generated_lessons`).
+2. `POST /rest/v1/rpc/get_schema_contract_status` returns HTTP `200` with:
+   - `schema_version >= "20261212000100"`
+   - `required_rpcs_present === true`
+   - `required_views_present === true` (including `security_barrier=true` on owner-executed views)
+   - `missing_contracts === []`
+
+If the command exits non-zero, **STOP CUTOVER** and complete Section 3 first.
+
+---
+
+## 3. Forward-Only Migration Apply Procedure (`Staging -> Production`)
+
+### Invariants (`FIX-P2-24`)
+1. **Never edit or rewrite historical migrations (`#1..#44`).** All schema changes are strictly forward-only with monotonic 14-digit timestamps.
+2. Every post-baseline forward migration (`#27` `20261124000100` onward) is wrapped in `BEGIN; ... COMMIT;` and verified `2x`-idempotent across both `cloud_default` and `legacy_grants` postures by `scripts/verify-ci-pg-dual-posture.sh` in CI.
+3. `public.handle_new_user()` executes without `EXCEPTION WHEN OTHERS` swallowing so a failed `public.profiles` / `learner_profiles` / `gamification_profiles` / `user_preferences` write aborts signup atomically rather than committing a headless `auth.users` account.
+
+### Step-by-Step Cutover Sequence
+1. **Pre-Migration Backup / PITR Checkpoint:**
+   - Confirm Point-in-Time Recovery (PITR) or take an explicit logical/physical backup snapshot in the Supabase Dashboard before applying migrations to production.
+2. **Validate Local Static & Dual-Posture Gates:**
+   ```bash
+   npm run verify:schema-contract
+   ```
+   Confirm GitHub Actions `supabase-journey` is `SUCCESS` on the exact release commit SHA.
+3. **Apply Forward Migrations to Staging First:**
+   ```bash
+   supabase db push --linked
+   ```
+   *(Using a project-scoped access token / database credentials authorized for Staging).*
+4. **Verify Staging Contract (Read-Only):**
+   Run the Section 2 `--live` command against Staging `SUPABASE_URL` + `SUPABASE_ANON_KEY` and execute smoke journeys (Signup -> Email callback -> Placement -> Lesson submit -> Yo‘lchi AI).
+5. **Apply Forward Migrations to Production During Maintenance Window:**
+   - Apply pending forward migrations (`supabase db push`) against Production.
+   - Immediately re-run Section 2 `--live` against Production `SUPABASE_URL` + `SUPABASE_ANON_KEY` and confirm `OK` (`schema_version = 20261212000100`, `missing_contracts = []`).
+6. **Promote Client Traffic & Raise Mobile Floor (Only When Required):**
+   - Deploy/promote the matching Vercel production build (whose compile-time `<meta http-equiv="Content-Security-Policy">` pins `connect-src` to the exact `VITE_SUPABASE_URL` project origin).
+   - If a future migration introduces a breaking mobile contract change, update `public.app_client_config.min_supported_build` (`FIX-P1-54`) **after** the new store build is live so older binaries show the bilingual `ForceUpdateScreen` rather than failing mid-lesson.
+
+---
+
+## 4. Rollback & Safe Forward-Recovery Strategy
+
+PostgreSQL DDL migrations in `supabase/migrations/` are **forward-only** (destructive `DOWN` scripts are intentionally not executed on live student data):
+
+1. **Mid-Migration Failure (`BEGIN ... COMMIT` Atomicity):**
+   - Because every post-baseline migration (`#27..#45`) runs inside an explicit `BEGIN; ... COMMIT;` transaction with bounded `lock_timeout` / `statement_timeout` on `SECURITY DEFINER` RPCs, any statement error rolls back that migration file atomically with zero half-applied DDL.
+2. **Post-Commit Functional Regression:**
+   - **Preferred (Non-Data-Loss Forward Fix):** Author a new forward migration (`timestamp > latest`) restoring the prior function/view/policy definition (`CREATE OR REPLACE FUNCTION` / `CREATE OR REPLACE VIEW` / `DROP POLICY IF EXISTS ... CREATE POLICY`), verify locally on disposable PG `17.11`, and push forward.
+   - **Web Client Instant Rollback:** Alias Vercel back to the last green deployment while keeping additive backward-compatible SQL columns/RPCs (`get_schema_contract_status`, `app_client_config`) intact.
+   - **Catastrophic Data Corruption:** Pause traffic and restore from the Step 1 Supabase PITR / pre-cutover snapshot.

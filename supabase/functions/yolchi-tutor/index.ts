@@ -2,8 +2,7 @@
 // Real Google Gemini AI Integration for BilimYo‘l Smart Edu
 // Capabilities: Error Diagnosis, Structured Question Generation, Targeted Reinforcement, Full Lesson Generation
 
-import { serve } from "https://deno.land/std@0.168.0/http/server.ts";
-import { createClient, type SupabaseClient } from "https://esm.sh/@supabase/supabase-js@2.39.0";
+import { createClient, type SupabaseClient } from "@supabase/supabase-js";
 import {
   sanitizeQuestionFormulaLatex,
   sanitizeQuestionMedia,
@@ -22,14 +21,13 @@ import {
 
 // Allowed web origins. `APP_ORIGINS` is a comma-separated allowlist so staging
 // and production frontends can both call the function without opening CORS to
-// `*` or every `*.vercel.app` deployment. `APP_ORIGIN` (singular) is kept for
-// backward compatibility. Localhost dev origins are enabled in non-production
-// environments so local Vite dev works without exposing production to localhost.
+// `*` or any reclaimable `*.vercel.app` subdomain. `APP_ORIGIN` (singular) is
+// kept for backward compatibility. Localhost dev origins are enabled in
+// non-production environments so local Vite dev works without exposing production.
 const PRODUCTION_ORIGINS = [
   "https://bilimyol.uz",
   "https://www.bilimyol.uz",
   "https://app.bilimyol.uz",
-  "https://bilimyol-smart-edu.vercel.app",
 ];
 
 const LOCAL_DEV_ORIGINS = [
@@ -316,6 +314,7 @@ function statusToErrorCategory(status: number): AIErrorCategory {
 }
 
 const MAX_REQUEST_BYTES = 32 * 1024;
+export const MAX_UPSTREAM_RESPONSE_BYTES = 512 * 1024;
 const MAX_TEXT_LENGTH = 4000;
 const MAX_LLM_OUTPUT_LENGTH = 12000;
 const MAX_ID_LENGTH = 128;
@@ -1131,7 +1130,7 @@ export async function handleTutorRequestWithOptions(
 }
 
 if (import.meta.main) {
-  serve(handleTutorRequest);
+  Deno.serve(handleTutorRequest);
 }
 
 // ==========================================
@@ -3308,6 +3307,63 @@ function extractUsageTokens(data: unknown, isOpenAI: boolean): TokenUsage {
   return { promptTokens, completionTokens, totalTokens };
 }
 
+interface UpstreamCompletionPayload {
+  choices?: Array<{ message?: { content?: unknown } }>;
+  candidates?: Array<{ content?: { parts?: Array<{ text?: unknown }> } }>;
+  [key: string]: unknown;
+}
+
+export async function readBoundedUpstreamJson(
+  res: Response,
+  maxBytes = MAX_UPSTREAM_RESPONSE_BYTES,
+): Promise<unknown> {
+  const contentLengthHeader = res.headers.get("content-length");
+  if (contentLengthHeader !== null && contentLengthHeader.trim() !== "") {
+    const declaredBytes = Number(contentLengthHeader.trim());
+    if (!Number.isFinite(declaredBytes) || declaredBytes < 0 || declaredBytes > maxBytes) {
+      await res.body?.cancel("Upstream response Content-Length exceeded limit").catch(() => {});
+      throw new RangeError(`Upstream response Content-Length (${contentLengthHeader}) exceeds ${maxBytes} bytes`);
+    }
+  }
+
+  if (!res.body) {
+    const rawText = await res.text();
+    if (new TextEncoder().encode(rawText).byteLength > maxBytes) {
+      throw new RangeError(`Upstream response text exceeds ${maxBytes} bytes`);
+    }
+    return JSON.parse(rawText);
+  }
+
+  const reader = res.body.getReader();
+  const chunks: Uint8Array[] = [];
+  let totalBytes = 0;
+  try {
+    while (true) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      if (value && value.byteLength > 0) {
+        totalBytes += value.byteLength;
+        if (totalBytes > maxBytes) {
+          await reader.cancel("Upstream response stream exceeded limit").catch(() => {});
+          throw new RangeError(`Upstream response stream exceeded ${maxBytes} bytes`);
+        }
+        chunks.push(value);
+      }
+    }
+  } finally {
+    reader.releaseLock();
+  }
+
+  const merged = new Uint8Array(totalBytes);
+  let offset = 0;
+  for (const chunk of chunks) {
+    merged.set(chunk, offset);
+    offset += chunk.byteLength;
+  }
+  const decoded = new TextDecoder("utf-8", { fatal: false }).decode(merged);
+  return JSON.parse(decoded);
+}
+
 async function fetchProviderCompletion(
   candidate: AIProviderCandidate,
   systemPrompt: string,
@@ -3367,6 +3423,7 @@ async function fetchProviderCompletion(
     });
     const latencyMs = Date.now() - reqStart;
     if (!res.ok) {
+      await res.body?.cancel().catch(() => {});
       console.warn(`[Yo‘lchi AI] Provider ${candidate.provider} returned status ${res.status}`);
       const errorCategory: AIErrorCategory =
         res.status === 401 || res.status === 403
@@ -3378,7 +3435,24 @@ async function fetchProviderCompletion(
           : "upstream_5xx";
       return { text: null, errorCategory, latencyMs, usage: zeroUsage };
     }
-    const data = await res.json();
+    let data: UpstreamCompletionPayload;
+    try {
+      const parsed = await readBoundedUpstreamJson(res, MAX_UPSTREAM_RESPONSE_BYTES);
+      if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) {
+        return { text: null, errorCategory: "invalid_output", latencyMs, usage: zeroUsage };
+      }
+      data = parsed as UpstreamCompletionPayload;
+    } catch (readErr) {
+      if (readErr instanceof RangeError) {
+        console.warn(`[Yo‘lchi AI] Provider ${candidate.provider} response exceeded ${MAX_UPSTREAM_RESPONSE_BYTES}B cap`);
+        return { text: null, errorCategory: "invalid_output", latencyMs, usage: zeroUsage };
+      }
+      if (readErr instanceof SyntaxError) {
+        console.warn(`[Yo‘lchi AI] Provider ${candidate.provider} returned malformed JSON`);
+        return { text: null, errorCategory: "invalid_output", latencyMs, usage: zeroUsage };
+      }
+      throw readErr;
+    }
     const usage = extractUsageTokens(data, isOpenAI);
     const text = isOpenAI ? data.choices?.[0]?.message?.content : data.candidates?.[0]?.content?.parts?.[0]?.text;
     if (typeof text !== "string" || !text.trim()) {

@@ -1,5 +1,6 @@
 import type { SupabaseClient } from '@supabase/supabase-js';
 import type { Database } from './database.types';
+import { EXPECTED_SUPABASE_SCHEMA_VERSION } from './schemaContract';
 import { configureLearningRuntime } from '@/domain/personalization/learningRuntime';
 
 export type { Database } from './database.types';
@@ -7,6 +8,9 @@ export type { Database } from './database.types';
 declare const __BILIMYOL_VERCEL_ENV__: string | undefined;
 declare const __BILIMYOL_APP_ENV__: string | undefined;
 declare const __BILIMYOL_LOOPBACK_BUILD_ALLOWED__: boolean;
+declare const __BILIMYOL_APP_VERSION__: string | undefined;
+declare const __BILIMYOL_GIT_SHA__: string | undefined;
+declare const __BILIMYOL_BUILD_TIME__: string | undefined;
 
 export const DEFAULT_HTTP_TIMEOUT_MS = 15_000;
 export const AI_FUNCTION_TIMEOUT_MS = 25_000;
@@ -261,11 +265,29 @@ const supabaseAnonKey = isSupabaseConfigured ? rawSupabaseKey.trim() : FALLBACK_
 
 export const supabaseProjectRef = supabaseUrl.replace(/^https?:\/\//, '').split('.')[0];
 
+const resolvedAppVersion =
+  typeof __BILIMYOL_APP_VERSION__ === 'string' && __BILIMYOL_APP_VERSION__.trim() !== ''
+    ? __BILIMYOL_APP_VERSION__.trim()
+    : '1.0.0';
+
+const resolvedGitSha =
+  typeof __BILIMYOL_GIT_SHA__ === 'string' && /^[0-9a-f]{7,40}$/i.test(__BILIMYOL_GIT_SHA__.trim())
+    ? __BILIMYOL_GIT_SHA__.trim()
+    : '0000000';
+
+const resolvedBuildTime =
+  typeof __BILIMYOL_BUILD_TIME__ === 'string' && !Number.isNaN(Date.parse(__BILIMYOL_BUILD_TIME__))
+    ? __BILIMYOL_BUILD_TIME__
+    : new Date().toISOString();
+
 export const buildFingerprint = {
+  version: resolvedAppVersion,
+  gitSha: resolvedGitSha,
+  expectedSchemaVersion: EXPECTED_SUPABASE_SCHEMA_VERSION,
   isProduction,
   isConfigured: isSupabaseConfigured,
   projectRef: supabaseProjectRef,
-  buildTime: '2026-08-17T16:15:00Z',
+  buildTime: resolvedBuildTime,
 };
 
 if (typeof window !== 'undefined') {

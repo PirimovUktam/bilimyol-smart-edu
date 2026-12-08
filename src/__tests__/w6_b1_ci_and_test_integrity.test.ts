@@ -46,18 +46,20 @@ describe('W6-B1 FIX-P2-06: Edge Function deno check + deno test gate', () => {
     expect(scripts['check:edge']).toBeDefined();
     expect(scripts['test:edge']).toBeDefined();
     expect(scripts['check:edge']).toMatch(/^deno check\b/);
-    expect(scripts['check:edge']).toContain('--no-config');
-    expect(scripts['check:edge']).toContain('--no-npm');
-    expect(scripts['check:edge']).toContain('--no-lock');
+    expect(scripts['check:edge']).toContain('--config supabase/functions/yolchi-tutor/deno.json');
+    expect(scripts['check:edge']).toContain('--lock supabase/functions/yolchi-tutor/deno.lock');
+    expect(scripts['check:edge']).toContain('--frozen');
+    expect(scripts['check:edge']).not.toContain('--no-lock');
     for (const entry of listEdgeEntryModules()) {
       expect(scripts['check:edge'], `check:edge must type-check ${entry}`).toContain(
         `supabase/functions/yolchi-tutor/${entry}`,
       );
     }
     expect(scripts['test:edge']).toMatch(/^deno test\b/);
-    expect(scripts['test:edge']).toContain('--no-config');
-    expect(scripts['test:edge']).toContain('--no-npm');
-    expect(scripts['test:edge']).toContain('--no-lock');
+    expect(scripts['test:edge']).toContain('--config supabase/functions/yolchi-tutor/deno.json');
+    expect(scripts['test:edge']).toContain('--lock supabase/functions/yolchi-tutor/deno.lock');
+    expect(scripts['test:edge']).toContain('--frozen');
+    expect(scripts['test:edge']).not.toContain('--no-lock');
     expect(scripts['test:edge']).toContain('--allow-env');
     expect(scripts['test:edge']).toContain('--allow-read');
     expect(scripts['test:edge']).toContain('supabase/functions/yolchi-tutor/');

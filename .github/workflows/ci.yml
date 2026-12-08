@@ -70,6 +70,8 @@ jobs:
         run: npm run validate:english
       - name: All-subject curriculum validator
         run: npm run validate:curricula
+      - name: Supabase schema & forward-migration static contract
+        run: npm run verify:schema-contract
       - name: English media verifier
         run: |
           if ! command -v ffmpeg >/dev/null 2>&1; then
@@ -212,6 +214,10 @@ jobs:
           for test in supabase/tests/*_regression.sql supabase/tests/retired_relationship_absence.sql; do
             psql "$db" -v ON_ERROR_STOP=1 -f "$test"
           done
+          # Verify clean Cloud-Default + Legacy-Grants postures and 2x forward-migration idempotency (FIX-P2-24).
+          bash scripts/verify-ci-pg-dual-posture.sh "$db"
+          # Verify live read-only PostgREST OpenAPI & RPC schema contract parity before client E2E (FIX-P1-13).
+          node scripts/verify-supabase-schema-contract.mjs --live --url "$E2E_SUPABASE_URL" --anon-key "$E2E_SUPABASE_ANON_KEY"
           # Seed a disposable confirmed admin so Admin CMS E2E never skips in CI.
           admin_email="admin+$(node -e 'console.log(crypto.randomUUID())')@example.test"
           admin_password="Admin-$(node -e 'console.log(crypto.randomUUID())')"
