@@ -56,6 +56,9 @@ export type {
 } from './authRecoveryState';
 
 const CALLBACK_DONE_STORAGE_KEY = 'bilimyol_auth_callback_done';
+// Bounded re-reads when a concurrent same-account profile read supersedes the
+// /callback read (see completeAuthCallback). Never loops on real failures.
+const CALLBACK_PROFILE_READ_ATTEMPTS = 3;
 
 const defaultDemoProfile: UserProfile = {
   id: 'guest_user_01',
@@ -1063,14 +1066,29 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         const metaFirst = typeof meta.first_name === 'string' ? meta.first_name : '';
         const metaLast = typeof meta.last_name === 'string' ? meta.last_name : '';
         try {
-          const resolvedProfile = await fetchProfile(
-            resolvedSession.user.id,
-            resolvedSession.user.email ?? '',
-            {
-              provisionIfMissing: { firstName: metaFirst, lastName: metaLast },
-              throwOnError: true,
-            },
-          );
+          // detectSessionInUrl (SIGNED_IN listener) and initAuth can start a
+          // newer authoritative profile read for the same account while this
+          // one is in flight. fetchProfile then returns null for the superseded
+          // read without any error (throwOnError only covers real failures).
+          // Re-read while the callback account is still active instead of
+          // reporting a false "account confirmation failed" state.
+          let resolvedProfile: UserProfile | null = null;
+          for (
+            let attempt = 0;
+            attempt < CALLBACK_PROFILE_READ_ATTEMPTS &&
+            !resolvedProfile &&
+            activeUserId.current === resolvedSession.user.id;
+            attempt++
+          ) {
+            resolvedProfile = await fetchProfile(
+              resolvedSession.user.id,
+              resolvedSession.user.email ?? '',
+              {
+                provisionIfMissing: { firstName: metaFirst, lastName: metaLast },
+                throwOnError: true,
+              },
+            );
+          }
           if (!resolvedProfile) {
             return { status: 'error', reason: 'failed' };
           }

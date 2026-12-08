@@ -1252,7 +1252,7 @@ class SupabaseLearnerRepository extends ILearnerRepository
       final client = await _requireClientAsync();
       final user = client.auth.currentUser;
       if (user != null) {
-        return _submitServerAnswer(
+        return await _submitServerAnswer(
           client: client,
           user: user,
           courseId: courseId,

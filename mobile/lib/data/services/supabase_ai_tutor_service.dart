@@ -18,14 +18,15 @@ typedef TutorInvokeFunction =
 class SupabaseAITutorService implements IAITutorService {
   static const Duration defaultRequestTimeout = Duration(milliseconds: 25000);
 
-  final DemoAITutorService _fallbackService = DemoAITutorService();
+  final DemoAITutorService _fallbackService;
   final TutorInvokeFunction? _invokeFunction;
   final Duration _requestTimeout;
 
   SupabaseAITutorService({
     this._invokeFunction,
     this._requestTimeout = defaultRequestTimeout,
-  });
+    @visibleForTesting DemoAITutorService? fallbackService,
+  }) : _fallbackService = fallbackService ?? DemoAITutorService();
 
   static String _nonEmptyString(Object? value, String fallback) {
     if (value is String && value.trim().isNotEmpty) {
@@ -268,7 +269,7 @@ class SupabaseAITutorService implements IAITutorService {
       debugPrint(
         '[AITutor] explainMistake returned no usable payload — using deterministic fallback.',
       );
-      return _fallbackService.explainMistake(request);
+      return await _fallbackService.explainMistake(request);
     } catch (err) {
       final hasHttpServerStatus = err is FunctionException && err.status != 0;
       if (!SupabaseConfig.isDemoModeActive ||
@@ -380,7 +381,7 @@ class SupabaseAITutorService implements IAITutorService {
       debugPrint(
         '[AITutor] generateLesson returned no usable payload — using deterministic fallback.',
       );
-      return _fallbackService.generateLesson(request);
+      return await _fallbackService.generateLesson(request);
     } catch (err) {
       final hasHttpServerStatus = err is FunctionException && err.status != 0;
       if (!SupabaseConfig.isDemoModeActive ||
