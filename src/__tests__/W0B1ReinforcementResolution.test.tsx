@@ -154,7 +154,6 @@ describe('W0-B1: canonical reinforcement node ID & RouteEngine roadmap resolutio
         skill_eng_vocab: {
           courseId: 'course_eng_01',
           skillId: 'skill_eng_vocab',
-          skillName: 'Vocabulary',
           score: 75,
           masteryLevel: 'proficient',
           attemptCount: 3,
@@ -192,7 +191,6 @@ describe('W0-B1: canonical reinforcement node ID & RouteEngine roadmap resolutio
         skill_math_algebra: {
           courseId: 'course_math_01',
           skillId: 'skill_math_algebra',
-          skillName: 'Algebra',
           score: 35,
           masteryLevel: 'needs_remediation',
           attemptCount: 2,
@@ -250,7 +248,6 @@ describe('W0-B1: canonical reinforcement node ID & RouteEngine roadmap resolutio
         skill_eng_vocab: {
           courseId: 'course_eng_01',
           skillId: 'skill_eng_vocab',
-          skillName: 'Vocabulary',
           score: 35,
           masteryLevel: 'needs_remediation',
           attemptCount: 2,

@@ -8,10 +8,20 @@
     "build": "tsc -b && vite build",
     "typecheck": "tsc -b --pretty false",
     "typecheck:tests": "tsc -p tsconfig.test.json --noEmit",
-    "lint": "oxlint",
+    "lint": "oxlint --deny-warnings",
     "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "validate:english": "node scripts/validate-english-curriculum.mjs",
+    "validate:curricula": "node scripts/validate-all-curricula.mjs",
+    "verify:english-media": "python scripts/verify-english-media.py",
     "test:e2e": "node tests/e2e/run.mjs && node tests/e2e/w4-b2-auth-callback-switch.mjs",
+    "test:e2e:english-starter": "node tests/e2e/english-starter.mjs",
+    "test:e2e:auth-forms": "node tests/e2e/run-auth-form-regression.mjs",
+    "test:e2e:english-suite": "node tests/e2e/english-suite/run.mjs --screenshots-dir=artifacts/e2e/screenshots/english-suite",
+    "test:e2e:demo-isolation": "node tests/e2e/w5-b3-demo-production-isolation.mjs",
     "test:e2e:supabase": "node tests/e2e/supabase.mjs",
+    "check:edge": "deno check --no-config --no-npm --no-lock supabase/functions/yolchi-tutor/fallbacks.ts supabase/functions/yolchi-tutor/index.ts supabase/functions/yolchi-tutor/learner-content.ts supabase/functions/yolchi-tutor/math-pilot.ts",
+    "test:edge": "deno test --no-config --no-npm --no-lock --allow-env --allow-read supabase/functions/yolchi-tutor/",
     "preview": "vite preview"
   },
   "dependencies": {
@@ -35,6 +45,7 @@
     "@types/react": "^19.2.17",
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^6.0.4",
+    "@vitest/coverage-v8": "4.1.12",
     "autoprefixer": "^10.5.4",
     "jsdom": "^29.1.1",
     "oxlint": "^1.75.0",
@@ -43,6 +54,6 @@
     "tailwindcss": "^4.3.3",
     "typescript": "~6.0.2",
     "vite": "^8.3.5",
-    "vitest": "^4.1.10"
+    "vitest": "4.1.12"
   }
 }

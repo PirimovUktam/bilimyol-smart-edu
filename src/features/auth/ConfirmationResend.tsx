@@ -1,7 +1,7 @@
 import { LocalizedError, displayError } from '@/core/locales/LocalizedError';
 import { useTranslation } from '@/core/locales/useTranslation';
 import { useEffect, useState } from 'react';
-import { useAuth } from '@/core/context/AuthContext';
+import { useAuth } from '@/core/context/useAuth';
 import { Button } from '@/presentation/components/Button';
 
 export function ConfirmationResend({ email }: { email: string }) {

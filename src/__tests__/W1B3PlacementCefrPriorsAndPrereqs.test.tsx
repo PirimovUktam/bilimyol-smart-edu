@@ -22,7 +22,7 @@ import { usePlacementStore } from '@/app/store/usePlacementStore';
 import { KnowledgeMapView } from '@/features/knowledge-map/KnowledgeMapView';
 import { PlacementTestView } from '@/features/placement/PlacementTestView';
 
-vi.mock('@/core/context/AuthContext', () => ({
+vi.mock('@/core/context/useAuth', () => ({
   useAuth: () => ({
     profile: null,
     user: null,

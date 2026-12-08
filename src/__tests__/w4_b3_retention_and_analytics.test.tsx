@@ -14,6 +14,7 @@ import { useCourseStore } from '@/app/store/useCourseStore';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
 import type { Course } from '@/domain/entities/Course';
+import type { DailyTimeCommitment } from '@/core/types/common';
 import type { LearnerProfile } from '@/domain/entities/LearnerProfile';
 import type { Lesson } from '@/domain/entities/Lesson';
 import { DashboardView } from '@/features/dashboard/DashboardView';
@@ -216,7 +217,8 @@ describe('W4-B3 Retention & Analytics (FIX-P1-03 & FIX-P1-41)', () => {
 
       // Guard non-positive dailyMinutes (0 -> 15)
       useLearnerStore.setState({
-        profile: makeProfile({ dailyMinutes: 0, completedLessonIds: ['l1'], xp: 20 }),
+        // A legacy/corrupted persisted value outside the DailyTimeCommitment union; the UI must clamp it.
+        profile: makeProfile({ dailyMinutes: 0 as unknown as DailyTimeCommitment, completedLessonIds: ['l1'], xp: 20 }),
         isLoading: false,
       });
       vi.spyOn(useLearnerStore.getState(), 'getDailyActivity').mockResolvedValueOnce([

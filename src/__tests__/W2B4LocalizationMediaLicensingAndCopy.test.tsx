@@ -176,9 +176,9 @@ describe('W2-B4 — Russian Localization, Media/SVG, CC BY 4.0 Attribution & Cop
       attribution: 'CC BY 4.0 · Illustrative Mathematics',
       reviewStatus: 'approved',
     });
-    expect(approvedImg?.altRu).toBe('Русское описание картинки');
+    expect(approvedImg?.kind === 'image' ? approvedImg.altRu : undefined).toBe('Русское описание картинки');
     if (approvedImg) {
-      const { container: mediaContainer } = render(<LessonMediaPlayer media={approvedImg} />);
+      const { container: mediaContainer } = render(<LessonMediaPlayer media={approvedImg} lessonId="lesson_w2b4_media_ru" />);
       expect(mediaContainer.textContent).toContain('Русский заголовок');
       expect(mediaContainer.textContent).not.toContain('Uzbek sarlavha');
       expect(mediaContainer.querySelector('img')?.getAttribute('alt')).toBe('Русское описание картинки');

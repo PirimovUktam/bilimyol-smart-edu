@@ -1,7 +1,7 @@
 import { useTranslation } from '@/core/locales/useTranslation';
 import { useEffect, useState } from 'react';
 import { ArrowRight, Check, ClipboardCheck, ShieldCheck, Sparkles } from 'lucide-react';
-import { useAuth } from '@/core/context/AuthContext';
+import { useAuth } from '@/core/context/useAuth';
 import { useCourseStore } from '@/app/store/useCourseStore';
 import { usePlacementStore } from '@/app/store/usePlacementStore';
 import { getLocalizedCourseTitle } from '@/domain/entities/Course';

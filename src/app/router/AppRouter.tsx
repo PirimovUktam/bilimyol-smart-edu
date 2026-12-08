@@ -23,7 +23,7 @@ import {
   loadNavbarModule,
   loadRoadmapViewModule,
 } from '@/app/router/routePrefetch';
-import { useAuth, type AuthCallbackResult } from '@/core/context/AuthContext';
+import { useAuth, type AuthCallbackResult } from '@/core/context/useAuth';
 import { isWebDemoModeAllowed } from '@/core/runtime/demoRuntime';
 import { isProtectedAuthReady } from '@/core/utils/authGuards';
 import { hasStartedCourse, pendingFoundationLesson } from '@/domain/personalization/learningStart';

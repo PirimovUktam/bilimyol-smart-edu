@@ -88,14 +88,14 @@ function extractText(node: React.ReactNode): string {
 vi.mock('@/core/locales/useTranslation', () => ({
   useTranslation: () => ({
     language: 'uz' as const,
-    t: (key: Parameters<typeof message>[1], values?: Record<string, string | number>) =>
-      message('uz', key, values),
+    t: (key: Parameters<typeof message>[1]) =>
+      message('uz', key),
   }),
-  translate: (key: Parameters<typeof message>[1], values?: Record<string, string | number>) =>
-    message('uz', key, values),
+  translate: (key: Parameters<typeof message>[1]) =>
+    message('uz', key),
 }));
 
-vi.mock('@/core/context/AuthContext', () => ({
+vi.mock('@/core/context/useAuth', () => ({
   useAuth: () => ({
     profile: { id: 'guest_user_01', role: 'learner' },
     session: null,
@@ -109,14 +109,15 @@ vi.mock('zustand', async (importOriginal) => {
   const actual = await importOriginal<typeof import('zustand')>();
   return {
     ...actual,
-    create: ((createState: Parameters<typeof actual.create>[0]) => {
+    create: ((createState?: import('zustand').StateCreator<unknown>) => {
       if (!createState) return actual.create;
       const api = actual.create(createState);
       return Object.assign(
         (selector: (state: unknown) => unknown = (state) => state) => selector(api.getState()),
         api,
       );
-    }) as typeof actual.create,
+      // Runtime stand-in for the overloaded generic create(); the double cast is confined to this mock boundary.
+    }) as unknown as typeof actual.create,
   };
 });
 

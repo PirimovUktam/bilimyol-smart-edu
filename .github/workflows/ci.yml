@@ -13,71 +13,261 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  web:
-    name: Web — typecheck, lint, tests, build, e2e
+  workflow-lint:
+    name: CI — actionlint workflow validation
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - name: Verify and run actionlint v1.7.12
+        shell: bash
+        run: |
+          set -euo pipefail
+          version="1.7.12"
+          archive="actionlint_${version}_linux_amd64.tar.gz"
+          expected_sha256="8aca8db96f1b94770f1b0d72b6dddcb1ebb8123cb3712530b08cc387b349a3d8"
+          curl --fail --silent --show-error --location \
+            "https://github.com/rhysd/actionlint/releases/download/v${version}/${archive}" \
+            -o "${RUNNER_TEMP}/${archive}"
+          printf '%s  %s\n' "$expected_sha256" "${RUNNER_TEMP}/${archive}" | sha256sum -c -
+          tar -xzf "${RUNNER_TEMP}/${archive}" -C "$RUNNER_TEMP" actionlint
+          chmod +x "${RUNNER_TEMP}/actionlint"
+          cp "${RUNNER_TEMP}/actionlint" ./actionlint
+          trap 'rm -f ./actionlint "${RUNNER_TEMP}/${archive}" "${RUNNER_TEMP}/actionlint"' EXIT
+          ./actionlint .github/workflows/ci.yml
+
+  web:
+    name: Web — typecheck, lint, validators, coverage, build, e2e
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      # Deterministic location for E2E logs/screenshots (uploaded only on failure).
+      QA_SCREENSHOT_DIR: artifacts/e2e/screenshots/journey
+      TOUR_RENDER_DIR: artifacts/e2e/screenshots/product-tour
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           # Node 22+ is required: @supabase/realtime-js needs a native WebSocket.
           node-version: 22
           cache: npm
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: '3.12'
       - name: Install dependencies
         run: npm ci
       - name: Type check
         run: npm run typecheck
       - name: Type check tests
         run: npm run typecheck:tests
-      - name: Lint
+      - name: Lint (warnings are errors)
         run: npm run lint
-      - name: Unit / integration tests
-        run: npm test
+      - name: English curriculum schema validator
+        run: npm run validate:english
+      - name: All-subject curriculum validator
+        run: npm run validate:curricula
+      - name: English media verifier
+        run: |
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq --no-install-recommends ffmpeg
+          fi
+          npm run verify:english-media
+      - name: Unit / integration tests with coverage floor
+        run: npm run test:coverage
+      - name: Upload Web coverage report
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: web-coverage
+          path: coverage/web
+          if-no-files-found: warn
+          retention-days: 14
       - name: Production build
         run: npm run build
       - name: Install Playwright (chromium)
         run: npx playwright install --with-deps chromium
       - name: End-to-end learning journey
-        run: npm run test:e2e
+        shell: bash
+        run: |
+          set -o pipefail
+          mkdir -p artifacts/e2e/logs
+          npm run test:e2e 2>&1 | tee artifacts/e2e/logs/test-e2e.log
+      - name: End-to-end auth form regression
+        shell: bash
+        run: |
+          set -o pipefail
+          mkdir -p artifacts/e2e/logs
+          npm run test:e2e:auth-forms 2>&1 | tee artifacts/e2e/logs/test-e2e-auth-forms.log
+      - name: End-to-end production vs preview demo isolation
+        shell: bash
+        run: |
+          set -o pipefail
+          mkdir -p artifacts/e2e/logs
+          npm run test:e2e:demo-isolation 2>&1 | tee artifacts/e2e/logs/test-e2e-demo-isolation.log
+      - name: End-to-end English starter journey
+        shell: bash
+        run: |
+          set -o pipefail
+          mkdir -p artifacts/e2e/logs
+          npm run test:e2e:english-starter 2>&1 | tee artifacts/e2e/logs/test-e2e-english-starter.log
+      - name: End-to-end English curriculum suite
+        shell: bash
+        run: |
+          set -o pipefail
+          mkdir -p artifacts/e2e/logs artifacts/e2e/screenshots/english-suite
+          npm run test:e2e:english-suite 2>&1 | tee artifacts/e2e/logs/test-e2e-english-suite.log
+      - name: Upload E2E logs and screenshots
+        if: failure()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: e2e-failure-artifacts
+          path: artifacts/e2e
+          if-no-files-found: warn
+          retention-days: 14
+
+  edge-functions:
+    name: Edge Functions — deno check, deno test
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: denoland/setup-deno@22d081ff2d3a40755e97629de92e3bcbfa7cf2ed # v2.0.5
+        with:
+          # Match the Deno toolchain the yolchi-tutor function is developed against.
+          deno-version: '2.8.1'
+      - name: Type check edge function modules
+        run: npm run check:edge
+      - name: Edge function unit tests
+        run: npm run test:edge
 
   supabase-journey:
     name: Supabase — Auth, persisted learning and database regressions
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 35
+    env:
+      QA_SCREENSHOT_DIR: artifacts/e2e/screenshots/supabase
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 22
           cache: npm
+      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
+        with:
+          flutter-version: '3.45.0-0.1.pre'
+          channel: beta
+          cache: true
       - uses: supabase/setup-cli@b60b5899c73b63a2d2d651b1e90db8d4c9392f51 # v1.6.0
         with:
           version: 2.114.0
       - run: npm ci
+      - name: Install Flutter dependencies (enforced lockfile)
+        working-directory: mobile
+        run: flutter pub get --enforce-lockfile
       - run: npx playwright install --with-deps chromium
       - name: Start disposable backend
         run: supabase start
-      - name: Database and browser integration
+      - name: Database, browser preview, and Flutter SDK integration
         shell: bash
         run: |
           set -euo pipefail
+          mkdir -p artifacts/e2e/logs artifacts/e2e/screenshots/supabase
           status="$(supabase status --output json)"
           db="$(jq -er '.DB_URL' <<< "$status")"
-          export E2E_SUPABASE_URL="$(jq -er '.API_URL' <<< "$status")"
-          export E2E_SUPABASE_ANON_KEY="$(jq -er '.ANON_KEY // .PUBLISHABLE_KEY' <<< "$status")"
-          export E2E_MAIL_URL="$(jq -er '.MAILPIT_URL // .INBUCKET_URL' <<< "$status")"
-          export E2E_APP_URL=http://127.0.0.1:3000
+          E2E_SUPABASE_URL="$(jq -er '.API_URL' <<< "$status")"
+          E2E_SUPABASE_ANON_KEY="$(jq -er '.ANON_KEY // .PUBLISHABLE_KEY' <<< "$status")"
+          E2E_MAIL_URL="$(jq -er '.MAILPIT_URL // .INBUCKET_URL' <<< "$status")"
+          E2E_APP_URL=http://127.0.0.1:3000
+          export E2E_SUPABASE_URL E2E_SUPABASE_ANON_KEY E2E_MAIL_URL E2E_APP_URL
+          loopback_http_re='^http://(127\.0\.0\.1|localhost):([0-9]{1,5})/?$'
+          loopback_db_re='^postgres(ql)?://([^/@?#]+@)?(127\.0\.0\.1|localhost)(:([0-9]{1,5}))?(/[^?#]*)?(\?[^#]*)?$'
+          db_host_override_re='[?&]((host|hostaddr|service)=|[^=&]*%[^=&]*=)'
+          if [[ ! "$E2E_SUPABASE_URL" =~ $loopback_http_re ]] || (( 10#${BASH_REMATCH[2]} < 1 || 10#${BASH_REMATCH[2]} > 65535 )); then
+            echo "::error::Refusing to run CI admin setup against non-loopback E2E_SUPABASE_URL."
+            exit 1
+          fi
+          if [[ ! "$E2E_MAIL_URL" =~ $loopback_http_re ]] || (( 10#${BASH_REMATCH[2]} < 1 || 10#${BASH_REMATCH[2]} > 65535 )); then
+            echo "::error::Refusing to run CI journey against non-loopback E2E_MAIL_URL."
+            exit 1
+          fi
+          lower_db="$(printf '%s' "$db" | tr '[:upper:]' '[:lower:]')"
+          if [[ ! "$lower_db" =~ $loopback_db_re ]]; then
+            echo "::error::Refusing to run CI SQL setup against non-loopback DB_URL."
+            exit 1
+          fi
+          db_port="${BASH_REMATCH[5]:-}"
+          if [[ "$lower_db" =~ $db_host_override_re ]] || { [[ -n "$db_port" ]] && (( 10#$db_port < 1 || 10#$db_port > 65535 )); }; then
+            echo "::error::Refusing to run CI SQL setup against non-loopback DB_URL."
+            exit 1
+          fi
           for test in supabase/tests/*_regression.sql supabase/tests/retired_relationship_absence.sql; do
             psql "$db" -v ON_ERROR_STOP=1 -f "$test"
           done
+          # Seed a disposable confirmed admin so Admin CMS E2E never skips in CI.
+          admin_email="admin+$(node -e 'console.log(crypto.randomUUID())')@example.test"
+          admin_password="Admin-$(node -e 'console.log(crypto.randomUUID())')"
+          echo "::add-mask::$admin_password"
+          jq -n --arg email "$admin_email" --arg password "$admin_password" \
+            '{email:$email,password:$password,data:{first_name:"CI",last_name:"Admin"}}' | \
+            curl --fail --silent --show-error -X POST "${E2E_SUPABASE_URL%/}/auth/v1/signup" \
+              -H "apikey: $E2E_SUPABASE_ANON_KEY" \
+              -H "Content-Type: application/json" \
+              --data-binary @- \
+              > /dev/null
+          updated_admin_rows="$(psql "$db" -v ON_ERROR_STOP=1 -v admin_email="$admin_email" -q -tA \
+            <<< "WITH updated AS (UPDATE auth.users SET email_confirmed_at = COALESCE(email_confirmed_at, now()) WHERE lower(email) = lower(:'admin_email') RETURNING 1) SELECT count(*) FROM updated;")"
+          if [ "$updated_admin_rows" != "1" ]; then
+            echo "::error::Expected 1 auth.users row for disposable CI admin, updated ${updated_admin_rows:-0}."
+            exit 1
+          fi
+          promote_json="$(psql "$db" -v ON_ERROR_STOP=1 -v admin_email="$admin_email" -q -tA \
+            <<< "SELECT public.promote_user_to_admin(:'admin_email')::text;")"
+          if [ "$(jq -r '.success // false' <<< "$promote_json")" != "true" ]; then
+            promote_msg="$(jq -r '.message // "unknown error"' <<< "$promote_json" 2>/dev/null || echo 'invalid JSON response')"
+            echo "::error::Failed to promote disposable CI admin account via promote_user_to_admin: $promote_msg"
+            exit 1
+          fi
+          # Build the compiled bundle in dedicated loopback-only e2e-supabase mode (demo stays disabled)
+          # and serve it via vite preview directly so app_pid terminates the server process cleanly.
           VITE_SUPABASE_URL="$E2E_SUPABASE_URL" \
             VITE_SUPABASE_ANON_KEY="$E2E_SUPABASE_ANON_KEY" \
-            npm run dev -- --host 127.0.0.1 --port 3000 --strictPort > /tmp/bilimyol-vite.log 2>&1 &
+            npm run build -- --mode e2e-supabase
+          ./node_modules/.bin/vite preview --mode e2e-supabase --host 127.0.0.1 --port 3000 --strictPort \
+            > artifacts/e2e/logs/supabase-preview.log 2>&1 &
           app_pid=$!
-          trap 'kill "$app_pid" 2>/dev/null || true' EXIT
+          trap 'kill "$app_pid" 2>/dev/null || true; wait "$app_pid" 2>/dev/null || true' EXIT
           curl --fail --retry 20 --retry-connrefused --retry-delay 1 --silent "$E2E_APP_URL" -o /dev/null
-          npm run test:e2e:supabase
+          E2E_ADMIN_EMAIL="$admin_email" \
+            E2E_ADMIN_PASSWORD="$admin_password" \
+            E2E_REQUIRE_ADMIN=true \
+            npm run test:e2e:supabase 2>&1 | tee artifacts/e2e/logs/test-e2e-supabase.log
+          # Run Flutter local_supabase_test.dart with mandatory non-skip guard enabled.
+          (
+            cd mobile
+            flutter test test/integration/local_supabase_test.dart \
+              --dart-define=SUPABASE_URL="$E2E_SUPABASE_URL" \
+              --dart-define=SUPABASE_ANON_KEY="$E2E_SUPABASE_ANON_KEY" \
+              --dart-define=BILIMYOL_LOCAL_MAILBOX="$E2E_MAIL_URL" \
+              --dart-define=BILIMYOL_RUN_LOCAL_INTEGRATION=true \
+              --dart-define=BILIMYOL_REQUIRE_LOCAL_INTEGRATION=true
+          ) 2>&1 | tee artifacts/e2e/logs/flutter-local-supabase.log
+      - name: Upload Supabase journey failure artifacts
+        if: failure()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: supabase-journey-failure-artifacts
+          path: artifacts/e2e
+          if-no-files-found: warn
+          retention-days: 14
       - name: Stop disposable backend
         if: always()
         run: supabase stop --no-backup
@@ -90,8 +280,10 @@ jobs:
       run:
         working-directory: mobile
     steps:
-      - uses: actions/checkout@v4
-      - uses: subosito/flutter-action@v2
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
         with:
           # Pin the toolchain the project is developed against. A newer beta
           # introduces material.dart deprecation infos that fail `analyze`.
@@ -102,8 +294,11 @@ jobs:
         run: flutter pub get --enforce-lockfile
       - name: Analyze (strict)
         run: flutter analyze --fatal-infos
-      - name: Tests
-        run: flutter test
+      - name: Tests with coverage
+        run: flutter test --coverage
+      - name: Flutter line-coverage floor
+        # Floor set just below the measured W6-B1 baseline (87.49% lines); see scripts/check-lcov-floor.mjs.
+        run: node ../scripts/check-lcov-floor.mjs coverage/lcov.info 87
 
   mobile-release:
     name: Mobile — signed production APK release
@@ -115,7 +310,9 @@ jobs:
       run:
         working-directory: mobile
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
       - name: Check required release secrets
         id: release_gate
         shell: bash
@@ -169,7 +366,7 @@ jobs:
             fi
           fi
           echo "ready=true" >> "$GITHUB_OUTPUT"
-      - uses: subosito/flutter-action@v2
+      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
         if: steps.release_gate.outputs.ready == 'true'
         with:
           flutter-version: '3.45.0-0.1.pre'
@@ -238,7 +435,7 @@ jobs:
           fi
       - name: Upload release APK artifact
         if: steps.release_gate.outputs.ready == 'true' && github.event_name == 'push' && github.ref == 'refs/heads/main'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: bilimyol-mobile-release-apk
           path: mobile/build/app/outputs/flutter-apk/app-release.apk

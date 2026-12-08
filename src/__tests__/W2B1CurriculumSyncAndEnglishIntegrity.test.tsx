@@ -24,7 +24,7 @@ vi.mock('canvas-confetti', () => ({
   default: vi.fn(),
 }));
 
-vi.mock('@/core/context/AuthContext', () => ({
+vi.mock('@/core/context/useAuth', () => ({
   useAuth: () => ({
     profile: { id: 'demo_w2_b1', email: 'demo@bilimyol.uz', firstName: 'Demo', lastName: 'Learner' },
     user: null,

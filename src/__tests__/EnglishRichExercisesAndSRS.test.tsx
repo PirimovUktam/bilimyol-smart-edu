@@ -266,7 +266,7 @@ describe('M2.2 SRS Flashcards, Polarity & Course Isolation', () => {
           courseId: 'course_eng_01',
           score: 40,
           lastUpdated: Date.now(),
-          masteryLevel: 'beginner',
+          masteryLevel: 'developing',
         },
       },
       ['node_eng_vocab', 'node_eng_gram'],
@@ -341,7 +341,6 @@ describe('M2.2 SRS Flashcards, Polarity & Course Isolation', () => {
       questionType: 'word_match',
       selectedIndex: 0,
       selectedAnswer: JSON.stringify(pairsForward),
-      timeSpentSeconds: 2,
     });
     const res2 = await repo.submitAnswerAttempt({
       courseId: greetLesson.courseId,
@@ -351,7 +350,6 @@ describe('M2.2 SRS Flashcards, Polarity & Course Isolation', () => {
       questionType: 'word_match',
       selectedIndex: 0,
       selectedAnswer: JSON.stringify(pairsReversed),
-      timeSpentSeconds: 2,
     });
     expect(res1.xpAwarded).toBe(2);
     expect(res2.alreadyProcessed).toBe(true);
@@ -368,7 +366,6 @@ describe('M2.2 SRS Flashcards, Polarity & Course Isolation', () => {
       questionType: 'fill_blank',
       selectedIndex: 0,
       selectedAnswer: 'hi',
-      timeSpentSeconds: 2,
       language: 'uz',
     });
     expect(fillHi.isCorrect).toBe(false);
@@ -386,7 +383,6 @@ describe('M2.2 SRS Flashcards, Polarity & Course Isolation', () => {
       questionType: 'text_input',
       selectedIndex: 0,
       selectedAnswer: "I'm Sam",
-      timeSpentSeconds: 2,
     });
     const starterOk2 = await repo.submitAnswerAttempt({
       courseId: starterLesson.courseId,
@@ -396,7 +392,6 @@ describe('M2.2 SRS Flashcards, Polarity & Course Isolation', () => {
       questionType: 'text_input',
       selectedIndex: 0,
       selectedAnswer: 'My name is Sam',
-      timeSpentSeconds: 2,
     });
     expect(starterOk1.xpAwarded).toBe(2);
     expect(starterOk2.xpAwarded).toBe(0);

@@ -26,12 +26,12 @@ import {
   MessageSquare,
   ShieldCheck,
 } from 'lucide-react';
-import { useLessonStore } from '@/app/store/useLessonStore';
+import { useLessonStore, usesOnlineMathMasteryAttemptGate } from '@/app/store/useLessonStore';
 import { useCourseStore } from '@/app/store/useCourseStore';
 import { foundationLessons } from '@/domain/personalization/learningStart';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
-import { useAuth } from '@/core/context/AuthContext';
+import { useAuth } from '@/core/context/useAuth';
 import { isLessonCourseMismatch } from '@/app/router/lessonResolution';
 import { getLocalizedCourseTitle } from '@/domain/entities/Course';
 import { isFormativeAILesson } from '@/domain/entities/Lesson';
@@ -111,7 +111,7 @@ if (!import.meta.env.PROD && import.meta.env.VITEST) {
     import('../reinforcement/ReinforcementModal').then((m) => {
       preloadedReinforcementModal = m.ReinforcementModal;
     }),
-  ]);
+  ]).catch(() => {});
 }
 let lazyTutorLoadFailed = false;
 
@@ -253,6 +253,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     showReinforcementModal,
     isCompleted,
     answeredQuestionIds,
+    attemptedQuestionIds,
     correctAnswerCount,
     consecutiveMistakes,
     loadLesson,
@@ -286,6 +287,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
       showReinforcementModal: state.showReinforcementModal,
       isCompleted: state.isCompleted,
       answeredQuestionIds: state.answeredQuestionIds,
+      attemptedQuestionIds: state.attemptedQuestionIds,
       correctAnswerCount: state.correctAnswerCount,
       consecutiveMistakes: state.consecutiveMistakes,
       loadLesson: state.loadLesson,
@@ -438,6 +440,16 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     setCheckedRubricIds([]);
   }, [currentStepIndex, activeQuestionId, currentLesson, account?.id, profile?.id, interactiveQ?.questionType, shuffledOrderTokens]);
 
+  const allowAttemptedMasteryGate =
+    !isDemoMode && usesOnlineMathMasteryAttemptGate(currentLesson);
+  const satisfiedQuestionIdList = useMemo(
+    () =>
+      allowAttemptedMasteryGate
+        ? [...new Set([...answeredQuestionIds, ...attemptedQuestionIds])]
+        : answeredQuestionIds,
+    [allowAttemptedMasteryGate, answeredQuestionIds, attemptedQuestionIds],
+  );
+
   useEffect(() => {
     if (!account || !currentLesson || currentLesson.id !== lessonId || currentLesson.courseId !== activeCourse?.id) return;
     const sessionKey = `${account.id}:${currentLesson.id}:${lessonSessionId}`;
@@ -465,15 +477,15 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
         );
       const position = needsReview
         ? Math.max(0, currentLesson.steps.findIndex((step) => step.type === 'visual_example'))
-        : readLessonPosition(account.id, currentLesson, answeredQuestionIds);
+        : readLessonPosition(account.id, currentLesson, satisfiedQuestionIdList);
       if (position !== currentStepIndex) {
         goToStep(position);
         return;
       }
     }
     if (isCompleted) clearLessonPosition(account.id, currentLesson);
-    else saveLessonPosition(account.id, currentLesson, currentStepIndex, answeredQuestionIds);
-  }, [account, currentLesson, lessonSessionId, lessonId, activeCourse?.id, currentStepIndex, isCompleted, answeredQuestionIds, goToStep, roadmap?.courseId, settledRoadmapKey, loadRoadmap]);
+    else saveLessonPosition(account.id, currentLesson, currentStepIndex, satisfiedQuestionIdList);
+  }, [account, currentLesson, lessonSessionId, lessonId, activeCourse?.id, currentStepIndex, isCompleted, satisfiedQuestionIdList, goToStep, roadmap?.courseId, settledRoadmapKey, loadRoadmap]);
 
   const recentMistakeHints = useMemo(() => {
     const courseId = currentLesson?.courseId;
@@ -629,10 +641,11 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
   const approvedStepMedia = currentStep.media ? readApprovedLessonMedia(currentStep.media) : undefined;
   const approvedQuestionMedia = interactiveQ?.media ? readApprovedLessonMedia(interactiveQ.media) : undefined;
   const isFinalStep = currentStepIndex === currentLesson.steps.length - 1;
+  const satisfiedQuestionIds = new Set(satisfiedQuestionIdList);
   const firstUnansweredQuizStepIdx = currentLesson.steps.findIndex((st, idx) => {
     const q = st.interactiveQuestion;
     if (!q || idx === currentStepIndex) return false;
-    return !answeredQuestionIds.includes(q.id);
+    return !satisfiedQuestionIds.has(q.id);
   });
   const hasEarlierUnansweredQuiz = firstUnansweredQuizStepIdx >= 0;
   const qType = interactiveQ?.questionType ?? 'multiple_choice';

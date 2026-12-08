@@ -1,8 +1,10 @@
-import { describe, it, expect, beforeEach, vi } from 'vitest';
+import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest';
 import { InMemoryCourseRepository } from '../data/repositories/InMemoryCourseRepository';
 import { InMemoryLessonRepository } from '../data/repositories/InMemoryLessonRepository';
 import { supabaseLessonRepository } from '../data/repositories/SupabaseLessonRepository';
 import { DemoAITutorService } from '../data/services/DemoAITutorService';
+import { GeminiAIServiceError, GeminiAITutorService } from '../data/services/GeminiAITutorService';
+import type { GeneratedLessonResponse } from '../domain/services/IAITutorService';
 import { useLessonStore } from '../app/store/useLessonStore';
 
 describe('Subject-Lesson Alignment & AI Loading Regression Suite', () => {
@@ -17,6 +19,10 @@ describe('Subject-Lesson Alignment & AI Loading Regression Suite', () => {
     useLessonStore.getState().resetLessonState();
     useLessonStore.getState().clearError();
     vi.clearAllMocks();
+  });
+
+  afterEach(() => {
+    vi.restoreAllMocks();
   });
 
   // 1. Ingliz tili tanlash -> ingliz tili mazmuni va to'g'ri course ID
@@ -104,16 +110,40 @@ describe('Subject-Lesson Alignment & AI Loading Regression Suite', () => {
   });
 
   // 5. AI xatolik qaytarganda (401/403/429/500) -> loading tugaydi, foydali xabar ko'rinadi
-  it('5. When AI service encounters an error, loading terminates and user-friendly error message is displayed', async () => {
-    const store = useLessonStore.getState();
-
-    // Mock supabaseLessonRepository.saveLesson or simulate generation failure
-    // Simulate an API 429 Rate Limit / Quota exceeded error
+  it('5. When AI lesson generation fails with 401/403/429/500, loading terminates and a user-friendly error message is displayed', async () => {
     vi.spyOn(console, 'warn').mockImplementation(() => {});
-    
-    // We can test loadLesson error handling when a non-existent lesson is loaded
-    await store.loadLesson('invalid_missing_lesson_id_999');
+    const failures = [
+      { status: 401, key: 'tutor.unauthorized' },
+      { status: 403, key: 'tutor.forbidden' },
+      { status: 429, key: 'tutor.rateLimit' },
+      { status: 500, key: 'tutor.unavailable' },
+    ] as const;
 
+    for (const { status, key } of failures) {
+      const failure = new GeminiAIServiceError(key, String(status), { status, language: 'uz' });
+      const generateSpy = vi
+        .spyOn(GeminiAITutorService.prototype, 'generateLesson')
+        .mockRejectedValueOnce(failure);
+
+      // Real store path: useLessonStore.generateAILesson -> GeminiAITutorService.generateLesson.
+      const result = await useLessonStore
+        .getState()
+        .generateAILesson('course_eng_01', 'skill_eng_listening', 'Conversational Greetings', 'medium');
+
+      expect(generateSpy).toHaveBeenCalledOnce();
+      const state = useLessonStore.getState();
+      expect(result, `status ${status}`).toBeNull();
+      expect(state.isLoading, `status ${status}`).toBe(false);
+      expect(state.isGeneratingAI, `status ${status}`).toBe(false);
+      expect(state.currentLesson, `status ${status}`).toBeNull();
+      expect(state.error, `status ${status}`).toContain('AI dars yaratishda xatolik');
+      expect(state.error, `status ${status}`).toContain(failure.message);
+      expect(state.error, `status ${status}`).not.toMatch(/\bat\s+\S+\s+\(|Error:\s/);
+      generateSpy.mockRestore();
+    }
+
+    // A missing lesson id still resolves to a clean, specific error.
+    await useLessonStore.getState().loadLesson('invalid_missing_lesson_id_999');
     const stateAfterMissingLoad = useLessonStore.getState();
     expect(stateAfterMissingLoad.isLoading).toBe(false);
     expect(stateAfterMissingLoad.currentLesson).toBeNull();
@@ -122,12 +152,56 @@ describe('Subject-Lesson Alignment & AI Loading Regression Suite', () => {
   });
 
   // 6. Noto'g'ri JSON yoki bo'sh response -> cheksiz loading bo'lmaydi
-  it('6. Malformed or empty response terminates loading immediately without freezing at 85%', async () => {
-    const store = useLessonStore.getState();
+  it('6. Malformed or empty AI lesson response terminates loading immediately without freezing at 85%', async () => {
+    vi.spyOn(console, 'warn').mockImplementation(() => {});
+    const emptyResponse: GeneratedLessonResponse = {
+      lessonId: '',
+      courseId: 'course_eng_01',
+      skillId: 'skill_eng_listening',
+      topic: 'Conversational Greetings',
+      level: 'beginner',
+      difficulty: 'medium',
+      title: '',
+      summary: '',
+      objective: '',
+      estimatedMinutes: 0,
+      steps: [],
+      questions: [],
+      isAiGenerated: true,
+    };
+    const mismatchedSubject: GeneratedLessonResponse = {
+      ...emptyResponse,
+      lessonId: 'lesson_ai_math_leak',
+      courseId: 'course_math_01',
+      skillId: 'skill_math_functions',
+      title: 'Chiziqli funksiyalar',
+      steps: [{ id: 's1', stepNumber: 1, type: 'concept', title: 'Funksiya', content: 'y = kx + b' }],
+    };
+    const cases = [
+      { response: emptyResponse, expected: 'AI xizmatidan yaroqli dars ma’lumotlari kelmadi.' },
+      { response: mismatchedSubject, expected: 'Yaratilgan dars tanlangan fan yoki ko‘nikmaga mos kelmadi.' },
+    ];
 
-    // Calling loadLesson with malformed/empty ID resolves to clean error and isLoading = false
-    await store.loadLesson('');
+    for (const { response, expected } of cases) {
+      const generateSpy = vi
+        .spyOn(GeminiAITutorService.prototype, 'generateLesson')
+        .mockResolvedValueOnce(response);
+      const result = await useLessonStore
+        .getState()
+        .generateAILesson('course_eng_01', 'skill_eng_listening', 'Conversational Greetings', 'medium');
 
+      expect(generateSpy).toHaveBeenCalledOnce();
+      const state = useLessonStore.getState();
+      expect(result).toBeNull();
+      expect(state.isLoading).toBe(false);
+      expect(state.isGeneratingAI).toBe(false);
+      expect(state.currentLesson).toBeNull();
+      expect(state.error).toContain(expected);
+      generateSpy.mockRestore();
+    }
+
+    // An empty lesson id is rejected without hanging either.
+    await useLessonStore.getState().loadLesson('');
     const state = useLessonStore.getState();
     expect(state.isLoading).toBe(false);
     expect(state.currentLesson).toBeNull();

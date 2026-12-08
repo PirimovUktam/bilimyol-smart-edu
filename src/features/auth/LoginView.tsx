@@ -2,7 +2,7 @@ import { LocalizedError, displayError } from '@/core/locales/LocalizedError';
 import { useTranslation } from '@/core/locales/useTranslation';
 import { useState, type FormEvent } from 'react';
 import { AlertCircle, ArrowRight, Play } from 'lucide-react';
-import { useAuth } from '@/core/context/AuthContext';
+import { useAuth } from '@/core/context/useAuth';
 import { isRemoteBackendConfigured } from '@/app/config/runtimeStatus';
 import { isWebDemoModeAllowed } from '@/core/runtime/demoRuntime';
 import { Button } from '@/presentation/components/Button';

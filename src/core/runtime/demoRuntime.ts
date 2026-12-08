@@ -1,12 +1,14 @@
 import { configureLearningRuntime } from '@/domain/personalization/learningRuntime';
 
 declare const __BILIMYOL_VERCEL_ENV__: string | undefined;
+declare const __BILIMYOL_APP_ENV__: string | undefined;
 
 export interface WebDemoEnvInput {
   prod?: boolean | string;
   dev?: boolean | string;
   mode?: string;
   appEnv?: string;
+  buildAppEnv?: string;
   vercelEnv?: string;
   buildVercelEnv?: string;
 }
@@ -38,6 +40,7 @@ function toBoolFlag(raw?: boolean | string): boolean {
  */
 export function resolveWebDemoModeAllowed(env: WebDemoEnvInput): boolean {
   const appEnv = normalizeEnvToken(env.appEnv);
+  const buildAppEnv = normalizeEnvToken(env.buildAppEnv);
   const vercelEnv = normalizeEnvToken(env.vercelEnv);
   const buildVercelEnv = normalizeEnvToken(env.buildVercelEnv);
   const mode = normalizeEnvToken(env.mode);
@@ -45,6 +48,7 @@ export function resolveWebDemoModeAllowed(env: WebDemoEnvInput): boolean {
   // Explicit production signals from any source always win — fail closed unconditionally.
   if (
     PRODUCTION_ENV_TOKENS.has(appEnv) ||
+    PRODUCTION_ENV_TOKENS.has(buildAppEnv) ||
     PRODUCTION_ENV_TOKENS.has(vercelEnv) ||
     PRODUCTION_ENV_TOKENS.has(buildVercelEnv)
   ) {
@@ -76,6 +80,8 @@ export function isWebDemoModeAllowed(): boolean {
   const metaEnv = import.meta.env as Record<string, string | boolean | undefined>;
   const buildVercelEnv =
     typeof __BILIMYOL_VERCEL_ENV__ === 'string' ? __BILIMYOL_VERCEL_ENV__ : '';
+  const buildAppEnv =
+    typeof __BILIMYOL_APP_ENV__ === 'string' ? __BILIMYOL_APP_ENV__ : '';
   const runtimeVercelEnv =
     typeof metaEnv.VITE_VERCEL_ENV === 'string' ? metaEnv.VITE_VERCEL_ENV : '';
 
@@ -84,6 +90,7 @@ export function isWebDemoModeAllowed(): boolean {
     dev: metaEnv.DEV,
     mode: typeof metaEnv.MODE === 'string' ? metaEnv.MODE : '',
     appEnv: typeof metaEnv.VITE_APP_ENV === 'string' ? metaEnv.VITE_APP_ENV : '',
+    buildAppEnv,
     vercelEnv: runtimeVercelEnv,
     buildVercelEnv,
   });

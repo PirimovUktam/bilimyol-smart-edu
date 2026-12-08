@@ -27,6 +27,7 @@ export interface DurablePendingAttempt {
 
 interface StoredLessonProgress {
   answeredQuestionIds: string[];
+  attemptedQuestionIds?: string[];
   updatedAt: number;
 }
 
@@ -210,27 +211,55 @@ export function clearPendingAttempt(
   removeRaw(pendingAttemptKey(accountId, courseId, lessonId, questionId));
 }
 
+function sanitizeIdList(
+  raw: unknown,
+  validQuestionIds?: ReadonlySet<string>,
+): string[] {
+  if (!Array.isArray(raw)) return [];
+  const unique = new Set<string>();
+  for (const id of raw) {
+    if (typeof id === 'string' && id.trim() && (!validQuestionIds || validQuestionIds.has(id))) {
+      unique.add(id);
+    }
+  }
+  return [...unique];
+}
+
+function readStoredLessonProgress(
+  accountId: string,
+  courseId: string,
+  lessonId: string,
+): Partial<StoredLessonProgress> | null {
+  const raw = readRaw(lessonProgressKey(accountId, courseId, lessonId));
+  if (!raw) return null;
+  try {
+    const parsed = JSON.parse(raw) as Partial<StoredLessonProgress>;
+    return parsed && typeof parsed === 'object' ? parsed : null;
+  } catch {
+    return null;
+  }
+}
+
 export function readPersistedAnsweredQuestionIds(
   accountId: string,
   courseId: string,
   lessonId: string,
   validQuestionIds?: ReadonlySet<string>,
 ): string[] {
-  const raw = readRaw(lessonProgressKey(accountId, courseId, lessonId));
-  if (!raw) return [];
-  try {
-    const parsed = JSON.parse(raw) as Partial<StoredLessonProgress>;
-    if (!parsed || !Array.isArray(parsed.answeredQuestionIds)) return [];
-    const unique = new Set<string>();
-    for (const id of parsed.answeredQuestionIds) {
-      if (typeof id === 'string' && id.trim() && (!validQuestionIds || validQuestionIds.has(id))) {
-        unique.add(id);
-      }
-    }
-    return [...unique];
-  } catch {
-    return [];
-  }
+  const parsed = readStoredLessonProgress(accountId, courseId, lessonId);
+  return sanitizeIdList(parsed?.answeredQuestionIds, validQuestionIds);
+}
+
+export function readPersistedAttemptedQuestionIds(
+  accountId: string,
+  courseId: string,
+  lessonId: string,
+  validQuestionIds?: ReadonlySet<string>,
+): string[] {
+  const parsed = readStoredLessonProgress(accountId, courseId, lessonId);
+  const answered = sanitizeIdList(parsed?.answeredQuestionIds, validQuestionIds);
+  const attempted = sanitizeIdList(parsed?.attemptedQuestionIds, validQuestionIds);
+  return [...new Set([...answered, ...attempted])];
 }
 
 export function writePersistedAnsweredQuestionIds(
@@ -239,13 +268,47 @@ export function writePersistedAnsweredQuestionIds(
   lessonId: string,
   answeredQuestionIds: readonly string[],
 ): void {
-  const unique = [...new Set(answeredQuestionIds.filter((id) => typeof id === 'string' && id.trim()))];
-  if (unique.length === 0) {
+  const existing = readStoredLessonProgress(accountId, courseId, lessonId);
+  const uniqueAnswered = sanitizeIdList([
+    ...sanitizeIdList(existing?.answeredQuestionIds),
+    ...answeredQuestionIds,
+  ]);
+  const uniqueAttempted = sanitizeIdList([
+    ...sanitizeIdList(existing?.attemptedQuestionIds),
+    ...uniqueAnswered,
+  ]);
+  if (uniqueAnswered.length === 0 && uniqueAttempted.length === 0) {
     removeRaw(lessonProgressKey(accountId, courseId, lessonId));
     return;
   }
   const payload: StoredLessonProgress = {
-    answeredQuestionIds: unique,
+    answeredQuestionIds: uniqueAnswered,
+    ...(uniqueAttempted.length > 0 ? { attemptedQuestionIds: uniqueAttempted } : {}),
+    updatedAt: Date.now(),
+  };
+  writeRaw(lessonProgressKey(accountId, courseId, lessonId), JSON.stringify(payload));
+}
+
+export function writePersistedAttemptedQuestionIds(
+  accountId: string,
+  courseId: string,
+  lessonId: string,
+  attemptedQuestionIds: readonly string[],
+): void {
+  const existing = readStoredLessonProgress(accountId, courseId, lessonId);
+  const uniqueAnswered = sanitizeIdList(existing?.answeredQuestionIds);
+  const uniqueAttempted = sanitizeIdList([
+    ...sanitizeIdList(existing?.attemptedQuestionIds),
+    ...uniqueAnswered,
+    ...attemptedQuestionIds,
+  ]);
+  if (uniqueAnswered.length === 0 && uniqueAttempted.length === 0) {
+    removeRaw(lessonProgressKey(accountId, courseId, lessonId));
+    return;
+  }
+  const payload: StoredLessonProgress = {
+    answeredQuestionIds: uniqueAnswered,
+    attemptedQuestionIds: uniqueAttempted,
     updatedAt: Date.now(),
   };
   writeRaw(lessonProgressKey(accountId, courseId, lessonId), JSON.stringify(payload));

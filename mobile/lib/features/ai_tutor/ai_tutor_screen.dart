@@ -1,6 +1,8 @@
 import 'dart:async';
 
+import 'package:flutter/foundation.dart' show ValueListenable;
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart' show ScrollDirection;
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -30,15 +32,43 @@ class AITutorScreen extends ConsumerStatefulWidget {
   ConsumerState<AITutorScreen> createState() => _AITutorScreenState();
 }
 
+typedef _StreamingTarget = ({AITutorChatScope scope, String messageId});
+
 class _AITutorScreenState extends ConsumerState<AITutorScreen> {
   final TextEditingController _controller = TextEditingController();
   final ScrollController _scrollController = ScrollController();
   bool _isSending = false;
   bool _isGeneratingLesson = false;
   int _requestGeneration = 0;
-  String? _streamingMessageId;
-  int _streamingVisibleLength = 0;
+  // Typewriter reveal state lives in leaf-scoped notifiers keyed by (scope, id)
+  // so each tick only rebuilds the active streaming YolchiBubble and switching
+  // courses never flashes truncated completed messages sharing the same id.
+  final ValueNotifier<_StreamingTarget?> _streamingTarget =
+      ValueNotifier<_StreamingTarget?>(null);
+  final ValueNotifier<int> _streamingVisibleLength = ValueNotifier<int>(0);
+  AITutorChatScope? _activeChatScope;
   Timer? _streamingTimer;
+  bool _revealScrollScheduled = false;
+
+  static const Duration _streamingTick = Duration(milliseconds: 32);
+
+  void _stopStreamingReveal({bool deferNotify = false}) {
+    _streamingTimer?.cancel();
+    _streamingTimer = null;
+    final targetToClear = _streamingTarget.value;
+    if (targetToClear == null) return;
+    if (deferNotify) {
+      scheduleMicrotask(() {
+        if (mounted &&
+            _streamingTimer == null &&
+            _streamingTarget.value == targetToClear) {
+          _streamingTarget.value = null;
+        }
+      });
+    } else {
+      _streamingTarget.value = null;
+    }
+  }
 
   AITutorChatScope _resolveChatScope({required bool watch}) {
     final authScope = watch
@@ -83,6 +113,9 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
   @override
   void dispose() {
     _streamingTimer?.cancel();
+    _streamingTimer = null;
+    _streamingTarget.dispose();
+    _streamingVisibleLength.dispose();
     _controller.dispose();
     _scrollController.dispose();
     super.dispose();
@@ -96,60 +129,110 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
   }
 
   void _scrollToBottom({bool force = false}) {
+    final expectedScope = _activeChatScope;
     WidgetsBinding.instance.addPostFrameCallback((_) {
-      if (mounted) {
+      if (mounted && _activeChatScope == expectedScope) {
         final disableAnimations =
             MediaQuery.maybeDisableAnimationsOf(context) ?? false;
         scrollToBottomSmart(
           _scrollController,
           force: force,
-          disableAnimations: disableAnimations,
+          // While a reveal is growing the list every tick, animating toward a
+          // moving maxScrollExtent would be immediately superseded; jump instead.
+          disableAnimations:
+              disableAnimations || _streamingTarget.value != null,
         );
       }
     });
   }
 
-  void _startStreamingReveal(String msgId, String fullText) {
+  /// Keeps the growing streaming bubble pinned to the bottom with a single
+  /// post-frame `jumpTo` per frame instead of stacking 150ms `animateTo` calls.
+  void _followRevealToBottom() {
+    if (_revealScrollScheduled) return;
+    _revealScrollScheduled = true;
+    final expectedScope = _activeChatScope;
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      _revealScrollScheduled = false;
+      if (!mounted || _activeChatScope != expectedScope) return;
+      scrollToBottomSmart(_scrollController, disableAnimations: true);
+    });
+  }
+
+  void _startStreamingReveal(
+    String msgId,
+    String fullText,
+    AITutorChatScope scope,
+  ) {
+    if (scope != _activeChatScope) return;
     _streamingTimer?.cancel();
+    _streamingTimer = null;
     final disableAnimations =
         MediaQuery.maybeDisableAnimationsOf(context) ?? false;
     if (disableAnimations || fullText.length <= 16) {
-      setState(() {
-        _streamingMessageId = null;
-      });
+      _streamingTarget.value = null;
       return;
     }
 
-    setState(() {
-      _streamingMessageId = msgId;
-      _streamingVisibleLength = 12.clamp(0, fullText.length);
-    });
+    final target = (scope: scope, messageId: msgId);
+    _streamingVisibleLength.value = _clampUtf16Boundary(
+      fullText,
+      12.clamp(0, fullText.length),
+    );
+    _streamingTarget.value = target;
 
-    final step = ((fullText.length / 18).ceil()).clamp(4, 28);
-    _streamingTimer = Timer.periodic(const Duration(milliseconds: 16), (timer) {
-      if (!mounted) {
+    // 32ms ticks with a doubled step keep the ~0.3s reveal duration of the
+    // previous 16ms/60Hz timer while halving the work per second.
+    final step = ((fullText.length / 9).ceil()).clamp(8, 56);
+    _streamingTimer = Timer.periodic(_streamingTick, (timer) {
+      if (!mounted || target.scope != _activeChatScope) {
         timer.cancel();
+        if (identical(_streamingTimer, timer)) {
+          _streamingTimer = null;
+          if (mounted && _streamingTarget.value == target) {
+            _streamingTarget.value = null;
+          }
+        }
         return;
       }
-      final nextLen = _streamingVisibleLength + step;
+      final reducedMotion =
+          MediaQuery.maybeDisableAnimationsOf(context) ?? false;
+      final nextLen = reducedMotion
+          ? fullText.length
+          : _clampUtf16Boundary(
+              fullText,
+              (_streamingVisibleLength.value + step).clamp(0, fullText.length),
+            );
       if (nextLen >= fullText.length) {
         timer.cancel();
-        setState(() {
-          _streamingMessageId = null;
-        });
-        _scrollToBottom(force: true);
-      } else {
-        setState(() {
-          _streamingVisibleLength = nextLen;
-        });
+        _streamingTimer = null;
+        // Clear target before updating visible length so the leaf bubble
+        // detaches its length listener without firing a redundant tick rebuild.
+        _streamingTarget.value = null;
+        _streamingVisibleLength.value = fullText.length;
         _scrollToBottom(force: false);
+      } else {
+        _streamingVisibleLength.value = nextLen;
+        _followRevealToBottom();
       }
     });
+  }
+
+  bool _shouldFollowReplyScroll(double pixelsAtSend) {
+    if (!_scrollController.hasClients) return true;
+    final pos = _scrollController.position;
+    if (pos.maxScrollExtent - pos.pixels <= 120) return true;
+    // Keep following when the post-send animateTo is still advancing downward
+    // and the learner has not scrolled upward away from the bottom.
+    return pos.isScrollingNotifier.value &&
+        pos.pixels >= pixelsAtSend &&
+        pos.userScrollDirection != ScrollDirection.forward;
   }
 
   Future<void> _sendMessage({String? prompt, bool retry = false}) async {
     final query = (prompt ?? _controller.text).trim();
     if (query.isEmpty || _isSending) return;
+    _stopStreamingReveal();
     final requestGeneration = ++_requestGeneration;
     final chatScope = _resolveChatScope(watch: false);
     final chatNotifier = ref.read(aiTutorChatHistoryProvider(chatScope).notifier);
@@ -157,6 +240,8 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
       ref.read(aiTutorChatHistoryProvider(chatScope)).history,
     );
 
+    final pixelsAtSend =
+        _scrollController.hasClients ? _scrollController.position.pixels : 0.0;
     chatNotifier.addUserMessage(
       text: query,
       time: _now(),
@@ -229,6 +314,7 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
                   .toList(growable: false) ??
               const <String>[]);
 
+    var wasNearBottomBeforeReply = true;
     try {
       final service = ref.read(aiTutorServiceProvider);
       final response = await service.askTutor(
@@ -248,6 +334,7 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
         ),
       );
       if (!mounted || requestGeneration != _requestGeneration) return;
+      wasNearBottomBeforeReply = _shouldFollowReplyScroll(pixelsAtSend);
       final aiMsgId = chatNotifier.addAiMessage(
         response: response,
         time: _now(),
@@ -256,9 +343,10 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
       setState(() {
         _isSending = false;
       });
-      _startStreamingReveal(aiMsgId, response.answer);
+      _startStreamingReveal(aiMsgId, response.answer, chatScope);
     } on AITutorUnavailableException catch (e) {
       if (!mounted || requestGeneration != _requestGeneration) return;
+      wasNearBottomBeforeReply = _shouldFollowReplyScroll(pixelsAtSend);
       chatNotifier.addErrorMessage(
         text: e.message,
         time: _now(),
@@ -269,6 +357,7 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
       });
     } catch (_) {
       if (!mounted || requestGeneration != _requestGeneration) return;
+      wasNearBottomBeforeReply = _shouldFollowReplyScroll(pixelsAtSend);
       chatNotifier.addErrorMessage(
         text: s.aiTutorGenericError,
         time: _now(),
@@ -278,7 +367,9 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
         _isSending = false;
       });
     }
-    _scrollToBottom(force: true);
+    if (chatScope == _activeChatScope && wasNearBottomBeforeReply) {
+      _scrollToBottom(force: true);
+    }
   }
 
   Future<void> _launchFormativePracticeLesson({
@@ -347,6 +438,10 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
     final courseState = ref.watch(courseStateNotifierProvider);
     final course = courseState.activeCourse;
     final chatScope = _resolveChatScope(watch: true);
+    if (_activeChatScope != null && _activeChatScope != chatScope) {
+      _stopStreamingReveal(deferNotify: true);
+    }
+    _activeChatScope = chatScope;
     final chatState = ref.watch(aiTutorChatHistoryProvider(chatScope));
     final chatNotifier = ref.read(aiTutorChatHistoryProvider(chatScope).notifier);
     final messages = <AITutorChatMessage>[
@@ -538,31 +633,46 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
                           final resolvedText = msg.id == 'welcome_0'
                               ? s.aiTutorWelcomeMessage
                               : msg.text;
-                          final isStreaming = _streamingMessageId == msg.id;
-                          final visibleText = isStreaming
-                              ? resolvedText.substring(
-                                  0,
-                                  _streamingVisibleLength.clamp(
-                                    0,
-                                    resolvedText.length,
-                                  ),
-                                )
-                              : resolvedText;
-                          return YolchiBubble(
-                            key: ValueKey(msg.id),
-                            id: msg.id,
-                            message: visibleText,
-                            isYolchi: msg.isAI,
-                            isStreaming: isStreaming,
-                            isError: msg.isError,
-                            time: msg.time,
-                            uiLocale: lang,
-                            showHelpfulAction:
-                                msg.isAI && !msg.isError && msg.id != 'welcome_0',
-                            isHelpful:
-                                chatState.helpfulMessageIds.contains(msg.id),
-                            onToggleHelpful: () =>
-                                chatNotifier.toggleHelpful(msg.id),
+                          YolchiBubble buildBubble({
+                            required String text,
+                            required bool isStreaming,
+                          }) {
+                            return YolchiBubble(
+                              key: ValueKey((chatScope, msg.id)),
+                              id: msg.id,
+                              message: text,
+                              isYolchi: msg.isAI,
+                              isStreaming: isStreaming,
+                              isError: msg.isError,
+                              time: msg.time,
+                              uiLocale: lang,
+                              showHelpfulAction: msg.isAI &&
+                                  !msg.isError &&
+                                  msg.id != 'welcome_0',
+                              isHelpful:
+                                  chatState.helpfulMessageIds.contains(msg.id),
+                              onToggleHelpful: () =>
+                                  chatNotifier.toggleHelpful(msg.id),
+                            );
+                          }
+
+                          if (!msg.isAI) {
+                            return buildBubble(
+                              text: resolvedText,
+                              isStreaming: false,
+                            );
+                          }
+                          return _StreamingYolchiBubble(
+                            key: ValueKey(('stream_slot', chatScope, msg.id)),
+                            chatScope: chatScope,
+                            messageId: msg.id,
+                            fullText: resolvedText,
+                            streamingTarget: _streamingTarget,
+                            streamingVisibleLength: _streamingVisibleLength,
+                            builder: (text, isStreaming) => buildBubble(
+                              text: text,
+                              isStreaming: isStreaming,
+                            ),
                           );
                         },
                       );
@@ -824,5 +934,124 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
         ),
       ),
     );
+  }
+}
+
+/// Adjusts a UTF-16 code-unit offset so `String.substring(0, end)` never cuts
+/// between a high surrogate (`0xD800..0xDBFF`) and its trailing low surrogate.
+int _clampUtf16Boundary(String text, int rawEnd) {
+  var end = rawEnd.clamp(0, text.length);
+  if (end > 0 && end < text.length) {
+    final prev = text.codeUnitAt(end - 1);
+    final next = text.codeUnitAt(end);
+    if (prev >= 0xD800 && prev <= 0xDBFF && next >= 0xDC00 && next <= 0xDFFF) {
+      end += 1;
+    }
+  }
+  return end;
+}
+
+/// Subscribes to [streamingVisibleLength] only while this bubble's
+/// `(chatScope, messageId)` matches [streamingTarget] and renders its child at
+/// a constant widget-tree depth so the underlying [YolchiBubble] `Element`
+/// (and entrance `TweenAnimationBuilder`) is never unmounted/remounted when
+/// streaming finishes.
+class _StreamingYolchiBubble extends StatefulWidget {
+  const _StreamingYolchiBubble({
+    super.key,
+    required this.chatScope,
+    required this.messageId,
+    required this.fullText,
+    required this.streamingTarget,
+    required this.streamingVisibleLength,
+    required this.builder,
+  });
+
+  final AITutorChatScope chatScope;
+  final String messageId;
+  final String fullText;
+  final ValueListenable<_StreamingTarget?> streamingTarget;
+  final ValueListenable<int> streamingVisibleLength;
+  final Widget Function(String visibleText, bool isStreaming) builder;
+
+  @override
+  State<_StreamingYolchiBubble> createState() => _StreamingYolchiBubbleState();
+}
+
+class _StreamingYolchiBubbleState extends State<_StreamingYolchiBubble> {
+  bool _isStreaming = false;
+  bool _listeningToLength = false;
+
+  @override
+  void initState() {
+    super.initState();
+    widget.streamingTarget.addListener(_handleStreamingTargetChanged);
+    _syncStreamingState(notify: false);
+  }
+
+  @override
+  void didUpdateWidget(covariant _StreamingYolchiBubble oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.streamingTarget != widget.streamingTarget) {
+      oldWidget.streamingTarget.removeListener(_handleStreamingTargetChanged);
+      widget.streamingTarget.addListener(_handleStreamingTargetChanged);
+    }
+    if (oldWidget.streamingVisibleLength != widget.streamingVisibleLength &&
+        _listeningToLength) {
+      oldWidget.streamingVisibleLength.removeListener(_handleLengthChanged);
+      widget.streamingVisibleLength.addListener(_handleLengthChanged);
+    }
+    _syncStreamingState(notify: false);
+  }
+
+  @override
+  void dispose() {
+    widget.streamingTarget.removeListener(_handleStreamingTargetChanged);
+    if (_listeningToLength) {
+      widget.streamingVisibleLength.removeListener(_handleLengthChanged);
+      _listeningToLength = false;
+    }
+    super.dispose();
+  }
+
+  void _handleStreamingTargetChanged() => _syncStreamingState(notify: true);
+
+  void _handleLengthChanged() {
+    if (_isStreaming && mounted) {
+      setState(() {});
+    }
+  }
+
+  void _syncStreamingState({required bool notify}) {
+    final nextStreaming =
+        widget.streamingTarget.value ==
+        (scope: widget.chatScope, messageId: widget.messageId);
+    if (nextStreaming && !_listeningToLength) {
+      widget.streamingVisibleLength.addListener(_handleLengthChanged);
+      _listeningToLength = true;
+    } else if (!nextStreaming && _listeningToLength) {
+      widget.streamingVisibleLength.removeListener(_handleLengthChanged);
+      _listeningToLength = false;
+    }
+    if (nextStreaming != _isStreaming) {
+      _isStreaming = nextStreaming;
+      if (notify && mounted) {
+        setState(() {});
+      }
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final visibleText = _isStreaming
+        ? widget.fullText.substring(
+            0,
+            _clampUtf16Boundary(
+              widget.fullText,
+              widget.streamingVisibleLength.value,
+            ),
+          )
+        : widget.fullText;
+    return widget.builder(visibleText, _isStreaming);
   }
 }

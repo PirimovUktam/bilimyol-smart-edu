@@ -68,7 +68,7 @@ export async function startEnglishPlacement(page, baseUrl, helpers) {
     .check();
   await main
     .getByRole('button', {
-      name: /Ixtiyoriy diagnostika|Необязательная диагностика/i,
+      name: /Diagnostika testini boshlash|Начать диагностический тест|Ixtiyoriy diagnostika|Необязательная диагностика/i,
     })
     .click();
   await main
@@ -259,28 +259,86 @@ export async function openRoadmapNodeLesson(page, nodeTitlePattern) {
   await nodeCard
     .first()
     .getByRole('button', {
-      name: /Darsni boshlash|Qayta ko‘rish|Начать урок|Повторить/i,
+      name: /Darsni boshlash|Sinovni boshlash|Qayta ko‘rish|Начать урок|Начать тест|Повторить/i,
     })
     .click();
 }
 
+export async function completeA1GreetingsNode(page) {
+  const main = page.getByRole('main');
+  await openRoadmapNodeLesson(page, /Salomlashish va so‘zlarni moslash/i);
+  await advanceToExerciseStep(page);
+  const pairs = [
+    ['Good morning', 'Xayrli tong'],
+    ['Good evening', 'Xayrli kech'],
+    ['How are you?', 'Ahvolingiz qanday?'],
+    ["I'm fine, thanks.", 'Yaxshiman, rahmat.'],
+  ];
+  for (const [left, right] of pairs) {
+    await main.getByRole('button', { name: left }).first().click();
+    await main.getByRole('button', { name: right }).first().click();
+  }
+  await main.getByRole('button', { name: /^TEKSHIRISH$/i }).click();
+  await main.getByText('To‘g‘ri javob!', { exact: true }).waitFor({ state: 'visible' });
+  await finishCompletionDialog(page);
+}
+
+export async function completeA1SpeakingNode(page) {
+  const main = page.getByRole('main');
+  await openRoadmapNodeLesson(page, /Speaking: O‘zini tanishtirish/i);
+  await advanceToExerciseStep(page);
+  await main
+    .getByRole('textbox')
+    .first()
+    .fill("Hello! My name is Aziza. Nice to meet you. I am from Tashkent.");
+  await main
+    .getByRole('button', { name: /^TEKSHIRISH$|Topshirish|Namunani ko‘rish|Baholash/i })
+    .first()
+    .click();
+  const completeBtn = main.getByRole('button', { name: /Darsni yakunlash|Tasdiqlash|Yakunlash/i }).first();
+  await completeBtn.waitFor({ state: 'visible' });
+  const checkboxes = main.getByRole('checkbox');
+  const boxCount = await checkboxes.count();
+  for (let i = 0; i < boxCount; i++) {
+    if (!(await checkboxes.nth(i).isChecked().catch(() => false))) {
+      await checkboxes.nth(i).check();
+    }
+  }
+  await completeBtn.click();
+  await finishCompletionDialog(page);
+}
+
+export async function completeFillBlankLesson(page, answerText) {
+  const main = page.getByRole('main');
+  await advanceToExerciseStep(page);
+  await main.getByRole('textbox').first().fill(answerText);
+  await main.getByRole('button', { name: /^TEKSHIRISH$|^ПРОВЕРИТЬ$/i }).click();
+  await main
+    .getByText(/To‘g‘ri javob!|Верный ответ!/i)
+    .first()
+    .waitFor({ state: 'visible' });
+  await finishCompletionDialog(page);
+}
+
 export async function unlockEnglishRoadmapUpTo(page, targetNodeKey) {
   const main = page.getByRole('main');
+  const origin = new URL(page.url()).origin;
   const roadmapHeading = main.getByRole('heading', {
     name: /Mening ta’lim yo‘lim|Мой путь обучения/i,
   });
 
-  const sequence = [
-    { key: 'vocab', heading: /^Vocabulary$/i, answer: 'between the chair and the shelf' },
-    { key: 'gram', heading: /^Grammar$/i, answer: 'does' },
-    { key: 'list', heading: /^Listening$/i, answer: '15:15 (quarter past three)' },
-  ];
-
-  for (const item of sequence) {
-    if (item.key === targetNodeKey) break;
+  if (targetNodeKey === 'vocab') {
+    await openDirectEnglishLesson(page, origin, 'lesson_eng_a1_u2_checkpoint');
+    await completeFillBlankLesson(page, 'watches');
+  } else if (targetNodeKey === 'list') {
+    await openDirectEnglishLesson(page, origin, 'lesson_eng_a1_u2_checkpoint');
+    await completeFillBlankLesson(page, 'watches');
     await roadmapHeading.first().waitFor({ state: 'visible' });
-    await openRoadmapNodeLesson(page, item.heading);
-    await completeMcqLesson(page, item.answer);
+    await openRoadmapNodeLesson(page, /^Vocabulary$/i);
+    await completeMcqLesson(page, 'between the chair and the shelf');
+  } else if (targetNodeKey === 'read') {
+    await openDirectEnglishLesson(page, origin, 'lesson_eng_a1_u3_checkpoint');
+    await completeMcqLesson(page, 'The study desk is beside the window.');
   }
   await roadmapHeading.first().waitFor({ state: 'visible' });
 }
@@ -428,6 +486,10 @@ export async function solveEnglishPlacement(page, { accuracy = 'high', maxSteps 
       break;
     }
     await main.getByRole('button', { name: /Keyingi savol|Следующий вопрос/i }).click();
+    await main
+      .getByText(new RegExp(`^${step + 1}\\s*/\\s*\\d+\\s+(savol|вопрос)`, 'i'))
+      .first()
+      .waitFor({ state: 'visible' });
   }
 
   await main
@@ -813,11 +875,17 @@ export async function completeInteractiveStepAndFinishLesson(
           for (let idx = 0; idx < optCount; idx++) {
             await candidates.nth(idx).click();
             await submitBtn.first().click();
+            const correctFeedback = main.getByText(/To‘g‘ri javob!|Верно!/i).first();
+            const retryBtn = main.getByRole('button', { name: /Qayta urinish|Попробовать снова/i }).first();
+            await Promise.race([
+              completionDialog.waitFor({ state: 'visible' }),
+              correctFeedback.waitFor({ state: 'visible' }),
+              retryBtn.waitFor({ state: 'visible' }),
+            ]).catch(() => {});
             if (await completionDialog.isVisible().catch(() => false)) break;
-            if (await main.getByText(/To‘g‘ri javob!|Верно!/i).first().isVisible().catch(() => false)) break;
-            const retryBtn = main.getByRole('button', { name: /Qayta urinish|Попробовать снова/i });
-            if (await retryBtn.first().isVisible().catch(() => false)) {
-              await retryBtn.first().click();
+            if (await correctFeedback.isVisible().catch(() => false)) break;
+            if (await retryBtn.isVisible().catch(() => false)) {
+              await retryBtn.click();
             }
           }
         }

@@ -2,7 +2,8 @@
 import React from 'react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { act, cleanup, fireEvent, render, waitFor } from '@testing-library/react';
-import { AuthProvider, useAuth } from '@/core/context/AuthContext';
+import { AuthProvider } from '@/core/context/AuthContext';
+import { useAuth } from '@/core/context/useAuth';
 import { AppRouter } from '@/app/router/AppRouter';
 import { RegisterView } from '@/features/auth/RegisterView';
 import { LoginView } from '@/features/auth/LoginView';

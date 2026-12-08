@@ -11,7 +11,7 @@ vi.mock('zustand', async (importOriginal) => {
   const react = await import('react');
   return {
     ...actual,
-    create: ((createState: Parameters<typeof actual.create>[0]) => {
+    create: ((createState?: import('zustand').StateCreator<unknown>) => {
       if (!createState) return actual.create;
       const api = actual.create(createState);
       return Object.assign(
@@ -23,7 +23,8 @@ vi.mock('zustand', async (importOriginal) => {
           ),
         api,
       );
-    }) as typeof actual.create,
+      // Runtime stand-in for the overloaded generic create(); the double cast is confined to this mock boundary.
+    }) as unknown as typeof actual.create,
   };
 });
 
@@ -236,10 +237,8 @@ vi.mock('../core/config/supabase', () => ({
   },
 }));
 
-import {
-  AuthProvider,
-  useAuth,
-} from '../core/context/AuthContext';
+import { AuthProvider } from '../core/context/AuthContext';
+import { useAuth } from '../core/context/useAuth';
 import { parseAuthCallbackLocation } from '../core/utils/authCallback';
 import { AppRouter } from '../app/router/AppRouter';
 import { SupabaseLearnerRepository, supabaseLearnerRepository } from '../data/repositories/SupabaseLearnerRepository';

@@ -7,11 +7,8 @@ import {
 import { InMemoryLearnerRepository } from '@/data/repositories/InMemoryLearnerRepository';
 import { SubmitLessonAnswerUseCase } from '@/domain/usecases/SubmitLessonAnswerUseCase';
 import { SEED_LESSONS } from '@/data/datasources/lessons';
-import {
-  FlashcardDeck,
-  markDeckCardRemembered,
-  requeueDeckCard,
-} from '@/features/lesson/FlashcardDeck';
+import { FlashcardDeck } from '@/features/lesson/FlashcardDeck';
+import { markDeckCardRemembered, requeueDeckCard } from '@/features/lesson/flashcardDeckQueue';
 import type { LessonFlashcard } from '@/domain/entities/Lesson';
 
 describe('Free-text normalization & matching', () => {
@@ -97,7 +94,6 @@ describe('InMemoryLearnerRepository free-text grading, retries & persistence', (
       questionId: question.id,
       selectedIndex: 0,
       selectedAnswer: 'Sam',
-      timeSpentSeconds: 3,
       language: 'uz',
     });
     expect(directWrong.isCorrect).toBe(false);
@@ -109,7 +105,6 @@ describe('InMemoryLearnerRepository free-text grading, retries & persistence', (
       questionId: question.id,
       selectedIndex: 0,
       selectedAnswer: 'Sam',
-      timeSpentSeconds: 3,
       language: 'uz',
     });
     expect(directRepeatWrong.isCorrect).toBe(false);
@@ -124,7 +119,6 @@ describe('InMemoryLearnerRepository free-text grading, retries & persistence', (
       questionId: question.id,
       selectedIndex: 0,
       selectedAnswer: "I'm Sam",
-      timeSpentSeconds: 3,
       language: 'uz',
     });
     expect(directCorrect.isCorrect).toBe(true);

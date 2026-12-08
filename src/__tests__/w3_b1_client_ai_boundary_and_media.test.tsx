@@ -26,7 +26,7 @@ vi.mock('zustand', async (importOriginal) => {
   const React = await import('react');
   return {
     ...actual,
-    create: ((createState: Parameters<typeof actual.create>[0]) => {
+    create: ((createState?: import('zustand').StateCreator<unknown>) => {
       if (!createState) return actual.create;
       const api = actual.create(createState);
       return Object.assign(
@@ -38,7 +38,8 @@ vi.mock('zustand', async (importOriginal) => {
           ),
         api,
       );
-    }) as typeof actual.create,
+      // Runtime stand-in for the overloaded generic create(); the double cast is confined to this mock boundary.
+    }) as unknown as typeof actual.create,
   };
 });
 

@@ -2,23 +2,12 @@ import { LocalizedError, displayError } from '@/core/locales/LocalizedError';
 import { useTranslation } from '@/core/locales/useTranslation';
 import { useState, type FormEvent } from 'react';
 import { ArrowLeft, CheckCircle2 } from 'lucide-react';
-import { useAuth } from '@/core/context/AuthContext';
+import { useAuth } from '@/core/context/useAuth';
 import { Button } from '@/presentation/components/Button';
 import { PasswordInput } from '@/presentation/components/PasswordInput';
 import { SectionState } from '@/presentation/components/SectionState';
 import { AuthLayout } from './AuthLayout';
-
-export function shouldSignOutOnRecoveryExit({
-  isPasswordRecovery,
-  done,
-  hasSession,
-}: {
-  isPasswordRecovery: boolean;
-  done: boolean;
-  hasSession: boolean;
-}): boolean {
-  return isPasswordRecovery || done || hasSession;
-}
+import { shouldSignOutOnRecoveryExit } from './recoveryExit';
 
 export function ResetPasswordView({ onNavigateLogin }: { onNavigateLogin: () => void }) {
   const { t } = useTranslation();

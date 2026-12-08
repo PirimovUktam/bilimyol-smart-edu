@@ -2,12 +2,8 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it, vi } from 'vitest';
 import { readApprovedLessonMedia } from '@/domain/entities/LessonMedia';
 import { mapLearnerLesson } from '@/data/repositories/SupabaseLessonRepository';
-import {
-  LessonMediaPlayer,
-  getCaptionLabel,
-  parseTranscriptTurns,
-  replayMediaElement,
-} from '@/features/lesson/LessonMediaPlayer';
+import { LessonMediaPlayer } from '@/features/lesson/LessonMediaPlayer';
+import { getCaptionLabel, parseTranscriptTurns, replayMediaElement } from '@/features/lesson/lessonMediaUtils';
 
 const video = {
   kind: 'video',

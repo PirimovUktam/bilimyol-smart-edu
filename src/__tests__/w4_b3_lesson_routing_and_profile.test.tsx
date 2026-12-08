@@ -72,6 +72,7 @@ import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useLessonStore } from '@/app/store/useLessonStore';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
 import * as AuthContextModule from '@/core/context/AuthContext';
+import * as UseAuthModule from '@/core/context/useAuth';
 import { usePreferences } from '@/core/preferences/preferences';
 import { setDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import { resetAllSessionStores } from '@/core/runtime/sessionReset';
@@ -271,6 +272,15 @@ describe('W4-B3 FIX-P2-20 Web Lesson Routing, Vercel Config, and Profile Parity'
           content: 'Salom',
         },
       ],
+      reinforcementExercise: {
+        id: 'q_reinf_eng_starter',
+        courseId: 'course_eng_01',
+        skillId: 'skill_eng_vocab',
+        text: 'Choose the greeting',
+        options: ['Hello', 'Goodbye'],
+        difficulty: 'easy',
+        explanation: '',
+      },
     };
 
     const getLessonSpy = vi
@@ -336,6 +346,15 @@ describe('W4-B3 FIX-P2-20 Web Lesson Routing, Vercel Config, and Profile Parity'
       estimatedMinutes: 8,
       summary: 'Summary',
       steps: [{ id: 's1', stepNumber: 1, type: 'concept', title: 'Step 1', content: 'Content' }],
+      reinforcementExercise: {
+        id: 'q_reinf_eng_starter',
+        courseId: 'course_eng_01',
+        skillId: 'skill_eng_vocab',
+        text: 'Choose the greeting',
+        options: ['Hello', 'Goodbye'],
+        difficulty: 'easy',
+        explanation: '',
+      },
     });
 
     // Unauthenticated user visits deep-linked lesson URL
@@ -504,7 +523,7 @@ describe('W4-B3 FIX-P2-20 Web Lesson Routing, Vercel Config, and Profile Parity'
       clearSession: vi.fn(),
     });
 
-    vi.spyOn(AuthContextModule, 'useAuth').mockReturnValue({
+    vi.spyOn(UseAuthModule, 'useAuth').mockReturnValue({
       user: null,
       session: null,
       profile: {
@@ -570,7 +589,7 @@ describe('W4-B3 FIX-P2-20 Web Lesson Routing, Vercel Config, and Profile Parity'
       clearSession: vi.fn(),
     });
 
-    vi.spyOn(AuthContextModule, 'useAuth').mockReturnValue({
+    vi.spyOn(UseAuthModule, 'useAuth').mockReturnValue({
       user: null,
       session: null,
       profile: {
@@ -663,7 +682,7 @@ describe('W4-B3 FIX-P2-20 Web Lesson Routing, Vercel Config, and Profile Parity'
       clearSession: vi.fn(),
     });
 
-    vi.spyOn(AuthContextModule, 'useAuth').mockReturnValue({
+    vi.spyOn(UseAuthModule, 'useAuth').mockReturnValue({
       user: null,
       session: null,
       profile: {
@@ -884,7 +903,7 @@ describe('W4-B3 FIX-P2-20 Web Lesson Routing, Vercel Config, and Profile Parity'
       setDemoUser: vi.fn(),
     };
 
-    const useAuthSpy = vi.spyOn(AuthContextModule, 'useAuth').mockReturnValue(authStub);
+    const useAuthSpy = vi.spyOn(UseAuthModule, 'useAuth').mockReturnValue(authStub);
 
     const { rerender } = render(
       <ProfileView

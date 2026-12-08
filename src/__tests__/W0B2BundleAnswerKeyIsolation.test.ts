@@ -2,6 +2,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
+import { makeLearnerProfile, makeLearningPath } from '@/test/fixtures';
 
 const backend = vi.hoisted(() => ({
   configured: true,
@@ -646,7 +647,7 @@ describe('W0-B2 UI async lifecycle & error boundary resilience', () => {
   afterEach(() => {
     vi.doUnmock('@/data/datasources/english/flashcards');
     vi.doUnmock('@/features/ai-tutor/YolchiAIChatView');
-    vi.doUnmock('@/core/context/AuthContext');
+    vi.doUnmock('@/core/context/useAuth');
     vi.unstubAllGlobals();
     vi.resetModules();
   });
@@ -680,21 +681,16 @@ describe('W0-B2 UI async lifecycle & error boundary resilience', () => {
 
     csB.setState({ activeCourse: englishCourse, activeCourseSkills: [] });
     lsB.setState({
-      profile: {
+      profile: makeLearnerProfile({
         id: 'learner-b',
-        courseId: 'course_eng_01',
-        displayName: 'Test B',
-        xp: 0,
-        streakDays: 0,
+        selectedCourseId: 'course_eng_01',
+        name: 'Test B',
         completedLessonIds: ['lesson_eng_starter'],
-        scoresByCourse: {},
         flashcardSrsByCourse: {},
-        onboardingCompleted: true,
-        placementCompleted: true,
-      },
+      }),
     });
     rsB.setState({
-      roadmap: { courseId: 'course_eng_01', nodes: [] },
+      roadmap: makeLearningPath({ courseId: 'course_eng_01' }),
       error: null,
       loadRoadmap: vi.fn().mockResolvedValue(undefined),
     });
@@ -775,21 +771,16 @@ describe('W0-B2 UI async lifecycle & error boundary resilience', () => {
 
     cs2.setState({ activeCourse: englishCourse, activeCourseSkills: [] });
     ls2.setState({
-      profile: {
+      profile: makeLearnerProfile({
         id: 'learner-2',
-        courseId: 'course_eng_01',
-        displayName: 'Test 2',
-        xp: 0,
-        streakDays: 0,
+        selectedCourseId: 'course_eng_01',
+        name: 'Test 2',
         completedLessonIds: ['lesson_eng_starter'],
-        scoresByCourse: {},
         flashcardSrsByCourse: {},
-        onboardingCompleted: true,
-        placementCompleted: true,
-      },
+      }),
     });
     rs2.setState({
-      roadmap: { courseId: 'course_eng_01', nodes: [] },
+      roadmap: makeLearningPath({ courseId: 'course_eng_01' }),
       error: null,
       loadRoadmap: vi.fn().mockResolvedValue(undefined),
     });
@@ -848,21 +839,16 @@ describe('W0-B2 UI async lifecycle & error boundary resilience', () => {
 
     cs3.setState({ activeCourse: englishCourse, activeCourseSkills: [] });
     ls3.setState({
-      profile: {
+      profile: makeLearnerProfile({
         id: 'learner-3',
-        courseId: 'course_eng_01',
-        displayName: 'Test 3',
-        xp: 0,
-        streakDays: 0,
+        selectedCourseId: 'course_eng_01',
+        name: 'Test 3',
         completedLessonIds: ['lesson_eng_starter'],
-        scoresByCourse: {},
         flashcardSrsByCourse: {},
-        onboardingCompleted: true,
-        placementCompleted: true,
-      },
+      }),
     });
     rs3.setState({
-      roadmap: { courseId: 'course_eng_01', nodes: [] },
+      roadmap: makeLearningPath({ courseId: 'course_eng_01' }),
       error: null,
       loadRoadmap: vi.fn().mockResolvedValue(undefined),
     });
@@ -917,7 +903,7 @@ describe('W0-B2 UI async lifecycle & error boundary resilience', () => {
       },
     }));
 
-    vi.doMock('@/core/context/AuthContext', () => ({
+    vi.doMock('@/core/context/useAuth', () => ({
       useAuth: () => ({ account: { id: 'student-1', role: 'student', firstName: 'Ali', lastName: 'Vali' } }),
     }));
 
@@ -931,23 +917,18 @@ describe('W0-B2 UI async lifecycle & error boundary resilience', () => {
 
     useCourseStore.setState({ activeCourse: mathCourse, activeCourseSkills: [] });
     useLearnerStore.setState({
-      profile: {
+      profile: makeLearnerProfile({
         id: 'student-1',
-        courseId: 'course_math_01',
-        displayName: 'Ali',
-        xp: 0,
-        streakDays: 0,
+        selectedCourseId: 'course_math_01',
+        name: 'Ali',
         completedLessonIds: [],
-        scoresByCourse: {},
         flashcardSrsByCourse: {},
-        onboardingCompleted: true,
-        placementCompleted: true,
-      },
+      }),
     });
     useLessonStore.setState({
       isLoading: false,
       error: null,
-      activeStepIndex: 0,
+      currentStepIndex: 0,
       currentLesson: {
         id: 'lesson_test_eb',
         courseId: 'course_math_01',
@@ -955,7 +936,7 @@ describe('W0-B2 UI async lifecycle & error boundary resilience', () => {
         title: 'Linear Functions',
         estimatedMinutes: 10,
         summary: 'Basics',
-        steps: [{ id: 's1', type: 'explanation', title: 'Intro', content: 'Hello' }],
+        steps: [{ id: 's1', stepNumber: 1, type: 'concept', title: 'Intro', content: 'Hello' }],
         reinforcementExercise: {
           id: 'q_reinf',
           courseId: 'course_math_01',
@@ -1007,7 +988,7 @@ describe('W0-B2 UI async lifecycle & error boundary resilience', () => {
     expect(typeof boundaryEl?.type?.getDerivedStateFromError).toBe('function');
 
     // Trigger first lazy chunk failure (marks LazyTutorConversation failure flag)
-    const lazyBefore = findReactNode(boundaryEl.props.children, (el) => Boolean((el.type as { _payload?: unknown })?._init));
+    const lazyBefore = findReactNode(boundaryEl.props.children, (el) => Boolean((el.type as { _init?: unknown })?._init));
     expect(lazyBefore).not.toBeNull();
     const lazyBeforeType = lazyBefore!.type as { _init: (p: unknown) => unknown; _payload: unknown };
     let thrownPromise: unknown;
@@ -1042,7 +1023,7 @@ describe('W0-B2 UI async lifecycle & error boundary resilience', () => {
     // Next render creates a fresh LazyTutorConversation that resolves attempt 2 cleanly
     const treeAfterRetry = renderLesson();
     const modalAfterRetry = findReactNode(treeAfterRetry, (el) => el.type === Modal);
-    const lazyAfter = findReactNode(modalAfterRetry!.props.children, (el) => Boolean((el.type as { _payload?: unknown })?._init));
+    const lazyAfter = findReactNode(modalAfterRetry!.props.children, (el) => Boolean((el.type as { _init?: unknown })?._init));
     expect(lazyAfter).not.toBeNull();
     expect(lazyAfter!.type).not.toBe(lazyBefore!.type);
 

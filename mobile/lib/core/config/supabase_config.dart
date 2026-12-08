@@ -371,6 +371,42 @@ class SupabaseConfig {
     await _attachAuthListener(testClient.auth, storage: resolvedStorage);
   }
 
+  /// Disposes the singleton [Supabase.instance] and resets cached static state
+  /// so multiple integration tests in the same Dart process can call
+  /// [initialize] cleanly without hitting a disposed client.
+  @visibleForTesting
+  static Future<void> resetForTesting() async {
+    await _authSubscription?.cancel();
+    _authSubscription = null;
+    _initInFlight = null;
+    _initializedClient = null;
+    _clientOverride = null;
+    isConfigured = false;
+    hasRemoteConfiguration = false;
+    configurationError = null;
+    _activeStorageCoordinator = null;
+    _recoveryStorage = null;
+    _recoveryUserId = null;
+    _clearedRecoveryClaim = null;
+    _completingRecoverySignOut = false;
+    _recoveryActiveNotifier.value = false;
+    _authCallbackPendingNotifier.value = false;
+    _authUserIdNotifier.value = null;
+    _authStateRevisionNotifier.value++;
+    try {
+      await Supabase.instance.dispose();
+    } catch (_) {
+      // Ignore when Supabase.instance was never initialized or already disposed.
+    }
+    final httpClient = _httpClient;
+    _httpClient = null;
+    try {
+      httpClient?.close();
+    } catch (_) {
+      // Ignore if Supabase.instance.dispose() already closed the underlying client.
+    }
+  }
+
   static Future<void> _attachAuthListener(
     GoTrueClient authClient, {
     required LocalStorageService storage,
@@ -408,7 +444,7 @@ class SupabaseConfig {
         normalized.length + ((4 - (normalized.length % 4)) % 4),
         '=',
       );
-      final decoded = jsonDecode(utf8.decode(base64Url.decode(padded)));
+      final decoded = jsonDecode(utf8.decode(base64.decode(padded)));
       return decoded is Map<String, dynamic> ? decoded : null;
     } catch (_) {
       return null;

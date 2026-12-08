@@ -68,13 +68,21 @@ async function checkThemeSwitchAndContrast(page, label) {
   assert.equal(await root.getAttribute('data-theme'), 'light');
 }
 
-async function verifyAudioPlayPauseReplay(page, main, src, { keyboardReplay = false } = {}) {
+async function verifyAudioPlayPauseReplay(
+  page,
+  main,
+  src,
+  { keyboardReplay = false, minDurationSeconds = 5 } = {},
+) {
   const audio = main.locator(`audio[src="${src}"]`);
   await audio.waitFor({ state: 'visible' });
-  await page.waitForFunction((targetSrc) => {
-    const el = document.querySelector(`audio[src="${targetSrc}"]`);
-    return Boolean(el && Number.isFinite(el.duration) && el.duration > 5);
-  }, src);
+  await page.waitForFunction(
+    ([targetSrc, minDuration]) => {
+      const el = document.querySelector(`audio[src="${targetSrc}"]`);
+      return Boolean(el && Number.isFinite(el.duration) && el.duration >= minDuration);
+    },
+    [src, minDurationSeconds],
+  );
 
   // Genuine audio playback
   await audio.evaluate(async (el) => {
@@ -91,8 +99,8 @@ async function verifyAudioPlayPauseReplay(page, main, src, { keyboardReplay = fa
     duration: el.duration,
   }));
   assert(
-    !playingState.paused && playingState.currentTime > 0 && playingState.duration > 5,
-    `Audio must actively play with duration > 5s, got ${JSON.stringify(playingState)}`
+    !playingState.paused && playingState.currentTime > 0 && playingState.duration >= minDurationSeconds,
+    `Audio must actively play with duration >= ${minDurationSeconds}s, got ${JSON.stringify(playingState)}`
   );
   assertions++;
 
@@ -155,11 +163,16 @@ async function enterEnglishStarter(context) {
     main.getByRole('heading', { name }).first().waitFor({ state: 'visible' });
 
   const tourSkipBtn = main.getByRole('button', { name: 'O‘tkazib yuborish', exact: true });
+  const loginBtn = main.getByRole('button', { name: 'Kirish', exact: true });
+  await Promise.race([
+    tourSkipBtn.waitFor({ state: 'visible' }),
+    loginBtn.waitFor({ state: 'visible' }),
+  ]);
   if (await tourSkipBtn.isVisible().catch(() => false)) {
     await tourSkipBtn.click();
   }
 
-  await click('Kirish');
+  await loginBtn.click();
   await heading('Xush kelibsiz!');
   await click('Namuna hisobi bilan kirish');
   await heading('O‘zingizga mos fanni tanlang');
@@ -227,6 +240,16 @@ try {
 
   const img = main.locator('img[src="/lesson-media/english/a1-starter-greeting.png"]');
   await img.waitFor({ state: 'visible' });
+  // The media route above is deliberately slowed by 350ms, so the <img> can be laid out
+  // (visible) before its bytes arrive; wait for the decode instead of sampling instantly.
+  await img.evaluate((el) =>
+    el.complete && el.naturalWidth > 0
+      ? undefined
+      : new Promise((resolve, reject) => {
+          el.addEventListener('load', () => resolve(undefined), { once: true });
+          el.addEventListener('error', () => reject(new Error('Starter illustration failed to load')), { once: true });
+        }),
+  );
   const imgMeta = await img.evaluate((el) => ({
     complete: el.complete,
     naturalWidth: el.naturalWidth,
@@ -236,8 +259,10 @@ try {
   assert(imgMeta.alt.trim().length > 10, 'Starter illustration must have meaningful alt text');
   assertions += 2;
 
+  // Current approved neural-TTS dialogue duration in content/english/a1-curriculum.json is 4.327s.
   await verifyAudioPlayPauseReplay(page, main, '/lesson-media/english/a1-starter-dialogue.m4a', {
     keyboardReplay: true,
+    minDurationSeconds: 4,
   });
 
   // Open & verify speaker-labeled collapsible transcript via keyboard Space
@@ -411,40 +436,76 @@ try {
   await heading('Mening ta’lim yo‘lim');
   await checkNoOverflow(page, 'english-roadmap', 1440);
 
-  // Node 1: Vocabulary
-  const vocabCard = main.locator('li').filter({ has: page.getByRole('heading', { name: 'Vocabulary', exact: true }) });
-  await vocabCard.getByRole('button', { name: 'Darsni boshlash' }).click();
-  await completeMcqLesson(page, main, click, 'between the chair and the shelf');
+  // Verify current 4-module CEFR A1 roadmap renders legacy core nodes without broken-lesson errors
+  // and keeps later-module nodes locked behind their prerequisites.
+  for (const lockedTitle of ['Grammar', 'Vocabulary', 'Listening', 'Reading']) {
+    const card = main.locator('li').filter({ has: page.getByRole('heading', { name: lockedTitle, exact: true }) });
+    await card.first().waitFor({ state: 'visible' });
+    assert.equal(
+      await card.first().getByText('Bu mavzu uchun dars mavjud emas.').count(),
+      0,
+      `${lockedTitle} node must resolve to a real lesson`,
+    );
+    assert.equal(
+      await card.first().getByRole('button', { name: 'Darsni boshlash' }).count(),
+      0,
+      `${lockedTitle} node must stay locked until earlier CEFR A1 prerequisites are completed`,
+    );
+    assertions += 2;
+  }
 
-  // Node 2: Grammar
-  await heading('Mening ta’lim yo‘lim');
-  const gramCard = main.locator('li').filter({ has: page.getByRole('heading', { name: 'Grammar', exact: true }) });
-  await gramCard.getByRole('button', { name: 'Darsni boshlash' }).click();
-  await completeMcqLesson(page, main, click, 'does');
+  // First unlocked CEFR A1 roadmap node: Module 1 Greetings (real neural-TTS audio >= 7s + word_match)
+  const greetingsCard = main
+    .locator('li')
+    .filter({ has: page.getByRole('heading', { name: 'Salomlashish va so‘zlarni moslash', exact: true }) });
+  await greetingsCard.getByRole('button', { name: 'Darsni boshlash' }).click();
+  await heading('Kun vaqtiga qarab salomlashish');
 
-  // Node 3: Listening (also verify real WAV play/pause/replay, duration > 5s, and "in the afternoon"!)
-  await heading('Mening ta’lim yo‘lim');
-  const listCard = main.locator('li').filter({ has: page.getByRole('heading', { name: 'Listening', exact: true }) });
-  await listCard.getByRole('button', { name: 'Darsni boshlash' }).click();
-  await heading('1. Tinglab tushunish strategiyasi');
+  // Step 2: real morning gate audio (8.002s) + speaker-labeled transcript
   await click('Keyingi qadam');
-  await heading('2. Audio Xabarni Tinglash');
-  await verifyAudioPlayPauseReplay(page, main, '/lesson-media/english/a1-listening-lecture-time.m4a');
+  await heading('Maktab darvozasi oldidagi suhbat');
+  await verifyAudioPlayPauseReplay(
+    page,
+    main,
+    '/lesson-media/english/a1/a1-m1-morning-gate-dialogue.m4a',
+    { minDurationSeconds: 7 },
+  );
   await main.locator('summary', { hasText: 'Matnli bayon' }).click();
-  await main.getByText(/in the afternoon/).waitFor({ state: 'visible' });
+  await main.locator('details').getByText(/Good morning, Mr\. Karim/).first().waitFor({ state: 'visible' });
   assertions += 2;
-  await completeMcqLesson(page, main, click, '15:15 (quarter past three)');
 
-  // Node 4: Reading (formerly broken node_eng_read!)
+  // Step 3: flashcards -> Step 4: word_match (4 deterministic pairs)
+  await click('Keyingi qadam');
+  await heading('Salomlashish kartochkalari');
+  await click('Keyingi qadam');
+  await heading('So‘zlarni moslash mashqi');
+  const pairs = [
+    ['Good morning', 'Xayrli tong'],
+    ['Good evening', 'Xayrli kech'],
+    ['How are you?', 'Ahvolingiz qanday?'],
+    ["I'm fine, thanks.", 'Yaxshiman, rahmat.'],
+  ];
+  for (const [left, right] of pairs) {
+    await main.getByRole('button', { name: left }).first().click();
+    await main.getByRole('button', { name: right }).first().click();
+  }
+  await click(/Tekshirish/i);
+  await main.getByText('To‘g‘ri javob!', { exact: true }).waitFor({ state: 'visible' });
+  const m1Dialog = page.getByRole('dialog', { name: 'Dars yakunlandi' });
+  await m1Dialog.waitFor({ state: 'visible' });
+  await click('Ta’lim yo‘liga o‘tish', m1Dialog);
+  await m1Dialog.waitFor({ state: 'hidden' });
+  assertions += 2;
+
+  // Back on roadmap: Module 1 Lesson 2 (Speaking) is now unlocked and mobile layout has no overflow
   await heading('Mening ta’lim yo‘lim');
-  const readCard = main.locator('li').filter({ has: page.getByRole('heading', { name: 'Reading', exact: true }) });
-  assert.equal(await readCard.getByText('Bu mavzu uchun dars mavjud emas.').count(), 0);
-  await readCard.getByRole('button', { name: 'Darsni boshlash' }).click();
-  await heading('Asosiy g‘oya va dalil');
+  const speakingCard = main
+    .locator('li')
+    .filter({ has: page.getByRole('heading', { name: 'Speaking: O‘zini tanishtirish', exact: true }) });
+  await speakingCard.getByRole('button', { name: 'Darsni boshlash' }).waitFor({ state: 'visible' });
   await page.setViewportSize({ width: 390, height: 844 });
-  await checkNoOverflow(page, 'reading-lesson', 390);
+  await checkNoOverflow(page, 'english-roadmap-mobile', 390);
   await page.setViewportSize({ width: 1440, height: 960 });
-  await completeMcqLesson(page, main, click, 'To‘garak buyumlarni ta’mirlab, chiqindini kamaytiradi');
   assertions += 2;
 
   // Course isolation check: switch to Mathematics -> course_math_01 remains uncompleted & untouched
