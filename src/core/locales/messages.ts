@@ -954,6 +954,10 @@ export type MessageKey = { [N in keyof typeof uz]: `${N}.${keyof typeof uz[N] & 
 let russian: Translated<typeof uz> | undefined;
 let loading: Promise<void> | undefined;
 
+export function isRussianLoaded(): boolean {
+  return russian !== undefined;
+}
+
 export function loadRussian(): Promise<void> {
   return loading ??= import('./messages.ru').then(({ ru }) => { russian = ru; }).catch((error: unknown) => {
     loading = undefined;

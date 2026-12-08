@@ -46,12 +46,18 @@ describe('W6-B1 FIX-P2-06: Edge Function deno check + deno test gate', () => {
     expect(scripts['check:edge']).toBeDefined();
     expect(scripts['test:edge']).toBeDefined();
     expect(scripts['check:edge']).toMatch(/^deno check\b/);
+    expect(scripts['check:edge']).toContain('--no-config');
+    expect(scripts['check:edge']).toContain('--no-npm');
+    expect(scripts['check:edge']).toContain('--no-lock');
     for (const entry of listEdgeEntryModules()) {
       expect(scripts['check:edge'], `check:edge must type-check ${entry}`).toContain(
         `supabase/functions/yolchi-tutor/${entry}`,
       );
     }
     expect(scripts['test:edge']).toMatch(/^deno test\b/);
+    expect(scripts['test:edge']).toContain('--no-config');
+    expect(scripts['test:edge']).toContain('--no-npm');
+    expect(scripts['test:edge']).toContain('--no-lock');
     expect(scripts['test:edge']).toContain('--allow-env');
     expect(scripts['test:edge']).toContain('--allow-read');
     expect(scripts['test:edge']).toContain('supabase/functions/yolchi-tutor/');
@@ -252,22 +258,28 @@ describe('W6-B1 FIX-P1-43: Test & CI blind-spot elimination', () => {
     expect(supabaseE2e).toContain('Bearer <redacted>');
 
     expect(supabaseE2e).toContain(
-      ".replace(/((?:https?|wss?):\\/\\/)[^/\\s\"']+@/gi, '$1<redacted>@')",
+      ".replace(/((?:https?|wss?):\\/\\/)[^/\\s\"'?#]+@/gi, '$1<redacted>@')",
     );
     expect(supabaseE2e).toContain(".replace(/\\bBearer\\s+\\S+/gi, 'Bearer <redacted>')");
     const redactSample = (raw: string) =>
       raw
         .split('\n')[0]
-        .replace(/((?:https?|wss?):\/\/)[^/\s"']+@/gi, '$1<redacted>@')
+        .replace(/((?:https?|wss?):\/\/)[^/\s"'?#]+@/gi, '$1<redacted>@')
         .replace(/\bBearer\s+\S+/gi, 'Bearer <redacted>')
         .replace(/\?[^\s"'#]+/g, '?<redacted>')
         .replace(/#[^\s"']+/g, '#<redacted>');
     expect(redactSample('https://user:p@ss@host.test/cb?code=secret#access_token=abc')).toBe(
       'https://<redacted>@host.test/cb?<redacted>#<redacted>',
     );
+    expect(redactSample('https://host.test?email=a@b.test')).toBe(
+      'https://host.test?<redacted>',
+    );
     expect(redactSample('wss://admin:s3cr@t@127.0.0.1:54321/realtime Authorization: Bearer eyJ.secret.sig')).toBe(
       'wss://<redacted>@127.0.0.1:54321/realtime Authorization: Bearer <redacted>',
     );
+    // Placement score assertion must verify the difficulty-weighted skill average, not unweighted hits/8.
+    expect(supabaseE2e).toContain('placement_skill_scores_by_course');
+    expect(supabaseE2e).not.toContain("answers.data.filter(({ is_correct }) => is_correct).length * 100 / 8");
 
     const badKeyProbe = spawnSync(process.execPath, [path.join(repoRoot, 'tests/e2e/supabase.mjs')], {
       encoding: 'utf8',

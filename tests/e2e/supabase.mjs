@@ -346,11 +346,33 @@ try {
   await main.getByText('Javoblar tahlili', { exact: true }).click();
   await waitFor(main.getByText(/Siz belgilagan javob/).first());
 
+  const roundHalfUp = (numerator, denominator) => {
+    assert(denominator > 0, 'Denominator must be positive.');
+    return Math.floor((2 * numerator + denominator) / (2 * denominator));
+  };
   const placement = await owner.from('placement_attempts').select('id,score,weakest_skill_id').eq('course_id', 'course_eng_01').single();
   assert(placement.data?.weakest_skill_id);
-  const answers = await owner.from('placement_answers').select('is_correct').eq('attempt_id', placement.data.id);
+  const answers = await owner.from('placement_answers').select('question_id,is_correct').eq('attempt_id', placement.data.id);
   assert.equal(answers.data?.length, 8);
-  assert.equal(placement.data.score, Math.round(answers.data.filter(({ is_correct }) => is_correct).length * 100 / 8));
+  const placementProfile = await owner
+    .from('learner_profiles')
+    .select('placement_score_by_course,placement_skill_scores_by_course')
+    .eq('user_id', ownerId)
+    .single();
+  assert.equal(placementProfile.data?.placement_score_by_course?.course_eng_01, placement.data.score);
+  const placementSkillMap = placementProfile.data?.placement_skill_scores_by_course?.course_eng_01 ?? {};
+  const placementSkillEntries = Object.entries(placementSkillMap);
+  assert(placementSkillEntries.length >= 4, 'English placement must score all core skills.');
+  let totalPlacementSkillAttempts = 0;
+  let sumPlacementSkillScores = 0;
+  for (const [, skillRecord] of placementSkillEntries) {
+    assert(Number.isInteger(skillRecord?.score) && skillRecord.score >= 0 && skillRecord.score <= 100);
+    totalPlacementSkillAttempts += Number(skillRecord?.attemptCount ?? 0);
+    sumPlacementSkillScores += skillRecord.score;
+  }
+  assert.equal(totalPlacementSkillAttempts, 8);
+  // Matches bilimyol_private.compute_placement_skill_scores overall average (round half away from zero).
+  assert.equal(placement.data.score, roundHalfUp(sumPlacementSkillScores, placementSkillEntries.length));
   await click('Shaxsiy yo‘lni ko‘rish', main);
   await waitFor(heading('Mening ta’lim yo‘lim'));
   console.log('PASS diagnostic resumes, grades once, reveals review after submission, and opens the roadmap');
@@ -500,6 +522,34 @@ try {
     const adminClient = api();
     const auth = await adminClient.auth.signInWithPassword(staff);
     assert(!auth.error);
+    // Independently verify difficulty-weighted placement scoring (easy=0.75, medium=1.00, hard=1.25)
+    // using admin_questions metadata while keeping placement questions hidden from learners via RLS.
+    const placementMeta = await adminClient
+      .from('admin_questions')
+      .select('id,skill_id,difficulty')
+      .eq('course_id', 'course_eng_01')
+      .in('id', answers.data.map(({ question_id }) => question_id));
+    assert.equal(placementMeta.data?.length, 8);
+    const metaById = new Map(placementMeta.data.map((row) => [row.id, row]));
+    const weightBuckets = new Map();
+    for (const answer of answers.data) {
+      const qMeta = metaById.get(answer.question_id);
+      assert(qMeta, `Missing question metadata for placement answer ${answer.question_id}.`);
+      // Scale weights by 4 (easy=3, medium=4, hard=5) for exact integer rounding matching Postgres NUMERIC.
+      const weight = qMeta.difficulty === 'easy' ? 3 : qMeta.difficulty === 'hard' ? 5 : 4;
+      const bucket = weightBuckets.get(qMeta.skill_id) ?? { earned: 0, possible: 0 };
+      bucket.earned += answer.is_correct ? weight : 0;
+      bucket.possible += answer.is_correct ? weight : Math.min(weight, 4);
+      weightBuckets.set(qMeta.skill_id, bucket);
+    }
+    assert.equal(weightBuckets.size, placementSkillEntries.length);
+    let expectedSkillSum = 0;
+    for (const [skillId, bucket] of weightBuckets.entries()) {
+      const expectedSkillScore = Math.max(0, Math.min(100, roundHalfUp(bucket.earned * 100, bucket.possible)));
+      assert.equal(placementSkillMap[skillId]?.score, expectedSkillScore);
+      expectedSkillSum += expectedSkillScore;
+    }
+    assert.equal(placement.data.score, roundHalfUp(expectedSkillSum, weightBuckets.size));
     const course = await adminClient.from('courses').select('subject,is_active').eq('title', title).single();
     assert.deepEqual(course.data, { subject: 'logic', is_active: false });
     const invisible = await outsider.from('courses').select('id').eq('title', title);
@@ -568,11 +618,17 @@ try {
   }
   const safeMessage = String(error?.message ?? '')
     .split('\n')[0]
-    .replace(/((?:https?|wss?):\/\/)[^/\s"']+@/gi, '$1<redacted>@')
+    .replace(/((?:https?|wss?):\/\/)[^/\s"'?#]+@/gi, '$1<redacted>@')
     .replace(/\bBearer\s+\S+/gi, 'Bearer <redacted>')
     .replace(/\?[^\s"'#]+/g, '?<redacted>')
     .replace(/#[^\s"']+/g, '#<redacted>');
-  console.error('Configured journey failed:', error?.name ?? 'Error', safeMessage);
+  const isSafeScalar = (value) =>
+    typeof value === 'number' || typeof value === 'boolean' || value === null;
+  const assertionDetail =
+    error?.name === 'AssertionError' && isSafeScalar(error?.actual) && isSafeScalar(error?.expected)
+      ? ` (actual=${String(error.actual)}, expected=${String(error.expected)})`
+      : '';
+  console.error('Configured journey failed:', error?.name ?? 'Error', `${safeMessage}${assertionDetail}`);
   console.error('Visible headings:', await main.getByRole('heading').allTextContents());
   console.error('Backend errors:', failedRequests);
   console.error('Unexpected backend errors:', unexpectedFailedRequests);
