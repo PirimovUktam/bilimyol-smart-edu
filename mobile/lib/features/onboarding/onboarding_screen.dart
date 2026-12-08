@@ -202,7 +202,7 @@ class _LearningPlanFormState extends ConsumerState<_LearningPlanForm> {
           widget.profile.copyWith(
             courseLevels: {
               ...widget.profile.courseLevels,
-              widget.course.id: ?_level,
+              if (_level != null) widget.course.id: _level!,
             },
           ),
         ) !=

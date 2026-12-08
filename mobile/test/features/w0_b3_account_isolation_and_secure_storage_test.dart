@@ -115,8 +115,8 @@ String _encodeJwt({
   return '${b64({'alg': 'HS256', 'typ': 'JWT'})}.${b64({
     'sub': sub,
     'exp': exp,
-    'iat': ?iat,
-    'amr': ?amr,
+    if (iat != null) 'iat': iat,
+    if (amr != null) 'amr': amr,
   })}.sig';
 }
 

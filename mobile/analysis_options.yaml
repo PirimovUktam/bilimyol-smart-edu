@@ -1,6 +1,14 @@
 include: package:flutter_lints/flutter.yaml
 
 analyzer:
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
+    - web/**
+    - windows/**
+    - macos/**
+    - linux/**
   language:
     strict-casts: true
     strict-inference: true
@@ -8,3 +16,5 @@ analyzer:
 
 linter:
   rules:
+    # Keep classic `if (x != null) x,` collection elements instead of `?x` shorthand (FIX-P1-54).
+    use_null_aware_elements: false

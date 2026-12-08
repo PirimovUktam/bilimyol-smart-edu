@@ -274,3 +274,126 @@ final learningRemindersProvider = FutureProvider<bool>((ref) async {
   }
   return repo.getLearningReminders();
 });
+
+/// Opt-in flag enabling [appVersionGateProvider] checks inside widget tests.
+final appVersionGateEnforcedInTestsProvider = Provider<bool>((ref) => false);
+
+final appVersionGateServiceProvider = Provider<AppVersionGateService>((ref) {
+  return const AppVersionGateService();
+});
+
+/// Manages `public.app_client_config.min_supported_build` enforcement across
+/// cold boot, `SupabaseConfig` auth/init recovery, foreground resume, and
+/// manual retry (`FIX-P1-54`).
+///
+/// Key security invariants:
+/// * Fails open on initial cold boot when offline/unconfigured so learners are
+///   not locked out of offline study.
+/// * Re-checks (throttled) when the app resumes or auth/initialization state
+///   changes so an outdated binary opened in Airplane Mode is blocked once
+///   connectivity returns.
+/// * Never clears a previously confirmed (`isAuthoritative: true`)
+///   `forceUpdateRequired` state on a transient offline/timeout retry error.
+class AppVersionGateNotifier extends StateNotifier<AppVersionGateDecision> {
+  final AppVersionGateService service;
+  final bool enabled;
+  final Duration verifiedCooldown;
+  final Duration retryCooldown;
+  DateTime? _lastCheckAt;
+  bool _lastCheckAuthoritative = false;
+  Future<bool>? _inFlight;
+  bool _disposed = false;
+
+  AppVersionGateNotifier({
+    required this.service,
+    required this.enabled,
+    this.verifiedCooldown = const Duration(minutes: 5),
+    this.retryCooldown = const Duration(seconds: 30),
+  }) : super(
+         AppVersionGateDecision.upToDate(
+           currentBuild: service.currentBuildNumber,
+           currentVersionName: service.currentVersionName,
+           isAuthoritative: false,
+         ),
+       ) {
+    if (enabled) {
+      SupabaseConfig.authStateRevisionListenable.addListener(_onAuthChanged);
+      unawaited(check(force: true));
+    }
+  }
+
+  void _onAuthChanged() {
+    if (_disposed || !enabled) return;
+    if (!state.requiresForceUpdate) {
+      unawaited(check(force: true));
+    }
+  }
+
+  /// Queries the backend version policy. Returns `true` when an authoritative
+  /// server verdict was returned (or cached within cooldown on non-forced
+  /// checks), and `false` when the server could not be reached.
+  Future<bool> check({bool force = false}) {
+    if (_disposed || !enabled) return Future<bool>.value(true);
+    final running = _inFlight;
+    if (running != null) return running;
+
+    final now = DateTime.now();
+    final last = _lastCheckAt;
+    if (!force && last != null) {
+      final cooldown = _lastCheckAuthoritative
+          ? verifiedCooldown
+          : retryCooldown;
+      if (now.difference(last) < cooldown) {
+        return Future<bool>.value(_lastCheckAuthoritative);
+      }
+    }
+
+    final future = _performCheck();
+    _inFlight = future;
+    return future.whenComplete(() {
+      if (identical(_inFlight, future)) {
+        _inFlight = null;
+      }
+    });
+  }
+
+  Future<bool> _performCheck() async {
+    final next = await service.checkVersionGate();
+    if (_disposed) return next.isAuthoritative;
+    _lastCheckAt = DateTime.now();
+    _lastCheckAuthoritative = next.isAuthoritative;
+
+    if (next.isAuthoritative) {
+      state = next;
+      return true;
+    }
+
+    // Preserve any previously confirmed force-update block across offline or
+    // timed-out retries so toggling Airplane Mode cannot unlock the app.
+    if (state.requiresForceUpdate && state.isAuthoritative) {
+      return false;
+    }
+    state = next;
+    return false;
+  }
+
+  @override
+  void dispose() {
+    _disposed = true;
+    if (enabled) {
+      SupabaseConfig.authStateRevisionListenable.removeListener(_onAuthChanged);
+    }
+    super.dispose();
+  }
+}
+
+final appVersionGateProvider =
+    StateNotifierProvider<AppVersionGateNotifier, AppVersionGateDecision>((
+      ref,
+    ) {
+      final enabled =
+          !_isFlutterTestBinding() ||
+          ref.watch(appVersionGateEnforcedInTestsProvider);
+      final service = ref.watch(appVersionGateServiceProvider);
+      return AppVersionGateNotifier(service: service, enabled: enabled);
+    });

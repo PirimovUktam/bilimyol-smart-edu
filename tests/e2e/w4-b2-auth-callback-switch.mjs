@@ -532,8 +532,16 @@ try {
     // 1. Signup configures /callback emailRedirectTo
     await page.goto(baseUrl, { waitUntil: 'domcontentloaded' });
     const skipBtn = page.getByRole('button', { name: 'O‘tkazib yuborish', exact: true });
-    if (await skipBtn.isVisible().catch(() => false)) await skipBtn.click();
-    await page.getByRole('button', { name: 'Ro‘yxatdan o‘tish', exact: true }).click();
+    const registerEntryBtn = page.getByRole('button', { name: 'Ro‘yxatdan o‘tish', exact: true });
+    // ProductTourView is lazy-loaded on first visit. An instant isVisible() probe
+    // can run before the tour renders and then wait for a Welcome CTA the tour
+    // hides (CI run 48125888520). Race both entry CTAs before deciding.
+    const entry = await Promise.race([
+      skipBtn.waitFor({ state: 'visible', timeout: 12000 }).then(() => 'tour'),
+      registerEntryBtn.waitFor({ state: 'visible', timeout: 12000 }).then(() => 'welcome'),
+    ]);
+    if (entry === 'tour') await skipBtn.click();
+    await registerEntryBtn.click();
     await page.getByLabel('Ism', { exact: true }).fill('Dilnoza');
     await page.getByLabel('Familiya', { exact: true }).fill('Rakhimova');
     await page.getByLabel('Email manzilingiz', { exact: true }).fill('w4b2-e2e@example.test');

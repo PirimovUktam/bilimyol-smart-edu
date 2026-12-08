@@ -11,7 +11,7 @@ platforma.
 
 ## Ishga tushirish
 
-Talablar: Flutter `>=3.44.0` (loyiha `3.45.0-0.1.pre` beta bilan qurilgan) va
+Talablar: Flutter `>=3.44.0` (CI `3.47.9` `stable` kanaliga pin qilingan, Dart `^3.12.0`) va
 Android SDK.
 
 ```powershell

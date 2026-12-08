@@ -213,6 +213,11 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   const clearedRecoveryRef = useRef<ClearedRecoveryClaim | null>(null);
   const callbackInFlightRef = useRef<Map<string, Promise<AuthCallbackResult>>>(new Map());
   const processedCallbacksRef = useRef<Set<string>>(new Set());
+  // Account whose authoritative profile read is owned by an in-flight
+  // completeAuthCallback. Same-account initAuth / auth-listener reads must not
+  // supersede it: fetchProfile returns null for superseded reads, which used to
+  // surface as a false "account confirmation failed" screen.
+  const callbackProfileOwner = useRef<string | null>(null);
 
   const setRecoveryUser = useCallback((userId: string | null) => {
     recoveryUserId.current = userId;
@@ -266,6 +271,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     authAction.current++;
     profileRequest.current++;
     pendingAuth.current = null;
+    callbackProfileOwner.current = null;
   }, []);
 
   const clearAuthState = useCallback(() => {
@@ -287,6 +293,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     const request = ++authAction.current;
     authRevision.current++;
     profileRequest.current++;
+    callbackProfileOwner.current = null;
     setDemoRuntimeActive(false);
     storeDemoProfile(null);
     pendingAuth.current = { request, email: email.toLowerCase().trim() };
@@ -482,6 +489,8 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         }
         if (changedAccount) {
           profileRequest.current++;
+          // Any in-flight /callback read is superseded by this account change.
+          callbackProfileOwner.current = null;
           if (activeUserId.current || isDemoRuntimeActive()) clearSessionStores();
           setProfile(null);
         }
@@ -492,6 +501,10 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         setSession(newSession);
         setUser(newSession.user);
         setIsDemoMode(false);
+        if (!changedAccount && callbackProfileOwner.current === newSession.user.id) {
+          // /callback owns the authoritative read for this same account.
+          return;
+        }
         if (isOwnAuthEvent && pending) {
           // The action owns the authoritative read. Do not invalidate its result
           // simply because Supabase emitted SIGNED_IN for that same action.
@@ -537,7 +550,9 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
             setRecoveryUser(recoveryState.recoveryUserId);
             storeDemoProfile(null);
             setDemoRuntimeActive(false);
-            await fetchProfile(data.session.user.id, data.session.user.email ?? '');
+            if (callbackProfileOwner.current !== data.session.user.id) {
+              await fetchProfile(data.session.user.id, data.session.user.email ?? '');
+            }
           } else {
             setRecoveryUser(null);
             clearSessionStores();
@@ -1051,7 +1066,13 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         }
         setRecoveryUser(recoveryState.recoveryUserId);
 
-        activeUserId.current = resolvedSession.user.id;
+        const callbackUserId = resolvedSession.user.id;
+        activeUserId.current = callbackUserId;
+        // Claim the profile read synchronously with activeUserId so a later
+        // same-account SIGNED_IN / INITIAL_SESSION / initAuth read cannot
+        // supersede it. An account switch or sign-out still supersedes it and
+        // fails closed below.
+        callbackProfileOwner.current = callbackUserId;
         activeSessionRef.current = resolvedSession;
         storeDemoProfile(null);
         setDemoRuntimeActive(false);
@@ -1080,6 +1101,10 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
             reason: 'failed',
             message: err instanceof Error ? err.message : undefined,
           };
+        } finally {
+          if (callbackProfileOwner.current === callbackUserId) {
+            callbackProfileOwner.current = null;
+          }
         }
 
         return {

@@ -206,10 +206,11 @@ class LearningTextWidget extends StatelessWidget {
     final segments = _parseSegments(text);
 
     if (segments.isEmpty) {
+      final trailing = trailingSpan;
       return Text.rich(
         TextSpan(
           style: baseStyle,
-          children: [?trailingSpan],
+          children: [if (trailing != null) trailing],
         ),
         style: baseStyle,
       );
