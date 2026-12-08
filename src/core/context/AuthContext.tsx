@@ -56,9 +56,6 @@ export type {
 } from './authRecoveryState';
 
 const CALLBACK_DONE_STORAGE_KEY = 'bilimyol_auth_callback_done';
-// Bounded re-reads when a concurrent same-account profile read supersedes the
-// /callback read (see completeAuthCallback). Never loops on real failures.
-const CALLBACK_PROFILE_READ_ATTEMPTS = 3;
 
 const defaultDemoProfile: UserProfile = {
   id: 'guest_user_01',
@@ -216,6 +213,11 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   const clearedRecoveryRef = useRef<ClearedRecoveryClaim | null>(null);
   const callbackInFlightRef = useRef<Map<string, Promise<AuthCallbackResult>>>(new Map());
   const processedCallbacksRef = useRef<Set<string>>(new Set());
+  // Account whose authoritative profile read is owned by an in-flight
+  // completeAuthCallback. Same-account initAuth / auth-listener reads must not
+  // supersede it: fetchProfile returns null for superseded reads, which used to
+  // surface as a false "account confirmation failed" screen.
+  const callbackProfileOwner = useRef<string | null>(null);
 
   const setRecoveryUser = useCallback((userId: string | null) => {
     recoveryUserId.current = userId;
@@ -495,6 +497,10 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         setSession(newSession);
         setUser(newSession.user);
         setIsDemoMode(false);
+        if (callbackProfileOwner.current === newSession.user.id) {
+          // /callback owns the authoritative read for this same account.
+          return;
+        }
         if (isOwnAuthEvent && pending) {
           // The action owns the authoritative read. Do not invalidate its result
           // simply because Supabase emitted SIGNED_IN for that same action.
@@ -540,7 +546,9 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
             setRecoveryUser(recoveryState.recoveryUserId);
             storeDemoProfile(null);
             setDemoRuntimeActive(false);
-            await fetchProfile(data.session.user.id, data.session.user.email ?? '');
+            if (callbackProfileOwner.current !== data.session.user.id) {
+              await fetchProfile(data.session.user.id, data.session.user.email ?? '');
+            }
           } else {
             setRecoveryUser(null);
             clearSessionStores();
@@ -1054,7 +1062,13 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         }
         setRecoveryUser(recoveryState.recoveryUserId);
 
-        activeUserId.current = resolvedSession.user.id;
+        const callbackUserId = resolvedSession.user.id;
+        activeUserId.current = callbackUserId;
+        // Claim the profile read synchronously with activeUserId so a later
+        // same-account SIGNED_IN / INITIAL_SESSION / initAuth read cannot
+        // supersede it. An account switch or sign-out still supersedes it and
+        // fails closed below.
+        callbackProfileOwner.current = callbackUserId;
         activeSessionRef.current = resolvedSession;
         storeDemoProfile(null);
         setDemoRuntimeActive(false);
@@ -1066,29 +1080,14 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         const metaFirst = typeof meta.first_name === 'string' ? meta.first_name : '';
         const metaLast = typeof meta.last_name === 'string' ? meta.last_name : '';
         try {
-          // detectSessionInUrl (SIGNED_IN listener) and initAuth can start a
-          // newer authoritative profile read for the same account while this
-          // one is in flight. fetchProfile then returns null for the superseded
-          // read without any error (throwOnError only covers real failures).
-          // Re-read while the callback account is still active instead of
-          // reporting a false "account confirmation failed" state.
-          let resolvedProfile: UserProfile | null = null;
-          for (
-            let attempt = 0;
-            attempt < CALLBACK_PROFILE_READ_ATTEMPTS &&
-            !resolvedProfile &&
-            activeUserId.current === resolvedSession.user.id;
-            attempt++
-          ) {
-            resolvedProfile = await fetchProfile(
-              resolvedSession.user.id,
-              resolvedSession.user.email ?? '',
-              {
-                provisionIfMissing: { firstName: metaFirst, lastName: metaLast },
-                throwOnError: true,
-              },
-            );
-          }
+          const resolvedProfile = await fetchProfile(
+            resolvedSession.user.id,
+            resolvedSession.user.email ?? '',
+            {
+              provisionIfMissing: { firstName: metaFirst, lastName: metaLast },
+              throwOnError: true,
+            },
+          );
           if (!resolvedProfile) {
             return { status: 'error', reason: 'failed' };
           }
@@ -1098,6 +1097,10 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
             reason: 'failed',
             message: err instanceof Error ? err.message : undefined,
           };
+        } finally {
+          if (callbackProfileOwner.current === callbackUserId) {
+            callbackProfileOwner.current = null;
+          }
         }
 
         return {

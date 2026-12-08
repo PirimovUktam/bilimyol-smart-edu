@@ -1,11 +1,13 @@
 // @vitest-environment jsdom
 // W6-B2 Round 3 — integration hardening for the supabase-journey flake seen in
 // GitHub Actions run 48094345106 ("Hisobni tasdiqlab bo‘lmadi" with zero
-// backend errors). On /callback, supabase-js detectSessionInUrl emits SIGNED_IN
-// and the auth listener starts a newer same-account profile read while
-// completeAuthCallback's own read is in flight. fetchProfile returns null for
-// the superseded read without an error, which used to surface as a false
-// "account confirmation failed" screen.
+// backend errors). On /callback, supabase-js detectSessionInUrl emits
+// INITIAL_SESSION / SIGNED_IN and initAuth resolves getSession concurrently.
+// Each of those used to start a newer same-account profile read that
+// superseded completeAuthCallback's own read; fetchProfile returns null for a
+// superseded read without an error, which surfaced as a false "account
+// confirmation failed" screen. completeAuthCallback now owns the read for its
+// account, while an account switch still fails closed.
 import React from 'react';
 import { act, render, waitFor } from '@testing-library/react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
@@ -16,7 +18,7 @@ const backend = vi.hoisted(() => ({
     email: 'race@bilimyol.uz',
     user_metadata: { first_name: 'Race', last_name: 'Case' },
   },
-  profileReads: 0,
+  profileReads: [] as string[],
   profileError: false,
   gate: null as null | Promise<void>,
   authListener: null as null | ((event: string, session: unknown) => void),
@@ -25,9 +27,11 @@ const backend = vi.hoisted(() => ({
 }));
 
 function makeBuilder(table: string) {
+  let eqId: string | null = null;
   const resolveSingle = async () => {
     if (table !== 'profiles') return { data: null, error: null };
-    backend.profileReads++;
+    const userId = eqId ?? 'missing-eq-id';
+    backend.profileReads.push(userId);
     const gate = backend.gate;
     backend.gate = null;
     if (gate) await gate;
@@ -36,11 +40,11 @@ function makeBuilder(table: string) {
     }
     return {
       data: {
-        id: backend.user.id,
+        id: userId,
         first_name: 'Race',
         last_name: 'Case',
         display_name: 'Race Case',
-        email: backend.user.email,
+        email: `${userId}@bilimyol.uz`,
         avatar_url: '',
         role: 'student',
       },
@@ -50,7 +54,10 @@ function makeBuilder(table: string) {
   const resolveList = async () => ({ data: [], error: null });
   const builder: Record<string, unknown> = {
     select: () => builder,
-    eq: () => builder,
+    eq: (column: string, value: unknown) => {
+      if (column === 'id' && typeof value === 'string') eqId = value;
+      return builder;
+    },
     in: () => builder,
     order: () => builder,
     range: () => resolveList(),
@@ -86,6 +93,7 @@ vi.mock('../core/config/supabase', () => ({
 
 import { AuthProvider } from '../core/context/AuthContext';
 import { useAuth } from '../core/context/useAuth';
+import { setDemoRuntimeActive } from '../core/runtime/demoRuntime';
 
 function deferred<T>() {
   let resolve!: (value: T) => void;
@@ -102,10 +110,16 @@ async function until(predicate: () => boolean) {
   expect(predicate()).toBe(true);
 }
 
+async function settle() {
+  for (let i = 0; i < 20; i++) {
+    await new Promise((resolve) => setTimeout(resolve, 0));
+  }
+}
+
 type AuthApi = ReturnType<typeof useAuth>;
 type CallbackResult = Awaited<ReturnType<AuthApi['completeAuthCallback']>>;
 
-async function renderAuth(): Promise<() => AuthApi> {
+function mountAuth(): () => AuthApi {
   let latest!: AuthApi;
   function Harness() {
     latest = useAuth();
@@ -116,17 +130,28 @@ async function renderAuth(): Promise<() => AuthApi> {
       <Harness />
     </AuthProvider>,
   );
-  await waitFor(() => expect(latest.isLoading).toBe(false));
-  await until(() => backend.authListener !== null);
   return () => latest;
 }
 
-describe('W6-B2 R3: /callback profile read survives a concurrent same-account SIGNED_IN read', () => {
-  const session = () => ({ user: backend.user, access_token: 'tok-w6b2-r3' });
+async function renderAuth(): Promise<() => AuthApi> {
+  const auth = mountAuth();
+  await waitFor(() => expect(auth().isLoading).toBe(false));
+  await until(() => backend.authListener !== null);
+  return auth;
+}
+
+const CALLBACK_USER = 'user-w6b2-r3';
+
+describe('W6-B2 R3: /callback owns its same-account profile read', () => {
+  const session = (id = CALLBACK_USER) => ({
+    user: { ...backend.user, id, email: `${id}@bilimyol.uz` },
+    access_token: `tok-${id}`,
+  });
 
   beforeEach(() => {
     vi.clearAllMocks();
-    backend.profileReads = 0;
+    setDemoRuntimeActive(false);
+    backend.profileReads = [];
     backend.profileError = false;
     backend.gate = null;
     backend.authListener = null;
@@ -139,11 +164,12 @@ describe('W6-B2 R3: /callback profile read survives a concurrent same-account SI
 
   afterEach(() => {
     vi.restoreAllMocks();
+    setDemoRuntimeActive(false);
   });
 
-  it('returns authenticated (not a false confirmation failure) and re-reads the profile once', async () => {
+  it('stays authenticated with one profile read when SIGNED_IN, INITIAL_SESSION and TOKEN_REFRESHED fire mid-read', async () => {
     const auth = await renderAuth();
-    const readsBefore = backend.profileReads;
+    const readsBefore = backend.profileReads.length;
     const release = deferred<void>();
     backend.gate = release.promise;
 
@@ -154,10 +180,12 @@ describe('W6-B2 R3: /callback profile read survives a concurrent same-account SI
         search: '?code=pkce_race_r3',
         hash: '',
       });
-      await until(() => backend.profileReads === readsBefore + 1);
-      // detectSessionInUrl emits SIGNED_IN for the same account mid-read.
+      await until(() => backend.profileReads.length === readsBefore + 1);
+      // detectSessionInUrl / refresh events for the same account mid-read.
+      backend.authListener!('INITIAL_SESSION', session());
       backend.authListener!('SIGNED_IN', session());
-      await until(() => backend.profileReads === readsBefore + 2);
+      backend.authListener!('TOKEN_REFRESHED', session());
+      await settle();
       release.resolve();
       result = await pending;
     });
@@ -165,14 +193,45 @@ describe('W6-B2 R3: /callback profile read survives a concurrent same-account SI
     expect(result).toMatchObject({ status: 'authenticated', isPasswordRecovery: false });
     // getSession already holds the exchanged session: no duplicate PKCE exchange.
     expect(backend.exchangeCodeForSession).not.toHaveBeenCalled();
-    // callback read (superseded) + listener read + one bounded callback re-read.
-    expect(backend.profileReads).toBe(readsBefore + 3);
-    expect(auth().profile?.id).toBe(backend.user.id);
+    // Same-account listener events do not start competing profile reads.
+    expect(backend.profileReads.slice(readsBefore)).toEqual([CALLBACK_USER]);
+    expect(auth().profile?.id).toBe(CALLBACK_USER);
   });
 
-  it('still fails closed when a different account signs in during the callback', async () => {
+  it('does not let a concurrent mount-time initAuth read supersede the callback read', async () => {
+    const initSession = deferred<{ data: { session: unknown }; error: null }>();
+    backend.getSession.mockImplementationOnce(() => initSession.promise);
+    const auth = mountAuth();
+    await until(() => backend.authListener !== null);
+    const release = deferred<void>();
+    backend.gate = release.promise;
+
+    let result!: CallbackResult;
+    await act(async () => {
+      const pending = auth().completeAuthCallback({
+        pathname: '/callback',
+        search: '?code=pkce_mount_r3',
+        hash: '',
+      });
+      await until(() => backend.profileReads.length === 1);
+      // initAuth's getSession resolves while the callback read is in flight.
+      initSession.resolve({ data: { session: session() }, error: null });
+      await settle();
+      backend.authListener!('SIGNED_IN', session());
+      await settle();
+      release.resolve();
+      result = await pending;
+    });
+
+    expect(result).toMatchObject({ status: 'authenticated' });
+    expect(backend.profileReads).toEqual([CALLBACK_USER]);
+    expect(auth().profile?.id).toBe(CALLBACK_USER);
+    await waitFor(() => expect(auth().isLoading).toBe(false));
+  });
+
+  it('still fails closed and attaches no callback profile when a different account signs in mid-callback', async () => {
     const auth = await renderAuth();
-    const readsBefore = backend.profileReads;
+    const readsBefore = backend.profileReads.length;
     const release = deferred<void>();
     backend.gate = release.promise;
 
@@ -183,24 +242,24 @@ describe('W6-B2 R3: /callback profile read survives a concurrent same-account SI
         search: '?code=pkce_switch_r3',
         hash: '',
       });
-      await until(() => backend.profileReads === readsBefore + 1);
-      backend.authListener!('SIGNED_IN', {
-        user: { ...backend.user, id: 'other-account-r3', email: 'other@bilimyol.uz' },
-        access_token: 'tok-other',
-      });
+      await until(() => backend.profileReads.length === readsBefore + 1);
+      backend.authListener!('SIGNED_IN', session('other-account-r3'));
+      await settle();
       release.resolve();
       result = await pending;
+      await settle();
     });
 
     expect(result).toMatchObject({ status: 'error', reason: 'failed' });
-    // No re-read for the callback account once the active account changed.
-    await until(() => backend.profileReads === readsBefore + 2);
-    expect(backend.profileReads).toBe(readsBefore + 2);
+    // Callback read (superseded) + the new account's own read; no callback retry.
+    expect(backend.profileReads.slice(readsBefore)).toEqual([CALLBACK_USER, 'other-account-r3']);
+    expect(auth().profile?.id).not.toBe(CALLBACK_USER);
+    expect(auth().user?.id).toBe('other-account-r3');
   });
 
-  it('does not retry a real profile read error and keeps its localized failure message', async () => {
+  it('does not retry a real profile read error and keeps the localized profile-read message', async () => {
     const auth = await renderAuth();
-    const readsBefore = backend.profileReads;
+    const readsBefore = backend.profileReads.length;
     backend.profileError = true;
 
     let result!: CallbackResult;
@@ -213,7 +272,22 @@ describe('W6-B2 R3: /callback profile read survives a concurrent same-account SI
     });
 
     expect(result).toMatchObject({ status: 'error', reason: 'failed' });
-    expect(result.status === 'error' ? result.message : undefined).toEqual(expect.any(String));
-    expect(backend.profileReads).toBe(readsBefore + 1);
+    expect(result.status === 'error' ? result.message : '').toContain('Profilni serverdan o‘qib bo‘lmadi');
+    expect(backend.profileReads.slice(readsBefore)).toEqual([CALLBACK_USER]);
+  });
+
+  it('releases ownership after the callback so later same-account events refresh the profile normally', async () => {
+    const auth = await renderAuth();
+    await act(async () => {
+      await auth().completeAuthCallback({ pathname: '/callback', search: '?code=pkce_release_r3', hash: '' });
+    });
+    const readsBefore = backend.profileReads.length;
+
+    await act(async () => {
+      backend.authListener!('SIGNED_IN', session());
+      await settle();
+    });
+
+    expect(backend.profileReads.slice(readsBefore)).toEqual([CALLBACK_USER]);
   });
 });
