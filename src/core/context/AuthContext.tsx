@@ -271,6 +271,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     authAction.current++;
     profileRequest.current++;
     pendingAuth.current = null;
+    callbackProfileOwner.current = null;
   }, []);
 
   const clearAuthState = useCallback(() => {
@@ -292,6 +293,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     const request = ++authAction.current;
     authRevision.current++;
     profileRequest.current++;
+    callbackProfileOwner.current = null;
     setDemoRuntimeActive(false);
     storeDemoProfile(null);
     pendingAuth.current = { request, email: email.toLowerCase().trim() };
@@ -487,6 +489,8 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         }
         if (changedAccount) {
           profileRequest.current++;
+          // Any in-flight /callback read is superseded by this account change.
+          callbackProfileOwner.current = null;
           if (activeUserId.current || isDemoRuntimeActive()) clearSessionStores();
           setProfile(null);
         }
@@ -497,7 +501,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         setSession(newSession);
         setUser(newSession.user);
         setIsDemoMode(false);
-        if (callbackProfileOwner.current === newSession.user.id) {
+        if (!changedAccount && callbackProfileOwner.current === newSession.user.id) {
           // /callback owns the authoritative read for this same account.
           return;
         }

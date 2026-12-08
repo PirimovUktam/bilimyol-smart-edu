@@ -276,6 +276,36 @@ describe('W6-B2 R3: /callback owns its same-account profile read', () => {
     expect(backend.profileReads.slice(readsBefore)).toEqual([CALLBACK_USER]);
   });
 
+  it('releases ownership on an A-B-A account switch so the returning account still loads its profile', async () => {
+    const auth = await renderAuth();
+    const readsBefore = backend.profileReads.length;
+    const release = deferred<void>();
+    backend.gate = release.promise;
+
+    let result!: CallbackResult;
+    await act(async () => {
+      const pending = auth().completeAuthCallback({
+        pathname: '/callback',
+        search: '?code=pkce_aba_r3',
+        hash: '',
+      });
+      await until(() => backend.profileReads.length === readsBefore + 1);
+      backend.authListener!('SIGNED_IN', session('other-account-r3'));
+      await settle();
+      backend.authListener!('SIGNED_IN', session());
+      await settle();
+      release.resolve();
+      result = await pending;
+      await settle();
+    });
+
+    // The superseded callback read fails closed, but A is not left without a profile.
+    expect(result).toMatchObject({ status: 'error', reason: 'failed' });
+    expect(backend.profileReads.slice(readsBefore)).toEqual([CALLBACK_USER, 'other-account-r3', CALLBACK_USER]);
+    expect(auth().user?.id).toBe(CALLBACK_USER);
+    expect(auth().profile?.id).toBe(CALLBACK_USER);
+  });
+
   it('releases ownership after the callback so later same-account events refresh the profile normally', async () => {
     const auth = await renderAuth();
     await act(async () => {
