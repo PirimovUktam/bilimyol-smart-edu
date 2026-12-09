@@ -30,10 +30,11 @@ export function isValidSupabaseUrl(url: string): boolean {
 export function isServiceRoleKey(rawKey: string): boolean {
   const trimmed = rawKey.trim();
   if (!trimmed) return false;
-  if (/^sb_secret_/i.test(trimmed)) return true;
+  if (/\bsb_secret_/i.test(trimmed)) return true;
   if (/service_role/i.test(trimmed)) return true;
 
-  const parts = trimmed.split('.');
+  const tokenCandidate = trimmed.replace(/^Bearer\s+/i, '').trim();
+  const parts = tokenCandidate.split('.');
   if (parts.length !== 3) return false;
 
   try {

@@ -36,7 +36,7 @@ vi.mock('@/core/config/supabase', async (importOriginal) => {
 });
 
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
-import { buildFingerprint } from '@/core/config/supabase';
+import { buildFingerprint, isServiceRoleKey } from '@/core/config/supabase';
 import { AuthProvider } from '@/core/context/AuthContext';
 import { useAuth } from '@/core/context/useAuth';
 import { sha256Hex } from '@/core/utils/sha256';
@@ -155,7 +155,10 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
       expect(bashMap['git status*']).toBe('allow');
       expect(bashMap['git branch*']).toBeUndefined();
       expect(bashMap['git branch --show-current*']).toBe('allow');
-      expect(bashMap['git branch -[dDmM]*']).toBe('deny');
+      expect(bashMap['git branch -d*']).toBe('deny');
+      expect(bashMap['git branch -D*']).toBe('deny');
+      expect(bashMap['git branch -m*']).toBe('deny');
+      expect(bashMap['git branch -M*']).toBe('deny');
       expect(bashMap['npm test*']).toBe('allow');
       expect(bashMap['deno test*']).toBe('ask');
       expect(
@@ -163,38 +166,28 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
           'deno test --config supabase/functions/yolchi-tutor/deno.json --lock supabase/functions/yolchi-tutor/deno.lock --frozen --allow-env --allow-read supabase/functions/yolchi-tutor/'
         ],
       ).toBe('allow');
-      expect(bashMap['deno test *-A*']).toBe('deny');
+      expect(bashMap['deno test *-*A*']).toBe('deny');
       expect(bashMap['deno test *--allow-all*']).toBe('deny');
       expect(bashMap['git push --force*']).toBe('deny');
       expect(bashMap['git reset --hard*']).toBe('deny');
       expect(bashMap['rm -rf *']).toBe('deny');
 
-      // Evaluate last-matching-rule-wins glob semantics against Deno 2 short permission bypasses
-      const globToRegExp = (pattern: string): RegExp => {
-        let out = '^';
-        for (let i = 0; i < pattern.length; i += 1) {
-          const ch = pattern[i];
-          if (ch === '*') out += '.*';
-          else if (ch === '?') out += '.';
-          else if (ch === '[') {
-            const close = pattern.indexOf(']', i + 1);
-            if (close > i) {
-              out += pattern.slice(i, close + 1);
-              i = close;
-            } else {
-              out += '\\[';
-            }
-          } else {
-            out += ch.replace(/[.+^${}()|\\]/g, '\\$&');
-          }
-        }
-        out += '$';
-        return new RegExp(out);
+      // Evaluate last-matching-rule-wins using OpenCode's exact Wildcard.match semantics
+      // (`src/util/wildcard.ts`: all regex metacharacters including `[` and `]` are escaped literally;
+      // only `*` -> `.*` and `?` -> `.` act as wildcards).
+      for (const pat of Object.keys(bashMap)) {
+        expect(pat, `OpenCode bash pattern "${pat}" must not rely on unsupported [...] character classes`).not.toMatch(
+          /\[[^\]]+\]/,
+        );
+      }
+      const openCodeWildcardToRegExp = (pattern: string): RegExp => {
+        const escaped = pattern.replace(/[.+^${}()|[\]\\]/g, '\\$&');
+        return new RegExp(`^${escaped.replace(/\*/g, '.*').replace(/\?/g, '.')}$`);
       };
       const evalBashPerm = (cmd: string): string => {
         let action = 'ask';
         for (const [pat, ruleAction] of Object.entries(bashMap)) {
-          if (globToRegExp(pat).test(cmd)) {
+          if (openCodeWildcardToRegExp(pat).test(cmd)) {
             action = ruleAction;
           }
         }
@@ -205,17 +198,28 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
           'deno test --config supabase/functions/yolchi-tutor/deno.json --lock supabase/functions/yolchi-tutor/deno.lock --frozen --allow-env --allow-read supabase/functions/yolchi-tutor/',
         ),
       ).toBe('allow');
-      for (const unsafeCmd of [
+      for (const deniedCmd of [
+        'git branch -D feature/old',
+        'git branch -d feature/old',
+        'git branch -M main',
+        'git branch --delete feature/old',
         'deno test -A supabase/functions/yolchi-tutor/',
         'deno test -W supabase/functions/yolchi-tutor/',
         'deno test -N supabase/functions/yolchi-tutor/',
         'deno test -R=.env supabase/functions/yolchi-tutor/',
         'deno test -E supabase/functions/yolchi-tutor/',
         'deno test -S supabase/functions/yolchi-tutor/',
+        'deno test -I supabase/functions/yolchi-tutor/',
         'deno test --allow-ffi supabase/functions/yolchi-tutor/',
+        'deno test --allow-read=.env supabase/functions/yolchi-tutor/',
+        'deno test --allow-env=SECRET supabase/functions/yolchi-tutor/',
+        'deno test --no-lock supabase/functions/yolchi-tutor/',
         'deno test -RWN supabase/functions/yolchi-tutor/',
+        'deno test --frozen -NW supabase/functions/yolchi-tutor/',
       ]) {
-        expect(evalBashPerm(unsafeCmd), `${unsafeCmd} must never be auto-allowed`).not.toBe('allow');
+        expect(evalBashPerm(deniedCmd), `${deniedCmd} must explicitly match a "deny" rule in real OpenCode`).toBe(
+          'deny',
+        );
       }
     });
   });
@@ -725,6 +729,19 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
       });
       expect(latestAuth.isPasswordRecovery).toBe(false);
 
+      // Cross-tab StorageEvent removing bilimyol_recovery_cleared_claim (e.g. another tab entering Demo)
+      // while User A's post-updatePassword session is still mounted MUST NOT resurrect isPasswordRecovery=true
+      localStorage.removeItem('bilimyol_recovery_cleared_claim');
+      await act(async () => {
+        window.dispatchEvent(
+          new StorageEvent('storage', {
+            key: 'bilimyol_recovery_cleared_claim',
+            newValue: null,
+          }),
+        );
+      });
+      expect(latestAuth.isPasswordRecovery).toBe(false);
+
       // Explicit signOut('local') leaves 0 UUIDs, 0 credentials, and removes recovery/callback markers
       await act(async () => {
         await latestAuth.signOut('local');
@@ -860,12 +877,90 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
       expect(latestAuth.profile).toBeNull();
 
       let signUpRes!: Awaited<ReturnType<typeof latestAuth.signUp>>;
+      signOutMock.mockClear();
       await act(async () => {
         signUpRes = await latestAuth.signUp('fresh@bilimyol.uz', 'FreshPass123!', 'Fresh', 'Student');
       });
       expect(signUpRes).toEqual({ error: null, requiresEmailConfirmation: true });
+      expect(signOutMock).toHaveBeenCalledWith({ scope: 'local' });
+      expect(currentSession).toBeNull();
       assertZeroUuidsAndZeroSecretsInStorage();
       staleView.unmount();
+
+      // --- Flow 3B: signUp different-email switch when previous account ALREADY had a loaded profile (profile !== null)
+      //     PLUS in-flight updatePassword -> signOut('local') race leaving 0 post-logout markers ---
+      supabaseMockCtl.client = {
+        ...(supabaseMockCtl.client as Record<string, unknown>),
+        from: () => makeProfilesBuilder(),
+      };
+      currentSession = {
+        access_token: jwtStale,
+        refresh_token: refreshSecretStale,
+        user: {
+          id: uidStale,
+          email: 'stale@bilimyol.uz',
+          user_metadata: { first_name: 'Stale', last_name: 'Loaded' },
+        },
+      };
+      seedUserScopedStorage(uidStale);
+
+      const loadedView = render(
+        <AuthProvider>
+          <LiveAuthHarness />
+        </AuthProvider>,
+      );
+      await waitFor(() => expect(latestAuth.profile?.id).toBe(uidStale));
+
+      signOutMock.mockClear();
+      await act(async () => {
+        signUpRes = await latestAuth.signUp('fresh2@bilimyol.uz', 'FreshPass123!', 'Fresh', 'Two');
+      });
+      expect(signUpRes).toEqual({ error: null, requiresEmailConfirmation: true });
+      expect(signOutMock).toHaveBeenCalledWith({ scope: 'local' });
+      expect(currentSession).toBeNull();
+      assertZeroUuidsAndZeroSecretsInStorage();
+
+      // In-flight updatePassword race against signOut('local') must NEVER write bilimyol_recovery_cleared_claim post-logout
+      await act(async () => {
+        await latestAuth.completeAuthCallback(recoveryCallbackLoc);
+      });
+      expect(latestAuth.isPasswordRecovery).toBe(true);
+
+      let resolveDeferredUpdate: ((val: Awaited<ReturnType<typeof updateUserMock>>) => void) | undefined;
+      updateUserMock.mockImplementationOnce(
+        () =>
+          new Promise((res) => {
+            resolveDeferredUpdate = res;
+          }),
+      );
+      let deferredPwPromise!: Promise<{ error: Error | null }>;
+      act(() => {
+        deferredPwPromise = latestAuth.updatePassword('RaceSafePass123!');
+      });
+      await waitFor(() => expect(resolveDeferredUpdate).toBeTypeOf('function'));
+      await act(async () => {
+        await latestAuth.signOut('local');
+      });
+      assertZeroUuidsAndZeroSecretsInStorage();
+
+      let racedPwResult!: { error: Error | null };
+      await act(async () => {
+        resolveDeferredUpdate!({
+          data: {
+            user: {
+              id: uidA,
+              email: 'user-a@bilimyol.uz',
+              user_metadata: { first_name: 'User', last_name: 'A' },
+            },
+          },
+          error: null,
+        });
+        racedPwResult = await deferredPwPromise;
+      });
+      expect(racedPwResult.error).not.toBeNull();
+      expect(localStorage.getItem('bilimyol_recovery_cleared_claim')).toBeNull();
+      assertZeroUuidsAndZeroSecretsInStorage();
+      loadedView.unmount();
     });
   });
 
@@ -1528,22 +1623,35 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
         CREATE OR REPLACE FUNCTION public.sync_profile(p_name text) RETURNS void AS $$ BEGIN END; $$ LANGUAGE plpgsql;
         CREATE FUNCTION public.overloaded_fn(p_a int) RETURNS void AS $$ BEGIN END; $$ LANGUAGE plpgsql;
         CREATE FUNCTION public.multiword_fn(p_ts timestamptz, p_val float8, p_label varchar(120)) RETURNS void AS $$ BEGIN END; $$ LANGUAGE plpgsql;
+        CREATE FUNCTION public.colon_default_fn(p_meta jsonb := '{}'::jsonb) RETURNS void AS $$ BEGIN END; $$ LANGUAGE plpgsql;
+        CREATE FUNCTION public.out_param_fn(p_id uuid, OUT out_label text) RETURNS text AS $$ BEGIN out_label := 'ok'; END; $$ LANGUAGE plpgsql;
+        CREATE FUNCTION public.chained_drop_a(p_x text) RETURNS void AS $$ BEGIN END; $$ LANGUAGE plpgsql;
+        CREATE FUNCTION public.chained_drop_b(p_y integer) RETURNS void AS $$ BEGIN END; $$ LANGUAGE plpgsql;
         `,
         `
         DROP FUNCTION IF EXISTS public.sync_profile(text);
         DROP FUNCTION public.overloaded_fn(integer);
         DROP FUNCTION public.multiword_fn(timestamp with time zone, double precision, character varying);
+        DROP FUNCTION public.colon_default_fn(jsonb);
+        DROP FUNCTION public.out_param_fn(uuid);
+        DROP FUNCTION IF EXISTS public.chained_drop_a(text), public.chained_drop_b(int);
         CREATE OR REPLACE FUNCTION public.overloaded_fn(p_a integer, p_b text) RETURNS void AS $$ BEGIN END; $$ LANGUAGE plpgsql;
         `,
       ]);
       expect(activeSet.has('commented_out_ghost')).toBe(false);
       expect(activeSet.has('sync_profile')).toBe(false);
       expect(activeSet.has('multiword_fn')).toBe(false);
+      expect(activeSet.has('colon_default_fn')).toBe(false);
+      expect(activeSet.has('out_param_fn')).toBe(false);
+      expect(activeSet.has('chained_drop_a')).toBe(false);
+      expect(activeSet.has('chained_drop_b')).toBe(false);
       expect(activeSet.has('overloaded_fn')).toBe(true);
 
       expect(verifierMod.isPrivilegedSupabaseKey).toBeTypeOf('function');
       expect(verifierMod.isPrivilegedSupabaseKey!('Bearer sb_secret_embedded_token')).toBe(true);
       expect(verifierMod.isPrivilegedSupabaseKey!('sb_publishable_safe_anon_key')).toBe(false);
+      expect(isServiceRoleKey('Bearer sb_secret_embedded_token')).toBe(true);
+      expect(isServiceRoleKey('sb_publishable_safe_anon_key')).toBe(false);
 
       expect(verifierMod.validateSingleTransactionMigration).toBeTypeOf('function');
       expect(() =>
@@ -1554,10 +1662,22 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
       ).toThrow(/mid-file|single transaction|COMMIT|ROLLBACK/i);
       expect(() =>
         verifierMod.validateSingleTransactionMigration!(
+          'BEGIN;\nCREATE TABLE public.t1(id int);\nCOMMIT AND CHAIN;\nCREATE TABLE public.t2(id int);\nCOMMIT;',
+          '20261299000150_bad_mid_commit_and_chain.sql',
+        ),
+      ).toThrow(/mid-file|single transaction|COMMIT|ROLLBACK/i);
+      expect(() =>
+        verifierMod.validateSingleTransactionMigration!(
           'BEGIN;\nCREATE TABLE public.t1(id int);\nROLLBACK;\nCOMMIT;',
           '20261299000200_bad_mid_rollback.sql',
         ),
       ).toThrow(/mid-file|single transaction|COMMIT|ROLLBACK/i);
+      expect(() =>
+        verifierMod.validateSingleTransactionMigration!(
+          "BEGIN;\nSELECT E'it\\'s safe; COMMIT; inside escape literal';\nCOMMIT;",
+          '20261299000250_valid_escape_string.sql',
+        ),
+      ).not.toThrow();
 
       // Static mode must pass on the repo's migration chain + client RPC inventory
       const staticRun = spawnSync(process.execPath, ['scripts/verify-supabase-schema-contract.mjs'], {

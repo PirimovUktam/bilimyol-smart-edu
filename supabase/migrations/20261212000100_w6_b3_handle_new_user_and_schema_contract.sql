@@ -167,6 +167,7 @@ DECLARE
     'public.get_completed_roadmap_node_ids()',
     'public.get_math_progression()',
     'public.get_mistake_feedback(text,text,text)',
+    'public.get_schema_contract_status()',
     'public.log_ai_tutor_event(text,uuid,text,text,text,text,text,boolean,integer,integer,text,integer,integer,integer,integer)',
     'public.recalculate_skill_scores(text)',
     'public.record_learning_activity(date)',

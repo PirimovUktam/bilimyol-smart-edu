@@ -38,6 +38,7 @@ import {
 } from './authContextValue';
 import {
   decodeJwtPayload,
+  doesClearedRecoveryClaimMatchUser,
   extractAmrEntries,
   fingerprintRecoveryToken,
   fingerprintRecoveryUser,
@@ -624,7 +625,15 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       ) {
         return;
       }
-      clearedRecoveryRef.current = parseClearedToken(readStorageWithFallback(CLEARED_RECOVERY_STORAGE_KEY));
+      const activeId = activeSessionRef.current?.user?.id ?? null;
+      const prevClearedForActiveUser =
+        activeId &&
+        clearedRecoveryRef.current &&
+        doesClearedRecoveryClaimMatchUser(clearedRecoveryRef.current, activeId)
+          ? clearedRecoveryRef.current
+          : null;
+      const storedCleared = parseClearedToken(readStorageWithFallback(CLEARED_RECOVERY_STORAGE_KEY));
+      clearedRecoveryRef.current = storedCleared ?? prevClearedForActiveUser;
       if (!activeSessionRef.current?.user) {
         recoveryUserId.current = readStorageWithFallback(RECOVERY_USER_STORAGE_KEY);
         setIsPasswordRecovery(false);
@@ -634,8 +643,11 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         event: 'STORAGE_SYNC',
         session: activeSessionRef.current,
         storedRecoveryUserId: getStoredRecoveryUserId(),
-        clearedToken: getActiveClearedRecovery(),
+        clearedToken: getActiveClearedRecovery() ?? clearedRecoveryRef.current,
       });
+      if (recoveryState.clearClearedMarker) {
+        clearClearedRecovery();
+      }
       recoveryUserId.current = recoveryState.recoveryUserId;
       setIsPasswordRecovery(recoveryState.isPasswordRecovery);
     };
@@ -703,35 +715,38 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     const client = await getClient();
     const normalizedEmail = email.trim().toLowerCase();
     let existingSession: Session | null = null;
-    if (!isPasswordRecoveryRef.current && profileRef.current === null) {
-      let candidate = activeSessionRef.current;
-      if (!candidate?.user && typeof client.auth.getSession === 'function') {
-        try {
-          const { data: sessionData } = await client.auth.getSession();
-          candidate = sessionData?.session ?? null;
-        } catch {
-          candidate = null;
-        }
+    let candidate = activeSessionRef.current;
+    if (!candidate?.user && typeof client.auth.getSession === 'function') {
+      try {
+        const { data: sessionData } = await client.auth.getSession();
+        candidate = sessionData?.session ?? null;
+      } catch {
+        candidate = null;
       }
-      if (candidate?.user?.id) {
-        if (candidate.user.email?.trim().toLowerCase() === normalizedEmail) {
-          existingSession = candidate;
-        } else {
-          // Purge stale half-signed-up session for a different email before zeroing
-          // activeUserId.current so a failed or confirmation-gated signup never leaves
-          // the previous account authenticated or its user-scoped storage behind.
-          const staleCandidateUserId = candidate.user.id;
-          clearSessionStores();
-          purgeUserScopedBrowserStorage(staleCandidateUserId);
-          clearClearedRecovery();
-          clearProcessedAuthCallbacks();
-          setRecoveryUser(null);
-          await client.auth.signOut({ scope: 'local' }).catch(() => {});
-          activeUserId.current = null;
-          activeSessionRef.current = null;
-          setUser(null);
-          setSession(null);
-        }
+    }
+    if (signingOut.current !== null) return { error: staleActionError() };
+    if (candidate?.user?.id) {
+      const sameEmail = candidate.user.email?.trim().toLowerCase() === normalizedEmail;
+      if (sameEmail && !isPasswordRecoveryRef.current && profileRef.current === null) {
+        existingSession = candidate;
+      } else if (!sameEmail) {
+        // Purge stale or active session for a different email before zeroing
+        // activeUserId.current (regardless of whether its profile was loaded or
+        // in recovery) so a failed or confirmation-gated signup never leaves the
+        // previous account authenticated in GoTrue or its user-scoped storage behind.
+        const staleCandidateUserId = candidate.user.id;
+        clearSessionStores();
+        purgeUserScopedBrowserStorage(staleCandidateUserId);
+        clearClearedRecovery();
+        clearProcessedAuthCallbacks();
+        setRecoveryUser(null);
+        await client.auth.signOut({ scope: 'local' }).catch(() => {});
+        if (signingOut.current !== null) return { error: staleActionError() };
+        activeUserId.current = null;
+        activeSessionRef.current = null;
+        setUser(null);
+        setSession(null);
+        setProfile(null);
       }
     }
 
@@ -890,7 +905,13 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     }
     try {
       const client = await getClient();
+      if (signingOut.current !== null || recoveryId !== activeUserId.current) {
+        return { error: staleActionError() };
+      }
       const { error } = await client.auth.updateUser({ password: newPassword });
+      if (signingOut.current !== null || recoveryId !== activeUserId.current) {
+        return { error: staleActionError() };
+      }
       if (error) {
         return { error: new LocalizedError('errors.passwordUpdate') };
       }
@@ -898,9 +919,14 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       setRecoveryUser(null);
       return { error: null };
     } catch {
-      return { error: new LocalizedError('errors.passwordConnection') };
+      return {
+        error:
+          signingOut.current !== null || recoveryId !== activeUserId.current
+            ? staleActionError()
+            : new LocalizedError('errors.passwordConnection'),
+      };
     }
-  }, [getStoredRecoveryUserId, recordClearedRecovery, setRecoveryUser]);
+  }, [getStoredRecoveryUserId, recordClearedRecovery, setRecoveryUser, staleActionError]);
 
   const updateProfile = useCallback(async (data: Partial<UserProfile>) => {
     const currentProfile = profileRef.current;

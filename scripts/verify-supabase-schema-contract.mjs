@@ -112,12 +112,128 @@ export function isPrivilegedSupabaseKey(rawKey) {
   }
 }
 
-function stripSqlCommentsToText(sql) {
-  return sql
-    .replace(/\/\*[\s\S]*?\*\//g, '')
-    .split(/\r?\n/)
-    .map((line) => line.replace(/--.*$/, ''))
-    .join('\n');
+function stripSqlCommentsToText(rawSql) {
+  let out = '';
+  let i = 0;
+  const n = rawSql.length;
+
+  while (i < n) {
+    const ch = rawSql[i];
+
+    if (ch === '-' && rawSql[i + 1] === '-') {
+      i += 2;
+      while (i < n && rawSql[i] !== '\n') i += 1;
+      out += '\n';
+      continue;
+    }
+
+    if (ch === '/' && rawSql[i + 1] === '*') {
+      let depth = 1;
+      i += 2;
+      while (i < n && depth > 0) {
+        if (rawSql[i] === '/' && rawSql[i + 1] === '*') {
+          depth += 1;
+          i += 2;
+        } else if (rawSql[i] === '*' && rawSql[i + 1] === '/') {
+          depth -= 1;
+          i += 2;
+        } else {
+          i += 1;
+        }
+      }
+      out += ' ';
+      continue;
+    }
+
+    if (
+      (ch === 'E' || ch === 'e') &&
+      rawSql[i + 1] === "'" &&
+      (i === 0 || !/[a-zA-Z0-9_$]/.test(rawSql[i - 1]))
+    ) {
+      out += rawSql.slice(i, i + 2);
+      i += 2;
+      while (i < n) {
+        const qch = rawSql[i];
+        if (qch === '\\' && i + 1 < n) {
+          out += rawSql.slice(i, i + 2);
+          i += 2;
+          continue;
+        }
+        out += qch;
+        i += 1;
+        if (qch === "'") {
+          if (rawSql[i] === "'") {
+            out += rawSql[i];
+            i += 1;
+          } else {
+            break;
+          }
+        }
+      }
+      continue;
+    }
+
+    if (ch === "'") {
+      out += ch;
+      i += 1;
+      while (i < n) {
+        const qch = rawSql[i];
+        out += qch;
+        i += 1;
+        if (qch === "'") {
+          if (rawSql[i] === "'") {
+            out += rawSql[i];
+            i += 1;
+          } else {
+            break;
+          }
+        }
+      }
+      continue;
+    }
+
+    if (ch === '"') {
+      out += ch;
+      i += 1;
+      while (i < n) {
+        const dch = rawSql[i];
+        out += dch;
+        i += 1;
+        if (dch === '"') {
+          if (rawSql[i] === '"') {
+            out += rawSql[i];
+            i += 1;
+          } else {
+            break;
+          }
+        }
+      }
+      continue;
+    }
+
+    if (ch === '$') {
+      const tagMatch = /^\$(?:[a-zA-Z_][a-zA-Z0-9_]*)?\$/.exec(rawSql.slice(i));
+      if (tagMatch) {
+        const tag = tagMatch[0];
+        out += tag;
+        i += tag.length;
+        const closeIdx = rawSql.indexOf(tag, i);
+        if (closeIdx === -1) {
+          out += rawSql.slice(i);
+          i = n;
+        } else {
+          out += rawSql.slice(i, closeIdx + tag.length);
+          i = closeIdx + tag.length;
+        }
+        continue;
+      }
+    }
+
+    out += ch;
+    i += 1;
+  }
+
+  return out;
 }
 
 export function splitTopLevelSqlStatements(rawSql) {
@@ -153,6 +269,35 @@ export function splitTopLevelSqlStatements(rawSql) {
         }
       }
       current += ' ';
+      continue;
+    }
+
+    // PostgreSQL escape string literal: E'...' / e'...'
+    if (
+      (ch === 'E' || ch === 'e') &&
+      rawSql[i + 1] === "'" &&
+      (i === 0 || !/[a-zA-Z0-9_$]/.test(rawSql[i - 1]))
+    ) {
+      current += rawSql.slice(i, i + 2);
+      i += 2;
+      while (i < n) {
+        const qch = rawSql[i];
+        if (qch === '\\' && i + 1 < n) {
+          current += rawSql.slice(i, i + 2);
+          i += 2;
+          continue;
+        }
+        current += qch;
+        i += 1;
+        if (qch === "'") {
+          if (rawSql[i] === "'") {
+            current += rawSql[i];
+            i += 1;
+          } else {
+            break;
+          }
+        }
+      }
       continue;
     }
 
@@ -248,7 +393,7 @@ export function validateSingleTransactionMigration(rawSql, file) {
   for (let idx = 1; idx < statements.length - 1; idx += 1) {
     const mid = normalizeStmt(statements[idx]);
     if (
-      /^(?:BEGIN(?:\s+(?:WORK|TRANSACTION))?|COMMIT(?:\s+(?:WORK|TRANSACTION))?|END(?:\s+(?:WORK|TRANSACTION))?|ROLLBACK(?!\s+TO\b)(?:\s+(?:WORK|TRANSACTION))?|ABORT(?:\s+(?:WORK|TRANSACTION))?)$/.test(
+      /^(?:BEGIN\b|START\s+TRANSACTION\b|COMMIT\b|END\b|ROLLBACK\b(?!\s+TO\b)|ABORT\b)/.test(
         mid,
       )
     ) {
@@ -267,17 +412,30 @@ export function normalizeSqlArgTypes(rawArgs) {
   if (!trimmed) return '';
   const parts = [];
   let depth = 0;
+  let inSingleQuote = false;
   let current = '';
   for (let i = 0; i < trimmed.length; i += 1) {
     const ch = trimmed[i];
-    if (ch === '(') depth += 1;
-    else if (ch === ')') depth = Math.max(0, depth - 1);
-    if (ch === ',' && depth === 0) {
-      parts.push(current);
-      current = '';
-    } else {
+    if (ch === "'") {
       current += ch;
+      if (inSingleQuote && trimmed[i + 1] === "'") {
+        current += trimmed[i + 1];
+        i += 1;
+      } else {
+        inSingleQuote = !inSingleQuote;
+      }
+      continue;
     }
+    if (!inSingleQuote) {
+      if (ch === '(') depth += 1;
+      else if (ch === ')') depth = Math.max(0, depth - 1);
+      if (ch === ',' && depth === 0) {
+        parts.push(current);
+        current = '';
+        continue;
+      }
+    }
+    current += ch;
   }
   if (current.trim()) parts.push(current);
 
@@ -285,9 +443,11 @@ export function normalizeSqlArgTypes(rawArgs) {
     .map((rawPart) => {
       let p = rawPart
         .replace(/\bDEFAULT\b[\s\S]*$/i, '')
-        .replace(/=\s*[^,]+$/i, '')
-        .trim()
-        .replace(/^(?:IN|OUT|INOUT|VARIADIC)\s+/i, '')
+        .replace(/:?=\s*[\s\S]*$/i, '')
+        .trim();
+      if (!p || /^OUT\s+/i.test(p)) return '';
+      p = p
+        .replace(/^(?:IN|INOUT|VARIADIC)\s+/i, '')
         .replace(/\(\s*\d+(?:\s*,\s*\d+)?\s*\)/g, '')
         .replace(/\[\s*\]/g, '[]')
         .replace(/\s+/g, ' ')
@@ -325,47 +485,80 @@ export function normalizeSqlArgTypes(rawArgs) {
 export function computeActivePublicFunctionsFromSqlList(sqlList) {
   const overloadsByFn = new Map();
   const fnHeadRe =
-    /\b(CREATE\s+(?:OR\s+REPLACE\s+)?FUNCTION|DROP\s+FUNCTION(?:\s+IF\s+EXISTS)?)\s+([a-zA-Z0-9_]+\.)?([a-zA-Z0-9_]+)\s*/gi;
+    /\b(CREATE\s+(?:OR\s+REPLACE\s+)?FUNCTION|DROP\s+FUNCTION(?:\s+IF\s+EXISTS)?)\b/gi;
+  const targetNameRe = /^\s*([a-zA-Z0-9_]+\.)?([a-zA-Z0-9_]+)\s*/;
+
+  const parseBalancedParenArgs = (src, startIdx) => {
+    if (src[startIdx] !== '(') {
+      return { hasParenArgs: false, rawArgContent: '', nextIdx: startIdx };
+    }
+    let depth = 1;
+    let cursor = startIdx + 1;
+    let rawArgContent = '';
+    let inSingleQuote = false;
+    while (cursor < src.length && depth > 0) {
+      const ch = src[cursor];
+      if (ch === "'") {
+        rawArgContent += ch;
+        if (inSingleQuote && src[cursor + 1] === "'") {
+          rawArgContent += src[cursor + 1];
+          cursor += 2;
+          continue;
+        }
+        inSingleQuote = !inSingleQuote;
+        cursor += 1;
+        continue;
+      }
+      if (!inSingleQuote) {
+        if (ch === '(') depth += 1;
+        else if (ch === ')') depth -= 1;
+      }
+      if (depth > 0) rawArgContent += ch;
+      cursor += 1;
+    }
+    return { hasParenArgs: true, rawArgContent, nextIdx: cursor };
+  };
 
   for (const rawSql of sqlList) {
     const cleanSql = stripSqlCommentsToText(rawSql);
     for (const m of cleanSql.matchAll(fnHeadRe)) {
       const verb = m[1].toUpperCase();
-      const schemaPrefix = (m[2] || 'public.').replace(/\.$/, '').toLowerCase();
-      if (schemaPrefix !== 'public') continue;
+      let cursor = (m.index ?? 0) + m[0].length;
 
-      const fnName = m[3].toLowerCase();
-      const afterNameIdx = (m.index ?? 0) + m[0].length;
-      let hasParenArgs = false;
-      let rawArgContent = '';
+      while (cursor < cleanSql.length) {
+        const nameMatch = targetNameRe.exec(cleanSql.slice(cursor));
+        if (!nameMatch) break;
+        cursor += nameMatch[0].length;
 
-      if (cleanSql[afterNameIdx] === '(') {
-        hasParenArgs = true;
-        let depth = 1;
-        let cursor = afterNameIdx + 1;
-        while (cursor < cleanSql.length && depth > 0) {
-          const ch = cleanSql[cursor];
-          if (ch === '(') depth += 1;
-          else if (ch === ')') depth -= 1;
-          if (depth > 0) rawArgContent += ch;
-          cursor += 1;
-        }
-      }
+        const schemaPrefix = (nameMatch[1] || 'public.').replace(/\.$/, '').toLowerCase();
+        const fnName = nameMatch[2].toLowerCase();
+        const { hasParenArgs, rawArgContent, nextIdx } = parseBalancedParenArgs(cleanSql, cursor);
+        cursor = nextIdx;
 
-      const sigKey = hasParenArgs ? normalizeSqlArgTypes(rawArgContent) : '*';
-
-      if (verb.startsWith('CREATE')) {
-        if (!overloadsByFn.has(fnName)) overloadsByFn.set(fnName, new Set());
-        overloadsByFn.get(fnName).add(sigKey);
-      } else if (verb.startsWith('DROP')) {
-        if (!hasParenArgs || sigKey === '*') {
-          overloadsByFn.delete(fnName);
-        } else if (overloadsByFn.has(fnName)) {
-          const set = overloadsByFn.get(fnName);
-          set.delete(sigKey);
-          if (set.size === 0) {
-            overloadsByFn.delete(fnName);
+        if (schemaPrefix === 'public') {
+          const sigKey = hasParenArgs ? normalizeSqlArgTypes(rawArgContent) : '*';
+          if (verb.startsWith('CREATE')) {
+            if (!overloadsByFn.has(fnName)) overloadsByFn.set(fnName, new Set());
+            overloadsByFn.get(fnName).add(sigKey);
+          } else if (verb.startsWith('DROP')) {
+            if (!hasParenArgs || sigKey === '*') {
+              overloadsByFn.delete(fnName);
+            } else if (overloadsByFn.has(fnName)) {
+              const set = overloadsByFn.get(fnName);
+              set.delete(sigKey);
+              if (set.size === 0) {
+                overloadsByFn.delete(fnName);
+              }
+            }
           }
+        }
+
+        if (!verb.startsWith('DROP')) break;
+        while (cursor < cleanSql.length && /\s/.test(cleanSql[cursor])) cursor += 1;
+        if (cleanSql[cursor] === ',') {
+          cursor += 1;
+        } else {
+          break;
         }
       }
     }
@@ -459,7 +652,7 @@ export function runStaticVerification() {
   if (!sqlRpcsBlockMatch) {
     throw new Error('Could not parse v_required_rpcs array in public.get_schema_contract_status() migration.');
   }
-  const sqlRpcSet = new Set(['get_schema_contract_status']);
+  const sqlRpcSet = new Set();
   for (const m of sqlRpcsBlockMatch[1].matchAll(/['"]public\.([a-zA-Z0-9_]+)\s*\(/g)) {
     sqlRpcSet.add(m[1].toLowerCase());
   }

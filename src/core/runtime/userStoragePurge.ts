@@ -18,14 +18,17 @@ function matchesClearedRecoveryClaimForUser(rawValue: string, targetUserId: stri
   if (!trimmed) return false;
   try {
     const parsed: unknown = JSON.parse(trimmed);
-    if (!isPlainRecord(parsed)) return false;
+    if (!isPlainRecord(parsed)) return true;
+    if (typeof parsed.accessToken === 'string' && parsed.accessToken.trim().length > 0) {
+      return true;
+    }
     if (typeof parsed.userId === 'string' && parsed.userId.trim() === targetUserId) {
       return true;
     }
     const expectedDigest = `sha256:${sha256Hex(`bilimyol-recovery-user-id:${targetUserId}`)}`;
     return typeof parsed.userIdDigest === 'string' && parsed.userIdDigest.trim() === expectedDigest;
   } catch {
-    return false;
+    return true;
   }
 }
 
