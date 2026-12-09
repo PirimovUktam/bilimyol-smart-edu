@@ -193,21 +193,53 @@ Deno.test("W6-B3 FIX-P2-25: default APP_ORIGINS removes reclaimable .vercel.app 
     assert(!allowed.has("https://bilimyol-smart-edu.vercel.app"), "reclaimable .vercel.app slug must NOT be in default origins");
     assert(!allowed.has("http://localhost:5173"), "localhost must NOT be allowed in production mode");
 
-    // Pre-auth 403 rejection on reclaimable .vercel.app origin
-    const vercelReq = new Request("https://mock-supabase.local/functions/v1/yolchi-tutor", {
-      method: "POST",
-      headers: {
-        Origin: "https://bilimyol-smart-edu.vercel.app",
-        Authorization: "Bearer valid-user-token",
-        "Content-Type": "application/json",
-      },
-      body: JSON.stringify({ action: "askTutor", courseId: "course_it", message: "Python nima?" }),
-    });
-    const vercelRes = await handleTutorRequest(vercelReq);
+    // Pre-auth 403 rejection on reclaimable .vercel.app origin must emit stdout-only logAudit (0 DB calls)
+    const loggedLines: string[] = [];
+    const origConsoleLog = console.log;
+    console.log = (...args: unknown[]) => {
+      loggedLines.push(args.map((a) => String(a)).join(" "));
+    };
+    let vercelRes: Response;
+    try {
+      const vercelReq = new Request("https://mock-supabase.local/functions/v1/yolchi-tutor", {
+        method: "POST",
+        headers: {
+          Origin: "https://bilimyol-smart-edu.vercel.app",
+          Authorization: "Bearer valid-user-token",
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({ action: "askTutor", courseId: "course_it", message: "Python nima?" }),
+      });
+      vercelRes = await handleTutorRequest(vercelReq);
+    } finally {
+      console.log = origConsoleLog;
+    }
     assertEquals(vercelRes.status, 403, "Default allowlist must reject .vercel.app slug with 403");
     assertEquals(vercelRes.headers.get("Access-Control-Allow-Origin"), null, "Must omit ACAO on rejected .vercel.app origin");
     assertEquals(mock.authCalls(), 0, "Rejected Origin must fail before auth/quota/LLM");
     assertEquals(mock.upstreamCalls(), 0, "Rejected Origin must emit 0 upstream calls");
+    assert(
+      loggedLines.some((line) => line.includes("[Yo‘lchi AI Audit]") && line.includes("status=403") && line.includes("err=forbidden")),
+      "Non-OPTIONS disallowed Origin 403 must emit stdout-only logAudit entry",
+    );
+
+    // Disallowed OPTIONS preflight returns 403 without spamming stdout audit logs
+    const optionsLogs: string[] = [];
+    console.log = (...args: unknown[]) => {
+      optionsLogs.push(args.map((a) => String(a)).join(" "));
+    };
+    try {
+      const badOptionsRes = await handleTutorRequest(
+        new Request("https://mock-supabase.local/functions/v1/yolchi-tutor", {
+          method: "OPTIONS",
+          headers: { Origin: "https://evil.example" },
+        }),
+      );
+      assertEquals(badOptionsRes.status, 403, "Disallowed Origin OPTIONS preflight must return 403");
+    } finally {
+      console.log = origConsoleLog;
+    }
+    assertEquals(optionsLogs.length, 0, "Disallowed OPTIONS preflight must not emit audit log spam");
 
     // Canonical production origin succeeds
     const prodReq = new Request("https://mock-supabase.local/functions/v1/yolchi-tutor", {

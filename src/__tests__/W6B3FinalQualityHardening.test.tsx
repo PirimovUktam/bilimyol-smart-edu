@@ -1,5 +1,6 @@
 // @vitest-environment jsdom
 import { spawn, spawnSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import http from 'node:http';
 import type { AddressInfo } from 'node:net';
@@ -8,11 +9,37 @@ import { pathToFileURL } from 'node:url';
 import zlib from 'node:zlib';
 import React from 'react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { act, cleanup, fireEvent, render } from '@testing-library/react';
+import { act, cleanup, fireEvent, render, waitFor } from '@testing-library/react';
+
+const supabaseMockCtl = vi.hoisted(() => ({
+  enabled: false,
+  client: null as Record<string, unknown> | null,
+}));
+
+vi.mock('@/core/config/supabase', async (importOriginal) => {
+  const actual = await importOriginal<typeof import('@/core/config/supabase')>();
+  return {
+    ...actual,
+    get isSupabaseConfigured() {
+      return supabaseMockCtl.enabled ? true : actual.isSupabaseConfigured;
+    },
+    get supabase() {
+      return supabaseMockCtl.enabled
+        ? (supabaseMockCtl.client as unknown as typeof actual.supabase)
+        : actual.supabase;
+    },
+    ensureSupabaseClient: async () =>
+      supabaseMockCtl.enabled
+        ? (supabaseMockCtl.client as unknown as Awaited<ReturnType<typeof actual.ensureSupabaseClient>>)
+        : actual.ensureSupabaseClient(),
+  };
+});
+
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
 import { buildFingerprint } from '@/core/config/supabase';
 import { AuthProvider } from '@/core/context/AuthContext';
 import { useAuth } from '@/core/context/useAuth';
+import { sha256Hex } from '@/core/utils/sha256';
 import { sounds } from '@/core/utils/soundEffects';
 import type { Question } from '@/domain/entities/Question';
 import {
@@ -53,6 +80,8 @@ function gitCheckIgnore(candidateRelPath: string): number {
 }
 
 afterEach(() => {
+  supabaseMockCtl.enabled = false;
+  supabaseMockCtl.client = null;
   cleanup();
   vi.useRealTimers();
   vi.restoreAllMocks();
@@ -128,11 +157,66 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
       expect(bashMap['git branch --show-current*']).toBe('allow');
       expect(bashMap['git branch -[dDmM]*']).toBe('deny');
       expect(bashMap['npm test*']).toBe('allow');
+      expect(bashMap['deno test*']).toBe('ask');
+      expect(
+        bashMap[
+          'deno test --config supabase/functions/yolchi-tutor/deno.json --lock supabase/functions/yolchi-tutor/deno.lock --frozen --allow-env --allow-read supabase/functions/yolchi-tutor/'
+        ],
+      ).toBe('allow');
       expect(bashMap['deno test *-A*']).toBe('deny');
       expect(bashMap['deno test *--allow-all*']).toBe('deny');
       expect(bashMap['git push --force*']).toBe('deny');
       expect(bashMap['git reset --hard*']).toBe('deny');
       expect(bashMap['rm -rf *']).toBe('deny');
+
+      // Evaluate last-matching-rule-wins glob semantics against Deno 2 short permission bypasses
+      const globToRegExp = (pattern: string): RegExp => {
+        let out = '^';
+        for (let i = 0; i < pattern.length; i += 1) {
+          const ch = pattern[i];
+          if (ch === '*') out += '.*';
+          else if (ch === '?') out += '.';
+          else if (ch === '[') {
+            const close = pattern.indexOf(']', i + 1);
+            if (close > i) {
+              out += pattern.slice(i, close + 1);
+              i = close;
+            } else {
+              out += '\\[';
+            }
+          } else {
+            out += ch.replace(/[.+^${}()|\\]/g, '\\$&');
+          }
+        }
+        out += '$';
+        return new RegExp(out);
+      };
+      const evalBashPerm = (cmd: string): string => {
+        let action = 'ask';
+        for (const [pat, ruleAction] of Object.entries(bashMap)) {
+          if (globToRegExp(pat).test(cmd)) {
+            action = ruleAction;
+          }
+        }
+        return action;
+      };
+      expect(
+        evalBashPerm(
+          'deno test --config supabase/functions/yolchi-tutor/deno.json --lock supabase/functions/yolchi-tutor/deno.lock --frozen --allow-env --allow-read supabase/functions/yolchi-tutor/',
+        ),
+      ).toBe('allow');
+      for (const unsafeCmd of [
+        'deno test -A supabase/functions/yolchi-tutor/',
+        'deno test -W supabase/functions/yolchi-tutor/',
+        'deno test -N supabase/functions/yolchi-tutor/',
+        'deno test -R=.env supabase/functions/yolchi-tutor/',
+        'deno test -E supabase/functions/yolchi-tutor/',
+        'deno test -S supabase/functions/yolchi-tutor/',
+        'deno test --allow-ffi supabase/functions/yolchi-tutor/',
+        'deno test -RWN supabase/functions/yolchi-tutor/',
+      ]) {
+        expect(evalBashPerm(unsafeCmd), `${unsafeCmd} must never be auto-allowed`).not.toBe('allow');
+      }
     });
   });
 
@@ -314,6 +398,475 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
       expect(localStorage.getItem('bilimyol.theme')).toBe('dark');
       expect(localStorage.getItem('bilimyol.language')).toBe('ru');
     });
+
+    it('never persists raw JWTs, refresh tokens, PKCE codes, or OTP hashes in recovery/callback storage and purges all UUIDs & markers across signOut, listener/callback account switches, and signUp stale-session switches', async () => {
+      for (const sample of [
+        '',
+        'abc',
+        'a'.repeat(55),
+        'a'.repeat(56),
+        'a'.repeat(64),
+        'BilimYo‘l — Знание va Ta’lim 2026',
+        'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.' + 'x'.repeat(600),
+      ]) {
+        expect(sha256Hex(sample)).toBe(createHash('sha256').update(sample, 'utf8').digest('hex'));
+      }
+
+      const uidA = '11111111-2222-4333-8444-55555555a111';
+      const uidB = '22222222-3333-4444-8555-66666666b222';
+      const uidStale = '33333333-4444-4555-8666-77777777c333';
+      const uidFresh = '44444444-5555-4666-8777-88888888d444';
+
+      const makeFakeJwt = (sub: string, amr: Array<{ method: string; timestamp: number }>, iat: number) => {
+        const b64u = (obj: unknown) =>
+          Buffer.from(JSON.stringify(obj), 'utf8').toString('base64url');
+        return `${b64u({ alg: 'HS256', typ: 'JWT' })}.${b64u({ sub, amr, iat })}.sig_${sub.slice(0, 8)}`;
+      };
+
+      const jwtRecoveryA = makeFakeJwt(uidA, [{ method: 'recovery', timestamp: 1700000100 }], 1700000100);
+      const jwtRefreshedRecoveryA = makeFakeJwt(
+        uidA,
+        [{ method: 'recovery', timestamp: 1700000100 }],
+        1700000200,
+      );
+      const refreshSecretA = 'ref_secret_token_user_a_987654';
+      const jwtUserB = makeFakeJwt(uidB, [{ method: 'password', timestamp: 1700000300 }], 1700000300);
+      const refreshSecretB = 'ref_secret_token_user_b_654321';
+      const pkceCodeB = 'pkce_secret_code_user_b_777888';
+      const otpHashB = 'otp_secret_hash_user_b_554433';
+      const jwtStale = makeFakeJwt(uidStale, [{ method: 'password', timestamp: 1700000050 }], 1700000050);
+      const refreshSecretStale = 'ref_secret_token_stale_112233';
+
+      const uuidRe = /[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/i;
+      const secretSubstrings = [
+        jwtRecoveryA,
+        jwtRefreshedRecoveryA,
+        refreshSecretA,
+        jwtUserB,
+        refreshSecretB,
+        pkceCodeB,
+        otpHashB,
+        jwtStale,
+        refreshSecretStale,
+        'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9',
+      ];
+
+      const collectAllBrowserStorageEntries = (): Array<{ store: string; key: string; value: string }> => {
+        const entries: Array<{ store: string; key: string; value: string }> = [];
+        for (const [storeName, store] of [
+          ['localStorage', localStorage],
+          ['sessionStorage', sessionStorage],
+        ] as const) {
+          for (let i = 0; i < store.length; i += 1) {
+            const k = store.key(i);
+            if (k !== null) {
+              entries.push({ store: storeName, key: k, value: store.getItem(k) ?? '' });
+            }
+          }
+        }
+        return entries;
+      };
+
+      const assertNoSecretSubstringsInStorage = () => {
+        for (const entry of collectAllBrowserStorageEntries()) {
+          for (const secret of secretSubstrings) {
+            expect(
+              `${entry.key}=${entry.value}`.includes(secret),
+              `${entry.store}["${entry.key}"] leaked raw credential substring "${secret.slice(0, 24)}..."`,
+            ).toBe(false);
+          }
+        }
+      };
+
+      const assertZeroUuidsAndZeroSecretsInStorage = (forbiddenUuids?: string[]) => {
+        assertNoSecretSubstringsInStorage();
+        for (const entry of collectAllBrowserStorageEntries()) {
+          const combined = `${entry.key}=${entry.value}`;
+          if (forbiddenUuids) {
+            for (const uid of forbiddenUuids) {
+              expect(
+                combined.toLowerCase().includes(uid.toLowerCase()),
+                `${entry.store}["${entry.key}"] retained departing UUID ${uid}`,
+              ).toBe(false);
+            }
+          } else {
+            expect(
+              uuidRe.test(combined),
+              `${entry.store}["${entry.key}"]="${entry.value}" retained a UUID after shared-PC purge`,
+            ).toBe(false);
+          }
+        }
+      };
+
+      const seedUserScopedStorage = (uid: string) => {
+        localStorage.setItem(`bilimyol_srs:${uid}`, JSON.stringify({ course_eng_01: { fc_1: { box: 2 } } }));
+        localStorage.setItem(
+          `bilimyol_placement:${uid}`,
+          JSON.stringify({ placementCefrByCourse: { course_eng_01: 'A2' } }),
+        );
+        localStorage.setItem(
+          `bilimyol-media:${JSON.stringify([uid, 'lesson_eng_starter', '/lesson-media/english/a1.m4a'])}`,
+          '14.2',
+        );
+        localStorage.setItem(
+          `bilimyol-reading:${JSON.stringify([uid, 'course_eng_01', 'lesson_eng_starter'])}`,
+          '2',
+        );
+        localStorage.setItem(
+          `bilimyol-lesson-progress:${JSON.stringify([uid, 'course_eng_01', 'lesson_eng_starter'])}`,
+          JSON.stringify({ answeredQuestionIds: ['q_1'], updatedAt: 1 }),
+        );
+        getOrCreatePendingAttempt({
+          accountId: uid,
+          courseId: 'course_eng_01',
+          lessonId: 'lesson_eng_starter',
+          questionId: 'q_1',
+          payloadSignature: `sig-${uid.slice(0, 8)}`,
+          selectedText: `private-answer-${uid}`,
+        });
+      };
+
+      let currentSession: Record<string, unknown> | null = null;
+      const authListeners = new Set<(event: string, session: unknown) => void>();
+      const setSessionMock = vi.fn(async ({ access_token, refresh_token }: { access_token: string; refresh_token: string }) => {
+        currentSession = {
+          access_token,
+          refresh_token,
+          user: {
+            id: uidA,
+            email: 'user-a@bilimyol.uz',
+            user_metadata: { first_name: 'User', last_name: 'A' },
+          },
+        };
+        return { data: { session: currentSession, user: currentSession.user }, error: null };
+      });
+      const updateUserMock = vi.fn(async () => ({
+        data: {
+          user: {
+            id: uidA,
+            email: 'user-a@bilimyol.uz',
+            user_metadata: { first_name: 'User', last_name: 'A' },
+          },
+        },
+        error: null,
+      }));
+      const verifyOtpMock = vi.fn(async ({ token_hash, type }: { token_hash: string; type: string }) => {
+        expect(token_hash).toBe(otpHashB);
+        expect(type).toBe('signup');
+        currentSession = {
+          access_token: jwtUserB,
+          refresh_token: refreshSecretB,
+          user: {
+            id: uidB,
+            email: 'user-b@bilimyol.uz',
+            user_metadata: { first_name: 'User', last_name: 'B' },
+          },
+        };
+        return { data: { session: currentSession, user: currentSession.user }, error: null };
+      });
+      const exchangeCodeMock = vi.fn(async (code: string) => {
+        expect(code).toBe(pkceCodeB);
+        currentSession = {
+          access_token: jwtUserB,
+          refresh_token: refreshSecretB,
+          user: {
+            id: uidB,
+            email: 'user-b@bilimyol.uz',
+            user_metadata: { first_name: 'User', last_name: 'B' },
+          },
+        };
+        return { data: { session: currentSession, user: currentSession.user }, error: null };
+      });
+      const signOutMock = vi.fn(async () => {
+        currentSession = null;
+        return { error: null };
+      });
+      const signUpMock = vi.fn(async ({ email }: { email: string }) => ({
+        data: {
+          user: {
+            id: uidFresh,
+            email,
+            user_metadata: { first_name: 'Fresh', last_name: 'Student' },
+          },
+          session: null,
+        },
+        error: null,
+      }));
+
+      const makeProfilesBuilder = () => {
+        let eqId = '';
+        const builder: Record<string, unknown> = {
+          select: () => builder,
+          eq: (col: string, val: unknown) => {
+            if (col === 'id' && typeof val === 'string') eqId = val;
+            return builder;
+          },
+          maybeSingle: async () => ({
+            data: {
+              id: eqId,
+              first_name: eqId === uidB ? 'UserB' : 'UserA',
+              last_name: 'Test',
+              display_name: 'Test User',
+              email: eqId === uidB ? 'user-b@bilimyol.uz' : 'user-a@bilimyol.uz',
+              avatar_url: '',
+              role: 'student',
+            },
+            error: null,
+          }),
+          insert: async () => ({ error: null }),
+          update: () => ({ eq: async () => ({ error: null }) }),
+        };
+        return builder;
+      };
+
+      supabaseMockCtl.client = {
+        from: () => makeProfilesBuilder(),
+        rpc: async () => ({ data: null, error: null }),
+        auth: {
+          getSession: async () => ({ data: { session: currentSession }, error: null }),
+          getUser: async () => ({
+            data: { user: (currentSession as { user?: unknown } | null)?.user ?? null },
+            error: null,
+          }),
+          setSession: setSessionMock,
+          updateUser: updateUserMock,
+          verifyOtp: verifyOtpMock,
+          exchangeCodeForSession: exchangeCodeMock,
+          signOut: signOutMock,
+          signUp: signUpMock,
+          onAuthStateChange: (cb: (event: string, session: unknown) => void) => {
+            authListeners.add(cb);
+            return {
+              data: {
+                subscription: {
+                  unsubscribe: () => {
+                    authListeners.delete(cb);
+                  },
+                },
+              },
+            };
+          },
+        },
+      };
+      supabaseMockCtl.enabled = true;
+
+      localStorage.clear();
+      sessionStorage.clear();
+      localStorage.setItem('bilimyol.theme', 'dark');
+      localStorage.setItem('bilimyol.language', 'uz');
+
+      let latestAuth!: ReturnType<typeof useAuth>;
+      function LiveAuthHarness() {
+        latestAuth = useAuth();
+        return null;
+      }
+
+      const view = render(
+        <AuthProvider>
+          <LiveAuthHarness />
+        </AuthProvider>,
+      );
+      await waitFor(() => expect(latestAuth.isLoading).toBe(false));
+
+      // --- Flow 1: completeAuthCallback (#access_token=...&type=recovery) -> updatePassword -> signOut('local') ---
+      const recoveryCallbackLoc = {
+        pathname: '/callback',
+        search: '',
+        hash: `#access_token=${jwtRecoveryA}&refresh_token=${refreshSecretA}&type=recovery`,
+      };
+      let cbRes!: Awaited<ReturnType<typeof latestAuth.completeAuthCallback>>;
+      await act(async () => {
+        cbRes = await latestAuth.completeAuthCallback(recoveryCallbackLoc);
+      });
+      expect(cbRes).toMatchObject({ status: 'authenticated', isPasswordRecovery: true });
+      expect(latestAuth.isPasswordRecovery).toBe(true);
+      expect(setSessionMock).toHaveBeenCalledTimes(1);
+
+      // Callback marker in sessionStorage MUST be a non-reversible digest (zero raw JWT/refresh substrings)
+      const storedCallbackDone = sessionStorage.getItem('bilimyol_auth_callback_done');
+      expect(storedCallbackDone).toMatch(/^sha256:[0-9a-f]{64}$/);
+      assertNoSecretSubstringsInStorage();
+
+      // Duplicate replay detection still works during active session without re-calling setSession
+      let dupRes!: Awaited<ReturnType<typeof latestAuth.completeAuthCallback>>;
+      await act(async () => {
+        dupRes = await latestAuth.completeAuthCallback(recoveryCallbackLoc);
+      });
+      expect(dupRes).toMatchObject({ status: 'authenticated', duplicate: true });
+      expect(setSessionMock).toHaveBeenCalledTimes(1);
+
+      seedUserScopedStorage(uidA);
+      let pwRes!: Awaited<ReturnType<typeof latestAuth.updatePassword>>;
+      await act(async () => {
+        pwRes = await latestAuth.updatePassword('NewStrongPass123!');
+      });
+      expect(pwRes.error).toBeNull();
+      expect(latestAuth.isPasswordRecovery).toBe(false);
+
+      // Cleared recovery marker MUST contain 0 raw JWTs and 0 raw UUIDs while still suppressing historical recovery AMR
+      const rawClearedClaim = localStorage.getItem('bilimyol_recovery_cleared_claim');
+      expect(rawClearedClaim).toBeTruthy();
+      expect(rawClearedClaim!.toLowerCase()).not.toContain(uidA.toLowerCase());
+      expect(uuidRe.test(rawClearedClaim!)).toBe(false);
+      assertNoSecretSubstringsInStorage();
+
+      const refreshedSessionA = {
+        access_token: jwtRefreshedRecoveryA,
+        refresh_token: refreshSecretA,
+        user: {
+          id: uidA,
+          email: 'user-a@bilimyol.uz',
+          user_metadata: { first_name: 'User', last_name: 'A' },
+        },
+      };
+      currentSession = refreshedSessionA;
+      await act(async () => {
+        for (const cb of [...authListeners]) cb('TOKEN_REFRESHED', refreshedSessionA);
+      });
+      expect(latestAuth.isPasswordRecovery).toBe(false);
+
+      // Explicit signOut('local') leaves 0 UUIDs, 0 credentials, and removes recovery/callback markers
+      await act(async () => {
+        await latestAuth.signOut('local');
+      });
+      expect(localStorage.getItem('bilimyol_recovery_cleared_claim')).toBeNull();
+      expect(sessionStorage.getItem('bilimyol_auth_callback_done')).toBeNull();
+      expect(localStorage.getItem('bilimyol_auth_callback_done')).toBeNull();
+      assertZeroUuidsAndZeroSecretsInStorage();
+      expect(localStorage.getItem('bilimyol.theme')).toBe('dark');
+
+      // --- Flow 2A: User A (post-recovery) -> User B account switch via onAuthStateChange listener ---
+      setSessionMock.mockClear();
+      await act(async () => {
+        await latestAuth.completeAuthCallback(recoveryCallbackLoc);
+      });
+      // Since signOut cleared processedCallbacksRef + sessionStorage, re-opening callback invoked setSession cleanly
+      expect(setSessionMock).toHaveBeenCalledTimes(1);
+      seedUserScopedStorage(uidA);
+      await act(async () => {
+        await latestAuth.updatePassword('AnotherStrongPass123!');
+      });
+      expect(localStorage.getItem('bilimyol_recovery_cleared_claim')).toBeTruthy();
+
+      const sessionUserB = {
+        access_token: jwtUserB,
+        refresh_token: refreshSecretB,
+        user: {
+          id: uidB,
+          email: 'user-b@bilimyol.uz',
+          user_metadata: { first_name: 'User', last_name: 'B' },
+        },
+      };
+      currentSession = sessionUserB;
+      seedUserScopedStorage(uidB);
+      await act(async () => {
+        for (const cb of [...authListeners]) cb('SIGNED_IN', sessionUserB);
+      });
+      await waitFor(() => expect(latestAuth.profile?.id).toBe(uidB));
+      expect(localStorage.getItem('bilimyol_recovery_cleared_claim')).toBeNull();
+      expect(sessionStorage.getItem('bilimyol_auth_callback_done')).toBeNull();
+      assertZeroUuidsAndZeroSecretsInStorage([uidA]);
+      expect(localStorage.getItem(`bilimyol_srs:${uidB}`)).not.toBeNull();
+
+      await act(async () => {
+        await latestAuth.signOut('local');
+      });
+      assertZeroUuidsAndZeroSecretsInStorage();
+
+      // --- Flow 2B: User A (post-recovery) -> User B account switch via /callback (?token_hash=... & ?code=...) ---
+      await act(async () => {
+        await latestAuth.completeAuthCallback(recoveryCallbackLoc);
+      });
+      seedUserScopedStorage(uidA);
+      await act(async () => {
+        await latestAuth.updatePassword('ThirdStrongPass123!');
+      });
+
+      let cbUserBRes!: Awaited<ReturnType<typeof latestAuth.completeAuthCallback>>;
+      await act(async () => {
+        cbUserBRes = await latestAuth.completeAuthCallback({
+          pathname: '/callback',
+          search: `?token_hash=${otpHashB}&type=signup`,
+          hash: '',
+        });
+      });
+      expect(cbUserBRes).toMatchObject({ status: 'authenticated', isPasswordRecovery: false });
+      expect(latestAuth.profile?.id).toBe(uidB);
+      expect(localStorage.getItem('bilimyol_recovery_cleared_claim')).toBeNull();
+      expect(sessionStorage.getItem('bilimyol_auth_callback_done')).toMatch(/^sha256:[0-9a-f]{64}$/);
+      assertZeroUuidsAndZeroSecretsInStorage([uidA]);
+
+      await act(async () => {
+        await latestAuth.signOut('local');
+      });
+      assertZeroUuidsAndZeroSecretsInStorage();
+
+      // Verify PKCE ?code=... callback also stores only SHA-256 digest and purges cleanly on signOut
+      let pkceUserBRes!: Awaited<ReturnType<typeof latestAuth.completeAuthCallback>>;
+      await act(async () => {
+        pkceUserBRes = await latestAuth.completeAuthCallback({
+          pathname: '/callback',
+          search: `?code=${pkceCodeB}`,
+          hash: '',
+        });
+      });
+      expect(pkceUserBRes).toMatchObject({ status: 'authenticated', isPasswordRecovery: false });
+      expect(sessionStorage.getItem('bilimyol_auth_callback_done')).toMatch(/^sha256:[0-9a-f]{64}$/);
+      assertNoSecretSubstringsInStorage();
+
+      await act(async () => {
+        await latestAuth.signOut('local');
+      });
+      assertZeroUuidsAndZeroSecretsInStorage();
+
+      // --- Flow 3: signUp different-email stale-session switch (candidate.user.id purged before activeUserId zeroed) ---
+      view.unmount();
+      currentSession = {
+        access_token: jwtStale,
+        refresh_token: refreshSecretStale,
+        user: {
+          id: uidStale,
+          email: 'stale@bilimyol.uz',
+          user_metadata: { first_name: 'Stale', last_name: 'Candidate' },
+        },
+      };
+      seedUserScopedStorage(uidStale);
+      localStorage.setItem(
+        'bilimyol_recovery_cleared_claim',
+        JSON.stringify({ userId: uidStale, clearedAt: 1700000060 }),
+      );
+      sessionStorage.setItem('bilimyol_auth_callback_done', 'sha256:0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef');
+
+      // Simulate half-signed-up stale session where public.profiles row is missing (profileRef.current === null)
+      supabaseMockCtl.client = {
+        ...(supabaseMockCtl.client as Record<string, unknown>),
+        from: () => {
+          const emptyBuilder: Record<string, unknown> = {
+            select: () => emptyBuilder,
+            eq: () => emptyBuilder,
+            maybeSingle: async () => ({ data: null, error: null }),
+            insert: async () => ({ error: null }),
+          };
+          return emptyBuilder;
+        },
+      };
+
+      const staleView = render(
+        <AuthProvider>
+          <LiveAuthHarness />
+        </AuthProvider>,
+      );
+      await waitFor(() => expect(latestAuth.isLoading).toBe(false));
+      expect(latestAuth.profile).toBeNull();
+
+      let signUpRes!: Awaited<ReturnType<typeof latestAuth.signUp>>;
+      await act(async () => {
+        signUpRes = await latestAuth.signUp('fresh@bilimyol.uz', 'FreshPass123!', 'Fresh', 'Student');
+      });
+      expect(signUpRes).toEqual({ error: null, requiresEmailConfirmation: true });
+      assertZeroUuidsAndZeroSecretsInStorage();
+      staleView.unmount();
+    });
   });
 
   describe('FIX-P2-25 (SEC9-12): HSTS, Tightened CSP & /.well-known Headers, Project-Pinned Meta CSP & Locked JSR Edge Deps', () => {
@@ -378,6 +931,19 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
       expect(resolveVercelEffectiveHeaders('/dashboard')['Cache-Control']).toBe(
         'public, max-age=0, must-revalidate',
       );
+
+      // Verify index.html inline theme/lang bootstrap script SHA-256 matches vercel.json script-src hash 1:1
+      const indexHtml = readRepoFile('index.html');
+      const inlineScripts = [...indexHtml.matchAll(/<script(?![^>]*\bsrc=)[^>]*>([\s\S]*?)<\/script>/gi)];
+      expect(inlineScripts).toHaveLength(1);
+      const expectedScriptHash = `sha256-${createHash('sha256').update(inlineScripts[0][1], 'utf8').digest('base64')}`;
+      const scriptSrcDirective =
+        csp
+          .split(';')
+          .map((d) => d.trim())
+          .find((d) => d.startsWith('script-src ')) ?? '';
+      expect(scriptSrcDirective).toContain(`'${expectedScriptHash}'`);
+      expect(scriptSrcDirective).not.toContain("'unsafe-inline'");
     });
 
     it('narrows browser connect-src to the exact configured Supabase project origin via build-time CSP meta policy without breaking plain-HTTP preview', async () => {
@@ -388,8 +954,19 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
           enforceHttpsUpgrade?: boolean;
           inlineScriptSha256: string;
         }) => string;
+        resolveMetaCspSupabaseUrl?: (
+          procEnv: Record<string, string | undefined>,
+          fileEnv: Record<string, string | undefined>,
+        ) => string;
       };
       expect(viteMod.buildProjectPinnedMetaCsp).toBeTypeOf('function');
+      expect(viteMod.resolveMetaCspSupabaseUrl).toBeTypeOf('function');
+      expect(
+        viteMod.resolveMetaCspSupabaseUrl!(
+          { VITE_SUPABASE_URL: '   ' },
+          { VITE_SUPABASE_URL: '  https://abcdefghijkl.supabase.co  ' },
+        ),
+      ).toBe('https://abcdefghijkl.supabase.co');
 
       const pinnedProd = viteMod.buildProjectPinnedMetaCsp!({
         rawSupabaseUrl: 'https://abcdefghijkl.supabase.co',
@@ -504,28 +1081,84 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
         height: 180,
       });
 
-      // Verify apple-touch-icon.png is 100% opaque on all 4 corners (prevents iOS black corner artifacts)
+      // Unconditionally decode apple-touch-icon.png across all PNG filters 0..4 and assert 100% corner opacity (alpha = 255)
       const appleBuf = fs.readFileSync(appleTouchPath);
+      const appleWidth = appleBuf.readUInt32BE(16);
+      const appleHeight = appleBuf.readUInt32BE(20);
+      const bitDepth = appleBuf[24];
       const colorType = appleBuf[25];
+      const interlace = appleBuf[28];
+      expect(bitDepth).toBe(8);
+      expect(interlace).toBe(0);
       expect([2, 6]).toContain(colorType);
-      if (colorType === 6) {
-        const idatChunks: Buffer[] = [];
-        let offset = 8;
-        while (offset < appleBuf.length) {
-          const len = appleBuf.readUInt32BE(offset);
-          const type = appleBuf.subarray(offset + 4, offset + 8).toString('ascii');
-          if (type === 'IDAT') {
-            idatChunks.push(appleBuf.subarray(offset + 8, offset + 8 + len));
-          }
-          offset += 12 + len;
+
+      const idatChunks: Buffer[] = [];
+      let hasTrnsChunk = false;
+      let offset = 8;
+      while (offset < appleBuf.length) {
+        const len = appleBuf.readUInt32BE(offset);
+        const type = appleBuf.subarray(offset + 4, offset + 8).toString('ascii');
+        if (type === 'IDAT') {
+          idatChunks.push(appleBuf.subarray(offset + 8, offset + 8 + len));
+        } else if (type === 'tRNS') {
+          hasTrnsChunk = true;
         }
-        const raw = zlib.inflateSync(Buffer.concat(idatChunks));
-        // Row 0 filter must reconstruct opaque alpha (255) on top-left and top-right corners
-        const row0Filter = raw[0];
-        if (row0Filter === 0) {
-          expect(raw[4]).toBe(255);
-          expect(raw[1 + 179 * 4 + 3]).toBe(255);
+        offset += 12 + len;
+      }
+      if (colorType === 2) {
+        expect(hasTrnsChunk, '24-bit RGB apple-touch-icon.png must not embed a tRNS transparency key').toBe(false);
+      }
+
+      const bpp = colorType === 6 ? 4 : 3;
+      const stride = appleWidth * bpp;
+      const inflated = zlib.inflateSync(Buffer.concat(idatChunks));
+      expect(inflated.length).toBe(appleHeight * (1 + stride));
+
+      const paethPredictor = (a: number, b: number, c: number): number => {
+        const p = a + b - c;
+        const pa = Math.abs(p - a);
+        const pb = Math.abs(p - b);
+        const pc = Math.abs(p - c);
+        if (pa <= pb && pa <= pc) return a;
+        if (pb <= pc) return b;
+        return c;
+      };
+
+      const recon = Buffer.alloc(appleHeight * stride);
+      for (let y = 0; y < appleHeight; y += 1) {
+        const filterType = inflated[y * (1 + stride)];
+        expect([0, 1, 2, 3, 4]).toContain(filterType);
+        const srcRowStart = y * (1 + stride) + 1;
+        const dstRowStart = y * stride;
+        const prevRowStart = (y - 1) * stride;
+        for (let i = 0; i < stride; i += 1) {
+          const rawByte = inflated[srcRowStart + i];
+          const left = i >= bpp ? recon[dstRowStart + i - bpp] : 0;
+          const up = y > 0 ? recon[prevRowStart + i] : 0;
+          const upLeft = y > 0 && i >= bpp ? recon[prevRowStart + i - bpp] : 0;
+          const val =
+            filterType === 0
+              ? rawByte
+              : filterType === 1
+                ? (rawByte + left) & 0xff
+                : filterType === 2
+                  ? (rawByte + up) & 0xff
+                  : filterType === 3
+                    ? (rawByte + Math.floor((left + up) / 2)) & 0xff
+                    : (rawByte + paethPredictor(left, up, upLeft)) & 0xff;
+          recon[dstRowStart + i] = val;
         }
+      }
+
+      const pixelAlphaAt = (x: number, y: number): number =>
+        colorType === 2 ? 255 : recon[y * stride + x * 4 + 3];
+      for (const [cx, cy] of [
+        [0, 0],
+        [appleWidth - 1, 0],
+        [0, appleHeight - 1],
+        [appleWidth - 1, appleHeight - 1],
+      ] as const) {
+        expect(pixelAlphaAt(cx, cy), `corner (${cx}, ${cy}) must be 100% opaque`).toBe(255);
       }
       expect(readPngDimensions(path.join(repoRoot, 'public/icon-192.png'))).toEqual({
         width: 192,
@@ -650,6 +1283,63 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
       });
       expect(playUnlockSpy).toHaveBeenCalledTimes(1);
       secondMount.unmount();
+
+      // Case C: Unmounted WHILE completeReinforcement Promise is still in-flight -> post-await timer & sounds MUST NOT fire
+      playSuccessSpy.mockClear();
+      playUnlockSpy.mockClear();
+      let resolveInFlight!: (val: {
+        isCorrect: boolean;
+        oldScore: number;
+        newScore: number;
+        xpAwarded: number;
+      }) => void;
+      const inFlightPromise = new Promise<{
+        isCorrect: boolean;
+        oldScore: number;
+        newScore: number;
+        xpAwarded: number;
+      }>((res) => {
+        resolveInFlight = res;
+      });
+      const inFlightCompleteMock = vi.fn().mockReturnValue(inFlightPromise);
+      useRoadmapStore.setState({
+        completeReinforcement: inFlightCompleteMock,
+        isUpdating: false,
+        error: null,
+      });
+
+      const thirdMount = render(
+        <ReinforcementModal
+          isOpen={true}
+          question={sampleQuestion}
+          courseId="course_math_01"
+          skillId="skill_math_algebra"
+          reinforcementNodeId="reinf_node_math_alg"
+          onSuccess={() => {}}
+          onClose={() => {}}
+        />,
+      );
+      const optionBtn3 = Array.from(document.querySelectorAll('button')).find((b) =>
+        (b.textContent || '').includes('5'),
+      );
+      fireEvent.click(optionBtn3!);
+      const submitBtn3 = Array.from(document.querySelectorAll('button')).find((b) =>
+        /Tekshirish|Проверить/i.test(b.textContent || ''),
+      );
+      fireEvent.click(submitBtn3!);
+
+      // Unmount before completeReinforcement resolves
+      thirdMount.unmount();
+
+      await act(async () => {
+        resolveInFlight({ isCorrect: true, oldScore: 40, newScore: 70, xpAwarded: 15 });
+        await inFlightPromise;
+      });
+      act(() => {
+        vi.advanceTimersByTime(500);
+      });
+      expect(playSuccessSpy).toHaveBeenCalledTimes(0);
+      expect(playUnlockSpy).toHaveBeenCalledTimes(0);
     });
 
     it('suspends SoundEffects AudioContext when document becomes hidden or pagehide fires', async () => {
@@ -768,12 +1458,13 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
         ]),
       );
 
-      // 1. Normal healthy contract
+      // 1. Normal healthy contract (requires required_tables_present: true unconditionally)
       const healthy = contractMod!.evaluateSchemaContractStatus!({
         schema_version: '20261212000100',
         min_client_schema_version: '20261211000100',
         required_rpcs_present: true,
         required_views_present: true,
+        required_tables_present: true,
         missing_contracts: [],
       });
       expect(healthy).toEqual({
@@ -781,6 +1472,17 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
         schemaVersion: '20261212000100',
         reasons: [],
       });
+
+      // Missing required_tables_present MUST fail closed unconditionally
+      const omittedTablesFlag = contractMod!.evaluateSchemaContractStatus!({
+        schema_version: '20261212000100',
+        min_client_schema_version: '20261211000100',
+        required_rpcs_present: true,
+        required_views_present: true,
+        missing_contracts: [],
+      });
+      expect(omittedTablesFlag.ok).toBe(false);
+      expect(omittedTablesFlag.reasons.join(' ')).toContain('required_tables_present');
 
       // 2. Stale pre-Nov-2026 schema (AUDIT.md 20261018000001 drift!)
       const stale = contractMod!.evaluateSchemaContractStatus!({
@@ -817,22 +1519,45 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
       ).href;
       const verifierMod = (await import(/* @vite-ignore */ verifierHref)) as {
         computeActivePublicFunctionsFromSqlList: (sqlList: string[]) => Set<string>;
+        isPrivilegedSupabaseKey?: (rawKey: string) => boolean;
+        validateSingleTransactionMigration?: (rawSql: string, fileName: string) => void;
       };
       const activeSet = verifierMod.computeActivePublicFunctionsFromSqlList([
         `
         -- CREATE FUNCTION public.commented_out_ghost(p_x text) RETURNS void AS $$ BEGIN END; $$ LANGUAGE plpgsql;
         CREATE OR REPLACE FUNCTION public.sync_profile(p_name text) RETURNS void AS $$ BEGIN END; $$ LANGUAGE plpgsql;
         CREATE FUNCTION public.overloaded_fn(p_a int) RETURNS void AS $$ BEGIN END; $$ LANGUAGE plpgsql;
+        CREATE FUNCTION public.multiword_fn(p_ts timestamptz, p_val float8, p_label varchar(120)) RETURNS void AS $$ BEGIN END; $$ LANGUAGE plpgsql;
         `,
         `
         DROP FUNCTION IF EXISTS public.sync_profile(text);
         DROP FUNCTION public.overloaded_fn(integer);
+        DROP FUNCTION public.multiword_fn(timestamp with time zone, double precision, character varying);
         CREATE OR REPLACE FUNCTION public.overloaded_fn(p_a integer, p_b text) RETURNS void AS $$ BEGIN END; $$ LANGUAGE plpgsql;
         `,
       ]);
       expect(activeSet.has('commented_out_ghost')).toBe(false);
       expect(activeSet.has('sync_profile')).toBe(false);
+      expect(activeSet.has('multiword_fn')).toBe(false);
       expect(activeSet.has('overloaded_fn')).toBe(true);
+
+      expect(verifierMod.isPrivilegedSupabaseKey).toBeTypeOf('function');
+      expect(verifierMod.isPrivilegedSupabaseKey!('Bearer sb_secret_embedded_token')).toBe(true);
+      expect(verifierMod.isPrivilegedSupabaseKey!('sb_publishable_safe_anon_key')).toBe(false);
+
+      expect(verifierMod.validateSingleTransactionMigration).toBeTypeOf('function');
+      expect(() =>
+        verifierMod.validateSingleTransactionMigration!(
+          'BEGIN;\nCREATE TABLE public.t1(id int);\nCOMMIT;\nCREATE TABLE public.t2(id int);\nCOMMIT;',
+          '20261299000100_bad_mid_commit.sql',
+        ),
+      ).toThrow(/mid-file|single transaction|COMMIT|ROLLBACK/i);
+      expect(() =>
+        verifierMod.validateSingleTransactionMigration!(
+          'BEGIN;\nCREATE TABLE public.t1(id int);\nROLLBACK;\nCOMMIT;',
+          '20261299000200_bad_mid_rollback.sql',
+        ),
+      ).toThrow(/mid-file|single transaction|COMMIT|ROLLBACK/i);
 
       // Static mode must pass on the repo's migration chain + client RPC inventory
       const staticRun = spawnSync(process.execPath, ['scripts/verify-supabase-schema-contract.mjs'], {
@@ -841,7 +1566,7 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
       });
       expect(staticRun.status, staticRun.stderr || staticRun.stdout).toBe(0);
 
-      // Passing a service_role / sb_secret_ key to --live must fail closed immediately with 0 network calls
+      // Passing a service_role / Bearer sb_secret_ key to --live must fail closed immediately with 0 network calls
       const secretKeyRun = spawnSync(
         process.execPath,
         [
@@ -850,7 +1575,7 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
           '--url',
           'https://proj.supabase.co',
           '--anon-key',
-          'sb_secret_never_use_in_readonly_probe',
+          'Bearer sb_secret_never_use_in_readonly_probe',
         ],
         {
           cwd: repoRoot,
@@ -863,10 +1588,11 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
       const ci = readRepoFile('.github/workflows/ci.yml');
       expect(ci).toContain('verify:schema-contract');
       expect(ci).toContain('verify-ci-pg-dual-posture.sh');
+      expect(ci).toMatch(/shellcheck\b[\s\S]*scripts\/\*\.sh/);
     });
 
     it('verifies live PostgREST follow-privileges anon OpenAPI + get_schema_contract_status end-to-end against loopback server (healthy PASS vs drifted/leaked FAIL)', async () => {
-      let mode: 'healthy' | 'drifted_version' | 'leaked_admin' = 'healthy';
+      let mode: 'healthy' | 'drifted_version' | 'leaked_admin' | 'missing_tables_flag' = 'healthy';
       // Real PostgREST openapi-mode="follow-privileges" under anon only lists anon-executable RPCs
       // (authenticated-only RPCs/views are verified inside SECURITY DEFINER get_schema_contract_status).
       const anonOpenApiPaths = ['/rpc/get_app_client_config', '/rpc/get_schema_contract_status'];
@@ -891,6 +1617,7 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
               min_client_schema_version: '20261211000100',
               required_rpcs_present: mode !== 'drifted_version',
               required_views_present: true,
+              ...(mode === 'missing_tables_flag' ? {} : { required_tables_present: true }),
               missing_contracts: mode === 'drifted_version' ? ['rpc:public.get_math_progression()'] : [],
             }),
           );
@@ -940,6 +1667,11 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
         const leakedRun = await runLiveCli();
         expect(leakedRun.code).toBe(1);
         expect(leakedRun.output).toContain('anon privilege leak');
+
+        mode = 'missing_tables_flag';
+        const missingTablesRun = await runLiveCli();
+        expect(missingTablesRun.code).toBe(1);
+        expect(missingTablesRun.output).toContain('Remote schema contract unhealthy');
       } finally {
         await new Promise<void>((resolve) => server.close(() => resolve()));
       }

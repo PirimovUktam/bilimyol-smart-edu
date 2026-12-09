@@ -94,12 +94,13 @@ function walkSourceFiles(dir, extensions) {
   return out;
 }
 
-function isPrivilegedSupabaseKey(rawKey) {
+export function isPrivilegedSupabaseKey(rawKey) {
   const trimmed = String(rawKey ?? '').trim();
   if (!trimmed) return false;
-  if (/^sb_secret_/i.test(trimmed)) return true;
+  if (/\bsb_secret_/i.test(trimmed)) return true;
   if (/service_role/i.test(trimmed)) return true;
-  const parts = trimmed.split('.');
+  const tokenCandidate = trimmed.replace(/^Bearer\s+/i, '').trim();
+  const parts = tokenCandidate.split('.');
   if (parts.length !== 3) return false;
   try {
     const b64 = parts[1].replace(/-/g, '+').replace(/_/g, '/');
@@ -119,14 +120,149 @@ function stripSqlCommentsToText(sql) {
     .join('\n');
 }
 
-function stripSqlComments(sql) {
-  return stripSqlCommentsToText(sql)
-    .split(/\r?\n/)
-    .map((line) => line.trim())
-    .filter(Boolean);
+export function splitTopLevelSqlStatements(rawSql) {
+  const statements = [];
+  let current = '';
+  let i = 0;
+  const n = rawSql.length;
+
+  while (i < n) {
+    const ch = rawSql[i];
+
+    // Single-line comment: -- ... \n
+    if (ch === '-' && rawSql[i + 1] === '-') {
+      i += 2;
+      while (i < n && rawSql[i] !== '\n') i += 1;
+      current += '\n';
+      continue;
+    }
+
+    // Block comment: /* ... */ (PostgreSQL supports nested block comments)
+    if (ch === '/' && rawSql[i + 1] === '*') {
+      let depth = 1;
+      i += 2;
+      while (i < n && depth > 0) {
+        if (rawSql[i] === '/' && rawSql[i + 1] === '*') {
+          depth += 1;
+          i += 2;
+        } else if (rawSql[i] === '*' && rawSql[i + 1] === '/') {
+          depth -= 1;
+          i += 2;
+        } else {
+          i += 1;
+        }
+      }
+      current += ' ';
+      continue;
+    }
+
+    // Single-quoted string literal: '...'
+    if (ch === "'") {
+      current += ch;
+      i += 1;
+      while (i < n) {
+        const qch = rawSql[i];
+        current += qch;
+        i += 1;
+        if (qch === "'") {
+          if (rawSql[i] === "'") {
+            current += rawSql[i];
+            i += 1;
+          } else {
+            break;
+          }
+        }
+      }
+      continue;
+    }
+
+    // Double-quoted identifier: "..."
+    if (ch === '"') {
+      current += ch;
+      i += 1;
+      while (i < n) {
+        const dch = rawSql[i];
+        current += dch;
+        i += 1;
+        if (dch === '"') {
+          if (rawSql[i] === '"') {
+            current += rawSql[i];
+            i += 1;
+          } else {
+            break;
+          }
+        }
+      }
+      continue;
+    }
+
+    // Dollar-quoted body: $$...$$ or $tag$...$tag$
+    if (ch === '$') {
+      const tagMatch = /^\$(?:[a-zA-Z_][a-zA-Z0-9_]*)?\$/.exec(rawSql.slice(i));
+      if (tagMatch) {
+        const tag = tagMatch[0];
+        current += tag;
+        i += tag.length;
+        const closeIdx = rawSql.indexOf(tag, i);
+        if (closeIdx === -1) {
+          current += rawSql.slice(i);
+          i = n;
+        } else {
+          current += rawSql.slice(i, closeIdx + tag.length);
+          i = closeIdx + tag.length;
+        }
+        continue;
+      }
+    }
+
+    if (ch === ';') {
+      const trimmed = current.trim();
+      if (trimmed) statements.push(trimmed);
+      current = '';
+      i += 1;
+      continue;
+    }
+
+    current += ch;
+    i += 1;
+  }
+
+  const trailing = current.trim();
+  if (trailing) statements.push(trailing);
+  return statements;
 }
 
-function normalizeSqlArgTypes(rawArgs) {
+export function validateSingleTransactionMigration(rawSql, file) {
+  const statements = splitTopLevelSqlStatements(rawSql);
+  if (statements.length < 2) {
+    throw new Error(`Forward migration ${file} is empty.`);
+  }
+  const normalizeStmt = (s) => s.replace(/\s+/g, ' ').trim().toUpperCase();
+  const first = normalizeStmt(statements[0]);
+  const last = normalizeStmt(statements[statements.length - 1]);
+  if (!/^BEGIN(?:\s+(?:WORK|TRANSACTION))?$/.test(first) || !/^COMMIT(?:\s+(?:WORK|TRANSACTION))?$/.test(last)) {
+    throw new Error(
+      `Forward migration ${file} must be wrapped in explicit BEGIN; ... COMMIT; (got first="${statements[0]}", last="${statements[statements.length - 1]}").`,
+    );
+  }
+  for (let idx = 1; idx < statements.length - 1; idx += 1) {
+    const mid = normalizeStmt(statements[idx]);
+    if (
+      /^(?:BEGIN(?:\s+(?:WORK|TRANSACTION))?|COMMIT(?:\s+(?:WORK|TRANSACTION))?|END(?:\s+(?:WORK|TRANSACTION))?|ROLLBACK(?!\s+TO\b)(?:\s+(?:WORK|TRANSACTION))?|ABORT(?:\s+(?:WORK|TRANSACTION))?)$/.test(
+        mid,
+      )
+    ) {
+      throw new Error(
+        `Forward migration ${file} must execute in a single transaction without mid-file COMMIT/ROLLBACK/BEGIN (found "${statements[idx]}" at statement #${idx + 1}).`,
+      );
+    }
+  }
+}
+
+const UNNAMED_SQL_TYPE_RE =
+  /^(?:pg_catalog\.)?(?:timestamp\s+with(?:out)?\s+time\s+zone|time\s+with(?:out)?\s+time\s+zone|double\s+precision|character\s+varying|char\s+varying|bit\s+varying|national\s+character(?:\s+varying)?|national\s+char(?:\s+varying)?|integer|int|int2|int4|int8|bigint|smallint|serial|bigserial|numeric|decimal|real|float|float4|float8|boolean|bool|text|varchar|character|char|bpchar|uuid|json|jsonb|date|time|timetz|timestamp|timestamptz|interval|bytea|inet|cidr|macaddr|regclass|regprocedure|regtype|oid|bit|varbit|xml|tsvector|tsquery|void|record|trigger|anyelement|anyarray)(?:\[\])*$/i;
+
+export function normalizeSqlArgTypes(rawArgs) {
   const trimmed = String(rawArgs ?? '').trim();
   if (!trimmed) return '';
   const parts = [];
@@ -152,17 +288,35 @@ function normalizeSqlArgTypes(rawArgs) {
         .replace(/=\s*[^,]+$/i, '')
         .trim()
         .replace(/^(?:IN|OUT|INOUT|VARIADIC)\s+/i, '')
+        .replace(/\(\s*\d+(?:\s*,\s*\d+)?\s*\)/g, '')
+        .replace(/\[\s*\]/g, '[]')
+        .replace(/\s+/g, ' ')
         .trim();
-      const tokens = p.split(/\s+/).filter(Boolean);
-      const typeStr = (tokens.length >= 2 ? tokens.slice(1).join(' ') : tokens[0] || '')
+      if (!p) return '';
+
+      let rawType;
+      if (UNNAMED_SQL_TYPE_RE.test(p)) {
+        rawType = p;
+      } else {
+        const tokens = p.split(/\s+/).filter(Boolean);
+        rawType = tokens.length >= 2 ? tokens.slice(1).join(' ') : tokens[0] || '';
+      }
+
+      return rawType
         .toLowerCase()
         .replace(/^pg_catalog\./, '')
         .replace(/\bint4\b|\bint\b/g, 'integer')
+        .replace(/\bint8\b/g, 'bigint')
+        .replace(/\bint2\b/g, 'smallint')
+        .replace(/\bfloat8\b/g, 'double precision')
+        .replace(/\bfloat4\b/g, 'real')
         .replace(/\bbool\b/g, 'boolean')
+        .replace(/\bvarchar\b|\bchar\s+varying\b/g, 'character varying')
+        .replace(/\bvarbit\b/g, 'bit varying')
         .replace(/\btimestamptz\b/g, 'timestamp with time zone')
+        .replace(/\btimetz\b/g, 'time with time zone')
         .replace(/\s+/g, ' ')
         .trim();
-      return typeStr;
     })
     .filter(Boolean)
     .join(',');
@@ -170,19 +324,35 @@ function normalizeSqlArgTypes(rawArgs) {
 
 export function computeActivePublicFunctionsFromSqlList(sqlList) {
   const overloadsByFn = new Map();
-  const fnLifecycleRe =
-    /\b(CREATE\s+(?:OR\s+REPLACE\s+)?FUNCTION|DROP\s+FUNCTION(?:\s+IF\s+EXISTS)?)\s+([a-zA-Z0-9_]+\.)?([a-zA-Z0-9_]+)\s*(?:\(([\s\S]*?)\))?/gi;
+  const fnHeadRe =
+    /\b(CREATE\s+(?:OR\s+REPLACE\s+)?FUNCTION|DROP\s+FUNCTION(?:\s+IF\s+EXISTS)?)\s+([a-zA-Z0-9_]+\.)?([a-zA-Z0-9_]+)\s*/gi;
 
   for (const rawSql of sqlList) {
     const cleanSql = stripSqlCommentsToText(rawSql);
-    for (const m of cleanSql.matchAll(fnLifecycleRe)) {
+    for (const m of cleanSql.matchAll(fnHeadRe)) {
       const verb = m[1].toUpperCase();
       const schemaPrefix = (m[2] || 'public.').replace(/\.$/, '').toLowerCase();
       if (schemaPrefix !== 'public') continue;
 
       const fnName = m[3].toLowerCase();
-      const hasParenArgs = m[4] !== undefined;
-      const sigKey = hasParenArgs ? normalizeSqlArgTypes(m[4]) : '*';
+      const afterNameIdx = (m.index ?? 0) + m[0].length;
+      let hasParenArgs = false;
+      let rawArgContent = '';
+
+      if (cleanSql[afterNameIdx] === '(') {
+        hasParenArgs = true;
+        let depth = 1;
+        let cursor = afterNameIdx + 1;
+        while (cursor < cleanSql.length && depth > 0) {
+          const ch = cleanSql[cursor];
+          if (ch === '(') depth += 1;
+          else if (ch === ')') depth -= 1;
+          if (depth > 0) rawArgContent += ch;
+          cursor += 1;
+        }
+      }
+
+      const sigKey = hasParenArgs ? normalizeSqlArgTypes(rawArgContent) : '*';
 
       if (verb.startsWith('CREATE')) {
         if (!overloadsByFn.has(fnName)) overloadsByFn.set(fnName, new Set());
@@ -233,17 +403,7 @@ export function runStaticVerification() {
     migrationSqlList.push(rawSql);
 
     if (ts >= FORWARD_BASELINE_PREFIX) {
-      const statements = stripSqlComments(rawSql);
-      if (statements.length < 2) {
-        throw new Error(`Forward migration ${file} is empty.`);
-      }
-      const first = statements[0].toUpperCase();
-      const last = statements[statements.length - 1].toUpperCase();
-      if (!/^BEGIN\s*;?$/.test(first) || !/^COMMIT\s*;?$/.test(last)) {
-        throw new Error(
-          `Forward migration ${file} must be wrapped in explicit BEGIN; ... COMMIT; (got first="${statements[0]}", last="${statements[statements.length - 1]}").`,
-        );
-      }
+      validateSingleTransactionMigration(rawSql, file);
     }
   }
 
@@ -262,20 +422,77 @@ export function runStaticVerification() {
     );
   }
 
-  for (const reqRpc of REQUIRED_PUBLIC_RPCS) {
-    if (!definedPublicFunctions.has(reqRpc.toLowerCase())) {
-      throw new Error(`Required RPC "${reqRpc}" is never defined across supabase/migrations/*.sql.`);
+  const requiredRpcSet = new Set(REQUIRED_PUBLIC_RPCS.map((r) => r.toLowerCase()));
+  if (requiredRpcSet.size !== REQUIRED_PUBLIC_RPCS.length) {
+    throw new Error('REQUIRED_PUBLIC_RPCS in verify-supabase-schema-contract.mjs contains duplicate entries.');
+  }
+
+  // Enforce exact REQUIRED_PUBLIC_RPCS set parity with src/core/config/schemaContract.ts
+  const tsRequiredArrayMatch = /REQUIRED_PUBLIC_RPCS\s*=\s*\[([\s\S]*?)\]\s*as\s*const/.exec(schemaContractSrc);
+  if (!tsRequiredArrayMatch) {
+    throw new Error('Could not parse REQUIRED_PUBLIC_RPCS in src/core/config/schemaContract.ts.');
+  }
+  const tsRpcSet = new Set(
+    [...tsRequiredArrayMatch[1].matchAll(/['"]([a-zA-Z0-9_]+)['"]/g)].map((m) => m[1].toLowerCase()),
+  );
+  for (const rpc of requiredRpcSet) {
+    if (!tsRpcSet.has(rpc)) {
+      throw new Error(`RPC "${rpc}" is in verify-supabase-schema-contract.mjs but missing from schemaContract.ts.`);
+    }
+  }
+  for (const rpc of tsRpcSet) {
+    if (!requiredRpcSet.has(rpc)) {
+      throw new Error(`RPC "${rpc}" is in schemaContract.ts but missing from verify-supabase-schema-contract.mjs.`);
     }
   }
 
-  // Scan Web, Flutter, and Edge Function production source for `.rpc('name')` calls
+  // Enforce exact set parity with v_required_rpcs inside the latest SQL get_schema_contract_status() definition
+  let latestContractStatusSql = '';
+  for (const rawSql of migrationSqlList) {
+    if (/FUNCTION\s+public\.get_schema_contract_status\s*\(/i.test(rawSql)) {
+      latestContractStatusSql = rawSql;
+    }
+  }
+  const sqlRpcsBlockMatch = /v_required_rpcs\s+CONSTANT\s+TEXT\[\]\s*:=\s*ARRAY\[([\s\S]*?)\]\s*;/i.exec(
+    latestContractStatusSql,
+  );
+  if (!sqlRpcsBlockMatch) {
+    throw new Error('Could not parse v_required_rpcs array in public.get_schema_contract_status() migration.');
+  }
+  const sqlRpcSet = new Set(['get_schema_contract_status']);
+  for (const m of sqlRpcsBlockMatch[1].matchAll(/['"]public\.([a-zA-Z0-9_]+)\s*\(/g)) {
+    sqlRpcSet.add(m[1].toLowerCase());
+  }
+  for (const rpc of requiredRpcSet) {
+    if (!sqlRpcSet.has(rpc)) {
+      throw new Error(`RPC "${rpc}" is in REQUIRED_PUBLIC_RPCS but omitted from SQL get_schema_contract_status().`);
+    }
+  }
+  for (const rpc of sqlRpcSet) {
+    if (!requiredRpcSet.has(rpc)) {
+      throw new Error(`RPC "${rpc}" is in SQL get_schema_contract_status() but omitted from REQUIRED_PUBLIC_RPCS.`);
+    }
+  }
+
+  for (const reqRpc of requiredRpcSet) {
+    if (!definedPublicFunctions.has(reqRpc)) {
+      throw new Error(`Required RPC "${reqRpc}" is not an active public function across supabase/migrations/*.sql.`);
+    }
+  }
+
+  // Scan Web, Flutter, and Edge Function production source for `.rpc('name')` calls (including nested generics)
   const clientFiles = [
     ...walkSourceFiles(path.join(ROOT_DIR, 'src'), ['.ts', '.tsx']),
     ...walkSourceFiles(path.join(ROOT_DIR, 'mobile', 'lib'), ['.dart']),
     ...walkSourceFiles(path.join(ROOT_DIR, 'supabase', 'functions'), ['.ts']),
   ];
-  const rpcCallRe = /\.rpc(?:<[^>]*>)?\(\s*['"]([a-zA-Z0-9_]+)['"]/g;
-  const retiredIntentionalGuards = new Set(['save_placement_attempt', 'evaluate_placement_answer']);
+  const rpcCallRe =
+    /\.rpc\s*(?:<(?:[^<>]|<(?:[^<>]|<(?:[^<>]|<[^<>]*>)*>)*>)*>)?\s*\(\s*['"]([a-zA-Z0-9_]+)['"]/g;
+  const retiredIntentionalGuards = new Set([
+    'award_xp',
+    'save_placement_attempt',
+    'evaluate_placement_answer',
+  ]);
 
   const clientRpcs = new Set();
   for (const file of clientFiles) {
@@ -287,6 +504,11 @@ export function runStaticVerification() {
       if (!definedPublicFunctions.has(rpcName)) {
         throw new Error(
           `Client RPC "${rpcName}" referenced in ${path.relative(ROOT_DIR, file)} is absent from supabase/migrations/*.sql.`,
+        );
+      }
+      if (!requiredRpcSet.has(rpcName)) {
+        throw new Error(
+          `Client RPC "${rpcName}" referenced in ${path.relative(ROOT_DIR, file)} is missing from REQUIRED_PUBLIC_RPCS schema contract.`,
         );
       }
     }
@@ -400,9 +622,9 @@ async function runLiveVerification(rawUrl, rawAnonKey, expectedVersion) {
     );
   }
   if (
-    statusPayload.required_rpcs_present !== true ||
-    statusPayload.required_views_present !== true ||
-    ('required_tables_present' in statusPayload && statusPayload.required_tables_present !== true)
+    statusPayload?.required_rpcs_present !== true ||
+    statusPayload?.required_views_present !== true ||
+    statusPayload?.required_tables_present !== true
   ) {
     throw new Error(
       `Remote schema contract unhealthy: ${JSON.stringify(statusPayload)}`,

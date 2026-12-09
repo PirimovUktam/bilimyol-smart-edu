@@ -68,6 +68,10 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
   const [scoreTransition, setScoreTransition] = useState<{ oldScore: number; newScore: number; xpAwarded?: number } | null>(null);
   const [failureFeedback, setFailureFeedback] = useState<{ correctOption?: string; explanation?: string } | null>(null);
   const unlockTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const isMountedRef = useRef(false);
+  const isOpenRef = useRef(isOpen);
+  isOpenRef.current = isOpen;
+  const activeModalCycleRef = useRef(0);
 
   const clearUnlockTimer = React.useCallback(() => {
     if (unlockTimerRef.current !== null) {
@@ -75,6 +79,14 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
       unlockTimerRef.current = null;
     }
   }, []);
+
+  useEffect(() => {
+    isMountedRef.current = true;
+    return () => {
+      isMountedRef.current = false;
+      clearUnlockTimer();
+    };
+  }, [clearUnlockTimer]);
 
   const qType = question.questionType ?? 'multiple_choice';
   const isTextMode = qType === 'text_input' || qType === 'fill_blank';
@@ -103,6 +115,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
   }, [question.id, question.orderedTokens, isServerSanitized]);
 
   useEffect(() => {
+    activeModalCycleRef.current += 1;
     clearUnlockTimer();
     if (isOpen) {
       setSelectedIdx(null);
@@ -185,6 +198,10 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
       ? JSON.stringify({ response: textInput.trim(), criteria: [...checkedRubricIds].sort() })
       : undefined;
 
+    const submitCycle = activeModalCycleRef.current;
+    const isStillActive = () =>
+      isMountedRef.current && isOpenRef.current && activeModalCycleRef.current === submitCycle;
+
     let result: Awaited<ReturnType<typeof completeReinforcement>>;
     try {
       result = await completeReinforcement(
@@ -197,15 +214,20 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
         language,
       );
     } catch {
-      setFeedbackState('answering');
+      if (isStillActive()) {
+        setFeedbackState('answering');
+      }
       return;
     }
+
+    if (!isStillActive()) return;
 
     if (result.isCorrect) {
       sounds.playSuccess();
       clearUnlockTimer();
       unlockTimerRef.current = setTimeout(() => {
         unlockTimerRef.current = null;
+        if (!isStillActive()) return;
         sounds.playUnlock();
       }, 300);
 
@@ -223,14 +245,15 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
       })();
       if (canRender2dCanvas) {
         void import('canvas-confetti')
-          .then((mod) =>
-            mod.default({
+          .then((mod) => {
+            if (!isStillActive()) return undefined;
+            return mod.default({
               particleCount: 80,
               spread: 70,
               origin: { y: 0.6 },
               disableForReducedMotion: true,
-            }),
-          )
+            });
+          })
           .catch(() => {});
       }
 

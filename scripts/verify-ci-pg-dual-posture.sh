@@ -86,7 +86,7 @@ for posture in cloud_default legacy_grants; do
     psql "$target_url" -v ON_ERROR_STOP=1 -X -q -f "$mig"
     base_name="$(basename "$mig")"
     ts_prefix="${base_name:0:14}"
-    if [[ "$ts_prefix" > "20261124000099" ]]; then
+    if [[ "$ts_prefix" =~ ^[0-9]{14}$ ]] && (( 10#$ts_prefix >= 20261124000100 )); then
       if [ "$base_name" = "20261211000100_w6_b2_app_min_supported_build.sql" ]; then
         psql "$target_url" -v ON_ERROR_STOP=1 -X -q \
           -c "UPDATE public.app_client_config SET min_supported_build = 7, recommended_build = 9 WHERE platform = 'android';"

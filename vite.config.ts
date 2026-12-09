@@ -245,6 +245,13 @@ export function buildProjectPinnedMetaCsp(options: {
   return directives.join('; ');
 }
 
+export function resolveMetaCspSupabaseUrl(
+  procEnv: Record<string, string | undefined>,
+  fileEnv: Record<string, string | undefined>,
+): string {
+  return procEnv.VITE_SUPABASE_URL?.trim() || fileEnv.VITE_SUPABASE_URL?.trim() || '';
+}
+
 function bilimyolProjectPinnedCspPlugin(mode: string, rootDir = ROOT_DIR): Plugin {
   return {
     name: 'bilimyol-project-pinned-csp',
@@ -260,7 +267,7 @@ function bilimyolProjectPinnedCspPlugin(mode: string, rootDir = ROOT_DIR): Plugi
         hasExplicitProductionEnvToken(fileEnv) ||
         hasExplicitProductionEnvToken(process.env);
       const allowLoopback = !explicitProdEnv && (mode === 'development' || mode === 'e2e-supabase');
-      const rawSupabaseUrl = (process.env.VITE_SUPABASE_URL || fileEnv.VITE_SUPABASE_URL || '').trim();
+      const rawSupabaseUrl = resolveMetaCspSupabaseUrl(process.env, fileEnv);
       const cspContent = buildProjectPinnedMetaCsp({
         rawSupabaseUrl,
         allowLoopback,

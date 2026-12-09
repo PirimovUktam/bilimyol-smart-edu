@@ -86,7 +86,7 @@ export function evaluateSchemaContractStatus(
     reasons.push('Remote database reported required_views_present !== true.');
   }
 
-  if ('required_tables_present' in payload && payload.required_tables_present !== true) {
+  if (payload.required_tables_present !== true) {
     reasons.push('Remote database reported required_tables_present !== true.');
   }
 

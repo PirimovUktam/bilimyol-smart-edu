@@ -761,6 +761,19 @@ export async function handleTutorRequestWithOptions(
   if (rawOrigin !== null) {
     const normalizedOrigin = rawOrigin.trim().replace(/\/+$/, "");
     if (!normalizedOrigin || !getAllowedOrigins().has(normalizedOrigin)) {
+      if (req.method !== "OPTIONS") {
+        logAudit({
+          requestId: crypto.randomUUID(),
+          userId: null,
+          action: "origin_guard",
+          provider: "none",
+          model: "none",
+          isFallback: false,
+          latencyMs: 0,
+          statusCode: 403,
+          errorCategory: "forbidden",
+        });
+      }
       return new Response(
         JSON.stringify({
           error: tutorMessage(headerLang, "origin_forbidden"),

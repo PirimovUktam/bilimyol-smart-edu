@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   workflow-lint:
-    name: CI — actionlint workflow validation
+    name: CI — actionlint & shellcheck workflow validation
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -37,6 +37,22 @@ jobs:
           cp "${RUNNER_TEMP}/actionlint" ./actionlint
           trap 'rm -f ./actionlint "${RUNNER_TEMP}/${archive}" "${RUNNER_TEMP}/actionlint"' EXIT
           ./actionlint .github/workflows/ci.yml
+      - name: Run standalone ShellCheck on repository shell scripts
+        shell: bash
+        run: |
+          set -euo pipefail
+          if ! command -v shellcheck >/dev/null 2>&1; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq --no-install-recommends shellcheck
+          fi
+          shopt -s nullglob
+          shell_scripts=(scripts/*.sh)
+          if [ "${#shell_scripts[@]}" -eq 0 ]; then
+            echo "::error::No shell scripts matched scripts/*.sh for ShellCheck verification."
+            exit 1
+          fi
+          shellcheck --version
+          shellcheck "${shell_scripts[@]}"
 
   web:
     name: Web — typecheck, lint, validators, coverage, build, e2e

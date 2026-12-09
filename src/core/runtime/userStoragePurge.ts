@@ -1,11 +1,33 @@
+import { sha256Hex } from '@/core/utils/sha256';
+import { isPlainRecord } from '@/core/utils/typeGuards';
+
 const LOCAL_SRS_PREFIX = 'bilimyol_srs:';
 const LOCAL_PLACEMENT_PREFIX = 'bilimyol_placement:';
+const RECOVERY_USER_STORAGE_KEY = 'bilimyol_recovery_user_id';
+const CLEARED_RECOVERY_STORAGE_KEY = 'bilimyol_recovery_cleared_claim';
+const CALLBACK_DONE_STORAGE_KEY = 'bilimyol_auth_callback_done';
 const TUPLE_USER_STORAGE_PREFIXES = [
   'bilimyol-media:',
   'bilimyol-reading:',
   'bilimyol-lesson-progress:',
   'bilimyol-pending-attempt:',
 ] as const;
+
+function matchesClearedRecoveryClaimForUser(rawValue: string, targetUserId: string): boolean {
+  const trimmed = rawValue.trim();
+  if (!trimmed) return false;
+  try {
+    const parsed: unknown = JSON.parse(trimmed);
+    if (!isPlainRecord(parsed)) return false;
+    if (typeof parsed.userId === 'string' && parsed.userId.trim() === targetUserId) {
+      return true;
+    }
+    const expectedDigest = `sha256:${sha256Hex(`bilimyol-recovery-user-id:${targetUserId}`)}`;
+    return typeof parsed.userIdDigest === 'string' && parsed.userIdDigest.trim() === expectedDigest;
+  } catch {
+    return false;
+  }
+}
 
 type UserStoragePurgeListener = (targetUserId: string | null, purgeAll: boolean) => void;
 const userStoragePurgeListeners = new Set<UserStoragePurgeListener>();
@@ -57,9 +79,23 @@ function purgeSingleStorage(
   const keysToRemove: string[] = [];
 
   try {
-    if (!purgeAll && trimmedUserId) {
+    if (purgeAll) {
+      keysToRemove.push(
+        RECOVERY_USER_STORAGE_KEY,
+        CLEARED_RECOVERY_STORAGE_KEY,
+        CALLBACK_DONE_STORAGE_KEY,
+      );
+    } else if (trimmedUserId) {
       keysToRemove.push(`${LOCAL_SRS_PREFIX}${trimmedUserId}`);
       keysToRemove.push(`${LOCAL_PLACEMENT_PREFIX}${trimmedUserId}`);
+      const storedRecoveryUser = storage.getItem(RECOVERY_USER_STORAGE_KEY);
+      if (storedRecoveryUser && storedRecoveryUser.trim() === trimmedUserId) {
+        keysToRemove.push(RECOVERY_USER_STORAGE_KEY);
+      }
+      const storedClearedClaim = storage.getItem(CLEARED_RECOVERY_STORAGE_KEY);
+      if (storedClearedClaim && matchesClearedRecoveryClaimForUser(storedClearedClaim, trimmedUserId)) {
+        keysToRemove.push(CLEARED_RECOVERY_STORAGE_KEY);
+      }
     }
 
     const total = storage.length;

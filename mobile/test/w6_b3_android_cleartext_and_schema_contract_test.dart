@@ -95,7 +95,9 @@ void main() {
         'evaluate_placement_answer',
         'save_placement_attempt',
       };
-      final rpcCallPattern = RegExp(r'''\.rpc(?:<[^>]*>)?\(\s*['"]([a-zA-Z0-9_]+)['"]''');
+      final rpcCallPattern = RegExp(
+        r'''\.rpc\s*(?:<(?:[^<>]|<(?:[^<>]|<(?:[^<>]|<[^<>]*>)*>)*>)*>)?\s*\(\s*['"]([a-zA-Z0-9_]+)['"]''',
+      );
       final activeMobileRpcs = <String>{};
 
       for (final entity in libDir.listSync(recursive: true)) {

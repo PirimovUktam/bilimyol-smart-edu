@@ -1,11 +1,34 @@
 import type { Session } from '@supabase/supabase-js';
+import { sha256Hex } from '@/core/utils/sha256';
 import { isPlainRecord } from '@/core/utils/typeGuards';
 
 export interface ClearedRecoveryClaim {
   userId?: string;
-  accessToken?: string;
+  userIdDigest?: string;
+  accessTokenDigest?: string;
   recoveryTimestamp?: number;
   clearedAt?: number;
+}
+
+export function fingerprintRecoveryToken(accessToken: string): string {
+  return `sha256:${sha256Hex(`bilimyol-recovery-access-token:${accessToken}`)}`;
+}
+
+export function fingerprintRecoveryUser(userId: string): string {
+  return `sha256:${sha256Hex(`bilimyol-recovery-user-id:${userId}`)}`;
+}
+
+export function doesClearedRecoveryClaimMatchUser(
+  cleared: ClearedRecoveryClaim,
+  userId: string,
+): boolean {
+  if (typeof cleared.userIdDigest === 'string' && cleared.userIdDigest.length > 0) {
+    return cleared.userIdDigest === fingerprintRecoveryUser(userId);
+  }
+  if (typeof cleared.userId === 'string' && cleared.userId.length > 0) {
+    return cleared.userId === userId;
+  }
+  return true;
 }
 
 export type ClearedRecoveryToken = string | number | ClearedRecoveryClaim | null;
@@ -68,18 +91,46 @@ export function parseClearedToken(clearedToken?: ClearedRecoveryToken): ClearedR
   if (typeof clearedToken === 'number' && Number.isFinite(clearedToken)) {
     return { clearedAt: clearedToken };
   }
+  const normalizeParsedRecord = (rec: Record<string, unknown>): ClearedRecoveryClaim => {
+    const legacyRawToken = typeof rec.accessToken === 'string' ? rec.accessToken.trim() : '';
+    const explicitDigest =
+      typeof rec.accessTokenDigest === 'string' && rec.accessTokenDigest.trim().length > 0
+        ? rec.accessTokenDigest.trim()
+        : legacyRawToken
+          ? legacyRawToken.startsWith('sha256:')
+            ? legacyRawToken
+            : fingerprintRecoveryToken(legacyRawToken)
+          : undefined;
+    return {
+      ...(typeof rec.userId === 'string' && rec.userId.trim() ? { userId: rec.userId.trim() } : {}),
+      ...(typeof rec.userIdDigest === 'string' && rec.userIdDigest.trim()
+        ? { userIdDigest: rec.userIdDigest.trim() }
+        : {}),
+      ...(explicitDigest ? { accessTokenDigest: explicitDigest } : {}),
+      ...(typeof rec.recoveryTimestamp === 'number' && Number.isFinite(rec.recoveryTimestamp)
+        ? { recoveryTimestamp: rec.recoveryTimestamp }
+        : {}),
+      ...(typeof rec.clearedAt === 'number' && Number.isFinite(rec.clearedAt)
+        ? { clearedAt: rec.clearedAt }
+        : {}),
+    };
+  };
   if (typeof clearedToken === 'string') {
     const trimmed = clearedToken.trim();
     if (!trimmed) return null;
     if (trimmed.startsWith('{')) {
       try {
         const parsed = JSON.parse(trimmed) as unknown;
-        if (isPlainRecord(parsed)) return parsed as ClearedRecoveryClaim;
-      } catch { /* Treat as raw access token when not JSON. */ }
+        if (isPlainRecord(parsed)) return normalizeParsedRecord(parsed);
+      } catch { /* Treat as raw token/digest when not JSON. */ }
     }
-    return { accessToken: trimmed };
+    return {
+      accessTokenDigest: trimmed.startsWith('sha256:') ? trimmed : fingerprintRecoveryToken(trimmed),
+    };
   }
-  if (typeof clearedToken === 'object') return clearedToken;
+  if (typeof clearedToken === 'object') {
+    return normalizeParsedRecord(clearedToken as Record<string, unknown>);
+  }
   return null;
 }
 
@@ -100,8 +151,12 @@ export function hasUnresolvedRecoveryAmrClaim(
   if (hasNewerPasswordAuth) return false;
 
   const cleared = parseClearedToken(clearedToken);
-  if (cleared && (!cleared.userId || cleared.userId === session.user.id)) {
-    if (cleared.accessToken && session.access_token === cleared.accessToken) {
+  if (cleared && doesClearedRecoveryClaimMatchUser(cleared, session.user.id)) {
+    if (
+      cleared.accessTokenDigest &&
+      session.access_token &&
+      fingerprintRecoveryToken(session.access_token) === cleared.accessTokenDigest
+    ) {
       return false;
     }
     if (
@@ -139,8 +194,22 @@ export function resolveInitialOrEventRecoveryState({
   if (event === 'PASSWORD_RECOVERY') {
     return { isPasswordRecovery: true, recoveryUserId: userId, clearClearedMarker: true };
   }
+  const parsedCleared = parseClearedToken(clearedToken);
+  const hasForeignClearedMarker = Boolean(
+    parsedCleared &&
+      (parsedCleared.userId || parsedCleared.userIdDigest) &&
+      !doesClearedRecoveryClaimMatchUser(parsedCleared, userId),
+  );
   if (storedRecoveryUserId === userId || hasUnresolvedRecoveryAmrClaim(session, clearedToken)) {
-    return { isPasswordRecovery: true, recoveryUserId: userId, clearClearedMarker: false };
+    return {
+      isPasswordRecovery: true,
+      recoveryUserId: userId,
+      clearClearedMarker: hasForeignClearedMarker,
+    };
   }
-  return { isPasswordRecovery: false, recoveryUserId: null, clearClearedMarker: false };
+  return {
+    isPasswordRecovery: false,
+    recoveryUserId: null,
+    clearClearedMarker: hasForeignClearedMarker,
+  };
 }
