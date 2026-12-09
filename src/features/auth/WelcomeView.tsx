@@ -38,7 +38,8 @@ export function WelcomeView({ onRegister, onLogin }: { onRegister: () => void; o
             {t('auth.alwaysTutor')}
           </span>
           <span className="inline-flex items-center gap-1.5 rounded-full border border-cyan-400/35 bg-[#171C4B]/90 px-3.5 py-1.5 text-xs font-bold text-cyan-200 shadow-2xs">
-            6 870 545 · +9,3%
+            <BookOpen aria-hidden="true" className="size-3.5 text-cyan-200" />
+            {t('auth.fourSubjectsScope')}
           </span>
         </div>
 

@@ -1,8 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
+import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../../app/providers.dart';
+import '../../core/auth/auth_error_message.dart';
+import '../../core/errors/app_logger.dart';
 import '../../core/l10n/app_strings.dart';
 import '../../core/theme/app_semantic_colors.dart';
 import '../../core/theme/app_typography.dart';
@@ -67,10 +70,6 @@ class _ResetPasswordScreenState extends State<ResetPasswordScreen> {
       _error = null;
     });
     final authRepo = resolveAuthRepository(context);
-    setState(() {
-      _busy = true;
-      _error = null;
-    });
     try {
       if (!authRepo.isClientAvailable) {
         final ready = await authRepo.ensureReady();
@@ -95,7 +94,33 @@ class _ResetPasswordScreenState extends State<ResetPasswordScreen> {
       } else if (mounted) {
         setState(() => _saved = true);
       }
-    } catch (_) {
+    } on AuthException catch (error, stackTrace) {
+      AppLogger.warn(
+        'ResetPasswordScreen',
+        'Password recovery update rejected',
+        error,
+        stackTrace,
+      );
+      if (mounted) {
+        setState(() => _error = authErrorMessage(error, strings: s));
+      }
+    } on StateError catch (error, stackTrace) {
+      AppLogger.warn(
+        'ResetPasswordScreen',
+        'Auth client unavailable during password reset',
+        error,
+        stackTrace,
+      );
+      if (mounted) {
+        setState(() => _error = error.message);
+      }
+    } catch (error, stackTrace) {
+      AppLogger.warn(
+        'ResetPasswordScreen',
+        'Unexpected password reset error',
+        error,
+        stackTrace,
+      );
       if (mounted) {
         setState(() => _error = s.resetSaveFailedError);
       }
@@ -108,15 +133,17 @@ class _ResetPasswordScreenState extends State<ResetPasswordScreen> {
     final s = AppStrings.of(context);
     if (_busy) return;
     final authRepo = resolveAuthRepository(context);
-    setState(() {
-      _busy = true;
-      _error = null;
-    });
     try {
       await authRepo.cancelPasswordRecoveryAndSignOut();
       await _resetProvidersIfMounted();
       if (mounted) context.go('/login');
-    } catch (_) {
+    } catch (error, stackTrace) {
+      AppLogger.warn(
+        'ResetPasswordScreen',
+        'Failed to cancel password recovery session',
+        error,
+        stackTrace,
+      );
       if (mounted) {
         setState(() => _error = s.signOutFailedError);
       }
@@ -200,7 +227,7 @@ class _ResetPasswordScreenState extends State<ResetPasswordScreen> {
                                   ),
                                 ),
                               ),
-                              validator: (value) => (value?.length ?? 0) < 8
+                              validator: (value) => (value?.trim().length ?? 0) < 8
                                   ? s.shortPassword8Error
                                   : null,
                             ),

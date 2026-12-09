@@ -1280,7 +1280,7 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
       expect(Number.isNaN(Date.parse(String(fp.buildTime)))).toBe(false);
       expect(fp.version).toBe(pkg.version);
       expect(String(fp.gitSha ?? '')).toMatch(/^[0-9a-f]{7,40}$/i);
-      expect(fp.expectedSchemaVersion).toBe('20261212000100');
+      expect(fp.expectedSchemaVersion).toBe('20261213000100');
     });
 
     it('clears ReinforcementModal 300ms playUnlock timer when closed or unmounted before 300ms while firing normally when kept open', async () => {
@@ -1530,7 +1530,7 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
         }) => Promise<{ ok: boolean; schemaVersion: string | null; reasons: string[] }>;
       } | null;
 
-      expect(contractMod?.EXPECTED_SUPABASE_SCHEMA_VERSION).toBe('20261212000100');
+      expect(contractMod?.EXPECTED_SUPABASE_SCHEMA_VERSION).toBe('20261213000100');
       expect(contractMod?.REQUIRED_PUBLIC_RPCS).toEqual(
         expect.arrayContaining([
           'advance_placement',
@@ -1555,7 +1555,7 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
 
       // 1. Normal healthy contract (requires required_tables_present: true unconditionally)
       const healthy = contractMod!.evaluateSchemaContractStatus!({
-        schema_version: '20261212000100',
+        schema_version: '20261213000100',
         min_client_schema_version: '20261211000100',
         required_rpcs_present: true,
         required_views_present: true,
@@ -1564,13 +1564,13 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
       });
       expect(healthy).toEqual({
         ok: true,
-        schemaVersion: '20261212000100',
+        schemaVersion: '20261213000100',
         reasons: [],
       });
 
       // Missing required_tables_present MUST fail closed unconditionally
       const omittedTablesFlag = contractMod!.evaluateSchemaContractStatus!({
-        schema_version: '20261212000100',
+        schema_version: '20261213000100',
         min_client_schema_version: '20261211000100',
         required_rpcs_present: true,
         required_views_present: true,
@@ -1733,7 +1733,7 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
           res.writeHead(200, { 'Content-Type': 'application/json' });
           res.end(
             JSON.stringify({
-              schema_version: mode === 'drifted_version' ? '20261018000001' : '20261212000100',
+              schema_version: mode === 'drifted_version' ? '20261018000001' : '20261213000100',
               min_client_schema_version: '20261211000100',
               required_rpcs_present: mode !== 'drifted_version',
               required_views_present: true,
@@ -1776,7 +1776,7 @@ describe('W6-B3 Canonical Remediation Suite (FIX-P1-13, FIX-P2-07, FIX-P2-24, FI
       try {
         const healthyRun = await runLiveCli();
         expect(healthyRun.code, healthyRun.output).toBe(0);
-        expect(healthyRun.output).toContain('[OK live-schema-contract] remote_version=20261212000100');
+        expect(healthyRun.output).toContain('[OK live-schema-contract] remote_version=20261213000100');
 
         mode = 'drifted_version';
         const driftedRun = await runLiveCli();

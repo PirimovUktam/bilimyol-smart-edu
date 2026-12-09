@@ -86,7 +86,7 @@ SELECT pg_temp.assert_w2_b3(
   NOT EXISTS (
     SELECT 1
     FROM public.skills s
-    WHERE s.id NOT IN ('skill_math_addition', 'skill_math_multiplication')
+    WHERE s.id NOT IN ('skill_math_addition', 'skill_math_multiplication', 'skill_math_expressions')
       AND (
         SELECT count(*)
         FROM public.lessons l

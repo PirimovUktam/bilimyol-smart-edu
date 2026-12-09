@@ -1,4 +1,5 @@
 import { useTranslation } from '@/core/locales/useTranslation';
+import { AppLogger } from '@/core/runtime/appLogger';
 import React, { useEffect, useRef, useState } from 'react';
 import { shallow } from 'zustand/vanilla/shallow';
 
@@ -67,6 +68,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
   const [feedbackState, setFeedbackState] = useState<'answering' | 'success' | 'incorrect'>('answering');
   const [scoreTransition, setScoreTransition] = useState<{ oldScore: number; newScore: number; xpAwarded?: number } | null>(null);
   const [failureFeedback, setFailureFeedback] = useState<{ correctOption?: string; explanation?: string } | null>(null);
+  const [localSubmitError, setLocalSubmitError] = useState<string | null>(null);
   const unlockTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const isMountedRef = useRef(false);
   const isOpenRef = useRef(isOpen);
@@ -127,6 +129,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
       setFeedbackState('answering');
       setScoreTransition(null);
       setFailureFeedback(null);
+      setLocalSubmitError(null);
     }
     return () => {
       clearUnlockTimer();
@@ -175,6 +178,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
 
   const handleSubmit = async () => {
     if (!canSubmit || isUpdating) return;
+    setLocalSubmitError(null);
 
     const reinforcementNodeId =
       explicitReinforcementNodeId ||
@@ -213,9 +217,17 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
         overrideAnswer,
         language,
       );
-    } catch {
+    } catch (err: unknown) {
+      AppLogger.warn('ReinforcementModal', 'Reinforcement submission failed or was cancelled', err);
       if (isStillActive()) {
         setFeedbackState('answering');
+        const isAbort = err instanceof Error && err.name === 'AbortError';
+        const fallbackMessage = isAbort
+          ? t('assessment.reinforcementCancelled')
+          : err instanceof Error && err.message.trim()
+          ? err.message
+          : `${t('assessment.notSaved')}${t('assessment.retrySuffix')}`;
+        setLocalSubmitError(fallbackMessage);
       }
       return;
     }
@@ -657,8 +669,12 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                   </div>
                 </div>
               )}
-              {submissionError && (
-                <div role="alert" className="p-3 bg-coral/5 border border-coral/25 rounded-xl text-xs font-mono font-bold text-coral">{t('assessment.notSaved')}{' '}{submissionError}{' '}{t('assessment.retrySuffix')}</div>
+              {(submissionError || localSubmitError) && (
+                <div role="alert" className="p-3 bg-coral/5 border border-coral/25 rounded-xl text-xs font-mono font-bold text-coral">
+                  {submissionError
+                    ? `${t('assessment.notSaved')} ${submissionError} ${t('assessment.retrySuffix')}`
+                    : localSubmitError}
+                </div>
               )}
 
               {/* Action Buttons */}

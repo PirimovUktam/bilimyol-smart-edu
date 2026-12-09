@@ -3,6 +3,7 @@ import { useTranslation } from '@/core/locales/useTranslation';
 import { useEffect, useRef, useState } from 'react';
 import { ArrowLeft, ArrowRight, BookOpen, ClipboardCheck, Sparkles } from 'lucide-react';
 import { useCourseStore } from '@/app/store/useCourseStore';
+import { AppLogger } from '@/core/runtime/appLogger';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import type { DailyTimeCommitment, InitialLevel, OnboardingGoal } from '@/core/types/common';
 import { foundationLessons } from '@/domain/personalization/learningStart';
@@ -71,7 +72,8 @@ export function OnboardingView({ onComplete, onBack }: {
     try {
       await useLearnerStore.getState().saveCourseLearningPlan(course.id, goal, minutes, level, isCurrent);
       if (isCurrent()) onComplete(course.id, level, action === 'diagnostic');
-    } catch {
+    } catch (err: unknown) {
+      AppLogger.warn('OnboardingView', 'Failed to save course learning plan', err);
       if (isCurrent()) setError(t('courses.saveFailed'));
     } finally {
       saving.current = false;
@@ -138,14 +140,14 @@ export function OnboardingView({ onComplete, onBack }: {
               })}
             </fieldset>
 
-            <details className="rounded-2xl border border-hairline bg-canvas/60 p-4">
-              <summary className="min-h-11 flex cursor-pointer items-center text-sm font-bold text-brand">{t('courses.goalTime')}</summary>
-              <div className="mt-4 grid gap-4 sm:grid-cols-2">
+            <fieldset disabled={pending !== null} className="rounded-2xl border border-hairline bg-canvas/60 p-4">
+              <legend className="px-1 text-sm font-bold text-brand">{t('courses.goalTime')}</legend>
+              <div className="mt-2 grid gap-4 sm:grid-cols-2">
                 <div>
                   <label htmlFor="start-goal" className="mb-1.5 block text-sm font-bold">{t('courses.goal')}</label>
                   <select
                     id="start-goal"
-                    className="form-input px-3"
+                    className="form-input min-h-11 px-3"
                     value={goal}
                     disabled={pending !== null}
                     onChange={(event) => setGoal(event.target.value as OnboardingGoal)}
@@ -161,7 +163,7 @@ export function OnboardingView({ onComplete, onBack }: {
                   <label htmlFor="start-minutes" className="mb-1.5 block text-sm font-bold">{t('courses.dailyTime')}</label>
                   <select
                     id="start-minutes"
-                    className="form-input px-3"
+                    className="form-input min-h-11 px-3"
                     value={minutes}
                     disabled={pending !== null}
                     onChange={(event) => setMinutes(Number(event.target.value) as DailyTimeCommitment)}
@@ -173,7 +175,7 @@ export function OnboardingView({ onComplete, onBack }: {
                   </select>
                 </div>
               </div>
-            </details>
+            </fieldset>
 
             {level === 'beginner' && (
               <p className="flex items-center gap-2 rounded-2xl bg-sand p-3.5 text-sm font-medium text-brand-dark">

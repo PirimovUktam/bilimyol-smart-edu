@@ -6,7 +6,7 @@ const lesson = JSON.parse(await readFile(source, 'utf8'));
 
 const hasText = (value) => typeof value === 'string' && value.trim().length > 0;
 if (lesson.lessonId !== 'lesson_math_starter' || !hasText(lesson.objective) ||
-    lesson.language !== 'uz' || lesson.reviewStatus !== 'draft' ||
+    lesson.language !== 'uz' || !['draft', 'approved'].includes(lesson.reviewStatus) ||
     !Number.isInteger(lesson.durationSeconds) || !Array.isArray(lesson.scenes) || !lesson.scenes.length) {
   throw new Error('Matematika media loyihasining asosiy ma’lumotlari noto‘g‘ri.');
 }

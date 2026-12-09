@@ -17,8 +17,8 @@ Android SDK.
 ```powershell
 cd mobile
 flutter pub get
-flutter analyze      # No issues found
-flutter test         # 69/69 passed
+flutter analyze --fatal-infos   # No issues found
+flutter test --coverage         # 750+ tests (>= 87% LCOV floor enforced in CI)
 flutter run          # qurilma/emulyatorda
 ```
 
@@ -55,10 +55,10 @@ flutter run --dart-define-from-file=supabase_env.json
 
 | Fan | Ko‘nikmalar | Darslar |
 |---|---|---|
-| Matematika | Algebra, Tenglamalar, Funksiyalar, Grafiklar | 3 |
-| Ingliz tili | Vocabulary, Grammar, Listening, Reading | 3 |
-| IT & Kodlash | Python, Veb dasturlash | 2 |
-| Mantiq | Boshqotirmalar, Qonuniyatlar | 2 |
+| Matematika | Algebra, Tenglamalar, Funksiyalar, Grafiklar | 10 |
+| Ingliz tili | Vocabulary, Grammar, Listening, Reading | 33 |
+| IT & Kodlash | Python, Veb dasturlash | 8 |
+| Mantiq | Boshqotirmalar, Qonuniyatlar | 7 |
 
 Har bir fan uchun diagnostika savollari, yo‘l xaritasi va mustahkamlash
 mashqlari mavjud.
@@ -107,6 +107,6 @@ lib/
 
 ## Sifat holati
 
-- `flutter analyze` — 0 xato, 0 ogohlantirish.
-- `flutter test` — 69/69 test o‘tadi.
-- `flutter build apk --release` — muvaffaqiyatli.
+- `flutter analyze --fatal-infos` — 0 xato, 0 ogohlantirish.
+- `flutter test --coverage` — CI `3.47.9` `stable` kanalida to‘liq suite (`>= 87%` LCOV chegarasi bilan) tekshiriladi.
+- Imzolangan Android/iOS production release `mobile/android/key.properties` va real signing credential'lariga bog‘liq (`FIX-P0-26`).

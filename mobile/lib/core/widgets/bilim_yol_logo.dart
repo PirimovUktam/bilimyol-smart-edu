@@ -46,13 +46,9 @@ class BilimYolLogo extends StatelessWidget {
           decoration: BoxDecoration(
             borderRadius: BorderRadius.circular(size * 0.35),
             gradient: const LinearGradient(
-              colors: [
-                AppColors.primary,
-                AppColors.accent,
-                AppColors.secondary,
-              ],
-              begin: Alignment.topLeft,
-              end: Alignment.bottomRight,
+              colors: [Color(0xFF4F46E5), Color(0xFF0E7490)],
+              begin: Alignment.bottomLeft,
+              end: Alignment.topRight,
             ),
             boxShadow: [
               BoxShadow(
@@ -62,11 +58,18 @@ class BilimYolLogo extends StatelessWidget {
               ),
             ],
           ),
-          child: Center(
-            child: Icon(
-              Icons.explore_rounded,
-              color: Colors.white,
-              size: size * 0.58,
+          padding: EdgeInsets.all(size * 0.05),
+          child: DecoratedBox(
+            decoration: BoxDecoration(
+              color: const Color(0x330F172A),
+              borderRadius: BorderRadius.circular(size * 0.3),
+            ),
+            child: Center(
+              child: CustomPaint(
+                key: const ValueKey('bilimyol_book_emblem'),
+                size: Size.square(size * 0.72),
+                painter: const _BilimYolBookEmblemPainter(),
+              ),
             ),
           ),
         ),
@@ -135,4 +138,61 @@ class BilimYolLogo extends StatelessWidget {
       ],
     );
   }
+}
+
+/// Vector book-and-spark emblem matching Web `BilimYolLogo.tsx` (32x32 viewBox).
+class _BilimYolBookEmblemPainter extends CustomPainter {
+  const _BilimYolBookEmblemPainter();
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final sx = size.width / 32.0;
+    final sy = size.height / 32.0;
+    Offset p(double x, double y) => Offset(x * sx, y * sy);
+
+    final bookPath = Path()
+      ..moveTo(16 * sx, 25 * sy)
+      ..cubicTo(13 * sx, 23 * sy, 8 * sx, 23 * sy, 5 * sx, 25 * sy)
+      ..lineTo(5 * sx, 9 * sy)
+      ..cubicTo(8 * sx, 7 * sy, 13 * sx, 7 * sy, 16 * sx, 9 * sy)
+      ..cubicTo(19 * sx, 7 * sy, 24 * sx, 7 * sy, 27 * sx, 9 * sy)
+      ..lineTo(27 * sx, 25 * sy)
+      ..cubicTo(24 * sx, 23 * sy, 19 * sx, 23 * sy, 16 * sx, 25 * sy)
+      ..close();
+    canvas.drawPath(
+      bookPath,
+      Paint()..color = const Color(0xF2FFFFFF),
+    );
+
+    canvas.drawLine(
+      p(16, 9),
+      p(16, 25),
+      Paint()
+        ..color = const Color(0xFF3550D6)
+        ..strokeWidth = 1.8 * ((sx + sy) / 2)
+        ..strokeCap = StrokeCap.round
+        ..style = PaintingStyle.stroke,
+    );
+
+    final wingsPath = Path()
+      ..moveTo(16 * sx, 11 * sy)
+      ..cubicTo(14 * sx, 7 * sy, 10 * sx, 5 * sy, 8 * sx, 6 * sy)
+      ..cubicTo(7 * sx, 8 * sy, 9 * sx, 12 * sy, 16 * sx, 14 * sy)
+      ..cubicTo(23 * sx, 12 * sy, 25 * sx, 8 * sy, 24 * sx, 6 * sy)
+      ..cubicTo(22 * sx, 5 * sy, 18 * sx, 7 * sy, 16 * sx, 11 * sy)
+      ..close();
+    canvas.drawPath(
+      wingsPath,
+      Paint()..color = const Color(0xFF0D9AD6),
+    );
+
+    canvas.drawCircle(
+      p(16, 6),
+      2 * ((sx + sy) / 2),
+      Paint()..color = const Color(0xFFF59F00),
+    );
+  }
+
+  @override
+  bool shouldRepaint(covariant CustomPainter oldDelegate) => false;
 }

@@ -3700,12 +3700,12 @@ void main() {
             await tester.tap(submitBtn);
             await tester.pumpAndSettle();
             assertErrorVisibleAboveKeyboard(
-              find.text('Parol kamida 6 ta belgidan iborat bo‘lishi kerak.'),
+              find.text('Kamida 8 ta belgi kiriting.'),
             );
 
             // 3. Mismatched password
-            await tester.enterText(fields.at(3), '123456');
-            await tester.enterText(fields.at(4), '654321');
+            await tester.enterText(fields.at(3), '12345678');
+            await tester.enterText(fields.at(4), '87654321');
             await tester.ensureVisible(submitBtn);
             await tester.pumpAndSettle();
             await tester.tap(submitBtn);

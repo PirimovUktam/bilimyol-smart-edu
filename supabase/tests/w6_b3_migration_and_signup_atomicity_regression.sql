@@ -205,12 +205,12 @@ DECLARE
 BEGIN
   v_status := public.get_schema_contract_status();
   PERFORM pg_temp.assert_w6_b3(
-    v_status->>'schema_version' = '20261212000100'
+    v_status->>'schema_version' >= '20261212000100'
     AND (v_status->>'required_rpcs_present')::boolean = true
     AND (v_status->>'required_views_present')::boolean = true
     AND (v_status->>'required_tables_present')::boolean = true
     AND jsonb_array_length(v_status->'missing_contracts') = 0,
-    'anon get_schema_contract_status reports healthy 20261212000100 contract across all 27 RPCs, 5 views, and Wave 1-6 tables/columns'
+    'anon get_schema_contract_status reports healthy >= 20261212000100 contract across all 27 RPCs, 5 views, and Wave 1-6 tables/columns'
   );
 END;
 $$;

@@ -45,36 +45,9 @@ import 'package:bilimyol_mobile/features/placement/placement_test_screen.dart';
 import 'package:bilimyol_mobile/features/profile/profile_screen.dart';
 import 'package:bilimyol_mobile/features/progress/progress_screen.dart';
 import 'package:bilimyol_mobile/features/roadmap/roadmap_screen.dart';
+import '../helpers/test_fonts.dart';
 
-bool _fontsLoaded = false;
-
-Future<void> _ensureReadableFonts() async {
-  if (_fontsLoaded) return;
-  _fontsLoaded = true;
-  final segoe = File(r'C:\Windows\Fonts\segoeui.ttf');
-  if (segoe.existsSync()) {
-    final bytes = await segoe.readAsBytes();
-    final loader = FontLoader('Plus Jakarta Sans')
-      ..addFont(Future.value(ByteData.sublistView(bytes)));
-    await loader.load();
-  }
-  final consola = File(r'C:\Windows\Fonts\consola.ttf');
-  if (consola.existsSync()) {
-    final bytes = await consola.readAsBytes();
-    final loader = FontLoader('JetBrains Mono')
-      ..addFont(Future.value(ByteData.sublistView(bytes)));
-    await loader.load();
-  }
-  final materialIcons = File(
-    r'C:\Users\user\flutter\bin\cache\artifacts\material_fonts\MaterialIcons-Regular.otf',
-  );
-  if (materialIcons.existsSync()) {
-    final bytes = await materialIcons.readAsBytes();
-    final loader = FontLoader('MaterialIcons')
-      ..addFont(Future.value(ByteData.sublistView(bytes)));
-    await loader.load();
-  }
-}
+Future<void> _ensureReadableFonts() => ensureReadableTestFonts();
 
 Future<void> _maybeCapturePng(
   WidgetTester tester,

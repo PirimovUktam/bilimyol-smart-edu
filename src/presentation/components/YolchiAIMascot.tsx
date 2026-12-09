@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useId } from 'react';
 
 interface YolchiAIMascotProps {
   size?: 'xs' | 'sm' | 'md' | 'lg' | 'xl';
@@ -31,6 +31,12 @@ export const YolchiAIMascot: React.FC<YolchiAIMascotProps> = ({
     xl: 144,
   };
 
+  const uid = useId().replace(/:/g, '');
+  const headGradId = `${uid}-robotHeadGrad`;
+  const visorGradId = `${uid}-robotVisorGrad`;
+  const eyeGradId = `${uid}-robotEyeGrad`;
+  const accentGradId = `${uid}-robotAccentGrad`;
+  const jetGlowId = `${uid}-jetGlow`;
   const dim = pixelDimensions[size];
 
   return (
@@ -50,34 +56,34 @@ export const YolchiAIMascot: React.FC<YolchiAIMascotProps> = ({
         >
           <defs>
             {/* Robot Head Body Gradient */}
-            <linearGradient id="robotHeadGrad" x1="20" y1="20" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+            <linearGradient id={headGradId} x1="20" y1="20" x2="100" y2="100" gradientUnits="userSpaceOnUse">
               <stop offset="0%" stopColor="#FFFFFF" />
               <stop offset="60%" stopColor="#E0E7FF" />
               <stop offset="100%" stopColor="#C7D2FE" />
             </linearGradient>
 
             {/* Screen Visor Gradient */}
-            <linearGradient id="robotVisorGrad" x1="30" y1="35" x2="90" y2="75" gradientUnits="userSpaceOnUse">
+            <linearGradient id={visorGradId} x1="30" y1="35" x2="90" y2="75" gradientUnits="userSpaceOnUse">
               <stop offset="0%" stopColor="#0F172A" />
               <stop offset="50%" stopColor="#1E1B4B" />
               <stop offset="100%" stopColor="#0F172A" />
             </linearGradient>
 
             {/* Cyan Eye Glow Gradient */}
-            <linearGradient id="robotEyeGrad" x1="0" y1="0" x2="1" y2="1">
+            <linearGradient id={eyeGradId} x1="0" y1="0" x2="1" y2="1">
               <stop offset="0%" stopColor="#38BDF8" />
               <stop offset="100%" stopColor="#06B6D4" />
             </linearGradient>
 
             {/* Cyan Accent Gradient */}
-            <linearGradient id="robotAccentGrad" x1="0" y1="0" x2="1" y2="1">
+            <linearGradient id={accentGradId} x1="0" y1="0" x2="1" y2="1">
               <stop offset="0%" stopColor="#06B6D4" />
               <stop offset="50%" stopColor="#3B82F6" />
               <stop offset="100%" stopColor="#8B5CF6" />
             </linearGradient>
 
             {/* Hover Jet Glow */}
-            <radialGradient id="jetGlow" cx="60" cy="112" r="20" gradientUnits="userSpaceOnUse">
+            <radialGradient id={jetGlowId} cx="60" cy="112" r="20" gradientUnits="userSpaceOnUse">
               <stop offset="0%" stopColor="#38BDF8" stopOpacity="0.8" />
               <stop offset="60%" stopColor="#6366F1" stopOpacity="0.3" />
               <stop offset="100%" stopColor="#6366F1" stopOpacity="0" />
@@ -85,7 +91,7 @@ export const YolchiAIMascot: React.FC<YolchiAIMascotProps> = ({
           </defs>
 
           {/* Jet Thruster Glow Underneath */}
-          <ellipse cx="60" cy="112" rx="20" ry="6" fill="url(#jetGlow)" />
+          <ellipse cx="60" cy="112" rx="20" ry="6" fill={`url(#${jetGlowId})`} />
           <ellipse cx="60" cy="108" rx="8" ry="3" fill="#38BDF8" opacity="0.9" />
 
           {/* Antenna / Crown */}
@@ -100,7 +106,7 @@ export const YolchiAIMascot: React.FC<YolchiAIMascotProps> = ({
             width="80"
             height="68"
             rx="30"
-            fill="url(#robotHeadGrad)"
+            fill={`url(#${headGradId})`}
             stroke="#A5B4FC"
             strokeWidth="2.5"
           />
@@ -130,7 +136,7 @@ export const YolchiAIMascot: React.FC<YolchiAIMascotProps> = ({
             width="64"
             height="46"
             rx="18"
-            fill="url(#robotVisorGrad)"
+            fill={`url(#${visorGradId})`}
             stroke="#312E81"
             strokeWidth="1.5"
           />
@@ -141,7 +147,7 @@ export const YolchiAIMascot: React.FC<YolchiAIMascotProps> = ({
               {/* Left Eye: Happy Arc */}
               <path
                 d="M 40 52 C 40 44, 52 44, 52 52"
-                stroke="url(#robotEyeGrad)"
+                stroke={`url(#${eyeGradId})`}
                 strokeWidth="4"
                 strokeLinecap="round"
                 fill="none"
@@ -149,7 +155,7 @@ export const YolchiAIMascot: React.FC<YolchiAIMascotProps> = ({
               {/* Right Eye: Happy Arc */}
               <path
                 d="M 68 52 C 68 44, 80 44, 80 52"
-                stroke="url(#robotEyeGrad)"
+                stroke={`url(#${eyeGradId})`}
                 strokeWidth="4"
                 strokeLinecap="round"
                 fill="none"
@@ -216,7 +222,7 @@ export const YolchiAIMascot: React.FC<YolchiAIMascotProps> = ({
           {/* Floating Body */}
           <path
             d="M 42 90 Q 60 92 78 90 L 74 104 Q 60 108 46 104 Z"
-            fill="url(#robotHeadGrad)"
+            fill={`url(#${headGradId})`}
             stroke="#A5B4FC"
             strokeWidth="2"
           />

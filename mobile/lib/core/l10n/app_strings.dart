@@ -192,7 +192,7 @@ class AppStrings {
   String get registerEmailLabel => _t('Email *', 'Email *');
   String get registerPasswordLabel => _t('Parol *', 'Пароль *');
   String get passwordMin6Hint =>
-      _t('Kamida 6 ta belgi', 'Минимум 6 символов');
+      _t('Kamida 8 ta belgi', 'Минимум 8 символов');
   String get confirmPasswordLabel =>
       _t('Parolni tasdiqlang *', 'Подтвердите пароль *');
   String get confirmPasswordHint =>

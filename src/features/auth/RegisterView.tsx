@@ -3,6 +3,7 @@ import { useTranslation } from '@/core/locales/useTranslation';
 import { useState, type FormEvent } from 'react';
 import { ArrowLeft, ArrowRight, MailCheck, Play } from 'lucide-react';
 import { useAuth } from '@/core/context/useAuth';
+import { AppLogger } from '@/core/runtime/appLogger';
 import { isWebDemoModeAllowed } from '@/core/runtime/demoRuntime';
 import { Button } from '@/presentation/components/Button';
 import { PasswordInput } from '@/presentation/components/PasswordInput';
@@ -26,14 +27,15 @@ export function RegisterView({ onNavigateLogin }: { onNavigateLogin: () => void 
     event.preventDefault();
     setError(null);
     if (!firstName.trim()) return setError(new LocalizedError('auth.enterName'));
-    if (password.trim().length < 6) return setError(new LocalizedError('auth.shortPassword'));
+    if (password.trim().length < 8) return setError(new LocalizedError('auth.shortPassword'));
     if (password !== confirmation) return setError(new LocalizedError('auth.mismatch'));
     setIsSubmitting(true);
     try {
       const result = await signUp(email.trim(), password, firstName.trim(), lastName.trim());
       if (result.error) setError(result.error);
       else if (result.requiresEmailConfirmation) setNeedsConfirmation(true);
-    } catch {
+    } catch (err: unknown) {
+      AppLogger.warn('RegisterView', 'Registration request threw unexpectedly', err);
       setError(new LocalizedError('errors.auth'));
     } finally {
       setIsSubmitting(false);
@@ -70,12 +72,12 @@ export function RegisterView({ onNavigateLogin }: { onNavigateLogin: () => void 
           </label>
           <div>
             <label htmlFor="register-password" className="mb-1.5 block text-sm font-bold">{t('auth.password')}</label>
-            <PasswordInput id="register-password" value={password} required minLength={6} autoComplete="new-password"
+            <PasswordInput id="register-password" value={password} required minLength={8} autoComplete="new-password"
               placeholder={t('auth.sixCharacters')} onChange={(event) => setPassword(event.target.value)} />
           </div>
           <div>
             <label htmlFor="register-confirm" className="mb-1.5 block text-sm font-bold">{t('auth.confirmPassword')}</label>
-            <PasswordInput id="register-confirm" value={confirmation} required autoComplete="new-password"
+            <PasswordInput id="register-confirm" value={confirmation} required minLength={8} autoComplete="new-password"
               onChange={(event) => setConfirmation(event.target.value)} />
           </div>
           <Button type="submit" size="lg" className="w-full" isLoading={isSubmitting}

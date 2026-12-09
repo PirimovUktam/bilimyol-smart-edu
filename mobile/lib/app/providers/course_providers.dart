@@ -121,7 +121,8 @@ class CourseStateNotifier extends StateNotifier<CourseState> {
       if (active != null) {
         ref.read(roadmapStateNotifierProvider.notifier).loadRoadmap(active.id);
       }
-    } catch (_) {
+    } catch (error, stackTrace) {
+      AppLogger.warn('CourseStateNotifier', 'Failed to load courses', error, stackTrace);
       if (!mounted || generation != _initGeneration) return;
       state = state.copyWith(
         isLoading: false,
@@ -177,7 +178,8 @@ class CourseStateNotifier extends StateNotifier<CourseState> {
 
       ref.read(roadmapStateNotifierProvider.notifier).loadRoadmap(course.id);
       return true;
-    } catch (_) {
+    } catch (error, stackTrace) {
+      AppLogger.warn('CourseStateNotifier', 'Failed to select course', error, stackTrace);
       if (!mounted || generation != _selectionGeneration) return false;
       state = state.copyWith(
         isLoading: false,

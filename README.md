@@ -93,3 +93,12 @@ src/
 
 `.env`, `.env.local` va `mobile/supabase_env.json` gitignore qilingan. Maxfiy
 kalitlarni hech qachon commit qilmang; `*.example` fayllaridan nusxa oling.
+
+---
+
+## Litsenziya
+
+Loyiha shartlari [LICENSE](LICENSE) faylida ko‘rsatilgan (*All rights reserved*,
+repozitoriy egasi boshqa ochiq litsenziyani rasman tasdiqlamaguncha).
+`content/math-pilot/sources.json` da qayd etilgan uchinchi tomon ochiq
+matematika materiallari o‘zlarining `CC BY 4.0` litsenziyasi asosida qoladi.

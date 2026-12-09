@@ -1,6 +1,6 @@
 import { isPlainRecord } from '@/core/utils/typeGuards';
 
-export const EXPECTED_SUPABASE_SCHEMA_VERSION = '20261212000100';
+export const EXPECTED_SUPABASE_SCHEMA_VERSION = '20261213000100';
 export const MIN_REQUIRED_SUPABASE_SCHEMA_VERSION = '20261211000100';
 
 export const REQUIRED_PUBLIC_RPCS = [
