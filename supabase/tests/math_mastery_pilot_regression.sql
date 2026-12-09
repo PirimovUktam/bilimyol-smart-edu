@@ -164,7 +164,7 @@ BEGIN
   FOR objective IN SELECT * FROM (VALUES
     ('lesson_math_starter', 'skill_math_addition', ARRAY[0,2,1,2,0]),
     ('lesson_math_foundation_02', 'skill_math_multiplication', ARRAY[1,0,1,2,1]),
-    ('lesson_math_expressions_intro', 'skill_math_algebra', ARRAY[1,2,0,1,2]),
+    ('lesson_math_expressions_intro', 'skill_math_expressions', ARRAY[1,2,0,1,2]),
     ('lesson_math_equations_01', 'skill_math_equations', ARRAY[0,1,2,0,1])
   ) objectives(lesson_id, skill_id, correct_indices)
   LOOP

@@ -48,6 +48,8 @@ class AppStrings {
   String get navAiTutor => 'Yo‘lchi AI';
   String get navProgress => _t('Natijalar', 'Результаты');
   String get navProfile => _t('Profil', 'Профиль');
+  String get subjectChipLabel => _t('Fan', 'Предмет');
+  String get subjectChipCompactLabel => _t('Fan', 'Предм.');
 
   // --- Common Actions & States ---
   String get back => _t('Orqaga', 'Назад');
@@ -191,8 +193,8 @@ class AppStrings {
   );
   String get registerEmailLabel => _t('Email *', 'Email *');
   String get registerPasswordLabel => _t('Parol *', 'Пароль *');
-  String get passwordMin6Hint =>
-      _t('Kamida 6 ta belgi', 'Минимум 6 символов');
+  String get passwordMin8Hint =>
+      _t('Kamida 8 ta belgi', 'Минимум 8 символов');
   String get confirmPasswordLabel =>
       _t('Parolni tasdiqlang *', 'Подтвердите пароль *');
   String get confirmPasswordHint =>
@@ -237,10 +239,6 @@ class AppStrings {
   String get invalidEmailError => _t(
     'Email manzilini to‘g‘ri kiriting.',
     'Введите корректный адрес электронной почты.',
-  );
-  String get shortPassword6Error => _t(
-    'Parol kamida 6 ta belgidan iborat bo‘lishi kerak.',
-    'Пароль должен содержать минимум 6 символов.',
   );
   String get shortPassword8Error => _t(
     'Kamida 8 ta belgi kiriting.',
@@ -480,6 +478,10 @@ class AppStrings {
   );
   String get dictionarySourceFooter =>
       _t('Manba: Free Dictionary API', 'Источник: Free Dictionary API');
+  String get dictionaryLocalGlossarySourceFooter => _t(
+    'Manba: BilimYo‘l oflayn lug‘ati (UZ/RU)',
+    'Источник: офлайн-словарь BilimYo‘l (UZ/RU)',
+  );
   String get reinforcementBadge =>
       _t('Mustahkamlash Mashqi', 'Задание на закрепление');
   String get xpRewardBadge => _t('XP mukofoti', 'Награда XP');

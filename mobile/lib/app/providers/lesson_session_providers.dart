@@ -542,7 +542,8 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
     } on FormatException catch (error) {
       if (!mounted || generation != _lessonGeneration) return;
       state = LessonSessionState(lessonError: error.message);
-    } catch (_) {
+    } catch (error, stackTrace) {
+      AppLogger.warn('LessonSessionNotifier', 'Failed to open lesson', error, stackTrace);
       if (!mounted || generation != _lessonGeneration) return;
       // Missing/invalid lesson: expose an empty session so the screen can show
       // a recoverable localized empty-state instead of crashing or showing
@@ -861,7 +862,8 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
       if (!mounted || generation != _lessonGeneration) return null;
       state = LessonSessionState(lessonError: error.message);
       return null;
-    } catch (_) {
+    } catch (error, stackTrace) {
+      AppLogger.warn('LessonSessionNotifier', 'Failed during lesson step transition', error, stackTrace);
       if (!mounted || generation != _lessonGeneration) return null;
       state = LessonSessionState(
         lesson: null,
@@ -908,7 +910,8 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
       );
       if (!_isCurrent(session, step, answer)) return;
       state = state.copyWith(isSubmittingAnswer: false);
-    } catch (_) {
+    } catch (error, stackTrace) {
+      AppLogger.warn('LessonSessionNotifier', 'Failed to submit lesson answer', error, stackTrace);
       if (!_isCurrent(session, step, answer)) return;
       state = state.copyWith(
         isSubmittingAnswer: false,
@@ -1426,7 +1429,8 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
         consecutiveMistakesByQuestion: updatedQuestionStreaks,
         clearAnswerError: true,
       );
-    } catch (_) {
+    } catch (error, stackTrace) {
+      AppLogger.warn('LessonSessionNotifier', 'Failed to load mistake explanation', error, stackTrace);
       if (!_isCurrent(session, step, generation)) return;
       if (justSubmitted && !lesson.isFormativePractice) {
         await ref
@@ -1765,7 +1769,8 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
       }
 
       return result;
-    } catch (_) {
+    } catch (error, stackTrace) {
+      AppLogger.warn('LessonSessionNotifier', 'Failed to generate remediation lesson', error, stackTrace);
       if (!_isCurrent(session, step, generation)) return null;
       rethrow;
     } finally {

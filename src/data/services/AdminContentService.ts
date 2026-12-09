@@ -8,6 +8,7 @@ import { Lesson, LessonStep, LessonStepType } from '@/domain/entities/Lesson';
 import { Question, QuestionType } from '@/domain/entities/Question';
 import { mapCourseSubject } from '@/data/repositories/SupabaseCourseRepository';
 import { isDemoRuntimeActive } from '@/core/runtime/demoRuntime';
+import { AppLogger } from '@/core/runtime/appLogger';
 import { registerSessionResetHandler } from '@/core/runtime/sessionReset';
 
 export interface AdminCourseRecord extends Course {
@@ -366,7 +367,8 @@ export class AdminContentService {
         undefined,
         'id',
       );
-    } catch {
+    } catch (err) {
+      AppLogger.warn('AdminContentService', 'Failed to fetch admin courses', err);
       throw new Error('Fanlarni serverdan yuklab bo‘lmadi.');
     }
     return data.map((c) => ({

@@ -368,7 +368,7 @@ export function KnowledgeMapView({ onProceedToRoadmap, onStartPlacement, onChoos
                       </div>
 
                       {/* (c) Bottom: Meta Footer */}
-                      <div className="mt-auto flex flex-wrap items-center justify-between gap-2 border-t border-slate-100 pt-3 text-xs font-bold text-slatefine">
+                      <div className="mt-auto flex flex-wrap items-center justify-between gap-2 border-t border-hairline pt-3 text-xs font-bold text-slatefine">
                         <span>
                           {prerequisites.length > 0
                             ? t('path.related') + prerequisites.join(', ')

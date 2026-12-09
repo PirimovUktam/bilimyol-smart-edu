@@ -491,8 +491,14 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
         .length;
 
     String resolveSkillName(String skillId) =>
-        skills.where((sk) => sk.id == skillId).firstOrNull?.name ??
-        path.nodes.where((n) => n.skillId == skillId).firstOrNull?.title ??
+        skills
+            .where((sk) => sk.id == skillId)
+            .firstOrNull
+            ?.localizedName(lang) ??
+        path.nodes
+            .where((n) => n.skillId == skillId)
+            .firstOrNull
+            ?.localizedTitle(lang) ??
         skillId;
 
     return ListView(
@@ -1241,7 +1247,7 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
                           ),
                           const SizedBox(height: 6),
                           Text(
-                            skill.description,
+                            skill.localizedDescription(s.isRu ? 'ru' : 'uz'),
                             style: AppTypography.ui(
                               fontSize: 12.5,
                               color: c.slatefine,

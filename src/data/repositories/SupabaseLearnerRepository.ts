@@ -29,6 +29,7 @@ import { SkillScore } from '../../domain/entities/SkillScore';
 import type { InMemoryLearnerRepository } from './InMemoryLearnerRepository';
 import { supabaseLessonRepository } from './SupabaseLessonRepository';
 import { isDemoRuntimeActive } from '@/core/runtime/demoRuntime';
+import { AppLogger } from '@/core/runtime/appLogger';
 import {
   registerLearnerIdentitySyncHandler,
   registerSessionHeartbeatHandler,
@@ -52,7 +53,8 @@ export async function resolveLessonCourseId(
   try {
     const lesson = await lessonRepo.getLessonById(lessonId);
     return lesson?.courseId || null;
-  } catch {
+  } catch (error: unknown) {
+    AppLogger.warn('SupabaseLearnerRepository', 'Failed to resolve lesson courseId', error);
     return null;
   }
 }
@@ -1284,8 +1286,9 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
           });
           if (typeof feedback?.correctOption === 'string') correctOption = feedback.correctOption;
           if (typeof feedback?.explanation === 'string' && feedback.explanation) explanation = feedback.explanation;
-        } catch {
+        } catch (error: unknown) {
           // Scoring has already committed. Keep that result usable.
+          AppLogger.warn('SupabaseLearnerRepository', 'Mistake feedback lookup failed after scoring commit', error);
         }
       }
       const result: SubmitAnswerAttemptResult = {

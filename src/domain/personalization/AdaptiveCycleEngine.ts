@@ -175,11 +175,16 @@ function findWeakestSkill(
 
 function resolveActiveNode(roadmap: LearningPath | null | undefined): LearningPathNode | null {
   if (!roadmap || roadmap.nodes.length === 0) return null;
+  const highestCompleted = [...roadmap.nodes]
+    .filter((n) => !n.isReinforcement && !n.isOptional && n.status === 'completed')
+    .sort((a, b) => a.order - b.order)
+    .at(-1);
   return (
     roadmap.nodes.find((n) => n.id === roadmap.activeNodeId) ||
     roadmap.nodes.find(
       (n) => n.status === 'reinforcement' || n.status === 'available' || n.status === 'in_progress'
     ) ||
+    highestCompleted ||
     roadmap.nodes[0]
   );
 }

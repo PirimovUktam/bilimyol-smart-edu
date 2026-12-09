@@ -720,7 +720,7 @@ describe('W4-B1 Canonical Regression Suite (FIX-P1-36, FIX-P1-37, FIX-P1-42, FIX
       const dartFeatureFiles = collectFilesRecursively(path.join(REPO_ROOT, 'mobile/lib/features'), ['.dart']);
       for (const file of dartFeatureFiles) {
         const src = fs.readFileSync(file, 'utf8');
-        if (/import\s+['"][^'"]*(?:data\/|core\/config\/supabase_config\.dart)/.test(src)) {
+        if (/import\s+['"](?:package:supabase_flutter\/|[^'"]*(?:data\/|core\/config\/supabase_config\.dart))/.test(src)) {
           violations.push(path.relative(REPO_ROOT, file));
         }
       }

@@ -10,6 +10,7 @@ import {
 import { useCourseStore } from '@/app/store/useCourseStore';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { resolveNextLearningLesson } from '@/app/router/lessonResolution';
+import { readRouteFromParts, type AppView } from './routeParsing';
 import {
   adoptPreloadedInteractiveLessonView,
   getCompletedWorkspaceBootstrapLearnerId,
@@ -181,23 +182,6 @@ const StableNavbarSlot = (props: NavbarRouteProps) => {
   );
 };
 
-const views = [
-  'pitch', 'demo', 'tour', 'course-selection', 'onboarding', 'placement', 'knowledge-map',
-  'roadmap', 'lesson', 'dashboard', 'ai-tutor', 'progress', 'login', 'register',
-  'forgot-password', 'reset-password', 'callback', 'profile', 'admin', 'welcome',
-] as const;
-
-type AppView = typeof views[number];
-
-const readRouteFromParts = (pathname: string, search: string, hash: string) => {
-  const path = pathname.toLowerCase().slice(1);
-  const params = new URLSearchParams(search);
-  const candidates = [path, params.get('view'), hash.slice(1).toLowerCase()];
-  const view = candidates.find((candidate): candidate is AppView =>
-    views.some((supported) => supported === candidate),
-  ) ?? 'welcome';
-  return { view, lessonId: view === 'lesson' ? params.get('lessonId') : null };
-};
 
 const readRoute = () =>
   readRouteFromParts(window.location.pathname, window.location.search, window.location.hash);

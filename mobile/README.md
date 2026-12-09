@@ -17,8 +17,8 @@ Android SDK.
 ```powershell
 cd mobile
 flutter pub get
-flutter analyze      # No issues found
-flutter test         # 69/69 passed
+flutter analyze --fatal-infos   # No issues found
+flutter test --coverage         # 750+ tests (>= 87% LCOV floor enforced in CI)
 flutter run          # qurilma/emulyatorda
 ```
 
@@ -55,10 +55,10 @@ flutter run --dart-define-from-file=supabase_env.json
 
 | Fan | Ko‘nikmalar | Darslar |
 |---|---|---|
-| Matematika | Algebra, Tenglamalar, Funksiyalar, Grafiklar | 3 |
-| Ingliz tili | Vocabulary, Grammar, Listening, Reading | 3 |
-| IT & Kodlash | Python, Veb dasturlash | 2 |
-| Mantiq | Boshqotirmalar, Qonuniyatlar | 2 |
+| Matematika | Algebra, Tenglamalar, Funksiyalar, Grafiklar | 10 |
+| Ingliz tili | Vocabulary, Grammar, Listening, Reading | 33 |
+| IT & Kodlash | Python, Veb dasturlash | 8 |
+| Mantiq | Boshqotirmalar, Qonuniyatlar | 7 |
 
 Har bir fan uchun diagnostika savollari, yo‘l xaritasi va mustahkamlash
 mashqlari mavjud.
@@ -74,12 +74,12 @@ mashqlari mavjud.
 4. **Bilim xaritasi** — zaif ko‘nikma ogohlantirish bilan ko‘rsatiladi.
 5. **Yo‘l xaritasi** — adaptiv bosqichlar; zaif mavzu mustahkamlashga tushadi.
 6. **Dars** — nazariya, formula, interaktiv savol. Ataylab **xato javob**
-   tanlang: Yo‘lchi AI oynasi tanlangan javob, **to‘g‘ri javob**, sabab va
-   remediativ qadamni ko‘rsatadi.
+   tanlang: Yo‘lchi AI oynasi tanlangan javobni tahlil qilib, to‘g‘ri javobni
+   spoyler qilmasdan sabab va yo‘naltiruvchi (remediativ) qadamni ko‘rsatadi.
 7. **Mustahkamlash** — to‘g‘ri javob bering; bal va XP yangilanadi.
 8. **Dashboard** — kunlik maqsad, streak, XP va keyingi qadam.
-9. **Demo Reset** — dashboard yuqorisidagi qora panel orqali holatni istalgan
-   vaqtda qayta boshlang.
+9. **Demo Reset** — faqat non-production Demo rejimida profil yoki demo
+   boshqaruvi orqali holatni qayta boshlang.
 
 ---
 
@@ -107,6 +107,6 @@ lib/
 
 ## Sifat holati
 
-- `flutter analyze` — 0 xato, 0 ogohlantirish.
-- `flutter test` — 69/69 test o‘tadi.
-- `flutter build apk --release` — muvaffaqiyatli.
+- `flutter analyze --fatal-infos` — 0 xato, 0 ogohlantirish.
+- `flutter test --coverage` — CI `3.47.9` `stable` kanalida to‘liq suite (`>= 87%` LCOV chegarasi bilan) tekshiriladi.
+- Imzolangan Android/iOS production release `mobile/android/key.properties` va real signing credential'lariga bog‘liq (`FIX-P0-26`).

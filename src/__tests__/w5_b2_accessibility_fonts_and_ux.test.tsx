@@ -193,7 +193,10 @@ describe('W5-B2 Web Accessibility, Self-Hosted Fonts & UX Parity', () => {
     const pitchSrc = readFileSync(resolve(ROOT, 'src/features/pitch/PitchShowcaseView.tsx'), 'utf8');
 
     expect(loginSrc).toMatch(/min-h-11|min-h-\[44px\]/);
-    expect(onboardingSrc).toMatch(/<summary[^>]*min-h-11/);
+    // FIX-P3-01 expanded Goal/Daily Time out of <details>; both selects retain >= 44px touch targets.
+    expect(onboardingSrc).not.toContain('<details');
+    expect(onboardingSrc).toMatch(/id="start-goal"[\s\S]*?min-h-11/);
+    expect(onboardingSrc).toMatch(/id="start-minutes"[\s\S]*?min-h-11/);
     // Dashboard play buttons must use size-11 (44x44), never size-8 (32x32)
     expect(dashboardSrc).not.toMatch(/grid size-8\b[^>]*rounded-full/);
     expect(dashboardSrc).toMatch(/grid size-11\b[^>]*rounded-full/);

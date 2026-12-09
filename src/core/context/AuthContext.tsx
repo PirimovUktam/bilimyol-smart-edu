@@ -28,6 +28,7 @@ import {
 import { isDemoRuntimeActive, isWebDemoModeAllowed, setDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import { clearTutorHistory } from '@/core/runtime/tutorHistory';
 import { purgeUserScopedBrowserStorage } from '@/core/runtime/userStoragePurge';
+import { AppLogger } from '@/core/runtime/appLogger';
 import { authError } from '@/core/utils/authErrors';
 import { parseAuthCallbackLocation, type ParsedAuthCallbackParams } from '@/core/utils/authCallback';
 import {
@@ -711,6 +712,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   ): Promise<{ error: Error | null; requiresEmailConfirmation?: boolean }> => {
     if (signingOut.current !== null) return { error: staleActionError() };
     if (!isSupabaseConfigured) return { error: new LocalizedError('errors.unavailable') };
+    if (password.trim().length < 8) return { error: new LocalizedError('auth.shortPassword') };
 
     const client = await getClient();
     const normalizedEmail = email.trim().toLowerCase();
@@ -871,7 +873,8 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         redirectTo: `${window.location.origin}/reset-password`,
       });
       return { error: error ? authError(error, 'errors.recoveryRequest') : null };
-    } catch {
+    } catch (err) {
+      AppLogger.warn('AuthContext', 'Unexpected password reset request error', err);
       return { error: new LocalizedError('errors.recovery') };
     }
   }, []);
@@ -888,7 +891,8 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         },
       });
       return { error: error ? authError(error, 'errors.auth') : null };
-    } catch {
+    } catch (err) {
+      AppLogger.warn('AuthContext', 'Unexpected confirmation resend error', err);
       return { error: new LocalizedError('auth.resendFailed') };
     }
   }, []);
@@ -900,7 +904,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     if (!isSupabaseConfigured || !recoveryId || recoveryId !== activeUserId.current) {
       return { error: new LocalizedError('errors.recoveryRequired') };
     }
-    if (newPassword.trim().length < 6) {
+    if (newPassword.trim().length < 8) {
       return { error: new LocalizedError('auth.shortPassword') };
     }
     try {
@@ -918,7 +922,8 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       recordClearedRecovery(recoveryId, activeSessionRef.current);
       setRecoveryUser(null);
       return { error: null };
-    } catch {
+    } catch (err) {
+      AppLogger.warn('AuthContext', 'Unexpected password update error', err);
       return {
         error:
           signingOut.current !== null || recoveryId !== activeUserId.current
@@ -999,6 +1004,14 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
           : { pathname: '/callback', search: '', hash: '' });
 
       const parsed: ParsedAuthCallbackParams = parseAuthCallbackLocation(targetLocation);
+      const scrubBrowserCallbackParams = () => {
+        if (locationOverride || parsed.kind === 'empty' || typeof window === 'undefined') return;
+        if (typeof window.history?.replaceState === 'function') {
+          const cleanPath =
+            targetLocation.pathname && targetLocation.pathname !== '/' ? targetLocation.pathname : '/callback';
+          window.history.replaceState(null, '', cleanPath);
+        }
+      };
 
       if (parsed.kind === 'error') {
         const detail = `${parsed.errorCode ?? ''} ${parsed.error ?? ''} ${parsed.errorDescription ?? ''}`.toLowerCase();
@@ -1008,14 +1021,21 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
             : detail.includes('invalid') || detail.includes('malformed')
               ? 'malformed'
               : 'failed';
+        AppLogger.warn(
+          'AuthContext',
+          `Auth callback returned OAuth/GoTrue error (${reason})`,
+          parsed.errorCode ?? parsed.error ?? 'callback_error',
+        );
+        scrubBrowserCallbackParams();
         return {
           status: 'error',
           reason,
-          ...(parsed.errorDescription ? { message: parsed.errorDescription } : {}),
         };
       }
 
       if (parsed.kind === 'malformed') {
+        AppLogger.warn('AuthContext', 'Auth callback received malformed URL parameters');
+        scrubBrowserCallbackParams();
         return { status: 'error', reason: 'malformed' };
       }
 
@@ -1093,7 +1113,9 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
               if (error || !data?.session?.user) {
                 const msg = error?.message ?? '';
                 const reason = /expired/i.test(msg) ? 'expired' : 'failed';
-                return { status: 'error', reason, ...(msg ? { message: msg } : {}) };
+                AppLogger.warn('AuthContext', 'PKCE code exchange failed', error);
+                cleanUrlParams();
+                return { status: 'error', reason };
               }
               resolvedSession = data.session;
             } else if (parsed.kind === 'otp_hash' && parsed.tokenHash && parsed.type) {
@@ -1104,7 +1126,9 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
               if (error || !data?.session?.user) {
                 const msg = error?.message ?? '';
                 const reason = /expired/i.test(msg) ? 'expired' : 'failed';
-                return { status: 'error', reason, ...(msg ? { message: msg } : {}) };
+                AppLogger.warn('AuthContext', 'OTP token verification failed', error);
+                cleanUrlParams();
+                return { status: 'error', reason };
               }
               resolvedSession = data.session;
             } else if (parsed.kind === 'implicit_tokens' && parsed.accessToken && parsed.refreshToken) {
@@ -1115,7 +1139,9 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
               if (error || !data?.session?.user) {
                 const msg = error?.message ?? '';
                 const reason = /expired/i.test(msg) ? 'expired' : 'failed';
-                return { status: 'error', reason, ...(msg ? { message: msg } : {}) };
+                AppLogger.warn('AuthContext', 'Implicit callback session failed', error);
+                cleanUrlParams();
+                return { status: 'error', reason };
               }
               resolvedSession = data.session;
             }

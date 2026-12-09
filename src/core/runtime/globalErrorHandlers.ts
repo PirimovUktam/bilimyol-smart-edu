@@ -1,3 +1,5 @@
+import { AppLogger } from './appLogger';
+
 const PRELOAD_RECOVERY_STORAGE_KEY = 'bilimyol_vite_preload_recovered';
 export const PRELOAD_RECOVERY_COOLDOWN_MS = 15_000;
 
@@ -62,21 +64,22 @@ export function installGlobalErrorHandlers(options?: GlobalErrorHandlerOptions):
     } catch {
       alreadyRecovered = true;
     }
-    console.error('[GlobalErrorBoundary] vite:preloadError intercepted', {
+    AppLogger.error(
+      'GlobalErrorBoundary',
+      `vite:preloadError intercepted (alreadyRecovered=${String(alreadyRecovered)})`,
       routeKey,
-      alreadyRecovered,
-    });
+    );
     if (!alreadyRecovered) {
       reload();
     }
   };
 
   const onWindowError = (event: ErrorEvent) => {
-    console.error('[GlobalErrorBoundary] Uncaught window error:', event.message);
+    AppLogger.error('GlobalErrorBoundary', 'Uncaught window error', event.error ?? event.message);
   };
 
   const onUnhandledRejection = (event: PromiseRejectionEvent) => {
-    console.error('[GlobalErrorBoundary] Unhandled promise rejection:', event.reason);
+    AppLogger.error('GlobalErrorBoundary', 'Unhandled promise rejection', event.reason);
   };
 
   win.addEventListener('vite:preloadError', onPreloadError);

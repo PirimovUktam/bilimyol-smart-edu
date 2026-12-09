@@ -985,7 +985,7 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
               className="px-6 py-3.5 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/30 text-white font-bold flex items-center gap-2 text-sm transition-colors backdrop-blur-md"
             >
               <ExternalLink className="w-4 h-4" />
-              GitHub Repozitoriyasi (Open Source)
+              GitHub Repozitoriyasi
             </a>
           </div>
         </section>

@@ -5,6 +5,7 @@ import '../core/audio/lesson_audio_controller.dart';
 import '../core/auth/demo_session.dart';
 import '../core/config/app_version_config.dart';
 import '../core/config/supabase_config.dart';
+import '../core/errors/app_logger.dart';
 import '../core/l10n/app_strings.dart';
 import '../core/storage/local_storage_service.dart';
 import '../core/utils/attempt_uuid.dart';

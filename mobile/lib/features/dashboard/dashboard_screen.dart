@@ -114,16 +114,77 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
     return Scaffold(
       appBar: AppBar(
         toolbarHeight: appBarTextScale > 1.35 ? 68 : null,
+        titleSpacing: appBarTextScale > 1.35 ? 12 : null,
         title: const BilimYolLogo(size: 30, showSubtitle: false),
         actions: [
-          IconButton(
-            icon: Icon(Icons.swap_horiz_rounded, color: c.ink),
-            tooltip: s.switchSubjectTooltip,
-            constraints: const BoxConstraints(minWidth: 48, minHeight: 48),
-            onPressed: () {
-              ScaffoldMessenger.of(context).clearSnackBars();
-              context.go('/courses');
-            },
+          Padding(
+            padding: const EdgeInsets.only(right: 8),
+            child: Tooltip(
+              message: s.switchSubjectTooltip,
+              child: TextButton(
+                key: const ValueKey('dashboard_subject_switch_chip'),
+                style: TextButton.styleFrom(
+                  foregroundColor: c.ink,
+                  backgroundColor: c.paper,
+                  padding: EdgeInsets.symmetric(
+                    horizontal: appBarTextScale > 1.35 ? 8 : 10,
+                    vertical: appBarTextScale > 1.35 ? 4 : 6,
+                  ),
+                  minimumSize: const Size(48, 48),
+                  tapTargetSize: MaterialTapTargetSize.padded,
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(999),
+                    side: BorderSide(color: c.hairline),
+                  ),
+                ),
+                onPressed: () {
+                  ScaffoldMessenger.of(context).clearSnackBars();
+                  context.go('/courses');
+                },
+                child: appBarTextScale > 1.35
+                    ? Column(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Icon(
+                            Icons.swap_horiz_rounded,
+                            size: 16,
+                            color: c.brand,
+                          ),
+                          Text(
+                            s.subjectChipCompactLabel,
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: AppTypography.ui(
+                              fontSize: 10,
+                              fontWeight: FontWeight.w700,
+                              color: c.ink,
+                            ),
+                          ),
+                        ],
+                      )
+                    : Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Icon(
+                            Icons.swap_horiz_rounded,
+                            size: 18,
+                            color: c.brand,
+                          ),
+                          const SizedBox(width: 4),
+                          Text(
+                            s.subjectChipLabel,
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: AppTypography.ui(
+                              fontSize: 12,
+                              fontWeight: FontWeight.w700,
+                              color: c.ink,
+                            ),
+                          ),
+                        ],
+                      ),
+              ),
+            ),
           ),
         ],
       ),

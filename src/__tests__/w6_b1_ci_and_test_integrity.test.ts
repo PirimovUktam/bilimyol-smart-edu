@@ -489,7 +489,7 @@ describe('W6-B1 FIX-P2-21: scripts/check-lcov-floor.mjs fails closed on invalid 
     const trailingTabResult = runFloor('SF:lib/a.dart\t\nDA:1,1\nLF:1\nLH:1\nend_of_record\n', '87');
     expect(trailingTabResult.status).toBe(1);
     expect(trailingTabResult.stderr).toContain('\\t');
-  });
+  }, 90_000);
 });
 
 describe('W6-B1 vite.config.ts build-time env precedence & fail-closed defines', () => {

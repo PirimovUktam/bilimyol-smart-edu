@@ -4,7 +4,8 @@
   "title": "Birlashtirish va olib tashlash",
   "objective": "Qo‘shish va ayirishni predmetlar bilan ko‘rsatib, ifodaga aylantirish.",
   "language": "uz",
-  "reviewStatus": "draft",
+  "reviewStatus": "approved",
+  "mediaRecordingStatus": "storyboard_and_captions_approved_pending_video",
   "durationSeconds": 40,
   "sourceIds": [],
   "scenes": [

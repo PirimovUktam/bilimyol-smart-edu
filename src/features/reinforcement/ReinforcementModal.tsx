@@ -1,4 +1,5 @@
 import { useTranslation } from '@/core/locales/useTranslation';
+import { AppLogger } from '@/core/runtime/appLogger';
 import React, { useEffect, useRef, useState } from 'react';
 import { shallow } from 'zustand/vanilla/shallow';
 
@@ -67,6 +68,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
   const [feedbackState, setFeedbackState] = useState<'answering' | 'success' | 'incorrect'>('answering');
   const [scoreTransition, setScoreTransition] = useState<{ oldScore: number; newScore: number; xpAwarded?: number } | null>(null);
   const [failureFeedback, setFailureFeedback] = useState<{ correctOption?: string; explanation?: string } | null>(null);
+  const [localSubmitError, setLocalSubmitError] = useState<string | null>(null);
   const unlockTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const isMountedRef = useRef(false);
   const isOpenRef = useRef(isOpen);
@@ -114,6 +116,15 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
     return [...copy.slice(shift), ...copy.slice(0, shift)];
   }, [question.id, question.orderedTokens, isServerSanitized]);
 
+  const clearFeedbackOnEdit = () => {
+    setFeedbackState('answering');
+    setFailureFeedback(null);
+    setLocalSubmitError(null);
+    if (useRoadmapStore.getState().error !== null) {
+      useRoadmapStore.setState({ error: null });
+    }
+  };
+
   useEffect(() => {
     activeModalCycleRef.current += 1;
     clearUnlockTimer();
@@ -127,6 +138,10 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
       setFeedbackState('answering');
       setScoreTransition(null);
       setFailureFeedback(null);
+      setLocalSubmitError(null);
+      if (useRoadmapStore.getState().error !== null) {
+        useRoadmapStore.setState({ error: null });
+      }
     }
     return () => {
       clearUnlockTimer();
@@ -146,15 +161,13 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
 
   const handleSelectMatchLeft = (pairId: string) => {
     if (isUpdating) return;
-    setFeedbackState('answering');
-    setFailureFeedback(null);
+    clearFeedbackOnEdit();
     setSelectedMatchLeft((prev) => (prev === pairId ? null : pairId));
   };
 
   const handleSelectMatchRight = (rightPairId: string) => {
     if (isUpdating) return;
-    setFeedbackState('answering');
-    setFailureFeedback(null);
+    clearFeedbackOnEdit();
     if (!selectedMatchLeft) {
       const owner = Object.entries(matchedPairs).find(([, r]) => r === rightPairId)?.[0];
       if (owner) {
@@ -175,6 +188,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
 
   const handleSubmit = async () => {
     if (!canSubmit || isUpdating) return;
+    setLocalSubmitError(null);
 
     const reinforcementNodeId =
       explicitReinforcementNodeId ||
@@ -213,9 +227,15 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
         overrideAnswer,
         language,
       );
-    } catch {
+    } catch (err: unknown) {
+      AppLogger.warn('ReinforcementModal', 'Reinforcement submission failed or was cancelled', err);
       if (isStillActive()) {
         setFeedbackState('answering');
+        const isAbort = err instanceof Error && err.name === 'AbortError';
+        const fallbackMessage = isAbort
+          ? t('assessment.reinforcementCancelled')
+          : `${t('assessment.notSaved').replace(/:+\s*$/, '')}${t('assessment.retrySuffix')}`;
+        setLocalSubmitError(fallbackMessage);
       }
       return;
     }
@@ -375,8 +395,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                     value={textInput}
                     onChange={(e) => {
                       setTextInput(e.target.value);
-                      setFeedbackState('answering');
-                      setFailureFeedback(null);
+                      clearFeedbackOnEdit();
                     }}
                     placeholder={t(
                       courseId === 'course_eng_01' ? 'lesson.answerPlaceholder' : 'lesson.answerPlaceholderGeneric',
@@ -393,8 +412,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                     value={textInput}
                     onChange={(e) => {
                       setTextInput(e.target.value);
-                      setFeedbackState('answering');
-                      setFailureFeedback(null);
+                      clearFeedbackOnEdit();
                     }}
                     placeholder={t(
                       courseId === 'course_eng_01'
@@ -422,13 +440,14 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                               type="checkbox"
                               checked={checked}
                               disabled={isUpdating}
-                              onChange={() =>
+                              onChange={() => {
+                                clearFeedbackOnEdit();
                                 setCheckedRubricIds((prev) =>
                                   prev.includes(crit.id)
                                     ? prev.filter((id) => id !== crit.id)
                                     : [...prev, crit.id],
-                                )
-                              }
+                                );
+                              }}
                             />
                             <span>{language === 'ru' && crit.labelRu ? crit.labelRu : crit.labelUz}</span>
                           </label>
@@ -518,8 +537,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                         onClick={() => {
                           setMatchedPairs({});
                           setSelectedMatchLeft(null);
-                          setFeedbackState('answering');
-                          setFailureFeedback(null);
+                          clearFeedbackOnEdit();
                         }}
                         className="min-h-11"
                       >
@@ -535,7 +553,10 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                       <button
                         key={`${sIdx}-${pos}`}
                         type="button"
-                        onClick={() => setPickedTokenIndices((prev) => prev.filter((_, i) => i !== pos))}
+                        onClick={() => {
+                          setPickedTokenIndices((prev) => prev.filter((_, i) => i !== pos));
+                          clearFeedbackOnEdit();
+                        }}
                         className="min-h-11 cursor-pointer rounded-lg border border-brand/40 bg-brand/15 px-3 py-1 text-xs font-bold text-brand-dark"
                       >
                         {shuffledOrder[sIdx]?.token}
@@ -550,7 +571,10 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                           key={`${item.idx}-${item.token}`}
                           type="button"
                           disabled={picked || isUpdating}
-                          onClick={() => setPickedTokenIndices((prev) => [...prev, sIdx])}
+                          onClick={() => {
+                            setPickedTokenIndices((prev) => [...prev, sIdx]);
+                            clearFeedbackOnEdit();
+                          }}
                           className={`min-h-11 cursor-pointer rounded-lg border px-3 py-1.5 text-xs font-bold ${
                             picked ? 'border-hairline bg-sand text-slatefine opacity-45' : 'border-hairline bg-paper text-ink hover:bg-sand'
                           }`}
@@ -591,8 +615,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                         aria-pressed={isSelected}
                         onClick={() => {
                           setSelectedIdx(idx);
-                          setFeedbackState('answering');
-                          setFailureFeedback(null);
+                          clearFeedbackOnEdit();
                         }}
                         disabled={isUpdating}
                         className={`p-4 rounded-xl border text-left font-mono font-bold text-sm transition-all cursor-pointer flex items-center justify-between ${
@@ -657,8 +680,12 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                   </div>
                 </div>
               )}
-              {submissionError && (
-                <div role="alert" className="p-3 bg-coral/5 border border-coral/25 rounded-xl text-xs font-mono font-bold text-coral">{t('assessment.notSaved')}{' '}{submissionError}{' '}{t('assessment.retrySuffix')}</div>
+              {(localSubmitError || submissionError) && (
+                <div role="alert" className="p-3 bg-coral/5 border border-coral/25 rounded-xl text-xs font-mono font-bold text-coral">
+                  {localSubmitError
+                    ? localSubmitError
+                    : `${t('assessment.notSaved')} ${submissionError} ${t('assessment.retrySuffix')}`}
+                </div>
               )}
 
               {/* Action Buttons */}

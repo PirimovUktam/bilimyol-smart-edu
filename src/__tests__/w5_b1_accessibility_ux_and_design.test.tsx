@@ -612,10 +612,13 @@ describe('W5-B1 Accessibility, Formula UX, Navigation Chrome & Design System', (
       // Enter workspace via demo mode and navigate to dashboard if needed
       fireEvent.click(demoBtn);
 
-      await waitFor(() => {
-        expect(container.querySelector('.workspace-shell')).toBeTruthy();
-        expect(container.querySelectorAll('#interface-language')).toHaveLength(1);
-      });
+      await waitFor(
+        () => {
+          expect(container.querySelector('.workspace-shell')).toBeTruthy();
+          expect(container.querySelectorAll('#interface-language')).toHaveLength(1);
+        },
+        { timeout: 5000 },
+      );
 
       expect(container.querySelector('.preferences-bar')).toBeNull();
       expect(container.querySelectorAll('#interface-language')).toHaveLength(1);

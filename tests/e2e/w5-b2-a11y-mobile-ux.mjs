@@ -127,8 +127,12 @@ try {
   await page.getByRole('button', { name: /Matematika fanini tanlash/ }).click();
   await page.getByRole('heading', { name: /O‘rganish rejangizni sozlang/ }).waitFor({ state: 'visible' });
 
-  const summaryBox = await page.locator('details summary').first().boundingBox();
-  assert(summaryBox && summaryBox.height >= 44, `Onboarding summary height must be >= 44px, got ${JSON.stringify(summaryBox)}`);
+  const detailsCount = await page.locator('details').count();
+  assert(detailsCount === 0, `FIX-P3-01: Onboarding Goal/Daily Time must be expanded without <details>, got ${detailsCount}`);
+  const goalBox = await page.locator('#start-goal').boundingBox();
+  const minutesBox = await page.locator('#start-minutes').boundingBox();
+  assert(goalBox && goalBox.height >= 44, `Onboarding #start-goal height must be >= 44px, got ${JSON.stringify(goalBox)}`);
+  assert(minutesBox && minutesBox.height >= 44, `Onboarding #start-minutes height must be >= 44px, got ${JSON.stringify(minutesBox)}`);
 
   await page.getByRole('radio', { name: /Asoslarini bilaman/ }).check();
   const primarySubmit = page.locator('form button[type="submit"]');

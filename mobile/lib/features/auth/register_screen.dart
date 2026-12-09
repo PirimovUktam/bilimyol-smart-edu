@@ -6,6 +6,7 @@ import 'package:go_router/go_router.dart';
 
 import '../../app/providers.dart';
 import '../../core/auth/auth_error_message.dart';
+import '../../core/errors/app_logger.dart';
 import '../../core/l10n/app_strings.dart';
 import '../../core/theme/app_semantic_colors.dart';
 import '../../core/theme/app_typography.dart';
@@ -162,8 +163,8 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
       return;
     }
 
-    if (password.length < 6) {
-      _setError(s.shortPassword6Error);
+    if (password.trim().length < 8) {
+      _setError(s.shortPassword8Error);
       return;
     }
 
@@ -229,7 +230,8 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
         setState(() => _isLoading = false);
         context.go('/courses');
       }
-    } catch (e) {
+    } catch (e, stackTrace) {
+      AppLogger.warn('RegisterScreen', 'Registration failed', e, stackTrace);
       if (mounted) {
         setState(() => _isLoading = false);
         _setError(authErrorMessage(e, strings: s));
@@ -483,7 +485,7 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
                           ),
                           decoration: InputDecoration(
                             labelText: s.registerPasswordLabel,
-                            hintText: s.passwordMin6Hint,
+                            hintText: s.passwordMin8Hint,
                             prefixIcon: Icon(
                               Icons.lock_outline_rounded,
                               size: 18,

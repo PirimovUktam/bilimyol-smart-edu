@@ -1,4 +1,5 @@
 import { translate, useTranslation } from '@/core/locales/useTranslation';
+import { AppLogger } from '@/core/runtime/appLogger';
 import React, { memo, useCallback, useEffect, useRef, useState, useTransition } from 'react';
 import {
   ShieldAlert,
@@ -800,7 +801,8 @@ export const AdminDashboardView: React.FC = () => {
         reinforcementExercise: details.reinforcementExercise,
       });
       setShowLessonModal(true);
-    } catch {
+    } catch (err) {
+      AppLogger.warn('AdminDashboardView', 'Failed to load lesson details for editing', err);
       setStatusMsg({ text: t('admin.loadFailed'), isError: true });
     } finally {
       setEditingLesson(false);

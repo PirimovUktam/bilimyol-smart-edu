@@ -1324,7 +1324,7 @@
     {
       "id": "lesson_math_expressions_intro",
       "nodeId": "node_math_expressions",
-      "skillId": "skill_math_algebra",
+      "skillId": "skill_math_expressions",
       "title": "Harfli ifodalar va qavslar",
       "checkpointCount": 5,
       "requiresMastery": true,

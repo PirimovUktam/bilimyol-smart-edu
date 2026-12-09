@@ -12,6 +12,8 @@ import { readTutorHistory, writeTutorHistory, type TutorMessage } from '@/core/r
 import { aiTutorClient, GeminiAIServiceError } from '@/app/services/aiTutorClient';
 import type { AITutorTelemetry, GeneratedQuestionResponse } from '@/domain/services/IAITutorService';
 import type { SubmitAnswerAttemptResult } from '@/domain/repositories/ILearnerRepository';
+import { getLocalizedCourseTitle } from '@/domain/entities/Course';
+import { getLocalizedNodeTitle } from '@/domain/entities/LearningPathNode';
 import { getLocalizedSkillName } from '@/domain/entities/Skill';
 import type { MessageKey } from '@/core/locales/messages';
 import { YolchiMessageBubble, YolchiTypingIndicator } from '@/features/ai-tutor/YolchiMessageBubble';
@@ -82,7 +84,14 @@ export function YolchiAIChatView({ onStartLesson }: { onStartLesson: () => void 
   const activeStepQuestion = activeLesson?.steps[lessonStepIndex]?.interactiveQuestion;
   const node = path?.courseId === courseId ? path?.nodes.find((item) => item.id === path.activeNodeId) : null;
   const skillId = activeLesson?.skillId ?? node?.skillId;
-  const topic = activeLesson?.title ?? node?.title;
+  const localizedLessonTitle = activeLesson
+    ? (language === 'ru' && activeLesson.titleRu ? activeLesson.titleRu : activeLesson.title)
+    : undefined;
+  const topic = localizedLessonTitle ?? (node ? getLocalizedNodeTitle(node, language) : undefined);
+  const localizedCourseTitle = course ? getLocalizedCourseTitle(course, language) : undefined;
+  const localizedQuestionPrompt = activeStepQuestion
+    ? (language === 'ru' && activeStepQuestion.textRu ? activeStepQuestion.textRu : activeStepQuestion.text)
+    : undefined;
   const score = courseId && skillId ? learner?.scoresByCourse[courseId]?.[skillId]?.score : undefined;
   const resolveSkillLabel = (rawSkillId: string): string => {
     const matched = activeCourseSkills.find((s) => s.id === rawSkillId);
@@ -118,14 +127,14 @@ export function YolchiAIChatView({ onStartLesson }: { onStartLesson: () => void 
         key={conversation}
         conversation={conversation}
         courseId={courseId}
-        courseTitle={course?.title}
+        courseTitle={localizedCourseTitle}
         skillId={skillId}
         skillName={skillName}
         lessonId={activeLesson?.id ?? node?.targetLessonId}
         topic={topic}
         score={score}
         questionId={activeStepQuestion?.id || undefined}
-        questionPrompt={activeStepQuestion?.text}
+        questionPrompt={localizedQuestionPrompt}
         questionSkillId={activeStepQuestion?.skillId}
         recentMistakes={recentMistakes}
         isDemoMode={isDemoMode}

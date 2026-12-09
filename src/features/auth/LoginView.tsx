@@ -5,6 +5,7 @@ import { AlertCircle, ArrowRight, Play } from 'lucide-react';
 import { useAuth } from '@/core/context/useAuth';
 import { isRemoteBackendConfigured } from '@/app/config/runtimeStatus';
 import { isWebDemoModeAllowed } from '@/core/runtime/demoRuntime';
+import { AppLogger } from '@/core/runtime/appLogger';
 import { Button } from '@/presentation/components/Button';
 import { PasswordInput } from '@/presentation/components/PasswordInput';
 import { AuthLayout } from './AuthLayout';
@@ -31,7 +32,8 @@ export function LoginView({ onNavigateRegister, onNavigateForgotPassword }: Logi
     try {
       const result = await signIn(email.trim(), password);
       if (result.error) setError(result.error);
-    } catch {
+    } catch (err) {
+      AppLogger.warn('LoginView', 'Unexpected sign-in error', err);
       setError(new LocalizedError('errors.auth'));
     } finally {
       setIsSubmitting(false);

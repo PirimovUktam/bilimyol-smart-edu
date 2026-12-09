@@ -3,6 +3,7 @@ import { useTranslation } from '@/core/locales/useTranslation';
 import { useState, type FormEvent } from 'react';
 import { ArrowLeft, CheckCircle2 } from 'lucide-react';
 import { useAuth } from '@/core/context/useAuth';
+import { AppLogger } from '@/core/runtime/appLogger';
 import { Button } from '@/presentation/components/Button';
 import { PasswordInput } from '@/presentation/components/PasswordInput';
 import { SectionState } from '@/presentation/components/SectionState';
@@ -21,13 +22,15 @@ export function ResetPasswordView({ onNavigateLogin }: { onNavigateLogin: () => 
   const submit = async (event: FormEvent) => {
     event.preventDefault();
     setError(null);
+    if (password.trim().length < 8) return setError(new LocalizedError('auth.shortPassword'));
     if (password !== confirmation) return setError(new LocalizedError('auth.mismatch'));
     setSubmitting(true);
     try {
       const result = await updatePassword(password);
       if (result.error) setError(result.error);
       else setDone(true);
-    } catch {
+    } catch (err: unknown) {
+      AppLogger.warn('ResetPasswordView', 'Password update threw unexpectedly', err);
       setError(new LocalizedError('errors.auth'));
     } finally {
       setSubmitting(false);
@@ -38,7 +41,8 @@ export function ResetPasswordView({ onNavigateLogin }: { onNavigateLogin: () => 
     try {
       if (shouldSignOutOnRecoveryExit({ isPasswordRecovery, done, hasSession: Boolean(session) })) await signOut();
       onNavigateLogin();
-    } catch {
+    } catch (err: unknown) {
+      AppLogger.warn('ResetPasswordView', 'Sign-out on recovery exit failed', err);
       setError(new LocalizedError('auth.logoutFailed'));
     }
   };
@@ -54,12 +58,12 @@ export function ResetPasswordView({ onNavigateLogin }: { onNavigateLogin: () => 
         <form onSubmit={submit} className="space-y-4">
           <div>
             <label htmlFor="reset-password" className="mb-1.5 block text-sm font-bold">{t('auth.newPassword')}</label>
-            <PasswordInput id="reset-password" value={password} minLength={6} required autoComplete="new-password"
+            <PasswordInput id="reset-password" value={password} minLength={8} required autoComplete="new-password"
               onChange={(event) => setPassword(event.target.value)} />
           </div>
           <div>
             <label htmlFor="reset-confirm" className="mb-1.5 block text-sm font-bold">{t('auth.confirmPassword')}</label>
-            <PasswordInput id="reset-confirm" value={confirmation} required autoComplete="new-password"
+            <PasswordInput id="reset-confirm" value={confirmation} minLength={8} required autoComplete="new-password"
               onChange={(event) => setConfirmation(event.target.value)} />
           </div>
           <Button type="submit" isLoading={submitting} className="w-full">{t('auth.savePassword')}</Button>
