@@ -19,8 +19,6 @@ import { hasStartedCourse } from '@/domain/personalization/learningStart';
 import { activeLearningTracker } from '@/core/services/ActiveLearningTracker';
 import { refreshWebPush } from '@/core/services/webPush';
 import { Button } from '@/presentation/components/Button';
-import { withMotionPreferences } from '@/presentation/components/withMotionPreferences';
-import { InteractiveLessonView } from '@/features/lesson/InteractiveLessonView';
 
 import { SectionState } from '@/presentation/components/SectionState';
 import { RouteErrorBoundary } from '@/presentation/components/RouteErrorBoundary';
@@ -81,7 +79,9 @@ const LazyKnowledgeMapView = lazy(() =>
 const LazyRoadmapView = lazyAnimated(() =>
   import('@/features/roadmap/RoadmapView').then((m) => m.RoadmapView)
 );
-const EagerInteractiveLessonView = withMotionPreferences(InteractiveLessonView);
+const LazyInteractiveLessonView = lazyAnimated(() =>
+  import('@/features/lesson/InteractiveLessonView').then((m) => m.InteractiveLessonView)
+);
 const LazyDashboardView = lazy(() =>
   import('@/features/dashboard/DashboardView').then((m) => ({ default: m.DashboardView }))
 );
@@ -374,7 +374,7 @@ export function AppRouter() {
           onEditPlan={() => navigate('onboarding', 'roadmap')}
           onStartPlacement={() => navigate('placement')} />;
       case 'lesson':
-        return lessonId ? <EagerInteractiveLessonView key={lessonId} lessonId={lessonId}
+        return lessonId ? <LazyInteractiveLessonView key={lessonId} lessonId={lessonId}
           onFinish={openRoadmap} onBackToRoadmap={openRoadmap} onStartLesson={startLesson} />
           : <div className="learning-page"><SectionState title={t('shell.lessonMissing')}
             description={t('shell.chooseLesson')} />

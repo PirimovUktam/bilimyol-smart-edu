@@ -10,7 +10,6 @@ import {
   AskTutorRequest,
   AskTutorResponse,
 } from './IAITutorService';
-import { DemoAITutorService } from './DemoAITutorService';
 import { isDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import { LocalizedError } from '@/core/locales/LocalizedError';
 import type { MessageKey } from '@/core/locales/messages';
@@ -42,12 +41,11 @@ const describeEdgeError = (status: number | null): MessageKey => {
 };
 
 export class GeminiAITutorService implements IAITutorService {
-  private fallbackService = new DemoAITutorService();
-
   async explainMistake(request: AIExplanationRequest): Promise<AIExplanationResponse> {
     const questionId = request.questionId?.trim() || undefined;
     if (isDemoRuntimeActive() || !isSupabaseConfigured) {
-      const fb = await this.fallbackService.explainMistake({
+      const { demoAITutorService } = await import('./DemoAITutorService');
+      const fb = await demoAITutorService.explainMistake({
         ...request,
         questionId: questionId ?? '',
       });
@@ -159,7 +157,8 @@ export class GeminiAITutorService implements IAITutorService {
 
   async generateLesson(request: GenerateLessonRequest): Promise<GeneratedLessonResponse> {
     if (isDemoRuntimeActive() || !isSupabaseConfigured) {
-      return this.fallbackService.generateLesson(request);
+      const { demoAITutorService } = await import('./DemoAITutorService');
+      return demoAITutorService.generateLesson(request);
     }
 
     try {
@@ -227,7 +226,8 @@ export class GeminiAITutorService implements IAITutorService {
     }
 
     if (isDemoRuntimeActive() || !isSupabaseConfigured) {
-      return this.fallbackService.askTutor({ ...request, questionId });
+      const { demoAITutorService } = await import('./DemoAITutorService');
+      return demoAITutorService.askTutor({ ...request, questionId });
     }
 
     try {
