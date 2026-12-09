@@ -1,7 +1,7 @@
 {
   "name": "bilimyol",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -14,14 +14,15 @@
     "validate:english": "node scripts/validate-english-curriculum.mjs",
     "validate:curricula": "node scripts/validate-all-curricula.mjs",
     "verify:english-media": "python scripts/verify-english-media.py",
+    "verify:schema-contract": "node scripts/verify-supabase-schema-contract.mjs",
     "test:e2e": "node tests/e2e/run.mjs && node tests/e2e/w4-b2-auth-callback-switch.mjs",
     "test:e2e:english-starter": "node tests/e2e/english-starter.mjs",
     "test:e2e:auth-forms": "node tests/e2e/run-auth-form-regression.mjs",
     "test:e2e:english-suite": "node tests/e2e/english-suite/run.mjs --screenshots-dir=artifacts/e2e/screenshots/english-suite",
     "test:e2e:demo-isolation": "node tests/e2e/w5-b3-demo-production-isolation.mjs",
     "test:e2e:supabase": "node tests/e2e/supabase.mjs",
-    "check:edge": "deno check --no-config --no-npm --no-lock supabase/functions/yolchi-tutor/fallbacks.ts supabase/functions/yolchi-tutor/index.ts supabase/functions/yolchi-tutor/learner-content.ts supabase/functions/yolchi-tutor/math-pilot.ts",
-    "test:edge": "deno test --no-config --no-npm --no-lock --allow-env --allow-read supabase/functions/yolchi-tutor/",
+    "check:edge": "deno check --config supabase/functions/yolchi-tutor/deno.json --lock supabase/functions/yolchi-tutor/deno.lock --frozen supabase/functions/yolchi-tutor/fallbacks.ts supabase/functions/yolchi-tutor/index.ts supabase/functions/yolchi-tutor/learner-content.ts supabase/functions/yolchi-tutor/math-pilot.ts",
+    "test:edge": "deno test --config supabase/functions/yolchi-tutor/deno.json --lock supabase/functions/yolchi-tutor/deno.lock --frozen --allow-env --allow-read supabase/functions/yolchi-tutor/",
     "preview": "vite preview"
   },
   "dependencies": {

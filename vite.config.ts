@@ -1,12 +1,25 @@
+import { execFileSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { defineConfig } from 'vitest/config';
 import { loadEnv, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
-import { fileURLToPath, URL } from 'url';
+import { fileURLToPath } from 'node:url';
 
-const ROOT_DIR = fileURLToPath(new URL('.', import.meta.url));
+function resolveConfigRootDir(): string {
+  try {
+    if (typeof import.meta.url === 'string' && import.meta.url.startsWith('file:')) {
+      return path.dirname(fileURLToPath(import.meta.url));
+    }
+  } catch {
+    // Vitest jsdom realm fallback
+  }
+  return process.cwd();
+}
+
+const ROOT_DIR = resolveConfigRootDir();
 const LESSON_SHARDS_VIRTUAL_ID = 'virtual:bilimyol-lesson-shards';
 const RESOLVED_LESSON_SHARDS_ID = '\0virtual:bilimyol-lesson-shards';
 const LESSON_SHARD_PREFIX = 'virtual:bilimyol-lesson-shard/';
@@ -149,6 +162,127 @@ function resolveEnvWithProdPrecedence(
   return typeof procVal === 'string' ? procVal : '';
 }
 
+function resolveAppVersion(rootDir: string): string {
+  try {
+    const pkg = JSON.parse(fs.readFileSync(path.resolve(rootDir, 'package.json'), 'utf8')) as {
+      version?: unknown;
+    };
+    const raw = typeof pkg.version === 'string' ? pkg.version.trim() : '';
+    if (raw && raw !== '0.0.0') return raw;
+  } catch {
+    // Fall back to canonical release version below.
+  }
+  return '1.0.0';
+}
+
+function resolveGitCommitSha(rootDir: string): string {
+  for (const envSha of [process.env.VERCEL_GIT_COMMIT_SHA, process.env.GITHUB_SHA]) {
+    if (typeof envSha === 'string' && /^[0-9a-f]{7,40}$/i.test(envSha.trim())) {
+      return envSha.trim().slice(0, 12).toLowerCase();
+    }
+  }
+  try {
+    const out = execFileSync('git', ['rev-parse', '--short=12', 'HEAD'], {
+      cwd: rootDir,
+      encoding: 'utf8',
+      stdio: ['ignore', 'pipe', 'ignore'],
+    }).trim();
+    if (/^[0-9a-f]{7,40}$/i.test(out)) return out.toLowerCase();
+  } catch {
+    // Non-git build container fallback.
+  }
+  return '0000000';
+}
+
+function resolveBuildTimestamp(): string {
+  const override = process.env.BILIMYOL_BUILD_TIME;
+  if (typeof override === 'string' && !Number.isNaN(Date.parse(override.trim()))) {
+    return new Date(Date.parse(override.trim())).toISOString();
+  }
+  return new Date().toISOString();
+}
+
+export function buildProjectPinnedMetaCsp(options: {
+  rawSupabaseUrl?: string;
+  allowLoopback?: boolean;
+  enforceHttpsUpgrade?: boolean;
+  inlineScriptSha256: string;
+}): string {
+  const trimmedUrl = (options.rawSupabaseUrl ?? '').trim();
+  const connectOrigins = ["'self'"];
+
+  const hostedMatch = /^https:\/\/([a-z0-9][a-z0-9-]*\.supabase\.co)\/?$/i.exec(trimmedUrl);
+  if (hostedMatch) {
+    const host = hostedMatch[1].toLowerCase();
+    connectOrigins.push(`https://${host}`, `wss://${host}`);
+  } else if (options.allowLoopback) {
+    const loopbackMatch = /^http:\/\/((?:127\.0\.0\.1|localhost):(\d{1,5}))\/?$/i.exec(trimmedUrl);
+    if (loopbackMatch) {
+      const port = Number(loopbackMatch[2]);
+      if (Number.isInteger(port) && port >= 1 && port <= 65535) {
+        const hostPort = loopbackMatch[1].toLowerCase();
+        connectOrigins.push(`http://${hostPort}`, `ws://${hostPort}`);
+      }
+    }
+  }
+  connectOrigins.push('https://api.dictionaryapi.dev');
+
+  const directives = [
+    "default-src 'self'",
+    `script-src 'self' '${options.inlineScriptSha256}'`,
+    "style-src 'self' 'unsafe-inline'",
+    "font-src 'self' data:",
+    "img-src 'self' data: blob:",
+    "media-src 'self' blob:",
+    `connect-src ${connectOrigins.join(' ')}`,
+    "object-src 'none'",
+    "base-uri 'self'",
+    "form-action 'self'",
+  ];
+  if (options.enforceHttpsUpgrade === true && !options.allowLoopback) {
+    directives.push('upgrade-insecure-requests');
+  }
+  return directives.join('; ');
+}
+
+export function resolveMetaCspSupabaseUrl(
+  procEnv: Record<string, string | undefined>,
+  fileEnv: Record<string, string | undefined>,
+): string {
+  return procEnv.VITE_SUPABASE_URL?.trim() || fileEnv.VITE_SUPABASE_URL?.trim() || '';
+}
+
+function bilimyolProjectPinnedCspPlugin(mode: string, rootDir = ROOT_DIR): Plugin {
+  return {
+    name: 'bilimyol-project-pinned-csp',
+    apply: 'build',
+    transformIndexHtml(html) {
+      const scriptMatch = html.match(/<script>([\s\S]*?)<\/script>/);
+      if (!scriptMatch) return html;
+      const inlineSha = `sha256-${createHash('sha256').update(scriptMatch[1], 'utf8').digest('base64')}`;
+      const fileEnv = loadEnv(mode, rootDir, '');
+      const dotenvEnv = loadUnshadowedDotenvEnv(mode, rootDir, fileEnv);
+      const explicitProdEnv =
+        hasExplicitProductionEnvToken(dotenvEnv) ||
+        hasExplicitProductionEnvToken(fileEnv) ||
+        hasExplicitProductionEnvToken(process.env);
+      const allowLoopback = !explicitProdEnv && (mode === 'development' || mode === 'e2e-supabase');
+      const rawSupabaseUrl = resolveMetaCspSupabaseUrl(process.env, fileEnv);
+      const cspContent = buildProjectPinnedMetaCsp({
+        rawSupabaseUrl,
+        allowLoopback,
+        enforceHttpsUpgrade: explicitProdEnv,
+        inlineScriptSha256: inlineSha,
+      });
+      const escaped = cspContent.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
+      return html.replace(
+        /<meta charset="UTF-8"\s*\/>/i,
+        `<meta charset="UTF-8" />\n    <meta http-equiv="Content-Security-Policy" content="${escaped}" />`,
+      );
+    },
+  };
+}
+
 export function resolveViteEnvDefine(mode: string, rootDir = ROOT_DIR): Record<string, string> {
   const isVitest = process.env.VITEST === 'true';
   const fileEnv = loadEnv(mode, rootDir, '');
@@ -187,8 +321,15 @@ export function resolveViteEnvDefine(mode: string, rootDir = ROOT_DIR): Record<s
     }
   }
 
+  const appVersion = resolveAppVersion(rootDir);
+  const gitSha = resolveGitCommitSha(rootDir);
+  const buildTime = resolveBuildTimestamp();
+
   return {
     __BILIMYOL_LOOPBACK_BUILD_ALLOWED__: JSON.stringify(allowLoopbackBuild),
+    __BILIMYOL_APP_VERSION__: JSON.stringify(appVersion),
+    __BILIMYOL_GIT_SHA__: JSON.stringify(gitSha),
+    __BILIMYOL_BUILD_TIME__: JSON.stringify(buildTime),
     ...(isVitest
       ? {}
       : {
@@ -208,13 +349,14 @@ export default defineConfig(({ mode }) => {
   return {
     plugins: [
       bilimyolLessonShardsPlugin(),
+      bilimyolProjectPinnedCspPlugin(mode, ROOT_DIR),
       tailwindcss(),
       react(),
     ],
     define: resolveViteEnvDefine(mode, ROOT_DIR),
   resolve: {
     alias: {
-      '@': fileURLToPath(new URL('./src', import.meta.url)),
+      '@': path.resolve(ROOT_DIR, 'src'),
     },
   },
   build: {

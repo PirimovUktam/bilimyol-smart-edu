@@ -2,6 +2,10 @@ import type { LessonAnswerResult } from '@/domain/usecases/SubmitLessonAnswerUse
 import type { SubmitAnswerAttemptResult } from '@/domain/repositories/ILearnerRepository';
 import { isDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import { registerSessionResetHandler } from '@/core/runtime/sessionReset';
+import {
+  matchesTupleStorageKeyForUser,
+  registerUserStoragePurgeListener,
+} from '@/core/runtime/userStoragePurge';
 import { generateAttemptUuid } from '@/core/utils/attemptUuid';
 
 const PENDING_ATTEMPT_PREFIX = 'bilimyol-pending-attempt:';
@@ -363,4 +367,12 @@ function purgeVolatileAndDemoRecoveryState(): void {
 
 registerSessionResetHandler(() => {
   purgeVolatileAndDemoRecoveryState();
+});
+
+registerUserStoragePurgeListener((targetUserId, purgeAll) => {
+  for (const k of [...memoryFallback.keys()]) {
+    if (matchesTupleStorageKeyForUser(k, targetUserId, purgeAll)) {
+      memoryFallback.delete(k);
+    }
+  }
 });

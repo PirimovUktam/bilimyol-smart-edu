@@ -67,6 +67,26 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
   const [feedbackState, setFeedbackState] = useState<'answering' | 'success' | 'incorrect'>('answering');
   const [scoreTransition, setScoreTransition] = useState<{ oldScore: number; newScore: number; xpAwarded?: number } | null>(null);
   const [failureFeedback, setFailureFeedback] = useState<{ correctOption?: string; explanation?: string } | null>(null);
+  const unlockTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const isMountedRef = useRef(false);
+  const isOpenRef = useRef(isOpen);
+  isOpenRef.current = isOpen;
+  const activeModalCycleRef = useRef(0);
+
+  const clearUnlockTimer = React.useCallback(() => {
+    if (unlockTimerRef.current !== null) {
+      clearTimeout(unlockTimerRef.current);
+      unlockTimerRef.current = null;
+    }
+  }, []);
+
+  useEffect(() => {
+    isMountedRef.current = true;
+    return () => {
+      isMountedRef.current = false;
+      clearUnlockTimer();
+    };
+  }, [clearUnlockTimer]);
 
   const qType = question.questionType ?? 'multiple_choice';
   const isTextMode = qType === 'text_input' || qType === 'fill_blank';
@@ -95,6 +115,8 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
   }, [question.id, question.orderedTokens, isServerSanitized]);
 
   useEffect(() => {
+    activeModalCycleRef.current += 1;
+    clearUnlockTimer();
     if (isOpen) {
       setSelectedIdx(null);
       setTextInput('');
@@ -106,7 +128,10 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
       setScoreTransition(null);
       setFailureFeedback(null);
     }
-  }, [isOpen, question.id]);
+    return () => {
+      clearUnlockTimer();
+    };
+  }, [clearUnlockTimer, isOpen, question.id]);
 
   if (!isOpen) return null;
 
@@ -173,6 +198,10 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
       ? JSON.stringify({ response: textInput.trim(), criteria: [...checkedRubricIds].sort() })
       : undefined;
 
+    const submitCycle = activeModalCycleRef.current;
+    const isStillActive = () =>
+      isMountedRef.current && isOpenRef.current && activeModalCycleRef.current === submitCycle;
+
     let result: Awaited<ReturnType<typeof completeReinforcement>>;
     try {
       result = await completeReinforcement(
@@ -185,25 +214,48 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
         language,
       );
     } catch {
-      setFeedbackState('answering');
+      if (isStillActive()) {
+        setFeedbackState('answering');
+      }
       return;
     }
 
+    if (!isStillActive()) return;
+
     if (result.isCorrect) {
       sounds.playSuccess();
-      setTimeout(() => sounds.playUnlock(), 300);
+      clearUnlockTimer();
+      unlockTimerRef.current = setTimeout(() => {
+        unlockTimerRef.current = null;
+        if (!isStillActive()) return;
+        sounds.playUnlock();
+      }, 300);
 
-      // Trigger Confetti
-      void import('canvas-confetti')
-        .then((mod) =>
-          mod.default({
-            particleCount: 80,
-            spread: 70,
-            origin: { y: 0.6 },
-            disableForReducedMotion: true,
-          }),
-        )
-        .catch(() => {});
+      // Trigger Confetti only when 2D canvas rendering is supported (prevents uncaught
+      // rAF TypeError in canvas-restricted privacy browsers and headless/jsdom environments).
+      const canRender2dCanvas = (() => {
+        try {
+          return (
+            typeof document !== 'undefined' &&
+            Boolean(document.createElement('canvas').getContext?.('2d'))
+          );
+        } catch {
+          return false;
+        }
+      })();
+      if (canRender2dCanvas) {
+        void import('canvas-confetti')
+          .then((mod) => {
+            if (!isStillActive()) return undefined;
+            return mod.default({
+              particleCount: 80,
+              spread: 70,
+              origin: { y: 0.6 },
+              disableForReducedMotion: true,
+            });
+          })
+          .catch(() => {});
+      }
 
       setScoreTransition({
         oldScore: result.oldScore,

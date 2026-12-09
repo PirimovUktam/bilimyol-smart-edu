@@ -433,6 +433,14 @@ export interface Database {
         Args: Record<PropertyKey, never>;
         Returns: string[];
       };
+      get_app_client_config: {
+        Args: { p_platform: string };
+        Returns: Record<string, unknown> | null;
+      };
+      get_schema_contract_status: {
+        Args: Record<PropertyKey, never>;
+        Returns: Record<string, unknown>;
+      };
     };
     Enums: Record<string, never>;
     CompositeTypes: Record<string, never>;

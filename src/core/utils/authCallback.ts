@@ -1,3 +1,5 @@
+import { sha256Hex } from './sha256';
+
 export interface ParsedAuthCallbackParams {
   code: string | null;
   tokenHash: string | null;
@@ -34,7 +36,9 @@ export function parseAuthCallbackLocation(
   const errorCode = read('error_code');
   const errorDescription = read('error_description');
 
-  const signature = `${location.search}|${location.hash}`;
+  // Non-reversible cryptographic digest prevents persisting raw Bearer JWTs,
+  // refresh tokens, OTP hashes, or PKCE codes in sessionStorage or memory sets.
+  const signature = `sha256:${sha256Hex(`bilimyol-auth-callback:${location.search}|${location.hash}`)}`;
 
   if (error || errorCode || errorDescription) {
     return {

@@ -1,0 +1,33 @@
+{
+  "name": "BilimYo‘l Smart Edu — Shaxsiylashtirilgan Ta'lim Platformasi",
+  "short_name": "BilimYo‘l",
+  "description": "AI yordamida shaxsiylashtirilgan ta'lim: diagnostika, adaptiv yo‘l, interaktiv darslar va Yo‘lchi AI mentori.",
+  "lang": "uz",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F5F6FC",
+  "theme_color": "#4F46E5",
+  "categories": ["education"],
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

@@ -27,6 +27,7 @@ import {
 } from '@/core/runtime/sessionReset';
 import { isDemoRuntimeActive, isWebDemoModeAllowed, setDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import { clearTutorHistory } from '@/core/runtime/tutorHistory';
+import { purgeUserScopedBrowserStorage } from '@/core/runtime/userStoragePurge';
 import { authError } from '@/core/utils/authErrors';
 import { parseAuthCallbackLocation, type ParsedAuthCallbackParams } from '@/core/utils/authCallback';
 import {
@@ -37,7 +38,10 @@ import {
 } from './authContextValue';
 import {
   decodeJwtPayload,
+  doesClearedRecoveryClaimMatchUser,
   extractAmrEntries,
+  fingerprintRecoveryToken,
+  fingerprintRecoveryUser,
   parseClearedToken,
   resolveInitialOrEventRecoveryState,
   type ClearedRecoveryClaim,
@@ -236,6 +240,11 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     writeStorageWithFallback(CLEARED_RECOVERY_STORAGE_KEY, null);
   }, []);
 
+  const clearProcessedAuthCallbacks = useCallback(() => {
+    processedCallbacksRef.current.clear();
+    writeStorageWithFallback(CALLBACK_DONE_STORAGE_KEY, null);
+  }, []);
+
   const recordClearedRecovery = useCallback((userId: string, currentSession: Session | null) => {
     const payload = decodeJwtPayload(currentSession?.access_token);
     const entries = extractAmrEntries(currentSession, payload);
@@ -243,8 +252,10 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       .filter((entry) => entry.method === 'recovery' && entry.timestamp > 0)
       .map((entry) => entry.timestamp);
     const claim: ClearedRecoveryClaim = {
-      userId,
-      accessToken: currentSession?.access_token,
+      userIdDigest: fingerprintRecoveryUser(userId),
+      ...(currentSession?.access_token
+        ? { accessTokenDigest: fingerprintRecoveryToken(currentSession.access_token) }
+        : {}),
       recoveryTimestamp: recoveryTimestamps.length > 0 ? Math.max(...recoveryTimestamps) : undefined,
       clearedAt: Math.floor(Date.now() / 1000),
     };
@@ -274,22 +285,29 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     callbackProfileOwner.current = null;
   }, []);
 
-  const clearAuthState = useCallback(() => {
+  const clearAuthState = useCallback((options?: { purgeAllUserTraces?: boolean }) => {
+    const departingUserId = activeUserId.current ?? profileRef.current?.id ?? null;
     invalidatePendingAuth();
     activeUserId.current = null;
     activeSessionRef.current = null;
     setDemoRuntimeActive(false);
     storeDemoProfile(null);
     clearSessionStores();
+    clearClearedRecovery();
+    clearProcessedAuthCallbacks();
+    purgeUserScopedBrowserStorage(departingUserId, {
+      purgeAllUserTraces: options?.purgeAllUserTraces === true,
+    });
     setUser(null);
     setSession(null);
     setProfile(null);
     setIsDemoMode(false);
     setRecoveryUser(null);
     setIsLoading(false);
-  }, [clearSessionStores, invalidatePendingAuth, setRecoveryUser]);
+  }, [clearClearedRecovery, clearProcessedAuthCallbacks, clearSessionStores, invalidatePendingAuth, setRecoveryUser]);
 
   const beginAuthAction = useCallback((email: string) => {
+    const departingUserId = activeUserId.current ?? profileRef.current?.id ?? null;
     const request = ++authAction.current;
     authRevision.current++;
     profileRequest.current++;
@@ -299,7 +317,10 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     pendingAuth.current = { request, email: email.toLowerCase().trim() };
     authOperations.current.set(request, pendingAuth.current.email);
     // A previous account's data must not render while another login is pending.
-    if (activeUserId.current || profileRef.current) clearSessionStores();
+    if (departingUserId) {
+      clearSessionStores();
+      purgeUserScopedBrowserStorage(departingUserId);
+    }
     activeUserId.current = null;
     activeSessionRef.current = null;
     setUser(null);
@@ -308,9 +329,10 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     setIsDemoMode(false);
     setRecoveryUser(null);
     clearClearedRecovery();
+    clearProcessedAuthCallbacks();
     setIsLoading(true);
     return request;
-  }, [clearClearedRecovery, clearSessionStores, setRecoveryUser]);
+  }, [clearClearedRecovery, clearProcessedAuthCallbacks, clearSessionStores, setRecoveryUser]);
 
   const staleActionError = useCallback(() => new LocalizedError('errors.sessionChanged'), []);
 
@@ -464,7 +486,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         )) return;
         authRevision.current++;
         if (event === 'SIGNED_OUT' || !newSession?.user) {
-          clearAuthState();
+          clearAuthState({ purgeAllUserTraces: event === 'SIGNED_OUT' });
           return;
         }
 
@@ -473,11 +495,21 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
           pendingAuth.current = null;
         }
         const changedAccount = activeUserId.current !== newSession.user.id;
+        const previousUserId = activeUserId.current ?? profileRef.current?.id ?? null;
+        const switchedFromExistingIdentity =
+          Boolean(previousUserId && previousUserId !== newSession.user.id) || isDemoRuntimeActive();
+        if (switchedFromExistingIdentity) {
+          clearClearedRecovery();
+          clearProcessedAuthCallbacks();
+        }
         const recoveryState = resolveInitialOrEventRecoveryState({
           event,
           session: newSession,
-          storedRecoveryUserId: getStoredRecoveryUserId(),
-          clearedToken: event === 'PASSWORD_RECOVERY' ? null : getActiveClearedRecovery(),
+          storedRecoveryUserId: switchedFromExistingIdentity ? null : getStoredRecoveryUserId(),
+          clearedToken:
+            event === 'PASSWORD_RECOVERY' || switchedFromExistingIdentity
+              ? null
+              : getActiveClearedRecovery(),
         });
         if (recoveryState.clearClearedMarker) {
           clearClearedRecovery();
@@ -491,7 +523,12 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
           profileRequest.current++;
           // Any in-flight /callback read is superseded by this account change.
           callbackProfileOwner.current = null;
-          if (activeUserId.current || isDemoRuntimeActive()) clearSessionStores();
+          if (previousUserId || isDemoRuntimeActive()) {
+            clearSessionStores();
+            if (previousUserId && previousUserId !== newSession.user.id) {
+              purgeUserScopedBrowserStorage(previousUserId);
+            }
+          }
           setProfile(null);
         }
         activeUserId.current = newSession.user.id;
@@ -547,6 +584,9 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
               storedRecoveryUserId: getStoredRecoveryUserId(),
               clearedToken: getActiveClearedRecovery(),
             });
+            if (recoveryState.clearClearedMarker) {
+              clearClearedRecovery();
+            }
             setRecoveryUser(recoveryState.recoveryUserId);
             storeDemoProfile(null);
             setDemoRuntimeActive(false);
@@ -555,6 +595,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
             }
           } else {
             setRecoveryUser(null);
+            clearClearedRecovery();
             clearSessionStores();
             restoreDemo();
           }
@@ -584,7 +625,15 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       ) {
         return;
       }
-      clearedRecoveryRef.current = parseClearedToken(readStorageWithFallback(CLEARED_RECOVERY_STORAGE_KEY));
+      const activeId = activeSessionRef.current?.user?.id ?? null;
+      const prevClearedForActiveUser =
+        activeId &&
+        clearedRecoveryRef.current &&
+        doesClearedRecoveryClaimMatchUser(clearedRecoveryRef.current, activeId)
+          ? clearedRecoveryRef.current
+          : null;
+      const storedCleared = parseClearedToken(readStorageWithFallback(CLEARED_RECOVERY_STORAGE_KEY));
+      clearedRecoveryRef.current = storedCleared ?? prevClearedForActiveUser;
       if (!activeSessionRef.current?.user) {
         recoveryUserId.current = readStorageWithFallback(RECOVERY_USER_STORAGE_KEY);
         setIsPasswordRecovery(false);
@@ -594,8 +643,11 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         event: 'STORAGE_SYNC',
         session: activeSessionRef.current,
         storedRecoveryUserId: getStoredRecoveryUserId(),
-        clearedToken: getActiveClearedRecovery(),
+        clearedToken: getActiveClearedRecovery() ?? clearedRecoveryRef.current,
       });
+      if (recoveryState.clearClearedMarker) {
+        clearClearedRecovery();
+      }
       recoveryUserId.current = recoveryState.recoveryUserId;
       setIsPasswordRecovery(recoveryState.isPasswordRecovery);
     };
@@ -614,7 +666,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       invalidatePendingAuth();
       unsubscribeAuth?.();
     };
-  }, [clearAuthState, clearClearedRecovery, clearSessionStores, fetchProfile, getActiveClearedRecovery, getStoredRecoveryUserId, invalidatePendingAuth, setRecoveryUser]);
+  }, [clearAuthState, clearClearedRecovery, clearProcessedAuthCallbacks, clearSessionStores, fetchProfile, getActiveClearedRecovery, getStoredRecoveryUserId, invalidatePendingAuth, setRecoveryUser]);
 
   const signIn = useCallback(async (email: string, password: string) => {
     if (signingOut.current !== null) return { error: staleActionError() };
@@ -663,28 +715,38 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     const client = await getClient();
     const normalizedEmail = email.trim().toLowerCase();
     let existingSession: Session | null = null;
-    if (!isPasswordRecoveryRef.current && profileRef.current === null) {
-      let candidate = activeSessionRef.current;
-      if (!candidate?.user && typeof client.auth.getSession === 'function') {
-        try {
-          const { data: sessionData } = await client.auth.getSession();
-          candidate = sessionData?.session ?? null;
-        } catch {
-          candidate = null;
-        }
+    let candidate = activeSessionRef.current;
+    if (!candidate?.user && typeof client.auth.getSession === 'function') {
+      try {
+        const { data: sessionData } = await client.auth.getSession();
+        candidate = sessionData?.session ?? null;
+      } catch {
+        candidate = null;
       }
-      if (candidate?.user?.id) {
-        if (candidate.user.email?.trim().toLowerCase() === normalizedEmail) {
-          existingSession = candidate;
-        } else {
-          // Purge stale half-signed-up session for a different email so a failed or
-          // confirmation-gated signup never leaves the previous account authenticated.
-          await client.auth.signOut({ scope: 'local' }).catch(() => {});
-          activeUserId.current = null;
-          activeSessionRef.current = null;
-          setUser(null);
-          setSession(null);
-        }
+    }
+    if (signingOut.current !== null) return { error: staleActionError() };
+    if (candidate?.user?.id) {
+      const sameEmail = candidate.user.email?.trim().toLowerCase() === normalizedEmail;
+      if (sameEmail && !isPasswordRecoveryRef.current && profileRef.current === null) {
+        existingSession = candidate;
+      } else if (!sameEmail) {
+        // Purge stale or active session for a different email before zeroing
+        // activeUserId.current (regardless of whether its profile was loaded or
+        // in recovery) so a failed or confirmation-gated signup never leaves the
+        // previous account authenticated in GoTrue or its user-scoped storage behind.
+        const staleCandidateUserId = candidate.user.id;
+        clearSessionStores();
+        purgeUserScopedBrowserStorage(staleCandidateUserId);
+        clearClearedRecovery();
+        clearProcessedAuthCallbacks();
+        setRecoveryUser(null);
+        await client.auth.signOut({ scope: 'local' }).catch(() => {});
+        if (signingOut.current !== null) return { error: staleActionError() };
+        activeUserId.current = null;
+        activeSessionRef.current = null;
+        setUser(null);
+        setSession(null);
+        setProfile(null);
       }
     }
 
@@ -768,11 +830,11 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         setIsLoading(false);
       }
     }
-  }, [beginAuthAction, fetchProfile, staleActionError]);
+  }, [beginAuthAction, clearClearedRecovery, clearProcessedAuthCallbacks, clearSessionStores, fetchProfile, setRecoveryUser, staleActionError]);
 
   const signOut = useCallback(async (scope: 'local' | 'global' = 'local') => {
     if (!isSupabaseConfigured || isDemoModeRef.current) {
-      clearAuthState();
+      clearAuthState({ purgeAllUserTraces: true });
       return;
     }
     const request = authAction.current;
@@ -790,7 +852,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       }
     } finally {
       if (authAction.current === request) {
-        clearAuthState();
+        clearAuthState({ purgeAllUserTraces: true });
       }
       if (signingOut.current === request) {
         signingOut.current = null;
@@ -843,7 +905,13 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     }
     try {
       const client = await getClient();
+      if (signingOut.current !== null || recoveryId !== activeUserId.current) {
+        return { error: staleActionError() };
+      }
       const { error } = await client.auth.updateUser({ password: newPassword });
+      if (signingOut.current !== null || recoveryId !== activeUserId.current) {
+        return { error: staleActionError() };
+      }
       if (error) {
         return { error: new LocalizedError('errors.passwordUpdate') };
       }
@@ -851,9 +919,14 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       setRecoveryUser(null);
       return { error: null };
     } catch {
-      return { error: new LocalizedError('errors.passwordConnection') };
+      return {
+        error:
+          signingOut.current !== null || recoveryId !== activeUserId.current
+            ? staleActionError()
+            : new LocalizedError('errors.passwordConnection'),
+      };
     }
-  }, [getStoredRecoveryUserId, recordClearedRecovery, setRecoveryUser]);
+  }, [getStoredRecoveryUserId, recordClearedRecovery, setRecoveryUser, staleActionError]);
 
   const updateProfile = useCallback(async (data: Partial<UserProfile>) => {
     const currentProfile = profileRef.current;
@@ -1055,18 +1128,37 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
           return { status: 'error', reason: 'failed' };
         }
 
+        const callbackUserId = resolvedSession.user.id;
+        const previousCallbackUserId = activeUserId.current ?? profileRef.current?.id ?? null;
+        const switchedCallbackAccount =
+          Boolean(previousCallbackUserId && previousCallbackUserId !== callbackUserId) ||
+          isDemoRuntimeActive();
+        if (switchedCallbackAccount) {
+          clearSessionStores();
+          if (previousCallbackUserId && previousCallbackUserId !== callbackUserId) {
+            purgeUserScopedBrowserStorage(previousCallbackUserId);
+          }
+          clearClearedRecovery();
+          clearProcessedAuthCallbacks();
+          if (parsed.kind !== 'empty') {
+            markProcessed();
+          }
+          setProfile(null);
+        }
+
         const recoveryState = resolveInitialOrEventRecoveryState({
           event: parsed.type === 'recovery' ? 'PASSWORD_RECOVERY' : 'SIGNED_IN',
           session: resolvedSession,
-          storedRecoveryUserId: getStoredRecoveryUserId(),
-          clearedToken: parsed.type === 'recovery' ? null : getActiveClearedRecovery(),
+          storedRecoveryUserId: switchedCallbackAccount ? null : getStoredRecoveryUserId(),
+          clearedToken:
+            parsed.type === 'recovery' || switchedCallbackAccount
+              ? null
+              : getActiveClearedRecovery(),
         });
         if (recoveryState.clearClearedMarker) {
           clearClearedRecovery();
         }
         setRecoveryUser(recoveryState.recoveryUserId);
-
-        const callbackUserId = resolvedSession.user.id;
         activeUserId.current = callbackUserId;
         // Claim the profile read synchronously with activeUserId so a later
         // same-account SIGNED_IN / INITIAL_SESSION / initAuth read cannot
@@ -1120,7 +1212,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       callbackInFlightRef.current.set(parsed.signature, promise);
       return promise;
     },
-    [clearClearedRecovery, fetchProfile, getActiveClearedRecovery, getStoredRecoveryUserId, setRecoveryUser],
+    [clearClearedRecovery, clearProcessedAuthCallbacks, clearSessionStores, fetchProfile, getActiveClearedRecovery, getStoredRecoveryUserId, setRecoveryUser],
   );
 
   const setDemoUser = useCallback(() => {
