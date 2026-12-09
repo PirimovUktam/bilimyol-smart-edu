@@ -1,0 +1,159 @@
+{
+  "id": "course_computer_literacy_01",
+  "title": "Kompyuter savodxonligi",
+  "titleRu": "Компьютерная грамотность",
+  "subject": "it",
+  "description": "Noldan boshlab Windows, fayllar, internet, ofis dasturlari va raqamli xavfsizlikni amalda o‘rganing.",
+  "descriptionRu": "Практический курс с нуля: Windows, файлы, интернет, офисные программы и цифровая безопасность.",
+  "iconName": "Monitor",
+  "primaryColor": "#0F766E",
+  "secondaryColor": "#14B8A6",
+  "starterLessonId": "lesson_computer_00_01",
+  "foundationLessonIds": [
+    "lesson_computer_00_01",
+    "lesson_computer_00_02"
+  ],
+  "skills": [
+    {
+      "id": "skill_computer_00",
+      "name": "Kompyuter savodxonligiga birinchi qadam",
+      "code": "COMP-00",
+      "description": "Qo‘rquvni kamaytiring, kompyuter yordamida kundalik vazifani tanlang va xavfsiz ish boshlang.",
+      "order": 1
+    },
+    {
+      "id": "skill_computer_01",
+      "name": "Kompyuter qurilmalari va ularning vazifalari",
+      "code": "COMP-01",
+      "description": "Kompyuterning tashqi va ichki qismlarini kundalik vazifalar bilan bog‘lab o‘rganing.",
+      "order": 2
+    },
+    {
+      "id": "skill_computer_02",
+      "name": "Sichqoncha va klaviaturadan foydalanish",
+      "code": "COMP-02",
+      "description": "Sichqoncha va klaviatura bilan boshqarish, matn terish va tahrirlashni amaliy mashqlarda o‘rganing.",
+      "order": 3
+    },
+    {
+      "id": "skill_computer_03",
+      "name": "Windows 11 operatsion tizimi",
+      "code": "COMP-03",
+      "description": "Windows ish stolini boshqarish, sozlamalarni topish va qurilmani o‘zingizga moslashni o‘rganing.",
+      "order": 4
+    },
+    {
+      "id": "skill_computer_04",
+      "name": "Fayllar va papkalar bilan ishlash",
+      "code": "COMP-04",
+      "description": "File Explorerda fayllarni yaratish, izlash, tartiblash, tiklash va zaxiralashni o‘rganing.",
+      "order": 5
+    },
+    {
+      "id": "skill_computer_05",
+      "name": "Dasturlar va ilovalar bilan ishlash",
+      "code": "COMP-05",
+      "description": "Ilovani tanlash, xavfsiz o‘rnatish, yangilash, olib tashlash va hujjat bilan ishlash vositalarini o‘rganing.",
+      "order": 6
+    },
+    {
+      "id": "skill_computer_06",
+      "name": "Internet va brauzerdan foydalanish",
+      "code": "COMP-06",
+      "description": "Internetga ulanish, brauzerda sahifa ochish, qidiruv va yuklamalarni xavfsiz boshqarish.",
+      "order": 7
+    },
+    {
+      "id": "skill_computer_07",
+      "name": "Elektron pochta va onlayn muloqot",
+      "code": "COMP-07",
+      "description": "Elektron xat yozish, fayl biriktirish va bulutdagi hujjatga mos ruxsat berish.",
+      "order": 8
+    },
+    {
+      "id": "skill_computer_08",
+      "name": "Ofis dasturlari bilan ishlash",
+      "code": "COMP-08",
+      "description": "Matn hujjati, elektron jadval, oddiy formulalar va taqdimot tayyorlash.",
+      "order": 9
+    },
+    {
+      "id": "skill_computer_09",
+      "name": "Kompyuter xavfsizligi va raqamli savodxonlik",
+      "code": "COMP-09",
+      "description": "Hisobni, shaxsiy ma’lumotni va qurilmani kundalik raqamli xatarlardan asrash.",
+      "order": 10
+    },
+    {
+      "id": "skill_computer_10",
+      "name": "Muammolarni hal qilish va yakuniy loyiha",
+      "code": "COMP-10",
+      "description": "Oddiy nosozliklarni xavfsiz tekshirish va kursdagi ko‘nikmalarni yakuniy vazifada qo‘llash.",
+      "order": 11
+    }
+  ],
+  "lessons": [
+    "lesson_computer_00_01",
+    "lesson_computer_00_02",
+    "lesson_computer_00_99",
+    "lesson_computer_01_01",
+    "lesson_computer_01_02",
+    "lesson_computer_01_03",
+    "lesson_computer_01_04",
+    "lesson_computer_01_99",
+    "lesson_computer_02_01",
+    "lesson_computer_02_02",
+    "lesson_computer_02_03",
+    "lesson_computer_02_04",
+    "lesson_computer_02_99",
+    "lesson_computer_03_01",
+    "lesson_computer_03_02",
+    "lesson_computer_03_03",
+    "lesson_computer_03_04",
+    "lesson_computer_03_05",
+    "lesson_computer_03_99",
+    "lesson_computer_04_01",
+    "lesson_computer_04_02",
+    "lesson_computer_04_03",
+    "lesson_computer_04_04",
+    "lesson_computer_04_05",
+    "lesson_computer_04_99",
+    "lesson_computer_05_01",
+    "lesson_computer_05_02",
+    "lesson_computer_05_03",
+    "lesson_computer_05_04",
+    "lesson_computer_05_99",
+    "lesson_computer_06_01",
+    "lesson_computer_06_02",
+    "lesson_computer_06_03",
+    "lesson_computer_06_04",
+    "lesson_computer_06_05",
+    "lesson_computer_06_99",
+    "lesson_computer_07_01",
+    "lesson_computer_07_02",
+    "lesson_computer_07_03",
+    "lesson_computer_07_04",
+    "lesson_computer_07_99",
+    "lesson_computer_08_01",
+    "lesson_computer_08_02",
+    "lesson_computer_08_03",
+    "lesson_computer_08_04",
+    "lesson_computer_08_05",
+    "lesson_computer_08_06",
+    "lesson_computer_08_07",
+    "lesson_computer_08_99",
+    "lesson_computer_09_01",
+    "lesson_computer_09_02",
+    "lesson_computer_09_03",
+    "lesson_computer_09_04",
+    "lesson_computer_09_05",
+    "lesson_computer_09_99",
+    "lesson_computer_10_01",
+    "lesson_computer_10_02",
+    "lesson_computer_10_03",
+    "lesson_computer_10_04",
+    "lesson_computer_10_05",
+    "lesson_computer_10_99",
+    "lesson_computer_11_01"
+  ]
+}

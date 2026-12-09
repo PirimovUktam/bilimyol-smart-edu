@@ -118,8 +118,10 @@ const List<Course> seedCourses = [
     title: 'Mantiq',
     titleRu: 'Логика',
     subject: SubjectType.logic,
-    description: 'Mulohaza, dalil va qonuniyatlarni 6 bosqiçda amaliy vaziyatlar bilan örganing.',
-    descriptionRu: 'Шесть этапов практики — от высказываний до проверки выводов.',
+    description:
+        'Mulohaza, dalil va qonuniyatlarni 6 bosqiçda amaliy vaziyatlar bilan örganing.',
+    descriptionRu:
+        'Шесть этапов практики — от высказываний до проверки выводов.',
     iconName: 'brain',
     primaryColorHex: '#10B981',
     secondaryColorHex: '#059669',

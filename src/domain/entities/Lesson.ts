@@ -58,7 +58,42 @@ export interface LessonStep {
   flashcards?: LessonFlashcard[];
   interactiveQuestion?: Question;
   masteryCheckpoint?: 'application' | 'retrieval';
+  computerVisual?: ComputerVisual;
+  computerActivity?: ComputerActivity;
   media?: LessonMedia;
+}
+
+export interface ComputerVisual {
+  kind: 'flow' | 'anatomy' | 'comparison' | 'hierarchy' | 'keyboard' | 'spreadsheet' | 'diagram';
+  title: string;
+  labels: string[];
+  caption: string;
+  altText: string;
+  assetSource: string;
+}
+
+export interface ComputerActivity {
+  kind: 'orientation' | 'anatomy' | 'mouse' | 'keyboard' | 'windows' | 'files' | 'apps' | 'browser' | 'search' | 'email' | 'sharing' | 'document' | 'spreadsheet' | 'slides' | 'phishing' | 'security' | 'troubleshooting' | 'capstone';
+  goal: string;
+  instructions: string[];
+  task: string;
+  successCriteria: string;
+  errorFeedback: string;
+  resetBehavior: string;
+}
+
+export interface ComputerLessonContent {
+  moduleId: string;
+  moduleTitle: string;
+  description: string;
+  objectives: string[];
+  terms: { term: string; meaning: string; en: string; ru: string }[];
+  examples: string[];
+  assignment: { instructions: string[]; criteria: string[] };
+  summary: string[];
+  commonMistakes: string[];
+  reminder: string;
+  sources: string[];
 }
 
 export interface Lesson {
@@ -89,4 +124,5 @@ export interface Lesson {
   isAiGenerated?: boolean;
   /** Set when AI failed and this is a deterministic demo fallback lesson. */
   isDeterministicFallback?: boolean;
+  computerContent?: ComputerLessonContent;
 }

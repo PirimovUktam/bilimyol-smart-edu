@@ -34,7 +34,8 @@ const List<Skill> seedSkills = [
     courseId: 'course_math_01',
     name: 'Grafiklar',
     code: 'MATH-GRAPH',
-    description: 'Koordinatalar tekisligida çiziqli va kvadratik funksiyalar grafigi.',
+    description:
+        'Koordinatalar tekisligida çiziqli va kvadratik funksiyalar grafigi.',
     order: 4,
     iconName: 'show_chart',
   ),
@@ -83,7 +84,8 @@ const List<Skill> seedSkills = [
     courseId: 'course_it',
     name: 'Python asoslari',
     code: 'IT-PY',
-    description: 'Özgaruvçilar, ma’lumot turlari, şart operatorlari va sikllar.',
+    description:
+        'Özgaruvçilar, ma’lumot turlari, şart operatorlari va sikllar.',
     order: 1,
     iconName: 'code',
   ),
@@ -92,7 +94,8 @@ const List<Skill> seedSkills = [
     courseId: 'course_it',
     name: 'Veb dasturlaş',
     code: 'IT-WEB',
-    description: 'HTML struktura, CSS uslublar va sahifa elementlari bilan işlaş.',
+    description:
+        'HTML struktura, CSS uslublar va sahifa elementlari bilan işlaş.',
     order: 2,
     iconName: 'public',
   ),
@@ -103,7 +106,8 @@ const List<Skill> seedSkills = [
     courseId: 'course_logic',
     name: 'Mantiqiy boşqotirmalar',
     code: 'LOG-PUZ',
-    description: 'Deduktiv xulosalar, şartli mulohazalar va mantiqiy jadvallar.',
+    description:
+        'Deduktiv xulosalar, şartli mulohazalar va mantiqiy jadvallar.',
     order: 1,
     iconName: 'psychology',
   ),
@@ -112,7 +116,8 @@ const List<Skill> seedSkills = [
     courseId: 'course_logic',
     name: 'Qonuniyatlar va ketma-ketliklar',
     code: 'LOG-PAT',
-    description: 'Sonli va şakl qonuniyatlarini topiş, keyingi elementni aniqlaş.',
+    description:
+        'Sonli va şakl qonuniyatlarini topiş, keyingi elementni aniqlaş.',
     order: 2,
     iconName: 'trending_up',
   ),

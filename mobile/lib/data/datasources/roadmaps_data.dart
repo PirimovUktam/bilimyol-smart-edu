@@ -68,11 +68,7 @@ const Map<String, List<LearningPathNode>> seedRoadmapNodes = {
     ),
   ],
 
-  'course_eng_01': [
-    ...a1RoadmapNodes,
-    ...a2RoadmapNodes,
-    ...b1RoadmapNodes,
-  ],
+  'course_eng_01': [...a1RoadmapNodes, ...a2RoadmapNodes, ...b1RoadmapNodes],
 
   'course_it': [
     LearningPathNode(
@@ -94,7 +90,8 @@ const Map<String, List<LearningPathNode>> seedRoadmapNodes = {
       courseId: 'course_it',
       skillId: 'skill_it_web',
       title: 'Veb sahifa tuzilişi',
-      description: 'HTML teglar, CSS uslublar va sahifa elementlarini joylaştiriş.',
+      description:
+          'HTML teglar, CSS uslublar va sahifa elementlarini joylaştiriş.',
       prerequisites: ['node_it_python'],
       requiredScore: 50,
       status: NodeStatus.locked,

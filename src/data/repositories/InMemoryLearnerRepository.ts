@@ -335,10 +335,12 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
 
   async markLessonCompleted(lessonId: string, courseId?: string | null): Promise<void> {
     if (!this.profile.completedLessonIds.includes(lessonId)) {
-      this.profile.completedLessonIds.push(lessonId);
-      const roadmapNodes = courseId
+      const roadmapNodes = courseId === 'course_computer_literacy_01'
+        ? (await import('../datasources/computerLiteracy')).COMPUTER_LITERACY_ROADMAP
+        : courseId
         ? SEED_ROADMAP_NODES[courseId] || []
         : Object.values(SEED_ROADMAP_NODES).flat();
+      this.profile.completedLessonIds.push(lessonId);
       const targetNodeIds = roadmapNodes
         .filter((node) => node.targetLessonId === lessonId)
         .map((node) => node.id);
@@ -390,7 +392,14 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
   async submitAnswerAttempt(request: SubmitAnswerAttemptRequest): Promise<SubmitAnswerAttemptResult> {
     // Server-side lookup of the authoritative question before computing idempotency key
     // so direct callers omitting questionType still get payload-keyed idempotency.
-    const matchedQuestion = this.findQuestionById(request.questionId);
+    let matchedQuestion = this.findQuestionById(request.questionId);
+    if (!matchedQuestion && request.courseId === 'course_computer_literacy_01') {
+      const { COMPUTER_LITERACY_LESSONS } = await import('../datasources/computerLiteracy');
+      for (const lesson of Object.values(COMPUTER_LITERACY_LESSONS)) {
+        const question = lesson.steps.find((step) => step.interactiveQuestion?.id === request.questionId)?.interactiveQuestion;
+        if (question) { matchedQuestion = question; break; }
+      }
+    }
     const resolvedType = matchedQuestion?.questionType ?? request.questionType ?? 'multiple_choice';
     const lang = request.language ?? 'uz';
     const isPayloadKeyedType =

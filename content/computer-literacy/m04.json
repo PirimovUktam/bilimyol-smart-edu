@@ -1,0 +1,1012 @@
+{
+  "id": "computer_m04",
+  "title": "Fayllar va papkalar bilan ishlash",
+  "description": "File Explorerda fayllarni yaratish, izlash, tartiblash, tiklash va zaxiralashni o‘rganing.",
+  "lessons": [
+    {
+      "title": "Fayl va papka nima?",
+      "description": "Saqlangan ishni tushunarli nom va papka tuzilmasi bilan topiladigan qiling.",
+      "estimatedMinutes": 8,
+      "difficulty": "easy",
+      "objectives": [
+        "Fayl va papkani misollar bilan farqlaydi.",
+        "Fayl nomi, turi va joylashuvini topadi.",
+        "Vazifaga mos sodda papka tuzilmasini rejalaydi."
+      ],
+      "introduction": "Siz o‘tgan haftadagi topshiriqni topmoqchisiz, lekin Downloads ichida ko‘p fayl bor. Fayl va papka farqini tushunish hujjatni yo‘qotib qo‘ymaslikka yordam beradi.",
+      "explanation": [
+        "Fayl — nomi bor saqlangan ma’lumot. Hujjat, rasm, musiqa va jadval fayl bo‘lishi mumkin. Faylni nomi va belgisi bilan taniysiz; uning turi ko‘pincha nom oxiridagi kengaytmada ko‘rsatiladi.",
+        "Papka — fayllarni va boshqa papkalarni tartib bilan saqlaydigan joy. Uni javon bo‘limiga o‘xshatish mumkin. Papka ichida yana papka yaratish mumkin, ammo nomlarni sodda va mazmunli tanlash topishni osonlashtiradi.",
+        "Fayl joylashuvi uning qaysi disk va papkada ekanini bildiradi, masalan Documents\\Maktab\\Tarix. Xuddi bir xil nomli fayllar boshqa papkalarda bo‘lishi mumkin. Faylni boshqa joyga saqlash uning ichidagi matnni emas, joylashuvini o‘zgartiradi."
+      ],
+      "terms": [
+        {
+          "term": "Fayl",
+          "meaning": "Nom bilan saqlangan hujjat, rasm yoki boshqa ma’lumot.",
+          "en": "File",
+          "ru": "Файл"
+        },
+        {
+          "term": "Papka",
+          "meaning": "Fayl va ichki papkalarni tartib bilan saqlash joyi.",
+          "en": "Folder",
+          "ru": "Папка"
+        },
+        {
+          "term": "Yo‘l",
+          "meaning": "Fayl yoki papkagacha boradigan papkalar ketma-ketligi.",
+          "en": "Path",
+          "ru": "Путь"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "Saqlangan hujjatni toping",
+          "detail": "File Explorerda Documents papkasini oching; kerakli nomni qidiring.",
+          "en": "Documents",
+          "ru": "Документы"
+        },
+        {
+          "action": "Joylashuvni o‘qing",
+          "detail": "Manzil satrida joriy papkalar yo‘lini ko‘ring.",
+          "en": "Address bar",
+          "ru": "Адресная строка"
+        },
+        {
+          "action": "Tuzilma yarating",
+          "detail": "Masalan, Documents > Maktab > Fan nomi. Faylga mazmunini bildiradigan nom bering.",
+          "en": "New folder",
+          "ru": "Создать папку"
+        }
+      ],
+      "visual": {
+        "kind": "hierarchy",
+        "title": "Papka ichida papka, ichida fayl",
+        "labels": [
+          "Documents",
+          "Maktab",
+          "Tarix",
+          "topshiriq.docx"
+        ],
+        "caption": "Joylashuv yo‘li faylni qayerdan topishni ko‘rsatadi."
+      },
+      "activity": {
+        "kind": "files",
+        "goal": "Faylni mazmunli joyga joylashtirib, papka yo‘lini o‘qing.",
+        "instructions": [
+          "Misol fayl va papkalarni ko‘ring.",
+          "Fayl turi bilan papka turini ajrating.",
+          "Faylni mos mavzu papkasiga joylashtiring.",
+          "Yo‘lni qayta ochib fayl topilganini tasdiqlang."
+        ],
+        "task": "‘Tarix loyihasi’ uchun Maktab > Tarix papkasini tuzing va topshiriq.docx faylini shu yerga joylang."
+      },
+      "examples": [
+        "Maktab fanlari bo‘yicha ‘Maktab > Matematika’ va ‘Maktab > Tarix’ papkalari ajratiladi.",
+        "Telefon rasmini Downloads ichida qoldirish o‘rniga ‘Rasmlar > Sayohat’ papkasiga saqlash mumkin."
+      ],
+      "assignment": {
+        "instructions": [
+          "Bitta o‘qish yoki uy vazifasini tanlang.",
+          "Uch darajadan oshmaydigan papka yo‘lini rejalang.",
+          "Ichida saqlanadigan faylga aniq nom bering.",
+          "Haqiqiy fayl ishlatsangiz, nusxasi borligini tekshiring."
+        ],
+        "criteria": [
+          "Papka va fayl farqi aniq.",
+          "Yo‘l mantiqiy va nomlar mazmunli."
+        ]
+      },
+      "quiz": [
+        {
+          "id": "q_lesson_computer_04_01_01",
+          "prompt": "‘Tarix_topshiriq.docx’ nimani bildiradi?",
+          "options": [
+            "Papka ichidagi barcha fayllarni",
+            "Kompyuterning ichki qismini",
+            "Internet manzilini",
+            "Nomli hujjat faylini"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Papka bir nechta faylni o‘z ichiga olishi mumkin, lekin bu fayl nomi.",
+            "Bu jismoniy qurilma emas.",
+            "Internet manzili URL orqali yoziladi.",
+            ".docx kengaytmali nom hujjat fayliga ishora qiladi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_04_01_02",
+          "prompt": "Bir nechta fan hujjatini tartiblash kerak. Qaysi tuzilma izchil?",
+          "options": [
+            "Maktab > Fan nomi > topshiriq fayli",
+            "Barcha faylni Recycle Bin ichida saqlash",
+            "Har faylni turli nom bilan Desktopga sochish",
+            "Papka nomini o‘chirib tashlash"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Umumiy papka va mavzu papkalari hujjatni qayta topishni osonlashtiradi.",
+            "Recycle Bin saqlash uchun doimiy ish joyi emas.",
+            "Tarqoq joylashuv fayllarni topishni qiyinlashtiradi.",
+            "Nomni o‘chirish joyni anglashga yordam bermaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_04_01_03",
+          "prompt": "Faylni qaysi papkada saqlaganingizni unutdingiz. Qaysi ma’lumot qidirishga yordam beradi?",
+          "options": [
+            "Sichqoncha tugmalari",
+            "Fayl nomi va joylashuv yo‘li",
+            "Monitor hajmi",
+            "Klaviatura rangi"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Sichqoncha tugmasi saqlash joyini aniqlamaydi.",
+            "Fayl nomi va uning papka yo‘li qayerdan izlashni ko‘rsatadi.",
+            "Monitor hajmi fayl joyini belgilamaydi.",
+            "Klaviatura rangi joyni bildirmaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_04_01_04",
+          "prompt": "Bitta papkada ‘mavzu.docx’ bor, boshqa papkada ham xuddi shu nom bor. Qaysi sabab mumkin?",
+          "options": [
+            "Ikki fayl albatta bitta hujjat",
+            "Papka fayl nomini avtomatik o‘chiradi",
+            "Fayl nomlari turli papkalarda takrorlanishi mumkin",
+            "Windows har doim bir xil adni butun kompyuterda taqiqlaydi"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Bir xil nom mazmuni bir xil ekanini bildirmaydi.",
+            "Papka fayl nomini o‘chirmaydi.",
+            "Nomning to‘liq joylashuvi faylni ajratadi; turli papkalarda bir xil nom ishlatilishi mumkin.",
+            "Fayl nomi papka ichida noyob bo‘lishi kerak, butun qurilmada emas."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_04_01_05",
+          "prompt": "Ustoz topshiriq.docx faylini Maktab > Tarix ichiga saqlashni so‘radi. Bu yo‘l nimani bildiradi?",
+          "options": [
+            "Faylni internetdan yuklash",
+            "Hujjatni qog‘ozga chiqarish",
+            "Papka nomini faylga aylantirish",
+            "Avval Maktab, uning ichida Tarix papkasini ochish"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Yuklash amali internetdan olishdir.",
+            "Chop etish printerdan foydalanadi.",
+            "Papka va fayl boshqa vazifaga ega.",
+            "Yo‘l yuqoridan pastga qarab ichma-ich papkalarni bildiradi."
+          ]
+        }
+      ],
+      "summary": [
+        "Fayl saqlangan ma’lumot; papka esa fayllarni guruhlaydi.",
+        "Mazmunli nom va papka yo‘li saqlangan ishni qayta topishga yordam beradi."
+      ],
+      "commonMistakes": [
+        "Faylni papka bilan bir xil deb atash.",
+        "Barcha ishlarni Desktop yoki Downloads ichiga aralash saqlash."
+      ],
+      "reminder": "Keyingi darsda File Explorer orqali disk va papkalar bo‘ylab yurasiz.",
+      "sources": [
+        "https://edu.gcfglobal.org/en/computerbasics/working-with-files/1/",
+        "https://support.microsoft.com/en-us/windows/experience/fileexplorer/file-explorer-in-windows"
+      ],
+      "id": "lesson_computer_04_01",
+      "prerequisites": [
+        "lesson_computer_03_05"
+      ],
+      "nextLessonId": "lesson_computer_04_02"
+    },
+    {
+      "title": "File Explorer bilan tanishish",
+      "description": "File Explorerda manzil, qidiruv, ko‘rinish va papkalar orasida yurishni mashq qiling.",
+      "estimatedMinutes": 9,
+      "difficulty": "easy",
+      "objectives": [
+        "File Explorerni ochib, papka yo‘li va qidiruv maydonini topadi.",
+        "Fayllarni nomi yoki turi bo‘yicha qidiradi.",
+        "Ro‘yxat ko‘rinishidan kerakli faylni tanlaydi."
+      ],
+      "introduction": "Siz saqlangan jadvalni qayta ochishingiz kerak, ammo u qaysi papkada ekanini aniq eslay olmaysiz. File Explorer kompyuterdagi fayl va papkalarni ko‘rish uchun asosiy vositadir.",
+      "explanation": [
+        "File Explorer Windowsdagi fayl boshqaruvchisi. Windows+E orqali ochiladi. Chap tomonda Home, Desktop, Documents, Downloads va boshqa joylarga tez kirish bo‘lishi mumkin; Windows 10 va 11 ko‘rinishi farq qiladi.",
+        "Yuqoridagi manzil satri qaysi papka ochiqligini ko‘rsatadi. Search maydoniga fayl nomi yoki uning bir qismini yozing. Qidiruv natijasida joylashuvni tekshiring, chunki bir xil nomli bir nechta fayl chiqishi mumkin.",
+        "View menyusi orqali Details yoki Icons ko‘rinishini tanlash mumkin. Details ko‘rinishi nom, turi va o‘zgartirilgan vaqtni solishtiradi. Sort by orqali nom yoki sana bo‘yicha tartiblang; tizim fayllarini o‘zgartirmang, faqat o‘zingizga tegishli ishlarni boshqaring."
+      ],
+      "terms": [
+        {
+          "term": "File Explorer",
+          "meaning": "Windowsda fayl, papka va disklarni ko‘rish hamda boshqarish ilovasi.",
+          "en": "File Explorer",
+          "ru": "Проводник"
+        },
+        {
+          "term": "Address bar",
+          "meaning": "Joriy papka joylashuvi ko‘rsatiladigan satr.",
+          "en": "Address bar",
+          "ru": "Адресная строка"
+        },
+        {
+          "term": "Sort by",
+          "meaning": "Ro‘yxatni nom, sana yoki boshqa belgiga qarab tartiblash amali.",
+          "en": "Sort by",
+          "ru": "Сортировать"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "File Explorerni oching",
+          "detail": "Windows+E tugmalarini bosing yoki Taskbardagi papka belgisini tanlang.",
+          "en": "File Explorer",
+          "ru": "Проводник"
+        },
+        {
+          "action": "Papka yo‘lini tekshiring",
+          "detail": "Manzil satrida Desktop, Documents yoki Downloads kabi joyni ko‘ring.",
+          "en": "Address bar",
+          "ru": "Адресная строка"
+        },
+        {
+          "action": "Faylni qidiring",
+          "detail": "Search maydoniga nomning bir qismini kiriting; natija joylashuvini tekshirib oching.",
+          "en": "Search",
+          "ru": "Поиск"
+        }
+      ],
+      "visual": {
+        "kind": "diagram",
+        "title": "File Explorer oynasi",
+        "labels": [
+          "Navigatsiya paneli",
+          "Manzil satri",
+          "Qidiruv",
+          "Fayllar ro‘yxati",
+          "View / Sort"
+        ],
+        "caption": "Manzil satri joyni, ro‘yxat esa shu joydagi fayllarni ko‘rsatadi."
+      },
+      "activity": {
+        "kind": "files",
+        "goal": "Namuna faylni qidirib, uning yo‘lini toping.",
+        "instructions": [
+          "File Explorer simulyatsiyasini oching.",
+          "Documents yoki Downloads papkasiga o‘ting.",
+          "Qidiruvda berilgan nomni yozing.",
+          "Natija nomi va joylashuvini tekshiring; Reset bilan yana mashq qiling."
+        ],
+        "task": "‘Jadval_may.xlsx’ nomli faylni topib, qaysi papkada ekanini qayd eting."
+      },
+      "examples": [
+        "Downloads ichida o‘rnatish fayllari, hujjatlar va rasmlar aralashib ketgan bo‘lsa, qidiruv va Details ko‘rinishidan foydalaning.",
+        "Kecha tahrirlangan faylni Date modified bo‘yicha tartiblash yordamida topishingiz mumkin."
+      ],
+      "assignment": {
+        "instructions": [
+          "Windows+E bilan File Explorer oching.",
+          "Documents, Downloads va Desktop joylarini toping.",
+          "Bitta faylni nomi yoki qisman nomi bilan qidiring.",
+          "Natijaning papka yo‘lini yozing."
+        ],
+        "criteria": [
+          "File Explorer to‘g‘ri ochilgan.",
+          "Fayl nomi va yo‘li aniqlangan."
+        ]
+      },
+      "quiz": [
+        {
+          "id": "q_lesson_computer_04_02_01",
+          "prompt": "File Explorerni klaviatura bilan ochish uchun qaysi tugmalar bosiladi?",
+          "options": [
+            "Windows+E",
+            "Ctrl+S",
+            "Alt+Tab",
+            "Windows+L"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Windows+E File Explorerni ochadi.",
+            "Ctrl+S saqlaydi.",
+            "Alt+Tab oynalarni almashtiradi.",
+            "Windows+L qurilmani qulflaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_04_02_02",
+          "prompt": "Search maydonida qidiruv natijasidan bir nechta mos fayl chiqdi. Keyin nima tekshirish kerak?",
+          "options": [
+            "Monitorning ovozi",
+            "Fayl nomi va joylashuvi",
+            "Faqat oynaning rangi",
+            "Klaviatura tili"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Monitor ovoz chiqarmaydi.",
+            "Bir xil nomli fayllar bo‘lishi mumkin, shuning uchun joy va nomni tasdiqlang.",
+            "Oyna rangi joylashuvni ko‘rsatmaydi.",
+            "Klaviatura tili faylni tanlamaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_04_02_03",
+          "prompt": "Qaysi ko‘rinish fayl nomi, turi va o‘zgartirilgan sanani taqqoslashga yordam beradi?",
+          "options": [
+            "Desktop fon rasmi",
+            "Recycle Bin",
+            "Details",
+            "Faqat katta ikonlar"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Fon rasmi fayllar ro‘yxati emas.",
+            "Recycle Bin o‘chirilgan fayllar joyi.",
+            "Details ko‘rinishi ro‘yxat ustunlarida fayl haqidagi ma’lumotni ko‘rsatadi.",
+            "Katta ikonlar faylni ko‘rsatadi, ammo ustun ma’lumotlari kamroq."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_04_02_04",
+          "prompt": "Manzil satrida Documents > Maktab ko‘rinib turibdi. Bu nimani bildiradi?",
+          "options": [
+            "Windows kompyuterni o‘chirmoqda",
+            "Fayl internetdan yuklanmoqda",
+            "Printer navbati ochiq",
+            "Hozir Maktab papkasi Documents ichida ochiq"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Bu o‘chirish holatini bildirmaydi.",
+            "Qidiruv yoki yuklash holati emas.",
+            "Printer navbatiga aloqasi yo‘q.",
+            "Manzil satri joriy papka yo‘lini ko‘rsatadi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_04_02_05",
+          "prompt": "Kecha o‘zgartirilgan topshiriqni topmoqchisiz. Qaysi amal yordam beradi?",
+          "options": [
+            "Date modified bo‘yicha tartiblash",
+            "Fayl nomini tasodifiy o‘zgartirish",
+            "Desktopni yopish",
+            "Barcha qidiruv natijalarini o‘chirish"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Sana bo‘yicha tartiblash yaqinda o‘zgargan fayllarni ko‘rsatadi.",
+            "Nom o‘zgartirish topishni qiyinlashtiradi.",
+            "Desktopni yopish aloqasiz.",
+            "Natijalarni o‘chirish kerakli faylni yo‘qotishi mumkin."
+          ]
+        }
+      ],
+      "summary": [
+        "File Explorer disk va papkalar ichidagi fayllarni ko‘rsatadi.",
+        "Windows+E ochadi; manzil satri yo‘lni, qidiruv nomni, Details esa fayl tafsilotlarini ko‘rsatadi."
+      ],
+      "commonMistakes": [
+        "Search natijasidagi birinchi faylni joylashuvini tekshirmay ochish.",
+        "File Explorer oynasida turishni faylni ochish bilan adashtirish."
+      ],
+      "reminder": "Keyingi darsda yangi fayl yaratish, nomlash, ko‘chirish va nusxalashni o‘rganasiz.",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/experience/fileexplorer/file-explorer-in-windows"
+      ],
+      "id": "lesson_computer_04_02",
+      "prerequisites": [
+        "lesson_computer_04_01"
+      ],
+      "nextLessonId": "lesson_computer_04_03"
+    },
+    {
+      "title": "Fayl yaratish, nomini o‘zgartirish, ko‘chirish va nusxalash",
+      "description": "Fayllarni tartibli saqlang, kerakli joyga olib o‘ting va nusxa yarating.",
+      "estimatedMinutes": 11,
+      "difficulty": "easy",
+      "objectives": [
+        "Yangi papka va namuna matn faylini yaratadi.",
+        "Fayl nomini vazifaga mos o‘zgartiradi.",
+        "Faylni ko‘chirish va nusxalash amallarini farqlaydi."
+      ],
+      "introduction": "Siz yangi loyiha boshladingiz, lekin nomlanmagan faylni keyin topish qiyin bo‘ladi. Tushunarli nom va to‘g‘ri papka ishni tartibga soladi.",
+      "explanation": [
+        "File Explorerda manzilni tanlang. Windows 11da New > Folder (Создать > Папку), Windows 10da Home > New folder (Главная > Создать папку) yoki bo‘sh joyda right-click > New > Folder (правый щелчок > Создать > Папку) orqali papka yaratiladi. Ctrl+Shift+N ham yangi papka yaratadi. Oynadagi tugmalar versiya va ko‘rinishga qarab farq qilishi mumkin.",
+        "Fayl yoki papkani tanlab F2 bosing, yangi nom kiriting va Enter bosing. Nomga fan yoki mavzu va sana kabi foydali ma’lumotni qo‘shing. Kengaytmani ko‘rinib turgan bo‘lsa, .docx kabi oxirgi qismni tasodifan o‘zgartirmang.",
+        "Nusxa olish uchun Ctrl+C, yangi joyda Ctrl+V bosing; asl fayl qoladi. Ko‘chirish uchun Ctrl+X, keyin Ctrl+V; asl fayl yangi joyga o‘tadi. Fayl bir xil papkada turgan bo‘lsa, nom ziddiyatida Replace yoki Keep both kabi tanlovni o‘qib chiqing."
+      ],
+      "terms": [
+        {
+          "term": "Rename",
+          "meaning": "Fayl yoki papkaning nomini o‘zgartirish.",
+          "en": "Rename",
+          "ru": "Переименовать"
+        },
+        {
+          "term": "Copy",
+          "meaning": "Asl nusxani saqlagan holda yana bir nusxa yaratish.",
+          "en": "Copy",
+          "ru": "Копировать"
+        },
+        {
+          "term": "Move",
+          "meaning": "Faylni boshqa joyga ko‘chirib, eski joyidan olib tashlash.",
+          "en": "Move",
+          "ru": "Переместить"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "Yangi papka yarating",
+          "detail": "File Explorerda joy tanlang, Ctrl+Shift+N bosing va nom bering.",
+          "en": "New folder",
+          "ru": "Создать папку"
+        },
+        {
+          "action": "Fayl nomini o‘zgartiring",
+          "detail": "Faylni tanlang, F2 bosing, mazmunli nom yozib Enter bosing.",
+          "en": "Rename",
+          "ru": "Переименовать"
+        },
+        {
+          "action": "Nusxa yoki ko‘chirishni tanlang",
+          "detail": "Ctrl+C/Ctrl+V nusxa qiladi; Ctrl+X/Ctrl+V faylni boshqa joyga ko‘chiradi.",
+          "en": "Copy / Cut",
+          "ru": "Копировать / Вырезать"
+        }
+      ],
+      "visual": {
+        "kind": "flow",
+        "title": "Faylni boshqarish ketma-ketligi",
+        "labels": [
+          "Faylni tanlang",
+          "Copy yoki Cut",
+          "Yangi papkani tanlang",
+          "Paste",
+          "Natija va nomni tekshiring"
+        ],
+        "caption": "Copy aslni qoldiradi; Cut va Paste faylni yangi joyga olib o‘tadi."
+      },
+      "activity": {
+        "kind": "files",
+        "goal": "Papka yaratib, faylni nomlang, nusxalang va ko‘chiring.",
+        "instructions": [
+          "Yangi fan papkasini yarating.",
+          "Namuna faylga mazmunli nom bering.",
+          "Ctrl+C/Ctrl+V bilan nusxa yarating.",
+          "Boshqa namuna faylni Ctrl+X/Ctrl+V orqali ko‘chiring; natijani tekshiring."
+        ],
+        "task": "‘Maktab > Informatika’ papkasini yarating, dars.txt faylini mavzu.txt deb nomlang va nusxasini Zaxira papkasiga qo‘ying."
+      },
+      "examples": [
+        "Ustozga yuboriladigan fayl nusxasini yaratib, asl ish nusxasini saqlab qolish mumkin.",
+        "Yil yakunida hujjatlarni ‘2026 > 1-chorak’ papkasiga ko‘chiring."
+      ],
+      "assignment": {
+        "instructions": [
+          "Bitta dars papkasini yarating.",
+          "Namuna faylga mazmunli nom bering.",
+          "Fayl nusxasini alohida Zaxira papkasiga oling.",
+          "Nusxa va ko‘chirilgan asl fayl joyini taqqoslang."
+        ],
+        "criteria": [
+          "Papka va fayl nomi mazmunli.",
+          "Copy asl faylni qoldirgan, Move esa joyni o‘zgartirgan."
+        ]
+      },
+      "quiz": [
+        {
+          "id": "q_lesson_computer_04_03_01",
+          "prompt": "Faylning aslini saqlab, zaxira nusxasini yaratish kerak. Qaysi amallar mos?",
+          "options": [
+            "Alt+Tab, so‘ng Windows+L",
+            "Ctrl+C, keyin yangi joyda Ctrl+V",
+            "Ctrl+X, keyin Recycle Bin",
+            "F2, so‘ng o‘chirish"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Oyna almashtirish va qulflash faylni nusxalamaydi.",
+            "Copy va Paste ikkinchi nusxani yaratadi, asl fayl joyida qoladi.",
+            "Ctrl+X ko‘chirish uchun asl faylni olib ketadi.",
+            "F2 nomlaydi, o‘chirish esa nusxa yaratmaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_04_03_02",
+          "prompt": "Faylni boshqa papkaga ko‘chirib, eski joyidan olib tashlash kerak. Qaysi birikma to‘g‘ri?",
+          "options": [
+            "Ctrl+S, keyin Shift",
+            "Windows+E, keyin Caps Lock",
+            "Ctrl+X, keyin yangi papkada Ctrl+V",
+            "Ctrl+C, keyin hujjatni ochmaslik"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Ctrl+S hujjatda saqlaydi; bu ko‘chirish emas.",
+            "Windows+E Explorer ochadi, Caps Lock esa harf holati.",
+            "Cut va Paste tanlangan faylni yangi joyga olib o‘tadi.",
+            "Copy aslni ham qoldiradi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_04_03_03",
+          "prompt": "Yangi papka yaratishga klaviatura yorlig‘i qaysi?",
+          "options": [
+            "Ctrl+Alt+Delete",
+            "Alt+Tab",
+            "Windows+L",
+            "Ctrl+Shift+N"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Bu xavfsizlik ekraniga tegishli.",
+            "Oynalar orasida almashadi.",
+            "Qurilmani qulflaydi.",
+            "File Explorerda Ctrl+Shift+N yangi papka yaratadi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_04_03_04",
+          "prompt": "Fayl nomini mazmunliroq qilish kerak. Qaysi amallar mos?",
+          "options": [
+            "Faylni tanlab F2, yangi nom, Enter",
+            "Faylni tanlab Ctrl+V",
+            "Delete bosib nom yozish",
+            "Monitorni qayta yuklash"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "F2 tanlangan faylni qayta nomlashga olib keladi.",
+            "Ctrl+V clipboarddagi nusxani qo‘yadi.",
+            "Delete faylni o‘chirishi mumkin.",
+            "Monitor nom tahririni boshqarmaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_04_03_05",
+          "prompt": "Paste paytida bir xil nomdagi fayl borligi aytildi. Nima qilish kerak?",
+          "options": [
+            "Kengaytmani tasodifiy o‘zgartirish",
+            "Tanlovlarni o‘qib, Keep both yoki Replace ma’nosini aniqlash",
+            "Har doim Replace bosish",
+            "Oynani yopib elektrni uzish"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Kengaytmani o‘zgartirish faylni ochilmas holga keltirishi mumkin.",
+            "Replace mavjud faylni almashtirishi mumkin, Keep both nusxaga boshqa nom beradi.",
+            "Har doim almashtirish oldingi ishni yo‘qotishi mumkin.",
+            "Elektrni uzish xavfsiz emas."
+          ]
+        }
+      ],
+      "summary": [
+        "F2 tanlangan fayl nomini o‘zgartiradi; Ctrl+Shift+N yangi papka yaratadi.",
+        "Ctrl+C/Ctrl+V nusxa, Ctrl+X/Ctrl+V ko‘chirish uchun ishlatiladi."
+      ],
+      "commonMistakes": [
+        "Copy va Cutni aralashtirish.",
+        "Replace xabarini o‘qimasdan bosib, avvalgi faylni almashtirib yuborish."
+      ],
+      "reminder": "Keyingi darsda o‘chirilgan faylni tiklash va Recycle Bin bilan ishlashni o‘rganasiz.",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/experience/fileexplorer/file-explorer-in-windows",
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ],
+      "id": "lesson_computer_04_03",
+      "prerequisites": [
+        "lesson_computer_04_02"
+      ],
+      "nextLessonId": "lesson_computer_04_04"
+    },
+    {
+      "title": "Fayllarni o‘chirish va qayta tiklash",
+      "description": "Keraksiz faylni tekshirib o‘chiring va Recycle Bin orqali tiklashni mashq qiling.",
+      "estimatedMinutes": 9,
+      "difficulty": "easy",
+      "objectives": [
+        "Faylni o‘chirishdan oldin uning nomi va joyini tekshiradi.",
+        "Recycle Bin ichidagi faylni asl joyiga qaytaradi.",
+        "Doimiy o‘chirishning tiklashga ta’sirini tushuntiradi."
+      ],
+      "introduction": "Siz tasodifan kerakli loyiha faylini o‘chirdingiz. Recycle Bin qachon yordam berishini va qachon unga tayanib bo‘lmasligini bilish muhim.",
+      "explanation": [
+        "Oddiy Delete orqali o‘chirilgan ko‘p mahalliy fayllar Recycle Bin (Windows 11) yoki Recycle Bin (Windows 10) ichiga o‘tadi. Faylni o‘chirishdan oldin nomini va qaysi papkadaligini tekshiring. Fayl katta, tashqi yoki tarmoq joyida bo‘lsa, xatti-harakat boshqacha bo‘lishi mumkin.",
+        "Tiklash uchun Recycle Binni ochib, kerakli faylni tanlang va Restore buyrug‘ini bosing. Fayl odatda oldingi joyiga qaytadi; agar oldingi joy o‘chirilgan yoki mavjud bo‘lmasa, qaytarish muvaffaqiyatsiz bo‘lishi mumkin. Tiklangach File Explorerda joyini tekshiring.",
+        "Recycle Bin bo‘shatilgach faylni oddiy Restore orqali qaytarib bo‘lmaydi. Shift+Delete kabi doimiy o‘chirish usullaridan boshlovchi ehtiyot bo‘lsin. Muhim ish uchun Recycle Bin yagona zaxira emas; alohida nusxa kerak bo‘lishi mumkin."
+      ],
+      "terms": [
+        {
+          "term": "Recycle Bin",
+          "meaning": "Ko‘p o‘chirilgan mahalliy fayllarni vaqtincha saqlab, qayta tiklashga yordam beradigan joy.",
+          "en": "Recycle Bin",
+          "ru": "Корзина"
+        },
+        {
+          "term": "Restore",
+          "meaning": "Tanlangan o‘chirilgan faylni oldingi joyiga qaytarish.",
+          "en": "Restore",
+          "ru": "Восстановить"
+        },
+        {
+          "term": "Permanent delete",
+          "meaning": "Oddiy Recycle Bin orqali qaytarib bo‘lmaydigan o‘chirish usuli.",
+          "en": "Permanent delete",
+          "ru": "Окончательное удаление"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "O‘chirishdan oldin tanlovni tekshiring",
+          "detail": "Fayl nomi va joylashuvini ko‘rib, Delete buyrug‘ini tanlang.",
+          "en": "Delete",
+          "ru": "Удалить"
+        },
+        {
+          "action": "Recycle Binni oching",
+          "detail": "Ish stolida Recycle Bin belgisini toping; kerak bo‘lsa Start orqali qidiring.",
+          "en": "Recycle Bin",
+          "ru": "Корзина"
+        },
+        {
+          "action": "Faylni tiklang",
+          "detail": "Faylni tanlab Restore bosing, keyin asl papkada borligini tekshiring.",
+          "en": "Restore",
+          "ru": "Восстановить"
+        }
+      ],
+      "visual": {
+        "kind": "flow",
+        "title": "O‘chirishdan tiklashgacha",
+        "labels": [
+          "Faylni tekshirish",
+          "Delete",
+          "Recycle Bin",
+          "Restore",
+          "Asl papkada tasdiqlash"
+        ],
+        "caption": "Recycle Bin vaqtinchalik yordam beradi; alohida zaxira nusxaning o‘rnini bosmaydi."
+      },
+      "activity": {
+        "kind": "files",
+        "goal": "Xavfsiz simulyatsiyada faylni o‘chirib, yana tiklang.",
+        "instructions": [
+          "Virtual papkadagi namuna faylni tanlang.",
+          "Delete bosing va Recycle Bin ichiga o‘ting.",
+          "Restore tanlang.",
+          "Asl papkani qayta ochib fayl qaytganini tasdiqlang; xato bo‘lsa Reset bosing."
+        ],
+        "task": "hisobot.docx faylini Recycle Bin ichiga o‘tkazing va Maktab papkasiga qaytaring."
+      },
+      "examples": [
+        "Downloads ichidagi keraksiz o‘rnatish faylini o‘chirganda avval nomini tekshiring.",
+        "Muhim hujjatni Recycle Bin bo‘shatishdan avval alohida joyga nusxalang."
+      ],
+      "assignment": {
+        "instructions": [
+          "Simulyatorda bitta namuna faylni Delete qiling.",
+          "Recycle Bin orqali Restore bajaring.",
+          "Qaysi holatlarda fayl Bin ichiga tushmasligi mumkinligini eslatmadan yozing."
+        ],
+        "criteria": [
+          "To‘g‘ri fayl o‘chirilgan va Restore qilingan.",
+          "Recycle Bin doimiy zaxira emasligi tushuntirilgan."
+        ]
+      },
+      "quiz": [
+        {
+          "id": "q_lesson_computer_04_04_01",
+          "prompt": "Faylni tasodifan Delete qildingiz. Avval qayerni tekshirasiz?",
+          "options": [
+            "Task Manager",
+            "Sound sozlamasi",
+            "Recycle Bin",
+            "Windows Update"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Task Manager jarayonlarni ko‘rsatadi.",
+            "Sound sozlamasi audio qurilmalar uchun.",
+            "Ko‘p mahalliy fayllar Recycle Bin ichida vaqtincha turadi.",
+            "Windows Update tizimni yangilaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_04_04_02",
+          "prompt": "Recycle Bin ichida kerakli faylni topdingiz. Qanday qilib uni qaytarasiz?",
+          "options": [
+            "Recycle Binni bo‘shatish",
+            "Faylni yana Delete qilish",
+            "Kengaytmasini o‘zgartirish",
+            "Faylni tanlab Restore qilish"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Bo‘shatish fayllarni olib tashlaydi.",
+            "Yana Delete qilish tiklamaydi.",
+            "Kengaytma fayl turini o‘zgartirib yuborishi mumkin.",
+            "Restore faylni odatda oldingi papkasiga qaytaradi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_04_04_03",
+          "prompt": "Fayl Recycle Bin ichida emas. Qaysi xulosa ehtiyotkor va to‘g‘ri?",
+          "options": [
+            "Joy yoki o‘chirish usuliga qarab Bin chetlab o‘tilgan bo‘lishi mumkin; boshqa zaxirani tekshiring",
+            "Fayl hech qachon mavjud bo‘lmagan",
+            "Windowsni darhol qayta o‘rnating",
+            "Barcha papkalarni o‘chirib ko‘ring"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Tashqi, tarmoq yoki doimiy o‘chirish holatlari Bin xatti-harakatini o‘zgartirishi mumkin.",
+            "Fayl yo‘qolishi mavjud bo‘lmaganini isbotlamaydi.",
+            "Qayta o‘rnatish keskin va ma’lumotni xavfga qo‘yadi.",
+            "Boshqa papkalarni o‘chirish muammoni kuchaytiradi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_04_04_04",
+          "prompt": "Recycle Binni bo‘shatishdan oldin nima qilish muhim?",
+          "options": [
+            "Klaviatura tilini almashtirish",
+            "Tiklash kerak bo‘lgan fayl bor-yo‘qligini tekshirish",
+            "Monitorni o‘chirish",
+            "Barcha fayl nomlarini bir xil qilish"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Tilni almashtirish fayllarni tiklamaydi.",
+            "Bo‘shatish tiklash imkonini kamaytiradi, avval kerakli fayllarni qaytaring yoki saqlang.",
+            "Monitor amali Bin tarkibiga ta’sir qilmaydi.",
+            "Bir xil nomlar chalkashlik tug‘diradi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_04_04_05",
+          "prompt": "Muhim loyiha uchun eng ishonchli odat qaysi?",
+          "options": [
+            "Recycle Binni muntazam bo‘shatib, nusxa qilmaslik",
+            "Nomni eslab qolishning o‘zi",
+            "Recycle Bin bilan birga alohida zaxira nusxa saqlash",
+            "Faylni faqat Desktopda qoldirish"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Bo‘shatish tiklash imkonini kamaytiradi.",
+            "Nomni eslash faylni qaytarmaydi.",
+            "Alohida zaxira nusxasi Recycle Bin bo‘shatilgan yoki qurilma shikastlangan holatda yordam beradi.",
+            "Desktopda saqlash alohida zaxira nusxasi bo‘lmaydi."
+          ]
+        }
+      ],
+      "summary": [
+        "Ko‘p o‘chirilgan fayl Recycle Bin orqali tiklanadi, ammo barcha joy va o‘chirish usullari bir xil emas.",
+        "Binni bo‘shatishdan oldin kerakli fayllarni qaytaring; muhim ishni alohida zaxiralang."
+      ],
+      "commonMistakes": [
+        "Recycle Bin ichidagi fayl har qanday holatda ham qaytadi deb o‘ylash.",
+        "Restore tugmasidan keyin faylni asl joyidan tekshirmaslik."
+      ],
+      "reminder": "Keyingi darsda fayl kengaytmasi, ZIP, USB va zaxira nusxalarni o‘rganasiz.",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/find-the-recycle-bin-in-windows",
+        "https://support.microsoft.com/en-us/windows/experience/backup-recovery/backup-and-restore-with-file-history",
+        "https://support.microsoft.com/en-us/onedrive/restore-your-onedrive-files"
+      ],
+      "id": "lesson_computer_04_04",
+      "prerequisites": [
+        "lesson_computer_04_03"
+      ],
+      "nextLessonId": "lesson_computer_04_05"
+    },
+    {
+      "title": "File extensions, ZIP, USB flash drive va zaxira nusxalar",
+      "description": "Fayl turini taning, arxiv yarating, fleshkani xavfsiz uzing va muhim ishni zaxiralang.",
+      "estimatedMinutes": 12,
+      "difficulty": "medium",
+      "objectives": [
+        "Keng tarqalgan fayl kengaytmalarini turiga moslaydi.",
+        "Fayllarni ZIP arxivga yig‘ish va ochish ketma-ketligini tushuntiradi.",
+        "USB qurilmadan ko‘chirgach xavfsiz chiqarish va alohida zaxira nusxa saqlashni tanlaydi."
+      ],
+      "introduction": "Ustoz bir nechta suratni bitta arxivda yuborishni so‘radi, muhim fayllarni esa fleshkaga saqlamoqchisiz. Fayl turi va nusxaning holatini tekshirish ma’lumotni yo‘qotmaslikka yordam beradi.",
+      "explanation": [
+        "Kengaytma fayl nomining oxiridagi tur belgisi: .docx hujjat, .xlsx jadval, .pdf hujjat almashish nusxasi, .jpg yoki .png rasm, .zip esa arxiv bo‘lishi mumkin. Windows 11 File Explorerda View > Show > File name extensions, Windows 10da View tab > File name extensions orqali ko‘rsatish mumkin.",
+        "ZIP bir nechta fayl yoki papkani bitta arxivga jamlaydi va ko‘pincha hajmni kichraytiradi. U parol bilan himoyalangan bo‘ladi degani emas. Windows 11 versiyasiga qarab right-click > Compress to ZIP file yoki Show more options > Send to > Compressed (zipped) folder; Windows 10da odatda Send to > Compressed (zipped) folderni tanlang. Ochishda Extract all yoki Extract buyrug‘idan foydalaning.",
+        "USB fleshka tashqi saqlash joyi, zaxira esa alohida nusxa. Ko‘chirish tugaganini, fayl ochilishini va kerakli hamma narsa nusxalanganini tekshiring. Windows taskbaridagi Safely Remove Hardware and Eject Media yoki qurilmaga mos Eject amali bilan chiqarish xavfsizroq. Cloud sync o‘zgarishni boshqa joyga ham tarqatishi mumkin, shuning uchun sync har doim mustaqil backup degani emas."
+      ],
+      "terms": [
+        {
+          "term": "File extension",
+          "meaning": "Fayl nomi oxiridagi, uning turini ko‘rsatadigan qo‘shimcha.",
+          "en": "File extension",
+          "ru": "Расширение файла"
+        },
+        {
+          "term": "ZIP archive",
+          "meaning": "Fayl va papkalarni bitta siqilgan arxivga jamlaydigan format.",
+          "en": "ZIP archive",
+          "ru": "ZIP-архив"
+        },
+        {
+          "term": "Backup",
+          "meaning": "Asl nusxa yo‘qolsa tiklash uchun alohida saqlangan nusxa.",
+          "en": "Backup",
+          "ru": "Резервная копия"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "Kengaytmani ko‘rsating",
+          "detail": "Windows 11: View > Show > File name extensions. Windows 10: View tab > File name extensions.",
+          "en": "File name extensions",
+          "ru": "Расширения имён файлов"
+        },
+        {
+          "action": "ZIP arxiv yarating",
+          "detail": "Fayl/papkani right-click qiling. Windows 10da Send to > Compressed (zipped) folder; Windows 11 buildiga qarab Compress to ZIP file yoki Show more options ichidagi shu buyruq.",
+          "en": "Compress to ZIP file",
+          "ru": "Сжать в ZIP-файл"
+        },
+        {
+          "action": "Fleshkani chiqarishdan oldin tekshiring",
+          "detail": "Ko‘chirish tugasin, fayl ochilishini tekshiring, so‘ng taskbardagi Safely Remove Hardware and Eject Media yoki Ejectni tanlang.",
+          "en": "Eject",
+          "ru": "Извлечь"
+        }
+      ],
+      "visual": {
+        "kind": "flow",
+        "title": "Faylni ulashish va zaxiralash",
+        "labels": [
+          "Kengaytmani ko‘ring",
+          "ZIPga jamlang",
+          "USBga nusxa oling",
+          "Nusxani tekshiring",
+          "Eject qiling"
+        ],
+        "caption": "ZIP siqadi, USB ko‘chma saqlaydi, backup esa alohida tiklash nusxasini beradi."
+      },
+      "activity": {
+        "kind": "files",
+        "goal": "Namuna fayllarni aniqlang, ZIP qiling va zaxira joyini tekshiring.",
+        "instructions": [
+          "Fayl kengaytmalarini ko‘ring.",
+          "Bir nechta namuna faylni ZIPga jamlang.",
+          "Virtual USBga nusxa oling va nusxa ochilishini tekshiring.",
+          "Ejectni tanlab, mashqni qayta boshlang."
+        ],
+        "task": "Hisobot.docx va rasm.png fayllarini topshiriq.zip arxiviga jamlang, zaxirasini USB nusxada tekshiring."
+      },
+      "examples": [
+        "Elektron pochtaga bir nechta rasm yuborishda ularni ZIP qilish biriktirishni tartibli qilishi mumkin.",
+        "Safarga olib ketiladigan fleshkada hujjat nusxasi bo‘lsin, asl nusxani ham boshqa joyda saqlang."
+      ],
+      "assignment": {
+        "instructions": [
+          "Uch fayl kengaytmasini topib, turini yozing.",
+          "Ikki namuna faylni ZIP arxivga jamlang va Extract orqali oching.",
+          "Muhim ishning USB yoki boshqa alohida joydagi nusxasini tekshiring.",
+          "Fleshka chiqarishdan oldin Eject amalini toping."
+        ],
+        "criteria": [
+          "Kengaytma va fayl turi to‘g‘ri moslangan.",
+          "Arxiv yaratilgan va ochilgan.",
+          "Nusxa tekshirilgan, USB Eject bilan chiqarilgan."
+        ]
+      },
+      "quiz": [
+        {
+          "id": "q_lesson_computer_04_05_01",
+          "prompt": "‘hisobot.docx’ faylining .docx qismi nimani bildiradi?",
+          "options": [
+            "Papka yo‘lini",
+            "Fayl qaysi monitorda turganini",
+            "Kompyuter parolini",
+            "Fayl kengaytmasi va hujjat turini"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Papka yo‘li fayl qayerda ekanini ko‘rsatadi.",
+            "Monitor kengaytma bilan bog‘liq emas.",
+            "Kengaytma maxfiy parol emas.",
+            "Kengaytma Windowsga fayl turini aniqlashda yordam beradi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_04_05_02",
+          "prompt": "Bir nechta faylni ZIP qildingiz. Qaysi fikr to‘g‘ri?",
+          "options": [
+            "Fayllar bitta arxivga jamlanadi; bu avtomatik parol himoyasini anglatmaydi",
+            "Barcha fayl o‘chib ketadi",
+            "ZIP har doim virusni tekshiradi",
+            "ZIP arxivni oddiy papka deb hisoblash mumkin"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "ZIP jamlash yoki siqishga yordam beradi, lekin parol va antivirus himoyasini o‘zi kafolatlamaydi.",
+            "Arxivlash faylni o‘chirish degani emas.",
+            "ZIP arxiv antivirus emas.",
+            "Arxiv ichidagi tarkib va oddiy papka boshqaruvi farq qiladi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_04_05_03",
+          "prompt": "Hujjat fleshkaga ko‘chirildi. Chiqishdan avval nima qilasiz?",
+          "options": [
+            "Kompyuterni o‘chirib, faylni tekshirmaslik",
+            "Nusxa borligi va ochilishini tekshirib, Ejectni tanlash",
+            "Fleshka simini darhol tortish",
+            "Asl faylni ham o‘chirish"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Tekshirmasdan o‘chirish ko‘chishdagi xatoni yashiradi.",
+            "Nusxani tasdiqlash ma’lumot ko‘chganini, Eject esa qurilmani uzishga tayyorligini tekshiradi.",
+            "Yozish tugamagan bo‘lsa fayl buzilishi mumkin.",
+            "Asl nusxani o‘chirish zaxirasiz qoldiradi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_04_05_04",
+          "prompt": "Windows 11da file extension ko‘rsatish uchun qaysi yo‘l mos?",
+          "options": [
+            "Settings > Sound > Output",
+            "Recycle Bin > Restore",
+            "File Explorer > View > Show > File name extensions",
+            "Start > Power > Shut down"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Ovoz sozlamasi fayl nomini ko‘rsatmaydi.",
+            "Restore o‘chirilgan faylni qaytaradi.",
+            "Windows 11 File Explorerning View > Show ichida file name extensions sozlamasi bo‘lishi mumkin.",
+            "Bu Windowsni o‘chiradi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_04_05_05",
+          "prompt": "Cloud sync yoqilgan bo‘lsa, nega muhim hujjat uchun yana backup kerak bo‘lishi mumkin?",
+          "options": [
+            "Sync hech qachon internetdan foydalanmaydi",
+            "Backup faqat fayl nomini o‘zgartiradi",
+            "Cloud papka fayllarni ko‘rsatmaydi",
+            "O‘chirish yoki xato o‘zgarish sinxronlanib, boshqa joyga ham tarqalishi mumkin"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Sync odatda internet yoki tarmoq aloqasidan foydalanadi.",
+            "Backup nusxa saqlashga xizmat qiladi.",
+            "Cloud papkada ham fayl ko‘rish mumkin.",
+            "Sinxronlash ko‘pincha holatni yangilaydi; mustaqil backup tarixiy nusxani saqlashi mumkin."
+          ]
+        }
+      ],
+      "summary": [
+        "Kengaytma fayl turini ko‘rsatadi; ZIP fayllarni jamlaydi, lekin avtomatik parol bermaydi.",
+        "USBdan nusxa olgach faylni tekshiring, Eject qiling va muhim ishning alohida zaxirasini saqlang."
+      ],
+      "commonMistakes": [
+        "Kengaytmani yashirib yoki tasodifan o‘zgartirib fayl turini chalkashtirish.",
+        "ZIPni xavfsizlik himoyasi deb hisoblash yoki fleshkani yozish tugamasdan uzish."
+      ],
+      "reminder": "Keyingi modulda dasturlarni xavfsiz o‘rnatish, yangilash va olib tashlashni o‘rganasiz.",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/zip-and-unzip-files",
+        "https://support.microsoft.com/en-us/windows/experience/fileexplorer/file-explorer-in-windows",
+        "https://support.microsoft.com/en-us/windows/experience/backup-recovery/backup-and-restore-with-file-history"
+      ],
+      "id": "lesson_computer_04_05",
+      "prerequisites": [
+        "lesson_computer_04_04"
+      ],
+      "nextLessonId": "lesson_computer_05_01"
+    }
+  ]
+}

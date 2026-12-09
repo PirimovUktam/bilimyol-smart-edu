@@ -15,7 +15,7 @@ SELECT pg_temp.assert_condition(NOT has_function_privilege('anon', 'public.save_
 SELECT pg_temp.assert_condition((
   SELECT count(*) FROM public.courses c JOIN public.lessons l ON l.id = c.starter_lesson_id
   WHERE c.id = l.course_id AND l.is_published AND NOT l.is_archived
-) = 4, 'four courses have an accessible starter in their own curriculum');
+) = 5, 'five courses have an accessible starter in their own curriculum');
 
 SELECT set_config('request.jwt.claim.sub', '00000000-0000-0000-0000-000000000601', true);
 SET LOCAL ROLE authenticated;

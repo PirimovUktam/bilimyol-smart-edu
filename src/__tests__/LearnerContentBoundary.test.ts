@@ -35,6 +35,11 @@ describe('learner content boundary', () => {
     expect(lesson.reinforcementExercise.id).toBe('q_server');
   });
 
+  it('ignores the empty default computer_content object on existing lessons', () => {
+    const lesson = mapLearnerLesson({ ...row, computer_content: {} });
+    expect(lesson).not.toHaveProperty('computerContent');
+  });
+
   it('normalizes curated snake_case embedded questions without leaking a raw alias', () => {
     const { questions: _questions, ...curated } = row;
     const lesson = mapLearnerLesson({ ...curated, steps: [{ ...row.steps[0], interactive_question: row.questions[0] }] });

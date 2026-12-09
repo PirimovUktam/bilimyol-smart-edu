@@ -94,6 +94,10 @@ const hasPassedRequiredQuestions = (lesson: Lesson, answeredQuestionIds: string[
       !isValidAssessment(step.interactiveQuestion, lesson.courseId, lesson.skillId, allowMultiSkill)))) return false;
   const requiredIds = new Set(lesson.steps.flatMap((step) => step.interactiveQuestion ? [step.interactiveQuestion.id] : []));
   // complete_lesson currently rejects an empty required-assessment set too.
+  if (lesson.courseId === 'course_computer_literacy_01') {
+    const correctCount = [...requiredIds].filter((id) => answeredQuestionIds.includes(id)).length;
+    return requiredIds.size > 0 && correctCount >= Math.ceil(requiredIds.size * 0.8);
+  }
   return requiredIds.size > 0 && [...requiredIds].every((id) => hasText(id) && answeredQuestionIds.includes(id));
 };
 

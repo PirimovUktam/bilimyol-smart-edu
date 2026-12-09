@@ -1,0 +1,1004 @@
+{
+  "id": "computer_m03",
+  "title": "Windows 11 operatsion tizimi",
+  "description": "Windows ish stolini boshqarish, sozlamalarni topish va qurilmani o‘zingizga moslashni o‘rganing.",
+  "lessons": [
+    {
+      "title": "Windows nima va operatsion tizim qanday ishlaydi?",
+      "description": "Windowsning kompyuterdagi vazifasini va tizim bilan ishlashning asosiy bosqichlarini bilib oling.",
+      "estimatedMinutes": 9,
+      "difficulty": "easy",
+      "objectives": [
+        "Operatsion tizim va ilova vazifalarini farqlaydi.",
+        "Windowsni qulflash, hisobdan chiqish va o‘chirish amallarini vaziyatga mos tanlaydi."
+      ],
+      "introduction": "Kompyuter yoqilgach ish stoli paydo bo‘ladi, ilovalar ochiladi va fayllar saqlanadi. Windows shu ishlarning ortida qanday yordam berishini bilsangiz, kundalik amallar tushunarli bo‘ladi.",
+      "explanation": [
+        "Operatsion tizim kompyuterning asosiy dasturiy qatlami. Windows protsessor, xotira, ekran va boshqa qurilmalar bilan ishlashni muvofiqlashtiradi, fayllarga kirish va ilovalarni ishga tushirishga yo‘l beradi. Qurilma yoqilganda Windows ishga tushishi uchun vaqt kerak bo‘ladi.",
+        "Windows ilova bilan bir xil emas. Windows — muhit, Paint yoki brauzer esa alohida vazifa bajaradigan ilovalar. Bir nechta ilovadan foydalanib, ularning oynalari orasida almashishingiz mumkin. Dastur yangilanishi yoki qurilma xususiyatiga qarab ko‘rinish biroz farq qiladi.",
+        "Windows 10 bilan hali ishlash mumkin, ammo uning odatiy qo‘llab-quvvatlashi 2025-yil 14-oktabrda tugagan. Microsoft kengaytirilgan xavfsizlik yangilanishlarini (ESU) alohida shartlarga mos qurilma va foydalanuvchilarga taklif qiladi. Maktab yoki ish qurilmasi bo‘lsa, yangilashni IT mas’uli bilan rejalashtiring va almashtirishdan oldin muhim fayllarni zaxiralang.",
+        "Ishdan qisqa muddatga ketayotgan bo‘lsangiz Windows+L bilan qulflang. Akkauntni yopmoqchi bo‘lsangiz Start > profil belgisidan Sign outni tanlang. Ishni tugatgach fayllarni saqlab Start > Power > Shut downni tanlang. Restart qayta yuklaydi; u o‘chirish bilan bir xil emas."
+      ],
+      "terms": [
+        {
+          "term": "Operatsion tizim",
+          "meaning": "Kompyuterning qurilmalari, fayllari va ilovalari bilan ishlashni muvofiqlashtiradigan asosiy dastur.",
+          "en": "Operating system",
+          "ru": "Операционная система"
+        },
+        {
+          "term": "Sign out",
+          "meaning": "Joriy foydalanuvchi akkauntidan chiqadi.",
+          "en": "Sign out",
+          "ru": "Выйти"
+        },
+        {
+          "term": "Shut down",
+          "meaning": "Windows ishini yakunlab kompyuterni o‘chiradi.",
+          "en": "Shut down",
+          "ru": "Завершение работы"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "Windows ish stoliga kiring",
+          "detail": "Yuklanish tugagach hisobga kiring; shaxsiy qurilmada faqat o‘zingizga tegishli paroldan foydalaning.",
+          "en": "Sign in",
+          "ru": "Войти"
+        },
+        {
+          "action": "Ishdan vaqtincha keting",
+          "detail": "Windows+L bilan ekranni qulflang; qaytganda hisobingizni oching.",
+          "en": "Lock",
+          "ru": "Заблокировать"
+        },
+        {
+          "action": "Ishni yakunlang",
+          "detail": "Fayllarni saqlang, Start > Power > Shut downni tanlang. Windows 10 va 11da menyu joylashuvi biroz farq qilishi mumkin.",
+          "en": "Start > Power > Shut down",
+          "ru": "Пуск > Питание > Завершение работы"
+        }
+      ],
+      "visual": {
+        "kind": "flow",
+        "title": "Windows bilan ish kuni",
+        "labels": [
+          "Quvvatni yoqish",
+          "Windows yuklanadi",
+          "Hisobga kirish",
+          "Ilovada ishlash",
+          "Saqlash va xavfsiz tugatish"
+        ],
+        "caption": "Kompyuterni o‘chirishdan avval ochiq ishni saqlang."
+      },
+      "activity": {
+        "kind": "windows",
+        "goal": "Vaziyatga mos Windows amali va yakunlash yo‘lini tanlang.",
+        "instructions": [
+          "Vaziyat kartasini o‘qing.",
+          "Lock, Sign out, Shut down yoki Restart orasidan tanlang.",
+          "Natijada nima bo‘lishini ko‘ring.",
+          "Xato javob izohini o‘qib, yangi vaziyatni sinang."
+        ],
+        "task": "Tanaffusga chiqish, boshqa odamga akkaunt topshirish va kun oxirida ishni yakunlash holatlariga mos amalni tanlang."
+      },
+      "examples": [
+        "Sinf kompyuteridan bir necha daqiqaga uzoqlashganda Lock ekranni himoyalaydi, ochiq ishni yopmaydi.",
+        "O‘quv xonasi kompyuterini boshqalarga berishdan oldin akkauntingizdan chiqish kerak bo‘lishi mumkin."
+      ],
+      "assignment": {
+        "instructions": [
+          "Lock, Sign out, Shut down va Restart amallaridan har biriga mos kundalik vaziyat yozing.",
+          "Windowsda Start menyusidan Power menyusini ochib, Shut down joyini toping; haqiqiy qurilmani faqat ish tugagach o‘chiring.",
+          "Qaysi amal faylni avtomatik saqlamasligini ayting."
+        ],
+        "criteria": [
+          "To‘rtta amal vaziyatga mos ajratilgan.",
+          "O‘chirishdan avval saqlash zarurligi ko‘rsatilgan."
+        ]
+      },
+      "quiz": [
+        {
+          "id": "q_lesson_computer_03_01_01",
+          "prompt": "Kutubxonadagi kompyuterdan bir necha daqiqaga turib ketyapsiz, fayllaringiz ochiq qolishi kerak. Nima qilasiz?",
+          "options": [
+            "Brauzerni o‘chirib, monitorni yoqasiz",
+            "Akkauntdan chiqib, faylni saqlamasdan ketasiz",
+            "Windows+L bilan qulflaysiz",
+            "Shut downni tanlaysiz"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Brauzer va monitor amali hisobni himoya qilmaydi.",
+            "Sign out ochiq sessiyani yopishi mumkin, saqlanmagan ish yo‘qolishi ehtimoli bor.",
+            "Lock ekranga kirishni to‘sadi va odatda ilovalarni ochiq qoldiradi.",
+            "Shut down ishni yakunlab kompyuterni o‘chiradi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_03_01_02",
+          "prompt": "Matn muharriri Windows ichida ochildi. Windowsning roli qaysi?",
+          "options": [
+            "Faqat hujjatni qog‘ozga bosish",
+            "Faqat klaviaturada harf terish",
+            "Matn faylining nomini avtomatik belgilash",
+            "Ilovalarning qurilmalar bilan ishlash muhitini boshqarish"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Printer chiqaradi, Windowsning yagona vazifasi emas.",
+            "Matnni foydalanuvchi klaviaturada kiritadi.",
+            "Fayl nomini saqlashda foydalanuvchi belgilashi mumkin.",
+            "Operatsion tizim qurilma va ilovalar ishini muvofiqlashtiradi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_03_01_03",
+          "prompt": "Kun oxirida hujjatni saqlab kompyuterni o‘chirmoqchisiz. Qaysi tartib to‘g‘ri?",
+          "options": [
+            "Faylni saqlash, Start > Power > Shut down",
+            "Shut down, keyin faylni saqlash",
+            "Windows+L bosib quvvat simini tortish",
+            "Faqat monitorni o‘chirish"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Avval saqlash, so‘ng Windows menyusidan to‘g‘ri o‘chirish saqlanmagan ishni yo‘qotish xavfini kamaytiradi.",
+            "O‘chirgandan keyin faylga o‘zgartirish kiritib bo‘lmaydi.",
+            "Lock elektrni uzishni xavfsiz qilmaydi.",
+            "Monitorni o‘chirish Windowsni yakunlamaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_03_01_04",
+          "prompt": "Dastur yangilanishi tugagach qayta ishga tushirish so‘raldi. Qaysi amal mos?",
+          "options": [
+            "File Explorer",
+            "Restart",
+            "Sign out",
+            "Lock"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "File Explorer fayllarni ko‘rish ilovasi.",
+            "Restart Windowsni yopib qayta yuklaydi; yangilanishlar ba’zan shuni talab qiladi.",
+            "Sign out akkauntdan chiqadi, tizimni qayta yuklamaydi.",
+            "Lock ekranni qulflaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_03_01_05",
+          "prompt": "Nima uchun Windows va matn muharririni bir xil deb bo‘lmaydi?",
+          "options": [
+            "Windows faqat printer",
+            "Matn muharriri kompyuterning jismoniy qismi",
+            "Windows operatsion tizim, matn muharriri esa hujjat yozish ilovasi",
+            "Ikkalasi ham klaviatura"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Windows qurilmalar va ilovalarni boshqaradi, printer emas.",
+            "Matn muharriri software hisoblanadi.",
+            "Operatsion tizim ilovalar ishlashi uchun muhit yaratadi; matn muharriri hujjat yaratadi.",
+            "Klaviatura jismoniy kiritish qurilmasi."
+          ]
+        }
+      ],
+      "summary": [
+        "Windows qurilma va ilovalar ishini boshqaradigan operatsion tizimdir.",
+        "Lock, Sign out, Shut down va Restart turli vazifani bajaradi; o‘chirishdan oldin saqlang."
+      ],
+      "commonMistakes": [
+        "Monitorni o‘chirishni Windowsni o‘chirish deb hisoblash.",
+        "Lock va Sign outni bir xil deb o‘ylash."
+      ],
+      "reminder": "Keyingi darsda ish stoli, Start va Taskbarni topasiz.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/paths/explore-basic-computer-concepts/",
+        "https://support.microsoft.com/en-us/windows/experience/power-battery/shut-down-sleep-or-hibernate-your-pc",
+        "https://support.microsoft.com/en-us/windows/experience/fileexplorer/file-explorer-in-windows",
+        "https://support.microsoft.com/en-us/windows/experience/personalization/customize-the-windows-start-menu"
+      ],
+      "id": "lesson_computer_03_01",
+      "prerequisites": [
+        "lesson_computer_02_04"
+      ],
+      "nextLessonId": "lesson_computer_03_02"
+    },
+    {
+      "title": "Desktop, Start Menu va Taskbar",
+      "description": "Windows ish stolida ilovalar va ochiq oynalarni toping.",
+      "estimatedMinutes": 9,
+      "difficulty": "easy",
+      "objectives": [
+        "Desktop, Start Menu va Taskbar vazifalarini farqlaydi.",
+        "Start yoki Taskbar orqali kerakli ilovani topib ochadi."
+      ],
+      "introduction": "Dars hujjatini tez ochish kerak, lekin ish stolida ko‘p belgi bor. Desktop, Start va Taskbar nimaga xizmat qilishini bilish ilovaga yo‘l topishni osonlashtiradi.",
+      "explanation": [
+        "Desktop — Windowsga kirgandan keyin ko‘rinadigan ish maydoni. Unda fon, yorliqlar, fayl va papkalar bo‘lishi mumkin. Yorliq dastur yoki faylning o‘ziga olib boradi; yorliqni o‘chirish odatda asl faylni o‘chirish bilan bir xil emas.",
+        "Start menyusi ilovalar, qidiruv va quvvat amallariga kirish beradi. Windows 11da Start tugmasi odatda Taskbar markazida, Windows 10da odatda chap tomonda turadi; foydalanuvchi joylashuvni o‘zgartirishi mumkin. Windows tugmasi Startni ochadi.",
+        "Taskbar Windows 10da ekran chetiga ko‘chirilishi mumkin; Windows 11da odatda pastda turadi va belgilarini chap yoki markazga tekislash mumkin. U ochiq oynalar va mahkamlangan ilovalarni ko‘rsatadi. Belgini tanlab oynaga o‘ting; kontekst menyusidan ilovani Taskbarga mahkamlash yoki olib tashlash mumkin. Versiyaga qarab menyu ko‘rinishi farqlanadi."
+      ],
+      "terms": [
+        {
+          "term": "Desktop",
+          "meaning": "Windowsga kirgandan keyin ko‘rinadigan ish maydoni.",
+          "en": "Desktop",
+          "ru": "Рабочий стол"
+        },
+        {
+          "term": "Start menu",
+          "meaning": "Ilovalar, qidiruv va quvvat amallarini ochadigan menyu.",
+          "en": "Start menu",
+          "ru": "Меню «Пуск»"
+        },
+        {
+          "term": "Taskbar",
+          "meaning": "Ochiq va mahkamlangan ilovalar belgilarini ko‘rsatadigan panel.",
+          "en": "Taskbar",
+          "ru": "Панель задач"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "Startni oching",
+          "detail": "Start tugmasini tanlang yoki Windows tugmasini bosing.",
+          "en": "Start",
+          "ru": "Пуск"
+        },
+        {
+          "action": "Ilovani qidiring",
+          "detail": "Start ochilgach ilova nomini yozing va natijada to‘g‘ri ilovani tanlang.",
+          "en": "Search",
+          "ru": "Поиск"
+        },
+        {
+          "action": "Ochiq oynaga qayting",
+          "detail": "Taskbar belgisi orqali ilova oynasiga qayting; Win+Tab ham ochiq oynalarni ko‘rsatadi.",
+          "en": "Taskbar",
+          "ru": "Панель задач"
+        }
+      ],
+      "visual": {
+        "kind": "diagram",
+        "title": "Windows ish maydonining uch qismi",
+        "labels": [
+          "Desktop: ish maydoni",
+          "Start: ilova va quvvat menyusi",
+          "Taskbar: ochiq va mahkamlangan ilovalar"
+        ],
+        "caption": "Windows 10 va 11da tugmalar joyi yoki menyu ko‘rinishi farq qilishi mumkin."
+      },
+      "activity": {
+        "kind": "windows",
+        "goal": "Startdan ilovani topib, Taskbardan unga qayting.",
+        "instructions": [
+          "Desktopdagi yorliqlarni ko‘rib chiqing.",
+          "Startni ochib kerakli ilova nomini qidiring.",
+          "Ilovani ishga tushiring.",
+          "Taskbar yoki Alt+Tab orqali unga qayting va mashqni takrorlang."
+        ],
+        "task": "Settings ilovasini Start orqali toping, oching va Taskbar qayerda ekanini ko‘rsating."
+      },
+      "examples": [
+        "Brauzer ko‘p ishlatilsa, uni Taskbarga mahkamlash keyingi kirishni tezlashtiradi.",
+        "Bir necha hujjat ochiq bo‘lsa, Taskbar belgisi orqali keraklisiga qaytish mumkin."
+      ],
+      "assignment": {
+        "instructions": [
+          "Desktop, Start va Taskbarni Windows qurilmangizda toping.",
+          "Start orqali Settingsni oching.",
+          "Ochiq oynaga Taskbardan qayting; mahkamlashni xohlamasangiz sozlamani o‘zgartirmang."
+        ],
+        "criteria": [
+          "Uch qism to‘g‘ri topilgan.",
+          "Ilova Startdan ochilib, Taskbardan qayta tanlangan."
+        ]
+      },
+      "quiz": [
+        {
+          "id": "q_lesson_computer_03_02_01",
+          "prompt": "Ilovani nomi bo‘yicha tez topmoqchisiz. Qaysi yo‘l qulay?",
+          "options": [
+            "Desktop fonini almashtirish",
+            "Monitor tugmasini bosish",
+            "Taskbarni yashirish",
+            "Startni ochib ilova nomini qidirish"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Fon o‘zgarishi qidiruv emas.",
+            "Monitor tugmasi ilova izlamaydi.",
+            "Taskbarni yashirish topishni qiyinlashtirishi mumkin.",
+            "Start orqali qidiruv ilova nomini yozib topishga yordam beradi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_03_02_02",
+          "prompt": "Ekranda ochiq oynaga qaytish uchun qaysi joyni tekshirasiz?",
+          "options": [
+            "Taskbar",
+            "Recycle Bin ichidagi fayl",
+            "Quvvat kabeli",
+            "Til ko‘rsatkichi"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Taskbar ochiq ilovalarning belgilarini ko‘rsatadi va ularga qaytishga yordam beradi.",
+            "Recycle Bin o‘chirilgan fayllar uchun.",
+            "Quvvat kabeli ekran boshqaruvi emas.",
+            "Til ko‘rsatkichi kiritish tilini ko‘rsatadi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_03_02_03",
+          "prompt": "Windows 11da Start tugmasi odatda qayerda, Windows 10da odatda qayerda?",
+          "options": [
+            "Windows 10da Start yo‘q",
+            "11da Taskbar markazida, 10da chap tomonda",
+            "11da ekranning yuqorisida, 10da faqat Desktopda",
+            "Ikkalasida ham faqat Recycle Bin ichida"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Windows 10da Start mavjud.",
+            "Standart holatda Windows 11 Start tugmasi markazda, Windows 10da chap tomonda; foydalanuvchi sozlamani o‘zgartirishi mumkin.",
+            "Bu odatiy joylashuvni noto‘g‘ri aytadi.",
+            "Start Recycle Bin ichida bo‘lmaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_03_02_04",
+          "prompt": "Taskbar belgisini bossangiz, nima bo‘lishi mumkin?",
+          "options": [
+            "Windowsni qayta o‘rnatish",
+            "Batareyani almashtirish",
+            "Mahkamlangan ilovani ochish yoki uning oynasiga qaytish",
+            "Faylni avtomatik o‘chirish"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Qayta o‘rnatish maxsus jarayon.",
+            "Batareya qurilma qismini almashtirishni talab qiladi.",
+            "Taskbar ochish va ochiq oyna orasida o‘tishga xizmat qiladi.",
+            "Belgi bosish o‘chirish buyrug‘i emas."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_03_02_05",
+          "prompt": "Desktopdagi yorliqni olib tashlamoqchisiz, asl faylni esa saqlamoqchisiz. Nima haqida ehtiyot bo‘lasiz?",
+          "options": [
+            "Barcha fayllarni Recycle Bin bo‘shatish",
+            "Taskbarni bosish",
+            "Windowsni qulflash",
+            "Yorliq va asl faylni farqlab, Delete tasdiq oynasini tekshirish"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Recycle Binni bo‘shatish asl o‘chirilgan fayllarni tiklashni qiyinlashtiradi.",
+            "Taskbar bu vazifani bajarmaydi.",
+            "Qulflash fayl yoki yorliqni o‘chirmaydi.",
+            "Yorliq asl faylga yo‘l ko‘rsatadi; aynan nimani o‘chirayotganingizni tasdiqlash kerak."
+          ]
+        }
+      ],
+      "summary": [
+        "Desktop ish maydoni, Start menyusi ilova va tizim amallari, Taskbar esa ochiq yoki mahkamlangan ilovalar uchun.",
+        "Windows versiyasiga qarab Startning odatiy joylashuvi va menyu ko‘rinishi o‘zgaradi."
+      ],
+      "commonMistakes": [
+        "Taskbar va Desktopni bir xil joy deb o‘ylash.",
+        "Yorliqni asl fayl bilan adashtirib o‘chirish."
+      ],
+      "reminder": "Keyingi darsda ilova oynalarini joylashtirish va boshqarishni mashq qilasiz.",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/experience/personalization/customize-the-windows-start-menu",
+        "https://support.microsoft.com/en-us/windows/experience/personalization/customize-the-taskbar-in-windows"
+      ],
+      "id": "lesson_computer_03_02",
+      "prerequisites": [
+        "lesson_computer_03_01"
+      ],
+      "nextLessonId": "lesson_computer_03_03"
+    },
+    {
+      "title": "Oynalarni ochish, yopish va boshqarish",
+      "description": "Ilova oynalarini almashtiring, kattalashtiring va tartibli joylashtiring.",
+      "estimatedMinutes": 10,
+      "difficulty": "easy",
+      "objectives": [
+        "Minimize, Maximize, Restore va Close boshqaruvlarini farqlaydi.",
+        "Windows 10/11 oynalarini yorliq yoki Snap yordamida yonma-yon joylaydi."
+      ],
+      "introduction": "Jadvaldagi ma’lumotni brauzerdagi ko‘rsatma bilan solishtirish kerak. Ikki oynani tartibli joylashtirish ularning orasida qayta-qayta izlashni kamaytiradi.",
+      "explanation": [
+        "Oyna sarlavha satrida ilova nomi turadi. Minimize oynani taskbar yoki vazifalar joyiga yashiradi, lekin ilovani yopmaydi. Maximize oynani ekranni to‘ldiradi; Restore oldingi o‘lchamga qaytaradi; Close oynani yopadi.",
+        "Alt+Tab ochiq oynalar orasida o‘tadi. Windows+Left yoki Windows+Right faol oynani ekranning chap yoki o‘ng tomoniga Snap qiladi. Windows 10da shunday joylashtirilgach Snap Assist qarshi tomonga boshqa oynani taklif qilishi mumkin.",
+        "Windows 11da Maximize tugmasi ustiga olib borish Snap Layouts variantlarini ko‘rsatishi mumkin; takliflar ekran o‘lchami va qurilmaga bog‘liq. Windows 10da oynani chetga sudrash yoki Windows+yo‘nalish tugmasidan foydalaning. Joylashuv ishlamasa, oynani qo‘lda o‘lchamlang."
+      ],
+      "terms": [
+        {
+          "term": "Minimize",
+          "meaning": "Oynani vaqtincha ko‘rinishdan olib, ilovani ishlayotgan holda qoldiradi.",
+          "en": "Minimize",
+          "ru": "Свернуть"
+        },
+        {
+          "term": "Maximize / Restore",
+          "meaning": "Oynani butun ekranga yoyadi yoki oldingi o‘lchamiga qaytaradi.",
+          "en": "Maximize / Restore",
+          "ru": "Развернуть / Восстановить"
+        },
+        {
+          "term": "Snap",
+          "meaning": "Oynani ekranning chetiga yoki maketdagi joyga tartiblaydi.",
+          "en": "Snap",
+          "ru": "Привязка"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "Oynani kattalashtiring",
+          "detail": "Maximize tugmasini tanlang; yana bosib Restore qilishingiz mumkin.",
+          "en": "Maximize / Restore",
+          "ru": "Развернуть / Восстановить"
+        },
+        {
+          "action": "Ikkinchi oynani oching",
+          "detail": "Startdan boshqa ilovani toping va ishga tushiring.",
+          "en": "Open app",
+          "ru": "Открыть приложение"
+        },
+        {
+          "action": "Oynalarni yonma-yon qo‘ying",
+          "detail": "Windows+Left yoki Windows+Right bosing; Windows 11da Maximize ustiga olib borib Snap Layoutsni ham tanlashingiz mumkin.",
+          "en": "Snap Layouts",
+          "ru": "Макеты привязки"
+        }
+      ],
+      "visual": {
+        "kind": "flow",
+        "title": "Oynani joylashtirish",
+        "labels": [
+          "Ilovani oching",
+          "Oynani tanlang",
+          "Ekran cheti yoki maketni tanlang",
+          "Ikkinchi oynani joylashtiring"
+        ],
+        "caption": "Windows 10 va 11da Snap boshqaruvi bor, ammo maket ko‘rinishi farq qiladi."
+      },
+      "activity": {
+        "kind": "windows",
+        "goal": "Faol oynani almashtiring, kattalashtiring va ikki oyna bilan ishlang.",
+        "instructions": [
+          "Ikki simulyatsiya oynasini oching.",
+          "Alt+Tab bilan oynani almashtiring.",
+          "Bir oynani kattalashtirib, so‘ng Restore qiling.",
+          "Snap orqali oynalarni yonma-yon joylashtiring; xato bo‘lsa Reset bosing."
+        ],
+        "task": "Brauzer oynasi va hujjat oynasini yonma-yon joylashtirib, biridan ikkinchisiga o‘ting."
+      },
+      "examples": [
+        "Jadvaldagi raqamlarni dars topshirig‘i bilan solishtirish uchun ikki oynani yonma-yon qo‘ying.",
+        "Ilova hozir kerak bo‘lmasa Minimize qiling; ma’lumotni saqlash uchun faylni yopishdan avval Save bosing."
+      ],
+      "assignment": {
+        "instructions": [
+          "Ikki ilovani oching.",
+          "Alt+Tab bilan ular o‘rtasida kamida bir marta o‘ting.",
+          "Oynalarni yonma-yon joylashtiring va qayta tiklang.",
+          "Ish tugagach saqlash kerak bo‘lgan ilovani saqlab, Close qiling."
+        ],
+        "criteria": [
+          "Oynalar to‘g‘ri boshqarilgan.",
+          "Minimize va Close farqi izohlangan."
+        ]
+      },
+      "quiz": [
+        {
+          "id": "q_lesson_computer_03_03_01",
+          "prompt": "Hujjat oynasini vaqtincha ko‘zdan yashirib, ilovani ochiq qoldirmoqchisiz. Qaysi boshqaruv?",
+          "options": [
+            "Minimize",
+            "Close",
+            "Shut down",
+            "Delete"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Minimize oynani yashiradi, ilovani esa ishlayotgan holda qoldiradi.",
+            "Close oynani yopadi.",
+            "Shut down butun Windowsni yakunlaydi.",
+            "Delete fayl yoki tanlangan narsani o‘chirishi mumkin."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_03_03_02",
+          "prompt": "Oyna to‘liq ekranda, uni oldingi kichikroq o‘lchamiga qaytarmoqchisiz. Qaysi amal?",
+          "options": [
+            "Refresh",
+            "Restore",
+            "Minimize",
+            "Sign out"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Refresh oynani eski o‘lchamga qaytarmaydi.",
+            "Restore maximized oynani avvalgi o‘lchamiga qaytaradi.",
+            "Minimize uni yashiradi.",
+            "Sign out akkauntdan chiqadi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_03_03_03",
+          "prompt": "Windows 10da ikki oynani yonma-yon qo‘ymoqchisiz. Qaysi yo‘l mos?",
+          "options": [
+            "Delete tugmasini ushlab turish",
+            "Faqat monitorni o‘chirish",
+            "Windows+Left/Right yoki oynani chetga sudrash",
+            "Windows+L"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Delete matn yoki tanlangan elementni o‘chiradi.",
+            "Monitorni o‘chirish oynani joylashtirmaydi.",
+            "Snap oynani ekranning yarmi tomon joylashtirishga yordam beradi.",
+            "Windows+L kompyuterni qulflaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_03_03_04",
+          "prompt": "Windows 11da oynani yonma-yon joylashtirish maketlarini ko‘rish uchun qayerdan boshlaysiz?",
+          "options": [
+            "Recycle Binni ochish",
+            "Taskbar soatini o‘chirish",
+            "Faqat Ctrl+S bosish",
+            "Maximize tugmasi ustiga ko‘rsatkichni olib borish"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Recycle Bin o‘chirilgan fayllar uchun.",
+            "Soat maket tanlashni ochmaydi.",
+            "Ctrl+S saqlash buyrug‘i.",
+            "Ko‘p Windows 11 qurilmalarida Maximize tugmasi ustiga olib borish Snap Layoutsni ko‘rsatadi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_03_03_05",
+          "prompt": "Brauzer va hujjatni bir-biridan ko‘rib ishlatish kerak. Qaysi tartib qulay?",
+          "options": [
+            "Ikkala oynani ochib, Snap bilan yonma-yon joylashtirish",
+            "Birini yopib, har safar qayta ochish",
+            "Monitorni o‘chirib, audio tinglash",
+            "Faqat ish stoli fonini o‘zgartirish"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Yonma-yon oynalar ma’lumotni solishtirishga yordam beradi.",
+            "Yopish qayta ochishni talab qiladi va taqqoslashni sekinlashtiradi.",
+            "Monitor tasvirni ko‘rsatmay qoladi.",
+            "Fon oynalarni tartiblamaydi."
+          ]
+        }
+      ],
+      "summary": [
+        "Minimize oynani yashiradi, Maximize kattalashtiradi, Restore o‘lchamni qaytaradi, Close oynani yopadi.",
+        "Alt+Tab oynalarni almashtiradi; Snap ularni yonma-yon joylaydi, Windows 10/11 ko‘rinishi biroz farq qiladi."
+      ],
+      "commonMistakes": [
+        "Minimize ilovani yopadi deb o‘ylash.",
+        "Snap joylashuvini faylni saqlash bilan adashtirish."
+      ],
+      "reminder": "Keyingi darsda Settings ichidan tizim sozlamalarini topasiz.",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ],
+      "id": "lesson_computer_03_03",
+      "prerequisites": [
+        "lesson_computer_03_02"
+      ],
+      "nextLessonId": "lesson_computer_03_04"
+    },
+    {
+      "title": "Windows Settings: asosiy sozlamalar",
+      "description": "Settingsni oching, qidiruvdan foydalaning va o‘zgarishlarni ehtiyotkorlik bilan tekshiring.",
+      "estimatedMinutes": 9,
+      "difficulty": "easy",
+      "objectives": [
+        "Settingsni kamida ikki yo‘l bilan ochadi.",
+        "Sozlama qidiruvidan foydalanib, o‘zgarish joyini topadi.",
+        "Noma’lum tizim o‘zgarishidan oldin uning ta’sirini baholaydi."
+      ],
+      "introduction": "Kompyuterda ovoz balandligini yoki ekran yorqinligini o‘zgartirish kerak. Kerakli sozlama qayerdaligini bilmasangiz ham, Settings qidiruvi yo‘l topishga yordam beradi.",
+      "explanation": [
+        "Settings — Windows tizim sozlamalarini boshqaradigan ilova. Windows 11da Start > Settings yoki Windows+I orqali ochiladi. Windows 10da ham Windows+I ishlaydi; kategoriyalar nomi va joyi versiya yangilanishiga qarab farq qilishi mumkin.",
+        "Settings ichida System, Bluetooth & devices, Network & internet, Personalization, Apps, Accounts va boshqa bo‘limlar mavjud. Qidiruv maydoniga ‘sound’ yoki ‘display’ kabi so‘z yozib, mos natijani toping. Ruscha Windowsda sozlama nomlari rus tilida ko‘rinadi.",
+        "Sozlamani o‘zgartirishdan oldin qaysi qurilma yoki foydalanuvchiga ta’sir qilishini o‘qing. Ba’zi amallar administrator ruxsati talab qiladi. Noma’lum qiymatni almashtirmang; tavsiya qilingan yoki mavjud holatni qayd qilib, zarur bo‘lsa kattalardan yoki IT yordamidan so‘rang."
+      ],
+      "terms": [
+        {
+          "term": "Settings",
+          "meaning": "Windows sozlamalarini ko‘rish va boshqarish ilovasi.",
+          "en": "Settings",
+          "ru": "Параметры"
+        },
+        {
+          "term": "Category",
+          "meaning": "O‘xshash tizim sozlamalarini jamlaydigan bo‘lim.",
+          "en": "Category",
+          "ru": "Раздел"
+        },
+        {
+          "term": "Administrator",
+          "meaning": "Tizimga ta’sir qiladigan ayrim o‘zgarishlarni tasdiqlash vakolatiga ega foydalanuvchi.",
+          "en": "Administrator",
+          "ru": "Администратор"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "Settingsni klaviaturadan oching",
+          "detail": "Windows+I tugmalarini bosing; Windows 10 va 11da bu yorliq Settingsni ochadi.",
+          "en": "Settings",
+          "ru": "Параметры"
+        },
+        {
+          "action": "Bo‘limni qidiring",
+          "detail": "Qidiruvga ‘display’ yoki ‘sound’ yozing va natijaning nomini o‘qing.",
+          "en": "Find a setting",
+          "ru": "Найти параметр"
+        },
+        {
+          "action": "O‘zgarishdan oldin tekshiring",
+          "detail": "Sozlama izohini o‘qing; ruxsat yoki ta’siri noaniq bo‘lsa, o‘zgartirmang.",
+          "en": "Apply",
+          "ru": "Применить"
+        }
+      ],
+      "visual": {
+        "kind": "hierarchy",
+        "title": "Settings ichida yo‘l topish",
+        "labels": [
+          "Settings",
+          "Qidiruv",
+          "Kategoriya",
+          "Aniq sozlama",
+          "Natijani tekshirish"
+        ],
+        "caption": "Qidiruv sozlamani topadi; qiymatni o‘zgartirishdan oldin tavsifini o‘qing."
+      },
+      "activity": {
+        "kind": "windows",
+        "goal": "Settings ichidan kerakli bo‘limni toping va xavfsiz qaror qiling.",
+        "instructions": [
+          "Windows+I orqali Settingsni oching.",
+          "Qidiruvga berilgan so‘zni yozing.",
+          "Natija nomi va izohini o‘qing.",
+          "O‘zgarishni qo‘llamasdan, qayerdan topilganini qayd eting."
+        ],
+        "task": "‘Sound/Звук’ so‘zini qidirib, tovush sozlamasi qayerdan ochilishini toping. Settings ruscha interfeysda ‘Параметры’ deb ataladi."
+      },
+      "examples": [
+        "Ovoz qurilmasini tekshirish uchun Settings qidiruvida sound yozing, natija nomini tekshiring.",
+        "Hisob yoki tarmoq o‘zgarishi administrator huquqini so‘rasa, parolni taxmin qilmang; mas’ul kishidan yordam oling."
+      ],
+      "assignment": {
+        "instructions": [
+          "Windows+I orqali Settingsni oching.",
+          "Qidiruvdan Display, Sound yoki Bluetooth sozlamalaridan birini toping.",
+          "Tanlangan bo‘lim nomini va u nimani boshqarishini yozing.",
+          "Hech qanday noaniq tizim qiymatini o‘zgartirmang."
+        ],
+        "criteria": [
+          "Settings to‘g‘ri ochilgan.",
+          "Bo‘lim nomi va vazifasi mos qayd qilingan."
+        ]
+      },
+      "quiz": [
+        {
+          "id": "q_lesson_computer_03_04_01",
+          "prompt": "Settingsni klaviatura yorlig‘i bilan ochmoqchisiz. Qaysi birikma ishlaydi?",
+          "options": [
+            "Shift+Tab",
+            "Windows+I",
+            "Ctrl+X",
+            "Alt+F4"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Shift+Tab ko‘p shakllarda oldingi maydonga o‘tadi.",
+            "Windows+I Windows Settings ilovasini ochadi.",
+            "Ctrl+X tanlangan matnni kesadi.",
+            "Alt+F4 faol oynani yopadi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_03_04_02",
+          "prompt": "Tovush sozlamasini qayerdan topishni bilmayapsiz. Qaysi yo‘l tez yordam beradi?",
+          "options": [
+            "Klaviatura tilini almashtirish",
+            "Monitor quvvatini uzish",
+            "Settings qidiruviga sound deb yozish",
+            "Ish stolida barcha faylni o‘chirish"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Til o‘zgartirish ovoz sozlamasini ochmaydi.",
+            "Monitorni uzish audio sozlamasini topmaydi.",
+            "Qidiruv sozlama nomini topishga yordam beradi.",
+            "Fayllarni o‘chirish sozlama qidirmaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_03_04_03",
+          "prompt": "Administrator ruxsati so‘raldi, lekin siz sababini tushunmadingiz. Nima qilasiz?",
+          "options": [
+            "Tasodifiy parol kiritasiz",
+            "Barcha xavfsizlikni o‘chirasiz",
+            "Kompyuterni qayta o‘rnatasiz",
+            "O‘zgarish ta’sirini tekshirib, mas’ul kattadan yoki IT yordamidan so‘raysiz"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Taxminiy parol kiritish foyda bermaydi.",
+            "Xavfsizlikni o‘chirish qo‘shimcha xavf tug‘diradi.",
+            "Qayta o‘rnatish bu vazifa uchun keskin va keraksiz.",
+            "Tizimga ta’sir qiladigan o‘zgarishni ruxsatsiz yoki tushunmasdan bajarish kerak emas."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_03_04_04",
+          "prompt": "Windows 10 va 11da Settings bo‘limlari ko‘rinishi farq qilishi mumkin. Qaysi xulosa to‘g‘ri?",
+          "options": [
+            "Windows+I odatda Settingsni ochadi, lekin kategoriya joylashuvi farq qilishi mumkin",
+            "Barcha sahifa nomlari doim bir xil",
+            "Windows 10da Settings ilovasi yo‘q",
+            "Faqat sichqoncha bilan ochish mumkin"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Yorliq ikkala versiyada ham ishlatiladi, menyu va bo‘limlar yangilanishga qarab o‘zgarishi mumkin.",
+            "Interfeys versiyaga qarab o‘zgaradi.",
+            "Windows 10da ham Settings bor.",
+            "Start menyusi va Windows+I kabi yo‘llar mavjud."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_03_04_05",
+          "prompt": "Sozlama o‘zgarishini qo‘llashdan oldin nima tekshirish foydali?",
+          "options": [
+            "Tasodifiy administrator parolini",
+            "Qaysi qurilma yoki akkauntga ta’sir qilishini va qiymat izohini",
+            "Faqat Settings oynasining rangini",
+            "Kompyuter korpusining vaznini"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Parolni taxmin qilish xavfsiz emas.",
+            "Ta’sirini bilish kutilmagan tizim muammosini kamaytiradi.",
+            "Rang funksiyani tushuntirmaydi.",
+            "Korpus vazni sozlama xavfiga aloqasiz."
+          ]
+        }
+      ],
+      "summary": [
+        "Windows+I Settingsni ochadi; qidiruv kerakli bo‘limni topishga yordam beradi.",
+        "Ta’sirini tushunmagan tizim sozlamasini o‘zgartirmang va kerak bo‘lsa yordam so‘rang."
+      ],
+      "commonMistakes": [
+        "Windows 10 va 11da barcha menyular aynan bir xil bo‘ladi deb kutish.",
+        "Administrator ruxsatini so‘rov sababini tushunmasdan tasdiqlash."
+      ],
+      "reminder": "Keyingi darsda til, ekran, ovoz va Accessibility sozlamalarini ko‘rasiz.",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/experience/exploring-windows-settings",
+        "https://support.microsoft.com/en-us/accessibility/windows/understand-and-explore-windows-settings"
+      ],
+      "id": "lesson_computer_03_04",
+      "prerequisites": [
+        "lesson_computer_03_03"
+      ],
+      "nextLessonId": "lesson_computer_03_05"
+    },
+    {
+      "title": "Til, klaviatura, displey, ovoz va Accessibility",
+      "description": "Til va ko‘rinish sozlamalarini toping, qurilmangizga mos qulaylik vositalarini tanlang.",
+      "estimatedMinutes": 12,
+      "difficulty": "easy",
+      "objectives": [
+        "Windows 10/11da klaviatura tili, displey va ovoz bo‘limlarini topadi.",
+        "Accessibility vositasini ehtiyojga mos tanlaydi.",
+        "Displey o‘zgarishini tavsiya qilingan qiymat bilan tekshiradi."
+      ],
+      "introduction": "Dars materiali rus tilidagi interfeysda ochildi, matnni o‘zbekcha yozish va ovozni quloqchinga chiqarish kerak. Kerakli sozlamalarni topish ishni qulay qiladi.",
+      "explanation": [
+        "Windows 11da til uchun Settings > Time & language > Language & region bo‘limini oching; Windows 10da Settings > Time & Language > Language yo‘li ishlatiladi. Til qo‘shish yoki klaviatura joylashuvini o‘zgartirishda Windows yuklab olish va ruxsat so‘rashi mumkin. Windows+Space mavjud kiritish tillari orasida almashadi.",
+        "Displey sozlamalari Windows 11da Settings > System > Display, Windows 10da Settings > System > Display bo‘limida. Scale matn va belgilar o‘lchamiga, resolution tasvir aniqligiga ta’sir qiladi. Avval Recommended deb belgilangan qiymatni ishlating; noto‘g‘ri rezolyutsiya matnni xira yoki elementlarni kichik qilishi mumkin.",
+        "Ovoz qurilmasini Settings > System > Sound bo‘limidan tanlang, kerak bo‘lsa taskbardagi karnay belgisini tekshiring. Accessibility yoki Windows 10dagi Ease of Access bo‘limi Narrator, Magnifier, captions va boshqa qulaylik vositalarini taklif qiladi. Kerakli vositani sinab, o‘qish va ishlatishga qulayligini tekshiring."
+      ],
+      "terms": [
+        {
+          "term": "Keyboard layout",
+          "meaning": "Bosilgan klavish qaysi harf yoki belgini kiritishini belgilaydigan joylashuv.",
+          "en": "Keyboard layout",
+          "ru": "Раскладка клавиатуры"
+        },
+        {
+          "term": "Display resolution",
+          "meaning": "Ekrandagi tasvir necha nuqta bilan chizilishini belgilaydi.",
+          "en": "Display resolution",
+          "ru": "Разрешение дисплея"
+        },
+        {
+          "term": "Accessibility",
+          "meaning": "Turli ehtiyojdagi foydalanuvchilarga kompyuterdan foydalanishni yengillashtiradigan vositalar.",
+          "en": "Accessibility",
+          "ru": "Специальные возможности"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "Klaviatura tilini almashtiring",
+          "detail": "Windows+Space bosib mavjud layoutlar ro‘yxatini ko‘ring; kerakli tilni tanlang.",
+          "en": "Windows+Space",
+          "ru": "Windows+Пробел"
+        },
+        {
+          "action": "Displey bo‘limini oching",
+          "detail": "Settings > System > Display. Scale yoki resolutionni faqat ehtiyoj bo‘lsa va tavsiya qiymatini ko‘rib o‘zgartiring.",
+          "en": "System > Display",
+          "ru": "Система > Дисплей"
+        },
+        {
+          "action": "Ovoz va qulaylikni tekshiring",
+          "detail": "System > Sounddan chiqish qurilmasini tanlang; Accessibility (Windows 10: Ease of Access) ichida Magnifier yoki captionsni ko‘ring.",
+          "en": "Sound / Accessibility",
+          "ru": "Звук / Специальные возможности"
+        }
+      ],
+      "visual": {
+        "kind": "hierarchy",
+        "title": "Sozlama qayerda?",
+        "labels": [
+          "Time & language: klaviatura tili",
+          "System > Display: ekran",
+          "System > Sound: tovush",
+          "Accessibility: ko‘rish va eshitish qulayligi"
+        ],
+        "caption": "Windows 10da til uchun Time & Language, Windows 11da Time & language nomi ishlatiladi."
+      },
+      "activity": {
+        "kind": "windows",
+        "goal": "Sozlama yo‘lini toping va mos vositani tanlang.",
+        "instructions": [
+          "Vaziyatni tanlang: boshqa til, xira ekran, ovoz chiqmasligi yoki kichik matn.",
+          "Settingsdagi mos bo‘limga o‘ting.",
+          "Qaysi sozlamani tekshirishni tanlang.",
+          "O‘zgarishdan keyin natijani ko‘rib, avvalgi holatga qaytarish yo‘lini aniqlang."
+        ],
+        "task": "Matn kichik ko‘rinayotgan bo‘lsa Displaydagi Scale yoki Accessibility vositasidan qaysi biri mos kelishini tanlang."
+      },
+      "examples": [
+        "Rus tilidagi Windowsda o‘zbekcha yozish uchun kiritish tilini qo‘shish va Windows+Space bilan almashtirish mumkin.",
+        "Mayda matnni vaqtincha kattalashtirish uchun Magnifier, doimiy kattaroq elementlar uchun Display Scale mos kelishi mumkin."
+      ],
+      "assignment": {
+        "instructions": [
+          "Qurilmangizda Settingsni oching.",
+          "Time & language, Display, Sound va Accessibility bo‘limlari qayerda ekanini yozing.",
+          "Bir qulaylik vositasini ochib, nima qilishini tushuntiring; kerak bo‘lmasa o‘zgarishni qo‘llamang."
+        ],
+        "criteria": [
+          "Bo‘lim yo‘llari to‘g‘ri topilgan.",
+          "Tanlangan Accessibility vositasi vazifasi bilan tushuntirilgan."
+        ]
+      },
+      "quiz": [
+        {
+          "id": "q_lesson_computer_03_05_01",
+          "prompt": "Rus tilidagi Windowsda o‘zbekcha yozish uchun boshqa klaviatura joylashuvini tanlamoqchisiz. Qaysi yorliq tillar orasida almashadi?",
+          "options": [
+            "Alt+F4",
+            "Windows+L",
+            "Windows+Space",
+            "Ctrl+S"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Alt+F4 faol oynani yopadi.",
+            "Windows+L ekranni qulflaydi.",
+            "Windows+Space mavjud kiritish tillari yoki klaviatura joylashuvlari orasida almashadi.",
+            "Ctrl+S saqlaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_03_05_02",
+          "prompt": "Ekrandagi yozuv juda kichik. Qaysi sozlama birinchi navbatda ko‘rib chiqiladi?",
+          "options": [
+            "Printer siyohi",
+            "Num Lock",
+            "Recycle Bin",
+            "Display Scale yoki Magnifier"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Siyoh qog‘ozga chiqarishga ta’sir qiladi.",
+            "Num Lock raqamlar blokiga tegishli.",
+            "Recycle Bin o‘chirilgan fayllarni saqlaydi.",
+            "Scale butun interfeys elementlarini kattalashtirishi, Magnifier esa vaqtincha kattalashtirishi mumkin."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_03_05_03",
+          "prompt": "Windows 11da displey sozlamasini qayerdan ochasiz?",
+          "options": [
+            "Settings > System > Display",
+            "Start > Power > Shut down",
+            "File Explorer > Downloads",
+            "Settings > Apps > Uninstall"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Windows 11da Display System bo‘limida joylashgan.",
+            "Bu kompyuterni o‘chiradi.",
+            "Downloads fayllar papkasi.",
+            "Bu ilovalarni boshqarish joyi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_03_05_04",
+          "prompt": "Quloqchinga ovoz chiqmayapti. Qaysi yo‘l maqsadga mos?",
+          "options": [
+            "Taskbar belgisini yashirish",
+            "Settings > System > Soundda chiqish qurilmasini tekshirish",
+            "Display resolutionni kamaytirish",
+            "Tilni o‘zgartirish"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Belgini yashirish muammoni bartaraf qilmaydi.",
+            "Sound bo‘limida audio chiqish qurilmasini tanlash mumkin.",
+            "Tasvir o‘lchami ovoz chiqishini tuzatmaydi.",
+            "Til audio qurilmani tanlamaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_03_05_05",
+          "prompt": "Tasvir xiralashdi va siz resolutionni o‘zgartirmoqchisiz. Xavfsiz boshlash usuli qaysi?",
+          "options": [
+            "Monitor kabelini tortish",
+            "Barcha displey drayverlarini o‘chirish",
+            "Recommended qiymatni tekshirib, o‘zgarishdan so‘ng ekranni baholash",
+            "Tasodifiy eng past qiymatni tanlash"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Kabelni tortish tasvirni yo‘qotishi mumkin.",
+            "Drayverlarni o‘chirish oddiy sozlash qadami emas.",
+            "Recommended qiymat ko‘pincha ekran uchun mos bo‘ladi; natijani tekshirib keyin qaror qiling.",
+            "Tasodifiy qiymat tasvirni yomonlashtirishi mumkin."
+          ]
+        }
+      ],
+      "summary": [
+        "Til, Display va Sound bo‘limlari Settingsda joylashgan; Windows+Space kiritish tilini almashtiradi.",
+        "Accessibility vositalarini ehtiyojga mos tanlang va displey o‘zgarishini tekshiring."
+      ],
+      "commonMistakes": [
+        "Kiritish tilini Windows interfeysi tiliga teng deb o‘ylash.",
+        "Tavsiya qilingan resolutionni tekshirmasdan o‘zgartirish."
+      ],
+      "reminder": "Keyingi modulda fayl va papkalarni Windows File Explorer orqali boshqarasiz.",
+      "sources": [
+        "https://support.microsoft.com/en-us/accessibility/windows/understand-and-explore-windows-settings",
+        "https://support.microsoft.com/en-us/accessibility/windows/make-your-mouse-keyboard-and-other-input-devices-easier-to-use"
+      ],
+      "id": "lesson_computer_03_05",
+      "prerequisites": [
+        "lesson_computer_03_04"
+      ],
+      "nextLessonId": "lesson_computer_04_01"
+    }
+  ]
+}

@@ -12,6 +12,7 @@ import '../datasources/lessons_data.dart';
 import '../datasources/questions_data.dart';
 import '../datasources/roadmaps_data.dart';
 import '../datasources/starter_lessons_data.dart';
+import '../datasources/computer_literacy_curriculum.dart';
 
 class _SkillBaseline {
   final int score;
@@ -428,7 +429,9 @@ class InMemoryLearnerRepository extends ILearnerRepository {
       if (!_profile.completedLessonIds.contains(lessonId)) {
         final list = List<String>.from(_profile.completedLessonIds)
           ..add(lessonId);
-        final roadmapNodes = courseId != null
+        final roadmapNodes = courseId == computerLiteracyCourseId
+            ? computerLiteracyRoadmapNodes
+            : courseId != null
             ? (seedRoadmapNodes[courseId] ?? const [])
             : seedRoadmapNodes.values.expand((nodes) => nodes).toList();
         final targetNodeIds = roadmapNodes
@@ -509,7 +512,8 @@ class InMemoryLearnerRepository extends ILearnerRepository {
         )
         .toList();
     final baseline = _skillBaselines[courseId]?[skillId];
-    final postBaselineAttempts = baseline != null &&
+    final postBaselineAttempts =
+        baseline != null &&
             baseline.attemptCountAtBaseline <= skillAttempts.length
         ? skillAttempts.skip(baseline.attemptCountAtBaseline).toList()
         : skillAttempts;
@@ -606,8 +610,8 @@ class InMemoryLearnerRepository extends ILearnerRepository {
       // English placement scores remain isolated from independent lesson mastery.
       final computedScore =
           (courseId == 'course_eng_01' && lessonId == 'placement_test')
-              ? null
-              : _computeCourseSkillScore(courseId, skillId);
+          ? null
+          : _computeCourseSkillScore(courseId, skillId);
       final currentScores = Map<String, Map<String, SkillScore>>.from(
         _profile.scoresByCourse,
       );
@@ -702,7 +706,11 @@ class InMemoryLearnerRepository extends ILearnerRepository {
       }
     }
     if (question == null) {
-      for (final lesson in seedLessons.values) {
+      final bundledLessons = [
+        ...seedLessons.values,
+        ...computerLiteracyLessons.values,
+      ];
+      for (final lesson in bundledLessons) {
         for (final step in lesson.steps) {
           if (step.interactiveQuestion?.id == questionId) {
             question = step.interactiveQuestion;
@@ -1005,8 +1013,8 @@ class InMemoryLearnerRepository extends ILearnerRepository {
     if (rawPlacementScores is Map) {
       for (final entry in rawPlacementScores.entries) {
         if (entry.key is String && entry.value is num) {
-          placementScoreByCourse[entry.key as String] =
-              (entry.value as num).toInt();
+          placementScoreByCourse[entry.key as String] = (entry.value as num)
+              .toInt();
         }
       }
     }
@@ -1051,18 +1059,23 @@ class InMemoryLearnerRepository extends ILearnerRepository {
       name: json['name'] is String ? json['name'] as String : fallback.name,
       lastName: json['lastName'] is String ? json['lastName'] as String : '',
       username: json['username'] is String ? json['username'] as String : null,
-      avatarUrl: json['avatarUrl'] is String ? json['avatarUrl'] as String : null,
+      avatarUrl: json['avatarUrl'] is String
+          ? json['avatarUrl'] as String
+          : null,
       selectedCourseId: json['selectedCourseId'] is String
           ? json['selectedCourseId'] as String
           : fallback.selectedCourseId,
-      goal: _parseGoal(json['goal'] is String ? json['goal'] as String : null) ??
+      goal:
+          _parseGoal(json['goal'] is String ? json['goal'] as String : null) ??
           fallback.goal,
       dailyMinutes: json['dailyMinutes'] is num
           ? (json['dailyMinutes'] as num).toInt()
           : fallback.dailyMinutes,
       initialLevel:
           _parseInitialLevel(
-            json['initialLevel'] is String ? json['initialLevel'] as String : null,
+            json['initialLevel'] is String
+                ? json['initialLevel'] as String
+                : null,
           ) ??
           fallback.initialLevel,
       courseLevels: courseLevels,
@@ -1108,11 +1121,11 @@ class InMemoryLearnerRepository extends ILearnerRepository {
       return null;
     }
     final clampedScore = score.toInt().clamp(0, 100);
-    final masteryName =
-        raw['masteryLevel'] is String ? raw['masteryLevel'] as String : null;
-    final mastery = MasteryLevel.values
-            .where((m) => m.name == masteryName)
-            .firstOrNull ??
+    final masteryName = raw['masteryLevel'] is String
+        ? raw['masteryLevel'] as String
+        : null;
+    final mastery =
+        MasteryLevel.values.where((m) => m.name == masteryName).firstOrNull ??
         SkillScoringEngine.getMasteryLevel(clampedScore);
     return SkillScore(
       skillId: skillId,
@@ -1173,14 +1186,18 @@ class InMemoryLearnerRepository extends ILearnerRepository {
       selectedAnswer: selectedAnswer,
       isCorrect: isCorrect,
       timestamp: timestamp.toInt(),
-      correctOption:
-          raw['correctOption'] is String ? raw['correctOption'] as String : null,
-      explanation:
-          raw['explanation'] is String ? raw['explanation'] as String : null,
+      correctOption: raw['correctOption'] is String
+          ? raw['correctOption'] as String
+          : null,
+      explanation: raw['explanation'] is String
+          ? raw['explanation'] as String
+          : null,
       newSkillScore: raw['newSkillScore'] is num
           ? (raw['newSkillScore'] as num).toInt().clamp(0, 100)
           : null,
-      xpAwarded: raw['xpAwarded'] is num ? (raw['xpAwarded'] as num).toInt() : 0,
+      xpAwarded: raw['xpAwarded'] is num
+          ? (raw['xpAwarded'] as num).toInt()
+          : 0,
       alreadyProcessed: raw['alreadyProcessed'] == true,
     );
   }

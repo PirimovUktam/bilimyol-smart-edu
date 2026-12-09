@@ -22,6 +22,7 @@ import '../ai_tutor/ai_tutor_screen.dart';
 import '../ai_tutor/yolchi_ai_sheet.dart';
 import '../reinforcement/reinforcement_sheet.dart';
 import 'audio_sim_wave_widget.dart';
+import 'computer_literacy_practice_widget.dart';
 import 'dictionary_sheet.dart';
 import 'flashcard_deck_widget.dart';
 import 'lesson_media_widget.dart';
@@ -225,6 +226,9 @@ class _InteractiveLessonScreenState
       lesson.steps.length - 1,
     );
     final currentStep = lesson.steps[currentStepIndex];
+    final activityCompleted =
+        currentStep.computerActivity != null &&
+        lessonState.completedComputerActivityStepIds.contains(currentStep.id);
     final totalSteps = lesson.steps.length;
     final progress = (currentStepIndex + 1) / totalSteps;
     final stepKey = '${lesson.id}:${currentStep.id}';
@@ -242,11 +246,7 @@ class _InteractiveLessonScreenState
       appBar: AppBar(
         toolbarHeight: isLargeText ? 64 : null,
         title: isLargeText
-            ? Text(
-                s.lessonLabel,
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
-              )
+            ? Text(s.lessonLabel, maxLines: 1, overflow: TextOverflow.ellipsis)
             : Text(
                 lesson.localizedTitle(lang),
                 softWrap: true,
@@ -263,6 +263,40 @@ class _InteractiveLessonScreenState
           },
         ),
         actions: [
+          if (lesson.courseId == 'course_computer_literacy_01') ...[
+            IconButton(
+              key: const Key('computer_previous_lesson'),
+              tooltip: 'Oldingi dars',
+              constraints: const BoxConstraints(minWidth: 44, minHeight: 44),
+              onPressed: () async {
+                final lessons = activeCourse?.lessons ?? const <String>[];
+                final index = lessons.indexOf(lesson.id);
+                if (index <= 0) return;
+                await ref
+                    .read(lessonSessionNotifierProvider.notifier)
+                    .startLesson(lessons[index - 1], uiLocale: lang);
+              },
+              icon: const Icon(Icons.skip_previous_rounded),
+            ),
+            IconButton(
+              key: const Key('computer_next_lesson'),
+              tooltip: 'Keyingi dars',
+              constraints: const BoxConstraints(minWidth: 44, minHeight: 44),
+              onPressed: () async {
+                if (!lessonState.isCompleted) return;
+                final lessons = activeCourse?.lessons ?? const <String>[];
+                final index = lessons.indexOf(lesson.id);
+                if (index < 0 || index >= lessons.length - 1) return;
+                await ref
+                    .read(lessonSessionNotifierProvider.notifier)
+                    .startLesson(lessons[index + 1], uiLocale: lang);
+              },
+              icon: Icon(
+                Icons.skip_next_rounded,
+                color: lessonState.isCompleted ? c.brand : c.slatefine,
+              ),
+            ),
+          ],
           IconButton(
             icon: const Icon(Icons.chat_bubble_outline_rounded),
             tooltip: s.askYolchiTooltip,
@@ -469,32 +503,33 @@ class _InteractiveLessonScreenState
                               children: currentStep
                                   .localizedHighlightNotes(lang)!
                                   .map((note) {
-                                return Padding(
-                                  padding: const EdgeInsets.only(bottom: 6),
-                                  child: Row(
-                                    crossAxisAlignment:
-                                        CrossAxisAlignment.start,
-                                    children: [
-                                      Icon(
-                                        Icons.check_circle_rounded,
-                                        size: 17,
-                                        color: c.brand,
-                                      ),
-                                      const SizedBox(width: 8),
-                                      Expanded(
-                                        child: Text(
-                                          note,
-                                          style: AppTypography.ui(
-                                            fontSize: 13,
-                                            fontWeight: FontWeight.w600,
-                                            color: c.ink,
+                                    return Padding(
+                                      padding: const EdgeInsets.only(bottom: 6),
+                                      child: Row(
+                                        crossAxisAlignment:
+                                            CrossAxisAlignment.start,
+                                        children: [
+                                          Icon(
+                                            Icons.check_circle_rounded,
+                                            size: 17,
+                                            color: c.brand,
                                           ),
-                                        ),
+                                          const SizedBox(width: 8),
+                                          Expanded(
+                                            child: Text(
+                                              note,
+                                              style: AppTypography.ui(
+                                                fontSize: 13,
+                                                fontWeight: FontWeight.w600,
+                                                color: c.ink,
+                                              ),
+                                            ),
+                                          ),
+                                        ],
                                       ),
-                                    ],
-                                  ),
-                                );
-                              }).toList(),
+                                    );
+                                  })
+                                  .toList(),
                             ),
                           ),
                           const SizedBox(height: 16),
@@ -561,6 +596,33 @@ class _InteractiveLessonScreenState
                                 }),
                               ],
                             ),
+                          ),
+                          const SizedBox(height: 16),
+                        ],
+
+                        if (currentStep.computerVisual != null) ...[
+                          ComputerLiteracyVisualWidget(
+                            key: ValueKey(
+                              'computer_visual_${lesson.id}_${currentStep.id}',
+                            ),
+                            visual: currentStep.computerVisual!,
+                            lessonId: lesson.id,
+                          ),
+                          const SizedBox(height: 16),
+                        ],
+                        if (currentStep.computerActivity != null) ...[
+                          ComputerLiteracyPracticeWidget(
+                            key: ValueKey(
+                              'computer_activity_${lesson.id}_${currentStep.id}',
+                            ),
+                            activity: currentStep.computerActivity!,
+                            uiLocale: lang,
+                            onCompleted: () => ref
+                                .read(lessonSessionNotifierProvider.notifier)
+                                .markComputerActivityCompleted(currentStep.id),
+                            onReset: () => ref
+                                .read(lessonSessionNotifierProvider.notifier)
+                                .resetComputerActivity(currentStep.id),
                           ),
                           const SizedBox(height: 16),
                         ],
@@ -637,7 +699,8 @@ class _InteractiveLessonScreenState
                   child: LayoutBuilder(
                     builder: (context, constraints) {
                       final q = currentStep.interactiveQuestion;
-                      final hasQuizInput = q != null &&
+                      final hasQuizInput =
+                          q != null &&
                           ((q.usesTextEvaluation || q.isSelfAssessed)
                               ? lessonState.textAnswer.trim().isNotEmpty
                               : q.mode == QuestionMode.wordMatch
@@ -649,7 +712,8 @@ class _InteractiveLessonScreenState
                                   (t) => t.trim().isNotEmpty,
                                 )
                               : lessonState.selectedOptionIndex != null);
-                      final canAdvanceAfterQuiz = q != null &&
+                      final canAdvanceAfterQuiz =
+                          q != null &&
                           lessonState.answerResult != null &&
                           ((q.isSelfAssessed &&
                                   lessonState.answerResult!.isCorrect) ||
@@ -725,7 +789,10 @@ class _InteractiveLessonScreenState
                                 size: 18,
                                 color: Colors.white,
                               ),
-                              onPressed: lessonState.isSubmittingAnswer
+                              onPressed:
+                                  lessonState.isSubmittingAnswer ||
+                                      (currentStep.computerActivity != null &&
+                                          !activityCompleted)
                                   ? null
                                   : () => _handleNextStep(context),
                             );
@@ -959,10 +1026,7 @@ class _InteractiveLessonScreenState
                     : (isRu
                           ? 'Напишите ответ на английском...'
                           : 'Javobingizni ingliz tilida yozing...'),
-                hintStyle: AppTypography.ui(
-                  fontSize: 13.5,
-                  color: c.slatefine,
-                ),
+                hintStyle: AppTypography.ui(fontSize: 13.5, color: c.slatefine),
                 filled: true,
                 fillColor: c.subtle,
                 contentPadding: const EdgeInsets.symmetric(
@@ -1006,10 +1070,7 @@ class _InteractiveLessonScreenState
                     : (isRu
                           ? 'Напишите ваш короткий текст на английском...'
                           : 'Qisqa matningizni ingliz tilida yozing...'),
-                hintStyle: AppTypography.ui(
-                  fontSize: 13,
-                  color: c.slatefine,
-                ),
+                hintStyle: AppTypography.ui(fontSize: 13, color: c.slatefine),
                 filled: true,
                 fillColor: c.subtle,
                 contentPadding: const EdgeInsets.all(14),
@@ -1038,9 +1099,7 @@ class _InteractiveLessonScreenState
                   decoration: BoxDecoration(
                     color: Color.alphaBlend(c.warningSoft, c.paper),
                     borderRadius: BorderRadius.circular(12),
-                    border: Border.all(
-                      color: c.warning.withValues(alpha: 0.4),
-                    ),
+                    border: Border.all(color: c.warning.withValues(alpha: 0.4)),
                   ),
                   child: Text(
                     question.localizedSelfAssessmentNotice(lang)!,
@@ -1060,9 +1119,7 @@ class _InteractiveLessonScreenState
                   decoration: BoxDecoration(
                     color: Color.alphaBlend(c.successSoft, c.paper),
                     borderRadius: BorderRadius.circular(12),
-                    border: Border.all(
-                      color: c.success.withValues(alpha: 0.4),
-                    ),
+                    border: Border.all(color: c.success.withValues(alpha: 0.4)),
                   ),
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
@@ -1121,7 +1178,14 @@ class _InteractiveLessonScreenState
               ],
             ],
           ] else if (question.mode == QuestionMode.wordMatch) ...[
-            _buildWordMatchUi(context, question, lessonState, notifier, isRu, c),
+            _buildWordMatchUi(
+              context,
+              question,
+              lessonState,
+              notifier,
+              isRu,
+              c,
+            ),
           ] else if (question.mode == QuestionMode.sentenceOrder) ...[
             _buildSentenceOrderUi(
               context,
@@ -1249,19 +1313,21 @@ class _InteractiveLessonScreenState
                                       ),
                                     ),
                                   ),
-                                  if (opt != _optionLabel(idx)) const SizedBox(width: 12),
-                                  if (opt != _optionLabel(idx)) Expanded(
-                                    child: Text(
-                                      opt,
-                                      style: AppTypography.ui(
-                                        fontSize: 14.5,
-                                        fontWeight: isSelected
-                                            ? FontWeight.w700
-                                            : FontWeight.w600,
-                                        color: c.ink,
+                                  if (opt != _optionLabel(idx))
+                                    const SizedBox(width: 12),
+                                  if (opt != _optionLabel(idx))
+                                    Expanded(
+                                      child: Text(
+                                        opt,
+                                        style: AppTypography.ui(
+                                          fontSize: 14.5,
+                                          fontWeight: isSelected
+                                              ? FontWeight.w700
+                                              : FontWeight.w600,
+                                          color: c.ink,
+                                        ),
                                       ),
                                     ),
-                                  ),
                                   if (isCorrectOption)
                                     Icon(
                                       Icons.check_circle_rounded,
@@ -1404,11 +1470,7 @@ class _InteractiveLessonScreenState
                       ),
                     ),
                     if (matchedRight != null) ...[
-                      Icon(
-                        Icons.arrow_forward_rounded,
-                        size: 16,
-                        color: c.ink,
-                      ),
+                      Icon(Icons.arrow_forward_rounded, size: 16, color: c.ink),
                       const SizedBox(width: 6),
                       Flexible(
                         child: Text(
@@ -1430,8 +1492,10 @@ class _InteractiveLessonScreenState
         const SizedBox(height: 8),
         LayoutBuilder(
           builder: (context, constraints) {
-            final maxLabelWidth =
-                (constraints.maxWidth - 36).clamp(80.0, double.infinity);
+            final maxLabelWidth = (constraints.maxWidth - 36).clamp(
+              80.0,
+              double.infinity,
+            );
             return Wrap(
               spacing: 8,
               runSpacing: 8,
@@ -1545,15 +1609,14 @@ class _InteractiveLessonScreenState
                   isRu
                       ? 'Нажимайте на слова ниже по порядку'
                       : 'Quyidagi sözlarni ketma-ket bosing',
-                  style: AppTypography.ui(
-                    fontSize: 12.5,
-                    color: c.slatefine,
-                  ),
+                  style: AppTypography.ui(fontSize: 12.5, color: c.slatefine),
                 )
               : LayoutBuilder(
                   builder: (context, constraints) {
-                    final maxLabelWidth =
-                        (constraints.maxWidth - 36).clamp(80.0, double.infinity);
+                    final maxLabelWidth = (constraints.maxWidth - 36).clamp(
+                      80.0,
+                      double.infinity,
+                    );
                     return Wrap(
                       spacing: 6,
                       runSpacing: 6,
@@ -1595,8 +1658,10 @@ class _InteractiveLessonScreenState
         const SizedBox(height: 12),
         LayoutBuilder(
           builder: (context, constraints) {
-            final maxLabelWidth =
-                (constraints.maxWidth - 36).clamp(80.0, double.infinity);
+            final maxLabelWidth = (constraints.maxWidth - 36).clamp(
+              80.0,
+              double.infinity,
+            );
             return Wrap(
               spacing: 8,
               runSpacing: 8,
@@ -1750,9 +1815,7 @@ class _InteractiveLessonScreenState
                 decoration: BoxDecoration(
                   color: Color.alphaBlend(c.warningSoft, c.paper),
                   borderRadius: BorderRadius.circular(12),
-                  border: Border.all(
-                    color: c.warning.withValues(alpha: 0.45),
-                  ),
+                  border: Border.all(color: c.warning.withValues(alpha: 0.45)),
                 ),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
@@ -1822,10 +1885,7 @@ class _InteractiveLessonScreenState
             const SizedBox(height: 2),
             Text(
               s.nextStepWrongGuidance,
-              style: AppTypography.ui(
-                fontSize: 12,
-                color: c.slatefine,
-              ),
+              style: AppTypography.ui(fontSize: 12, color: c.slatefine),
             ),
             const SizedBox(height: 10),
             Wrap(
@@ -1998,6 +2058,49 @@ class _InteractiveLessonScreenState
   void _showLessonCompleted(BuildContext context) {
     final c = AppSemanticColors.of(context);
     final s = _resolveStrings(context);
+    final lesson = ref.read(lessonSessionNotifierProvider).lesson;
+    if (lesson?.courseId == 'course_computer_literacy_01') {
+      final lessons =
+          ref.read(courseStateNotifierProvider).activeCourse?.lessons ??
+          const <String>[];
+      final index = lessons.indexOf(lesson!.id);
+      final nextId = index >= 0 && index < lessons.length - 1
+          ? lessons[index + 1]
+          : null;
+      showDialog<void>(
+        context: context,
+        builder: (dialogContext) => AlertDialog(
+          title: Text(s.lessonCompletedToast),
+          content: Text(
+            nextId == null
+                ? 'Kursning oxirgi darsi yakunlandi.'
+                : 'Dars saqlandi. Keyingi darsga o‘ting yoki modul yo‘liga qayting.',
+          ),
+          actions: [
+            TextButton(
+              onPressed: () {
+                Navigator.of(dialogContext).pop();
+                context.go('/roadmap');
+              },
+              child: Text(s.returnToRoadmap),
+            ),
+            if (nextId != null)
+              FilledButton.icon(
+                key: const Key('computer_completed_next_lesson'),
+                onPressed: () async {
+                  Navigator.of(dialogContext).pop();
+                  await ref
+                      .read(lessonSessionNotifierProvider.notifier)
+                      .startLesson(nextId, uiLocale: s.isRu ? 'ru' : 'uz');
+                },
+                icon: const Icon(Icons.skip_next_rounded),
+                label: const Text('Keyingi dars'),
+              ),
+          ],
+        ),
+      );
+      return;
+    }
     final snackBg = c.isDark ? c.success : c.successText;
     final snackFg = c.isDark ? c.canvas : Colors.white;
     ScaffoldMessenger.of(context)
@@ -2088,29 +2191,30 @@ class _InteractiveLessonScreenState
             useAlternate: useAlternate,
           );
         },
-        onSubmitRich: ({
-          required int selectedIndex,
-          String? selectedText,
-          Map<String, String>? matchedPairs,
-          List<String>? orderedTokens,
-        }) async {
-          if (!context.mounted ||
-              !identical(
-                ref.read(lessonSessionNotifierProvider.notifier),
-                notifier,
-              ) ||
-              notifier.sessionGeneration != session ||
-              notifier.stepGeneration != step) {
-            return null;
-          }
-          return await notifier.submitReinforcement(
-            selectedIndex,
-            selectedText: selectedText,
-            matchedPairs: matchedPairs,
-            orderedTokens: orderedTokens,
-            useAlternate: useAlternate,
-          );
-        },
+        onSubmitRich:
+            ({
+              required int selectedIndex,
+              String? selectedText,
+              Map<String, String>? matchedPairs,
+              List<String>? orderedTokens,
+            }) async {
+              if (!context.mounted ||
+                  !identical(
+                    ref.read(lessonSessionNotifierProvider.notifier),
+                    notifier,
+                  ) ||
+                  notifier.sessionGeneration != session ||
+                  notifier.stepGeneration != step) {
+                return null;
+              }
+              return await notifier.submitReinforcement(
+                selectedIndex,
+                selectedText: selectedText,
+                matchedPairs: matchedPairs,
+                orderedTokens: orderedTokens,
+                useAlternate: useAlternate,
+              );
+            },
         onGoToDashboard: () {
           Navigator.pop(ctx);
           if (!context.mounted ||

@@ -237,9 +237,7 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
           isRu ? 'Мой учебный путь' : s.myRoadmapTitle,
           softWrap: true,
           maxLines: isLargeText ? null : 1,
-          overflow: isLargeText
-              ? TextOverflow.visible
-              : TextOverflow.ellipsis,
+          overflow: isLargeText ? TextOverflow.visible : TextOverflow.ellipsis,
         ),
         actions: [
           IconButton(
@@ -280,7 +278,9 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                               onTap: () => context.go('/knowledge-map'),
                               borderRadius: BorderRadius.circular(12),
                               child: Container(
-                                constraints: const BoxConstraints(minHeight: 44),
+                                constraints: const BoxConstraints(
+                                  minHeight: 44,
+                                ),
                                 padding: const EdgeInsets.symmetric(
                                   horizontal: 8,
                                   vertical: 8,
@@ -331,7 +331,8 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                   ),
                 ),
                 Expanded(
-                  child: activeCourse == null &&
+                  child:
+                      activeCourse == null &&
                           !courseState.isLoading &&
                           roadmapAsync.valueOrNull == null
                       ? Center(
@@ -431,6 +432,17 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                               );
                             }
 
+                            if (roadmap.courseId ==
+                                'course_computer_literacy_01') {
+                              return _buildComputerLiteracyRoadmap(
+                                context,
+                                c,
+                                s,
+                                nodes,
+                                lang,
+                              );
+                            }
+
                             final nodeById = <String, LearningPathNode>{
                               for (final n in nodes) n.id: n,
                             };
@@ -438,8 +450,9 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                                 .where((n) => n.status == NodeStatus.completed)
                                 .length;
                             final totalCount = nodes.length;
-                            final ratio =
-                                totalCount > 0 ? completedCount / totalCount : 0.0;
+                            final ratio = totalCount > 0
+                                ? completedCount / totalCount
+                                : 0.0;
 
                             return SingleChildScrollView(
                               padding: const EdgeInsets.symmetric(
@@ -499,8 +512,9 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                                         ),
                                         const SizedBox(height: 8),
                                         ClipRRect(
-                                          borderRadius:
-                                              BorderRadius.circular(999),
+                                          borderRadius: BorderRadius.circular(
+                                            999,
+                                          ),
                                           child: LinearProgressIndicator(
                                             value: ratio,
                                             minHeight: 7,
@@ -549,6 +563,147 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
     );
   }
 
+  Widget _buildComputerLiteracyRoadmap(
+    BuildContext context,
+    AppSemanticColors c,
+    AppStrings s,
+    List<LearningPathNode> nodes,
+    String lang,
+  ) {
+    final nodeById = <String, LearningPathNode>{for (final n in nodes) n.id: n};
+    final modules = <String, List<LearningPathNode>>{};
+    for (final node in nodes) {
+      modules.putIfAbsent(node.moduleId ?? 'computer_m00', () => []).add(node);
+    }
+    final completed = nodes
+        .where((n) => n.status == NodeStatus.completed)
+        .length;
+    final progress = nodes.isEmpty ? 0.0 : completed / nodes.length;
+
+    return SingleChildScrollView(
+      padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 12),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          EdTechReveal(
+            index: 0,
+            child: EdTechSectionHeader(
+              pillText: lang == 'ru'
+                  ? '11 модулей · 50 уроков'
+                  : '11 modul · 50 dars',
+              title: lang == 'ru'
+                  ? 'Компьютерная грамотность'
+                  : 'Kompyuter savodxonligi',
+              subtitle: lang == 'ru'
+                  ? 'Освойте компьютер с нуля: Windows, файлы, интернет и цифровая безопасность.'
+                  : 'Noldan boshlab kompyuter, Windows, fayllar, internet va raqamli xavfsizlikni o‘rganing.',
+            ),
+          ),
+          const SizedBox(height: 14),
+          AppCard(
+            padding: const EdgeInsets.all(14),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Wrap(
+                  alignment: WrapAlignment.spaceBetween,
+                  children: [
+                    Text(
+                      lang == 'ru'
+                          ? 'Прогресс курса'
+                          : 'Kurs bo‘yicha progress',
+                      style: AppTypography.ui(
+                        fontSize: 13.5,
+                        fontWeight: FontWeight.w700,
+                        color: c.ink,
+                      ),
+                    ),
+                    Text(
+                      '$completed / ${nodes.length}',
+                      style: AppTypography.mono(
+                        fontSize: 12.5,
+                        fontWeight: FontWeight.w800,
+                        color: c.brand,
+                      ),
+                    ),
+                  ],
+                ),
+                const SizedBox(height: 8),
+                ClipRRect(
+                  borderRadius: BorderRadius.circular(999),
+                  child: LinearProgressIndicator(
+                    value: progress,
+                    minHeight: 7,
+                    backgroundColor: c.subtle,
+                    valueColor: AlwaysStoppedAnimation<Color>(
+                      progress >= 1 ? c.success : c.brand,
+                    ),
+                  ),
+                ),
+              ],
+            ),
+          ),
+          const SizedBox(height: 14),
+          for (final (moduleIndex, entry) in modules.entries.indexed) ...[
+            AppCard(
+              padding: const EdgeInsets.all(14),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Wrap(
+                    alignment: WrapAlignment.spaceBetween,
+                    crossAxisAlignment: WrapCrossAlignment.center,
+                    children: [
+                      AppBadge(
+                        text: lang == 'ru'
+                            ? 'Модуль ${moduleIndex + 1}'
+                            : '${moduleIndex + 1}-modul',
+                        variant: AppBadgeVariant.blue,
+                      ),
+                      Text(
+                        '${entry.value.where((node) => node.status == NodeStatus.completed).length}/${entry.value.length}',
+                        style: AppTypography.mono(
+                          fontSize: 12,
+                          fontWeight: FontWeight.w800,
+                          color: c.slatefine,
+                        ),
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: 8),
+                  Text(
+                    entry.value.first.localizedModuleTitle(lang) ??
+                        entry.value.first.localizedTitle(lang),
+                    style: AppTypography.ui(
+                      fontSize: 15,
+                      fontWeight: FontWeight.w800,
+                      color: c.ink,
+                    ),
+                  ),
+                  const SizedBox(height: 6),
+                  ...List.generate(
+                    entry.value.length,
+                    (index) => _buildTimelineItem(
+                      context,
+                      c,
+                      s,
+                      entry.value[index],
+                      index == entry.value.length - 1,
+                      index + 1,
+                      nodeById: nodeById,
+                      lang: lang,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+            const SizedBox(height: 10),
+          ],
+        ],
+      ),
+    );
+  }
+
   Widget _buildEnglishCefrRoadmap(
     BuildContext context,
     AppSemanticColors c,
@@ -564,9 +719,7 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
         ? SkillScoringEngine.englishEntryTargetForCefr(placementCefr)
         : null;
     final unlockedFlashcards = _unlockedEnglishFlashcards(nodes, profile);
-    final nodeById = <String, LearningPathNode>{
-      for (final n in nodes) n.id: n,
-    };
+    final nodeById = <String, LearningPathNode>{for (final n in nodes) n.id: n};
     final wiredLevels = cefrSkeletonLevels
         .where((lvl) => nodes.any((n) => n.cefrLevel == lvl.cefrLevel))
         .toList();
@@ -583,9 +736,7 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
 
     String entryLessonTitle(String cefr) {
       if (cefr == 'A2') {
-        return isRu
-            ? 'Транспорт и ориентирование'
-            : 'Transport va yöl söraş';
+        return isRu ? 'Транспорт и ориентирование' : 'Transport va yöl söraş';
       }
       if (cefr == 'B1') {
         return isRu
@@ -656,10 +807,7 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                     isRu
                         ? 'Результат диагностики открыл стартовый урок. Уровни B2–C2 ожидаются на следующем этапе (DEFERRED).'
                         : 'Diagnostika natijasi boşlanğiç darsni tavsiya qildi. B2–C2 bosqiçlari keyingi bosqiçda (DEFERRED) qöşiladi.',
-                    style: AppTypography.ui(
-                      fontSize: 11.5,
-                      color: c.graphite,
-                    ),
+                    style: AppTypography.ui(fontSize: 11.5, color: c.graphite),
                   ),
                   const SizedBox(height: 10),
                   AppButton(
@@ -799,8 +947,8 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                       borderColor: isLevelLocked
                           ? c.hairline
                           : isPlacedLevel
-                              ? (c.isDark ? c.brandStrong : c.brand)
-                              : c.brand.withValues(alpha: 0.35),
+                          ? (c.isDark ? c.brandStrong : c.brand)
+                          : c.brand.withValues(alpha: 0.35),
                       borderWidth: isPlacedLevel ? 1.6 : 1.0,
                       onTap: isLevelLocked
                           ? () => _showLockedCefrSnackBar(
@@ -915,7 +1063,8 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                                           AppBadge(
                                             text:
                                                 '$doneCount/${modBaseNodes.length}',
-                                            variant: doneCount ==
+                                            variant:
+                                                doneCount ==
                                                         modBaseNodes.length &&
                                                     modBaseNodes.isNotEmpty
                                                 ? AppBadgeVariant.emerald
@@ -933,7 +1082,9 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                                       ),
                                       const SizedBox(height: 8),
                                       ClipRRect(
-                                        borderRadius: BorderRadius.circular(999),
+                                        borderRadius: BorderRadius.circular(
+                                          999,
+                                        ),
                                         child: LinearProgressIndicator(
                                           value: modProgress,
                                           minHeight: 5,
@@ -1043,16 +1194,8 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                         horizontal: 16,
                         vertical: 6,
                       ),
-                      childrenPadding: const EdgeInsets.fromLTRB(
-                        16,
-                        0,
-                        16,
-                        14,
-                      ),
-                      leading: Icon(
-                        Icons.schedule_rounded,
-                        color: c.slatefine,
-                      ),
+                      childrenPadding: const EdgeInsets.fromLTRB(16, 0, 16, 14),
+                      leading: Icon(Icons.schedule_rounded, color: c.slatefine),
                       title: Wrap(
                         spacing: 8,
                         runSpacing: 6,
@@ -1179,8 +1322,8 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
     final connectorColor = isCompleted
         ? c.success
         : isAvailable
-            ? c.brand
-            : c.hairline;
+        ? c.brand
+        : c.hairline;
 
     final statusBadge = node.reviewDue
         ? AppBadge(
@@ -1189,46 +1332,36 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
             icon: Icon(Icons.schedule_rounded, size: 12, color: c.warningText),
           )
         : isReinforcement
-            ? AppBadge(
-                text: s.statusReinforcement,
-                variant: AppBadgeVariant.amber,
-                icon: Icon(
-                  Icons.refresh_rounded,
-                  size: 12,
-                  color: c.warningText,
-                ),
-              )
-            : isCompleted
-                ? AppBadge(
-                    text: node.serverMastery
-                        ? s.statusMastered
-                        : s.statusCompleted100,
-                    variant: AppBadgeVariant.emerald,
-                    icon: Icon(
-                      Icons.check_circle_rounded,
-                      size: 12,
-                      color: c.successText,
-                    ),
-                  )
-                : isAvailable
-                    ? AppBadge(
-                        text: s.statusActiveLesson,
-                        variant: AppBadgeVariant.blue,
-                        icon: Icon(
-                          Icons.play_arrow_rounded,
-                          size: 12,
-                          color: c.isDark ? c.brandStrong : c.brand,
-                        ),
-                      )
-                    : AppBadge(
-                        text: s.lockedNode,
-                        variant: AppBadgeVariant.slate,
-                        icon: Icon(
-                          Icons.lock_outline_rounded,
-                          size: 12,
-                          color: c.graphite,
-                        ),
-                      );
+        ? AppBadge(
+            text: s.statusReinforcement,
+            variant: AppBadgeVariant.amber,
+            icon: Icon(Icons.refresh_rounded, size: 12, color: c.warningText),
+          )
+        : isCompleted
+        ? AppBadge(
+            text: node.serverMastery ? s.statusMastered : s.statusCompleted100,
+            variant: AppBadgeVariant.emerald,
+            icon: Icon(
+              Icons.check_circle_rounded,
+              size: 12,
+              color: c.successText,
+            ),
+          )
+        : isAvailable
+        ? AppBadge(
+            text: s.statusActiveLesson,
+            variant: AppBadgeVariant.blue,
+            icon: Icon(
+              Icons.play_arrow_rounded,
+              size: 12,
+              color: c.isDark ? c.brandStrong : c.brand,
+            ),
+          )
+        : AppBadge(
+            text: s.lockedNode,
+            variant: AppBadgeVariant.slate,
+            icon: Icon(Icons.lock_outline_rounded, size: 12, color: c.graphite),
+          );
 
     final description = node.localizedDescription(lang);
     final canDo = node.localizedCanDo(lang);
@@ -1253,10 +1386,10 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
             borderColor: isReinforcement
                 ? c.warning.withValues(alpha: 0.48)
                 : isAvailable
-                    ? c.brand.withValues(alpha: 0.45)
-                    : isCompleted
-                        ? c.success.withValues(alpha: 0.42)
-                        : c.hairline,
+                ? c.brand.withValues(alpha: 0.45)
+                : isCompleted
+                ? c.success.withValues(alpha: 0.42)
+                : c.hairline,
             borderWidth: isAvailable ? 1.5 : 1.0,
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -1295,9 +1428,7 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                               !node.reviewDue &&
                               node.needsTargetedPractice)
                             AppBadge(
-                              text: isRu
-                                  ? 'Целевая практика'
-                                  : 'Maqsadli maşq',
+                              text: isRu ? 'Целевая практика' : 'Maqsadli maşq',
                               variant: AppBadgeVariant.amber,
                             ),
                         ],
@@ -1436,9 +1567,7 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
               shape: BoxShape.circle,
               border: isLocked ? Border.all(color: c.hairline) : null,
             ),
-            child: Center(
-              child: Icon(iconData, color: iconColor, size: 20),
-            ),
+            child: Center(child: Icon(iconData, color: iconColor, size: 20)),
           ),
         ),
       ],

@@ -76,12 +76,16 @@ class SupabaseCourseRepository implements ICourseRepository {
 
   static Course _course(Map<String, dynamic> row, List<String> lessons) {
     final starter = row['starter_lesson_id'] as String?;
+    final courseId = row['id'] as String;
+    String courseText(String value) => courseId == 'course_computer_literacy_01'
+        ? value
+        : updatedUzbekSpelling(value);
     return Course(
-      id: row['id'] as String,
-      title: updatedUzbekSpelling(row['title'] as String? ?? ''),
+      id: courseId,
+      title: courseText(row['title'] as String? ?? ''),
       titleRu: row['title_ru'] as String?,
       subject: _subject(row['subject']),
-      description: updatedUzbekSpelling(row['description'] as String? ?? ''),
+      description: courseText(row['description'] as String? ?? ''),
       descriptionRu: row['description_ru'] as String?,
       iconName: row['icon_name'] as String? ?? 'book',
       primaryColorHex: row['primary_color_hex'] as String? ?? '#2563EB',
@@ -91,21 +95,25 @@ class SupabaseCourseRepository implements ICourseRepository {
       starterLessonId: starter != null && lessons.contains(starter)
           ? starter
           : null,
-      foundationLessonIds: _strings(row['foundation_lesson_ids'])
-          .where(lessons.contains)
-          .toList(growable: false),
+      foundationLessonIds: _strings(
+        row['foundation_lesson_ids'],
+      ).where(lessons.contains).toList(growable: false),
       totalStudentsEstimate:
           (row['total_students_estimate'] as num?)?.toInt() ?? 1000,
     );
   }
 
   static Skill _skill(Map<String, dynamic> row) {
+    final courseId = row['course_id'] as String;
+    String courseText(String value) => courseId == 'course_computer_literacy_01'
+        ? value
+        : updatedUzbekSpelling(value);
     return Skill(
       id: row['id'] as String,
-      courseId: row['course_id'] as String,
-      name: updatedUzbekSpelling(row['name'] as String? ?? ''),
+      courseId: courseId,
+      name: courseText(row['name'] as String? ?? ''),
       code: row['code'] as String? ?? '',
-      description: updatedUzbekSpelling(row['description'] as String? ?? ''),
+      description: courseText(row['description'] as String? ?? ''),
       order: (row['order_index'] as num?)?.toInt() ?? 0,
       iconName: row['icon_name'] as String? ?? 'target',
     );
@@ -119,7 +127,9 @@ class SupabaseCourseRepository implements ICourseRepository {
       skillId: row['skill_id'] as String,
       text: updatedCourseText(row['text'] as String? ?? '', courseId),
       contextSnippet: row['context_snippet'] as String?,
-      options: _strings(row['options']).map((text) => updatedCourseText(text, courseId)).toList(growable: false),
+      options: _strings(row['options'])
+          .map((text) => updatedCourseText(text, courseId))
+          .toList(growable: false),
       // learner_questions deliberately has no answer-key column. A negative
       // sentinel prevents accidental local scoring; the server RPC owns it.
       correctIndex: -1,

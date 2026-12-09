@@ -448,7 +448,9 @@ class LearnerStateNotifier extends StateNotifier<AsyncValue<LearnerProfile>> {
       ),
     );
     await loadProfile();
-    await ref.read(roadmapStateNotifierProvider.notifier).loadRoadmap(course.id);
+    await ref
+        .read(roadmapStateNotifierProvider.notifier)
+        .loadRoadmap(course.id);
   }
 
   Future<void> recordFlashcardReview({
@@ -570,7 +572,8 @@ class CourseStateNotifier extends StateNotifier<CourseState> {
       if (!mounted || generation != _initGeneration) return;
       state = state.copyWith(
         isLoading: false,
-        error: (ref.read(appSettingsProvider).localeCode == 'ru' ||
+        error:
+            (ref.read(appSettingsProvider).localeCode == 'ru' ||
                 _isRuPlatformLocale())
             ? 'Не удалось загрузить предметы. Попробуйте снова.'
             : 'Kurslarni yuklab bölmadi. Qayta urinib köring.',
@@ -608,7 +611,8 @@ class CourseStateNotifier extends StateNotifier<CourseState> {
       if (!mounted) return;
       state = state.copyWith(
         isLoading: false,
-        error: (ref.read(appSettingsProvider).localeCode == 'ru' ||
+        error:
+            (ref.read(appSettingsProvider).localeCode == 'ru' ||
                 _isRuPlatformLocale())
             ? 'Не удалось выбрать предмет. Попробуйте снова.'
             : 'Kursni tanlab bölmadi. Qayta urinib köring.',
@@ -840,9 +844,7 @@ class PlacementStateNotifier extends StateNotifier<PlacementState> {
           ).cefrLevel;
         }
       } else {
-        final correctCount = reviewSubmissions
-            .where((s) => s.isCorrect)
-            .length;
+        final correctCount = reviewSubmissions.where((s) => s.isCorrect).length;
         overallScore = reviewSubmissions.isEmpty
             ? 0
             : SkillScoringEngine.computeSkillScore(
@@ -1006,10 +1008,7 @@ class PlacementStateNotifier extends StateNotifier<PlacementState> {
       final submitUseCase = ref.read(submitPlacementTestUseCaseProvider);
       late final AssessmentResult result;
       try {
-        result = await submitUseCase.execute(
-          courseId,
-          updatedSubmissions,
-        );
+        result = await submitUseCase.execute(courseId, updatedSubmissions);
       } catch (_) {
         if (isCurrent()) {
           state = state.copyWith(isSubmitting: false);
@@ -1109,6 +1108,7 @@ class LessonSessionState {
   final String? activeMatchLeftId;
   final List<String> selectedOrderTokens;
   final Set<String> checkedRubricIds;
+  final Set<String> completedComputerActivityStepIds;
   final LessonAnswerResult? answerResult;
   final Map<String, int> consecutiveMistakesBySkill;
   final Map<String, int> consecutiveMistakesByQuestion;
@@ -1129,6 +1129,7 @@ class LessonSessionState {
     this.activeMatchLeftId,
     this.selectedOrderTokens = const [],
     this.checkedRubricIds = const {},
+    this.completedComputerActivityStepIds = const {},
     this.answerResult,
     this.consecutiveMistakesBySkill = const {},
     this.consecutiveMistakesByQuestion = const {},
@@ -1150,6 +1151,7 @@ class LessonSessionState {
     String? activeMatchLeftId,
     List<String>? selectedOrderTokens,
     Set<String>? checkedRubricIds,
+    Set<String>? completedComputerActivityStepIds,
     LessonAnswerResult? answerResult,
     Map<String, int>? consecutiveMistakesBySkill,
     Map<String, int>? consecutiveMistakesByQuestion,
@@ -1187,6 +1189,9 @@ class LessonSessionState {
       checkedRubricIds: clearRichExerciseState
           ? const {}
           : (checkedRubricIds ?? this.checkedRubricIds),
+      completedComputerActivityStepIds:
+          completedComputerActivityStepIds ??
+          this.completedComputerActivityStepIds,
       answerResult: clearAnswerResult
           ? null
           : (answerResult ?? this.answerResult),
@@ -1292,6 +1297,16 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
     final lesson = state.lesson;
     if (lesson == null || state.isSubmittingAnswer || state.isCompleted) return;
     final resolvedLocale = _resolveLocale(uiLocale);
+    final activeStep = lesson.steps[state.currentStepIndex];
+    if (activeStep.computerActivity != null &&
+        !state.completedComputerActivityStepIds.contains(activeStep.id)) {
+      state = state.copyWith(
+        answerError: resolvedLocale == 'ru'
+            ? 'Сначала выполните практическое задание.'
+            : 'Keyingi bosqichga o‘tishdan oldin amaliy mashqni bajaring.',
+      );
+      return;
+    }
     if (state.currentStepIndex < lesson.steps.length - 1) {
       final nextIndex = state.currentStepIndex + 1;
       _stepGeneration++;
@@ -1372,10 +1387,35 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
     }
   }
 
+  void markComputerActivityCompleted(String stepId) {
+    final step = state.lesson?.steps
+        .where((candidate) => candidate.id == stepId)
+        .firstOrNull;
+    if (step?.computerActivity == null) return;
+    state = state.copyWith(
+      completedComputerActivityStepIds: {
+        ...state.completedComputerActivityStepIds,
+        stepId,
+      },
+      clearAnswerError: true,
+    );
+  }
+
+  void resetComputerActivity(String stepId) {
+    final completed = {...state.completedComputerActivityStepIds}
+      ..remove(stepId);
+    state = state.copyWith(
+      completedComputerActivityStepIds: completed,
+      clearAnswerError: true,
+    );
+  }
+
   void reviewWorkedExample() {
     final lesson = state.lesson;
     if (lesson == null || state.isSubmittingAnswer || state.isCompleted) return;
-    final index = lesson.steps.indexWhere((step) => step.type == LessonStepType.visualExample);
+    final index = lesson.steps.indexWhere(
+      (step) => step.type == LessonStepType.visualExample,
+    );
     final targetIndex = index < 0 ? 0 : index;
     _stepGeneration++;
     _answerGeneration++;
@@ -1463,8 +1503,9 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
           break;
         }
       }
-      targetLeftId ??=
-          question.matchPairs.isNotEmpty ? question.matchPairs.first.id : null;
+      targetLeftId ??= question.matchPairs.isNotEmpty
+          ? question.matchPairs.first.id
+          : null;
     }
     if (targetLeftId == null) return;
 
@@ -1503,7 +1544,8 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
     final lesson = state.lesson;
     if (lesson == null || state.isSubmittingAnswer || state.isCompleted) return;
     if (index < 0 || index >= state.selectedOrderTokens.length) return;
-    final updated = List<String>.from(state.selectedOrderTokens)..removeAt(index);
+    final updated = List<String>.from(state.selectedOrderTokens)
+      ..removeAt(index);
     state = state.copyWith(
       selectedOrderTokens: updated,
       clearAnswerResult: true,
@@ -1534,9 +1576,7 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
 
   Future<void> submitInteractiveQuiz({String? uiLocale}) async {
     final lesson = state.lesson;
-    if (lesson == null ||
-        state.isSubmittingAnswer ||
-        state.isCompleted) {
+    if (lesson == null || state.isSubmittingAnswer || state.isCompleted) {
       return;
     }
     final resolvedLocale = _resolveLocale(uiLocale);
@@ -1546,8 +1586,7 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
     final question = currentStep?.interactiveQuestion;
     if (question == null) return;
 
-    final isTextOrSelf =
-        question.usesTextEvaluation || question.isSelfAssessed;
+    final isTextOrSelf = question.usesTextEvaluation || question.isSelfAssessed;
     final isWordMatch = question.mode == QuestionMode.wordMatch;
     final isSentenceOrder = question.mode == QuestionMode.sentenceOrder;
     final hasInput = isTextOrSelf
@@ -1567,10 +1606,10 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
         ? selectedText!
         : isWordMatch
         ? (state.selectedMatchPairs.entries
-                .map((e) => '${e.key}=${e.value}')
-                .toList()
-              ..sort())
-            .join('&')
+                  .map((e) => '${e.key}=${e.value}')
+                  .toList()
+                ..sort())
+              .join('&')
         : isSentenceOrder
         ? state.selectedOrderTokens.join('\u0001')
         : '$selectedIndex';
@@ -1638,10 +1677,11 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
                     isCurrent: () => _isCurrent(session, step, generation),
                   );
               if (!_isCurrent(session, step, generation)) return;
-              final activeCourseId =
-                  ref.read(courseStateNotifierProvider).activeCourse?.id;
-              if (activeCourseId == null ||
-                  activeCourseId == lesson.courseId) {
+              final activeCourseId = ref
+                  .read(courseStateNotifierProvider)
+                  .activeCourse
+                  ?.id;
+              if (activeCourseId == null || activeCourseId == lesson.courseId) {
                 await ref
                     .read(roadmapStateNotifierProvider.notifier)
                     .loadRoadmap(lesson.courseId);
@@ -1672,8 +1712,10 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
         if (!_isCurrent(session, step, generation)) return;
       }
       if (!roadmapRefreshed) {
-        final activeCourseId =
-            ref.read(courseStateNotifierProvider).activeCourse?.id;
+        final activeCourseId = ref
+            .read(courseStateNotifierProvider)
+            .activeCourse
+            ?.id;
         if (activeCourseId == null || activeCourseId == lesson.courseId) {
           await ref
               .read(roadmapStateNotifierProvider.notifier)
@@ -1745,15 +1787,19 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
           (allowMultiSkill &&
               lesson.courseId == 'course_eng_01' &&
               question.skillId.startsWith('skill_eng_'));
-      final invalidMcq = question.usesOptionSelection &&
+      final invalidMcq =
+          question.usesOptionSelection &&
           (question.options.length < 2 ||
               question.options.any((option) => option.trim().isEmpty));
-      final invalidText = question.usesTextEvaluation &&
+      final invalidText =
+          question.usesTextEvaluation &&
           !SupabaseConfig.hasRemoteConfiguration &&
           !question.acceptedAnswers.any((answer) => answer.trim().isNotEmpty);
-      final invalidWordMatch = question.mode == QuestionMode.wordMatch &&
+      final invalidWordMatch =
+          question.mode == QuestionMode.wordMatch &&
           question.matchPairs.isEmpty;
-      final invalidOrder = question.mode == QuestionMode.sentenceOrder &&
+      final invalidOrder =
+          question.mode == QuestionMode.sentenceOrder &&
           question.orderedTokens.isEmpty;
       return question.id.trim().isEmpty ||
           question.courseId != lesson.courseId ||
@@ -1765,12 +1811,39 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
           invalidWordMatch ||
           invalidOrder;
     });
-    if (requiredIds.isEmpty || hasInvalidAssessment ||
-        (!lesson.requiresMastery && !_passedQuestionIds.containsAll(requiredIds))) {
+    final isComputerLiteracy = lesson.courseId == 'course_computer_literacy_01';
+    final requiredComputerActivities = lesson.steps
+        .where((step) => step.computerActivity != null)
+        .map((step) => step.id)
+        .toSet();
+    final activityRequirementsMet =
+        !isComputerLiteracy ||
+        (requiredComputerActivities.isEmpty ||
+            state.completedComputerActivityStepIds.containsAll(
+              requiredComputerActivities,
+            ));
+    final requiredCorrectAnswers = isComputerLiteracy
+        ? (requiredIds.length * 0.8).ceil()
+        : requiredIds.length;
+    final assessmentRequirementsMet = isComputerLiteracy
+        ? _passedQuestionIds.length >= requiredCorrectAnswers
+        : _passedQuestionIds.containsAll(requiredIds);
+    if (requiredIds.isEmpty ||
+        hasInvalidAssessment ||
+        !activityRequirementsMet ||
+        (!lesson.requiresMastery && !assessmentRequirementsMet)) {
       state = state.copyWith(
         answerError: uiLocale == 'ru'
-            ? 'Сначала правильно ответьте на все интерактивные вопросы урока.'
-            : 'Avval darsdagi barça interaktiv savollarga töğri javob bering.',
+            ? (activityRequirementsMet
+                  ? (isComputerLiteracy
+                        ? 'Ответьте правильно минимум на 80% вопросов урока.'
+                        : 'Сначала правильно ответьте на все интерактивные вопросы урока.')
+                  : 'Сначала выполните практическое задание урока.')
+            : (activityRequirementsMet
+                  ? (isComputerLiteracy
+                        ? 'Darsni yakunlash uchun savollarning kamida 80 foiziga to‘g‘ri javob bering.'
+                        : 'Avval darsdagi barça interaktiv savollarga töğri javob bering.')
+                  : 'Darsni yakunlashdan oldin amaliy simulyatsiyani bajaring.'),
       );
       return false;
     }
@@ -1787,8 +1860,10 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
         .read(learnerStateNotifierProvider.notifier)
         .loadProfile(isCurrent: () => _isCurrent(session, step, answer));
     if (!_isCurrent(session, step, answer)) return false;
-    final activeCourseId =
-        ref.read(courseStateNotifierProvider).activeCourse?.id;
+    final activeCourseId = ref
+        .read(courseStateNotifierProvider)
+        .activeCourse
+        ?.id;
     if (activeCourseId == null || activeCourseId == lesson.courseId) {
       await ref
           .read(roadmapStateNotifierProvider.notifier)
@@ -1861,8 +1936,10 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
       state = state.copyWith(reinforcementResult: result);
       if (!_isCurrent(session, step, generation)) return null;
 
-      final activeCourseId =
-          ref.read(courseStateNotifierProvider).activeCourse?.id;
+      final activeCourseId = ref
+          .read(courseStateNotifierProvider)
+          .activeCourse
+          ?.id;
       if (result.isCorrect &&
           (activeCourseId == null || activeCourseId == courseId)) {
         ref
@@ -1872,9 +1949,7 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
       }
       await ref
           .read(learnerStateNotifierProvider.notifier)
-          .loadProfile(
-            isCurrent: () => _isCurrent(session, step, generation),
-          );
+          .loadProfile(isCurrent: () => _isCurrent(session, step, generation));
       if (!_isCurrent(session, step, generation)) return null;
 
       return result;

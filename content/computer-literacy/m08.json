@@ -1,0 +1,1455 @@
+{
+  "id": "computer_m08",
+  "title": "Ofis dasturlari bilan ishlash",
+  "lessons": [
+    {
+      "title": "Word yoki muqobil muharrirda hujjat yaratish",
+      "description": "Maktab topshirig‘ini yangi hujjatga yozib, tushunarli nom bilan saqlang va ishlatayotgan vositaning litsenziyasini tekshiring.",
+      "estimatedMinutes": 10,
+      "difficulty": "easy",
+      "objectives": [
+        "Hujjat muharririni vazifaga mos tanlaydi va bo‘sh hujjat ochadi.",
+        "Matnni kiritib, faylni nom va joy bilan saqlaydi.",
+        "Microsoft 365, Google Docs va LibreOffice imkoniyatlari hamda litsenziya farqini tushuntiradi."
+      ],
+      "introduction": "Siz ona tili fanidan insho yozishingiz kerak, ammo kompyuterda Word belgisi ko‘rinmayapti. Hujjat tayyorlashning bir nechta qonuniy yo‘li bor; avval qaysi dastur mavjudligini va saqlash joyini aniqlaymiz.",
+      "explanation": [
+        "Word — matnli hujjat yaratish dasturi; Google Docs brauzer orqali ishlaydigan muqobil, LibreOffice Writer esa kompyuterga o‘rnatiladigan bepul, ochiq manbali muqobildir. Word desktop versiyasi odatda tegishli litsenziya yoki Microsoft 365 obunasini talab qiladi. Microsoft Word for the web ayrim asosiy vazifalarni bepul Microsoft account bilan beradi; ayrim imkoniyatlar reja va hisob turiga bog‘liq.",
+        "Google Docs shaxsiy Google account bilan ishlatilishi mumkin; maktab yoki ish tashkiloti alohida Google Workspace rejasini boshqarishi mumkin. Foydalanuvchi shartlari, saqlash hajmi va tashkilot siyosati farq qiladi. Dastur “aktivator”ini yoki buzilgan nusxasini yuklamang; o‘qituvchi yoki administrator bergan qonuniy litsenziyadan foydalaning.",
+        "Bo‘sh hujjat ochgach, sarlavha va matnni kiriting. Save/Сохранить yoki Ctrl+S bilan faylga nom va joy tanlang, masalan Documents/Maktab/Insho.docx. DOCX ko‘p muharrirlar orasida almashishga yordam beradi, PDF esa ko‘rinishni saqlab tarqatish uchun qulay; format almashganda maketni qayta tekshiring."
+      ],
+      "terms": [
+        {
+          "term": "Matn muharriri",
+          "meaning": "Matnli hujjat yaratish va tahrirlash uchun dastur.",
+          "en": "Word processor",
+          "ru": "Текстовый редактор"
+        },
+        {
+          "term": "DOCX",
+          "meaning": "Word hujjatlarida keng ishlatiladigan tahrirlanadigan fayl formati.",
+          "en": "DOCX document",
+          "ru": "Документ DOCX"
+        },
+        {
+          "term": "Litsenziya",
+          "meaning": "Dasturdan foydalanish shartlarini belgilaydigan ruxsat.",
+          "en": "License",
+          "ru": "Лицензия"
+        },
+        {
+          "term": "Cloud document",
+          "meaning": "Internet xizmatida saqlanib, brauzer orqali tahrirlanishi mumkin bo‘lgan hujjat.",
+          "en": "Cloud document",
+          "ru": "Облачный документ"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "Mavjud qonuniy vositani tanlang",
+          "detail": "Word desktop litsenziyasi bo‘lmasa, Microsoft Word web, shaxsiy Google Docs yoki LibreOffice Writer imkoniyatini tekshiring; maktab hisobi boshqacha bo‘lishi mumkin.",
+          "en": "Word for the web / Google Docs / LibreOffice Writer",
+          "ru": "Word для Интернета / Google Документы / LibreOffice Writer"
+        },
+        {
+          "action": "Bo‘sh hujjat yarating",
+          "detail": "New/Blank document ni tanlab sarlavha va birinchi abzatsni kiriting. Kerak bo‘lsa, til va imlo tekshiruvini ko‘rib chiqing.",
+          "en": "New blank document",
+          "ru": "Новый пустой документ"
+        },
+        {
+          "action": "Nom va joy bilan saqlang",
+          "detail": "Ctrl+S ni bosing, fayl nomini “Biologiya_uy_vazifasi” kabi tushunarli yozing va kerakli papkani tekshiring.",
+          "en": "Save / Save As",
+          "ru": "Сохранить / Сохранить как"
+        }
+      ],
+      "visual": {
+        "kind": "flow",
+        "title": "Hujjat yaratishdan qayta ochishgacha",
+        "labels": [
+          "Vazifaga mos vosita",
+          "Yangi hujjat",
+          "Matn va sarlavha",
+          "Tushunarli nom + papka",
+          "Saqlanganini qayta tekshirish"
+        ],
+        "caption": "Dasturdan foydalanish huquqi, fayl formati va saqlash joyini oldindan biling."
+      },
+      "activity": {
+        "kind": "document",
+        "goal": "Hujjatni qonuniy mavjud vositada yaratib, kerakli formatda saqlashni mashq qiling.",
+        "instructions": [
+          "Vaziyatdagi qurilmada qaysi matn muharriri borligini aniqlang.",
+          "Maktab hujjati nomini tanlab, bir sarlavha va abzats yozing.",
+          "DOCX yoki PDF formatining maqsadini tanlang, keyin faylni qayta oching."
+        ],
+        "task": "“Bahorgi sayohatga tayyorgarlik” nomli bir sahifalik hujjatning qoralamasini yarating; o‘qituvchi keyin tahrir qilishi kerak bo‘lsa DOCX ni tanlang."
+      },
+      "examples": [
+        "Universitet hujjat yuborish formatini DOCX deb belgilasa, PDF emas aynan so‘ralgan formatni yuboring.",
+        "Maktab kompyuterida Word desktop aktivatsiyasi bo‘lmasa, o‘qituvchi bilan qonuniy web yoki LibreOffice variantini tanlang."
+      ],
+      "assignment": {
+        "instructions": [
+          "Mavjud, qonuniy matn muharririni aniqlang.",
+          "“Mahalla kutubxonasi uchun kitob tavsiyasi” nomli qisqa hujjat yarating.",
+          "Uni Maktab papkasiga tushunarli nom bilan saqlab, yopib qayta oching."
+        ],
+        "criteria": [
+          "Dasturdan foydalanish huquqini tekshiradi.",
+          "Vazifaga mos tahrirlanadigan formatni tanlaydi.",
+          "Saqlangan faylni qayta ochib mavjudligini tekshiradi."
+        ]
+      },
+      "quiz": [
+        {
+          "id": "q_lesson_computer_08_01_01",
+          "prompt": "Kompyuterda Word desktop o‘rnatilmagan va litsenziya yo‘q. Qonuniy keyingi qadam qaysi?",
+          "options": [
+            "Maktab siyosatini tekshirib, Word web, Google Docs yoki LibreOffice variantini tanlash",
+            "Buzilgan “aktivator” qidirish",
+            "Litsenziyani boshqa odamdan yashirin ko‘chirish",
+            "Hujjatni saqlamasdan brauzerni yopish"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "To‘g‘ri: mavjud qonuniy vositalar va hisob shartlarini tekshiring.",
+            "Noma’lum aktivator zararli dastur bo‘lishi va litsenziyani buzishi mumkin.",
+            "Litsenziya shartlari egaga va hisob turiga bog‘liq.",
+            "Saqlanmagan matn yo‘qolishi mumkin."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_08_01_02",
+          "prompt": "O‘qituvchi hujjatni keyin tahrir qilmoqchi. Qaysi format qulayroq?",
+          "options": [
+            "Har doim PDF, hatto tahrir so‘ralsa ham",
+            "PNG skrinshot",
+            "DOCX yoki o‘qituvchi so‘ragan tahrirlanadigan format",
+            "ZIP ichidagi noma’lum fayl"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "PDF ko‘rinishni saqlaydi, lekin odatiy tahrirlashga kamroq qulay.",
+            "Skrinshot matn hujjati kabi tahrirlanmaydi.",
+            "To‘g‘ri: DOCX ko‘p muharrirlarda keyin tahrir qilinadi.",
+            "Noma’lum ZIP so‘ralgan formatni kafolatlamaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_08_01_03",
+          "prompt": "Hujjatni yopdingiz, lekin keyin davom etmoqchisiz. Ish saqlanganini qanday tekshirasiz?",
+          "options": [
+            "Faqat oynani kichraytirish",
+            "Tanlangan papkada faylni qayta ochish",
+            "Dastur logotipini ko‘rsatish",
+            "Kompyuterni o‘chirib, saqlash bo‘ldi deb taxmin qilish"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Oyna holati saqlashni tasdiqlamaydi.",
+            "To‘g‘ri: qayta ochish fayl mavjudligi va mazmunini tekshiradi.",
+            "Logotip faylni ko‘rsatmaydi.",
+            "O‘chirish saqlanmagan ishni yo‘qotishi mumkin."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_08_01_04",
+          "prompt": "Shaxsiy Google Docs account va maktab Google Workspace hisobi bor. Qaysi jumla to‘g‘ri?",
+          "options": [
+            "Har ikkisi doim bir xil cheksiz saqlash beradi",
+            "Shaxsiy account maktab siyosatini bekor qiladi",
+            "Hisob turi fayl egasiga ta’sir qilmaydi",
+            "Hisoblar, ruxsatlar va tashkilot siyosati farq qilishi mumkin; maktab hisobidan so‘rab foydalaning"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Xizmat limiti va tarifga qarab farq qiladi.",
+            "Maktab siyosati va ruxsati hisobga olinadi.",
+            "Account turi fayl ulashish va egalikka ta’sir qilishi mumkin.",
+            "To‘g‘ri: tashkilot hisobini administrator va reja boshqarishi mumkin."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_08_01_05",
+          "prompt": "Faylni saqlash oynasida “Documents” tanlangan, nomi “Yangi hujjat” bo‘lib turibdi. Qaysi yaxshilash foydali?",
+          "options": [
+            "Maqsadni bildiradigan nom, masalan “Geografiya_loyiha”, berish",
+            "Faylni “123” deb nomlash va papkani eslab qolmaslik",
+            "Har bir versiyani bir xil nom bilan turli joylarga saqlash",
+            "Kengaytmani yashirish uchun fayl turini almashtirish"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "To‘g‘ri: aniq nom hujjatni keyin topishga yordam beradi.",
+            "Umumiy nom maqsadni ko‘rsatmaydi.",
+            "Takroriy nom va joylar chalkashlik tug‘diradi.",
+            "Fayl turini o‘zgartirish ma’lumotni formatga mos qilmaydi."
+          ]
+        }
+      ],
+      "summary": [
+        "Hujjat uchun qonuniy va mavjud vositani tanlang; pulli va bepul imkoniyatlar hisob/rejaga qarab farq qiladi.",
+        "Tushunarli nom va joy tanlab saqlang, qayta ochib tekshiring."
+      ],
+      "commonMistakes": [
+        "Barcha Office desktop imkoniyatlari bepul deb taxmin qilish.",
+        "DOCX va PDF bir xil tahrirlash vazifasini bajaradi deb o‘ylash.",
+        "Hujjatni saqlamasdan oynani yopish."
+      ],
+      "reminder": "Keyingi darsda sarlavha, matn uslubi, jadval va rasm qo‘shishni mashq qilasiz.",
+      "sources": [
+        "https://www.microsoft.com/en-us/microsoft-365/free-office-online-for-the-web",
+        "https://workspace.google.com/products/docs/",
+        "https://www.libreoffice.org/",
+        "https://support.microsoft.com/en-us/word"
+      ],
+      "id": "lesson_computer_08_01",
+      "prerequisites": [
+        "lesson_computer_07_04"
+      ],
+      "nextLessonId": "lesson_computer_08_02"
+    },
+    {
+      "title": "Matn formatlash, jadvallar va rasmlar qo‘shish",
+      "description": "Hujjatni o‘qilishi oson qilib, sarlavha uslublari va tartibli jadvaldan foydalaning.",
+      "estimatedMinutes": 10,
+      "difficulty": "easy",
+      "objectives": [
+        "Sarlavha uslubi va oddiy matn formatini maqsadga mos qo‘llaydi.",
+        "Ma’lumotni jadvalga joylab, ustun sarlavhalarini aniq yozadi.",
+        "Rasmni matnga halaqit bermaydigan qilib joylashtiradi va manbasini ko‘rsatadi."
+      ],
+      "introduction": "Mahalla tadbiri uchun e’lon tayyorladingiz, lekin hamma matn bir xil ko‘rinadi. O‘quvchi kerakli vaqt, joy va vazifani tez topishi uchun formatdan foydalanamiz.",
+      "explanation": [
+        "Formatlash mazmunni o‘zgartirmaydi, uni o‘qishni osonlashtiradi. Asosiy sarlavhaga Heading 1, bo‘limlarga Heading 2 kabi tayyor uslub qo‘llash hujjat bo‘ylab bir xil ko‘rinish va navigatsiya beradi. Hamma gapni qalin yoki rangli qilish muhimlik farqini yo‘qotadi.",
+        "Jadval qator va ustunlarda taqqoslanadigan ma’lumotni tartiblaydi. Masalan, tadbir jadvalida Vaqt, Faoliyat, Mas’ul ustunlari bo‘lishi mumkin. Jadvalni sahifani bezash uchun emas, bir-biriga bog‘liq ma’lumotni solishtirish uchun ishlating.",
+        "Rasm matnga tegishli bo‘lsin va huquqi ruxsat etilgan manbadan oling. Rasmni matn bilan bir qatorda joylashtirish uning sahifa bo‘ylab tarqalishini boshqarishga yordam beradi; caption yoki alternativ matn qo‘shish mazmunni tushunishga yordam beradi. Katta rasmni siqish yoki o‘lchamini tutqichlardan o‘zgartirish mumkin; burchakdan tortish nisbatni saqlaydi."
+      ],
+      "terms": [
+        {
+          "term": "Heading uslubi",
+          "meaning": "Sarlavhani belgilab, hujjat bo‘ylab izchil ko‘rsatadigan format.",
+          "en": "Heading style",
+          "ru": "Стиль заголовка"
+        },
+        {
+          "term": "Abzats",
+          "meaning": "Bir fikr atrofida tashkil etilgan matn bo‘lagi.",
+          "en": "Paragraph",
+          "ru": "Абзац"
+        },
+        {
+          "term": "Jadval",
+          "meaning": "Qator va ustunlardan tuzilgan ma’lumot shakli.",
+          "en": "Table",
+          "ru": "Таблица"
+        },
+        {
+          "term": "Alternativ matn",
+          "meaning": "Rasm mazmunini ekran o‘quvchiga yoki rasm ko‘rinmaganda tushuntiruvchi matn.",
+          "en": "Alt text",
+          "ru": "Альтернативный текст"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "Sarlavha uslubini tanlang",
+          "detail": "Matnni belgilang va Home/Главная dagi Styles/Стили ichidan Heading 1 ni qo‘llang; oddiy abzatsga Body/Normal uslubi mos.",
+          "en": "Styles / Heading 1",
+          "ru": "Стили / Заголовок 1"
+        },
+        {
+          "action": "Jadval qo‘shing",
+          "detail": "Insert/Вставка → Table/Таблица ni tanlab, ustunlarni “Vaqt”, “Faoliyat”, “Mas’ul” deb nomlang.",
+          "en": "Insert Table",
+          "ru": "Вставить таблицу"
+        },
+        {
+          "action": "Rasmni joylashtiring",
+          "detail": "Rasmni qo‘shib, o‘qilishi uchun o‘lchamini moslang; rasm manbasini qayd eting va kerak bo‘lsa Alt Text ni yozing.",
+          "en": "Insert Picture / Alt Text",
+          "ru": "Вставить изображение / Замещающий текст"
+        }
+      ],
+      "visual": {
+        "kind": "comparison",
+        "title": "Format mazmunni topishga yordam beradi",
+        "labels": [
+          "Bitta sarlavha uslubi",
+          "Qisqa abzatslar",
+          "Jadval: taqqoslanadigan ma’lumot",
+          "Rasm: tegishli va manbali",
+          "Oq joy: o‘qishga qulaylik"
+        ],
+        "caption": "Ko‘rinish mazmun ierarxiyasini ko‘rsatadi; ortiqcha rang va bezak asosiy xabarni yashiradi."
+      },
+      "activity": {
+        "kind": "document",
+        "goal": "Tadbir e’lonining bo‘limlarini formatlab, ma’lumotni topish oson bo‘lsin.",
+        "instructions": [
+          "Tadbir nomiga Heading 1 qo‘llang.",
+          "Vaqt, faoliyat va mas’ulni jadvalga joylashtiring.",
+          "Rasm kerak bo‘lsa manbasini ko‘rsating va o‘qilishini tekshiring."
+        ],
+        "task": "“Mahalla kitobxonlik kuni” uchun sarlavha, ikki qisqa bo‘lim va uch qatorli jadval tayyorlang."
+      },
+      "examples": [
+        "Ish rejasida topshiriq, muddat va mas’ul ustunlarini jadval bilan ko‘rsating.",
+        "Katta rasm sarlavha va muhim matnni siqib chiqarsa, kichraytiring yoki olib tashlang."
+      ],
+      "assignment": {
+        "instructions": [
+          "Maktab tadbiri haqida bir sahifalik e’lon yozing.",
+          "Heading uslubida sarlavha va bo‘limlar yarating.",
+          "Jadvalda sana/vaqt va mas’ulni ko‘rsating; rasm qo‘ysangiz manbasini kiriting."
+        ],
+        "criteria": [
+          "Sarlavha uslublari ma’noli ierarxiyada.",
+          "Jadval o‘zaro bog‘liq ma’lumotni tartiblaydi.",
+          "Rasm manbasi va matn o‘qilishi saqlangan."
+        ]
+      },
+      "quiz": [
+        {
+          "id": "q_lesson_computer_08_02_01",
+          "prompt": "Uzun hisobotda bir xil turdagi bo‘limlarni tez topish va izchil ko‘rsatish uchun nima ishlatasiz?",
+          "options": [
+            "Har bir sarlavhani qo‘lda turli rangga bo‘yash",
+            "Barcha matnni katta harfda yozish",
+            "Heading uslublari",
+            "Matnni ekran tasviriga aylantirish"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Qo‘lda turli format izchillikni buzadi.",
+            "Katta harf o‘qishni qiyinlashtiradi.",
+            "To‘g‘ri: Heading uslublari sarlavhalarni izchil va navigatsiya uchun foydali qiladi.",
+            "Tasvirga aylantirish matnni tahrirlash va qidirishni qiyinlashtiradi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_08_02_02",
+          "prompt": "Tadbirda vaqt, faoliyat va mas’ulni taqqoslab ko‘rsatish kerak. Qaysi tuzilma mos?",
+          "options": [
+            "Bitta uzun abzats ichida vergullar",
+            "Har bir so‘zni alohida sahifada yozish",
+            "Ekran fonining rangi",
+            "Ustunlari aniq jadval"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Uzoq abzatsdan ustunlarni tez topish qiyin.",
+            "Har bir so‘zga sahifa ajratish o‘qishni buzadi.",
+            "Fon rangi ma’lumotni tartiblamaydi.",
+            "To‘g‘ri: qator va ustunlar bog‘liq ma’lumotni solishtirishga yordam beradi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_08_02_03",
+          "prompt": "Rasmni qo‘shdingiz va u matnni siqib chiqardi. Qaysi yechim o‘qilishni yaxshilaydi?",
+          "options": [
+            "Rasmni kattalashtirish",
+            "Rasm o‘lchamini moslash yoki kerak bo‘lmasa olib tashlash",
+            "Matnni juda kichik qilish",
+            "Rasm manbasini yashirish"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Kattalashtirish muammoni oshiradi.",
+            "To‘g‘ri: rasm mazmunni qo‘llashi va matnni o‘qishga xalaqit bermasligi kerak.",
+            "Mayda matn o‘qilishni yomonlashtiradi.",
+            "Manbani yashirish mualliflikni to‘g‘ri ko‘rsatmaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_08_02_04",
+          "prompt": "Bir o‘quvchi ekran o‘quvchidan foydalanadi. Hujjatdagi muhim rasmga nima qo‘shish foydali?",
+          "options": [
+            "Rasmni tasvirlaydigan qisqa alternativ matn",
+            "Faqat “image1” nomi",
+            "Yana bir bezak ramkasi",
+            "Yashirin parol"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "To‘g‘ri: alt text rasm mazmunini matn orqali yetkazadi.",
+            "Umumiy nom mazmunni tushuntirmaydi.",
+            "Ramka foydalanish imkonini yaxshilamaydi.",
+            "Parol rasm tavsifi emas."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_08_02_05",
+          "prompt": "Jadval o‘rniga ko‘p rang, qalin shrift va yulduz ishlatdingiz. Nima uchun bu yechim sust?",
+          "options": [
+            "Rang har doim taqiqlangan",
+            "Jadval hech qachon ma’lumot ko‘rsatmaydi",
+            "Ko‘rinish ma’lumotlar orasidagi qator-ustun munosabatini ko‘rsatmaydi",
+            "Qalin shrift faylni yo‘q qiladi"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Rangdan me’yorida foydalanish mumkin; u yagona farqlash usuli bo‘lmasin.",
+            "Jadval aynan jadval ma’lumoti uchun mos.",
+            "To‘g‘ri: taqqoslanadigan ma’lumot uchun jadval munosabatni ravshan qiladi.",
+            "Qalin shrift faylni yo‘q qilmaydi, ammo bu mazmunni tartiblamaydi."
+          ]
+        }
+      ],
+      "summary": [
+        "Sarlavha uslublari tuzilma beradi; jadval taqqoslanadigan ma’lumotni ko‘rsatadi.",
+        "Rasm mazmunni qo‘llasin, manbasi qayd etilsin va matn o‘qiladigan bo‘lsin."
+      ],
+      "commonMistakes": [
+        "Barcha matnni bezatib, sarlavha va asosiy matn farqini yo‘qotish.",
+        "Rasmga alt text yoki manba bermaslik."
+      ],
+      "reminder": "Keyingi darsda sahifa chetlari, chop etish va PDF eksportini tekshirasiz.",
+      "sources": [
+        "https://support.microsoft.com/en-us/word",
+        "https://support.microsoft.com/en-us/office/add-alternative-text-to-a-shape-picture-chart-smartart-graphic-or-other-object-44989b2a-903c-4d9a-b742-6a75b451c669"
+      ],
+      "id": "lesson_computer_08_02",
+      "prerequisites": [
+        "lesson_computer_08_01"
+      ],
+      "nextLessonId": "lesson_computer_08_03"
+    },
+    {
+      "title": "Sahifa sozlamalari, chop etish va PDF yaratish",
+      "description": "Sahifa o‘lchami, chetlar va oldindan ko‘rishni tekshirib, hujjatni qog‘oz yoki PDF ga to‘g‘ri chiqaring.",
+      "estimatedMinutes": 10,
+      "difficulty": "easy",
+      "objectives": [
+        "Qog‘oz o‘lchami, yo‘nalish va chetlarni vazifaga mos tanlaydi.",
+        "Print Preview da sahifa uzilishi va mazmunni tekshiradi.",
+        "Print to PDF yoki Export PDF orqali ko‘rinishni saqlab yuboradi."
+      ],
+      "introduction": "Arizangiz ekranda bir sahifa, chop etish oldindan ko‘rishda esa imzo qatori ikkinchi betga tushib qolgan. Chop etishdan oldingi tekshiruvlar qog‘oz, siyoh va vaqtni tejaydi.",
+      "explanation": [
+        "Sahifa maketi qog‘oz hajmi (masalan, A4), yo‘nalish (Portrait/Книжная yoki Landscape/Альбомная) va chetlardan tuziladi. Oddiy maktubda portret yo‘nalish odatda mos; keng jadval uchun albom yo‘nalishini ko‘rib chiqing. Tashkilot talab qilgan sozlamani ustun qo‘ying.",
+        "Print Preview hujjat printerda yoki faylda qanday ko‘rinishini taxminan ko‘rsatadi. Bet raqami, kesilib qolgan matn, bo‘sh sahifa va jadval kengligini tekshiring. Chop etishdan oldin to‘g‘ri printer va nusxa sonini ko‘ring; har bir printer modeli turlicha.",
+        "PDF hujjatning ko‘rinishini tarqatish uchun qulay, lekin u noto‘g‘ri mazmunni to‘g‘rilamaydi va oddiy matn hujjatidek oson tahrirlanmaydi. Word yoki boshqa muharrirda Export/Save as PDF, ayrim tizimlarda Print to PDF ni tanlang. Faylni saqlagach PDF ni ochib, sahifalar va matnni qayta ko‘ring."
+      ],
+      "terms": [
+        {
+          "term": "Page orientation",
+          "meaning": "Sahifaning tik yoki yotiq yo‘nalishi.",
+          "en": "Page orientation",
+          "ru": "Ориентация страницы"
+        },
+        {
+          "term": "Margins",
+          "meaning": "Sahifa chetidagi bo‘sh joylar.",
+          "en": "Margins",
+          "ru": "Поля"
+        },
+        {
+          "term": "Print Preview",
+          "meaning": "Chop etishdan oldingi sahifa ko‘rinishi.",
+          "en": "Print Preview",
+          "ru": "Предварительный просмотр"
+        },
+        {
+          "term": "PDF",
+          "meaning": "Ko‘rinishi qurilmalar orasida izchil saqlanishi uchun ishlatiladigan hujjat formati.",
+          "en": "PDF",
+          "ru": "PDF"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "Sahifa o‘lchami va chetlarni tanlang",
+          "detail": "Layout/Page Layout/Макет yoki Разметка da A4, Orientation va Margins ni talabga mos tekshiring.",
+          "en": "Layout / Margins",
+          "ru": "Макет / Поля"
+        },
+        {
+          "action": "Oldindan ko‘ring",
+          "detail": "File → Print ni oching, to‘g‘ri printer, sahifalar soni, yo‘nalish va matn uzilishlarini ko‘ring.",
+          "en": "Print Preview",
+          "ru": "Предварительный просмотр"
+        },
+        {
+          "action": "PDF qilib saqlang",
+          "detail": "Export/Save as PDF ni tanlang; keyin hosil bo‘lgan PDF ni ochib mazmun va sahifa sonini qayta tekshiring.",
+          "en": "Export to PDF",
+          "ru": "Экспорт в PDF"
+        }
+      ],
+      "visual": {
+        "kind": "flow",
+        "title": "Chop etish yoki PDF dan oldingi nazorat",
+        "labels": [
+          "Sahifa hajmi va yo‘nalish",
+          "Chetlar va jadval",
+          "Print Preview",
+          "Printer yoki PDF",
+          "Natijani qayta ochib tekshirish"
+        ],
+        "caption": "PDF eksporti va chop etishda ham sahifa uzilishi, bo‘sh bet va noto‘g‘ri printer tanlovini tekshiring."
+      },
+      "activity": {
+        "kind": "document",
+        "goal": "Bir sahifalik arizani oldindan ko‘rib, kerakli formatga chiqaring.",
+        "instructions": [
+          "A4 va portret yo‘nalishni tanlang.",
+          "Print Preview da matn, imzo joyi va bet sonini tekshiring.",
+          "PDF variantini saqlang va qayta oching."
+        ],
+        "task": "“Kutubxonaga a’zo bo‘lish arizasi”ni bitta o‘qiladigan sahifaga moslab PDF ga eksport qiling."
+      },
+      "examples": [
+        "Ariza elektron yuborilganda tashkilot PDF so‘rashi ko‘rinishni saqlash uchun bo‘lishi mumkin.",
+        "Hisobot printerda yotiq chiqsa, orientation va printer tanlovini qayta tekshiring."
+      ],
+      "assignment": {
+        "instructions": [
+          "Avvalgi e’lon hujjatini A4 sahifaga moslang.",
+          "Chop etishdan oldingi ko‘rinishda bo‘sh bet, kesilgan jadval va o‘qilishni tekshiring.",
+          "PDF ni alohida nom bilan saqlab, qayta oching."
+        ],
+        "criteria": [
+          "Sahifa sozlamasi vazifaga mos.",
+          "Oldindan ko‘rishda maket xatosi topilsa tuzatilgan.",
+          "PDF hosil bo‘lib, qayta ochilganda tekshirilgan."
+        ]
+      },
+      "quiz": [
+        {
+          "id": "q_lesson_computer_08_03_01",
+          "prompt": "Jadvalning 4-ustuni chop etish oldindan ko‘rishda kesilib qolgan. Birinchi mos tekshiruv qaysi?",
+          "options": [
+            "Hamma matnni kattalashtirish",
+            "Sahifa yo‘nalishi va jadval kengligini ko‘rish",
+            "PDF ni tekshirmasdan yuborish",
+            "Boshqa mavzu yozish"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Katta matn jadvalni yanada kengaytirishi mumkin.",
+            "To‘g‘ri: keng jadval uchun albom yo‘nalishi yoki ustun kengligini ko‘ring.",
+            "Natijani ochib tekshirish zarur.",
+            "Mavzu maketni tuzatmaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_08_03_02",
+          "prompt": "Tashkilot A4 va portret yo‘nalishini so‘radi. Qaysi tanlov mos?",
+          "options": [
+            "Letter va Landscape",
+            "Tabloid va Portrait",
+            "A3 va Landscape",
+            "Paper size A4 va Portrait"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Ikkala sozlama ham talabdan farq qiladi.",
+            "A3 bu talab qilingan A4 emas.",
+            "Albome yo‘nalish talabga mos kelmaydi.",
+            "To‘g‘ri: bu so‘ralgan hajm va tik yo‘nalish."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_08_03_03",
+          "prompt": "PDF eksport qildingiz. Ishni tugatishdan oldin nima qilasiz?",
+          "options": [
+            "PDF ni ochib sahifalar va mazmunni tekshiraman",
+            "Manba hujjatni darhol o‘chiraman",
+            "PDF nomiga qarab to‘g‘ri deb taxmin qilaman",
+            "Printer simini uzaman"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "To‘g‘ri: eksport maketi va betlarni tekshirish kerak.",
+            "Manba fayl keyin tuzatish uchun kerak bo‘lishi mumkin.",
+            "Nom ichidagi so‘z mazmunni tasdiqlamaydi.",
+            "Sim eksportga aloqador emas."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_08_03_04",
+          "prompt": "Boshqa o‘quvchiga tahrirlanadigan hujjat kerak, lekin siz PDF yubormoqchisiz. Nima qilasiz?",
+          "options": [
+            "PDF ni tahrirlanadigan format deb aytish",
+            "Fayl kengaytmasini qo‘lda .docx ga almashtirish",
+            "Qabul qiluvchi yoki topshiriq talab qilgan formatni, kerak bo‘lsa DOCX ni yuborish",
+            "Hujjatni rasmlarga bo‘lish"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "PDF odatiy matn muharriridagi tahrirlanadigan hujjatning o‘rnini har doim bosmaydi.",
+            "Kengaytmani qo‘lda almashtirish fayl formatini o‘zgartirmaydi.",
+            "To‘g‘ri: formatni maqsadga mos tanlang, qabul qiluvchi bilan aniqlashtiring.",
+            "Rasm tahrirlashni qiyinlashtiradi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_08_03_05",
+          "prompt": "Print oynasida 5 nusxa va qo‘shni ofis printeri tanlangan. Hujjat maxfiy. Nima qilasiz?",
+          "options": [
+            "Ko‘rinib turgan variantni tekshirmasdan bosish",
+            "To‘g‘ri printer va nusxa sonini tanlab, maxfiylikni hisobga olish",
+            "Yana 5 nusxa qo‘shish",
+            "PDF ni hammaga yuborish"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Noto‘g‘ri printer maxfiy hujjatni begonalarga ko‘rsatishi mumkin.",
+            "To‘g‘ri: manzil/printer va nusxa soni chop etishdan oldin tekshiriladi.",
+            "Ortiqcha nusxa maxfiylik xavfini oshiradi.",
+            "Hammaga yuborish maxfiylikni buzadi."
+          ]
+        }
+      ],
+      "summary": [
+        "Sahifa sozlamalari va Print Preview chop etish xatolarini oldindan ko‘rsatadi.",
+        "PDF ni saqlab bo‘lgach, ochib sahifa va mazmunni tekshiring."
+      ],
+      "commonMistakes": [
+        "Printer va nusxa sonini tekshirmay bosish.",
+        "PDF ni ko‘rinishini tekshirmasdan yuborish."
+      ],
+      "reminder": "Keyingi darsda elektron jadvalning katak, qator va ustunlarini o‘rganasiz.",
+      "sources": [
+        "https://support.microsoft.com/en-us/office/save-or-convert-to-pdf-or-xps-in-office-desktop-apps-d85416c5-7d77-4fd6-a216-6f4bf7c7c110",
+        "https://support.microsoft.com/en-us/word"
+      ],
+      "id": "lesson_computer_08_03",
+      "prerequisites": [
+        "lesson_computer_08_02"
+      ],
+      "nextLessonId": "lesson_computer_08_04"
+    },
+    {
+      "title": "Excel: kataklar, ustunlar, qatorlar va jadvallar",
+      "description": "Oylik xarajatlarni qator va ustunlarga yozib, sarlavha va qiymatlarni tartibli joylashtiring.",
+      "estimatedMinutes": 10,
+      "difficulty": "easy",
+      "objectives": [
+        "Katak manzilini ustun harfi va qator raqami bilan o‘qiydi.",
+        "Matn, sana va raqam qiymatlarini mos kataklarga kiritadi.",
+        "Xarajatlar jadvalini tushunarli sarlavha va izchil tuzilma bilan quradi."
+      ],
+      "introduction": "Oilaviy xarajatlar qog‘ozda yozilgani uchun oy oxirida jami topish qiyin. Elektron jadval ma’lumotni kataklarga tartiblaydi va keyin hisoblashga tayyorlaydi.",
+      "explanation": [
+        "Elektron jadval qator va ustunlardan iborat. Ustunlar harf bilan (A, B, C), qatorlar raqam bilan (1, 2, 3) belgilanadi. A1 birinchi ustun va birinchi qator kesishgan katakdir. Katak — bitta qiymat yoki formula kiritiladigan joy.",
+        "Jadvalni avval sarlavhalardan boshlang: Sana, Kategoriya, Izoh, Summa (so‘m). Har bir qator bitta yozuvni ifodalasin. Masalan, “08.12.2026 | Yo‘l kira | Avtobus | 5 000”. Bir ustunda sanalarni sana, summalarni son sifatida izchil kiriting.",
+        "Katakka raqam o‘rniga “besh ming so‘m” kabi matn kiritilsa, summa yig‘indisiga qo‘shilmasligi mumkin. Ko‘rinish uchun katak formatini Currency/Валюта qilib o‘zgartiring, qiymatning o‘zini matnga aylantirmang. Ishni .xlsx yoki xizmatning o‘z formatida saqlang; CSV oddiy qiymatlarni saqlaydi, ammo ba’zi format va bir nechta varaqlarni saqlamasligi mumkin."
+      ],
+      "terms": [
+        {
+          "term": "Katak",
+          "meaning": "Qator va ustun kesishgan, qiymat kiritiladigan joy.",
+          "en": "Cell",
+          "ru": "Ячейка"
+        },
+        {
+          "term": "Qator",
+          "meaning": "Jadval bo‘ylab gorizontal ketgan kataklar qatori.",
+          "en": "Row",
+          "ru": "Строка"
+        },
+        {
+          "term": "Ustun",
+          "meaning": "Jadval bo‘ylab vertikal ketgan kataklar ustuni.",
+          "en": "Column",
+          "ru": "Столбец"
+        },
+        {
+          "term": "Katak manzili",
+          "meaning": "Ustun harfi va qator raqamidan tuzilgan joylashuv, masalan B3.",
+          "en": "Cell reference",
+          "ru": "Адрес ячейки"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "Sarlavha qatorini yarating",
+          "detail": "A1:Sana, B1:Kategoriya, C1:Izoh, D1:Summa deb kiriting.",
+          "en": "Headers",
+          "ru": "Заголовки"
+        },
+        {
+          "action": "Yozuvlarni kiriting",
+          "detail": "Har bir xarajatni alohida qatorga kiriting; summa ustuniga son yozib, valyuta ko‘rinishini formatlang.",
+          "en": "Rows and columns",
+          "ru": "Строки и столбцы"
+        },
+        {
+          "action": "Katak manzilini toping",
+          "detail": "D3 ni tanlang: D ustuni va 3-qator kesishgan joy. Jadvalga nom berib .xlsx sifatida saqlang.",
+          "en": "Cell reference",
+          "ru": "Адрес ячейки"
+        }
+      ],
+      "visual": {
+        "kind": "spreadsheet",
+        "title": "Xarajatlar jadvalining kataklari",
+        "labels": [
+          "A ustuni: Sana",
+          "B ustuni: Kategoriya",
+          "C ustuni: Izoh",
+          "D ustuni: Summa (so‘m)",
+          "D3 — ustun D, qator 3"
+        ],
+        "caption": "Har bir qator bitta xarajat. Birinchi qator sarlavhalari keyin saralash va filtrlashni tushunarli qiladi."
+      },
+      "activity": {
+        "kind": "spreadsheet",
+        "goal": "Xayoliy oylik xarajatlarni elektron jadvalda to‘g‘ri joylashtiring.",
+        "instructions": [
+          "Sana, Kategoriya, Izoh va Summa sarlavhalarini kiriting.",
+          "Uchta xarajatni bitta qatorga bittadan yozing.",
+          "D3 manzilidagi katakni tanlab, u nimani anglatishini ayting."
+        ],
+        "task": "Oila uchun xayoliy xarajatlar ro‘yxatini tuzing: bozor, yo‘l kira va kitob; har birini alohida qatorda yozing."
+      },
+      "examples": [
+        "Repetitor darslari jadvalida sana, fan, davomiylik va to‘lov ustunlari bo‘lishi mumkin.",
+        "Inventar jadvalida mahsulot nomi, soni va birlik narxi alohida ustunlarda turadi."
+      ],
+      "assignment": {
+        "instructions": [
+          "Excel, Google Sheets yoki Calc da yangi ish kitobi oching.",
+          "Kamida besh xayoliy oylik xarajatni qatorlar bo‘yicha kiriting.",
+          "Sarlavhalar, sana va so‘m qiymatlarining formatini tekshirib, faylni saqlang."
+        ],
+        "criteria": [
+          "Har qator bitta xarajatni ifodalaydi.",
+          "Sarlavhalar ma’lumotni aniq tushuntiradi.",
+          "Summalar son sifatida kiritilib, valyuta ko‘rinishida ko‘rsatilgan."
+        ]
+      },
+      "quiz": [
+        {
+          "id": "q_lesson_computer_08_04_01",
+          "prompt": "Katak manzili C4 nimani bildiradi?",
+          "options": [
+            "C-qator va 4-ustun",
+            "Uchinchi ish varag‘i, to‘rtinchi fayl",
+            "C ustun va 4-qator kesishgan katak",
+            "Formula natijasi 4"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Qatorlar raqam bilan, ustunlar harf bilan belgilanadi.",
+            "Katak manzili varaq yoki fayl sonini bildirmaydi.",
+            "To‘g‘ri: avval ustun harfi, keyin qator raqami keladi.",
+            "Bu formula natijasi emas, joylashuv."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_08_04_02",
+          "prompt": "Xarajatlarni keyinchalik kategoriya bo‘yicha saralaysiz. Qaysi tuzilma ma’qul?",
+          "options": [
+            "Birinchi qator sarlavha, har bir qator bitta xarajat, kategoriya alohida ustun",
+            "Hamma ma’lumotni A1 katakka yozish",
+            "Har bir xarajatni yangi faylga yozish",
+            "Sarlavhalarni 10-qatorga yashirish"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "To‘g‘ri: ustunlar bir xil turdagi qiymatni saqlaydi va saralashni osonlashtiradi.",
+            "Bitta katakdan ma’lumotni tartiblab bo‘lmaydi.",
+            "Bitta ish kitobida qatorlar bilan taqqoslash qulay.",
+            "Sarlavha qatorda bo‘lishi kerak va ko‘rinib turishi foydali."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_08_04_03",
+          "prompt": "Summa ustuniga 5000 o‘rniga “besh ming so‘m” matnini yozdingiz. Nima muammo bo‘lishi mumkin?",
+          "options": [
+            "Kompyuter sonni avtomatik oshiradi",
+            "Wi-Fi uziladi",
+            "Sarlavha o‘chadi",
+            "Jadval qiymatni matn deb talqin qilib, hisoblashda qo‘shmasligi mumkin"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Matn avtomatik ravishda sonni o‘zgartirmaydi.",
+            "Katak qiymati internet ulanishini o‘zgartirmaydi.",
+            "Bu sarlavha amali emas.",
+            "To‘g‘ri: son qiymati son bo‘lib, valyuta ko‘rinishi format bilan beriladi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_08_04_04",
+          "prompt": "Excelda D3 katakni tanladingiz. Qaysi joy tanlangan?",
+          "options": [
+            "Ustun 3 va qator D",
+            "D ustuni bilan 3-qator kesishmasi",
+            "D nomli faylning 3-beti",
+            "3-formula natijasi"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Belgilash tartibini teskari o‘qidingiz.",
+            "To‘g‘ri: D harfli ustun, 3 raqamli qator.",
+            "Katak manzili fayl beti emas.",
+            "Manzil formula natijasini anglatmaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_08_04_05",
+          "prompt": "Jadvalni CSV ga saqlashni tanladingiz. Qaysi narsani bilish kerak?",
+          "options": [
+            "CSV barcha rasmlar, formulalar va formatni aynan saqlaydi",
+            "CSV parollarni himoya qiladi",
+            "CSV oddiy jadval qiymatlarini saqlaydi, lekin bir nechta varaq yoki format yo‘qolishi mumkin",
+            "CSV faqat taqdimot uchun"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Bu format murakkab workbook xususiyatlarini to‘liq saqlamaydi.",
+            "CSV faylga maxfiylik himoyasini bermaydi.",
+            "To‘g‘ri: CSV oddiy, vergul/ajratgichli qiymat matnidir; imkoniyatlari cheklangan.",
+            "CSV elektron jadval ma’lumotlari uchun ishlatiladi."
+          ]
+        }
+      ],
+      "summary": [
+        "Katak manzili ustun harfi va qator raqamidan tuziladi.",
+        "Bir xil turdagi qiymatlarni alohida ustunga yozing, sonlarni matn qilib yubormang."
+      ],
+      "commonMistakes": [
+        "Har bir yozuv uchun ustun sarlavhasi va bitta qator qoidasini buzish.",
+        "Summalarni matn shaklida kiritib, hisoblashni kutish."
+      ],
+      "reminder": "Keyingi darsda SUM va AVERAGE formulalari bilan jadvalni hisoblashni o‘rganasiz.",
+      "sources": [
+        "https://support.microsoft.com/en-us/excel",
+        "https://support.google.com/docs/topic/9054603?hl=en"
+      ],
+      "id": "lesson_computer_08_04",
+      "prerequisites": [
+        "lesson_computer_08_03"
+      ],
+      "nextLessonId": "lesson_computer_08_05"
+    },
+    {
+      "title": "Excel formulalari: SUM, AVERAGE va oddiy hisob-kitoblar",
+      "description": "Xarajatlar jadvalida formulalar orqali jami va o‘rtacha qiymatni hisoblab, natijani tekshiring.",
+      "estimatedMinutes": 10,
+      "difficulty": "easy",
+      "objectives": [
+        "Formula katakda tenglik belgisi bilan boshlanishini qo‘llaydi.",
+        "SUM yoki tegishli mahalliy funksiya bilan oraliqni yig‘adi.",
+        "AVERAGE yoki mahalliy muqobili bilan o‘rtacha qiymatni hisoblab, xatoni topadi."
+      ],
+      "introduction": "Beshta xarajatni kalkulyatorda alohida qo‘shish o‘rniga jadvalning o‘zi jami va o‘rtachani hisoblay oladi. Formula qiymatlarga bog‘langan bo‘lsa, raqam o‘zgarganda natija ham yangilanadi.",
+      "explanation": [
+        "Formula tenglik belgisi (=) bilan boshlanadi. Masalan, =B2+B3 ikkita katakni qo‘shadi. SUM funksiyasi =SUM(B2:B6) ko‘rinishida B2 dan B6 gacha bo‘lgan kataklar diapazonini yig‘adi. Ikki nuqta diapazon boshlanishi va oxirini bildiradi.",
+        "AVERAGE diapazondagi raqamlarning o‘rtachasini hisoblaydi: =AVERAGE(B2:B6). Bo‘sh katak va matn kiritilgan kataklar odatiy holatda hisobga boshqacha ta’sir qiladi; formula natijasini kutilgan son bilan taqqoslab ko‘ring. Bu oddiy o‘rtacha qiymat, og‘irliklangan o‘rtacha emas.",
+        "Funksiya nomi dastur tili va hudud sozlamasiga qarab mahalliy nomda ko‘rinishi mumkin: ingliz Excel da SUM, AVERAGE; rus lokalizatsiyasida ko‘pincha СУММ, СРЗНАЧ. Argument ajratgichi ham sozlamaga qarab vergul yoki nuqta-vergul bo‘lishi mumkin. Xatolik chiqsa, formula tili, qavs, diapazon va katak turi to‘g‘riligini tekshiring."
+      ],
+      "terms": [
+        {
+          "term": "Formula",
+          "meaning": "Katak qiymatlaridan hisob-kitob bajaradigan ifoda.",
+          "en": "Formula",
+          "ru": "Формула"
+        },
+        {
+          "term": "Funksiya",
+          "meaning": "Ma’lum hisobni bajaradigan tayyor formula buyrug‘i.",
+          "en": "Function",
+          "ru": "Функция"
+        },
+        {
+          "term": "Diapazon",
+          "meaning": "Bir nechta katakdan iborat tanlangan oraliq.",
+          "en": "Range",
+          "ru": "Диапазон"
+        },
+        {
+          "term": "AVERAGE",
+          "meaning": "Berilgan raqamlarning oddiy arifmetik o‘rtachasini hisoblaydigan funksiya.",
+          "en": "AVERAGE",
+          "ru": "СРЗНАЧ"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "Jami katagini tanlang",
+          "detail": "Xarajatlar jadvalida summalar B2:B6 da bo‘lsa, jami katagiga =SUM(B2:B6) yozing. Rus lokalizatsiyasida =СУММ(B2:B6) bo‘lishi mumkin.",
+          "en": "SUM",
+          "ru": "СУММ"
+        },
+        {
+          "action": "O‘rtachani hisoblang",
+          "detail": "Boshqa katakka =AVERAGE(B2:B6) kiriting; funksiya nomi va ajratgich ilova tiliga qarab farqlanishi mumkin.",
+          "en": "AVERAGE",
+          "ru": "СРЗНАЧ"
+        },
+        {
+          "action": "Natijani tekshiring",
+          "detail": "Kichik misol bilan qo‘lda taxminiy natijani tekshiring; katakdagi raqamni o‘zgartirganda formula natijasi qayta hisoblanganini ko‘ring.",
+          "en": "Formula bar",
+          "ru": "Строка формул"
+        }
+      ],
+      "visual": {
+        "kind": "spreadsheet",
+        "title": "Formula katakdan diapazonga qaraydi",
+        "labels": [
+          "B2: 5 000",
+          "B3: 12 000",
+          "B4: 8 000",
+          "Jami: =SUM(B2:B4)",
+          "O‘rtacha: =AVERAGE(B2:B4)"
+        ],
+        "caption": "Formula katak qiymatlarini ishlatadi; raqam o‘zgarsa natija ham yangilanadi. Mahalliy til sozlamasida funksiya nomi o‘zgarishi mumkin."
+      },
+      "activity": {
+        "kind": "spreadsheet",
+        "goal": "Xayoliy xarajatlar uchun jami va o‘rtachani hisoblang.",
+        "instructions": [
+          "Beshta raqamni jadvalga kiriting.",
+          "SUM formulasi bilan diapazonni hisoblang.",
+          "AVERAGE formulasi natijasini taxminiy qo‘lda tekshiring."
+        ],
+        "task": "So‘mda besh xayoliy xarajat kiriting, jami va o‘rtacha xarajatni ko‘rsating; formula nomi rus tilida bo‘lsa mahalliy nomidan foydalaning."
+      },
+      "examples": [
+        "Do‘kon savatchasidagi narxlar jami xarajatni hisoblash uchun SUM ga mos.",
+        "Bir haftadagi kunlik kitob o‘qish daqiqalarining odatiy darajasini AVERAGE bilan topish mumkin."
+      ],
+      "assignment": {
+        "instructions": [
+          "Oylik xarajat jadvaliga 5–8 ta xayoliy summa kiriting.",
+          "Jami va o‘rtacha qiymatni alohida formulalar bilan hisoblang.",
+          "Bitta qiymatni o‘zgartirib, natija avtomatik yangilanganini tekshiring."
+        ],
+        "criteria": [
+          "Formula tenglik belgisi bilan boshlanadi.",
+          "Diapazon barcha tegishli kataklarni qamrab oladi.",
+          "Jami va o‘rtacha tushunchalarini farqlab, natijani tekshiradi."
+        ]
+      },
+      "quiz": [
+        {
+          "id": "q_lesson_computer_08_05_01",
+          "prompt": "B2 dan B6 gacha bo‘lgan xarajatlarni qo‘shish uchun qaysi formula mos?",
+          "options": [
+            "SUM(B2-B6)",
+            "=AVERAGE(B2:B6)",
+            "B2:B6=SUM",
+            "=SUM(B2:B6)"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Tenglik yo‘q va minus oraliqni anglatmaydi.",
+            "AVERAGE o‘rtacha hisoblaydi, jami emas.",
+            "Bu yozuv formulani boshlamaydi.",
+            "To‘g‘ri: SUM diapazonni yig‘adi, formula tenglik bilan boshlanadi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_08_05_02",
+          "prompt": "Jami xarajat 100 000 so‘m, 5 ta xarajat bor. Oddiy o‘rtacha nima?",
+          "options": [
+            "100 000 so‘m",
+            "20 000 so‘m",
+            "500 000 so‘m",
+            "5 so‘m"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Bu jami, o‘rtacha emas.",
+            "To‘g‘ri: 100 000 ni 5 ga bo‘lganda 20 000.",
+            "Bu jami qiymatni beshga ko‘paytirgan bo‘lardi.",
+            "Bu sonlarni noto‘g‘ri teskari qo‘llash."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_08_05_03",
+          "prompt": "Rus tilidagi Excel da =SUM(...) yozganda funksiya topilmayapti. Nimani tekshirasiz?",
+          "options": [
+            "Monitor yorqinligi",
+            "Fayl nomidagi harflar",
+            "Ilova tiliga mos mahalliy funksiya nomi, masalan СУММ",
+            "Wi-Fi tarmog‘i"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Yorqinlik formulaga aloqador emas.",
+            "Fayl nomi katak funksiyasi nomini belgilamaydi.",
+            "To‘g‘ri: lokalizatsiyada funksiya nomi СУММ bo‘lishi mumkin.",
+            "Wi-Fi hisoblashda qatnashmaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_08_05_04",
+          "prompt": "Bitta xarajat summasini o‘zgartirdingiz, ammo formula natijasi yangilanmadi. Qaysi tekshiruv foydali?",
+          "options": [
+            "Katak son sifatida kiritilgani, diapazonga kirgani va formula to‘g‘ri yozilganini ko‘rish",
+            "Jadval rangini almashtirish",
+            "Xarajat matnini o‘chirish",
+            "Boshqa faylni ochish"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "To‘g‘ri: qiymat turi, formula diapazoni va yozuvni tekshiring.",
+            "Rang hisoblashni boshqarmaydi.",
+            "Matnni o‘chirish sababni aniqlamaydi va ma’lumotni yo‘qotishi mumkin.",
+            "Boshqa fayl natijani tuzatmaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_08_05_05",
+          "prompt": "AVERAGE va SUM nimasi bilan farq qiladi?",
+          "options": [
+            "Ikkalasi ham faqat faylni saqlaydi",
+            "AVERAGE hamisha eng katta sonni beradi",
+            "SUM kataklarni alifbo bo‘yicha tartiblaydi",
+            "SUM qiymatlarni qo‘shadi, AVERAGE oddiy o‘rtachani hisoblaydi"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Formulalar saqlash buyrug‘i emas.",
+            "O‘rtacha eng katta qiymat bo‘lishi shart emas.",
+            "Saralash alohida jadval amalidir.",
+            "To‘g‘ri: funksiyalar turli hisob bajaradi."
+          ]
+        }
+      ],
+      "summary": [
+        "Formula = belgisi bilan boshlanadi; SUM jami, AVERAGE oddiy o‘rtacha qiymatni topadi.",
+        "Funksiya nomi va ajratgich ilova tiliga qarab farq qilishi mumkin; natijani tekshiring."
+      ],
+      "commonMistakes": [
+        "Formula oldiga = qo‘ymaslik yoki noto‘g‘ri diapazon tanlash.",
+        "AVERAGE ni jami, SUM ni o‘rtacha deb adashtirish."
+      ],
+      "reminder": "Keyingi darsda jadvalni formatlab, filtrlab va diagramma tuzasiz.",
+      "sources": [
+        "https://support.microsoft.com/en-us/office/overview-of-formulas-in-excel-ecfdc708-9162-49e8-b993-c311f47ca173",
+        "https://support.microsoft.com/en-us/office/sum-function-043e1c7d-7726-4e80-8f32-07b23e057f89",
+        "https://support.microsoft.com/en-us/office/average-function-047bac88-d466-426c-a32b-8f33eb960cf6"
+      ],
+      "id": "lesson_computer_08_05",
+      "prerequisites": [
+        "lesson_computer_08_04"
+      ],
+      "nextLessonId": "lesson_computer_08_06"
+    },
+    {
+      "title": "Jadvalni formatlash, saralash, filtrlash va diagramma yaratish",
+      "description": "Xarajatlar ro‘yxatini o‘qilishi oson qilib, butun qatorlarni saqlagan holda saralab va diagrammada ko‘rsating.",
+      "estimatedMinutes": 10,
+      "difficulty": "easy",
+      "objectives": [
+        "Sarlavha va son formatini ma’lumotga mos qo‘llaydi.",
+        "Butun jadvalni bitta ustun bo‘yicha saralaydi yoki filtrlaydi.",
+        "Savolga mos diagramma tanlab, sarlavha va o‘qlarni belgilaydi."
+      ],
+      "introduction": "Xarajatlar jadvalida qaysi kategoriya ko‘p pul olganini tez topish kerak. Format, filter va chart javobni ko‘rsatadi, lekin noto‘g‘ri diapazon tanlansa qatorlardagi ma’lumotlar aralashadi.",
+      "explanation": [
+        "Sarlavha qatorini qalin qilish, summani so‘m valyutasida ko‘rsatish va ustun kengligini moslash jadvalni o‘qishga yordam beradi. Format qiymatni o‘zgartirmaydi, faqat ko‘rinishini belgilaydi. Rangdan tashqari sarlavha va matn ham ma’noni ko‘rsatsin.",
+        "Sort butun jadvaldagi qatorlarni bir ustun bo‘yicha tartiblaydi. Saralashdan oldin sarlavha qatori borligini va barcha ustunli jadval tanlanganini tekshiring; faqat summa ustunini yolg‘iz tartiblash sanani noto‘g‘ri yozuv bilan bog‘lab qo‘yishi mumkin. Filter ayrim qatorlarni vaqtincha yashiradi, ma’lumotni o‘chirmaydi.",
+        "Diagramma savolga mos bo‘lishi kerak: vaqt bo‘yicha o‘zgarish uchun chiziqli, kategoriya taqqoslash uchun ustunli diagramma mos bo‘lishi mumkin. Diagrammaga mazmunli sarlavha, kerak bo‘lsa o‘q nomi va birlik qo‘shing. Diagramma manba jadvalidagi xatoni tuzatmaydi, avval raqamlar va tanlangan ma’lumotni tekshiring."
+      ],
+      "terms": [
+        {
+          "term": "Saralash",
+          "meaning": "Qatorlarni tanlangan qiymat bo‘yicha tartibga keltirish.",
+          "en": "Sort",
+          "ru": "Сортировка"
+        },
+        {
+          "term": "Filter",
+          "meaning": "Shartga mos qatorlarni ko‘rsatib, boshqalarini vaqtincha yashirish.",
+          "en": "Filter",
+          "ru": "Фильтр"
+        },
+        {
+          "term": "Diagramma",
+          "meaning": "Qiymat yoki o‘zgarishlarni vizual taqqoslash usuli.",
+          "en": "Chart",
+          "ru": "Диаграмма"
+        },
+        {
+          "term": "Sarlavha qatori",
+          "meaning": "Har ustundagi ma’lumot turini nomlaydigan qator.",
+          "en": "Header row",
+          "ru": "Строка заголовков"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "Jadvalni formatlang",
+          "detail": "Sarlavhani ajrating, summa ustunini so‘m valyutasida ko‘rsating va kenglikni o‘qiladigan qiling.",
+          "en": "Format as Table",
+          "ru": "Форматировать как таблицу"
+        },
+        {
+          "action": "Butun jadvalni saralang",
+          "detail": "Jadvalning ichidagi katakni tanlang, sort buyrug‘ida sarlavhani ko‘rsatishni belgilang va barcha qatorlar birga ketayotganini tekshiring.",
+          "en": "Sort A to Z / Smallest to Largest",
+          "ru": "Сортировка от А до Я / По возрастанию"
+        },
+        {
+          "action": "Filter va diagramma",
+          "detail": "Kategoriya bo‘yicha filter qo‘llang, so‘ng kategoriya jami uchun mos ustunli diagramma va aniq sarlavha yarating.",
+          "en": "Filter / Insert Chart",
+          "ru": "Фильтр / Вставить диаграмму"
+        }
+      ],
+      "visual": {
+        "kind": "spreadsheet",
+        "title": "Saralashda qatorlar birga harakat qiladi",
+        "labels": [
+          "Sarlavha qatori",
+          "Sana",
+          "Kategoriya",
+          "Izoh",
+          "Summa (so‘m)",
+          "Filter: faqat tanlangan kategoriya"
+        ],
+        "caption": "Barcha ustunli jadvalni tanlang. Filter qolgan qatorlarni vaqtincha yashiradi; diagramma esa tanlangan ma’lumotni ko‘rsatadi."
+      },
+      "activity": {
+        "kind": "spreadsheet",
+        "goal": "Jadvalni buzmasdan saralab, kategoriya bo‘yicha natijani ko‘rsating.",
+        "instructions": [
+          "Sarlavha qatori va butun jadval diapazonini tanlang.",
+          "Summani kamayish tartibida saralang va qatorlar mos qolganini tekshiring.",
+          "Bitta kategoriya filtri va taqqoslovchi diagramma yarating."
+        ],
+        "task": "Xayoliy oy xarajatlarida eng katta xarajatni toping, bozor kategoriyasini filtrlang va kategoriya jami diagrammasini sarlavhalang."
+      },
+      "examples": [
+        "Haftalik o‘qish daqiqalarini kun bo‘yicha saralab, chiziqli diagrammada o‘zgarishni ko‘rsatish.",
+        "Mahsulotlar ro‘yxatida omborda qolganlarini filter bilan ko‘rish."
+      ],
+      "assignment": {
+        "instructions": [
+          "Kamida 6 qatorli xarajatlar jadvalini formatlang.",
+          "Butun jadvalni summa bo‘yicha saralab, eng katta 3 yozuvni aniqlang.",
+          "Kategoriya bo‘yicha filter va tegishli diagramma yarating."
+        ],
+        "criteria": [
+          "Saralashda qatorlar orasidagi yozuvlar saqlangan.",
+          "Filter kerakli qatorlarni ko‘rsatib, boshqalarini o‘chirmagan.",
+          "Diagrammada mazmunli sarlavha va mos qiymatlar bor."
+        ]
+      },
+      "quiz": [
+        {
+          "id": "q_lesson_computer_08_06_01",
+          "prompt": "Faqat summa ustunini alohida saraladingiz, endi izoh boshqa xarajat qatoriga mos tushmay qoldi. Qanday oldini olasiz?",
+          "options": [
+            "Barcha ustunli jadvalni va sarlavha qatorini birga tanlash",
+            "Faqat summalarni ranglash",
+            "Avval barcha izohlarni o‘chirish",
+            "Diagramma turini o‘zgartirish"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "To‘g‘ri: qatorning barcha qiymatlari birga ko‘chishi kerak.",
+            "Rang qatorlarni bog‘lab turmaydi.",
+            "Izohni o‘chirish ma’lumotni yo‘qotadi.",
+            "Diagramma sort tanlovini tuzatmaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_08_06_02",
+          "prompt": "Filter qo‘llangandan keyin ayrim qatorlar ko‘rinmayapti. Odatda nima sodir bo‘lgan?",
+          "options": [
+            "Barcha ma’lumot doimiy o‘chirildi",
+            "Fayl PDF ga aylandi",
+            "Mos bo‘lmagan qatorlar vaqtincha yashirilgan, o‘chirilmagan",
+            "Ustun nomlari yo‘qoldi"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Filter odatda ma’lumotni o‘chirmaydi.",
+            "Filter eksport formatini o‘zgartirmaydi.",
+            "To‘g‘ri: filter ko‘rinadigan qatorlarni cheklaydi va filterni olib tashlash mumkin.",
+            "Ustun nomi tanlovga qarab ko‘rinishi kerak."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_08_06_03",
+          "prompt": "Olti kategoriya xarajatlarini bir-biri bilan taqqoslamoqchisiz. Qaysi diagramma boshlang‘ich tanlov?",
+          "options": [
+            "Tasodifiy rasm",
+            "Kategoriya nomlari bo‘yicha ustunli diagramma",
+            "Faqat bezakli 3D diagramma",
+            "Bo‘sh sahifa"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Tasodifiy rasm ma’lumot ko‘rsatmaydi.",
+            "To‘g‘ri: ustunli diagramma kategoriyalarni taqqoslashga mos.",
+            "3D effekt o‘qishni yomonlashtirishi mumkin, taqqoslashga zarur emas.",
+            "Bo‘sh sahifa ma’lumot taqqoslamaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_08_06_04",
+          "prompt": "Filterda “Bozor” tanladingiz. Bu nima qiladi?",
+          "options": [
+            "Boshqa kategoriyalarni doimiy o‘chiradi",
+            "Summani avtomatik hisoblaydi",
+            "Jadvalni emailga yuboradi",
+            "Boshqa kategoriyalarni vaqtincha yashirib, bozor qatorlarini ko‘rsatadi"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Filter o‘chirish buyrug‘i emas.",
+            "Hisob uchun formula kerak.",
+            "Filter faylni yubormaydi.",
+            "To‘g‘ri: filter shartga mos qatorlarni ko‘rsatadi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_08_06_05",
+          "prompt": "Diagrammada “Series 1” deb turibdi va so‘m birligi ko‘rinmaydi. Qanday yaxshilaysiz?",
+          "options": [
+            "Mazmunli diagramma sarlavhasi va kerakli o‘q/birlik nomini qo‘shish",
+            "Sarlavhani yashirish",
+            "Barcha sonlarni kamaytirish",
+            "Jadval ma’lumotini o‘chirish"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "To‘g‘ri: sarlavha va birlik o‘quvchiga diagrammani talqin qilishga yordam beradi.",
+            "Sarlavhasiz maqsad noma’lum qoladi.",
+            "Qiymatni o‘zgartirish dalilni buzadi.",
+            "Manba ma’lumotni o‘chirish diagrammani ham buzadi."
+          ]
+        }
+      ],
+      "summary": [
+        "Format ko‘rinishni yaxshilaydi; sort butun qatorlarni birga ko‘chirishi shart.",
+        "Filter qatorni yashiradi; mos diagramma ma’lumotni tushuntiradi."
+      ],
+      "commonMistakes": [
+        "Bitta ustunni yolg‘iz saralash.",
+        "Filter qatorlarni o‘chiradi deb o‘ylash.",
+        "Diagrammada sarlavha va o‘lchov birligini qoldirmaslik."
+      ],
+      "reminder": "Keyingi darsda jadval va hujjatdagi ma’lumotdan taqdimot tayyorlaysiz.",
+      "sources": [
+        "https://support.google.com/docs/topic/9054603?hl=en",
+        "https://support.microsoft.com/en-us/office/filter-data-in-a-range-or-table-01832226-31b5-4568-8806-38c37dcc180e",
+        "https://support.microsoft.com/en-us/excel"
+      ],
+      "id": "lesson_computer_08_06",
+      "prerequisites": [
+        "lesson_computer_08_05"
+      ],
+      "nextLessonId": "lesson_computer_08_07"
+    },
+    {
+      "title": "PowerPoint: taqdimot yaratish va namoyish qilish",
+      "description": "Maktab mavzusini aniq sarlavhalar, qisqa matn va tegishli tasvirlar bilan taqdim eting.",
+      "estimatedMinutes": 10,
+      "difficulty": "easy",
+      "objectives": [
+        "Taqdimotga maqsad va auditoriyaga mos sarlavha hamda slayd tartibini tuzadi.",
+        "Slaydda bitta asosiy fikrni qisqa matn va tegishli vizual bilan ko‘rsatadi.",
+        "Slayd-shouni boshlaydi va faylni mos formatda saqlaydi."
+      ],
+      "introduction": "Siz Navro‘z an’analari haqida sinfga 3 daqiqalik taqdimot qilasiz. Slaydlar gapirishingizga yordam berishi kerak; ular uzun inshoni ekranga ko‘chirish uchun emas.",
+      "explanation": [
+        "Yaxshi taqdimot avval auditoriya va maqsadni aniqlaydi: tinglovchi nimani eslab qolishi kerak? Uch daqiqalik mavzuga kirish, 2–3 asosiy fikr va yakun yetishi mumkin. Har bir slaydda bitta asosiy xabar bo‘lsin; umumiy slayd soni vazifa va nutq vaqtiga bog‘liq.",
+        "Matnni qisqa qiling: sarlavha va bir nechta tayanch ibora, qolganini og‘zaki izohlang. Matn bilan fon kontrasti yetarli bo‘lsin, mayda yozuv va bezakli animatsiya diqqatni chalg‘itadi. Rasm yoki diagramma fikrni tushuntirsin, manbasi ko‘rsatilishi kerak.",
+        "Slayd-shouni boshidan yoki joriy slayddan boshlash mumkin; prezentatsiya paytida o‘qituvchi boshqaruvi va qurilma sozlamasi farqlanishi mumkin. Taqdimotni .pptx sifatida tahrir uchun saqlang; agar ko‘rish kifoya bo‘lsa, topshiriq ruxsat etsa PDF eksport qiling. Boshqa kompyuterda shrift va video kabi elementlar boshqacha ko‘rinishi mumkin, shuning uchun oldindan ko‘ring."
+      ],
+      "terms": [
+        {
+          "term": "Slayd",
+          "meaning": "Taqdimotdagi bitta ekran yoki sahifa.",
+          "en": "Slide",
+          "ru": "Слайд"
+        },
+        {
+          "term": "Slayd-shou",
+          "meaning": "Slaydlarni auditoriyaga ketma-ket to‘liq ekranda ko‘rsatish rejimi.",
+          "en": "Slide show",
+          "ru": "Показ слайдов"
+        },
+        {
+          "term": "Speaker notes",
+          "meaning": "Taqdimotchi uchun yozilgan, odatda slaydning o‘zida ko‘rinmaydigan eslatma.",
+          "en": "Speaker notes",
+          "ru": "Заметки докладчика"
+        },
+        {
+          "term": "Theme",
+          "meaning": "Taqdimot bo‘ylab rang va shriftni izchil ishlatadigan tayyor dizayn.",
+          "en": "Theme",
+          "ru": "Тема"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "Taqdimot mavzusini tanlang",
+          "detail": "New presentation oching, sodda va o‘qilishi aniq theme tanlang, birinchi slaydga mavzu va muallifni yozing.",
+          "en": "New presentation / Theme",
+          "ru": "Новая презентация / Тема"
+        },
+        {
+          "action": "Asosiy slaydlarni tuzing",
+          "detail": "Har bir slaydga bitta sarlavha, qisqa fikr va faqat foydali vizual qo‘shing. Rasm manbasini qayd eting.",
+          "en": "New Slide / Insert Picture",
+          "ru": "Создать слайд / Вставить рисунок"
+        },
+        {
+          "action": "Taqdimot va faylni tekshiring",
+          "detail": "Slide Show ni boshlang, vaqt va o‘qilishni tekshiring, .pptx ni saqlang; topshiriq ruxsat etsa PDF nusxa yarating.",
+          "en": "Slide Show / Save As",
+          "ru": "Показ слайдов / Сохранить как"
+        }
+      ],
+      "visual": {
+        "kind": "hierarchy",
+        "title": "Uch daqiqalik taqdimot oqimi",
+        "labels": [
+          "Kirish: nima haqida?",
+          "Fikr 1: asosiy dalil",
+          "Fikr 2: misol yoki rasm",
+          "Fikr 3: ahamiyati",
+          "Yakun: nima esda qolsin?"
+        ],
+        "caption": "Slaydlar nutqni qo‘llaydi; ekranda juda ko‘p matn bo‘lsa, auditoriya tinglash o‘rniga o‘qishga majbur bo‘ladi."
+      },
+      "activity": {
+        "kind": "slides",
+        "goal": "Navro‘z mavzusida qisqa slaydlar ketma-ketligini rejalang.",
+        "instructions": [
+          "Kirish, 2 asosiy fikr va yakunni belgilang.",
+          "Har slayd uchun qisqa sarlavha va bitta tayanch fikr yozing.",
+          "Tasvir kerakmi va manbasini qanday ko‘rsatishni aniqlang."
+        ],
+        "task": "Uch daqiqalik “Navro‘z bayramining mahallamizdagi an’analari” taqdimoti uchun 5 slaydli reja tuzing."
+      },
+      "examples": [
+        "Maktab loyihasidagi raqamli jadvalni bitta sodda ustunli diagramma bilan ko‘rsatish.",
+        "Ish taqdimotida har slaydga bitta qaror yoki natija qo‘yib, tafsilotni og‘zaki aytish."
+      ],
+      "assignment": {
+        "instructions": [
+          "Navro‘z yoki o‘qish mavzusida 5–7 slaydli taqdimot yarating.",
+          "Sarlavha, 3 asosiy fikr, dalil yoki mos rasm va yakun kiriting.",
+          "Slayd-shouni sinab, faylni .pptx sifatida saqlang."
+        ],
+        "criteria": [
+          "Slayd oqimi auditoriya uchun tushunarli.",
+          "Matn o‘qiladi va har slayd bitta fikrni ko‘rsatadi.",
+          "Vizual foydali va manbasi ko‘rsatilgan; taqdimot qayta ko‘rilgan."
+        ]
+      },
+      "quiz": [
+        {
+          "id": "q_lesson_computer_08_07_01",
+          "prompt": "Uch daqiqalik taqdimotga nimalar mos keladi?",
+          "options": [
+            "Bitta slaydda inshoning hamma paragrafi",
+            "Tasodifiy animatsiyalar va manbasiz rasmlar",
+            "Maqsad aniq, bir necha asosiy fikr va qisqa yakun",
+            "Sarlavhasiz rangli fonlar"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Uzun matnni auditoriya o‘qishga ulgurmaydi.",
+            "Dekoratsiya mazmunni tushuntirmaydi; manbasiz rasm ham muammo.",
+            "To‘g‘ri: qisqa vaqtga aniq oqim va asosiy fikrlar mos.",
+            "Sarlavhasiz slaydning maqsadi bilinmaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_08_07_02",
+          "prompt": "Slaydda 120 so‘zli abzats turibdi. O‘qituvchi 3 daqiqada tinglaydi. Qanday yaxshilaysiz?",
+          "options": [
+            "Shriftni yanada kichik qilish",
+            "Matnni yanada qalin qilib to‘ldirish",
+            "Slaydni yashirin qilish",
+            "Bitta asosiy fikr va qisqa tayanch iboraga qisqartirib, tafsilotni og‘zaki aytish"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Mayda shrift o‘qishni qiyinlashtiradi.",
+            "Qalin matn uzunlik muammosini hal qilmaydi.",
+            "Yashirish mazmunni taqdimotdan olib tashlaydi.",
+            "To‘g‘ri: slayd tinglovchiga asosiy fikrni ko‘rsatishi kerak."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_08_07_03",
+          "prompt": "Navro‘z haqida rasm qo‘shmoqchisiz. Qaysi tanlov yaxshiroq?",
+          "options": [
+            "Faqat rangli bo‘lgani uchun tasodifiy rasm",
+            "Mavzuni tushuntiradigan va ruxsatli manbadan olingan rasm, manbasi qayd etilgan",
+            "Matnni qoplaydigan rasm",
+            "Boshqa mavzudagi rasmni asl deb ko‘rsatish"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Ranglilik mavzuga aloqadorlikni kafolatlamaydi.",
+            "To‘g‘ri: vizual mazmunni qo‘llasin va manbasi qayd etilsin.",
+            "Rasm o‘qishni to‘smasligi kerak.",
+            "Boshqa mavzudagi rasm chalg‘itadi va noto‘g‘ri tasvirlaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_08_07_04",
+          "prompt": "Slaydlar ketma-ketligini sinab ko‘rmoqchisiz. Qaysi amal mos?",
+          "options": [
+            "Slide Show ni boshlash va vaqt/o‘qilishni tekshirish",
+            "Faqat fayl nomini o‘zgartirish",
+            "Yangi jadval yaratish",
+            "Taqdimotni o‘chirish"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "To‘g‘ri: namoyish rejimi auditoriya ko‘radigan ko‘rinishni tekshiradi.",
+            "Nom o‘zgartirish slayd ko‘rinishini sinamaydi.",
+            "Jadval bu vazifaning o‘rniga o‘tmaydi.",
+            "O‘chirish tekshiruv emas."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_08_07_05",
+          "prompt": "O‘qituvchi faylni keyin tahrir qilmoqchi. Qaysi formatni saqlash odatda mos?",
+          "options": [
+            "Faqat rasmli screenshot",
+            "MP3 audio",
+            ".pptx",
+            ".txt matn fayli"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Skrinshot slayd elementlarini alohida tahrirlamaydi.",
+            "MP3 audio taqdimot tuzilmasi emas.",
+            "To‘g‘ri: .pptx PowerPoint taqdimotini tahrirlanadigan shaklda saqlaydi.",
+            "TXT slayd joylashuvini saqlamaydi."
+          ]
+        }
+      ],
+      "summary": [
+        "Taqdimot maqsad va auditoriyaga xizmat qiladi; bir slaydda bir asosiy fikr bo‘lsin.",
+        "Slayd-shouni tekshiring, .pptx ni tahrir uchun saqlang, topshiriq talabiga mos PDF chiqaring."
+      ],
+      "commonMistakes": [
+        "Slaydlarni uzun matn bilan to‘ldirish.",
+        "Rasm manbasini unutish va taqdimotni sinamaslik."
+      ],
+      "reminder": "Keyingi modulda akkauntlar, shubhali xabarlar va shaxsiy ma’lumotni himoya qilishni o‘rganasiz.",
+      "sources": [
+        "https://support.microsoft.com/en-us/powerpoint",
+        "https://support.microsoft.com/en-us/office/create-a-presentation-in-powerpoint-422250f8-5721-4cea-92cc-202fa7b89617"
+      ],
+      "id": "lesson_computer_08_07",
+      "prerequisites": [
+        "lesson_computer_08_06"
+      ],
+      "nextLessonId": "lesson_computer_09_01"
+    }
+  ]
+}

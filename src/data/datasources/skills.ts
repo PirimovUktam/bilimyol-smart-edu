@@ -1,6 +1,8 @@
 import { Skill } from '@/domain/entities/Skill';
+import { COMPUTER_LITERACY_SKILLS } from './computerLiteracyCatalog';
 
 export const SEED_SKILLS: Skill[] = [
+  ...COMPUTER_LITERACY_SKILLS,
   // Mathematics Skills
   {
     id: 'skill_math_algebra',
