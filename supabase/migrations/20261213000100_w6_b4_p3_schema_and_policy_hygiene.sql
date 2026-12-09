@@ -125,7 +125,7 @@ BEGIN
     WHERE course_id = 'course_math_01'
       AND skill_id = 'skill_math_algebra'
       AND (
-        lesson_id = 'lesson_math_expressions_intro'
+        lesson_id IN ('lesson_math_expressions_intro', 'reinf_node_math_expressions')
         OR pg_catalog.starts_with(question_id, 'q_pilot_lesson_math_expressions_intro_')
         OR question_id = 'q_live_math_expressions_intro_practice'
       )
@@ -137,8 +137,7 @@ BEGIN
     WHERE course_id = 'course_math_01'
       AND skill_id = 'skill_math_algebra'
       AND (
-        reinforcement_node_id = 'node_math_expressions'
-        OR pg_catalog.starts_with(reinforcement_node_id, 'reinforce_math_expressions')
+        reinforcement_node_id IN ('reinf_node_math_expressions', 'node_math_expressions')
         OR pg_catalog.strpos(reinforcement_node_id, 'lesson_math_expressions_intro') > 0
       )
     RETURNING user_id

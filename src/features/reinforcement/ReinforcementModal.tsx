@@ -234,7 +234,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
         const isAbort = err instanceof Error && err.name === 'AbortError';
         const fallbackMessage = isAbort
           ? t('assessment.reinforcementCancelled')
-          : `${t('assessment.notSaved')}${t('assessment.retrySuffix')}`;
+          : `${t('assessment.notSaved').replace(/:+\s*$/, '')}${t('assessment.retrySuffix')}`;
         setLocalSubmitError(fallbackMessage);
       }
       return;
@@ -440,13 +440,14 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                               type="checkbox"
                               checked={checked}
                               disabled={isUpdating}
-                              onChange={() =>
+                              onChange={() => {
+                                clearFeedbackOnEdit();
                                 setCheckedRubricIds((prev) =>
                                   prev.includes(crit.id)
                                     ? prev.filter((id) => id !== crit.id)
                                     : [...prev, crit.id],
-                                )
-                              }
+                                );
+                              }}
                             />
                             <span>{language === 'ru' && crit.labelRu ? crit.labelRu : crit.labelUz}</span>
                           </label>

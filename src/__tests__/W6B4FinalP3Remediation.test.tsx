@@ -447,6 +447,7 @@ describe('FIX-P3-05: AbortError alert visibility, structured logging, portable t
     await waitFor(() => {
       const alert = screen.getByRole('alert');
       expect(alert.textContent).not.toContain('RAW_SECRET_DETAIL');
+      expect(alert.textContent).not.toContain(':.');
       expect(alert.textContent?.trim().length).toBeGreaterThan(0);
     });
   });

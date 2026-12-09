@@ -81,6 +81,31 @@ SELECT pg_temp.assert_w6_b4(
   'FIX-P3-03: lesson_math_expressions_intro steps/reinforcement JSONB and any matching public.questions rows map to skill_math_expressions'
 );
 
+SELECT pg_temp.assert_w6_b4(
+  NOT EXISTS (
+    SELECT 1
+    FROM public.answer_attempts
+    WHERE course_id = 'course_math_01'
+      AND skill_id = 'skill_math_algebra'
+      AND (
+        lesson_id IN ('lesson_math_expressions_intro', 'reinf_node_math_expressions')
+        OR pg_catalog.starts_with(question_id, 'q_pilot_lesson_math_expressions_intro_')
+        OR question_id = 'q_live_math_expressions_intro_practice'
+      )
+  )
+  AND NOT EXISTS (
+    SELECT 1
+    FROM public.reinforcement_attempts
+    WHERE course_id = 'course_math_01'
+      AND skill_id = 'skill_math_algebra'
+      AND (
+        reinforcement_node_id IN ('reinf_node_math_expressions', 'node_math_expressions')
+        OR pg_catalog.strpos(reinforcement_node_id, 'lesson_math_expressions_intro') > 0
+      )
+  ),
+  'FIX-P3-03: zero lesson_math_expressions_intro or reinf_node_math_expressions attempts remain stranded under skill_math_algebra'
+);
+
 -- 2. FIX-P3-05 (ENG-16): dead legacy tables daily_activity and lesson_attempts removed.
 SELECT pg_temp.assert_w6_b4(
   to_regclass('public.daily_activity') IS NULL
