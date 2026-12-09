@@ -227,6 +227,17 @@ const sanitizeSteps = (steps: unknown, courseId: string, skillId: string, fallba
   });
 };
 
+function isComputerLessonContent(value: unknown): value is Lesson['computerContent'] {
+  if (!value || typeof value !== 'object') return false;
+  const content = value as Partial<NonNullable<Lesson['computerContent']>>;
+  return typeof content.moduleId === 'string' &&
+    typeof content.moduleTitle === 'string' &&
+    Array.isArray(content.objectives) &&
+    Array.isArray(content.terms) &&
+    Array.isArray(content.examples) &&
+    Array.isArray(content.sources);
+}
+
 /** Maps safe views without inventing unscorable synthetic question ids. */
 export function mapLearnerLesson(row: any): Lesson {
   if (row.is_locked === true) throw new LocalizedError('lesson.prerequisites');
@@ -266,7 +277,7 @@ export function mapLearnerLesson(row: any): Lesson {
     summary: updatedCourseText(row.summary || '', row.course_id),
     ...(typeof (row.summary_ru || row.summaryRu) === 'string' ? { summaryRu: row.summary_ru || row.summaryRu } : {}),
     steps,
-    ...(row.computer_content && typeof row.computer_content === 'object'
+    ...(isComputerLessonContent(row.computer_content)
       ? { computerContent: row.computer_content }
       : {}),
     requiresMastery: steps.some((step) => step.masteryCheckpoint),
