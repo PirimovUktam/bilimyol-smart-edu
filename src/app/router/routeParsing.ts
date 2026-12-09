@@ -6,15 +6,15 @@ export const views = [
 
 export type AppView = typeof views[number];
 
-const routeAliases: Readonly<Record<string, AppView>> = {
-  courses: 'course-selection',
-};
+const routeAliases = new Map<string, AppView>([
+  ['courses', 'course-selection'],
+]);
 
 const normalizeRouteCandidate = (raw: string | null): string | null => {
   if (!raw) return null;
   const cleaned = raw.trim().toLowerCase().replace(/^\/+|\/+$/g, '');
   if (!cleaned) return null;
-  return routeAliases[cleaned] ?? cleaned;
+  return routeAliases.get(cleaned) ?? cleaned;
 };
 
 export const readRouteFromParts = (pathname: string, search: string, hash: string) => {

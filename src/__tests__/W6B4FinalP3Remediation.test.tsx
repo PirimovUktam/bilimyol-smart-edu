@@ -17,6 +17,8 @@ import { useCourseStore } from '@/app/store/useCourseStore';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { resolveLessonCourseId } from '@/data/repositories/SupabaseLearnerRepository';
 import { readRouteFromParts } from '@/app/router/routeParsing';
+import { normalizeDictionaryPhrase } from '@/app/curriculum/englishGlossary';
+import { AppLogger, redactSensitiveText } from '@/core/runtime/appLogger';
 import type { Course } from '@/domain/entities/Course';
 import type { Question } from '@/domain/entities/Question';
 
@@ -110,10 +112,47 @@ describe('FIX-P3-01: Onboarding visibility, bilingual multi-word DictionaryLooku
 
     await waitFor(() => {
       expect(screen.getByText('Xayrli tong.')).toBeTruthy();
-      expect(screen.getByText('Доброе утро.')).toBeTruthy();
+      const ruSecondary = screen.getByText('Доброе утро.');
+      expect(ruSecondary).toBeTruthy();
+      expect(ruSecondary.getAttribute('lang')).toBe('ru');
       expect(screen.getByText('Xayrli tong, janob Karim.')).toBeTruthy();
     });
     expect(fetchSpy).not.toHaveBeenCalled();
+  });
+
+  it('strips alternating edge whitespace/punctuation in O(n), caps raw length at 160, and does not hijack single words via phrase partials', async () => {
+    expect(normalizeDictionaryPhrase('? What’s your name ?')).toBe("what's your name");
+    expect(normalizeDictionaryPhrase('a'.repeat(161))).toBe('');
+    expect(normalizeDictionaryPhrase(`? ${'a'.repeat(200)} ?`)).toBe('');
+
+    const fetchSpy = vi.spyOn(globalThis, 'fetch').mockResolvedValueOnce(
+      new Response(
+        JSON.stringify([
+          {
+            word: 'left',
+            phonetic: '/lɛft/',
+            meanings: [
+              {
+                partOfSpeech: 'adjective',
+                definitions: [{ definition: 'On, towards, or relating to the west side.' }],
+              },
+            ],
+          },
+        ]),
+        { status: 200, headers: { 'content-type': 'application/json' } },
+      ),
+    );
+
+    render(<DictionaryLookup />);
+    const input = screen.getByRole('textbox');
+    fireEvent.change(input, { target: { value: 'left' } });
+    fireEvent.submit(input.closest('form')!);
+
+    await waitFor(() => {
+      expect(screen.getByText(/relating to the west side/i)).toBeTruthy();
+    });
+    expect(fetchSpy).toHaveBeenCalledTimes(1);
+    expect(String(fetchSpy.mock.calls[0]?.[0])).toContain('/entries/en/left');
   });
 
   it('accepts multi-word English phrase lookups when falling back to Free Dictionary API', async () => {
@@ -310,6 +349,8 @@ describe('FIX-P3-04: Welcome scope badge, uniform 8-char password policy, path a
     expect(readRouteFromParts('/', '?view=courses', '').view).toBe('course-selection');
     expect(readRouteFromParts('/roadmap/', '', '').view).toBe('roadmap');
     expect(readRouteFromParts('/dashboard/', '', '').view).toBe('dashboard');
+    expect(readRouteFromParts('/constructor', '', '').view).toBe('welcome');
+    expect(readRouteFromParts('/__proto__', '', '').view).toBe('welcome');
   });
 
   it('generates globally unique SVG <defs> IDs across multiple mounted <YolchiAIMascot /> instances', () => {
@@ -358,6 +399,87 @@ describe('FIX-P3-05: AbortError alert visibility, structured logging, portable t
       expect(screen.getByRole('alert')).toBeTruthy();
     });
     expect(warnSpy).toHaveBeenCalled();
+  });
+
+  it('prioritizes AbortError over stale roadmap store error, clears alert on option edit, and never leaks raw non-abort error text', async () => {
+    vi.spyOn(console, 'warn').mockImplementation(() => {});
+    const abortErr = new Error('Cancelled');
+    abortErr.name = 'AbortError';
+    const completeMock = vi
+      .fn()
+      .mockRejectedValueOnce(abortErr)
+      .mockRejectedValueOnce(new Error('RAW_SECRET_DETAIL'));
+    useRoadmapStore.setState({
+      roadmap: null,
+      isUpdating: false,
+      error: 'Old network error',
+      completeReinforcement: completeMock,
+    });
+    useLearnerStore.setState({ profile: null });
+
+    render(
+      <ReinforcementModal
+        isOpen
+        courseId="course_math_01"
+        skillId="skill_math_algebra"
+        lessonId="lesson_math_algebra_01"
+        question={sampleQuestion}
+        onClose={vi.fn()}
+        onSuccess={vi.fn()}
+      />,
+    );
+
+    fireEvent.click(screen.getByText('4'));
+    fireEvent.click(screen.getByRole('button', { name: /tekshir/i }));
+
+    await waitFor(() => {
+      const alert = screen.getByRole('alert');
+      expect(alert.textContent).not.toContain('Old network error');
+    });
+
+    // Editing selection clears alert state immediately.
+    fireEvent.click(screen.getByText('3'));
+    expect(screen.queryByRole('alert')).toBeNull();
+
+    // Non-abort unexpected throw shows static localized fallback without raw error text.
+    fireEvent.click(screen.getByText('4'));
+    fireEvent.click(screen.getByRole('button', { name: /tekshir/i }));
+    await waitFor(() => {
+      const alert = screen.getByRole('alert');
+      expect(alert.textContent).not.toContain('RAW_SECRET_DETAIL');
+      expect(alert.textContent?.trim().length).toBeGreaterThan(0);
+    });
+  });
+
+  it('redacts bearer tokens, JWTs, API/service keys, URL userinfo, and sensitive pairs in AppLogger before truncation', () => {
+    const sample = [
+      'Authorization: Bearer super_secret_token_123',
+      'jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjMifQ.sig_part',
+      'key=sb_secret_abcdef123456',
+      'gkey=AIzaSyAbCdEfGhIjKlMnOpQr',
+      'https://alice:hunter2@db.example.test/postgres?refresh_token=rt_999&code=pkce_777',
+      '{"password":"mySecretPassword","cookie":"sid=xyz"}',
+    ].join(' ');
+    const redacted = redactSensitiveText(sample);
+    for (const secret of [
+      'super_secret_token_123',
+      'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9',
+      'sb_secret_abcdef123456',
+      'AIzaSyAbCdEfGhIjKlMnOpQr',
+      'alice:hunter2',
+      'rt_999',
+      'pkce_777',
+      'mySecretPassword',
+      'sid=xyz',
+    ]) {
+      expect(redacted).not.toContain(secret);
+    }
+
+    const warnSpy = vi.spyOn(console, 'warn').mockImplementation(() => {});
+    AppLogger.warn('AuthTest', 'Failed call', new Error(`Bearer topSecret999 ${'x'.repeat(300)}`));
+    const logged = JSON.stringify(warnSpy.mock.calls[0]);
+    expect(logged).not.toContain('topSecret999');
+    expect(logged).toContain('[REDACTED]');
   });
 
   it('logs repository errors via AppLogger.warn in resolveLessonCourseId while returning null safely', async () => {

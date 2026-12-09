@@ -65,10 +65,12 @@ class BilimYolLogo extends StatelessWidget {
               borderRadius: BorderRadius.circular(size * 0.3),
             ),
             child: Center(
-              child: CustomPaint(
-                key: const ValueKey('bilimyol_book_emblem'),
-                size: Size.square(size * 0.72),
-                painter: const _BilimYolBookEmblemPainter(),
+              child: RepaintBoundary(
+                child: CustomPaint(
+                  key: const ValueKey('bilimyol_book_emblem'),
+                  size: Size.square(size * 0.72),
+                  painter: const _BilimYolBookEmblemPainter(),
+                ),
               ),
             ),
           ),

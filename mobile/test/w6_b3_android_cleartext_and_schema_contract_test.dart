@@ -113,14 +113,24 @@ void main() {
       expect(activeMobileRpcs.length, greaterThanOrEqualTo(14));
 
       final schemaContractFile = File('${repoRoot.path}/src/core/config/schemaContract.ts');
-      final migration45File = File(
-        '${repoRoot.path}/supabase/migrations/20261212000100_w6_b3_handle_new_user_and_schema_contract.sql',
-      );
+      final migrationsDir = Directory('${repoRoot.path}/supabase/migrations');
+      final contractMigrations = migrationsDir
+          .listSync()
+          .whereType<File>()
+          .where((f) => f.path.endsWith('.sql'))
+          .where(
+            (f) => f.readAsStringSync().contains(
+              'CREATE OR REPLACE FUNCTION public.get_schema_contract_status()',
+            ),
+          )
+          .toList()
+        ..sort((a, b) => a.uri.pathSegments.last.compareTo(b.uri.pathSegments.last));
       expect(schemaContractFile.existsSync(), isTrue);
-      expect(migration45File.existsSync(), isTrue);
+      expect(contractMigrations, isNotEmpty);
 
+      final latestContractMigration = contractMigrations.last;
       final schemaContractSrc = schemaContractFile.readAsStringSync();
-      final migration45Src = migration45File.readAsStringSync();
+      final latestMigrationSrc = latestContractMigration.readAsStringSync();
 
       for (final rpcName in activeMobileRpcs) {
         expect(
@@ -129,9 +139,10 @@ void main() {
           reason: 'Active Flutter RPC "$rpcName" must be listed in REQUIRED_PUBLIC_RPCS (schemaContract.ts)',
         );
         expect(
-          migration45Src.contains('public.$rpcName('),
+          latestMigrationSrc.contains('public.$rpcName('),
           isTrue,
-          reason: 'Active Flutter RPC "$rpcName" must be verified by public.get_schema_contract_status() in migration #45',
+          reason:
+              'Active Flutter RPC "$rpcName" must be verified by public.get_schema_contract_status() in ${latestContractMigration.uri.pathSegments.last}',
         );
       }
     });

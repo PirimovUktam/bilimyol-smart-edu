@@ -6,8 +6,11 @@
 --      `skill_math_algebra` so all 7 Math Mastery Pilot roadmap nodes map to
 --      distinct `skill_id` values (`node_math_expressions` and
 --      `lesson_math_expressions_intro` -> `skill_math_expressions`;
---      `node_math_alg` remains `skill_math_algebra`). Historical attempts keep
---      their original recorded context.
+--      `node_math_alg` remains `skill_math_algebra`). Existing post-#26
+--      `answer_attempts` and `reinforcement_attempts` belonging to
+--      `lesson_math_expressions_intro` / `node_math_expressions` are backfilled
+--      idempotently and affected learners' `course_math_01` skill scores are
+--      recalculated via `bilimyol_private.recalculate_course_skill_scores_for_user`.
 --   2. FIX-P3-05 (ENG-16): Drop unreferenced legacy tables
 --      `public.lesson_attempts` and `public.daily_activity` (0 FKs, 0 views,
 --      0 SQL callers, 0 client callers). Dropping `public.lesson_attempts` also
@@ -24,12 +27,18 @@
 --        (`public.ai_recommendations` dead `FOR ALL` was already removed in
 --        W3-B3 FIX-P2-14; `public.lesson_attempts` is dropped above.)
 --      - Scope remaining `{public}` RLS policies (`public.learner_profiles` and
---        `public.user_preferences`) strictly to `TO authenticated` while
---        preserving initPlan `(SELECT auth.uid())` wrappers.
+--        `public.user_preferences`) strictly to `TO authenticated` with command
+--        clauses matching active grants (`SELECT`/`INSERT`/`UPDATE` on
+--        `learner_profiles`; `SELECT` on `user_preferences`) while preserving
+--        initPlan `(SELECT auth.uid())` wrappers.
 --      - Align `public.provision_missing_profiles()` (`SECURITY DEFINER`,
---        `search_path = ''`, restricted to `service_role`) to backfill
---        `gamification_profiles` with `streak_days = 0, last_activity_date = NULL`
---        and HTTPS-validated `avatar_url` matching `public.handle_new_user()`.
+--        `search_path = ''`, restricted to `service_role`) with
+--        `public.handle_new_user()`: text clamping (`120`/`120`/`250`/`320`),
+--        `btrim(email)`, explicit `role = 'student'`, strict case-sensitive
+--        HTTPS `avatar_url` validation (`char_length <= 2048`, rejecting
+--        whitespace, `<`, `>`, `"`, authority userinfo `@`, and control chars),
+--        `learner_profiles.selected_course_id = NULL`, and
+--        `gamification_profiles` `streak_days = 0, last_activity_date = NULL`.
 --   4. Schema Contract Parity (FIX-P1-13): Bump `schema_version` in
 --      `public.get_schema_contract_status()` to `'20261213000100'`.
 --
@@ -79,13 +88,14 @@ SET
   skill_id = 'skill_math_expressions',
   reinforcement_exercise = CASE
     WHEN reinforcement_exercise IS NOT NULL
+      AND pg_catalog.jsonb_typeof(reinforcement_exercise) = 'object'
       THEN pg_catalog.jsonb_set(
         reinforcement_exercise,
         '{skillId}',
         '"skill_math_expressions"'::pg_catalog.jsonb,
         true
       )
-    ELSE NULL
+    ELSE reinforcement_exercise
   END
 WHERE id = 'lesson_math_expressions_intro'
   AND course_id = 'course_math_01';
@@ -98,10 +108,65 @@ WHERE id = 'node_math_expressions'
 UPDATE public.questions
 SET skill_id = 'skill_math_expressions'
 WHERE course_id = 'course_math_01'
+  AND skill_id IS DISTINCT FROM 'skill_math_expressions'
   AND (
-    id LIKE 'q_pilot_lesson_math_expressions_intro_%'
-    OR id = 'q_lesson_math_expressions_intro_practice'
+    pg_catalog.starts_with(id, 'q_pilot_lesson_math_expressions_intro_')
+    OR id = 'q_live_math_expressions_intro_practice'
   );
+
+DO $$
+DECLARE
+  v_uid UUID;
+  v_affected_users UUID[];
+BEGIN
+  WITH moved_answers AS (
+    UPDATE public.answer_attempts
+    SET skill_id = 'skill_math_expressions'
+    WHERE course_id = 'course_math_01'
+      AND skill_id = 'skill_math_algebra'
+      AND (
+        lesson_id = 'lesson_math_expressions_intro'
+        OR pg_catalog.starts_with(question_id, 'q_pilot_lesson_math_expressions_intro_')
+        OR question_id = 'q_live_math_expressions_intro_practice'
+      )
+    RETURNING user_id
+  ),
+  moved_reinforcements AS (
+    UPDATE public.reinforcement_attempts
+    SET skill_id = 'skill_math_expressions'
+    WHERE course_id = 'course_math_01'
+      AND skill_id = 'skill_math_algebra'
+      AND (
+        reinforcement_node_id = 'node_math_expressions'
+        OR pg_catalog.starts_with(reinforcement_node_id, 'reinforce_math_expressions')
+        OR pg_catalog.strpos(reinforcement_node_id, 'lesson_math_expressions_intro') > 0
+      )
+    RETURNING user_id
+  ),
+  all_users AS (
+    SELECT user_id FROM moved_answers
+    UNION
+    SELECT user_id FROM moved_reinforcements
+  )
+  SELECT pg_catalog.array_agg(user_id ORDER BY user_id)
+  INTO v_affected_users
+  FROM all_users;
+
+  IF v_affected_users IS NOT NULL THEN
+    FOREACH v_uid IN ARRAY v_affected_users LOOP
+      DELETE FROM public.learner_skill_scores
+      WHERE user_id = v_uid
+        AND course_id = 'course_math_01'
+        AND skill_id = 'skill_math_algebra';
+
+      PERFORM bilimyol_private.recalculate_course_skill_scores_for_user(
+        v_uid,
+        'course_math_01'
+      );
+    END LOOP;
+  END IF;
+END;
+$$;
 
 -- ---------------------------------------------------------------------------
 -- 2. FIX-P3-05 (ENG-16): Drop unreferenced legacy tables (no CASCADE)
@@ -128,20 +193,33 @@ CREATE POLICY "Admins can read all roadmap nodes"
   USING ((SELECT public.is_admin()));
 
 DROP POLICY IF EXISTS "User can CRUD own learner profile" ON public.learner_profiles;
-CREATE POLICY "User can CRUD own learner profile"
+DROP POLICY IF EXISTS "Users can read own learner profile" ON public.learner_profiles;
+DROP POLICY IF EXISTS "Users can insert own learner profile" ON public.learner_profiles;
+DROP POLICY IF EXISTS "Users can update own learner profile" ON public.learner_profiles;
+CREATE POLICY "Users can read own learner profile"
   ON public.learner_profiles
-  FOR ALL
+  FOR SELECT
+  TO authenticated
+  USING ((SELECT auth.uid()) = user_id);
+CREATE POLICY "Users can insert own learner profile"
+  ON public.learner_profiles
+  FOR INSERT
+  TO authenticated
+  WITH CHECK ((SELECT auth.uid()) = user_id);
+CREATE POLICY "Users can update own learner profile"
+  ON public.learner_profiles
+  FOR UPDATE
   TO authenticated
   USING ((SELECT auth.uid()) = user_id)
   WITH CHECK ((SELECT auth.uid()) = user_id);
 
 DROP POLICY IF EXISTS "User can CRUD own preferences" ON public.user_preferences;
-CREATE POLICY "User can CRUD own preferences"
+DROP POLICY IF EXISTS "Users can read own preferences" ON public.user_preferences;
+CREATE POLICY "Users can read own preferences"
   ON public.user_preferences
-  FOR ALL
+  FOR SELECT
   TO authenticated
-  USING ((SELECT auth.uid()) = user_id)
-  WITH CHECK ((SELECT auth.uid()) = user_id);
+  USING ((SELECT auth.uid()) = user_id);
 
 CREATE OR REPLACE FUNCTION public.provision_missing_profiles()
 RETURNS void
@@ -152,6 +230,20 @@ SET lock_timeout = '3s'
 SET statement_timeout = '15s'
 AS $$
 BEGIN
+  WITH candidate_profiles AS (
+    SELECT
+      u.id,
+      COALESCE(
+        NULLIF(pg_catalog.left(pg_catalog.btrim(COALESCE(u.raw_user_meta_data->>'first_name', '')), 120), ''),
+        'Foydalanuvchi'
+      ) AS first_name,
+      pg_catalog.left(pg_catalog.btrim(COALESCE(u.raw_user_meta_data->>'last_name', '')), 120) AS last_name,
+      pg_catalog.left(pg_catalog.btrim(COALESCE(u.email, '')), 320) AS email,
+      NULLIF(pg_catalog.btrim(COALESCE(u.raw_user_meta_data->>'avatar_url', '')), '') AS raw_avatar_url
+    FROM auth.users u
+    LEFT JOIN public.profiles p ON u.id = p.id
+    WHERE p.id IS NULL
+  )
   INSERT INTO public.profiles (
     id,
     first_name,
@@ -159,29 +251,33 @@ BEGIN
     email,
     avatar_url,
     display_name,
+    role,
     created_at,
     updated_at
   )
   SELECT
-    u.id,
-    COALESCE(NULLIF(pg_catalog.btrim(u.raw_user_meta_data->>'first_name'), ''), 'Foydalanuvchi'),
-    COALESCE(NULLIF(pg_catalog.btrim(u.raw_user_meta_data->>'last_name'), ''), ''),
-    COALESCE(u.email, ''),
+    cp.id,
+    cp.first_name,
+    cp.last_name,
+    cp.email,
     CASE
-      WHEN pg_catalog.btrim(COALESCE(u.raw_user_meta_data->>'avatar_url', '')) ~* '^https://[^[:space:]]+$'
-        THEN pg_catalog.btrim(u.raw_user_meta_data->>'avatar_url')
+      WHEN cp.raw_avatar_url IS NOT NULL
+        AND pg_catalog.char_length(cp.raw_avatar_url) <= 2048
+        AND cp.raw_avatar_url ~ '^https://[^[:space:]<>"/?#@[:cntrl:]]+([/?#][^[:space:]<>"[:cntrl:]]*)?$'
+        THEN cp.raw_avatar_url
       ELSE NULL
     END,
-    COALESCE(
-      NULLIF(pg_catalog.btrim(pg_catalog.concat(u.raw_user_meta_data->>'first_name', ' ', u.raw_user_meta_data->>'last_name')), ''),
-      NULLIF(pg_catalog.btrim(u.raw_user_meta_data->>'first_name'), ''),
-      'Foydalanuvchi'
+    pg_catalog.left(
+      CASE
+        WHEN cp.last_name <> '' THEN cp.first_name || ' ' || cp.last_name
+        ELSE cp.first_name
+      END,
+      250
     ),
+    'student',
     pg_catalog.now(),
     pg_catalog.now()
-  FROM auth.users u
-  LEFT JOIN public.profiles p ON u.id = p.id
-  WHERE p.id IS NULL
+  FROM candidate_profiles cp
   ON CONFLICT (id) DO NOTHING;
 
   INSERT INTO public.learner_profiles (
@@ -193,7 +289,7 @@ BEGIN
     created_at,
     updated_at
   )
-  SELECT u.id, 'course_math_01', 'mastery', 15, 'intermediate', pg_catalog.now(), pg_catalog.now()
+  SELECT u.id, NULL, 'mastery', 15, 'intermediate', pg_catalog.now(), pg_catalog.now()
   FROM auth.users u
   LEFT JOIN public.learner_profiles lp ON u.id = lp.user_id
   WHERE lp.user_id IS NULL

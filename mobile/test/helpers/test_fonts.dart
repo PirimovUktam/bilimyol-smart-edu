@@ -8,7 +8,8 @@ Future<void> _loadFontIfPresent(String family, List<String> relativePaths) async
   final loader = FontLoader(family);
   var added = false;
   for (final relPath in relativePaths) {
-    final file = File(relPath);
+    final direct = File(relPath);
+    final file = direct.existsSync() ? direct : File('mobile/$relPath');
     if (file.existsSync()) {
       final bytes = await file.readAsBytes();
       loader.addFont(Future.value(ByteData.sublistView(bytes)));

@@ -48,6 +48,8 @@ class AppStrings {
   String get navAiTutor => 'Yo‘lchi AI';
   String get navProgress => _t('Natijalar', 'Результаты');
   String get navProfile => _t('Profil', 'Профиль');
+  String get subjectChipLabel => _t('Fan', 'Предмет');
+  String get subjectChipCompactLabel => _t('Fan', 'Предм.');
 
   // --- Common Actions & States ---
   String get back => _t('Orqaga', 'Назад');

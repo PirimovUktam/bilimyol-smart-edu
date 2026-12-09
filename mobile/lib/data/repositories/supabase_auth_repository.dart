@@ -2,6 +2,7 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../../core/auth/demo_session.dart';
 import '../../core/config/supabase_config.dart';
+import '../../core/errors/app_logger.dart';
 import '../../core/storage/local_storage_service.dart';
 import '../../domain/repositories/i_auth_repository.dart';
 
@@ -53,6 +54,17 @@ class SupabaseAuthRepository implements IAuthRepository {
     SupabaseConfig.syncCurrentAuthState(storage: _storage);
   }
 
+  static const int _minPasswordLength = 8;
+
+  static void _assertMinimumPasswordLength(String password) {
+    if (password.trim().length < _minPasswordLength) {
+      throw const AuthException(
+        'Password must be at least 8 characters.',
+        code: 'weak_password',
+      );
+    }
+  }
+
   @override
   Future<AuthSignUpResult> signUp({
     required String email,
@@ -60,6 +72,7 @@ class SupabaseAuthRepository implements IAuthRepository {
     required String firstName,
     String lastName = '',
   }) async {
+    _assertMinimumPasswordLength(password);
     await ensureReady();
     final client = SupabaseConfig.requireClient();
     final existingSession = client.auth.currentSession;
@@ -82,7 +95,14 @@ class SupabaseAuthRepository implements IAuthRepository {
       // never leaves the prior account authenticated.
       try {
         await client.auth.signOut(scope: SignOutScope.local);
-      } catch (_) {}
+      } catch (error, stackTrace) {
+        AppLogger.warn(
+          'SupabaseAuthRepository',
+          'Failed to clear stale local session prior to sign-up',
+          error,
+          stackTrace,
+        );
+      }
       SupabaseConfig.syncCurrentAuthState(storage: _storage);
     }
 
@@ -131,6 +151,7 @@ class SupabaseAuthRepository implements IAuthRepository {
 
   @override
   Future<void> completePasswordRecoveryAndSignOut(String newPassword) async {
+    _assertMinimumPasswordLength(newPassword);
     SupabaseConfig.setCompletingRecoverySignOut(true);
     try {
       await ensureReady();

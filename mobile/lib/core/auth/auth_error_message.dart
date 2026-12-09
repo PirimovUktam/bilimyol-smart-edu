@@ -1,8 +1,12 @@
 import 'package:supabase_flutter/supabase_flutter.dart';
 import '../l10n/app_strings.dart';
 
+bool isAuthException(Object error) => error is AuthException;
+
+String? authErrorCode(Object error) => error is AuthException ? error.code : null;
+
 String authErrorMessage(Object error, {AppStrings strings = AppStrings.uz}) {
-  final code = error is AuthException ? error.code : null;
+  final code = authErrorCode(error);
   final ru = strings.isRu;
   return switch (code) {
     'invalid_credentials' =>
@@ -35,6 +39,10 @@ String authErrorMessage(Object error, {AppStrings strings = AppStrings.uz}) {
       ru
           ? 'Выберите более надёжный пароль: добавьте буквы, цифры и символы.'
           : 'Kuchliroq parol tanlang: harflar, raqamlar va belgilar qo‘shing.',
+    'same_password' =>
+      ru
+          ? 'Новый пароль должен отличаться от текущего.'
+          : 'Yangi parol avvalgisidan farq qilishi kerak.',
     _ => strings.authServiceUnavailable,
   };
 }

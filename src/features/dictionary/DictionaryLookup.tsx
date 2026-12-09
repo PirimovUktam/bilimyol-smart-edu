@@ -2,6 +2,7 @@ import { useTranslation } from '@/core/locales/useTranslation';
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { Search } from 'lucide-react';
 import {
+  MAX_RAW_DICTIONARY_INPUT_LENGTH,
   lookupLocalEnglishGlossary,
   normalizeDictionaryPhrase,
   type LocalGlossaryDefinition,
@@ -53,10 +54,10 @@ export function DictionaryLookup() {
   const lookup = async (event: FormEvent) => {
     event.preventDefault();
     if (pending.current) return;
-    const query = normalizeDictionaryPhrase(word);
+    const query = word.length <= MAX_RAW_DICTIONARY_INPUT_LENGTH ? normalizeDictionaryPhrase(word) : '';
     setResult(null);
     setError('');
-    if (!/^[a-z]+(?:[\s'-][a-z]+)*$/.test(query) || query.length > 60) {
+    if (!query || !/^[a-z]+(?:[\s'-][a-z]+)*$/.test(query) || query.length > 60) {
       setError(t('tutor.lookupWord'));
       return;
     }
@@ -114,7 +115,9 @@ export function DictionaryLookup() {
       <ol lang={result.entry.source === 'local' ? language : 'en'} className="mt-3 space-y-3">{result.entry.definitions.map(({ partOfSpeech, definition, secondaryDefinition, example, exampleTranslation }, index) => <li key={index}>
         {partOfSpeech && <p className="text-xs font-bold text-brand-dark">{partOfSpeech}</p>}
         <p className="break-words text-sm">{definition}</p>
-        {secondaryDefinition && <p className="break-words text-xs text-slatefine">{secondaryDefinition}</p>}
+        {secondaryDefinition && (
+          <p lang={language === 'ru' ? 'uz' : 'ru'} className="break-words text-xs text-slatefine">{secondaryDefinition}</p>
+        )}
         {example && <p lang="en" className="mt-1 break-words text-sm italic text-slatefine">{example}</p>}
         {exampleTranslation && <p className="break-words text-xs text-slatefine">{exampleTranslation}</p>}
       </li>)}</ol>

@@ -151,7 +151,7 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
                             color: c.brand,
                           ),
                           Text(
-                            s.isRu ? 'Предм.' : 'Fan',
+                            s.subjectChipCompactLabel,
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
                             style: AppTypography.ui(
@@ -172,7 +172,7 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
                           ),
                           const SizedBox(width: 4),
                           Text(
-                            s.isRu ? 'Предмет' : 'Fan',
+                            s.subjectChipLabel,
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
                             style: AppTypography.ui(

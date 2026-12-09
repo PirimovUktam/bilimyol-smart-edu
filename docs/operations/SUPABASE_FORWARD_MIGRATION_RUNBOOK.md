@@ -5,7 +5,7 @@
 This runbook prevents production/staging schema drift between the deployed Web (`Vercel`) and Mobile (`Android` / `iOS`) clients and the hosted Supabase PostgreSQL database (`FIX-P1-13`), and enforces atomic, forward-only, `2x`-idempotent SQL deployments (`FIX-P2-24`).
 
 - **Current Expected Client Schema Contract Version:** `20261213000100` (`Migration #46`, `W6-B4`).
-- **Historical Audit Baseline Observation (`AUDIT.md`):** Prior to Wave 0–6 remediation, `AUDIT.md` recorded the hosted Supabase DB at `20261018000001` (`Migration #19`). Deploying client builds expecting `20261106+` / `20261212000100` RPCs (`get_math_progression`, `advance_placement`, `get_app_client_config`, `get_schema_contract_status`, `submit_ai_practice_attempt`) without first applying forward migrations `#20..#45` will cause PostgREST `PGRST202` (`404`) or signature errors.
+- **Historical Audit Baseline Observation (`AUDIT.md`):** Prior to Wave 0–6 remediation, `AUDIT.md` recorded the hosted Supabase DB at `20261018000001` (`Migration #19`). Deploying client builds expecting `20261106+` / `20261213000100` RPCs (`get_math_progression`, `advance_placement`, `get_app_client_config`, `get_schema_contract_status`, `submit_ai_practice_attempt`) without first applying forward migrations `#20..#46` will cause PostgREST `PGRST202` (`404`) or signature errors.
 - **Verification Posture:** Until an authorized operator with staging/production environment variables runs the read-only verifier below, hosted Supabase Cloud parity remains strictly recorded as **`UNVERIFIED`**.
 
 ---
