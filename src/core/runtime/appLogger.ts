@@ -13,7 +13,15 @@ export function redactSensitiveText(input: string): string {
     .replace(/\bAIza[0-9A-Za-z_-]{12,}/g, '[REDACTED_KEY]')
     .replace(/([a-zA-Z][a-zA-Z0-9+.-]*:\/\/)[^\s/@]+@/g, '$1[REDACTED]@')
     .replace(
-      /(\b(?:access_token|refresh_token|id_token|token_hash|api_?key|authorization|set-cookie|cookie|client_secret|password|code)\b["']?\s*[:=]\s*)(?:"[^"]*"|'[^']*'|[^\s&,;)}\]]+)/gi,
+      /(\b(?:set-cookie|cookie)\b["']?\s*[:=]\s*)(?:"(?:\\.|[^"\\\r\n])*"|'(?:\\.|[^'\\\r\n])*'|[^\r\n"'}]+)/gi,
+      '$1[REDACTED]',
+    )
+    .replace(
+      /(\b(?:access_token|refresh_token|id_token|token_hash|api_?key|authorization|client_secret|password|auth_code|pkce_code|oob_code)\b["']?\s*[:=]\s*)(?:"(?:\\.|[^"\\\r\n])*"|'(?:\\.|[^'\\\r\n])*'|[^\s&,;)}\]]+)/gi,
+      '$1[REDACTED]',
+    )
+    .replace(
+      /((?:[?&]\s*code\s*=|["']code["']\s*:\s*))(?:"(?:\\.|[^"\\\r\n])*"|'(?:\\.|[^'\\\r\n])*'|[^\s&,;)}\]]+)/gi,
       '$1[REDACTED]',
     )
     .replace(/\s+/g, ' ')

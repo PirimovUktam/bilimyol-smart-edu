@@ -231,6 +231,13 @@ describe('FIX-P3-02: Valid agent sub-skill references', () => {
     );
     expect(engSkill).toContain('.agents/skills/edtech-redesign/SKILL.md');
     expect(engSkill).toContain('.agents/rules/edtech-ui.md');
+
+    const qaSkill = fs.readFileSync(
+      path.join(ROOT, '.agents/skills/bilimyol-english-content-qa/SKILL.md'),
+      'utf8',
+    );
+    expect(qaSkill).not.toMatch(/\bWAV\b/);
+    expect(qaSkill).toMatch(/\bM4A\b/i);
   });
 });
 
@@ -241,7 +248,7 @@ describe('FIX-P3-03: Root LICENSE, Uzbek orthography, unique Math pilot skillIds
     const license = fs.readFileSync(licensePath, 'utf8');
     expect(license).toMatch(/Copyright/i);
     expect(license).toContain('content/math-pilot/sources.json');
-    expect(license).toContain('CC BY 4.0');
+    expect(license).toMatch(/CC BY\s*\/\s*CC BY 4\.0/i);
 
     const readme = fs.readFileSync(path.join(ROOT, 'README.md'), 'utf8');
     expect(readme).toMatch(/\(LICENSE\)/);
@@ -351,9 +358,12 @@ describe('FIX-P3-04: Welcome scope badge, uniform 8-char password policy, path a
     expect(readRouteFromParts('/dashboard/', '', '').view).toBe('dashboard');
     expect(readRouteFromParts('/constructor', '', '').view).toBe('welcome');
     expect(readRouteFromParts('/__proto__', '', '').view).toBe('welcome');
+    expect(readRouteFromParts('/invalid', '?view=courses', '').view).toBe('welcome');
+    expect(readRouteFromParts('/unknown/path', '', '#roadmap').view).toBe('welcome');
+    expect(readRouteFromParts('', '', '#roadmap').view).toBe('roadmap');
   });
 
-  it('generates globally unique SVG <defs> IDs across multiple mounted <YolchiAIMascot /> instances', () => {
+  it('generates globally unique SVG <defs> IDs across multiple mounted <YolchiAIMascot /> instances with zero unused accent gradient defs', () => {
     const { container } = render(
       <div>
         <YolchiAIMascot mood="happy" />
@@ -361,8 +371,9 @@ describe('FIX-P3-04: Welcome scope badge, uniform 8-char password policy, path a
       </div>,
     );
     const defsIds = Array.from(container.querySelectorAll('defs [id]')).map((el) => el.id);
-    expect(defsIds.length).toBe(10);
-    expect(new Set(defsIds).size).toBe(10);
+    expect(defsIds.length).toBe(8);
+    expect(new Set(defsIds).size).toBe(8);
+    expect(defsIds.some((id) => id.includes('robotAccentGrad'))).toBe(false);
   });
 });
 
@@ -481,6 +492,33 @@ describe('FIX-P3-05: AbortError alert visibility, structured logging, portable t
     const logged = JSON.stringify(warnSpy.mock.calls[0]);
     expect(logged).not.toContain('topSecret999');
     expect(logged).toContain('[REDACTED]');
+
+    // Escaped quotes inside JSON strings, multi-cookie headers, and benign DB codes vs OAuth ?code=
+    const edgeSample = [
+      '{"password":"ab\\"cd_escaped_secret","code":"pkce_json_secret_88"}',
+      'Set-Cookie: a=1; sid=second_cookie_secret; HttpOnly',
+      'url=https://app.example.test/callback?code=pkce_oauth_secret_99&state=ok',
+      'PostgrestError: duplicate key value violates unique constraint code=23505',
+    ].join('\n');
+    const edgeRedacted = redactSensitiveText(edgeSample);
+    expect(edgeRedacted).not.toContain('cd_escaped_secret');
+    expect(edgeRedacted).not.toContain('pkce_json_secret_88');
+    expect(edgeRedacted).not.toContain('second_cookie_secret');
+    expect(edgeRedacted).not.toContain('pkce_oauth_secret_99');
+    expect(edgeRedacted).toContain('23505');
+  });
+
+  it('instruments targeted unexpected auth, dashboard, and admin catch blocks with AppLogger.warn', () => {
+    const authSrc = fs.readFileSync(path.join(ROOT, 'src/core/context/AuthContext.tsx'), 'utf8');
+    expect(authSrc).toContain("AppLogger.warn('AuthContext', 'Unexpected password reset request error'");
+    expect(authSrc).toContain("AppLogger.warn('AuthContext', 'Unexpected confirmation resend error'");
+    expect(authSrc).toContain("AppLogger.warn('AuthContext', 'Unexpected password update error'");
+
+    const dashSrc = fs.readFileSync(path.join(ROOT, 'src/features/dashboard/DashboardView.tsx'), 'utf8');
+    expect(dashSrc).toContain("AppLogger.warn('DashboardView'");
+
+    const adminSrc = fs.readFileSync(path.join(ROOT, 'src/features/admin/AdminDashboardView.tsx'), 'utf8');
+    expect(adminSrc).toContain("AppLogger.warn('AdminDashboardView'");
   });
 
   it('logs repository errors via AppLogger.warn in resolveLessonCourseId while returning null safely', async () => {
@@ -535,6 +573,8 @@ describe('FIX-P3-05: AbortError alert visibility, structured logging, portable t
   it('removes stale 69/69 test count from mobile/README.md and lists all SQL regression suites in supabase/tests/README.md', () => {
     const mobileReadme = fs.readFileSync(path.join(ROOT, 'mobile/README.md'), 'utf8');
     expect(mobileReadme).not.toContain('69/69');
+    expect(mobileReadme).not.toContain('**to‘g‘ri javob**');
+    expect(mobileReadme).not.toContain('qora panel');
 
     const sqlReadme = fs.readFileSync(path.join(ROOT, 'supabase/tests/README.md'), 'utf8');
     const sqlFiles = fs

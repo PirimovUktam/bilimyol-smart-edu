@@ -10,9 +10,10 @@ viewing and forking public repositories.
 Third-Party Open-Curriculum Content:
 Selected Mathematics mastery pilot lessons and objectives listed in
 `content/math-pilot/sources.json` adapt open educational resources licensed
-under Creative Commons Attribution 4.0 International (CC BY 4.0). Those
-third-party materials remain governed by their respective CC BY 4.0 license
-terms and attributions documented in `content/math-pilot/sources.json`.
+under Creative Commons Attribution (CC BY / CC BY 4.0, as documented per source
+entry in `content/math-pilot/sources.json`). Those third-party materials remain
+governed by their respective Creative Commons Attribution license terms and
+attributions documented in `content/math-pilot/sources.json`.
 
 Third-Party Software and Bundled Agent Skills:
 Open-source dependencies declared in `package.json`, `mobile/pubspec.yaml`,

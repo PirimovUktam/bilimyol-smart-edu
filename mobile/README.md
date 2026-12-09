@@ -74,12 +74,12 @@ mashqlari mavjud.
 4. **Bilim xaritasi** — zaif ko‘nikma ogohlantirish bilan ko‘rsatiladi.
 5. **Yo‘l xaritasi** — adaptiv bosqichlar; zaif mavzu mustahkamlashga tushadi.
 6. **Dars** — nazariya, formula, interaktiv savol. Ataylab **xato javob**
-   tanlang: Yo‘lchi AI oynasi tanlangan javob, **to‘g‘ri javob**, sabab va
-   remediativ qadamni ko‘rsatadi.
+   tanlang: Yo‘lchi AI oynasi tanlangan javobni tahlil qilib, to‘g‘ri javobni
+   spoyler qilmasdan sabab va yo‘naltiruvchi (remediativ) qadamni ko‘rsatadi.
 7. **Mustahkamlash** — to‘g‘ri javob bering; bal va XP yangilanadi.
 8. **Dashboard** — kunlik maqsad, streak, XP va keyingi qadam.
-9. **Demo Reset** — dashboard yuqorisidagi qora panel orqali holatni istalgan
-   vaqtda qayta boshlang.
+9. **Demo Reset** — faqat non-production Demo rejimida profil yoki demo
+   boshqaruvi orqali holatni qayta boshlang.
 
 ---
 

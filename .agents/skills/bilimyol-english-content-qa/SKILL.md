@@ -22,13 +22,13 @@ Every `course_eng_01` lesson, exercise, flashcard, placement item, and media ass
 | **G5: Anti-Spoiler & Sanitization** | Prompt, title, image, `alt`, translations vs answer key; `sanitize_learner_content` | Prompt/alt/image leaks target answer (e.g. `"I'm Sam"` in hint, or listening script printed inline in placement prompt) |
 | **G6: Listening & Reading Evidence** | Audio/transcript vs question; reading text vs question | Answer not verifiable from audio/passage alone (e.g. `"quarter past three"` missing `"in the afternoon"` for `15:15`) |
 | **G7: Non-Duplication** | In-lesson quiz vs `reinforcementExercise` vs placement vs checkpoints | Reused prompt or key across practice and reinforcement |
-| **G8: Flashcard & Media Audit** | `reviewStatus: 'approved'`, `/lesson-media/english/*`, Web + Flutter files, `durationSeconds > 0`, speaker-labeled transcript, `language: 'en'`, `alt`, zero baked image text, retry/fallback | Missing file on Web/Flutter, `durationSeconds <= 0`, silent/corrupt WAV, transcript mismatch, baked text in artwork, or flip granting mastery |
+| **G8: Flashcard & Media Audit** | `reviewStatus: 'approved'`, `/lesson-media/english/*`, Web + Flutter files, `durationSeconds > 0`, speaker-labeled transcript, `language: 'en'`, `alt`, zero baked image text, retry/fallback | Missing file on Web/Flutter, `durationSeconds <= 0`, silent/corrupt M4A (AAC-LC) audio, transcript mismatch, baked text in artwork, or flip granting mastery |
 | **G9: Cross-Platform Parity & Isolation** | `content/english/` vs `src/data/datasources/` vs `mobile/lib/data/datasources/` vs SQL; `course_eng_01` isolation | Web/Flutter ID, `acceptedAnswers`, or media mismatch; any `course_math_01` (`q_pilot_`, `usesMathMastery`) leakage |
 | **G10: Originality & Safety** | Original dialogues/texts/items; age-appropriateness | Copied copyrighted textbook passages or unsafe/inappropriate examples |
 
 ## Verification Protocol
 
-1. **Automated Parity & Media Audit**: Validate canonical `content/english/` manifests, confirm byte-for-byte parity between `public/lesson-media/english/*` and `mobile/assets/lesson_media/english/*`, verify WAV/MP4 headers and `durationSeconds > 0`, and check zero duplicate question IDs/prompts.
+1. **Automated Parity & Media Audit**: Validate canonical `content/english/` manifests, confirm byte-for-byte parity between `public/lesson-media/english/*` and `mobile/assets/lesson_media/english/*`, verify M4A (AAC-LC)/MP4 headers and `durationSeconds > 0`, and check zero duplicate question IDs/prompts.
 2. **Independent Item Solving**: Solve every quiz, placement, and checkpoint question from the lesson/audio/reading passage alone without looking at the answer key to detect ambiguity or missing clues.
 3. **Runtime Journey Verification**:
    - **REQUIRED SUB-SKILL:** Use `bilimyol-journey-qa` for Web (`vitest`, `typecheck`, `build`, `test:e2e`, `390px` + desktop + keyboard + light/dark + slow network, opening/closing Yo‘lchi AI before submit) and Flutter (`flutter analyze`, `flutter test`, `flutter build apk --release`).

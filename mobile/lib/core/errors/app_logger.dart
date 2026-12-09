@@ -27,8 +27,16 @@ final class AppLogger {
   static final RegExp _urlUserInfoPattern = RegExp(
     r'([a-zA-Z][a-zA-Z0-9+.-]*://)[^\s/@]+@',
   );
+  static final RegExp _cookieHeaderPattern = RegExp(
+    r'''(\b(?:set-cookie|cookie)\b["']?\s*[:=]\s*)(?:"(?:\\.|[^"\\\r\n])*"|'(?:\\.|[^'\\\r\n])*'|[^\r\n"'}]+)''',
+    caseSensitive: false,
+  );
   static final RegExp _sensitivePairPattern = RegExp(
-    r'''(\b(?:access_token|refresh_token|id_token|token_hash|api_?key|authorization|set-cookie|cookie|client_secret|password|code)\b["']?\s*[:=]\s*)(?:"[^"]*"|'[^']*'|[^\s&,;)}\]]+)''',
+    r'''(\b(?:access_token|refresh_token|id_token|token_hash|api_?key|authorization|client_secret|password|auth_code|pkce_code|oob_code)\b["']?\s*[:=]\s*)(?:"(?:\\.|[^"\\\r\n])*"|'(?:\\.|[^'\\\r\n])*'|[^\s&,;)}\]]+)''',
+    caseSensitive: false,
+  );
+  static final RegExp _oauthCodePattern = RegExp(
+    r'''((?:[?&]\s*code\s*=|["']code["']\s*:\s*))(?:"(?:\\.|[^"\\\r\n])*"|'(?:\\.|[^'\\\r\n])*'|[^\s&,;)}\]]+)''',
     caseSensitive: false,
   );
   static final RegExp _whitespacePattern = RegExp(r'\s+');
@@ -41,7 +49,15 @@ final class AppLogger {
         .replaceAll(_googleKeyPattern, '[REDACTED_KEY]')
         .replaceAllMapped(_urlUserInfoPattern, (m) => '${m.group(1)}[REDACTED]@')
         .replaceAllMapped(
+          _cookieHeaderPattern,
+          (m) => '${m.group(1)}[REDACTED]',
+        )
+        .replaceAllMapped(
           _sensitivePairPattern,
+          (m) => '${m.group(1)}[REDACTED]',
+        )
+        .replaceAllMapped(
+          _oauthCodePattern,
           (m) => '${m.group(1)}[REDACTED]',
         )
         .replaceAll(_whitespacePattern, ' ')

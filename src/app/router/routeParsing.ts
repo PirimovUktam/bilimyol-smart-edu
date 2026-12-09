@@ -17,16 +17,22 @@ const normalizeRouteCandidate = (raw: string | null): string | null => {
   return routeAliases.get(cleaned) ?? cleaned;
 };
 
+const isKnownView = (candidate: string | null): candidate is AppView =>
+  candidate !== null && views.some((supported) => supported === candidate);
+
 export const readRouteFromParts = (pathname: string, search: string, hash: string) => {
-  const path = pathname.toLowerCase().replace(/^\/+|\/+$/g, '');
+  const path = pathname.trim().toLowerCase().replace(/^\/+|\/+$/g, '');
   const params = new URLSearchParams(search);
-  const candidates = [
-    normalizeRouteCandidate(path),
-    normalizeRouteCandidate(params.get('view')),
-    normalizeRouteCandidate(hash.slice(1)),
-  ];
-  const view = candidates.find((candidate): candidate is AppView =>
-    views.some((supported) => supported === candidate),
-  ) ?? 'welcome';
+  let view: AppView = 'welcome';
+  if (path && path !== 'index.html') {
+    const resolvedPath = normalizeRouteCandidate(path);
+    view = isKnownView(resolvedPath) ? resolvedPath : 'welcome';
+  } else {
+    const queryOrHash = [
+      normalizeRouteCandidate(params.get('view')),
+      normalizeRouteCandidate(hash.slice(1)),
+    ].find(isKnownView);
+    view = queryOrHash ?? 'welcome';
+  }
   return { view, lessonId: view === 'lesson' ? params.get('lessonId') : null };
 };

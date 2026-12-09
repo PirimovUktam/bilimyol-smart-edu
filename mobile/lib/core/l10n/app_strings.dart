@@ -193,7 +193,7 @@ class AppStrings {
   );
   String get registerEmailLabel => _t('Email *', 'Email *');
   String get registerPasswordLabel => _t('Parol *', 'Пароль *');
-  String get passwordMin6Hint =>
+  String get passwordMin8Hint =>
       _t('Kamida 8 ta belgi', 'Минимум 8 символов');
   String get confirmPasswordLabel =>
       _t('Parolni tasdiqlang *', 'Подтвердите пароль *');
@@ -239,10 +239,6 @@ class AppStrings {
   String get invalidEmailError => _t(
     'Email manzilini to‘g‘ri kiriting.',
     'Введите корректный адрес электронной почты.',
-  );
-  String get shortPassword6Error => _t(
-    'Parol kamida 6 ta belgidan iborat bo‘lishi kerak.',
-    'Пароль должен содержать минимум 6 символов.',
   );
   String get shortPassword8Error => _t(
     'Kamida 8 ta belgi kiriting.',

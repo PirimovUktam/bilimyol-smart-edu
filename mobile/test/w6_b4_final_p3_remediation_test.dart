@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -14,9 +15,11 @@ import 'package:bilimyol_mobile/core/theme/app_theme.dart';
 import 'package:bilimyol_mobile/core/widgets/app_button.dart';
 import 'package:bilimyol_mobile/core/widgets/bilim_yol_logo.dart';
 import 'package:bilimyol_mobile/data/repositories/supabase_auth_repository.dart';
+import 'package:bilimyol_mobile/domain/personalization/learning_runtime.dart';
 import 'package:bilimyol_mobile/features/auth/register_screen.dart';
 import 'package:bilimyol_mobile/features/auth/reset_password_screen.dart';
 import 'package:bilimyol_mobile/features/dashboard/dashboard_screen.dart';
+import 'package:bilimyol_mobile/features/knowledge_map/knowledge_map_screen.dart';
 
 class _WeakPasswordAuthRepository extends SupabaseAuthRepository {
   _WeakPasswordAuthRepository() : super(storage: LocalStorageService());
@@ -172,6 +175,55 @@ void main() {
       expect(tester.takeException(), isNull);
       expect(find.text(AppStrings.ru.subjectChipCompactLabel), findsOneWidget);
     });
+
+    testWidgets('KnowledgeMapScreen renders Russian skill names in diagnostic gaps instead of Uzbek skill.name', (tester) async {
+      final prevRemote = LearningRuntimeConfig.hasRemoteConfiguration;
+      LearningRuntimeConfig.hasRemoteConfiguration = true;
+      addTearDown(() {
+        LearningRuntimeConfig.hasRemoteConfiguration = prevRemote;
+      });
+      await tester.binding.setSurfaceSize(const Size(390, 844));
+      addTearDown(() => tester.binding.setSurfaceSize(null));
+
+      await tester.pumpWidget(
+        _wrap(
+          const KnowledgeMapScreen(),
+          locale: const Locale('ru'),
+        ),
+      );
+      await tester.pumpAndSettle();
+
+      final container = ProviderScope.containerOf(
+        tester.element(find.byType(KnowledgeMapScreen)),
+      );
+      await container
+          .read(courseStateNotifierProvider.notifier)
+          .selectCourse('course_math_01');
+      container
+          .read(learnerStateNotifierProvider.notifier)
+          .applyAnswerAttemptDelta(
+            courseId: 'course_math_01',
+            skillId: 'skill_math_algebra',
+            newSkillScore: 45,
+          );
+      await tester.pumpAndSettle();
+
+      expect(find.text('Основы алгебры · 45%'), findsOneWidget);
+      expect(find.textContaining('Algebra asoslari ·'), findsNothing);
+    });
+
+    test('removes legacy passwordMin6Hint and shortPassword6Error identifiers across mobile/lib', () {
+      final libDir = Directory('lib').existsSync() ? Directory('lib') : Directory('mobile/lib');
+      expect(libDir.existsSync(), isTrue);
+      for (final entity in libDir.listSync(recursive: true).whereType<File>()) {
+        if (!entity.path.endsWith('.dart')) continue;
+        final src = entity.readAsStringSync();
+        expect(src.contains('passwordMin6Hint'), isFalse, reason: entity.path);
+        expect(src.contains('shortPassword6Error'), isFalse, reason: entity.path);
+      }
+      final roadmapSrc = File('${libDir.path}/features/roadmap/roadmap_screen.dart').readAsStringSync();
+      expect(roadmapSrc.contains("AppLogger.warn("), isTrue);
+    });
   });
 
   group('FIX-P3-05: ResetPasswordScreen AuthException mapping', () {
@@ -271,6 +323,18 @@ void main() {
       ]) {
         expect(cleaned, isNot(contains(secret)));
       }
+
+      const edgeSample =
+          '{"password":"ab\\"cd_escaped_secret","code":"pkce_json_secret_88"}\n'
+          'Set-Cookie: a=1; sid=second_cookie_secret; HttpOnly\n'
+          'https://app.example.test/callback?code=pkce_oauth_secret_99&state=ok\n'
+          'PostgrestException: duplicate key code=23505';
+      final edgeCleaned = AppLogger.redact(edgeSample);
+      expect(edgeCleaned, isNot(contains('cd_escaped_secret')));
+      expect(edgeCleaned, isNot(contains('pkce_json_secret_88')));
+      expect(edgeCleaned, isNot(contains('second_cookie_secret')));
+      expect(edgeCleaned, isNot(contains('pkce_oauth_secret_99')));
+      expect(edgeCleaned, contains('23505'));
     });
   });
 }

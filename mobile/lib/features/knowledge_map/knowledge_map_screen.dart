@@ -491,8 +491,14 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
         .length;
 
     String resolveSkillName(String skillId) =>
-        skills.where((sk) => sk.id == skillId).firstOrNull?.name ??
-        path.nodes.where((n) => n.skillId == skillId).firstOrNull?.title ??
+        skills
+            .where((sk) => sk.id == skillId)
+            .firstOrNull
+            ?.localizedName(lang) ??
+        path.nodes
+            .where((n) => n.skillId == skillId)
+            .firstOrNull
+            ?.localizedTitle(lang) ??
         skillId;
 
     return ListView(

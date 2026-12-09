@@ -25,6 +25,7 @@ import { useCourseStore } from '@/app/store/useCourseStore';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
 import { resolveNextLearningLesson } from '@/app/router/lessonResolution';
+import { AppLogger } from '@/core/runtime/appLogger';
 
 type LessonStoreHook = typeof import('@/app/store/useLessonStore')['useLessonStore'];
 let loadedLessonStore: LessonStoreHook | null = null;
@@ -269,7 +270,8 @@ export function DashboardView({
             t('dashboard.lessonFailed'),
         );
       }
-    } catch {
+    } catch (err) {
+      AppLogger.warn('DashboardView', 'Unexpected AI lesson generation error', err);
       if (useCourseStore.getState().activeCourse?.id === courseId) {
         setGenerationError(t('dashboard.lessonFailed'));
       }
@@ -329,7 +331,8 @@ export function DashboardView({
       if (chosen?.id !== targetCourseId) return;
       setSearchQuery('');
       if (!hasStartedCourse(chosen, useLearnerStore.getState().profile)) onOpenOnboarding();
-    } catch {
+    } catch (err) {
+      AppLogger.warn('DashboardView', 'Failed to switch active course', err);
       setFailedCourse(targetCourseId);
     }
   }, [course?.id, started, nextId, selectCourse, onOpenOnboarding, onContinueLesson, onOpenRoadmap]);

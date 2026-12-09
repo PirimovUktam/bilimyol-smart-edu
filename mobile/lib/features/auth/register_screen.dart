@@ -485,7 +485,7 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
                           ),
                           decoration: InputDecoration(
                             labelText: s.registerPasswordLabel,
-                            hintText: s.passwordMin6Hint,
+                            hintText: s.passwordMin8Hint,
                             prefixIcon: Icon(
                               Icons.lock_outline_rounded,
                               size: 18,

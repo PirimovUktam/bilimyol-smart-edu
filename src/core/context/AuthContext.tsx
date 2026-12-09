@@ -28,6 +28,7 @@ import {
 import { isDemoRuntimeActive, isWebDemoModeAllowed, setDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import { clearTutorHistory } from '@/core/runtime/tutorHistory';
 import { purgeUserScopedBrowserStorage } from '@/core/runtime/userStoragePurge';
+import { AppLogger } from '@/core/runtime/appLogger';
 import { authError } from '@/core/utils/authErrors';
 import { parseAuthCallbackLocation, type ParsedAuthCallbackParams } from '@/core/utils/authCallback';
 import {
@@ -872,7 +873,8 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         redirectTo: `${window.location.origin}/reset-password`,
       });
       return { error: error ? authError(error, 'errors.recoveryRequest') : null };
-    } catch {
+    } catch (err) {
+      AppLogger.warn('AuthContext', 'Unexpected password reset request error', err);
       return { error: new LocalizedError('errors.recovery') };
     }
   }, []);
@@ -889,7 +891,8 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         },
       });
       return { error: error ? authError(error, 'errors.auth') : null };
-    } catch {
+    } catch (err) {
+      AppLogger.warn('AuthContext', 'Unexpected confirmation resend error', err);
       return { error: new LocalizedError('auth.resendFailed') };
     }
   }, []);
@@ -919,7 +922,8 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       recordClearedRecovery(recoveryId, activeSessionRef.current);
       setRecoveryUser(null);
       return { error: null };
-    } catch {
+    } catch (err) {
+      AppLogger.warn('AuthContext', 'Unexpected password update error', err);
       return {
         error:
           signingOut.current !== null || recoveryId !== activeUserId.current

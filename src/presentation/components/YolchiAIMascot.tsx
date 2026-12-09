@@ -35,7 +35,6 @@ export const YolchiAIMascot: React.FC<YolchiAIMascotProps> = ({
   const headGradId = `${uid}-robotHeadGrad`;
   const visorGradId = `${uid}-robotVisorGrad`;
   const eyeGradId = `${uid}-robotEyeGrad`;
-  const accentGradId = `${uid}-robotAccentGrad`;
   const jetGlowId = `${uid}-jetGlow`;
   const dim = pixelDimensions[size];
 
@@ -73,13 +72,6 @@ export const YolchiAIMascot: React.FC<YolchiAIMascotProps> = ({
             <linearGradient id={eyeGradId} x1="0" y1="0" x2="1" y2="1">
               <stop offset="0%" stopColor="#38BDF8" />
               <stop offset="100%" stopColor="#06B6D4" />
-            </linearGradient>
-
-            {/* Cyan Accent Gradient */}
-            <linearGradient id={accentGradId} x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stopColor="#06B6D4" />
-              <stop offset="50%" stopColor="#3B82F6" />
-              <stop offset="100%" stopColor="#8B5CF6" />
             </linearGradient>
 
             {/* Hover Jet Glow */}

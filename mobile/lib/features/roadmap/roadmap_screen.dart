@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 
 import '../../app/curriculum_catalog.dart';
 import '../../app/providers.dart';
+import '../../core/errors/app_logger.dart';
 import '../../core/l10n/app_strings.dart';
 import '../../core/theme/app_semantic_colors.dart';
 import '../../core/theme/app_typography.dart';
@@ -312,7 +313,13 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
           ),
         ),
       );
-    } catch (_) {
+    } catch (error, stackTrace) {
+      AppLogger.warn(
+        'RoadmapScreen',
+        'Failed to open or submit reinforcement exercise',
+        error,
+        stackTrace,
+      );
       if (!context.mounted) return;
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
