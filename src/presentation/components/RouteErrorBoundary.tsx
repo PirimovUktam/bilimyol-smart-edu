@@ -17,7 +17,7 @@ export class RouteErrorBoundary extends Component<{ children: ReactNode }, { fai
 
   componentDidCatch(error: Error) {
     if (import.meta.env.DEV) {
-      console.error('Route rendering failed:', error.name, safeErrorLocation(error));
+      console.error('Route rendering failed:', error.name, error.message.split('\n')[0].slice(0, 180), safeErrorLocation(error));
     }
   }
 
