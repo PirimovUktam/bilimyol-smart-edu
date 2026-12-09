@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-09",
+  "target": "src/features/lesson/ComputerLiteracyActivity.tsx",
+  "summary": {
+    "fails": 0,
+    "reflex": 0,
+    "warns": 1,
+    "waived": 0,
+    "rejected": 0,
+    "answered": 0,
+    "dismissed": 1,
+    "notes": 0,
+    "files": 1,
+    "render": "not run: Hallmark requires puppeteer-core; E2E browser coverage passed separately"
+  },
+  "findings": [
+    {
+      "gate": "70",
+      "grade": "DISMISSED",
+      "tier": "floor",
+      "file": "src/features/lesson/ComputerLiteracyActivity.tsx",
+      "evidence": "Sent / Отправленные is a quiz choice naming the sent-mail folder.",
+      "reason": "It is not a success state or a claim that an email was sent."
+    }
+  ]
+}

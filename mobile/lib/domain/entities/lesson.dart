@@ -38,6 +38,36 @@ class LessonVisualModelData {
   });
 }
 
+class ComputerLessonVisual {
+  final String kind;
+  final String title;
+  final List<String> labels;
+  final String caption;
+  final String altText;
+
+  const ComputerLessonVisual({
+    required this.kind,
+    required this.title,
+    required this.labels,
+    required this.caption,
+    this.altText = '',
+  });
+}
+
+class ComputerLessonActivity {
+  final String kind;
+  final String goal;
+  final List<String> instructions;
+  final String task;
+
+  const ComputerLessonActivity({
+    required this.kind,
+    required this.goal,
+    required this.instructions,
+    required this.task,
+  });
+}
+
 class LessonFlashcard {
   final String id;
   final String front;
@@ -101,6 +131,8 @@ class LessonStep {
   final LessonMedia? media;
   final List<LessonFlashcard>? flashcards;
   final Question? interactiveQuestion;
+  final ComputerLessonVisual? computerVisual;
+  final ComputerLessonActivity? computerActivity;
 
   const LessonStep({
     required this.id,
@@ -120,6 +152,8 @@ class LessonStep {
     this.media,
     this.flashcards,
     this.interactiveQuestion,
+    this.computerVisual,
+    this.computerActivity,
   });
 
   String localizedTitle(String uiLocale) {

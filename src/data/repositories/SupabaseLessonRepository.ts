@@ -213,6 +213,12 @@ const sanitizeSteps = (steps: unknown, courseId: string, skillId: string, fallba
       flashcards: sanitizeFlashcards(step.flashcards),
       masteryCheckpoint: step.masteryCheckpoint === 'application' || step.masteryCheckpoint === 'retrieval'
         ? step.masteryCheckpoint : undefined,
+      computerVisual: step.computerVisual && typeof step.computerVisual === 'object'
+        ? step.computerVisual
+        : undefined,
+      computerActivity: step.computerActivity && typeof step.computerActivity === 'object'
+        ? step.computerActivity
+        : undefined,
       media: readApprovedLessonMedia(step.media),
       interactiveQuestion: rawQuestion
         ? sanitizeQuestion(rawQuestion, courseId, skillId)
@@ -254,12 +260,15 @@ export function mapLearnerLesson(row: any): Lesson {
       ? { canDoObjectiveRu: row.can_do_objective_ru || row.canDoObjectiveRu }
       : {}),
     ...(Array.isArray(row.prerequisites) ? { prerequisites: row.prerequisites } : {}),
-    title: updatedUzbekSpelling(row.title),
+    title: updatedCourseText(row.title, row.course_id),
     ...(typeof (row.title_ru || row.titleRu) === 'string' ? { titleRu: row.title_ru || row.titleRu } : {}),
     estimatedMinutes: row.estimated_minutes || 15,
     summary: updatedCourseText(row.summary || '', row.course_id),
     ...(typeof (row.summary_ru || row.summaryRu) === 'string' ? { summaryRu: row.summary_ru || row.summaryRu } : {}),
     steps,
+    ...(row.computer_content && typeof row.computer_content === 'object'
+      ? { computerContent: row.computer_content }
+      : {}),
     requiresMastery: steps.some((step) => step.masteryCheckpoint),
     reinforcementExercise,
     ...(alternateExercise ? { alternateExercise } : {}),

@@ -18,6 +18,7 @@ describe('CourseSwitching', () => {
       'course_math_01',
       'course_eng_01',
       'course_it',
+      'course_computer_literacy_01',
       'course_logic',
     ]);
     expect(new Set(courses.map((course) => course.subject))).toEqual(

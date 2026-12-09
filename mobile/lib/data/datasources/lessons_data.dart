@@ -67,12 +67,25 @@ final Map<String, Lesson> seedLessons = {
     skillId: 'skill_math_algebra',
     title: 'Kvadratni oçiş',
     estimatedMinutes: 8,
-    summary: '(a+b)² ni oçişda a² va b² orasidagi 2ab hadini yozing. Bu (a+b)(a+b) ni köpaytirişda hosil böladigan ikki bir xil ab hadining yiğindisi.',
+    summary:
+        '(a+b)² ni oçişda a² va b² orasidagi 2ab hadini yozing. Bu (a+b)(a+b) ni köpaytirişda hosil böladigan ikki bir xil ab hadining yiğindisi.',
     steps: [
-      const LessonStep(id: 'lesson_math_algebra_01_concept', stepNumber: 1, type: LessonStepType.concept,
-        title: 'Qoida', content: '(a+b)² ni oçişda a² va b² orasidagi 2ab hadini yozing. Bu (a+b)(a+b) ni köpaytirişda hosil böladigan ikki bir xil ab hadining yiğindisi.'),
-      const LessonStep(id: 'lesson_math_algebra_01_example', stepNumber: 2, type: LessonStepType.visualExample,
-        title: 'Işlangan misol', content: 'Masalan, (x+3)² = x² + 6x + 9. Manfiy işorali holatda (x−3)² = x² − 6x + 9.'),
+      const LessonStep(
+        id: 'lesson_math_algebra_01_concept',
+        stepNumber: 1,
+        type: LessonStepType.concept,
+        title: 'Qoida',
+        content:
+            '(a+b)² ni oçişda a² va b² orasidagi 2ab hadini yozing. Bu (a+b)(a+b) ni köpaytirişda hosil böladigan ikki bir xil ab hadining yiğindisi.',
+      ),
+      const LessonStep(
+        id: 'lesson_math_algebra_01_example',
+        stepNumber: 2,
+        type: LessonStepType.visualExample,
+        title: 'Işlangan misol',
+        content:
+            'Masalan, (x+3)² = x² + 6x + 9. Manfiy işorali holatda (x−3)² = x² − 6x + 9.',
+      ),
       const LessonStep(
         id: 'lesson_math_algebra_01_test',
         stepNumber: 3,
@@ -92,15 +105,15 @@ final Map<String, Lesson> seedLessons = {
       ),
     ],
     reinforcementExercise: const Question(
-          id: 'q_demo_math_algebra_01_practice',
-          courseId: 'course_math_01',
-          skillId: 'skill_math_algebra',
-          text: '(x − 5)² ni oçing.',
-          options: ['x² − 5x + 25', 'x² + 10x + 25', 'x² − 25', 'x² − 10x + 25'],
-          correctIndex: 3,
-          difficulty: QuestionDifficulty.medium,
-          explanation: 'Örtadagi had −2 · 5 · x = −10x, oxirgi had esa (−5)² = 25.',
-        ),
+      id: 'q_demo_math_algebra_01_practice',
+      courseId: 'course_math_01',
+      skillId: 'skill_math_algebra',
+      text: '(x − 5)² ni oçing.',
+      options: ['x² − 5x + 25', 'x² + 10x + 25', 'x² − 25', 'x² − 10x + 25'],
+      correctIndex: 3,
+      difficulty: QuestionDifficulty.medium,
+      explanation: 'Örtadagi had −2 · 5 · x = −10x, oxirgi had esa (−5)² = 25.',
+    ),
   ),
   'lesson_math_equations_01': Lesson(
     id: 'lesson_math_equations_01',
@@ -108,12 +121,25 @@ final Map<String, Lesson> seedLessons = {
     skillId: 'skill_math_equations',
     title: 'Çiziqli tenglamani yeçiş',
     estimatedMinutes: 9,
-    summary: 'Tenglikni saqlaş uçun ikkala tomonga bir xil amal qöllanadi. Avval noma’lumli hadni ajrating, keyin uning koeffitsiyentiga böling.',
+    summary:
+        'Tenglikni saqlaş uçun ikkala tomonga bir xil amal qöllanadi. Avval noma’lumli hadni ajrating, keyin uning koeffitsiyentiga böling.',
     steps: [
-      const LessonStep(id: 'lesson_math_equations_01_concept', stepNumber: 1, type: LessonStepType.concept,
-        title: 'Qoida', content: 'Tenglikni saqlaş uçun ikkala tomonga bir xil amal qöllanadi. Avval noma’lumli hadni ajrating, keyin uning koeffitsiyentiga böling.'),
-      const LessonStep(id: 'lesson_math_equations_01_example', stepNumber: 2, type: LessonStepType.visualExample,
-        title: 'Işlangan misol', content: '2x + 3 = 11 bölsa, ikkala tomondan 3 ayirib 2x = 8 ni olamiz. Ikkala tomonni 2 ga bölsak, x = 4.'),
+      const LessonStep(
+        id: 'lesson_math_equations_01_concept',
+        stepNumber: 1,
+        type: LessonStepType.concept,
+        title: 'Qoida',
+        content:
+            'Tenglikni saqlaş uçun ikkala tomonga bir xil amal qöllanadi. Avval noma’lumli hadni ajrating, keyin uning koeffitsiyentiga böling.',
+      ),
+      const LessonStep(
+        id: 'lesson_math_equations_01_example',
+        stepNumber: 2,
+        type: LessonStepType.visualExample,
+        title: 'Işlangan misol',
+        content:
+            '2x + 3 = 11 bölsa, ikkala tomondan 3 ayirib 2x = 8 ni olamiz. Ikkala tomonni 2 ga bölsak, x = 4.',
+      ),
       const LessonStep(
         id: 'lesson_math_equations_01_test',
         stepNumber: 3,
@@ -133,15 +159,15 @@ final Map<String, Lesson> seedLessons = {
       ),
     ],
     reinforcementExercise: const Question(
-          id: 'q_demo_math_equations_01_practice',
-          courseId: 'course_math_01',
-          skillId: 'skill_math_equations',
-          text: '3x + 8 = −4 tenglamasida x ni toping.',
-          options: ['4', '−12', '−4', '−2'],
-          correctIndex: 2,
-          difficulty: QuestionDifficulty.medium,
-          explanation: '8 ni ayirsak, 3x = −12. Demak, x = −4.',
-        ),
+      id: 'q_demo_math_equations_01_practice',
+      courseId: 'course_math_01',
+      skillId: 'skill_math_equations',
+      text: '3x + 8 = −4 tenglamasida x ni toping.',
+      options: ['4', '−12', '−4', '−2'],
+      correctIndex: 2,
+      difficulty: QuestionDifficulty.medium,
+      explanation: '8 ni ayirsak, 3x = −12. Demak, x = −4.',
+    ),
   ),
   'lesson_math_functions_01': Lesson(
     id: 'lesson_math_functions_01',
@@ -149,7 +175,8 @@ final Map<String, Lesson> seedLessons = {
     skillId: 'skill_math_functions',
     title: 'Funksiya nima? Asosiy tuşunçalar',
     estimatedMinutes: 8,
-    summary: 'Funksiya ta’rifi, erkli va erksiz özgaruvçilar, formulaning mohiyati.',
+    summary:
+        'Funksiya ta’rifi, erkli va erksiz özgaruvçilar, formulaning mohiyati.',
     steps: [
       const LessonStep(
         id: 'math_step_1',
@@ -157,7 +184,8 @@ final Map<String, Lesson> seedLessons = {
         type: LessonStepType.concept,
         title: '1. Funksiya tuşunçasi',
         subtitle: 'Matematik qoida va moslik',
-        content: 'Funksiya — bu bitta töplamdagi har bir elementga (argument x) ikkinçi töplamdagi yagona elementni (f(x)) mos qöyuvçi qoidadir.',
+        content:
+            'Funksiya — bu bitta töplamdagi har bir elementga (argument x) ikkinçi töplamdagi yagona elementni (f(x)) mos qöyuvçi qoidadir.',
         highlightNotes: [
           'x — argument (kiruvçi qiymat)',
           'y yoki f(x) — funksiya qiymati (natija)',
@@ -170,7 +198,8 @@ final Map<String, Lesson> seedLessons = {
         type: LessonStepType.formula,
         title: '2. Çiziqli Funksiya Formulasi',
         subtitle: 'f(x) = kx + b körinişi',
-        content: 'Çiziqli funksiyada x argument k ga köpaytiriladi va b ozod soni qöşiladi.',
+        content:
+            'Çiziqli funksiyada x argument k ga köpaytiriladi va b ozod soni qöşiladi.',
         formulaData: LessonFormulaData(
           latex: 'f(x) = 2x + 3',
           description: 'Misol uçun f(x) = 2x + 3 funksiyasini körib çiqaylik.',
@@ -218,7 +247,8 @@ final Map<String, Lesson> seedLessons = {
       id: 'q_math_reinf_01',
       courseId: 'course_math_01',
       skillId: 'skill_math_functions',
-      text: 'Mustahkamlaş: f(x) = 3x + 2 funksiya berilgan. Agar x = 2 bölsa, f(x) neçaga teng?',
+      text:
+          'Mustahkamlaş: f(x) = 3x + 2 funksiya berilgan. Agar x = 2 bölsa, f(x) neçaga teng?',
       formulaLatex: 'f(2) = 3(2) + 2',
       options: ['6', '8', '7', '5'],
       correctIndex: 1, // '8'
@@ -241,7 +271,8 @@ final Map<String, Lesson> seedLessons = {
         type: LessonStepType.concept,
         title: '1. Kvadratik ifodada hisoblaş',
         subtitle: 'Amallar tartibi',
-        content: 'f(x) = x² - 4x + 1 kabi ifodalarda avval kvadratga kötariş, söng köpaytiriş va oxirida qöşiş/ayiriş bajariladi.',
+        content:
+            'f(x) = x² - 4x + 1 kabi ifodalarda avval kvadratga kötariş, söng köpaytiriş va oxirida qöşiş/ayiriş bajariladi.',
         highlightNotes: [
           'x = 3 bölganda: x² = 9',
           '4x = 12',
@@ -272,7 +303,8 @@ final Map<String, Lesson> seedLessons = {
       id: 'q_math_reinf_02',
       courseId: 'course_math_01',
       skillId: 'skill_math_functions',
-      text: 'Mustahkamlaş: f(x) = x² - 2x + 3 funksiyada f(4) ning qiymati qança?',
+      text:
+          'Mustahkamlaş: f(x) = x² - 2x + 3 funksiyada f(4) ning qiymati qança?',
       formulaLatex: 'f(4) = 4^2 - 2(4) + 3',
       options: ['11', '19', '8', '15'],
       correctIndex: 0, // '11'
@@ -295,7 +327,8 @@ final Map<String, Lesson> seedLessons = {
         type: LessonStepType.concept,
         title: '1. Öqlar bilan kesişiş qoidasi',
         subtitle: 'Ox va Oy öqlari',
-        content: 'Oy öqi bilan kesişganda x = 0 böladi. Ox öqi bilan kesişganda esa y = 0 böladi.',
+        content:
+            'Oy öqi bilan kesişganda x = 0 böladi. Ox öqi bilan kesişganda esa y = 0 böladi.',
         highlightNotes: [
           'y = 2x - 4 çiziği Oy öqini (0, -4) da kesadi.',
           'Ox öqini topiş uçun 2x - 4 = 0 => x = 2, nuqta: (2, 0).',
@@ -334,7 +367,6 @@ final Map<String, Lesson> seedLessons = {
     ),
   ),
 
-
   ...a1LessonsData,
   ...a2LessonsData.map(
     (id, lesson) => MapEntry(id, _permuteLessonQuestions(lesson)),
@@ -349,7 +381,8 @@ final Map<String, Lesson> seedLessons = {
     skillId: 'skill_it_python',
     title: 'Python’ga kiriş: özgaruvçilar va amallar',
     estimatedMinutes: 12,
-    summary: 'Python’da özgaruvçi e’lon qiliş, ma’lumot turlari va asosiy arifmetika.',
+    summary:
+        'Python’da özgaruvçi e’lon qiliş, ma’lumot turlari va asosiy arifmetika.',
     steps: [
       const LessonStep(
         id: 'it_py_step_1',
@@ -357,7 +390,8 @@ final Map<String, Lesson> seedLessons = {
         type: LessonStepType.concept,
         title: '1. Özgaruvçi nima?',
         subtitle: 'Ma’lumot saqlaş uçun nomlangan joy',
-        content: 'Özgaruvçi — qiymatni saqlaydigan nom. Python’da turini oldindan yoziş şart emas: x = 10 deb yozsangiz, Python özi tuşunadi.',
+        content:
+            'Özgaruvçi — qiymatni saqlaydigan nom. Python’da turini oldindan yoziş şart emas: x = 10 deb yozsangiz, Python özi tuşunadi.',
         highlightNotes: [
           'x = 10 — butun son (int)',
           'ism = "Ali" — matn (string)',
@@ -370,7 +404,8 @@ final Map<String, Lesson> seedLessons = {
         type: LessonStepType.formula,
         title: '2. Asosiy amallar',
         subtitle: 'Arifmetik va matn amallari',
-        content: 'Arifmetik amallar matematikadagidek işlaydi. Satrlarni ham "qöşiş" (birlaştiriş) mumkin.',
+        content:
+            'Arifmetik amallar matematikadagidek işlaydi. Satrlarni ham "qöşiş" (birlaştiriş) mumkin.',
         formulaData: LessonFormulaData(
           latex: 'a = 5 + 3    b = 5 * 3    c = 5 / 3',
           description: 'Qöşiş, köpaytiriş, böliş arifmetikasi.',
@@ -418,7 +453,8 @@ final Map<String, Lesson> seedLessons = {
     skillId: 'skill_it_web',
     title: 'Veb sahifa: HTML asoslari',
     estimatedMinutes: 15,
-    summary: 'HTML hujjat tuzilişi, asosiy teglar va sahifa elementlarini joylaştiriş.',
+    summary:
+        'HTML hujjat tuzilişi, asosiy teglar va sahifa elementlarini joylaştiriş.',
     steps: [
       const LessonStep(
         id: 'it_web_step_1',
@@ -426,7 +462,8 @@ final Map<String, Lesson> seedLessons = {
         type: LessonStepType.concept,
         title: '1. HTML — sahifaning skeleti',
         subtitle: 'Teqlar va ularning ma’nosi',
-        content: 'HTML sahifa tuzilişini teglar orqali belgilaydi. Har bir teg <tagnom> va </tagnom> körinişida oçilib-yopiladi.',
+        content:
+            'HTML sahifa tuzilişini teglar orqali belgilaydi. Har bir teg <tagnom> va </tagnom> körinişida oçilib-yopiladi.',
         highlightNotes: [
           '<html> — butun sahifani öraydi',
           '<body> — körinadigan mazmun',
@@ -439,7 +476,8 @@ final Map<String, Lesson> seedLessons = {
         type: LessonStepType.formula,
         title: '2. Oddiy sahifa namunasi',
         subtitle: 'Sarlavha va xatboşi',
-        content: 'Quyidagi kod sarlavha va bitta xatboşidan iborat minimal sahifa yaratadi.',
+        content:
+            'Quyidagi kod sarlavha va bitta xatboşidan iborat minimal sahifa yaratadi.',
         formulaData: LessonFormulaData(
           latex: '<h1>Salom, dunyo!</h1><p>Birinçi sahifam.</p>',
           description: 'Sarlavha va xatboşi teglari.',

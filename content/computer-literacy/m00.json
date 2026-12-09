@@ -1,0 +1,397 @@
+{
+  "id": "computer_m00",
+  "title": "Kompyuter savodxonligiga birinchi qadam",
+  "description": "Qo‘rquvni kamaytiring, kompyuter yordamida kundalik vazifani tanlang va xavfsiz ish boshlang.",
+  "lessons": [
+    {
+      "title": "Kompyuter savodxonligi nima va nima uchun kerak?",
+      "description": "Kompyuterdan foyda olishni oddiy hayotiy vazifadan boshlaymiz.",
+      "estimatedMinutes": 10,
+      "difficulty": "easy",
+      "objectives": [
+        "Kundalik vazifa uchun kompyuterda bajariladigan uch amalni tartiblaydi.",
+        "Qurilma, dastur va faylni misolda farqlaydi."
+      ],
+      "introduction": "O‘qituvchi ertaga topshiriladigan matnni kompyuterda tayyorlashni so‘radi. Siz hali biror tugmani tanimasangiz ham, vazifani kichik qadamlarga ajratib boshlashingiz mumkin.",
+      "explanation": [
+        "Kompyuter ma’lumot bilan ishlaydigan qurilma: matn kiritasiz, dastur uni qayta ishlaydi, natijani ekranda ko‘rasiz va fayl qilib saqlaysiz. Masalan, ariza yozish uchun avval matn muharriri ochiladi, keyin matn teriladi, oxirida nom berib saqlanadi.",
+        "Dastur muayyan ishni bajarishga yordam beradigan vosita. Brauzer sayt ochadi, matn muharriri hujjat tayyorlaydi. Fayl shu ishning saqlangan natijasidir. Daftarni javonga qo‘yishga o‘xshab, faylni papkaga joylaysiz; papka qurilmaning o‘zi emas.",
+        "Bilmagan narsangiz xato degani emas. Kursda avval ko‘rasiz, keyin xavfsiz mashqda bajarasiz, savollarda o‘zingizni tekshirasiz. Faqat darsni ochish bilan o‘rganish tugamaydi: natijani qayta ko‘rsata olish kerak."
+      ],
+      "terms": [
+        {
+          "term": "Kompyuter",
+          "meaning": "Ma’lumotni qabul qilib, qayta ishlab natija chiqaradigan qurilma.",
+          "en": "Computer",
+          "ru": "Компьютер"
+        },
+        {
+          "term": "Dastur",
+          "meaning": "Aniq vazifa bajarishga xizmat qiladigan vosita.",
+          "en": "Application",
+          "ru": "Приложение"
+        },
+        {
+          "term": "Fayl",
+          "meaning": "Nom bilan saqlangan ma’lumot.",
+          "en": "File",
+          "ru": "Файл"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "Vazifani ayting",
+          "detail": "Masalan, bir sahifalik ariza tayyorlash.",
+          "en": "Document",
+          "ru": "Документ"
+        },
+        {
+          "action": "Vosita va natijani ajrating",
+          "detail": "Matn muharriri vosita, ariza fayli natija bo‘ladi.",
+          "en": "Text editor",
+          "ru": "Текстовый редактор"
+        },
+        {
+          "action": "Natijani tekshiring",
+          "detail": "Saqlangan hujjatni qayta ochib o‘qing.",
+          "en": "Open",
+          "ru": "Открыть"
+        }
+      ],
+      "visual": {
+        "kind": "flow",
+        "title": "Ariza qanday tayyorlanadi?",
+        "labels": [
+          "Matn kiriting",
+          "Dasturda tuzating",
+          "Faylni saqlang",
+          "Qayta oching"
+        ],
+        "caption": "Har bir bosqich oldingi ishni davom ettiradi; ekranda ko‘rinishning o‘zi saqlash emas."
+      },
+      "activity": {
+        "kind": "orientation",
+        "goal": "Vazifa, vosita va natijani to‘g‘ri ajrating.",
+        "instructions": [
+          "Berilgan ishni o‘qing.",
+          "Mos vositani va saqlanadigan natijani tanlang.",
+          "Xato bo‘lsa izohga qarab qayta bajaring."
+        ],
+        "task": "Maktabga ariza tayyorlash uchun matn muharriri va hujjat faylini tanlang."
+      },
+      "examples": [
+        "Uy xarajatlarini jadvalda hisoblash.",
+        "O‘qishga kerakli ma’lumotni brauzerda topish."
+      ],
+      "assignment": {
+        "instructions": [
+          "Bugun kompyuter yordamida yengillashadigan bitta ishni yozing.",
+          "Uni uchta kichik amalga ajrating."
+        ],
+        "criteria": [
+          "Vazifa aniq.",
+          "Vosita va saqlanadigan natija farqlangan."
+        ]
+      },
+      "quiz": [
+        {
+          "prompt": "Ariza yozdingiz. Ertaga davom etish uchun hozir nima zarur?",
+          "options": [
+            "Faylni tushunarli nom bilan saqlash",
+            "Faqat oynani kattalashtirish",
+            "Ekran yorug‘ligini oshirish",
+            "Sichqonchani uzish"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Saqlangan faylni keyin qayta ochasiz.",
+            "Oyna kattaligi matnni saqlamaydi.",
+            "Yorug‘lik ishni saqlamaydi.",
+            "Qurilmani uzish ma’lumotni saqlamaydi."
+          ],
+          "id": "lesson_computer_00_01_q1"
+        },
+        {
+          "prompt": "Brauzer orqali jadval faylini yukladingiz. Qaysi biri fayl?",
+          "options": [
+            "Brauzer dasturi",
+            "Yuklangan jadval",
+            "Klaviatura",
+            "Monitor"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Brauzer faylni olishga yordam bergan dastur.",
+            "Jadval nom bilan saqlangan natija.",
+            "Klaviatura kiritish qurilmasi.",
+            "Monitor natijani ko‘rsatadigan qurilma."
+          ],
+          "id": "lesson_computer_00_01_q2"
+        },
+        {
+          "prompt": "Topshiriq ko‘pdek ko‘rindi. Qaysi boshlash usuli foydali?",
+          "options": [
+            "Hamma tugmani ketma-ket bosish",
+            "Natijani belgilab, ishni kichik qadamlarga ajratish",
+            "Faqat dars nomlarini yodlash",
+            "Faylni saqlamasdan kompyuterni o‘chirish"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Tasodifiy bosish oqibatni tushunishga yordam bermaydi.",
+            "Aniq natija har qadamni tekshirishga imkon beradi.",
+            "Nomlarni bilish amaliy ishning o‘rnini bosmaydi.",
+            "Saqlanmagan ish yo‘qolishi mumkin."
+          ],
+          "id": "lesson_computer_00_01_q3"
+        },
+        {
+          "prompt": "Faylni tayyorlaganingizni qanday isbotlaysiz?",
+          "options": [
+            "Dastur belgisini ko‘rsataman",
+            "Saqlangan faylni qayta ochaman",
+            "Faqat klaviaturaga tegaman",
+            "Dars sarlavhasini aytaman"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Belgi natijaning saqlanganini ko‘rsatmaydi.",
+            "Qayta ochish natija topilishini tekshiradi.",
+            "Tegish vazifa bajarilganini bildirmaydi.",
+            "Sarlavha amaliy natija emas."
+          ],
+          "id": "lesson_computer_00_01_q4"
+        },
+        {
+          "prompt": "Xarajatlar yig‘indisini hisoblashga qaysi vosita mos?",
+          "options": [
+            "Rasmlar papkasi",
+            "Elektron jadval",
+            "Faqat sozlamalar",
+            "Savat"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Papka hisoblash vositasi emas.",
+            "Katak va formulalar hisoblashga yordam beradi.",
+            "Sozlamalar jadval yaratmaydi.",
+            "Savat o‘chirilgan fayllar uchun."
+          ],
+          "id": "lesson_computer_00_01_q5"
+        }
+      ],
+      "summary": [
+        "Vazifani vosita va natijaga ajratdingiz.",
+        "Saqlash va qayta ochish natijani tekshiradi."
+      ],
+      "commonMistakes": [
+        "Ekranda ko‘ringan ish avtomatik saqlanadi deb o‘ylash."
+      ],
+      "reminder": "Keyingi darsda ish joyini tayyorlab, kompyuterni xavfsiz yoqasiz.",
+      "sources": [
+        "https://edu.gcfglobal.org/en/computerbasics/what-is-a-computer/1/",
+        "https://learn.microsoft.com/en-us/training/paths/explore-basic-computer-concepts/"
+      ],
+      "id": "lesson_computer_00_01",
+      "prerequisites": [],
+      "nextLessonId": "lesson_computer_00_02"
+    },
+    {
+      "title": "Kompyuter bilan ishlash: nimalardan boshlash kerak?",
+      "description": "Qulay joy tayyorlang, qurilmani yoqing va ishni to‘g‘ri yakunlang.",
+      "estimatedMinutes": 10,
+      "difficulty": "easy",
+      "objectives": [
+        "Ish joyidagi uch xavfni aniqlaydi.",
+        "Kompyuterni yoqish va xavfsiz o‘chirishni tartiblaydi."
+      ],
+      "introduction": "Kompyuterni yoqishdan oldin stol ustida suvli piyola turibdi, sim esa yo‘lakdan o‘tgan. Dastur ochishdan avval shu ikki xavfni bartaraf etamiz.",
+      "explanation": [
+        "Noutbukda ekran, klaviatura va asosiy qismlar bir korpusda. Stol kompyuterida monitor va tizim bloki alohida bo‘lishi mumkin. Monitor tugmasi faqat ekranni yoqishi mumkin; kompyuterning o‘zi ham yoqilganini tekshiring.",
+        "Qurilmani tekis, shamollatiladigan joyga qo‘ying. Havo teshiklarini yostiq yoki adyol bilan to‘smang. Suyuqlikni uzoqlashtiring, simlarni tortilmaydigan qilib joylang. Ekranni bemalol o‘qiydigan masofada tuting; ko‘z va gavdani dam oldirish uchun tanaffus qiling.",
+        "Quvvat tugmasini bir marta bosing va kuting. Ish tugagach fayllarni saqlang, Start orqali Shut down ni tanlang. Tokdan uzish yoki tugmani uzoq ushlab majburan o‘chirish oddiy yakunlash usuli emas; saqlanmagan ish yo‘qolishi mumkin."
+      ],
+      "terms": [
+        {
+          "term": "Quvvat tugmasi",
+          "meaning": "Qurilmani yoqish uchun xizmat qiladi.",
+          "en": "Power",
+          "ru": "Питание"
+        },
+        {
+          "term": "O‘chirish",
+          "meaning": "Ishni xavfsiz yakunlab quvvatni o‘chiradi.",
+          "en": "Shut down",
+          "ru": "Завершение работы"
+        },
+        {
+          "term": "Qayta ishga tushirish",
+          "meaning": "Windows yopilib qayta yuklanadi.",
+          "en": "Restart",
+          "ru": "Перезагрузка"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "Joyni tayyorlang",
+          "detail": "Suyuqlik va oyoq ostidagi simlarni chetga oling.",
+          "en": "Power cable",
+          "ru": "Кабель питания"
+        },
+        {
+          "action": "Quvvat tugmasini bosing",
+          "detail": "Birinchi yuklanishga vaqt bering.",
+          "en": "Power",
+          "ru": "Питание"
+        },
+        {
+          "action": "Ishni saqlang va yoping",
+          "detail": "Start → Power → Shut down.",
+          "en": "Start → Power → Shut down",
+          "ru": "Пуск → Питание → Завершение работы"
+        }
+      ],
+      "visual": {
+        "kind": "flow",
+        "title": "Xavfsiz ish aylanishi",
+        "labels": [
+          "Joyni tekshiring",
+          "Bir marta yoqing",
+          "Ishni saqlang",
+          "Menyu orqali o‘chiring"
+        ],
+        "caption": "Saqlash o‘chirishdan oldin bajariladi."
+      },
+      "activity": {
+        "kind": "orientation",
+        "goal": "Xavfsiz ishga tayyorgarlik tartibini bajaring.",
+        "instructions": [
+          "Xavfli joylarni ajrating.",
+          "Yoqish va tugatish amallarini tartiblang.",
+          "Natijani tekshiring va qayta boshlang."
+        ],
+        "task": "Suyuqlikni uzoqlashtiring, kompyuterni yoqing, ishni saqlang va Shut down tanlang."
+      },
+      "examples": [
+        "Kutubxona kompyuterida ish tugagach akkauntdan chiqing.",
+        "Noutbukni ko‘rpa ustida ishlatish havo yo‘lini to‘sishi mumkin."
+      ],
+      "assignment": {
+        "instructions": [
+          "O‘z ish joyingizni ko‘zdan kechiring.",
+          "Uch xavfsiz shartni ayting.",
+          "Menyudan o‘chirish tartibini ko‘rsating."
+        ],
+        "criteria": [
+          "Suyuqlik va simlar xavfsiz.",
+          "Havo yo‘llari ochiq.",
+          "Fayl saqlangandan so‘ng o‘chirilgan."
+        ]
+      },
+      "quiz": [
+        {
+          "prompt": "Monitor yondi, lekin tasvir yo‘q. Birinchi tekshiruv nima?",
+          "options": [
+            "Tizim bloki yoqilganini va tasvir kabeli mahkam ulanganini tekshirish",
+            "Monitor yorqinligini maksimal qilish",
+            "Darhol Windowsni qayta o‘rnatish",
+            "Quvvat tugmasini uzoq ushlab kompyuterni majburan o‘chirish"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Monitor va tizim bloki alohida yoqilishi mumkin; kabel uzilgan bo‘lsa, tasvir uzatilmaydi.",
+            "Yorqinlik tasvir yo‘qligida yordam bermaydi; avval signal va ulanishni tekshiring.",
+            "Operatsion tizimni qayta o‘rnatishdan oldin oddiy quvvat va kabel sabablarini tekshiring.",
+            "Majburiy o‘chirish saqlanmagan ishni yo‘qotishi mumkin va tasvir aloqasini aniqlamaydi."
+          ],
+          "id": "lesson_computer_00_02_q1"
+        },
+        {
+          "prompt": "Ish tugadi, hujjat saqlanmagan. To‘g‘ri tartib?",
+          "options": [
+            "Tokni uzish → saqlash",
+            "Saqlash → Start → Shut down",
+            "Faqat ekran tugmasi",
+            "Quvvat tugmasini uzoq ushlash"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Tok uzilgach ishni saqlay olmaysiz.",
+            "Avval natijani saqlab, keyin tizimni yoping.",
+            "Monitor o‘chishi Windowsni yopmaydi.",
+            "Majburiy o‘chirishda ish yo‘qolishi mumkin."
+          ],
+          "id": "lesson_computer_00_02_q2"
+        },
+        {
+          "prompt": "Noutbuk issiq. U ko‘rpa ustida turibdi. Nima qilasiz?",
+          "options": [
+            "Teshiklarini yopaman",
+            "Tekis qattiq joyga qo‘yaman",
+            "Ustiga suv sepaman",
+            "Simini kuch bilan tortaman"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "To‘silgan havo yo‘li sovitishni yomonlashtiradi.",
+            "Ochiq havo yo‘li sovitishga yordam beradi.",
+            "Suv elektr qurilmasi uchun xavfli.",
+            "Sim yoki ulagich shikastlanishi mumkin."
+          ],
+          "id": "lesson_computer_00_02_q3"
+        },
+        {
+          "prompt": "Restart nimani bajaradi?",
+          "options": [
+            "Faqat monitorni xiralashtiradi",
+            "Tizimni yopib qayta ishga tushiradi",
+            "Barcha fayllarni albatta o‘chiradi",
+            "Faqat tovushni o‘zgartiradi"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Bu ekran sozlamasi emas.",
+            "Yangilashdan keyin ham qayta yuklash kerak bo‘lishi mumkin.",
+            "Oddiy qayta yuklash shaxsiy fayllarni o‘chirish amali emas.",
+            "Ovoz alohida sozlanadi."
+          ],
+          "id": "lesson_computer_00_02_q4"
+        },
+        {
+          "prompt": "Umumiy kompyuterda ishni tugatdingiz. Yana nima kerak?",
+          "options": [
+            "Akkauntdan chiqish",
+            "Parolni yoniga yozib qoldirish",
+            "Shaxsiy faylni ish stolida qoldirish",
+            "Brauzerni ochiq qoldirish"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Keyingi odam akkauntingizdan foydalana olmaydi.",
+            "Boshqa odam parolingizni olishi mumkin.",
+            "Shaxsiy ma’lumot boshqalarga ko‘rinadi.",
+            "Ochiq sessiya boshqalarga kirish berishi mumkin."
+          ],
+          "id": "lesson_computer_00_02_q5"
+        }
+      ],
+      "summary": [
+        "Yoqishdan avval joy xavfsizligini tekshirasiz.",
+        "Saqlab, menyudan o‘chirasiz."
+      ],
+      "commonMistakes": [
+        "Monitorni o‘chirishni kompyuterni o‘chirish deb hisoblash."
+      ],
+      "reminder": "Keyingi modulda tashqi va ichki qurilmalarni ajratasiz.",
+      "sources": [
+        "https://edu.gcfglobal.org/en/basic-computer-skills/getting-started-with-your-first-computer/1/",
+        "https://support.microsoft.com/en-us/windows/experience/power-battery/shut-down-sleep-or-hibernate-your-pc"
+      ],
+      "id": "lesson_computer_00_02",
+      "prerequisites": [
+        "lesson_computer_00_01"
+      ],
+      "nextLessonId": "lesson_computer_01_01"
+    }
+  ]
+}

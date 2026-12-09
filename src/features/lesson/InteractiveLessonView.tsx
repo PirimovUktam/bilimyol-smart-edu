@@ -46,6 +46,8 @@ import { Modal } from '@/presentation/components/Modal';
 import { TutorConversation } from '@/features/ai-tutor/YolchiAIChatView';
 import { clearLessonPosition, readLessonPosition, saveLessonPosition } from './readingPosition';
 import { DictionaryLookup } from '@/features/dictionary/DictionaryLookup';
+import { ComputerLiteracyActivity } from './ComputerLiteracyActivity';
+import { ComputerLiteracyVisual } from './ComputerLiteracyVisual';
 
 function hashString(value: string): number {
   let h = 2166136261;
@@ -80,12 +82,14 @@ interface InteractiveLessonViewProps {
   lessonId: string;
   onFinish: () => void;
   onBackToRoadmap: () => void;
+  onStartLesson?: (lessonId: string) => void;
 }
 
 export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
   lessonId,
   onFinish,
   onBackToRoadmap,
+  onStartLesson,
 }) => {
   const { language, t } = useTranslation();
   const { activeCourse, activeCourseSkills } = useCourseStore();
@@ -130,6 +134,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
   const [checkedRubricIds, setCheckedRubricIds] = useState<string[]>([]);
   const [localInputError, setLocalInputError] = useState<string | null>(null);
   const [hasSubmittedCurrent, setHasSubmittedCurrent] = useState<boolean>(false);
+  const [completedComputerActivityIds, setCompletedComputerActivityIds] = useState<string[]>([]);
   const [help, setHelp] = useState<'tutor' | 'dictionary' | null>(null);
   const restoredSessionKey = useRef<string | null>(null);
   const textInputRef = useRef<HTMLInputElement | null>(null);
@@ -147,6 +152,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     setCheckedRubricIds([]);
     setLocalInputError(null);
     setHasSubmittedCurrent(false);
+    setCompletedComputerActivityIds([]);
     // Leaving the lesson invalidates pending completion/profile work as well
     // as answer evaluation, even when no other lesson is opened next.
     return () => clearSession();
@@ -188,6 +194,10 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
   }, [account, currentLesson, lessonSessionId, lessonId, activeCourse?.id, currentStepIndex, isCompleted, goToStep]);
 
   const currentStep = currentLesson?.steps[currentStepIndex];
+  const supportsComputerLessonNavigation = activeCourse?.id === 'course_computer_literacy_01';
+  const computerActivityComplete = Boolean(currentStep && completedComputerActivityIds.includes(currentStep.id));
+  const canOpenComputerStep = (index: number) => !currentLesson?.steps.some((step, stepIndex) =>
+    stepIndex < index && step.computerActivity && !completedComputerActivityIds.includes(step.id));
   const interactiveQ = currentStep?.interactiveQuestion;
 
   const shuffledRightPairs = useMemo<WordMatchPair[]>(() => {
@@ -474,6 +484,12 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     name: activeCourseSkills.find((skill) => skill.id === currentLesson.skillId)?.name ?? localizedLessonTitle,
     score: savedScore,
   };
+  const courseLessonIndex = activeCourse.lessons.indexOf(currentLesson.id);
+  const previousLessonId = courseLessonIndex > 0 ? activeCourse.lessons[courseLessonIndex - 1] : undefined;
+  const nextLessonId = courseLessonIndex >= 0 ? activeCourse.lessons[courseLessonIndex + 1] : undefined;
+  const canOpenNextComputerLesson = supportsComputerLessonNavigation && Boolean(
+    nextLessonId && profile?.completedLessonIds.includes(currentLesson.id),
+  );
 
   return (
     <div className="learning-page max-w-240! space-y-3 sm:space-y-4">
@@ -496,8 +512,26 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
 
       <PageHeader title={localizedLessonTitle} eyebrow={activeCourse.title}
         description={localizedLessonSummary === localizedStepContent ? undefined : localizedLessonSummary}
-        action={<Button variant="outline" size="sm" onClick={onBackToRoadmap}
-          leftIcon={<ArrowLeft aria-hidden="true" className="size-4" />} className="min-h-11">{t('lesson.backPath')}</Button>} />
+        action={<div className="flex flex-wrap gap-2">
+          {supportsComputerLessonNavigation && previousLessonId && onStartLesson && <Button variant="outline" size="sm" onClick={() => onStartLesson(previousLessonId)}
+            leftIcon={<ArrowLeft aria-hidden="true" className="size-4" />} className="min-h-11">Oldingi dars</Button>}
+          {canOpenNextComputerLesson && nextLessonId && onStartLesson && <Button variant="primary" size="sm" onClick={() => onStartLesson(nextLessonId)}
+            rightIcon={<ArrowRight aria-hidden="true" className="size-4" />} className="min-h-11">Keyingi dars</Button>}
+          <Button variant="outline" size="sm" onClick={onBackToRoadmap}
+            leftIcon={<ArrowLeft aria-hidden="true" className="size-4" />} className="min-h-11">{t('lesson.backPath')}</Button>
+        </div>} />
+      {currentLesson.computerContent && currentStepIndex === 0 && (
+        <section className="space-y-3 rounded-2xl border border-hairline bg-paper p-4 sm:p-5" aria-labelledby="computer-lesson-objectives">
+          <div><p className="text-xs font-semibold text-slatefine">{currentLesson.computerContent.moduleTitle}</p><h2 id="computer-lesson-objectives" className="text-base font-bold text-ink">Darsdan keyingi maqsadlar</h2></div>
+          <ul className="space-y-1.5 text-sm text-graphite">{currentLesson.computerContent.objectives.map((objective) => <li key={objective} className="flex gap-2"><CheckCircle2 aria-hidden="true" className="mt-0.5 size-4 shrink-0 text-brand" />{objective}</li>)}</ul>
+          <details><summary className="min-h-11 cursor-pointer py-2 text-sm font-semibold text-brand-dark">Asosiy atamalar ({currentLesson.computerContent.terms.length})</summary>
+            <dl className="grid gap-2 sm:grid-cols-2">{currentLesson.computerContent.terms.map((term) => <div key={`${term.term}-${term.en}`} className="rounded-lg bg-canvas p-3"><dt className="font-semibold text-ink">{term.term}</dt><dd className="mt-1 text-sm text-graphite">{term.meaning}</dd><dd className="mt-1 text-xs text-slatefine">EN: {term.en} · RU: {term.ru}</dd></div>)}</dl>
+          </details>
+          <details><summary className="min-h-11 cursor-pointer py-2 text-sm font-semibold text-brand-dark">Dars manbalari ({currentLesson.computerContent.sources.length})</summary>
+            <ul className="space-y-1 text-sm">{currentLesson.computerContent.sources.map((source) => <li key={source}><a href={source} target="_blank" rel="noreferrer" className="break-all text-brand underline underline-offset-2">{source}</a></li>)}</ul>
+          </details>
+        </section>
+      )}
       <div role="group" aria-label={t('lesson.help')} className="flex flex-wrap items-center gap-x-2 gap-y-1 border-y border-hairline py-1">
         <span className="sr-only">
           <Sparkles aria-hidden="true" className="size-4 text-brand" />{t('lesson.help')}</span>
@@ -523,6 +557,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
               key={st.id}
               aria-current={isActive ? 'step' : undefined}
               onClick={() => goToStep(idx)}
+              disabled={idx > currentStepIndex && !canOpenComputerStep(idx)}
               className={`flex min-h-11 shrink-0 items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-bold transition-all cursor-pointer border ${
                 isActive
                   ? 'border-brand bg-brand/10 text-brand-dark'
@@ -569,6 +604,15 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
             {currentStep.media && (
               <LessonMediaPlayer media={currentStep.media} accountId={account?.id} lessonId={currentLesson.id} />
             )}
+
+            {currentStep.computerVisual && <ComputerLiteracyVisual visual={currentStep.computerVisual} lessonId={currentLesson.id} />}
+            {currentStep.computerActivity && <ComputerLiteracyActivity
+              key={`${currentLesson.id}-${currentStep.id}`}
+              activity={currentStep.computerActivity}
+              lessonId={currentLesson.id}
+              onComplete={() => setCompletedComputerActivityIds((ids) => ids.includes(currentStep.id) ? ids : [...ids, currentStep.id])}
+              onReset={() => setCompletedComputerActivityIds((ids) => ids.filter((id) => id !== currentStep.id))}
+            />}
 
             {/* Highlights */}
             {localizedHighlights && localizedHighlights.length > 0 && (
@@ -1232,7 +1276,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                   variant="primary"
                   size="md"
                   onClick={nextStep}
-                  disabled={isCompletingLesson || isEvaluatingAnswer || isCompleted}
+                  disabled={isCompletingLesson || isEvaluatingAnswer || isCompleted || Boolean(currentStep.computerActivity && !computerActivityComplete)}
                   isLoading={isCompletingLesson}
                   aria-busy={isCompletingLesson}
                   rightIcon={<ArrowRight className="w-5 h-5" />}
@@ -1289,6 +1333,10 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
         lessonTitle={localizedLessonTitle}
         skill={completedSkill}
         mastery={currentLesson.requiresMastery}
+        onNextLesson={canOpenNextComputerLesson && nextLessonId && onStartLesson ? () => {
+          useLessonStore.getState().resetLessonState();
+          onStartLesson(nextLessonId);
+        } : undefined}
         onProceedToNext={() => {
           useLessonStore.getState().resetLessonState();
           onFinish();

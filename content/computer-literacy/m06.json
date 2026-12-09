@@ -1,0 +1,1034 @@
+{
+  "id": "computer_m06",
+  "title": "Internet va brauzerdan foydalanish",
+  "lessons": [
+    {
+      "title": "Internet nima? Wi-Fi, router va internet aloqasi",
+      "description": "Uy yoki maktab tarmog‘i qanday qilib internetga ulanadi va uzilishda nimalarni tekshirish kerakligini bilib oling.",
+      "estimatedMinutes": 9,
+      "difficulty": "easy",
+      "objectives": [
+        "Internet, Wi-Fi va router vazifalarini misolda farqlaydi.",
+        "Ulanish uzilganda xavfsiz uch bosqichli tekshiruvni bajaradi.",
+        "Wi-Fi parolini faqat ishonchli tarmoq egasidan oladi."
+      ],
+      "introduction": "Uyda telefon Wi-Fi ga ulangan, lekin sayt ochilmayapti. Bu holatda Wi-Fi belgisi internetning o‘zi ishlayotganini kafolatlamaydi. Ulanishning qaysi qismi uzilganini bosqichma-bosqich ajratamiz.",
+      "explanation": [
+        "Internet — dunyodagi ko‘plab tarmoqlarni bog‘lab, qurilmalar o‘rtasida ma’lumot almashishga imkon beradigan aloqa tizimi. Saytni ochganingizda so‘rov qurilmangizdan tarmoq orqali xizmat ko‘rsatuvchi kompyuterga boradi, javob esa qaytadi.",
+        "Wi-Fi qurilmangizni yaqin atrofdagi routerga simsiz ulaydi. Router uy ichidagi telefon, noutbuk va boshqa qurilmalar uchun tarmoqni boshqaradi. Modem yoki optik terminal provayder tarmog‘i bilan aloqani ta’minlashi mumkin; ayrim qurilmalarda modem va router bitta qutida bo‘ladi.",
+        "Wi-Fi ga ulangan bo‘lish internetga chiqish bor degani emas. Router provayder tarmog‘idan uzilgan, xizmat vaqtincha ishlamayotgan yoki faqat bitta qurilmada muammo bo‘lishi mumkin. Avval boshqa sayt yoki boshqa qurilmani tekshiring, keyin Wi-Fi ni o‘chirib-yoqing; routerdagi simlarni tortmang va sozlamani o‘zgartirishdan oldin tarmoq egasidan so‘rang."
+      ],
+      "terms": [
+        {
+          "term": "Internet",
+          "meaning": "Tarmoqlarni birlashtirib, qurilmalar orasida ma’lumot almashish imkonini beradigan global tizim.",
+          "en": "Internet",
+          "ru": "Интернет"
+        },
+        {
+          "term": "Wi-Fi",
+          "meaning": "Qurilmani yaqin routerga simsiz ulash usuli.",
+          "en": "Wi-Fi",
+          "ru": "Wi-Fi"
+        },
+        {
+          "term": "Router",
+          "meaning": "Mahalliy tarmoqdagi qurilmalar orasida trafikni yo‘naltiradigan qurilma.",
+          "en": "Router",
+          "ru": "Маршрутизатор"
+        },
+        {
+          "term": "Internet provayderi",
+          "meaning": "Uy yoki tashkilot tarmog‘ini internetga ulaydigan xizmat ko‘rsatuvchi.",
+          "en": "Internet service provider",
+          "ru": "Интернет-провайдер"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "Wi-Fi tarmog‘ini tekshiring",
+          "detail": "Windows 11 da pastki o‘ngdagi tarmoq belgisini bosing, Wi-Fi yoqilganini va tanlangan tarmoq nomini ko‘ring. Tarmoq nomi o‘zingiz kutgan nom bo‘lsin.",
+          "en": "Network and Internet settings",
+          "ru": "Параметры сети и Интернет"
+        },
+        {
+          "action": "Ulanish ko‘lamini solishtiring",
+          "detail": "Bir xil routerga ulangan boshqa qurilmada tanish saytni oching. Boshqa qurilma ishlasa, muammo noutbuk sozlamasida bo‘lishi mumkin.",
+          "en": "Connected",
+          "ru": "Подключено"
+        },
+        {
+          "action": "Xavfsiz qayta tekshiring",
+          "detail": "Wi-Fi ni bir marta uzib qayta ulang. Hali ham ishlamasa, tarmoq egasi yoki provayderga xabar bering; noma’lum tarmoqqa parolni sinab ko‘rmang.",
+          "en": "Disconnect / Connect",
+          "ru": "Отключить / Подключить"
+        }
+      ],
+      "visual": {
+        "kind": "flow",
+        "title": "Sayt so‘rovi qanday boradi?",
+        "labels": [
+          "Noutbuk",
+          "Wi-Fi radio aloqasi",
+          "Router / modem",
+          "Provayder tarmog‘i",
+          "Veb-sayt"
+        ],
+        "caption": "Wi-Fi qurilmani routerga olib boradi; router va provayder orqali internet xizmati bilan aloqa davom etadi. Bitta bosqichdagi uzilish saytni ochmasligi mumkin."
+      },
+      "activity": {
+        "kind": "troubleshooting",
+        "goal": "Muammoni Wi-Fi, bitta qurilma yoki provayder bilan bog‘liqligiga qarab ajrating.",
+        "instructions": [
+          "Vaziyat kartasida qaysi qurilmalar ishlayotganini o‘qing.",
+          "Avval xavfsiz va qaytariladigan tekshiruvni tanlang.",
+          "Javob sababini tekshirib, yangi vaziyatni qayta sinang."
+        ],
+        "task": "Simulyatsiyada Wi-Fi belgisi bor, ammo hech qaysi qurilmada sayt ochilmaydi. Router simlarini uzmasdan keyingi eng yaxshi qadamni tanlang."
+      },
+      "examples": [
+        "O‘quv markazidagi Wi-Fi ishlamasa, tarmoq nomi va parolni administrator bilan tekshiring.",
+        "Telefon hotspot i noutbukni internetga ulashi mumkin, lekin mobil trafik sarflanishi mumkin."
+      ],
+      "assignment": {
+        "instructions": [
+          "Internetga ulanadigan qurilmangizda tarmoq nomini ko‘ring; parolni yozmang yoki ulashmang.",
+          "Boshqa qurilma yoki sayt bilan solishtirishning xavfsiz tartibini ayting.",
+          "Muammo davom etsa, kimdan yordam so‘rashingizni belgilang."
+        ],
+        "criteria": [
+          "Wi-Fi ni internet xizmati bilan aralashtirmaydi.",
+          "Avval bitta qurilma yoki barcha qurilmalar muammosini farqlaydi.",
+          "Parolni oshkor qilmay, tarmoq egasi/provayderga murojaat qiladi."
+        ]
+      },
+      "quiz": [
+        {
+          "id": "q_lesson_computer_06_01_01",
+          "prompt": "Noutbuk Wi-Fi tarmog‘iga ulangan, lekin hech bir sayt ochilmayapti. Boshqa telefon ham shu routerda ishlamayapti. Qaysi xulosa eng asosli?",
+          "options": [
+            "Noutbuk klaviaturasi buzilgan",
+            "Har bir sayt alohida parol so‘raydi",
+            "Wi-Fi aloqasi bor, internet chiqishi yoki provayder aloqasi uzilgan bo‘lishi mumkin",
+            "Wi-Fi belgisi barcha saytlar ishlayotganini tasdiqlaydi"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Klaviatura saytga ulanishni boshqarmaydi.",
+            "Saytlar odatda har bir kirishda Wi-Fi parolini so‘ramaydi.",
+            "To‘g‘ri: bir nechta qurilmadagi bir xil holat routerdan keyingi aloqani tekshirishga undaydi.",
+            "Wi-Fi belgisi faqat mahalliy simsiz ulanishni bildiradi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_06_01_02",
+          "prompt": "Noutbukda sayt ochilmaydi, ammo shu Wi-Fi dagi telefon ochadi. Nima qilish ma’qul?",
+          "options": [
+            "Avval noutbukning Wi-Fi holati va boshqa saytni tekshirish",
+            "Router simini darhol sug‘urish",
+            "Wi-Fi parolini ijtimoiy tarmoqqa joylash",
+            "Barcha qurilmalarda internet uzilgan deb xulosa qilish"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "To‘g‘ri: boshqa qurilma ishlayotgani tekshiruvni noutbuk tomondan boshlashga asos beradi.",
+            "Simni uzish muammoni kuchaytirishi va boshqalarning aloqasini uzishi mumkin.",
+            "Parolni oshkor qilish xavfsizlikka zarar yetkazadi.",
+            "Telefon ishlayotgani barcha qurilmalar uzilgan degan xulosaga zid."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_06_01_03",
+          "prompt": "Do‘stingiz Wi-Fi belgisi bilan internetni bir xil narsa deb aytdi. Qanday izohlaysiz?",
+          "options": [
+            "Wi-Fi faqat printerga rasm yuboradi",
+            "Router internetni faqat elektrsiz tarqatadi",
+            "Wi-Fi belgisi brauzerning ochiqligini bildiradi",
+            "Wi-Fi qurilmani routerga ulaydi; internetga chiqish yana router va provayder aloqasiga bog‘liq"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Wi-Fi faqat printerga xos emas, ko‘plab qurilmalarni ulaydi.",
+            "Router ishlashi uchun odatda elektr quvvati kerak.",
+            "Belgi brauzer holatini emas, tarmoq ulanishini ko‘rsatadi.",
+            "To‘g‘ri: simsiz mahalliy aloqa va provayderga chiqish alohida bosqichlar."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_06_01_04",
+          "prompt": "Noma’lum kafe Wi-Fi si ulanish uchun parol so‘rayapti. Xavfsiz qadam qaysi?",
+          "options": [
+            "Yaqin tarmoqlarning hammasiga bir parolni sinab ko‘rish",
+            "Xodimdan rasmiy tarmoq nomi va parolini so‘rash",
+            "Shaxsiy akkaunt parolini Wi-Fi oynasiga yozish",
+            "Router boshqaruv sahifasini qidirish"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Taxmin qilish hisob ma’lumotlarini noma’lum tarmoqqa yuborishi mumkin.",
+            "To‘g‘ri: tarmoqni egasi yoki xodim tasdiqlashi kerak.",
+            "Akkaunt paroli Wi-Fi paroli o‘rniga kiritilmaydi.",
+            "Router boshqaruvi oddiy mehmon ulanishi uchun kerak emas."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_06_01_05",
+          "prompt": "Internet uzildi. Qaysi tekshiruv ketma-ketligi xavfsiz va foydali?",
+          "options": [
+            "Router simini tortish → noma’lum sozlamalarni bosish → kutish",
+            "Faqat noutbukni qayta-qayta o‘chirish",
+            "Tarmoq belgisi → boshqa sayt yoki qurilma → tarmoq egasi/provayder",
+            "Parolni hammaga yuborish → yangi tarmoq qidirish"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Sim va noma’lum sozlamalar boshqalarning aloqasini ham buzishi mumkin.",
+            "Qayta o‘chirish sababni topmaydi va saqlanmagan ishni yo‘qotishi mumkin.",
+            "To‘g‘ri: bu ketma-ketlik uzilish qayerda ekanini aniqlaydi va xavfsiz yordamga olib boradi.",
+            "Parolni ulashish tarmoq xavfsizligini pasaytiradi."
+          ]
+        }
+      ],
+      "summary": [
+        "Wi-Fi qurilmani routerga bog‘laydi; internet xizmati provayder orqali davom etadi.",
+        "Bir qurilmami yoki hammasimi, solishtirib keyingi qadamni tanlang."
+      ],
+      "commonMistakes": [
+        "Wi-Fi belgisi ko‘rinishini internet borligining isboti deb olish.",
+        "Muammoni hal qilish uchun router simlarini tortish."
+      ],
+      "reminder": "Keyingi darsda internetga chiqish uchun ishlatiladigan brauzerni ko‘rasiz.",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/manage-wi-fi-networks-in-windows-1f881677-b569-0cd5-010d-e3cd3579d263"
+      ],
+      "id": "lesson_computer_06_01",
+      "prerequisites": [
+        "lesson_computer_05_04"
+      ],
+      "nextLessonId": "lesson_computer_06_02"
+    },
+    {
+      "title": "Brauzer nima? Chrome, Edge va Firefox bilan tanishish",
+      "description": "Brauzer, sayt, tab va manzil satrini farqlab, bir nechta sahifada tartibli ishlang.",
+      "estimatedMinutes": 9,
+      "difficulty": "easy",
+      "objectives": [
+        "Brauzerning vazifasini operatsion tizim va qidiruv tizimidan farqlaydi.",
+        "Manzil satri, tab va orqaga tugmasidan foydalanadi.",
+        "Umumiy kompyuterda shaxsiy sessiyani yopadi."
+      ],
+      "introduction": "Onlayn darsga kirish uchun Chrome belgisini bosdingiz. Brauzer saytni ko‘rsatadi; sayt va Google qidiruvi esa brauzerning o‘zi emas. Ularni ajratib olsak, kerakli oynani tez topamiz.",
+      "explanation": [
+        "Brauzer — veb-sahifalarni ochib ko‘rsatadigan dastur. Microsoft Edge, Google Chrome va Mozilla Firefox keng tarqalgan brauzerlardir. Windows bilan Edge kelishi Chrome yoki Firefox hamma kompyuterda o‘rnatilgan degani emas.",
+        "Yuqoridagi manzil satriga sayt manzilini yozishingiz yoki qidiruv so‘zini kiritishingiz mumkin. Tab — bitta brauzer oynasidagi alohida sahifa. Tablar ko‘paysa, sarlavha yoki belgi orqali kerakli sahifani tanlang; yangi tabni Ctrl+T bilan ochish mumkin.",
+        "Orqaga va oldinga tugmalari hozirgi tabning ko‘rgan sahifalari bo‘ylab yuradi. Yangilash sahifani qayta so‘raydi; u saqlanmagan shaklni yubormasligi mumkin. Umumiy kompyuterda akkauntdan chiqish va brauzerni yopish muhim, chunki tabni yopishning o‘zi har doim akkauntdan chiqarmaydi."
+      ],
+      "terms": [
+        {
+          "term": "Brauzer",
+          "meaning": "Veb-sahifalarni ochib ko‘rsatadigan dastur.",
+          "en": "Web browser",
+          "ru": "Веб-браузер"
+        },
+        {
+          "term": "Tab",
+          "meaning": "Brauzer oynasida alohida ochilgan sahifa.",
+          "en": "Tab",
+          "ru": "Вкладка"
+        },
+        {
+          "term": "Manzil satri",
+          "meaning": "Sayt manzilini yoki qidiruv so‘zini kiritadigan maydon.",
+          "en": "Address bar",
+          "ru": "Адресная строка"
+        },
+        {
+          "term": "Qidiruv tizimi",
+          "meaning": "So‘rovga mos veb-sahifalarni topib natija ko‘rsatadigan xizmat.",
+          "en": "Search engine",
+          "ru": "Поисковая система"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "Brauzerni oching",
+          "detail": "Start / Пуск / Boshlash menyusidan o‘rnatilgan Edge, Chrome yoki Firefox ni tanlang. Belgining nomini tekshiring.",
+          "en": "Microsoft Edge",
+          "ru": "Microsoft Edge"
+        },
+        {
+          "action": "Yangi tab yarating",
+          "detail": "Ctrl+T ni bosing yoki tab yonidagi plus belgisini tanlang. Bir tabda darsni, boshqasida lug‘atni ochish mumkin.",
+          "en": "New tab",
+          "ru": "Новая вкладка"
+        },
+        {
+          "action": "Sahifalar orasida yuring",
+          "detail": "Orqaga tugmasi bilan oldingi sahifaga qayting; umumiy qurilmada akkaunt menyusidan Sign out/Выйти ni tanlang.",
+          "en": "Back / Sign out",
+          "ru": "Назад / Выйти"
+        }
+      ],
+      "visual": {
+        "kind": "diagram",
+        "title": "Brauzer oynasining asosiy qismlari",
+        "labels": [
+          "Tablar",
+          "Orqaga / oldinga",
+          "Manzil satri",
+          "Yangilash",
+          "Veb-sahifa mazmuni"
+        ],
+        "caption": "Brauzer bu oynani boshqaradi. Qidiruv tizimi esa sahifa ichida ishlashi mumkin bo‘lgan xizmatdir."
+      },
+      "activity": {
+        "kind": "browser",
+        "goal": "Oynadagi kerakli boshqaruvni tanlab, dars sahifasiga qayting.",
+        "instructions": [
+          "Simulyatsiyadagi belgilarga qarang.",
+          "Yangi tab ochish, manzil yozish va orqaga qaytish amallarini bajaring.",
+          "Sessiyani yopish uchun akkauntdan chiqish va tab yopish farqini ayting."
+        ],
+        "task": "Bir tabda maktab sayti, ikkinchisida lug‘atni oching; birinchi tabga qayting va umumiy kompyuterda xavfsiz chiqishni tanlang."
+      },
+      "examples": [
+        "Bir tabda bank sayti ochiq bo‘lsa, begona umumiy kompyuterda ishingiz tugagach akkauntdan chiqing.",
+        "Brauzer almashganda saytlar va parollar sinxronlashishi faqat akkauntga kirilganida va sozlama yoqilganida sodir bo‘lishi mumkin."
+      ],
+      "assignment": {
+        "instructions": [
+          "O‘zingiz ishlatadigan qurilmada o‘rnatilgan brauzer nomini toping.",
+          "Yangi tab ochib, manzil satri orqali tanish rasmiy saytga kiring.",
+          "Umumiy qurilmada shaxsiy akkauntni qanday yopishni izohlang."
+        ],
+        "criteria": [
+          "Brauzer, sayt va qidiruv tizimini farqlaydi.",
+          "Tab va manzil satrini maqsadiga mos ishlatadi.",
+          "Tab yopish va akkauntdan chiqish farqini biladi."
+        ]
+      },
+      "quiz": [
+        {
+          "id": "q_lesson_computer_06_02_01",
+          "prompt": "Kompyuterda Firefox ochildi. Bu qaysi turdagi dastur?",
+          "options": [
+            "Qidiruv tizimi",
+            "Operatsion tizim",
+            "Wi-Fi router",
+            "Brauzer"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Google Search kabi xizmat qidiruv tizimi bo‘ladi.",
+            "Windows operatsion tizim, Firefox esa uning ichida ishlaydigan dastur.",
+            "Router tarmoq qurilmasi.",
+            "To‘g‘ri: Firefox veb-sahifalarni ochadigan brauzer."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_06_02_02",
+          "prompt": "Bir tabda maktab portali, ikkinchisida lug‘at turibdi. Maktab portaliga qaytishning to‘g‘ri usuli?",
+          "options": [
+            "Har safar kompyuterni o‘chirib yoqish",
+            "Maktab portali yozilgan tabni tanlash",
+            "Wi-Fi parolini qayta yozish",
+            "Qidiruv tizimini o‘chirib tashlash"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Kompyuterni qayta yoqish ortiqcha va saqlanmagan ishni xavfga qo‘yadi.",
+            "To‘g‘ri: tablar shu oynadagi sahifalar orasida almashadi.",
+            "Sahifalar orasida almashish uchun Wi-Fi paroli kerak emas.",
+            "Qidiruv tizimini o‘chirish tabga qaytarmaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_06_02_03",
+          "prompt": "Manzil satriga “Edge” deb yozib, Enter bosdingiz. Nima ehtimoliy natija?",
+          "options": [
+            "Kompyuter avtomatik Edge ni o‘chiradi",
+            "Router qayta ishga tushadi",
+            "Brauzer qidiruv so‘rovini yuborishi mumkin",
+            "Yangi Windows akkaunti yaratiladi"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "So‘z yozish dastur o‘chirish buyrug‘i emas.",
+            "Manzil satri router boshqaruvi emas.",
+            "To‘g‘ri: manzil satri qidiruv so‘zlarini ham qabul qilishi mumkin.",
+            "Bu amal foydalanuvchi akkauntini yaratmaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_06_02_04",
+          "prompt": "Kutubxona kompyuterida elektron pochtani ochdingiz. Ish tugadi, lekin tabni shunchaki yopdingiz. Qaysi qadam xavfsizroq?",
+          "options": [
+            "Pochta akkauntidan Sign out qilib, so‘ng tabni yopish",
+            "Tabni ochiq qoldirish",
+            "Parolni brauzerga yozib qoldirish",
+            "Faqat sahifani yangilash"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "To‘g‘ri: chiqish sessiyani tugatishga yordam beradi; keyin tabni yopish kerak.",
+            "Ochiq sessiya keyingi foydalanuvchiga akkauntni ko‘rsatishi mumkin.",
+            "Parolni saqlash yoki qoldirish umumiy qurilmada xavfli.",
+            "Yangilash sessiyadan chiqarmaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_06_02_05",
+          "prompt": "Brauzer va qidiruv tizimi qanday farq qiladi?",
+          "options": [
+            "Brauzer Wi-Fi router; qidiruv tizimi klaviatura",
+            "Ikkalasi faqat Windows sozlamalari",
+            "Qidiruv tizimi kompyuterning xotirasi",
+            "Brauzer sahifani ko‘rsatadi; qidiruv tizimi so‘rovga mos sahifalarni topadi"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Router va klaviatura bu ikki xizmatning ta’rifi emas.",
+            "Windows sozlamalari veb qidiruv emas.",
+            "Qidiruv xizmati kompyuter RAM i emas.",
+            "To‘g‘ri: vazifalari turlicha, qidiruv tizimiga brauzer orqali kiriladi."
+          ]
+        }
+      ],
+      "summary": [
+        "Brauzer saytni ochadi; qidiruv tizimi kerakli sahifalarni topishga yordam beradi.",
+        "Tablar, manzil satri, orqaga tugmasi va akkauntdan chiqishning vazifasini farqlang."
+      ],
+      "commonMistakes": [
+        "Chrome, Google Search va internetni bitta narsa deb o‘ylash.",
+        "Umumiy kompyuterda faqat tabni yopib, akkaunt ochiq qolganini unutish."
+      ],
+      "reminder": "Keyingi darsda manzil satrida ko‘rinadigan URL ni o‘qishni o‘rganasiz.",
+      "sources": [
+        "https://support.google.com/chrome/answer/157179?hl=en",
+        "https://support.microsoft.com/en-us/microsoft-edge"
+      ],
+      "id": "lesson_computer_06_02",
+      "prerequisites": [
+        "lesson_computer_06_01"
+      ],
+      "nextLessonId": "lesson_computer_06_03"
+    },
+    {
+      "title": "Sayt manzili, URL va qidiruv tizimlari",
+      "description": "URL ning muhim qismlarini ko‘rib, qidiruv natijasida haqiqiy domenni tekshiring.",
+      "estimatedMinutes": 10,
+      "difficulty": "easy",
+      "objectives": [
+        "URL ichida domen va yo‘l qismini topadi.",
+        "Qidiruv natijasi, reklama va saytning o‘zini farqlaydi.",
+        "HTTPS belgisi nimani bildirishi va nimani kafolatlamasligini tushuntiradi."
+      ],
+      "introduction": "Siz bank xizmatiga kirmoqchisiz, qidiruvda o‘xshash nomli bir nechta natija chiqdi. Natija sarlavhasiga qarab bosishdan oldin haqiqiy manzilni tekshirish odatini mashq qilamiz.",
+      "explanation": [
+        "URL — veb-sahifaning manzili. Masalan, https://www.example.uz/yangiliklar ichida https aloqa usuli, www.example.uz esa domen, /yangiliklar sahifaning yo‘liga o‘xshaydi. Domenning asosiy nomini diqqat bilan o‘qing; qo‘shimcha harf yoki boshqa domen firibgar nusxani yashirishi mumkin.",
+        "Google kabi qidiruv tizimi siz kiritgan so‘zlarga mos sahifalarni tartiblaydi. Natijaning tepasida “Ad” yoki “Sponsored” deb belgilangan reklama bo‘lishi mumkin. Reklama avtomatik ravishda firibgarlik degani emas, lekin u organik natijadan farq qiladi; rasmiy xizmatni qidirganda manzilni mustaqil tekshiring.",
+        "HTTPS brauzer bilan sayt orasidagi aloqani shifrlashga yordam beradi va aloqa o‘zgartirilmaganini tekshiradi. U sayt egasining ishonchli ekanini kafolatlamaydi: firibgar sayt ham HTTPS ishlatishi mumkin. Maxfiy ma’lumot kiritishdan oldin domenni rasmiy hujjat yoki ishonchli manbadan solishtiring."
+      ],
+      "terms": [
+        {
+          "term": "URL",
+          "meaning": "Veb-resursning manzili; unda aloqa usuli, domen va sahifa yo‘li bo‘lishi mumkin.",
+          "en": "URL / web address",
+          "ru": "URL / веб-адрес"
+        },
+        {
+          "term": "Domen",
+          "meaning": "Veb-saytning nomli manzil qismi, masalan example.uz.",
+          "en": "Domain",
+          "ru": "Домен"
+        },
+        {
+          "term": "HTTPS",
+          "meaning": "Brauzer va sayt orasidagi aloqani shifrlashga yordam beradigan protokol.",
+          "en": "HTTPS",
+          "ru": "HTTPS"
+        },
+        {
+          "term": "Qidiruv natijasi",
+          "meaning": "Qidiruv so‘roviga mos deb ko‘rsatilgan sahifa yoki reklama.",
+          "en": "Search result",
+          "ru": "Результат поиска"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "Manzil satrini ko‘ring",
+          "detail": "Sahifa ochilgach brauzer yuqorisidagi manzilni o‘qing. Faqat logo yoki sarlavhaga tayanmang.",
+          "en": "Address bar",
+          "ru": "Адресная строка"
+        },
+        {
+          "action": "Domenni ajrating",
+          "detail": "Domenni reklama yozuvi va sahifa yo‘lidan ajrating; kutilmagan qo‘shimcha so‘z yoki imlo xatosini qidiring.",
+          "en": "Domain",
+          "ru": "Домен"
+        },
+        {
+          "action": "HTTPS ni to‘g‘ri talqin qiling",
+          "detail": "Brauzerning sayt ma’lumoti boshqaruvini oching, aloqa tafsilotlarini ko‘ring va domenni rasmiy manba bilan solishtiring. Belgilar brauzer versiyasiga ko‘ra o‘zgaradi.",
+          "en": "Site controls / Connection details",
+          "ru": "Управление сайтом / Сведения о подключении"
+        }
+      ],
+      "visual": {
+        "kind": "diagram",
+        "title": "URL ning qismlari",
+        "labels": [
+          "https:// — aloqa protokoli",
+          "example.uz — ro‘yxatdan o‘tgan domen; portal.example.uz — xost",
+          "/darslar/1 — sahifa yo‘li",
+          "Reklama — pulli natija belgisi"
+        ],
+        "caption": "Shifrlangan aloqa foydali, ammo siz kiritayotgan domen baribir to‘g‘ri ekanini alohida tekshiring."
+      },
+      "activity": {
+        "kind": "browser",
+        "goal": "O‘xshash manzillardan ishonchli domenni ajrating.",
+        "instructions": [
+          "Har bir namunadagi domenni toping.",
+          "Reklama belgisi va HTTPS holatini alohida qayd eting.",
+          "Qaysi manzilni rasmiy manbadan yana tekshirish kerakligini tanlang."
+        ],
+        "task": "Namunalardan “mybank.uz” va “mybank-login-help.example” manzillarini ko‘ring. Sarlavha o‘xshash bo‘lsa ham, domeni rasmiy tasdiqlanmaganini belgilang."
+      },
+      "examples": [
+        "Universitet portaliga qidiruvdagi birinchi havola orqali emas, universitetning rasmiy e’loni yoki bookmark orqali kiring.",
+        "Onlayn do‘konda https borligi to‘lovdan oldin sotuvchi va domenni tekshirish zaruratini yo‘qotmaydi."
+      ],
+      "assignment": {
+        "instructions": [
+          "Ommaviy, maxfiy bo‘lmagan bir sahifani oching.",
+          "URL dan domenni va sahifa yo‘lini toping.",
+          "Agar sahifa xizmat yoki to‘lov so‘rasa, domenni qaysi rasmiy manba bilan solishtirishingizni yozing."
+        ],
+        "criteria": [
+          "URL, domen va yo‘lni farqlaydi.",
+          "HTTPS ni shifrlangan aloqa belgisi sifatida talqin qiladi.",
+          "Reklama yoki o‘xshash nomni rasmiylik isboti deb qabul qilmaydi."
+        ]
+      },
+      "quiz": [
+        {
+          "id": "q_lesson_computer_06_03_01",
+          "prompt": "https://portal.example.uz/darslar/1 manzilida example.uz ro‘yxatdan o‘tgan domen. portal.example.uz nimani bildiradi?",
+          "options": [
+            "Brauzer turi",
+            "portal.example.uz xost (subdomen va ro‘yxatdan o‘tgan domen birga)",
+            "https:// protokoli",
+            "/darslar/1 sahifa yo‘li"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Brauzer manzilning qismi emas.",
+            "To‘g‘ri: portal.example.uz xost bo‘lib, portal subdomen va example.uz ro‘yxatdan o‘tgan domendir.",
+            "Bu aloqa protokoli.",
+            "Bu hostdan keyin keladigan sahifa yo‘li."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_06_03_02",
+          "prompt": "Brauzer sayt uchun aloqa ma’lumotlarini ko‘rsatdi, ammo manzil bank nomiga o‘xshash qo‘shimcha harf bilan yozilgan. Nima qilasiz?",
+          "options": [
+            "Shifrlangan aloqa bo‘lsa, darhol karta raqamini kiritish",
+            "Sahifa sarlavhasini bankning logotipi bilan solishtirish kifoya deb hisoblash",
+            "Hech qanday ma’lumot kiritmay, domenni bankning rasmiy manbasidan tekshirish",
+            "Manzilni tekshirish uchun parolni qo‘ng‘iroq qilgan odamga yuborish"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "HTTPS shifrlangan aloqa beradi, sayt rasmiyligini kafolatlamaydi.",
+            "Logotip va sarlavhani nusxalash mumkin; domenni mustaqil manbadan tekshiring.",
+            "To‘g‘ri: HTTPS aloqa shifrlanganini bildiradi, domenni esa alohida tekshirish kerak.",
+            "Parolni boshqa odamga yuborish xavfli."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_06_03_03",
+          "prompt": "Qidiruv natijasi tepasida “Sponsored” yozuvi turibdi. Bu nimani anglatadi?",
+          "options": [
+            "Bu sahifa davlat tomonidan tasdiqlangan",
+            "Natija reklama sifatida ko‘rsatilgan; domenni baribir tekshirish kerak",
+            "Bu havola HTTPS ishlatmaydi",
+            "Bu qidiruv tizimi xatosi ekanini bildiradi"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Reklama davlat tasdig‘i emas.",
+            "To‘g‘ri: Sponsored/Ad odatda pulli joylashtirishni bildiradi, rasmiylik kafolati emas.",
+            "Reklama belgisidan HTTPS holatini bilib bo‘lmaydi.",
+            "Bu o‘z-o‘zidan xato degani emas."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_06_03_04",
+          "prompt": "Qidiruvda “universitet login” so‘rovi bilan bir necha o‘xshash sahifa chiqdi. Kirishdan oldin eng ishonchli tekshiruv qaysi?",
+          "options": [
+            "Natija birinchi turgani uchun ishonish",
+            "Ko‘p rasm ishlatilganiga qarash",
+            "Brauzer rangiga qarash",
+            "Domenni universitetning rasmiy sayti yoki e’lonidagi havola bilan solishtirish"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Tartib ishonchlilikni kafolatlamaydi.",
+            "Rasm soni sayt kimga tegishli ekanini tasdiqlamaydi.",
+            "Brauzer ko‘rinishi saytni tasdiqlamaydi.",
+            "To‘g‘ri: mustaqil rasmiy manba havolani tekshirishga yordam beradi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_06_03_05",
+          "prompt": "URL ning qaysi qismi qaysi sahifaga yo‘naltirishini ko‘rsatishi mumkin?",
+          "options": [
+            "Domen ortidan kelgan /mavzu/1 kabi yo‘l",
+            "HTTPS protokoli",
+            "Brauzerning orqaga tugmasi",
+            "Wi-Fi nomi"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "To‘g‘ri: slashdan keyingi yo‘l sayt ichidagi sahifani ko‘rsatadi.",
+            "HTTPS aloqa protokoli, sahifa nomi emas.",
+            "Orqaga tugmasi brauzer tarixi bo‘ylab yuradi.",
+            "Wi-Fi nomi veb-sahifa manziliga kirmaydi."
+          ]
+        }
+      ],
+      "summary": [
+        "URL domen va sahifa yo‘lidan tuzilishi mumkin; domenni diqqat bilan o‘qing.",
+        "HTTPS aloqani shifrlashga yordam beradi, lekin sayt ishonchliligini o‘zi kafolatlamaydi."
+      ],
+      "commonMistakes": [
+        "HTTPS belgisi yoki sayt ma’lumoti bor saytni albatta rasmiy deb hisoblash.",
+        "Qidiruvdagi birinchi yoki reklama natijasini tekshirmasdan ochish."
+      ],
+      "reminder": "Keyingi darsda aniq qidiruv so‘rovi tuzish va natijalarni baholashni mashq qilasiz.",
+      "sources": [
+        "https://support.google.com/websearch/answer/2466433?hl=en",
+        "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing"
+      ],
+      "id": "lesson_computer_06_03",
+      "prerequisites": [
+        "lesson_computer_06_02"
+      ],
+      "nextLessonId": "lesson_computer_06_04"
+    },
+    {
+      "title": "Google orqali samarali ma’lumot qidirish",
+      "description": "Aniq so‘rov yozing, rasmiy manbalarni toping va natijani dalil, sana hamda muallif bo‘yicha tekshiring.",
+      "estimatedMinutes": 11,
+      "difficulty": "easy",
+      "objectives": [
+        "Maqsad, joy va vaqtni ko‘rsatib qidiruv so‘rovini aniqlashtiradi.",
+        "Google qidiruv operatorlaridan oddiy vazifada foydalanadi.",
+        "Natijaning muallifi, sanasi, dalili va manbasini tekshiradi."
+      ],
+      "introduction": "Sinf uchun Samarqanddagi muzey ish vaqtini topishingiz kerak. “Muzey” deb qidirish juda keng natija beradi; aniq so‘rov va manba tekshiruvi vaqtingizni tejaydi.",
+      "explanation": [
+        "Yaxshi so‘rovda kerakli mavzu bilan birga joy, vaqt yoki vazifa bo‘ladi: “Samarqand Afrosiyob muzeyi ish vaqti rasmiy”. Qidiruvni savolga yaqin yozing, lekin shaxsiy ma’lumot, pasport raqami yoki akkaunt parolini hech qachon qidirmang.",
+        "Google da qo‘shtirnoq aniq iborani qidirishga, minus belgisi ma’lum so‘zni chiqarib tashlashga, site: esa ma’lum domen ichidan izlashga yordam beradi. Masalan, site:gov.uz ta’lim qoidalari. Operatorlar qidiruvni toraytiradi, lekin natija to‘g‘riligini isbotlamaydi.",
+        "Sahifada muallif yoki tashkilot, yangilangan sana, ishlatilgan dalil va manbalar borligini ko‘ring. Muhim qarorni kamida ishonchli birlamchi manbada, masalan rasmiy tashkilot sahifasida, tekshiring. Bir necha sayt bir xil matnni ko‘chirgan bo‘lishi mumkin; ko‘p takrorlanishi mustaqil tasdiq emas."
+      ],
+      "terms": [
+        {
+          "term": "Qidiruv so‘rovi",
+          "meaning": "Qidiruv tizimiga yozilgan so‘z yoki savol.",
+          "en": "Search query",
+          "ru": "Поисковый запрос"
+        },
+        {
+          "term": "Qidiruv operatori",
+          "meaning": "So‘rovni toraytirish yoki aniq iborani topishga xizmat qiladigan belgi yoki buyruq.",
+          "en": "Search operator",
+          "ru": "Оператор поиска"
+        },
+        {
+          "term": "Birlamchi manba",
+          "meaning": "Ma’lumotni bevosita chiqaradigan rasmiy hujjat, tashkilot yoki dastlabki ma’lumot manbasi.",
+          "en": "Primary source",
+          "ru": "Первичный источник"
+        },
+        {
+          "term": "Snippet",
+          "meaning": "Qidiruv natijasida sahifadan ko‘rsatiladigan qisqa parcha; u sahifa mazmunining to‘liq o‘rnini bosmaydi.",
+          "en": "Search snippet",
+          "ru": "Фрагмент результата поиска"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "So‘rovni aniqlang",
+          "detail": "“Samarqand Afrosiyob muzeyi ish vaqti rasmiy sayt” deb qidirib, joy va kerakli ma’lumotni qo‘shing.",
+          "en": "Search",
+          "ru": "Поиск"
+        },
+        {
+          "action": "Natijani toraytiring",
+          "detail": "Agar rasmiy domen ma’lum bo‘lsa, site: operatorini qo‘llang. Aniq iborani topish uchun uni qo‘shtirnoqqa oling.",
+          "en": "Search operators",
+          "ru": "Операторы поиска"
+        },
+        {
+          "action": "Sahifani baholang",
+          "detail": "Natijani ochib sanasi, tashkiloti, manbasi va savolingizga to‘g‘ridan-to‘g‘ri javob berish-bermasligini tekshiring.",
+          "en": "About this result",
+          "ru": "Об этом результате"
+        }
+      ],
+      "visual": {
+        "kind": "hierarchy",
+        "title": "Natijani baholashning 4 savoli",
+        "labels": [
+          "Kim e’lon qildi?",
+          "Qachon yangilandi?",
+          "Dalil va manba bormi?",
+          "Rasmiy yoki mustaqil tasdiq bormi?"
+        ],
+        "caption": "Qidiruv parchasi yo‘l ko‘rsatadi; muhim javobni sahifaning o‘zida va ishonchli manbada tekshiring."
+      },
+      "activity": {
+        "kind": "search",
+        "goal": "So‘rovni aniqlashtirib, natijalar ichidan tasdiqlanishi mumkin bo‘lganini tanlang.",
+        "instructions": [
+          "Vazifaga mos so‘rovni tanlang.",
+          "Namuna natijalardan sana, muallif va dalilni solishtiring.",
+          "Qaysi javobni rasmiy manbada qayta tekshirish kerakligini belgilang."
+        ],
+        "task": "Maktab ta’til sanasi haqida uch natijani ko‘ring: noma’lum blog, eski ijtimoiy post va maktabning joriy rasmiy e’loni. Javob uchun qaysi birini asos qilasiz va nega?"
+      },
+      "examples": [
+        "Grant muddati haqida ijtimoiy tarmoqdagi postni emas, tashkilotning rasmiy e’lonini tekshiring.",
+        "Sog‘liq yoki qonun masalasida eski maqolani hozirgi rasmiy ko‘rsatma bilan solishtiring."
+      ],
+      "assignment": {
+        "instructions": [
+          "O‘zingizga kerak bo‘lgan ommaviy, xavfsiz savolni tanlang.",
+          "Kamida ikki xil so‘rov bilan qidiring; bittasida rasmiy domenni toraytiring.",
+          "Bitta natijani muallif, sana, dalil va boshqa manba bilan tekshirib, xulosani yozing."
+        ],
+        "criteria": [
+          "So‘rovda mavzu bilan birga kerakli kontekstni kiritadi.",
+          "Operatorni to‘g‘ri ishlatadi, lekin uni aniqlik kafolati demaydi.",
+          "Natijani manba, sana va dalil bilan baholaydi."
+        ]
+      },
+      "quiz": [
+        {
+          "id": "q_lesson_computer_06_04_01",
+          "prompt": "Maktabga qabul muddati haqida aniq ma’lumot kerak. Qaysi so‘rov foydaliroq?",
+          "options": [
+            "Qabul",
+            "Menga internet kerak",
+            "2026 maktabga qabul muddati rasmiy e’lon O‘zbekiston",
+            "Eng qiziqarli maktab"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Bu so‘rov juda keng va kontekstsiz.",
+            "Bu savol ma’lumot turini aytmaydi.",
+            "To‘g‘ri: mavzu, vaqt, rasmiy e’lon va hudud kabi kontekst qidiruvni aniqlashtiradi.",
+            "Qiziqarlilik muddati aniqlamaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_06_04_02",
+          "prompt": "site:gov.uz maktab qabul deb qidirish nima qiladi?",
+          "options": [
+            "Barcha natijalarni avtomatik tekshiradi",
+            "Google akkauntini o‘chiradi",
+            "Faqat rasmlarni ko‘rsatadi",
+            "gov.uz domenidagi sahifalarni izlashga yordam beradi"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Operator rasmiylik yoki to‘g‘rilikni avtomatik isbotlamaydi.",
+            "Qidiruv buyrug‘i akkauntni boshqarmaydi.",
+            "Bu rasm qidiruvi degani emas.",
+            "To‘g‘ri: site: operatori qidiruvni ko‘rsatilgan domen bilan cheklashga yordam beradi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_06_04_03",
+          "prompt": "Qidiruv natijasi qisqa parchada bir sanani ko‘rsatdi, lekin sahifa 3 yil oldin yozilgan. Qanday yo‘l tutasiz?",
+          "options": [
+            "Snippetni to‘liq va joriy javob deb olish",
+            "Sahifani ochib sanani tekshirib, yangi rasmiy manbani qidirish",
+            "Sana eski bo‘lsa ham darhol ulashish",
+            "Natijani muallifsiz nusxalash"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Snippet kontekstni to‘liq bermaydi va eskirgan bo‘lishi mumkin.",
+            "To‘g‘ri: snippet qisqa parcha, dolzarblikni sahifada va yangi manbada tekshiring.",
+            "Tekshirilmagan eski ma’lumotni ulashish chalg‘itishi mumkin.",
+            "Manbasiz nusxalash ishonchlilikni pasaytiradi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_06_04_04",
+          "prompt": "Ikki sayt bir xil xabarni takrorlaydi; ikkalasi ham manba ko‘rsatmagan. Bu yetarli tasdiqmi?",
+          "options": [
+            "Yo‘q, ular bir-biridan ko‘chirgan bo‘lishi mumkin; birlamchi manbani topish kerak",
+            "Ha, matnlar bir xil bo‘lsa, fakt albatta to‘g‘ri",
+            "Ha, faqat saytlar soni muhim",
+            "Rasmlari bir xil bo‘lsa, tasdiq bo‘ladi"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "To‘g‘ri: mustaqil manba va dastlabki dalilni izlash kerak.",
+            "Bir xil matn ko‘chirilgan yoki eskirgan bo‘lishi mumkin.",
+            "Saytlar soni mustaqil dalil emas.",
+            "Rasm mosligi manba va sana o‘rnini bosmaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_06_04_05",
+          "prompt": "“Imtihon jadvali” iborasini aynan topish uchun qaysi so‘rov usuli mos?",
+          "options": [
+            "So‘rovga tasodifiy belgi qo‘shish",
+            "Brauzer tabini yopish",
+            "Iborani qo‘shtirnoq ichida yozish",
+            "Wi-Fi nomini qidirish"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Tasodifiy belgilar natijani anglatmaydigan qilishi mumkin.",
+            "Tab yopish qidiruv so‘roviga ta’sir qilmaydi.",
+            "To‘g‘ri: qo‘shtirnoq aniq ibora bo‘yicha qidirishga yordam beradi.",
+            "Wi-Fi nomi imtihon jadvali qidiruvi emas."
+          ]
+        }
+      ],
+      "summary": [
+        "Aniq so‘rov kerakli natijaga yaqinlashtiradi; operatorlar faqat qidiruvni toraytiradi.",
+        "Muallif, sana, dalil va birlamchi manbani tekshirib, muhim xulosani tasdiqlang."
+      ],
+      "commonMistakes": [
+        "Snippetni sahifaning to‘liq va yangilangan javobi deb qabul qilish.",
+        "Ko‘p sayt takrorlagan ma’lumotni mustaqil tasdiq deb hisoblash."
+      ],
+      "reminder": "Keyingi darsda faylni yuklashdan oldin manba va fayl turini tekshirasiz.",
+      "sources": [
+        "https://support.google.com/websearch/answer/2466433?hl=en",
+        "https://support.google.com/websearch/answer/134479?hl=en"
+      ],
+      "id": "lesson_computer_06_04",
+      "prerequisites": [
+        "lesson_computer_06_03"
+      ],
+      "nextLessonId": "lesson_computer_06_05"
+    },
+    {
+      "title": "Fayllarni internetdan yuklab olish va yuklash",
+      "description": "Ishonchli manbadan yuklab oling, faylni tekshiring va kerakli hujjatni xavfsiz joyga yuklang.",
+      "estimatedMinutes": 10,
+      "difficulty": "easy",
+      "objectives": [
+        "Yuklab olish va yuklash yo‘nalishini misolda farqlaydi.",
+        "Yuklab olinadigan faylning manbasi, nomi va turini tekshiradi.",
+        "Maxfiy faylni faqat kerakli qabul qiluvchiga yuborishdan oldin ruxsatni tekshiradi."
+      ],
+      "introduction": "O‘qituvchi topshiriqni PDF qilib yubordi; siz uni kompyuterda saqlab, keyin portalga javob yuklashingiz kerak. Bu ikki amal qarama-qarshi yo‘nalishda ketadi va ikkalasida ham faylni tekshirish muhim.",
+      "explanation": [
+        "Yuklab olish (download) — internetdagi manbadan faylni o‘z qurilmangizga olish. Yuklash (upload) — qurilmangizdagi faylni sayt yoki bulut xizmatiga yuborish. Yuklab olingan fayl ko‘pincha Downloads papkasida paydo bo‘ladi, ammo brauzer sozlamasi yoki tanlangan joy buni o‘zgartirishi mumkin.",
+        "Faylni qidiruvdagi tasodifiy havoladan emas, ishlab chiqaruvchi yoki tashkilotning rasmiy saytidan oling. Yuklashdan oldin domen, fayl nomi, turi va nima uchun kerakligini tekshiring. Hujjatlar uchun PDF, DOCX yoki XLSX bo‘lishi mumkin; noma’lum .exe dasturini ochmang, chunki u kompyuterda buyruqlar bajarishi mumkin.",
+        "Yuklash oynasida tanlangan fayl nomi va qabul qiluvchi saytni tekshiring. Pasport, tibbiy ma’lumot yoki ish hujjatini ruxsatsiz saytga yuklamang. Fayl yuborilgach, sayt tasdiq xabari yoki fayl nomini ko‘rsatganini ko‘ring; umumiy kompyuterda nusxani qoldirmang."
+      ],
+      "terms": [
+        {
+          "term": "Download",
+          "meaning": "Internetdagi fayl nusxasini qurilmaga olish.",
+          "en": "Download",
+          "ru": "Скачать"
+        },
+        {
+          "term": "Upload",
+          "meaning": "Qurilmadagi faylni internet xizmati yoki saytga yuborish.",
+          "en": "Upload",
+          "ru": "Загрузить"
+        },
+        {
+          "term": "Downloads",
+          "meaning": "Brauzer yuklab olgan fayllar saqlanishi mumkin bo‘lgan papka.",
+          "en": "Downloads",
+          "ru": "Загрузки"
+        },
+        {
+          "term": "Fayl turi",
+          "meaning": "Fayl nomi kengaytmasi yoki formati; uning qanday ma’lumot yoki dastur ekanini ko‘rsatadi.",
+          "en": "File type",
+          "ru": "Тип файла"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "Manbani tekshiring",
+          "detail": "Dastur yoki hujjatni tegishli tashkilotning rasmiy domenidan qidiring. Havola yonidagi reklama yorlig‘iga tayanmang.",
+          "en": "Official website",
+          "ru": "Официальный сайт"
+        },
+        {
+          "action": "Yuklab olishni kuzating",
+          "detail": "Download/Скачать ni bosgach, brauzer ko‘rsatgan fayl nomini ko‘ring va Downloads papkasidan toping. Brauzerlar ogohlantirishlari versiyaga qarab farq qiladi.",
+          "en": "Downloads",
+          "ru": "Загрузки"
+        },
+        {
+          "action": "Yuklashda faylni tanlang",
+          "detail": "Portalda Upload/Choose file ni bosing, aynan topshiriq faylini belgilang, qabul qiluvchi va yuklash tugallanganini tekshiring.",
+          "en": "Choose file / Upload",
+          "ru": "Выбрать файл / Загрузить"
+        }
+      ],
+      "visual": {
+        "kind": "flow",
+        "title": "Fayl qaysi tomonga yuradi?",
+        "labels": [
+          "Download: internet → qurilma",
+          "Rasmiy manbani tekshirish",
+          "Downloads papkasini ko‘rish",
+          "Upload: qurilma → xizmat",
+          "Qabul qiluvchini tekshirish"
+        ],
+        "caption": "Fayl manbasi va qabul qiluvchi — ikkala yo‘nalishda ham xavfsizlik qarorining muhim qismi."
+      },
+      "activity": {
+        "kind": "browser",
+        "goal": "Xavfsiz yuklab olish va yuklash qarorini mashq qiling.",
+        "instructions": [
+          "Har bir vaziyatda faylni kim yuborayotgani yoki qabul qilayotganini aniqlang.",
+          "Manba, fayl turi va maxfiylik belgilarini ko‘ring.",
+          "Xavfsiz amalni tanlab, noto‘g‘ri tanlov sababini o‘qing."
+        ],
+        "task": "“Rasmiy dars portali”dan PDF topshiriqni yuklab oling, keyin javobni portalga yuborishdan oldin fayl nomi va qabul qiluvchi kursni tekshiring."
+      },
+      "examples": [
+        "Davlat xizmatlari portaliga pasport nusxasini faqat to‘g‘ri rasmiy domen ekanini tekshirgandan keyin yuklang.",
+        "Do‘st yuborgan noma’lum .exe faylni ochish o‘rniga nima uchun yuborilganini boshqa ishonchli kanal orqali so‘rang."
+      ],
+      "assignment": {
+        "instructions": [
+          "Ishonchli, shaxsiy bo‘lmagan PDF fayl manbasini tanlang.",
+          "Faylni yuklab, Downloads ichida nomi va kengaytmasini ko‘ring.",
+          "Simulyatsiya qilingan kurs topshirig‘iga fayl yuklashda qabul qiluvchi va tasdiqni tekshiring."
+        ],
+        "criteria": [
+          "Download va upload yo‘nalishini to‘g‘ri aytadi.",
+          "Rasmiy manba va fayl turini tekshiradi.",
+          "Maxfiy faylni begona xizmatga yubormaydi va yuborilganini tasdiqlaydi."
+        ]
+      },
+      "quiz": [
+        {
+          "id": "q_lesson_computer_06_05_01",
+          "prompt": "Brauzer portalga topshiriq faylini yubordi. Bu qaysi amal?",
+          "options": [
+            "Download, xizmatdan qurilmaga",
+            "Upload, qurilmadan xizmatga",
+            "Router yangilanishi",
+            "Faqat fayl nomini almashtirish"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Download yo‘nalishi teskari.",
+            "To‘g‘ri: upload faylni qurilmadan saytga yuboradi.",
+            "Bu tarmoq qurilmasini yangilamaydi.",
+            "Nom o‘zgartirish faylni yubormaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_06_05_02",
+          "prompt": "Bepul video pleer deb qidirganda noma’lum saytdan .exe fayl chiqdi. Nima qilasiz?",
+          "options": [
+            "Tezroq ishlashi uchun administrator sifatida ishga tushiraman",
+            "Ogohlantirishni yopib, faylni barcha papkaga ko‘chiraman",
+            "Faylni do‘stlarga yuborib sinayman",
+            "Ochmay, ishlab chiqaruvchining rasmiy manbasini topaman"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Noma’lum bajariluvchi faylga yuqori ruxsat berish xavfni oshiradi.",
+            "Ogohlantirishni chetlab o‘tish manbani ishonchli qilmaydi.",
+            "Boshqalarga yuborish xavfni tarqatishi mumkin.",
+            "To‘g‘ri: dastur manbasini ishlab chiqaruvchining rasmiy saytidan tekshiring."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_06_05_03",
+          "prompt": "Yuklab olingan topshiriqni topa olmayapsiz. Avval qayerni tekshirish foydali?",
+          "options": [
+            "Brauzerning Downloads ro‘yxati yoki Downloads papkasi",
+            "Recycle Bin dagi hamma fayl",
+            "Wi-Fi parollari ro‘yxati",
+            "Monitor sozlamalari"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "To‘g‘ri: brauzer odatda yuklamalar ro‘yxatini va saqlangan joyni ko‘rsatadi.",
+            "O‘chirilgan fayllar papkasi yuklangan faylning odatiy joyi emas.",
+            "Parol ro‘yxati yuklangan hujjatni topmaydi.",
+            "Monitor sozlamasi fayl joylashuviga aloqador emas."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_06_05_04",
+          "prompt": "Portal pasport nusxasini yuborishni so‘radi, ammo havola siz kutmagan domenni ochdi. Nima qilish ma’qul?",
+          "options": [
+            "Pasportni tezroq yuklash",
+            "Havolani boshqa odamga yuborib ko‘rish",
+            "Ma’lumot yubormasdan, domenni tashkilotning rasmiy manbasidan tekshirish",
+            "Brauzerdagi qulf belgisi yetarli deb hisoblash"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Noto‘g‘ri domen maxfiy ma’lumotni begona tomonga yuborishi mumkin.",
+            "Havola orqali tarqatish ham xavf tug‘diradi.",
+            "To‘g‘ri: maxfiy fayl faqat tasdiqlangan, kerakli qabul qiluvchiga yuboriladi.",
+            "HTTPS domen egasining halolligini o‘zi tasdiqlamaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_06_05_05",
+          "prompt": "Faylni portalga tanladingiz va Upload bosdingiz. Nima bilan ish tugaganini tekshirasiz?",
+          "options": [
+            "Darhol tabni yopaman",
+            "Portal qabul qilganini ko‘rsatuvchi tasdiq yoki fayl nomini ko‘raman",
+            "Faylning o‘zini o‘chiraman",
+            "Boshqa saytga yana yuboraman"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Tabni darhol yopish jarayon yakunlanganini ko‘rsatmaydi.",
+            "To‘g‘ri: tasdiq fayl yuborilganini tekshirishga yordam beradi.",
+            "Yuborilgan faylni o‘chirish tasdiq o‘rniga o‘tmaydi.",
+            "Keraksiz ikkinchi yuborish noto‘g‘ri qabul qiluvchiga olib borishi mumkin."
+          ]
+        }
+      ],
+      "summary": [
+        "Download faylni internetdan qurilmaga oladi; upload qurilmadan xizmatga yuboradi.",
+        "Rasmiy manba, fayl turi, qabul qiluvchi va yuborish tasdig‘ini tekshiring."
+      ],
+      "commonMistakes": [
+        "Qidiruvdagi birinchi yuklash havolasini rasmiy deb hisoblash.",
+        "Noma’lum dastur faylini ogohlantirishga qaramay ochish.",
+        "Yuklashda qaysi fayl va qaysi qabul qiluvchi tanlanganini tekshirmaslik."
+      ],
+      "reminder": "Keyingi modulda hujjatni emailga biriktirish va bulutda xavfsiz ulashishni mashq qilasiz.",
+      "sources": [
+        "https://support.google.com/chrome/answer/95759?hl=en",
+        "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing"
+      ],
+      "id": "lesson_computer_06_05",
+      "prerequisites": [
+        "lesson_computer_06_04"
+      ],
+      "nextLessonId": "lesson_computer_07_01"
+    }
+  ]
+}

@@ -1,0 +1,1058 @@
+{
+  "id": "computer_m10",
+  "title": "Muammolarni hal qilish va yakuniy loyiha",
+  "lessons": [
+    {
+      "title": "Kompyuter sekin ishlasa nima qilish kerak?",
+      "description": "Shoshilmasdan yuklanayotgan ishni tekshirib, xotira va ochiq dasturlarni xavfsiz ko‘rib chiqing.",
+      "estimatedMinutes": 10,
+      "difficulty": "easy",
+      "objectives": [
+        "Sekinlashish bitta dasturda yoki butun qurilmada ekanini tekshiradi.",
+        "Ochiq dastur va resurs holatini Task Manager da xavfsiz ko‘radi.",
+        "Noma’lum tozalagich yoki tizim faylini o‘chirishdan saqlanib, keyingi yordam qadamini tanlaydi."
+      ],
+      "introduction": "Onlayn topshiriqni ochayotganda kompyuter sekin javob berdi. Siz sichqonchani ko‘p marta bosmoqchisiz, lekin bu bir xil amalni qayta yuborishi mumkin. Avval vaziyatni kuzatib, oddiy va qaytariladigan tekshiruvlardan boshlaymiz.",
+      "explanation": [
+        "Sekinlashish bitta sayt yoki dasturda bo‘lishi mumkin, yoki barcha oynalar javobi sustlashishi mumkin. Avval bir oz kuting: katta fayl ochish yoki yangilash vaqt oladi. Keyin boshqa ilova javob beradimi va muammo takrorlanadimi tekshiring. Shoshilib qayta-qayta bosish bir nechta oyna yoki buyruqni ochishi mumkin.",
+        "Task Manager (Vazifalar dispetcheri / Диспетчер задач) ochiq dasturlar va CPU, Memory, Disk kabi resurs ishlatilishini ko‘rsatadi. Ctrl+Shift+Esc tugmasi uni ochishi mumkin. Noma’lum Windows jarayonini tugatmang; tanimagan jarayon nima ekanini tushunmasangiz, IT mas’ulidan so‘rang. Faqat tanilgan, javob bermayotgan ilovani tugatish ham saqlanmagan ishni yo‘qotishi mumkin.",
+        "Bo‘sh joy kamaysa Settings / Параметры / Sozlamalar → System / Система / Tizim → Storage / Память / Xotira bo‘limida foydalanishni ko‘ring. Downloads / Загрузки / Yuklamalar va Recycle Bin / Корзина / Savat ichidan o‘zingizga tegishli fayllarni ochib, faqat keraksizligi aniq bo‘lsa o‘chiring. Tizim papkasi va tanimagan faylni o‘chirmang, “RAM booster” kabi noma’lum dastur o‘rnatmang. Ishni saqlab, ortiqcha o‘z dasturlaringizni yoping; muammo davom etsa mas’uldan yordam so‘rang."
+      ],
+      "terms": [
+        {
+          "term": "Task Manager",
+          "meaning": "Ishlayotgan ilovalar va tizim resurslari haqida ma’lumot ko‘rsatadigan Windows vositasi.",
+          "en": "Task Manager",
+          "ru": "Диспетчер задач"
+        },
+        {
+          "term": "CPU",
+          "meaning": "Buyruqlarni bajaradigan asosiy hisoblash qismi.",
+          "en": "CPU",
+          "ru": "Процессор"
+        },
+        {
+          "term": "Memory",
+          "meaning": "Hozir ishlayotgan dasturlar foydalanayotgan tezkor xotira.",
+          "en": "Memory",
+          "ru": "Память"
+        },
+        {
+          "term": "Storage",
+          "meaning": "Fayl va dasturlar uzoq muddat saqlanadigan joy.",
+          "en": "Storage",
+          "ru": "Память устройства"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "Muammo qamrovini aniqlang",
+          "detail": "Bitta saytmi yoki barcha dasturlarmi sekinligini ko‘ring; biroz kuting va bir marta tekshiring.",
+          "en": "Not responding",
+          "ru": "Не отвечает"
+        },
+        {
+          "action": "Task Manager ni oching",
+          "detail": "Ctrl+Shift+Esc ni bosing yoki Start qidiruviga Task Manager yozing. Ilovalar va resurs ko‘rsatkichlariga qarang.",
+          "en": "Task Manager",
+          "ru": "Диспетчер задач"
+        },
+        {
+          "action": "Xavfsiz chora tanlang",
+          "detail": "Faqat tanigan, javobsiz ilovani tanlab End task ni ishlating; avval saqlanmagan ish yo‘qolishi mumkinligini hisobga oling.",
+          "en": "End task",
+          "ru": "Снять задачу"
+        }
+      ],
+      "visual": {
+        "kind": "flow",
+        "title": "Sekin kompyuterda xavfsiz tekshiruv",
+        "labels": [
+          "Biroz kutish",
+          "Bitta yoki barcha ilovami?",
+          "Task Manager da kuzatish",
+          "Faqat tanilgan ilovani yopish",
+          "Kerak bo‘lsa mutaxassisdan yordam"
+        ],
+        "caption": "Jarayon nomini tanimasangiz, uni tugatmang. Tizim jarayonlarini to‘xtatish Windows ishlashiga ta’sir qilishi mumkin."
+      },
+      "activity": {
+        "kind": "troubleshooting",
+        "goal": "Sekinlashish vaziyatini xavfsiz, ketma-ket tekshiring.",
+        "instructions": [
+          "Muammo bitta dasturdami yoki butun kompyuterdami belgilang.",
+          "Task Manager da qaysi ilova javob bermayotganini aniqlang.",
+          "Faqat tushunarli va xavfsiz keyingi qadamni tanlang."
+        ],
+        "task": "Brauzer javob bermayapti, hujjat muharriri ishlayapti. Saqlanmagan brauzer formasiga nima bo‘lishini hisobga olib, keyingi qadamni tanlang."
+      },
+      "examples": [
+        "Katta taqdimot ochilayotganda bir daqiqa kutish, ketma-ket bosishdan xavfsizroq.",
+        "Kompyuter butunlay sekinlashsa, Task Manager da noma’lum servisni to‘xtatish o‘rniga IT yordamiga murojaat qiling."
+      ],
+      "assignment": {
+        "instructions": [
+          "Simulyatsiyada bitta ilova sekin, keyin butun qurilma sekin bo‘lgan ikki holatni solishtiring.",
+          "Task Manager dan javob bermayotgan tanish ilovani toping.",
+          "Saqlanmagan ish va noma’lum jarayon bo‘yicha xavfsiz qarorni izohlang."
+        ],
+        "criteria": [
+          "Muammo ko‘lamini aniqlaydi.",
+          "Task Manager ni kuzatuv uchun ishlatadi.",
+          "Tizim jarayonini taxmin bilan tugatmaydi va saqlanmagan ish xavfini aytadi."
+        ]
+      },
+      "quiz": [
+        {
+          "id": "q_lesson_computer_10_01_01",
+          "prompt": "Brauzer sahifasi sekin yuklanmoqda va siz tugmani bir necha marta bosmoqchisiz. Qaysi ish xavfsizroq?",
+          "options": [
+            "Tugmani o‘n marta bosish",
+            "Biroz kutib, bir marta holatini tekshirish",
+            "Kompyuter tokini uzish",
+            "Noma’lum jarayonlarni yakunlash"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Takroriy bosish bir nechta amal yuborishi mumkin.",
+            "To‘g‘ri: kutish va bir marta tekshirish takroriy buyruqlardan saqlaydi.",
+            "Quvvatni uzish saqlanmagan ishni yo‘qotadi.",
+            "Jarayonni tanimasdan tugatish tizimga zarar yetkazishi mumkin."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_10_01_02",
+          "prompt": "Task Manager da siz tanimagan Windows jarayoni ko‘p xotira ishlatyapti. Nima qilasiz?",
+          "options": [
+            "Darhol End task bosaman",
+            "Fayl joylashgan Windows papkasini o‘chiraman",
+            "Antivirusni o‘chiraman",
+            "Jarayonni tugatmay, uning vazifasini ishonchli IT manbasidan yoki mas’uldan so‘rayman"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Muhim Windows jarayoni yopilishi mumkin.",
+            "Tizim faylini o‘chirish Windowsni buzishi mumkin.",
+            "Himoyani o‘chirish xavfni oshiradi.",
+            "To‘g‘ri: noma’lum tizim jarayoniga tegmasdan maslahat oling."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_10_01_03",
+          "prompt": "Faqat bitta ilova “Not responding” ko‘rsatadi, boshqa ishlar saqlangan. Keyingi tekshiruv?",
+          "options": [
+            "Biroz kutib, ilova saqlanmagan ma’lumotini baholash; zarur bo‘lsa faqat shu tanish ilovani yopish",
+            "Barcha ilovalarni yopish",
+            "Windows Update ni o‘chirish",
+            "Recycle Bin ni bo‘shatish"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "To‘g‘ri: ilova holatini va saqlanmagan ish xavfini baholab, faqat shu tanish ilovani yopish kerak bo‘lsa tanlang.",
+            "Boshqa ishlayotgan ilovalarni yopish kerak emas.",
+            "Yangilanish muammoga bog‘liq ekanini bilmaymiz.",
+            "Savatchani bo‘shatish ilova javobini tuzatmaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_10_01_04",
+          "prompt": "Diskda joy kam bo‘lsa, xavfsiz boshlanish qaysi?",
+          "options": [
+            "Windows papkalaridan tanimagan fayllarni o‘chirish",
+            "Noma’lum “PC cleaner” ni o‘rnatish",
+            "Settings / Параметры / Sozlamalar → System / Система / Tizim → Storage / Память / Xotira da foydalanishni ko‘rib, o‘zingizga tegishli keraksiz faylni tekshirish",
+            "Barcha hujjatni Recycle Bin ga tashlash"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Tizim faylini o‘chirish xavfli.",
+            "Noma’lum tozalagich zararli bo‘lishi mumkin.",
+            "To‘g‘ri: Windows Storage ko‘rinishidan boshlab, faqat kerak emasligi aniq faylni ko‘rib chiqing.",
+            "Barcha hujjatni o‘chirish ma’lumot yo‘qotadi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_10_01_05",
+          "prompt": "Task Manager ni klaviaturadan ochish uchun qaysi kombinatsiya ishlatiladi?",
+          "options": [
+            "Ctrl+P",
+            "Ctrl+Shift+Esc",
+            "Alt+F4",
+            "Windows+L"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Ctrl+P odatda chop etish oynasini ochadi.",
+            "To‘g‘ri: bu Task Manager uchun keng tarqalgan Windows yorlig‘i.",
+            "Alt+F4 faol oynani yopadi.",
+            "Windows+L qurilmani qulflaydi."
+          ]
+        }
+      ],
+      "summary": [
+        "Biroz kuting, muammo bitta ilovadami yoki butun qurilmadami aniqlang.",
+        "Task Manager ni kuzatish uchun ishlating; noma’lum jarayonni tugatmang."
+      ],
+      "commonMistakes": [
+        "Javob sekin bo‘lsa tugmani qayta-qayta bosish.",
+        "Jarayon nomini bilmay turib End task bosish.",
+        "Tizim fayllarini qo‘lda o‘chirish."
+      ],
+      "reminder": "Keyingi darsda javob bermayotgan ilovani saqlanmagan ishni hisobga olib boshqarasiz.",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/experience/performance-optimization/tips-to-improve-pc-performance-in-windows",
+        "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/free-up-drive-space-in-windows"
+      ],
+      "id": "lesson_computer_10_01",
+      "prerequisites": [
+        "lesson_computer_09_05"
+      ],
+      "nextLessonId": "lesson_computer_10_02"
+    },
+    {
+      "title": "Dastur javob bermasa nima qilish kerak?",
+      "description": "Javob bermayotgan oynani aniqlab, kutish, saqlash yoki tanlangan dasturni yopish qarorini ehtiyotkor qabul qiling.",
+      "estimatedMinutes": 10,
+      "difficulty": "easy",
+      "objectives": [
+        "Ilova vaqtincha band yoki javobsiz ekanini kuzatib farqlaydi.",
+        "Saqlanmagan ish yo‘qolishi mumkinligini qaroridan oldin hisobga oladi.",
+        "Faqat tanlangan ilovani Task Manager orqali tugatish va qayta ochish bosqichini tushuntiradi."
+      ],
+      "introduction": "Hujjat muharriri “Not responding” deb turibdi, ichida oxirgi 20 daqiqalik matn bor. End task bosish tez ko‘rinadi, ammo saqlanmagan ish yo‘qolishi mumkin; avval tiklanish imkonini o‘ylang.",
+      "explanation": [
+        "Dastur vaqtincha katta vazifani bajarayotgan bo‘lsa, bir necha soniya javob bermasligi mumkin. Avval kutib, oynaning holati o‘zgarishini ko‘ring; kompyuter band bo‘lsa, takroriy bosish vazifani tezlashtirmaydi. Agar boshqa ilovalar ishlayotgan bo‘lsa, muammo bitta dasturga tegishli bo‘lishi mumkin.",
+        "Ishlab turgan hujjatni saqlash uchun Ctrl+S ni bosing, agar ilova javob qaytarsa. Ilova qotgan bo‘lsa, unda so‘nggi o‘zgarishlar diskka yozilmagan bo‘lishi mumkin. Office yoki boshqa dastur keyingi ochilishda AutoRecover nusxasini taklif qilishi mumkin, lekin bu to‘liq va har doim yangilangan nusxa kafolati emas.",
+        "Agar uzoq kutishdan keyin ham ishlamasa, Task Manager da aynan javob bermayotgan tanish ilovani tanlang va End task ni qo‘llashni ko‘rib chiqing. Boshqa jarayonlarni tegmang. Ilovani qayta ochgach, recovery takliflarini ko‘ring, faylni darhol yangi nom bilan saqlang va xato takrorlansa dastur yangilanishi yoki IT yordamiga murojaat qiling."
+      ],
+      "terms": [
+        {
+          "term": "Not responding",
+          "meaning": "Ilova hozir Windows so‘rovlariga javob bermayotgan holat.",
+          "en": "Not responding",
+          "ru": "Не отвечает"
+        },
+        {
+          "term": "End task",
+          "meaning": "Tanlangan ilova jarayonini majburan tugatish amali.",
+          "en": "End task",
+          "ru": "Снять задачу"
+        },
+        {
+          "term": "AutoRecover",
+          "meaning": "Ba’zi dasturlarda nosozlikdan keyin qoralamani qaytarishga yordam beradigan tiklash xususiyati.",
+          "en": "AutoRecover",
+          "ru": "Автовосстановление"
+        },
+        {
+          "term": "Unsaved changes",
+          "meaning": "Diskka saqlanmagan oxirgi o‘zgarishlar.",
+          "en": "Unsaved changes",
+          "ru": "Несохранённые изменения"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "Vaziyatni kuzating",
+          "detail": "Oyna “Not responding” deb turibdimi, boshqa dasturlar ishlayaptimi va qancha kutganingizni qayd eting.",
+          "en": "Not responding",
+          "ru": "Не отвечает"
+        },
+        {
+          "action": "Saqlashni sinang",
+          "detail": "Ilova javob bera boshlasa Ctrl+S ni bosing. Javob bermasa, bir xil tugmani qayta-qayta bosmang.",
+          "en": "Save",
+          "ru": "Сохранить"
+        },
+        {
+          "action": "Tanlangan ilovani yopib tiklang",
+          "detail": "Faqat o‘sha dasturni Task Manager da tanlang; End task ma’lumot yo‘qotishi mumkin. Qayta ochganda recovery oynasini tekshiring.",
+          "en": "End task / Recover",
+          "ru": "Снять задачу / Восстановить"
+        }
+      ],
+      "visual": {
+        "kind": "flow",
+        "title": "Dastur javob bermay qolsa",
+        "labels": [
+          "Kutish va kuzatish",
+          "Boshqa ilovalar ishlayaptimi?",
+          "Imkon bo‘lsa saqlash",
+          "Faqat tanlangan ilovani tugatish",
+          "Recovery va xatoni tekshirish"
+        ],
+        "caption": "End task oxirgi saqlangan faylgacha bo‘lgan o‘zgarishlarni olib tashlashi mumkin."
+      },
+      "activity": {
+        "kind": "troubleshooting",
+        "goal": "Saqlanmagan hujjat bor holatda eng xavfsiz amallarni tartiblang.",
+        "instructions": [
+          "Ilova va saqlanmagan ish holatini o‘qing.",
+          "Kutish va saqlash uchun imkon bor-yo‘qligini aniqlang.",
+          "Ilova yopilsa recovery va keyingi saqlashni rejalang."
+        ],
+        "task": "Hujjat muharriri 30 soniyadan beri javob bermaydi, boshqa ilovalar ishlayapti. Simulyatsiyada xavfsiz qaror yo‘lini tanlang."
+      },
+      "examples": [
+        "Brauzer qotib, onlayn forma to‘ldirilgan bo‘lsa, qayta yuklashdan oldin matn nusxasi yoki formani tiklash imkonini o‘ylang.",
+        "Taqdimotda auto-save yoqilgan bo‘lsa ham, ilova tiklagan nusxani tekshirib saqlang."
+      ],
+      "assignment": {
+        "instructions": [
+          "Simulyatsiyada avval kutish va saqlash holatini sinang.",
+          "Ilova yopilishi zarur bo‘lsa, faqat aniq dasturni tanlang.",
+          "Qayta ochib tiklash oynasini ko‘ring va ishni alohida nom bilan saqlang."
+        ],
+        "criteria": [
+          "Kutilayotgan va doimiy javobsiz holatni ajratadi.",
+          "Saqlanmagan ish xavfini hisobga oladi.",
+          "End task ni faqat tanlangan ilovaga qo‘llab, tiklangan faylni tekshiradi."
+        ]
+      },
+      "quiz": [
+        {
+          "id": "q_lesson_computer_10_02_01",
+          "prompt": "Dastur “Not responding” bo‘ldi. Hali 5 soniya o‘tdi va disk ishlayotgandek. Nima ma’qul?",
+          "options": [
+            "Darhol tokni uzish",
+            "End task ni barcha jarayonlarga qo‘llash",
+            "Biroz kutib, holatni kuzatish",
+            "Oynani ketma-ket 20 marta bosish"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Tokni uzish butun tizimga va fayllarga zarar yetkazishi mumkin.",
+            "Barcha jarayonlarni tugatish xavfli.",
+            "To‘g‘ri: vaqtincha band bo‘lishi mumkin, avval kuting.",
+            "Ko‘p bosish ilovani tezlashtirmaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_10_02_02",
+          "prompt": "Hujjatdagi o‘zgarishlar saqlanmagan, ilova hali javob bermayapti. Qaysi xavf muhim?",
+          "options": [
+            "End task qilinsa so‘nggi o‘zgarishlar yo‘qolishi mumkin",
+            "Fayl avtomatik ravishda PDF bo‘ladi",
+            "MFA kodi eskiradi",
+            "Printer qog‘ozi tugaydi"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "To‘g‘ri: faqat oxirgi saqlangan holat aniq saqlangan bo‘ladi; recovery kafolat emas.",
+            "Yopish formatni o‘zgartirmaydi.",
+            "Ilovani yopish MFA ga aloqador emas.",
+            "Printer holati hujjat xotirasini izohlamaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_10_02_03",
+          "prompt": "Bir necha daqiqadan so‘ng ilova tiklandi va menyular ishlayapti. Birinchi amal?",
+          "options": [
+            "Darhol End task",
+            "Hujjatni o‘chirish",
+            "Boshqa ilovalarni ham tugatish",
+            "Ctrl+S bilan ishni saqlash"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "End task endi kerak bo‘lmasligi mumkin va ish yo‘qotadi.",
+            "O‘chirish ma’lumotni yo‘qotadi.",
+            "Boshqa ilovalarni tugatish zarur emas.",
+            "To‘g‘ri: javob qaytgach ishni saqlang."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_10_02_04",
+          "prompt": "Task Manager da uchta jarayon turibdi. Faqat bitta ilova javobsiz. Qaysi tanlov to‘g‘ri?",
+          "options": [
+            "Birinchi jarayonni tasodifan tanlash",
+            "Javobsiz ilovani aniqlab, faqat o‘shani tugatishni ko‘rib chiqish",
+            "Windows Explorer ni noma’lum sabab bilan yopish",
+            "Task Manager dagi hamma jarayonni to‘xtatish"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Tartib jarayon ma’nosini ko‘rsatmaydi.",
+            "To‘g‘ri: muammoni keltirayotgan tanish ilovagagina amal qiling.",
+            "Windows komponentini sababni bilmay yopmang.",
+            "Barcha jarayonlarni tugatish tizimni beqaror qiladi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_10_02_05",
+          "prompt": "Ilova qayta ochilganda AutoRecover nusxasini ko‘rsatdi. Nima qilasiz?",
+          "options": [
+            "Tekshirmay yopish",
+            "Eski faylni darhol almashtirib o‘chirish",
+            "Nusxa mazmuni va vaqtini tekshirib, kerakli versiyani yangi nom bilan saqlash",
+            "Recovery faylini noma’lum saytga yuklash"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Tiklash oynasini yopish o‘zgarishlarni yo‘qotishi mumkin.",
+            "Avval nusxa to‘g‘ri ekaniga ishonch hosil qiling.",
+            "To‘g‘ri: tiklangan nusxani tekshirib, xavfsiz saqlang.",
+            "Shaxsiy hujjatni noma’lum saytga bermang."
+          ]
+        }
+      ],
+      "summary": [
+        "Vaqtinchalik bandlikda kuting; saqlangan ishni birinchi o‘ringa qo‘ying.",
+        "End task faqat tanlangan ilovani yopadi va saqlanmagan o‘zgarishlar yo‘qolishi mumkin."
+      ],
+      "commonMistakes": [
+        "Har qanday “Not responding” holatida darhol majburan yopish.",
+        "AutoRecover nusxasi doim to‘liq bo‘ladi deb ishonish."
+      ],
+      "reminder": "Keyingi darsda internet, ovoz va tashqi qurilmalarni bosqichma-bosqich tekshirasiz.",
+      "sources": [
+        "https://support.microsoft.com/en-us/accounts-billing/fix-problems-with-apps-from-microsoft-store",
+        "https://support.microsoft.com/en-us/windows/experience/fileexplorer/fix-file-explorer-if-it-won-t-open-or-start"
+      ],
+      "id": "lesson_computer_10_02",
+      "prerequisites": [
+        "lesson_computer_10_01"
+      ],
+      "nextLessonId": "lesson_computer_10_03"
+    },
+    {
+      "title": "Internet, ovoz yoki qurilmalar ishlamasa nima qilish kerak?",
+      "description": "Ulanish va audio chiqishini sodda tekshiruvlar bilan aniqlab, qurilmaga jismoniy zarar yetkazmasdan yordam so‘rang.",
+      "estimatedMinutes": 10,
+      "difficulty": "easy",
+      "objectives": [
+        "Internet muammosi bitta qurilmadami yoki tarmoqdami aniqlaydi.",
+        "Ovoz chiqish qurilmasi, ovoz balandligi va mute holatini tekshiradi.",
+        "Tashqi qurilmani xavfsiz qayta ulab, hal bo‘lmasa mas’ulga murojaat qiladi."
+      ],
+      "introduction": "Onlayn dars boshlandi, lekin noutbuk ovozi chiqmayapti. Ekrandagi belgi mute ekanini ko‘rsatishi yoki ovoz boshqa qurilmaga ketayotgan bo‘lishi mumkin; avval sozlamani tekshiramiz.",
+      "explanation": [
+        "Muammoning qayerdaligini bilish uchun qamrovni tekshiring. Internet bo‘lmasa, boshqa qurilma yoki saytni solishtiring. Sichqoncha ishlamasa, boshqa USB port yoki batareyani tekshirish mumkin. Bir nechta qurilma ishlamasa, sim, quvvat yoki umumiy sozlama sabab bo‘lishi mumkin.",
+        "Ovoz uchun klaviaturadagi mute va balandlik tugmasini, Taskbar / Панель задач / Vazifalar panelidagi volume belgisini tekshiring. So‘ng Settings / Параметры / Sozlamalar → System / Система / Tizim → Sound / Звук / Ovoz da Output device tanlanganini va mute emasligini ko‘ring. Bluetooth quloqchin ulangan bo‘lsa, ovoz o‘sha qurilmaga ketishi mumkin. Sinov ovozini xavfsiz darajada ishlating.",
+        "USB qurilmada ulagichni kuch bilan tortmang. Ishlayotgan fayl nusxalayotgan qurilmani xavfsiz chiqarish amalidan foydalaning. Eshitish qurilmasini uzib qayta ulashni yoki boshqa portni sinash mumkin. Elektr shnuri, noutbuk korpusi yoki ichki qismini ochmang; port shikastlangan, kuygan hid yoki suyuqlik bo‘lsa, qurilmani ishlatmay mas’ul texnikka xabar bering."
+      ],
+      "terms": [
+        {
+          "term": "Output device",
+          "meaning": "Ovoz chiqadigan dinamik, monitor yoki quloqchin qurilmasi.",
+          "en": "Output device",
+          "ru": "Устройство вывода"
+        },
+        {
+          "term": "Mute",
+          "meaning": "Ovoz signalini vaqtincha o‘chiradigan holat.",
+          "en": "Mute",
+          "ru": "Без звука"
+        },
+        {
+          "term": "USB device",
+          "meaning": "USB port orqali ulanadigan tashqi qurilma.",
+          "en": "USB device",
+          "ru": "USB-устройство"
+        },
+        {
+          "term": "Troubleshooter",
+          "meaning": "Muayyan Windows muammosini aniqlashga yordam beradigan sozlama vositasi.",
+          "en": "Troubleshooter",
+          "ru": "Средство устранения неполадок"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "Qaysi doirada muammo borligini ko‘ring",
+          "detail": "Internet bo‘lsa boshqa sayt yoki qurilmani, ovoz bo‘lsa naushniksiz va tanlangan output ni solishtiring.",
+          "en": "Network / Sound",
+          "ru": "Сеть / Звук"
+        },
+        {
+          "action": "Sozlamani tekshiring",
+          "detail": "Taskbar / Панель задач / Vazifalar paneli volume va Settings / Параметры / Sozlamalar → System / Система / Tizim → Sound / Звук / Ovoz da mute, balandlik va output device ni tekshiring.",
+          "en": "Output device",
+          "ru": "Устройство вывода"
+        },
+        {
+          "action": "Tashqi qurilmani qayta ulang",
+          "detail": "Fayl uzatish tugaganini ko‘rib, xavfsiz chiqarishdan foydalaning. Keyin ulagichni ehtiyotkor qayta kiriting; korpusni ochmang.",
+          "en": "Safely remove hardware",
+          "ru": "Безопасное извлечение устройства"
+        }
+      ],
+      "visual": {
+        "kind": "flow",
+        "title": "Internet yoki ovoz muammosini ajratish",
+        "labels": [
+          "Bitta qurilmami, hammasimi?",
+          "Mute va volume",
+          "To‘g‘ri output device",
+          "Kabel/batareya/port",
+          "Natija yo‘q: mas’ulga xabar"
+        ],
+        "caption": "Sozlamalardagi nomlar Windows va qurilma versiyasiga qarab farq qilishi mumkin. Qurilmani kuch bilan ochmang yoki tortmang."
+      },
+      "activity": {
+        "kind": "troubleshooting",
+        "goal": "Internet, ovoz va tashqi qurilma vaziyatlarini xavfsiz farqlang.",
+        "instructions": [
+          "Vaziyatda ta’sirlangan qurilma yoki barcha tarmoq ekanini belgilang.",
+          "Eng oddiy sozlama va port tekshiruvini bajaring.",
+          "Kuch talab qiladigan yoki ichki ta’mirga olib boradigan javobdan qoching."
+        ],
+        "task": "Brauzer internetga ulangan, lekin video ovozi Bluetooth quloqchinga ketmoqda. Output device ni to‘g‘ri tanlang."
+      },
+      "examples": [
+        "Proyektor ko‘rinmasa, avval kabel kirganini, input source va Windows display tanlovini tekshiring.",
+        "Sichqoncha javob bermasa simni kuch bilan tortmang; simsiz bo‘lsa batareya va yoqish tugmasini tekshiring."
+      ],
+      "assignment": {
+        "instructions": [
+          "Simulyatsiyada bir internet, bir ovoz va bir USB muammosini yeching.",
+          "Har bir holat uchun bitta xavfsiz tekshiruv va natija bo‘lmasa murojaat yo‘lini yozing.",
+          "Qachon qurilmani ishlatishni to‘xtatish kerakligini belgilang."
+        ],
+        "criteria": [
+          "Muammo qamrovini ajratadi.",
+          "Output, mute, tarmoq yoki tashqi ulanishni tekshiradi.",
+          "Ichki ta’mirga urinmaydi va jismoniy xavfda texnik yordam so‘raydi."
+        ]
+      },
+      "quiz": [
+        {
+          "id": "q_lesson_computer_10_03_01",
+          "prompt": "Video ovozi chiqmaydi, lekin Bluetooth quloqchin ulangan. Qaysi tekshiruv mos?",
+          "options": [
+            "Brauzerni o‘chirib tashlash",
+            "Noutbuk korpusini ochish",
+            "Klaviatura tilini almashtirish",
+            "Windows Sound dagi Output device ni ko‘rish"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Brauzer o‘chirish ortiqcha va muammoni aniqlamaydi.",
+            "Korpusni ochish xavfsiz boshlang‘ich tekshiruv emas.",
+            "Klaviatura tili audio chiqishini boshqarmaydi.",
+            "To‘g‘ri: ovoz boshqa qurilmaga yo‘naltirilgan bo‘lishi mumkin."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_10_03_02",
+          "prompt": "Faqat bitta noutbukda Wi-Fi ishlamaydi, oilaning boshqa qurilmalari ishlayapti. Nimadan boshlaysiz?",
+          "options": [
+            "Provayderga barcha mahalla interneti uzildi deb aytish",
+            "Noutbukdagi Wi-Fi yoqilganini va tarmoqni tekshirish",
+            "Router simini tortish",
+            "Fayllarni o‘chirish"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Boshqa qurilmalar ishlayotganiga zid.",
+            "To‘g‘ri: muammo bitta qurilmada bo‘lsa, avval o‘sha qurilmani tekshiring.",
+            "Boshqalarning aloqasini uzib qo‘yishi mumkin.",
+            "Fayl o‘chirish tarmoqni tuzatmaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_10_03_03",
+          "prompt": "USB diskda fayl ko‘chirish tugamadi. Uni qanday uzasiz?",
+          "options": [
+            "Kabelni kuch bilan tortish",
+            "Noutbukni tokdan uzish",
+            "Avval fayl ko‘chirish tugashini kutib, Safely remove hardware dan foydalanish",
+            "USB diskni urish"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Kabel yoki port shikastlanishi mumkin va fayl buzilishi mumkin.",
+            "Quvvatni uzish ma’lumot yo‘qotadi.",
+            "To‘g‘ri: yozish tugagach xavfsiz chiqarish ma’lumot buzilish xavfini kamaytiradi.",
+            "Urish qurilmaga zarar yetkazadi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_10_03_04",
+          "prompt": "Ovoz belgisi mute holatida. Eng sodda keyingi amal?",
+          "options": [
+            "Mute ni o‘chirib, ovozni xavfsiz darajaga ko‘tarish",
+            "Bluetooth drayverini o‘chirish",
+            "Windows papkalarini tozalash",
+            "Yangilanishni kuch bilan to‘xtatish"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "To‘g‘ri: avval oddiy, qaytariladigan ovoz sozlamasini tekshiring.",
+            "Drayverni o‘chirish keraksiz va murakkab.",
+            "Papkalar audio mute ni tuzatmaydi.",
+            "Yangilanishni uzish muammoni hal qilmaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_10_03_05",
+          "prompt": "Portdan kuygan hid keldi va ulagich qiziyapti. Qanday qaror xavfsiz?",
+          "options": [
+            "Portni metall buyum bilan kavlash",
+            "Qurilmani ochib tekshirish",
+            "Ulagichni kuch bilan qayta-qayta tiqish",
+            "Qurilmani ishlatmay, quvvatni xavfsiz uzish imkoni bo‘lsa uzib, texnik yoki mas’ulga xabar berish"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Metall buyum elektr toki va qisqa tutashuv xavfini tug‘diradi.",
+            "Korpusni ochish tayyorgarliksiz xavfli.",
+            "Kuch ishlatish portni ko‘proq shikastlaydi.",
+            "To‘g‘ri: jismoniy xavf belgilarida foydalanishni to‘xtatib, mutaxassisga murojaat qiling."
+          ]
+        }
+      ],
+      "summary": [
+        "Internet, ovoz va tashqi qurilmalarda avval bitta omilni tekshirib taqqoslang.",
+        "Kuch ishlatmang yoki korpusni ochmang; xavf yoki davom etgan nosozlikda texnikdan yordam oling."
+      ],
+      "commonMistakes": [
+        "Ovoz boshqa output device ga ketayotganini tekshirmaslik.",
+        "USB kabelini uzatish tugashidan oldin tortish.",
+        "Qurilma korpusini mustaqil ochish."
+      ],
+      "reminder": "Keyingi darsda xotira, Windows update va printer muammolarini ko‘rib, so‘ng yakuniy loyihani bajarasiz.",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/fix-sound-or-audio-problems-in-windows-73025246-b61c-40fb-671a-2535c7cd56c8",
+        "https://support.microsoft.com/en-us/windows/manage-wi-fi-networks-in-windows-1f881677-b569-0cd5-010d-e3cd3579d263",
+        "https://support.microsoft.com/en-us/windows/hardware/printer/fix-printer-not-found-and-printer-not-recognized-errors-in-windows"
+      ],
+      "id": "lesson_computer_10_03",
+      "prerequisites": [
+        "lesson_computer_10_02"
+      ],
+      "nextLessonId": "lesson_computer_10_04"
+    },
+    {
+      "title": "Xotira, yangilanishlar va printer bilan bog‘liq oddiy muammolar",
+      "description": "Disk joyini xavfsiz bo‘shating, yangilanishni uzmang va printer navbatidagi asosiy holatlarni tekshiring.",
+      "estimatedMinutes": 10,
+      "difficulty": "easy",
+      "objectives": [
+        "Disk bo‘sh joyini va keraksiz shaxsiy fayllarni xavfsiz ko‘rib chiqadi.",
+        "Yangilanish paytida ish va quvvat xavfsizligini saqlaydi.",
+        "Printer nomi, qog‘oz, ulanish va navbatni tekshirib, keyingi qadamni tanlaydi."
+      ],
+      "introduction": "Topshiriqni chop etish kerak, lekin Windows joy kamligini va printer Offline ekanini ko‘rsatmoqda. Avval fayllarni shoshilib o‘chirmay joyni, keyin printer ulanishini tekshiramiz.",
+      "explanation": [
+        "Diskda bo‘sh joy kam bo‘lsa, Settings / Параметры / Sozlamalar → System / Система / Tizim → Storage / Память / Xotira orqali foydalanish toifalarini ko‘ring. Downloads / Загрузки / Yuklamalar va Recycle Bin / Корзина / Savat ichidagi o‘zingizning fayllarni ochib ko‘ring, faqat kerak emasligini bilsangiz o‘chiring. Temporary files / Временные файлы / Vaqtinchalik fayllar va Storage Sense / Контроль памяти / Xotira nazorati kabi vositalar Windows sozlamalarida bor, lekin tanlovlarini o‘qib chiqing; Windows yoki Program Files / Программные файлы / Dastur fayllari papkalarini qo‘lda o‘chirmang.",
+        "Windows Update yangilanish o‘rnatayotgan bo‘lsa, qurilmani tokdan ajratmang va qayta-qayta majburan o‘chirmang. Noutbuk quvvatga ulangan bo‘lsin, ishni saqlang va Settings / Параметры / Sozlamalar holatini tekshiring. Tashkilot qurilmasida yangilanish vaqti IT siyosati bilan boshqarilishi mumkin.",
+        "Printer ishlamasa, to‘g‘ri printer tanlanganmi, quvvat va kabel/Wi-Fi ulanganmi, qog‘oz va siyoh/toner bormi tekshiring. Windows printer queue/navbatida hujjat kutib qolgan bo‘lishi mumkin; o‘zingiz yuborgan keraksiz ishni bekor qiling. Drayverni noma’lum saytdan olmang; ishlab chiqaruvchi yoki tashkilotning rasmiy yordamini ishlating."
+      ],
+      "terms": [
+        {
+          "term": "Bo‘sh joy",
+          "meaning": "Diskda yangi fayl va dasturlar uchun qolgan saqlash hajmi.",
+          "en": "Free space",
+          "ru": "Свободное место"
+        },
+        {
+          "term": "Print queue",
+          "meaning": "Printerga yuborilgan, bajarilishini kutayotgan ishlar ro‘yxati.",
+          "en": "Print queue",
+          "ru": "Очередь печати"
+        },
+        {
+          "term": "Offline printer",
+          "meaning": "Kompyuter hozir printer bilan bog‘lana olmayotgan holat.",
+          "en": "Offline printer",
+          "ru": "Автономный принтер"
+        },
+        {
+          "term": "Storage Sense",
+          "meaning": "Keraksiz vaqtinchalik faylni sozlama asosida boshqarishga yordam beradigan Windows funksiyasi.",
+          "en": "Storage Sense",
+          "ru": "Контроль памяти"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "Disk joyini ko‘ring",
+          "detail": "Settings / Параметры / Sozlamalar → System / Система / Tizim → Storage / Память / Xotira ni ochib, katta toifani aniqlang; shaxsiy faylni o‘chirishingizdan oldin tarkibini tekshiring.",
+          "en": "Storage",
+          "ru": "Память устройства"
+        },
+        {
+          "action": "Yangilanishni xavfsiz kuting",
+          "detail": "Windows Update holatini ko‘rib, noutbukni quvvatga ulang va jarayon tugashiga imkon bering.",
+          "en": "Windows Update",
+          "ru": "Центр обновления Windows"
+        },
+        {
+          "action": "Printer navbatini tekshiring",
+          "detail": "Settings / Параметры / Sozlamalar → Bluetooth & devices / Bluetooth и устройства / Bluetooth va qurilmalar → Printers & scanners / Принтеры и сканеры / Printerlar va skanerlar da to‘g‘ri printerni ko‘ring; qog‘oz, ulanish va navbatni tekshiring.",
+          "en": "Printers & scanners / Print queue",
+          "ru": "Принтеры и сканеры / Очередь печати"
+        }
+      ],
+      "visual": {
+        "kind": "flow",
+        "title": "Disk va printer muammosini tartib bilan tekshirish",
+        "labels": [
+          "Storage: fayl toifalarini ko‘rish",
+          "Keraksiz shaxsiy faylni tasdiqlash",
+          "Update: quvvat va rasmiy holat",
+          "Printer: nom + ulanish + qog‘oz",
+          "Navbat: o‘z ishingizni tekshirish"
+        ],
+        "caption": "Tizim faylini qo‘lda o‘chirmang; yangilanishni uzmang; printer drayverini rasmiy manbadan oling."
+      },
+      "activity": {
+        "kind": "troubleshooting",
+        "goal": "Disk, yangilanish va printer holatlarini xavfsiz ajratib yeching.",
+        "instructions": [
+          "Disk toifasidan o‘zingizning keraksiz faylni aniqlang.",
+          "Yangilanish holatida quvvat va saqlashni tekshiring.",
+          "Printerda to‘g‘ri qurilma, ulanish, qog‘oz va navbatni ko‘ring."
+        ],
+        "task": "Noutbukda joy kam, update 60% da, printer Offline. Simulyatsiyada birinchi navbatdagi xavfsiz amallarni tanlang."
+      },
+      "examples": [
+        "Chop etishdagi navbatda eski ikki nusxa qolsa, faqat o‘zingiz yuborgan ortiqcha ishni bekor qiling.",
+        "Windows yangilanishi uchun disk joyi kerak bo‘lsa, avval Storage tavsiyalarini o‘qing va shaxsiy fayllarni zaxiralang."
+      ],
+      "assignment": {
+        "instructions": [
+          "Settings / Параметры / Sozlamalar da disk joyini tekshiradigan yo‘lni yozing.",
+          "Yangilanish davomida noutbukni qanday xavfsiz saqlashingizni ayting.",
+          "Printer uchun besh bandli tekshiruv tuzing: printer nomi, ulanish, qog‘oz, navbat, rasmiy yordam."
+        ],
+        "criteria": [
+          "Storage ko‘rinishidan foydalanadi va o‘chirishdan oldin faylni tekshiradi.",
+          "Yangilanishni uzmaydi.",
+          "Printer muammosini sodda sabablar bo‘yicha tekshiradi."
+        ]
+      },
+      "quiz": [
+        {
+          "id": "q_lesson_computer_10_04_01",
+          "prompt": "Disk joyi kam. Downloads ichida eski fayllar bor, lekin nomi noma’lum. Nima qilasiz?",
+          "options": [
+            "Faylni ochib ko‘rib, kerak emasligi tasdiqlansa o‘chirish",
+            "Barcha Windows papkalarini o‘chirish",
+            "Noma’lum cleaner o‘rnatish",
+            "Barcha faylni savatchaga tashlab tozalash"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "To‘g‘ri: o‘zingizga tegishli faylni tarkibini tekshirib keyin qaror qiling.",
+            "Tizim papkalarini o‘chirish Windowsni buzadi.",
+            "Noma’lum dastur zararli bo‘lishi mumkin.",
+            "Barcha faylni ko‘rmasdan o‘chirish ma’lumot yo‘qotadi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_10_04_02",
+          "prompt": "Windows Update 60% da va noutbuk zaryadi kam. Eng ma’qul qadam?",
+          "options": [
+            "Qopqog‘ini kuch bilan urib o‘chirish",
+            "Update fayllarini qo‘lda o‘chirish",
+            "Quvvatga ulab, rasmiy jarayon tugashini kutish",
+            "Tokni uzib qayta-qayta yoqish"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Majburan o‘chirish tizimni buzishi mumkin.",
+            "Update fayllarini qo‘lda o‘chirmang.",
+            "To‘g‘ri: quvvatga ulang va o‘rnatishni uzmang.",
+            "Takroriy uzish o‘rnatishni buzishi mumkin."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_10_04_03",
+          "prompt": "Printer Offline. Qaysi tekshiruv ketma-ketligi oqilona?",
+          "options": [
+            "Printer korpusini ochish → simlarni tortish",
+            "To‘g‘ri printer → quvvat/ulanish → qog‘oz/toner → navbat",
+            "Faqat hujjat shriftini o‘zgartirish",
+            "Tizim papkasini o‘chirish"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Korpusni ochish tayyorgarliksiz xavfli.",
+            "To‘g‘ri: oddiy ulanish va materiallardan boshlang.",
+            "Shrift Offline holatini tuzatmaydi.",
+            "Tizim papkasi printer aloqasiga yechim emas."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_10_04_04",
+          "prompt": "Print queue da siz yuborgan noto‘g‘ri ikki nusxa kutib turibdi. Nima qilishingiz mumkin?",
+          "options": [
+            "Boshqa odamning maxfiy hujjatlarini ochish",
+            "Printerni zavod sozlamasiga qaytarish",
+            "Barcha update ni o‘chirish",
+            "O‘zingiz yuborgan ortiqcha ishni queue dan bekor qilish"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Boshqa odam hujjatini ochish maxfiylikni buzadi.",
+            "Bu ortiqcha va sozlamalarni yo‘qotishi mumkin.",
+            "Yangilanish printer navbatini bekor qilmaydi.",
+            "To‘g‘ri: kerakmas o‘z ishingizni bekor qilish queue ni tozalashi mumkin."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_10_04_05",
+          "prompt": "Printer drayveri kerak. Uni qayerdan olasiz?",
+          "options": [
+            "Printer ishlab chiqaruvchisi yoki tashkilotning rasmiy sayti/yordamidan",
+            "Qidiruvdagi noma’lum yuklash saytidan",
+            "Emaildagi tasodifiy .exe havolasidan",
+            "Boshqa qurilmadan ruxsatsiz ko‘chirib"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "To‘g‘ri: rasmiy manba mos va xavfsiz drayver topishga yordam beradi.",
+            "Noma’lum manbada zararli fayl bo‘lishi mumkin.",
+            "Kutilmagan .exe havolani ishlatmang.",
+            "Litsenziya va moslikni tekshirish kerak."
+          ]
+        }
+      ],
+      "summary": [
+        "Disk joyini Settings / Параметры / Sozlamalar orqali ko‘rib, shaxsiy faylni tekshirganingizdan keyin o‘chiring.",
+        "Yangilanishni quvvatda yakunlang; printerda nom, aloqa, material va navbatni tekshiring."
+      ],
+      "commonMistakes": [
+        "Tizim papkalarini joy bo‘shatish uchun o‘chirish.",
+        "Yangilanishni majburan uzish.",
+        "Printer navbatida begona hujjatlarni ochish."
+      ],
+      "reminder": "Keyingi darsda kurs davomida o‘rgangan amallaringizni bitta yakuniy loyihada birlashtirasiz.",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/free-up-drive-space-in-windows",
+        "https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/troubleshoot-problems-updating-windows",
+        "https://support.microsoft.com/en-us/windows/hardware/printer/fix-printer-connection-and-printing-problems-in-windows"
+      ],
+      "id": "lesson_computer_10_04",
+      "prerequisites": [
+        "lesson_computer_10_03"
+      ],
+      "nextLessonId": "lesson_computer_10_05"
+    },
+    {
+      "title": "Yakuniy amaliy loyiha: Mahalla tadbiri uchun raqamli to‘plam",
+      "description": "Papka, hujjat, jadval, taqdimot, PDF va xavfsiz ulashishni birlashtirib, o‘z ishingizni tekshiring.",
+      "estimatedMinutes": 45,
+      "difficulty": "medium",
+      "objectives": [
+        "Tadbir fayllari uchun mantiqiy papka tuzilmasini yaratadi.",
+        "Formatlangan hujjat, hisob-kitobli jadval va qisqa taqdimot tayyorlaydi.",
+        "Hujjatni PDF ga eksport qilib, yakuniy fayllarni tartiblaydi.",
+        "Faylni xavfsiz ulashib, kompyuter xavfsizligi bo‘yicha qarorlarini asoslaydi."
+      ],
+      "introduction": "Mahallada kitobxonlik tadbiri bo‘ladi. Sizga e’lon, taxminiy xarajatlar va uch daqiqalik taqdimot tayyorlash topshirildi. Bu yakuniy loyiha fayl boshqaruvi, ofis dasturlari, internet va xavfsizlik ko‘nikmalarini birlashtiradi.",
+      "explanation": [
+        "Loyihani bajarishga taxminan 45–60 daqiqa ajrating; xohlasangiz saqlangan holatda bir necha o‘tirishda davom ettiring. Ishni Tadbir_Kitobxonlik papkasidan boshlang: Hujjatlar, Jadval, Taqdimot va PDF kabi bo‘limlar yarating. Faylga sana yoki mazmunni bildiradigan nom bering. Tushunarli nom va papka tuzilmasi natijani topish, tekshirish va ulashishni osonlashtiradi.",
+        "Matn hujjatida tadbir maqsadi, vaqt-joy va aloqa usulini yozing; sarlavha va jadval bilan o‘qiladigan qiling. Elektron jadvalda kamida beshta xayoliy xarajatni alohida qatorga kiriting, SUM bilan jami hisoblang va natijani qo‘lda taxminan tekshiring. Taqdimotda kirish, asosiy fikrlar va yakun bo‘lsin; slaydlar uzun matn emas, tayanch fikrlarni ko‘rsatsin.",
+        "Hujjatni PDF ga eksport qilib, ochib sahifa soni va matnni tekshiring. Tahrir uchun asl DOCX yoki boshqa ishchi nusxani saqlang. Yakuniy fayllarni kursdosh bilan ulashishda faqat zarur ko‘rish/tahrir ruxsatini tanlang; umumiy linkni va qabul qiluvchini tekshiring. Yakunda shaxsiy ma’lumot yo‘qligi va fayllar saqlanganini tekshirib, umumiy qurilmadan chiqib keting."
+      ],
+      "terms": [
+        {
+          "term": "Capstone",
+          "meaning": "Bir nechta darsda o‘rganilgan ko‘nikmalarni bitta amaliy vazifada qo‘llaydigan yakuniy loyiha.",
+          "en": "Capstone project",
+          "ru": "Итоговый проект"
+        },
+        {
+          "term": "Checklist",
+          "meaning": "Vazifa talablari bajarilganini tekshiradigan ro‘yxat.",
+          "en": "Checklist",
+          "ru": "Контрольный список"
+        },
+        {
+          "term": "Rubric",
+          "meaning": "Natijani oldindan ma’lum mezonlar bilan baholash jadvali.",
+          "en": "Rubric",
+          "ru": "Критерии оценки"
+        },
+        {
+          "term": "Least privilege",
+          "meaning": "Har bir foydalanuvchiga vazifasi uchun kerak bo‘lgan eng kam ruxsatni berish tamoyili.",
+          "en": "Least privilege",
+          "ru": "Принцип минимальных привилегий"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "Loyiha papkasini yarating",
+          "detail": "Documents ichida Tadbir_Kitobxonlik papkasini yarating; hujjat, jadval, taqdimot va PDF uchun mazmunli nomlardan foydalaning.",
+          "en": "New folder",
+          "ru": "Создать папку"
+        },
+        {
+          "action": "Uch mahsulotni tayyorlang",
+          "detail": "Hujjatda jadval va sarlavha; elektron jadvalda SUM; taqdimotda qisqa, o‘qiladigan slaydlar yarating.",
+          "en": "Document / Spreadsheet / Presentation",
+          "ru": "Документ / Таблица / Презентация"
+        },
+        {
+          "action": "Eksport, ulashish va tekshirish",
+          "detail": "Hujjatni PDF ga aylantirib qayta oching. Xayoliy guruh a’zosiga faqat zarur ruxsat bering, fayllarni tekshirib akkauntdan chiqing.",
+          "en": "Export PDF / Share / Sign out",
+          "ru": "Экспорт в PDF / Поделиться / Выйти"
+        }
+      ],
+      "visual": {
+        "kind": "hierarchy",
+        "title": "Yakuniy loyiha mahsulotlari va tekshiruv oqimi",
+        "labels": [
+          "Papka: Tadbir_Kitobxonlik",
+          "Hujjat: e’lon + jadval",
+          "Jadval: 5+ xarajat + SUM",
+          "Taqdimot: 5–7 slayd",
+          "PDF: eksport + qayta ko‘rish",
+          "Ulashish: aniq ruxsat + xavfsizlik"
+        ],
+        "caption": "Har mahsulot boshqasini qo‘llaydi. Yuborishdan oldin format, hisob, fayl nomi va qabul qiluvchini tekshiring."
+      },
+      "activity": {
+        "kind": "capstone",
+        "goal": "Kurs davomida o‘rgangan kompyuter ko‘nikmalarini xavfsiz, to‘liq amaliy ketma-ketlikda qo‘llang.",
+        "instructions": [
+          "Papka tuzilmasini yarating va fayllarga tushunarli nom bering.",
+          "Tadbir hujjati, xarajatlar jadvali va taqdimotni tayyorlang.",
+          "Hujjatni PDF ga eksport qilib, fayllarni joyiga qo‘ying.",
+          "Simulyatsiyada xavfsiz ulashish ruxsatini tanlang.",
+          "Yakuniy checklist bo‘yicha natijani o‘zingiz baholang."
+        ],
+        "task": "Mahalla kitobxonlik kuni uchun raqamli to‘plam yarating: papka, formatlangan e’lon, besh xarajatli va formulali jadval, qisqa taqdimot, tekshirilgan PDF, tartibli yakuniy fayllar, xavfsiz ulashish va qisqa xavfsizlik tekshiruvi."
+      },
+      "examples": [
+        "Sinf loyihasida bir o‘quvchi hujjatni tahrir qiladi, ustoz izoh qoldiradi, boshqalar faqat ko‘radi.",
+        "Tadbir xarajatlari Excel da hisoblanadi va yakuniy hisobot PDF ko‘rinishida ulashiladi."
+      ],
+      "assignment": {
+        "instructions": [
+          "Documents/Документы ichida Tadbir_Kitobxonlik papkasini yarating; ichida Hujjatlar, Jadval, Taqdimot va PDF bo‘limlarini tashkil qiling.",
+          "Hujjat muharririda e’lon yozing: mavzu, maqsad, sana/vaqt, joy va tartibli sarlavha/jadval qo‘shing.",
+          "Excel, Sheets yoki Calc da besh yoki undan ko‘p xayoliy xarajat kiriting; SUM bilan jami hisoblab, natijani tekshiring.",
+          "PowerPoint, Slides yoki Impress da 5–7 slaydlik taqdimot yarating; bitta slaydda bitta asosiy fikr va tegishli vizual bo‘lsin.",
+          "E’lonni PDF ga eksport qiling, qayta ochib tekshiring va barcha fayllarni mos papkaga saqlang.",
+          "Simulyatsiyada ustozga hujjatni ko‘rish yoki izoh, guruh rahbariga tahrir ruxsatini bering; ommaviy linkni yoqmang.",
+          "Ruxsat berilgan shaxsiy yoki maktab joyiga yakuniy fayllarni saqlang; ularni qayta ochib nomi, joyi va mazmunini tekshiring. Umumiy qurilmadagi vaqtinchalik shaxsiy nusxalarni faqat zaxira joyi tekshirilgach olib tashlang va akkauntdan chiqing."
+        ],
+        "criteria": [
+          "Papka tuzilmasi va nomlar fayllarni topishga yordam beradi.",
+          "Hujjat o‘qiladigan, to‘liq va to‘g‘ri formatda.",
+          "Jadvalda besh+ yozuv, ishlaydigan jami formulasi va tekshirilgan natija bor.",
+          "Taqdimot qisqa, mantiqiy va manbali vizualga ega.",
+          "PDF ochilib, ko‘rinish va sahifa tekshirilgan.",
+          "Ulashish eng kam kerakli ruxsat bilan bajarilib, umumiy link cheklangan.",
+          "Parol/MFA kodi oshkor qilinmagan; shubhali havola yoki fayl ishlatilmagan."
+        ]
+      },
+      "quiz": [
+        {
+          "id": "q_lesson_computer_10_05_01",
+          "prompt": "Tadbir loyihasida xarajatlar jadvali yaratildi, lekin jami qo‘lda yozilgan. Boshqa summa o‘zgarsa nima qilasiz?",
+          "options": [
+            "Jami katagini bezash",
+            "Barcha qiymatni PDF ga aylantirish",
+            "SUM formulasidan foydalanib, diapazonni va natijani tekshirish",
+            "Jadvalni ulashishni yoqish"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Bezak hisob-kitobni yangilamaydi.",
+            "PDF jadval hisobini interaktiv qilmaydi.",
+            "To‘g‘ri: formula qiymat o‘zgarganda natijani qayta hisoblaydi.",
+            "Ulashish hisoblashni bajarmaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_10_05_02",
+          "prompt": "O‘qituvchi e’lonni izohlashi, guruh rahbari esa tahrirlashi kerak. Qaysi ruxsatlar mos?",
+          "options": [
+            "Ikkalasiga ham Anyone with link: Editor",
+            "O‘qituvchiga Remove access, guruh rahbariga Viewer",
+            "Ikkalasiga ham parolni emailda yuborish",
+            "O‘qituvchiga Commenter, guruh rahbariga Editor"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Ochiq tahrir huquqi ortiqcha va xavfli.",
+            "O‘qituvchi izoh bera olmaydi, guruh rahbari tahrir qila olmaydi.",
+            "Parolni email orqali ulashmang.",
+            "To‘g‘ri: izoh va tahrir ehtiyojiga mos ruxsatlarni tanlang."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_10_05_03",
+          "prompt": "E’lon DOCX dan PDF ga eksport qilindi. Qaysi tekshiruvni qilasiz?",
+          "options": [
+            "Fayl nomiga qarab uni to‘g‘ri deb yuborish",
+            "PDF ni ochib sahifa uzilishi, matn va barcha ma’lumotni ko‘rish",
+            "Asl hujjatni o‘chirish",
+            "PDF ni tahrirlanadigan DOCX deb ko‘rsatish"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Nom mazmunni kafolatlamaydi.",
+            "To‘g‘ri: eksportni ochib ko‘rish format xatolarini topadi.",
+            "Asl nusxa kerak bo‘lishi mumkin.",
+            "PDF va DOCX vazifasi bir xil emas."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_10_05_04",
+          "prompt": "Yakuniy loyihada telefon raqami va pasport nusxasi kerak emas, ammo AI yordamchisiga loyiha tavsifini berasiz. Nima qilasiz?",
+          "options": [
+            "Faqat umumiy tavsifni berib, shaxsiy ma’lumotni kiritmaslik",
+            "Pasportni ham yuborib, ko‘proq aniqlik kutish",
+            "Parol va MFA kodini qo‘shish",
+            "Ommaviy chatga fayllarni to‘liq joylash"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "To‘g‘ri: maxfiy ma’lumotni AI so‘roviga kiritmang.",
+            "Pasport vazifaga kerak emas va sezgir.",
+            "Parol va kod hech qachon promptga kiritilmaydi.",
+            "Ochiq chat maxfiy faylni tarqatishi mumkin."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_10_05_05",
+          "prompt": "Loyiha tugadi va siz kutubxona kompyuteridan foydalandingiz. Yakunlashdan oldin nima qilasiz?",
+          "options": [
+            "Brauzer tablarini ochiq qoldirish",
+            "Parolni ish stolida yozib qoldirish",
+            "Tasdiqlangan joyga saqlab, fayllarni qayta ochib tekshirish; so‘ng umumiy kompyuterdagi shaxsiy nusxalarni olib tashlab akkauntdan chiqish",
+            "Barcha papkani tasodifan o‘chirish"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Ochiq tab akkauntga yo‘l qoldirishi mumkin.",
+            "Parolni qoldirish hisobni xavfga qo‘yadi.",
+            "To‘g‘ri: tasdiqlangan joyda nusxani qayta ochib tekshiring; keyin umumiy qurilmada qolgan shaxsiy nusxalarni olib tashlab, akkauntdan chiqing.",
+            "Loyihani o‘chirib yuborish natijani yo‘qotadi."
+          ]
+        }
+      ],
+      "summary": [
+        "Papka, hujjat, jadval, taqdimot va PDF ni bir loyiha oqimida tayyorladingiz.",
+        "Faylni tekshirib ulashing, ruxsatni cheklang va xavfsizlik odatlarini davom ettiring."
+      ],
+      "commonMistakes": [
+        "Yakuniy fayllarni papkaga tartiblamaslik.",
+        "Hisobni qo‘lda yozib, formulani tekshirmaslik.",
+        "PDF ni ochmaslik yoki bulut ruxsatini hammaga ochish."
+      ],
+      "reminder": "Kurs yakunlandi: endi yangi vazifani kichik qadamlarga ajrating, natijani tekshiring va xavfsiz saqlang.",
+      "sources": [
+        "https://support.microsoft.com/en-us/word",
+        "https://support.microsoft.com/en-us/excel",
+        "https://support.microsoft.com/en-us/powerpoint",
+        "https://support.microsoft.com/en-us/office/collab-files/save-or-convert-to-pdf-or-xps-in-office-desktop-apps",
+        "https://support.google.com/drive/answer/7166529?hl=en",
+        "https://www.cisa.gov/secure-our-world"
+      ],
+      "id": "lesson_computer_10_05",
+      "prerequisites": [
+        "lesson_computer_10_04"
+      ],
+      "nextLessonId": null
+    }
+  ]
+}

@@ -1,0 +1,800 @@
+{
+  "id": "computer_m02",
+  "title": "Sichqoncha va klaviaturadan foydalanish",
+  "description": "Sichqoncha va klaviatura bilan boshqarish, matn terish va tahrirlashni amaliy mashqlarda o‘rganing.",
+  "lessons": [
+    {
+      "title": "Sichqoncha bilan ishlash: click, double-click, right-click",
+      "description": "Ko‘rsatkichni boshqarish, tanlash, ochish va obyektni sudrashni mashq qiling.",
+      "estimatedMinutes": 9,
+      "difficulty": "easy",
+      "objectives": [
+        "Bir marta bosish, ikki marta bosish va o‘ng tugma vazifalarini farqlaydi.",
+        "Ko‘rsatkichni nishonga olib, obyektni sudrab kerakli joyga olib boradi."
+      ],
+      "introduction": "Ish stolida kerakli hujjat belgisi turibdi. Uni tanlash, ochish yoki boshqa joyga ko‘chirish uchun sichqonchaning turli harakatlari kerak bo‘ladi.",
+      "explanation": [
+        "Sichqoncha ko‘rsatkichni ekranda harakatlantiradi. Chap tugmani bir marta bosish odatda obyektni tanlaydi yoki buyruqni bajaradi. Fayl va papkani ochish uchun ko‘pincha ikki marta tez bosiladi; ayrim sozlamalarda bir marta bosib ochish mumkin.",
+        "O‘ng tugma kontekst menyusini ochadi. U yerdan obyektga tegishli amallarni tanlaysiz, masalan Rename yoki Copy. Menyu ichidagi buyruqlar tanlangan joyga qarab o‘zgaradi. Windows 11da ayrim eski buyruqlarni ko‘rish uchun Show more options kerak bo‘lishi mumkin.",
+        "Sudrash uchun chap tugmani bosib ushlab turing, ko‘rsatkichni yangi joyga olib boring va qo‘yib yuboring. Belgini ko‘chirishdan oldin to‘g‘ri papkani tekshiring. G‘ildirak sahifani yuqoriga-pastga aylantiradi; g‘ildirak bosilishi ham ayrim dasturlarda qo‘shimcha amal bajaradi."
+      ],
+      "terms": [
+        {
+          "term": "Click",
+          "meaning": "Tugmani bosib qo‘yib yuborish; odatda tanlash yoki amalni ishga tushiradi.",
+          "en": "Click",
+          "ru": "Щелчок"
+        },
+        {
+          "term": "Double-click",
+          "meaning": "Chap tugmani qisqa oraliqda ikki marta bosish; ko‘pincha fayl yoki papkani ochadi.",
+          "en": "Double-click",
+          "ru": "Двойной щелчок"
+        },
+        {
+          "term": "Context menu",
+          "meaning": "Tanlangan obyektga tegishli buyruqlar ro‘yxati.",
+          "en": "Context menu",
+          "ru": "Контекстное меню"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "Belgini tanlang",
+          "detail": "Chap tugmani bir marta bosing; belgi ajralib ko‘rinadi.",
+          "en": "Click",
+          "ru": "Щелчок"
+        },
+        {
+          "action": "Papkani oching",
+          "detail": "Ko‘rsatkichni papkaga olib borib, chap tugmani ikki marta bosing.",
+          "en": "Open",
+          "ru": "Открыть"
+        },
+        {
+          "action": "Qo‘shimcha buyruqni ko‘ring",
+          "detail": "O‘ng tugmani bosing. Windows 11da eski buyruqlar uchun Show more optionsni tanlang.",
+          "en": "Show more options",
+          "ru": "Показать дополнительные параметры"
+        }
+      ],
+      "visual": {
+        "kind": "diagram",
+        "title": "Sichqoncha harakatlari nimani o‘zgartiradi?",
+        "labels": [
+          "Bir marta: tanlash",
+          "Ikki marta: ochish",
+          "O‘ng tugma: amallar menyusi",
+          "Ushlab sudrash: joyini o‘zgartirish"
+        ],
+        "caption": "Harakatni avval bitta belgida mashq qiling, keyin haqiqiy faylda qo‘llang."
+      },
+      "activity": {
+        "kind": "mouse",
+        "goal": "Ko‘rsatkichni boshqarish va to‘rtta sichqoncha amalini to‘g‘ri bajarish.",
+        "instructions": [
+          "Ko‘rsatkichni rangli nishonga olib boring.",
+          "Bitta belgini bir marta bosib tanlang, keyin ikki marta bosib oching.",
+          "Kartani bosib ushlab belgilangan qutiga sudrang.",
+          "O‘ng tugma menyusidan ko‘rsatilgan buyruqni tanlang; xato bo‘lsa qayta boshlang."
+        ],
+        "task": "Belgini tanlang, papkani oching, faylni dars papkasiga sudrang va kontekst menyusidan Rename amali qayerda ekanini toping."
+      },
+      "examples": [
+        "Ish stolida papka ochish uchun ikki marta bosish mumkin; faylni tasodifan sudrab yubormaslik uchun avval tanlanganini tekshiring.",
+        "Sensorli panelda o‘ng tugma amali panel turiga qarab ikki barmoq bilan bosish orqali bajarilishi mumkin."
+      ],
+      "assignment": {
+        "instructions": [
+          "Simulyatorda nishonga ko‘rsatkich olib borib bitta bosishni bajaring.",
+          "Papka belgisini ikki marta bosib oching.",
+          "Bitta kartani ushlab sudrang va o‘ng tugma menyusini ko‘rsating."
+        ],
+        "criteria": [
+          "Harakatlar vazifaga mos tanlangan.",
+          "Sudrashda tugma ushlab turilib, nishonga to‘g‘ri qo‘yilgan."
+        ]
+      },
+      "quiz": [
+        {
+          "id": "q_lesson_computer_02_01_01",
+          "prompt": "Hujjat belgisini tanlab, hali ochmaslik kerak. Qaysi amal?",
+          "options": [
+            "G‘ildirakni aylantirish",
+            "Chap tugma bilan bir marta bosish",
+            "Ikki marta bosish",
+            "O‘ng tugmani uzoq bosib turish"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "G‘ildirak sahifani aylantiradi.",
+            "Bir marta bosish odatda belgini tanlaydi, ochmaydi.",
+            "Ikki marta bosish ko‘pincha ochish uchun ishlatiladi.",
+            "O‘ng tugma kontekst menyusini ko‘rsatadi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_02_01_02",
+          "prompt": "Papka belgisi tanlangan, lekin papka ochilmadi. Odatdagi Windows sozlamasida nima qilasiz?",
+          "options": [
+            "Chap tugma bilan bir marta bosib, papka ochilishini kutasiz",
+            "F2 bosib papka nomini o‘zgartirasiz",
+            "Chap tugmani ikki marta bosasiz",
+            "O‘ng tugmani bosib, kontekst menyusidan Rename ni tanlaysiz"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Bir marta bosish papkani odatda tanlaydi; ochish uchun yana amal kerak.",
+            "F2 nomni o‘zgartirish uchun, papkani ochish uchun emas.",
+            "Ikki marta bosish ko‘pincha fayl yoki papkani ochadi.",
+            "Rename papka nomini o‘zgartiradi; uni ochmaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_02_01_03",
+          "prompt": "Faylni boshqa papkaga olib o‘tish kerak. Sudrashning to‘g‘ri usuli qaysi?",
+          "options": [
+            "Faylga bir marta bosib, qo‘lni olib qochish",
+            "G‘ildirakni tez aylantirish",
+            "O‘ng tugmani bosib ko‘rsatkichni ko‘chirish",
+            "Chap tugmani bosib ushlab, faylni olib borib, qo‘yib yuborish"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Bir marta bosish obyektni tanlaydi, lekin sudramaydi.",
+            "G‘ildirak sahifani aylantiradi.",
+            "O‘ng tugma menyuni ochadi, chap tugma bilan sudrashdan farq qiladi.",
+            "Bosib ushlab turish obyektni ko‘rsatkich bilan olib yuradi; nishonni qo‘yib yuborgandan keyin tekshiring."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_02_01_04",
+          "prompt": "O‘ng tugmani bosganda Copy va Rename kabi buyruqlar chiqdi. Bu nima?",
+          "options": [
+            "Kontekst menyusi",
+            "Start menyusi",
+            "Vazifalar paneli",
+            "Qidiruv maydoni"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Kontekst menyusi tanlangan fayl yoki joyga tegishli buyruqlarni beradi.",
+            "Start menyusi ilova va tizim amallarini ochadi.",
+            "Taskbar ochiq ilovalar va belgilarni ko‘rsatadi.",
+            "Qidiruv maydoni so‘z yoki ilovani izlaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_02_01_05",
+          "prompt": "Windows 11da eski fayl buyrug‘ini o‘ng tugma menyusida ko‘rmayapsiz. Qaysi amal yordam berishi mumkin?",
+          "options": [
+            "Faylni tanlab, kontekst menyusidagi Rename buyrug‘ini tanlash",
+            "Show more optionsni tanlash",
+            "Faylni ikki marta bosib ochish",
+            "Faylni savatchaga ko‘chirish"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Rename fayl nomini o‘zgartiradi, eski buyruqlar ro‘yxatini ochmaydi.",
+            "Windows 11ning qisqa menyusida ayrim klassik buyruqlar Show more options ichida bo‘ladi.",
+            "Ikki marta bosish faylni ochadi, eski buyruqlarni ko‘rsatmaydi.",
+            "Savatchaga ko‘chirish faylni o‘chirishi mumkin, menyu buyruqlarini ochmaydi."
+          ]
+        }
+      ],
+      "summary": [
+        "Bir marta bosish ko‘pincha tanlaydi, ikki marta bosish ochadi, o‘ng tugma esa menyu chiqaradi.",
+        "Sudrashda chap tugmani ushlab, kerakli joyga olib borib, keyin qo‘yib yuborasiz."
+      ],
+      "commonMistakes": [
+        "Bir marta bosish bilan ikki marta bosishni aralashtirish.",
+        "Sudrashda tugmani erta qo‘yib yuborish yoki faylni noto‘g‘ri papkaga tashlash."
+      ],
+      "reminder": "Keyingi darsda klaviatura tugmalari guruhlarini taniysiz.",
+      "sources": [
+        "https://support.microsoft.com/en-us/accessibility/windows/make-your-mouse-keyboard-and-other-input-devices-easier-to-use",
+        "https://edu.gcfglobal.org/en/computerbasics/using-your-computer/1/"
+      ],
+      "id": "lesson_computer_02_01",
+      "prerequisites": [
+        "lesson_computer_01_04"
+      ],
+      "nextLessonId": "lesson_computer_02_02"
+    },
+    {
+      "title": "Klaviatura tuzilishi va tugmalarning vazifalari",
+      "description": "Harflar, raqamlar, boshqaruv va navigatsiya tugmalarini toping.",
+      "estimatedMinutes": 9,
+      "difficulty": "easy",
+      "objectives": [
+        "Klaviaturadagi harf, raqam, boshqaruv va navigatsiya guruhlarini taniydi.",
+        "Vazifaga mos tugma yoki tugmalar birikmasini tanlaydi."
+      ],
+      "introduction": "Matn yozayotganda raqam kiritish, katta harf yozish va satrni o‘chirish kerak bo‘ladi. Tugmalar guruhini bilish yozishni tezlashtiradi va tasodifiy buyruqlardan saqlaydi.",
+      "explanation": [
+        "Harf va raqam tugmalari matn kiritadi. Qatorning yuqorisidagi raqamlar ko‘pchilik klaviaturalarda belgilar bilan birga ishlaydi. O‘ng tomondagi alohida raqamlar bloki har doim bo‘lavermaydi; undagi Num Lock yoqilgan holat raqam kiritishga ta’sir qilishi mumkin.",
+        "Enter satrni tugatadi yoki tasdiqlaydi, Space bo‘sh joy qo‘shadi, Tab keyingi maydonga o‘tishi mumkin. Shift tugmasini bosib ushlab harf yozsangiz katta harf chiqadi. Caps Lock esa harflarni katta rejimda kiritadi; holat chirog‘i yoki ekrandagi belgi yordam beradi.",
+        "Ctrl, Alt va Windows tugmasi ko‘pincha boshqa tugma bilan birga buyruq beradi. Yo‘nalish tugmalari kursorni yoki tanlovni siljitadi. Tugmalar va joylashuv klaviatura tiliga qarab farq qiladi; tilni o‘zgartirish belgilar joyini ham o‘zgartirishi mumkin."
+      ],
+      "terms": [
+        {
+          "term": "Modifier key",
+          "meaning": "Boshqa tugma bilan birga bosilganda uning amalini o‘zgartiradigan tugma.",
+          "en": "Modifier key",
+          "ru": "Клавиша-модификатор"
+        },
+        {
+          "term": "Shift",
+          "meaning": "Tugma bosilgan paytda katta harf yoki yuqoridagi belgini kiritadi.",
+          "en": "Shift",
+          "ru": "Shift"
+        },
+        {
+          "term": "Num Lock",
+          "meaning": "Raqamlar blokining raqam kiritish yoki boshqa vazifada ishlash holatini o‘zgartiradi.",
+          "en": "Num Lock",
+          "ru": "Num Lock"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "Matn va bo‘sh joy kiriting",
+          "detail": "Harf tugmasini, so‘ng Space tugmasini bosing.",
+          "en": "Space",
+          "ru": "Пробел"
+        },
+        {
+          "action": "Katta harf yozing",
+          "detail": "Shiftni ushlab, harf tugmasini bosing; tugmani qo‘yib yuboring.",
+          "en": "Shift",
+          "ru": "Shift"
+        },
+        {
+          "action": "Keyingi maydonga o‘ting",
+          "detail": "Tab tugmasi shakl yoki dialogdagi keyingi boshqaruvga o‘tishi mumkin.",
+          "en": "Tab",
+          "ru": "Tab"
+        }
+      ],
+      "visual": {
+        "kind": "keyboard",
+        "title": "Klaviatura guruhlari",
+        "labels": [
+          "Harflar va belgilar",
+          "Raqamlar bloki",
+          "Boshqaruv tugmalari",
+          "Yo‘nalish va navigatsiya",
+          "Modifier tugmalar"
+        ],
+        "caption": "Joylashuv modelga qarab farq qiladi; bir xil vazifadagi tugmaning nomini toping."
+      },
+      "activity": {
+        "kind": "keyboard",
+        "goal": "Ko‘rsatilgan vazifani bajaradigan tugma guruhini aniqlang.",
+        "instructions": [
+          "Vaziyat kartasini o‘qing.",
+          "Mos tugma yoki guruhni tanlang.",
+          "Simulyatsiya klaviaturasida tugmani bosing.",
+          "Izohni tekshirib, keyingi vazifaga o‘ting."
+        ],
+        "task": "Bo‘sh joy qo‘shish, katta harf yozish, keyingi maydonga o‘tish va kursorni siljitish amallarini bajaring."
+      },
+      "examples": [
+        "Ro‘yxatdan keyingi maydonga o‘tish uchun Tab bosing; kerakli joyni tekshirib Enter bilan tasdiqlang.",
+        "Katta bosh harf uchun Shiftni bir harf davomida ushlab turish Caps Lockni yoqishdan qulayroq."
+      ],
+      "assignment": {
+        "instructions": [
+          "Klaviaturada harf, raqam, Shift, Enter, Tab va yo‘nalish tugmalarini toping.",
+          "Namuna jumlani katta harf bilan boshlang va keyingi maydonga o‘ting.",
+          "Num Lock mavjud bo‘lsa, holati o‘zgarganda raqam blokini sinab ko‘ring."
+        ],
+        "criteria": [
+          "Har bir tugma vazifasi to‘g‘ri ko‘rsatilgan.",
+          "Katta harf Shift orqali kiritilgan."
+        ]
+      },
+      "quiz": [
+        {
+          "id": "q_lesson_computer_02_02_01",
+          "prompt": "Jumlada ikki so‘z orasiga bo‘sh joy qo‘shish uchun qaysi tugma ishlatiladi?",
+          "options": [
+            "Esc",
+            "Num Lock",
+            "Space",
+            "Tab"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Esc odatda oynadan yoki amaldan chiqadi.",
+            "Num Lock raqamlar blokining holatini o‘zgartiradi.",
+            "Space kursor joyiga bo‘sh joy qo‘shadi.",
+            "Tab ko‘pincha keyingi maydonga o‘tadi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_02_02_02",
+          "prompt": "Caps Lockni yoqmasdan faqat bitta harfni katta yozish kerak. Qaysi amal mos?",
+          "options": [
+            "Num Lockni bosish",
+            "Faqat Tabni bosish",
+            "Caps Lockni yoqish",
+            "Shiftni ushlab, harfni bosish"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Num Lock raqamlar blokiga ta’sir qiladi.",
+            "Tab matnga katta harf kiritmaydi.",
+            "Caps Lock keyingi harflarni ham katta kiritishi mumkin.",
+            "Shiftni harf bilan birga bosib turish bir martalik katta harf beradi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_02_02_03",
+          "prompt": "Shakldagi keyingi maydonga o‘tmoqchisiz. Qaysi tugmani avval sinab ko‘rasiz?",
+          "options": [
+            "Tab",
+            "Caps Lock",
+            "Print Screen",
+            "Backspace"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Tab ko‘p shakllarda keyingi maydonga o‘tadi.",
+            "Caps Lock harflar holatini o‘zgartiradi.",
+            "Print Screen tasvir olish uchun ishlatiladi.",
+            "Backspace kursor oldidagi belgini o‘chiradi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_02_02_04",
+          "prompt": "O‘ng tomondagi raqamlar blokida raqam chiqmayapti. Qaysi holatni tekshirish mumkin?",
+          "options": [
+            "Esc",
+            "Num Lock",
+            "Caps Lock",
+            "Tab"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Esc odatda joriy amal yoki oynadan chiqadi.",
+            "Num Lock ayrim klaviaturalarda raqamlar blokining vazifasini almashtiradi.",
+            "Caps Lock katta harf rejimini o‘zgartiradi.",
+            "Tab maydonlar orasida o‘tadi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_02_02_05",
+          "prompt": "Boshqa til klaviaturasi tanlandi va belgilar o‘rni o‘zgardi. Bu nima bilan bog‘liq?",
+          "options": [
+            "Caps Lock holati",
+            "Num Lock holati",
+            "Kiritish tili va klaviatura joylashuvi",
+            "Matn muharriridagi shrift o‘lchami"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Caps Lock harf kattaligini o‘zgartiradi, klaviatura tilini emas.",
+            "Num Lock raqamlar blokining vazifasiga ta’sir qiladi, til joylashuviga emas.",
+            "Kiritish tili bilan klaviatura joylashuvi bosilgan tugmaga mos belgini belgilashi mumkin.",
+            "Shrift o‘lchami ekrandagi matnni o‘zgartiradi; klaviatura kiritishini emas."
+          ]
+        }
+      ],
+      "summary": [
+        "Klaviaturada matn kiritish, boshqaruv, navigatsiya va modifier tugmalari bor.",
+        "Shift, Tab, Enter, Space va Num Lock turli vazifalarni bajaradi; til joylashuvga ta’sir qilishi mumkin."
+      ],
+      "commonMistakes": [
+        "Shiftni bosib turmasdan keyin katta harf kutilishi.",
+        "Num Lock va Caps Lock vazifalarini aralashtirish."
+      ],
+      "reminder": "Keyingi darsda Ctrl, Alt va Windows tugmasi bilan tezkor amallarni mashq qilasiz.",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ],
+      "id": "lesson_computer_02_02",
+      "prerequisites": [
+        "lesson_computer_02_01"
+      ],
+      "nextLessonId": "lesson_computer_02_03"
+    },
+    {
+      "title": "Muhim klaviatura tugmalari va keyboard shortcuts",
+      "description": "Ctrl, Shift, Alt va Windows tugmasi bilan xavfsiz va foydali amallarni bajaring.",
+      "estimatedMinutes": 10,
+      "difficulty": "easy",
+      "objectives": [
+        "Kamida to‘rtta Windows klaviatura yorlig‘ini vazifasiga mos qo‘llaydi.",
+        "Modifier tugmalar birikmasini tartib bilan bajaradi."
+      ],
+      "introduction": "Dars matnini saqlash, oynalar orasida o‘tish va kompyuterni qulflash kerak. Yorliqlar menyu izlash vaqtini tejaydi, lekin ularni vazifani tushunib ishlatish muhim.",
+      "explanation": [
+        "Klaviatura yorlig‘i ikki yoki undan ortiq tugmaning birikmasidir. Masalan, Ctrl+S ko‘p ilovalarda saqlaydi. Birinchi tugmani bosib ushlab, ikkinchi tugmani qisqa bosing, so‘ng ikkalasini qo‘yib yuboring. Ba’zi dasturlarda buyruq boshqacha bo‘lishi mumkin.",
+        "Ctrl+C nusxa oladi, Ctrl+V joylaydi, Ctrl+X tanlovni kesadi, Ctrl+Z oxirgi amalni bekor qiladi. Windows+Tab ochiq oynalar ko‘rinishini ko‘rsatadi, Alt+Tab oynalar o‘rtasida almashadi. Ctrl+S saqlashni boshlaydi, lekin birinchi marta fayl nomi va joyini so‘rashi mumkin.",
+        "Windows+L qurilmani qulflaydi. Umumiy yoki qarovsiz kompyuterdan ketayotganda shu amal foydali. Windows tugmasi Startni ochadi; Windows+Shift+S ekran rasmining bir qismini tanlashga yordam beradi. Yorliqni bosishdan oldin faol oyna va maqsadni tekshiring."
+      ],
+      "terms": [
+        {
+          "term": "Keyboard shortcut",
+          "meaning": "Bir amalni bajaradigan tugmalar birikmasi.",
+          "en": "Keyboard shortcut",
+          "ru": "Сочетание клавиш"
+        },
+        {
+          "term": "Copy / Paste",
+          "meaning": "Tanlangan ma’lumot nusxasini olib, boshqa joyga qo‘yish.",
+          "en": "Copy / Paste",
+          "ru": "Копировать / Вставить"
+        },
+        {
+          "term": "Lock",
+          "meaning": "Foydalanuvchi qaytguncha ekranga kirishni qulflash.",
+          "en": "Lock",
+          "ru": "Заблокировать"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "Hujjatni saqlang",
+          "detail": "Ctrl+S bosing; birinchi saqlashda nom va joy so‘ralishi mumkin.",
+          "en": "Save",
+          "ru": "Сохранить"
+        },
+        {
+          "action": "Oynalar orasida o‘ting",
+          "detail": "Altni ushlab Tabni bosing, kerakli oyna ajralganda qo‘yib yuboring.",
+          "en": "Switch apps",
+          "ru": "Переключение между приложениями"
+        },
+        {
+          "action": "Kompyuterni qulflang",
+          "detail": "Windows+L bosing; ish qayta ochilganda hisobga kirish talab qilinishi mumkin.",
+          "en": "Lock",
+          "ru": "Заблокировать"
+        }
+      ],
+      "visual": {
+        "kind": "keyboard",
+        "title": "Yorliqlar: tugmalar birikmasi → amal",
+        "labels": [
+          "Ctrl+S: saqlash",
+          "Ctrl+C / Ctrl+V: nusxa va qo‘yish",
+          "Alt+Tab: oynani almashtirish",
+          "Windows+L: qulflash"
+        ],
+        "caption": "Bir xil yorliq ko‘p ilovalarda ishlaydi, lekin dasturdagi ko‘rsatmani tekshirish foydali."
+      },
+      "activity": {
+        "kind": "keyboard",
+        "goal": "Vazifaga mos yorliqni tanlab, tugmalarni to‘g‘ri tartibda bosing.",
+        "instructions": [
+          "Vazifa kartasini o‘qing.",
+          "Yorliqni tanlang.",
+          "Modifier tugmani ushlab, ikkinchi tugmani bosing.",
+          "Natijani ko‘ring va istalgan payt mashqni qayta boshlang."
+        ],
+        "task": "Matnni saqlang, nusxalang, oynani almashtiring va qurilmani qulflang."
+      },
+      "examples": [
+        "Kutubxonadagi kompyuterdan turishdan oldin Windows+L bilan ekranni qulflang.",
+        "Hujjatda xato yozuvni tuzatgach Ctrl+S bosing va fayl nomi yonidagi o‘zgarish holatini tekshiring."
+      ],
+      "assignment": {
+        "instructions": [
+          "Ctrl+S, Ctrl+C, Ctrl+V, Ctrl+Z va Alt+Tab yorliqlarini xavfsiz simulyatsiyada bajaring.",
+          "Har bir yorliqdan keyin kutilgan natijani yozing.",
+          "Shaxsiy parol yoki maxfiy matnni clipboardga nusxalamang."
+        ],
+        "criteria": [
+          "Kamida to‘rtta yorliq to‘g‘ri vazifaga moslangan.",
+          "Modifier tugma avval bosilib, ikkinchi tugma bilan birga ishlatilgan."
+        ]
+      },
+      "quiz": [
+        {
+          "id": "q_lesson_computer_02_03_01",
+          "prompt": "Tahrir qilayotgan hujjatingizda o‘zgarishlarni saqlamoqchisiz. Qaysi yorliqni tanlaysiz?",
+          "options": [
+            "Ctrl+X",
+            "Alt+Tab",
+            "Windows+L",
+            "Ctrl+S"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Ctrl+X tanlangan narsani kesadi.",
+            "Alt+Tab oynani almashtiradi.",
+            "Windows+L qurilmani qulflaydi.",
+            "Ctrl+S ko‘p ilovalarda saqlash buyrug‘ini beradi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_02_03_02",
+          "prompt": "Tanlangan matnni boshqa joyga ko‘chirmasdan nusxalamoqchisiz. Qaysi tartib to‘g‘ri?",
+          "options": [
+            "Ctrl+C, so‘ng nishonda Ctrl+V",
+            "Ctrl+X, so‘ng qurilmani qulflash",
+            "Alt+Tab, so‘ng Ctrl+Z",
+            "Windows+L, so‘ng Ctrl+S"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Copy nusxa oladi, Paste esa nusxani tanlangan joyga joylaydi.",
+            "Cut tanlangan matnni olib tashlashi mumkin, qulflash esa joylash emas.",
+            "Oyna almashtirish va undo nusxa-joylash ishini bajarmaydi.",
+            "Qulflash va saqlash bu vazifani bajarmaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_02_03_03",
+          "prompt": "Dasturda oxirgi formatlash amali kutilmagan natija berdi. Qaysi yorliqni sinaysiz?",
+          "options": [
+            "Alt+Tab",
+            "Ctrl+Z",
+            "Ctrl+V",
+            "Windows+L"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Alt+Tab oynalar o‘rtasida almashadi.",
+            "Ctrl+Z ko‘p ilovalarda oxirgi amalni bekor qiladi.",
+            "Ctrl+V clipboarddagi nusxani joylaydi.",
+            "Windows+L qulflaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_02_03_04",
+          "prompt": "Umumiy kompyuter oldidan turib ketyapsiz, lekin hisobdan chiqarmaysiz. Ekranga ruxsatsiz kirishni qanday to‘sasiz?",
+          "options": [
+            "Tab bilan boshqa maydonga o‘tish",
+            "Caps Lockni yoqish",
+            "Windows+L bilan qulflash",
+            "Ctrl+C bilan nusxa olish"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Tab faqat maydonlar bo‘ylab o‘tadi.",
+            "Caps Lock harflar holatini o‘zgartiradi, xavfsizlik qulfi emas.",
+            "Windows+L ekranni qulflab, qaytishda hisobga kirishni talab qilishi mumkin.",
+            "Nusxa olish ekranga kirishni cheklamaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_02_03_05",
+          "prompt": "Ochiq brauzerdan hujjatga tez o‘tish uchun qaysi yorliq qulay?",
+          "options": [
+            "Ctrl+S",
+            "Ctrl+X",
+            "Windows+L",
+            "Alt+Tab"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Ctrl+S saqlaydi.",
+            "Ctrl+X tanlangan narsani kesadi.",
+            "Windows+L qurilmani qulflaydi.",
+            "Alt+Tab ochiq oynalar orasida almashadi."
+          ]
+        }
+      ],
+      "summary": [
+        "Ctrl+S saqlaydi, Ctrl+C/Ctrl+V nusxa oladi va joylaydi, Alt+Tab oynani almashtiradi.",
+        "Windows+L qurilmani qulflaydi; yorliqni maqsad va faol oynaga qarab ishlating."
+      ],
+      "commonMistakes": [
+        "Ctrl+Xni nusxa olish deb o‘ylash.",
+        "Windows+L qulflashini Start menyusini ochish bilan adashtirish."
+      ],
+      "reminder": "Keyingi darsda matnni terish, belgilash va tahrirlashni birlashtirasiz.",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ],
+      "id": "lesson_computer_02_03",
+      "prerequisites": [
+        "lesson_computer_02_02"
+      ],
+      "nextLessonId": "lesson_computer_02_04"
+    },
+    {
+      "title": "Matn yozish va amaliy mashqlar",
+      "description": "Matn kiriting, xatoni tuzating, belgilang va xavfsiz nusxa ko‘chiring.",
+      "estimatedMinutes": 10,
+      "difficulty": "easy",
+      "objectives": [
+        "Matnni belgilab, nusxalash va boshqa joyga qo‘yish amallarini bajaradi.",
+        "Backspace va Delete farqini vaziyatda qo‘llaydi.",
+        "Matnni saqlashdan oldin tekshiradi."
+      ],
+      "introduction": "Siz qisqa ariza yozdingiz, lekin bir so‘z noto‘g‘ri va jumlaning bir qismi ikki marta kiritilgan. Kursor va tahrirlash tugmalarini bilish matnni qayta yozmasdan tuzatadi.",
+      "explanation": [
+        "Kursor matnga keyingi belgi qayerda qo‘shilishini ko‘rsatadi. Harf yozish yoki tugmani bosishdan oldin kursor qayerda turganini ko‘ring. Home va End qator boshiga yoki oxiriga o‘tishi mumkin; Ctrl+yo‘nalish tugmalari esa ko‘p matn dasturlarida so‘zlar bo‘ylab yuradi.",
+        "Backspace kursorning chap tomonidagi belgini o‘chiradi. Delete kursorning o‘ng tomonidagi belgini yoki tanlangan matnni o‘chiradi. Muhim matnni o‘chirishdan oldin belgilangan qismni ko‘ring; xato bo‘lsa Ctrl+Z bilan qaytaring.",
+        "Sichqoncha bilan matnni tortib belgilang yoki Shift va yo‘nalish tugmalari bilan tanlang. Ctrl+C nusxa oladi, Ctrl+X kesadi, Ctrl+V joylaydi. Biror maxfiy ma’lumotni clipboardga qo‘ymang; keyin boshqa odam foydalansa, u ma’lumotni ko‘rishi mumkin."
+      ],
+      "terms": [
+        {
+          "term": "Kursor",
+          "meaning": "Matn ichida keyingi kiritish yoki tahrir joyini ko‘rsatadigan belgi.",
+          "en": "Text cursor",
+          "ru": "Текстовый курсор"
+        },
+        {
+          "term": "Backspace",
+          "meaning": "Odatda kursorning chap tomonidagi belgini o‘chiradi.",
+          "en": "Backspace",
+          "ru": "Backspace"
+        },
+        {
+          "term": "Delete",
+          "meaning": "Odatda kursorning o‘ng tomonidagi yoki belgilangan matnni o‘chiradi.",
+          "en": "Delete",
+          "ru": "Delete"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "Kursorni joylashtiring",
+          "detail": "Matnning kerakli joyini bosing; tik chiziq kursor joyini ko‘rsatadi.",
+          "en": "Cursor",
+          "ru": "Курсор"
+        },
+        {
+          "action": "Bir belgini o‘chiring",
+          "detail": "Kursor oldidagi xatoni Backspace, undan keyingi belgini Delete bilan o‘chiring.",
+          "en": "Backspace / Delete",
+          "ru": "Backspace / Delete"
+        },
+        {
+          "action": "Matnni ko‘chiring",
+          "detail": "Jumla qismini belgilang, Ctrl+C bosing, yangi joyni tanlang va Ctrl+V bosing.",
+          "en": "Copy / Paste",
+          "ru": "Копировать / Вставить"
+        }
+      ],
+      "visual": {
+        "kind": "keyboard",
+        "title": "Kursor atrofida tahrirlash",
+        "labels": [
+          "Backspace ← kursor",
+          "Kursor → Delete",
+          "Shift+Arrow: belgilash",
+          "Ctrl+C → Ctrl+V: nusxa"
+        ],
+        "caption": "O‘chirishdan oldin kursor va tanlangan matnni ko‘z bilan tekshiring."
+      },
+      "activity": {
+        "kind": "keyboard",
+        "goal": "Namuna matndagi xatoni tuzatib, jumla qismini nusxalang.",
+        "instructions": [
+          "Matn maydonida ko‘rsatilgan xatoni toping.",
+          "Kursorni xato yoniga qo‘yib Backspace yoki Delete tanlang.",
+          "Bir jumlani belgilang, nusxalab ikkinchi maydonga qo‘ying.",
+          "Natijani o‘qib, kerak bo‘lsa Reset bosing."
+        ],
+        "task": "‘Bugun dars dars boshlandi’ jumlasidagi takrorni tuzating va to‘g‘ri jumlani pastga nusxalang."
+      },
+      "examples": [
+        "‘kitob’ so‘zida turgan kursor ‘kito|b’ joyida bo‘lsa, Backspace ‘o’ni, Delete esa ‘b’ni o‘chiradi.",
+        "Manzil satriga maxfiy parolni ko‘chirib qo‘ymang; clipboard keyin ham saqlanib qolishi mumkin."
+      ],
+      "assignment": {
+        "instructions": [
+          "Simulyatorda ikki jumladan iborat xabar yozing.",
+          "Bitta imlo xatosini Backspace yoki Delete bilan tuzating.",
+          "Jumlaning nusxasini yarating va matnni boshidan oxirigacha tekshiring."
+        ],
+        "criteria": [
+          "O‘chirish tugmasi kursor holatiga mos tanlangan.",
+          "Tuzatilgan matn o‘qiladi va nusxalangan qism to‘g‘ri."
+        ]
+      },
+      "quiz": [
+        {
+          "id": "q_lesson_computer_02_04_01",
+          "prompt": "Kursorning chap tomonidagi noto‘g‘ri harfni olib tashlash kerak. Qaysi tugma mos?",
+          "options": [
+            "Backspace",
+            "Delete",
+            "Tab",
+            "Caps Lock"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Backspace odatda kursorning chapidagi belgini o‘chiradi.",
+            "Delete odatda kursorning o‘ngidagi yoki tanlangan belgini o‘chiradi.",
+            "Tab maydonlar orasida o‘tadi.",
+            "Caps Lock harflar holatini o‘zgartiradi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_02_04_02",
+          "prompt": "Kursorning o‘ng tomonidagi belgini o‘chirmoqchisiz. Qaysi tugmani bosing?",
+          "options": [
+            "Enter",
+            "Delete",
+            "Backspace",
+            "Shift"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Enter satrni tugatadi yoki tasdiqlaydi.",
+            "Delete odatda kursorning o‘ng tomonidagi belgini olib tashlaydi.",
+            "Backspace kursor chapidagi belgini o‘chiradi.",
+            "Shift tanlash yoki katta harf uchun ishlatiladi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_02_04_03",
+          "prompt": "Bir paragrafni ko‘chirib, asl joyida ham qoldirmoqchisiz. Qaysi amallar mos?",
+          "options": [
+            "Backspace-ni ushlab turish",
+            "Faqat Enter bosish",
+            "Belgilash, Ctrl+C, yangi joyga Ctrl+V",
+            "Belgilash, Ctrl+X, so‘ng matnni o‘chirish"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Backspace matnni o‘chiradi.",
+            "Enter qator yoki paragraf qo‘shadi, nusxa olmaydi.",
+            "Copy va Paste asl matnni saqlagan holda nusxa yaratadi.",
+            "Ctrl+X kesish uchun, ko‘chirishda asl nusxa joyidan olinadi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_02_04_04",
+          "prompt": "Nusxa ko‘chirishdan oldin nima tekshirish foydali?",
+          "options": [
+            "Faqat hujjat sarlavhasi borligini",
+            "Hujjat rang mavzusini",
+            "Asl matnni ko‘chirishdan oldin o‘chirib tashlashni",
+            "To‘g‘ri matn tanlangani va kursor nishon joyda ekanini"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Sarlavha nusxalanadigan parcha va kursor joyini ko‘rsatmaydi.",
+            "Rang mavzusi matnning tanlangan qismini aniqlamaydi.",
+            "Manbani oldin o‘chirish ma’lumot yo‘qotishi mumkin; Copy asl nusxani saqlaydi.",
+            "Tanlov va kursor joyi noto‘g‘ri bo‘lsa, boshqa matn ko‘chishi yoki noto‘g‘ri joyga qo‘yilishi mumkin."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_02_04_05",
+          "prompt": "Umumiy kompyuterda keyin parolingizni kiritishingiz kerak bo‘ladi. Qaysi odat xavfsizroq?",
+          "options": [
+            "Parolni qo‘lda kiritib, clipboardga nusxalamaslik",
+            "Parolni vaqtincha umumiy hujjatda saqlash",
+            "Parolni brauzer manzil satriga kiritish",
+            "Parolni nusxalab, yonidagi qog‘ozga yozish"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "To‘g‘ri: umumiy kompyuterda maxfiy so‘zni vaqtinchalik buferda qoldirmang.",
+            "Umumiy hujjatni boshqa foydalanuvchi ko‘rishi mumkin.",
+            "Manzil satriga yozilgan parol noto‘g‘ri saytga ketishi yoki tarixda qolishi mumkin.",
+            "Ochiq qog‘oz ham maxfiy ma’lumotni boshqalarga ko‘rsatadi."
+          ]
+        }
+      ],
+      "summary": [
+        "Backspace kursor chapidagi, Delete esa o‘ngidagi yoki belgilangan matnni o‘chiradi.",
+        "Matnni nusxalashda tanlang, Ctrl+C bosing va nishon joyda Ctrl+V ishlating."
+      ],
+      "commonMistakes": [
+        "Kursor o‘rnini tekshirmasdan belgilarni o‘chirish.",
+        "Copy o‘rniga Cut bosib, asl matnni olib tashlash; maxfiy matnni clipboardda qoldirish."
+      ],
+      "reminder": "Keyingi modulda shu amallar Windows ish stoli va oynalarida kerak bo‘ladi.",
+      "sources": [
+        "https://support.microsoft.com/en-us/word",
+        "https://edu.gcfglobal.org/en/word/",
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ],
+      "id": "lesson_computer_02_04",
+      "prerequisites": [
+        "lesson_computer_02_03"
+      ],
+      "nextLessonId": "lesson_computer_03_01"
+    }
+  ]
+}

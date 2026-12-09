@@ -75,6 +75,7 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
   }>({ cards: [], startEmpty: false });
   const courseId = course?.id;
   const isEnglishCourse = courseId === 'course_eng_01';
+  const isComputerLiteracyCourse = courseId === 'course_computer_literacy_01';
 
   useEffect(() => {
     if (courseId) void useRoadmapStore.getState().loadRoadmap(courseId);
@@ -613,6 +614,37 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
     );
   };
 
+  const renderComputerLiteracyRoadmap = () => {
+    const groups = new Map<string, { title: string; nodes: typeof shown; all: typeof topics }>();
+    for (const node of nodes) {
+      if (node.isReinforcement) continue;
+      const key = node.moduleId ?? node.id;
+      const group = groups.get(key) ?? { title: node.moduleTitle ?? node.title, nodes: [], all: [] };
+      group.all.push(node);
+      groups.set(key, group);
+    }
+    for (const node of shown) {
+      if (node.isReinforcement) continue;
+      const key = node.moduleId ?? node.id;
+      const group = groups.get(key);
+      if (group) group.nodes.push(node);
+    }
+    return <div className="space-y-5">
+      {[...groups.entries()].map(([moduleId, group], moduleIndex) => {
+        const doneCount = group.all.filter((node) => node.status === 'completed').length;
+        if (filter !== 'all' && group.nodes.length === 0) return null;
+        return <section key={moduleId} aria-labelledby={`${moduleId}-heading`} className="space-y-3 rounded-2xl border border-hairline bg-paper p-4 sm:p-5">
+          <header className="flex flex-wrap items-start justify-between gap-2">
+            <div><p className="text-xs font-semibold text-slatefine">Modul {moduleIndex + 1}</p><h2 id={`${moduleId}-heading`} className="break-words text-lg font-bold text-ink">{group.title}</h2></div>
+            <span className="text-sm font-semibold text-slatefine">{doneCount}/{group.all.length}</span>
+          </header>
+          <Progress value={group.all.length ? 100 * doneCount / group.all.length : 0} size="sm" tone={doneCount === group.all.length ? 'emerald' : 'indigo'} ariaLabel={`${group.title} ${t('path.progress')}`} />
+          <ol className="learning-timeline">{group.nodes.map((node, index) => renderNodeCard(node, index))}</ol>
+        </section>;
+      })}
+    </div>;
+  };
+
   return (
     <div className="learning-page space-y-6 sm:space-y-8">
       <PageHeader
@@ -829,6 +861,8 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
 
           {isEnglishCourse ? (
             renderEnglishGroupedRoadmap()
+          ) : isComputerLiteracyCourse ? (
+            renderComputerLiteracyRoadmap()
           ) : (
             <ol className="learning-timeline">
               {shown.map((node, index) => renderNodeCard(node, index))}

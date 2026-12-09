@@ -2,6 +2,7 @@ import logic from '../../../content/logic/published.json';
 import { Course } from '@/domain/entities/Course';
 import { ENGLISH_A1_CURRICULUM_META } from './english/a1';
 import { ENGLISH_ALL_LESSONS_ORDER } from './english';
+import { COMPUTER_LITERACY_COURSE, COMPUTER_LITERACY_SKILLS } from './computerLiteracyCatalog';
 
 export const SEED_COURSES: Course[] = [
   {
@@ -45,6 +46,13 @@ export const SEED_COURSES: Course[] = [
     starterLessonId: 'lesson_it_starter',
     foundationLessonIds: ['lesson_it_starter', 'lesson_it_foundation_02'],
     totalStudentsEstimate: 980,
+  },
+  {
+    ...COMPUTER_LITERACY_COURSE,
+    subject: 'it',
+    skills: COMPUTER_LITERACY_SKILLS.map((skill) => skill.id),
+    lessons: COMPUTER_LITERACY_COURSE.lessons,
+    totalStudentsEstimate: 0,
   },
   {
     id: 'course_logic',

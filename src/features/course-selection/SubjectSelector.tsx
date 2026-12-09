@@ -1,6 +1,6 @@
 import { translate as t } from '@/core/locales/useTranslation';
 import { useTranslation } from '@/core/locales/useTranslation';
-import { ArrowRight, BookOpen, Brain, Calculator, Check, Code2, Languages, type LucideIcon } from 'lucide-react';
+import { ArrowRight, BookOpen, Brain, Calculator, Check, Code2, Languages, Monitor, type LucideIcon } from 'lucide-react';
 import type { Course } from '@/domain/entities/Course';
 import { Progress } from '@/presentation/components/Progress';
 import { SectionState } from '@/presentation/components/SectionState';
@@ -56,7 +56,9 @@ export function SubjectSelector({
         }
       >
         {courses.map((course) => {
-          const { icon: Icon, tone, category } = subjects[course.subject] ?? subjects.other;
+          const subjectMeta = subjects[course.subject] ?? subjects.other;
+          const Icon = course.id === 'course_computer_literacy_01' ? Monitor : subjectMeta.icon;
+          const { tone, category } = subjectMeta;
           const selected = course.id === selectedCourseId;
           const progress = progressByCourseId?.[course.id];
           const completed = completedByCourseId?.[course.id];

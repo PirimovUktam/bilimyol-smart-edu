@@ -1,0 +1,809 @@
+{
+  "id": "computer_m01",
+  "title": "Kompyuter qurilmalari va ularning vazifalari",
+  "description": "Kompyuterning tashqi va ichki qismlarini kundalik vazifalar bilan bog‘lab o‘rganing.",
+  "lessons": [
+    {
+      "title": "Stol kompyuteri va noutbuk: farqlari",
+      "description": "Qurilma tanlashda uning tuzilishi, ko‘chirish qulayligi va vazifangizni solishtiring.",
+      "estimatedMinutes": 8,
+      "difficulty": "easy",
+      "objectives": [
+        "Stol kompyuteri va noutbukning asosiy qismlarini taqqoslaydi.",
+        "Berilgan vaziyat uchun mos qurilmani ikki sabab bilan tanlaydi."
+      ],
+      "introduction": "Sizga maktabda matn yozish, uyda esa onlayn darsga kirish kerak. Stol kompyuteri va noutbukning farqini bilsangiz, qaysi biri qulayligini vazifaga qarab tanlaysiz.",
+      "explanation": [
+        "Stol kompyuteri odatda monitor, tizim bloki, klaviatura va sichqonchadan tuziladi. Ular alohida bo‘lgani uchun joyiga qo‘yiladi va elektr tarmog‘iga ulanadi. Ba’zi stol kompyuterlari monitor ichiga joylangan bo‘ladi; bu tur all-in-one deb ataladi.",
+        "Noutbukda ekran, klaviatura, sensorli panel, batareya va asosiy qismlar bitta korpusda joylashadi. Uni ko‘tarib yurish mumkin. Batareya elektr rozetkasisiz ishlashga yordam beradi, lekin ishlash muddati model va batareya holatiga bog‘liq.",
+        "Noutbukni tanlash faqat ixchamligiga bog‘liq emas. Ekran o‘lchami, xotira, portlar, batareya, ta’mirlash va narxni ham tekshiring. Stol kompyuterida ayrim qismlarni alohida almashtirish osonroq bo‘lishi mumkin, ammo bu modelga bog‘liq."
+      ],
+      "terms": [
+        {
+          "term": "Stol kompyuteri",
+          "meaning": "Ko‘pincha alohida monitor va tizim blokidan tuziladigan kompyuter.",
+          "en": "Desktop computer",
+          "ru": "Настольный компьютер"
+        },
+        {
+          "term": "Noutbuk",
+          "meaning": "Ekran, klaviatura va asosiy qismlari bir korpusda bo‘lgan ko‘chma kompyuter.",
+          "en": "Laptop",
+          "ru": "Ноутбук"
+        },
+        {
+          "term": "Port",
+          "meaning": "Kabel yoki qurilma ulanadigan teshik yoki ulagich.",
+          "en": "Port",
+          "ru": "Порт"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "Stol kompyuteridagi qismlarni toping",
+          "detail": "Monitor tasvir beradi; tizim bloki hisoblash va saqlash qismlarini o‘z ichiga oladi.",
+          "en": "Monitor / System unit",
+          "ru": "Монитор / Системный блок"
+        },
+        {
+          "action": "Noutbukni tekshiring",
+          "detail": "Klaviatura va sensorli panel korpusga biriktirilgan; quvvat kabeli batareyani quvvatlaydi.",
+          "en": "Touchpad / Battery",
+          "ru": "Сенсорная панель / Аккумулятор"
+        },
+        {
+          "action": "Vazifani solishtiring",
+          "detail": "Ko‘p ko‘chirsangiz vazn va batareyani; doimiy ish joyida esa ekran va ulanishlarni tekshiring.",
+          "en": "Specifications",
+          "ru": "Характеристики"
+        }
+      ],
+      "visual": {
+        "kind": "comparison",
+        "title": "Ikki kompyuter, ikki xil tuzilish",
+        "labels": [
+          "Stol kompyuteri: alohida qismlar",
+          "Noutbuk: bir korpus",
+          "Vazifa",
+          "Ulanishlar"
+        ],
+        "caption": "Qurilma nomiga emas, vazifangiz va aniq model xususiyatlariga qarab qaror qiling."
+      },
+      "activity": {
+        "kind": "orientation",
+        "goal": "Kundalik vazifaga mos qurilmani asoslab tanlang.",
+        "instructions": [
+          "Vaziyat kartasini o‘qing.",
+          "Ko‘chirish, ekran va ulanish ehtiyojini solishtiring.",
+          "Qurilmani tanlab, ikki sabab yozing.",
+          "Boshqa vaziyat bilan qayta urinib ko‘ring."
+        ],
+        "task": "Haftada uch joyda onlayn darsga qatnashadigan o‘quvchiga qaysi qurilma mos? Batareya va ko‘chirish sabablarini ko‘rsating."
+      },
+      "examples": [
+        "Uyda doim bir stolda hujjat tayyorlash uchun katta monitorli stol kompyuteri qulay bo‘lishi mumkin.",
+        "Kutubxonaga olib boriladigan noutbuk uchun vazn, batareya va quvvat adapterini hisobga oling."
+      ],
+      "assignment": {
+        "instructions": [
+          "Uyingiz yoki maktabingizdagi kompyuter turini aniqlang.",
+          "Unda ekran, klaviatura va tizim qismlari qanday joylashganini yozing.",
+          "Bitta vazifa uchun tanlovingizni ikki xususiyat bilan oqlang."
+        ],
+        "criteria": [
+          "Qurilma turi to‘g‘ri atalgan.",
+          "Kamida ikki aniq tuzilish yoki foydalanish xususiyati keltirilgan."
+        ]
+      },
+      "quiz": [
+        {
+          "id": "q_lesson_computer_01_01_01",
+          "prompt": "Har kuni kompyuterni darsga olib borasiz. Qaysi xususiyat tanlovda birinchi navbatda muhim?",
+          "options": [
+            "Noutbuk batareyasi va vazni",
+            "Stol kompyuterining korpus rangi",
+            "Monitorning alohida turishi",
+            "Sichqoncha simining uzunligi"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Ko‘chib yurishda vazn va batareya rozetkasiz ishlashga ta’sir qiladi.",
+            "Bu rangni bildiradi, ko‘tarib yurish va quvvat ehtiyojini emas.",
+            "Alohida monitorning o‘zi ko‘chma ishlashni ta’minlamaydi.",
+            "Sim uzunligi kompyuter turini va batareya ehtiyojini hal qilmaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_01_01_02",
+          "prompt": "Stol kompyuterida monitor yondi, ammo tizim bloki alohida o‘chiq. Nima kutish kerak?",
+          "options": [
+            "Batareya avtomatik ravishda kompyuterni yoqadi",
+            "Windows va dasturlar ishlamaydi",
+            "Monitorning o‘zi barcha dasturlarni hisoblaydi",
+            "Klaviatura tizim blokiga aylanadi"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Stol kompyuterida batareya bo‘lishi shart emas.",
+            "Alohida tizim bloki kompyuterning asosiy qismlarini o‘z ichiga oladi; monitor faqat tasvirni ko‘rsatadi.",
+            "Monitor odatda hisoblashni bajarmaydi.",
+            "Klaviatura ma’lumot kiritadi, hisoblash qismini almashtirmaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_01_01_03",
+          "prompt": "Xaridor noutbukni faqat ko‘chma bo‘lgani uchun tanlamoqchi. Qaysi tekshiruv tavsiyasi foydaliroq?",
+          "options": [
+            "Har qanday noutbuk stol kompyuteridan tez deb hisoblash",
+            "Model xususiyatlarini o‘qimasdan xarid qilish",
+            "Batareya, xotira, ekran va kerakli portlarni ham solishtirish",
+            "Faqat qutidagi rangni tekshirish"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Tezlik model qismlariga bog‘liq, qurilma turining o‘ziga emas.",
+            "Xususiyatni tekshirish vazifaga mos kelishini aniqlaydi.",
+            "Bir xil turdagi qurilmalar ham quvvat, sig‘im va ulanishlarda farq qiladi.",
+            "Rang ishlash imkoniyatlarini bildirmaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_01_01_04",
+          "prompt": "Stol kompyuteridagi klaviaturani almashtirdingiz. Bu nimani ko‘rsatadi?",
+          "options": [
+            "Kompyuter dasturi endi kerak emas",
+            "Monitor xotira vazifasini bajara boshlaydi",
+            "Har qanday qismni xavfsiz holda quvvat yoqilgan paytda ochish mumkin",
+            "Ba’zi tashqi qismlar alohida almashtirilishi mumkin"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Klaviaturani almashtirish dasturga ehtiyojni yo‘qotmaydi.",
+            "Monitor tasvir chiqaradi, asosiy fayl xotirasi emas.",
+            "Korpusni ochish elektr va shikastlanish xavfini tug‘diradi.",
+            "Tashqi qurilmalar ko‘pincha alohida ulanadi va almashtiriladi; ichki qismlarga esa ehtiyotkorlik kerak."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_01_01_05",
+          "prompt": "Bir joyda grafik ish bajarish uchun katta ekran kerak. Qaysi xulosa to‘g‘ri?",
+          "options": [
+            "Stol kompyuteri va mos katta monitor qulay bo‘lishi mumkin",
+            "Noutbuk hech qachon tashqi monitor bilan ishlamaydi",
+            "Faqat batareya sig‘imi ekran sifatini belgilaydi",
+            "Kompyuter tanlashda vazifa ahamiyatsiz"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Doimiy ish joyida alohida ekran va mos qurilma tanlash mumkin.",
+            "Ko‘p noutbuklar tashqi monitor ulashni qo‘llaydi, portini tekshirish kerak.",
+            "Batareya ekran sifatining yagona mezoni emas.",
+            "Vazifa va talablar tanlovning asosiy mezonlaridir."
+          ]
+        }
+      ],
+      "summary": [
+        "Stol kompyuterida qismlar ko‘pincha alohida, noutbukda esa bir korpusda bo‘ladi.",
+        "Eng mos qurilmani aniq vazifa, batareya, ekran, xotira va ulanishlarni solishtirib tanlaysiz."
+      ],
+      "commonMistakes": [
+        "Barcha noutbuklar bir xil tezlikda yoki bir xil imkoniyatda deb o‘ylash.",
+        "Monitorni kompyuterning barcha hisoblash ishini bajaradigan qism deb qabul qilish."
+      ],
+      "reminder": "Keyingi darsda kompyuterga ma’lumot kiritadigan va natijani chiqaradigan qurilmalarni ajratasiz.",
+      "sources": [
+        "https://edu.gcfglobal.org/en/computerbasics/what-is-a-computer/1/",
+        "https://www.microsoft.com/en-us/windows/windows-11-specifications"
+      ],
+      "id": "lesson_computer_01_01",
+      "prerequisites": [
+        "lesson_computer_00_02"
+      ],
+      "nextLessonId": "lesson_computer_01_02"
+    },
+    {
+      "title": "Monitor, klaviatura, sichqoncha va boshqa qurilmalar",
+      "description": "Kirish va chiqish qurilmalarini kundalik vazifalarda farqlang.",
+      "estimatedMinutes": 9,
+      "difficulty": "easy",
+      "objectives": [
+        "Kamida to‘rtta qurilmani kirish yoki chiqish vazifasiga tasniflaydi.",
+        "Ikki vazifani bajarish uchun mos tashqi qurilmalarni tanlaydi."
+      ],
+      "introduction": "Onlayn darsda o‘qituvchini eshitish, savol yozish va javob berish kerak. Har bir qurilma axborotni kiritadi, chiqaradi yoki ikkala ishga ham qatnashadi.",
+      "explanation": [
+        "Kirish qurilmasi kompyuterga ma’lumot yuboradi. Klaviatura harf va buyruqlarni kiritadi, sichqoncha tanlaydi, mikrofon ovozni oladi, kamera tasvirni kiritadi. Sensorli ekran bosishni ham sezadi.",
+        "Chiqish qurilmasi kompyuter natijasini sizga yetkazadi. Monitor tasvirni ko‘rsatadi, karnay ovoz chiqaradi, printer qog‘ozga bosadi. Quloqchin ham tovushni foydalanuvchiga chiqaradi.",
+        "Ba’zi qurilmalar ikki tomonlama ishlaydi. Sensorli ekran tasvirni ko‘rsatib, tegishni ham qabul qiladi. Tegishli ulagichni tanlang va kabelni kuch ishlatmay ulang; USB, HDMI va audio ulagichlarning shakli bir xil emas."
+      ],
+      "terms": [
+        {
+          "term": "Kirish qurilmasi",
+          "meaning": "Kompyuterga ma’lumot yoki buyruq yuboradi.",
+          "en": "Input device",
+          "ru": "Устройство ввода"
+        },
+        {
+          "term": "Chiqish qurilmasi",
+          "meaning": "Kompyuter natijasini ko‘rsatadi, chiqaradi yoki bosib beradi.",
+          "en": "Output device",
+          "ru": "Устройство вывода"
+        },
+        {
+          "term": "Sensorli ekran",
+          "meaning": "Tasvirni ko‘rsatib, barmoq yoki ruchka tegishini ham qabul qiladi.",
+          "en": "Touchscreen",
+          "ru": "Сенсорный экран"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "Klaviatura va sichqonchani ulang",
+          "detail": "USB ulagichni mos portga tekis kiriting; simni tortmang.",
+          "en": "USB port",
+          "ru": "USB-порт"
+        },
+        {
+          "action": "Ovoz qurilmasini tekshiring",
+          "detail": "Karnay yoki quloqchin natijani chiqaradi; mikrofon ovozni kompyuterga kiritadi.",
+          "en": "Speakers / Microphone",
+          "ru": "Динамики / Микрофон"
+        },
+        {
+          "action": "Tasvir chiqishini toping",
+          "detail": "Monitor yoki printerda natijani ko‘rasiz; printerda qog‘oz va siyoh holatini ham tekshirasiz.",
+          "en": "Display / Printer",
+          "ru": "Дисплей / Принтер"
+        }
+      ],
+      "visual": {
+        "kind": "diagram",
+        "title": "Axborot kompyuterga kiradi va undan chiqadi",
+        "labels": [
+          "Klaviatura: matn kiritadi",
+          "Mikrofon: ovoz kiritadi",
+          "Kompyuter",
+          "Monitor: tasvir chiqaradi",
+          "Printer: qog‘ozga chiqaradi"
+        ],
+        "caption": "Qurilma turini uning axborot oqimidagi vazifasiga qarab aniqlang."
+      },
+      "activity": {
+        "kind": "orientation",
+        "goal": "Kirish, chiqish va ikki vazifali qurilmalarni farqlang.",
+        "instructions": [
+          "Qurilma kartasini tanlang.",
+          "U ma’lumot kiritadimi yoki natija chiqaradimi, belgilang.",
+          "Sensorli ekran kabi ikki vazifali qurilmani ikkala tomonga joylang.",
+          "Javob izohini o‘qib, mashqni qaytaring."
+        ],
+        "task": "Klaviatura, mikrofon, monitor, printer, karnay va sensorli ekranni vazifasiga ko‘ra guruhlang."
+      },
+      "examples": [
+        "Videomuloqotda kamera va mikrofon kirish, quloqchin esa chiqish qurilmasi bo‘ladi.",
+        "Topshiriqni topshirishdan oldin printerdan qog‘oz nusxa, ekrandan esa elektron nusxani ko‘rasiz."
+      ],
+      "assignment": {
+        "instructions": [
+          "Bir kompyuter yonidagi olti qurilmani yozib chiqing.",
+          "Har biri uchun kirish, chiqish yoki ikki vazifali deb belgilang.",
+          "Bitta qurilmaning vazifasini kuzatib tasdiqlang."
+        ],
+        "criteria": [
+          "Olti qurilma to‘g‘ri tasniflangan.",
+          "Ikki vazifali ekran misoli kiritilgan."
+        ]
+      },
+      "quiz": [
+        {
+          "id": "q_lesson_computer_01_02_01",
+          "prompt": "Siz ovozli xabar yubormoqchisiz. Ovoz kompyuterga qaysi qurilma orqali kiradi?",
+          "options": [
+            "Printer",
+            "Mikrofon",
+            "Karnay",
+            "Monitor"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Printer qog‘ozga natija chiqaradi.",
+            "Mikrofon tovushni qabul qilib, kompyuterga kiritadi.",
+            "Karnay tovushni kompyuterdan chiqaradi.",
+            "Monitor asosan tasvirni ko‘rsatadi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_01_02_02",
+          "prompt": "Hujjat matnini qog‘ozga chiqarish uchun nima kerak?",
+          "options": [
+            "Sichqoncha",
+            "Veb-kamera",
+            "Printer",
+            "Mikrofon"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Sichqoncha ekrandagi ko‘rsatkichni boshqaradi.",
+            "Kamera tasvirni kiritadi.",
+            "Printer raqamli hujjatni qog‘ozga chiqaradi.",
+            "Mikrofon ovozni kiritadi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_01_02_03",
+          "prompt": "Sensorli ekran nima uchun ikki vazifali hisoblanadi?",
+          "options": [
+            "Faqat ovoz chiqaradi",
+            "Faqat fayl saqlaydi",
+            "Kompyuterning barcha buyruqlarini o‘zi hisoblaydi",
+            "Tasvirni ko‘rsatadi va tegishni qabul qiladi"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Ovoz chiqarish odatda karnay yoki quloqchinga tegishli.",
+            "Ekran saqlash qurilmasi emas.",
+            "Hisoblashni kompyuterning protsessori bajaradi.",
+            "Ekran natijani chiqaradi va barmoq tegishini kirish sifatida qabul qiladi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_01_02_04",
+          "prompt": "Dars paytida o‘qituvchini eshitib, savolni yozish kerak. Qaysi juftlik mos?",
+          "options": [
+            "Quloqchin va klaviatura",
+            "Printer va monitor",
+            "Karnay va printer",
+            "Sichqoncha va quvvat kabeli"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Quloqchin ovozni chiqaradi, klaviatura esa savolni kiritadi.",
+            "Monitor natijani ko‘rsatadi, printer qog‘ozga chiqaradi; savol kiritilmaydi.",
+            "Ikkalasi ham chiqarish qurilmalari.",
+            "Sichqoncha tanlaydi, quvvat kabeli esa elektr yetkazadi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_01_02_05",
+          "prompt": "USB ulagich mos portga kirmayapti. Xavfsiz keyingi qadam qaysi?",
+          "options": [
+            "Kompyuter korpusini ochish",
+            "Shakl va yo‘nalishni tekshirib, kuch ishlatmasdan qayta urinib ko‘rish",
+            "Kabelni qattiq bosib kiritish",
+            "Ulagichni kesib moslashtirish"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Tashqi ulagich muammosi uchun korpusni ochish kerak emas.",
+            "Ulagichlarni kuch bilan bosish port yoki kabelni shikastlashi mumkin.",
+            "Kuch ishlatish kontaktlarni buzishi mumkin.",
+            "Kabelni o‘zgartirish xavfli va keraksiz."
+          ]
+        }
+      ],
+      "summary": [
+        "Kirish qurilmalari ma’lumotni kompyuterga yuboradi; chiqish qurilmalari natijani sizga yetkazadi.",
+        "Sensorli ekran kabi qurilma ikkala vazifani ham bajarishi mumkin."
+      ],
+      "commonMistakes": [
+        "Mikrofon va karnayning vazifasini chalkashtirish.",
+        "Kabel mos kelmasa uni kuch bilan tiqish."
+      ],
+      "reminder": "Keyingi darsda jismoniy qurilma bilan dasturiy vositaning farqini ko‘rasiz.",
+      "sources": [
+        "https://edu.gcfglobal.org/en/computerbasics/buttons-and-ports-on-a-computer/1/",
+        "https://support.microsoft.com/en-us/accessibility/windows/make-your-mouse-keyboard-and-other-input-devices-easier-to-use"
+      ],
+      "id": "lesson_computer_01_02",
+      "prerequisites": [
+        "lesson_computer_01_01"
+      ],
+      "nextLessonId": "lesson_computer_01_03"
+    },
+    {
+      "title": "Hardware va Software: kompyuterning jismoniy va dasturiy qismlari",
+      "description": "Qurilma, operatsion tizim va ilovani bir vazifa misolida farqlang.",
+      "estimatedMinutes": 9,
+      "difficulty": "easy",
+      "objectives": [
+        "Berilgan misollarni hardware yoki software deb tasniflaydi.",
+        "Vazifada qurilma, operatsion tizim va ilovaning rolini izohlaydi."
+      ],
+      "introduction": "Siz matn terasiz, ekranda ko‘rasiz va uni faylga saqlaysiz. Bu ishni faqat klaviatura yoki faqat dastur bajarmaydi: jismoniy qismlar va dasturlar hamkorlik qiladi.",
+      "explanation": [
+        "Hardware — ushlash yoki ko‘rish mumkin bo‘lgan kompyuter qismlari: monitor, klaviatura, protsessor, xotira va kabellar. Qurilmaning qaysi vazifani bajarishini nomidan emas, ishlatib ko‘rish orqali ham bilib olasiz.",
+        "Software — kompyuterga nima qilishni aytadigan dasturiy ko‘rsatmalar. Windows operatsion tizimi qurilma, fayl va ilovalarning ishini muvofiqlashtiradi. Matn muharriri esa hujjat yaratish kabi aniq vazifaga xizmat qiladi.",
+        "Masalan, klaviatura harfni kiritadi, Windows kiritishni faol ilovaga yetkazadi, matn muharriri harfni hujjatda ko‘rsatadi, monitor uni chiqaradi. Dastur ishlashi uchun hardware kerak; hardwaredan foydalanish esa dastur ko‘rsatmalari bilan osonlashadi."
+      ],
+      "terms": [
+        {
+          "term": "Hardware",
+          "meaning": "Kompyuterning jismoniy, ushlab ko‘rish mumkin bo‘lgan qismlari.",
+          "en": "Hardware",
+          "ru": "Аппаратное обеспечение"
+        },
+        {
+          "term": "Software",
+          "meaning": "Kompyuterda ishlaydigan dastur va ko‘rsatmalar.",
+          "en": "Software",
+          "ru": "Программное обеспечение"
+        },
+        {
+          "term": "Operatsion tizim",
+          "meaning": "Qurilma resurslari va ilovalar ishini boshqaradigan asosiy dastur.",
+          "en": "Operating system",
+          "ru": "Операционная система"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "Jismoniy qismlarni ajrating",
+          "detail": "Klaviaturani bosish va monitorni ko‘rish mumkin; ular hardware.",
+          "en": "Hardware",
+          "ru": "Аппаратное обеспечение"
+        },
+        {
+          "action": "Windowsni aniqlang",
+          "detail": "Windows qurilmalarni boshqarib, ilovalarni ishga tushirish muhitini beradi.",
+          "en": "Windows operating system",
+          "ru": "Операционная система Windows"
+        },
+        {
+          "action": "Vazifaga mos ilovani oching",
+          "detail": "Matn yozish uchun matn muharririni ishga tushiring; u Windows ichida ishlaydi.",
+          "en": "Application",
+          "ru": "Приложение"
+        }
+      ],
+      "visual": {
+        "kind": "flow",
+        "title": "Matn kiritilganda nimalar ishlaydi?",
+        "labels": [
+          "Klaviatura: hardware",
+          "Windows: operatsion tizim",
+          "Matn muharriri: ilova",
+          "Monitor: hardware"
+        ],
+        "caption": "Vazifa bitta qismda emas, o‘zaro ishlaydigan qismlarda bajariladi."
+      },
+      "activity": {
+        "kind": "orientation",
+        "goal": "Tizimdagi qismlarni vazifasiga ko‘ra guruhlang.",
+        "instructions": [
+          "Misol kartasini o‘qing.",
+          "Hardware, operatsion tizim yoki ilova deb tanlang.",
+          "Xato javob izohini ko‘rib, qayta tasniflang.",
+          "Matn kiritish oqimini bosqichlab ko‘rsating."
+        ],
+        "task": "Klaviatura, Windows, matn muharriri, monitor va kalkulyator ilovasini guruhlang."
+      },
+      "examples": [
+        "Hisob-kitobda kalkulyator ilova, raqam kiritish esa klaviatura hardware vazifasidir.",
+        "Ovoz qurilmasi jismoniy bo‘lsa-da, u bilan ishlashni Windows sozlamalari boshqaradi."
+      ],
+      "assignment": {
+        "instructions": [
+          "Kompyuterda bajarmoqchi bo‘lgan bitta vazifani tanlang.",
+          "Unda ishlaydigan ikki hardware qismi, operatsion tizim va ilovani yozing.",
+          "Har birining hissasini bir jumladan tushuntiring."
+        ],
+        "criteria": [
+          "Qurilma va dastur to‘g‘ri farqlangan.",
+          "Operatsion tizim bilan ilova vazifalari ajratilgan."
+        ]
+      },
+      "quiz": [
+        {
+          "id": "q_lesson_computer_01_03_01",
+          "prompt": "Siz ekranda matn yozish uchun ilova ochdingiz. Matn muharriri qaysi turga kiradi?",
+          "options": [
+            "Kabel",
+            "Chiqish porti",
+            "Software",
+            "Hardware"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Kabel elektr yoki ma’lumot ulanishiga xizmat qiladi.",
+            "Port jismoniy ulagichdir.",
+            "Matn muharriri kompyuterda bajariladigan dasturdir.",
+            "Hardware jismoniy qism bo‘ladi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_01_03_02",
+          "prompt": "Klaviatura ishlamay qoldi, matn muharriri esa ochiq. Qaysi xulosa to‘g‘ri?",
+          "options": [
+            "Klaviatura Windowsning o‘zi",
+            "Matn muharriri monitorning bir qismi",
+            "Hardware va software bir xil tushuncha",
+            "Ilova software, klaviatura hardware; ikkalasini tekshirish kerak"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Klaviatura jismoniy kirish qurilmasidir.",
+            "Monitor matnni ko‘rsatadi, ilova emas.",
+            "Ular bog‘liq bo‘lsa-da, alohida tushunchalar.",
+            "Dastur ochiq bo‘lishi kiritish qurilmasi ishlayotganini anglatmaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_01_03_03",
+          "prompt": "Windows ochilgach matn muharririni ishga tushira olasiz. Windowsning roli qaysi?",
+          "options": [
+            "Qurilmalar va ilovalar ishini muvofiqlashtirish",
+            "Qog‘ozni printerga qo‘yish",
+            "Har bir harfni klaviaturada bosish",
+            "Monitor o‘rniga tasvir ko‘rsatish"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Operatsion tizim qurilmalarni va ilovalarning ishlash muhitini boshqaradi.",
+            "Qog‘ozni foydalanuvchi printerga joylaydi.",
+            "Klaviatura bosishni foydalanuvchi bajaradi.",
+            "Windows odatda monitor o‘rnini bosmaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_01_03_04",
+          "prompt": "Matn ekranga chiqishi uchun to‘g‘ri ish zanjirini tanlang.",
+          "options": [
+            "Ilova → rozetka → kamera",
+            "Klaviatura → Windows va matn ilovasi → monitor",
+            "Monitor → printer → klaviatura",
+            "Kabel → qog‘oz → Windows"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Kamera va rozetka matnni ekranga chiqarish zanjiri emas.",
+            "Kiritish klaviaturadan keladi, dasturlar uni qayta ishlaydi, monitor natijani chiqaradi.",
+            "Tartib kirish va chiqish vazifalarini chalkashtiradi.",
+            "Bu ketma-ketlik matn yozishni tushuntirmaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_01_03_05",
+          "prompt": "Kalkulyator ilovasi o‘chirilsa, qaysi narsa jismoniyligicha qoladi?",
+          "options": [
+            "Windowsning kalkulyator buyrug‘i",
+            "Ilova belgisi",
+            "Klaviatura",
+            "Kalkulyator dasturining oynasi"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Windows kalkulyator ilovasining o‘zi emas.",
+            "Belgi dasturga kirish yo‘li, jismoniy qism emas.",
+            "Klaviatura hardware bo‘lib, dastur o‘chirilganda ham alohida jismoniy qurilma bo‘lib qoladi.",
+            "Dastur oynasi bilan birga ilova yopiladi."
+          ]
+        }
+      ],
+      "summary": [
+        "Hardware — jismoniy qurilmalar; software — dastur va ko‘rsatmalar.",
+        "Windows operatsion tizim sifatida ilovalar va qurilmalarni muvofiqlashtiradi."
+      ],
+      "commonMistakes": [
+        "Windowsni matn muharriri bilan bir xil dastur deb atash.",
+        "Dastur ochiq bo‘lsa, barcha ulangan qurilmalar ham ishlaydi deb o‘ylash."
+      ],
+      "reminder": "Keyingi darsda kompyuter ichidagi CPU, RAM, SSD, HDD va motherboardni ko‘rasiz.",
+      "sources": [
+        "https://www.intel.com/content/www/us/en/education/k12/the-journey-inside/explore-the-curriculum/intro-to-computers.html",
+        "https://edu.gcfglobal.org/en/computerbasics/what-is-a-computer/1/"
+      ],
+      "id": "lesson_computer_01_03",
+      "prerequisites": [
+        "lesson_computer_01_02"
+      ],
+      "nextLessonId": "lesson_computer_01_04"
+    },
+    {
+      "title": "Kompyuter ichida nimalar bor: CPU, RAM, SSD, HDD va motherboard",
+      "description": "Ichki qismlarni vazifasi bo‘yicha sodda va aniq taqqoslang.",
+      "estimatedMinutes": 12,
+      "difficulty": "easy",
+      "objectives": [
+        "CPU, RAM, SSD/HDD va motherboard vazifalarini misolda farqlaydi.",
+        "Dastur ochish va fayl saqlash jarayonida qismlar qanday hamkorlik qilishini tartiblaydi."
+      ],
+      "introduction": "Bir vaqtning o‘zida brauzer, dars videosi va hujjat ochiq. Nega ba’zan kompyuter sekinlashadi, fayl esa o‘chirilgunga qadar saqlanib qoladi? Ichki qismlarning vazifasini bilish yordam beradi.",
+      "explanation": [
+        "CPU yoki protsessor dastur buyruqlarini bajarib, hisob-kitoblarni amalga oshiradi. U kompyuterning muhim hisoblash qismidir, lekin tezlik faqat CPUga bog‘liq emas: xotira, saqlash qurilmasi, dastur va sovitish ham ta’sir qiladi.",
+        "RAM ochiq dastur ishlatayotgan ma’lumotni vaqtincha ushlab turadi. Ishchi stol o‘xshatishida RAM stol ustidagi joy, SSD/HDD esa javon bo‘ladi. RAM quvvati o‘chganda undagi vaqtinchalik ma’lumot qolmaydi; saqlangan fayl SSD yoki HDDda qoladi.",
+        "SSD va HDD uzoq muddatli saqlash qurilmalari. SSD harakatlanuvchi disk qismlarisiz flesh xotiradan foydalanadi; HDD ma’lumotni aylanadigan magnit diskda saqlaydi. Motherboard qismlarni ulaydi. Ayrim kompyuterlarda grafikani CPU ichidagi GPU bajaradi, boshqalarida alohida grafik karta bor."
+      ],
+      "terms": [
+        {
+          "term": "CPU",
+          "meaning": "Dastur buyruqlarini bajarib, hisoblashlarni amalga oshiradigan protsessor.",
+          "en": "Central processing unit (CPU)",
+          "ru": "Центральный процессор (CPU)"
+        },
+        {
+          "term": "RAM",
+          "meaning": "Ochiq ish uchun ma’lumotni vaqtincha saqlaydigan xotira.",
+          "en": "Random-access memory (RAM)",
+          "ru": "Оперативная память (RAM)"
+        },
+        {
+          "term": "SSD / HDD",
+          "meaning": "Fayl va dasturlarni uzoq muddat saqlaydigan qurilmalar.",
+          "en": "Solid-state drive / Hard disk drive",
+          "ru": "Твердотельный накопитель / Жёсткий диск"
+        },
+        {
+          "term": "Motherboard",
+          "meaning": "Kompyuter ichidagi asosiy qismlarni o‘zaro ulaydigan plata.",
+          "en": "Motherboard",
+          "ru": "Материнская плата"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "Faylni oching",
+          "detail": "Windows saqlash qurilmasidan fayl ma’lumotini oladi va dasturga yuklaydi.",
+          "en": "Open",
+          "ru": "Открыть"
+        },
+        {
+          "action": "Dastur bilan ishlang",
+          "detail": "CPU buyruqlarni bajaradi; ochiq ishga kerakli ma’lumot RAMda vaqtincha turadi.",
+          "en": "CPU / RAM",
+          "ru": "Процессор / Оперативная память"
+        },
+        {
+          "action": "Faylni saqlang",
+          "detail": "Saqlash buyrug‘i o‘zgarishlarni SSD yoki HDDga yozadi; RAMning o‘zi doimiy nusxa emas.",
+          "en": "Save",
+          "ru": "Сохранить"
+        }
+      ],
+      "visual": {
+        "kind": "anatomy",
+        "title": "Ichki qismlarning hamkorligi",
+        "labels": [
+          "CPU: buyruqlar",
+          "RAM: vaqtinchalik ish joyi",
+          "SSD/HDD: doimiy saqlash",
+          "Motherboard: ulanishlar",
+          "GPU: tasvir"
+        ],
+        "caption": "Komponentni tanlab, har biri qaysi vazifani bajarishini tekshiring."
+      },
+      "activity": {
+        "kind": "anatomy",
+        "goal": "Ichki qismlarni nomi va vazifasiga moslang.",
+        "instructions": [
+          "Komponentni tanlang.",
+          "Vazifasini uch variantdan belgilang.",
+          "Faylni ochishdan saqlashgacha bo‘lgan oqimni tuzing.",
+          "Xato bo‘lsa diagrammadagi izohni o‘qib, qayta urinib ko‘ring."
+        ],
+        "task": "CPU, RAM, SSD/HDD va motherboardni toping; hujjatni ochish va saqlash oqimini ko‘rsating.",
+        "successCriteria": "CPU hisoblaydi, RAM vaqtincha ushlab turadi, SSD/HDD saqlaydi va motherboard qismlarni ulaydi."
+      },
+      "examples": [
+        "Ko‘p dastur ochiq bo‘lsa, RAMga talab oshadi; bu saqlangan hujjatlar RAMga ko‘chib ketdi degani emas.",
+        "SSD yoki HDD sig‘imi yangi fayl va dasturlarni saqlash uchun joyni belgilaydi."
+      ],
+      "assignment": {
+        "instructions": [
+          "Kompyuterning xususiyatlar oynasi yoki ishlab chiqaruvchi yorlig‘idan protsessor, RAM va saqlash turi haqidagi ma’lumotni toping.",
+          "Topilmasa, taxmin yozmang; noma’lum deb belgilang.",
+          "Har bir qismini bir jumlada vazifasi bilan bog‘lang."
+        ],
+        "criteria": [
+          "CPU, RAM va saqlash vazifalari to‘g‘ri ajratilgan.",
+          "RAM vaqtinchaligi va SSD/HDD doimiy saqlashi chalkashtirilmagan."
+        ]
+      },
+      "quiz": [
+        {
+          "id": "q_lesson_computer_01_04_01",
+          "prompt": "Hujjat ochiq turganda bir nechta dastur ishga tushdi va tizim sekinlashdi. Qaysi qismda ishchi ma’lumot vaqtincha saqlanadi?",
+          "options": [
+            "Printer",
+            "Motherboard nomi",
+            "Monitor",
+            "RAM"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Printer qog‘ozga chiqaradi.",
+            "Motherboard qismlarni ulaydi, lekin bu savol vaqtincha xotira haqida.",
+            "Monitor tasvir chiqaradi, ma’lumotni vaqtincha saqlamaydi.",
+            "Ochiq dasturlarga kerakli ma’lumot RAMda vaqtincha turadi; sekinlikning boshqa sabablari ham bo‘lishi mumkin."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_01_04_02",
+          "prompt": "Saqlash tugmasini bosdingiz. Faylni keyin qayta ochish uchun qaysi qismga yoziladi?",
+          "options": [
+            "SSD yoki HDD",
+            "Faqat RAM",
+            "CPU ichidagi hisoblash jarayoni",
+            "Klaviatura"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Fayl SSD yoki HDD kabi saqlash qurilmasiga yoziladi va kompyuter o‘chganda ham qoladi.",
+            "RAM elektr o‘chganda vaqtinchalik ma’lumotni yo‘qotadi.",
+            "CPU buyruq bajaradi; u foydalanuvchi fayllari uchun saqlash qurilmasi emas.",
+            "Klaviatura ma’lumot kiritadi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_01_04_03",
+          "prompt": "Kompyuterda bir dastur buyrug‘i bajarilmoqda. Qaysi qism hisoblash ishini bajaradi?",
+          "options": [
+            "Korpus ventilyatori",
+            "CPU",
+            "SSD",
+            "Monitor"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Ventilyator qismlarni sovitadi, buyruq hisoblamaydi.",
+            "CPU dastur buyruqlarini bajarib, hisob-kitob qiladi.",
+            "SSD ma’lumotni saqlaydi.",
+            "Monitor natijani ko‘rsatadi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_01_04_04",
+          "prompt": "Ichki qismlar o‘zaro aloqa qilishi uchun ularni qaysi qism ulaydi?",
+          "options": [
+            "Quloqchin",
+            "USB fleshka",
+            "Motherboard",
+            "Klaviatura"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Quloqchin tovush chiqaradi.",
+            "Fleshka tashqi saqlash qurilmasi.",
+            "Motherboard asosiy ichki qismlar va ulanishlar uchun tayanch bo‘ladi.",
+            "Klaviatura tashqi kiritish qurilmasi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_01_04_05",
+          "prompt": "Ishchi stolga o‘xshatishdan RAM haqida qaysi xulosa to‘g‘ri?",
+          "options": [
+            "RAM barcha hujjatlarni abadiy saqlaydi",
+            "RAM faqat ekranda tasvir chizadi",
+            "RAM kompyuterni rozetkaga ulaydi",
+            "RAM ochiq ish uchun vaqtinchalik joy, u saqlangan faylning o‘rnini bosmaydi"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Doimiy saqlashni SSD yoki HDD bajaradi.",
+            "Tasvirni GPU va monitor chiqaradi.",
+            "Quvvat ulanishini elektr adapteri yoki quvvat manbai bajaradi.",
+            "RAM vaqtinchalik ish uchun xizmat qiladi; saqlash qurilmasiga alohida saqlash kerak."
+          ]
+        }
+      ],
+      "summary": [
+        "CPU buyruqlarni bajaradi, RAM ochiq ishni vaqtincha ushlab turadi, SSD/HDD fayllarni saqlaydi.",
+        "Motherboard qismlarni ulaydi; kompyuter tezligi birgina qism bilan belgilanmaydi."
+      ],
+      "commonMistakes": [
+        "RAMni hujjat saqlanadigan doimiy xotira deb hisoblash.",
+        "SSD va HDDni barcha jihatdan bir xil deb o‘ylash yoki tezlikni faqat CPU bilan izohlash."
+      ],
+      "reminder": "Keyingi modulda tashqi qurilmalarni sichqoncha va klaviatura orqali boshqarishni mashq qilasiz.",
+      "sources": [
+        "https://www.microsoft.com/en-us/windows/windows-11-specifications",
+        "https://www.intel.com/content/www/us/en/products/details/processors.html",
+        "https://www.kingston.com/en/blog/pc-performance/what-is-ram-memory"
+      ],
+      "id": "lesson_computer_01_04",
+      "prerequisites": [
+        "lesson_computer_01_03"
+      ],
+      "nextLessonId": "lesson_computer_02_01"
+    }
+  ]
+}

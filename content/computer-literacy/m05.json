@@ -1,0 +1,813 @@
+{
+  "id": "computer_m05",
+  "title": "Dasturlar va ilovalar bilan ishlash",
+  "description": "Ilovani tanlash, xavfsiz o‘rnatish, yangilash, olib tashlash va hujjat bilan ishlash vositalarini o‘rganing.",
+  "lessons": [
+    {
+      "title": "Dastur va ilova nima?",
+      "description": "Windows, o‘rnatilgan ilova va brauzerdagi xizmatni kundalik vazifa bilan bog‘lang.",
+      "estimatedMinutes": 8,
+      "difficulty": "easy",
+      "objectives": [
+        "Operatsion tizim, ilova va veb-xizmatni misolda farqlaydi.",
+        "Vazifaga mos ilovani tanlab, uni xavfsiz ochish yo‘lini ko‘rsatadi."
+      ],
+      "introduction": "Siz matn yozmoqchisiz, rasmni ko‘rmoqchisiz yoki onlayn darsga kirmoqchisiz. Har bir ish uchun turli dastur yoki xizmat kerak bo‘lishi mumkin.",
+      "explanation": [
+        "Dastur yoki ilova kompyuterda muayyan vazifani bajaradi. Kalkulyator hisoblaydi, brauzer saytlarni ochadi, matn muharriri hujjat yaratadi. Ilovalar Windows kabi operatsion tizim ichida ishlaydi; ular jismoniy qurilma emas.",
+        "Ba’zi ilovalar kompyuterga o‘rnatiladi, ba’zilari brauzer ichidagi sayt orqali ishlaydi. Veb-xizmatda fayl internetda saqlanishi mumkin; qurilmada internet uzilsa, ayrim imkoniyatlar ishlamasligi mumkin. Offline ilova esa hamma vazifada internet talab qilmaydi.",
+        "Ilovani tanlashdan oldin nima qilmoqchi ekaningizni va qanday fayl kerakligini aniqlang. Maktab matni uchun matn muharriri, hisob uchun jadval ilovasi mos. Bepul veb yoki desktop muqobillar mavjud; pulli Office obunasi har doim shart emas."
+      ],
+      "terms": [
+        {
+          "term": "Ilova",
+          "meaning": "Muayyan vazifani bajaradigan dastur.",
+          "en": "App / Application",
+          "ru": "Приложение"
+        },
+        {
+          "term": "Veb-ilova",
+          "meaning": "Brauzer orqali internetda ishlaydigan dastur yoki xizmat.",
+          "en": "Web app",
+          "ru": "Веб-приложение"
+        },
+        {
+          "term": "Installer",
+          "meaning": "Dasturni kompyuterga o‘rnatish jarayonini bajaradigan fayl yoki vosita.",
+          "en": "Installer",
+          "ru": "Установщик"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "Vazifani aniqlang",
+          "detail": "Masalan, matn yozish kerak bo‘lsa, matn muharririni tanlang.",
+          "en": "Word processor",
+          "ru": "Текстовый редактор"
+        },
+        {
+          "action": "Ilovani toping",
+          "detail": "Start menyusida ilova nomini qidiring yoki rasmiy web-xizmatning manzilini tekshiring.",
+          "en": "Start / Search",
+          "ru": "Пуск / Поиск"
+        },
+        {
+          "action": "Natijani tekshiring",
+          "detail": "Ilova ochilgach, kerakli fayl turi va saqlash joyini aniqlang.",
+          "en": "Open / Save",
+          "ru": "Открыть / Сохранить"
+        }
+      ],
+      "visual": {
+        "kind": "flow",
+        "title": "Vazifadan ilovaga",
+        "labels": [
+          "Vazifa: matn yozish",
+          "Mos ilova",
+          "Hujjatni yaratish",
+          "Faylni saqlash"
+        ],
+        "caption": "Avval ishni aniqlang, keyin kerakli dasturni tanlang."
+      },
+      "activity": {
+        "kind": "apps",
+        "goal": "Vazifa kartasiga mos ilova turini tanlang.",
+        "instructions": [
+          "Vaziyatni o‘qing.",
+          "Matn, jadval, rasm yoki internet vazifasini ajrating.",
+          "Mos ilova yoki veb-xizmat turini tanlang.",
+          "Nega shu vosita mosligini qisqa izohdan tekshiring."
+        ],
+        "task": "Ariza tayyorlash, uy xarajatini hisoblash va sayt qidirish vazifalariga mos ilovani tanlang."
+      },
+      "examples": [
+        "Onlayn matn muharririda hujjat yaratish uchun brauzer yetarli bo‘lishi mumkin, lekin internet kerak bo‘ladi.",
+        "Mahalliy kalkulyator ilovasi oddiy hisob uchun ishlashi mumkin; murakkab jadval uchun spreadsheet kerak."
+      ],
+      "assignment": {
+        "instructions": [
+          "Uch kundalik vazifani yozing.",
+          "Har biriga mos desktop ilova yoki veb-xizmatni tanlang.",
+          "Internetga ehtiyoj bor-yo‘qligini belgilang."
+        ],
+        "criteria": [
+          "Ilova tanlovi vazifaga mos.",
+          "Veb-xizmatning internetga ehtiyoji hisobga olingan."
+        ]
+      },
+      "quiz": [
+        {
+          "id": "q_lesson_computer_05_01_01",
+          "prompt": "Bir sahifalik ariza yozmoqchisiz. Qaysi vosita mos?",
+          "options": [
+            "Matn muharriri",
+            "Kalkulyator",
+            "Printer drayveri",
+            "Sound sozlamasi"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Matn muharriri hujjat matnini yozish va formatlash uchun.",
+            "Kalkulyator raqamli hisob uchun.",
+            "Drayver qurilma bilan ishlashga yordam beradi, hujjat yozish vositasi emas.",
+            "Sound sozlamasi audio uchun."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_05_01_02",
+          "prompt": "Brauzerda onlayn hujjat tahrirlayapsiz. Qaysi cheklovni hisobga olasiz?",
+          "options": [
+            "Brauzer jismoniy klaviatura hisoblanadi",
+            "Internet uzilsa ayrim xizmatlar ishlamasligi mumkin",
+            "Kompyuterda dastur hech qachon ishlamaydi",
+            "Barcha fayl avtomatik printerga chiqadi"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Brauzer software, klaviatura hardware.",
+            "Veb-ilova internet xizmatiga bog‘liq bo‘lishi mumkin.",
+            "Dastur qurilmada yoki internetda ishlashi mumkin.",
+            "Hujjat avtomatik chop etilmaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_05_01_03",
+          "prompt": "Uy xarajatlarini yig‘ib, jami summani hisoblash kerak. Qaysi ilova turi ko‘proq mos?",
+          "options": [
+            "Musiqa pleyeri",
+            "Recycle Bin",
+            "Elektron jadval",
+            "Rasm ko‘ruvchi"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Musiqa pleyeri audio ijro qiladi.",
+            "Recycle Bin o‘chirilgan fayllar joyi.",
+            "Elektron jadval kataklar va formulalar yordamida hisoblashni qo‘llaydi.",
+            "Rasm ko‘ruvchi tasvirlarni ochadi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_05_01_04",
+          "prompt": "Windows ichida kalkulyator ilovasini ochdingiz. Qaysi farq to‘g‘ri?",
+          "options": [
+            "Ikkalasi ham monitor",
+            "Kalkulyator kompyuterning ichki qismini almashtiradi",
+            "Windows faqat matn muharriri",
+            "Windows operatsion tizim, Kalkulyator esa ilova"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Monitor jismoniy chiqish qurilmasi.",
+            "Ilova hardware o‘rnini bosmaydi.",
+            "Windows bitta matn muharriri emas.",
+            "Windows ilovalarni boshqaradi; Kalkulyator alohida vazifa bajaradi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_05_01_05",
+          "prompt": "Ilova nomi va vazifasi mos kelishiga qanday ishonch hosil qilasiz?",
+          "options": [
+            "Vazifa va kerakli natijani aniqlab, ilova tavsifini tekshirish",
+            "Tasodifiy belgini ochish",
+            "Faqat logotip rangiga qarash",
+            "Ilovadan kelgan har qanday ruxsatni tasdiqlash"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Vazifa va natijani ilova vazifasi bilan solishtirish moslikni ko‘rsatadi.",
+            "Tasodifiy tanlov ishni bajarmasligi mumkin.",
+            "Rang ilova imkoniyatini isbotlamaydi.",
+            "Ruxsatni o‘qib, zarur bo‘lmasa rad etish kerak."
+          ]
+        }
+      ],
+      "summary": [
+        "Ilova muayyan ishni bajaradi, Windows esa ilovalar va qurilmalar ishlaydigan muhitdir.",
+        "Vazifaga qarab desktop ilova yoki brauzerdagi xizmatni tanlang va internetga ehtiyojni hisobga oling."
+      ],
+      "commonMistakes": [
+        "Brauzerni internetning o‘zi deb o‘ylash.",
+        "Har bir hujjat uchun faqat pulli Microsoft Office kerak deb hisoblash."
+      ],
+      "reminder": "Keyingi darsda dasturni faqat ishonchli manbadan o‘rnatishni o‘rganasiz.",
+      "sources": [
+        "https://edu.gcfglobal.org/en/computerbasics/software-basics/1/",
+        "https://support.microsoft.com/en-us/accounts-billing/find-and-install-your-microsoft-downloads-from-microsoft-store"
+      ],
+      "id": "lesson_computer_05_01",
+      "prerequisites": [
+        "lesson_computer_04_05"
+      ],
+      "nextLessonId": "lesson_computer_05_02"
+    },
+    {
+      "title": "Dasturlarni ishonchli manbalardan o‘rnatish",
+      "description": "Store va rasmiy saytlardan foydalaning, nashriyotchi va ruxsat so‘rovlarini tekshiring.",
+      "estimatedMinutes": 11,
+      "difficulty": "medium",
+      "objectives": [
+        "Dastur manbasini rasmiy yoki shubhali belgilariga ko‘ra baholaydi.",
+        "O‘rnatishdan oldin nashriyotchi, ruxsat va qurilma mosligini tekshiradi.",
+        "Kutilmagan ogohlantirish yoki parol so‘roviga xavfsiz munosabat bildiradi."
+      ],
+      "introduction": "Sayt sizga bepul PDF ko‘ruvchi yuklab olishni taklif qildi, lekin sahifada bir nechta yirik Download tugmasi bor. To‘g‘ri manbani tanlash zararli dastur va ortiqcha qo‘shimchalardan saqlaydi.",
+      "explanation": [
+        "Dastur o‘rnatish Windowsga yangi ilova va fayllar qo‘shadi. Eng qulay yo‘llardan biri Microsoft Store; boshqa dastur kerak bo‘lsa, ishlab chiqaruvchining rasmiy saytidan boring. Qidiruv reklamasidagi tugma rasmiy yuklab olish tugmasi bo‘lmasligi mumkin.",
+        "O‘rnatishdan avval sayt manzili, dastur nomi, nashriyotchi, Windows bilan mosligi va kerakli ruxsatlarni tekshiring. Rasmiy sahifada narx, obuna va talablar haqida ma’lumot bo‘lishi kerak. Dastur faqat administrator ruxsati bilan o‘rnasa, ruxsatni kattalar yoki IT mas’uli bilan tekshiring.",
+        "Microsoft Defender SmartScreen yoki Windowsning boshqa xavfsizlik ogohlantirishi chiqsa, uni shoshilib chetlab o‘tmang. Faylning manbasi va nashriyotchi aniq bo‘lmasa, o‘rnatishni bekor qiling. Parol, to‘lov ma’lumoti yoki himoyani o‘chirishni so‘ragan noma’lum dasturga ma’lumot bermang."
+      ],
+      "terms": [
+        {
+          "term": "Microsoft Store",
+          "meaning": "Windowsda ilovalarni topish va o‘rnatish uchun Microsoft do‘koni.",
+          "en": "Microsoft Store",
+          "ru": "Microsoft Store"
+        },
+        {
+          "term": "Publisher",
+          "meaning": "Dasturni ishlab chiqargan yoki tarqatgan nashriyotchi.",
+          "en": "Publisher",
+          "ru": "Издатель"
+        },
+        {
+          "term": "SmartScreen",
+          "meaning": "Windowsda shubhali sayt yoki yuklamalar haqida ogohlantirish beradigan himoya xususiyati.",
+          "en": "Microsoft Defender SmartScreen",
+          "ru": "Microsoft Defender SmartScreen"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "Store yoki ishlab chiqaruvchi saytini tanlang",
+          "detail": "Startdan Microsoft Store qidiring; boshqa ilova uchun uning rasmiy domenini mustaqil tekshiring.",
+          "en": "Microsoft Store",
+          "ru": "Microsoft Store"
+        },
+        {
+          "action": "Publisher ma’lumotini o‘qing",
+          "detail": "Ilova nomi, ishlab chiqaruvchi, narx va qurilma talablari mosligini tekshiring.",
+          "en": "Publisher",
+          "ru": "Издатель"
+        },
+        {
+          "action": "Ogohlantirishda to‘xtang",
+          "detail": "SmartScreen yoki administrator so‘rovi tushunarsiz bo‘lsa, davom etmang va mas’ul kishidan yordam so‘rang.",
+          "en": "Microsoft Defender SmartScreen warning",
+          "ru": "Предупреждение Microsoft Defender SmartScreen"
+        }
+      ],
+      "visual": {
+        "kind": "flow",
+        "title": "Xavfsiz o‘rnatishdan oldingi tekshiruv",
+        "labels": [
+          "Rasmiy Store yoki sayt",
+          "Publisher va talablar",
+          "Ruxsatlarni o‘qish",
+          "Ogohlantirishni baholash",
+          "Faqat keyin o‘rnatish"
+        ],
+        "caption": "Shubhali manba yoki tushunarsiz ogohlantirishda o‘rnatishni to‘xtating."
+      },
+      "activity": {
+        "kind": "apps",
+        "goal": "Yuklab olish taklifini xavfsizlik belgilariga ko‘ra baholang.",
+        "instructions": [
+          "Uchta namuna manba kartasini ko‘ring.",
+          "Domen, Publisher va ruxsatlarni tekshiring.",
+          "Rasmiy manba yoki shubhali taklif deb belgilang.",
+          "Xato tanlov izohini o‘qib, yangi misolni sinang."
+        ],
+        "task": "Microsoft Store, ishlab chiqaruvchining o‘z sayti va noma’lum ‘free-download’ domenini xavfsizligi bo‘yicha tartiblang."
+      },
+      "examples": [
+        "Brauzer uchun kengaytma o‘rnatishda uni ishlab chiqaruvchining rasmiy sahifasidan yoki tasdiqlangan Store’dan tanlang.",
+        "Bepul dastur o‘rnatgich qo‘shimcha toolbar taklif qilsa, kerak bo‘lmagan belgilarni tanlamang yoki o‘rnatishni bekor qiling."
+      ],
+      "assignment": {
+        "instructions": [
+          "O‘zingizga kerak bo‘lishi mumkin bo‘lgan ilovani tanlang.",
+          "Microsoft Store yoki ishlab chiqaruvchining rasmiy saytidan uning Publisherini toping.",
+          "Narx, ruxsat va Windows mosligini qayd eting.",
+          "Haqiqiy o‘rnatish faqat o‘zingizga vakolat berilgan qurilmada bajariladi."
+        ],
+        "criteria": [
+          "Manba va nashriyotchi tekshirilgan.",
+          "Xavfsizlik ogohlantirishida to‘xtash qoidasi izohlangan."
+        ]
+      },
+      "quiz": [
+        {
+          "id": "q_lesson_computer_05_02_01",
+          "prompt": "Qidiruv natijasida noma’lum saytdan ‘bepul’ installer taklif qilindi. Xavfsiz birinchi tanlov qaysi?",
+          "options": [
+            "Email biriktirmasidagi .exe",
+            "Microsoft Store yoki dastur ishlab chiqaruvchisining rasmiy sayti",
+            "Eng katta Download reklama tugmasi",
+            "Ijtimoiy tarmoq izohidagi noma’lum havola"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Kutilmagan executable biriktirma xavfli bo‘lishi mumkin.",
+            "Store yoki rasmiy ishlab chiqaruvchi sahifasi manbani tekshirishni osonlashtiradi.",
+            "Reklama yuklamasi boshqa dastur bo‘lishi mumkin.",
+            "Noma’lum izohdagi havola tekshirilmagan."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_05_02_02",
+          "prompt": "O‘rnatish oynasida publisher nomi kutilmagan va tushunarsiz. Nima qilasiz?",
+          "options": [
+            "SmartScreendan o‘chirasiz",
+            "Administrator parolini internetga yozasiz",
+            "Bekor qilib, manbani qayta tekshirasiz",
+            "Run anywayni darhol tanlaysiz"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Himoyani o‘chirish xavfsiz emas.",
+            "Administrator parolini hech qachon saytga bermang.",
+            "Nashriyotchi mos kelmasa, o‘rnatishni to‘xtatib rasmiy manbani tekshiring.",
+            "Ogohlantirishni chetlab o‘tish xavfni oshiradi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_05_02_03",
+          "prompt": "Dastur qo‘shimcha antivirusni o‘chirishni so‘raydi, lekin nima uchunligini tushuntirmaydi. To‘g‘ri qaror qaysi?",
+          "options": [
+            "Antivirusni o‘chirib davom etish",
+            "Barcha xavfsizlik xabarlarini yopish",
+            "Kompyuterga boshqa noma’lum dastur yuklash",
+            "O‘rnatishni bekor qilib, mas’ul kishidan maslahat olish"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Himoyani o‘chirish zararli dasturga yo‘l ochishi mumkin.",
+            "Ogohlantirishlarni ko‘rmaslik xavfni bartaraf qilmaydi.",
+            "Yana noma’lum dastur yuklash vaziyatni og‘irlashtiradi.",
+            "Himoyani o‘chirishni talab qiladigan noaniq o‘rnatishga ishonmaslik kerak."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_05_02_04",
+          "prompt": "Store sahifasida dastur pulli va administrator ruxsati kerakligi yozilgan. Nima tekshirasiz?",
+          "options": [
+            "Ehtiyoj, narx, publisher va ruxsatni; kerak bo‘lsa kattadan/ITdan so‘raysiz",
+            "To‘lovni bilmasdan tasdiqlaysiz",
+            "Har qanday ruxsatni rad etib ilovani o‘rnatasiz",
+            "Ilovani nomini tekshirmay bosasiz"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Xarajat va tizimga ta’sir qiluvchi ruxsatni oldindan bilish kerak.",
+            "To‘lovni tekshirmaslik kutilmagan xarajatga olib keladi.",
+            "Ruxsat zarur bo‘lishi mumkin, lekin mas’ul kishi qaror qilishi lozim.",
+            "Ilova nomi va manbani tekshirish muhim."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_05_02_05",
+          "prompt": "Noma’lum saytning URLi rasmiy ishlab chiqaruvchi nomiga juda o‘xshaydi, lekin qo‘shimcha belgilar bor. Bu nimani anglatishi mumkin?",
+          "options": [
+            "Har qanday qidiruv natijasi ishlab chiqaruvchi sayti",
+            "Soxta yoki o‘xshatib yozilgan domen bo‘lishi mumkin; rasmiy manzilni alohida toping",
+            "Demak, sayt albatta xavfsiz",
+            "URLni o‘qish kerak emas"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Qidiruv natijalari reklama yoki uchinchi tomon bo‘lishi mumkin.",
+            "Soxta domenlar ishonchli nomga o‘xshashi mumkin; manzilni tekshiring.",
+            "O‘xshash domen xavfsizlik kafolati emas.",
+            "URL manbani tekshirishga yordam beradi."
+          ]
+        }
+      ],
+      "summary": [
+        "Dasturlarni Microsoft Store yoki ishlab chiqaruvchining rasmiy saytidan oling.",
+        "Nashriyotchi, manzil, narx va ruxsatlarni tekshiring; tushunarsiz SmartScreen ogohlantirishini chetlab o‘tmang."
+      ],
+      "commonMistakes": [
+        "Reklama yuklab olish tugmasini rasmiy tugma deb qabul qilish.",
+        "Administrator ruxsati yoki himoyani o‘chirish talabini ko‘r-ko‘rona qabul qilish."
+      ],
+      "reminder": "Keyingi darsda o‘rnatilgan ilovalarni yangilash yoki olib tashlashni o‘rganasiz.",
+      "sources": [
+        "https://support.microsoft.com/en-us/accounts-billing/find-and-install-your-microsoft-downloads-from-microsoft-store"
+      ],
+      "id": "lesson_computer_05_02",
+      "prerequisites": [
+        "lesson_computer_05_01"
+      ],
+      "nextLessonId": "lesson_computer_05_03"
+    },
+    {
+      "title": "Dasturlarni yangilash va o‘chirish",
+      "description": "Ilova yangilanishini toping va kerak bo‘lmagan dasturni Settingsdan olib tashlang.",
+      "estimatedMinutes": 10,
+      "difficulty": "medium",
+      "objectives": [
+        "Microsoft Store ilovalarini yangilash yo‘lini topadi.",
+        "Windows Settings orqali keraksiz ilovani olib tashlash yo‘lini ko‘rsatadi.",
+        "Yangilash vaqtida quvvat va qayta ishga tushirish ko‘rsatmalariga amal qiladi."
+      ],
+      "introduction": "Dastur yangilanishi xavfsizlik va muvofiqlikni yaxshilashi mumkin; keraksiz ilova esa disk joyini band qiladi. Ikkalasini ham rasmiy Windows yo‘llaridan boshqaring.",
+      "explanation": [
+        "Microsoft Store ilovalari uchun Store > Library bo‘limida Get updatesni tekshiring. Boshqa dasturlar o‘zining rasmiy updateridan foydalanishi mumkin. Windows Update esa operatsion tizim uchun; uni ilova yangilanishi bilan adashtirmang.",
+        "Windows 11da Settings/Параметры > Apps/Приложения > Installed apps/Установленные приложения, Windows 10da Settings/Параметры > Apps/Приложения > Apps & features/Приложения и возможности bo‘limida ro‘yxatni ko‘ring. Ilova yonidagi menyudan Uninstallni tanlang. Ayrim dastur olib tashlashda tasdiq yoki administrator ruxsati so‘raydi; noma’lum tizim qismini olib tashlamang.",
+        "Yangilanish paytida noutbuk quvvatga ulangan bo‘lsin, internet kerak bo‘lsa aloqani saqlang. Qayta ishga tushirish so‘ralganda ochiq hujjatlarni saqlang. Ilovani o‘chirish foydalanuvchi yaratgan fayllarni har doim o‘chiradi degani emas; kerakli fayllarni oldindan saqlab qo‘ying."
+      ],
+      "terms": [
+        {
+          "term": "Update",
+          "meaning": "Ilova yoki tizimga yangi versiya va tuzatishlarni o‘rnatish.",
+          "en": "Update",
+          "ru": "Обновление"
+        },
+        {
+          "term": "Uninstall",
+          "meaning": "Ilovani kompyuterdan olib tashlash.",
+          "en": "Uninstall",
+          "ru": "Удалить"
+        },
+        {
+          "term": "Windows Update",
+          "meaning": "Windows tizim yangilanishlarini boshqaradigan xizmat.",
+          "en": "Windows Update",
+          "ru": "Центр обновления Windows"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "Store ilovalarini tekshiring",
+          "detail": "Microsoft Store > Library > Get updatesni oching.",
+          "en": "Library / Get updates",
+          "ru": "Библиотека / Получить обновления"
+        },
+        {
+          "action": "Ilova ro‘yxatini oching",
+          "detail": "Windows 11: Settings > Apps > Installed apps. Windows 10: Settings > Apps > Apps & features.",
+          "en": "Installed apps / Apps & features",
+          "ru": "Установленные приложения / Приложения и возможности"
+        },
+        {
+          "action": "Uninstalldan oldin tekshiring",
+          "detail": "Ilova nomini va o‘chirish oqibatini ko‘rib, muhim faylni saqlang; keyin Uninstallni tasdiqlang.",
+          "en": "Uninstall",
+          "ru": "Удалить"
+        }
+      ],
+      "visual": {
+        "kind": "flow",
+        "title": "Ilova hayot sikli",
+        "labels": [
+          "Rasmiy manbadan o‘rnatish",
+          "Update holatini tekshirish",
+          "Fayllarni saqlash",
+          "Kerak bo‘lsa Uninstall",
+          "Natijani tasdiqlash"
+        ],
+        "caption": "Windows Update tizimni, Store esa Store ilovalarini yangilaydi."
+      },
+      "activity": {
+        "kind": "apps",
+        "goal": "Yangilash va olib tashlash yo‘lini to‘g‘ri tanlang.",
+        "instructions": [
+          "Store yangilanishi yoki Windows tizimi yangilanishi vaziyatini o‘qing.",
+          "Mos rasmiy yo‘lni tanlang.",
+          "Olib tashlash misolida ilova nomi va shaxsiy fayl borligini tekshiring.",
+          "Xatoni ko‘rsangiz Reset bilan qaytaring."
+        ],
+        "task": "Store ilovasini yangilash, Windowsni yangilash va keraksiz o‘yin ilovasini olib tashlash yo‘llarini moslang."
+      },
+      "examples": [
+        "Brauzer yangilanishi Store emas, ilovaning o‘z yangilash mexanizmi orqali kelishi mumkin; rasmiy manbani tekshiring.",
+        "Eski o‘yin ilovasini olib tashlashdan oldin saqlangan o‘yin fayllarini alohida saqlash kerakmi, aniqlang."
+      ],
+      "assignment": {
+        "instructions": [
+          "Store ilovasi yangilanishi qayerda tekshirilishini ko‘rsating.",
+          "Windows 11 yoki 10 qurilmangizga mos Installed apps bo‘limini toping.",
+          "O‘chirib tashlamoqchi bo‘lgan ilova foydalanuvchi fayliga ta’sir qilishi mumkinligini tekshiring; o‘chirishni faqat ruxsatingiz bo‘lsa bajaring."
+        ],
+        "criteria": [
+          "Store va Windows Update farqlangan.",
+          "Windows versiyasiga mos ilova ro‘yxati topilgan."
+        ]
+      },
+      "quiz": [
+        {
+          "id": "q_lesson_computer_05_03_01",
+          "prompt": "Microsoft Store orqali o‘rnatilgan ilovalar yangilanishini qayerda tekshirasiz?",
+          "options": [
+            "Settings > Sound",
+            "Recycle Bin > Restore",
+            "Microsoft Store > Library > Get updates",
+            "File Explorer > Downloads > Delete"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Sound audio qurilmasi uchun.",
+            "Restore o‘chirilgan faylni qaytaradi.",
+            "Store Library ichida ilova yangilanishlarini tekshirish mumkin.",
+            "Downloads fayllarni boshqaradi, ilova yangilanishini emas."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_05_03_02",
+          "prompt": "Windows 11da o‘rnatilgan ilovalar ro‘yxatini qayerdan ochasiz?",
+          "options": [
+            "Settings > System > Sound",
+            "File Explorer > Desktop",
+            "Start > Power > Restart",
+            "Settings > Apps > Installed apps"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Sound audio sozlamasi.",
+            "Desktop fayl va yorliqlar uchun.",
+            "Restart tizimni qayta yuklaydi.",
+            "Windows 11da ilovalar Installed apps sahifasida ko‘rinadi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_05_03_03",
+          "prompt": "Windows 10da dasturlarni olib tashlash sahifasi odatda qaysi?",
+          "options": [
+            "Settings > Apps > Apps & features",
+            "Settings > Time & Language > Language",
+            "File Explorer > View > Show",
+            "Start > Lock"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Windows 10 ilova ro‘yxati Apps & features deb ataladi.",
+            "Til sozlamasi ilova o‘chirish uchun emas.",
+            "View > Show fayllarni ko‘rsatish opsiyalari.",
+            "Lock ekranni qulflaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_05_03_04",
+          "prompt": "Yangilanishdan oldin kompyuter Restart so‘radi. Nima qilasiz?",
+          "options": [
+            "Xavfsizlik xizmatlarini o‘chirasiz",
+            "Ochiq ishni saqlab, so‘ralgan qayta yuklashni bajarasiz",
+            "Saqlanmagan faylni yopasiz",
+            "Noutbukni yangilanish vaqtida tokdan uzasiz"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Himoyani o‘chirish xavfsiz emas.",
+            "Ochiq ishni saqlash va ko‘rsatmaga amal qilish ma’lumot yo‘qolishining oldini oladi.",
+            "Saqlanmagan fayl yo‘qolishi mumkin.",
+            "Quvvatni uzish yangilanishni buzishi mumkin."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_05_03_05",
+          "prompt": "Ilovani olib tashlashdan avval nima tekshirish kerak?",
+          "options": [
+            "Barcha fayllarni Recycle Binni bo‘shatish",
+            "Monitor kabeli uzunligi",
+            "Ilova nomi, kerakli foydalanuvchi fayllari va ruxsat",
+            "Faqat ikon rangi"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Bin bo‘shatish keraksiz ma’lumotni doimiy yo‘qotishi mumkin.",
+            "Kabel uzunligi uninstallga aloqasiz.",
+            "Ilovani o‘chirishdan oldin nomini va bog‘liq ma’lumotlarni tekshirish muhim.",
+            "Ikon rangi vazifa va ma’lumotni bildirmaydi."
+          ]
+        }
+      ],
+      "summary": [
+        "Store ilovalari Store Library orqali, Windows esa Windows Update orqali yangilanadi.",
+        "Uninstalldan avval ilovani, Windows versiyasini va foydalanuvchi fayllarini tekshiring."
+      ],
+      "commonMistakes": [
+        "Windows Update barcha alohida ilovalarni yangilaydi deb o‘ylash.",
+        "Ilovani olib tashlash shaxsiy ma’lumotni ham xavfsiz saqlaydi deb taxmin qilish."
+      ],
+      "reminder": "Keyingi darsda ekran rasmi, clipboard, standart ilovalar va chop etishni mashq qilasiz.",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/apps/uninstall-or-remove-apps-and-programs-in-windows",
+        "https://support.microsoft.com/en-us/windows/experience/performance-optimization/tips-to-improve-pc-performance-in-windows"
+      ],
+      "id": "lesson_computer_05_03",
+      "prerequisites": [
+        "lesson_computer_05_02"
+      ],
+      "nextLessonId": "lesson_computer_05_04"
+    },
+    {
+      "title": "Screenshot, Clipboard, standart dasturlar va chop etish",
+      "description": "Ekranning kerakli qismini oling, nusxalangan matnni boshqaring va hujjatni to‘g‘ri chiqaring.",
+      "estimatedMinutes": 12,
+      "difficulty": "medium",
+      "objectives": [
+        "Windows+Shift+S orqali ekran qismini olish amallarini bajaradi.",
+        "Clipboarddagi ma’lumotdan ehtiyotkor foydalanadi.",
+        "Standart ilovani va printerdagi sahifa ko‘rinishini tekshiradi."
+      ],
+      "introduction": "Ustoz ekrandagi xatoni ko‘rsatishni so‘radi, keyin hujjatni chop etish kerak. Screenshot, clipboard va print preview vazifani tez bajarishga yordam beradi.",
+      "explanation": [
+        "Windows+Shift+S Snipping Tool ekran olish boshqaruvini ochib, butun ekran yoki tanlangan qismini suratga olishga yordam beradi. Surat Clipboardga ko‘chishi yoki bildirishnoma orqali tahrirlash uchun ochilishi mumkin; saqlanganini tekshirish uchun ilovada Paste yoki Save qiling.",
+        "Clipboard nusxa olingan matn yoki rasmni vaqtincha saqlaydi. Ctrl+C nusxa oladi, Ctrl+V joylaydi; Windows+V clipboard historyni ochishi mumkin, lekin tarixni yoqish va mazmunini boshqarish kerak. Parol, bank ma’lumoti yoki maxfiy rasmni clipboardga qo‘ymang.",
+        "Standart ilova fayl turi yoki web havola ochilganda ishlatiladigan dastur. Windows 11da Settings > Apps > Default apps, Windows 10da Settings > Apps > Default apps orqali tanlash mumkin. Chop etishda Ctrl+P yoki File > Printni ochib, printer, sahifa diapazoni, nusxa soni va previewni tekshiring."
+      ],
+      "terms": [
+        {
+          "term": "Screenshot",
+          "meaning": "Ekrandagi tasvirning saqlanadigan yoki ulashiladigan nusxasi.",
+          "en": "Screenshot",
+          "ru": "Снимок экрана"
+        },
+        {
+          "term": "Clipboard",
+          "meaning": "Nusxa olingan ma’lumot vaqtincha joylashadigan bufer.",
+          "en": "Clipboard",
+          "ru": "Буфер обмена"
+        },
+        {
+          "term": "Default app",
+          "meaning": "Muayyan fayl yoki havolani odatda ochadigan tanlangan ilova.",
+          "en": "Default app",
+          "ru": "Приложение по умолчанию"
+        }
+      ],
+      "demonstration": [
+        {
+          "action": "Ekran qismini tanlang",
+          "detail": "Windows+Shift+S bosing, Snipping Tool ichida kerakli to‘rtburchak maydonni belgilang.",
+          "en": "Snipping Tool",
+          "ru": "Ножницы"
+        },
+        {
+          "action": "Nusxani joylang",
+          "detail": "Natija clipboardga tushgach, hujjatga Ctrl+V qiling yoki bildirishnomani ochib Save bosing.",
+          "en": "Clipboard / Save",
+          "ru": "Буфер обмена / Сохранить"
+        },
+        {
+          "action": "Standart ilova yo‘lini toping",
+          "detail": "Settings > Apps > Default apps bo‘limida fayl turiga bog‘langan ilovani ko‘ring; kerak bo‘lmasa qiymatni o‘zgartirmang.",
+          "en": "Default apps",
+          "ru": "Приложения по умолчанию"
+        },
+        {
+          "action": "Print previewni tekshiring",
+          "detail": "Ctrl+P bosing, printer va sahifalarni tanlang; preview to‘g‘ri bo‘lsa Printni tasdiqlang.",
+          "en": "Print / Preview",
+          "ru": "Печать / Предварительный просмотр"
+        }
+      ],
+      "visual": {
+        "kind": "flow",
+        "title": "Ekrandan qog‘ozgacha",
+        "labels": [
+          "Windows+Shift+S",
+          "Kerakli maydon",
+          "Clipboard yoki Save",
+          "Ctrl+P",
+          "Preview va Print"
+        ],
+        "caption": "Yuborishdan oldin rasm yoki sahifada shaxsiy ma’lumot ko‘rinmasligini tekshiring."
+      },
+      "activity": {
+        "kind": "apps",
+        "goal": "Screenshot va chop etishdan oldin natijani tekshiring.",
+        "instructions": [
+          "Simulyatsiyada kerakli ekran qismini belgilang.",
+          "Screenshotni clipboardga oling va hujjatga qo‘ying.",
+          "Default app vazifasida mos fayl ochuvchi ilovani tanlang.",
+          "Print previewda printer va sahifalarni tekshirib, simulyatsiyani tugating."
+        ],
+        "task": "Xatolik ko‘rsatilgan oynaning faqat kerakli qismini suratga oling, hujjatga joylang va ikki sahifali print previewni tekshiring.",
+        "successCriteria": "Skrinshotda faqat kerakli xato ko‘rinadi, shaxsiy ma’lumot berkitilgan va chop etishdan oldin sahifalar ko‘rilgan."
+      },
+      "examples": [
+        "Yordam so‘raganda butun ekranni emas, faqat kerakli qismini yuboring; ism, email yoki parol ko‘rinmasligini tekshiring.",
+        "PDFni ochish uchun Default apps sozlamasida PDF fayllariga mos ko‘ruvchini tanlash mumkin."
+      ],
+      "assignment": {
+        "instructions": [
+          "Windows+Shift+S bilan maxfiy bo‘lmagan oynaning kichik qismini oling.",
+          "Screenshotni hujjatga joylab, clipboarddan nusxa olganingizni ko‘rsating.",
+          "Ctrl+P ochib, sahifalar soni va printer tanlovini tekshiring; haqiqiy chop etishni faqat kerak bo‘lsa tasdiqlang."
+        ],
+        "criteria": [
+          "Screenshot kerakli maydonni olgan.",
+          "Clipboard va faylga saqlash farqi ko‘rsatilgan.",
+          "Print previewdan oldin printer va sahifalar tekshirilgan."
+        ]
+      },
+      "quiz": [
+        {
+          "id": "q_lesson_computer_05_04_01",
+          "prompt": "Faqat ekranning bir qismini olish kerak. Qaysi yorliq mos?",
+          "options": [
+            "Ctrl+S",
+            "Alt+Tab",
+            "Windows+L",
+            "Windows+Shift+S"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Ctrl+S faol hujjatni saqlaydi.",
+            "Alt+Tab oynalarni almashtiradi.",
+            "Windows+L qurilmani qulflaydi.",
+            "Windows+Shift+S Snipping Tool tanlashini ochadi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_05_04_02",
+          "prompt": "Windows+V clipboard history ko‘rsatdi. Qaysi ma’lumotni bu yerda saqlashdan saqlanish kerak?",
+          "options": [
+            "Parol yoki bank ma’lumoti",
+            "Oddiy dars sarlavhasi",
+            "Ommaviy e’lon matni",
+            "Maxfiy bo‘lmagan ikon nomi"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Clipboard historyda maxfiy matn qolishi mumkin; parol va moliyaviy ma’lumotni u yerga nusxalamang.",
+            "Oddiy sarlavha maxfiy bo‘lmasa xavfi kam.",
+            "Ommaviy matn maxfiy bo‘lmasligi mumkin.",
+            "Ikon nomi maxfiy ma’lumot emas."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_05_04_03",
+          "prompt": "Windows 11da PDF fayli har safar noto‘g‘ri dasturda ochilmoqda. Qayerdan mos ilovani belgilaysiz?",
+          "options": [
+            "Start > Power",
+            "Settings > Apps > Default apps",
+            "Settings > System > Sound",
+            "File Explorer > Recycle Bin"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Power menyusi quvvat amallari uchun.",
+            "Default apps sahifasi fayl turi va havolalar uchun odatiy ilovani tanlaydi.",
+            "Sound audio qurilmasi uchun.",
+            "Recycle Bin o‘chirilgan fayllar uchun."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_05_04_04",
+          "prompt": "Hujjatni chop etishdan oldin nima tekshirish kerak?",
+          "options": [
+            "Clipboard historyni tozalash",
+            "Windowsni qulflash",
+            "Print preview, printer va sahifa diapazoni",
+            "Faqat fayl ikonining rangi"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "History tozalash preview o‘rnini bosmaydi.",
+            "Qulflash chop etish sozlamasi emas.",
+            "Preview va printer tanlovi keraksiz sahifa yoki noto‘g‘ri qurilmaga chiqarishni kamaytiradi.",
+            "Ikon rangi sahifani ko‘rsatmaydi."
+          ]
+        },
+        {
+          "id": "q_lesson_computer_05_04_05",
+          "prompt": "Screenshotni hujjatga joylamoqchisiz. Ekran olishdan so‘ng qaysi amal mumkin?",
+          "options": [
+            "Faylni Delete qilish",
+            "Printer kabelini uzish",
+            "Windows+L bosib matn kiritish",
+            "Hujjat ichida Ctrl+V yoki bildirishnomadan Save"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Delete suratni olib tashlashi mumkin.",
+            "Printer kabeli ekran tasviriga ta’sir qilmaydi.",
+            "Lock matn kiritish uchun oynani qulflaydi.",
+            "Screenshot clipboardga tushgan bo‘lsa Paste, bildirishnomadan esa Save bilan fayl saqlanadi."
+          ]
+        }
+      ],
+      "summary": [
+        "Windows+Shift+S ekran qismini oladi; clipboard nusxani vaqtincha ushlab turadi.",
+        "Default apps sahifasi fayl ochuvchi ilovani belgilaydi; Ctrl+Pdan oldin preview va printerni tekshiring."
+      ],
+      "commonMistakes": [
+        "Clipboard historyda maxfiy ma’lumotni qoldirish.",
+        "Print previewni ko‘rmasdan noto‘g‘ri sahifa yoki printerni yuborish."
+      ],
+      "reminder": "Keyingi modulda internet, brauzer va qidiruvni o‘rganasiz.",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/experience/keyboard-shortcut-for-print-screen",
+        "https://support.microsoft.com/en-us/windows/hardware/printer/fix-printer-connection-and-printing-problems-in-windows"
+      ],
+      "id": "lesson_computer_05_04",
+      "prerequisites": [
+        "lesson_computer_05_03"
+      ],
+      "nextLessonId": "lesson_computer_06_01"
+    }
+  ]
+}
