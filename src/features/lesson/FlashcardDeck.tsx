@@ -319,7 +319,8 @@ export function FlashcardDeck({
     Boolean(activeCard?.audioSrc) && (faceMode !== 'uz_to_en' || isRevealed);
   const showImageBlock =
     Boolean(activeCard) &&
-    (faceMode === 'image_to_word' || Boolean(activeCard?.imageSrc));
+    (faceMode === 'image_to_word' ||
+      (Boolean(activeCard?.imageSrc) && (faceMode !== 'audio_to_word' || isRevealed)));
 
   return (
     <section className="space-y-4" aria-label={t('lesson.flashcard')}>

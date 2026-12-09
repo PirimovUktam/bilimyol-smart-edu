@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../core/errors/app_logger.dart';
 import '../../core/l10n/app_strings.dart';
 import '../../core/theme/app_semantic_colors.dart';
 import '../../core/theme/app_typography.dart';
@@ -31,20 +32,27 @@ class _AuthCallbackScreenState extends State<AuthCallbackScreen> {
   Timer? _timeoutTimer;
   bool _timedOut = false;
 
-  String? _extractCallbackError() {
-    final queryError =
-        widget.callbackUri.queryParameters['error_description'] ??
-        widget.callbackUri.queryParameters['error'];
-    if (queryError != null && queryError.trim().isNotEmpty) {
-      return queryError.trim();
+  String? _extractRawCallbackErrorCode() {
+    final queryCode =
+        widget.callbackUri.queryParameters['error_code'] ??
+        widget.callbackUri.queryParameters['error'] ??
+        (widget.callbackUri.queryParameters['error_description'] != null
+            ? 'callback_error'
+            : null);
+    if (queryCode != null && queryCode.trim().isNotEmpty) {
+      return queryCode.trim();
     }
     if (widget.callbackUri.fragment.isNotEmpty) {
       try {
         final fragmentParams = Uri.splitQueryString(widget.callbackUri.fragment);
-        final fragError =
-            fragmentParams['error_description'] ?? fragmentParams['error'];
-        if (fragError != null && fragError.trim().isNotEmpty) {
-          return fragError.trim();
+        final fragCode =
+            fragmentParams['error_code'] ??
+            fragmentParams['error'] ??
+            (fragmentParams['error_description'] != null
+                ? 'callback_error'
+                : null);
+        if (fragCode != null && fragCode.trim().isNotEmpty) {
+          return fragCode.trim();
         }
       } catch (_) {}
     }
@@ -54,8 +62,15 @@ class _AuthCallbackScreenState extends State<AuthCallbackScreen> {
   void _syncTimeoutTimer() {
     _timeoutTimer?.cancel();
     _timeoutTimer = null;
-    final callbackError = _extractCallbackError();
-    if (!widget.isPending || callbackError != null || _timedOut) {
+    final callbackErrorCode = _extractRawCallbackErrorCode();
+    if (callbackErrorCode != null) {
+      AppLogger.warn(
+        'AuthCallbackScreen',
+        'Auth callback URI returned error parameter',
+        callbackErrorCode,
+      );
+    }
+    if (!widget.isPending || callbackErrorCode != null || _timedOut) {
       return;
     }
     _timeoutTimer = Timer(widget.timeout, () {
@@ -96,8 +111,8 @@ class _AuthCallbackScreenState extends State<AuthCallbackScreen> {
   Widget build(BuildContext context) {
     final c = AppSemanticColors.of(context);
     final s = AppStrings.of(context);
-    final callbackError = _extractCallbackError();
-    final showLoading = widget.isPending && callbackError == null && !_timedOut;
+    final hasCallbackError = _extractRawCallbackErrorCode() != null;
+    final showLoading = widget.isPending && !hasCallbackError && !_timedOut;
 
     return Scaffold(
       body: SafeArea(
@@ -129,7 +144,7 @@ class _AuthCallbackScreenState extends State<AuthCallbackScreen> {
                       ),
                     ] else ...[
                       AuthErrorBanner(
-                        message: callbackError ?? s.authCallbackErrorTitle,
+                        message: s.authCallbackErrorTitle,
                       ),
                       const SizedBox(height: 12),
                       Text(

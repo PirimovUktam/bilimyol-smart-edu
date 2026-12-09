@@ -2,6 +2,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
 import '../l10n/app_strings.dart';
+import 'app_logger.dart';
 
 /// Installs global framework, platform-dispatcher, and widget-build error
 /// boundaries so uncaught build/async exceptions log structured diagnostics
@@ -10,9 +11,11 @@ import '../l10n/app_strings.dart';
 void installGlobalErrorHandlers() {
   final previousFlutterOnError = FlutterError.onError;
   FlutterError.onError = (FlutterErrorDetails details) {
-    debugPrint(
-      '[GlobalErrorBoundary] FlutterError (${details.library ?? 'framework'}): '
-      '${details.exceptionAsString()}',
+    AppLogger.error(
+      'GlobalErrorBoundary',
+      'FlutterError (${details.library ?? 'framework'})',
+      details.exception,
+      details.stack,
     );
     if (previousFlutterOnError != null) {
       previousFlutterOnError(details);
@@ -22,7 +25,12 @@ void installGlobalErrorHandlers() {
   };
 
   PlatformDispatcher.instance.onError = (Object error, StackTrace stack) {
-    debugPrint('[GlobalErrorBoundary] Uncaught platform error: $error\n$stack');
+    AppLogger.error(
+      'GlobalErrorBoundary',
+      'Uncaught platform error',
+      error,
+      stack,
+    );
     return true;
   };
 

@@ -1004,6 +1004,14 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
           : { pathname: '/callback', search: '', hash: '' });
 
       const parsed: ParsedAuthCallbackParams = parseAuthCallbackLocation(targetLocation);
+      const scrubBrowserCallbackParams = () => {
+        if (locationOverride || parsed.kind === 'empty' || typeof window === 'undefined') return;
+        if (typeof window.history?.replaceState === 'function') {
+          const cleanPath =
+            targetLocation.pathname && targetLocation.pathname !== '/' ? targetLocation.pathname : '/callback';
+          window.history.replaceState(null, '', cleanPath);
+        }
+      };
 
       if (parsed.kind === 'error') {
         const detail = `${parsed.errorCode ?? ''} ${parsed.error ?? ''} ${parsed.errorDescription ?? ''}`.toLowerCase();
@@ -1013,14 +1021,21 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
             : detail.includes('invalid') || detail.includes('malformed')
               ? 'malformed'
               : 'failed';
+        AppLogger.warn(
+          'AuthContext',
+          `Auth callback returned OAuth/GoTrue error (${reason})`,
+          parsed.errorCode ?? parsed.error ?? 'callback_error',
+        );
+        scrubBrowserCallbackParams();
         return {
           status: 'error',
           reason,
-          ...(parsed.errorDescription ? { message: parsed.errorDescription } : {}),
         };
       }
 
       if (parsed.kind === 'malformed') {
+        AppLogger.warn('AuthContext', 'Auth callback received malformed URL parameters');
+        scrubBrowserCallbackParams();
         return { status: 'error', reason: 'malformed' };
       }
 
@@ -1098,7 +1113,9 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
               if (error || !data?.session?.user) {
                 const msg = error?.message ?? '';
                 const reason = /expired/i.test(msg) ? 'expired' : 'failed';
-                return { status: 'error', reason, ...(msg ? { message: msg } : {}) };
+                AppLogger.warn('AuthContext', 'PKCE code exchange failed', error);
+                cleanUrlParams();
+                return { status: 'error', reason };
               }
               resolvedSession = data.session;
             } else if (parsed.kind === 'otp_hash' && parsed.tokenHash && parsed.type) {
@@ -1109,7 +1126,9 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
               if (error || !data?.session?.user) {
                 const msg = error?.message ?? '';
                 const reason = /expired/i.test(msg) ? 'expired' : 'failed';
-                return { status: 'error', reason, ...(msg ? { message: msg } : {}) };
+                AppLogger.warn('AuthContext', 'OTP token verification failed', error);
+                cleanUrlParams();
+                return { status: 'error', reason };
               }
               resolvedSession = data.session;
             } else if (parsed.kind === 'implicit_tokens' && parsed.accessToken && parsed.refreshToken) {
@@ -1120,7 +1139,9 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
               if (error || !data?.session?.user) {
                 const msg = error?.message ?? '';
                 const reason = /expired/i.test(msg) ? 'expired' : 'failed';
-                return { status: 'error', reason, ...(msg ? { message: msg } : {}) };
+                AppLogger.warn('AuthContext', 'Implicit callback session failed', error);
+                cleanUrlParams();
+                return { status: 'error', reason };
               }
               resolvedSession = data.session;
             }

@@ -100,4 +100,17 @@ final class AppLogger {
       debugPrintStack(stackTrace: stackTrace, maxFrames: 4);
     }
   }
+
+  static void error(
+    String scope,
+    String message, [
+    Object? error,
+    StackTrace? stackTrace,
+  ]) {
+    final suffix = error == null ? '' : ' (${_summarize(error)})';
+    debugPrint('[$scope] $message$suffix');
+    if (kDebugMode && stackTrace != null) {
+      debugPrintStack(stackTrace: stackTrace, maxFrames: 6);
+    }
+  }
 }

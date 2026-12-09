@@ -1247,7 +1247,7 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
                           ),
                           const SizedBox(height: 6),
                           Text(
-                            skill.description,
+                            skill.localizedDescription(s.isRu ? 'ru' : 'uz'),
                             style: AppTypography.ui(
                               fontSize: 12.5,
                               color: c.slatefine,

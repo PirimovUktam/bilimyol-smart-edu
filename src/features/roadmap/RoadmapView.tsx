@@ -28,6 +28,7 @@ import {
   loadEnglishFlashcardDeck,
 } from '@/app/curriculum/englishCatalog';
 import type { LessonFlashcard } from '@/domain/entities/Lesson';
+import { getLocalizedCourseTitle } from '@/domain/entities/Course';
 import type { LearningPathNode } from '@/domain/entities/LearningPathNode';
 import type { CefrLevelId, Question } from '@/domain/entities/Question';
 import { isFlashcardDue } from '@/domain/personalization/FlashcardSrsEngine';
@@ -803,7 +804,7 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
   return (
     <div className="learning-page space-y-6 sm:space-y-8">
       <PageHeader
-        eyebrow={course?.title ?? t('path.curriculum')}
+        eyebrow={course ? getLocalizedCourseTitle(course, language) : t('path.curriculum')}
         title={t('path.title')}
         highlightWord={t('path.highlight')}
         description={t('path.description')}

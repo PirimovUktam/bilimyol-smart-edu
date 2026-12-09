@@ -13,6 +13,7 @@ import {
   Trophy,
 } from 'lucide-react';
 import { useCourseStore } from '@/app/store/useCourseStore';
+import { getLocalizedCourseTitle } from '@/domain/entities/Course';
 import { useAuth } from '@/core/context/useAuth';
 import type { AppView } from '@/app/router/AppRouter';
 import { Avatar } from './Avatar';
@@ -66,7 +67,7 @@ function useIsDesktopWorkspace(): boolean {
 }
 
 export function Navbar({ currentView, onNavigate }: NavbarProps) {
-  const { t } = useTranslation();
+  const { t, language } = useTranslation();
   const { profile } = useAuth();
   const course = useCourseStore((state) => state.activeCourse);
   const isDesktop = useIsDesktopWorkspace();
@@ -100,7 +101,7 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
         <BookOpen aria-hidden="true" className="size-3.5" />
       </span>
       <span className={compact ? 'max-w-14 truncate sm:max-w-32' : 'max-w-32 truncate'}>
-        {course?.title ?? t('common.chooseCourse')}
+        {course ? getLocalizedCourseTitle(course, language) : t('common.chooseCourse')}
       </span>
       <ChevronDown
         aria-hidden="true"

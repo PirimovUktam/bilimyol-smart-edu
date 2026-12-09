@@ -15,11 +15,17 @@ import 'package:bilimyol_mobile/core/theme/app_theme.dart';
 import 'package:bilimyol_mobile/core/widgets/app_button.dart';
 import 'package:bilimyol_mobile/core/widgets/bilim_yol_logo.dart';
 import 'package:bilimyol_mobile/data/repositories/supabase_auth_repository.dart';
+import 'package:bilimyol_mobile/domain/entities/learning_path_node.dart';
+import 'package:bilimyol_mobile/domain/entities/skill_score.dart';
+import 'package:bilimyol_mobile/domain/personalization/adaptive_cycle_engine.dart';
 import 'package:bilimyol_mobile/domain/personalization/learning_runtime.dart';
+import 'package:bilimyol_mobile/domain/personalization/route_engine.dart';
+import 'package:bilimyol_mobile/features/auth/auth_callback_screen.dart';
 import 'package:bilimyol_mobile/features/auth/register_screen.dart';
 import 'package:bilimyol_mobile/features/auth/reset_password_screen.dart';
 import 'package:bilimyol_mobile/features/dashboard/dashboard_screen.dart';
 import 'package:bilimyol_mobile/features/knowledge_map/knowledge_map_screen.dart';
+import 'package:bilimyol_mobile/features/lesson/dictionary_sheet.dart';
 
 class _WeakPasswordAuthRepository extends SupabaseAuthRepository {
   _WeakPasswordAuthRepository() : super(storage: LocalStorageService());
@@ -335,6 +341,166 @@ void main() {
       expect(edgeCleaned, isNot(contains('second_cookie_secret')));
       expect(edgeCleaned, isNot(contains('pkce_oauth_secret_99')));
       expect(edgeCleaned, contains('23505'));
+    });
+  });
+
+  group('Domain Jury Closure Remediation (CLOSURE-JURY-01..06)', () {
+    testWidgets('CLOSURE-JURY-01: KnowledgeMapScreen non-pilot view renders Russian skill.descriptionRu instead of Uzbek skill.description', (tester) async {
+      await tester.binding.setSurfaceSize(const Size(390, 844));
+      addTearDown(() => tester.binding.setSurfaceSize(null));
+
+      await tester.pumpWidget(
+        _wrap(
+          const KnowledgeMapScreen(),
+          locale: const Locale('ru'),
+        ),
+      );
+      await tester.pumpAndSettle();
+
+      final container = ProviderScope.containerOf(
+        tester.element(find.byType(KnowledgeMapScreen)),
+      );
+      await container
+          .read(courseStateNotifierProvider.notifier)
+          .selectCourse('course_eng_01');
+      await tester.pumpAndSettle();
+
+      expect(
+        find.textContaining('Академическая и повседневная лексика'),
+        findsOneWidget,
+      );
+      expect(
+        find.textContaining('Akademik va kundalik so‘z boyligi'),
+        findsNothing,
+      );
+    });
+
+    testWidgets('CLOSURE-JURY-03 (MAJ-02): DictionarySheet resolves curated multi-word phrase "Good morning" offline in UZ/RU while rejecting unknown multi-word "two words"', (tester) async {
+      await tester.binding.setSurfaceSize(const Size(390, 844));
+      addTearDown(() => tester.binding.setSurfaceSize(null));
+
+      await tester.pumpWidget(
+        _wrap(
+          const Scaffold(body: DictionarySheet()),
+          locale: const Locale('uz'),
+        ),
+      );
+      await tester.pumpAndSettle();
+
+      await tester.enterText(find.byType(TextField), 'Good morning');
+      await tester.tap(find.text('So‘zni izlash'));
+      await tester.pumpAndSettle();
+
+      expect(find.textContaining('Xayrli tong'), findsWidgets);
+      expect(find.textContaining('Доброе утро'), findsWidgets);
+
+      await tester.enterText(find.byType(TextField), 'two words');
+      await tester.tap(find.text('So‘zni izlash'));
+      await tester.pumpAndSettle();
+
+      expect(
+        find.textContaining('Bitta inglizcha so‘z kiriting'),
+        findsOneWidget,
+      );
+    });
+
+    test('CLOSURE-JURY-05: RouteEngine preserves FIX-P1-40 cleared reinf_* invariant when score < 50 and AdaptiveCycleEngine picks highest-order completed node at 100% completion', () {
+      const baseNodes = [
+        LearningPathNode(
+          id: 'node_math_alg',
+          courseId: 'course_math_01',
+          skillId: 'skill_math_algebra',
+          title: 'Algebra',
+          titleRu: 'Алгебра',
+          description: 'Desc',
+          order: 1,
+          requiredScore: 70,
+          status: NodeStatus.available,
+          prerequisites: [],
+          targetLessonId: 'lesson_math_alg_01',
+          isReinforcement: false,
+          estimatedMinutes: 10,
+        ),
+        LearningPathNode(
+          id: 'node_math_eq',
+          courseId: 'course_math_01',
+          skillId: 'skill_math_equations',
+          title: 'Tenglamalar',
+          titleRu: 'Уравнения',
+          description: 'Desc 2',
+          order: 7,
+          requiredScore: 70,
+          status: NodeStatus.completed,
+          prerequisites: ['node_math_alg'],
+          targetLessonId: 'lesson_math_eq_01',
+          isReinforcement: false,
+          estimatedMinutes: 12,
+        ),
+      ];
+
+      final adapted = RouteEngine.adaptRoadmap(
+        courseId: 'course_math_01',
+        baseNodes: [baseNodes.first],
+        skillScores: {
+          'skill_math_algebra': const SkillScore(
+            skillId: 'skill_math_algebra',
+            courseId: 'course_math_01',
+            score: 35,
+            lastUpdated: 0,
+            masteryLevel: MasteryLevel.needsRemediation,
+          ),
+        },
+        completedNodeIds: const ['node_math_alg'],
+        completedReinforcementIds: const ['reinf_node_math_alg'],
+      );
+      expect(
+        adapted.nodes.any((n) => n.id == 'reinf_node_math_alg'),
+        isFalse,
+      );
+
+      final completedPath = LearningPath(
+        id: 'path_math_01',
+        courseId: 'course_math_01',
+        title: 'Math Path',
+        activeNodeId: '',
+        updatedAt: 0,
+        nodes: [
+          baseNodes.first.copyWith(status: NodeStatus.completed),
+          baseNodes.last.copyWith(status: NodeStatus.completed),
+        ],
+      );
+      final snapshot = AdaptiveCycleEngine.evaluateCycle(
+        AdaptiveContextInput(
+          skills: const [],
+          skillScores: const {},
+          roadmap: completedPath,
+          localeCode: 'uz',
+        ),
+      );
+      expect(snapshot.activeNodeTitle, equals('Tenglamalar'));
+    });
+
+    testWidgets('CLOSURE-JURY-06 (RES-SEC-MIN-01 & ENG-RES-03): AuthCallbackScreen never echoes untrusted error_description phishing text and global_error_boundary routes through AppLogger', (tester) async {
+      await tester.pumpWidget(
+        _wrap(
+          AuthCallbackScreen(
+            callbackUri: Uri.parse(
+              'uz.bilimyol.mobile://auth/callback?error=access_denied&error_description=Call+fake+support+at+evil.example',
+            ),
+            isPending: false,
+          ),
+          locale: const Locale('uz'),
+        ),
+      );
+      await tester.pumpAndSettle();
+
+      expect(find.textContaining('evil.example'), findsNothing);
+      expect(find.text(AppStrings.uz.authCallbackErrorTitle), findsOneWidget);
+
+      final libDir = Directory('lib').existsSync() ? Directory('lib') : Directory('mobile/lib');
+      final boundarySrc = File('${libDir.path}/core/errors/global_error_boundary.dart').readAsStringSync();
+      expect(boundarySrc.contains('AppLogger.error('), isTrue);
+      expect(boundarySrc.contains('debugPrint('), isFalse);
     });
   });
 }

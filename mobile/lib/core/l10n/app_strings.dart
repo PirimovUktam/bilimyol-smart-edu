@@ -478,6 +478,10 @@ class AppStrings {
   );
   String get dictionarySourceFooter =>
       _t('Manba: Free Dictionary API', 'Источник: Free Dictionary API');
+  String get dictionaryLocalGlossarySourceFooter => _t(
+    'Manba: BilimYo‘l oflayn lug‘ati (UZ/RU)',
+    'Источник: офлайн-словарь BilimYo‘l (UZ/RU)',
+  );
   String get reinforcementBadge =>
       _t('Mustahkamlash Mashqi', 'Задание на закрепление');
   String get xpRewardBadge => _t('XP mukofoti', 'Награда XP');

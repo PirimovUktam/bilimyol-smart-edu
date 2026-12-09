@@ -1,4 +1,5 @@
 import { translate as t } from '@/core/locales/useTranslation';
+import { AppLogger } from '@/core/runtime/appLogger';
 import { resetToHomeWithoutReload } from '@/core/runtime/globalErrorHandlers';
 import { Component, type ErrorInfo, type ReactNode } from 'react';
 import { Button } from './Button';
@@ -21,7 +22,7 @@ export class RouteErrorBoundary extends Component<RouteErrorBoundaryProps, Route
   }
 
   componentDidCatch(error: Error, errorInfo: ErrorInfo): void {
-    console.error('[RouteErrorBoundary] Unhandled route render failure:', error.message, errorInfo.componentStack);
+    AppLogger.error('RouteErrorBoundary', `Unhandled route render failure (${errorInfo.componentStack?.slice(0, 120) ?? 'no-stack'})`, error);
   }
 
   private handleGoHome = (): void => {

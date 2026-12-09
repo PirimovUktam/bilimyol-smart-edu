@@ -468,7 +468,7 @@ export function DashboardView({
             {showNotifications && (
               <div className="absolute inset-x-0 top-full z-30 mt-2 rounded-2xl border border-hairline bg-paper p-4 shadow-2xl sm:left-auto sm:w-72">
                 <p className="text-xs font-extrabold text-ink">{t('dashboard.reminders')}</p>
-                <p className="mt-1.5 text-xs leading-relaxed text-slatefine">{t('dashboard.dailyGoal')}{' '}<strong>{profile?.dailyMinutes ?? 15}{t('courses.minutes')}</strong>.{' '}
+                <p className="mt-1.5 text-xs leading-relaxed text-slatefine">{t('dashboard.dailyGoal')}{' '}<strong>{profile?.dailyMinutes ?? 15}{' '}{t('courses.minutes')}</strong>.{' '}
                   {started
                     ? t('dynamic.currentSubject', { title: course ? getLocalizedCourseTitle(course, language) : '', progress: progressPct })
                     : t('dashboard.chooseToStart')}
@@ -499,7 +499,7 @@ export function DashboardView({
             </span>
             <div className="leading-tight">
               <p className="text-xs font-extrabold text-ink">
-                {profile?.streakDays ?? 0}{t('courses.day')}</p>
+                {profile?.streakDays ?? 0}{' '}{t('courses.day')}</p>
               <p className="text-[10px] font-medium text-slatefine">{t('dashboard.consecutive')}</p>
             </div>
           </div>
@@ -842,14 +842,14 @@ export function DashboardView({
 
                     {/* (c) Bottom: Meta-data & .commonBtn Action */}
                     <div className="flex items-center justify-between gap-2 border-t border-hairline pt-3">
-                      <span className="font-mono-num text-xs font-bold text-slatefine">
+                      <span className="shrink-0 whitespace-nowrap font-mono-num text-xs font-bold text-slatefine">
                         {done}/{total} {t('dashboard.lessonCount').replace(/\s*·\s*$/, '')}
                       </span>
                       <button
                         type="button"
                         aria-label={t('dynamic.openCourse', { title: localizedTitle })}
                         onClick={() => void handleCourseAction(c.id)}
-                        className="commonBtn min-h-11 px-3.5 py-2 text-xs"
+                        className="commonBtn min-h-11 shrink-0 whitespace-nowrap px-3.5 py-2 text-xs"
                       >
                         <span>{isCurrent ? t('courses.continue') : t('dynamic.select')}</span>
                         <Play aria-hidden="true" className="size-3.5 fill-white" />
@@ -1107,7 +1107,7 @@ export function DashboardView({
                   <Star aria-hidden="true" className="size-6 fill-white" />
                 </div>
                 <p className="mt-2 text-xs font-extrabold text-ink">
-                  {profile?.streakDays ?? 0}{t('courses.day')}</p>
+                  {profile?.streakDays ?? 0}{' '}{t('courses.day')}</p>
                 <p className="text-[10px] text-slatefine">{t('dashboard.consecutiveLower')}</p>
               </div>
 

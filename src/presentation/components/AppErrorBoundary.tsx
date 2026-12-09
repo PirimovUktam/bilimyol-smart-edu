@@ -1,4 +1,5 @@
 import { translate as t } from '@/core/locales/useTranslation';
+import { AppLogger } from '@/core/runtime/appLogger';
 import { resetToHomeWithoutReload } from '@/core/runtime/globalErrorHandlers';
 import { Component, type ErrorInfo, type ReactNode } from 'react';
 import { Button } from './Button';
@@ -20,7 +21,7 @@ export class AppErrorBoundary extends Component<AppErrorBoundaryProps, AppErrorB
   }
 
   componentDidCatch(error: Error, errorInfo: ErrorInfo): void {
-    console.error('[AppErrorBoundary] Unhandled root shell error:', error.message, errorInfo.componentStack);
+    AppLogger.error('AppErrorBoundary', `Unhandled root shell error (${errorInfo.componentStack?.slice(0, 120) ?? 'no-stack'})`, error);
   }
 
   private handleGoHome = (): void => {

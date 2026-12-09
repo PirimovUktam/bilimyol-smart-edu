@@ -291,6 +291,18 @@ class AdaptiveCycleEngine {
 
   static LearningPathNode? _resolveActiveNode(LearningPath? roadmap) {
     if (roadmap == null || roadmap.nodes.isEmpty) return null;
+    final completedNodes = roadmap.nodes
+        .where(
+          (n) =>
+              !n.isReinforcement &&
+              !n.isOptional &&
+              n.status == NodeStatus.completed,
+        )
+        .toList()
+      ..sort((a, b) => a.order.compareTo(b.order));
+    final highestCompleted = completedNodes.isNotEmpty
+        ? completedNodes.last
+        : null;
     return roadmap.nodes.where((n) => n.id == roadmap.activeNodeId).firstOrNull ??
         roadmap.nodes
             .where(
@@ -300,6 +312,7 @@ class AdaptiveCycleEngine {
                   n.status == NodeStatus.inProgress,
             )
             .firstOrNull ??
+        highestCompleted ??
         roadmap.nodes.first;
   }
 
