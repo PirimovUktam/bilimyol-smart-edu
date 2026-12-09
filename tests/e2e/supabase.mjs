@@ -364,6 +364,8 @@ try {
 } catch (error) {
   // Do not print request bodies, recovery URLs or auth tokens in test logs.
   console.error('Configured journey failed:', error.name, error.message.split('\n')[0]);
+  console.error('Browser exceptions:', errors);
+  console.error('Current route:', new URL(page.url()).pathname + new URL(page.url()).search);
   console.error('Visible headings:', await main.getByRole('heading').allTextContents());
   console.error('Backend errors:', failedRequests);
   process.exitCode = 1;
