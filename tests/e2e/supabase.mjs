@@ -25,10 +25,17 @@ const page = await browser.newPage({ viewport: { width: 1440, height: 960 } });
 await page.route('https://fonts.googleapis.com/**', (route) => route.abort());
 await page.route('https://fonts.gstatic.com/**', (route) => route.abort());
 const errors = [];
+const consoleErrors = [];
 const failedRequests = [];
 const placementRequests = [];
 const diagnosisRequests = [];
 page.on('pageerror', (error) => errors.push(error.name));
+page.on('console', (message) => {
+  if (message.type() === 'error') {
+    const line = message.text().split('\n')[0].slice(0, 240);
+    consoleErrors.push(line);
+  }
+});
 page.on('response', (response) => {
   const url = new URL(response.url());
   if (url.origin === backend && response.status() >= 400) {
@@ -365,6 +372,7 @@ try {
   // Do not print request bodies, recovery URLs or auth tokens in test logs.
   console.error('Configured journey failed:', error.name, error.message.split('\n')[0]);
   console.error('Browser exceptions:', errors);
+  console.error('Browser console errors:', consoleErrors);
   console.error('Current route:', new URL(page.url()).pathname + new URL(page.url()).search);
   console.error('Visible route states:', await main.locator('[role="status"], [role="alert"]').allTextContents());
   console.error('Visible headings:', await main.getByRole('heading').allTextContents());
