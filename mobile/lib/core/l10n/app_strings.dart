@@ -155,6 +155,15 @@ class AppStrings {
   String get loginAction => _t('Kiriş', 'Войти');
   String get demoEnterAction =>
       _t('Namuna hisobi bilan kiriş', 'Войти с демо-аккаунтом');
+  String get demoLessonGateTitle =>
+      _t('Namuna rejimida birinchi dars ochiq', 'Первый урок открыт в деморежиме');
+  String get demoLessonGateDescription => _t(
+    'Ikkinchi darsdan boshlab davom etish uchun ro‘yxatdan o‘ting yoki hisobingizga kiring.',
+    'Чтобы продолжить со второго урока, зарегистрируйтесь или войдите в аккаунт.',
+  );
+  String get demoLessonGateRegisterAction =>
+      _t('Ro‘yxatdan o‘tish', 'Зарегистрироваться');
+  String get demoLessonGateLoginAction => _t('Kirish', 'Войти');
   String get registerAction => _t('Röyxatdan ötiş', 'Регистрация');
   String get registerHeading =>
       _t('Yangi hisob yaratiş', 'Создать новый аккаунт');

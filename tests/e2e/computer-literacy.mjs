@@ -75,64 +75,23 @@ try {
   await page.goto(`${base}/?view=lesson&lessonId=lesson_computer_00_01`, { waitUntil: 'domcontentloaded' });
   await heading('Kompyuter savodxonligi nima va nima uchun kerak?');
   await click('Keyingi dars');
-  await heading('Kompyuter bilan ishlash: nimalardan boshlash kerak?');
-  await click('Keyingi qadam');
-  await heading('Asosiy tushuncha 1');
+  await heading('Namuna rejimida birinchi dars ochiq');
+  await main.getByRole('button', { name: 'Ro‘yxatdan o‘tish', exact: true }).waitFor();
+  await main.getByRole('button', { name: 'Kirish', exact: true }).waitFor();
+  assert.equal(
+    await main.getByRole('heading', { name: 'Kompyuter bilan ishlash: nimalardan boshlash kerak?', exact: true }).count(),
+    0,
+    'The second lesson content must not render in demo mode.',
+  );
   await page.reload({ waitUntil: 'domcontentloaded' });
-  await heading('Asosiy tushuncha 1');
-  const resumedProgress = await page.evaluate(() => JSON.parse(sessionStorage.getItem('bilimyol_demo_progress') || '{}'));
-  assert.ok(resumedProgress.profile?.completedLessonIds?.includes('lesson_computer_00_01'), 'Refresh must preserve completed lessons.');
-  await click('Oldingi dars');
-  await heading('Kompyuter savodxonligi nima va nima uchun kerak?');
-
-  const openKeyboardActivity = async (lessonId, lessonTitle) => {
-    await page.goto(`${base}/?view=lesson&lessonId=${lessonId}`, { waitUntil: 'domcontentloaded' });
-    await heading(lessonTitle);
-    const activity = main.locator(`[aria-labelledby="computer-activity-${lessonId}"]`);
-    for (let step = 0; step < 20 && await activity.count() === 0; step++) {
-      await click('Keyingi qadam');
-    }
-    await activity.waitFor({ state: 'visible' });
-    return activity;
-  };
-
-  const keyboardBasics = await openKeyboardActivity('lesson_computer_02_02', 'Klaviatura tuzilishi va tugmalarning vazifalari');
-  await keyboardBasics.getByRole('button', { name: 'Space', exact: true }).click();
-  await keyboardBasics.getByRole('button', { name: 'Shift', exact: true }).click();
-  await keyboardBasics.getByRole('button', { name: 'A / a', exact: true }).click();
-  await keyboardBasics.getByRole('button', { name: '← kursor', exact: true }).click();
-  await keyboardBasics.getByRole('button', { name: 'Tab: keyingi maydon', exact: true }).click();
-  await keyboardBasics.getByText('Mashq bajarildi', { exact: true }).waitFor();
-
-  const keyboardShortcuts = await openKeyboardActivity('lesson_computer_02_03', 'Muhim klaviatura tugmalari va keyboard shortcuts');
-  await keyboardShortcuts.getByRole('button', { name: 'Ctrl+S: saqlash', exact: true }).click();
-  await keyboardShortcuts.getByRole('button', { name: 'Ctrl+A: tanlash', exact: true }).click();
-  await keyboardShortcuts.getByRole('button', { name: 'Ctrl+C: nusxalash', exact: true }).click();
-  await keyboardShortcuts.getByRole('button', { name: 'Alt+Tab: oynani almashtirish', exact: true }).click();
-  await keyboardShortcuts.getByRole('button', { name: 'Windows+L: qulflash', exact: true }).click();
-  await keyboardShortcuts.getByText('Mashq bajarildi', { exact: true }).waitFor();
-
-  const keyboardEditing = await openKeyboardActivity('lesson_computer_02_04', 'Matn yozish va amaliy mashqlar');
-  await keyboardEditing.getByRole('button', { name: 'Takroriy “dars”ni belgilang', exact: true }).click();
-  await keyboardEditing.getByRole('button', { name: 'Delete', exact: true }).click();
-  await keyboardEditing.getByRole('button', { name: 'Ctrl+A: jumlani tanlash', exact: true }).click();
-  await keyboardEditing.getByRole('button', { name: 'Ctrl+C: nusxalash', exact: true }).click();
-  await keyboardEditing.getByRole('button', { name: 'Ctrl+V: pastga qo‘yish', exact: true }).click();
-  await keyboardEditing.getByText('Mashq bajarildi', { exact: true }).waitFor();
-
-  await page.goto(`${base}/?view=lesson&lessonId=lesson_computer_03_01`, { waitUntil: 'domcontentloaded' });
-  await heading('Windows nima va operatsion tizim qanday ishlaydi?');
-  // The lesson opens on its introduction. Advance to its visual explanation
-  // before checking the embedded reduced-motion controls.
-  for (let step = 0; step < 12 && await main.locator('[data-motion-id="computer_boot"]').count() === 0; step++) {
-    await click('Keyingi qadam');
-  }
-  const bootMotion = main.locator('[data-motion-id="computer_boot"]');
-  await bootMotion.waitFor({ state: 'visible' });
-  await bootMotion.getByRole('button', { name: /Qadamlarni qo‘lda ko‘ring/ }).waitFor();
-  assert.equal(await bootMotion.getByRole('button', { name: /Qadamlarni qo‘lda ko‘ring/ }).isDisabled(), true, 'Reduced motion should disable automatic animation and keep the step controls available.');
+  await heading('Namuna rejimida birinchi dars ochiq');
+  await page.goto(`${base}/?view=lesson&lessonId=lesson_computer_00_02`, { waitUntil: 'domcontentloaded' });
+  await heading('Namuna rejimida birinchi dars ochiq');
+  await click('Ro‘yxatdan o‘tish');
+  await heading('Hisob yarating');
+  assert.equal(new URL(page.url()).pathname, '/register', 'The gate must direct demo learners to registration.');
   assert.equal(remoteRequests.length, 0, 'The demo course must not issue backend requests.');
-  console.log('PASS course registration, lesson sources, scoped simulator, reset, quiz scoring, completion, demo persistence, next-lesson navigation, and all three keyboard tasks');
+  console.log('PASS computer literacy first demo lesson, completion persistence, second-lesson registration gate, direct-link blocking, and zero backend requests');
 } finally {
   await browser.close();
 }

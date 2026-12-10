@@ -6,6 +6,11 @@ final demoSessionActive = ValueNotifier<bool>(false);
 final productTourCompleted = ValueNotifier<bool>(false);
 final activeSessionHasStartedCourse = ValueNotifier<bool>(false);
 
+bool canStartGuestDemoLesson({
+  required String lessonId,
+  required String? startedLessonId,
+}) => startedLessonId == null || startedLessonId == lessonId;
+
 bool hasStartedCourseInDemoSnapshot(String? rawJson) {
   if (rawJson == null || rawJson.trim().isEmpty) return false;
   try {
@@ -33,4 +38,3 @@ bool hasStartedCourseInDemoSnapshot(String? rawJson) {
   }
   return false;
 }
-

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import '../auth/demo_session.dart';
 
 /// Persists client preferences and offline demo snapshots safely.
 ///
@@ -13,16 +14,16 @@ class LocalStorageService {
   static const String localeKey = 'bilimyol.locale';
   static const String themeModeKey = 'bilimyol.theme_mode';
   static const String demoSessionActiveKey = 'bilimyol.demo_session_active';
-  static const String demoLearnerSnapshotKey =
-      'bilimyol.demo_learner_snapshot';
+  static const String demoLearnerSnapshotKey = 'bilimyol.demo_learner_snapshot';
+  static const String demoStartedLessonKey = 'bilimyol.demo_started_lesson';
 
   SharedPreferences? _prefs;
   Future<SharedPreferences?>? _prefsFuture;
   final Map<String, Object> _memoryFallback = {};
 
   LocalStorageService({SharedPreferences? prefs})
-      : _prefs = prefs,
-        _prefsFuture = prefs != null ? Future.value(prefs) : null;
+    : _prefs = prefs,
+      _prefsFuture = prefs != null ? Future.value(prefs) : null;
 
   /// Pre-hydrates [SharedPreferences] for app startup before `runApp`.
   static Future<LocalStorageService> load() async {
@@ -187,13 +188,35 @@ class LocalStorageService {
   Future<void> setDemoSessionActive(bool active) =>
       setBool(demoSessionActiveKey, active);
 
-  Future<String?> getDemoLearnerSnapshot() =>
-      getString(demoLearnerSnapshotKey);
+  Future<String?> getDemoLearnerSnapshot() => getString(demoLearnerSnapshotKey);
 
   Future<void> setDemoLearnerSnapshot(String json) =>
       setString(demoLearnerSnapshotKey, json);
 
   Future<void> clearDemoLearnerSnapshot() => remove(demoLearnerSnapshotKey);
+
+  Future<bool> reserveDemoLesson(String lessonId) async {
+    await _resolvePrefs();
+    final cached = _memoryFallback[demoStartedLessonKey];
+    final startedLessonId = cached is String
+        ? cached
+        : getStringSync(demoStartedLessonKey);
+    if (!canStartGuestDemoLesson(
+      lessonId: lessonId,
+      startedLessonId: startedLessonId,
+    )) {
+      return false;
+    }
+    if (startedLessonId == null) {
+      _memoryFallback[demoStartedLessonKey] = lessonId;
+      try {
+        await setString(demoStartedLessonKey, lessonId);
+      } catch (_) {
+        // Keep the reservation in memory when device storage cannot be written.
+      }
+    }
+    return true;
+  }
 
   static String _normalizeLocale(String? code) => code == 'ru' ? 'ru' : 'uz';
 

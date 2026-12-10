@@ -1101,6 +1101,7 @@ class LessonSessionState {
   final Lesson? lesson;
   final bool isLoading;
   final bool isCompleted;
+  final bool demoAccessRequired;
   final int currentStepIndex;
   final int? selectedOptionIndex;
   final String textAnswer;
@@ -1122,6 +1123,7 @@ class LessonSessionState {
     this.lesson,
     this.isLoading = false,
     this.isCompleted = false,
+    this.demoAccessRequired = false,
     this.currentStepIndex = 0,
     this.selectedOptionIndex,
     this.textAnswer = '',
@@ -1144,6 +1146,7 @@ class LessonSessionState {
     Lesson? lesson,
     bool? isLoading,
     bool? isCompleted,
+    bool? demoAccessRequired,
     int? currentStepIndex,
     int? selectedOptionIndex,
     String? textAnswer,
@@ -1172,6 +1175,7 @@ class LessonSessionState {
       lesson: lesson ?? this.lesson,
       isLoading: isLoading ?? this.isLoading,
       isCompleted: isCompleted ?? this.isCompleted,
+      demoAccessRequired: demoAccessRequired ?? this.demoAccessRequired,
       currentStepIndex: currentStepIndex ?? this.currentStepIndex,
       selectedOptionIndex: clearSelectedOption
           ? null
@@ -1250,6 +1254,16 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
     try {
       final lesson = await startUseCase.execute(lessonId);
       if (!mounted || generation != _lessonGeneration) return;
+      if (demoSessionActive.value) {
+        final allowed = await ref
+            .read(localStorageServiceProvider)
+            .reserveDemoLesson(lesson.id);
+        if (!mounted || generation != _lessonGeneration) return;
+        if (!allowed) {
+          state = const LessonSessionState(demoAccessRequired: true);
+          return;
+        }
+      }
       final profile = ref.read(learnerStateNotifierProvider).valueOrNull;
       final alreadyCompleted =
           profile?.completedLessonIds.contains(lesson.id) ?? false;

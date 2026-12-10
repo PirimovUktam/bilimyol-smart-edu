@@ -137,7 +137,7 @@ void main() {
     );
 
     testWidgets(
-      'T4.3 Returning Intermediate Learner Cold Restart: Session 1 -> Restart -> Direct Dashboard -> 1-Tap Continue -> Lesson -> Updated Progress',
+      'T4.3 Returning demo learner sees the registration gate after restart',
       (tester) async {
         final recorder = await pumpBilimYolApp(tester);
 
@@ -171,18 +171,14 @@ void main() {
         );
         L10nExpect.expectAnyVisible(['22 XP', '+22']);
 
-        // 1-tap continue straight into next learning action
+        // Completing one demo lesson requires registration before the next.
         final continueCta =
             find.textContaining('Davom etiş', findRichText: true).evaluate().isNotEmpty
             ? find.textContaining('Davom etiş', findRichText: true)
             : find.textContaining('Ta’lim yölini oçiş', findRichText: true);
         await scrollAndTap(tester, continueCta);
 
-        expect(
-          find.textContaining('Qadam 1 /', findRichText: true).evaluate().isNotEmpty ||
-              find.textContaining('Mening ta’lim yölim', findRichText: true).evaluate().isNotEmpty,
-          isTrue,
-        );
+        expect(find.text('Namuna rejimida birinchi dars ochiq'), findsOneWidget);
 
         recorder.expectClean();
       },

@@ -66,7 +66,7 @@ void main() {
     );
 
     testWidgets(
-      'T3.3 Returning learner cold restart lands on /dashboard -> 1-tap continue -> Lesson -> Updated Progress',
+      'T3.3 Returning demo learner must register to start a second lesson',
       (tester) async {
         final recorder = await pumpBilimYolApp(tester);
 
@@ -95,18 +95,9 @@ void main() {
             : find.textContaining('Birinçi darsni oçiş', findRichText: true);
         await scrollAndTap(tester, continueBtn);
 
-        expect(find.textContaining('Qadam 1 /', findRichText: true), findsOneWidget);
-        await submitLessonQuiz(tester, correct: true);
-
-        await tapBottomNav(tester, L10nExpect.navProgress);
-        expect(find.textContaining('44 XP', findRichText: true), findsWidgets);
-
-        await tapBottomNav(tester, L10nExpect.navRoadmap);
-        await scrollAndTap(
-          tester,
-          find.textContaining('Bilim xaritasi', findRichText: true),
-        );
-        expect(find.textContaining('44 XP', findRichText: true), findsWidgets);
+        expect(find.text('Namuna rejimida birinchi dars ochiq'), findsOneWidget);
+        expect(find.text('Ro‘yxatdan o‘tish'), findsOneWidget);
+        expect(find.text('Kirish'), findsOneWidget);
         recorder.expectClean();
       },
     );

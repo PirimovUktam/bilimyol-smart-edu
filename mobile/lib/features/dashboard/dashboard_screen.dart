@@ -206,8 +206,9 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
                       activeCourse.id) {
                 return;
               }
-              if (ref.read(lessonSessionNotifierProvider).lesson?.id ==
-                  lessonId) {
+              final lessonSession = ref.read(lessonSessionNotifierProvider);
+              if (lessonSession.lesson?.id == lessonId ||
+                  lessonSession.demoAccessRequired) {
                 context.push('/lesson');
               } else {
                 ScaffoldMessenger.of(context).showSnackBar(
