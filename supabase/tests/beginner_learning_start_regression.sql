@@ -12,10 +12,12 @@ INSERT INTO auth.users (id, email, raw_user_meta_data) VALUES
 
 SELECT pg_temp.assert_condition(NOT has_function_privilege('anon', 'public.save_course_learning_plan(text,text,integer,text)', 'execute'),
   'anonymous users cannot save an onboarding plan');
-SELECT pg_temp.assert_condition((
-  SELECT count(*) FROM public.courses c JOIN public.lessons l ON l.id = c.starter_lesson_id
-  WHERE c.id = l.course_id AND l.is_published AND NOT l.is_archived
-) = 5, 'five courses have an accessible starter in their own curriculum');
+SELECT pg_temp.assert_condition(NOT EXISTS (
+  SELECT 1 FROM public.courses c WHERE c.is_active AND NOT EXISTS (
+    SELECT 1 FROM public.lessons l WHERE l.id = c.starter_lesson_id
+      AND l.course_id = c.id AND l.is_published AND NOT l.is_archived
+  )
+), 'every active course has an accessible starter in its own curriculum');
 
 SELECT set_config('request.jwt.claim.sub', '00000000-0000-0000-0000-000000000601', true);
 SET LOCAL ROLE authenticated;
