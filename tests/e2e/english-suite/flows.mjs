@@ -259,28 +259,86 @@ export async function openRoadmapNodeLesson(page, nodeTitlePattern) {
   await nodeCard
     .first()
     .getByRole('button', {
-      name: /Darsni boşlaş|Qayta köriş|Начать урок|Повторить/i,
+      name: /Darsni boşlaş|Sinovni boşlaş|Qayta köriş|Начать урок|Начать тест|Повторить/i,
     })
     .click();
 }
 
+export async function completeA1GreetingsNode(page) {
+  const main = page.getByRole('main');
+  await openRoadmapNodeLesson(page, /Salomlaşiş va sözlarni moslaş/i);
+  await advanceToExerciseStep(page);
+  const pairs = [
+    ['Good morning', 'Xayrli tong'],
+    ['Good evening', 'Xayrli keç'],
+    ['How are you?', 'Ahvolingiz qanday?'],
+    ["I'm fine, thanks.", 'Yaxşiman, rahmat.'],
+  ];
+  for (const [left, right] of pairs) {
+    await main.getByRole('button', { name: left }).first().click();
+    await main.getByRole('button', { name: right }).first().click();
+  }
+  await main.getByRole('button', { name: /^TEKŞIRİŞ$|^TEKŞIRIŞ$/i }).click();
+  await main.getByText('Töğri javob!', { exact: true }).waitFor({ state: 'visible' });
+  await finishCompletionDialog(page);
+}
+
+export async function completeA1SpeakingNode(page) {
+  const main = page.getByRole('main');
+  await openRoadmapNodeLesson(page, /Speaking: Özini taniştiriş/i);
+  await advanceToExerciseStep(page);
+  await main
+    .getByRole('textbox')
+    .first()
+    .fill("Hello! My name is Aziza. Nice to meet you. I am from Tashkent.");
+  await main
+    .getByRole('button', { name: /^TEKŞIRİŞ$|^TEKŞIRIŞ$|Topşiriş|Namunani köriş|Baholaş/i })
+    .first()
+    .click();
+  const completeBtn = main.getByRole('button', { name: /Darsni yakunlaş|Tasdiqlaş|Yakunlaş/i }).first();
+  await completeBtn.waitFor({ state: 'visible' });
+  const checkboxes = main.getByRole('checkbox');
+  const boxCount = await checkboxes.count();
+  for (let i = 0; i < boxCount; i++) {
+    if (!(await checkboxes.nth(i).isChecked().catch(() => false))) {
+      await checkboxes.nth(i).check();
+    }
+  }
+  await completeBtn.click();
+  await finishCompletionDialog(page);
+}
+
+export async function completeFillBlankLesson(page, answerText) {
+  const main = page.getByRole('main');
+  await advanceToExerciseStep(page);
+  await main.getByRole('textbox').first().fill(answerText);
+  await main.getByRole('button', { name: /^TEKŞIRİŞ$|^TEKŞIRIŞ$|^ПРОВЕРИТЬ$/i }).click();
+  await main
+    .getByText(/Töğri javob!|Верный ответ!/i)
+    .first()
+    .waitFor({ state: 'visible' });
+  await finishCompletionDialog(page);
+}
+
 export async function unlockEnglishRoadmapUpTo(page, targetNodeKey) {
   const main = page.getByRole('main');
+  const origin = new URL(page.url()).origin;
   const roadmapHeading = main.getByRole('heading', {
     name: /Mening ta’lim yölim|Мой путь обучения/i,
   });
 
-  const sequence = [
-    { key: 'vocab', heading: /^Vocabulary$/i, answer: 'between the chair and the shelf' },
-    { key: 'gram', heading: /^Grammar$/i, answer: 'does' },
-    { key: 'list', heading: /^Listening$/i, answer: '15:15 (quarter past three)' },
-  ];
-
-  for (const item of sequence) {
-    if (item.key === targetNodeKey) break;
+  if (targetNodeKey === 'vocab') {
+    await openDirectEnglishLesson(page, origin, 'lesson_eng_a1_u2_checkpoint');
+    await completeFillBlankLesson(page, 'watches');
+  } else if (targetNodeKey === 'list') {
+    await openDirectEnglishLesson(page, origin, 'lesson_eng_a1_u2_checkpoint');
+    await completeFillBlankLesson(page, 'watches');
     await roadmapHeading.first().waitFor({ state: 'visible' });
-    await openRoadmapNodeLesson(page, item.heading);
-    await completeMcqLesson(page, item.answer);
+    await openRoadmapNodeLesson(page, /^Vocabulary$/i);
+    await completeMcqLesson(page, 'between the chair and the shelf');
+  } else if (targetNodeKey === 'read') {
+    await openDirectEnglishLesson(page, origin, 'lesson_eng_a1_u3_checkpoint');
+    await completeMcqLesson(page, 'The study desk is beside the window.');
   }
   await roadmapHeading.first().waitFor({ state: 'visible' });
 }
@@ -428,6 +486,10 @@ export async function solveEnglishPlacement(page, { accuracy = 'high', maxSteps 
       break;
     }
     await main.getByRole('button', { name: /Keyingi savol|Следующий вопрос/i }).click();
+    await main
+      .getByText(new RegExp(`^${step + 1}\\s*/\\s*\\d+\\s+(savol|вопрос)`, 'i'))
+      .first()
+      .waitFor({ state: 'visible' });
   }
 
   await main
@@ -622,7 +684,7 @@ export async function completeRichExerciseStep(page) {
 
   // 2) Submit valid answer guided by prompt/options
   if (hasFill) {
-    const promptText = await main.locator('h3').first().innerText().catch(() => '');
+    const promptText = await main.getByRole('heading', { level: 3 }).first().innerText().catch(() => '');
     const candidate = /\bI\s+___/i.test(promptText)
       ? 'am'
       : /\b(She|He|It)\s+___/i.test(promptText)
@@ -639,14 +701,50 @@ export async function completeRichExerciseStep(page) {
     for (let i = 0; i < count; i++) {
       labels.push({ idx: i, text: ((await tokens.nth(i).innerText()) ?? '').trim() });
     }
-    const ordered = [...labels].sort((a, b) => {
-      const aCap = /^[A-Z]/.test(a.text) ? -1 : 0;
-      const bCap = /^[A-Z]/.test(b.text) ? -1 : 0;
-      if (aCap !== bCap) return aCap - bCap;
-      const aEnd = /[.!?]$/.test(a.text) ? 1 : 0;
-      const bEnd = /[.!?]$/.test(b.text) ? 1 : 0;
-      return aEnd - bEnd;
-    });
+    const KNOWN_SENTENCE_ORDERS = [
+      ['I', 'am', 'from', 'Samarkand'],
+      ['they', 'read', 'books', 'in', 'the', 'library'],
+      ['we', 'go', 'to', 'school', 'together'],
+      ['the', 'bag', 'is', 'behind', 'the', 'chair'],
+      ['I', 'drink', 'my', 'tea', 'beside', 'the', 'window'],
+      ['we', 'are', 'going to', 'meet', 'after', 'lunch'],
+      ['can', 'we', 'meet', 'before', 'the train', 'leaves'],
+      ['if', 'the bus', 'arrives late', 'we', 'will take', 'a taxi'],
+      ['the mentor', 'said that', 'we', 'ought to', 'test', 'our backup plan', 'today'],
+    ];
+    const labelKey = labels
+      .map((l) => l.text.toLowerCase())
+      .sort()
+      .join('|');
+    const matchedSeq = KNOWN_SENTENCE_ORDERS.find(
+      (seq) =>
+        seq
+          .map((t) => t.toLowerCase())
+          .sort()
+          .join('|') === labelKey,
+    );
+    let ordered;
+    if (matchedSeq) {
+      const used = new Set();
+      ordered = matchedSeq
+        .map((target) => {
+          const hit = labels.find(
+            (l) => !used.has(l.idx) && l.text.toLowerCase() === target.toLowerCase(),
+          );
+          if (hit) used.add(hit.idx);
+          return hit;
+        })
+        .filter(Boolean);
+    } else {
+      ordered = [...labels].sort((a, b) => {
+        const aCap = /^[A-Z]/.test(a.text) ? -1 : 0;
+        const bCap = /^[A-Z]/.test(b.text) ? -1 : 0;
+        if (aCap !== bCap) return aCap - bCap;
+        const aEnd = /[.!?]$/.test(a.text) ? 1 : 0;
+        const bEnd = /[.!?]$/.test(b.text) ? 1 : 0;
+        return aEnd - bEnd;
+      });
+    }
     for (const item of ordered) {
       await tokens.nth(item.idx).click();
     }
@@ -750,7 +848,7 @@ export async function completeInteractiveStepAndFinishLesson(
       } else {
         const textbox = main.getByRole('textbox');
         if ((await textbox.count()) > 0 && (await textbox.first().isVisible().catch(() => false))) {
-          const promptText = await main.locator('h3').first().innerText().catch(() => '');
+          const promptText = await main.getByRole('heading', { level: 3 }).first().innerText().catch(() => '');
           const isSelfAssessed = await main
             .getByText(/Özini baholaş|Mustaqil maşq|Self-assess/i)
             .first()
@@ -777,11 +875,17 @@ export async function completeInteractiveStepAndFinishLesson(
           for (let idx = 0; idx < optCount; idx++) {
             await candidates.nth(idx).click();
             await submitBtn.first().click();
+            const correctFeedback = main.getByText(/Töğri javob!|Верно!/i).first();
+            const retryBtn = main.getByRole('button', { name: /Qayta uriniş|Попробовать снова/i }).first();
+            await Promise.race([
+              completionDialog.waitFor({ state: 'visible' }),
+              correctFeedback.waitFor({ state: 'visible' }),
+              retryBtn.waitFor({ state: 'visible' }),
+            ]).catch(() => {});
             if (await completionDialog.isVisible().catch(() => false)) break;
-            if (await main.getByText(/Töğri javob!|Верно!/i).first().isVisible().catch(() => false)) break;
-            const retryBtn = main.getByRole('button', { name: /Qayta uriniş|Попробовать снова/i });
-            if (await retryBtn.first().isVisible().catch(() => false)) {
-              await retryBtn.first().click();
+            if (await correctFeedback.isVisible().catch(() => false)) break;
+            if (await retryBtn.isVisible().catch(() => false)) {
+              await retryBtn.click();
             }
           }
         }

@@ -15,9 +15,9 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "provenance": "local-system-speech",
-      "filename": "q_eng_place_listening_a1.wav",
-      "canonicalSource": "/lesson-media/english/placement/q_eng_place_listening_a1.wav",
+      "provenance": "edge-tts-neural-bre-ame",
+      "filename": "q_eng_place_listening_a1.m4a",
+      "canonicalSource": "/lesson-media/english/placement/q_eng_place_listening_a1.m4a",
       "title": "Maktab musiqa tögaragi vaqti",
       "titleUz": "Maktab musiqa tögaragi vaqti",
       "titleRu": "Время школьного музыкального кружка",
@@ -27,19 +27,20 @@
       "segments": [
         {
           "speaker": "Lola",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-JennyNeural",
           "rate": 0,
           "text": "Hi, Timur! When is our school music club?",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Timur",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-GuyNeural",
           "rate": 0,
           "text": "It starts at nine o'clock in the morning on Saturday."
         }
       ],
-      "durationSeconds": 6.919
+      "durationSeconds": 5.67,
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_place_listening_a2",
@@ -47,9 +48,9 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "provenance": "local-system-speech",
-      "filename": "q_eng_place_listening_a2.wav",
-      "canonicalSource": "/lesson-media/english/placement/q_eng_place_listening_a2.wav",
+      "provenance": "edge-tts-neural-bre-ame",
+      "filename": "q_eng_place_listening_a2.m4a",
+      "canonicalSource": "/lesson-media/english/placement/q_eng_place_listening_a2.m4a",
       "title": "Suziş maşğuloti jadvali özgarişi",
       "titleUz": "Suziş maşğuloti jadvali özgarişi",
       "titleRu": "Изменение расписания занятий по плаванию",
@@ -59,26 +60,27 @@
       "segments": [
         {
           "speaker": "Receptionist",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-GB-SoniaNeural",
           "rate": 0,
           "text": "Hello, City Sports Center. How can I help you?",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Caller",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-GB-RyanNeural",
           "rate": 0,
           "text": "Hi! Is the beginner swimming class still on Wednesday afternoon?",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Receptionist",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-GB-SoniaNeural",
           "rate": 0,
           "text": "No, we moved it this week. It is now on Thursday at four o'clock in the afternoon, not Wednesday."
         }
       ],
-      "durationSeconds": 16.048
+      "durationSeconds": 12.998,
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_place_listening_b1",
@@ -86,9 +88,9 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "provenance": "local-system-speech",
-      "filename": "q_eng_place_listening_b1.wav",
-      "canonicalSource": "/lesson-media/english/placement/q_eng_place_listening_b1.wav",
+      "provenance": "edge-tts-neural-bre-ame",
+      "filename": "q_eng_place_listening_b1.m4a",
+      "canonicalSource": "/lesson-media/english/placement/q_eng_place_listening_b1.m4a",
       "title": "Seminar materiallari böyiça qaror",
       "titleUz": "Seminar materiallari böyiça qaror",
       "titleRu": "Решение по материалам семинара",
@@ -98,19 +100,20 @@
       "segments": [
         {
           "speaker": "Malika",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-AriaNeural",
           "rate": 0,
           "text": "Bekzod, the print shop just called. The boxes of workshop booklets won't arrive until two o'clock in the afternoon, and our morning session starts at ten.",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Bekzod",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-ChristopherNeural",
           "rate": 0,
           "text": "Thanks for telling me. Since the morning group needs the tasks right away, let's share the PDF link in the group chat first and hand out the printed booklets after lunch."
         }
       ],
-      "durationSeconds": 20.064
+      "durationSeconds": 17.187,
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     }
   ],
   "images": []

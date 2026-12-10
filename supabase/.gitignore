@@ -1,8 +1,15 @@
 # Supabase
 .branches
 .temp
+.supabase/
+signing_keys.json
 
-# dotenvx
+# dotenv / dotenvx (negate templates after .env*)
+.env
+.env.*
+.env*
 .env.keys
 .env.local
 .env.*.local
+!.env.example
+!**/.env.example

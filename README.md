@@ -38,9 +38,9 @@ npm run dev        # http://localhost:5173
 Sifat tekşiruvlari:
 
 ```bash
-npm run typecheck  # tsc --noEmit
-npm run lint       # oxlint
-npm test           # vitest (232 test)
+npm run typecheck  # tsc -b --pretty false
+npm run lint       # oxlint --deny-warnings
+npm test           # vitest (unit & integration suites)
 npm run build      # production build
 ```
 
@@ -56,8 +56,8 @@ Batafsil: [`mobile/README.md`](mobile/README.md).
 ```bash
 cd mobile
 flutter pub get
-flutter analyze    # 0 issue
-flutter test       # 69 test
+flutter analyze    # 0 issue (--fatal-infos)
+flutter test       # unit, widget & E2E suites
 flutter build apk --release
 # build/app/outputs/flutter-apk/app-release.apk
 ```
@@ -93,3 +93,12 @@ src/
 
 `.env`, `.env.local` va `mobile/supabase_env.json` gitignore qilingan. Maxfiy
 kalitlarni heç qaçon commit qilmang; `*.example` fayllaridan nusxa oling.
+
+---
+
+## Litsenziya
+
+Loyiha şartlari [LICENSE](LICENSE) faylida körsatilgan (*All rights reserved*,
+repozitoriy egasi boşqa oçiq litsenziyani rasman tasdiqlamagunça).
+`content/math-pilot/sources.json` da qayd etilgan uçinçi tomon oçiq
+matematika materiallari özlarining tegişli `CC BY / CC BY 4.0` litsenziyalari asosida qoladi.

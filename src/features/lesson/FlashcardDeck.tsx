@@ -3,26 +3,9 @@ import { CheckCircle2, Eye, Layers, RotateCcw, Shuffle, Volume2 } from 'lucide-r
 import { useTranslation } from '@/core/locales/useTranslation';
 import type { FlashcardSrsEntry, FlashcardStudyMode } from '@/domain/entities/LearnerProfile';
 import type { LessonFlashcard } from '@/domain/entities/Lesson';
+import { isSafeLessonAudioSource, isSafeLessonImageSource } from '@/domain/entities/LessonMedia';
 import { Button } from '@/presentation/components/Button';
-
-export function requeueDeckCard(queue: LessonFlashcard[]): LessonFlashcard[] {
-  if (queue.length <= 1) return [...queue];
-  return [...queue.slice(1), queue[0]];
-}
-
-export function markDeckCardRemembered(
-  queue: LessonFlashcard[],
-  rememberedIds: string[]
-): { nextQueue: LessonFlashcard[]; nextRememberedIds: string[] } {
-  if (queue.length === 0) {
-    return { nextQueue: [], nextRememberedIds: rememberedIds };
-  }
-  const [current, ...rest] = queue;
-  const nextRememberedIds = rememberedIds.includes(current.id)
-    ? rememberedIds
-    : [...rememberedIds, current.id];
-  return { nextQueue: rest, nextRememberedIds };
-}
+import { markDeckCardRemembered, requeueDeckCard } from './flashcardDeckQueue';
 
 function deterministicShuffle(cards: LessonFlashcard[], salt: number): LessonFlashcard[] {
   const copy = [...cards];
@@ -41,11 +24,13 @@ function resolveEffectiveFaceMode(
   studyMode: FlashcardStudyMode,
   card: LessonFlashcard,
   indexSeed: number,
+  hasDistinctImages: boolean,
 ): ConcreteFaceMode {
+  if (studyMode === 'image_to_word' && !hasDistinctImages) return 'en_to_uz';
   if (studyMode !== 'random') return studyMode;
   const candidates: ConcreteFaceMode[] = ['en_to_uz', 'uz_to_en'];
   if (card.audioSrc) candidates.push('audio_to_word');
-  if (card.imageSrc) candidates.push('image_to_word');
+  if (hasDistinctImages && card.imageSrc) candidates.push('image_to_word');
   return candidates[indexSeed % candidates.length];
 }
 
@@ -62,18 +47,50 @@ interface FlashcardDeckProps {
 }
 
 export function FlashcardDeck({
-  cards,
+  cards: rawCards,
   srsMap,
   onRateCard,
   initialMode = 'en_to_uz',
   startEmptyWhenAllDone = false,
 }: FlashcardDeckProps) {
   const { language, t } = useTranslation();
+  const cards = useMemo(
+    () =>
+      rawCards.map((card) => {
+        const audioSrc = isSafeLessonAudioSource(card.audioSrc) ? card.audioSrc : undefined;
+        const imageSrc = isSafeLessonImageSource(card.imageSrc) ? card.imageSrc : undefined;
+        return {
+          ...card,
+          audioSrc,
+          imageSrc,
+          alt: imageSrc ? card.alt : undefined,
+          altRu: imageSrc ? card.altRu : undefined,
+        };
+      }),
+    [rawCards],
+  );
   const cardsKey = useMemo(() => cards.map((card) => card.id).join('|'), [cards]);
+  const hasDistinctImages = useMemo(() => {
+    if (cards.length === 0) return false;
+    const seen = new Set<string>();
+    for (const card of cards) {
+      const src = card.imageSrc?.trim();
+      if (!src || seen.has(src)) return false;
+      seen.add(src);
+    }
+    return true;
+  }, [cards]);
   const cardsRef = useRef(cards);
   cardsRef.current = cards;
 
-  const [studyMode, setStudyMode] = useState<FlashcardStudyMode>(initialMode);
+  const [studyMode, setStudyMode] = useState<FlashcardStudyMode>(
+    initialMode === 'image_to_word' && !hasDistinctImages ? 'en_to_uz' : initialMode,
+  );
+  useEffect(() => {
+    if (studyMode === 'image_to_word' && !hasDistinctImages) {
+      setStudyMode('en_to_uz');
+    }
+  }, [studyMode, hasDistinctImages]);
   const [randomSeed, setRandomSeed] = useState(0);
   const [queue, setQueue] = useState<LessonFlashcard[]>(() =>
     startEmptyWhenAllDone ? [] : [...cards]
@@ -85,17 +102,26 @@ export function FlashcardDeck({
   const [audioUnavailable, setAudioUnavailable] = useState(false);
   const [statusMessage, setStatusMessage] = useState('');
   const audioRef = useRef<HTMLAudioElement | null>(null);
+  const audioSrcRef = useRef<string>('');
   const audioGenRef = useRef(0);
   const ratedCurrentRevealRef = useRef(false);
 
-  const stopAudio = () => {
+  const stopAudio = (releaseElement = false) => {
     audioGenRef.current += 1;
     if (audioRef.current) {
       audioRef.current.onended = null;
       audioRef.current.onerror = null;
       audioRef.current.pause();
-      audioRef.current.currentTime = 0;
-      audioRef.current = null;
+      try {
+        audioRef.current.currentTime = 0;
+      } catch {
+        /* Safe reset when metadata has not loaded yet. */
+      }
+      if (releaseElement) {
+        audioRef.current.removeAttribute?.('src');
+        audioRef.current = null;
+        audioSrcRef.current = '';
+      }
     }
   };
 
@@ -111,7 +137,7 @@ export function FlashcardDeck({
     setAudioUnavailable(false);
     setStatusMessage('');
     return () => {
-      stopAudio();
+      stopAudio(true);
     };
   }, [cardsKey, startEmptyWhenAllDone]);
 
@@ -145,22 +171,32 @@ export function FlashcardDeck({
   };
 
   const handlePlayAudio = (audioSrc?: string) => {
-    if (!audioSrc || typeof Audio === 'undefined') {
+    if (!isSafeLessonAudioSource(audioSrc) || typeof Audio === 'undefined') {
       setAudioUnavailable(true);
       return;
     }
     const gen = ++audioGenRef.current;
     setAudioUnavailable(false);
     try {
-      if (audioRef.current) {
-        audioRef.current.onended = null;
-        audioRef.current.onerror = null;
-        audioRef.current.pause();
-        audioRef.current.currentTime = 0;
-        audioRef.current = null;
+      let audio = audioRef.current;
+      if (!audio) {
+        audio = new Audio();
+        audio.preload = 'none';
+        audioRef.current = audio;
+      } else {
+        audio.onended = null;
+        audio.onerror = null;
+        audio.pause();
       }
-      const audio = new Audio(audioSrc);
-      audioRef.current = audio;
+      if (audioSrcRef.current !== audioSrc) {
+        audio.src = audioSrc;
+        audioSrcRef.current = audioSrc;
+      }
+      try {
+        audio.currentTime = 0;
+      } catch {
+        /* Metadata not yet loaded; browser starts at 0 automatically. */
+      }
       audio.onerror = () => {
         if (audioGenRef.current === gen) {
           setAudioUnavailable(true);
@@ -260,7 +296,7 @@ export function FlashcardDeck({
   }
 
   const faceMode: ConcreteFaceMode = activeCard
-    ? resolveEffectiveFaceMode(studyMode, activeCard, randomSeed + rememberedIds.length)
+    ? resolveEffectiveFaceMode(studyMode, activeCard, randomSeed + rememberedIds.length, hasDistinctImages)
     : 'en_to_uz';
   const localizedMeaning = activeCard
     ? language === 'ru'
@@ -275,7 +311,7 @@ export function FlashcardDeck({
     { id: 'en_to_uz', label: t('lesson.modeEnToUz') },
     { id: 'uz_to_en', label: t('lesson.modeUzToEn') },
     { id: 'audio_to_word', label: t('lesson.modeAudioToWord') },
-    { id: 'image_to_word', label: t('lesson.modeImageToWord') },
+    ...(hasDistinctImages ? [{ id: 'image_to_word' as const, label: t('lesson.modeImageToWord') }] : []),
     { id: 'random', label: t('lesson.modeRandom') },
   ];
 
@@ -283,7 +319,8 @@ export function FlashcardDeck({
     Boolean(activeCard?.audioSrc) && (faceMode !== 'uz_to_en' || isRevealed);
   const showImageBlock =
     Boolean(activeCard) &&
-    (faceMode === 'image_to_word' || Boolean(activeCard?.imageSrc));
+    (faceMode === 'image_to_word' ||
+      (Boolean(activeCard?.imageSrc) && (faceMode !== 'audio_to_word' || isRevealed)));
 
   return (
     <section className="space-y-4" aria-label={t('lesson.flashcard')}>
@@ -316,7 +353,7 @@ export function FlashcardDeck({
               onClick={() => handleSelectMode(mode.id)}
               className={`min-h-11 cursor-pointer rounded-xl border px-3 py-2 text-xs font-bold transition-colors ${
                 active
-                  ? 'border-brand bg-brand text-white'
+                  ? 'border-[var(--cta-primary)] bg-[var(--cta-primary)] text-white'
                   : 'border-hairline bg-paper text-ink hover:bg-sand'
               }`}
             >
@@ -427,6 +464,10 @@ export function FlashcardDeck({
                 <img
                   src={activeCard.imageSrc}
                   alt={localizedAlt}
+                  width={800}
+                  height={600}
+                  loading="lazy"
+                  decoding="async"
                   onError={() => setImageFailed(true)}
                   className="max-h-56 w-full object-cover"
                 />

@@ -48,6 +48,8 @@ class AppStrings {
   String get navAiTutor => 'Yölçi AI';
   String get navProgress => _t('Natijalar', 'Результаты');
   String get navProfile => _t('Profil', 'Профиль');
+  String get subjectChipLabel => _t('Fan', 'Предмет');
+  String get subjectChipCompactLabel => _t('Fan', 'Предм.');
 
   // --- Common Actions & States ---
   String get back => _t('Orqaga', 'Назад');
@@ -144,7 +146,6 @@ class AppStrings {
   String get emailLabel => _t('Email manzilingiz', 'Ваш email');
   String get emailHint => 'nomingiz@misol.uz';
   String get passwordLabel => _t('Parol', 'Пароль');
-  String get passwordPlaceholder => '••••••••';
   String get passwordShowTooltip =>
       _t('Parolni körsatiş', 'Показать пароль');
   String get passwordHideTooltip => _t('Parolni yaşiriş', 'Скрыть пароль');
@@ -160,10 +161,40 @@ class AppStrings {
       _t('Yangi hisob yaratiş', 'Создать новый аккаунт');
   String get firstNameLabel => _t('Ism *', 'Имя *');
   String get firstNameHint => _t('Ismingiz', 'Ваше имя');
+  String get lastNameLabel => _t('Familiya (ixtiyoriy)', 'Фамилия (необязательно)');
+  String get lastNameHint => _t('Familiyangiz', 'Ваша фамилия');
+  String get resendConfirmationAction => _t(
+    'Tasdiqlash xatini qayta yuborish',
+    'Отправить письмо повторно',
+  );
+  String resendCountdown(int seconds) => _t(
+    'Qayta yuborish (${seconds}s)',
+    'Повторить ($secondsс)',
+  );
+  String get resendAccepted => _t(
+    'Tasdiqlash xati qayta yuborildi. Emailingizni tekshiring.',
+    'Письмо подтверждения отправлено повторно. Проверьте почту.',
+  );
+  String get resendFailedError => _t(
+    'Tasdiqlash xatini yuborib bo‘lmadi. Birozdan so‘ng urinib ko‘ring.',
+    'Не удалось отправить письмо. Попробуйте чуть позже.',
+  );
+  String get authCallbackLoading => _t(
+    'Tasdiqlash havolasi tekshirilmoqda...',
+    'Проверка ссылки подтверждения...',
+  );
+  String get authCallbackErrorTitle => _t(
+    'Tasdiqlash havolasi yaroqsiz yoki muddati tugagan',
+    'Ссылка недействительна или устарела',
+  );
+  String get authCallbackErrorBody => _t(
+    'Kirish sahifasiga qayting va yangi tasdiqlash havolasini so‘rang.',
+    'Вернитесь ко входу и запросите новую ссылку подтверждения.',
+  );
   String get registerEmailLabel => _t('Email *', 'Email *');
   String get registerPasswordLabel => _t('Parol *', 'Пароль *');
-  String get passwordMin6Hint =>
-      _t('Kamida 6 ta belgi', 'Минимум 6 символов');
+  String get passwordMin8Hint =>
+      _t('Kamida 8 ta belgi', 'Минимум 8 символов');
   String get confirmPasswordLabel =>
       _t('Parolni tasdiqlang *', 'Подтвердите пароль *');
   String get confirmPasswordHint =>
@@ -208,10 +239,6 @@ class AppStrings {
   String get invalidEmailError => _t(
     'Email manzilini töğri kiriting.',
     'Введите корректный адрес электронной почты.',
-  );
-  String get shortPassword6Error => _t(
-    'Parol kamida 6 ta belgidan iborat bölişi kerak.',
-    'Пароль должен содержать минимум 6 символов.',
   );
   String get shortPassword8Error => _t(
     'Kamida 8 ta belgi kiriting.',
@@ -289,6 +316,8 @@ class AppStrings {
   String get openRoadmap => _t('Ta’lim yölini oçiş', 'Открыть путь обучения');
   String lessonsRatio(int done, int total) =>
       _t('$done/$total dars', '$done/$total ур.');
+  String todayGoalProgress(int activeMinutes, int goalMinutes) =>
+      _t('$activeMinutes / $goalMinutes daq', '$activeMinutes / $goalMinutes мин');
   String dailyMinutesLabel(int minutes) =>
       _t('Kunlik $minutes daq', '$minutes мин/день');
   String get streakSubtitle => _t('ketma-ket', 'подряд');
@@ -304,6 +333,8 @@ class AppStrings {
   String get startLevelBtn => _t('Boşlaş darajasi', 'Уровень старта');
   String get optionalDiagnosticBtn =>
       _t('Ixtiyoriy diagnostika', 'Диагностика');
+  String get startDiagnosticBtn =>
+      _t('Diagnostika testini boshlash', 'Пройти диагностику');
   String get lessonLoadFailed => _t(
     'Dars yuklanmadi. Qayta urinib köring.',
     'Урок не загрузился. Попробуйте снова.',
@@ -311,6 +342,7 @@ class AppStrings {
   String get continueLearning => _t('Davom etiş', 'Продолжить');
   String get todayGoal => _t('Bugungi maqsad', 'Цель на сегодня');
   String get myCourses => _t('Mening kurslarim', 'Мои курсы');
+  String get myCoursesPill => _t('O‘quv yo‘nalishlari', 'Учебные направления');
   String get tabActive => _t('Aktiv', 'Активные');
   String get tabRecommended => _t('Tavsiya', 'Рекомендуем');
   String get tabAll => _t('Barçasi', 'Все');
@@ -366,6 +398,10 @@ class AppStrings {
     'Uşbu dars boşqa fanga tegişli va körsatilmaydi.\nIltimos, yönalişingizni tanlab qayta urinib köring.',
     'Этот урок относится к другому предмету и не может быть показан.\nПожалуйста, выберите ваш предмет и попробуйте снова.',
   );
+  String switchCourseAndOpen(String courseName) => _t(
+    '$courseName faniga o‘tish va darsni ochish',
+    'Перейти к «$courseName» и открыть урок',
+  );
   String stepOf(int current, int total) =>
       _t('Qadam $current / $total', 'Шаг $current / $total');
   String get lessonFinish => _t('Yakunlaş', 'Завершить');
@@ -383,6 +419,10 @@ class AppStrings {
     'Töğri javob! Dars muvaffaqiyatli yakunlandi.',
     'Правильный ответ! Урок успешно завершён.',
   );
+  String get lessonCompletedModalTitle =>
+      _t('Dars yakunlandi!', 'Урок завершён!');
+  String lessonCompletedTotalXp(int totalXp) =>
+      _t('Jami tajriba: $totalXp XP', 'Всего опыта: $totalXp XP');
   String get nextStepHint => _t('Endi nima qiliş kerak?', 'Что делать дальше?');
   String get nextStepWrongGuidance => _t(
     'Xatoni Yölçi AI bilan tahlil qiling yoki mavzuni mustahkamlang.',
@@ -392,8 +432,8 @@ class AppStrings {
   String get reinforceTopicBtn =>
       _t('Mavzuni mustahkamlaş', 'Закрепить тему');
   String get interactiveGraphTitle => _t(
-    'Interaktiv Grafik: f(x) = 2x + 3',
-    'Интерактивный график: f(x) = 2x + 3',
+    'Interaktiv Grafik Modeli',
+    'Интерактивный график',
   );
   String get yolchiMistakeAnalysisTitle =>
       _t('Yölçi bilan xato tahlili', 'Разбор ошибки с Yölçi');
@@ -438,6 +478,10 @@ class AppStrings {
   );
   String get dictionarySourceFooter =>
       _t('Manba: Free Dictionary API', 'Источник: Free Dictionary API');
+  String get dictionaryLocalGlossarySourceFooter => _t(
+    'Manba: BilimYo‘l oflayn lug‘ati (UZ/RU)',
+    'Источник: офлайн-словарь BilimYo‘l (UZ/RU)',
+  );
   String get reinforcementBadge =>
       _t('Mustahkamlaş Maşqi', 'Задание на закрепление');
   String get xpRewardBadge => _t('XP mukofoti', 'Награда XP');
@@ -550,6 +594,15 @@ class AppStrings {
 
   String get profileBadgeDemo => _t('Namuna', 'Демо');
   String get profileBadgeStudent => _t('Öquvçi', 'Ученик');
+  String get profileBadgeAdmin => _t('Administrator', 'Администратор');
+  String get adminMobileNoticeTitle => _t(
+    'Admin hisobi faol',
+    'Аккаунт администратора',
+  );
+  String get adminMobileNoticeBody => _t(
+    'Tizim va kontent boşqaruvi veb Admin panelida amalga oşiriladi. Mobil ilovada faqat profil sozlamalari mavjud.',
+    'Управление системой и контентом доступно только в веб-панели администратора.',
+  );
   String get profileDemoAccount => _t('Namuna hisobi', 'Демо-аккаунт');
   String get profileNoEmail =>
       _t('Elektron poçta körsatilmagan', 'Email не указан');
@@ -571,6 +624,52 @@ class AppStrings {
       _t('Boşlaş darajasini sozlaş', 'Настроить уровень старта');
   String get demoResetAction =>
       _t('Namuna natijalarini tiklaş', 'Сбросить демо-результаты');
+  String get learningRemindersTitle =>
+      _t('Öquv eslatmalari', 'Учебные напоминания');
+  String get learningRemindersDesc => _t(
+    'Kunlik maşğulot eslatmalarini oliş',
+    'Получать напоминания о ежедневных занятиях',
+  );
+  String get learningRemindersFailed => _t(
+    'Eslatma sozlamasini saqlab bölmadi.',
+    'Не удалось сохранить настройки напоминаний.',
+  );
+  String get studyPlanSaveSuccess =>
+      _t('Öquv rejasi saqlandi.', 'План обучения сохранён.');
+  String get saveStudyPlanAction =>
+      _t('Rejani saqlaş', 'Сохранить план');
+  String get studyPlanSaveFailed => _t(
+    'Öquv rejasini saqlab bölmadi.',
+    'Не удалось сохранить план обучения.',
+  );
+  String get accountSecurityTitle =>
+      _t('Hisob xavfsizligi', 'Безопасность аккаунта');
+  String get demoSecurityNote => _t(
+    'Namuna rejimida parol tiklaş va global çiqiş mavjud emas.',
+    'В демо-режиме сброс пароля и глобальный выход недоступны.',
+  );
+  String get sendPasswordResetAction => _t(
+    'Parolni tiklaş xatini yuboriş',
+    'Отправить письмо для сброса пароля',
+  );
+  String get passwordResetSentNotice => _t(
+    'Parolni tiklaş havolasi emailingizga yuborildi.',
+    'Ссылка для сброса пароля отправлена на ваш email.',
+  );
+  String get passwordResetFailedNotice => _t(
+    'Parolni tiklaş xatini yuborib bölmadi.',
+    'Не удалось отправить письмо для сброса пароля.',
+  );
+  String get logoutAllAction =>
+      _t('Barça qurilmalardan çiqiş', 'Выйти со всех устройств');
+  String get logoutAllConfirmTitle => _t(
+    'Barça qurilmalardan çiqilsinmi?',
+    'Выйти со всех устройств?',
+  );
+  String get logoutAllConfirmBody => _t(
+    'Barça faol sessiyalar yakunlanadi va qaytadan kirişingiz kerak böladi.',
+    'Все активные сессии будут завершены, и вам потребуется войти снова.',
+  );
 
   // --- Catalog (/courses) ---
   String get coursesCatalogPill => _t('Fanlar katalogi', 'Каталог предметов');
@@ -585,6 +684,7 @@ class AppStrings {
     SubjectType.english => _t('Xorijiy til', 'Иностранный язык'),
     SubjectType.it => _t('Kompyuter savodxonligi', 'Компьютерная грамотность'),
     SubjectType.logic => _t('Tafakkur', 'Логика и мышление'),
+    SubjectType.other => _t('Boshqa fan', 'Другой предмет'),
   };
   String localizedCourseTitle(Course course) {
     if (!isRu) return course.title;
@@ -819,12 +919,21 @@ class AppStrings {
   String get skillsAnalysisHighlight => _t('özlaştiriş', 'по темам');
   String get adaptiveRoadmapCta =>
       _t('Moslaşuvçan Yöl Xaritasi', 'Персональный путь обучения');
+  String get notAssessedLabel =>
+      _t('Hali baholanmagan', 'Ещё не оценено');
+  String strongestSkillSummary(String name, int score) => _t(
+    'Eng kuçli könikma: $name ($score%)',
+    'Сильный навык: $name ($score%)',
+  );
   String get knowledgeMapEmptyPrompt => _t(
     'Könikmalar xaritasini köriş uçun diagnostika yoki darsni boşlang.',
     'Пройдите диагностику или начните урок, чтобы увидеть карту навыков.',
   );
-  String masteryLabel(int score) {
-    final level = SkillScoringEngine.getMasteryLevel(score);
+  String masteryLabel(int score, {int? attemptCount}) {
+    final level = SkillScoringEngine.getMasteryLevel(
+      score,
+      attemptCount: attemptCount,
+    );
     return switch (level) {
       MasteryLevel.needsRemediation => _t('Boşlanğiç', 'Начальный'),
       MasteryLevel.developing => _t('Rivojlanmoqda', 'Развивается'),
@@ -832,6 +941,15 @@ class AppStrings {
       MasteryLevel.mastered => _t('Yuqori', 'Высокий'),
     };
   }
+  String confidenceBadgeLabel(ConfidenceLevel level) => switch (level) {
+    ConfidenceLevel.low => _t('Aniqlik: Dastlabki', 'Точность: Начальная'),
+    ConfidenceLevel.medium => _t('Aniqlik: O‘rta', 'Точность: Средняя'),
+    ConfidenceLevel.high => _t('Aniqlik: Yuqori', 'Точность: Высокая'),
+  };
+  String reassessmentFloorNote(String assessed, String floor) => _t(
+    'Joriy diagnostika natijasi: $assessed. Oldingi o‘zlashtirilgan bosqich saqlandi: $floor.',
+    'Результат текущей диагностики: $assessed. Ранее освоенный уровень сохранён: $floor.',
+  );
 
   // --- Progress (/progress) ---
   String get progressScreenTitle => _t('Mening natijalarim', 'Мои результаты');
@@ -857,6 +975,16 @@ class AppStrings {
     'Hali öquv faoliyati qayd etilmagan.',
     'Учебная активность пока не зафиксирована.',
   );
+  String get exerciseAccuracyTitle =>
+      _t('Mashqlar aniqligi', 'Точность упражнений');
+  String get progressNoAttempts => _t(
+    'Hali mashq javoblari qayd etilmagan.',
+    'Ответы на упражнения пока не зафиксированы.',
+  );
+  String accuracyBreakdown(int questions, int correct) => _t(
+    '$questions ta savoldan $correct tasi to‘g‘ri',
+    'Правильно $correct из $questions',
+  );
   String get progressActivityLoadFailed => _t(
     'Öqiş faoliyatini yuklab bölmadi. Qayta urinib köring.',
     'Не удалось загрузить учебную активность. Попробуйте ещё раз.',
@@ -874,9 +1002,9 @@ class AppStrings {
   String get badgeFirstStepDesc =>
       _t('Ilk darsni yakunlaş', 'Завершить первый урок');
   String get badge3DayStreakTitle =>
-      _t('3 kunlik seriya', 'Серия 3 дня');
+      _t('7 kunlik seriya', 'Серия 7 дней');
   String get badge3DayStreakDesc =>
-      _t('3 kun ketma-ket öqiş', 'Заниматься 3 дня подряд');
+      _t('7 kun ketma-ket öqiş', 'Заниматься 7 дней подряд');
   String get badgeExpertTitle => _t('Bilimdon', 'Знаток');
   String get badgeExpertDesc =>
       _t('100+ XP töplaş', 'Набрать 100+ XP');
@@ -906,7 +1034,21 @@ class AppStrings {
       _t('Pedagogik yordamçi', 'AI-наставник');
   String get aiTutorStatusOffline =>
       _t('Offline • Qayta urinib köring', 'Офлайн • Попробуйте снова');
+  String get aiTutorStatusOfflineFallback =>
+      _t('Oflayn tayanç javob', 'Офлайн-подсказка');
   String get aiTutorStatusPrompt => _t('Savolingizni yozing', 'Задайте вопрос');
+  String get lessonFormativePracticeNotice => _t(
+    'Bu AI mashq darsi: bilimingizni mustahkamlash uchun (rasmiy XP va mastery ballari o‘zgarmaydi).',
+    'Это AI-практика для закрепления материала (официальные XP и mastery не меняются).',
+  );
+  String get lessonFormativeXpBadge =>
+      _t('AI Mashq · 0 rasmiy XP', 'AI-практика · 0 XP');
+  String get lessonFormativeCompletedTitle =>
+      _t('Mashq darsi yakunlandi', 'Практический урок завершён');
+  String get lessonFormativeCompletedBody => _t(
+    'Formativ AI mashq tugallandi. Rasmiy XP va mastery darajasi o‘zgarmadi.',
+    'Формативная AI-практика завершена. Официальные XP и mastery не изменились.',
+  );
   List<String> get aiTutorQuickPrompts => isRu
       ? const [
           'Объясни проще',
@@ -923,6 +1065,37 @@ class AppStrings {
   String get aiTutorGenericError => _t(
     'Yölçi AI bilan boğlanişda xatolik yuz berdi. Qayta urinib köring.',
     'Не удалось связаться с Yölçi AI. Попробуйте ещё раз.',
+  );
+
+  // --- Force Update Gate (FIX-P1-54) ---
+  String get forceUpdateBadge =>
+      _t('Majburiy yangilanish', 'Обязательное обновление');
+  String get forceUpdateTitleLead =>
+      _t('Davom etish uchun ilovani', 'Обновите приложение, чтобы');
+  String get forceUpdateTitleAccent => _t('yangilang', 'продолжить');
+  String forceUpdateBody(String storeName) => _t(
+    'Ushbu versiya endi qo‘llab-quvvatlanmaydi. Barqaror ishlash va yangi imkoniyatlar uchun $storeName orqali oxirgi versiyani o‘rnating.',
+    'Эта версия больше не поддерживается. Для стабильной работы и новых функций установите последнюю версию из $storeName.',
+  );
+  String get forceUpdateCurrentLabel =>
+      _t('Joriy versiya', 'Текущая версия');
+  String get forceUpdateRequiredLabel =>
+      _t('Minimal talab', 'Минимальная версия');
+  String forceUpdateManualStoreHint(String storeName) => _t(
+    '$storeName ilovasini ochib, «BilimYo‘l Smart Edu» yangilanishini o‘rnating.',
+    'Откройте $storeName и установите обновление «BilimYo‘l Smart Edu».',
+  );
+  String get forceUpdateAction =>
+      _t('Ilovani yangilash', 'Обновить приложение');
+  String get forceUpdateRetryAction =>
+      _t('Qayta tekshirish', 'Проверить снова');
+  String get forceUpdateLinkCopied => _t(
+    'Do‘kon havolasi nusxalandi. Brauzerga joylashtirib oching.',
+    'Ссылка на магазин скопирована. Вставьте её в браузер.',
+  );
+  String get forceUpdateRetryFailed => _t(
+    'Server bilan bog‘lanib bo‘lmadi. Internet aloqasini tekshirib, qayta urinib ko‘ring.',
+    'Не удалось связаться с сервером. Проверьте подключение к интернету и попробуйте снова.',
   );
 }
 

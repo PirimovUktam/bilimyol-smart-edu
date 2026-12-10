@@ -8,7 +8,7 @@ vi.mock('zustand', async (importOriginal) => {
   const React = await import('react');
   return {
     ...actual,
-    create: ((createState: Parameters<typeof actual.create>[0]) => {
+    create: ((createState?: import('zustand').StateCreator<unknown>) => {
       if (!createState) return actual.create;
       const api = actual.create(createState);
       return Object.assign(
@@ -20,11 +20,13 @@ vi.mock('zustand', async (importOriginal) => {
           ),
         api,
       );
-    }) as typeof actual.create,
+      // Runtime stand-in for the overloaded generic create(); the double cast is confined to this mock boundary.
+    }) as unknown as typeof actual.create,
   };
 });
 
 import { AuthProvider } from '@/core/context/AuthContext';
+import { makeLearnerProfile } from '@/test/fixtures';
 import { loadRussian } from '@/core/locales/messages';
 import { usePreferences } from '@/core/preferences/preferences';
 import { setDemoRuntimeActive } from '@/core/runtime/demoRuntime';
@@ -310,8 +312,9 @@ describe('M3.3 Web CEFR A2 & B1 Curriculum Suite', () => {
       {
         skill_eng_listening: {
           skillId: 'skill_eng_listening',
+          courseId: 'course_eng_01',
           score: 35,
-          status: 'weak',
+          masteryLevel: 'needs_remediation',
           lastUpdated: Date.now(),
         },
       },
@@ -398,12 +401,12 @@ describe('M3.3 Web CEFR A2 & B1 Curriculum Suite', () => {
       if (seeded.mistakeFeedbackByOption?.[wrongOptionText]) {
         expect(wrongUz.explanation).toBe(seeded.mistakeFeedbackByOption[wrongOptionText].uz);
       } else {
-        expect(wrongUz.explanation.trim().length).toBeGreaterThan(4);
+        expect(wrongUz.explanation?.trim().length ?? 0).toBeGreaterThan(4);
       }
 
       const wrongRu = await useCase.execute(seeded, wrongIdx, lessonId, undefined, 'ru');
       expect(wrongRu.isCorrect).toBe(false);
-      expect(wrongRu.explanation.trim().length).toBeGreaterThan(4);
+      expect(wrongRu.explanation?.trim().length ?? 0).toBeGreaterThan(4);
 
       const right = await useCase.execute(seeded, seeded.correctIndex!, lessonId, undefined, 'uz');
       expect(right.isCorrect).toBe(true);
@@ -756,18 +759,17 @@ describe('M3.3 Web CEFR A2 & B1 Curriculum Suite', () => {
         completedNodeIds,
         [],
       );
-      const profile: LearnerProfile = {
+      const profile: LearnerProfile = makeLearnerProfile({
         id: 'learner_test_m3',
         name: 'Test Learner',
         completedLessonIds,
         completedNodeIds,
         completedReinforcementIds: [],
         scoresByCourse: {},
-        courseLevels: { course_eng_01: 'elementary' },
-        placementCompleted: true,
-        streak: 1,
+        courseLevels: { course_eng_01: 'beginner' },
+        streakDays: 1,
         xp: 100,
-      };
+      });
       useCourseStore.setState({
         courses: SEED_COURSES,
         activeCourse: engCourse,

@@ -1,8 +1,10 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
-import 'package:supabase_flutter/supabase_flutter.dart';
 
-import '../../core/config/supabase_config.dart';
+import '../../app/providers.dart';
+import '../../core/auth/auth_error_message.dart';
+import '../../core/errors/app_logger.dart';
 import '../../core/l10n/app_strings.dart';
 import '../../core/theme/app_semantic_colors.dart';
 import '../../core/theme/app_typography.dart';
@@ -32,26 +34,93 @@ class _ResetPasswordScreenState extends State<ResetPasswordScreen> {
     super.dispose();
   }
 
+  ProviderContainer? _tryCaptureProviderContainer() {
+    try {
+      return ProviderScope.containerOf(context, listen: false);
+    } catch (_) {
+      // Standalone widget tests without ProviderScope do not hold session providers.
+      return null;
+    }
+  }
+
+  Future<void> _resetProvidersIfMounted([
+    ProviderContainer? capturedContainer,
+  ]) async {
+    try {
+      final container =
+          capturedContainer ??
+          (mounted ? ProviderScope.containerOf(context, listen: false) : null);
+      if (container != null) {
+        await resetSessionState(container);
+      }
+    } catch (_) {
+      // Standalone widget tests without ProviderScope do not hold session providers.
+    }
+  }
+
   Future<void> _save() async {
     final s = AppStrings.of(context);
     if (_busy || !_form.currentState!.validate()) return;
+    final messenger = ScaffoldMessenger.maybeOf(context);
+    final hasRouter = GoRouter.maybeOf(context) != null;
+    final container = _tryCaptureProviderContainer();
     setState(() {
       _busy = true;
       _error = null;
     });
+    final authRepo = resolveAuthRepository(context);
     try {
-      final client = SupabaseConfig.client;
-      if (client == null) {
-        throw StateError(s.authServiceOfflineShort);
+      if (!authRepo.isClientAvailable) {
+        final ready = await authRepo.ensureReady();
+        if (!ready) {
+          AppLogger.warn(
+            'ResetPasswordScreen',
+            'Auth client unavailable during password reset',
+          );
+          if (mounted) {
+            setState(() => _error = s.authServiceOfflineShort);
+          }
+          return;
+        }
       }
-      await client.auth.updateUser(UserAttributes(password: _password.text));
+      await authRepo.completePasswordRecoveryAndSignOut(_password.text);
+      await _resetProvidersIfMounted(container);
       if (mounted) {
         _password.clear();
+      }
+      if (hasRouter) {
+        if (messenger != null && messenger.mounted) {
+          messenger
+            ..hideCurrentSnackBar()
+            ..showSnackBar(SnackBar(content: Text(s.passwordUpdatedHeading)));
+        }
+        if (mounted && GoRouter.maybeOf(context) != null) {
+          context.go('/login');
+        }
+      } else if (mounted) {
         setState(() => _saved = true);
       }
-    } catch (_) {
-      if (mounted) {
-        setState(() => _error = s.resetSaveFailedError);
+    } catch (error, stackTrace) {
+      if (isAuthException(error)) {
+        AppLogger.warn(
+          'ResetPasswordScreen',
+          'Password recovery update rejected',
+          error,
+          stackTrace,
+        );
+        if (mounted) {
+          setState(() => _error = authErrorMessage(error, strings: s));
+        }
+      } else {
+        AppLogger.warn(
+          'ResetPasswordScreen',
+          'Unexpected password reset error',
+          error,
+          stackTrace,
+        );
+        if (mounted) {
+          setState(() => _error = s.resetSaveFailedError);
+        }
       }
     } finally {
       if (mounted) setState(() => _busy = false);
@@ -65,10 +134,18 @@ class _ResetPasswordScreenState extends State<ResetPasswordScreen> {
       _busy = true;
       _error = null;
     });
+    final authRepo = resolveAuthRepository(context);
     try {
-      await SupabaseConfig.client?.auth.signOut(scope: SignOutScope.local);
+      await authRepo.cancelPasswordRecoveryAndSignOut();
+      await _resetProvidersIfMounted();
       if (mounted) context.go('/login');
-    } catch (_) {
+    } catch (error, stackTrace) {
+      AppLogger.warn(
+        'ResetPasswordScreen',
+        'Failed to cancel password recovery session',
+        error,
+        stackTrace,
+      );
       if (mounted) {
         setState(() => _error = s.signOutFailedError);
       }
@@ -107,14 +184,17 @@ class _ResetPasswordScreenState extends State<ResetPasswordScreen> {
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.stretch,
                         children: [
-                          Text(
-                            _saved
-                                ? s.passwordUpdatedHeading
-                                : s.newPasswordHeading,
-                            style: AppTypography.ui(
-                              fontSize: 20,
-                              fontWeight: FontWeight.w800,
-                              color: c.ink,
+                          Semantics(
+                            header: true,
+                            child: Text(
+                              _saved
+                                  ? s.passwordUpdatedHeading
+                                  : s.newPasswordHeading,
+                              style: AppTypography.ui(
+                                fontSize: 20,
+                                fontWeight: FontWeight.w800,
+                                color: c.ink,
+                              ),
                             ),
                           ),
                           const SizedBox(height: 16),
@@ -136,8 +216,8 @@ class _ResetPasswordScreenState extends State<ResetPasswordScreen> {
                                       ? s.passwordHideTooltip
                                       : s.passwordShowTooltip,
                                   constraints: const BoxConstraints(
-                                    minWidth: 44,
-                                    minHeight: 44,
+                                    minWidth: 48,
+                                    minHeight: 48,
                                   ),
                                   onPressed: () =>
                                       setState(() => _visible = !_visible),
@@ -149,7 +229,7 @@ class _ResetPasswordScreenState extends State<ResetPasswordScreen> {
                                   ),
                                 ),
                               ),
-                              validator: (value) => (value?.length ?? 0) < 8
+                              validator: (value) => (value?.trim().length ?? 0) < 8
                                   ? s.shortPassword8Error
                                   : null,
                             ),
@@ -188,7 +268,8 @@ class _ResetPasswordScreenState extends State<ResetPasswordScreen> {
                           TextButton(
                             onPressed: _busy ? null : _leave,
                             style: TextButton.styleFrom(
-                              minimumSize: const Size(44, 44),
+                              minimumSize: const Size(48, 48),
+                              tapTargetSize: MaterialTapTargetSize.padded,
                               foregroundColor: c.brand,
                             ),
                             child: Text(

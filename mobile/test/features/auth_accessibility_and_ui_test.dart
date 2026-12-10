@@ -11,6 +11,7 @@ import 'package:bilimyol_mobile/core/audio/lesson_audio_controller.dart';
 import 'package:bilimyol_mobile/core/auth/demo_session.dart';
 import 'package:bilimyol_mobile/core/config/supabase_config.dart';
 import 'package:bilimyol_mobile/core/constants/app_colors.dart';
+import 'package:bilimyol_mobile/core/theme/app_semantic_colors.dart';
 import 'package:bilimyol_mobile/core/theme/app_theme.dart';
 import 'package:bilimyol_mobile/core/widgets/app_badge.dart';
 import 'package:bilimyol_mobile/core/widgets/app_button.dart';
@@ -463,20 +464,28 @@ void main() {
 
           for (final label in [
             'Ism *',
+            'Familiya (ixtiyoriy)',
             'Email *',
             'Parol *',
             'Parolni tasdiqlang *',
           ]) {
             final text = tester.widget<Text>(find.text(label));
+            final labelColor =
+                text.style?.color ?? theme.inputDecorationTheme.labelStyle!.color!;
             expect(
-              _contrastRatio(text.style!.color!, surface),
+              _contrastRatio(labelColor, surface),
               greaterThanOrEqualTo(4.5),
               reason: '$label contrast on $surface in $modeLabel',
+            );
+            expect(
+              _contrastRatio(labelColor, subtle),
+              greaterThanOrEqualTo(4.5),
+              reason: '$label contrast on $subtle in $modeLabel',
             );
           }
 
           final fields = tester.widgetList<TextField>(find.byType(TextField));
-          expect(fields.length, equals(4));
+          expect(fields.length, equals(5));
           for (final field in fields) {
             final dec = field.decoration!;
             final fill = dec.fillColor ?? theme.inputDecorationTheme.fillColor!;
@@ -503,8 +512,15 @@ void main() {
             equals(bg),
           );
           final emailLabel = tester.widget<Text>(find.text('Email manzilingiz'));
+          final emailLabelColor =
+              emailLabel.style?.color ??
+              theme.inputDecorationTheme.labelStyle!.color!;
           expect(
-            _contrastRatio(emailLabel.style!.color!, surface),
+            _contrastRatio(emailLabelColor, surface),
+            greaterThanOrEqualTo(4.5),
+          );
+          expect(
+            _contrastRatio(emailLabelColor, subtle),
             greaterThanOrEqualTo(4.5),
           );
           final forgotField = tester.widget<TextField>(find.byType(TextField));
@@ -547,7 +563,7 @@ void main() {
           await tester.pumpAndSettle();
           final registerFields =
               tester.widgetList<TextField>(find.byType(TextField));
-          expect(registerFields.length, equals(4));
+          expect(registerFields.length, equals(5));
           for (final field in registerFields) {
             final side = enabledSide(field);
             expect(
@@ -1305,23 +1321,41 @@ void main() {
           await tester.pumpAndSettle();
           await tester.tap(find.text('TEKŞIRIŞ'));
           await tester.pumpAndSettle();
-          final snackBar = tester.widget<SnackBar>(find.byType(SnackBar));
-          final snackText = tester.widget<Text>(
+          final dialogWidget = tester.widget<AlertDialog>(
+            find.byType(AlertDialog),
+          );
+          final dialogTitleText = tester.widget<Text>(
+            find.text('Dars yakunlandi!'),
+          );
+          final dialogBodyText = tester.widget<Text>(
             find.text('Töğri javob! Dars muvaffaqiyatli yakunlandi.'),
           );
-          final snackCtx = tester.element(find.byType(SnackBar));
-          final snackBg =
-              snackBar.backgroundColor ??
-              Theme.of(snackCtx).snackBarTheme.backgroundColor!;
-          final snackFg =
-              snackText.style?.color ??
-              Theme.of(snackCtx).snackBarTheme.contentTextStyle?.color ??
-              Colors.white;
+          final dialogCtx = tester.element(find.byType(AlertDialog));
+          final dialogColors = AppSemanticColors.of(dialogCtx);
+          final dialogBg =
+              dialogWidget.backgroundColor ??
+              Theme.of(dialogCtx).dialogTheme.backgroundColor ??
+              dialogColors.paper;
+          final titleFg =
+              dialogTitleText.style?.color ??
+              Theme.of(dialogCtx).textTheme.titleLarge?.color ??
+              dialogColors.ink;
+          final bodyFg =
+              dialogBodyText.style?.color ??
+              Theme.of(dialogCtx).textTheme.bodyMedium?.color ??
+              dialogColors.graphite;
           expect(
-            _contrastRatio(snackFg, snackBg),
+            _contrastRatio(titleFg, dialogBg),
             greaterThanOrEqualTo(4.5),
-            reason: 'Completion SnackBar contrast in $modeLabel',
+            reason: 'Completion modal title contrast in $modeLabel',
           );
+          expect(
+            _contrastRatio(bodyFg, dialogBg),
+            greaterThanOrEqualTo(4.5),
+            reason: 'Completion modal body contrast in $modeLabel',
+          );
+          await tester.tap(find.text('Yöl xaritasiga qaytiş'));
+          await tester.pumpAndSettle();
 
           // 2. YolchiBubble helpful, unhelpful, user timestamp & error bubble
           await tester.pumpWidget(
@@ -1888,9 +1922,12 @@ void main() {
 
           // 9. AITutorScreen _serviceOnline == true subtitle, ActionChip border & send button
           final prevRemoteConfig = SupabaseConfig.hasRemoteConfiguration;
+          final prevDemoActive = demoSessionActive.value;
           SupabaseConfig.hasRemoteConfiguration = true;
+          demoSessionActive.value = false;
           addTearDown(() {
             SupabaseConfig.hasRemoteConfiguration = prevRemoteConfig;
+            demoSessionActive.value = prevDemoActive;
           });
           await tester.pumpWidget(
             _wrapScreen(
@@ -1993,16 +2030,16 @@ void main() {
           await tester.ensureVisible(srsBtnTextFinder);
           await tester.pumpAndSettle();
           final srsBtnText = tester.widget<Text>(srsBtnTextFinder);
-          final srsBtnContainer = tester.widget<AnimatedContainer>(
+          final srsBtnInk = tester.widget<Ink>(
             find
                 .ancestor(
                   of: srsBtnTextFinder,
-                  matching: find.byType(AnimatedContainer),
+                  matching: find.byType(Ink),
                 )
                 .first,
           );
           final srsBtnBg =
-              (srsBtnContainer.decoration! as BoxDecoration).color!;
+              (srsBtnInk.decoration! as BoxDecoration).color!;
           expect(
             _contrastRatio(srsBtnText.style!.color!, srsBtnBg),
             greaterThanOrEqualTo(4.5),
@@ -2226,18 +2263,18 @@ void main() {
             reason: 'FlashcardDeckWidget exampleTranslation in $modeLabel',
           );
           final remBtnTextFinder = find.text('Eslab qoldim');
-          final remBtnContainer = tester.widget<AnimatedContainer>(
+          final remBtnInk = tester.widget<Ink>(
             find
                 .ancestor(
                   of: remBtnTextFinder,
-                  matching: find.byType(AnimatedContainer),
+                  matching: find.byType(Ink),
                 )
                 .first,
           );
           expect(
             _contrastRatio(
               tester.widget<Text>(remBtnTextFinder).style!.color!,
-              (remBtnContainer.decoration! as BoxDecoration).color!,
+              (remBtnInk.decoration! as BoxDecoration).color!,
             ),
             greaterThanOrEqualTo(4.5),
             reason: 'FlashcardDeckWidget AppButtonVariant.secondary in $modeLabel',
@@ -3389,12 +3426,13 @@ void main() {
 
               if (entry.$3 == 'b1_exit_sentenceOrder') {
                 final tokens = [
-                  'The mentor',
+                  'the mentor',
                   'said that',
-                  'we ought',
-                  'to test',
-                  'our backup',
-                  'plan today.',
+                  'we',
+                  'ought to',
+                  'test',
+                  'our backup plan',
+                  'today',
                 ];
                 for (final tok in tokens) {
                   final chip = find.widgetWithText(ActionChip, tok);
@@ -3543,9 +3581,12 @@ void main() {
 
           // Pushed lesson-scoped AITutorScreen (canPop == true, remote config = true) across uz & ru: initial, online, offline
           final prevRemote = SupabaseConfig.hasRemoteConfiguration;
+          final prevDemo = demoSessionActive.value;
           SupabaseConfig.hasRemoteConfiguration = true;
+          demoSessionActive.value = false;
           addTearDown(() {
             SupabaseConfig.hasRemoteConfiguration = prevRemote;
+            demoSessionActive.value = prevDemo;
           });
 
           for (final localeCode in ['uz', 'ru']) {
@@ -3682,20 +3723,20 @@ void main() {
             // 2. Short password
             final fields = find.byType(TextField);
             await tester.enterText(fields.at(0), 'Ali');
-            await tester.enterText(fields.at(1), 'ali@example.com');
-            await tester.enterText(fields.at(2), '123');
+            await tester.enterText(fields.at(2), 'ali@example.com');
             await tester.enterText(fields.at(3), '123');
+            await tester.enterText(fields.at(4), '123');
             await tester.ensureVisible(submitBtn);
             await tester.pumpAndSettle();
             await tester.tap(submitBtn);
             await tester.pumpAndSettle();
             assertErrorVisibleAboveKeyboard(
-              find.text('Parol kamida 6 ta belgidan iborat bölişi kerak.'),
+              find.text('Kamida 8 ta belgi kiriting.'),
             );
 
             // 3. Mismatched password
-            await tester.enterText(fields.at(2), '123456');
-            await tester.enterText(fields.at(3), '654321');
+            await tester.enterText(fields.at(3), '12345678');
+            await tester.enterText(fields.at(4), '87654321');
             await tester.ensureVisible(submitBtn);
             await tester.pumpAndSettle();
             await tester.tap(submitBtn);

@@ -70,7 +70,13 @@ void main() {
           keepDemoSession: true,
         );
 
-        expect(find.text('Qaysi fanni o‘rganishni istaysiz?'), findsOneWidget);
+        expect(
+          find.text(
+            'O‘rganmoqchi bo‘lgan faningizni tanlang',
+            findRichText: true,
+          ),
+          findsOneWidget,
+        );
         expect(findCourseCard('Ingliz tili'), findsWidgets);
         expect(tester.takeException(), isNull);
       },

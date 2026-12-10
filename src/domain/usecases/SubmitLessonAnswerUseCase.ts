@@ -1,4 +1,6 @@
 import { ILearnerRepository } from '../repositories/ILearnerRepository';
+import { isLiveServerRuntimeExpected } from '../personalization/learningRuntime';
+import { generateAttemptUuid } from '@/core/utils/attemptUuid';
 import {
   Question,
   evaluateSentenceOrder,
@@ -6,7 +8,6 @@ import {
   getLocalizedMistakeFeedback,
   getLocalizedQuestionExplanation,
   matchesAcceptedAnswer,
-  normalizeFreeTextAnswer,
 } from '../entities/Question';
 
 export interface LessonAnswerResult {
@@ -17,6 +18,12 @@ export interface LessonAnswerResult {
   newSkillScore?: number;
   overallScore?: number;
   xpAwarded?: number;
+  totalXp?: number;
+  totalAttempts?: number;
+  effectiveAttemptCount?: number;
+  streakDays?: number;
+  lastActiveDate?: string;
+  alreadyProcessed?: boolean;
 }
 
 export class SubmitLessonAnswerUseCase {
@@ -37,9 +44,16 @@ export class SubmitLessonAnswerUseCase {
     let newSkillScore: number | undefined;
     let overallScore: number | undefined;
     let xpAwarded: number | undefined;
+    let totalXp: number | undefined;
+    let totalAttempts: number | undefined;
+    let effectiveAttemptCount: number | undefined;
+    let streakDays: number | undefined;
+    let lastActiveDate: string | undefined;
+    let alreadyProcessed: boolean | undefined;
 
     if (this.learnerRepo) {
       if (typeof this.learnerRepo.submitAnswerAttempt === 'function') {
+        const effectiveKey = idempotencyKey ?? generateAttemptUuid();
         const serverResult = await this.learnerRepo.submitAnswerAttempt({
           courseId: question.courseId,
           skillId: question.skillId,
@@ -50,7 +64,7 @@ export class SubmitLessonAnswerUseCase {
           questionType: question.questionType,
           evaluationMode: question.evaluationMode,
           language,
-          idempotencyKey: idempotencyKey ?? `attempt_${lessonId || 'general'}_${question.id}_${selectedIndex}`,
+          idempotencyKey: effectiveKey,
         });
 
         isCorrect = serverResult.isCorrect;
@@ -61,8 +75,25 @@ export class SubmitLessonAnswerUseCase {
         newSkillScore = serverResult.newSkillScore;
         overallScore = serverResult.overallScore;
         xpAwarded = serverResult.xpAwarded;
+        totalXp = serverResult.totalXp;
+        totalAttempts = serverResult.totalAttempts;
+        effectiveAttemptCount = serverResult.effectiveAttemptCount;
+        streakDays = serverResult.streakDays;
+        lastActiveDate = serverResult.lastActiveDate;
+        alreadyProcessed = serverResult.alreadyProcessed;
       } else {
-        const knownIndex = question.correctIndex ?? 0;
+        const isLiveExpected =
+          isLiveServerRuntimeExpected() ||
+          this.learnerRepo.supportsServerPlacementPersistence === true ||
+          this.learnerRepo.supportsServerReinforcementPersistence === true;
+        if (
+          isLiveExpected ||
+          typeof question.correctIndex !== 'number' ||
+          typeof this.learnerRepo.recordAnswerAttempt !== 'function'
+        ) {
+          throw new Error('Server baholash shartnomasi (submitAnswerAttempt) mavjud emas.');
+        }
+        const knownIndex = question.correctIndex;
         isCorrect = selectedIndex === knownIndex;
         correctOption = question.options[knownIndex] || '';
         explanation = isCorrect
@@ -76,11 +107,15 @@ export class SubmitLessonAnswerUseCase {
           selectedIndex,
           selectedAnswer: selectedOption,
           isCorrect,
+          idempotencyKey: idempotencyKey ?? generateAttemptUuid(),
         });
       }
     } else {
-      // Local fallback only if no repository injected
-      const knownIndex = question.correctIndex ?? 0;
+      const isLiveExpected = isLiveServerRuntimeExpected();
+      if (isLiveExpected || typeof question.correctIndex !== 'number') {
+        throw new Error('Server baholash shartnomasi mavjud emas.');
+      }
+      const knownIndex = question.correctIndex;
       isCorrect = selectedIndex === knownIndex;
       correctOption = question.options[knownIndex] || '';
       explanation = isCorrect
@@ -96,6 +131,49 @@ export class SubmitLessonAnswerUseCase {
       newSkillScore,
       overallScore,
       xpAwarded,
+      totalXp,
+      totalAttempts,
+      effectiveAttemptCount,
+      streakDays,
+      lastActiveDate,
+      alreadyProcessed,
+    };
+  }
+
+  async executeAIPractice(
+    question: Question,
+    selectedIndex: number,
+    lessonId?: string,
+    language: 'uz' | 'ru' = 'uz',
+  ): Promise<LessonAnswerResult> {
+    const selectedOption = question.options[selectedIndex] || '';
+    if (!this.learnerRepo || typeof this.learnerRepo.submitAIPracticeAttempt !== 'function') {
+      throw new Error('Amaliy mashq baholash shartnomasi (submitAIPracticeAttempt) mavjud emas.');
+    }
+    const practiceResult = await this.learnerRepo.submitAIPracticeAttempt({
+      itemId: question.practiceItemId ?? question.id,
+      selectedIndex,
+      courseId: question.courseId,
+      skillId: question.skillId,
+      lessonId,
+      selectedAnswer: selectedOption,
+      language,
+    });
+    const correctOption =
+      practiceResult.correctOption ||
+      (practiceResult.correctIndex !== undefined
+        ? question.options[practiceResult.correctIndex] || ''
+        : practiceResult.isCorrect
+          ? selectedOption
+          : '');
+    return {
+      isCorrect: practiceResult.isCorrect,
+      selectedOption,
+      correctOption,
+      explanation: practiceResult.explanation,
+      newSkillScore: practiceResult.newSkillScore,
+      overallScore: practiceResult.overallScore,
+      xpAwarded: 0,
     };
   }
 
@@ -107,8 +185,6 @@ export class SubmitLessonAnswerUseCase {
     language: 'uz' | 'ru' = 'uz',
   ): Promise<LessonAnswerResult> {
     const trimmed = answerText.trim();
-    const answerLanguage = question.courseId === 'course_eng_01' ? undefined : 'uz';
-    const normalized = normalizeFreeTextAnswer(trimmed, answerLanguage);
     const qType = question.questionType === 'fill_blank' ? 'fill_blank' : 'text_input';
 
     let isCorrect = false;
@@ -116,6 +192,12 @@ export class SubmitLessonAnswerUseCase {
     let newSkillScore: number | undefined;
     let overallScore: number | undefined;
     let xpAwarded: number | undefined;
+    let totalXp: number | undefined;
+    let totalAttempts: number | undefined;
+    let effectiveAttemptCount: number | undefined;
+    let streakDays: number | undefined;
+    let lastActiveDate: string | undefined;
+    let alreadyProcessed: boolean | undefined;
 
     if (this.learnerRepo && typeof this.learnerRepo.submitAnswerAttempt === 'function') {
       const serverResult = await this.learnerRepo.submitAnswerAttempt({
@@ -128,8 +210,7 @@ export class SubmitLessonAnswerUseCase {
         questionType: qType,
         evaluationMode: question.evaluationMode ?? 'deterministic',
         language,
-        idempotencyKey:
-          idempotencyKey ?? `attempt_${lessonId || 'general'}_${question.id}_text_${normalized}`,
+        idempotencyKey: idempotencyKey ?? generateAttemptUuid(),
       });
 
       isCorrect = serverResult.isCorrect;
@@ -137,8 +218,15 @@ export class SubmitLessonAnswerUseCase {
       newSkillScore = serverResult.newSkillScore;
       overallScore = serverResult.overallScore;
       xpAwarded = serverResult.xpAwarded;
+      totalXp = serverResult.totalXp;
+      totalAttempts = serverResult.totalAttempts;
+      effectiveAttemptCount = serverResult.effectiveAttemptCount;
+      streakDays = serverResult.streakDays;
+      lastActiveDate = serverResult.lastActiveDate;
+      alreadyProcessed = serverResult.alreadyProcessed;
     } else {
-      isCorrect = matchesAcceptedAnswer(trimmed, question.acceptedAnswers ?? [], answerLanguage);
+      const answerLanguage = question.courseId === 'course_eng_01' ? undefined : 'uz';
+      isCorrect = matchesAcceptedAnswer(trimmed, question.acceptedAnswers ?? [], question.evaluationMode, answerLanguage);
       explanation = isCorrect
         ? getLocalizedQuestionExplanation(question, language)
         : getLocalizedMistakeFeedback(question, trimmed, language);
@@ -152,6 +240,12 @@ export class SubmitLessonAnswerUseCase {
       newSkillScore,
       overallScore,
       xpAwarded,
+      totalXp,
+      totalAttempts,
+      effectiveAttemptCount,
+      streakDays,
+      lastActiveDate,
+      alreadyProcessed,
     };
   }
 
@@ -173,6 +267,12 @@ export class SubmitLessonAnswerUseCase {
     let newSkillScore: number | undefined;
     let overallScore: number | undefined;
     let xpAwarded: number | undefined;
+    let totalXp: number | undefined;
+    let totalAttempts: number | undefined;
+    let effectiveAttemptCount: number | undefined;
+    let streakDays: number | undefined;
+    let lastActiveDate: string | undefined;
+    let alreadyProcessed: boolean | undefined;
 
     if (this.learnerRepo && typeof this.learnerRepo.submitAnswerAttempt === 'function') {
       const serverResult = await this.learnerRepo.submitAnswerAttempt({
@@ -185,15 +285,19 @@ export class SubmitLessonAnswerUseCase {
         questionType: qType,
         evaluationMode: question.evaluationMode ?? 'deterministic',
         language,
-        idempotencyKey:
-          idempotencyKey ??
-          `attempt_${lessonId || 'general'}_${question.id}_${qType}_${payload.serializedAnswer}`,
+        idempotencyKey: idempotencyKey ?? generateAttemptUuid(),
       });
       isCorrect = serverResult.isCorrect;
       explanation = serverResult.explanation;
       newSkillScore = serverResult.newSkillScore;
       overallScore = serverResult.overallScore;
       xpAwarded = serverResult.xpAwarded;
+      totalXp = serverResult.totalXp;
+      totalAttempts = serverResult.totalAttempts;
+      effectiveAttemptCount = serverResult.effectiveAttemptCount;
+      streakDays = serverResult.streakDays;
+      lastActiveDate = serverResult.lastActiveDate;
+      alreadyProcessed = serverResult.alreadyProcessed;
     } else {
       if (qType === 'word_match') {
         isCorrect = evaluateWordMatch(payload.matchPairs ?? {}, question.matchPairs ?? []);
@@ -217,6 +321,12 @@ export class SubmitLessonAnswerUseCase {
       newSkillScore,
       overallScore,
       xpAwarded,
+      totalXp,
+      totalAttempts,
+      effectiveAttemptCount,
+      streakDays,
+      lastActiveDate,
+      alreadyProcessed,
     };
   }
 
@@ -230,13 +340,19 @@ export class SubmitLessonAnswerUseCase {
   ): Promise<LessonAnswerResult> {
     const trimmed = responseText.trim();
     const qType = question.questionType === 'speaking_prompt' ? 'speaking_prompt' : 'writing_prompt';
-    const serialized = JSON.stringify({ response: trimmed, criteria: checkedCriteriaIds });
+    const serialized = JSON.stringify({ response: trimmed, criteria: [...checkedCriteriaIds].sort() });
 
     let isCorrect = false;
     let explanation = '';
     let newSkillScore: number | undefined;
     let overallScore: number | undefined;
     let xpAwarded: number | undefined;
+    let totalXp: number | undefined;
+    let totalAttempts: number | undefined;
+    let effectiveAttemptCount: number | undefined;
+    let streakDays: number | undefined;
+    let lastActiveDate: string | undefined;
+    let alreadyProcessed: boolean | undefined;
 
     if (this.learnerRepo && typeof this.learnerRepo.submitAnswerAttempt === 'function') {
       const serverResult = await this.learnerRepo.submitAnswerAttempt({
@@ -249,14 +365,19 @@ export class SubmitLessonAnswerUseCase {
         questionType: qType,
         evaluationMode: 'self_assessed',
         language,
-        idempotencyKey:
-          idempotencyKey ?? `attempt_${lessonId || 'general'}_${question.id}_${qType}_${trimmed}`,
+        idempotencyKey: idempotencyKey ?? generateAttemptUuid(),
       });
       isCorrect = serverResult.isCorrect;
       explanation = serverResult.explanation;
       newSkillScore = serverResult.newSkillScore;
       overallScore = serverResult.overallScore;
       xpAwarded = serverResult.xpAwarded;
+      totalXp = serverResult.totalXp;
+      totalAttempts = serverResult.totalAttempts;
+      effectiveAttemptCount = serverResult.effectiveAttemptCount;
+      streakDays = serverResult.streakDays;
+      lastActiveDate = serverResult.lastActiveDate;
+      alreadyProcessed = serverResult.alreadyProcessed;
     } else {
       isCorrect = trimmed.length > 0;
       explanation = isCorrect
@@ -272,6 +393,12 @@ export class SubmitLessonAnswerUseCase {
       newSkillScore,
       overallScore,
       xpAwarded,
+      totalXp,
+      totalAttempts,
+      effectiveAttemptCount,
+      streakDays,
+      lastActiveDate,
+      alreadyProcessed,
     };
   }
 }

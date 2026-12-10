@@ -4,11 +4,13 @@ import { ArrowRight, BookOpenCheck, ChartNoAxesCombined, CheckCircle2, Clock, Fl
 import { useCourseStore } from '@/app/store/useCourseStore';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
+import { getLocalizedCourseTitle } from '@/domain/entities/Course';
+import { getLocalizedNodeTitle } from '@/domain/entities/LearningPathNode';
+import { getLocalizedSkillName } from '@/domain/entities/Skill';
 import { AdaptiveCycleEngine } from '@/domain/personalization/AdaptiveCycleEngine';
 import { usesMathMastery } from '@/domain/personalization/learningStart';
 import { SkillScoringEngine } from '@/domain/personalization/SkillScoringEngine';
 import type { DailyActivitySummary } from '@/domain/repositories/ILearnerRepository';
-import { supabaseLearnerRepository } from '@/data/repositories/SupabaseLearnerRepository';
 import { Badge } from '@/presentation/components/Badge';
 import { Button } from '@/presentation/components/Button';
 import { Card } from '@/presentation/components/Card';
@@ -25,7 +27,7 @@ interface ProgressViewProps {
 }
 
 export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeMap }: ProgressViewProps) {
-  const { t } = useTranslation();
+  const { t, language } = useTranslation();
   const activeCourse = useCourseStore((state) => state.activeCourse);
   const courses = useCourseStore((state) => state.courses);
   const skills = useCourseStore((state) => state.activeCourseSkills);
@@ -40,12 +42,12 @@ export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeM
     let active = true;
     setActivity(null);
     setFailed(false);
-    void supabaseLearnerRepository.getDailyActivity(period).then(
+    void useLearnerStore.getState().getDailyActivity(period).then(
       (days) => { if (active) setActivity(days); },
       () => { if (active) setFailed(true); },
     );
     return () => { active = false; };
-  }, [period, retry]);
+  }, [period, retry, profile]);
 
   const totals = activity?.reduce((total, day) => ({
     questions: total.questions + (day.questionsAnswered ?? 0),
@@ -58,21 +60,22 @@ export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeM
   const courseId = activeCourse?.id;
   const mathPilot = usesMathMastery(courseId);
   useEffect(() => {
-    if (mathPilot && courseId) void useRoadmapStore.getState().loadRoadmap(courseId);
-  }, [courseId, mathPilot]);
-  const effectiveness = mathPilot ? null : AdaptiveCycleEngine.measureEffectiveness({
+    if (courseId) void useRoadmapStore.getState().loadRoadmap(courseId);
+  }, [courseId]);
+  const effectiveness = AdaptiveCycleEngine.measureEffectiveness({
     course: activeCourse,
     profile,
     skills,
     skillScores: scores,
     roadmap: path,
+    locale: language,
   });
   const completed = new Set(profile?.completedLessonIds);
   const evaluated = (mathPilot ? path?.nodes.flatMap((node) =>
     node.mastery?.answered && !node.isOptional ? [{
-      id: node.id, name: node.title, score: Math.round(100 * node.mastery.correct / node.mastery.answered),
+      id: node.id, name: getLocalizedNodeTitle(node, language), score: Math.round(100 * node.mastery.correct / node.mastery.answered),
     }] : []) ?? [] : skills.flatMap((skill) =>
-    scores[skill.id] ? [{ ...skill, score: scores[skill.id].score }] : [])).sort((a, b) => b.score - a.score);
+    scores[skill.id] ? [{ ...skill, name: getLocalizedSkillName(skill, language), score: scores[skill.id].score }] : [])).sort((a, b) => b.score - a.score);
   const achievements = getLearningAchievements(completed.size, profile?.streakDays ?? 0);
 
   return (
@@ -87,16 +90,16 @@ export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeM
         }
       />
 
-      <div className="grid grid-cols-2 gap-2 sm:gap-4 xl:grid-cols-4">
-        <Stat icon={Clock} tone="bg-indigo-50 text-brand" label={t('progress.studyTime')} value={totals ? t('dynamic.minutes', { count: totals.minutes }) : '—'} index={0} />
-        <Stat icon={BookOpenCheck} tone="bg-sand text-emerald-800 dark:text-emerald-300" label={t('progress.completedLessons')} value={String(completed.size)} index={1} />
-        <Stat icon={Flame} tone="bg-amber-50 text-amber-600" label={t('progress.streak')} value={t('dynamic.days', { count: profile?.streakDays ?? 0 })} index={2} />
-        <Stat icon={Zap} tone="bg-sky-50 text-path" label={t('progress.xp')} value={String(profile?.xp ?? 0)} index={3} />
+      <div className="grid grid-cols-2 gap-4 xl:grid-cols-4">
+        <Stat icon={Clock} tone="bg-[var(--status-blue-bg)] text-[var(--status-blue-fg)]" label={t('progress.studyTime')} value={totals ? t('dynamic.minutes', { count: totals.minutes }) : '—'} index={0} />
+        <Stat icon={BookOpenCheck} tone="bg-[var(--status-emerald-bg)] text-[var(--status-emerald-fg)]" label={t('progress.completedLessons')} value={String(completed.size)} index={1} />
+        <Stat icon={Flame} tone="bg-[var(--status-amber-bg)] text-[var(--status-amber-fg)]" label={t('progress.streak')} value={t('dynamic.days', { count: profile?.streakDays ?? 0 })} index={2} />
+        <Stat icon={Zap} tone="bg-[var(--status-teal-bg)] text-[var(--status-teal-fg)]" label={t('progress.xp')} value={String(profile?.xp ?? 0)} index={3} />
       </div>
 
       {/* ADAPTIVE CYCLE EFFECTIVENESS & COMPETITIVE ADVANTAGE */}
-      {effectiveness && <section aria-labelledby="adaptive-effectiveness-heading" className="min-w-0">
-        <Card className="fade-up stagger-2 space-y-5" padding="md">
+      {effectiveness && <section aria-labelledby="adaptive-effectiveness-heading" className="grid gap-5 lg:grid-cols-12">
+        <Card className="fade-up stagger-2 space-y-5 lg:col-span-7" padding="md">
           <div className="flex flex-wrap items-start justify-between gap-2">
             <div className="space-y-1">
               <span className="highlight">
@@ -119,12 +122,14 @@ export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeM
             <div className="rounded-2xl border border-hairline bg-canvas/60 p-3">
               <p className="text-[11px] font-bold text-slatefine">{t('adaptive.baselineScore')} → {t('adaptive.currentScore')}</p>
               <p className="mt-1 font-mono text-base font-extrabold text-ink">
-                {effectiveness.baselineScore}% → {effectiveness.currentScore}%
+                {effectiveness.hasDiagnosticBaseline
+                  ? `${effectiveness.baselineScore}% → ${effectiveness.currentScore}%`
+                  : t('adaptive.diagnosticNotTaken')}
               </p>
             </div>
             <div className="rounded-2xl border border-hairline bg-canvas/60 p-3">
               <p className="text-[11px] font-bold text-slatefine">{t('adaptive.gapsClosed')}</p>
-              <p className="mt-1 font-mono text-base font-extrabold text-emerald-800 dark:text-emerald-300">
+              <p className="mt-1 font-mono text-base font-extrabold text-mint">
                 {effectiveness.closedGapsCount} / {effectiveness.detectedGapsCount}
               </p>
             </div>
@@ -167,7 +172,7 @@ export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeM
                       <span className="font-extrabold text-ink">{item.skillName}</span>
                       <div className="flex items-center gap-2">
                         {item.delta > 0 && (
-                          <span className="inline-flex items-center gap-0.5 font-mono font-bold text-emerald-800 dark:text-emerald-300">
+                          <span className="inline-flex items-center gap-0.5 font-mono font-bold text-mint">
                             <TrendingUp aria-hidden="true" className="size-3" />+{item.delta}%
                           </span>
                         )}
@@ -187,7 +192,35 @@ export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeM
           )}
         </Card>
 
+        <Card className="fade-up stagger-3 flex flex-col justify-between space-y-4 lg:col-span-5" padding="md">
+          <div className="space-y-1">
+            <span className="highlight">
+              <Sparkles aria-hidden="true" className="size-3.5 text-brand" />
+              {t('adaptive.bilimyolLabel')}
+            </span>
+            <h2 className="heading text-lg font-extrabold">{t('adaptive.advantageTitle')}</h2>
+          </div>
 
+          <ul className="space-y-2.5">
+            {[
+              { trad: t('adaptive.advPlanTraditional'), smart: t('adaptive.advPlanBilimyol') },
+              { trad: t('adaptive.advDynamicTraditional'), smart: t('adaptive.advDynamicBilimyol') },
+              { trad: t('adaptive.advXaiTraditional'), smart: t('adaptive.advXaiBilimyol') },
+              { trad: t('adaptive.advMeasureTraditional'), smart: t('adaptive.advMeasureBilimyol') },
+            ].map((row) => (
+              <li key={row.smart} className="rounded-2xl border border-hairline bg-canvas/60 p-3 text-xs space-y-1.5">
+                <p className="flex items-start gap-2 text-slatefine">
+                  <XCircle aria-hidden="true" className="mt-0.5 size-3.5 shrink-0 text-coral" />
+                  <span><strong className="font-bold">{t('adaptive.traditionalLabel')}:</strong> {row.trad}</span>
+                </p>
+                <p className="flex items-start gap-2 font-semibold text-ink">
+                  <CheckCircle2 aria-hidden="true" className="mt-0.5 size-3.5 shrink-0 text-mint" />
+                  <span><strong className="font-bold text-mint">{t('adaptive.bilimyolLabel')}:</strong> {row.smart}</span>
+                </p>
+              </li>
+            ))}
+          </ul>
+        </Card>
       </section>}
 
       <div className="grid gap-5 xl:grid-cols-[minmax(0,1fr)_minmax(16rem,21rem)]">
@@ -204,6 +237,7 @@ export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeM
                 <Button
                   key={days}
                   size="sm"
+                  className="min-h-11"
                   variant={period === days ? 'primary' : 'ghost'}
                   aria-pressed={period === days}
                   onClick={() => setPeriod(days)}
@@ -230,7 +264,7 @@ export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeM
           </div>
           {accuracy == null ? (
             <p className="text-sm leading-relaxed text-slatefine">
-              {totals ? t('progress.noAttempts') : 'Hisoblanmoqda…'}
+              {totals ? t('progress.noAttempts') : t('progress.calculating')}
             </p>
           ) : (
             <div className="space-y-3">
@@ -262,10 +296,10 @@ export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeM
                 return (
                   <li key={course.id} className="space-y-2.5 rounded-2xl border border-hairline bg-canvas/70 p-4">
                     <div className="flex flex-wrap justify-between gap-2 text-sm">
-                      <strong className="heading font-extrabold">{course.title}</strong>
+                      <strong className="heading font-extrabold">{getLocalizedCourseTitle(course, language)}</strong>
                       {course.lessons.length > 0 && (
                         <Badge variant="indigo" size="sm">
-                          {lessonCount} / {course.lessons.length}{t('courses.lesson')}</Badge>
+                          {lessonCount} / {course.lessons.length}{' '}{t('courses.lesson')}</Badge>
                       )}
                     </div>
                     {scored ? (
@@ -329,56 +363,27 @@ export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeM
                 <span
                   className={
                     'grid size-11 place-items-center rounded-2xl ' +
-                    (earned ? 'bg-amber-50 text-amber-600' : 'bg-slate-100 text-faint')
+                    (earned
+                      ? 'bg-[var(--status-amber-bg)] text-[var(--status-amber-fg)]'
+                      : 'bg-sand text-slatefine')
                   }
                 >
                   <Trophy aria-hidden="true" className="size-5" />
                 </span>
                 <Badge variant={earned ? 'emerald' : 'slate'} size="sm">
-                  {earned ? 'Erişildi' : t('progress.locked')}
+                  {earned ? t('progress.earned') : t('progress.locked')}
                 </Badge>
               </div>
               <div>
                 <h3 className="heading font-extrabold">{t(title)}</h3>
                 <p className="mt-1 text-xs text-slatefine">
-                  {t(description)} · {earned ? 'Erişildi' : t('progress.locked')}
+                  {t(description)} · {earned ? t('progress.earned') : t('progress.locked')}
                 </p>
               </div>
             </Card>
           ))}
         </div>
       </section>
-      {effectiveness && (
-        <section className="space-y-4 border-t border-hairline pt-5" aria-labelledby="course-comparison-heading">
-          <div className="space-y-1">
-            <span className="highlight">
-              <Sparkles aria-hidden="true" className="size-3.5 text-brand" />
-              {t('adaptive.bilimyolLabel')}
-            </span>
-            <h2 id="course-comparison-heading" className="heading text-lg font-extrabold">{t('adaptive.advantageTitle')}</h2>
-          </div>
-
-          <ul className="grid gap-x-6 sm:grid-cols-2">
-            {[
-              { trad: t('adaptive.advPlanTraditional'), smart: t('adaptive.advPlanBilimyol') },
-              { trad: t('adaptive.advDynamicTraditional'), smart: t('adaptive.advDynamicBilimyol') },
-              { trad: t('adaptive.advXaiTraditional'), smart: t('adaptive.advXaiBilimyol') },
-              { trad: t('adaptive.advMeasureTraditional'), smart: t('adaptive.advMeasureBilimyol') },
-            ].map((row) => (
-              <li key={row.smart} className="border-b border-hairline py-3 text-sm space-y-1.5">
-                <p className="flex items-start gap-2 text-slatefine">
-                  <XCircle aria-hidden="true" className="mt-0.5 size-3.5 shrink-0 text-coral" />
-                  <span><strong className="font-bold">{t('adaptive.traditionalLabel')}:</strong> {row.trad}</span>
-                </p>
-                <p className="flex items-start gap-2 font-semibold text-ink">
-                  <CheckCircle2 aria-hidden="true" className="mt-0.5 size-3.5 shrink-0 text-emerald-800 dark:text-emerald-300" />
-                  <span><strong className="font-bold text-emerald-800 dark:text-emerald-300">{t('adaptive.bilimyolLabel')}:</strong> {row.smart}</span>
-                </p>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
     </div>
   );
 }
@@ -388,13 +393,13 @@ function Stat({ icon: Icon, tone, value, label, index }: { icon: LucideIcon; ton
     <Card
       padding="sm"
       style={{ animationDelay: `${index * 70}ms` }}
-      className="fade-up flex min-w-0 flex-wrap items-center gap-3"
+      className="fade-up edtech-card-hover min-w-0 space-y-3"
     >
       <span className={`grid size-11 place-items-center rounded-2xl ${tone}`}>
         <Icon aria-hidden="true" className="size-5" />
       </span>
       <div>
-        <p className="heading font-mono text-xl font-bold tabular-nums sm:text-2xl">{value}</p>
+        <p className="heading text-xl font-extrabold sm:text-2xl">{value}</p>
         <p className="mt-0.5 text-xs font-bold text-slatefine">{label}</p>
       </div>
     </Card>

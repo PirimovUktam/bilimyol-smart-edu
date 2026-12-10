@@ -47,7 +47,7 @@ void main() {
       expect(response.isDeterministicFallback, isTrue);
     });
 
-    test('generates structured lesson using gemini-3.6-flash configuration', () async {
+    test('generates structured lesson using honest deterministic-fallback identity in demo mode', () async {
       final aiService = DemoAITutorService();
 
       const request = GenerateLessonRequest(
@@ -62,7 +62,12 @@ void main() {
 
       expect(response.lessonId, isNotEmpty);
       expect(response.title, contains('Çiziqli funksiyalar'));
-      expect(response.model, equals('gemini-3.6-flash'));
+      expect(response.isAiGenerated, isFalse);
+      expect(response.isFallback, isTrue);
+      expect(response.isDeterministicFallback, isTrue);
+      expect(response.provider, equals('deterministic-fallback'));
+      expect(response.model, equals('deterministic-fallback'));
+      expect(response.errorCategory, equals('demo'));
       expect(response.estimatedMinutes, equals(15));
     });
 

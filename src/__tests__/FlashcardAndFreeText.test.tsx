@@ -7,19 +7,18 @@ import {
 import { InMemoryLearnerRepository } from '@/data/repositories/InMemoryLearnerRepository';
 import { SubmitLessonAnswerUseCase } from '@/domain/usecases/SubmitLessonAnswerUseCase';
 import { SEED_LESSONS } from '@/data/datasources/lessons';
-import {
-  FlashcardDeck,
-  markDeckCardRemembered,
-  requeueDeckCard,
-} from '@/features/lesson/FlashcardDeck';
+import { FlashcardDeck } from '@/features/lesson/FlashcardDeck';
+import { markDeckCardRemembered, requeueDeckCard } from '@/features/lesson/flashcardDeckQueue';
 import type { LessonFlashcard } from '@/domain/entities/Lesson';
 
 describe('Free-text normalization & matching', () => {
-  it('normalizes whitespace, curly and Uzbek apostrophes, casing, and trailing punctuation', () => {
+  it('normalizes whitespace, curly and Uzbek apostrophes, casing, and trailing/internal clause punctuation', () => {
     expect(normalizeFreeTextAnswer("  I’m   Sam! ")).toBe("i'm sam");
     expect(normalizeFreeTextAnswer("I\u02BCm Sam")).toBe("i'm sam");
     expect(normalizeFreeTextAnswer("I\u02BBm Sam")).toBe("i'm sam");
     expect(normalizeFreeTextAnswer("MY NAME IS SAM.")).toBe('my name is sam');
+    expect(normalizeFreeTextAnswer("I'm Sam. Nice to meet you!")).toBe("i'm sam nice to meet you");
+    expect(normalizeFreeTextAnswer('14:30')).toBe('14:30');
     expect(normalizeFreeTextAnswer('   ')).toBe('');
   });
 
@@ -95,7 +94,6 @@ describe('InMemoryLearnerRepository free-text grading, retries & persistence', (
       questionId: question.id,
       selectedIndex: 0,
       selectedAnswer: 'Sam',
-      timeSpentSeconds: 3,
       language: 'uz',
     });
     expect(directWrong.isCorrect).toBe(false);
@@ -107,7 +105,6 @@ describe('InMemoryLearnerRepository free-text grading, retries & persistence', (
       questionId: question.id,
       selectedIndex: 0,
       selectedAnswer: 'Sam',
-      timeSpentSeconds: 3,
       language: 'uz',
     });
     expect(directRepeatWrong.isCorrect).toBe(false);
@@ -122,7 +119,6 @@ describe('InMemoryLearnerRepository free-text grading, retries & persistence', (
       questionId: question.id,
       selectedIndex: 0,
       selectedAnswer: "I'm Sam",
-      timeSpentSeconds: 3,
       language: 'uz',
     });
     expect(directCorrect.isCorrect).toBe(true);
@@ -135,7 +131,8 @@ describe('InMemoryLearnerRepository free-text grading, retries & persistence', (
     const profile = await reloaded.getProfile();
     expect(profile.completedLessonIds).toContain('lesson_eng_starter');
     expect(profile.xp).toBeGreaterThanOrEqual(22);
-    expect(profile.scoresByCourse['course_eng_01']?.['skill_eng_vocab']?.score).toBe(100);
+    expect(profile.scoresByCourse['course_eng_01']?.['skill_eng_vocab']?.score).toBe(51);
+    expect(profile.scoresByCourse['course_eng_01']?.['skill_eng_vocab']?.masteryLevel).toBe('developing');
     expect(profile.scoresByCourse['course_math_01']).toBeUndefined();
   });
 });
@@ -186,5 +183,13 @@ describe('FlashcardDeck state & SSR rendering', () => {
     expect(html).toContain('Talaffuzni tinglaş');
     expect(html).not.toContain('Ismingiz nima?');
     expect(html).not.toContain('Eslab qoldim');
+  });
+
+  it('hides English pronunciation audio and front text before reveal in Uz → En mode', () => {
+    const html = renderToStaticMarkup(<FlashcardDeck cards={sampleCards} initialMode="uz_to_en" />);
+    expect(html).toContain('Ismingiz nima?');
+    expect(html).toContain('Javobni köriş');
+    expect(html).not.toContain('Talaffuzni tinglaş');
+    expect(html).not.toContain("What&#x27;s your name?");
   });
 });

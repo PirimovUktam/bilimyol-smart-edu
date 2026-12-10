@@ -362,25 +362,35 @@ for (const { lvl, doc } of loadedLevels) {
       doc.lessonsOrder[0] === 'lesson_eng_listening_01',
       'course_eng_01 lessonsOrder[0] must be lesson_eng_listening_01',
     );
-    const openableRichNode = doc.roadmapNodes.find(
-      (n) => n.prerequisites.length === 0 && n.hasRichExercise && n.nodeKind === 'lesson',
+    const entryNodes = doc.roadmapNodes.filter((n) => n.prerequisites.length === 0);
+    assert(
+      entryNodes.length === 1 &&
+        entryNodes[0].id === 'node_eng_a1_m1_greetings' &&
+        entryNodes[0].hasRichExercise &&
+        entryNodes[0].nodeKind === 'lesson',
+      'Expected exactly 1 entry-openable A1 node (node_eng_a1_m1_greetings)',
     );
-    assert(Boolean(openableRichNode), 'Expected at least 1 entry-openable A1 rich exercise node');
-
-    const openableCheckpoint = doc.roadmapNodes.find(
-      (n) => n.prerequisites.length === 0 && n.nodeKind === 'unit_checkpoint' && n.isCheckpoint,
-    );
-    assert(Boolean(openableCheckpoint), 'Expected at least 1 entry-openable A1 unit_checkpoint node');
-
-    const openableSpeaking = doc.roadmapNodes.find(
-      (n) => n.prerequisites.length === 0 && n.taskKind === 'speaking_prompt',
-    );
-    assert(Boolean(openableSpeaking), 'Expected at least 1 entry-openable A1 speaking_prompt node');
 
     const lockedCheckpoints = doc.roadmapNodes.filter(
       (n) => n.prerequisites.length > 0 && (n.nodeKind === 'unit_checkpoint' || n.nodeKind === 'level_assessment'),
     );
-    assert(lockedCheckpoints.length >= 4, 'Expected A1 Unit 2-4 checkpoints and A1 exit gated by prerequisites');
+    assert(lockedCheckpoints.length === 5, 'Expected all 5 A1 Unit 1-4 checkpoints and A1 exit gated by prerequisites');
+
+    const a1NodeMap = new Map(doc.roadmapNodes.map((n) => [n.id, n]));
+    const ancestors = new Set();
+    const stack = [...(a1NodeMap.get('node_eng_a1_exit')?.prerequisites ?? [])];
+    while (stack.length > 0) {
+      const cur = stack.pop();
+      if (!cur || ancestors.has(cur)) continue;
+      ancestors.add(cur);
+      for (const p of a1NodeMap.get(cur)?.prerequisites ?? []) {
+        stack.push(p);
+      }
+    }
+    assert(
+      ancestors.size === 14,
+      `Expected node_eng_a1_exit to require all 14 prior A1 nodes transitively, got ${ancestors.size}`,
+    );
 
     const starterLesson = doc.lessons.find((l) => l.id === 'lesson_eng_starter');
     const starterQuiz = starterLesson?.steps?.find(
@@ -515,7 +525,7 @@ if (fs.existsSync(placementPath)) {
     if (q.skillId === 'skill_eng_listening') {
       assert(Boolean(q.media), `${q.id}: listening placement item requires media`);
       if (q.media) {
-        const expectedSource = `/lesson-media/english/placement/${q.id}.wav`;
+        const expectedSource = `/lesson-media/english/placement/${q.id}.m4a`;
         assert(q.media.source === expectedSource, `${q.id}: media.source '${q.media.source}' !== '${expectedSource}'`);
         const manifestAudio = placementAudioBySource.get(q.media.source);
         assert(Boolean(manifestAudio), `${q.id}: media.source '${q.media.source}' missing from placement-media.json`);
@@ -550,6 +560,110 @@ if (fs.existsSync(placementPath)) {
     );
   }
   assert(distinctCorrectIndices.size >= 3, `placement-questions.json correctIndex must span >= 3 positions, got ${distinctCorrectIndices.size}`);
+}
+
+// 6. W2-B1 Gate: Uzbek prose presence on all levels (including B1) & clean sentence_order tokens
+const untranslatedEnglishLeadRe =
+  /^(Travel Logistics|Unit \d+ Checkpoint|Work, Study|Sequential Storytelling|Discussions, Advice|B1 Integrated|You learn how|Verify your|Read an official|Audit a museum|Complete the B1|Correct!\s+[A-Z]|Listen to the |Read the short |Write a \d|Compare two |Choose the correct )/i;
+const uzbekLexicalRe =
+  /\b(va|uchun|bilan|qoida|qoidasi|dars|mashq|savol|savoli|javob|agar|hamda|yoki|bo‘yicha|qanday|to‘g‘ri|shakli|zamon|gap|mavzu|vazifa|maqsad|sinov|sinovi|bo‘lim|modul|o‘zgarish|sayohat|hikoya|qaror|tushunish|muhokama|tinglang|tinglash|o‘qing|o‘qish|tanlang|tanlash|asosiy|tushuncha|iboralarni|eslab|kun|vaqt|vaqtiga|vaqtini|salomlashish|suhbat|suhbati|suhbatni|kartochkalari|namunasini|namunasi|kundalik|hayot|misol|misoli|misolni|joylashuv|yakuni|yakuniy|yakunlash|matn|matndagi|yozma|nutq|ibora|so‘z|fe’l|olmosh|artikl|predlog|predlogi|bog‘lovchi|tartib|jadval|xona|xonadagi|narx|narxi|xarid|reja|e’lon|vokzal|aeroport|mehmonxona|muzey|jamoa|tavsiya|natija|sabab|holat|shart|kerak|mumkin|bo‘ladi|ishlatiladi|anglatadi|bildiradi|ifodalaydi|ko‘rsatadi|berilgan|tuziladi|mos|aniq|aniqlang|qadamli|tanishtiruv|formulasi|maktabdagi|odatlar|grammatika|grammatik|buyumlarni|topamiz|avtobus|xatoni|tuzatish|bilimingizni|tekshiring|qisqa|xabar|xabari|tuzilishi|uchrashuv|yozish|yozuv|tayyorgarlik|rahmat|degani|usul|usuli|soat|chorak|yarim|kechqurun|yashil|orqasida|chegirma|qabulxona|tasdiqlaydi)\b|[‘’]|o‘|g‘/i;
+
+const normalizeUzForLexical = (s) =>
+  String(s ?? '')
+    .normalize('NFC')
+    .replace(/ö/g, 'o‘')
+    .replace(/Ö/g, 'O‘')
+    .replace(/ğ/g, 'g‘')
+    .replace(/Ğ/g, 'G‘')
+    .replace(/ş/g, 'sh')
+    .replace(/Ş/g, 'Sh')
+    .replace(/ç/g, 'ch')
+    .replace(/Ç/g, 'Ch');
+const hasUzbekLexical = (s) => uzbekLexicalRe.test(normalizeUzForLexical(s));
+
+for (const { lvl, doc } of loadedLevels) {
+  for (const lesson of doc.lessons) {
+    assert(
+      !untranslatedEnglishLeadRe.test(lesson.title ?? '') && hasUzbekLexical(lesson.title),
+      `${lvl}:${lesson.id} title missing Uzbek localization`,
+    );
+    assert(
+      !untranslatedEnglishLeadRe.test(lesson.summary ?? '') && hasUzbekLexical(lesson.summary),
+      `${lvl}:${lesson.id} summary missing Uzbek localization`,
+    );
+    for (const step of lesson.steps) {
+      assert(
+        !untranslatedEnglishLeadRe.test(step.title ?? '') && hasUzbekLexical(step.title),
+        `${lvl}:${lesson.id}.${step.id} step title missing Uzbek localization`,
+      );
+      assert(
+        !untranslatedEnglishLeadRe.test(step.content ?? '') && hasUzbekLexical(step.content),
+        `${lvl}:${lesson.id}.${step.id} step content missing Uzbek localization`,
+      );
+    }
+    const qs = [
+      ...lesson.steps.map((s) => s.interactiveQuestion).filter(Boolean),
+      lesson.reinforcementExercise,
+      lesson.alternateExercise,
+    ].filter(Boolean);
+    for (const q of qs) {
+      assert(
+        !untranslatedEnglishLeadRe.test(q.explanation ?? '') && hasUzbekLexical(q.explanation),
+        `${lvl}:${q.id} explanation missing Uzbek localization`,
+      );
+      if (q.questionType === 'sentence_order') {
+        for (const tok of q.orderedTokens ?? []) {
+          assert(!/[.!?,]$/.test(tok), `${lvl}:${q.id} sentence_order token '${tok}' ends with punctuation spoiler`);
+        }
+      }
+      if (Array.isArray(q.optionsRu) && q.optionsRu.length > 0) {
+        assert(
+          q.optionsRu.length === (q.options ?? []).length,
+          `${lvl}:${q.id} optionsRu length must match options length`,
+        );
+      }
+      if (Array.isArray(q.dialogueContextRu) && q.dialogueContextRu.length > 0) {
+        assert(
+          q.dialogueContextRu.length === (q.dialogueContext ?? []).length,
+          `${lvl}:${q.id} dialogueContextRu length must match dialogueContext length`,
+        );
+      }
+      if (Array.isArray(q.options) && q.options.some((o) => uzbekLexicalRe.test(o))) {
+        assert(
+          Array.isArray(q.optionsRu) && q.optionsRu.length === q.options.length && q.optionsRu.every((r) => Boolean(r?.trim())),
+          `${lvl}:${q.id} options contain Uzbek prose without complete optionsRu`,
+        );
+      }
+      if (Array.isArray(q.matchPairs) && q.matchPairs.some((mp) => uzbekLexicalRe.test(mp.right ?? ''))) {
+        assert(
+          q.matchPairs.every((mp) => Boolean(mp.rightRu?.trim())),
+          `${lvl}:${q.id} matchPairs.right contains Uzbek prose without rightRu`,
+        );
+      }
+      if (Array.isArray(q.dialogueContext) && q.dialogueContext.some((ln) => uzbekLexicalRe.test(ln))) {
+        assert(
+          Array.isArray(q.dialogueContextRu) &&
+            q.dialogueContextRu.length === q.dialogueContext.length &&
+            q.dialogueContextRu.every((r) => Boolean(r?.trim())),
+          `${lvl}:${q.id} dialogueContext contains Uzbek prose without dialogueContextRu`,
+        );
+      }
+    }
+    for (const step of lesson.steps) {
+      if (Array.isArray(step.highlightNotes) && step.highlightNotes.length > 0) {
+        assert(
+          Array.isArray(step.highlightNotesRu) &&
+            step.highlightNotesRu.length === step.highlightNotes.length &&
+            step.highlightNotesRu.every((n) => Boolean(n?.trim())),
+          `${lvl}:${lesson.id}.${step.id} missing highlightNotesRu matching highlightNotes`,
+        );
+      }
+      for (const card of step.flashcards ?? []) {
+        assert(Boolean(card.ipaAmE?.trim()), `${lvl}:${card.id} missing GenAm ipaAmE`);
+        assert(!String(card.ipaAmE ?? '').includes('ɒ'), `${lvl}:${card.id} ipaAmE contains BrE vowel ɒ: ${card.ipaAmE}`);
+      }
+    }
+  }
 }
 
 if (errors.length > 0) {

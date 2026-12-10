@@ -51,13 +51,13 @@ void main() {
       final useCase = SubmitReinforcementUseCase(learnerRepo, lessonRepo);
       final lesson = seedLessons['lesson_math_functions_01']!;
 
-      // Answer correctly: Option '8' (index 1)
+      // Answer correctly using the permuted correctIndex for Option '8'
       final result = await useCase.execute(
         courseId: 'course_math_01',
         skillId: 'skill_math_functions',
         reinforcementNodeId: 'reinf_node_math_func',
         reinforcementQuestion: lesson.reinforcementExercise,
-        selectedIndex: 1,
+        selectedIndex: lesson.reinforcementExercise.correctIndex,
       );
 
       expect(result.isCorrect, isTrue);
@@ -89,13 +89,16 @@ void main() {
       final useCase = SubmitReinforcementUseCase(learnerRepo, lessonRepo);
       final lesson = seedLessons['lesson_math_functions_01']!;
 
-      // Wrong answer (correctIndex is 1, pick 0)
+      // Wrong answer (pick an option index distinct from correctIndex)
+      final wrongIdx =
+          (lesson.reinforcementExercise.correctIndex + 1) %
+          lesson.reinforcementExercise.options.length;
       final result = await useCase.execute(
         courseId: 'course_math_01',
         skillId: 'skill_math_functions',
         reinforcementNodeId: 'reinf_node_math_func',
         reinforcementQuestion: lesson.reinforcementExercise,
-        selectedIndex: 0,
+        selectedIndex: wrongIdx,
       );
 
       final updatedProfile = await learnerRepo.getProfile();

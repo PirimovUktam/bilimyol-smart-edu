@@ -23,23 +23,36 @@ class WordMatchPair {
   final String id;
   final String left;
   final String right;
+  final String? rightRu;
 
   const WordMatchPair({
     required this.id,
     required this.left,
     required this.right,
+    this.rightRu,
   });
+
+  String localizedRight(String uiLocale) {
+    if (uiLocale == 'ru') {
+      final ru = rightRu?.trim();
+      if (ru != null && ru.isNotEmpty) return ru;
+    }
+    return right;
+  }
 
   Map<String, dynamic> toJson() => {
     'id': id,
     'left': left,
     'right': right,
+    if (rightRu != null && rightRu!.trim().isNotEmpty) 'rightRu': rightRu,
   };
 
   factory WordMatchPair.fromJson(Map<String, dynamic> json) => WordMatchPair(
     id: (json['id'] as String?)?.trim() ?? '',
     left: (json['left'] as String?)?.trim() ?? '',
     right: (json['right'] as String?)?.trim() ?? '',
+    rightRu: (json['rightRu'] as String?)?.trim() ??
+        (json['right_ru'] as String?)?.trim(),
   );
 }
 
@@ -117,15 +130,79 @@ String normalizeTextAnswer(String input, {bool uzbek = false}) {
       .replaceAll('\u00b4', "'")
       .replaceAll('`', "'")
       .replaceAll(',', ' ')
+      .replaceAll(RegExp(r'[.!?;]+(?=\s|$)'), ' ')
       .replaceAll(RegExp(r'\s+'), ' ')
       .toLowerCase()
-      .replaceAll(RegExp(r'[.!?]+$'), '')
+      .replaceAll(RegExp(r'[.!?;]+$'), '')
       .trim();
   return value;
 }
 
+String normalizeCodeExactAnswer(String input) {
+  final trimmed = input.trim();
+  if (trimmed.isEmpty) return '';
+  return trimmed
+      .replaceAll('\u2019', "'")
+      .replaceAll('\u2018', "'")
+      .replaceAll('\u02bc', "'")
+      .replaceAll('\u02bb', "'")
+      .replaceAll('\u00b4', "'")
+      .replaceAll('`', "'")
+      .replaceAll('“', '"')
+      .replaceAll('”', '"')
+      .replaceAll(RegExp(r'\s*,\s*'), ', ')
+      .replaceAll(RegExp(r'\s+'), ' ')
+      .trim();
+}
+
+String normalizeNumericAnswer(String input) {
+  var cleaned = input
+      .trim()
+      .replaceAll('\u2212', '-')
+      .replaceAll('−', '-')
+      .replaceAll('–', '-')
+      .replaceAll('—', '-')
+      .replaceFirst(RegExp(r'^[a-zA-Z]\s*=\s*'), '')
+      .replaceAll(RegExp(r'\s+'), '')
+      .replaceFirstMapped(
+        RegExp(r'^([+-]?\d+),(\d+)$'),
+        (m) => '${m.group(1)}.${m.group(2)}',
+      );
+  if (cleaned.isEmpty) return '';
+  if (RegExp(r'^[+-]?\d+(?:\.\d+)?$').hasMatch(cleaned)) {
+    final val = double.tryParse(cleaned);
+    if (val != null && val.isFinite) {
+      final nonNegZero = val == 0 ? 0.0 : val;
+      if ((nonNegZero - nonNegZero.roundToDouble()).abs() < 1e-9) {
+        return nonNegZero.round().toString();
+      }
+      return nonNegZero.toString();
+    }
+  }
+  final fracMatch = RegExp(r'^([+-]?\d+)/([+-]?[1-9]\d*)$').firstMatch(cleaned);
+  if (fracMatch != null) {
+    final numVal = double.tryParse(fracMatch.group(1)!);
+    final denVal = double.tryParse(fracMatch.group(2)!);
+    if (numVal != null && denVal != null && denVal != 0) {
+      final ratio = numVal / denVal;
+      final roundedRatio = ratio == 0
+          ? 0.0
+          : ((ratio * 1e9).roundToDouble() / 1e9);
+      if (roundedRatio == 0) {
+        return '0';
+      }
+      if ((roundedRatio - roundedRatio.roundToDouble()).abs() < 1e-9) {
+        return roundedRatio.round().toString();
+      }
+      return roundedRatio.toString();
+    }
+  }
+  return cleaned.toLowerCase();
+}
+
 class Question {
   final String id;
+  final String? practiceItemId;
   final String courseId;
   final String skillId;
   final String? skillDomain;
@@ -135,13 +212,16 @@ class Question {
   final String text;
   final String? textRu;
   final String? contextSnippet;
+  final String? contextSnippetRu;
   final QuestionMode mode;
   final List<String> options;
+  final List<String> optionsRu;
   final int correctIndex;
   final List<String> acceptedAnswers;
   final String? blankTemplate;
   final String? sentenceWithError;
   final List<String> dialogueContext;
+  final List<String> dialogueContextRu;
   final List<WordMatchPair> matchPairs;
   final List<String> orderedTokens;
   final String? sampleResponse;
@@ -162,6 +242,7 @@ class Question {
 
   const Question({
     required this.id,
+    this.practiceItemId,
     required this.courseId,
     required this.skillId,
     this.skillDomain,
@@ -171,13 +252,16 @@ class Question {
     required this.text,
     this.textRu,
     this.contextSnippet,
+    this.contextSnippetRu,
     this.mode = QuestionMode.multipleChoice,
     this.options = const [],
+    this.optionsRu = const [],
     this.correctIndex = 0,
     this.acceptedAnswers = const [],
     this.blankTemplate,
     this.sentenceWithError,
     this.dialogueContext = const [],
+    this.dialogueContextRu = const [],
     this.matchPairs = const [],
     this.orderedTokens = const [],
     this.sampleResponse,
@@ -211,6 +295,27 @@ class Question {
       mode == QuestionMode.textInput || mode == QuestionMode.fillBlank;
 
   bool isTextAnswerCorrect(String input) {
+    if (evaluationMode == 'code_exact') {
+      final normalized = normalizeCodeExactAnswer(input);
+      if (normalized.isEmpty) return false;
+      return acceptedAnswers.any(
+        (candidate) => normalizeCodeExactAnswer(candidate) == normalized,
+      );
+    }
+    if (evaluationMode == 'numeric') {
+      final normalized = normalizeNumericAnswer(input);
+      if (normalized.isEmpty) return false;
+      final numInput = double.tryParse(normalized);
+      return acceptedAnswers.any((candidate) {
+        final normCand = normalizeNumericAnswer(candidate);
+        if (normCand.isEmpty) return false;
+        if (normCand == normalized) return true;
+        final numCand = double.tryParse(normCand);
+        return numInput != null &&
+            numCand != null &&
+            (numInput - numCand).abs() < 1e-9;
+      });
+    }
     final uzbek = courseId != 'course_eng_01';
     final normalized = normalizeTextAnswer(input, uzbek: uzbek);
     if (normalized.isEmpty) return false;
@@ -225,7 +330,10 @@ class Question {
     }
     for (final pair in matchPairs) {
       final selected = selectedRightByPairId[pair.id];
-      if (selected == null || selected.trim() != pair.right.trim()) {
+      if (selected == null) return false;
+      final normalizedSelected = normalizeTextAnswer(selected);
+      if (normalizedSelected.isEmpty ||
+          normalizedSelected != normalizeTextAnswer(pair.right)) {
         return false;
       }
     }
@@ -244,10 +352,13 @@ class Question {
       }
       if (exact) return true;
     }
-    if (acceptedAnswers.isNotEmpty) {
-      return isTextAnswerCorrect(submittedTokens.join(' '));
+    final joined = submittedTokens.join(' ');
+    if (acceptedAnswers.isNotEmpty && isTextAnswerCorrect(joined)) {
+      return true;
     }
-    return false;
+    final normalizedJoined = normalizeTextAnswer(joined);
+    return normalizedJoined.isNotEmpty &&
+        normalizedJoined == normalizeTextAnswer(orderedTokens.join(' '));
   }
 
   String localizedText(String uiLocale) {
@@ -256,6 +367,31 @@ class Question {
       if (ru != null && ru.isNotEmpty) return ru;
     }
     return text;
+  }
+
+  String? localizedContextSnippet(String uiLocale) {
+    if (uiLocale == 'ru') {
+      final ru = contextSnippetRu?.trim();
+      if (ru != null && ru.isNotEmpty) return ru;
+    }
+    final uz = contextSnippet?.trim();
+    return (uz != null && uz.isNotEmpty) ? uz : null;
+  }
+
+  List<String> localizedOptions(String uiLocale) {
+    if (uiLocale == 'ru' &&
+        optionsRu.length == options.length &&
+        optionsRu.every((o) => o.trim().isNotEmpty)) {
+      return optionsRu;
+    }
+    return options;
+  }
+
+  List<String> localizedDialogueContext(String uiLocale) {
+    if (uiLocale == 'ru' && dialogueContextRu.isNotEmpty) {
+      return dialogueContextRu;
+    }
+    return dialogueContext;
   }
 
   String localizedExplanation(String uiLocale) {
@@ -276,7 +412,15 @@ class Question {
   }
 
   String? localizedOptionFeedback(String option, String uiLocale) {
-    final entry = mistakeFeedbackByOption[option];
+    var key = option;
+    if (!mistakeFeedbackByOption.containsKey(key) &&
+        optionsRu.length == options.length) {
+      final ruIdx = optionsRu.indexOf(option);
+      if (ruIdx >= 0 && ruIdx < options.length) {
+        key = options[ruIdx];
+      }
+    }
+    final entry = mistakeFeedbackByOption[key];
     if (entry != null) {
       final localized = entry.localized(uiLocale).trim();
       if (localized.isNotEmpty) return localized;
@@ -304,13 +448,16 @@ class Question {
     String? text,
     String? textRu,
     String? contextSnippet,
+    String? contextSnippetRu,
     QuestionMode? mode,
     List<String>? options,
+    List<String>? optionsRu,
     int? correctIndex,
     List<String>? acceptedAnswers,
     String? blankTemplate,
     String? sentenceWithError,
     List<String>? dialogueContext,
+    List<String>? dialogueContextRu,
     List<WordMatchPair>? matchPairs,
     List<String>? orderedTokens,
     String? sampleResponse,
@@ -340,13 +487,16 @@ class Question {
       text: text ?? this.text,
       textRu: textRu ?? this.textRu,
       contextSnippet: contextSnippet ?? this.contextSnippet,
+      contextSnippetRu: contextSnippetRu ?? this.contextSnippetRu,
       mode: mode ?? this.mode,
       options: options ?? this.options,
+      optionsRu: optionsRu ?? this.optionsRu,
       correctIndex: correctIndex ?? this.correctIndex,
       acceptedAnswers: acceptedAnswers ?? this.acceptedAnswers,
       blankTemplate: blankTemplate ?? this.blankTemplate,
       sentenceWithError: sentenceWithError ?? this.sentenceWithError,
       dialogueContext: dialogueContext ?? this.dialogueContext,
+      dialogueContextRu: dialogueContextRu ?? this.dialogueContextRu,
       matchPairs: matchPairs ?? this.matchPairs,
       orderedTokens: orderedTokens ?? this.orderedTokens,
       sampleResponse: sampleResponse ?? this.sampleResponse,

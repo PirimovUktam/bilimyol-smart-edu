@@ -21,6 +21,12 @@ export interface FlashcardSrsEntry {
   nextReviewAt: string;
 }
 
+export interface CourseLearningPlan {
+  goal: OnboardingGoal;
+  dailyMinutes: DailyTimeCommitment;
+  initialLevel: InitialLevel;
+}
+
 export interface LearnerProfile {
   id: string;
   name: string;
@@ -33,6 +39,7 @@ export interface LearnerProfile {
   dailyMinutes: DailyTimeCommitment;
   initialLevel: InitialLevel;
   courseLevels?: Record<string, InitialLevel>;
+  courseLearningPlans?: Record<string, CourseLearningPlan>;
   xp: number;
   streakDays: number;
   lastActiveDate: string; // YYYY-MM-DD

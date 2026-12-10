@@ -1,6 +1,6 @@
 import logic from '../../../content/logic/published.json';
 import { LearningPathNode } from '@/domain/entities/LearningPathNode';
-import { ENGLISH_ALL_ROADMAP_NODES } from './english';
+import { ENGLISH_ALL_ROADMAP_NODES } from './english/roadmapNodes';
 
 export const SEED_ROADMAP_NODES: Record<string, LearningPathNode[]> = {
   course_math_01: [
@@ -9,7 +9,9 @@ export const SEED_ROADMAP_NODES: Record<string, LearningPathNode[]> = {
       courseId: 'course_math_01',
       skillId: 'skill_math_algebra',
       title: 'Algebra asoslari',
+      titleRu: 'Основы алгебры',
       description: 'Qisqa köpaytiriş formulalari va köphadlar ustida amallar.',
+      descriptionRu: 'Формулы сокращённого умножения и действия с многочленами.',
       prerequisites: [],
       requiredScore: 50,
       status: 'completed',
@@ -24,7 +26,9 @@ export const SEED_ROADMAP_NODES: Record<string, LearningPathNode[]> = {
       courseId: 'course_math_01',
       skillId: 'skill_math_equations',
       title: 'Tenglamalar',
+      titleRu: 'Уравнения',
       description: 'Çiziqli tenglamalarni yeçiş qoidalari.',
+      descriptionRu: 'Правила решения линейных уравнений.',
       prerequisites: ['node_math_alg'],
       requiredScore: 50,
       status: 'completed',
@@ -39,7 +43,9 @@ export const SEED_ROADMAP_NODES: Record<string, LearningPathNode[]> = {
       courseId: 'course_math_01',
       skillId: 'skill_math_functions',
       title: 'Funksiyalar',
+      titleRu: 'Функции',
       description: 'Funksiya tuşunçasi, argument va natijani topiş.',
+      descriptionRu: 'Понятие функции, аргумент и нахождение результата.',
       prerequisites: ['node_math_eq'],
       requiredScore: 50,
       status: 'reinforcement',
@@ -54,7 +60,9 @@ export const SEED_ROADMAP_NODES: Record<string, LearningPathNode[]> = {
       courseId: 'course_math_01',
       skillId: 'skill_math_graphs',
       title: 'Grafiklar',
+      titleRu: 'Графики',
       description: 'Koordinata öqlarida funksiya grafiklarini çiziş.',
+      descriptionRu: 'Построение графиков функций на координатных осях.',
       prerequisites: ['node_math_func'],
       requiredScore: 70,
       status: 'locked',

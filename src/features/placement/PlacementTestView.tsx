@@ -1,14 +1,17 @@
 import { useTranslation } from '@/core/locales/useTranslation';
 import { useEffect, useState } from 'react';
-import { ArrowRight, Check, ClipboardCheck, ShieldCheck } from 'lucide-react';
-import { useAuth } from '@/core/context/AuthContext';
+import { ArrowRight, Check, ClipboardCheck, ShieldCheck, Sparkles } from 'lucide-react';
+import { useAuth } from '@/core/context/useAuth';
 import { useCourseStore } from '@/app/store/useCourseStore';
 import { usePlacementStore } from '@/app/store/usePlacementStore';
+import { getLocalizedCourseTitle } from '@/domain/entities/Course';
+import { getLocalizedQuestionOptions } from '@/domain/entities/Question';
+import { getLocalizedSkillName } from '@/domain/entities/Skill';
 import { readApprovedLessonMedia } from '@/domain/entities/LessonMedia';
 import { Badge } from '@/presentation/components/Badge';
 import { Button } from '@/presentation/components/Button';
 import { Card } from '@/presentation/components/Card';
-import { Formula } from '@/presentation/components/LearningText';
+import { Formula, LearningText } from '@/presentation/components/LearningText';
 import { Modal } from '@/presentation/components/Modal';
 import { PageHeader } from '@/presentation/components/PageHeader';
 import { Progress } from '@/presentation/components/Progress';
@@ -30,13 +33,18 @@ export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning 
   const submitting = usePlacementStore((state) => state.isSubmitting);
   const loading = usePlacementStore((state) => state.isLoading);
   const error = usePlacementStore((state) => state.error);
+  const notice = usePlacementStore((state) => state.notice);
   const result = usePlacementStore((state) => state.assessmentResult);
+  const submissionsCount = usePlacementStore((state) => state.submissions.length);
   const canRetake = usePlacementStore((state) => state.canRetake);
   const [selection, setSelection] = useState<number | null>(null);
   const [confirm, setConfirm] = useState(false);
   const courseId = course?.id;
   const mathPilot = usesMathMastery(courseId);
   const finalQuestion = number >= total;
+  const hasUnsavedPlacementProgress = Boolean(
+    !result && question !== null && (submissionsCount > 0 || number > 1 || selection !== null),
+  );
   const init = (id: string, restart = false) => {
     setSelection(null);
     setConfirm(false);
@@ -45,8 +53,19 @@ export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning 
 
   useEffect(() => {
     if (courseId) init(courseId);
-    return () => usePlacementStore.getState().resetPlacement();
   }, [courseId]);
+
+  useEffect(() => {
+    if (!hasUnsavedPlacementProgress || typeof window === 'undefined') return;
+    const handleBeforeUnload = (event: BeforeUnloadEvent) => {
+      event.preventDefault();
+      event.returnValue = '';
+    };
+    window.addEventListener('beforeunload', handleBeforeUnload);
+    return () => {
+      window.removeEventListener('beforeunload', handleBeforeUnload);
+    };
+  }, [hasUnsavedPlacementProgress]);
 
   const submit = async () => {
     if (selection == null || submitting) return;
@@ -58,11 +77,11 @@ export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning 
   };
 
   return (
-    <div className="learning-page max-w-200! space-y-4">
+    <div className="learning-page max-w-200 space-y-6">
       <PageHeader
         title={t('assessment.initial')}
-        highlightWord="diagnostika"
-        eyebrow={course?.title ?? t('assessment.level')}
+        highlightWord={language === 'ru' ? 'диагностика' : 'diagnostika'}
+        eyebrow={course ? getLocalizedCourseTitle(course, language) : t('assessment.level')}
         description={t('assessment.optional')}
         action={course && !result ? <Button variant="outline" onClick={onStartLearning}>{t('assessment.lessonFirst')}</Button> : undefined}
       />
@@ -76,7 +95,7 @@ export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning 
       ) : result ? (
         <Card className="fade-up space-y-5" padding="md">
           <div className="flex items-center gap-3">
-            <span className="grid size-12 place-items-center rounded-2xl bg-emerald-50 text-mint">
+            <span className="grid size-12 place-items-center rounded-2xl bg-[var(--status-emerald-bg)] text-[var(--status-emerald-fg)]">
               <ClipboardCheck aria-hidden="true" className="size-7" />
             </span>
             <div>
@@ -85,17 +104,27 @@ export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning 
             </div>
           </div>
           <p className="text-sm font-semibold text-slatefine">
-            {result.submissions.filter((answer) => answer.isCorrect).length} / {result.submissions.length}{t('assessment.correctCount')}</p>
+            {result.submissions.filter((answer) => answer.isCorrect).length} / {result.submissions.length}{' '}{t('assessment.correctCount')}</p>
           {courseId === 'course_eng_01' && result.placementCefr && (
             <div className="space-y-2 rounded-2xl border border-brand/25 bg-sand/70 p-4">
               <div className="flex flex-wrap items-center gap-2">
                 <Badge variant="indigo" size="sm">
                   {t('assessment.cefrResultBadge', { level: result.placementCefr })}
                 </Badge>
+                {result.assessedCefr && result.unlockedCefrFloor && result.assessedCefr !== result.placementCefr && (
+                  <Badge variant="slate" size="sm">
+                    {t('assessment.reassessedCefrBadge', { level: result.assessedCefr })}
+                  </Badge>
+                )}
                 <Badge variant="amber" size="sm">
                   {t('path.deferredStageBadge')}
                 </Badge>
               </div>
+              {result.assessedCefr && result.unlockedCefrFloor && result.assessedCefr !== result.placementCefr && (
+                <p className="text-xs font-semibold text-graphite">
+                  {t('assessment.unlockedFloorNote', { floor: result.unlockedCefrFloor, assessed: result.assessedCefr })}
+                </p>
+              )}
               <p className="text-xs font-semibold text-ink">{t('assessment.cefrB2DeferredNote')}</p>
               <p className="flex items-start gap-1.5 text-xs text-slatefine">
                 <ShieldCheck aria-hidden="true" className="mt-0.5 size-4 shrink-0 text-brand" />
@@ -112,7 +141,10 @@ export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning 
                 <Progress
                   showLabel
                   value={score.score}
-                  ariaLabel={skills.find((skill) => skill.id === score.skillId)?.name ?? t('assessment.skill')}
+                  ariaLabel={(() => {
+                    const matched = skills.find((skill) => skill.id === score.skillId);
+                    return matched ? getLocalizedSkillName(matched, language) : t('assessment.skill');
+                  })()}
                   tone={score.score < 50 ? 'amber' : 'emerald'}
                 />
               </li>
@@ -124,6 +156,9 @@ export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning 
               <Button variant="outline" onClick={() => init(courseId, true)}>{t('assessment.retry')}</Button>
             )}
           </div>
+          {!canRetake && (
+            <p className="text-xs font-medium text-slatefine">{t('assessment.retakeCooldownNote')}</p>
+          )}
           {!!result.review?.length && (
             <details className="rounded-2xl border border-hairline bg-canvas/60 p-4">
               <summary className="cursor-pointer font-bold text-brand">{t('assessment.analysis')}</summary>
@@ -138,10 +173,16 @@ export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning 
                     <p className={'font-bold ' + (answer.isCorrect ? 'text-mint' : 'text-coral')}>
                       {answer.isCorrect ? t('assessment.correct') : t('assessment.wrongLabel')}
                     </p>
-                    <p className="break-words font-bold">{index + 1}. {reviewPrompt}</p>
-                    <p className="break-words">{t('assessment.youSelected')}{' '}{answer.selectedOption}</p>
-                    {!answer.isCorrect && <p className="break-words font-semibold text-mint">{t('assessment.rightAnswer')}{' '}{answer.correctOption}</p>}
-                    {reviewExplanation && <p className="break-words text-slatefine">{reviewExplanation}</p>}
+                    <div className="break-words font-bold">
+                      <LearningText text={`${index + 1}. ${reviewPrompt}`} />
+                    </div>
+                    <p className="break-words">{t('assessment.youSelected')}{' '}{language === 'ru' && answer.selectedOptionRu ? answer.selectedOptionRu : answer.selectedOption}</p>
+                    {!answer.isCorrect && <p className="break-words font-semibold text-mint">{t('assessment.rightAnswer')}{' '}{language === 'ru' && answer.correctOptionRu ? answer.correctOptionRu : answer.correctOption}</p>}
+                    {reviewExplanation && (
+                      <div className="break-words text-slatefine">
+                        <LearningText text={reviewExplanation} />
+                      </div>
+                    )}
                   </li>
                   );
                 })}
@@ -158,39 +199,38 @@ export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning 
         />
       ) : (
         <>
-          <div className="grid grid-cols-[auto_minmax(0,1fr)] items-center gap-4">
-            <span className="font-mono text-sm font-bold text-brand-dark">
+          <div className="flex items-center justify-between gap-2">
+            <span className="highlight">
+              <Sparkles aria-hidden="true" className="size-3.5" />
               {number} / {total}{' '}{t('assessment.question')}</span>
-            <Progress value={(100 * number) / total} ariaLabel={t('assessment.process')} size="sm" />
           </div>
+          <Progress value={(100 * number) / total} ariaLabel={t('assessment.process')} size="sm" />
           <Card className="fade-up space-y-5 p-5 sm:p-7">
             {(() => {
               const promptText = language === 'ru' && question.textRu ? question.textRu : question.text;
+              const contextSnippet =
+                language === 'ru' && question.contextSnippetRu
+                  ? question.contextSnippetRu
+                  : question.contextSnippet;
               const approvedMedia = question.media ? readApprovedLessonMedia(question.media) : undefined;
-              const localizedMedia = approvedMedia
-                ? {
-                    ...approvedMedia,
-                    title:
-                      (language === 'ru' ? approvedMedia.titleRu : approvedMedia.titleUz) ||
-                      approvedMedia.title,
-                  }
-                : undefined;
               return (
                 <>
-                  <h2 className="heading break-words text-xl font-extrabold sm:text-2xl">{promptText}</h2>
-                  {question.contextSnippet && (
-                    <p className="rounded-2xl bg-canvas p-4 text-sm leading-relaxed text-slatefine">{question.contextSnippet}</p>
+                  <div role="heading" aria-level={2} className="heading break-words text-xl font-extrabold sm:text-2xl">
+                    <LearningText text={promptText} />
+                  </div>
+                  {contextSnippet && (
+                    <p className="rounded-2xl bg-canvas p-4 text-sm leading-relaxed text-slatefine">{contextSnippet}</p>
                   )}
                   {question.formulaLatex && <Formula source={question.formulaLatex} display />}
-                  {localizedMedia && (
+                  {approvedMedia && (
                     <LessonMediaPlayer
                       key={question.id}
-                      media={localizedMedia}
+                      media={approvedMedia}
                       accountId={account?.id}
                       lessonId={`placement_${courseId}`}
                     />
                   )}
-                  {!localizedMedia && question.audioSimText && (
+                  {!approvedMedia && question.audioSimText && (
                     <AudioSimWave transcript={question.audioSimText} speakerName={question.audioSimSpeaker ?? t('assessment.audio')} />
                   )}
                 </>
@@ -198,7 +238,7 @@ export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning 
             })()}
             <fieldset className="space-y-2.5" disabled={submitting}>
               <legend className="sr-only">{t('assessment.options')}</legend>
-              {question.options.map((option, index) => (
+              {getLocalizedQuestionOptions(question, language).map((option, index) => (
                 <label
                   key={index}
                   className={
@@ -220,8 +260,13 @@ export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning 
                 </label>
               ))}
             </fieldset>
+            {notice && (
+              <p role="status" aria-live="polite" className="rounded-2xl border border-[var(--status-amber-border)] bg-[var(--status-amber-bg)] p-3.5 text-sm font-medium text-[var(--status-amber-fg)]">
+                {notice}
+              </p>
+            )}
             {error && (
-              <div role="alert" className="space-y-2 rounded-2xl bg-rose-50 p-3.5 text-sm text-coral">
+              <div role="alert" className="space-y-2 rounded-2xl border border-[var(--status-rose-border)] bg-[var(--status-rose-bg)] p-3.5 text-sm text-[var(--status-rose-fg)]">
                 <p>{error}</p>
                 <Button variant="ghost" size="sm" onClick={() => init(courseId)}>{t('assessment.reload')}</Button>
               </div>

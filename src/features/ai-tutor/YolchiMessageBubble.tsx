@@ -60,25 +60,25 @@ export const YolchiMessageBubble = memo(({
       >
         <header className="mb-1 flex items-center justify-between gap-3 text-[11px] font-bold">
           <span className={isYolchi ? 'text-brand-dark dark:text-sky-300' : 'text-purple-100'}>
-            {isYolchi ? 'Yölçi AI' : 'Siz'}
+            {isYolchi ? 'Yölçi AI' : t('tutor.you')}
           </span>
         </header>
 
-        {isYolchi && !isStreaming ? (
+        {isYolchi ? (
           <div className="text-sm leading-relaxed tracking-normal">
             <LearningText text={text} />
-          </div>
-        ) : (
-          <p className="whitespace-pre-wrap break-words text-sm leading-relaxed tracking-normal">
-            {text}
             {isStreaming && (
               <motion.span
                 animate={{ opacity: [0, 1, 0] }}
                 transition={{ repeat: Infinity, duration: 0.8, ease: 'easeInOut' }}
-                className="ml-1 inline-block h-3.5 w-1.5 translate-y-[2px] rounded-full bg-indigo-500"
+                className="ml-1 inline-block h-3.5 w-1.5 translate-y-[2px] rounded-full bg-brand"
               />
             )}
-          </p>
+          </div>
+        ) : (
+          <div className="text-sm leading-relaxed tracking-normal">
+            <LearningText text={text} />
+          </div>
         )}
 
         <div className="mt-1.5 flex items-center justify-between gap-2">
@@ -117,7 +117,7 @@ export const YolchiMessageBubble = memo(({
       {!isYolchi && (
         <div
           aria-hidden="true"
-          className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-slate-100 text-slate-600"
+          className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-sand text-slatefine"
         >
           <User size={18} />
         </div>
@@ -139,11 +139,11 @@ export const YolchiTypingIndicator = () => (
   >
     <div
       aria-hidden="true"
-      className="flex h-7 w-7 items-center justify-center rounded-lg bg-indigo-50 text-indigo-600"
+      className="flex h-7 w-7 items-center justify-center rounded-lg bg-[var(--status-blue-bg)] text-[var(--status-blue-fg)]"
     >
       <Bot size={14} />
     </div>
-    <div className="flex items-center gap-1.5 rounded-2xl bg-slate-100 px-3.5 py-2">
+    <div className="flex items-center gap-1.5 rounded-2xl bg-sand px-3.5 py-2">
       {[0, 0.18, 0.36].map((delay, index) => (
         <motion.span
           key={index}
@@ -154,7 +154,7 @@ export const YolchiTypingIndicator = () => (
             delay,
             ease: 'easeInOut',
           }}
-          className="h-1.5 w-1.5 rounded-full bg-indigo-500"
+          className="h-1.5 w-1.5 rounded-full bg-brand"
         />
       ))}
     </div>

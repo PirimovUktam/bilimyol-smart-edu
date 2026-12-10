@@ -1,6 +1,6 @@
 import { useCallback } from 'react';
 import { usePreferences } from '../preferences/preferences';
-import { message, type MessageKey } from './messages';
+import { isRussianLoaded, message, type MessageKey } from './messages';
 
 export function translate(key: MessageKey, values?: Record<string, string | number>) {
   return format(message(usePreferences.getState().language, key), values);
@@ -10,6 +10,11 @@ function format(text: string, values?: Record<string, string | number>) {
 }
 export function useTranslation() {
   const language = usePreferences((state) => state.language);
-  const t = useCallback((key: MessageKey, values?: Record<string, string | number>) => format(message(language, key), values), [language]);
+  const russianLoaded = usePreferences((state) => state.russianLoaded);
+  const catalogLanguage = language === 'ru' && (russianLoaded || isRussianLoaded()) ? 'ru' : 'uz';
+  const t = useCallback(
+    (key: MessageKey, values?: Record<string, string | number>) => format(message(catalogLanguage, key), values),
+    [catalogLanguage],
+  );
   return { language, t };
 }

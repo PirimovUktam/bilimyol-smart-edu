@@ -3,6 +3,7 @@ import json
 import math
 import re
 import struct
+import subprocess
 import sys
 import wave
 from pathlib import Path
@@ -11,7 +12,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CONTENT_DIR = ROOT / "content" / "english"
 LEVEL_ORDER = ["a1", "a2", "b1", "b2", "c1", "c2"]
 REQUIRED_LEVELS = ("a1", "a2", "b1")
-CANONICAL_PATH_RE = re.compile(r"^/lesson-media/english/(?:[a-z0-9_-]+/)*[a-z0-9_-]+\.(wav|png)$")
+CANONICAL_PATH_RE = re.compile(r"^/lesson-media/english/(?:[a-z0-9_-]+/)*[a-z0-9_-]+\.(m4a|wav|png)$")
 FORBIDDEN_SVG_TEXT_RE = re.compile(r"<(text|tspan|textPath)[\s>]", re.IGNORECASE)
 FORBIDDEN_PLACEHOLDER_RE = re.compile(r"\b(TBD|TODO|Lorem ipsum|Coming soon|Placeholder|Tez kunda)\b", re.IGNORECASE)
 FORBIDDEN_CERT_CLAIM_RE = re.compile(r"(Official CEFR Certificate|Rasmiy CEFR sertifikati\b(?!.*bermaydi))", re.IGNORECASE)
@@ -106,10 +107,10 @@ def verify_audio(
             errors.append(f"{fid}: flutterOutputDir/filename mismatch with canonicalSource ({flutter_file} != {expected_flutter})")
 
         if not web_file.is_file():
-            errors.append(f"{fid}: missing Web WAV {web_file}")
+            errors.append(f"{fid}: missing Web audio {web_file}")
             continue
         if not flutter_file.is_file():
-            errors.append(f"{fid}: missing Flutter WAV {flutter_file}")
+            errors.append(f"{fid}: missing Flutter audio {flutter_file}")
             continue
 
         web_bytes = web_file.read_bytes()
@@ -119,33 +120,67 @@ def verify_audio(
         if web_hash != flutter_hash:
             errors.append(f"{fid}: Web/Flutter SHA-256 mismatch ({web_hash} vs {flutter_hash})")
 
-        if len(web_bytes) < 44 or web_bytes[0:4] != b"RIFF" or web_bytes[8:12] != b"WAVE" or web_bytes[12:16] != b"fmt ":
-            errors.append(f"{fid}: invalid RIFF/WAVE/fmt header")
-            continue
-
-        declared_riff_size = struct.unpack("<I", web_bytes[4:8])[0]
-        if declared_riff_size != len(web_bytes) - 8:
-            errors.append(f"{fid}: RIFF size mismatch ({declared_riff_size} != {len(web_bytes) - 8})")
-
-        with wave.open(str(web_file), "rb") as wf:
-            nchannels = wf.getnchannels()
-            sampwidth = wf.getsampwidth()
-            framerate = wf.getframerate()
-            comptype = wf.getcomptype()
-            nframes = wf.getnframes()
-            raw_frames = wf.readframes(nframes)
-
-        if (nchannels, sampwidth, framerate, comptype) != (expected_channels, expected_width, expected_rate, "NONE"):
-            errors.append(
-                f"{fid}: unexpected audio params ch={nchannels}, width={sampwidth}, rate={framerate}, comp={comptype}"
+        is_m4a = filename.lower().endswith(".m4a")
+        if is_m4a:
+            if len(web_bytes) < 256 or web_bytes[4:8] != b"ftyp":
+                errors.append(f"{fid}: invalid ISO-BMFF M4A ftyp header")
+                continue
+            proc = subprocess.run(
+                [
+                    "ffmpeg",
+                    "-v",
+                    "error",
+                    "-i",
+                    str(web_file),
+                    "-f",
+                    "s16le",
+                    "-ac",
+                    str(expected_channels),
+                    "-ar",
+                    str(expected_rate),
+                    "-",
+                ],
+                capture_output=True,
+                check=False,
             )
-            continue
+            if proc.returncode != 0 or len(proc.stdout) == 0:
+                errors.append(f"{fid}: ffmpeg M4A decode failed: {proc.stderr.decode('utf-8', errors='replace')}")
+                continue
+            raw_frames = proc.stdout
+            nchannels = expected_channels
+            sampwidth = expected_width
+            framerate = expected_rate
+            nframes = len(raw_frames) // (expected_width * expected_channels)
+            duration_tol = 0.12
+        else:
+            if len(web_bytes) < 44 or web_bytes[0:4] != b"RIFF" or web_bytes[8:12] != b"WAVE" or web_bytes[12:16] != b"fmt ":
+                errors.append(f"{fid}: invalid RIFF/WAVE/fmt header")
+                continue
+
+            declared_riff_size = struct.unpack("<I", web_bytes[4:8])[0]
+            if declared_riff_size != len(web_bytes) - 8:
+                errors.append(f"{fid}: RIFF size mismatch ({declared_riff_size} != {len(web_bytes) - 8})")
+
+            with wave.open(str(web_file), "rb") as wf:
+                nchannels = wf.getnchannels()
+                sampwidth = wf.getsampwidth()
+                framerate = wf.getframerate()
+                comptype = wf.getcomptype()
+                nframes = wf.getnframes()
+                raw_frames = wf.readframes(nframes)
+
+            if (nchannels, sampwidth, framerate, comptype) != (expected_channels, expected_width, expected_rate, "NONE"):
+                errors.append(
+                    f"{fid}: unexpected audio params ch={nchannels}, width={sampwidth}, rate={framerate}, comp={comptype}"
+                )
+                continue
+            duration_tol = 0.001
 
         if nframes <= 0:
             errors.append(f"{fid}: zero frames")
             continue
 
-        samples = struct.unpack(f"<{nframes}h", raw_frames)
+        samples = struct.unpack(f"<{nframes}h", raw_frames[: nframes * 2])
         sum_sq = sum(s * s for s in samples)
         rms = math.sqrt(sum_sq / nframes)
         peak = max(abs(s) for s in samples)
@@ -157,7 +192,7 @@ def verify_audio(
 
         actual_duration = nframes / framerate
         manifest_duration = item.get("durationSeconds")
-        if manifest_duration is None or manifest_duration <= 0 or abs(actual_duration - manifest_duration) > 0.001:
+        if manifest_duration is None or manifest_duration <= 0 or abs(actual_duration - manifest_duration) > duration_tol:
             errors.append(
                 f"{fid}: durationSeconds mismatch (actual={actual_duration:.6f}, manifest={manifest_duration})"
             )
@@ -646,24 +681,23 @@ def verify_curriculum_and_skeleton(
                             errors.append(
                                 f"{owner} ({qid}): {field_name} leaks correct option '{correct_opt}' (Gate G5)"
                             )
-                if lvl != "a1":
-                    opt_norms = [_normalize_apostrophes(o.lower()) for o in opts]
-                    for field_name, field_val in (
-                        ("text", qtext_raw),
-                        ("textRu", qtext_ru_raw),
-                        ("wrongFeedback", q.get("wrongFeedback", "")),
-                        ("wrongFeedbackRu", q.get("wrongFeedbackRu", "")),
-                    ):
-                        for qphrase in _extract_quoted_substrings(field_val):
-                            phrase_l = _normalize_apostrophes(qphrase.strip().lower())
-                            if len(phrase_l) >= 5 and re.search(r"[a-z]", phrase_l):
-                                phrase_pat = rf"(?<!\w){re.escape(phrase_l)}(?!\w)"
-                                if re.search(phrase_pat, opt_norms[cidx]) and not any(
-                                    re.search(phrase_pat, opt_norms[i]) for i in range(len(opts)) if i != cidx
-                                ):
-                                    errors.append(
-                                        f"{owner} ({qid}): {field_name} quotes unique correct-option phrase '{qphrase}' (Gate G5)"
-                                    )
+                opt_norms = [_normalize_apostrophes(o.lower()) for o in opts]
+                for field_name, field_val in (
+                    ("text", qtext_raw),
+                    ("textRu", qtext_ru_raw),
+                    ("wrongFeedback", q.get("wrongFeedback", "")),
+                    ("wrongFeedbackRu", q.get("wrongFeedbackRu", "")),
+                ):
+                    for qphrase in _extract_quoted_substrings(field_val):
+                        phrase_l = _normalize_apostrophes(qphrase.strip().lower())
+                        if len(phrase_l) >= 5 and re.search(r"[a-z]", phrase_l):
+                            phrase_pat = rf"(?<!\w){re.escape(phrase_l)}(?!\w)"
+                            if re.search(phrase_pat, opt_norms[cidx]) and not any(
+                                re.search(phrase_pat, opt_norms[i]) for i in range(len(opts)) if i != cidx
+                            ):
+                                errors.append(
+                                    f"{owner} ({qid}): {field_name} quotes unique correct-option phrase '{qphrase}' (Gate G5)"
+                                )
             fb_map = q.get("mistakeFeedbackByOption") or {}
             for idx, opt in enumerate(opts):
                 if idx == cidx:
@@ -690,36 +724,35 @@ def verify_curriculum_and_skeleton(
                 ):
                     if ans_l and ans_l in field_val.lower():
                         errors.append(f"{owner} ({qid}): {field_name} leaks accepted answer '{ans}' (Gate G5)")
-            if lvl != "a1":
-                en_stopwords = {
-                    "the", "a", "an", "to", "in", "on", "at", "of", "for", "and", "or",
-                    "is", "am", "are", "be", "my", "we", "i", "you", "he", "she", "it",
-                    "they", "do", "does", "did", "will", "this", "that",
-                }
-                for field_name, field_val in (
-                    ("wrongFeedback", q.get("wrongFeedback", "")),
-                    ("wrongFeedbackRu", q.get("wrongFeedbackRu", "")),
-                ):
-                    field_norm = _normalize_apostrophes(field_val.lower())
-                    quoted_words: set[str] = set()
-                    for qphrase in _extract_quoted_substrings(field_val):
-                        quoted_words.update(re.findall(r"[a-z']+", _normalize_apostrophes(qphrase.lower())))
-                    for ans in accepted:
-                        ans_words = re.findall(r"[a-z']+", _normalize_apostrophes(ans.lower()))
-                        if len(ans_words) < 2:
-                            continue
-                        content_words = {w for w in ans_words if len(w) >= 4 and w not in en_stopwords}
-                        matched_chunks = {
-                            w for w in content_words
-                            if re.search(rf"(?<!\w){re.escape(w)}(?!\w)", field_norm)
-                        }
-                        for w in ans_words:
-                            if w in quoted_words and w not in matched_chunks:
-                                matched_chunks.add(w)
-                        if len(matched_chunks) >= 2:
-                            errors.append(
-                                f"{owner} ({qid}): {field_name} leaks >=2 answer chunks {sorted(matched_chunks)} from '{ans}' (Gate G5)"
-                            )
+            en_stopwords = {
+                "the", "a", "an", "to", "in", "on", "at", "of", "for", "and", "or",
+                "is", "am", "are", "be", "my", "we", "i", "you", "he", "she", "it",
+                "they", "do", "does", "did", "will", "this", "that",
+            }
+            for field_name, field_val in (
+                ("wrongFeedback", q.get("wrongFeedback", "")),
+                ("wrongFeedbackRu", q.get("wrongFeedbackRu", "")),
+            ):
+                field_norm = _normalize_apostrophes(field_val.lower())
+                quoted_words: set[str] = set()
+                for qphrase in _extract_quoted_substrings(field_val):
+                    quoted_words.update(re.findall(r"[a-z']+", _normalize_apostrophes(qphrase.lower())))
+                for ans in accepted:
+                    ans_words = re.findall(r"[a-z']+", _normalize_apostrophes(ans.lower()))
+                    if len(ans_words) < 2:
+                        continue
+                    content_words = {w for w in ans_words if len(w) >= 4 and w not in en_stopwords}
+                    matched_chunks = {
+                        w for w in content_words
+                        if re.search(rf"(?<!\w){re.escape(w)}(?!\w)", field_norm)
+                    }
+                    for w in ans_words:
+                        if w in quoted_words and w not in matched_chunks:
+                            matched_chunks.add(w)
+                    if len(matched_chunks) >= 2:
+                        errors.append(
+                            f"{owner} ({qid}): {field_name} leaks >=2 answer chunks {sorted(matched_chunks)} from '{ans}' (Gate G5)"
+                        )
         elif qtype == "word_match":
             pairs = q.get("matchPairs", [])
             if len(pairs) < 3:
@@ -740,39 +773,38 @@ def verify_curriculum_and_skeleton(
                 ):
                     if joined.lower() in field_val.lower():
                         errors.append(f"{owner} ({qid}): {field_name} leaks ordered sentence '{joined}' (Gate G5)")
-            if lvl != "a1":
-                norm_tokens = [
-                    _normalize_apostrophes(t).lower().strip(".,!?;:\"'«»")
-                    for t in tokens
-                ]
-                norm_tokens = [t for t in norm_tokens if t]
-                token_words = [w for nt in norm_tokens for w in re.findall(r"[a-z']+", nt)]
-                for field_name, field_val in (
-                    ("wrongFeedback", q.get("wrongFeedback", "")),
-                    ("wrongFeedbackRu", q.get("wrongFeedbackRu", "")),
-                ):
-                    field_norm = _normalize_apostrophes(field_val.lower())
-                    quoted_str = " ".join(
-                        _normalize_apostrophes(qp.lower()) for qp in _extract_quoted_substrings(field_val)
+            norm_tokens = [
+                _normalize_apostrophes(t).lower().strip(".,!?;:\"'«»")
+                for t in tokens
+            ]
+            norm_tokens = [t for t in norm_tokens if t]
+            token_words = [w for nt in norm_tokens for w in re.findall(r"[a-z']+", nt)]
+            for field_name, field_val in (
+                ("wrongFeedback", q.get("wrongFeedback", "")),
+                ("wrongFeedbackRu", q.get("wrongFeedbackRu", "")),
+            ):
+                field_norm = _normalize_apostrophes(field_val.lower())
+                quoted_str = " ".join(
+                    _normalize_apostrophes(qp.lower()) for qp in _extract_quoted_substrings(field_val)
+                )
+                quoted_token_hits = {
+                    nt for nt in norm_tokens
+                    if re.search(rf"(?<!\w){re.escape(nt)}(?!\w)", quoted_str)
+                }
+                pos = 0
+                in_order_hits = 0
+                for nt in norm_tokens:
+                    m = re.search(rf"(?<!\w){re.escape(nt)}(?!\w)", field_norm[pos:])
+                    if m:
+                        in_order_hits += 1
+                        pos += m.end()
+                field_words = re.findall(r"[a-z']+", field_norm)
+                min_seq_words = max(2, math.ceil(len(token_words) * 0.5)) if token_words else 999
+                seq_word_hit = _has_ordered_subsequence(field_words, token_words, min_seq_words)
+                if len(quoted_token_hits) >= 2 or in_order_hits >= 2 or seq_word_hit:
+                    errors.append(
+                        f"{owner} ({qid}): {field_name} leaks ordered sentence tokens/sequence (Gate G5)"
                     )
-                    quoted_token_hits = {
-                        nt for nt in norm_tokens
-                        if re.search(rf"(?<!\w){re.escape(nt)}(?!\w)", quoted_str)
-                    }
-                    pos = 0
-                    in_order_hits = 0
-                    for nt in norm_tokens:
-                        m = re.search(rf"(?<!\w){re.escape(nt)}(?!\w)", field_norm[pos:])
-                        if m:
-                            in_order_hits += 1
-                            pos += m.end()
-                    field_words = re.findall(r"[a-z']+", field_norm)
-                    min_seq_words = max(2, math.ceil(len(token_words) * 0.5)) if token_words else 999
-                    seq_word_hit = _has_ordered_subsequence(field_words, token_words, min_seq_words)
-                    if len(quoted_token_hits) >= 2 or in_order_hits >= 2 or seq_word_hit:
-                        errors.append(
-                            f"{owner} ({qid}): {field_name} leaks ordered sentence tokens/sequence (Gate G5)"
-                        )
         elif qtype in ("speaking_prompt", "writing_prompt"):
             if q.get("evaluationMode") != "self_assessed":
                 errors.append(f"{owner} ({qid}): communicative prompt must use evaluationMode 'self_assessed'")
@@ -794,22 +826,21 @@ def verify_curriculum_and_skeleton(
                     full_speech.lower() in qtext_raw.lower() or full_speech.lower() in qtext_ru_raw.lower()
                 ):
                     errors.append(f"{owner} ({qid}): question prompt leaks full listening transcript inline (Gate G5)")
-                if lvl != "a1":
-                    for seg_line in stripped_lines:
-                        turn_candidates = [seg_line] + [
-                            part.strip().rstrip(".!?")
-                            for part in re.split(r"[.!?]+(?:\s+|$)", seg_line)
-                            if part.strip().rstrip(".!?")
-                        ]
-                        for candidate in dict.fromkeys(turn_candidates):
-                            if len(candidate) >= 25 and (
-                                candidate.lower() in qtext_raw.lower()
-                                or candidate.lower() in qtext_ru_raw.lower()
-                            ):
-                                errors.append(
-                                    f"{owner} ({qid}): question prompt leaks listening dialogue turn/sentence inline (Gate G5)"
-                                )
-                                break
+                for seg_line in stripped_lines:
+                    turn_candidates = [seg_line] + [
+                        part.strip().rstrip(".!?")
+                        for part in re.split(r"[.!?]+(?:\s+|$)", seg_line)
+                        if part.strip().rstrip(".!?")
+                    ]
+                    for candidate in dict.fromkeys(turn_candidates):
+                        if len(candidate) >= 25 and (
+                            candidate.lower() in qtext_raw.lower()
+                            or candidate.lower() in qtext_ru_raw.lower()
+                        ):
+                            errors.append(
+                                f"{owner} ({qid}): question prompt leaks listening dialogue turn/sentence inline (Gate G5)"
+                            )
+                            break
 
         # Gate G7: Checkpoint vs regular lesson deduplication
         ctx_key = _normalize_prompt(
@@ -923,6 +954,44 @@ def verify_curriculum_and_skeleton(
                 validate_question(lesson["reinforcementExercise"], f"{lid}.reinforcement", is_cp_or_exit, lesson_media, lvl)
             if "alternateExercise" in lesson:
                 validate_question(lesson["alternateExercise"], f"{lid}.alternate", is_cp_or_exit, lesson_media, lvl)
+
+        for lesson in doc.get("lessons", []):
+            lid = lesson["id"]
+            for step in lesson.get("steps", []):
+                hn = step.get("highlightNotes") or []
+                hnr = step.get("highlightNotesRu") or []
+                if hn and (len(hnr) != len(hn) or any(not str(x).strip() for x in hnr)):
+                    errors.append(f"{lid}.{step['id']}: missing highlightNotesRu matching highlightNotes (Gate G3)")
+                for fc in step.get("flashcards") or []:
+                    ipa_ame = str(fc.get("ipaAmE") or "").strip()
+                    if not ipa_ame:
+                        errors.append(f"{lid}.{fc.get('id')}: missing GenAm ipaAmE (Gate G3)")
+                    elif "ɒ" in ipa_ame:
+                        errors.append(f"{lid}.{fc.get('id')}: ipaAmE '{ipa_ame}' contains BrE vowel 'ɒ' (Gate G3)")
+
+            q_list = [
+                *[s.get("interactiveQuestion") for s in lesson.get("steps", []) if s.get("interactiveQuestion")],
+                lesson.get("reinforcementExercise"),
+                lesson.get("alternateExercise"),
+            ]
+            for q_item in filter(None, q_list):
+                qid = q_item.get("id", "")
+                if q_item.get("optionsRu") and len(q_item["optionsRu"]) != len(q_item.get("options") or []):
+                    errors.append(f"{lid}.{qid}: optionsRu length mismatch with options (Gate G3)")
+                if q_item.get("dialogueContextRu") and len(q_item["dialogueContextRu"]) != len(q_item.get("dialogueContext") or []):
+                    errors.append(f"{lid}.{qid}: dialogueContextRu length mismatch (Gate G3)")
+                uz_hint = re.compile(r"[‘’]|o‘|g‘|\b(va|uchun|bilan|soat|kuni|qayerda|qaysi|qancha|xarid|tushmoq|burilmoq|chegirma|arzonroq|qimmatroq)\b", re.I)
+                if any(uz_hint.search(str(o)) for o in (q_item.get("options") or [])):
+                    oru = q_item.get("optionsRu") or []
+                    if len(oru) != len(q_item.get("options") or []) or any(not str(x).strip() for x in oru):
+                        errors.append(f"{lid}.{qid}: Uzbek options missing optionsRu (Gate G3)")
+                if any(uz_hint.search(str(mp.get("right", ""))) for mp in (q_item.get("matchPairs") or [])):
+                    if any(not str(mp.get("rightRu") or "").strip() for mp in (q_item.get("matchPairs") or [])):
+                        errors.append(f"{lid}.{qid}: Uzbek matchPairs.right missing rightRu (Gate G3)")
+                if any(uz_hint.search(str(ln)) for ln in (q_item.get("dialogueContext") or [])):
+                    dcr = q_item.get("dialogueContextRu") or []
+                    if len(dcr) != len(q_item.get("dialogueContext") or []) or any(not str(x).strip() for x in dcr):
+                        errors.append(f"{lid}.{qid}: Uzbek dialogueContext missing dialogueContextRu (Gate G3)")
 
         lessons_order = doc.get("lessonsOrder", [])
         if len(lessons_order) != len(set(lessons_order)):
@@ -1167,7 +1236,7 @@ def verify_curriculum_and_skeleton(
             else:
                 placement_audio_count += 1
                 validate_media_ref(media_obj, owner)
-                expected_src = f"/lesson-media/english/placement/{qid}.wav"
+                expected_src = f"/lesson-media/english/placement/{qid}.m4a"
                 if media_obj.get("source") != expected_src:
                     errors.append(f"{owner}: media.source '{media_obj.get('source')}' != '{expected_src}'")
                 manifest_audio = placement_audio_by_src.get(media_obj.get("source"))

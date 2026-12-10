@@ -1,7 +1,8 @@
 import React from 'react';
 import { renderToString } from 'react-dom/server';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { AuthProvider, useAuth } from '../core/context/AuthContext';
+import { AuthProvider } from '../core/context/AuthContext';
+import { useAuth } from '../core/context/useAuth';
 import { isDemoRuntimeActive, setDemoRuntimeActive } from '../core/runtime/demoRuntime';
 
 const backend = vi.hoisted(() => ({
@@ -74,7 +75,7 @@ describe('authoritative configured authentication actions', () => {
     vi.stubGlobal('window', { location: { origin: 'https://bilimyol.test' } });
     backend.resend.mockResolvedValueOnce({ error: { code: 'over_email_send_rate_limit' } });
     const result = await actions().resendConfirmation(' auth@example.invalid ');
-    expect(backend.resend).toHaveBeenCalledWith({ type: 'signup', email: user.email, options: { emailRedirectTo: 'https://bilimyol.test' } });
+    expect(backend.resend).toHaveBeenCalledWith({ type: 'signup', email: user.email, options: { emailRedirectTo: 'https://bilimyol.test/callback' } });
     expect(result.error?.message).toContain('Hozir xat yuborilmadi');
     expect(backend.query).not.toHaveBeenCalled();
   });

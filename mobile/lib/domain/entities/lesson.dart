@@ -13,18 +13,41 @@ enum LessonStepType {
 class LessonFormulaData {
   final String latex;
   final String description;
+  final String? descriptionRu;
   final List<Map<String, String>> variables;
 
   const LessonFormulaData({
     required this.latex,
     required this.description,
+    this.descriptionRu,
     required this.variables,
   });
+
+  String localizedDescription(String uiLocale) {
+    if (uiLocale == 'ru') {
+      final ru = descriptionRu?.trim();
+      if (ru != null && ru.isNotEmpty) return ru;
+    }
+    return description;
+  }
+
+  static String localizedVariableMeaning(
+    Map<String, String> variable,
+    String uiLocale,
+  ) {
+    if (uiLocale == 'ru') {
+      final ru = variable['meaningRu']?.trim();
+      if (ru != null && ru.isNotEmpty) return ru;
+    }
+    return variable['meaning'] ?? '';
+  }
 }
 
 class LessonVisualModelData {
   final String type; // 'function_graph' | 'audio_wave'
   final String? functionExpr;
+  final double? k;
+  final double? b;
   final List<Map<String, dynamic>>? points;
   final String? audioTranscript;
   final String? speakerName;
@@ -32,6 +55,8 @@ class LessonVisualModelData {
   const LessonVisualModelData({
     required this.type,
     this.functionExpr,
+    this.k,
+    this.b,
     this.points,
     this.audioTranscript,
     this.speakerName,
@@ -209,10 +234,21 @@ class Lesson {
   final String? summaryRu;
   final String? officialCefrDisclaimerUz;
   final String? officialCefrDisclaimerRu;
+  final Map<String, dynamic>? pedagogy17;
   final List<LessonStep> steps;
   final Question reinforcementExercise;
   final Question? alternateExercise;
   final bool requiresMastery;
+  final bool isAiGenerated;
+  final bool isDeterministicFallback;
+  final bool isFormativeOnly;
+
+  bool get isFormativePractice =>
+      isFormativeOnly ||
+      isAiGenerated ||
+      isDeterministicFallback ||
+      id.startsWith('lesson_ai_') ||
+      id.startsWith('lesson_fallback_');
 
   const Lesson({
     required this.id,
@@ -233,10 +269,14 @@ class Lesson {
     this.summaryRu,
     this.officialCefrDisclaimerUz,
     this.officialCefrDisclaimerRu,
+    this.pedagogy17,
     required this.steps,
     required this.reinforcementExercise,
     this.alternateExercise,
     this.requiresMastery = false,
+    this.isAiGenerated = false,
+    this.isDeterministicFallback = false,
+    this.isFormativeOnly = false,
   });
 
   String localizedTitle(String uiLocale) {

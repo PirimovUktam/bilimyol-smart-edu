@@ -48,11 +48,10 @@ async function checkWidth(view, width) {
 }
 
 try {
-  let releaseFonts;
-  const fontResponse = new Promise((resolve) => { releaseFonts = resolve; });
+  let externalFontRequests = 0;
   await page.route('https://fonts.googleapis.com/**', async (route) => {
-    await fontResponse;
-    await route.fulfill({ contentType: 'text/css', body: '/* Fonts intentionally delayed by this test. */' });
+    externalFontRequests += 1;
+    await route.abort();
   });
   await context.addInitScript(() => {
     localStorage.setItem('bilimyol_auth_session', JSON.stringify({
@@ -61,10 +60,9 @@ try {
   });
   await page.goto(base, { waitUntil: 'domcontentloaded' });
   await heading('Qaysi dars aynan sizga mos?');
-  assert.equal(await page.locator('#bilimyol-fonts').getAttribute('media'), 'print');
-  releaseFonts();
-  await page.waitForFunction(() => document.querySelector('#bilimyol-fonts')?.media === 'all');
-  console.log('PASS delayed external fonts do not block the first-visit product tour');
+  assert.equal(externalFontRequests, 0, 'Self-hosted fonts must not trigger external Google Fonts requests');
+  assert.equal(await page.locator('#bilimyol-fonts').count(), 0);
+  console.log('PASS self-hosted fonts render without blocking external Google Fonts requests');
   await click('Ötkazib yuboriş');
   await heading('Özingizga mos yöldan örganing.');
   await screenshot('after-welcome-1440.png');
@@ -161,7 +159,7 @@ try {
   await click('Boş sahifa', nav);
   await click('Davom etiş');
   await heading('Kompyuter savodxonligi nima va nima uchun kerak?');
-  assert.equal(await main.getByRole('heading', { name: 'Kvadratni oçiş' }).count(), 0);
+  assert.equal(await main.getByRole('heading', { name: 'Kvadratni ochish' }).count(), 0);
   await click('Ta’lim yöliga qaytiş');
   await switchSubject(/Matematika fanini tanlaş/);
   await chooseLearningPlan('Mavzuni özim tanlayman');
@@ -169,7 +167,7 @@ try {
   await heading('Mening ta’lim yölim');
   await click('Boş sahifa', nav);
   await click('Davom etiş');
-  await heading('Kvadratni oçiş');
+  await heading('Kvadratni ochish');
   await click('Test');
   await heading(/yoyilmasida x oldidagi/);
   assert.equal(await main.getByText(/Töğri javob:/).count(), 0);
@@ -235,8 +233,8 @@ try {
     ['placement', 'Boşlanğiç diagnostika'],
     ['knowledge-map', 'Bilim xaritasi'],
     ['roadmap', 'Mening ta’lim yölim'],
-    ['lesson&lessonId=lesson_math_algebra_01', 'Kvadratni oçiş'],
-    ['lesson&lessonId=lesson_math_starter', 'Qöşiş va ayirişdan boşlaymiz'],
+    ['lesson&lessonId=lesson_math_algebra_01', 'Kvadratni ochish'],
+    ['lesson&lessonId=lesson_math_starter', 'Qo‘shish va ayirishdan boshlaymiz'],
     ['ai-tutor', 'Yölçi AI'],
     ['progress', 'Ta’lim körsatkiçlari'],
     ['profile', 'Profil'],
@@ -285,7 +283,7 @@ try {
     ['placement', 'Входная диагностика'],
     ['knowledge-map', 'Карта знаний'],
     ['roadmap', 'Мой путь обучения'],
-    ['lesson&lessonId=lesson_math_algebra_01', 'Kvadratni oçiş'],
+    ['lesson&lessonId=lesson_math_algebra_01', 'Раскрытие квадрата суммы и разности'],
     ['ai-tutor', 'Yölçi AI'],
     ['progress', 'Результаты обучения'],
     ['profile', 'Профиль'],

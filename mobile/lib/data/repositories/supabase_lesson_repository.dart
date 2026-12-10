@@ -2,6 +2,7 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../../core/config/supabase_config.dart';
 import '../../core/l10n/uzbek_alphabet.dart';
+import '../../core/network/postgrest_pagination.dart';
 import '../../domain/entities/learning_path_node.dart';
 import '../../domain/entities/lesson.dart';
 import '../../domain/entities/lesson_media.dart';
@@ -12,15 +13,12 @@ import 'in_memory_lesson_repository.dart';
 
 /// Reads only learner-safe lesson views when the remote backend is configured.
 class SupabaseLessonRepository implements ILessonRepository {
+  static const String roadmapNodesSelectColumns = '*';
+
   final InMemoryLessonRepository _fallback = InMemoryLessonRepository();
 
-  SupabaseClient _requireClient() {
-    final client = SupabaseConfig.client;
-    if (client == null) {
-      throw StateError('Supabase işga tuşmadi. Qayta urinib köring.');
-    }
-    return client;
-  }
+  Future<SupabaseClient> _requireClient() =>
+      SupabaseConfig.requireClientAsync();
 
   Future<void> _requireAuthenticated(SupabaseClient client) async {
     if (client.auth.currentUser == null) {
@@ -90,7 +88,7 @@ class SupabaseLessonRepository implements ILessonRepository {
   static List<WordMatchPair> _matchPairs(Object? raw) {
     if (raw is! List) return const [];
     return raw
-        .whereType<Map>()
+        .whereType<Map<Object?, Object?>>()
         .map((item) => WordMatchPair.fromJson(Map<String, dynamic>.from(item)))
         .where(
           (p) => p.id.isNotEmpty && p.left.isNotEmpty && p.right.isNotEmpty,
@@ -101,7 +99,7 @@ class SupabaseLessonRepository implements ILessonRepository {
   static List<RubricCriterion> _rubricCriteria(Object? raw) {
     if (raw is! List) return const [];
     return raw
-        .whereType<Map>()
+        .whereType<Map<Object?, Object?>>()
         .map(
           (item) => RubricCriterion.fromJson(Map<String, dynamic>.from(item)),
         )
@@ -130,10 +128,16 @@ class SupabaseLessonRepository implements ILessonRepository {
     final mode = _questionMode(
       _firstNonEmpty(raw['mode'], raw['questionType'], raw['question_type']),
     );
+    final resolvedSkillId = _string(
+      _firstNonEmpty(raw['skillId'], raw['skill_id']),
+      skillId,
+    );
     return Question(
       id: _string(raw['id']),
+      practiceItemId:
+          raw['practiceItemId'] as String? ?? raw['practice_item_id'] as String?,
       courseId: courseId,
-      skillId: skillId,
+      skillId: resolvedSkillId,
       skillDomain:
           raw['skillDomain'] as String? ?? raw['skill_domain'] as String?,
       cefrLevel: raw['cefrLevel'] as String? ?? raw['cefr_level'] as String?,
@@ -147,12 +151,15 @@ class SupabaseLessonRepository implements ILessonRepository {
               : 'deterministic'),
       text: updatedCourseText(_string(raw['text']), courseId),
       textRu: raw['textRu'] as String? ?? raw['text_ru'] as String?,
-      contextSnippet:
-          raw['context_snippet'] as String? ?? raw['contextSnippet'] as String?,
+      contextSnippet: raw['context_snippet'] as String? ??
+          raw['contextSnippet'] as String?,
+      contextSnippetRu: raw['context_snippet_ru'] as String? ??
+          raw['contextSnippetRu'] as String?,
       mode: mode,
       options: _strings(raw['options'])
           .map((text) => updatedCourseText(text, courseId))
           .toList(growable: false),
+      optionsRu: _strings(raw['options_ru'] ?? raw['optionsRu']),
       // Safe views intentionally omit all answer-key fields.
       correctIndex: -1,
       acceptedAnswers: _strings(
@@ -165,6 +172,9 @@ class SupabaseLessonRepository implements ILessonRepository {
           raw['sentence_with_error'] as String?,
       dialogueContext: _strings(
         raw['dialogueContext'] ?? raw['dialogue_context'],
+      ),
+      dialogueContextRu: _strings(
+        raw['dialogueContextRu'] ?? raw['dialogue_context_ru'],
       ),
       matchPairs: _matchPairs(raw['matchPairs'] ?? raw['match_pairs']),
       orderedTokens: _strings(raw['orderedTokens'] ?? raw['ordered_tokens']),
@@ -228,18 +238,19 @@ class SupabaseLessonRepository implements ILessonRepository {
     return LessonFormulaData(
       latex: _string(raw['latex'] ?? raw['formula']),
       description: _string(raw['description']),
+      descriptionRu:
+          raw['descriptionRu'] as String? ?? raw['description_ru'] as String?,
       variables: variables is List
           ? variables
-                .whereType<Map>()
-                .map(
-                  (item) => Map<String, String>.from(
-                    item.map(
-                      (key, value) =>
-                          MapEntry(key.toString(), value.toString()),
-                    ),
+              .whereType<Map<Object?, Object?>>()
+              .map(
+                (item) => Map<String, String>.from(
+                  item.map(
+                    (key, value) => MapEntry(key.toString(), value.toString()),
                   ),
-                )
-                .toList(growable: false)
+                ),
+              )
+              .toList(growable: false)
           : const [],
     );
   }
@@ -250,13 +261,15 @@ class SupabaseLessonRepository implements ILessonRepository {
     final points = raw['points'];
     return LessonVisualModelData(
       type: _string(raw['type']),
-      functionExpr:
-          raw['functionExpr'] as String? ?? raw['function_expr'] as String?,
+      functionExpr: raw['functionExpr'] as String? ??
+          raw['function_expr'] as String?,
+      k: (raw['k'] as num?)?.toDouble(),
+      b: (raw['b'] as num?)?.toDouble(),
       points: points is List
           ? points
-                .whereType<Map>()
-                .map((point) => Map<String, dynamic>.from(point))
-                .toList(growable: false)
+              .whereType<Map<Object?, Object?>>()
+              .map((point) => Map<String, dynamic>.from(point))
+              .toList(growable: false)
           : null,
       audioTranscript:
           raw['audioTranscript'] as String? ??
@@ -306,9 +319,15 @@ class SupabaseLessonRepository implements ILessonRepository {
   static List<LessonFlashcard>? _flashcards(Object? value) {
     if (value is! List) return null;
     final items = value
-        .whereType<Map>()
+        .whereType<Map<Object?, Object?>>()
         .map((item) {
           final raw = Map<String, dynamic>.from(item);
+          final safeAudioSrc = LessonMedia.sanitizeAudioSource(
+            raw['audioSrc'] as String? ?? raw['audio_src'] as String?,
+          );
+          final safeImageSrc = LessonMedia.sanitizeImageSource(
+            raw['imageSrc'] as String? ?? raw['image_src'] as String?,
+          );
           return LessonFlashcard(
             id: _string(raw['id']),
             front: _string(raw['front']),
@@ -328,10 +347,12 @@ class SupabaseLessonRepository implements ILessonRepository {
               _string(raw['exampleUz'] ?? raw['example_uz']),
             ),
             exampleRu: _string(raw['exampleRu'] ?? raw['example_ru']),
-            audioSrc: raw['audioSrc'] as String? ?? raw['audio_src'] as String?,
-            imageSrc: raw['imageSrc'] as String? ?? raw['image_src'] as String?,
-            alt: raw['alt'] as String?,
-            altRu: raw['altRu'] as String? ?? raw['alt_ru'] as String?,
+            audioSrc: safeAudioSrc,
+            imageSrc: safeImageSrc,
+            alt: safeImageSrc != null ? raw['alt'] as String? : null,
+            altRu: safeImageSrc != null
+                ? (raw['altRu'] as String? ?? raw['alt_ru'] as String?)
+                : null,
           );
         })
         .where((card) => card.id.isNotEmpty && card.front.isNotEmpty)
@@ -403,7 +424,7 @@ class SupabaseLessonRepository implements ILessonRepository {
   }) {
     if (value is! List) return const [];
     return value
-        .whereType<Map>()
+        .whereType<Map<Object?, Object?>>()
         .toList(growable: false)
         .asMap()
         .entries
@@ -478,8 +499,32 @@ class SupabaseLessonRepository implements ILessonRepository {
       );
     }
 
+    final id = _string(raw['id']);
+    final isDeterministicFallback =
+        raw['is_fallback'] == true ||
+        raw['isDeterministicFallback'] == true ||
+        raw['generation_model'] == 'deterministic-fallback' ||
+        raw['provider'] == 'deterministic-fallback';
+    final isAiGenerated =
+        !isDeterministicFallback &&
+        (raw['is_ai_generated'] == true ||
+            raw['isAiGenerated'] == true ||
+            (raw['provider'] is String &&
+                (raw['provider'] as String).trim().isNotEmpty) ||
+            (raw['generation_model'] is String &&
+                (raw['generation_model'] as String).trim().isNotEmpty &&
+                raw['generation_model'] != 'deterministic-fallback') ||
+            id.startsWith('lesson_ai_'));
+    final isFormativeOnly =
+        raw['is_formative_only'] == true ||
+        raw['isFormativeOnly'] == true ||
+        isAiGenerated ||
+        isDeterministicFallback ||
+        id.startsWith('lesson_ai_') ||
+        id.startsWith('lesson_fallback_');
+
     return Lesson(
-      id: _string(raw['id']),
+      id: id,
       courseId: courseId,
       skillId: skillId,
       skillDomain:
@@ -510,6 +555,9 @@ class SupabaseLessonRepository implements ILessonRepository {
       officialCefrDisclaimerRu:
           raw['officialCefrDisclaimerRu'] as String? ??
           raw['official_cefr_disclaimer_ru'] as String?,
+      pedagogy17: raw['pedagogy17'] is Map
+          ? Map<String, dynamic>.from(raw['pedagogy17'] as Map)
+          : null,
       steps: steps,
       reinforcementExercise: reinforcement,
       alternateExercise: rawAlternate is Map
@@ -519,13 +567,17 @@ class SupabaseLessonRepository implements ILessonRepository {
               skillId: skillId,
             )
           : null,
-      requiresMastery:
-          raw['steps'] is List &&
-          (raw['steps'] as List).whereType<Map>().any(
-            (step) =>
-                step['masteryCheckpoint'] == 'application' ||
-                step['masteryCheckpoint'] == 'retrieval',
-          ),
+      requiresMastery: raw['requires_mastery'] == true ||
+          raw['requiresMastery'] == true ||
+          (raw['steps'] is List &&
+              (raw['steps'] as List).whereType<Map<Object?, Object?>>().any(
+                (step) =>
+                    step['masteryCheckpoint'] == 'application' ||
+                    step['masteryCheckpoint'] == 'retrieval',
+              )),
+      isAiGenerated: isAiGenerated,
+      isDeterministicFallback: isDeterministicFallback,
+      isFormativeOnly: isFormativeOnly,
     );
   }
 
@@ -559,10 +611,10 @@ class SupabaseLessonRepository implements ILessonRepository {
 
   @override
   Future<Lesson?> getLessonById(String lessonId) async {
-    if (!SupabaseConfig.hasRemoteConfiguration) {
+    if (SupabaseConfig.isDemoModeActive) {
       return _fallback.getLessonById(lessonId);
     }
-    final client = _requireClient();
+    final client = await _requireClient();
     await _requireAuthenticated(client);
     return await _getCuratedLessonById(client, lessonId) ??
         await _getGeneratedLessonById(client, lessonId);
@@ -573,10 +625,10 @@ class SupabaseLessonRepository implements ILessonRepository {
     String courseId,
     String skillId,
   ) async {
-    if (!SupabaseConfig.hasRemoteConfiguration) {
+    if (SupabaseConfig.isDemoModeActive) {
       return _fallback.getLessonByCourseAndSkill(courseId, skillId);
     }
-    final client = _requireClient();
+    final client = await _requireClient();
     await _requireAuthenticated(client);
     final query = client
         .from('learner_lessons')
@@ -714,33 +766,43 @@ class SupabaseLessonRepository implements ILessonRepository {
 
   @override
   Future<List<LearningPathNode>> getBaseRoadmapNodes(String courseId) async {
-    if (!SupabaseConfig.hasRemoteConfiguration) {
+    if (SupabaseConfig.isDemoModeActive) {
       return _fallback.getBaseRoadmapNodes(courseId);
     }
-    final client = _requireClient();
+    final client = await _requireClient();
     await _requireAuthenticated(client);
-    final Object? rows = courseId == mathMasteryCourse
-        ? await client.rpc('get_math_progression')
-        : await client
-              .from('roadmap_nodes')
-              .select(
-                'id, course_id, skill_id, title, description, prerequisites, '
-                'module_id, module_title, can_do_objective, '
-                'required_score, is_reinforcement, target_lesson_id, '
-                'estimated_minutes, order_index, is_active',
-              )
-              .eq('course_id', courseId)
-              .eq('is_active', true)
-              .order('order_index');
-    if (rows is! List || (courseId == mathMasteryCourse && rows.isEmpty)) {
-      throw const FormatException('Ta’lim yöli ma’lumotlari kelmadi.');
+    if (courseId == mathMasteryCourse) {
+      final Object? rows = await client.rpc<Object?>('get_math_progression');
+      if (rows is! List || rows.isEmpty) {
+        throw const FormatException('Ta’lim yöli ma’lumotlari kelmadi.');
+      }
+      return rows
+          .whereType<Map<Object?, Object?>>()
+          .map(
+            (raw) => parseRoadmapNode(
+              Map<String, dynamic>.from(raw),
+              fallbackCourseId: courseId,
+            ),
+          )
+          .toList(growable: false);
     }
 
+    final rows = await fetchAllPostgrestPages(
+      (from, to) => client
+          .from('roadmap_nodes')
+          .select(roadmapNodesSelectColumns)
+          .eq('course_id', courseId)
+          .eq('is_active', true)
+          .eq('is_archived', false)
+          .order('order_index')
+          .order('id')
+          .range(from, to),
+    );
     return rows
-        .whereType<Map>()
+        .where((raw) => raw['is_archived'] != true)
         .map(
           (raw) => parseRoadmapNode(
-            Map<String, dynamic>.from(raw),
+            raw,
             fallbackCourseId: courseId,
           ),
         )

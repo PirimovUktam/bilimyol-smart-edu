@@ -5,7 +5,7 @@ import 'package:flutter/material.dart';
 
 import '../../core/theme/app_semantic_colors.dart';
 import '../../core/theme/app_typography.dart';
-import '../../data/datasources/computer_literacy_motion.g.dart';
+import '../../app/curriculum_catalog.dart';
 
 final List<Map<String, dynamic>> computerMotionSequences =
     ((jsonDecode(computerLiteracyMotionJson) as Map)['sequences'] as List)

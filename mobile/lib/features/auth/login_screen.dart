@@ -5,7 +5,6 @@ import 'package:go_router/go_router.dart';
 import '../../app/providers.dart';
 import '../../core/auth/auth_error_message.dart';
 import '../../core/auth/demo_session.dart';
-import '../../core/config/supabase_config.dart';
 import '../../core/l10n/app_strings.dart';
 import '../../core/storage/local_storage_service.dart';
 import '../../core/theme/app_semantic_colors.dart';
@@ -59,10 +58,14 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
       return;
     }
 
-    final client = SupabaseConfig.client;
-    if (client == null) {
-      setState(() => _errorMsg = s.authServiceOfflineShort);
-      return;
+    final authRepo = resolveAuthRepository(context);
+    if (!authRepo.isClientAvailable) {
+      final ready = await authRepo.ensureReady();
+      if (!mounted) return;
+      if (!ready) {
+        setState(() => _errorMsg = s.authServiceOfflineShort);
+        return;
+      }
     }
 
     final container = ProviderScope.containerOf(context, listen: false);
@@ -71,14 +74,24 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
       _errorMsg = null;
     });
 
+    postLoginHydrating.value = true;
     try {
-      await client.auth.signInWithPassword(email: email, password: password);
+      await authRepo.signInWithPassword(email: email, password: password);
+      demoSessionActive.value = false;
+      container.invalidate(authSessionUserIdProvider);
+      container.invalidate(authRepositoryProvider);
+      container.invalidate(learnerStateNotifierProvider);
+      container.invalidate(dailyActivityProvider);
+      container.invalidate(learningRemindersProvider);
+      container.invalidate(knowledgeMapProvider);
       container.invalidate(courseStateNotifierProvider);
       container.invalidate(roadmapStateNotifierProvider);
       container.invalidate(placementStateNotifierProvider);
       container.invalidate(lessonSessionNotifierProvider);
       await container.read(learnerStateNotifierProvider.notifier).loadProfile();
+      await container.read(courseStateNotifierProvider.notifier).init();
 
+      postLoginHydrating.value = false;
       if (mounted) {
         setState(() => _isLoading = false);
         context.go(
@@ -92,16 +105,35 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
           _errorMsg = authErrorMessage(error, strings: s);
         });
       }
+    } finally {
+      postLoginHydrating.value = false;
     }
   }
 
   Future<void> _handleQuickDemo() async {
-    if (SupabaseConfig.hasRemoteConfiguration) return;
+    final authRepo = resolveAuthRepository(context);
+    if (!authRepo.isDemoModeAllowed) {
+      return;
+    }
     final storage = ref.read(localStorageServiceProvider);
-    final profile = ref.read(learnerStateNotifierProvider).valueOrNull;
+    final wasAlreadyDemo = demoSessionActive.value;
+    demoSessionActive.value = true;
+    ref.invalidate(authSessionUserIdProvider);
+    ref.invalidate(authRepositoryProvider);
+    ref.invalidate(learnerStateNotifierProvider);
+    ref.invalidate(dailyActivityProvider);
+    ref.invalidate(learningRemindersProvider);
+    ref.invalidate(knowledgeMapProvider);
+    ref.invalidate(courseStateNotifierProvider);
+    ref.invalidate(roadmapStateNotifierProvider);
+    ref.invalidate(placementStateNotifierProvider);
+    ref.invalidate(lessonSessionNotifierProvider);
+
+    final profile = wasAlreadyDemo
+        ? ref.read(learnerStateNotifierProvider).valueOrNull
+        : null;
     final courses = ref.read(courseStateNotifierProvider).courses;
     var hasStarted =
-        activeSessionHasStartedCourse.value ||
         (profile != null &&
             (courses.isNotEmpty
                 ? courses.any((c) => hasStartedCourse(c, profile))
@@ -117,7 +149,6 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
       hasStarted = hasStartedCourseInDemoSnapshot(asyncSnapshot);
     }
     activeSessionHasStartedCourse.value = hasStarted;
-    demoSessionActive.value = true;
     context.go(hasStarted ? '/dashboard' : '/courses');
   }
 
@@ -218,13 +249,16 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.stretch,
                       children: [
-                        Text(
-                          s.loginTitle,
-                          style: AppTypography.ui(
-                            fontSize: 22,
-                            fontWeight: FontWeight.w800,
-                            color: c.ink,
-                            letterSpacing: -0.4,
+                        Semantics(
+                          header: true,
+                          child: Text(
+                            s.loginTitle,
+                            style: AppTypography.ui(
+                              fontSize: 22,
+                              fontWeight: FontWeight.w800,
+                              color: c.ink,
+                              letterSpacing: -0.4,
+                            ),
                           ),
                         ),
                         const SizedBox(height: 4),
@@ -243,15 +277,6 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                           const SizedBox(height: 14),
                         ],
 
-                        Text(
-                          s.emailLabel,
-                          style: AppTypography.ui(
-                            fontSize: 12,
-                            fontWeight: FontWeight.w700,
-                            color: c.graphite,
-                          ),
-                        ),
-                        const SizedBox(height: 6),
                         TextField(
                           controller: _emailController,
                           keyboardType: TextInputType.emailAddress,
@@ -268,6 +293,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                             color: c.ink,
                           ),
                           decoration: InputDecoration(
+                            labelText: s.emailLabel,
                             hintText: s.emailHint,
                             prefixIcon: Icon(
                               Icons.mail_outline_rounded,
@@ -278,43 +304,6 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                         ),
                         const SizedBox(height: 14),
 
-                        Wrap(
-                          alignment: WrapAlignment.spaceBetween,
-                          crossAxisAlignment: WrapCrossAlignment.center,
-                          spacing: 8,
-                          runSpacing: 4,
-                          children: [
-                            Text(
-                              s.passwordLabel,
-                              style: AppTypography.ui(
-                                fontSize: 12,
-                                fontWeight: FontWeight.w700,
-                                color: c.graphite,
-                              ),
-                            ),
-                            TextButton(
-                              onPressed: () => context.push('/forgot-password'),
-                              style: TextButton.styleFrom(
-                                minimumSize: const Size(44, 44),
-                                padding: const EdgeInsets.symmetric(
-                                  horizontal: 8,
-                                  vertical: 8,
-                                ),
-                                tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-                                foregroundColor: c.brand,
-                              ),
-                              child: Text(
-                                s.forgotPassword,
-                                style: AppTypography.ui(
-                                  fontSize: 12,
-                                  fontWeight: FontWeight.w700,
-                                  color: c.brand,
-                                ),
-                              ),
-                            ),
-                          ],
-                        ),
-                        const SizedBox(height: 4),
                         TextField(
                           controller: _passwordController,
                           obscureText: !_passwordVisible,
@@ -334,7 +323,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                             color: c.ink,
                           ),
                           decoration: InputDecoration(
-                            hintText: s.passwordPlaceholder,
+                            labelText: s.passwordLabel,
                             prefixIcon: Icon(
                               Icons.lock_outline_rounded,
                               size: 18,
@@ -345,8 +334,8 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                                   ? s.passwordHideTooltip
                                   : s.passwordShowTooltip,
                               constraints: const BoxConstraints(
-                                minWidth: 44,
-                                minHeight: 44,
+                                minWidth: 48,
+                                minHeight: 48,
                               ),
                               onPressed: () => setState(
                                 () => _passwordVisible = !_passwordVisible,
@@ -360,7 +349,30 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                             ),
                           ),
                         ),
-                        const SizedBox(height: 20),
+                        Align(
+                          alignment: AlignmentDirectional.centerEnd,
+                          child: TextButton(
+                            onPressed: () => context.push('/forgot-password'),
+                            style: TextButton.styleFrom(
+                              minimumSize: const Size(48, 48),
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: 8,
+                                vertical: 8,
+                              ),
+                              tapTargetSize: MaterialTapTargetSize.padded,
+                              foregroundColor: c.brand,
+                            ),
+                            child: Text(
+                              s.forgotPassword,
+                              style: AppTypography.ui(
+                                fontSize: 12,
+                                fontWeight: FontWeight.w700,
+                                color: c.brand,
+                              ),
+                            ),
+                          ),
+                        ),
+                        const SizedBox(height: 12),
 
                         AppButton(
                           text: s.loginAction,
@@ -376,7 +388,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                         ),
                         const SizedBox(height: 14),
 
-                        if (!SupabaseConfig.hasRemoteConfiguration) ...[
+                        if (resolveAuthRepository(context).isDemoModeAllowed) ...[
                           Row(
                             children: [
                               Expanded(child: Divider(color: c.hairline)),
@@ -429,7 +441,8 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                             TextButton(
                               onPressed: () => context.push('/register'),
                               style: TextButton.styleFrom(
-                                minimumSize: const Size(44, 44),
+                                minimumSize: const Size(48, 48),
+                                tapTargetSize: MaterialTapTargetSize.padded,
                                 padding: const EdgeInsets.symmetric(
                                   horizontal: 8,
                                 ),
@@ -455,7 +468,8 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                     child: TextButton.icon(
                       onPressed: () => context.push('/welcome?replay=1'),
                       style: TextButton.styleFrom(
-                        minimumSize: const Size(44, 44),
+                        minimumSize: const Size(48, 48),
+                        tapTargetSize: MaterialTapTargetSize.padded,
                         foregroundColor: c.slatefine,
                       ),
                       icon: Icon(

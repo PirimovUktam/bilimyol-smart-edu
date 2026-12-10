@@ -50,7 +50,7 @@ class AppButton extends StatelessWidget {
       case AppButtonVariant.outline:
         backgroundColor = c.paper;
         foregroundColor = c.ink;
-        borderSide = BorderSide(color: c.hairline, width: 1.2);
+        borderSide = BorderSide(color: c.slatefine, width: 1.2);
         break;
       case AppButtonVariant.ghost:
         backgroundColor = Colors.transparent;
@@ -62,11 +62,13 @@ class AppButton extends StatelessWidget {
         break;
     }
 
-    final disabled = onPressed == null && !isLoading;
-    if (disabled) {
-      backgroundColor = c.mutedSurface;
+    final isDisabled = onPressed == null && !isLoading;
+    if (isDisabled && variant != AppButtonVariant.ghost) {
+      backgroundColor = c.subtle;
       foregroundColor = c.slatefine;
-      borderSide = BorderSide(color: c.hairline);
+      borderSide = BorderSide(color: c.slatefine, width: 1.0);
+    } else if (isDisabled && variant == AppButtonVariant.ghost) {
+      foregroundColor = c.faint;
     }
 
     final double verticalPadding = size == AppButtonSize.small
@@ -87,6 +89,18 @@ class AppButton extends StatelessWidget {
         ? 15.5
         : 14;
 
+    Widget wrapIcon(Widget icon) {
+      final themed = IconTheme.merge(
+        data: IconThemeData(color: foregroundColor),
+        child: icon,
+      );
+      if (!isDisabled) return themed;
+      return ColorFiltered(
+        colorFilter: ColorFilter.mode(foregroundColor, BlendMode.srcIn),
+        child: themed,
+      );
+    }
+
     final Widget buttonContent = Row(
       mainAxisSize: isFullWidth ? MainAxisSize.max : MainAxisSize.min,
       mainAxisAlignment: MainAxisAlignment.center,
@@ -101,15 +115,8 @@ class AppButton extends StatelessWidget {
             ),
           ),
           const SizedBox(width: 8),
-        ] else if (disabled) ...[
-          Icon(
-            Icons.lock_outline_rounded,
-            size: fontSize + 2,
-            color: foregroundColor,
-          ),
-          const SizedBox(width: 8),
         ] else if (leftIcon != null) ...[
-          leftIcon!,
+          wrapIcon(leftIcon!),
           const SizedBox(width: 8),
         ],
         Flexible(
@@ -123,40 +130,61 @@ class AppButton extends StatelessWidget {
             ),
           ),
         ),
-        if (!isLoading && !disabled && rightIcon != null) ...[
+        if (!isLoading && rightIcon != null) ...[
           const SizedBox(width: 8),
-          rightIcon!,
+          wrapIcon(rightIcon!),
         ],
       ],
     );
 
     final radius = BorderRadius.circular(14);
     return Semantics(
+      container: true,
       button: true,
-      enabled: !isLoading && !disabled,
+      enabled: !isLoading && !isDisabled,
       liveRegion: isLoading,
-      child: AnimatedContainer(
+      child: SizedBox(
         width: isFullWidth ? double.infinity : null,
-        constraints: const BoxConstraints(minHeight: 48),
-        duration: disableAnimations
-            ? Duration.zero
-            : const Duration(milliseconds: 180),
-        decoration: BoxDecoration(
-          color: backgroundColor,
-          borderRadius: radius,
-          border: borderSide == null ? null : Border.fromBorderSide(borderSide),
-        ),
-        child: Material(
-          color: Colors.transparent,
-          child: InkWell(
-            onTap: isLoading ? null : onPressed,
+        child: AnimatedContainer(
+          duration: disableAnimations
+              ? Duration.zero
+              : const Duration(milliseconds: 200),
+          decoration: BoxDecoration(borderRadius: radius),
+          child: Material(
+            color: Colors.transparent,
             borderRadius: radius,
-            child: Padding(
-              padding: EdgeInsets.symmetric(
-                vertical: verticalPadding,
-                horizontal: horizontalPadding,
+            clipBehavior: Clip.antiAlias,
+            child: Ink(
+              decoration: BoxDecoration(
+                color: backgroundColor,
+                borderRadius: radius,
+                border: borderSide != null
+                    ? Border.all(
+                        color: borderSide.color,
+                        width: borderSide.width,
+                      )
+                    : null,
               ),
-              child: buttonContent,
+              child: InkWell(
+                onTap: isLoading ? null : onPressed,
+                borderRadius: radius,
+                splashFactory: disableAnimations
+                    ? NoSplash.splashFactory
+                    : null,
+                child: ConstrainedBox(
+                  constraints: const BoxConstraints(
+                    minWidth: 48,
+                    minHeight: 48,
+                  ),
+                  child: Padding(
+                    padding: EdgeInsets.symmetric(
+                      vertical: verticalPadding,
+                      horizontal: horizontalPadding,
+                    ),
+                    child: buttonContent,
+                  ),
+                ),
+              ),
             ),
           ),
         ),

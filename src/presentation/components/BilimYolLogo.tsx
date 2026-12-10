@@ -4,6 +4,7 @@ import React from 'react';
 interface BilimYolLogoProps {
   size?: 'sm' | 'md' | 'lg';
   showSubtitle?: boolean;
+  compact?: boolean;
   className?: string;
   variant?: 'light' | 'dark' | 'auto';
   textColor?: string;
@@ -12,6 +13,7 @@ interface BilimYolLogoProps {
 export const BilimYolLogo: React.FC<BilimYolLogoProps> = ({
   size = 'md',
   showSubtitle = true,
+  compact = false,
   className = '',
   variant = 'auto',
   textColor,
@@ -45,12 +47,12 @@ export const BilimYolLogo: React.FC<BilimYolLogoProps> = ({
     : 'text-slate-900';
 
   return (
-    <div className={`flex items-center gap-3 select-none ${className}`}>
+    <div className={`flex items-center ${compact ? 'gap-1.5 sm:gap-2.5' : 'gap-3'} select-none ${className}`}>
       {/* Reference 2 Stylized Gradient Emblem */}
       <div
-        className={`${iconSizes[size]} rounded-2xl bg-gradient-to-tr from-brand to-path p-0.5 shadow-lg shadow-brand/25 flex items-center justify-center shrink-0`}
+        className={`${iconSizes[size]} rounded-2xl bg-gradient-to-tr from-[#4F46E5] to-[#0E7490] p-0.5 shadow-lg shadow-brand/25 flex items-center justify-center shrink-0`}
       >
-        <div className="w-full h-full bg-ink/20 rounded-[14px] flex items-center justify-center backdrop-blur-xs">
+        <div className="w-full h-full bg-slate-900/20 rounded-[14px] flex items-center justify-center backdrop-blur-xs">
           <svg
             viewBox="0 0 32 32"
             fill="none"
@@ -76,23 +78,25 @@ export const BilimYolLogo: React.FC<BilimYolLogoProps> = ({
         </div>
       </div>
 
-      <div className="flex flex-col">
+      <div className="flex flex-col min-w-0">
         <div className="flex items-center gap-1.5 leading-tight">
-          <span className={`font-black tracking-tight ${resolvedTextColor} ${titleSizes[size]}`}>
-            Bilim<span className={isDark ? 'text-indigo-200' : 'text-brand-dark'}>Yöl</span>
+          <span className={`font-black tracking-tight ${resolvedTextColor} ${compact ? 'text-sm sm:text-base' : titleSizes[size]}`}>
+            Bilim<span className={isDark ? 'text-indigo-200' : variant === 'light' ? 'text-[#4338CA]' : 'text-brand-dark'}>Yöl</span>
           </span>
           <span
-            className={`px-1.5 py-0.5 text-[11px] font-bold tracking-normal normal-case rounded-md shadow-2xs ${
+            className={`${compact ? 'hidden sm:inline-block ' : ''}px-1.5 py-0.5 text-[10px] font-extrabold tracking-wider uppercase rounded-md shadow-2xs ${
               isDark
                 ? 'bg-white/10 text-indigo-100 border border-white/20'
-                : 'bg-brand/8 text-brand-dark border border-brand/20'
+                : variant === 'light'
+                ? 'bg-[#eef2ff] text-[#3730a3] border border-[#a5b4fc]'
+                : 'bg-[var(--status-blue-bg)] text-[var(--status-blue-fg)] border border-[var(--status-blue-border)]'
             }`}
           >
             Smart Edu
           </span>
         </div>
         {showSubtitle && (
-          <span className={`text-[11px] font-semibold tracking-tight ${isDark ? 'text-white/60' : 'text-slatefine'}`}>{t('shell.logoDescription')}</span>
+          <span className={`text-[11px] font-semibold tracking-tight ${isDark ? 'text-white/75' : variant === 'light' ? 'text-slate-600' : 'text-slatefine'}`}>{t('shell.logoDescription')}</span>
         )}
       </div>
     </div>

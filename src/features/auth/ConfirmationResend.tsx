@@ -1,7 +1,8 @@
 import { LocalizedError, displayError } from '@/core/locales/LocalizedError';
 import { useTranslation } from '@/core/locales/useTranslation';
 import { useEffect, useState } from 'react';
-import { useAuth } from '@/core/context/AuthContext';
+import { useAuth } from '@/core/context/useAuth';
+import { AppLogger } from '@/core/runtime/appLogger';
 import { Button } from '@/presentation/components/Button';
 
 export function ConfirmationResend({ email }: { email: string }) {
@@ -24,7 +25,8 @@ export function ConfirmationResend({ email }: { email: string }) {
       const result = await resendConfirmation(email);
       setFailed(Boolean(result.error));
       setResult(result.error ?? 'sent');
-    } catch {
+    } catch (err) {
+      AppLogger.warn('ConfirmationResend', 'Unexpected confirmation resend error', err);
       setFailed(true);
       setResult(new LocalizedError('auth.resendFailed'));
     } finally {

@@ -4,7 +4,9 @@
     <application
         android:label="BilimYöl Smart Edu"
         android:name="${applicationName}"
-        android:icon="@drawable/bilimyol_launcher">
+        android:icon="@drawable/bilimyol_launcher"
+        android:allowBackup="false"
+        android:usesCleartextTraffic="false">
         <meta-data android:name="firebase_messaging_auto_init_enabled" android:value="false"/>
         <meta-data android:name="com.google.firebase.messaging.default_notification_channel_id" android:value="learning_notifications"/>
         <meta-data android:name="com.google.firebase.messaging.default_notification_icon" android:resource="@drawable/ic_learning_notification"/>
@@ -36,6 +38,12 @@
                 <category android:name="android.intent.category.BROWSABLE"/>
                 <data android:scheme="uz.bilimyol.mobile" android:host="auth" android:path="/reset-password"/>
             </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="uz.bilimyol.mobile" android:host="auth" android:path="/callback"/>
+            </intent-filter>
         </activity>
         <!-- Don't delete the meta-data below.
              This is used by the Flutter tool to generate GeneratedPluginRegistrant.java -->
@@ -52,6 +60,10 @@
         <intent>
             <action android:name="android.intent.action.PROCESS_TEXT"/>
             <data android:mimeType="text/plain"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:scheme="https"/>
         </intent>
     </queries>
 </manifest>

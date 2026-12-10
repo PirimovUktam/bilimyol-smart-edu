@@ -1,23 +1,25 @@
 import 'dart:async';
 
+import 'package:flutter/foundation.dart' show ValueListenable;
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart' show ScrollDirection;
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 
+import '../../app/curriculum_catalog.dart';
 import '../../app/providers.dart';
-import '../../core/config/supabase_config.dart';
 import '../../core/l10n/app_strings.dart';
 import '../../core/theme/app_semantic_colors.dart';
 import '../../core/theme/app_typography.dart';
 import '../../core/widgets/app_badge.dart';
 import '../../core/widgets/bilimyol_bottom_nav.dart';
 import '../../core/widgets/yolchi_ai_mascot.dart';
-import '../../data/datasources/demo_ai_data.dart';
-import '../../data/datasources/lessons_data.dart';
-import '../../data/services/i_ai_tutor_service.dart';
-import '../../data/services/supabase_ai_tutor_service.dart';
 import '../../domain/entities/lesson.dart';
 import '../../domain/entities/question.dart';
+import '../../domain/services/i_ai_tutor_service.dart';
+import '../lesson/interactive_lesson_screen.dart';
+import 'ai_tutor_chat_provider.dart';
 import 'yolchi_bubble.dart';
 
 class AITutorScreen extends ConsumerStatefulWidget {
@@ -30,27 +32,73 @@ class AITutorScreen extends ConsumerStatefulWidget {
   ConsumerState<AITutorScreen> createState() => _AITutorScreenState();
 }
 
+typedef _StreamingTarget = ({AITutorChatScope scope, String messageId});
+
 class _AITutorScreenState extends ConsumerState<AITutorScreen> {
   final TextEditingController _controller = TextEditingController();
   final ScrollController _scrollController = ScrollController();
-  final _history = <({String sender, String text})>[];
-  final Set<String> _helpfulMessageIds = <String>{};
-  final List<_ChatMessage> _messages = [
-    _ChatMessage(
-      id: 'welcome_0',
-      isAI: true,
-      text: '',
-      time: '',
-    ),
-  ];
   bool _isSending = false;
-  bool? _serviceOnline;
+  bool _isGeneratingLesson = false;
   int _requestGeneration = 0;
-  int _msgSequence = 1;
-  String? _streamingMessageId;
-  int _streamingVisibleLength = 0;
+  // Typewriter reveal state lives in leaf-scoped notifiers keyed by (scope, id)
+  // so each tick only rebuilds the active streaming YolchiBubble and switching
+  // courses never flashes truncated completed messages sharing the same id.
+  final ValueNotifier<_StreamingTarget?> _streamingTarget =
+      ValueNotifier<_StreamingTarget?>(null);
+  final ValueNotifier<int> _streamingVisibleLength = ValueNotifier<int>(0);
+  AITutorChatScope? _activeChatScope;
   Timer? _streamingTimer;
-  String? _lastFailedPrompt;
+  bool _revealScrollScheduled = false;
+
+  static const Duration _streamingTick = Duration(milliseconds: 32);
+
+  void _stopStreamingReveal({bool deferNotify = false}) {
+    _streamingTimer?.cancel();
+    _streamingTimer = null;
+    final targetToClear = _streamingTarget.value;
+    if (targetToClear == null) return;
+    if (deferNotify) {
+      scheduleMicrotask(() {
+        if (mounted &&
+            _streamingTimer == null &&
+            _streamingTarget.value == targetToClear) {
+          _streamingTarget.value = null;
+        }
+      });
+    } else {
+      _streamingTarget.value = null;
+    }
+  }
+
+  AITutorChatScope _resolveChatScope({required bool watch}) {
+    final authScope = watch
+        ? ref.watch(authSessionUserIdProvider)
+        : ref.read(authSessionUserIdProvider);
+    final profileId = watch
+        ? ref.watch(
+            learnerStateNotifierProvider.select((v) => v.valueOrNull?.id),
+          )
+        : ref.read(learnerStateNotifierProvider).valueOrNull?.id;
+    final courseId = watch
+        ? ref.watch(
+            courseStateNotifierProvider.select((s) => s.activeCourse?.id),
+          )
+        : ref.read(courseStateNotifierProvider).activeCourse?.id;
+    final lessonCourseId = watch
+        ? ref.watch(
+            lessonSessionNotifierProvider.select((s) => s.lesson?.courseId),
+          )
+        : ref.read(lessonSessionNotifierProvider).lesson?.courseId;
+
+    final effectiveUserId = (authScope != null && authScope.trim().isNotEmpty)
+        ? authScope.trim()
+        : (profileId != null && profileId.trim().isNotEmpty
+              ? profileId.trim()
+              : 'demo');
+    final effectiveCourseId =
+        widget.lesson?.courseId ?? courseId ?? lessonCourseId ?? 'global';
+    return (userId: effectiveUserId, courseId: effectiveCourseId);
+  }
 
   static AppStrings _resolveStrings(BuildContext context) {
     final registered = Localizations.of<AppStrings>(context, AppStrings);
@@ -65,6 +113,9 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
   @override
   void dispose() {
     _streamingTimer?.cancel();
+    _streamingTimer = null;
+    _streamingTarget.dispose();
+    _streamingVisibleLength.dispose();
     _controller.dispose();
     _scrollController.dispose();
     super.dispose();
@@ -78,68 +129,125 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
   }
 
   void _scrollToBottom({bool force = false}) {
+    final expectedScope = _activeChatScope;
     WidgetsBinding.instance.addPostFrameCallback((_) {
-      if (mounted) {
-        scrollToBottomSmart(_scrollController, force: force);
+      if (mounted && _activeChatScope == expectedScope) {
+        final disableAnimations =
+            MediaQuery.maybeDisableAnimationsOf(context) ?? false;
+        scrollToBottomSmart(
+          _scrollController,
+          force: force,
+          // While a reveal is growing the list every tick, animating toward a
+          // moving maxScrollExtent would be immediately superseded; jump instead.
+          disableAnimations:
+              disableAnimations || _streamingTarget.value != null,
+        );
       }
     });
   }
 
-  void _startStreamingReveal(String msgId, String fullText) {
+  /// Keeps the growing streaming bubble pinned to the bottom with a single
+  /// post-frame `jumpTo` per frame instead of stacking 150ms `animateTo` calls.
+  void _followRevealToBottom() {
+    if (_revealScrollScheduled) return;
+    _revealScrollScheduled = true;
+    final expectedScope = _activeChatScope;
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      _revealScrollScheduled = false;
+      if (!mounted || _activeChatScope != expectedScope) return;
+      scrollToBottomSmart(_scrollController, disableAnimations: true);
+    });
+  }
+
+  void _startStreamingReveal(
+    String msgId,
+    String fullText,
+    AITutorChatScope scope,
+  ) {
+    if (scope != _activeChatScope) return;
     _streamingTimer?.cancel();
+    _streamingTimer = null;
     final disableAnimations =
         MediaQuery.maybeDisableAnimationsOf(context) ?? false;
     if (disableAnimations || fullText.length <= 16) {
-      setState(() {
-        _streamingMessageId = null;
-      });
+      _streamingTarget.value = null;
       return;
     }
 
-    setState(() {
-      _streamingMessageId = msgId;
-      _streamingVisibleLength = 12.clamp(0, fullText.length);
-    });
+    final target = (scope: scope, messageId: msgId);
+    _streamingVisibleLength.value = _clampUtf16Boundary(
+      fullText,
+      12.clamp(0, fullText.length),
+    );
+    _streamingTarget.value = target;
 
-    final step = ((fullText.length / 18).ceil()).clamp(4, 28);
-    _streamingTimer = Timer.periodic(const Duration(milliseconds: 16), (timer) {
-      if (!mounted) {
+    // 32ms ticks with a doubled step keep the ~0.3s reveal duration of the
+    // previous 16ms/60Hz timer while halving the work per second.
+    final step = ((fullText.length / 9).ceil()).clamp(8, 56);
+    _streamingTimer = Timer.periodic(_streamingTick, (timer) {
+      if (!mounted || target.scope != _activeChatScope) {
         timer.cancel();
+        if (identical(_streamingTimer, timer)) {
+          _streamingTimer = null;
+          if (mounted && _streamingTarget.value == target) {
+            _streamingTarget.value = null;
+          }
+        }
         return;
       }
-      final nextLen = _streamingVisibleLength + step;
+      final reducedMotion =
+          MediaQuery.maybeDisableAnimationsOf(context) ?? false;
+      final nextLen = reducedMotion
+          ? fullText.length
+          : _clampUtf16Boundary(
+              fullText,
+              (_streamingVisibleLength.value + step).clamp(0, fullText.length),
+            );
       if (nextLen >= fullText.length) {
         timer.cancel();
-        setState(() {
-          _streamingMessageId = null;
-        });
+        _streamingTimer = null;
+        // Clear target before updating visible length so the leaf bubble
+        // detaches its length listener without firing a redundant tick rebuild.
+        _streamingTarget.value = null;
+        _streamingVisibleLength.value = fullText.length;
+        _scrollToBottom(force: false);
       } else {
-        setState(() {
-          _streamingVisibleLength = nextLen;
-        });
+        _streamingVisibleLength.value = nextLen;
+        _followRevealToBottom();
       }
-      _scrollToBottom(force: false);
     });
+  }
+
+  bool _shouldFollowReplyScroll(double pixelsAtSend) {
+    if (!_scrollController.hasClients) return true;
+    final pos = _scrollController.position;
+    if (pos.maxScrollExtent - pos.pixels <= 120) return true;
+    // Keep following when the post-send animateTo is still advancing downward
+    // and the learner has not scrolled upward away from the bottom.
+    return pos.isScrollingNotifier.value &&
+        pos.pixels >= pixelsAtSend &&
+        pos.userScrollDirection != ScrollDirection.forward;
   }
 
   Future<void> _sendMessage({String? prompt, bool retry = false}) async {
     final query = (prompt ?? _controller.text).trim();
     if (query.isEmpty || _isSending) return;
+    _stopStreamingReveal();
     final requestGeneration = ++_requestGeneration;
+    final chatScope = _resolveChatScope(watch: false);
+    final chatNotifier = ref.read(aiTutorChatHistoryProvider(chatScope).notifier);
+    final historySnapshot = List<({String sender, String text})>.unmodifiable(
+      ref.read(aiTutorChatHistoryProvider(chatScope)).history,
+    );
 
+    final pixelsAtSend =
+        _scrollController.hasClients ? _scrollController.position.pixels : 0.0;
+    chatNotifier.addUserMessage(
+      text: query,
+      time: _now(),
+      replaceFailedTurn: retry,
+    );
     setState(() {
-      if (retry && _messages.length >= 2) {
-        _messages.removeRange(_messages.length - 2, _messages.length);
-      }
-      _messages.add(
-        _ChatMessage(
-          id: 'msg_${_msgSequence++}',
-          isAI: false,
-          text: query,
-          time: _now(),
-        ),
-      );
-      _lastFailedPrompt = null;
       _isSending = true;
     });
     _controller.clear();
@@ -157,13 +265,15 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
     final activeNode = (roadmap != null && roadmap.courseId == effectiveCourseId)
         ? roadmap.nodes.where((n) => n.id == roadmap.activeNodeId).firstOrNull
         : null;
+    final authRepo = ref.read(authRepositoryProvider);
+    final allowDemoSeedLookup = authRepo.isDemoModeActive;
     final effectiveLesson =
         widget.lesson ??
         (lessonState.lesson?.courseId == effectiveCourseId
             ? lessonState.lesson
             : null) ??
-        (activeNode?.targetLessonId != null
-            ? seedLessons[activeNode!.targetLessonId!]
+        (allowDemoSeedLookup && activeNode?.targetLessonId != null
+            ? SeedLessonCatalog.byId(activeNode!.targetLessonId!)
             : null);
     final resolvedQuestion =
         widget.activeQuestion ??
@@ -190,28 +300,21 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
           profile?.scoresByCourse[effectiveCourseId]?[effectiveSkillId]?.score;
     }
 
-    var recentMistakes = const <String>[];
-    try {
-      final attempts = await ref
-          .read(learnerRepositoryProvider)
-          .getAnswerAttempts(12);
-      final mistakeLabels = <String>{};
-      for (final attempt in attempts) {
-        if (effectiveCourseId != null && attempt.courseId != effectiveCourseId) {
-          continue;
-        }
-        if (!attempt.isCorrect) {
-          final skillName = findSkillById(attempt.skillId)?.name;
-          if (skillName != null && skillName.trim().isNotEmpty) {
-            mistakeLabels.add(skillName);
-          }
-        }
-      }
-      recentMistakes = mistakeLabels.take(4).toList(growable: false);
-    } catch (_) {
-      recentMistakes = const [];
-    }
+    final recentMistakes = effectiveCourseId == null
+        ? const <String>[]
+        : (profile?.scoresByCourse[effectiveCourseId]?.values
+                  .where((item) => item.score < 70 || item.isWeakestFocus)
+                  .map((item) {
+                    final skillName =
+                        findSkillById(item.skillId)?.localizedName(lang) ??
+                        item.skillId;
+                    return '$skillName (${item.score}%)';
+                  })
+                  .take(4)
+                  .toList(growable: false) ??
+              const <String>[]);
 
+    var wasNearBottomBeforeReply = true;
     try {
       final service = ref.read(aiTutorServiceProvider);
       final response = await service.askTutor(
@@ -219,10 +322,10 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
           message: query,
           courseId: effectiveCourseId,
           skillId: effectiveSkillId,
-          lessonId: effectiveLesson?.id,
+          lessonId: effectiveLesson?.id ?? activeNode?.targetLessonId,
           topic: effectiveTopic,
           language: lang,
-          history: List.unmodifiable(_history),
+          history: historySnapshot,
           learnerScore: learnerScore,
           recentMistakes: recentMistakes,
           questionId: resolvedQuestion?.id,
@@ -231,63 +334,100 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
         ),
       );
       if (!mounted || requestGeneration != _requestGeneration) return;
-      final aiMsgId = 'msg_${_msgSequence++}';
+      wasNearBottomBeforeReply = _shouldFollowReplyScroll(pixelsAtSend);
+      final aiMsgId = chatNotifier.addAiMessage(
+        response: response,
+        time: _now(),
+        userPromptForHistory: query,
+      );
       setState(() {
         _isSending = false;
-        _serviceOnline = response.isAiGenerated;
-        _history.addAll([
-          (sender: 'user', text: _historyText(query)),
-          (sender: 'ai', text: _historyText(response.answer)),
-        ]);
-        if (_history.length > 6) _history.removeRange(0, _history.length - 6);
-        _messages.add(
-          _ChatMessage(
-            id: aiMsgId,
-            isAI: true,
-            text: response.answer,
-            time: _now(),
-          ),
-        );
       });
-      _startStreamingReveal(aiMsgId, response.answer);
+      _startStreamingReveal(aiMsgId, response.answer, chatScope);
     } on AITutorUnavailableException catch (e) {
       if (!mounted || requestGeneration != _requestGeneration) return;
+      wasNearBottomBeforeReply = _shouldFollowReplyScroll(pixelsAtSend);
+      chatNotifier.addErrorMessage(
+        text: e.message,
+        time: _now(),
+        failedPrompt: query,
+      );
       setState(() {
         _isSending = false;
-        _serviceOnline = false;
-        _lastFailedPrompt = query;
-        _messages.add(
-          _ChatMessage(
-            id: 'msg_${_msgSequence++}',
-            isAI: true,
-            text: e.message,
-            time: _now(),
-            isError: true,
-          ),
-        );
       });
     } catch (_) {
       if (!mounted || requestGeneration != _requestGeneration) return;
+      wasNearBottomBeforeReply = _shouldFollowReplyScroll(pixelsAtSend);
+      chatNotifier.addErrorMessage(
+        text: s.aiTutorGenericError,
+        time: _now(),
+        failedPrompt: query,
+      );
       setState(() {
         _isSending = false;
-        _serviceOnline = false;
-        _lastFailedPrompt = query;
-        _messages.add(
-          _ChatMessage(
-            id: 'msg_${_msgSequence++}',
-            isAI: true,
-            text: s.aiTutorGenericError,
-            time: _now(),
-            isError: true,
-          ),
-        );
       });
     }
-    _scrollToBottom(force: false);
+    if (chatScope == _activeChatScope && wasNearBottomBeforeReply) {
+      _scrollToBottom(force: true);
+    }
   }
 
-  String _historyText(String value) =>
-      value.length > 800 ? value.substring(0, 800) : value;
+  Future<void> _launchFormativePracticeLesson({
+    required String courseId,
+    required String skillId,
+    required String? topic,
+    required String lang,
+  }) async {
+    if (_isGeneratingLesson) return;
+    setState(() => _isGeneratingLesson = true);
+    try {
+      final profile = ref.read(learnerStateNotifierProvider).valueOrNull;
+      final learnerScore = profile?.scoresByCourse[courseId]?[skillId]?.score;
+      final generated = await ref
+          .read(lessonSessionNotifierProvider.notifier)
+          .startGeneratedLesson(
+            courseId: courseId,
+            skillId: skillId,
+            topic: topic,
+            learnerScore: learnerScore,
+            uiLocale: lang,
+          );
+      if (!mounted) return;
+      if (generated == null) {
+        final lessonError = ref
+            .read(lessonSessionNotifierProvider)
+            .lessonError
+            ?.trim();
+        final fallbackText = lang == 'ru'
+            ? 'Не удалось создать практический урок.'
+            : 'AI amaliy darsni yaratib bo‘lmadi.';
+        ScaffoldMessenger.of(context)
+          ..hideCurrentSnackBar()
+          ..showSnackBar(
+            SnackBar(
+              content: Text(
+                (lessonError != null && lessonError.isNotEmpty)
+                    ? lessonError
+                    : fallbackText,
+              ),
+            ),
+          );
+        return;
+      }
+      final router = GoRouter.maybeOf(context);
+      if (router != null) {
+        router.push('/lesson');
+      } else {
+        await Navigator.of(context).push<void>(
+          MaterialPageRoute(builder: (_) => const InteractiveLessonScreen()),
+        );
+      }
+    } finally {
+      if (mounted) {
+        setState(() => _isGeneratingLesson = false);
+      }
+    }
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -295,26 +435,84 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
     final s = _resolveStrings(context);
     final lang = s.isRu ? 'ru' : 'uz';
     final quickChips = s.aiTutorQuickPrompts;
-    final course = ref.watch(courseStateNotifierProvider).activeCourse;
+    final courseState = ref.watch(courseStateNotifierProvider);
+    final course = courseState.activeCourse;
+    final chatScope = _resolveChatScope(watch: true);
+    if (_activeChatScope != null && _activeChatScope != chatScope) {
+      _stopStreamingReveal(deferNotify: true);
+    }
+    _activeChatScope = chatScope;
+    final chatState = ref.watch(aiTutorChatHistoryProvider(chatScope));
+    final chatNotifier = ref.read(aiTutorChatHistoryProvider(chatScope).notifier);
+    final messages = <AITutorChatMessage>[
+      const AITutorChatMessage(id: 'welcome_0', isAI: true, text: '', time: ''),
+      ...chatState.messages,
+    ];
     final keyboardOpen = MediaQuery.viewInsetsOf(context).bottom > 100;
     final showChips = !keyboardOpen;
     final isLargeText = MediaQuery.textScalerOf(context).scale(1.0) > 1.35;
 
     final String statusLabel;
     final AppBadgeVariant statusVariant;
-    if (!SupabaseConfig.hasRemoteConfiguration) {
-      statusLabel = s.aiTutorStatusDemo;
+    String formatProviderLabel(String? provider, String? model, int? latencyMs) {
+      final p = (provider ?? '').trim().toLowerCase();
+      final providerText = p == 'gemini'
+          ? 'Gemini'
+          : p == 'opencode'
+              ? 'OpenCode'
+              : (provider != null &&
+                      provider.isNotEmpty &&
+                      provider != 'unknown' &&
+                      provider != 'deterministic-fallback')
+                  ? provider
+                  : s.aiTutorStatusOnline;
+      final hasModel = model != null &&
+          model.trim().isNotEmpty &&
+          model != 'unknown' &&
+          model != 'deterministic-fallback';
+      final latencySuffix = latencyMs != null && latencyMs > 0
+          ? ' · ${latencyMs}ms'
+          : '';
+      return hasModel
+          ? '$providerText · ${model.trim()}$latencySuffix'
+          : '$providerText$latencySuffix';
+    }
+
+    if (chatState.serviceOnline == true && !chatState.lastIsFallback) {
+      statusLabel = formatProviderLabel(
+        chatState.lastProvider,
+        chatState.lastModel,
+        chatState.lastLatencyMs,
+      );
+      statusVariant = AppBadgeVariant.emerald;
+    } else if (ref.watch(authRepositoryProvider).isDemoModeActive) {
+      statusLabel = chatState.lastIsFallback
+          ? '${s.aiTutorStatusDemo} · ${s.aiTutorStatusOfflineFallback}'
+          : s.aiTutorStatusDemo;
       statusVariant = AppBadgeVariant.blue;
-    } else if (_serviceOnline == false) {
+    } else if (chatState.serviceOnline == false && chatState.lastIsFallback) {
+      statusLabel = s.aiTutorStatusOfflineFallback;
+      statusVariant = AppBadgeVariant.amber;
+    } else if (chatState.serviceOnline == false) {
       statusLabel = s.aiTutorStatusOffline;
       statusVariant = AppBadgeVariant.rose;
-    } else if (_serviceOnline == true) {
-      statusLabel = s.aiTutorStatusOnline;
-      statusVariant = AppBadgeVariant.emerald;
     } else {
       statusLabel = s.aiTutorStatusPrompt;
       statusVariant = AppBadgeVariant.slate;
     }
+
+    final roadmap = ref.watch(roadmapStateNotifierProvider).valueOrNull;
+    final activeNode = (course != null &&
+            roadmap != null &&
+            roadmap.courseId == course.id)
+        ? roadmap.nodes.where((n) => n.id == roadmap.activeNodeId).firstOrNull
+        : null;
+    final practiceSkill = course != null
+        ? (courseState.activeSkills
+                  .where((sk) => sk.id == activeNode?.skillId)
+                  .firstOrNull ??
+              courseState.activeSkills.firstOrNull)
+        : null;
 
     final headerSubtitle = widget.lesson?.localizedTitle(lang) ??
         (course != null
@@ -366,7 +564,7 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
                         style: AppTypography.ui(
                           fontWeight: FontWeight.w600,
                           fontSize: 11,
-                          color: _serviceOnline == true
+                          color: chatState.serviceOnline == true
                               ? c.successText
                               : c.slatefine,
                         ),
@@ -376,8 +574,32 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
                 ),
               ],
             ),
+            actions: [
+              if (course != null &&
+                  widget.lesson == null &&
+                  practiceSkill != null)
+                IconButton(
+                  icon: const Icon(Icons.auto_stories_rounded),
+                  tooltip: s.isRu ? 'Практический урок' : 'AI amaliy dars',
+                  constraints: const BoxConstraints(
+                    minWidth: 48,
+                    minHeight: 48,
+                  ),
+                  onPressed: _isGeneratingLesson
+                      ? null
+                      : () => _launchFormativePracticeLesson(
+                            courseId: course.id,
+                            skillId: practiceSkill.id,
+                            topic:
+                                activeNode?.localizedTitle(lang) ??
+                                practiceSkill.localizedName(lang),
+                            lang: lang,
+                          ),
+                ),
+            ],
           ),
-          bottomNavigationBar: widget.lesson == null
+          bottomNavigationBar:
+              (widget.lesson == null && !BilimYolShellScope.isInShell(context))
               ? const BilimYolBottomNav(currentIndex: 2)
               : null,
           body: SafeArea(
@@ -405,47 +627,59 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
                         padding: EdgeInsets.symmetric(
                           vertical: shrinkWrap ? 6 : 12,
                         ),
-                        itemCount: _messages.length,
+                        itemCount: messages.length,
                         itemBuilder: (context, index) {
-                          final msg = _messages[index];
+                          final msg = messages[index];
                           final resolvedText = msg.id == 'welcome_0'
                               ? s.aiTutorWelcomeMessage
                               : msg.text;
-                          final isStreaming = _streamingMessageId == msg.id;
-                          final visibleText = isStreaming
-                              ? resolvedText.substring(
-                                  0,
-                                  _streamingVisibleLength.clamp(
-                                    0,
-                                    resolvedText.length,
-                                  ),
-                                )
-                              : resolvedText;
-                          return YolchiBubble(
-                            key: ValueKey(msg.id),
-                            id: msg.id,
-                            message: visibleText,
-                            isYolchi: msg.isAI,
-                            isStreaming: isStreaming,
-                            isError: msg.isError,
-                            time: msg.time,
-                            uiLocale: lang,
-                            showHelpfulAction:
-                                msg.isAI && !msg.isError && msg.id != 'welcome_0',
-                            isHelpful: _helpfulMessageIds.contains(msg.id),
-                            onToggleHelpful: () {
-                              setState(() {
-                                if (!_helpfulMessageIds.add(msg.id)) {
-                                  _helpfulMessageIds.remove(msg.id);
-                                }
-                              });
-                            },
+                          YolchiBubble buildBubble({
+                            required String text,
+                            required bool isStreaming,
+                          }) {
+                            return YolchiBubble(
+                              key: ValueKey((chatScope, msg.id)),
+                              id: msg.id,
+                              message: text,
+                              isYolchi: msg.isAI,
+                              isStreaming: isStreaming,
+                              isError: msg.isError,
+                              time: msg.time,
+                              uiLocale: lang,
+                              showHelpfulAction: msg.isAI &&
+                                  !msg.isError &&
+                                  msg.id != 'welcome_0',
+                              isHelpful:
+                                  chatState.helpfulMessageIds.contains(msg.id),
+                              onToggleHelpful: () =>
+                                  chatNotifier.toggleHelpful(msg.id),
+                            );
+                          }
+
+                          if (!msg.isAI) {
+                            return buildBubble(
+                              text: resolvedText,
+                              isStreaming: false,
+                            );
+                          }
+                          return _StreamingYolchiBubble(
+                            key: ValueKey(('stream_slot', chatScope, msg.id)),
+                            chatScope: chatScope,
+                            messageId: msg.id,
+                            fullText: resolvedText,
+                            streamingTarget: _streamingTarget,
+                            streamingVisibleLength: _streamingVisibleLength,
+                            builder: (text, isStreaming) => buildBubble(
+                              text: text,
+                              isStreaming: isStreaming,
+                            ),
                           );
                         },
                       );
                     }
 
-                    final retryButton = (!_isSending && _lastFailedPrompt != null)
+                    final retryButton =
+                        (!_isSending && chatState.lastFailedPrompt != null)
                         ? Padding(
                             padding: EdgeInsets.symmetric(
                               horizontal: 16,
@@ -455,13 +689,14 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
                               alignment: AlignmentDirectional.centerStart,
                               child: TextButton.icon(
                                 style: TextButton.styleFrom(
-                                  minimumSize: const Size(44, 44),
+                                  minimumSize: const Size(48, 48),
+                                  tapTargetSize: MaterialTapTargetSize.padded,
                                   foregroundColor: c.isDark
                                       ? c.brandStrong
                                       : c.brand,
                                 ),
                                 onPressed: () {
-                                  final failed = _lastFailedPrompt;
+                                  final failed = chatState.lastFailedPrompt;
                                   if (failed != null) {
                                     _sendMessage(prompt: failed, retry: true);
                                   }
@@ -493,59 +728,58 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
                         crossAxisAlignment: CrossAxisAlignment.end,
                         children: [
                           Expanded(
-                            child: Semantics(
-                              textField: true,
-                              label: s.aiTutorInputHint,
-                              child: Container(
-                                padding: const EdgeInsets.symmetric(
-                                  horizontal: 14,
-                                  vertical: 2,
+                            child: Container(
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: 14,
+                                vertical: 2,
+                              ),
+                              decoration: BoxDecoration(
+                                color: c.subtle,
+                                borderRadius: BorderRadius.circular(24),
+                                border: Border.all(color: c.hairline),
+                              ),
+                              child: TextField(
+                                controller: _controller,
+                                maxLength: 4000,
+                                minLines: 1,
+                                maxLines: isUltraTight
+                                    ? 1
+                                    : (keyboardOpen || isCompactVertical
+                                          ? 2
+                                          : 4),
+                                textInputAction: TextInputAction.send,
+                                style: AppTypography.ui(
+                                  fontSize: 13.5,
+                                  color: c.ink,
                                 ),
-                                decoration: BoxDecoration(
-                                  color: c.subtle,
-                                  borderRadius: BorderRadius.circular(24),
-                                  border: Border.all(color: c.hairline),
-                                ),
-                                child: TextField(
-                                  controller: _controller,
-                                  maxLength: 4000,
-                                  minLines: 1,
-                                  maxLines: isUltraTight
-                                      ? 1
-                                      : (keyboardOpen || isCompactVertical
-                                            ? 2
-                                            : 4),
-                                  textInputAction: TextInputAction.send,
-                                  style: AppTypography.ui(
-                                    fontSize: 14,
-                                    color: c.ink,
+                                decoration: InputDecoration(
+                                  counterText: '',
+                                  filled: false,
+                                  isDense: isUltraTight,
+                                  contentPadding: EdgeInsets.symmetric(
+                                    vertical: isUltraTight ? 4 : 8,
                                   ),
-                                  decoration: InputDecoration(
-                                    counterText: '',
-                                    filled: false,
-                                    contentPadding: EdgeInsets.symmetric(
-                                      vertical: isUltraTight ? 6 : 10,
-                                    ),
-                                    hintText: s.aiTutorInputHint,
-                                    hintStyle: AppTypography.ui(
-                                      fontSize: 14,
-                                      color: c.slatefine,
-                                    ),
-                                    border: InputBorder.none,
-                                    enabledBorder: InputBorder.none,
-                                    focusedBorder: InputBorder.none,
+                                  labelText: s.aiTutorInputHint,
+                                  labelStyle: AppTypography.ui(
+                                    fontSize: 13.5,
+                                    color: c.slatefine,
                                   ),
-                                  onSubmitted: (_) => _sendMessage(),
+                                  border: InputBorder.none,
+                                  enabledBorder: InputBorder.none,
+                                  focusedBorder: InputBorder.none,
                                 ),
+                                onSubmitted: (_) => _sendMessage(),
                               ),
                             ),
                           ),
                           const SizedBox(width: 8),
                           Semantics(
                             button: true,
+                            enabled: !_isSending,
                             label: s.aiTutorSendTooltip,
                             child: Tooltip(
                               message: s.aiTutorSendTooltip,
+                              excludeFromSemantics: true,
                               child: Material(
                                 type: MaterialType.transparency,
                                 shape: const CircleBorder(),
@@ -663,8 +897,8 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
                             children: [
                               buildMessageList(shrinkWrap: true),
                               if (_isSending) const YolchiTypingIndicator(),
-                              ?retryButton,
-                              ?chipsStrip,
+                              if (retryButton != null) retryButton,
+                              if (chipsStrip != null) chipsStrip,
                               composer,
                             ],
                           ),
@@ -687,8 +921,8 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
                           ),
                         Expanded(child: buildMessageList(shrinkWrap: false)),
                         if (_isSending) const YolchiTypingIndicator(),
-                        ?retryButton,
-                        ?chipsStrip,
+                        if (retryButton != null) retryButton,
+                        if (chipsStrip != null) chipsStrip,
                         composer,
                       ],
                     );
@@ -703,18 +937,121 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
   }
 }
 
-class _ChatMessage {
-  final String id;
-  final bool isAI;
-  final String text;
-  final String time;
-  final bool isError;
+/// Adjusts a UTF-16 code-unit offset so `String.substring(0, end)` never cuts
+/// between a high surrogate (`0xD800..0xDBFF`) and its trailing low surrogate.
+int _clampUtf16Boundary(String text, int rawEnd) {
+  var end = rawEnd.clamp(0, text.length);
+  if (end > 0 && end < text.length) {
+    final prev = text.codeUnitAt(end - 1);
+    final next = text.codeUnitAt(end);
+    if (prev >= 0xD800 && prev <= 0xDBFF && next >= 0xDC00 && next <= 0xDFFF) {
+      end += 1;
+    }
+  }
+  return end;
+}
 
-  _ChatMessage({
-    required this.id,
-    required this.isAI,
-    required this.text,
-    required this.time,
-    this.isError = false,
+/// Subscribes to [streamingVisibleLength] only while this bubble's
+/// `(chatScope, messageId)` matches [streamingTarget] and renders its child at
+/// a constant widget-tree depth so the underlying [YolchiBubble] `Element`
+/// (and entrance `TweenAnimationBuilder`) is never unmounted/remounted when
+/// streaming finishes.
+class _StreamingYolchiBubble extends StatefulWidget {
+  const _StreamingYolchiBubble({
+    super.key,
+    required this.chatScope,
+    required this.messageId,
+    required this.fullText,
+    required this.streamingTarget,
+    required this.streamingVisibleLength,
+    required this.builder,
   });
+
+  final AITutorChatScope chatScope;
+  final String messageId;
+  final String fullText;
+  final ValueListenable<_StreamingTarget?> streamingTarget;
+  final ValueListenable<int> streamingVisibleLength;
+  final Widget Function(String visibleText, bool isStreaming) builder;
+
+  @override
+  State<_StreamingYolchiBubble> createState() => _StreamingYolchiBubbleState();
+}
+
+class _StreamingYolchiBubbleState extends State<_StreamingYolchiBubble> {
+  bool _isStreaming = false;
+  bool _listeningToLength = false;
+
+  @override
+  void initState() {
+    super.initState();
+    widget.streamingTarget.addListener(_handleStreamingTargetChanged);
+    _syncStreamingState(notify: false);
+  }
+
+  @override
+  void didUpdateWidget(covariant _StreamingYolchiBubble oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.streamingTarget != widget.streamingTarget) {
+      oldWidget.streamingTarget.removeListener(_handleStreamingTargetChanged);
+      widget.streamingTarget.addListener(_handleStreamingTargetChanged);
+    }
+    if (oldWidget.streamingVisibleLength != widget.streamingVisibleLength &&
+        _listeningToLength) {
+      oldWidget.streamingVisibleLength.removeListener(_handleLengthChanged);
+      widget.streamingVisibleLength.addListener(_handleLengthChanged);
+    }
+    _syncStreamingState(notify: false);
+  }
+
+  @override
+  void dispose() {
+    widget.streamingTarget.removeListener(_handleStreamingTargetChanged);
+    if (_listeningToLength) {
+      widget.streamingVisibleLength.removeListener(_handleLengthChanged);
+      _listeningToLength = false;
+    }
+    super.dispose();
+  }
+
+  void _handleStreamingTargetChanged() => _syncStreamingState(notify: true);
+
+  void _handleLengthChanged() {
+    if (_isStreaming && mounted) {
+      setState(() {});
+    }
+  }
+
+  void _syncStreamingState({required bool notify}) {
+    final nextStreaming =
+        widget.streamingTarget.value ==
+        (scope: widget.chatScope, messageId: widget.messageId);
+    if (nextStreaming && !_listeningToLength) {
+      widget.streamingVisibleLength.addListener(_handleLengthChanged);
+      _listeningToLength = true;
+    } else if (!nextStreaming && _listeningToLength) {
+      widget.streamingVisibleLength.removeListener(_handleLengthChanged);
+      _listeningToLength = false;
+    }
+    if (nextStreaming != _isStreaming) {
+      _isStreaming = nextStreaming;
+      if (notify && mounted) {
+        setState(() {});
+      }
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final visibleText = _isStreaming
+        ? widget.fullText.substring(
+            0,
+            _clampUtf16Boundary(
+              widget.fullText,
+              widget.streamingVisibleLength.value,
+            ),
+          )
+        : widget.fullText;
+    return widget.builder(visibleText, _isStreaming);
+  }
 }

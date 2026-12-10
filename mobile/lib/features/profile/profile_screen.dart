@@ -1,12 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
-import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../../app/providers.dart';
 import '../../core/auth/auth_error_message.dart';
 import '../../core/auth/demo_session.dart';
-import '../../core/config/supabase_config.dart';
 import '../../core/l10n/app_strings.dart';
 import '../../core/notifications/native_notifications.dart';
 import '../../core/theme/app_semantic_colors.dart';
@@ -85,28 +83,19 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
     if (_isLoggingOut) return;
     final s = _profileStrings(context);
     final container = ProviderScope.containerOf(context, listen: false);
-    if (demoSessionActive.value) {
-      container.invalidate(placementStateNotifierProvider);
-      container.invalidate(lessonSessionNotifierProvider);
-      demoSessionActive.value = false;
-      context.go('/login');
-      return;
-    }
+    final authRepo = container.read(authRepositoryProvider);
+    final demo = demoSessionActive.value;
     setState(() => _isLoggingOut = true);
     try {
-      final auth = SupabaseConfig.client?.auth;
-      if (auth == null) throw StateError('No auth client.');
-      try {
-        await ref.read(nativeNotificationsProvider)?.disable();
-      } on Object {
-        // Device cleanup must not block account sign-out.
+      if (!demo) {
+        try {
+          await ref.read(nativeNotificationsProvider)?.disable();
+        } on Object {
+          // Device cleanup must not block account sign-out.
+        }
       }
-      await auth.signOut(scope: SignOutScope.local);
-      container.invalidate(learnerStateNotifierProvider);
-      container.invalidate(courseStateNotifierProvider);
-      container.invalidate(roadmapStateNotifierProvider);
-      container.invalidate(placementStateNotifierProvider);
-      container.invalidate(lessonSessionNotifierProvider);
+      await authRepo.signOutLocally();
+      await resetSessionState(container);
       if (mounted) context.go('/login');
     } on Object {
       if (mounted) _showMessage(s.signOutFailedError);
@@ -115,17 +104,56 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
     }
   }
 
-  Future<void> _sendPasswordReset() async {
-    final auth = SupabaseConfig.client?.auth;
-    final user = auth?.currentUser;
-    final email = user?.email;
-    if (_isSendingReset || auth == null || email == null) return;
+  Future<void> _confirmAndSignOutGlobal() async {
+    if (_isLoggingOut || _isSendingReset) return;
     final s = _profileStrings(context);
+    final confirmed = await showDialog<bool>(
+      context: context,
+      builder: (dialogCtx) => AlertDialog(
+        title: Text(s.logoutAllConfirmTitle),
+        content: Text(s.logoutAllConfirmBody),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.of(dialogCtx).pop(false),
+            child: Text(s.cancel),
+          ),
+          FilledButton(
+            onPressed: () => Navigator.of(dialogCtx).pop(true),
+            child: Text(s.logout),
+          ),
+        ],
+      ),
+    );
+    if (confirmed != true || !mounted) return;
+    final container = ProviderScope.containerOf(context, listen: false);
+    final authRepo = container.read(authRepositoryProvider);
+    setState(() => _isLoggingOut = true);
+    try {
+      try {
+        await ref.read(nativeNotificationsProvider)?.disable();
+      } on Object {
+        // Device cleanup must not block account sign-out.
+      }
+      await authRepo.signOutGlobal();
+      await resetSessionState(container);
+      if (mounted) context.go('/login');
+    } on Object {
+      if (mounted) _showMessage(s.signOutFailedError);
+    } finally {
+      if (mounted) setState(() => _isLoggingOut = false);
+    }
+  }
+
+  Future<void> _sendPasswordReset(String email) async {
+    final trimmed = email.trim();
+    if (_isSendingReset || _isLoggingOut || trimmed.isEmpty) return;
+    final s = _profileStrings(context);
+    final authRepo = ref.read(authRepositoryProvider);
     final confirmed = await showDialog<bool>(
       context: context,
       builder: (context) => AlertDialog(
         title: Text(s.profileResetPassword),
-        content: Text(s.profileResetLinkPrompt(email)),
+        content: Text(s.profileResetLinkPrompt(trimmed)),
         actions: [
           TextButton(
             onPressed: () => Navigator.of(context).pop(false),
@@ -138,16 +166,11 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
         ],
       ),
     );
-    if (!mounted || confirmed != true || auth.currentUser?.id != user?.id) {
-      return;
-    }
+    if (!mounted || confirmed != true) return;
     setState(() => _isSendingReset = true);
     try {
-      await auth.resetPasswordForEmail(
-        email,
-        redirectTo: SupabaseConfig.passwordRecoveryUrl,
-      );
-      if (mounted) _showMessage(s.resetLinkSentBody(email));
+      await authRepo.resetPasswordForEmail(trimmed);
+      if (mounted) _showMessage(s.resetLinkSentBody(trimmed));
     } on Object catch (error) {
       if (mounted) _showMessage(authErrorMessage(error, strings: s));
     } finally {
@@ -168,8 +191,14 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
       courseStateNotifierProvider.select((state) => state.activeCourse),
     );
     final settings = ref.watch(appSettingsProvider);
+    final authRepo = ref.watch(authRepositoryProvider);
     final demo = demoSessionActive.value;
-    final user = demo ? null : SupabaseConfig.client?.auth.currentUser;
+    final sessionUserId = ref.watch(authSessionUserIdProvider);
+    final email = demo ? null : authRepo.currentUserEmail;
+    final signedIn =
+        !demo && ((sessionUserId != null && sessionUserId != 'demo') || email != null);
+    final canPop =
+        GoRouter.maybeOf(context)?.canPop() ?? Navigator.canPop(context);
     final largeText = MediaQuery.textScalerOf(context).scale(1) > 1.35;
 
     return Scaffold(
@@ -181,8 +210,18 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
           maxLines: largeText ? null : 1,
           overflow: largeText ? TextOverflow.visible : TextOverflow.ellipsis,
         ),
+        leading: canPop
+            ? IconButton(
+                tooltip: s.back,
+                constraints: const BoxConstraints(minWidth: 48, minHeight: 48),
+                icon: const Icon(Icons.arrow_back_rounded),
+                onPressed: () => context.pop(),
+              )
+            : null,
       ),
-      bottomNavigationBar: const BilimYolBottomNav(currentIndex: 4),
+      bottomNavigationBar: BilimYolShellScope.isInShell(context)
+          ? null
+          : const BilimYolBottomNav(currentIndex: 4),
       body: SafeArea(
         child: Center(
           child: ConstrainedBox(
@@ -197,20 +236,26 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
               ),
               data: (profile) => LayoutBuilder(
                 builder: (context, constraints) {
+                  final isAdminOnly = profile.isAdmin && !demo;
                   final main = Column(
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     spacing: 16,
                     children: [
                       _personal(profile, demo: demo),
-                      _learning(profile, activeCourse),
-                      _progress(profile),
+                      if (isAdminOnly)
+                        _adminNotice()
+                      else ...[
+                        _learning(profile, activeCourse),
+                        _progress(profile),
+                      ],
                     ],
                   );
                   final account = _account(
                     settings,
                     demo: demo,
-                    signedIn: user != null,
-                    email: user?.email,
+                    signedIn: signedIn,
+                    isAdminOnly: isAdminOnly,
+                    email: email,
                   );
                   return SingleChildScrollView(
                     padding: const EdgeInsets.fromLTRB(16, 16, 16, 24),
@@ -238,18 +283,58 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
     );
   }
 
+  Widget _adminNotice() {
+    final s = _profileStrings(context);
+    final c = AppSemanticColors.of(context);
+    return AppCard(
+      padding: const EdgeInsets.all(16),
+      borderColor: c.warning.withValues(alpha: 0.35),
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Icon(
+            Icons.admin_panel_settings_outlined,
+            color: c.warningText,
+            size: 22,
+          ),
+          const SizedBox(width: 12),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  s.adminMobileNoticeTitle,
+                  style: Theme.of(context).textTheme.titleSmall,
+                ),
+                const SizedBox(height: 4),
+                Text(
+                  s.adminMobileNoticeBody,
+                  style: TextStyle(color: c.graphite),
+                ),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
   Widget _personal(LearnerProfile profile, {required bool demo}) {
     final s = _profileStrings(context);
     final theme = Theme.of(context);
     final c = AppSemanticColors.of(context);
     final uri = Uri.tryParse(profile.avatarUrl ?? '');
-    final avatar =
-        uri != null &&
-            uri.hasAuthority &&
-            (uri.scheme == 'https' || uri.scheme == 'http')
+    final avatar = uri != null && uri.hasAuthority && uri.scheme == 'https'
         ? NetworkImage(uri.toString())
         : null;
-    final initials = [profile.name, profile.lastName]
+    final displayFirst = profile.firstName.isNotEmpty
+        ? profile.firstName
+        : profile.name;
+    final displayFull = [
+      displayFirst,
+      profile.lastName,
+    ].where((part) => part.isNotEmpty).join(' ');
+    final initials = [displayFirst, profile.lastName]
         .map((name) => name.trim())
         .where((name) => name.isNotEmpty)
         .map((name) => name.characters.first.toUpperCase())
@@ -259,6 +344,7 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
       title: s.profilePersonal,
       action: IconButton(
         tooltip: s.profileEdit,
+        constraints: const BoxConstraints(minWidth: 48, minHeight: 48),
         icon: const Icon(Icons.edit_outlined),
         onPressed: () => _editProfile(profile),
       ),
@@ -285,11 +371,16 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(profile.fullName, style: theme.textTheme.titleLarge),
+                  Text(displayFull, style: theme.textTheme.titleLarge),
                   if (demo)
                     Text(
                       s.profileDemoAccount,
                       style: TextStyle(color: c.slatefine),
+                    )
+                  else if (profile.isAdmin)
+                    Text(
+                      s.profileBadgeAdmin,
+                      style: TextStyle(color: c.warningText),
                     ),
                 ],
               ),
@@ -297,7 +388,7 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
           ],
         ),
         const Divider(),
-        _ProfileValue(label: s.profileFirstName, value: profile.name),
+        _ProfileValue(label: s.profileFirstName, value: displayFirst),
         _ProfileValue(
           label: s.profileLastName,
           value: profile.lastName.isEmpty ? s.profileNotSet : profile.lastName,
@@ -407,6 +498,7 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
     AppSettingsState settings, {
     required bool demo,
     required bool signedIn,
+    required bool isAdminOnly,
     required String? email,
   }) {
     final s = _profileStrings(context);
@@ -464,21 +556,30 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
                 _ProfileAction(
                   icon: Icons.lock_outline_rounded,
                   label: s.profileResetPassword,
-                  onTap: _isSendingReset ? null : _sendPasswordReset,
+                  onTap: (_isSendingReset || _isLoggingOut)
+                      ? null
+                      : () => _sendPasswordReset(email),
                 ),
+              _ProfileAction(
+                icon: Icons.devices_outlined,
+                label: s.logoutAllAction,
+                onTap: (_isLoggingOut || _isSendingReset)
+                    ? null
+                    : _confirmAndSignOutGlobal,
+              ),
             ],
             const Divider(),
             _ProfileAction(
               icon: Icons.play_circle_outline_rounded,
               label: s.tourReplayAction,
               onTap: () {
-                ScaffoldMessenger.of(context).hideCurrentSnackBar();
+                ScaffoldMessenger.maybeOf(context)?.hideCurrentSnackBar();
                 context.go('/welcome?replay=1');
               },
             ),
           ],
         ),
-        if (signedIn) const NotificationSettings(),
+        if (signedIn && !isAdminOnly) const NotificationSettings(),
         if (demo)
           AppButton(
             text: s.demoResetAction,
@@ -537,7 +638,7 @@ class _ProfileSection extends StatelessWidget {
                 ),
               ),
             ),
-            ?action,
+            if (action case final actionWidget?) actionWidget,
           ],
         ),
         ...children,
@@ -640,7 +741,11 @@ class _EditProfileDialog extends StatefulWidget {
 
 class _EditProfileDialogState extends State<_EditProfileDialog> {
   final _form = GlobalKey<FormState>();
-  late final _first = TextEditingController(text: widget.profile.name);
+  late final _first = TextEditingController(
+    text: widget.profile.firstName.isNotEmpty
+        ? widget.profile.firstName
+        : widget.profile.name,
+  );
   late final _last = TextEditingController(text: widget.profile.lastName);
   late final _username = TextEditingController(
     text: widget.profile.username ?? '',
@@ -674,7 +779,7 @@ class _EditProfileDialogState extends State<_EditProfileDialog> {
       if (mounted) Navigator.of(context).pop(true);
     } on Object catch (error) {
       if (!mounted) return;
-      final taken = error is PostgrestException && error.code == '23505';
+      final taken = isUniqueViolationError(error);
       setState(() {
         _saving = false;
         if (taken) {

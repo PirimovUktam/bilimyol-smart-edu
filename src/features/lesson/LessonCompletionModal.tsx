@@ -11,12 +11,13 @@ interface LessonCompletionModalProps {
   lessonTitle: string;
   skill?: { name: string; score: number };
   mastery?: boolean;
+  formativeOnly?: boolean;
   onProceedToNext: () => void;
   onNextLesson?: () => void;
 }
 
-export function LessonCompletionModal({ isOpen, correctCount, totalCount, lessonTitle, skill, mastery, onProceedToNext, onNextLesson }: LessonCompletionModalProps) {
-  const { t } = useTranslation();
+export function LessonCompletionModal({ isOpen, correctCount, totalCount, lessonTitle, skill, mastery, formativeOnly = false, onProceedToNext, onNextLesson }: LessonCompletionModalProps) {
+  const { language, t } = useTranslation();
   return (
     <Modal isOpen={isOpen} title={t('lesson.completed')} maxWidth="sm" showClose={false} dismissable={false}>
       <div className="space-y-4">
@@ -25,14 +26,18 @@ export function LessonCompletionModal({ isOpen, correctCount, totalCount, lesson
         </span>
         <p className="break-words font-bold">{lessonTitle}</p>
         <p className="text-sm text-slatefine">
-          {mastery ? t('path.mastered') : `${correctCount} / ${totalCount} ${t('lesson.resultSaved')}`}
+          {formativeOnly
+            ? `${correctCount} / ${totalCount} · ${t('lesson.formativeXpBadge')}`
+            : mastery
+              ? t('path.mastered')
+              : `${correctCount} / ${totalCount} ${t('lesson.resultSaved')}`}
         </p>
         <p className="rounded-xl border border-brand/25 bg-sand px-3 py-2 text-xs font-bold text-brand-dark">
-          {t(mastery ? 'lesson.masterySaved' : 'adaptive.completionCycleNote')}
+          {t(formativeOnly ? 'lesson.formativeCompletedNote' : mastery ? 'lesson.masterySaved' : 'adaptive.completionCycleNote')}
         </p>
-        {skill && <Progress value={skill.score} showLabel ariaLabel={skill.name} tone="emerald" />}
+        {!formativeOnly && skill && <Progress value={skill.score} showLabel ariaLabel={skill.name} tone="emerald" />}
         <Button className="w-full" onClick={onProceedToNext} rightIcon={<ArrowRight aria-hidden="true" className="size-4" />}>{t('lesson.openPath')}</Button>
-        {onNextLesson && <Button className="w-full" variant="outline" onClick={onNextLesson} rightIcon={<ArrowRight aria-hidden="true" className="size-4" />}>Keyingi dars</Button>}
+        {onNextLesson && <Button className="w-full" variant="outline" onClick={onNextLesson} rightIcon={<ArrowRight aria-hidden="true" className="size-4" />}>{language === 'ru' ? 'Следующий урок' : 'Keyingi dars'}</Button>}
       </div>
     </Modal>
   );

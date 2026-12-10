@@ -53,9 +53,13 @@ describe('production learner repository contracts', () => {
     expect(backend.from).not.toHaveBeenCalled();
   });
 
-  it('propagates configured placement write failures without a demo attempt id', async () => {
-    backend.rpc.mockResolvedValue({ data: null, error: { message: 'remote unavailable' } });
-    await expect(new SupabaseLearnerRepository().savePlacementAttempt({ courseId: 'course_math_01', score: 100, submissions: [] })).rejects.toThrow('remote unavailable');
+  it('rejects retired online savePlacementAttempt and propagates advancePlacement failures without a demo attempt id', async () => {
+    const repo = new SupabaseLearnerRepository();
+    await expect(repo.savePlacementAttempt({ courseId: 'course_math_01', score: 100, submissions: [] })).rejects.toThrow(
+      /advance_placement|unsupported/i,
+    );
+    backend.rpc.mockResolvedValue({ data: null, error: { code: '42501', message: 'remote unavailable' } });
+    await expect(repo.advancePlacement('course_math_01')).rejects.toThrow('remote unavailable');
   });
 });
 

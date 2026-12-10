@@ -262,6 +262,7 @@ class _LearningPlanFormState extends ConsumerState<_LearningPlanForm> {
         SubjectType.english => s.entryEnglish,
         SubjectType.mathematics => s.entryMathematics,
         SubjectType.it => s.entryIt,
+        SubjectType.other => s.entryMathematics,
       },
     };
 
@@ -317,13 +318,16 @@ class _LearningPlanFormState extends ConsumerState<_LearningPlanForm> {
                     ),
                   ),
                   const SizedBox(height: 12),
-                  Text(
-                    s.entryStart,
-                    style: AppTypography.ui(
-                      fontSize: 24,
-                      fontWeight: FontWeight.w800,
-                      color: c.ink,
-                      height: 1.2,
+                  Semantics(
+                    header: true,
+                    child: Text(
+                      s.entryStart,
+                      style: AppTypography.ui(
+                        fontSize: 24,
+                        fontWeight: FontWeight.w800,
+                        color: c.ink,
+                        height: 1.2,
+                      ),
                     ),
                   ),
                   const SizedBox(height: 6),
@@ -390,10 +394,13 @@ class _LearningPlanFormState extends ConsumerState<_LearningPlanForm> {
             const SizedBox(height: 14),
             if (_route == _Start.diagnostic)
               AppCard(
-                child: ListTile(
-                  leading: const Icon(Icons.fact_check_outlined),
-                  title: Text(s.entryTestFirst),
-                  subtitle: Text(s.entryTestExplain),
+                child: Material(
+                  type: MaterialType.transparency,
+                  child: ListTile(
+                    leading: const Icon(Icons.fact_check_outlined),
+                    title: Text(s.entryTestFirst),
+                    subtitle: Text(s.entryTestExplain),
+                  ),
                 ),
               )
             else

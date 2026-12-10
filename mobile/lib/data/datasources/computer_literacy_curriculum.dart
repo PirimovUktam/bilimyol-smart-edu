@@ -16,13 +16,13 @@ final Map<String, dynamic> _course = Map<String, dynamic>.from(
   _document['course'] as Map,
 );
 final List<Map<String, dynamic>> _modules = (_document['modules'] as List)
-    .whereType<Map>()
+    .whereType<Map<Object?, Object?>>()
     .map(Map<String, dynamic>.from)
     .toList(growable: false);
 
 List<Map<String, dynamic>> _lessonsFor(Map<String, dynamic> module) =>
     (module['lessons'] as List)
-        .whereType<Map>()
+        .whereType<Map<Object?, Object?>>()
         .map(Map<String, dynamic>.from)
         .toList(growable: false);
 
@@ -149,7 +149,7 @@ Lesson _assessmentLesson(
 }) {
   final skillId = _moduleSkillId(moduleIndex);
   final questions = (assessment['questions'] as List)
-      .whereType<Map>()
+      .whereType<Map<Object?, Object?>>()
       .map(
         (question) => _question(Map<String, dynamic>.from(question), skillId),
       )
@@ -207,14 +207,14 @@ Lesson _computerLesson(
 ) {
   final skillId = _moduleSkillId(moduleIndex);
   final quiz = (authored['quiz'] as List)
-      .whereType<Map>()
+      .whereType<Map<Object?, Object?>>()
       .map(
         (question) => _question(Map<String, dynamic>.from(question), skillId),
       )
       .toList(growable: false);
   final lessonId = _string(authored['id']);
   final demonstrations = (authored['demonstration'] as List)
-      .whereType<Map>()
+      .whereType<Map<Object?, Object?>>()
       .map((item) => Map<String, dynamic>.from(item))
       .map(
         (item) =>
@@ -222,7 +222,7 @@ Lesson _computerLesson(
       )
       .toList(growable: false);
   final terms = (authored['terms'] as List)
-      .whereType<Map>()
+      .whereType<Map<Object?, Object?>>()
       .map((item) => Map<String, dynamic>.from(item))
       .map(
         (item) =>

@@ -668,7 +668,7 @@ void main() {
       await tester.pumpAndSettle();
       await tester.tap(find.text('TEKŞIRIŞ'));
       await tester.pumpAndSettle();
-      await tester.pump(const Duration(seconds: 5));
+      await tester.tap(find.text('Keyingi qadam'));
       await tester.pumpAndSettle();
 
       // Step 5: speaking_prompt (self_assessed)
@@ -696,12 +696,12 @@ void main() {
       await tester.ensureVisible(find.text('Yakunlaş'));
       await tester.tap(find.text('Yakunlaş'));
       await tester.pumpAndSettle();
-      await tester.pump(const Duration(seconds: 5));
-      await tester.pumpAndSettle();
       expect(
         container.read(lessonSessionNotifierProvider).isCompleted,
         isTrue,
       );
+      await tester.tap(find.text('Yöl xaritasiga qaytiş'));
+      await tester.pumpAndSettle();
 
       // 2) A2 M2 Shopping: word_match + fill_blank
       await container
@@ -726,7 +726,7 @@ void main() {
       }
       await tester.tap(find.text('TEKŞIRIŞ'));
       await tester.pumpAndSettle();
-      await tester.pump(const Duration(seconds: 5));
+      await tester.tap(find.text('Keyingi qadam'));
       await tester.pumpAndSettle();
 
       // Step 6: fill_blank ("much")
@@ -737,12 +737,12 @@ void main() {
       await tester.pumpAndSettle();
       await tester.tap(find.text('TEKŞIRIŞ'));
       await tester.pumpAndSettle();
-      await tester.pump(const Duration(seconds: 5));
-      await tester.pumpAndSettle();
       expect(
         container.read(lessonSessionNotifierProvider).isCompleted,
         isTrue,
       );
+      await tester.tap(find.text('Yöl xaritasiga qaytiş'));
+      await tester.pumpAndSettle();
 
       // 3) B1 M3 Narrative: steps 1-3 -> step 4 MCQ -> step 5 word_match -> step 6 writing_prompt (self_assessed) + 3 rubric criteria
       await container
@@ -764,7 +764,7 @@ void main() {
       await tester.pumpAndSettle();
       await tester.tap(find.text('TEKŞIRIŞ'));
       await tester.pumpAndSettle();
-      await tester.pump(const Duration(seconds: 5));
+      await tester.tap(find.text('Keyingi qadam'));
       await tester.pumpAndSettle();
 
       final b1M3Match = b1M3.steps[4].interactiveQuestion!;
@@ -778,7 +778,7 @@ void main() {
       }
       await tester.tap(find.text('TEKŞIRIŞ'));
       await tester.pumpAndSettle();
-      await tester.pump(const Duration(seconds: 5));
+      await tester.tap(find.text('Keyingi qadam'));
       await tester.pumpAndSettle();
 
       await tester.enterText(
@@ -839,7 +839,7 @@ void main() {
       await tester.pumpAndSettle();
       await tester.tap(find.text('TEKŞIRIŞ'));
       await tester.pumpAndSettle();
-      await tester.pump(const Duration(seconds: 5));
+      await tester.tap(find.text('Keyingi qadam'));
       await tester.pumpAndSettle();
 
       await tester.enterText(
@@ -849,12 +849,12 @@ void main() {
       await tester.pumpAndSettle();
       await tester.tap(find.text('TEKŞIRIŞ'));
       await tester.pumpAndSettle();
-      await tester.pump(const Duration(seconds: 5));
-      await tester.pumpAndSettle();
       expect(
         container.read(lessonSessionNotifierProvider).isCompleted,
         isTrue,
       );
+      await tester.tap(find.text('Yöl xaritasiga qaytiş'));
+      await tester.pumpAndSettle();
 
       // A2 Exit: step 1 audio -> step 2 listen MCQ -> step 3 read MCQ -> step 4 fill_blank -> step 5 sentence_order
       await container
@@ -876,7 +876,7 @@ void main() {
       await tester.pumpAndSettle();
       await tester.tap(find.text('TEKŞIRIŞ'));
       await tester.pumpAndSettle();
-      await tester.pump(const Duration(seconds: 5));
+      await tester.tap(find.text('Keyingi qadam'));
       await tester.pumpAndSettle();
 
       // Step 3: read MCQ
@@ -889,7 +889,7 @@ void main() {
       await tester.pumpAndSettle();
       await tester.tap(find.text('TEKŞIRIŞ'));
       await tester.pumpAndSettle();
-      await tester.pump(const Duration(seconds: 5));
+      await tester.tap(find.text('Keyingi qadam'));
       await tester.pumpAndSettle();
 
       // Step 4: fill_blank ("visited")
@@ -900,7 +900,7 @@ void main() {
       await tester.pumpAndSettle();
       await tester.tap(find.text('TEKŞIRIŞ'));
       await tester.pumpAndSettle();
-      await tester.pump(const Duration(seconds: 5));
+      await tester.tap(find.text('Keyingi qadam'));
       await tester.pumpAndSettle();
 
       // Step 5: sentence_order ("Can we meet before the train leaves?")
@@ -913,12 +913,12 @@ void main() {
       }
       await tester.tap(find.text('TEKŞIRIŞ'));
       await tester.pumpAndSettle();
-      await tester.pump(const Duration(seconds: 5));
-      await tester.pumpAndSettle();
       expect(
         container.read(lessonSessionNotifierProvider).isCompleted,
         isTrue,
       );
+      await tester.tap(find.text('Yöl xaritasiga qaytiş'));
+      await tester.pumpAndSettle();
 
       // B1 M2 Work & Study: steps 1-3 -> step 4 MCQ -> step 5 fill_blank ("do not have" / "don't have")
       await container
@@ -940,7 +940,7 @@ void main() {
       await tester.pumpAndSettle();
       await tester.tap(find.text('TEKŞIRIŞ'));
       await tester.pumpAndSettle();
-      await tester.pump(const Duration(seconds: 5));
+      await tester.tap(find.text('Keyingi qadam'));
       await tester.pumpAndSettle();
 
       final b1M2Fill = b1M2.steps[4].interactiveQuestion!;
@@ -951,12 +951,12 @@ void main() {
       await tester.pumpAndSettle();
       await tester.tap(find.text('TEKŞIRIŞ'));
       await tester.pumpAndSettle();
-      await tester.pump(const Duration(seconds: 5));
-      await tester.pumpAndSettle();
       expect(
         container.read(lessonSessionNotifierProvider).isCompleted,
         isTrue,
       );
+      await tester.tap(find.text('Yöl xaritasiga qaytiş'));
+      await tester.pumpAndSettle();
 
       // B1 M2 error_correction reinforcement via ReinforcementSheet
       await container
@@ -991,8 +991,8 @@ void main() {
       await tester.tap(find.text('Javobni Tekşiriş'));
       await tester.pumpAndSettle();
       expect(find.text('Ajoyib Natija!'), findsOneWidget);
-      await tester.ensureVisible(find.text('Daşboardga Ötiş'));
-      await tester.tap(find.text('Daşboardga Ötiş'));
+      await tester.ensureVisible(find.text('Darsga qaytiş'));
+      await tester.tap(find.text('Darsga qaytiş'));
       await tester.pumpAndSettle();
 
       // B1 M4 Decisions: step 4 conversation_completion
@@ -1016,6 +1016,12 @@ void main() {
       await tester.tap(find.text('TEKŞIRIŞ'));
       await tester.pumpAndSettle();
       expect(find.text('Töğri javob!'), findsOneWidget);
+      expect(
+        container.read(lessonSessionNotifierProvider).currentStepIndex,
+        3,
+      );
+      await tester.tap(find.text('Keyingi qadam'));
+      await tester.pumpAndSettle();
       expect(
         container.read(lessonSessionNotifierProvider).currentStepIndex,
         4,

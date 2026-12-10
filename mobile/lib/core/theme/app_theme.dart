@@ -44,6 +44,9 @@ class AppTheme {
     return ThemeData(
       useMaterial3: true,
       brightness: c.brightness,
+      materialTapTargetSize: MaterialTapTargetSize.padded,
+      fontFamily: 'Plus Jakarta Sans',
+      fontFamilyFallback: AppTypography.uiFontFallback,
       scaffoldBackgroundColor: c.canvas,
       colorScheme: colorScheme,
       extensions: [c],
@@ -73,8 +76,10 @@ class AppTheme {
         style: ElevatedButton.styleFrom(
           backgroundColor: c.ctaPrimary,
           foregroundColor: Colors.white,
-          elevation: 0,
-          minimumSize: const Size(0, 48),
+          elevation: 2,
+          shadowColor: c.ctaPrimary.withValues(alpha: 0.35),
+          minimumSize: const Size(48, 48),
+          tapTargetSize: MaterialTapTargetSize.padded,
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(14),
           ),
@@ -90,7 +95,8 @@ class AppTheme {
         style: FilledButton.styleFrom(
           backgroundColor: c.ctaPrimary,
           foregroundColor: Colors.white,
-          minimumSize: const Size(0, 48),
+          minimumSize: const Size(48, 48),
+          tapTargetSize: MaterialTapTargetSize.padded,
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(14),
           ),
@@ -106,8 +112,9 @@ class AppTheme {
         style: OutlinedButton.styleFrom(
           foregroundColor: c.ink,
           backgroundColor: c.paper,
-          minimumSize: const Size(0, 48),
-          side: BorderSide(color: c.hairline, width: 1.2),
+          minimumSize: const Size(48, 48),
+          tapTargetSize: MaterialTapTargetSize.padded,
+          side: BorderSide(color: c.slatefine, width: 1.2),
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(14),
           ),
@@ -117,6 +124,18 @@ class AppTheme {
             fontWeight: FontWeight.w700,
             color: c.ink,
           ),
+        ),
+      ),
+      textButtonTheme: TextButtonThemeData(
+        style: TextButton.styleFrom(
+          minimumSize: const Size(48, 48),
+          tapTargetSize: MaterialTapTargetSize.padded,
+        ),
+      ),
+      iconButtonTheme: IconButtonThemeData(
+        style: IconButton.styleFrom(
+          minimumSize: const Size(48, 48),
+          tapTargetSize: MaterialTapTargetSize.padded,
         ),
       ),
       inputDecorationTheme: InputDecorationTheme(

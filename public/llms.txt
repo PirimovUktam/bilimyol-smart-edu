@@ -16,7 +16,7 @@ BilimYöl oddiy AI chatbot emas — öquvçining darajasini aniqlab, bilim böş
 
 - **5 bosqiçli sikl:** Diagnostika (`01`) → Bilim profili (`02`) → Individual yöl (`03`) → Adaptiv maşq (`04`) → Progressni qayta ölçaş (`05`).
 - **6 ta Explainable AI mezoni:** Maqsad, Könikmalar profili, Bilim darajasi, Xatolar va böşliqlar, Örganiş tezligi, Kunlik vaqt byudjeti.
-- **Yönalişlar:** Matematika, Ingliz tili, IT & Kodlaş.
+- **Yönalişlar:** Matematika, Ingliz tili, Mantiq, Kompyuter savodxonligi.
 
 ## Agentic Discovery
 

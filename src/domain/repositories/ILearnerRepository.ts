@@ -1,5 +1,5 @@
 import { LearnerProfile } from '../entities/LearnerProfile';
-import type { QuestionType } from '../entities/Question';
+import type { QuestionEvaluationMode, QuestionType } from '../entities/Question';
 import { SkillScore } from '../entities/SkillScore';
 
 export interface AnswerAttemptRecord {
@@ -12,6 +12,8 @@ export interface AnswerAttemptRecord {
   selectedIndex: number;
   selectedAnswer: string;
   isCorrect: boolean;
+  xpAwarded?: number;
+  idempotencyKey?: string;
   timestamp: number;
 }
 
@@ -40,9 +42,19 @@ export interface SubmitAnswerAttemptRequest {
   selectedIndex: number;
   selectedAnswer: string;
   questionType?: QuestionType;
-  evaluationMode?: 'deterministic' | 'self_assessed';
+  evaluationMode?: QuestionEvaluationMode;
   language?: 'uz' | 'ru';
   idempotencyKey?: string;
+}
+
+export interface SubmitAIPracticeAttemptRequest {
+  itemId: string;
+  selectedIndex: number;
+  courseId?: string;
+  skillId?: string;
+  lessonId?: string;
+  selectedAnswer?: string;
+  language?: 'uz' | 'ru';
 }
 
 export interface SubmitAnswerAttemptResult {
@@ -56,6 +68,9 @@ export interface SubmitAnswerAttemptResult {
   totalXp?: number;
   totalAttempts?: number;
   correctAttempts?: number;
+  effectiveAttemptCount?: number;
+  streakDays?: number;
+  lastActiveDate?: string;
   alreadyProcessed?: boolean;
 }
 
@@ -82,6 +97,13 @@ export interface DailyActivitySummary {
   lessonsCompleted: number;
   questionsAnswered?: number;
   correctAnswers?: number;
+  accuracyPercent?: number;
+}
+
+export interface ProfileUpdateOptions {
+  isCurrent?: () => boolean;
+  skipPreRead?: boolean;
+  baseProfile?: LearnerProfile;
 }
 
 export interface ILearnerRepository {
@@ -95,9 +117,26 @@ export interface ILearnerRepository {
   readonly supportsServerPlacementPersistence?: boolean;
   /** Reinforcement RPCs persist authoritative scores, rewards and completion. */
   readonly supportsServerReinforcementPersistence?: boolean;
+  getCachedProfile?(): LearnerProfile | null;
+  invalidateProfileCache?(): void;
+  applyAnswerAttemptDelta?(
+    courseId: string,
+    skillId: string,
+    delta: {
+      newSkillScore?: number;
+      xpAwarded?: number;
+      totalXp?: number;
+      totalAttempts?: number;
+      effectiveAttemptCount?: number;
+      streakDays?: number;
+      lastActiveDate?: string;
+      alreadyProcessed?: boolean;
+      idempotencyKey?: string;
+    },
+  ): LearnerProfile | null;
   getProfile(): Promise<LearnerProfile>;
   getCurrentProfile(): Promise<LearnerProfile>;
-  updateProfile(updates: Partial<LearnerProfile>): Promise<LearnerProfile>;
+  updateProfile(updates: Partial<LearnerProfile>, options?: ProfileUpdateOptions): Promise<LearnerProfile>;
   saveSkillScores(courseId: string, scores: Record<string, SkillScore>): Promise<void>;
   savePlacementAttempt(data: PlacementAttemptData): Promise<string>;
   evaluatePlacementAnswer(
@@ -109,6 +148,7 @@ export interface ILearnerRepository {
   markNodeCompleted(nodeId: string): Promise<void>;
   markReinforcementCompleted(reinforcementId: string, context?: ReinforcementCompletionContext): Promise<ReinforcementCompletionResult | void>;
   submitAnswerAttempt(request: SubmitAnswerAttemptRequest): Promise<SubmitAnswerAttemptResult>;
+  submitAIPracticeAttempt?(request: SubmitAIPracticeAttemptRequest): Promise<SubmitAnswerAttemptResult>;
   recordAnswerAttempt(attempt: Omit<AnswerAttemptRecord, 'id' | 'timestamp'>): Promise<AnswerAttemptRecord>;
   getAnswerAttempts(limit?: number): Promise<AnswerAttemptRecord[]>;
   getDailyActivity(days?: number): Promise<DailyActivitySummary[]>;

@@ -11,14 +11,14 @@ platforma.
 
 ## Işga tuşiriş
 
-Talablar: Flutter `>=3.44.0` (loyiha `3.45.0-0.1.pre` beta bilan qurilgan) va
+Talablar: Flutter `>=3.44.0` (CI `3.47.9` `stable` kanaliga pin qilingan, Dart `^3.12.0`) va
 Android SDK.
 
 ```powershell
 cd mobile
 flutter pub get
-flutter analyze      # No issues found
-flutter test         # 69/69 passed
+flutter analyze --fatal-infos   # No issues found
+flutter test --coverage         # 750+ tests (>= 87% LCOV floor enforced in CI)
 flutter run          # qurilma/emulyatorda
 ```
 
@@ -75,10 +75,10 @@ Kunlik eslatma sozlamasi vebda ham shu hisobga tegishli.
 
 | Fan | Könikmalar | Darslar |
 |---|---|---|
-| Matematika | Algebra, Tenglamalar, Funksiyalar, Grafiklar | 3 |
-| Ingliz tili | Vocabulary, Grammar, Listening, Reading | 3 |
+| Matematika | Algebra, Tenglamalar, Funksiyalar, Grafiklar | 10 |
+| Ingliz tili | Vocabulary, Grammar, Listening, Reading | 33 |
 | Kompyuter savodxonligi | Windows, fayllar, internet, ofis, xavfsizlik | 62 |
-| Mantiq | Boşqotirmalar, Qonuniyatlar | 2 |
+| Mantiq | Boşqotirmalar, Qonuniyatlar | 12 |
 
 Har bir fan uçun diagnostika savollari, yöl xaritasi va mustahkamlaş
 maşqlari mavjud.
@@ -94,12 +94,12 @@ maşqlari mavjud.
 4. **Bilim xaritasi** — zaif könikma ogohlantiriş bilan körsatiladi.
 5. **Yöl xaritasi** — adaptiv bosqiçlar; zaif mavzu mustahkamlaşga tuşadi.
 6. **Dars** — nazariya, formula, interaktiv savol. Ataylab **xato javob**
-   tanlang: Yölçi AI oynasi tanlangan javob, **töğri javob**, sabab va
-   remediativ qadamni körsatadi.
+   tanlang: Yölçi AI oynasi tanlangan javobni tahlil qilib, töğri javobni
+   spoyler qilmasdan sabab va yönaltiruvçi (remediativ) qadamni körsatadi.
 7. **Mustahkamlaş** — töğri javob bering; bal va XP yangilanadi.
 8. **Dashboard** — kunlik maqsad, streak, XP va keyingi qadam.
-9. **Demo Reset** — dashboard yuqorisidagi qora panel orqali holatni istalgan
-   vaqtda qayta boşlang.
+9. **Demo Reset** — faqat non-production Demo rejimida profil yoki demo
+   boşqaruvi orqali holatni qayta boşlang.
 
 ---
 
@@ -127,6 +127,6 @@ lib/
 
 ## Sifat holati
 
-- `flutter analyze` — 0 xato, 0 ogohlantiriş.
-- `flutter test` — 69/69 test ötadi.
-- `flutter build apk --release` — muvaffaqiyatli.
+- `flutter analyze --fatal-infos` — 0 xato, 0 ogohlantiriş.
+- `flutter test --coverage` — CI `3.47.9` `stable` kanalida töliq suite (`>= 87%` LCOV çegarasi bilan) tekşiriladi.
+- Imzolangan Android/iOS production release `mobile/android/key.properties` va real signing credential'lariga boğliq (`FIX-P0-26`).

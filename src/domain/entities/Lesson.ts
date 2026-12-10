@@ -46,11 +46,14 @@ export interface LessonStep {
   formulaData?: {
     latex: string;
     description: string;
-    variables: { symbol: string; meaning: string }[];
+    descriptionRu?: string;
+    variables: { symbol: string; meaning: string; meaningRu?: string }[];
   };
   visualModelData?: {
     type: 'function_graph' | 'audio_wave';
-    functionExpr?: string; // e.g. "2x + 3"
+    functionExpr?: string; // e.g. "y = 2x - 4"
+    k?: number;
+    b?: number;
     points?: { x: number; y: number; label?: string }[];
     audioTranscript?: string;
     speakerName?: string;
@@ -124,5 +127,20 @@ export interface Lesson {
   isAiGenerated?: boolean;
   /** Set when AI failed and this is a deterministic demo fallback lesson. */
   isDeterministicFallback?: boolean;
+  /** Formative practice lessons must never grant official XP, mastery, streak, or completion. */
+  isFormativeOnly?: boolean;
   computerContent?: ComputerLessonContent;
+}
+
+export function isFormativeAILesson(
+  lesson: Pick<Lesson, 'id' | 'isAiGenerated' | 'isDeterministicFallback' | 'isFormativeOnly'> | null | undefined,
+): boolean {
+  if (!lesson) return false;
+  return Boolean(
+    lesson.isFormativeOnly ||
+      lesson.isAiGenerated ||
+      lesson.isDeterministicFallback ||
+      lesson.id.startsWith('lesson_ai_') ||
+      lesson.id.startsWith('lesson_fallback_'),
+  );
 }

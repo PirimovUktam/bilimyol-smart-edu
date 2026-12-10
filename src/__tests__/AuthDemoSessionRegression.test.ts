@@ -33,11 +33,8 @@ describe('configured Supabase demo-session regression', () => {
   it('allows a real authenticated profile in a configured environment', () => {
     const session = { user: { id: 'auth-user' } } as never;
 
-    expect(isProtectedAuthReady(session, {
-      ...demoProfile,
-      id: 'auth-user',
-      email: 'student@example.uz',
-    }, false)).toBe(true);
+    const authenticatedProfile = { ...demoProfile, id: 'auth-user', email: 'student@example.uz' };
+    expect(isProtectedAuthReady(session, authenticatedProfile, false)).toBe(true);
   });
 
   it('requires a profile even when the demo mode flag is set', () => {

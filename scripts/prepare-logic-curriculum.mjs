@@ -113,7 +113,7 @@ function dartValue(key, value) {
   if (key === 'status') return 'NodeStatus.' + value;
   if (key === 'difficulty') return 'QuestionDifficulty.' + value;
   if (key === 'media') {
-    const { kind, language, reviewStatus, ...text } = value;
+    const { kind: _kind, language: _language, reviewStatus: _reviewStatus, ...text } = value;
     return 'LessonMedia(kind: LessonMediaKind.image, language: LessonMediaLanguage.uz, ' + fields(text) + ')';
   }
   if (key === 'interactiveQuestion' || key === 'reinforcementExercise') return 'Question(' + fields(value) + ')';

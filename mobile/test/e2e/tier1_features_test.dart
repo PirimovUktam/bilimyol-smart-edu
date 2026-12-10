@@ -388,11 +388,11 @@ void main() {
         );
 
         final fields = find.byType(TextField);
-        expect(fields, findsNWidgets(4));
+        expect(fields, findsNWidgets(5));
         await tester.enterText(fields.at(0), 'Aziza');
-        await tester.enterText(fields.at(1), 'aziza@misol.uz');
-        await tester.enterText(fields.at(2), 'parol123');
+        await tester.enterText(fields.at(2), 'aziza@misol.uz');
         await tester.enterText(fields.at(3), 'parol123');
+        await tester.enterText(fields.at(4), 'parol123');
 
         await scrollAndTap(
           tester,
@@ -1208,7 +1208,26 @@ void main() {
             find.textContaining('Birinçi darsni boşlaş', findRichText: true),
           );
 
-          await submitLessonQuiz(tester, correct: true);
+          await submitLessonQuiz(
+            tester,
+            correct: true,
+            dismissCompletionModal: false,
+          );
+          expect(find.byType(AlertDialog), findsOneWidget);
+          expect(
+            find.textContaining('Dars yakunlandi!', findRichText: true),
+            findsOneWidget,
+          );
+          await scrollAndTap(
+            tester,
+            find.descendant(
+              of: find.byType(AlertDialog),
+              matching: find.textContaining(
+                'Yöl xaritasiga qaytiş',
+                findRichText: true,
+              ),
+            ),
+          );
           await tapBottomNav(tester, L10nExpect.navProgress);
 
           expect(
@@ -1608,7 +1627,26 @@ void main() {
             tester,
             find.textContaining('Birinçi darsni boşlaş', findRichText: true),
           );
-          await submitLessonQuiz(tester, correct: true);
+          await submitLessonQuiz(
+            tester,
+            correct: true,
+            dismissCompletionModal: false,
+          );
+          expect(find.byType(AlertDialog), findsOneWidget);
+          expect(
+            find.textContaining('Dars yakunlandi!', findRichText: true),
+            findsOneWidget,
+          );
+          await scrollAndTap(
+            tester,
+            find.descendant(
+              of: find.byType(AlertDialog),
+              matching: find.textContaining(
+                'Yöl xaritasiga qaytiş',
+                findRichText: true,
+              ),
+            ),
+          );
           await tapBottomNav(tester, L10nExpect.navProgress);
 
           expect(find.textContaining('1/4 Olingan', findRichText: true), findsOneWidget);

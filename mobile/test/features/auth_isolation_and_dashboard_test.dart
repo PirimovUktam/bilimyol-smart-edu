@@ -43,9 +43,9 @@ void main() {
 
       final fields = find.byType(TextField);
       await tester.enterText(fields.at(0), 'Ali');
-      await tester.enterText(fields.at(1), 'ali@example.com');
-      await tester.enterText(fields.at(2), 'secret123');
+      await tester.enterText(fields.at(2), 'ali@example.com');
       await tester.enterText(fields.at(3), 'secret123');
+      await tester.enterText(fields.at(4), 'secret123');
       await tester.pump();
 
       final submitBtn = find.text('Hisob Yaratiş');
@@ -130,7 +130,7 @@ void main() {
       await tester.tap(find.text('Tavsiya'));
       await tester.pumpAndSettle();
       expect(find.text('Ingliz tili'), findsOneWidget);
-      expect(find.text('Kompyuter savodxonligi'), findsOneWidget);
+      expect(find.text('Kompyuter savodxonligi'), findsNWidgets(2));
       expect(find.text('Mantiq'), findsOneWidget);
       expect(find.text('Matematika'), findsOneWidget);
 
@@ -139,7 +139,7 @@ void main() {
       await tester.pumpAndSettle();
       expect(find.text('Matematika'), findsNWidgets(2));
       expect(find.text('Ingliz tili'), findsOneWidget);
-      expect(find.text('Kompyuter savodxonligi'), findsOneWidget);
+      expect(find.text('Kompyuter savodxonligi'), findsNWidgets(2));
       expect(find.text('Mantiq'), findsOneWidget);
       expect(tester.takeException(), isNull);
     });

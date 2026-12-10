@@ -8,6 +8,8 @@ import {
   assertCourseIdentity,
   assertSingleCefrLevelScope,
   completeInteractiveStepAndFinishLesson,
+  completeA1GreetingsNode,
+  completeA1SpeakingNode,
   completeMcqLesson,
   completeVisibleFlashcardDeck,
   finishCompletionDialog,
@@ -55,7 +57,7 @@ export function registerTests() {
           true,
           'Expected Tashkent greeting illustration loaded.',
         );
-        await main.locator('audio[src="/lesson-media/english/a1-starter-dialogue.wav"]').waitFor({ state: 'visible' });
+        await main.locator('audio[src="/lesson-media/english/a1-starter-dialogue.m4a"]').waitFor({ state: 'visible' });
         await main.getByRole('button', { name: 'Qayta tinglaş' }).click();
         await main.locator('summary', { hasText: 'Matnli bayon' }).click();
         await main.locator('[lang="en"]').getByText('Aziza:').waitFor({ state: 'visible' });
@@ -133,6 +135,10 @@ export function registerTests() {
             break;
           }
           await main.getByRole('button', { name: /Keyingi savol/i }).click();
+          await main
+            .getByText(new RegExp(`^${step + 1}\\s*/\\s*\\d+\\s+(savol|вопрос)`, 'i'))
+            .first()
+            .waitFor({ state: 'visible' });
         }
 
         assert.equal(
@@ -221,10 +227,16 @@ export function registerTests() {
         const main = page.getByRole('main');
         await openRoadmapNodeLesson(page, /^Listening$/i);
         await advanceLessonStep(page, /2\. Audio Xabarni Tinglaş/i);
-        await main.locator('audio[src="/lesson-media/english/a1-listening-lecture-time.wav"]').waitFor({ state: 'visible' });
+        await main.locator('audio[src="/lesson-media/english/a1-listening-lecture-time.m4a"]').waitFor({ state: 'visible' });
         await main.locator('summary', { hasText: 'Matnli bayon' }).click();
         await main.locator('[lang="en"]').getByText(/in the afternoon/i).waitFor({ state: 'visible' });
         await completeMcqLesson(page, '15:15 (quarter past three)');
+
+        // Complete remaining Module 3 sequential nodes to unlock Reading (node_eng_read).
+        await openRoadmapNodeLesson(page, /Soat va jadval/i);
+        await completeMcqLesson(page, '07:45');
+        await openRoadmapNodeLesson(page, /Modul yakuni: 3-bölim sinovi/i);
+        await completeMcqLesson(page, 'The study desk is beside the window.');
 
         // Open newly unlocked Reading node
         const readCard = main.locator('li').filter({
@@ -253,8 +265,8 @@ export function registerTests() {
         await main.getByText('Qadam 2 / 3', { exact: true }).waitFor({ state: 'visible' });
         await completeMcqLesson(page, 'Tögarak buyumlarni ta’mirlab, çiqindini kamaytiradi');
 
-        await main.getByText('4 / 31 mavzu yakunlangan').waitFor({ state: 'visible' });
-        await getCefrLevelSection(main, 'A1').getByText('4 / 15 mavzu yakunlangan').waitFor({ state: 'visible' });
+        await main.getByText('6 / 31 mavzu yakunlangan').waitFor({ state: 'visible' });
+        await getCefrLevelSection(main, 'A1').getByText('6 / 15 mavzu yakunlangan').waitFor({ state: 'visible' });
         assertCleanSession(session, 'T4-03');
       },
     },
@@ -264,7 +276,7 @@ export function registerTests() {
       milestone: ['M5'],
       async run({ page, baseUrl, session, helpers }) {
         await openEnglishRoadmap(page, baseUrl, helpers);
-        await openRoadmapNodeLesson(page, /^Vocabulary$/i);
+        await openDirectEnglishLesson(page, baseUrl, 'lesson_eng_vocab_01');
         await advanceToExerciseStep(page);
 
         const main = page.getByRole('main');
@@ -326,9 +338,8 @@ export function registerTests() {
         await srsBtn.click();
 
         const cardScope = main.locator('[data-testid^="flashcard-"]').first();
-        const cardHeadingLocator = ((await cardScope.count()) > 0 ? cardScope : main)
-          .locator('h3, h2')
-          .first();
+        await cardScope.waitFor({ state: 'visible' });
+        const cardHeadingLocator = cardScope.locator('h3, h2').first();
         const defaultFrontHeading = (
           (await cardHeadingLocator.innerText().catch(() => '')) ?? ''
         ).trim();
@@ -392,10 +403,13 @@ export function registerTests() {
         });
         await navigateToRoadmapFromWorkspace(page);
 
-        // 5. Alternate checkpoint variant -> pass -> next unit unlocks
+        // 5. Unlock Unit 1 checkpoint via real Module 1 lessons -> alternate checkpoint variant -> next unit unlocks
+        await completeA1GreetingsNode(page);
+        await completeA1SpeakingNode(page);
+        await main.locator('section[data-cefr-level="C2"]').waitFor({ state: 'visible' });
         const lockedBefore = await main.locator('[data-node-id], li, article').filter({ hasText: /Qulflangan/i }).count();
         const checkpointCard = main
-          .locator('li, article, [data-node-kind="unit_checkpoint"]')
+          .locator('[data-node-kind="unit_checkpoint"], [data-node-id]')
           .filter({ hasText: /Modul yakuni|Unit checkpoint|Bosqiç sinovi|Checkpoint/i })
           .first();
         await helpers.expectVisibleFast(
@@ -405,15 +419,16 @@ export function registerTests() {
         );
         await checkpointCard.getByRole('button', { name: /Sinovni boşlaş|Darsni boşlaş|Boşlaş/i }).click();
 
-        const initialStem = ((await main.locator('h3').first().innerText().catch(() => '')) ?? '').trim();
+        const initialStem = ((await main.getByRole('heading', { level: 3 }).first().innerText().catch(() => '')) ?? '').trim();
         const altTrigger = main.getByRole('button', { name: /Qayta tekşiruv|Boşqa variant|Alternativ/i });
         if (await altTrigger.first().isVisible().catch(() => false)) {
           await altTrigger.first().click();
-          const altStem = ((await main.locator('h3').first().innerText().catch(() => '')) ?? '').trim();
+          const altStem = ((await main.getByRole('heading', { level: 3 }).first().innerText().catch(() => '')) ?? '').trim();
           assert.notEqual(altStem, initialStem, 'T4-04 (M5): Alternate checkpoint variant must differ from initial question.');
         }
 
         await completeInteractiveStepAndFinishLesson(page);
+        await main.locator('section[data-cefr-level="C2"]').waitFor({ state: 'visible' });
         const lockedAfter = await main.locator('[data-node-id], li, article').filter({ hasText: /Qulflangan/i }).count();
         assert.ok(
           lockedAfter < lockedBefore,
@@ -452,7 +467,7 @@ export function registerTests() {
         // Step 1 -> Step 2: real WAV audio + speaker transcript
         await advanceLessonStep(page);
         await main
-          .locator('audio[src="/lesson-media/english/b1/b1-m1-travel-dialogue.wav"]')
+          .locator('audio[src="/lesson-media/english/b1/b1-m1-travel-dialogue.m4a"]')
           .waitFor({ state: 'visible' });
         await main.locator('summary', { hasText: 'Matnli bayon' }).click();
         await main.locator('[lang="en"]').getByText('Sardor:').first().waitFor({ state: 'visible' });
@@ -530,7 +545,7 @@ export function registerTests() {
         await u1Btn.click();
         await advanceLessonStep(page);
         await main
-          .locator('audio[src="/lesson-media/english/b1/b1-u1-cp-hotel-dialogue.wav"]')
+          .locator('audio[src="/lesson-media/english/b1/b1-u1-cp-hotel-dialogue.m4a"]')
           .waitFor({ state: 'visible' });
         await advanceLessonStep(page);
         await main
@@ -541,7 +556,7 @@ export function registerTests() {
 
         // 4. Complete integrated B1 exit assessment (listening + reading + text_input + sentence_order)
         await openDirectEnglishLesson(page, baseUrl, 'lesson_eng_b1_exit');
-        await main.locator('audio[src="/lesson-media/english/b1/b1-exit-dialogue.wav"]').waitFor({ state: 'visible' });
+        await main.locator('audio[src="/lesson-media/english/b1/b1-exit-dialogue.m4a"]').waitFor({ state: 'visible' });
         await main.locator('summary', { hasText: 'Matnli bayon' }).click();
         await main.locator('[lang="en"]').getByText('Malika:').first().waitFor({ state: 'visible' });
         await advanceLessonStep(page);
@@ -574,7 +589,7 @@ export function registerTests() {
 
         // Step 5: B1 exit sentence_order (final step -> completion dialog)
         const orderGroup = main.getByRole('group', { name: /Gap tuzing|Sentence order/i });
-        for (const token of ['The mentor', 'said that', 'we ought', 'to test', 'our backup', 'plan today.']) {
+        for (const token of ['the mentor', 'said that', 'we', 'ought to', 'test', 'our backup plan', 'today']) {
           await orderGroup.locator(`[data-word-token="${token}"]`).click();
         }
         await main.getByRole('button', { name: /^TEKŞIRIŞ$/i }).click();
@@ -594,8 +609,8 @@ export function registerTests() {
         for (const deferredLevel of ['B2', 'C1', 'C2']) {
           const defSection = getCefrLevelSection(main, deferredLevel);
           await helpers.expectVisibleFast(
-            defSection.getByText(/Keyingi bosqiç \(DEFERRED\)/i),
-            `T4-05: Expected ${deferredLevel} to remain DEFERRED even after B1 exit completion.`,
+            defSection.getByText(/Keyingi bosqiçda/i),
+            `T4-05: Expected ${deferredLevel} to remain Keyingi bosqiçda even after B1 exit completion.`,
             FAST_TIMEOUT,
           );
           assert.equal(
@@ -639,7 +654,7 @@ export function registerTests() {
 
         await advanceLessonStep(page, /Birga misol köramiz|Разберём пример|Посмотрим пример|Пример/i);
         const main = page.getByRole('main');
-        await main.locator('audio[src="/lesson-media/english/a1-starter-dialogue.wav"]').waitFor({ state: 'visible' });
+        await main.locator('audio[src="/lesson-media/english/a1-starter-dialogue.m4a"]').waitFor({ state: 'visible' });
         await advanceLessonStep(page, /Iboralarni eslab qolamiz|Запоминаем фразы|Карточки/i);
         await advanceToExerciseStep(page);
         await submitFreeTextAnswer(page, "I'm Sam");

@@ -1,6 +1,6 @@
 import { translate as t } from '@/core/locales/useTranslation';
 import { useTranslation } from '@/core/locales/useTranslation';
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { Suspense, lazy, startTransition, useEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowRight,
   Award,
@@ -22,10 +22,14 @@ import { useCourseStore } from '@/app/store/useCourseStore';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
 import { resolveNextLearningLesson, resolveRoadmapNodeLessonId } from '@/app/router/lessonResolution';
-import { ENGLISH_ALL_FLASHCARD_ENTRIES } from '@/data/datasources/english/flashcards';
-import { ENGLISH_CEFR_LEVELS } from '@/data/datasources/english/curriculum';
-import { supabaseLessonRepository } from '@/data/repositories/SupabaseLessonRepository';
+import {
+  ENGLISH_CEFR_LEVELS,
+  ENGLISH_FLASHCARD_SRS_META,
+  type EnglishFlashcardDeckModule,
+  loadEnglishFlashcardDeck,
+} from '@/app/curriculum/englishCatalog';
 import type { LessonFlashcard } from '@/domain/entities/Lesson';
+import { getLocalizedCourseTitle } from '@/domain/entities/Course';
 import type { LearningPathNode } from '@/domain/entities/LearningPathNode';
 import type { CefrLevelId, Question } from '@/domain/entities/Question';
 import { isFlashcardDue } from '@/domain/personalization/FlashcardSrsEngine';
@@ -33,10 +37,53 @@ import { foundationLessons, hasStartedCourse, pendingFoundationLesson } from '@/
 import { AdaptiveCycleEngine } from '@/domain/personalization/AdaptiveCycleEngine';
 import { RecommendationEngine } from '@/domain/personalization/RecommendationEngine';
 import { AdaptiveCyclePanel } from '@/features/adaptive/AdaptiveCyclePanel';
-import { FlashcardDeck } from '@/features/lesson/FlashcardDeck';
 import { StudyPlanPreview } from '@/features/onboarding/StudyPlanPreview';
 import { useStudyPlan } from '@/features/onboarding/useStudyPlan';
-import { ReinforcementModal } from '@/features/reinforcement/ReinforcementModal';
+import { resolveRoadmapPracticeBaseNode } from '@/features/reinforcement/reinforcementNodeId';
+
+type ReinforcementModalComponent =
+  typeof import('@/features/reinforcement/ReinforcementModal')['ReinforcementModal'];
+type FlashcardDeckComponent =
+  typeof import('@/features/lesson/FlashcardDeck')['FlashcardDeck'];
+
+let preloadedReinforcementModal: ReinforcementModalComponent | null = null;
+let reinforcementModalPromise: Promise<{ default: ReinforcementModalComponent }> | null = null;
+let preloadedFlashcardDeck: FlashcardDeckComponent | null = null;
+let flashcardDeckComponentPromise: Promise<{ default: FlashcardDeckComponent }> | null = null;
+
+function loadReinforcementModal(): Promise<{ default: ReinforcementModalComponent }> {
+  reinforcementModalPromise ??= import('@/features/reinforcement/ReinforcementModal')
+    .then((m) => {
+      preloadedReinforcementModal = m.ReinforcementModal;
+      return { default: m.ReinforcementModal };
+    })
+    .catch((err) => {
+      reinforcementModalPromise = null;
+      throw err;
+    });
+  return reinforcementModalPromise;
+}
+
+function loadFlashcardDeckComponent(): Promise<{ default: FlashcardDeckComponent }> {
+  flashcardDeckComponentPromise ??= import('@/features/lesson/FlashcardDeck')
+    .then((m) => {
+      preloadedFlashcardDeck = m.FlashcardDeck;
+      return { default: m.FlashcardDeck };
+    })
+    .catch((err) => {
+      flashcardDeckComponentPromise = null;
+      throw err;
+    });
+  return flashcardDeckComponentPromise;
+}
+
+const LazyReinforcementModal = lazy(loadReinforcementModal);
+const LazyFlashcardDeck = lazy(loadFlashcardDeckComponent);
+
+if (!import.meta.env.PROD && import.meta.env.VITEST) {
+  void loadReinforcementModal();
+  void loadFlashcardDeckComponent();
+}
 import { Badge } from '@/presentation/components/Badge';
 import { Button } from '@/presentation/components/Button';
 import { Card } from '@/presentation/components/Card';
@@ -63,54 +110,144 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
   const roadmap = useRoadmapStore((state) => state.roadmap);
   const error = useRoadmapStore((state) => state.error);
   const [filter, setFilter] = useState<keyof typeof filters>('all');
-  const [practice, setPractice] = useState<Question | null>(null);
+  const [practice, setPractice] = useState<{
+    question: Question;
+    lessonId: string;
+    reinforcementNodeId?: string;
+  } | null>(null);
   const [practiceLoading, setPracticeLoading] = useState<string | null>(null);
   const [practiceError, setPracticeError] = useState('');
-  const practiceRequest = useRef(0);
   const [lockedNoticeNodeId, setLockedNoticeNodeId] = useState<string | null>(null);
   const [showSrsHub, setShowSrsHub] = useState(false);
+  const [srsHubLoading, setSrsHubLoading] = useState(false);
+  const [srsHubError, setSrsHubError] = useState('');
   const [srsHubSession, setSrsHubSession] = useState<{
     cards: LessonFlashcard[];
     startEmpty: boolean;
   }>({ cards: [], startEmpty: false });
+  const [showDeferredCefrLevels, setShowDeferredCefrLevels] = useState(
+    () => typeof window === 'undefined' || Boolean(import.meta.env.VITEST),
+  );
+  const flashcardDeckPromiseRef = useRef<Promise<EnglishFlashcardDeckModule> | null>(null);
+  const srsHubOpenTokenRef = useRef(0);
+  const practiceTokenRef = useRef(0);
   const courseId = course?.id;
+  const activeCourseIdRef = useRef<string | undefined>(courseId);
+  activeCourseIdRef.current = courseId;
   const isEnglishCourse = courseId === 'course_eng_01';
   const isComputerLiteracyCourse = courseId === 'course_computer_literacy_01';
 
+  const loadFlashcardDeck = () => {
+    flashcardDeckPromiseRef.current ??= loadEnglishFlashcardDeck().catch((err) => {
+      flashcardDeckPromiseRef.current = null;
+      throw err;
+    });
+    return flashcardDeckPromiseRef.current;
+  };
+
   useEffect(() => {
+    srsHubOpenTokenRef.current += 1;
+    practiceTokenRef.current += 1;
     if (courseId) void useRoadmapStore.getState().loadRoadmap(courseId);
-    setLockedNoticeNodeId(null);
-    setShowSrsHub(false);
     setPractice(null);
     setPracticeLoading(null);
     setPracticeError('');
-    return () => { practiceRequest.current++; };
-  }, [courseId]);
+    setLockedNoticeNodeId(null);
+    setShowSrsHub(false);
+    setSrsHubLoading(false);
+    setSrsHubError('');
+    let cancelIdle: (() => void) | null = null;
+    if (isEnglishCourse) {
+      if (typeof window !== 'undefined' && typeof window.requestIdleCallback === 'function') {
+        const idleId = window.requestIdleCallback(
+          () => {
+            void loadFlashcardDeck().catch(() => undefined);
+          },
+          { timeout: 5000 },
+        );
+        cancelIdle = () => window.cancelIdleCallback(idleId);
+      } else {
+        void loadFlashcardDeck().catch(() => undefined);
+      }
+    }
+    return () => {
+      cancelIdle?.();
+      srsHubOpenTokenRef.current += 1;
+      practiceTokenRef.current += 1;
+    };
+  }, [courseId, isEnglishCourse]);
+
+  useEffect(() => {
+    if (!isEnglishCourse || showDeferredCefrLevels) return;
+    if (typeof window === 'undefined' || typeof window.requestAnimationFrame !== 'function') {
+      setShowDeferredCefrLevels(true);
+      return;
+    }
+    let raf2 = 0;
+    const raf1 = window.requestAnimationFrame(() => {
+      raf2 = window.requestAnimationFrame(() => {
+        startTransition(() => setShowDeferredCefrLevels(true));
+      });
+    });
+    return () => {
+      window.cancelAnimationFrame(raf1);
+      if (raf2) window.cancelAnimationFrame(raf2);
+    };
+  }, [isEnglishCourse, showDeferredCefrLevels]);
 
   const path = roadmap?.courseId === courseId ? roadmap : null;
   const nodes = useMemo(() => path?.nodes ?? [], [path?.nodes]);
-  const topics = nodes.filter((node) => !node.isReinforcement && !node.isOptional);
-  const policy = topics.find((node) => node.mastery);
-  const completed = topics.filter((node) => node.status === 'completed').length;
-  const lesson = resolveNextLearningLesson(course, profile, path);
-  const foundation = pendingFoundationLesson(course, profile);
-  const foundationPath = course ? foundationLessons(course) : [];
+  const topics = useMemo(() => nodes.filter((node) => !node.isReinforcement && !node.isOptional), [nodes]);
+  const policy = useMemo(() => topics.find((node) => node.mastery), [topics]);
+  const completed = useMemo(() => topics.filter((node) => node.status === 'completed').length, [topics]);
+  const lesson = useMemo(() => resolveNextLearningLesson(course, profile, path), [course, profile, path]);
+  const foundation = useMemo(() => pendingFoundationLesson(course, profile), [course, profile]);
+  const foundationPath = useMemo(() => (course ? foundationLessons(course) : []), [course]);
   const ready = Boolean(course && hasStartedCourse(course, profile));
-  const foundationCompleted = foundationPath.filter((id) => profile?.completedLessonIds.includes(id)).length;
+  const foundationCompleted = useMemo(
+    () => foundationPath.filter((id) => profile?.completedLessonIds.includes(id)).length,
+    [foundationPath, profile?.completedLessonIds],
+  );
   const minutes = profile?.dailyMinutes ?? 15;
   const level = courseId && ready ? profile?.courseLevels?.[courseId] ?? 'intermediate' : null;
   const studyPlan = useStudyPlan(course, profile, path, level, profile?.goal ?? 'mastery', minutes);
   const plannedNext = studyPlan.sessions[0]?.items[0];
   const nextPlanId = !foundation && plannedNext?.ready ? plannedNext.id : null;
-  const shown = nodes.filter((node) => filter === 'all' || (filter === 'active'
-    ? node.status !== 'locked' && (node.status !== 'completed' || node.mastery?.reviewDue) : node.status === 'completed'));
-  const courseScores = courseId ? profile?.scoresByCourse[courseId] ?? {} : {};
-  const adaptiveCycle = path && !policy
-    ? AdaptiveCycleEngine.evaluateCycle({ course, profile, skills, skillScores: courseScores, roadmap: path })
-    : null;
-  const adaptiveRec = path && !policy
-    ? RecommendationEngine.generateRecommendation(courseId ?? '', skills, courseScores, path, profile)
-    : null;
+  const shown = useMemo(
+    () =>
+      nodes.filter((node) =>
+        filter === 'all' ||
+        (filter === 'active'
+          ? node.status !== 'locked' && (node.status !== 'completed' || node.mastery?.reviewDue)
+          : node.status === 'completed'),
+      ),
+    [nodes, filter],
+  );
+  const courseScores = useMemo(
+    () => (courseId ? profile?.scoresByCourse[courseId] ?? {} : {}),
+    [courseId, profile?.scoresByCourse],
+  );
+  const adaptiveCycle = useMemo(
+    () =>
+      path
+        ? AdaptiveCycleEngine.evaluateCycle({
+            course,
+            profile,
+            skills,
+            skillScores: courseScores,
+            roadmap: path,
+            locale: language,
+          })
+        : null,
+    [course, profile, skills, courseScores, path, language],
+  );
+  const adaptiveRec = useMemo(
+    () =>
+      path
+        ? RecommendationEngine.generateRecommendation(courseId ?? '', skills, courseScores, path, profile, language)
+        : null,
+    [courseId, skills, courseScores, path, profile, language],
+  );
 
   const englishSrsMap = useMemo(
     () => (isEnglishCourse ? (profile?.flashcardSrsByCourse?.['course_eng_01'] ?? {}) : {}),
@@ -127,14 +264,12 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
         .map((n) => n.targetLessonId as string),
       ...(profile?.completedLessonIds ?? []),
     ]);
-    const pool = ENGLISH_ALL_FLASHCARD_ENTRIES
-      .filter((entry) => unlockedLessonIds.has(entry.lessonId))
-      .map((entry) => entry.card);
-    return pool.length > 0 ? pool : ENGLISH_ALL_FLASHCARD_ENTRIES.map((entry) => entry.card);
+    const pool = ENGLISH_FLASHCARD_SRS_META.filter((entry) => unlockedLessonIds.has(entry.lessonId));
+    return pool.length > 0 ? pool : ENGLISH_FLASHCARD_SRS_META;
   }, [isEnglishCourse, nodes, profile?.completedLessonIds]);
 
   const dueEnglishFlashcards = useMemo(() => {
-    const due = unlockedEnglishFlashcards.filter((card) => isFlashcardDue(englishSrsMap[card.id]));
+    const due = unlockedEnglishFlashcards.filter((entry) => isFlashcardDue(englishSrsMap[entry.id]));
     const rank = (cardId: string): number => {
       const entry = englishSrsMap[cardId];
       if (entry?.status === 'need_practice') return 0;
@@ -152,38 +287,98 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
     });
   }, [unlockedEnglishFlashcards, englishSrsMap]);
 
-  const handleToggleSrsHub = () => {
-    if (!showSrsHub) {
+  const handleToggleSrsHub = async () => {
+    if (showSrsHub) {
+      srsHubOpenTokenRef.current += 1;
+      setShowSrsHub(false);
+      setSrsHubLoading(false);
+      return;
+    }
+    const token = ++srsHubOpenTokenRef.current;
+    setSrsHubLoading(true);
+    setSrsHubError('');
+    try {
+      const [{ ENGLISH_FLASHCARD_BY_ID }] = await Promise.all([
+        loadFlashcardDeck(),
+        loadFlashcardDeckComponent(),
+      ]);
+      if (srsHubOpenTokenRef.current !== token) return;
       const hasDue = dueEnglishFlashcards.length > 0;
+      const orderedMeta = hasDue ? dueEnglishFlashcards : unlockedEnglishFlashcards;
+      const cards = orderedMeta
+        .map((entry) => ENGLISH_FLASHCARD_BY_ID[entry.id])
+        .filter((card): card is LessonFlashcard => Boolean(card));
       setSrsHubSession({
-        cards: hasDue ? dueEnglishFlashcards : unlockedEnglishFlashcards,
+        cards,
         startEmpty: !hasDue,
       });
       setShowSrsHub(true);
-    } else {
-      setShowSrsHub(false);
+    } catch {
+      flashcardDeckPromiseRef.current = null;
+      if (srsHubOpenTokenRef.current === token) {
+        setSrsHubError(t('path.exerciseFailed'));
+      }
+    } finally {
+      if (srsHubOpenTokenRef.current === token) {
+        setSrsHubLoading(false);
+      }
     }
   };
 
   const loadPractice = async (node: LearningPathNode) => {
-    const request = ++practiceRequest.current;
-    const current = () => request === practiceRequest.current && useCourseStore.getState().activeCourse?.id === node.courseId;
+    const token = ++practiceTokenRef.current;
     setPracticeLoading(node.id);
     setPracticeError('');
     try {
-      const baseNode = topics.find((topic) => topic.skillId === node.skillId);
-      const linked = baseNode?.targetLessonId
-        ? await supabaseLessonRepository.getLessonById(baseNode.targetLessonId)
-        : await supabaseLessonRepository.getLessonByCourseAndSkill(node.courseId, node.skillId);
-      if (!current()) return;
-      if (!linked || linked.courseId !== node.courseId || linked.skillId !== node.skillId || linked.reinforcementExercise.courseId !== node.courseId) {
+      const baseNode = resolveRoadmapPracticeBaseNode(nodes, node);
+      const targetLessonId = node.targetLessonId || baseNode?.targetLessonId;
+      const [linked] = await Promise.all([
+        useRoadmapStore
+          .getState()
+          .resolvePracticeLesson(node.courseId, node.skillId, targetLessonId),
+        loadReinforcementModal(),
+      ]);
+      if (
+        practiceTokenRef.current !== token ||
+        activeCourseIdRef.current !== node.courseId ||
+        useCourseStore.getState().activeCourse?.id !== node.courseId
+      ) {
+        return;
+      }
+      if (
+        !linked ||
+        linked.courseId !== node.courseId ||
+        !linked.reinforcementExercise ||
+        linked.reinforcementExercise.courseId !== node.courseId ||
+        (linked.id !== targetLessonId &&
+          linked.skillId !== node.skillId &&
+          linked.reinforcementExercise.skillId !== node.skillId)
+      ) {
         throw new Error(t('path.noExercise'));
       }
-      setPractice(linked.reinforcementExercise);
+      setPractice({
+        question: linked.reinforcementExercise,
+        lessonId: linked.id,
+        reinforcementNodeId: node.isReinforcement
+          ? node.id
+          : baseNode
+          ? baseNode.id.startsWith('reinf_')
+            ? baseNode.id
+            : `reinf_${baseNode.id}`
+          : undefined,
+      });
     } catch {
-      if (current()) setPracticeError(t('path.exerciseFailed'));
+      if (
+        practiceTokenRef.current === token &&
+        activeCourseIdRef.current === node.courseId &&
+        useCourseStore.getState().activeCourse?.id === node.courseId
+      ) {
+        setPracticeError(t('path.exerciseFailed'));
+      }
     } finally {
-      if (current()) setPracticeLoading(null);
+      if (practiceTokenRef.current === token) {
+        setPracticeLoading(null);
+      }
     }
   };
 
@@ -216,12 +411,12 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
     });
 
     const iconBoxTone = done
-      ? 'bg-mint/15 text-[#6EE7B7]'
+      ? 'bg-[var(--status-emerald-bg)] text-[var(--status-emerald-fg)]'
       : locked
       ? 'bg-sand text-slatefine'
       : node.isReinforcement
-      ? 'bg-amber/15 text-brand-dark'
-      : 'bg-brand/15 text-brand-dark';
+      ? 'bg-[var(--status-amber-bg)] text-[var(--status-amber-fg)]'
+      : 'bg-[var(--status-blue-bg)] text-[var(--status-blue-fg)]';
 
     const showLockNotice = locked && lockedNoticeNodeId === node.id;
     const isCheckpointNode = node.nodeKind === 'unit_checkpoint' || node.nodeKind === 'level_assessment';
@@ -248,7 +443,7 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
             (isActive
               ? 'timeline-current'
               : done
-              ? 'bg-emerald-500! text-white! border-emerald-500!'
+              ? 'timeline-done'
               : '')
           }
         >
@@ -257,8 +452,8 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
         <Card
           onClick={locked ? () => setLockedNoticeNodeId(node.id) : undefined}
           className={
-            'flex min-w-0 flex-col justify-between gap-3 ' +
-            (isActive ? 'ring-2 ring-brand/30 border-brand!' : '') +
+            'edtech-card-hover flex min-w-0 flex-col justify-between gap-4 ' +
+            (isActive ? 'ring-2 ring-brand/30 border-brand' : '') +
             (locked ? ' cursor-pointer' : '')
           }
           padding="md"
@@ -319,7 +514,7 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
               </p>
             )}
             {localizedNodeDesc && (
-              <p className="text-sm leading-relaxed text-slatefine">{localizedNodeDesc}</p>
+              <p className="line-clamp-2 text-sm leading-relaxed text-slatefine">{localizedNodeDesc}</p>
             )}
             {!node.mastery && (isActive || node.isReinforcement || node.routeStrategy === 'targeted_practice') && (
               <div className="rounded-xl border border-brand/25 bg-sand/70 px-3 py-2 text-xs leading-relaxed text-graphite">
@@ -371,7 +566,7 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
               <span className="inline-flex items-center gap-1">
                 <Clock aria-hidden="true" className="size-3.5 text-brand" />
                 {node.estimatedMinutes}{' '}{t('courses.minutes')}</span>
-              {!done && !locked && <span className="inline-flex items-center gap-1 text-brand-dark">
+              {!done && !locked && <span className="inline-flex items-center gap-1 text-[var(--status-amber-fg)]">
                 <Zap aria-hidden="true" className="size-3.5" />
                 +20 XP
               </span>}
@@ -462,6 +657,9 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
               !requiredExitIds.every((id) => completedNodeIds.has(id)));
 
           if (filter !== 'all' && levelNodes.length === 0 && !isA1) {
+            return null;
+          }
+          if (!isA1 && filter === 'all' && !showDeferredCefrLevels) {
             return null;
           }
 
@@ -629,36 +827,77 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
       const group = groups.get(key);
       if (group) group.nodes.push(node);
     }
-    return <div className="space-y-5">
-      {[...groups.entries()].map(([moduleId, group], moduleIndex) => {
-        const doneCount = group.all.filter((node) => node.status === 'completed').length;
-        if (filter !== 'all' && group.nodes.length === 0) return null;
-        return <section key={moduleId} aria-labelledby={`${moduleId}-heading`} className="space-y-3 rounded-2xl border border-hairline bg-paper p-4 sm:p-5">
-          <header className="flex flex-wrap items-start justify-between gap-2">
-            <div><p className="text-xs font-semibold text-slatefine">Modul {moduleIndex + 1}</p><h2 id={`${moduleId}-heading`} className="break-words text-lg font-bold text-ink">{group.title}</h2></div>
-            <span className="text-sm font-semibold text-slatefine">{doneCount}/{group.all.length}</span>
-          </header>
-          <Progress value={group.all.length ? 100 * doneCount / group.all.length : 0} size="sm" tone={doneCount === group.all.length ? 'emerald' : 'indigo'} ariaLabel={`${group.title} ${t('path.progress')}`} />
-          <ol className="learning-timeline">{group.nodes.map((node, index) => renderNodeCard(node, index))}</ol>
-        </section>;
-      })}
-    </div>;
+    return (
+      <div className="space-y-5">
+        {[...groups.entries()].map(([moduleId, group], moduleIndex) => {
+          const doneCount = group.all.filter((node) => node.status === 'completed').length;
+          if (filter !== 'all' && group.nodes.length === 0) return null;
+          return (
+            <section key={moduleId} aria-labelledby={`${moduleId}-heading`} className="space-y-3 rounded-2xl border border-hairline bg-paper p-4 sm:p-5">
+              <header className="flex flex-wrap items-start justify-between gap-2">
+                <div>
+                  <p className="text-xs font-semibold text-slatefine">{language === 'ru' ? 'Модуль' : 'Modul'} {moduleIndex + 1}</p>
+                  <h2 id={`${moduleId}-heading`} className="break-words text-lg font-bold text-ink">{group.title}</h2>
+                </div>
+                <span className="text-sm font-semibold text-slatefine">{doneCount}/{group.all.length}</span>
+              </header>
+              <Progress value={group.all.length ? (100 * doneCount) / group.all.length : 0} size="sm" tone={doneCount === group.all.length ? 'emerald' : 'indigo'} ariaLabel={`${group.title} ${t('path.progress')}`} />
+              <ol className="learning-timeline">{group.nodes.map((node, index) => renderNodeCard(node, index))}</ol>
+            </section>
+          );
+        })}
+      </div>
+    );
   };
 
   return (
     <div className="learning-page space-y-6 sm:space-y-8">
       <PageHeader
-        eyebrow={course?.title ?? t('path.curriculum')}
+        eyebrow={course ? getLocalizedCourseTitle(course, language) : t('path.curriculum')}
         title={t('path.title')}
         highlightWord={t('path.highlight')}
         description={t('path.description')}
         action={
-          ready && <div className="flex flex-wrap gap-2">
-            <Button variant="outline" leftIcon={<SlidersHorizontal aria-hidden="true" className="size-4 text-brand" />} onClick={onEditPlan ?? onConfigure}>{t('studyPlan.edit')}</Button>
-            <Button variant="outline" leftIcon={<Compass aria-hidden="true" className="size-4 text-brand" />} onClick={onOpenKnowledgeMap}>{t('path.map')}</Button>
-          </div>
+          ready && (
+            <div className="flex flex-wrap gap-2">
+              <Button
+                variant="outline"
+                leftIcon={<SlidersHorizontal aria-hidden="true" className="size-4 text-brand" />}
+                onClick={onEditPlan ?? onConfigure}
+                className="min-h-11"
+              >{t('studyPlan.edit')}</Button>
+              <Button
+                variant="outline"
+                leftIcon={<Compass aria-hidden="true" className="size-4 text-brand" />}
+                onClick={onOpenKnowledgeMap}
+                className="min-h-11"
+              >{t('path.map')}</Button>
+            </div>
+          )
         }
       />
+
+      {ready && (
+        <nav
+          aria-label={t('path.viewSwitcher')}
+          className="inline-flex w-full max-w-md rounded-2xl border border-hairline bg-paper p-1 shadow-2xs"
+        >
+          <button
+            type="button"
+            aria-current="page"
+            className="min-h-11 flex-1 cursor-pointer rounded-xl bg-[var(--cta-primary)] px-4 py-2 text-xs font-extrabold text-white shadow-xs transition-colors sm:text-sm"
+          >
+            {t('path.path')}
+          </button>
+          <button
+            type="button"
+            onClick={onOpenKnowledgeMap}
+            className="min-h-11 flex-1 cursor-pointer rounded-xl px-4 py-2 text-xs font-bold text-slatefine transition-colors hover:bg-sand hover:text-ink sm:text-sm"
+          >
+            {t('path.map')}
+          </button>
+        </nav>
+      )}
 
       {ready && (path || foundation) && (
         <StudyPlanPreview
@@ -697,11 +936,11 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
                 const entry = studyPlan.foundation.find((item) => item.id === id) ?? topics.find((node) => node.targetLessonId === id);
                 return (
                   <li key={id} aria-current={current ? 'step' : undefined} style={{ animationDelay: `${index * 80}ms` }} className="fade-up">
-                    <span className={'timeline-marker ' + (current ? 'timeline-current' : done ? 'bg-emerald-500! text-white! border-emerald-500!' : '')}>
+                    <span className={'timeline-marker ' + (current ? 'timeline-current' : done ? 'timeline-done' : '')}>
                       {done ? <Check aria-hidden="true" className="size-4" /> : index + 1}
                     </span>
                     <Card
-                      className={'edtech-card-hover flex min-w-0 flex-wrap items-center justify-between gap-4 ' + (current ? 'ring-2 ring-brand/30 border-brand!' : '')}
+                      className={'edtech-card-hover flex min-w-0 flex-wrap items-center justify-between gap-4 ' + (current ? 'ring-2 ring-brand/30 border-brand' : '')}
                       padding="sm"
                     >
                       <div className="space-y-1">
@@ -745,10 +984,13 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
         <SectionState kind="loading" title={t('path.loading')} />
       ) : (
         <>
-          <section className="grid items-center gap-4 rounded-3xl border border-hairline bg-paper p-5 sm:grid-cols-[minmax(0,1fr)_auto]">
-            <div className="min-w-0 space-y-2">
-              {isEnglishCourse && <p className="text-xs font-semibold text-brand-dark">{t('path.cefrLevelsEyebrow')}</p>}
-              <h2 className="heading text-lg font-extrabold">
+          <section className="learning-hero grid items-center gap-5 rounded-3xl p-6 sm:grid-cols-[minmax(0,1fr)_auto] sm:p-8">
+            <div className="min-w-0 space-y-2.5">
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3 py-1 text-xs font-bold text-indigo-100">
+                <Sparkles aria-hidden="true" className="size-3.5 text-sky-300" />
+                {isEnglishCourse ? t('path.cefrLevelsEyebrow') : t('path.yourPlan')}
+              </span>
+              <h2 className="font-display text-2xl font-extrabold sm:text-3xl">
                 {completed} / {topics.length} {t(policy ? 'path.masteredTopics' : 'path.topicsDone')}</h2>
               {topics.length > 0 && (
                 <Progress
@@ -765,9 +1007,19 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
                 <Button
                   variant="outline"
                   aria-expanded={showSrsHub}
+                  disabled={srsHubLoading}
+                  isLoading={srsHubLoading}
                   leftIcon={<Layers aria-hidden="true" className="size-4" />}
-                  className="min-h-11 w-fit"
-                  onClick={handleToggleSrsHub}
+                  className="min-h-11 w-fit border-white/60 bg-white/15 text-white hover:bg-white/25"
+                  onMouseEnter={() => {
+                    void loadFlashcardDeck().catch(() => undefined);
+                    void loadFlashcardDeckComponent().catch(() => undefined);
+                  }}
+                  onFocus={() => {
+                    void loadFlashcardDeck().catch(() => undefined);
+                    void loadFlashcardDeckComponent().catch(() => undefined);
+                  }}
+                  onClick={() => void handleToggleSrsHub()}
                 >
                   {t('path.srsHubButton')} ({dueEnglishFlashcards.length})
                 </Button>
@@ -775,13 +1027,19 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
               {lesson && !nextPlanId && (
                 <Button
                   variant="outline"
-                  className="min-h-11 w-fit"
+                  className="min-h-11 w-fit border-white bg-white text-[#4338CA] hover:bg-indigo-50"
                   onClick={() => onStartLesson(lesson)}
                   rightIcon={<ArrowRight aria-hidden="true" className="size-4" />}
                 >{t('courses.continue')}</Button>
               )}
             </div>
           </section>
+
+          {isEnglishCourse && srsHubError && (
+            <p role="alert" className="rounded-2xl border border-coral/25 bg-coral/10 p-3.5 text-sm text-ink">
+              {srsHubError}
+            </p>
+          )}
 
           {isEnglishCourse && showSrsHub && (
             <section
@@ -796,22 +1054,33 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
                 <Button
                   size="sm"
                   variant="outline"
-                  onClick={() => setShowSrsHub(false)}
+                  onClick={() => {
+                    srsHubOpenTokenRef.current += 1;
+                    setShowSrsHub(false);
+                    setSrsHubLoading(false);
+                  }}
                   className="min-h-11"
                 >
                   {t('path.srsCloseHub')}
                 </Button>
               </div>
-              <FlashcardDeck
-                cards={srsHubSession.cards}
-                srsMap={englishSrsMap}
-                startEmptyWhenAllDone={srsHubSession.startEmpty}
-                onRateCard={(cardId, rating, intervalsDays) => {
-                  void useLearnerStore
-                    .getState()
-                    .recordFlashcardSrs('course_eng_01', cardId, rating, intervalsDays);
-                }}
-              />
+              {(() => {
+                const FlashcardDeckComp = preloadedFlashcardDeck ?? LazyFlashcardDeck;
+                return (
+                  <Suspense fallback={<p role="status" className="py-4 text-sm text-slatefine">{t('shell.pageLoading')}</p>}>
+                    <FlashcardDeckComp
+                      cards={srsHubSession.cards}
+                      srsMap={englishSrsMap}
+                      startEmptyWhenAllDone={srsHubSession.startEmpty}
+                      onRateCard={(cardId, rating, intervalsDays) => {
+                        void useLearnerStore
+                          .getState()
+                          .recordFlashcardSrs('course_eng_01', cardId, rating, intervalsDays);
+                      }}
+                    />
+                  </Suspense>
+                );
+              })()}
             </section>
           )}
 
@@ -870,22 +1139,37 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
           )}
         </>
       )}
-      {practice && practice.courseId === courseId && (
-        <ReinforcementModal
-          isOpen
-          question={practice}
-          courseId={practice.courseId}
-          skillId={practice.skillId}
-          onClose={() => setPractice(null)}
-          onSuccess={() => {
-            setPractice(null);
-            void useLearnerStore
-              .getState()
-              .loadProfile()
-              .catch(() => setPracticeError(t('path.refreshProfile')));
-          }}
-        />
-      )}
+      {practice && practice.question.courseId === courseId && (() => {
+        const ReinforcementModalComp = preloadedReinforcementModal ?? LazyReinforcementModal;
+        return (
+          <Suspense fallback={null}>
+            <ReinforcementModalComp
+              isOpen
+              question={practice.question}
+              courseId={practice.question.courseId}
+              skillId={practice.question.skillId}
+              lessonId={practice.lessonId}
+              reinforcementNodeId={practice.reinforcementNodeId}
+              onClose={() => setPractice(null)}
+              onSuccess={() => {
+                const targetCourseId = practice.question.courseId;
+                setPractice(null);
+                void useLearnerStore
+                  .getState()
+                  .loadProfile({ preferCached: true })
+                  .catch(() => {
+                    if (
+                      activeCourseIdRef.current === targetCourseId &&
+                      useCourseStore.getState().activeCourse?.id === targetCourseId
+                    ) {
+                      setPracticeError(t('path.refreshProfile'));
+                    }
+                  });
+              }}
+            />
+          </Suspense>
+        );
+      })()}
     </div>
   );
 }

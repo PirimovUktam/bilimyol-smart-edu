@@ -18,8 +18,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "a1-m1-morning-gate-dialogue.wav",
-      "canonicalSource": "/lesson-media/english/a1/a1-m1-morning-gate-dialogue.wav",
+      "filename": "a1-m1-morning-gate-dialogue.m4a",
+      "canonicalSource": "/lesson-media/english/a1/a1-m1-morning-gate-dialogue.m4a",
       "posterImage": "/lesson-media/english/a1/a1-m1-morning-greeting.png",
       "posterAltUz": "Ertalabki maktab darvozasi oldida öquvçi qiz va öqituvçi salomlaşmoqda",
       "posterAltRu": "Утром у ворот школы ученица и учитель приветствуют друг друга",
@@ -31,26 +31,28 @@
       "segments": [
         {
           "speaker": "Madina",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-GB-SoniaNeural",
           "rate": 0,
           "text": "Good morning, Mr. Karim. How are you?",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Mr. Karim",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-GB-RyanNeural",
           "rate": 0,
           "text": "Good morning, Madina! I'm fine, thanks. How are you?",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Madina",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-GB-SoniaNeural",
           "rate": 0,
           "text": "I'm great, thank you!"
         }
       ],
-      "durationSeconds": 11.575
+      "durationSeconds": 8.002,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a1_m1_good_morning",
@@ -58,8 +60,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "a1-m1-good-morning.wav",
-      "canonicalSource": "/lesson-media/english/a1/a1-m1-good-morning.wav",
+      "filename": "a1-m1-good-morning.m4a",
+      "canonicalSource": "/lesson-media/english/a1/a1-m1-good-morning.m4a",
       "titleUz": "Talaffuz: Good morning.",
       "titleRu": "Произношение: Good morning.",
       "transcript": "Good morning.",
@@ -67,12 +69,14 @@
       "segments": [
         {
           "speaker": "Madina",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-GB-SoniaNeural",
           "rate": -1,
           "text": "Good morning."
         }
       ],
-      "durationSeconds": 0.819
+      "durationSeconds": 0.833,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a1_m1_good_evening",
@@ -80,8 +84,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "a1-m1-good-evening.wav",
-      "canonicalSource": "/lesson-media/english/a1/a1-m1-good-evening.wav",
+      "filename": "a1-m1-good-evening.m4a",
+      "canonicalSource": "/lesson-media/english/a1/a1-m1-good-evening.m4a",
       "titleUz": "Talaffuz: Good evening.",
       "titleRu": "Произношение: Good evening.",
       "transcript": "Good evening.",
@@ -89,12 +93,14 @@
       "segments": [
         {
           "speaker": "Mr. Karim",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-GB-RyanNeural",
           "rate": -1,
           "text": "Good evening."
         }
       ],
-      "durationSeconds": 0.781
+      "durationSeconds": 0.725,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a1_m1_how_are_you",
@@ -102,8 +108,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "a1-m1-how-are-you.wav",
-      "canonicalSource": "/lesson-media/english/a1/a1-m1-how-are-you.wav",
+      "filename": "a1-m1-how-are-you.m4a",
+      "canonicalSource": "/lesson-media/english/a1/a1-m1-how-are-you.m4a",
       "titleUz": "Talaffuz: How are you?",
       "titleRu": "Произношение: How are you?",
       "transcript": "How are you?",
@@ -111,12 +117,14 @@
       "segments": [
         {
           "speaker": "Madina",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-GB-SoniaNeural",
           "rate": -1,
           "text": "How are you?"
         }
       ],
-      "durationSeconds": 0.809
+      "durationSeconds": 0.799,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a1_m1_im_fine_thanks",
@@ -124,8 +132,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "a1-m1-im-fine-thanks.wav",
-      "canonicalSource": "/lesson-media/english/a1/a1-m1-im-fine-thanks.wav",
+      "filename": "a1-m1-im-fine-thanks.m4a",
+      "canonicalSource": "/lesson-media/english/a1/a1-m1-im-fine-thanks.m4a",
       "titleUz": "Talaffuz: I'm fine, thanks.",
       "titleRu": "Произношение: I'm fine, thanks.",
       "transcript": "I'm fine, thanks.",
@@ -133,12 +141,14 @@
       "segments": [
         {
           "speaker": "Mr. Karim",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-GB-RyanNeural",
           "rate": -1,
           "text": "I'm fine, thanks."
         }
       ],
-      "durationSeconds": 1.851
+      "durationSeconds": 1.413,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a1_m1_self_intro_model",
@@ -146,8 +156,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "a1-m1-self-intro-model.wav",
-      "canonicalSource": "/lesson-media/english/a1/a1-m1-self-intro-model.wav",
+      "filename": "a1-m1-self-intro-model.m4a",
+      "canonicalSource": "/lesson-media/english/a1/a1-m1-self-intro-model.m4a",
       "posterImage": "/lesson-media/english/a1/a1-m1-morning-greeting.png",
       "posterAltUz": "Maktab hovlisida salomlaşayotgan öquvçi va öqituvçi",
       "posterAltRu": "Ученица и учитель приветствуют друг друга во дворе школы",
@@ -158,12 +168,14 @@
       "segments": [
         {
           "speaker": "Dilnoza",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-JennyNeural",
           "rate": -1,
           "text": "Hello! My name is Dilnoza. I am from Tashkent. Nice to meet you."
         }
       ],
-      "durationSeconds": 6.952
+      "durationSeconds": 4.185,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a1_grammar_daily_routine",
@@ -171,8 +183,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "a1-grammar-daily-routine-dialogue.wav",
-      "canonicalSource": "/lesson-media/english/a1/a1-grammar-daily-routine-dialogue.wav",
+      "filename": "a1-grammar-daily-routine-dialogue.m4a",
+      "canonicalSource": "/lesson-media/english/a1/a1-grammar-daily-routine-dialogue.m4a",
       "posterImage": "/lesson-media/english/a1/a1-m2-school-classroom.png",
       "posterAltUz": "Sinf xonasida parta ustidagi daftar, qalam va yaşil doska",
       "posterAltRu": "Школьная парта с тетрадью, карандашом и зелёной доской в классе",
@@ -184,19 +196,21 @@
       "segments": [
         {
           "speaker": "Aziza",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-GB-SoniaNeural",
           "rate": 0,
           "text": "Do you walk to school every day?",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Ben",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-GuyNeural",
           "rate": 0,
           "text": "Yes, I walk at eight o'clock, and my sister takes the bus."
         }
       ],
-      "durationSeconds": 6.11
+      "durationSeconds": 5.088,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a1_m2_notebook",
@@ -204,8 +218,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "a1-m2-notebook.wav",
-      "canonicalSource": "/lesson-media/english/a1/a1-m2-notebook.wav",
+      "filename": "a1-m2-notebook.m4a",
+      "canonicalSource": "/lesson-media/english/a1/a1-m2-notebook.m4a",
       "titleUz": "Talaffuz: notebook",
       "titleRu": "Произношение: notebook",
       "transcript": "notebook",
@@ -213,12 +227,14 @@
       "segments": [
         {
           "speaker": "Aziza",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-GB-SoniaNeural",
           "rate": -1,
           "text": "notebook"
         }
       ],
-      "durationSeconds": 0.843
+      "durationSeconds": 0.844,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a1_m2_classroom",
@@ -226,8 +242,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "a1-m2-classroom.wav",
-      "canonicalSource": "/lesson-media/english/a1/a1-m2-classroom.wav",
+      "filename": "a1-m2-classroom.m4a",
+      "canonicalSource": "/lesson-media/english/a1/a1-m2-classroom.m4a",
       "titleUz": "Talaffuz: classroom",
       "titleRu": "Произношение: classroom",
       "transcript": "classroom",
@@ -235,12 +251,14 @@
       "segments": [
         {
           "speaker": "Ben",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-GuyNeural",
           "rate": -1,
           "text": "classroom"
         }
       ],
-      "durationSeconds": 0.8
+      "durationSeconds": 0.831,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a1_m2_schedule",
@@ -248,8 +266,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "a1-m2-schedule.wav",
-      "canonicalSource": "/lesson-media/english/a1/a1-m2-schedule.wav",
+      "filename": "a1-m2-schedule.m4a",
+      "canonicalSource": "/lesson-media/english/a1/a1-m2-schedule.m4a",
       "titleUz": "Talaffuz: schedule",
       "titleRu": "Произношение: schedule",
       "transcript": "schedule",
@@ -257,12 +275,14 @@
       "segments": [
         {
           "speaker": "Aziza",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-GB-SoniaNeural",
           "rate": -1,
           "text": "schedule"
         }
       ],
-      "durationSeconds": 0.914
+      "durationSeconds": 0.72,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a1_m2_homework",
@@ -270,8 +290,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "a1-m2-homework.wav",
-      "canonicalSource": "/lesson-media/english/a1/a1-m2-homework.wav",
+      "filename": "a1-m2-homework.m4a",
+      "canonicalSource": "/lesson-media/english/a1/a1-m2-homework.m4a",
       "titleUz": "Talaffuz: homework",
       "titleRu": "Произношение: homework",
       "transcript": "homework",
@@ -279,12 +299,14 @@
       "segments": [
         {
           "speaker": "Ben",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-GuyNeural",
           "rate": -1,
           "text": "homework"
         }
       ],
-      "durationSeconds": 0.715
+      "durationSeconds": 0.788,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a1_vocab_room_prepositions_dialogue",
@@ -292,8 +314,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "a1-vocab-room-prepositions-dialogue.wav",
-      "canonicalSource": "/lesson-media/english/a1/a1-vocab-room-prepositions-dialogue.wav",
+      "filename": "a1-vocab-room-prepositions-dialogue.m4a",
+      "canonicalSource": "/lesson-media/english/a1/a1-vocab-room-prepositions-dialogue.m4a",
       "posterImage": "/lesson-media/english/a1/a1-vocab-room-prepositions.png",
       "posterAltUz": "Xonada uçta alohida hududda stol, stul, kitob javoni, çiroq va kreslo joylaşuvi körsatilgan",
       "posterAltRu": "В комнате в трёх зонах показано расположение стола, стула, книжной полки, лампы и кресла",
@@ -305,33 +327,35 @@
       "segments": [
         {
           "speaker": "Aziza",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-GB-SoniaNeural",
           "rate": 0,
           "text": "Where is my notebook?",
           "pauseAfterMs": 420
         },
         {
           "speaker": "Ben",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-GuyNeural",
           "rate": 0,
           "text": "It is beside the desk, and the lamp is between the chair and the shelf.",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Aziza",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-GB-SoniaNeural",
           "rate": 0,
           "text": "What about my backpack?",
           "pauseAfterMs": 420
         },
         {
           "speaker": "Ben",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-GuyNeural",
           "rate": 0,
           "text": "Your backpack is behind the armchair."
         }
       ],
-      "durationSeconds": 9.832
+      "durationSeconds": 9.557,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a1_m3_beside",
@@ -339,8 +363,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "a1-m3-beside.wav",
-      "canonicalSource": "/lesson-media/english/a1/a1-m3-beside.wav",
+      "filename": "a1-m3-beside.m4a",
+      "canonicalSource": "/lesson-media/english/a1/a1-m3-beside.m4a",
       "titleUz": "Talaffuz: beside",
       "titleRu": "Произношение: beside",
       "transcript": "beside",
@@ -348,12 +372,14 @@
       "segments": [
         {
           "speaker": "Aziza",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-GB-SoniaNeural",
           "rate": -1,
           "text": "beside"
         }
       ],
-      "durationSeconds": 0.639
+      "durationSeconds": 0.798,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a1_m3_between",
@@ -361,8 +387,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "a1-m3-between.wav",
-      "canonicalSource": "/lesson-media/english/a1/a1-m3-between.wav",
+      "filename": "a1-m3-between.m4a",
+      "canonicalSource": "/lesson-media/english/a1/a1-m3-between.m4a",
       "titleUz": "Talaffuz: between",
       "titleRu": "Произношение: between",
       "transcript": "between",
@@ -370,12 +396,14 @@
       "segments": [
         {
           "speaker": "Ben",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-GuyNeural",
           "rate": -1,
           "text": "between"
         }
       ],
-      "durationSeconds": 0.655
+      "durationSeconds": 0.85,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a1_m3_behind",
@@ -383,8 +411,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "a1-m3-behind.wav",
-      "canonicalSource": "/lesson-media/english/a1/a1-m3-behind.wav",
+      "filename": "a1-m3-behind.m4a",
+      "canonicalSource": "/lesson-media/english/a1/a1-m3-behind.m4a",
       "titleUz": "Talaffuz: behind",
       "titleRu": "Произношение: behind",
       "transcript": "behind",
@@ -392,12 +420,14 @@
       "segments": [
         {
           "speaker": "Aziza",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-GB-SoniaNeural",
           "rate": -1,
           "text": "behind"
         }
       ],
-      "durationSeconds": 0.744
+      "durationSeconds": 0.799,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a1_m3_armchair",
@@ -405,8 +435,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "a1-m3-armchair.wav",
-      "canonicalSource": "/lesson-media/english/a1/a1-m3-armchair.wav",
+      "filename": "a1-m3-armchair.m4a",
+      "canonicalSource": "/lesson-media/english/a1/a1-m3-armchair.m4a",
       "titleUz": "Talaffuz: armchair",
       "titleRu": "Произношение: armchair",
       "transcript": "armchair",
@@ -414,12 +444,14 @@
       "segments": [
         {
           "speaker": "Ben",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-GuyNeural",
           "rate": -1,
           "text": "armchair"
         }
       ],
-      "durationSeconds": 0.792
+      "durationSeconds": 0.843,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a1_m3_bus_time",
@@ -427,8 +459,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "a1-m3-bus-time.wav",
-      "canonicalSource": "/lesson-media/english/a1/a1-m3-bus-time.wav",
+      "filename": "a1-m3-bus-time.m4a",
+      "canonicalSource": "/lesson-media/english/a1/a1-m3-bus-time.m4a",
       "posterImage": "/lesson-media/english/a1/a1-m3-clock-times.png",
       "posterAltUz": "Ertalabki quyoşli deraza yonida strelkali devor soati",
       "posterAltRu": "Настенные стрелочные часы рядом с окном на утреннем солнце",
@@ -440,19 +472,21 @@
       "segments": [
         {
           "speaker": "Passenger",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-JennyNeural",
           "rate": 0,
           "text": "Excuse me, when does the morning bus leave?",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Driver",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-GB-ThomasNeural",
           "rate": 0,
           "text": "The morning bus to the city library leaves at quarter to eight."
         }
       ],
-      "durationSeconds": 6.499
+      "durationSeconds": 5.704,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a1_m3_quarter_to",
@@ -460,8 +494,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "a1-m3-quarter-to.wav",
-      "canonicalSource": "/lesson-media/english/a1/a1-m3-quarter-to.wav",
+      "filename": "a1-m3-quarter-to.m4a",
+      "canonicalSource": "/lesson-media/english/a1/a1-m3-quarter-to.m4a",
       "titleUz": "Talaffuz: quarter to",
       "titleRu": "Произношение: quarter to",
       "transcript": "quarter to",
@@ -469,12 +503,14 @@
       "segments": [
         {
           "speaker": "Aziza",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-GB-SoniaNeural",
           "rate": -1,
           "text": "quarter to"
         }
       ],
-      "durationSeconds": 0.892
+      "durationSeconds": 0.932,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a1_m3_half_past",
@@ -482,8 +518,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "a1-m3-half-past.wav",
-      "canonicalSource": "/lesson-media/english/a1/a1-m3-half-past.wav",
+      "filename": "a1-m3-half-past.m4a",
+      "canonicalSource": "/lesson-media/english/a1/a1-m3-half-past.m4a",
       "titleUz": "Talaffuz: half past",
       "titleRu": "Произношение: half past",
       "transcript": "half past",
@@ -491,12 +527,14 @@
       "segments": [
         {
           "speaker": "Ben",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-GuyNeural",
           "rate": -1,
           "text": "half past"
         }
       ],
-      "durationSeconds": 0.872
+      "durationSeconds": 0.91,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a1_m3_oclock",
@@ -504,8 +542,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "a1-m3-oclock.wav",
-      "canonicalSource": "/lesson-media/english/a1/a1-m3-oclock.wav",
+      "filename": "a1-m3-oclock.m4a",
+      "canonicalSource": "/lesson-media/english/a1/a1-m3-oclock.m4a",
       "titleUz": "Talaffuz: o'clock",
       "titleRu": "Произношение: o'clock",
       "transcript": "o'clock",
@@ -513,12 +551,14 @@
       "segments": [
         {
           "speaker": "Aziza",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-GB-SoniaNeural",
           "rate": -1,
           "text": "o'clock"
         }
       ],
-      "durationSeconds": 0.787
+      "durationSeconds": 0.712,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_a1_exit_cafe_order",
@@ -526,8 +566,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "a1-exit-cafe-order.wav",
-      "canonicalSource": "/lesson-media/english/a1/a1-exit-cafe-order.wav",
+      "filename": "a1-exit-cafe-order.m4a",
+      "canonicalSource": "/lesson-media/english/a1/a1-exit-cafe-order.m4a",
       "posterImage": "/lesson-media/english/a1/a1-m4-home-study.png",
       "posterAltUz": "Stol ustida çoy finjoni, oçiq daftar va qalam tasvirlangan",
       "posterAltRu": "На столе изображены чашка чая, открытая тетрадь и ручка",
@@ -539,26 +579,28 @@
       "segments": [
         {
           "speaker": "Waiter",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-GuyNeural",
           "rate": 0,
           "text": "Good afternoon! What would you like?",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Laylo",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-GB-LibbyNeural",
           "rate": 0,
           "text": "Hello! A cup of green tea and one cheese sandwich, please. Is the cafe open until eight o'clock?",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Waiter",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-GuyNeural",
           "rate": 0,
           "text": "Yes, we close at half past eight in the evening."
         }
       ],
-      "durationSeconds": 14.157
+      "durationSeconds": 11.297,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     }
   ],
   "images": [

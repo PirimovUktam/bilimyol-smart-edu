@@ -1,30 +1,47 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:google_fonts/google_fonts.dart';
 import 'app/app.dart';
 import 'app/providers.dart';
 import 'core/auth/demo_session.dart';
 import 'core/config/supabase_config.dart';
+import 'core/errors/global_error_boundary.dart';
 import 'core/notifications/native_notifications.dart';
 import 'core/storage/local_storage_service.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  GoogleFonts.config.allowRuntimeFetching = false;
+  installGlobalErrorHandlers();
 
-  await SupabaseConfig.initialize();
   final storage = await LocalStorageService.load();
+  await SupabaseConfig.initialize(storage: storage);
+  if (SupabaseConfig.isConfigured) {
+    unawaited(SupabaseConfig.verifyActiveSessionOrSignOut());
+  }
   final notifications = await NativeNotifications.initialize(storage);
 
   productTourCompleted.value = storage.getProductTourCompletedSync();
-  if (!SupabaseConfig.hasRemoteConfiguration) {
-    demoSessionActive.value = storage.getDemoSessionActiveSync();
-    activeSessionHasStartedCourse.value = demoSessionActive.value
-        ? hasStartedCourseInDemoSnapshot(
-            storage.getStringSync(LocalStorageService.demoLearnerSnapshotKey),
-          )
-        : false;
+  if (!SupabaseConfig.isProductionEnv) {
+    if (!SupabaseConfig.hasRemoteConfiguration) {
+      demoSessionActive.value = storage.getDemoSessionActiveSync();
+      activeSessionHasStartedCourse.value = demoSessionActive.value
+          ? hasStartedCourseInDemoSnapshot(
+              storage.getStringSync(LocalStorageService.demoLearnerSnapshotKey),
+            )
+          : false;
+    } else {
+      demoSessionActive.value = false;
+      activeSessionHasStartedCourse.value = false;
+    }
     demoSessionActive.addListener(() {
+      if (SupabaseConfig.isProductionEnv) {
+        if (demoSessionActive.value) {
+          demoSessionActive.value = false;
+        }
+        activeSessionHasStartedCourse.value = false;
+        return;
+      }
       storage.setDemoSessionActive(demoSessionActive.value);
       if (demoSessionActive.value) {
         if (!activeSessionHasStartedCourse.value) {

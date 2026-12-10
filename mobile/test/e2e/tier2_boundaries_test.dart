@@ -996,6 +996,10 @@ void main() {
           );
 
           await submitLessonQuiz(tester, correct: true);
+          final nextStepBtn = find.textContaining('Keyingi qadam', findRichText: true);
+          if (nextStepBtn.evaluate().isNotEmpty) {
+            await scrollAndTap(tester, nextStepBtn);
+          }
           await scrollAndTap(tester, find.text('C'));
           final checkBtn = find.textContaining('TEKŞIRIŞ', findRichText: true);
           await tester.tap(checkBtn);
@@ -1004,6 +1008,18 @@ void main() {
             await tester.tap(checkBtn, warnIfMissed: false);
           }
           await tester.pumpAndSettle();
+
+          expect(find.byType(AlertDialog), findsOneWidget);
+          await scrollAndTap(
+            tester,
+            find.descendant(
+              of: find.byType(AlertDialog),
+              matching: find.textContaining(
+                'Yöl xaritasiga qaytiş',
+                findRichText: true,
+              ),
+            ),
+          );
 
           await tapBottomNav(tester, L10nExpect.navProgress);
           expect(find.textContaining('24 XP', findRichText: true), findsWidgets);
@@ -1245,9 +1261,9 @@ void main() {
 
           final fields = find.byType(TextField);
           await tester.enterText(fields.at(0), 'Aziza');
-          await tester.enterText(fields.at(1), 'aziza@misol.uz');
-          await tester.enterText(fields.at(2), 'parol123');
-          await tester.enterText(fields.at(3), 'boşqa999');
+          await tester.enterText(fields.at(2), 'aziza@misol.uz');
+          await tester.enterText(fields.at(3), 'parol123');
+          await tester.enterText(fields.at(4), 'boşqa999');
 
           await scrollAndTap(
             tester,

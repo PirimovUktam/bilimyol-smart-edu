@@ -78,11 +78,15 @@ void main() {
         await solveReinforcementSheet(tester);
         expect(find.textContaining('+30 XP', findRichText: true), findsOneWidget);
 
-        // 5. Return to Knowledge Map / Progress & verify growth
+        // 5. Return to active lesson from reinforcement, exit to Roadmap / Knowledge Map & verify growth
         await scrollAndTap(
           tester,
-          find.textContaining('Daşboardga Ötiş', findRichText: true),
+          find.textContaining('Darsga qaytiş', findRichText: true),
         );
+        await scrollAndTap(tester, find.byIcon(Icons.close_rounded));
+        if (find.text('Chiqish').evaluate().isNotEmpty) {
+          await scrollAndTap(tester, find.text('Chiqish'));
+        }
         await scrollAndTap(
           tester,
           find.textContaining('Bilim xaritasi', findRichText: true),
@@ -119,7 +123,22 @@ void main() {
           find.textContaining('Birinçi inglizça sözlar', findRichText: true),
           findsWidgets,
         );
-        await submitLessonQuiz(tester, correct: true);
+        await submitLessonQuiz(
+          tester,
+          correct: true,
+          dismissCompletionModal: false,
+        );
+        expect(find.byType(AlertDialog), findsOneWidget);
+        await scrollAndTap(
+          tester,
+          find.descendant(
+            of: find.byType(AlertDialog),
+            matching: find.textContaining(
+              'Yöl xaritasiga qaytiş',
+              findRichText: true,
+            ),
+          ),
+        );
 
         // Verify immediate XP and badge refresh across Progress & Dashboard
         await tapBottomNav(tester, L10nExpect.navProgress);
@@ -159,7 +178,22 @@ void main() {
             ? find.textContaining('Boşlaş', findRichText: true)
             : find.textContaining('Maşq qiliş', findRichText: true);
         await scrollAndTap(tester, firstCta);
-        await submitLessonQuiz(tester, correct: true);
+        await submitLessonQuiz(
+          tester,
+          correct: true,
+          dismissCompletionModal: false,
+        );
+        expect(find.byType(AlertDialog), findsOneWidget);
+        await scrollAndTap(
+          tester,
+          find.descendant(
+            of: find.byType(AlertDialog),
+            matching: find.textContaining(
+              'Yöl xaritasiga qaytiş',
+              findRichText: true,
+            ),
+          ),
+        );
 
         // Simulate cold restart
         await restartBilimYolApp(tester);
@@ -231,7 +265,22 @@ void main() {
           tester,
           find.textContaining('Birinçi darsni boşlaş', findRichText: true),
         );
-        await submitLessonQuiz(tester, correct: true);
+        await submitLessonQuiz(
+          tester,
+          correct: true,
+          dismissCompletionModal: false,
+        );
+        expect(find.byType(AlertDialog), findsOneWidget);
+        await scrollAndTap(
+          tester,
+          find.descendant(
+            of: find.byType(AlertDialog),
+            matching: find.textContaining(
+              'Yöl xaritasiga qaytiş',
+              findRichText: true,
+            ),
+          ),
+        );
 
         // Switch to Ingliz tili via Bottom Nav -> Dashboard -> Fanni almaştiriş
         await tapBottomNav(tester, L10nExpect.navHome);
@@ -303,8 +352,12 @@ void main() {
         await solveReinforcementSheet(tester);
         await scrollAndTap(
           tester,
-          find.textContaining('Daşboardga Ötiş', findRichText: true),
+          find.textContaining('Darsga qaytiş', findRichText: true),
         );
+        await scrollAndTap(tester, find.byIcon(Icons.close_rounded));
+        if (find.text('Chiqish').evaluate().isNotEmpty) {
+          await scrollAndTap(tester, find.text('Chiqish'));
+        }
 
         await tapBottomNav(tester, L10nExpect.navProgress);
         expect(find.textContaining('50 XP', findRichText: true), findsWidgets);
@@ -330,9 +383,9 @@ void main() {
         await tapAnyVisible(tester, L10nExpect.registerLink);
         final regFields = find.byType(TextField);
         await tester.enterText(regFields.at(0), 'Ali');
-        await tester.enterText(regFields.at(1), 'ali@misol.uz');
-        await tester.enterText(regFields.at(2), 'parol123');
+        await tester.enterText(regFields.at(2), 'ali@misol.uz');
         await tester.enterText(regFields.at(3), 'parol123');
+        await tester.enterText(regFields.at(4), 'parol123');
         await scrollAndTap(
           tester,
           find.textContaining('Hisob Yaratiş', findRichText: true),
@@ -517,7 +570,22 @@ void main() {
           find.textContaining('Birinçi darsni boşlaş', findRichText: true),
         );
         await submitLessonQuiz(tester, correct: true);
-        await submitLessonQuiz(tester, correct: true);
+        await submitLessonQuiz(
+          tester,
+          correct: true,
+          dismissCompletionModal: false,
+        );
+        expect(find.byType(AlertDialog), findsOneWidget);
+        await scrollAndTap(
+          tester,
+          find.descendant(
+            of: find.byType(AlertDialog),
+            matching: find.textContaining(
+              'Yöl xaritasiga qaytiş',
+              findRichText: true,
+            ),
+          ),
+        );
 
         // Edit profile name
         await tapBottomNav(tester, L10nExpect.navProfile);

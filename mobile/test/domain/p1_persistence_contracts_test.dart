@@ -203,7 +203,7 @@ void main() {
   });
 
   test('missing lesson assessment is rejected instead of inventing a synthetic question', () {
-    final row = generatedRow()..['questions'] = [];
+    final row = generatedRow()..['questions'] = <Object?>[];
     expect(() => SupabaseLessonRepository.parseLearnerLesson(row), throwsFormatException);
   });
 }

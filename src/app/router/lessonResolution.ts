@@ -1,3 +1,4 @@
+import '@/app/config/runtimeStatus';
 import { Course } from '@/domain/entities/Course';
 import { LearningPath, LearningPathNode } from '@/domain/entities/LearningPathNode';
 import type { LearnerProfile } from '@/domain/entities/LearnerProfile';
@@ -30,12 +31,11 @@ export function resolveContinuationLessonId(
     if (!nodes.length && roadmap.nodes.length) return null;
     if (nodes.some((node) => node.mastery)) {
       const next = nodes.find((node) => node.id === roadmap.activeNodeId);
-      return next ? resolveRoadmapNodeLessonId(next) : null;
+      return next && !next.isOptional ? resolveRoadmapNodeLessonId(next) : null;
     }
     const activeTopic = nodes.find(
       (node) =>
         node.id === roadmap.activeNodeId &&
-        !node.isReinforcement &&
         node.status !== 'locked' &&
         node.status !== 'completed'
     );

@@ -6,7 +6,7 @@ vi.mock('zustand', async (importOriginal) => {
   const React = await import('react');
   return {
     ...actual,
-    create: ((createState: Parameters<typeof actual.create>[0]) => {
+    create: ((createState?: import('zustand').StateCreator<unknown>) => {
       if (!createState) return actual.create;
       const api = actual.create(createState);
       return Object.assign(
@@ -18,7 +18,8 @@ vi.mock('zustand', async (importOriginal) => {
           ),
         api,
       );
-    }) as typeof actual.create,
+      // Runtime stand-in for the overloaded generic create(); the double cast is confined to this mock boundary.
+    }) as unknown as typeof actual.create,
   };
 });
 
@@ -36,7 +37,7 @@ afterEach(async () => {
 });
 
 describe('InteractiveLessonView ru step category tab localization', () => {
-  it('localizes step category tabs in ru locale while preserving eng_list_step_2 heading for T3-03', async () => {
+  it('localizes step category tabs and step headings in ru locale including eng_list_step_2', async () => {
     setDemoRuntimeActive(true);
     await loadRussian();
     await usePreferences.getState().setLanguage('ru', false);
@@ -58,7 +59,7 @@ describe('InteractiveLessonView ru step category tab localization', () => {
     expect(greetingsHtml).toContain('Аудирование');
     expect(greetingsHtml).toContain('Карточки');
     expect(greetingsHtml).toContain('Тест');
-    expect(greetingsHtml).not.toMatch(/\b(Nazariya|Misol|Tinglaş|Test)\b/);
+    expect(greetingsHtml).not.toMatch(/\b(Nazariya|Misol|Tinglash|Tinglaş|Test)\b/);
 
     useLessonStore.getState().clearSession();
     await useLessonStore.getState().loadLesson('lesson_eng_listening_01');
@@ -72,6 +73,8 @@ describe('InteractiveLessonView ru step category tab localization', () => {
         />
       </AuthProvider>,
     );
-    expect(listeningHtml).toContain('Audio Xabarni Tinglaş');
+    expect(listeningHtml).toContain('2. Прослушивание аудиообъявления');
+    expect(listeningHtml).not.toContain('Audio Xabarni Tinglaş');
+    expect(listeningHtml).not.toContain('Audio Xabarni Tinglash');
   });
 });

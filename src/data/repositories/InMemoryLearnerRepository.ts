@@ -4,6 +4,7 @@ import {
   PlacementAttemptData,
   ReinforcementCompletionContext,
   SubmitAnswerAttemptRequest,
+  SubmitAIPracticeAttemptRequest,
   SubmitAnswerAttemptResult,
   DailyActivitySummary,
 } from '@/domain/repositories/ILearnerRepository';
@@ -11,10 +12,43 @@ import { LearnerProfile } from '@/domain/entities/LearnerProfile';
 import { SkillScore } from '@/domain/entities/SkillScore';
 import { computeNextFlashcardSrs } from '@/domain/personalization/FlashcardSrsEngine';
 import { SkillScoringEngine } from '@/domain/personalization/SkillScoringEngine';
-import { PLACEMENT_QUESTIONS } from '@/data/datasources/questions';
-import { SEED_LESSONS } from '@/data/datasources/lessons';
 import { SEED_ROADMAP_NODES } from '@/data/datasources/roadmaps';
+import type { Lesson } from '@/domain/entities/Lesson';
 import { getQuestionAnswerKey } from '@/core/runtime/questionAnswerKeys';
+
+const STARTER_LESSON_IDS = new Set([
+  'lesson_math_starter',
+  'lesson_eng_starter',
+  'lesson_it_starter',
+  'lesson_logic_starter',
+  'lesson_math_foundation_02',
+  'lesson_eng_foundation_02',
+  'lesson_it_foundation_02',
+  'lesson_logic_foundation_02',
+]);
+
+let cachedPlacementQuestions: Record<string, Question[]> | null = null;
+let cachedAllSeedLessons: Record<string, Lesson> | null = null;
+let gradingCatalogPromise: Promise<void> | null = null;
+
+async function ensureGradingCatalogLoaded(): Promise<void> {
+  if (cachedPlacementQuestions && cachedAllSeedLessons) return;
+  if (!gradingCatalogPromise) {
+    gradingCatalogPromise = Promise.all([
+      import('@/data/datasources/questions'),
+      import('@/data/datasources/lessons'),
+    ]).then(([qMod, lMod]) => {
+      cachedPlacementQuestions = qMod.PLACEMENT_QUESTIONS;
+      cachedAllSeedLessons = lMod.SEED_LESSONS;
+    });
+  }
+  await gradingCatalogPromise;
+}
+
+if (import.meta.env.MODE === 'test') {
+  await ensureGradingCatalogLoaded();
+}
+import { learningDate } from '@/core/utils/learningDate';
 import {
   Question,
   evaluateSentenceOrder,
@@ -22,7 +56,7 @@ import {
   getLocalizedMistakeFeedback,
   getLocalizedQuestionExplanation,
   matchesAcceptedAnswer,
-  normalizeFreeTextAnswer,
+  normalizeAnswerByMode,
 } from '@/domain/entities/Question';
 
 function buildFreeTextWrongFeedback(
@@ -30,7 +64,7 @@ function buildFreeTextWrongFeedback(
   question: Question,
   language: 'uz' | 'ru' = 'uz'
 ): string {
-  const normalized = normalizeFreeTextAnswer(rawAnswer);
+  const normalized = normalizeAnswerByMode(rawAnswer, question.evaluationMode);
   if (question.id === 'q_lesson_eng_starter_quiz') {
     if (!normalized) {
       return language === 'ru'
@@ -53,9 +87,14 @@ function buildFreeTextWrongFeedback(
         : 'Salomlaşiş yaxşi, lekin ismingizni ham aytişingiz kerak. «I\'m ...» yoki «My name is ...» şaklida töliq gap yozing.';
     }
   } else if (!normalized) {
+    if (question.courseId === 'course_eng_01') {
+      return language === 'ru'
+        ? 'Поле ответа пустое. Напишите ответ на английском.'
+        : 'Javob maydoni böş. Ingliz tilida javob yozing.';
+    }
     return language === 'ru'
-      ? 'Поле ответа пустое. Напишите ответ на английском.'
-      : 'Javob maydoni böş. Ingliz tilida javob yozing.';
+      ? 'Поле ответа пустое. Пожалуйста, введите ваш ответ.'
+      : 'Javob maydoni bo‘sh. Iltimos, javobingizni kiriting.';
   }
   return getLocalizedMistakeFeedback(question, rawAnswer, language);
 }
@@ -210,12 +249,27 @@ const normalizeStoredProfile = (raw: unknown): LearnerProfile => {
   };
 };
 
+interface DailyBonusEvent {
+  timestamp: number;
+  xpEarned: number;
+  lessonsCompleted: number;
+}
+
+interface SkillBaselineEntry {
+  score: number;
+  attemptCountAtBaseline: number;
+}
+
 export class InMemoryLearnerRepository implements ILearnerRepository {
   readonly supportsNodeCompletion = true;
   private profile: LearnerProfile = createDefaultProfile();
+  private demoReminders = true;
   private answerAttempts: AnswerAttemptRecord[] = [];
+  private dailyBonusEvents: DailyBonusEvent[] = [];
   private processedActionKeys: Set<string> = new Set();
   private recordedActivityDates: Set<string> = new Set();
+  private dailyActiveSeconds: Record<string, number> = {};
+  private skillBaselines: Record<string, Record<string, SkillBaselineEntry>> = {};
 
   constructor(private readonly tabStorage?: () => Storage) {
     try {
@@ -226,8 +280,45 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
       this.answerAttempts = stored.answerAttempts.filter(
         (attempt: unknown): attempt is AnswerAttemptRecord => isPlainRecord(attempt),
       );
+      this.dailyBonusEvents = Array.isArray(stored.dailyBonusEvents)
+        ? stored.dailyBonusEvents
+            .filter((ev: unknown): ev is Record<string, unknown> => isPlainRecord(ev) && typeof ev.timestamp === 'number')
+            .map((ev: Record<string, unknown>) => ({
+              timestamp: ev.timestamp as number,
+              xpEarned: typeof ev.xpEarned === 'number' ? ev.xpEarned : 0,
+              lessonsCompleted: typeof ev.lessonsCompleted === 'number' ? ev.lessonsCompleted : 0,
+            }))
+        : [];
       this.processedActionKeys = new Set(normalizeStringArray(stored.processedActionKeys));
       this.recordedActivityDates = new Set(normalizeStringArray(stored.recordedActivityDates));
+      if (isPlainRecord(stored.dailyActiveSeconds)) {
+        const parsedSeconds: Record<string, number> = {};
+        for (const [dateKey, rawSeconds] of Object.entries(stored.dailyActiveSeconds)) {
+          if (typeof rawSeconds === 'number' && Number.isFinite(rawSeconds) && rawSeconds >= 0) {
+            parsedSeconds[dateKey] = Math.trunc(rawSeconds);
+          }
+        }
+        this.dailyActiveSeconds = parsedSeconds;
+      }
+      if (isPlainRecord(stored.skillBaselines)) {
+        const parsedBaselines: Record<string, Record<string, SkillBaselineEntry>> = {};
+        for (const [courseId, rawCourseMap] of Object.entries(stored.skillBaselines)) {
+          if (!isPlainRecord(rawCourseMap)) continue;
+          const skillMap: Record<string, SkillBaselineEntry> = {};
+          for (const [skillId, rawBase] of Object.entries(rawCourseMap)) {
+            if (isPlainRecord(rawBase) && typeof rawBase.score === 'number' && typeof rawBase.attemptCountAtBaseline === 'number') {
+              skillMap[skillId] = {
+                score: SkillScoringEngine.clampScore(rawBase.score),
+                attemptCountAtBaseline: Math.max(0, Math.trunc(rawBase.attemptCountAtBaseline)),
+              };
+            }
+          }
+          if (Object.keys(skillMap).length > 0) {
+            parsedBaselines[courseId] = skillMap;
+          }
+        }
+        this.skillBaselines = parsedBaselines;
+      }
     } catch { /* A malformed snapshot starts a fresh demo. */ }
   }
 
@@ -236,10 +327,37 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
       this.tabStorage?.().setItem(DEMO_PROGRESS_KEY, JSON.stringify({
         profile: this.profile,
         answerAttempts: this.answerAttempts,
+        dailyBonusEvents: this.dailyBonusEvents,
         processedActionKeys: [...this.processedActionKeys],
         recordedActivityDates: [...this.recordedActivityDates],
+        dailyActiveSeconds: this.dailyActiveSeconds,
+        skillBaselines: this.skillBaselines,
       }));
     } catch { /* The demo still works when browser storage is unavailable. */ }
+  }
+
+  async getLearningReminders(): Promise<boolean> {
+    return this.demoReminders;
+  }
+
+  async setLearningReminders(enabled: boolean): Promise<boolean> {
+    this.demoReminders = enabled;
+    return enabled;
+  }
+
+  async saveCourseLearningPlan(
+    courseId: string,
+    goal: LearnerProfile['goal'],
+    dailyMinutes: LearnerProfile['dailyMinutes'],
+    initialLevel: LearnerProfile['initialLevel'],
+  ): Promise<LearnerProfile> {
+    const profile = await this.getProfile();
+    return this.updateProfile({
+      goal,
+      dailyMinutes,
+      initialLevel,
+      courseLevels: { ...profile.courseLevels, [courseId]: initialLevel },
+    });
   }
 
   async getCurrentProfile(): Promise<LearnerProfile> {
@@ -251,24 +369,111 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
   }
 
   /**
-   * Mirrors the server-side anti-cheat scoring: a skill score is computed over
-   * UNIQUE questions only, using each question's LATEST attempt. Re-solving or
-   * deliberately failing the same question can no longer inflate/deflate the
-   * score, keeping the client cache consistent with `submit_answer_attempt`.
+   * Calibrates skill mastery over UNIQUE non-placement questions (latest attempt wins),
+   * blending prior diagnostic baseline (`priorWeight = 4`), enforcing `starterOnlyMaxScore = 55`
+   * on starter/foundation lessons, discounting spoiled choice retries (`0.75`), and requiring
+   * `attemptCount >= 4` for `'mastered'` (`FIX-P1-09`, `FIX-P2-09`).
    */
-  private computeUniqueSkillScore(courseId: string, skillId: string): { score: number; total: number; correct: number } {
-    const latestByQuestion = new Map<string, boolean>();
-    for (const a of this.answerAttempts) {
-      if (a.courseId === courseId && a.skillId === skillId && a.lessonId !== 'placement_test') {
-        latestByQuestion.set(a.questionId, a.isCorrect);
+  private computeUniqueSkillScore(courseId: string, skillId: string): {
+    score: number;
+    total: number;
+    correct: number;
+    masteryLevel: SkillScore['masteryLevel'];
+    confidence: NonNullable<SkillScore['confidence']>;
+  } {
+    const nonPlacementAttempts = this.answerAttempts.filter(
+      (a) => a.courseId === courseId && a.skillId === skillId && a.lessonId !== 'placement_test'
+    );
+    const baseline = this.skillBaselines[courseId]?.[skillId];
+    const postBaselineAttempts =
+      baseline && baseline.attemptCountAtBaseline <= nonPlacementAttempts.length
+        ? nonPlacementAttempts.slice(baseline.attemptCountAtBaseline)
+        : nonPlacementAttempts;
+
+    const placementPrior = this.profile.placementSkillScoresByCourse?.[courseId]?.[skillId]?.score;
+    const deduplicateByQuestion = courseId === 'course_eng_01';
+
+    const latestByQuestion = new Map<string, { isCorrect: boolean; firstIsCorrect: boolean; lessonId?: string }>();
+    for (const a of postBaselineAttempts) {
+      const prev = latestByQuestion.get(a.questionId);
+      latestByQuestion.set(a.questionId, {
+        isCorrect: a.isCorrect,
+        firstIsCorrect: prev ? prev.firstIsCorrect : a.isCorrect,
+        lessonId: a.lessonId,
+      });
+    }
+
+    let correct = 0;
+    let weightedCorrect = 0;
+    let weightedTotal = 0;
+    let unadjustedEarned = 0;
+    let hasNonStarterAttempt = false;
+
+    if (deduplicateByQuestion) {
+      latestByQuestion.forEach((entry, qid) => {
+        const isStarter = Boolean(entry.lessonId && STARTER_LESSON_IDS.has(entry.lessonId));
+        const weight = isStarter ? 0.5 : 1.0;
+        if (!isStarter) {
+          hasNonStarterAttempt = true;
+        }
+        weightedTotal += weight;
+        if (entry.isCorrect) {
+          correct += 1;
+          const matchedQ = this.findQuestionById(qid);
+          const qType = matchedQ?.questionType ?? 'multiple_choice';
+          const isChoiceMode =
+            qType === 'multiple_choice' || qType === 'error_correction' || qType === 'conversation_completion';
+          const retryFactor = !entry.firstIsCorrect && isChoiceMode ? 0.75 : 1.0;
+          weightedCorrect += weight * retryFactor;
+          unadjustedEarned += retryFactor;
+        }
+      });
+    } else {
+      latestByQuestion.forEach((entry) => {
+        if (entry.isCorrect) correct += 1;
+      });
+      for (const a of postBaselineAttempts) {
+        const isStarter = Boolean(a.lessonId && STARTER_LESSON_IDS.has(a.lessonId));
+        const weight = isStarter ? 0.5 : 1.0;
+        if (!isStarter) {
+          hasNonStarterAttempt = true;
+        }
+        weightedTotal += weight;
+        if (a.isCorrect) {
+          weightedCorrect += weight;
+        }
       }
     }
-    let correct = 0;
-    latestByQuestion.forEach((isCorrect) => {
-      if (isCorrect) correct += 1;
-    });
+
     const total = latestByQuestion.size;
-    return { score: SkillScoringEngine.computeSkillScore(correct, total), total, correct };
+    const priorScore =
+      courseId !== 'course_eng_01'
+        ? (baseline?.score ?? placementPrior ?? null)
+        : (!hasNonStarterAttempt ? (baseline?.score ?? placementPrior ?? null) : null);
+
+    let score: number;
+    if (postBaselineAttempts.length === 0) {
+      score = priorScore ?? 0;
+    } else if (courseId === 'course_eng_01' && priorScore === null && hasNonStarterAttempt) {
+      score = SkillScoringEngine.clampScore((unadjustedEarned / Math.max(1, total)) * 100);
+    } else {
+      score = SkillScoringEngine.computeCalibratedSkillScore({
+        weightedCorrect,
+        weightedTotal,
+        priorScore,
+        starterOnly: priorScore === null && !hasNonStarterAttempt,
+        hasNonStarterAttempt,
+      });
+    }
+
+    const effectiveCount = Math.max(total, priorScore !== null ? 2 : 0);
+    return {
+      score,
+      total,
+      correct,
+      masteryLevel: SkillScoringEngine.getMasteryLevel(score, total > 0 ? total : (priorScore !== null ? 4 : undefined)),
+      confidence: SkillScoringEngine.computeConfidence(effectiveCount),
+    };
   }
 
   async updateProfile(updates: Partial<LearnerProfile>): Promise<LearnerProfile> {
@@ -281,6 +486,44 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
       placementSkillScoresByCourse: updates.placementSkillScoresByCourse || this.profile.placementSkillScoresByCourse || {},
       flashcardSrsByCourse: updates.flashcardSrsByCourse || this.profile.flashcardSrsByCourse || {},
     };
+    const engPlacementSkills = updates.placementSkillScoresByCourse?.['course_eng_01'];
+    if (engPlacementSkills && Object.keys(engPlacementSkills).length > 0 && !updates.scoresByCourse) {
+      const engBaselines = { ...(this.skillBaselines['course_eng_01'] ?? {}) };
+      for (const [skillId, entry] of Object.entries(engPlacementSkills)) {
+        const existingCount = this.answerAttempts.filter(
+          (a) => a.courseId === 'course_eng_01' && a.skillId === skillId && a.lessonId !== 'placement_test'
+        ).length;
+        engBaselines[skillId] = {
+          score: entry.score,
+          attemptCountAtBaseline: existingCount,
+        };
+      }
+      this.skillBaselines['course_eng_01'] = engBaselines;
+
+      const existingEngScores = this.profile.scoresByCourse?.['course_eng_01'];
+      if (existingEngScores) {
+        const nextEngScores = { ...existingEngScores };
+        for (const skillId of Object.keys(nextEngScores)) {
+          const hasPriorCurriculumAttempt = this.answerAttempts.some(
+            (a) =>
+              a.courseId === 'course_eng_01' &&
+              a.skillId === skillId &&
+              a.lessonId !== 'placement_test' &&
+              !(a.lessonId && STARTER_LESSON_IDS.has(a.lessonId))
+          );
+          if (!hasPriorCurriculumAttempt) {
+            delete nextEngScores[skillId];
+          }
+        }
+        const nextScoresByCourse = { ...this.profile.scoresByCourse };
+        if (Object.keys(nextEngScores).length === 0) {
+          delete nextScoresByCourse['course_eng_01'];
+        } else {
+          nextScoresByCourse['course_eng_01'] = nextEngScores;
+        }
+        this.profile = { ...this.profile, scoresByCourse: nextScoresByCourse };
+      }
+    }
     this.saveTabProgress();
     return this.getProfile();
   }
@@ -316,6 +559,17 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
       ...(this.profile.scoresByCourse[courseId] || {}),
       ...scores,
     };
+    const courseBaselines = { ...(this.skillBaselines[courseId] ?? {}) };
+    for (const [skillId, entry] of Object.entries(scores)) {
+      const existingNonPlacementCount = this.answerAttempts.filter(
+        (a) => a.courseId === courseId && a.skillId === skillId && a.lessonId !== 'placement_test'
+      ).length;
+      courseBaselines[skillId] = {
+        score: entry.score,
+        attemptCountAtBaseline: existingNonPlacementCount,
+      };
+    }
+    this.skillBaselines[courseId] = courseBaselines;
     this.saveTabProgress();
   }
 
@@ -329,11 +583,54 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
     questionId: string,
     selectedIndex: number
   ): Promise<{ isCorrect: boolean }> {
-    const question = PLACEMENT_QUESTIONS[courseId]?.find((item) => item.id === questionId);
+    await ensureGradingCatalogLoaded();
+    const question = cachedPlacementQuestions?.[courseId]?.find((item) => item.id === questionId);
     return { isCorrect: question?.correctIndex === selectedIndex };
   }
 
+  private isFormativeAILessonId(lessonId?: string | null): boolean {
+    if (!lessonId) return false;
+    const trimmed = lessonId.trim();
+    if (!trimmed) return false;
+    if (trimmed.startsWith('reinf_lesson_')) {
+      return this.isFormativeAILessonId(trimmed.slice('reinf_lesson_'.length));
+    }
+    return (
+      trimmed.startsWith('lesson_ai_') ||
+      trimmed.startsWith('lesson_fallback') ||
+      trimmed.startsWith('lesson_gen_') ||
+      trimmed.startsWith('ai_lesson_') ||
+      trimmed.startsWith('reinf_ai_') ||
+      trimmed.startsWith('reinf_fallback_') ||
+      trimmed.startsWith('reinf_gen_')
+    );
+  }
+
+  private isFormativeAIQuestionId(questionId?: string | null): boolean {
+    if (!questionId) return false;
+    const trimmed = questionId.trim();
+    if (!trimmed) return false;
+    if (this.findQuestionById(trimmed)) return false;
+    return (
+      trimmed.startsWith('ai_') ||
+      trimmed.startsWith('q_ai_') ||
+      trimmed.startsWith('ai_q_') ||
+      trimmed.startsWith('q_eng_ai_') ||
+      trimmed.startsWith('q_eng_gen_') ||
+      trimmed.startsWith('q_fallback_') ||
+      trimmed.startsWith('q_demo_') ||
+      trimmed.startsWith('q_gen_') ||
+      trimmed.startsWith('q_reinf_') ||
+      trimmed.startsWith('fallback_')
+    );
+  }
+
   async markLessonCompleted(lessonId: string, courseId?: string | null): Promise<void> {
+    // FIX-P0-18: AI / deterministic-fallback lessons are formative practice only
+    // and never grant official completion, XP, or streak progress.
+    if (this.isFormativeAILessonId(lessonId)) {
+      return;
+    }
     if (!this.profile.completedLessonIds.includes(lessonId)) {
       const roadmapNodes = courseId === 'course_computer_literacy_01'
         ? (await import('../datasources/computerLiteracy')).COMPUTER_LITERACY_ROADMAP
@@ -347,7 +644,14 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
       this.profile.completedNodeIds = [
         ...new Set([...this.profile.completedNodeIds, ...targetNodeIds]),
       ];
-      await this.addXp(20, `lesson_completed_${lessonId}`);
+      const prevXp = this.profile.xp || 0;
+      const nextXp = await this.addXp(20, `lesson_completed_${lessonId}`);
+      this.dailyBonusEvents.push({
+        timestamp: Date.now(),
+        xpEarned: Math.max(0, nextXp - prevXp),
+        lessonsCompleted: 1,
+      });
+      this.saveTabProgress();
       await this.recordDailyActivity();
     }
   }
@@ -360,29 +664,45 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
   }
 
   async markReinforcementCompleted(reinforcementId: string, _context?: ReinforcementCompletionContext): Promise<void> {
+    if (
+      this.isFormativeAILessonId(reinforcementId) ||
+      this.isFormativeAIQuestionId(_context?.questionId)
+    ) {
+      return;
+    }
     if (!this.profile.completedReinforcementIds.includes(reinforcementId)) {
       this.profile.completedReinforcementIds.push(reinforcementId);
+      const prevXp = this.profile.xp || 0;
+      const nextXp = await this.addXp(15, `reinforcement_completed_${reinforcementId}`);
+      this.dailyBonusEvents.push({
+        timestamp: Date.now(),
+        xpEarned: Math.max(0, nextXp - prevXp),
+        lessonsCompleted: 0,
+      });
       this.saveTabProgress();
-      await this.addXp(15, `reinforcement_completed_${reinforcementId}`);
       await this.recordDailyActivity();
     }
   }
 
   private findQuestionById(questionId: string): Question | undefined {
-    for (const qList of Object.values(PLACEMENT_QUESTIONS)) {
-      const found = qList.find((q) => q.id === questionId);
-      if (found) return found;
+    if (cachedPlacementQuestions) {
+      for (const qList of Object.values(cachedPlacementQuestions)) {
+        const found = qList.find((q) => q.id === questionId);
+        if (found) return found;
+      }
     }
-    for (const lesson of Object.values(SEED_LESSONS)) {
-      if (lesson.reinforcementExercise && lesson.reinforcementExercise.id === questionId) {
-        return lesson.reinforcementExercise;
-      }
-      if (lesson.alternateExercise && lesson.alternateExercise.id === questionId) {
-        return lesson.alternateExercise;
-      }
-      for (const step of lesson.steps) {
-        if (step.interactiveQuestion && step.interactiveQuestion.id === questionId) {
-          return step.interactiveQuestion;
+    if (cachedAllSeedLessons) {
+      for (const lesson of Object.values(cachedAllSeedLessons)) {
+        if (lesson.reinforcementExercise && lesson.reinforcementExercise.id === questionId) {
+          return lesson.reinforcementExercise;
+        }
+        if (lesson.alternateExercise && lesson.alternateExercise.id === questionId) {
+          return lesson.alternateExercise;
+        }
+        for (const step of lesson.steps) {
+          if (step.interactiveQuestion && step.interactiveQuestion.id === questionId) {
+            return step.interactiveQuestion;
+          }
         }
       }
     }
@@ -390,6 +710,19 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
   }
 
   async submitAnswerAttempt(request: SubmitAnswerAttemptRequest): Promise<SubmitAnswerAttemptResult> {
+    await ensureGradingCatalogLoaded();
+    if (request.idempotencyKey !== undefined) {
+      if (!request.idempotencyKey.trim()) {
+        throw new Error('Idempotency kaliti bo‘sh satr bo‘lishi mumkin emas.');
+      }
+      if (request.idempotencyKey.length > 128) {
+        throw new Error('Idempotency kaliti uzunligi 128 belgidan oshmasligi shart.');
+      }
+    }
+    if ((request.selectedAnswer ?? '').length > 4000) {
+      throw new Error('Javob matni 4000 belgidan oshmasligi shart.');
+    }
+
     // Server-side lookup of the authoritative question before computing idempotency key
     // so direct callers omitting questionType still get payload-keyed idempotency.
     let matchedQuestion = this.findQuestionById(request.questionId);
@@ -397,7 +730,10 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
       const { COMPUTER_LITERACY_LESSONS } = await import('../datasources/computerLiteracy');
       for (const lesson of Object.values(COMPUTER_LITERACY_LESSONS)) {
         const question = lesson.steps.find((step) => step.interactiveQuestion?.id === request.questionId)?.interactiveQuestion;
-        if (question) { matchedQuestion = question; break; }
+        if (question) {
+          matchedQuestion = question;
+          break;
+        }
       }
     }
     const resolvedType = matchedQuestion?.questionType ?? request.questionType ?? 'multiple_choice';
@@ -412,35 +748,62 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
     const isTextRequest = resolvedType === 'text_input' || resolvedType === 'fill_blank';
     const answerLanguage = request.courseId === 'course_eng_01' ? undefined : 'uz';
     const normalizedPayload = isTextRequest
-      ? normalizeFreeTextAnswer(request.selectedAnswer, answerLanguage)
+      ? normalizeAnswerByMode(request.selectedAnswer, matchedQuestion?.evaluationMode, answerLanguage)
       : resolvedType === 'word_match'
       ? canonicalizeWordMatchJson(request.selectedAnswer)
       : request.selectedAnswer.trim();
-    const idempotencyKey =
-      request.idempotencyKey ||
-      (isPayloadKeyedType
-        ? `${request.lessonId}:${request.questionId}:${resolvedType}:${normalizedPayload}`
-        : `${request.lessonId}:${request.questionId}:${request.selectedIndex}`);
-    if (this.processedActionKeys.has(idempotencyKey)) {
-      const existing = this.answerAttempts.find((a) =>
-        isPayloadKeyedType
-          ? a.questionId === request.questionId &&
-            (isTextRequest
-              ? normalizeFreeTextAnswer(a.selectedAnswer, answerLanguage) === normalizedPayload
+
+    const explicitKey = request.idempotencyKey?.trim() || undefined;
+    let existingAttempt: AnswerAttemptRecord | undefined;
+
+    if (explicitKey) {
+      if (this.processedActionKeys.has(explicitKey)) {
+        existingAttempt = this.answerAttempts.find((a) => a.idempotencyKey === explicitKey);
+        if (
+          existingAttempt &&
+          (existingAttempt.courseId !== request.courseId ||
+            existingAttempt.skillId !== request.skillId ||
+            (existingAttempt.lessonId ?? '') !== request.lessonId ||
+            existingAttempt.questionId !== request.questionId ||
+            existingAttempt.selectedIndex !== request.selectedIndex ||
+            existingAttempt.selectedAnswer !== request.selectedAnswer)
+        ) {
+          throw new Error('Idempotency kaliti boshqa javob uchun ishlatilgan.');
+        }
+      }
+    } else {
+      // Legacy direct repository calls omitting idempotencyKey deduplicate only
+      // against the immediately latest attempt on the same (lessonId, questionId).
+      for (let i = this.answerAttempts.length - 1; i >= 0; i--) {
+        const candidate = this.answerAttempts[i];
+        if ((candidate.lessonId ?? '') === request.lessonId && candidate.questionId === request.questionId) {
+          const samePayload = isPayloadKeyedType
+            ? isTextRequest
+              ? normalizeAnswerByMode(candidate.selectedAnswer, matchedQuestion?.evaluationMode, answerLanguage) === normalizedPayload
               : resolvedType === 'word_match'
-              ? canonicalizeWordMatchJson(a.selectedAnswer) === normalizedPayload
-              : a.selectedAnswer.trim() === normalizedPayload)
-          : a.questionId === request.questionId && a.selectedIndex === request.selectedIndex
-      );
-      const isCorrectExisting = existing ? existing.isCorrect : false;
+              ? canonicalizeWordMatchJson(candidate.selectedAnswer) === normalizedPayload
+              : candidate.selectedAnswer.trim() === normalizedPayload
+            : candidate.selectedIndex === request.selectedIndex;
+          if (samePayload) {
+            existingAttempt = candidate;
+          }
+          break;
+        }
+      }
+    }
+
+    if ((explicitKey && this.processedActionKeys.has(explicitKey)) || existingAttempt) {
+      const isCorrectExisting = existingAttempt ? existingAttempt.isCorrect : false;
       const repeatedExplanation =
         isPayloadKeyedType && matchedQuestion && !isCorrectExisting
           ? (isTextRequest
               ? buildFreeTextWrongFeedback(request.selectedAnswer, matchedQuestion, lang)
               : getLocalizedMistakeFeedback(matchedQuestion, request.selectedAnswer, lang))
-          : lang === 'ru'
-            ? 'Ответ уже был сохранён ранее.'
-            : 'Javob avval qayd etilgan.';
+          : isCorrectExisting && matchedQuestion
+            ? getLocalizedQuestionExplanation(matchedQuestion, lang)
+            : lang === 'ru'
+              ? 'Ответ уже был сохранён ранее.'
+              : 'Javob avval qayd etilgan.';
       const skillScore = this.profile.scoresByCourse[request.courseId]?.[request.skillId]?.score ?? 50;
       const overall = SkillScoringEngine.computeOverallScore(this.profile.scoresByCourse[request.courseId] || {});
       return {
@@ -465,6 +828,7 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
       isCorrect = matchesAcceptedAnswer(
         request.selectedAnswer,
         matchedQuestion.acceptedAnswers ?? [],
+        matchedQuestion.evaluationMode,
         answerLanguage,
       );
       correctIndex = 0;
@@ -525,7 +889,42 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
       isCorrect = correctIndex !== undefined ? request.selectedIndex === correctIndex : false;
     }
 
-    this.processedActionKeys.add(idempotencyKey);
+    const isFormativeAI =
+      this.isFormativeAILessonId(request.lessonId) ||
+      this.isFormativeAIQuestionId(request.questionId);
+
+    if (isFormativeAI) {
+      const existingCourseId = request.courseId;
+      const skillScore = this.profile.scoresByCourse[existingCourseId]?.[request.skillId]?.score ?? 0;
+      const overall = SkillScoringEngine.computeOverallScore(
+        this.profile.scoresByCourse[existingCourseId] || {},
+      );
+      return {
+        isCorrect,
+        correctIndex,
+        correctOption,
+        explanation,
+        newSkillScore: skillScore,
+        overallScore: overall,
+        xpAwarded: 0,
+        totalXp: this.profile.xp,
+        alreadyProcessed: false,
+      };
+    }
+
+    if (explicitKey) {
+      this.processedActionKeys.add(explicitKey);
+    }
+
+    let xpAwarded = 0;
+    if (isCorrect) {
+      const xpKey = `xp_question_${request.questionId}`;
+      if (!this.processedActionKeys.has(xpKey)) {
+        this.processedActionKeys.add(xpKey);
+        xpAwarded = 2;
+        this.profile.xp = (this.profile.xp || 0) + 2;
+      }
+    }
 
     const record: AnswerAttemptRecord = {
       id: 'att_' + Date.now() + '_' + Math.random().toString(36).substr(2, 5),
@@ -537,24 +936,22 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
       selectedIndex: request.selectedIndex,
       selectedAnswer: request.selectedAnswer,
       isCorrect,
+      xpAwarded,
+      idempotencyKey: explicitKey,
       timestamp: Date.now(),
     };
     this.answerAttempts.push(record);
 
-    let xpAwarded = 0;
-    if (isCorrect) {
-      const xpKey = `xp_question_${request.questionId}`;
-      if (!this.processedActionKeys.has(xpKey)) {
-        this.processedActionKeys.add(xpKey);
-        xpAwarded = 2;
-        this.profile.xp = (this.profile.xp || 0) + 2;
-      }
-    }
     await this.recordDailyActivity();
 
     // Recalculate skill score over unique questions (latest attempt each) for non-placement attempts only.
-    const { score: newScoreVal, total: uniqueTotal, correct: uniqueCorrect } =
-      this.computeUniqueSkillScore(request.courseId, request.skillId);
+    const {
+      score: newScoreVal,
+      total: uniqueTotal,
+      correct: uniqueCorrect,
+      masteryLevel,
+      confidence,
+    } = this.computeUniqueSkillScore(request.courseId, request.skillId);
 
     if (request.lessonId !== 'placement_test') {
       if (!this.profile.scoresByCourse[request.courseId]) {
@@ -566,7 +963,9 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
         courseId: request.courseId,
         score: newScoreVal,
         lastUpdated: Date.now(),
-        masteryLevel: SkillScoringEngine.getMasteryLevel(newScoreVal),
+        masteryLevel,
+        attemptCount: uniqueTotal,
+        confidence,
       };
     }
 
@@ -588,23 +987,120 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
     };
   }
 
+  async submitAIPracticeAttempt(request: SubmitAIPracticeAttemptRequest): Promise<SubmitAnswerAttemptResult> {
+    const lang = request.language ?? 'uz';
+    const itemId = request.itemId?.trim();
+    if (!itemId) {
+      throw new Error('Amaliy mashq identifikatori yetishmaydi.');
+    }
+    const runtimeKey = getQuestionAnswerKey(itemId);
+    let isCorrect = false;
+    let correctIndex: number | undefined;
+    let correctOption: string | undefined;
+    let explanation =
+      lang === 'ru'
+        ? 'Учебная практика проверена (официальный XP и уровень не изменяются).'
+        : 'Amaliy mashq tekshirildi (rasmiy XP va o‘zlashtirish o‘zgarmaydi).';
+
+    if (runtimeKey) {
+      correctIndex = runtimeKey.correctIndex;
+      isCorrect = request.selectedIndex === correctIndex;
+      correctOption = runtimeKey.options[correctIndex];
+      if (runtimeKey.explanation) explanation = runtimeKey.explanation;
+    }
+
+    const courseId = request.courseId ?? this.profile.selectedCourseId ?? '';
+    const skillScore =
+      courseId && request.skillId
+        ? this.profile.scoresByCourse[courseId]?.[request.skillId]?.score ?? 0
+        : 0;
+    const overall = courseId
+      ? SkillScoringEngine.computeOverallScore(this.profile.scoresByCourse[courseId] || {})
+      : 0;
+
+    return {
+      isCorrect,
+      correctIndex,
+      correctOption,
+      explanation,
+      newSkillScore: skillScore,
+      overallScore: overall,
+      xpAwarded: 0,
+      totalXp: this.profile.xp,
+      alreadyProcessed: false,
+    };
+  }
+
   async recordAnswerAttempt(attempt: Omit<AnswerAttemptRecord, 'id' | 'timestamp'>): Promise<AnswerAttemptRecord> {
+    if (
+      this.isFormativeAILessonId(attempt.lessonId) ||
+      this.isFormativeAIQuestionId(attempt.questionId)
+    ) {
+      return {
+        ...attempt,
+        xpAwarded: 0,
+        id: 'att_formative_' + Date.now(),
+        timestamp: Date.now(),
+      };
+    }
+    const explicitKey = attempt.idempotencyKey?.trim() || undefined;
+    if (attempt.idempotencyKey !== undefined && !explicitKey) {
+      throw new Error('Idempotency kaliti bo‘sh satr bo‘lishi mumkin emas.');
+    }
+    if (explicitKey && explicitKey.length > 128) {
+      throw new Error('Idempotency kaliti uzunligi 128 belgidan oshmasligi shart.');
+    }
+    if ((attempt.selectedAnswer ?? '').length > 4000) {
+      throw new Error('Javob matni 4000 belgidan oshmasligi shart.');
+    }
+    if (explicitKey && this.processedActionKeys.has(explicitKey)) {
+      const existing = this.answerAttempts.find((a) => a.idempotencyKey === explicitKey);
+      if (existing) {
+        if (
+          existing.courseId !== attempt.courseId ||
+          existing.skillId !== attempt.skillId ||
+          (existing.lessonId ?? '') !== (attempt.lessonId ?? '') ||
+          existing.questionId !== attempt.questionId ||
+          existing.selectedIndex !== attempt.selectedIndex ||
+          existing.selectedAnswer !== attempt.selectedAnswer
+        ) {
+          throw new Error('Idempotency kaliti boshqa javob uchun ishlatilgan.');
+        }
+        return { ...existing, xpAwarded: 0 };
+      }
+    }
+    if (explicitKey) {
+      this.processedActionKeys.add(explicitKey);
+    }
+
+    let xpAwarded = 0;
+    if (attempt.isCorrect) {
+      const xpKey = `xp_question_${attempt.questionId}`;
+      if (!this.processedActionKeys.has(xpKey)) {
+        this.processedActionKeys.add(xpKey);
+        xpAwarded = 2;
+        this.profile.xp = (this.profile.xp || 0) + 2;
+      }
+    }
+
     const record: AnswerAttemptRecord = {
       ...attempt,
+      xpAwarded,
+      idempotencyKey: explicitKey,
       id: 'att_' + Date.now() + '_' + Math.random().toString(36).substr(2, 5),
       timestamp: Date.now(),
     };
     this.answerAttempts.push(record);
-
-    // If answer is correct, award +2 XP idempotently
-    if (attempt.isCorrect) {
-      await this.addXp(2, `answer_${attempt.questionId}_${record.id}`);
-    }
     await this.recordDailyActivity();
 
     // Recalculate cumulative unique-question skill score for independent lesson/reinforcement attempts only.
     if (attempt.lessonId !== 'placement_test') {
-      const { score: newScoreVal } = this.computeUniqueSkillScore(attempt.courseId, attempt.skillId);
+      const {
+        score: newScoreVal,
+        total: uniqueTotal,
+        masteryLevel,
+        confidence,
+      } = this.computeUniqueSkillScore(attempt.courseId, attempt.skillId);
 
       if (!this.profile.scoresByCourse[attempt.courseId]) {
         this.profile.scoresByCourse[attempt.courseId] = {};
@@ -615,7 +1111,9 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
         courseId: attempt.courseId,
         score: newScoreVal,
         lastUpdated: Date.now(),
-        masteryLevel: SkillScoringEngine.getMasteryLevel(newScoreVal),
+        masteryLevel,
+        attemptCount: uniqueTotal,
+        confidence,
       };
     }
 
@@ -629,22 +1127,43 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
 
   async getDailyActivity(days: number = 7): Promise<DailyActivitySummary[]> {
     const result: DailyActivitySummary[] = [];
-    const dayMs = 1000 * 60 * 60 * 24;
     const now = Date.now();
 
     for (let i = days - 1; i >= 0; i--) {
-      const dateStr = new Date(now - i * dayMs).toISOString().split('T')[0];
+      const dateStr = learningDate(i, now);
       const dayAttempts = this.answerAttempts.filter(
-        (a) => new Date(a.timestamp).toISOString().split('T')[0] === dateStr
+        (a) => learningDate(0, a.timestamp) === dateStr
       );
-      const correct = dayAttempts.filter((a) => a.isCorrect).length;
+      // Deduplicate by (activity_date, question_id) using each question's latest outcome on that day.
+      const latestByQuestion = new Map<string, AnswerAttemptRecord>();
+      let xpEarned = 0;
+      for (const a of dayAttempts) {
+        latestByQuestion.set(a.questionId, a);
+        xpEarned += typeof a.xpAwarded === 'number' ? a.xpAwarded : 0;
+      }
+      let lessonsCompleted = 0;
+      for (const ev of this.dailyBonusEvents) {
+        if (learningDate(0, ev.timestamp) === dateStr) {
+          xpEarned += ev.xpEarned;
+          lessonsCompleted += ev.lessonsCompleted;
+        }
+      }
+      const questionsAnswered = latestByQuestion.size;
+      let correctAnswers = 0;
+      latestByQuestion.forEach((a) => {
+        if (a.isCorrect) correctAnswers += 1;
+      });
+      const accuracyPercent =
+        questionsAnswered > 0 ? Math.round((correctAnswers * 100) / questionsAnswered) : 0;
+
       result.push({
         date: dateStr,
-        activeMinutes: 0,
-        xpEarned: correct * 2,
-        lessonsCompleted: 0,
-        questionsAnswered: dayAttempts.length,
-        correctAnswers: correct,
+        activeMinutes: Math.floor((this.dailyActiveSeconds[dateStr] ?? 0) / 60),
+        xpEarned,
+        lessonsCompleted,
+        questionsAnswered,
+        correctAnswers,
+        accuracyPercent,
       });
     }
 
@@ -663,10 +1182,25 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
     return this.profile.xp;
   }
 
-  async recordDailyActivity(dateStr?: string): Promise<number> {
-    const today = dateStr || new Date().toISOString().split('T')[0];
+  recordActiveSeconds(seconds: number, dateStr?: string): number {
+    const today = dateStr || learningDate(0);
+    if (typeof seconds === 'number' && Number.isFinite(seconds) && seconds > 0) {
+      this.dailyActiveSeconds[today] = (this.dailyActiveSeconds[today] ?? 0) + Math.trunc(seconds);
+      this.saveTabProgress();
+    }
+    return Math.floor((this.dailyActiveSeconds[today] ?? 0) / 60);
+  }
+
+  async recordDailyActivity(dateStr?: string, activeSecondsDelta = 0): Promise<number> {
+    const today = dateStr || learningDate(0);
+    const hasSecondsDelta =
+      typeof activeSecondsDelta === 'number' && Number.isFinite(activeSecondsDelta) && activeSecondsDelta > 0;
+    if (hasSecondsDelta) {
+      this.dailyActiveSeconds[today] = (this.dailyActiveSeconds[today] ?? 0) + Math.trunc(activeSecondsDelta);
+    }
 
     if (this.recordedActivityDates.has(today)) {
+      if (hasSecondsDelta) this.saveTabProgress();
       return this.profile.streakDays;
     }
 
@@ -696,9 +1230,13 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
 
   async resetAll(): Promise<LearnerProfile> {
     this.profile = createDefaultProfile();
+    this.demoReminders = true;
     this.answerAttempts = [];
+    this.dailyBonusEvents = [];
     this.processedActionKeys.clear();
     this.recordedActivityDates.clear();
+    this.dailyActiveSeconds = {};
+    this.skillBaselines = {};
     this.saveTabProgress();
     return this.getProfile();
   }

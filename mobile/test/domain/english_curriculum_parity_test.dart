@@ -70,7 +70,10 @@ void _assertDiskMediaAssetMatches(String canonicalSource, String repoRoot) {
     reason: 'Byte mismatch between Flutter and Web asset for $canonicalSource',
   );
 
-  if (canonicalSource.endsWith('.wav')) {
+  if (canonicalSource.endsWith('.m4a')) {
+    expect(webBytes.length, greaterThan(256));
+    expect(String.fromCharCodes(webBytes.sublist(4, 8)), 'ftyp');
+  } else if (canonicalSource.endsWith('.wav')) {
     expect(webBytes.length, greaterThan(44));
     expect(String.fromCharCodes(webBytes.sublist(0, 4)), 'RIFF');
     expect(String.fromCharCodes(webBytes.sublist(8, 12)), 'WAVE');
@@ -322,26 +325,39 @@ void _assertQuestionMatches(
   expect(q.text, canon['text']);
   expect(q.textRu, canon['textRu']);
   expect(q.contextSnippet, canon['contextSnippet']);
+  expect(q.contextSnippetRu, canon['contextSnippetRu']);
   expect(q.blankTemplate, canon['blankTemplate']);
   expect(q.sentenceWithError, canon['sentenceWithError']);
   expect(q.dialogueContext, _asStringList(canon['dialogueContext']));
+  expect(q.dialogueContextRu, _asStringList(canon['dialogueContextRu']));
 
   final canonOptions = _asStringList(canon['options']);
+  final canonOptionsRu = _asStringList(canon['optionsRu']);
   if (!expectPermuted) {
     expect(q.options, canonOptions);
+    expect(q.optionsRu, canonOptionsRu);
     if (q.usesOptionSelection) {
       expect(q.correctIndex, canon['correctIndex']);
     }
   } else {
     expect(rawQuestion, isNotNull, reason: 'Missing rawQuestion for ${q.id}');
-    final expectedPermuted = permuteQuestionOptions(rawQuestion!);
+    final expectedPermuted = rawQuestion!.id == 'q_eng_a1_u1_cp_main'
+        ? rawQuestion
+        : permuteQuestionOptions(rawQuestion);
     expect(q.options, expectedPermuted.options);
+    expect(q.optionsRu, expectedPermuted.optionsRu);
     if (q.usesOptionSelection) {
       expect(q.correctIndex, expectedPermuted.correctIndex);
       expect(
         q.options[q.correctIndex],
         canonOptions[canon['correctIndex'] as int],
       );
+      if (canonOptionsRu.isNotEmpty) {
+        expect(
+          q.optionsRu[q.correctIndex],
+          canonOptionsRu[canon['correctIndex'] as int],
+        );
+      }
     }
   }
 
@@ -355,6 +371,7 @@ void _assertQuestionMatches(
     expect(q.matchPairs[i].id, canonPairs[i]['id']);
     expect(q.matchPairs[i].left, canonPairs[i]['left']);
     expect(q.matchPairs[i].right, canonPairs[i]['right']);
+    expect(q.matchPairs[i].rightRu, canonPairs[i]['rightRu']);
   }
 
   expect(q.orderedTokens, _asStringList(canon['orderedTokens']));
@@ -780,7 +797,7 @@ void main() {
           expectedQuestions: 42,
           expectedFlashcards: 17,
           expectedStepMedia: 11,
-          expectPermutedInSeed: false,
+          expectPermutedInSeed: true,
         ),
         _LevelParitySpec(
           level: 'A2',
@@ -862,7 +879,9 @@ void main() {
               }
             }
             if (spec.expectPermutedInSeed && rawQ.usesOptionSelection) {
-              expect(rawQ.correctIndex, 0);
+              if (spec.level != 'A1') {
+                expect(rawQ.correctIndex, 0);
+              }
               permutedA2B1Indices.add(seedQ.correctIndex);
             }
           }
@@ -1128,7 +1147,7 @@ void main() {
           expect(parsed, isNotNull);
           expect(parsed!.kind, LessonMediaKind.audio);
           expect(parsed.language, LessonMediaLanguage.en);
-          expect(parsed.provenance, 'local-system-speech');
+          expect(parsed.provenance, 'edge-tts-neural-bre-ame');
           expect(parsed.durationSeconds, greaterThan(0));
 
           final manifestEntry = audioById[mediaMap!['id']];

@@ -37,8 +37,16 @@ Question permuteQuestionOptions(Question question) {
   final remaining = [...options]..removeAt(current);
   remaining.insert(target, correctOption);
 
+  List<String>? remainingRu;
+  if (question.optionsRu.length == options.length) {
+    final correctRu = question.optionsRu[current];
+    remainingRu = [...question.optionsRu]..removeAt(current);
+    remainingRu.insert(target, correctRu);
+  }
+
   return question.copyWith(
     options: remaining,
+    optionsRu: remainingRu,
     correctIndex: target,
   );
 }

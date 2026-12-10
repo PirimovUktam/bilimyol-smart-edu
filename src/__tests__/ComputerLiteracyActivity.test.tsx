@@ -39,25 +39,27 @@ function render(activity: ComputerActivity, onComplete = vi.fn(), lessonId = 'te
 function expand(node: React.ReactNode): React.ReactNode {
   if (Array.isArray(node)) return node.map(expand);
   if (!React.isValidElement(node)) return node;
-  if (typeof node.type === 'function') return expand(node.type(node.props));
+  if (typeof node.type === 'function') return expand((node.type as (props: unknown) => React.ReactNode)(node.props));
   const props = node.props as { children?: React.ReactNode };
   return props.children === undefined ? node : React.cloneElement(node, {}, expand(props.children));
 }
 
-function findElement(tree: React.ReactNode, predicate: (element: React.ReactElement) => boolean): React.ReactElement {
+type AnyElement = React.ReactElement<Record<string, unknown>>;
+
+function findElement(tree: React.ReactNode, predicate: (element: AnyElement) => boolean): AnyElement {
   if (Array.isArray(tree)) {
     for (const child of tree) {
       try { return findElement(child, predicate); } catch { /* keep searching */ }
     }
-  } else if (React.isValidElement(tree)) {
+  } else if (React.isValidElement<Record<string, unknown>>(tree)) {
     if (predicate(tree)) return tree;
-    const children = (tree.props as { children?: React.ReactNode }).children;
+    const children = tree.props.children as React.ReactNode;
     if (children !== undefined) return findElement(children, predicate);
   }
   throw new Error('Expected semantic control was not rendered.');
 }
 
-function textContent(node: React.ReactNode): string {
+function textContent(node: unknown): string {
   if (node == null || typeof node === 'boolean') return '';
   if (typeof node === 'string' || typeof node === 'number') return String(node);
   if (Array.isArray(node)) return node.map(textContent).join(' ');
@@ -65,11 +67,14 @@ function textContent(node: React.ReactNode): string {
   return '';
 }
 
-const activity = (kind: string, task = 'Sinov vazifasi.'): ComputerActivity => ({
+const activity = (kind: ComputerActivity['kind'], task = 'Sinov vazifasi.'): ComputerActivity => ({
   kind,
   goal: 'Mashq qiling.',
   instructions: ['Amalni bajaring.'],
   task,
+  successCriteria: 'Vazifa bajarildi.',
+  errorFeedback: 'Qayta urinib ko‘ring.',
+  resetBehavior: 'Holat boshidan boshlanadi.',
 });
 
 function clickButton(tree: React.ReactNode, label: string) {

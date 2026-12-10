@@ -164,7 +164,7 @@ void registerTier1Tests() {
         await enterDemoMode(tester);
         await selectCourse(tester, 'course_eng_01');
         await tapText(tester, 'Asoslarini bilaman');
-        await tapText(tester, 'Ixtiyoriy diagnostika');
+        await tapText(tester, 'Diagnostika testini boshlash');
 
         expect(find.text('Diagnostika · Ingliz tili'), findsOneWidget);
         expect(find.text('Savol 1 / 8'), findsOneWidget);
@@ -185,7 +185,7 @@ void registerTier1Tests() {
         await enterDemoMode(tester);
         await selectCourse(tester, 'course_eng_01');
         await tapText(tester, 'Asoslarini bilaman');
-        await tapText(tester, 'Ixtiyoriy diagnostika');
+        await tapText(tester, 'Diagnostika testini boshlash');
 
         for (var step = 1; step <= 8; step++) {
           expect(find.text('Savol $step / 8'), findsOneWidget);
@@ -203,7 +203,7 @@ void registerTier1Tests() {
           reason:
               'English placement completion screen must display a CEFR level recommendation.',
         );
-        expect(find.textContaining('DEFERRED'), findsOneWidget);
+        expect(find.textContaining('B2–C2'), findsOneWidget);
         verifyNoExceptions(tester);
       },
     );
@@ -220,7 +220,7 @@ void registerTier1Tests() {
         await enterDemoMode(tester);
         await selectCourse(tester, 'course_eng_01');
         await tapText(tester, 'Asoslarini bilaman');
-        await tapText(tester, 'Ixtiyoriy diagnostika');
+        await tapText(tester, 'Diagnostika testini boshlash');
 
         var sawListeningPlayer = false;
         for (var step = 1; step <= 8; step++) {
@@ -251,7 +251,7 @@ void registerTier1Tests() {
               audioHarness.latestController?.loadedAssets.any(
                 (p) =>
                     p.startsWith('assets/lesson_media/english/placement/') &&
-                    p.endsWith('.wav'),
+                    p.endsWith('.m4a'),
               ),
               isTrue,
             );
@@ -269,15 +269,15 @@ void registerTier1Tests() {
           reason:
               'At least one listening placement question must render a playable audio control.',
         );
-        final loadedPlacementWavs = audioHarness.controllers
+        final loadedPlacementM4as = audioHarness.controllers
             .expand((c) => c.loadedAssets)
             .where(
               (p) =>
                   p.startsWith('assets/lesson_media/english/placement/') &&
-                  p.endsWith('.wav'),
+                  p.endsWith('.m4a'),
             )
             .toSet();
-        expect(loadedPlacementWavs.length, greaterThanOrEqualTo(2));
+        expect(loadedPlacementM4as.length, greaterThanOrEqualTo(2));
         verifyNoExceptions(tester);
       },
     );
@@ -289,7 +289,7 @@ void registerTier1Tests() {
         await enterDemoMode(tester);
         await selectCourse(tester, 'course_eng_01');
         await tapText(tester, 'Asoslarini bilaman');
-        await tapText(tester, 'Ixtiyoriy diagnostika');
+        await tapText(tester, 'Diagnostika testini boshlash');
 
         for (var step = 1; step <= 8; step++) {
           await answerCurrentPlacementQuestion(tester, preferCorrect: true);
@@ -348,7 +348,7 @@ void registerTier1Tests() {
         await enterDemoMode(tester);
         await selectCourse(tester, 'course_eng_01');
         await tapText(tester, 'Asoslarini bilaman');
-        await tapText(tester, 'Ixtiyoriy diagnostika');
+        await tapText(tester, 'Diagnostika testini boshlash');
 
         for (var step = 1; step <= 8; step++) {
           expect(
@@ -1180,7 +1180,7 @@ void registerTier1Tests() {
           expect(find.text('Mening ta’lim yo‘lim'), findsOneWidget);
           expect(
             find.textContaining(
-              '${spec.$1} bosqichi keyingi bosqichda (DEFERRED) qo‘shiladi',
+              '${spec.$1} bosqichi keyingi bosqichda qo‘shiladi',
             ),
             findsOneWidget,
           );

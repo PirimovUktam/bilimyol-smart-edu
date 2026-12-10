@@ -4,24 +4,22 @@ import './index.css'
 import './theme.css'
 import App from './App'
 import { usePreferences } from './core/preferences/preferences'
+import { preloadProductTourIfInitialEntry } from './core/preferences/productTour'
+import { installGlobalErrorHandlers } from './core/runtime/globalErrorHandlers'
+import { prefetchInitialRoute } from './app/router/routePrefetch'
 
-const fonts = document.querySelector<HTMLLinkElement>('#bilimyol-fonts')
-if (fonts) {
-  const applyFonts = () => { fonts.media = 'all' }
-  if (fonts.sheet) applyFonts()
-  else fonts.addEventListener('load', applyFonts, { once: true })
+installGlobalErrorHandlers()
+
+const { language, setLanguage } = usePreferences.getState()
+if (language === 'ru') {
+  void setLanguage(language, false).catch(() => setLanguage('uz', false))
 }
 
-async function mount() {
-  const { language, setLanguage } = usePreferences.getState()
-  if (language === 'ru') {
-    try { await setLanguage(language, false) }
-    catch { await setLanguage('uz', false) }
-  }
-  createRoot(document.getElementById('root')!).render(
-    <StrictMode>
-      <App />
-    </StrictMode>,
-  )
-}
-void mount()
+prefetchInitialRoute()
+await preloadProductTourIfInitialEntry()
+
+createRoot(document.getElementById('root')!).render(
+  <StrictMode>
+    <App />
+  </StrictMode>,
+)

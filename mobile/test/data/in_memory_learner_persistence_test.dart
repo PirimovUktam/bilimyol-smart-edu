@@ -120,7 +120,7 @@ void main() {
           'goal': 'mastery',
           'dailyMinutes': 15,
           'initialLevel': 'intermediate',
-          'courseLevels': {},
+          'courseLevels': <String, String>{},
           'xp': 250,
           'streakDays': 2,
           'lastActiveDate': '2026-11-20',
@@ -140,9 +140,9 @@ void main() {
               },
             },
           },
-          'completedLessonIds': [],
-          'completedNodeIds': [],
-          'completedReinforcementIds': [],
+          'completedLessonIds': <String>[],
+          'completedNodeIds': <String>[],
+          'completedReinforcementIds': <String>[],
           'createdAt': 1000,
         },
         'answerAttempts': [
@@ -162,7 +162,7 @@ void main() {
         ],
         'processedActionKeys': ['xp_key_1'],
         'recordedActivityDates': ['2026-11-20'],
-        'skillBaselines': {},
+        'skillBaselines': <String, Object?>{},
       });
 
       SharedPreferences.setMockInitialValues({
@@ -219,7 +219,7 @@ void main() {
           'goal': 'mastery',
           'dailyMinutes': 15,
           'initialLevel': 'intermediate',
-          'courseLevels': {},
+          'courseLevels': <String, String>{},
           'xp': 250,
           'streakDays': 2,
           'lastActiveDate': '2026-11-20',
@@ -235,7 +235,7 @@ void main() {
           },
           'completedLessonIds': ['lesson_math_algebra_01'],
           'completedNodeIds': ['node_math_alg'],
-          'completedReinforcementIds': [],
+          'completedReinforcementIds': <String>[],
           'createdAt': 1000,
         },
         'answerAttempts': [
@@ -725,6 +725,8 @@ void main() {
 
     test('PROBE_7_4: failed recordAnswerAttempt reverts streakDays, lastActiveDate, and recordedActivityDates under concurrent addXp', () async {
       final yesterday = DateTime.now()
+          .toUtc()
+          .add(const Duration(hours: 5))
           .subtract(const Duration(days: 1))
           .toIso8601String()
           .split('T')
@@ -739,20 +741,20 @@ void main() {
             'goal': 'mastery',
             'dailyMinutes': 15,
             'initialLevel': 'intermediate',
-            'courseLevels': {},
+            'courseLevels': <String, String>{},
             'xp': 0,
             'streakDays': 2,
             'lastActiveDate': yesterday,
-            'scoresByCourse': {},
-            'completedLessonIds': [],
-            'completedNodeIds': [],
-            'completedReinforcementIds': [],
+            'scoresByCourse': <String, Object?>{},
+            'completedLessonIds': <String>[],
+            'completedNodeIds': <String>[],
+            'completedReinforcementIds': <String>[],
             'createdAt': 1000,
           },
-          'answerAttempts': [],
-          'processedActionKeys': [],
+          'answerAttempts': <Object?>[],
+          'processedActionKeys': <String>[],
           'recordedActivityDates': [yesterday],
-          'skillBaselines': {},
+          'skillBaselines': <String, Object?>{},
         }),
       );
       final repo = InMemoryLearnerRepository(storage: storage);

@@ -2,7 +2,8 @@ import { LocalizedError, displayError } from '@/core/locales/LocalizedError';
 import { useTranslation } from '@/core/locales/useTranslation';
 import { useState, type FormEvent } from 'react';
 import { ArrowLeft, MailCheck, Send } from 'lucide-react';
-import { useAuth } from '@/core/context/AuthContext';
+import { useAuth } from '@/core/context/useAuth';
+import { AppLogger } from '@/core/runtime/appLogger';
 import { Button } from '@/presentation/components/Button';
 import { AuthLayout } from './AuthLayout';
 
@@ -22,7 +23,8 @@ export function ForgotPasswordView({ onNavigateLogin }: { onNavigateLogin: () =>
       const result = await resetPassword(email.trim());
       if (result.error) setError(result.error);
       else setSent(true);
-    } catch {
+    } catch (err) {
+      AppLogger.warn('ForgotPasswordView', 'Unexpected password recovery request error', err);
       setError(new LocalizedError('errors.auth'));
     } finally {
       setSubmitting(false);
@@ -39,7 +41,7 @@ export function ForgotPasswordView({ onNavigateLogin }: { onNavigateLogin: () =>
         </div>
       ) : (
         <form onSubmit={submit} className="space-y-4">
-          {error && <p role="alert" className="rounded-xl bg-rose-50 p-3 text-sm text-coral">{displayError(error, t)}</p>}
+          {error && <p role="alert" className="rounded-xl border border-[var(--status-rose-border)] bg-[var(--status-rose-bg)] p-3 text-sm font-medium text-[var(--status-rose-fg)]">{displayError(error, t)}</p>}
           <label className="block text-sm font-bold">{t('auth.email')}
             <input type="email" className="form-input mt-1.5 px-3.5 font-normal" autoComplete="email" required
               placeholder={t('auth.emailPlaceholder')} value={email} onChange={(event) => setEmail(event.target.value)} />

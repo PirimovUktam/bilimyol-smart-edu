@@ -79,10 +79,16 @@ void main() {
       }
       expect(seenModes, containsAll(QuestionMode.values));
 
+      final m2SentenceNode = a1RoadmapNodes.firstWhere(
+        (n) => n.id == 'node_eng_a1_m2_sentence_builder',
+      );
+      expect(m2SentenceNode.prerequisites, ['node_eng_a1_u1_checkpoint']);
+      expect(m2SentenceNode.status, NodeStatus.locked);
+
       final m2Node = a1RoadmapNodes.firstWhere(
         (n) => n.id == 'node_eng_a1_m2_daily_life',
       );
-      expect(m2Node.prerequisites, ['node_eng_a1_u1_checkpoint']);
+      expect(m2Node.prerequisites, ['node_eng_gram']);
       expect(m2Node.status, NodeStatus.locked);
     });
 
@@ -560,6 +566,8 @@ void main() {
       expect(container.read(lessonSessionNotifierProvider).isCompleted, isTrue);
       final profile = container.read(learnerStateNotifierProvider).value!;
       expect(profile.completedLessonIds, contains('lesson_eng_a1_m2_daily_life'));
+      await tester.tap(find.text('Yöl xaritasiga qaytiş'));
+      await tester.pumpAndSettle();
       expect(find.text('Roadmap'), findsOneWidget);
     });
 
@@ -587,11 +595,16 @@ void main() {
       await tester.pumpAndSettle();
 
       // Step 2: listening MCQ (skill_eng_listening)
-      await tester.tap(find.text('20:30'));
+      final opt2030 = find.text('20:30');
+      await tester.ensureVisible(opt2030);
       await tester.pumpAndSettle();
-      await tester.tap(find.text('TEKŞIRIŞ'));
+      await tester.tap(opt2030);
       await tester.pumpAndSettle();
-      await tester.pump(const Duration(seconds: 5));
+      final checkBtn2 = find.text('TEKŞIRIŞ');
+      await tester.ensureVisible(checkBtn2);
+      await tester.tap(checkBtn2);
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Keyingi qadam'));
       await tester.pumpAndSettle();
 
       // Step 3: fillBlank (skill_eng_grammar)
@@ -599,11 +612,11 @@ void main() {
       await tester.pumpAndSettle();
       await tester.tap(find.text('TEKŞIRIŞ'));
       await tester.pumpAndSettle();
-      await tester.pump(const Duration(seconds: 5));
+      await tester.tap(find.text('Keyingi qadam'));
       await tester.pumpAndSettle();
 
       // Step 4: sentenceOrder (skill_eng_grammar)
-      for (final token in ['I', 'drink', 'my', 'tea', 'beside', 'the', 'window.']) {
+      for (final token in ['I', 'drink', 'my', 'tea', 'beside', 'the', 'window']) {
         final chip = find.widgetWithText(ActionChip, token);
         await tester.ensureVisible(chip);
         await tester.tap(chip);
@@ -611,7 +624,7 @@ void main() {
       }
       await tester.tap(find.text('TEKŞIRIŞ'));
       await tester.pumpAndSettle();
-      await tester.pump(const Duration(seconds: 5));
+      await tester.tap(find.text('Keyingi qadam'));
       await tester.pumpAndSettle();
 
       // Step 5: reading MCQ (skill_eng_reading)
@@ -625,6 +638,8 @@ void main() {
       expect(container.read(lessonSessionNotifierProvider).isCompleted, isTrue);
       final profile = container.read(learnerStateNotifierProvider).value!;
       expect(profile.completedLessonIds, contains('lesson_eng_a1_exit'));
+      await tester.tap(find.text('Yöl xaritasiga qaytiş'));
+      await tester.pumpAndSettle();
       expect(find.text('Roadmap'), findsOneWidget);
     });
 
@@ -720,7 +735,7 @@ void main() {
       }
 
       // Single token -> partial hint
-      await tester.tap(find.widgetWithText(ActionChip, 'They'));
+      await tester.tap(find.widgetWithText(ActionChip, 'they'));
       await tester.pumpAndSettle();
       expect(find.text('Tozalaş'), findsOneWidget);
       expect(tester.takeException(), isNull);
@@ -732,7 +747,7 @@ void main() {
       await tester.tap(find.text('Tozalaş'));
       await tester.pumpAndSettle();
 
-      for (final token in ['They', 'read', 'books', 'in', 'the', 'library.']) {
+      for (final token in ['they', 'read', 'books', 'in', 'the', 'library']) {
         await tester.tap(find.widgetWithText(ActionChip, token));
         await tester.pumpAndSettle();
       }
@@ -794,11 +809,12 @@ void main() {
         greaterThan(0),
       );
 
-      // Close sheet via Dashboard button
-      final dashBtn = find.text('Daşboardga Ötiş');
-      await tester.ensureVisible(dashBtn);
-      await tester.tap(dashBtn);
+      // Close sheet back to lesson
+      final returnBtn = find.text('Darsga qaytiş');
+      await tester.ensureVisible(returnBtn);
+      await tester.tap(returnBtn);
       await tester.pumpAndSettle();
+      expect(find.byType(InteractiveLessonScreen), findsOneWidget);
     });
 
     testWidgets('ReinforcementSheet supports q_eng_a1_exit_reinf in RU dark mode and wordMatch/selfAssessed', (tester) async {
@@ -818,7 +834,7 @@ void main() {
       await container.read(courseStateNotifierProvider.notifier).selectCourse('course_eng_01');
       await container.read(lessonSessionNotifierProvider.notifier).startLesson('lesson_eng_a1_exit');
 
-      final exitReinf = a1LessonsData['lesson_eng_a1_exit']!.reinforcementExercise;
+      final exitReinf = container.read(lessonSessionNotifierProvider).lesson!.reinforcementExercise;
       await tester.pumpWidget(
         UncontrolledProviderScope(
           container: container,
@@ -853,10 +869,13 @@ void main() {
       await tester.pumpAndSettle();
 
       expect(find.text('Тренировка закрепления'), findsOneWidget);
-      expect(find.text('Waiter: «Good afternoon! What would you like?»'), findsOneWidget);
+      expect(find.text('Seller: «Good morning! Can I help you?»'), findsOneWidget);
       expect(tester.takeException(), isNull);
 
-      await tester.tap(find.text('A cup of green tea and a sandwich, please.'));
+      final cafeOpt = find.text('One apple juice and a roll, please.');
+      await tester.ensureVisible(cafeOpt);
+      await tester.pumpAndSettle();
+      await tester.tap(cafeOpt);
       await tester.pumpAndSettle();
       final checkRuBtn = find.text('Проверить ответ');
       await tester.ensureVisible(checkRuBtn);

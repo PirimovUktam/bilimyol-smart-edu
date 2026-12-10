@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import type { DailyTimeCommitment, InitialLevel, OnboardingGoal } from '@/core/types/common';
-import { supabaseLessonRepository } from '@/data/repositories/SupabaseLessonRepository';
+import { lessonClient } from '@/app/services/lessonClient';
 import type { Course } from '@/domain/entities/Course';
 import type { LearnerProfile } from '@/domain/entities/LearnerProfile';
 import type { LearningPath } from '@/domain/entities/LearningPathNode';
@@ -27,7 +27,7 @@ export function useStudyPlan(
   useEffect(() => {
     if (!courseId || !missing) return;
     let active = true;
-    void Promise.all(missing.split('|').map((id) => supabaseLessonRepository.getLessonById(id).catch(() => null)))
+    void Promise.all(missing.split('|').map((id) => lessonClient.getLessonById(id).catch(() => null)))
       .then((lessons) => {
         if (active) setFetched({
           courseId, key: missing,

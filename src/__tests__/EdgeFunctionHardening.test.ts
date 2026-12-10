@@ -18,7 +18,7 @@ describe('yolchi-tutor edge function hardening', () => {
     const s = src();
     expect(s).toContain('req.body?.getReader()');
     expect(s).toContain('bytes > MAX_REQUEST_BYTES');
-    expect(s).toContain('topic: skill.name');
+    expect(s).toMatch(/topic:\s*(?:validatedTopic\s*\?\?\s*)?skill\.name/);
     expect(s).toContain('skillName: skill.name');
     expect(s).toMatch(/length <= MAX_TEXT_LENGTH/);
   });

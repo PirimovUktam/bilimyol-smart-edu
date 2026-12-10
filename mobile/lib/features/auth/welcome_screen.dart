@@ -4,17 +4,17 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../app/curriculum_catalog.dart';
 import '../../app/providers.dart';
 import '../../core/auth/demo_session.dart';
-import '../../core/config/supabase_config.dart';
 import '../../core/l10n/app_strings.dart';
 import '../../core/theme/app_semantic_colors.dart';
 import '../../core/theme/app_typography.dart';
 import '../../core/widgets/app_button.dart';
 import '../../core/widgets/app_card.dart';
 import '../../core/widgets/bilim_yol_logo.dart';
+import '../../core/widgets/capped_asset_image.dart';
 import '../../core/widgets/yolchi_ai_mascot.dart';
-import '../../data/datasources/starter_lessons_data.dart';
 import '../../domain/entities/question.dart';
 
 class WelcomeScreen extends ConsumerStatefulWidget {
@@ -44,9 +44,10 @@ class _WelcomeScreenState extends ConsumerState<WelcomeScreen> {
     try {
       await ref.read(appSettingsProvider.notifier).completeProductTour();
       if (!mounted) return;
-      final hasActiveSession = SupabaseConfig.hasRemoteConfiguration
-          ? SupabaseConfig.client?.auth.currentUser != null
-          : demoSessionActive.value;
+      final authRepo = resolveAuthRepository(context);
+      final hasActiveSession =
+          (!authRepo.isProductionEnv && demoSessionActive.value) ||
+          (authRepo.hasRemoteConfiguration && authRepo.currentUserId != null);
       if (widget.isReplay && hasActiveSession) {
         if (context.canPop()) {
           context.pop();
@@ -99,13 +100,6 @@ class _WelcomeScreenState extends ConsumerState<WelcomeScreen> {
     final disableAnimations =
         MediaQuery.maybeDisableAnimationsOf(context) ?? false;
 
-    final starterLesson = starterLessons['lesson_math_starter'];
-    final Question? miniQuestion =
-        starterLesson?.steps
-            .where((step) => step.interactiveQuestion != null)
-            .map((step) => step.interactiveQuestion!)
-            .firstOrNull;
-
     final slides = [
       _TourSlideSpec(
         stage: 0,
@@ -123,10 +117,8 @@ class _WelcomeScreenState extends ConsumerState<WelcomeScreen> {
         visualBuilder: (context) => _InteractiveLessonStage(
           c: c,
           s: s,
-          lessonTitle: s.tourSlide2MiniLessonTitle(
-            starterLesson?.title ?? s.lessonLabel,
-          ),
-          question: miniQuestion,
+          lessonTitle: s.tourSlide2MiniLessonTitle(tourMiniLessonTitleUz),
+          question: tourMiniQuestion,
           selectedIndex: _miniQuizSelectedIndex,
           onSelect: (idx) => setState(() => _miniQuizSelectedIndex = idx),
         ),
@@ -170,8 +162,8 @@ class _WelcomeScreenState extends ConsumerState<WelcomeScreen> {
                           },
                           child: Container(
                             constraints: const BoxConstraints(
-                              minWidth: 44,
-                              minHeight: 44,
+                              minWidth: 48,
+                              minHeight: 48,
                             ),
                             padding: const EdgeInsets.symmetric(
                               horizontal: 10,
@@ -203,11 +195,10 @@ class _WelcomeScreenState extends ConsumerState<WelcomeScreen> {
                       final themeBtn = IconButton(
                         tooltip: s.tourThemeToggleTooltip,
                         constraints: const BoxConstraints(
-                          minWidth: 44,
-                          minHeight: 44,
+                          minWidth: 48,
+                          minHeight: 48,
                         ),
                         padding: EdgeInsets.zero,
-                        visualDensity: VisualDensity.compact,
                         onPressed: () {
                           final nextMode = c.isDark
                               ? ThemeMode.light
@@ -228,12 +219,12 @@ class _WelcomeScreenState extends ConsumerState<WelcomeScreen> {
                       final skipBtn = TextButton(
                         onPressed: _isCompleting ? null : _completeTour,
                         style: TextButton.styleFrom(
-                          minimumSize: const Size(44, 44),
+                          minimumSize: const Size(48, 48),
                           padding: const EdgeInsets.symmetric(
                             horizontal: 8,
                             vertical: 8,
                           ),
-                          tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                          tapTargetSize: MaterialTapTargetSize.padded,
                           foregroundColor: c.slatefine,
                         ),
                         child: Text(
@@ -442,14 +433,19 @@ class _TourSlideView extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 14),
-          Text(
-            spec.title,
-            style: AppTypography.ui(
-              fontSize: 26,
-              fontWeight: FontWeight.w800,
-              color: c.ink,
-              letterSpacing: -0.5,
-              height: 1.18,
+          spec.visualBuilder(context),
+          const SizedBox(height: 20),
+          Semantics(
+            header: true,
+            child: Text(
+              spec.title,
+              style: AppTypography.ui(
+                fontSize: 26,
+                fontWeight: FontWeight.w800,
+                color: c.ink,
+                letterSpacing: -0.5,
+                height: 1.18,
+              ),
             ),
           ),
           const SizedBox(height: 10),
@@ -462,8 +458,6 @@ class _TourSlideView extends StatelessWidget {
               height: 1.48,
             ),
           ),
-          const SizedBox(height: 20),
-          spec.visualBuilder(context),
         ],
       ),
     );
@@ -667,7 +661,7 @@ class _InteractiveLessonStage extends StatelessWidget {
                     child: ConstrainedBox(
                       constraints: const BoxConstraints(
                         minWidth: 56,
-                        minHeight: 44,
+                        minHeight: 48,
                       ),
                       child: Container(
                         padding: const EdgeInsets.symmetric(
@@ -807,8 +801,10 @@ class _GrowthMapStage extends StatelessWidget {
                       fallbackChild: Stack(
                         children: [
                           Positioned.fill(
-                            child: CustomPaint(
-                              painter: _KnowledgePathPainter(stage: 2, c: c),
+                            child: RepaintBoundary(
+                              child: CustomPaint(
+                                painter: _KnowledgePathPainter(stage: 2, c: c),
+                              ),
                             ),
                           ),
                           const Positioned(
@@ -1111,16 +1107,32 @@ class _TourAssetFrame extends StatelessWidget {
       ),
       child: ClipRRect(
         borderRadius: BorderRadius.circular(17),
-        child: Image.asset(
-          assetPath,
-          fit: BoxFit.cover,
-          alignment: Alignment.center,
-          filterQuality: FilterQuality.medium,
-          errorBuilder: (_, _, _) =>
-              fallbackChild ??
-              CustomPaint(
-                painter: _KnowledgePathPainter(stage: stage, c: c),
+        child: LayoutBuilder(
+          builder: (context, constraints) {
+            final dpr = MediaQuery.devicePixelRatioOf(context).clamp(1.0, 3.0);
+            final logicalWidth = constraints.maxWidth.isFinite &&
+                    constraints.maxWidth > 0
+                ? constraints.maxWidth
+                : 360.0;
+            final targetCacheWidth =
+                (logicalWidth * dpr).round().clamp(240, 1080);
+            return Image(
+              image: CappedAssetImage(
+                assetPath,
+                maxDecodeWidth: targetCacheWidth,
               ),
+              fit: BoxFit.cover,
+              alignment: Alignment.center,
+              filterQuality: FilterQuality.medium,
+              errorBuilder: (_, _, _) =>
+                  fallbackChild ??
+                  RepaintBoundary(
+                    child: CustomPaint(
+                      painter: _KnowledgePathPainter(stage: stage, c: c),
+                    ),
+                  ),
+            );
+          },
         ),
       ),
     );
