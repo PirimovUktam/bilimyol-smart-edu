@@ -282,8 +282,14 @@ class LearnerProfile {
     required this.createdAt,
   });
 
-  String get fullName =>
-      [name, lastName].where((part) => part.isNotEmpty).join(' ');
+  String get fullName {
+    final trimmedName = name.trim();
+    final trimmedLast = lastName.trim();
+    if (trimmedLast.isEmpty) return trimmedName;
+    if (trimmedName.isEmpty) return trimmedLast;
+    if (trimmedName.endsWith(' $trimmedLast')) return trimmedName;
+    return '$trimmedName $trimmedLast';
+  }
 
   LearnerProfile copyWith({
     String? id,

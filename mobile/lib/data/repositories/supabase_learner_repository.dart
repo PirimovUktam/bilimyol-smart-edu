@@ -839,18 +839,26 @@ class SupabaseLearnerRepository extends ILearnerRepository
       final nameParts = trimmedName.isEmpty
           ? const <String>[]
           : trimmedName.split(RegExp(r'\s+'));
-      final resolvedFirst = hasExplicitParts
-          ? (updated.firstName.trim().isNotEmpty
-                ? updated.firstName.trim()
-                : (nameParts.isNotEmpty ? nameParts.first : ''))
-          : (nameParts.isNotEmpty
-                ? nameParts.first
-                : updated.firstName.trim());
       final resolvedLast = hasExplicitParts
           ? updated.lastName.trim()
           : (nameParts.length > 1
                 ? nameParts.sublist(1).join(' ')
                 : '');
+      final personalFirst =
+          resolvedLast.isNotEmpty && trimmedName.endsWith(' $resolvedLast')
+          ? trimmedName
+                .substring(0, trimmedName.length - resolvedLast.length - 1)
+                .trim()
+          : trimmedName;
+      final resolvedFirst = personal && personalFirst.isNotEmpty
+          ? personalFirst
+          : (hasExplicitParts
+                ? (updated.firstName.trim().isNotEmpty
+                      ? updated.firstName.trim()
+                      : (nameParts.isNotEmpty ? nameParts.first : ''))
+                : (nameParts.isNotEmpty
+                      ? nameParts.first
+                      : updated.firstName.trim()));
       final resolvedDisplay = personal
           ? updated.fullName
           : (trimmedName.isNotEmpty
