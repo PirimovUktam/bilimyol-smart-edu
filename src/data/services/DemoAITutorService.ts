@@ -170,61 +170,6 @@ export class DemoAITutorService implements IAITutorService {
       };
     }
 
-    if (request.courseId === 'course_it') {
-      return {
-        lessonId: `lesson_fallback_${request.skillId}_it`,
-        courseId: request.courseId,
-        skillId: request.skillId,
-        topic,
-        level: request.level || 'intermediate',
-        difficulty: normalizedDifficulty,
-        title: `${topic} böyiça IT va dasturlaş darsi`,
-        summary: 'Dasturlaş asoslari, özgaruvçilar va algoritmlaş mantiqi.',
-        objective: 'Kod yoziş va kompyuter fanlari tuşunçalarini özlaştiriş.',
-        estimatedMinutes: 15,
-        steps: [
-          {
-            id: 'step_1',
-            stepNumber: 1,
-            type: 'concept',
-            title: '1. Algoritm nima?',
-            content: 'Algoritm — bu belgilangan maqsadga erişiş uçun kompyuter bajarişi kerak bölgan qadamma-qadam körsatmalar ketma-ketligidir.',
-            highlightNotes: ['Ketma-ketlik buzilmasligi şart', 'Har bir qadam aniq va tuşunarli bölişi lozim'],
-          },
-          {
-            id: 'step_2',
-            stepNumber: 2,
-            type: 'concept',
-            title: '2. Özgaruvçilar va ma’lumot turlari',
-            content: 'Dasturda ma’lumotlarni saqlaş uçun özgaruvçilardan (variables) foydalaniladi: sonlar, matnlar va mantiqiy qiymatlar.',
-          },
-          {
-            id: 'step_3',
-            stepNumber: 3,
-            type: 'interactive_question',
-            title: '3. Amaliy Test',
-            content: 'Quyidagi kod natijasini aniqlang.',
-          },
-        ],
-        questions: publishAll([
-          {
-            id: 'q_demo_it_1',
-            courseId: request.courseId,
-            skillId: request.skillId,
-            text: 'Python tilida matnli qiymat (string) qaysi belgilar içida yoziladi?',
-            options: ['Qöştirnoq yoki bittalik tirnoq', 'Kvadrat qavslar', 'Katta-kiçik belgilari', 'Heç qanday belgisiz'],
-            correctIndex: 0,
-            explanation: 'Python’da satr (string) qöştirnoq ("...") yoki bittalik tirnoq (\'...\') içida yoziladi.',
-            difficulty: 'easy',
-            isAiGenerated: false,
-            isDeterministicFallback: true,
-          },
-        ]),
-        isAiGenerated: false,
-        isDeterministicFallback: true,
-      };
-    }
-
     if (request.courseId === 'course_logic') {
       return {
         lessonId: `lesson_fallback_${request.skillId}_logic`,

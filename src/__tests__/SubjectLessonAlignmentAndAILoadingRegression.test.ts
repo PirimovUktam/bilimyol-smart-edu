@@ -64,7 +64,7 @@ describe('Subject-Lesson Alignment & AI Loading Regression Suite', () => {
   });
 
   it('3. IT and logic open their own published lessons and missing IDs stay missing', async () => {
-    for (const courseId of ['course_it', 'course_logic']) {
+    for (const courseId of ['course_computer_literacy_01', 'course_logic']) {
       const course = await courseRepo.getCourseById(courseId);
       expect(course?.lessons.length).toBeGreaterThan(0);
       for (const lessonId of course?.lessons ?? []) {
@@ -90,17 +90,17 @@ describe('Subject-Lesson Alignment & AI Loading Regression Suite', () => {
     expect(engResponse.title.toLowerCase()).toContain('ingliz tili');
     expect(engResponse.steps.some((s) => s.visualModelData?.type === 'audio_wave')).toBe(true);
 
-    // IT generation
-    const itResponse = await demoAIService.generateLesson({
-      courseId: 'course_it',
-      skillId: 'skill_it_python',
-      topic: 'Python Asoslari',
+    // Logic generation
+    const logicResponse = await demoAIService.generateLesson({
+      courseId: 'course_logic',
+      skillId: 'skill_logic_puzzles',
+      topic: 'Mantiqiy xulosalar',
       difficulty: 'easy',
     });
 
-    expect(itResponse.courseId).toBe('course_it');
-    expect(itResponse.title).toContain('Python');
-    expect(itResponse.steps.some((s) => s.content.includes('Algoritm') || s.content.includes('Dastur'))).toBe(true);
+    expect(logicResponse.courseId).toBe('course_logic');
+    expect(logicResponse.title).toContain('Mantiqiy');
+    expect(logicResponse.questions.every((question) => question.courseId === 'course_logic')).toBe(true);
   });
 
   // 5. AI xatolik qaytarganda (401/403/429/500) -> loading tugaydi, foydali xabar körinadi

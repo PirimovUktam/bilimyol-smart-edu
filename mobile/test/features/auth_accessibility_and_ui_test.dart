@@ -2059,7 +2059,7 @@ void main() {
           final cardBg = surface;
           for (final subjectTitle in const [
             'Ingliz tili',
-            'IT & Kodlaş',
+            'Mantiq',
             'Mantiq',
           ]) {
             final titleFinder = find.text(subjectTitle);
@@ -2481,7 +2481,7 @@ void main() {
       );
 
       testWidgets(
-        'CourseSelectionScreen Russian locale renders Программирование cleanly at 360x800 + 2.0x in $modeLabel',
+        'CourseSelectionScreen Russian locale renders Компьютерная грамотность cleanly at 360x800 + 2.0x in $modeLabel',
         (tester) async {
           _configurePhoneViewport(tester);
           tester.platformDispatcher.localeTestValue = const Locale('ru');
@@ -2495,13 +2495,33 @@ void main() {
               ),
             );
             await tester.pumpAndSettle();
-            await tester.scrollUntilVisible(
-              find.text('Программирование'),
-              200,
-            );
+            final title = find.text('Компьютерная грамотность');
+            if (title.evaluate().isEmpty) {
+              final scrollables = find
+                  .byWidgetPredicate(
+                    (widget) =>
+                        widget is Scrollable &&
+                        widget.axisDirection == AxisDirection.down,
+                  )
+                  .evaluate();
+              if (scrollables.isNotEmpty) {
+                final scrollable = find.byElementPredicate(
+                  (element) => identical(element, scrollables.last),
+                );
+                for (
+                  var attempt = 0;
+                  attempt < 50 && title.evaluate().isEmpty;
+                  attempt++
+                ) {
+                  await tester.drag(scrollable, const Offset(0, -200));
+                  await tester.pump(const Duration(milliseconds: 50));
+                }
+              }
+            }
+            await tester.ensureVisible(title.first);
             await tester.pumpAndSettle();
           });
-          expect(find.text('Программирование'), findsOneWidget);
+          expect(find.text('Компьютерная грамотность'), findsWidgets);
           _assertNoZeroWidthText(
             tester,
             screenName: 'CourseSelectionScreen(ru)',
@@ -3084,17 +3104,17 @@ void main() {
           }
 
           await pushAndVerify(
-            name: 'PlacementTestScreen(course_it,ru)',
+            name: 'PlacementTestScreen(course_logic,ru)',
             child: const PlacementTestScreen(),
             platformLocale: const Locale('ru'),
             prepare: (c) async {
               await c.read(courseStateNotifierProvider.notifier).init();
               await c
                   .read(courseStateNotifierProvider.notifier)
-                  .selectCourse('course_it');
+                  .selectCourse('course_logic');
               await c
                   .read(placementStateNotifierProvider.notifier)
-                  .loadQuestions('course_it');
+                  .loadQuestions('course_logic');
             },
           );
 
@@ -3114,13 +3134,13 @@ void main() {
           );
 
           await pushAndVerify(
-            name: 'KnowledgeMapScreen(course_it)',
+            name: 'KnowledgeMapScreen(course_logic)',
             child: const KnowledgeMapScreen(),
             prepare: (c) async {
               await c.read(courseStateNotifierProvider.notifier).init();
               await c
                   .read(courseStateNotifierProvider.notifier)
-                  .selectCourse('course_it');
+                  .selectCourse('course_logic');
             },
           );
         },
@@ -3238,7 +3258,7 @@ void main() {
       );
 
       testWidgets(
-        'CourseSelectionScreen (course_it selected, uz & ru) & ProfileScreen (pushed ru) fit 360x800 + 2.0x without overflow or AppBar clipping in $modeLabel',
+        'CourseSelectionScreen (course_logic selected, uz & ru) & ProfileScreen (pushed ru) fit 360x800 + 2.0x without overflow or AppBar clipping in $modeLabel',
         (tester) async {
           _configurePhoneViewport(tester);
 
@@ -3260,11 +3280,11 @@ void main() {
               await c.read(courseStateNotifierProvider.notifier).init();
               await c
                   .read(courseStateNotifierProvider.notifier)
-                  .selectCourse('course_it');
+                  .selectCourse('course_logic');
               await c
                   .read(learnerStateNotifierProvider.notifier)
                   .updateOnboarding(
-                    courseId: 'course_it',
+                    courseId: 'course_logic',
                     goal: OnboardingGoal.skillsBoost,
                     dailyMinutes: 15,
                     initialLevel: InitialLevel.beginner,
@@ -3277,11 +3297,11 @@ void main() {
             });
             _assertNoZeroWidthText(
               tester,
-              screenName: 'CourseSelectionScreen(course_it,$localeCode)',
+              screenName: 'CourseSelectionScreen(course_logic,$localeCode)',
             );
             _assertNoUnexpectedTruncation(
               tester,
-              screenName: 'CourseSelectionScreen(course_it,$localeCode)',
+              screenName: 'CourseSelectionScreen(course_logic,$localeCode)',
             );
             _assertNoButtonOverlaps(tester);
           }

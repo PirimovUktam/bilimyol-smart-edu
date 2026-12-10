@@ -885,8 +885,8 @@ void registerTier4Tests() {
         expect(completed, contains('lesson_math_starter'));
         expect(scores['course_eng_01'], isNotNull);
         expect(scores['course_math_01'], isNotNull);
-        expect(scores['course_it'], isNull);
         expect(scores['course_logic'], isNull);
+        expect(scores['course_computer_literacy_01'], isNull);
         verifyNoExceptions(tester);
       },
     );

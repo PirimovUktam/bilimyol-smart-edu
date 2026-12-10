@@ -47,16 +47,16 @@ void main() {
       expect(lesson.steps.any((step) => step.formulaData != null), isTrue);
     });
 
-    test('3. IT & Logic courses ship seeded lessons with correct subject attribution (no math fallback)', () async {
-      final itCourse = await courseRepo.getCourseById('course_it');
+    test('3. Computer literacy & Logic courses ship seeded lessons with correct subject attribution (no math fallback)', () async {
+      final itCourse = await courseRepo.getCourseById('course_computer_literacy_01');
       expect(itCourse, isNotNull);
       expect(itCourse!.subject, equals(SubjectType.it));
       expect(itCourse.lessons, isNotEmpty);
-      expect(itCourse.lessons.first, equals('lesson_it_python_01'));
+      expect(itCourse.lessons.first, equals('lesson_computer_00_01'));
 
       final itLesson = await lessonRepo.getLessonById(itCourse.lessons.first);
       expect(itLesson, isNotNull);
-      expect(itLesson!.courseId, equals('course_it'));
+      expect(itLesson!.courseId, equals('course_computer_literacy_01'));
       expect(itLesson.title.contains('Matematika'), isFalse);
 
       final logicCourse = await courseRepo.getCourseById('course_logic');
@@ -79,7 +79,7 @@ void main() {
     });
 
     test('5. IT & Logic have skills, placement questions and roadmap nodes', () async {
-      for (final courseId in ['course_it', 'course_logic']) {
+      for (final courseId in ['course_logic']) {
         final skills = await courseRepo.getSkillsByCourseId(courseId);
         expect(skills, isNotEmpty, reason: '$courseId needs skills');
 

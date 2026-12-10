@@ -78,28 +78,6 @@ const List<Skill> seedSkills = [
     iconName: 'chrome_reader_mode',
   ),
 
-  // IT & Coding Skills
-  Skill(
-    id: 'skill_it_python',
-    courseId: 'course_it',
-    name: 'Python asoslari',
-    code: 'IT-PY',
-    description:
-        'Özgaruvçilar, ma’lumot turlari, şart operatorlari va sikllar.',
-    order: 1,
-    iconName: 'code',
-  ),
-  Skill(
-    id: 'skill_it_web',
-    courseId: 'course_it',
-    name: 'Veb dasturlaş',
-    code: 'IT-WEB',
-    description:
-        'HTML struktura, CSS uslublar va sahifa elementlari bilan işlaş.',
-    order: 2,
-    iconName: 'public',
-  ),
-
   // Logic Skills
   Skill(
     id: 'skill_logic_puzzles',

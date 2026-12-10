@@ -96,7 +96,7 @@ describe('Cross-course content isolation regression', () => {
     });
 
     it('uses the learner profile selection during startup reconciliation', async () => {
-      storageMap.set(ACTIVE_COURSE_STORAGE_KEY, 'course_it');
+      storageMap.set(ACTIVE_COURSE_STORAGE_KEY, 'course_logic');
       useLearnerStore.setState({ profile: { selectedCourseId: 'course_eng_01' } as never });
 
       await useCourseStore.getState().loadCourses();
@@ -116,19 +116,19 @@ describe('Cross-course content isolation regression', () => {
       });
 
       const englishSelection = useCourseStore.getState().selectCourseById('course_eng_01');
-      const itSelection = useCourseStore.getState().selectCourseById('course_it');
-      await Promise.all([englishSelection, itSelection]);
+      const logicSelection = useCourseStore.getState().selectCourseById('course_logic');
+      await Promise.all([englishSelection, logicSelection]);
 
-      expect(useCourseStore.getState().activeCourse?.id).toBe('course_it');
-      expect(useCourseStore.getState().activeCourseSkills.every((skill) => skill.courseId === 'course_it')).toBe(true);
-      expect(storageMap.get(ACTIVE_COURSE_STORAGE_KEY)).toBe('course_it');
-      expect(useLearnerStore.getState().profile?.selectedCourseId).toBe('course_it');
+      expect(useCourseStore.getState().activeCourse?.id).toBe('course_logic');
+      expect(useCourseStore.getState().activeCourseSkills.every((skill) => skill.courseId === 'course_logic')).toBe(true);
+      expect(storageMap.get(ACTIVE_COURSE_STORAGE_KEY)).toBe('course_logic');
+      expect(useLearnerStore.getState().profile?.selectedCourseId).toBe('course_logic');
     });
 
     it('keeps the canonical course and skills aligned across every available subject', async () => {
       await useCourseStore.getState().loadCourses();
 
-      for (const courseId of ['course_math_01', 'course_eng_01', 'course_it', 'course_logic']) {
+      for (const courseId of ['course_math_01', 'course_eng_01', 'course_computer_literacy_01', 'course_logic']) {
         await useCourseStore.getState().selectCourseById(courseId);
         expect(useCourseStore.getState().activeCourse?.id).toBe(courseId);
         expect(useCourseStore.getState().activeCourseSkills.every((skill) => skill.courseId === courseId)).toBe(true);
@@ -150,7 +150,7 @@ describe('Cross-course content isolation regression', () => {
 
     it('reload restores the previously selected course instead of courses[0]', async () => {
       await useCourseStore.getState().loadCourses();
-      await useCourseStore.getState().selectCourseById('course_it');
+      await useCourseStore.getState().selectCourseById('course_logic');
 
       // Simulate full page reload: store state wiped, cache retained.
       useCourseStore.setState({ courses: [], activeCourse: null, activeCourseSkills: [] });
@@ -158,7 +158,7 @@ describe('Cross-course content isolation regression', () => {
 
       await useCourseStore.getState().loadCourses();
 
-      expect(useCourseStore.getState().activeCourse?.id).toBe('course_it');
+      expect(useCourseStore.getState().activeCourse?.id).toBe('course_logic');
       expect(useCourseStore.getState().activeCourse?.id).not.toBe(
         useCourseStore.getState().courses[0]?.id
       );
@@ -179,7 +179,7 @@ describe('Cross-course content isolation regression', () => {
       subject: 'english',
       lessons: ['lesson_eng_listening_01'],
     } as never;
-    const itCourse = { id: 'course_it', subject: 'it', lessons: [] } as never;
+    const itCourse = { id: 'course_logic', subject: 'logic', lessons: [] } as never;
 
     it('math continuation resolves to a math lesson', async () => {
       await useCourseStore.getState().loadCourses();
@@ -259,7 +259,7 @@ describe('Cross-course content isolation regression', () => {
     });
 
     it('falls back to id inference only when subject is missing — never "not eng ⇒ math"', () => {
-      expect(mapCourseSubject({ id: 'course_it', subject: null })).toBe('it');
+      expect(mapCourseSubject({ id: 'course_programming_legacy', subject: null })).toBe('it');
       expect(mapCourseSubject({ id: 'course_logic', subject: null })).toBe('logic');
       expect(mapCourseSubject({ id: 'course_eng_01', subject: null })).toBe('english');
       expect(mapCourseSubject({ id: 'course_math_01', subject: null })).toBe('mathematics');
@@ -273,10 +273,10 @@ describe('Cross-course content isolation regression', () => {
   // -------------------------------------------------------------------------
   describe('lesson course attribution', () => {
     it('explicit course id wins', async () => {
-      const id = await resolveLessonCourseId('lesson_x', 'course_it', {
+      const id = await resolveLessonCourseId('lesson_x', 'course_logic', {
         getLessonById: async () => ({ courseId: 'course_eng_01' }),
       });
-      expect(id).toBe('course_it');
+      expect(id).toBe('course_logic');
     });
 
     it('resolves via the lesson repository chain', async () => {
@@ -420,8 +420,8 @@ describe('Cross-course content isolation regression', () => {
         nodes: [{ id: 'reinf_node_eng_list', isReinforcement: true, skillId: 'skill_eng_listening' }],
       } as never;
 
-      const itId = deriveReinforcementNodeId(engRoadmap, 'course_it', 'skill_it_basics');
-      expect(itId).toBe('reinf_course_it_skill_it_basics');
+      const itId = deriveReinforcementNodeId(engRoadmap, 'course_logic', 'skill_logic_basics');
+      expect(itId).toBe('reinf_course_logic_skill_logic_basics');
       expect(itId).not.toBe('reinf_node_eng_list');
       expect(itId).not.toBe('reinf_node_math_func');
 
@@ -430,9 +430,9 @@ describe('Cross-course content isolation regression', () => {
     });
 
     it('matching-course roadmap with no matching skill yields scoped fallback', () => {
-      const roadmap = { courseId: 'course_it', nodes: [] } as never;
-      expect(deriveReinforcementNodeId(roadmap, 'course_it', 'skill_it_x')).toBe(
-        'reinf_course_it_skill_it_x'
+      const roadmap = { courseId: 'course_logic', nodes: [] } as never;
+      expect(deriveReinforcementNodeId(roadmap, 'course_logic', 'skill_logic_x')).toBe(
+        'reinf_course_logic_skill_logic_x'
       );
     });
   });
@@ -457,15 +457,7 @@ describe('Cross-course content isolation regression', () => {
       expect(q.isAiGenerated).toBe(false);
     });
 
-    it('IT and logic fallback questions contain no math content', async () => {
-      const it = await svc.generateQuestion({
-        courseId: 'course_it',
-        skillId: 'skill_it_basics',
-        difficulty: 'easy',
-      });
-      expect(it.courseId).toBe('course_it');
-      expect(it.text).not.toContain('f(x)');
-
+    it('logic fallback questions contain no math content', async () => {
       const logic = await svc.generateQuestion({
         courseId: 'course_logic',
         skillId: 'skill_logic_patterns',

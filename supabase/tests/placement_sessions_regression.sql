@@ -25,6 +25,13 @@ SELECT pg_temp.assert_condition(NOT EXISTS (
   SELECT 1 FROM bilimyol_private.placement_question_bank
   WHERE id IN ('q_eng_p1', 'q_it_py_01', 'q_logic_pat_01', 'q_math_alg_01')
 ), 'bundled seeds are excluded even if loaded after migrations');
+SELECT pg_temp.assert_condition(
+  (SELECT is_active = false FROM public.courses WHERE id = 'course_it')
+    AND NOT EXISTS (SELECT 1 FROM public.lessons WHERE course_id = 'course_it' AND is_published)
+    AND NOT EXISTS (SELECT 1 FROM public.roadmap_nodes WHERE course_id = 'course_it' AND is_active)
+    AND NOT EXISTS (SELECT 1 FROM public.questions WHERE course_id = 'course_it' AND is_placement),
+  'unavailable coding course and placement content stay retired'
+);
 DO $$
 DECLARE
   history JSONB := '[{"question_id":"q_live_eng_vocab_context","is_correct":true},

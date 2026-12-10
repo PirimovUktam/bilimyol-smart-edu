@@ -46,26 +46,26 @@ void registerTier2Tests() {
     );
 
     testWidgets(
-      '[M1] T2-F1-02: rapid course switching eng -> it -> math -> eng leaves zero stale roadmap nodes',
+      '[M1] T2-F1-02: rapid course switching eng -> logic -> math -> eng leaves zero stale roadmap nodes',
       (tester) async {
         await pumpBilimYolApp(tester, viewport: ViewportPreset.desktop1440);
         await enterDemoMode(tester);
 
         await openEnglishRoadmapViaOnboarding(tester);
         expect(find.text('Vocabulary'), findsWidgets);
-        expect(find.text('Python asoslari'), findsNothing);
+        expect(find.textContaining('Mulohaza'), findsNothing);
 
-        await selectCourse(tester, 'course_it');
+        await selectCourse(tester, 'course_logic');
         await tapText(tester, 'Asoslarini bilaman');
         await tapText(tester, 'Ta’lim yo‘lini ochish');
-        expect(find.text('Python asoslari'), findsWidgets);
+        expect(find.textContaining('Mulohaza'), findsWidgets);
         expect(find.text('Vocabulary'), findsNothing);
 
         await selectCourse(tester, 'course_math_01');
         await tapText(tester, 'Asoslarini bilaman');
         await tapText(tester, 'Ta’lim yo‘lini ochish');
         expect(find.text('Algebra asoslari'), findsWidgets);
-        expect(find.text('Python asoslari'), findsNothing);
+        expect(find.textContaining('Mulohaza'), findsNothing);
 
         await selectCourse(tester, 'course_eng_01');
         await tapText(tester, 'Ta’lim yo‘li', scroll: false);
@@ -79,7 +79,7 @@ void registerTier2Tests() {
           expect(find.text(engSkill), findsWidgets);
         }
         expect(find.text('Algebra asoslari'), findsNothing);
-        expect(find.text('Python asoslari'), findsNothing);
+        expect(find.textContaining('Mulohaza'), findsNothing);
         verifyNoExceptions(tester);
       },
     );

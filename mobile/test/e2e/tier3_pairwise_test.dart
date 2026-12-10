@@ -71,7 +71,7 @@ void main() {
         final recorder = await pumpBilimYolApp(tester);
 
         await enterDemoMode(tester);
-        await selectCourse(tester, 'IT & Kodlaş');
+        await selectCourse(tester, 'Matematika');
         await scrollAndTap(
           tester,
           find.textContaining('Dars bilan boşlaş', findRichText: true),
@@ -276,7 +276,7 @@ void main() {
     );
 
     testWidgets(
-      'T3.9 Course switching (Matematika -> IT & Kodlaş) updates Dashboard, Knowledge Map & Roadmap',
+      'T3.9 Course switching (Matematika -> Kompyuter savodxonligi) updates Dashboard, Knowledge Map & Roadmap',
       (tester) async {
         final recorder = await pumpBilimYolApp(
           tester,
@@ -296,7 +296,7 @@ void main() {
 
         appRouter.go('/courses');
         await tester.pumpAndSettle();
-        await selectCourse(tester, 'IT & Kodlaş');
+        await selectCourse(tester, 'Kompyuter savodxonligi');
         await scrollAndTap(
           tester,
           find.textContaining('Mavzuni özim tanlayman', findRichText: true),
@@ -307,10 +307,9 @@ void main() {
         );
 
         L10nExpect.expectAnyVisible([
-          'Python',
-          'Veb sahifa',
-          'Veb dasturlaş',
-          'IT',
+          'Kompyuter savodxonligi',
+          'Ariza qanday tayyorlanadi?',
+          'Vosita va natija',
         ]);
 
         await scrollAndTap(
@@ -323,17 +322,17 @@ void main() {
           'Карта знаний',
         ]);
         L10nExpect.expectAnyVisible([
-          'Python',
-          'Veb dasturlaş',
-          'Veb sahifa',
+          'Kompyuter savodxonligi',
+          'Ariza qanday tayyorlanadi?',
+          'Vosita va natija',
         ]);
 
         await tapBottomNav(tester, L10nExpect.navHome);
         expect(find.textContaining('Bugungi maqsad', findRichText: true), findsOneWidget);
-        expect(find.textContaining('IT & Kodlaş', findRichText: true), findsWidgets);
+        expect(find.textContaining('Kompyuter savodxonligi', findRichText: true), findsWidgets);
 
         await tapBottomNav(tester, L10nExpect.navProfile);
-        expect(find.textContaining('IT & Kodlaş', findRichText: true), findsWidgets);
+        expect(find.textContaining('Kompyuter savodxonligi', findRichText: true), findsWidgets);
         recorder.expectClean();
       },
     );

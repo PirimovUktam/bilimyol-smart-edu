@@ -50,7 +50,7 @@ export function registerTests() {
     },
     {
       id: 'T2-F1-02',
-      name: 'Rapidly switching course_eng_01 -> course_it -> course_math_01 -> course_eng_01 leaves zero stale nodes',
+      name: 'Rapidly switching course_eng_01 -> course_computer_literacy_01 -> course_math_01 -> course_eng_01 leaves zero stale nodes',
       milestone: ['M1'],
       async run({ page, baseUrl, session, helpers }) {
         await helpers.launchDemoSession(page, baseUrl);
@@ -60,7 +60,7 @@ export function registerTests() {
         await main.getByRole('radio', { name: /Mavzuni özim tanlayman/i }).check();
         await main.getByRole('button', { name: 'Ta’lim yölini oçiş' }).click();
 
-        await helpers.selectCourse(page, 'course_it');
+        await helpers.selectCourse(page, 'course_computer_literacy_01');
         await main.getByRole('radio', { name: /Mavzuni özim tanlayman/i }).check();
         await main.getByRole('button', { name: 'Ta’lim yölini oçiş' }).click();
 
@@ -104,7 +104,7 @@ export function registerTests() {
         const headerText = await main.locator('header').first().innerText();
         assert.match(headerText, /Ingliz tili/i, `T2-F1-02: Expected English course header, got "${headerText}".`);
         assert.equal(
-          /\b(Matematika|IT & Kodlaş|Mantiq)\b/i.test(headerText),
+          /\b(Matematika|Kompyuter savodxonligi|Mantiq)\b/i.test(headerText),
           false,
           `T2-F1-02: Non-English course title leaked into header: "${headerText}"`,
         );

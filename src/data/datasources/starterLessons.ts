@@ -17,20 +17,6 @@ export const STARTER_LESSONS: Record<string, Lesson> = {
     reinforcementExercise: {"id":"q_lesson_math_starter_practice","courseId":"course_math_01","skillId":"skill_math_algebra","text":"6 ta daftardan 2 tasi olinsa, neçta qoladi?","options":["4","2","6","8"],"correctIndex":0,"difficulty":"easy","explanation":"6 − 2 = 4."},
   },
   lesson_eng_starter: ENGLISH_A1_LESSONS['lesson_eng_starter'],
-  lesson_it_starter: {
-    id: "lesson_it_starter",
-    courseId: "course_it",
-    skillId: "skill_it_python",
-    title: "Kompyuterga birinçi buyruq",
-    estimatedMinutes: 5,
-    summary: "Dastur kompyuter bajaradigan buyruqlardan iborat. Python tilida print buyruği matnni ekranga çiqaradi.",
-    steps: [
-      { "id":"lesson_it_starter_read","stepNumber":1,"type":"concept","title":"Asosiy tuşunça","content":"Dastur kompyuter bajaradigan buyruqlardan iborat. Python tilida print buyruği matnni ekranga çiqaradi." },
-      { "id":"lesson_it_starter_example","stepNumber":2,"type":"visual_example","title":"Birga misol köramiz","content":"print(\"Salom!\") buyruği ekranda Salom! yozuvini körsatadi. Qöştirnoq qayerda matn boşlanib, qayerda tugaşini bildiradi." },
-      { "id":"lesson_it_starter_try","stepNumber":3,"type":"interactive_question","title":"Örganganingizni sinab köring","content":"Misoldan foydalanib bitta javobni tanlang.","interactiveQuestion":{"id":"q_lesson_it_starter_quiz","courseId":"course_it","skillId":"skill_it_python","text":"print(\"Kitob\") buyruğidan keyin ekranda nima körinadi?","options":["print","Kitob","Matn çiqmaydi"],"correctIndex":1,"difficulty":"easy","explanation":"print qöştirnoq içidagi Kitob sözini ekranga çiqaradi."} },
-    ],
-    reinforcementExercise: {"id":"q_lesson_it_starter_practice","courseId":"course_it","skillId":"skill_it_python","text":"Matnni ekranga çiqaradigan buyruq qaysi?","options":["print","Salom","Python"],"correctIndex":0,"difficulty":"easy","explanation":"print — ekranga çiqariş buyruği."},
-  },
   lesson_logic_starter: {
     id: "lesson_logic_starter",
     courseId: "course_logic",
@@ -107,66 +93,6 @@ export const STARTER_LESSONS: Record<string, Lesson> = {
 },
 
   lesson_eng_foundation_02: ENGLISH_A1_LESSONS['lesson_eng_foundation_02'],
-
-  lesson_it_foundation_02: {
-  "id": "lesson_it_foundation_02",
-  "courseId": "course_it",
-  "skillId": "skill_it_python",
-  "title": "Son va matnni farqlaş",
-  "estimatedMinutes": 5,
-  "summary": "Python’da qöştirnoq içidagi yozuv matn hisoblanadi. Qöştirnoqsiz sonlar bilan hisoblaş mumkin.",
-  "steps": [
-    {
-      "id": "lesson_it_foundation_02_read",
-      "stepNumber": 1,
-      "type": "concept",
-      "title": "Asosiy tuşunça",
-      "content": "Python’da qöştirnoq içidagi yozuv matn hisoblanadi. Qöştirnoqsiz sonlar bilan hisoblaş mumkin."
-    },
-    {
-      "id": "lesson_it_foundation_02_example",
-      "stepNumber": 2,
-      "type": "visual_example",
-      "title": "Birga misol köramiz",
-      "content": "print(2 + 3) ekranga 5 çiqaradi. print(\"2 + 3\") esa 2 + 3 yozuvini çiqaradi. Qöştirnoq yozuvni öz holiça saqlaydi."
-    },
-    {
-      "id": "lesson_it_foundation_02_try",
-      "stepNumber": 3,
-      "type": "interactive_question",
-      "title": "Örganganingizni sinab köring",
-      "content": "Misolga tayangan holda javobni tanlang.",
-      "interactiveQuestion": {
-        "id": "q_lesson_it_foundation_02",
-        "courseId": "course_it",
-        "skillId": "skill_it_python",
-        "text": "print(3 + 4) qanday natija çiqaradi?",
-        "options": [
-          "3 + 4",
-          "34",
-          "7"
-        ],
-        "correctIndex": 2,
-        "difficulty": "easy",
-        "explanation": "Qöştirnoqsiz sonlar qöşiladi. 3 + 4 = 7."
-      }
-    }
-  ],
-  "reinforcementExercise": {
-    "id": "q_lesson_it_foundation_02_practice",
-    "courseId": "course_it",
-    "skillId": "skill_it_python",
-    "text": "print(3 + 4) qanday natija çiqaradi?",
-    "options": [
-      "3 + 4",
-      "34",
-      "7"
-    ],
-    "correctIndex": 2,
-    "difficulty": "easy",
-    "explanation": "Qöştirnoqsiz sonlar qöşiladi. 3 + 4 = 7."
-  }
-},
 
   lesson_logic_foundation_02: {
   "id": "lesson_logic_foundation_02",

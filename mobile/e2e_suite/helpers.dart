@@ -36,7 +36,10 @@ enum AppLocalePreset {
 const Map<String, List<String>> _courseTitleCandidates = {
   'course_eng_01': ['Ingliz tili', 'Английский язык', 'Английский'],
   'course_math_01': ['Matematika', 'Математика'],
-  'course_it': ['IT & Kodlash', 'IT и программирование'],
+  'course_computer_literacy_01': [
+    'Kompyuter savodxonligi',
+    'Компьютерная грамотность',
+  ],
   'course_logic': ['Mantiq', 'Логика'],
 };
 

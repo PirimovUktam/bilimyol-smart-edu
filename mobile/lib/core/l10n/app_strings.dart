@@ -583,7 +583,7 @@ class AppStrings {
   String subjectBadgeLabel(SubjectType subject) => switch (subject) {
     SubjectType.mathematics => _t('Aniq fanlar', 'Точные науки'),
     SubjectType.english => _t('Xorijiy til', 'Иностранный язык'),
-    SubjectType.it => _t('Dasturlaş', 'Программирование'),
+    SubjectType.it => _t('Kompyuter savodxonligi', 'Компьютерная грамотность'),
     SubjectType.logic => _t('Tafakkur', 'Логика и мышление'),
   };
   String localizedCourseTitle(Course course) {
@@ -591,7 +591,6 @@ class AppStrings {
     return switch (course.id) {
       'course_math_01' => 'Математика',
       'course_eng_01' => 'Английский язык',
-      'course_it' => 'IT и программирование',
       'course_logic' => 'Логика',
       _ => course.title,
     };
@@ -603,8 +602,6 @@ class AppStrings {
         'Алгебра, уравнения, функции и логическое мышление на понятных примерах.',
       'course_eng_01' =>
         'Грамматика, словарный запас и разговорная практика для повседневного общения.',
-      'course_it' =>
-        'Алгоритмы, структуры данных, основы кода и решение практических задач.',
       'course_logic' =>
         'Закономерности, рассуждения, дедукция и тренировка аналитического мышления.',
       _ => course.description,
@@ -668,7 +665,7 @@ class AppStrings {
   String get entryLogic => _t("Mulohaza, dalil va xulosani kursdagi tartibda örganasiz.", "Разберёте высказывания, аргументы и выводы по порядку.");
   String get entryMathematics => _t("Misollar orqali amallarni örganişdan masala yeçişga ötasiz.", "От примеров на вычисления перейдёте к решению задач.");
   String get entryEnglish => _t("Söz va iboralarni örganib, ularni gaplarda qöllaysiz.", "Изучите слова и выражения и примените их в предложениях.");
-  String get entryIt => _t("Kod misollarini tuşunib, amaliy topşiriqlarga ötasiz.", "Разберёте примеры кода и перейдёте к практическим заданиям.");
+  String get entryIt => _t("Kompyuterda kundalik vazifalarni mustaqil bajarasiz.", "Научитесь самостоятельно выполнять повседневные задачи на компьютере.");
   String get entryExamHint => _t("Oçiq nazorat darsi bölsa, reja uni oldinroq körsatadi.", "Если доступна проверочная работа, она появится в плане раньше.");
   String get entryPracticeHint => _t("Natijalaringiz qiyin mavzuni körsatsa, unga oid maşqlar oldinga ötadi.", "Когда результаты покажут трудную тему, задания по ней появятся раньше.");
   String get goalLabel => _t('Maqsad', 'Цель');

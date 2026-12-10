@@ -935,7 +935,7 @@ export const AdminDashboardView: React.FC = () => {
                     onChange={(event) => setCourseForm({ ...courseForm, subject: event.target.value as SubjectType })}>
                     <option value="mathematics">{t('admin.mathematics')}</option>
                     <option value="english">{t('dashboard.english')}</option>
-                    <option value="it">{t('admin.programming')}</option>
+                    <option value="it">{t('admin.computerLiteracy')}</option>
                     <option value="logic">{t('admin.logic')}</option>
                     <option value="other">{t('admin.other')}</option>
                   </select>

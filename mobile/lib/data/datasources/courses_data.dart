@@ -91,29 +91,6 @@ const List<Course> seedCourses = [
     totalStudentsEstimate: 1890,
   ),
   Course(
-    id: 'course_it',
-    title: 'IT & Kodlaş',
-    titleRu: 'IT и программирование',
-    subject: SubjectType.it,
-    description:
-        'Dasturlaş asoslari, algoritmlar va axborot texnologiyalari kursi.',
-    descriptionRu:
-        'Курс по основам программирования, алгоритмам и информационным технологиям.',
-    iconName: 'code',
-    primaryColorHex: '#06B6D4',
-    secondaryColorHex: '#0891B2',
-    skills: ['skill_it_python', 'skill_it_web'],
-    lessons: [
-      'lesson_it_python_01',
-      'lesson_it_web_01',
-      'lesson_it_starter',
-      'lesson_it_foundation_02',
-    ],
-    starterLessonId: 'lesson_it_starter',
-    foundationLessonIds: ['lesson_it_starter', 'lesson_it_foundation_02'],
-    totalStudentsEstimate: 980,
-  ),
-  Course(
     id: 'course_logic',
     title: 'Mantiq',
     titleRu: 'Логика',

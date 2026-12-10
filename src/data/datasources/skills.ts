@@ -79,26 +79,6 @@ export const SEED_SKILLS: Skill[] = [
     iconName: 'Glasses',
   },
 
-  // IT & Coding Skills
-  {
-    id: 'skill_it_python',
-    courseId: 'course_it',
-    name: 'Python asoslari',
-    code: 'IT-PY',
-    description: 'Özgaruvçilar, ma’lumot turlari, şart operatorlari va sikllar.',
-    order: 1,
-    iconName: 'Code',
-  },
-  {
-    id: 'skill_it_web',
-    courseId: 'course_it',
-    name: 'Veb dasturlaş',
-    code: 'IT-WEB',
-    description: 'HTML struktura, CSS uslublar va sahifa elementlari bilan işlaş.',
-    order: 2,
-    iconName: 'Globe',
-  },
-
   // Logic Skills
   {
     id: 'skill_logic_puzzles',

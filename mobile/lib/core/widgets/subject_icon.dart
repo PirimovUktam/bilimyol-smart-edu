@@ -5,7 +5,7 @@ import '../theme/app_semantic_colors.dart';
 IconData subjectIcon(SubjectType subject) => switch (subject) {
   SubjectType.mathematics => Icons.calculate_outlined,
   SubjectType.english => Icons.translate_rounded,
-  SubjectType.it => Icons.code_rounded,
+  SubjectType.it => Icons.computer_rounded,
   SubjectType.logic => Icons.psychology_outlined,
 };
 

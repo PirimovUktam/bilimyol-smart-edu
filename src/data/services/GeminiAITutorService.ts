@@ -283,14 +283,6 @@ export class GeminiAITutorService implements IAITutorService {
           correctIndex: 0,
           explanation: '“is reading” — hozirgi davomiy zamon (Present Continuous).',
         });
-      case 'course_it':
-        return publishQuestionWithRegisteredKey({
-          ...base,
-          text: 'Mustahkamlaş: `for` sikli qaysi şart bajarilganda töxtaydi?',
-          options: ['Şart bajarilganda', 'Birinçi qadamda', 'Doim 10 marta', 'Faqat xato bölganda'],
-          correctIndex: 0,
-          explanation: '`for` sikli berilgan şart (şartli ifoda) yolğon bölganda töxtaydi.',
-        });
       case 'course_logic':
         return publishQuestionWithRegisteredKey({
           ...base,

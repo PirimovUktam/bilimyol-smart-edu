@@ -10,7 +10,7 @@ export const BASE_VIEWPORTS = {
 const COURSE_TITLE_PATTERNS = {
   course_eng_01: /Ingliz tili|Английский/i,
   course_math_01: /Matematika|Математика/i,
-  course_it: /IT & Kodlaş|IT/i,
+  course_computer_literacy_01: /Kompyuter savodxonligi/i,
   course_logic: /Mantiq|Логика/i,
 };
 
