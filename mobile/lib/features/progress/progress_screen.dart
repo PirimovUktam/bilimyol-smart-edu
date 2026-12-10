@@ -14,6 +14,7 @@ import '../../core/widgets/friendly_error_state.dart';
 import '../../core/widgets/subject_icon.dart';
 import '../../core/widgets/yolchi_ai_mascot.dart';
 import '../../data/datasources/courses_data.dart';
+import '../../data/datasources/computer_literacy_curriculum.dart';
 import '../../domain/entities/course.dart';
 import '../../domain/personalization/learning_start.dart';
 import '../../domain/personalization/skill_scoring_engine.dart';
@@ -240,13 +241,13 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
                 );
                 final itCourse = _resolveCourse(
                   courseState.courses,
-                  'course_it',
-                  seedCourses[2],
+                  computerLiteracyCourseId,
+                  computerLiteracyCourse,
                 );
                 final logicCourse = _resolveCourse(
                   courseState.courses,
                   'course_logic',
-                  seedCourses[3],
+                  seedCourses[2],
                 );
 
                 final badges = progressBadges(profile, s);
@@ -461,9 +462,9 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
                             _SubjectBar(
                               title: s.localizedCourseTitle(itCourse),
                               percent:
-                                  (profile.scoresByCourse['course_it'] != null)
+                                  (profile.scoresByCourse[computerLiteracyCourseId] != null)
                                       ? SkillScoringEngine.computeOverallScore(
-                                          profile.scoresByCourse['course_it']!,
+                                          profile.scoresByCourse[computerLiteracyCourseId]!,
                                         )
                                       : 0,
                               visual: subjectVisual(SubjectType.it, c),

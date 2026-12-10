@@ -58,61 +58,6 @@ final starterLessons = <String, Lesson>{
     ),
   ),
   'lesson_eng_starter': a1LessonsData['lesson_eng_starter']!,
-  'lesson_it_starter': Lesson(
-    id: 'lesson_it_starter',
-    courseId: 'course_it',
-    skillId: 'skill_it_python',
-    title: 'Kompyuterga birinçi buyruq',
-    estimatedMinutes: 5,
-    summary:
-        'Dastur kompyuter bajaradigan buyruqlardan iborat. Python tilida print buyruği matnni ekranga çiqaradi.',
-    steps: [
-      LessonStep(
-        id: 'lesson_it_starter_read',
-        stepNumber: 1,
-        type: LessonStepType.concept,
-        title: 'Asosiy tuşunça',
-        content:
-            'Dastur kompyuter bajaradigan buyruqlardan iborat. Python tilida print buyruği matnni ekranga çiqaradi.',
-      ),
-      LessonStep(
-        id: 'lesson_it_starter_example',
-        stepNumber: 2,
-        type: LessonStepType.visualExample,
-        title: 'Birga misol köramiz',
-        content:
-            'print("Salom!") buyruği ekranda Salom! yozuvini körsatadi. Qöştirnoq qayerda matn boşlanib, qayerda tugaşini bildiradi.',
-      ),
-      LessonStep(
-        id: 'lesson_it_starter_try',
-        stepNumber: 3,
-        type: LessonStepType.interactiveQuestion,
-        title: 'Örganganingizni sinab köring',
-        content: 'Misoldan foydalanib bitta javobni tanlang.',
-        interactiveQuestion: Question(
-          id: 'q_lesson_it_starter_quiz',
-          courseId: 'course_it',
-          skillId: 'skill_it_python',
-          text: 'print("Kitob") buyruğidan keyin ekranda nima körinadi?',
-          options: ['print', 'Kitob', 'Matn çiqmaydi'],
-          correctIndex: 1,
-          difficulty: QuestionDifficulty.easy,
-          explanation:
-              'print qöştirnoq içidagi Kitob sözini ekranga çiqaradi.',
-        ),
-      ),
-    ],
-    reinforcementExercise: Question(
-      id: 'q_lesson_it_starter_practice',
-      courseId: 'course_it',
-      skillId: 'skill_it_python',
-      text: 'Matnni ekranga çiqaradigan buyruq qaysi?',
-      options: ['print', 'Salom', 'Python'],
-      correctIndex: 0,
-      difficulty: QuestionDifficulty.easy,
-      explanation: 'print — ekranga çiqariş buyruği.',
-    ),
-  ),
   'lesson_logic_starter': Lesson(
     id: 'lesson_logic_starter',
     courseId: 'course_logic',
@@ -228,61 +173,6 @@ final starterLessons = <String, Lesson>{
   ),
 
   'lesson_eng_foundation_02': a1LessonsData['lesson_eng_foundation_02']!,
-
-  "lesson_it_foundation_02": Lesson(
-    id: "lesson_it_foundation_02",
-    courseId: "course_it",
-    skillId: "skill_it_python",
-    title: "Son va matnni farqlaş",
-    estimatedMinutes: 5,
-    summary:
-        "Python’da qöştirnoq içidagi yozuv matn hisoblanadi. Qöştirnoqsiz sonlar bilan hisoblaş mumkin.",
-    steps: [
-      LessonStep(
-        id: "lesson_it_foundation_02_read",
-        stepNumber: 1,
-        type: LessonStepType.concept,
-        title: "Asosiy tuşunça",
-        content:
-            "Python’da qöştirnoq içidagi yozuv matn hisoblanadi. Qöştirnoqsiz sonlar bilan hisoblaş mumkin.",
-      ),
-      LessonStep(
-        id: "lesson_it_foundation_02_example",
-        stepNumber: 2,
-        type: LessonStepType.visualExample,
-        title: "Birga misol köramiz",
-        content:
-            "print(2 + 3) ekranga 5 çiqaradi. print(\"2 + 3\") esa 2 + 3 yozuvini çiqaradi. Qöştirnoq yozuvni öz holiça saqlaydi.",
-      ),
-      LessonStep(
-        id: "lesson_it_foundation_02_try",
-        stepNumber: 3,
-        type: LessonStepType.interactiveQuestion,
-        title: "Örganganingizni sinab köring",
-        content: "Misolga tayangan holda javobni tanlang.",
-        interactiveQuestion: Question(
-          id: "q_lesson_it_foundation_02",
-          courseId: "course_it",
-          skillId: "skill_it_python",
-          text: "print(3 + 4) qanday natija çiqaradi?",
-          options: ["3 + 4", "34", "7"],
-          correctIndex: 2,
-          difficulty: QuestionDifficulty.easy,
-          explanation: "Qöştirnoqsiz sonlar qöşiladi. 3 + 4 = 7.",
-        ),
-      ),
-    ],
-    reinforcementExercise: Question(
-      id: "q_lesson_it_foundation_02_practice",
-      courseId: "course_it",
-      skillId: "skill_it_python",
-      text: "print(3 + 4) qanday natija çiqaradi?",
-      options: ["3 + 4", "34", "7"],
-      correctIndex: 2,
-      difficulty: QuestionDifficulty.easy,
-      explanation: "Qöştirnoqsiz sonlar qöşiladi. 3 + 4 = 7.",
-    ),
-  ),
 
   "lesson_logic_foundation_02": Lesson(
     id: "lesson_logic_foundation_02",

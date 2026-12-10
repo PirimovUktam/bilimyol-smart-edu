@@ -1402,79 +1402,6 @@ function getDeterministicLessonFallback(courseId: string, skillId: string, topic
     };
   }
 
-  if (courseId === "course_it") {
-    return {
-      lessonId: `lesson_fallback_${skillId}`,
-      courseId,
-      skillId,
-      topic,
-      level: "intermediate",
-      difficulty,
-      title: `${topic || 'IT'} böyiça interaktiv dars`,
-      summary: "Dasturlaş asoslari, özgaruvçilar va algoritmlaş mantiqi.",
-      objective: "Kod yoziş va kompyuter fanlari tuşunçalarini özlaştiriş.",
-      estimatedMinutes: 15,
-      steps: [
-        {
-          id: "step_1",
-          stepNumber: 1,
-          type: "concept",
-          title: "Algoritm nima?",
-          content: "Algoritm — bu belgilangan maqsadga erişiş uçun kompyuter bajarişi kerak bölgan qadamma-qadam körsatmalar ketma-ketligidir.",
-          highlightNotes: ["Ketma-ketlik buzilmasligi şart", "Har bir qadam aniq bölişi lozim"],
-        },
-        {
-          id: "step_2",
-          stepNumber: 2,
-          type: "concept",
-          title: "Özgaruvçilar",
-          content: "Dasturda ma’lumotlarni saqlaş uçun özgaruvçilardan foydalaniladi.",
-        },
-        {
-          id: "step_3",
-          stepNumber: 3,
-          type: "interactive_question",
-          title: "Amaliy Test",
-          content: "Dasturlaş savoliga javob bering.",
-        },
-      ],
-      questions: [
-        {
-          id: "q_fallback_it_1",
-          courseId,
-          skillId,
-          text: "Python tilida matnli qiymat qaysi belgilar içida yoziladi?",
-          formulaLatex: null,
-          options: ["Qöştirnoq yoki bittalik tirnoq", "Kvadrat qavslar", "Burçakli qavslar", "Belgisiz"],
-          difficulty,
-          isAiGenerated: false,
-        },
-        {
-          id: "q_fallback_it_2",
-          courseId,
-          skillId,
-          text: "Özgaruvçiga qiymat beriş uçun qaysi belgi işlatiladi?",
-          formulaLatex: null,
-          options: ["=", "==", ":=", "->"],
-          difficulty,
-          isAiGenerated: false,
-        },
-        {
-          id: "q_fallback_it_3",
-          courseId,
-          skillId,
-          text: "Quyidagilardan qaysi biri butun son (integer) turiga kiradi?",
-          formulaLatex: null,
-          options: ["42", "'42'", "42.5", "True"],
-          difficulty,
-          isAiGenerated: false,
-        },
-      ],
-      isAiGenerated: false,
-      isDeterministicFallback: true,
-    };
-  }
-
   if (courseId === "course_logic") {
     return {
       lessonId: `lesson_fallback_${skillId}`,
@@ -1656,7 +1583,6 @@ function getDeterministicLessonFallback(courseId: string, skillId: string, topic
 
 const FALLBACK_QUESTION_CORRECT_INDEX: Record<string, number> = {
   course_eng_01: 0,
-  course_it: 0,
   course_logic: 2,
   course_math_01: 0,
 };
@@ -1720,13 +1646,6 @@ function getDeterministicQuestionFallback(courseId: string, skillId: string, dif
         text: "Choose the correct word: 'She has a very ___ understanding of the topic.'",
         formulaLatex: null,
         options: ["deep", "deeply", "depth", "deepness"],
-      };
-    case "course_it":
-      return {
-        ...base,
-        text: "Python tilida matnli qiymat qaysi belgilar içida yoziladi?",
-        formulaLatex: null,
-        options: ["Qöştirnoq yoki bittalik tirnoq", "Kvadrat qavslar", "Burçakli qavslar", "Belgisiz"],
       };
     case "course_logic":
       return {

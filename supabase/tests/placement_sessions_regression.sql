@@ -16,15 +16,22 @@ SELECT pg_temp.assert_condition(NOT has_function_privilege('authenticated', 'pub
   'arbitrary evaluation and incomplete finalization denied');
 SELECT pg_temp.assert_condition(NOT has_schema_privilege('authenticated', 'bilimyol_private', 'USAGE'),
   'private question and answer state is inaccessible');
-SELECT pg_temp.assert_condition((SELECT count(*) = 8 FROM (
+SELECT pg_temp.assert_condition((SELECT count(*) = 6 FROM (
   SELECT course_id, skill_id FROM bilimyol_private.placement_question_bank
-  WHERE course_id <> 'course_math_01'
+  WHERE course_id NOT IN ('course_math_01', 'course_it')
   GROUP BY course_id, skill_id HAVING count(DISTINCT difficulty) = 3
-) covered), 'all eight non-pilot skills still have separate questions at all three difficulties');
+) covered), 'all six active non-pilot skills still have separate questions at all three difficulties');
 SELECT pg_temp.assert_condition(NOT EXISTS (
   SELECT 1 FROM bilimyol_private.placement_question_bank
   WHERE id IN ('q_eng_p1', 'q_it_py_01', 'q_logic_pat_01', 'q_math_alg_01')
 ), 'bundled seeds are excluded even if loaded after migrations');
+SELECT pg_temp.assert_condition(
+  (SELECT is_active = false FROM public.courses WHERE id = 'course_it')
+    AND NOT EXISTS (SELECT 1 FROM public.lessons WHERE course_id = 'course_it' AND is_published)
+    AND NOT EXISTS (SELECT 1 FROM public.roadmap_nodes WHERE course_id = 'course_it' AND is_active)
+    AND NOT EXISTS (SELECT 1 FROM public.questions WHERE course_id = 'course_it' AND is_placement),
+  'unavailable coding course and placement content stay retired'
+);
 DO $$
 DECLARE
   history JSONB := '[{"question_id":"q_live_eng_vocab_context","is_correct":true},

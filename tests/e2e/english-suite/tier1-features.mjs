@@ -42,7 +42,7 @@ export function registerTests() {
         const main = page.getByRole('main');
         const onboardingText = await main.innerText();
         assert.equal(
-          /\b(Matematika|Algebra|Mantiq|IT & Kodlaş)\b/i.test(onboardingText),
+          /\b(Matematika|Algebra|Mantiq|Kompyuter savodxonligi)\b/i.test(onboardingText),
           false,
           `T1-F1-01: non-English course labels leaked into English onboarding: ${onboardingText}`,
         );

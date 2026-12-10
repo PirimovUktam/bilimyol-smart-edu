@@ -120,7 +120,9 @@ enum _Start { guided, map, diagnostic }
 class _LearningPlanFormState extends ConsumerState<_LearningPlanForm> {
   InitialLevel? get _saved => widget.profile.courseLevels[widget.course.id];
   late _Start? _route = _saved == null
-      ? null
+      ? widget.course.id == 'course_computer_literacy_01'
+            ? _Start.guided
+            : null
       : _saved == InitialLevel.beginner
       ? _Start.guided
       : _Start.map;

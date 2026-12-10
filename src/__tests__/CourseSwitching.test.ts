@@ -17,13 +17,22 @@ describe('CourseSwitching', () => {
     expect(courses.map((course) => course.id)).toEqual([
       'course_math_01',
       'course_eng_01',
-      'course_it',
       'course_computer_literacy_01',
       'course_logic',
     ]);
     expect(new Set(courses.map((course) => course.subject))).toEqual(
       new Set(['mathematics', 'english', 'it', 'logic'])
     );
+  });
+
+  it('does not load the retired programming course or its bundled content', async () => {
+    expect(await courseRepo.getCourseById('course_it')).toBeNull();
+    expect(await courseRepo.getSkillsByCourseId('course_it')).toEqual([]);
+    expect(await courseRepo.getPlacementQuestions('course_it')).toEqual([]);
+    expect(await lessonRepo.getBaseRoadmapNodes('course_it')).toEqual([]);
+    for (const id of ['lesson_it_starter', 'lesson_it_foundation_02', 'lesson_it_python_01', 'lesson_it_web_01']) {
+      expect(await lessonRepo.getLessonById(id)).toBeNull();
+    }
   });
 
   it('should return correct distinct skills for Mathematics and English', async () => {

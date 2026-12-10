@@ -77,7 +77,7 @@ Kunlik eslatma sozlamasi vebda ham shu hisobga tegishli.
 |---|---|---|
 | Matematika | Algebra, Tenglamalar, Funksiyalar, Grafiklar | 3 |
 | Ingliz tili | Vocabulary, Grammar, Listening, Reading | 3 |
-| IT & Kodlaş | Python, Veb dasturlaş | 2 |
+| Kompyuter savodxonligi | Windows, fayllar, internet, ofis, xavfsizlik | 62 |
 | Mantiq | Boşqotirmalar, Qonuniyatlar | 2 |
 
 Har bir fan uçun diagnostika savollari, yöl xaritasi va mustahkamlaş

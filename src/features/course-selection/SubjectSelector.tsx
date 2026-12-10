@@ -1,6 +1,6 @@
 import { translate as t } from '@/core/locales/useTranslation';
 import { useTranslation } from '@/core/locales/useTranslation';
-import { ArrowRight, BookOpen, Brain, Calculator, Check, Code2, Languages, Monitor, type LucideIcon } from 'lucide-react';
+import { ArrowRight, BookOpen, Brain, Calculator, Check, Languages, Monitor, type LucideIcon } from 'lucide-react';
 import type { Course } from '@/domain/entities/Course';
 import { Progress } from '@/presentation/components/Progress';
 import { SectionState } from '@/presentation/components/SectionState';
@@ -24,7 +24,7 @@ interface SubjectSelectorProps {
 const subjects: Record<Course['subject'], { icon: LucideIcon; tone: string; category: string }> = {
   mathematics: { icon: Calculator, tone: 'bg-sand text-brand-dark', get category() { return t('courses.science'); } },
   english: { icon: Languages, tone: 'bg-sand text-brand-dark', get category() { return t('courses.foreign'); } },
-  it: { icon: Code2, tone: 'bg-sand text-brand-dark', get category() { return t('shell.programming'); } },
+  it: { icon: Monitor, tone: 'bg-sand text-brand-dark', get category() { return t('shell.computerLiteracy'); } },
   logic: { icon: Brain, tone: 'bg-sand text-brand-dark', get category() { return t('shell.thinking'); } },
   other: { icon: BookOpen, tone: 'bg-sand text-brand-dark', get category() { return t('courses.general'); } },
 };

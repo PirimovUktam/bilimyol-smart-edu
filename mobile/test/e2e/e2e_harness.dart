@@ -27,7 +27,7 @@ class E2EConfig {
   static const List<String> allSubjectsUz = [
     'Matematika',
     'Ingliz tili',
-    'IT & Kodlaş',
+    'Kompyuter savodxonligi',
     'Mantiq',
   ];
 
@@ -798,27 +798,36 @@ Future<void> restartBilimYolApp(
   }
 }
 
+/// Scrolls until at least one matching widget exists, then brings its first match into view.
+Future<Finder> scrollIntoView(WidgetTester tester, Finder finder) async {
+  if (finder.evaluate().isEmpty) {
+    final verticalScrollable = find.byWidgetPredicate(
+      (w) => w is Scrollable && w.axisDirection == AxisDirection.down,
+    );
+    final scrollables = verticalScrollable.evaluate();
+    if (scrollables.isNotEmpty) {
+      final scrollable = find.byElementPredicate(
+        (element) => identical(element, scrollables.last),
+      );
+      for (var attempt = 0; attempt < 50 && finder.evaluate().isEmpty; attempt++) {
+        await tester.drag(scrollable, const Offset(0, -180));
+        await tester.pump(const Duration(milliseconds: 50));
+      }
+    }
+  }
+  expect(finder, findsWidgets);
+  final target = finder.first;
+  await tester.ensureVisible(target);
+  return target;
+}
+
 /// Finds a vertical scrollable if one exists, scrolls target into view, taps it, and settles.
 Future<void> scrollAndTap(
   WidgetTester tester,
   Finder finder, {
   bool settle = true,
 }) async {
-  if (finder.evaluate().isEmpty) {
-    final verticalScrollable = find.byWidgetPredicate(
-      (w) => w is Scrollable && w.axisDirection == AxisDirection.down,
-    );
-    if (verticalScrollable.evaluate().isNotEmpty) {
-      await tester.scrollUntilVisible(
-        finder,
-        180,
-        scrollable: verticalScrollable.last,
-      );
-    }
-  }
-  expect(finder, findsWidgets);
-  final target = finder.first;
-  await tester.ensureVisible(target);
+  final target = await scrollIntoView(tester, finder);
   if (settle) {
     await tester.pumpAndSettle();
   } else {
@@ -873,7 +882,7 @@ Future<void> enterDemoMode(WidgetTester tester) async {
   await tapAnyVisible(tester, L10nExpect.demoEntry);
 }
 
-/// Selects a course by exact Uzbek title (e.g. 'Matematika', 'Ingliz tili', 'IT & Kodlaş', 'Mantiq').
+/// Selects a course by its exact Uzbek title.
 Future<void> selectCourse(WidgetTester tester, String courseTitle) async {
   final courseFinder = find.text(courseTitle, findRichText: true);
   await scrollAndTap(tester, courseFinder);

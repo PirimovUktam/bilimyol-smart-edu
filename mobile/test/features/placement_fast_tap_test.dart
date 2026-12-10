@@ -109,7 +109,7 @@ void main() {
       addTearDown(container.dispose);
 
       final notifier = container.read(placementStateNotifierProvider.notifier);
-      await notifier.loadQuestions('course_it');
+      await notifier.loadQuestions('course_logic');
 
       // Answer until just before the final question
       while (container.read(placementStateNotifierProvider).questionNumber <
@@ -130,18 +130,18 @@ void main() {
       // Wait until getProfile() inside loadProfile() has been entered
       await repo.pausedEntered.future;
 
-      // Switch placement to course_logic mid-await
-      await notifier.loadQuestions('course_logic');
-      expect(container.read(placementStateNotifierProvider).courseId, 'course_logic');
+      // Switch placement to English mid-await.
+      await notifier.loadQuestions('course_eng_01');
+      expect(container.read(placementStateNotifierProvider).courseId, 'course_eng_01');
 
       // Release paused loadProfile()
       gate.complete();
       final completed = await submitFuture;
 
       expect(completed, isFalse);
-      expect(container.read(placementStateNotifierProvider).courseId, 'course_logic');
+      expect(container.read(placementStateNotifierProvider).courseId, 'course_eng_01');
       expect(container.read(placementStateNotifierProvider).result, isNull);
-      // Stale course_it completion must not trigger loadRoadmap
+      // Stale course_logic completion must not trigger loadRoadmap
       expect(container.read(roadmapStateNotifierProvider).valueOrNull, isNull);
     });
 
@@ -159,9 +159,9 @@ void main() {
       await container.read(courseStateNotifierProvider.notifier).init();
       await container
           .read(courseStateNotifierProvider.notifier)
-          .selectCourse('course_it');
+          .selectCourse('course_logic');
       final notifier = container.read(placementStateNotifierProvider.notifier);
-      await notifier.loadQuestions('course_it');
+      await notifier.loadQuestions('course_logic');
 
       while (container.read(placementStateNotifierProvider).questionNumber <
           container.read(placementStateNotifierProvider).totalQuestionsToAsk) {

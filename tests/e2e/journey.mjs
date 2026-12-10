@@ -86,7 +86,7 @@ try {
   await screenshot('kiriş-1440.png');
   await click('Namuna hisobi bilan kiriş');
   await heading('Özingizga mos fanni tanlang');
-  for (const course of [/Matematika/, /Ingliz tili/, /IT & Kodlaş/, /Mantiq/]) {
+  for (const course of [/Matematika/, /Ingliz tili/, /Kompyuter savodxonligi/, /Mantiq/]) {
     assert.equal(await main.getByRole('button', { name: new RegExp(course.source + ' fanini tanlaş') }).count(), 1);
   }
   const fresh = await browser.newPage({ storageState: await context.storageState() });
@@ -154,13 +154,13 @@ try {
   await heading('Boşlanğiç darslar');
   console.log('PASS welcome, one-tap subject choice, beginner instruction, contextual help and reading checkpoint');
 
-  await switchSubject(/IT & Kodlaş fanini tanlaş/);
+  await switchSubject(/Kompyuter savodxonligi fanini tanlaş/);
   await chooseLearningPlan('Mavzuni özim tanlayman');
   await click('Ta’lim yölini oçiş');
   await heading('Mening ta’lim yölim');
   await click('Boş sahifa', nav);
   await click('Davom etiş');
-  await heading(/Python/);
+  await heading('Kompyuter savodxonligi nima va nima uchun kerak?');
   assert.equal(await main.getByRole('heading', { name: 'Kvadratni oçiş' }).count(), 0);
   await click('Ta’lim yöliga qaytiş');
   await switchSubject(/Matematika fanini tanlaş/);

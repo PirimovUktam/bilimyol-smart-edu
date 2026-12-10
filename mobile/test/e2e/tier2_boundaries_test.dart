@@ -957,7 +957,7 @@ void main() {
             initialRoute: '/courses',
           );
 
-          await selectCourse(tester, 'IT & Kodlaş');
+          await selectCourse(tester, 'Mantiq');
           await openOptionalDiagnostic(tester);
           await completePlacement(tester, highAccuracy: true);
           await scrollAndTap(

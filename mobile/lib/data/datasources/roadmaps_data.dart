@@ -70,37 +70,5 @@ const Map<String, List<LearningPathNode>> seedRoadmapNodes = {
 
   'course_eng_01': [...a1RoadmapNodes, ...a2RoadmapNodes, ...b1RoadmapNodes],
 
-  'course_it': [
-    LearningPathNode(
-      id: 'node_it_python',
-      courseId: 'course_it',
-      skillId: 'skill_it_python',
-      title: 'Python asoslari',
-      description: 'Özgaruvçilar, ma’lumot turlari va oddiy algoritmlar.',
-      prerequisites: [],
-      requiredScore: 50,
-      status: NodeStatus.available,
-      isReinforcement: false,
-      targetLessonId: 'lesson_it_python_01',
-      estimatedMinutes: 15,
-      order: 1.0,
-    ),
-    LearningPathNode(
-      id: 'node_it_web',
-      courseId: 'course_it',
-      skillId: 'skill_it_web',
-      title: 'Veb sahifa tuzilişi',
-      description:
-          'HTML teglar, CSS uslublar va sahifa elementlarini joylaştiriş.',
-      prerequisites: ['node_it_python'],
-      requiredScore: 50,
-      status: NodeStatus.locked,
-      isReinforcement: false,
-      targetLessonId: 'lesson_it_web_01',
-      estimatedMinutes: 20,
-      order: 2.0,
-    ),
-  ],
-
   'course_logic': logicRoadmap,
 };

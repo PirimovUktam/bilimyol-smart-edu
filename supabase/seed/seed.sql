@@ -6,7 +6,6 @@ INSERT INTO public.courses (id, title, subject, description, icon_name, primary_
 VALUES
   ('course_math_01', 'Matematika', 'mathematics', 'Mantiqiy fikrlaş, masalalar va funksiyalarni çuqur mustahkamlaş kursi.', 'calculator', '#2563EB', '#3B82F6', 1420, true),
   ('course_eng_01', 'Ingliz tili', 'english', 'Luğat, grammatika, tinglab tuşuniş va öqiş könikmalarini rivojlantiriş.', 'headphones', '#14B8A6', '#0D9488', 1890, true),
-  ('course_it', 'IT & Kodlaş', 'it', 'Dasturlaş asoslari, algoritmlar va axborot texnologiyalari kursi.', 'code', '#06B6D4', '#0891B2', 980, true),
   ('course_logic', 'Mantiq', 'logic', 'Mantiqiy fikrlaş, deduksiya va intellektual boşqotirmalar.', 'brain', '#10B981', '#059669', 850, true)
 ON CONFLICT (id) DO UPDATE SET
   title = EXCLUDED.title,
@@ -25,8 +24,6 @@ VALUES
   ('skill_eng_listening', 'course_eng_01', 'Listening', 'ENG-LIST', 'Audio va suhbatlardagi asosiy ma’no va kalit sözlarni ilğaş.', 3, 'headphones'),
   ('skill_eng_reading', 'course_eng_01', 'Reading', 'ENG-READ', 'Matnni tahlil qiliş, asosiy ğoyani va detallarni topiş.', 4, 'chrome_reader_mode'),
 
-  ('skill_it_python', 'course_it', 'Python asoslari', 'IT-PY', 'Özgaruvçilar, ma’lumot turlari, şart operatorlari va sikllar.', 1, 'code'),
-  ('skill_it_web', 'course_it', 'Veb dasturlaş', 'IT-WEB', 'HTML struktura, CSS uslublar va sahifa elementlari bilan işlaş.', 2, 'public'),
 
   ('skill_logic_puzzles', 'course_logic', 'Mantiqiy boşqotirmalar', 'LOG-PUZ', 'Deduktiv xulosalar, şartli mulohazalar va mantiqiy jadvallar.', 1, 'psychology'),
   ('skill_logic_patterns', 'course_logic', 'Qonuniyatlar va ketma-ketliklar', 'LOG-PAT', 'Sonli va şakl qonuniyatlarini topiş, keyingi elementni aniqlaş.', 2, 'trending_up')
@@ -48,17 +45,6 @@ VALUES
   ('q_eng_p3', 'course_eng_01', 'skill_eng_listening', 'Audio context: "We decided to postpone the conference from Tuesday to Friday."', 'Speaker: "Due to schedule conflicts, the conference is postponed to Friday."', '["The conference is on Friday", "The conference is on Tuesday", "The conference is canceled", "The conference is next month"]'::jsonb, 0, 'hard', 'The speaker explicitly states the conference was moved to Friday.', NULL, true),
   ('q_eng_p4', 'course_eng_01', 'skill_eng_reading', 'Read the sentence: "Renewable energy sources are becoming more cost-effective each year."', 'What is the main idea?', '["Clean energy is getting cheaper to produce", "Fossil fuels are disappearing", "Renewable energy is too expensive", "Solar panels are rare"]'::jsonb, 0, 'medium', '"Cost-effective" directly relates to getting cheaper and more affordable.', NULL, true),
   ('q_eng_p5', 'course_eng_01', 'skill_eng_listening', 'Audio context: "Please submit your homework before midnight, not tomorrow morning."', 'Speaker: "Remember, the deadline is tonight before 12:00 AM."', '["Before 12:00 AM tonight", "Tomorrow morning", "Next week", "Any time tomorrow"]'::jsonb, 0, 'hard', 'The speaker emphasizes the deadline is tonight before midnight.', NULL, true),
-
-  -- IT & CODING placement bank (2+ per skill)
-  ('q_it_py_01', 'course_it', 'skill_it_python', 'Python’da özgaruvçi e’lon qilişning töğri usuli qaysi?', NULL, '["x = 10", "int x = 10", "var x = 10", "let x = 10"]'::jsonb, 0, 'easy', 'Python’da özgaruvçi turini oldindan yoziş şart emas — `x = 10` deb yoziladi.', NULL, true),
-  ('q_it_py_02', 'course_it', 'skill_it_python', 'Quyidagi kodning natijasi nima? `print(3 * "ab")`', NULL, '["ababab", "ab3", "3ab", "33ab"]'::jsonb, 0, 'easy', 'Python’da satrni songa köpaytiriş uni takrorlaydi: 3 * "ab" = "ababab".', NULL, true),
-  ('q_it_py_03', 'course_it', 'skill_it_python', '`range(5)` qanday qiymatlar ketma-ketligini hosil qiladi?', NULL, '["0,1,2,3,4", "1,2,3,4,5", "0,1,2,3,4,5", "5,4,3,2,1"]'::jsonb, 0, 'medium', '`range(5)` 0 dan 4 gaça (5 kirmaydi) sonlar ketma-ketligini beradi.', NULL, true),
-  ('q_it_py_04', 'course_it', 'skill_it_python', 'Quyidagi `for` sikli neça marta işlaydi? `for i in range(3):`', NULL, '["3 marta", "2 marta", "4 marta", "Çeksiz"]'::jsonb, 0, 'medium', '`range(3)` → 0,1,2 — ya’ni 3 marta takrorlanadi.', NULL, true),
-
-  ('q_it_web_01', 'course_it', 'skill_it_web', 'HTML’da eng katta sarlavha teği qaysi?', NULL, '["<h1>", "<h6>", "<head>", "<title>"]'::jsonb, 0, 'easy', '`<h1>` — eng yuqori darajadagi (eng katta) sarlavha teği.', NULL, true),
-  ('q_it_web_02', 'course_it', 'skill_it_web', 'Matn rangini özgartiruvçi CSS xossasi qaysi?', NULL, '["color", "font-color", "text-color", "background"]'::jsonb, 0, 'easy', 'CSS’da matn rangi `color` xossasi bilan belgilanadi.', NULL, true),
-  ('q_it_web_03', 'course_it', 'skill_it_web', 'Giperhavola (link) yaratiş uçun qaysi HTML teği işlatiladi?', NULL, '["<a>", "<link>", "<href>", "<url>"]'::jsonb, 0, 'medium', '`<a href="...">` teği giperhavola yaratadi.', NULL, true),
-  ('q_it_web_04', 'course_it', 'skill_it_web', 'Elementga öng tomondan 20px masofa beruvçi CSS xossasi qaysi?', NULL, '["margin-right: 20px", "padding-right: 20px", "right: 20px", "spacing-right: 20px"]'::jsonb, 0, 'medium', 'Taşqi masofa `margin` bilan beriladi: `margin-right`.', NULL, true),
 
   -- LOGIC placement bank
   ('q_logic_puz_01', 'course_logic', 'skill_logic_puzzles', 'Barça quşlar uçadi. Çumçu quş. Xulosa nima?', NULL, '["Çumçu uçadi", "Çumçu uça olmaydi", "Xulosa çiqarib bölmaydi", "Barça quşlar çumçu"]'::jsonb, 0, 'easy', 'Deduktiv xulosa: barça quşlar uçsa va çumçu quş bölsa, çumçu ham uçadi.', NULL, true),
@@ -86,10 +72,6 @@ VALUES
   ('node_eng_gram', 'course_eng_01', 'skill_eng_grammar', 'Grammar', 'Şart ergaş gaplar va murakkab tuzilmalar.', '["node_eng_vocab"]'::jsonb, 50, false, NULL, 20, 2.0, true),
   ('node_eng_list', 'course_eng_01', 'skill_eng_listening', 'Listening', 'Audio xabarlar va vaqt körsatkiçlarini farqlaş.', '["node_eng_gram"]'::jsonb, 50, false, 'lesson_eng_listening_01', 12, 3.0, true),
   ('node_eng_read', 'course_eng_01', 'skill_eng_reading', 'Reading', 'Matnni tahlil qiliş va xulosa çiqariş.', '["node_eng_list"]'::jsonb, 70, false, NULL, 25, 4.0, true),
-
-  -- IT & CODING path
-  ('node_it_python', 'course_it', 'skill_it_python', 'Python asoslari', 'Özgaruvçilar, ma’lumot turlari va oddiy algoritmlar.', '[]'::jsonb, 50, false, 'lesson_it_python_01', 15, 1.0, true),
-  ('node_it_web', 'course_it', 'skill_it_web', 'Veb sahifa tuzilişi', 'HTML teglar, CSS uslublar va sahifa elementlarini joylaştiriş.', '["node_it_python"]'::jsonb, 50, false, 'lesson_it_web_01', 20, 2.0, true),
 
   -- LOGIC path
   ('node_logic_puzzles', 'course_logic', 'skill_logic_puzzles', 'Mantiqiy boşqotirmalar', 'Deduktiv xulosalar va şartli mulohazalarni yeçiş.', '[]'::jsonb, 50, false, 'lesson_logic_puzzles_01', 15, 1.0, true),

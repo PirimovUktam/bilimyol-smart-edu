@@ -30,9 +30,11 @@ try {
   await heading('Xuş kelibsiz!');
   await click('Namuna hisobi bilan kiriş');
   await heading('Özingizga mos fanni tanlang');
+  assert.equal(await main.getByRole('button', { name: /IT & Kodlaş fanini/ }).count(), 0, 'The retired course must not appear in the catalog.');
   await click(/Kompyuter savodxonligi fanini tanlaş/);
-  await page.getByRole('radio', { name: /Dars bilan boşlaş/ }).check();
-  await click(/Birinçi darsni boşlaş/);
+  const startFirstLesson = main.getByRole('button', { name: 'Birinçi darsni boşlaş', exact: true });
+  assert.equal(await startFirstLesson.isEnabled(), true, 'A new learner should have the guided first-lesson route selected by default.');
+  await startFirstLesson.click();
   await heading('Kompyuter savodxonligi nima va nima uchun kerak?');
   await main.locator('summary').filter({ hasText: 'Dars manbalari' }).click();
   assert.ok(await main.locator('a[href^="https://"]').count() > 0, 'Lesson sources should be visible as usable references.');

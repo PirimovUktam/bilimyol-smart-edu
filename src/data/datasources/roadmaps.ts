@@ -68,39 +68,5 @@ export const SEED_ROADMAP_NODES: Record<string, LearningPathNode[]> = {
 
   course_eng_01: ENGLISH_ALL_ROADMAP_NODES,
 
-  // =========================================================================
-  // IT & CODING — adaptive learning path
-  // =========================================================================
-  course_it: [
-    {
-      id: 'node_it_python',
-      courseId: 'course_it',
-      skillId: 'skill_it_python',
-      title: 'Python asoslari',
-      description: 'Özgaruvçilar, ma’lumot turlari va oddiy algoritmlar.',
-      prerequisites: [],
-      requiredScore: 50,
-      status: 'available',
-      isReinforcement: false,
-      targetLessonId: 'lesson_it_python_01',
-      estimatedMinutes: 15,
-      order: 1,
-    },
-    {
-      id: 'node_it_web',
-      courseId: 'course_it',
-      skillId: 'skill_it_web',
-      title: 'Veb sahifa tuzilişi',
-      description: 'HTML teglar, CSS uslublar va sahifa elementlarini joylaştiriş.',
-      prerequisites: ['node_it_python'],
-      requiredScore: 50,
-      status: 'locked',
-      isReinforcement: false,
-      targetLessonId: 'lesson_it_web_01',
-      estimatedMinutes: 20,
-      order: 2,
-    },
-  ],
-
   course_logic: logic.roadmap as LearningPathNode[],
 };

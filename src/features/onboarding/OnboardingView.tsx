@@ -41,7 +41,8 @@ export function OnboardingView({ onComplete, onBack, editing = false }: {
   const saving = useRef(false);
   const courseId = course?.id;
   const savedLevel = courseId ? profile?.courseLevels?.[courseId] : undefined;
-  const start = choice ?? (savedLevel ? savedLevel === 'beginner' ? 'guided' : 'map' : null);
+  const start = choice ?? (savedLevel ? savedLevel === 'beginner' ? 'guided' : 'map'
+    : courseId === 'course_computer_literacy_01' ? 'guided' : null);
   const diagnostic = start === 'diagnostic';
   const entryLevels = { guided: 'beginner', diagnostic: savedLevel ?? 'beginner',
     map: savedLevel === 'advanced' ? 'advanced' : 'intermediate' } as const;

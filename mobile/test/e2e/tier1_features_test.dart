@@ -480,9 +480,7 @@ void main() {
 
         for (final subject in E2EConfig.allSubjectsUz) {
           final finder = find.textContaining(subject, findRichText: true);
-          if (finder.evaluate().isEmpty) {
-            await tester.scrollUntilVisible(finder, 180);
-          }
+          await scrollIntoView(tester, finder);
           expect(finder, findsWidgets, reason: 'Missing subject: $subject');
         }
         recorder.expectClean();
@@ -522,7 +520,7 @@ void main() {
         recorder.expectClean();
       });
 
-      testWidgets('T1.21 selecting IT & Kodlaş opens onboarding', (
+      testWidgets('T1.21 selecting Kompyuter savodxonligi starts its first lesson', (
         tester,
       ) async {
         final recorder = await pumpBilimYolApp(
@@ -531,9 +529,22 @@ void main() {
           initialRoute: '/courses',
         );
 
-        await selectCourse(tester, 'IT & Kodlaş');
+        await selectCourse(tester, 'Kompyuter savodxonligi');
         expect(
           find.textContaining('Birinçi qadamingizni tanlang', findRichText: true),
+          findsOneWidget,
+        );
+        expect(find.textContaining('Dars bilan boşlaş', findRichText: true), findsOneWidget);
+        expect(find.textContaining('Birinçi darsni boşlaş', findRichText: true), findsOneWidget);
+        await scrollAndTap(
+          tester,
+          find.textContaining('Birinçi darsni boşlaş', findRichText: true),
+        );
+        expect(
+          find.textContaining(
+            'Kompyuter savodxonligi nima va nima uchun kerak?',
+            findRichText: true,
+          ),
           findsOneWidget,
         );
         recorder.expectClean();
@@ -822,7 +833,7 @@ void main() {
             initialRoute: '/courses',
           );
 
-          await selectCourse(tester, 'IT & Kodlaş');
+          await selectCourse(tester, 'Matematika');
           await openOptionalDiagnostic(tester);
           await completePlacement(tester, highAccuracy: true);
 
@@ -831,7 +842,7 @@ void main() {
             findsOneWidget,
           );
           expect(
-            find.textContaining('4 / 4', findRichText: true),
+            find.textContaining('8 / 8', findRichText: true),
             findsOneWidget,
           );
           expect(
@@ -878,7 +889,7 @@ void main() {
             initialRoute: '/courses',
           );
 
-          await selectCourse(tester, 'Mantiq');
+          await selectCourse(tester, 'Matematika');
           await openOptionalDiagnostic(tester);
           await completePlacement(tester, highAccuracy: false);
 
@@ -890,7 +901,7 @@ void main() {
             ),
           );
           expect(
-            find.textContaining('Savol 1 / 4', findRichText: true),
+            find.textContaining('Savol 1 / 8', findRichText: true),
             findsOneWidget,
           );
           recorder.expectClean();
@@ -1451,7 +1462,7 @@ void main() {
         expect(searchField, findsWidgets);
         await tester.ensureVisible(searchField.first);
         await tester.pumpAndSettle();
-        await tester.enterText(searchField.first, 'Kodlaş');
+        await tester.enterText(searchField.first, 'Kompyuter');
         await tester.pumpAndSettle();
 
         expect(
@@ -1475,11 +1486,11 @@ void main() {
           ),
           findsNothing,
         );
-        final itCardText = find.descendant(
+        final computerCardText = find.descendant(
           of: find.byType(AppCard),
-          matching: find.textContaining('IT & Kodlaş', findRichText: true),
+          matching: find.textContaining('Kompyuter savodxonligi', findRichText: true),
         );
-        expect(itCardText, findsWidgets);
+        expect(computerCardText, findsWidgets);
         recorder.expectClean();
       });
 
@@ -1588,7 +1599,7 @@ void main() {
             initialRoute: '/courses',
           );
 
-          await selectCourse(tester, 'IT & Kodlaş');
+          await selectCourse(tester, 'Matematika');
           await scrollAndTap(
             tester,
             find.textContaining('Dars bilan boşlaş', findRichText: true),
