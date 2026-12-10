@@ -228,7 +228,7 @@ try {
   // Per FIX-P0-28 (bilimyol_private.submit_answer_attempt; resolve_mistake_context
   // backs diagnose_mistake), the 1st wrong attempt on a math-pilot item withholds
   // correctOption and returns a guidance hint.
-  await waitFor(main.getByText('Ishlangan misolni ko‘rib chiqing va qayta urinib ko‘ring.', { exact: true }));
+  await waitFor(main.getByText('Işlangan misolni körib çiqing va qayta urinib köring.', { exact: true }));
   assert.equal(
     await main.getByText(/Töğri javob:/).count(),
     0,

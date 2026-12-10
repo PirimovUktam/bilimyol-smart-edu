@@ -127,8 +127,11 @@ try {
   await page.getByRole('button', { name: /Matematika fanini tanlaş/ }).click();
   await page.getByRole('heading', { name: /Örganiş rejangiz/ }).waitFor({ state: 'visible' });
 
-  const detailsCount = await page.locator('details').count();
-  assert(detailsCount === 0, `FIX-P3-01: Onboarding Goal/Daily Time must be expanded without <details>, got ${detailsCount}`);
+  const wrappedControls = await page
+    .locator('details')
+    .filter({ has: page.locator('#start-goal, #start-minutes') })
+    .count();
+  assert(wrappedControls === 0, `FIX-P3-01: Onboarding Goal/Daily Time must be expanded without <details>, got ${wrappedControls}`);
   const goalBox = await page.locator('#start-goal').boundingBox();
   const minutesBox = await page.locator('#start-minutes').boundingBox();
   assert(goalBox && goalBox.height >= 44, `Onboarding #start-goal height must be >= 44px, got ${JSON.stringify(goalBox)}`);

@@ -244,8 +244,9 @@ describe('W6-B1 FIX-P1-43: Test & CI blind-spot elimination', () => {
     expect(supabaseE2e).not.toContain('Test Banki (');
     expect(job).toContain('hostaddr');
     expect(job).toContain('${E2E_SUPABASE_URL%/}/auth/v1/signup');
-    expect(supabaseE2e).toContain('Ishlangan misolni ko‘rib chiqing va qayta urinib ko‘ring.');
+    expect(supabaseE2e).toContain('Işlangan misolni körib çiqing va qayta urinib köring.');
     expect(supabaseE2e).not.toContain("getByText('To‘g‘ri javob: 7'");
+    expect(supabaseE2e).not.toContain("getByText('Töğri javob: 7'");
     expect(supabaseE2e).toContain('bilimyol_private.submit_answer_attempt');
     expect(supabaseE2e).toContain('initialTutorResponse.status()');
     expect(supabaseE2e).toContain('retryTutorResponse.status()');
