@@ -1,4 +1,4 @@
-enum SubjectType { mathematics, english, it, logic }
+enum SubjectType { mathematics, english, it, logic, other }
 
 class Course {
   final String id;
@@ -30,7 +30,7 @@ class Course {
     required this.lessons,
     this.starterLessonId,
     this.foundationLessonIds = const [],
-    this.totalStudentsEstimate = 1000,
+    this.totalStudentsEstimate = 0,
   });
 
   String localizedTitle(String uiLocale) {

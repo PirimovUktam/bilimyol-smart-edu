@@ -126,6 +126,22 @@ export async function createEnglishE2EContext(browser, options = {}) {
   };
 }
 
+/**
+ * Resolves which entry screen the SPA settled on after navigation. The app renders
+ * client-side after `domcontentloaded`, so an instant `isVisible()` probe races the
+ * first paint; wait until one of the known entry states is actually visible.
+ */
+async function waitForEntryState(page, states, timeout = 15000) {
+  const deadline = Date.now() + timeout;
+  while (Date.now() < deadline) {
+    for (const [name, locator] of Object.entries(states)) {
+      if (await locator.first().isVisible().catch(() => false)) return name;
+    }
+    await page.waitForTimeout(100);
+  }
+  throw new Error(`launchDemoSession: none of the entry states became visible: ${Object.keys(states).join(', ')}`);
+}
+
 export async function launchDemoSession(page, baseUrl) {
   await page.goto(baseUrl, { waitUntil: 'domcontentloaded', timeout: 15000 });
   const main = page.getByRole('main');
@@ -133,27 +149,31 @@ export async function launchDemoSession(page, baseUrl) {
   const skipTourBtn = main.getByRole('button', {
     name: /Ötkazib yuboriş|Пропустить/i,
   });
-  if (await skipTourBtn.first().isVisible().catch(() => false)) {
-    await skipTourBtn.first().click();
-  }
-
+  const welcomeLoginBtn = main.getByRole('button', { name: /^(Kiriş|Войти)$/i });
   const demoBtn = page.getByRole('button', {
     name: /Namuna hisobi bilan kiriş|Войти в деморежим/i,
   });
-
   const postAuthHeading = main.getByRole('heading', {
     name: /Özingizga mos fanni tanlang|Выберите подходящий предмет|Assalomu alaykum|Здравствуйте/i,
   });
 
-  const demoVisible = await demoBtn.first().isVisible().catch(() => false);
-  if (demoVisible) {
+  // Current first-run flow: product tour -> welcome (Kirish) -> login (demo button) -> course selection.
+  let state = await waitForEntryState(page, {
+    workspace: postAuthHeading,
+    demo: demoBtn,
+    tour: skipTourBtn,
+    welcome: welcomeLoginBtn,
+  });
+  if (state === 'tour') {
+    await skipTourBtn.first().click();
+    state = await waitForEntryState(page, { workspace: postAuthHeading, demo: demoBtn, welcome: welcomeLoginBtn });
+  }
+  if (state === 'welcome') {
+    await welcomeLoginBtn.first().click();
+    state = await waitForEntryState(page, { workspace: postAuthHeading, demo: demoBtn });
+  }
+  if (state === 'demo') {
     await demoBtn.first().click();
-  } else {
-    const alreadyInWorkspace = await postAuthHeading.first().isVisible().catch(() => false);
-    if (!alreadyInWorkspace) {
-      await demoBtn.first().waitFor({ state: 'visible' });
-      await demoBtn.first().click();
-    }
   }
 
   await postAuthHeading.first().waitFor({ state: 'visible' });

@@ -1,14 +1,34 @@
 {
   "id": "/",
-  "name": "BilimYöl Smart Edu",
+  "name": "BilimYöl Smart Edu — Şaxsiylaştirilgan Ta'lim Platformasi",
   "short_name": "BilimYöl",
+  "description": "AI yordamida şaxsiylaştirilgan ta'lim: diagnostika, adaptiv yöl, interaktiv darslar va Yölçi AI mentori.",
+  "lang": "uz",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#f7f7f2",
-  "theme_color": "#f7f7f2",
+  "orientation": "portrait-primary",
+  "background_color": "#F5F6FC",
+  "theme_color": "#4F46E5",
+  "categories": ["education"],
   "icons": [
-    { "src": "/images/bilimyol-icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "/images/bilimyol-icon-512.png", "sizes": "512x512", "type": "image/png" }
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
   ]
 }

@@ -398,12 +398,29 @@ class QuestionAnswerPair {
 /// Opaque-box oracle mapping question text snippets to known correct & wrong options
 /// (permits deterministic placement & lesson answers despite option permutation).
 const Map<String, QuestionAnswerPair> placementAnswerOracle = {
-  // Math
+  // Math (synced canonical Web/Mobile/SQL bank + legacy entries)
   '(a + 3)²': QuestionAnswerPair(correct: 'a² + 6a + 9', wrong: 'a² + 9'),
   'x² - 25': QuestionAnswerPair(correct: '(x - 5)(x + 5)', wrong: '(x - 5)²'),
+  '(2x - 3)(x + 4)': QuestionAnswerPair(
+    correct: '2x² + 5x - 12',
+    wrong: '2x² - 12',
+  ),
+  '(3a - 2b)²': QuestionAnswerPair(
+    correct: '9a² - 12ab + 4b²',
+    wrong: '9a² - 4b²',
+  ),
+  '2a² - 3ab + b²': QuestionAnswerPair(correct: '40', wrong: '28'),
   '(2x - 3y)²': QuestionAnswerPair(correct: '-24xy', wrong: '0'),
   '(x² - 9) / (x - 3)': QuestionAnswerPair(correct: 'x + 3', wrong: 'x - 3'),
   'a + b = 7 va ab = 10': QuestionAnswerPair(correct: '29', wrong: '49'),
+  '3x - 5 = 16': QuestionAnswerPair(correct: 'x = 7', wrong: 'x = 5'),
+  '4(x - 2) = 2x + 6': QuestionAnswerPair(correct: 'x = 7', wrong: 'x = 5'),
+  'x² - 7x + 12 = 0': QuestionAnswerPair(
+    correct: 'x₁ = 3, x₂ = 4',
+    wrong: 'x₁ = -3, x₂ = -4',
+  ),
+  '2x² - 8 = 0': QuestionAnswerPair(correct: 'x = ±2', wrong: 'x = 2'),
+  '2x² - 5x + 3 = 0': QuestionAnswerPair(correct: 'D = 1', wrong: 'D = 49'),
   '3x - 7 = 14': QuestionAnswerPair(correct: 'x = 7', wrong: 'x = 21'),
   '5(x - 2) = 3x + 4': QuestionAnswerPair(correct: 'x = 7', wrong: 'x = 3'),
   'x² - 5x + 6 = 0': QuestionAnswerPair(
@@ -418,16 +435,37 @@ const Map<String, QuestionAnswerPair> placementAnswerOracle = {
     correct: 'Haqiqiy ildizi yöq (D < 0)',
     wrong: '2 ta turli ildiz',
   ),
+  'f(x) = 2x + 3 bölsa': QuestionAnswerPair(correct: '11', wrong: '8'),
   'f(x) = 2x + 3 berilgan': QuestionAnswerPair(correct: '11', wrong: '8'),
   'f(x) = 6 / (x - 4)': QuestionAnswerPair(correct: 'x ≠ 4', wrong: 'x > 4'),
+  'qaysi x da f(x) = 13': QuestionAnswerPair(correct: 'x = 6', wrong: 'x = 5'),
   'f(x) = 3x - 5 bölsa': QuestionAnswerPair(correct: 'x = 7', wrong: 'x = 5'),
   'f(x) = x² - 4x + 1 bölsa': QuestionAnswerPair(correct: '-2', wrong: '4'),
+  'f(x) = 5 - 2x bölsa': QuestionAnswerPair(correct: '11', wrong: '-1'),
+  'f(g(2))': QuestionAnswerPair(correct: '9', wrong: '16'),
   'f(g(3))': QuestionAnswerPair(correct: '19', wrong: '49'),
+  'f(0) = 4 va f(2) = 10': QuestionAnswerPair(correct: 'k = 3', wrong: 'k = 2'),
   'f(x) = 4x - 7': QuestionAnswerPair(
     correct: '(x + 7) / 4',
     wrong: '(x - 7) / 4',
   ),
   'y = 2x - 4': QuestionAnswerPair(correct: '(0, -4)', wrong: '(2, 0)'),
+  'y = 3x - 6 funksiyaning noli': QuestionAnswerPair(
+    correct: '(2, 0)',
+    wrong: '(0, -6)',
+  ),
+  'koordinatalar boşidan (0, 0) ötadi': QuestionAnswerPair(
+    correct: 'y = 5x',
+    wrong: 'y = 5x + 2',
+  ),
+  'y = -2x + 5 funksiya grafigi': QuestionAnswerPair(
+    correct: 'k < 0 bölgani uçun funksiya kamayuvçi',
+    wrong: 'k > 0 bölgani uçun funksiya ösuvçi',
+  ),
+  'y = x² - 4 parabolaning uçi': QuestionAnswerPair(
+    correct: '(0, -4)',
+    wrong: '(2, 0)',
+  ),
   'y = -3x + 6': QuestionAnswerPair(correct: '(2, 0)', wrong: '(0, 6)'),
   'k > 0 va b < 0': QuestionAnswerPair(
     correct: 'I, III, IV çoraklar',
@@ -534,7 +572,7 @@ const Map<String, QuestionAnswerPair> placementAnswerOracle = {
     correct: 'x = 10',
     wrong: 'int x = 10',
   ),
-  'print(3 * "ab")': QuestionAnswerPair(correct: '"ababab"', wrong: '"ab3"'),
+  'print(3 * "ab")': QuestionAnswerPair(correct: 'ababab', wrong: 'ab3'),
   'range(5)': QuestionAnswerPair(correct: '0,1,2,3,4', wrong: '1,2,3,4,5'),
   'range(3)': QuestionAnswerPair(correct: '3 marta', wrong: '2 marta'),
   'eng katta sarlavha': QuestionAnswerPair(correct: '<h1>', wrong: '<h6>'),
@@ -547,8 +585,17 @@ const Map<String, QuestionAnswerPair> placementAnswerOracle = {
     correct: 'margin-right: 20px',
     wrong: 'padding-right: 20px',
   ),
+  'sum(n for n in [2, 3, 4]': QuestionAnswerPair(correct: '6', wrong: '9'),
+  '<label for="email">': QuestionAnswerPair(
+    correct: '<input id="email">',
+    wrong: '<input name="email">',
+  ),
 
   // Logic
+  'Barça quşlarning pati bor': QuestionAnswerPair(
+    correct: 'Çumçuqning pati bor',
+    wrong: 'Çumçuqning pati yöq',
+  ),
   'Barça quşlar uçadi': QuestionAnswerPair(
     correct: 'Çumçu uçadi',
     wrong: 'Çumçu uça olmaydi',
@@ -565,7 +612,7 @@ const Map<String, QuestionAnswerPair> placementAnswerOracle = {
   '3, 6, 12, 24': QuestionAnswerPair(correct: '48', wrong: '36'),
   '5, 9, 17, 33': QuestionAnswerPair(correct: '65', wrong: '49'),
   '1, 4, 9, 16, 25': QuestionAnswerPair(correct: '36', wrong: '30'),
-  '2, 3, 5, 9, 17': QuestionAnswerPair(correct: '33', wrong: '26'),
+  '1, 2, 6, 24, 120': QuestionAnswerPair(correct: '720', wrong: '240'),
 };
 
 /// Opaque-box oracle for interactive lessons & reinforcement exercises.
@@ -599,19 +646,41 @@ const Map<String, QuestionAnswerPair> lessonAnswerOracle = {
       QuestionAnswerPair(correct: 'C', wrong: 'A'),
   '«Derazani oçing» qaysi turga kiradi?':
       QuestionAnswerPair(correct: 'A', wrong: 'B'),
+  'Qaysi gap rost mulohaza': QuestionAnswerPair(
+    correct: '4 + 1 = 5',
+    wrong: '4 + 1 = 7',
+  ),
+  'Qaysi gap savol': QuestionAnswerPair(
+    correct: 'Bugun qaysi kun?',
+    wrong: 'Bir kunda 24 soat bor.',
+  ),
+  '«2 + 2 = 4» rost': QuestionAnswerPair(correct: 'Yolğon', wrong: 'Rost'),
 
-  // Curated roadmap lessons & reinforcements
+  // Curated roadmap lessons & reinforcements (synced across Canonical/Web/Mobile/SQL)
   '(x + 2)² yoyilmasida': QuestionAnswerPair(correct: '4', wrong: '2'),
+  '(x − 3)(x + 3) köpaytmani oçing': QuestionAnswerPair(
+    correct: 'x² − 9',
+    wrong: 'x² − 6x + 9',
+  ),
   '(x − 5)² ni oçing': QuestionAnswerPair(
     correct: 'x² − 10x + 25',
     wrong: 'x² − 25',
   ),
   '5x − 4 = 16': QuestionAnswerPair(correct: '4', wrong: '3'),
   '3x + 8 = −4': QuestionAnswerPair(correct: '−4', wrong: '4'),
+  'f(4) ni toping': QuestionAnswerPair(correct: '11', wrong: '8'),
   'f(4) qiymati qança': QuestionAnswerPair(correct: '11', wrong: '8'),
   'Agar x = 2 bölsa, f(x) neçaga teng': QuestionAnswerPair(
     correct: '8',
     wrong: '6',
+  ),
+  '5 - 2x = 1 tenglamani yeçing': QuestionAnswerPair(
+    correct: 'x = 2',
+    wrong: 'x = -2',
+  ),
+  'f(x) = 4x + 1 berilgan': QuestionAnswerPair(
+    correct: 'x = 3',
+    wrong: 'x = 4',
   ),
   'f(3) qiymatini hisoblang': QuestionAnswerPair(correct: '-2', wrong: '4'),
   'f(4) ning qiymati qança': QuestionAnswerPair(correct: '11', wrong: '19'),
@@ -619,40 +688,37 @@ const Map<String, QuestionAnswerPair> lessonAnswerOracle = {
     correct: '(2, 0)',
     wrong: '(0, 6)',
   ),
-  'y = 4x - 8 çiziği Ox öqini': QuestionAnswerPair(
+  'y = 3x - 6 funksiyaning Ox öqi': QuestionAnswerPair(
     correct: '(2, 0)',
-    wrong: '(0, -8)',
+    wrong: '(0, -6)',
+  ),
+  'y = 4x - 7 funksiyasi Oy o‘qini': QuestionAnswerPair(
+    correct: '(0, -7)',
+    wrong: '(7, 0)',
+  ),
+  'y = 2x - 4 funksiyasi Oy o‘qini': QuestionAnswerPair(
+    correct: '(0, -4)',
+    wrong: '(2, 0)',
   ),
   'ma’ruza soat neçada boşlanadi': QuestionAnswerPair(
     correct: '15:15 (quarter past three)',
     wrong: '15:30 (half past three)',
   ),
   'Half past four': QuestionAnswerPair(correct: '16:30', wrong: '16:15'),
-  'closest synonym for the word "Crucial"': QuestionAnswerPair(
-    correct: 'Extremely important',
-    wrong: 'Very easy',
-  ),
   'If she studies hard': QuestionAnswerPair(
     correct: 'will pass',
     wrong: 'passed',
   ),
-  'n = 7 * 3': QuestionAnswerPair(correct: '21', wrong: '73'),
-  'print(10 // 3)': QuestionAnswerPair(correct: '3', wrong: '3.333'),
-  'Giperhavola (link) uçun qaysi HTML': QuestionAnswerPair(
-    correct: '<a>',
-    wrong: '<link>',
+  'çiroq yoqilgan bölsa, xona yoruğ': QuestionAnswerPair(
+    correct: 'Xulosa uçun ma’lumot yetarli emas',
+    wrong: 'U albatta yoqilgan',
   ),
-  'matn rangini özgartiruvçi CSS': QuestionAnswerPair(
-    correct: 'color',
-    wrong: 'font-color',
+  '«Agar A bo‘lsa, B» rost va A rost': QuestionAnswerPair(
+    correct: 'B rost',
+    wrong: 'B yolg‘on',
   ),
-  'Barça quşlar uçadi. Çumçu quş.': QuestionAnswerPair(
-    correct: 'Çumçu uçadi',
-    wrong: 'Çumçu uça olmaydi',
-  ),
-  'Ali > Vali, Vali > Olim': QuestionAnswerPair(correct: 'Olim', wrong: 'Vali'),
-  '5, 9, 17, 33, ...': QuestionAnswerPair(correct: '65', wrong: '49'),
-  '1, 4, 9, 16, 25, ...': QuestionAnswerPair(correct: '36', wrong: '30'),
+  '4, 7, 11, 16, 22, ...': QuestionAnswerPair(correct: '29', wrong: '27'),
+  '3, 6, 12, 24, 48, ...': QuestionAnswerPair(correct: '96', wrong: '72'),
 };
 
 /// Configures viewport, text scale, platform brightness, reduced motion,
@@ -1018,26 +1084,54 @@ Future<void> completePlacement(
 
 /// Advances through non-quiz steps of the open lesson, selects the correct or wrong
 /// quiz option via [lessonAnswerOracle], and taps 'TEKŞIRIŞ'.
+/// When [correct] is true and [dismissCompletionModal] is true, confirms the
+/// completion modal CTA ('Yöl xaritasiga qaytiş' / 'Вернуться к карте пути')
+/// if displayed so the app navigates to `/roadmap`.
 Future<void> submitLessonQuiz(
   WidgetTester tester, {
   required bool correct,
+  bool dismissCompletionModal = true,
 }) async {
+  Future<void> maybeDismissCompletionDialog() async {
+    if (!correct || !dismissCompletionModal) return;
+    final dialog = find.byType(AlertDialog);
+    if (dialog.evaluate().isEmpty) return;
+    final uzCta = find.descendant(
+      of: dialog,
+      matching: find.textContaining('Yöl xaritasiga qaytiş', findRichText: true),
+    );
+    final ruCta = find.descendant(
+      of: dialog,
+      matching: find.textContaining('Вернуться к карте пути', findRichText: true),
+    );
+    final cta = uzCta.evaluate().isNotEmpty ? uzCta : ruCta;
+    if (cta.evaluate().isNotEmpty) {
+      await scrollAndTap(tester, cta.first);
+    }
+  }
+
   for (var i = 0; i < 6; i++) {
     final checkBtn = find.textContaining('TEKŞIRIŞ', findRichText: true);
     if (checkBtn.evaluate().isNotEmpty) {
       final freeTextFinder = find.byKey(const Key('free_text_answer_input'));
       if (freeTextFinder.evaluate().isNotEmpty) {
-        final isSamIntro = find
-            .textContaining('Sam', findRichText: true)
-            .evaluate()
-            .isNotEmpty;
-        final textValue = isSamIntro
-            ? (correct ? 'My name is Sam' : 'Sam')
-            : (correct ? 'am' : 'wrong');
+        String textValue;
+        if (find.textContaining('Sam', findRichText: true).evaluate().isNotEmpty) {
+          textValue = correct ? 'My name is Sam' : 'Sam';
+        } else if (find.textContaining('5x − 4 = 16', findRichText: true).evaluate().isNotEmpty) {
+          textValue = correct ? '4' : '99';
+        } else if (find.textContaining('int("12") + 6', findRichText: true).evaluate().isNotEmpty) {
+          textValue = correct ? '18' : '126';
+        } else if (find.textContaining('4, 7, 11, 16, 22', findRichText: true).evaluate().isNotEmpty) {
+          textValue = correct ? '29' : '27';
+        } else {
+          textValue = correct ? 'am' : 'wrong';
+        }
         await tester.ensureVisible(freeTextFinder);
         await tester.enterText(freeTextFinder, textValue);
         await tester.pumpAndSettle();
         await scrollAndTap(tester, checkBtn);
+        await maybeDismissCompletionDialog();
         return;
       }
 
@@ -1059,6 +1153,7 @@ Future<void> submitLessonQuiz(
           await scrollAndTap(tester, find.text(rightValues[idx]).first);
         }
         await scrollAndTap(tester, checkBtn);
+        await maybeDismissCompletionDialog();
         return;
       }
 
@@ -1073,6 +1168,7 @@ Future<void> submitLessonQuiz(
         reason: 'Could not match current lesson quiz question in oracle',
       );
       await scrollAndTap(tester, checkBtn);
+      await maybeDismissCompletionDialog();
       return;
     }
     final nextStep = find.textContaining('Keyingi qadam', findRichText: true);

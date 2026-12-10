@@ -2,28 +2,35 @@
 <html lang="uz" data-theme="light" class="h-full antialiased">
   <head>
     <meta charset="UTF-8" />
-    <script>(()=>{let t='light',l='uz';try{if(localStorage.getItem('bilimyol.theme')==='dark')t='dark';if(localStorage.getItem('bilimyol.language')==='ru')l='ru'}catch{}document.documentElement.dataset.theme=t;document.documentElement.classList.toggle('dark',t==='dark');document.documentElement.lang=l;document.documentElement.style.colorScheme=t})();</script>
+    <meta name="theme-color" content="#F5F6FC" />
+    <script>(()=>{let t='light',l='uz';try{if(localStorage.getItem('bilimyol.theme')==='dark')t='dark';if(localStorage.getItem('bilimyol.language')==='ru')l='ru'}catch{}document.documentElement.dataset.theme=t;document.documentElement.classList.toggle('dark',t==='dark');document.documentElement.lang=l;document.documentElement.style.colorScheme=t;document.querySelector?.('meta[name="theme-color"]')?.setAttribute('content',t==='dark'?'#101426':'#F5F6FC')})();</script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/manifest.webmanifest" />
-    <link rel="apple-touch-icon" href="/images/bilimyol-icon-192.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>BilimYöl Smart Edu — Şaxsiylaştirilgan Ta'lim Platformasi</title>
     <meta name="description" content="BilimYöl Smart Edu — Sun'iy intellekt va moslaşuvçan yöl xaritasi asosida har bir öquvçiga individual bilim beruvçi zamonaviy platforma." />
-    <meta name="theme-color" content="#090C22" />
     <meta property="og:title" content="BilimYöl Smart Edu — Şaxsiy ta'lim yöli" />
     <meta property="og:description" content="AI yordamida şaxsiylaştirilgan ta'lim: diagnostika, adaptiv yöl, interaktiv darslar va Yölçi AI mentori." />
     <meta property="og:type" content="website" />
+    <meta property="og:locale" content="uz_UZ" />
+    <meta property="og:image" content="https://bilimyol.uz/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="BilimYo‘l Smart Edu — Shaxsiylashtirilgan Ta'lim Platformasi" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="BilimYo‘l Smart Edu — Shaxsiy ta'lim yo‘li" />
+    <meta name="twitter:description" content="AI yordamida shaxsiylashtirilgan ta'lim: diagnostika, adaptiv yo‘l, interaktiv darslar va Yo‘lchi AI mentori." />
+    <meta name="twitter:image" content="https://bilimyol.uz/og-image.png" />
     <link rel="canonical" href="https://bilimyol.uz/" />
     <link rel="ard" type="application/json" href="/.well-known/ard.json" />
     <link rel="alternate" type="text/markdown" href="/llms.txt" title="LLMs Context" />
     <meta property="og:url" content="https://bilimyol.uz/" />
     <meta property="og:site_name" content="BilimYöl Smart Edu" />
-    <!-- Fonts: Space Grotesk (Editorial Display), Plus Jakarta Sans (Readable Interface), JetBrains Mono (Technical Data) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link id="bilimyol-fonts" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" media="print">
+    <!-- Self-hosted Plus Jakarta Sans, Inter & JetBrains Mono fonts loaded via @font-face (font-display: swap) in src/index.css -->
   </head>
-  <body class="h-full min-h-screen selection:bg-[#8B5CF6] selection:text-white">
+  <body class="h-full min-h-screen selection:bg-[#4F46E5] selection:text-white">
     <div id="root" class="min-h-screen flex flex-col"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

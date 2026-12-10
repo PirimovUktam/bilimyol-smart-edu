@@ -17,7 +17,7 @@ List<({String title, String desc, IconData icon, bool earned})> progressBadges(
     title: s.badge3DayStreakTitle,
     desc: s.badge3DayStreakDesc,
     icon: Icons.local_fire_department_rounded,
-    earned: profile.streakDays >= 3,
+    earned: profile.streakDays >= 7,
   ),
   (
     title: s.badgeExpertTitle,

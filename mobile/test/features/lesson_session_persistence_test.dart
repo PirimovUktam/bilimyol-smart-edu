@@ -265,8 +265,10 @@ void main() {
     final pendingReinf = Completer<ReinforcementCompletionResult?>();
     repository.pendingReinforcement = pendingReinf;
 
-    // Submit correct reinforcement (index 1 matches lesson_math_functions_01)
-    final reinfFuture = notifier.submitReinforcement(1);
+    // Submit correct reinforcement matching lesson_math_functions_01
+    final reinfFuture = notifier.submitReinforcement(
+      seedLessons['lesson_math_functions_01']!.reinforcementExercise.correctIndex,
+    );
     await Future<void>.delayed(Duration.zero);
 
     // Switch course mid-await while submitReinforcement is still pending

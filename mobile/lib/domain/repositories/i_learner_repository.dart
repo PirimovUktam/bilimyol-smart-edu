@@ -1,17 +1,24 @@
+import 'dart:async';
+
 import '../entities/learner_profile.dart';
 import '../entities/placement_session.dart';
 import '../entities/skill_score.dart';
+import '../personalization/flashcard_srs_engine.dart';
 
 enum LearnerProfileField {
   name,
   personalDetails,
+  firstName,
+  lastName,
   selectedCourse,
   goal,
   dailyMinutes,
   initialLevel,
   courseLevels,
+  courseLearningPlans,
   placementScoreByCourse,
   placementCefrByCourse,
+  placementSkillScoresByCourse,
   flashcardSrsByCourse,
 }
 
@@ -29,7 +36,13 @@ class AnswerAttemptRecord {
   final String? explanation;
   final int? newSkillScore;
   final int xpAwarded;
+  final int? totalXp;
+  final int? totalAttempts;
+  final int? effectiveAttemptCount;
+  final int? streakDays;
+  final String? lastActiveDate;
   final bool alreadyProcessed;
+  final String? idempotencyKey;
 
   const AnswerAttemptRecord({
     required this.id,
@@ -45,7 +58,13 @@ class AnswerAttemptRecord {
     this.explanation,
     this.newSkillScore,
     this.xpAwarded = 0,
+    this.totalXp,
+    this.totalAttempts,
+    this.effectiveAttemptCount,
+    this.streakDays,
+    this.lastActiveDate,
     this.alreadyProcessed = false,
+    this.idempotencyKey,
   });
 }
 
@@ -66,6 +85,7 @@ class PlacementAttemptData {
   final int score;
   final String? weakestSkillId;
   final String? cefrLevel;
+  final Map<String, SkillScore>? skillScores;
   final List<PlacementAttemptSubmission> submissions;
 
   const PlacementAttemptData({
@@ -73,6 +93,7 @@ class PlacementAttemptData {
     required this.score,
     this.weakestSkillId,
     this.cefrLevel,
+    this.skillScores,
     required this.submissions,
   });
 }
@@ -102,13 +123,37 @@ class DailyActivitySummary {
   final int activeMinutes;
   final int xpEarned;
   final int lessonsCompleted;
+  final int questionsAnswered;
+  final int correctAnswers;
+  final int accuracyPercent;
 
   const DailyActivitySummary({
     required this.date,
     required this.activeMinutes,
     required this.xpEarned,
     required this.lessonsCompleted,
+    this.questionsAnswered = 0,
+    this.correctAnswers = 0,
+    this.accuracyPercent = 0,
   });
+}
+
+mixin LearnerProfileCacheCapable {
+  LearnerProfile? get cachedProfile => null;
+
+  LearnerProfile? applyAnswerAttemptDelta({
+    required String courseId,
+    required String skillId,
+    int? newSkillScore,
+    int xpAwarded = 0,
+    int? totalXp,
+    int? totalAttempts,
+    int? effectiveAttemptCount,
+    int? streakDays,
+    String? lastActiveDate,
+    bool alreadyProcessed = false,
+    String? idempotencyKey,
+  }) => null;
 }
 
 abstract class ILearnerRepository {
@@ -165,20 +210,32 @@ abstract class ILearnerRepository {
     required String courseId,
     required int score,
     required String cefrTier,
+    Map<String, SkillScore>? skillScores,
   }) async {
     final current = await getProfile();
     final nextScores = Map<String, int>.from(current.placementScoreByCourse)
       ..[courseId] = score;
     final nextCefr = Map<String, String>.from(current.placementCefrByCourse)
       ..[courseId] = cefrTier;
+    final nextPlacementSkills =
+        Map<String, Map<String, SkillScore>>.from(
+          current.placementSkillScoresByCourse,
+        );
+    if (skillScores != null) {
+      nextPlacementSkills[courseId] = Map<String, SkillScore>.from(skillScores);
+    }
     await updateProfile(
       current.copyWith(
         placementScoreByCourse: nextScores,
         placementCefrByCourse: nextCefr,
+        placementSkillScoresByCourse:
+            skillScores != null ? nextPlacementSkills : null,
       ),
       fields: {
         LearnerProfileField.placementScoreByCourse,
         LearnerProfileField.placementCefrByCourse,
+        if (skillScores != null)
+          LearnerProfileField.placementSkillScoresByCourse,
       },
     );
   }
@@ -211,45 +268,12 @@ abstract class ILearnerRepository {
     final currentCourseMap = Map<String, FlashcardSrsRecord>.from(
       current.flashcardSrsByCourse[courseId] ?? const {},
     );
-    final prev = currentCourseMap[cardId] ?? const FlashcardSrsRecord();
-    final nowUtc = DateTime.now().toUtc();
-    final nowIso = nowUtc.toIso8601String();
-    final nextRecord = remembered
-        ? () {
-            final nextBucket = (prev.intervalBucket + 1).clamp(1, 3);
-            final nextReviewBucket = switch (nextBucket) {
-              1 => 'daily',
-              2 => '3_days',
-              _ => 'mastered',
-            };
-            final nextDueAt = nowUtc
-                .add(
-                  Duration(
-                    days: nextBucket == 1
-                        ? 1
-                        : nextBucket == 2
-                        ? 3
-                        : 7,
-                  ),
-                )
-                .toIso8601String();
-            return FlashcardSrsRecord(
-              status: 'remembered',
-              reviewCount: prev.reviewCount + 1,
-              intervalBucket: nextBucket,
-              lastReviewedAt: nowIso,
-              nextReviewBucket: nextReviewBucket,
-              nextReviewAt: nextDueAt,
-            );
-          }()
-        : FlashcardSrsRecord(
-            status: 'need_practice',
-            reviewCount: prev.reviewCount + 1,
-            intervalBucket: 0,
-            lastReviewedAt: nowIso,
-            nextReviewBucket: 'session_next',
-            nextReviewAt: nowIso,
-          );
+    final prev = currentCourseMap[cardId];
+    final nextRecord = FlashcardSrsEngine.computeNext(
+      prev,
+      cardId: cardId,
+      remembered: remembered,
+    );
     currentCourseMap[cardId] = nextRecord;
     final nextByCourse = Map<String, Map<String, FlashcardSrsRecord>>.from(
       current.flashcardSrsByCourse,
@@ -278,6 +302,9 @@ abstract class ILearnerRepository {
     required int afterScore,
     required int xpAwarded,
   });
+  static String? get currentAttemptIdempotencyKey =>
+      Zone.current[#bilimyolAttemptIdempotencyKey] as String?;
+
   Future<AnswerAttemptRecord> recordAnswerAttempt({
     required String courseId,
     required String skillId,
@@ -287,6 +314,41 @@ abstract class ILearnerRepository {
     required String selectedAnswer,
     required bool isCorrect,
   });
+
+  Future<AnswerAttemptRecord> recordAnswerAttemptIdempotent({
+    required String courseId,
+    required String skillId,
+    required String lessonId,
+    required String questionId,
+    required int selectedIndex,
+    required String selectedAnswer,
+    required bool isCorrect,
+    String? idempotencyKey,
+  }) {
+    if (idempotencyKey == null) {
+      return recordAnswerAttempt(
+        courseId: courseId,
+        skillId: skillId,
+        lessonId: lessonId,
+        questionId: questionId,
+        selectedIndex: selectedIndex,
+        selectedAnswer: selectedAnswer,
+        isCorrect: isCorrect,
+      );
+    }
+    return runZoned(
+      () => recordAnswerAttempt(
+        courseId: courseId,
+        skillId: skillId,
+        lessonId: lessonId,
+        questionId: questionId,
+        selectedIndex: selectedIndex,
+        selectedAnswer: selectedAnswer,
+        isCorrect: isCorrect,
+      ),
+      zoneValues: {#bilimyolAttemptIdempotencyKey: idempotencyKey},
+    );
+  }
 
   /// Submits an answer without accepting a client-computed correctness value.
   /// Online repositories must evaluate it against trusted server content;
@@ -299,8 +361,58 @@ abstract class ILearnerRepository {
     required int selectedIndex,
     required String selectedAnswer,
   });
+
+  Future<AnswerAttemptRecord> submitAnswerAttemptIdempotent({
+    required String courseId,
+    required String skillId,
+    required String lessonId,
+    required String questionId,
+    required int selectedIndex,
+    required String selectedAnswer,
+    String? idempotencyKey,
+  }) {
+    if (idempotencyKey == null) {
+      return submitAnswerAttempt(
+        courseId: courseId,
+        skillId: skillId,
+        lessonId: lessonId,
+        questionId: questionId,
+        selectedIndex: selectedIndex,
+        selectedAnswer: selectedAnswer,
+      );
+    }
+    return runZoned(
+      () => submitAnswerAttempt(
+        courseId: courseId,
+        skillId: skillId,
+        lessonId: lessonId,
+        questionId: questionId,
+        selectedIndex: selectedIndex,
+        selectedAnswer: selectedAnswer,
+      ),
+      zoneValues: {#bilimyolAttemptIdempotencyKey: idempotencyKey},
+    );
+  }
+  Future<AnswerAttemptRecord> submitAIPracticeAttempt({
+    required String itemId,
+    required int selectedIndex,
+    String courseId = '',
+    String skillId = '',
+    String lessonId = '',
+    String selectedAnswer = '',
+  }) =>
+      throw UnimplementedError('submitAIPracticeAttempt is not implemented.');
+
   Future<List<AnswerAttemptRecord>> getAnswerAttempts([int limit = 10]);
   Future<List<DailyActivitySummary>> getDailyActivity([int days = 7]);
+  Future<void> recordSessionHeartbeat({
+    required String sessionId,
+    required String courseId,
+    String? lessonId,
+    required String platform,
+  });
+  Future<bool> getLearningReminders();
+  Future<bool> setLearningReminders(bool enabled);
   Future<int> addXp(int amount, [String? actionIdempotencyKey]);
   Future<int> recordDailyActivity([String? dateStr]);
   Future<void> clearLocalState();

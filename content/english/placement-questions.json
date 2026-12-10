@@ -2,7 +2,11 @@
   "schemaVersion": 1,
   "documentType": "placement_bank",
   "courseId": "course_eng_01",
-  "cefrRange": ["A1", "A2", "B1"],
+  "cefrRange": [
+    "A1",
+    "A2",
+    "B1"
+  ],
   "questions": [
     {
       "id": "q_eng_place_vocab_a1",
@@ -279,14 +283,15 @@
         "id": "media_eng_place_listening_a1",
         "kind": "audio",
         "language": "en",
-        "source": "/lesson-media/english/placement/q_eng_place_listening_a1.wav",
+        "source": "/lesson-media/english/placement/q_eng_place_listening_a1.m4a",
         "title": "Maktab musiqa tögaragi vaqti",
         "titleUz": "Maktab musiqa tögaragi vaqti",
         "titleRu": "Время школьного музыкального кружка",
         "transcript": "Lola: Hi, Timur! When is our school music club?\nTimur: It starts at nine o'clock in the morning on Saturday.",
-        "durationSeconds": 6.919,
+        "durationSeconds": 5.67,
         "reviewStatus": "approved",
-        "provenance": "local-system-speech"
+        "provenance": "edge-tts-neural-bre-ame",
+        "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
       },
       "explanation": "Timur audioda tögarak şanba kuni \"nine o'clock in the morning\" (ertalab 09:00) da boşlanişini aytdi.",
       "explanationRu": "В аудио Тимур ясно говорит, что кружок начинается в субботу в «nine o'clock in the morning» (09:00 утра).",
@@ -334,14 +339,15 @@
         "id": "media_eng_place_listening_a2",
         "kind": "audio",
         "language": "en",
-        "source": "/lesson-media/english/placement/q_eng_place_listening_a2.wav",
+        "source": "/lesson-media/english/placement/q_eng_place_listening_a2.m4a",
         "title": "Suziş maşğuloti jadvali özgarişi",
         "titleUz": "Suziş maşğuloti jadvali özgarişi",
         "titleRu": "Изменение расписания занятий по плаванию",
         "transcript": "Receptionist: Hello, City Sports Center. How can I help you?\nCaller: Hi! Is the beginner swimming class still on Wednesday afternoon?\nReceptionist: No, we moved it this week. It is now on Thursday at four o'clock in the afternoon, not Wednesday.",
-        "durationSeconds": 16.048,
+        "durationSeconds": 12.998,
         "reviewStatus": "approved",
-        "provenance": "local-system-speech"
+        "provenance": "edge-tts-neural-bre-ame",
+        "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
       },
       "explanation": "Qabulxona xodimi dars çorşanbadan \"Thursday at four o'clock in the afternoon\" (payşanba 16:00) ga köçirilganini aytdi.",
       "explanationRu": "Администратор уточняет, что занятие перенесли со среды на «Thursday at four o'clock in the afternoon» (четверг в 16:00).",
@@ -389,14 +395,15 @@
         "id": "media_eng_place_listening_b1",
         "kind": "audio",
         "language": "en",
-        "source": "/lesson-media/english/placement/q_eng_place_listening_b1.wav",
+        "source": "/lesson-media/english/placement/q_eng_place_listening_b1.m4a",
         "title": "Seminar materiallari böyiça qaror",
         "titleUz": "Seminar materiallari böyiça qaror",
         "titleRu": "Решение по материалам семинара",
         "transcript": "Malika: Bekzod, the print shop just called. The boxes of workshop booklets won't arrive until two o'clock in the afternoon, and our morning session starts at ten.\nBekzod: Thanks for telling me. Since the morning group needs the tasks right away, let's share the PDF link in the group chat first and hand out the printed booklets after lunch.",
-        "durationSeconds": 20.064,
+        "durationSeconds": 17.187,
         "reviewStatus": "approved",
-        "provenance": "local-system-speech"
+        "provenance": "edge-tts-neural-bre-ame",
+        "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
       },
       "explanation": "Bekzod ertalabki guruhga PDF havolasini guruh çatida yuborişni, bosma bukletlarni esa tuşlikdan keyin tarqatişni taklif qildi.",
       "explanationRu": "Бекзод предлагает сначала отправить ссылку на PDF в групповой чат для утренней группы, а печатные буклеты раздать после обеда.",

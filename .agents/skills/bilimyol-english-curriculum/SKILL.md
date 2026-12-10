@@ -68,4 +68,4 @@ Author every full lesson as compact, mobile-first microlearning mapped into `Les
 | Calling `usesMathMastery` for `course_eng_01` | Gate math mastery strictly to `course_math_01` |
 
 - **REQUIRED SUB-SKILL:** Use `bilimyol-english-content-qa` before marking any lesson, module, or assessment ready.
-- **REQUIRED SUB-SKILL:** Use `ui-ux-pro-max` when designing flashcard, media player, or roadmap UI layouts.
+- **REQUIRED SUB-SKILL & RULES:** Use `.agents/skills/edtech-redesign/SKILL.md` and `.agents/rules/edtech-ui.md` when designing flashcard, media player, or roadmap UI layouts.

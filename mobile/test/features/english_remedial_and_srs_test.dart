@@ -248,7 +248,7 @@ void main() {
       await tester.tap(find.byIcon(Icons.close_rounded));
       await tester.pumpAndSettle();
 
-      // Scroll to B2-C2 DEFERRED tiles and tap B2 -> no raw 'node_eng_b1_exit' leaked
+      // Scroll to B2-C2 upcoming tiles and tap B2 -> no raw 'node_eng_b1_exit' or '(DEFERRED)' leaked
       final scrollable = find.byType(Scrollable).first;
       await tester.scrollUntilVisible(
         find.text('B2 — Örtadan yuqori daraja'),
@@ -256,12 +256,14 @@ void main() {
         scrollable: scrollable,
         maxScrolls: 80,
       );
-      expect(find.text('Keyingi bosqiç (DEFERRED)'), findsWidgets);
+      expect(find.text('Keyingi bosqiç'), findsWidgets);
+      expect(find.textContaining('(DEFERRED)'), findsNothing);
       await tester.tap(find.text('B2 — Örtadan yuqori daraja'));
       await tester.pumpAndSettle();
       expect(find.byType(SnackBar), findsOneWidget);
       expect(find.textContaining('node_eng_b1_exit'), findsNothing);
-      expect(find.textContaining('DEFERRED'), findsWidgets);
+      expect(find.textContaining('keyingi bosqiçda'), findsWidgets);
+      expect(find.textContaining('DEFERRED'), findsNothing);
     },
   );
 
@@ -308,9 +310,13 @@ void main() {
       await tester.pump();
       await tester.pump(const Duration(milliseconds: 100));
 
-      // Immediately on Step 3 (NO 5s delay): feedback is visible and does not obscure TEKŞIRIŞ
-      expect(find.text('Qadam 3 / 5'), findsOneWidget);
+      // Inline success banner is visible and does not block Keyingi qadam / Step 3 TEKŞIRIŞ
+      expect(find.text('Qadam 2 / 5'), findsOneWidget);
       expect(find.text('Töğri javob!'), findsOneWidget);
+      await tester.tap(find.text('Keyingi qadam'));
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 100));
+      expect(find.text('Qadam 3 / 5'), findsOneWidget);
 
       await tester.enterText(
         find.byKey(const Key('free_text_answer_input')),

@@ -5,6 +5,7 @@ import {
   advanceToExerciseStep,
   assertCleanSession,
   assertSingleCefrLevelScope,
+  completeMcqLesson,
   completeStarterLesson,
   completeVisibleFlashcardDeck,
   finishCompletionDialog,
@@ -31,7 +32,7 @@ export function registerTests() {
 
         await advanceLessonStep(page, /Birga misol köramiz/i);
         const main = page.getByRole('main');
-        await main.locator('audio[src="/lesson-media/english/a1-starter-dialogue.wav"]').waitFor({ state: 'visible' });
+        await main.locator('audio[src="/lesson-media/english/a1-starter-dialogue.m4a"]').waitFor({ state: 'visible' });
         await main.getByRole('button', { name: 'Qayta tinglaş' }).click();
 
         const img = main.locator('img[src="/lesson-media/english/a1-starter-greeting.png"]');
@@ -90,8 +91,8 @@ export function registerTests() {
             );
           } else {
             await helpers.expectVisibleFast(
-              levelSection.getByText(/Keyingi bosqiç \(DEFERRED\)/i),
-              `T3-02: Expected Keyingi bosqiç (DEFERRED) in ${level} section.`,
+              levelSection.getByText(/Keyingi bosqiçda/i),
+              `T3-02: Expected Keyingi bosqiçda in ${level} section.`,
               FAST_TIMEOUT,
             );
             await helpers.expectVisibleFast(
@@ -157,7 +158,7 @@ export function registerTests() {
 
         await advanceLessonStep(page, /Birga misol köramiz|Разберём пример|Посмотрим пример|Пример/i);
         const main = page.getByRole('main');
-        await main.locator('audio[src="/lesson-media/english/a1-starter-dialogue.wav"]').waitFor({ state: 'visible' });
+        await main.locator('audio[src="/lesson-media/english/a1-starter-dialogue.m4a"]').waitFor({ state: 'visible' });
         await main.getByRole('button', { name: 'Повторить' }).waitFor({ state: 'visible' });
         await main.getByLabel('Скорость воспроизведения').waitFor({ state: 'visible' });
         await main.locator('summary', { hasText: 'Текстовая расшифровка' }).click();
@@ -174,7 +175,7 @@ export function registerTests() {
         await openDirectEnglishLesson(page, baseUrl, 'lesson_eng_listening_01');
         await advanceLessonStep(
           page,
-          /2\.\s*(Audio Xabarni Tinglaş|Прослушивание аудиосообщения|Аудиосообщение|Прослушать аудио)/i,
+          /2\.\s*(Audio Xabarni Tinglaş|Прослушивание аудиообъявления|Прослушивание аудиосообщения|Аудиосообщение|Прослушать аудио)/i,
         );
         await main.locator('summary', { hasText: 'Текстовая расшифровка' }).click();
         await main.locator('[lang="en"]').getByText(/quarter past three in the afternoon/i).waitFor({ state: 'visible' });
@@ -189,9 +190,31 @@ export function registerTests() {
         await page.goto(baseUrl, { waitUntil: 'domcontentloaded', timeout: 15000 });
         const main = page.getByRole('main');
 
+        // Navigate through the first-run product tour and welcome screen purely with keyboard (0 pointer clicks).
+        const skipTourBtn = main.getByRole('button', { name: 'Ötkazib yuboriş' });
+        const welcomeLoginBtn = main.getByRole('button', { name: /^Kiriş$/ });
+        const demoEntryBtn = main.getByRole('button', { name: 'Namuna hisobi bilan kiriş' });
+        await Promise.race([
+          skipTourBtn.first().waitFor({ state: 'visible' }),
+          welcomeLoginBtn.first().waitFor({ state: 'visible' }),
+          demoEntryBtn.first().waitFor({ state: 'visible' }),
+        ]);
+        if (await skipTourBtn.first().isVisible().catch(() => false)) {
+          await helpers.pressTabUntilFocused(page, skipTourBtn.first(), 'Ötkazib yuboriş');
+          await page.keyboard.press('Enter');
+          await Promise.race([
+            welcomeLoginBtn.first().waitFor({ state: 'visible' }),
+            demoEntryBtn.first().waitFor({ state: 'visible' }),
+          ]);
+        }
+        if (await welcomeLoginBtn.first().isVisible().catch(() => false)) {
+          await helpers.pressTabUntilFocused(page, welcomeLoginBtn.first(), 'Kiriş');
+          await page.keyboard.press('Enter');
+        }
+
         await helpers.pressTabUntilFocused(
           page,
-          page.getByRole('button', { name: 'Namuna hisobi bilan kiriş' }),
+          demoEntryBtn,
           'Namuna hisobi bilan kiriş',
         );
         await page.keyboard.press('Enter');
@@ -335,6 +358,14 @@ export function registerTests() {
           await advanceLessonStep(page, /Birga misol köramiz/i);
           const img = page.getByRole('main').locator('img[src="/lesson-media/english/a1-starter-greeting.png"]');
           await img.waitFor({ state: 'visible' });
+          await img.evaluate((el) =>
+            el.complete && el.naturalWidth > 0
+              ? undefined
+              : new Promise((resolve, reject) => {
+                  el.addEventListener('load', () => resolve(undefined), { once: true });
+                  el.addEventListener('error', () => reject(new Error('Illustration load error')), { once: true });
+                }),
+          );
           assert.equal(
             await img.evaluate((el) => el.complete && el.naturalWidth > 0),
             true,
@@ -449,6 +480,12 @@ export function registerTests() {
         await main.getByRole('button', { name: /^TEKŞIRIŞ$/i }).click();
         await main.getByText('Töğri javob!', { exact: true }).waitFor({ state: 'visible' });
         await finishCompletionDialog(page);
+
+        // Complete the remaining Module 3 sequential lessons to unlock Module 4 Reading.
+        await openRoadmapNodeLesson(page, /Soat va jadval/i);
+        await completeMcqLesson(page, '07:45');
+        await openRoadmapNodeLesson(page, /Modul yakuni: 3-bölim sinovi/i);
+        await completeMcqLesson(page, 'The study desk is beside the window.');
 
         const readCard = main.locator('li').filter({
           has: page.getByRole('heading', { name: /^Reading$/i }),

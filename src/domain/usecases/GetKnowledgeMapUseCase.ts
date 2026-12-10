@@ -1,5 +1,6 @@
 import { ICourseRepository } from '../repositories/ICourseRepository';
 import { ILearnerRepository } from '../repositories/ILearnerRepository';
+import type { LearnerProfile } from '../entities/LearnerProfile';
 import { Skill } from '../entities/Skill';
 import { SkillScore } from '../entities/SkillScore';
 import { SkillScoringEngine } from '../personalization/SkillScoringEngine';
@@ -19,10 +20,18 @@ export class GetKnowledgeMapUseCase {
     private learnerRepo: ILearnerRepository
   ) {}
 
-  async execute(courseId: string): Promise<KnowledgeMapData> {
-    const skills = await this.courseRepo.getSkillsByCourseId(courseId);
-    const profile = await this.learnerRepo.getProfile();
-    const scores = profile.scoresByCourse[courseId] || {};
+  static buildKnowledgeMap(params: {
+    courseId: string;
+    skills: Skill[];
+    profile: LearnerProfile | null | undefined;
+  }): KnowledgeMapData {
+    const { courseId, skills, profile } = params;
+    const lessonScores = courseId ? profile?.scoresByCourse[courseId] ?? {} : {};
+    const placementSkillScores = courseId ? profile?.placementSkillScoresByCourse?.[courseId] ?? {} : {};
+    const scores: Record<string, SkillScore> =
+      courseId === 'course_eng_01'
+        ? { ...placementSkillScores, ...lessonScores }
+        : lessonScores;
 
     let weakestSkill: SkillScore | null = null;
     let strongestSkill: SkillScore | null = null;
@@ -46,5 +55,11 @@ export class GetKnowledgeMapUseCase {
       strongestSkill,
       overallScore,
     };
+  }
+
+  async execute(courseId: string): Promise<KnowledgeMapData> {
+    const skills = await this.courseRepo.getSkillsByCourseId(courseId);
+    const profile = await this.learnerRepo.getProfile();
+    return GetKnowledgeMapUseCase.buildKnowledgeMap({ courseId, skills, profile });
   }
 }

@@ -133,7 +133,12 @@ describe('Curriculum answer-key integrity & scorable AI content', () => {
     const wrong = await useCase.execute(clientQuestion, wrongIndex, lesson.id);
     expect(wrong.isCorrect).toBe(false);
     expect(wrong.correctOption).toBe(authored.options[correctIndex]);
-    expect(wrong.explanation).toBe(authored.explanation);
+    const wrongOpt = authored.options[wrongIndex];
+    const expectedWrongFeedback =
+      authored.mistakeFeedbackByOption?.[wrongOpt]?.uz ??
+      authored.wrongFeedback ??
+      authored.explanation;
+    expect(wrong.explanation).toBe(expectedWrongFeedback);
   });
 
   it('AI-generated lesson questions are scorable and never leak the answer key', async () => {
@@ -144,8 +149,8 @@ describe('Curriculum answer-key integrity & scorable AI content', () => {
     });
     const generated = lesson.questions[0];
 
-    expect((generated as Record<string, unknown>).correctIndex).toBeUndefined();
-    expect((generated as Record<string, unknown>).explanation).toBeUndefined();
+    expect(Reflect.get(generated, 'correctIndex')).toBeUndefined();
+    expect(Reflect.get(generated, 'explanation')).toBeUndefined();
 
     const clientQuestion: Question = {
       id: generated.id,
@@ -180,7 +185,7 @@ describe('Curriculum answer-key integrity & scorable AI content', () => {
       skillId: 'skill_logic_patterns',
       difficulty: 'medium',
     });
-    expect((fallback as Record<string, unknown>).correctIndex).toBeUndefined();
+    expect(Reflect.get(fallback, 'correctIndex')).toBeUndefined();
 
     const clientQuestion: Question = {
       id: fallback.id,

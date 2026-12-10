@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import '../../core/config/supabase_config.dart';
+import '../../app/services/account_reminders_client.dart';
 import '../../core/l10n/app_strings.dart';
 import '../../core/notifications/native_notifications.dart';
 import '../../core/widgets/app_card.dart';
@@ -26,20 +26,10 @@ class _NotificationSettingsState extends ConsumerState<NotificationSettings> {
   }
 
   Future<void> _loadAccount() async {
-    final client = SupabaseConfig.client;
-    final userId = client?.auth.currentUser?.id;
-    if (client == null || userId == null) return;
     try {
-      final row = await client
-          .from('user_preferences')
-          .select('notifications_enabled')
-          .eq('user_id', userId)
-          .maybeSingle();
-      if (mounted && client.auth.currentUser?.id == userId) {
-        setState(
-          () =>
-              _accountEnabled = row?['notifications_enabled'] as bool? ?? true,
-        );
+      final enabled = await loadAccountLearningReminders();
+      if (mounted && enabled != null) {
+        setState(() => _accountEnabled = enabled);
       }
     } on Object {
       if (mounted) setState(() => _accountEnabled = null);
@@ -72,13 +62,8 @@ class _NotificationSettingsState extends ConsumerState<NotificationSettings> {
   }
 
   Future<void> _saveAccount(bool enabled) async {
-    final client = SupabaseConfig.client;
-    if (client == null) throw StateError('No auth client.');
-    final value = await client.rpc(
-      'set_learning_reminders',
-      params: {'p_enabled': enabled},
-    );
-    if (mounted) setState(() => _accountEnabled = value as bool);
+    final value = await saveAccountLearningReminders(enabled);
+    if (mounted) setState(() => _accountEnabled = value);
   }
 
   @override
@@ -87,68 +72,76 @@ class _NotificationSettingsState extends ConsumerState<NotificationSettings> {
     final notifications = ref.watch(nativeNotificationsProvider);
     return AppCard(
       padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          ListTile(
-            leading: const Icon(Icons.notifications_outlined),
-            title: Text(strings.notificationsLabel),
-          ),
-          if (_accountEnabled case final accountEnabled?)
-            SwitchListTile.adaptive(
-              value: accountEnabled,
-              title: Text(strings.accountReminder),
-              subtitle: Text(strings.accountReminderTime),
-              onChanged: _busy
-                  ? null
-                  : (next) => _perform(strings, () => _saveAccount(next)),
-            )
-          else
-            TextButton(
-              onPressed: _busy ? null : () => _perform(strings, _loadAccount),
-              child: Text(strings.retry),
+      child: Material(
+        type: MaterialType.transparency,
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            ListTile(
+              leading: const Icon(Icons.notifications_outlined),
+              title: Text(strings.notificationsLabel),
             ),
-          if (notifications == null)
-            Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 16),
-              child: Text(strings.notificationUnavailable),
-            )
-          else
-            ListenableBuilder(
-              listenable: notifications,
-              builder: (_, _) => Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  SwitchListTile.adaptive(
-                    value: notifications.enabled,
-                    title: Text(strings.deviceNotifications),
-                    onChanged: _busy
-                        ? null
-                        : (next) => _perform(
-                            strings,
-                            next ? notifications.enable : notifications.disable,
-                          ),
-                  ),
-                  if (notifications.enabled)
-                    TextButton(
-                      onPressed: _busy
-                          ? null
-                          : () => _perform(
-                              strings,
-                              notifications.testNotification,
-                              success: strings.notificationTestSent,
-                            ),
-                      child: Text(strings.notificationTest),
-                    ),
-                ],
+            if (_accountEnabled case final accountEnabled?)
+              SwitchListTile.adaptive(
+                value: accountEnabled,
+                title: Text(strings.accountReminder),
+                subtitle: Text(strings.accountReminderTime),
+                onChanged: _busy
+                    ? null
+                    : (next) => _perform(strings, () => _saveAccount(next)),
+              )
+            else
+              TextButton(
+                onPressed: _busy ? null : () => _perform(strings, _loadAccount),
+                child: Text(strings.retry),
               ),
-            ),
-          if (_status case final status?)
-            Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
-              child: Semantics(liveRegion: true, child: Text(status)),
-            ),
-        ],
+            if (notifications == null)
+              Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 16),
+                child: Text(strings.notificationUnavailable),
+              )
+            else
+              ListenableBuilder(
+                listenable: notifications,
+                builder: (_, _) => Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    SwitchListTile.adaptive(
+                      value: notifications.enabled,
+                      title: Text(strings.deviceNotifications),
+                      onChanged: _busy
+                          ? null
+                          : (next) => _perform(
+                              strings,
+                              next
+                                  ? notifications.enable
+                                  : notifications.disable,
+                            ),
+                    ),
+                    if (notifications.enabled)
+                      TextButton(
+                        onPressed: _busy
+                            ? null
+                            : () => _perform(
+                                strings,
+                                notifications.testNotification,
+                                success: strings.notificationTestSent,
+                              ),
+                        child: Text(strings.notificationTest),
+                      ),
+                  ],
+                ),
+              ),
+            if (_status case final status?)
+              Padding(
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 16,
+                  vertical: 8,
+                ),
+                child: Semantics(liveRegion: true, child: Text(status)),
+              ),
+          ],
+        ),
       ),
     );
   }

@@ -16,6 +16,8 @@ export interface AssessmentResult {
   computedScores: Record<string, SkillScore>;
   overallScore?: number;
   placementCefr?: CefrLevelId;
+  assessedCefr?: CefrLevelId;
+  unlockedCefrFloor?: CefrLevelId | null;
   recommendedNodeId?: string;
   weakestSkillId: string;
   timestamp: number;
@@ -26,7 +28,9 @@ export interface PlacementReviewAnswer extends QuestionAnswerSubmission {
   questionText: string;
   questionTextRu?: string;
   selectedOption: string;
+  selectedOptionRu?: string;
   correctOption: string;
+  correctOptionRu?: string;
   explanation: string;
   explanationRu?: string;
 }
@@ -38,5 +42,7 @@ export interface PlacementSession {
   total: number;
   wasReset: boolean;
   canRetake: boolean;
-  result: Omit<AssessmentResult, 'computedScores'> | null;
+  result: (Omit<AssessmentResult, 'computedScores'> & {
+    computedScores?: Record<string, SkillScore>;
+  }) | null;
 }

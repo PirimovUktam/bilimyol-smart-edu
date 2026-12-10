@@ -23,7 +23,7 @@ await page.route('**/*.supabase.co/**', async route => {
 });
 const button = text => page.getByRole('button', { name: text, exact: true });
 try {
-  await page.goto(app.href, { waitUntil: 'domcontentloaded' });
+  await page.goto(new URL('/login', app).href, { waitUntil: 'domcontentloaded' });
   await page.locator('input[type="email"]').fill('qa@example.invalid');
   await page.locator('input[type="password"]').fill('test-fixture-only');
   await button('Kiriş').click();

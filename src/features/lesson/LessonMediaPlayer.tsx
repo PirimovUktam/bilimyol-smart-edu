@@ -2,60 +2,26 @@ import { useEffect, useId, useRef, useState } from 'react';
 import type { SyntheticEvent } from 'react';
 import { RotateCcw } from 'lucide-react';
 import { useTranslation } from '@/core/locales/useTranslation';
-import type { LessonMedia, MediaLanguage } from '@/domain/entities/LessonMedia';
-
-const CAPTION_LABELS: Record<MediaLanguage, string> = {
-  en: 'English',
-  uz: 'Özbekça',
-  ru: 'Русский',
-};
-
-export function getCaptionLabel(language: MediaLanguage): string {
-  return CAPTION_LABELS[language];
-}
-
-export function parseTranscriptTurns(transcript: string): Array<{ speaker?: string; text: string }> {
-  const lines = transcript
-    .split(/\r?\n/)
-    .map((line) => line.trim())
-    .filter(Boolean);
-  return lines.map((line) => {
-    const match = line.match(/^([A-Za-z0-9'‘’.-]+(?:\s+[A-Za-z0-9'‘’.-]+)?):\s+(.+)$/);
-    if (match) {
-      return { speaker: match[1], text: match[2] };
-    }
-    return { text: line };
-  });
-}
-
-export function replayMediaElement(element: HTMLMediaElement | null): void {
-  if (!element) return;
-  try {
-    element.currentTime = 0;
-    const maybePromise = element.play?.();
-    if (maybePromise && typeof maybePromise.catch === 'function') {
-      maybePromise.catch(() => {});
-    }
-  } catch {
-    /* Media playback remains controllable via native element controls. */
-  }
-}
+import type { LessonMedia } from '@/domain/entities/LessonMedia';
+import { getCaptionLabel, parseTranscriptTurns, replayMediaElement } from './lessonMediaUtils';
 
 export function LessonMediaPlayer({ media, accountId, lessonId }: {
   media: LessonMedia; accountId?: string; lessonId: string;
 }) {
-  const { t, language } = useTranslation();
+  const { language, t } = useTranslation();
   const speedId = useId();
   const player = useRef<HTMLMediaElement | null>(null);
   const lastSavedBucket = useRef(-1);
   const [failed, setFailed] = useState(false);
   const [imageFailed, setImageFailed] = useState(false);
 
+  const isRu = language === 'ru';
+  const localizedTitle = (isRu ? media.titleRu : media.titleUz) || media.title;
   const posterSrc = media.kind === 'image' ? media.source : media.posterImage;
   const illustrationSrc = media.kind === 'image' ? media.source : media.posterImage;
   const illustrationAlt = media.kind === 'image'
-    ? (language === 'ru' ? media.altRu || media.alt : media.alt)
-    : (media.posterAlt || media.title);
+    ? ((isRu ? media.altRu : undefined) || media.alt || localizedTitle)
+    : ((isRu ? media.posterAltRu : undefined) || media.posterAlt || localizedTitle);
 
   useEffect(() => {
     setFailed(false);
@@ -85,7 +51,7 @@ export function LessonMediaPlayer({ media, accountId, lessonId }: {
     src: media.source,
     controls: true,
     preload: 'metadata' as const,
-    'aria-label': media.title,
+    'aria-label': localizedTitle,
     onError: () => setFailed(true),
     onLoadedMetadata: (e: SyntheticEvent<HTMLMediaElement>) => restorePosition(e.currentTarget),
     onTimeUpdate: (e: SyntheticEvent<HTMLMediaElement>) => savePosition(e.currentTarget),
@@ -107,11 +73,18 @@ export function LessonMediaPlayer({ media, accountId, lessonId }: {
   return (
     <section
       className="min-w-0 space-y-3 rounded-2xl border border-hairline bg-canvas/70 p-4"
-      aria-label={media.title}
+      aria-label={localizedTitle}
     >
       <div className="flex min-w-0 flex-wrap items-center justify-between gap-2">
-        <h3 className="min-w-0 break-words font-bold text-ink">{media.title}</h3>
-        {duration && <span className="font-mono text-sm text-slatefine">{duration}</span>}
+        <h3 className="min-w-0 break-words font-bold text-ink">{localizedTitle}</h3>
+        <div className="flex items-center gap-2">
+          {media.kind === 'video' && (
+            <span className="rounded-full bg-indigo-500/15 px-2.5 py-0.5 text-[11px] font-bold text-brand-dark">
+              {isRu ? 'Видео' : 'Video'}
+            </span>
+          )}
+          {duration && <span className="font-mono text-sm text-slatefine">{duration}</span>}
+        </div>
       </div>
 
       {illustrationSrc && (
@@ -128,7 +101,10 @@ export function LessonMediaPlayer({ media, accountId, lessonId }: {
             <img
               src={illustrationSrc}
               alt={illustrationAlt}
+              width={800}
+              height={600}
               loading="lazy"
+              decoding="async"
               onError={() => setImageFailed(true)}
               className="max-h-72 w-full object-cover sm:max-h-80"
             />
@@ -247,6 +223,11 @@ export function LessonMediaPlayer({ media, accountId, lessonId }: {
             )}
           </div>
         </details>
+      )}
+      {media.attribution && (
+        <p className="text-[11px] font-medium text-slatefine">
+          {media.attribution}
+        </p>
       )}
     </section>
   );

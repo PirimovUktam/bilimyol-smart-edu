@@ -2,10 +2,12 @@ import { useEffect, useRef, useState } from 'react';
 import { ArrowLeft, ArrowRight, BookOpen, Check, ClipboardCheck, Route, ListChecks, Target } from 'lucide-react';
 import { useTranslation } from '@/core/locales/useTranslation';
 import { useCourseStore } from '@/app/store/useCourseStore';
+import { AppLogger } from '@/core/runtime/appLogger';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
 import type { DailyTimeCommitment, InitialLevel, OnboardingGoal } from '@/core/types/common';
 import { foundationLessons, pendingFoundationLessons } from '@/domain/personalization/learningStart';
+import { getLocalizedCourseTitle } from '@/domain/entities/Course';
 import { Button } from '@/presentation/components/Button';
 import { SectionState } from '@/presentation/components/SectionState';
 import { StudyPlanPreview } from './StudyPlanPreview';
@@ -27,7 +29,7 @@ export function OnboardingView({ onComplete, onBack, editing = false }: {
   onBack: () => void;
   editing?: boolean;
 }) {
-  const { t } = useTranslation();
+  const { t, language } = useTranslation();
   const course = useCourseStore((state) => state.activeCourse);
   const profile = useLearnerStore((state) => state.profile);
   const roadmap = useRoadmapStore((state) => state.roadmap);
@@ -71,7 +73,8 @@ export function OnboardingView({ onComplete, onBack, editing = false }: {
     try {
       await useLearnerStore.getState().saveCourseLearningPlan(courseId, goal, minutes, level, isCurrent);
       if (isCurrent()) onComplete(courseId, level, diagnostic);
-    } catch {
+    } catch (err: unknown) {
+      AppLogger.warn('OnboardingView', 'Failed to save course learning plan', err);
       if (isCurrent()) setError(t('courses.saveFailed'));
     } finally {
       saving.current = false;
@@ -86,12 +89,17 @@ export function OnboardingView({ onComplete, onBack, editing = false }: {
     <div className="learning-page max-w-296 space-y-5 sm:space-y-7">
       <header className="space-y-2">
         <Button variant="ghost" size="sm" className="-ml-3 text-slatefine" disabled={pending} onClick={onBack} leftIcon={<ArrowLeft aria-hidden="true" className="size-4" />}>{t(editing ? 'courses.back' : 'courses.backSubjects')}</Button>
-        {course && <p className="pt-1 text-sm font-bold text-brand-dark">{course.title}</p>}
+        {course && <p className="pt-1 text-sm font-bold text-brand-dark">{getLocalizedCourseTitle(course, language)}</p>}
         <h1 className="heading max-w-3xl text-[clamp(1.85rem,5vw,3.55rem)] font-extrabold leading-[1.05] tracking-[-0.055em]">{t('courses.plan')}</h1>
         <p className="max-w-2xl text-sm leading-relaxed text-slatefine sm:text-base">{t('entryPlan.intro')}</p>
       </header>
 
-      {!course ? <SectionState title={t('courses.chooseFirst')} /> : (
+      {!course ? (
+        <div className="space-y-4">
+          <SectionState title={t('courses.chooseFirst')} />
+          <Button onClick={onBack}>{t('courses.subjects')}</Button>
+        </div>
+      ) : (
         <form className="grid items-start gap-4 lg:grid-cols-[minmax(0,1.03fr)_minmax(0,.97fr)] lg:gap-x-6" onSubmit={(event) => { event.preventDefault(); void submit(); }}>
           <div className="min-w-0 lg:col-start-1 lg:row-start-1">
             <fieldset disabled={pending} className="min-w-0">
@@ -119,20 +127,20 @@ export function OnboardingView({ onComplete, onBack, editing = false }: {
             </section> : <StudyPlanPreview sessions={plan.sessions} minutes={minutes} status={previewStatus} sample={!level} />}
           </div>
           <div className="min-w-0 lg:col-start-1 lg:row-start-2">
-            <fieldset disabled={pending} className="min-w-0">
+            <fieldset id="start-goal" disabled={pending} className="min-w-0">
               <legend className="mb-3 text-xl font-extrabold tracking-tight">{t('entryPlan.goal')}</legend>
               <div className="flex flex-wrap gap-2">
                 {goals.map(({ id, Icon }) => (
                   <label key={id} className="relative cursor-pointer">
                     <input type="radio" name="plan-goal" className="peer absolute inset-0 z-10 size-full cursor-pointer opacity-0" value={id} checked={goal === id} onChange={() => setGoal(id)} />
-                    <span className="inline-flex min-h-11 items-center gap-2 rounded-full border border-hairline px-3.5 text-sm font-semibold peer-checked:border-brand peer-checked:bg-brand peer-checked:text-white peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-brand"><Icon aria-hidden="true" className="size-4" />{t(`entryPlan.${id}`)}</span>
+                    <span className="inline-flex min-h-11 items-center gap-2 rounded-full border border-hairline px-3.5 text-sm font-semibold peer-checked:border-[var(--cta-primary)] peer-checked:bg-[var(--cta-primary)] peer-checked:text-white peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-brand"><Icon aria-hidden="true" className="size-4" />{t(`entryPlan.${id}`)}</span>
                   </label>
                 ))}
               </div>
               <p aria-live="polite" className="mt-3 rounded-xl bg-sand px-4 py-3 text-sm leading-relaxed text-ink">{t(`entryPlan.${goal === 'mastery' ? course.subject : goal === 'exam_prep' ? 'examHint' : 'practiceHint'}`)}</p>
             </fieldset>
             <div className="mt-5 space-y-2 border-t border-hairline pt-4">
-              <fieldset disabled={pending} className="min-w-0">
+              <fieldset id="start-minutes" disabled={pending} className="min-w-0">
                 <legend className="mb-1.5 text-sm font-extrabold text-ink">{t('courses.dailyTime')}</legend>
                 <div className="grid grid-cols-3 gap-1 rounded-2xl bg-sand p-1">
                   {times.map((time) => (
@@ -148,7 +156,7 @@ export function OnboardingView({ onComplete, onBack, editing = false }: {
           </div>
 
           <div className="sticky bottom-[calc(4.25rem+env(safe-area-inset-bottom))] z-20 min-w-0 space-y-2 border-t border-hairline bg-paper px-3 py-2 lg:bottom-2 lg:col-start-1 lg:row-start-3">
-            {error && <p role="alert" className="rounded-xl border border-coral/45 bg-coral/10 px-4 py-3 text-sm text-ink">{error}</p>}
+            {error && <p role="alert" className="rounded-xl border border-[var(--status-rose-border)] bg-[var(--status-rose-bg)] px-4 py-3 text-sm font-medium text-[var(--status-rose-fg)]">{error}</p>}
             <div className="flex flex-col gap-2">
               <Button className="min-h-11 w-full disabled:border-hairline! disabled:bg-sand! disabled:bg-none! disabled:text-slatefine! disabled:shadow-none!" type="submit" disabled={!level || pending} isLoading={pending} leftIcon={<BookOpen aria-hidden="true" className="size-4" />} rightIcon={<ArrowRight aria-hidden="true" className="size-4" />}>
                 {t(diagnostic ? 'entryPlan.testAction' : editing ? 'studyPlan.save' : nextFoundation

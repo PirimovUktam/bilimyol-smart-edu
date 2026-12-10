@@ -18,8 +18,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "b1-m1-travel-dialogue.wav",
-      "canonicalSource": "/lesson-media/english/b1/b1-m1-travel-dialogue.wav",
+      "filename": "b1-m1-travel-dialogue.m4a",
+      "canonicalSource": "/lesson-media/english/b1/b1-m1-travel-dialogue.m4a",
       "posterImage": "/lesson-media/english/b1/b1-m1-travel-boarding.png",
       "posterAltUz": "Aeroport uçiş jadvali özgarişi, QR kodli çipta va mehmonxona kaliti tasvirlangan ikki panel",
       "posterAltRu": "Две панели: перенос времени вылета, посадочный бланк со штрих-кодом и ключ-карта отеля",
@@ -31,33 +31,35 @@
       "segments": [
         {
           "speaker": "Sardor",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-GB-RyanNeural",
           "rate": 0,
           "text": "Excuse me, I have already checked in online for the Prague flight, but my app shows a new itinerary.",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Agent",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-JennyNeural",
           "rate": 0,
           "text": "Let me check your boarding pass. Yes, because of morning fog, the nine thirty flight from Gate seven was cancelled. We have rescheduled passengers to eleven fifteen from Gate nineteen.",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Sardor",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-GB-RyanNeural",
           "rate": 0,
           "text": "Okay, eleven fifteen at Gate nineteen. Also, I booked my student accommodation two days ago, and the confirmation email hasn't arrived yet.",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Agent",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-JennyNeural",
           "rate": 0,
           "text": "I see it in our partner system. I have just sent a fresh copy to your inbox, so you can show it at reception."
         }
       ],
-      "durationSeconds": 37.075
+      "durationSeconds": 29.876,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_m1_boarding_pass",
@@ -65,8 +67,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "b1-m1-boarding-pass.wav",
-      "canonicalSource": "/lesson-media/english/b1/b1-m1-boarding-pass.wav",
+      "filename": "b1-m1-boarding-pass.m4a",
+      "canonicalSource": "/lesson-media/english/b1/b1-m1-boarding-pass.m4a",
       "titleUz": "Talaffuz: boarding pass",
       "titleRu": "Произношение: boarding pass",
       "transcript": "boarding pass",
@@ -74,12 +76,14 @@
       "segments": [
         {
           "speaker": "Agent",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-JennyNeural",
           "rate": -1,
           "text": "boarding pass"
         }
       ],
-      "durationSeconds": 0.996
+      "durationSeconds": 1.056,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_m1_itinerary",
@@ -87,8 +91,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "b1-m1-itinerary.wav",
-      "canonicalSource": "/lesson-media/english/b1/b1-m1-itinerary.wav",
+      "filename": "b1-m1-itinerary.m4a",
+      "canonicalSource": "/lesson-media/english/b1/b1-m1-itinerary.m4a",
       "titleUz": "Talaffuz: itinerary",
       "titleRu": "Произношение: itinerary",
       "transcript": "itinerary",
@@ -96,12 +100,14 @@
       "segments": [
         {
           "speaker": "Sardor",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-GB-RyanNeural",
           "rate": -1,
           "text": "itinerary"
         }
       ],
-      "durationSeconds": 0.974
+      "durationSeconds": 0.872,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_m1_reschedule",
@@ -109,8 +115,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "b1-m1-reschedule.wav",
-      "canonicalSource": "/lesson-media/english/b1/b1-m1-reschedule.wav",
+      "filename": "b1-m1-reschedule.m4a",
+      "canonicalSource": "/lesson-media/english/b1/b1-m1-reschedule.m4a",
       "titleUz": "Talaffuz: reschedule",
       "titleRu": "Произношение: reschedule",
       "transcript": "reschedule",
@@ -118,12 +124,14 @@
       "segments": [
         {
           "speaker": "Agent",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-JennyNeural",
           "rate": -1,
           "text": "reschedule"
         }
       ],
-      "durationSeconds": 0.887
+      "durationSeconds": 0.848,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_m1_accommodation",
@@ -131,8 +139,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "b1-m1-accommodation.wav",
-      "canonicalSource": "/lesson-media/english/b1/b1-m1-accommodation.wav",
+      "filename": "b1-m1-accommodation.m4a",
+      "canonicalSource": "/lesson-media/english/b1/b1-m1-accommodation.m4a",
       "titleUz": "Talaffuz: accommodation",
       "titleRu": "Произношение: accommodation",
       "transcript": "accommodation",
@@ -140,12 +148,14 @@
       "segments": [
         {
           "speaker": "Sardor",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-GB-RyanNeural",
           "rate": -1,
           "text": "accommodation"
         }
       ],
-      "durationSeconds": 1.04
+      "durationSeconds": 1.008,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_u1_cp_hotel_dialogue",
@@ -153,8 +163,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "b1-u1-cp-hotel-dialogue.wav",
-      "canonicalSource": "/lesson-media/english/b1/b1-u1-cp-hotel-dialogue.wav",
+      "filename": "b1-u1-cp-hotel-dialogue.m4a",
+      "canonicalSource": "/lesson-media/english/b1/b1-u1-cp-hotel-dialogue.m4a",
       "posterImage": "/lesson-media/english/b1/b1-m1-travel-boarding.png",
       "posterAltUz": "Mehmonxona binosi, kalit belgisi va yangilangan safar kartoçkasi tasviri",
       "posterAltRu": "Здание отеля, золотой значок ключа и обновлённая карта маршрута",
@@ -166,33 +176,35 @@
       "segments": [
         {
           "speaker": "Guest",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-GuyNeural",
           "rate": 0,
           "text": "Good afternoon. I checked in yesterday for a three-night stay, and I've never stayed in Room two zero four before, but the street noise kept me awake.",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Receptionist",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-GB-SoniaNeural",
           "rate": 0,
           "text": "I'm really sorry about that. Since you still have two nights left, would you like to move to Room four twelve? It faces the quiet courtyard away from the elevator.",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Guest",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-GuyNeural",
           "rate": 0,
           "text": "Courtyard side away from the elevator sounds perfect. Should I return the old key card now?",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Receptionist",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-GB-SoniaNeural",
           "rate": 0,
           "text": "Yes, please. I have already updated your reservation, so here is your new card for Room four twelve."
         }
       ],
-      "durationSeconds": 34.267
+      "durationSeconds": 27.883,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_m2_work_dialogue",
@@ -200,8 +212,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "b1-m2-work-dialogue.wav",
-      "canonicalSource": "/lesson-media/english/b1/b1-m2-work-dialogue.wav",
+      "filename": "b1-m2-work-dialogue.m4a",
+      "canonicalSource": "/lesson-media/english/b1/b1-m2-work-dialogue.m4a",
       "posterImage": "/lesson-media/english/b1/b1-m2-work-problem.png",
       "posterAltUz": "Töxtatib qöyilgan yuklaş oynasi, server ogohlantiriş belgisi va zaxira yuboriş sxemasi",
       "posterAltRu": "Приостановленная загрузка на ноутбуке, предупреждение о сервере и резервный канал отправки",
@@ -213,33 +225,35 @@
       "segments": [
         {
           "speaker": "Timur",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-GuyNeural",
           "rate": 0,
           "text": "Hi Kamola, the upload portal has stopped working because of unexpected server maintenance, so I can't submit our team report before the four o'clock deadline.",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Kamola",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-AriaNeural",
           "rate": 0,
           "text": "Thanks for telling me early. Have you saved a local PDF copy on your laptop?",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Timur",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-GuyNeural",
           "rate": 0,
           "text": "Yes, I exported a backup ten minutes ago, so nothing is lost.",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Kamola",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-AriaNeural",
           "rate": 0,
           "text": "Great. If the portal does not come back online by three o'clock, we will email the PDF directly to Dr. Karim and postpone the live demo until Thursday morning."
         }
       ],
-      "durationSeconds": 31.019
+      "durationSeconds": 25.89,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_m2_deadline",
@@ -247,8 +261,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "b1-m2-deadline.wav",
-      "canonicalSource": "/lesson-media/english/b1/b1-m2-deadline.wav",
+      "filename": "b1-m2-deadline.m4a",
+      "canonicalSource": "/lesson-media/english/b1/b1-m2-deadline.m4a",
       "titleUz": "Talaffuz: deadline",
       "titleRu": "Произношение: deadline",
       "transcript": "deadline",
@@ -256,12 +270,14 @@
       "segments": [
         {
           "speaker": "Kamola",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-AriaNeural",
           "rate": -1,
           "text": "deadline"
         }
       ],
-      "durationSeconds": 0.835
+      "durationSeconds": 0.862,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_m2_backup_plan",
@@ -269,8 +285,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "b1-m2-backup-plan.wav",
-      "canonicalSource": "/lesson-media/english/b1/b1-m2-backup-plan.wav",
+      "filename": "b1-m2-backup-plan.m4a",
+      "canonicalSource": "/lesson-media/english/b1/b1-m2-backup-plan.m4a",
       "titleUz": "Talaffuz: backup plan",
       "titleRu": "Произношение: backup plan",
       "transcript": "backup plan",
@@ -278,12 +294,14 @@
       "segments": [
         {
           "speaker": "Timur",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-GuyNeural",
           "rate": -1,
           "text": "backup plan"
         }
       ],
-      "durationSeconds": 1.023
+      "durationSeconds": 1.028,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_m2_postpone",
@@ -291,8 +309,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "b1-m2-postpone.wav",
-      "canonicalSource": "/lesson-media/english/b1/b1-m2-postpone.wav",
+      "filename": "b1-m2-postpone.m4a",
+      "canonicalSource": "/lesson-media/english/b1/b1-m2-postpone.m4a",
       "titleUz": "Talaffuz: postpone",
       "titleRu": "Произношение: postpone",
       "transcript": "postpone",
@@ -300,12 +318,14 @@
       "segments": [
         {
           "speaker": "Kamola",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-AriaNeural",
           "rate": -1,
           "text": "postpone"
         }
       ],
-      "durationSeconds": 0.943
+      "durationSeconds": 0.852,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_m2_resubmit",
@@ -313,8 +333,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "b1-m2-resubmit.wav",
-      "canonicalSource": "/lesson-media/english/b1/b1-m2-resubmit.wav",
+      "filename": "b1-m2-resubmit.m4a",
+      "canonicalSource": "/lesson-media/english/b1/b1-m2-resubmit.m4a",
       "titleUz": "Talaffuz: resubmit",
       "titleRu": "Произношение: resubmit",
       "transcript": "resubmit",
@@ -322,12 +342,14 @@
       "segments": [
         {
           "speaker": "Timur",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-GuyNeural",
           "rate": -1,
           "text": "resubmit"
         }
       ],
-      "durationSeconds": 0.777
+      "durationSeconds": 1.028,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_m3_story_dialogue",
@@ -335,8 +357,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "b1-m3-story-dialogue.wav",
-      "canonicalSource": "/lesson-media/english/b1/b1-m3-story-dialogue.wav",
+      "filename": "b1-m3-story-dialogue.m4a",
+      "canonicalSource": "/lesson-media/english/b1/b1-m3-story-dialogue.m4a",
       "posterImage": "/lesson-media/english/b1/b1-m3-story-timeline.png",
       "posterAltUz": "Uç bosqiçli voqea çiziği: taqdimot tayyorgarligi, elektr uzilişi va yutuq poğonasi",
       "posterAltRu": "Трёхэтапная линия событий: подготовка презентации, отключение света и призовой пьедестал",
@@ -348,40 +370,42 @@
       "segments": [
         {
           "speaker": "Bekzod",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-ChristopherNeural",
           "rate": 0,
           "text": "You won't believe what happened at the science hackathon last Friday! While our team was testing the sensor prototype in the workshop where we built it, a sudden storm cut the electricity.",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Nodira",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-GB-LibbyNeural",
           "rate": 0,
           "text": "Oh no! Did you lose all your test data?",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Bekzod",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-ChristopherNeural",
           "rate": 0,
           "text": "Almost! Fortunately, a student who sat at the table beside us lent us a portable battery which kept the laptop running.",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Nodira",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-GB-LibbyNeural",
           "rate": 0,
           "text": "That was lucky! So did you eventually present on stage?",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Bekzod",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-ChristopherNeural",
           "rate": 0,
           "text": "Yes, we eventually reached the final milestone and finished in second place!"
         }
       ],
-      "durationSeconds": 32.13
+      "durationSeconds": 27.661,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_m3_meanwhile",
@@ -389,8 +413,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "b1-m3-meanwhile.wav",
-      "canonicalSource": "/lesson-media/english/b1/b1-m3-meanwhile.wav",
+      "filename": "b1-m3-meanwhile.m4a",
+      "canonicalSource": "/lesson-media/english/b1/b1-m3-meanwhile.m4a",
       "titleUz": "Talaffuz: meanwhile",
       "titleRu": "Произношение: meanwhile",
       "transcript": "meanwhile",
@@ -398,12 +422,14 @@
       "segments": [
         {
           "speaker": "Nodira",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-GB-LibbyNeural",
           "rate": -1,
           "text": "meanwhile"
         }
       ],
-      "durationSeconds": 0.816
+      "durationSeconds": 0.923,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_m3_eventually",
@@ -411,8 +437,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "b1-m3-eventually.wav",
-      "canonicalSource": "/lesson-media/english/b1/b1-m3-eventually.wav",
+      "filename": "b1-m3-eventually.m4a",
+      "canonicalSource": "/lesson-media/english/b1/b1-m3-eventually.m4a",
       "titleUz": "Talaffuz: eventually",
       "titleRu": "Произношение: eventually",
       "transcript": "eventually",
@@ -420,12 +446,14 @@
       "segments": [
         {
           "speaker": "Bekzod",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-ChristopherNeural",
           "rate": -1,
           "text": "eventually"
         }
       ],
-      "durationSeconds": 0.891
+      "durationSeconds": 0.84,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_m3_colleague",
@@ -433,8 +461,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "b1-m3-colleague.wav",
-      "canonicalSource": "/lesson-media/english/b1/b1-m3-colleague.wav",
+      "filename": "b1-m3-colleague.m4a",
+      "canonicalSource": "/lesson-media/english/b1/b1-m3-colleague.m4a",
       "titleUz": "Talaffuz: colleague",
       "titleRu": "Произношение: colleague",
       "transcript": "colleague",
@@ -442,12 +470,14 @@
       "segments": [
         {
           "speaker": "Nodira",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-GB-LibbyNeural",
           "rate": -1,
           "text": "colleague"
         }
       ],
-      "durationSeconds": 0.733
+      "durationSeconds": 0.698,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_m3_milestone",
@@ -455,8 +485,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "b1-m3-milestone.wav",
-      "canonicalSource": "/lesson-media/english/b1/b1-m3-milestone.wav",
+      "filename": "b1-m3-milestone.m4a",
+      "canonicalSource": "/lesson-media/english/b1/b1-m3-milestone.m4a",
       "titleUz": "Talaffuz: milestone",
       "titleRu": "Произношение: milestone",
       "transcript": "milestone",
@@ -464,12 +494,14 @@
       "segments": [
         {
           "speaker": "Bekzod",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-ChristopherNeural",
           "rate": -1,
           "text": "milestone"
         }
       ],
-      "durationSeconds": 0.951
+      "durationSeconds": 0.917,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_m4_decisions_dialogue",
@@ -477,8 +509,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "b1-m4-decisions-dialogue.wav",
-      "canonicalSource": "/lesson-media/english/b1/b1-m4-decisions-dialogue.wav",
+      "filename": "b1-m4-decisions-dialogue.m4a",
+      "canonicalSource": "/lesson-media/english/b1/b1-m4-decisions-dialogue.m4a",
       "posterImage": "/lesson-media/english/b1/b1-m4-decision-board.png",
       "posterAltUz": "Muhokama pufakçalari, tarozi belgisi va ustuvor vazifalar doskasi tasvirlangan panel",
       "posterAltRu": "Диалоговые окна обсуждения, весы выбора и доска приоритетных задач",
@@ -490,33 +522,35 @@
       "segments": [
         {
           "speaker": "Mentor",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-JennyNeural",
           "rate": 0,
           "text": "I reviewed your user feedback notes. Thirty percent of mobile testers could not finish the sign-in screen because the verification code expired too fast.",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Aziz",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-GB-ThomasNeural",
           "rate": 0,
           "text": "Earlier, some teammates suggested adding dark mode first, since users asked for it.",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Mentor",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-JennyNeural",
           "rate": 0,
           "text": "Dark mode is helpful, but sign-in access is our top priority. You must fix the timeout bug before Friday, and you ought to notify the testers once it is ready.",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Aziz",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-GB-ThomasNeural",
           "rate": 0,
           "text": "Good point. I will tell the developers that we are postponing new design features until Monday, and we should run a second test on Saturday morning."
         }
       ],
-      "durationSeconds": 35.381
+      "durationSeconds": 29.184,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_m4_compromise",
@@ -524,8 +558,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "b1-m4-compromise.wav",
-      "canonicalSource": "/lesson-media/english/b1/b1-m4-compromise.wav",
+      "filename": "b1-m4-compromise.m4a",
+      "canonicalSource": "/lesson-media/english/b1/b1-m4-compromise.m4a",
       "titleUz": "Talaffuz: compromise",
       "titleRu": "Произношение: compromise",
       "transcript": "compromise",
@@ -533,12 +567,14 @@
       "segments": [
         {
           "speaker": "Mentor",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-JennyNeural",
           "rate": -1,
           "text": "compromise"
         }
       ],
-      "durationSeconds": 0.93
+      "durationSeconds": 0.963,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_m4_priority",
@@ -546,8 +582,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "b1-m4-priority.wav",
-      "canonicalSource": "/lesson-media/english/b1/b1-m4-priority.wav",
+      "filename": "b1-m4-priority.m4a",
+      "canonicalSource": "/lesson-media/english/b1/b1-m4-priority.m4a",
       "titleUz": "Talaffuz: priority",
       "titleRu": "Произношение: priority",
       "transcript": "priority",
@@ -555,12 +591,14 @@
       "segments": [
         {
           "speaker": "Aziz",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-GB-ThomasNeural",
           "rate": -1,
           "text": "priority"
         }
       ],
-      "durationSeconds": 0.813
+      "durationSeconds": 0.743,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_m4_recommend",
@@ -568,8 +606,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "b1-m4-recommend.wav",
-      "canonicalSource": "/lesson-media/english/b1/b1-m4-recommend.wav",
+      "filename": "b1-m4-recommend.m4a",
+      "canonicalSource": "/lesson-media/english/b1/b1-m4-recommend.m4a",
       "titleUz": "Talaffuz: recommend",
       "titleRu": "Произношение: recommend",
       "transcript": "recommend",
@@ -577,12 +615,14 @@
       "segments": [
         {
           "speaker": "Mentor",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-JennyNeural",
           "rate": -1,
           "text": "recommend"
         }
       ],
-      "durationSeconds": 0.799
+      "durationSeconds": 0.811,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_m4_outcome",
@@ -590,8 +630,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "b1-m4-outcome.wav",
-      "canonicalSource": "/lesson-media/english/b1/b1-m4-outcome.wav",
+      "filename": "b1-m4-outcome.m4a",
+      "canonicalSource": "/lesson-media/english/b1/b1-m4-outcome.m4a",
       "titleUz": "Talaffuz: outcome",
       "titleRu": "Произношение: outcome",
       "transcript": "outcome",
@@ -599,12 +639,14 @@
       "segments": [
         {
           "speaker": "Aziz",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-GB-ThomasNeural",
           "rate": -1,
           "text": "outcome"
         }
       ],
-      "durationSeconds": 0.75
+      "durationSeconds": 0.633,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     },
     {
       "id": "media_eng_b1_exit_dialogue",
@@ -612,8 +654,8 @@
       "kind": "audio",
       "language": "en",
       "reviewStatus": "approved",
-      "filename": "b1-exit-dialogue.wav",
-      "canonicalSource": "/lesson-media/english/b1/b1-exit-dialogue.wav",
+      "filename": "b1-exit-dialogue.m4a",
+      "canonicalSource": "/lesson-media/english/b1/b1-exit-dialogue.m4a",
       "posterImage": "/lesson-media/english/b1/b1-m4-decision-board.png",
       "posterAltUz": "Konferensiya muammosini muhokama qilayotgan ikki iştirokçi va qarorlar doskasi",
       "posterAltRu": "Участники обсуждают техническую неполадку и план действий на доске",
@@ -625,33 +667,35 @@
       "segments": [
         {
           "speaker": "Malika",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-AriaNeural",
           "rate": 0,
           "text": "Hi Rustam! I have just arrived at the Samarkand youth center. My morning train arrived on time, unlike last month.",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Rustam",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-EricNeural",
           "rate": 0,
           "text": "Glad you made it! Actually, we have a small problem. While the opening speaker was connecting his laptop, the main projector cable broke.",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Malika",
-          "voice": "Microsoft Zira Desktop",
+          "voice": "en-US-AriaNeural",
           "rate": 0,
           "text": "Has the technician checked the storage room yet?",
           "pauseAfterMs": 450
         },
         {
           "speaker": "Rustam",
-          "voice": "Microsoft David Desktop",
+          "voice": "en-US-EricNeural",
           "rate": 0,
           "text": "He is looking right now. The organizer said that if we don't find a spare cable by ten fifteen, we should share the slide link with attendees and start the Q and A session fifteen minutes early."
         }
       ],
-      "durationSeconds": 33.248
+      "durationSeconds": 27.543,
+      "provenance": "edge-tts-neural-bre-ame",
+      "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
     }
   ],
   "images": [

@@ -1,5 +1,5 @@
 import { create } from 'zustand';
-import { loadRussian } from '../locales/messages';
+import { isRussianLoaded, loadRussian } from '../locales/messages';
 
 export type Theme = 'light' | 'dark';
 export type Language = 'uz' | 'ru';
@@ -21,18 +21,20 @@ let languageSelection = 0;
 export const usePreferences = create<{
   theme: Theme;
   language: Language;
+  russianLoaded: boolean;
   setTheme: (theme: Theme) => void;
   setLanguage: (language: Language, persist?: boolean) => Promise<void>;
 }>((set) => ({
   theme: readPreference(preferenceKeys.theme, ['light', 'dark'], 'light'),
   language: readPreference(preferenceKeys.language, ['uz', 'ru'], 'uz'),
+  russianLoaded: isRussianLoaded(),
   setTheme: (theme) => { save(preferenceKeys.theme, theme); set({ theme }); },
   setLanguage: async (language, persist = true) => {
     const selection = ++languageSelection;
     if (language === 'ru') await loadRussian();
     if (selection !== languageSelection) return;
     if (persist) save(preferenceKeys.language, language);
-    set({ language });
+    set(language === 'ru' ? { language, russianLoaded: isRussianLoaded() } : { language });
   },
 }));
 

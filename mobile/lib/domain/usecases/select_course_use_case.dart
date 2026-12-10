@@ -9,13 +9,22 @@ class SelectCourseUseCase {
 
   const SelectCourseUseCase(this.courseRepository, this.learnerRepository);
 
-  Future<Course> execute(String courseId) async {
+  Future<Course> execute(
+    String courseId, {
+    bool Function()? isCurrent,
+  }) async {
     final course = await courseRepository.getCourseById(courseId);
     if (course == null) {
       throw EntityNotFoundError('Kurs', courseId);
     }
+    if (isCurrent != null && !isCurrent()) {
+      return course;
+    }
 
     final profile = await learnerRepository.getProfile();
+    if (isCurrent != null && !isCurrent()) {
+      return course;
+    }
     await learnerRepository.updateProfile(
       profile.copyWith(selectedCourseId: courseId),
       fields: {LearnerProfileField.selectedCourse},

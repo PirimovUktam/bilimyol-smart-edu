@@ -101,7 +101,7 @@ void registerTier4Tests() {
         await enterDemoMode(tester);
         await selectCourse(tester, 'course_eng_01');
         await tapText(tester, 'Asoslarini bilaman');
-        await tapText(tester, 'Ixtiyoriy diagnostika');
+        await tapText(tester, 'Diagnostika testini boshlash');
 
         var sawListeningPlayer = false;
         for (var step = 1; step <= 12; step++) {
@@ -131,7 +131,7 @@ void registerTier4Tests() {
               audioHarness.latestController?.loadedAssets.any(
                 (p) =>
                     p.startsWith('assets/lesson_media/english/placement/') &&
-                    p.endsWith('.wav'),
+                    p.endsWith('.m4a'),
               ),
               isTrue,
             );
@@ -194,7 +194,10 @@ void registerTier4Tests() {
         await tapText(tester, 'Darsni boshlash');
         expect(find.byType(InteractiveLessonScreen), findsOneWidget);
         expect(
-          find.text('Travel Logistics & Experiences (Present Perfect vs Past Simple)'),
+          findTextAny(const [
+            'Sayohat logistikasi va tajribalar (Present Perfect vs Past Simple)',
+            'Travel Logistics & Experiences (Present Perfect vs Past Simple)',
+          ]),
           findsWidgets,
         );
 
@@ -209,16 +212,45 @@ void registerTier4Tests() {
           tester,
           '11:15 da 19-darvozadan; turar joy tasdiq xati hali kelmagan edi',
         );
-        await submitFreeTextAnswer(tester, 'left'); // Step 5 -> Step 6
+        if (findTextAny(const ['Keyingi qadam', 'Следующий шаг'])
+            .evaluate()
+            .isNotEmpty) {
+          await advanceLessonStep(tester); // Step 4 -> Step 5
+        }
+        await submitFreeTextAnswer(tester, 'left');
+        if (findTextAny(const ['Keyingi qadam', 'Следующий шаг'])
+            .evaluate()
+            .isNotEmpty) {
+          await advanceLessonStep(tester); // Step 5 -> Step 6
+        }
 
         final speakingField = find.byKey(const Key('self_assessed_text_input'));
+        await tester.ensureVisible(speakingField);
         await tester.enterText(
           speakingField,
           'I have already printed my boarding pass. I checked the itinerary ten minutes ago.',
         );
         await tester.pump();
+        for (final checkboxEl in find.byType(CheckboxListTile).evaluate().toList()) {
+          final cbFinder = find.byWidget(checkboxEl.widget);
+          await tester.ensureVisible(cbFinder);
+          await tester.tap(cbFinder);
+          await tester.pump();
+        }
         await tapTextAny(tester, const ['TEKSHIRISH', 'Проверить']);
-        await advanceLessonStep(tester); // Yakunlash
+        if (findTextAny(const ['Yakunlash', 'Завершить']).evaluate().isNotEmpty) {
+          await advanceLessonStep(tester); // Yakunlash
+        }
+        final completionModalCta = findTextAny(const [
+          'Yo‘l xaritasiga qaytish',
+          'Вернуться к карте пути',
+        ]);
+        if (completionModalCta.evaluate().isNotEmpty) {
+          await tapTextAny(
+            tester,
+            const ['Yo‘l xaritasiga qaytish', 'Вернуться к карте пути'],
+          );
+        }
 
         final snapshotAfterLesson = await readDemoProgressSnapshot();
         final profileAfterLesson =

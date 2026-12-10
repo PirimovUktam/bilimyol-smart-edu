@@ -5,7 +5,6 @@ import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
-import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
@@ -44,36 +43,9 @@ import 'package:bilimyol_mobile/features/lesson/audio_sim_wave_widget.dart';
 import 'package:bilimyol_mobile/features/lesson/interactive_lesson_screen.dart';
 import 'package:bilimyol_mobile/features/lesson/math_function_graph_widget.dart';
 import 'package:bilimyol_mobile/features/reinforcement/reinforcement_sheet.dart';
+import '../helpers/test_fonts.dart';
 
-bool _fontsLoaded = false;
-
-Future<void> _ensureReadableFonts() async {
-  if (_fontsLoaded) return;
-  _fontsLoaded = true;
-  final segoe = File(r'C:\Windows\Fonts\segoeui.ttf');
-  if (segoe.existsSync()) {
-    final bytes = await segoe.readAsBytes();
-    final loader = FontLoader('Plus Jakarta Sans')
-      ..addFont(Future.value(ByteData.sublistView(bytes)));
-    await loader.load();
-  }
-  final consola = File(r'C:\Windows\Fonts\consola.ttf');
-  if (consola.existsSync()) {
-    final bytes = await consola.readAsBytes();
-    final loader = FontLoader('JetBrains Mono')
-      ..addFont(Future.value(ByteData.sublistView(bytes)));
-    await loader.load();
-  }
-  final materialIcons = File(
-    r'C:\Users\user\flutter\bin\cache\artifacts\material_fonts\MaterialIcons-Regular.otf',
-  );
-  if (materialIcons.existsSync()) {
-    final bytes = await materialIcons.readAsBytes();
-    final loader = FontLoader('MaterialIcons')
-      ..addFont(Future.value(ByteData.sublistView(bytes)));
-    await loader.load();
-  }
-}
+Future<void> _ensureReadableFonts() => ensureReadableTestFonts();
 
 Future<void> _maybeCapturePng(
   WidgetTester tester,
@@ -1118,9 +1090,9 @@ void main() {
       await tester.pumpAndSettle();
 
       expect(find.text('Davom etiş'), findsOneWidget);
-      expect(find.text('0/7 dars'), findsNothing);
+      expect(find.text('0 dars'), findsNothing);
       expect(find.text('Ta’lim yölini oçiş'), findsNothing);
-      expect(find.textContaining('2/7 dars'), findsOneWidget);
+      expect(find.text('2 dars'), findsOneWidget);
     });
 
     testWidgets('Bare reset-password deep link without recovery session redirects to /login via GoRouter', (tester) async {
@@ -1234,7 +1206,7 @@ void main() {
           'completedReinforcementIds': <String>[],
           'createdAt': 1,
         },
-        'history': const [],
+        'history': const <Object?>[],
       });
       SharedPreferences.setMockInitialValues({
         LocalStorageService.productTourCompletedKey: true,

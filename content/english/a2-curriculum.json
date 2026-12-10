@@ -4,7 +4,10 @@
   "courseId": "course_eng_01",
   "cefrLevel": "A2",
   "starterLessonId": "lesson_eng_starter",
-  "foundationLessonIds": ["lesson_eng_starter", "lesson_eng_foundation_02"],
+  "foundationLessonIds": [
+    "lesson_eng_starter",
+    "lesson_eng_foundation_02"
+  ],
   "skills": [
     "skill_eng_vocab",
     "skill_eng_grammar",
@@ -32,7 +35,9 @@
       "titleRu": "Транспорт и ориентирование в городе",
       "canDoObjectiveUz": "Şahar xaritasida manzilni tuşuntiradi va buriliş yönalişlarini ajratadi.",
       "canDoObjectiveRu": "Объясняет маршрут по городу и понимает указания поворотов.",
-      "prerequisites": ["node_eng_a1_exit"],
+      "prerequisites": [
+        "node_eng_a1_exit"
+      ],
       "units": [
         {
           "id": "unit_eng_a2_u1",
@@ -42,7 +47,9 @@
           "titleRu": "Раздел 1: Метро, автобус и направления",
           "canDoObjectiveUz": "Bekat va manzilgaça yöl körsatişni tinglab tuşunadi.",
           "canDoObjectiveRu": "Понимает на слух объяснение дороги до остановки.",
-          "prerequisites": ["node_eng_a1_exit"],
+          "prerequisites": [
+            "node_eng_a1_exit"
+          ],
           "plannedLessonIds": [
             "lesson_eng_a2_m1_directions",
             "lesson_eng_a2_u1_checkpoint"
@@ -73,7 +80,9 @@
       "titleRu": "Покупки, цены и сравнения",
       "canDoObjectiveUz": "Narx va ölçamlarni söraydi, ikkita mahsulotni qiyoslaydi.",
       "canDoObjectiveRu": "Спрашивает цену и размер, сравнивает два товара.",
-      "prerequisites": ["node_eng_a2_u1_checkpoint"],
+      "prerequisites": [
+        "node_eng_a2_u1_checkpoint"
+      ],
       "units": [
         {
           "id": "unit_eng_a2_u2",
@@ -83,7 +92,9 @@
           "titleRu": "Раздел 2: Диалоги в магазине и степени сравнения",
           "canDoObjectiveUz": "Çegirma e’lonidan foyda va narxni topadi.",
           "canDoObjectiveRu": "Находит выгоду и итоговую цену в объявлении о скидке.",
-          "prerequisites": ["node_eng_a2_u1_checkpoint"],
+          "prerequisites": [
+            "node_eng_a2_u1_checkpoint"
+          ],
           "plannedLessonIds": [
             "lesson_eng_a2_m2_shopping",
             "lesson_eng_a2_u2_checkpoint"
@@ -113,7 +124,9 @@
       "titleRu": "Приглашения, прошлые события и планы",
       "canDoObjectiveUz": "«Would you like...» bilan taklif bildiradi va dam oliş rejasini tuzadi.",
       "canDoObjectiveRu": "Делает вежливые приглашения и обсуждает планы на выходные.",
-      "prerequisites": ["node_eng_a2_u2_checkpoint"],
+      "prerequisites": [
+        "node_eng_a2_u2_checkpoint"
+      ],
       "units": [
         {
           "id": "unit_eng_a2_u3",
@@ -123,7 +136,9 @@
           "titleRu": "Раздел 3: Past Simple и «be going to»",
           "canDoObjectiveUz": "Keça bölgan voqea va ertangi rejani farqlab aytadi.",
           "canDoObjectiveRu": "Различает события прошлого и планы на ближайшее будущее.",
-          "prerequisites": ["node_eng_a2_u2_checkpoint"],
+          "prerequisites": [
+            "node_eng_a2_u2_checkpoint"
+          ],
           "plannedLessonIds": [
             "lesson_eng_a2_m3_plans",
             "lesson_eng_a2_u3_checkpoint"
@@ -153,7 +168,9 @@
       "titleRu": "Короткие объявления и сообщения о встрече",
       "canDoObjectiveUz": "Vokzal/tadbir e’lonini tuşunadi va uçraşuv vaqti haqida qisqa xat yozadi.",
       "canDoObjectiveRu": "Понимает расписание объявлений и пишет сообщение о встрече.",
-      "prerequisites": ["node_eng_a2_u3_checkpoint"],
+      "prerequisites": [
+        "node_eng_a2_u3_checkpoint"
+      ],
       "units": [
         {
           "id": "unit_eng_a2_u4",
@@ -163,7 +180,9 @@
           "titleRu": "Раздел 4: Практическое письмо и итоговый тест A2",
           "canDoObjectiveUz": "Özgarişlar haqidagi e’lonni öqib töğri qaror qabul qiladi.",
           "canDoObjectiveRu": "Читает уведомление об изменении времени и принимает верное решение.",
-          "prerequisites": ["node_eng_a2_u3_checkpoint"],
+          "prerequisites": [
+            "node_eng_a2_u3_checkpoint"
+          ],
           "plannedLessonIds": [
             "lesson_eng_a2_m4_messages",
             "lesson_eng_a2_exit"
@@ -198,7 +217,9 @@
       "unitId": "unit_eng_a2_u1",
       "canDoObjective": "Şahar köçalarida metro yoki avtobus bekatiga yöl söraydi va berilgan yönalişni tinglab tuşunadi.",
       "canDoObjectiveRu": "Спрашивает дорогу к метро или остановке и понимает устные указания маршрута.",
-      "prerequisites": ["node_eng_a1_exit"],
+      "prerequisites": [
+        "node_eng_a1_exit"
+      ],
       "title": "Transport va şahar böylab yöl söraş",
       "titleRu": "Транспорт и ориентирование в городе",
       "estimatedMinutes": 8,
@@ -221,10 +242,30 @@
           "ru": "Вспомните предлоги «beside, behind» из A1 и перейдите к глаголам движения по улице."
         },
         "vocabularyItems": [
-          { "word": "turn left", "uz": "çapga burilmoq", "ru": "повернуть налево", "ipa": "/tɜːn left/" },
-          { "word": "go past", "uz": "yonidan ötmoq", "ru": "пройти мимо", "ipa": "/ɡəʊ pɑːst/" },
-          { "word": "across from", "uz": "qarama-qarşi tomonda", "ru": "напротив", "ipa": "/əˈkrɒs frɒm/" },
-          { "word": "bus stop", "uz": "avtobus bekati", "ru": "автобусная остановка", "ipa": "/ˈbʌs stɒp/" }
+          {
+            "word": "turn left",
+            "uz": "çapga burilmoq",
+            "ru": "повернуть налево",
+            "ipa": "/tɜːn left/"
+          },
+          {
+            "word": "go past",
+            "uz": "yonidan ötmoq",
+            "ru": "пройти мимо",
+            "ipa": "/ɡəʊ pɑːst/"
+          },
+          {
+            "word": "across from",
+            "uz": "qarama-qarşi tomonda",
+            "ru": "напротив",
+            "ipa": "/əˈkrɒs frɒm/"
+          },
+          {
+            "word": "bus stop",
+            "uz": "avtobus bekati",
+            "ru": "автобусная остановка",
+            "ipa": "/ˈbʌs stɒp/"
+          }
         ],
         "grammarNote": {
           "rule": "Imperatives + Prepositions of Movement (along / past / across from)",
@@ -297,6 +338,12 @@
             "Walk past the post office — Poçta yonidan öting",
             "Turn right at the pharmacy — Dorixonada öngga buriling",
             "Across from the park — Boğning qarama-qarşi tomonida"
+          ],
+          "highlightNotesRu": [
+            "Go straight along Navoi Street — Идите прямо по улице Навои",
+            "Walk past the post office — Пройдите мимо почты",
+            "Turn right at the pharmacy — Поверните направо у аптеки",
+            "Across from the park — Напротив парка"
           ]
         },
         {
@@ -311,7 +358,7 @@
             "id": "media_eng_a2_m1_directions_dialogue",
             "kind": "audio",
             "language": "en",
-            "source": "/lesson-media/english/a2/a2-m1-directions-dialogue.wav",
+            "source": "/lesson-media/english/a2/a2-m1-directions-dialogue.m4a",
             "title": "Oybek metrosiga yöl söraş suhbati",
             "titleUz": "Oybek metrosiga yöl söraş suhbati",
             "titleRu": "Диалог о дороге к станции метро Ойбек",
@@ -320,13 +367,10 @@
             "posterAlt": "Köçalar kesişmasi, bino belgilari va punktir yönaliş çiziği körsatilgan şahar xaritasi",
             "posterAltUz": "Köçalar kesişmasi, bino belgilari va punktir yönaliş çiziği körsatilgan şahar xaritasi",
             "posterAltRu": "Городская карта с перекрёстками, значками зданий и пунктирным маршрутом",
-            "durationSeconds": 20.2,
-            "reviewStatus": "approved"
-          },
-          "visualModelData": {
-            "type": "audio_wave",
-            "audioTranscript": "Tourist: Excuse me, how do I get to Oybek Metro Station?\nKamola: Go straight along Navoi Street, walk past the post office, and turn right at the pharmacy. The metro entrance is across from the park.\nTourist: Thank you! And where is the bus stop?\nKamola: Turn left after the bookshop. The bus stop is right there.",
-            "speakerName": "Tourist & Kamola"
+            "durationSeconds": 16.278,
+            "reviewStatus": "approved",
+            "provenance": "edge-tts-neural-bre-ame",
+            "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
           }
         },
         {
@@ -350,11 +394,20 @@
               "example": "Turn left after the bookshop to reach the bus stop.",
               "exampleUz": "Bekatga çiqiş uçun kitob dökonidan keyin çapga buriling.",
               "exampleRu": "Поверните налево после книжного магазина, чтобы выйти к остановке.",
-              "audioSrc": "/lesson-media/english/a2/a2-m1-turn-left.wav",
+              "audioSrc": "/lesson-media/english/a2/a2-m1-turn-left.m4a",
               "imageSrc": "/lesson-media/english/a2/a2-m1-city-map.png",
               "alt": "Şahar xaritasi: bino belgilari, köçalar va punktir yöl çiziği",
               "altRu": "Городская карта со значками зданий, улицами и пунктирной линией пути",
-              "srsDefaults": { "initialBucket": 0, "intervalsDays": [0, 1, 3, 7, 14] }
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
             },
             {
               "id": "fc_eng_a2_m1_2",
@@ -368,11 +421,20 @@
               "example": "Go past the post office and stay on Navoi Street.",
               "exampleUz": "Poçta yonidan öting va Navoiy köçasida davom eting.",
               "exampleRu": "Пройдите мимо почты и идите дальше по улице Навои.",
-              "audioSrc": "/lesson-media/english/a2/a2-m1-go-past.wav",
+              "audioSrc": "/lesson-media/english/a2/a2-m1-go-past.m4a",
               "imageSrc": "/lesson-media/english/a2/a2-m1-city-map.png",
               "alt": "Poçta, dorixona va yaşil boğ tasvirlangan şahar çorrahasi",
               "altRu": "Городской перекрёсток со значками почты, аптеки и зелёного сквера",
-              "srsDefaults": { "initialBucket": 0, "intervalsDays": [0, 1, 3, 7, 14] }
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
             },
             {
               "id": "fc_eng_a2_m1_3",
@@ -386,11 +448,20 @@
               "example": "The metro entrance is across from the green park.",
               "exampleUz": "Metro kiriş joyi yaşil boğning qarama-qarşi tomonida.",
               "exampleRu": "Вход в метро находится напротив зелёного парка.",
-              "audioSrc": "/lesson-media/english/a2/a2-m1-across-from.wav",
+              "audioSrc": "/lesson-media/english/a2/a2-m1-across-from.m4a",
               "imageSrc": "/lesson-media/english/a2/a2-m1-city-map.png",
               "alt": "Piyoda ötiş çiziğining ikki çetida joylaşgan bino va yaşil boğ",
               "altRu": "Здание и зелёный парк по две стороны от городской дороги",
-              "srsDefaults": { "initialBucket": 0, "intervalsDays": [0, 1, 3, 7, 14] }
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
             },
             {
               "id": "fc_eng_a2_m1_4",
@@ -404,11 +475,20 @@
               "example": "Wait at the bus stop near the corner bookshop.",
               "exampleUz": "Burçakdagi kitob dökoni yaqinidagi bekatda kuting.",
               "exampleRu": "Подождите на остановке рядом с угловым книжным магазином.",
-              "audioSrc": "/lesson-media/english/a2/a2-m1-bus-stop.wav",
+              "audioSrc": "/lesson-media/english/a2/a2-m1-bus-stop.m4a",
               "imageSrc": "/lesson-media/english/a2/a2-m1-city-map.png",
               "alt": "Şahar köçasi burçagida oq kartoçkada çizilgan kök transport belgisi",
               "altRu": "Синий дорожный значок с городским транспортом в углу схемы",
-              "srsDefaults": { "initialBucket": 0, "intervalsDays": [0, 1, 3, 7, 14] }
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
             }
           ]
         },
@@ -456,7 +536,13 @@
             "explanation": "Kamola «walk past the post office, and turn right at the pharmacy. The metro entrance is across from the park» deb aniq tuşuntirdi.",
             "explanationRu": "Камола чётко сказала: пройти мимо почты, повернуть направо у аптеки, вход в метро напротив парка.",
             "wrongFeedback": "Audioda sayyoh qaysi bino yonida burilişi va metro kiriş joyi nimaning qarşisida ekanini diqqat bilan qayta tinglang.",
-            "wrongFeedbackRu": "Переслушайте в аудио, у какого здания нужно повернуть направо и напротив чего находится вход в метро."
+            "wrongFeedbackRu": "Переслушайте в аудио, у какого здания нужно повернуть направо и напротив чего находится вход в метро.",
+            "optionsRu": [
+              "Поворачивает направо у аптеки, метро находится напротив парка",
+              "Поворачивает налево после книжного магазина, метро рядом с почтой",
+              "Поворачивает направо у почты, метро позади книжного магазина",
+              "Идёт прямо через парк, автобусная остановка внутри метро"
+            ]
           }
         },
         {
@@ -520,8 +606,17 @@
         "text": "«Novvoyxona yonidan öting va çapga buriling» gapini töğri tartibda tuzing:",
         "textRu": "Составьте предложение «Пройдите мимо пекарни и поверните налево» в правильном порядке:",
         "options": [],
-        "orderedTokens": ["Walk", "past", "the bakery", "and", "turn", "left."],
-        "acceptedAnswers": ["Walk past the bakery and turn left."],
+        "orderedTokens": [
+          "walk",
+          "past",
+          "the bakery",
+          "and",
+          "turn",
+          "left"
+        ],
+        "acceptedAnswers": [
+          "Walk past the bakery and turn left."
+        ],
         "explanation": "Töğri tartib: Walk past + the bakery + and + turn + left.",
         "explanationRu": "Правильный порядок: Walk past + the bakery + and + turn + left.",
         "wrongFeedback": "Avval yönaliş bildiruvçi buyruq iborasi va joy nomini, keyin boğlovçi va oxirida buriliş körsatmasini joylang.",
@@ -539,7 +634,9 @@
       "unitId": "unit_eng_a2_u1",
       "canDoObjective": "Avtobusdagi almaşiş körsatmasini tinglab, keyingi harakatni töğri tanlaydi.",
       "canDoObjectiveRu": "Понимает устное указание о пересадке в автобусе и выбирает верное действие.",
-      "prerequisites": ["node_eng_a2_m1_directions"],
+      "prerequisites": [
+        "node_eng_a2_m1_directions"
+      ],
       "title": "1-bölim sinovi: Avtobus va almaşiş",
       "titleRu": "Проверка раздела 1: Автобус и пересадка",
       "estimatedMinutes": 6,
@@ -562,24 +659,44 @@
           "ru": "Вспомните выражения «Get off», «walk past», «across from»."
         },
         "vocabularyItems": [
-          { "word": "get off", "uz": "transportdan tuşmoq", "ru": "выйти из транспорта", "ipa": "/ɡet ɒf/" },
-          { "word": "corner cafe", "uz": "burçakdagi kafe", "ru": "кафе на углу", "ipa": "/ˈkɔːnə ˈkæfeɪ/" }
+          {
+            "word": "get off",
+            "uz": "transportdan tuşmoq",
+            "ru": "выйти из транспорта",
+            "ipa": "/ɡet ɒf/"
+          },
+          {
+            "word": "corner cafe",
+            "uz": "burçakdagi kafe",
+            "ru": "кафе на углу",
+            "ipa": "/ˈkɔːnə ˈkæfeɪ/"
+          }
         ],
         "grammarNote": {
           "rule": "Sequential Directions (Get off at ... -> Walk past ... -> Take bus ...)",
           "simpleExplanationUz": "Bir neçta bosqiçli yölda har bir harakat buyruq fe’li bilan ketma-ket beriladi.",
           "simpleExplanationRu": "В маршруте с пересадкой действия перечисляются последовательно глаголами в повелительной форме.",
           "structure": "Get off at [stop], walk past [landmark], and take [bus number].",
-          "positiveExamples": ["Get off at the second stop across from the museum."],
-          "negativeExamples": ["Do not stay on the first bus after the second stop."],
-          "questions": ["Does this bus go to Chorsu Bazaar?"],
-          "commonMistakes": ["«Get off» (tuşmoq) va «Get on» (çiqmoq) fe’llarini adaştiriş."]
+          "positiveExamples": [
+            "Get off at the second stop across from the museum."
+          ],
+          "negativeExamples": [
+            "Do not stay on the first bus after the second stop."
+          ],
+          "questions": [
+            "Does this bus go to Chorsu Bazaar?"
+          ],
+          "commonMistakes": [
+            "«Get off» (tuşmoq) va «Get on» (çiqmoq) fe’llarini adaştiriş."
+          ]
         },
         "pronunciationFocus": {
           "uz": "«twenty-eight» /ˌtwenti ˈeɪt/ sonida ikkinçi qismga urğu tuşadi.",
           "ru": "В числительном «twenty-eight» /ˌtwenti ˈeɪt/ основное ударение падает на «eight»."
         },
-        "examples": ["Get off at the second stop across from the history museum."],
+        "examples": [
+          "Get off at the second stop across from the history museum."
+        ],
         "guidedPractice": {
           "uz": "Haydovçining javobini diqqat bilan tinglang.",
           "ru": "Внимательно прослушайте ответ водителя."
@@ -631,7 +748,7 @@
             "id": "media_eng_a2_u1_cp_bus",
             "kind": "audio",
             "language": "en",
-            "source": "/lesson-media/english/a2/a2-u1-cp-bus-announcement.wav",
+            "source": "/lesson-media/english/a2/a2-u1-cp-bus-announcement.m4a",
             "title": "1-bölim sinovi: Avtobusda almaşiş suhbati",
             "titleUz": "1-bölim sinovi: Avtobusda almaşiş suhbati",
             "titleRu": "Проверка раздела 1: Разговор в автобусе о пересадке",
@@ -640,13 +757,10 @@
             "posterAlt": "Şahar köçalari, bekat belgisi va piyoda yölaklari çizilgan xarita",
             "posterAltUz": "Şahar köçalari, bekat belgisi va piyoda yölaklari çizilgan xarita",
             "posterAltRu": "Городские улицы, значок транспорта и пешеходные переходы на карте",
-            "durationSeconds": 19.018,
-            "reviewStatus": "approved"
-          },
-          "visualModelData": {
-            "type": "audio_wave",
-            "audioTranscript": "Timur: Excuse me, does this bus go to Chorsu Bazaar?\nDriver: Not directly. Get off at the second stop across from the history museum, walk past the corner cafe, and take bus number twenty-eight.\nTimur: Second stop across from the museum, then bus twenty-eight. Got it, thanks!",
-            "speakerName": "Timur & Driver"
+            "durationSeconds": 14.051,
+            "reviewStatus": "approved",
+            "provenance": "edge-tts-neural-bre-ame",
+            "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
           }
         },
         {
@@ -712,13 +826,33 @@
         "questionType": "word_match",
         "evaluationMode": "deterministic",
         "text": "Transport va yöl körsatiş iboralarini özbekça ma’nosi bilan juftlang:",
-        "textRu": "Соедините фразы о транспорте и маршруте с их узбекским переводом:",
+        "textRu": "Соедините фразы о транспорте и маршруте с их переводом:",
         "options": [],
         "matchPairs": [
-          { "id": "pair_a2_u1_1", "left": "get off", "right": "tuşmoq" },
-          { "id": "pair_a2_u1_2", "left": "turn right", "right": "öngga burilmoq" },
-          { "id": "pair_a2_u1_3", "left": "go past", "right": "yonidan ötmoq" },
-          { "id": "pair_a2_u1_4", "left": "corner cafe", "right": "burçakdagi kafe" }
+          {
+            "id": "pair_a2_u1_1",
+            "left": "get off",
+            "right": "tuşmoq",
+            "rightRu": "выходить (из транспорта)"
+          },
+          {
+            "id": "pair_a2_u1_2",
+            "left": "turn right",
+            "right": "öngga burilmoq",
+            "rightRu": "повернуть направо"
+          },
+          {
+            "id": "pair_a2_u1_3",
+            "left": "go past",
+            "right": "yonidan ötmoq",
+            "rightRu": "пройти мимо"
+          },
+          {
+            "id": "pair_a2_u1_4",
+            "left": "corner cafe",
+            "right": "burçakdagi kafe",
+            "rightRu": "кафе на углу"
+          }
         ],
         "explanation": "«get off» — tuşmoq, «turn right» — öngga burilmoq, «go past» — yonidan ötmoq, «corner cafe» — burçakdagi kafe.",
         "explanationRu": "Все четыре пары транспортной лексики сопоставлены точно.",
@@ -762,7 +896,13 @@
         "explanation": "Matndagi «across from the fountain» iborasi favvoraning qarama-qarşi tomonini bildiradi.",
         "explanationRu": "Фраза «across from the fountain» означает прямо напротив фонтана.",
         "wrongFeedback": "Matndagi favvora atrofidagi harakat yönalişi va metro zinapoyasi joylaşuvini qayta öqing.",
-        "wrongFeedbackRu": "Перечитайте в тексте ориентир у фонтана и точное расположение входа в метро."
+        "wrongFeedbackRu": "Перечитайте в тексте ориентир у фонтана и точное расположение входа в метро.",
+        "optionsRu": [
+          "Напротив фонтана",
+          "Внутри библиотеки, перед левым поворотом",
+          "Справа от проспекта Мустакиллик",
+          "В пяти минутах позади фонтана"
+        ]
       }
     },
     {
@@ -776,7 +916,9 @@
       "unitId": "unit_eng_a2_u2",
       "canDoObjective": "Dökonda narx va miqdor söraydi («How much / How many»), ikkita buyumni qiyoslaydi.",
       "canDoObjectiveRu": "Спрашивает цену и количество («How much / How many») и сравнивает два товара.",
-      "prerequisites": ["node_eng_a2_u1_checkpoint"],
+      "prerequisites": [
+        "node_eng_a2_u1_checkpoint"
+      ],
       "title": "Xarid qiliş, narxlar va taqqoslaş",
       "titleRu": "Покупки, цены и сравнения",
       "estimatedMinutes": 8,
@@ -797,10 +939,30 @@
           "ru": "Как по-английски сказать, какая из двух курток дешевле?"
         },
         "vocabularyItems": [
-          { "word": "discount", "uz": "çegirma", "ru": "скидка", "ipa": "/ˈdɪskaʊnt/" },
-          { "word": "receipt", "uz": "xarid çeki", "ru": "чек оплаты", "ipa": "/rɪˈsiːt/" },
-          { "word": "cheaper", "uz": "arzonroq", "ru": "дешевле", "ipa": "/ˈtʃiːpə/" },
-          { "word": "how much", "uz": "qança turadi", "ru": "сколько стоит", "ipa": "/haʊ mʌtʃ/" }
+          {
+            "word": "discount",
+            "uz": "çegirma",
+            "ru": "скидка",
+            "ipa": "/ˈdɪskaʊnt/"
+          },
+          {
+            "word": "receipt",
+            "uz": "xarid çeki",
+            "ru": "чек оплаты",
+            "ipa": "/rɪˈsiːt/"
+          },
+          {
+            "word": "cheaper",
+            "uz": "arzonroq",
+            "ru": "дешевле",
+            "ipa": "/ˈtʃiːpə/"
+          },
+          {
+            "word": "how much",
+            "uz": "qança turadi",
+            "ru": "сколько стоит",
+            "ipa": "/haʊ mʌtʃ/"
+          }
         ],
         "grammarNote": {
           "rule": "How much vs How many + Comparatives (-er / more)",
@@ -873,6 +1035,12 @@
             "How many shirts? — Neçta köylak?",
             "cheaper than ... — ...dan arzonroq",
             "more comfortable than ... — ...dan qulayroq"
+          ],
+          "highlightNotesRu": [
+            "How much does it cost? — Сколько это стоит?",
+            "How many shirts? — Сколько рубашек?",
+            "cheaper than ... — дешевле, чем ...",
+            "more comfortable than ... — более удобный, чем ..."
           ]
         },
         {
@@ -894,7 +1062,8 @@
             "alt": "Kiyim ilgiçida uzun yaşil palto va yulduzça belgili kök kurtka, peştaxtada esa sumka, tangalar va çek qoğozi",
             "altUz": "Kiyim ilgiçida uzun yaşil palto va yulduzça belgili kök kurtka, peştaxtada esa sumka, tangalar va çek qoğozi",
             "altRu": "На вешалке длинное зелёное пальто и синяя куртка со значком звезды, на прилавке пакет, монеты и бумажная лента",
-            "reviewStatus": "approved"
+            "reviewStatus": "approved",
+            "provenance": "local-svg-playwright-chromium"
           }
         },
         {
@@ -909,22 +1078,19 @@
             "id": "media_eng_a2_m2_shop_dialogue",
             "kind": "audio",
             "language": "en",
-            "source": "/lesson-media/english/a2/a2-m2-shop-dialogue.wav",
+            "source": "/lesson-media/english/a2/a2-m2-shop-dialogue.m4a",
             "title": "Kiyim dökonida narx va çegirma suhbati",
             "titleUz": "Kiyim dökonida narx va çegirma suhbati",
             "titleRu": "Диалог в магазине одежды о цене и скидке",
-            "transcript": "Customer: Excuse me, how much is the green winter coat?\nCashier: The green coat is eighty dollars. The blue jacket is cheaper today — with our twenty percent student discount, it is only forty-eight dollars.\nCustomer: Forty-eight dollars? That is much better! I'll take the blue jacket, please. May I have a receipt?\nCashier: Of course! Here is your receipt and bag.",
+            "transcript": "Customer: Excuse me, how much is the green winter coat?\nCashier: The green coat is eighty dollars. The blue jacket is cheaper today, with our twenty percent student discount, it is only forty-eight dollars.\nCustomer: Forty-eight dollars? That is much better! I'll take the blue jacket, please. May I have a receipt?\nCashier: Of course! Here is your receipt and bag.",
             "posterImage": "/lesson-media/english/a2/a2-m2-shop-comparison.png",
             "posterAlt": "Dökonda ikki xil kurtka, xarid sumkasi va kassa peştaxtasi tasviri",
             "posterAltUz": "Dökonda ikki xil kurtka, xarid sumkasi va kassa peştaxtasi tasviri",
             "posterAltRu": "Две разные куртки на вешалке, пакет и кассовый прилавок в магазине",
-            "durationSeconds": 24.237,
-            "reviewStatus": "approved"
-          },
-          "visualModelData": {
-            "type": "audio_wave",
-            "audioTranscript": "Customer: Excuse me, how much is the green winter coat?\nCashier: The green coat is eighty dollars. The blue jacket is cheaper today — with our twenty percent student discount, it is only forty-eight dollars.\nCustomer: Forty-eight dollars? That is much better! I'll take the blue jacket, please. May I have a receipt?\nCashier: Of course! Here is your receipt and bag.",
-            "speakerName": "Customer & Cashier"
+            "durationSeconds": 18.099,
+            "reviewStatus": "approved",
+            "provenance": "edge-tts-neural-bre-ame",
+            "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
           }
         },
         {
@@ -948,11 +1114,20 @@
               "example": "Students get a twenty percent discount on Friday.",
               "exampleUz": "Talabalar juma kuni yigirma foizli çegirma oladi.",
               "exampleRu": "По пятницам студенты получают скидку двадцать процентов.",
-              "audioSrc": "/lesson-media/english/a2/a2-m2-discount.wav",
+              "audioSrc": "/lesson-media/english/a2/a2-m2-discount.m4a",
               "imageSrc": "/lesson-media/english/a2/a2-m2-shop-comparison.png",
               "alt": "Kiyim ilgiçida oltin yulduzça belgisi osilgan kök kurtka",
               "altRu": "Синяя куртка на вешалке с золотой звёздочкой на плече",
-              "srsDefaults": { "initialBucket": 0, "intervalsDays": [0, 1, 3, 7, 14] }
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
             },
             {
               "id": "fc_eng_a2_m2_2",
@@ -964,13 +1139,22 @@
               "ipaAmE": "/rɪˈsiːt/",
               "cefrLevel": "A2",
               "example": "Please keep your receipt after paying at the desk.",
-              "exampleUz": "Kassada tölagandan keyin qoğoz hujjatni saqlab qöying.",
-              "exampleRu": "Пожалуйста, сохраните бумажный документ после оплаты на кассе.",
-              "audioSrc": "/lesson-media/english/a2/a2-m2-receipt.wav",
+              "exampleUz": "Kassada tölagandan keyin xarid çekini saqlab qöying.",
+              "exampleRu": "Пожалуйста, сохраните чек после оплаты на кассе.",
+              "audioSrc": "/lesson-media/english/a2/a2-m2-receipt.m4a",
               "imageSrc": "/lesson-media/english/a2/a2-m2-shop-comparison.png",
-              "alt": "Dökon peştaxtasida qoğoz lentali hujjat, yaşil paket va tangalar",
-              "altRu": "На прилавке магазина длинный бумажный бланк с волнистым краем, пакет и монеты",
-              "srsDefaults": { "initialBucket": 0, "intervalsDays": [0, 1, 3, 7, 14] }
+              "alt": "Dökon peştaxtasida tölqinsimon çetli qoğoz kvitansiya lentasi, yaşil paket va tangalar",
+              "altRu": "На прилавке магазина длинная бумажная квитанция с волнистым краем, пакет и монеты",
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
             },
             {
               "id": "fc_eng_a2_m2_3",
@@ -984,11 +1168,20 @@
               "example": "This blue jacket is cheaper than the winter coat.",
               "exampleUz": "Bu kök kurtka qişki paltodan arzonroq.",
               "exampleRu": "Эта синяя куртка дешевле зимнего пальто.",
-              "audioSrc": "/lesson-media/english/a2/a2-m2-cheaper.wav",
+              "audioSrc": "/lesson-media/english/a2/a2-m2-cheaper.m4a",
               "imageSrc": "/lesson-media/english/a2/a2-m2-shop-comparison.png",
               "alt": "Kiyim ilgiçidagi uzun yaşil palto va ixçamroq kök kurtka yorliqlari",
               "altRu": "Длинное зелёное пальто и короткая синяя куртка с разными бирками",
-              "srsDefaults": { "initialBucket": 0, "intervalsDays": [0, 1, 3, 7, 14] }
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
             },
             {
               "id": "fc_eng_a2_m2_4",
@@ -1002,11 +1195,20 @@
               "example": "Excuse me, how much is this green backpack?",
               "exampleUz": "Keçirasiz, bu yaşil ryukzak qança turadi?",
               "exampleRu": "Извините, сколько стоит этот зелёный рюкзак?",
-              "audioSrc": "/lesson-media/english/a2/a2-m2-how-much.wav",
+              "audioSrc": "/lesson-media/english/a2/a2-m2-how-much.m4a",
               "imageSrc": "/lesson-media/english/a2/a2-m2-shop-comparison.png",
               "alt": "Dökon peştaxtasida sariq tangalar ustuni va yorliqli kiyimlar",
               "altRu": "Ряд золотых монет на прилавке рядом с бирками на одежде",
-              "srsDefaults": { "initialBucket": 0, "intervalsDays": [0, 1, 3, 7, 14] }
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
             }
           ]
         },
@@ -1032,10 +1234,30 @@
             "textRu": "Сопоставьте слова о магазине и ценах с их значением:",
             "options": [],
             "matchPairs": [
-              { "id": "pair_a2_m2_1", "left": "discount", "right": "çegirma" },
-              { "id": "pair_a2_m2_2", "left": "receipt", "right": "xarid çeki" },
-              { "id": "pair_a2_m2_3", "left": "cheaper", "right": "arzonroq" },
-              { "id": "pair_a2_m2_4", "left": "more expensive", "right": "qimmatroq" }
+              {
+                "id": "pair_a2_m2_1",
+                "left": "discount",
+                "right": "çegirma",
+                "rightRu": "скидка"
+              },
+              {
+                "id": "pair_a2_m2_2",
+                "left": "receipt",
+                "right": "xarid çeki",
+                "rightRu": "чек оплаты"
+              },
+              {
+                "id": "pair_a2_m2_3",
+                "left": "cheaper",
+                "right": "arzonroq",
+                "rightRu": "дешевле"
+              },
+              {
+                "id": "pair_a2_m2_4",
+                "left": "more expensive",
+                "right": "qimmatroq",
+                "rightRu": "дороже"
+              }
             ],
             "explanation": "«cheaper» (arzonroq) va «more expensive» (qimmatroq) juftliklari qiyosiy sifatlarning ikki qolipini körsatadi.",
             "explanationRu": "Пара «cheaper» и «more expensive» наглядно показывает два способа образования сравнительной степени.",
@@ -1065,7 +1287,9 @@
             "text": "Böş joyga sanalmaydigan «narx» söroği uçun töğri sözni yozing: «Excuse me, how ___ does the blue jacket cost?»",
             "textRu": "Впишите верное слово для вопроса о цене: «Excuse me, how ___ does the blue jacket cost?»",
             "options": [],
-            "acceptedAnswers": ["much"],
+            "acceptedAnswers": [
+              "much"
+            ],
             "explanation": "Narx va pul sanalmaydigan tuşunça bölgani uçun «How much does ... cost?» deyiladi.",
             "explanationRu": "Цена и деньги — неисчисляемое понятие, поэтому используется «How much does ... cost?».",
             "wrongFeedback": "Narx söraşda «how» dan keyin sanalmaydigan otlar bilan işlatiladigan miqdor sözini yozing.",
@@ -1124,7 +1348,9 @@
       "unitId": "unit_eng_a2_u2",
       "canDoObjective": "Dökon e’lonidan çegirma va yakuniy narxni hisoblab topadi, «much/many» hamda qiyosiy sifatlarni qöllaydi.",
       "canDoObjectiveRu": "Определяет скидку и итоговую цену из объявления, верно применяет «much/many» и сравнения.",
-      "prerequisites": ["node_eng_a2_m2_shopping"],
+      "prerequisites": [
+        "node_eng_a2_m2_shopping"
+      ],
       "title": "2-bölim sinovi: Narx va çegirma tahlili",
       "titleRu": "Проверка раздела 2: Анализ цен и скидок",
       "estimatedMinutes": 6,
@@ -1147,24 +1373,44 @@
           "ru": "Какое из слов исчисляемое: «apples» или «water»?"
         },
         "vocabularyItems": [
-          { "word": "grocery bundle", "uz": "oziq-ovqat töplami", "ru": "продуктовый набор", "ipa": "/ˈɡrəʊsəri ˈbʌndl/" },
-          { "word": "half price", "uz": "yarim narx", "ru": "полцены", "ipa": "/hɑːf praɪs/" }
+          {
+            "word": "grocery bundle",
+            "uz": "oziq-ovqat töplami",
+            "ru": "продуктовый набор",
+            "ipa": "/ˈɡrəʊsəri ˈbʌndl/"
+          },
+          {
+            "word": "half price",
+            "uz": "yarim narx",
+            "ru": "полцены",
+            "ipa": "/hɑːf praɪs/"
+          }
         ],
         "grammarNote": {
           "rule": "Countable Plural (How many + -s) vs Uncountable (How much)",
           "simpleExplanationUz": "Sanaladigan «apples, bottles» bilan «How many», sanalmaydigan «water, sugar, money» bilan «How much» işlatiladi.",
           "simpleExplanationRu": "С исчисляемыми во множественном числе («apples, bottles») ставится «How many», с неисчисляемыми («water, money») — «How much».",
           "structure": "How many [countable plural]? / How much [uncountable]?",
-          "positiveExamples": ["How many bottles of water do we need?"],
-          "negativeExamples": ["How much bottles of water are there? (Xato: bottles sanaladi!)"],
-          "questions": ["Which fruit bundle is cheaper?"],
-          "commonMistakes": ["Köplikdagi «bottles» sözini «water» bilan adaştirib «How much bottles» deyiş."]
+          "positiveExamples": [
+            "How many bottles of water do we need?"
+          ],
+          "negativeExamples": [
+            "How much bottles of water are there? (Xato: bottles sanaladi!)"
+          ],
+          "questions": [
+            "Which fruit bundle is cheaper?"
+          ],
+          "commonMistakes": [
+            "Köplikdagi «bottles» sözini «water» bilan adaştirib «How much bottles» deyiş."
+          ]
         },
         "pronunciationFocus": {
           "uz": "«bottles» /ˈbɒtlz/ sözida oxirgi «-es» jarangli /z/ tovuşi bilan aytiladi.",
           "ru": "В слове «bottles» /ˈbɒtlz/ конечное «s» звучит звонко как /z/."
         },
-        "examples": ["Two bottles of water cost less in the weekend bundle."],
+        "examples": [
+          "Two bottles of water cost less in the weekend bundle."
+        ],
         "guidedPractice": {
           "uz": "E’londagi narx va miqdor şartlarini soliştiring.",
           "ru": "Сравните цены и условия акции в объявлении."
@@ -1249,7 +1495,13 @@
             "explanation": "Family Bundle narxi 7 dollar, talaba kartasi esa 1 dollar çegirma beradi: 7 - 1 = 6 dollar.",
             "explanationRu": "Набор стоит 7 долларов, а по студенческой карте действует скидка 1 доллар: итого 6 долларов.",
             "wrongFeedback": "«7 dollars total» va «1 dollar off» şartlarini birga hisoblang.",
-            "wrongFeedbackRu": "Сверьте общую стоимость набора («7 dollars total») и размер скидки («1 dollar off»)."
+            "wrongFeedbackRu": "Сверьте общую стоимость набора («7 dollars total») и размер скидки («1 dollar off»).",
+            "optionsRu": [
+              "Заплатит 6 долларов, так как по студенческой карте действует скидка 1 доллар",
+              "Заплатит 7 долларов, так как скидка действует только на одну бутылку сока",
+              "Заплатит 5 долларов, так как каждая бутылка сока за полцены",
+              "Заплатит 8 долларов, так как апельсины считаются отдельно"
+            ]
           }
         }
       ],
@@ -1267,7 +1519,9 @@
         "text": "Sanaladigan köplik ot oldidan keladigan sözni yozing: «How ___ apples are in the shopping bag?»",
         "textRu": "Вставьте нужное слово перед исчисляемым существительным во множественном числе: «How ___ apples are in the shopping bag?»",
         "options": [],
-        "acceptedAnswers": ["many"],
+        "acceptedAnswers": [
+          "many"
+        ],
         "explanation": "«apples» sanaladigan köplik ot bölgani uçun «How many apples...» deyiladi.",
         "explanationRu": "Слово «apples» исчисляемое и стоит во множественном числе, поэтому используется «How many».",
         "wrongFeedback": "«apples» sanaladigan köplik ot bölgani uçun «how» dan keyin köplik miqdor sözini yozing.",
@@ -1324,7 +1578,9 @@
       "unitId": "unit_eng_a2_u3",
       "canDoObjective": "Ötgan voqealarni Past Simple da aytadi, «be going to» bilan reja tuzadi va «Would you like to...?» taklifiga javob beradi.",
       "canDoObjectiveRu": "Рассказывает о прошлых событиях в Past Simple, строит планы с «be going to» и отвечает на приглашения.",
-      "prerequisites": ["node_eng_a2_u2_checkpoint"],
+      "prerequisites": [
+        "node_eng_a2_u2_checkpoint"
+      ],
       "title": "Takliflar, ötgan voqealar va dam oliş rejasi",
       "titleRu": "Приглашения, прошлые события и планы на выходные",
       "estimatedMinutes": 9,
@@ -1345,10 +1601,30 @@
           "ru": "Как образуется прошедшее время глагола «go»: «goed» или «went»?"
         },
         "vocabularyItems": [
-          { "word": "yesterday", "uz": "keça", "ru": "вчера", "ipa": "/ˈjestədeɪ/" },
-          { "word": "be going to", "uz": "rejalaştirmoq (...moqçi)", "ru": "собираться (сделать)", "ipa": "/biː ˈɡəʊɪŋ tuː/" },
-          { "word": "would you like", "uz": "xohlaysizmi", "ru": "хотели бы вы", "ipa": "/wʊd juː laɪk/" },
-          { "word": "weekend", "uz": "dam oliş kunlari", "ru": "выходные", "ipa": "/ˌwiːkˈend/" }
+          {
+            "word": "yesterday",
+            "uz": "keça",
+            "ru": "вчера",
+            "ipa": "/ˈjestədeɪ/"
+          },
+          {
+            "word": "be going to",
+            "uz": "rejalaştirmoq (...moqçi)",
+            "ru": "собираться (сделать)",
+            "ipa": "/biː ˈɡəʊɪŋ tuː/"
+          },
+          {
+            "word": "would you like",
+            "uz": "xohlaysizmi",
+            "ru": "хотели бы вы",
+            "ipa": "/wʊd juː laɪk/"
+          },
+          {
+            "word": "weekend",
+            "uz": "dam oliş kunlari",
+            "ru": "выходные",
+            "ipa": "/ˌwiːkˈend/"
+          }
         ],
         "grammarNote": {
           "rule": "Past Simple (visited / went / Did + V1) vs Future Plans (am/is/are + going to + V1)",
@@ -1417,10 +1693,16 @@
           "content": "Keça bölgan iş uçun Past Simple (visited, went) işlatiladi. Savolda esa «Did» ötgan zamonni olgani uçun asosiy fe’l özgarmaydi («Did you go?»). Dam oliş rejasiga «am/is/are going to + fe’l», taklifga esa «Would you like to...?» — «I'd love to!» işlatiladi.",
           "contentRu": "О вчерашних событиях говорят в Past Simple (visited, went), а в вопросе с «Did» глагол остаётся в начальной форме («Did you go?»). Для планов служит «am/is/are going to + глагол», для приглашения — «Would you like to...?».",
           "highlightNotes": [
-            "Past Simple: I went to the museum yesterday.",
-            "Question: Did you go to the park? (NOT Did you went)",
-            "Plan: I'm going to visit the science fair.",
-            "Invitation: Would you like to come? — I'd love to!"
+            "Ötgan zamon (Past Simple): I went to the museum yesterday.",
+            "Savol şakli: Did you go to the park? ('Did you went' EMAS)",
+            "Kelajak reja: I'm going to visit the science fair.",
+            "Taklif va javob: Would you like to come? — I'd love to!"
+          ],
+          "highlightNotesRu": [
+            "Прошедшее время (Past Simple): I went to the museum yesterday.",
+            "Форма вопроса: Did you go to the park? (НЕ 'Did you went')",
+            "План на будущее: I'm going to visit the science fair.",
+            "Приглашение и ответ: Would you like to come? — I'd love to!"
           ]
         },
         {
@@ -1442,7 +1724,8 @@
             "alt": "Ikki bölakli rasm: çapda ustunli muzey va fotoapparat, öngda ikki katagi ajratilgan taqvim, strelkali soat va çipta",
             "altUz": "Ikki bölakli rasm: çapda ustunli muzey va fotoapparat, öngda ikki katagi ajratilgan taqvim, strelkali soat va çipta",
             "altRu": "Иллюстрация из двух панелей: слева музей и фотоаппарат, справа настенный календарь с двумя выделенными клетками, часы и билет",
-            "reviewStatus": "approved"
+            "reviewStatus": "approved",
+            "provenance": "local-svg-playwright-chromium"
           }
         },
         {
@@ -1457,7 +1740,7 @@
             "id": "media_eng_a2_m3_plans_dialogue",
             "kind": "audio",
             "language": "en",
-            "source": "/lesson-media/english/a2/a2-m3-plans-dialogue.wav",
+            "source": "/lesson-media/english/a2/a2-m3-plans-dialogue.m4a",
             "title": "Ötgan kun va dam oliş rejasi suhbati",
             "titleUz": "Ötgan kun va dam oliş rejasi suhbati",
             "titleRu": "Диалог о прошедшем дне и планах на выходные",
@@ -1466,13 +1749,10 @@
             "posterAlt": "Çapda ustunli bino va fotoapparat, öngda kalendar va çipta tasvirlangan",
             "posterAltUz": "Çapda ustunli bino va fotoapparat, öngda kalendar va çipta tasvirlangan",
             "posterAltRu": "Слева здание с колоннами и камера, справа настенный календарь и билет",
-            "durationSeconds": 20.962,
-            "reviewStatus": "approved"
-          },
-          "visualModelData": {
-            "type": "audio_wave",
-            "audioTranscript": "Nilufar: Hi Jasur! What did you do yesterday?\nJasur: Yesterday I went to the history museum with my cousin and took some photos. What about this weekend?\nNilufar: I'm going to visit the science fair on Saturday at half past two in the afternoon. Would you like to come with me?\nJasur: I'd love to! Let's meet outside the entrance at two fifteen.",
-            "speakerName": "Nilufar & Jasur"
+            "durationSeconds": 18.047,
+            "reviewStatus": "approved",
+            "provenance": "edge-tts-neural-bre-ame",
+            "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
           }
         },
         {
@@ -1496,11 +1776,20 @@
               "example": "Yesterday I visited the history museum with my cousin.",
               "exampleUz": "Keça men amakivaççam bilan tarix muzeyiga bordim.",
               "exampleRu": "Вчера я сходил в исторический музей с двоюродным братом.",
-              "audioSrc": "/lesson-media/english/a2/a2-m3-yesterday.wav",
+              "audioSrc": "/lesson-media/english/a2/a2-m3-yesterday.m4a",
               "imageSrc": "/lesson-media/english/a2/a2-m3-weekend-calendar.png",
               "alt": "Çap panelda ustunli bino va fotoapparat, öngda esa oq katakli taqvim",
               "altRu": "Левая карточка со зданием с колоннами и камерой, рядом настенная сетка дат",
-              "srsDefaults": { "initialBucket": 0, "intervalsDays": [0, 1, 3, 7, 14] }
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
             },
             {
               "id": "fc_eng_a2_m3_2",
@@ -1514,11 +1803,20 @@
               "example": "We are going to meet outside the entrance at two fifteen.",
               "exampleUz": "Biz soat ikkiyu ön beşda kiriş oldida uçraşamiz.",
               "exampleRu": "Мы встретимся у входа в два пятнадцать.",
-              "audioSrc": "/lesson-media/english/a2/a2-m3-be-going-to.wav",
+              "audioSrc": "/lesson-media/english/a2/a2-m3-be-going-to.m4a",
               "imageSrc": "/lesson-media/english/a2/a2-m3-weekend-calendar.png",
               "alt": "Örta kök strelka orqali taqvim va tadbir çiptasiga ulangan rasm",
               "altRu": "Синяя стрелка перехода от прошлой карточки к календарю и билету",
-              "srsDefaults": { "initialBucket": 0, "intervalsDays": [0, 1, 3, 7, 14] }
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
             },
             {
               "id": "fc_eng_a2_m3_3",
@@ -1532,11 +1830,20 @@
               "example": "Would you like to join our robotics club on Saturday?",
               "exampleUz": "Şanba kuni robototexnika klubimizga qöşilişni istaysizmi?",
               "exampleRu": "Хотите присоединиться к нашему клубу робототехники в субботу?",
-              "audioSrc": "/lesson-media/english/a2/a2-m3-would-you-like.wav",
+              "audioSrc": "/lesson-media/english/a2/a2-m3-would-you-like.m4a",
               "imageSrc": "/lesson-media/english/a2/a2-m3-weekend-calendar.png",
               "alt": "Yulduzçali tadbir çiptasi va soat körsatilgan öng panel",
               "altRu": "Правая панель с билетом со звёздочкой и циферблатом часов",
-              "srsDefaults": { "initialBucket": 0, "intervalsDays": [0, 1, 3, 7, 14] }
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
             },
             {
               "id": "fc_eng_a2_m3_4",
@@ -1550,11 +1857,20 @@
               "example": "What are your plans for this weekend?",
               "exampleUz": "Bu şanba-yakşanba uçun rejalaringiz qanday?",
               "exampleRu": "Какие у вас планы на конец этой недели?",
-              "audioSrc": "/lesson-media/english/a2/a2-m3-weekend.wav",
+              "audioSrc": "/lesson-media/english/a2/a2-m3-weekend.m4a",
               "imageSrc": "/lesson-media/english/a2/a2-m3-weekend-calendar.png",
               "alt": "Öng çetidagi ikki ustuni yaşil rangda ajratilgan oy taqvimi jadvali",
               "altRu": "Сетка календаря, где два последних столбца выделены зелёным цветом",
-              "srsDefaults": { "initialBucket": 0, "intervalsDays": [0, 1, 3, 7, 14] }
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
             }
           ]
         },
@@ -1638,7 +1954,31 @@
               "I'm going to visit grandma on Sunday",
               "I am going to visit grandma on Sunday",
               "I'm going to see my grandmother on Sunday",
-              "I am going to see my grandmother on Sunday"
+              "I am going to see my grandmother on Sunday",
+              "I'm going to see my grandma on Sunday",
+              "I am going to see my grandma on Sunday",
+              "I'm going to see grandma on Sunday",
+              "I am going to see grandma on Sunday",
+              "On Sunday I'm going to visit my grandmother",
+              "On Sunday I am going to visit my grandmother",
+              "On Sunday I'm going to visit my grandma",
+              "On Sunday I am going to visit my grandma",
+              "On Sunday I'm going to visit grandma",
+              "On Sunday I am going to visit grandma",
+              "On Sunday I'm going to see my grandmother",
+              "On Sunday I am going to see my grandmother",
+              "On Sunday I'm going to see my grandma",
+              "On Sunday I am going to see my grandma",
+              "On Sunday I'm going to see grandma",
+              "On Sunday I am going to see grandma",
+              "I'm going to visit my granny on Sunday",
+              "I am going to visit my granny on Sunday",
+              "I'm going to see my granny on Sunday",
+              "I am going to see my granny on Sunday",
+              "On Sunday I'm going to visit my granny",
+              "On Sunday I am going to visit my granny",
+              "On Sunday I'm going to see my granny",
+              "On Sunday I am going to see my granny"
             ],
             "explanation": "Reja uçun «I'm / I am going to visit my grandmother on Sunday.» tuzilmasi işlatiladi.",
             "explanationRu": "Для плана используется конструкция «I'm / I am going to visit my grandmother on Sunday.».",
@@ -1698,7 +2038,9 @@
       "unitId": "unit_eng_a2_u3",
       "canDoObjective": "Ötgan hafta voqealari va ertangi reja zamonlarini aralaştirmay qöllaydi, taklifni odob bilan rad etadi.",
       "canDoObjectiveRu": "Чётко различает маркеры прошлого и будущего с «going to», вежливо отклоняет приглашение с причиной.",
-      "prerequisites": ["node_eng_a2_m3_plans"],
+      "prerequisites": [
+        "node_eng_a2_m3_plans"
+      ],
       "title": "3-bölim sinovi: Ötgan zamon va kelajak rejasi",
       "titleRu": "Проверка раздела 3: Прошлое и планы на будущее",
       "estimatedMinutes": 6,
@@ -1721,24 +2063,44 @@
           "ru": "Что сочетается со словом «tomorrow»: «played» или «are going to»?"
         },
         "vocabularyItems": [
-          { "word": "last week", "uz": "ötgan hafta", "ru": "на прошлой неделе", "ipa": "/lɑːst wiːk/" },
-          { "word": "sorry, I can't", "uz": "uzr, bora olmayman", "ru": "извини, я не смогу", "ipa": "/ˈsɒri aɪ kɑːnt/" }
+          {
+            "word": "last week",
+            "uz": "ötgan hafta",
+            "ru": "на прошлой неделе",
+            "ipa": "/lɑːst wiːk/"
+          },
+          {
+            "word": "sorry, I can't",
+            "uz": "uzr, bora olmayman",
+            "ru": "извини, я не смогу",
+            "ipa": "/ˈsɒri aɪ kɑːnt/"
+          }
         ],
         "grammarNote": {
           "rule": "Time Markers Control Tense (yesterday / last week -> Past Simple; tomorrow / next weekend -> be going to)",
           "simpleExplanationUz": "«yesterday, last week» körsatkiçlari Past Simple ni, «tomorrow, tonight, after lunch» esa reja tuzilmasini («be going to») talab qiladi.",
           "simpleExplanationRu": "Маркеры «yesterday, last week» требуют Past Simple, а «tomorrow, tonight, after lunch» указывают на план с «be going to».",
           "structure": "We watched ... last week. | We are going to watch ... tomorrow.",
-          "positiveExamples": ["Yesterday we played tennis, and tomorrow we are going to watch a film."],
-          "negativeExamples": ["Yesterday we are going to play tennis. (Xato: vaqt ötgan!)"],
-          "questions": ["Would you like to go to the cinema tonight?"],
-          "commonMistakes": ["Taklifni rad etganda sababsiz qöpol «No» deyiş yoki vaqt körsatkiçiga zid zamon tanlaş."]
+          "positiveExamples": [
+            "Yesterday we played tennis, and tomorrow we are going to watch a film."
+          ],
+          "negativeExamples": [
+            "Yesterday we are going to play tennis. (Xato: vaqt ötgan!)"
+          ],
+          "questions": [
+            "Would you like to go to the cinema tonight?"
+          ],
+          "commonMistakes": [
+            "Taklifni rad etganda sababsiz qöpol «No» deyiş yoki vaqt körsatkiçiga zid zamon tanlaş."
+          ]
         },
         "pronunciationFocus": {
           "uz": "«can't» BrE da /kɑːnt/, AmE da /kænt/ şaklida aniq talaffuz qilinadi.",
           "ru": "Слово «can't» произносится чётко: в BrE /kɑːnt/, в AmE /kænt/."
         },
-        "examples": ["I'm sorry, I can't come tonight because I have to help my parents."],
+        "examples": [
+          "I'm sorry, I can't come tonight because I have to help my parents."
+        ],
         "guidedPractice": {
           "uz": "Vaqt körsatkiçlarini tekşiring.",
           "ru": "Сверьте временные маркеры перед выбором ответа."
@@ -1839,8 +2201,17 @@
         "text": "«Biz tuşlikdan keyin uçraşamiz (uçraşmoqçimiz)» gapini töğri tartibda tuzing:",
         "textRu": "Составьте предложение «Мы собираемся встретиться после обеда» в правильном порядке:",
         "options": [],
-        "orderedTokens": ["We", "are", "going to", "meet", "after", "lunch."],
-        "acceptedAnswers": ["We are going to meet after lunch."],
+        "orderedTokens": [
+          "we",
+          "are",
+          "going to",
+          "meet",
+          "after",
+          "lunch"
+        ],
+        "acceptedAnswers": [
+          "We are going to meet after lunch."
+        ],
         "explanation": "Töğri tartib: We + are + going to + meet + after + lunch.",
         "explanationRu": "Правильный порядок: We + are + going to + meet + after + lunch.",
         "wrongFeedback": "Gapni ega + to be + kelajak reja şakli + asosiy fe’l + oxirida vaqt iborasi tartibida tuzing.",
@@ -1900,7 +2271,9 @@
       "unitId": "unit_eng_a2_u4",
       "canDoObjective": "Jadval özgarişi haqidagi e’lonni öqib tuşunadi va «before / after / then» hamda «can / have to» bilan qisqa xabar yozadi.",
       "canDoObjectiveRu": "Понимает объявления об изменении расписания и пишет короткое сообщение с «before / after / then» и «can / have to».",
-      "prerequisites": ["node_eng_a2_u3_checkpoint"],
+      "prerequisites": [
+        "node_eng_a2_u3_checkpoint"
+      ],
       "title": "Qisqa e’lonlar va uçraşuv xabarlari",
       "titleRu": "Короткие объявления и сообщения о встрече",
       "estimatedMinutes": 9,
@@ -1923,10 +2296,30 @@
           "ru": "Какие 3 детали вы обязательно напишете другу, если время и место встречи изменились?"
         },
         "vocabularyItems": [
-          { "word": "delayed", "uz": "keçiktirilgan", "ru": "задержан", "ipa": "/dɪˈleɪd/" },
-          { "word": "platform", "uz": "vokzal perroni", "ru": "перрон вокзала", "ipa": "/ˈplætfɔːm/" },
-          { "word": "have to", "uz": "majbur bölmoq", "ru": "приходиться", "ipa": "/ˈhæf tuː/" },
-          { "word": "before", "uz": "oldin (avval)", "ru": "до (перед тем как)", "ipa": "/bɪˈfɔː/" }
+          {
+            "word": "delayed",
+            "uz": "keçiktirilgan",
+            "ru": "задержан",
+            "ipa": "/dɪˈleɪd/"
+          },
+          {
+            "word": "platform",
+            "uz": "vokzal perroni",
+            "ru": "перрон вокзала",
+            "ipa": "/ˈplætfɔːm/"
+          },
+          {
+            "word": "have to",
+            "uz": "majbur bölmoq",
+            "ru": "приходиться",
+            "ipa": "/ˈhæf tuː/"
+          },
+          {
+            "word": "before",
+            "uz": "oldin (avval)",
+            "ru": "до (перед тем как)",
+            "ipa": "/bɪˈfɔː/"
+          }
         ],
         "grammarNote": {
           "rule": "Time Connectors (before, after, then) + Modals (can / have to)",
@@ -1998,6 +2391,12 @@
             "after the class — darsdan keyin",
             "then meet at Gate 2 — söng 2-darvozada uçraşing",
             "We have to arrive early / Can you call me?"
+          ],
+          "highlightNotesRu": [
+            "before 16:00 — до 16:00",
+            "after the class — после занятия",
+            "then meet at Gate 2 — затем встретьтесь у входа 2",
+            "We have to arrive early / Can you call me? — Нам нужно прийти заранее / Можете позвонить мне?"
           ]
         },
         {
@@ -2019,7 +2418,8 @@
             "alt": "Vokzal soyaboni ostida turgan poyezd, osma strelkali soat va ekranda rangli yozişma pufakçalari köringan smartfon",
             "altUz": "Vokzal soyaboni ostida turgan poyezd, osma strelkali soat va ekranda rangli yozişma pufakçalari köringan smartfon",
             "altRu": "Поезд под навесом вокзала, подвесные стрелочные часы и смартфон с цветными окнами сообщений",
-            "reviewStatus": "approved"
+            "reviewStatus": "approved",
+            "provenance": "local-svg-playwright-chromium"
           }
         },
         {
@@ -2042,12 +2442,21 @@
               "cefrLevel": "A2",
               "example": "The train to Samarkand is delayed by thirty minutes.",
               "exampleUz": "Samarqand poyezdi öttiz daqiqaga ortga surildi.",
-              "exampleRu": "Поезд в Самарканд отложен на тридцать минут.",
-              "audioSrc": "/lesson-media/english/a2/a2-m4-delayed.wav",
+              "exampleRu": "Поезд в Самарканд задержан на тридцать минут.",
+              "audioSrc": "/lesson-media/english/a2/a2-m4-delayed.m4a",
               "imageSrc": "/lesson-media/english/a2/a2-m4-station-message.png",
               "alt": "Smartfon ekranida sariq undov belgisi tuşirilgan ogohlantiriş qutisi",
               "altRu": "На экране смартфона жёлтое окно с восклицательным знаком",
-              "srsDefaults": { "initialBucket": 0, "intervalsDays": [0, 1, 3, 7, 14] }
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
             },
             {
               "id": "fc_eng_a2_m4_2",
@@ -2059,13 +2468,22 @@
               "ipaAmE": "/ˈplætfɔːrm/",
               "cefrLevel": "A2",
               "example": "Our train leaves from Platform 5 at two thirty.",
-              "exampleUz": "Bizning poyezd soat ikkiyu öttizda beşinçi yölakdan jönaydi.",
-              "exampleRu": "Наш поезд отправляется с пятого пути в два тридцать.",
-              "audioSrc": "/lesson-media/english/a2/a2-m4-platform.wav",
+              "exampleUz": "Bizning poyezd soat ikkiyu öttizda beşinçi platformadan jönaydi.",
+              "exampleRu": "Наш поезд отправляется с пятой платформы в два тридцать.",
+              "audioSrc": "/lesson-media/english/a2/a2-m4-platform.m4a",
               "imageSrc": "/lesson-media/english/a2/a2-m4-station-message.png",
               "alt": "Kök soyabon ostidagi poyezd vagonlari va sariq xavfsizlik çiziği",
               "altRu": "Состав под навесом станции у жёлтой полосы безопасности",
-              "srsDefaults": { "initialBucket": 0, "intervalsDays": [0, 1, 3, 7, 14] }
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
             },
             {
               "id": "fc_eng_a2_m4_3",
@@ -2079,11 +2497,20 @@
               "example": "We have to text Karim before we walk to the gate.",
               "exampleUz": "Darvozaga yurişdan oldin Karimga xabar yozişimiz şart.",
               "exampleRu": "Нам нужно написать Кариму перед тем, как пойти к выходу.",
-              "audioSrc": "/lesson-media/english/a2/a2-m4-have-to.wav",
+              "audioSrc": "/lesson-media/english/a2/a2-m4-have-to.m4a",
               "imageSrc": "/lesson-media/english/a2/a2-m4-station-message.png",
               "alt": "Soat strelkasi va jönab ketiş çiziği oldidagi temir yöl bekati",
               "altRu": "Стрелочный циферблат над поездом и экран переписки на смартфоне",
-              "srsDefaults": { "initialBucket": 0, "intervalsDays": [0, 1, 3, 7, 14] }
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
             },
             {
               "id": "fc_eng_a2_m4_4",
@@ -2097,11 +2524,20 @@
               "example": "Please arrive at the station ten minutes before departure.",
               "exampleUz": "Iltimos, jönaşdan ön daqiqa oldin bekatga keling.",
               "exampleRu": "Пожалуйста, приходите на станцию за десять минут до отправления.",
-              "audioSrc": "/lesson-media/english/a2/a2-m4-before.wav",
+              "audioSrc": "/lesson-media/english/a2/a2-m4-before.m4a",
               "imageSrc": "/lesson-media/english/a2/a2-m4-station-message.png",
               "alt": "Osma soat va xabar yuboriş tugmasi körsatilgan telefon rasmi",
               "altRu": "Настенный циферблат рядом со смартфоном и зелёной кнопкой отправки",
-              "srsDefaults": { "initialBucket": 0, "intervalsDays": [0, 1, 3, 7, 14] }
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
             }
           ]
         },
@@ -2150,7 +2586,13 @@
             "explanation": "Yangi joy — Room 24, boşlaniş vaqti — 15:30, «five minutes before 15:30» esa 15:25 ni bildiradi.",
             "explanationRu": "Новое место — Room 24, начало в 15:30, а прийти нужно за 5 минут до начала (к 15:25).",
             "wrongFeedback": "«will not meet», «Room 24» va «five minutes before 15:30» dalillarini tekşiring.",
-            "wrongFeedbackRu": "Сверьте в тексте «will not meet», «Room 24» и «five minutes before 15:30»."
+            "wrongFeedbackRu": "Сверьте в тексте «will not meet», «Room 24» и «five minutes before 15:30».",
+            "optionsRu": [
+              "Должны прийти к 15:25 в кабинет 24, так как собрание начинается в 15:30",
+              "Соберутся в 15:00 в кабинете 12, затем перейдут в кабинет 24",
+              "Из-за ремонта сегодняшнее занятие клуба отменено",
+              "Могут прийти в 15:35 в кабинет 24"
+            ]
           }
         },
         {
@@ -2215,7 +2657,13 @@
         "text": "Zarurat bildiruvçi modal ifodani böş joyga yozing: «We ___ leave early so we arrive before four o'clock.»",
         "textRu": "Впишите модальную конструкцию необходимости: «We ___ leave early so we arrive before four o'clock.»",
         "options": [],
-        "acceptedAnswers": ["have to", "must", "need to"],
+        "acceptedAnswers": [
+          "have to",
+          "must",
+          "need to",
+          "have got to",
+          "'ve got to"
+        ],
         "explanation": "Taşqi jadval yoki vaqtga ulguriş zaruratini bildirişda «have to» (şuningdek «must» yoki «need to») işlatiladi.",
         "explanationRu": "Для выражения необходимости успеть к сроку используется «have to» (а также «must» или «need to»).",
         "wrongFeedback": "Keçikmaslik uçun zaruratni bildiruvçi modal fe’l yoki iborani yozing.",
@@ -2233,7 +2681,9 @@
       "unitId": "unit_eng_a2_u4",
       "canDoObjective": "A2 darajasining barça könikmalarini (tinglaş, öqiş, grammatika, gap tuziş) integratsiyalaşgan yakuniy sinovda namoyiş etadi.",
       "canDoObjectiveRu": "Демонстрирует навыки уровня A2 (аудирование, чтение, грамматику, составление фраз) в итоговом тесте.",
-      "prerequisites": ["node_eng_a2_m4_messages"],
+      "prerequisites": [
+        "node_eng_a2_m4_messages"
+      ],
       "title": "A2 Yakuniy imtihoni (Integratsiyalaşgan sinov)",
       "titleRu": "Итоговый экзамен уровня A2",
       "estimatedMinutes": 10,
@@ -2256,8 +2706,18 @@
           "ru": "Вспомните лексику вокзала, время «half past two», Past Simple и союз «before»."
         },
         "vocabularyItems": [
-          { "word": "express train", "uz": "tezyurar poyezd", "ru": "скорый поезд", "ipa": "/ɪkˈspres treɪn/" },
-          { "word": "half past two", "uz": "soat ikki yarim", "ru": "половина третьего", "ipa": "/hɑːf pɑːst tuː/" }
+          {
+            "word": "express train",
+            "uz": "tezyurar poyezd",
+            "ru": "скорый поезд",
+            "ipa": "/ɪkˈspres treɪn/"
+          },
+          {
+            "word": "half past two",
+            "uz": "soat ikki yarim",
+            "ru": "половина третьего",
+            "ipa": "/hɑːf pɑːst tuː/"
+          }
         ],
         "grammarNote": {
           "rule": "Integrated A2 Mastery (Listening Disambiguation + Reading Evidence + Past Simple + Modals)",
@@ -2326,7 +2786,7 @@
             "id": "media_eng_a2_exit_station_dialogue",
             "kind": "audio",
             "language": "en",
-            "source": "/lesson-media/english/a2/a2-exit-station-dialogue.wav",
+            "source": "/lesson-media/english/a2/a2-exit-station-dialogue.m4a",
             "title": "A2 yakuniy tinglaş: Vokzaldagi e’lon",
             "titleUz": "A2 yakuniy tinglaş: Vokzaldagi e’lon",
             "titleRu": "Итоговое аудирование A2: Объявление на вокзале",
@@ -2335,13 +2795,10 @@
             "posterAlt": "Poyezd perroni, osma devor soati va ekranda xabar pufakçalari körsatilgan telefon",
             "posterAltUz": "Poyezd perroni, osma devor soati va ekranda xabar pufakçalari körsatilgan telefon",
             "posterAltRu": "Железнодорожный перрон, подвесные часы и смартфон с пузырями сообщений",
-            "durationSeconds": 22.019,
-            "reviewStatus": "approved"
-          },
-          "visualModelData": {
-            "type": "audio_wave",
-            "audioTranscript": "Announcer: Attention, passengers. The afternoon express train to Samarkand will not leave from Platform two at two o'clock. It is delayed by thirty minutes and will depart from Platform five at half past two in the afternoon.\nPassenger: Did you hear that? Platform five at two thirty, not two o'clock. Let's text Karim before we walk over.",
-            "speakerName": "Announcer & Passenger"
+            "durationSeconds": 19.31,
+            "reviewStatus": "approved",
+            "provenance": "edge-tts-neural-bre-ame",
+            "attribution": "Synthetic multi-speaker British & American English audio (Microsoft Edge Neural TTS)"
           }
         },
         {
@@ -2388,7 +2845,13 @@
             "explanation": "E’londa «depart from Platform five at half past two in the afternoon» (5-platforma, kunduzi 14:30) deyildi.",
             "explanationRu": "В объявлении указано: «Platform five at half past two in the afternoon» (5-я платформа, 14:30).",
             "wrongFeedback": "Audiodagi poyezd jönaydigan platforma raqami, soat va kunning qaysi qismi (kunduzi/kechasi) aytilganini qayta tinglang.",
-            "wrongFeedbackRu": "Переслушайте в аудио номер платформы, точное время отправления и указание времени суток."
+            "wrongFeedbackRu": "Переслушайте в аудио номер платформы, точное время отправления и указание времени суток.",
+            "optionsRu": [
+              "Отправляется с 5-й платформы в 14:30",
+              "Отправляется со 2-й платформы в 14:00",
+              "Отправляется с 5-й платформы в 02:30 ночи",
+              "Отправляется со 2-й платформы в 14:30"
+            ]
           }
         },
         {
@@ -2436,7 +2899,13 @@
             "explanation": "Kattalar çiptasi 40,000 söm; talabalar şanba kuni 15:00 dan keyin yarim narx (20,000 söm) tölaydi.",
             "explanationRu": "Взрослый билет — 40,000 сумов; студенты по субботам после 15:00 платят половину цены (20,000).",
             "wrongFeedback": "«half price after 15:00 on Saturday and Sunday» şartini çipta narxi (40,000) bilan soliştiring.",
-            "wrongFeedbackRu": "Соотнесите полную цену (40,000) и условие «half price after 15:00»."
+            "wrongFeedbackRu": "Соотнесите полную цену (40,000) и условие «half price after 15:00».",
+            "optionsRu": [
+              "Заплатит 20 000 сумов (после 15:00 полцены)",
+              "Вход бесплатный, так как все студенты проходят бесплатно",
+              "Заплатит 40 000 сумов, так как скидка действует только в воскресенье",
+              "Заплатит 12 000 сумов, так как есть молодёжная скидка"
+            ]
           }
         },
         {
@@ -2461,7 +2930,9 @@
             "text": "Qavsdagi fe’lni Past Simple şakliga ötkazib yozing: «Yesterday our class ___ (visit) the Registan museum in Samarkand.»",
             "textRu": "Поставьте глагол в скобках в Past Simple: «Yesterday our class ___ (visit) the Registan museum in Samarkand.»",
             "options": [],
-            "acceptedAnswers": ["visited"],
+            "acceptedAnswers": [
+              "visited"
+            ],
             "explanation": "«Yesterday» ötgan zamon körsatkiçi bölib, «visit» töğri fe’liga «-ed» qöşiladi: «visited».",
             "explanationRu": "Маркер «Yesterday» требует Past Simple; к правильному глаголу «visit» добавляется «-ed»: «visited».",
             "wrongFeedback": "«Yesterday» ötgan zamon belgisi bölgani uçun töğri fe’l oxiriga «-ed» qöşing.",
@@ -2489,12 +2960,21 @@
             "text": "«Poyezd jönaşidan oldin uçraşa olamizmi?» savolini töğri tartibda tuzing:",
             "textRu": "Составьте вопрос «Можем ли мы встретиться до отправления поезда?» в правильном порядке:",
             "options": [],
-            "orderedTokens": ["Can", "we", "meet", "before", "the train", "leaves?"],
-            "acceptedAnswers": ["Can we meet before the train leaves?"],
+            "orderedTokens": [
+              "can",
+              "we",
+              "meet",
+              "before",
+              "the train",
+              "leaves"
+            ],
+            "acceptedAnswers": [
+              "Can we meet before the train leaves?"
+            ],
             "explanation": "Savol modal «Can» bilan boşlanadi: Can + we + meet + before + the train + leaves?",
             "explanationRu": "Вопрос начинается с модального «Can»: Can + we + meet + before + the train + leaves?",
-            "wrongFeedback": "Savolni iltimos/imkoniyat bildiruvçi modal fe’l + ega + asosiy fe’l + boğlovçi va söroq belgisi bilan tugaydigan vaqt ergaş gapi tartibida tuzing.",
-            "wrongFeedbackRu": "Начните вопрос с модального глагола вежливой просьбы, затем подлежащее + основной глагол + союз и придаточное времени со знаком вопроса в конце."
+            "wrongFeedback": "Savolni iltimos/imkoniyat bildiruvçi modal fe’l + ega + asosiy fe’l + vaqt boğlovçisi va ergaş gap tartibida tuzing.",
+            "wrongFeedbackRu": "Начните вопрос с модального глагола вежливой просьбы, затем подлежащее + основной глагол + союз и придаточное времени."
           }
         }
       ],
@@ -2577,7 +3057,13 @@
         "explanation": "Matndagi «Gate B across from the City Hotel at 07:45» ma’lumoti birinçi javobga töliq mos.",
         "explanationRu": "В тексте чётко указано: Gate B, напротив City Hotel, 07:45.",
         "wrongFeedback": "Matndagi darvoza harfi, mehmonxona qarşisidagi joylaşuv va jönaş vaqtini qayta tekşiring.",
-        "wrongFeedbackRu": "Перепроверьте в тексте букву выхода, ориентир напротив отеля и время отправления."
+        "wrongFeedbackRu": "Перепроверьте в тексте букву выхода, ориентир напротив отеля и время отправления.",
+        "optionsRu": [
+          "Отправляется от выхода B напротив City Hotel в 07:45",
+          "Отправляется от выхода A позади City Hotel в 19:45",
+          "Отправляется с вокзала в 07:15",
+          "Отправляется от выхода B в 08:15 только без багажа"
+        ]
       }
     }
   ],
@@ -2602,7 +3088,9 @@
       "titleRu": "Транспорт и ориентирование",
       "description": "Metro xaritasi, buyruq fe’llari, harakat predloglari va yöl körsatiş nutq maşqi.",
       "descriptionRu": "Карта метро, повелительные глаголы, предлоги движения и устная практика маршрута.",
-      "prerequisites": ["node_eng_a1_exit"],
+      "prerequisites": [
+        "node_eng_a1_exit"
+      ],
       "requiredScore": 50,
       "status": "locked",
       "isReinforcement": false,
@@ -2630,7 +3118,9 @@
       "titleRu": "Итог раздела 1 A2: Пересадка",
       "description": "Çorsu bozori yönalişi böyiça tinglaş va transport iboralari sinovi.",
       "descriptionRu": "Проверка аудирования о пересадке в автобусе и лексики транспорта.",
-      "prerequisites": ["node_eng_a2_m1_directions"],
+      "prerequisites": [
+        "node_eng_a2_m1_directions"
+      ],
       "requiredScore": 70,
       "status": "locked",
       "isReinforcement": false,
@@ -2658,7 +3148,9 @@
       "titleRu": "Покупки, цены и сравнения",
       "description": "Dökon dialogi, çegirma luğati, «How much/many» va qiyosiy sifatlar.",
       "descriptionRu": "Диалог в магазине, лексика скидок, «How much/many» и сравнительная степень.",
-      "prerequisites": ["node_eng_a2_u1_checkpoint"],
+      "prerequisites": [
+        "node_eng_a2_u1_checkpoint"
+      ],
       "requiredScore": 50,
       "status": "locked",
       "isReinforcement": false,
@@ -2686,7 +3178,9 @@
       "titleRu": "Итог раздела 2 A2: Анализ цен",
       "description": "Aksiya e’lonidan yakuniy narxni topiş va sanaladigan otlar sinovi.",
       "descriptionRu": "Расчёт стоимости по акции и проверка «How much/many».",
-      "prerequisites": ["node_eng_a2_m2_shopping"],
+      "prerequisites": [
+        "node_eng_a2_m2_shopping"
+      ],
       "requiredScore": 70,
       "status": "locked",
       "isReinforcement": false,
@@ -2714,7 +3208,9 @@
       "titleRu": "Приглашения, Past Simple и планы",
       "description": "Past Simple, «be going to» bilan reja yoziş va «Would you like to...?» takliflari.",
       "descriptionRu": "Past Simple, планы с «be going to» и вежливые приглашения.",
-      "prerequisites": ["node_eng_a2_u2_checkpoint"],
+      "prerequisites": [
+        "node_eng_a2_u2_checkpoint"
+      ],
       "requiredScore": 50,
       "status": "locked",
       "isReinforcement": false,
@@ -2742,7 +3238,9 @@
       "titleRu": "Итог раздела 3 A2: Прошлое и планы",
       "description": "Vaqt körsatkiçlari böyiça zamon tanlaş va odobli rad javobi sinovi.",
       "descriptionRu": "Проверка выбора времени по маркерам и вежливого отказа.",
-      "prerequisites": ["node_eng_a2_m3_plans"],
+      "prerequisites": [
+        "node_eng_a2_m3_plans"
+      ],
       "requiredScore": 70,
       "status": "locked",
       "isReinforcement": false,
@@ -2770,7 +3268,9 @@
       "titleRu": "Writing: Объявления и сообщение",
       "description": "«before/after/then» va «have to/can» bilan qisqa xabar yoziş va rubrika tekşiruvi.",
       "descriptionRu": "Чтение объявления и письмо с «before/after/then» и «have to/can».",
-      "prerequisites": ["node_eng_a2_u3_checkpoint"],
+      "prerequisites": [
+        "node_eng_a2_u3_checkpoint"
+      ],
       "requiredScore": 50,
       "status": "locked",
       "isReinforcement": false,
@@ -2798,7 +3298,9 @@
       "titleRu": "Итоговый экзамен уровня A2",
       "description": "Vokzal e’loni, çegirma öqişi, Past Simple va iltimos gapini öz içiga olgan A2 yakuni.",
       "descriptionRu": "Комплексная итоговая проверка уровня A2 по всем навыкам.",
-      "prerequisites": ["node_eng_a2_m4_messages"],
+      "prerequisites": [
+        "node_eng_a2_m4_messages"
+      ],
       "requiredScore": 70,
       "status": "locked",
       "isReinforcement": false,

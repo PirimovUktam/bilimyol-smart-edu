@@ -4,19 +4,24 @@ import { Search } from 'lucide-react';
 import { useCourseStore } from '@/app/store/useCourseStore';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { hasStartedCourse } from '@/domain/personalization/learningStart';
+import { getLocalizedCourseDescription, getLocalizedCourseTitle } from '@/domain/entities/Course';
 import { PageHeader } from '@/presentation/components/PageHeader';
 import { SubjectSelector } from './SubjectSelector';
 
 export function CourseSelectionView({ onSelectCourse }: { onSelectCourse: (courseId: string) => void }) {
-  const { t } = useTranslation();
+  const { t, language } = useTranslation();
   const courses = useCourseStore((state) => state.courses);
   const activeCourseId = useCourseStore((state) => state.activeCourse?.id);
   const isLoading = useCourseStore((state) => state.isLoading);
   const error = useCourseStore((state) => state.error);
   const profile = useLearnerStore((state) => state.profile);
   const [query, setQuery] = useState('');
-  const search = query.trim().toLocaleLowerCase('uz');
-  const visible = courses.filter((course) => (course.title + ' ' + course.description).toLocaleLowerCase('uz').includes(search));
+  const search = query.trim().toLowerCase();
+  const visible = courses.filter((course) =>
+    `${course.title} ${course.titleRu ?? ''} ${course.description} ${course.descriptionRu ?? ''} ${getLocalizedCourseTitle(course, language)} ${getLocalizedCourseDescription(course, language)}`
+      .toLowerCase()
+      .includes(search),
+  );
   const selected = courses.find((course) => course.id === activeCourseId);
   const completed = new Set(profile?.completedLessonIds);
   const completedByCourseId = Object.fromEntries(courses.map((course) => [

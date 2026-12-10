@@ -470,7 +470,7 @@ void main() {
 
       fakeController.emitPosition(const Duration(seconds: 3));
       await tester.pump();
-      expect(find.text('0:03 / 0:05'), findsOneWidget);
+      expect(find.text('0:03 / 0:04'), findsOneWidget);
 
       final pauseBtn = find.byIcon(Icons.pause_rounded);
       await tester.ensureVisible(pauseBtn);
@@ -556,13 +556,13 @@ void main() {
       await tester.pumpAndSettle();
       expect(
         fakeController.loadedAssets,
-        contains('assets/lesson_media/english/a1-starter-whats-your-name.wav'),
+        contains('assets/lesson_media/english/a1-starter-whats-your-name.m4a'),
       );
 
       // Reveal first card -> re-queue with "Yana maşq qilaman"
       await tester.tap(find.text('Javobni köriş'));
       await tester.pumpAndSettle();
-      expect(find.text('/wɒts jɔːr neɪm/'), findsOneWidget);
+      expect(find.text('/wɒts jɔː neɪm/'), findsOneWidget);
       expect(
         find.text('Ismingiz nima?'),
         findsOneWidget,
@@ -892,7 +892,7 @@ void main() {
       // Step 2: real media widget with illustration & audio
       expect(find.text('Aziza va Ben tanişuv dialogi'), findsOneWidget);
       expect(find.text('English'), findsOneWidget);
-      expect(audioControllers.first.loadedAssets, contains('assets/lesson_media/english/a1-starter-dialogue.wav'));
+      expect(audioControllers.first.loadedAssets, contains('assets/lesson_media/english/a1-starter-dialogue.m4a'));
       final playIcon = find.byIcon(Icons.play_arrow_rounded);
       await tester.ensureVisible(playIcon);
       await tester.pumpAndSettle();
@@ -922,7 +922,7 @@ void main() {
       expect(find.text("What's your name?"), findsOneWidget);
       await tester.tap(find.text('Javobni köriş'));
       await tester.pumpAndSettle();
-      expect(find.text('/wɒts jɔːr neɪm/'), findsOneWidget);
+      expect(find.text('/wɒts jɔː neɪm/'), findsOneWidget);
 
       final container1 = ProviderScope.containerOf(
         tester.element(find.byType(InteractiveLessonScreen)),
@@ -1122,8 +1122,8 @@ void main() {
       expect(listMedia, isNotNull);
       expect(listMedia!.isApproved, isTrue);
       expect(listMedia.language, LessonMediaLanguage.en);
-      expect(listMedia.source, '/lesson-media/english/a1-listening-lecture-time.wav');
-      expect(listMedia.durationSeconds, closeTo(5.546, 0.01));
+      expect(listMedia.source, '/lesson-media/english/a1-listening-lecture-time.m4a');
+      expect(listMedia.durationSeconds, closeTo(5.813, 0.01));
       expect(listMedia.transcript, contains('in the afternoon'));
 
       expect(usesMathMastery('course_eng_01'), isFalse);
@@ -1172,9 +1172,21 @@ void main() {
           masteryLevel: MasteryLevel.proficient,
         ),
       });
-      await repo.markNodeCompleted('node_eng_vocab', courseId: 'course_eng_01');
-      await repo.markNodeCompleted('node_eng_gram', courseId: 'course_eng_01');
-      await repo.markNodeCompleted('node_eng_list', courseId: 'course_eng_01');
+      for (final prereqId in const [
+        'node_eng_a1_m1_greetings',
+        'node_eng_a1_m1_speaking',
+        'node_eng_a1_u1_checkpoint',
+        'node_eng_a1_m2_sentence_builder',
+        'node_eng_gram',
+        'node_eng_a1_m2_daily_life',
+        'node_eng_a1_u2_checkpoint',
+        'node_eng_vocab',
+        'node_eng_list',
+        'node_eng_a1_m3_time_schedule',
+        'node_eng_a1_u3_checkpoint',
+      ]) {
+        await repo.markNodeCompleted(prereqId, courseId: 'course_eng_01');
+      }
       final profile = await repo.getProfile();
       await repo.updateProfile(profile.copyWith(selectedCourseId: 'course_eng_01'));
 

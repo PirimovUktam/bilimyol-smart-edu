@@ -3,19 +3,26 @@ import { Question, QuestionAnswerSubmission } from '@/domain/entities/Question';
 import type { AssessmentResult, PlacementSession } from '@/domain/entities/Assessment';
 import { supabaseCourseRepository } from '@/data/repositories/SupabaseCourseRepository';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
+import { useRoadmapStore } from '@/app/store/useRoadmapStore';
 import { supabaseLearnerRepository } from '@/data/repositories/SupabaseLearnerRepository';
 import { SubmitPlacementTestUseCase } from '@/domain/usecases/SubmitPlacementTestUseCase';
 import { AdaptiveQuestionSelector, AnswerHistoryItem } from '@/domain/personalization/AdaptiveQuestionSelector';
 import { SkillScoringEngine } from '@/domain/personalization/SkillScoringEngine';
 import {
   computeEnglishPlacementCefr,
+  evaluateEnglishPlacementCefr,
   getEnglishPlacementEntryNodeId,
 } from '@/domain/personalization/EnglishCefrPlacement';
+import { PLACEMENT_QUESTION_METADATA } from '@/data/datasources/placementMetadata';
+import { registerCourseInvalidationHandler, registerSessionResetHandler } from '@/core/runtime/sessionReset';
+import { message } from '@/core/locales/messages';
+import { usePreferences } from '@/core/preferences/preferences';
 
 /** Minimum interval between answer submissions (ms) to prevent rapid-fire abuse. */
 const MIN_SUBMIT_INTERVAL_MS = 800;
 
 interface PlacementState {
+  activeCourseId: string | null;
   allQuestions: Question[];
   currentQuestion: Question | null;
   questionNumber: number;
@@ -26,6 +33,7 @@ interface PlacementState {
   isSubmitting: boolean;
   isLoading: boolean;
   error: string | null;
+  notice: string | null;
   hasFinished: boolean;
   sessionId: string | null;
   canRetake: boolean;
@@ -50,29 +58,40 @@ export const getTargetSkillsForCourse = (allQuestions: Question[]): string[] =>
 
 const QUESTIONS_PER_SKILL = 2;
 let placementRequestToken: object = {};
+let inFlightPlacementInit: { courseId: string; promise: Promise<void> } | null = null;
 
 async function sessionState(session: PlacementSession, isCurrent: () => boolean): Promise<Partial<PlacementState>> {
   const result = session.result;
   if (result && isCurrent()) await useLearnerStore.getState().loadProfile().catch(() => undefined);
   let learner = useLearnerStore.getState().profile;
   if (result && result.courseId === 'course_eng_01' && isCurrent()) {
-    const { PLACEMENT_QUESTIONS } = await import('@/data/datasources/questions');
-    if (!isCurrent()) return {};
-    const engBank = PLACEMENT_QUESTIONS['course_eng_01'] ?? [];
-    const placementScores = SkillScoringEngine.computePlacementScores(result.courseId, engBank, result.submissions);
-    const overallScore = SkillScoringEngine.computeOverallScore(placementScores);
+    const engBank = PLACEMENT_QUESTION_METADATA['course_eng_01'] ?? [];
+    const serverScores = result.computedScores && Object.keys(result.computedScores).length > 0
+      ? result.computedScores
+      : null;
+    const placementScores = serverScores ?? SkillScoringEngine.computePlacementScores(result.courseId, engBank, result.submissions);
+    const overallScore = serverScores && typeof result.overallScore === 'number'
+      ? result.overallScore
+      : SkillScoringEngine.computeOverallScore(placementScores);
+    const localBreakdown = evaluateEnglishPlacementCefr(engBank, result.submissions, learner?.completedNodeIds ?? []);
     const placementCefr =
-      result.submissions.length > 0
-        ? computeEnglishPlacementCefr(engBank, result.submissions, learner?.completedNodeIds ?? [])
+      result.placementCefr ??
+      (result.submissions.length > 0
+        ? localBreakdown.effectiveCefr
         : (learner?.placementCefrByCourse?.[result.courseId] ??
-           computeEnglishPlacementCefr(engBank, result.submissions, learner?.completedNodeIds ?? []));
+           computeEnglishPlacementCefr(engBank, result.submissions, learner?.completedNodeIds ?? [])));
+    const assessedCefr = result.assessedCefr ?? localBreakdown.assessedCefr;
+    const unlockedCefrFloor =
+      result.unlockedCefrFloor !== undefined ? result.unlockedCefrFloor : localBreakdown.unlockedCefrFloor;
     const recommendedNodeId = getEnglishPlacementEntryNodeId(placementCefr);
+    const weakestCandidate = Object.values(placementScores).find((s) => s.isWeakestFocus)?.skillId ?? '';
     await supabaseLearnerRepository.updateProfile({
       placementScoreByCourse: { ...(learner?.placementScoreByCourse ?? {}), [result.courseId]: overallScore },
       placementCefrByCourse: { ...(learner?.placementCefrByCourse ?? {}), [result.courseId]: placementCefr },
       placementSkillScoresByCourse: { ...(learner?.placementSkillScoresByCourse ?? {}), [result.courseId]: placementScores },
     }).catch(() => undefined);
     if (isCurrent()) await useLearnerStore.getState().loadProfile().catch(() => undefined);
+    if (isCurrent()) await useRoadmapStore.getState().loadRoadmap(result.courseId).catch(() => undefined);
     learner = useLearnerStore.getState().profile;
     return {
       allQuestions: [], currentQuestion: session.question, questionNumber: session.number,
@@ -83,18 +102,35 @@ async function sessionState(session: PlacementSession, isCurrent: () => boolean)
         computedScores: placementScores,
         overallScore,
         placementCefr,
+        assessedCefr,
+        unlockedCefrFloor,
         recommendedNodeId,
+        weakestSkillId: weakestCandidate,
       },
-      isLoading: false, isSubmitting: false,
+      isLoading: false, isSubmitting: false, notice: null,
       error: session.wasReset ? 'Savollar yangilandi yoki sessiya muddati tugadi. Diagnostika boşidan boşlandi.' : null,
     };
   }
+  if (result && isCurrent()) {
+    await useRoadmapStore.getState().loadRoadmap(result.courseId).catch(() => undefined);
+  }
+  const nonEngScores = result
+    ? (learner?.scoresByCourse[result.courseId] && Object.keys(learner.scoresByCourse[result.courseId]).length > 0
+        ? learner.scoresByCourse[result.courseId]
+        : (result.computedScores ?? {}))
+    : {};
   return {
     allQuestions: [], currentQuestion: session.question, questionNumber: session.number,
     totalQuestionsToAsk: session.total, sessionId: session.id, canRetake: session.canRetake,
     submissions: result?.submissions ?? [], history: [], hasFinished: result !== null,
-    assessmentResult: result ? { ...result, computedScores: learner?.scoresByCourse[result.courseId] ?? {} } : null,
-    isLoading: false, isSubmitting: false,
+    assessmentResult: result
+      ? {
+          ...result,
+          computedScores: nonEngScores,
+          overallScore: result.overallScore ?? SkillScoringEngine.computeOverallScore(nonEngScores),
+        }
+      : null,
+    isLoading: false, isSubmitting: false, notice: null,
     error: session.wasReset ? 'Savollar yangilandi yoki sessiya muddati tugadi. Diagnostika boşidan boşlandi.' : null,
   };
 }
@@ -117,6 +153,7 @@ export const getPlacementQuestionCount = (
 };
 
 export const usePlacementStore = create<PlacementState>((set, get) => ({
+  activeCourseId: null,
   allQuestions: [],
   currentQuestion: null,
   questionNumber: 1,
@@ -127,6 +164,7 @@ export const usePlacementStore = create<PlacementState>((set, get) => ({
   isSubmitting: false,
   isLoading: false,
   error: null,
+  notice: null,
   hasFinished: false,
   sessionId: null,
   canRetake: false,
@@ -134,58 +172,98 @@ export const usePlacementStore = create<PlacementState>((set, get) => ({
   _lastSubmittedAt: 0,
 
   initPlacement: async (courseId: string, restart = false) => {
+    if (!restart && inFlightPlacementInit?.courseId === courseId) {
+      return inFlightPlacementInit.promise;
+    }
+    const existing = get();
+    if (
+      !restart &&
+      existing.activeCourseId === courseId &&
+      !existing.isLoading &&
+      !existing.error &&
+      existing.assessmentResult === null &&
+      existing.currentQuestion !== null &&
+      existing.currentQuestion.courseId === courseId
+    ) {
+      return;
+    }
+
     const requestToken = placementRequestToken = {};
     const isCurrent = () => placementRequestToken === requestToken;
-    set({ isLoading: true, error: null, currentQuestion: null, assessmentResult: null,
-      sessionId: null, canRetake: false, hasFinished: false, isSubmitting: false });
-
-    try {
-      if (supabaseLearnerRepository.supportsServerPlacementPersistence) {
-        const session = await supabaseLearnerRepository.advancePlacement(courseId, undefined, restart);
-        if (!isCurrent()) return;
-        const next = await sessionState(session, isCurrent);
-        if (isCurrent()) set(next);
-        return;
-      }
-      const allQuestions = await supabaseCourseRepository.getPlacementQuestions(courseId);
-      if (!isCurrent()) return;
-      const targetSkills = getTargetSkillsForCourse(allQuestions);
-      const totalQuestionsToAsk = getPlacementQuestionCount(allQuestions, targetSkills);
-      const firstQ = AdaptiveQuestionSelector.getNextQuestion(
-        allQuestions,
-        targetSkills,
-        [],
-        QUESTIONS_PER_SKILL
-      );
-      if (!isCurrent()) return;
-
+    const runInit = async () => {
       set({
-        allQuestions,
-        currentQuestion: firstQ,
-        questionNumber: firstQ ? 1 : 0,
-        totalQuestionsToAsk,
-        history: [],
-        submissions: [],
-        assessmentResult: null,
-        isSubmitting: false,
-        isLoading: false,
-        error: firstQ ? null : 'Uşbu fan uçun diagnostika savollari topilmadi.',
-        hasFinished: false,
-        _questionStartedAt: firstQ ? Date.now() : 0,
-        _lastSubmittedAt: 0,
-      });
-    } catch (err) {
-      if (!isCurrent()) return;
-      set({
-        allQuestions: [],
+        activeCourseId: courseId,
+        isLoading: true,
+        error: null,
+        notice: null,
         currentQuestion: null,
-        questionNumber: 0,
-        totalQuestionsToAsk: 0,
-        isLoading: false,
-        isSubmitting: false,
+        assessmentResult: null,
+        sessionId: null,
+        canRetake: false,
         hasFinished: false,
-        error: err instanceof Error ? err.message : 'Diagnostika savollarini yuklaşda xatolik yuz berdi.',
+        isSubmitting: false,
       });
+
+      try {
+        if (supabaseLearnerRepository.supportsServerPlacementPersistence) {
+          const session = await supabaseLearnerRepository.advancePlacement(courseId, undefined, restart);
+          if (!isCurrent()) return;
+          const next = await sessionState(session, isCurrent);
+          if (isCurrent()) set({ ...next, activeCourseId: courseId });
+          return;
+        }
+        const allQuestions = await supabaseCourseRepository.getPlacementQuestions(courseId);
+        if (!isCurrent()) return;
+        const targetSkills = getTargetSkillsForCourse(allQuestions);
+        const totalQuestionsToAsk = getPlacementQuestionCount(allQuestions, targetSkills);
+        const firstQ = AdaptiveQuestionSelector.getNextQuestion(
+          allQuestions,
+          targetSkills,
+          [],
+          QUESTIONS_PER_SKILL
+        );
+        if (!isCurrent()) return;
+
+        set({
+          activeCourseId: courseId,
+          allQuestions,
+          currentQuestion: firstQ,
+          questionNumber: firstQ ? 1 : 0,
+          totalQuestionsToAsk,
+          history: [],
+          submissions: [],
+          assessmentResult: null,
+          isSubmitting: false,
+          isLoading: false,
+          error: firstQ ? null : 'Uşbu fan uçun diagnostika savollari topilmadi.',
+          hasFinished: false,
+          _questionStartedAt: firstQ ? Date.now() : 0,
+          _lastSubmittedAt: 0,
+        });
+      } catch (err) {
+        if (!isCurrent()) return;
+        set({
+          activeCourseId: courseId,
+          allQuestions: [],
+          currentQuestion: null,
+          questionNumber: 0,
+          totalQuestionsToAsk: 0,
+          isLoading: false,
+          isSubmitting: false,
+          hasFinished: false,
+          error: err instanceof Error ? err.message : 'Diagnostika savollarini yuklaşda xatolik yuz berdi.',
+        });
+      }
+    };
+
+    const trackedPromise = runInit();
+    inFlightPlacementInit = { courseId, promise: trackedPromise };
+    try {
+      await trackedPromise;
+    } finally {
+      if (inFlightPlacementInit?.promise === trackedPromise) {
+        inFlightPlacementInit = null;
+      }
     }
   },
 
@@ -207,9 +285,13 @@ export const usePlacementStore = create<PlacementState>((set, get) => ({
 
     if (isSubmitting || !currentQuestion || totalQuestionsToAsk === 0) return false;
 
-    // Rate limiting: prevent rapid-fire submission abuse
+    // Rate limiting: prevent rapid-fire submission abuse on intermediate steps,
+    // but exempt the final confirmation step so fast test-takers never lose completion.
+    const isFinalStep = questionNumber >= totalQuestionsToAsk;
     const now = Date.now();
-    if (!sessionId && _lastSubmittedAt && now - _lastSubmittedAt < MIN_SUBMIT_INTERVAL_MS) {
+    if (!sessionId && !isFinalStep && _lastSubmittedAt && now - _lastSubmittedAt < MIN_SUBMIT_INTERVAL_MS) {
+      const lang = usePreferences.getState().language;
+      set({ notice: message(lang, 'assessment.fastTapNotice') });
       return false;
     }
 
@@ -223,7 +305,7 @@ export const usePlacementStore = create<PlacementState>((set, get) => ({
       return false;
     }
 
-    set({ isSubmitting: true, error: null });
+    set({ isSubmitting: true, error: null, notice: null });
     if (sessionId) {
       try {
         const session = await supabaseLearnerRepository.advancePlacement(currentQuestion.courseId, {
@@ -303,6 +385,8 @@ export const usePlacementStore = create<PlacementState>((set, get) => ({
         if (!isCurrent()) return false;
         await useLearnerStore.getState().loadProfile().catch(() => undefined);
         if (!isCurrent()) return false;
+        await useRoadmapStore.getState().loadRoadmap(currentQuestion.courseId).catch(() => undefined);
+        if (!isCurrent()) return false;
 
         set({
           history: updatedHistory,
@@ -313,6 +397,7 @@ export const usePlacementStore = create<PlacementState>((set, get) => ({
           canRetake: true,
           isSubmitting: false,
           error: null,
+          notice: null,
           _questionStartedAt: 0,
           _lastSubmittedAt: now,
         });
@@ -343,7 +428,9 @@ export const usePlacementStore = create<PlacementState>((set, get) => ({
 
   resetPlacement: () => {
     placementRequestToken = {};
+    inFlightPlacementInit = null;
     set({
+      activeCourseId: null,
       allQuestions: [],
       currentQuestion: null,
       questionNumber: 1,
@@ -354,6 +441,7 @@ export const usePlacementStore = create<PlacementState>((set, get) => ({
       isSubmitting: false,
       isLoading: false,
       error: null,
+      notice: null,
       hasFinished: false,
       sessionId: null,
       canRetake: false,
@@ -362,3 +450,6 @@ export const usePlacementStore = create<PlacementState>((set, get) => ({
     });
   },
 }));
+
+registerSessionResetHandler(() => usePlacementStore.getState().resetPlacement());
+registerCourseInvalidationHandler(() => usePlacementStore.getState().resetPlacement());

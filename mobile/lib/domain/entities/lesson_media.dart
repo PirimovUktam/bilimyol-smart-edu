@@ -14,7 +14,44 @@ class LessonMedia {
 
   static const Set<String> _audioExtensions = {'.wav', '.mp3', '.m4a', '.ogg'};
   static const Set<String> _videoExtensions = {'.mp4', '.webm'};
-  static const Set<String> _imageExtensions = {'.png', '.jpg', '.jpeg', '.webp'};
+  static const Set<String> _imageExtensions = {
+    '.png',
+    '.jpg',
+    '.jpeg',
+    '.webp',
+    '.svg',
+  };
+
+  static String? sanitizeAudioSource(String? rawPath) {
+    final trimmed = rawPath?.trim();
+    if (trimmed == null || trimmed.isEmpty) return null;
+    final resolved = resolveAssetPath(trimmed);
+    if (resolved == null) return null;
+    final lower = resolved.toLowerCase();
+    return _audioExtensions.any(lower.endsWith) ? trimmed : null;
+  }
+
+  static String? sanitizeImageSource(String? rawPath) {
+    final trimmed = rawPath?.trim();
+    if (trimmed == null || trimmed.isEmpty) return null;
+    final resolved = resolveAssetPath(trimmed);
+    if (resolved == null) return null;
+    final lower = resolved.toLowerCase();
+    return _imageExtensions.any(lower.endsWith) ? trimmed : null;
+  }
+
+  /// Resolves a sanitized image path to a bundled Flutter raster asset path,
+  /// mapping `.svg` sources to their `.png` siblings (`flutter_svg` is unused).
+  static String? resolveImageAssetPath(String? rawPath) {
+    final safe = sanitizeImageSource(rawPath);
+    if (safe == null) return null;
+    final resolved = resolveAssetPath(safe);
+    if (resolved == null) return null;
+    return resolved.replaceFirst(
+      RegExp(r'\.svg$', caseSensitive: false),
+      '.png',
+    );
+  }
 
   final String id;
   final LessonMediaKind kind;

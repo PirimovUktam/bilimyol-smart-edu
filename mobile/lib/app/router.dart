@@ -1,13 +1,16 @@
-import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
-import 'package:supabase_flutter/supabase_flutter.dart';
 import 'providers.dart';
 import '../core/auth/demo_session.dart';
 import '../core/config/supabase_config.dart';
 import '../core/l10n/app_strings.dart';
+import '../core/navigation/app_route_observer.dart';
+import '../core/widgets/bilimyol_bottom_nav.dart';
+import '../domain/entities/lesson.dart';
+import '../domain/entities/question.dart';
 import '../domain/personalization/learning_start.dart';
+import '../features/auth/auth_callback_screen.dart';
 import '../features/auth/login_screen.dart';
 import '../features/auth/welcome_screen.dart';
 import '../features/auth/register_screen.dart';
@@ -24,33 +27,13 @@ import '../features/dashboard/dashboard_screen.dart';
 import '../features/progress/progress_screen.dart';
 import '../features/ai_tutor/ai_tutor_screen.dart';
 
-/// Bridges Supabase auth state changes into a [Listenable] so GoRouter can
-/// re-evaluate its redirect guard whenever the session appears or disappears.
-class _AuthRefreshNotifier extends ChangeNotifier {
-  StreamSubscription<AuthState>? _sub;
-  String? _recoveryUserId;
+export '../core/navigation/app_route_observer.dart' show appRouteObserver;
 
-  bool get recoveryActive =>
-      _recoveryUserId != null &&
-      _recoveryUserId == SupabaseConfig.client?.auth.currentUser?.id;
+final GlobalKey<NavigatorState> rootNavigatorKey = GlobalKey<NavigatorState>(
+  debugLabel: 'bilimyolRootNavigator',
+);
 
-  _AuthRefreshNotifier() {
-    _sub = SupabaseConfig.client?.auth.onAuthStateChange.listen((state) {
-      if (state.event == AuthChangeEvent.passwordRecovery) {
-        _recoveryUserId = state.session?.user.id;
-      } else if (state.event == AuthChangeEvent.signedOut) {
-        _recoveryUserId = null;
-      }
-      notifyListeners();
-    }, onError: (Object _) => notifyListeners());
-  }
-
-  @override
-  void dispose() {
-    _sub?.cancel();
-    super.dispose();
-  }
-}
+typedef LessonAITutorRouteExtra = ({Lesson? lesson, Question? activeQuestion});
 
 const Set<String> _publicRoutes = {
   '/welcome',
@@ -59,18 +42,82 @@ const Set<String> _publicRoutes = {
   '/forgot-password',
 };
 
-bool _resolveHasStartedCourse(BuildContext context) {
+bool _isResetPasswordRoute(String path, Uri uri) =>
+    path == '/reset-password' ||
+    (uri.scheme == 'uz.bilimyol.mobile' &&
+        uri.host == 'auth' &&
+        uri.path == '/reset-password');
+
+bool _isAuthCallbackRoute(String path, Uri uri) =>
+    path == '/auth/callback' ||
+    path == '/callback' ||
+    (uri.scheme == 'uz.bilimyol.mobile' &&
+        uri.host == 'auth' &&
+        uri.path == '/callback');
+
+bool _hasCallbackErrorParam(Uri uri) {
+  final qErr = uri.queryParameters['error'];
+  if (qErr != null && qErr.trim().isNotEmpty) return true;
+  if (uri.fragment.isNotEmpty) {
+    try {
+      final fParams = Uri.splitQueryString(uri.fragment);
+      final fErr = fParams['error'];
+      if (fErr != null && fErr.trim().isNotEmpty) return true;
+    } catch (_) {}
+  }
+  return false;
+}
+
+@visibleForTesting
+bool resolveAppHasStartedCourse(
+  BuildContext context, {
+  required bool isSessionActive,
+  required bool recoveryActive,
+}) {
+  if (!isSessionActive || recoveryActive) {
+    return false;
+  }
   try {
     final container = ProviderScope.containerOf(context, listen: false);
-    final courses = container.read(courseStateNotifierProvider).courses;
+    final courseState = container.read(courseStateNotifierProvider);
+    final activeCourse = courseState.activeCourse;
     final profile = container.read(learnerStateNotifierProvider).valueOrNull;
-    if (courses.isNotEmpty && profile != null) {
-      return courses.any((c) => hasStartedCourse(c, profile));
+    if (profile != null) {
+      if (activeCourse != null) {
+        return hasStartedCourse(activeCourse, profile);
+      }
+      if (courseState.courses.isNotEmpty) {
+        final selectedId = profile.selectedCourseId;
+        if (selectedId.isEmpty) return false;
+        final selectedCourse = courseState.courses
+            .where((c) => c.id == selectedId)
+            .firstOrNull;
+        return selectedCourse != null &&
+            hasStartedCourse(selectedCourse, profile);
+      }
     }
   } catch (_) {
     // Standalone router tests without ProviderScope fall back to notifier.
   }
   return activeSessionHasStartedCourse.value;
+}
+
+@visibleForTesting
+bool resolveAppIsAdmin(
+  BuildContext context, {
+  required bool isSessionActive,
+  required bool recoveryActive,
+}) {
+  if (!isSessionActive || recoveryActive) {
+    return false;
+  }
+  try {
+    final container = ProviderScope.containerOf(context, listen: false);
+    final profile = container.read(learnerStateNotifierProvider).valueOrNull;
+    return profile?.isAdmin ?? false;
+  } catch (_) {
+    return false;
+  }
 }
 
 @visibleForTesting
@@ -83,6 +130,10 @@ String? resolveAppRedirect({
   required bool isDemoActive,
   required bool isTourCompleted,
   required bool hasStartedAnyCourse,
+  bool isHydratingProfile = false,
+  bool isDemoAllowed = true,
+  bool isAuthCallbackPending = false,
+  bool isAdmin = false,
 }) {
   if (recoveryActive) {
     return path == '/reset-password' ? null : '/reset-password';
@@ -92,21 +143,46 @@ String? resolveAppRedirect({
     return null;
   }
 
-  final isSessionActive = isRemoteConfigured ? isLoggedIn : isDemoActive;
+  if (isHydratingProfile && path == '/login') {
+    return null;
+  }
+
+  final effectiveDemoActive = isDemoAllowed && isDemoActive;
+  final isSessionActive = isRemoteConfigured
+      ? (isLoggedIn || effectiveDemoActive)
+      : effectiveDemoActive;
   if (isSessionActive) {
+    if (isAdmin && !effectiveDemoActive) {
+      return path == '/profile' ? null : '/profile';
+    }
     final destination = hasStartedAnyCourse ? '/dashboard' : '/courses';
     if (path == '/' ||
         _publicRoutes.contains(path) ||
-        path == '/reset-password' ||
-        (uri.scheme == 'uz.bilimyol.mobile' && uri.path == '/reset-password')) {
+        _isResetPasswordRoute(path, uri) ||
+        _isAuthCallbackRoute(path, uri)) {
       return destination;
     }
     return null;
   }
 
-  if (path == '/reset-password' ||
-      (uri.scheme == 'uz.bilimyol.mobile' && uri.path == '/reset-password')) {
+  final hasAllowedCallbackUri =
+      isRemoteConfigured && SupabaseConfig.isAllowedAuthRedirectUri(uri);
+  final callbackInFlight = isAuthCallbackPending || hasAllowedCallbackUri;
+
+  if (_isResetPasswordRoute(path, uri)) {
+    if (callbackInFlight && !_hasCallbackErrorParam(uri)) {
+      return path == '/reset-password' ? null : '/reset-password';
+    }
     return '/login';
+  }
+
+  if (_isAuthCallbackRoute(path, uri)) {
+    if (callbackInFlight || _hasCallbackErrorParam(uri)) {
+      return (path == '/auth/callback' || path == '/callback')
+          ? null
+          : '/auth/callback';
+    }
+    return isTourCompleted ? '/login' : '/welcome';
   }
 
   final isPublic = _publicRoutes.contains(path);
@@ -123,25 +199,56 @@ String? resolveAppRedirect({
   return null;
 }
 
-final _authRefresh = _AuthRefreshNotifier();
 final GoRouter appRouter = GoRouter(
+  navigatorKey: rootNavigatorKey,
   initialLocation: '/welcome',
+  observers: [appRouteObserver],
   refreshListenable: Listenable.merge([
-    _authRefresh,
+    SupabaseConfig.authUserIdListenable,
+    SupabaseConfig.recoveryActiveListenable,
+    SupabaseConfig.authCallbackPendingListenable,
+    SupabaseConfig.authStateRevisionListenable,
     demoSessionActive,
     productTourCompleted,
     activeSessionHasStartedCourse,
+    postLoginHydrating,
   ]),
   redirect: (context, state) {
+    final recoveryActive = SupabaseConfig.isRecoveryActive;
+    final isRemoteConfigured =
+        SupabaseConfig.hasRemoteConfiguration || SupabaseConfig.isProductionEnv;
+    final isDemoAllowed = SupabaseConfig.isDemoModeAllowed;
+    final client = SupabaseConfig.client;
+    final isLoggedIn =
+        (client != null
+            ? client.auth.currentUser?.id
+            : SupabaseConfig.authUserIdListenable.value) !=
+        null;
+    final isDemoActive = isDemoAllowed && demoSessionActive.value;
+    final isSessionActive = isRemoteConfigured
+        ? (isLoggedIn || isDemoActive)
+        : isDemoActive;
     return resolveAppRedirect(
       path: state.matchedLocation,
       uri: state.uri,
-      recoveryActive: _authRefresh.recoveryActive,
-      isRemoteConfigured: SupabaseConfig.hasRemoteConfiguration,
-      isLoggedIn: SupabaseConfig.client?.auth.currentUser != null,
-      isDemoActive: demoSessionActive.value,
+      recoveryActive: recoveryActive,
+      isRemoteConfigured: isRemoteConfigured,
+      isLoggedIn: isLoggedIn,
+      isDemoActive: isDemoActive,
       isTourCompleted: productTourCompleted.value,
-      hasStartedAnyCourse: _resolveHasStartedCourse(context),
+      hasStartedAnyCourse: resolveAppHasStartedCourse(
+        context,
+        isSessionActive: isSessionActive,
+        recoveryActive: recoveryActive,
+      ),
+      isHydratingProfile: postLoginHydrating.value,
+      isDemoAllowed: isDemoAllowed,
+      isAuthCallbackPending: SupabaseConfig.isAuthCallbackPending,
+      isAdmin: resolveAppIsAdmin(
+        context,
+        isSessionActive: isSessionActive,
+        recoveryActive: recoveryActive,
+      ),
     );
   },
   routes: [
@@ -170,8 +277,22 @@ final GoRouter appRouter = GoRouter(
       builder: (context, state) => const ResetPasswordScreen(),
     ),
     GoRoute(
-      path: '/profile',
-      builder: (context, state) => const ProfileScreen(),
+      path: '/auth/callback',
+      builder: (context, state) => AuthCallbackScreen(
+        callbackUri: state.uri,
+        isPending:
+            SupabaseConfig.isAuthCallbackPending ||
+            SupabaseConfig.isAllowedAuthRedirectUri(state.uri),
+      ),
+    ),
+    GoRoute(
+      path: '/callback',
+      builder: (context, state) => AuthCallbackScreen(
+        callbackUri: state.uri,
+        isPending:
+            SupabaseConfig.isAuthCallbackPending ||
+            SupabaseConfig.isAllowedAuthRedirectUri(state.uri),
+      ),
     ),
     GoRoute(
       path: '/courses',
@@ -186,28 +307,94 @@ final GoRouter appRouter = GoRouter(
       builder: (context, state) => const PlacementTestScreen(),
     ),
     GoRoute(
-      path: '/knowledge-map',
-      builder: (context, state) => const KnowledgeMapScreen(),
-    ),
-    GoRoute(
-      path: '/roadmap',
-      builder: (context, state) => const RoadmapScreen(),
-    ),
-    GoRoute(
       path: '/lesson',
-      builder: (context, state) => const InteractiveLessonScreen(),
+      builder: (context, state) => InteractiveLessonScreen(
+        initialLessonId: state.uri.queryParameters['lessonId'],
+      ),
+      routes: [
+        GoRoute(
+          parentNavigatorKey: rootNavigatorKey,
+          path: 'ai-tutor',
+          builder: (context, state) {
+            final extra = state.extra;
+            if (extra is LessonAITutorRouteExtra) {
+              return AITutorScreen(
+                lesson: extra.lesson,
+                activeQuestion: extra.activeQuestion,
+              );
+            }
+            return const AITutorScreen();
+          },
+        ),
+      ],
     ),
-    GoRoute(
-      path: '/dashboard',
-      builder: (context, state) => const DashboardScreen(),
-    ),
-    GoRoute(
-      path: '/progress',
-      builder: (context, state) => const ProgressScreen(),
-    ),
-    GoRoute(
-      path: '/ai-tutor',
-      builder: (context, state) => const AITutorScreen(),
+    StatefulShellRoute.indexedStack(
+      builder: (context, state, navigationShell) {
+        void selectBranch(int index) {
+          navigationShell.goBranch(
+            index,
+            initialLocation: index == navigationShell.currentIndex,
+          );
+        }
+
+        return BilimYolShellScope(
+          currentIndex: navigationShell.currentIndex,
+          onSelectTab: selectBranch,
+          child: Scaffold(
+            body: navigationShell,
+            bottomNavigationBar: BilimYolBottomNav(
+              currentIndex: navigationShell.currentIndex,
+              onTapIndex: selectBranch,
+            ),
+          ),
+        );
+      },
+      branches: [
+        StatefulShellBranch(
+          routes: [
+            GoRoute(
+              path: '/dashboard',
+              builder: (context, state) => const DashboardScreen(),
+            ),
+          ],
+        ),
+        StatefulShellBranch(
+          routes: [
+            GoRoute(
+              path: '/roadmap',
+              builder: (context, state) => const RoadmapScreen(),
+            ),
+            GoRoute(
+              path: '/knowledge-map',
+              builder: (context, state) => const KnowledgeMapScreen(),
+            ),
+          ],
+        ),
+        StatefulShellBranch(
+          routes: [
+            GoRoute(
+              path: '/ai-tutor',
+              builder: (context, state) => const AITutorScreen(),
+            ),
+          ],
+        ),
+        StatefulShellBranch(
+          routes: [
+            GoRoute(
+              path: '/progress',
+              builder: (context, state) => const ProgressScreen(),
+            ),
+          ],
+        ),
+        StatefulShellBranch(
+          routes: [
+            GoRoute(
+              path: '/profile',
+              builder: (context, state) => const ProfileScreen(),
+            ),
+          ],
+        ),
+      ],
     ),
   ],
   errorBuilder: (context, state) {
@@ -232,7 +419,9 @@ final GoRouter appRouter = GoRouter(
               const SizedBox(height: 12),
               ElevatedButton(
                 onPressed: () => context.go(
-                  activeSessionHasStartedCourse.value ? '/dashboard' : '/courses',
+                  activeSessionHasStartedCourse.value
+                      ? '/dashboard'
+                      : '/courses',
                 ),
                 child: Text(s.goHomeBtn),
               ),

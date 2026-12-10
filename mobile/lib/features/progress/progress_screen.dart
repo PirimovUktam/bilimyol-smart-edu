@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../app/curriculum_catalog.dart';
 import '../../app/providers.dart';
 import '../../core/l10n/app_strings.dart';
 import '../../core/theme/app_semantic_colors.dart';
@@ -13,8 +14,6 @@ import '../../core/widgets/edtech_section_header.dart';
 import '../../core/widgets/friendly_error_state.dart';
 import '../../core/widgets/subject_icon.dart';
 import '../../core/widgets/yolchi_ai_mascot.dart';
-import '../../data/datasources/courses_data.dart';
-import '../../data/datasources/computer_literacy_curriculum.dart';
 import '../../domain/entities/course.dart';
 import '../../domain/personalization/learning_start.dart';
 import '../../domain/personalization/skill_scoring_engine.dart';
@@ -30,44 +29,8 @@ class ProgressScreen extends ConsumerStatefulWidget {
 
 class _ProgressScreenState extends ConsumerState<ProgressScreen> {
   String _timeframe = 'week';
-  List<DailyActivitySummary> _activity = [];
-  bool _isLoadingActivity = true;
-  bool _activityFailed = false;
-  int _activityGeneration = 0;
 
-  @override
-  void initState() {
-    super.initState();
-    _loadActivity();
-  }
-
-  Future<void> _loadActivity() async {
-    final generation = ++_activityGeneration;
-    if (!mounted) return;
-    setState(() => _isLoadingActivity = true);
-    final days = _timeframe == 'week' ? 7 : 30;
-    try {
-      final repo = ref.read(learnerRepositoryProvider);
-      final data = await repo.getDailyActivity(days);
-      if (mounted && generation == _activityGeneration) {
-        setState(() {
-          _activity = data;
-          _activityFailed = false;
-        });
-      }
-    } catch (_) {
-      if (mounted && generation == _activityGeneration) {
-        setState(() {
-          _activity = [];
-          _activityFailed = true;
-        });
-      }
-    } finally {
-      if (mounted && generation == _activityGeneration) {
-        setState(() => _isLoadingActivity = false);
-      }
-    }
-  }
+  int get _activityDays => _timeframe == 'week' ? 7 : 30;
 
   static AppStrings _resolveStrings(BuildContext context) {
     final localized = Localizations.of<AppStrings>(context, AppStrings);
@@ -90,6 +53,11 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
     final s = _resolveStrings(context);
     final courseState = ref.watch(courseStateNotifierProvider);
     final learnerAsync = ref.watch(learnerStateNotifierProvider);
+    final activityAsync = ref.watch(dailyActivityProvider(_activityDays));
+    final activityList = activityAsync.valueOrNull ?? const <DailyActivitySummary>[];
+    final isLoadingActivity =
+        activityAsync.isLoading && !activityAsync.hasValue;
+    final activityFailed = activityAsync.hasError && !activityAsync.hasValue;
     final activeCourse = courseState.activeCourse;
     final mathPilot = usesMathMastery(mathMasteryCourse);
     final path =
@@ -101,18 +69,17 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
     final isLargeText = MediaQuery.textScalerOf(context).scale(1.0) > 1.35;
 
     final timeframeToggle = Semantics(
+      container: true,
       button: true,
-      label: _timeframe == 'week' ? s.timeframeWeek : s.timeframeMonth,
       child: InkWell(
         borderRadius: BorderRadius.circular(12),
         onTap: () {
           setState(
             () => _timeframe = _timeframe == 'week' ? 'month' : 'week',
           );
-          _loadActivity();
         },
         child: ConstrainedBox(
-          constraints: const BoxConstraints(minHeight: 44),
+          constraints: const BoxConstraints(minWidth: 48, minHeight: 48),
           child: Container(
             padding: const EdgeInsets.symmetric(
               horizontal: 12,
@@ -168,7 +135,9 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
             ),
         ],
       ),
-      bottomNavigationBar: const BilimYolBottomNav(currentIndex: 3),
+      bottomNavigationBar: BilimYolShellScope.isInShell(context)
+          ? null
+          : const BilimYolBottomNav(currentIndex: 3),
       body: SafeArea(
         child: Center(
           child: ConstrainedBox(
@@ -186,16 +155,29 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
                     profile.scoresByCourse[activeCourse?.id ?? ''] ?? {};
                 final overallScore = usesMathMastery(activeCourse?.id)
                     ? mathProgress
-                    : SkillScoringEngine.computeOverallScore(courseScores);
+                    : (courseScores.isNotEmpty
+                        ? SkillScoringEngine.computeOverallScore(courseScores)
+                        : null);
                 final completedLessons = profile.completedLessonIds.length;
-                final totalMinutes = _activity.fold<int>(
+                final totalMinutes = activityList.fold<int>(
                   0,
                   (acc, d) => acc + d.activeMinutes,
                 );
-                final maxMinutes = _activity.fold<int>(
+                final maxMinutes = activityList.fold<int>(
                   1,
                   (acc, d) => d.activeMinutes > acc ? d.activeMinutes : acc,
                 );
+                final totalQuestions = activityList.fold<int>(
+                  0,
+                  (acc, d) => acc + d.questionsAnswered,
+                );
+                final totalCorrect = activityList.fold<int>(
+                  0,
+                  (acc, d) => acc + d.correctAnswers,
+                );
+                final int? accuracyPercent = totalQuestions > 0
+                    ? ((totalCorrect * 100) / totalQuestions).round()
+                    : null;
                 final textScale = MediaQuery.textScalerOf(context).scale(1.0);
 
                 final statItems = [
@@ -347,15 +329,15 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
                                 ],
                               ),
                             ),
-                            if (!_isLoadingActivity &&
-                                !_activityFailed &&
-                                _activity.isNotEmpty &&
+                            if (!isLoadingActivity &&
+                                !activityFailed &&
+                                activityList.isNotEmpty &&
                                 totalMinutes > 0 &&
                                 _timeframe == 'month') ...[
                               const SizedBox(height: 6),
                               Text(
                                 s.studyTimeSummary(
-                                  _activity.length,
+                                  activityList.length,
                                   totalMinutes,
                                 ),
                                 style: AppTypography.mono(
@@ -366,14 +348,14 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
                               ),
                             ],
                             const SizedBox(height: 14),
-                            if (_isLoadingActivity)
+                            if (isLoadingActivity)
                               const SizedBox(
                                 height: 130,
                                 child: Center(
                                   child: CircularProgressIndicator(),
                                 ),
                               )
-                            else if (_activityFailed)
+                            else if (activityFailed)
                               ConstrainedBox(
                                 constraints: const BoxConstraints(
                                   minHeight: 130,
@@ -382,7 +364,7 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
                                   child: _buildActivityError(c, s),
                                 ),
                               )
-                            else if (_activity.isEmpty || totalMinutes == 0)
+                            else if (activityList.isEmpty)
                               ConstrainedBox(
                                 constraints: const BoxConstraints(
                                   minHeight: 110,
@@ -398,19 +380,100 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
                                   ),
                                 ),
                               )
-                            else if (_timeframe == 'week')
-                              _WeeklyBars(
-                                activity: _activity,
-                                maxMinutes: maxMinutes,
-                                c: c,
-                                s: s,
-                              )
-                            else
-                              _MonthlyBars(
-                                activity: _activity,
-                                maxMinutes: maxMinutes,
-                                c: c,
+                            else ...[
+                              if (_timeframe == 'week')
+                                _WeeklyBars(
+                                  activity: activityList,
+                                  maxMinutes: maxMinutes,
+                                  c: c,
+                                  s: s,
+                                )
+                              else
+                                _MonthlyBars(
+                                  activity: activityList,
+                                  maxMinutes: maxMinutes,
+                                  c: c,
+                                  s: s,
+                                ),
+                              if (totalMinutes == 0) ...[
+                                const SizedBox(height: 10),
+                                Text(
+                                  s.progressEmptyActivity,
+                                  style: AppTypography.ui(
+                                    fontSize: 12,
+                                    color: c.slatefine,
+                                  ),
+                                ),
+                              ],
+                            ],
+                          ],
+                        ),
+                      ),
+                      const SizedBox(height: 20),
+
+                      // Exercise Accuracy Summary
+                      AppCard(
+                        padding: const EdgeInsets.all(18),
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              s.exerciseAccuracyTitle,
+                              style: AppTypography.ui(
+                                fontSize: 15.5,
+                                fontWeight: FontWeight.w800,
+                                color: c.ink,
                               ),
+                            ),
+                            const SizedBox(height: 10),
+                            if (isLoadingActivity)
+                              const SizedBox(
+                                height: 36,
+                                child: Center(
+                                  child: CircularProgressIndicator(),
+                                ),
+                              )
+                            else if (accuracyPercent == null)
+                              Text(
+                                s.progressNoAttempts,
+                                style: AppTypography.ui(
+                                  fontSize: 13,
+                                  color: c.slatefine,
+                                ),
+                              )
+                            else ...[
+                              Text(
+                                '$accuracyPercent%',
+                                style: AppTypography.mono(
+                                  fontSize: 26,
+                                  fontWeight: FontWeight.w800,
+                                  color: c.ink,
+                                ),
+                              ),
+                              const SizedBox(height: 8),
+                              ClipRRect(
+                                borderRadius: BorderRadius.circular(8),
+                                child: LinearProgressIndicator(
+                                  value: (accuracyPercent / 100).clamp(0.0, 1.0),
+                                  backgroundColor: c.subtle,
+                                  valueColor: AlwaysStoppedAnimation<Color>(
+                                    c.success,
+                                  ),
+                                  minHeight: 7,
+                                ),
+                              ),
+                              const SizedBox(height: 8),
+                              Text(
+                                s.accuracyBreakdown(
+                                  totalQuestions,
+                                  totalCorrect,
+                                ),
+                                style: AppTypography.ui(
+                                  fontSize: 12.5,
+                                  color: c.slatefine,
+                                ),
+                              ),
+                            ],
                           ],
                         ),
                       ),
@@ -434,14 +497,15 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
                             _SubjectBar(
                               title: s.localizedCourseTitle(mathCourse),
                               percent: mathProgress ??
-                                  ((profile.scoresByCourse[
-                                              mathMasteryCourse] !=
-                                          null)
+                                  ((profile.scoresByCourse[mathMasteryCourse]
+                                              ?.isNotEmpty ??
+                                          false)
                                       ? SkillScoringEngine.computeOverallScore(
                                           profile.scoresByCourse[
                                               mathMasteryCourse]!,
                                         )
-                                      : 0),
+                                      : null),
+                              notAssessedLabel: s.notAssessedLabel,
                               visual: subjectVisual(
                                 SubjectType.mathematics,
                                 c,
@@ -450,34 +514,41 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
                             const SizedBox(height: 12),
                             _SubjectBar(
                               title: s.localizedCourseTitle(engCourse),
-                              percent: (profile.scoresByCourse['course_eng_01'] !=
-                                      null)
+                              percent: (profile.scoresByCourse['course_eng_01']
+                                          ?.isNotEmpty ??
+                                      false)
                                   ? SkillScoringEngine.computeOverallScore(
                                       profile.scoresByCourse['course_eng_01']!,
                                     )
-                                  : 0,
+                                  : null,
+                              notAssessedLabel: s.notAssessedLabel,
                               visual: subjectVisual(SubjectType.english, c),
                             ),
                             const SizedBox(height: 12),
                             _SubjectBar(
                               title: s.localizedCourseTitle(itCourse),
-                              percent:
-                                  (profile.scoresByCourse[computerLiteracyCourseId] != null)
-                                      ? SkillScoringEngine.computeOverallScore(
-                                          profile.scoresByCourse[computerLiteracyCourseId]!,
-                                        )
-                                      : 0,
+                              percent: (profile
+                                          .scoresByCourse[computerLiteracyCourseId]
+                                          ?.isNotEmpty ??
+                                      false)
+                                  ? SkillScoringEngine.computeOverallScore(
+                                      profile.scoresByCourse[computerLiteracyCourseId]!,
+                                    )
+                                  : null,
+                              notAssessedLabel: s.notAssessedLabel,
                               visual: subjectVisual(SubjectType.it, c),
                             ),
                             const SizedBox(height: 12),
                             _SubjectBar(
                               title: s.localizedCourseTitle(logicCourse),
-                              percent: (profile.scoresByCourse['course_logic'] !=
-                                      null)
+                              percent: (profile.scoresByCourse['course_logic']
+                                          ?.isNotEmpty ??
+                                      false)
                                   ? SkillScoringEngine.computeOverallScore(
                                       profile.scoresByCourse['course_logic']!,
                                     )
-                                  : 0,
+                                  : null,
+                              notAssessedLabel: s.notAssessedLabel,
                               visual: subjectVisual(SubjectType.logic, c),
                             ),
                           ],
@@ -703,9 +774,10 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
         ),
         const SizedBox(height: 4),
         TextButton(
-          onPressed: _loadActivity,
+          onPressed: () => ref.invalidate(dailyActivityProvider(_activityDays)),
           style: TextButton.styleFrom(
-            minimumSize: const Size(44, 44),
+            minimumSize: const Size(48, 48),
+            tapTargetSize: MaterialTapTargetSize.padded,
           ),
           child: Text(s.retry),
         ),
@@ -732,93 +804,127 @@ class _WeeklyBars extends StatelessWidget {
     final weekdays = s.shortWeekdays;
     final textScale = MediaQuery.textScalerOf(context).scale(1.0);
     final totalHeight = 88.0 + 48.0 * textScale.clamp(1.0, 2.5);
+    final unit = s.isRu ? 'мин' : 'daq';
+
+    Widget buildDayColumn(DailyActivitySummary d) {
+      final hrs = d.activeMinutes / 60.0;
+      final peak = d.activeMinutes == maxMinutes && maxMinutes > 0;
+      final heightRatio =
+          maxMinutes == 0 ? 0.0 : (d.activeMinutes / maxMinutes);
+      final date = DateTime.tryParse(d.date);
+      final dayLabel = date != null ? weekdays[date.weekday % 7] : '';
+      final desiredBarHeight =
+          76 * heightRatio + (d.activeMinutes > 0 ? 6 : 2);
+      final semanticLabel = dayLabel.isNotEmpty
+          ? '$dayLabel: ${d.activeMinutes} $unit'
+          : '${d.date}: ${d.activeMinutes} $unit';
+
+      return Semantics(
+        label: semanticLabel,
+        excludeSemantics: true,
+        child: Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 2),
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.end,
+            children: [
+              Text(
+                hrs.toStringAsFixed(1),
+                maxLines: 1,
+                softWrap: false,
+                style: AppTypography.mono(
+                  fontSize: 10,
+                  fontWeight: FontWeight.w700,
+                  color: peak ? c.brand : c.slatefine,
+                ),
+              ),
+              const SizedBox(height: 4),
+              Expanded(
+                child: Align(
+                  alignment: Alignment.bottomCenter,
+                  child: LayoutBuilder(
+                    builder: (context, constraints) {
+                      final maxBarHeight = constraints.maxHeight;
+                      final barHeight = desiredBarHeight > maxBarHeight
+                          ? maxBarHeight
+                          : desiredBarHeight;
+                      return Container(
+                        width: 24,
+                        height: barHeight,
+                        decoration: BoxDecoration(
+                          gradient: LinearGradient(
+                            colors: peak
+                                ? [
+                                    c.isDark ? c.brandStrong : c.ctaPrimary,
+                                    c.path,
+                                  ]
+                                : [
+                                    c.path,
+                                    c.isDark
+                                        ? c.brand
+                                        : c.brand.withValues(alpha: 0.72),
+                                  ],
+                            begin: Alignment.topCenter,
+                            end: Alignment.bottomCenter,
+                          ),
+                          borderRadius: const BorderRadius.vertical(
+                            top: Radius.circular(7),
+                          ),
+                        ),
+                      );
+                    },
+                  ),
+                ),
+              ),
+              const SizedBox(height: 6),
+              Text(
+                dayLabel,
+                maxLines: 1,
+                softWrap: false,
+                style: AppTypography.ui(
+                  fontSize: 10.5,
+                  fontWeight: FontWeight.w700,
+                  color: c.graphite,
+                ),
+              ),
+            ],
+          ),
+        ),
+      );
+    }
+
     return SizedBox(
       height: totalHeight,
-      child: Row(
-        crossAxisAlignment: CrossAxisAlignment.end,
-        children: activity.map((d) {
-          final hrs = d.activeMinutes / 60.0;
-          final peak = d.activeMinutes == maxMinutes && maxMinutes > 0;
-          final heightRatio =
-              maxMinutes == 0 ? 0.0 : (d.activeMinutes / maxMinutes);
-          final date = DateTime.tryParse(d.date);
-          final dayLabel = date != null ? weekdays[date.weekday % 7] : '';
-          final desiredBarHeight =
-              76 * heightRatio + (d.activeMinutes > 0 ? 6 : 2);
+      child: LayoutBuilder(
+        builder: (context, constraints) {
+          final count = activity.length;
+          final minColWidth = (34.0 * textScale).clamp(36.0, 96.0);
+          final needsHorizontalScroll =
+              count > 0 && constraints.maxWidth < minColWidth * count;
 
-          return Expanded(
-            child: Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 2),
-              child: Column(
-                mainAxisAlignment: MainAxisAlignment.end,
-                children: [
-                  FittedBox(
-                    fit: BoxFit.scaleDown,
-                    child: Text(
-                      hrs.toStringAsFixed(1),
-                      style: AppTypography.mono(
-                        fontSize: 10,
-                        fontWeight: FontWeight.w700,
-                        color: peak ? c.brand : c.slatefine,
+          if (needsHorizontalScroll) {
+            return SingleChildScrollView(
+              scrollDirection: Axis.horizontal,
+              child: Row(
+                crossAxisAlignment: CrossAxisAlignment.end,
+                children: activity
+                    .map(
+                      (d) => SizedBox(
+                        width: minColWidth,
+                        child: buildDayColumn(d),
                       ),
-                    ),
-                  ),
-                  const SizedBox(height: 4),
-                  Expanded(
-                    child: Align(
-                      alignment: Alignment.bottomCenter,
-                      child: LayoutBuilder(
-                        builder: (context, constraints) {
-                          final maxBarHeight = constraints.maxHeight;
-                          final barHeight = desiredBarHeight > maxBarHeight
-                              ? maxBarHeight
-                              : desiredBarHeight;
-                          return Container(
-                            width: 24,
-                            height: barHeight,
-                            decoration: BoxDecoration(
-                              gradient: LinearGradient(
-                                colors: peak
-                                    ? [
-                                        c.isDark ? c.brandStrong : c.ctaPrimary,
-                                        c.path,
-                                      ]
-                                    : [
-                                        c.path,
-                                        c.isDark
-                                            ? c.brand
-                                            : c.brand.withValues(alpha: 0.72),
-                                      ],
-                                begin: Alignment.topCenter,
-                                end: Alignment.bottomCenter,
-                              ),
-                              borderRadius: const BorderRadius.vertical(
-                                top: Radius.circular(7),
-                              ),
-                            ),
-                          );
-                        },
-                      ),
-                    ),
-                  ),
-                  const SizedBox(height: 6),
-                  FittedBox(
-                    fit: BoxFit.scaleDown,
-                    child: Text(
-                      dayLabel,
-                      maxLines: 1,
-                      style: AppTypography.ui(
-                        fontSize: 10.5,
-                        fontWeight: FontWeight.w700,
-                        color: c.graphite,
-                      ),
-                    ),
-                  ),
-                ],
+                    )
+                    .toList(),
               ),
-            ),
+            );
+          }
+
+          return Row(
+            crossAxisAlignment: CrossAxisAlignment.end,
+            children: activity
+                .map((d) => Expanded(child: buildDayColumn(d)))
+                .toList(),
           );
-        }).toList(),
+        },
       ),
     );
   }
@@ -828,16 +934,19 @@ class _MonthlyBars extends StatelessWidget {
   final List<DailyActivitySummary> activity;
   final int maxMinutes;
   final AppSemanticColors c;
+  final AppStrings s;
 
   const _MonthlyBars({
     required this.activity,
     required this.maxMinutes,
     required this.c,
+    required this.s,
   });
 
   @override
   Widget build(BuildContext context) {
     final len = activity.length;
+    final unit = s.isRu ? 'мин' : 'daq';
     final labelIndices = <int>{};
     if (len > 0) {
       for (var i = 0; i < 6; i++) {
@@ -858,20 +967,27 @@ class _MonthlyBars extends StatelessWidget {
               final heightRatio =
                   maxMinutes == 0 ? 0.0 : (d.activeMinutes / maxMinutes);
               return Expanded(
-                child: Padding(
-                  padding: const EdgeInsets.symmetric(horizontal: 1),
-                  child: Align(
-                    alignment: Alignment.bottomCenter,
-                    child: Container(
-                      height: 90 * heightRatio + (d.activeMinutes > 0 ? 5 : 2),
-                      decoration: BoxDecoration(
-                        color: d.activeMinutes == 0
-                            ? c.subtle
-                            : peak
-                                ? c.ctaPrimary
-                                : c.path,
-                        borderRadius: const BorderRadius.vertical(
-                          top: Radius.circular(4),
+                child: Semantics(
+                  label: '${d.date}: ${d.activeMinutes} $unit',
+                  child: Padding(
+                    padding: const EdgeInsets.symmetric(horizontal: 1),
+                    child: Align(
+                      alignment: Alignment.bottomCenter,
+                      child: Container(
+                        height:
+                            90 * heightRatio + (d.activeMinutes > 0 ? 5 : 3),
+                        decoration: BoxDecoration(
+                          color: d.activeMinutes == 0
+                              ? c.slatefine.withValues(alpha: 0.45)
+                              : peak
+                                  ? c.ctaPrimary
+                                  : c.path,
+                          border: d.activeMinutes == 0
+                              ? Border.all(color: c.slatefine, width: 1)
+                              : null,
+                          borderRadius: const BorderRadius.vertical(
+                            top: Radius.circular(4),
+                          ),
                         ),
                       ),
                     ),
@@ -973,18 +1089,21 @@ class _StatTile extends StatelessWidget {
 
 class _SubjectBar extends StatelessWidget {
   final String title;
-  final int percent;
+  final int? percent;
+  final String notAssessedLabel;
   final SubjectVisual visual;
 
   const _SubjectBar({
     required this.title,
     required this.percent,
+    required this.notAssessedLabel,
     required this.visual,
   });
 
   @override
   Widget build(BuildContext context) {
     final c = AppSemanticColors.of(context);
+    final assessedPercent = percent;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
@@ -1017,20 +1136,33 @@ class _SubjectBar extends StatelessWidget {
             ),
             const SizedBox(width: 8),
             Text(
-              '$percent%',
+              assessedPercent == null ? '—' : '$assessedPercent%',
               style: AppTypography.mono(
                 fontSize: 13,
                 fontWeight: FontWeight.w800,
-                color: c.ink,
+                color: assessedPercent == null ? c.slatefine : c.ink,
               ),
             ),
           ],
         ),
+        if (assessedPercent == null) ...[
+          const SizedBox(height: 3),
+          Text(
+            notAssessedLabel,
+            style: AppTypography.ui(
+              fontSize: 11.5,
+              fontWeight: FontWeight.w600,
+              color: c.slatefine,
+            ),
+          ),
+        ],
         const SizedBox(height: 7),
         ClipRRect(
           borderRadius: BorderRadius.circular(8),
           child: LinearProgressIndicator(
-            value: (percent / 100).clamp(0.0, 1.0),
+            value: assessedPercent == null
+                ? 0.0
+                : (assessedPercent / 100).clamp(0.0, 1.0),
             backgroundColor: c.subtle,
             valueColor: AlwaysStoppedAnimation<Color>(visual.accent),
             minHeight: 7,

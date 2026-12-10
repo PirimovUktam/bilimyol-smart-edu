@@ -19,12 +19,44 @@ supabase start
 supabase migration up --local
 supabase db lint --local --level error --fail-on error
 psql "$LOCAL_DB_URL" -v ON_ERROR_STOP=1 -f supabase/tests/profile_bootstrap_regression.sql
+psql "$LOCAL_DB_URL" -v ON_ERROR_STOP=1 -f supabase/tests/profile_username_regression.sql
 psql "$LOCAL_DB_URL" -v ON_ERROR_STOP=1 -f supabase/tests/p1_persistence_regression.sql
 psql "$LOCAL_DB_URL" -v ON_ERROR_STOP=1 -f supabase/tests/retired_relationship_absence.sql
 psql "$LOCAL_DB_URL" -v ON_ERROR_STOP=1 -f supabase/tests/tutor_and_learning_activity_regression.sql
+psql "$LOCAL_DB_URL" -v ON_ERROR_STOP=1 -f supabase/tests/learning_push_regression.sql
+psql "$LOCAL_DB_URL" -v ON_ERROR_STOP=1 -f supabase/tests/logic_curriculum_regression.sql
 psql "$LOCAL_DB_URL" -v ON_ERROR_STOP=1 -f supabase/tests/placement_sessions_regression.sql
 psql "$LOCAL_DB_URL" -v ON_ERROR_STOP=1 -f supabase/tests/math_mastery_pilot_regression.sql
+psql "$LOCAL_DB_URL" -v ON_ERROR_STOP=1 -f supabase/tests/beginner_learning_start_regression.sql
+psql "$LOCAL_DB_URL" -v ON_ERROR_STOP=1 -f supabase/tests/w0_b1_security_and_reinforcement_regression.sql
+psql "$LOCAL_DB_URL" -v ON_ERROR_STOP=1 -f supabase/tests/w0_b3_admin_and_session_regression.sql
+psql "$LOCAL_DB_URL" -v ON_ERROR_STOP=1 -f supabase/tests/w1_b1_idempotency_constraints_and_daily_stats_regression.sql
+psql "$LOCAL_DB_URL" -v ON_ERROR_STOP=1 -f supabase/tests/w1_b2_cefr_sql_and_grading_parity_regression.sql
+psql "$LOCAL_DB_URL" -v ON_ERROR_STOP=1 -f supabase/tests/w1_b3_placement_cefr_priors_and_prereqs_regression.sql
+psql "$LOCAL_DB_URL" -v ON_ERROR_STOP=1 -f supabase/tests/w1_b4_roadmap_unlock_and_spaced_review_regression.sql
+psql "$LOCAL_DB_URL" -v ON_ERROR_STOP=1 -f supabase/tests/w2_b1_curriculum_sync_and_listening_logic_regression.sql
+psql "$LOCAL_DB_URL" -v ON_ERROR_STOP=1 -f supabase/tests/w2_b2_math_pilot_spoilers_and_placement_regression.sql
+psql "$LOCAL_DB_URL" -v ON_ERROR_STOP=1 -f supabase/tests/w2_b3_it_logic_rendering_and_content_regression.sql
+psql "$LOCAL_DB_URL" -v ON_ERROR_STOP=1 -f supabase/tests/w2_b4_ru_localization_and_feedback_regression.sql
+psql "$LOCAL_DB_URL" -v ON_ERROR_STOP=1 -f supabase/tests/w2_b4_word_match_ru_context_regression.sql
+psql "$LOCAL_DB_URL" -v ON_ERROR_STOP=1 -f supabase/tests/w3_b1_ai_boundary_and_logs_regression.sql
+psql "$LOCAL_DB_URL" -v ON_ERROR_STOP=1 -f supabase/tests/w3_b2_ai_context_and_math_pilot_regression.sql
+psql "$LOCAL_DB_URL" -v ON_ERROR_STOP=1 -f supabase/tests/w3_b3_ai_reliability_governance_regression.sql
+psql "$LOCAL_DB_URL" -v ON_ERROR_STOP=1 -f supabase/tests/w4_b2_auth_data_integrity_regression.sql
+psql "$LOCAL_DB_URL" -v ON_ERROR_STOP=1 -f supabase/tests/w5_b3_english_audio_m4a_paths_regression.sql
+psql "$LOCAL_DB_URL" -v ON_ERROR_STOP=1 -f supabase/tests/w5_b4_backend_database_and_query_perf_regression.sql
+psql "$LOCAL_DB_URL" -v ON_ERROR_STOP=1 -f supabase/tests/w6_b2_app_min_supported_build_regression.sql
+psql "$LOCAL_DB_URL" -v ON_ERROR_STOP=1 -f supabase/tests/w6_b3_migration_and_signup_atomicity_regression.sql
+psql "$LOCAL_DB_URL" -v ON_ERROR_STOP=1 -f supabase/tests/w6_b4_p3_schema_and_policy_hygiene_regression.sql
 ```
+
+Or run the entire dual-posture (`cloud_default` and `legacy_grants`) migration, `2x` forward idempotency, and SQL regression suite harness against a disposable PostgreSQL 17 instance:
+
+```bash
+bash scripts/verify-ci-pg-dual-posture.sh "$LOCAL_DB_URL"
+```
+
+Note: `supabase/tests/support/bootstrap_supabase_shim.sql` is the shared local Auth/role bootstrap helper consumed by the harness.
 
 If the database has already applied a different version of one of these
 migrations, merely editing that migration does not update it. Rebuild a

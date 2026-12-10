@@ -57,3 +57,19 @@ export interface LearningPath {
   activeNodeId: string;
   updatedAt: number;
 }
+
+export function getLocalizedNodeTitle(
+  node: Pick<LearningPathNode, 'title' | 'titleRu'>,
+  language: 'uz' | 'ru' = 'uz',
+): string {
+  return language === 'ru' && node.titleRu?.trim() ? node.titleRu.trim() : node.title;
+}
+
+export function getLocalizedNodeDescription(
+  node: Pick<LearningPathNode, 'description' | 'descriptionRu'>,
+  language: 'uz' | 'ru' = 'uz',
+): string {
+  return language === 'ru' && node.descriptionRu?.trim()
+    ? node.descriptionRu.trim()
+    : node.description ?? '';
+}

@@ -44,7 +44,7 @@ void main() {
         'id': 'next_lesson',
         'course_id': 'course_math_01',
         'is_locked': true,
-        'steps': [],
+        'steps': <Object?>[],
       }),
       throwsA(isA<FormatException>().having((error) => error.message, 'message', contains('hali oçilmagan'))),
     );

@@ -89,8 +89,10 @@ try {
     await page.goto(`${base}/?view=lesson&lessonId=${lessonId}`, { waitUntil: 'domcontentloaded' });
     await heading(lessonTitle);
     const activity = main.locator(`[aria-labelledby="computer-activity-${lessonId}"]`);
-    for (let step = 0; step < 20 && await activity.count() === 0; step++) {
-      await click('Keyingi qadam');
+    const nextBtn = main.getByRole('button', { name: 'Keyingi qadam' }).first();
+    for (let step = 0; step < 20; step++) {
+      if (await activity.count() > 0 || await nextBtn.isDisabled().catch(() => false)) break;
+      await nextBtn.click();
     }
     await activity.waitFor({ state: 'visible' });
     return activity;
@@ -124,10 +126,13 @@ try {
   await heading('Windows nima va operatsion tizim qanday ishlaydi?');
   // The lesson opens on its introduction. Advance to its visual explanation
   // before checking the embedded reduced-motion controls.
-  for (let step = 0; step < 12 && await main.locator('[data-motion-id="computer_boot"]').count() === 0; step++) {
+  const bootMotion = main.locator('[data-motion-id="computer_boot"]');
+  const loadingFallback = main.locator('[role="status"]').filter({ hasText: /yuklan/i });
+  for (let step = 0; step < 12; step++) {
+    await loadingFallback.waitFor({ state: 'hidden', timeout: 12000 }).catch(() => {});
+    if (await bootMotion.count() > 0) break;
     await click('Keyingi qadam');
   }
-  const bootMotion = main.locator('[data-motion-id="computer_boot"]');
   await bootMotion.waitFor({ state: 'visible' });
   await bootMotion.getByRole('button', { name: /Qadamlarni qo‘lda ko‘ring/ }).waitFor();
   assert.equal(await bootMotion.getByRole('button', { name: /Qadamlarni qo‘lda ko‘ring/ }).isDisabled(), true, 'Reduced motion should disable automatic animation and keep the step controls available.');

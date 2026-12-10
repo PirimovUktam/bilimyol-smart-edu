@@ -8,14 +8,11 @@ import {
   Calculator,
   ChartNoAxesColumn,
   ChevronDown,
-  Clock,
   Code2,
   Compass,
-  Crown,
   Flame,
   FlaskConical,
   Languages,
-  MessagesSquare,
   Play,
   Search,
   Sparkles,
@@ -27,9 +24,19 @@ import {
 import { useCourseStore } from '@/app/store/useCourseStore';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
-import { useLessonStore } from '@/app/store/useLessonStore';
 import { resolveNextLearningLesson } from '@/app/router/lessonResolution';
-import { useAuth } from '@/core/context/AuthContext';
+import { AppLogger } from '@/core/runtime/appLogger';
+
+type LessonStoreHook = typeof import('@/app/store/useLessonStore')['useLessonStore'];
+let loadedLessonStore: LessonStoreHook | null = null;
+async function loadLessonStore(): Promise<LessonStoreHook> {
+  if (!loadedLessonStore) {
+    loadedLessonStore = (await import('@/app/store/useLessonStore')).useLessonStore;
+  }
+  return loadedLessonStore;
+}
+import { useAuth } from '@/core/context/useAuth';
+import { learningDate } from '@/core/utils/learningDate';
 import {
   foundationLessons,
   hasStartedCourse,
@@ -37,11 +44,14 @@ import {
   usesMathMastery,
 } from '@/domain/personalization/learningStart';
 import { SkillScoringEngine } from '@/domain/personalization/SkillScoringEngine';
+import { getLocalizedCourseDescription, getLocalizedCourseTitle } from '@/domain/entities/Course';
+import { getLocalizedNodeDescription, getLocalizedNodeTitle } from '@/domain/entities/LearningPathNode';
+import { getLocalizedSkillName } from '@/domain/entities/Skill';
 import { AdaptiveCycleEngine, type AdaptiveStepKey } from '@/domain/personalization/AdaptiveCycleEngine';
 import { AdaptiveCyclePanel } from '@/features/adaptive/AdaptiveCyclePanel';
 import type { DailyActivitySummary } from '@/domain/repositories/ILearnerRepository';
-import { supabaseLearnerRepository } from '@/data/repositories/SupabaseLearnerRepository';
 import { Avatar } from '@/presentation/components/Avatar';
+import { Badge } from '@/presentation/components/Badge';
 import { Button } from '@/presentation/components/Button';
 import { WeeklyActivity } from '@/presentation/components/WeeklyActivity';
 
@@ -71,7 +81,7 @@ export function DashboardView({
   onOpenProgress,
   onOpenProfile,
 }: DashboardViewProps) {
-  const { t } = useTranslation();
+  const { t, language } = useTranslation();
   const course = useCourseStore((state) => state.activeCourse);
   const courses = useCourseStore((state) => state.courses);
   const selectCourse = useCourseStore((state) => state.selectCourseById);
@@ -90,23 +100,26 @@ export function DashboardView({
   const [showNotifications, setShowNotifications] = useState(false);
   const [reminders, setReminders] = useState<{ accountId: string; enabled: boolean } | null>(null);
   const [failedCourse, setFailedCourse] = useState<string | null>(null);
-  const [premiumSoonOpen, setPremiumSoonOpen] = useState(false);
   const [activity, setActivity] = useState<DailyActivitySummary[] | null>(null);
   const [activityFailed, setActivityFailed] = useState(false);
   const [activityRetry, setActivityRetry] = useState(0);
   const searchInputRef = useRef<HTMLInputElement>(null);
+  const generatingRef = useRef(false);
 
   useEffect(() => {
-    if (!premiumSoonOpen) return;
-    const timer = window.setTimeout(() => setPremiumSoonOpen(false), 4200);
-    return () => window.clearTimeout(timer);
-  }, [premiumSoonOpen]);
+    return () => {
+      if (generatingRef.current) {
+        generatingRef.current = false;
+        loadedLessonStore?.getState().cancelAILessonGeneration();
+      }
+    };
+  }, [courseId]);
 
   const accountId = account?.id;
   useEffect(() => {
     if (!accountId) return;
     let active = true;
-    void supabaseLearnerRepository.getLearningReminders().then(
+    void useLearnerStore.getState().getLearningReminders().then(
       (enabled) => { if (active) setReminders({ accountId, enabled }); },
       () => { if (active) setReminders(null); },
     );
@@ -125,7 +138,7 @@ export function DashboardView({
   useEffect(() => {
     let mounted = true;
     setActivityFailed(false);
-    void supabaseLearnerRepository.getDailyActivity(7).then(
+    void useLearnerStore.getState().getDailyActivity(7).then(
       (days) => {
         if (mounted) setActivity(days);
       },
@@ -136,7 +149,7 @@ export function DashboardView({
     return () => {
       mounted = false;
     };
-  }, [account?.id, profile?.completedLessonIds.length, activityRetry]);
+  }, [account?.id, profile?.completedLessonIds.length, profile?.xp, profile?.lastActiveDate, activityRetry]);
 
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
@@ -162,6 +175,14 @@ export function DashboardView({
   ).length;
   const progressPct =
     requiredCount > 0 ? Math.round((100 * completed) / requiredCount) : 0;
+  const rawDailyMinutes = profile?.dailyMinutes ?? 15;
+  const dailyTargetMinutes = rawDailyMinutes > 0 ? rawDailyMinutes : 15;
+  const todayKey = learningDate(0);
+  const todayActivity = activity?.find((day) => day.date === todayKey);
+  const todayActiveMinutes = Math.max(0, todayActivity?.activeMinutes ?? 0);
+  const dailyGoalPct = dailyTargetMinutes > 0
+    ? Math.min(100, Math.round((todayActiveMinutes / dailyTargetMinutes) * 100))
+    : 0;
   const firstSteps = course ? foundationLessons(course) : [];
   const foundationPosition = foundation
     ? firstSteps.indexOf(foundation) + 1
@@ -171,7 +192,9 @@ export function DashboardView({
     ? t('dashboard.firstSubject')
     : foundation
     ? t('dashboard.foundation')
-    : nextTopic?.title ?? t('dashboard.yourPath');
+    : nextTopic
+    ? getLocalizedNodeTitle(nextTopic, language)
+    : t('dashboard.yourPath');
 
   const courseScores = useMemo(
     () => (courseId ? profile?.scoresByCourse[courseId] ?? {} : {}),
@@ -183,14 +206,13 @@ export function DashboardView({
       ? SkillScoringEngine.computeOverallScore(courseScores)
       : progressPct;
   const adaptiveBundle = useMemo(() => {
-    if (mathPilot) return null;
-    const input = { course, profile, skills, skillScores: courseScores, roadmap: path };
+    const input = { course, profile, skills, skillScores: courseScores, roadmap: path, locale: language };
     return {
       cycle: AdaptiveCycleEngine.evaluateCycle(input),
       factors: AdaptiveCycleEngine.buildExplainableFactors(input),
       dailyTasks: AdaptiveCycleEngine.buildDailyMicroTasks(input),
     };
-  }, [course, profile, skills, courseScores, path, mathPilot]);
+  }, [course, profile, skills, courseScores, path, language]);
 
   const handleCycleStepAction = useCallback((stepKey: AdaptiveStepKey) => {
     switch (stepKey) {
@@ -231,25 +253,30 @@ export function DashboardView({
           path?.nodes.find((node) => node.id === path.activeNodeId)?.skillId,
       ) ?? skills[0];
     if (!courseId || !skill || generating) return;
+    generatingRef.current = true;
     setGenerating(true);
     setGenerationError('');
     try {
-      const lesson = await useLessonStore
+      const lessonStore = await loadLessonStore();
+      if (!generatingRef.current || useCourseStore.getState().activeCourse?.id !== courseId) return;
+      const lesson = await lessonStore
         .getState()
-        .generateAILesson(courseId, skill.id, skill.name);
+        .generateAILesson(courseId, skill.id, getLocalizedSkillName(skill, language));
       if (useCourseStore.getState().activeCourse?.id !== courseId) return;
       if (lesson) onContinueLesson(lesson.id);
       else {
         setGenerationError(
-          useLessonStore.getState().error ??
+          lessonStore.getState().error ??
             t('dashboard.lessonFailed'),
         );
       }
-    } catch {
+    } catch (err) {
+      AppLogger.warn('DashboardView', 'Unexpected AI lesson generation error', err);
       if (useCourseStore.getState().activeCourse?.id === courseId) {
         setGenerationError(t('dashboard.lessonFailed'));
       }
     } finally {
+      generatingRef.current = false;
       setGenerating(false);
     }
   };
@@ -304,7 +331,8 @@ export function DashboardView({
       if (chosen?.id !== targetCourseId) return;
       setSearchQuery('');
       if (!hasStartedCourse(chosen, useLearnerStore.getState().profile)) onOpenOnboarding();
-    } catch {
+    } catch (err) {
+      AppLogger.warn('DashboardView', 'Failed to switch active course', err);
       setFailedCourse(targetCourseId);
     }
   }, [course?.id, started, nextId, selectCourse, onOpenOnboarding, onContinueLesson, onOpenRoadmap]);
@@ -321,13 +349,17 @@ export function DashboardView({
     }> = [];
 
     for (const c of courses) {
+      const cTitle = getLocalizedCourseTitle(c, language);
+      const cDesc = getLocalizedCourseDescription(c, language);
       if (
+        cTitle.toLowerCase().includes(q) ||
+        cDesc.toLowerCase().includes(q) ||
         c.title.toLowerCase().includes(q) ||
         c.description.toLowerCase().includes(q)
       ) {
         results.push({
           id: 'course_' + c.id,
-          title: c.title,
+          title: cTitle,
           subtitle: t('dynamic.courseSummary', { count: c.lessons.length }),
           onSelect: () => void handleCourseAction(c.id),
         });
@@ -335,14 +367,18 @@ export function DashboardView({
     }
 
     for (const node of path?.nodes ?? []) {
+      const nTitle = getLocalizedNodeTitle(node, language);
+      const nDesc = getLocalizedNodeDescription(node, language);
       if (
+        nTitle.toLowerCase().includes(q) ||
+        nDesc.toLowerCase().includes(q) ||
         node.title.toLowerCase().includes(q) ||
         (node.description ?? '').toLowerCase().includes(q)
       ) {
         results.push({
           id: 'node_' + node.id,
-          title: node.title,
-          subtitle: (course?.title ?? t('courses.topic')) + ' · ' + t('dynamic.minutes', { count: node.estimatedMinutes }),
+          title: nTitle,
+          subtitle: (course ? getLocalizedCourseTitle(course, language) : t('courses.topic')) + ' · ' + t('dynamic.minutes', { count: node.estimatedMinutes }),
           onSelect: () => {
             setSearchQuery('');
             if (node.targetLessonId) onContinueLesson(node.targetLessonId);
@@ -352,17 +388,17 @@ export function DashboardView({
       }
     }
     return results.slice(0, 5);
-  }, [searchQuery, courses, path?.nodes, course?.title, handleCourseAction, onContinueLesson, onOpenRoadmap, t]);
+  }, [searchQuery, courses, path?.nodes, course, language, handleCourseAction, onContinueLesson, onOpenRoadmap, t]);
 
   return (
     <div className="learning-page space-y-6 text-ink">
       {/* =====================================================================
           TOP NAVBAR ROW: Search (Ctrl+K), Notifications, Streak, User Profile
          ===================================================================== */}
-      <div className="fade-up relative flex flex-wrap items-center justify-between gap-3">
+      <div className="relative flex flex-wrap items-center justify-between gap-3">
         {/* Search Bar */}
         <div className="relative min-w-0 flex-1 sm:max-w-md lg:max-w-lg">
-          <div className="flex h-11 items-center gap-2.5 rounded-lg border border-[var(--control-border)] bg-paper px-3.5 focus-within:border-brand">
+          <div className="flex h-11 items-center gap-2.5 rounded-2xl border border-hairline bg-paper px-3.5 shadow-inner focus-within:border-hairline">
             <Search aria-hidden="true" className="size-4 shrink-0 text-slatefine" />
             <input
               ref={searchInputRef}
@@ -371,7 +407,7 @@ export function DashboardView({
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder={t('dashboard.searchPlaceholder')}
               aria-label={t('dashboard.searchLabel')}
-              className="min-w-0 flex-1 bg-transparent text-xs sm:text-sm text-ink placeholder:text-slatefine focus:outline-none"
+              className="min-h-11 min-w-0 flex-1 bg-transparent text-xs sm:text-sm text-ink placeholder:text-slatefine focus:outline-none"
             />
             <kbd className="hidden rounded-lg border border-hairline bg-paper px-2 py-0.5 font-mono text-[10px] font-semibold text-slatefine sm:inline-block">
               Ctrl K
@@ -432,9 +468,9 @@ export function DashboardView({
             {showNotifications && (
               <div className="absolute inset-x-0 top-full z-30 mt-2 rounded-2xl border border-hairline bg-paper p-4 shadow-2xl sm:left-auto sm:w-72">
                 <p className="text-xs font-extrabold text-ink">{t('dashboard.reminders')}</p>
-                <p className="mt-1.5 text-xs leading-relaxed text-slatefine">{t('dashboard.dailyGoal')}{' '}<strong>{profile?.dailyMinutes ?? 15}{t('courses.minutes')}</strong>.{' '}
+                <p className="mt-1.5 text-xs leading-relaxed text-slatefine">{t('dashboard.dailyGoal')}{' '}<strong>{profile?.dailyMinutes ?? 15}{' '}{t('courses.minutes')}</strong>.{' '}
                   {started
-                    ? t('dynamic.currentSubject', { title: course?.title ?? '', progress: progressPct })
+                    ? t('dynamic.currentSubject', { title: course ? getLocalizedCourseTitle(course, language) : '', progress: progressPct })
                     : t('dashboard.chooseToStart')}
                 </p>
                 <div className="mt-3 flex gap-2">
@@ -444,12 +480,12 @@ export function DashboardView({
                       setShowNotifications(false);
                       onOpenOnboarding();
                     }}
-                    className="cursor-pointer rounded-xl bg-purple-500/25 px-3 py-1.5 text-xs font-bold text-brand-dark hover:bg-purple-500/35"
+                    className="inline-flex min-h-11 items-center cursor-pointer rounded-xl bg-[var(--status-purple-bg)] px-3.5 py-1.5 text-xs font-bold text-[var(--status-purple-fg)] hover:opacity-90"
                   >{t('dashboard.configure')}</button>
                   <button
                     type="button"
                     onClick={() => setShowNotifications(false)}
-                    className="cursor-pointer rounded-xl px-2.5 py-1.5 text-xs font-semibold text-slatefine hover:text-ink"
+                    className="inline-flex min-h-11 items-center cursor-pointer rounded-xl px-3 py-1.5 text-xs font-semibold text-slatefine hover:text-ink"
                   >{t('courses.close')}</button>
                 </div>
               </div>
@@ -458,12 +494,12 @@ export function DashboardView({
 
           {/* Streak Pill */}
           <div className="flex h-11 items-center gap-2 rounded-2xl border border-hairline bg-paper px-3.5">
-            <span className="grid size-7 place-items-center rounded-xl bg-gradient-to-br from-amber-400/25 to-orange-500/25 text-amber-400">
-              <Flame aria-hidden="true" className="size-4 fill-amber-400" />
+            <span className="grid size-7 place-items-center rounded-xl bg-[var(--status-amber-bg)] text-[var(--status-amber-fg)]">
+              <Flame aria-hidden="true" className="size-4 fill-current" />
             </span>
             <div className="leading-tight">
               <p className="text-xs font-extrabold text-ink">
-                {profile?.streakDays ?? 0}{t('courses.day')}</p>
+                {profile?.streakDays ?? 0}{' '}{t('courses.day')}</p>
               <p className="text-[10px] font-medium text-slatefine">{t('dashboard.consecutive')}</p>
             </div>
           </div>
@@ -477,14 +513,14 @@ export function DashboardView({
           >
             <Avatar
               name={name}
-              className="size-8! bg-gradient-to-br! from-purple-500! to-pink-500! text-white!"
+              className="size-8 bg-gradient-to-br from-[#4F46E5] to-[#BE123C] text-white"
             />
             <div className="text-left leading-tight">
               <p className="max-w-28 truncate text-xs font-extrabold text-ink">
                 {name}
               </p>
               <p className="max-w-28 truncate text-[10px] font-medium text-slatefine">
-                {isDemoMode ? t('profile.demo') : course?.title ?? t('courses.student')}
+                {isDemoMode ? t('profile.demo') : (course ? getLocalizedCourseTitle(course, language) : t('courses.student'))}
               </p>
             </div>
             <ChevronDown aria-hidden="true" className="size-3.5 text-slatefine" />
@@ -504,14 +540,14 @@ export function DashboardView({
           {/* HERO BANNER */}
           <section
             aria-labelledby="continue-heading"
-            className="fade-up stagger-1 relative isolate overflow-hidden rounded-2xl bg-[#29263d] p-5 sm:p-8"
+            className="relative overflow-hidden rounded-3xl border border-purple-400/35 bg-gradient-to-r from-[#141A4E] via-[#261C69] to-[#3B1D7E] p-6 sm:p-8 shadow-[0_24px_60px_-12px_rgba(124,58,237,0.45)]"
           >
             {/* Cosmic Illustration Backdrop (Mountain Peak + Glowing Winding Path + Sunburst) */}
             <svg
               aria-hidden="true"
               viewBox="0 0 800 340"
               preserveAspectRatio="xMidYMid slice"
-              className="pointer-events-none absolute inset-y-0 right-0 hidden h-full w-2/3 opacity-40 sm:block"
+              className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-90"
             >
               <defs>
                 <radialGradient id="heroSunGlow" cx="72%" cy="38%" r="48%">
@@ -612,14 +648,14 @@ export function DashboardView({
             {/* Dark left vignette for crisp text readability */}
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#29263d] via-[#29263d]/95 to-transparent"
+              className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#121642]/95 via-[#1B1852]/80 to-transparent"
             />
 
-            <div className="relative z-10 max-w-xl space-y-3">
+            <div className="relative z-10 max-w-xl space-y-4">
               <div className="flex flex-wrap items-center gap-2">
-                <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-100">
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-cyan-300/30 bg-cyan-400/15 px-3 py-1 text-xs font-bold text-cyan-200">
                   <Compass aria-hidden="true" className="size-3.5" />
-                  {started ? course?.title : t('dashboard.startingPath')}
+                  {started && course ? getLocalizedCourseTitle(course, language) : t('dashboard.startingPath')}
                 </span>
                 {(profile?.xp ?? 0) > 0 && (
                   <span className="inline-flex items-center gap-1 rounded-full border border-amber-300/30 bg-amber-400/15 px-3 py-1 text-xs font-bold text-amber-200">
@@ -635,22 +671,22 @@ export function DashboardView({
                 <span className="block font-display text-2xl leading-tight font-extrabold tracking-tight text-white sm:text-4xl">{t('dashboard.continuePath')}</span>
               </h1>
 
-              <p className="max-w-md text-base leading-relaxed font-medium text-white">
+              <p className="max-w-md text-xs leading-relaxed text-indigo-100/90 sm:text-sm">
                 {!started
                   ? t('dashboard.chooseLevel')
                   : foundation
                   ? t('dynamic.foundationPosition', { total: firstSteps.length, position: foundationPosition, title: nextTitle })
                   : `${nextTitle} — ${
-                      nextTopic?.description ||
+                      (nextTopic ? getLocalizedNodeDescription(nextTopic, language) : '') ||
                       t('dashboard.dailyDescription')
                     }`}
               </p>
 
               <div className="flex flex-wrap items-center gap-3 pt-2">
                 <Button
-                  variant="primary"
+                  variant="gradient"
                   size="lg"
-                  className="px-6! py-3! bg-white! text-[#29263d]! hover:bg-indigo-50!"
+                  className="cosmos-cta-btn border-0 px-6 py-3 text-sm font-extrabold text-white"
                   isLoading={started && !foundation && roadmapLoading && !path}
                   rightIcon={<ArrowRight aria-hidden="true" className="size-4.5" />}
                   onClick={() =>
@@ -672,7 +708,7 @@ export function DashboardView({
                   <button
                     type="button"
                     onClick={onOpenRoadmap}
-                    className="cursor-pointer rounded-full border border-white/20 bg-white/10 px-4 py-2.5 text-xs font-bold text-indigo-100 backdrop-blur-xs transition-colors hover:bg-white/20"
+                    className="inline-flex min-h-11 items-center cursor-pointer rounded-full border border-white/20 bg-white/10 px-4 py-2.5 text-xs font-bold text-indigo-100 transition-colors hover:bg-white/20"
                   >{t('dashboard.pathCount')}{' '}{completed}/{requiredCount})
                   </button>
                 )}
@@ -686,16 +722,25 @@ export function DashboardView({
 
           {/* MENING KURSLARIM SECTION */}
           <section aria-labelledby="my-courses-heading" className="fade-up stagger-2 space-y-3.5">
-            <div className="flex flex-wrap items-center justify-between gap-2">
-              <h2
-                id="my-courses-heading"
-                className="font-display text-lg font-extrabold tracking-tight text-ink sm:text-xl"
-              >{t('dashboard.myCourses')}</h2>
+            <div className="flex flex-wrap items-end justify-between gap-3">
+              <div className="space-y-1.5">
+                <span className="highlight">
+                  <Sparkles aria-hidden="true" className="size-3.5 shrink-0" />
+                  {t('dashboard.coursesPill')}
+                </span>
+                <h2
+                  id="my-courses-heading"
+                  className="heading text-lg font-extrabold tracking-tight sm:text-xl"
+                >
+                  {t('dashboard.myCoursesPrefix')}{' '}
+                  <span className="heading-accent">{t('dashboard.myCoursesHighlight')}</span>
+                </h2>
+              </div>
 
               <div
                 role="tablist"
                 aria-label={t('dashboard.courseFilter')}
-                className="inline-flex max-w-full flex-wrap gap-1"
+                className="inline-flex rounded-full border border-hairline bg-paper p-1"
               >
                 {(
                   [
@@ -710,9 +755,9 @@ export function DashboardView({
                     role="tab"
                     aria-selected={courseTab === key}
                     onClick={() => setCourseTab(key)}
-                    className={`min-h-11 cursor-pointer rounded-lg px-2.5 text-xs font-bold transition-colors ${
+                    className={`min-h-11 cursor-pointer rounded-full px-3.5 py-2 text-xs font-bold transition-all ${
                       courseTab === key
-                        ? 'bg-sand text-brand-dark underline decoration-2 underline-offset-4'
+                        ? 'bg-[var(--cta-primary)] text-white shadow-xs'
                         : 'text-slatefine hover:bg-sand hover:text-ink'
                     }`}
                   >
@@ -722,25 +767,25 @@ export function DashboardView({
               </div>
             </div>
 
-            <div className="grid gap-3.5 sm:grid-cols-2 lg:grid-cols-3">
-              {displayedCourses.map(({ course: c, total, done, pct, isCurrent }) => {
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {displayedCourses.map(({ course: c, total, done, pct, isCurrent }, idx) => {
                 const isMath = c.subject === 'mathematics';
                 const isEng = c.subject === 'english';
                 const isIt = c.subject === 'it';
 
                 const iconBoxClass = isMath
-                  ? 'from-blue-500 to-indigo-600 shadow-blue-500/30'
+                  ? 'from-[#4338CA] to-[#4F46E5]'
                   : isEng
-                  ? 'from-rose-500 to-pink-600 shadow-rose-500/30'
+                  ? 'from-[#BE123C] to-[#9F1239]'
                   : isIt
-                  ? 'from-cyan-500 to-blue-600 shadow-cyan-500/30'
-                  : 'from-purple-500 to-indigo-600 shadow-purple-500/30';
+                  ? 'from-[#0E7490] to-[#0369A1]'
+                  : 'from-[#6D28D9] to-[#4338CA]';
 
                 const barClass = isMath
-                  ? 'from-emerald-400 to-cyan-400'
+                  ? 'from-[#047857] to-[#0E7490]'
                   : isEng
-                  ? 'from-amber-400 to-orange-500'
-                  : 'from-cyan-400 to-purple-500';
+                  ? 'from-[#B45309] to-[#BE123C]'
+                  : 'from-[#0E7490] to-[#4F46E5]';
 
                 const IconComp = isMath
                   ? Calculator
@@ -750,48 +795,64 @@ export function DashboardView({
                   ? Code2
                   : Atom;
 
+                const localizedTitle = getLocalizedCourseTitle(c, language);
+                const localizedDesc = getLocalizedCourseDescription(c, language);
+
                 return (
                   <article
                     key={c.id}
-                    className={`cosmos-card cosmos-card-hover flex flex-col justify-between p-4 ${
-                      isCurrent ? 'ring-1 ring-purple-400/50' : ''
+                    style={{ animationDelay: `${idx * 100}ms` }}
+                    className={`fade-up edtech-card-hover flex flex-col justify-between gap-4 p-4 ${
+                      isCurrent ? 'ring-2 ring-brand/30 border-brand' : ''
                     }`}
                   >
-                    <div className="flex items-start gap-3">
+                    {/* (a) Top: Colored Icon Container + Category/Active Badge */}
+                    <div className="flex items-center justify-between gap-2">
                       <span
-                        className={`grid size-11 shrink-0 place-items-center rounded-2xl bg-gradient-to-br ${iconBoxClass} text-white shadow-lg`}
+                        className={`grid size-11 shrink-0 place-items-center rounded-2xl bg-gradient-to-br ${iconBoxClass} text-white shadow-sm`}
                       >
-                        <IconComp aria-hidden="true" className="size-5.5" />
+                        <IconComp aria-hidden="true" className="size-5" />
                       </span>
-                      <div className="min-w-0 flex-1">
-                        <div className="flex items-center justify-between gap-1">
-                          <h3 className="truncate font-display text-sm font-extrabold text-ink">
-                            {c.title}
-                          </h3>
-                          <span className="shrink-0 font-mono text-xs font-extrabold text-slatefine">
-                            {pct}%
-                          </span>
+                      <Badge variant={isCurrent ? 'emerald' : 'indigo'} size="sm">
+                        {isCurrent ? t('dashboard.activeCourse') : t('dashboard.mainCourse')}
+                      </Badge>
+                    </div>
+
+                    {/* (b) Middle: Title, 2-line Description & Visual Progress */}
+                    <div className="min-w-0 space-y-2">
+                      <h3 className="truncate font-display text-base font-extrabold text-ink">
+                        {localizedTitle}
+                      </h3>
+                      <p className="line-clamp-2 text-xs leading-relaxed text-slatefine">
+                        {localizedDesc}
+                      </p>
+                      <div className="space-y-1 pt-1">
+                        <div className="flex items-center justify-between text-[11px] font-bold text-slatefine">
+                          <span>{t('courses.mastery')}</span>
+                          <span className="font-mono-num text-ink">{pct}%</span>
                         </div>
-                        <p className="mt-0.5 truncate text-[11px] font-medium text-slatefine">
-                          {done}/{total}{' '}{t('dashboard.lessonCount')}{' '}{isCurrent ? t('dashboard.activeCourse') : t('dashboard.mainCourse')}
-                        </p>
+                        <div className="h-2 w-full overflow-hidden rounded-full bg-sand">
+                          <div
+                            className={`h-full rounded-full bg-gradient-to-r ${barClass} transition-all duration-500`}
+                            style={{ width: `${pct}%` }}
+                          />
+                        </div>
                       </div>
                     </div>
 
-                    <div className="mt-4 flex items-center gap-3">
-                      <div className="h-2 flex-1 overflow-hidden rounded-full bg-sand">
-                        <div
-                          className={`h-full rounded-full bg-gradient-to-r ${barClass} transition-all duration-500`}
-                          style={{ width: `${pct}%` }}
-                        />
-                      </div>
+                    {/* (c) Bottom: Meta-data & .commonBtn Action */}
+                    <div className="flex items-center justify-between gap-2 border-t border-hairline pt-3">
+                      <span className="shrink-0 whitespace-nowrap font-mono-num text-xs font-bold text-slatefine">
+                        {done}/{total} {t('dashboard.lessonCount').replace(/\s*·\s*$/, '')}
+                      </span>
                       <button
                         type="button"
-                        aria-label={t('dynamic.openCourse', { title: c.title })}
+                        aria-label={t('dynamic.openCourse', { title: localizedTitle })}
                         onClick={() => void handleCourseAction(c.id)}
-                        className="grid size-11 shrink-0 cursor-pointer place-items-center rounded-full bg-sand text-brand-dark hover:bg-brand/15"
+                        className="commonBtn min-h-11 shrink-0 whitespace-nowrap px-3.5 py-2 text-xs"
                       >
-                        <Play aria-hidden="true" className="size-3.5 fill-current" />
+                        <span>{isCurrent ? t('courses.continue') : t('dynamic.select')}</span>
+                        <Play aria-hidden="true" className="size-3.5 fill-white" />
                       </button>
                     </div>
                   </article>
@@ -802,25 +863,32 @@ export function DashboardView({
 
           {/* FANLAR SECTION */}
           <section aria-labelledby="subjects-heading" className="fade-up stagger-3 space-y-3.5">
-            <div className="flex items-center justify-between gap-2">
-              <h2
-                id="subjects-heading"
-                className="font-display text-lg font-extrabold tracking-tight text-ink sm:text-xl"
-              >{t('dashboard.subjects')}</h2>
+            <div className="flex flex-wrap items-end justify-between gap-2">
+              <div className="space-y-1.5">
+                <span className="highlight">{t('dashboard.subjectsPill')}</span>
+                <h2
+                  id="subjects-heading"
+                  className="heading text-lg font-extrabold tracking-tight sm:text-xl"
+                >
+                  <span className="heading-accent">{t('dashboard.subjects')}</span>
+                </h2>
+              </div>
               <button
                 type="button"
                 onClick={onOpenCourses}
-                className="inline-flex cursor-pointer items-center gap-1.5 rounded-full border border-hairline bg-paper px-3.5 py-1.5 text-xs font-bold text-slatefine transition-colors hover:border-hairline hover:text-ink"
+                className="inline-flex min-h-11 cursor-pointer items-center gap-1.5 rounded-full border border-hairline bg-paper px-3.5 py-1.5 text-xs font-bold text-slatefine transition-colors hover:bg-sand hover:text-ink"
               >{t('dashboard.allSubjects')}<ArrowRight aria-hidden="true" className="size-3.5" />
               </button>
             </div>
 
-            <div className="grid grid-cols-2 gap-x-4 sm:grid-cols-3">
+            <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-6">
               {[
                 {
                   id: 'sub_math',
                   label: t('admin.mathematics'),
                   symbol: 'π',
+                  gradient: 'from-[#2E3888] to-[#1D245B] border-indigo-400/40',
+                  badgeBg: 'bg-white/15 text-indigo-100',
                   onClick: () => {
                     const target = courses.find((c) => c.subject === 'mathematics');
                     if (target) void handleCourseAction(target.id);
@@ -831,6 +899,8 @@ export function DashboardView({
                   id: 'sub_eng',
                   label: t('dashboard.english'),
                   symbol: 'Aa',
+                  gradient: 'from-[#6B2B5C] to-[#3D1B44] border-pink-400/40',
+                  badgeBg: 'bg-white/15 text-rose-100',
                   onClick: () => {
                     const target = courses.find((c) => c.subject === 'english');
                     if (target) void handleCourseAction(target.id);
@@ -841,6 +911,8 @@ export function DashboardView({
                   id: 'sub_it',
                   label: 'IT',
                   symbol: '</>',
+                  gradient: 'from-[#243B82] to-[#172556] border-sky-400/40',
+                  badgeBg: 'bg-white/15 text-sky-100',
                   onClick: () => {
                     const target = courses.find((c) => c.subject === 'it');
                     if (target) void handleCourseAction(target.id);
@@ -851,6 +923,8 @@ export function DashboardView({
                   id: 'sub_logic',
                   label: t('admin.logic'),
                   icon: Atom,
+                  gradient: 'from-[#1D4E6E] to-[#14324A] border-cyan-400/40',
+                  badgeBg: 'bg-white/15 text-cyan-100',
                   onClick: () => {
                     const target = courses.find((c) => c.subject === 'logic');
                     if (target) void handleCourseAction(target.id);
@@ -861,13 +935,17 @@ export function DashboardView({
                   id: 'sub_diag',
                   label: t('auth.diagnostics'),
                   icon: FlaskConical,
+                  gradient: 'from-[#4B2882] to-[#2B1954] border-purple-400/40',
+                  badgeBg: 'bg-white/15 text-purple-100',
                   onClick: onStartPlacement,
                 },
                 {
                   id: 'sub_map',
                   label: t('path.map'),
                   icon: Compass,
-                  onClick: onOpenRoadmap,
+                  gradient: 'from-[#1A5E4E] to-[#123D35] border-emerald-400/40',
+                  badgeBg: 'bg-white/15 text-emerald-100',
+                  onClick: onOpenKnowledgeMap ?? onOpenRoadmap,
                 },
               ].map((tile) => {
                 const TileIcon = tile.icon;
@@ -876,10 +954,10 @@ export function DashboardView({
                     key={tile.id}
                     type="button"
                     onClick={tile.onClick}
-                    className="group flex min-h-12 min-w-0 cursor-pointer items-center gap-2 border-b border-hairline py-2 text-left hover:bg-sand"
+                    className={`group flex cursor-pointer flex-col items-center justify-center gap-2 rounded-2xl border bg-gradient-to-b p-3.5 text-center shadow-lg transition-all hover:-translate-y-1 ${tile.gradient}`}
                   >
                     <span
-                      className="grid size-8 shrink-0 place-items-center rounded-md bg-sand text-base font-extrabold text-brand-dark"
+                      className={`grid size-10 place-items-center rounded-full text-base font-extrabold shadow-inner transition-transform group-hover:scale-110 ${tile.badgeBg}`}
                     >
                       {TileIcon ? (
                         <TileIcon aria-hidden="true" className="size-5" />
@@ -887,7 +965,7 @@ export function DashboardView({
                         tile.symbol
                       )}
                     </span>
-                    <span className="break-words text-sm font-semibold text-ink">
+                    <span className="truncate text-xs font-bold text-white">
                       {tile.label}
                     </span>
                   </button>
@@ -905,7 +983,7 @@ export function DashboardView({
             className="cosmos-card fade-up stagger-2 p-5"
           >
             <div className="flex items-center gap-3.5">
-              <span className="grid size-12 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-pink-500/25 via-purple-500/25 to-indigo-500/25 text-pink-300 ring-1 ring-pink-400/30">
+              <span className="grid size-12 shrink-0 place-items-center rounded-2xl bg-[var(--status-rose-bg)] text-[var(--status-rose-fg)] ring-1 ring-[var(--status-rose-border)]">
                 <Target aria-hidden="true" className="size-6" />
               </span>
               <div className="min-w-0 flex-1">
@@ -913,41 +991,54 @@ export function DashboardView({
                   id="daily-goal-heading"
                   className="font-display text-base font-extrabold text-ink"
                 >{t('dashboard.todayGoal')}</h2>
-                <div className="mt-1 flex items-center justify-between gap-2">
-                  <p className="text-sm font-extrabold text-slatefine">
-                    {started && requiredCount
-                      ? t('dynamic.lessonCompletion', { done: completed, total: requiredCount })
-                      : t('dynamic.lessonCount', { count: 0 })}
+                {activityFailed ? (
+                  <div role="alert" className="mt-1 flex flex-wrap items-center justify-between gap-2 text-xs text-slatefine">
+                    <span>{t('progress.activityFailed')}</span>
+                    <button
+                      type="button"
+                      onClick={() => setActivityRetry((count) => count + 1)}
+                      className="inline-flex min-h-11 items-center px-2 cursor-pointer font-bold text-brand-dark hover:text-ink"
+                    >{t('courses.retry')}</button>
+                  </div>
+                ) : activity === null ? (
+                  <p role="status" className="mt-1 text-xs font-semibold text-slatefine">
+                    {t('common.loading')}
                   </p>
-                  <span className="rounded-lg bg-purple-500/25 px-2 py-0.5 font-mono text-xs font-extrabold text-brand-dark">
-                    {progressPct}%
-                  </span>
-                </div>
+                ) : (
+                  <div className="mt-1 flex items-center justify-between gap-2">
+                    <p className="text-sm font-extrabold text-slatefine">
+                      {t('dashboard.todayGoalMinutes', { done: todayActiveMinutes, target: dailyTargetMinutes })}
+                    </p>
+                    <span className="rounded-lg bg-[var(--status-purple-bg)] px-2 py-0.5 font-mono text-xs font-extrabold text-[var(--status-purple-fg)]">
+                      {dailyGoalPct}%
+                    </span>
+                  </div>
+                )}
               </div>
             </div>
 
             <div className="mt-4 h-2.5 w-full overflow-hidden rounded-full bg-sand">
               <div
                 className="h-full rounded-full bg-gradient-to-r from-[#EC4899] via-[#A855F7] to-[#22D3EE] transition-all duration-500"
-                style={{ width: `${progressPct}%` }}
+                style={{ width: `${activity === null || activityFailed ? 0 : dailyGoalPct}%` }}
               />
             </div>
 
             <div className="mt-3.5 flex flex-wrap items-center justify-between gap-2 border-t border-hairline pt-3 text-[11px] text-slatefine">
-              <span>{t('dashboard.dailyPlan')}{' '}{profile?.dailyMinutes ?? 15}{t('dashboard.min')}</span>
-              <div className="flex items-center gap-2">
+              <span>{t('dashboard.dailyPlan')}{' '}{dailyTargetMinutes}{' '}{t('dashboard.min')}</span>
+              <div className="flex items-center gap-1">
                 <button
                   type="button"
                   onClick={onOpenOnboarding}
-                  className="cursor-pointer font-bold text-brand-dark hover:text-ink"
+                  className="inline-flex min-h-11 items-center cursor-pointer px-1.5 font-bold text-brand-dark hover:text-ink"
                 >{t('dashboard.configure')}</button>
                 {started && (
                   <>
-                    <span>·</span>
+                    <span aria-hidden="true">·</span>
                     <button
                       type="button"
                       onClick={onStartPlacement}
-                      className="cursor-pointer font-bold text-path hover:text-ink"
+                      className="inline-flex min-h-11 items-center cursor-pointer px-1.5 font-bold text-path hover:text-ink"
                     >{t('courses.optionalDiagnostic')}</button>
                   </>
                 )}
@@ -958,24 +1049,28 @@ export function DashboardView({
           {/* CARD 2: AI TUTOR (YÖLÇI AI) */}
           <section
             aria-labelledby="ai-tutor-card-heading"
-            className="fade-up stagger-3 rounded-xl border border-hairline bg-paper p-4"
+            className="fade-up stagger-3 relative overflow-hidden rounded-3xl border border-cyan-400/35 bg-gradient-to-br from-[#232A72] via-[#34217D] to-[#4C1D8F] p-5 shadow-[0_18px_40px_-10px_rgba(139,92,246,0.45)]"
           >
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute -right-6 -bottom-6 size-32 rounded-full bg-pink-500/25 blur-2xl"
+            />
             <div className="relative z-10 flex items-center gap-4">
-              <div className="grid size-11 shrink-0 place-items-center rounded-lg bg-sand text-brand-dark">
-                <MessagesSquare aria-hidden="true" className="size-7" />
+              <div className="grid size-13 shrink-0 place-items-center rounded-2xl bg-white/12 text-cyan-300 shadow-inner backdrop-blur-xs">
+                <Sparkles aria-hidden="true" className="size-7" />
               </div>
               <div className="min-w-0 flex-1">
                 <h2
                   id="ai-tutor-card-heading"
-                  className="font-display text-lg font-extrabold text-ink"
+                  className="font-display text-lg font-extrabold text-white"
                 >{t('dashboard.tutorTitle')}</h2>
-                <p className="mt-1 text-xs leading-relaxed text-slatefine">{t('dashboard.tutorDescription')}</p>
+                <p className="mt-1 text-xs leading-relaxed text-indigo-100/90">{t('dashboard.tutorDescription')}</p>
               </div>
               <button
                 type="button"
                 aria-label={t('dashboard.ask')}
                 onClick={onOpenAITutor}
-                className="grid size-11 shrink-0 cursor-pointer place-items-center rounded-full border border-hairline text-brand-dark hover:bg-sand"
+                className="grid size-11 shrink-0 cursor-pointer place-items-center rounded-full bg-gradient-to-br from-[#A855F7] to-[#6366F1] text-white shadow-lg shadow-purple-500/40 transition-transform hover:scale-105"
               >
                 <ArrowRight aria-hidden="true" className="size-4.5" />
               </button>
@@ -989,7 +1084,7 @@ export function DashboardView({
           >
             <div className="flex items-center justify-between gap-2">
               <div className="flex items-center gap-2.5">
-                <Trophy aria-hidden="true" className="size-5 text-amber-400" />
+                <Trophy aria-hidden="true" className="size-5 text-[var(--status-amber-fg)]" />
                 <h2
                   id="achievements-heading"
                   className="font-display text-base font-extrabold text-ink"
@@ -999,7 +1094,7 @@ export function DashboardView({
                 type="button"
                 aria-label={t('dashboard.viewResults')}
                 onClick={onOpenProgress}
-                className="grid size-8 cursor-pointer place-items-center rounded-full border border-hairline bg-sand text-slatefine transition-colors hover:bg-sand hover:text-ink"
+                className="grid size-11 cursor-pointer place-items-center rounded-full border border-hairline bg-sand text-slatefine transition-colors hover:bg-sand hover:text-ink"
               >
                 <ArrowRight aria-hidden="true" className="size-4" />
               </button>
@@ -1012,7 +1107,7 @@ export function DashboardView({
                   <Star aria-hidden="true" className="size-6 fill-white" />
                 </div>
                 <p className="mt-2 text-xs font-extrabold text-ink">
-                  {profile?.streakDays ?? 0}{t('courses.day')}</p>
+                  {profile?.streakDays ?? 0}{' '}{t('courses.day')}</p>
                 <p className="text-[10px] text-slatefine">{t('dashboard.consecutiveLower')}</p>
               </div>
 
@@ -1088,7 +1183,7 @@ export function DashboardView({
                     ? onContinueLesson(nextId)
                     : onOpenRoadmap()
                 }
-                className="relative z-10 grid size-10 cursor-pointer place-items-center rounded-full bg-white/90 text-[#4F46E5] shadow-lg transition-transform hover:scale-105"
+                className="relative z-10 grid size-11 cursor-pointer place-items-center rounded-full bg-white/90 text-[#4F46E5] shadow-lg transition-transform hover:scale-105"
               >
                 <Play aria-hidden="true" className="size-4 fill-[#4F46E5]" />
               </button>
@@ -1102,7 +1197,7 @@ export function DashboardView({
                 {nextTitle}
               </h3>
               <p className="truncate text-xs font-medium text-slatefine">
-                {course?.title ?? t('dashboard.mainSubject')} · {completed + 1}{t('path.topicNumber')}</p>
+                {(course ? getLocalizedCourseTitle(course, language) : t('dashboard.mainSubject'))} · {completed + 1}{t('path.topicNumber')}</p>
 
               <div className="flex items-center gap-2.5 pt-1">
                 <div className="h-2 flex-1 overflow-hidden rounded-full bg-sand">
@@ -1124,9 +1219,9 @@ export function DashboardView({
                       ? onContinueLesson(nextId)
                       : onOpenRoadmap()
                   }
-                  className="grid size-8 shrink-0 cursor-pointer place-items-center rounded-full bg-gradient-to-br from-[#8B5CF6] to-[#6366F1] text-white shadow-md shadow-purple-500/35"
+                  className="grid size-11 shrink-0 cursor-pointer place-items-center rounded-full bg-[var(--cta-primary)] text-white shadow-sm"
                 >
-                  <Play aria-hidden="true" className="size-3.5 fill-current" />
+                  <Play aria-hidden="true" className="size-4 fill-white" />
                 </button>
               </div>
 
@@ -1136,7 +1231,7 @@ export function DashboardView({
                     type="button"
                     disabled={generating}
                     onClick={() => void generate()}
-                    className="cursor-pointer text-xs font-bold text-path hover:text-ink disabled:opacity-50"
+                    className="inline-flex min-h-11 items-center cursor-pointer text-xs font-bold text-path hover:text-ink disabled:opacity-50"
                   >
                     {generating
                       ? t('dashboard.generating')
@@ -1145,7 +1240,7 @@ export function DashboardView({
                 </div>
               )}
               {generationError && (
-                <p role="alert" className="text-xs text-rose-300">
+                <p role="alert" className="text-xs font-semibold text-[var(--status-rose-fg)]">
                   {generationError}
                 </p>
               )}
@@ -1172,9 +1267,9 @@ export function DashboardView({
               <svg viewBox="0 0 100 100" aria-hidden="true" className="-rotate-90 size-full">
                 <defs>
                   <linearGradient id="cosmosDonutGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stopColor="#10B981" />
-                    <stop offset="50%" stopColor="#22D3EE" />
-                    <stop offset="100%" stopColor="#A855F7" />
+                    <stop offset="0%" stopColor="#047857" />
+                    <stop offset="50%" stopColor="#0E7490" />
+                    <stop offset="100%" stopColor="#4F46E5" />
                   </linearGradient>
                 </defs>
                 <circle
@@ -1182,7 +1277,7 @@ export function DashboardView({
                   cy="50"
                   r="40"
                   fill="none"
-                  stroke="rgba(255,255,255,0.08)"
+                  stroke="var(--color-muted)"
                   strokeWidth="10"
                 />
                 <circle
@@ -1258,36 +1353,6 @@ export function DashboardView({
           </div>
         </section>
       </div>
-
-      {/* MOBILE PREMIUM TA'LIM CARD (shown on <1024px where sidebar is hidden) */}
-      <section
-        aria-label={t('dashboard.premium')}
-        className="fade-up rounded-xl border border-hairline bg-paper p-4 lg:hidden"
-      >
-        <div className="flex items-center justify-between gap-2">
-          <span className="inline-flex size-10 items-center justify-center rounded-xl bg-sand text-slatefine">
-            <Crown aria-hidden="true" className="size-5" />
-          </span>
-          <span className="inline-flex items-center gap-1 rounded-full border border-hairline px-3 py-1 text-xs font-extrabold text-slatefine">
-            <Clock aria-hidden="true" className="size-3.5" />{t('dashboard.soon')}</span>
-        </div>
-        <h2 className="mt-3 font-display text-lg font-bold text-ink">{t('dashboard.premium')}</h2>
-        <p className="mt-1 text-xs leading-relaxed text-slatefine">{t('dashboard.premiumDescription')}</p>
-        <button
-          type="button"
-          onClick={() => setPremiumSoonOpen(true)}
-          className="mt-2 inline-flex min-h-11 cursor-pointer items-center gap-2 rounded-md text-sm font-semibold text-brand-dark hover:underline"
-        >{t('dashboard.subscribe')}<ArrowRight aria-hidden="true" className="size-4" />
-        </button>
-        {premiumSoonOpen && (
-          <p
-            role="status"
-            aria-live="polite"
-            className="fade-up mt-3 flex items-center justify-center gap-1.5 rounded-xl border border-hairline bg-sand px-3 py-2.5 text-center text-xs font-bold text-ink"
-          >
-            <Sparkles aria-hidden="true" className="size-4 shrink-0 text-brand-dark" />{t('dashboard.comingSoon')}</p>
-        )}
-      </section>
     </div>
   );
 }

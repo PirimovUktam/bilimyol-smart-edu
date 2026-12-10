@@ -6,6 +6,7 @@ import 'app_semantic_colors.dart';
 /// Never makes runtime HTTP calls to `fonts.gstatic.com`.
 class AppTypography {
   static const List<String> uiFontFallback = [
+    'Inter',
     'Plus Jakarta Sans',
     'Roboto',
     'Segoe UI',
@@ -14,6 +15,7 @@ class AppTypography {
 
   static const List<String> monoFontFallback = [
     'JetBrains Mono',
+    'Inter',
     'Fira Code',
     'Roboto Mono',
     'monospace',

@@ -4,8 +4,12 @@
       "source": "/(.*)",
       "headers": [
         {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains; preload"
+        },
+        {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'self' 'sha256-Vd19CD7NFt4VUmgSbmS6Xkgf+xSZh9VL+e88tY+JkM8='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https:; media-src 'self' blob:; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.dictionaryapi.dev; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+          "value": "default-src 'self'; script-src 'self' 'sha256-NMOvvzIWlaKdJUDhB/aSRzi78z1q62f6kxRDYqRDnRM='; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.dictionaryapi.dev; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
         },
         {
           "key": "Cross-Origin-Opener-Policy",
@@ -30,7 +34,7 @@
       ]
     },
     {
-      "source": "/.well-known/(.*)",
+      "source": "/.well-known/(.*\\.json)",
       "headers": [
         {
           "key": "Content-Type",
@@ -43,6 +47,32 @@
         {
           "key": "Cache-Control",
           "value": "public, max-age=300, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/.well-known/security.txt",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/manifest.webmanifest",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/manifest+json; charset=utf-8"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600, must-revalidate"
         }
       ]
     },
@@ -64,7 +94,61 @@
       ]
     },
     {
-      "source": "/((?!assets/).*)",
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/fonts/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/images/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
+    },
+    {
+      "source": "/lesson-media/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
+    },
+    {
+      "source": "/videos/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
+    },
+    {
+      "source": "/(favicon\\.svg|icons\\.svg|apple-touch-icon\\.png|icon-192\\.png|icon-512\\.png|og-image\\.png)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600, stale-while-revalidate=86400"
+        }
+      ]
+    },
+    {
+      "source": "/((?!assets/|fonts/|images/|lesson-media/|videos/|\\.well-known/|llms\\.txt|manifest\\.webmanifest|notifications-sw\\.js|favicon\\.svg|icons\\.svg|apple-touch-icon\\.png|icon-192\\.png|icon-512\\.png|og-image\\.png).*)",
       "headers": [
         {
           "key": "Cache-Control",
@@ -75,7 +159,7 @@
   ],
   "rewrites": [
     {
-      "source": "/((?!assets/|images/|videos/|\\.well-known/|llms\\.txt|robots\\.txt|sitemap\\.xml|favicon\\.svg|icons\\.svg|preferences-init\\.js|notifications-sw\\.js|manifest\\.webmanifest).*)",
+      "source": "/((?!assets/|fonts/|images/|lesson-media/|videos/|\\.well-known/|llms\\.txt|robots\\.txt|sitemap\\.xml|favicon\\.svg|icons\\.svg|notifications-sw\\.js|manifest\\.webmanifest|apple-touch-icon\\.png|icon-192\\.png|icon-512\\.png|og-image\\.png).*)",
       "destination": "/index.html"
     }
   ]

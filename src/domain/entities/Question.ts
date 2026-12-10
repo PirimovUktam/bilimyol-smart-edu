@@ -15,12 +15,13 @@ export type QuestionType =
   | 'speaking_prompt'
   | 'writing_prompt';
 
-export type QuestionEvaluationMode = 'deterministic' | 'self_assessed';
+export type QuestionEvaluationMode = 'deterministic' | 'numeric' | 'code_exact' | 'self_assessed';
 
 export interface WordMatchPair {
   id: string;
   left: string;
   right: string;
+  rightRu?: string;
 }
 
 export interface RubricCriterion {
@@ -37,6 +38,7 @@ export interface LocalizedFeedback {
 
 export interface Question {
   id: string;
+  practiceItemId?: string;
   courseId: string;
   skillId: string;
   skillDomain?: string;
@@ -46,14 +48,17 @@ export interface Question {
   text: string;
   textRu?: string;
   contextSnippet?: string;
+  contextSnippetRu?: string;
   questionType?: QuestionType;
   evaluationMode?: QuestionEvaluationMode;
   options: string[];
+  optionsRu?: string[];
   correctIndex?: number;
   acceptedAnswers?: string[];
   blankTemplate?: string;
   sentenceWithError?: string;
   dialogueContext?: string[];
+  dialogueContextRu?: string[];
   matchPairs?: WordMatchPair[];
   orderedTokens?: string[];
   sampleResponse?: string;
@@ -83,22 +88,102 @@ export function normalizeFreeTextAnswer(input: string, language?: 'uz' | 'ru'): 
   return (language === 'uz' ? legacyUzbekSpelling(input) : input)
     .trim()
     .replace(/,/g, ' ')
+    .replace(/[.!?;]+(?=\s|$)/g, ' ')
     .replace(/[’‘`´\u02BB\u02BC]/g, "'")
     .toLowerCase()
     .replace(/\s+/g, ' ')
-    .replace(/[\s.,!?]+$/g, '')
+    .replace(/[\s.,!?;]+$/g, '')
     .trim();
+}
+
+export function normalizeCodeExactAnswer(input: string): string {
+  return input
+    .trim()
+    .replace(/[’‘`´\u02BB\u02BC]/g, "'")
+    .replace(/[“”]/g, '"')
+    .replace(/\s*,\s*/g, ', ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+export function normalizeNumericAnswer(input: string): string {
+  const cleaned = input
+    .trim()
+    .replace(/[−–—\u2212]/g, '-')
+    .replace(/^[a-zA-Z]\s*=\s*/, '')
+    .replace(/\s+/g, '')
+    .replace(/^([+-]?\d+),(\d+)$/, '$1.$2');
+  if (!cleaned) return '';
+  if (/^[+-]?\d+(?:\.\d+)?$/.test(cleaned)) {
+    const val = Number(cleaned);
+    if (Number.isFinite(val)) {
+      return String(Object.is(val, -0) ? 0 : val);
+    }
+  }
+  const fracMatch = /^([+-]?\d+)\/([+-]?[1-9]\d*)$/.exec(cleaned);
+  if (fracMatch) {
+    const val = Number(fracMatch[1]) / Number(fracMatch[2]);
+    if (Number.isFinite(val)) {
+      return String(Object.is(val, -0) ? 0 : Math.round(val * 1e9) / 1e9);
+    }
+  }
+  return cleaned.toLowerCase();
+}
+
+export function normalizeAnswerByMode(
+  input: string,
+  evaluationMode?: QuestionEvaluationMode,
+  language?: 'uz' | 'ru',
+): string {
+  if (evaluationMode === 'code_exact') {
+    return normalizeCodeExactAnswer(input);
+  }
+  if (evaluationMode === 'numeric') {
+    return normalizeNumericAnswer(input);
+  }
+  return normalizeFreeTextAnswer(input, language);
 }
 
 export function matchesAcceptedAnswer(
   input: string,
   acceptedAnswers: string[] = [],
+  evaluationModeOrLanguage?: QuestionEvaluationMode | 'uz' | 'ru',
   language?: 'uz' | 'ru',
 ): boolean {
-  const normalized = normalizeFreeTextAnswer(input, language);
+  const isLangArg = evaluationModeOrLanguage === 'uz' || evaluationModeOrLanguage === 'ru';
+  const evaluationMode: QuestionEvaluationMode | undefined = isLangArg ? undefined : evaluationModeOrLanguage;
+  const resolvedLanguage: 'uz' | 'ru' | undefined = isLangArg ? evaluationModeOrLanguage : language;
+
+  if (evaluationMode === 'code_exact') {
+    const normalized = normalizeCodeExactAnswer(input);
+    if (!normalized) return false;
+    return acceptedAnswers.some((candidate) => {
+      const normalizedCandidate = normalizeCodeExactAnswer(candidate);
+      return normalizedCandidate.length > 0 && normalizedCandidate === normalized;
+    });
+  }
+
+  if (evaluationMode === 'numeric') {
+    const normalized = normalizeNumericAnswer(input);
+    if (!normalized) return false;
+    const numericVal = Number(normalized);
+    return acceptedAnswers.some((candidate) => {
+      const normalizedCandidate = normalizeNumericAnswer(candidate);
+      if (!normalizedCandidate) return false;
+      if (normalizedCandidate === normalized) return true;
+      const candVal = Number(normalizedCandidate);
+      return (
+        Number.isFinite(numericVal) &&
+        Number.isFinite(candVal) &&
+        Math.abs(numericVal - candVal) < 1e-9
+      );
+    });
+  }
+
+  const normalized = normalizeFreeTextAnswer(input, resolvedLanguage);
   if (!normalized) return false;
   return acceptedAnswers.some((candidate) => {
-    const normalizedCandidate = normalizeFreeTextAnswer(candidate, language);
+    const normalizedCandidate = normalizeFreeTextAnswer(candidate, resolvedLanguage);
     return normalizedCandidate.length > 0 && normalizedCandidate === normalized;
   });
 }
@@ -127,10 +212,37 @@ export function evaluateSentenceOrder(
     return true;
   }
   const joined = submittedTokens.join(' ');
-  const targetCandidates = acceptedAnswers.length > 0
-    ? acceptedAnswers
-    : [orderedTokens.join(' ')];
+  const targetCandidates = [orderedTokens.join(' '), ...acceptedAnswers];
   return matchesAcceptedAnswer(joined, targetCandidates);
+}
+
+export function getLocalizedQuestionOptions(
+  question: Pick<Question, 'options' | 'optionsRu'>,
+  language: 'uz' | 'ru' = 'uz',
+): string[] {
+  if (
+    language === 'ru' &&
+    Array.isArray(question.optionsRu) &&
+    question.optionsRu.length === question.options.length &&
+    question.optionsRu.every((opt) => typeof opt === 'string' && opt.trim().length > 0)
+  ) {
+    return question.optionsRu;
+  }
+  return question.options;
+}
+
+export function getLocalizedDialogueContext(
+  question: Pick<Question, 'dialogueContext' | 'dialogueContextRu'>,
+  language: 'uz' | 'ru' = 'uz',
+): string[] {
+  if (
+    language === 'ru' &&
+    Array.isArray(question.dialogueContextRu) &&
+    question.dialogueContextRu.length > 0
+  ) {
+    return question.dialogueContextRu;
+  }
+  return question.dialogueContext ?? [];
 }
 
 export function getLocalizedQuestionExplanation(
@@ -145,7 +257,19 @@ export function getLocalizedMistakeFeedback(
   selectedOption: string,
   language: 'uz' | 'ru' = 'uz',
 ): string {
-  const perOption = selectedOption ? question.mistakeFeedbackByOption?.[selectedOption] : undefined;
+  let canonicalKey = selectedOption;
+  if (
+    canonicalKey &&
+    !question.mistakeFeedbackByOption?.[canonicalKey] &&
+    Array.isArray(question.optionsRu) &&
+    question.optionsRu.length === question.options.length
+  ) {
+    const ruIndex = question.optionsRu.indexOf(canonicalKey);
+    if (ruIndex >= 0 && question.options[ruIndex]) {
+      canonicalKey = question.options[ruIndex];
+    }
+  }
+  const perOption = canonicalKey ? question.mistakeFeedbackByOption?.[canonicalKey] : undefined;
   const perOptionText = perOption ? (language === 'ru' ? perOption.ru : perOption.uz) : undefined;
   return (
     perOptionText ||

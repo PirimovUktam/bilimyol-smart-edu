@@ -1,16 +1,20 @@
 import '../entities/course.dart';
 import '../entities/learner_profile.dart';
 import '../entities/learning_path_node.dart';
-import '../../core/config/supabase_config.dart';
+import 'learning_runtime.dart';
 
 const mathMasteryCourse = 'course_math_01';
 
 bool usesMathMastery(String? courseId) =>
-    courseId == mathMasteryCourse && SupabaseConfig.hasRemoteConfiguration;
+    courseId == mathMasteryCourse &&
+    LearningRuntimeConfig.hasRemoteConfiguration &&
+    (LearningRuntimeConfig.isProductionEnv ||
+        !LearningRuntimeConfig.isDemoSessionActive());
 
 bool hasStartedCourse(Course course, LearnerProfile? profile) =>
     profile != null &&
     (profile.courseLevels.containsKey(course.id) ||
+        profile.courseLearningPlans.containsKey(course.id) ||
         (profile.scoresByCourse[course.id]?.isNotEmpty ?? false) ||
         profile.placementScoreByCourse.containsKey(course.id) ||
         profile.placementCefrByCourse.containsKey(course.id) ||
@@ -99,9 +103,23 @@ String? resolveNextLearningLesson(
     final foundation = pendingFoundationLesson(course, profile);
     if (foundation != null) return foundation;
   }
-  return availablePlanNodes(
+  final planned = availablePlanNodes(
     course.id,
     profile,
     validPath,
   ).firstOrNull?.targetLessonId;
+  if (planned != null && planned.trim().isNotEmpty) return planned;
+  final activeLessonId = validPath?.nodes
+      .where(
+        (node) =>
+            node.id == validPath.activeNodeId &&
+            !node.isOptional &&
+            node.status != NodeStatus.locked &&
+            node.status != NodeStatus.completed,
+      )
+      .firstOrNull
+      ?.targetLessonId;
+  return (activeLessonId != null && activeLessonId.trim().isNotEmpty)
+      ? activeLessonId
+      : null;
 }

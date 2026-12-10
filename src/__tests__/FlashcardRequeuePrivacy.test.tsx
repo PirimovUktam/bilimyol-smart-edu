@@ -41,8 +41,8 @@ function findButtons(node: React.ReactNode, acc: Array<{ text: string; onClick?:
 vi.mock('@/core/locales/useTranslation', () => ({
   useTranslation: () => ({
     language: 'uz' as const,
-    t: (key: Parameters<typeof message>[1], values?: Record<string, string | number>) =>
-      message('uz', key, values),
+    t: (key: Parameters<typeof message>[1]) =>
+      message('uz', key),
   }),
 }));
 

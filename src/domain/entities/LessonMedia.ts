@@ -1,3 +1,5 @@
+import type { LessonFlashcard } from './Lesson';
+
 export type MediaLanguage = 'en' | 'uz' | 'ru';
 
 interface MediaBase {
@@ -17,12 +19,21 @@ interface TimedMediaDetails extends MediaBase {
   durationSeconds: number;
   posterImage?: string;
   posterAlt?: string;
+  posterAltUz?: string;
+  posterAltRu?: string;
 }
 
 export type LessonMedia =
   | (TimedMediaDetails & { kind: 'audio'; captions?: string })
   | (TimedMediaDetails & { kind: 'video'; captions: string })
-  | (MediaBase & { kind: 'image'; alt: string; altRu?: string; transcript?: string; durationSeconds?: number });
+  | (MediaBase & {
+      kind: 'image';
+      alt: string;
+      altUz?: string;
+      altRu?: string;
+      transcript?: string;
+      durationSeconds?: number;
+    });
 
 const lessonAsset = /^\/lesson-media\/(?:[a-z0-9_-]+\/)*[a-z0-9_-]+\.[a-z0-9]+$/;
 const audioExt = /\.(mp3|m4a|ogg|wav)$/;
@@ -88,11 +99,15 @@ export function readApprovedLessonMedia(raw: unknown): LessonMedia | undefined {
         ? media.durationSeconds
         : undefined;
 
+    const altUz = typeof media.altUz === 'string' && media.altUz.trim() ? media.altUz.trim() : undefined;
+    const altRu = typeof media.altRu === 'string' && media.altRu.trim() ? media.altRu.trim() : undefined;
+
     return {
       ...base,
       kind: 'image',
       alt: media.alt.trim(),
-      ...(typeof media.altRu === 'string' && media.altRu.trim() ? { altRu: media.altRu.trim() } : {}),
+      ...(altUz ? { altUz } : {}),
+      ...(altRu ? { altRu } : {}),
       ...(transcript ? { transcript } : {}),
       ...(durationSeconds !== undefined ? { durationSeconds } : {}),
     };
@@ -125,6 +140,14 @@ export function readApprovedLessonMedia(raw: unknown): LessonMedia | undefined {
     posterImage && typeof media.posterAlt === 'string' && media.posterAlt.trim()
       ? media.posterAlt.trim()
       : undefined;
+  const posterAltUz =
+    posterImage && typeof media.posterAltUz === 'string' && media.posterAltUz.trim()
+      ? media.posterAltUz.trim()
+      : undefined;
+  const posterAltRu =
+    posterImage && typeof media.posterAltRu === 'string' && media.posterAltRu.trim()
+      ? media.posterAltRu.trim()
+      : undefined;
 
   const timedDetails: TimedMediaDetails = {
     ...base,
@@ -132,6 +155,8 @@ export function readApprovedLessonMedia(raw: unknown): LessonMedia | undefined {
     durationSeconds: media.durationSeconds,
     ...(posterImage ? { posterImage } : {}),
     ...(posterAlt ? { posterAlt } : {}),
+    ...(posterAltUz ? { posterAltUz } : {}),
+    ...(posterAltRu ? { posterAltRu } : {}),
   };
 
   if (media.kind === 'audio' && audioExt.test(media.source)) {
@@ -153,4 +178,50 @@ export function readApprovedLessonMedia(raw: unknown): LessonMedia | undefined {
   }
 
   return undefined;
+}
+
+export function sanitizeFlashcards(raw: unknown): LessonFlashcard[] | undefined {
+  if (!Array.isArray(raw)) return undefined;
+  const valid: LessonFlashcard[] = [];
+  for (const item of raw) {
+    if (
+      !item ||
+      typeof item !== 'object' ||
+      typeof (item as LessonFlashcard).id !== 'string' ||
+      typeof (item as LessonFlashcard).front !== 'string' ||
+      typeof (item as LessonFlashcard).backUz !== 'string' ||
+      typeof (item as LessonFlashcard).backRu !== 'string' ||
+      typeof (item as LessonFlashcard).example !== 'string' ||
+      typeof (item as LessonFlashcard).exampleUz !== 'string' ||
+      typeof (item as LessonFlashcard).exampleRu !== 'string'
+    ) {
+      continue;
+    }
+    const card = item as LessonFlashcard;
+    const audioSrc = isSafeLessonAudioSource(card.audioSrc) ? card.audioSrc : undefined;
+    const imageSrc = isSafeLessonImageSource(card.imageSrc) ? card.imageSrc : undefined;
+    valid.push({
+      id: card.id,
+      front: card.front,
+      backUz: card.backUz,
+      backRu: card.backRu,
+      ...(typeof card.ipa === 'string' ? { ipa: card.ipa } : {}),
+      ...(typeof card.ipaAmE === 'string' ? { ipaAmE: card.ipaAmE } : {}),
+      ...(typeof card.partOfSpeech === 'string' ? { partOfSpeech: card.partOfSpeech } : {}),
+      ...(typeof card.cefrLevel === 'string' ? { cefrLevel: card.cefrLevel } : {}),
+      example: card.example,
+      exampleUz: card.exampleUz,
+      exampleRu: card.exampleRu,
+      ...(audioSrc ? { audioSrc } : {}),
+      ...(imageSrc ? { imageSrc } : {}),
+      ...(imageSrc && typeof card.alt === 'string' && card.alt.trim()
+        ? { alt: card.alt.trim() }
+        : {}),
+      ...(imageSrc && typeof card.altRu === 'string' && card.altRu.trim()
+        ? { altRu: card.altRu.trim() }
+        : {}),
+      ...(card.srsDefaults ? { srsDefaults: card.srsDefaults } : {}),
+    });
+  }
+  return valid.length > 0 ? valid : undefined;
 }

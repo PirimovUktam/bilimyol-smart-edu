@@ -5,6 +5,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../core/l10n/app_strings.dart';
 import '../core/notifications/native_notifications.dart';
 import '../core/theme/app_theme.dart';
+import '../core/widgets/force_update_screen.dart';
 import 'providers.dart';
 import 'router.dart';
 
@@ -23,9 +24,9 @@ class _BilimYolAppState extends ConsumerState<BilimYolApp>
   @override
   void initState() {
     super.initState();
+    WidgetsBinding.instance.addObserver(this);
     _notifications = ref.read(nativeNotificationsProvider);
     if (_notifications == null) return;
-    WidgetsBinding.instance.addObserver(this);
     _notifications!.addListener(_scheduleNotification);
     appRouter.routeInformationProvider.addListener(_scheduleNotification);
     _scheduleNotification();
@@ -33,8 +34,8 @@ class _BilimYolAppState extends ConsumerState<BilimYolApp>
 
   @override
   void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
     if (_notifications != null) {
-      WidgetsBinding.instance.removeObserver(this);
       _notifications!.removeListener(_scheduleNotification);
       appRouter.routeInformationProvider.removeListener(_scheduleNotification);
     }
@@ -43,7 +44,10 @@ class _BilimYolAppState extends ConsumerState<BilimYolApp>
 
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
-    if (state == AppLifecycleState.resumed) _notifications?.refresh();
+    if (state == AppLifecycleState.resumed) {
+      _notifications?.refresh();
+      unawaited(ref.read(appVersionGateProvider.notifier).check());
+    }
   }
 
   void _scheduleNotification() {
@@ -111,6 +115,7 @@ class _BilimYolAppState extends ConsumerState<BilimYolApp>
     ref.listen(appSettingsProvider, (previous, next) {
       if (previous?.localeCode != next.localeCode) _notifications?.refresh();
     });
+    final versionGate = ref.watch(appVersionGateProvider);
 
     return MaterialApp.router(
       title: 'BilimYöl Smart Edu',
@@ -122,6 +127,28 @@ class _BilimYolAppState extends ConsumerState<BilimYolApp>
       supportedLocales: AppStrings.supportedLocales,
       localizationsDelegates: AppStrings.localizationsDelegates,
       routerConfig: appRouter,
+      builder: (context, child) {
+        if (versionGate.requiresForceUpdate) {
+          // Wrap inside a dedicated single-page Navigator so Overlay.of(context)
+          // and ModalRoute.of(context) exist and PopScope(canPop: false) truly
+          // registers a PopEntry while keeping appRouter unmounted.
+          return Navigator(
+            pages: [
+              MaterialPage<void>(
+                key: const ValueKey<String>('bilimyol-force-update-gate'),
+                child: ForceUpdateScreen(
+                  decision: versionGate,
+                  onRetry: () => ref
+                      .read(appVersionGateProvider.notifier)
+                      .check(force: true),
+                ),
+              ),
+            ],
+            onDidRemovePage: (page) {},
+          );
+        }
+        return child ?? const SizedBox.shrink();
+      },
     );
   }
 }

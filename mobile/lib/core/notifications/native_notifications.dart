@@ -53,7 +53,7 @@ class NativeNotifications extends ChangeNotifier {
     final raw = _storage.getStringSync(_enrollmentKey);
     if (raw == null) return null;
     try {
-      final Map<String, dynamic> value = jsonDecode(raw);
+      final value = jsonDecode(raw) as Map<String, dynamic>;
       return (owner: value['owner'] as String, token: value['token'] as String);
     } on Object {
       return null;
@@ -120,7 +120,7 @@ class NativeNotifications extends ChangeNotifier {
       iosBundleId: isIos
           ? const String.fromEnvironment(
               'FIREBASE_IOS_BUNDLE_ID',
-              defaultValue: 'uz.bilimyol.bilimyolMobile',
+              defaultValue: 'uz.bilimyol.mobile',
             )
           : null,
     );
@@ -356,7 +356,7 @@ class NativeNotifications extends ChangeNotifier {
             'action': action,
             'transport': 'fcm',
             'token': token,
-            'locale': ?locale,
+            if (locale != null) 'locale': locale,
           },
         )
         .timeout(const Duration(seconds: 12));

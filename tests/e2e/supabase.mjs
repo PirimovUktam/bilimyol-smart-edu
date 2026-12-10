@@ -1,21 +1,57 @@
 import assert from 'node:assert/strict';
 import { randomUUID } from 'node:crypto';
+import { mkdir } from 'node:fs/promises';
+import path from 'node:path';
 import { chromium } from 'playwright';
 import { createClient } from '@supabase/supabase-js';
 
 const localUrl = (key) => {
-  if (!process.env[key]) throw new Error(key + ' must point to a running disposable local test service.');
-  const url = new URL(process.env[key]);
-  if (url.protocol !== 'http:' || !['127.0.0.1', 'localhost'].includes(url.hostname) || url.username || url.password) {
-    throw new Error(key + ' must point to a disposable loopback service.');
+  const raw = process.env[key]?.trim();
+  if (!raw) throw new Error(key + ' must point to a running disposable local test service.');
+  let url;
+  try {
+    url = new URL(raw);
+  } catch {
+    // Do not echo raw input so malformed credentialed URLs never leak into CI logs.
+    throw new Error(key + ' is not a valid URL.');
+  }
+  const match = /^http:\/\/(?:127\.0\.0\.1|localhost):(\d+)\/?$/.exec(raw);
+  const port = match ? Number(match[1]) : Number.NaN;
+  if (
+    !match ||
+    url.protocol !== 'http:' ||
+    !['127.0.0.1', 'localhost'].includes(url.hostname) ||
+    !Number.isInteger(port) ||
+    port < 1 ||
+    port > 65535 ||
+    url.username ||
+    url.password
+  ) {
+    throw new Error(key + ' must point to a disposable loopback service with an explicit port and no credentials.');
   }
   return url.origin;
+};
+const isPrivilegedSupabaseKey = (rawKey) => {
+  const trimmed = rawKey.trim();
+  if (!trimmed) return false;
+  if (/^sb_secret_/i.test(trimmed) || /service_role/i.test(trimmed)) return true;
+  const parts = trimmed.split('.');
+  if (parts.length !== 3) return false;
+  try {
+    const base64 = parts[1].replace(/-/g, '+').replace(/_/g, '/');
+    const padded = base64.padEnd(base64.length + ((4 - (base64.length % 4)) % 4), '=');
+    const payload = JSON.parse(Buffer.from(padded, 'base64').toString('utf8'));
+    return typeof payload?.role === 'string' && payload.role.trim().toLowerCase() === 'service_role';
+  } catch {
+    return false;
+  }
 };
 const app = localUrl('E2E_APP_URL');
 const backend = localUrl('E2E_SUPABASE_URL');
 const mail = localUrl('E2E_MAIL_URL');
-const key = process.env.E2E_SUPABASE_ANON_KEY;
+const key = process.env.E2E_SUPABASE_ANON_KEY?.trim();
 assert(key, 'A loopback Supabase anonymous key is required.');
+assert(!isPrivilegedSupabaseKey(key), 'E2E_SUPABASE_ANON_KEY must not be a privileged sb_secret_ or service_role key.');
 const api = () => createClient(backend, key, { auth: { autoRefreshToken: false, persistSession: false } });
 const learner = () => ({ email: 'qa+' + randomUUID() + '@example.test', password: 'QA-' + randomUUID() });
 const waitFor = (locator) => locator.waitFor({ state: 'visible', timeout: 15000 });
@@ -24,22 +60,46 @@ const browser = await chromium.launch();
 const page = await browser.newPage({ viewport: { width: 1440, height: 960 } });
 await page.route('https://fonts.googleapis.com/**', (route) => route.abort());
 await page.route('https://fonts.gstatic.com/**', (route) => route.abort());
+const redactLogText = (raw) =>
+  String(raw ?? '')
+    .split('\n')[0]
+    .replace(/((?:https?|wss?):\/\/)[^/\s"'?#]+@/gi, '$1<redacted>@')
+    .replace(/\bBearer\s+\S+/gi, 'Bearer <redacted>')
+    .replace(/\?[^\s"'#]+/g, '?<redacted>')
+    .replace(/#[^\s"']+/g, '#<redacted>');
 const errors = [];
 const consoleErrors = [];
 const failedRequests = [];
+const unexpectedFailedRequests = [];
+const expectedFailureScopes = [];
 const placementRequests = [];
 const diagnosisRequests = [];
+
+async function allowExpectedBackendFailure(matcher, run) {
+  expectedFailureScopes.push(matcher);
+  try {
+    return await run();
+  } finally {
+    const idx = expectedFailureScopes.lastIndexOf(matcher);
+    if (idx !== -1) expectedFailureScopes.splice(idx, 1);
+  }
+}
+
 page.on('pageerror', (error) => errors.push(error.name));
 page.on('console', (message) => {
   if (message.type() === 'error') {
-    const line = message.text().split('\n')[0].slice(0, 240);
-    consoleErrors.push(line);
+    consoleErrors.push(redactLogText(message.text()).slice(0, 240));
   }
 });
 page.on('response', (response) => {
   const url = new URL(response.url());
   if (url.origin === backend && response.status() >= 400) {
-    failedRequests.push(url.pathname + ' ' + response.status());
+    const entry = `${url.pathname} ${response.status()}`;
+    failedRequests.push(entry);
+    const isExpected = expectedFailureScopes.some((matcher) => matcher(url.pathname, response.status()));
+    if (!isExpected) {
+      unexpectedFailedRequests.push(entry);
+    }
   }
 });
 page.on('request', (request) => {
@@ -66,7 +126,13 @@ async function switchSubject(name) {
 async function signup(account) {
   await page.goto(app, { waitUntil: 'domcontentloaded' });
   const skipTourBtn = page.getByRole('button', { name: 'Ötkazib yuboriş', exact: true });
-  if (await skipTourBtn.isVisible().catch(() => false)) {
+  const registerBtn = page.getByRole('button', { name: 'Röyxatdan ötiş', exact: true });
+  // ProductTourView is lazy-loaded on first visit; race both entry CTAs before deciding.
+  const entry = await Promise.race([
+    skipTourBtn.waitFor({ state: 'visible', timeout: 15000 }).then(() => 'tour'),
+    registerBtn.waitFor({ state: 'visible', timeout: 15000 }).then(() => 'welcome'),
+  ]);
+  if (entry === 'tour') {
     await skipTourBtn.click();
   }
   await click('Röyxatdan ötiş');
@@ -76,6 +142,8 @@ async function signup(account) {
   await page.getByLabel('Parol', { exact: true }).fill(account.password);
   await page.getByLabel('Parolni takrorlang', { exact: true }).fill(account.password);
   await click('Röyxatdan ötiş');
+  await waitFor(page.getByRole('status'));
+  await page.goto(await mailLink(account.email, 'signup'), { waitUntil: 'domcontentloaded' });
   await waitFor(heading('Özingizga mos fanni tanlang'));
 }
 
@@ -85,23 +153,26 @@ async function login(account, password = account.password) {
   await click('Kiriş');
 }
 
-async function mailLink(email) {
+async function mailLink(email, expectedType) {
   for (let retry = 0; retry < 30; retry++) {
     const index = await fetch(mail + '/api/v1/messages').then((response) => response.json());
-    const message = index.messages?.find((item) => item.To?.some((recipient) => recipient.Address === email));
-    if (message) {
+    const messages = (index.messages ?? []).filter((item) =>
+      item.To?.some((recipient) => recipient.Address === email)
+    );
+    for (const message of messages) {
       const { HTML, Text } = await fetch(mail + '/api/v1/message/' + message.ID).then((response) => response.json());
       const link = (HTML ?? '').match(/href="([^"]+\/auth\/v1\/verify[^"]+)"/)?.[1] ??
         (Text ?? '').match(/https?:\/\/[^\s<>]+\/auth\/v1\/verify[^\s<>]+/)?.[0];
-      if (link) {
-        const url = new URL(link.replaceAll('&amp;', '&'));
-        assert.equal(url.origin, backend, 'Recovery must stay on the disposable server.');
+      if (!link) continue;
+      const url = new URL(link.replaceAll('&amp;', '&'));
+      assert.equal(url.origin, backend, 'Auth verification link must stay on the disposable server.');
+      if (!expectedType || url.searchParams.get('type') === expectedType) {
         return url.href;
       }
     }
     await new Promise((resolve) => setTimeout(resolve, 400));
   }
-  throw new Error('Recovery message did not reach the local mailbox.');
+  throw new Error('Auth (' + (expectedType ?? 'any') + ') message did not reach the local mailbox.');
 }
 
 try {
@@ -154,9 +225,33 @@ try {
   assert.equal(await main.getByText(/Töğri javob:/).count(), 0);
   await main.getByText('1', { exact: true }).click();
   await click(/Tekşiriş/i, main);
-  await waitFor(main.getByText('Töğri javob: 7', { exact: true }));
+  // Per FIX-P0-28 (bilimyol_private.submit_answer_attempt; resolve_mistake_context
+  // backs diagnose_mistake), the 1st wrong attempt on a math-pilot item withholds
+  // correctOption and returns a guidance hint.
+  await waitFor(main.getByText('Ishlangan misolni ko‘rib chiqing va qayta urinib ko‘ring.', { exact: true }));
+  assert.equal(
+    await main.getByText(/Töğri javob:/).count(),
+    0,
+    'First wrong math-pilot attempt must withhold the correct answer (anti-spoiler).',
+  );
   assert.equal(diagnosisRequests.length, 0, 'Scoring does not depend on AI.');
-  await click('Yölçi AI tahlili', main);
+  const isTutorResponse = (response) => {
+    const url = new URL(response.url());
+    return (
+      url.origin === backend &&
+      url.pathname.endsWith('/functions/v1/yolchi-tutor') &&
+      response.request().method() === 'POST'
+    );
+  };
+  const [diagnosisResponse] = await Promise.all([
+    page.waitForResponse(isTutorResponse),
+    click('Yölçi AI tahlili', main),
+  ]);
+  assert.equal(
+    diagnosisResponse.status(),
+    200,
+    'Unconfigured diagnose_mistake must return HTTP 200 deterministic fallback.',
+  );
   const diagnosisPanel = page.getByRole('dialog', { name: 'Yölçi bilan xato tahlili' });
   await waitFor(diagnosisPanel.getByText('Tayyor izoh', { exact: true }));
   assert.equal(diagnosisRequests.length, 1);
@@ -199,6 +294,40 @@ try {
   console.log('PASS math remediation, two checkpoints, first prerequisite unlock and persisted XP');
 
   await switchSubject(/Ingliz tili fanini tanlaş/);
+  // Live non-MCQ rich English exercise submission (text_input in lesson_eng_starter)
+  await click('Davom etiş', main);
+  await waitFor(heading('Birinçi inglizça sözlar'));
+  await waitFor(heading('Birga misol köramiz'));
+  await click('Keyingi qadam', main);
+  await waitFor(heading('Iboralarni eslab qolamiz'));
+  await click('Keyingi qadam', main);
+  await waitFor(heading('Örganganingizni sinab köring'));
+  await main.getByRole('textbox', { name: /Javobingizni ingliz tilida yozing/ }).fill("I'm Sam");
+  await click(/Tekşiriş/i, main);
+  await waitFor(main.getByText('Töğri javob!', { exact: true }));
+  const engCompleteDialog = page.getByRole('dialog', { name: /Dars.*yakunlandi/i });
+  await waitFor(engCompleteDialog);
+  await click('Ta’lim yöliga ötiş', engCompleteDialog);
+  await engCompleteDialog.waitFor({ state: 'hidden', timeout: 15000 });
+  const engAttempt = await owner
+    .from('answer_attempts')
+    .select('question_id,is_correct')
+    .eq('user_id', ownerId)
+    .eq('question_id', 'q_lesson_eng_starter_quiz')
+    .order('created_at', { ascending: false })
+    .limit(1)
+    .single();
+  assert.deepEqual(engAttempt.data, { question_id: 'q_lesson_eng_starter_quiz', is_correct: true });
+  const engCompleted = await owner
+    .from('lesson_progress')
+    .select('lesson_id,status')
+    .eq('user_id', ownerId)
+    .eq('lesson_id', 'lesson_eng_starter')
+    .single();
+  assert.deepEqual(engCompleted.data, { lesson_id: 'lesson_eng_starter', status: 'completed' });
+  console.log('PASS live rich English text_input grading and completion persisted');
+
+  await click('Boş sahifa', nav);
   await click(/Ixtiyoriy diagnostika/, main);
   await waitFor(heading('Boşlanğiç diagnostika'));
   const step = (number) => main.getByText(number + ' / 8 savol', { exact: true });
@@ -226,14 +355,37 @@ try {
   await click('Natijani köriş', main);
   await click('Topşiriş', confirmation);
   await waitFor(heading('Diagnostika yakunlandi'));
+  await waitFor(main.getByText(/CEFR daraja:\s*(Pre-A1|A1|A2|B1)/));
   await main.getByText('Javoblar tahlili', { exact: true }).click();
   await waitFor(main.getByText(/Siz belgilagan javob/).first());
 
+  const roundHalfUp = (numerator, denominator) => {
+    assert(denominator > 0, 'Denominator must be positive.');
+    return Math.floor((2 * numerator + denominator) / (2 * denominator));
+  };
   const placement = await owner.from('placement_attempts').select('id,score,weakest_skill_id').eq('course_id', 'course_eng_01').single();
   assert(placement.data?.weakest_skill_id);
-  const answers = await owner.from('placement_answers').select('is_correct').eq('attempt_id', placement.data.id);
+  const answers = await owner.from('placement_answers').select('question_id,is_correct').eq('attempt_id', placement.data.id);
   assert.equal(answers.data?.length, 8);
-  assert.equal(placement.data.score, Math.round(answers.data.filter(({ is_correct }) => is_correct).length * 100 / 8));
+  const placementProfile = await owner
+    .from('learner_profiles')
+    .select('placement_score_by_course,placement_skill_scores_by_course')
+    .eq('user_id', ownerId)
+    .single();
+  assert.equal(placementProfile.data?.placement_score_by_course?.course_eng_01, placement.data.score);
+  const placementSkillMap = placementProfile.data?.placement_skill_scores_by_course?.course_eng_01 ?? {};
+  const placementSkillEntries = Object.entries(placementSkillMap);
+  assert(placementSkillEntries.length >= 4, 'English placement must score all core skills.');
+  let totalPlacementSkillAttempts = 0;
+  let sumPlacementSkillScores = 0;
+  for (const [, skillRecord] of placementSkillEntries) {
+    assert(Number.isInteger(skillRecord?.score) && skillRecord.score >= 0 && skillRecord.score <= 100);
+    totalPlacementSkillAttempts += Number(skillRecord?.attemptCount ?? 0);
+    sumPlacementSkillScores += skillRecord.score;
+  }
+  assert.equal(totalPlacementSkillAttempts, 8);
+  // Matches bilimyol_private.compute_placement_skill_scores overall average (round half away from zero).
+  assert.equal(placement.data.score, roundHalfUp(sumPlacementSkillScores, placementSkillEntries.length));
   await click('Şaxsiy yölni köriş', main);
   await waitFor(heading('Mening ta’lim yölim'));
   console.log('PASS diagnostic resumes, grades once, reveals review after submission, and opens the roadmap');
@@ -280,8 +432,19 @@ try {
   await waitFor(heading('Xuş kelibsiz!'));
   await page.reload({ waitUntil: 'domcontentloaded' });
   await waitFor(heading('Xuş kelibsiz!'));
-  await login(first, 'Wrong-' + randomUUID());
-  await waitFor(main.getByRole('alert').getByText('Email yoki parol xato.'));
+  await allowExpectedBackendFailure(
+    (pathname, status) => pathname.endsWith('/auth/v1/token') && status === 400,
+    async () => {
+      await Promise.all([
+        page.waitForResponse((response) => {
+          const url = new URL(response.url());
+          return url.origin === backend && url.pathname.endsWith('/auth/v1/token') && response.status() === 400;
+        }),
+        login(first, 'Wrong-' + randomUUID()),
+      ]);
+      await waitFor(main.getByRole('alert').getByText('Email yoki parol xato.'));
+    },
+  );
   await waitFor(heading('Xuş kelibsiz!'));
   console.log('PASS preferences and logout persisted, and invalid credentials keep the welcome screen');
 
@@ -289,7 +452,7 @@ try {
   await page.getByLabel('Email manzilingiz', { exact: true }).fill(first.email);
   await click('Tiklaş havolasini yuboriş');
   await waitFor(page.getByText('Sörov qabul qilindi'));
-  await page.goto(await mailLink(first.email), { waitUntil: 'domcontentloaded' });
+  await page.goto(await mailLink(first.email, 'recovery'), { waitUntil: 'domcontentloaded' });
   const newPassword = 'QA-new-' + randomUUID();
   await page.getByLabel('Yangi parol', { exact: true }).fill(newPassword);
   await page.getByLabel('Parolni takrorlang', { exact: true }).fill(newPassword);
@@ -304,16 +467,42 @@ try {
   await click('Yölçi AI', nav);
   await waitFor(heading('Yölçi AI'));
   await page.getByRole('textbox', { name: 'Yölçi AI ga savol yozing' }).fill('Çiziqli tenglama qanday yeçiladi?');
-  await click('Savolni yuboriş', main);
-  await waitFor(main.getByRole('button', { name: 'Qayta uriniş' }));
-  await click('Qayta uriniş', main);
-  await waitFor(main.getByRole('button', { name: 'Qayta uriniş' }));
+  await allowExpectedBackendFailure(
+    (pathname, status) => pathname.endsWith('/functions/v1/yolchi-tutor') && status === 503,
+    async () => {
+      const [initialTutorResponse] = await Promise.all([
+        page.waitForResponse(isTutorResponse),
+        click('Savolni yuboriş', main),
+      ]);
+      assert.equal(
+        initialTutorResponse.status(),
+        503,
+        'Unconfigured yolchi-tutor chat request must return HTTP 503.',
+      );
+      await waitFor(main.getByRole('button', { name: 'Qayta uriniş' }));
+      const [retryTutorResponse] = await Promise.all([
+        page.waitForResponse(isTutorResponse),
+        click('Qayta uriniş', main),
+      ]);
+      assert.equal(
+        retryTutorResponse.status(),
+        503,
+        'Retried unconfigured yolchi-tutor chat request must return HTTP 503.',
+      );
+      await waitFor(main.getByRole('button', { name: 'Qayta uriniş' }));
+    },
+  );
   assert.equal(await main.getByText('Çiziqli tenglama qanday yeçiladi?', { exact: true }).count(), 1);
   console.log('PASS unavailable AI is retryable and does not invent a chat answer');
 
   const outsider = api();
   const outsiderAuth = await outsider.auth.signUp(second);
-  assert(!outsiderAuth.error && outsiderAuth.data.session, 'Second disposable learner can sign up.');
+  assert(!outsiderAuth.error && outsiderAuth.data.user, 'Second disposable learner can sign up.');
+  const confirmUrl = await mailLink(second.email, 'signup');
+  const confirmRes = await fetch(confirmUrl, { redirect: 'manual' });
+  assert(confirmRes.status >= 200 && confirmRes.status < 400, 'Second disposable learner confirms email.');
+  const outsiderLogin = await outsider.auth.signInWithPassword(second);
+  assert(!outsiderLogin.error && outsiderLogin.data.session, 'Second disposable learner signs in after confirmation.');
   const readOther = await outsider.from('lesson_progress').select('lesson_id').eq('user_id', ownerId);
   assert.deepEqual(readOther.data, []);
   const readPlacement = await outsider.from('placement_answers').select('id').eq('attempt_id', placement.data.id);
@@ -337,9 +526,19 @@ try {
   assert.equal(diagnosis.error?.context?.status, 403);
   console.log('PASS cross-user RLS, admin isolation, impersonated scoring and pre-answer AI diagnosis denied');
 
+  const requireAdmin = process.env.E2E_REQUIRE_ADMIN === 'true';
+  if (requireAdmin) {
+    assert(
+      process.env.E2E_ADMIN_EMAIL && process.env.E2E_ADMIN_PASSWORD,
+      'E2E_REQUIRE_ADMIN=true requires E2E_ADMIN_EMAIL and E2E_ADMIN_PASSWORD (Admin CMS E2E must not be skipped in CI).',
+    );
+  }
   if (process.env.E2E_ADMIN_EMAIL && process.env.E2E_ADMIN_PASSWORD) {
     const staff = { email: process.env.E2E_ADMIN_EMAIL, password: process.env.E2E_ADMIN_PASSWORD };
-    await page.evaluate(() => localStorage.clear());
+    await page.evaluate(() => {
+      localStorage.clear();
+      sessionStorage.clear();
+    });
     await page.goto(app + '/login', { waitUntil: 'domcontentloaded' });
     await login(staff);
     await waitFor(heading(/Administrator Konsoli/));
@@ -359,24 +558,120 @@ try {
     const adminClient = api();
     const auth = await adminClient.auth.signInWithPassword(staff);
     assert(!auth.error);
+    // Independently verify difficulty-weighted placement scoring (easy=0.75, medium=1.00, hard=1.25)
+    // using admin_questions metadata while keeping placement questions hidden from learners via RLS.
+    const placementMeta = await adminClient
+      .from('admin_questions')
+      .select('id,skill_id,difficulty')
+      .eq('course_id', 'course_eng_01')
+      .in('id', answers.data.map(({ question_id }) => question_id));
+    assert.equal(placementMeta.data?.length, 8);
+    const metaById = new Map(placementMeta.data.map((row) => [row.id, row]));
+    const weightBuckets = new Map();
+    for (const answer of answers.data) {
+      const qMeta = metaById.get(answer.question_id);
+      assert(qMeta, `Missing question metadata for placement answer ${answer.question_id}.`);
+      // Scale weights by 4 (easy=3, medium=4, hard=5) for exact integer rounding matching Postgres NUMERIC.
+      const weight = qMeta.difficulty === 'easy' ? 3 : qMeta.difficulty === 'hard' ? 5 : 4;
+      const bucket = weightBuckets.get(qMeta.skill_id) ?? { earned: 0, possible: 0 };
+      bucket.earned += answer.is_correct ? weight : 0;
+      bucket.possible += answer.is_correct ? weight : Math.min(weight, 4);
+      weightBuckets.set(qMeta.skill_id, bucket);
+    }
+    assert.equal(weightBuckets.size, placementSkillEntries.length);
+    let expectedSkillSum = 0;
+    for (const [skillId, bucket] of weightBuckets.entries()) {
+      const expectedSkillScore = Math.max(0, Math.min(100, roundHalfUp(bucket.earned * 100, bucket.possible)));
+      assert.equal(placementSkillMap[skillId]?.score, expectedSkillScore);
+      expectedSkillSum += expectedSkillScore;
+    }
+    assert.equal(placement.data.score, roundHalfUp(expectedSkillSum, weightBuckets.size));
     const course = await adminClient.from('courses').select('subject,is_active').eq('title', title).single();
     assert.deepEqual(course.data, { subject: 'logic', is_active: false });
     const invisible = await outsider.from('courses').select('id').eq('title', title);
     assert.deepEqual(invisible.data, []);
-    await click(/Darsliklar \(/, main);
-    await click(/Test Banki \(/, main);
+    const isBackendGet = (suffix) => (response) => {
+      const url = new URL(response.url());
+      return (
+        url.origin === backend &&
+        url.pathname.endsWith(suffix) &&
+        response.request().method() === 'GET'
+      );
+    };
+    const [lessonsResponse] = await Promise.all([
+      page.waitForResponse(isBackendGet('/rest/v1/admin_lessons')),
+      click('Darslar', main),
+    ]);
+    assert(
+      lessonsResponse.status() < 400,
+      `Admin CMS Darslar request failed with HTTP ${lessonsResponse.status()}.`,
+    );
+    await waitFor(main.getByRole('button', { name: 'Darslar', exact: true, pressed: true }));
+    await waitFor(main.getByRole('button', { name: 'Yangi Dars Qöşiş', exact: true }));
+    await main.locator('div[aria-busy="false"]').waitFor({ state: 'attached', timeout: 15000 });
+    await main.getByRole('status').filter({ hasText: 'Yuklanmoqda…' }).waitFor({ state: 'hidden', timeout: 15000 });
+    assert.equal(
+      await main.getByText('Kontentni yuklab bölmadi. Qayta urinib köring.', { exact: true }).count(),
+      0,
+    );
+    const [questionsResponse, skillOptionsResponse] = await Promise.all([
+      page.waitForResponse(isBackendGet('/rest/v1/admin_questions')),
+      page.waitForResponse(isBackendGet('/rest/v1/skills')),
+      click('Test Savollari', main),
+    ]);
+    assert(
+      questionsResponse.status() < 400,
+      `Admin CMS Test Savollari request failed with HTTP ${questionsResponse.status()}.`,
+    );
+    assert(
+      skillOptionsResponse.status() < 400,
+      `Admin CMS skill options request failed with HTTP ${skillOptionsResponse.status()}.`,
+    );
+    await waitFor(main.getByRole('button', { name: 'Test Savollari', exact: true, pressed: true }));
+    await waitFor(main.getByRole('button', { name: 'Yangi Savol Qöşiş', exact: true }));
+    await main.locator('div[aria-busy="false"]').waitFor({ state: 'attached', timeout: 15000 });
+    await main.getByRole('status').filter({ hasText: 'Yuklanmoqda…' }).waitFor({ state: 'hidden', timeout: 15000 });
+    assert.equal(
+      await main.getByText('Kontentni yuklab bölmadi. Qayta urinib köring.', { exact: true }).count(),
+      0,
+    );
     console.log('PASS authenticated CMS creates a real inactive course with its selected subject');
   }
+  assert.deepEqual(
+    unexpectedFailedRequests,
+    [],
+    `Unexpected backend >=400 responses: ${unexpectedFailedRequests.join(', ')}`,
+  );
   assert.deepEqual(errors, [], 'No browser exceptions.');
 } catch (error) {
   // Do not print request bodies, recovery URLs or auth tokens in test logs.
-  console.error('Configured journey failed:', error.name, error.message.split('\n')[0]);
+  const shotDir = process.env.QA_SCREENSHOT_DIR || 'artifacts/e2e/screenshots/supabase';
+  try {
+    await mkdir(shotDir, { recursive: true });
+    await page.screenshot({ path: path.join(shotDir, 'supabase-journey-failure.png'), fullPage: true });
+  } catch {
+    /* Best-effort diagnostic artifact capture. */
+  }
+  const safeMessage = String(error?.message ?? '')
+    .split('\n')[0]
+    .replace(/((?:https?|wss?):\/\/)[^/\s"'?#]+@/gi, '$1<redacted>@')
+    .replace(/\bBearer\s+\S+/gi, 'Bearer <redacted>')
+    .replace(/\?[^\s"'#]+/g, '?<redacted>')
+    .replace(/#[^\s"']+/g, '#<redacted>');
+  const isSafeScalar = (value) =>
+    typeof value === 'number' || typeof value === 'boolean' || value === null;
+  const assertionDetail =
+    error?.name === 'AssertionError' && isSafeScalar(error?.actual) && isSafeScalar(error?.expected)
+      ? ` (actual=${String(error.actual)}, expected=${String(error.expected)})`
+      : '';
+  console.error('Configured journey failed:', error?.name ?? 'Error', `${safeMessage}${assertionDetail}`);
   console.error('Browser exceptions:', errors);
   console.error('Browser console errors:', consoleErrors);
-  console.error('Current route:', new URL(page.url()).pathname + new URL(page.url()).search);
-  console.error('Visible route states:', await main.locator('[role="status"], [role="alert"]').allTextContents());
+  console.error('Current route:', new URL(page.url()).pathname);
+  console.error('Visible route states:', (await main.locator('[role="status"], [role="alert"]').allTextContents()).map(redactLogText));
   console.error('Visible headings:', await main.getByRole('heading').allTextContents());
   console.error('Backend errors:', failedRequests);
+  console.error('Unexpected backend errors:', unexpectedFailedRequests);
   process.exitCode = 1;
 } finally {
   await browser.close();

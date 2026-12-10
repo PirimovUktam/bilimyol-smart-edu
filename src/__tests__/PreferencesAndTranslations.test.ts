@@ -8,7 +8,12 @@ import { readPreference, usePreferences } from '../core/preferences/preferences'
 afterEach(() => vi.unstubAllGlobals());
 
 describe('preferences at first paint', () => {
-  const bootstrap = readFileSync('public/preferences-init.js', 'utf8');
+  const indexHtml = readFileSync('index.html', 'utf8');
+  const inlineMatch = indexHtml.match(/<script>([\s\S]*?)<\/script>/);
+  if (!inlineMatch) {
+    throw new Error('Expected inline first-paint preferences bootstrap script in index.html');
+  }
+  const bootstrap = inlineMatch[1];
   function initialize(saved: Record<string, string>, blocked = false) {
     const root = { dataset: {} as Record<string, string>, lang: '', style: {}, classList: { toggle: vi.fn() } };
     runInNewContext(bootstrap, {

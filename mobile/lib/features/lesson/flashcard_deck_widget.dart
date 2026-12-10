@@ -3,18 +3,21 @@ import 'dart:math';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:google_fonts/google_fonts.dart';
 
 import '../../app/providers.dart';
 import '../../core/audio/lesson_audio_controller.dart';
 import '../../core/constants/app_colors.dart';
+import '../../core/navigation/app_route_observer.dart';
+import '../../core/theme/app_typography.dart';
 import '../../core/widgets/app_badge.dart';
 import '../../core/widgets/app_button.dart';
 import '../../core/widgets/app_card.dart';
+import '../../core/widgets/capped_asset_image.dart';
 import '../../core/widgets/edtech_reveal.dart';
 import '../../domain/entities/learner_profile.dart';
 import '../../domain/entities/lesson.dart';
 import '../../domain/entities/lesson_media.dart';
+import '../../domain/personalization/flashcard_srs_engine.dart';
 
 enum FlashcardStudyMode {
   srsDue,
@@ -26,35 +29,7 @@ enum FlashcardStudyMode {
 }
 
 bool isFlashcardRecordDue(FlashcardSrsRecord? record, {DateTime? now}) {
-  if (record == null ||
-      record.status == 'new' ||
-      record.status == 'need_practice' ||
-      record.intervalBucket <= 0 ||
-      record.nextReviewBucket == 'now' ||
-      record.nextReviewBucket == 'session_next') {
-    return true;
-  }
-  final current = (now ?? DateTime.now()).toUtc();
-  if (record.nextReviewAt.trim().isNotEmpty) {
-    final dueAt = DateTime.tryParse(record.nextReviewAt);
-    if (dueAt != null) {
-      return !dueAt.toUtc().isAfter(current);
-    }
-  }
-  if (record.lastReviewedAt.trim().isEmpty) {
-    return false;
-  }
-  final lastAt = DateTime.tryParse(record.lastReviewedAt);
-  if (lastAt == null) {
-    return false;
-  }
-  final bucketDays = record.intervalBucket <= 1
-      ? 1
-      : record.intervalBucket == 2
-      ? 3
-      : 7;
-  final computedDue = lastAt.toUtc().add(Duration(days: bucketDays));
-  return !computedDue.isAfter(current);
+  return FlashcardSrsEngine.isDue(record, now: now);
 }
 
 class FlashcardDeckWidget extends ConsumerStatefulWidget {
@@ -82,7 +57,8 @@ class FlashcardDeckWidget extends ConsumerStatefulWidget {
       _FlashcardDeckWidgetState();
 }
 
-class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
+class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget>
+    with WidgetsBindingObserver, RouteAware {
   late List<LessonFlashcard> _queue;
   late FlashcardStudyMode _studyMode;
   final Set<String> _reviewedIds = <String>{};
@@ -96,6 +72,17 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
   StreamSubscription<LessonAudioState>? _audioSub;
   LessonAudioState _audioState = const LessonAudioState();
   String? _loadedAudioSource;
+  ModalRoute<void>? _subscribedRoute;
+  bool _isRouteCovered = false;
+  int _playbackGuardEpoch = 0;
+
+  bool _canStartPlaybackNow() {
+    if (!mounted || _isRouteCovered || !TickerMode.valuesOf(context).enabled) {
+      return false;
+    }
+    final lifecycle = WidgetsBinding.instance.lifecycleState;
+    return lifecycle == null || lifecycle == AppLifecycleState.resumed;
+  }
 
   LessonAudioController? get _activeAudioController =>
       widget.audioController ?? _ownedAudioController;
@@ -103,6 +90,20 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
   List<LessonFlashcard> get _basePool {
     if (widget.flashcards.isNotEmpty) return widget.flashcards;
     return widget.allCourseFlashcards;
+  }
+
+  bool get _hasDistinctImages {
+    final pool = _basePool;
+    if (pool.isEmpty) return false;
+    if (pool.length == 1) return true;
+    final seen = <String>{};
+    for (final card in pool) {
+      final path = LessonMedia.resolveImageAssetPath(card.imageSrc)?.trim() ?? '';
+      if (path.isEmpty || !seen.add(path)) {
+        return false;
+      }
+    }
+    return true;
   }
 
   bool _isDueInStandaloneSrs(
@@ -160,11 +161,60 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
   @override
   void initState() {
     super.initState();
+    WidgetsBinding.instance.addObserver(this);
     _studyMode = widget.standaloneSrsMode
         ? FlashcardStudyMode.srsDue
         : FlashcardStudyMode.enToNative;
     _queue = _buildQueueForMode(_studyMode);
     _initAudioController();
+  }
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    if (!TickerMode.valuesOf(context).enabled) {
+      _pauseAudioIfPlaying();
+    }
+    final route = ModalRoute.of<void>(context);
+    if (route != _subscribedRoute) {
+      if (_subscribedRoute != null) {
+        appRouteObserver.unsubscribe(this);
+      }
+      _subscribedRoute = route;
+      _isRouteCovered = route != null && !route.isCurrent;
+      if (route != null) {
+        appRouteObserver.subscribe(this, route);
+      }
+    }
+  }
+
+  void _pauseAudioIfPlaying() {
+    _playbackGuardEpoch += 1;
+    final controller = _activeAudioController;
+    if (controller != null && controller.hasActivePlayback) {
+      unawaited(controller.pause());
+    }
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state == AppLifecycleState.inactive ||
+        state == AppLifecycleState.paused ||
+        state == AppLifecycleState.hidden ||
+        state == AppLifecycleState.detached) {
+      _pauseAudioIfPlaying();
+    }
+  }
+
+  @override
+  void didPushNext() {
+    _isRouteCovered = true;
+    _pauseAudioIfPlaying();
+  }
+
+  @override
+  void didPopNext() {
+    _isRouteCovered = false;
   }
 
   String _srsSignature(Map<String, FlashcardSrsRecord> srsMap) {
@@ -243,6 +293,11 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
           const <String, FlashcardSrsRecord>{};
       _hasInitializedStandaloneFromProfile = profile != null;
       _lastSyncedSrsSignature = profile != null ? _srsSignature(srsMap) : null;
+      if (_studyMode == FlashcardStudyMode.imageToWord && !_hasDistinctImages) {
+        _studyMode = widget.standaloneSrsMode
+            ? FlashcardStudyMode.srsDue
+            : FlashcardStudyMode.enToNative;
+      }
       _queue = _buildQueueForMode(_studyMode, srsMap: srsMap);
       _reviewedIds.clear();
       _isRevealed = false;
@@ -251,15 +306,19 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
   }
 
   void _selectStudyMode(FlashcardStudyMode mode) {
+    final effectiveMode =
+        (mode == FlashcardStudyMode.imageToWord && !_hasDistinctImages)
+            ? FlashcardStudyMode.enToNative
+            : mode;
     final profile = ref.read(learnerStateNotifierProvider).valueOrNull;
     final srsMap =
         profile?.flashcardSrsByCourse[widget.courseId] ??
         const <String, FlashcardSrsRecord>{};
     setState(() {
-      _studyMode = mode;
+      _studyMode = effectiveMode;
       _hasInitializedStandaloneFromProfile = profile != null;
       _lastSyncedSrsSignature = profile != null ? _srsSignature(srsMap) : null;
-      _queue = _buildQueueForMode(mode, srsMap: srsMap);
+      _queue = _buildQueueForMode(effectiveMode, srsMap: srsMap);
       _reviewedIds.clear();
       _isRevealed = false;
       _resetCardAudioState();
@@ -286,6 +345,16 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
     _audioState = const LessonAudioState();
   }
 
+  bool _shouldRebuildForAudioState(
+    LessonAudioState prev,
+    LessonAudioState next,
+  ) {
+    return prev.status != next.status ||
+        prev.assetPath != next.assetPath ||
+        prev.errorCode != next.errorCode ||
+        prev.errorMessage != next.errorMessage;
+  }
+
   void _initAudioController() {
     final controller =
         widget.audioController ?? ref.read(lessonAudioControllerFactoryProvider)();
@@ -295,14 +364,26 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
     _audioState = controller.state;
     _audioSub = controller.stateStream.listen((next) {
       if (!mounted) return;
-      setState(() {
-        _audioState = next;
-      });
+      final prev = _audioState;
+      _audioState = next;
+      if (_shouldRebuildForAudioState(prev, next)) {
+        setState(() {});
+      }
     });
   }
 
   @override
   void dispose() {
+    _playbackGuardEpoch += 1;
+    WidgetsBinding.instance.removeObserver(this);
+    if (_subscribedRoute != null) {
+      appRouteObserver.unsubscribe(this);
+      _subscribedRoute = null;
+    }
+    final injected = widget.audioController;
+    if (injected != null && injected.hasActivePlayback) {
+      unawaited(injected.pause());
+    }
     unawaited(_audioSub?.cancel());
     unawaited(_ownedAudioController?.dispose());
     super.dispose();
@@ -320,8 +401,13 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
 
   Future<void> _playCardAudio(LessonFlashcard card) async {
     final controller = _activeAudioController;
-    final assetPath = LessonMedia.resolveAssetPath(card.audioSrc);
-    if (controller == null || assetPath == null) return;
+    final safeAudio = LessonMedia.sanitizeAudioSource(card.audioSrc);
+    final assetPath =
+        safeAudio == null ? null : LessonMedia.resolveAssetPath(safeAudio);
+    if (controller == null || assetPath == null || !_canStartPlaybackNow()) {
+      return;
+    }
+    final startEpoch = _playbackGuardEpoch;
     if (_loadedAudioSource != assetPath ||
         _audioState.assetPath != assetPath ||
         _audioState.hasError) {
@@ -333,6 +419,8 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
       }
       await controller.loadAsset(assetPath);
       if (!mounted ||
+          startEpoch != _playbackGuardEpoch ||
+          !_canStartPlaybackNow() ||
           _activeAudioController != controller ||
           _queue.isEmpty ||
           _queue.first.id != card.id ||
@@ -344,6 +432,18 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
       }
     }
     if (!mounted ||
+        startEpoch != _playbackGuardEpoch ||
+        !_canStartPlaybackNow() ||
+        _activeAudioController != controller ||
+        _queue.isEmpty ||
+        _queue.first.id != card.id ||
+        controller.state.hasError) {
+      return;
+    }
+    await LessonAudioFocusCoordinator.instance.claimFocus(controller);
+    if (!mounted ||
+        startEpoch != _playbackGuardEpoch ||
+        !_canStartPlaybackNow() ||
         _activeAudioController != controller ||
         _queue.isEmpty ||
         _queue.first.id != card.id ||
@@ -429,11 +529,11 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
       case FlashcardStudyMode.nativeToEn:
         return isRu ? 'Ru → En' : 'Uz → En';
       case FlashcardStudyMode.audioToWord:
-        return 'Audio → Word';
+        return isRu ? 'Аудио → Слово' : 'Audio → Word';
       case FlashcardStudyMode.imageToWord:
-        return 'Image → Word';
+        return isRu ? 'Картинка → Слово' : 'Image → Word';
       case FlashcardStudyMode.randomPractice:
-        return 'Random';
+        return isRu ? 'Случайные' : 'Random';
     }
   }
 
@@ -453,11 +553,12 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
   }
 
   Widget _buildModeSelector(bool isRu) {
-    final modes = widget.standaloneSrsMode
-        ? FlashcardStudyMode.values
-        : FlashcardStudyMode.values
-              .where((m) => m != FlashcardStudyMode.srsDue)
-              .toList();
+    final modes = (widget.standaloneSrsMode
+            ? FlashcardStudyMode.values
+            : FlashcardStudyMode.values
+                  .where((m) => m != FlashcardStudyMode.srsDue))
+        .where((m) => _hasDistinctImages || m != FlashcardStudyMode.imageToWord)
+        .toList();
     return Padding(
       padding: const EdgeInsets.only(bottom: 12),
       child: Wrap(
@@ -466,9 +567,10 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
         children: modes.map((mode) {
           final selected = _studyMode == mode;
           return ChoiceChip(
+            materialTapTargetSize: MaterialTapTargetSize.padded,
             label: Text(
               _modeLabel(mode, isRu),
-              style: GoogleFonts.plusJakartaSans(
+              style: AppTypography.ui(
                 fontSize: 11.5,
                 fontWeight: FontWeight.w700,
               ),
@@ -529,7 +631,7 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
                 isRu
                     ? 'Все карточки повторены!'
                     : 'Barça kartoçkalar körib çiqildi!',
-                style: GoogleFonts.plusJakartaSans(
+                style: AppTypography.ui(
                   fontSize: 16,
                   fontWeight: FontWeight.w800,
                   color: AppColors.textPrimaryColor(context),
@@ -540,7 +642,7 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
                 isRu
                     ? 'Все карточки для текущего интервала SRS повторены. Вы можете запустить случайную тренировку или перейти к уроку.'
                     : 'Joriy SRS navbatidagi barça kartoçkalar bajarildi. Tasodifiy maşqni boşlaşingiz yoki keyingi qadamga ötişingiz mumkin.',
-                style: GoogleFonts.plusJakartaSans(
+                style: AppTypography.ui(
                   fontSize: 13,
                   height: 1.4,
                   color: AppColors.textSecondaryColor(context),
@@ -574,8 +676,10 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
     }
 
     final card = _queue.first;
-    final resolvedImage = LessonMedia.resolveAssetPath(card.imageSrc);
-    final resolvedAudio = LessonMedia.resolveAssetPath(card.audioSrc);
+    final resolvedImage = LessonMedia.resolveImageAssetPath(card.imageSrc);
+    final safeAudio = LessonMedia.sanitizeAudioSource(card.audioSrc);
+    final resolvedAudio =
+        safeAudio == null ? null : LessonMedia.resolveAssetPath(safeAudio);
     final srsRecord = srsMap[card.id];
     final meaning = isRu && card.backRu.trim().isNotEmpty
         ? card.backRu
@@ -603,7 +707,12 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
         : hideFrontTextBeforeReveal
         ? '${card.front} — $meaning'
         : meaning;
-    final altText = card.localizedAlt(locale) ?? card.front;
+    final altText = card.localizedAlt(locale) ??
+        ((!_isRevealed && (isNativePrompt || hideFrontTextBeforeReveal))
+            ? (isRu
+                  ? 'Посмотрите на картинку и вспомните слово'
+                  : 'Rasmga qarab so‘zni toping')
+            : card.front);
 
     return EdTechReveal(
       index: 1,
@@ -646,46 +755,60 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
             ),
             const SizedBox(height: 14),
 
-            if (resolvedImage != null) ...[
-              Semantics(
-                image: true,
-                label: altText,
-                child: ClipRRect(
-                  borderRadius: BorderRadius.circular(14),
-                  child: SizedBox(
-                    height: 150,
-                    width: double.infinity,
-                    child: Image.asset(
-                      resolvedImage,
-                      fit: BoxFit.cover,
-                      semanticLabel: altText,
-                      errorBuilder: (_, _, _) => Container(
-                        color: AppColors.subtleSurface(context),
-                        padding: const EdgeInsets.all(12),
-                        alignment: Alignment.center,
-                        child: Column(
-                          mainAxisSize: MainAxisSize.min,
-                          children: [
-                            Icon(
-                              Icons.image_not_supported_outlined,
-                              color: AppColors.textMutedColor(context),
-                            ),
-                            const SizedBox(height: 6),
-                            Text(
-                              altText,
-                              textAlign: TextAlign.center,
-                              maxLines: 3,
-                              overflow: TextOverflow.ellipsis,
-                              style: GoogleFonts.plusJakartaSans(
-                                fontSize: 12,
-                                fontWeight: FontWeight.w600,
+            if (resolvedImage != null && (!isAudioPrompt || _isRevealed)) ...[
+              ClipRRect(
+                borderRadius: BorderRadius.circular(14),
+                child: SizedBox(
+                  height: 150,
+                  width: double.infinity,
+                  child: LayoutBuilder(
+                    builder: (context, imgConstraints) {
+                      final dpr = MediaQuery.devicePixelRatioOf(
+                        context,
+                      ).clamp(1.0, 3.0);
+                      final logicalWidth =
+                          imgConstraints.maxWidth.isFinite &&
+                              imgConstraints.maxWidth > 0
+                          ? imgConstraints.maxWidth
+                          : 360.0;
+                      final targetCacheWidth = (logicalWidth * dpr)
+                          .round()
+                          .clamp(240, 1080);
+                      return Image(
+                        image: CappedAssetImage(
+                          resolvedImage,
+                          maxDecodeWidth: targetCacheWidth,
+                        ),
+                        fit: BoxFit.cover,
+                        semanticLabel: altText,
+                        errorBuilder: (_, _, _) => Container(
+                          color: AppColors.subtleSurface(context),
+                          padding: const EdgeInsets.all(12),
+                          alignment: Alignment.center,
+                          child: Column(
+                            mainAxisSize: MainAxisSize.min,
+                            children: [
+                              Icon(
+                                Icons.image_not_supported_outlined,
                                 color: AppColors.textMutedColor(context),
                               ),
-                            ),
-                          ],
+                              const SizedBox(height: 6),
+                              Text(
+                                altText,
+                                textAlign: TextAlign.center,
+                                maxLines: 3,
+                                overflow: TextOverflow.ellipsis,
+                                style: AppTypography.ui(
+                                  fontSize: 12,
+                                  fontWeight: FontWeight.w600,
+                                  color: AppColors.textMutedColor(context),
+                                ),
+                              ),
+                            ],
+                          ),
                         ),
-                      ),
-                    ),
+                      );
+                    },
                   ),
                 ),
               ),
@@ -710,7 +833,7 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
                     Text(
                       altText,
                       textAlign: TextAlign.center,
-                      style: GoogleFonts.plusJakartaSans(
+                      style: AppTypography.ui(
                         fontSize: 12.5,
                         fontWeight: FontWeight.w600,
                         color: AppColors.textMutedColor(context),
@@ -729,33 +852,28 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
                 Expanded(
                   child: Text(
                     promptText,
-                    style: GoogleFonts.plusJakartaSans(
-                      fontSize: 22,
+                    style: AppTypography.ui(
+                      fontSize: 20,
                       fontWeight: FontWeight.w800,
                       color: AppColors.textPrimaryColor(context),
                     ),
                   ),
                 ),
-                if (resolvedAudio != null) ...[
+                if (resolvedAudio != null &&
+                    (!isNativePrompt || _isRevealed)) ...[
                   const SizedBox(width: 8),
-                  Semantics(
-                    button: true,
-                    label: isRu
+                  IconButton.filledTonal(
+                    style: IconButton.styleFrom(
+                      minimumSize: const Size(48, 48),
+                      backgroundColor: AppColors.primaryTint(context),
+                    ),
+                    tooltip: isRu
                         ? 'Прослушать произношение'
                         : 'Talaffuzni tinglaş',
-                    child: IconButton.filledTonal(
-                      style: IconButton.styleFrom(
-                        minimumSize: const Size(48, 48),
-                        backgroundColor: AppColors.primaryTint(context),
-                      ),
-                      tooltip: isRu
-                          ? 'Прослушать произношение'
-                          : 'Talaffuzni tinglaş',
-                      onPressed: () => _playCardAudio(card),
-                      icon: Icon(
-                        Icons.volume_up_rounded,
-                        color: AppColors.primaryAccentOnSurface(context),
-                      ),
+                    onPressed: () => _playCardAudio(card),
+                    icon: Icon(
+                      Icons.volume_up_rounded,
+                      color: AppColors.primaryAccentOnSurface(context),
                     ),
                   ),
                 ],
@@ -769,7 +887,7 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
                     (isRu
                         ? 'Аудио недоступно.'
                         : 'Talaffuz audiosini ijro etib bölmadi.'),
-                style: GoogleFonts.plusJakartaSans(
+                style: AppTypography.ui(
                   fontSize: 12,
                   color: Theme.of(context).colorScheme.error,
                   fontWeight: FontWeight.w600,
@@ -791,68 +909,72 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
                 onPressed: _reveal,
               )
             else ...[
-              Container(
-                width: double.infinity,
-                padding: const EdgeInsets.all(14),
-                decoration: BoxDecoration(
-                  color: AppColors.subtleSurface(context),
-                  borderRadius: BorderRadius.circular(14),
-                  border: Border.all(color: AppColors.borderColor(context)),
-                ),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      answerHeading,
-                      style: GoogleFonts.plusJakartaSans(
-                        fontSize: 15,
-                        fontWeight: FontWeight.w800,
-                        color: AppColors.textPrimaryColor(context),
-                      ),
-                    ),
-                    if ((card.ipa != null && card.ipa!.trim().isNotEmpty) ||
-                        (card.ipaAmE != null &&
-                            card.ipaAmE!.trim().isNotEmpty)) ...[
-                      const SizedBox(height: 8),
-                      Wrap(
-                        spacing: 8,
-                        runSpacing: 6,
-                        children: [
-                          if (card.ipa != null && card.ipa!.trim().isNotEmpty)
-                            AppBadge(
-                              text: card.ipa!,
-                              variant: AppBadgeVariant.slate,
-                            ),
-                          if (card.ipaAmE != null &&
-                              card.ipaAmE!.trim().isNotEmpty &&
-                              card.ipaAmE!.trim() != card.ipa?.trim())
-                            AppBadge(
-                              text: card.ipaAmE!,
-                              variant: AppBadgeVariant.slate,
-                            ),
-                        ],
-                      ),
-                    ],
-                    const SizedBox(height: 10),
-                    Text(
-                      card.example,
-                      style: GoogleFonts.plusJakartaSans(
-                        fontSize: 13.5,
-                        fontWeight: FontWeight.w700,
-                        color: AppColors.primaryAccentOnSurface(context),
-                      ),
-                    ),
-                    if (exampleTranslation.trim().isNotEmpty) ...[
-                      const SizedBox(height: 4),
+              Semantics(
+                container: true,
+                liveRegion: true,
+                child: Container(
+                  width: double.infinity,
+                  padding: const EdgeInsets.all(14),
+                  decoration: BoxDecoration(
+                    color: AppColors.subtleSurface(context),
+                    borderRadius: BorderRadius.circular(14),
+                    border: Border.all(color: AppColors.borderColor(context)),
+                  ),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
                       Text(
-                        exampleTranslation,
-                        style: GoogleFonts.plusJakartaSans(
-                          fontSize: 12.5,
-                          color: AppColors.textMutedColor(context),
+                        answerHeading,
+                        style: AppTypography.ui(
+                          fontSize: 15,
+                          fontWeight: FontWeight.w800,
+                          color: AppColors.textPrimaryColor(context),
                         ),
                       ),
+                      if ((card.ipa != null && card.ipa!.trim().isNotEmpty) ||
+                          (card.ipaAmE != null &&
+                              card.ipaAmE!.trim().isNotEmpty)) ...[
+                        const SizedBox(height: 8),
+                        Wrap(
+                          spacing: 8,
+                          runSpacing: 6,
+                          children: [
+                            if (card.ipa != null && card.ipa!.trim().isNotEmpty)
+                              AppBadge(
+                                text: card.ipa!,
+                                variant: AppBadgeVariant.slate,
+                              ),
+                            if (card.ipaAmE != null &&
+                                card.ipaAmE!.trim().isNotEmpty &&
+                                card.ipaAmE!.trim() != card.ipa?.trim())
+                              AppBadge(
+                                text: card.ipaAmE!,
+                                variant: AppBadgeVariant.slate,
+                              ),
+                          ],
+                        ),
+                      ],
+                      const SizedBox(height: 10),
+                      Text(
+                        card.example,
+                        style: AppTypography.ui(
+                          fontSize: 13.5,
+                          fontWeight: FontWeight.w700,
+                          color: AppColors.primaryAccentOnSurface(context),
+                        ),
+                      ),
+                      if (exampleTranslation.trim().isNotEmpty) ...[
+                        const SizedBox(height: 4),
+                        Text(
+                          exampleTranslation,
+                          style: AppTypography.ui(
+                            fontSize: 12.5,
+                            color: AppColors.textMutedColor(context),
+                          ),
+                        ),
+                      ],
                     ],
-                  ],
+                  ),
                 ),
               ),
               const SizedBox(height: 14),

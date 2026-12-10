@@ -5,9 +5,13 @@ import { useCourseStore } from '@/app/store/useCourseStore';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
 import { resolveNextLearningLesson } from '@/app/router/lessonResolution';
+import { getLocalizedCourseTitle } from '@/domain/entities/Course';
+import { getLocalizedNodeDescription, getLocalizedNodeTitle } from '@/domain/entities/LearningPathNode';
+import { getLocalizedSkillDescription, getLocalizedSkillName } from '@/domain/entities/Skill';
 import { SkillScoringEngine } from '@/domain/personalization/SkillScoringEngine';
 import { AdaptiveCycleEngine } from '@/domain/personalization/AdaptiveCycleEngine';
 import { usesMathMastery } from '@/domain/personalization/learningStart';
+import { GetKnowledgeMapUseCase } from '@/domain/usecases/GetKnowledgeMapUseCase';
 import { Badge } from '@/presentation/components/Badge';
 import { Button } from '@/presentation/components/Button';
 import { Card } from '@/presentation/components/Card';
@@ -22,7 +26,7 @@ export function KnowledgeMapView({ onProceedToRoadmap, onStartPlacement, onChoos
   onChooseCourse: () => void;
   onStartLesson?: (lessonId: string) => void;
 }) {
-  const { t } = useTranslation();
+  const { t, language } = useTranslation();
   const course = useCourseStore((state) => state.activeCourse);
   const skills = useCourseStore((state) => state.activeCourseSkills);
   const profile = useLearnerStore((state) => state.profile);
@@ -36,24 +40,50 @@ export function KnowledgeMapView({ onProceedToRoadmap, onStartPlacement, onChoos
     }
   }, [courseId]);
 
-  const scores = courseId ? profile?.scoresByCourse[courseId] ?? {} : {};
+  const knowledgeMap = GetKnowledgeMapUseCase.buildKnowledgeMap({
+    courseId: courseId ?? '',
+    skills,
+    profile,
+  });
+  const scores = knowledgeMap.scores;
   const path = roadmap?.courseId === courseId ? roadmap : null;
   const mathPilot = usesMathMastery(courseId);
   const objectives = path?.nodes.filter((node) => node.mastery && !node.isOptional) ?? [];
   const entries = mathPilot ? objectives.map((node) => ({
-    id: node.id, name: node.title, description: node.description, node,
+    id: node.id,
+    name: getLocalizedNodeTitle(node, language),
+    description: getLocalizedNodeDescription(node, language),
+    node,
+    nodes: [node],
     score: node.mastery?.answered ? Math.round(100 * node.mastery.correct / node.mastery.answered) : undefined,
-  })) : skills.map((skill) => ({
-    ...skill, node: path?.nodes.find((item) => !item.isReinforcement && item.skillId === skill.id),
-    score: scores[skill.id]?.score,
-  }));
+    confidence: undefined,
+  })) : skills.map((skill) => {
+    const skillObj = scores[skill.id];
+    const resolvedConfidence = skillObj
+      ? (skillObj.confidence ?? SkillScoringEngine.computeConfidence(skillObj.attemptCount ?? 2))
+      : undefined;
+    const nodes = path?.nodes.filter((item) => !item.isReinforcement && item.skillId === skill.id) ?? [];
+    const primaryNode =
+      nodes.find((item) => item.id === path?.activeNodeId) ??
+      nodes.find((item) => item.status !== 'completed') ??
+      nodes[0];
+    return {
+      ...skill,
+      name: getLocalizedSkillName(skill, language),
+      description: getLocalizedSkillDescription(skill, language),
+      node: primaryNode,
+      nodes,
+      score: skillObj?.score,
+      confidence: resolvedConfidence,
+    };
+  });
   const evaluated = entries.filter((skill) => skill.score != null);
   const hasScores = evaluated.length > 0;
   const overall = mathPilot
     ? (objectives.length
       ? Math.round(100 * objectives.filter((node) => node.status === 'completed').length / objectives.length)
       : 0)
-    : SkillScoringEngine.computeOverallScore(scores);
+    : knowledgeMap.overallScore;
   const diagnosticScores = Object.values(scores);
   const hasDiagnosticScores = diagnosticScores.length > 0;
   const hasPilotAnswers = mathPilot && (path?.nodes ?? []).some((node) => (node.mastery?.answered ?? 0) > 0);
@@ -62,17 +92,21 @@ export function KnowledgeMapView({ onProceedToRoadmap, onStartPlacement, onChoos
   const diagnosticGaps = diagnosticScores
     .filter((item) => item.score < 100)
     .sort((a, b) => a.score - b.score || a.skillId.localeCompare(b.skillId));
-  const resolveSkillName = (skillId: string) =>
-    skills.find((item) => item.id === skillId)?.name
-    ?? path?.nodes.find((item) => item.skillId === skillId)?.title
-    ?? skillId;
+  const resolveSkillName = (skillId: string) => {
+    const matchedSkill = skills.find((item) => item.id === skillId);
+    if (matchedSkill) return getLocalizedSkillName(matchedSkill, language);
+    const matchedNode = path?.nodes.find((item) => item.skillId === skillId);
+    if (matchedNode) return getLocalizedNodeTitle(matchedNode, language);
+    return skillId;
+  };
   const nextLessonId = resolveNextLearningLesson(course, profile, path);
-  const effectiveness = mathPilot ? null : AdaptiveCycleEngine.measureEffectiveness({
+  const effectiveness = AdaptiveCycleEngine.measureEffectiveness({
     course,
     profile,
     skills,
     skillScores: scores,
     roadmap: path,
+    locale: language,
   });
   const weak = entries.filter((skill) => mathPilot
     ? skill.node?.status === 'reinforcement' || skill.node?.mastery?.reviewDue
@@ -82,13 +116,33 @@ export function KnowledgeMapView({ onProceedToRoadmap, onStartPlacement, onChoos
     <div className="learning-page space-y-6 sm:space-y-8">
       <PageHeader
         title={t('path.map')}
-        highlightWord="xaritasi"
-        eyebrow={course?.title ?? t('path.skills')}
+        highlightWord={language === 'ru' ? 'знаний' : 'xaritasi'}
+        eyebrow={course ? getLocalizedCourseTitle(course, language) : t('path.skills')}
         description={t('path.mapDescription')}
         action={
           <Button onClick={onProceedToRoadmap} rightIcon={<ArrowRight aria-hidden="true" className="size-4" />}>{t('path.path')}</Button>
         }
       />
+
+      <nav
+        aria-label={t('path.viewSwitcher')}
+        className="inline-flex w-full max-w-md rounded-2xl border border-hairline bg-paper p-1 shadow-2xs"
+      >
+        <button
+          type="button"
+          onClick={onProceedToRoadmap}
+          className="min-h-11 flex-1 cursor-pointer rounded-xl px-4 py-2 text-xs font-bold text-slatefine transition-colors hover:bg-sand hover:text-ink sm:text-sm"
+        >
+          {t('path.path')}
+        </button>
+        <button
+          type="button"
+          aria-current="page"
+          className="min-h-11 flex-1 cursor-pointer rounded-xl bg-[var(--cta-primary)] px-4 py-2 text-xs font-extrabold text-white shadow-xs transition-colors sm:text-sm"
+        >
+          {t('path.map')}
+        </button>
+      </nav>
       {!course ? (
         <Card className="space-y-4">
           <SectionState title={t('courses.chooseFirst')} />
@@ -199,14 +253,19 @@ export function KnowledgeMapView({ onProceedToRoadmap, onStartPlacement, onChoos
           {entries.length ? (
             <ol className="learning-timeline">
               {entries.map((skill, index) => {
-                const { node, score } = skill;
-                const isCompleted = node?.status === 'completed';
-                const isLocked = node?.status === 'locked';
+                const { node, nodes, score } = skill;
+                const totalNodesCount = nodes.length;
+                const completedNodesCount = nodes.filter((n) => n.status === 'completed').length;
+                const isCompleted = totalNodesCount > 0 && completedNodesCount === totalNodesCount;
+                const isLocked = totalNodesCount > 0 && nodes.every((n) => n.status === 'locked');
+                const isCurrent = nodes.some((n) => n.id === path?.activeNodeId);
                 const Icon = isLocked ? Lock : isCompleted ? Check : Compass;
+                const firstPendingNode = nodes.find((n) => n.status !== 'completed') ?? nodes[0];
                 const prerequisites =
-                  node?.prerequisites.flatMap((id) => {
+                  firstPendingNode?.prerequisites.flatMap((id) => {
                     const item = path?.nodes.find((candidate) => candidate.id === id);
-                    return item ? [item.title] : [];
+                    if (!item || (!mathPilot && item.skillId === skill.id)) return [];
+                    return [getLocalizedNodeTitle(item, language)];
                   }) ?? [];
 
                 return (
@@ -219,10 +278,10 @@ export function KnowledgeMapView({ onProceedToRoadmap, onStartPlacement, onChoos
                           className={
                             'grid size-11 shrink-0 place-items-center rounded-2xl ' +
                             (isCompleted
-                              ? 'bg-emerald-50 text-mint'
+                              ? 'bg-[var(--status-emerald-bg)] text-[var(--status-emerald-fg)]'
                               : isLocked
-                              ? 'bg-slate-100 text-slatefine'
-                              : 'bg-indigo-50 text-brand')
+                              ? 'bg-sand text-slatefine'
+                              : 'bg-[var(--status-blue-bg)] text-[var(--status-blue-fg)]')
                           }
                         >
                           <Icon aria-hidden="true" className="size-5" />
@@ -231,11 +290,15 @@ export function KnowledgeMapView({ onProceedToRoadmap, onStartPlacement, onChoos
                           variant={isCompleted ? 'emerald' : isLocked ? 'slate' : 'indigo'}
                           size="sm"
                         >
-                          {index + 1}{t('path.topicNumber')}{' '}{isCompleted
-                            ? ' · ' + t(node.mastery ? 'path.mastered' : 'path.completed')
+                          {index + 1}{t('path.topicNumber')}
+                          {totalNodesCount > 1
+                            ? ' · ' + t('knowledgeMap.nodesCompleted', { done: completedNodesCount, total: totalNodesCount })
+                            : ''}
+                          {isCompleted
+                            ? ' · ' + t(node?.mastery ? 'path.mastered' : 'path.completed')
                             : isLocked
                             ? ' · ' + t('path.locked')
-                            : node && node.id === path?.activeNodeId
+                            : isCurrent
                             ? ' · ' + t('path.currentTopic')
                             : ''}
                         </Badge>
@@ -245,23 +308,42 @@ export function KnowledgeMapView({ onProceedToRoadmap, onStartPlacement, onChoos
                       <div className="min-w-0 space-y-2">
                         <div className="flex flex-wrap items-center justify-between gap-2">
                           <h3 className="heading break-words text-lg font-extrabold">{skill.name}</h3>
-                          {effectiveness && score != null && (() => {
-                            const delta = effectiveness.skillDeltas.find((d) => d.skillId === skill.id);
-                            if (!delta) return null;
-                            const gapLabel = delta.status === 'gap_detected'
-                              ? t('adaptive.gapStatusDetected')
-                              : delta.status === 'closed_gap'
-                              ? t('adaptive.gapStatusClosed')
-                              : delta.status === 'mastered'
-                              ? t('adaptive.gapStatusMastered')
-                              : t('adaptive.gapStatusReinforcing');
-                            const variant = delta.status === 'gap_detected'
-                              ? 'rose'
-                              : delta.status === 'closed_gap' || delta.status === 'mastered'
-                              ? 'emerald'
-                              : 'amber';
-                            return <Badge variant={variant} size="sm">{gapLabel}</Badge>;
-                          })()}
+                          <div className="flex flex-wrap items-center gap-1.5">
+                            {!mathPilot && skill.confidence && (
+                              <Badge
+                                variant={skill.confidence === 'high' ? 'emerald' : skill.confidence === 'medium' ? 'indigo' : 'slate'}
+                                size="sm"
+                                data-confidence={skill.confidence}
+                              >
+                                {t(
+                                  skill.confidence === 'high'
+                                    ? 'path.confidenceHigh'
+                                    : skill.confidence === 'medium'
+                                      ? 'path.confidenceMedium'
+                                      : 'path.confidenceLow'
+                                )}
+                              </Badge>
+                            )}
+                            {effectiveness && score != null && (() => {
+                              const delta = effectiveness.skillDeltas.find(
+                                (d) => d.skillId === skill.id || (skill.node && d.skillId === skill.node.skillId)
+                              );
+                              if (!delta) return null;
+                              const gapLabel = delta.status === 'gap_detected'
+                                ? t('adaptive.gapStatusDetected')
+                                : delta.status === 'closed_gap'
+                                ? t('adaptive.gapStatusClosed')
+                                : delta.status === 'mastered'
+                                ? t('adaptive.gapStatusMastered')
+                                : t('adaptive.gapStatusReinforcing');
+                              const variant = delta.status === 'gap_detected'
+                                ? 'rose'
+                                : delta.status === 'closed_gap' || delta.status === 'mastered'
+                                ? 'emerald'
+                                : 'amber';
+                              return <Badge variant={variant} size="sm">{gapLabel}</Badge>;
+                            })()}
+                          </div>
                         </div>
                         <p className="text-sm text-slatefine">{skill.description}</p>
                         <div className="space-y-1.5 pt-2">

@@ -1,10 +1,12 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../app/providers.dart';
 import '../../core/auth/auth_error_message.dart';
-import '../../core/config/supabase_config.dart';
+import '../../core/errors/app_logger.dart';
 import '../../core/l10n/app_strings.dart';
 import '../../core/theme/app_semantic_colors.dart';
 import '../../core/theme/app_typography.dart';
@@ -24,6 +26,7 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
   final _scrollController = ScrollController();
   final _errorKey = GlobalKey();
   final _firstNameController = TextEditingController();
+  final _lastNameController = TextEditingController();
   final _emailController = TextEditingController();
   final _passwordController = TextEditingController();
   final _confirmPasswordController = TextEditingController();
@@ -31,6 +34,12 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
   bool _passwordVisible = false;
   bool _confirmVisible = false;
   String? _errorMsg;
+  String? _pendingConfirmationEmail;
+  Timer? _cooldownTimer;
+  int _resendCooldownSeconds = 0;
+  bool _isResending = false;
+  String? _resendFeedback;
+  bool _resendFeedbackIsError = false;
 
   static AppStrings _resolveStrings(BuildContext context) {
     final localized = Localizations.of<AppStrings>(context, AppStrings);
@@ -45,8 +54,10 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
 
   @override
   void dispose() {
+    _cooldownTimer?.cancel();
     _scrollController.dispose();
     _firstNameController.dispose();
+    _lastNameController.dispose();
     _emailController.dispose();
     _passwordController.dispose();
     _confirmPasswordController.dispose();
@@ -57,27 +68,87 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
     setState(() => _errorMsg = message);
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (!mounted) return;
+      final disableAnimations =
+          MediaQuery.maybeDisableAnimationsOf(context) ?? false;
       final errCtx = _errorKey.currentContext;
       if (errCtx != null) {
         Scrollable.ensureVisible(
           errCtx,
-          duration: const Duration(milliseconds: 250),
+          duration: disableAnimations
+              ? Duration.zero
+              : const Duration(milliseconds: 250),
           curve: Curves.easeOut,
           alignment: 0.1,
         );
       } else if (_scrollController.hasClients) {
-        _scrollController.animateTo(
-          0,
-          duration: const Duration(milliseconds: 250),
-          curve: Curves.easeOut,
-        );
+        if (disableAnimations) {
+          _scrollController.jumpTo(0);
+        } else {
+          _scrollController.animateTo(
+            0,
+            duration: const Duration(milliseconds: 250),
+            curve: Curves.easeOut,
+          );
+        }
       }
     });
+  }
+
+  void _startResendCooldown() {
+    _cooldownTimer?.cancel();
+    setState(() => _resendCooldownSeconds = 60);
+    _cooldownTimer = Timer.periodic(const Duration(seconds: 1), (timer) {
+      if (!mounted) {
+        timer.cancel();
+        return;
+      }
+      if (_resendCooldownSeconds <= 1) {
+        timer.cancel();
+        setState(() => _resendCooldownSeconds = 0);
+      } else {
+        setState(() => _resendCooldownSeconds -= 1);
+      }
+    });
+  }
+
+  Future<void> _handleResendConfirmation() async {
+    final email = _pendingConfirmationEmail;
+    if (email == null ||
+        email.isEmpty ||
+        _isResending ||
+        _resendCooldownSeconds > 0) {
+      return;
+    }
+    final s = _resolveStrings(context);
+    final authRepo = resolveAuthRepository(context);
+    setState(() {
+      _isResending = true;
+      _resendFeedback = null;
+      _resendFeedbackIsError = false;
+    });
+    try {
+      await authRepo.resendConfirmation(email);
+      if (!mounted) return;
+      _startResendCooldown();
+      setState(() {
+        _isResending = false;
+        _resendFeedback = s.resendAccepted;
+        _resendFeedbackIsError = false;
+      });
+    } catch (_) {
+      if (!mounted) return;
+      setState(() {
+        _isResending = false;
+        _resendFeedback = s.resendFailedError;
+        _resendFeedbackIsError = true;
+      });
+    }
   }
 
   Future<void> _handleRegister() async {
     final s = _resolveStrings(context);
     final firstName = _firstNameController.text.trim();
+    final lastName = _lastNameController.text.trim();
     final email = _emailController.text.trim();
     final password = _passwordController.text;
     final confirm = _confirmPasswordController.text;
@@ -92,8 +163,8 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
       return;
     }
 
-    if (password.length < 6) {
-      _setError(s.shortPassword6Error);
+    if (password.trim().length < 8) {
+      _setError(s.shortPassword8Error);
       return;
     }
 
@@ -102,14 +173,18 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
       return;
     }
 
-    final client = SupabaseConfig.client;
-    if (client == null) {
-      _setError(
-        SupabaseConfig.hasRemoteConfiguration
-            ? s.authServiceUnavailable
-            : s.demoNoRegisterError,
-      );
-      return;
+    final authRepo = resolveAuthRepository(context);
+    if (!authRepo.isClientAvailable) {
+      final ready = await authRepo.ensureReady();
+      if (!mounted) return;
+      if (!ready) {
+        _setError(
+          authRepo.hasRemoteConfiguration
+              ? s.authServiceUnavailable
+              : s.demoNoRegisterError,
+        );
+        return;
+      }
     }
 
     final container = ProviderScope.containerOf(context, listen: false);
@@ -119,33 +194,44 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
     });
 
     try {
-      final res = await client.auth.signUp(
+      final res = await authRepo.signUp(
         email: email,
         password: password,
-        data: {'first_name': firstName},
+        firstName: firstName,
+        lastName: lastName,
       );
 
-      if (res.session == null) {
+      if (!res.hasActiveSession) {
         if (!mounted) return;
-        setState(() => _isLoading = false);
-        ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(content: Text(s.registerEmailConfirmNotice)),
-        );
-        context.go('/login');
+        setState(() {
+          _isLoading = false;
+          _pendingConfirmationEmail = email;
+          _resendFeedback = null;
+          _resendFeedbackIsError = false;
+        });
         return;
       }
 
+      container.invalidate(authSessionUserIdProvider);
+      container.invalidate(authRepositoryProvider);
+      container.invalidate(dailyActivityProvider);
+      container.invalidate(knowledgeMapProvider);
       container.invalidate(courseStateNotifierProvider);
       container.invalidate(roadmapStateNotifierProvider);
       container.invalidate(placementStateNotifierProvider);
       container.invalidate(lessonSessionNotifierProvider);
       await container.read(learnerStateNotifierProvider.notifier).loadProfile();
+      final learnerState = container.read(learnerStateNotifierProvider);
+      if (learnerState.hasError) {
+        throw learnerState.error!;
+      }
 
       if (mounted) {
         setState(() => _isLoading = false);
         context.go('/courses');
       }
-    } catch (e) {
+    } catch (e, stackTrace) {
+      AppLogger.warn('RegisterScreen', 'Registration failed', e, stackTrace);
       if (mounted) {
         setState(() => _isLoading = false);
         _setError(authErrorMessage(e, strings: s));
@@ -170,7 +256,7 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
         ),
         leading: IconButton(
           tooltip: s.back,
-          constraints: const BoxConstraints(minWidth: 44, minHeight: 44),
+          constraints: const BoxConstraints(minWidth: 48, minHeight: 48),
           icon: const Icon(Icons.arrow_back_rounded),
           onPressed: () {
             if (context.canPop()) {
@@ -194,14 +280,17 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
                 children: [
                   const Center(child: BilimYolLogo(size: 38)),
                   const SizedBox(height: 16),
-                  Text(
-                    s.registerHeading,
-                    textAlign: TextAlign.center,
-                    style: AppTypography.ui(
-                      fontSize: 22,
-                      fontWeight: FontWeight.w800,
-                      color: c.ink,
-                      letterSpacing: -0.3,
+                  Semantics(
+                    header: true,
+                    child: Text(
+                      s.registerHeading,
+                      textAlign: TextAlign.center,
+                      style: AppTypography.ui(
+                        fontSize: 22,
+                        fontWeight: FontWeight.w800,
+                        color: c.ink,
+                        letterSpacing: -0.3,
+                      ),
                     ),
                   ),
                   const SizedBox(height: 18),
@@ -209,60 +298,149 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
                   AppCard(
                     borderRadius: 24,
                     padding: const EdgeInsets.all(20),
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.stretch,
-                      children: [
-                        if (_errorMsg != null) ...[
-                          KeyedSubtree(
-                            key: _errorKey,
-                            child: AuthErrorBanner(message: _errorMsg!),
-                          ),
-                          const SizedBox(height: 16),
-                        ],
+                    child: _pendingConfirmationEmail != null
+                        ? Column(
+                            crossAxisAlignment: CrossAxisAlignment.stretch,
+                            children: [
+                              Container(
+                                padding: const EdgeInsets.all(14),
+                                decoration: BoxDecoration(
+                                  color: c.successSoft,
+                                  borderRadius: BorderRadius.circular(14),
+                                  border: Border.all(
+                                    color: c.success.withValues(alpha: 0.3),
+                                  ),
+                                ),
+                                child: Row(
+                                  children: [
+                                    Icon(
+                                      Icons.mark_email_read_outlined,
+                                      color: c.successText,
+                                    ),
+                                    const SizedBox(width: 10),
+                                    Expanded(
+                                      child: Text(
+                                        _pendingConfirmationEmail!,
+                                        style: AppTypography.ui(
+                                          fontSize: 13.5,
+                                          fontWeight: FontWeight.w700,
+                                          color: c.ink,
+                                        ),
+                                      ),
+                                    ),
+                                  ],
+                                ),
+                              ),
+                              const SizedBox(height: 14),
+                              Text(
+                                s.registerEmailConfirmNotice,
+                                style: AppTypography.ui(
+                                  fontSize: 14,
+                                  color: c.ink,
+                                ),
+                              ),
+                              if (_resendFeedback != null) ...[
+                                const SizedBox(height: 12),
+                                if (_resendFeedbackIsError)
+                                  AuthErrorBanner(message: _resendFeedback!)
+                                else
+                                  Semantics(
+                                    container: true,
+                                    liveRegion: true,
+                                    child: Text(
+                                      _resendFeedback!,
+                                      style: AppTypography.ui(
+                                        fontSize: 13,
+                                        fontWeight: FontWeight.w600,
+                                        color: c.successText,
+                                      ),
+                                    ),
+                                  ),
+                              ],
+                              const SizedBox(height: 16),
+                              AppButton(
+                                text: _resendCooldownSeconds > 0
+                                    ? s.resendCountdown(_resendCooldownSeconds)
+                                    : s.resendConfirmationAction,
+                                isFullWidth: true,
+                                variant: AppButtonVariant.outline,
+                                isLoading: _isResending,
+                                onPressed: (_isResending ||
+                                        _resendCooldownSeconds > 0)
+                                    ? null
+                                    : _handleResendConfirmation,
+                              ),
+                              const SizedBox(height: 10),
+                              AppButton(
+                                text: s.backToLoginAction,
+                                isFullWidth: true,
+                                onPressed: () => context.go('/login'),
+                              ),
+                            ],
+                          )
+                        : Column(
+                            crossAxisAlignment: CrossAxisAlignment.stretch,
+                            children: [
+                              if (_errorMsg != null) ...[
+                                KeyedSubtree(
+                                  key: _errorKey,
+                                  child: AuthErrorBanner(message: _errorMsg!),
+                                ),
+                                const SizedBox(height: 16),
+                              ],
 
-                        Text(
-                          s.firstNameLabel,
-                          style: AppTypography.ui(
-                            fontSize: 12,
-                            fontWeight: FontWeight.w700,
-                            color: c.graphite,
-                          ),
-                        ),
-                        const SizedBox(height: 6),
-                        TextField(
-                          controller: _firstNameController,
-                          textInputAction: TextInputAction.next,
-                          autofillHints: const [AutofillHints.givenName],
-                          onChanged: (_) {
-                            if (_errorMsg != null) {
-                              setState(() => _errorMsg = null);
-                            }
-                          },
-                          style: AppTypography.ui(
-                            fontSize: 14,
-                            fontWeight: FontWeight.w600,
-                            color: c.ink,
-                          ),
-                          decoration: InputDecoration(
-                            hintText: s.firstNameHint,
-                            prefixIcon: Icon(
-                              Icons.person_outline_rounded,
-                              size: 18,
-                              color: c.brand,
-                            ),
-                          ),
-                        ),
-                        const SizedBox(height: 14),
+                              TextField(
+                                controller: _firstNameController,
+                                textInputAction: TextInputAction.next,
+                                autofillHints: const [AutofillHints.givenName],
+                                onChanged: (_) {
+                                  if (_errorMsg != null) {
+                                    setState(() => _errorMsg = null);
+                                  }
+                                },
+                                style: AppTypography.ui(
+                                  fontSize: 14,
+                                  fontWeight: FontWeight.w600,
+                                  color: c.ink,
+                                ),
+                                decoration: InputDecoration(
+                                  labelText: s.firstNameLabel,
+                                  hintText: s.firstNameHint,
+                                  prefixIcon: Icon(
+                                    Icons.person_outline_rounded,
+                                    size: 18,
+                                    color: c.brand,
+                                  ),
+                                ),
+                              ),
+                              const SizedBox(height: 14),
 
-                        Text(
-                          s.registerEmailLabel,
-                          style: AppTypography.ui(
-                            fontSize: 12,
-                            fontWeight: FontWeight.w700,
-                            color: c.graphite,
-                          ),
-                        ),
-                        const SizedBox(height: 6),
+                              TextField(
+                                controller: _lastNameController,
+                                textInputAction: TextInputAction.next,
+                                autofillHints: const [AutofillHints.familyName],
+                                onChanged: (_) {
+                                  if (_errorMsg != null) {
+                                    setState(() => _errorMsg = null);
+                                  }
+                                },
+                                style: AppTypography.ui(
+                                  fontSize: 14,
+                                  fontWeight: FontWeight.w600,
+                                  color: c.ink,
+                                ),
+                                decoration: InputDecoration(
+                                  labelText: s.lastNameLabel,
+                                  hintText: s.lastNameHint,
+                                  prefixIcon: Icon(
+                                    Icons.badge_outlined,
+                                    size: 18,
+                                    color: c.brand,
+                                  ),
+                                ),
+                              ),
+                              const SizedBox(height: 14),
+
                         TextField(
                           controller: _emailController,
                           keyboardType: TextInputType.emailAddress,
@@ -279,6 +457,7 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
                             color: c.ink,
                           ),
                           decoration: InputDecoration(
+                            labelText: s.registerEmailLabel,
                             hintText: s.emailHint,
                             prefixIcon: Icon(
                               Icons.mail_outline_rounded,
@@ -289,15 +468,6 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
                         ),
                         const SizedBox(height: 14),
 
-                        Text(
-                          s.registerPasswordLabel,
-                          style: AppTypography.ui(
-                            fontSize: 12,
-                            fontWeight: FontWeight.w700,
-                            color: c.graphite,
-                          ),
-                        ),
-                        const SizedBox(height: 6),
                         TextField(
                           controller: _passwordController,
                           obscureText: !_passwordVisible,
@@ -314,7 +484,8 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
                             color: c.ink,
                           ),
                           decoration: InputDecoration(
-                            hintText: s.passwordMin6Hint,
+                            labelText: s.registerPasswordLabel,
+                            hintText: s.passwordMin8Hint,
                             prefixIcon: Icon(
                               Icons.lock_outline_rounded,
                               size: 18,
@@ -325,8 +496,8 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
                                   ? s.passwordHideTooltip
                                   : s.passwordShowTooltip,
                               constraints: const BoxConstraints(
-                                minWidth: 44,
-                                minHeight: 44,
+                                minWidth: 48,
+                                minHeight: 48,
                               ),
                               onPressed: () => setState(
                                 () => _passwordVisible = !_passwordVisible,
@@ -342,15 +513,6 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
                         ),
                         const SizedBox(height: 14),
 
-                        Text(
-                          s.confirmPasswordLabel,
-                          style: AppTypography.ui(
-                            fontSize: 12,
-                            fontWeight: FontWeight.w700,
-                            color: c.graphite,
-                          ),
-                        ),
-                        const SizedBox(height: 6),
                         TextField(
                           controller: _confirmPasswordController,
                           obscureText: !_confirmVisible,
@@ -370,7 +532,8 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
                             color: c.ink,
                           ),
                           decoration: InputDecoration(
-                            hintText: s.confirmPasswordHint,
+                            labelText: s.confirmPasswordLabel,
+                            hintText: s.isRu ? null : s.confirmPasswordHint,
                             prefixIcon: Icon(
                               Icons.lock_outline_rounded,
                               size: 18,
@@ -381,8 +544,8 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
                                   ? s.passwordHideTooltip
                                   : s.passwordShowTooltip,
                               constraints: const BoxConstraints(
-                                minWidth: 44,
-                                minHeight: 44,
+                                minWidth: 48,
+                                minHeight: 48,
                               ),
                               onPressed: () => setState(
                                 () => _confirmVisible = !_confirmVisible,
@@ -433,7 +596,8 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
                                 }
                               },
                               style: TextButton.styleFrom(
-                                minimumSize: const Size(44, 44),
+                                minimumSize: const Size(48, 48),
+                                tapTargetSize: MaterialTapTargetSize.padded,
                                 foregroundColor: c.brand,
                               ),
                               child: Text(

@@ -4,10 +4,40 @@ import '../l10n/app_strings.dart';
 import '../theme/app_semantic_colors.dart';
 import '../theme/app_typography.dart';
 
+/// Marks widgets rendered inside the persistent `StatefulShellRoute.indexedStack`
+/// shell so individual tab screens omit duplicate inner bottom bars while
+/// standalone widget tests continue rendering their own [BilimYolBottomNav].
+class BilimYolShellScope extends InheritedWidget {
+  final int currentIndex;
+  final ValueChanged<int> onSelectTab;
+
+  const BilimYolShellScope({
+    super.key,
+    required this.currentIndex,
+    required this.onSelectTab,
+    required super.child,
+  });
+
+  static BilimYolShellScope? maybeOf(BuildContext context) {
+    return context.dependOnInheritedWidgetOfExactType<BilimYolShellScope>();
+  }
+
+  static bool isInShell(BuildContext context) => maybeOf(context) != null;
+
+  @override
+  bool updateShouldNotify(BilimYolShellScope oldWidget) =>
+      oldWidget.currentIndex != currentIndex;
+}
+
 class BilimYolBottomNav extends StatelessWidget {
   final int currentIndex;
+  final ValueChanged<int>? onTapIndex;
 
-  const BilimYolBottomNav({super.key, required this.currentIndex});
+  const BilimYolBottomNav({
+    super.key,
+    required this.currentIndex,
+    this.onTapIndex,
+  });
 
   static AppStrings _resolveStrings(BuildContext context) {
     final localized = Localizations.of<AppStrings>(context, AppStrings);
@@ -24,8 +54,10 @@ class BilimYolBottomNav extends StatelessWidget {
   Widget build(BuildContext context) {
     final c = AppSemanticColors.of(context);
     final s = _resolveStrings(context);
+    final shellScope = BilimYolShellScope.maybeOf(context);
     final disableAnimations =
         MediaQuery.maybeDisableAnimationsOf(context) ?? false;
+    final isLargeText = MediaQuery.textScalerOf(context).scale(1.0) > 1.35;
     final items = [
       _NavItem(
         icon: Icons.home_rounded,
@@ -80,7 +112,10 @@ class BilimYolBottomNav extends StatelessWidget {
                   button: true,
                   child: InkWell(
                     onTap: () {
-                      if (!isSelected) {
+                      final tapHandler = onTapIndex ?? shellScope?.onSelectTab;
+                      if (tapHandler != null) {
+                        tapHandler(index);
+                      } else if (!isSelected) {
                         context.go(item.route);
                       }
                     },
@@ -91,9 +126,9 @@ class BilimYolBottomNav extends StatelessWidget {
                           : const Duration(milliseconds: 200),
                       constraints: const BoxConstraints(minHeight: 48),
                       margin: const EdgeInsets.symmetric(horizontal: 2),
-                      padding: const EdgeInsets.symmetric(
+                      padding: EdgeInsets.symmetric(
                         horizontal: 2,
-                        vertical: 6,
+                        vertical: isLargeText ? 4 : 6,
                       ),
                       decoration: BoxDecoration(
                         color: isSelected ? c.brandSoft : Colors.transparent,
@@ -101,6 +136,7 @@ class BilimYolBottomNav extends StatelessWidget {
                       ),
                       child: Column(
                         mainAxisSize: MainAxisSize.min,
+                        mainAxisAlignment: MainAxisAlignment.center,
                         children: [
                           Icon(
                             item.icon,
@@ -108,19 +144,17 @@ class BilimYolBottomNav extends StatelessWidget {
                             color: isSelected ? c.brand : c.slatefine,
                           ),
                           const SizedBox(height: 3),
-                          FittedBox(
-                            fit: BoxFit.scaleDown,
-                            child: Text(
-                              item.label,
-                              maxLines: 1,
-                              overflow: TextOverflow.ellipsis,
-                              style: AppTypography.ui(
-                                fontSize: 10,
-                                fontWeight: isSelected
-                                    ? FontWeight.w800
-                                    : FontWeight.w600,
-                                color: isSelected ? c.brand : c.slatefine,
-                              ),
+                          Text(
+                            item.label,
+                            textAlign: TextAlign.center,
+                            maxLines: isLargeText ? 2 : 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: AppTypography.ui(
+                              fontSize: 10,
+                              fontWeight: isSelected
+                                  ? FontWeight.w800
+                                  : FontWeight.w600,
+                              color: isSelected ? c.brand : c.slatefine,
                             ),
                           ),
                         ],

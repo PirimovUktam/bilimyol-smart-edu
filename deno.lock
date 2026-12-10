@@ -19,6 +19,8 @@
       "dependencies": [
         "npm:@supabase/supabase-js@^2.112.3",
         "npm:@tailwindcss/vite@^4.3.3",
+        "npm:@testing-library/jest-dom@^7.0.1",
+        "npm:@testing-library/react@^16.3.3",
         "npm:@types/canvas-confetti@^1.9.0",
         "npm:@types/node@^24.13.3",
         "npm:@types/react-dom@^19.2.3",
@@ -28,6 +30,7 @@
         "npm:canvas-confetti@^1.9.4",
         "npm:clsx@^2.1.1",
         "npm:framer-motion@^13.1.0",
+        "npm:jsdom@^29.1.1",
         "npm:katex@0.19.1",
         "npm:lucide-react@^1.31.0",
         "npm:oxlint@^1.75.0",

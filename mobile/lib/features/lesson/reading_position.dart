@@ -12,18 +12,36 @@ class LessonReadingPositionStore {
   static String tupleKey(String accountId, String courseId, String lessonId) =>
       'bilimyol-reading:${jsonEncode([accountId, courseId, lessonId])}';
 
-  static int maxSafeStepIndex(Lesson lesson) {
+  static int maxSafeStepIndex(
+    Lesson lesson, {
+    Set<String> passedQuestionIds = const {},
+  }) {
     if (lesson.steps.isEmpty) return 0;
-    final firstExercise = lesson.steps.indexWhere(
-      (step) => step.type == LessonStepType.interactiveQuestion,
-    );
-    if (firstExercise >= 0) return firstExercise;
+    final firstUnansweredExercise = lesson.steps.indexWhere((step) {
+      final hasExercise =
+          step.type == LessonStepType.interactiveQuestion ||
+          step.interactiveQuestion != null;
+      if (!hasExercise) return false;
+      final qId = step.interactiveQuestion?.id;
+      if (qId != null && passedQuestionIds.contains(qId)) {
+        return false;
+      }
+      return true;
+    });
+    if (firstUnansweredExercise >= 0) return firstUnansweredExercise;
     return lesson.steps.length - 1;
   }
 
-  static int clampStepIndex(Lesson lesson, int? rawIndex) {
+  static int clampStepIndex(
+    Lesson lesson,
+    int? rawIndex, {
+    Set<String> passedQuestionIds = const {},
+  }) {
     if (rawIndex == null || lesson.steps.isEmpty) return 0;
-    final maxSafe = maxSafeStepIndex(lesson);
+    final maxSafe = maxSafeStepIndex(
+      lesson,
+      passedQuestionIds: passedQuestionIds,
+    );
     if (rawIndex < 0) return 0;
     if (rawIndex > maxSafe) return maxSafe;
     return rawIndex;
@@ -43,28 +61,34 @@ class LessonReadingPositionStore {
     Future<SharedPreferences> Function()? provider,
   ]) async {
     try {
-      final getInstance = provider ?? SharedPreferences.getInstance;
-      final future = getInstance();
       if (provider == null && _isWidgetTestBinding()) {
         SharedPreferences? resolved;
         var done = false;
-        unawaited(
-          future.then(
-            (prefs) {
-              resolved = prefs;
-              done = true;
-            },
-            onError: (_, _) {
-              done = true;
-            },
-          ),
+        runZonedGuarded(
+          () {
+            unawaited(
+              SharedPreferences.getInstance().then(
+                (prefs) {
+                  resolved = prefs;
+                  done = true;
+                },
+                onError: (Object _, StackTrace _) {
+                  done = true;
+                },
+              ),
+            );
+          },
+          (Object _, StackTrace _) {
+            done = true;
+          },
         );
         for (var i = 0; i < 32 && !done; i++) {
           await Future<void>.microtask(() {});
         }
         return done ? resolved : null;
       }
-      return await future;
+      final getInstance = provider ?? SharedPreferences.getInstance;
+      return await getInstance();
     } catch (_) {
       return null;
     }
@@ -77,25 +101,28 @@ class LessonReadingPositionStore {
     return int.tryParse(raw.toString().trim());
   }
 
+  static String _storageKey(Lesson lesson, {String? accountId}) {
+    if (accountId != null && accountId.isNotEmpty) {
+      return tupleKey(accountId, lesson.courseId, lesson.id);
+    }
+    return primaryKey(lesson.id);
+  }
+
   static Future<int> readStepIndex(
     Lesson lesson, {
     String? accountId,
+    Set<String> passedQuestionIds = const {},
     Future<SharedPreferences> Function()? preferencesProvider,
   }) async {
     final prefs = await getPrefsSafe(preferencesProvider);
     if (prefs == null) return 0;
-    final primary = _readInt(prefs, primaryKey(lesson.id));
-    if (primary != null) {
-      return clampStepIndex(lesson, primary);
-    }
-    if (accountId != null && accountId.isNotEmpty) {
-      final tupleVal = _readInt(
-        prefs,
-        tupleKey(accountId, lesson.courseId, lesson.id),
+    final stored = _readInt(prefs, _storageKey(lesson, accountId: accountId));
+    if (stored != null) {
+      return clampStepIndex(
+        lesson,
+        stored,
+        passedQuestionIds: passedQuestionIds,
       );
-      if (tupleVal != null) {
-        return clampStepIndex(lesson, tupleVal);
-      }
     }
     return 0;
   }
@@ -104,19 +131,21 @@ class LessonReadingPositionStore {
     Lesson lesson,
     int stepIndex, {
     String? accountId,
+    Set<String> passedQuestionIds = const {},
     Future<SharedPreferences> Function()? preferencesProvider,
   }) async {
     final prefs = await getPrefsSafe(preferencesProvider);
     if (prefs == null) return;
-    final clamped = clampStepIndex(lesson, stepIndex);
+    final clamped = clampStepIndex(
+      lesson,
+      stepIndex,
+      passedQuestionIds: passedQuestionIds,
+    );
     try {
-      await prefs.setString(primaryKey(lesson.id), clamped.toString());
-      if (accountId != null && accountId.isNotEmpty) {
-        await prefs.setString(
-          tupleKey(accountId, lesson.courseId, lesson.id),
-          clamped.toString(),
-        );
-      }
+      await prefs.setString(
+        _storageKey(lesson, accountId: accountId),
+        clamped.toString(),
+      );
     } catch (_) {
       // Best-effort reading checkpoint persistence.
     }
@@ -130,10 +159,7 @@ class LessonReadingPositionStore {
     final prefs = await getPrefsSafe(preferencesProvider);
     if (prefs == null) return;
     try {
-      await prefs.remove(primaryKey(lesson.id));
-      if (accountId != null && accountId.isNotEmpty) {
-        await prefs.remove(tupleKey(accountId, lesson.courseId, lesson.id));
-      }
+      await prefs.remove(_storageKey(lesson, accountId: accountId));
     } catch (_) {
       // Best-effort cleanup.
     }

@@ -10,10 +10,31 @@ lerna-debug.log*
 node_modules
 dist
 dist-ssr
+
+# Environment & local secrets (negations MUST follow .env* so templates stay tracked)
 *.local
 .env
 .env.*
+.env*
 !.env.example
+!**/.env.example
+
+# Supabase CLI local state & JWT signing keys
+.supabase/
+**/.supabase/
+signing_keys.json
+**/signing_keys.json
+
+# Cryptographic keys, certificates & mobile release signing keystores
+*.pem
+*.key
+*.p12
+*.p8
+*.mobileprovision
+*.jks
+*.keystore
+key.properties
+**/key.properties
 
 # Editor directories and files
 .vscode/*
@@ -28,9 +49,13 @@ dist-ssr
 *.sln
 *.sw?
 .vercel
-.env*
 .opencode/
 public/videos/*audio_temp/
 public/videos/temp_frames/
 dist-e2e
 dist-pilot-e2e
+# Every E2E harness builds into its own throwaway dist-* folder and writes
+# logs/screenshots/coverage under artifacts/ (uploaded by CI on failure).
+dist-*/
+artifacts/
+coverage/

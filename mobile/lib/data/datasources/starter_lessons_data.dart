@@ -8,53 +8,100 @@ final starterLessons = <String, Lesson>{
     courseId: 'course_math_01',
     skillId: 'skill_math_algebra',
     title: 'Qöşiş va ayirişdan boşlaymiz',
+    titleRu: 'Начинаем со сложения и вычитания',
     estimatedMinutes: 5,
-    summary:
-        'Qöşiş ikki guruhni birlaştiradi. Ayiriş guruhdan bir qismini olib taşlaydi.',
+    summary: 'Qöşiş ikki guruhni birlaştiradi. Ayiriş guruhdan bir qismini olib taşlaydi.',
+    summaryRu: 'Сложение объединяет две группы предметов. Вычитание убирает часть предметов из группы.',
     steps: [
-      LessonStep(
+      const LessonStep(
         id: 'lesson_math_starter_read',
         stepNumber: 1,
         type: LessonStepType.concept,
         title: 'Asosiy tuşunça',
-        content:
-            'Qöşiş ikki guruhni birlaştiradi. Ayiriş guruhdan bir qismini olib taşlaydi.',
+        titleRu: 'Основное правило',
+        content: 'Qöşiş ikki guruhni birlaştiradi. Ayiriş guruhdan bir qismini olib taşlaydi.',
+        contentRu: 'Сложение объединяет две группы предметов. Вычитание забирает часть предметов из общей группы.',
       ),
-      LessonStep(
+      const LessonStep(
         id: 'lesson_math_starter_example',
         stepNumber: 2,
         type: LessonStepType.visualExample,
         title: 'Birga misol köramiz',
-        content:
-            'Sizda 3 ta olma bor. Yana 2 ta olma olsangiz, jami 5 ta böladi. Yozilişi 3 + 2 = 5. Jami 5 tadan 2 tasini bersangiz, 5 − 2 = 3 ta qoladi.',
+        titleRu: 'Разберём пример вместе',
+        content: 'Sizda 3 ta olma bor. Yana 2 ta olma olsangiz, jami 5 ta böladi. Yozilişi 3 + 2 = 5. Jami 5 tadan 2 tasini bersangiz, 5 − 2 = 3 ta qoladi.',
+        contentRu: 'У вас есть 3 яблока. Если взять ещё 2 яблока, всего станет 5. Это записывается как 3 + 2 = 5. Если отдать 2 из 5, останется 5 − 2 = 3.',
       ),
-      LessonStep(
+      const LessonStep(
         id: 'lesson_math_starter_try',
         stepNumber: 3,
         type: LessonStepType.interactiveQuestion,
         title: 'Örganganingizni sinab köring',
+        titleRu: 'Проверьте свои знания',
         content: 'Misoldan foydalanib bitta javobni tanlang.',
+        contentRu: 'Опираясь на пример, выберите один ответ.',
         interactiveQuestion: Question(
           id: 'q_lesson_math_starter_quiz',
           courseId: 'course_math_01',
           skillId: 'skill_math_algebra',
           text: '4 ta qalamga yana 2 ta qalam qöşilsa, jami neçta böladi?',
+          textRu: 'Если к 4 карандашам добавить ещё 2 карандаша, сколько станет всего?',
           options: ['2', '4', '6', '8'],
           correctIndex: 2,
           difficulty: QuestionDifficulty.easy,
           explanation: '4 ta va 2 ta qalamni birlaştiramiz. 4 + 2 = 6.',
+          explanationRu: 'Объединяем 4 и 2 карандаша: 4 + 2 = 6.',
+          wrongFeedbackRu: 'Объедините два количества сложением: прибавьте 2 к 4.',
+          mistakeFeedbackByOption: {
+            '6': LocalizedFeedback(
+              uz: 'Töğri! 4 + 2 = 6.',
+              ru: 'Верно! 4 + 2 = 6.',
+            ),
+            '2': LocalizedFeedback(
+              uz: 'Bu 4 − 2 ayirmasi; masala esa qöşişni sörayapti.',
+              ru: 'Это результат вычитания (4 − 2), а в задаче нужно добавить предметы.',
+            ),
+            '4': LocalizedFeedback(
+              uz: 'Bu boşlanğiç son; unga yana 2 ni qöşiş kerak.',
+              ru: 'Это начальное число — нужно прибавить к нему ещё 2.',
+            ),
+            '8': LocalizedFeedback(
+              uz: '8 bölişi uçun 4 ta emas, 6 ta qöşilişi kerak edi; 4 dan 2 qadam sanang.',
+              ru: 'Сделайте только 2 шага вперёд от 4, а не 4.',
+            ),
+          },
         ),
       ),
     ],
-    reinforcementExercise: Question(
+    reinforcementExercise: const Question(
       id: 'q_lesson_math_starter_practice',
       courseId: 'course_math_01',
       skillId: 'skill_math_algebra',
       text: '6 ta daftardan 2 tasi olinsa, neçta qoladi?',
+      textRu: 'Если из 6 тетрадей взять 2, сколько останется?',
       options: ['4', '2', '6', '8'],
       correctIndex: 0,
       difficulty: QuestionDifficulty.easy,
       explanation: '6 − 2 = 4.',
+      explanationRu: '6 − 2 = 4.',
+      wrongFeedbackRu: 'Когда предметы убирают, используйте вычитание: отнимите 2 от 6.',
+      mistakeFeedbackByOption: {
+        '4': LocalizedFeedback(
+          uz: 'To‘g‘ri! 6 − 2 = 4.',
+          ru: 'Верно! 6 − 2 = 4.',
+        ),
+        '2': LocalizedFeedback(
+          uz: '2 — bu olingan daftarlar soni, qolgani emas.',
+          ru: '2 — это число взятых тетрадей, а вопрос о том, сколько осталось.',
+        ),
+        '6': LocalizedFeedback(
+          uz: 'Boshlang‘ich miqdordan 2 tasi olindi, shuning uchun son kamayadi.',
+          ru: 'Из начального количества убрали 2 тетради, поэтому число уменьшится.',
+        ),
+        '8': LocalizedFeedback(
+          uz: '8 bu 6 + 2 natijasi; daftarlar olingani uchun ayirish kerak.',
+          ru: '8 получается при сложении 6 + 2, а здесь тетради забирают.',
+        ),
+      },
     ),
   ),
   'lesson_eng_starter': a1LessonsData['lesson_eng_starter']!,
@@ -63,169 +110,283 @@ final starterLessons = <String, Lesson>{
     courseId: 'course_logic',
     skillId: 'skill_logic_puzzles',
     title: 'Rost va yolğon gaplar',
+    titleRu: 'Истинные и ложные высказывания',
     estimatedMinutes: 5,
-    summary:
-        'Rost yoki yolğonligini tekşiriş mumkin bölgan gap mulohaza deyiladi. Savol esa javob söraydi.',
+    summary: 'Rost yoki yolğonligini tekşiriş mumkin bölgan gap mulohaza deyiladi. Savol esa javob söraydi.',
+    summaryRu: 'Предложение, истинность или ложность которого можно проверить, называется высказыванием. Вопрос же запрашивает ответ.',
     steps: [
-      LessonStep(
+      const LessonStep(
         id: 'lesson_logic_starter_read',
         stepNumber: 1,
         type: LessonStepType.concept,
         title: 'Asosiy tuşunça',
-        content:
-            'Rost yoki yolğonligini tekşiriş mumkin bölgan gap mulohaza deyiladi. Savol esa javob söraydi.',
+        titleRu: 'Основное правило',
+        content: 'Rost yoki yolğonligini tekşiriş mumkin bölgan gap mulohaza deyiladi. Savol esa javob söraydi.',
+        contentRu: 'Предложение, про которое можно точно сказать «истина» или «ложь», называется высказыванием. Вопросительное предложение запрашивает ответ.',
       ),
-      LessonStep(
+      const LessonStep(
         id: 'lesson_logic_starter_example',
         stepNumber: 2,
         type: LessonStepType.visualExample,
         title: 'Birga misol köramiz',
-        content:
-            '«2 + 3 = 5» rost mulohaza. «2 + 3 = 6» yolğon mulohaza. «Soat neça?» esa savol, uni rost yoki yolğon deb baholay olmaymiz.',
+        titleRu: 'Разберём пример вместе',
+        content: '«2 + 3 = 5» rost mulohaza. «2 + 3 = 6» yolğon mulohaza. «Soat neça?» esa savol, uni rost yoki yolğon deb baholay olmaymiz.',
+        contentRu: '«2 + 3 = 5» — истинное высказывание. «2 + 3 = 6» — ложное высказывание. А «Который час?» — это вопрос, его нельзя оценить как истину или ложь.',
       ),
-      LessonStep(
+      const LessonStep(
         id: 'lesson_logic_starter_try',
         stepNumber: 3,
         type: LessonStepType.interactiveQuestion,
         title: 'Örganganingizni sinab köring',
+        titleRu: 'Проверьте свои знания',
         content: 'Misoldan foydalanib bitta javobni tanlang.',
+        contentRu: 'Опираясь на пример, выберите один ответ.',
         interactiveQuestion: Question(
           id: 'q_lesson_logic_starter_quiz',
           courseId: 'course_logic',
           skillId: 'skill_logic_puzzles',
           text: 'Qaysi gap rost mulohaza?',
+          textRu: 'Какое предложение является истинным высказыванием?',
           options: ['4 + 1 = 7', 'Soat neça?', '4 + 1 = 5'],
+          optionsRu: ['4 + 1 = 7', 'Который час?', '4 + 1 = 5'],
           correctIndex: 2,
           difficulty: QuestionDifficulty.easy,
           explanation: '4 ga 1 qöşilganda 5 böladi.',
+          explanationRu: 'Когда к 4 прибавляют 1, получается 5 — это верное утверждение.',
+          wrongFeedbackRu: 'Найдите математическое утверждение, которое можно проверить и которое верно.',
+          mistakeFeedbackByOption: {
+            '4 + 1 = 5': LocalizedFeedback(
+              uz: 'Töğri! 4 + 1 = 5 rost mulohazadir.',
+              ru: 'Верно! 4 + 1 = 5 — истинное высказывание.',
+            ),
+            '4 + 1 = 7': LocalizedFeedback(
+              uz: '4 ga 1 qöşilganda 5 çiqadi, şuning uçun bu yolğon mulohaza.',
+              ru: '4 + 1 равно 5, а не 7, поэтому это ложное высказывание.',
+            ),
+            'Soat neça?': LocalizedFeedback(
+              uz: 'Bu savol bölib, unga «rost» yoki «yolğon» deb baho berilmaydi.',
+              ru: 'Это вопрос, а не высказывание — его нельзя оценить как истину или ложь.',
+            ),
+          },
         ),
       ),
     ],
-    reinforcementExercise: Question(
+    reinforcementExercise: const Question(
       id: 'q_lesson_logic_starter_practice',
       courseId: 'course_logic',
       skillId: 'skill_logic_puzzles',
       text: 'Qaysi gap savol?',
-      options: [
-        'Bir kunda 24 soat bor.',
-        'Bugun qaysi kun?',
-        '7 soni 5 dan katta.',
-      ],
+      textRu: 'Какое предложение является вопросом?',
+      options: ['Bir kunda 24 soat bor.', 'Bugun qaysi kun?', '7 soni 5 dan katta.'],
+      optionsRu: ['В одном дне 24 часа.', 'Какой сегодня день?', 'Число 7 больше 5.'],
       correctIndex: 1,
       difficulty: QuestionDifficulty.easy,
       explanation: '«Bugun qaysi kun?» javob söraydi.',
+      explanationRu: 'Предложение «Какой сегодня день?» запрашивает информацию и является вопросом.',
+      wrongFeedbackRu: 'Вопрос оканчивается вопросительным знаком и не утверждает факт.',
+      mistakeFeedbackByOption: {
+        'Bugun qaysi kun?': LocalizedFeedback(
+          uz: 'Töğri! Bu savol — javob söramoqda.',
+          ru: 'Верно! Это вопрос, запрашивающий ответ.',
+        ),
+        'Bir kunda 24 soat bor.': LocalizedFeedback(
+          uz: 'Bu tekşiriş mumkin bölgan rost mulohaza, savol emas.',
+          ru: 'Это проверяемое истинное высказывание, а не вопрос.',
+        ),
+        '7 soni 5 dan katta.': LocalizedFeedback(
+          uz: 'Bu rost mulohaza bölib, heç narsa söramaydi.',
+          ru: 'Это истинное утверждение, оно не задаёт вопрос.',
+        ),
+      },
     ),
   ),
-
-  "lesson_math_foundation_02": Lesson(
-    id: "lesson_math_foundation_02",
-    courseId: "course_math_01",
-    skillId: "skill_math_algebra",
-    title: "Teng guruhlar va köpaytiriş",
+  'lesson_math_foundation_02': Lesson(
+    id: 'lesson_math_foundation_02',
+    courseId: 'course_math_01',
+    skillId: 'skill_math_algebra',
+    title: 'Teng guruhlar va köpaytiriş',
+    titleRu: 'Равные группы и умножение',
     estimatedMinutes: 5,
-    summary:
-        "Köpaytiriş teng sonlarni takror qöşişdir. 3 × 2 uçta 2 sonini qöşişni bildiradi.",
+    summary: 'Köpaytiriş teng sonlarni takror qöşişdir. 3 × 2 uçta 2 sonini qöşişni bildiradi.',
+    summaryRu: 'Умножение — это повторное сложение равных чисел. Запись 3 × 2 означает сложить число 2 три раза.',
     steps: [
-      LessonStep(
-        id: "lesson_math_foundation_02_read",
+      const LessonStep(
+        id: 'lesson_math_foundation_02_read',
         stepNumber: 1,
         type: LessonStepType.concept,
-        title: "Asosiy tuşunça",
-        content:
-            "Köpaytiriş teng sonlarni takror qöşişdir. 3 × 2 uçta 2 sonini qöşişni bildiradi.",
+        title: 'Asosiy tuşunça',
+        titleRu: 'Основное правило',
+        content: 'Köpaytiriş teng sonlarni takror qöşişdir. 3 × 2 uçta 2 sonini qöşişni bildiradi.',
+        contentRu: 'Умножение — это повторное сложение одинаковых слагаемых. Запись 3 × 2 означает сумму трёх двоек.',
       ),
-      LessonStep(
-        id: "lesson_math_foundation_02_example",
+      const LessonStep(
+        id: 'lesson_math_foundation_02_example',
         stepNumber: 2,
         type: LessonStepType.visualExample,
-        title: "Birga misol köramiz",
-        content:
-            "Har birida 2 ta qalam bölgan 3 quti bor. 2 + 2 + 2 = 6, şuning uçun 3 × 2 = 6.",
+        title: 'Birga misol köramiz',
+        titleRu: 'Разберём пример вместе',
+        content: 'Har birida 2 ta qalam bölgan 3 quti bor. 2 + 2 + 2 = 6, şuning uçun 3 × 2 = 6.',
+        contentRu: 'Есть 3 коробки по 2 карандаша в каждой. Сложим: 2 + 2 + 2 = 6, поэтому 3 × 2 = 6.',
       ),
-      LessonStep(
-        id: "lesson_math_foundation_02_try",
+      const LessonStep(
+        id: 'lesson_math_foundation_02_try',
         stepNumber: 3,
         type: LessonStepType.interactiveQuestion,
-        title: "Örganganingizni sinab köring",
-        content: "Misolga tayangan holda javobni tanlang.",
+        title: 'Örganganingizni sinab köring',
+        titleRu: 'Проверьте свои знания',
+        content: 'Misolga tayangan holda javobni tanlang.',
+        contentRu: 'Выберите правильный ответ на основе примера.',
         interactiveQuestion: Question(
-          id: "q_lesson_math_foundation_02",
-          courseId: "course_math_01",
-          skillId: "skill_math_algebra",
-          text: "Har birida 3 ta olma bölgan 2 savatda jami neçta olma bor?",
-          options: ["5", "6", "3"],
+          id: 'q_lesson_math_foundation_02',
+          courseId: 'course_math_01',
+          skillId: 'skill_math_algebra',
+          text: 'Har birida 3 ta olma bölgan 2 savatda jami neçta olma bor?',
+          textRu: 'Сколько всего яблок в 2 корзинах, если в каждой лежит по 3 яблока?',
+          options: ['5', '6', '3'],
           correctIndex: 1,
           difficulty: QuestionDifficulty.easy,
-          explanation: "3 + 3 = 6. Ikki guruhda uçtadan olma bor.",
+          explanation: '3 + 3 = 6. Ikki guruhda uçtadan olma bor.',
+          explanationRu: 'В двух группах по 3 яблока: 3 + 3 = 6.',
+          wrongFeedbackRu: 'Сложите по 3 два раза или умножьте число корзин на число яблок в одной корзине.',
+          mistakeFeedbackByOption: {
+            '6': LocalizedFeedback(
+              uz: 'Töğri! Ikki savatda 3 + 3 = 6 ta olma bor.',
+              ru: 'Верно! В двух корзинах 3 + 3 = 6 яблок.',
+            ),
+            '5': LocalizedFeedback(
+              uz: '5 bu 2 + 3 natijasi; ikkala savatda ham 3 tadan olma bor.',
+              ru: '5 получается при сложении 2 + 3, но в обеих корзинах по 3 яблока.',
+            ),
+            '3': LocalizedFeedback(
+              uz: '3 faqat bitta savatdagi olmalar soni.',
+              ru: '3 — это число яблок только в одной корзине.',
+            ),
+          },
         ),
       ),
     ],
-    reinforcementExercise: Question(
-      id: "q_lesson_math_foundation_02_practice",
-      courseId: "course_math_01",
-      skillId: "skill_math_algebra",
-      text: "Har birida 3 ta olma bölgan 2 savatda jami neçta olma bor?",
-      options: ["5", "6", "3"],
-      correctIndex: 1,
+    reinforcementExercise: const Question(
+      id: 'q_lesson_math_foundation_02_practice',
+      courseId: 'course_math_01',
+      skillId: 'skill_math_algebra',
+      text: 'Har birida 4 ta qalam bölgan 3 ta qutida jami neçta qalam bor?',
+      textRu: 'Сколько всего карандашей в 3 коробках по 4 карандаша в каждой?',
+      options: ['12', '7', '9'],
+      correctIndex: 0,
       difficulty: QuestionDifficulty.easy,
-      explanation: "3 + 3 = 6. Ikki guruhda uçtadan olma bor.",
+      explanation: '4 + 4 + 4 = 12, ya’ni 3 × 4 = 12.',
+      explanationRu: '4 + 4 + 4 = 12, то есть 3 × 4 = 12.',
+      wrongFeedbackRu: 'Сложите 4 три раза: 4 + 4 + 4.',
+      mistakeFeedbackByOption: {
+        '12': LocalizedFeedback(
+          uz: 'Töğri! 4 + 4 + 4 = 12.',
+          ru: 'Верно! 4 + 4 + 4 = 12.',
+        ),
+        '7': LocalizedFeedback(
+          uz: '7 bu 3 + 4; lekin 3 ta qutining har birida 4 tadan qalam bor.',
+          ru: '7 — это 3 + 4; но в каждой из трёх коробок лежит по 4 карандаша.',
+        ),
+        '9': LocalizedFeedback(
+          uz: '9 bu 3 × 3 natijasi; har qutida 4 tadan qalam bor.',
+          ru: '9 получается для групп по 3, а у нас в каждой коробке по 4 карандаша.',
+        ),
+      },
     ),
   ),
-
   'lesson_eng_foundation_02': a1LessonsData['lesson_eng_foundation_02']!,
-
-  "lesson_logic_foundation_02": Lesson(
-    id: "lesson_logic_foundation_02",
-    courseId: "course_logic",
-    skillId: "skill_logic_puzzles",
-    title: "Mulohazani inkor qiliş",
+  'lesson_logic_foundation_02': Lesson(
+    id: 'lesson_logic_foundation_02',
+    courseId: 'course_logic',
+    skillId: 'skill_logic_puzzles',
+    title: 'Mulohazani inkor qiliş',
+    titleRu: 'Отрицание высказывания',
     estimatedMinutes: 5,
-    summary:
-        "Inkor bir mulohazaning rostlik qiymatini teskarisiga özgartiradi. Rost mulohazaning inkori yolğon böladi.",
+    summary: 'Inkor bir mulohazaning rostlik qiymatini teskarisiga özgartiradi: rost mulohazaning inkori yolğon, yolğon mulohazaning inkori esa rost böladi.',
+    summaryRu: 'Отрицание меняет истинность высказывания на противоположную: отрицание истинного высказывания ложно, а ложного — истинно.',
     steps: [
-      LessonStep(
-        id: "lesson_logic_foundation_02_read",
+      const LessonStep(
+        id: 'lesson_logic_foundation_02_read',
         stepNumber: 1,
         type: LessonStepType.concept,
-        title: "Asosiy tuşunça",
-        content:
-            "Inkor bir mulohazaning rostlik qiymatini teskarisiga özgartiradi. Rost mulohazaning inkori yolğon böladi.",
+        title: 'Asosiy tuşunça',
+        titleRu: 'Основное правило',
+        content: 'Inkor bir mulohazaning rostlik qiymatini teskarisiga özgartiradi. Rost mulohazaning inkori yolğon, yolğon mulohazaning inkori esa rost böladi.',
+        contentRu: 'Отрицание переворачивает истинность высказывания на противоположную. Отрицание истинного высказывания — ложь, а отрицание ложного — истина.',
       ),
-      LessonStep(
-        id: "lesson_logic_foundation_02_example",
+      const LessonStep(
+        id: 'lesson_logic_foundation_02_example',
         stepNumber: 2,
         type: LessonStepType.visualExample,
-        title: "Birga misol köramiz",
-        content:
-            "«5 soni 3 dan katta» rost. Uning inkori «5 soni 3 dan katta emas» yolğon. Inkor odatda emas sözi bilan ifodalanadi.",
+        title: 'Birga misol köramiz',
+        titleRu: 'Разберём пример вместе',
+        content: '«5 soni 3 dan katta» rost; uning inkori «5 soni 3 dan katta emas» yolğon. «10 soni 2 dan kiçik» yolğon; uning inkori «10 soni 2 dan kiçik emas» rost böladi.',
+        contentRu: 'Утверждение «5 больше 3» истинно; его отрицание «5 не больше 3» ложно. Утверждение «10 меньше 2» ложно; его отрицание «10 не меньше 2» истинно.',
       ),
-      LessonStep(
-        id: "lesson_logic_foundation_02_try",
+      const LessonStep(
+        id: 'lesson_logic_foundation_02_try',
         stepNumber: 3,
         type: LessonStepType.interactiveQuestion,
-        title: "Örganganingizni sinab köring",
-        content: "Misolga tayangan holda javobni tanlang.",
+        title: 'Örganganingizni sinab köring',
+        titleRu: 'Проверьте свои знания',
+        content: 'Misolga tayangan holda javobni tanlang.',
+        contentRu: 'Выберите верный вариант на основе примера.',
         interactiveQuestion: Question(
-          id: "q_lesson_logic_foundation_02",
-          courseId: "course_logic",
-          skillId: "skill_logic_puzzles",
-          text: "«2 + 2 = 4» rost. Uning inkori qanday baholanadi?",
-          options: ["Rost", "Yolğon", "Savol"],
+          id: 'q_lesson_logic_foundation_02',
+          courseId: 'course_logic',
+          skillId: 'skill_logic_puzzles',
+          text: '«2 + 2 = 4» rost. Uning inkori qanday baholanadi?',
+          textRu: 'Высказывание «2 + 2 = 4» истинно. Как оценивается его отрицание?',
+          options: ['Rost', 'Yolğon', 'Savol'],
+          optionsRu: ['Истина', 'Ложь', 'Вопрос'],
           correctIndex: 1,
           difficulty: QuestionDifficulty.easy,
-          explanation: "Rost mulohazaning inkori yolğon böladi.",
+          explanation: 'Rost mulohazaning inkori yolğon böladi.',
+          explanationRu: 'Отрицание истинного высказывания всегда ложно.',
+          wrongFeedbackRu: 'Отрицание меняет значение истинности на противоположное.',
+          mistakeFeedbackByOption: {
+            'Yolğon': LocalizedFeedback(
+              uz: 'Töğri! Rost mulohazaning inkori yolğon böladi.',
+              ru: 'Верно! Отрицание истинного высказывания всегда ложно.',
+            ),
+            'Rost': LocalizedFeedback(
+              uz: 'Inkor mulohaza qiymatini teskarisiga özgartiradi: rostniki yolğonga aylanadi.',
+              ru: 'Отрицание меняет значение на противоположное: истина становится ложью.',
+            ),
+            'Savol': LocalizedFeedback(
+              uz: '«2 + 2 ≠ 4» ham mulohaza bölib qoladi, u savolga aylanmaydi.',
+              ru: 'Отрицание остаётся утверждением (высказыванием), а не вопросом.',
+            ),
+          },
         ),
       ),
     ],
-    reinforcementExercise: Question(
-      id: "q_lesson_logic_foundation_02_practice",
-      courseId: "course_logic",
-      skillId: "skill_logic_puzzles",
-      text: "«2 + 2 = 4» rost. Uning inkori qanday baholanadi?",
-      options: ["Rost", "Yolğon", "Savol"],
-      correctIndex: 1,
+    reinforcementExercise: const Question(
+      id: 'q_lesson_logic_foundation_02_practice',
+      courseId: 'course_logic',
+      skillId: 'skill_logic_puzzles',
+      text: '«3 + 3 = 10» yolğon mulohaza. Uning inkori qanday baholanadi?',
+      textRu: 'Высказывание «3 + 3 = 10» ложно. Как оценивается его отрицание?',
+      options: ['Rost', 'Yolğon', 'Savol'],
+      optionsRu: ['Истина', 'Ложь', 'Вопрос'],
+      correctIndex: 0,
       difficulty: QuestionDifficulty.easy,
-      explanation: "Rost mulohazaning inkori yolğon böladi.",
+      explanation: 'Yolğon mulohazaning inkori rost böladi.',
+      explanationRu: 'Отрицание ложного высказывания становится истинным.',
+      wrongFeedbackRu: 'Если исходное высказывание ложно («3 + 3 ≠ 10»), то его отрицание («не равно») — верно!',
+      mistakeFeedbackByOption: {
+        'Rost': LocalizedFeedback(
+          uz: 'Töğri! Yolğon mulohazaning inkori rost böladi.',
+          ru: 'Верно! Отрицание ложного высказывания — истина.',
+        ),
+        'Yolğon': LocalizedFeedback(
+          uz: 'Inkor qiymatni teskarisiga özgartiradi: yolğonning inkori rost böladi.',
+          ru: 'Отрицание переворачивает оценку: у ложного утверждения отрицание истинно.',
+        ),
+        'Savol': LocalizedFeedback(
+          uz: '«3 + 3 ≠ 10» — bu savol emas, balki tasdiqiy inkor mulohazadir.',
+          ru: 'Отрицание не превращает утверждение в вопрос.',
+        ),
+      },
     ),
   ),
 };

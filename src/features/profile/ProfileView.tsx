@@ -1,19 +1,21 @@
 import { useEffect, useState, type FormEvent } from 'react';
 import {
-  Bell, BookOpen, ChartNoAxesCombined, ChevronRight, Compass, KeyRound, LogOut, Settings2, ShieldCheck,
+  Bell, BookOpen, ChartNoAxesCombined, ChevronRight, Compass, KeyRound, LogOut, RotateCcw, Settings2, ShieldCheck,
   Trophy, UserRound, type LucideIcon,
 } from 'lucide-react';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useCourseStore } from '@/app/store/useCourseStore';
-import { useAuth, type UserProfile } from '@/core/context/AuthContext';
+import { useRoadmapStore } from '@/app/store/useRoadmapStore';
+import { useLessonStore } from '@/app/store/useLessonStore';
+import type { UserProfile } from '@/core/context/authContextValue';
+import { useAuth } from '@/core/context/useAuth';
 import { LocalizedError } from '@/core/locales/LocalizedError';
 import type { MessageKey } from '@/core/locales/messages';
 import { useTranslation } from '@/core/locales/useTranslation';
 import { usePreferences } from '@/core/preferences/preferences';
-import { disableWebPush, enableWebPush, getWebPushStatus, testWebPush, type WebPushStatus } from '@/core/services/webPush';
+import type { WebPushStatus } from '@/core/services/webPush';
 import type { DailyTimeCommitment, InitialLevel, OnboardingGoal } from '@/core/types/common';
-import { supabaseLearnerRepository } from '@/data/repositories/SupabaseLearnerRepository';
-import type { Course } from '@/domain/entities/Course';
+import { type Course, getLocalizedCourseTitle } from '@/domain/entities/Course';
 import type { LearnerProfile } from '@/domain/entities/LearnerProfile';
 import { getLearningAchievements } from '@/features/progress/achievements';
 import { Avatar } from '@/presentation/components/Avatar';
@@ -44,7 +46,7 @@ export function ProfileView({ onSignOut, onChooseSubject, onOpenLearningPlan, on
   const course = currentLearner ? activeCourse : null;
 
   return (
-    <div className="learning-page profile-settings max-w-[72rem]! space-y-5 sm:space-y-6">
+    <div className="learning-page profile-settings max-w-[72rem] space-y-5 sm:space-y-6">
       <PageHeader title={t('profile.profile')} />
       <div key={profile.id} className="grid gap-4 sm:gap-5 lg:grid-cols-2">
         <PersonalDetails profile={profile} isDemoMode={isDemoMode} />
@@ -59,6 +61,7 @@ export function ProfileView({ onSignOut, onChooseSubject, onOpenLearningPlan, on
             <LearningProgress learner={currentLearner} course={course} />
           </>
         )}
+        {isDemoMode && <DemoResetSection />}
         <AccountSettings onSignOut={onSignOut} onReplayTour={onReplayTour} />
       </div>
     </div>
@@ -87,7 +90,7 @@ function ProfileAvatar({ name, source }: { name: string; source?: string }) {
   }
   return avatarUrl
     ? <img src={avatarUrl} alt="" referrerPolicy="no-referrer" className="size-14 shrink-0 rounded-full object-cover" onError={() => setFailed(true)} />
-    : <Avatar name={name} className="size-14! rounded-full! text-lg!" />;
+    : <Avatar name={name} size="lg" />;
 }
 
 type DetailsDraft = Pick<UserProfile, 'firstName' | 'lastName' | 'username'>;
@@ -98,6 +101,9 @@ function PersonalDetails({ profile, isDemoMode }: { profile: UserProfile; isDemo
   const [draft, setDraft] = useState<Partial<DetailsDraft>>({});
   const [result, setResult] = useState<{ kind: 'error' | 'saved'; key: MessageKey } | null>(null);
   const [saving, setSaving] = useState(false);
+  useEffect(() => {
+    setDraft({});
+  }, [profile.id, profile.firstName, profile.lastName, profile.username]);
   const details = { ...profile, ...draft };
   const name = [profile.firstName, profile.lastName].filter(Boolean).join(' ') || t('courses.student');
 
@@ -140,7 +146,7 @@ function PersonalDetails({ profile, isDemoMode }: { profile: UserProfile; isDemo
         <div className="min-w-0">
           <p className="wrap-break-word font-extrabold text-ink">{name}</p>
           <p className="wrap-anywhere text-sm text-slatefine">{profile.email}</p>
-          {isDemoMode && <p className="mt-0.5 text-xs font-semibold text-brand-dark">{t('profile.demo')}</p>}
+          {isDemoMode && <p className="mt-0.5 text-xs font-semibold text-brand-dark">{t('profile.demoBadge')}</p>}
         </div>
       </div>
       <form onSubmit={save} className="space-y-4">
@@ -182,7 +188,7 @@ const levels = {
 function LearningPreferences({ learner, course, onChooseSubject, onOpenLearningPlan }: {
   learner: LearnerProfile | null; course: Course | null; onChooseSubject: () => void; onOpenLearningPlan: () => void;
 }) {
-  const { t } = useTranslation();
+  const { language, t } = useTranslation();
   const level = course ? learner?.courseLevels?.[course.id] : undefined;
   const cefr = course ? learner?.placementCefrByCourse?.[course.id] : undefined;
 
@@ -193,7 +199,7 @@ function LearningPreferences({ learner, course, onChooseSubject, onOpenLearningP
         <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 py-2.5">
           <div className="min-w-0">
             <dt className="text-xs font-semibold text-slatefine">{t('profile.currentSubject')}</dt>
-            <dd className="wrap-break-word text-sm font-bold">{course?.title ?? t('profile.noSubject')}</dd>
+            <dd className="wrap-break-word text-sm font-bold">{course ? getLocalizedCourseTitle(course, language) : t('profile.noSubject')}</dd>
           </div>
           <Button variant="outline" size="sm" onClick={onChooseSubject}>{t('profile.switchSubject')}</Button>
         </div>
@@ -219,6 +225,9 @@ function StudyPreferences({ learner }: { learner: LearnerProfile }) {
   const [draft, setDraft] = useState<{ goal: OnboardingGoal; dailyMinutes: DailyTimeCommitment } | null>(null);
   const [saving, setSaving] = useState(false);
   const [result, setResult] = useState<'saved' | 'failed' | null>(null);
+  useEffect(() => {
+    setDraft(null);
+  }, [learner.goal, learner.dailyMinutes]);
   const { goal, dailyMinutes } = draft ?? learner;
 
   const save = async (event: FormEvent) => {
@@ -267,7 +276,7 @@ function StudyPreferences({ learner }: { learner: LearnerProfile }) {
 }
 
 function LearningProgress({ learner, course }: { learner: LearnerProfile | null; course: Course | null }) {
-  const { t } = useTranslation();
+  const { language, t } = useTranslation();
   const completed = new Set(learner?.completedLessonIds);
   const courseLessons = course?.lessons ?? [];
   const count = courseLessons.filter((lessonId) => completed.has(lessonId)).length;
@@ -280,7 +289,7 @@ function LearningProgress({ learner, course }: { learner: LearnerProfile | null;
       <div className="grid gap-4 sm:grid-cols-2 sm:gap-6">
         <div className="min-w-0 space-y-2">
           <div className="flex items-baseline justify-between gap-2">
-            <h3 className="wrap-break-word text-sm font-bold">{course?.title ?? t('profile.noSubject')}</h3>
+            <h3 className="wrap-break-word text-sm font-bold">{course ? getLocalizedCourseTitle(course, language) : t('profile.noSubject')}</h3>
             <p className="text-lg font-extrabold text-brand-dark tabular-nums">{percentage}%</p>
           </div>
           <Progress value={percentage} size="sm" ariaLabel={t('profile.progress')} />
@@ -302,6 +311,50 @@ function LearningProgress({ learner, course }: { learner: LearnerProfile | null;
           ) : <p className="text-sm text-slatefine">{t('profile.noAchievements')}</p>}
         </div>
       </div>
+    </section>
+  );
+}
+
+function DemoResetSection() {
+  const { t } = useTranslation();
+  const [status, setStatus] = useState('');
+  const [error, setError] = useState('');
+  const [resetting, setResetting] = useState(false);
+
+  const handleResetDemo = async () => {
+    setStatus('');
+    setError('');
+    setResetting(true);
+    try {
+      await useLearnerStore.getState().resetAll();
+      useRoadmapStore.getState().clearSession();
+      useLessonStore.getState().clearSession();
+      setStatus(t('profile.resetDemoSuccess'));
+    } catch {
+      setError(t('profile.resetDemoError'));
+    } finally {
+      setResetting(false);
+    }
+  };
+
+  return (
+    <section className={sectionClass + ' lg:col-span-2'} aria-labelledby="profile-demo-reset">
+      <div>
+        <p className="mb-1 text-xs font-bold text-brand-dark">{t('profile.demo')}</p>
+        <SectionHeading id="profile-demo-reset" icon={RotateCcw} title={t('profile.resetDemo')} />
+      </div>
+      <p className="text-sm text-slatefine">{t('profile.resetDemoDesc')}</p>
+      <Feedback error={error} status={status} />
+      <Button
+        type="button"
+        variant="outline"
+        isLoading={resetting}
+        disabled={resetting}
+        onClick={() => void handleResetDemo()}
+        leftIcon={<RotateCcw aria-hidden="true" className="size-4" />}
+      >
+        {t('profile.resetDemoBtn')}
+      </Button>
     </section>
   );
 }
@@ -455,7 +508,7 @@ function ReminderPreferences({ accountId }: { accountId?: string }) {
   useEffect(() => {
     let active = true;
     setError(null);
-    void supabaseLearnerRepository.getLearningReminders().then(
+    void useLearnerStore.getState().getLearningReminders().then(
       (value) => { if (active) setEnabled(value); },
       () => { if (active) setError('profile.reminderLoadFailed'); },
     );
@@ -466,7 +519,7 @@ function ReminderPreferences({ accountId }: { accountId?: string }) {
     setSaving(true);
     setError(null);
     try {
-      setEnabled(await supabaseLearnerRepository.setLearningReminders(next));
+      setEnabled(await useLearnerStore.getState().setLearningReminders(next));
     } catch {
       setError('profile.reminderSaveFailed');
     } finally {
@@ -511,10 +564,12 @@ function DevicePushPreferences({ accountId, remindersEnabled }: { accountId: str
 
   useEffect(() => {
     let active = true;
-    const sync = () => void getWebPushStatus(accountId).then(
-      (value) => { if (active) setStatus(value); },
-      () => { if (active) setStatus('unsupported'); },
-    );
+    const sync = () => void import('@/core/services/webPush')
+      .then(({ getWebPushStatus }) => getWebPushStatus(accountId))
+      .then(
+        (value) => { if (active) setStatus(value); },
+        () => { if (active) setStatus('unsupported'); },
+      );
     sync();
     window.addEventListener('focus', sync);
     return () => {
@@ -528,16 +583,21 @@ function DevicePushPreferences({ accountId, remindersEnabled }: { accountId: str
     setError(false);
     setTestSent(false);
     try {
-      if (next === 'enable') await enableWebPush(accountId, language);
-      else if (next === 'disable') await disableWebPush(accountId);
+      const webPush = await import('@/core/services/webPush');
+      if (next === 'enable') await webPush.enableWebPush(accountId, language);
+      else if (next === 'disable') await webPush.disableWebPush(accountId);
       else {
-        await testWebPush(accountId);
+        await webPush.testWebPush(accountId);
         setTestSent(true);
       }
     } catch {
       setError(true);
     } finally {
-      setStatus(await getWebPushStatus(accountId).catch(() => 'unsupported' as const));
+      setStatus(
+        await import('@/core/services/webPush')
+          .then(({ getWebPushStatus }) => getWebPushStatus(accountId))
+          .catch(() => 'unsupported' as const),
+      );
       setAction(null);
     }
   };
@@ -568,7 +628,7 @@ function DevicePushPreferences({ accountId, remindersEnabled }: { accountId: str
 }
 
 function Feedback({ error, status }: { error: string; status: string }) {
-  if (error) return <p role="alert" className="rounded-xl border border-coral/25 bg-coral/10 px-3 py-2 text-sm font-semibold text-ink">{error}</p>;
-  if (status) return <p role="status" className="rounded-xl border border-brand/20 bg-brand/10 px-3 py-2 text-sm font-semibold text-brand-dark">{status}</p>;
+  if (error) return <p role="alert" className="rounded-2xl border border-[var(--status-rose-border)] bg-[var(--status-rose-bg)] p-3.5 text-sm font-semibold text-[var(--status-rose-fg)]">{error}</p>;
+  if (status) return <p role="status" className="rounded-2xl border border-[var(--status-emerald-border)] bg-[var(--status-emerald-bg)] p-3.5 text-sm font-semibold text-[var(--status-emerald-fg)]">{status}</p>;
   return null;
 }

@@ -1,82 +1,74 @@
--- BilimYöl Smart Edu - Seed Data
--- Seed: courses, skills, questions, roadmap_nodes
+-- BilimYo‘l Smart Edu - Seed Data (W4-B2 + PR #24 Aligned & Idempotent)
+-- Seed: courses, skills, canonical placement questions (ON CONFLICT DO NOTHING), roadmap_nodes.
+-- Note: Legacy blacklisted demo rows (q_it_*, q_logic_*, including q_logic_puz_04 "Ali eng oxirida ham emas")
+-- were retired from DB seed in W4-B2 (FIX-P1-49) so seed.sql causes 0 row/content drift after migrations.
+-- course_it remains retired (is_active = false, is_placement = false) matching 20261210000100_retire_programming_course.sql.
 
 -- 1. COURSES
-INSERT INTO public.courses (id, title, subject, description, icon_name, primary_color_hex, secondary_color_hex, total_students_estimate, is_active)
+INSERT INTO public.courses (id, title, subject, description, icon_name, primary_color_hex, secondary_color_hex, total_students_estimate, is_active, title_ru, description_ru)
 VALUES
-  ('course_math_01', 'Matematika', 'mathematics', 'Mantiqiy fikrlaş, masalalar va funksiyalarni çuqur mustahkamlaş kursi.', 'calculator', '#2563EB', '#3B82F6', 1420, true),
-  ('course_eng_01', 'Ingliz tili', 'english', 'Luğat, grammatika, tinglab tuşuniş va öqiş könikmalarini rivojlantiriş.', 'headphones', '#14B8A6', '#0D9488', 1890, true),
-  ('course_logic', 'Mantiq', 'logic', 'Mantiqiy fikrlaş, deduksiya va intellektual boşqotirmalar.', 'brain', '#10B981', '#059669', 850, true)
-ON CONFLICT (id) DO UPDATE SET
-  title = EXCLUDED.title,
-  description = EXCLUDED.description;
+  ('course_math_01', 'Matematika', 'mathematics', 'Mantiqiy fikrlaş, masalalar va funksiyalarni çuqur mustahkamlaş kursi.', 'calculator', '#2563EB', '#3B82F6', 1420, true, 'Математика', 'Курс для глубокого закрепления логического мышления, задач и функций.'),
+  ('course_eng_01', 'Ingliz tili', 'english', 'Luğat, grammatika, tinglab tuşuniş va öqiş könikmalarini rivojlantiriş.', 'headphones', '#14B8A6', '#0D9488', 1890, true, 'Английский язык', 'Развитие словарного запаса, грамматики, аудирования и навыков чтения.'),
+  ('course_it', 'IT & Kodlaş', 'it', 'Dasturlaş asoslari, algoritmlar va axborot texnologiyalari kursi.', 'code', '#06B6D4', '#0891B2', 980, false, 'IT и программирование', 'Курс по основам программирования, алгоритмам и информационным технологиям.'),
+  ('course_logic', 'Mantiq', 'logic', 'Mulohaza, dalil va qonuniyatlarni 6 bosqiçda amaliy vaziyatlar bilan örganing.', 'brain', '#10B981', '#059669', 850, true, 'Логика', 'Логическое мышление, дедукция и интеллектуальные задачи.')
+ON CONFLICT (id) DO NOTHING;
 
 -- 2. SKILLS
-INSERT INTO public.skills (id, course_id, name, code, description, order_index, icon_name)
+INSERT INTO public.skills (id, course_id, name, code, description, order_index, icon_name, name_ru, description_ru)
 VALUES
-  ('skill_math_algebra', 'course_math_01', 'Algebra asoslari', 'MATH-ALG', 'Qisqa köpaytiriş formulalari, köphadlar va amallar tartibi.', 1, 'percent'),
-  ('skill_math_equations', 'course_math_01', 'Tenglamalar', 'MATH-EQ', 'Çiziqli va kvadrat tenglamalarni yeçiş usullari.', 2, 'equal'),
-  ('skill_math_functions', 'course_math_01', 'Funksiyalar', 'MATH-FUNC', 'Funksiya tuşunçasi, argument va funksiya qiymatini hisoblaş.', 3, 'activity'),
-  ('skill_math_graphs', 'course_math_01', 'Grafiklar', 'MATH-GRAPH', 'Koordinatalar tekisligida çiziqli va kvadratik funksiyalar grafigi.', 4, 'show_chart'),
+  ('skill_math_algebra', 'course_math_01', 'Algebra asoslari', 'MATH-ALG', 'Qisqa köpaytiriş formulalari, köphadlar va amallar tartibi.', 1, 'percent', 'Основы алгебры', 'Формулы сокращённого умножения, многочлены и порядок действий.'),
+  ('skill_math_equations', 'course_math_01', 'Tenglamalar', 'MATH-EQ', 'Çiziqli va kvadrat tenglamalarni yeçiş usullari.', 2, 'equal', 'Уравнения', 'Методы решения линейных и квадратных уравнений.'),
+  ('skill_math_functions', 'course_math_01', 'Funksiyalar', 'MATH-FUNC', 'Funksiya tuşunçasi, argument va funksiya qiymatini hisoblaş.', 3, 'activity', 'Функции', 'Понятие функции, аргумент и вычисление значения функции.'),
+  ('skill_math_graphs', 'course_math_01', 'Grafiklar', 'MATH-GRAPH', 'Koordinatalar tekisligida çiziqli va kvadratik funksiyalar grafigi.', 4, 'show_chart', 'Графики', 'Графики линейных и квадратичных функций на координатной плоскости.'),
+  ('skill_eng_vocab', 'course_eng_01', 'Vocabulary', 'ENG-VOCAB', 'Akademik va kundalik söz boyligi, kontekstual iboralar.', 1, 'menu_book', 'Словарный запас', 'Академическая и повседневная лексика, устойчивые выражения в контексте.'),
+  ('skill_eng_grammar', 'course_eng_01', 'Grammar', 'ENG-GRAM', 'Zamonlar, modal fe’llar va gap tuzilişi qoidalari.', 2, 'description', 'Грамматика', 'Времена глаголов, модальные глаголы и правила построения предложений.'),
+  ('skill_eng_listening', 'course_eng_01', 'Listening', 'ENG-LIST', 'Audio va suhbatlardagi asosiy ma’no va kalit sözlarni ilğaş.', 3, 'headphones', 'Аудирование', 'Понимание основного смысла и ключевых слов в аудио и диалогах.'),
+  ('skill_eng_reading', 'course_eng_01', 'Reading', 'ENG-READ', 'Matnni tahlil qiliş, asosiy ğoyani va detallarni topiş.', 4, 'chrome_reader_mode', 'Чтение', 'Анализ текста, поиск основной идеи и важных деталей.'),
+  ('skill_it_python', 'course_it', 'Python asoslari', 'IT-PY', 'Özgaruvçilar va ma’lumot turlari.', 1, 'code', 'Основы Python', 'Переменные, типы данных, условные операторы и циклы.'),
+  ('skill_it_web', 'course_it', 'Veb dasturlaş', 'IT-WEB', 'HTML sahifa tuzilişi.', 2, 'public', 'Веб-разработка', 'HTML-структура, CSS-стили и работа с элементами страницы.'),
+  ('skill_logic_puzzles', 'course_logic', 'Mantiqiy boşqotirmalar', 'LOG-PUZ', 'Şartli mulohazalar.', 1, 'psychology', 'Логические задачи', 'Дедуктивные выводы, условные суждения и логические таблицы.'),
+  ('skill_logic_patterns', 'course_logic', 'Qonuniyatlar va ketma-ketliklar', 'LOG-PAT', 'Hadlar orasidagi boğlaniş.', 2, 'trending_up', 'Закономерности и последовательности', 'Поиск числовых и графических закономерностей, определение следующего элемента.')
+ON CONFLICT (id) DO NOTHING;
 
-  ('skill_eng_vocab', 'course_eng_01', 'Vocabulary', 'ENG-VOCAB', 'Akademik va kundalik söz boyligi, kontekstual iboralar.', 1, 'menu_book'),
-  ('skill_eng_grammar', 'course_eng_01', 'Grammar', 'ENG-GRAM', 'Zamonlar, modal fe’llar va gap tuzilişi qoidalari.', 2, 'description'),
-  ('skill_eng_listening', 'course_eng_01', 'Listening', 'ENG-LIST', 'Audio va suhbatlardagi asosiy ma’no va kalit sözlarni ilğaş.', 3, 'headphones'),
-  ('skill_eng_reading', 'course_eng_01', 'Reading', 'ENG-READ', 'Matnni tahlil qiliş, asosiy ğoyani va detallarni topiş.', 4, 'chrome_reader_mode'),
-
-
-  ('skill_logic_puzzles', 'course_logic', 'Mantiqiy boşqotirmalar', 'LOG-PUZ', 'Deduktiv xulosalar, şartli mulohazalar va mantiqiy jadvallar.', 1, 'psychology'),
-  ('skill_logic_patterns', 'course_logic', 'Qonuniyatlar va ketma-ketliklar', 'LOG-PAT', 'Sonli va şakl qonuniyatlarini topiş, keyingi elementni aniqlaş.', 2, 'trending_up')
-ON CONFLICT (id) DO UPDATE SET
-  name = EXCLUDED.name,
-  description = EXCLUDED.description;
-
--- 3. QUESTIONS (Placement questions)
-INSERT INTO public.questions (id, course_id, skill_id, text, context_snippet, options, correct_index, difficulty, explanation, formula_latex, is_placement)
+-- 3. QUESTIONS (Canonical migration-seeded rows only — ON CONFLICT DO NOTHING guarantees 0 drift & 87 total rows)
+INSERT INTO public.questions (id, course_id, skill_id, text, context_snippet, options, correct_index, difficulty, explanation, formula_latex, is_placement, text_ru, context_snippet_ru, options_ru, explanation_ru)
 VALUES
-  ('q_math_p1', 'course_math_01', 'skill_math_algebra', 'Hisoblang: (a + 3)² ifodani soddalaştirganda qaysi natija töğri?', NULL, '["a² + 6a + 9", "a² + 9", "a² + 3a + 9", "2a + 6"]'::jsonb, 0, 'medium', 'Qisqa köpaytiriş formulasiga köra: (a + b)² = a² + 2ab + b² = a² + 6a + 9.', '(a + 3)^2', true),
-  ('q_math_p2', 'course_math_01', 'skill_math_equations', 'Tenglamani yeçing: 3x - 5 = 16. x ning qiymati neçaga teng?', NULL, '["x = 7", "x = 5", "x = 8", "x = 6"]'::jsonb, 0, 'easy', '3x = 16 + 5 => 3x = 21 => x = 7.', '3x - 5 = 16', true),
-  ('q_math_p3', 'course_math_01', 'skill_math_functions', 'Agar f(x) = x² - 4x + 1 bölsa, f(3) ning qiymatini toping.', NULL, '["-2", "4", "1", "-1"]'::jsonb, 0, 'hard', 'f(3) = 3² - 4(3) + 1 = 9 - 12 + 1 = -2.', 'f(3) = 3^2 - 4(3) + 1', true),
-  ('q_math_p4', 'course_math_01', 'skill_math_graphs', 'y = 2x - 4 töğri çiziği Oy öqini qaysi nuqtada kesib ötadi?', NULL, '["(0, -4)", "(2, 0)", "(0, 4)", "(-4, 0)"]'::jsonb, 0, 'medium', 'Oy öqi bilan kesişişda x = 0 böladi: y = 2(0) - 4 = -4. Nuqta: (0, -4).', 'y = 2x - 4', true),
-  ('q_math_p5', 'course_math_01', 'skill_math_functions', 'Agar f(x) = 5 - 2x funksiya berilgan bölsa, qaysi x da f(x) = 1 böladi?', NULL, '["x = 2", "x = -2", "x = 3", "x = 1"]'::jsonb, 0, 'hard', '5 - 2x = 1 => 2x = 4 => x = 2.', '5 - 2x = 1', true),
+  ('q_math_p1', 'course_math_01', 'skill_math_algebra', 'Hisoblang: (a + 3)² ifodani soddalaştirganda qaysi natija töğri?', NULL, '["a² + 9","a² + 6a + 9","a² + 3a + 9","2a + 6"]'::jsonb, 1, 'medium', 'Qisqa köpaytiriş formulasiga köra: (a + b)² = a² + 2ab + b² = a² + 6a + 9.', '(a + 3)^2', true, 'Вычислите: какой результат верен при раскрытии выражения (a + 3)²?', NULL, NULL, 'По формуле сокращённого умножения: (a + b)² = a² + 2ab + b² = a² + 6a + 9.'),
+  ('q_math_p2', 'course_math_01', 'skill_math_equations', 'Tenglamani yeçing: 3x - 5 = 16. x ning qiymati neçaga teng?', NULL, '["x = 5","x = 8","x = 7","x = 6"]'::jsonb, 2, 'easy', '3x = 16 + 5 => 3x = 21 => x = 7.', '3x - 5 = 16', true, 'Решите уравнение: 3x - 5 = 16. Чему равен x?', NULL, NULL, '3x = 16 + 5 => 3x = 21 => x = 7.'),
+  ('q_math_p3', 'course_math_01', 'skill_math_functions', 'Agar f(x) = x² - 4x + 1 bölsa, f(3) ning qiymatini toping.', NULL, '["4","1","-1","-2"]'::jsonb, 3, 'hard', 'f(3) = 3² - 4(3) + 1 = 9 - 12 + 1 = -2.', 'f(x) = x^2 - 4x + 1', true, 'Если f(x) = x² - 4x + 1, найдите значение f(3).', NULL, NULL, 'f(3) = 3² - 4(3) + 1 = 9 - 12 + 1 = -2.'),
+  ('q_math_p4', 'course_math_01', 'skill_math_graphs', 'y = 2x - 4 töğri çiziği Oy öqini qaysi nuqtada kesib ötadi?', NULL, '["(0, -4)","(2, 0)","(0, 4)","(-4, 0)"]'::jsonb, 0, 'medium', 'Oy öqi bilan kesişişda x = 0 böladi: y = 2(0) - 4 = -4. Nuqta: (0, -4).', 'y = 2x - 4', true, 'В какой точке прямая y = 2x - 4 пересекает ось Oy?', NULL, NULL, 'При пересечении с осью Oy координата x = 0: y = 2(0) - 4 = -4. Точка: (0, -4).'),
+  ('q_math_p5', 'course_math_01', 'skill_math_functions', 'Agar f(x) = 5 - 2x funksiya berilgan bölsa, qaysi x da f(x) = 1 böladi?', NULL, '["x = -2","x = 2","x = 3","x = 1"]'::jsonb, 1, 'hard', '5 - 2x = 1 => 2x = 4 => x = 2.', 'f(x) = 5 - 2x', true, 'Дана функция f(x) = 5 - 2x. При каком x значение f(x) = 1?', NULL, NULL, '5 - 2x = 1 => 2x = 4 => x = 2.'),
+  ('q_eng_p1', 'course_eng_01', 'skill_eng_vocab', 'Choose the best synonym for the word "Essential":', NULL, '["Optional","Crucial","Dangerous","Rare"]'::jsonb, 1, 'easy', '"Essential" means absolutely necessary or crucial.', NULL, true, 'Выберите лучший синоним к слову «Essential»:', NULL, NULL, '«Essential» означает абсолютно необходимый или ключевой («Crucial»).'),
+  ('q_eng_p2', 'course_eng_01', 'skill_eng_grammar', 'Complete the sentence: "If she ____ harder, she would pass the exam."', NULL, '["studies","has studied","studied","will study"]'::jsonb, 2, 'medium', 'Second Conditional structure: If + Past Simple, would + Verb.', NULL, true, 'Дополните предложение: «If she ____ harder, she would pass the exam.»', NULL, NULL, 'Второе условное наклонение (Second Conditional): If + Past Simple («studied»), would + глагол.'),
+  ('q_eng_p4', 'course_eng_01', 'skill_eng_reading', 'Read the sentence: "Renewable energy sources are becoming more cost-effective each year."', 'What is the main idea?', '["Fossil fuels are disappearing","Renewable energy is too expensive","Solar panels are rare","Clean energy is getting cheaper to produce"]'::jsonb, 3, 'medium', '"Cost-effective" directly relates to getting cheaper and more affordable.', NULL, true, 'Прочитайте предложение: «Renewable energy sources are becoming more cost-effective each year.»', 'Какова основная мысль?', NULL, '«Cost-effective» (экономически эффективный) означает снижение затрат и повышение доступности.'),
+  ('q_live_eng_vocab_context', 'course_eng_01', 'skill_eng_vocab', '«The instructions were brief: only two lines.» Brief sözining ma’nosi nima?', NULL, '["Murakkab","Qisqa","Yaşirin","Rangli"]'::jsonb, 1, 'medium', 'Only two lines iborasi körsatma qisqaligini bildiradi.', NULL, true, NULL, NULL, NULL, NULL),
+  ('q_live_eng_grammar_daily', 'course_eng_01', 'skill_eng_grammar', '«My brother ___ to school every weekday.»', NULL, '["go","going","goes","gone"]'::jsonb, 2, 'medium', 'Doimiy odat uçun Present Simple, uçinçi şaxs birlik uçun goes işlatiladi.', NULL, true, NULL, NULL, NULL, NULL),
+  ('q_live_eng_reading_evidence', 'course_eng_01', 'skill_eng_reading', '«The library stays open until seven on Tuesdays because students attend a study group.» Kutubxona nega seşanba kuni keçroq yopiladi?', NULL, '["Öquvçilar guruhda şuğullanişi uçun","Yangi kitoblar kelgani uçun","Darslar ertaroq tugagani uçun","Dam oliş kuni bölgani uçun"]'::jsonb, 0, 'medium', 'Because boğlovçisidan keyin sabab aytilgan: students attend a study group.', NULL, true, NULL, NULL, NULL, NULL),
+  ('q_live_it_python_len', 'course_it', 'skill_it_python', 'Python’da len([2, 4, 6, 8]) natijasi nima?', NULL, '["8","3","20","4"]'::jsonb, 3, 'medium', 'len röyxatdagi elementlar sonini qaytaradi.', NULL, false, NULL, NULL, NULL, NULL),
+  ('q_live_it_python_compare', 'course_it', 'skill_it_python', 'Python’da 9 > 12 ifodasi qaysi qiymatga teng?', NULL, '["True","False","9","12"]'::jsonb, 1, 'easy', '9 soni 12 dan katta emas, şuning uçun False.', NULL, false, NULL, NULL, NULL, NULL),
+  ('q_live_it_web_link', 'course_it', 'skill_it_web', 'HTML’da havolaning manzili qaysi atributda körsatiladi?', NULL, '["id","class","href","alt"]'::jsonb, 2, 'medium', 'a tegidagi href atributi boğlanadigan manzilni bildiradi.', NULL, false, NULL, NULL, NULL, NULL),
+  ('q_live_it_web_image', 'course_it', 'skill_it_web', 'Rasm oçilmasa, uning tavsifini qaysi atribut beradi?', NULL, '["alt","src","href","lang"]'::jsonb, 0, 'easy', 'alt atributi rasmning matnli muqobil tavsifidir.', NULL, false, NULL, NULL, NULL, NULL),
+  ('q_live_logic_all', 'course_logic', 'skill_logic_puzzles', 'Barça kvadratlar törtburçak. A şakli kvadrat. Nima aniq?', NULL, '["A uçburçak","A doira","A törtburçak","A ning tomonlari soni noma’lum"]'::jsonb, 2, 'easy', 'Umumiy qoida A kvadratiga ham tegişli.', NULL, true, NULL, NULL, NULL, NULL),
+  ('q_live_logic_converse', 'course_logic', 'skill_logic_puzzles', '«Yomğir yoğsa, yöl nam böladi.» Yöl nam. Nima aniq?', NULL, '["Yomğir albatta yoğdi","Yomğir heç qaçon yoğmadi","Yomğir yoğgan-yoğmaganini aniqlab bölmaydi","Yöl albatta suğorilgan"]'::jsonb, 2, 'medium', 'Yöl namligi berilgan. Namlikning sababini faqat şu qoidadan aniqlab bölmaydi.', NULL, true, NULL, NULL, NULL, NULL),
+  ('q_live_logic_pattern_three', 'course_logic', 'skill_logic_patterns', 'Har safar 3 qöşilsa, 5, 8, 11, 14 dan keyin qaysi son keladi?', NULL, '["15","18","16","17"]'::jsonb, 3, 'easy', '14 + 3 = 17.', NULL, true, NULL, NULL, NULL, NULL),
+  ('q_live_logic_pattern_flip', 'course_logic', 'skill_logic_patterns', 'Qonuniyat ketma-ket +2, keyin −1: 6, 8, 7, 9, 8, ... Keyingi had qaysi?', NULL, '["10","9","7","11"]'::jsonb, 0, 'medium', '8 dan keyingi amal +2, şuning uçun keyingi had 10.', NULL, true, NULL, NULL, NULL, NULL),
+  ('q_live_it_python_filter', 'course_it', 'skill_it_python', 'sum(n for n in [2, 3, 4] if n % 2 == 0) qanday natija beradi?', NULL, '["9","4","2","6"]'::jsonb, 3, 'hard', 'Filtr faqat juft sonlarni, ya’ni 2 va 4 ni oladi. Ularning yiğindisi 6.', NULL, false, NULL, NULL, NULL, NULL),
+  ('q_live_it_web_label', 'course_it', 'skill_it_web', '<label for="email"> bilan qaysi input boğlanadi?', NULL, '["<input id=\"email\">","<input name=\"email\">","<input type=\"email\">","<input value=\"email\">"]'::jsonb, 0, 'hard', 'Label tegining for atributi input elementining id qiymatiga teng bölişi kerak.', NULL, false, NULL, NULL, NULL, NULL),
+  ('q_live_logic_puzzles_contrapositive', 'course_logic', 'skill_logic_puzzles', '«Agar A rost bölsa, B rost.» B yolğon ekani ma’lum. A haqida nima aniq?', NULL, '["A rost","A yolğon","A ba’zan rost","Ma’lumot yetarli emas"]'::jsonb, 1, 'hard', 'A rost bölganda B ham rost bölişi kerak edi. B yolğonligi A yolğonligini bildiradi.', NULL, true, NULL, NULL, NULL, NULL),
+  ('q_live_logic_patterns_square', 'course_logic', 'skill_logic_patterns', '2, 5, 10, 17, 26 ketma-ketligi uçun keyingi farq 11 bölsa, keyingi had nima?', NULL, '["35","36","37","38"]'::jsonb, 2, 'hard', '26 + 11 = 37. Ketma-ket hadlar n² + 1 qoidasiga ham mos keladi.', NULL, true, NULL, NULL, NULL, NULL)
+ON CONFLICT (id) DO NOTHING;
 
-  ('q_eng_p1', 'course_eng_01', 'skill_eng_vocab', 'Choose the best synonym for the word "Essential":', NULL, '["Crucial", "Optional", "Dangerous", "Rare"]'::jsonb, 0, 'easy', '"Essential" means absolutely necessary or crucial.', NULL, true),
-  ('q_eng_p2', 'course_eng_01', 'skill_eng_grammar', 'Complete the sentence: "If she ____ harder, she would pass the exam."', NULL, '["studied", "studies", "has studied", "will study"]'::jsonb, 0, 'medium', 'Second Conditional structure: If + Past Simple, would + Verb.', NULL, true),
-  ('q_eng_p3', 'course_eng_01', 'skill_eng_listening', 'Audio context: "We decided to postpone the conference from Tuesday to Friday."', 'Speaker: "Due to schedule conflicts, the conference is postponed to Friday."', '["The conference is on Friday", "The conference is on Tuesday", "The conference is canceled", "The conference is next month"]'::jsonb, 0, 'hard', 'The speaker explicitly states the conference was moved to Friday.', NULL, true),
-  ('q_eng_p4', 'course_eng_01', 'skill_eng_reading', 'Read the sentence: "Renewable energy sources are becoming more cost-effective each year."', 'What is the main idea?', '["Clean energy is getting cheaper to produce", "Fossil fuels are disappearing", "Renewable energy is too expensive", "Solar panels are rare"]'::jsonb, 0, 'medium', '"Cost-effective" directly relates to getting cheaper and more affordable.', NULL, true),
-  ('q_eng_p5', 'course_eng_01', 'skill_eng_listening', 'Audio context: "Please submit your homework before midnight, not tomorrow morning."', 'Speaker: "Remember, the deadline is tonight before 12:00 AM."', '["Before 12:00 AM tonight", "Tomorrow morning", "Next week", "Any time tomorrow"]'::jsonb, 0, 'hard', 'The speaker emphasizes the deadline is tonight before midnight.', NULL, true),
-
-  -- LOGIC placement bank
-  ('q_logic_puz_01', 'course_logic', 'skill_logic_puzzles', 'Barça quşlar uçadi. Çumçu quş. Xulosa nima?', NULL, '["Çumçu uçadi", "Çumçu uça olmaydi", "Xulosa çiqarib bölmaydi", "Barça quşlar çumçu"]'::jsonb, 0, 'easy', 'Deduktiv xulosa: barça quşlar uçsa va çumçu quş bölsa, çumçu ham uçadi.', NULL, true),
-  ('q_logic_puz_02', 'course_logic', 'skill_logic_puzzles', 'Ali Vali’dan katta. Vali Olim’dan katta. Kim eng kiçik?', NULL, '["Olim", "Vali", "Ali", "Aniqlab bölmaydi"]'::jsonb, 0, 'easy', 'Zanjir: Ali > Vali > Olim — eng kiçigi Olim.', NULL, true),
-  ('q_logic_puz_03', 'course_logic', 'skill_logic_puzzles', 'Agar yomğir yoğsa, köça höl böladi. Köça höl emas. Nima deyiş mumkin?', NULL, '["Yomğir yoğmadi", "Yomğir yoğdi", "Köça quruq edi", "Xulosa yöq"]'::jsonb, 0, 'medium', 'Modus tollens: P→Q, ¬Q ⇒ ¬P. Yomğir yoğmagan.', NULL, true),
-  ('q_logic_puz_04', 'course_logic', 'skill_logic_puzzles', 'Uç döst — Ali, Vali, Olim — navbatda turişdi. Ali eng oldinda emas. Vali eng oxirida ham emas. Olim Vali’dan keyin. Tartib qanday?', NULL, '["Vali – Ali – Olim", "Ali – Vali – Olim", "Olim – Vali – Ali", "Vali – Olim – Ali"]'::jsonb, 0, 'hard', 'Olim oxirida (Vali’dan keyin). Ali oldinda emas → 2-örinda. Vali esa oxirida emas va Olim’dan oldin → 1-örinda. Javob: Vali – Ali – Olim.', NULL, true),
-
-  ('q_logic_pat_01', 'course_logic', 'skill_logic_patterns', 'Ketma-ketlikdagi keyingi son: 3, 6, 12, 24, ...', NULL, '["48", "36", "30", "42"]'::jsonb, 0, 'easy', 'Har bir son oldingisidan 2 baravar: 24 × 2 = 48.', NULL, true),
-  ('q_logic_pat_02', 'course_logic', 'skill_logic_patterns', 'Ketma-ketlikdagi keyingi son: 5, 9, 17, 33, ...', NULL, '["65", "49", "60", "66"]'::jsonb, 0, 'medium', 'Qonuniyat: har son oldingisidan 2×−1 → 33×2−1=65.', NULL, true),
-  ('q_logic_pat_03', 'course_logic', 'skill_logic_patterns', 'Kvadratlar ketma-ketligi: 1, 4, 9, 16, 25, ... keyingi son?', NULL, '["36", "30", "35", "49"]'::jsonb, 0, 'medium', 'n² ketma-ketligi: 1²,2²,3²,4²,5²,6²=36.', NULL, true),
-  ('q_logic_pat_04', 'course_logic', 'skill_logic_patterns', 'Ketma-ketlik: 2, 3, 5, 9, 17, ... keyingi son?', NULL, '["33", "26", "31", "25"]'::jsonb, 0, 'hard', 'Har son = oldingisi×2−1: 2→3, 3→5, 5→9, 9→17, 17→33.', NULL, true)
-ON CONFLICT (id) DO UPDATE SET
-  text = EXCLUDED.text,
-  options = EXCLUDED.options;
-
--- 4. ROADMAP NODES
-INSERT INTO public.roadmap_nodes (id, course_id, skill_id, title, description, prerequisites, required_score, is_reinforcement, target_lesson_id, estimated_minutes, order_index, is_active)
+-- 4. ROADMAP NODES (all rows carry valid target_lesson_id & ON CONFLICT DO NOTHING)
+INSERT INTO public.roadmap_nodes (id, course_id, skill_id, title, description, prerequisites, required_score, is_reinforcement, target_lesson_id, estimated_minutes, order_index, is_active, title_ru, description_ru)
 VALUES
-  ('node_math_alg', 'course_math_01', 'skill_math_algebra', 'Algebra asoslari', 'Qisqa köpaytiriş formulalari va köphadlar ustida amallar.', '[]'::jsonb, 50, false, NULL, 15, 1.0, true),
-  ('node_math_eq', 'course_math_01', 'skill_math_equations', 'Tenglamalar', 'Çiziqli tenglamalarni yeçiş qoidalari.', '["node_math_alg"]'::jsonb, 50, false, NULL, 20, 2.0, true),
-  ('node_math_func', 'course_math_01', 'skill_math_functions', 'Funksiyalar', 'Funksiya tuşunçasi, argument va natijani topiş.', '["node_math_eq"]'::jsonb, 50, false, 'lesson_math_functions_01', 10, 3.0, true),
-  ('node_math_graphs', 'course_math_01', 'skill_math_graphs', 'Grafiklar', 'Koordinata öqlarida funksiya grafiklarini çiziş.', '["node_math_func"]'::jsonb, 70, false, NULL, 25, 4.0, true),
-
-  ('node_eng_vocab', 'course_eng_01', 'skill_eng_vocab', 'Vocabulary', 'Akademik söz boyligi va asosiy iboralar.', '[]'::jsonb, 50, false, NULL, 15, 1.0, true),
-  ('node_eng_gram', 'course_eng_01', 'skill_eng_grammar', 'Grammar', 'Şart ergaş gaplar va murakkab tuzilmalar.', '["node_eng_vocab"]'::jsonb, 50, false, NULL, 20, 2.0, true),
-  ('node_eng_list', 'course_eng_01', 'skill_eng_listening', 'Listening', 'Audio xabarlar va vaqt körsatkiçlarini farqlaş.', '["node_eng_gram"]'::jsonb, 50, false, 'lesson_eng_listening_01', 12, 3.0, true),
-  ('node_eng_read', 'course_eng_01', 'skill_eng_reading', 'Reading', 'Matnni tahlil qiliş va xulosa çiqariş.', '["node_eng_list"]'::jsonb, 70, false, NULL, 25, 4.0, true),
-
-  -- LOGIC path
-  ('node_logic_puzzles', 'course_logic', 'skill_logic_puzzles', 'Mantiqiy boşqotirmalar', 'Deduktiv xulosalar va şartli mulohazalarni yeçiş.', '[]'::jsonb, 50, false, 'lesson_logic_puzzles_01', 15, 1.0, true),
-  ('node_logic_patterns', 'course_logic', 'skill_logic_patterns', 'Qonuniyatlar', 'Sonli va şakl qonuniyatlarini topiş va davom ettiriş.', '["node_logic_puzzles"]'::jsonb, 50, false, 'lesson_logic_patterns_01', 18, 2.0, true)
-ON CONFLICT (id) DO UPDATE SET
-  title = EXCLUDED.title,
-  description = EXCLUDED.description
-WHERE roadmap_nodes.course_id <> 'course_math_01';
+  ('node_math_alg', 'course_math_01', 'skill_math_algebra', 'Algebra asoslari', 'Qisqa köpaytiriş formulalari va köphadlar ustida amallar.', '[]'::jsonb, 50, false, 'lesson_math_algebra_01', 15, 1.0, true, 'Основы алгебры', 'Формулы сокращённого умножения и действия с многочленами.'),
+  ('node_math_eq', 'course_math_01', 'skill_math_equations', 'Tenglamalar', 'Çiziqli tenglamalarni yeçiş qoidalari.', '["node_math_alg"]'::jsonb, 50, false, 'lesson_math_equations_01', 20, 2.0, true, 'Уравнения', 'Правила решения линейных уравнений.'),
+  ('node_math_func', 'course_math_01', 'skill_math_functions', 'Funksiyalar', 'Funksiya tuşunçasi, argument va natijani topiş.', '["node_math_eq"]'::jsonb, 50, false, 'lesson_math_functions_01', 10, 3.0, true, 'Функции', 'Понятие функции, аргумент и нахождение результата.'),
+  ('node_math_graphs', 'course_math_01', 'skill_math_graphs', 'Grafiklar', 'Koordinata öqlarida funksiya grafiklarini çiziş.', '["node_math_func"]'::jsonb, 70, false, 'lesson_math_functions_03', 25, 4.0, true, 'Графики', 'Построение графиков функций на координатных осях.'),
+  ('node_eng_vocab', 'course_eng_01', 'skill_eng_vocab', 'Vocabulary', 'Xona buyumlari va joylaşuv predloglari (beside, between, behind).', '[]'::jsonb, 50, false, 'lesson_eng_vocab_01', 15, 1.0, true, 'Лексика', 'Предметы в комнате и предлоги места (beside, between, behind).'),
+  ('node_eng_gram', 'course_eng_01', 'skill_eng_grammar', 'Grammar', 'Present Simple, «to be» va kundalik maktab odatlari.', '["node_eng_vocab"]'::jsonb, 50, false, 'lesson_eng_grammar_01', 20, 2.0, true, 'Грамматика', 'Present Simple, «to be» и школьные привычки.'),
+  ('node_eng_list', 'course_eng_01', 'skill_eng_listening', 'Listening', 'Audio xabarlar va vaqt körsatkiçlarini farqlaş.', '["node_eng_gram"]'::jsonb, 50, false, 'lesson_eng_listening_01', 12, 3.0, true, 'Аудирование', 'Распознавание времени и деталей в аудиосообщениях.'),
+  ('node_eng_read', 'course_eng_01', 'skill_eng_reading', 'Reading', 'Matnni tahlil qiliş va xulosa çiqariş.', '["node_eng_list"]'::jsonb, 70, false, 'lesson_eng_reading_01', 25, 4.0, true, 'Чтение', 'Анализ короткого текста и поиск подтверждающих деталей.'),
+  ('node_logic_puzzles', 'course_logic', 'skill_logic_puzzles', '2. Mantiqiy boğlovçilar · Şartdan töğri xulosa', '«Agar iş topşirilsa, tasdiq keladi». İş topşirilgan. Endi nimani kutasiz?', '["node_logic_connectives"]'::jsonb, 50, false, 'lesson_logic_puzzles_01', 7, 4.0, true, '2. Связки · Вывод из условия', '«Если работа отправлена, приходит подтверждение». Работа отправлена. Чего ждать?'),
+  ('node_logic_patterns', 'course_logic', 'skill_logic_patterns', '5. Qonuniyatlar · Ketma-ketlikdagi özgariş', 'Bir daftar 3 ming, ikkitasi 6 ming, uçtasi 9 ming. Narxdagi har bir qadamni yozing.', '["node_logic_evidence"]'::jsonb, 50, false, 'lesson_logic_patterns_01', 7, 9.0, true, '5. Закономерности · Изменения в последовательности', 'Одна тетрадь стоит 3 тысячи, две — 6, три — 9. Как меняется стоимость?')
+ON CONFLICT (id) DO NOTHING;

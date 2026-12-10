@@ -8,7 +8,7 @@ vi.mock('zustand', async (importOriginal) => {
   const React = await import('react');
   return {
     ...actual,
-    create: ((createState: Parameters<typeof actual.create>[0]) => {
+    create: ((createState?: import('zustand').StateCreator<unknown>) => {
       if (!createState) return actual.create;
       const api = actual.create(createState);
       return Object.assign(
@@ -20,7 +20,8 @@ vi.mock('zustand', async (importOriginal) => {
           ),
         api,
       );
-    }) as typeof actual.create,
+      // Runtime stand-in for the overloaded generic create(); the double cast is confined to this mock boundary.
+    }) as unknown as typeof actual.create,
   };
 });
 
@@ -118,38 +119,54 @@ describe('M5.1 English Placement, Adaptive/SRS, Deferred B2-C2 & Yolchi AI', () 
       expect(approved).toBeDefined();
       expect(approved?.kind).toBe('audio');
       expect(approved?.language).toBe('en');
-      expect(approved?.provenance).toBe('local-system-speech');
+      expect(approved?.provenance).toBe('edge-tts-neural-bre-ame');
       expect(approved?.durationSeconds).toBeGreaterThan(0);
       const publicPath = resolve(process.cwd(), 'public', approved!.source.replace(/^\//, ''));
       expect(existsSync(publicPath)).toBe(true);
     }
   });
 
-  it('starts English placement at easy (A1), prevents miss jumps to hard, and computes scores strictly over answered items', () => {
+  it('starts English placement at medium (A2), steps down to easy (A1) on miss or up to hard (B1) on hit, and computes scores strictly over answered items', () => {
     const engBank = PLACEMENT_QUESTIONS['course_eng_01'];
     const skills = ['skill_eng_vocab', 'skill_eng_grammar', 'skill_eng_listening', 'skill_eng_reading'];
 
     const first = AdaptiveQuestionSelector.getNextQuestion(engBank, skills, [], 2);
-    expect(first?.difficulty).toBe('easy');
-    expect(first?.cefrLevel).toBe('A1');
+    expect(first?.difficulty).toBe('medium');
+    expect(first?.cefrLevel).toBe('A2');
 
-    // Miss on easy A1 vocab -> next vocab question should stay medium (never hard if easy exhausted)
+    // Miss on medium A2 vocab -> next vocab question steps down to easy (A1), never hard
     const afterMiss = AdaptiveQuestionSelector.getNextQuestion(
       engBank,
       skills,
       [
-        { questionId: first!.id, skillId: 'skill_eng_vocab', difficulty: 'easy', isCorrect: false },
-        { questionId: 'q_eng_place_grammar_a1', skillId: 'skill_eng_grammar', difficulty: 'easy', isCorrect: true },
-        { questionId: 'q_eng_place_listening_a1', skillId: 'skill_eng_listening', difficulty: 'easy', isCorrect: true },
-        { questionId: 'q_eng_place_reading_a1', skillId: 'skill_eng_reading', difficulty: 'easy', isCorrect: true },
+        { questionId: first!.id, skillId: 'skill_eng_vocab', difficulty: 'medium', isCorrect: false },
+        { questionId: 'q_eng_place_grammar_a2', skillId: 'skill_eng_grammar', difficulty: 'medium', isCorrect: true },
+        { questionId: 'q_eng_place_listening_a2', skillId: 'skill_eng_listening', difficulty: 'medium', isCorrect: true },
+        { questionId: 'q_eng_place_reading_a2', skillId: 'skill_eng_reading', difficulty: 'medium', isCorrect: true },
       ],
       2,
     );
     expect(afterMiss?.skillId).toBe('skill_eng_vocab');
-    expect(afterMiss?.difficulty).toBe('medium');
+    expect(afterMiss?.difficulty).toBe('easy');
+
+    // Hit on medium A2 grammar -> next grammar question escalates to hard (B1)
+    const afterHit = AdaptiveQuestionSelector.getNextQuestion(
+      engBank,
+      skills,
+      [
+        { questionId: first!.id, skillId: 'skill_eng_vocab', difficulty: 'medium', isCorrect: false },
+        { questionId: 'q_eng_place_grammar_a2', skillId: 'skill_eng_grammar', difficulty: 'medium', isCorrect: true },
+        { questionId: 'q_eng_place_listening_a2', skillId: 'skill_eng_listening', difficulty: 'medium', isCorrect: true },
+        { questionId: 'q_eng_place_reading_a2', skillId: 'skill_eng_reading', difficulty: 'medium', isCorrect: true },
+        { questionId: afterMiss!.id, skillId: 'skill_eng_vocab', difficulty: 'easy', isCorrect: true },
+      ],
+      2,
+    );
+    expect(afterHit?.skillId).toBe('skill_eng_grammar');
+    expect(afterHit?.difficulty).toBe('hard');
 
     // 8 answered items out of 12-item bank -> 8/8 = 100%, 0/8 = 0% (never 67% from unasked 4)
-    const asked8 = engBank.filter((q) => q.difficulty !== 'hard');
+    const asked8 = engBank.filter((q) => q.difficulty !== 'easy');
     expect(asked8).toHaveLength(8);
     const allRight = SkillScoringEngine.computePlacementScores(
       'course_eng_01',
@@ -178,7 +195,7 @@ describe('M5.1 English Placement, Adaptive/SRS, Deferred B2-C2 & Yolchi AI', () 
     const useCase = new SubmitPlacementTestUseCase(courseRepo, learnerRepo);
 
     const bank = await courseRepo.getPlacementQuestions('course_eng_01');
-    const asked8 = bank.filter((q) => q.difficulty !== 'hard');
+    const asked8 = bank.filter((q) => q.difficulty !== 'easy');
     const perfectSubs: QuestionAnswerSubmission[] = asked8.map((q) => ({
       questionId: q.id,
       selectedIndex: q.correctIndex ?? 0,
@@ -265,7 +282,7 @@ describe('M5.1 English Placement, Adaptive/SRS, Deferred B2-C2 & Yolchi AI', () 
       </AuthProvider>,
     );
     expect(htmlUz).toContain('<audio');
-    expect(htmlUz).toContain('src="/lesson-media/english/placement/q_eng_place_listening_a1.wav"');
+    expect(htmlUz).toContain('src="/lesson-media/english/placement/q_eng_place_listening_a1.m4a"');
     expect(htmlUz).toContain('Matnli bayon');
     expect(htmlUz).not.toContain('<details open');
 
@@ -307,7 +324,8 @@ describe('M5.1 English Placement, Adaptive/SRS, Deferred B2-C2 & Yolchi AI', () 
       </AuthProvider>,
     );
     expect(resultHtml).toContain('CEFR daraja: B1');
-    expect(resultHtml).toContain('DEFERRED');
+    expect(resultHtml).toContain('B2–C2');
+    expect(resultHtml).not.toContain('(DEFERRED)');
   });
 
   it('supports placement-aware A2/B1 entry, 50-69 targeted practice, 2x-mistake remedial UI, and Deferred B2-C2 display', async () => {
@@ -408,13 +426,14 @@ describe('M5.1 English Placement, Adaptive/SRS, Deferred B2-C2 & Yolchi AI', () 
       </AuthProvider>,
     );
     expect(roadmapHtml).toContain('CEFR darajalari · A1–B1');
-    expect(roadmapHtml).toContain('Keyingi bosqiç (DEFERRED)');
-    expect(roadmapHtml).toContain('text-[#FCD34D]');
-    expect(roadmapHtml).not.toContain('text-[#92400E]');
-    expect(roadmapHtml).not.toContain('text-[#047857]');
-    expect(roadmapHtml).not.toContain('text-[#9F1239]');
-    expect(roadmapHtml).not.toContain('text-[#0369A1]');
-    expect(roadmapHtml).not.toContain('text-[#5b21b6]');
+    expect(roadmapHtml).toContain('Keyingi bosqiçda');
+    expect(roadmapHtml).not.toContain('(DEFERRED)');
+    expect(roadmapHtml).toContain('var(--status-amber-fg)');
+    expect(roadmapHtml).not.toContain('text-[#FCD34D]');
+    expect(roadmapHtml).not.toContain('text-[#6EE7B7]');
+    expect(roadmapHtml).not.toContain('text-[#FDA4AF]');
+    expect(roadmapHtml).not.toContain('text-[#67E8F9]');
+    expect(roadmapHtml).not.toContain('text-[#C4B5FD]');
     const visibleRoadmapText = roadmapHtml.replace(/<[^>]+>/g, ' ');
     expect(visibleRoadmapText).not.toContain('node_eng_b1_exit');
     const b2Slice = roadmapHtml.slice(roadmapHtml.indexOf('data-cefr-level="B2"'));
@@ -823,7 +842,7 @@ describe('M5.1 English Placement, Adaptive/SRS, Deferred B2-C2 & Yolchi AI', () 
   it('recomputes CEFR on Supabase retake, completes word_match in ReinforcementModal, isolates submitAnswerAttempt, and fixes light contrast', async () => {
     // 1. Live Supabase placement retake recomputes 'B1' over stale 'A1'
     const engBank = PLACEMENT_QUESTIONS['course_eng_01'];
-    const asked8 = engBank.filter((q) => q.difficulty !== 'hard');
+    const asked8 = engBank.filter((q) => q.difficulty !== 'easy');
     const staleProfile: LearnerProfile = {
       id: 'learner_sb_01',
       name: 'Retaker',
@@ -926,7 +945,6 @@ describe('M5.1 English Placement, Adaptive/SRS, Deferred B2-C2 & Yolchi AI', () 
       questionId: 'q_eng_place_grammar_a1',
       selectedIndex: 0,
       selectedAnswer: 'is',
-      isCorrect: true,
     });
     const afterPlacementAttempt = await memRepo.getProfile();
     expect(afterPlacementAttempt.scoresByCourse['course_eng_01']).toBeUndefined();
@@ -960,14 +978,16 @@ describe('M5.1 English Placement, Adaptive/SRS, Deferred B2-C2 & Yolchi AI', () 
         <Badge variant="purple">Purple</Badge>
       </div>,
     );
-    expect(badgeHtml).toContain('text-[#FCD34D]');
-    expect(badgeHtml).toContain('text-[#6EE7B7]');
-    expect(badgeHtml).toContain('text-[#FDA4AF]');
-    expect(badgeHtml).toContain('text-[#67E8F9]');
-    expect(badgeHtml).toContain('text-[#C4B5FD]');
-    expect(badgeHtml).not.toContain('text-[#92400E]');
-    expect(badgeHtml).not.toContain('text-[#047857]');
-    expect(badgeHtml).not.toContain('text-[#9F1239]');
+    expect(badgeHtml).toContain('var(--status-amber-fg)');
+    expect(badgeHtml).toContain('var(--status-emerald-fg)');
+    expect(badgeHtml).toContain('var(--status-rose-fg)');
+    expect(badgeHtml).toContain('var(--status-teal-fg)');
+    expect(badgeHtml).toContain('var(--status-purple-fg)');
+    expect(badgeHtml).not.toContain('text-[#FCD34D]');
+    expect(badgeHtml).not.toContain('text-[#6EE7B7]');
+    expect(badgeHtml).not.toContain('text-[#FDA4AF]');
+    expect(badgeHtml).not.toContain('text-[#67E8F9]');
+    expect(badgeHtml).not.toContain('text-[#C4B5FD]');
 
     const starter = ENGLISH_ALL_LESSONS['lesson_eng_starter'];
     const engCourse = SEED_COURSES.find((c) => c.id === 'course_eng_01')!;
@@ -983,6 +1003,7 @@ describe('M5.1 English Placement, Adaptive/SRS, Deferred B2-C2 & Yolchi AI', () 
       lastAnswerResult: {
         isCorrect: false,
         selectedOption: 'Sam',
+        correctOption: '',
         explanation: 'Write a full sentence.',
       },
       consecutiveMistakes: 2,
@@ -994,8 +1015,8 @@ describe('M5.1 English Placement, Adaptive/SRS, Deferred B2-C2 & Yolchi AI', () 
         <InteractiveLessonView lessonId="lesson_eng_starter" onFinish={() => {}} onBackToRoadmap={() => {}} />
       </AuthProvider>,
     );
-    expect(lessonLightHtml).toContain('text-[#FCD34D]');
-    expect(lessonLightHtml).not.toContain('text-[#92400E]');
+    expect(lessonLightHtml).toContain('var(--status-amber-fg)');
+    expect(lessonLightHtml).not.toContain('text-[#FCD34D]');
     expect(lessonLightHtml).toContain('Qöşimça maşq');
     expect(lessonLightHtml).not.toContain('Mustahkamlaş maşqi');
 

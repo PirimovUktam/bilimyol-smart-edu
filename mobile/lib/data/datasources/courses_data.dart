@@ -22,16 +22,24 @@ const List<Course> seedCourses = [
     ],
     lessons: [
       'lesson_math_algebra_01',
+      'lesson_math_prealgebra_bridge',
+      'lesson_math_equations_bridge',
       'lesson_math_equations_01',
       'lesson_math_functions_01',
       'lesson_math_functions_02',
+      'lesson_math_axes_bridge',
       'lesson_math_functions_03',
       'lesson_math_starter',
       'lesson_math_foundation_02',
     ],
     starterLessonId: 'lesson_math_starter',
-    foundationLessonIds: ['lesson_math_starter', 'lesson_math_foundation_02'],
-    totalStudentsEstimate: 1420,
+    foundationLessonIds: [
+      'lesson_math_starter',
+      'lesson_math_foundation_02',
+      'lesson_math_prealgebra_bridge',
+      'lesson_math_equations_bridge',
+      'lesson_math_axes_bridge',
+    ],
   ),
   Course(
     id: 'course_eng_01',
@@ -88,7 +96,6 @@ const List<Course> seedCourses = [
     ],
     starterLessonId: 'lesson_eng_starter',
     foundationLessonIds: ['lesson_eng_starter', 'lesson_eng_foundation_02'],
-    totalStudentsEstimate: 1890,
   ),
   Course(
     id: 'course_logic',
@@ -106,6 +113,5 @@ const List<Course> seedCourses = [
     lessons: logicLessonIds,
     starterLessonId: 'lesson_logic_starter',
     foundationLessonIds: ['lesson_logic_starter', 'lesson_logic_foundation_02'],
-    totalStudentsEstimate: 850,
   ),
 ];

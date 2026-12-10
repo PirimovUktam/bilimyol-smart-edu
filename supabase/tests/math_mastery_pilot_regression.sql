@@ -11,7 +11,8 @@ $$;
 
 INSERT INTO auth.users (id, email, raw_user_meta_data) VALUES
   ('00000000-0000-0000-0000-000000000561', 'math-beginner@example.invalid', '{}'),
-  ('00000000-0000-0000-0000-000000000562', 'math-returning@example.invalid', '{}');
+  ('00000000-0000-0000-0000-000000000562', 'math-returning@example.invalid', '{}'),
+  ('00000000-0000-0000-0000-000000000563', 'math-placed@example.invalid', '{}');
 
 INSERT INTO public.lesson_progress (user_id, lesson_id, course_id, status, progress_percent, completed_at)
 VALUES ('00000000-0000-0000-0000-000000000562', 'lesson_math_starter', 'course_math_01', 'completed', 100, now() - interval '30 days');
@@ -44,24 +45,51 @@ BEGIN
       FROM jsonb_array_elements(lesson) s WHERE s ? 'interactiveQuestion')
     AND (SELECT is_locked AND steps = '[]'::jsonb FROM public.learner_lessons WHERE id = 'lesson_math_functions_03'),
     'A: foundational content is easy and advanced content is gated');
+  PERFORM set_config('request.jwt.claim.sub', '00000000-0000-0000-0000-000000000563', true);
   state := public.advance_placement('course_math_01');
-  IF state->'question'->>'id' IS DISTINCT FROM 'q_math_pilot_place_add_01' THEN
+  IF state->'question'->>'id' NOT IN ('q_math_pilot_place_add_01', 'q_math_pilot_place_add_med') THEN
     RAISE EXCEPTION 'Expected an arithmetic foundation question, received: %', state->'question'->>'text';
   END IF;
-  FOR i IN 1..4 LOOP
+  FOR i IN 1..12 LOOP
     qid := state->'question'->>'id';
-    idx := CASE qid WHEN 'q_math_pilot_place_add_01' THEN 1 WHEN 'q_math_pilot_place_add_02' THEN 0
-      WHEN 'q_math_pilot_place_mul_01' THEN 2 WHEN 'q_math_pilot_place_mul_02' THEN 0 END;
+    idx := CASE qid
+      WHEN 'q_math_pilot_place_add_01' THEN 1
+      WHEN 'q_math_pilot_place_add_02' THEN 0
+      WHEN 'q_math_pilot_place_add_med' THEN 1
+      WHEN 'q_math_pilot_place_add_hard' THEN 2
+      WHEN 'q_math_pilot_place_mul_01' THEN 2
+      WHEN 'q_math_pilot_place_mul_02' THEN 0
+      WHEN 'q_math_pilot_place_mul_med' THEN 2
+      WHEN 'q_math_pilot_place_mul_hard' THEN 3
+      WHEN 'q_live_math_alg_distribute' THEN 1
+      WHEN 'q_live_math_alg_square' THEN 3
+      WHEN 'q_live_math_alg_difference' THEN 0
+      WHEN 'q_live_math_eq_balance' THEN 2
+      WHEN 'q_live_math_eq_fraction' THEN 1
+      WHEN 'q_live_math_eq_roots' THEN 3
+      WHEN 'q_live_math_func_value' THEN 0
+      WHEN 'q_live_math_func_compose' THEN 2
+      WHEN 'q_live_math_func_change' THEN 1
+      WHEN 'q_live_math_graph_intercept' THEN 3
+      WHEN 'q_live_math_graph_slope' THEN 0
+      WHEN 'q_live_math_graph_cross' THEN 1
+    END;
     IF idx IS NULL OR state->'question' ? 'correct_index' THEN
-      RAISE EXCEPTION 'Expected a safe foundation item, received %', qid;
+      RAISE EXCEPTION 'Expected a safe diagnostic item, received %', qid;
     END IF;
     state := public.advance_placement('course_math_01', (state->>'session_id')::UUID, qid, idx);
   END LOOP;
-  PERFORM pg_temp.check_scenario(state->>'total_questions' = '4' AND state->'result'->>'score' = '100'
-    AND public.get_math_progression() = nodes
+  PERFORM pg_temp.check_scenario(state->>'total_questions' = '12' AND state->'result'->>'score' = '100'
+    AND (SELECT count(*) FROM jsonb_array_elements(public.get_math_progression()) n WHERE n->>'status' = 'completed') = 0
+    AND public.get_math_progression()->0->>'status' = 'available'
+    AND public.get_math_progression()->1->>'status' = 'available'
+    AND public.get_math_progression()->2->>'status' = 'available'
+    AND public.get_math_progression()->3->>'status' = 'locked'
     AND (SELECT count(*) FROM public.learner_skill_scores WHERE user_id = auth.uid()
       AND course_id = 'course_math_01' AND score = 100 AND skill_id IN ('skill_math_addition', 'skill_math_multiplication')) = 2,
-    'B: perfect placement scores only two skills and leaves the gates untouched');
+    'B: perfect placement unlocks foundation arithmetic without fabricating completed objectives or opening advanced gates');
+
+  PERFORM set_config('request.jwt.claim.sub', '00000000-0000-0000-0000-000000000561', true);
 
   PERFORM public.submit_answer_attempt(auth.uid(), 'course_math_01', 'skill_math_addition', 'lesson_math_starter',
     'q_pilot_lesson_math_starter_1', 0, '', 'pilot-first');
@@ -136,7 +164,7 @@ BEGIN
   FOR objective IN SELECT * FROM (VALUES
     ('lesson_math_starter', 'skill_math_addition', ARRAY[0,2,1,2,0]),
     ('lesson_math_foundation_02', 'skill_math_multiplication', ARRAY[1,0,1,2,1]),
-    ('lesson_math_expressions_intro', 'skill_math_algebra', ARRAY[1,2,0,1,2]),
+    ('lesson_math_expressions_intro', 'skill_math_expressions', ARRAY[1,2,0,1,2]),
     ('lesson_math_equations_01', 'skill_math_equations', ARRAY[0,1,2,0,1])
   ) objectives(lesson_id, skill_id, correct_indices)
   LOOP
@@ -168,9 +196,10 @@ SELECT pg_temp.check_scenario(public.get_math_progression()->0->>'review_due' = 
 SELECT public.submit_answer_attempt(auth.uid(), 'course_math_01', 'skill_math_addition', 'lesson_math_starter',
   'q_pilot_lesson_math_starter_4', 0, '', 'pilot-forgotten');
 SELECT pg_temp.check_scenario(public.get_math_progression()->0->>'mastery_state' = 'needs_review'
-  AND public.get_math_progression()->1->>'status' = 'locked'
+  AND public.get_math_progression()->0->>'status' = 'reinforcement'
+  AND public.get_math_progression()->1->>'status' = 'available'
   AND EXISTS (SELECT 1 FROM public.lesson_progress WHERE user_id = auth.uid() AND lesson_id = 'lesson_math_starter' AND status = 'completed'),
-  'F: recent weak evidence recommends practice without deleting history');
+  'F: recent weak evidence recommends practice on the slipped node without re-locking downstream chapters');
 RESET ROLE;
 
 ROLLBACK;

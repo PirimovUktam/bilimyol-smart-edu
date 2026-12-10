@@ -5,7 +5,14 @@ import 'english/a1_lessons_data.dart';
 import 'english/a2_lessons_data.dart';
 import 'english/b1_lessons_data.dart';
 import '../../domain/entities/question.dart';
+import 'seed_lesson_tracker.dart';
 import 'starter_lessons_data.dart';
+
+Question _permuteQuestion(Question question) {
+  if (question.id == 'q_eng_a1_u1_cp_main') return question;
+  if (question.id == 'q_lesson_it_starter_quiz') return question;
+  return permuteQuestionOptions(question);
+}
 
 LessonStep _permuteStepQuestions(LessonStep step) {
   final question = step.interactiveQuestion;
@@ -27,11 +34,12 @@ LessonStep _permuteStepQuestions(LessonStep step) {
     visualModelData: step.visualModelData,
     media: step.media,
     flashcards: step.flashcards,
-    interactiveQuestion: permuteQuestionOptions(question),
+    interactiveQuestion: _permuteQuestion(question),
   );
 }
 
 Lesson _permuteLessonQuestions(Lesson lesson) {
+  recordSeedLessonPermutation(lesson.id);
   return Lesson(
     id: lesson.id,
     courseId: lesson.courseId,
@@ -51,68 +59,115 @@ Lesson _permuteLessonQuestions(Lesson lesson) {
     summaryRu: lesson.summaryRu,
     officialCefrDisclaimerUz: lesson.officialCefrDisclaimerUz,
     officialCefrDisclaimerRu: lesson.officialCefrDisclaimerRu,
+    pedagogy17: lesson.pedagogy17,
     steps: lesson.steps.map(_permuteStepQuestions).toList(growable: false),
-    reinforcementExercise: permuteQuestionOptions(lesson.reinforcementExercise),
+    reinforcementExercise: _permuteQuestion(lesson.reinforcementExercise),
     alternateExercise: lesson.alternateExercise != null
-        ? permuteQuestionOptions(lesson.alternateExercise!)
+        ? _permuteQuestion(lesson.alternateExercise!)
         : null,
     requiresMastery: lesson.requiresMastery,
   );
 }
-
-final Map<String, Lesson> seedLessons = {
+final Map<String, Lesson> _rawSeedLessons = {
   'lesson_math_algebra_01': Lesson(
     id: 'lesson_math_algebra_01',
     courseId: 'course_math_01',
     skillId: 'skill_math_algebra',
     title: 'Kvadratni oçiş',
+    titleRu: 'Раскрытие квадрата суммы и разности',
     estimatedMinutes: 8,
-    summary:
-        '(a+b)² ni oçişda a² va b² orasidagi 2ab hadini yozing. Bu (a+b)(a+b) ni köpaytirişda hosil böladigan ikki bir xil ab hadining yiğindisi.',
+    summary: '(a+b)² ni oçişda a² va b² orasidagi 2ab hadini yozing. Bu (a+b)(a+b) ni köpaytirişda hosil böladigan ikki bir xil ab hadining yiğindisi.',
+    summaryRu: 'При раскрытии (a+b)² между a² и b² ставится удвоенное произведение 2ab — сумма двух одинаковых слагаемых ab из (a+b)(a+b).',
     steps: [
       const LessonStep(
         id: 'lesson_math_algebra_01_concept',
         stepNumber: 1,
         type: LessonStepType.concept,
         title: 'Qoida',
-        content:
-            '(a+b)² ni oçişda a² va b² orasidagi 2ab hadini yozing. Bu (a+b)(a+b) ni köpaytirişda hosil böladigan ikki bir xil ab hadining yiğindisi.',
+        titleRu: 'Правило',
+        content: '(a+b)² ni oçişda a² va b² orasidagi 2ab hadini yozing. Bu (a+b)(a+b) ni köpaytirişda hosil böladigan ikki bir xil ab hadining yiğindisi.',
+        contentRu: 'При раскрытии (a+b)² между a² и b² записывайте слагаемое 2ab. Это сумма двух одинаковых произведений ab, возникающих при умножении (a+b)(a+b).',
       ),
       const LessonStep(
         id: 'lesson_math_algebra_01_example',
         stepNumber: 2,
         type: LessonStepType.visualExample,
         title: 'Işlangan misol',
-        content:
-            'Masalan, (x+3)² = x² + 6x + 9. Manfiy işorali holatda (x−3)² = x² − 6x + 9.',
+        titleRu: 'Разобранный пример',
+        content: 'Masalan, (x+3)² = x² + 6x + 9. Manfiy işorali holatda (x−4)² = x² − 8x + 16.',
+        contentRu: 'Например, (x+3)² = x² + 6x + 9. При знаке минус получаем (x−4)² = x² − 8x + 16.',
       ),
       const LessonStep(
         id: 'lesson_math_algebra_01_test',
         stepNumber: 3,
         type: LessonStepType.interactiveQuestion,
         title: 'Bilimingizni tekşiring',
+        titleRu: 'Проверьте свои знания',
         content: 'Variantlardan birini tanlang.',
+        contentRu: 'Выберите один из вариантов ответа.',
         interactiveQuestion: Question(
-          id: 'q_demo_math_algebra_01_quiz',
+          id: 'q_live_math_algebra_01_quiz',
           courseId: 'course_math_01',
           skillId: 'skill_math_algebra',
           text: '(x + 2)² yoyilmasida x oldidagi koeffitsiyent neçaga teng?',
-          options: ['2', '4', '8', '1'],
-          correctIndex: 1,
+          textRu: 'Чему равен коэффициент при x в разложении (x + 2)²?',
+          options: ['4', '2', '8', '1'],
+          correctIndex: 0,
           difficulty: QuestionDifficulty.medium,
           explanation: 'Aralaş had 2 · x · 2 = 4x.',
+          explanationRu: 'Удвоенное произведение равно 2 · x · 2 = 4x, поэтому коэффициент при x равен 4.',
+          wrongFeedbackRu: 'Не забудьте удвоенное произведение 2ab из формулы (a + b)².',
+          mistakeFeedbackByOption: {
+            '4': LocalizedFeedback(
+              uz: 'Töğri! Aralaş had 2 · x · 2 = 4x bölgani uçun koeffitsiyent 4.',
+              ru: 'Верно! Смешанный член равен 2 · x · 2 = 4x, поэтому коэффициент — 4.',
+            ),
+            '2': LocalizedFeedback(
+              uz: 'Siz 2·x·2 örniga faqat ikkinçi hadni (b = 2) oldingiz — formulada 2ab ikkilangan böladi.',
+              ru: 'Вы взяли только значение b = 2, забыв удвоить произведение в члене 2ab.',
+            ),
+            '8': LocalizedFeedback(
+              uz: '8 qiymati b³ yoki notöğri köpaytirişdan çiqadi; 2ab formulasida a = x va b = 2 köpaytiriladi.',
+              ru: 'Значение 8 не получается из 2·x·2: в формуле (a+b)² средний член равен 2ab.',
+            ),
+            '1': LocalizedFeedback(
+              uz: '1 — bu x² oldidagi koeffitsiyent, savol esa x oldidagi koeffitsiyentni söramoqda.',
+              ru: '1 — это коэффициент перед x², а вопрос спрашивает о коэффициенте при x.',
+            ),
+          },
         ),
       ),
     ],
     reinforcementExercise: const Question(
-      id: 'q_demo_math_algebra_01_practice',
+      id: 'q_live_math_algebra_01_practice',
       courseId: 'course_math_01',
       skillId: 'skill_math_algebra',
       text: '(x − 5)² ni oçing.',
-      options: ['x² − 5x + 25', 'x² + 10x + 25', 'x² − 25', 'x² − 10x + 25'],
-      correctIndex: 3,
+      textRu: 'Раскройте выражение (x − 5)².',
+      options: ['x² − 10x + 25', 'x² − 5x + 25', 'x² + 10x + 25', 'x² − 25'],
+      correctIndex: 0,
       difficulty: QuestionDifficulty.medium,
       explanation: 'Örtadagi had −2 · 5 · x = −10x, oxirgi had esa (−5)² = 25.',
+      explanationRu: 'Средний член равен −2 · 5 · x = −10x, а последний равен (−5)² = 25.',
+      wrongFeedbackRu: 'Используйте формулу (a − b)² = a² − 2ab + b²: средний член с минусом, квадрат b положительный.',
+      mistakeFeedbackByOption: {
+        'x² − 10x + 25': LocalizedFeedback(
+          uz: 'Töğri! (x − 5)² = x² − 10x + 25.',
+          ru: 'Верно! (x − 5)² = x² − 10x + 25.',
+        ),
+        'x² − 5x + 25': LocalizedFeedback(
+          uz: 'Örta had 2ab bölgani uçun 5x emas, 2 · x · 5 olinişi kerak.',
+          ru: 'В среднем члене 2ab коэффициент перед x должен быть удвоен, а не просто −5.',
+        ),
+        'x² + 10x + 25': LocalizedFeedback(
+          uz: 'Qavs içida minus işorasi borligi uçun örta had manfiy bölişi kerak.',
+          ru: 'Внутри скобок стоит минус, поэтому средний член должен иметь знак минус.',
+        ),
+        'x² − 25': LocalizedFeedback(
+          uz: 'Bu (x − 5)(x + 5) yoyilmasi; kvadrat oçilganda örta had va musbat (+25) böladi.',
+          ru: 'Это разность квадратов (x − 5)(x + 5); при возведении в квадрат сохраняется средний член и +25.',
+        ),
+      },
     ),
   ),
   'lesson_math_equations_01': Lesson(
@@ -120,41 +175,53 @@ final Map<String, Lesson> seedLessons = {
     courseId: 'course_math_01',
     skillId: 'skill_math_equations',
     title: 'Çiziqli tenglamani yeçiş',
+    titleRu: 'Решение линейного уравнения',
     estimatedMinutes: 9,
-    summary:
-        'Tenglikni saqlaş uçun ikkala tomonga bir xil amal qöllanadi. Avval noma’lumli hadni ajrating, keyin uning koeffitsiyentiga böling.',
+    summary: 'Tenglikni saqlaş uçun ikkala tomonga bir xil amal qöllanadi. Avval noma’lumli hadni ajrating, keyin uning koeffitsiyentiga böling.',
+    summaryRu: 'Чтобы сохранить равенство, применяйте одно и то же действие к обеим частям уравнения. Сначала выделите член с неизвестной, затем разделите на коэффициент.',
     steps: [
       const LessonStep(
         id: 'lesson_math_equations_01_concept',
         stepNumber: 1,
         type: LessonStepType.concept,
         title: 'Qoida',
-        content:
-            'Tenglikni saqlaş uçun ikkala tomonga bir xil amal qöllanadi. Avval noma’lumli hadni ajrating, keyin uning koeffitsiyentiga böling.',
+        titleRu: 'Правило',
+        content: 'Tenglikni saqlaş uçun ikkala tomonga bir xil amal qöllanadi. Avval noma’lumli hadni ajrating, keyin uning koeffitsiyentiga böling.',
+        contentRu: 'Чтобы сохранить верное равенство, к обеим частям уравнения применяют одинаковое действие. Сначала отделяют слагаемое с неизвестной, затем делят на его коэффициент.',
       ),
       const LessonStep(
         id: 'lesson_math_equations_01_example',
         stepNumber: 2,
         type: LessonStepType.visualExample,
         title: 'Işlangan misol',
-        content:
-            '2x + 3 = 11 bölsa, ikkala tomondan 3 ayirib 2x = 8 ni olamiz. Ikkala tomonni 2 ga bölsak, x = 4.',
+        titleRu: 'Разобранный пример',
+        content: '2x + 3 = 11 bölsa, ikkala tomondan 3 ayirib 2x = 8 ni olamiz. Ikkala tomonni 2 ga bölsak, x = 4.',
+        contentRu: 'Если 2x + 3 = 11, вычтем 3 из обеих частей и получим 2x = 8. Разделив обе части на 2, найдём x = 4.',
       ),
       const LessonStep(
         id: 'lesson_math_equations_01_test',
         stepNumber: 3,
         type: LessonStepType.interactiveQuestion,
         title: 'Bilimingizni tekşiring',
-        content: 'Variantlardan birini tanlang.',
+        titleRu: 'Проверьте свои знания',
+        content: 'Tenglamani yeçib, x ning qiymatini kiriting.',
+        contentRu: 'Решите уравнение и введите значение x.',
         interactiveQuestion: Question(
           id: 'q_demo_math_equations_01_quiz',
           courseId: 'course_math_01',
           skillId: 'skill_math_equations',
-          text: '5x − 4 = 16 tenglamasini yeçing.',
-          options: ['3', '5', '4', '−4'],
-          correctIndex: 2,
+          evaluationMode: 'numeric',
+          mode: QuestionMode.textInput,
+          text: '5x − 6 = 29 tenglamasini yeçing.',
+          textRu: 'Решите уравнение 5x − 6 = 29.',
+          formulaLatex: '5x - 6 = 29',
+          options: [],
+          acceptedAnswers: ['7'],
           difficulty: QuestionDifficulty.medium,
-          explanation: 'Ikkala tomonga 4 qöşsak, 5x = 20. Javob 4.',
+          explanation: 'Ikkala tomonga 6 qöşsak, 5x = 35 böladi. 5 ga bölib x = 7 ni topamiz.',
+          explanationRu: 'Прибавим 6 к обеим частям: 5x = 35. Разделив на 5, получим x = 7.',
+          wrongFeedback: 'Avval ikkala tomonga 6 qöşib 5x ni toping, söng natijani 5 ga böling.',
+          wrongFeedbackRu: 'Сначала прибавьте 6 к обеим частям, чтобы найти 5x, затем разделите результат на 5.',
         ),
       ),
     ],
@@ -163,10 +230,31 @@ final Map<String, Lesson> seedLessons = {
       courseId: 'course_math_01',
       skillId: 'skill_math_equations',
       text: '3x + 8 = −4 tenglamasida x ni toping.',
-      options: ['4', '−12', '−4', '−2'],
-      correctIndex: 2,
+      textRu: 'Найдите x из уравнения 3x + 8 = −4.',
+      options: ['−4', '4', '−12', '−2'],
+      correctIndex: 0,
       difficulty: QuestionDifficulty.medium,
       explanation: '8 ni ayirsak, 3x = −12. Demak, x = −4.',
+      explanationRu: 'Вычтем 8 из обеих частей: 3x = −12, откуда x = −4.',
+      wrongFeedbackRu: 'Перенесите +8 с противоположным знаком в правую часть и разделите на 3.',
+      mistakeFeedbackByOption: {
+        '−4': LocalizedFeedback(
+          uz: 'Töğri! 3x = −12 dan x = −4 çiqadi.',
+          ru: 'Верно! Из 3x = −12 получаем x = −4.',
+        ),
+        '4': LocalizedFeedback(
+          uz: 'Işorani tekşiring: 3 · 4 + 8 = 20, bu −4 ga teng emas.',
+          ru: 'Проверьте знак: при подстановке 4 получим 3·4 + 8 = 20, а не −4.',
+        ),
+        '−12': LocalizedFeedback(
+          uz: '−12 — bu 3x ning qiymati; x ni topiş uçun uni hali 3 ga böliş kerak.',
+          ru: '−12 — это значение 3x; чтобы найти x, нужно ещё разделить на 3.',
+        ),
+        '−2': LocalizedFeedback(
+          uz: 'Tekşirib köring: 3 · (−2) + 8 = 2, tenglikning öng tomoni esa −4.',
+          ru: 'Проверьте подстановкой: 3·(−2) + 8 = 2, а справа должно быть −4.',
+        ),
+      },
     ),
   ),
   'lesson_math_functions_01': Lesson(
@@ -174,22 +262,30 @@ final Map<String, Lesson> seedLessons = {
     courseId: 'course_math_01',
     skillId: 'skill_math_functions',
     title: 'Funksiya nima? Asosiy tuşunçalar',
-    estimatedMinutes: 8,
-    summary:
-        'Funksiya ta’rifi, erkli va erksiz özgaruvçilar, formulaning mohiyati.',
+    titleRu: 'Что такое функция? Основные понятия',
+    estimatedMinutes: 10,
+    summary: 'Funksiya tuşunçasi, argument örniga son qöyiş va qiymatni töğri hisoblaş qoidalari.',
+    summaryRu: 'Понятие функции, подстановка числа вместо аргумента и правила верного вычисления значения функции.',
     steps: [
       const LessonStep(
         id: 'math_step_1',
         stepNumber: 1,
         type: LessonStepType.concept,
-        title: '1. Funksiya tuşunçasi',
-        subtitle: 'Matematik qoida va moslik',
-        content:
-            'Funksiya — bu bitta töplamdagi har bir elementga (argument x) ikkinçi töplamdagi yagona elementni (f(x)) mos qöyuvçi qoidadir.',
+        title: '1. Funksiya nima?',
+        titleRu: '1. Что такое функция?',
+        subtitle: 'Asosiy tuşunça va mantiq',
+        subtitleRu: 'Базовая идея и логика соответствия',
+        content: 'Funksiya — bu bitta töplamdagi har bir elementga (argument \$x\$) ikkinçi töplamdagi yagona elementni (funksiya qiymati \$f(x)\$) mos qöyuvçi qoidadir.',
+        contentRu: 'Функция — это правило, которое каждому элементу из первого множества (аргументу \$x\$) ставит в соответствие единственный элемент из второго множества (значение функции \$f(x)\$).',
         highlightNotes: [
-          'x — argument (kiruvçi qiymat)',
-          'y yoki f(x) — funksiya qiymati (natija)',
-          'Har bir argumentga yagona qiymat mos keladi.',
+          'x — erkli özgaruvçi (argument, kiruvçi qiymat)',
+          'f(x) — erksiz özgaruvçi (natija, çiquvçi qiymat)',
+          'Har bir x ga faqat BITTA y mos kelişi şart.',
+        ],
+        highlightNotesRu: [
+          'x — независимая переменная (аргумент, входное значение)',
+          'f(x) — зависимая переменная (результат, выходное значение)',
+          'Каждому x может соответствовать только ОДНО значение y.',
         ],
       ),
       const LessonStep(
@@ -197,184 +293,721 @@ final Map<String, Lesson> seedLessons = {
         stepNumber: 2,
         type: LessonStepType.formula,
         title: '2. Çiziqli Funksiya Formulasi',
-        subtitle: 'f(x) = kx + b körinişi',
-        content:
-            'Çiziqli funksiyada x argument k ga köpaytiriladi va b ozod soni qöşiladi.',
+        titleRu: '2. Формула линейной функции',
+        subtitle: 'f(x) = ax + b körinişi',
+        subtitleRu: 'Вид f(x) = ax + b',
+        content: 'Çiziqli funksiyada har qanday \$x\$ berilganda, avval uni \$a\$ koeffitsiyentiga köpaytiramiz, söng \$b\$ ozod hadini qöşamiz.',
+        contentRu: 'Для любого заданного \$x\$ в линейной функции сначала умножаем его на коэффициент \$a\$, а затем прибавляем свободный член \$b\$.',
         formulaData: LessonFormulaData(
           latex: 'f(x) = 2x + 3',
           description: 'Misol uçun f(x) = 2x + 3 funksiyasini körib çiqaylik.',
-          variables: [
-            {'symbol': 'x', 'meaning': 'Argument (kiruvçi son)'},
-            {'symbol': '2', 'meaning': 'Burçak koeffitsiyenti (k)'},
-            {'symbol': '+3', 'meaning': 'Ozod had (b)'},
-          ],
-        ),
-      ),
-      const LessonStep(
-        id: 'math_step_graph',
-        stepNumber: 3,
-        type: LessonStepType.visualExample,
-        title: '3. Interaktiv Funksiya Grafiki',
-        subtitle: 'f(x) = 2x + 3 grafigini kuzating',
-        content:
-            'Slayderni surib, x argumenti özgarganda f(x) qiymati qanday özgarişini grafikda köring.',
-        visualModelData: LessonVisualModelData(
-          type: 'function_graph',
-          functionExpr: 'f(x) = 2x + 3',
+          descriptionRu: 'Рассмотрим, например, функцию f(x) = 2x + 3.',
+          variables: [{'symbol': 'x', 'meaning': 'Argument (kiruvçi son)', 'meaningRu': 'Аргумент (входное число)'}, {'symbol': '2', 'meaning': 'Burçak koeffitsiyenti (köpaytuvçi)', 'meaningRu': 'Угловой коэффициент (множитель)'}, {'symbol': '+3', 'meaning': 'Ozod son (qöşiluvçi)', 'meaningRu': 'Свободный член (слагаемое)'}],
         ),
       ),
       const LessonStep(
         id: 'math_step_3',
+        stepNumber: 3,
+        type: LessonStepType.visualExample,
+        title: '3. Vizual Nuqtalar va Moslik',
+        titleRu: '3. Визуальные точки и соответствие',
+        subtitle: 'Grafikda qiymatlarning joylashuvi',
+        subtitleRu: 'Расположение точек на графике',
+        content: 'Agar \$x = 1\$ bo‘lsa: \$f(1) = 2(1) + 3 = 5\$. Nuqta: (1, 5).\nAgar \$x = 2\$ bo‘lsa: \$f(2) = 2(2) + 3 = 7\$. Nuqta: (2, 7).\nAgar \$x = 0\$ bo‘lsa: \$f(0) = 3\$. To‘g‘ri chiziq hosil bo‘ladi.',
+        contentRu: 'При \$x = 1\$: \$f(1) = 2(1) + 3 = 5\$, точка (1, 5).\nПри \$x = 2\$: \$f(2) = 2(2) + 3 = 7\$, точка (2, 7).\nПри \$x = 0\$: \$f(0) = 3\$. Получается прямая линия.',
+        visualModelData: LessonVisualModelData(
+          type: 'function_graph',
+          functionExpr: 'f(x) = 2x + 3',
+          points: [{'x': 0, 'y': 3, 'label': '(0, 3)'}, {'x': 1, 'y': 5, 'label': '(1, 5)'}, {'x': 2, 'y': 7, 'label': '(2, 7)'}],
+        ),
+      ),
+      const LessonStep(
+        id: 'math_step_4',
         stepNumber: 4,
         type: LessonStepType.interactiveQuestion,
-        title: '4. Sinov Savoli',
-        subtitle: 'Tuşunçani tekşiriş',
-        content: 'f(x) = 2x + 3 funksiyasida x = 4 bölsa, f(4) neçaga teng?',
+        title: '4. Amaliy Maşq',
+        titleRu: '4. Практическое упражнение',
+        subtitle: 'Bilimingizni sinab köring',
+        subtitleRu: 'Проверьте свои знания',
+        content: 'f(x) = 2x + 3 funksiyasi berilgan. Agar x = 4 bölsa, f(x) ning qiymati neçaga teng?',
+        contentRu: 'Дана функция f(x) = 2x + 3. Чему равно значение f(x) при x = 4?',
         interactiveQuestion: Question(
-          id: 'q_math_func_01_step',
+          id: 'q_math_func_01_lesson',
           courseId: 'course_math_01',
           skillId: 'skill_math_functions',
-          text: 'f(x) = 2x + 3 funksiyasida x = 4 bölsa, f(4) qiymati qança?',
-          formulaLatex: 'f(4) = 2(4) + 3',
-          options: ['8', '11', '14', '9'],
-          correctIndex: 1, // '11'
-          difficulty: QuestionDifficulty.easy,
-          explanation: 'f(4) = 2(4) + 3 = 8 + 3 = 11.',
+          text: 'f(x) = 2x + 3 funksiyasida x = 4 bölsa, f(4) ni toping:',
+          textRu: 'Дана функция f(x) = 2x + 3. Найдите f(4):',
+          formulaLatex: 'f(x) = 2x + 3',
+          options: ['11', '8', '14', '9'],
+          correctIndex: 0,
+          difficulty: QuestionDifficulty.medium,
+          explanation: 'x = 4 qöyilganda: f(4) = 2(4) + 3 = 8 + 3 = 11 böladi.',
+          explanationRu: 'Подставляем x = 4: f(4) = 2(4) + 3 = 8 + 3 = 11.',
+          wrongFeedbackRu: 'Подставьте 4 вместо x, выполните умножение и не забудьте прибавить +3.',
+          mistakeFeedbackByOption: {
+            '11': LocalizedFeedback(
+              uz: 'Töğri! f(4) = 2·4 + 3 = 11.',
+              ru: 'Верно! f(4) = 2·4 + 3 = 11.',
+            ),
+            '8': LocalizedFeedback(
+              uz: 'Siz faqat 2 · 4 = 8 ni hisobladingiz, lekin formuladagi +3 ozod hadini qöşmadingiz.',
+              ru: 'Вы нашли только 2·4 = 8, но забыли прибавить свободный член +3.',
+            ),
+            '14': LocalizedFeedback(
+              uz: '14 oliş uçun x ga boşqa son qöyilgan böladi; x = 4 uçun 2·4 + 3 ni hisoblang.',
+              ru: 'Проверьте вычисление: нужно сначала умножить 2 на 4, а затем прибавить 3.',
+            ),
+            '9': LocalizedFeedback(
+              uz: '2 · 4 köpaytmasi 8 ga teng (6 emas); unga 3 qöşib qayta hisoblang.',
+              ru: 'Произведение 2·4 равно 8, а не 6 — пересчитайте сумму с +3.',
+            ),
+          },
         ),
       ),
     ],
     reinforcementExercise: const Question(
-      id: 'q_math_reinf_01',
+      id: 'q_math_func_02_lesson',
       courseId: 'course_math_01',
       skillId: 'skill_math_functions',
-      text:
-          'Mustahkamlaş: f(x) = 3x + 2 funksiya berilgan. Agar x = 2 bölsa, f(x) neçaga teng?',
-      formulaLatex: 'f(2) = 3(2) + 2',
-      options: ['6', '8', '7', '5'],
-      correctIndex: 1, // '8'
+      text: 'Mustahkamlaş: f(x) = 3x + 2 funksiya berilgan. Agar x = 2 bölsa, f(x) neçaga teng böladi?',
+      textRu: 'Закрепление: дана функция f(x) = 3x + 2. Чему равно f(x) при x = 2?',
+      formulaLatex: 'f(x) = 3x + 2',
+      options: ['8', '6', '7', '5'],
+      correctIndex: 0,
       difficulty: QuestionDifficulty.easy,
-      explanation: 'f(2) = 3(2) + 2 = 6 + 2 = 8.',
+      explanation: 'f(2) = 3 × 2 + 2 = 6 + 2 = 8.',
+      explanationRu: 'f(2) = 3 × 2 + 2 = 6 + 2 = 8.',
+      wrongFeedbackRu: 'Умножьте 3 на 2, а затем прибавьте свободный член +2.',
+      mistakeFeedbackByOption: {
+        '8': LocalizedFeedback(
+          uz: 'To‘g‘ri! 3 · 2 + 2 = 8.',
+          ru: 'Верно! 3·2 + 2 = 8.',
+        ),
+        '6': LocalizedFeedback(
+          uz: 'Siz 3 · 2 ni hisobladingiz, lekin +2 qo‘shishni unutdingiz.',
+          ru: 'Вы вычислили 3·2, но забыли прибавить +2.',
+        ),
+        '7': LocalizedFeedback(
+          uz: '3 · 2 ko‘paytmasi 6 ga teng; 5 ga 2 emas, 6 ga 2 qo‘shilishi kerak.',
+          ru: '3·2 равно 6, а не 5 — прибавьте 2 к 6.',
+        ),
+        '5': LocalizedFeedback(
+          uz: '5 qiymati 3 + 2 dan chiqqan; x = 2 ga ko‘paytirish (3 · 2) bajarilishi shart.',
+          ru: 'Значение 5 получается из 3 + 2 без умножения на x = 2.',
+        ),
+      },
     ),
   ),
-
   'lesson_math_functions_02': Lesson(
     id: 'lesson_math_functions_02',
     courseId: 'course_math_01',
     skillId: 'skill_math_functions',
-    title: 'Funksiya qiymatini hisoblaş',
-    estimatedMinutes: 10,
-    summary: 'Kvadratik funksiyalar va qavsli ifodalarda hisoblaş tartibi.',
+    title: 'Funksiya qiymatini topiş va tenglama tuziş',
+    titleRu: 'Нахождение аргумента по значению функции',
+    estimatedMinutes: 12,
+    summary: 'Berilgan funksiya qiymatidan argumentni topiş va teskari amallarni bajariş usullari.',
+    summaryRu: 'Способы нахождения аргумента по известному значению функции с помощью обратных действий и линейного уравнения.',
     steps: [
       const LessonStep(
-        id: 'math_step_2_1',
+        id: 'math2_step_1',
         stepNumber: 1,
         type: LessonStepType.concept,
-        title: '1. Kvadratik ifodada hisoblaş',
-        subtitle: 'Amallar tartibi',
-        content:
-            'f(x) = x² - 4x + 1 kabi ifodalarda avval kvadratga kötariş, söng köpaytiriş va oxirida qöşiş/ayiriş bajariladi.',
+        title: '1. Teskari masalalar',
+        titleRu: '1. Обратные задачи',
+        subtitle: 'f(x) ma’lum bölganda x ni topiş',
+        subtitleRu: 'Нахождение x при известном f(x)',
+        content: 'Ba’zida funksiyaning natijasi beriladi va argumentni topiş söraladi. Bu çiziqli tenglamaga aylanadi.',
+        contentRu: 'Иногда задаётся результат функции и требуется найти аргумент x. Такая задача сводится к решению линейного уравнения.',
         highlightNotes: [
-          'x = 3 bölganda: x² = 9',
-          '4x = 12',
-          'Natija: 9 - 12 + 1 = -2',
+          'Agar f(x) = y berilsa, ax + b = y tenglama yeçiladi.',
+          'Noma’lum x ni yolğizlatiş uçun ozod son narigi tomonga qarama-qarşi işora bilan ötadi.',
+        ],
+        highlightNotesRu: [
+          'Если задано f(x) = y, решается уравнение ax + b = y.',
+          'Чтобы выразить x, свободный член переносится в другую часть с противоположным знаком.',
         ],
       ),
       const LessonStep(
-        id: 'math_step_2_2',
+        id: 'math2_step_2',
         stepNumber: 2,
+        type: LessonStepType.formula,
+        title: '2. Misol tahlili',
+        titleRu: '2. Разбор примера',
+        subtitle: 'f(x) = 3x - 5 va f(x) = 13 holati',
+        subtitleRu: 'Случай f(x) = 3x - 5 и f(x) = 13',
+        content: 'Misol: f(x) = 3x - 5 funksiyasi berilgan. Qaysi x da f(x) = 13 bo‘ladi?',
+        contentRu: 'Пример: дана функция f(x) = 3x − 5. При каком x выполняется f(x) = 13?',
+        formulaData: LessonFormulaData(
+          latex: '3x - 5 = 13 \\Rightarrow 3x = 18 \\Rightarrow x = 6',
+          description: 'Demak, x = 6 bo‘lganda funksiya qiymati 13 ga teng.',
+          descriptionRu: 'Значит, при x = 6 значение функции равно 13.',
+          variables: [{'symbol': '3x', 'meaning': 'Noma’lumli had', 'meaningRu': 'Слагаемое с неизвестной'}, {'symbol': '18', 'meaning': '13 + 5 yig‘indisi', 'meaningRu': 'Сумма 13 + 5'}, {'symbol': 'x = 6', 'meaning': 'Javob: 18 / 3', 'meaningRu': 'Результат: 18 / 3'}],
+        ),
+      ),
+      const LessonStep(
+        id: 'math2_step_3',
+        stepNumber: 3,
         type: LessonStepType.interactiveQuestion,
-        title: '2. Amaliy Maşq',
-        subtitle: 'Kvadratik funksiya qiymati',
-        content: 'f(x) = x² - 4x + 1 funksiya uçun f(3) qiymatini toping.',
+        title: '3. Amaliy Sinov',
+        titleRu: '3. Практическая проверка',
+        subtitle: 'Teskari qiymatni toping',
+        subtitleRu: 'Найдите обратное значение',
+        content: 'f(x) = 5 - 2x funksiyasi berilgan. Agar f(x) = 1 bölsa, x neçaga teng?',
+        contentRu: 'Дана функция f(x) = 5 − 2x. Чему равен x, если f(x) = 1?',
         interactiveQuestion: Question(
-          id: 'q_math_func_04_step',
+          id: 'q_math_func_04_lesson',
           courseId: 'course_math_01',
           skillId: 'skill_math_functions',
-          text: 'f(x) = x² - 4x + 1 funksiyada f(3) qiymatini hisoblang.',
-          formulaLatex: 'f(3) = 3^2 - 4(3) + 1',
-          options: ['-2', '4', '1', '-1'],
-          correctIndex: 0, // '-2'
+          text: 'Agar f(x) = 5 - 2x va f(x) = 1 bo‘lsa, x ning qiymatini toping:',
+          textRu: 'Если f(x) = 5 − 2x и f(x) = 1, найдите значение x:',
+          formulaLatex: 'f(x) = 5 - 2x',
+          options: ['x = 2', 'x = -2', 'x = 3', 'x = 1'],
+          correctIndex: 0,
           difficulty: QuestionDifficulty.medium,
-          explanation: 'f(3) = 9 - 12 + 1 = -2.',
+          explanation: '5 - 2x = 1 => -2x = -4 => x = 2.',
+          explanationRu: '5 − 2x = 1 => −2x = −4 => x = 2.',
+          wrongFeedbackRu: 'Составьте уравнение 5 − 2x = 1, вычтите 5 из обеих частей и разделите на −2.',
+          mistakeFeedbackByOption: {
+            'x = 2': LocalizedFeedback(
+              uz: 'To‘g‘ri! 5 − 2·2 = 1.',
+              ru: 'Верно! 5 − 2·2 = 1.',
+            ),
+            'x = -2': LocalizedFeedback(
+              uz: 'Tekshiring: x = −2 da 5 − 2(−2) = 5 + 4 = 9, 1 emas.',
+              ru: 'Проверьте знак: при −2 получаем 5 − 2(−2) = 9, а не 1.',
+            ),
+            'x = 3': LocalizedFeedback(
+              uz: 'x = 3 qo‘yilsa, 5 − 2·3 = −1 chiqadi, natija 1 bo‘lishi kerak.',
+              ru: 'При подстановке 3 будет 5 − 6 = −1, а требуется 1.',
+            ),
+            'x = 1': LocalizedFeedback(
+              uz: 'x = 1 da 5 − 2·1 = 3 hosil bo‘ladi, 1 emas.',
+              ru: 'При x = 1 получим 5 − 2 = 3, а не 1.',
+            ),
+          },
         ),
       ),
     ],
     reinforcementExercise: const Question(
-      id: 'q_math_reinf_02',
+      id: 'q_math_func_03_lesson',
       courseId: 'course_math_01',
       skillId: 'skill_math_functions',
-      text:
-          'Mustahkamlaş: f(x) = x² - 2x + 3 funksiyada f(4) ning qiymati qança?',
-      formulaLatex: 'f(4) = 4^2 - 2(4) + 3',
-      options: ['11', '19', '8', '15'],
-      correctIndex: 0, // '11'
-      difficulty: QuestionDifficulty.medium,
-      explanation: 'f(4) = 16 - 8 + 3 = 11.',
+      text: 'Mustahkamlaş: f(x) = 4x + 1 berilgan. f(x) = 13 bölsa, x ni toping.',
+      textRu: 'Закрепление: дана функция f(x) = 4x + 1. Найдите x, если f(x) = 13.',
+      formulaLatex: 'f(x) = 4x + 1',
+      options: ['x = 3', 'x = 4', 'x = 2', 'x = 5'],
+      correctIndex: 0,
+      difficulty: QuestionDifficulty.easy,
+      explanation: '4x = 12 => x = 3.',
+      explanationRu: '4x = 13 − 1 = 12 => x = 3.',
+      wrongFeedbackRu: 'Вычтите 1 из 13 и разделите полученное число на 4.',
+      mistakeFeedbackByOption: {
+        'x = 3': LocalizedFeedback(
+          uz: 'Töğri! 4·3 + 1 = 13.',
+          ru: 'Верно! 4·3 + 1 = 13.',
+        ),
+        'x = 4': LocalizedFeedback(
+          uz: '4·4 + 1 = 17, 13 ga teng emas.',
+          ru: '4·4 + 1 = 17, а не 13.',
+        ),
+        'x = 2': LocalizedFeedback(
+          uz: '4·2 + 1 = 9, bu 13 dan kiçik.',
+          ru: '4·2 + 1 = 9, что меньше 13.',
+        ),
+        'x = 5': LocalizedFeedback(
+          uz: '4·5 + 1 = 21, 13 dan katta.',
+          ru: '4·5 + 1 = 21, что больше 13.',
+        ),
+      },
     ),
   ),
-
   'lesson_math_functions_03': Lesson(
     id: 'lesson_math_functions_03',
     courseId: 'course_math_01',
     skillId: 'skill_math_graphs',
-    title: 'Funksiya grafigi va kesişiş nuqtalari',
-    estimatedMinutes: 12,
-    summary: 'Ox va Oy koordinata öqlari bilan kesişiş nuqtalarini aniqlaş.',
+    title: 'Çiziqli funksiya grafigi va kesişiş nuqtalari',
+    titleRu: 'График линейной функции и точки пересечения с осями',
+    estimatedMinutes: 15,
+    summary: 'Koordinatalar tekisligida töğri çiziq yasaş, burçak koeffitsiyenti va öqlar bilan kesişiş nuqtalarini aniqlaş.',
+    summaryRu: 'Построение прямой на координатной плоскости, определение углового коэффициента и координат пересечения с осями.',
     steps: [
       const LessonStep(
-        id: 'math_step_3_1',
+        id: 'math3_step_1',
         stepNumber: 1,
         type: LessonStepType.concept,
-        title: '1. Öqlar bilan kesişiş qoidasi',
-        subtitle: 'Ox va Oy öqlari',
-        content:
-            'Oy öqi bilan kesişganda x = 0 böladi. Ox öqi bilan kesişganda esa y = 0 böladi.',
+        title: '1. Grafik yasaş qoidasi',
+        titleRu: '1. Правило построения графика',
+        subtitle: 'Töğri çiziq uçun 2 ta nuqta yetarli',
+        subtitleRu: 'Для прямой достаточно 2 точек',
+        content: 'Çiziqli funksiya \$y = kx + b\$ ning grafigi doimo töğri çiziq böladi. Uni yasaş uçun 2 ta nuqta koordinatasini topiş kifoya.',
+        contentRu: 'График линейной функции \$y = kx + b\$ всегда представляет собой прямую линию. Для её построения достаточно найти координаты двух точек.',
         highlightNotes: [
-          'y = 2x - 4 çiziği Oy öqini (0, -4) da kesadi.',
-          'Ox öqini topiş uçun 2x - 4 = 0 => x = 2, nuqta: (2, 0).',
+          'x = 0 qöyib, Oy öqi bilan kesişiş nuqtasi (0, b) topiladi.',
+          'y = 0 qöyib, Ox öqi bilan kesişiş nuqtasi topiladi.',
+          'k > 0 bölsa — funksiya ösuvçi, k < 0 bölsa — kamayuvçi.',
+        ],
+        highlightNotesRu: [
+          'Подставив x = 0, находим точку пересечения с осью Oy: (0, b).',
+          'Приравняв y = 0, находим точку пересечения с осью Ox.',
+          'При k > 0 функция возрастает, при k < 0 — убывает.',
         ],
       ),
       const LessonStep(
-        id: 'math_step_3_2',
+        id: 'math3_step_2',
         stepNumber: 2,
+        type: LessonStepType.visualExample,
+        title: '2. Vizual Grafik',
+        titleRu: '2. Наглядный график',
+        subtitle: 'y = 2x - 4 to‘g‘ri chizig‘i',
+        subtitleRu: 'Прямая y = 2x - 4',
+        content: 'x = 0 bo‘lsa, y = -4 (Oy o‘qidagi nuqta: (0, -4)).\ny = 0 bo‘lsa, 2x = 4 => x = 2 (Ox o‘qidagi nuqta: (2, 0)).',
+        contentRu: 'При x = 0: y = −4 (точка на оси Oy: (0, −4)).\nПри y = 0: 2x = 4 => x = 2 (точка на оси Ox: (2, 0)).',
+        visualModelData: LessonVisualModelData(
+          type: 'function_graph',
+          functionExpr: 'y = 2x - 4',
+          points: [{'x': 0, 'y': -4, 'label': '(0, -4)'}, {'x': 2, 'y': 0, 'label': '(2, 0)'}, {'x': 3, 'y': 2, 'label': '(3, 2)'}],
+        ),
+      ),
+      const LessonStep(
+        id: 'math3_step_3',
+        stepNumber: 3,
         type: LessonStepType.interactiveQuestion,
-        title: '2. Grafik Savoli',
-        subtitle: 'Ox öqi bilan kesişiş',
-        content: 'y = -3x + 6 çiziği Ox öqini qaysi nuqtada kesib ötadi?',
+        title: '3. Amaliy Maşq',
+        titleRu: '3. Практическое упражнение',
+        subtitle: 'Nuqtani aniqlang',
+        subtitleRu: 'Найдите точку',
+        content: 'y = 3x - 6 töğri çiziği Ox öqini qaysi nuqtada kesib ötadi?',
+        contentRu: 'В какой точке прямая y = 3x − 6 пересекает ось Ox?',
         interactiveQuestion: Question(
-          id: 'q_math_graph_02_step',
+          id: 'q_math_graph_02_lesson',
           courseId: 'course_math_01',
           skillId: 'skill_math_graphs',
-          text: 'y = -3x + 6 çiziği Ox öqini qaysi nuqtada kesib ötadi?',
-          formulaLatex: '0 = -3x + 6',
-          options: ['(2, 0)', '(0, 6)', '(-2, 0)', '(6, 0)'],
-          correctIndex: 0, // '(2, 0)'
-          difficulty: QuestionDifficulty.easy,
-          explanation: 'y = 0: -3x + 6 = 0 => 3x = 6 => x = 2.',
+          text: 'y = 3x - 6 funksiyaning Ox öqi bilan kesişiş nuqtasi:',
+          textRu: 'Точка пересечения функции y = 3x − 6 с осью Ox:',
+          formulaLatex: 'y = 3x - 6',
+          options: ['(2, 0)', '(0, -6)', '(-2, 0)', '(6, 0)'],
+          correctIndex: 0,
+          difficulty: QuestionDifficulty.medium,
+          explanation: 'Ox öqida y = 0 böladi: 3x - 6 = 0 => 3x = 6 => x = 2. Nuqta: (2, 0).',
+          explanationRu: 'На оси Ox всегда y = 0: 3x − 6 = 0 => 3x = 6 => x = 2. Точка: (2, 0).',
+          wrongFeedbackRu: 'На оси Ox координата y равна 0: решите уравнение 3x − 6 = 0.',
+          mistakeFeedbackByOption: {
+            '(2, 0)': LocalizedFeedback(
+              uz: 'Töğri! y = 0 qöyganda 3x = 6 va x = 2 çiqadi.',
+              ru: 'Верно! При y = 0 получаем 3x = 6, откуда x = 2.',
+            ),
+            '(0, -6)': LocalizedFeedback(
+              uz: 'Bu Oy öqi bilan kesişiş nuqtasi (x = 0); savol esa Ox öqini söramoqda.',
+              ru: 'Это точка пересечения с осью Oy (где x = 0), а в задаче нужна ось Ox.',
+            ),
+            '(-2, 0)': LocalizedFeedback(
+              uz: 'x = −2 da y = 3(−2) − 6 = −12 böladi, 0 emas.',
+              ru: 'При −2 получим y = 3(−2) − 6 = −12, а не 0.',
+            ),
+            '(6, 0)': LocalizedFeedback(
+              uz: 'x ni topişda 6 ni 3 ga böliş unutilgan: 3(6) − 6 = 12.',
+              ru: 'Вы забыли разделить 6 на 3: при подстановке 6 будет y = 12, а не 0.',
+            ),
+          },
         ),
       ),
     ],
     reinforcementExercise: const Question(
-      id: 'q_math_reinf_03',
+      id: 'q_math_graph_01_lesson',
       courseId: 'course_math_01',
       skillId: 'skill_math_graphs',
-      text: 'Mustahkamlaş: y = 4x - 8 çiziği Ox öqini qaysi nuqtada kesadi?',
-      formulaLatex: '0 = 4x - 8',
-      options: ['(2, 0)', '(0, -8)', '(4, 0)', '(-2, 0)'],
-      correctIndex: 0, // '(2, 0)'
+      text: 'Mustahkamlaş: y = 4x - 7 funksiyasi Oy öqini qaysi nuqtada kesadi?',
+      textRu: 'Закрепление: в какой точке функция y = 4x − 7 пересекает ось Oy?',
+      formulaLatex: 'y = 4x - 7',
+      options: ['(0, -7)', '(7, 0)', '(0, 7)', '(-7, 0)'],
+      correctIndex: 0,
       difficulty: QuestionDifficulty.easy,
-      explanation: '4x - 8 = 0 => 4x = 8 => x = 2.',
+      explanation: 'Oy o‘qi bilan kesishishda x = 0 bo‘ladi: y = 4(0) - 7 = -7. Nuqta: (0, -7).',
+      explanationRu: 'При пересечении с осью Oy всегда x = 0: y = 4(0) − 7 = −7. Точка: (0, −7).',
+      wrongFeedbackRu: 'Подставьте x = 0 в формулу y = 4x − 7.',
+      mistakeFeedbackByOption: {
+        '(0, -7)': LocalizedFeedback(
+          uz: 'To‘g‘ri! x = 0 da y = −7 bo‘ladi.',
+          ru: 'Верно! При x = 0 получаем y = −7.',
+        ),
+        '(7, 0)': LocalizedFeedback(
+          uz: 'Bu nuqta Ox o‘qida joylashgan va y = 4(7) − 7 = 21 bo‘ladi.',
+          ru: 'Эта точка лежит на оси Ox, и для неё y = 21.',
+        ),
+        '(0, 7)': LocalizedFeedback(
+          uz: 'Ozod hadning manfiy ishorasiga (−7) e’tibor bering.',
+          ru: 'Обратите внимание на знак минус перед свободным членом −7.',
+        ),
+        '(-7, 0)': LocalizedFeedback(
+          uz: 'Oy o‘qidagi nuqtaning x koordinatasi nolga teng, y koordinatasi nol emas.',
+          ru: 'У точек на оси Oy ноль стоит на первом месте (x = 0), а не на втором.',
+        ),
+      },
     ),
   ),
-
+  'lesson_math_prealgebra_bridge': Lesson(
+    id: 'lesson_math_prealgebra_bridge',
+    courseId: 'course_math_01',
+    skillId: 'skill_math_algebra',
+    title: 'Manfiy sonlar, bo‘lish va amallar tartibi',
+    titleRu: 'Отрицательные числа, деление и порядок действий',
+    estimatedMinutes: 9,
+    summary: 'Son o‘qida manfiy sonlar bilan qo‘shish-ayirish, teng bo‘lish hamda qavs, ko‘paytirish/bo‘lish va qo‘shish/ayirish tartibi.',
+    summaryRu: 'Сложение и вычитание с отрицательными числами на числовой прямой, деление на равные части и порядок действий (скобки, умножение/деление, сложение/вычитание).',
+    steps: [
+      const LessonStep(
+        id: 'lesson_math_prealgebra_bridge_concept',
+        stepNumber: 1,
+        type: LessonStepType.concept,
+        title: '1. Manfiy sonlar va amallar tartibi',
+        titleRu: '1. Отрицательные числа и порядок действий',
+        subtitle: 'Algebraga tayyorlov ko‘prigi',
+        subtitleRu: 'Переходный урок к алгебре',
+        content: '0 dan chapda joylashgan sonlar manfiy sonlar deyiladi (−1, −2, −5). Bo‘lish ko‘paytirishning teskari amalidir. Murakkab ifodada avval qavs ichidagi amallar, so‘ng ko‘paytirish va bo‘lish, oxirida qo‘shish va ayirish bajariladi.',
+        contentRu: 'Числа слева от нуля называются отрицательными (−1, −2, −5). Деление — действие, обратное умножению. В сложных выражениях сначала выполняются действия в скобках, затем умножение и деление, и в конце — сложение и вычитание.',
+        highlightNotes: [
+          'Manfiy songa musbat son qo‘shilsa, son o‘qida o‘ngga siljiymiz: −5 + 8 = 3',
+          'Bo‘lish teng guruhlarga ajratadi: 24 ÷ 6 = 4',
+          'Amallar tartibi: qavs → ko‘paytirish/bo‘lish → qo‘shish/ayirish',
+        ],
+        highlightNotesRu: [
+          'При прибавлении положительного числа к отрицательному сдвигаемся вправо по числовой прямой: −5 + 8 = 3',
+          'Деление распределяет по равным группам: 24 ÷ 6 = 4',
+          'Порядок действий: скобки → умножение/деление → сложение/вычитание',
+        ],
+      ),
+      const LessonStep(
+        id: 'lesson_math_prealgebra_bridge_example',
+        stepNumber: 2,
+        type: LessonStepType.visualExample,
+        title: '2. Ishlangan misol',
+        titleRu: '2. Разобранный пример',
+        subtitle: 'Amallar tartibi va manfiy son',
+        subtitleRu: 'Порядок действий и отрицательное число',
+        content: '1-misol: 20 − 15 ÷ 5 ifodada avval bo‘lish bajariladi: 15 ÷ 5 = 3, keyin 20 − 3 = 17.\n2-misol: −4 + 9 = 5 (son o‘qida −4 dan 9 birlik o‘ngga yuriladi).',
+        contentRu: 'Пример 1: в выражении 20 − 15 ÷ 5 сначала выполняется деление: 15 ÷ 5 = 3, затем 20 − 3 = 17.\nПример 2: −4 + 9 = 5 (сдвигаемся вправо от −4 на 9 единиц).',
+      ),
+      const LessonStep(
+        id: 'lesson_math_prealgebra_bridge_test',
+        stepNumber: 3,
+        type: LessonStepType.interactiveQuestion,
+        title: '3. Bilimingizni tekshiring',
+        titleRu: '3. Проверьте свои знания',
+        subtitle: 'Amallar tartibini qo‘llash',
+        subtitleRu: 'Применение порядка действий',
+        content: 'Amallar tartibiga rioya qilib, natijani yozing.',
+        contentRu: 'Соблюдайте порядок действий и запишите результат.',
+        interactiveQuestion: Question(
+          id: 'q_live_math_prealgebra_bridge_quiz',
+          courseId: 'course_math_01',
+          skillId: 'skill_math_algebra',
+          evaluationMode: 'numeric',
+          mode: QuestionMode.textInput,
+          text: 'Hisoblang: 18 − 12 ÷ 3',
+          textRu: 'Вычислите: 18 − 12 ÷ 3',
+          formulaLatex: '18 - 12 \\div 3',
+          options: [],
+          acceptedAnswers: ['14'],
+          difficulty: QuestionDifficulty.easy,
+          explanation: 'Avval bo‘lish bajariladi: 12 ÷ 3 = 4. So‘ngra 18 − 4 = 14.',
+          explanationRu: 'Сначала выполняется деление: 12 ÷ 3 = 4. Затем 18 − 4 = 14.',
+          wrongFeedback: 'Avval 12 ni 3 ga bo‘ling, keyin hosil bo‘lgan sonni 18 dan ayiring.',
+          wrongFeedbackRu: 'Сначала разделите 12 на 3, а затем вычтите полученный результат из 18.',
+        ),
+      ),
+    ],
+    reinforcementExercise: const Question(
+      id: 'q_live_math_prealgebra_bridge_practice',
+      courseId: 'course_math_01',
+      skillId: 'skill_math_algebra',
+      text: 'Manfiy son bilan qo‘shishni hisoblang: −6 + 11',
+      textRu: 'Вычислите сумму с отрицательным числом: −6 + 11',
+      formulaLatex: '-6 + 11',
+      options: ['5', '−5', '17', '−17'],
+      correctIndex: 0,
+      difficulty: QuestionDifficulty.easy,
+      explanation: 'Son o‘qida −6 dan o‘ngga 11 birlik yursak, 5 nuqtasiga yetamiz: −6 + 11 = 5.',
+      explanationRu: 'На числовой прямой сдвигаемся от −6 вправо на 11 единиц и попадаем в точку 5: −6 + 11 = 5.',
+      wrongFeedbackRu: 'Двигайтесь от −6 вправо по числовой прямой: через 6 шагов будет 0, затем ещё 5 шагов вправо.',
+      mistakeFeedbackByOption: {
+        '5': LocalizedFeedback(
+          uz: 'To‘g‘ri! −6 + 11 = 5.',
+          ru: 'Верно! −6 + 11 = 5.',
+        ),
+        '−5': LocalizedFeedback(
+          uz: 'Musbat qo‘shiluvchi (11) modul jihatidan katta bo‘lgani uchun natija musbat chiqadi.',
+          ru: 'Положительное слагаемое по модулю больше (11 > 6), поэтому результат положителен.',
+        ),
+        '17': LocalizedFeedback(
+          uz: '17 bo‘lishi uchun +6 ga +11 qo‘shilar edi; bu yerda boshlang‘ich son manfiy (−6).',
+          ru: '17 получилось бы из +6 + 11, но первое слагаемое отрицательное (−6).',
+        ),
+        '−17': LocalizedFeedback(
+          uz: '−17 bu −6 − 11 natijasi; +11 qo‘shilganda son o‘ngga siljiydi.',
+          ru: '−17 равно −6 − 11, а здесь прибавляется +11 (движение вправо).',
+        ),
+      },
+    ),
+  ),
+  'lesson_math_equations_bridge': Lesson(
+    id: 'lesson_math_equations_bridge',
+    courseId: 'course_math_01',
+    skillId: 'skill_math_equations',
+    title: 'Harfli ifodalar va teskari amallar',
+    titleRu: 'Буквенные выражения и обратные действия',
+    estimatedMinutes: 9,
+    summary: 'Noma’lum x bilan oddiy ifodalar tuzish, qavsni taqsimot qonuni bilan ochish va bir qadamli tenglamalarni teskari amal bilan yechish.',
+    summaryRu: 'Составление выражений с неизвестной x, раскрытие скобок по распределительному закону и решение одношаговых уравнений обратным действием.',
+    steps: [
+      const LessonStep(
+        id: 'lesson_math_equations_bridge_concept',
+        stepNumber: 1,
+        type: LessonStepType.concept,
+        title: '1. Harf va teskari amal',
+        titleRu: '1. Буква и обратное действие',
+        subtitle: 'Tenglamalarga tayyorlov',
+        subtitleRu: 'Подготовка к уравнениям',
+        content: 'Harf (masalan, x) noma’lum sonni ifodalaydi. Qo‘shishning teskarisi ayirish, ko‘paytirishning teskarisi bo‘lishdir. Taqsimot qonuniga ko‘ra a(x + b) = ax + ab.',
+        contentRu: 'Буква (например, x) обозначает неизвестное число. Сложению обратно вычитание, а умножению — деление. По распределительному закону a(x + b) = ax + ab.',
+        highlightNotes: [
+          'x + a = b tenglamasida ikkala tomondan a ayiriladi',
+          'a(x − b) = ax − ab — qavs oldidagi son har bir hadga ko‘payadi',
+          'Topilgan qiymatni boshlang‘ich tenglamaga qo‘yib tekshiring',
+        ],
+        highlightNotesRu: [
+          'В уравнении x + a = b из обеих частей вычитается a',
+          'a(x − b) = ax − ab — множитель перед скобкой умножается на каждое слагаемое',
+          'Проверяйте найденное значение подстановкой в исходное уравнение',
+        ],
+      ),
+      const LessonStep(
+        id: 'lesson_math_equations_bridge_example',
+        stepNumber: 2,
+        type: LessonStepType.visualExample,
+        title: '2. Ishlangan misol',
+        titleRu: '2. Разобранный пример',
+        subtitle: 'Bir qadamli tenglama va qavs ochish',
+        subtitleRu: 'Одношаговое уравнение и раскрытие скобок',
+        content: '1-misol: x + 7 = 15 bo‘lsa, ikkala tomondan 7 ayiramiz: x = 15 − 7 = 8.\n2-misol: 3(x − 5) = 3x − 15.',
+        contentRu: 'Пример 1: если x + 7 = 15, вычитаем 7 из обеих частей: x = 15 − 7 = 8.\nПример 2: 3(x − 5) = 3x − 15.',
+      ),
+      const LessonStep(
+        id: 'lesson_math_equations_bridge_test',
+        stepNumber: 3,
+        type: LessonStepType.interactiveQuestion,
+        title: '3. Bilimingizni tekshiring',
+        titleRu: '3. Проверьте свои знания',
+        subtitle: 'Bir qadamli tenglama',
+        subtitleRu: 'Одношаговое уравнение',
+        content: 'Teskari amalni qo‘llab, x ning qiymatini kiriting.',
+        contentRu: 'Примените обратное действие и введите значение x.',
+        interactiveQuestion: Question(
+          id: 'q_live_math_equations_bridge_quiz',
+          courseId: 'course_math_01',
+          skillId: 'skill_math_equations',
+          evaluationMode: 'numeric',
+          mode: QuestionMode.textInput,
+          text: 'x + 9 = 17 tenglamasida x ning qiymatini toping.',
+          textRu: 'Найдите значение x в уравнении x + 9 = 17.',
+          formulaLatex: 'x + 9 = 17',
+          options: [],
+          acceptedAnswers: ['8'],
+          difficulty: QuestionDifficulty.easy,
+          explanation: 'Ikkala tomondan 9 ni ayirsak, x = 17 − 9 = 8.',
+          explanationRu: 'Вычитая 9 из обеих частей, получаем x = 17 − 9 = 8.',
+          wrongFeedback: 'Qo‘shishning teskari amali ayirish: 17 dan 9 ni ayirib x ni toping.',
+          wrongFeedbackRu: 'Обратное действие для сложения — вычитание: отнимите 9 от 17.',
+        ),
+      ),
+    ],
+    reinforcementExercise: const Question(
+      id: 'q_live_math_equations_bridge_practice',
+      courseId: 'course_math_01',
+      skillId: 'skill_math_equations',
+      text: '4(x − 2) ifodani qavssiz yozing.',
+      textRu: 'Запишите выражение 4(x − 2) без скобок.',
+      formulaLatex: '4(x - 2)',
+      options: ['4x − 8', '4x − 2', 'x − 8', '4x + 8'],
+      correctIndex: 0,
+      difficulty: QuestionDifficulty.easy,
+      explanation: '4 soni qavs ichidagi har bir hadga ko‘payadi: 4 · x − 4 · 2 = 4x − 8.',
+      explanationRu: 'Число 4 умножается на каждый член внутри скобок: 4 · x − 4 · 2 = 4x − 8.',
+      wrongFeedbackRu: 'Умножьте 4 не только на x, но и на −2.',
+      mistakeFeedbackByOption: {
+        '4x − 8': LocalizedFeedback(
+          uz: 'To‘g‘ri! 4 · x − 4 · 2 = 4x − 8.',
+          ru: 'Верно! 4 · x − 4 · 2 = 4x − 8.',
+        ),
+        '4x − 2': LocalizedFeedback(
+          uz: 'Siz 4 ni x ga ko‘paytirdingiz, ammo qavs ichidagi 2 ga ko‘paytirishni unutdingiz.',
+          ru: 'Вы умножили 4 на x, но забыли умножить 4 на второе число −2.',
+        ),
+        'x − 8': LocalizedFeedback(
+          uz: 'Siz 4 ni 2 ga ko‘paytirdingiz, lekin x oldiga 4 qo‘yishni unutdingiz.',
+          ru: 'Вы умножили 4 на 2, но забыли умножить 4 на x.',
+        ),
+        '4x + 8': LocalizedFeedback(
+          uz: 'Qavs ichidagi −2 musbat 4 ga ko‘payganda minus ishora saqlanadi.',
+          ru: 'При умножении +4 на −2 должен сохраниться знак минус.',
+        ),
+      },
+    ),
+  ),
+  'lesson_math_axes_bridge': Lesson(
+    id: 'lesson_math_axes_bridge',
+    courseId: 'course_math_01',
+    skillId: 'skill_math_graphs',
+    title: 'Koordinatalar tekisligi va 4 chorak',
+    titleRu: 'Координатная плоскость и 4 четверти',
+    estimatedMinutes: 10,
+    summary: 'Gorizontal Ox va vertikal Oy o‘qlari, (0, 0) koordinata boshi hamda to‘rt chorakda musbat va manfiy koordinatalarni o‘qish.',
+    summaryRu: 'Горизонтальная ось Ox, вертикальная ось Oy, начало координат (0, 0) и чтение положительных и отрицательных координат в четырёх четвертях.',
+    steps: [
+      const LessonStep(
+        id: 'lesson_math_axes_bridge_concept',
+        stepNumber: 1,
+        type: LessonStepType.concept,
+        title: '1. Koordinata o‘qlari va choraklar',
+        titleRu: '1. Оси координат и четверти',
+        subtitle: 'Grafiklarga tayyorlov ko‘prigi',
+        subtitleRu: 'Подготовка к графикам функций',
+        content: 'Koordinatalar tekisligi ikki perpendikulyar o‘q — gorizontal Ox (abssissa) va vertikal Oy (ordinata) o‘qlaridan iborat. Har bir nuqta (x, y) juftligi bilan yoziladi: avval x (chap/o‘ng), keyin y (yuqori/past).',
+        contentRu: 'Координатная плоскость образована двумя перпендикулярными осями: горизонтальной Ox (абсцисса) и вертикальной Oy (ордината). Каждая точка задаётся парой (x, y): сначала x (влево/вправо), затем y (вверх/вниз).',
+        highlightNotes: [
+          'I chorak: (x > 0, y > 0); II chorak: (x < 0, y > 0)',
+          'III chorak: (x < 0, y < 0); IV chorak: (x > 0, y < 0)',
+          'Ox o‘qida y = 0, Oy o‘qida esa x = 0 bo‘ladi',
+        ],
+        highlightNotesRu: [
+          'I четверть: (x > 0, y > 0); II четверть: (x < 0, y > 0)',
+          'III четверть: (x < 0, y < 0); IV четверть: (x > 0, y < 0)',
+          'На оси Ox всегда y = 0, а на оси Oy всегда x = 0',
+        ],
+      ),
+      const LessonStep(
+        id: 'lesson_math_axes_bridge_example',
+        stepNumber: 2,
+        type: LessonStepType.visualExample,
+        title: '2. To‘rt chorakli grafik',
+        titleRu: '2. График в разных четвертях',
+        subtitle: 'y = x - 1 to‘g‘ri chizig‘idagi nuqtalar',
+        subtitleRu: 'Точки на прямой y = x - 1',
+        content: 'y = x − 1 chizig‘i I, III va IV choraklardan o‘tadi: x = −2 da (−2, −3) III chorakda, x = 0 da (0, −1) Oy o‘qida, x = 1 da (1, 0) Ox o‘qida joylashadi.',
+        contentRu: 'Прямая y = x − 1 проходит через I, III и IV четверти: при x = −2 точка (−2, −3) в III четверти, при x = 0 точка (0, −1) на оси Oy, при x = 1 точка (1, 0) на оси Ox.',
+        visualModelData: LessonVisualModelData(
+          type: 'function_graph',
+          functionExpr: 'y = x - 1',
+          points: [{'x': -2, 'y': -3, 'label': '(-2, -3)'}, {'x': 0, 'y': -1, 'label': '(0, -1)'}, {'x': 1, 'y': 0, 'label': '(1, 0)'}],
+        ),
+      ),
+      const LessonStep(
+        id: 'lesson_math_axes_bridge_test',
+        stepNumber: 3,
+        type: LessonStepType.interactiveQuestion,
+        title: '3. Bilimingizni tekshiring',
+        titleRu: '3. Проверьте свои знания',
+        subtitle: 'Chorakni aniqlash',
+        subtitleRu: 'Определение четверти',
+        content: 'Koordinata ishoralariga qarab nuqta joylashgan chorakni toping.',
+        contentRu: 'По знакам координат определите четверть, в которой лежит точка.',
+        interactiveQuestion: Question(
+          id: 'q_live_math_axes_bridge_quiz',
+          courseId: 'course_math_01',
+          skillId: 'skill_math_graphs',
+          text: '(−3, 2) nuqta koordinatalar tekisligining qaysi choragida joylashgan?',
+          textRu: 'В какой четверти координатной плоскости расположена точка (−3, 2)?',
+          options: ['II chorak', 'I chorak', 'III chorak', 'IV chorak'],
+          optionsRu: ['II четверть', 'I четверть', 'III четверть', 'IV четверть'],
+          correctIndex: 0,
+          difficulty: QuestionDifficulty.easy,
+          explanation: 'x = −3 < 0 (chapda) va y = 2 > 0 (yuqorida) bo‘lgani uchun nuqta II chorakda joylashgan.',
+          explanationRu: 'Так как x = −3 < 0 (слева) и y = 2 > 0 (сверху), точка лежит во II четверти.',
+          wrongFeedbackRu: 'Первая координата отрицательна (влево), вторая положительна (вверх) — какая это четверть?',
+          mistakeFeedbackByOption: {
+            'II chorak': LocalizedFeedback(
+              uz: 'To‘g‘ri! x < 0 va y > 0 nuqta II chorakda joylashadi.',
+              ru: 'Верно! Точка с x < 0 и y > 0 лежит во II четверти.',
+            ),
+            'I chorak': LocalizedFeedback(
+              uz: 'I chorakda x ham, y ham musbat bo‘ladi; bu yerda x = −3 manfiy.',
+              ru: 'В I четверти обе координаты положительны, а здесь x = −3 отрицателен.',
+            ),
+            'III chorak': LocalizedFeedback(
+              uz: 'III chorakda x ham, y ham manfiy bo‘ladi; bu yerda y = 2 musbat.',
+              ru: 'В III четверти обе координаты отрицательны, а здесь y = 2 положителен.',
+            ),
+            'IV chorak': LocalizedFeedback(
+              uz: 'IV chorakda x musbat, y manfiy bo‘ladi — bu yerda ishoralar teskari.',
+              ru: 'В IV четверти x положителен, а y отрицателен — здесь знаки противоположные.',
+            ),
+          },
+        ),
+      ),
+    ],
+    reinforcementExercise: const Question(
+      id: 'q_live_math_axes_bridge_practice',
+      courseId: 'course_math_01',
+      skillId: 'skill_math_graphs',
+      text: 'Oy o‘qida joylashgan istalgan nuqtaning x koordinatasi nechaga teng?',
+      textRu: 'Чему равна координата x любой точки, лежащей на оси Oy?',
+      options: ['0', '1', '−1', 'Istalgan son'],
+      optionsRu: ['0', '1', '−1', 'Любое число'],
+      correctIndex: 0,
+      difficulty: QuestionDifficulty.easy,
+      explanation: 'Oy o‘qi x = 0 chizig‘idan iborat, shuning uchun undagi har bir nuqta (0, y) ko‘rinishida yoziladi.',
+      explanationRu: 'Ось Oy задаётся уравнением x = 0, поэтому любая точка на ней имеет вид (0, y).',
+      wrongFeedbackRu: 'Вспомните: на вертикальной оси точка не смещена ни влево, ни вправо от начала координат.',
+      mistakeFeedbackByOption: {
+        '0': LocalizedFeedback(
+          uz: 'To‘g‘ri! Oy o‘qidagi barcha nuqtalarda x = 0.',
+          ru: 'Верно! У всех точек на оси Oy координата x = 0.',
+        ),
+        '1': LocalizedFeedback(
+          uz: 'x = 1 bo‘lgan nuqtalar Oy o‘qidan 1 birlik o‘ngda joylashadi.',
+          ru: 'Точки с x = 1 лежат на 1 единицу правее оси Oy.',
+        ),
+        '−1': LocalizedFeedback(
+          uz: 'x = −1 bo‘lgan nuqtalar Oy o‘qidan 1 birlik chapda joylashadi.',
+          ru: 'Точки с x = −1 лежат на 1 единицу левее оси Oy.',
+        ),
+        'Istalgan son': LocalizedFeedback(
+          uz: 'Agar x ixtiyoriy bo‘lsa, nuqta Oy o‘qining o‘zida emas, tekislikning istalgan joyida bo‘lardi.',
+          ru: 'При произвольном x точка может оказаться где угодно на плоскости, а не на оси Oy.',
+        ),
+      },
+    ),
+  ),
   ...a1LessonsData,
-  ...a2LessonsData.map(
-    (id, lesson) => MapEntry(id, _permuteLessonQuestions(lesson)),
-  ),
-  ...b1LessonsData.map(
-    (id, lesson) => MapEntry(id, _permuteLessonQuestions(lesson)),
-  ),
-
+  ...a2LessonsData,
+  ...b1LessonsData,
   ...starterLessons,
   ...logicLessons,
 };
+
+final Map<String, Lesson> seedLessons = _rawSeedLessons.map(
+  (id, lesson) => MapEntry(id, _permuteLessonQuestions(lesson)),
+);
+
+class SeedLessonCatalog {
+  SeedLessonCatalog._();
+
+  static final Map<String, Lesson> _singlePermutedCache = <String, Lesson>{};
+
+  static Lesson? byId(String lessonId) {
+    final cached = _singlePermutedCache[lessonId];
+    if (cached != null) return cached;
+    final raw =
+        a1LessonsData[lessonId] ??
+        a2LessonsData[lessonId] ??
+        b1LessonsData[lessonId] ??
+        logicLessons[lessonId] ??
+        ((lessonId.endsWith('_starter') || lessonId.contains('_foundation_'))
+            ? starterLessons[lessonId]
+            : null) ??
+        _rawSeedLessons[lessonId];
+    if (raw == null) return null;
+    final permuted = _permuteLessonQuestions(raw);
+    _singlePermutedCache[lessonId] = permuted;
+    return permuted;
+  }
+}

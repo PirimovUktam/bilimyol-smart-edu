@@ -1,7 +1,10 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../app/curriculum_catalog.dart';
 import '../../app/providers.dart';
 import '../../core/l10n/app_strings.dart';
 import '../../core/theme/app_semantic_colors.dart';
@@ -9,7 +12,8 @@ import '../../core/theme/app_typography.dart';
 import '../../core/widgets/app_badge.dart';
 import '../../core/widgets/app_button.dart';
 import '../../core/widgets/app_card.dart';
-import '../../data/datasources/english/cefr_skeleton_data.dart';
+import '../../core/widgets/learning_text_widget.dart';
+import '../../core/widgets/math_formula_widget.dart';
 import '../../domain/entities/question.dart';
 import '../../domain/personalization/learning_start.dart';
 import '../lesson/audio_sim_wave_widget.dart';
@@ -27,7 +31,53 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
   int? _selectedOption;
   bool _submitInFlight = false;
   bool _confirmDialogOpen = false;
+  bool _exitDialogOpen = false;
   String? _submitError;
+
+  Future<void> _handleExitAttempt(
+    BuildContext context,
+    String lang,
+  ) async {
+    if (_exitDialogOpen || !mounted) return;
+    setState(() => _exitDialogOpen = true);
+    bool? shouldExit;
+    try {
+      final isRu = lang == 'ru';
+      shouldExit = await showDialog<bool>(
+        context: context,
+        builder: (dialogCtx) => AlertDialog(
+          title: Text(
+            isRu ? 'Прервать диагностику?' : 'Diagnostikani to‘xtatasizmi?',
+          ),
+          content: Text(
+            isRu
+                ? 'Вы ещё не завершили диагностику. Вы уверены, что хотите выйти?'
+                : 'Diagnostika hali yakunlanmadi. Rostdan ham sahifadan chiqmoqchimisiz?',
+          ),
+          actions: [
+            TextButton(
+              onPressed: () => Navigator.of(dialogCtx).pop(false),
+              child: Text(isRu ? 'Остаться' : 'Davom etish'),
+            ),
+            TextButton(
+              onPressed: () => Navigator.of(dialogCtx).pop(true),
+              child: Text(isRu ? 'Выйти' : 'Chiqish'),
+            ),
+          ],
+        ),
+      );
+    } finally {
+      if (mounted) {
+        setState(() => _exitDialogOpen = false);
+      }
+    }
+    if (!context.mounted || shouldExit != true) return;
+    if (context.canPop()) {
+      context.pop();
+    } else {
+      context.go('/roadmap');
+    }
+  }
 
   @override
   void initState() {
@@ -40,7 +90,7 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
           if (mounted &&
               ref.read(courseStateNotifierProvider).activeCourse?.id ==
                   courseId) {
-            _load(courseId);
+            _load(courseId, preserveExisting: true);
           }
         });
       },
@@ -76,14 +126,32 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
     if (mounted) context.go('/knowledge-map');
   }
 
-  void _load(String courseId, {bool restart = false}) {
+  void _load(
+    String courseId, {
+    bool restart = false,
+    bool preserveExisting = false,
+  }) {
+    final existing = ref.read(placementStateNotifierProvider);
+    final keepSelection =
+        !restart &&
+        preserveExisting &&
+        existing.hasLoaded &&
+        existing.courseId == courseId &&
+        !existing.isSubmitting &&
+        (existing.currentQuestion != null || existing.result != null);
     setState(() {
-      _selectedOption = null;
+      if (!keepSelection) {
+        _selectedOption = null;
+      }
       _submitError = null;
     });
     ref
         .read(placementStateNotifierProvider.notifier)
-        .loadQuestions(courseId, restart: restart);
+        .loadQuestions(
+          courseId,
+          restart: restart,
+          preserveExisting: !restart && preserveExisting,
+        );
   }
 
   Future<void> _submit(
@@ -185,7 +253,8 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
           !usesMathMastery(placementState.courseId) &&
           result.computedScores.isNotEmpty;
       final skillNames = {
-        for (final skill in courseState.activeSkills) skill.id: skill.name,
+        for (final skill in courseState.activeSkills)
+          skill.id: skill.localizedName(lang),
       };
 
       return Scaffold(
@@ -318,6 +387,14 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                                 text: cefrTier,
                                 variant: AppBadgeVariant.blue,
                               ),
+                              if (result.assessedCefr != null &&
+                                  result.assessedCefr != cefrTier)
+                                AppBadge(
+                                  text: isRu
+                                      ? 'Диагностика: ${result.assessedCefr}'
+                                      : 'Diagnostika: ${result.assessedCefr}',
+                                  variant: AppBadgeVariant.amber,
+                                ),
                               Text(
                                 isRu
                                     ? 'Стартовый уровень: $cefrTier (${result.overallScore}%)'
@@ -330,11 +407,28 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                               ),
                             ],
                           ),
+                          if (result.assessedCefr != null &&
+                              result.unlockedCefrFloor != null &&
+                              result.assessedCefr != cefrTier) ...[
+                            const SizedBox(height: 8),
+                            Text(
+                              s.reassessmentFloorNote(
+                                result.assessedCefr!,
+                                result.unlockedCefrFloor!,
+                              ),
+                              style: AppTypography.ui(
+                                fontSize: 12.5,
+                                fontWeight: FontWeight.w600,
+                                color: c.warningText,
+                                height: 1.4,
+                              ),
+                            ),
+                          ],
                           const SizedBox(height: 8),
                           Text(
                             isRu
-                                ? 'Уровни B2–C2 появятся на следующем этапе (DEFERRED). Сейчас доступен маршрут A1–B1.'
-                                : 'B2–C2 darajalari keyingi bosqiçda (DEFERRED) qöşiladi. Hozirça A1–B1 yönalişida boşlaşingiz mumkin.',
+                                ? 'Уровни B2–C2 появятся на следующем этапе. Сейчас доступен маршрут A1–B1.'
+                                : 'B2–C2 darajalari keyingi bosqiçda qöşiladi. Hozirça A1–B1 yönalişida boşlaşingiz mumkin.',
                             style: AppTypography.ui(
                               fontSize: 12.5,
                               color: c.graphite,
@@ -478,8 +572,8 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                                     ? c.successText
                                     : c.errorText,
                               ),
-                              title: Text(
-                                answer.localizedQuestion(lang),
+                              title: LearningTextWidget(
+                                text: answer.localizedQuestion(lang),
                                 style: AppTypography.ui(
                                   fontSize: 14,
                                   fontWeight: FontWeight.w700,
@@ -508,7 +602,9 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                                   CrossAxisAlignment.start,
                               children: [
                                 Text(
-                                  s.yourAnswerLine(answer.selected),
+                                  s.yourAnswerLine(
+                                    answer.localizedSelected(lang),
+                                  ),
                                   style: AppTypography.ui(
                                     fontSize: 13,
                                     fontWeight: FontWeight.w600,
@@ -518,7 +614,9 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                                 if (!answer.submission.isCorrect) ...[
                                   const SizedBox(height: 4),
                                   Text(
-                                    s.correctAnswerLine(answer.correct),
+                                    s.correctAnswerLine(
+                                      answer.localizedCorrect(lang),
+                                    ),
                                     style: AppTypography.ui(
                                       fontSize: 13,
                                       fontWeight: FontWeight.w700,
@@ -530,8 +628,8 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                                     .localizedExplanation(lang)
                                     .isNotEmpty) ...[
                                   const SizedBox(height: 6),
-                                  Text(
-                                    answer.localizedExplanation(lang),
+                                  LearningTextWidget(
+                                    text: answer.localizedExplanation(lang),
                                     style: AppTypography.ui(
                                       fontSize: 12.5,
                                       color: c.slatefine,
@@ -660,7 +758,7 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                 Text(
                   isLoadingQuestions
                       ? s.questionsLoadingDesc
-                      : s.errorSubtitle,
+                      : (placementState.error ?? s.errorSubtitle),
                   style: AppTypography.ui(fontSize: 13, color: c.slatefine),
                   textAlign: TextAlign.center,
                 ),
@@ -708,7 +806,8 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
         ? TextButton.icon(
             onPressed: disableInteraction ? null : _runQuickDemo,
             style: TextButton.styleFrom(
-              minimumSize: const Size(44, 44),
+              minimumSize: const Size(48, 48),
+              tapTargetSize: MaterialTapTargetSize.padded,
               padding: const EdgeInsets.symmetric(horizontal: 10),
             ),
             icon: const Icon(Icons.bolt_rounded, size: 16),
@@ -722,7 +821,13 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
           )
         : null;
 
-    return Scaffold(
+    return PopScope(
+      canPop: false,
+      onPopInvokedWithResult: (didPop, _) {
+        if (didPop) return;
+        unawaited(_handleExitAttempt(context, lang));
+      },
+      child: Scaffold(
       appBar: AppBar(
         toolbarHeight: isLargeText ? 144 : null,
         title: Text(
@@ -811,6 +916,7 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                       : Padding(
                           padding: const EdgeInsets.only(bottom: 12),
                           child: Semantics(
+                            container: true,
                             liveRegion: true,
                             child: Container(
                               width: double.infinity,
@@ -894,18 +1000,8 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                           ],
                         ),
                         const SizedBox(height: 12),
-                        Text(
-                          currentQ.localizedText(lang),
-                          style: AppTypography.ui(
-                            fontSize: 18,
-                            fontWeight: FontWeight.w800,
-                            color: c.ink,
-                            height: 1.35,
-                          ),
-                        ),
                         if (currentQ.media != null &&
                             currentQ.media!.isApproved) ...[
-                          const SizedBox(height: 12),
                           LessonMediaWidget(
                             key: ValueKey(
                               'placement_media_${currentQ.id}_${currentQ.media!.id}',
@@ -916,7 +1012,18 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                           ),
                           const SizedBox(height: 12),
                         ],
-                        if (currentQ.audioSimText != null) ...[
+                        LearningTextWidget(
+                          text: currentQ.localizedText(lang),
+                          style: AppTypography.ui(
+                            fontSize: 16,
+                            fontWeight: FontWeight.w800,
+                            color: c.ink,
+                            height: 1.35,
+                          ),
+                        ),
+                        if ((currentQ.media == null ||
+                                !currentQ.media!.isApproved) &&
+                            currentQ.audioSimText != null) ...[
                           const SizedBox(height: 12),
                           AudioSimWaveWidget(
                             transcript: currentQ.audioSimText!,
@@ -939,17 +1046,13 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                                 color: c.brand.withValues(alpha: 0.25),
                               ),
                             ),
-                            child: Text(
-                              currentQ.formulaLatex!,
-                              style: AppTypography.mono(
-                                fontSize: 14,
-                                fontWeight: FontWeight.w700,
-                                color: c.isDark ? c.brandStrong : c.brand,
-                              ),
+                            child: MathFormulaWidget(
+                              latex: currentQ.formulaLatex!,
+                              fontSize: 15,
                             ),
                           ),
                         ],
-                        if (currentQ.contextSnippet != null) ...[
+                        if (currentQ.localizedContextSnippet(lang) != null) ...[
                           const SizedBox(height: 10),
                           Container(
                             width: double.infinity,
@@ -960,7 +1063,7 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                               border: Border.all(color: c.hairline),
                             ),
                             child: Text(
-                              currentQ.contextSnippet!,
+                              currentQ.localizedContextSnippet(lang)!,
                               style: AppTypography.ui(
                                 fontSize: 13,
                                 fontWeight: FontWeight.w600,
@@ -970,8 +1073,8 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                           ),
                         ],
                         const SizedBox(height: 20),
-                        ...List.generate(currentQ.options.length, (idx) {
-                          final optionText = currentQ.options[idx];
+                        ...List.generate(currentQ.localizedOptions(lang).length, (idx) {
+                          final optionText = currentQ.localizedOptions(lang)[idx];
                           final isSelected = _selectedOption == idx;
                           final letter = idx < 26
                               ? String.fromCharCode(65 + idx)
@@ -1077,26 +1180,27 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                       ? null
                       : Padding(
                           padding: const EdgeInsets.only(top: 10),
-                          child: Semantics(
-                            liveRegion: true,
-                            child: Container(
-                              width: double.infinity,
-                              padding: const EdgeInsets.symmetric(
-                                horizontal: 14,
-                                vertical: 10,
+                          child: Container(
+                            width: double.infinity,
+                            padding: const EdgeInsets.symmetric(
+                              horizontal: 14,
+                              vertical: 10,
+                            ),
+                            decoration: BoxDecoration(
+                              color: c.errorSoft,
+                              borderRadius: BorderRadius.circular(12),
+                              border: Border.all(
+                                color: c.error.withValues(alpha: 0.45),
                               ),
-                              decoration: BoxDecoration(
-                                color: c.errorSoft,
-                                borderRadius: BorderRadius.circular(12),
-                                border: Border.all(
-                                  color: c.error.withValues(alpha: 0.45),
-                                ),
-                              ),
-                              child: Column(
-                                crossAxisAlignment: CrossAxisAlignment.start,
-                                mainAxisSize: MainAxisSize.min,
-                                children: [
-                                  Row(
+                            ),
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              mainAxisSize: MainAxisSize.min,
+                              children: [
+                                Semantics(
+                                  container: true,
+                                  liveRegion: true,
+                                  child: Row(
                                     crossAxisAlignment:
                                         CrossAxisAlignment.start,
                                     children: [
@@ -1118,36 +1222,38 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                                       ),
                                     ],
                                   ),
-                                  const SizedBox(height: 4),
-                                  Align(
-                                    alignment: AlignmentDirectional.centerStart,
-                                    child: TextButton(
-                                      onPressed: disableInteraction
-                                          ? null
-                                          : () => _load(
-                                              activeCourse?.id ??
-                                                  placementState.courseId,
-                                            ),
-                                      style: TextButton.styleFrom(
-                                        minimumSize: const Size(44, 44),
-                                        padding: const EdgeInsets.symmetric(
-                                          horizontal: 10,
-                                          vertical: 8,
-                                        ),
-                                        foregroundColor: c.errorText,
+                                ),
+                                const SizedBox(height: 4),
+                                Align(
+                                  alignment: AlignmentDirectional.centerStart,
+                                  child: TextButton(
+                                    onPressed: disableInteraction
+                                        ? null
+                                        : () => _load(
+                                            activeCourse?.id ??
+                                                placementState.courseId,
+                                          ),
+                                    style: TextButton.styleFrom(
+                                      minimumSize: const Size(48, 48),
+                                      tapTargetSize:
+                                          MaterialTapTargetSize.padded,
+                                      padding: const EdgeInsets.symmetric(
+                                        horizontal: 10,
+                                        vertical: 8,
                                       ),
-                                      child: Text(
-                                        s.reloadSession,
-                                        style: AppTypography.ui(
-                                          fontSize: 12.5,
-                                          fontWeight: FontWeight.w800,
-                                          color: c.errorText,
-                                        ),
+                                      foregroundColor: c.errorText,
+                                    ),
+                                    child: Text(
+                                      s.reloadSession,
+                                      style: AppTypography.ui(
+                                        fontSize: 12.5,
+                                        fontWeight: FontWeight.w800,
+                                        color: c.errorText,
                                       ),
                                     ),
                                   ),
-                                ],
-                              ),
+                                ),
+                              ],
                             ),
                           ),
                         );
@@ -1162,13 +1268,17 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                           placementState.sessionId == null && elapsedMs < 800
                           ? (800 - elapsedMs).clamp(0, 800)
                           : 0;
-                      final beginProgress = remainingMs == 0
+                      final disableAnimations =
+                          MediaQuery.maybeDisableAnimationsOf(context) ?? false;
+                      final beginProgress = remainingMs == 0 || disableAnimations
                           ? 1.0
                           : (1.0 - remainingMs / 800.0).clamp(0.0, 1.0);
                       return TweenAnimationBuilder<double>(
                         key: ValueKey(lastSubmit?.microsecondsSinceEpoch ?? 0),
                         tween: Tween<double>(begin: beginProgress, end: 1.0),
-                        duration: Duration(milliseconds: remainingMs),
+                        duration: disableAnimations
+                            ? Duration.zero
+                            : Duration(milliseconds: remainingMs),
                         builder: (context, cooldownProgress, _) {
                           final inCooldown = cooldownProgress < 1.0;
                           return Column(
@@ -1198,7 +1308,6 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                                 rightIcon: const Icon(
                                   Icons.arrow_forward_rounded,
                                   size: 18,
-                                  color: Colors.white,
                                 ),
                                 onPressed:
                                     _selectedOption == null ||
@@ -1235,14 +1344,14 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                               crossAxisAlignment: CrossAxisAlignment.start,
                               children: [
                                 progressHeader,
-                                ?noticeBanner,
+                                if (noticeBanner != null) noticeBanner,
                                 questionCard,
                               ],
                             ),
                             Column(
                               crossAxisAlignment: CrossAxisAlignment.start,
                               children: [
-                                ?errorBanner,
+                                if (errorBanner != null) errorBanner,
                                 const SizedBox(height: 12),
                                 submitButton,
                                 const SizedBox(height: 8),
@@ -1258,11 +1367,11 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       progressHeader,
-                      ?noticeBanner,
+                      if (noticeBanner != null) noticeBanner,
                       Expanded(
                         child: SingleChildScrollView(child: questionCard),
                       ),
-                      ?errorBanner,
+                      if (errorBanner != null) errorBanner,
                       const SizedBox(height: 12),
                       submitButton,
                       const SizedBox(height: 8),
@@ -1273,6 +1382,7 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
             ),
           ),
         ),
+      ),
       ),
     );
   }

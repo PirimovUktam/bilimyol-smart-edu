@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../app/providers.dart';
 import '../../core/auth/auth_error_message.dart';
-import '../../core/config/supabase_config.dart';
 import '../../core/l10n/app_strings.dart';
 import '../../core/theme/app_semantic_colors.dart';
 import '../../core/theme/app_typography.dart';
@@ -56,14 +56,18 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
       setState(() => _errorMsg = s.invalidEmailError);
       return;
     }
-    final client = SupabaseConfig.client;
-    if (client == null) {
-      setState(
-        () => _errorMsg = SupabaseConfig.hasRemoteConfiguration
-            ? s.authServiceUnavailable
-            : s.demoNoResetError,
-      );
-      return;
+    final authRepo = resolveAuthRepository(context);
+    if (!authRepo.isClientAvailable) {
+      final ready = await authRepo.ensureReady();
+      if (!mounted) return;
+      if (!ready) {
+        setState(
+          () => _errorMsg = authRepo.hasRemoteConfiguration
+              ? s.authServiceUnavailable
+              : s.demoNoResetError,
+        );
+        return;
+      }
     }
 
     setState(() {
@@ -72,10 +76,7 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
     });
 
     try {
-      await client.auth.resetPasswordForEmail(
-        email,
-        redirectTo: SupabaseConfig.passwordRecoveryUrl,
-      );
+      await authRepo.resetPasswordForEmail(email);
       if (mounted) {
         setState(() {
           _isLoading = false;
@@ -109,7 +110,7 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
         ),
         leading: IconButton(
           tooltip: s.back,
-          constraints: const BoxConstraints(minWidth: 44, minHeight: 44),
+          constraints: const BoxConstraints(minWidth: 48, minHeight: 48),
           icon: const Icon(Icons.arrow_back_rounded),
           onPressed: _goBack,
         ),
@@ -126,14 +127,17 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
                 children: [
                   const Center(child: BilimYolLogo(size: 38)),
                   const SizedBox(height: 16),
-                  Text(
-                    s.forgotPasswordHeading,
-                    textAlign: TextAlign.center,
-                    style: AppTypography.ui(
-                      fontSize: 22,
-                      fontWeight: FontWeight.w800,
-                      color: c.ink,
-                      letterSpacing: -0.3,
+                  Semantics(
+                    header: true,
+                    child: Text(
+                      s.forgotPasswordHeading,
+                      textAlign: TextAlign.center,
+                      style: AppTypography.ui(
+                        fontSize: 22,
+                        fontWeight: FontWeight.w800,
+                        color: c.ink,
+                        letterSpacing: -0.3,
+                      ),
                     ),
                   ),
                   const SizedBox(height: 6),
@@ -198,15 +202,6 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
                         : Column(
                             crossAxisAlignment: CrossAxisAlignment.stretch,
                             children: [
-                              Text(
-                                s.emailLabel,
-                                style: AppTypography.ui(
-                                  fontSize: 12,
-                                  fontWeight: FontWeight.w700,
-                                  color: c.graphite,
-                                ),
-                              ),
-                              const SizedBox(height: 6),
                               TextField(
                                 controller: _emailController,
                                 keyboardType: TextInputType.emailAddress,
@@ -226,6 +221,7 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
                                   color: c.ink,
                                 ),
                                 decoration: InputDecoration(
+                                  labelText: s.emailLabel,
                                   hintText: s.emailHint,
                                   prefixIcon: Icon(
                                     Icons.mail_outline_rounded,
