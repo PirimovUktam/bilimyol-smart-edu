@@ -907,6 +907,8 @@ void main() {
       testWidgets(
         'InteractiveLessonScreen, ReinforcementSheet, AudioSimWaveWidget & PlacementTestScreen meet contrast in $modeLabel',
         (tester) async {
+          // This view-only sweep covers multiple lessons outside a guest session.
+          demoSessionActive.value = false;
           final theme = buildTheme();
 
           // 1. Free-text focusedBorder + progress bar
@@ -1770,6 +1772,7 @@ void main() {
           await lContainer
               .read(courseStateNotifierProvider.notifier)
               .selectCourse('course_math_01');
+          demoSessionActive.value = false;
           await lContainer
               .read(lessonSessionNotifierProvider.notifier)
               .startLesson('lesson_math_starter', uiLocale: 'uz');
@@ -2537,6 +2540,7 @@ void main() {
       testWidgets(
         'OnboardingScreen, RoadmapScreen (English & Math), PlacementTestScreen, InteractiveLessonScreen, ProgressScreen, ProfileScreen, ReinforcementSheet & MathFunctionGraphWidget render at 360x800 + 2.0x in $modeLabel',
         (tester) async {
+          demoSessionActive.value = false;
           _configurePhoneViewport(tester);
 
           // 1. OnboardingScreen
@@ -2995,6 +2999,7 @@ void main() {
       testWidgets(
         'InteractiveLessonScreen longest uz/ru titles render with both action buttons & zero AppBar clipping at 360x800 + 2.0x in $modeLabel',
         (tester) async {
+          demoSessionActive.value = false;
           _configurePhoneViewport(tester);
           for (final entry in [
             ('lesson_eng_vocab_01', 'uz'),
@@ -3353,6 +3358,7 @@ void main() {
       testWidgets(
         'InteractiveLessonScreen B1 steps & sentenceOrder (unselected + selected chips) fit 360x800 + 2.0x without overflow in $modeLabel',
         (tester) async {
+          demoSessionActive.value = false;
           _configurePhoneViewport(tester);
 
           for (final entry in [

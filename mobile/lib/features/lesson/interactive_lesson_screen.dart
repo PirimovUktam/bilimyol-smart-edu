@@ -6,6 +6,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../app/providers.dart';
+import '../../core/auth/demo_session.dart';
 import '../../core/l10n/app_strings.dart';
 import '../../core/theme/app_semantic_colors.dart';
 import '../../core/theme/app_typography.dart';
@@ -92,6 +93,57 @@ class _InteractiveLessonScreenState
       return Scaffold(
         appBar: AppBar(title: Text(s.lessonLabel)),
         body: const Center(child: CircularProgressIndicator()),
+      );
+    }
+
+    if (lessonState.demoAccessRequired) {
+      return Scaffold(
+        appBar: AppBar(title: Text(s.lessonLabel)),
+        body: Center(
+          child: SingleChildScrollView(
+            padding: const EdgeInsets.all(24),
+            child: AppCard(
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  Text(
+                    s.demoLessonGateTitle,
+                    style: AppTypography.ui(
+                      fontSize: 20,
+                      fontWeight: FontWeight.w800,
+                      color: c.ink,
+                    ),
+                    textAlign: TextAlign.center,
+                  ),
+                  const SizedBox(height: 10),
+                  Text(
+                    s.demoLessonGateDescription,
+                    style: AppTypography.ui(fontSize: 14, color: c.slatefine),
+                    textAlign: TextAlign.center,
+                  ),
+                  const SizedBox(height: 20),
+                  AppButton(
+                    text: s.demoLessonGateRegisterAction,
+                    onPressed: () {
+                      demoSessionActive.value = false;
+                      context.go('/register');
+                    },
+                  ),
+                  const SizedBox(height: 10),
+                  AppButton(
+                    text: s.demoLessonGateLoginAction,
+                    variant: AppButtonVariant.outline,
+                    onPressed: () {
+                      demoSessionActive.value = false;
+                      context.go('/login');
+                    },
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ),
       );
     }
 

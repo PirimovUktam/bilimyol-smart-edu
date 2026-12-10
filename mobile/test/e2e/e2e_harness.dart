@@ -12,6 +12,7 @@ import 'package:bilimyol_mobile/app/router.dart';
 import 'package:bilimyol_mobile/core/audio/lesson_audio_controller.dart';
 import 'package:bilimyol_mobile/core/auth/demo_session.dart';
 import 'package:bilimyol_mobile/core/config/supabase_config.dart';
+import 'package:bilimyol_mobile/core/storage/local_storage_service.dart';
 import 'package:bilimyol_mobile/data/services/i_ai_tutor_service.dart';
 
 /// Standard test viewports and contract keys (from PROJECT.md Interface Contracts).
@@ -688,6 +689,7 @@ Future<E2EErrorRecorder> pumpBilimYolApp(
 
   SharedPreferences.setMockInitialValues(seededPrefs);
   final prefs = await SharedPreferences.getInstance();
+  final storage = LocalStorageService(prefs: prefs);
 
   void onDemoSessionChanged() {
     unawaited(
@@ -743,6 +745,7 @@ Future<E2EErrorRecorder> pumpBilimYolApp(
   await tester.pumpWidget(
     ProviderScope(
       overrides: [
+        localStorageServiceProvider.overrideWithValue(storage),
         lessonAudioControllerFactoryProvider.overrideWithValue(
           () => FakeLessonAudioController(),
         ),
@@ -772,6 +775,7 @@ Future<void> restartBilimYolApp(
   await tester.pump();
 
   final prefs = await SharedPreferences.getInstance();
+  final storage = LocalStorageService(prefs: prefs);
   productTourCompleted.value =
       prefs.getBool(E2EConfig.keyProductTourCompleted) ?? false;
   demoSessionActive.value =
@@ -782,6 +786,7 @@ Future<void> restartBilimYolApp(
   await tester.pumpWidget(
     ProviderScope(
       overrides: [
+        localStorageServiceProvider.overrideWithValue(storage),
         lessonAudioControllerFactoryProvider.overrideWithValue(
           () => FakeLessonAudioController(),
         ),

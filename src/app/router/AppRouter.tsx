@@ -15,6 +15,7 @@ import { resolveNextLearningLesson } from '@/app/router/lessonResolution';
 import { isNotificationLessonInCourse, keepPendingNotification, readPendingNotification } from '@/app/router/notificationDestination';
 import { useAuth } from '@/core/context/AuthContext';
 import { isProtectedAuthReady } from '@/core/utils/authGuards';
+import { canStartDemoLesson, markDemoLessonStarted } from '@/core/runtime/demoLessonAccess';
 import { hasStartedCourse } from '@/domain/personalization/learningStart';
 import { activeLearningTracker } from '@/core/services/ActiveLearningTracker';
 import { refreshWebPush } from '@/core/services/webPush';
@@ -170,7 +171,7 @@ export function AppRouter() {
   const [setupRetry, setSetupRetry] = useState(0);
   const [setupError, setSetupError] = useState(false);
   const [readyLearner, setReadyLearner] = useState<string | null>(null);
-  const { profile, session, isDemoMode, isPasswordRecovery, isLoading } = useAuth();
+  const { profile, session, isDemoMode, isPasswordRecovery, isLoading, signOut } = useAuth();
   const hasUsableAuth = isProtectedAuthReady(session, profile, isDemoMode);
   const isAdmin = profile?.role === 'admin';
   const isShowcase = view === 'demo' || view === 'pitch';
@@ -277,8 +278,21 @@ export function AppRouter() {
   }, [tracking, courseId, trackLesson]);
 
   const startLesson = (id: string) => {
-    void useLessonStore.getState().loadLesson(id);
+    if (!isDemoMode || canStartDemoLesson(id)) void useLessonStore.getState().loadLesson(id);
     navigate('lesson', id);
+  };
+  useEffect(() => {
+    if (isDemoMode && trackLesson) markDemoLessonStarted(trackLesson);
+  }, [isDemoMode, trackLesson]);
+
+  const demoLessonBlocked = Boolean(
+    isDemoMode && view === 'lesson' && lessonId &&
+    !canStartDemoLesson(lessonId),
+  );
+  const openAuthFromDemoGate = (destination: 'login' | 'register') => {
+    void signOut().finally(() => {
+      navigate(destination, undefined, true);
+    });
   };
   const continueLesson = (id?: string) => {
     const target = id ?? resolveNextLearningLesson(activeCourse, learnerProfile, useRoadmapStore.getState().roadmap);
@@ -290,6 +304,28 @@ export function AppRouter() {
   const login = () => navigate('login', undefined, true);
 
   const renderView = () => {
+    if (demoLessonBlocked) {
+      return (
+        <section className="learning-page mx-auto max-w-xl py-12" aria-labelledby="demo-lesson-gate-title">
+          <div className="rounded-3xl border border-hairline bg-paper p-6 text-center shadow-card sm:p-8">
+            <h1 id="demo-lesson-gate-title" className="heading text-2xl font-extrabold">
+              {t('auth.demoLessonGateTitle')}
+            </h1>
+            <p className="mt-3 text-sm leading-relaxed text-slatefine">
+              {t('auth.demoLessonGateDescription')}
+            </p>
+            <div className="mt-6 grid gap-3 sm:grid-cols-2">
+              <Button onClick={() => openAuthFromDemoGate('register')}>
+                {t('auth.demoLessonGateRegister')}
+              </Button>
+              <Button variant="outline" onClick={() => openAuthFromDemoGate('login')}>
+                {t('auth.demoLessonGateLogin')}
+              </Button>
+            </div>
+          </div>
+        </section>
+      );
+    }
     if (isWorkspace && !hasUsableAuth) return <RouteFallback />;
     if (isWorkspace && learnerId && view !== 'admin' && view !== 'profile' && setupError) {
       return (

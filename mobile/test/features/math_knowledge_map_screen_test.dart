@@ -1,4 +1,6 @@
 import 'package:bilimyol_mobile/app/providers.dart';
+import 'package:bilimyol_mobile/core/auth/demo_session.dart';
+import 'package:bilimyol_mobile/core/l10n/app_strings.dart';
 import 'package:bilimyol_mobile/core/config/supabase_config.dart';
 import 'package:bilimyol_mobile/data/repositories/in_memory_course_repository.dart';
 import 'package:bilimyol_mobile/data/repositories/in_memory_learner_repository.dart';
@@ -336,6 +338,33 @@ _mountKnowledgeMap(
 }
 
 void main() {
+  testWidgets(
+    'knowledge map opens registration gate when demo lesson is used',
+    (tester) async {
+      final ctx = await _mountKnowledgeMap(
+        tester,
+        scores: const {
+          'skill_math_addition': SkillScore(
+            skillId: 'skill_math_addition',
+            courseId: 'course_math_01',
+            score: 50,
+            lastUpdated: 1700000000000,
+            masteryLevel: MasteryLevel.needsRemediation,
+            isWeakestFocus: true,
+          ),
+        },
+      );
+      demoSessionActive.value = true;
+      addTearDown(() => demoSessionActive.value = false);
+      await ctx.container
+          .read(localStorageServiceProvider)
+          .reserveDemoLesson('another-lesson');
+      await tester.tap(find.text('Birinçi maşqni boşlaş'));
+      await tester.pumpAndSettle();
+      expect(find.text(AppStrings.uz.demoLessonGateTitle), findsOneWidget);
+    },
+  );
+
   setUpAll(() {
     GoogleFonts.config.allowRuntimeFetching = false;
   });
@@ -560,10 +589,7 @@ void main() {
             isWeakestFocus: true,
           ),
         },
-        nodes: _buildNodes(
-          firstStatus: NodeStatus.locked,
-          firstLessonId: null,
-        ),
+        nodes: _buildNodes(firstStatus: NodeStatus.locked, firstLessonId: null),
       );
 
       expect(find.text('Birinçi maşqni boşlaş'), findsOneWidget);

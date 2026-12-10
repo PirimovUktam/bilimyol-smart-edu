@@ -160,36 +160,25 @@ try {
   await heading('Mening ta’lim yölim');
   await click('Boş sahifa', nav);
   await click('Davom etiş');
-  await heading('Kompyuter savodxonligi nima va nima uchun kerak?');
-  assert.equal(await main.getByRole('heading', { name: 'Kvadratni oçiş' }).count(), 0);
-  await click('Ta’lim yöliga qaytiş');
+  await heading('Namuna rejimida birinchi dars ochiq');
+  await main.getByRole('button', { name: 'Ro‘yxatdan o‘tish', exact: true }).waitFor();
+  await main.getByRole('button', { name: 'Kirish', exact: true }).waitFor();
+  assert.equal(await main.getByRole('heading', { name: 'Kompyuter savodxonligi nima va nima uchun kerak?', exact: true }).count(), 0);
+  await page.goto(`${base}/?view=lesson&lessonId=lesson_computer_00_02`, { waitUntil: 'domcontentloaded' });
+  await heading('Namuna rejimida birinchi dars ochiq');
+  console.log('PASS second subject and direct lesson URL are blocked after the demo lesson is used');
+
+  await page.goto(`${base}/?view=dashboard`, { waitUntil: 'domcontentloaded' });
+  await heading(/Assalomu alaykum/);
   await switchSubject(/Matematika fanini tanlaş/);
   await chooseLearningPlan('Mavzuni özim tanlayman');
   await click('Ta’lim yölini oçiş');
   await heading('Mening ta’lim yölim');
   await click('Boş sahifa', nav);
   await click('Davom etiş');
-  await heading('Kvadratni oçiş');
-  await click('Test');
-  await heading(/yoyilmasida x oldidagi/);
-  assert.equal(await main.getByText(/Töğri javob:/).count(), 0);
-  await main.getByText('4', { exact: true }).click();
-  await click(/Tekşiriş/i);
-  await main.getByText('Töğri javob!', { exact: true }).waitFor();
-  const dialog = page.getByRole('dialog', { name: 'Dars yakunlandi' });
-  await dialog.waitFor();
-  await page.keyboard.press('Tab');
-  assert(await dialog.evaluate((node) => node.contains(document.activeElement)));
-  await click('Ta’lim yöliga ötiş', dialog);
-  await click('Natijalar', nav);
-  await main.getByText('22', { exact: true }).first().waitFor();
-  await switchSubject(/Ingliz tili fanini tanlaş/);
-  await click('Davom etiş');
-  await heading('Birinçi inglizça sözlar');
-  await page.reload({ waitUntil: 'domcontentloaded' });
-  await heading('Birinçi inglizça sözlar');
-  await click('Ta’lim yöliga qaytiş');
-  await switchSubject(/Matematika fanini tanlaş/);
+  await heading('Namuna rejimida birinchi dars ochiq');
+  assert.equal(await main.getByRole('heading', { name: 'Kvadratni oçiş', exact: true }).count(), 0);
+  await page.goto(`${base}/?view=dashboard`, { waitUntil: 'domcontentloaded' });
   await heading(/Assalomu alaykum/);
   await screenshot('after-learn-1440.png');
   await page.setViewportSize({ width: 360, height: 844 });
@@ -207,10 +196,6 @@ try {
   await click('Boş sahifa', nav);
   await main.getByRole('button', { name: 'Bildirişnomalar' }).waitFor();
   console.log('PASS reminder preference and 360px notification menu');
-  await click('Natijalar', nav);
-  await main.getByText('22', { exact: true }).first().waitFor();
-  console.log('PASS demo login, course isolation, authoritative demo scorer and completion');
-
   await click('Yölçi AI', nav);
   await heading('Yölçi AI');
   await page.getByRole('textbox', { name: 'Yölçi AI ga savol yozing' }).fill('Kvadratni qanday oçaman?');
@@ -235,8 +220,8 @@ try {
     ['placement', 'Boşlanğiç diagnostika'],
     ['knowledge-map', 'Bilim xaritasi'],
     ['roadmap', 'Mening ta’lim yölim'],
-    ['lesson&lessonId=lesson_math_algebra_01', 'Kvadratni oçiş'],
-    ['lesson&lessonId=lesson_math_starter', 'Qöşiş va ayirişdan boşlaymiz'],
+    ['lesson&lessonId=lesson_math_algebra_01', 'Namuna rejimida birinchi dars ochiq'],
+    ['lesson&lessonId=lesson_math_starter', 'Namuna rejimida birinchi dars ochiq'],
     ['ai-tutor', 'Yölçi AI'],
     ['progress', 'Ta’lim körsatkiçlari'],
     ['profile', 'Profil'],
@@ -285,7 +270,7 @@ try {
     ['placement', 'Входная диагностика'],
     ['knowledge-map', 'Карта знаний'],
     ['roadmap', 'Мой путь обучения'],
-    ['lesson&lessonId=lesson_math_algebra_01', 'Kvadratni oçiş'],
+    ['lesson&lessonId=lesson_math_algebra_01', 'Первый урок открыт в деморежиме'],
     ['ai-tutor', 'Yölçi AI'],
     ['progress', 'Результаты обучения'],
     ['profile', 'Профиль'],

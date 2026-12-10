@@ -90,7 +90,9 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
           ref.read(courseStateNotifierProvider).activeCourse?.id != course.id) {
         return;
       }
-      if (ref.read(lessonSessionNotifierProvider).lesson?.id == lessonId) {
+      final lessonState = ref.read(lessonSessionNotifierProvider);
+      if (lessonState.lesson?.id == lessonId ||
+          lessonState.demoAccessRequired) {
         await context.push('/lesson');
         if (mounted) {
           _ensureRoadmapLoaded(courseId: course.id, force: true);
