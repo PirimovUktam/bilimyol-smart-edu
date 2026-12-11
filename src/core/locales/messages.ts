@@ -280,6 +280,13 @@ export const uz = {
     noTime: "Maşğulot vaqti qayd etilgaç, grafik yangilanadi.",
     minutesOver: "daqiqa oxirgi",
     days: "kunda",
+    parentReportEyebrow: "Ota-onalar uchun",
+    parentReportTitle: "Haftalik hisobot",
+    parentReportDescription: "Ötgan davrdagi öqiş faolligi, aniqlik va ketma-ketlik — bir qarashda.",
+    parentReportQuestions: "Savollar",
+    parentReportAccuracy: "Aniqlik",
+    parentReportStreak: "Ketma-ketlik",
+    parentReportMinutes: "Vaqt",
   },
   profile: {
     nameRequired: "Ism böş qolmasligi kerak.",

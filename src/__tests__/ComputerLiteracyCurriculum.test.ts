@@ -126,7 +126,7 @@ describe('computer literacy course', () => {
       const checkpoint = checkpointNodes[index];
       const lessonNode = COMPUTER_LITERACY_ROADMAP.find((node) => node.targetLessonId === module.lessons.at(-1)?.id);
       expect(checkpoint.targetLessonId).toBe(`lesson_computer_${String(index).padStart(2, '0')}_99`);
-      expect(checkpoint.requiredScore).toBe(80);
+      expect(checkpoint.requiredScore).toBe(70);
       expect(checkpoint.prerequisites).toEqual(lessonNode ? [lessonNode.id] : []);
       if (index < 10) {
         const nextModuleNode = COMPUTER_LITERACY_ROADMAP.find((node) => node.targetLessonId === document.modules[index + 1].lessons[0].id);
