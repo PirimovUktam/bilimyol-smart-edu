@@ -282,6 +282,13 @@ export const ru: Translated<typeof uz> = {
     noTime: "График обновится после записи времени занятий.",
     minutesOver: "мин. за последние",
     days: "дн.",
+    parentReportEyebrow: "Для родителей",
+    parentReportTitle: "Еженедельный отчёт",
+    parentReportDescription: "Активность, точность и серия занятий за выбранный период — в одном взгляде.",
+    parentReportQuestions: "Вопросы",
+    parentReportAccuracy: "Точность",
+    parentReportStreak: "Серия",
+    parentReportMinutes: "Время",
   },
   profile: {
     nameRequired: "Введите имя.",

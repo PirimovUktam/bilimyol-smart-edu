@@ -1388,6 +1388,42 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                     Har bir yangi foydalanuvçi bepul diagnostika va dastlabki darslarni sinab körib, Premium obunaga oson konvertatsiya böladi.
                   </p>
                 </div>
+
+                <div className="p-4 sm:p-5 rounded-2xl bg-white/[0.03] border-l-4 border-mint border-r border-t border-b border-white/10 space-y-1">
+                  <div className="text-xs font-mono font-bold text-mint uppercase">
+                    Telegramdan ustunligi
+                  </div>
+                  <div className="text-sm sm:text-base font-semibold text-white">
+                    Telegram-kurslar statik, BilimYol şaxsiy va interaktiv
+                  </div>
+                  <p className="text-xs text-slate-400">
+                    Telegramda video va fayllar bir tomonga oqadi, natija körinmaydi; BilimYol har bir öquvçiga real vaqtda moslaşadigan yol, Yölçi AI mentor va ota-onaga körinarli analitika beradi — oyiga atigi 59 900 söm.
+                  </p>
+                </div>
+
+                <div className="p-4 sm:p-5 rounded-2xl bg-white/[0.03] border-l-4 border-mint border-r border-t border-b border-white/10 space-y-1">
+                  <div className="text-xs font-mono font-bold text-mint uppercase">
+                    AI xarajati
+                  </div>
+                  <div className="text-sm sm:text-base font-semibold text-white">
+                    0 söm — bepul AI API modellaridan foydalanamiz
+                  </div>
+                  <p className="text-xs text-slate-400">
+                    Yölçi AI bepul open API modellarida işlaydi, şuning uçun foydalanuvçilar o'sganda ham AI xarajati o'smaydi — obuna narxi barqaror qoladi.
+                  </p>
+                </div>
+
+                <div className="p-4 sm:p-5 rounded-2xl bg-white/[0.03] border-l-4 border-mint border-r border-t border-b border-white/10 space-y-1">
+                  <div className="text-xs font-mono font-bold text-mint uppercase">
+                    Repetitorlar uçun
+                  </div>
+                  <div className="text-sm sm:text-base font-semibold text-white">
+                    BilimYol repetitorni almashtirmaydi, uning işini kuchaytiradi
+                  </div>
+                  <p className="text-xs text-slate-400">
+                    Repetitor öquvçining natijalari va zaif nuqtalarini tayyor holda köradi, dars vaqtini qayta tushuntirishga emas, mustahkamlashga sarflaydi.
+                  </p>
+                </div>
               </div>
             </div>
           </div>

@@ -684,6 +684,9 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
 
       if (diffDays === 1) {
         this.profile.streakDays = (this.profile.streakDays || 0) + 1;
+      } else if (diffDays === 2) {
+        // Streak grace: one missed day is forgiven, the streak survives but does not grow
+        this.profile.streakDays = Math.max(this.profile.streakDays || 0, 1);
       } else {
         this.profile.streakDays = 1;
       }
