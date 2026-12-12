@@ -68,6 +68,16 @@ const MODULES = {
       'content/math/published-module-05.json', 'content/math/published-module-06.json',
       'content/math/published-module-07.json'],
   },
+  9: {
+    curriculum: 'content/math/module-09.json',
+    published: 'content/math/published-module-09.json',
+    migration: 'supabase/migrations/20261214105000_math_curriculum_module_09.sql',
+    tag: 'm9',
+    prior: ['content/math/published.json', 'content/math/published-module-02.json',
+      'content/math/published-module-03.json', 'content/math/published-module-04.json',
+      'content/math/published-module-05.json', 'content/math/published-module-06.json',
+      'content/math/published-module-07.json', 'content/math/published-module-08.json'],
+  },
 };
 const moduleArg = process.argv.find((arg) => arg.startsWith('--module='));
 const currentModule = MODULES[moduleArg ? Number(moduleArg.slice('--module='.length)) : 1];
@@ -79,7 +89,7 @@ const moduleTag = currentModule.tag;
 const checking = process.argv.includes('--check');
 const courseId = curriculum.courseId;
 const existingSkillIds = new Set(['skill_math_addition', 'skill_math_multiplication', 'skill_math_algebra',
-  'skill_math_equations', 'skill_math_functions', 'skill_math_graphs']);
+  'skill_math_equations', 'skill_math_functions', 'skill_math_graphs', 'skill_math_trigonometry']);
 const skillIds = new Set(curriculum.skills.map((skill) => skill.id));
 
 function output(path, text) {

@@ -1,0 +1,331 @@
+{
+  "courseId": "course_math_01",
+  "roadmapOrderStart": 128,
+  "skills": [],
+  "lessons": [
+    {
+      "id": "lesson_math_trig_addition_01",
+      "node": "node_math_trig_addition",
+      "skill": "skill_math_trigonometry",
+      "title": "Qo‘shish formulalari",
+      "summary": "sin(α ± β), cos(α ± β) va tan(α ± β) formulalari.",
+      "minutes": 10,
+      "hook": "45° va 30° burchaklarning qiymatlarini bilasiz. Ammo 75° jadvalda yo‘q. Uni 45° + 30° ko‘rinishida yozib, ma’lum burchaklar orqali hisoblash mumkin — buning uchun qo‘shish formulalari kerak.",
+      "rule": "sin(α + β) = sin α cos β + cos α sin β; sin(α − β) = sin α cos β − cos α sin β; cos(α + β) = cos α cos β − sin α sin β; cos(α − β) = cos α cos β + sin α sin β; tan(α ± β) = (tan α ± tan β) / (1 ∓ tan α tan β).",
+      "example": "sin 75° = sin(45° + 30°) = sin 45° cos 30° + cos 45° sin 30° = (√2/2)(√3/2) + (√2/2)(1/2) = (√6 + √2)/4 ≈ 0,966.",
+      "guided": "cos 90° = cos(60° + 30°) = cos 60° cos 30° − sin 60° sin 30° = 0,5 × 0,866 − 0,866 × 0,5 = 0. Xato: kosinus formulasida ishorani almashtirish; «cos» da qo‘shish ichida minus, ayirish ichida plyus.",
+      "recall": "sin(α + β) = sin α cos β + cos α sin β; cos(α + β) = cos α cos β − sin α sin β.",
+      "finish": "Qo‘shish formulalarini o‘rgandingiz. Keyingi dars ikkilangan burchak.",
+      "checks": [
+        {
+          "text": "sin 45° cos 30° + cos 45° sin 30° ifoda qaysi burchakning sinusiga teng?",
+          "options": ["sin 75°", "sin 15°", "cos 75°"],
+          "correctIndex": 0,
+          "explanation": "Bu sin(α + β) formulasi: α = 45°, β = 30° → sin 75°.",
+          "checkpoint": "application",
+          "verify": "answer === 'sin 75°'"
+        },
+        {
+          "text": "cos(60° + 30°) = cos 60° cos 30° − sin 60° sin 30° nechchi?",
+          "options": ["0", "1", "0,5"],
+          "correctIndex": 0,
+          "explanation": "0,5 × 0,866 − 0,866 × 0,5 = 0, bu cos 90° bo‘lishi ham to‘g‘ri.",
+          "checkpoint": "application",
+          "verify": "n(answer) === 0"
+        },
+        {
+          "text": "sin 30° cos 30° + cos 30° sin 30° nimaga teng?",
+          "options": ["√3/2", "1/2", "√2/2"],
+          "correctIndex": 0,
+          "explanation": "Bu sin(30° + 30°) = sin 60° = √3/2.",
+          "checkpoint": "application",
+          "verify": "answer === '√3/2'"
+        },
+        {
+          "text": "sin(α + β) qaysi formula bilan yoziladi?",
+          "options": ["sin α cos β + cos α sin β", "sin α sin β + cos α cos β", "cos α cos β − sin α sin β"],
+          "correctIndex": 0,
+          "explanation": "Sinusda «sin·cos + cos·sin»: burchaklar kesishib yoziladi.",
+          "checkpoint": "retrieval"
+        },
+        {
+          "text": "cos(α − β) qaysi formula bilan yoziladi?",
+          "options": ["cos α cos β + sin α sin β", "cos α cos β − sin α sin β", "sin α cos β − cos α sin β"],
+          "correctIndex": 0,
+          "explanation": "Kosinusda ayirish ichida plyus: cos(α − β) = cos α cos β + sin α sin β.",
+          "checkpoint": "retrieval"
+        }
+      ]
+    },
+    {
+      "id": "lesson_math_double_angle_01",
+      "node": "node_math_double_angle",
+      "skill": "skill_math_trigonometry",
+      "title": "Ikkilangan burchak",
+      "summary": "sin 2α, cos 2α va tan 2α formulalari.",
+      "minutes": 9,
+      "hook": "Qo‘shish formulasida β = α deb olsangiz, burchak ikki barobar kattalashadi. Shu bitta hiyla butun ikkilangan burchak formulalar oilasini beradi.",
+      "rule": "sin 2α = 2 sin α cos α; cos 2α = cos² α − sin² α = 1 − 2 sin² α = 2 cos² α − 1; tan 2α = 2 tan α / (1 − tan² α).",
+      "example": "sin α = 0,6, cos α = 0,8: sin 2α = 2 × 0,6 × 0,8 = 0,96; cos 2α = 0,64 − 0,36 = 0,28.",
+      "guided": "cos α = 0,8 bo‘lsa cos 2α = 2 × 0,64 − 1 = 0,28. Xato: cos 2α uchun faqat cos² α − sin² α shaklini bilish; sinus berilganda 1 − 2 sin² α shakli tezroq.",
+      "recall": "sin 2α = 2 sin α cos α; cos 2α = cos² α − sin² α = 1 − 2 sin² α.",
+      "finish": "Ikkilangan burchakni o‘rgandingiz. Keyingi dars yig‘indi va ko‘paytma.",
+      "checks": [
+        {
+          "text": "sin α = 0,6 va cos α = 0,8 bo‘lsa, sin 2α nechchi?",
+          "options": ["0,96", "0,48", "0,28"],
+          "correctIndex": 0,
+          "explanation": "sin 2α = 2 × 0,6 × 0,8 = 0,96.",
+          "checkpoint": "application",
+          "verify": "Math.abs(n(answer) - 2 * 0.6 * 0.8) < 1e-9"
+        },
+        {
+          "text": "sin α = 0,6 bo‘lsa, cos 2α nechchi?",
+          "options": ["0,28", "0,36", "0,64"],
+          "correctIndex": 0,
+          "explanation": "cos 2α = 1 − 2 × 0,36 = 0,28.",
+          "checkpoint": "application",
+          "verify": "Math.abs(n(answer) - (1 - 2 * 0.36)) < 1e-9"
+        },
+        {
+          "text": "cos α = 0,8 bo‘lsa, cos 2α nechchi?",
+          "options": ["0,28", "0,64", "0,6"],
+          "correctIndex": 0,
+          "explanation": "cos 2α = 2 × 0,64 − 1 = 0,28.",
+          "checkpoint": "application",
+          "verify": "Math.abs(n(answer) - (2 * 0.64 - 1)) < 1e-9"
+        },
+        {
+          "text": "sin 2α qaysi ifodaga teng?",
+          "options": ["2 sin α cos α", "sin² α − cos² α", "2 sin α"],
+          "correctIndex": 0,
+          "explanation": "sin(α + α) = sin α cos α + cos α sin α = 2 sin α cos α.",
+          "checkpoint": "retrieval"
+        },
+        {
+          "text": "cos 2α qaysi ifodaga teng?",
+          "options": ["cos² α − sin² α", "2 sin α cos α", "1 + 2 sin² α"],
+          "correctIndex": 0,
+          "explanation": "cos(α + α) = cos α cos α − sin α sin α = cos² α − sin² α.",
+          "checkpoint": "retrieval"
+        }
+      ]
+    },
+    {
+      "id": "lesson_math_sum_product_01",
+      "node": "node_math_sum_product",
+      "skill": "skill_math_trigonometry",
+      "title": "Yig‘indi va ko‘paytma",
+      "summary": "sin α ± sin β va cos α ± cos β ni ko‘paytmaga aylantirish.",
+      "minutes": 10,
+      "hook": "Ba’zan ikki sinus yig‘indisini ko‘paytma ko‘rinishida yozish masalani keskin soddalashtiradi: qo‘shiluvchilar soni kamayadi, nollar esa ko‘paytmadan oson topiladi.",
+      "rule": "sin α + sin β = 2 sin((α + β)/2) cos((α − β)/2); sin α − sin β = 2 cos((α + β)/2) sin((α − β)/2); cos α + cos β = 2 cos((α + β)/2) cos((α − β)/2); cos α − cos β = −2 sin((α + β)/2) sin((α − β)/2).",
+      "example": "sin 75° + sin 15° = 2 sin 45° cos 30° = 2 × (√2/2) × (√3/2) = √6/2 ≈ 1,225.",
+      "guided": "cos 60° + cos 0° = 2 cos 30° cos 30° = 2 × 0,75 = 1,5; bevosita hisob: 0,5 + 1 = 1,5. Xato: cos ayirmasida minus ishorani yo‘qotish; cos α − cos β formulasida ishora oldinda turadi.",
+      "recall": "sin α + sin β = 2 sin((α + β)/2) cos((α − β)/2); cos α − cos β = −2 sin((α + β)/2) sin((α − β)/2).",
+      "finish": "Yig‘indi va ko‘paytmani o‘rgandingiz. Keyingi dars ifodalarni soddalashtirish.",
+      "checks": [
+        {
+          "text": "sin 75° + sin 15° qaysi ko‘paytma ko‘rinishida yoziladi?",
+          "options": ["2 sin 45° cos 30°", "2 sin 30° cos 45°", "2 cos 45° cos 30°"],
+          "correctIndex": 0,
+          "explanation": "(α + β)/2 = 45°, (α − β)/2 = 30°: 2 sin 45° cos 30°.",
+          "checkpoint": "application",
+          "verify": "answer === '2 sin 45° cos 30°'"
+        },
+        {
+          "text": "cos 60° + cos 0° nechchi?",
+          "options": ["1,5", "0,5", "2"],
+          "correctIndex": 0,
+          "explanation": "0,5 + 1 = 1,5; formula bo‘yicha 2 cos 30° cos 30° = 1,5.",
+          "checkpoint": "application",
+          "verify": "n(answer) === 1.5"
+        },
+        {
+          "text": "sin 90° − sin 30° nechchi?",
+          "options": ["0,5", "1,5", "0"],
+          "correctIndex": 0,
+          "explanation": "1 − 0,5 = 0,5.",
+          "checkpoint": "application",
+          "verify": "n(answer) === 0.5"
+        },
+        {
+          "text": "cos α − cos β qaysi formula bilan yoziladi?",
+          "options": ["−2 sin((α + β)/2) sin((α − β)/2)", "2 sin((α + β)/2) sin((α − β)/2)", "2 cos((α + β)/2) cos((α − β)/2)"],
+          "correctIndex": 0,
+          "explanation": "Ayirmada minus ishora oldinda, ichida ikkita sinus ko‘paytmasi.",
+          "checkpoint": "retrieval"
+        },
+        {
+          "text": "sin α + sin β qaysi formula bilan yoziladi?",
+          "options": ["2 sin((α + β)/2) cos((α − β)/2)", "2 cos((α + β)/2) cos((α − β)/2)", "2 sin((α + β)/2) sin((α − β)/2)"],
+          "correctIndex": 0,
+          "explanation": "Yig‘indida ikkita bir xil yarim argument, biri sinus, biri kosinus.",
+          "checkpoint": "retrieval"
+        }
+      ]
+    },
+    {
+      "id": "lesson_math_trig_simplify_01",
+      "node": "node_math_trig_simplify",
+      "skill": "skill_math_trigonometry",
+      "title": "Ifodalarni soddalashtirish",
+      "summary": "Ayniyatlar yordamida ifodalarni qisqartirish.",
+      "minutes": 9,
+      "hook": "Murakkab trigonometrik ifodani ko‘rib qo‘rqmaslik kerak: deyarli har biri bir nechta asosiy ayniyatni ketma-ket qo‘llash bilan sodda ko‘rinishga keladi.",
+      "rule": "Asosiy soddalashtirish ayniyatlari: 1 − cos 2α = 2 sin² α; 1 + cos 2α = 2 cos² α; sin 2α = 2 sin α cos α; cos² α − sin² α = cos 2α. Avval ifodadagi eng katta blokni tanib, uni ayniyat bilan almashtiring.",
+      "example": "(1 − cos 2α) / 2 = (2 sin² α) / 2 = sin² α. sin 2α / sin α = (2 sin α cos α) / sin α = 2 cos α (sin α ≠ 0).",
+      "guided": "cos² α − sin² α ni soddalashtiring: bu aynan cos 2α. Xato: uni 1 deb olish; 1 ga teng bo‘lishi faqat α = 0° da to‘g‘ri.",
+      "recall": "1 − cos 2α = 2 sin² α; 1 + cos 2α = 2 cos² α; cos² α − sin² α = cos 2α.",
+      "finish": "Ifodalarni soddalashtirishni o‘rgandingiz. Keyingi dars sinuslar teoremasi.",
+      "checks": [
+        {
+          "text": "1 − cos 2α nimaga teng?",
+          "options": ["2 sin² α", "2 cos² α", "sin² α"],
+          "correctIndex": 0,
+          "explanation": "1 − (1 − 2 sin² α) = 2 sin² α.",
+          "checkpoint": "application",
+          "verify": "answer === '2 sin² α'"
+        },
+        {
+          "text": "sin 2α / sin α (sin α ≠ 0) nimaga teng?",
+          "options": ["2 cos α", "2 sin α", "cos 2α"],
+          "correctIndex": 0,
+          "explanation": "(2 sin α cos α) / sin α = 2 cos α.",
+          "checkpoint": "application",
+          "verify": "answer === '2 cos α'"
+        },
+        {
+          "text": "cos² α − sin² α nimaga teng?",
+          "options": ["cos 2α", "sin 2α", "1"],
+          "correctIndex": 0,
+          "explanation": "Bu ikkilangan burchak kosinusining ta’rifiy shakli: cos 2α.",
+          "checkpoint": "application",
+          "verify": "answer === 'cos 2α'"
+        },
+        {
+          "text": "1 + cos 2α nimaga teng?",
+          "options": ["2 cos² α", "2 sin² α", "1"],
+          "correctIndex": 0,
+          "explanation": "1 + (2 cos² α − 1) = 2 cos² α.",
+          "checkpoint": "retrieval"
+        },
+        {
+          "text": "2 sin α cos α nimaga teng?",
+          "options": ["sin 2α", "cos 2α", "tan 2α"],
+          "correctIndex": 0,
+          "explanation": "Bu sinusning ikkilangan burchak formulasi: sin 2α.",
+          "checkpoint": "retrieval"
+        }
+      ]
+    },
+    {
+      "id": "lesson_math_sine_rule_01",
+      "node": "node_math_sine_rule",
+      "skill": "skill_math_trigonometry",
+      "title": "Sinuslar teoremasi",
+      "summary": "a / sin A = b / sin B = c / sin C = 2R.",
+      "minutes": 10,
+      "hook": "Uchburchakning tomonlari qarshisidagi burchaklarga proporsional: katta burchak qarshisida katta tomon yotadi. Sinuslar teoremasi bu munosabatni aniq formula bilan beradi.",
+      "rule": "Sinuslar teoremasi: a / sin A = b / sin B = c / sin C = 2R, bunda a, b, c — burchaklar qarshisidagi tomonlar, R — tashqi chizilgan aylana radiusi. Tomonni topish: a = 2R sin A.",
+      "example": "A = 30°, a = 5, B = 45°: b = a sin B / sin A = 5 × (√2/2) / (1/2) = 5√2 ≈ 7,07.",
+      "guided": "a = 10, A = 30° bo‘lsa 2R = a / sin A = 10 / 0,5 = 20, demak R = 10. Xato: R va 2R ni aralashtirish; nisbat diametrga teng, radiusga emas.",
+      "recall": "a / sin A = b / sin B = c / sin C = 2R; a = 2R sin A.",
+      "finish": "Sinuslar teoremasini o‘rgandingiz. Keyingi dars kosinuslar teoremasi.",
+      "checks": [
+        {
+          "text": "a = 6, A = 30°, B = 90° bo‘lsa, b nechchi?",
+          "options": ["12", "6", "3"],
+          "correctIndex": 0,
+          "explanation": "b = a sin B / sin A = 6 × 1 / 0,5 = 12.",
+          "checkpoint": "application",
+          "verify": "n(answer) === 6 * 1 / 0.5"
+        },
+        {
+          "text": "a = 10, A = 30° bo‘lsa, 2R nechchi?",
+          "options": ["20", "10", "5"],
+          "correctIndex": 0,
+          "explanation": "2R = a / sin A = 10 / 0,5 = 20.",
+          "checkpoint": "application",
+          "verify": "n(answer) === 10 / 0.5"
+        },
+        {
+          "text": "a = 4, A = 45°, B = 45° bo‘lsa, b nechchi?",
+          "options": ["4", "8", "2√2"],
+          "correctIndex": 0,
+          "explanation": "b = 4 × sin 45° / sin 45° = 4: teng burchaklar qarshisida teng tomonlar.",
+          "checkpoint": "application",
+          "verify": "n(answer) === 4"
+        },
+        {
+          "text": "Sinuslar teoremasi qanday yoziladi?",
+          "options": ["a / sin A = b / sin B = c / sin C = 2R", "a² = b² + c² − 2bc cos A", "S = ½ ab sin C"],
+          "correctIndex": 0,
+          "explanation": "Tomonlar qarshi burchaklar sinuslariga proporsional va nisbat 2R ga teng.",
+          "checkpoint": "retrieval"
+        },
+        {
+          "text": "2R nimani anglatadi?",
+          "options": ["Tashqi chizilgan aylana diametrini", "Ichki chizilgan aylana radiusini", "Uchburchakning eng katta tomonini"],
+          "correctIndex": 0,
+          "explanation": "R — tashqi chizilgan aylana radiusi, shuning uchun 2R uning diametri.",
+          "checkpoint": "retrieval"
+        }
+      ]
+    },
+    {
+      "id": "lesson_math_cosine_rule_01",
+      "node": "node_math_cosine_rule",
+      "skill": "skill_math_trigonometry",
+      "title": "Kosinuslar teoremasi",
+      "summary": "a² = b² + c² − 2bc cos A.",
+      "minutes": 10,
+      "hook": "Pifagor teoremasi faqat to‘g‘ri burchakli uchburchakda ishlaydi. Burchak 90° dan farq qilsa-chi? Kosinuslar teoremasi Pifagorni har qanday uchburchakka umumlashtiradi.",
+      "rule": "Kosinuslar teoremasi: a² = b² + c² − 2bc cos A, bunda A — a tomon qarshisidagi burchak. A = 90° bo‘lsa cos A = 0 va formula Pifagor teoremasiga aylanadi: a² = b² + c².",
+      "example": "b = 5, c = 8, A = 60°: a² = 25 + 64 − 2 × 5 × 8 × 0,5 = 49, a = 7.",
+      "guided": "b = 4, c = 6, A = 60°: a² = 16 + 36 − 24 = 28. Xato: 2bc cos A hadini unutish; u burchak to‘g‘ri bo‘lmaganda ishning yarmini bajaradi.",
+      "recall": "a² = b² + c² − 2bc cos A; A = 90° da Pifagor teoremasi kelib chiqadi.",
+      "finish": "Trigonometrik formulalar modulini yakunladingiz! Keyingi modulda koordinatalar geometriyasi va funksiyalar tahliliga o‘tamiz.",
+      "checks": [
+        {
+          "text": "b = 3, c = 4, A = 90° bo‘lsa, a nechchi?",
+          "options": ["5", "7", "√7"],
+          "correctIndex": 0,
+          "explanation": "cos 90° = 0: a² = 9 + 16 = 25, a = 5.",
+          "checkpoint": "application",
+          "verify": "n(answer) === Math.sqrt(3 ** 2 + 4 ** 2)"
+        },
+        {
+          "text": "b = 5, c = 8, A = 60° bo‘lsa, a nechchi?",
+          "options": ["7", "√89", "49"],
+          "correctIndex": 0,
+          "explanation": "a² = 25 + 64 − 40 = 49, a = 7.",
+          "checkpoint": "application",
+          "verify": "n(answer) === Math.sqrt(5 ** 2 + 8 ** 2 - 2 * 5 * 8 * 0.5)"
+        },
+        {
+          "text": "b = 4, c = 6, A = 60° bo‘lsa, a² nechchi?",
+          "options": ["28", "52", "16"],
+          "correctIndex": 0,
+          "explanation": "a² = 16 + 36 − 2 × 4 × 6 × 0,5 = 28.",
+          "checkpoint": "application",
+          "verify": "n(answer) === 4 ** 2 + 6 ** 2 - 2 * 4 * 6 * 0.5"
+        },
+        {
+          "text": "Kosinuslar teoremasi qanday yoziladi?",
+          "options": ["a² = b² + c² − 2bc cos A", "a / sin A = 2R", "a² + b² = c²"],
+          "correctIndex": 0,
+          "explanation": "Uchburchakning istalgan tomoni kvadrati qolgan ikki tomon va ular orasidagi burchak kosinusi orqali ifodalanadi.",
+          "checkpoint": "retrieval"
+        },
+        {
+          "text": "A = 90° bo‘lsa, kosinuslar teoremasi qaysi teoremaga aylanadi?",
+          "options": ["Pifagor teoremasi", "Sinuslar teoremasi", "Geron formulasi"],
+          "correctIndex": 0,
+          "explanation": "cos 90° = 0, oxirgi had yo‘qoladi: a² = b² + c².",
+          "checkpoint": "retrieval"
+        }
+      ]
+    }
+  ]
+}
