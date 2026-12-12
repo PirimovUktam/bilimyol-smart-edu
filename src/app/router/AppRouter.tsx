@@ -20,6 +20,7 @@ import { hasStartedCourse } from '@/domain/personalization/learningStart';
 import { activeLearningTracker } from '@/core/services/ActiveLearningTracker';
 import { refreshWebPush } from '@/core/services/webPush';
 import { Button } from '@/presentation/components/Button';
+import { CREATOR_TELEGRAM_URL } from '@/presentation/components/CreatorCredit';
 
 import { SectionState } from '@/presentation/components/SectionState';
 import { RouteErrorBoundary } from '@/presentation/components/RouteErrorBoundary';
@@ -469,7 +470,17 @@ export function AppRouter() {
           </RouteErrorBoundary>
         </main>
         {!isShowcase && !isTourView && !isShowingFirstVisitTour && (
-          <footer className="border-t border-hairline px-4 py-5 text-center text-xs text-slatefine">{t('shell.footer')}</footer>
+          <footer className="border-t border-hairline px-4 py-5 text-center text-xs text-slatefine">
+            {t('shell.footer')} ·{' '}
+            <a
+              href={CREATOR_TELEGRAM_URL}
+              target="_blank"
+              rel="noreferrer"
+              className="font-bold text-brand-dark hover:underline"
+            >
+              Pirimov Öktam
+            </a>
+          </footer>
         )}
       </div>
     </div>
