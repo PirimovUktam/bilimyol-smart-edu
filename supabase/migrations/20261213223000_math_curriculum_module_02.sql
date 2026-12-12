@@ -22,7 +22,7 @@ WHERE public.lessons.course_id = 'course_math_01';
 
 INSERT INTO public.roadmap_nodes (id, course_id, skill_id, title, description, prerequisites, required_score, target_lesson_id, estimated_minutes, order_index)
 VALUES
-  ('node_math_percent', 'course_math_01', 'skill_math_percent', 'Foiz asoslari', 'Butunning yuzdan bir qismi sifatida foizni tushunish va hisoblash.', '[]'::jsonb, 80, 'lesson_math_percent_01', 9, 86),
+  ('node_math_percent', 'course_math_01', 'skill_math_percent', 'Foiz asoslari', 'Butunning yuzdan bir qismi sifatida foizni tushunish va hisoblash.', '["node_math_decimals"]'::jsonb, 80, 'lesson_math_percent_01', 9, 86),
   ('node_math_percent_problems', 'course_math_01', 'skill_math_percent', 'Foiz masalalari', 'Chegirma, o‘sish va kamayishni foiz bilan hisoblash.', '["node_math_percent"]'::jsonb, 80, 'lesson_math_percent_problems_01', 9, 87),
   ('node_math_ratio', 'course_math_01', 'skill_math_ratio', 'Nisbat va proporsiya', 'Ikki miqdor qismlari munosabati va proporsiyaning asosiy xossasi.', '["node_math_percent_problems"]'::jsonb, 80, 'lesson_math_ratio_01', 9, 88),
   ('node_math_scale', 'course_math_01', 'skill_math_ratio', 'Masshtab va proporsional bo‘lish', 'Xarita masshtabi va miqdorni qismlarga proporsional bo‘lish.', '["node_math_ratio"]'::jsonb, 80, 'lesson_math_scale_01', 9, 89),

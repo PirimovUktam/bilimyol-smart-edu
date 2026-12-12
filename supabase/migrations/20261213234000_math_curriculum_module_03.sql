@@ -22,7 +22,7 @@ WHERE public.lessons.course_id = 'course_math_01';
 
 INSERT INTO public.roadmap_nodes (id, course_id, skill_id, title, description, prerequisites, required_score, target_lesson_id, estimated_minutes, order_index)
 VALUES
-  ('node_math_order_ops', 'course_math_01', 'skill_math_algebra', 'Amallar tartibi va qavslar', 'Qavslar, daraja, ko‘paytirish va qo‘shish tartibini saqlash.', '[]'::jsonb, 80, 'lesson_math_order_ops_01', 9, 92),
+  ('node_math_order_ops', 'course_math_01', 'skill_math_algebra', 'Amallar tartibi va qavslar', 'Qavslar, daraja, ko‘paytirish va qo‘shish tartibini saqlash.', '["node_math_linear_eq"]'::jsonb, 80, 'lesson_math_order_ops_01', 9, 92),
   ('node_math_powers', 'course_math_01', 'skill_math_powers', 'Daraja va uning ma’nosi', 'Takroriy ko‘paytirishni daraja sifatida yozish va hisoblash.', '["node_math_order_ops"]'::jsonb, 80, 'lesson_math_powers_01', 9, 93),
   ('node_math_power_rules', 'course_math_01', 'skill_math_powers', 'Daraja xossalari', 'Ko‘paytirish, bo‘lish va daraja ustida daraja qoidalari.', '["node_math_powers"]'::jsonb, 80, 'lesson_math_power_rules_01', 9, 94),
   ('node_math_square_root', 'course_math_01', 'skill_math_roots', 'Kvadrat ildiz', 'Kvadrat ildizning ma’nosi va oddiy sonlardan ildiz chiqarish.', '["node_math_power_rules"]'::jsonb, 80, 'lesson_math_square_root_01', 9, 95),
