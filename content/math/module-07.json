@@ -1,0 +1,340 @@
+{
+  "courseId": "course_math_01",
+  "roadmapOrderStart": 116,
+  "skills": [
+    {
+      "id": "skill_math_geometry",
+      "name": "Geometriya",
+      "code": "MATH_GEO",
+      "description": "Burchaklar, uchburchaklar, Pifagor teoremasi, yuza, to‘rtburchaklar va aylana.",
+      "order": 8,
+      "icon": "change_history"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson_math_angles_01",
+      "node": "node_math_angles",
+      "skill": "skill_math_geometry",
+      "title": "Burchaklar: qo‘shni va vertikal",
+      "summary": "Qo‘shni burchaklar yig‘indisi va vertikal burchaklar tengligi.",
+      "minutes": 9,
+      "hook": "Ochiq qaychining ikki tig‘i burchak hosil qiladi. Tig‘ni ochsangiz burchak kattalashadi, yopsangiz kichrayadi. To‘g‘ri chiziq esa 180° li yoyilgan burchakdir.",
+      "rule": "Qo‘shni burchaklar bir tomonda yotadi va yig‘indisi 180°: α + β = 180°. Vertikal burchaklar ikki to‘g‘ri chiziq kesishishidan hosil bo‘ladi va o‘zaro teng. To‘liq aylanish 360°.",
+      "example": "Ikki to‘g‘ri chiziq kesishganda burchaklardan biri 40° bo‘lsa: qo‘shnisi 180° − 40° = 140°, vertikali esa 40°.",
+      "guided": "Burchaklardan biri 65° bo‘lsin. Qo‘shnisi: 180° − 65° = 115°. Vertikali: 65°. Xato: qo‘shni va vertikal burchaklarni aralashtirish; vertikal burchaklar yig‘indisi emas, o‘zi teng bo‘ladi.",
+      "recall": "Qo‘shni: α + β = 180°. Vertikal: α = β. To‘liq aylanish 360°.",
+      "finish": "Burchaklarni o‘rgandingiz. Keyingi dars uchburchak burchaklari.",
+      "checks": [
+        {
+          "text": "40° burchakka qo‘shni burchak nechchi gradus?",
+          "options": ["140°", "40°", "60°"],
+          "correctIndex": 0,
+          "explanation": "Qo‘shni burchaklar yig‘indisi 180°: 180° − 40° = 140°.",
+          "checkpoint": "application",
+          "verify": "n(answer.replace('°', '')) === 180 - 40"
+        },
+        {
+          "text": "65° burchakka qo‘shni burchak nechchi gradus?",
+          "options": ["115°", "65°", "25°"],
+          "correctIndex": 0,
+          "explanation": "180° − 65° = 115°.",
+          "checkpoint": "application",
+          "verify": "n(answer.replace('°', '')) === 180 - 65"
+        },
+        {
+          "text": "Ikki to‘g‘ri chiziq kesishganda bitta burchak 30° bo‘lsa, uning vertikali nechchi gradus?",
+          "options": ["30°", "150°", "60°"],
+          "correctIndex": 0,
+          "explanation": "Vertikal burchaklar teng, shuning uchun 30°.",
+          "checkpoint": "application",
+          "verify": "n(answer.replace('°', '')) === 30"
+        },
+        {
+          "text": "Qo‘shni burchaklar yig‘indisi nechchi gradus?",
+          "options": ["180°", "90°", "360°"],
+          "correctIndex": 0,
+          "explanation": "Ular yoyilgan burchakni (to‘g‘ri chiziqni) to‘ldiradi: 180°.",
+          "checkpoint": "retrieval"
+        },
+        {
+          "text": "Vertikal burchaklar haqida nima to‘g‘ri?",
+          "options": ["O‘zaro teng", "Yig‘indisi 180°", "Har doim 90°"],
+          "correctIndex": 0,
+          "explanation": "Ikki to‘g‘ri chiziq kesishishidan hosil bo‘lgan vertikal burchaklar teng.",
+          "checkpoint": "retrieval"
+        }
+      ]
+    },
+    {
+      "id": "lesson_math_triangle_angles_01",
+      "node": "node_math_triangle_angles",
+      "skill": "skill_math_geometry",
+      "title": "Uchburchak burchaklari",
+      "summary": "Ichki burchaklar yig‘indisi 180° va tashqi burchak.",
+      "minutes": 9,
+      "hook": "Uchburchakni yirtib, uch burchagini bitta nuqta atrofida yig‘sangiz, hosil bo‘lgan yoyilgan burchak 180° bo‘ladi. Har qanday uchburchakda ichki burchaklar yig‘indisi 180°.",
+      "rule": "Uchburchak ichki burchaklari yig‘indisi: α + β + γ = 180°. Tashqi burchak unga qo‘shni bo‘lmagan ikki ichki burchak yig‘indisiga teng.",
+      "example": "Ichki burchaklari 50° va 60° bo‘lsa, uchinchisi: 180° − 50° − 60° = 70°. Uchinchisiga tashqi burchak: 180° − 70° = 110° = 50° + 60°.",
+      "guided": "Teng tomonli uchburchakda barcha burchaklar teng: har biri 180° ÷ 3 = 60°. Xato: uchinchi burchakni topishda 180° dan faqat bitta burchakni ayirish; ikkalasini ham ayirish kerak.",
+      "recall": "α + β + γ = 180°. Tashqi burchak = qo‘shni bo‘lmagan ikki ichki burchak yig‘indisi.",
+      "finish": "Uchburchak burchaklarini o‘rgandingiz. Keyingi dars Pifagor teoremasi.",
+      "checks": [
+        {
+          "text": "Uchburchakning ikki burchagi 50° va 60°. Uchinchisi nechchi gradus?",
+          "options": ["70°", "80°", "110°"],
+          "correctIndex": 0,
+          "explanation": "180° − 50° − 60° = 70°.",
+          "checkpoint": "application",
+          "verify": "n(answer.replace('°', '')) === 180 - 50 - 60"
+        },
+        {
+          "text": "Teng tomonli uchburchakning har bir burchagi nechchi gradus?",
+          "options": ["60°", "90°", "45°"],
+          "correctIndex": 0,
+          "explanation": "Uch burchak teng va yig‘indisi 180°: 180° ÷ 3 = 60°.",
+          "checkpoint": "application",
+          "verify": "n(answer.replace('°', '')) === 180 / 3"
+        },
+        {
+          "text": "Ichki burchaklari 40° va 80° bo‘lgan uchburchakning uchinchisiga tashqi burchak nechchi gradus?",
+          "options": ["120°", "60°", "140°"],
+          "correctIndex": 0,
+          "explanation": "Tashqi burchak qo‘shni bo‘lmagan ikki ichki burchak yig‘indisi: 40° + 80° = 120°.",
+          "checkpoint": "application",
+          "verify": "n(answer.replace('°', '')) === 40 + 80"
+        },
+        {
+          "text": "Uchburchak ichki burchaklari yig‘indisi nechchi gradus?",
+          "options": ["180°", "360°", "90°"],
+          "correctIndex": 0,
+          "explanation": "Har qanday uchburchakda α + β + γ = 180°.",
+          "checkpoint": "retrieval"
+        },
+        {
+          "text": "Tashqi burchak nimaga teng?",
+          "options": ["Qo‘shni bo‘lmagan ikki ichki burchak yig‘indisiga", "Ichki burchakning yarmiga", "Har doim 90° ga"],
+          "correctIndex": 0,
+          "explanation": "Tashqi burchak = 180° − qo‘shni ichki = qolgan ikki ichki yig‘indisi.",
+          "checkpoint": "retrieval"
+        }
+      ]
+    },
+    {
+      "id": "lesson_math_pythagoras_01",
+      "node": "node_math_pythagoras",
+      "skill": "skill_math_geometry",
+      "title": "Pifagor teoremasi",
+      "summary": "To‘g‘ri burchakli uchburchakda a² + b² = c².",
+      "minutes": 9,
+      "hook": "Narvon devorga suyalsa, devor, pol va narvon to‘g‘ri burchakli uchburchak hosil qiladi. Narvon uzunligi ikki katet uzunliklaridan qanday topiladi? Pifagor teoremasi shu savolga javob beradi.",
+      "rule": "To‘g‘ri burchakli uchburchakda katetlar kvadratlari yig‘indisi gipotenuza kvadratiga teng: a² + b² = c², bunda c — to‘g‘ri burchak qarshisidagi eng uzun tomon (gipotenuza).",
+      "example": "Katetlar 3 va 4: c² = 3² + 4² = 9 + 16 = 25, c = 5. Gipotenuza 13, katet 5 bo‘lsa: b² = 13² − 5² = 169 − 25 = 144, b = 12.",
+      "guided": "Katetlar 6 va 8: c = √(36 + 64) = √100 = 10. Xato: gipotenuzani katet bilan almashtirib, kattasidan kichigini emas, kichigidan kattasini ayirish; c har doim eng uzun tomon.",
+      "recall": "a² + b² = c², c — gipotenuza, to‘g‘ri burchak qarshisida.",
+      "finish": "Pifagor teoremasini o‘rgandingiz. Keyingi dars uchburchak yuzasi.",
+      "checks": [
+        {
+          "text": "Katetlari 3 va 4 bo‘lgan to‘g‘ri burchakli uchburchakning gipotenuzasi nechchi?",
+          "options": ["5", "7", "12"],
+          "correctIndex": 0,
+          "explanation": "c = √(3² + 4²) = √25 = 5.",
+          "checkpoint": "application",
+          "verify": "n(answer) === Math.sqrt(3 ** 2 + 4 ** 2)"
+        },
+        {
+          "text": "Gipotenuzasi 13, bir kateti 5. Ikkinchi katet nechchi?",
+          "options": ["12", "8", "√13"],
+          "correctIndex": 0,
+          "explanation": "b = √(13² − 5²) = √144 = 12.",
+          "checkpoint": "application",
+          "verify": "n(answer) === Math.sqrt(13 ** 2 - 5 ** 2)"
+        },
+        {
+          "text": "Katetlari 6 va 8 bo‘lgan to‘g‘ri burchakli uchburchakning gipotenuzasi nechchi?",
+          "options": ["10", "14", "48"],
+          "correctIndex": 0,
+          "explanation": "c = √(6² + 8²) = √100 = 10.",
+          "checkpoint": "application",
+          "verify": "n(answer) === Math.sqrt(6 ** 2 + 8 ** 2)"
+        },
+        {
+          "text": "To‘g‘ri burchakli uchburchakda gipotenuza qaysi tomon?",
+          "options": ["To‘g‘ri burchak qarshisidagi", "Eng qisqa tomon", "To‘g‘ri burchakni hosil qiluvchi tomon"],
+          "correctIndex": 0,
+          "explanation": "Gipotenuza to‘g‘ri burchak qarshisida yotadi va eng uzun tomondir.",
+          "checkpoint": "retrieval"
+        },
+        {
+          "text": "Pifagor teoremasi qaysi formula bilan yoziladi?",
+          "options": ["a² + b² = c²", "a + b = c", "a · b = c²"],
+          "correctIndex": 0,
+          "explanation": "Katetlar kvadratlari yig‘indisi gipotenuza kvadratiga teng.",
+          "checkpoint": "retrieval"
+        }
+      ]
+    },
+    {
+      "id": "lesson_math_triangle_area_01",
+      "node": "node_math_triangle_area",
+      "skill": "skill_math_geometry",
+      "title": "Uchburchak yuzasi",
+      "summary": "S = ½ · asos · balandlik va to‘g‘ri burchakli holat.",
+      "minutes": 9,
+      "hook": "Bir xil uchburchakdan ikkitasini birlashtirsangiz parallelogram hosil bo‘ladi. Shuning uchun uchburchak yuzasi mos to‘rtburchakning yarmi: S = ½ · asos · balandlik.",
+      "rule": "Uchburchak yuzasi: S = ½ · a · h, bunda a — asos, h — asosga tushirilgan balandlik. To‘g‘ri burchakli uchburchakda S = ½ · katet₁ · katet₂.",
+      "example": "Asos 8, balandlik 5: S = ½ × 8 × 5 = 20. Katetlari 3 va 4: S = ½ × 3 × 4 = 6.",
+      "guided": "Asos 10, yuza 25 bo‘lsa balandlik: h = 2S ÷ a = 50 ÷ 10 = 5. Xato: ½ ni unutish; balandlik asosga perpendikulyar bo‘lishi kerak.",
+      "recall": "S = ½ · a · h. To‘g‘ri burchakli: S = ½ · katet₁ · katet₂.",
+      "finish": "Uchburchak yuzasini o‘rgandingiz. Keyingi dars to‘rtburchak va kvadrat.",
+      "checks": [
+        {
+          "text": "Asosi 8, balandligi 5 bo‘lgan uchburchak yuzasi nechchi?",
+          "options": ["20", "40", "13"],
+          "correctIndex": 0,
+          "explanation": "S = ½ × 8 × 5 = 20.",
+          "checkpoint": "application",
+          "verify": "n(answer) === 8 * 5 / 2"
+        },
+        {
+          "text": "Katetlari 3 va 4 bo‘lgan to‘g‘ri burchakli uchburchak yuzasi nechchi?",
+          "options": ["6", "12", "7"],
+          "correctIndex": 0,
+          "explanation": "S = ½ × 3 × 4 = 6.",
+          "checkpoint": "application",
+          "verify": "n(answer) === 3 * 4 / 2"
+        },
+        {
+          "text": "Asosi 10, yuzasi 25 bo‘lgan uchburchakning balandligi nechchi?",
+          "options": ["5", "2,5", "15"],
+          "correctIndex": 0,
+          "explanation": "h = 2S ÷ a = 50 ÷ 10 = 5.",
+          "checkpoint": "application",
+          "verify": "n(answer) === 2 * 25 / 10"
+        },
+        {
+          "text": "Uchburchak yuzasi qaysi formula bilan topiladi?",
+          "options": ["½ · asos · balandlik", "asos · balandlik", "asos + balandlik"],
+          "correctIndex": 0,
+          "explanation": "Uchburchak parallelogramning yarmi: S = ½ · a · h.",
+          "checkpoint": "retrieval"
+        },
+        {
+          "text": "Balandlik qanday tomon bo‘lishi kerak?",
+          "options": ["Asosga perpendikulyar", "Asosga parallel", "Asosning yarmiga teng"],
+          "correctIndex": 0,
+          "explanation": "Balandlik asosga perpendikulyar tushiriladi; aks holda formula ishlamaydi.",
+          "checkpoint": "retrieval"
+        }
+      ]
+    },
+    {
+      "id": "lesson_math_quadrilaterals_01",
+      "node": "node_math_quadrilaterals",
+      "skill": "skill_math_geometry",
+      "title": "To‘rtburchak va kvadrat",
+      "summary": "Perimetr va yuza formulalari.",
+      "minutes": 9,
+      "hook": "Xona polining bo‘yasi: eni va bo‘yini bilsangiz, kerakli bo‘yoq miqdorini yuza bo‘yicha hisoblaysiz. Devor bo‘ylab material esa perimetr bo‘yicha olinadi.",
+      "rule": "To‘rtburchak: P = 2(a + b), S = a · b. Kvadrat: P = 4a, S = a². Yuza kvadrat birliklarda, perimetr chiziqli birliklarda o‘lchanadi.",
+      "example": "To‘rtburchak 5 × 3: S = 15, P = 2 × (5 + 3) = 16. Kvadrat tomon 6: S = 36, P = 24.",
+      "guided": "To‘rtburchak yuzasi 24, eni 4 bo‘lsa bo‘yi: 24 ÷ 4 = 6, perimetri: 2 × (4 + 6) = 20. Xato: perimetrda faqat ikki tomonni qo‘shish; to‘rtburchakda qarama-qarshi tomonlar juft-juft teng.",
+      "recall": "To‘rtburchak: P = 2(a + b), S = ab. Kvadrat: P = 4a, S = a².",
+      "finish": "To‘rtburchak va kvadratni o‘rgandingiz. Keyingi dars aylana.",
+      "checks": [
+        {
+          "text": "Tomonlari 5 va 3 bo‘lgan to‘rtburchak yuzasi nechchi?",
+          "options": ["15", "16", "8"],
+          "correctIndex": 0,
+          "explanation": "S = 5 × 3 = 15.",
+          "checkpoint": "application",
+          "verify": "n(answer) === 5 * 3"
+        },
+        {
+          "text": "Tomonlari 5 va 3 bo‘lgan to‘rtburchak perimetri nechchi?",
+          "options": ["16", "15", "8"],
+          "correctIndex": 0,
+          "explanation": "P = 2 × (5 + 3) = 16.",
+          "checkpoint": "application",
+          "verify": "n(answer) === 2 * (5 + 3)"
+        },
+        {
+          "text": "Tomoni 6 bo‘lgan kvadrat yuzasi nechchi?",
+          "options": ["36", "24", "12"],
+          "correctIndex": 0,
+          "explanation": "S = a² = 6² = 36.",
+          "checkpoint": "application",
+          "verify": "n(answer) === 6 ** 2"
+        },
+        {
+          "text": "Kvadrat perimetri qaysi formula bilan topiladi?",
+          "options": ["4a", "a²", "2a"],
+          "correctIndex": 0,
+          "explanation": "Kvadratning to‘rt tomoni teng: P = 4a.",
+          "checkpoint": "retrieval"
+        },
+        {
+          "text": "To‘rtburchak yuzasi qaysi formula bilan topiladi?",
+          "options": ["a · b", "2(a + b)", "a + b"],
+          "correctIndex": 0,
+          "explanation": "Yuza eni va bo‘yi ko‘paytmasi: S = ab.",
+          "checkpoint": "retrieval"
+        }
+      ]
+    },
+    {
+      "id": "lesson_math_circle_01",
+      "node": "node_math_circle",
+      "skill": "skill_math_geometry",
+      "title": "Aylana: uzunlik va yuza",
+      "summary": "C = 2πr va S = πr² formulalari.",
+      "minutes": 9,
+      "hook": "G‘ildirak bir marta to‘liq aylanganda qancha yo‘l bosadi? Bu aylana uzunligi. Uning egallagan yuzasi esa aylana yuzasi. Ikkalasi ham radius orqali hisoblanadi.",
+      "rule": "Aylana uzunligi: C = 2πr = πd. Doira yuzasi: S = πr². Bu yerda r — radius, d = 2r — diametr.",
+      "example": "r = 5: C = 2π × 5 = 10π, S = π × 5² = 25π. d = 10 bo‘lsa C = πd = 10π.",
+      "guided": "r = 3: C = 6π, S = 9π. Xato: uzunlikda r ni kvadrattga ko‘tarish yoki yuzada 2 ni qo‘shish; C chiziqli, S kvadrat o‘lchamda.",
+      "recall": "Aylana uzunligi C = 2πr = πd, doira yuzasi S = πr².",
+      "finish": "Aylanani o‘rgandingiz. Bu modul yakunlandi; keyingi modulda trigonometriya asoslariga o‘tamiz.",
+      "checks": [
+        {
+          "text": "Radiusi 5 bo‘lgan aylana uzunligi nechchi?",
+          "options": ["10π", "5π", "25π"],
+          "correctIndex": 0,
+          "explanation": "C = 2πr = 2π × 5 = 10π.",
+          "checkpoint": "application",
+          "verify": "n(answer.replace('π', '')) === 2 * 5"
+        },
+        {
+          "text": "Radiusi 3 bo‘lgan doira yuzasi nechchi?",
+          "options": ["9π", "6π", "3π"],
+          "correctIndex": 0,
+          "explanation": "S = πr² = π × 3² = 9π.",
+          "checkpoint": "application",
+          "verify": "n(answer.replace('π', '')) === 3 ** 2"
+        },
+        {
+          "text": "Diametri 10 bo‘lgan aylana uzunligi nechchi?",
+          "options": ["10π", "5π", "20π"],
+          "correctIndex": 0,
+          "explanation": "C = πd = 10π.",
+          "checkpoint": "application",
+          "verify": "n(answer.replace('π', '')) === 10"
+        },
+        {
+          "text": "Aylana uzunligi qaysi formula bilan topiladi?",
+          "options": ["2πr", "πr²", "πr"],
+          "correctIndex": 0,
+          "explanation": "C = 2πr, yoki diametr orqali C = πd.",
+          "checkpoint": "retrieval"
+        },
+        {
+          "text": "Doira yuzasi qaysi formula bilan topiladi?",
+          "options": ["πr²", "2πr", "2r"],
+          "correctIndex": 0,
+          "explanation": "S = πr²: radius kvadrati π ga ko‘paytiriladi.",
+          "checkpoint": "retrieval"
+        }
+      ]
+    }
+  ]
+}
