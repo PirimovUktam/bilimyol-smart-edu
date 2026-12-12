@@ -1,6 +1,6 @@
 import { useEffect, useState, type FormEvent } from 'react';
 import {
-  Bell, BookOpen, ChartNoAxesCombined, ChevronRight, Compass, KeyRound, LogOut, Settings2, ShieldCheck,
+  Bell, BookOpen, ChartNoAxesCombined, ChevronRight, Compass, HelpCircle, KeyRound, LogOut, Settings2, ShieldCheck,
   Trophy, UserRound, type LucideIcon,
 } from 'lucide-react';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
@@ -28,11 +28,12 @@ interface ProfileViewProps {
   onChooseSubject: () => void;
   onOpenLearningPlan: () => void;
   onReplayTour?: () => void;
+  onOpenHelp?: () => void;
 }
 
 const sectionClass = 'min-w-0 space-y-5 rounded-2xl border border-hairline bg-paper p-4 shadow-[var(--surface-shadow)] sm:p-6';
 
-export function ProfileView({ onSignOut, onChooseSubject, onOpenLearningPlan, onReplayTour }: ProfileViewProps) {
+export function ProfileView({ onSignOut, onChooseSubject, onOpenLearningPlan, onReplayTour, onOpenHelp }: ProfileViewProps) {
   const { t } = useTranslation();
   const { profile, isDemoMode } = useAuth();
   const learner = useLearnerStore((state) => state.profile);
@@ -59,7 +60,7 @@ export function ProfileView({ onSignOut, onChooseSubject, onOpenLearningPlan, on
             <LearningProgress learner={currentLearner} course={course} />
           </>
         )}
-        <AccountSettings onSignOut={onSignOut} onReplayTour={onReplayTour} />
+        <AccountSettings onSignOut={onSignOut} onReplayTour={onReplayTour} onOpenHelp={onOpenHelp} />
       </div>
     </div>
   );
@@ -306,7 +307,7 @@ function LearningProgress({ learner, course }: { learner: LearnerProfile | null;
   );
 }
 
-function AccountSettings({ onSignOut, onReplayTour }: Pick<ProfileViewProps, 'onSignOut' | 'onReplayTour'>) {
+function AccountSettings({ onSignOut, onReplayTour, onOpenHelp }: Pick<ProfileViewProps, 'onSignOut' | 'onReplayTour' | 'onOpenHelp'>) {
   const { t } = useTranslation();
   const { profile, session, signOut, resetPassword, isDemoMode } = useAuth();
   const [securityStatus, setSecurityStatus] = useState('');
@@ -377,13 +378,22 @@ function AccountSettings({ onSignOut, onReplayTour }: Pick<ProfileViewProps, 'on
         <AppearancePreferences />
       </div>
 
-      {onReplayTour && (
+      {(onReplayTour || onOpenHelp) && (
         <div className="border-t border-hairline pt-3">
-          <Button variant="ghost" size="sm" onClick={onReplayTour}
-            leftIcon={<Compass aria-hidden="true" className="size-4" />}
-            rightIcon={<ChevronRight aria-hidden="true" className="size-4" />}>
-            {t('tour.replayFromProfile')}
-          </Button>
+          {onReplayTour && (
+            <Button variant="ghost" size="sm" onClick={onReplayTour}
+              leftIcon={<Compass aria-hidden="true" className="size-4" />}
+              rightIcon={<ChevronRight aria-hidden="true" className="size-4" />}>
+              {t('tour.replayFromProfile')}
+            </Button>
+          )}
+          {onOpenHelp && (
+            <Button variant="ghost" size="sm" onClick={onOpenHelp}
+              leftIcon={<HelpCircle aria-hidden="true" className="size-4" />}
+              rightIcon={<ChevronRight aria-hidden="true" className="size-4" />}>
+              {t('help.title')}
+            </Button>
+          )}
         </div>
       )}
 
