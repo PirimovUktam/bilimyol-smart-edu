@@ -40,6 +40,15 @@ const MODULES = {
     prior: ['content/math/published.json', 'content/math/published-module-02.json',
       'content/math/published-module-03.json', 'content/math/published-module-04.json'],
   },
+  6: {
+    curriculum: 'content/math/module-06.json',
+    published: 'content/math/published-module-06.json',
+    migration: 'supabase/migrations/20261214096000_math_curriculum_module_06.sql',
+    tag: 'm6',
+    prior: ['content/math/published.json', 'content/math/published-module-02.json',
+      'content/math/published-module-03.json', 'content/math/published-module-04.json',
+      'content/math/published-module-05.json'],
+  },
 };
 const moduleArg = process.argv.find((arg) => arg.startsWith('--module='));
 const currentModule = MODULES[moduleArg ? Number(moduleArg.slice('--module='.length)) : 1];

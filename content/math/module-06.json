@@ -1,0 +1,340 @@
+{
+  "courseId": "course_math_01",
+  "roadmapOrderStart": 110,
+  "skills": [
+    {
+      "id": "skill_math_probability",
+      "name": "Ehtimollik va statistika",
+      "code": "MATH_PROB",
+      "description": "Kombinatorika, ehtimollik qoidalari va statistika asoslari.",
+      "order": 7,
+      "icon": "show_chart"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson_math_arithmetic_progression_01",
+      "node": "node_math_arithmetic_progression",
+      "skill": "skill_math_algebra",
+      "title": "Arifmetik progressiya",
+      "summary": "n-had va dastlabki n had yig‘indisi formulalari.",
+      "minutes": 9,
+      "hook": "Teatr zalidagi o‘rindiqlar: birinchi qatorda 20 ta, har keyingi qatorda 2 tadan ko‘p. Qatorlar bo‘yicha sonlar: 20, 22, 24, ... Har had oldingisiga bir xil son qo‘shadi.",
+      "rule": "Arifmetik progressiya: har had oldingisiga bir xil d ni qo‘shish bilan hosil bo‘ladi, aₙ₊₁ = aₙ + d. n-had: aₙ = a₁ + (n − 1)d. Dastlabki n had yig‘indisi: Sₙ = (a₁ + aₙ) · n / 2.",
+      "example": "3, 7, 11, ... da a₁ = 3, d = 4. a₁₀ = 3 + 9 × 4 = 39. S₁₀ = (3 + 39) × 10 / 2 = 210.",
+      "guided": "20, 22, 24, ... da d = 2. 15-qatorda: a₁₅ = 20 + 14 × 2 = 48 ta o‘rindiq. Xato: n − 1 o‘rniga n ishlatish; birinchi had hech qanday qo‘shimchasiz keladi.",
+      "recall": "aₙ = a₁ + (n − 1)d, Sₙ = (a₁ + aₙ) · n / 2.",
+      "finish": "Arifmetik progressiyani o‘rgandingiz. Keyingi dars geometrik progressiya.",
+      "checks": [
+        {
+          "text": "2, 5, 8, ... arifmetik progressiyada d (ayirma) nechchi?",
+          "options": ["3", "2", "5"],
+          "correctIndex": 0,
+          "explanation": "d = a₂ − a₁ = 5 − 2 = 3.",
+          "checkpoint": "application",
+          "verify": "n(answer) === 5 - 2"
+        },
+        {
+          "text": "2, 5, 8, ... progressiyaning 10-hadi nechchi?",
+          "options": ["29", "32", "27"],
+          "correctIndex": 0,
+          "explanation": "a₁₀ = 2 + 9 × 3 = 29.",
+          "checkpoint": "application",
+          "verify": "n(answer) === 2 + 9 * 3"
+        },
+        {
+          "text": "1, 2, 3, ..., 10 sonlari yig‘indisi nechchi?",
+          "options": ["55", "50", "45"],
+          "correctIndex": 0,
+          "explanation": "S₁₀ = (1 + 10) × 10 / 2 = 55.",
+          "checkpoint": "application",
+          "verify": "n(answer) === (1 + 10) * 10 / 2"
+        },
+        {
+          "text": "Arifmetik progressiyada har had oldingisiga nima qo‘shiladi?",
+          "options": ["Bir xil d soni", "Hadning kvadrati", "Ikki barobar qiymat"],
+          "correctIndex": 0,
+          "explanation": "Arifmetik progressiyaning ta’rifi: har had = oldingi had + d.",
+          "checkpoint": "retrieval"
+        },
+        {
+          "text": "Dastlabki n had yig‘indisi qaysi formula bilan topiladi?",
+          "options": ["(a₁ + aₙ) · n / 2", "a₁ + (n − 1)d", "a₁ · dⁿ"],
+          "correctIndex": 0,
+          "explanation": "Sₙ = (a₁ + aₙ) · n / 2: birinchi va oxirgi had o‘rtachasi n ga ko‘paytiriladi.",
+          "checkpoint": "retrieval"
+        }
+      ]
+    },
+    {
+      "id": "lesson_math_geometric_progression_01",
+      "node": "node_math_geometric_progression",
+      "skill": "skill_math_algebra",
+      "title": "Geometrik progressiya",
+      "summary": "n-had va yig‘indi formulalari, q maxraji.",
+      "minutes": 9,
+      "hook": "Bitta varaqni har buklashda qatlamlar ikki barobar ko‘payadi: 1, 2, 4, 8, ... Har had oldingisining doimiy marta ko‘paytmasi.",
+      "rule": "Geometrik progressiya: bₙ₊₁ = bₙ · q. n-had: bₙ = b₁ · qⁿ⁻¹. Dastlabki n had yig‘indisi (q ≠ 1): Sₙ = b₁ · (qⁿ − 1)/(q − 1).",
+      "example": "1, 2, 4, 8, ... da b₁ = 1, q = 2. b₆ = 1 × 2⁵ = 32. S₆ = 1 × (2⁶ − 1)/(2 − 1) = 63.",
+      "guided": "3, 9, 27, ... da q = 3. 5-had: b₅ = 3 × 3⁴ = 243. Xato: qⁿ va qⁿ⁻¹ ni aralashtirish; birinchi had q⁰ = 1 marta olinadi.",
+      "recall": "bₙ = b₁ · qⁿ⁻¹, Sₙ = b₁(qⁿ − 1)/(q − 1), bunda q ≠ 1.",
+      "finish": "Geometrik progressiyani o‘rgandingiz. Keyingi dars kombinatorika asoslari.",
+      "checks": [
+        {
+          "text": "2, 6, 18, ... geometrik progressiyada q (maxraj) nechchi?",
+          "options": ["3", "6", "2"],
+          "correctIndex": 0,
+          "explanation": "q = b₂ ÷ b₁ = 6 ÷ 2 = 3.",
+          "checkpoint": "application",
+          "verify": "n(answer) === 6 / 2"
+        },
+        {
+          "text": "2, 6, 18, ... progressiyaning 4-hadi nechchi?",
+          "options": ["54", "36", "48"],
+          "correctIndex": 0,
+          "explanation": "b₄ = 2 × 3³ = 54.",
+          "checkpoint": "application",
+          "verify": "n(answer) === 2 * 3 ** 3"
+        },
+        {
+          "text": "1, 2, 4, 8 sonlari yig‘indisi nechchi?",
+          "options": ["15", "14", "16"],
+          "correctIndex": 0,
+          "explanation": "S₄ = 1 × (2⁴ − 1)/(2 − 1) = 15.",
+          "checkpoint": "application",
+          "verify": "n(answer) === 1 * (2 ** 4 - 1) / (2 - 1)"
+        },
+        {
+          "text": "Geometrik progressiyada n-had qaysi formula bilan topiladi?",
+          "options": ["b₁ · qⁿ⁻¹", "b₁ + (n − 1)q", "b₁ · qⁿ"],
+          "correctIndex": 0,
+          "explanation": "Birinchi haddan keyin har qadamda q ga ko‘paytiriladi: bₙ = b₁ · qⁿ⁻¹.",
+          "checkpoint": "retrieval"
+        },
+        {
+          "text": "q = 1 bo‘lsa, har bir had nimaga teng?",
+          "options": ["b₁ ga", "0 ga", "q ga"],
+          "correctIndex": 0,
+          "explanation": "q = 1 da ko‘paytma o‘zgarmaydi: barcha hadlar b₁, yig‘indi esa n · b₁.",
+          "checkpoint": "retrieval"
+        }
+      ]
+    },
+    {
+      "id": "lesson_math_combinatorics_01",
+      "node": "node_math_combinatorics",
+      "skill": "skill_math_probability",
+      "title": "Kombinatorika asoslari",
+      "summary": "Ko‘paytirish qoidasi, faktorial va kombinatsiyalar.",
+      "minutes": 9,
+      "hook": "3 ta kurtka va 2 ta shimdan nechta kiyim jufti tuzish mumkin? Har kurtkaga 2 tadan: 3 × 2 = 6. Tanlovlar soni ko‘paytiriladi.",
+      "rule": "Ko‘paytirish qoidasi: mustaqil tanlovlar soni ko‘paytiriladi. n! = 1 · 2 · ... · n, 0! = 1. n ta elementni tartiblash (o‘rin almashtirish) n! usulda. n dan k tanlash (tartib muhim emas): C(n, k) = n! / (k!(n − k)!).",
+      "example": "3 ta kitobni javonda 3! = 6 usulda terish mumkin. 5 kishidan 2 kishilik komissiya: C(5, 2) = 5!/(2! · 3!) = 10.",
+      "guided": "4 xonali PIN kodda har xona 0–9 bo‘lsa: 10 × 10 × 10 × 10 = 10 000 variant. Xato: kombinatsiya bilan permutatsiyani aralashtirish; tartib muhim bo‘lsa C emas, tartibli tanlash ishlatiladi.",
+      "recall": "Mustaqil tanlovlar ko‘paytiriladi. n! tartiblash, C(n, k) = n!/(k!(n − k)!) tartibsiz tanlash.",
+      "finish": "Kombinatorikani o‘rgandingiz. Keyingi dars ehtimollik asoslari.",
+      "checks": [
+        {
+          "text": "3 ta ko‘ylak va 4 ta shimdan nechta juft tuzish mumkin?",
+          "options": ["12", "7", "34"],
+          "correctIndex": 0,
+          "explanation": "Ko‘paytirish qoidasi: 3 × 4 = 12.",
+          "checkpoint": "application",
+          "verify": "n(answer) === 3 * 4"
+        },
+        {
+          "text": "4! nechchi?",
+          "options": ["24", "16", "12"],
+          "correctIndex": 0,
+          "explanation": "4! = 4 × 3 × 2 × 1 = 24.",
+          "checkpoint": "application",
+          "verify": "n(answer) === 4 * 3 * 2 * 1"
+        },
+        {
+          "text": "5 kishidan 2 kishilik komissiya necha usulda tanlanadi?",
+          "options": ["10", "20", "5"],
+          "correctIndex": 0,
+          "explanation": "C(5, 2) = 5 × 4 ÷ 2 = 10: tartib muhim emas.",
+          "checkpoint": "application",
+          "verify": "n(answer) === 5 * 4 / 2"
+        },
+        {
+          "text": "Tartib muhim bo‘lmaganda qaysi formula ishlatiladi?",
+          "options": ["C(n, k) = n!/(k!(n − k)!)", "n!", "n · k"],
+          "correctIndex": 0,
+          "explanation": "Tartibsiz tanlash kombinatsiya: C(n, k).",
+          "checkpoint": "retrieval"
+        },
+        {
+          "text": "0! nimaga teng?",
+          "options": ["1", "0", "Aniqlanmagan"],
+          "correctIndex": 0,
+          "explanation": "Ta’rif bo‘yicha 0! = 1, bu formulalarni bir xil ishlatishga imkon beradi.",
+          "checkpoint": "retrieval"
+        }
+      ]
+    },
+    {
+      "id": "lesson_math_probability_01",
+      "node": "node_math_probability",
+      "skill": "skill_math_probability",
+      "title": "Ehtimollik asoslari",
+      "summary": "Klassik ehtimollik: qulay natijalar / barcha natijalar.",
+      "minutes": 9,
+      "hook": "Tangani tashlasangiz teng imkoniyat bilan gerb yoki raqam tushadi. Ehtimollik tasodifiy hodisaning ro‘y berish imkoniyatini 0 dan 1 gacha son bilan o‘lchaydi.",
+      "rule": "Klassik ehtimollik: P(A) = qulay natijalar soni / barcha teng imkoniyatli natijalar soni. 0 ≤ P(A) ≤ 1. Muqarrar hodisa ehtimoli 1, mumkin bo‘lmagan hodisa 0.",
+      "example": "Kubik tashlanganda: P(juft son) = 3/6 = 0,5, chunki juft sonlar 2, 4, 6. P(7) = 0: kubikda 7 yo‘q.",
+      "guided": "52 kartadan bitta olinganda P(qizil) = 26/52 = 1/2. Xato: qulay natijalar bilan barcha natijalarni aralashtirib yuborish; ehtimollikda maxraj doim jami natijalar.",
+      "recall": "P(A) = qulay natijalar / barcha natijalar, 0 ≤ P ≤ 1.",
+      "finish": "Ehtimollikni o‘rgandingiz. Keyingi dars ehtimollik qoidalari.",
+      "checks": [
+        {
+          "text": "Kubik tashlanganda P(6) nimaga teng?",
+          "options": ["1/6", "1/3", "6"],
+          "correctIndex": 0,
+          "explanation": "Bitta qulay natija (6), jami 6 ta teng imkoniyatli natija: 1/6.",
+          "checkpoint": "application",
+          "verify": "n(answer.split('/')[0]) / n(answer.split('/')[1]) === 1 / 6"
+        },
+        {
+          "text": "Kubik tashlanganda P(juft son) nimaga teng?",
+          "options": ["1/2", "1/3", "2/3"],
+          "correctIndex": 0,
+          "explanation": "Juft sonlar 2, 4, 6: 3 ta qulay natija, jami 6: 3/6 = 1/2.",
+          "checkpoint": "application",
+          "verify": "n(answer.split('/')[0]) / n(answer.split('/')[1]) === 3 / 6"
+        },
+        {
+          "text": "5 ta qizil va 3 ta ko‘k shardan bitta olinganda P(qizil) nimaga teng?",
+          "options": ["5/8", "3/8", "5/3"],
+          "correctIndex": 0,
+          "explanation": "5 ta qulay, jami 8 ta shar: 5/8.",
+          "checkpoint": "application",
+          "verify": "n(answer.split('/')[0]) / n(answer.split('/')[1]) === 5 / 8"
+        },
+        {
+          "text": "Muqarrar hodisaning ehtimoli nechchi?",
+          "options": ["1", "0", "1/2"],
+          "correctIndex": 0,
+          "explanation": "Doim ro‘y beradigan hodisaning ehtimoli 1 ga teng.",
+          "checkpoint": "retrieval"
+        },
+        {
+          "text": "Ehtimollik qanday qiymatlar oladi?",
+          "options": ["0 dan 1 gacha", "Faqat 1", "Har qanday son"],
+          "correctIndex": 0,
+          "explanation": "Ehtimollik ulush: 0 (mumkin emas) dan 1 (muqarrar) gacha.",
+          "checkpoint": "retrieval"
+        }
+      ]
+    },
+    {
+      "id": "lesson_math_probability_rules_01",
+      "node": "node_math_probability_rules",
+      "skill": "skill_math_probability",
+      "title": "Ehtimollik qoidalari",
+      "summary": "Qo‘shish, ko‘paytirish va to‘ldiruvchi hodisa.",
+      "minutes": 9,
+      "hook": "Ikki tanga tashlansa, ikkalasi ham gerb bo‘lish ehtimoli qancha? Hodisalar bir-biriga bog‘liq emas, shuning uchun ehtimolliklar ko‘paytiriladi: 1/2 × 1/2 = 1/4.",
+      "rule": "Qo‘shish qoidasi (birgalikda bo‘lmaydigan hodisalar): P(A yoki B) = P(A) + P(B). Ko‘paytirish qoidasi (erkli hodisalar): P(A va B) = P(A) · P(B). To‘ldiruvchi hodisa: P(A emas) = 1 − P(A).",
+      "example": "Kubik: P(1 yoki 6) = 1/6 + 1/6 = 1/3. Ikki tanga: P(ikki gerb) = 1/2 × 1/2 = 1/4.",
+      "guided": "Kubikda P(3 dan katta emas) = 1 − P(4, 5 yoki 6) = 1 − 3/6 = 1/2. Xato: bog‘liq bo‘lmagan hodisalar ehtimolliklarini qo‘shish; 1/2 + 1/2 = 1 javob noto‘g‘ri.",
+      "recall": "P(A yoki B) = P(A) + P(B) (birgalikda bo‘lmasa). P(A va B) = P(A) · P(B) (erkli). P(A emas) = 1 − P(A).",
+      "finish": "Ehtimollik qoidalarini o‘rgandingiz. Keyingi dars statistika asoslari.",
+      "checks": [
+        {
+          "text": "Kubik tashlanganda P(1 yoki 2) nimaga teng?",
+          "options": ["1/3", "1/6", "1/2"],
+          "correctIndex": 0,
+          "explanation": "1/6 + 1/6 = 2/6 = 1/3.",
+          "checkpoint": "application",
+          "verify": "n(answer.split('/')[0]) / n(answer.split('/')[1]) === 2 / 6"
+        },
+        {
+          "text": "Ikki tanga tashlanganda P(ikki gerb) nimaga teng?",
+          "options": ["1/4", "1/2", "1"],
+          "correctIndex": 0,
+          "explanation": "Erkli hodisalar: 1/2 × 1/2 = 1/4.",
+          "checkpoint": "application",
+          "verify": "n(answer.split('/')[0]) / n(answer.split('/')[1]) === 1 / 4"
+        },
+        {
+          "text": "P(yomg‘ir) = 0,3 bo‘lsa, P(yomg‘ir emas) nimaga teng?",
+          "options": ["0,7", "0,3", "1,3"],
+          "correctIndex": 0,
+          "explanation": "To‘ldiruvchi hodisa: 1 − 0,3 = 0,7.",
+          "checkpoint": "application",
+          "verify": "n(answer) === 1 - 0.3"
+        },
+        {
+          "text": "Birgalikda bo‘lmaydigan hodisalar uchun qaysi qoida ishlaydi?",
+          "options": ["Qo‘shish", "Ko‘paytirish", "Ayirish"],
+          "correctIndex": 0,
+          "explanation": "«A yoki B» uchun ehtimolliklar qo‘shiladi, agar ular bir vaqtda ro‘y bermasa.",
+          "checkpoint": "retrieval"
+        },
+        {
+          "text": "Erkli hodisalar uchun P(A va B) nimaga teng?",
+          "options": ["P(A) · P(B)", "P(A) + P(B)", "1 − P(A)"],
+          "correctIndex": 0,
+          "explanation": "Erkli hodisalar birga ro‘y berishi uchun ehtimolliklar ko‘paytiriladi.",
+          "checkpoint": "retrieval"
+        }
+      ]
+    },
+    {
+      "id": "lesson_math_statistics_01",
+      "node": "node_math_statistics",
+      "skill": "skill_math_probability",
+      "title": "Statistika asoslari",
+      "summary": "O‘rta qiymat, mediana va moda.",
+      "minutes": 9,
+      "hook": "Sinfdagi baholar: 3, 4, 4, 5, 4. O‘rtacha 4, eng ko‘p uchraydigan baho ham 4. Ma’lumotlar to‘plamini bitta son bilan ifodalash uchun o‘rta qiymat, mediana va moda ishlatiladi.",
+      "rule": "O‘rta arifmetik qiymat = yig‘indi / sonlar soni. Mediana = tartiblangan qatorning o‘rtasidagi son; juft sonda ikkita o‘rtadagi sonning o‘rtachasi. Moda = eng ko‘p uchraydigan qiymat.",
+      "example": "2, 3, 3, 6, 8: o‘rta qiymat = 22/5 = 4,4; mediana = 3; moda = 3.",
+      "guided": "4, 1, 7, 2: avval tartiblaymiz: 1, 2, 4, 7. Juft sonda mediana = (2 + 4)/2 = 3. Xato: medianani tartiblashdan oldin olish; tartibsiz qatorda o‘rtadagi son ma’nosiz.",
+      "recall": "O‘rta qiymat = yig‘indi/soni; mediana tartiblangan qatorning o‘rtasi; moda eng ko‘p uchraydigan qiymat.",
+      "finish": "Statistika asoslarini o‘rgandingiz. Bu modul yakunlandi; keyingi modulda geometriyaga o‘tamiz.",
+      "checks": [
+        {
+          "text": "2, 4, 6, 8 sonlarining o‘rta qiymati nechchi?",
+          "options": ["5", "4", "6"],
+          "correctIndex": 0,
+          "explanation": "(2 + 4 + 6 + 8) ÷ 4 = 20 ÷ 4 = 5.",
+          "checkpoint": "application",
+          "verify": "n(answer) === (2 + 4 + 6 + 8) / 4"
+        },
+        {
+          "text": "1, 3, 3, 5, 9 qatorning medianasi nechchi?",
+          "options": ["3", "5", "4"],
+          "correctIndex": 0,
+          "explanation": "Qator tartiblangan, o‘rtadagi (3-chi) son 3.",
+          "checkpoint": "application",
+          "verify": "n(answer) === [1, 3, 3, 5, 9].sort((x, y) => x - y)[2]"
+        },
+        {
+          "text": "4, 1, 7, 2 qatorning medianasi nechchi?",
+          "options": ["3", "4", "2,5"],
+          "correctIndex": 0,
+          "explanation": "Tartiblaymiz: 1, 2, 4, 7. O‘rtadagi ikkitasining o‘rtachasi: (2 + 4)/2 = 3.",
+          "checkpoint": "application",
+          "verify": "n(answer) === ([4, 1, 7, 2].sort((x, y) => x - y)[1] + [4, 1, 7, 2].sort((x, y) => x - y)[2]) / 2"
+        },
+        {
+          "text": "Moda nima?",
+          "options": ["Eng ko‘p uchraydigan qiymat", "O‘rtadagi qiymat", "Eng katta qiymat"],
+          "correctIndex": 0,
+          "explanation": "Moda — to‘plamda eng ko‘p takrorlangan qiymat.",
+          "checkpoint": "retrieval"
+        },
+        {
+          "text": "Juft sondagi ma’lumotlarda mediana qanday topiladi?",
+          "options": ["Ikkita o‘rtadagi sonning o‘rtachasi", "Birinchi son olinadi", "Eng katta son olinadi"],
+          "correctIndex": 0,
+          "explanation": "Juft sonda aniq o‘rta son yo‘q, shuning uchun ikkita o‘rtadagi sonning o‘rtachasi olinadi.",
+          "checkpoint": "retrieval"
+        }
+      ]
+    }
+  ]
+}
