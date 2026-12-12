@@ -2,11 +2,19 @@ import assert from 'node:assert/strict';
 import { readFileSync, writeFileSync } from 'node:fs';
 
 const file = (path) => new URL('../' + path, import.meta.url);
-const curriculum = JSON.parse(readFileSync(file('content/math/curriculum.json'), 'utf8'));
+const module2 = process.argv.includes('--module-2');
+const curriculum = JSON.parse(readFileSync(file(module2 ? 'content/math/module-02.json' : 'content/math/curriculum.json'), 'utf8'));
+const publishedPath = module2 ? 'content/math/published-module-02.json' : 'content/math/published.json';
+const migrationPath = module2
+  ? 'supabase/migrations/20261213223000_math_curriculum_module_02.sql'
+  : 'supabase/migrations/20261212190133_math_curriculum_module_01.sql';
+const moduleTag = module2 ? 'm2' : 'm1';
 const checking = process.argv.includes('--check');
 const courseId = curriculum.courseId;
-const migrationPath = 'supabase/migrations/20261212190133_math_curriculum_module_01.sql';
-const existingSkillIds = new Set(['skill_math_addition', 'skill_math_multiplication']);
+const existingSkillIds = new Set(module2
+  ? ['skill_math_addition', 'skill_math_multiplication', 'skill_math_numbers',
+    'skill_math_fractions', 'skill_math_algebra']
+  : ['skill_math_addition', 'skill_math_multiplication']);
 const skillIds = new Set(curriculum.skills.map((skill) => skill.id));
 
 function output(path, text) {
@@ -16,9 +24,9 @@ function output(path, text) {
 
 const n = (value) => Number(String(value).replace(',', '.'));
 
-assert.equal(curriculum.lessons.length, 6);
-assert.equal(new Set(curriculum.lessons.map((lesson) => lesson.id)).size, 6);
-assert.equal(new Set(curriculum.lessons.map((lesson) => lesson.node)).size, 6);
+assert(curriculum.lessons.length >= 5, 'a module needs at least five lessons');
+assert.equal(new Set(curriculum.lessons.map((lesson) => lesson.id)).size, curriculum.lessons.length);
+assert.equal(new Set(curriculum.lessons.map((lesson) => lesson.node)).size, curriculum.lessons.length);
 
 const lessons = curriculum.lessons.map((lesson) => {
   const { id, node, skill: skillId, title, summary, minutes } = lesson;
@@ -46,7 +54,7 @@ const lessons = curriculum.lessons.map((lesson) => {
     }
   });
   const step = (stepNumber, type, suffix, stepTitle, content, extras = {}) => ({
-    id: id + '_m1_' + suffix, stepNumber, type, title: stepTitle, content, ...extras,
+    id: id + '_' + moduleTag + '_' + suffix, stepNumber, type, title: stepTitle, content, ...extras,
   });
   const question = (position) => {
     const check = lesson.checks[position];
@@ -73,7 +81,7 @@ const lessons = curriculum.lessons.map((lesson) => {
 });
 
 const orderStart = curriculum.roadmapOrderStart;
-assert(Number.isInteger(orderStart) && orderStart >= 80, 'the module must follow the pilot chain');
+assert(Number.isInteger(orderStart) && orderStart > 0, 'the module needs a roadmap order start');
 const roadmap = lessons.map((lesson, index) => ({
   id: lesson.node, courseId, skillId: lesson.skillId,
   title: lesson.title, description: lesson.summary,
@@ -84,10 +92,14 @@ const roadmap = lessons.map((lesson, index) => ({
 const newNodes = roadmap.map((node) => node.id);
 const pilotNodeIds = ['node_math_addition', 'node_math_multiplication', 'node_math_expressions',
   'node_math_eq', 'node_math_func', 'node_math_graphs', 'node_math_alg'];
-const objectiveNodeIds = [...pilotNodeIds, ...newNodes];
+// Each module migration redefines the objectives view, so every earlier module's nodes must stay listed.
+const priorNodeIds = module2
+  ? [...pilotNodeIds, ...JSON.parse(readFileSync(file('content/math/published.json'), 'utf8')).roadmap.map((node) => node.id)]
+  : pilotNodeIds;
+const objectiveNodeIds = [...priorNodeIds, ...newNodes];
 
 const jsonRows = (rows) => rows.map((row) => '    ' + JSON.stringify(row)).join(',\n');
-output('content/math/published.json', '{\n  "lessons": [\n' + jsonRows(lessons)
+output(publishedPath, '{\n  "lessons": [\n' + jsonRows(lessons)
   + '\n  ],\n  "roadmap": [\n' + jsonRows(roadmap) + '\n  ]\n}\n');
 
 const q = (value) => "'" + value.replaceAll("'", "''") + "'";
