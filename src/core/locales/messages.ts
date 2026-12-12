@@ -377,6 +377,9 @@ export const uz = {
     stillStuck: "Savolingiz javoblanmadimi?",
     stillStuckAnswer: "Profil sahisidagi amallar (eslatmalar, til, mavzu) va öquv rejamni qayta sozlaş köp vaqtni hallab beradi. Texnik xatolik bölsa, sahifani yangilaş va çiqaş-kiriş qilib köring.",
   },
+  creator: {
+    role: "Asosçi va ğoya muallifi",
+  },
   assessment: {
     pilotHandoff: "Bu natija tayanç mavzular böyiça boşlanğiç tasavvur beradi. Keyingi mavzular darsdagi mustaqil maşqlar va eslab qöllaş tekşiruvidan söng oçiladi.",
     initial: "Boşlanğiç diagnostika",

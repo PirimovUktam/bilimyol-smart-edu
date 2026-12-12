@@ -3,6 +3,7 @@ import { ArrowRight, BarChart3, BookOpen, Check, Compass, Layers, Sparkles, Targ
 import { useAuth } from '@/core/context/AuthContext';
 import { BilimYolLogo } from '@/presentation/components/BilimYolLogo';
 import { Button } from '@/presentation/components/Button';
+import { CreatorCredit } from '@/presentation/components/CreatorCredit';
 import { YolchiAIMascot } from '@/presentation/components/YolchiAIMascot';
 
 export function WelcomeView({ onRegister, onLogin }: { onRegister: () => void; onLogin: () => void }) {
@@ -52,6 +53,9 @@ export function WelcomeView({ onRegister, onLogin }: { onRegister: () => void; o
           <span className="font-mono text-xs tabular-nums text-slatefine">
             6 870 545 · +9,3%
           </span>
+        </div>
+        <div className="pt-2">
+          <CreatorCredit />
         </div>
       </section>
 
