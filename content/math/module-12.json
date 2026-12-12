@@ -19,18 +19,18 @@
       "title": "Hosila tushunchasi",
       "summary": "O‘rtacha va oniy o‘zgarish tezligi.",
       "minutes": 10,
-      "hook": "Mashina tezligini o‘rtacha hisoblash mumkin: masofa / vaqt. Ammo spidometr ayni ondagi tezlikni ko‘rsatadi. Hosila ham shunday: funksiyaning ayni nuqtadagi o‘zgarish tezligi.",
-      "rule": "O‘rtacha o‘zgarish tezligi [x; x + h] oraliqda: Δy/Δx = (f(x + h) − f(x))/h. h → 0 da bu nisbat hosila f′(x) ga intiladi. Hosila — yangi funksiya: u har bir nuqtada o‘zgarish tezligini beradi, grafikda esa urinmaning burchak koeffitsiyenti.",
-      "example": "f(x) = x²: ((x + h)² − x²)/h = (2xh + h²)/h = 2x + h, h → 0 da 2x. Demak f′(x) = 2x, f′(3) = 6.",
-      "guided": "s(t) masofa funksiyasi bo‘lsa, tezlik v(t) = s′(t): masofaning o‘zgarish tezligi. Xato: hosilani funksiyaning qiymati bilan aralashtirish; f′(3) = 6, f(3) = 9.",
-      "recall": "f′(x) = lim (f(x + h) − f(x))/h. Hosila — o‘zgarish tezligi va urinma qiyaligi.",
-      "finish": "Hosila tushunchasini o‘rgandingiz. Keyingi dars quvvat qoidasi.",
+      "hook": "Bir mashina 2 soatda 120 km yurdi: o‘rtacha 60 km/soat. Lekin yo‘lning har bir onida u aynan 60 bilan yurmagan. Spidometr ayni ondagi tezlikni ko‘rsatadi. Hosila ham shunday: funksiya ayni nuqtada qanday tezlik bilan o‘zgarayotganini aytadi.",
+      "rule": "1) Oraliqdagi o‘rtacha o‘zgarish: (f(x + h) − f(x)) / h. Bu xuddi 'masofa / vaqt'. 2) Oraliqni kichraytiramiz: h → 0. 3) Chiqqan chegara soni hosila deyiladi va f′(x) deb yoziladi. Hosila yangi funksiya: har bir x uchun o‘zgarish tezligini beradi.",
+      "example": "f(x) = x² ni x = 3 atrofida ko‘raylik. ((3 + h)² − 3²)/h = (9 + 6h + h² − 9)/h = 6 + h. h → 0 bo‘lsa, 6 qoladi: f′(3) = 6. Umuman f′(x) = 2x, chunki ((x + h)² − x²)/h = 2x + h.",
+      "guided": "Masofani s(t) bilan belgilasak, tezlik v(t) = s′(t): masofaning o‘zgarish tezligi. Ko‘p uchraydigan xato: f′(3) bilan f(3) ni aralashtirish. f(3) = 9 (nuqtadagi qiymat), f′(3) = 6 (o‘zgarish tezligi).",
+      "recall": "Hosila: f′(x) = lim (f(x + h) − f(x))/h, h → 0. Grafikda u urinmaning qiyaligini, ya’ni burchak koeffitsiyentini beradi.",
+      "finish": "Tayyor! Endi hosila nima ekanini bilasiz. Keyingi darsda darajali funksiyalarning hosilasini tez hisoblashni o‘rganamiz.",
       "checks": [
         {
           "text": "f(x) = x² funksiyaning [1; 3] oraliqdagi o‘rtacha o‘zgarish tezligi nechchi?",
           "options": ["4", "8", "2"],
           "correctIndex": 0,
-          "explanation": "(f(3) − f(1))/(3 − 1) = (9 − 1)/2 = 4.",
+          "explanation": "O‘rtacha tezlik: (f(3) − f(1)) / (3 − 1) = (9 − 1)/2 = 4.",
           "checkpoint": "application",
           "verify": "n(answer) === (3 ** 2 - 1 ** 2) / (3 - 1)"
         },
@@ -38,7 +38,7 @@
           "text": "f(x) = x² bo‘lsa, f′(3) nechchi?",
           "options": ["6", "9", "3"],
           "correctIndex": 0,
-          "explanation": "f′(x) = 2x, demak f′(3) = 6.",
+          "explanation": "f′(x) = 2x, demak f′(3) = 2 × 3 = 6.",
           "checkpoint": "application",
           "verify": "n(answer) === 2 * 3"
         },
@@ -46,7 +46,7 @@
           "text": "s(t) = t² masofa funksiyasi bo‘lsa, t = 4 dagi oniy tezlik nechchi?",
           "options": ["8", "16", "4"],
           "correctIndex": 0,
-          "explanation": "v(t) = s′(t) = 2t, v(4) = 8.",
+          "explanation": "Tezlik masofaning hosilasi: v(t) = 2t, v(4) = 8.",
           "checkpoint": "application",
           "verify": "n(answer) === 2 * 4"
         },
@@ -54,14 +54,14 @@
           "text": "Hosila nimani beradi?",
           "options": ["Funksiyaning o‘zgarish tezligini", "Funksiyaning qiymatini", "Funksiyaning yig‘indisini"],
           "correctIndex": 0,
-          "explanation": "Hosila har bir nuqtada qanday tezlik bilan o‘zgarishni ko‘rsatadi.",
+          "explanation": "Hosila har bir nuqtada funksiya qanchalik tez o‘zgarayotganini ko‘rsatadi.",
           "checkpoint": "retrieval"
         },
         {
           "text": "Grafikda hosila nimaga teng?",
           "options": ["Urinmaning burchak koeffitsiyentiga", "Grafikning yuzasiga", "x o‘qi bilan kesishish nuqtasiga"],
           "correctIndex": 0,
-          "explanation": "f′(x₀) urinma qiyaligini, ya’ni burchak koeffitsiyentini beradi.",
+          "explanation": "f′(x₀) urinmaning qiyaligini, ya’ni burchak koeffitsiyentini beradi.",
           "checkpoint": "retrieval"
         }
       ]
@@ -73,12 +73,12 @@
       "title": "Quvvat qoidasi",
       "summary": "(xⁿ)′ = n xⁿ⁻¹, yig‘indi va koeffitsiyent qoidalari.",
       "minutes": 9,
-      "hook": "Har safar hosilani limit orqali hisoblash uzoq. Darajali funksiyalar uchun bitta qisqa qoida yetarli: daraja oldinga chiqadi, daraja bittaga kamayadi.",
-      "rule": "(C)′ = 0; (xⁿ)′ = n xⁿ⁻¹; (C f)′ = C f′; (f ± g)′ = f′ ± g′. Ko‘phadning hosilasi har bir had bo‘yicha alohida olinadi.",
-      "example": "(x³)′ = 3x²; (2x⁴ − 5x + 7)′ = 8x³ − 5; (√x)′ = (x¹ᐟ²)′ = 1/(2√x).",
-      "guided": "f(x) = 2x³ − 4x + 1: f′(x) = 6x² − 4, f′(1) = 2. Xato: kamaytmada daraja bilan ishlashni unutish; x hadning hosilasi 1, o‘zgarmas sonning hosilasi 0.",
-      "recall": "(xⁿ)′ = n xⁿ⁻¹; (C)′ = 0; yig‘indi had bo‘yicha olinadi.",
-      "finish": "Quvvat qoidasini o‘rgandingiz. Keyingi dars urinma tenglamasi.",
+      "hook": "Har safar hosilani chegara orqali hisoblash uzoq. Darajali funksiyalar uchun qisqa qoida bor: daraja oldinga chiqadi, daraja bittaga kamayadi. Masalan, x⁵ dan 5x⁴ chiqadi.",
+      "rule": "1) O‘zgarmas son: (C)′ = 0. 2) Daraja: (xⁿ)′ = n xⁿ⁻¹. 3) Son ko‘paytuvchi: (C f)′ = C f′. 4) Yig‘indi va ayirma: (f ± g)′ = f′ ± g′. Ko‘phadning hosilasi har bir had bo‘yicha alohida olinadi.",
+      "example": "(x³)′ = 3x². (2x⁴ − 5x + 7)′ = 8x³ − 5 + 0 = 8x³ − 5. (√x)′ = (x¹ᐟ²)′ = ½ x⁻¹ᐟ² = 1/(2√x).",
+      "guided": "f(x) = 2x³ − 4x + 1: har bir hadning hosilasi 6x², −4 va 0, demak f′(x) = 6x² − 4 va f′(1) = 2. Xato: x hadning hosilasi 1, o‘zgarmas sonning hosilasi esa 0 ekanini unutish.",
+      "recall": "Quvvat qoidasi: (xⁿ)′ = n xⁿ⁻¹; o‘zgarmas sonning hosilasi 0; yig‘indi had bo‘yicha olinadi.",
+      "finish": "Zo‘r! Darajali funksiyalarning hosilasini hisoblashni bilasiz. Keyingi darsda urinma tenglamasini yozamiz.",
       "checks": [
         {
           "text": "(x⁵)′ nimaga teng?",
@@ -100,7 +100,7 @@
           "text": "f(x) = 2x³ − 4x + 1 bo‘lsa, f′(1) nechchi?",
           "options": ["2", "6", "4"],
           "correctIndex": 0,
-          "explanation": "f′(x) = 6x² − 4, f′(1) = 6 − 4 = 2.",
+          "explanation": "f′(x) = 6x² − 4, demak f′(1) = 6 − 4 = 2.",
           "checkpoint": "application",
           "verify": "n(answer) === 6 * 1 ** 2 - 4"
         },
@@ -115,7 +115,7 @@
           "text": "O‘zgarmas son C ning hosilasi nimaga teng?",
           "options": ["0", "C", "1"],
           "correctIndex": 0,
-          "explanation": "O‘zgarmas son o‘zgarmaydi, o‘zgarish tezligi nolga teng.",
+          "explanation": "O‘zgarmas son o‘zgarmaydi, uning o‘zgarish tezligi nolga teng.",
           "checkpoint": "retrieval"
         }
       ]
@@ -127,12 +127,12 @@
       "title": "Urinma tenglamasi",
       "summary": "y = f(x₀) + f′(x₀)(x − x₀).",
       "minutes": 9,
-      "hook": "Tepadagi sekundomer aylanasi qo‘lni bir nuqtada yengil tegib turadi. Aynan shu tegish nuqtasida hosila urinmaning yo‘nalishini beradi: nuqta va qiyalikni bilsak, urinma tenglamasini yozamiz.",
-      "rule": "x₀ nuqtadagi urinmaning burchak koeffitsiyenti k = f′(x₀). Urinma tenglamasi: y = f(x₀) + f′(x₀)(x − x₀).",
-      "example": "f(x) = x², x₀ = 2: f(2) = 4, f′(2) = 4. Urinma: y = 4 + 4(x − 2) = 4x − 4.",
-      "guided": "f(x) = x³, x₀ = 1: f(1) = 1, f′(1) = 3; urinma y = 1 + 3(x − 1) = 3x − 2. Xato: nuqtaning y koordinatasini unutish; urinma faqat qiyalik bilan emas, nuqtadan o‘tishi bilan ham aniqlanadi.",
+      "hook": "Tog‘qaytar aylanada mashina har bir nuqtada yo‘lga tegib o‘tadi. Hosila aynan shu nuqtada tegishning yo‘nalishini beradi. Nuqta va yo‘nalishni bilsak, tegish chizig‘ini yozish mumkin.",
+      "rule": "x₀ nuqtadagi urinmaning qiyaligi k = f′(x₀). Tenglamasi: y = f(x₀) + f′(x₀)(x − x₀). Ma’nosi: nuqtadagi qiymatdan boshlab, hosila bo‘yicha siljish qo‘shiladi.",
+      "example": "f(x) = x², x₀ = 2: f(2) = 4, f′(2) = 4. y = 4 + 4(x − 2) = 4x − 4. Tekshirish: x = 2 da y = 4, ya’ni f(2) ga teng.",
+      "guided": "f(x) = x³, x₀ = 1: f(1) = 1, f′(1) = 3. y = 1 + 3(x − 1) = 3x − 2. Xato: faqat qiyalikni yozib, nuqtani unutish; urinma nuqtadan o‘tishi shart.",
       "recall": "Urinmaning qiyaligi k = f′(x₀), tenglamasi esa y = f(x₀) + f′(x₀)(x − x₀) ko‘rinishida yoziladi.",
-      "finish": "Urinma tenglamasini o‘rgandingiz. Keyingi dars ekstremumlar.",
+      "finish": "Yaxshi! Urinma tenglamasini yozishni o‘rgandingiz. Keyingi darsda ekstremumlarni topamiz.",
       "checks": [
         {
           "text": "f(x) = x² uchun x₀ = 3 da urinmaning burchak koeffitsiyenti nechchi?",
@@ -146,7 +146,7 @@
           "text": "f(x) = x³ uchun x₀ = 1 da urinmaning burchak koeffitsiyenti nechchi?",
           "options": ["3", "1", "2"],
           "correctIndex": 0,
-          "explanation": "f′(x) = 3x², f′(1) = 3.",
+          "explanation": "f′(x) = 3x², demak f′(1) = 3.",
           "checkpoint": "application",
           "verify": "n(answer) === 3 * 1 ** 2"
         },
@@ -154,7 +154,7 @@
           "text": "f(x) = x² uchun x₀ = 2 da urinma tenglamasi qanday?",
           "options": ["y = 4x − 4", "y = 4x + 4", "y = 2x − 4"],
           "correctIndex": 0,
-          "explanation": "y = 4 + 4(x − 2) = 4x − 4.",
+          "explanation": "y = f(2) + f′(2)(x − 2) = 4 + 4(x − 2) = 4x − 4.",
           "checkpoint": "application",
           "verify": "answer === 'y = 4x − 4'"
         },
@@ -181,12 +181,12 @@
       "title": "Ekstremumlar",
       "summary": "Hosila ishorasi orqali maksimum va minimumni topish.",
       "minutes": 10,
-      "hook": "Tog‘da eng baland cho‘qqini izlayotgan sayyoh tepaga chiqqanda yo‘l bir zum tekis bo‘ladi, keyin pastga tushadi. Hosila ham shunday: ekstremumda u nolga aylanadi va ishorasini o‘zgartiradi.",
-      "rule": "Agar oraliqda f′ > 0 bo‘lsa, funksiya o‘sadi; f′ < 0 bo‘lsa, kamayadi. Kritik nuqtalar: f′(x) = 0. Agar kritik nuqtada ishora + dan − ga o‘tsa — maksimum, − dan + ga o‘tsa — minimum.",
-      "example": "f(x) = x² − 4x + 1: f′(x) = 2x − 4 = 0 → x = 2. Ishora x < 2 da manfiy, x > 2 da musbat: minimum, f(2) = −3.",
-      "guided": "f(x) = x³: f′(x) = 3x², x = 0 da f′ = 0, ammo ishora ikki tomonda musbat: ekstremum yo‘q, faqat burilish. Xato: f′ = 0 bo‘lsa darhol ekstremum deb hisoblash.",
-      "recall": "f′ > 0 → o‘sadi; f′ < 0 → kamayadi; f′ = 0 → kritik nuqta; ishora + → − maksimum, − → + minimum.",
-      "finish": "Ekstremumlarni o‘rgandingiz. Keyingi dars hosilaning amaliy qo‘llanishi.",
+      "hook": "Tepalikka chiqayotgan sayyoh eng baland nuqtada bir zum yo‘l tekislanadi, keyin pastga tushadi. Funksiya ham eng katta yoki eng kichik qiymatida ‘to‘xtab’ qoladi: hosila nolga aylanadi.",
+      "rule": "1) f′ > 0 bo‘lgan oraliqda funksiya o‘sadi. 2) f′ < 0 bo‘lsa, kamayadi. 3) f′(x) = 0 bo‘lgan nuqtalar kritik nuqtalar deyiladi. 4) Kritik nuqtada ishora + dan − ga o‘tsa maksimum, − dan + ga o‘tsa minimum bo‘ladi.",
+      "example": "f(x) = x² − 4x + 1: f′(x) = 2x − 4 = 0 → x = 2. x < 2 da f′ manfiy (kamayadi), x > 2 da musbat (o‘sadi): x = 2 minimum, f(2) = −3.",
+      "guided": "f(x) = x³: f′(x) = 3x², x = 0 da f′ = 0. Ammo ikkala tomonda ham f′ musbat: ishora o‘zgarmaydi, ekstremum yo‘q. Xato: f′ = 0 bo‘lsa darhol ekstremum deb hisoblash.",
+      "recall": "f′ > 0 → o‘sadi; f′ < 0 → kamayadi; f′ = 0 → kritik nuqta; ishora + dan − ga o‘tsa maksimum, − dan + ga o‘tsa minimum.",
+      "finish": "Ajoyib! Ekstremumlarni topishni bilasiz. Keyingi darsda hosilani amaliy masalalarda qo‘llaymiz.",
       "checks": [
         {
           "text": "f(x) = x² − 6x + 5 funksiyaning kritik nuqtasi nechchi?",
@@ -235,18 +235,18 @@
       "title": "Hosila amaliyotda",
       "summary": "Eng katta va eng kichik qiymatga oid masalalar.",
       "minutes": 10,
-      "hook": "Berilgan materialdan eng katta quti yasash, berilgan devor bilan eng katta maydon o‘rash: optimallashtirish masalalarida eng yaxshi javobni hosila topib beradi.",
-      "rule": "Optimallashtirish: 1) ifodani bitta o‘zgaruvchida yozish; 2) hosilani olish; 3) f′(x) = 0 ni yechish; 4) ishora orqali maksimum yoki minimumni tasdiqlash. Perimetri P bo‘lgan to‘rtburchakda S(a) = a(P/2 − a).",
-      "example": "P = 20: S(a) = a(10 − a) = 10a − a². S′(a) = 10 − 2a = 0 → a = 5, b = 5. Eng katta yuza 25: perimetr berilganda eng katta yuza kvadratda bo‘ladi.",
-      "guided": "h(t) = 5t² balandlik bo‘lsa tezlik v(t) = h′(t) = 10t, t = 2 da v = 20. Xato: tezlikni balandlik bilan aralashtirish; tezlik hosila, balandlik funksiyaning o‘zi.",
-      "recall": "Eng katta/kichik qiymat: ifoda → hosila → f′ = 0 → ishora tekshiruvi.",
-      "finish": "Amaliy qo‘llanishni o‘rgandingiz. Keyingi dars integral tushunchasi.",
+      "hook": "Qo‘lingizda 20 metr to‘r bor: eng katta maydonni qanday o‘rasiz? Bunday masalalarda eng yaxshi javobni hosila topib beradi.",
+      "rule": "Optimallashtirish 4 qadam: 1) ifodani bitta o‘zgaruvchida yoz; 2) hosilani ol; 3) f′(x) = 0 tenglamani yech; 4) ishora orqali maksimum yoki minimumni tasdiqla. Perimetri P bo‘lgan to‘rtburchak: ikkinchi tomon P/2 − a, yuza S(a) = a(P/2 − a).",
+      "example": "P = 20: S(a) = a(10 − a) = 10a − a². S′(a) = 10 − 2a = 0 → a = 5, ikkinchi tomon 10 − 5 = 5. Eng katta yuza 25 m². Demak perimetr berilganda eng katta maydon kvadratda bo‘ladi.",
+      "guided": "h(t) = 5t² balandlik bo‘lsa, tezlik v(t) = h′(t) = 10t, t = 2 da v = 20. Xato: tezlik bilan balandlikni aralashtirish; tezlik hosila, balandlik esa funksiyaning qiymati.",
+      "recall": "Eng katta yoki eng kichik qiymat uchun: ifodani yoz → hosilani ol → f′ = 0 ni yech → ishora bilan tekshir.",
+      "finish": "Yaxshi! Hosilani hayotiy masalalarda qo‘llashni o‘rgandingiz. Keyingi darsda integral tushunchasiga o‘tamiz.",
       "checks": [
         {
           "text": "Perimetri 20 bo‘lgan to‘rtburchakning eng katta yuzasi nechchi?",
           "options": ["25", "20", "100"],
           "correctIndex": 0,
-          "explanation": "S = 10a − a², S′ = 10 − 2a = 0 → a = 5, S = 25.",
+          "explanation": "S = 10a − a², S′ = 10 − 2a = 0 → a = 5, S = 5 × 5 = 25.",
           "checkpoint": "application",
           "verify": "n(answer) === 5 * 5"
         },
@@ -254,7 +254,7 @@
           "text": "S(a) = 10a − a² funksiyaning hosilasi nimaga teng?",
           "options": ["10 − 2a", "10a", "−2a"],
           "correctIndex": 0,
-          "explanation": "(10a)′ = 10, (a²)′ = 2a: S′ = 10 − 2a.",
+          "explanation": "(10a)′ = 10, (a²)′ = 2a, demak S′ = 10 − 2a.",
           "checkpoint": "application",
           "verify": "answer === '10 − 2a'"
         },
@@ -270,7 +270,7 @@
           "text": "Eng katta yoki eng kichik qiymatni topish uchun nima qilinadi?",
           "options": ["f′(x) = 0 tenglama yechiladi", "f(x) = 0 tenglama yechiladi", "x = 0 qo‘yiladi"],
           "correctIndex": 0,
-          "explanation": "Ekstremum kritik nuqtalarda bo‘ladi, ular hosilaning nollari.",
+          "explanation": "Ekstremum kritik nuqtalarda bo‘ladi, ular esa hosilaning nollari.",
           "checkpoint": "retrieval"
         },
         {
@@ -289,12 +289,12 @@
       "title": "Integral tushunchasi",
       "summary": "Antiderivativ va aniq integral.",
       "minutes": 10,
-      "hook": "Agar hosila o‘zgarish tezligini bersa, teskari savol ham bor: o‘zgarish tezligi ma’lum bo‘lsa, funksiyaning o‘zini tiklash mumkinmi? Bu savol integralga olib keladi.",
-      "rule": "F(x) antiderivativ, agar F′(x) = f(x). Noaniq integral: ∫xⁿ dx = xⁿ⁺¹/(n + 1) + C (n ≠ −1), C — o‘zgarmas. Aniq integral ∫ₐᵇ f(x) dx egri chiziq ostidagi yuzani beradi: N’yuton-Leybnits formulasi ∫ₐᵇ f(x) dx = F(b) − F(a).",
-      "example": "f(x) = 2x antiderivativi F(x) = x² + C, chunki (x²)′ = 2x. Aniq integral: ∫₀² 2x dx = [x²]₀² = 4 − 0 = 4.",
-      "guided": "∫₀¹ 2x dx = [x²]₀¹ = 1. Xato: C o‘zgarmasini aniq integralda ham yozib yuborish; aniq integralda u ayirmada yo‘qoladi va javob son bo‘ladi.",
+      "hook": "Hosila o‘zgarish tezligini beradi: masofadan tezlik. Teskari savol ham bor: tezlikni bilsak, masofani tiklash mumkinmi? Bu savol bizni integralga olib keladi.",
+      "rule": "F(x) antiderivativ bo‘ladi, agar F′(x) = f(x). Noaniq integral: ∫xⁿ dx = xⁿ⁺¹/(n + 1) + C (n ≠ −1); C ixtiyoriy o‘zgarmas. Aniq integral ∫ₐᵇ f(x) dx egri chiziq ostidagi yuzani beradi: ∫ₐᵇ f(x) dx = F(b) − F(a) (Nyuton-Leybnits formulasi).",
+      "example": "f(x) = 2x ning antiderivativi F(x) = x² + C, chunki (x²)′ = 2x. Aniq integral: ∫₀² 2x dx = [x²]₀² = 4 − 0 = 4.",
+      "guided": "∫₀¹ 2x dx = [x²]₀¹ = 1 − 0 = 1. Xato: aniq integralda ham C yozish; u ayirmada qisqarib ketadi va javob har doim son bo‘ladi.",
       "recall": "F′(x) = f(x); ∫xⁿ dx = xⁿ⁺¹/(n + 1) + C; ∫ₐᵇ f dx = F(b) − F(a).",
-      "finish": "Matematik analiz asoslarini yakunladingiz! Keyingi modulda Milliy sertifikat uslubidagi aralash mashqlarga o‘tamiz.",
+      "finish": "Tabriklaymiz! Matematik analiz asoslari yakunlandi. Endi siz hosila, ekstremum va integral tushunchalarini bilasiz.",
       "checks": [
         {
           "text": "f(x) = 2x funksiyaning antiderivativi qaysi?",
@@ -324,7 +324,7 @@
           "text": "F(x) antiderivativ bo‘lishi uchun qanday shart bajariladi?",
           "options": ["F′(x) = f(x)", "F(x) = f′(x)", "F(x) = f(x)"],
           "correctIndex": 0,
-          "explanation": "Antiderivativning hosilasi berilgan funksiyaga teng.",
+          "explanation": "Antiderivativning hosilasi berilgan funksiyaga teng bo‘lishi kerak.",
           "checkpoint": "retrieval"
         },
         {
