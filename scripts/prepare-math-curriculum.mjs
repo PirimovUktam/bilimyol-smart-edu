@@ -89,6 +89,17 @@ const MODULES = {
       'content/math/published-module-07.json', 'content/math/published-module-08.json',
       'content/math/published-module-09.json'],
   },
+  11: {
+    curriculum: 'content/math/module-11.json',
+    published: 'content/math/published-module-11.json',
+    migration: 'supabase/migrations/20261214111000_math_curriculum_module_11.sql',
+    tag: 'm11',
+    prior: ['content/math/published.json', 'content/math/published-module-02.json',
+      'content/math/published-module-03.json', 'content/math/published-module-04.json',
+      'content/math/published-module-05.json', 'content/math/published-module-06.json',
+      'content/math/published-module-07.json', 'content/math/published-module-08.json',
+      'content/math/published-module-09.json', 'content/math/published-module-10.json'],
+  },
 };
 const moduleArg = process.argv.find((arg) => arg.startsWith('--module='));
 const currentModule = MODULES[moduleArg ? Number(moduleArg.slice('--module='.length)) : 1];
