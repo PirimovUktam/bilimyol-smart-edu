@@ -1,0 +1,341 @@
+{
+  "courseId": "course_math_01",
+  "roadmapOrderStart": 92,
+  "skills": [
+    {
+      "id": "skill_math_powers",
+      "name": "Daraja",
+      "code": "MATH_POW",
+      "description": "Darajaning ma’nosi va daraja xossalari.",
+      "order": 3,
+      "icon": "calculator"
+    },
+    {
+      "id": "skill_math_roots",
+      "name": "Kvadrat ildiz",
+      "code": "MATH_SQRT",
+      "description": "Kvadrat ildizning ma’nosi va oddiy hisoblashlar.",
+      "order": 4,
+      "icon": "calculator"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson_math_order_ops_01",
+      "node": "node_math_order_ops",
+      "skill": "skill_math_algebra",
+      "title": "Amallar tartibi va qavslar",
+      "summary": "Qavslar, daraja, ko‘paytirish va qo‘shish tartibini saqlash.",
+      "minutes": 9,
+      "hook": "3 + 4 × 2 nechaga teng: 11 yoki 14? Qavslar va amallar tartibi bir xil yozuvni hamma bir xil o‘qishini ta’minlaydi.",
+      "rule": "Tartib: 1) qavslar, 2) daraja va ildiz, 3) ko‘paytirish va bo‘lish (chapdan o‘ngga), 4) qo‘shish va ayirish (chapdan o‘ngga).",
+      "example": "3 + 4 × 2 = 3 + 8 = 11. (3 + 4) × 2 = 7 × 2 = 14. Qavs tartibni o‘zgartiradi.",
+      "guided": "Ichki qavsdan boshlang: 2 × (3 + (4 − 1)) = 2 × (3 + 3) = 12. Xato ko‘p uchraydigan joy: avval qo‘shib, keyin ko‘paytirish.",
+      "recall": "Qavs birinchi, keyin daraja, keyin ko‘paytirish-bo‘lish, oxirida qo‘shish-ayirish.",
+      "finish": "Amallar tartibini o‘zlashtirdingiz. Keyingi darsda darajani o‘rganamiz.",
+      "checks": [
+        {
+          "text": "5 + 3 × 4 = ?",
+          "options": ["17", "32", "20"],
+          "correctIndex": 0,
+          "explanation": "Avval ko‘paytirish: 3 × 4 = 12, keyin 5 + 12 = 17.",
+          "checkpoint": "application",
+          "verify": "n(answer) === 5 + 3 * 4"
+        },
+        {
+          "text": "(5 + 3) × 4 = ?",
+          "options": ["32", "17", "23"],
+          "correctIndex": 0,
+          "explanation": "Qavs birinchi: 5 + 3 = 8, keyin 8 × 4 = 32.",
+          "checkpoint": "application",
+          "verify": "n(answer) === (5 + 3) * 4"
+        },
+        {
+          "text": "20 − 12 ÷ 4 = ?",
+          "options": ["17", "2", "8"],
+          "correctIndex": 0,
+          "explanation": "Avval bo‘lish: 12 ÷ 4 = 3, keyin 20 − 3 = 17.",
+          "checkpoint": "application",
+          "verify": "n(answer) === 20 - 12 / 4"
+        },
+        {
+          "text": "Qaysi amal qo‘shishdan oldin bajariladi?",
+          "options": ["Ko‘paytirish", "Qo‘shish", "Ikkalasi bir vaqtda"],
+          "correctIndex": 0,
+          "explanation": "Ko‘paytirish va bo‘lish qo‘shish-ayirishdan oldin bajariladi.",
+          "checkpoint": "retrieval"
+        },
+        {
+          "text": "Qavs ichidagi amallar qachon bajariladi?",
+          "options": ["Eng birinchi", "Eng oxirgi", "Tartib muhim emas"],
+          "correctIndex": 0,
+          "explanation": "Qavs eng ichkaridan boshlab birinchi bajariladi.",
+          "checkpoint": "retrieval"
+        }
+      ]
+    },
+    {
+      "id": "lesson_math_powers_01",
+      "node": "node_math_powers",
+      "skill": "skill_math_powers",
+      "title": "Daraja va uning ma’nosi",
+      "summary": "Takroriy ko‘paytirishni daraja sifatida yozish va hisoblash.",
+      "minutes": 9,
+      "hook": "Bir varaqni 10 marta ikkiga buklasangiz nechta qatlam bo‘ladi? Har buklash sonni 2 ga ko‘paytiradi: 2¹⁰. Daraja takroriy ko‘paytirishni qisqa yozadi.",
+      "rule": "aⁿ = a × a × ... × a (n marta), a⁰ = 1 (a ≠ 0), a¹ = a. a — asos, n — ko‘rsatkich.",
+      "example": "2⁵ = 2 × 2 × 2 × 2 × 2 = 32. 3² = 9, 3³ = 27, 10⁴ = 10 000.",
+      "guided": "Darajani hisoblashda asosni ketma-ket ko‘paytirib boramiz: 2⁴ → 2 × 2 = 4, 4 × 2 = 8, 8 × 2 = 16. Xato: 2⁴ ni 2 × 4 = 8 deb hisoblash.",
+      "recall": "Daraja takroriy ko‘paytirish. a⁰ = 1 (a ≠ 0), a¹ = a.",
+      "finish": "Darajani hisoblashni o‘rgandingiz. Keyingi dars uning xossalari.",
+      "checks": [
+        {
+          "text": "2⁴ = ?",
+          "options": ["16", "8", "24"],
+          "correctIndex": 0,
+          "explanation": "2 × 2 × 2 × 2 = 16.",
+          "checkpoint": "application",
+          "verify": "n(answer) === 2 ** 4"
+        },
+        {
+          "text": "5³ = ?",
+          "options": ["125", "15", "25"],
+          "correctIndex": 0,
+          "explanation": "5 × 5 × 5 = 125.",
+          "checkpoint": "application",
+          "verify": "n(answer) === 5 ** 3"
+        },
+        {
+          "text": "10² + 10¹ = ?",
+          "options": ["110", "100", "20"],
+          "correctIndex": 0,
+          "explanation": "10² = 100, 10¹ = 10, jami 110.",
+          "checkpoint": "application",
+          "verify": "n(answer) === 10 ** 2 + 10"
+        },
+        {
+          "text": "a⁰ (a ≠ 0) nimaga teng?",
+          "options": ["1", "0", "a"],
+          "correctIndex": 0,
+          "explanation": "Har qanday noldan farqli sonning nolinchi darajasi 1 ga teng.",
+          "checkpoint": "retrieval"
+        },
+        {
+          "text": "3⁴ yozuvida 4 nimani bildiradi?",
+          "options": ["3 ni 4 marta ko‘paytirish", "3 ni 4 ga qo‘shish", "4 ni 3 marta ko‘paytirish"],
+          "correctIndex": 0,
+          "explanation": "Ko‘rsatkich asosni necha marta takroriy ko‘paytirishni bildiradi.",
+          "checkpoint": "retrieval"
+        }
+      ]
+    },
+    {
+      "id": "lesson_math_power_rules_01",
+      "node": "node_math_power_rules",
+      "skill": "skill_math_powers",
+      "title": "Daraja xossalari",
+      "summary": "Ko‘paytirish, bo‘lish va daraja ustida daraja qoidalari.",
+      "minutes": 9,
+      "hook": "2³ × 2² = 8 × 4 = 32 = 2⁵. Darajalarni ko‘paytirganda ko‘rsatkichlar qo‘shiladi. Bu tasodif emas, qoida.",
+      "rule": "aᵐ × aⁿ = aᵐ⁺ⁿ, aᵐ ÷ aⁿ = aᵐ⁻ⁿ (a ≠ 0), (aᵐ)ⁿ = aᵐⁿ, (ab)ⁿ = aⁿbⁿ.",
+      "example": "2³ × 2² = 2⁵ = 32. (3²)³ = 3⁶ = 729. 5⁴ ÷ 5² = 5² = 25.",
+      "guided": "Xossalarni bir xil asosda qo‘llang: 3⁵ × 3 ÷ 3² = 3⁵⁺¹⁻² = 3⁴ = 81. Asoslar har xil bo‘lsa qoida ishlamaydi: 2³ × 5² ni soddalashtirib bo‘lmaydi.",
+      "recall": "Ko‘paytirishda ko‘rsatkich qo‘shiladi, bo‘lishda ayiriladi, daraja ustida daraja ko‘paytiriladi.",
+      "finish": "Daraja xossalarini qo‘lladingiz. Keyingi dars kvadrat ildiz.",
+      "checks": [
+        {
+          "text": "2³ × 2² = ?",
+          "options": ["32", "64", "12"],
+          "correctIndex": 0,
+          "explanation": "2³⁺² = 2⁵ = 32.",
+          "checkpoint": "application",
+          "verify": "n(answer) === 2 ** 3 * 2 ** 2"
+        },
+        {
+          "text": "5⁴ ÷ 5² = ?",
+          "options": ["25", "5", "10"],
+          "correctIndex": 0,
+          "explanation": "5⁴⁻² = 5² = 25.",
+          "checkpoint": "application",
+          "verify": "n(answer) === 5 ** 4 / 5 ** 2"
+        },
+        {
+          "text": "(3²)³ = ?",
+          "options": ["3⁶", "3⁵", "9⁶"],
+          "correctIndex": 0,
+          "explanation": "Daraja ustida daraja: ko‘rsatkichlar ko‘paytiriladi: 3²ˣ³ = 3⁶.",
+          "checkpoint": "application"
+        },
+        {
+          "text": "aᵐ × aⁿ da ko‘rsatkichlar bilan nima qilinadi?",
+          "options": ["Qo‘shiladi", "Ko‘paytiriladi", "Ayiriladi"],
+          "correctIndex": 0,
+          "explanation": "Bir xil asosli darajalar ko‘paytirilganda ko‘rsatkichlar qo‘shiladi.",
+          "checkpoint": "retrieval"
+        },
+        {
+          "text": "aᵐ ÷ aⁿ (a ≠ 0) qanday yoziladi?",
+          "options": ["aᵐ⁻ⁿ", "aᵐⁿ", "aⁿ⁻ᵐ"],
+          "correctIndex": 0,
+          "explanation": "Bo‘lishda ko‘rsatkichlar ayiriladi: aᵐ⁻ⁿ.",
+          "checkpoint": "retrieval"
+        }
+      ]
+    },
+    {
+      "id": "lesson_math_square_root_01",
+      "node": "node_math_square_root",
+      "skill": "skill_math_roots",
+      "title": "Kvadrat ildiz",
+      "summary": "Kvadrat ildizning ma’nosi va oddiy sonlardan ildiz chiqarish.",
+      "minutes": 9,
+      "hook": "Kvadrat shaklidagi bog‘ning maydoni 49 m². Tomoni necha metr? 7 × 7 = 49, demak 7 m. Kvadrat ildiz darajaning teskarisi.",
+      "rule": "√a = b, agar b ≥ 0 va b² = a. Ildiz ostida faqat a ≥ 0 bo‘ladi. √(ab) = √a × √b.",
+      "example": "√64 = 8, chunki 8² = 64. √144 = 12. √2 ≈ 1,41.",
+      "guided": "Ildizni topishda «qaysi sonning kvadrati bu son?» deb so‘rang: √81 → 9² = 81, demak 9. Xato: √(a + b) ni √a + √b deb yozish; √(9 + 16) = 5, lekin 3 + 4 = 7.",
+      "recall": "Kvadrat ildiz darajaning teskarisi. b² = a va b ≥ 0 bo‘lsa, √a = b.",
+      "finish": "Kvadrat ildizni o‘rgandingiz. Keyingi darsda ko‘phadlarga o‘tamiz.",
+      "checks": [
+        {
+          "text": "√81 = ?",
+          "options": ["9", "8", "81"],
+          "correctIndex": 0,
+          "explanation": "9² = 81, demak √81 = 9.",
+          "checkpoint": "application",
+          "verify": "n(answer) === Math.sqrt(81)"
+        },
+        {
+          "text": "√144 = ?",
+          "options": ["12", "14", "72"],
+          "correctIndex": 0,
+          "explanation": "12² = 144, demak √144 = 12.",
+          "checkpoint": "application",
+          "verify": "n(answer) === Math.sqrt(144)"
+        },
+        {
+          "text": "√(36 × 4) = ?",
+          "options": ["12", "72", "6"],
+          "correctIndex": 0,
+          "explanation": "36 × 4 = 144, √144 = 12.",
+          "checkpoint": "application",
+          "verify": "n(answer) === Math.sqrt(36 * 4)"
+        },
+        {
+          "text": "Kvadrat ildiz qaysi amalning teskarisi?",
+          "options": ["Daraja", "Ko‘paytirish", "Qo‘shish"],
+          "correctIndex": 0,
+          "explanation": "Kvadratga ko‘tarish va kvadrat ildiz o‘zaro teskari amallar.",
+          "checkpoint": "retrieval"
+        },
+        {
+          "text": "√0 nimaga teng?",
+          "options": ["0", "1", "Aniqlanmagan"],
+          "correctIndex": 0,
+          "explanation": "0² = 0, demak √0 = 0.",
+          "checkpoint": "retrieval"
+        }
+      ]
+    },
+    {
+      "id": "lesson_math_polynomial_add_01",
+      "node": "node_math_polynomial_add",
+      "skill": "skill_math_algebra",
+      "title": "Ko‘phadlar: qo‘shish va ayirish",
+      "summary": "O‘xshash hadlarni birlashtirish va qavslarni ishora bilan ochish.",
+      "minutes": 9,
+      "hook": "3x + 2x = 5x, lekin 3x + 2y ni birlashtirib bo‘lmaydi. Ko‘phad hadlardan iborat, har hadning o‘z harf qismi bor.",
+      "rule": "Ko‘phad — hadlar yig‘indisi. Faqat o‘xshash hadlar (bir xil harf qismi) qo‘shiladi. Qavs oldida minus bo‘lsa, ichidagi barcha hadlar ishorasi o‘zgaradi: a − (b + c) = a − b − c.",
+      "example": "(3x + 5) + (2x − 3) = 5x + 2. (3x + 5) − (2x − 3) = 3x + 5 − 2x + 3 = x + 8.",
+      "guided": "Avval qavsni oching, keyin o‘xshash hadlarni guruhlang: (5x − 2) − (2x + 3) = 5x − 2 − 2x − 3 = 3x − 5. Minus qavs ichidagi har bir hadga tegishini unutmang.",
+      "recall": "O‘xshash hadlar bir xil harf qismiga ega. Qavs oldidagi minus ichkaridagi ishoralarni o‘zgartiradi.",
+      "finish": "Ko‘phadlarni qo‘shish va ayirishni o‘rgandingiz. Keyingi dars qavslarni ko‘paytirish.",
+      "checks": [
+        {
+          "text": "(2x + 4) + (3x + 1) = ?",
+          "options": ["5x + 5", "5x + 3", "6x + 4"],
+          "correctIndex": 0,
+          "explanation": "2x + 3x = 5x, 4 + 1 = 5, natija 5x + 5.",
+          "checkpoint": "application"
+        },
+        {
+          "text": "(5x − 2) − (2x + 3) = ?",
+          "options": ["3x − 5", "3x + 1", "7x + 1"],
+          "correctIndex": 0,
+          "explanation": "Qavsni ochamiz: 5x − 2 − 2x − 3 = 3x − 5.",
+          "checkpoint": "application"
+        },
+        {
+          "text": "4a + 3b − 2a + b = ?",
+          "options": ["2a + 4b", "2a + 2b", "6a + 4b"],
+          "correctIndex": 0,
+          "explanation": "4a − 2a = 2a, 3b + b = 4b, natija 2a + 4b.",
+          "checkpoint": "application"
+        },
+        {
+          "text": "Qavs oldida minus bo‘lsa nima bo‘ladi?",
+          "options": ["Ichidagi hadlar ishorasi o‘zgaradi", "Hech narsa", "Faqat birinchi had o‘zgaradi"],
+          "correctIndex": 0,
+          "explanation": "Minus qavs ichidagi har bir had ishorasini qarama-qarshisiga o‘zgartiradi.",
+          "checkpoint": "retrieval"
+        },
+        {
+          "text": "Qaysi hadlar o‘xshash hisoblanadi?",
+          "options": ["Bir xil harf qismiga ega hadlar", "Bir xil ishoraga ega hadlar", "Barcha hadlar"],
+          "correctIndex": 0,
+          "explanation": "O‘xshash hadlar faqat koeffitsiyenti bilan farq qiladi, harf qismi bir xil bo‘ladi.",
+          "checkpoint": "retrieval"
+        }
+      ]
+    },
+    {
+      "id": "lesson_math_polynomial_mul_01",
+      "node": "node_math_polynomial_mul",
+      "skill": "skill_math_algebra",
+      "title": "Qavslarni ochish",
+      "summary": "Taqsimot qonuni va ikki qavsni ko‘paytirish.",
+      "minutes": 9,
+      "hook": "4(x + 2) = 4x + 8. Qavsni ochish ko‘paytirishning taqsimot qonuni: a(b + c) = ab + ac.",
+      "rule": "a(b + c) = ab + ac. (a + b)(c + d) = ac + ad + bc + bd. Minusni unutmang: −2(x − 3) = −2x + 6.",
+      "example": "(x + 2)(x + 3) = x² + 3x + 2x + 6 = x² + 5x + 6.",
+      "guided": "Har bir hadni har bir hadga ko‘paytiring: (x + 4)(x − 2) = x² − 2x + 4x − 8 = x² + 2x − 8. Xato: faqat birinchi hadlarni ko‘paytirish.",
+      "recall": "Qavsni ochishda tashqaridagi son har bir hadga ko‘paytiriladi. Ikki qavsda har had har bir had bilan ko‘paytiriladi.",
+      "finish": "Qavslarni ochishni o‘rgandingiz. Keyingi modulda tenglamalar sistemasi va funksiyalarga o‘tamiz.",
+      "checks": [
+        {
+          "text": "4(x + 2) = ?",
+          "options": ["4x + 8", "4x + 2", "4x + 6"],
+          "correctIndex": 0,
+          "explanation": "4 ni har bir hadga ko‘paytiramiz: 4x + 8.",
+          "checkpoint": "application"
+        },
+        {
+          "text": "−2(x − 3) = ?",
+          "options": ["−2x + 6", "−2x − 6", "−2x − 3"],
+          "correctIndex": 0,
+          "explanation": "−2 × x = −2x, −2 × (−3) = +6, natija −2x + 6.",
+          "checkpoint": "application"
+        },
+        {
+          "text": "(x + 2)(x + 3) = ?",
+          "options": ["x² + 5x + 6", "x² + 6", "x² + 5x + 5"],
+          "correctIndex": 0,
+          "explanation": "x² + 3x + 2x + 6 = x² + 5x + 6.",
+          "checkpoint": "application"
+        },
+        {
+          "text": "a(b + c) qanday ochiladi?",
+          "options": ["ab + ac", "ab + c", "a + bc"],
+          "correctIndex": 0,
+          "explanation": "Taqsimot qonuni: a har bir hadga ko‘paytiriladi.",
+          "checkpoint": "retrieval"
+        },
+        {
+          "text": "−3(2x − 1) = ?",
+          "options": ["−6x + 3", "−6x − 3", "6x − 3"],
+          "correctIndex": 0,
+          "explanation": "−3 × 2x = −6x, −3 × (−1) = +3, natija −6x + 3.",
+          "checkpoint": "retrieval"
+        }
+      ]
+    }
+  ]
+}

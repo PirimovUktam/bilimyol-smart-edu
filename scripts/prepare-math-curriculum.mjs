@@ -2,19 +2,39 @@ import assert from 'node:assert/strict';
 import { readFileSync, writeFileSync } from 'node:fs';
 
 const file = (path) => new URL('../' + path, import.meta.url);
-const module2 = process.argv.includes('--module-2');
-const curriculum = JSON.parse(readFileSync(file(module2 ? 'content/math/module-02.json' : 'content/math/curriculum.json'), 'utf8'));
-const publishedPath = module2 ? 'content/math/published-module-02.json' : 'content/math/published.json';
-const migrationPath = module2
-  ? 'supabase/migrations/20261213223000_math_curriculum_module_02.sql'
-  : 'supabase/migrations/20261212190133_math_curriculum_module_01.sql';
-const moduleTag = module2 ? 'm2' : 'm1';
+const MODULES = {
+  1: {
+    curriculum: 'content/math/curriculum.json',
+    published: 'content/math/published.json',
+    migration: 'supabase/migrations/20261212190133_math_curriculum_module_01.sql',
+    tag: 'm1',
+    prior: [],
+  },
+  2: {
+    curriculum: 'content/math/module-02.json',
+    published: 'content/math/published-module-02.json',
+    migration: 'supabase/migrations/20261213223000_math_curriculum_module_02.sql',
+    tag: 'm2',
+    prior: ['content/math/published.json'],
+  },
+  3: {
+    curriculum: 'content/math/module-03.json',
+    published: 'content/math/published-module-03.json',
+    migration: 'supabase/migrations/20261213234000_math_curriculum_module_03.sql',
+    tag: 'm3',
+    prior: ['content/math/published.json', 'content/math/published-module-02.json'],
+  },
+};
+const moduleArg = process.argv.find((arg) => arg.startsWith('--module='));
+const currentModule = MODULES[moduleArg ? Number(moduleArg.slice('--module='.length)) : 1];
+assert(currentModule, 'unknown module: ' + moduleArg);
+const curriculum = JSON.parse(readFileSync(file(currentModule.curriculum), 'utf8'));
+const publishedPath = currentModule.published;
+const migrationPath = currentModule.migration;
+const moduleTag = currentModule.tag;
 const checking = process.argv.includes('--check');
 const courseId = curriculum.courseId;
-const existingSkillIds = new Set(module2
-  ? ['skill_math_addition', 'skill_math_multiplication', 'skill_math_numbers',
-    'skill_math_fractions', 'skill_math_algebra']
-  : ['skill_math_addition', 'skill_math_multiplication']);
+const existingSkillIds = new Set(['skill_math_addition', 'skill_math_multiplication', 'skill_math_algebra']);
 const skillIds = new Set(curriculum.skills.map((skill) => skill.id));
 
 function output(path, text) {
@@ -93,9 +113,8 @@ const newNodes = roadmap.map((node) => node.id);
 const pilotNodeIds = ['node_math_addition', 'node_math_multiplication', 'node_math_expressions',
   'node_math_eq', 'node_math_func', 'node_math_graphs', 'node_math_alg'];
 // Each module migration redefines the objectives view, so every earlier module's nodes must stay listed.
-const priorNodeIds = module2
-  ? [...pilotNodeIds, ...JSON.parse(readFileSync(file('content/math/published.json'), 'utf8')).roadmap.map((node) => node.id)]
-  : pilotNodeIds;
+const priorNodeIds = [...pilotNodeIds, ...currentModule.prior.flatMap((path) =>
+  JSON.parse(readFileSync(file(path), 'utf8')).roadmap.map((node) => node.id))];
 const objectiveNodeIds = [...priorNodeIds, ...newNodes];
 
 const jsonRows = (rows) => rows.map((row) => '    ' + JSON.stringify(row)).join(',\n');
