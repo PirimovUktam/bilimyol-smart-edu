@@ -100,3 +100,18 @@ Natija: sayt birinchi tashrifdan keyin offline (yoki juda sekin internetda) qobi
 3. To'lov integratsiyasi (Payme/Click/Uzum) + obunani bekor qilish sahifasi.
 4. O'qituvchi/maktab paneli va Excel eksport.
 5. FAQ/yordam markazi va 2FA.
+
+## 6-bosqich: tavsiya qilingan keyingi qadamlar (2026-12-12)
+
+Bajarildi:
+
+- katex lazy yuklanadi. Formula komponendi FormulaView.ga köçirildi va endi bundle'dan alohida chunk (gzip ~78 kB) bölib ajraladi: formula yöq darslarda u umuman yuklanmaydi.
+- Kontrast auditi. Light rejimda path rangi #077590 ga töqaytirildi (canvas ustida 4.94, sand ustida 4.62). ThemeContrast testi ikkala tematadagi barça tekst juftliklarini 4.5:1 dan, UI chegarasini 3:1 dan past tushirmaydi.
+- Yordam markazi (/help). 9 ta savol-javob uz va ru tillarida, profil sahifasidagi tugma orqali ochiladi. Javoblar faqat mavjud funksiyalar asosida yozilgan.
+- Admin panelida CSV eksport. Darslar va savollar röyxati bitta tugma bilan yuklab olinadi (core/utils/csv, BOM bilan, Excel tögri oçishi uçun).
+
+Bajarilmadi, chunki tashqi shartlar kerak:
+
+- Payme/Click/Uzum integratsiyasi va obunani bekor qilish sahifasi: merchant akkaunti, imzolangan kalitlar va test tranzaksiyalari talab qilinadi. Sinab bolmaydigan to'lov kodini yozish xavfli.
+- 2FA: Supabase MFA ni production loyihada yoqish dashboard ruxsatini talab qiladi.
+- O'qituvchi va maktab paneli: rol sxemasida hozir faqat student va admin bor; teacher roli uchun migratsiya va alohida UI kerak.

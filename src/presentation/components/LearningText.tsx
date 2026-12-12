@@ -1,23 +1,7 @@
-import { Fragment } from 'react';
-import katex from 'katex';
+import { Fragment, lazy, Suspense } from 'react';
 
-export function Formula({ source, display = false }: { source: string; display?: boolean }) {
-  const className = display ? 'block max-w-full overflow-x-auto py-2 text-center' : 'inline-block max-w-full align-middle';
-  if (source.length > 2000) return <code className={className}>{source}</code>;
-  try {
-    const html = katex.renderToString(source, {
-      output: 'mathml',
-      displayMode: display,
-      trust: false,
-      strict: 'ignore',
-      maxExpand: 150,
-      maxSize: 16,
-    });
-    return <span className={className} dangerouslySetInnerHTML={{ __html: html }} />;
-  } catch {
-    return <code className={className}>{source}</code>;
-  }
-}
+// katex (~300 kB) loads only when a lesson actually renders a formula.
+const Formula = lazy(() => import('./FormulaView'));
 
 const markup = /(```[^\n`]*\r?\n[\s\S]*?```|\$\$[\s\S]+?\$\$|\$[^\n$]+\$|`[^\n`]+`)/g;
 
@@ -36,8 +20,22 @@ export function LearningText({ text }: { text: string }) {
             </div>
           );
         }
-        if (part.startsWith('$$')) return <Formula key={index} source={part.slice(2, -2)} display />;
-        if (part.startsWith('$')) return <Formula key={index} source={part.slice(1, -1)} />;
+        if (part.startsWith('$$')) {
+          const source = part.slice(2, -2);
+          return (
+            <Suspense key={index} fallback={<code className="block max-w-full overflow-x-auto py-2 text-center">{source}</code>}>
+              <Formula source={source} display />
+            </Suspense>
+          );
+        }
+        if (part.startsWith('$')) {
+          const source = part.slice(1, -1);
+          return (
+            <Suspense key={index} fallback={<code className="inline-block max-w-full align-middle">{source}</code>}>
+              <Formula source={source} />
+            </Suspense>
+          );
+        }
         return <code key={index} className="rounded bg-sand px-1.5 py-0.5 text-brand-dark">{part.slice(1, -1)}</code>;
       })}
     </div>

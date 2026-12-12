@@ -16,6 +16,7 @@ import {
   Eye,
   EyeOff,
   Check,
+  Download,
 } from 'lucide-react';
 import { Button } from '../../presentation/components/Button';
 import { Modal } from '../../presentation/components/Modal';
@@ -29,6 +30,7 @@ import {
 } from '../../data/services/AdminContentService';
 import { Course } from '../../domain/entities/Course';
 import { Skill } from '../../domain/entities/Skill';
+import { downloadCsv } from '@/core/utils/csv';
 
 type AdminTab = 'courses' | 'skills' | 'lessons' | 'questions';
 type ListedLesson = Omit<AdminLessonRecord, 'steps' | 'reinforcementExercise'>;
@@ -129,6 +131,16 @@ export const AdminDashboardView: React.FC = () => {
   });
 
   const refresh = () => setReload((value) => value + 1);
+  // shortcut: exports the currently loaded page only; fetch all pages when admins need full dumps.
+  const exportLessons = () => downloadCsv(`lessons-${selectedCourseFilter}.csv`, [
+    ['id', 'title', 'summary', 'minutes', 'published', 'archived'],
+    ...lessons.map((l) => [l.id, l.title, l.summary, l.estimatedMinutes, l.isPublished, l.isArchived]),
+  ]);
+  const exportQuestions = () => downloadCsv(`questions-${selectedCourseFilter}.csv`, [
+    ['id', 'skill', 'difficulty', 'placement', 'text', 'options', 'correctIndex', 'explanation'],
+    ...questions.map((q) => [q.id, q.skillId, q.difficulty, q.isPlacement ?? false, q.text,
+      q.options.join(' | '), q.correctIndex ?? '', q.explanation ?? '']),
+  ]);
   const chooseCourse = (id: string) => {
     setSelectedCourseFilter(id);
     setSelectedSkillFilter('');
@@ -636,6 +648,11 @@ export const AdminDashboardView: React.FC = () => {
               </select>
             </div>
 
+            <div className="flex items-center gap-2">
+            <Button variant="outline" size="sm" onClick={exportLessons} disabled={!lessons.length} className="gap-1.5">
+              <Download className="w-4 h-4" />
+              <span>{t('admin.exportCsv')}</span>
+            </Button>
             <Button
               variant="primary"
               size="sm"
@@ -657,6 +674,7 @@ export const AdminDashboardView: React.FC = () => {
               <PlusCircle className="w-4 h-4" />
               <span>{t('admin.addLesson')}</span>
             </Button>
+            </div>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -771,6 +789,11 @@ export const AdminDashboardView: React.FC = () => {
               </div>
             </div>
 
+            <div className="flex items-center gap-2">
+            <Button variant="outline" size="sm" onClick={exportQuestions} disabled={!questions.length} className="gap-1.5">
+              <Download className="w-4 h-4" />
+              <span>{t('admin.exportCsv')}</span>
+            </Button>
             <Button
               variant="primary"
               size="sm"
@@ -797,6 +820,7 @@ export const AdminDashboardView: React.FC = () => {
               <PlusCircle className="w-4 h-4" />
               <span>{t('admin.addQuestion')}</span>
             </Button>
+            </div>
           </div>
 
           <div className="space-y-3">

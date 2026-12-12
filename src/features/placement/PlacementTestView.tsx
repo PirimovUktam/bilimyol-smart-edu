@@ -8,7 +8,7 @@ import { readApprovedLessonMedia } from '@/domain/entities/LessonMedia';
 import { Badge } from '@/presentation/components/Badge';
 import { Button } from '@/presentation/components/Button';
 import { Card } from '@/presentation/components/Card';
-import { Formula } from '@/presentation/components/LearningText';
+import { Formula } from '@/presentation/components/FormulaView';
 import { Modal } from '@/presentation/components/Modal';
 import { PageHeader } from '@/presentation/components/PageHeader';
 import { Progress } from '@/presentation/components/Progress';
