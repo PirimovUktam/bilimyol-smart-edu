@@ -1,0 +1,159 @@
+import assert from 'node:assert/strict';
+import { readFileSync, writeFileSync } from 'node:fs';
+
+const file = (path) => new URL('../' + path, import.meta.url);
+const curriculum = JSON.parse(readFileSync(file('content/math/curriculum.json'), 'utf8'));
+const checking = process.argv.includes('--check');
+const courseId = curriculum.courseId;
+const migrationPath = 'supabase/migrations/20261212190133_math_curriculum_module_01.sql';
+const existingSkillIds = new Set(['skill_math_addition', 'skill_math_multiplication']);
+const skillIds = new Set(curriculum.skills.map((skill) => skill.id));
+
+function output(path, text) {
+  if (checking) assert.equal(readFileSync(file(path), 'utf8').replaceAll('\r\n', '\n'), text, path);
+  else writeFileSync(file(path), text);
+}
+
+const n = (value) => Number(String(value).replace(',', '.'));
+
+assert.equal(curriculum.lessons.length, 6);
+assert.equal(new Set(curriculum.lessons.map((lesson) => lesson.id)).size, 6);
+assert.equal(new Set(curriculum.lessons.map((lesson) => lesson.node)).size, 6);
+
+const lessons = curriculum.lessons.map((lesson) => {
+  const { id, node, skill: skillId, title, summary, minutes } = lesson;
+  assert(skillIds.has(skillId) || existingSkillIds.has(skillId), id + ': unknown skill');
+  for (const field of ['hook', 'rule', 'example', 'guided', 'recall', 'finish']) {
+    assert.equal(typeof lesson[field], 'string', id + ': missing ' + field);
+    assert(lesson[field].length > 40, id + ': ' + field + ' is too short');
+  }
+  assert.equal(lesson.checks.length, 5, id + ': a mastery objective needs five checks');
+  const checkpoints = lesson.checks.map((check) => check.checkpoint).join(',');
+  assert.equal(checkpoints, 'application,application,application,retrieval,retrieval',
+    id + ': the first three checks apply the rule, the last two retrieve it');
+  const questionIds = lesson.checks.map((check, position) => 'q_pilot_' + id + '_' + (position + 1));
+  assert.equal(new Set(questionIds).size, 5);
+  lesson.checks.forEach((check, position) => {
+    assert(check.text.length > 3, id + ': check ' + (position + 1) + ' has no text');
+    assert.equal(new Set(check.options).size, check.options.length, id + ': duplicate option');
+    assert(Number.isInteger(check.correctIndex) && check.correctIndex >= 0
+      && check.correctIndex < check.options.length, id + ': correctIndex out of range');
+    assert(check.explanation.length > 10, id + ': check ' + (position + 1) + ' has no explanation');
+    if (check.verify) {
+      const verify = new Function('answer', 'n', 'return (' + check.verify + ');');
+      assert.equal(verify(check.options[check.correctIndex], n), true,
+        id + ': check ' + (position + 1) + ' verify failed: ' + check.verify);
+    }
+  });
+  const step = (stepNumber, type, suffix, stepTitle, content, extras = {}) => ({
+    id: id + '_m1_' + suffix, stepNumber, type, title: stepTitle, content, ...extras,
+  });
+  const question = (position) => {
+    const check = lesson.checks[position];
+    return {
+      id: questionIds[position], text: check.text, options: check.options,
+      correctIndex: check.correctIndex, explanation: check.explanation, difficulty: 'easy',
+    };
+  };
+  return {
+    id, node, courseId, skillId, title, summary, estimatedMinutes: minutes,
+    steps: [
+      step(1, 'concept', 'hook', 'Maqsad va tushuncha', lesson.hook),
+      step(2, 'concept', 'rule', 'Qoida', lesson.rule),
+      step(3, 'visual_example', 'example', 'Ishlangan misol', lesson.example),
+      ...lesson.checks.map((check, position) => step(4 + position, 'interactive_question', 'q' + (position + 1),
+        position < 3 ? 'Mustaqil mashq' : 'Eslab qo‘llang',
+        position < 3 ? 'Qoidadan foydalanib javobni tanlang.' : 'Qoidani xotiradan eslab, yangi misolda qo‘llang.',
+        { masteryCheckpoint: check.checkpoint, interactiveQuestion: question(position) })),
+      step(9, 'visual_example', 'guided', 'Birga mashq qilamiz', lesson.guided),
+      step(10, 'concept', 'recall', 'Qoidani eslang', lesson.recall),
+      step(11, 'concept', 'finish', 'Darsni yakunlash', lesson.finish),
+    ],
+  };
+});
+
+const orderStart = curriculum.roadmapOrderStart;
+assert(Number.isInteger(orderStart) && orderStart >= 80, 'the module must follow the pilot chain');
+const roadmap = lessons.map((lesson, index) => ({
+  id: lesson.node, courseId, skillId: lesson.skillId,
+  title: lesson.title, description: lesson.summary,
+  prerequisites: index ? [lessons[index - 1].node] : [],
+  targetLessonId: lesson.id, estimatedMinutes: lesson.estimatedMinutes,
+  order: orderStart + index, requiredScore: 80,
+}));
+const newNodes = roadmap.map((node) => node.id);
+const pilotNodeIds = ['node_math_addition', 'node_math_multiplication', 'node_math_expressions',
+  'node_math_eq', 'node_math_func', 'node_math_graphs', 'node_math_alg'];
+const objectiveNodeIds = [...pilotNodeIds, ...newNodes];
+
+const jsonRows = (rows) => rows.map((row) => '    ' + JSON.stringify(row)).join(',\n');
+output('content/math/published.json', '{\n  "lessons": [\n' + jsonRows(lessons)
+  + '\n  ],\n  "roadmap": [\n' + jsonRows(roadmap) + '\n  ]\n}\n');
+
+const q = (value) => "'" + value.replaceAll("'", "''") + "'";
+const j = (value) => q(JSON.stringify(value)) + '::jsonb';
+const tuples = (rows) => rows.map((row) => '  (' + row.join(', ') + ')').join(',\n');
+const skillRows = curriculum.skills.map((skill) => [q(skill.id), q(courseId), q(skill.name), q(skill.code),
+  q(skill.description), skill.order, q(skill.icon)]);
+const lessonRows = lessons.map((lesson) => [q(lesson.id), q(courseId), q(lesson.skillId), q(lesson.title),
+  q(lesson.summary), lesson.estimatedMinutes, j(lesson.steps), 'true', 'false']);
+const nodeRows = roadmap.map((node) => [q(node.id), q(courseId), q(node.skillId), q(node.title),
+  q(node.description), j(node.prerequisites), node.requiredScore, q(node.targetLessonId),
+  node.estimatedMinutes, node.order]);
+const objectiveIds = objectiveNodeIds.map((id, index) => (index ? '    ' : '') + q(id)).join(',\n');
+
+const migration = '-- Generated by scripts/prepare-math-curriculum.mjs.\nBEGIN;\n' + [
+  'INSERT INTO public.skills (id, course_id, name, code, description, order_index, icon_name)\nVALUES\n'
+    + tuples(skillRows)
+    + '\nON CONFLICT (id) DO UPDATE SET name = EXCLUDED.name, code = EXCLUDED.code,\n'
+    + '  description = EXCLUDED.description, order_index = EXCLUDED.order_index, icon_name = EXCLUDED.icon_name;',
+  'INSERT INTO public.lessons (id, course_id, skill_id, title, summary, estimated_minutes, steps, is_published, is_archived)\nVALUES\n'
+    + tuples(lessonRows)
+    + '\nON CONFLICT (id) DO UPDATE SET skill_id = EXCLUDED.skill_id, title = EXCLUDED.title,\n'
+    + '  summary = EXCLUDED.summary, estimated_minutes = EXCLUDED.estimated_minutes, steps = EXCLUDED.steps,\n'
+    + '  is_published = true, is_archived = false, updated_at = now()\n'
+    + "WHERE public.lessons.course_id = 'course_math_01';",
+  'INSERT INTO public.roadmap_nodes (id, course_id, skill_id, title, description, prerequisites, required_score, target_lesson_id, estimated_minutes, order_index)\nVALUES\n'
+    + tuples(nodeRows)
+    + '\nON CONFLICT (id) DO UPDATE SET skill_id = EXCLUDED.skill_id, title = EXCLUDED.title,\n'
+    + '  description = EXCLUDED.description, prerequisites = EXCLUDED.prerequisites, required_score = EXCLUDED.required_score,\n'
+    + '  target_lesson_id = EXCLUDED.target_lesson_id, estimated_minutes = EXCLUDED.estimated_minutes,\n'
+    + '  order_index = EXCLUDED.order_index, is_active = true\n'
+    + "WHERE public.roadmap_nodes.course_id = 'course_math_01';",
+  'CREATE OR REPLACE VIEW bilimyol_private.math_pilot_objectives AS\n'
+    + "SELECT n.*, n.id = 'node_math_alg' AS is_optional\n"
+    + 'FROM public.roadmap_nodes n\n'
+    + 'JOIN public.lessons l ON l.id = n.target_lesson_id AND l.course_id = n.course_id\n'
+    + "WHERE n.course_id = 'course_math_01' AND n.is_active AND NOT n.is_reinforcement\n"
+    + '  AND l.is_published AND NOT l.is_archived\n'
+    + '  AND n.id IN (\n' + objectiveIds + ');',
+  'REVOKE ALL ON bilimyol_private.math_pilot_objectives FROM PUBLIC, anon, authenticated;',
+  'DO $$\nBEGIN\n  IF (SELECT count(*) FROM bilimyol_private.math_pilot_objectives) <> '
+    + objectiveNodeIds.length + ' OR EXISTS (\n'
+    + '    SELECT 1 FROM bilimyol_private.math_pilot_objectives n\n'
+    + '    JOIN public.lessons l ON l.id = n.target_lesson_id\n'
+    + '    JOIN public.skills s ON s.id = n.skill_id\n'
+    + '    CROSS JOIN bilimyol_private.math_pilot_policy p\n'
+    + '    WHERE s.course_id <> n.course_id\n'
+    + '      OR n.skill_id <> l.skill_id\n'
+    + "      OR (n.id NOT IN ('node_math_addition', 'node_math_counting') AND jsonb_array_length(n.prerequisites) = 0)\n"
+    + '      OR EXISTS (\n'
+    + '        SELECT 1 FROM jsonb_array_elements_text(n.prerequisites) AS dep(id)\n'
+    + '        LEFT JOIN bilimyol_private.math_pilot_objectives parent ON parent.id = dep.id\n'
+    + '        WHERE parent.id IS NULL OR parent.order_index >= n.order_index OR parent.is_optional\n'
+    + '      )\n'
+    + '      OR (\n'
+    + '        SELECT count(DISTINCT item.question_id) < p.min_items OR count(DISTINCT item.checkpoint) < p.min_checkpoints\n'
+    + '        FROM bilimyol_private.math_pilot_items item WHERE item.lesson_id = l.id\n'
+    + '      )\n'
+    + '  ) OR EXISTS (\n'
+    + '    SELECT question_id FROM bilimyol_private.math_pilot_items GROUP BY question_id HAVING count(*) > 1\n'
+    + '  ) THEN\n'
+    + "    RAISE EXCEPTION 'Matematika o‘quv yo‘lining dars, bog‘liqlik yoki savol xaritasi noto‘g‘ri.';\n"
+    + '  END IF;\nEND;\n$$;',
+  'NOTIFY pgrst, \'reload schema\';',
+  'COMMIT;',
+].join('\n\n') + '\n';
+output(migrationPath, migration);
+console.log(lessons.length + ' lessons and ' + roadmap.length + ' roadmap nodes '
+  + (checking ? 'verified.' : 'generated.'));

@@ -35,8 +35,8 @@ BEGIN
   nodes := public.get_math_progression();
   PERFORM pg_temp.check_scenario(nodes->0->>'target_lesson_id' = 'lesson_math_starter'
     AND nodes->0->>'status' = 'available'
-    AND (SELECT count(*) FROM jsonb_array_elements(nodes) n WHERE n->>'status' <> 'locked') = 1,
-    'A: a fresh learner opens a single foundational objective');
+    AND (SELECT count(*) FROM jsonb_array_elements(nodes) n WHERE n->>'status' <> 'locked') = 2,
+    'A: a fresh learner opens only the foundational objectives');
   SELECT steps INTO lesson FROM public.learner_lessons WHERE id = 'lesson_math_starter';
   PERFORM pg_temp.check_scenario(lesson->0->>'type' = 'concept' AND lesson->1->>'type' = 'visual_example'
     AND lesson::TEXT !~ 'correctIndex|explanation'
@@ -118,7 +118,7 @@ BEGIN
   nodes := public.get_math_progression();
   PERFORM pg_temp.check_scenario(nodes->0->>'mastery_state' = 'mastered' AND nodes->0->>'correct' = '4'
     AND nodes->0->>'passed_checkpoints' = '2' AND nodes->1->>'status' = 'available'
-    AND (SELECT count(*) FROM jsonb_array_elements(nodes) n WHERE n->>'status' = 'locked') = 5
+    AND (SELECT count(*) FROM jsonb_array_elements(nodes) n WHERE n->>'status' = 'locked') = 10
     AND (SELECT NOT is_locked AND jsonb_array_length(steps) > 2 FROM public.learner_lessons WHERE id = 'lesson_math_foundation_02'),
     'E: four of five across two checkpoints unlocks only multiplication');
   award := public.complete_lesson('lesson_math_starter', 'course_math_01');
