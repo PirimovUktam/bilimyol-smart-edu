@@ -29,34 +29,34 @@
       "title": "Sanoq va natural sonlar",
       "summary": "Narsalarni sanash, sonlar qatori va har bir sonning o‘rnini tushunish.",
       "minutes": 8,
-      "hook": "Sanoq — bu har bir narsaga bittadan son moslash. 1, 2, 3, 4 … qatorida har bir son oldingisidan bitta katta. Bu sonlar natural sonlar deyiladi. Nol natural son emas: u «hech narsa yo‘q» degan holatni bildiradi.",
-      "rule": "Natural sonlar qatori 1 dan boshlanadi va cheksiz davom etadi: 1, 2, 3, 4, … Har bir sonning chap qo‘shnisi undan 1 kichik, o‘ng qo‘shnisi 1 katta.",
-      "example": "Rasmda 3 ta qator bor, har qatorda 4 tadan nuqta. Sanashning ikki yo‘li bor: 4 + 4 + 4 = 12 yoki 3 × 4 = 12. Guruhlab sanash tezroq va xatosizroq.",
-      "guided": "Ketma-ketlikdagi bo‘sh joyni topishda qo‘shnilarga qarang: 1, 2, 3, __, 5. Chapdagi 3 dan bir qadam o‘ngga yursangiz 4, undan keyin 5 keladi. Demak bo‘sh joyda 4 bor. Tekshirish: 4 + 1 = 5.",
-      "recall": "Natural sonlar 1 dan boshlanadi. Har bir son oldingisidan bitta katta. Guruhlab sanash xatoni kamaytiradi.",
-      "finish": "Sanoqni, sonlar qatorini va guruhlab sanashni qo‘lladingiz. Davom etishdan oldin xato qilgan savolingiz izohini qayta o‘qing.",
+      "hook": "Bozorda olmalarni sanayapsiz: birinchi olma, ikkinchi olma, uchinchi olma. Har bir narsaga bittadan son aytamiz, bu sonlar esa hech qachon tugamaydi. Qator qaysi sondan boshlanadi va nol nega unga kirmaydi? Bu savollarga sanoq va natural sonlar darsi javob beradi.",
+      "rule": "Natural sonlar — narsalarni sanashda ishlatiladigan sonlar: 1, 2, 3, 4, … Qator 1 dan boshlanadi va cheksiz davom etadi. Har bir sonning chap qo‘shnisi undan 1 kichik, o‘ng qo‘shnisi esa 1 katta. Nol natural son emas: u «hech narsa yo‘q» holatini bildiradi.",
+      "example": "Rasmda 3 ta qator bor, har qatorda 4 tadan nuqta. Birinchi yo‘l: 4 + 4 + 4 = 12. Ikkinchi yo‘l: 3 × 4 = 12, chunki 3 ta teng guruhda 4 tadan nuqta bor. Tekshirish: 12 ta nuqtani yana 3 qatorga bo‘lsak, har qatorda 12 ÷ 3 = 4 tadan chiqadi. Guruhlab sanash tezroq va xatosizroq.",
+      "guided": "Ketma-ketlikdagi bo‘sh joyni topishda qo‘shnilarga qarang: 1, 2, 3, __, 5. Chapdagi 3 dan bir qadam o‘ngga yursangiz 4, undan keyin 5 keladi, demak bo‘sh joyda 4 bor. Xato: bo‘sh joyni qo‘shni sonlar yig‘indisi deb hisoblash (3 + 5 = 8); aslida qatorda har qadam bittaga ortadi. Qo‘shimcha maslahat: topilgan sonni o‘ng qo‘shnisi bilan tekshiring: 4 + 1 = 5.",
+      "recall": "Natural sonlar 1 dan boshlanadi: 1, 2, 3, … Har bir son oldingisidan bitta katta. Guruhlab sanash (masalan, 3 × 4) xatoni kamaytiradi.",
+      "finish": "Sanoqni o‘rganib bo‘ldingiz; keyingi darsda raqamning o‘rniga qarab qiymati qanday o‘zgarishini ko‘ramiz.",
       "checks": [
         {
-          "text": "1, 2, 3, __, 5 ketma-ketligidagi bo‘sh joyga qaysi son tushadi?",
+          "text": "1, 2, 3, __, 5 ketma-ketligida bo‘sh joyga qaysi son tushadi?",
           "options": ["4", "6", "3"],
           "correctIndex": 0,
-          "explanation": "Har bir son oldingisidan 1 taga katta: 3 + 1 = 4, keyin 4 + 1 = 5.",
+          "explanation": "Har bir son oldingisidan 1 taga katta, shuning uchun bo‘sh joyda 3 + 1 = 4 turadi. Tekshirish: 4 + 1 = 5.",
           "checkpoint": "application",
           "verify": "n(answer) === 3 + 1"
         },
         {
-          "text": "Qaysi son eng kichik: 12, 7, 9?",
+          "text": "Qaysi son eng kichik: 12, 7 yoki 9?",
           "options": ["12", "7", "9"],
           "correctIndex": 1,
-          "explanation": "Sonlar qatorida 7 hammadan chapda turadi, shuning uchun u eng kichik.",
+          "explanation": "Sonlar qatorida kichik son chapda turadi: 7 < 9 < 12, demak eng kichigi 7.",
           "checkpoint": "application",
           "verify": "n(answer) === Math.min(12, 7, 9)"
         },
         {
-          "text": "Sanoqda 8 dan keyin qaysi son keladi?",
+          "text": "Sanoqda 8 dan keyingi son qaysi?",
           "options": ["9", "7", "10"],
           "correctIndex": 0,
-          "explanation": "Qatorda har bir son oldingisidan 1 katta: 8 + 1 = 9.",
+          "explanation": "Qatorda har bir son oldingisidan 1 katta, demak 8 + 1 = 9.",
           "checkpoint": "application",
           "verify": "n(answer) === 8 + 1"
         },
@@ -64,7 +64,7 @@
           "text": "Natural sonlar qatoridagi eng kichik son qaysi?",
           "options": ["0", "1", "2"],
           "correctIndex": 1,
-          "explanation": "Sanoq 1 dan boshlanadi. 0 «hech narsa yo‘q» degan holatni bildiradi, u natural son emas.",
+          "explanation": "Sanoq 1 dan boshlanadi: 1, 2, 3, … Nol «hech narsa yo‘q» holatini bildiradi, shuning uchun natural son emas.",
           "checkpoint": "retrieval",
           "verify": "n(answer) === 1"
         },
@@ -72,7 +72,7 @@
           "text": "Stol ustida 5 ta olma bor. Har biriga bittadan son aytildi. Jami nechta olma sanaldi?",
           "options": ["4", "5", "6"],
           "correctIndex": 1,
-          "explanation": "Har bir narsaga bitta son mos keladi, shuning uchun 5 ta olma 5 deyiladi.",
+          "explanation": "Sanoqda har bir narsaga bitta son mos keladi: 1, 2, 3, 4, 5. Demak 5 ta olma 5 deb sanaladi.",
           "checkpoint": "retrieval",
           "verify": "n(answer) === 5"
         }
@@ -85,32 +85,32 @@
       "title": "Xona qiymati va o‘nlik sanoq",
       "summary": "Raqamning o‘rniga qarab qiymati o‘n marta o‘zgarishini o‘rganish.",
       "minutes": 9,
-      "hook": "Bizda faqat 10 ta raqam bor: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9. Katta sonlarni yozish uchun raqamlar yonma-yon qo‘yiladi va har bir o‘rin o‘z qiymatiga ega bo‘ladi. Eng o‘ngdagi o‘rin birlar, undan chapdagi o‘nlar, keyingisi yuzlar xonasi.",
-      "rule": "Har bir xona o‘ng qo‘shnisidan 10 marta katta: 1 o‘nlik = 10 birlik, 1 yuzlik = 10 o‘nlik, 1 minglik = 10 yuzlik. Sonning qiymati = raqam × xona qiymati, hamma xonalar yig‘indisi.",
-      "example": "247 soni = 2 × 100 + 4 × 10 + 7 × 1 = 200 + 40 + 7. Bu yerda 2 yuzlikni, 4 o‘nlikni, 7 birlikni bildiradi. 305 sonida o‘nlar xonasida 0 turadi, ya’ni o‘nlik yo‘q: 3 × 100 + 0 × 10 + 5.",
-      "guided": "Raqamning xonasini aniqlash uchun o‘ngdan chapga sanang: birlar, o‘nlar, yuzlar. 247 da oxirgi 7 birlar, o‘rtadagi 4 o‘nlar, birinchi 2 yuzlar xonasida. Xato ko‘p bo‘ladigan joy: 2 ni «ikki» deb emas, «ikki yuz» deb o‘qish kerak.",
-      "recall": "Har bir xona o‘ng qo‘shnisidan 10 marta katta. Sonning qiymati xona qiymatlari yig‘indisidir.",
-      "finish": "Xona qiymatini o‘qish va yozishni mashq qildingiz. Keyingi darsda bu bilim qo‘shish va ayirishda kerak bo‘ladi.",
+      "hook": "Telefonda 247 va 742 raqamlarini yozsangiz, ikkala son bir xil raqamlardan iborat, lekin siz butunlay boshqa raqamga qo‘ng‘iroq qilasiz. Nega raqamning o‘rni shunchalik muhim? Bu darsda xona qiymati va o‘nlik sanoq tizimini o‘rganamiz.",
+      "rule": "Har bir xona o‘ng qo‘shnisidan 10 marta katta: 1 o‘nlik = 10 birlik, 1 yuzlik = 10 o‘nlik, 1 minglik = 10 yuzlik. Raqam 0 dan 9 gacha bo‘ladi, uning qiymati esa qaysi xonada turishiga bog‘liq. Sonning qiymati = har bir raqam × xona qiymati, hamma xonalar yig‘indisi.",
+      "example": "247 soni = 2 × 100 + 4 × 10 + 7 × 1 = 200 + 40 + 7. Bu yerda 2 yuzlikni, 4 o‘nlikni, 7 birlikni bildiradi. 305 sonida o‘nlar xonasida 0 turadi, ya’ni o‘nlik yo‘q: 3 × 100 + 0 × 10 + 5. Tekshirish: 200 + 40 + 7 = 247.",
+      "guided": "Raqamning xonasini aniqlash uchun o‘ngdan chapga sanang: birlar, o‘nlar, yuzlar. 247 da oxirgi 7 birlar, o‘rtadagi 4 o‘nlar, birinchi 2 yuzlar xonasida. Xato: 247 dagi 2 ni shunchaki «ikki» deb hisoblash; yuzlar xonasida turgani uchun uning qiymati 200. Qo‘shimcha maslahat: katta sonni o‘qiyotganda har bir raqamni xonasi bilan ayting.",
+      "recall": "Har bir xona o‘ng qo‘shnisidan 10 marta katta. Sonning qiymati xona qiymatlari yig‘indisidir: 247 = 200 + 40 + 7.",
+      "finish": "Xona qiymatini o‘qish va yozishni mashq qildingiz; keyingi darsda bu bilim qo‘shish va ayirishda kerak bo‘ladi.",
       "checks": [
         {
           "text": "247 sonida 4 raqami qaysi xonada turadi?",
           "options": ["birlar", "o‘nlar", "yuzlar"],
           "correctIndex": 1,
-          "explanation": "O‘ngdan chapga: 7 birlar, 4 o‘nlar, 2 yuzlar. Demak 4 o‘nlar xonasida.",
+          "explanation": "O‘ngdan chapga sanaymiz: 7 birlar, 4 o‘nlar, 2 yuzlar. Demak 4 o‘nlar xonasida, uning qiymati 40.",
           "checkpoint": "application"
         },
         {
           "text": "305 sonida yuzlar xonasidagi raqam nechta?",
           "options": ["3", "0", "5"],
           "correctIndex": 0,
-          "explanation": "305 = 3 × 100 + 0 × 10 + 5. Yuzlar xonasida 3 turadi.",
+          "explanation": "305 ni xonalarga ajratamiz: 3 × 100 + 0 × 10 + 5. Yuzlar xonasida 3 turadi.",
           "checkpoint": "application"
         },
         {
           "text": "Qaysi son 600 + 40 + 8 yig‘indiga teng?",
           "options": ["648", "684", "468"],
           "correctIndex": 0,
-          "explanation": "6 yuzlik, 4 o‘nlik, 8 birlik: 600 + 40 + 8 = 648.",
+          "explanation": "6 yuzlik, 4 o‘nlik va 8 birlikni qo‘shamiz: 600 + 40 + 8 = 648.",
           "checkpoint": "application",
           "verify": "n(answer) === 600 + 40 + 8"
         },
@@ -118,14 +118,14 @@
           "text": "Har bir xona o‘ng qo‘shnisidan necha marta katta?",
           "options": ["10 marta", "2 marta", "100 marta"],
           "correctIndex": 0,
-          "explanation": "O‘nlik sanoq tizimida 10 ta raqam bor, shuning uchun har bir xona 10 marta katta.",
+          "explanation": "O‘nlik sanoq tizimida 10 ta raqam bor, shuning uchun har bir xona o‘ng qo‘shnisidan 10 marta katta: 1 o‘nlik = 10 birlik.",
           "checkpoint": "retrieval"
         },
         {
           "text": "1 minglik nechta yuzlikka teng?",
           "options": ["10", "100", "1000"],
           "correctIndex": 0,
-          "explanation": "1 minglik = 10 yuzlik, chunki har bir xona 10 marta katta: 1000 ÷ 100 = 10.",
+          "explanation": "1 minglik = 1000, 1 yuzlik = 100. Har bir xona 10 marta katta bo‘lgani uchun 1000 ÷ 100 = 10 yuzlik.",
           "checkpoint": "retrieval",
           "verify": "n(answer) === 1000 / 100"
         }
@@ -138,18 +138,18 @@
       "title": "Qo‘shish va ayirish",
       "summary": "Qismlarni birlashtirish, ayirish va natijani teskari amal bilan tekshirish.",
       "minutes": 9,
-      "hook": "Qo‘shish ikki miqdorni birlashtiradi: 3 ta olma va 2 ta olma birga 5 ta olma. Ayirish esa birlashgan miqdordan bir qismini oladi yoki ikki miqdor orasidagi farqni topadi. Bu ikki amal bir-birini tekshiradi.",
-      "rule": "a + b = c bo‘lsa, c − b = a va c − a = b. Noma’lum qo‘shiluvchini topish uchun yig‘indidan ma’lum qo‘shiluvchini ayiring.",
-      "example": "27 + 15 ni xonalab qo‘shamiz: 20 + 10 = 30, 7 + 5 = 12, jami 30 + 12 = 42. Tekshirish: 42 − 15 = 27.",
-      "guided": "Ayirishda o‘nlikdan «qarz olish» ko‘p xato beradi: 91 − 47. 1 dan 7 ni ayirib bo‘lmaydi, shuning uchun 9 o‘nlikdan bittasini olamiz: 11 − 7 = 4. O‘nlar: 8 − 4 = 4. Natija 44. Tekshirish: 44 + 47 = 91.",
-      "recall": "Qo‘shish va ayirish teskari amallar. Har bir ayirishni qo‘shish bilan tekshirish mumkin.",
-      "finish": "Qo‘shish va ayirishni xonalab bajardingiz va tekshirdingiz. Keyingi darsda ko‘paytirish va bo‘lishga o‘tamiz.",
+      "hook": "Do‘konda 38 000 so‘mlik va 24 000 so‘mlik ikki narsa olsangiz, jami qancha to‘laysiz? Keyin 91 000 so‘mdan 47 000 so‘m sarflasangiz, qancha qoladi? Bunday savollarga qo‘shish va ayirish javob beradi, ular esa bir-birini tekshiradi.",
+      "rule": "Qo‘shishda a + b = c: a va b qo‘shiluvchilar, c yig‘indi. Teskari amal: c − b = a va c − a = b. Shuning uchun noma’lum qo‘shiluvchini topish uchun yig‘indidan ma’lum qo‘shiluvchini ayiring. Ayirishda esa kamayuvchi − ayriluvchi = ayirma.",
+      "example": "Eng oddiy holat: 3 + 2 = 5, tekshirish: 5 − 2 = 3. Endi xonalab: 27 + 15. Avval o‘nliklar: 20 + 10 = 30, keyin birliklar: 7 + 5 = 12, jami 30 + 12 = 42. Tekshirish: 42 − 15 = 27.",
+      "guided": "91 − 47 ni hisoblaymiz. 1 dan 7 ni ayirib bo‘lmaydi, shuning uchun 9 o‘nlikdan bittasini olamiz: 11 − 7 = 4. O‘nlar: 8 − 4 = 4. Natija 44. Xato: qarz olishni unutib, 1 − 7 = −6 yozish; o‘nlikdan olingan 1 birlik 10 ga aylanadi, shuning uchun 11 − 7. Tekshirish: 44 + 47 = 91.",
+      "recall": "Qo‘shish va ayirish teskari amallar. Yig‘indidan qo‘shiluvchini ayirsak, ikkinchi qo‘shiluvchi qaytadi. Har bir ayirishni qo‘shish bilan tekshiring.",
+      "finish": "Qo‘shish va ayirishni xonalab bajarishni o‘rgandingiz; keyingi darsda ko‘paytirish va bo‘lishga o‘tamiz.",
       "checks": [
         {
           "text": "38 + 24 = ?",
           "options": ["52", "62", "64"],
           "correctIndex": 1,
-          "explanation": "30 + 20 = 50, 8 + 4 = 12, jami 50 + 12 = 62.",
+          "explanation": "Xonalab qo‘shamiz: 30 + 20 = 50, 8 + 4 = 12, jami 50 + 12 = 62. Tekshirish: 62 − 24 = 38.",
           "checkpoint": "application",
           "verify": "n(answer) === 38 + 24"
         },
@@ -157,7 +157,7 @@
           "text": "91 − 47 = ?",
           "options": ["44", "54", "46"],
           "correctIndex": 0,
-          "explanation": "11 − 7 = 4, o‘nlar 8 − 4 = 4, natija 44. Tekshirish: 44 + 47 = 91.",
+          "explanation": "Birlikdan qarz olamiz: 11 − 7 = 4. O‘nlar: 8 − 4 = 4. Natija 44. Tekshirish: 44 + 47 = 91.",
           "checkpoint": "application",
           "verify": "n(answer) === 91 - 47"
         },
@@ -165,7 +165,7 @@
           "text": "Bir qutida 26 ta, ikkinchisida 19 ta daftar bor. Jami nechta daftar?",
           "options": ["35", "45", "47"],
           "correctIndex": 1,
-          "explanation": "26 + 19: 20 + 10 = 30, 6 + 9 = 15, jami 45.",
+          "explanation": "Jami: 26 + 19. Xonalab: 20 + 10 = 30, 6 + 9 = 15, jami 30 + 15 = 45.",
           "checkpoint": "application",
           "verify": "n(answer) === 26 + 19"
         },
@@ -173,14 +173,14 @@
           "text": "Qo‘shish va ayirish o‘zaro qanday amallar?",
           "options": ["Teskarisi (invers)", "Bir xil", "Bog‘liq emas"],
           "correctIndex": 0,
-          "explanation": "Qo‘shish natijasidan qo‘shiluvchini ayirsak, dastlabki son qaytadi.",
+          "explanation": "Qo‘shish natijasidan qo‘shiluvchini ayirsak, dastlabki son qaytadi: 5 + 3 = 8, 8 − 3 = 5. Shuning uchun ular teskari amallar.",
           "checkpoint": "retrieval"
         },
         {
           "text": "x + 17 = 40 bo‘lsa, x nechaga teng?",
           "options": ["23", "27", "57"],
           "correctIndex": 0,
-          "explanation": "Noma’lum qo‘shiluvchi = yig‘indi − ma’lum qo‘shiluvchi: 40 − 17 = 23.",
+          "explanation": "Noma’lum qo‘shiluvchi = yig‘indi − ma’lum qo‘shiluvchi: 40 − 17 = 23. Tekshirish: 23 + 17 = 40.",
           "checkpoint": "retrieval",
           "verify": "n(answer) === 40 - 17"
         }
@@ -193,18 +193,18 @@
       "title": "Ko‘paytirish va bo‘lish",
       "summary": "Teng guruhlar, takroriy qo‘shish va teskari amal sifatida bo‘lish.",
       "minutes": 9,
-      "hook": "4 ta qutining har birida 6 tadan olma bor. Hammasini qo‘shib chiqsak 6 + 6 + 6 + 6, lekin buni qisqa yozish mumkin: 4 × 6. Ko‘paytirish — teng guruhlarni takror qo‘shish. Bo‘lish esa jami miqdorni teng guruhlarga bo‘ladi yoki nechta guruh chiqishini topadi.",
-      "rule": "a × b = c bo‘lsa, c ÷ b = a va c ÷ a = b. Nolni istalgan natural songa bo‘lish 0 beradi; songa nolga bo‘lish mumkin emas.",
-      "example": "6 × 4 = 24, chunki to‘rtta oltitani qo‘shsak 24 bo‘ladi. Teskari amal: 24 ÷ 4 = 6 va 24 ÷ 6 = 4. Ko‘paytirish jadvalini bilish bo‘lishni ham tezlashtiradi.",
-      "guided": "Bo‘lishni tekshirish uchun bo‘linmani bo‘luvchiga ko‘paytiring: 72 ÷ 9 = 8, chunki 8 × 9 = 72. Agar ko‘paytma bo‘linmaga teng bo‘lmasa, javob xato.",
-      "recall": "Ko‘paytirish takroriy qo‘shish. Bo‘lish ko‘paytirishning teskarisi. Natijani ko‘paytirish bilan tekshiring.",
-      "finish": "Teng guruhlarni ko‘paytirish va bo‘lish bilan ifodaladingiz. Kasrlar darsida bu guruhlash yana kerak bo‘ladi.",
+      "hook": "4 ta qutining har birida 6 tadan olma bor. Hammasini qo‘shib chiqsak 6 + 6 + 6 + 6, lekin buni qisqartirib yozish mumkin: 4 × 6 = 24. Ko‘paytirish — teng guruhlarni takror qo‘shishning qisqa yo‘li. Bo‘lish esa aksincha: jami miqdorni teng guruhlarga ajratadi.",
+      "rule": "Ko‘paytirishda a × b = c: a va b ko‘paytuvchilar, c ko‘paytma. Bo‘lish teskari amal: c ÷ b = a va c ÷ a = b. Nolni istalgan natural songa bo‘lsak 0 chiqadi, chunki 0 × n = 0. Ammo songa nolga bo‘lish mumkin emas: hech qanday sonni 0 ga ko‘paytirib musbat natija olib bo‘lmaydi.",
+      "example": "Eng oddiy holat: 3 × 2 = 6, chunki ikkita uchta 3 + 3 = 6. Endi kattaroq: 6 × 4 = 24, chunki to‘rtta oltita 6 + 6 + 6 + 6 = 24. Teskari amal: 24 ÷ 4 = 6 va 24 ÷ 6 = 4. Tekshirish: 6 × 4 = 24, demak bo‘lish to‘g‘ri.",
+      "guided": "72 ÷ 9 ni hisoblaymiz. «Qaysi sonni 9 ga ko‘paytirsak 72 chiqadi?» deb so‘raymiz: 8 × 9 = 72, demak 72 ÷ 9 = 8. Xato: bo‘lish natijasini tekshirmaslik; agar ko‘paytma bo‘linmaga teng bo‘lmasa, javob xato. Tekshirish: 8 × 9 = 72, to‘g‘ri.",
+      "recall": "Ko‘paytirish — takroriy qo‘shish. Bo‘lish ko‘paytirishning teskarisi. Natijani doim ko‘paytirish bilan tekshiring.",
+      "finish": "Ko‘paytirish va bo‘lishni o‘rganib bo‘ldingiz; keyingi darsda kasrlarga o‘tamiz.",
       "checks": [
         {
           "text": "7 × 8 = ?",
           "options": ["48", "56", "64"],
           "correctIndex": 1,
-          "explanation": "7 × 8 = 56. Tekshirish: 56 ÷ 8 = 7.",
+          "explanation": "7 × 8 = 56, chunki 8 marta 7 ni qo‘shsak 56 bo‘ladi. Tekshirish: 56 ÷ 8 = 7.",
           "checkpoint": "application",
           "verify": "n(answer) === 7 * 8"
         },
@@ -212,7 +212,7 @@
           "text": "72 ÷ 9 = ?",
           "options": ["8", "7", "9"],
           "correctIndex": 0,
-          "explanation": "9 × 8 = 72, shuning uchun 72 ÷ 9 = 8.",
+          "explanation": "«Qaysi son × 9 = 72?» deb so‘raymiz: 8 × 9 = 72, demak 72 ÷ 9 = 8.",
           "checkpoint": "application",
           "verify": "n(answer) === 72 / 9"
         },
@@ -220,7 +220,7 @@
           "text": "4 ta qutida 6 tadan olma bor. Jami nechta olma?",
           "options": ["10", "24", "20"],
           "correctIndex": 1,
-          "explanation": "Teng guruhlar: 4 × 6 = 24. Qo‘shib ham tekshirish mumkin: 6 + 6 + 6 + 6 = 24.",
+          "explanation": "4 ta qutida 6 tadan olma: 4 × 6 = 24. Tekshirish: 6 + 6 + 6 + 6 = 24.",
           "checkpoint": "application",
           "verify": "n(answer) === 4 * 6"
         },
@@ -228,7 +228,7 @@
           "text": "24 ÷ 6 = 4 bo‘lsa, qaysi ko‘paytirish to‘g‘ri?",
           "options": ["6 × 4", "24 × 4", "6 + 4"],
           "correctIndex": 0,
-          "explanation": "Bo‘lishning teskarisi ko‘paytirish: bo‘luvchi × bo‘linma = bo‘linuvchi, ya’ni 6 × 4 = 24.",
+          "explanation": "Bo‘lish ko‘paytirishning teskarisi: bo‘luvchi × bo‘linma = bo‘linuvchi. 6 × 4 = 24, demak 24 ÷ 6 = 4 to‘g‘ri.",
           "checkpoint": "retrieval",
           "verify": "n(answer.split(' × ')[0]) * n(answer.split(' × ')[1]) === 24"
         },
@@ -236,7 +236,7 @@
           "text": "Nolni 7 ga bo‘lsak nima bo‘ladi?",
           "options": ["0", "1", "7"],
           "correctIndex": 0,
-          "explanation": "0 ÷ 7 = 0, chunki 7 × 0 = 0. Bo‘lish natijasi ko‘paytirish bilan tekshiriladi.",
+          "explanation": "0 ÷ 7 = 0, chunki 7 × 0 = 0. Nolni bo‘lishda hech qanday guruhga ajratib bo‘lmaydi, natija 0.",
           "checkpoint": "retrieval",
           "verify": "n(answer) === 0 / 7"
         }
@@ -249,18 +249,18 @@
       "title": "Oddiy kasrlar",
       "summary": "Butunning teng qismlari, surat va maxraj, teng kasrlar.",
       "minutes": 9,
-      "hook": "Pitsa 8 ta teng bo‘lakka bo‘lindi va 3 bo‘lagi yeyildi. Qancha qism olinganini yozish uchun kasr ishlatamiz: 3/8. Pastdagi son butun nechta teng qismga bo‘linganini, yuqoridagi son shundan nechtasi olinganini bildiradi.",
-      "rule": "a/b kasrda b ≠ 0: a — surat (olingan qismlar), b — maxraj (jami teng qismlar). Kasrning surati va maxrajini bir xil natural songa ko‘paytirsak yoki bo‘lsak, kasrning qiymati o‘zgarmaydi.",
-      "example": "1/2 = 2/4 = 4/8, chunki surat va maxrajni 2 ga ko‘paytirdik. 2/6 kasrini 2 ga qisqartirsak 1/3 bo‘ladi. Har ikkalasi ham bir xil miqdorni bildiradi.",
-      "guided": "Teng kasrlarni taqqoslashda ko‘ndalang ko‘paytirish yordam beradi: 3/5 va 6/10. 3 × 10 = 30, 5 × 6 = 30, demak kasrlar teng. Maxrajlar har xil bo‘lsa, suratlar bir xil bo‘lgani bilan kasrlar teng emas.",
-      "recall": "Maxraj butun nechta teng qismga bo‘linganini, surat nechta qism olinganini bildiradi. Surat va maxrajni bir xil songa ko‘paytirish kasrni o‘zgartirmaydi.",
-      "finish": "Kasrning ma’nosini, teng kasrlarni va qisqartirishni o‘rganingiz. Keyingi dars o‘nlik kasrlar va foizga o‘tadi.",
+      "hook": "Pitsa 8 ta teng bo‘lakka bo‘lindi va 3 bo‘lagi yeyildi. Qancha qism olinganini bitta son bilan qanday yozamiz? Buning uchun kasrdan foydalanamiz: 3/8. Bu darsda oddiy kasrlarni o‘qiymiz va taqqoslaymiz.",
+      "rule": "a/b kasrda b ≠ 0: a — surat (olingan qismlar soni), b — maxraj (butun nechta teng qismga bo‘lingani). Kasrning surati va maxrajini bir xil natural songa ko‘paytirsak yoki bo‘lsak, kasrning qiymati o‘zgarmaydi: 1/2 = 2/4 = 4/8.",
+      "example": "Eng oddiy holat: 1/2 ni 2 ga kengaytiramiz. Surat va maxrajni 2 ga ko‘paytiramiz: 1 × 2 = 2, 2 × 2 = 4, demak 1/2 = 2/4. Teskari yo‘nalishda 2/6 ni 2 ga qisqartiramiz: 2 ÷ 2 = 1, 6 ÷ 2 = 3, natija 1/3. Tekshirish: har ikkala kasr ham bir xil miqdorni bildiradi.",
+      "guided": "3/5 va 6/10 ni taqqoslaymiz. Ko‘ndalang ko‘paytirish: 3 × 10 = 30 va 5 × 6 = 30, demak kasrlar teng. Xato: maxrajlar har xil bo‘lsa-da, suratlar bir xil bo‘lgani uchun kasrlarni teng deb hisoblash; 1/3 va 1/6 teng emas, chunki maxraj qancha katta bo‘lsa, har bir qism shuncha kichik. Qo‘shimcha maslahat: 6/10 ni qisqartirib tekshiring: 6 ÷ 2 = 3, 10 ÷ 2 = 5, ya’ni 3/5.",
+      "recall": "Maxraj butun nechta teng qismga bo‘linganini, surat nechta qism olinganini bildiradi. Surat va maxrajni bir xil songa ko‘paytirish yoki bo‘lish kasr qiymatini o‘zgartirmaydi.",
+      "finish": "Kasrning ma’nosini va teng kasrlarni o‘rganib bo‘ldingiz; keyingi dars o‘nlik kasrlar va foizga o‘tadi.",
       "checks": [
         {
           "text": "1/2 qaysi kasrga teng?",
           "options": ["2/4", "2/3", "1/3"],
           "correctIndex": 0,
-          "explanation": "1/2 ning surati va maxrajini 2 ga ko‘paytirsak 2/4 bo‘ladi. Qiymat o‘zgarmaydi.",
+          "explanation": "Surat va maxrajni 2 ga ko‘paytiramiz: 1 × 2 = 2, 2 × 2 = 4, demak 1/2 = 2/4. Qiymat o‘zgarmaydi.",
           "checkpoint": "application",
           "verify": "n(answer.split('/')[0]) / n(answer.split('/')[1]) === 1 / 2"
         },
@@ -268,7 +268,7 @@
           "text": "3/5 va 6/10 kasrlari haqida qaysi fikr to‘g‘ri?",
           "options": ["3/5 katta", "Ular teng", "6/10 katta"],
           "correctIndex": 1,
-          "explanation": "3 × 10 = 30 va 5 × 6 = 30, demak 3/5 = 6/10.",
+          "explanation": "Ko‘ndalang ko‘paytiramiz: 3 × 10 = 30 va 5 × 6 = 30. Natijalar teng, demak 3/5 = 6/10.",
           "checkpoint": "application",
           "verify": "3 / 5 === 6 / 10"
         },
@@ -276,21 +276,21 @@
           "text": "Bir butun 4 ta teng qismga bo‘lindi, 3 qismi bo‘yaldi. Bo‘yalgan qism qanday kasr bilan yoziladi?",
           "options": ["3/4", "4/3", "1/4"],
           "correctIndex": 0,
-          "explanation": "Jami 4 teng qism, olingan 3 qism. Demak surat 3, maxraj 4: 3/4.",
+          "explanation": "Jami 4 ta teng qism (maxraj), bo‘yalgan 3 ta qism (surat). Demak kasr 3/4.",
           "checkpoint": "application"
         },
         {
           "text": "Kasrning maxraji nimani bildiradi?",
           "options": ["Butun nechta teng qismga bo‘linganini", "Nechta qism olinganini", "Kasrning qiymatini"],
           "correctIndex": 0,
-          "explanation": "Maxraj pastdagi son: butun nechta teng qismga bo‘linganini ko‘rsatadi. Surat olingan qismlar soni.",
+          "explanation": "Maxraj pastdagi son: butun nechta teng qismga bo‘linganini ko‘rsatadi, masalan 3/4 da 4 qism. Surat esa olingan qismlar soni: 3.",
           "checkpoint": "retrieval"
         },
         {
           "text": "2/6 kasrini qisqartirganda nima hosil bo‘ladi?",
           "options": ["1/3", "1/2", "2/3"],
           "correctIndex": 0,
-          "explanation": "Surat va maxrajni 2 ga bo‘lamiz: 2 ÷ 2 = 1, 6 ÷ 2 = 3, natija 1/3.",
+          "explanation": "Surat va maxrajni 2 ga bo‘lamiz: 2 ÷ 2 = 1, 6 ÷ 2 = 3. Natija 1/3. Tekshirish: 1 × 6 = 2 × 3 = 6.",
           "checkpoint": "retrieval",
           "verify": "n(answer.split('/')[0]) / n(answer.split('/')[1]) === 2 / 6"
         }
@@ -303,18 +303,18 @@
       "title": "O‘nlik kasrlar va foiz",
       "summary": "Verguldan keyingi xonalar, kasr va foiz o‘rtasidagi bog‘liqlik.",
       "minutes": 9,
-      "hook": "O‘lchov natijalarini ko‘pincha vergul bilan yozamiz: 1,5 kg, 2,35 m. Verguldan keyingi birinchi xona o‘ndan birlar, ikkinchisi yuzdan birlar. Foiz esa «yuzdan birlar» degani: 50% butunning 50/100 qismi.",
-      "rule": "0,1 = 1/10, 0,01 = 1/100, 0,001 = 1/1000. p% = p/100. Sonning p foizini topish uchun sonni p/100 ga ko‘paytiring.",
-      "example": "3,45 = 3 + 4/10 + 5/100. 25% = 25/100 = 0,25, shuning uchun 80 ning 25% i = 0,25 × 80 = 20. 50% esa yarim: 80 × 0,5 = 40.",
-      "guided": "Vergulni xato joyga qo‘yish ko‘p uchraydi: 50% ni 0,05 deb yozish noto‘g‘ri, chunki 50% = 50/100 = 0,5. Foizni o‘nlik kasrga aylantirganda yuzga bo‘lishni unutmang.",
-      "recall": "Verguldan keyingi xonalar o‘ndan, yuzdan, mingdan birlar. Foiz yuzga bo‘lingan qism: p% = p/100.",
-      "finish": "O‘nlik kasrlar va foizni bir-biriga bog‘ladingiz. Keyingi modulda foiz masalalari va nisbatlarga o‘tamiz.",
+      "hook": "Do‘konda 1,5 kg olma va 2,35 m mato olsangiz, bu sonlardagi vergul nimani bildiradi? O‘lchov natijalari ko‘pincha o‘nlik kasr bilan yoziladi. Foiz esa «yuzdan birlar» degani: 50% butunning 50/100 qismi. Bu darsda ularning bog‘liqligini ko‘ramiz.",
+      "rule": "Verguldan keyingi xonalar: 0,1 = 1/10 (o‘ndan birlar), 0,01 = 1/100 (yuzdan birlar), 0,001 = 1/1000 (mingdan birlar). Foiz ham yuzdan birlar: p% = p/100. Sonning p foizini topish uchun sonni p/100 ga ko‘paytiring.",
+      "example": "Eng oddiy: 25% = 25/100 = 0,25. Endi 80 ning 25% ini topamiz: 0,25 × 80 = 20. Tekshirish: 80 ning 1% i 0,8, demak 25% i 25 × 0,8 = 20. 50% esa yarim: 80 × 0,5 = 40. Xuddi shunday 3,45 = 3 + 4/10 + 5/100 kabi xonalarga ajraladi.",
+      "guided": "50% ni o‘nlik kasrga aylantiramiz: 50 ÷ 100 = 0,5. Xato: 50% ni 0,05 deb yozish; aslida yuzga bo‘lish vergulni ikki xona chapga suradi, shuning uchun 50 → 0,50 = 0,5. Qo‘shimcha maslahat: natijani ma’no bilan tekshiring, 50% yarim, demak 0,5 bo‘lishi kerak.",
+      "recall": "Verguldan keyingi xonalar o‘ndan, yuzdan, mingdan birlar. Foiz yuzga bo‘lingan qism: p% = p/100, masalan 25% = 0,25.",
+      "finish": "O‘nlik kasrlar va foizni bog‘ladingiz; keyingi modulda foiz masalalari va nisbatlarga o‘tamiz.",
       "checks": [
         {
           "text": "0,7 soni qaysi kasrga teng?",
           "options": ["7/10", "7/100", "1/7"],
           "correctIndex": 0,
-          "explanation": "Verguldan keyingi bitta xona o‘ndan birlar: 0,7 = 7/10.",
+          "explanation": "Verguldan keyingi bitta xona o‘ndan birlar: 0,7 = 7/10. Tekshirish: 7 ÷ 10 = 0,7.",
           "checkpoint": "application",
           "verify": "0.7 === 7 / 10"
         },
@@ -322,14 +322,14 @@
           "text": "2,35 sonida 3 raqami qaysi qiymatni bildiradi?",
           "options": ["3 o‘nlik", "3 yuzlik", "3 birlik"],
           "correctIndex": 0,
-          "explanation": "Verguldan keyingi birinchi xona o‘ndan birlar, shuning uchun 3 = 3/10.",
+          "explanation": "2,35 = 2 + 3/10 + 5/100. Verguldan keyingi birinchi xona o‘ndan birlar, shuning uchun 3 = 3/10.",
           "checkpoint": "application"
         },
         {
           "text": "50% ni o‘nlik kasrda ifodalang.",
           "options": ["0,5", "0,05", "5"],
           "correctIndex": 0,
-          "explanation": "50% = 50/100 = 0,5. Yuzga bo‘lish vergulni ikki xona chapga suradi.",
+          "explanation": "50% = 50/100 = 0,5. Yuzga bo‘lish vergulni ikki xona chapga suradi: 50 → 0,50 = 0,5.",
           "checkpoint": "application",
           "verify": "n(answer) === 50 / 100"
         },
@@ -337,7 +337,7 @@
           "text": "1% nimaga teng?",
           "options": ["1/100", "1/10", "1"],
           "correctIndex": 0,
-          "explanation": "Foiz yuzdan birlar: 1% = 1/100 = 0,01.",
+          "explanation": "Foiz yuzdan birlar: 1% = 1/100 = 0,01. Tekshirish: 0,01 × 100 = 1.",
           "checkpoint": "retrieval",
           "verify": "1 / 100 === 0.01"
         },
@@ -345,7 +345,7 @@
           "text": "80 sonining 25% i nechaga teng?",
           "options": ["20", "25", "40"],
           "correctIndex": 0,
-          "explanation": "25% = 0,25. 0,25 × 80 = 20.",
+          "explanation": "25% = 25/100 = 0,25. 0,25 × 80 = 20. Tekshirish: 80 ning 1% i 0,8, 25 × 0,8 = 20.",
           "checkpoint": "retrieval",
           "verify": "n(answer) === 0.25 * 80"
         }

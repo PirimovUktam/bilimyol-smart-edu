@@ -8,20 +8,20 @@
       "node": "node_math_distance",
       "skill": "skill_math_graphs",
       "title": "Ikki nuqta orasidagi masofa",
-      "summary": "d = √((x₂ − x₁)² + (y₂ − y₁)²) formulasi.",
+      "summary": "d = √((x₂ − x₁)² + (y₂ − y₁)²) formulasi va uning Pifagor bilan bog‘liqligi.",
       "minutes": 9,
-      "hook": "Shahar xaritasida ikki manzil orasidagi to‘g‘ri masofani qanday topasiz? Koordinatalar to‘ri bu savolni sof algebraga aylantiradi: farqlar kvadratlari yig‘indisidan ildiz chiqarish kifoya.",
-      "rule": "A(x₁; y₁) va B(x₂; y₂) nuqtalar orasidagi masofa: d = √((x₂ − x₁)² + (y₂ − y₁)²). Bu Pifagor teoremasining koordinatalardagi ko‘rinishi: gorizontal va vertikal farqlar — katetlar.",
-      "example": "A(1; 2), B(4; 6): farqlar 3 va 4, d = √(9 + 16) = 5. Bir xil abssissada yotgan nuqtalar uchun d = |y₂ − y₁|.",
-      "guided": "A(−1; 1), B(2; 5): d = √(3² + 4²) = 5. Xato: ayirish tartibini tashvish qilish; (x₂ − x₁)² = (x₁ − x₂)², ishora kvadrat ostida yo‘qoladi.",
-      "recall": "Ikki nuqta orasidagi masofa: d = √((x₂ − x₁)² + (y₂ − y₁)²).",
-      "finish": "Masofa formulasini o‘rgandingiz. Keyingi dars kesma o‘rtasi.",
+      "hook": "Shahar xaritasida ikki manzil orasidagi to‘g‘ri masofani qanday topasiz? Koordinatalar to‘ri bu savolni sof algebraga aylantiradi. Faqat farqlar kvadratlari yig‘indisidan ildiz chiqarish kifoya.",
+      "rule": "1) A(x₁; y₁) va B(x₂; y₂) nuqtalar orasidagi masofa: d = √((x₂ − x₁)² + (y₂ − y₁)²), bunda x₂ − x₁ va y₂ − y₁ — gorizontal va vertikal farqlar. 2) Bu Pifagor teoremasining koordinatalardagi ko‘rinishi: farqlar katetlar, masofa gipotenuza. 3) Bir xil abssissada yotgan nuqtalar uchun d = |y₂ − y₁|, bir xil ordinatada yotganlar uchun d = |x₂ − x₁|.",
+      "example": "A(1; 2) va B(4; 6) orasidagi masofani topamiz. 1) Farqlar: 4 − 1 = 3 va 6 − 2 = 4. 2) Kvadratlar yig‘indisi: 9 + 16 = 25. 3) Ildiz: d = √25 = 5. Tekshirish: 3, 4, 5 — tanish Pifagor uchligi, demak hisob to‘g‘ri.",
+      "guided": "A(−1; 1), B(2; 5): d = √(3² + 4²) = √25 = 5. Xato: ayirish tartibidan tashvishlanish; (x₂ − x₁)² = (x₁ − x₂)², chunki ishora kvadrat ostida yo‘qoladi. Maslahat: farqlarni avval alohida yozib oling, keyin kvadratga ko‘taring.",
+      "recall": "Ikki nuqta orasidagi masofa: d = √((x₂ − x₁)² + (y₂ − y₁)²); bu Pifagor teoremasining koordinatalardagi ko‘rinishi.",
+      "finish": "Masofa formulasini o‘rgandingiz, keyingi darsda kesma o‘rtasini topamiz.",
       "checks": [
         {
           "text": "A(1; 2) va B(4; 6) nuqtalar orasidagi masofa nechchi?",
           "options": ["5", "7", "√7"],
           "correctIndex": 0,
-          "explanation": "d = √(3² + 4²) = √25 = 5.",
+          "explanation": "Farqlar 3 va 4: d = √(3² + 4²) = √25 = 5.",
           "checkpoint": "application",
           "verify": "n(answer) === Math.sqrt(3 ** 2 + 4 ** 2)"
         },
@@ -29,7 +29,7 @@
           "text": "A(0; 0) va B(6; 8) orasidagi masofa nechchi?",
           "options": ["10", "14", "48"],
           "correctIndex": 0,
-          "explanation": "d = √(36 + 64) = 10.",
+          "explanation": "d = √(6² + 8²) = √(36 + 64) = √100 = 10.",
           "checkpoint": "application",
           "verify": "n(answer) === Math.sqrt(6 ** 2 + 8 ** 2)"
         },
@@ -37,7 +37,7 @@
           "text": "A(−1; 1) va B(2; 5) orasidagi masofa nechchi?",
           "options": ["5", "√7", "7"],
           "correctIndex": 0,
-          "explanation": "d = √(3² + 4²) = 5.",
+          "explanation": "Farqlar: 2 − (−1) = 3 va 5 − 1 = 4, d = √(9 + 16) = 5.",
           "checkpoint": "application",
           "verify": "n(answer) === Math.sqrt(3 ** 2 + 4 ** 2)"
         },
@@ -45,14 +45,14 @@
           "text": "Ikki nuqta orasidagi masofa qaysi formula bilan topiladi?",
           "options": ["√((x₂ − x₁)² + (y₂ − y₁)²)", "(x₂ − x₁) + (y₂ − y₁)", "√((x₂ + x₁)² + (y₂ + y₁)²)"],
           "correctIndex": 0,
-          "explanation": "Koordinatalar farqlari kvadratlari yig‘indisidan ildiz olinadi.",
+          "explanation": "Koordinatalar farqlari kvadratlari yig‘indisidan ildiz olinadi: bu Pifagor teoremasi.",
           "checkpoint": "retrieval"
         },
         {
           "text": "A(3; 1) va B(3; 9) nuqtalar bir vertikal chiziqda yotsa, masofa nechchi?",
           "options": ["8", "10", "6"],
           "correctIndex": 0,
-          "explanation": "x lar teng, d = |9 − 1| = 8.",
+          "explanation": "x lar teng, shuning uchun faqat y farqi olinadi: d = |9 − 1| = 8.",
           "checkpoint": "retrieval",
           "verify": "n(answer) === Math.abs(9 - 1)"
         }
@@ -63,20 +63,20 @@
       "node": "node_math_midpoint",
       "skill": "skill_math_graphs",
       "title": "Kesma o‘rtasi",
-      "summary": "M((x₁ + x₂)/2; (y₁ + y₂)/2) koordinatalari.",
+      "summary": "M((x₁ + x₂)/2; (y₁ + y₂)/2) koordinatalari va teskari masala.",
       "minutes": 9,
-      "hook": "Ikki manzilning o‘rtasini xaritada belgilash kerak: o‘rta nuqta shunchaki koordinatalarning o‘rtacha arifmetik qiymati. Buni bilish ko‘p masalalarni yarmiga qisqartiradi.",
-      "rule": "A(x₁; y₁) va B(x₂; y₂) kesmaning o‘rtasi M((x₁ + x₂)/2; (y₁ + y₂)/2). Teskari masala: bir uchi va o‘rta ma’lum bo‘lsa, ikkinchi uchi B = (2Mx − x₁; 2My − y₁).",
-      "example": "A(2; 4), B(6; 8): M(4; 6). Agar M(3; 5), A(1; 2) bo‘lsa: B(5; 8).",
-      "guided": "A(−3; 5), B(1; −1): M((−2)/2; 4/2) = (−1; 2). Xato: koordinatalarni qo‘shmasdan ayirish yoki yarmini olishni unutish.",
-      "recall": "M((x₁ + x₂)/2; (y₁ + y₂)/2); B = (2Mx − x₁; 2My − y₁).",
-      "finish": "Kesma o‘rtasini o‘rgandingiz. Keyingi dars to‘g‘ri chiziq tenglamasi.",
+      "hook": "Ikki manzilning o‘rtasini xaritada belgilash kerak bo‘lsa nima qilasiz? O‘rta nuqta shunchaki koordinatalarning o‘rtacha arifmetik qiymati ekan. Buni bilish ko‘p masalalarni yarmiga qisqartiradi.",
+      "rule": "1) A(x₁; y₁) va B(x₂; y₂) kesmaning o‘rtasi: M((x₁ + x₂)/2; (y₁ + y₂)/2). 2) Teskari masala: bir uchi va o‘rta ma’lum bo‘lsa, ikkinchi uchi B = (2Mx − x₁; 2My − y₁). 3) O‘rta nuqta har ikki uchidan teng uzoqlikda yotadi.",
+      "example": "A(2; 4), B(6; 8) uchun o‘rtani topamiz. 1) Mx = (2 + 6)/2 = 4, My = (4 + 8)/2 = 6. 2) M(4; 6). Teskari masala: M(3; 5), A(1; 2) bo‘lsa, B = (2 × 3 − 1; 2 × 5 − 2) = (5; 8). Tekshirish: (1 + 5)/2 = 3 va (2 + 8)/2 = 5.",
+      "guided": "A(−3; 5), B(1; −1): M((−2)/2; 4/2) = (−1; 2). Xato: koordinatalarni qo‘shmasdan ayirish yoki ikkiga bo‘lishni unutish. Maslahat: har koordinata uchun alohida hisoblab, yig‘indi va yarmini bir joyda yozing.",
+      "recall": "M((x₁ + x₂)/2; (y₁ + y₂)/2); teskari masala: B = (2Mx − x₁; 2My − y₁).",
+      "finish": "Kesma o‘rtasini o‘rgandingiz, keyingi darsda to‘g‘ri chiziq tenglamasiga o‘tamiz.",
       "checks": [
         {
           "text": "A(2; 4) va B(6; 8) kesmaning o‘rtasi qaysi nuqta?",
           "options": ["(4; 6)", "(8; 12)", "(3; 5)"],
           "correctIndex": 0,
-          "explanation": "M((2 + 6)/2; (4 + 8)/2) = (4; 6).",
+          "explanation": "M((2 + 6)/2; (4 + 8)/2) = (4; 6): koordinatalar qo‘shilib, ikkiga bo‘linadi.",
           "checkpoint": "application",
           "verify": "answer === '(4; 6)'"
         },
@@ -84,7 +84,7 @@
           "text": "A(−3; 5) va B(1; −1) kesmaning o‘rtasi qaysi nuqta?",
           "options": ["(−1; 2)", "(−2; 4)", "(2; −1)"],
           "correctIndex": 0,
-          "explanation": "M((−3 + 1)/2; (5 − 1)/2) = (−1; 2).",
+          "explanation": "M((−3 + 1)/2; (5 − 1)/2) = (−2/2; 4/2) = (−1; 2).",
           "checkpoint": "application",
           "verify": "answer === '(−1; 2)'"
         },
@@ -92,7 +92,7 @@
           "text": "Kesmaning o‘rtasi M(3; 5), bir uchi A(1; 2). Ikkinchi uchi qaysi nuqta?",
           "options": ["(5; 8)", "(4; 6)", "(2; 3)"],
           "correctIndex": 0,
-          "explanation": "B = (2 × 3 − 1; 2 × 5 − 2) = (5; 8).",
+          "explanation": "Teskari formuladan B = (2 × 3 − 1; 2 × 5 − 2) = (5; 8).",
           "checkpoint": "application",
           "verify": "answer === '(5; 8)'"
         },
@@ -100,7 +100,7 @@
           "text": "Kesma o‘rtasining koordinatalari qanday topiladi?",
           "options": ["Uchlari koordinatalarining o‘rtacha qiymati", "Uchlari koordinatalari ko‘paytmasi", "Uchlari koordinatalari ayirmasi"],
           "correctIndex": 0,
-          "explanation": "Mx = (x₁ + x₂)/2, My = (y₁ + y₂)/2.",
+          "explanation": "Mx = (x₁ + x₂)/2, My = (y₁ + y₂)/2: har koordinata bo‘yicha o‘rtacha qiymat.",
           "checkpoint": "retrieval"
         },
         {
@@ -118,20 +118,20 @@
       "node": "node_math_line_equation",
       "skill": "skill_math_graphs",
       "title": "To‘g‘ri chiziq tenglamasi",
-      "summary": "y = kx + b, burchak koeffitsiyenti k.",
+      "summary": "y = kx + b, burchak koeffitsiyenti k va b ning ma’nosi.",
       "minutes": 10,
-      "hook": "Taksi narxi: chiqim narxi va har kilometr uchun to‘lov. Bunday bog‘liqlik y = kx + b ko‘rinishida: b — boshlang‘ich qiymat, k — har birlik uchun o‘zgarish.",
-      "rule": "To‘g‘ri chiziq: y = kx + b, bunda k — burchak koeffitsiyenti (qiyalik), b — y o‘qidagi kesishish. Ikki nuqta orqali: k = (y₂ − y₁)/(x₂ − x₁). Grafik x o‘qi bilan α burchak hosil qilsa, k = tan α.",
-      "example": "A(1; 2) va B(3; 6): k = (6 − 2)/(3 − 1) = 2. y = 2x + b nuqtadan o‘tadi: 2 = 2 × 1 + b → b = 0, tenglama y = 2x.",
-      "guided": "y = −3x + 5 da k = −3, b = 5: grafik chapdan o‘ngga tushadi va y o‘qini 5 da kesadi. Xato: b ni x koeffitsiyenti bilan aralashtirish; b — x = 0 dagi qiymat.",
-      "recall": "y = kx + b; k = (y₂ − y₁)/(x₂ − x₁); b = y(0).",
-      "finish": "To‘g‘ri chiziq tenglamasini o‘rgandingiz. Keyingi dars parallel va perpendikulyar chiziqlar.",
+      "hook": "Taksi narxi: chiqim narxi va har kilometr uchun to‘lov. Bunday bog‘liqlik y = kx + b ko‘rinishida bo‘ladi. Bu yerda b nima, k esa nima?",
+      "rule": "1) To‘g‘ri chiziq tenglamasi: y = kx + b, bunda k — burchak koeffitsiyenti (qiyalik), b — y o‘qidagi kesishish. 2) Ikki nuqta orqali: k = (y₂ − y₁)/(x₂ − x₁). 3) Grafik x o‘qi bilan α burchak hosil qilsa, k = tan α. 4) b ni topish uchun tenglamaga bir nuqta qo‘yiladi.",
+      "example": "A(1; 2) va B(3; 6) orqali o‘tuvchi chiziqni topamiz. 1) k = (6 − 2)/(3 − 1) = 2. 2) y = 2x + b tenglamaga A nuqtani qo‘yamiz: 2 = 2 × 1 + b, demak b = 0. 3) Tenglama: y = 2x. Tekshirish: B(3; 6) da 2 × 3 = 6, mos.",
+      "guided": "y = −3x + 5 da k = −3, b = 5: grafik chapdan o‘ngga tushadi va y o‘qini 5 da kesadi. Xato: b ni x koeffitsiyenti bilan aralashtirish; b — x = 0 dagi qiymat. Maslahat: x = 0 qo‘yib, grafikning y o‘qini qayerda kesishini darhol tekshiring.",
+      "recall": "y = kx + b; k = (y₂ − y₁)/(x₂ − x₁); b = y(0), ya’ni y o‘qidagi kesishish.",
+      "finish": "To‘g‘ri chiziq tenglamasini o‘rgandingiz, keyingi darsda parallel va perpendikulyar chiziqlarni ko‘rib chiqamiz.",
       "checks": [
         {
           "text": "A(1; 2) va B(3; 6) nuqtalardan o‘tuvchi to‘g‘ri chiziqning burchak koeffitsiyenti nechchi?",
           "options": ["2", "4", "0,5"],
           "correctIndex": 0,
-          "explanation": "k = (6 − 2)/(3 − 1) = 2.",
+          "explanation": "k = (y₂ − y₁)/(x₂ − x₁) = (6 − 2)/(3 − 1) = 2.",
           "checkpoint": "application",
           "verify": "n(answer) === (6 - 2) / (3 - 1)"
         },
@@ -139,7 +139,7 @@
           "text": "y = 2x + 3 chiziqda x = 4 bo‘lsa, y nechchi?",
           "options": ["11", "8", "7"],
           "correctIndex": 0,
-          "explanation": "y = 2 × 4 + 3 = 11.",
+          "explanation": "x o‘rniga 4 qo‘yamiz: y = 2 × 4 + 3 = 11.",
           "checkpoint": "application",
           "verify": "n(answer) === 2 * 4 + 3"
         },
@@ -147,7 +147,7 @@
           "text": "y = −3x + 5 chiziq y o‘qini qaysi qiymatda kesadi?",
           "options": ["5", "−3", "3"],
           "correctIndex": 0,
-          "explanation": "x = 0 da y = 5: b = 5.",
+          "explanation": "x = 0 da y = 5: y o‘qidagi kesishish b = 5.",
           "checkpoint": "application",
           "verify": "n(answer) === 5"
         },
@@ -155,14 +155,14 @@
           "text": "Ikki nuqta orqali o‘tuvchi chiziqning koeffitsiyenti qanday topiladi?",
           "options": ["(y₂ − y₁)/(x₂ − x₁)", "(x₂ − x₁)/(y₂ − y₁)", "(y₂ + y₁)/(x₂ + x₁)"],
           "correctIndex": 0,
-          "explanation": "k = Δy / Δx: ordinata o‘zgarishi abssissa o‘zgarishiga nisbati.",
+          "explanation": "k = Δy / Δx: ordinata o‘zgarishining abssissa o‘zgarishiga nisbati.",
           "checkpoint": "retrieval"
         },
         {
           "text": "y = kx + b dagi b nimani bildiradi?",
           "options": ["Chiziqning y o‘qi bilan kesishish nuqtasini", "Chiziqning qiyaligini", "Chiziqning uzunligini"],
           "correctIndex": 0,
-          "explanation": "x = 0 da y = b, ya’ni y o‘qidagi kesishish.",
+          "explanation": "x = 0 da y = b, ya’ni b — y o‘qidagi kesishish qiymati.",
           "checkpoint": "retrieval"
         }
       ]
@@ -174,18 +174,18 @@
       "title": "Parallel va perpendikulyar chiziqlar",
       "summary": "k₁ = k₂ va k₁ · k₂ = −1 shartlari.",
       "minutes": 9,
-      "hook": "Relslar hech qachon kesishmaydi, devor va pol esa to‘g‘ri burchak ostida uchrashadi. To‘g‘ri chiziqlarning bunday joylashuvi faqat burchak koeffitsiyentlari orqali aniqlanadi.",
-      "rule": "Ikki to‘g‘ri chiziq: parallel, agar k₁ = k₂; perpendikulyar, agar k₁ · k₂ = −1 (ya’ni k₂ = −1/k₁). Kesishadi, agar k₁ ≠ k₂.",
-      "example": "y = 3x + 1 ga parallel chiziq: k = 3. y = 2x − 4 ga perpendikulyar: k = −1/2.",
-      "guided": "y = −x + 7 ga perpendikulyar chiziqning koeffitsiyenti: k = −1/(−1) = 1. Xato: perpendikulyarlikda k₁ = −k₂ deb o‘ylash; to‘g‘ri shart ko‘paytmaning −1 ga tengligi.",
-      "recall": "Parallel: k₁ = k₂. Perpendikulyar: k₁ · k₂ = −1.",
-      "finish": "Chiziqlar joylashuvini o‘rgandingiz. Keyingi dars aylana tenglamasi.",
+      "hook": "Relslar hech qachon kesishmaydi, devor va pol esa to‘g‘ri burchak ostida uchrashadi. To‘g‘ri chiziqlarning bunday joylashuvi qanday aniqlanadi? Bunga burchak koeffitsiyentlari javob beradi.",
+      "rule": "1) Ikki to‘g‘ri chiziq parallel bo‘ladi, agar k₁ = k₂ bo‘lsa. 2) Perpendikulyar bo‘ladi, agar k₁ · k₂ = −1 bo‘lsa (ya’ni k₂ = −1/k₁). 3) Agar k₁ ≠ k₂ bo‘lsa, chiziqlar kesishadi. Bu yerda k₁, k₂ — chiziqlarning burchak koeffitsiyentlari.",
+      "example": "y = 3x + 1 ga parallel chiziq: k = 3, chunki parallellikda qiyalik bir xil. y = 2x − 4 ga perpendikulyar chiziq: k = −1/2, chunki 2 × (−1/2) = −1. Tekshirish: ko‘paytma haqiqatan −1 ga teng.",
+      "guided": "y = −x + 7 ga perpendikulyar chiziqning koeffitsiyenti: k = −1/(−1) = 1. Xato: perpendikulyarlikda k₁ = −k₂ deb o‘ylash; to‘g‘ri shart ko‘paytmaning −1 ga tengligi. Maslahat: topilgan k ni asl k ga ko‘paytirib tekshiring.",
+      "recall": "Parallel: k₁ = k₂. Perpendikulyar: k₁ · k₂ = −1. Kesishadi: k₁ ≠ k₂.",
+      "finish": "Chiziqlar joylashuvini o‘rgandingiz, keyingi darsda aylana tenglamasiga o‘tamiz.",
       "checks": [
         {
           "text": "y = 3x + 1 chiziqqa parallel chiziqning burchak koeffitsiyenti nechchi?",
           "options": ["3", "−1/3", "1"],
           "correctIndex": 0,
-          "explanation": "Parallellik sharti: k₁ = k₂ = 3.",
+          "explanation": "Parallellik sharti k₁ = k₂, demak k = 3.",
           "checkpoint": "application",
           "verify": "n(answer) === 3"
         },
@@ -201,7 +201,7 @@
           "text": "y = −x + 7 chiziqqa perpendikulyar chiziqning koeffitsiyenti nechchi?",
           "options": ["1", "−1", "7"],
           "correctIndex": 0,
-          "explanation": "k = −1/(−1) = 1; (−1) × 1 = −1.",
+          "explanation": "k = −1/(−1) = 1; tekshirish: (−1) × 1 = −1.",
           "checkpoint": "application",
           "verify": "n(answer) === 1"
         },
@@ -209,14 +209,14 @@
           "text": "Ikki to‘g‘ri chiziq qachon parallel bo‘ladi?",
           "options": ["k₁ = k₂", "k₁ · k₂ = −1", "b₁ = b₂"],
           "correctIndex": 0,
-          "explanation": "Bir xil qiyalik: k₁ = k₂.",
+          "explanation": "Parallel chiziqlarning qiyaligi bir xil: k₁ = k₂.",
           "checkpoint": "retrieval"
         },
         {
           "text": "Perpendikulyarlik sharti qanday?",
           "options": ["k₁ · k₂ = −1", "k₁ = k₂", "k₁ + k₂ = 0"],
           "correctIndex": 0,
-          "explanation": "Qiyaliklar ko‘paytmasi −1 ga teng.",
+          "explanation": "Perpendikulyar chiziqlarning qiyaliklari ko‘paytmasi −1 ga teng.",
           "checkpoint": "retrieval"
         }
       ]
@@ -226,20 +226,20 @@
       "node": "node_math_circle_equation",
       "skill": "skill_math_graphs",
       "title": "Aylana tenglamasi",
-      "summary": "(x − a)² + (y − b)² = R².",
+      "summary": "(x − a)² + (y − b)² = R² tenglamasi, markaz va radius.",
       "minutes": 9,
-      "hook": "Radarda obyektlar markazdan ma’lum masofada aylana bo‘ylab ko‘rinadi. Markazi va radiusi berilgan aylanani tenglama bilan yozish koordinatalar geometriyasining eng foydali ko‘nikmalaridan biri.",
-      "rule": "Markazi C(a; b), radiusi R bo‘lgan aylana: (x − a)² + (y − b)² = R². Markaz koordinata boshida bo‘lsa: x² + y² = R². Nuqta aylana ustida yotadi, agar uning koordinatalari tenglamani qanoatlantirsa.",
-      "example": "(x − 2)² + (y + 3)² = 25: markaz (2; −3), radius √25 = 5. x² + y² = 49: markaz (0; 0), R = 7.",
-      "guided": "x² + y² = 16 aylana: R = √16 = 4, A(4; 0) nuqta ustida yotadi (16 + 0 = 16), B(3; 3) esa yo‘q (9 + 9 = 18 ≠ 16). Xato: R ni R² bilan almashtirish.",
-      "recall": "(x − a)² + (y − b)² = R²; markaz (a; b), radius R.",
-      "finish": "Aylana tenglamasini o‘rgandingiz. Keyingi dars nuqtadan to‘g‘ri chiziqgacha masofa.",
+      "hook": "Radarda obyektlar markazdan ma’lum masofada aylana bo‘ylab ko‘rinadi. Markazi va radiusi berilgan aylanani tenglama bilan yozish koordinatalar geometriyasining eng foydali ko‘nikmalaridan biri. U qanday ko‘rinishda bo‘ladi?",
+      "rule": "1) Markazi C(a; b), radiusi R bo‘lgan aylana: (x − a)² + (y − b)² = R², bunda (a; b) — markaz, R — radius. 2) Markaz koordinata boshida bo‘lsa: x² + y² = R². 3) Nuqta aylana ustida yotadi, agar uning koordinatalari tenglamani qanoatlantirsa.",
+      "example": "(x − 2)² + (y + 3)² = 25 ni tahlil qilamiz. 1) Qavs ichidagi sonlar ishorasi teskari olinadi: markaz (2; −3). 2) Radius: R = √25 = 5. Ikkinchi misol: x² + y² = 49 → markaz (0; 0), R = 7. Tekshirish: aylana markazdan 5 birlik masofada yotgan barcha nuqtalarni o‘z ichiga oladi.",
+      "guided": "x² + y² = 16 aylana: R = √16 = 4. A(4; 0) nuqta ustida yotadi (16 + 0 = 16), B(3; 3) esa yo‘q (9 + 9 = 18 ≠ 16). Xato: R ni R² bilan almashtirish; tenglamada o‘ng tomonda kvadrat turadi. Maslahat: nuqtani tekshirishda koordinatalarni tenglamaga qo‘yib, chap va o‘ng tomon tengligini solishtiring.",
+      "recall": "(x − a)² + (y − b)² = R²; markaz (a; b), radius R; markaz boshda bo‘lsa x² + y² = R².",
+      "finish": "Aylana tenglamasini o‘rgandingiz, keyingi darsda nuqtadan to‘g‘ri chiziqgacha masofani hisoblaymiz.",
       "checks": [
         {
           "text": "(x − 2)² + (y + 3)² = 25 aylananing markazi va radiusi qanday?",
           "options": ["(2; −3), R = 5", "(−2; 3), R = 5", "(2; −3), R = 25"],
           "correctIndex": 0,
-          "explanation": "a = 2, b = −3, R = √25 = 5.",
+          "explanation": "Qavs ichidagi ishoralar teskari olinadi: a = 2, b = −3, radius esa R = √25 = 5.",
           "checkpoint": "application",
           "verify": "answer === '(2; −3), R = 5'"
         },
@@ -247,7 +247,7 @@
           "text": "Markazi (0; 0), radiusi 4 bo‘lgan aylana tenglamasi qanday?",
           "options": ["x² + y² = 16", "x² + y² = 4", "(x − 4)² + (y − 4)² = 16"],
           "correctIndex": 0,
-          "explanation": "x² + y² = R² = 16.",
+          "explanation": "Markaz boshda bo‘lsa x² + y² = R², R = 4 bo‘lgani uchun o‘ng tomon 16.",
           "checkpoint": "application",
           "verify": "answer === 'x² + y² = 16'"
         },
@@ -255,7 +255,7 @@
           "text": "x² + y² = 49 aylananing radiusi nechchi?",
           "options": ["7", "49", "14"],
           "correctIndex": 0,
-          "explanation": "R = √49 = 7.",
+          "explanation": "Tenglamada R² = 49, demak R = √49 = 7.",
           "checkpoint": "application",
           "verify": "n(answer) === Math.sqrt(49)"
         },
@@ -263,14 +263,14 @@
           "text": "Markazi (a; b), radiusi R bo‘lgan aylana tenglamasi qanday?",
           "options": ["(x − a)² + (y − b)² = R²", "(x + a)² + (y + b)² = R", "(x − a) + (y − b) = R"],
           "correctIndex": 0,
-          "explanation": "Markazdan uzoqlik R ga teng: masofa formulasi kvadratga ko‘tarilgan.",
+          "explanation": "Markazdan uzoqlik R ga teng: masofa formulasi kvadratga ko‘tariladi.",
           "checkpoint": "retrieval"
         },
         {
           "text": "Qaysi nuqta x² + y² = 25 aylana ustida yotadi?",
           "options": ["(3; 4)", "(5; 5)", "(0; 0)"],
           "correctIndex": 0,
-          "explanation": "3² + 4² = 9 + 16 = 25.",
+          "explanation": "3² + 4² = 9 + 16 = 25: faqat shu nuqta tenglamani qanoatlantiradi.",
           "checkpoint": "retrieval"
         }
       ]
@@ -280,14 +280,14 @@
       "node": "node_math_point_line_distance",
       "skill": "skill_math_graphs",
       "title": "Nuqtadan to‘g‘ri chiziqgacha masofa",
-      "summary": "d = |Ax₀ + By₀ + C| / √(A² + B²).",
+      "summary": "d = |Ax₀ + By₀ + C| / √(A² + B²) formulasi.",
       "minutes": 10,
-      "hook": "Yangi qurilish uchun yo‘ldan eng qisqa masofani aniqlash kerak: perpendikulyar bo‘ylab o‘lchanadi. Nuqta va to‘g‘ri chiziq berilganda bu masofani formula bir qatorda hisoblaydi.",
-      "rule": "M(x₀; y₀) nuqtadan Ax + By + C = 0 chiziqgacha masofa: d = |Ax₀ + By₀ + C| / √(A² + B²). Modul suratda ishorani yo‘qotadi, maxraj chiziq normal vektorining uzunligi.",
-      "example": "M(2; 3) va 3x + 4y − 6 = 0: d = |6 + 12 − 6| / √(9 + 16) = 12/5 = 2,4.",
-      "guided": "M(0; 0) va 3x + 4y − 10 = 0: d = 10/5 = 2. Xato: y = kx + b ko‘rinishidagi chiziqni to‘g‘ridan-to‘g‘ri formulaga qo‘yish; avval Ax + By + C = 0 ko‘rinishga keltirish kerak.",
-      "recall": "Nuqtadan chiziqgacha masofa: d = |Ax₀ + By₀ + C| / √(A² + B²).",
-      "finish": "Koordinatalar geometriyasi modulini yakunladingiz! Keyingi modulda funksiyalar tahliliga o‘tamiz.",
+      "hook": "Yangi qurilish uchun yo‘ldan eng qisqa masofani aniqlash kerak: u perpendikulyar bo‘ylab o‘lchanadi. Nuqta va to‘g‘ri chiziq berilganda bu masofani bitta formula bilan hisoblash mumkin. U qanday ko‘rinishda?",
+      "rule": "1) M(x₀; y₀) nuqtadan Ax + By + C = 0 chiziqgacha masofa: d = |Ax₀ + By₀ + C| / √(A² + B²), bunda A, B, C — chiziq tenglamasining koeffitsiyentlari. 2) Modul suratda ishorani yo‘qotadi: masofa manfiy bo‘lmaydi. 3) Maxraj chiziq normal vektorining uzunligi.",
+      "example": "M(2; 3) nuqta va 3x + 4y − 6 = 0 chiziq berilgan. 1) Surat: |3 × 2 + 4 × 3 − 6| = |6 + 12 − 6| = 12. 2) Maxraj: √(9 + 16) = 5. 3) d = 12/5 = 2,4. Tekshirish: suratni qayta hisoblang: 6 + 12 − 6 = 12, maxraj 5, demak natija to‘g‘ri.",
+      "guided": "M(0; 0) va 3x + 4y − 10 = 0: d = |−10|/5 = 2. Xato: y = kx + b ko‘rinishidagi chiziqni to‘g‘ridan-to‘g‘ri formulaga qo‘yish; avval Ax + By + C = 0 ko‘rinishga keltirish kerak. Maslahat: formulaga x₀, y₀ ni almashtirmasdan oldin tenglama to‘g‘ri ko‘rinishda ekanini tekshiring.",
+      "recall": "Nuqtadan chiziqgacha masofa: d = |Ax₀ + By₀ + C| / √(A² + B²); chiziq Ax + By + C = 0 ko‘rinishida bo‘lishi shart.",
+      "finish": "Koordinatalar geometriyasi modulini yakunladingiz, keyingi modulda funksiyalar tahliliga o‘tamiz.",
       "checks": [
         {
           "text": "M(0; 0) nuqtadan 3x + 4y − 10 = 0 chiziqgacha masofa nechchi?",
@@ -309,7 +309,7 @@
           "text": "M(1; 1) nuqtadan x + y − 4 = 0 chiziqgacha masofa nechchi?",
           "options": ["√2", "2", "1"],
           "correctIndex": 0,
-          "explanation": "d = |2 − 4| / √2 = √2 ≈ 1,41.",
+          "explanation": "d = |1 + 1 − 4| / √(1 + 1) = 2/√2 = √2 ≈ 1,41.",
           "checkpoint": "application",
           "verify": "answer === '√2'"
         },
@@ -317,14 +317,14 @@
           "text": "Nuqtadan to‘g‘ri chiziqgacha masofa qaysi formula bilan topiladi?",
           "options": ["|Ax₀ + By₀ + C| / √(A² + B²)", "(Ax₀ + By₀ + C) / (A + B)", "√(A² + B²) / |C|"],
           "correctIndex": 0,
-          "explanation": "Suratda modulli chiziqli ifoda, maxrajda normal vektor uzunligi.",
+          "explanation": "Suratda modulli chiziqli ifoda, maxrajda esa normal vektor uzunligi turadi.",
           "checkpoint": "retrieval"
         },
         {
           "text": "Formuladagi modul nima uchun kerak?",
           "options": ["Masofa manfiy bo‘lmasligi uchun", "Hisobni tezlashtirish uchun", "A va B ni qisqartirish uchun"],
           "correctIndex": 0,
-          "explanation": "Nuqta chiziqning istalgan tomonida bo‘lishi mumkin, masofa esa har doim musbat.",
+          "explanation": "Nuqta chiziqning istalgan tomonida bo‘lishi mumkin, masofa esa har doim musbat bo‘ladi.",
           "checkpoint": "retrieval"
         }
       ]

@@ -8,20 +8,20 @@
       "node": "node_math_function_concept",
       "skill": "skill_math_functions",
       "title": "Funksiya tushunchasi",
-      "summary": "f(x), aniqlanish sohasi va qiymatlar sohasi.",
+      "summary": "f(x), aniqlanish sohasi D(f) va qiymatlar sohasi E(f).",
       "minutes": 9,
-      "hook": "Taksi hisoblagichi har bir kilometrga bitta narx yozadi: har bir kirish qiymatiga bitta chiqish qiymati mos keladi. Aynan shu qoida funksiyadir: x ga bitta y.",
-      "rule": "Funksiya y = f(x) — har bir x ga bitta y mos qo‘yadigan qoida. Aniqlanish sohasi D(f) — x qabul qiladigan barcha qiymatlar; qiymatlar sohasi E(f) — f(x) qabul qiladigan barcha qiymatlar.",
-      "example": "f(x) = x² − 1: f(0) = −1, f(2) = 3, f(−2) = 3. D(f) = barcha sonlar, E(f) = [−1; +∞), chunki kvadrat hech qachon manfiy emas.",
-      "guided": "f(x) = √x: D(f) = [0; +∞), chunki manfiy sondan haqiqiy ildiz chiqmaydi; E(f) ham [0; +∞). Xato: aniqlanish sohasini e’tiborsiz qoldirish; maxraj nolga teng bo‘lishi yoki ildiz ostida manfiy son bo‘lishi mumkin emas.",
+      "hook": "Taksi hisoblagichi har bir kilometrga bitta narx yozadi: har bir kirish qiymatiga bitta chiqish qiymati mos keladi. Aynan shu qoida funksiya deyiladi. x ga bitta y — boshqasi yo‘q.",
+      "rule": "1) Funksiya y = f(x) — har bir x ga bitta y mos qo‘yadigan qoida. 2) Aniqlanish sohasi D(f) — x qabul qiladigan barcha qiymatlar. 3) Qiymatlar sohasi E(f) — f(x) qabul qiladigan barcha qiymatlar. 4) Maxraj nolga teng bo‘lmasligi va ildiz ostida manfiy son bo‘lmasligi kerak.",
+      "example": "f(x) = x² − 1 ni tekshiramiz. 1) Qiymatlar: f(0) = −1, f(2) = 3, f(−2) = 3. 2) D(f) = barcha sonlar, chunki har qanday x uchun hisoblash mumkin. 3) E(f) = [−1; +∞), chunki kvadrat hech qachon manfiy bo‘lmaydi, eng kichik qiymat esa −1.",
+      "guided": "f(x) = √x: D(f) = [0; +∞), chunki manfiy sondan haqiqiy ildiz chiqmaydi; E(f) ham [0; +∞). Xato: aniqlanish sohasini e’tiborsiz qoldirish; maxraj nolga teng bo‘lishi yoki ildiz ostida manfiy son bo‘lishi mumkin emas. Maslahat: ifodani ko‘rib, xavfli joyni (maxraj, ildiz) avval tekshiring.",
       "recall": "D(f) — x qiymatlari, E(f) — f(x) qiymatlari; 1/x da x ≠ 0, √x da x ≥ 0.",
-      "finish": "Funksiya tushunchasini o‘rgandingiz. Keyingi dars nollar va ishoralar.",
+      "finish": "Funksiya tushunchasini o‘rgandingiz, keyingi darsda nollar va ishoralarni aniqlaymiz.",
       "checks": [
         {
           "text": "f(x) = 2x + 1 bo‘lsa, f(3) nechchi?",
           "options": ["7", "6", "5"],
           "correctIndex": 0,
-          "explanation": "f(3) = 2 × 3 + 1 = 7.",
+          "explanation": "x o‘rniga 3 qo‘yamiz: f(3) = 2 × 3 + 1 = 7.",
           "checkpoint": "application",
           "verify": "n(answer) === 2 * 3 + 1"
         },
@@ -29,7 +29,7 @@
           "text": "f(x) = x² bo‘lsa, f(−4) nechchi?",
           "options": ["16", "−16", "8"],
           "correctIndex": 0,
-          "explanation": "f(−4) = (−4)² = 16.",
+          "explanation": "f(−4) = (−4)² = 16: manfiy sonning kvadrati musbat.",
           "checkpoint": "application",
           "verify": "n(answer) === (-4) ** 2"
         },
@@ -52,7 +52,7 @@
           "text": "Qiymatlar sohasi E(f) nima?",
           "options": ["f(x) qabul qiladigan barcha qiymatlar", "x qabul qiladigan barcha qiymatlar", "Grafikning gorizontal uzunligi"],
           "correctIndex": 0,
-          "explanation": "E(f) — funksiyaning chiqish qiymatlari to‘plami.",
+          "explanation": "E(f) — funksiyaning chiqish qiymatlari to‘plami; kirish qiymatlari esa D(f) deyiladi.",
           "checkpoint": "retrieval"
         }
       ]
@@ -64,18 +64,18 @@
       "title": "Nollar va ishoralar",
       "summary": "f(x) = 0 yechimlari va ishora oraliqlari.",
       "minutes": 9,
-      "hook": "Funksiya grafigi x o‘qini kesib o‘tadigan joylar uning nollaridir. Ularni topsangiz, grafik qayerda musbat, qayerda manfiy ekanini ham oraliqlarga bo‘lib aniqlash mumkin.",
-      "rule": "Funksiya noli — f(x) = 0 bo‘ladigan x. Ishora oraliqlari nollar bilan bo‘linadi: har oraliqda f(x) yo musbat, yo manfiy. Kvadrat funksiyada nollarni ko‘paytuvchilarga ajratish oson: x² − a² = (x − a)(x + a).",
-      "example": "f(x) = x² − 4 = (x − 2)(x + 2): nollar x = −2 va x = 2. x < −2 da musbat, −2 < x < 2 da manfiy, x > 2 da musbat.",
-      "guided": "f(x) = x² − 9 = (x − 3)(x + 3): nollar ±3, oraliqda sinov nuqtasi x = 0: f(0) = −9 < 0, demak (−3; 3) da manfiy. Xato: faqat nollarni topib, ishoralarni tekshirmaslik.",
-      "recall": "Nol: f(x) = 0. Ishora oraliqlari nollar bilan bo‘linadi.",
-      "finish": "Nollar va ishoralarni o‘rgandingiz. Keyingi dars o‘sish va kamayish.",
+      "hook": "Funksiya grafigi x o‘qini kesib o‘tadigan joylar uning nollaridir. Ularni topsangiz, grafik qayerda musbat, qayerda manfiy ekanini ham oraliqlarga bo‘lib aniqlash mumkin. Buni qanday qilish kerak?",
+      "rule": "1) Funksiya noli — f(x) = 0 bo‘ladigan x. 2) Ishora oraliqlari nollar bilan bo‘linadi: har oraliqda f(x) yo musbat, yo manfiy. 3) Har oraliqdan bitta sinov nuqtasi olib, ishorani tekshirish mumkin. 4) Kvadrat funksiyada nollarni ko‘paytuvchilarga ajratish oson: x² − a² = (x − a)(x + a).",
+      "example": "f(x) = x² − 4 = (x − 2)(x + 2) ni tahlil qilamiz. 1) Nollar: x = −2 va x = 2. 2) Oraliqlar: x < −2, −2 < x < 2, x > 2. 3) Sinov nuqtalari: x = −3 da f = 5 > 0, x = 0 da f = −4 < 0, x = 3 da f = 5 > 0. Demak: musbat, manfiy, musbat.",
+      "guided": "f(x) = x² − 9 = (x − 3)(x + 3): nollar ±3. Oraliqdan sinov nuqtasi x = 0: f(0) = −9 < 0, demak (−3; 3) da manfiy. Xato: faqat nollarni topib, ishoralarni tekshirmaslik. Maslahat: har oraliqdan bittadan sinov nuqtasi olish kifoya.",
+      "recall": "Nol: f(x) = 0. Ishora oraliqlari nollar bilan bo‘linadi; har oraliqda sinov nuqtasi bilan ishora aniqlanadi.",
+      "finish": "Nollar va ishoralarni o‘rgandingiz, keyingi darsda o‘sish va kamayishni ko‘rib chiqamiz.",
       "checks": [
         {
           "text": "f(x) = x − 5 funksiyaning noli nechchi?",
           "options": ["5", "−5", "0"],
           "correctIndex": 0,
-          "explanation": "x − 5 = 0 → x = 5.",
+          "explanation": "Nol ta’rifi bo‘yicha x − 5 = 0, demak x = 5.",
           "checkpoint": "application",
           "verify": "n(answer) === 5"
         },
@@ -83,7 +83,7 @@
           "text": "f(x) = x² − 9 funksiyaning nollari qaysilar?",
           "options": ["3 va −3", "9", "Faqat 3"],
           "correctIndex": 0,
-          "explanation": "(x − 3)(x + 3) = 0 → x = 3 va x = −3.",
+          "explanation": "(x − 3)(x + 3) = 0, demak x = 3 yoki x = −3.",
           "checkpoint": "application",
           "verify": "answer === '3 va −3'"
         },
@@ -91,7 +91,7 @@
           "text": "f(x) = x² − 4 uchun x = 0 nuqtada ishora qanday?",
           "options": ["Manfiy", "Musbat", "Nol"],
           "correctIndex": 0,
-          "explanation": "f(0) = −4 < 0: oraliqda manfiy.",
+          "explanation": "f(0) = −4 < 0: (−2; 2) oraliqda funksiya manfiy.",
           "checkpoint": "application",
           "verify": "answer === 'Manfiy'"
         },
@@ -99,7 +99,7 @@
           "text": "Funksiya noli nima?",
           "options": ["f(x) = 0 bo‘ladigan x", "f(0) qiymati", "Grafikning eng baland nuqtasi"],
           "correctIndex": 0,
-          "explanation": "Nol — funksiya qiymati nolga aylanadigan argument.",
+          "explanation": "Nol — funksiya qiymati nolga aylanadigan argument x.",
           "checkpoint": "retrieval"
         },
         {
@@ -116,14 +116,14 @@
       "node": "node_math_graph_intervals",
       "skill": "skill_math_functions",
       "title": "O‘sish va kamayish",
-      "summary": "Funksiyaning monotonlik oraliqlari va ekstremum nuqtalari.",
+      "summary": "Monotonlik oraliqlari va ekstremum nuqtalari.",
       "minutes": 9,
       "hook": "Tog‘ yo‘lida avval ko‘tarilasiz, cho‘qqidan keyin tushasiz. Grafik ham shunday: ba’zi oraliqlarda o‘sadi, ba’zilarida kamayadi. Cho‘qqi nuqtasi eng katta yoki eng kichik qiymat beradi.",
-      "rule": "Intervalda x oshganda f(x) oshsa, funksiya o‘sadi; kamaysa, kamayadi. f(x) = x²: (−∞; 0] da kamayadi, [0; +∞) da o‘sadi, x = 0 da eng kichik qiymat 0. f(x) = kx + b barcha joyda o‘sadi (k > 0) yoki kamayadi (k < 0).",
-      "example": "f(x) = x² − 2x = (x − 1)² − 1: uchi x = 1, eng kichik qiymat −1; (−∞; 1] kamayadi, [1; +∞) o‘sadi.",
-      "guided": "f(x) = −x² parabola: uchi x = 0 da eng katta qiymat 0, (−∞; 0] o‘sadi, [0; +∞) kamayadi. Xato: «o‘sish» ni funksiya qiymatining ishorasi bilan aralashtirish; o‘sish-x oshganda f(x) oshishi.",
+      "rule": "1) Intervalda x oshganda f(x) oshsa, funksiya o‘sadi; kamaysa, kamayadi. 2) f(x) = x²: (−∞; 0] da kamayadi, [0; +∞) da o‘sadi, x = 0 da eng kichik qiymat 0. 3) f(x) = kx + b barcha joyda o‘sadi (k > 0) yoki kamayadi (k < 0). 4) Parabola uchi x = −b/(2a).",
+      "example": "f(x) = x² − 2x ni tahlil qilamiz. 1) To‘liq kvadratga ajratamiz: (x − 1)² − 1. 2) Uchi x = 1 da, eng kichik qiymat −1. 3) (−∞; 1] da kamayadi, [1; +∞) da o‘sadi. Tekshirish: x = 0 va x = 2 da qiymat bir xil 0, ya’ni simmetriya x = 1 atrofida.",
+      "guided": "f(x) = −x² parabola: uchi x = 0 da eng katta qiymat 0, (−∞; 0] o‘sadi, [0; +∞) kamayadi. Xato: «o‘sish» ni funksiya qiymatining ishorasi bilan aralashtirish; o‘sish degani x oshganda f(x) oshishi. Maslahat: ikkita x qiymatida f(x) ni hisoblab solishtiring.",
       "recall": "O‘sish: x↑ → f(x)↑. Kamayish: x↑ → f(x)↓. Parabola uchi x = −b/(2a).",
-      "finish": "Monotonlikni o‘rgandingiz. Keyingi dars juft va toq funksiyalar.",
+      "finish": "Monotonlikni o‘rgandingiz, keyingi darsda juft va toq funksiyalar bilan tanishamiz.",
       "checks": [
         {
           "text": "f(x) = x² funksiya qaysi intervalda kamayadi?",
@@ -137,7 +137,7 @@
           "text": "f(x) = 2x + 1 funksiya qanday harakat qiladi?",
           "options": ["Barcha joyda o‘sadi", "Barcha joyda kamayadi", "Avval o‘sadi, keyin kamayadi"],
           "correctIndex": 0,
-          "explanation": "k = 2 > 0, shuning uchun funksiya o‘sadi.",
+          "explanation": "k = 2 > 0, shuning uchun funksiya barcha joyda o‘sadi.",
           "checkpoint": "application"
         },
         {
@@ -171,18 +171,18 @@
       "title": "Juft va toq funksiyalar",
       "summary": "f(−x) = f(x) va f(−x) = −f(x) shartlari.",
       "minutes": 9,
-      "hook": "Ayrim grafiklar oynaga qarashgan: y o‘qiga nisbatan simmetrik. Boshqalari esa koordinata boshiga nisbatan. Bu simmetriyani bitta algebraik shart bilan aniqlash mumkin.",
-      "rule": "Juft funksiya: f(−x) = f(x), grafigi y o‘qiga simmetrik (masalan x², x⁴, cos x). Toq funksiya: f(−x) = −f(x), grafigi koordinata boshiga simmetrik (masalan x³, 1/x, sin x). Har qanday funksiya ham juft, ham toq bo‘lishi shart emas.",
-      "example": "f(x) = x⁴: f(−2) = 16 = f(2) — juft. g(x) = x³: g(−2) = −8 = −g(2) — toq. h(x) = x + 1: h(−1) = 0, h(1) = 2, −h(1) = −2 — na juft, na toq.",
-      "guided": "f(x) = x² + 3: f(−x) = (−x)² + 3 = x² + 3 = f(x), demak juft. Xato: faqat bitta nuqtani tekshirib xulosa qilish; shart barcha x uchun bajarilishi kerak.",
+      "hook": "Ayrim grafiklar oynaga qarashgan: y o‘qiga nisbatan simmetrik. Boshqalari esa koordinata boshiga nisbatan simmetrik. Bu simmetriyani bitta algebraik shart bilan aniqlash mumkin.",
+      "rule": "1) Juft funksiya: f(−x) = f(x), grafigi y o‘qiga simmetrik (masalan x², x⁴, cos x). 2) Toq funksiya: f(−x) = −f(x), grafigi koordinata boshiga simmetrik (masalan x³, 1/x, sin x). 3) Har qanday funksiya ham juft, ham toq bo‘lishi shart emas.",
+      "example": "Uchta funksiyani tekshiramiz. 1) f(x) = x⁴: f(−2) = 16 = f(2) — juft. 2) g(x) = x³: g(−2) = −8 = −g(2) — toq. 3) h(x) = x + 1: h(−1) = 0, h(1) = 2, −h(1) = −2; 0 ≠ 2 va 0 ≠ −2, demak na juft, na toq.",
+      "guided": "f(x) = x² + 3: f(−x) = (−x)² + 3 = x² + 3 = f(x), demak juft. Xato: faqat bitta nuqtani tekshirib xulosa qilish; shart barcha x uchun bajarilishi kerak. Maslahat: x ni harf bilan almashtirib tekshiring, son bilan emas.",
       "recall": "Juft funksiya: f(−x) = f(x). Toq funksiya: f(−x) = −f(x).",
-      "finish": "Juftlik va toqlikni o‘rgandingiz. Keyingi dars ko‘rsatkichli funksiya.",
+      "finish": "Juftlik va toqlikni o‘rgandingiz, keyingi darsda ko‘rsatkichli funksiyaga o‘tamiz.",
       "checks": [
         {
           "text": "f(x) = x⁴ qanday funksiya?",
           "options": ["Juft", "Toq", "Na juft, na toq"],
           "correctIndex": 0,
-          "explanation": "(−x)⁴ = x⁴: f(−x) = f(x).",
+          "explanation": "(−x)⁴ = x⁴, ya’ni f(−x) = f(x): juft funksiya sharti.",
           "checkpoint": "application",
           "verify": "answer === 'Juft'"
         },
@@ -190,7 +190,7 @@
           "text": "f(x) = x³ qanday funksiya?",
           "options": ["Toq", "Juft", "Na juft, na toq"],
           "correctIndex": 0,
-          "explanation": "(−x)³ = −x³: f(−x) = −f(x).",
+          "explanation": "(−x)³ = −x³, ya’ni f(−x) = −f(x): toq funksiya sharti.",
           "checkpoint": "application",
           "verify": "answer === 'Toq'"
         },
@@ -206,14 +206,14 @@
           "text": "Juft funksiyaning sharti qanday?",
           "options": ["f(−x) = f(x)", "f(−x) = −f(x)", "f(x) = 0"],
           "correctIndex": 0,
-          "explanation": "Simmetriya y o‘qiga nisbatan: f(−x) = f(x).",
+          "explanation": "Simmetriya y o‘qiga nisbatan bo‘lsa, f(−x) = f(x).",
           "checkpoint": "retrieval"
         },
         {
           "text": "Toq funksiya grafigi nimaga nisbatan simmetrik?",
           "options": ["Koordinata boshiga", "y o‘qiga", "x o‘qiga"],
           "correctIndex": 0,
-          "explanation": "f(−x) = −f(x) sharti 180° burilish simmetriyasini beradi.",
+          "explanation": "f(−x) = −f(x) sharti koordinata boshiga nisbatan simmetriyani beradi.",
           "checkpoint": "retrieval"
         }
       ]
@@ -226,11 +226,11 @@
       "summary": "y = aˣ, daraja xossalari va grafik harakati.",
       "minutes": 10,
       "hook": "Bakteriyalar har soatda ikki barobar ko‘payadi: 1, 2, 4, 8, ... Bu o‘sish qo‘shilish emas, ko‘paytirish bilan boradi. Uni y = 2ˣ ko‘rsatkichli funksiya tasvirlaydi.",
-      "rule": "y = aˣ, bunda a > 0, a ≠ 1. a > 1 da funksiya o‘sadi, 0 < a < 1 da kamayadi; grafik (0; 1) nuqtadan o‘tadi. Daraja xossalari: aⁿ · aᵐ = aⁿ⁺ᵐ; aⁿ / aᵐ = aⁿ⁻ᵐ; (aⁿ)ᵐ = aⁿᵐ; a⁰ = 1; a⁻ⁿ = 1/aⁿ.",
-      "example": "2³ = 8; 2⁻¹ = 0,5; 2⁰ = 1; 2⁴ · 2⁻² = 2² = 4.",
-      "guided": "2⁻² = 1/2² = 1/4 = 0,25. Xato: manfiy darajani manfiy son bilan aralashtirish; 2⁻² = 0,25, −4 emas.",
-      "recall": "a⁰ = 1; a⁻ⁿ = 1/aⁿ; aⁿ · aᵐ = aⁿ⁺ᵐ; (aⁿ)ᵐ = aⁿᵐ.",
-      "finish": "Ko‘rsatkichli funksiyani o‘rgandingiz. Keyingi dars logarifm.",
+      "rule": "1) y = aˣ, bunda a > 0, a ≠ 1. 2) a > 1 da funksiya o‘sadi, 0 < a < 1 da kamayadi; grafik (0; 1) nuqtadan o‘tadi, chunki a⁰ = 1. 3) Daraja xossalari: aⁿ · aᵐ = aⁿ⁺ᵐ; aⁿ / aᵐ = aⁿ⁻ᵐ; (aⁿ)ᵐ = aⁿᵐ; a⁰ = 1; a⁻ⁿ = 1/aⁿ.",
+      "example": "Daraja xossalarini tekshiramiz. 1) 2³ = 8. 2) 2⁻¹ = 1/2 = 0,5. 3) 2⁰ = 1. 4) 2⁴ · 2⁻² = 2⁴⁻² = 2² = 4. Tekshirish: 16 × 0,25 = 4, mos.",
+      "guided": "2⁻² = 1/2² = 1/4 = 0,25. Xato: manfiy darajani manfiy son bilan aralashtirish; 2⁻² = 0,25, −4 emas. Maslahat: manfiy daraja ko‘rsa, avval kasrga aylantiring: a⁻ⁿ = 1/aⁿ.",
+      "recall": "a⁰ = 1; a⁻ⁿ = 1/aⁿ; aⁿ · aᵐ = aⁿ⁺ᵐ; aⁿ / aᵐ = aⁿ⁻ᵐ; (aⁿ)ᵐ = aⁿᵐ.",
+      "finish": "Ko‘rsatkichli funksiyani o‘rgandingiz, keyingi darsda logarifm tushunchasiga o‘tamiz.",
       "checks": [
         {
           "text": "2⁴ nechchi?",
@@ -244,7 +244,7 @@
           "text": "3² · 3³ nechchi?",
           "options": ["243", "729", "45"],
           "correctIndex": 0,
-          "explanation": "3²⁺³ = 3⁵ = 243.",
+          "explanation": "Bir xil asosda darajalar qo‘shiladi: 3²⁺³ = 3⁵ = 243.",
           "checkpoint": "application",
           "verify": "n(answer) === 3 ** (2 + 3)"
         },
@@ -252,7 +252,7 @@
           "text": "2⁻² nechchi?",
           "options": ["0,25", "−4", "4"],
           "correctIndex": 0,
-          "explanation": "2⁻² = 1/4 = 0,25.",
+          "explanation": "Manfiy daraja kasr beradi: 2⁻² = 1/4 = 0,25.",
           "checkpoint": "application",
           "verify": "n(answer) === 2 ** -2"
         },
@@ -260,7 +260,7 @@
           "text": "a⁰ (a ≠ 0) nimaga teng?",
           "options": ["1", "0", "a"],
           "correctIndex": 0,
-          "explanation": "aⁿ / aⁿ = a⁰ = 1.",
+          "explanation": "aⁿ / aⁿ = a⁰, har qanday noldan farqli sonning o‘ziga nisbati esa 1.",
           "checkpoint": "retrieval"
         },
         {
@@ -279,12 +279,12 @@
       "title": "Logarifm tushunchasi",
       "summary": "log_a b = c ⟺ aᶜ = b va oddiy xossalari.",
       "minutes": 10,
-      "hook": "Ko‘rsatkichli o‘sishni teskari yo‘nalishda qanday o‘qish mumkin: 2 dan nechchi darajada 8 hosil bo‘ladi? Bu savolga logarifm javob beradi: log₂ 8 = 3.",
-      "rule": "log_a b = c ⟺ aᶜ = b, bunda a > 0, a ≠ 1, b > 0. log_a 1 = 0; log_a a = 1. Xossalar: log_a(xy) = log_a x + log_a y; log_a(x/y) = log_a x − log_a y; log_a xⁿ = n log_a x.",
-      "example": "log₂ 8 = 3, chunki 2³ = 8. log₃ 9 = 2, chunki 3² = 9. log₅ 1 = 0.",
-      "guided": "log₂ 16 = 4, chunki 2⁴ = 16. Xato: logarifmni ildiz bilan aralashtirish; log_a b darajani beradi, ildiz esa asosni.",
-      "recall": "log_a b = c ⟺ aᶜ = b; log_a 1 = 0; log_a a = 1.",
-      "finish": "Funksiyalar tahlili moduli yakunlandi! Keyingi modulda hosila va matematik analiz asoslariga o‘tamiz.",
+      "hook": "Ko‘rsatkichli o‘sishni teskari yo‘nalishda qanday o‘qish mumkin: 2 dan qaysi darajada 8 hosil bo‘ladi? Bu savolga logarifm javob beradi: log₂ 8 = 3, chunki 2³ = 8.",
+      "rule": "1) Ta’rif: log_a b = c ⟺ aᶜ = b, bunda a > 0, a ≠ 1, b > 0. 2) log_a 1 = 0 va log_a a = 1. 3) Xossalar: log_a(xy) = log_a x + log_a y; log_a(x/y) = log_a x − log_a y; log_a xⁿ = n log_a x.",
+      "example": "Bir nechta logarifmni hisoblaymiz. 1) log₂ 8 = 3, chunki 2³ = 8. 2) log₃ 9 = 2, chunki 3² = 9. 3) log₅ 1 = 0, chunki 5⁰ = 1. Tekshirish: har safar ta’rifga qaytib, asosni darajaga ko‘tarib ko‘rish mumkin.",
+      "guided": "log₂ 16 = 4, chunki 2⁴ = 16. Xato: logarifmni ildiz bilan aralashtirish; log_a b darajani beradi, ildiz esa asosni. Maslahat: javobni «a ni shu darajaga ko‘tarsam b chiqadi» deb tekshiring.",
+      "recall": "log_a b = c ⟺ aᶜ = b; log_a 1 = 0; log_a a = 1; log_a(xy) = log_a x + log_a y.",
+      "finish": "Funksiyalar tahlili moduli yakunlandi, keyingi modulda hosila va matematik analiz asoslariga o‘tamiz.",
       "checks": [
         {
           "text": "log₂ 8 nechchi?",
@@ -321,7 +321,7 @@
           "text": "log_a(xy) nimaga teng?",
           "options": ["log_a x + log_a y", "log_a x · log_a y", "log_a x − log_a y"],
           "correctIndex": 0,
-          "explanation": "Ko‘paytmaning logarifmi logarifmlar yig‘indisi.",
+          "explanation": "Ko‘paytmaning logarifmi logarifmlar yig‘indisiga teng.",
           "checkpoint": "retrieval"
         }
       ]
