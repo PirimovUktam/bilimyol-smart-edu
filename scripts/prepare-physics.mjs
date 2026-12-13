@@ -665,7 +665,7 @@ const lessonRows = modules.flatMap((moduleData, moduleIndex) => {
       summary: lesson.summary,
       nextStepBridge: lesson.nextStepBridge,
     };
-    return `  (${sqlString(lesson.id)}, ${sqlString(courseId)}, ${sqlString(skillId)}, ${sqlString(lesson.title)}, ${sqlString(lesson.description)}, ${lesson.estimatedMinutes}, ${sqlJson(steps)}, ${sqlJson(reinfQuestion)}, ${sqlJson(physicsContent)}, true, false)`;
+    return `  (\n    ${sqlString(lesson.id)}, ${sqlString(courseId)}, ${sqlString(skillId)}, ${sqlString(lesson.title)}, ${sqlString(lesson.description)}, ${lesson.estimatedMinutes},\n    ${sqlJson(steps)},\n    ${sqlJson(reinfQuestion)},\n    ${sqlJson(physicsContent)},\n    true, false\n  )`;
   });
 });
 
@@ -699,7 +699,7 @@ const assessmentLessonRows = [
       summary: [`O‘tish chegarasi: ${assessment.requiredScore}%.`],
       nextStepBridge: 'Keyingi modul darslariga o‘ting.',
     };
-    return `  (${sqlString(lessonId)}, ${sqlString(courseId)}, ${sqlString(skillId)}, ${sqlString(assessment.title)}, ${sqlString(assessment.description)}, ${assessment.estimatedMinutes}, ${sqlJson(steps)}, ${sqlJson(reinf)}, ${sqlJson(physicsContent)}, true, false)`;
+    return `  (\n    ${sqlString(lessonId)}, ${sqlString(courseId)}, ${sqlString(skillId)}, ${sqlString(assessment.title)}, ${sqlString(assessment.description)}, ${assessment.estimatedMinutes},\n    ${sqlJson(steps)},\n    ${sqlJson(reinf)},\n    ${sqlJson(physicsContent)},\n    true, false\n  )`;
   }),
   (() => {
     const skillId = 'skill_phys_08';
@@ -728,7 +728,7 @@ const assessmentLessonRows = [
       summary: [`Yakuniy A+ Mock Imtihoni o‘tish chegarasi: ${finalAssessment.requiredScore}%.`],
       nextStepBridge: 'Xato qilingan mavzularni flashcard va virtual laboratoriyada mustahkamlang.',
     };
-    return `  (${sqlString(lessonId)}, ${sqlString(courseId)}, ${sqlString(skillId)}, ${sqlString(finalAssessment.title)}, ${sqlString(finalAssessment.description)}, ${finalAssessment.estimatedMinutes}, ${sqlJson(steps)}, ${sqlJson(reinf)}, ${sqlJson(physicsContent)}, true, false)`;
+    return `  (\n    ${sqlString(lessonId)}, ${sqlString(courseId)}, ${sqlString(skillId)}, ${sqlString(finalAssessment.title)}, ${sqlString(finalAssessment.description)}, ${finalAssessment.estimatedMinutes},\n    ${sqlJson(steps)},\n    ${sqlJson(reinf)},\n    ${sqlJson(physicsContent)},\n    true, false\n  )`;
   })(),
 ];
 
@@ -806,15 +806,19 @@ ON CONFLICT (id) DO UPDATE SET name = EXCLUDED.name, code = EXCLUDED.code,
   description = EXCLUDED.description, order_index = EXCLUDED.order_index, icon_name = EXCLUDED.icon_name
 WHERE public.skills.course_id = ${sqlString(courseId)};
 
-INSERT INTO public.lessons
+${[...lessonRows, ...assessmentLessonRows]
+  .map(
+    (row) => `INSERT INTO public.lessons
   (id, course_id, skill_id, title, summary, estimated_minutes, steps, reinforcement_exercise, physics_content, is_published, is_archived)
 VALUES
-${[...lessonRows, ...assessmentLessonRows].join(',\n')}
+${row}
 ON CONFLICT (id) DO UPDATE SET title = EXCLUDED.title, summary = EXCLUDED.summary,
   estimated_minutes = EXCLUDED.estimated_minutes, steps = EXCLUDED.steps,
   reinforcement_exercise = EXCLUDED.reinforcement_exercise,
   physics_content = EXCLUDED.physics_content, is_published = true, is_archived = false, updated_at = now()
-WHERE public.lessons.course_id = ${sqlString(courseId)};
+WHERE public.lessons.course_id = ${sqlString(courseId)};`,
+  )
+  .join('\n\n')}
 
 UPDATE public.courses SET starter_lesson_id = ${sqlString(manifest.course.starterLessonId)},
   foundation_lesson_ids = ARRAY[${manifest.course.foundationLessonIds.map(sqlString).join(', ')}]::TEXT[]
