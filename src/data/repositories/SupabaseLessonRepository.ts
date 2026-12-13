@@ -121,6 +121,9 @@ const sanitizeQuestion = (raw: any, courseId: string, skillId: string): Question
       ? { selfAssessmentNoticeRu: raw.selfAssessmentNoticeRu || raw.self_assessment_notice_ru }
       : {}),
     difficulty: raw.difficulty || 'medium',
+    ...(typeof (raw.physicsTier || raw.physics_tier) === 'string'
+      ? { physicsTier: raw.physicsTier || raw.physics_tier }
+      : {}),
     explanation: '',
     wrongFeedback: typeof (raw.wrongFeedback || raw.wrong_feedback) === 'string'
       ? updatedCourseText(raw.wrongFeedback || raw.wrong_feedback, courseId)
@@ -144,7 +147,7 @@ const isValidReinforcementShape = (q: Question | undefined): q is Question => {
   return Array.isArray(q.options) && q.options.length >= 2;
 };
 
-const sanitizeFlashcards = (raw: unknown): LessonFlashcard[] | undefined => {
+const sanitizeFlashcards = (raw: unknown, courseId = 'course_eng_01'): LessonFlashcard[] | undefined => {
   if (!Array.isArray(raw)) return undefined;
   const valid: LessonFlashcard[] = [];
   for (const item of raw) {
@@ -167,14 +170,14 @@ const sanitizeFlashcards = (raw: unknown): LessonFlashcard[] | undefined => {
     valid.push({
       id: card.id,
       front: card.front,
-      backUz: updatedUzbekSpelling(card.backUz),
+      backUz: updatedCourseText(card.backUz, courseId),
       backRu: card.backRu,
       ...(typeof card.ipa === 'string' ? { ipa: card.ipa } : {}),
       ...(typeof card.ipaAmE === 'string' ? { ipaAmE: card.ipaAmE } : {}),
       ...(typeof card.partOfSpeech === 'string' ? { partOfSpeech: card.partOfSpeech } : {}),
       ...(typeof card.cefrLevel === 'string' ? { cefrLevel: card.cefrLevel } : {}),
       example: card.example,
-      exampleUz: updatedUzbekSpelling(card.exampleUz),
+      exampleUz: updatedCourseText(card.exampleUz, courseId),
       exampleRu: card.exampleRu,
       ...(audioSrc ? { audioSrc } : {}),
       ...(imageSrc ? { imageSrc } : {}),
@@ -210,7 +213,7 @@ const sanitizeSteps = (steps: unknown, courseId: string, skillId: string, fallba
         : {}),
       formulaData: step.formulaData || step.formula_data,
       visualModelData: step.visualModelData || step.visual_model_data,
-      flashcards: sanitizeFlashcards(step.flashcards),
+      flashcards: sanitizeFlashcards(step.flashcards, courseId),
       masteryCheckpoint: step.masteryCheckpoint === 'application' || step.masteryCheckpoint === 'retrieval'
         ? step.masteryCheckpoint : undefined,
       computerVisual: step.computerVisual && typeof step.computerVisual === 'object'
@@ -218,6 +221,12 @@ const sanitizeSteps = (steps: unknown, courseId: string, skillId: string, fallba
         : undefined,
       computerActivity: step.computerActivity && typeof step.computerActivity === 'object'
         ? step.computerActivity
+        : undefined,
+      physicsVisual: (step.physicsVisual || step.physics_visual) && typeof (step.physicsVisual || step.physics_visual) === 'object'
+        ? (step.physicsVisual || step.physics_visual)
+        : undefined,
+      physicsLab: (step.physicsLab || step.physics_lab) && typeof (step.physicsLab || step.physics_lab) === 'object'
+        ? (step.physicsLab || step.physics_lab)
         : undefined,
       media: readApprovedLessonMedia(step.media),
       interactiveQuestion: rawQuestion
@@ -236,6 +245,16 @@ function isComputerLessonContent(value: unknown): value is Lesson['computerConte
     Array.isArray(content.terms) &&
     Array.isArray(content.examples) &&
     Array.isArray(content.sources);
+}
+
+function isPhysicsLessonContent(value: unknown): value is NonNullable<Lesson['physicsContent']> {
+  if (!value || typeof value !== 'object') return false;
+  const content = value as Partial<NonNullable<Lesson['physicsContent']>>;
+  return typeof content.moduleId === 'string' &&
+    typeof content.moduleTitle === 'string' &&
+    Array.isArray(content.objectives) &&
+    Array.isArray(content.terms) &&
+    Array.isArray(content.workedExamples);
 }
 
 /** Maps safe views without inventing unscorable synthetic question ids. */
@@ -280,7 +299,18 @@ export function mapLearnerLesson(row: any): Lesson {
     ...(isComputerLessonContent(row.computer_content)
       ? { computerContent: row.computer_content }
       : {}),
-    requiresMastery: steps.some((step) => step.masteryCheckpoint),
+    ...(isPhysicsLessonContent(row.physics_content || row.physicsContent)
+      ? {
+          physicsContent: {
+            ...(row.physics_content || row.physicsContent),
+            workedExamples: ((row.physics_content || row.physicsContent).workedExamples ?? []).map((we: any) => ({
+              ...we,
+              answer: we.resultText ?? we.answer ?? '',
+            })),
+          },
+        }
+      : {}),
+    requiresMastery: row.course_id !== 'course_physics_01' && steps.some((step) => step.masteryCheckpoint),
     reinforcementExercise,
     ...(alternateExercise ? { alternateExercise } : {}),
     isAiGenerated: Boolean(row.generation_model && row.generation_model !== 'deterministic-fallback'),
@@ -427,9 +457,9 @@ export class SupabaseLessonRepository implements ILessonRepository {
         ...(typeof (n.is_checkpoint ?? n.isCheckpoint) === 'boolean' ? { isCheckpoint: n.is_checkpoint ?? n.isCheckpoint } : {}),
         ...(typeof (n.has_rich_exercise ?? n.hasRichExercise) === 'boolean' ? { hasRichExercise: n.has_rich_exercise ?? n.hasRichExercise } : {}),
         ...(typeof (n.task_kind || n.taskKind) === 'string' ? { taskKind: n.task_kind || n.taskKind } : {}),
-        title: updatedUzbekSpelling(n.title),
+        title: updatedCourseText(n.title, n.course_id),
         ...(typeof (n.title_ru || n.titleRu) === 'string' ? { titleRu: n.title_ru || n.titleRu } : {}),
-        description: updatedUzbekSpelling(n.description || ''),
+        description: updatedCourseText(n.description || '', n.course_id),
         ...(typeof (n.description_ru || n.descriptionRu) === 'string' ? { descriptionRu: n.description_ru || n.descriptionRu } : {}),
         prerequisites: Array.isArray(n.prerequisites) ? n.prerequisites : [],
         requiredScore: n.required_score ?? 50,

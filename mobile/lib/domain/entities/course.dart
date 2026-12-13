@@ -1,4 +1,4 @@
-enum SubjectType { mathematics, english, it, logic }
+enum SubjectType { mathematics, english, it, logic, physics }
 
 class Course {
   final String id;

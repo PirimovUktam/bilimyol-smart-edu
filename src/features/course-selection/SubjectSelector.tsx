@@ -1,6 +1,6 @@
 import { translate as t } from '@/core/locales/useTranslation';
 import { useTranslation } from '@/core/locales/useTranslation';
-import { ArrowRight, BookOpen, Brain, Calculator, Check, Languages, Monitor, type LucideIcon } from 'lucide-react';
+import { ArrowRight, Atom, BookOpen, Brain, Calculator, Check, Languages, Monitor, type LucideIcon } from 'lucide-react';
 import type { Course } from '@/domain/entities/Course';
 import { Progress } from '@/presentation/components/Progress';
 import { SectionState } from '@/presentation/components/SectionState';
@@ -57,8 +57,14 @@ export function SubjectSelector({
       >
         {courses.map((course) => {
           const subjectMeta = subjects[course.subject] ?? subjects.other;
-          const Icon = course.id === 'course_computer_literacy_01' ? Monitor : subjectMeta.icon;
-          const { tone, category } = subjectMeta;
+          const Icon =
+            course.id === 'course_computer_literacy_01'
+              ? Monitor
+              : course.id === 'course_physics_01'
+              ? Atom
+              : subjectMeta.icon;
+          const { tone } = subjectMeta;
+          const category = course.id === 'course_physics_01' ? t('courses.science') : subjectMeta.category;
           const selected = course.id === selectedCourseId;
           const progress = progressByCourseId?.[course.id];
           const completed = completedByCourseId?.[course.id];

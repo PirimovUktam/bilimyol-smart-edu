@@ -1402,6 +1402,68 @@ function getDeterministicLessonFallback(courseId: string, skillId: string, topic
     };
   }
 
+  if (courseId === "course_physics_01") {
+    return {
+      lessonId: `lesson_fallback_${skillId}`,
+      courseId,
+      skillId,
+      topic,
+      level: "intermediate",
+      difficulty,
+      title: `${topic || "Fizika qonunlari"} bo‘yicha interaktiv dars`,
+      summary: "Fizik hodisa, SI birliklar tizimi, asosiy formula va Milliy sertifikat masalalari.",
+      objective: "Fizik jarayonni tahlil qilish, birliklarni SI tizimiga keltirish va masalani yechish.",
+      estimatedMinutes: 15,
+      steps: [
+        {
+          id: "step_1",
+          stepNumber: 1,
+          type: "concept",
+          title: "1. Fizik hodisa va SI birliklari",
+          content: "Jismning harakat o‘zgarishi unga ta’sir etuvchi natijaviy kuch va massa nisbati bilan belgilanadi. Hisoblashdan avval barcha kattaliklar SI tizimiga (m, kg, s, N) o‘tkaziladi.",
+          highlightNotes: ["1 N = 1 kg·m/s²", "Tezlikni km/soat dan m/s ga o‘tkazish uchun 3,6 ga bo‘ling"],
+        },
+        {
+          id: "step_2",
+          stepNumber: 2,
+          type: "formula",
+          title: "2. Nyutonning ikkinchi qonuni",
+          content: "Tezlanish natijaviy kuchga to‘g‘ri va jism massasiga teskari proporsional.",
+          formulaData: {
+            latex: "a = \\frac{F}{m}",
+            description: "Dinamikaning asosiy tenglamasi",
+            variables: [
+              { symbol: "F", meaning: "Natijaviy kuch (N)" },
+              { symbol: "m", meaning: "Jism massasi (kg)" },
+              { symbol: "a", meaning: "Tezlanish (m/s²)" },
+            ],
+          },
+        },
+        {
+          id: "step_3",
+          stepNumber: 3,
+          type: "interactive_question",
+          title: "3. O‘zlashtirishni tekshirish",
+          content: "SI birliklarida hisoblab to‘g‘ri javobni belgilang.",
+        },
+      ],
+      questions: [
+        {
+          id: "q_fallback_phys_1",
+          courseId,
+          skillId,
+          text: "Massasi 4 kg bo‘lgan jismga 20 N natijaviy kuch ta’sir etganda jism qanday tezlanish oladi?",
+          formulaLatex: "a = \\frac{F}{m}",
+          options: ["5 m/s²", "80 m/s²", "0,2 m/s²", "16 m/s²"],
+          difficulty,
+          isAiGenerated: false,
+        },
+      ],
+      isAiGenerated: false,
+      isDeterministicFallback: true,
+    };
+  }
+
   if (courseId === "course_logic") {
     return {
       lessonId: `lesson_fallback_${skillId}`,
@@ -1585,6 +1647,7 @@ const FALLBACK_QUESTION_CORRECT_INDEX: Record<string, number> = {
   course_eng_01: 0,
   course_logic: 2,
   course_math_01: 0,
+  course_physics_01: 0,
 };
 
 /**
@@ -1653,6 +1716,13 @@ function getDeterministicQuestionFallback(courseId: string, skillId: string, dif
         text: "2, 4, 8, 16, ... ketma-ketligidagi keyingi son qaysi?",
         formulaLatex: null,
         options: ["24", "30", "32", "34"],
+      };
+    case "course_physics_01":
+      return {
+        ...base,
+        text: "Massasi 5 kg bo‘lgan jismga 15 N natijaviy kuch ta’sir etganda jism qanday tezlanish oladi?",
+        formulaLatex: "a = \\frac{F}{m}",
+        options: ["3 m/s²", "75 m/s²", "0,33 m/s²", "10 m/s²"],
       };
     case "course_math_01":
       return {

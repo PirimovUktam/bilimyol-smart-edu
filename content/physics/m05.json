@@ -1,0 +1,1319 @@
+{
+  "id": "phys_m05",
+  "title": "Tebranishlar va to‘lqinlar",
+  "description": "Mexanik garmonik tebranishlar, matematik va prujinali mayatniklar, energiya aylanishi, rezonans, mexanik va tovush to‘lqinlari, LC kontur hamda elektromagnit to‘lqinlar.",
+  "lessons": [
+    {
+      "id": "lesson_phys_05_01",
+      "title": "Garmonik tebranishlar: matematik va prujinali mayatniklar",
+      "description": "Garmonik tebranish tenglamasi, amplituda, davr, chastota va faza, tezlik va tezlanish amplitudalari hamda matematik va prujinali mayatnik davrlari.",
+      "estimatedMinutes": 16,
+      "prerequisites": [
+        "lesson_phys_04_08"
+      ],
+      "nextLessonId": "lesson_phys_05_02",
+      "priorKnowledge": [
+        "Guk qonuni F = −kx va Nyutonning II qonuni (lesson_phys_02_03)",
+        "Trigonometrik funksiyalar sin(φ), cos(φ) va davriylik"
+      ],
+      "objectives": [
+        "Garmonik tebranish tenglamasi x(t) = A·cos(ωt + φ₀) dan amplituda A, davr T, chastota f, v_max = ωA va a_max = ω²A ni topadi.",
+        "Prujinali mayatnik T = 2π√(m/k) va matematik mayatnik T = 2π√(l/g) formulalarini qo‘llaydi.",
+        "Tezlanish bilan harakatlanayotgan tizimda (liftda) g_eff = g ± a orqali matematik mayatnik davri o‘zgarishini hisoblaydi."
+      ],
+      "phenomenon": "1583-yilda yosh Galiley Piza soboridagi ulkan qandilning shamolda tebranishini o‘z yurak urishi bilan o‘lchab, hayratlanarli kashfiyot qildi: qandil katta yoy chizib tebransa ham, so‘nib kichik yoy chizib tebransa ham, bir marta borib-kelish vaqti deyarli o‘zgarmas edi! Nima uchun kattaroq masofani bosib o‘tadigan mayatnik kechikib qolmaydi?",
+      "explanation": [
+        "Vaqt o‘tishi bilan muvozanat vaziyati atrofida davriy takrorlanadigan harakat **tebranma harakat** deyiladi. Qaytaruvchi kuch siljishga proporsional va unga qarama-qarshi yo‘nalgan ($F = -kx$) tizimda **garmonik tebranish** yuzaga keladi: $x(t) = A\\cos(\\omega t + \\varphi_0)$. Bu yerda $A = x_{\\max}$ — **amplituda** (m), $T$ — bir to‘la tebranish **davri** (s), $f = 1/T$ — **chastota** ($1\\text{ Hz} = 1\\text{ s}^{-1}$), $\\omega = \\frac{2\\pi}{T} = 2\\pi f$ — **siklik chastota** (rad/s). Eslab qoling: bir to‘la davr ichida jism ko‘chishi $\\Delta x = 0$, ammo bosib o‘tgan yo‘li $s = 4A$ ga teng!",
+        "Siljishdan hosila olish orqali tezlik $v(t) = -\\omega A\\sin(\\omega t + \\varphi_0)$ va tezlanish $a(t) = -\\omega^2 x(t)$ topiladi. Demak, maksimal tezlik **muvozanat nuqtasida** ($x = 0$) erishiladi: $v_{\\max} = \\omega A$; maksimal tezlanish esa **chetki nuqtalarda** ($|x| = A$, bu yerda lahzali tezlik $v = 0$!) erishiladi: $a_{\\max} = \\omega^2 A$.",
+        "Ikki tayanch model: 1) **Prujinali mayatnik** davri $T = 2\\pi\\sqrt{\\frac{m}{k}}$ (gravitatsiya $g$ ga ham, amplitudaga ham bog‘liq EMAS — Kosmik stansiyada vaznsizlikda ham ishlaydi!); 2) **Matematik mayatnik** (cho‘zilmas vaznsiz ipga osilgan moddiy nuqta) kichik burchaklarda ($\\alpha \\lesssim 5^\\circ\\text{–}10^\\circ$) davri Gyuygens formulasiga bo‘ysunadi: $T = 2\\pi\\sqrt{\\frac{l}{g}}$ (yuk massasi $m$ ga bog‘liq EMAS!). Agar mayatnik vertikal $a$ tezlanishli liftda bo‘lsa, $g$ o‘rniga $g_{\\text{eff}} = g + a$ (tezlanish yuqoriga) yoki $g_{\\text{eff}} = g - a$ (tezlanish pastga) qo‘yiladi."
+      ],
+      "lawOriginAndLimits": "Matematik mayatnikning izoxronligi (davrning amplitudaga bog‘liq emasligi) $\\sin\\alpha \\approx \\alpha$ (radianlarda) kichik burchak yaqinlashuvidan kelib chiqadi. Katta burchaklarda (masalan, $\\alpha = 60^\\circ$) haqiqiy davr $T = 2\\pi\\sqrt{l/g}$ formulasidan taxminan $7\\%$ kattaroq chiqadi. Prujinali mayatnikda esa Guk qonuni bajariladigan elastiklik chegarasida $T = 2\\pi\\sqrt{m/k}$ har qanday amplitudada aniq!",
+      "terms": [
+        {
+          "term": "Amplituda",
+          "symbol": "A",
+          "siUnit": "m",
+          "meaning": "Tebranayotgan jismning muvozanat vaziyatidan eng katta chetlanish masofasi.",
+          "en": "Amplitude",
+          "ru": "Амплитуда"
+        },
+        {
+          "term": "Tebranish davri va chastotasi",
+          "symbol": "T, f = 1/T",
+          "siUnit": "s, Hz (gers)",
+          "meaning": "Bir to‘la tebranish vaqti (T) hamda 1 soniyadagi to‘la tebranishlar soni (f).",
+          "en": "Period and frequency",
+          "ru": "Период и частота"
+        },
+        {
+          "term": "Siklik chastota",
+          "symbol": "ω = 2π/T",
+          "siUnit": "rad/s",
+          "meaning": "2π soniya ichidagi tebranishlar soni; fazaning o‘zgarish tezligi.",
+          "en": "Angular frequency",
+          "ru": "Циклическая частота"
+        },
+        {
+          "term": "Matematik mayatnik",
+          "symbol": "T = 2π√(l/g)",
+          "siUnit": "s",
+          "meaning": "Uzunligi l bo‘lgan vaznsiz cho‘zilmas ipga osilgan kichik og‘ir sharchaning ideallashtirilgan modeli.",
+          "en": "Simple pendulum",
+          "ru": "Математический маятник"
+        }
+      ],
+      "formula": {
+        "latex": "x = A\\cos(\\omega t + \\varphi_0), \\quad v_{\\max} = \\omega A, \\quad a_{\\max} = \\omega^2 A, \\quad T_{\\text{pruj}} = 2\\pi\\sqrt{\\frac{m}{k}}, \\quad T_{\\text{mat}} = 2\\pi\\sqrt{\\frac{l}{g}}",
+        "description": "Garmonik tebranish kinematikasi hamda prujinali va matematik mayatniklar davri.",
+        "variables": [
+          {
+            "symbol": "s(1 davr) = 4A",
+            "meaning": "Bir to‘la davr ichida tebranuvchi jism bosib o‘tgan yo‘l"
+          },
+          {
+            "symbol": "k_ket = k₁k₂/(k₁+k₂); k_par = k₁+k₂",
+            "meaning": "Prujinalarni ketma-ket va parallel ulashdagi umumiy bikirlik"
+          },
+          {
+            "symbol": "l ≈ 1 m ⇒ T ≈ 2 s",
+            "meaning": "Yerda (g ≈ π² ≈ 9,87 m/s²) 1 metrli mayatnik davri 2 soniyaga juda yaqin!"
+          }
+        ]
+      },
+      "workedExamples": [
+        {
+          "title": "1-masala (Standart): Prujinali mayatnikning maksimal tezligi va tezlanishi",
+          "problem": "Bikirligi k = 100 N/m bo‘lgan prujinaga mahkamlangan m = 0,25 kg yuk A = 6 sm amplituda bilan garmonik tebranmoqda. Siklik chastota, maksimal tezlik va maksimal tezlanishni toping.",
+          "given": "k = 100 N/m; m = 0,25 kg; A = 0,06 m",
+          "formulaLatex": "\\omega = \\sqrt{\\frac{k}{m}}, \\qquad v_{\\max} = \\omega A, \\qquad a_{\\max} = \\omega^2 A",
+          "solutionSteps": [
+            "Siklik chastota: ω = √(100 / 0,25) = √400 = 20 rad/s.",
+            "Maksimal tezlik: v_max = 20 · 0,06 = 1,2 m/s.",
+            "Maksimal tezlanish: a_max = 20² · 0,06 = 400 · 0,06 = 24 m/s²."
+          ],
+          "answer": "ω = 20 rad/s; v_max = 1,2 m/s; a_max = 24 m/s²"
+        },
+        {
+          "title": "2-masala (Milliy sertifikat): Liftdagi matematik mayatnik",
+          "problem": "Tinch turgan lift kabinasidagi matematik mayatnikning tebranish davri T₀ = 2 s ga teng. Lift a = 7,5 m/s² tezlanish bilan vertikal PASTGA tusha boshlasa, mayatnik davri necha soniya bo‘ladi? (g = 10 m/s²)",
+          "given": "T₀ = 2 s; a = 7,5 m/s² (pastga); g = 10 m/s²",
+          "formulaLatex": "T_0 = 2\\pi\\sqrt{\\frac{l}{g}}, \\qquad T = 2\\pi\\sqrt{\\frac{l}{g - a}} \\implies T = T_0\\sqrt{\\frac{g}{g - a}}",
+          "solutionSteps": [
+            "Lift pastga tezlanish bilan tushganda effektiv og‘irlik tezlanishi kamayadi: g_eff = g − a = 10 − 7,5 = 2,5 m/s².",
+            "Davrlar nisbati: T / T₀ = √(10 / 2,5) = √4 = 2.",
+            "Demak yangi davr T = 2 · 2 s = 4 s (agar erkin tushsa a = g ⇒ T → ∞, mayatnik tebranmay qoladi!)."
+          ],
+          "answer": "T = 4 s"
+        }
+      ],
+      "visual": {
+        "kind": "waves",
+        "simKind": "harmonic_oscillator",
+        "title": "Prujinali mayatnik harakati va x(t) = A·cos(ωt) kosinusoidasining chizilishi",
+        "caption": "Yuk amplituda A ni kattaroq olsa qaytaruvchi kuch F = −kx ham kuchayib yukni tezroq haydaydi — natijada bir davr vaqti T = 2π√(m/k) o‘zgarmay qoladi!",
+        "altText": "Prujinadagi yukning muvozanat nuqtasi atrofida tebranishi va unga mos vaqt bo‘yicha kosinusoida grafigi",
+        "callouts": [
+          {
+            "symbol": "x = 0 → |v| = v_max",
+            "label": "Muvozanat nuqtasida tezlik eng katta",
+            "valueHint": "Bu nuqtada F = 0 va a = 0!"
+          },
+          {
+            "symbol": "|x| = A → |a| = a_max",
+            "label": "Chetki nuqtada tezlanish eng katta",
+            "valueHint": "Bu lahzada v = 0, ammo tezlanish NOL EMAS!"
+          },
+          {
+            "symbol": "T ≠ f(A)",
+            "label": "Davr amplitudaga bog‘liq emas",
+            "valueHint": "Galiley kashf etgan izoxronlik xossasi"
+          }
+        ]
+      },
+      "lab": {
+        "simKind": "harmonic_oscillator",
+        "title": "Garmonik osillyator (prujinali mayatnik) virtual laboratoriyasi",
+        "goal": "Yuk massasi m, prujina bikirligi k va amplituda A ni o‘zgartirib, davr T = 2π√(m/k) hamda maksimal tezlik v_max = ωA qonuniyatlarini tekshiring.",
+        "formulaLatex": "T = 2\\pi\\sqrt{\\frac{m}{k}}, \\qquad \\omega = \\sqrt{\\frac{k}{m}}, \\qquad v_{\\max} = \\omega A",
+        "predictionPrompt": "Yuk massasi m = 1,0 kg va bikirlik k = 25 N/m o‘zgarmagan holda tebranish amplitudasi A = 10 sm dan A = 20 sm gacha (2 marta) oshirilsa, tebranish davri T va maksimal tezlik v_max qanday o‘zgaradi?",
+        "predictionOptions": [
+          "Davr T o‘zgarmaydi (1,26 s), maksimal tezlik v_max 2 marta ortadi (0,50 m/s dan 1,00 m/s ga)",
+          "Davr T ham, maksimal tezlik v_max ham 2 marta ortadi",
+          "Davr T 2 marta ortadi, maksimal tezlik o‘zgarmaydi",
+          "Davr T 4 marta ortadi"
+        ],
+        "correctPredictionIndex": 0,
+        "predictionExplanation": "T = 2π√(m/k) = 2π√(1/25) ≈ 1,26 s amplitudaga bog‘liq emas; ω = 5 rad/s o‘zgarmagani uchun v_max = ωA amplituda bilan birga 2 marta ortadi!",
+        "instructions": [
+          "m = 1,0 kg, k = 25 N/m va A = 10 sm holatida T va v_max ni yozib oling, so‘ng A = 20 sm ga o‘zgartirib T o‘zgarmasligini tasdiqlang.",
+          "Massani m = 4,0 kg ga (4 marta) oshirib, davr T = 2,51 s gacha (√4 = 2 marta) uzayishini jadvalda qayd eting."
+        ],
+        "conclusion": "Garmonik osillyator davri faqat tizimning o‘z inersiyasi (m) va elastikligiga (k) bog‘liq bo‘lib, boshlang‘ich chetlanish amplitudasiga bog‘liq emas.",
+        "safetyLevel": "safe_home",
+        "safetyNote": "Uyda ipga bog‘langan kichik yukcha (kalit yoki o‘chirg‘ich) bilan mayatnik yasaganda ip mustahkamligini tekshiring va shisha buyumlardan uzoqroqda tajriba qiling."
+      },
+      "graphAnalysis": "x(t) grafigida ikki qo‘shni cho‘qqi (maksimum) orasidagi gorizontal vaqt masofasi aynan tebranish davri T ni, ordinata cho‘qqisi esa amplituda A ni beradi. Grafik qiyaligi eng tik bo‘lgan x = 0 kesishuv nuqtalarida tezlik moduli maksimal, cho‘qqilarda esa qiyalik gorizontal (v = 0) bo‘ladi.",
+      "practicalActivity": {
+        "title": "Uy matematik mayatnigi yordamida erkin tushish tezlanishi g ni o‘lchash",
+        "goal": "Ip uzunligi l va N = 20 ta tebranish vaqtini o‘lchab, g = 4π²l / T² orqali Yerning erkin tushish tezlanishini topish!",
+        "safetyLevel": "safe_home",
+        "safetyRules": [
+          "Og‘ir yoki o‘tkir buyum osib qo‘ymang — 30–50 g li o‘chirg‘ich yoki gayka kifoya.",
+          "Tebranish burchagini kichik (5°–10°) saqlang."
+        ],
+        "measuredQuantities": [
+          "Ip uzunligi l (masalan, 1,00 m)",
+          "20 ta to‘la tebranish vaqti t₂₀ (s)",
+          "Davr T = t₂₀ / 20 (s) va g (m/s²)"
+        ],
+        "steps": [
+          "Uzunligi l = 0,80 m yoki 1,00 m bo‘lgan ipga o‘chirg‘ich bog‘lab, uni 5–7 sm chetga og‘dirib qo‘yib yuboring.",
+          "Telefon sekundomerida 20 ta to‘la borib-kelish vaqtini o‘lchang, T = t₂₀ / 20 ni toping va g = 4 · 9,87 · l / T² ni hisoblang."
+        ],
+        "expectedOutcome": "1,00 m ipda 20 ta tebranish taxminan 40,1 s chiqadi (T ≈ 2,005 s) va g ≈ 9,8 m/s² yuqori aniqlikda hosil bo‘ladi!"
+      },
+      "commonMistakes": [
+        "Chetki nuqtada (|x| = A) tezlik v = 0 bo‘lgani uchun «tezlanish ham 0 bo‘ladi» deb o‘ylash — aksincha, chetki nuqtada prujina eng ko‘p cho‘zilgan bo‘lib, qaytaruvchi kuch va tezlanish MAKSIMAL (a_max = ω²A) bo‘ladi!",
+        "Matematik mayatnik yukining massasi 4 marta oshirilsa davr 2 marta ortadi deb adashtirish — matematik mayatnik davri T = 2π√(l/g) yuk massasiga bog‘liq EMAS (prujinali mayatnikdagina √m bor!).",
+        "Oyga (g_Oy = g_Yer / 6) olib chiqilganda prujinali soat ham sekinlashadi deb o‘ylash — Oyda matematik mayatnik davri √6 marta uzayadi, prujinali mayatnik davri T = 2π√(m/k) esa o‘zgarmaydi!"
+      ],
+      "flashcards": [
+        {
+          "id": "fc_phys_05_01_01",
+          "front": "Prujinali va matematik mayatniklarning tebranish davri formulalari qanday?",
+          "backUz": "Prujinali: T = 2π√(m/k) (g ga bog‘liq emas). Matematik: T = 2π√(l/g) (massa m ga bog‘liq emas).",
+          "backRu": "Пружинный: T = 2π√(m/k) (не зависит от g). Математический: T = 2π√(l/g) (не зависит от массы m).",
+          "example": "Oyda prujinali mayatnik davri o‘zgarmaydi, matematik mayatnik davri ortadi.",
+          "exampleUz": "Ikki mayatnikni taqqoslash testlarining asosi.",
+          "exampleRu": "Основа задач на сравнение маятников."
+        },
+        {
+          "id": "fc_phys_05_01_02",
+          "front": "Garmonik tebranishda v_max va a_max formulalari hamda bir davrdagi yo‘l nimaga teng?",
+          "backUz": "v_max = ω·A (muvozanat nuqtasida), a_max = ω²·A (chetki nuqtalarda). Bir to‘la davrdagi yo‘l s = 4A, ko‘chish Δx = 0.",
+          "backRu": "v_max = ω·A (в положении равновесия), a_max = ω²·A (в крайних точках). Путь за период s = 4A.",
+          "example": "ω = a_max / v_max va A = v_max² / a_max tezkor nisbatlari juda foydali!",
+          "exampleUz": "Vaqt berilmagan masalalarni 5 soniyada yechadi.",
+          "exampleRu": "Решает задачи без времени за несколько секунд."
+        },
+        {
+          "id": "fc_phys_05_01_03",
+          "front": "Lift yuqoriga yoki pastga a tezlanish bilan harakatlanganda matematik mayatnik davri qanday topiladi?",
+          "backUz": "Tezlanish yuqoriga yo‘nalsa: T = 2π√(l / (g + a)) (davr qisqaradi). Tezlanish pastga yo‘nalsa: T = 2π√(l / (g − a)) (davr uzayadi).",
+          "backRu": "Ускорение вверх: T = 2π√(l / (g + a)). Ускорение вниз: T = 2π√(l / (g − a)).",
+          "example": "Erkin tushayotgan kabinada (a = g) matematik mayatnik tebranmaydi (vaznsizlik)!",
+          "exampleUz": "Tezlanish tezlik yo‘nalishiga emas, a⃗ vektor yo‘nalishiga bog‘liq!",
+          "exampleRu": "Зависит именно от направления вектора ускорения a⃗!"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "q_phys_05_01_01",
+          "tier": "beginner",
+          "difficulty": "easy",
+          "prompt": "Moddiy nuqta x(t) = 0,08·cos(5πt) (m) tenglama bo‘yicha garmonik tebranmoqda. Tebranish amplitudasi va davrini toping.",
+          "options": [
+            "A = 8 sm; T = 0,4 s",
+            "A = 8 sm; T = 2,5 s",
+            "A = 0,4 m; T = 0,08 s",
+            "A = 16 sm; T = 0,2 s"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Kosinus oldidagi ko‘paytuvchi A = 0,08 m = 8 sm. Siklik chastota ω = 5π = 2π / T ⇒ T = 2 / 5 = 0,4 s.",
+            "2,5 Hz — bu davr emas, tebranish chastotasi f = 1/T.",
+            "Amplituda va davr o‘rni almashtirib yuborilgan.",
+            "0,08 m ikkiga ko‘paytirilgan (2A — tebranish qulochi, amplituda emas)."
+          ]
+        },
+        {
+          "id": "q_phys_05_01_02",
+          "tier": "intermediate",
+          "difficulty": "medium",
+          "prompt": "Matematik mayatnik ipining uzunligi 4 marta oshirilib, osilgan yukning massasi 9 marta oshirilsa, kichik tebranishlar davri qanday o‘zgaradi?",
+          "options": [
+            "2 marta ortadi",
+            "6 marta ortadi",
+            "1,5 marta kamayadi",
+            "4 marta ortadi"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Matematik mayatnik davri T = 2π√(l/g) yuk massasiga bog‘liq emas! Ip uzunligi 4 marta oshgani uchun davr √4 = 2 marta ortadi.",
+            "√4 · √9 = 6 deb hisoblash prujinali va matematik mayatnik formulalarini aralashtirishdan chiqadi.",
+            "Uzunlik oshganda mayatnik sekinroq tebranadi, davr kamaymaydi.",
+            "l ildiz ostida qatnashgani uchun 4 emas, √4 = 2 marta ortadi."
+          ]
+        },
+        {
+          "id": "q_phys_05_01_03",
+          "tier": "advanced",
+          "difficulty": "medium",
+          "prompt": "Bikirligi k = 200 N/m bo‘lgan prujinadagi m = 0,5 kg massali yuk A = 5 sm amplituda bilan tebranmoqda. Yukning maksimal tezligini toping.",
+          "options": [
+            "1,0 m/s",
+            "20 m/s",
+            "2,0 m/s",
+            "0,5 m/s"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "ω = √(k / m) = √(200 / 0,5) = √400 = 20 rad/s. Maksimal tezlik v_max = ω · A = 20 · 0,05 m = 1,0 m/s.",
+            "20 rad/s — bu siklik chastota (yoki a_max = 20 m/s²), tezlik emas.",
+            "k/m ni 400 o‘rniga 1600 olishdan 2,0 m/s chiqadi.",
+            "200 · 0,5 = 100 deb ko‘paytirib √100 = 10 rad/s olinganda 0,5 m/s chiqadi."
+          ]
+        },
+        {
+          "id": "q_phys_05_01_04",
+          "tier": "national_certificate",
+          "difficulty": "hard",
+          "prompt": "Garmonik tebranayotgan jism bir to‘la davr davomida 32 sm yo‘l bosib o‘tadi. Agar uning maksimal tezligi 0,4 m/s bo‘lsa, maksimal tezlanishini toping.",
+          "options": [
+            "2,0 m/s²",
+            "0,5 m/s²",
+            "5,0 m/s²",
+            "1,25 m/s²"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Bir davrdagi yo‘l s = 4A = 32 sm ⇒ A = 8 sm = 0,08 m. ω = v_max / A = 0,4 / 0,08 = 5 rad/s. Demak a_max = ω · v_max = 5 · 0,4 = 2,0 m/s².",
+            "Amplitudani 32 sm = 0,32 m deb olish (4 ga bo‘lmaslik) 0,4² / 0,32 = 0,5 m/s² beradi.",
+            "5,0 rad/s — bu siklik chastota ω, uni yana v_max = 0,4 m/s ga ko‘paytirish shart.",
+            "Yo‘lni 2A = 32 sm ⇒ A = 0,16 m deb olish 0,4² / 0,16 = 1,0–1,25 m/s² atrofida natija beradi."
+          ]
+        },
+        {
+          "id": "q_phys_05_01_05",
+          "tier": "aplus_challenge",
+          "difficulty": "hard",
+          "prompt": "Bikirliklari k₁ = 30 N/m va k₂ = 60 N/m bo‘lgan ikkita vaznsiz prujina o‘zaro KETMA-KET ulanib, ularga m = 0,2 kg yuk osildi. Hosil bo‘lgan tizimning erkin tebranish davrini toping (π ≈ 3,14).",
+          "options": [
+            "0,628 s",
+            "0,296 s",
+            "0,314 s",
+            "1,256 s"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Ketma-ket ulangan prujinalar umumiy bikirligi k_um = (30·60)/(30+60) = 20 N/m. Davr T = 2π√(m / k_um) = 6,28 · √(0,2 / 20) = 6,28 · 0,1 = 0,628 s.",
+            "0,296 s prujinalarni parallel ulangandek k = 30 + 60 = 90 N/m deb olishdan chiqadi.",
+            "2π o‘rniga π ko‘paytirilganda 0,314 s chiqadi.",
+            "√(0,01) ni 0,2 deb olishdan ikki barobar katta 1,256 s kelib chiqadi."
+          ]
+        }
+      ],
+      "reinforcement": {
+        "id": "q_phys_05_01_reinf",
+        "tier": "beginner",
+        "difficulty": "easy",
+        "prompt": "Chastotasi f = 25 Hz bo‘lgan kamerton 4 soniya davomida nechta to‘la tebranish bajaradi?",
+        "options": [
+          "100 ta",
+          "6,25 ta",
+          "29 ta",
+          "50 ta"
+        ],
+        "correctIndex": 0,
+        "explanations": [
+          "1 Hz soniyasiga 1 ta tebranish bo‘lgani uchun N = f · t = 25 Hz · 4 s = 100 ta.",
+          "f / t bo‘lish amali birlik o‘lchamligiga to‘g‘ri kelmaydi.",
+          "Chastota va vaqtni qo‘shib bo‘lmaydi.",
+          "Vaqtning yarmiga ko‘paytirib yuborilgan."
+        ]
+      },
+      "summary": [
+        "Garmonik tebranishda jism bir davrda s = 4A yo‘l bosadi; maksimal tezlik v_max = ωA muvozanat nuqtasida, maksimal tezlanish a_max = ω²A esa chetki nuqtalarda erishiladi.",
+        "Prujinali mayatnik davri T = 2π√(m/k) va matematik mayatnik davri T = 2π√(l/g) kichik tebranishlarda amplitudaga bog‘liq emas."
+      ],
+      "nextStepBridge": "Keyingi darsda tebranishlarda kinetik va potensial energiyaning davriy aylanishi, real muhitdagi so‘nish hamda ko‘priklarni qulatishga qodir rezonans hodisasini o‘rganamiz!",
+      "provenance": [
+        "UZBMB Fizika fanidan Milliy sertifikat spetsifikatsiyasi (Mexanik tebranishlar, matematik va prujinali mayatniklar)",
+        "OpenStax University Physics Volume 1, Chapter 15: Oscillations (CC BY 4.0)"
+      ]
+    },
+    {
+      "id": "lesson_phys_05_02",
+      "title": "Tebranishlarda energiya aylanishi, so‘nuvchi tebranishlar va rezonans",
+      "description": "Garmonik osillyatorning to‘la mexanik energiyasi, energiyaning 2f chastotali o‘zgarishi, so‘nuvchi va majburiy tebranishlar hamda rezonans sharti.",
+      "estimatedMinutes": 16,
+      "prerequisites": [
+        "lesson_phys_05_01"
+      ],
+      "nextLessonId": "lesson_phys_05_03",
+      "priorKnowledge": [
+        "Prujina potensial energiyasi E_p = ½kx² va kinetik energiya E_k = ½mv² (lesson_phys_02_04)",
+        "Siklik chastota ω va davr T = 2π/ω (lesson_phys_05_01)"
+      ],
+      "objectives": [
+        "Garmonik tebranishning to‘la mexanik energiyasi E = ½kA² = ½mv_max² = ½kx² + ½mv² ni qo‘llaydi.",
+        "Tebranish chastotasi f bo‘lganda kinetik va potensial energiyalarning 2f chastota bilan o‘zgarishini tushuntiradi.",
+        "Majburiy tebranishlarda rezonans sharti (ω ≈ ω₀, T_tashqi = T₀) va so‘nish koeffitsiyentining rezonans cho‘qqisiga ta’sirini tahlil qiladi."
+      ],
+      "phenomenon": "1940-yilda AQShdagi ulkan Takoma-Nerrouz osma ko‘prigi bo‘ron darajasiga ham yetmagan mo‘tadil shamolda to‘lqindek buralib tebrandi va uzilib tushdi; holbuki oddiy bolalar arg‘imchog‘ini ham barmoq uchi bilan aynan vaqtida turtib tursangiz, osmongacha ko‘tarish mumkin! Qanday qilib kichik davriy kuch ulkan amplitudani uyg‘otadi?",
+      "explanation": [
+        "Ishqalanish bo‘lmagan ideal tebranish tizimida to‘la mexanik energiya o‘zgarmas qoladi va har lahza potensial hamda kinetik energiyalar yig‘indisiga teng bo‘ladi: $E = E_p + E_k = \\frac{1}{2}kx^2 + \\frac{1}{2}mv^2 = \\frac{1}{2}kA^2 = \\frac{1}{2}mv_{\\max}^2$. E’tibor bering: to‘la energiya amplituda **kvadratiga** proporsional ($E \\sim A^2$)! Bir to‘la tebranish davri $T$ ichida yuk muvozanat nuqtasidan **ikki marta** o‘tadi va chetki nuqtalarga ham **ikki marta** chiqadi — shuning uchun $E_k$ va $E_p$ tebranish chastotasidan **2 marta katta** chastota ($f_E = 2f$, davri $T_E = T/2$) bilan o‘zgaradi!",
+        "Real muhitda havo va ishqalanish qarshiligi tufayli mexanik energiya asta-sekin ichki issiqlikka aylanadi — amplituda vaqt o‘tishi bilan kamayib boruvchi **so‘nuvchi tebranishlar** hosil bo‘ladi ($A(t) = A_0 e^{-\\beta t}$, bu yerda $\\beta$ — so‘nish koeffitsiyenti). Tebranish so‘nmasligi uchun tizimga davriy tashqi kuch $F(t) = F_0\\cos(\\omega t)$ ta’sir etishi lozim; bunday tebranishlar **majburiy tebranishlar** deyiladi va barqaror rejimda jism xususiy $\\omega_0$ bilan emas, aynan tashqi kuchning $\\omega$ chastotasi bilan tebranadi!",
+        "**Rezonans** — tashqi majburlovchi kuch chastotasi $\\omega$ tizimning xususiy tebranish chastotasi $\\omega_0$ ga yaqinlashganda ($\\omega \\approx \\omega_0$ yoki $T_{\\text{tash}} \\approx T_0$) majburiy tebranish amplitudasining keskin ortib ketish hodisasidir! So‘nish (qarshilik $\\beta$) qancha kichik bo‘lsa, rezonans cho‘qqisi shuncha baland va o‘tkir bo‘ladi. Rezonans radiopriyomnikni kerakli to‘lqinga sozlashda va MRT tibbiy tomografiyasida foydali, ko‘priklar, samolyot qanotlari va dvigatel vallarida esa xavfli bo‘lgani uchun maxsus dempferlar (amortizatorlar) bilan so‘ndiriladi."
+      ],
+      "lawOriginAndLimits": "Kichik so‘nishda ($\\beta \\ll \\omega_0$) amplituda rezonansi aynan $\\omega = \\omega_0$ nuqtada kuzatiladi; kuchli qovushoq qarshilikli muhitda esa rezonans cho‘qqisi biroz kichikroq chastotaga ($\\omega_{\\text{rez}} = \\sqrt{\\omega_0^2 - 2\\beta^2}$) siljiydi va $\\beta \\ge \\omega_0 / \\sqrt{2}$ bo‘lganda rezonans cho‘qqisi butunlay yo‘qoladi.",
+      "terms": [
+        {
+          "term": "Tebranish to‘la energiyasi",
+          "symbol": "E = ½kA²",
+          "siUnit": "J",
+          "meaning": "Tebranuvchi tizimning chetki nuqtadagi maksimal potensial (yoki muvozanatdagi maksimal kinetik) energiyasi.",
+          "en": "Total oscillation energy",
+          "ru": "Полная энергия колебаний"
+        },
+        {
+          "term": "So‘nuvchi tebranishlar",
+          "symbol": "A(t) = A₀e^(−βt)",
+          "siUnit": "m",
+          "meaning": "Ishqalanish va muhit qarshiligi tufayli energiyasi kamayib boruvchi erkin tebranishlar.",
+          "en": "Damped oscillations",
+          "ru": "Затухающие колебания"
+        },
+        {
+          "term": "Majburiy tebranishlar",
+          "symbol": "F(t) = F₀cos(ωt)",
+          "siUnit": "Hz",
+          "meaning": "Davriy o‘zgaruvchi tashqi kuch ta’sirida o‘sha tashqi kuch chastotasi bilan kechadigan tebranishlar.",
+          "en": "Forced oscillations",
+          "ru": "Вынужденные колебания"
+        },
+        {
+          "term": "Rezonans",
+          "symbol": "ω ≈ ω₀",
+          "siUnit": "rad/s",
+          "meaning": "Majburlovchi kuch chastotasi xususiy chastotaga tenglashganda majburiy tebranish amplitudasining keskin o‘sishi.",
+          "en": "Resonance",
+          "ru": "Резонанс"
+        }
+      ],
+      "formula": {
+        "latex": "E = \\frac{1}{2}kA^2 = \\frac{1}{2}mv_{\\max}^2 = \\frac{1}{2}kx^2 + \\frac{1}{2}mv^2, \\qquad f_{E} = 2f, \\qquad \\omega_{\\text{rez}} \\approx \\omega_0",
+        "description": "Tebranishlarda energiya saqlanishi, energiya chastotasi va rezonans sharti.",
+        "variables": [
+          {
+            "symbol": "v(x) = ω√(A² − x²)",
+            "meaning": "Ixtiyoriy x siljish nuqtasidagi oniy tezlik ifodasi"
+          },
+          {
+            "symbol": "T_tashqi = L / v",
+            "meaning": "Oralig‘i L bo‘lgan notekisliklarda v tezlikda ketayotgan g‘ildirakka turtki davri"
+          },
+          {
+            "symbol": "β",
+            "meaning": "Muhit qarshiligini tavsiflovchi so‘nish koeffitsiyenti (s⁻¹)"
+          }
+        ]
+      },
+      "workedExamples": [
+        {
+          "title": "1-masala (Standart): Berilgan siljishdagi potensial va kinetik energiya",
+          "problem": "Bikirligi k = 80 N/m bo‘lgan prujinadagi yuk A = 10 sm amplituda bilan garmonik tebranmoqda. Yuk muvozanat vaziyatidan x = 6 sm masofada bo‘lgan lahzada uning to‘la, potensial va kinetik energiyalarini toping.",
+          "given": "k = 80 N/m; A = 0,10 m; x = 0,06 m",
+          "formulaLatex": "E = \\frac{1}{2}kA^2, \\qquad E_p = \\frac{1}{2}kx^2, \\qquad E_k = E - E_p",
+          "solutionSteps": [
+            "To‘la mexanik energiya: E = 0,5 · 80 · (0,10)² = 40 · 0,01 = 0,40 J.",
+            "x = 0,06 m nuqtadagi potensial energiya: E_p = 0,5 · 80 · (0,06)² = 40 · 0,0036 = 0,144 J.",
+            "Shu lahzadagi kinetik energiya: E_k = 0,40 − 0,144 = 0,256 J."
+          ],
+          "answer": "E = 0,40 J; E_p = 0,144 J; E_k = 0,256 J"
+        },
+        {
+          "title": "2-masala (Milliy sertifikat): Poyezd vagonining rels tutashmalarida rezonansi",
+          "problem": "Temiryo‘l vagoni ressoralarining xususiy vertikal tebranish davri T₀ = 0,8 s ga teng. Agar har bir temiryo‘l relsining uzunligi L = 12,8 m bo‘lsa, poyezd qanday tezlikda (km/soat) harakatlanganda vagon rezonans tufayli eng kuchli silkinadi?",
+          "given": "T₀ = 0,8 s; L = 12,8 m",
+          "formulaLatex": "T_{\\text{turtki}} = \\frac{L}{v} = T_0 \\implies v_{\\text{rez}} = \\frac{L}{T_0}",
+          "solutionSteps": [
+            "Rezonans yuz berishi uchun g‘ildirakning rels tutashmalariga urilish davri L/v vagonning xususiy davri T₀ ga teng bo‘lishi kerak.",
+            "Tezlikni m/s da topamiz: v_rez = 12,8 m / 0,8 s = 16 m/s.",
+            "km/soat ga o‘tkazamiz: v_rez = 16 · 3,6 = 57,6 km/soat."
+          ],
+          "answer": "v_rez = 16 m/s = 57,6 km/soat"
+        }
+      ],
+      "visual": {
+        "kind": "waves",
+        "simKind": "resonance_damping",
+        "title": "Rezonans egri chizig‘i A(ω) va so‘nish koeffitsiyenti β ning ta’siri",
+        "caption": "Majburlovchi chastota ω xususiy chastota ω₀ bilan ustma-ust tushganda energiya har davrda sinfaz uzatilib, amplituda keskin cho‘qqiga chiqadi.",
+        "altText": "Turli so‘nish koeffitsiyentlari uchun majburiy tebranish amplitudasining tashqi chastotaga bog‘liqlik rezonans grafigi",
+        "callouts": [
+          {
+            "symbol": "ω = ω₀",
+            "label": "Rezonans cho‘qqisi",
+            "valueHint": "Tashqi kuch tezlik bilan bir fazada ish bajaradi"
+          },
+          {
+            "symbol": "β kichik → A_rez katta",
+            "label": "Ishqalanish kam bo‘lsa cho‘qqi o‘tkir",
+            "valueHint": "Avtomobil amortizatori β ni oshirib silkinishni bosadi"
+          },
+          {
+            "symbol": "E ~ A²",
+            "label": "Energiya amplituda kvadratiga mos",
+            "valueHint": "Amplituda 3 marta ortsa energiya 9 marta ortadi"
+          }
+        ]
+      },
+      "lab": {
+        "simKind": "resonance_damping",
+        "title": "Majburiy tebranishlar va rezonans spektrometri",
+        "goal": "Xususiy chastota ω₀, majburlovchi kuch chastotasi ω va so‘nish koeffitsiyenti β ni o‘zgartirib, A(ω) rezonans egri chizig‘ini tadqiq eting.",
+        "formulaLatex": "A(\\omega) = \\frac{F_0 / m}{\\sqrt{(\\omega_0^2 - \\omega^2)^2 + 4\\beta^2\\omega^2}}",
+        "predictionPrompt": "Tizim rezonansda (ω = ω₀ = 6 rad/s) tebranib turganda muhitning so‘nish koeffitsiyenti β = 0,6 s⁻¹ dan β = 1,2 s⁻¹ gacha (2 marta) kuchaytirilsa, rezonans cho‘qqisidagi amplituda A_rez qanday o‘zgaradi?",
+        "predictionOptions": [
+          "2 marta kamayadi (1,39 sm dan 0,69 sm ga tushadi)",
+          "2 marta ortadi",
+          "4 marta kamayadi",
+          "O‘zgarmaydi, chunki ω = ω₀ saqlanib turibdi"
+        ],
+        "correctPredictionIndex": 0,
+        "predictionExplanation": "ω = ω₀ nuqtada maxrajdagi birinchi qavs nolga aylanadi va A_rez = (F₀/m) / (2βω₀) bo‘lib, so‘nish koeffitsiyenti β ga teskari proporsional ravishda 2 marta pasayadi.",
+        "instructions": [
+          "ω₀ = 6 rad/s va β = 0,6 s⁻¹ ni mahkamlab, ω ni 2 rad/s, 6 rad/s (rezonans!) va 10 rad/s qilib amplitudalarni jadvalga yozing.",
+          "ω = 6 rad/s da turgan holda β ni 1,2 s⁻¹ ga ko‘tarib, rezonans cho‘qqisi ikki barobar pasayishi va yassilanishini kuzating."
+        ],
+        "conclusion": "Rezonans faqat ω ≈ ω₀ yaqinida yuzaga keladi; konstruksiyalarni rezonans halokatidan himoyalash uchun yoki ω₀ chastota o‘zgartiriladi, yoki dempfer yordamida β so‘nish oshiriladi.",
+        "safetyLevel": "safe_home",
+        "safetyNote": "Kir yuvish mashinasi siqish (otjim) rejimiga o‘tayotganda baraban muvozanatsiz yuklansa rezonans silkinishi yuz beradi — mashinani tekis polga o‘rnating va haddan ortiq bir tomonlama yuklamang."
+      },
+      "graphAnalysis": "Rezonans grafigi A(ω) chap tomonda ω → 0 da statik og‘ish A(0) = F₀/(mω₀²) = F₀/k qiymatidan boshlanadi (nol emas!), ω ≈ ω₀ da maksimumga erishadi va yuqori chastotalarda (ω ≫ ω₀) massa ulgurmay qolgani sababli A → 0 ga tushib ketadi.",
+      "practicalActivity": {
+        "title": "Barton mayatniklari: bir ipga osilgan ikki mayatnikda rezonans uzatilishi",
+        "goal": "Uzunliklari teng bo‘lgan mayatniklar orasida rezonans energiya almashinuvini xavfsiz uy tajribasida ko‘rish.",
+        "safetyLevel": "safe_home",
+        "safetyRules": [
+          "Yengil buyumlardan (qog‘oz qisqichlar yoki kichik o‘chirg‘ichlardan) foydalaning.",
+          "Gorizontal tortilgan ipni ko‘z balandligidan pastroqda mahkamlang."
+        ],
+        "measuredQuantities": [
+          "1-mayatnik (harakatlantiruvchi) uzunligi l₁ = 30 sm",
+          "2-mayatnik uzunligi l₂ = 30 sm va 3-mayatnik uzunligi l₃ = 15 sm",
+          "Qaysi mayatnik kuchli tebranishga tushishi"
+        ],
+        "steps": [
+          "Ikki stul orasiga tarang tortilgan ipga uchta kichik mayatnik osing: ikkitasining uzunligi bir xil (30 sm), uchinchisiniki qisqa (15 sm) bo‘lsin.",
+          "Faqat 30 sm li birinchi mayatnikni tebratib qo‘yib yuboring va 15–20 soniya davomida qolgan ikki mayatnikni kuzating."
+        ],
+        "expectedOutcome": "Xususiy davri teng bo‘lgan ikkinchi 30 sm li mayatnik rezonansga kirib katta amplituda oladi, 15 sm li mayatnik esa deyarli qimirlamaydi!"
+      },
+      "commonMistakes": [
+        "Siljish x = A/2 bo‘lgan nuqtada «potensial va kinetik energiyalar o‘zaro teng bo‘ladi» deb o‘ylash — E_p ~ x² bo‘lgani uchun x = A/2 da E_p = ¼ E va E_k = ¾ E bo‘ladi! Energiyalar tenglashadigan nuqta x = A/√2 ≈ 0,71 A dir!",
+        "Tebranish chastotasi f bo‘lsa energiya ham f chastota bilan o‘zgaradi deyish — kvadrat tufayli energiya ishoraga bog‘liq emas va 2f chastota (T/2 davr) bilan tebranadi.",
+        "Majburiy tebranishlar barqarorlashganda jism o‘z xususiy ω₀ chastotasi bilan tebranadi deb o‘ylash — majburiy tebranish DOIM tashqi kuch chastotasi ω bilan kechadi!"
+      ],
+      "flashcards": [
+        {
+          "id": "fc_phys_05_02_01",
+          "front": "Garmonik tebranishda E_p va E_k qaysi siljish nuqtasida o‘zaro tenglashadi (E_p = E_k)?",
+          "backUz": "|x| = A / √2 ≈ 0,707·A nuqtada! Chunki E_p = ½kx² = ½ · (½kA²) bo‘lishi uchun x² = A²/2 bo‘lishi kerak.",
+          "backRu": "При |x| = A / √2 ≈ 0,707·A! Так как E_p = ½E требует x² = A²/2.",
+          "example": "A = 10 sm bo‘lsa, E_p = E_k bo‘ladigan nuqta 5 sm emas, ≈ 7,07 sm!",
+          "exampleUz": "Milliy sertifikatda eng ko‘p tuzoq qo‘yiladigan savol.",
+          "exampleRu": "Классическая ловушка в тестах сертификата."
+        },
+        {
+          "id": "fc_phys_05_02_02",
+          "front": "Jism f chastota va T davr bilan garmonik tebransa, uning kinetik energiyasi qanday chastota va davr bilan o‘zgaradi?",
+          "backUz": "Chastotasi f_E = 2f (2 marta katta), davri esa T_E = T / 2 (2 marta kichik).",
+          "backRu": "Частота энергии f_E = 2f (в 2 раза больше), а период T_E = T / 2 (в 2 раза меньше).",
+          "example": "f = 5 Hz tebranishda kinetik energiya har soniyada 10 marta maksimumga erishadi.",
+          "exampleUz": "cos²(ωt) = (1 + cos(2ωt))/2 trigonometrik ayniyatidan kelib chiqadi.",
+          "exampleRu": "Следует из формулы понижения степени cos²(ωt)."
+        },
+        {
+          "id": "fc_phys_05_02_03",
+          "front": "Rezonans sharti nima va transport vositalarida rels/yo‘l notekisliklarida rezonans tezligi qanday topiladi?",
+          "backUz": "Tashqi davriy kuch chastotasi tizim xususiy chastotasiga tenglashishi: ω = ω₀ (yoki T_tash = T₀). Yo‘lda v_rez = L / T₀ = L · f₀.",
+          "backRu": "Совпадение частоты внешней силы с собственной частотой: ω = ω₀. На дороге v_рез = L / T₀ = L · f₀.",
+          "example": "L = 12 m, T₀ = 0,6 s ⇒ v_rez = 20 m/s = 72 km/soat.",
+          "exampleUz": "Amaliy mexanik rezonans masalalarining yagona formulasi.",
+          "exampleRu": "Универсальная формула задач на путевой резонанс."
+        }
+      ],
+      "quiz": [
+        {
+          "id": "q_phys_05_02_01",
+          "tier": "beginner",
+          "difficulty": "easy",
+          "prompt": "Prujinali mayatnikning garmonik tebranish amplitudasi 3 marta oshirilsa, uning to‘la mexanik energiyasi necha marta ortadi?",
+          "options": [
+            "9 marta ortadi",
+            "3 marta ortadi",
+            "6 marta ortadi",
+            "O‘zgarmaydi"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "To‘la energiya E = ½ k A² amplituda kvadratiga proporsional bo‘lgani uchun 3² = 9 marta ortadi.",
+            "3 marta ortish maksimal tezlik v_max = ωA ga tegishli, energiyaga emas.",
+            "Darajaga oshirish o‘rniga 2·3 ko‘paytma olingan.",
+            "Amplitudaga bog‘liq bo‘lmagan kattalik — tebranish davri T, energiya emas."
+          ]
+        },
+        {
+          "id": "q_phys_05_02_02",
+          "tier": "intermediate",
+          "difficulty": "medium",
+          "prompt": "Har bir rels bo‘lagining uzunligi L = 12,5 m bo‘lgan temiryo‘lda ketayotgan vagon prujinalarining xususiy tebranish davri T₀ = 0,5 s ga teng. Poyezd necha m/s tezlikda yurganda vagonda rezonans kuzatiladi?",
+          "options": [
+            "25 m/s",
+            "6,25 m/s",
+            "12,5 m/s",
+            "50 m/s"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Rezonansda g‘ildirakning tutashmalardan o‘tish vaqti xususiy davrga teng bo‘ladi: T₀ = L / v ⇒ v = 12,5 / 0,5 = 25 m/s.",
+            "L ni T₀ ga bo‘lish o‘rniga ko‘paytirib yuborilsa 6,25 chiqadi.",
+            "T₀ = 1 s deb olingandagina 12,5 m/s chiqardi.",
+            "Yarim davrga bo‘lib yuborish 50 m/s beradi."
+          ]
+        },
+        {
+          "id": "q_phys_05_02_03",
+          "tier": "advanced",
+          "difficulty": "medium",
+          "prompt": "Garmonik tebranayotgan jismning koordinatasi f = 4 Hz chastota bilan o‘zgarmoqda. Jismning kinetik energiyasi qanday chastota bilan davriy o‘zgaradi?",
+          "options": [
+            "8 Hz",
+            "4 Hz",
+            "2 Hz",
+            "16 Hz"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Bir to‘la tebranish davri ichida jism muvozanat nuqtasidan 2 marta maksimal tezlikda o‘tgani sababli E_k chastotasi f_E = 2f = 2 · 4 = 8 Hz bo‘ladi.",
+            "4 Hz — koordinata, tezlik va tezlanishning o‘zgarish chastotasi.",
+            "Davr 2 marta qisqarganda chastota 2 marta kamaymaydi, aksincha 2 marta ortadi.",
+            "Chastota kvadratga ko‘tarilmaydi, ikkiga ko‘paytiriladi."
+          ]
+        },
+        {
+          "id": "q_phys_05_02_04",
+          "tier": "national_certificate",
+          "difficulty": "hard",
+          "prompt": "Amplitudasi A = 10 sm bo‘lgan garmonik tebranma harakatda muvozanat vaziyatidan qanday |x| masofada jismning kinetik energiyasi potensial energiyasidan 3 marta katta bo‘ladi (E_k = 3E_p)?",
+          "options": [
+            "5 sm",
+            "2,5 sm",
+            "7,07 sm",
+            "3,33 sm"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "E = E_k + E_p = 3E_p + E_p = 4E_p ⇒ ½kA² = 4 · (½kx²) ⇒ x² = A² / 4 ⇒ |x| = A / 2 = 10 / 2 = 5 sm.",
+            "2,5 sm = A/4 — bu ildiz olmasdan A ni 4 ga bo‘lib yuborishdan chiqadi.",
+            "7,07 sm = A/√2 — bu E_k = E_p bo‘ladigan nuqta.",
+            "3,33 sm = A/3 — to‘la energiya E = 4E_p ekanini hisobga olmaslik natijasi."
+          ]
+        },
+        {
+          "id": "q_phys_05_02_05",
+          "tier": "aplus_challenge",
+          "difficulty": "hard",
+          "prompt": "Muhit qarshiligi tufayli so‘nuvchi tebranish bajarayotgan mayatnikning amplitudasi har 10 soniyada 2 marta kamaymoqda. Boshlang‘ich paytdan 20 soniya o‘tganda mayatnikning to‘la mexanik energiyasi necha marta kamayadi?",
+          "options": [
+            "16 marta",
+            "4 marta",
+            "8 marta",
+            "2 marta"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "20 s ichida ikki marta 10 s lik oraliq o‘tadi, demak amplituda 2 · 2 = 4 marta kamayadi (A₂ = A₀ / 4). Energiya E ~ A² bo‘lgani uchun u 4² = 16 marta kamayadi!",
+            "4 marta — bu amplitudaning kamayish karraligi, energiyaniki emas.",
+            "2³ = 8 marta 15 s dagi energiya yoki 30 s dagi amplituda o‘zgarishiga to‘g‘ri keladi.",
+            "2 marta faqat 5 s dagi energiya yoki 10 s dagi amplituda kamayishidir."
+          ]
+        }
+      ],
+      "reinforcement": {
+        "id": "q_phys_05_02_reinf",
+        "tier": "beginner",
+        "difficulty": "easy",
+        "prompt": "Bikirligi k = 150 N/m bo‘lgan prujinaga mahkamlangan jism A = 4 sm amplituda bilan garmonik tebranmoqda. Tebranishning to‘la mexanik energiyasini toping.",
+        "options": [
+          "0,12 J",
+          "0,24 J",
+          "3,0 J",
+          "1,2 J"
+        ],
+        "correctIndex": 0,
+        "explanations": [
+          "A = 4 sm = 0,04 m. E = ½ k A² = 0,5 · 150 · 0,0016 = 75 · 0,0016 = 0,12 J.",
+          "½ koeffitsiyentisiz 150 · 0,0016 = 0,24 J chiqadi.",
+          "A² o‘rniga A = 0,04 m ni birinchi darajada ko‘paytirish 3,0 J beradi.",
+          "0,04² ni 0,016 deb olishdan 1,2 J chiqadi."
+        ]
+      },
+      "summary": [
+        "Garmonik tebranish to‘la energiyasi E = ½kA² = ½mv_max² amplituda kvadratiga proporsional bo‘lib, E_k va E_p energiyalar 2f chastota bilan bir-biriga aylanib turadi.",
+        "Tashqi majburlovchi kuch chastotasi tizim xususiy chastotasiga yaqinlashganda (ω ≈ ω₀) majburiy tebranish amplitudasi keskin ortib, rezonans hodisasi yuz beradi."
+      ],
+      "nextStepBridge": "Bir nuqtadagi tebranish elastik muhit zarralariga uzatilsa nima bo‘ladi? Keyingi darsda mexanik to‘lqinlar, tovush fizikasi va Dopler effektini kashf etamiz!",
+      "provenance": [
+        "UZBMB Fizika fanidan Milliy sertifikat spetsifikatsiyasi (Tebranishlar energiyasi, majburiy tebranishlar va rezonans)",
+        "OpenStax University Physics Volume 1, Chapter 15.5–15.6: Damped and Forced Oscillations (CC BY 4.0)"
+      ]
+    },
+    {
+      "id": "lesson_phys_05_03",
+      "title": "Mexanik to‘lqinlar, tovush xossalari va Dopler effekti",
+      "description": "Ko‘ndalang va bo‘ylama to‘lqinlar, to‘lqin uzunligi λ = vT = v/f, fazalar farqi, tovush balandligi va qattiqligi, exolot hamda Dopler effekti.",
+      "estimatedMinutes": 16,
+      "prerequisites": [
+        "lesson_phys_05_02"
+      ],
+      "nextLessonId": "lesson_phys_05_04",
+      "priorKnowledge": [
+        "Tebranish davri T, chastota f va faza φ (lesson_phys_05_01)",
+        "Elastiklik va moddalarning agregat holatlari (qattiq, suyuq, gaz)"
+      ],
+      "objectives": [
+        "Ko‘ndalang va bo‘ylama to‘lqinlarni farqlaydi hamda λ = vT = v/f va Δφ = (2π/λ)·Δx formulalarini qo‘llaydi.",
+        "Tovushning muhitdan muhitga o‘tishida chastota o‘zgarmasligini (f = const) va aks-sado / exolot masofasi s = vt/2 ni hisoblaydi.",
+        "Harakatdagi manba va kuzatuvchi uchun Dopler effekti formulasi f' = f₀(v ± v_k)/(v ∓ v_m) ni tatbiq etadi."
+      ],
+      "phenomenon": "Stadiondagi «jonli to‘lqin»da tomoshabinlar o‘z o‘rindig‘idan ketib qolmaydi — shunchaki turib-o‘tiradi, ammo to‘lqin butun stadionni soniyalar ichida aylanib chiqadi! Yoki tez yordam mashinasi sizga yaqinlashayotganda sirenasi ingichka (yuqori), yoningizdan o‘tib uzoqlashishi bilanoq yo‘g‘onroq (past) eshitilishiga e’tibor berganmisiz?",
+      "explanation": [
+        "Tebranishlarning elastik muhitda vaqt o‘tishi bilan tarqalish jarayoni **mexanik to‘lqin** deyiladi. Muhim fizik haqiqat: to‘lqin tarqalganda muhit zarralari to‘lqin bilan birga ko‘chib ketmaydi — to‘lqin **moddani emas, energiya va impulsni** ko‘chiradi! Zarralar to‘lqin tarqalish yo‘nalishiga tik tebransa **ko‘ndalang to‘lqin** (faqat qattiq jismlar va suyuqlik sirtida), tarqalish yo‘nalishi bo‘ylab siqilib-siyraklashib tebransa **bo‘ylama to‘lqin** (gaz, suyuqlik va qattiq jismlarning barchasida!) hosil bo‘ladi.",
+        "Bir davr $T$ ichida to‘lqin tarqalgan masofa (yoki bir xil fazada tebranuvchi eng yaqin ikki nuqta orasidagi masofa) **to‘lqin uzunligi**: $\\lambda = v T = \\frac{v}{f}$. To‘lqin nuri bo‘ylab $\\Delta x$ masofadagi ikki nuqtaning fazalar farqi $\\Delta\\varphi = \\frac{2\\pi}{\\lambda}\\Delta x$. To‘lqin bir muhitdan ikkinchi muhitga o‘tganda tebranish **chastotasi o‘zgarmaydi** ($f = \\text{const}$, chunki uni manba belgilaydi!), tezlik $v$ va to‘lqin uzunligi $\\lambda$ esa bir xil marta o‘zgaradi ($\\lambda_2 / \\lambda_1 = v_2 / v_1$).",
+        "Inson qulog‘i $16\\text{ Hz}$ dan $20\\,000\\text{ Hz}$ gacha bo‘lgan bo‘ylama mexanik to‘lqinlarni — **tovush**ni eshitadi ($f < 16\\text{ Hz}$ — infratovush, $f > 20\\text{ kHz}$ — ultratovush). Tovushning **balandligi** (ohangi) chastota $f$ ga, **qattiqligi** (intensivligi) esa amplituda $A$ ga bog‘liq; vakuumda mexanik to‘lqin tarqalmaydi! Aks-sado va exolotda tovush borib-qaytgani uchun to‘siqqacha masofa $s = \\frac{v t}{2}$. Manba ($v_m$) yoki kuzatuvchi ($v_k$) muhitga nisbatan harakatlanganda qabul qilinadigan chastota o‘zgaradi — **Dopler effekti**: yaqinlashganda chastota ortadi, uzoqlashganda kamayadi: $f' = f_0 \\frac{v \\pm v_k}{v \\mp v_m}$ (yuqori ishoralar — bir-biriga yaqinlashish)."
+      ],
+      "lawOriginAndLimits": "Mexanik to‘lqin tarqalishi uchun elastik moddiy muhit shart — kosmik vakuumda portlash tovushi eshitilmaydi! Dopler formulasi $f' = f_0(v \\pm v_k)/(v \\mp v_m)$ manba va kuzatuvchi tezliklari muhitdagi tovush tezligidan kichik ($v_m < v$) bo‘lganda o‘rinli; agar $v_m > v$ bo‘lsa (tovushdan tez uchuvchi samolyot), konussimon zarba to‘lqini (Max konusi) hosil bo‘ladi.",
+      "terms": [
+        {
+          "term": "To‘lqin uzunligi",
+          "symbol": "λ = v / f",
+          "siUnit": "m",
+          "meaning": "To‘lqinning bir tebranish davri T ichida tarqalish masofasi; qo‘shni ikki do‘nglik orasidagi masofa.",
+          "en": "Wavelength",
+          "ru": "Длина волны"
+        },
+        {
+          "term": "Ko‘ndalang va bo‘ylama to‘lqin",
+          "symbol": "ξ ⊥ v⃗ ; ξ ∥ v⃗",
+          "siUnit": "—",
+          "meaning": "Muhit zarralari tarqalish yo‘nalishiga tik (ko‘ndalang) yoki parallel (bo‘ylama) tebranadigan to‘lqin turlari.",
+          "en": "Transverse and longitudinal waves",
+          "ru": "Поперечная и продольная волны"
+        },
+        {
+          "term": "Ultratovush va exolokatsiya",
+          "symbol": "f > 20 kHz, s = vt/2",
+          "siUnit": "Hz, m",
+          "meaning": "Yuqori chastotali yo‘naltirilgan tovush impulslarining qaytish vaqtidan masofani aniqlash usuli.",
+          "en": "Ultrasound and echolocation",
+          "ru": "Ультразвук и эхолокация"
+        },
+        {
+          "term": "Dopler effekti",
+          "symbol": "f' = f₀(v±v_k)/(v∓v_m)",
+          "siUnit": "Hz",
+          "meaning": "Manba va kuzatuvchining nisbiy harakati tufayli qabul qilinadigan to‘lqin chastotasining o‘zgarishi.",
+          "en": "Doppler effect",
+          "ru": "Эффект Доплера"
+        }
+      ],
+      "formula": {
+        "latex": "\\lambda = v T = \\frac{v}{f}, \\qquad \\Delta\\varphi = \\frac{2\\pi}{\\lambda}\\Delta x, \\qquad s_{\\text{exo}} = \\frac{vt}{2}, \\qquad f' = f_0\\frac{v \\pm v_k}{v \\mp v_m}",
+        "description": "To‘lqin uzunligi, fazalar farqi, exolokatsiya masofasi va akustik Dopler effekti.",
+        "variables": [
+          {
+            "symbol": "v_havo ≈ 340 m/s",
+            "meaning": "20 °C haroratda havoda tovushning tarqalish tezligi (suvda ~1500 m/s, po‘latda ~5000 m/s)"
+          },
+          {
+            "symbol": "Δx = λ/2 → Δφ = π",
+            "meaning": "Qarama-qarshi fazada tebranuvchi eng yaqin nuqtalar orasi yarim to‘lqin uzunligiga teng"
+          },
+          {
+            "symbol": "+v_k va −v_m",
+            "meaning": "Dopler formulasida yaqinlashishda surat qo‘shiladi, maxraj ayiriladi (f' > f₀)"
+          }
+        ]
+      },
+      "workedExamples": [
+        {
+          "title": "1-masala (Standart): Dengiz exoloti bilan chuqurlikni o‘lchash",
+          "problem": "Ilmiy tadqiqot kemasidagi exolot dengiz tubiga yuborgan ultratovush signalini t = 1,6 s o‘tgach qaytib qabul qildi. Dengiz suvida tovush tezligi v = 1500 m/s bo‘lsa, shu joydagi dengiz chuqurligini toping.",
+          "given": "t = 1,6 s; v = 1500 m/s",
+          "formulaLatex": "h = \\frac{v \\cdot t}{2}",
+          "solutionSteps": [
+            "Ultratovush impulsi tubga tushib va qaytib chiqib jami 2h yo‘lni bosib o‘tadi.",
+            "Demak chuqurlik: h = (1500 m/s · 1,6 s) / 2 = 2400 / 2 = 1200 m."
+          ],
+          "answer": "h = 1200 m"
+        },
+        {
+          "title": "2-masala (Milliy sertifikat): Tovushning havodan suvga o‘tishi",
+          "problem": "Chastotasi f = 680 Hz bo‘lgan tovush to‘lqini havodan (v₁ = 340 m/s) suvga (v₂ = 1360 m/s) o‘tdi. Tovushning har ikki muhitdagi chastotasi va to‘lqin uzunliklarini toping.",
+          "given": "f = 680 Hz; v₁ = 340 m/s; v₂ = 1360 m/s",
+          "formulaLatex": "f_1 = f_2 = f, \\qquad \\lambda_1 = \\frac{v_1}{f}, \\qquad \\lambda_2 = \\frac{v_2}{f}",
+          "solutionSteps": [
+            "Muhit o‘zgarganda tebranish chastotasi o‘zgarmaydi: f₁ = f₂ = 680 Hz.",
+            "Havodagi to‘lqin uzunligi: λ₁ = 340 / 680 = 0,5 m.",
+            "Suvdagi to‘lqin uzunligi: λ₂ = 1360 / 680 = 2,0 m (tezlik 4 marta ortgani uchun λ ham 4 marta ortdi)."
+          ],
+          "answer": "f = 680 Hz (o‘zgarmaydi); λ₁ = 0,5 m; λ₂ = 2,0 m"
+        }
+      ],
+      "visual": {
+        "kind": "waves",
+        "simKind": "wave_propagation",
+        "title": "Yuguruvchi yassi to‘lqin profili y(x, t) va zarralarning mahalliy tebranishi",
+        "caption": "To‘lqin do‘ngligi o‘ngga v tezlik bilan siljiydi, ammo ajratib ko‘rsatilgan muhit zarrasi faqat o‘z o‘rnida yuqoriga-pastga tebranadi!",
+        "altText": "Elastik muhitda tarqalayotgan sinusoidal to‘lqin uzunligi lambda va zarra tebranish tezligi sxemasi",
+        "callouts": [
+          {
+            "symbol": "λ = v / f",
+            "label": "Bir davrdagi fazoviy qadam",
+            "valueHint": "Bir xil muhitda (v=const) f ortsa λ qisqaradi"
+          },
+          {
+            "symbol": "v = f(muhit)",
+            "label": "Tezlikni muhit belgilaydi",
+            "valueHint": "v_qattiq > v_suyuq > v_gaz; vakuumda 0"
+          },
+          {
+            "symbol": "f = f(manba)",
+            "label": "Chastotani manba belgilaydi",
+            "valueHint": "Muhitdan muhitga o‘tganda f o‘zgarmaydi!"
+          }
+        ]
+      },
+      "lab": {
+        "simKind": "wave_propagation",
+        "title": "Mexanik to‘lqin generatori va λ = v / f tadqiqot stendi",
+        "goal": "Manba chastotasi f, muhitdagi to‘lqin tezligi v va amplituda A ni o‘zgartirib, to‘lqin uzunligi λ hamda to‘lqin soni k = 2π/λ o‘zgarishini tekshiring.",
+        "formulaLatex": "y(x, t) = A\\sin\\left(2\\pi f t - \\frac{2\\pi}{\\lambda}x\\right), \\qquad \\lambda = \\frac{v}{f}",
+        "predictionPrompt": "Bir xil muhitda (v = 8 m/s o‘zgarmas) tebranish manbaining chastotasi f = 2,0 Hz dan f = 4,0 Hz gacha (2 marta) oshirilsa, to‘lqin uzunligi λ qanday o‘zgaradi?",
+        "predictionOptions": [
+          "2 marta qisqaradi (4,00 m dan 2,00 m ga tushadi)",
+          "2 marta uzayadi (4,00 m dan 8,00 m ga chiqadi)",
+          "O‘zgarmaydi, chunki muhit o‘zgarmadi",
+          "4 marta qisqaradi"
+        ],
+        "correctPredictionIndex": 0,
+        "predictionExplanation": "Muhit o‘zgarmagani uchun v = 8 m/s doimiy; manba 2 marta tezroq tebranganda do‘ngliklar bir-biriga 2 marta yaqin chiqadi: λ = 8 / 4 = 2,00 m.",
+        "instructions": [
+          "f = 2,0 Hz, v = 8 m/s va A = 6 sm da λ = 4,00 m ni jadvalga kiriting.",
+          "Avval f = 4,0 Hz qilib λ qisqarishini, so‘ng v = 16 m/s (zichroq muhitga o‘tish) qilib λ yana 4,00 m ga kengayishini jadvalda solishtiring."
+        ],
+        "conclusion": "To‘lqin tarqalish tezligi faqat muhitning elastiklik va zichlik xossalariga, chastota faqat manbaga, to‘lqin uzunligi λ = v/f esa ikkalasining nisbatiga bog‘liq.",
+        "safetyLevel": "safe_home",
+        "safetyNote": "Quloqchinlarda (naushnikda) uzoq vaqt yuqori ovoz balandligida (85 dB dan yuqori) tovush tinglash eshitish hujayralariga qaytarilmas zarar yetkazadi — ovozni me’yorda saqlang."
+      },
+      "graphAnalysis": "To‘lqinning ikki xil grafigini aslo adashtirmang! y(t) grafigida gorizontal o‘q VAQT (s) bo‘lib, qo‘shni cho‘qqilar orasi davr T ni beradi; y(x) «fotosurat» grafigida esa gorizontal o‘q KOORDINATA (m) bo‘lib, qo‘shni cho‘qqilar orasi to‘lqin uzunligi λ ni beradi! Ikkala grafik birga berilsa, tezlik v = λ / T darhol topiladi!",
+      "practicalActivity": {
+        "title": "Chaqmoq va momaqaldiroq (yoki aks-sado) orqali havoda masofani aniqlash",
+        "goal": "Yorug‘lik (c = 300 000 km/s — lahzali) va tovush (v ≈ 340 m/s) tezliklari farqidan foydalanib masofani hisoblash.",
+        "safetyLevel": "safe_home",
+        "safetyRules": [
+          "Momaqaldiroq paytida kuzatuvni faqat yopiq bino ichidan (deraza ortidan) olib boring — ochiq maydon yoki daraxt tagida turmang!",
+          "Aks-sado tajribasini baland bino devoridan kamida 50–60 m masofada chapak chalib sinab ko‘rish mumkin."
+        ],
+        "measuredQuantities": [
+          "Chaqmoq chaqnashi va momaqaldiroq ovozi orasidagi kechikish Δt (s) yoki aks-sado vaqti t (s)",
+          "Hisoblangan masofa s (m)"
+        ],
+        "steps": [
+          "Aks-sado uchun: baland devordan L = 85 m masofada turib keskin chapak chaling va aks-sado qaytish vaqti t ≈ 2L / 340 ≈ 0,5 s ekanini tekshiring.",
+          "Yoki chaqmoq chaqnagan lahzadan ovoz kelguncha o‘tgan soniyalarni sanab, har 3 soniya taxminan 1 km (3 · 340 ≈ 1020 m) masofaga tengligini baholang."
+        ],
+        "expectedOutcome": "Tovush havoda har 1 km masofani taxminan 3 soniyada bosib o‘tishi yaqqol his etiladi."
+      },
+      "commonMistakes": [
+        "Exolot va aks-sado masalalarida s = v·t deb 2 ga bo‘lishni unutish — signal to‘siqqa borib va QAYTIB kelgani uchun s = v·t / 2 bo‘ladi!",
+        "Tovush havodan suvga o‘tganda «chastotasi o‘zgaradi» yoki «suv zich bo‘lgani uchun tovush sekinlashadi» deb o‘ylash — chastota O‘ZGARMAYDI, suvning siqiluvchanligi juda kichik (elastikligi katta) bo‘lgani uchun suvda tovush havodagidan ~4,4 marta TEZ tarqaladi!",
+        "Suvda suzayotgan po‘kak 1-do‘nglikdan 5-do‘nglikkacha sanalsa 5λ deb olish — 1-do‘nglikdan 5-do‘nglik orasida 5 ta emas, 5 − 1 = 4 ta to‘lqin uzunligi (4λ) bor!"
+      ],
+      "flashcards": [
+        {
+          "id": "fc_phys_05_03_01",
+          "front": "To‘lqin bir muhitdan ikkinchi muhitga o‘tganda qaysi kattalik o‘zgarmaydi va qaysilari o‘zgaradi?",
+          "backUz": "Chastota f (va davr T) O‘ZGARMAYDI! Tarqalish tezligi v va to‘lqin uzunligi λ = v/f bir xil marta o‘zgaradi.",
+          "backRu": "Частота f (и период T) НЕ МЕНЯЕТСЯ! Скорость v и длина волны λ = v/f изменяются в одинаковое число раз.",
+          "example": "Havodan suvga o‘tganda tovush tezligi ~4,4 marta ortsa, λ ham ~4,4 marta uzayadi.",
+          "exampleUz": "Ham mexanik to‘lqinlar, ham yorug‘lik to‘lqinlari uchun umumiy qonun!",
+          "exampleRu": "Универсальный закон и для звука, и для света!"
+        },
+        {
+          "id": "fc_phys_05_03_02",
+          "front": "Gazlarda, suyuqliklarda va qattiq jismlarda qanday turdagi mexanik to‘lqinlar tarqala oladi?",
+          "backUz": "Bo‘ylama to‘lqinlar (siqilish-siyraklashish) barcha muhitlarda (gaz, suyuq, qattiq) tarqaladi; ko‘ndalang to‘lqinlar esa faqat siljish elastikligiga ega qattiq jismlarda (va suyuqlik sirtida) tarqaladi.",
+          "backRu": "Продольные волны распространяются во всех средах; поперечные — только в твёрдых телах (и на поверхности жидкости).",
+          "example": "Havodagi tovush — sof bo‘ylama mexanik to‘lqin; vakuumda esa tovush tarqalmaydi.",
+          "exampleUz": "Nazariy testlarda muntazam so‘raladigan savol.",
+          "exampleRu": "Частый теоретический вопрос на экзамене."
+        },
+        {
+          "id": "fc_phys_05_03_03",
+          "front": "To‘lqin yo‘nalishida Δx masofada joylashgan ikki nuqta orasidagi fazalar farqi Δφ qanday topiladi?",
+          "backUz": "Δφ = (2π / λ) · Δx. Agar Δx = k·λ bo‘lsa bir xil fazada, Δx = (2k+1)·λ/2 bo‘lsa qarama-qarshi fazada tebranadi.",
+          "backRu": "Δφ = (2π / λ) · Δx. При Δx = k·λ — в одной фазе, при Δx = (2k+1)·λ/2 — в противофазе.",
+          "example": "Δx = λ / 4 bo‘lsa, fazalar farqi Δφ = π / 2 rad (90°).",
+          "exampleUz": "Interferensiya mavzusi uchun ham poydevor formula.",
+          "exampleRu": "Базовая формула также для темы интерференции."
+        }
+      ],
+      "quiz": [
+        {
+          "id": "q_phys_05_03_01",
+          "tier": "beginner",
+          "difficulty": "easy",
+          "prompt": "Tovush to‘lqini havodan suvga o‘tganda uning tebranish chastotasi (f) va to‘lqin uzunligi (λ) qanday o‘zgaradi?",
+          "options": [
+            "Chastota o‘zgarmaydi, to‘lqin uzunligi ortadi",
+            "Chastota ortadi, to‘lqin uzunligi o‘zgarmaydi",
+            "Chastota o‘zgarmaydi, to‘lqin uzunligi kamayadi",
+            "Chastota kamayadi, to‘lqin uzunligi ortadi"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Chastotani tebranish manbai belgilagani uchun u muhit o‘zgarganda o‘zgarmaydi; suvda tovush tezligi havodagidan katta bo‘lgani sababli λ = v/f ortadi.",
+            "Manba o‘zgarmasa chastota o‘zgarishi mumkin emas.",
+            "Suvda tovush tezligi kamaymaydi, aksincha ~4,4 marta ortadi.",
+            "Chastota muhit almashinuvida doimiy saqlanadi."
+          ]
+        },
+        {
+          "id": "q_phys_05_03_02",
+          "tier": "intermediate",
+          "difficulty": "medium",
+          "prompt": "Kema exoloti vertikal pastga yuborgan ultratovush signalini 2,4 s o‘tgach qaytib qabul qildi. Suvda tovush tezligi 1500 m/s bo‘lsa, dengiz chuqurligini toping.",
+          "options": [
+            "1800 m",
+            "3600 m",
+            "625 m",
+            "1200 m"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Tovush tubga borib va qaytib kelgani uchun h = v · t / 2 = (1500 · 2,4) / 2 = 1800 m.",
+            "3600 m — tovush bosib o‘tgan jami borib-kelish yo‘li (2h), uni 2 ga bo‘lish zarur.",
+            "v / t nisbat uzunlik o‘lchamligini bermaydi.",
+            "2,4 s o‘rniga 1,6 s ko‘paytirilganda 1200 m chiqadi."
+          ]
+        },
+        {
+          "id": "q_phys_05_03_03",
+          "tier": "advanced",
+          "difficulty": "medium",
+          "prompt": "Tarqalish tezligi v = 12 m/s va chastotasi f = 3 Hz bo‘lgan yassi to‘lqin nuri bo‘ylab bir-biridan Δx = 1 m masofada yotgan ikki nuqta tebranishlari orasidagi fazalar farqini toping.",
+          "options": [
+            "π / 2 rad",
+            "π rad",
+            "π / 4 rad",
+            "2π rad"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "To‘lqin uzunligi λ = v / f = 12 / 3 = 4 m. Fazalar farqi Δφ = (2π / λ) · Δx = (2π / 4) · 1 = π / 2 rad.",
+            "π rad Δx = λ/2 = 2 m masofadagi nuqtalarga mos keladi.",
+            "2π o‘rniga π qo‘llanganda π/4 rad chiqadi.",
+            "2π rad Δx = λ = 4 m masofaga mos keladi."
+          ]
+        },
+        {
+          "id": "q_phys_05_03_04",
+          "tier": "national_certificate",
+          "difficulty": "hard",
+          "prompt": "Ko‘l sirtida suzib turgan qarmoq po‘kagi to‘lqin ta’sirida 10 soniya ichida 20 marta ko‘tarilib-tushdi. Agar qo‘shni ikki to‘lqin o‘rkachi (do‘ngligi) orasidagi masofa 1,5 m bo‘lsa, to‘lqinning tarqalish tezligini toping.",
+          "options": [
+            "3,0 m/s",
+            "0,75 m/s",
+            "1,5 m/s",
+            "30 m/s"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Chastota f = N / t = 20 / 10 = 2 Hz. Qo‘shni o‘rkachlar orasi λ = 1,5 m. Tezlik v = λ · f = 1,5 · 2 = 3,0 m/s.",
+            "f ni t/N = 0,5 Hz deb teskari olish 1,5 · 0,5 = 0,75 m/s beradi.",
+            "Chastotani 1 Hz deb olishdan 1,5 m/s chiqadi.",
+            "10 s ga bo‘lish qadamini qoldirib ketish 30 m/s beradi."
+          ]
+        },
+        {
+          "id": "q_phys_05_03_05",
+          "tier": "aplus_challenge",
+          "difficulty": "hard",
+          "prompt": "Sirena xususiy chastotasi f₀ = 640 Hz bo‘lgan maxsus avtomobil tinch turgan kuzatuvchiga v_m = 20 m/s tezlik bilan to‘g‘ri yaqinlashmoqda. Havoda tovush tezligi v = 340 m/s bo‘lsa, kuzatuvchi eshitadigan tovush chastotasini toping.",
+          "options": [
+            "680 Hz",
+            "604 Hz",
+            "678 Hz",
+            "600 Hz"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Manba tinch kuzatuvchiga yaqinlashganda Dopler formulasi: f' = f₀ · v / (v − v_m) = 640 · 340 / (340 − 20) = 640 · 340 / 320 = 2 · 340 = 680 Hz.",
+            "604 Hz manba kuzatuvchidan uzoqlashganda f₀ · 340 / 360 dan chiqadi.",
+            "Kuzatuvchi harakatlanayotgan formulani f₀(v + v_m)/v = 640 · 360 / 340 ≈ 678 Hz deb qo‘llash akustikada manba harakatidan farq qiladi!",
+            "600 Hz = 640 · 320 / 340 surat va maxraj o‘rni almashganda chiqadi."
+          ]
+        }
+      ],
+      "reinforcement": {
+        "id": "q_phys_05_03_reinf",
+        "tier": "beginner",
+        "difficulty": "easy",
+        "prompt": "Havoda tarqalish tezligi 340 m/s va tebranish chastotasi 400 Hz bo‘lgan musiqiy tovushning to‘lqin uzunligini toping.",
+        "options": [
+          "0,85 m",
+          "1,18 m",
+          "136 m",
+          "8,5 m"
+        ],
+        "correctIndex": 0,
+        "explanations": [
+          "λ = v / f = 340 m/s / 400 Hz = 0,85 m.",
+          "f / v = 400 / 340 ≈ 1,18 m⁻¹ teskari nisbat olingan.",
+          "v va f ko‘paytirilganda fizik ma’nosiz son hosil bo‘ladi.",
+          "O‘nlik vergul bir xona surilib ketgan."
+        ]
+      },
+      "summary": [
+        "Mexanik to‘lqin elastik muhitda moddani ko‘chirmagan holda energiya uzatadi; λ = vT = v/f bo‘lib, muhit o‘zgarganda chastota f saqlanadi.",
+        "Exolokatsiyada to‘siqqacha masofa s = vt/2, harakatdagi manba va kuzatuvchi uchun qabul qilinadigan chastota esa Dopler effekti bilan aniqlanadi."
+      ],
+      "nextStepBridge": "Mexanik to‘lqin vakuumda tarqala olmaydi, u holda Quyosh nuri va telefon aloqasi bo‘shliqdan qanday o‘tadi? Keyingi darsda LC tebranish konturi va elektromagnit to‘lqinlarni o‘rganamiz!",
+      "provenance": [
+        "UZBMB Fizika fanidan Milliy sertifikat spetsifikatsiyasi (Mexanik to‘lqinlar, tovush va Dopler effekti)",
+        "OpenStax University Physics Volume 1, Chapters 16–17: Waves and Sound (CC BY 4.0)"
+      ]
+    },
+    {
+      "id": "lesson_phys_05_04",
+      "title": "Elektromagnit tebranishlar (Tomson LC konturi) va elektromagnit to‘lqinlar",
+      "description": "Ideal LC tebranish konturi, Tomson formulasi T = 2π√(LC), elektr va magnit energiyalar almashinuvi, Maksvell–Gers elektromagnit to‘lqinlari va ularning shkalasi.",
+      "estimatedMinutes": 17,
+      "prerequisites": [
+        "lesson_phys_05_03"
+      ],
+      "nextLessonId": "lesson_phys_06_01",
+      "priorKnowledge": [
+        "Kondensator energiyasi W_e = CU²/2 = q²/(2C) va g‘altak energiyasi W_m = LI²/2 (lesson_phys_04_02, 04_05)",
+        "Garmonik tebranishlar va to‘lqin uzunligi λ = v/f (lesson_phys_05_01, 05_03)"
+      ],
+      "objectives": [
+        "Ideal tebranish konturining xususiy davrini Tomson formulasi T = 2π√(LC) yordamida hisoblaydi.",
+        "LC konturda to‘la elektromagnit energiya saqlanish qonuni q_m²/(2C) = CU_m²/2 = LI_m²/2 = q²/(2C) + Li²/2 ni qo‘llaydi.",
+        "Elektromagnit to‘lqinlarning ko‘ndalangligi (E⃗ ⊥ B⃗ ⊥ c⃗), λ = c/f = 2πc√(LC) va elektromagnit nurlanish shkalasini tahlil qiladi."
+      ],
+      "phenomenon": "Wi-Fi routeringizdan chiqqan ko‘rinmas to‘lqin devordan o‘tib smartfoningizga yetib keladi, kosmik teleskop esa milliardlab yorug‘lik yili naridagi galaktika radiosignalini tutadi! Qanday qilib kondensator va g‘altakdan iborat mitti elektr zanjiri hech qanday moddiy muhitsiz koinot bo‘shlig‘ida yorug‘lik tezligida uchuvchi elektromagnit to‘lqinni tug‘diradi?",
+      "explanation": [
+        "Zaryadlangan $C$ sig‘imli kondensator va $L$ induktivlikli g‘altakdan tuzilgan yopiq elektr zanjiri **tebranish konturi** (LC kontur) deyiladi. Kondensator g‘altak orqali razryadlanganda uning elektr maydon energiyasi ($\\frac{q^2}{2C}$) g‘altakning magnit maydon energiyasiga ($\\frac{Li^2}{2}$) aylanadi; o‘zinduksiya tufayli tok bir zumda to‘xtamay kondensatorni teskari qutbda qayta zaryadlaydi — xuddi prujinali mayatnik kabi erkin garmonik elektromagnit tebranish yuz beradi! Mexanik analogiya: induktivlik $L \\leftrightarrow$ massa $m$, teskari sig‘im $1/C \\leftrightarrow$ bikirlik $k$, zaryad $q \\leftrightarrow$ siljish $x$, tok kuchi $i = q' \\leftrightarrow$ tezlik $v$!",
+        "1853-yilda Uilyam Tomson (Lord Kelvin) ideal LC kontur xususiy davri formulasini chiqardi: $T = 2\\pi\\sqrt{LC}$, siklik chastotasi $\\omega = \\frac{1}{\\sqrt{LC}}$. Qarshiliksiz ($R = 0$) konturda to‘la elektromagnit energiya saqlanadi: $W = \\frac{q_m^2}{2C} = \\frac{CU_m^2}{2} = \\frac{LI_m^2}{2} = \\frac{q^2}{2C} + \\frac{Li^2}{2}$, bundan maksimal tok $I_m = \\omega q_m = U_m\\sqrt{\\frac{C}{L}}$. E’tibor bering: kuchlanish (zaryad) va tok kuchi fazalari orasida $\\pi/2$ farq bor — kondensator zaryadi maksimal bo‘lgan lahzada tok $i = 0$, zaryad $q = 0$ bo‘lgan lahzada esa tok maksimal ($|i| = I_m$)!",
+        "Jeyms Klerk Maksvell 1865-yilda nazariy jihatdan o‘zgaruvchan magnit maydon uyurmaviy elektr maydonni, o‘zgaruvchan elektr maydon esa uyurmaviy magnit maydonni uyg‘otib, ular bir-birini vakuumda $c = \\frac{1}{\\sqrt{\\varepsilon_0\\mu_0}} \\approx 3 \\cdot 10^8\\text{ m/s}$ tezlikda ko‘tarib tarqaluvchi **elektromagnit to‘lqin** ekanini bashorat qildi va Genrix Gers 1887-yilda buni tajribada isbotladi! Elektromagnit to‘lqin doimo **ko‘ndalang** to‘lqindir ($\\vec{E} \\perp \\vec{B} \\perp \\vec{c}$), tezlanish bilan harakatlanayotgan zaryadlar tomonidan nurlanadi ($P_{\\text{nur}} \\sim \\omega^4$!). Vakuumda $\\lambda = \\frac{c}{f} = cT = 2\\pi c\\sqrt{LC}$, muhitda esa $v = \\frac{c}{n} = \\frac{c}{\\sqrt{\\varepsilon\\mu}}$. Elektromagnit to‘lqinlar shkalasi ($\\lambda$ kamayishi va $f$ ortishi tartibida): **radioto‘lqinlar → infraqizil → ko‘rinadigan yorug‘lik → ultrabinafsha → rentgen → gamma ($\\gamma$) nurlar**."
+      ],
+      "lawOriginAndLimits": "Tomson formulasi $T = 2\\pi\\sqrt{LC}$ konturning aktiv qarshiligi juda kichik ($R \\ll 2\\sqrt{L/C}$) bo‘lgan yopiq kvazistatsionar zanjir uchun o‘rinli. Yopiq LC kontur fazoga deyarli to‘lqin nurlatmaydi; samarali radioto‘lqin nurlatish uchun Gers kondensator qoplamalarini ochib, yuqori chastotali **ochiq tebranish konturi — antenna**ga aylantirgan.",
+      "terms": [
+        {
+          "term": "Tebranish konturi (LC)",
+          "symbol": "L, C",
+          "siUnit": "H, F",
+          "meaning": "Kondensator va induktivlik g‘altagidan tashkil topgan, erkin elektromagnit tebranishlar hosil qiluvchi zanjir.",
+          "en": "LC circuit",
+          "ru": "Колебательный контур"
+        },
+        {
+          "term": "Tomson formulasi",
+          "symbol": "T = 2π√(LC)",
+          "siUnit": "s",
+          "meaning": "Ideal tebranish konturida erkin elektromagnit tebranishlarning xususiy davrini aniqlovchi formula.",
+          "en": "Thomson's formula",
+          "ru": "Формула Томсона"
+        },
+        {
+          "term": "Elektromagnit to‘lqin",
+          "symbol": "E⃗ ⊥ B⃗ ⊥ c⃗",
+          "siUnit": "c = 3·10⁸ m/s",
+          "meaning": "Fazoda bir-birini hosil qilib tarqaluvchi o‘zgaruvchan elektr va magnit maydonlar majmui.",
+          "en": "Electromagnetic wave",
+          "ru": "Электромагнитная волна"
+        },
+        {
+          "term": "Elektromagnit to‘lqinlar shkalasi",
+          "symbol": "λ = c / f",
+          "siUnit": "m, Hz",
+          "meaning": "Radioto‘lqinlardan tortib gamma-nurlargacha bo‘lgan barcha elektromagnit nurlanishlarning chastota/to‘lqin uzunligi bo‘yicha yagona tasnifi.",
+          "en": "Electromagnetic spectrum",
+          "ru": "Шкала электромагнитных волн"
+        }
+      ],
+      "formula": {
+        "latex": "T = 2\\pi\\sqrt{LC}, \\qquad \\frac{CU_m^2}{2} = \\frac{LI_m^2}{2} = \\frac{Cu^2}{2} + \\frac{Li^2}{2}, \\qquad \\lambda = cT = \\frac{c}{f}, \\qquad v = \\frac{c}{n}",
+        "description": "Tomson davri, LC kontur energiya balansi va elektromagnit to‘lqin uzunligi formulalari.",
+        "variables": [
+          {
+            "symbol": "I_m = ω·q_m = U_m√(C/L)",
+            "meaning": "Tebranish konturidagi tok kuchi amplitudasi"
+          },
+          {
+            "symbol": "c = 3·10⁸ m/s",
+            "meaning": "Elektromagnit to‘lqinlarning (yorug‘likning) vakuumdagi tezligi"
+          },
+          {
+            "symbol": "n = √(εμ)",
+            "meaning": "Muhitning sindirish ko‘rsatkichi (nodielektrik ferromagnit bo‘lmagan shaffof muhitda μ ≈ 1, n ≈ √ε)"
+          }
+        ]
+      },
+      "workedExamples": [
+        {
+          "title": "1-masala (Standart): LC kontur davri va maksimal tok kuchi",
+          "problem": "Induktivligi L = 10 mH bo‘lgan g‘altak va sig‘imi C = 1 μF bo‘lgan kondensatordan tuzilgan ideal konturda kondensatordagi maksimal kuchlanish U_m = 10 V ga teng. Tebranish davrini va maksimal tok kuchini toping (π ≈ 3,14).",
+          "given": "L = 10⁻² H; C = 10⁻⁶ F; U_m = 10 V",
+          "formulaLatex": "T = 2\\pi\\sqrt{LC}, \\qquad I_m = U_m\\sqrt{\\frac{C}{L}}",
+          "solutionSteps": [
+            "Tomson formulasidan: T = 2 · 3,14 · √(10⁻² · 10⁻⁶) = 6,28 · 10⁻⁴ s = 0,628 ms.",
+            "Energiya saqlanishidan maksimal tok: I_m = 10 · √(10⁻⁶ / 10⁻²) = 10 · 10⁻² = 0,1 A."
+          ],
+          "answer": "T = 0,628 ms; I_m = 0,1 A"
+        },
+        {
+          "title": "2-masala (Milliy sertifikat): Radiopriyomnik konturini to‘lqinga sozlash",
+          "problem": "FM radiopriyomnikning kirish LC konturi f = 100 MHz chastotali stansiyaga sozlangan. Ushbu radioto‘lqinning havodagi to‘lqin uzunligini toping va kontur kondensatori sig‘imi 4 marta oshirilsa qabul qilinadigan to‘lqin uzunligi necha metr bo‘lishini aniqlang (c = 3·10⁸ m/s).",
+          "given": "f = 10⁸ Hz; c = 3·10⁸ m/s; C₂ = 4 C₁",
+          "formulaLatex": "\\lambda_1 = \\frac{c}{f}, \\qquad \\lambda = 2\\pi c\\sqrt{LC} \\implies \\frac{\\lambda_2}{\\lambda_1} = \\sqrt{\\frac{C_2}{C_1}}",
+          "solutionSteps": [
+            "Dastlabki to‘lqin uzunligi: λ₁ = 3·10⁸ / 10⁸ = 3 m.",
+            "λ ~ T ~ √C bo‘lgani sababli sig‘im 4 marta oshganda kontur davri va mos to‘lqin uzunligi √4 = 2 marta ortadi.",
+            "Yangi to‘lqin uzunligi: λ₂ = 2 · 3 m = 6 m (chastotasi esa 50 MHz ga tushadi)."
+          ],
+          "answer": "λ₁ = 3 m; λ₂ = 6 m"
+        }
+      ],
+      "visual": {
+        "kind": "waves",
+        "simKind": "lc_electromagnetic_wave",
+        "title": "LC konturda W_e ↔ W_m energiya tebranishi va ko‘ndalang elektromagnit to‘lqin",
+        "caption": "Har chorak davrda (T/4) kondensatorning elektr maydon energiyasi to‘laligicha g‘altakning magnit maydon energiyasiga va keyingi chorakda yana elektr energiyasiga aylanadi.",
+        "altText": "Kondensator va g‘altakdan tuzilgan LC kontur sxemasi hamda o‘zaro perpendikulyar E va B vektorli elektromagnit to‘lqin",
+        "callouts": [
+          {
+            "symbol": "T = 2π√(LC)",
+            "label": "Tomson xususiy davr formulasi",
+            "valueHint": "U_m yoki q_m o‘zgarsa ham T o‘zgarmaydi!"
+          },
+          {
+            "symbol": "q = 0 → |i| = I_m",
+            "label": "Kondensator bo‘shagan lahzada tok maksimal",
+            "valueHint": "G‘altak o‘zinduksiyasi tokni davom ettiradi"
+          },
+          {
+            "symbol": "E⃗ ⊥ B⃗ ⊥ c⃗",
+            "label": "Elektromagnit to‘lqin ko‘ndalang",
+            "valueHint": "E va B bir xil fazada tebranadi!"
+          }
+        ]
+      },
+      "lab": {
+        "simKind": "lc_electromagnetic_wave",
+        "title": "Tomson LC tebranish konturi virtual laboratoriyasi",
+        "goal": "G‘altak induktivligi L (mH), kondensator sig‘imi C (μF) va maksimal kuchlanish U_m (V) ni boshqarib, Tomson davri T, chastota f va maksimal tok I_m ni tekshiring.",
+        "formulaLatex": "T = 2\\pi\\sqrt{LC}, \\qquad I_m = U_m\\sqrt{\\frac{C}{L}}, \\qquad W_{\\max} = \\frac{1}{2}CU_m^2",
+        "predictionPrompt": "L = 10 mH va C = 10 μF bo‘lgan LC konturda g‘altak induktivligi L = 40 mH gacha (4 marta) oshirilsa (C va U_m = 20 V o‘zgarmasa), tebranish davri T va maksimal tok kuchi I_m qanday o‘zgaradi?",
+        "predictionOptions": [
+          "Davr T 2 marta ortadi, maksimal tok I_m 2 marta kamayadi",
+          "Davr T 4 marta ortadi, maksimal tok I_m o‘zgarmaydi",
+          "Davr T 2 marta ortadi, maksimal tok I_m ham 2 marta ortadi",
+          "Davr T 2 marta kamayadi, maksimal tok I_m 2 marta kamayadi"
+        ],
+        "correctPredictionIndex": 0,
+        "predictionExplanation": "T = 2π√(LC) da L 4 marta oshganda T √4 = 2 marta ortadi (1,99 ms → 3,97 ms); W_max = ½CU_m² o‘zgarmagani uchun ½LI_m² = const dan I_m = U_m√(C/L) 2 marta kamayadi (0,63 A → 0,32 A)!",
+        "instructions": [
+          "L = 10 mH, C = 10 μF va U_m = 20 V holatida T, f, I_m va W_max ko‘rsatkichlarini jadvalga yozing.",
+          "L = 40 mH ga ko‘tarib T ikki marta ortishini, so‘ng C = 40 μF ga ko‘tarib I_m dastlabki 0,63 A ga qaytishi va T jami 4 marta ortishini tasdiqlang."
+        ],
+        "conclusion": "LC kontur davri √(LC) ko‘paytmaga, to‘lqin qarshiligi esa √(L/C) nisbatga bog‘liq; aynan o‘zgaruvchan sig‘imli kondensator yordamida radiopriyomnik istalgan stansiya chastotasiga rezonans qilinadi.",
+        "safetyLevel": "virtual_only",
+        "safetyNote": "Yuqori chastotali mikroto‘lqinli generatorlar (masalan, mikroto‘lqinli pech magnetroni) kuchli elektromagnit nurlanish va bir necha kilovolt xavfli kuchlanishga ega — korpusi yoki eshik himoyasi buzilgan mikroto‘lqinli pechni aslo ishlatmang!"
+      },
+      "graphAnalysis": "LC konturda u(t) = U_m·cos(ωt) bo‘lganda tok kuchi i(t) = −I_m·sin(ωt) ko‘rinishida tebranadi. Elektromagnit to‘lqinda esa LC konturdan muhim farq bor: fazoda yugurayotgan erkin elektromagnit to‘lqinda E⃗(x, t) va B⃗(x, t) vektorlari π/2 ga siljimagan — ular aynan BIR XIL FAZADA bir vaqtda nolga va bir vaqtda maksimumga erishadi!",
+      "practicalActivity": {
+        "title": "Faradey qafasi effektini (radioto‘lqinlar ekranlanishini) uy sharoitida sinash",
+        "goal": "O‘tkazuvchan metall qobiq elektromagnit radioto‘lqinlarni qaytarib ekranlashini tekshirish.",
+        "safetyLevel": "safe_home",
+        "safetyRules": [
+          "Telefonni FAQAT quruq oshxona alyuminiy folgasiga o‘rang; hech qachon mikroto‘lqinli pech ichiga telefon yoki folga SOLMANG!",
+          "Tajribadan so‘ng folgani yechib oling."
+        ],
+        "measuredQuantities": [
+          "Ochiq holatdagi mobil va Wi-Fi signal chiziqlari soni",
+          "Alyuminiy folga bilan zich o‘ralganda signal uzilishi"
+        ],
+        "steps": [
+          "Smartfonda Wi-Fi va mobil tarmoq ishlab turganini tekshiring.",
+          "Smartfonni tirqish qoldirmasdan 2 qavat oshxona alyuminiy folgasiga zich o‘rang va boshqa telefondan unga qo‘ng‘iroq qilib ko‘ring."
+        ],
+        "expectedOutcome": "Metall folgadagi erkin elektronlar kelayotgan elektromagnit to‘lqin maydonini kompensatsiyalab qaytaradi (Faradey qafasi) va telefon «tarmoq doirasidan tashqarida» bo‘lib qoladi."
+      },
+      "commonMistakes": [
+        "Elektromagnit to‘lqinda «E maksimum bo‘lganda B nol bo‘ladi» deb LC kontur bilan adashtirish — LC konturda U va I teskari fazada (π/2 siljigan), ammo tarqalayotgan elektromagnit to‘lqinda E⃗ va B⃗ BIR XIL FAZADA tebranadi!",
+        "Rentgen va gamma nurlarining vakuumdagi tezligi radioto‘lqinlardan kattaroq deb o‘ylash — vakuumda BARCHA elektromagnit to‘lqinlar (radiodan gamma-nurgacha) aynan bir xil c = 3·10⁸ m/s tezlikda tarqaladi!",
+        "Tinch yoki tekis to‘g‘ri chiziqli harakatdagi zaryad elektromagnit to‘lqin nurlatadi deyish — to‘lqin nurlanishi uchun zaryad TEZLANISH bilan harakatlanishi shart!"
+      ],
+      "flashcards": [
+        {
+          "id": "fc_phys_05_04_01",
+          "front": "Tomson formulasi va LC kontur to‘la energiyasi ifodasi qanday?",
+          "backUz": "T = 2π√(LC). To‘la energiya: W = q_m²/(2C) = CU_m²/2 = LI_m²/2 = q²/(2C) + Li²/2.",
+          "backRu": "T = 2π√(LC). Полная энергия: W = q_m²/(2C) = CU_m²/2 = LI_m²/2 = q²/(2C) + Li²/2.",
+          "example": "I_m = ω·q_m = (2π/T)·q_m xuddi mexanikadagi v_max = ω·A ga o‘xshaydi!",
+          "exampleUz": "Mexanik-elektromagnit analogiya formulalarni eslab qolishni osonlashtiradi.",
+          "exampleRu": "Электромеханическая аналогия упрощает запоминание формул."
+        },
+        {
+          "id": "fc_phys_05_04_02",
+          "front": "Elektromagnit to‘lqinlar shkalasi to‘lqin uzunligi λ kamayishi (chastota f ortishi) tartibida qanday joylashgan?",
+          "backUz": "1) Radioto‘lqinlar → 2) Infraqizil → 3) Ko‘rinadigan yorug‘lik → 4) Ultrabinafsha → 5) Rentgen → 6) Gamma (γ) nurlar.",
+          "backRu": "1) Радиоволны → 2) Инфракрасное → 3) Видимый свет → 4) Ультрафиолет → 5) Рентген → 6) Гамма-лучи.",
+          "example": "Vakuumda barchasining tezligi bir xil: c = 3·10⁸ m/s!",
+          "exampleUz": "Eng katta chastota va kvant energiyasi gamma-nurlarda.",
+          "exampleRu": "Наибольшая частота и энергия фотона — у гамма-лучей."
+        },
+        {
+          "id": "fc_phys_05_04_03",
+          "front": "Erkin tarqalayotgan elektromagnit to‘lqinda E⃗, B⃗ va tezlik c⃗ vektorlari o‘zaro qanday yo‘nalgan va fazasi qanday?",
+          "backUz": "Uchalasi o‘zaro tik (E⃗ ⊥ B⃗ ⊥ c⃗ — ko‘ndalang to‘lqin) va E hamda B vektorlari aynan BIR XIL FAZADA tebranadi (E = c·B).",
+          "backRu": "Все три вектора взаимно перпендикулярны (E⃗ ⊥ B⃗ ⊥ c⃗), причём E и B колеблются СИНФАЗНО.",
+          "example": "E nolga teng bo‘lgan nuqtada shu lahzada B ham nolga teng bo‘ladi.",
+          "exampleUz": "Milliy sertifikat nazariy savollarida ko‘p tekshiriladigan fakt.",
+          "exampleRu": "Важный теоретический факт для сертификационных тестов."
+        }
+      ],
+      "quiz": [
+        {
+          "id": "q_phys_05_04_01",
+          "tier": "beginner",
+          "difficulty": "easy",
+          "prompt": "FM radiostansiya f = 100 MHz chastotada eshittirish uzatmoqda. Ushbu elektromagnit to‘lqinning vakuumdagi (havodagi) to‘lqin uzunligini toping (c = 3·10⁸ m/s).",
+          "options": [
+            "3,0 m",
+            "0,33 m",
+            "30 m",
+            "300 m"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "100 MHz = 100·10⁶ Hz = 10⁸ Hz. λ = c / f = 3·10⁸ / 10⁸ = 3,0 m.",
+            "f / c teskari nisbat olinganda 0,33 m⁻¹ chiqadi.",
+            "100 MHz ni 10⁷ Hz deb olish 30 m beradi.",
+            "Mega (10⁶) ni kilo (10³) bilan almashtirish yuzlab marta farq beradi."
+          ]
+        },
+        {
+          "id": "q_phys_05_04_02",
+          "tier": "intermediate",
+          "difficulty": "medium",
+          "prompt": "Ideal tebranish konturidagi g‘altakning induktivligi 9 marta oshirilib, kondensator sig‘imi 4 marta kamaytirilsa, erkin elektromagnit tebranishlar davri qanday o‘zgaradi?",
+          "options": [
+            "1,5 marta ortadi",
+            "2,25 marta ortadi",
+            "1,5 marta kamayadi",
+            "6 marta ortadi"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Tomson formulasiga ko‘ra T = 2π√(LC). Demak T' / T = √(9 / 4) = 3 / 2 = 1,5 marta ortadi.",
+            "2,25 = 9 / 4 kvadrat ildiz olmaslik natijasidir.",
+            "L ko‘proq marta oshgani uchun davr kamaymaydi, ortadi.",
+            "√9 · √4 = 3 · 2 = 6 ko‘paytma sig‘im ham 4 marta oshirilganda chiqardi."
+          ]
+        },
+        {
+          "id": "q_phys_05_04_03",
+          "tier": "advanced",
+          "difficulty": "medium",
+          "prompt": "Kondensator sig‘imi C = 4 μF va g‘altak induktivligi L = 10 mH bo‘lgan ideal LC konturda kondensatordagi maksimal kuchlanish U_m = 6 V ga teng. G‘altakdagi maksimal tok kuchi I_m ni toping.",
+          "options": [
+            "0,12 A",
+            "1,2 A",
+            "0,024 A",
+            "0,30 A"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Energiya saqlanishidan ½CU_m² = ½LI_m² ⇒ I_m = U_m·√(C / L) = 6 · √(4·10⁻⁶ / 10⁻²) = 6 · 2·10⁻² = 0,12 A.",
+            "10 mH ni 10⁻⁴ H deb olish o‘n marta katta 1,2 A beradi.",
+            "Kvadrat ildiz ichida 4 dan ildiz olmay qoldirish 0,024 A atrofidagi qiymatga olib boradi.",
+            "U_m va darajalar nisbati aralashtirilganda 0,30 A chiqadi."
+          ]
+        },
+        {
+          "id": "q_phys_05_04_04",
+          "tier": "national_certificate",
+          "difficulty": "hard",
+          "prompt": "Elektromagnit nurlanish turlari vakuumdagi to‘lqin uzunligi λ ning KAMAYIB borishi (chastota f ning ortib borishi) tartibida to‘g‘ri joylashtirilgan javobni aniqlang.",
+          "options": [
+            "Radioto‘lqinlar → Infraqizil nurlar → Ko‘rinadigan yorug‘lik → Ultrabinafsha nurlar → Rentgen nurlari",
+            "Rentgen nurlari → Ultrabinafsha nurlar → Ko‘rinadigan yorug‘lik → Infraqizil nurlar → Radioto‘lqinlar",
+            "Radioto‘lqinlar → Ultrabinafsha nurlar → Ko‘rinadigan yorug‘lik → Infraqizil nurlar → Rentgen nurlari",
+            "Infraqizil nurlar → Radioto‘lqinlar → Ko‘rinadigan yorug‘lik → Rentgen nurlari → Ultrabinafsha nurlar"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Eng uzun λ radioto‘lqinlarda (km–mm), keyin infraqizil, ko‘rinadigan yorug‘lik (760–380 nm), ultrabinafsha va undan ham qisqa λ rentgen hamda gamma nurlarda bo‘ladi.",
+            "Bu qator to‘lqin uzunligining kamayishi emas, aksincha ORTIB borishi (chastotaning kamayishi) tartibida yozilgan.",
+            "Infraqizil nurlarning to‘lqin uzunligi ko‘rinadigan yorug‘likdan katta, ultrabinafshaniki esa kichik.",
+            "Radioto‘lqinlar infraqizildan uzunroq, rentgen esa ultrabinafshadan qisqaroq to‘lqin uzunligiga ega."
+          ]
+        },
+        {
+          "id": "q_phys_05_04_05",
+          "tier": "aplus_challenge",
+          "difficulty": "hard",
+          "prompt": "Ideal LC tebranish konturidagi kondensatorning maksimal zaryadi q_m ga teng. Kondensator zaryadi q = 0,6·q_m ga teng bo‘lgan lahzada g‘altakning magnit maydon energiyasi kontur to‘la energiyasining necha foizini tashkil etadi?",
+          "options": [
+            "64 %",
+            "36 %",
+            "40 %",
+            "80 %"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Kondensator energiyasi ulushi W_e / W = (q² / 2C) / (q_m² / 2C) = (q / q_m)² = (0,6)² = 0,36 (36%). Energiya saqlanishidan magnit maydon energiyasi W_m = W − W_e = 100% − 36% = 64%!",
+            "36% — shu lahzadagi kondensatorning ELEKTR maydon energiyasi ulushi, g‘altak magnit energiyasi emas!",
+            "40% = 1 − 0,6 energiyaning zaryad kvadratiga emas, birinchi darajasiga bog‘liq deb olinishidan chiqadi.",
+            "80% = √0,64 — bu i / I_m tok kuchi ulushi (i = 0,8·I_m), energiya ulushi esa uning kvadrati 64% dir!"
+          ]
+        }
+      ],
+      "reinforcement": {
+        "id": "q_phys_05_04_reinf",
+        "tier": "beginner",
+        "difficulty": "easy",
+        "prompt": "Elektromagnit to‘lqin (yorug‘lik) vakuumdan sindirish ko‘rsatkichi n = 1,5 bo‘lgan shishaga o‘tdi. To‘lqinning shishadagi tarqalish tezligini toping (c = 300 000 km/s).",
+        "options": [
+          "200 000 km/s",
+          "450 000 km/s",
+          "300 000 km/s",
+          "150 000 km/s"
+        ],
+        "correctIndex": 0,
+        "explanations": [
+          "Muhitda elektromagnit to‘lqin tezligi v = c / n = 300 000 / 1,5 = 200 000 km/s.",
+          "Tabiatda hech bir signal c = 300 000 km/s dan tez tarqala olmaydi (c·n ko‘paytirish mumkin emas).",
+          "Moddiy muhitda (n > 1) yorug‘lik vakuumdagidan sekinroq tarqaladi.",
+          "150 000 km/s n = 2,0 bo‘lgan muhitgagina mos keladi."
+        ]
+      },
+      "summary": [
+        "Ideal LC tebranish konturida elektr va magnit energiyalar T = 2π√(LC) davr bilan bir-biriga aylanadi va to‘la energiya CU_m²/2 = LI_m²/2 saqlanadi.",
+        "Elektromagnit to‘lqinlar ko‘ndalang to‘lqin (E⃗ ⊥ B⃗ ⊥ c⃗) bo‘lib, vakuumda c = 3·10⁸ m/s tezlikda tarqaladi va λ = c / f munosabatiga bo‘ysunadi."
+      ],
+      "nextStepBridge": "5-modulni yakunladingiz! Elektromagnit to‘lqinlar shkalasining ko‘zimiz ko‘ra oladigan eng go‘zal qismi — Yorug‘lik va Optika (6-modul) sari yo‘l olamiz!",
+      "provenance": [
+        "UZBMB Fizika fanidan Milliy sertifikat spetsifikatsiyasi (Elektromagnit tebranishlar, Tomson formulasi va elektromagnit to‘lqinlar)",
+        "OpenStax University Physics Volume 2, Chapters 14 & 16: Electromagnetic Oscillations and Electromagnetic Waves (CC BY 4.0)"
+      ]
+    }
+  ]
+}

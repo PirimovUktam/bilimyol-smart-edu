@@ -57,6 +57,29 @@ export class DemoAITutorService implements IAITutorService {
       return buildEnglishMistakeExplanation(request);
     }
 
+    if (request.courseId === 'course_physics_01') {
+      if (request.language === 'ru') {
+        const correctRu = request.correctOption ? `Верный ответ: ${request.correctOption}.` : '';
+        return {
+          tutorName: 'Yo‘lchi AI',
+          title: 'Физический разбор решения',
+          explanation: `Выбранный вариант (${request.selectedOption}) не согласуется с физическим законом и единицами СИ. ${correctRu}`.trim(),
+          remediationStep: 'Переведите все величины в базовые единицы СИ (м, кг, с, А, К), проверьте размерность формулы и подставьте данные повторно.',
+          suggestedAction: 'Проверьте зависимость величин в виртуальной лаборатории урока и решите закрепляющую задачу.',
+          isDeterministicFallback: true,
+        };
+      }
+      const correctUz = request.correctOption ? `To‘g‘ri javob: ${request.correctOption}.` : '';
+      return {
+        tutorName: 'Yo‘lchi AI',
+        title: 'Fizik qonun va SI birliklari tahlili',
+        explanation: `Siz tanlagan javob (${request.selectedOption}) fizik munosabat yoki o‘lchov birliklari o‘tkazishiga mos kelmadi. ${correctUz}`.trim(),
+        remediationStep: 'Avval berilgan barcha kattaliklarni SI asosiy birliklariga (m, kg, s, A, K) keltiring, so‘ngra fizik qonun formulasida o‘lchamliklarni tekshirib qayta hisoblang.',
+        suggestedAction: 'Virtual laboratoriyada parametrlarni o‘zgartirib bog‘lanishni kuzating va mustahkamlash masalasini ishlang.',
+        isDeterministicFallback: true,
+      };
+    }
+
     // Generic pedagogical fallback for any other question
     if (request.language === 'ru') {
       const correctLineRu = request.correctOption
@@ -160,6 +183,71 @@ export class DemoAITutorService implements IAITutorService {
             options: ['deep', 'deeply', 'depth', 'deepness'],
             correctIndex: 0,
             explanation: 'Otdan oldin sifat keladi: "deep understanding" — "juda çuqur tuşunça".',
+            difficulty: 'medium',
+            isAiGenerated: false,
+            isDeterministicFallback: true,
+          },
+        ]),
+        isAiGenerated: false,
+        isDeterministicFallback: true,
+      };
+    }
+
+    if (request.courseId === 'course_physics_01') {
+      return {
+        lessonId: `lesson_fallback_${request.skillId}_physics`,
+        courseId: request.courseId,
+        skillId: request.skillId,
+        topic,
+        level: request.level || 'intermediate',
+        difficulty: normalizedDifficulty,
+        title: `${topic} bo‘yicha interaktiv fizika darsi`,
+        summary: 'Fizik hodisa, SI birliklar tahlili, matematik qonun va Milliy sertifikat masalalari.',
+        objective: 'Fizik qonun mohiyatini tajriba, grafik va SI birliklarida mustaqil qo‘llash.',
+        estimatedMinutes: 15,
+        steps: [
+          {
+            id: 'step_1',
+            stepNumber: 1,
+            type: 'concept',
+            title: '1. Fizik hodisa va qonuniyat',
+            content: 'Jismga ta’sir etuvchi natijaviy kuch uning massasi va olgan tezlanishi ko‘paytmasiga teng bo‘lib, barcha hisoblashlar SI tizimida (m, kg, s, N) bajariladi.',
+            highlightNotes: ['Barcha kattaliklarni SI tizimiga o‘tkazing', 'Kuch va tezlanish vektorlari bir yo‘nalishda bo‘ladi'],
+          },
+          {
+            id: 'step_2',
+            stepNumber: 2,
+            type: 'formula',
+            title: '2. Asosiy fizik formula',
+            content: 'Nyutonning ikkinchi qonuni va SI birliklari o‘lchamligi.',
+            formulaData: {
+              latex: '\\vec{a} = \\frac{\\vec{F}_{\\text{nat}}}{m}, \\qquad 1\\text{ N} = 1\\text{ kg}\\cdot\\text{m/s}^2',
+              description: 'Tezlanish natijaviy kuchga to‘g‘ri va massaga teskari proporsional.',
+              variables: [
+                { symbol: 'F_nat', meaning: 'Natijaviy kuch (N)' },
+                { symbol: 'm', meaning: 'Jism massasi (kg)' },
+                { symbol: 'a', meaning: 'Tezlanish (m/s²)' },
+              ],
+            },
+          },
+          {
+            id: 'step_3',
+            stepNumber: 3,
+            type: 'interactive_question',
+            title: '3. Fizik bilim tekshiruvi',
+            content: 'SI birliklarida hisoblab to‘g‘ri javobni belgilang.',
+          },
+        ],
+        questions: publishAll([
+          {
+            id: 'q_demo_phys_1',
+            courseId: request.courseId,
+            skillId: request.skillId,
+            text: 'Massasi m = 4 kg bo‘lgan jismga F = 20 N natijaviy kuch ta’sir etsa, jism qanday tezlanish oladi?',
+            formulaLatex: 'a = \\frac{F}{m}',
+            options: ['5 m/s²', '80 m/s²', '0,2 m/s²', '16 m/s²'],
+            correctIndex: 0,
+            explanation: 'Nyutonning II qonuniga ko‘ra a = F / m = 20 N / 4 kg = 5 m/s².',
             difficulty: 'medium',
             isAiGenerated: false,
             isDeterministicFallback: true,
@@ -305,6 +393,17 @@ export class DemoAITutorService implements IAITutorService {
   async askTutor(request: AskTutorRequest): Promise<AskTutorResponse> {
     if (request.courseId === 'course_eng_01') {
       return buildEnglishTutorReply(request);
+    }
+    if (request.courseId === 'course_physics_01') {
+      const topic = request.topic || 'ushbu fizik hodisa';
+      return {
+        tutorName: 'Yo‘lchi AI',
+        answer: request.language === 'ru'
+          ? `Разберём тему «${topic}» как физики: 1) какое явление происходит, 2) какие величины даны и переведены ли они в СИ (м, кг, с), 3) какой закон их связывает? Напишите, на каком шаге возник вопрос.`
+          : `«${topic}» mavzusini fizik olimdek bosqichma-bosqich tahlil qilamiz: 1) bu yerda qanday tabiiy hodisa yuz beryapti, 2) berilgan kattaliklar SI birliklariga (m, kg, s) o‘tkazilganmi, 3) qaysi saqlanish yoki dinamika qonuni ularni bog‘laydi? Keling, birinchi kattalikdan boshlaymiz!`,
+        isAiGenerated: false,
+        isDeterministicFallback: true,
+      };
     }
     const topic = request.topic || 'bu mavzu';
     return {

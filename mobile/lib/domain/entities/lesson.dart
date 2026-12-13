@@ -68,6 +68,66 @@ class ComputerLessonActivity {
   });
 }
 
+class PhysicsLessonCallout {
+  final String symbol;
+  final String label;
+  final String? valueHint;
+
+  const PhysicsLessonCallout({
+    required this.symbol,
+    required this.label,
+    this.valueHint,
+  });
+}
+
+class PhysicsLessonVisual {
+  final String kind;
+  final String simKind;
+  final String title;
+  final String caption;
+  final String altText;
+  final List<PhysicsLessonCallout> callouts;
+
+  const PhysicsLessonVisual({
+    required this.kind,
+    required this.simKind,
+    required this.title,
+    required this.caption,
+    required this.altText,
+    this.callouts = const [],
+  });
+}
+
+class PhysicsLessonLab {
+  final String simKind;
+  final String title;
+  final String goal;
+  final String formulaLatex;
+  final String predictionPrompt;
+  final List<String> predictionOptions;
+  final int correctPredictionIndex;
+  final String predictionExplanation;
+  final List<String> instructions;
+  final String conclusion;
+  final String safetyLevel;
+  final String safetyNote;
+
+  const PhysicsLessonLab({
+    required this.simKind,
+    required this.title,
+    required this.goal,
+    required this.formulaLatex,
+    required this.predictionPrompt,
+    required this.predictionOptions,
+    required this.correctPredictionIndex,
+    required this.predictionExplanation,
+    required this.instructions,
+    required this.conclusion,
+    required this.safetyLevel,
+    required this.safetyNote,
+  });
+}
+
 class LessonFlashcard {
   final String id;
   final String front;
@@ -133,6 +193,8 @@ class LessonStep {
   final Question? interactiveQuestion;
   final ComputerLessonVisual? computerVisual;
   final ComputerLessonActivity? computerActivity;
+  final PhysicsLessonVisual? physicsVisual;
+  final PhysicsLessonLab? physicsLab;
 
   const LessonStep({
     required this.id,
@@ -154,6 +216,8 @@ class LessonStep {
     this.interactiveQuestion,
     this.computerVisual,
     this.computerActivity,
+    this.physicsVisual,
+    this.physicsLab,
   });
 
   String localizedTitle(String uiLocale) {

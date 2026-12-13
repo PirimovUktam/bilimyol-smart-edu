@@ -137,6 +137,10 @@ class SupabaseLessonRepository implements ILessonRepository {
       skillDomain:
           raw['skillDomain'] as String? ?? raw['skill_domain'] as String?,
       cefrLevel: raw['cefrLevel'] as String? ?? raw['cefr_level'] as String?,
+      physicsTier:
+          raw['physicsTier'] as String? ??
+          raw['physics_tier'] as String? ??
+          raw['tier'] as String?,
       topic: raw['topic'] as String?,
       evaluationMode:
           (raw['evaluationMode'] as String? ??
@@ -303,7 +307,77 @@ class SupabaseLessonRepository implements ILessonRepository {
     );
   }
 
-  static List<LessonFlashcard>? _flashcards(Object? value) {
+  static PhysicsLessonVisual? _physicsVisual(Object? value) {
+    if (value is! Map) return null;
+    final raw = Map<String, dynamic>.from(value);
+    final kind = _string(raw['kind']);
+    final simKind = _string(raw['simKind'] ?? raw['sim_kind']);
+    final title = _string(raw['title']);
+    if (kind.isEmpty || simKind.isEmpty || title.isEmpty) return null;
+    final calloutsRaw = raw['callouts'];
+    final callouts = calloutsRaw is List
+        ? calloutsRaw
+              .whereType<Map>()
+              .map((item) {
+                final m = Map<String, dynamic>.from(item);
+                return PhysicsLessonCallout(
+                  symbol: _string(m['symbol']),
+                  label: _string(m['label']),
+                  valueHint:
+                      m['valueHint'] as String? ?? m['value_hint'] as String?,
+                );
+              })
+              .toList(growable: false)
+        : const <PhysicsLessonCallout>[];
+    return PhysicsLessonVisual(
+      kind: kind,
+      simKind: simKind,
+      title: title,
+      caption: _string(raw['caption']),
+      altText: _string(raw['altText'] ?? raw['alt_text']),
+      callouts: callouts,
+    );
+  }
+
+  static PhysicsLessonLab? _physicsLab(Object? value) {
+    if (value is! Map) return null;
+    final raw = Map<String, dynamic>.from(value);
+    final simKind = _string(raw['simKind'] ?? raw['sim_kind']);
+    final title = _string(raw['title']);
+    final goal = _string(raw['goal']);
+    if (simKind.isEmpty || title.isEmpty || goal.isEmpty) return null;
+    return PhysicsLessonLab(
+      simKind: simKind,
+      title: title,
+      goal: goal,
+      formulaLatex: _string(raw['formulaLatex'] ?? raw['formula_latex']),
+      predictionPrompt: _string(
+        raw['predictionPrompt'] ?? raw['prediction_prompt'],
+      ),
+      predictionOptions: _strings(
+        raw['predictionOptions'] ?? raw['prediction_options'],
+      ),
+      correctPredictionIndex:
+          (raw['correctPredictionIndex'] as num?)?.toInt() ??
+          (raw['correct_prediction_index'] as num?)?.toInt() ??
+          0,
+      predictionExplanation: _string(
+        raw['predictionExplanation'] ?? raw['prediction_explanation'],
+      ),
+      instructions: _strings(raw['instructions']),
+      conclusion: _string(raw['conclusion']),
+      safetyLevel: _string(
+        raw['safetyLevel'] ?? raw['safety_level'],
+        'safe_home',
+      ),
+      safetyNote: _string(raw['safetyNote'] ?? raw['safety_note']),
+    );
+  }
+
+  static List<LessonFlashcard>? _flashcards(
+    Object? value, {
+    String? courseId,
+  }) {
     if (value is! List) return null;
     final items = value
         .whereType<Map>()
@@ -312,8 +386,9 @@ class SupabaseLessonRepository implements ILessonRepository {
           return LessonFlashcard(
             id: _string(raw['id']),
             front: _string(raw['front']),
-            backUz: updatedUzbekSpelling(
+            backUz: updatedCourseText(
               _string(raw['backUz'] ?? raw['back_uz']),
+              courseId ?? '',
             ),
             backRu: _string(raw['backRu'] ?? raw['back_ru']),
             partOfSpeech:
@@ -324,8 +399,9 @@ class SupabaseLessonRepository implements ILessonRepository {
             cefrLevel:
                 raw['cefrLevel'] as String? ?? raw['cefr_level'] as String?,
             example: _string(raw['example']),
-            exampleUz: updatedUzbekSpelling(
+            exampleUz: updatedCourseText(
               _string(raw['exampleUz'] ?? raw['example_uz']),
+              courseId ?? '',
             ),
             exampleRu: _string(raw['exampleRu'] ?? raw['example_ru']),
             audioSrc: raw['audioSrc'] as String? ?? raw['audio_src'] as String?,
@@ -356,9 +432,7 @@ class SupabaseLessonRepository implements ILessonRepository {
           (raw['step_number'] as num?)?.toInt() ??
           fallbackNumber,
       type: _stepType(raw['type']),
-      title: courseId == 'course_computer_literacy_01'
-          ? _string(raw['title'])
-          : updatedUzbekSpelling(_string(raw['title'])),
+      title: updatedCourseText(_string(raw['title']), courseId),
       titleRu: raw['titleRu'] as String? ?? raw['title_ru'] as String?,
       subtitle: subtitle == null ? null : updatedCourseText(subtitle, courseId),
       subtitleRu: raw['subtitleRu'] as String? ?? raw['subtitle_ru'] as String?,
@@ -378,12 +452,18 @@ class SupabaseLessonRepository implements ILessonRepository {
         raw['visualModelData'] ?? raw['visual_model_data'],
       ),
       media: LessonMedia.tryParse(raw['media']),
-      flashcards: _flashcards(raw['flashcards']),
+      flashcards: _flashcards(raw['flashcards'], courseId: courseId),
       computerVisual: _computerVisual(
         raw['computerVisual'] ?? raw['computer_visual'],
       ),
       computerActivity: _computerActivity(
         raw['computerActivity'] ?? raw['computer_activity'],
+      ),
+      physicsVisual: _physicsVisual(
+        raw['physicsVisual'] ?? raw['physics_visual'],
+      ),
+      physicsLab: _physicsLab(
+        raw['physicsLab'] ?? raw['physics_lab'],
       ),
       interactiveQuestion: rawQuestion is Map
           ? _question(
@@ -497,9 +577,7 @@ class SupabaseLessonRepository implements ILessonRepository {
           raw['canDoObjectiveRu'] as String? ??
           raw['can_do_objective_ru'] as String?,
       prerequisites: _strings(raw['prerequisites']),
-      title: courseId == 'course_computer_literacy_01'
-          ? _string(raw['title'])
-          : updatedUzbekSpelling(_string(raw['title'])),
+      title: updatedCourseText(_string(raw['title']), courseId),
       titleRu: raw['titleRu'] as String? ?? raw['title_ru'] as String?,
       estimatedMinutes: (raw['estimated_minutes'] as num?)?.toInt() ?? 15,
       summary: updatedCourseText(_string(raw['summary']), courseId),
@@ -520,6 +598,7 @@ class SupabaseLessonRepository implements ILessonRepository {
             )
           : null,
       requiresMastery:
+          courseId != 'course_physics_01' &&
           raw['steps'] is List &&
           (raw['steps'] as List).whereType<Map>().any(
             (step) =>
@@ -686,13 +765,15 @@ class SupabaseLessonRepository implements ILessonRepository {
       hasRichExercise:
           node['hasRichExercise'] == true || node['has_rich_exercise'] == true,
       taskKind: node['taskKind'] as String? ?? node['task_kind'] as String?,
-      title: node['course_id'] == 'course_computer_literacy_01'
-          ? _string(node['title'])
-          : updatedUzbekSpelling(_string(node['title'])),
+      title: updatedCourseText(
+        _string(node['title']),
+        resolvedCourseId,
+      ),
       titleRu: node['titleRu'] as String? ?? node['title_ru'] as String?,
-      description: node['course_id'] == 'course_computer_literacy_01'
-          ? _string(node['description'])
-          : updatedUzbekSpelling(_string(node['description'])),
+      description: updatedCourseText(
+        _string(node['description']),
+        resolvedCourseId,
+      ),
       descriptionRu:
           node['descriptionRu'] as String? ?? node['description_ru'] as String?,
       prerequisites: _strings(node['prerequisites']),
@@ -726,6 +807,7 @@ class SupabaseLessonRepository implements ILessonRepository {
               .select(
                 'id, course_id, skill_id, title, description, prerequisites, '
                 'module_id, module_title, can_do_objective, '
+                'node_kind, is_checkpoint, '
                 'required_score, is_reinforcement, target_lesson_id, '
                 'estimated_minutes, order_index, is_active',
               )

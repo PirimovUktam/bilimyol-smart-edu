@@ -1,0 +1,482 @@
+[
+  {
+    "id": "q_live_phys_01_easy",
+    "skillId": "skill_phys_01",
+    "tier": "beginner",
+    "difficulty": "easy",
+    "prompt": "Tezyurar poezdning 72 km/soat tezligi Xalqaro birliklar tizimining (SI) asosiy birligida necha m/s ga teng?",
+    "options": [
+      "259,2 m/s",
+      "20 m/s",
+      "7,2 m/s",
+      "12 m/s"
+    ],
+    "correctIndex": 1,
+    "explanations": [
+      "3,6 ga bo‘lish o‘rniga ko‘paytirib yuborilgan.",
+      "km/soat ni m/s ga o‘tkazish uchun 3,6 ga bo‘linadi: 72 / 3,6 = 20 m/s.",
+      "10 ga bo‘lish km/soat va m/s nisbatiga mos emas.",
+      "72 / 6 = 12 noto‘g‘ri o‘tkazish koeffitsiyentidan chiqadi."
+    ]
+  },
+  {
+    "id": "q_live_phys_01_medium",
+    "skillId": "skill_phys_01",
+    "tier": "intermediate",
+    "difficulty": "medium",
+    "prompt": "Bir nuqtaga qo‘yilgan hamda o‘zaro perpendikulyar (90°) yo‘nalgan F₁ = 9 N va F₂ = 12 N kuchlarning teng ta’sir etuvchisi modulini toping.",
+    "options": [
+      "15 N",
+      "21 N",
+      "3 N",
+      "10,5 N"
+    ],
+    "correctIndex": 0,
+    "explanations": [
+      "Perpendikulyar vektorlar Pifagor teoremasi bo‘yicha qo‘shiladi: R = √(9² + 12²) = √(81 + 144) = √225 = 15 N.",
+      "21 N kuchlar bir yo‘nalishda (0°) bo‘lgandagina hosil bo‘ladi.",
+      "3 N kuchlar qarama-qarshi (180°) bo‘lgandagina hosil bo‘ladi.",
+      "Vektorlar yig‘indisi arifmetik o‘rtachaga teng emas."
+    ]
+  },
+  {
+    "id": "q_live_phys_01_hard",
+    "skillId": "skill_phys_01",
+    "tier": "national_certificate",
+    "difficulty": "hard",
+    "prompt": "OX o‘qi bo‘ylab harakatlanayotgan jismning koordinata tenglamasi x(t) = 12 − 3t (m) ko‘rinishga ega. Dastlabki t = 5 s ichida jism bosib o‘tgan yo‘l s va t = 5 s paytdagi koordinata x ni toping.",
+    "options": [
+      "s = −15 m ; x = −3 m",
+      "s = 3 m ; x = −3 m",
+      "s = 15 m ; x = −3 m",
+      "s = 15 m ; x = 27 m"
+    ],
+    "correctIndex": 2,
+    "explanations": [
+      "Bosib o‘tilgan yo‘l musbat skalyar kattalik bo‘lib, manfiy bo‘la olmaydi.",
+      "3 m sanoq boshidan uzoqlik |x(5)|, jami bosib o‘tilgan yo‘l esa 15 m.",
+      "Tezlik proyeksiyasi v_x = −3 m/s o‘zgarmas: bosib o‘tilgan yo‘l s = |v_x|·t = 3·5 = 15 m; koordinata esa x(5) = 12 − 3·5 = −3 m.",
+      "27 m = 12 + 15 tenglamadagi minus ishorani plyusga almashtirishdan chiqadi."
+    ]
+  },
+  {
+    "id": "q_live_phys_02_easy",
+    "skillId": "skill_phys_02",
+    "tier": "beginner",
+    "difficulty": "easy",
+    "prompt": "Massasi 5 kg bo‘lgan jismga ta’sir etuvchi barcha kuchlarning teng ta’sir etuvchisi 15 N ga teng. Jism qanday tezlanish oladi?",
+    "options": [
+      "75 m/s²",
+      "0,33 m/s²",
+      "3 m/s²",
+      "10 m/s²"
+    ],
+    "correctIndex": 2,
+    "explanations": [
+      "F va m ko‘paytirib yuborilgan.",
+      "m / F teskari nisbat olingan.",
+      "Nyutonning II qonuniga ko‘ra a = F / m = 15 N / 5 kg = 3 m/s².",
+      "Ayirish amali fizik qonunga mos emas."
+    ]
+  },
+  {
+    "id": "q_live_phys_02_medium",
+    "skillId": "skill_phys_02",
+    "tier": "intermediate",
+    "difficulty": "medium",
+    "prompt": "Massasi m = 2 kg bo‘lgan tosh yerdan v₀ = 10 m/s tezlik bilan vertikal yuqoriga otildi (g = 10 m/s², havo qarshiligi yo‘q). Toshning maksimal ko‘tarilish balandligi h va u nuqtadagi potensial energiyasi E_p ni toping.",
+    "options": [
+      "h = 10 m ; E_p = 200 J",
+      "h = 5 m ; E_p = 0 J",
+      "h = 1 m ; E_p = 20 J",
+      "h = 5 m ; E_p = 100 J"
+    ],
+    "correctIndex": 3,
+    "explanations": [
+      "½mv₀² dagi ½ koeffitsiyent qoldirib ketilganda 200 J va 10 m chiqadi.",
+      "Cho‘qqida nolga aylanadigan kattalik kinetik energiya E_k, potensial energiya emas!",
+      "v₀² o‘rniga v₀ olinganda 1 m chiqadi.",
+      "Boshlang‘ich kinetik energiya E_k0 = ½mv₀² = 0,5·2·100 = 100 J cho‘qqida to‘liq E_p = 100 J ga aylanadi va h = E_p / (mg) = 100 / 20 = 5 m."
+    ]
+  },
+  {
+    "id": "q_live_phys_02_hard",
+    "skillId": "skill_phys_02",
+    "tier": "national_certificate",
+    "difficulty": "hard",
+    "prompt": "Hajmi V = 2 dm³ va zichligi ρ_j = 2500 kg/m³ bo‘lgan granit tosh suvga (ρ_s = 1000 kg/m³) to‘liq botgan holda dinamometrga osilib muvozanatda turibdi (g = 10 m/s²). Dinamometr necha nyutonni ko‘rsatadi?",
+    "options": [
+      "50 N",
+      "30 N",
+      "20 N",
+      "70 N"
+    ],
+    "correctIndex": 1,
+    "explanations": [
+      "50 N — toshning havodagi og‘irligi F_g = ρ_j·V·g (Arximed kuchi ayirilmagan).",
+      "V = 2 dm³ = 2·10⁻³ m³. Suvdagi vazn P = F_g − F_A = (ρ_j − ρ_s)·V·g = (2500 − 1000) · 2·10⁻³ · 10 = 1500 · 0,02 = 30 N.",
+      "20 N — toshga ta’sir etuvchi Arximed kuchi F_A = ρ_s·V·g ning o‘zi.",
+      "70 N = F_g + F_A — Arximed kuchi yuqoriga yo‘nalgani uchun qo‘shilmaydi, ayiriladi."
+    ]
+  },
+  {
+    "id": "q_live_phys_03_easy",
+    "skillId": "skill_phys_03",
+    "tier": "beginner",
+    "difficulty": "easy",
+    "prompt": "Qishki havoning −23 °C harorati Kelvin absolyut termodinamik shkalasida necha kelvinga teng?",
+    "options": [
+      "296 K",
+      "−296 K",
+      "23 K",
+      "250 K"
+    ],
+    "correctIndex": 3,
+    "explanations": [
+      "296 K = +23 + 273 manfiy ishora inobatga olinmaganda chiqadi.",
+      "Absolyut Kelvin harorati hech qachon manfiy bo‘lmaydi (T ≥ 0 K).",
+      "273 qo‘shilmasdan modul olingan.",
+      "T = t + 273 = −23 + 273 = 250 K."
+    ]
+  },
+  {
+    "id": "q_live_phys_03_medium",
+    "skillId": "skill_phys_03",
+    "tier": "intermediate",
+    "difficulty": "medium",
+    "prompt": "O‘zgarmas massali ideal gaz o‘zgarmas haroratda (izotermik jarayon, T = const) bosimi 4 marta kamaytirildi. Gaz egallagan hajm qanday o‘zgaradi?",
+    "options": [
+      "4 marta kamayadi",
+      "2 marta ortadi",
+      "4 marta ortadi",
+      "O‘zgarmaydi"
+    ],
+    "correctIndex": 2,
+    "explanations": [
+      "Bosim va hajm to‘g‘ri emas, teskari proporsional.",
+      "p·V = const birinchi darajali bo‘lgani uchun kvadrat ildiz olinmaydi.",
+      "Boyl–Mariott qonuni p₁V₁ = p₂V₂ ga ko‘ra izotermik jarayonda bosim 4 marta kamaysa, hajm 4 marta ortadi.",
+      "Hajm o‘zgarmasligi izoxorik jarayonga xos, bunda harorat ham tushishi kerak bo‘lardi."
+    ]
+  },
+  {
+    "id": "q_live_phys_03_hard",
+    "skillId": "skill_phys_03",
+    "tier": "national_certificate",
+    "difficulty": "hard",
+    "prompt": "Issiqlik dvigateli har bir siklda isitkichdan Q₁ = 80 kJ issiqlik olib, A = 24 kJ foydali mexanik ish bajardi. Dvigatelning FIKi η va sovitkichga uzatilgan issiqlik miqdori Q₂ ni toping.",
+    "options": [
+      "η = 30 % ; Q₂ = 56 kJ",
+      "η = 70 % ; Q₂ = 56 kJ",
+      "η = 30 % ; Q₂ = 104 kJ",
+      "η = 42,9 % ; Q₂ = 56 kJ"
+    ],
+    "correctIndex": 0,
+    "explanations": [
+      "FIK η = (A / Q₁)·100% = (24 / 80)·100% = 30%. Energiya balansidan sovitkichga berilgan issiqlik Q₂ = Q₁ − A = 80 − 24 = 56 kJ.",
+      "70% = Q₂ / Q₁ — yo‘qotilgan issiqlik ulushi, foydali ish koeffitsiyenti emas.",
+      "Q₂ = Q₁ − A ayirma o‘rniga qo‘shib yuborilgan.",
+      "A / Q₂ = 24 / 56 ≈ 42,9% — FIKda maxrajga Q₂ emas, isitkichdan olingan to‘la Q₁ qo‘yiladi!"
+    ]
+  },
+  {
+    "id": "q_live_phys_04_easy",
+    "skillId": "skill_phys_04",
+    "tier": "beginner",
+    "difficulty": "easy",
+    "prompt": "Uchlaridagi kuchlanish U = 36 V bo‘lgan elektr lampadan I = 1,5 A tok o‘tmoqda. Lampa spiralining elektr qarshiligini toping.",
+    "options": [
+      "24 Ω",
+      "54 Ω",
+      "0,042 Ω",
+      "18 Ω"
+    ],
+    "correctIndex": 0,
+    "explanations": [
+      "Zanjir qismi uchun Om qonunidan R = U / I = 36 V / 1,5 A = 24 Ω.",
+      "54 W = U · I — bu lampaning elektr quvvati, qarshiligi emas!",
+      "I / U elektr o‘tkazuvchanlikni beradi.",
+      "36 ni 2 ga bo‘lib yuborilgan."
+    ]
+  },
+  {
+    "id": "q_live_phys_04_medium",
+    "skillId": "skill_phys_04",
+    "tier": "intermediate",
+    "difficulty": "medium",
+    "prompt": "Qarshiliklari R₁ = 6 Ω va R₂ = 3 Ω bo‘lgan ikkita rezistor o‘zaro parallel ulanib, hosil bo‘lgan guruhga R₃ = 4 Ω rezistor ketma-ket ulandi. Zanjirning umumiy qarshiligini toping.",
+    "options": [
+      "13 Ω",
+      "6 Ω",
+      "1,33 Ω",
+      "8,5 Ω"
+    ],
+    "correctIndex": 1,
+    "explanations": [
+      "13 Ω uchala rezistor ketma-ket ulangandagi yig‘indi.",
+      "Parallel qism qarshiligi R₁₂ = (6 · 3) / (6 + 3) = 18 / 9 = 2 Ω. Unga ketma-ket R₃ qo‘shilsa: R_um = 2 + 4 = 6 Ω.",
+      "1,33 Ω uchalasi parallel ulangandagi umumiy qarshilik.",
+      "Parallel guruh qarshiligi o‘rtacha 4,5 Ω deb olingan."
+    ]
+  },
+  {
+    "id": "q_live_phys_04_hard",
+    "skillId": "skill_phys_04",
+    "tier": "national_certificate",
+    "difficulty": "hard",
+    "prompt": "O‘ramlar soni N = 80 bo‘lgan g‘altakni kesib o‘tuvchi magnit oqim Δt = 0,04 s vaqt ichida 0,05 Wb dan nolga qadar tekis kamaydi. G‘altakda hosil bo‘lgan induksiya EYuKini toping.",
+    "options": [
+      "1,25 V",
+      "10 V",
+      "0,16 V",
+      "100 V"
+    ],
+    "correctIndex": 3,
+    "explanations": [
+      "1,25 V = 0,05 / 0,04 — g‘altak o‘ramlar soni N = 80 ga ko‘paytirilmagan.",
+      "0,04 ga bo‘lishda o‘nlik vergul bir xona kam surilgan.",
+      "Ko‘paytirish va bo‘lish o‘rni almashib 80·0,05·0,04 bajarilgan.",
+      "Faradey elektromagnit induksiya qonuniga ko‘ra |ℰ_i| = N · |ΔΦ| / Δt = 80 · 0,05 / 0,04 = 4,0 / 0,04 = 100 V."
+    ]
+  },
+  {
+    "id": "q_live_phys_05_easy",
+    "skillId": "skill_phys_05",
+    "tier": "beginner",
+    "difficulty": "easy",
+    "prompt": "To‘lqin uzunligi λ = 2,5 m va tebranish chastotasi f = 6 Hz bo‘lgan mexanik to‘lqinning tarqalish tezligini toping.",
+    "options": [
+      "2,4 m/s",
+      "15 m/s",
+      "0,42 m/s",
+      "8,5 m/s"
+    ],
+    "correctIndex": 1,
+    "explanations": [
+      "f / λ bo‘lish amali birlik o‘lchamligiga to‘g‘ri kelmaydi.",
+      "To‘lqin tezligi v = λ · f = 2,5 m · 6 Hz = 15 m/s.",
+      "λ / f teskari nisbat.",
+      "Uzunlik va chastotani qo‘shib bo‘lmaydi."
+    ]
+  },
+  {
+    "id": "q_live_phys_05_medium",
+    "skillId": "skill_phys_05",
+    "tier": "intermediate",
+    "difficulty": "medium",
+    "prompt": "Prujinali mayatnikka osilgan yukning massasi 4 marta kamaytirilib, prujina bikirligi 4 marta oshirilsa, erkin tebranishlar davri qanday o‘zgaradi?",
+    "options": [
+      "4 marta kamayadi",
+      "O‘zgarmaydi",
+      "16 marta kamayadi",
+      "2 marta kamayadi"
+    ],
+    "correctIndex": 0,
+    "explanations": [
+      "T = 2π√(m / k) formulasidan T' / T = √((1/4) / 4) = √(1/16) = 1/4, ya’ni davr 4 marta kamayadi.",
+      "O‘zgarmasligi uchun m va k bir xil tomonga (ikkalasi ham 4 marta ortib) o‘zgarishi kerak edi!",
+      "16 nisbatdan kvadrat ildiz olinmagan.",
+      "Faqat bitta parametr o‘zgarishi inobatga olingan."
+    ]
+  },
+  {
+    "id": "q_live_phys_05_hard",
+    "skillId": "skill_phys_05",
+    "tier": "national_certificate",
+    "difficulty": "hard",
+    "prompt": "Sig‘imi C = 2 μF bo‘lgan kondensator va g‘altakdan tuzilgan ideal LC konturda kondensatordagi maksimal kuchlanish U_m = 20 V ga teng. Kondensator to‘liq razryadlangan (u = 0) lahzada g‘altakning magnit maydon energiyasi necha millijoul bo‘ladi?",
+    "options": [
+      "0 mJ",
+      "0,8 mJ",
+      "0,4 mJ",
+      "0,02 mJ"
+    ],
+    "correctIndex": 2,
+    "explanations": [
+      "u = 0 lahzada faqat elektr energiya W_e = 0 bo‘ladi, g‘altakdagi tok va magnit energiya esa MAKSIMAL bo‘ladi!",
+      "½ koeffitsiyentsiz C·U_m² olinganda 0,8 mJ chiqadi.",
+      "Ideal konturda kondensator to‘liq bo‘shaganda uning barcha dastlabki elektr energiyasi g‘altak magnit energiyasiga aylanadi: W_m = ½·C·U_m² = 0,5 · 2·10⁻⁶ · 400 = 4·10⁻⁴ J = 0,4 mJ.",
+      "U_m kvadratga ko‘tarilmaganda 0,02 mJ chiqadi."
+    ]
+  },
+  {
+    "id": "q_live_phys_06_easy",
+    "skillId": "skill_phys_06",
+    "tier": "beginner",
+    "difficulty": "easy",
+    "prompt": "Fokus masofasi F = +50 sm bo‘lgan yig‘uvchi linzaning optik kuchini toping.",
+    "options": [
+      "+0,02 dptr",
+      "+0,5 dptr",
+      "+2 dptr",
+      "−2 dptr"
+    ],
+    "correctIndex": 2,
+    "explanations": [
+      "Santimetrni metrga o‘tkazmay 1/50 olinganda 0,02 chiqadi.",
+      "0,5 m — bu fokus masofasining metrdagi qiymati, uning teskarisi 2 dptr.",
+      "F = +50 sm = +0,5 m. Optik kuch D = 1 / F = 1 / 0,5 m = +2 dptr.",
+      "Yig‘uvchi linza optik kuchi musbat bo‘ladi."
+    ]
+  },
+  {
+    "id": "q_live_phys_06_medium",
+    "skillId": "skill_phys_06",
+    "tier": "intermediate",
+    "difficulty": "medium",
+    "prompt": "Yig‘uvchi linzadan d = 30 sm masofadagi buyumning aniq haqiqiy tasviri linza ortida f = 60 sm masofadagi ekranda olindi. Linzaning fokus masofasini toping.",
+    "options": [
+      "45 sm",
+      "90 sm",
+      "60 sm",
+      "20 sm"
+    ],
+    "correctIndex": 3,
+    "explanations": [
+      "45 sm = (30 + 60)/2 arifmetik o‘rtacha linza formulasiga to‘g‘ri kelmaydi.",
+      "d + f yig‘indisi buyum va ekran orasidagi masofadir.",
+      "60 sm = 1/(1/30 − 1/60) mavhum tasvir ishorasi qo‘llanganda chiqadi.",
+      "1/F = 1/30 + 1/60 = (2 + 1) / 60 = 3 / 60 = 1 / 20 ⇒ F = 20 sm."
+    ]
+  },
+  {
+    "id": "q_live_phys_06_hard",
+    "skillId": "skill_phys_06",
+    "tier": "national_certificate",
+    "difficulty": "hard",
+    "prompt": "Davri d = 3 μm bo‘lgan difraksion panjaraga normal tushayotgan monoxromatik lazer nuri uchun 3-tartibli difraksion maksimum φ₃ = 30° burchak ostida kuzatildi. Lazer nurining to‘lqin uzunligini toping.",
+    "options": [
+      "1500 nm",
+      "500 nm",
+      "1000 nm",
+      "866 nm"
+    ],
+    "correctIndex": 1,
+    "explanations": [
+      "1500 nm = d·sin30° — maksimum tartibi k = 3 ga bo‘linmagan.",
+      "d·sinφ₃ = 3λ ⇒ λ = (3000 nm · sin30°) / 3 = (3000 · 0,5) / 3 = 500 nm.",
+      "sin30° = 0,5 ga ko‘paytirmay d / 3 olinganda 1000 nm chiqadi.",
+      "sin30° o‘rniga cos30° ≈ 0,866 qo‘llanganda 866 nm chiqadi."
+    ]
+  },
+  {
+    "id": "q_live_phys_07_easy",
+    "skillId": "skill_phys_07",
+    "tier": "beginner",
+    "difficulty": "easy",
+    "prompt": "Massasi m = 2 kg bo‘lgan jismning tinchlikdagi to‘la energiyasi E₀ = mc² necha joulga teng? (c = 3·10⁸ m/s)",
+    "options": [
+      "6,0 · 10⁸ J",
+      "9,0 · 10¹⁶ J",
+      "3,6 · 10¹⁶ J",
+      "1,8 · 10¹⁷ J"
+    ],
+    "correctIndex": 3,
+    "explanations": [
+      "c² o‘rniga c ning birinchi darajasi ko‘paytirilgan.",
+      "9·10¹⁶ J = ½mc² yoki m = 1 kg uchun hisoblangan qiymat.",
+      "3² = 9 o‘rniga 1,8 va daraja kamaytirilgan.",
+      "E₀ = m · c² = 2 kg · (3·10⁸ m/s)² = 2 · 9·10¹⁶ = 18·10¹⁶ J = 1,8·10¹⁷ J."
+    ]
+  },
+  {
+    "id": "q_live_phys_07_medium",
+    "skillId": "skill_phys_07",
+    "tier": "intermediate",
+    "difficulty": "medium",
+    "prompt": "Tinch holatdagi xususiy uzunligi l₀ = 15 m bo‘lgan sterjen kuzatuvchiga nisbatan o‘z bo‘ylama o‘qi bo‘ylab v = 0,8c tezlik bilan harakatlanmoqda. Kuzatuvchi o‘lchaydigan sterjen uzunligini toping.",
+    "options": [
+      "25 m",
+      "12 m",
+      "9 m",
+      "5,4 m"
+    ],
+    "correctIndex": 2,
+    "explanations": [
+      "25 m = 15 / 0,6 — uzunlik uzaymaydi, γ marta qisqaradi!",
+      "12 m = 15 · 0,8 — bu v = 0,6c tezlikka mos keladi.",
+      "Lorens qisqarishi: l = l₀·√(1 − 0,8²) = 15 · √0,36 = 15 · 0,6 = 9 m.",
+      "5,4 m = 15 · 0,36 — kvadrat ildiz olish bajarilmagan."
+    ]
+  },
+  {
+    "id": "q_live_phys_07_hard",
+    "skillId": "skill_phys_07",
+    "tier": "national_certificate",
+    "difficulty": "hard",
+    "prompt": "Lorens faktori γ = 3 bo‘ladigan tezlikda harakatlanayotgan elementar zarrachaning relyativistik kinetik energiyasi E_k uning to‘la energiyasi E ning qanday qismini tashkil etadi?",
+    "options": [
+      "2/3 qismini",
+      "1/3 qismini",
+      "3/4 qismini",
+      "1/2 qismini"
+    ],
+    "correctIndex": 0,
+    "explanations": [
+      "To‘la energiya E = γE₀ = 3E₀; kinetik energiya E_k = (γ − 1)E₀ = 2E₀. Nisbat: E_k / E = 2E₀ / (3E₀) = 2/3.",
+      "1/3 = E₀ / E — bu tinchlik energiyasining to‘la energiyadagi ulushi.",
+      "3/4 γ = 4 holatiga to‘g‘ri keladi.",
+      "1/2 γ = 2 holatiga to‘g‘ri keladi."
+    ]
+  },
+  {
+    "id": "q_live_phys_08_easy",
+    "skillId": "skill_phys_08",
+    "tier": "beginner",
+    "difficulty": "easy",
+    "prompt": "Azot izotopi ¹⁵₇N atom yadrosida nechta neytron mavjud?",
+    "options": [
+      "8 ta",
+      "7 ta",
+      "15 ta",
+      "22 ta"
+    ],
+    "correctIndex": 0,
+    "explanations": [
+      "Massa soni A = 15, protonlar soni Z = 7. Neytronlar soni N = A − Z = 15 − 7 = 8 ta.",
+      "7 ta — yadrodagi protonlar soni (Z).",
+      "15 ta — proton va neytronlar yig‘indisi (A).",
+      "A + Z qo‘shish fizik ma’noga ega emas."
+    ]
+  },
+  {
+    "id": "q_live_phys_08_medium",
+    "skillId": "skill_phys_08",
+    "tier": "intermediate",
+    "difficulty": "medium",
+    "prompt": "Metall sirtiga energiyasi E = 4,8 eV bo‘lgan monoxromatik fotonlar tushganda uchib chiqqan fotoelektronlarning maksimal kinetik energiyasi E_k,max = 2,0 eV bo‘ldi. Metalldan elektronning chiqish ishi A_ch ni toping.",
+    "options": [
+      "6,8 eV",
+      "2,8 eV",
+      "2,4 eV",
+      "9,6 eV"
+    ],
+    "correctIndex": 1,
+    "explanations": [
+      "E + E_k,max qo‘shish energiya saqlanishiga zid.",
+      "Eynshteyn tenglamasi E = A_ch + E_k,max dan A_ch = 4,8 − 2,0 = 2,8 eV.",
+      "E / E_k,max bo‘lish amali birlik o‘lchamligini buzadi.",
+      "Ko‘paytirish Eynshteyn tenglamasiga mos emas."
+    ]
+  },
+  {
+    "id": "q_live_phys_08_hard",
+    "skillId": "skill_phys_08",
+    "tier": "national_certificate",
+    "difficulty": "hard",
+    "prompt": "Yarim yemirilish davri T_½ = 4 yil bo‘lgan radioaktiv kobalt preparatidagi dastlabki atom yadrolarining qanday qismi t = 12 yil ichida YEMIRILIB boshqa elementga aylanadi?",
+    "options": [
+      "1/8 qismi",
+      "3/4 qismi",
+      "1/3 qismi",
+      "7/8 qismi"
+    ],
+    "correctIndex": 3,
+    "explanations": [
+      "1/8 qismi — bu yemirilmay QOLGAN yadrolar ulushi!",
+      "3/4 qismi t = 8 yil (2 ta yarim davr) ichida yemirilgan ulushdir.",
+      "Eksponensial yemirilishda vaqtlar nisbatiga oddiy bo‘lish ishlamaydi.",
+      "k = 12 / 4 = 3 ta yarim yemirilish davri o‘tadi. Yemirilmay qolgan qismi 1 / 2³ = 1/8, yemirilgan qismi esa 1 − 1/8 = 7/8!"
+    ]
+  }
+]

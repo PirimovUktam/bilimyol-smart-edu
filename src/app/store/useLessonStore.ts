@@ -94,7 +94,7 @@ const hasPassedRequiredQuestions = (lesson: Lesson, answeredQuestionIds: string[
       !isValidAssessment(step.interactiveQuestion, lesson.courseId, lesson.skillId, allowMultiSkill)))) return false;
   const requiredIds = new Set(lesson.steps.flatMap((step) => step.interactiveQuestion ? [step.interactiveQuestion.id] : []));
   // complete_lesson currently rejects an empty required-assessment set too.
-  if (lesson.courseId === 'course_computer_literacy_01') {
+  if (lesson.courseId === 'course_computer_literacy_01' || lesson.courseId === 'course_physics_01') {
     const correctCount = [...requiredIds].filter((id) => answeredQuestionIds.includes(id)).length;
     return requiredIds.size > 0 && correctCount >= Math.ceil(requiredIds.size * 0.8);
   }
@@ -118,6 +118,7 @@ interface LessonState {
   showReinforcementModal: boolean;
   isCompleted: boolean;
   answeredQuestionIds: string[];
+  completedPracticeStepIds: string[];
   correctAnswerCount: number;
   consecutiveMistakes: number;
   consecutiveMistakeSkillId: string | null;
@@ -130,6 +131,8 @@ interface LessonState {
     difficulty?: 'easy' | 'medium' | 'hard' | number
   ) => Promise<Lesson | null>;
   clearError: () => void;
+  markPracticeStepCompleted: (stepId: string) => void;
+  resetPracticeStep: (stepId: string) => void;
   nextStep: () => Promise<void>;
   prevStep: () => void;
   goToStep: (index: number) => void;
@@ -167,11 +170,30 @@ export const useLessonStore = create<LessonState>((set, get) => ({
   showReinforcementModal: false,
   isCompleted: false,
   answeredQuestionIds: [],
+  completedPracticeStepIds: [],
   correctAnswerCount: 0,
   consecutiveMistakes: 0,
   consecutiveMistakeSkillId: null,
 
   clearError: () => set({ error: null }),
+
+  markPracticeStepCompleted: (stepId: string) => {
+    const lesson = get().currentLesson;
+    const step = lesson?.steps.find((candidate) => candidate.id === stepId);
+    if (!step || (!step.physicsLab && !step.computerActivity)) return;
+    set((state) => ({
+      completedPracticeStepIds: state.completedPracticeStepIds.includes(stepId)
+        ? state.completedPracticeStepIds
+        : [...state.completedPracticeStepIds, stepId],
+      error: null,
+    }));
+  },
+
+  resetPracticeStep: (stepId: string) =>
+    set((state) => ({
+      completedPracticeStepIds: state.completedPracticeStepIds.filter((id) => id !== stepId),
+      error: null,
+    })),
 
   loadLesson: async (lessonId: string) => {
     // If the requested lesson is already loaded and active, don't overwrite it
@@ -202,6 +224,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
         showReinforcementModal: false,
         isCompleted: false,
         answeredQuestionIds: [],
+        completedPracticeStepIds: [],
         correctAnswerCount: 0,
         consecutiveMistakes: 0,
         consecutiveMistakeSkillId: null,
@@ -222,6 +245,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       showReinforcementModal: false,
       isCompleted: false,
       answeredQuestionIds: [],
+      completedPracticeStepIds: [],
       correctAnswerCount: 0,
       consecutiveMistakes: 0,
       consecutiveMistakeSkillId: null,
@@ -276,6 +300,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       showReinforcementModal: false,
       isCompleted: false,
       answeredQuestionIds: [],
+      completedPracticeStepIds: [],
       correctAnswerCount: 0,
       consecutiveMistakes: 0,
       consecutiveMistakeSkillId: null,
@@ -365,6 +390,19 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     const { currentLesson, currentStepIndex, isLoading, isCompletingLesson, isCompleted } = get();
     if (!currentLesson || isLoading || isCompletingLesson || isCompleted) return;
     if (!Number.isInteger(currentStepIndex) || currentStepIndex < 0 || !currentLesson.steps[currentStepIndex]) return;
+    const activeStep = currentLesson.steps[currentStepIndex];
+    if (
+      (activeStep.physicsLab || activeStep.computerActivity) &&
+      !get().completedPracticeStepIds.includes(activeStep.id)
+    ) {
+      set({
+        error:
+          currentLesson.courseId === 'course_physics_01'
+            ? 'Keyingi qadamga o‘tishdan oldin virtual tajriba xulosasini tasdiqlang.'
+            : 'Keyingi qadamga o‘tishdan oldin amaliy mashqni bajaring.',
+      });
+      return;
+    }
     if (currentStepIndex < currentLesson.steps.length - 1) {
       evaluationToken = {};
       set({
@@ -378,8 +416,25 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       return;
     }
     if (get().isEvaluatingAnswer) return;
+    const requiredPracticeIds = currentLesson.steps
+      .filter((step) => Boolean(step.physicsLab || step.computerActivity))
+      .map((step) => step.id);
+    if (requiredPracticeIds.some((id) => !get().completedPracticeStepIds.includes(id))) {
+      set({
+        error:
+          currentLesson.courseId === 'course_physics_01'
+            ? 'Darsni yakunlashdan oldin virtual laboratoriya tajribasini bajaring va xulosani tasdiqlang.'
+            : 'Darsni yakunlashdan oldin amaliy mashqni bajaring.',
+      });
+      return;
+    }
     if (!currentLesson.requiresMastery && !hasPassedRequiredQuestions(currentLesson, get().answeredQuestionIds)) {
-      set({ error: 'Darsni yakunlaş uçun barça yaroqli sinov savollariga töğri javob bering. Savol yetişmasa, darsni qayta oçing.' });
+      set({
+        error:
+          currentLesson.courseId === 'course_physics_01' || currentLesson.courseId === 'course_computer_literacy_01'
+            ? 'Darsni yakunlash uchun sinov savollarining kamida 80 foiziga to‘g‘ri javob bering.'
+            : 'Darsni yakunlaş uçun barça yaroqli sinov savollariga töğri javob bering. Savol yetişmasa, darsni qayta oçing.',
+      });
       return;
     }
     const activeQuestion = currentLesson.steps[currentStepIndex].interactiveQuestion;
@@ -955,6 +1010,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       showReinforcementModal: false,
       isCompleted: false,
       answeredQuestionIds: [],
+      completedPracticeStepIds: [],
       correctAnswerCount: 0,
       consecutiveMistakes: 0,
       consecutiveMistakeSkillId: null,
@@ -977,6 +1033,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       showReinforcementModal: false,
       isCompleted: false,
       answeredQuestionIds: [],
+      completedPracticeStepIds: [],
       correctAnswerCount: 0,
       consecutiveMistakes: 0,
       consecutiveMistakeSkillId: null,

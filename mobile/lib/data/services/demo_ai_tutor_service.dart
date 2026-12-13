@@ -336,6 +336,25 @@ class DemoAITutorService implements IAITutorService {
       );
     }
 
+    if (request.courseId == 'course_physics_01') {
+      return AIExplanationResponse(
+        tutorName: 'Yo‘lchi AI',
+        title: isRu
+            ? 'Физический разбор и проверка СИ'
+            : 'Fizik xato tahlili va SI tekshiruvi',
+        explanation: isRu
+            ? 'Выбранный ответ (${request.selectedOption}) не совпадает с расчётом по физическому закону. Верный результат: ${request.correctOption}.'
+            : 'Siz belgilagan javob (${request.selectedOption}) fizik qonun va SI hisobiga mos kelmadi. To‘g‘ri natija: ${request.correctOption}.',
+        remediationStep: isRu
+            ? 'Переведите все величины в основные единицы СИ (м, кг, с, А, К) и проверьте размерность формулы.'
+            : 'Barcha berilgan kattaliklarni asosiy SI birliklariga (m, kg, s, A, K) keltiring va formulaning o‘lchamligini qaytadan tekshiring.',
+        suggestedAction: isRu
+            ? 'Измените параметр в виртуальной лаборатории и сравните с графиком.'
+            : 'Virtual laboratoriyada parametrni o‘zgartirib, grafik va jadvaldagi o‘zgarishni solishtiring.',
+        isDeterministicFallback: true,
+      );
+    }
+
     if (isRu) {
       return AIExplanationResponse(
         tutorName: 'Yölçi AI',
@@ -413,6 +432,54 @@ class DemoAITutorService implements IAITutorService {
             'courseId': 'course_eng_01',
             'text': 'Choose the natural greeting when meeting a classmate.',
             'options': ['Hello! Nice to meet you.', 'Goodbye forever.', 'Sleep well.'],
+            'difficulty': 'easy',
+          },
+        ],
+        isAiGenerated: false,
+        model: 'gemini-3.6-flash',
+      );
+    }
+    if (request.courseId == 'course_physics_01') {
+      return GeneratedLessonResponse(
+        lessonId: 'lesson_fallback_${request.skillId}_phys',
+        courseId: request.courseId,
+        skillId: request.skillId,
+        topic: topic,
+        level: request.level ?? 'intermediate',
+        difficulty: request.difficulty ?? 'medium',
+        title: '$topic — Fizika va Virtual Laboratoriya',
+        summary:
+            'Fizik hodisa, SI birliklar tizimi, asosiy qonun formulasi va amaliy masala yechimi.',
+        objective:
+            'Fizik qonun va SI birliklarini masalada xatosiz qo‘llash.',
+        estimatedMinutes: 14,
+        steps: const [
+          {
+            'id': 'phys_gen_step_1',
+            'stepNumber': 1,
+            'type': 'concept',
+            'title': 'Fizik hodisa va qonuniyat',
+          },
+          {
+            'id': 'phys_gen_step_2',
+            'stepNumber': 2,
+            'type': 'formula',
+            'title': 'Asosiy formula va SI birliklari',
+          },
+          {
+            'id': 'phys_gen_step_3',
+            'stepNumber': 3,
+            'type': 'interactive_question',
+            'title': 'Milliy sertifikat masalasi',
+          },
+        ],
+        questions: const [
+          {
+            'id': 'q_phys_gen_01',
+            'courseId': 'course_physics_01',
+            'text':
+                'Avtomobil 72 km/soat o‘zgarmas tezlik bilan 10 s harakatlandi. Bosib o‘tilgan yo‘lni SI birligida toping.',
+            'options': ['200 m', '720 m', '20 m', '72 m'],
             'difficulty': 'easy',
           },
         ],
@@ -551,6 +618,23 @@ class DemoAITutorService implements IAITutorService {
       return AskTutorResponse(
         tutorName: 'Yölçi AI',
         answer: assembled,
+        isAiGenerated: false,
+        isDeterministicFallback: true,
+      );
+    }
+
+    if (request.courseId == 'course_physics_01') {
+      final topic = request.topic ?? (isRu ? 'физика' : 'fizika qonuni');
+      final physAnswer = spoilerRequested
+          ? (isRu
+                ? 'Я не могу назвать готовый ответ, но помогу разобрать физическую задачу шаг за шагом по теме «$topic»: 1) переведите все величины в систему СИ (м, кг, с); 2) запишите основной закон и проверьте размерность.'
+                : 'Tayyor javobni oshkor qila olmayman, lekin «$topic» bo‘yicha masalani bosqichma-bosqich birga yechamiz: 1) barcha kattaliklarni SI tizimiga (m, kg, s) o‘tkazing; 2) asosiy fizik qonun formulasini yozib, birliklar o‘lchamligini tekshiring.')
+          : (isRu
+                ? 'Отличный вопрос по физике («$topic»)! Давайте разберём явление шаг за шагом: определите данные величины в системе СИ, выберите подходящий физический закон и проверьте предельные случаи в виртуальной лаборатории.'
+                : '«$topic» bo‘yicha ajoyib fizik savol! Keling, hodisani bosqichma-bosqich tahlil qilamiz: avval berilgan kattaliklarni SI birliklariga (m, kg, s) keltiring, mos fizik qonun formulasini tanlang va virtual laboratoriyada parametr o‘zgarishini sinab ko‘ring.');
+      return AskTutorResponse(
+        tutorName: 'Yo‘lchi AI',
+        answer: physAnswer,
         isAiGenerated: false,
         isDeterministicFallback: true,
       );

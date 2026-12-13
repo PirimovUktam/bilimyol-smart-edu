@@ -13,6 +13,7 @@ import '../datasources/questions_data.dart';
 import '../datasources/roadmaps_data.dart';
 import '../datasources/starter_lessons_data.dart';
 import '../datasources/computer_literacy_curriculum.dart';
+import '../datasources/physics_curriculum.dart';
 
 class _SkillBaseline {
   final int score;
@@ -413,7 +414,10 @@ class InMemoryLearnerRepository extends ILearnerRepository {
     required int selectedIndex,
   }) async {
     await _ensureHydrated();
-    final question = placementQuestionsData[courseId]
+    final bank = courseId == physicsCourseId
+        ? physicsPlacementQuestions
+        : placementQuestionsData[courseId];
+    final question = bank
         ?.where((item) => item.id == questionId)
         .firstOrNull;
     return PlacementAnswerEvaluation(
@@ -431,9 +435,15 @@ class InMemoryLearnerRepository extends ILearnerRepository {
           ..add(lessonId);
         final roadmapNodes = courseId == computerLiteracyCourseId
             ? computerLiteracyRoadmapNodes
+            : courseId == physicsCourseId
+            ? physicsRoadmapNodes
             : courseId != null
             ? (seedRoadmapNodes[courseId] ?? const [])
-            : seedRoadmapNodes.values.expand((nodes) => nodes).toList();
+            : [
+                ...seedRoadmapNodes.values.expand((nodes) => nodes),
+                ...computerLiteracyRoadmapNodes,
+                ...physicsRoadmapNodes,
+              ];
         final targetNodeIds = roadmapNodes
             .where((node) => node.targetLessonId == lessonId)
             .map((node) => node.id);
@@ -697,9 +707,10 @@ class InMemoryLearnerRepository extends ILearnerRepository {
   }) async {
     await _ensureHydrated();
     Question? question;
-    for (final candidate in placementQuestionsData.values.expand(
-      (items) => items,
-    )) {
+    for (final candidate in [
+      ...placementQuestionsData.values.expand((items) => items),
+      ...physicsPlacementQuestions,
+    ]) {
       if (candidate.id == questionId) {
         question = candidate;
         break;
@@ -709,6 +720,7 @@ class InMemoryLearnerRepository extends ILearnerRepository {
       final bundledLessons = [
         ...seedLessons.values,
         ...computerLiteracyLessons.values,
+        ...physicsLessons.values,
       ];
       for (final lesson in bundledLessons) {
         for (final step in lesson.steps) {

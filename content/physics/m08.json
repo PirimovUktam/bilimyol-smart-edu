@@ -1,0 +1,1315 @@
+{
+  "id": "phys_m08",
+  "title": "Kvant fizikasi, atom, yadro reaksiyalari va termoyadro energetikasi",
+  "description": "Fotonlar, fotoeffekt, yorug‘lik bosimi va Kompton effekti, de Broyl to‘lqinlari, Rezerford–Bor atom modeli, bog‘lanish energiyasi, radioaktiv yemirilish, uran zanjir reaksiyasi, yadro reaktori, termoyadro sintezi va elementar zarralar.",
+  "lessons": [
+    {
+      "id": "lesson_phys_08_01",
+      "title": "Fotonlar, fotoeffekt (Eynshteyn tenglamasi), yorug‘lik bosimi, Kompton effekti va de Broyl to‘lqinlari",
+      "description": "Plank kvanti E = hf = hc/λ, foton impulsi, tashqi fotoeffekt qonunlari, Eynshteyn fotoeffekt tenglamasi, qizil chegara, tormozlovchi kuchlanish va de Broyl to‘lqinlari.",
+      "estimatedMinutes": 17,
+      "prerequisites": [
+        "lesson_phys_07_02"
+      ],
+      "nextLessonId": "lesson_phys_08_02",
+      "priorKnowledge": [
+        "Elektromagnit to‘lqinlar λ = c / f (lesson_phys_05_04)",
+        "Elektr maydon ishi A = eU va relyativistik massasiz zarra E = p·c (lesson_phys_04_02, 07_02)"
+      ],
+      "objectives": [
+        "Foton energiyasi E = hf = hc/λ (hc ≈ 1240 eV·nm) va impulsi p = h/λ ni SI hamda elektronvolt birliklarida hisoblaydi.",
+        "Eynshteynning fotoeffekt tenglamasi hf = A_ch + E_k,max = A_ch + eU_t va qizil chegara λ_max = hc / A_ch ni qo‘llaydi.",
+        "Yorug‘lik intensivligi va chastotasining fototok hamda elektronlar energiyasiga ta’sirini va de Broyl to‘lqini λ_B = h / p ni tahlil qiladi."
+      ],
+      "phenomenon": "Metall plastinkaga ming vattlik qip-qizil projektor nurini soatlab yoqib qo‘ysangiz ham undan bittagina ham elektron uchib chiqmaydi; biroq xuddi o‘sha plastinkaga bir millivattlik xira binafsha yoki ultrabinafsha nur tushirishingiz bilanoq lahzada elektronlar otilib chiqadi! Klassik to‘lqin nazariyasini boshi berk ko‘chaga kiritgan bu paradoksni Eynshteyn qanday yechdi va quyosh panellari qanday ishlaydi?",
+      "explanation": [
+        "1900-yilda **Maks Plank** qizigan jismlarning issiqlik nurlanishi spektrini tushuntirish uchun inqilobiy g‘oyani ilgari surdi: atomlar elektromagnit energiyani uzluksiz emas, balki alohida porsiyalar — **kvantlar** ko‘rinishida chiqaradi! 1905-yilda Eynshteyn yorug‘likning o‘zi ham fazoda shunday bo‘linmas zarrachalar — **fotonlar** oqimi sifatida tarqalishini va yutilishini ko‘rsatdi. Bitta fotonning energiyasi: $E = hf = \\frac{hc}{\\lambda}$, bu yerda **Plank doimiysi** $h = 6{,}63 \\cdot 10^{-34}\\text{ J}\\cdot\\text{s}$ ($hc \\approx 1240\\text{ eV}\\cdot\\text{nm}$, $1\\text{ eV} = 1{,}6 \\cdot 10^{-19}\\text{ J}$). Fotonning tinchlik massasi $m = 0$, tezligi doimo $c$, impulsi esa $p = \\frac{E}{c} = \\frac{hf}{c} = \\frac{h}{\\lambda}$!",
+        "Yorug‘lik ta’sirida modda sirtidan elektronlarning urib chiqarilishi **tashqi fotoeffekt** deyiladi (Gers, Stoletov). Bitta elektron bitta fotonni to‘liq yutadi! Energiyaning saqlanish qonunidan **Eynshteynning fotoeffekt tenglamasi** kelib chiqadi: $hf = A_{\\text{ch}} + E_{k,\\max}$, bu yerda $A_{\\text{ch}}$ — elektronning metalldan **chiqish ishi**, $E_{k,\\max} = \\frac{1}{2}m_e v_{\\max}^2$ — uchib chiqqan fotoelektronning maksimal kinetik energiyasi. Agar foton energiyasi chiqish ishidan kichik bo‘lsa ($hf < A_{\\text{ch}}$), intensivlik qancha oshirilmasin fotoeffekt YUZ BERMAYDI! Fotoeffekt boshlanadigan minimal chastota $f_{\\min} = \\frac{A_{\\text{ch}}}{h}$ va maksimal to‘lqin uzunligi $\\lambda_{\\max} = \\frac{hc}{A_{\\text{ch}}}$ **fotoeffektning qizil chegarasi** deyiladi.",
+        "Fotoelektronlarni to‘liq to‘xtatadigan **tormozlovchi kuchlanish** $eU_t = E_{k,\\max} = hf - A_{\\text{ch}}$ Stoletov qonunlarini tushuntiradi: **to‘yinish fototoki** yorug‘lik intensivligiga proporsional, elektronlarning **maksimal kinetik energiyasi** esa intensivlikka BOG‘LIQ EMAS va faqat chastota $f$ bilan chiziqli ortadi! Foton impulsga ($p = h/\\lambda = E/c$) ega ekanini yana ikki mashhur tajriba tasdiqlaydi: 1) **Yorug‘lik bosimi** (P. N. Lebedev, 1900): sirtga tik tushayotgan $I$ intensivlikdagi ($\\text{W/m}^2$) yorug‘likning bosimi $p_{\\text{bos}} = \\frac{I}{c}(1 + \\rho)$ ga teng — qora yutuvchi sirtda ($\\rho = 0$) foton impulsi $p$ yutilib $p_{\\text{bos}} = I/c$, ideal ko‘zgu sirtda ($\\rho = 1$) foton teskari qaytib impuls o‘zgarishi $2p$ bo‘lgani uchun bosim **2 marta katta** ($p_{\\text{bos}} = 2I/c$)! 2) **Kompton effekti** (1923): rentgen fotoni erkin elektronga elastik urilib $\\theta$ burchakka sochilganda elektronga energiyasining bir qismini beradi va to‘lqin uzunligi **uzayadi**: $\\Delta\\lambda = \\lambda' - \\lambda = \\lambda_C(1 - \\cos\\theta)$, bu yerda $\\lambda_C = \\frac{h}{m_e c} \\approx 2{,}43\\text{ pm}$. 1924-yilda **Lui de Broyl** dualizmni barcha moddiy zarralarga umumlashtirdi: $\\lambda_B = \\frac{h}{p} = \\frac{h}{mv}$."
+      ],
+      "lawOriginAndLimits": "Eynshteynning bir fotonli tenglamasi $hf = A_{\\text{ch}} + E_{k,\\max}$ oddiy va o‘rtacha yorug‘lik intensivliklarida (bir elektron bir vaqtda bitta foton yutganda) mutlaqo aniq bajariladi. Faqat o‘ta qudratli femtosekund lazer impulslaridagina kamyob nochiziqli «ko‘p fotonli fotoeffekt» kuzatilishi mumkin.",
+      "terms": [
+        {
+          "term": "Foton",
+          "symbol": "E = hf ; p = h/λ",
+          "siUnit": "J (eV)",
+          "meaning": "Tinchlik massasi nolga teng, vakuumda doimo c tezlikda harakatlanuvchi elektromagnit maydon kvanti.",
+          "en": "Photon",
+          "ru": "Фотон"
+        },
+        {
+          "term": "Chiqish ishi",
+          "symbol": "A_ch",
+          "siUnit": "J (eV)",
+          "meaning": "Elektronning metall kristall panjarasini tark etib erkin chiqib ketishi uchun zarur bo‘lgan eng kichik energiya.",
+          "en": "Work function",
+          "ru": "Работа выхода"
+        },
+        {
+          "term": "Fotoeffektning qizil chegarasi",
+          "symbol": "f_min = A_ch/h ; λ_max = hc/A_ch",
+          "siUnit": "Hz, nm",
+          "meaning": "Berilgan metallda tashqi fotoeffekt uyg‘ota oladigan eng kichik yorug‘lik chastotasi (yoki eng katta to‘lqin uzunligi).",
+          "en": "Photoelectric threshold",
+          "ru": "Красная граница фотоэффекта"
+        },
+        {
+          "term": "De Broyl to‘lqin uzunligi",
+          "symbol": "λ_B = h / p",
+          "siUnit": "m",
+          "meaning": "Impulsi p bo‘lgan moddiy zarrachaning kvant-mexanik to‘lqin xossasini ifodalovchi to‘lqin uzunligi.",
+          "en": "de Broglie wavelength",
+          "ru": "Длина волны де Бройля"
+        }
+      ],
+      "formula": {
+        "latex": "E = hf = \\frac{hc}{\\lambda}, \\quad p = \\frac{h}{\\lambda}, \\quad hf = A_{\\text{ch}} + eU_t, \\quad p_{\\text{bos}} = \\frac{I}{c}(1 + \\rho), \\quad \\Delta\\lambda = \\frac{h}{m_e c}(1 - \\cos\\theta), \\quad \\lambda_B = \\frac{h}{mv}",
+        "description": "Foton energiyasi va impulsi, Eynshteyn fotoeffekt tenglamasi, qizil chegara va de Broyl to‘lqini.",
+        "variables": [
+          {
+            "symbol": "h = 6,63·10⁻³⁴ J·s",
+            "meaning": "Plank universal kvant doimiysi (4,14·10⁻¹⁵ eV·s)"
+          },
+          {
+            "symbol": "hc ≈ 1240 eV·nm",
+            "meaning": "To‘lqin uzunligi nm da berilganda foton energiyasini eV da bir zumda hisoblash doimiysi!"
+          },
+          {
+            "symbol": "U_t = E_k,max(eV) / e",
+            "meaning": "E_k,max = 1,9 eV bo‘lsa, tormozlovchi kuchlanish to‘g‘ridan-to‘g‘ri U_t = 1,9 V bo‘ladi!"
+          }
+        ]
+      },
+      "workedExamples": [
+        {
+          "title": "1-masala (Standart): Eynshteyn tenglamasi va tormozlovchi kuchlanish",
+          "problem": "Elektronning chiqish ishi A_ch = 2,1 eV bo‘lgan metall katodga to‘lqin uzunligi λ = 310 nm bo‘lgan ultrabinafsha nur tushmoqda. Fotoelektronlarning maksimal kinetik energiyasini va tormozlovchi kuchlanishni toping (hc = 1240 eV·nm).",
+          "given": "A_ch = 2,1 eV; λ = 310 nm; hc = 1240 eV·nm",
+          "formulaLatex": "E_\\gamma = \\frac{hc}{\\lambda}, \\qquad E_{k,\\max} = E_\\gamma - A_{\\text{ch}}, \\qquad U_t = \\frac{E_{k,\\max}}{e}",
+          "solutionSteps": [
+            "Tushuvchi foton energiyasi: E_γ = 1240 eV·nm / 310 nm = 4,0 eV.",
+            "Eynshteyn tenglamasidan: E_k,max = 4,0 eV − 2,1 eV = 1,9 eV (SI da: 1,9 · 1,6·10⁻¹⁹ = 3,04·10⁻¹⁹ J).",
+            "Tormozlovchi kuchlanish: eU_t = 1,9 eV ⇒ U_t = 1,9 V."
+          ],
+          "answer": "E_k,max = 1,9 eV; U_t = 1,9 V"
+        },
+        {
+          "title": "2-masala (Milliy sertifikat): Qizil chegara va intensivlik paradoksi",
+          "problem": "Seziy metali uchun elektronning chiqish ishi A_ch = 2,0 eV ga teng. Fotoeffektning qizil chegarasi λ_max ni toping va seziy sirtiga λ = 650 nm qizil lazer tushirilganda fototok hosil bo‘lish-bo‘lmasligini aniqlang (hc = 1240 eV·nm).",
+          "given": "A_ch = 2,0 eV; λ = 650 nm",
+          "formulaLatex": "\\lambda_{\\max} = \\frac{hc}{A_{\\text{ch}}}",
+          "solutionSteps": [
+            "Qizil chegara to‘lqin uzunligi: λ_max = 1240 / 2,0 = 620 nm.",
+            "Fotoeffekt faqat λ ≤ λ_max (f ≥ f_min) bo‘lgandagina yuz beradi.",
+            "650 nm > 620 nm bo‘lgani uchun bitta foton energiyasi (1,91 eV < 2,0 eV) yetarli emas — lazer quvvati qancha katta bo‘lmasin fototok nolga teng bo‘ladi!"
+          ],
+          "answer": "λ_max = 620 nm; λ = 650 nm da fotoeffekt kuzatilmaydi"
+        }
+      ],
+      "visual": {
+        "kind": "quantum",
+        "simKind": "photoelectric_effect",
+        "title": "Vakuum fotoelementida fotonlarning elektronlarni urib chiqarishi va E_k,max(f) to‘g‘ri chizig‘i",
+        "caption": "E_k,max(f) = h·f − A_ch grafigi barcha metallar uchun bir xil qiyalikdagi (tgα = h — Plank doimiysi!) parallel to‘g‘ri chiziqlar oilasidan iborat.",
+        "altText": "Katodga tushayotgan hf fotonlar, uchib chiqayotgan fotoelektronlar va Eynshteyn qizil chegara grafigi",
+        "callouts": [
+          {
+            "symbol": "f < f_min (λ > λ_max)",
+            "label": "Qizil chegaradan pastda fotoeffekt yo‘q!",
+            "valueHint": "Intensivlik yordam bermaydi"
+          },
+          {
+            "symbol": "J ↑ → I_to‘y ↑",
+            "label": "Intensivlik faqat elektronlar SONINI oshiradi",
+            "valueHint": "Bitta elektron tezligi o‘zgarmaydi!"
+          },
+          {
+            "symbol": "f ↑ → E_k,max ↑",
+            "label": "Chastota elektron ENERGIYASINI oshiradi",
+            "valueHint": "Grafik qiyaligi h Plank doimiysiga teng"
+          }
+        ]
+      },
+      "lab": {
+        "simKind": "photoelectric_effect",
+        "title": "Eynshteyn fotoeffekt vakuum kolbasi virtual laboratoriyasi",
+        "goal": "Tushuvchi nur to‘lqin uzunligi λ (200–700 nm), katod chiqish ishi A_ch (eV) va intensivlik J (%) ni o‘zgartirib, fotoeffektning kvant qonunlarini tekshiring.",
+        "formulaLatex": "E_\\gamma = \\frac{1240}{\\lambda_{\\text{nm}}}, \\qquad E_{k,\\max} = E_\\gamma - A_{\\text{ch}}, \\qquad \\lambda_{\\text{qizil}} = \\frac{1240}{A_{\\text{ch}}}",
+        "predictionPrompt": "Katodning chiqish ishi A_ch = 2,3 eV (qizil chegara λ_qizil ≈ 539 nm) va tushuvchi nur λ = 350 nm (E_γ = 3,54 eV) bo‘lib turibdi. Agar λ = 350 nm ni o‘zgartirmasdan yorug‘lik intensivligi J ni 50% dan 100% gacha (2 marta) kuchaytirsak nima yuz beradi?",
+        "predictionOptions": [
+          "To‘yinish fototoki I_to‘y 2 marta ortadi, fotoelektronlar maksimal energiyasi E_k,max (1,24 eV) va U_t esa O‘ZGARMAYDI!",
+          "E_k,max ham, fototok I_to‘y ham 2 marta ortadi",
+          "I_to‘y o‘zgarmaydi, faqat elektronlar 2 marta tezroq uchib chiqadi",
+          "λ_qizil 2 marta kattalashadi"
+        ],
+        "correctPredictionIndex": 0,
+        "predictionExplanation": "Intensivlik 2 marta ortsa soniyada katodga 2 marta ko‘p foton tushib, 2 marta ko‘p elektron urib chiqaradi (I_to‘y 2 marta ortadi), ammo har bir foton energiyasi 1240/350 = 3,54 eV o‘zgarmagani uchun E_k,max = 1,24 eV o‘zgarmaydi!",
+        "instructions": [
+          "A_ch = 2,3 eV va λ = 350 nm da J = 50% va J = 100% holatlarini jadvalga yozib, E_k,max o‘zgarmasligi va I_to‘y 2 marta oshishini tasdiqlang.",
+          "Endi J = 100% eng yorqin holatda λ ni 600 nm (> 539 nm) ga suring va fototok lahzada 0,00 mA ga tushishini kuzating!"
+        ],
+        "conclusion": "Fotoeffekt yorug‘likning kvant (foton) tabiatini rad etib bo‘lmas darajada isbotlaydi: fotonlar soni tok kuchini, bitta foton chastotasi esa elektron energiyasini belgilaydi.",
+        "safetyLevel": "virtual_only",
+        "safetyNote": "Qisqa to‘lqinli ultrabinafsha (UV-C, λ < 280 nm) kvars lampalari ko‘z shox pardasi va terini kuchli kuydiradi — bakteritsid UV lampalar yoniq xonaga aslo qaramang va kirmang!"
+      },
+      "graphAnalysis": "E_k,max(λ) grafigi λ < λ_qizil sohada 1240/λ − A_ch giperbolasi bo‘yicha kamayib kelib λ = λ_qizil nuqtada nolga tushadi va λ > λ_qizil sohada nol bo‘lib qoladi. Chastota bo‘yicha chizilgan E_k,max(f) = h·f − A_ch grafigi esa f = f_min dan boshlanuvchi TO‘G‘RI CHIZIQ bo‘lib, uning ordinata o‘qi davomi bilan kesishish nuqtasi −A_ch ni beradi!",
+      "practicalActivity": {
+        "title": "Kalkulyator quyosh batareyasi va telefon kamerasi fotodatchigini tekshirish",
+        "goal": "Ichki fotoeffekt asosida ishlaydigan yarimo‘tkazgich quyosh elementi va televizor IQ pulti fotonlarini kuzatish.",
+        "safetyLevel": "safe_home",
+        "safetyRules": [
+          "Oddiy uy chirog‘i va maishiy televizor pultidan foydalaning — to‘liq xavfsiz."
+        ],
+        "measuredQuantities": [
+          "Quyosh batareyali kalkulyator ekranining yorug‘lik to‘silganda xiralashishi",
+          "Ko‘zga ko‘rinmas IQ pult fotonlarining telefon kamerasida ko‘rinishi"
+        ],
+        "steps": [
+          "Quyosh elementli stol kalkulyatorining kichik fotoelement darchasini barmoq bilan yopib-ochib, fototok yorug‘lik oqimiga bog‘liqligini kuzating.",
+          "Televizor pultining oldidagi svetodiodga ko‘zingiz bilan qarab tugmani bosing (infraqizil λ ≈ 940 nm ko‘zga ko‘rinmaydi), so‘ng smartfon kamerasi orqali qarab bossangiz kremniy matritsada ichki fotoeffekt tufayli binafsha-oq chaqnash ko‘rinishini tekshiring!"
+        ],
+        "expectedOutcome": "Kremniy yarimo‘tkazgichining taqiqlangan zonasi (~1,1 eV, λ_max ≈ 1100 nm) ko‘zimiz ko‘rmaydigan 940 nm infraqizil fotonlarni ham qayd eta oladi."
+      },
+      "commonMistakes": [
+        "«Tushuvchi yorug‘lik chastotasi 2 marta oshirilsa, fotoelektronlar maksimal kinetik energiyasi ham 2 marta ortadi» deb o‘ylash — XATO! E_k2 = 2hf − A_ch = 2(hf − A_ch) + A_ch = 2·E_k1 + A_ch, ya’ni 2 martadan KO‘PROQ ortadi!",
+        "Yorug‘lik intensivligi oshirilsa tormozlovchi kuchlanish U_t ham ortadi deb o‘ylash — U_t faqat chastota va chiqish ishiga bog‘liq, intensivlikka bog‘liq emas!",
+        "Fotonning massasini m = hf / c² deb «tinchlik massasi bor» deb olish — fotonning tinchlik massasi aynan NOL (m = 0), u faqat E = hf energiyaga va p = h/λ impulsga ega!"
+      ],
+      "flashcards": [
+        {
+          "id": "fc_phys_08_01_01",
+          "front": "Eynshteynning fotoeffekt tenglamasi va qizil chegara formulalari qanday?",
+          "backUz": "h·f = A_ch + E_k,max, bu yerda E_k,max = ½m_e·v_max² = e·U_t. Qizil chegara: f_min = A_ch / h va λ_max = h·c / A_ch (λ ≤ λ_max da fotoeffekt bor!).",
+          "backRu": "h·f = A_вых + E_k,max, где E_k,max = e·U_з. Красная граница: f_min = A_вых / h и λ_max = h·c / A_вых.",
+          "example": "hc ≈ 1240 eV·nm yordamida λ = 400 nm foton energiyasi 1240/400 = 3,1 eV ekani 2 soniyada topiladi!",
+          "exampleUz": "Kvant fizikasi masalalarining eng tezkor hisoblash usuli.",
+          "exampleRu": "Самый быстрый приём расчёта задач по фотоэффекту."
+        },
+        {
+          "id": "fc_phys_08_01_02",
+          "front": "Yorug‘lik chastotasi f 2 marta oshirilsa fotoelektronlarning maksimal kinetik energiyasi necha marta ortadi?",
+          "backUz": "2 martadan KO‘PROQ ortadi! Chunki E_k2 = 2hf − A_ch = 2(hf − A_ch) + A_ch = 2·E_k1 + A_ch > 2·E_k1.",
+          "backRu": "Возрастает БОЛЕЕ чем в 2 раза! Так как E_k2 = 2·E_k1 + A_вых > 2·E_k1.",
+          "example": "A_ch = 2 eV, hf = 3 eV ⇒ E_k1 = 1 eV. Chastota 2 marta ortsa (6 eV), E_k2 = 6 − 2 = 4 eV (4 marta ortdi!).",
+          "exampleUz": "Milliy sertifikatda minglab abituriyentlar adashadigan klassik tuzoq!",
+          "exampleRu": "Классический экзаменационный вопрос с подвохом!"
+        },
+        {
+          "id": "fc_phys_08_01_03",
+          "front": "Foton impulsi va moddiy zarraning de Broyl to‘lqin uzunligi qanday bog‘langan?",
+          "backUz": "Foton impulsi: p = E / c = h·f / c = h / λ. Moddiy zarra (elektron, proton) de Broyl to‘lqin uzunligi ham aynan shu simmetrik shaklda: λ_B = h / p = h / (m·v)!",
+          "backRu": "Импульс фотона p = h / λ, и длина волны де Бройля частицы: λ_Б = h / p = h / (m·v)!",
+          "example": "Tezligi bir xil bo‘lsa, massasi katta protonning de Broyl to‘lqin uzunligi elektronnigidan ~1836 marta qisqa.",
+          "exampleUz": "Korpuskulyar-to‘lqin dualizmining yagona ko‘prigi.",
+          "exampleRu": "Формула корпускулярно-волнового дуализма."
+        }
+      ],
+      "quiz": [
+        {
+          "id": "q_phys_08_01_01",
+          "tier": "beginner",
+          "difficulty": "easy",
+          "prompt": "Vakuumdagi to‘lqin uzunligi λ = 400 nm bo‘lgan binafsha nur fotonining energiyasini elektronvoltda (eV) toping (h·c ≈ 1240 eV·nm).",
+          "options": [
+            "3,1 eV",
+            "1,55 eV",
+            "4,96 eV",
+            "0,32 eV"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "E = h·c / λ = 1240 eV·nm / 400 nm = 3,1 eV.",
+            "Natijani asossiz ikkiga bo‘lishdan 1,55 eV chiqadi.",
+            "1240 ni 400 ga bo‘lish o‘rniga ko‘paytirib daraja surilganda 4,96 hosil bo‘ladi.",
+            "λ / (hc) teskari nisbat olingan."
+          ]
+        },
+        {
+          "id": "q_phys_08_01_02",
+          "tier": "intermediate",
+          "difficulty": "medium",
+          "prompt": "Metall katoddan elektronlarning chiqish ishi A_ch = 2,5 eV ga teng. Katodga energiyasi E = 4,2 eV bo‘lgan fotonlar tushganda fototokni to‘liq to‘xtatuvchi tormozlovchi kuchlanish U_t ni toping.",
+          "options": [
+            "1,7 V",
+            "6,7 V",
+            "2,5 V",
+            "4,2 V"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Eynshteyn tenglamasidan E_k,max = E − A_ch = 4,2 − 2,5 = 1,7 eV. e·U_t = 1,7 eV bo‘lgani uchun U_t = 1,7 V.",
+            "E + A_ch = 6,7 eV — chiqish ishini ayirish o‘rniga qo‘shib yuborilgan.",
+            "2,5 eV chiqish ishining o‘z qiymatidir.",
+            "4,2 eV chiqish ishi nolga teng bo‘lgandagina kuzatilardi."
+          ]
+        },
+        {
+          "id": "q_phys_08_01_03",
+          "tier": "advanced",
+          "difficulty": "medium",
+          "prompt": "Fotoeffekt yuz berayotgan katodga tushayotgan monoxromatik yorug‘likning chastotasi O‘ZGARMAGAN holda yorug‘lik intensivligi 3 marta oshirilsa, to‘yinish fototoki (I_to‘y) va fotoelektronlarning maksimal kinetik energiyasi (E_k,max) qanday o‘zgaradi?",
+          "options": [
+            "I_to‘y 3 marta ortadi, E_k,max o‘zgarmaydi",
+            "I_to‘y ham, E_k,max ham 3 marta ortadi",
+            "I_to‘y o‘zgarmaydi, E_k,max 3 marta ortadi",
+            "I_to‘y 9 marta ortadi, E_k,max 3 marta ortadi"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "O‘zgarmas chastotada intensivlik 3 marta ortsa fotonlar soni va urib chiqarilgan elektronlar soni (I_to‘y) 3 marta ortadi; bitta foton energiyasi hf o‘zgarmagani uchun E_k,max = hf − A_ch o‘zgarmaydi!",
+            "E_k,max yorug‘lik intensivligiga bog‘liq emas (Stoletov–Eynshteyn qonuni).",
+            "Fotonlar oqimi oshganda fototok doimiy qolmaydi, to‘g‘ri proporsional ortadi.",
+            "To‘yinish fototoki intensivlik kvadratiga emas, birinchi darajasiga proporsional."
+          ]
+        },
+        {
+          "id": "q_phys_08_01_04",
+          "tier": "national_certificate",
+          "difficulty": "hard",
+          "prompt": "Fotoeffektning qizil chegarasi λ_max = 600 nm bo‘lgan metall sirtiga to‘lqin uzunligi λ = 300 nm bo‘lgan ultrabinafsha nur tushmoqda. Uchib chiqqan fotoelektronlarning maksimal kinetik energiyasi chiqish ishining (A_ch) necha barobariga teng?",
+          "options": [
+            "1 · A_ch (chiqish ishiga teng)",
+            "2 · A_ch",
+            "0,5 · A_ch",
+            "3 · A_ch"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "A_ch = hc / λ_max = hc / 600. Tushuvchi foton energiyasi E = hc / 300 = 2 · (hc / 600) = 2·A_ch. Demak E_k,max = 2·A_ch − A_ch = 1·A_ch!",
+            "2·A_ch — bu tushuvchi fotonning to‘la energiyasi, undan A_ch chiqish ishi sarflanadi.",
+            "λ ikki marta kichik bo‘lganda foton energiyasi 0,5 marta emas, 2 marta katta bo‘ladi.",
+            "3·A_ch chiqishi uchun λ = 150 nm (λ_max / 4) bo‘lishi kerak edi."
+          ]
+        },
+        {
+          "id": "q_phys_08_01_05",
+          "tier": "aplus_challenge",
+          "difficulty": "hard",
+          "prompt": "Impulsi p = 3,3·10⁻²⁴ kg·m/s bo‘lgan elektron oqimining de Broyl to‘lqin uzunligi λ_B necha nanometrga teng? (Plank doimiysi h = 6,6·10⁻³⁴ J·s)",
+          "options": [
+            "0,2 nm",
+            "2,0 nm",
+            "0,5 nm",
+            "5,0 nm"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "λ_B = h / p = (6,6·10⁻³⁴) / (3,3·10⁻²⁴) = 2·10⁻¹⁰ m = 0,2·10⁻⁹ m = 0,2 nm (kristall atomlar orasi tartibida!).",
+            "2·10⁻¹⁰ m ni nanometrga (10⁻⁹ m) o‘tkazishda o‘nlik daraja o‘ngga surilsa 2,0 nm chiqadi.",
+            "p / h nisbati 0,5 raqamini beradi.",
+            "Daraja ham, nisbat ham teskari olinganda 5,0 nm chiqadi."
+          ]
+        }
+      ],
+      "reinforcement": {
+        "id": "q_phys_08_01_reinf",
+        "tier": "beginner",
+        "difficulty": "easy",
+        "prompt": "Metalldan elektronning chiqish ishi A_ch = 3,1 eV ga teng bo‘lsa, ushbu metall uchun fotoeffektning qizil chegarasi λ_max necha nanometr bo‘ladi? (h·c ≈ 1240 eV·nm)",
+        "options": [
+          "400 nm",
+          "310 nm",
+          "620 nm",
+          "200 nm"
+        ],
+        "correctIndex": 0,
+        "explanations": [
+          "λ_max = h·c / A_ch = 1240 / 3,1 = 400 nm.",
+          "310 nm A_ch = 4,0 eV bo‘lgan metallga mos keladi.",
+          "620 nm A_ch = 2,0 eV bo‘lgan seziyga mos keladi.",
+          "400 nm ni ikkiga bo‘lishga asos yo‘q."
+        ]
+      },
+      "summary": [
+        "Yorug‘lik E = hf = hc/λ energiyali va p = h/λ impulsli fotonlar tarzida nurlanadi hamda yutiladi; moddiy zarralar esa λ_B = h/p de Broyl to‘lqin xossasiga ega.",
+        "Eynshteyn fotoeffekt tenglamasi hf = A_ch + E_k,max bo‘lib, qizil chegara λ_max = hc/A_ch dan uzun to‘lqinlarda fotoeffekt kuzatilmaydi."
+      ],
+      "nextStepBridge": "Yorug‘lik kvantlari atomlar ichidan qanday tug‘iladi va nima uchun vodorod atomi faqat aniq chiziqli spektr chiqaradi? Keyingi darsda Rezerford–Bor atom modeli va energetik sathlarni o‘rganamiz!",
+      "provenance": [
+        "UZBMB Fizika fanidan Milliy sertifikat spetsifikatsiyasi (Kvant fizikasi: fotonlar, fotoeffekt va de Broyl to‘lqinlari)",
+        "OpenStax University Physics Volume 3, Chapter 6: Photons and Matter Waves (CC BY 4.0)"
+      ]
+    },
+    {
+      "id": "lesson_phys_08_02",
+      "title": "Rezerford–Bor atom modeli, energetik sathlar va lazer nurlanishi",
+      "description": "Rezerfordning α-zarralar sochilish tajribasi, Bor postulatlari, vodorod atomi energetik sathlari E_n = −13,6/n² eV, spektral seriyalar, Rits kombinatsiya qoidasi va lazerlar.",
+      "estimatedMinutes": 17,
+      "prerequisites": [
+        "lesson_phys_08_01"
+      ],
+      "nextLessonId": "lesson_phys_08_03",
+      "priorKnowledge": [
+        "Kulon kuchi va chiziqli atom spektrlari (lesson_phys_04_01, 06_04)",
+        "Foton energiyasi E = hf = hc/λ (lesson_phys_08_01)"
+      ],
+      "objectives": [
+        "Rezerford tajribasi natijalaridan yadroviy (planetar) atom modelini va Borning ikki kvant postulatini tushuntiradi.",
+        "Vodorod atomi energetik sathlari E_n = −13,6/n² eV, orbita radiuslari r_n = r₁·n² va kvant o‘tish fotoni hf = |E_n2 − E_n1| ni hisoblaydi.",
+        "Uyg‘ongan n-sathdan mumkin bo‘lgan spektral chiziqlar soni N = n(n−1)/2 hamda Rits kombinatsiya qoidasini qo‘llaydi."
+      ],
+      "phenomenon": "1911-yilda Ernest Rezerford oltin zarqog‘ozni tez α-zarralar bilan o‘qqa tutganda zarralarning 99,9% qismi bo‘shliqdan o‘tgandek to‘g‘ri o‘tib ketdi, ammo har 8000 tadan bittasi zarqog‘ozdan orqaga otilib qaytdi! Rezerford buni «15 dyuymli to‘p snaryadini papiros qog‘oziga otsang-u, u qog‘ozdan qaytib o‘zingga tegishidek aql bovar qilmas voqea edi!» deya ta’riflagan. Atom ichida nima yashiringan edi?",
+      "explanation": [
+        "Rezerford tajribasi atomning deyarli butun massasi ($>99{,}97\\%$) va barcha musbat zaryadi ($+Ze$) markazdagi mitti **atom yadrosida** ($R_{\\text{yadro}} \\sim 10^{-15}\\text{ m}$) jamlanganini, elektronlar esa undan $100\\,000$ marta kengroq bo‘shliqda ($R_{\\text{atom}} \\sim 10^{-10}\\text{ m}$) harakatlanishini isbotladi! Biroq Maksvell klassik elektrodinamikasiga ko‘ra aylana bo‘ylab tezlanish bilan aylanayotgan elektron tinimsiz elektromagnit to‘lqin nurlatib, $10^{-8}\\text{ s}$ ichida yadroga qulab tushishi kerak edi!",
+        "1913-yilda **Nils Bor** atom barqarorligini ikki kvant postulati bilan qutqardi: **1-postulat (statsionar holatlar):** atomda elektron harakatlanayotganda elektromagnit to‘lqin NURLATMAYDIGAN diskret ruxsat etilgan statsionar orbitalar mavjud bo‘lib, ularda elektronning impuls momenti kvantlangan: $m_e v_n r_n = n\\frac{h}{2\\pi} = n\\hbar$ ($n = 1, 2, 3, \\dots$ — bosh kvant soni); **2-postulat (chastotalar qoidasi):** atom faqat bir statsionar sathdan ikkinchisiga sakrab o‘tgandagina bitta foton **nurlatadi** ($n_2 \\to n_1,\\; n_2 > n_1$) yoki **yutadi** ($n_1 \\to n_2$): $hf = \\frac{hc}{\\lambda} = |E_{n_2} - E_{n_1}|$.",
+        "Vodorod atomi uchun Bor formulalari ajoyib soddalikka ega: orbita radiuslari kvant soni **kvadratiga to‘g‘ri** proporsional $r_n = r_1 \\cdot n^2$ ($r_1 = 0{,}053\\text{ nm}$), energetik sathlar esa $E_n = \\frac{E_1}{n^2} = -\\frac{13{,}6\\text{ eV}}{n^2}$ ($n = 1$ — eng past **asosiy holat** $E_1 = -13{,}6\\text{ eV}$; $n \\ge 2$ — **uyg‘ongan holatlar**: $E_2 = -3{,}4\\text{ eV},\\; E_3 = -1{,}51\\text{ eV},\\; E_4 = -0{,}85\\text{ eV}$; $E_\\infty = 0$ — ionlashish!). Spektral seriyalar: $n \\to 1$ — **Layman** (ultrabinafsha), $n \\to 2$ — **Balmer** (ko‘rinadigan yorug‘lik!), $n \\to 3$ — **Pashen** (infraqizil). $n$-sathgacha uyg‘otilgan atomlar guruhi jami $N = \\frac{n(n-1)}{2}$ xil spektral chiziq bera oladi; pog‘onali o‘tishlarda energiya qo‘shilgani uchun **Rits qoidasi** bajariladi: $f_{31} = f_{32} + f_{21}$ va $\\frac{1}{\\lambda_{31}} = \\frac{1}{\\lambda_{32}} + \\frac{1}{\\lambda_{21}}$. Uyg‘ongan atom tashqi foton ta’sirida aynan o‘sha fazali va yo‘nalishli egizak foton chiqarsa **majburiy (induksiyalangan) nurlanish** yuz beradi — **LAZER** (kogerent, monoxromatik, ingichka dasta) shu prinsipda ishlaydi!"
+      ],
+      "lawOriginAndLimits": "Borning yarim klassik orbita modeli vodorod atomi ($\\text{H}$) va vodorodsimon bir elektronli ionlar ($\\text{He}^+,\\; \\text{Li}^{2+}$) spektrini a’lo darajada hisoblab beradi, biroq ko‘p elektronli atomlar spektrlari intensivligini va kimyoviy bog‘lanishni tushuntira olmadi. To‘liq nazariyani 1925–1927-yillarda Shryodinger, Geyzenberg va Dirak to‘lqin kvant mexanikasi (elektron buluti — orbitallar $\\psi$) orqali yaratdi.",
+      "terms": [
+        {
+          "term": "Statsionar energetik sath",
+          "symbol": "E_n = −13,6/n² eV",
+          "siUnit": "eV (J)",
+          "meaning": "Atomning nurlanmasdan barqaror yashay oladigan diskret kvantlangan ichki energiya qiymati.",
+          "en": "Stationary energy level",
+          "ru": "Стационарный энергетический уровень"
+        },
+        {
+          "term": "Borning chastotalar postulati",
+          "symbol": "hf = |E_n2 − E_n1|",
+          "siUnit": "eV",
+          "meaning": "Kvant o‘tishda nurlangan yoki yutilgan foton energiyasi boshlang‘ich va oxirgi sathlar farqiga tengligi qoidasi.",
+          "en": "Bohr frequency condition",
+          "ru": "Правило частот Бора"
+        },
+        {
+          "term": "Ionlashish energiyasi",
+          "symbol": "E_ion = |E₁| = 13,6 eV",
+          "siUnit": "eV",
+          "meaning": "Asosiy holatdagi elektronni atomdan butunlay uzib erkin holatga (E = 0) chiqarish uchun zarur minimal energiya.",
+          "en": "Ionization energy",
+          "ru": "Энергия ионизации"
+        },
+        {
+          "term": "Majburiy (lazer) nurlanish",
+          "symbol": "LAZER",
+          "siUnit": "—",
+          "meaning": "Tashqi rezonans foton ta’sirida uyg‘ongan atomdan chastotasi, fazasi va qutblanishi aynan bir xil ikkinchi foton ajralib chiqishi.",
+          "en": "Stimulated emission (Laser)",
+          "ru": "Вынужденное (лазерное) излучение"
+        }
+      ],
+      "formula": {
+        "latex": "m_e v_n r_n = n\\hbar, \\quad r_n = r_1 n^2, \\quad E_n = -\\frac{13{,}6\\text{ eV}}{n^2}, \\quad hf = |E_{n_2} - E_{n_1}|, \\quad \\frac{1}{\\lambda_{31}} = \\frac{1}{\\lambda_{32}} + \\frac{1}{\\lambda_{21}}",
+        "description": "Bor kvantlash sharti, vodorod atomi radius va energiya sathlari hamda Rits kombinatsiya qonuni.",
+        "variables": [
+          {
+            "symbol": "r₁ = 0,053 nm = 5,3·10⁻¹¹ m",
+            "meaning": "Vodorod atomining birinchi Bor radiusi"
+          },
+          {
+            "symbol": "v_n = v₁ / n",
+            "meaning": "n-orbitadagi elektron chiziqli tezligi kvant soni n ga teskari proporsional!"
+          },
+          {
+            "symbol": "N = n(n − 1) / 2",
+            "meaning": "n-sathdan quyi sathlarga tushishda barcha mumkin bo‘lgan turli spektral chiziqlar soni"
+          }
+        ]
+      },
+      "workedExamples": [
+        {
+          "title": "1-masala (Standart): Vodorodning Balmer qizil chizig‘i (n = 3 → n = 2)",
+          "problem": "Vodorod atomida elektron 3-energetik sathdan 2-energetik sathga o‘tdi. Nurlangan fotonning energiyasi va to‘lqin uzunligini toping (E₁ = −13,6 eV, hc = 1240 eV·nm).",
+          "given": "n₂ = 3; n₁ = 2; E₁ = −13,6 eV",
+          "formulaLatex": "E_n = -\\frac{13{,}6}{n^2}, \\qquad \\Delta E = E_3 - E_2, \\qquad \\lambda = \\frac{hc}{\\Delta E}",
+          "solutionSteps": [
+            "Sathlar energiyasi: E₂ = −13,6 / 4 = −3,40 eV; E₃ = −13,6 / 9 ≈ −1,51 eV.",
+            "Nurlangan foton energiyasi: ΔE = −1,51 − (−3,40) = 1,89 eV.",
+            "To‘lqin uzunligi: λ = 1240 / 1,89 ≈ 656 nm (mashhur Balmer H_α yoqut-qizil chizig‘i!)."
+          ],
+          "answer": "ΔE ≈ 1,89 eV; λ ≈ 656 nm"
+        },
+        {
+          "title": "2-masala (Milliy sertifikat): Rits kombinatsiya prinsipi",
+          "problem": "Atomda 3 → 1 kvant o‘tishda f₁ = 3,0·10¹⁵ Hz chastotali foton, 2 → 1 o‘tishda esa f₂ = 2,4·10¹⁵ Hz chastotali foton nurlanadi. 3 → 2 o‘tishda nurlanadigan foton chastotasini va to‘lqin uzunligini toping (c = 3·10⁸ m/s).",
+          "given": "f₁ = 3,0·10¹⁵ Hz; f₂ = 2,4·10¹⁵ Hz; c = 3·10⁸ m/s",
+          "formulaLatex": "E_3 - E_1 = (E_3 - E_2) + (E_2 - E_1) \\implies f_{32} = f_1 - f_2, \\qquad \\lambda_{32} = \\frac{c}{f_{32}}",
+          "solutionSteps": [
+            "Energiya sathlari ayirmasini h ga bo‘lsak: f₃₂ = f₁ − f₂ = (3,0 − 2,4)·10¹⁵ = 0,6·10¹⁵ Hz = 6·10¹⁴ Hz.",
+            "To‘lqin uzunligi: λ₃₂ = 3·10⁸ / (6·10¹⁴) = 0,5·10⁻⁶ m = 500 nm."
+          ],
+          "answer": "f₃₂ = 6·10¹⁴ Hz; λ₃₂ = 500 nm"
+        }
+      ],
+      "visual": {
+        "kind": "quantum",
+        "simKind": "bohr_atom_levels",
+        "title": "Vodorod atomi Bor orbitalari va E_n = −13,6 / n² energetik narvoni (Layman, Balmer, Pashen)",
+        "caption": "Pastki sathlar orasidagi energiya pog‘onasi juda baland (E₂ − E₁ = 10,2 eV — ultrabinafsha!), yuqori sathlar esa n → ∞ da 0 eV ionlashish shiftiga zichlashib yaqinlashadi.",
+        "altText": "Vodorod atomi konsentrik kvant orbitalari va energetik sathlar orasidagi kvant o‘tish o‘qlari diagrammasi",
+        "callouts": [
+          {
+            "symbol": "n_yuqori → n_quyi",
+            "label": "Pastga tushishda foton NURLANADI",
+            "valueHint": "Yuqoriga chiqish uchun aynan ΔE foton YUTILADI!"
+          },
+          {
+            "symbol": "r_n = r₁ · n²",
+            "label": "Orbita radiuslari kvadratik kengayadi",
+            "valueHint": "r₁ : r₂ : r₃ = 1 : 4 : 9"
+          },
+          {
+            "symbol": "E_n < 0 (bog‘langan)",
+            "label": "Manfiy ishora elektron yadroga bog‘langanini bildiradi",
+            "valueHint": "n ortsa E_n (−13,6 → −3,4 → 0) ORTADI!"
+          }
+        ]
+      },
+      "lab": {
+        "simKind": "bohr_atom_levels",
+        "title": "Bor vodorod atomi energetik sathlari va spektral o‘tishlar laboratoriyasi",
+        "goal": "Yuqori sath n₂ (2..6), quyi sath n₁ (1..5) va jarayon turini (0=nurlanish, 1=yutilish) tanlab, Layman, Balmer va Pashen chiziqlarini hisoblang.",
+        "formulaLatex": "E_n = -\\frac{13{,}6}{n^2}\\text{ eV}, \\qquad \\Delta E = E_{n_2} - E_{n_1}, \\qquad \\lambda = \\frac{1240}{\\Delta E}\\text{ nm}",
+        "predictionPrompt": "Vodorod atomida ikki o‘tishni solishtiring: 1) n = 2 → n = 1 va 2) n = 4 → n = 2. Qaysi o‘tishda KATTAROQ energiyali (qisqaroq to‘lqin uzunlikli) foton nurlanadi?",
+        "predictionOptions": [
+          "n = 2 → n = 1 o‘tishda 4 marta katta energiyali foton nurlanadi (10,20 eV vs 2,55 eV)",
+          "n = 4 → n = 2 da kattaroq bo‘ladi, chunki Δn = 2 ta pog‘ona, birinchisida esa Δn = 1 ta pog‘ona",
+          "Ikkala o‘tishda ham nisbat 2 marta bo‘lgani uchun bir xil foton nurlanadi",
+          "n = 4 → n = 2 da 13,6 eV foton nurlanadi"
+        ],
+        "correctPredictionIndex": 0,
+        "predictionExplanation": "Sathlar bir xil masofali zinapoya emas! E₁ = −13,6 eV, E₂ = −3,40 eV, E₄ = −0,85 eV. Demak ΔE₂₁ = 10,20 eV (λ = 121,6 nm, UB), ΔE₄₂ = 3,40 − 0,85 = 2,55 eV (λ = 486 nm, havo rang) — 2→1 pog‘onasi 4 barobar baland!",
+        "instructions": [
+          "n₁ = 1, n₂ = 2 (Layman: ΔE = 10,20 eV, λ = 121,6 nm) va n₁ = 2, n₂ = 4 (Balmer: ΔE = 2,55 eV, λ = 486,3 nm) holatlarini jadvalga yozing.",
+          "n₁ = 2 ni saqlab n₂ ni 3, 4, 5, 6 qilib ko‘rinadigan Balmer seriyasining 4 ta mashhur chizig‘ini (656 nm, 486 nm, 434 nm, 410 nm) chiqaring!"
+        ],
+        "conclusion": "Atom spektrining chiziqliligi atom ichki energiyasining diskret kvantlanganligidan kelib chiqadi; Balmer seriyasi vodorod atomining ko‘rinadigan optik pasportidir.",
+        "safetyLevel": "virtual_only",
+        "safetyNote": "Gaz-razryadli spektral naychalar 1–5 kV yuqori kuchlanishda ishlaydi va simob/vodorod naychalari ultrabinafsha nur chiqaradi; lazer ko‘rsatkichlarini esa ko‘zga va samolyotlarga tutish qonunan taqiqlangan."
+      },
+      "graphAnalysis": "E_n(n) = −13,6/n² diagrammasida n = 1 eng chuqur quduqda (−13,6 eV) yotadi; birgina 1→2 sakrash quduq chuqurligining naq 75% ini (10,2 eV) egallaydi! Qolgan barcha n = 2..∞ cheksiz ko‘p sathlar birgalikda bor-yo‘g‘i 3,4 eV oraliqqa zichlashib joylashgan.",
+      "practicalActivity": {
+        "title": "Xonadon yorug‘lik manbalarini CD-disk spektroskopi yordamida taqqoslash",
+        "goal": "Cho‘g‘lanma/Quyosh tutash spektri bilan lyuminessent yoki LED chiroq spektridagi farqni CD difraksiyasi orqali ko‘rish.",
+        "safetyLevel": "safe_home",
+        "safetyRules": [
+          "Quyoshning o‘ziga emas, faqat oq qog‘oz varaqdan qaytgan kunduzgi yorug‘likka CD sirti orqali qarang!",
+          "Lazer nurini CD sirtiga tutib ko‘zga qaytarmang."
+        ],
+        "measuredQuantities": [
+          "Kunduzgi oq yorug‘likdagi uzluksiz kamalak yo‘li",
+          "Energiya tejovchi lyuminessent lampadagi yaqqol ajralib turuvchi yashil/ko‘k spektral chiziqlar"
+        ],
+        "steps": [
+          "CD diskni oq devordan qaytayotgan kunduzgi yorug‘likka tutib uzluksiz (tutash) kamalak spektrini kuzating.",
+          "Agar lyuminessent (gaz-razryadli) lampa bo‘lsa, undan tushgan yorug‘likning CD dagi aksida uzluksiz fon ustida alohida yorqin monoxromatik halqalar (atomar gaz o‘tishlari!) ajralib turishini kuzating."
+        ],
+        "expectedOutcome": "Atomar bug‘larda elektronlarning diskret sathlararo o‘tishi aniq to‘lqin uzunliklarida kuchli yorqin chiziqlar berishi ko‘rinadi."
+      },
+      "commonMistakes": [
+        "«Elektron 1-orbitadan 2-orbitaga o‘tganda energiyasi −13,6 eV dan −3,4 eV ga KICHRAYDI» deb o‘ylash — manfiy sonlarda −3,4 > −13,6! Demak tashqi orbitaga chiqqanda atomning to‘la energiyasi ORTADI (potensial energiya ortadi, kinetik energiya esa kamayadi)!",
+        "Asosiy holatdagi (E₁ = −13,6 eV) vodorod atomiga 11 eV energiyali FOTON tushsa atom n = 2 sathga (ΔE = 10,2 eV) uyg‘onib qolgan 0,8 eV ortib qoladi deb o‘ylash — BOG‘LANGAN holatga o‘tishda foton bo‘linmaydi va faqat AYNAN rezonans 10,2 eV yoki 12,09 eV fotonnigina yutadi (faqat E ≥ 13,6 eV ionlashishdagina ortiqcha energiya elektron E_k ga o‘tadi; lekin 11 eV ELEKTRON urilsa uyg‘ota oladi!)!",
+        "Rits qoidasida to‘lqin uzunliklarni to‘g‘ridan-to‘g‘ri λ₃₁ = λ₃₂ + λ₂₁ deb qo‘shib yuborish — chastotalar qo‘shiladi (f₃₁ = f₃₂ + f₂₁), to‘lqin uzunliklarning esa TESKARI qiymatlari qo‘shiladi: 1/λ₃₁ = 1/λ₃₂ + 1/λ₂₁!"
+      ],
+      "flashcards": [
+        {
+          "id": "fc_phys_08_02_01",
+          "front": "Vodorod atomida elektron n = 1 orbitadan n-orbitaga o‘tganda radius r_n, tezlik v_n va to‘la energiya E_n qanday o‘zgaradi?",
+          "backUz": "Orbita radiusi r_n = r₁·n² (n² marta ORTADI); elektron tezligi v_n = v₁ / n (n marta KAMAYADI); to‘la energiya E_n = −13,6 / n² eV (manfiyligi kamayib ORTADI!).",
+          "backRu": "Радиус r_n = r₁·n² (растёт в n² раз); скорость v_n = v₁ / n (убывает в n раз); полная энергия E_n = −13,6 / n² эВ (ВОЗРАСТАЕТ!).",
+          "example": "n = 1 → n = 3 o‘tishda radius 9 marta ortadi, tezlik 3 marta kamayadi.",
+          "exampleUz": "Uchta kattalikni bitta kartada jamlovchi oltin qoida.",
+          "exampleRu": "Три ключевые зависимости боровской модели атома."
+        },
+        {
+          "id": "fc_phys_08_02_02",
+          "front": "Rits kombinatsiya qoidasi chastotalar (f) va to‘lqin uzunliklar (λ) uchun qanday yoziladi?",
+          "backUz": "3 → 1 o‘tish uchun: f₃₁ = f₃₂ + f₂₁, to‘lqin uzunliklar uchun esa 1 / λ₃₁ = 1 / λ₃₂ + 1 / λ₂₁ (bundan λ₃₁ = λ₃₂·λ₂₁ / (λ₃₂ + λ₂₁)).",
+          "backRu": "Для перехода 3 → 1: f₃₁ = f₃₂ + f₂₁ и 1 / λ₃₁ = 1 / λ₃₂ + 1 / λ₂₁.",
+          "example": "λ₃₂ = 600 nm va λ₂₁ = 120 nm bo‘lsa, λ₃₁ = (600·120)/720 = 100 nm.",
+          "exampleUz": "To‘lqin uzunliklar hech qachon oddiy qo‘shilmaydi — teskari kasrlar qo‘shiladi!",
+          "exampleRu": "Складываются обратные длины волн, а не сами λ!"
+        },
+        {
+          "id": "fc_phys_08_02_03",
+          "front": "Atomlar guruhi n-energetik sathgacha uyg‘otilganda pastga qaytishda jami necha xil spektral chiziq nurlanishi mumkin?",
+          "backUz": "N = n · (n − 1) / 2 xil spektral chiziq!",
+          "backRu": "N = n · (n − 1) / 2 различных спектральных линий!",
+          "example": "n = 4 sathdan 4·3/2 = 6 xil; n = 5 sathdan 5·4/2 = 10 xil chastotali foton chiqadi.",
+          "exampleUz": "Milliy sertifikatda 5 soniyada yechiladigan kombinatorik formula.",
+          "exampleRu": "Комбинаторная формула для быстрого решения на экзамене."
+        }
+      ],
+      "quiz": [
+        {
+          "id": "q_phys_08_02_01",
+          "tier": "beginner",
+          "difficulty": "easy",
+          "prompt": "Vodorod atomining asosiy holatdagi (n = 1) energiyasi E₁ = −13,6 eV ga teng. Asosiy holatdagi vodorod atomini to‘liq ionlashtirish (E_∞ = 0) uchun unga kamida necha eV energiya berish kerak?",
+          "options": [
+            "13,6 eV",
+            "10,2 eV",
+            "3,4 eV",
+            "27,2 eV"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Ionlashish energiyasi E_ion = E_∞ − E₁ = 0 − (−13,6 eV) = 13,6 eV.",
+            "10,2 eV atomni ionlashtirmaydi, faqat n = 2 birinchi uyg‘ongan sathga olib chiqadi.",
+            "3,4 eV allaqachon n = 2 sathda turgan uyg‘ongan atomni ionlashtirish energiyasi.",
+            "27,2 eV = 2 · 13,6 eV — bu 1-orbitadagi potensial energiya moduli |E_p|."
+          ]
+        },
+        {
+          "id": "q_phys_08_02_02",
+          "tier": "intermediate",
+          "difficulty": "medium",
+          "prompt": "Bor atom modeliga ko‘ra vodorod atomidagi elektron 1-statsionar orbitadan 3-statsionar orbitaga o‘tganda uning orbita radiusi necha marta ortadi?",
+          "options": [
+            "9 marta ortadi",
+            "3 marta ortadi",
+            "6 marta ortadi",
+            "27 marta ortadi"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Statsionar orbita radiusi r_n = r₁ · n² qonuniga bo‘ysunadi, demak r₃ / r₁ = 3² / 1² = 9 marta ortadi.",
+            "Radius kvant sonining birinchi darajasiga emas, kvadratiga proporsional.",
+            "2·3 ko‘paytma Bor kvantlash shartiga mos emas.",
+            "n³ emas, n² daraja ishlatiladi."
+          ]
+        },
+        {
+          "id": "q_phys_08_02_03",
+          "tier": "advanced",
+          "difficulty": "medium",
+          "prompt": "Vodorod atomida elektron n = 2 uyg‘ongan energetik sathdan n = 1 asosiy sathga o‘tganda necha elektronvolt energiyali foton nurlanadi? (E_n = −13,6 / n² eV)",
+          "options": [
+            "10,2 eV",
+            "3,4 eV",
+            "6,8 eV",
+            "17,0 eV"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "E₂ = −13,6 / 4 = −3,4 eV va E₁ = −13,6 eV. Foton energiyasi ΔE = E₂ − E₁ = −3,4 − (−13,6) = 10,2 eV.",
+            "3,4 eV — n = 2 sathning o‘z bog‘lanish energiyasi (n = ∞ → n = 2 o‘tish fotoni).",
+            "6,8 eV = 13,6 / 2 — kvant soni kvadratga ko‘tarilmaganda (E₂ = −6,8 eV deb olinganda) chiqadi.",
+            "17,0 eV = 13,6 + 3,4 — ayirishda ishoralar adashtirilganda hosil bo‘ladi."
+          ]
+        },
+        {
+          "id": "q_phys_08_02_04",
+          "tier": "national_certificate",
+          "difficulty": "hard",
+          "prompt": "Gaz hajmidagi vodorod atomlari n = 4 energetik sathgacha uyg‘otildi. Atomlar asosiy (n = 1) holatga barcha mumkin bo‘lgan to‘g‘ridan-to‘g‘ri va pog‘onali o‘tishlar orqali qaytganda JAMI necha xil chastotali spektral chiziq nurlanishi mumkin?",
+          "options": [
+            "6 xil",
+            "4 xil",
+            "3 xil",
+            "8 xil"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "4 ta sath orasidagi juftliklar soni N = n(n − 1) / 2 = 4 · 3 / 2 = 6 xil (4→3, 4→2, 4→1, 3→2, 3→1 va 2→1).",
+            "4 ta sath sonining o‘zi bo‘lib, pog‘onali oraliq o‘tishlar ham qo‘shimcha chiziqlar beradi.",
+            "3 xil (4→3, 3→2, 2→1) faqat bitta atomning bitta kaskadda chiqarishi mumkin bo‘lgan maksimal fotonlar soni, ansambl esa 6 xil chiziq beradi!",
+            "2³ = 8 kombinatsiya bu masalaga mos emas."
+          ]
+        },
+        {
+          "id": "q_phys_08_02_05",
+          "tier": "aplus_challenge",
+          "difficulty": "hard",
+          "prompt": "Atomda elektron 3-energetik sathdan 1-sathga o‘tganda to‘lqin uzunligi λ₁ = 100 nm bo‘lgan foton, 3-sathdan 2-sathga o‘tganda esa λ₂ = 600 nm bo‘lgan foton nurlanadi. Elektron 2-sathdan 1-sathga o‘tganda nurlanadigan fotonning to‘lqin uzunligi λ₃ ni toping.",
+          "options": [
+            "120 nm",
+            "500 nm",
+            "700 nm",
+            "85,7 nm"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "E₃₁ = E₃₂ + E₂₁ ⇒ hc/λ₁ = hc/λ₂ + hc/λ₃ ⇒ 1/λ₃ = 1/100 − 1/600 = 5/600 = 1/120 ⇒ λ₃ = 120 nm!",
+            "500 nm = 600 − 100 — to‘lqin uzunliklarni oddiy ayirish energiya saqlanish qonuniga zid!",
+            "700 nm = 600 + 100 — to‘lqin uzunliklar to‘g‘ridan-to‘g‘ri qo‘shilmaydi.",
+            "85,7 nm = (600·100)/(600 + 100) — ayirish o‘rniga 1/100 + 1/600 = 7/600 qo‘shib yuborilganda chiqadi."
+          ]
+        }
+      ],
+      "reinforcement": {
+        "id": "q_phys_08_02_reinf",
+        "tier": "beginner",
+        "difficulty": "easy",
+        "prompt": "Rezerfordning oltin folgada α-zarralar sochilish tajribasi atom tuzilishi haqidagi qaysi fundamental haqiqatni kashf etdi?",
+        "options": [
+          "Atomning deyarli butun massasi va musbat zaryadi juda kichik markaziy yadroda to‘plangan",
+          "Musbat zaryad atomning butun hajmi bo‘ylab tekis bulutdek yoyilgan (Tomson modeli)",
+          "Atom yadrosi faqat neytral zarralardan tuzilgan",
+          "Elektronlar atom markazida harakatsiz joylashgan"
+        ],
+        "correctIndex": 0,
+        "explanations": [
+          "Og‘ir musbat α-zarrani >90° burchakka orqaga qaytarib yuborish uchun atomning musbat zaryadi va massasi ~10⁻¹⁵ m o‘lchamli zich yadroda jamlangan bo‘lishi shart.",
+          "Tomsonning «mayizli keks» modelida α-zarralar 1° dan ham kam og‘ishi kerak edi — Rezerford tajribasi bu modelni rad etdi.",
+          "Neytral yadro musbat α-zarralarni Kulon kuchi bilan qaytara olmas edi.",
+          "Yengil elektronlar og‘ir α-zarrani (m_α ≈ 7300 m_e) orqaga qaytara olmaydi."
+        ]
+      },
+      "summary": [
+        "Rezerford atomning yadroviy tuzilishini ochdi; Bor postulatlari esa statsionar sathlar (m_e·v·r = nħ) va kvant o‘tishlar (hf = |E_n2 − E_n1|) qonunini o‘rnatdi.",
+        "Vodorod atomida E_n = −13,6/n² eV va r_n = r₁·n² bo‘lib, pog‘onali o‘tishlarda Rits qoidasi 1/λ₃₁ = 1/λ₃₂ + 1/λ₂₁ bajariladi."
+      ],
+      "nextStepBridge": "Atomning markazidagi mitti yadro ichida bir xil musbat zaryadli o‘nlab protonlarni Kulon itarishishiga qaramay nima ushlab turadi? Kursning yakuniy 32-darsida Atom yadrosi, bog‘lanish energiyasi va radioaktivlikni o‘rganamiz!",
+      "provenance": [
+        "UZBMB Fizika fanidan Milliy sertifikat spetsifikatsiyasi (Atom fizikasi: Rezerford tajribasi va Bor postulatlari)",
+        "OpenStax University Physics Volume 3, Chapters 6.4 & 8: Bohr's Model of the Hydrogen Atom and Atomic Structure (CC BY 4.0)"
+      ]
+    },
+    {
+      "id": "lesson_phys_08_03",
+      "title": "Atom yadrosi, massa defekti, bog‘lanish energiyasi va radioaktiv yemirilish qonuni",
+      "description": "Yadro tarkibi (proton va neytronlar), izotoplar, yadro kuchlari, massa defekti va bog‘lanish energiyasi, α-, β-, γ-yemirilish siljish qoidalari, N(t) = N₀·2^(−t/T_½) hamda yadro reaksiyalari.",
+      "estimatedMinutes": 18,
+      "prerequisites": [
+        "lesson_phys_08_02"
+      ],
+      "nextLessonId": "lesson_phys_08_04",
+      "priorKnowledge": [
+        "Eynshteynning massa-energiya bog‘lanishi ΔE = Δm·c² (lesson_phys_07_02)",
+        "Rezerford yadroviy atom modeli (lesson_phys_08_02)"
+      ],
+      "objectives": [
+        "Yadro belgilashida (_Z^A X) protonlar Z, neytronlar N = A − Z, izotoplar, massa defekti Δm va bog‘lanish energiyasi E_b = Δm·931,5 MeV ni hisoblaydi.",
+        "Soddi siljish qoidalari hamda zaryad va massa soni saqlanish qonunlari asosida α-, β⁻-, β⁺-yemirilish va yadro reaksiyalarini tenglashtiradi.",
+        "Radioaktiv yemirilish qonuni N(t) = N₀·2^(−t/T_½) yordamida qolgan (N) hamda yemirilgan (ΔN = N₀ − N) yadrolar ulushini topadi."
+      ],
+      "phenomenon": "Bir hovuch (1 kilogramm) uran-235 izotopining yadro bo‘linishida ajraladigan energiya naq 2500 tonna (40 ta temiryo‘l vagoni!) toshko‘mir yongandagi energiyaga teng! Boshqa tomondan, arxeologlar ming yillar avval yashagan mamont suyagidagi uglerod-14 atomlarini sanab, uning yoshini xuddi soatga qaragandek aniqlab beradi! Atom yadrosi bu ulkan qudrat va aniq «vaqt hisoblagich»ga qayerdan ega?",
+      "explanation": [
+        "Har qanday kimyoviy element atom yadrosi ($_{Z}^{A}\\text{X}$) ikki xil zarra — **nuklonlar**dan tuzilgan (Ivanenko–Geyzenberg modeli, 1932): musbat zaryadli **protonlar** ($Z$ ta — tartib raqami) va neytral **neytronlar** ($N = A - Z$ ta), ularning yig‘indisi $A = Z + N$ — **massa soni**. Protonlar soni $Z$ bir xil, ammo neytronlar soni farq qiluvchi yadrolar **izotoplar** deyiladi (masalan, vodorod izotoplari: protiy $_1^1\\text{H}$, deyteriy $_1^2\\text{H}$, tritiy $_1^3\\text{H}$). Protonlarni yadro ichida Kulon itarishishidan yuz marta kuchliroq, qisqa masofada ($r \\approx 2 \\cdot 10^{-15}\\text{ m}$) ishlovchi va elektr zaryadiga bog‘liq bo‘lmagan **kuchli yadroviy o‘zaro ta’sir** ushlab turadi!",
+        "Eng hayratlanarli fakt: har qanday barqaror yadroning massasi uni tashkil etgan alohida erkin proton va neytronlar massalari yig‘indisidan KICHIK! Bu farq **massa defekti** deyiladi: $\\Delta m = Z m_p + (A - Z)m_n - m_{\\text{yadro}} > 0$. Yadroni alohida nuklonlarga to‘liq parchalash uchun berilishi zarur bo‘lgan energiya (yoki nuklonlar birikib yadro hosil qilganda ajralib chiqqan energiya!) **yadroning bog‘lanish energiyasi**: $E_b = \\Delta m \\cdot c^2$. Massa atom birligida ($1\\text{ m.a.b.} = 1{,}66 \\cdot 10^{-27}\\text{ kg} \\leftrightarrow 931{,}5\\text{ MeV}$): $E_b(\\text{MeV}) = 931{,}5 \\cdot \\Delta m(\\text{m.a.b.})$. Bitta nuklonga to‘g‘ri keladigan **solishtirma bog‘lanish energiyasi** $\\varepsilon_b = E_b / A$ o‘rta yadrolarda (temir $_{26}^{56}\\text{Fe}$ atrofida $\\approx 8{,}8\\text{ MeV/nuklon}$) maksimal bo‘lgani sababli: og‘ir yadrolar (**uran bo‘linishi** — AES) o‘rta yadrolarga parchalanganda ham, eng yengil yadrolar (**vodorod termoyadro sintezi** — Quyosh va yulduzlar!) geliyga birikkanda ham ulkan energiya ajralib chiqadi!",
+        "Nobarqaror yadrolarning o‘z-o‘zidan nurlanish chiqarib boshqa yadroga aylanishi **radioaktivlik**dir (Bekkerel, Mariya va Pyer Kyuri, Rezerford). **Soddi siljish qoidalari:** 1) **$\\alpha$-yemirilish** ($_{2}^{4}\\text{He}$ yadrosi otilib chiqadi): $_{Z}^{A}\\text{X} \\to _{Z-2}^{A-4}\\text{Y} + _{2}^{4}\\text{He}$; 2) **Elektronli $\\beta^-$-yemirilish** (yadro ichida neytron protonga aylanadi: $_0^1 n \\to _1^1 p + _{-1}^0 e + \\tilde{\\nu}_e$): $_{Z}^{A}\\text{X} \\to _{Z+1}^{A}\\text{Y} + _{-1}^{0}e + \\tilde{\\nu}_e$; 3) **$\\gamma$-nurlanish**da $A$ ham, $Z$ ham o‘zgarmaydi (uyg‘ongan yadro foton chiqaradi). **Radioaktiv yemirilish qonuni:** aktiv yadrolarning yarmi yemirilishi uchun ketadigan vaqt **yarim yemirilish davri** $T_{1/2}$ deyilsa, $t$ vaqtdan keyin **qolgan** yadrolar soni: $N(t) = N_0 \\cdot 2^{-t / T_{1/2}}$, **yemirilgan** yadrolar soni esa $\\Delta N = N_0 - N(t) = N_0(1 - 2^{-t / T_{1/2}})$!"
+      ],
+      "lawOriginAndLimits": "Radioaktiv yemirilish qonuni $N(t) = N_0 \\cdot 2^{-t / T_{1/2}}$ kvant-statistik ehtimollik qonunidir: u yadrolar soni juda ko‘p ($N \\gg 1$, masalan $10^{15}$ ta) bo‘lgan makroskopik namunalar uchun juda yuqori aniqlikda bajariladi, ammo bittagina alohida olingan uran yadrosi qaysi soniyada yemirilishini oldindan aytib bo‘lmaydi! Shuningdek $T_{1/2}$ tashqi harorat, bosim va kimyoviy birikma turiga mutlaqo bog‘liq emas.",
+      "terms": [
+        {
+          "term": "Massa soni va zaryad soni",
+          "symbol": "A = Z + N ; Z",
+          "siUnit": "—",
+          "meaning": "Yadrodagi jami nuklonlar soni (A) hamda protonlar soni / kimyoviy element tartib raqami (Z).",
+          "en": "Mass number and atomic number",
+          "ru": "Массовое и зарядовое число"
+        },
+        {
+          "term": "Massa defekti va bog‘lanish energiyasi",
+          "symbol": "Δm ; E_b = Δm·c²",
+          "siUnit": "m.a.b., MeV",
+          "meaning": "Erkin nuklonlar massalari yig‘indisi bilan yadro massasi orasidagi farq va unga mos yadro bog‘lanish energiyasi.",
+          "en": "Mass defect and binding energy",
+          "ru": "Дефект массы и энергия связи"
+        },
+        {
+          "term": "Alfa, beta va gamma nurlanish",
+          "symbol": "α (⁴₂He), β⁻ (⁰₋₁e), γ",
+          "siUnit": "—",
+          "meaning": "Geliy yadrolari oqimi (α), tez elektronlar oqimi (β⁻) va o‘ta yuqori chastotali elektromagnit kvantlar (γ).",
+          "en": "Alpha, beta, and gamma radiation",
+          "ru": "Альфа-, бета- и гамма-излучение"
+        },
+        {
+          "term": "Yarim yemirilish davri",
+          "symbol": "T_½",
+          "siUnit": "s (soat, yil)",
+          "meaning": "Mavjud radioaktiv atom yadrolarining teng yarmi yemirilishi uchun ketadigan xarakterli vaqt oralig‘i.",
+          "en": "Half-life",
+          "ru": "Период полураспада"
+        }
+      ],
+      "formula": {
+        "latex": "\\Delta m = Zm_p + (A-Z)m_n - m_{\\text{y}}, \\quad E_b = 931{,}5\\cdot\\Delta m\\text{ (MeV)}, \\quad N(t) = N_0 \\cdot 2^{-\\frac{t}{T_{1/2}}}, \\quad \\Delta N = N_0 - N(t)",
+        "description": "Yadro massa defekti, bog‘lanish energiyasi va radioaktiv yemirilish qonuni.",
+        "variables": [
+          {
+            "symbol": "α: A → A−4, Z → Z−2",
+            "meaning": "Alfa-yemirilishda element Mendeleyev jadvalida 2 xona chapga siljiydi"
+          },
+          {
+            "symbol": "β⁻: A → A, Z → Z+1",
+            "meaning": "Elektronli beta-yemirilishda massa soni o‘zgarmay, element 1 xona o‘ngga siljiydi!"
+          },
+          {
+            "symbol": "A(t) = λN(t) = A₀·2^(−t/T_½)",
+            "meaning": "Preparat aktivligi A (1 Bq = 1 yemirilish/s) ham aynan N(t) kabi kamayadi"
+          }
+        ]
+      },
+      "workedExamples": [
+        {
+          "title": "1-masala (Standart): Ketma-ket α va β⁻ yemirilishlar zanjiri",
+          "problem": "Uran ²³⁸₉₂U yadrosi ketma-ket 3 marta α-yemirilish va 2 marta elektronli β⁻-yemirilishga uchradi. Hosil bo‘lgan yangi yadroning tartib raqami Z, massa soni A va undagi neytronlar soni N ni toping.",
+          "given": "A₀ = 238; Z₀ = 92; n_α = 3; n_β = 2",
+          "formulaLatex": "A = A_0 - 4n_\\alpha, \\qquad Z = Z_0 - 2n_\\alpha + 1\\cdot n_\\beta, \\qquad N = A - Z",
+          "solutionSteps": [
+            "Massa soni faqat α-yemirilishda 4 tadan kamayadi (β da A = 0): A = 238 − 3·4 = 226.",
+            "Zaryad soni α da 2 tadan kamayadi, β⁻ da (−1 ketgani uchun!) 1 tadan ORTADI: Z = 92 − 3·2 + 2·1 = 88 (Radiy ²²⁶₈₈Ra).",
+            "Yangi yadrodagi neytronlar soni: N = A − Z = 226 − 88 = 138 ta."
+          ],
+          "answer": "Z = 88; A = 226; N = 138 ta neytron"
+        },
+        {
+          "title": "2-masala (Milliy sertifikat): Alfa-zarraning bog‘lanish va solishtirma bog‘lanish energiyasi",
+          "problem": "Proton massasi m_p = 1,0073 m.a.b., neytron massasi m_n = 1,0087 m.a.b. va geliy ⁴₂He yadrosi massasi m_He = 4,0015 m.a.b. ga teng. Geliy yadrosining bog‘lanish energiyasi va bitta nuklonga to‘g‘ri keladigan solishtirma bog‘lanish energiyasini toping (1 m.a.b. · c² ≈ 931,5 MeV).",
+          "given": "Z = 2; N = 2; A = 4; m_p = 1,0073; m_n = 1,0087; m_He = 4,0015 m.a.b.",
+          "formulaLatex": "\\Delta m = 2m_p + 2m_n - m_{\\text{He}}, \\qquad E_b = 931{,}5\\cdot\\Delta m, \\qquad \\varepsilon_b = \\frac{E_b}{A}",
+          "solutionSteps": [
+            "Erkin nuklonlar massasi: 2·1,0073 + 2·1,0087 = 2,0146 + 2,0174 = 4,0320 m.a.b.",
+            "Massa defekti: Δm = 4,0320 − 4,0015 = 0,0305 m.a.b.",
+            "Bog‘lanish energiyasi: E_b = 0,0305 · 931,5 ≈ 28,4 MeV; solishtirma bog‘lanish energiyasi: ε_b = 28,4 / 4 = 7,1 MeV/nuklon."
+          ],
+          "answer": "Δm = 0,0305 m.a.b.; E_b ≈ 28,4 MeV; ε_b ≈ 7,1 MeV/nuklon"
+        }
+      ],
+      "visual": {
+        "kind": "quantum",
+        "simKind": "radioactive_decay",
+        "title": "Radioaktiv yadrolar to‘plamining N(t) = N₀ · 2^(−t / T_½) eksponensial yemirilish egri chizig‘i",
+        "caption": "Har bir T_½ davr o‘tganda aktiv yadrolarning teng yarmi qoladi: T_½ da 50%, 2T_½ da 25%, 3T_½ da 12,5%, 4T_½ da 6,25% — qolganlar bo‘shab yo‘q bo‘lib ketmaydi, hosilaviy yadroga aylanadi!",
+        "altText": "Aktiv va yemirilgan yadrolar to‘ri hamda yarim yemirilish davrlari bo‘yicha eksponensial kamayish grafigi",
+        "callouts": [
+          {
+            "symbol": "t = k·T_½ → N₀ / 2^k",
+            "label": "Qolgan aktiv yadrolar soni",
+            "valueHint": "2T_½ o‘tsa hamma yadro yemirilib tugamaydi — ¼ qismi qoladi!"
+          },
+          {
+            "symbol": "ΔN = N₀ − N(t)",
+            "label": "Yemirilgan yadrolar soni",
+            "valueHint": "Savolda «qolgan»mi yoki «yemirilgan»mi — diqqat bilan o‘qing!"
+          },
+          {
+            "symbol": "α, β, γ o‘tuvchanligi",
+            "label": "Himoya qatlamlari farqi",
+            "valueHint": "α — qog‘oz varag‘ida, β — alyuminiyda, γ — qalin qo‘rg‘oshinda tutiladi"
+          }
+        ]
+      },
+      "lab": {
+        "simKind": "radioactive_decay",
+        "title": "Radioaktiv izotop hisoblagichi (Geyger–Myuller) va yarim yemirilish stendi",
+        "goal": "Boshlang‘ich yadrolar soni N₀, yarim yemirilish davri T_½ (soat) va kuzatuv vaqti t (soat) ni boshqarib, qolgan N(t) va yemirilgan ΔN yadrolarni tekshiring.",
+        "formulaLatex": "N(t) = N_0 \\cdot 2^{-\\frac{t}{T_{1/2}}}, \\qquad \\Delta N(t) = N_0\\left(1 - 2^{-\\frac{t}{T_{1/2}}}\\right)",
+        "predictionPrompt": "N₀ = 800 ta radioaktiv yadroning yarim yemirilish davri T_½ = 5 soat ga teng. t = 15 soat o‘tganda nechta yadro YEMIRILMAY QOLADI va nechta yadro YEMIRILGAN bo‘ladi?",
+        "predictionOptions": [
+          "100 ta yadro qoladi (12,5%) va 700 ta yadro yemirilgan bo‘ladi (87,5%)",
+          "10 soatdayoq ikki yarim davr o‘tib, 15 soatda 0 ta yadro qoladi",
+          "267 ta yadro qoladi (800 / 3)",
+          "200 ta yadro qoladi va 600 tasi yemirilgan bo‘ladi"
+        ],
+        "correctPredictionIndex": 0,
+        "predictionExplanation": "15 soat / 5 soat = 3 ta yarim yemirilish davri: 800 → 400 → 200 → 100 ta qoladi (N₀/2³ = 100), yemirilganlari esa ΔN = 800 − 100 = 700 ta!",
+        "instructions": [
+          "N₀ = 800, T_½ = 5 soat ni o‘rnatib, t = 5, 10, 15 va 20 soat nuqtalarida N(t) va ΔN ni jadvalga yozib oling.",
+          "T_½ ni 10 soat ga oshirib, xuddi o‘sha t = 20 soatda endi 50 ta emas, 200 ta yadro qolishini solishtiring."
+        ],
+        "conclusion": "Har bir T_½ vaqt ichida boshlang‘ich N₀ ning yarmi emas, balki O‘SHA PAYTDA QOLGAN aktiv yadrolarning yarmi yemiriladi; shuning uchun jarayon 2^(−t/T_½) darajali qonunga bo‘ysunadi.",
+        "safetyLevel": "virtual_only",
+        "safetyNote": "Ionlashtiruvchi radioaktiv manbalar bilan ishlash faqat maxsus litsenziyalangan va dozimetrik nazorat ostidagi yadro fizikasi laboratoriyalarida amalga oshiriladi!"
+      },
+      "graphAnalysis": "N(t) = N₀·2^(−t/T_½) grafigi ordinata o‘qini N₀ da kesib o‘tuvchi silliq kamayuvchi eksponentadir; uning ustida teng Δt = T_½ qadamlar olinsa, ordinata qiymatlari arifmetik emas, geometrik progressiya (N₀, N₀/2, N₀/4, N₀/8, ...) bo‘yicha ikki barobardan qisqarib boradi.",
+      "practicalActivity": {
+        "title": "Tangalar yordamida radioaktiv yemirilishning ehtimollik modelini o‘tkazish",
+        "goal": "N₀ = 64 yoki 32 ta tanga (yoki virtual simulyatsiya) orqali statistik yarim yemirilish qonunini xavfsiz modellashtirish.",
+        "safetyLevel": "safe_home",
+        "safetyRules": [
+          "Tangalarni tekis stol yoki quti ichida tashlang; kichik yoshdagi bolalar yutib yubormasligiga e’tibor bering."
+        ],
+        "measuredQuantities": [
+          "Qadam raqami k (yarim davrlar soni)",
+          "Har tashlashda «raqam» tushib o‘yindan chiqqan («yemirilgan») va qolgan tangalar soni N_k"
+        ],
+        "steps": [
+          "32 ta tangani qutichada silkitib stolga yoying: «gerb» tushganlarini «yemirilgan» deb ajratib olib qo‘ying va qolgan N₁ tangani sanang.",
+          "Qolgan tangalar bilan tajribani 4–5 qadam takrorlab, N_k nuqtalarni nazariy 32, 16, 8, 4, 2, 1 egri chizig‘i bilan taqqoslang!"
+        ],
+        "expectedOutcome": "Har bir tanga qachon «gerb» tushishi tasodifiy bo‘lsa-da, ko‘p tangalar ansambli hayratlanarli darajada N_k ≈ 32 / 2^k qonuniga yaqin tushadi!"
+      },
+      "commonMistakes": [
+        "«Yarim yemirilish davri 5 kun bo‘lsa, 10 kunda yadrolarning hammasi (50% + 50% = 100%) yemiriladi» deb o‘ylash — 2-besh kunlikda qolgan 50% ning yarmi (25%) yemiriladi va 25% qoladi!",
+        "Masalada NECHTA YADRO YEMIRILDI (ΔN) deb so‘ralganda qolgan yadrolar sonini (N = N₀·2^(−t/T)) javob qilib belgilab qo‘yish — yemirilgani ΔN = N₀ − N ga teng!",
+        "Elektronli β⁻-yemirilishda elektron chiqib ketgani uchun «Z bittaga kamayadi» deb adashish — elektron manfiy (−1) zaryad olib ketgani uchun zaryad saqlanish qonuniga ko‘ra yadro zaryadi Z BITTAGA ORTADI (Z → Z + 1)!"
+      ],
+      "flashcards": [
+        {
+          "id": "fc_phys_08_03_01",
+          "front": "Alfa (α) va elektronli beta (β⁻) yemirilishlarda Soddi siljish qoidalari qanday?",
+          "backUz": "α-yemirilishda (⁴₂He chiqadi): massa soni A → A − 4, tartib raqami Z → Z − 2. β⁻-yemirilishda (⁰₋₁e chiqadi): massa soni A o‘zgarmaydi, tartib raqami Z → Z + 1 (1 ga ORTADI!).",
+          "backRu": "При α-распаде: A → A − 4, Z → Z − 2. При β⁻-распаде: A не меняется, Z → Z + 1 (возрастает на 1!).",
+          "example": "γ-nurlanishda esa A ham, Z ham o‘zgarmaydi.",
+          "exampleUz": "Har qanday yadro reaksiyasida chap va o‘ng tomonda ∑A va ∑Z teng bo‘lishi shart!",
+          "exampleRu": "В любой ядерной реакции сохраняются суммы ∑A и ∑Z!"
+        },
+        {
+          "id": "fc_phys_08_03_02",
+          "front": "Yadroning massa defekti Δm, to‘la bog‘lanish energiyasi E_b va solishtirma bog‘lanish energiyasi ε_b qanday hisoblanadi?",
+          "backUz": "Δm = Z·m_p + (A − Z)·m_n − m_yadro. Bog‘lanish energiyasi: E_b = Δm·c² ≈ 931,5 · Δm(m.a.b.) [MeV]. Solishtirma bog‘lanish energiyasi: ε_b = E_b / A [MeV/nuklon].",
+          "backRu": "Δm = Z·m_p + (A − Z)·m_n − m_я. Энергия связи E_св ≈ 931,5 · Δm(а.е.м.) [МэВ], удельная: ε_св = E_св / A.",
+          "example": "Neytral atomlar massasi berilsa ham elektronlar massasi qisqarib ketib: Δm = Z·m(¹₁H) + (A−Z)·m_n − m_atom!",
+          "exampleUz": "Atom massasi berilgan masalalarda elektronlarni ayirib o‘tirish shart emas — Z ta elektron o‘z-o‘zidan qisqaradi!",
+          "exampleRu": "При использовании масс нейтральных атомов массы Z электронов сокращаются автоматически!"
+        },
+        {
+          "id": "fc_phys_08_03_03",
+          "front": "Radioaktiv yemirilishda t vaqtdan keyin QOLGAN (N) va YEMIRILGAN (ΔN) yadrolar qanday topiladi?",
+          "backUz": "Qolgan yadrolar: N(t) = N₀ · 2^(−t / T_½). Yemirilgan yadrolar: ΔN(t) = N₀ − N(t) = N₀ · (1 − 2^(−t / T_½)).",
+          "backRu": "Нераспавшиеся (оставшиеся): N(t) = N₀ · 2^(−t / T_½). Распавшиеся: ΔN(t) = N₀ − N(t).",
+          "example": "t = 3·T_½ da N = N₀ / 8 (12,5%) qoladi, ΔN = 7/8 · N₀ (87,5%) yemirilgan bo‘ladi!",
+          "exampleUz": "Savol oxiridagi bitta so‘z («qoldi» vs «yemirildi») javobni belgilaydi!",
+          "exampleRu": "Внимательно читайте вопрос: «осталось» или «распалось»!"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "q_phys_08_03_01",
+          "tier": "beginner",
+          "difficulty": "easy",
+          "prompt": "Uran izotopi ²³⁵₉₂U atom yadrosi tarkibida nechta proton (Z) va nechta neytron (N) bor?",
+          "options": [
+            "92 ta proton va 143 ta neytron",
+            "92 ta proton va 235 ta neytron",
+            "143 ta proton va 92 ta neytron",
+            "235 ta proton va 92 ta neytron"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Pastki indeks protonlar soni Z = 92, yuqori indeks jami nuklonlar A = 235. Neytronlar soni N = A − Z = 235 − 92 = 143 ta.",
+            "235 — neytronlar emas, proton va neytronlar yig‘indisi (nuklonlar soni).",
+            "Proton va neytron sonlari o‘rni almashtirib yuborilgan.",
+            "Yuqori indeks protonlar sonini bildirmaydi."
+          ]
+        },
+        {
+          "id": "q_phys_08_03_02",
+          "tier": "intermediate",
+          "difficulty": "medium",
+          "prompt": "Yarim yemirilish davri T_½ = 5 kun bo‘lgan radioaktiv preparatdagi dastlabki atom yadrolarining necha foizi t = 15 kun o‘tgach YEMIRILMASDAN qoladi?",
+          "options": [
+            "12,5 %",
+            "87,5 %",
+            "25,0 %",
+            "33,3 %"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Yarim davrlar soni k = 15 / 5 = 3. Qolgan ulush N / N₀ = 2⁻³ = 1/8 = 0,125 = 12,5%.",
+            "87,5% = 7/8 — bu yemirilmay qolgan emas, balki YEMIRILGAN yadrolar ulushi.",
+            "25,0% = 1/4 ikkita yarim davrga (10 kunga) mos keladi.",
+            "33,3% = 1/3 darajali 1/2³ qonun o‘rniga 3 ga bo‘lishdan chiqadi."
+          ]
+        },
+        {
+          "id": "q_phys_08_03_03",
+          "tier": "advanced",
+          "difficulty": "medium",
+          "prompt": "Toriy ²³²₉₀Th yadrosi ketma-ket 4 marta α-yemirilish va 2 marta elektronli β⁻-yemirilishga uchragandan so‘ng hosil bo‘lgan yadroning tartib raqami Z va massa soni A ni toping.",
+          "options": [
+            "Z = 84 ; A = 216",
+            "Z = 80 ; A = 216",
+            "Z = 84 ; A = 214",
+            "Z = 82 ; A = 216"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "A = 232 − 4·4 − 2·0 = 216. Z = 90 − 4·2 − 2·(−1) = 90 − 8 + 2 = 84 (Poloniy ²¹⁶₈₄Po).",
+            "Z = 80 β⁻-yemirilishda Z ni 1 ga oshirish o‘rniga kamaytirishdan (90 − 8 − 2) chiqadi.",
+            "β⁻-yemirilishda massa soni A kamaymaydi (A = 216 bo‘lib qoladi).",
+            "Z = 82 β⁻-yemirilishdagi zaryad o‘zgarishini hisobga olmaslikdan chiqadi."
+          ]
+        },
+        {
+          "id": "q_phys_08_03_04",
+          "tier": "national_certificate",
+          "difficulty": "hard",
+          "prompt": "Litiy ⁷₃Li yadrosining massa defekti Δm = 0,042 m.a.b. ga teng. Ushbu yadroning bitta nuklonga to‘g‘ri keladigan SOLISHTIRMA bog‘lanish energiyasini toping (1 m.a.b. · c² = 930 MeV deb olinsin).",
+          "options": [
+            "5,58 MeV/nuklon",
+            "39,06 MeV/nuklon",
+            "13,02 MeV/nuklon",
+            "9,77 MeV/nuklon"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "To‘la bog‘lanish energiyasi E_b = 0,042 · 930 = 39,06 MeV. Litiy yadrosida A = 7 ta nuklon borligi uchun solishtirma bog‘lanish energiyasi ε_b = 39,06 / 7 = 5,58 MeV/nuklon!",
+            "39,06 MeV — bu butun yadroning TO‘LA bog‘lanish energiyasi, uni A = 7 ga bo‘lish kerak.",
+            "13,02 = 39,06 / 3 — nuklonlar soni A = 7 o‘rniga protonlar soni Z = 3 ga bo‘lingan!",
+            "9,77 = 39,06 / 4 — neytronlar soni N = 4 ga bo‘lingan!"
+          ]
+        },
+        {
+          "id": "q_phys_08_03_05",
+          "tier": "aplus_challenge",
+          "difficulty": "hard",
+          "prompt": "Boshlang‘ich massasi m₀ = 160 mg bo‘lgan sof radioaktiv izotopning yarim yemirilish davri T_½ = 3 soat ga teng. Boshlang‘ich paytdan t = 12 soat o‘tganda ushbu izotopning NECHA MILLIGRAMMI radioaktiv yemirilishga uchragan bo‘ladi?",
+          "options": [
+            "150 mg",
+            "10 mg",
+            "120 mg",
+            "40 mg"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "k = 12 / 3 = 4 ta yarim davr o‘tadi. Yemirilmay QOLGAN massa m = 160 / 2⁴ = 160 / 16 = 10 mg. Savolda YEMIRILGAN massa so‘ralgani uchun: Δm = m₀ − m = 160 − 10 = 150 mg!",
+            "10 mg — bu t = 12 soatdan keyin yemirilmay QOLGAN izotop massasi!",
+            "120 mg = 160 − 40 — faqat 2 ta yarim davr (6 soat) uchun yemirilgan massa.",
+            "40 mg = 160 / 4 — darajali 2⁴ = 16 o‘rniga 4 ga bo‘lingandagi qoldiq."
+          ]
+        }
+      ],
+      "reinforcement": {
+        "id": "q_phys_08_03_reinf",
+        "tier": "beginner",
+        "difficulty": "easy",
+        "prompt": "1932-yilda Jeyms Chedvik o‘tkazgan mashhur yadro reaksiyasidagi noma’lum X zarrachani toping: ⁹₄Be + ⁴₂He → ¹²₆C + X",
+        "options": [
+          "¹₀n (neytron)",
+          "¹₁p (proton)",
+          "⁰₋₁e (elektron)",
+          "²₁H (deytron)"
+        ],
+        "correctIndex": 0,
+        "explanations": [
+          "Massa soni saqlanishidan A_X = 9 + 4 − 12 = 1; zaryad saqlanishidan Z_X = 4 + 2 − 6 = 0. Zaryadsiz 1 nuklonli zarra — neytron (¹₀n)!",
+          "Protonda Z = 1 bo‘lib, o‘ng tomonda zaryad 6 + 1 = 7 ≠ 6 bo‘lib qolardi.",
+          "Elektronda A = 0 va Z = −1 bo‘lib, ikkala qonun ham buzilardi.",
+          "Deytronda A = 2 va Z = 1."
+        ]
+      },
+      "summary": [
+        "Yadrodagi proton va neytronlarni kuchli yadroviy o‘zaro ta’sir bog‘lab turadi; bog‘lanish energiyasi massa defektidan E_b = 931,5·Δm(m.a.b.) MeV orqali topiladi.",
+        "Yadro reaksiyalari va α, β, γ yemirilishlarda massa soni A va zaryad soni Z saqlanadi; aktiv yadrolar soni N(t) = N₀·2^(−t/T_½) qonuni bilan kamayadi."
+      ],
+      "nextStepBridge": "Yadroning ulkan bog‘lanish energiyasini insoniyat qanday qilib elektr stansiyalarida bo‘ysundirdi va Quyosh ichida qanday sintez reaksiyasi yonmoqda? Yakuniy darsda uran zanjir reaksiyasi, yadro reaktori, termoyadro sintezi va elementar zarralarni o‘rganamiz!",
+      "provenance": [
+        "UZBMB Fizika fanidan Milliy sertifikat spetsifikatsiyasi (Yadro fizikasi: yadro tarkibi, bog‘lanish energiyasi, radioaktivlik va yadro reaksiyalari)",
+        "OpenStax University Physics Volume 3, Chapter 10: Nuclear Physics (CC BY 4.0)"
+      ]
+    },
+    {
+      "id": "lesson_phys_08_04",
+      "title": "Yadro reaksiyalari, uran bo‘linishi va zanjir reaksiyasi, termoyadro sintezi hamda elementar zarralar",
+      "description": "Yadro reaksiyalarining saqlanish qonunlari va energetik chiqishi Q = Δm·931,5 MeV, ²³⁵U bo‘linishi va zanjir reaksiyasi (k, kritik massa, yadro reaktori), termoyadro sintezi hamda antizarralar annigilyatsiyasi.",
+      "estimatedMinutes": 18,
+      "prerequisites": [
+        "lesson_phys_08_03"
+      ],
+      "nextLessonId": null,
+      "priorKnowledge": [
+        "Yadro massa defekti Δm va solishtirma bog‘lanish energiyasi E_bog‘ / A egri chizig‘i (lesson_phys_08_03)",
+        "Relyativistik massa-energiya ekvivalentligi E = m·c² va impuls saqlanishi (lesson_phys_07_02)"
+      ],
+      "objectives": [
+        "Yadro reaksiyalarida zaryad soni Z va massa soni A saqlanishidan noma’lum zarra/yadroni hamda reaksiya energetik chiqishi Q = (∑m_bosh − ∑m_oxir)·931,5 MeV ni topadi.",
+        "Uran-235 bo‘linishining zanjir reaksiyasi, neytron ko‘payish koeffitsiyenti k (k < 1, k = 1, k > 1), kritik massa hamda yadro reaktoridagi sekinlatkich va boshqaruv sterjenlari vazifasini tushuntiradi.",
+        "Yengil yadrolarning termoyadro sintezi (D + T → ⁴He + n + 17,6 MeV) hamda elementar zarralar va zarra-antizarra (e⁻ + e⁺ → 2γ) annigilyatsiyasini tahlil qiladi."
+      ],
+      "phenomenon": "Atigi 1 gramm uran-235 yadrolari to‘liq bo‘linganda ajraladigan energiya 2,8 tonna toshko‘mir yongandagi energiyaga teng; 1 gramm vodorod izotoplari geliiga termoyadro sintezida birikganda esa bundan ham 4 barobar ko‘p energiya chiqadi — Quyoshimiz 4,6 milliard yildan beri aynan shu yadroviy «o‘choq» hisobiga porlab turibdi! Qanday qilib ham og‘ir yadroni bo‘lishdan, ham yengil yadrolarni qo‘shishdan energiya olish mumkin?",
+      "explanation": [
+        "**1. Yadro reaksiyalari va energetik chiqish $Q$:** Yadro boshqa yadro yoki elementar zarra ($p, n, \\alpha, \\gamma$) bilan to‘qnashib o‘zgarishi **yadro reaksiyasi** deyiladi (birinchi sun’iy reaksiyani 1919-yilda Rezerford amalga oshirgan: $^{14}_7\\text{N} + {}^4_2\\text{He} \\to {}^{17}_8\\text{O} + {}^1_1\\text{p}$). Har qanday yadro reaksiyasida **elektr zaryadi soni** ($\\sum Z_{\\text{chap}} = \\sum Z_{\\text{o‘ng}}$), **nuklonlar (massa) soni** ($\\sum A_{\\text{chap}} = \\sum A_{\\text{o‘ng}}$), to‘la energiya va impuls saqlanadi! Reaksiyaning **energetik chiqishi**: $Q = \\left(\\sum m_{\\text{bosh}} - \\sum m_{\\text{oxir}}\\right) \\cdot 931{,}5\\text{ MeV}$ (massalar $\\text{m.a.b.}$ da). Agar $Q > 0$ bo‘lsa (mahsulotlar tinchlik massasi kichik, bog‘lanish energiyasi esa KATTA!), energiya ajralib chiqadi (**ekzotermik**); $Q < 0$ bo‘lsa, energiya yutiladi (**endotermik**). Sirning kaliti — solishtirma bog‘lanish energiyasi $E_{\\text{bog‘}}/A$ grafigining o‘rta yadrolarda (temir $^{56}\\text{Fe}$ atrofida $\\approx 8{,}8\\text{ MeV/nuklon}$) maksimumga egaligida: ham juda og‘ir yadrolar o‘rtaga qarab bo‘linganda, ham juda yengil yadrolar o‘rtaga qarab birikganda $E_{\\text{bog‘}}/A$ **ortadi** va farq energiya bo‘lib ajraladi!",
+        "**2. Uranning bo‘linishi, zanjir reaksiyasi va yadro reaktori:** 1938-yilda Gan va Shtrassman sekin (termik) neytron yutgan $^{235}_{92}\\text{U}$ yadrosi ikki o‘rta bo‘lakka bo‘linib, yana $2\\text{–}3$ ta yangi neytron va $\\approx 200\\text{ MeV}$ energiya ($\\sim 168\\text{ MeV}$ bo‘laklar kinetik energiyasi!) ajratishini kashf etdilar: $^{235}_{92}\\text{U} + {}^1_0\\text{n} \\to {}^{141}_{56}\\text{Ba} + {}^{92}_{36}\\text{Kr} + 3\\,{}^1_0\\text{n} + 200\\text{ MeV}$. Ajralgan neytronlar qo‘shni uran yadrolarini bo‘lishi **zanjir reaksiyasi**ni hosil qiladi. Bitta avlod neytronlar sonining oldingi avlod neytronlar soniga nisbati **neytronlarning ko‘payish koeffitsiyenti** $k$ deyiladi: $k < 1$ da reaksiya so‘nadi; **$k = 1$** da statsionar boshqariluvchi rejim (**yadro reaktori**!); $k > 1$ da esa ko‘chkisimon portlash yuz beradi. Zanjir reaksiyasi o‘z-o‘zidan davom etadigan eng kichik bo‘linuvchi modda massasi **kritik massa** deyiladi (shar shaklidagi sof $^{235}\\text{U}$ uchun $\\sim 50\\text{ kg}$, neytron qaytaruvchi qobiq bilan $\\sim 15\\text{ kg}$). **Yadro reaktorida:** 1) **Sekinlatkich** (og‘ir suv $\\text{D}_2\\text{O}$, oddiy suv yoki grafit) — tez neytronlarni elastik to‘qnashuvlar orqali $^{235}\\text{U}$ oson tutadigan sekin (termik) neytronlarga aylantiradi; 2) **Boshqaruv sterjenlari** (**bor** yoki **kadmiy**) — ortiqcha neytronlarni kuchli yutib $k = 1{,}00$ barqarorlikni ushlab turadi!",
+        "**3. Termoyadro sintezi va elementar zarralar:** Yengil yadrolarning o‘ta yuqori haroratda ($T \\sim 10^7\\text{–}10^8\\text{ K}$ plazmada — Kulon itarish to‘sig‘ini yengib yadro kuchlari masofasigacha yaqinlashish uchun!) birikib og‘irroq yadro hosil qilishi **termoyadro reaksiyasi** deyiladi. Eng istiqbolli deyteriy–tritiy sintezi: $^2_1\\text{H} + {}^3_1\\text{H} \\to {}^4_2\\text{He} + {}^1_0\\text{n} + 17{,}6\\text{ MeV}$ (impuls saqlanishiga ko‘ra yengil neytron energiyaning $4/5$ qismini — $14{,}1\\text{ MeV}$, $\\alpha$-zarra esa $1/5$ qismini — $3{,}5\\text{ MeV}$ oladi; har bir nuklonga $17{,}6 / 5 \\approx 3{,}5\\text{ MeV}$ to‘g‘ri keladi — urandagi $200/235 \\approx 0{,}85\\text{ MeV/nuklon}$ dan $4$ marta samarali!). **Elementar zarralar** olamida har bir zarraning massasi aynan o‘ziga teng, elektr zaryadi qarama-qarshi bo‘lgan **antizarrasi** bor: elektron $e^-$ va **pozitron** $e^+$ ($m_e = 0{,}511\\text{ MeV}/c^2$). Zarra va antizarra uchrashganda **annigilyatsiya** yuz berib gamma-fotonlarga aylanadi: $e^- + e^+ \\to 2\\gamma$ (har bir $\\gamma$-kvant kamida $0{,}511\\text{ MeV}$ energiyali!); og‘ir yadro maydonida esa energiyasi $E_\\gamma \\ge 2m_e c^2 = 1{,}022\\text{ MeV}$ bo‘lgan $\\gamma$-kvant **juftlik tug‘ilishi** ($gamma \\to e^- + e^+$) ni amalga oshira oladi. Proton ($uud$) va neytronlar ($udd$) esa yanada fundamental **kvarklardan** tashkil topgan adronlardir."
+      ],
+      "lawOriginAndLimits": "Yadro reaksiyalarida nuklonlar soni $A$ saqlanadi, ammo zarralarning tinchlik massalari yig‘indisi SAQLANMAYDI ($\\Delta m = -Q/c^2 \\ne 0$): aynan tinchlik massasining kamayishi kinetik va gamma-nurlanish energiyasiga aylanadi (to‘la relyativistik energiya $E = E_0 + E_k$ esa qat’iy saqlanadi!). Erkin makonda bitta foton $\\gamma \\to e^- + e^+$ juftligiga aylana olmaydi, chunki bir vaqtda energiya va impuls saqlanishi uchun ortiqcha impulsni o‘ziga oladigan uchinchi zarra (atom yadrosi) ishtirok etishi shart!",
+      "terms": [
+        {
+          "term": "Reaksiya energetik chiqishi",
+          "symbol": "Q = (m_bosh − m_oxir)·931,5 MeV",
+          "siUnit": "MeV (J)",
+          "meaning": "Yadro reaksiyasida ajralib chiqadigan (Q > 0) yoki yutiladigan (Q < 0) energiya.",
+          "en": "Nuclear reaction Q-value",
+          "ru": "Энергетический выход ядерной реакции"
+        },
+        {
+          "term": "Neytron ko‘payish koeffitsiyenti va kritik massa",
+          "symbol": "k = N_(i+1) / N_i ; m_kr",
+          "siUnit": "—, kg",
+          "meaning": "Ketma-ket bo‘linish avlodlaridagi neytronlar nisbati (reaktorda k = 1) hamda zanjir reaksiyasi uchun minimal massa.",
+          "en": "Neutron multiplication factor & critical mass",
+          "ru": "Коэффициент размножения нейтронов и критическая масса"
+        },
+        {
+          "term": "Termoyadro sintezi",
+          "symbol": "²H + ³H → ⁴He + n + 17,6 MeV",
+          "siUnit": "MeV",
+          "meaning": "O‘ta yuqori haroratda (~10⁸ K) Kulon to‘sig‘ini yengib yengil yadrolarning og‘irroq yadroga birikish reaksiyasi.",
+          "en": "Thermonuclear fusion",
+          "ru": "Термоядерный синтез"
+        },
+        {
+          "term": "Annigilyatsiya va pozitron",
+          "symbol": "e⁻ + e⁺ → 2γ (2×0,511 MeV)",
+          "siUnit": "MeV",
+          "meaning": "Elektron va uning antizarrasi — pozitron to‘qnashib butun tinchlik energiyasining gamma-fotonlarga aylanishi.",
+          "en": "Electron-positron annihilation",
+          "ru": "Аннигиляция электрона и позитрона"
+        }
+      ],
+      "formula": {
+        "latex": "Q = \\Delta m \\cdot 931{,}5\\text{ MeV}, \\quad N(n) = N_0 \\cdot k^n, \\quad {}^2_1\\text{H} + {}^3_1\\text{H} \\to {}^4_2\\text{He} + {}^1_0\\text{n} + 17{,}6\\text{ MeV}, \\quad E_{\\gamma,\\min}(\\text{juft}) = 2m_e c^2 = 1{,}022\\text{ MeV}",
+        "description": "Yadro reaksiyasi energetik chiqishi, zanjir reaksiyasi neytronlar ko‘payishi, D-T termoyadro sintezi va elektron-pozitron juftlik chegarasi.",
+        "variables": [
+          {
+            "symbol": "1 bo‘linish (²³⁵U) ≈ 200 MeV",
+            "meaning": "SI tizimida E₁ = 200·10⁶ · 1,6·10⁻¹⁹ = 3,2·10⁻¹¹ J energiya!"
+          },
+          {
+            "symbol": "Sekinlatkich (D₂O, H₂O, grafit)",
+            "meaning": "Tez neytronlar kinetik energiyasini pasaytiradi; Boshqaruv sterjeni (B, Cd) neytronlarni yutadi!"
+          },
+          {
+            "symbol": "m_e·c² = 0,511 MeV",
+            "meaning": "Elektron (va pozitron) ning tinchlik energiyasi"
+          }
+        ]
+      },
+      "workedExamples": [
+        {
+          "title": "1-masala (Standart): Atom elektr stansiyasi (AES) reaktorining kunlik uran sarfi",
+          "problem": "Elektr quvvati P_el = 960 MW va FIKi η = 30 % bo‘lgan yadro reaktori bir kecha-kunduzda (t = 24 soat = 86 400 s) qancha massa sof uran-235 (M = 235 g/mol) sarflaydi? Bitta ²³⁵U yadrosi bo‘linganda E₁ = 200 MeV = 3,2·10⁻¹¹ J issiqlik ajraladi (N_A = 6·10²³ mol⁻¹).",
+          "given": "P_el = 9,6·10⁸ W; η = 0,30; t = 8,64·10⁴ s; E₁ = 3,2·10⁻¹¹ J; M = 0,235 kg/mol",
+          "formulaLatex": "P_{\\text{iss}} = \\frac{P_{\\text{el}}}{\\eta}, \\qquad E_{\\text{jami}} = P_{\\text{iss}} \\cdot t = N \\cdot E_1 = \\frac{m}{M} N_A E_1",
+          "solutionSteps": [
+            "Reaktorning to‘la issiqlik quvvati: P_iss = 9,6·10⁸ / 0,30 = 3,2·10⁹ W (3,2 GW).",
+            "1 sutkada bo‘lingan yadrolar soni: N = (P_iss · t) / E₁ = (3,2·10⁹ · 8,64·10⁴) / (3,2·10⁻¹¹) = 8,64·10²⁴ ta yadro.",
+            "Sarflangan uran massasi: m = (N / N_A) · M = (8,64·10²⁴ / 6·10²³) · 235 g = 14,4 mol · 235 g/mol = 3384 g ≈ 3,38 kg (ko‘mir stansiyasi xuddi shu energiya uchun bir kunda ~9500 tonna ko‘mir yoqadi!)."
+          ],
+          "answer": "m = 3,384 kg uran-235"
+        },
+        {
+          "title": "2-masala (Milliy sertifikat): Deyteriy–tritiy termoyadro sintezining energetik chiqishi",
+          "problem": "²₁H + ³₁H → ⁴₂He + ¹₀n termoyadro reaksiyasida yadrolarning tinchlik massalari: m(²H) = 2,0141 m.a.b., m(³H) = 3,0160 m.a.b., m(⁴He) = 4,0026 m.a.b. va m(n) = 1,0087 m.a.b. ga teng. Bitta sintez aktida ajraladigan energiya Q ni hamda tinch holatdan boshlangan reaksiyada neytron oladigan kinetik energiyani toping (1 m.a.b.·c² ≈ 931,5 MeV).",
+          "given": "m₁ + m₂ = 2,0141 + 3,0160 = 5,0301 m.a.b.; m₃ + m₄ = 4,0026 + 1,0087 = 5,0113 m.a.b.",
+          "formulaLatex": "Q = (m_1 + m_2 - m_3 - m_4)\\cdot 931{,}5\\text{ MeV}, \\qquad E_{k,n} = \\frac{A_{\\alpha}}{A_{\\alpha} + A_n} Q",
+          "solutionSteps": [
+            "Massa kamayishi: Δm = 5,0301 − 5,0113 = 0,0188 m.a.b. > 0 (ekzotermik reaksiya).",
+            "Ajralgan jami energiya: Q = 0,0188 · 931,5 MeV ≈ 17,51 MeV (standart qiymat ≈ 17,6 MeV).",
+            "Impuls saqlanishidan p_n = p_α ⇒ E_k = p²/(2m) massaga TESKARI proporsional (m_α : m_n ≈ 4 : 1): E_k,n = (4 / 5) · 17,5 MeV = 14,0 MeV, α-zarra esa 3,5 MeV oladi!"
+          ],
+          "answer": "Q ≈ 17,5 MeV; E_k(neytron) ≈ 14,0 MeV"
+        }
+      ],
+      "visual": {
+        "kind": "quantum",
+        "simKind": "nuclear_fission_fusion",
+        "title": "Yadro reaktorining faol zonasi: uran-235 yoqilg‘isi, sekinlatkich va bor-kadmiy boshqaruv sterjenlari",
+        "caption": "Boshqaruv sterjenlari 50% holatda ortiqcha neytronlarni yutib k = 1,00 statsionar quvvatni ushlab turadi; ko‘tarilsa k > 1 ko‘chkisimon o‘sadi, to‘liq tushirilsa k < 1 bo‘lib reaktor to‘xtaydi.",
+        "altText": "Uran yoqilg‘i tayoqchalari orasiga tushiriluvchi bor-kadmiy boshqaruv sterjenlari va neytron ko‘payish grafigi",
+        "callouts": [
+          {
+            "symbol": "k = 1,00 (statsionar)",
+            "label": "AES yadro reaktorining normal ish rejimi",
+            "valueHint": "Bor/kadmiy sterjenlari k ni boshqaradi"
+          },
+          {
+            "symbol": "Q > 0 ⇔ E_bog‘ ↑",
+            "label": "Mahsulotlar mustahkamroq bog‘lansa energiya chiqadi!",
+            "valueHint": "Ham ²³⁵U bo‘linishi, ham D+T sintezi"
+          },
+          {
+            "symbol": "e⁻ + e⁺ → 2γ",
+            "label": "Zarra-antizarra annigilyatsiyasi",
+            "valueHint": "Har bir foton E_γ ≥ 0,511 MeV"
+          }
+        ]
+      },
+      "lab": {
+        "simKind": "nuclear_fission_fusion",
+        "title": "Yadro reaktori boshqaruv pulti va zanjir reaksiyasi virtual laboratoriyasi",
+        "goal": "Bor-kadmiy boshqaruv sterjenlari tushirilishi u (%), uran-235 massasi m va avlodlar soni n ni o‘zgartirib, N(n) = N₀·kⁿ zanjir reaksiyasi dinamikasini tekshiring.",
+        "formulaLatex": "k = 1{,}30 - 0{,}60\\frac{u}{100}, \\qquad N(n) = N_0 \\cdot k^n, \\qquad E = \\frac{m}{235} N_A \\cdot E_1",
+        "predictionPrompt": "Dastlab boshqaruv sterjenlari u = 50% holatda (k = 1,00) N₀ = 100 ta neytron 6-avlodda ham N₆ = 100 ta bo‘lib barqaror ishlab turibdi. Agar sterjenlar to‘liq yuqoriga ko‘tarib olinsa (u = 0%, k = 1,30), n = 6 avloddan keyin neytronlar soni nechtaga yetadi?",
+        "predictionOptions": [
+          "Eksponensial ko‘chkisimon o‘sib N₆ = 100 · 1,30⁶ ≈ 483 ta neytronga yetadi (superkritik rejim!)",
+          "Chiziqli o‘sib 100 + 6·30 = 280 ta bo‘ladi",
+          "130 ta bo‘lib o‘zgarmay qoladi",
+          "Sterjenlar chiqarilganda reaksiya so‘nib 12 taga tushadi"
+        ],
+        "correctPredictionIndex": 0,
+        "predictionExplanation": "Zanjir reaksiyasida har bir avlod oldingi avlodni k marta ko‘paytiradi (geometrik progressiya): N₆ = 100 · 1,30⁶ = 100 · 4,8268 ≈ 483 ta! Sterjenlar 100% tushirilsagina (k = 0,70) N₆ ≈ 12 taga tushib so‘nadi.",
+        "instructions": [
+          "u = 50% (k = 1,00 statsionar), u = 0% (k = 1,30 superkritik o‘sish) va u = 100% (k = 0,70 avariyaviy to‘xtatish) rejimlarida 6-avlod neytronlar sonini jadvalga yozing.",
+          "m = 2,35 g uran-235 (0,01 mol) to‘liq bo‘linganda E = 192,0 GJ (6,4 tonna ko‘mir ekvivalenti!) energiya chiqishini tekshiring."
+        ],
+        "conclusion": "Boshqariluvchi zanjir reaksiyasining yagona siri neytron ko‘payish koeffitsiyentini aynan k = 1,00 nuqtada ushlab turishdir; uran va termoyadro yoqilg‘isining energiya zichligi kimyoviy yoqilg‘idan millionlab marta yuqori.",
+        "safetyLevel": "virtual_only",
+        "safetyNote": "Bo‘linuvchi yadroviy materiallar va ionlovchi nurlanish manbalari xalqaro MAGATE (IAEA) nazoratidagi maxsus biologik himoyalangan obyektlarda saqlanadi."
+      },
+      "graphAnalysis": "N(n) = N₀·kⁿ grafigida k = 1,00 to‘g‘ri gorizontal chiziqni (barqaror reaktor quvvatini), k > 1 yuqoriga tik egiluvchi eksponentani, k < 1 esa nolga intiluvchi so‘nish egri chizig‘ini hosil qiladi.",
+      "practicalActivity": {
+        "title": "Quyosh doimiysi asosida Quyoshdagi termoyadro sintezi massa sarfini baholash (Analitik)",
+        "goal": "Quyoshning nurlanish quvvati P_☉ ≈ 3,8·10²⁶ W dan Eynshteyn Δm = E/c² orqali har soniyada energiyaga aylanayotgan massani hisoblash.",
+        "safetyLevel": "virtual_only",
+        "safetyRules": [
+          "Analitik astrofizik hisoblash mashqi — Quyoshga hech qachon optik asbob yoki oddiy ko‘z bilan tik qaramang!"
+        ],
+        "measuredQuantities": [
+          "Quyosh to‘la nurlanish quvvati P_☉ ≈ 3,8·10²⁶ J/s",
+          "1 soniyadagi nurlanish massa ekvivalenti Δm/Δt = P_☉ / c² (kg/s)"
+        ],
+        "steps": [
+          "Δm / Δt = (3,8·10²⁶ J/s) / (3·10⁸ m/s)² = 3,8·10²⁶ / (9·10¹⁶) ni hisoblang.",
+          "Olingan ~4,2·10⁹ kg/s (soniyasiga 4,2 million tonna!) qiymatni Quyoshning umumiy massasi M_☉ = 2·10³⁰ kg bilan solishtiring."
+        ],
+        "expectedOutcome": "Quyosh soniyasiga 4,2 mln tonna tinchlik massasini yorug‘lik energiyasiga aylantirsa ham, 10 milliard yilda o‘z massasining 0,1% idan kamrog‘ini yo‘qotadi!"
+      },
+      "commonMistakes": [
+        "Yadro reaktorida sekinlatkich (grafit, og‘ir suv) va boshqaruv sterjenlari (bor, kadmiy) vazifasini adashtirib yuborish — sekinlatkich neytronni YUTMAYDI, faqat tezligini pasaytirib ²³⁵U bo‘linish ehtimolini OSHIRADI; bor va kadmiy sterjenlari esa neytronlarni YUTIB reaksiyani sekinlatadi/to‘xtatadi!",
+        "«Ekzotermik (energiya ajraladigan) yadro reaksiyasida hosil bo‘lgan yadrolarning solishtirma bog‘lanish energiyasi kamayadi» deb o‘ylash — aksincha, energiya ajralganda tinchlik massasi KAMAYADI, yadrolarning bog‘lanish energiyasi esa ORTADI (Q = E_bog‘,oxir − E_bog‘,bosh > 0)!",
+        "Elektron va pozitron annigilyatsiyasida «bitta foton hosil bo‘ladi» deb yozish — tinch turgan e⁻ + e⁺ tizimining impulsi nol bo‘lgani uchun impuls saqlanish qonuniga ko‘ra qarama-qarshi yo‘nalgan KAMIDA IKKITA γ-kvant (e⁻ + e⁺ → 2γ) uchib chiqishi shart!"
+      ],
+      "flashcards": [
+        {
+          "id": "fc_phys_08_04_01",
+          "front": "Yadro reaktorida sekinlatkich (grafit, D₂O, H₂O) va boshqaruv sterjenlari (bor, kadmiy) qanday vazifani bajaradi?",
+          "backUz": "Sekinlatkich tez neytronlarni elastik to‘qnashuvda termik tezlikkacha sekinlatadi (²³⁵U sekin neytronni yaxshi tutadi). Bor va kadmiy boshqaruv sterjenlari esa ortiqcha neytronlarni YUTIB k = 1,00 ni saqlaydi!",
+          "backRu": "Замедлитель (графит, вода) снижает скорость нейтронов, а регулирующие стержни (бор, кадмий) ПОГЛОЩАЮТ нейтроны, удерживая k = 1!",
+          "example": "Sterjenlar pastga tushirilsa k < 1 bo‘lib reaktor to‘xtaydi.",
+          "exampleUz": "Yadro fizikasidan eng ko‘p tushadigan konseptual savol!",
+          "exampleRu": "Самый частый концептуальный вопрос по ядерному реактору!"
+        },
+        {
+          "id": "fc_phys_08_04_02",
+          "front": "Qachon yadro reaksiyasida energiya ajralib chiqadi (Q > 0) — massalar va bog‘lanish energiyalari orqali qanday yoziladi?",
+          "backUz": "Boshlang‘ich tinchlik massalar yig‘indisi mahsulotlar massasidan KATTA bo‘lganda: Q = (m_bosh − m_oxir)·c² > 0; bog‘lanish energiyalari orqali esa TESKARI tartibda: Q = E_bog‘(oxir) − E_bog‘(bosh) > 0 (mahsulotlar mustahkamroq bog‘langan bo‘ladi!).",
+          "backRu": "Энергия выделяется (Q > 0), когда масса покоя уменьшается (m_нач > m_кон), то есть суммарная энергия связи продуктов БОЛЬШЕ начальной!",
+          "example": "Ham ²³⁵U bo‘linishida, ham ²H + ³H termoyadro sintezida E_bog‘/A ortadi va Q > 0 chiqadi.",
+          "exampleUz": "Ishorani adashtirmaslik uchun oltin qoida!",
+          "exampleRu": "Золотое правило знаков в ядерной энергетике!"
+        },
+        {
+          "id": "fc_phys_08_04_03",
+          "front": "Tinch turgan elektron va pozitron annigilyatsiyasida (e⁻ + e⁺ → 2γ) har bir gamma-kvantning energiyasi nimaga teng?",
+          "backUz": "Elektron va pozitronning tinchlik energiyalari m_e·c² = 0,511 MeV dan teng; impuls saqlanishi uchun qarama-qarshi tomonga uchgan 2 ta fotonning har biri E_γ = 0,511 MeV energiyaga ega bo‘ladi (jami 1,022 MeV)!",
+          "backRu": "По закону сохранения импульса рождаются 2 противоположно направленных γ-кванта с энергией E_γ = m_e·c² = 0,511 МэВ каждый (в сумме 1,022 МэВ)!",
+          "example": "Tibbiyotdagi PET (pozitron-emission tomografiya) skaneri aynan shu ikki 0,511 MeV fotonni qayd etib ishlaydi!",
+          "exampleUz": "Elementar zarralar va tibbiy fizika bog‘lanishi.",
+          "exampleRu": "Основа позитронно-эмиссионной томографии (ПЭТ)."
+        }
+      ],
+      "quiz": [
+        {
+          "id": "q_phys_08_04_01",
+          "tier": "beginner",
+          "difficulty": "easy",
+          "prompt": "Quyidagi yadro reaksiyasida yetishmayotgan noma’lum X zarrani aniqlang: ²⁷₁₃Al + ⁴₂He → ³⁰₁₅P + X.",
+          "options": [
+            "Neytron (¹₀n)",
+            "Proton (¹₁p)",
+            "Elektron (⁰₋₁e)",
+            "Pozitron (⁰₊₁e)"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Massa soni saqlanishidan A = 27 + 4 − 30 = 1; zaryad soni saqlanishidan Z = 13 + 2 − 15 = 0. Demak X = ¹₀n — neytron!",
+            "Protonda Z = 1 bo‘lib, o‘ng tomonda zaryad 16 chiqib ketardi.",
+            "Elektronda A = 0 va Z = −1 bo‘lib, ikkala saqlanish qonuniga mos kelmaydi.",
+            "Pozitronda A = 0 va Z = +1 bo‘ladi."
+          ]
+        },
+        {
+          "id": "q_phys_08_04_02",
+          "tier": "intermediate",
+          "difficulty": "medium",
+          "prompt": "Yadro reaktorining barqaror (statsionar) quvvatda ishlash rejimida neytronlarning ko‘payish koeffitsiyenti k qanday qiymatga teng bo‘ladi va uni boshqarish uchun reaktor faol zonasiga qaysi moddadan yasalgan sterjenlar kiritiladi?",
+          "options": [
+            "k = 1,00 ; neytronlarni kuchli yutuvchi bor yoki kadmiy sterjenlari",
+            "k > 1,20 ; neytronlarni tezlatuvchi grafit sterjenlar",
+            "k = 0,50 ; neytronlarni ko‘paytiruvchi qo‘rg‘oshin sterjenlar",
+            "k = 2,00 ; og‘ir suvli (D₂O) sterjenlar"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Statsionar quvvat uchun har bir avlodda neytronlar soni o‘zgarmas qolishi (k = 1,00) shart; buni neytronlarni kuchli yutadigan bor yoki kadmiy boshqaruv sterjenlari ta’minlaydi.",
+            "k > 1 ko‘chkisimon quvvat o‘sishiga olib keladi, grafit esa tezlatkich emas, sekinlatkichdir.",
+            "k = 0,50 < 1 rejimda zanjir reaksiyasi tezda so‘nib to‘xtaydi.",
+            "k = 2,00 portlash rejimidir; og‘ir suv sterjen emas, suyuq neytron sekinlatkichdir."
+          ]
+        },
+        {
+          "id": "q_phys_08_04_03",
+          "tier": "advanced",
+          "difficulty": "medium",
+          "prompt": "Uran-235 yadrosi bitta sekin neytronni yutib bo‘linganda ⁹⁴₃₈Sr va ¹⁴⁰₅₄Xe bo‘laklari hamda nechta erkin neytron hosil bo‘ladi? (²³⁵₉₂U + ¹₀n → ⁹⁴₃₈Sr + ¹⁴⁰₅₄Xe + x · ¹₀n)",
+          "options": [
+            "2 ta neytron",
+            "3 ta neytron",
+            "1 ta neytron",
+            "4 ta neytron"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Chap tomonda umumiy massa soni A = 235 + 1 = 236 (chapdagi yutilgan 1 ta neytronni unutmaslik shart!). O‘ngda 94 + 140 + x·1 = 234 + x = 236 ⇒ x = 2 ta neytron (zaryad tekshiruvi: 38 + 54 = 92!).",
+            "3 ta neytron 235 + 1 = 236 tenglikdan emas, boshqa bo‘laklar juftligida (masalan ¹⁴¹Ba + ⁹²Kr da) chiqadi.",
+            "Chap tomondagi yutilgan ¹₀n neytronni qo‘shmasdan 235 − 234 = 1 deb olish eng keng tarqalgan xatodir!",
+            "x = 4 bo‘lsa o‘ng tomonda massa soni 238 bo‘lib ketardi."
+          ]
+        },
+        {
+          "id": "q_phys_08_04_04",
+          "tier": "national_certificate",
+          "difficulty": "hard",
+          "prompt": "Litiy yadrosining proton bilan reaksiyasi ⁷₃Li + ¹₁p → 2 · ⁴₂He natijasida ikkita alfa-zarra hosil bo‘ldi. Agar ⁷Li yadrosining umumiy bog‘lanish energiyasi 39,2 MeV, bitta ⁴He yadrosining umumiy bog‘lanish energiyasi esa 28,3 MeV bo‘lsa, ushbu reaksiyaning energetik chiqishi Q ni toping (proton yolg‘iz nuklon bo‘lgani uchun bog‘lanish energiyasi 0).",
+          "options": [
+            "+17,4 MeV (energiya ajraladi)",
+            "−10,9 MeV (energiya yutiladi)",
+            "+95,8 MeV (energiya ajraladi)",
+            "−17,4 MeV (energiya yutiladi)"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Bog‘lanish energiyalari orqali Q = ∑E_bog‘(mahsulot) − ∑E_bog‘(boshlang‘ich) = 2 · 28,3 − (39,2 + 0) = 56,6 − 39,2 = +17,4 MeV > 0 (energiya ajraladi — Kokroft va Uolton 1932-yilda tekshirgan mashhur reaksiya!).",
+            "Ikkita ⁴He borligi esdan chiqarilib 28,3 − 39,2 = −10,9 MeV olingan.",
+            "56,6 + 39,2 = 95,8 MeV ayirish o‘rniga qo‘shib yuborilgan.",
+            "Massalar farqi bilan bog‘lanish energiyalari farqining ishorasi adashtirilganda −17,4 MeV chiqadi."
+          ]
+        },
+        {
+          "id": "q_phys_08_04_05",
+          "tier": "aplus_challenge",
+          "difficulty": "hard",
+          "prompt": "Kinetik energiyalari E_k = 0,24 MeV dan bo‘lgan elektron va pozitron qarama-qarshi uchib kelib markaziy to‘qnashdi va ikkita gamma-kvantga annigilyatsiyalandi (e⁻ + e⁺ → 2γ). Hosil bo‘lgan har bir gamma-kvantning energiyasini toping (elektron va pozitronning tinchlik energiyasi m_e·c² = 0,51 MeV).",
+          "options": [
+            "0,75 MeV",
+            "0,51 MeV",
+            "1,50 MeV",
+            "0,27 MeV"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Tizimning umumiy impulsi nolga teng (p_e⁻ + p_e⁺ = 0), shuning uchun ikki γ-kvant teng energiya bilan qarama-qarshi uchadi. To‘la energiya saqlanishidan: 2·E_γ = 2·(m_e·c² + E_k) ⇒ E_γ = 0,51 + 0,24 = 0,75 MeV!",
+            "0,51 MeV zarralarning dastlabki kinetik energiyalari nol bo‘lgandagina chiqadi.",
+            "1,50 MeV — ikkala fotonning YIG‘INDI energiyasi, bitta fotonniki uning yarmi (0,75 MeV).",
+            "0,51 − 0,24 = 0,27 MeV kinetik energiyani qo‘shish o‘rniga ayirishdan chiqadi."
+          ]
+        }
+      ],
+      "reinforcement": {
+        "id": "q_phys_08_04_reinf",
+        "tier": "beginner",
+        "difficulty": "easy",
+        "prompt": "Nima uchun yengil vodorod izotoplarining (deyteriy va tritiy) termoyadro sintezi reaksiyasi faqat o‘nlab million kelvin (~10⁸ K) haroratdagina yuz beradi?",
+        "options": [
+          "Musbat zaryadlangan yadrolar orasidagi Kulon elektr itarish kuchini yengib, qisqa masofali yadro kuchlari ta’sir doirasigacha (~10⁻¹⁵ m) yaqinlashish uchun",
+          "Elektronlarni yadro ichiga kiritib neytronga aylantirish uchun",
+          "Neytronlarning elektr zaryadini yo‘qotish uchun",
+          "Gravitatsiya kuchini kamaytirish uchun"
+        ],
+        "correctIndex": 0,
+        "explanations": [
+          "Ikkala yadro ham musbat zaryadli (+e) bo‘lgani uchun kuchli Kulon itarish to‘sig‘i mavjud; faqat ~10⁸ K issiqlik tezligidagina yadrolar 10⁻¹⁵ m masofagacha yaqinlashib yadro tortishish kuchlari tutquniga tushadi!",
+          "Termoyadro plazmasida atomlar allaqachon to‘liq ionlashgan (yalang‘och yadrolar va elektronlar buluti) holatda bo‘ladi.",
+          "Neytron o‘zi azaldan elektr neytral (q = 0) zarradir.",
+          "Quyoshda gravitatsiya aksincha plazmani siqib ushlab turishga yordam beradi."
+        ]
+      },
+      "summary": [
+        "Yadro reaksiyalarida Z va A sonlari saqlanadi; energetik chiqish Q = (m_bosh − m_oxir)·931,5 MeV = E_bog‘(oxir) − E_bog‘(bosh) ham og‘ir yadrolar bo‘linishida, ham yengil yadrolar termoyadro sintezida musbatdir.",
+        "Yadro reaktorida sekinlatkich va bor-kadmiy boshqaruv sterjenlari k = 1,00 statsionar zanjir reaksiyasini ta’minlaydi; zarra-antizarra annigilyatsiyasi E = mc² qonunining 100% namoyon bo‘lishidir."
+      ],
+      "nextStepBridge": "Tabriklaymiz! Siz BilimYo‘l fizika kursining 0 dan zamonaviy kvant, atom va yadro fizikasigacha bo‘lgan barcha 8 ta modul va 42 ta interaktiv laboratoriya darsini to‘liq yakunladingiz! Endi modul sinovi va yakuniy Milliy sertifikat A+ Mock imtihonida bilimingizni sinang!",
+      "provenance": [
+        "UZBMB Fizika fanidan Milliy sertifikat spetsifikatsiyasi (Yadro reaksiyalari, uran bo‘linishi, zanjir reaksiyasi, termoyadro sintezi va elementar zarralar)",
+        "OpenStax University Physics Volume 3, Chapter 10.5–10.6 & Chapter 11: Fission, Nuclear Fusion, and Particle Physics (CC BY 4.0)"
+      ]
+    }
+  ]
+}

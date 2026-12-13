@@ -17,6 +17,7 @@ import '../../data/datasources/english/a1_lessons_data.dart';
 import '../../data/datasources/english/a2_lessons_data.dart';
 import '../../data/datasources/english/b1_lessons_data.dart';
 import '../../data/datasources/english/cefr_skeleton_data.dart';
+import '../../data/datasources/physics_curriculum.dart';
 import '../../domain/entities/learner_profile.dart';
 import '../../domain/entities/learning_path_node.dart';
 import '../../domain/entities/lesson.dart';
@@ -30,6 +31,34 @@ const List<LessonFlashcard> _englishAllFlashcards = [
 ];
 
 final Map<String, String> _englishCardLessonIdMap = _buildCardLessonIdMap();
+final List<LessonFlashcard> _physicsAllFlashcards = _buildPhysicsAllFlashcards();
+final Map<String, String> _physicsCardLessonIdMap = _buildPhysicsCardLessonIdMap();
+
+List<LessonFlashcard> _buildPhysicsAllFlashcards() {
+  final cards = <LessonFlashcard>[];
+  for (final lessonId in physicsTeachingLessonIds) {
+    final lesson = physicsLessons[lessonId];
+    if (lesson == null) continue;
+    for (final step in lesson.steps) {
+      cards.addAll(step.flashcards ?? const <LessonFlashcard>[]);
+    }
+  }
+  return List.unmodifiable(cards);
+}
+
+Map<String, String> _buildPhysicsCardLessonIdMap() {
+  final map = <String, String>{};
+  for (final lessonId in physicsTeachingLessonIds) {
+    final lesson = physicsLessons[lessonId];
+    if (lesson == null) continue;
+    for (final step in lesson.steps) {
+      for (final card in step.flashcards ?? const <LessonFlashcard>[]) {
+        map[card.id] = lesson.id;
+      }
+    }
+  }
+  return Map.unmodifiable(map);
+}
 
 Map<String, String> _buildCardLessonIdMap() {
   final map = <String, String>{};
@@ -104,12 +133,35 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
         : _englishAllFlashcards.take(2).toList();
   }
 
+  List<LessonFlashcard> _unlockedPhysicsFlashcards(
+    List<LearningPathNode> nodes,
+    LearnerProfile? profile,
+  ) {
+    final unlockedLessonIds = <String>{
+      ...physicsCourse.foundationLessonIds,
+      ...profile?.completedLessonIds ?? const [],
+      for (final node in nodes)
+        if (node.status != NodeStatus.locked &&
+            node.targetLessonId != null &&
+            node.targetLessonId!.trim().isNotEmpty)
+          node.targetLessonId!,
+    };
+    final filtered = _physicsAllFlashcards.where((card) {
+      final lessonId = _physicsCardLessonIdMap[card.id];
+      return lessonId == null || unlockedLessonIds.contains(lessonId);
+    }).toList();
+    return filtered.isNotEmpty
+        ? filtered
+        : _physicsAllFlashcards.take(3).toList();
+  }
+
   void _openSrsFlashcardsModal(
     BuildContext context,
     AppSemanticColors c,
     String lang,
-    List<LessonFlashcard> unlockedFlashcards,
-  ) {
+    List<LessonFlashcard> unlockedFlashcards, {
+    String courseId = 'course_eng_01',
+  }) {
     final isRu = lang == 'ru';
     showModalBottomSheet<void>(
       context: context,
@@ -152,7 +204,7 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                 FlashcardDeckWidget(
                   flashcards: unlockedFlashcards,
                   allCourseFlashcards: unlockedFlashcards,
-                  courseId: 'course_eng_01',
+                  courseId: courseId,
                   standaloneSrsMode: true,
                   uiLocale: lang,
                 ),
@@ -433,13 +485,16 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                             }
 
                             if (roadmap.courseId ==
-                                'course_computer_literacy_01') {
+                                    'course_computer_literacy_01' ||
+                                roadmap.courseId == 'course_physics_01') {
                               return _buildComputerLiteracyRoadmap(
                                 context,
                                 c,
                                 s,
                                 nodes,
                                 lang,
+                                isPhysics:
+                                    roadmap.courseId == 'course_physics_01',
                               );
                             }
 
@@ -568,17 +623,27 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
     AppSemanticColors c,
     AppStrings s,
     List<LearningPathNode> nodes,
-    String lang,
-  ) {
+    String lang, {
+    bool isPhysics = false,
+  }) {
     final nodeById = <String, LearningPathNode>{for (final n in nodes) n.id: n};
     final modules = <String, List<LearningPathNode>>{};
     for (final node in nodes) {
-      modules.putIfAbsent(node.moduleId ?? 'computer_m00', () => []).add(node);
+      modules
+          .putIfAbsent(
+            node.moduleId ?? (isPhysics ? 'phys_m01' : 'computer_m00'),
+            () => [],
+          )
+          .add(node);
     }
     final completed = nodes
         .where((n) => n.status == NodeStatus.completed)
         .length;
     final progress = nodes.isEmpty ? 0.0 : completed / nodes.length;
+    final profile = ref.watch(learnerStateNotifierProvider).valueOrNull;
+    final unlockedPhysicsFlashcards = isPhysics
+        ? _unlockedPhysicsFlashcards(nodes, profile)
+        : const <LessonFlashcard>[];
 
     return SingleChildScrollView(
       padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 12),
@@ -588,15 +653,27 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
           EdTechReveal(
             index: 0,
             child: EdTechSectionHeader(
-              pillText: lang == 'ru'
-                  ? '11 модулей · 50 уроков'
-                  : '11 modul · 50 dars',
-              title: lang == 'ru'
-                  ? 'Компьютерная грамотность'
-                  : 'Kompyuter savodxonligi',
-              subtitle: lang == 'ru'
-                  ? 'Освойте компьютер с нуля: Windows, файлы, интернет и цифровая безопасность.'
-                  : 'Noldan boshlab kompyuter, Windows, fayllar, internet va raqamli xavfsizlikni o‘rganing.',
+              pillText: isPhysics
+                  ? (lang == 'ru'
+                        ? '8 модулей · ${nodes.where((n) => !n.isCheckpoint).length} уроков · Виртуальная лаборатория'
+                        : '8 modul · ${nodes.where((n) => !n.isCheckpoint).length} dars · Virtual Lab')
+                  : (lang == 'ru'
+                        ? '11 модулей · 50 уроков'
+                        : '11 modul · 50 dars'),
+              title: isPhysics
+                  ? (lang == 'ru'
+                        ? 'Физика: с нуля до A+'
+                        : 'Fizika: 0 dan Milliy Sertifikat A+ gacha')
+                  : (lang == 'ru'
+                        ? 'Компьютерная грамотность'
+                        : 'Kompyuter savodxonligi'),
+              subtitle: isPhysics
+                  ? (lang == 'ru'
+                        ? 'Явления, виртуальные эксперименты, графики, формулы СИ и задачи Национального сертификата.'
+                        : 'Fizik hodisalar, virtual tajribalar, jonli grafiklar, SI formulalari va Milliy sertifikat masalalari.')
+                  : (lang == 'ru'
+                        ? 'Освойте компьютер с нуля: Windows, файлы, интернет и цифровая безопасность.'
+                        : 'Noldan boshlab kompyuter, Windows, fayllar, internet va raqamli xavfsizlikni o‘rganing.'),
             ),
           ),
           const SizedBox(height: 14),
@@ -643,6 +720,74 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
               ],
             ),
           ),
+          if (isPhysics && _physicsAllFlashcards.isNotEmpty) ...[
+            const SizedBox(height: 12),
+            AppCard(
+              key: const ValueKey('physics_srs_flashcard_hub'),
+              padding: const EdgeInsets.all(14),
+              child: Builder(
+                builder: (context) {
+                  final isLargeText =
+                      MediaQuery.textScalerOf(context).scale(1.0) > 1.35;
+                  final srsDetails = Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        lang == 'ru'
+                            ? 'Формулы и законы СИ — интервальное повторение (SRS)'
+                            : 'Fizika formula va SI birliklari — SRS takrorlash',
+                        style: AppTypography.ui(
+                          fontSize: 13.5,
+                          fontWeight: FontWeight.w800,
+                          color: c.ink,
+                        ),
+                      ),
+                      const SizedBox(height: 2),
+                      Text(
+                        lang == 'ru'
+                            ? '${_physicsAllFlashcards.length} карточек по 8 модулям • ${unlockedPhysicsFlashcards.length} открыто'
+                            : '8 modul bo‘yicha ${_physicsAllFlashcards.length} ta flashcard • ${unlockedPhysicsFlashcards.length} ta ochiq',
+                        style: AppTypography.ui(
+                          fontSize: 11.5,
+                          color: c.graphite,
+                        ),
+                      ),
+                    ],
+                  );
+                  final srsButton = AppButton(
+                    key: const ValueKey('physics_open_srs_button'),
+                    text: lang == 'ru' ? 'Повторение SRS' : 'SRS Takrorlash',
+                    size: AppButtonSize.small,
+                    variant: AppButtonVariant.secondary,
+                    onPressed: () => _openSrsFlashcardsModal(
+                      context,
+                      c,
+                      lang,
+                      unlockedPhysicsFlashcards,
+                      courseId: physicsCourseId,
+                    ),
+                  );
+                  if (isLargeText) {
+                    return Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        srsDetails,
+                        const SizedBox(height: 12),
+                        srsButton,
+                      ],
+                    );
+                  }
+                  return Row(
+                    children: [
+                      Expanded(child: srsDetails),
+                      const SizedBox(width: 10),
+                      srsButton,
+                    ],
+                  );
+                },
+              ),
+            ),
+          ],
           const SizedBox(height: 14),
           for (final (moduleIndex, entry) in modules.entries.indexed) ...[
             AppCard(

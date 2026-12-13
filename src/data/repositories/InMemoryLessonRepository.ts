@@ -20,6 +20,10 @@ export class InMemoryLessonRepository implements ILessonRepository {
       const { COMPUTER_LITERACY_LESSONS } = await import('../datasources/computerLiteracy');
       return COMPUTER_LITERACY_LESSONS[lessonId] ?? null;
     }
+    if (lessonId.startsWith('lesson_phys_')) {
+      const { PHYSICS_LESSONS } = await import('../datasources/physics');
+      return PHYSICS_LESSONS[lessonId] ?? null;
+    }
     return this.getLessonByIdSync(lessonId);
   }
 
@@ -27,6 +31,10 @@ export class InMemoryLessonRepository implements ILessonRepository {
     if (courseId === 'course_computer_literacy_01') {
       const { COMPUTER_LITERACY_LESSONS } = await import('../datasources/computerLiteracy');
       return Object.values(COMPUTER_LITERACY_LESSONS).find((lesson) => lesson.skillId === skillId) ?? null;
+    }
+    if (courseId === 'course_physics_01') {
+      const { PHYSICS_LESSONS } = await import('../datasources/physics');
+      return Object.values(PHYSICS_LESSONS).find((lesson) => lesson.skillId === skillId) ?? null;
     }
     for (const l of this.runtimeLessons.values()) {
       if (l.courseId === courseId && l.skillId === skillId) {
@@ -43,6 +51,10 @@ export class InMemoryLessonRepository implements ILessonRepository {
     if (courseId === 'course_computer_literacy_01') {
       const { COMPUTER_LITERACY_ROADMAP } = await import('../datasources/computerLiteracy');
       return COMPUTER_LITERACY_ROADMAP.map((node) => ({ ...node }));
+    }
+    if (courseId === 'course_physics_01') {
+      const { PHYSICS_ROADMAP } = await import('../datasources/physics');
+      return PHYSICS_ROADMAP.map((node) => ({ ...node }));
     }
     const nodes = SEED_ROADMAP_NODES[courseId];
     return nodes ? nodes.map((n) => ({ ...n })) : [];

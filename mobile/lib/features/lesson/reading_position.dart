@@ -15,7 +15,10 @@ class LessonReadingPositionStore {
   static int maxSafeStepIndex(Lesson lesson) {
     if (lesson.steps.isEmpty) return 0;
     final firstExercise = lesson.steps.indexWhere(
-      (step) => step.type == LessonStepType.interactiveQuestion,
+      (step) =>
+          step.type == LessonStepType.interactiveQuestion ||
+          step.physicsLab != null ||
+          step.computerActivity != null,
     );
     if (firstExercise >= 0) return firstExercise;
     return lesson.steps.length - 1;

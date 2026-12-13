@@ -1,0 +1,128 @@
+{
+  "id": "course_physics_01",
+  "title": "Fizika",
+  "titleRu": "Физика",
+  "subject": "physics",
+  "description": "Fizikani 0 dan Milliy sertifikat A+ darajasigacha interaktiv virtual laboratoriyalar, jonli grafiklar, bosqichli masalalar va testlar orqali chuqur o‘rganing.",
+  "descriptionRu": "Полный интерактивный курс физики с нуля до уровня A+ Национального сертификата с виртуальными лабораториями и графиками.",
+  "iconName": "Atom",
+  "primaryColor": "#7C3AED",
+  "secondaryColor": "#4F46E5",
+  "starterLessonId": "lesson_phys_01_01",
+  "foundationLessonIds": [
+    "lesson_phys_01_01",
+    "lesson_phys_01_02",
+    "lesson_phys_01_03"
+  ],
+  "skills": [
+    {
+      "id": "skill_phys_01",
+      "name": "Fizika asoslari: SI birliklari, matematik tayanch, vektorlar va grafiklar",
+      "code": "PHYS-01",
+      "description": "Fizik kattaliklar, Xalqaro birliklar tizimi (SI), 10ⁿ darajalari, o‘lchash noaniqliklari, fizika uchun proporsiya va trigonometriya (sin, cos, tg, Pifagor), vektorlar hamda grafiklar.",
+      "order": 1
+    },
+    {
+      "id": "skill_phys_02",
+      "name": "Mexanika: kinematika, dinamika, saqlanish qonunlari, statika, gravitatsiya va suyuqliklar",
+      "code": "PHYS-02",
+      "description": "To‘g‘ri va egri chiziqli harakat, erkin tushish, Nyuton qonunlari, ish va energiya, impuls, aylanma harakat, gravitatsiya hamda gidroaero-mexanika.",
+      "order": 2
+    },
+    {
+      "id": "skill_phys_03",
+      "name": "Molekulyar fizika, gaz-suyuqlik-qattiq jismlar xossalari va Termodinamika",
+      "code": "PHYS-03",
+      "description": "Molekulyar-kinetik nazariya, modda miqdori, ideal gaz bosimi va gaz qonunlari, ichki energiya, issiqlik almashinuvi, fazaviy o‘tishlar hamda issiqlik dvigatellari.",
+      "order": 3
+    },
+    {
+      "id": "skill_phys_04",
+      "name": "Elektr va magnitizm: elektrostatika, zanjirlar, turli muhitlarda tok, induksiya va o‘zgaruvchan tok",
+      "code": "PHYS-04",
+      "description": "Kulon qonuni, elektr maydon va kondensatorlar, Om va Kirxgof qonunlari, 5 muhitda elektr toki va Faradey elektrolizi, magnit maydon chiziqlari, elektromagnit induksiya, o‘zgaruvchan tok va transformatorlar.",
+      "order": 4
+    },
+    {
+      "id": "skill_phys_05",
+      "name": "Tebranishlar va to‘lqinlar",
+      "code": "PHYS-05",
+      "description": "Mexanik garmonik tebranishlar, matematik va prujinali mayatniklar, energiya aylanishi, rezonans, mexanik va tovush to‘lqinlari, LC kontur hamda elektromagnit to‘lqinlar.",
+      "order": 5
+    },
+    {
+      "id": "skill_phys_06",
+      "name": "Optika: qaytish va sinish, sferik ko‘zgular, linzalar va optik asboblar, to‘lqin optikasi",
+      "code": "PHYS-06",
+      "description": "Yorug‘likning qaytish va Snell sinish qonunlari, to‘la ichki qaytish, yassi va sferik ko‘zgular, yupqa linzalar va optik asboblar (lupa, mikroskop, teleskop), interferensiya, difraksiya, dispersiya va qutblanish.",
+      "order": 6
+    },
+    {
+      "id": "skill_phys_07",
+      "name": "Maxsus nisbiylik nazariyasi asoslari",
+      "code": "PHYS-07",
+      "description": "Eynshteynning nisbiylik postulatlari, yorug‘lik tezligining invariantligi, vaqt sekinlashishi, uzunlikning Lorens qisqarishi, relyativistik tezliklarni qo‘shish hamda E = mc² energiya-impuls qonuni.",
+      "order": 7
+    },
+    {
+      "id": "skill_phys_08",
+      "name": "Kvant fizikasi, atom, yadro reaksiyalari va termoyadro energetikasi",
+      "code": "PHYS-08",
+      "description": "Fotonlar, fotoeffekt, yorug‘lik bosimi va Kompton effekti, de Broyl to‘lqinlari, Rezerford–Bor atom modeli, bog‘lanish energiyasi, radioaktiv yemirilish, uran zanjir reaksiyasi, yadro reaktori, termoyadro sintezi va elementar zarralar.",
+      "order": 8
+    }
+  ],
+  "lessons": [
+    "lesson_phys_01_01",
+    "lesson_phys_01_02",
+    "lesson_phys_01_03",
+    "lesson_phys_01_04",
+    "lesson_phys_01_05",
+    "lesson_phys_01_99",
+    "lesson_phys_02_01",
+    "lesson_phys_02_02",
+    "lesson_phys_02_03",
+    "lesson_phys_02_04",
+    "lesson_phys_02_05",
+    "lesson_phys_02_06",
+    "lesson_phys_02_07",
+    "lesson_phys_02_08",
+    "lesson_phys_02_99",
+    "lesson_phys_03_01",
+    "lesson_phys_03_02",
+    "lesson_phys_03_03",
+    "lesson_phys_03_04",
+    "lesson_phys_03_05",
+    "lesson_phys_03_06",
+    "lesson_phys_03_99",
+    "lesson_phys_04_01",
+    "lesson_phys_04_02",
+    "lesson_phys_04_03",
+    "lesson_phys_04_04",
+    "lesson_phys_04_05",
+    "lesson_phys_04_06",
+    "lesson_phys_04_07",
+    "lesson_phys_04_08",
+    "lesson_phys_04_99",
+    "lesson_phys_05_01",
+    "lesson_phys_05_02",
+    "lesson_phys_05_03",
+    "lesson_phys_05_04",
+    "lesson_phys_05_99",
+    "lesson_phys_06_01",
+    "lesson_phys_06_02",
+    "lesson_phys_06_03",
+    "lesson_phys_06_04",
+    "lesson_phys_06_05",
+    "lesson_phys_06_99",
+    "lesson_phys_07_01",
+    "lesson_phys_07_02",
+    "lesson_phys_07_99",
+    "lesson_phys_08_01",
+    "lesson_phys_08_02",
+    "lesson_phys_08_03",
+    "lesson_phys_08_04",
+    "lesson_phys_08_99",
+    "lesson_phys_09_01"
+  ]
+}

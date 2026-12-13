@@ -1,0 +1,2774 @@
+[
+  {
+    "lessonId": "lesson_phys_01_01",
+    "moduleId": "phys_m01",
+    "card": {
+      "id": "fc_phys_01_01_01",
+      "front": "SI tizimidagi 7 ta asosiy birlik qaysilar?",
+      "backUz": "Metr (m), kilogramm (kg), sekund (s), amper (A), kelvin (K), mol (mol), kandela (cd).",
+      "backRu": "Метр (м), килограмм (кг), секунда (с), ампер (А), кельвин (К), моль (моль), кандела (кд).",
+      "example": "F = m·a formulasidan 1 N = 1 kg·m/s² hosilaviy birligi chiqadi.",
+      "exampleUz": "Kuch birligi nyuton uchta asosiy SI birligidan tuzilgan.",
+      "exampleRu": "Единица силы ньютон выражается через три основные единицы СИ.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_01_01",
+    "moduleId": "phys_m01",
+    "card": {
+      "id": "fc_phys_01_01_02",
+      "front": "Tezlikni km/soat dan m/s ga va g/sm³ ni kg/m³ ga qanday o‘tkazamiz?",
+      "backUz": "km/soat qiymatini 3,6 ga bo‘lamiz (36 km/soat = 10 m/s). Zichlikda 1 g/sm³ = 1000 kg/m³.",
+      "backRu": "Делим км/ч на 3,6 (36 км/ч = 10 м/с). Для плотности: 1 г/см³ = 1000 кг/м³.",
+      "example": "72 km/soat = 20 m/s; suv zichligi 1 g/sm³ = 1000 kg/m³.",
+      "exampleUz": "Milliy sertifikat masalalarida eng ko‘p uchraydigan ikki o‘tkazish.",
+      "exampleRu": "Два самых частых перевода единиц в задачах сертификата.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_01_01",
+    "moduleId": "phys_m01",
+    "card": {
+      "id": "fc_phys_01_01_03",
+      "front": "1 sm² va 1 litr (L) necha m² va m³ ga teng?",
+      "backUz": "1 sm² = 10⁻⁴ m²; 1 L = 1 dm³ = 10⁻³ m³ = 1000 sm³.",
+      "backRu": "1 см² = 10⁻⁴ м²; 1 л = 1 дм³ = 10⁻³ м³ = 1000 см³.",
+      "example": "S = 25 sm² = 25 · 10⁻⁴ m²; V = 4 L = 0,004 m³.",
+      "exampleUz": "Kvadrat va kub birliklarda o‘nlik daraja ham kvadrat yoki kubga oshadi.",
+      "exampleRu": "При возведении единицы в степень показатель степени умножается.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_01_02",
+    "moduleId": "phys_m01",
+    "card": {
+      "id": "fc_phys_01_02_01",
+      "front": "Asbob shkalasining bo‘linma qiymati qanday topiladi?",
+      "backUz": "c = (B − A) / n: ikki qo‘shni sonli belgi ayirmasi ular orasidagi bo‘laklar (oraliqlar) soniga bo‘linadi.",
+      "backRu": "c = (B − A) / n: разность двух соседних числовых отметок делится на число делений между ними.",
+      "example": "20 mL va 40 mL orasida 4 bo‘lak bo‘lsa, c = (40 − 20)/4 = 5 mL.",
+      "exampleUz": "Chiziqchalar emas, oraliqlar sanaladi!",
+      "exampleRu": "Считаем промежутки, а не штрихи!",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_01_02",
+    "moduleId": "phys_m01",
+    "card": {
+      "id": "fc_phys_01_02_02",
+      "front": "Nisbiy noaniqlik ε qanday hisoblanadi?",
+      "backUz": "ε = (ΔX / X̄) · 100%. U o‘lchamsiz (foizda) bo‘lib, o‘lchash sifatini ko‘rsatadi.",
+      "backRu": "ε = (ΔX / X̄) · 100%. Безразмерная величина в процентах, характеризующая точность измерения.",
+      "example": "L = (50,0 ± 0,5) mm bo‘lsa, ε = (0,5 / 50)·100% = 1%.",
+      "exampleUz": "ε qancha kichik bo‘lsa, o‘lchash shuncha sifatli.",
+      "exampleRu": "Чем меньше ε, тем точнее эксперимент.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_01_02",
+    "moduleId": "phys_m01",
+    "card": {
+      "id": "fc_phys_01_02_03",
+      "front": "Ikki kattalik ko‘paytmasi Z = X · Y uchun nisbiy noaniqlik qanday topiladi?",
+      "backUz": "Ko‘paytma yoki bo‘linmaning nisbiy noaniqligi hadlarning nisbiy noaniqliklari yig‘indisiga teng: ε_Z = ε_X + ε_Y.",
+      "backRu": "При умножении и делении относительные погрешности складываются: ε_Z = ε_X + ε_Y.",
+      "example": "ε_a = 1% va ε_b = 2% bo‘lsa, yuza S = a·b uchun ε_S = 3%.",
+      "exampleUz": "X² daraja bo‘lsa ε_(X²) = 2·ε_X bo‘ladi.",
+      "exampleRu": "Для степени Xⁿ относительная погрешность равна n·ε_X.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_01_03",
+    "moduleId": "phys_m01",
+    "card": {
+      "id": "fc_phys_01_03_01",
+      "front": "Fizikada qachon cos α, qachon sin α yozishni adashmasdan qanday aniqlaymiz?",
+      "backUz": "Berilgan α burchakka YOPISHGAN katet har doim c·cos α, α burchak QARSHISIDAGI katet esa har doim c·sin α bo‘ladi!",
+      "backRu": "Прилежащий к углу α катет всегда равен c·cos α, а противолежащий углу α катет — всегда c·sin α!",
+      "example": "α = 30°: sin 30° = 1/2 = 0,5; cos 30° = √3/2 ≈ 0,866; tg 45° = 1.",
+      "exampleUz": "Burchak qaysi o‘qdan o‘lchanganiga qarab yopishgan tomonni toping.",
+      "exampleRu": "Всегда смотрите, к какой оси прилегает заданный угол.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_01_03",
+    "moduleId": "phys_m01",
+    "card": {
+      "id": "fc_phys_01_03_02",
+      "front": "Milliy sertifikatda eng ko‘p uchraydigan Pifagor to‘g‘ri burchakli uchliklari qaysilar?",
+      "backUz": "(3, 4, 5), (6, 8, 10), (9, 12, 15), (5, 12, 13) va (8, 15, 17) — kalkulyatorsiz 2 soniyada gipotenuzani topish imkonini beradi!",
+      "backRu": "(3, 4, 5), (6, 8, 10), (9, 12, 15), (5, 12, 13) и (8, 15, 17) — позволяют мгновенно находить гипотенузу устно!",
+      "example": "F_x = 5 N, F_y = 12 N ⇒ F = √(25 + 144) = 13 N.",
+      "exampleUz": "Vektorlar, impedans Z = √(R² + X²) va relyativistik energiyada ham xuddi shu uchliklar ishlaydi!",
+      "exampleRu": "Те же тройки работают в векторах и переменном токе Z = √(R² + X²).",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_01_03",
+    "moduleId": "phys_m01",
+    "card": {
+      "id": "fc_phys_01_03_03",
+      "front": "10ᵃ · 10ᵇ va 10ᵃ / 10ᵇ darajalar ustida amal qoidasi qanday?",
+      "backUz": "Ko‘paytirishda darajalar qo‘shiladi: 10ᵃ⁺ᵇ; bo‘lishda darajalar ayiriladi: 10ᵃ⁻ᵇ; (10ᵃ)ᵇ = 10ᵃ·ᵇ.",
+      "backRu": "При умножении показатели складываются: 10ᵃ⁺ᵇ; при делении вычитаются: 10ᵃ⁻ᵇ; (10ᵃ)ᵇ = 10ᵃ·ᵇ.",
+      "example": "10⁻³ / 10⁻⁹ = 10⁻³⁻⁽⁻⁹⁾ = 10⁶.",
+      "exampleUz": "Kulon qonuni (10⁹, 10⁻⁶) va kvant fizikasida (10⁻³⁴, 10⁻¹⁹) hal qiluvchi ko‘nikma.",
+      "exampleRu": "Ключевой навык для электростатики и квантовой физики.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_01_04",
+    "moduleId": "phys_m01",
+    "card": {
+      "id": "fc_phys_01_04_01",
+      "front": "Yo‘l (s) va ko‘chish (Δr⃗) orasidagi asosiy farq nima?",
+      "backUz": "Yo‘l (s) — traektoriya uzunligi (musbat skalyar). Ko‘chish (Δr⃗) — boshlang‘ich nuqtadan oxirgi nuqtaga yo‘nalgan vektor (|Δr⃗| ≤ s).",
+      "backRu": "Путь (s) — длина траектории (скаляр). Перемещение (Δr⃗) — вектор из начальной точки в конечную (|Δr⃗| ≤ s).",
+      "example": "Stadionni 1 marta aylanib startga qaytsangiz: s = 400 m, |Δr⃗| = 0 m.",
+      "exampleUz": "Faqat bir yo‘nalishdagi to‘g‘ri chiziqli harakatdagina |Δr⃗| = s bo‘ladi.",
+      "exampleRu": "Только при прямолинейном движении без разворота |Δr⃗| = s.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_01_04",
+    "moduleId": "phys_m01",
+    "card": {
+      "id": "fc_phys_01_04_02",
+      "front": "θ burchak ostidagi A⃗ va B⃗ vektorlar yig‘indisi va ayirmasi modullari formulasi qanday?",
+      "backUz": "|A⃗ + B⃗| = √(A² + B² + 2AB cos θ); |A⃗ − B⃗| = √(A² + B² − 2AB cos θ).",
+      "backRu": "|A⃗ + B⃗| = √(A² + B² + 2AB cos θ); |A⃗ − B⃗| = √(A² + B² − 2AB cos θ).",
+      "example": "A = 6 N, B = 8 N, θ = 90° bo‘lsa, yig‘indi ham, ayirma ham 10 N ga teng.",
+      "exampleUz": "θ ikkala vektor boshlari bir nuqtadan chiqqandagi burchak!",
+      "exampleRu": "θ — угол между векторами, отложенными от одной точки!",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_01_04",
+    "moduleId": "phys_m01",
+    "card": {
+      "id": "fc_phys_01_04_03",
+      "front": "Bosim va elektr tok kuchi vektormi yoki skalyar?",
+      "backUz": "Ikkalasi ham skalyar kattalik! (Tok zichligi j⃗ va kuch F⃗ esa vektor.)",
+      "backRu": "Обе величины скалярные! (Векторами являются сила F⃗ и плотность тока j⃗.)",
+      "example": "Simni buksangiz ham zanjirdagi tok kuchi I = q/t oddiy skalyar qoidasi bilan hisoblanadi.",
+      "exampleUz": "Imtihonlarda ko‘p tushadigan nazariy tuzoq savol.",
+      "exampleRu": "Частая теоретическая ловушка на экзаменах.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_01_05",
+    "moduleId": "phys_m01",
+    "card": {
+      "id": "fc_phys_01_05_01",
+      "front": "x(t) va v_x(t) grafiklarning qiyaligi (tangensi) qaysi kattaliklarni beradi?",
+      "backUz": "x(t) qiyaligi → tezlik proyeksiyasi v_x = Δx/Δt. v_x(t) qiyaligi → tezlanish proyeksiyasi a_x = Δv_x/Δt.",
+      "backRu": "Наклон x(t) → проекция скорости v_x = Δx/Δt. Наклон v_x(t) → проекция ускорения a_x = Δv_x/Δt.",
+      "example": "x(t) gorizontal chiziq bo‘lsa qiyalik 0 ⇒ v_x = 0 (jism tinch turibdi).",
+      "exampleUz": "Qiyalik = vertikal o‘zgarish / gorizontal o‘zgarish.",
+      "exampleRu": "Наклон равен отношению приращения ординаты к приращению абсциссы.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_01_05",
+    "moduleId": "phys_m01",
+    "card": {
+      "id": "fc_phys_01_05_02",
+      "front": "F_x(x), p(V) va I(t) grafiklar ostidagi yuza nimani anglatadi?",
+      "backUz": "F_x(x) yuzasi → mexanik ish A; p(V) yuzasi → gazning ishi A; I(t) yuzasi → o‘tgan elektr zaryadi q.",
+      "backRu": "Площадь под F_x(x) → работа силы A; под p(V) → работа газа; под I(t) → прошедший заряд q.",
+      "example": "O‘zgaruvchan kuch ishini topishda formula o‘rniga F(x) ostidagi trapetsiya yuzasi hisoblanadi.",
+      "exampleUz": "Milliy sertifikatdagi grafik savollarining 80% qismi shu qoida bilan yechiladi!",
+      "exampleRu": "Универсальный метод для графических задач всех разделов физики.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_01_05",
+    "moduleId": "phys_m01",
+    "card": {
+      "id": "fc_phys_01_05_03",
+      "front": "v_x(t) grafikda ikki chiziq kesishgan nuqta uchrashuv nuqtasimi?",
+      "backUz": "Yo‘q! v_x(t) kesishuvida faqat ikki jism tezliklari tenglashadi. Uchrashuv x₁(t) = x₂(t) bo‘lganda yuz beradi.",
+      "backRu": "Нет! Пересечение на графике v_x(t) означает лишь равенство скоростей в данный момент, а не встречу.",
+      "example": "Boshlang‘ich nuqtasi bir xil bo‘lsa, uchrashuv v₁(t) va v₂(t) ostidagi yuzalar tenglashganda sodir bo‘ladi.",
+      "exampleUz": "Eng ko‘p tushadigan kinematik grafik tuzog‘i.",
+      "exampleRu": "Самая частая ловушка в графических задачах кинематики.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_02_01",
+    "moduleId": "phys_m02",
+    "card": {
+      "id": "fc_phys_02_01_01",
+      "front": "Vaqtsiz kinematik formula va tormoz yo‘li formulasi qanday?",
+      "backUz": "Δx = (v_x² − v_0x²) / (2a_x). Tormoz yo‘li (v = 0): s_t = v₀² / (2|a|).",
+      "backRu": "Δx = (v_x² − v_0x²) / (2a_x). Тормозной путь: s_t = v₀² / (2|a|).",
+      "example": "Boshlang‘ich tezlik 3 marta ortsa, bir xil sekinlanishda tormoz yo‘li 9 marta uzayadi!",
+      "exampleUz": "Masalada vaqt berilmagan va so‘ralmagan bo‘lsa darhol shu formulani ishlating.",
+      "exampleRu": "Используйте эту формулу, когда время в задаче не дано.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_02_01",
+    "moduleId": "phys_m02",
+    "card": {
+      "id": "fc_phys_02_01_02",
+      "front": "Galileyning toq sonlar qonuni nimani aytadi?",
+      "backUz": "v₀ = 0 dan tekis tezlanuvchan harakatda ketma-ket teng vaqtlardagi yo‘llar nisbati s₁ : s₂ : s₃ : s₄ = 1 : 3 : 5 : 7 bo‘ladi.",
+      "backRu": "При равноускоренном движении из покоя пути за последовательные равные промежутки времени относятся как 1 : 3 : 5 : 7.",
+      "example": "1-sekundda 3 m yursa, 2-sekundda 9 m, 3-sekundda 15 m yuradi.",
+      "exampleUz": "n-sekund ichidagi yo‘l: s_n = (a/2)·(2n − 1).",
+      "exampleRu": "Путь за n-ю секунду: s_n = (a/2)·(2n − 1).",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_02_01",
+    "moduleId": "phys_m02",
+    "card": {
+      "id": "fc_phys_02_01_03",
+      "front": "Yo‘lning ikki teng yarmi v₁ va v₂ tezliklarda o‘tilsa, o‘rtacha tezlik qanday topiladi?",
+      "backUz": "v_o‘rt = 2·v₁·v₂ / (v₁ + v₂) — garmonik o‘rtacha!",
+      "backRu": "v_ср = 2·v₁·v₂ / (v₁ + v₂) — среднее гармоническое.",
+      "example": "v₁ = 20 m/s, v₂ = 30 m/s bo‘lsa, v_o‘rt = 1200 / 50 = 24 m/s.",
+      "exampleUz": "Vaqtning ikki teng yarmida esa v_o‘rt = (v₁ + v₂)/2 bo‘ladi.",
+      "exampleRu": "Для двух равных половин времени: v_ср = (v₁ + v₂)/2.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_02_02",
+    "moduleId": "phys_m02",
+    "card": {
+      "id": "fc_phys_02_02_01",
+      "front": "Burchak ostida otilgan jismning parvoz cho‘qqisida tezligi va tezlanishi qanday?",
+      "backUz": "Tezligi minimal va gorizontal: v_min = v₀ cos α (nol emas, agar α ≠ 90°). Tezlanishi esa o‘zgarmas g (tik pastga).",
+      "backRu": "Скорость минимальна и горизонтальна: v_min = v₀ cos α. Ускорение равно g и направлено вертикально вниз.",
+      "example": "v₀ = 20 m/s, α = 60° bo‘lsa, cho‘qqida tezlik v = 20·0,5 = 10 m/s.",
+      "exampleUz": "Cho‘qqida kinetik energiya ham nolga teng emas (E_k,min = E_k0 · cos²α)!",
+      "exampleRu": "В верхней точке кинетическая энергия равна E_k0 · cos²α!",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_02_02",
+    "moduleId": "phys_m02",
+    "card": {
+      "id": "fc_phys_02_02_02",
+      "front": "Qaysi otish burchagida gorizontal uchish uzoqligi L maksimal bo‘ladi va qaysi burchaklarda L bir xil chiqadi?",
+      "backUz": "α = 45° da L_max = v₀²/g. Yig‘indisi 90° bo‘lgan burchaklarda (α va 90° − α, masalan 20° va 70°) L bir xil bo‘ladi.",
+      "backRu": "При α = 45° дальность максимальна L_max = v₀²/g. Для дополнительных углов α и 90° − α дальности равны.",
+      "example": "15° va 75° da otilgan snaryadlar bir nuqtaga tushadi.",
+      "exampleUz": "Havo qarshiligi yo‘q va sath bir xil bo‘lgandagi qonuniyat.",
+      "exampleRu": "Справедливо при отсутствии сопротивления воздуха на одном уровне.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_02_02",
+    "moduleId": "phys_m02",
+    "card": {
+      "id": "fc_phys_02_02_03",
+      "front": "h balandlikdan v₀ gorizontal tezlik bilan otilgan jismning yerga tushish vaqti v₀ ga bog‘liqmi?",
+      "backUz": "Yo‘q! t = √(2h / g) faqat balandlik h va g ga bog‘liq. v₀ faqat gorizontal uzoqlik L = v₀·t ni oshiradi.",
+      "backRu": "Нет! Время падения t = √(2h / g) зависит только от высоты h и g.",
+      "example": "h = 20 m, g = 10 m/s² bo‘lsa, v₀ = 5 m/s da ham, 50 m/s da ham t = 2 s.",
+      "exampleUz": "Harakatlar mustaqilligi prinsipining yorqin natijasi.",
+      "exampleRu": "Прямое следствие независимости движений по осям.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_02_03",
+    "moduleId": "phys_m02",
+    "card": {
+      "id": "fc_phys_02_03_01",
+      "front": "Og‘irlik kuchi (mg⃗) va jism vazni (P⃗) nimasi bilan farq qiladi?",
+      "backUz": "Og‘irlik kuchi Yer tomonidan JISMGA qo‘yilgan (doim mg). Vazn esa jism tomonidan TAYANCH yoki OSMAGA qo‘yilgan kuch: P = m(g ± a).",
+      "backRu": "Сила тяжести приложена к самому телу со стороны Земли (mg), а вес P — сила давления тела на опору или подвес: P = m(g ± a).",
+      "example": "Xalqaro kosmik stansiyada kosmonavtga og‘irlik kuchi ta’sir etadi, ammo a = g bo‘lgani uchun vazni P = 0 (vaznsizlik)!",
+      "exampleUz": "Erkin tushayotgan har qanday jism vaznsizlik holatida bo‘ladi.",
+      "exampleRu": "Любое свободно падающее тело находится в состоянии невесомости.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_02_03",
+    "moduleId": "phys_m02",
+    "card": {
+      "id": "fc_phys_02_03_02",
+      "front": "Bikirliklari k₁ va k₂ bo‘lgan ikki prujina ketma-ket va parallel ulanganda umumiy bikirlik qanday bo‘ladi?",
+      "backUz": "Parallel ulashda: k_um = k₁ + k₂ (qattiqlashadi). Ketma-ket ulashda: k_um = (k₁·k₂)/(k₁ + k₂) (yumshaydi).",
+      "backRu": "Параллельно: k_общ = k₁ + k₂. Последовательно: 1/k_общ = 1/k₁ + 1/k₂.",
+      "example": "Bitta prujinani teng ikkiga kessak, har bir yarim bo‘lakning bikirligi 2k bo‘ladi!",
+      "exampleUz": "Rezistorlardan teskari formulaga ega ekaniga diqqat qiling!",
+      "exampleRu": "Формулы обратны формулам для резисторов!",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_02_03",
+    "moduleId": "phys_m02",
+    "card": {
+      "id": "fc_phys_02_03_03",
+      "front": "Qiya tekislikda (burchagi α, ishqalanish μ) pastga sirpanayotgan jism tezlanishi formulasi qanday?",
+      "backUz": "a = g · (sin α − μ cos α). Tushish tezlanishi jism massasiga bog‘liq emas!",
+      "backRu": "a = g · (sin α − μ cos α). Ускорение не зависит от массы тела!",
+      "example": "Ishqalanishsiz (μ = 0) 30° qiya tekislikda a = g·sin 30° = 5 m/s².",
+      "exampleUz": "Muvozanatda turish sharti: tg α ≤ μ.",
+      "exampleRu": "Условие покоя на наклонной плоскости: tg α ≤ μ.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_02_04",
+    "moduleId": "phys_m02",
+    "card": {
+      "id": "fc_phys_02_04_01",
+      "front": "Kinetik energiya haqidagi teorema qanday ifodalanadi?",
+      "backUz": "Jismga ta’sir etuvchi barcha kuchlarning jami ishi kinetik energiya o‘zgarishiga teng: A_nat = mv₂²/2 − mv₁²/2.",
+      "backRu": "Работа равнодействующей всех сил равна изменению кинетической энергии тела: A = ΔE_k.",
+      "example": "Tormozlanib to‘xtashda ishqalanish kuchi ishi: A_ishq = −mv₀²/2.",
+      "exampleUz": "O‘zgaruvchan kuchlar uchun ham mutlaqo aniq ishlaydi!",
+      "exampleRu": "Справедлива даже для переменных сил и криволинейных траекторий.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_02_04",
+    "moduleId": "phys_m02",
+    "card": {
+      "id": "fc_phys_02_04_02",
+      "front": "Deformatsiyalangan prujinaning potensial energiyasi va uni x₁ dan x₂ gacha cho‘zish ishi nimaga teng?",
+      "backUz": "E_p = ½ k x². Cho‘zishda tashqi kuch bajargan ish: A = ½ k (x₂² − x₁²) —(½k(x₂−x₁)² EMAS!).",
+      "backRu": "E_p = ½ k x². Работа внешней силы при растяжении от x₁ до x₂: A = ½ k (x₂² − x₁²).",
+      "example": "0..x gacha A₁ = E bo‘lsa, x..2x gacha qo‘shimcha cho‘zish uchun A₂ = ½k(4x² − x²) = 3E ish kerak!",
+      "exampleUz": "Milliy sertifikatda juda ko‘p tushadigan mashhur masala!",
+      "exampleRu": "Классическая экзаменационная задача на растяжение пружины.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_02_04",
+    "moduleId": "phys_m02",
+    "card": {
+      "id": "fc_phys_02_04_03",
+      "front": "1 kW·soat necha joulga teng va qaysi kattalik birligi?",
+      "backUz": "1 kW·soat = 1000 W · 3600 s = 3,6 · 10⁶ J = 3,6 MJ. Bu ish va energiya birligi!",
+      "backRu": "1 кВт·ч = 3,6 · 10⁶ Дж = 3,6 МДж — единица работы и энергии.",
+      "example": "2 kW dazmol 30 daqiqa (0,5 soat) ishlasa, 1 kW·soat = 3,6 MJ elektr energiyasi sarflaydi.",
+      "exampleUz": "Xonadon elektr hisoblagichi aynan kW·soat o‘lchaydi.",
+      "exampleRu": "Бытовые электросчётчики измеряют энергию в кВт·ч.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_02_05",
+    "moduleId": "phys_m02",
+    "card": {
+      "id": "fc_phys_02_05_01",
+      "front": "Jism devorga tik v₀ tezlik bilan urilib, xuddi shunday v₀ tezlik bilan elastik qaytsa, impuls o‘zgarishi |Δp⃗| nimaga teng?",
+      "backUz": "|Δp⃗| = 2·m·v₀! (Qiya α burchak ostida, normalga nisbatan α bo‘lsa |Δp⃗| = 2mv₀ cos α).",
+      "backRu": "|Δp⃗| = 2·m·v₀! (При упругом отражении под углом α к нормали: |Δp⃗| = 2mv₀ cos α).",
+      "example": "Noelastik yopishib qolsa |Δp| = mv₀, elastik qaytsa 2 marta katta zarba beradi: 2mv₀!",
+      "exampleUz": "Suv parragi va shamol tegirmonlarida qaytaruvchi kurakchalar shu sababli 2 marta samarali.",
+      "exampleRu": "Поэтому изогнутые лопасти турбин дают вдвое большую отдачу.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_02_05",
+    "moduleId": "phys_m02",
+    "card": {
+      "id": "fc_phys_02_05_02",
+      "front": "Kinetik energiya E_k ni impuls p va massa m orqali qanday yozamiz?",
+      "backUz": "E_k = p² / (2m), va aksincha p = √(2 · m · E_k).",
+      "backRu": "E_k = p² / (2m), откуда p = √(2 · m · E_k).",
+      "example": "Miltiq va o‘q otilganda impulslari teng (p_m = p_o‘q), lekin m_o‘q kichik bo‘lgani uchun o‘qning kinetik energiyasi ming marta katta!",
+      "exampleUz": "Yadro parchalanishida ham kichik bo‘lak katta kinetik energiya oladi.",
+      "exampleRu": "При распаде ядра более лёгкий осколок уносит бо́льшую кинетическую энергию.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_02_05",
+    "moduleId": "phys_m02",
+    "card": {
+      "id": "fc_phys_02_05_03",
+      "front": "Mutlaqo noelastik markaziy to‘qnashuvda qaysi kattalik saqlanadi va qaysi biri kamayadi?",
+      "backUz": "To‘la impuls p⃗ saqlanadi, mexanik kinetik energiya E_k esa kamayadi (bir qismi Q issiqlikka o‘tadi).",
+      "backRu": "Полный импульс системы сохраняется, а механическая энергия частично переходит во внутреннюю (теплоту).",
+      "example": "Qarama-qarshi teng impulsli (p₁ = −p₂) ikki plastilin sharcha to‘qnashsa to‘liq to‘xtaydi (u = 0) va 100% E_k issiqlikka aylanadi.",
+      "exampleUz": "Elastik zarbada esa ham p⃗, ham E_k saqlanadi.",
+      "exampleRu": "При абсолютно упругом ударе сохраняются и импульс, и кинетическая энергия.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_02_06",
+    "moduleId": "phys_m02",
+    "card": {
+      "id": "fc_phys_02_06_01",
+      "front": "Qattiq jism statik muvozanatining ikki sharti qanday yoziladi?",
+      "backUz": "1) Barcha tashqi kuchlarning vektor yig‘indisi nol: ∑F⃗ = 0; 2) Ixtiyoriy o‘qqa nisbatan kuch momentlarining algebraik yig‘indisi nol: ∑M = 0 (M = F·l·sinα).",
+      "backRu": "1) Векторная сумма всех внешних сил равна нулю: ∑F⃗ = 0; 2) Алгебраическая сумма моментов сил относительно любой оси равна нулю: ∑M = 0.",
+      "example": "Noma’lum reaksiya kuchidan qutulish uchun aylanish o‘qini aynan o‘sha tayanch nuqtasidan o‘tkazing (uning momenti 0 bo‘ladi!).",
+      "exampleUz": "Statika masalalarini bir qatorda yechish siri!",
+      "exampleRu": "Главный приём быстрого решения задач по статике!",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_02_06",
+    "moduleId": "phys_m02",
+    "card": {
+      "id": "fc_phys_02_06_02",
+      "front": "Bitta aylanayotgan diskdagi va tasma bilan bog‘langan ikki g‘ildirakdagi nuqtalarda qaysi kattalik bir xil bo‘ladi?",
+      "backUz": "Bitta qattiq diskdagi barcha nuqtalarda BURCHAK TEZLIK bir xil (ω = const ⇒ v ~ R, a_n ~ R). Tasma yoki zanjir bilan bog‘langan ikki g‘ildirak gardishida esa CHIZIQLI TEZLIK bir xil (v₁ = v₂ ⇒ ω₁R₁ = ω₂R₂)!",
+      "backRu": "На одном вращающемся диске одинакова угловая скорость ω; на ободах связанных ремнём колёс одинакова линейная скорость v₁ = v₂!",
+      "example": "Velosipedning old yulduzchasi radiusi orqanikidan 3 marta katta bo‘lsa, orqa g‘ildirak 3 marta tez burchak tezlikda aylanadi.",
+      "exampleUz": "Kinematika testlaridagi eng ko‘p tushadigan taqqoslash savoli.",
+      "exampleRu": "Самый частый вопрос на вращательную кинематику.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_02_06",
+    "moduleId": "phys_m02",
+    "card": {
+      "id": "fc_phys_02_06_03",
+      "front": "Ideal va real qo‘zg‘aluvchan blokda tortish kuchi va FIK qanday topiladi?",
+      "backUz": "Ideal vaznsiz qo‘zg‘aluvchan blokda F = mg / 2 va s = 2h. FIK η bo‘lgan real qo‘zg‘aluvchan blokda esa η = (mgh) / (F · 2h) = mg / (2F)!",
+      "backRu": "Для идеального подвижного блока F = mg / 2 и s = 2h. При КПД η: η = mg / (2F), откуда F = mg / (2η)!",
+      "example": "m = 40 kg, η = 80% = 0,8 ⇒ F = 400 / (2 · 0,8) = 250 N.",
+      "exampleUz": "Mexanikaning oltin qoidasi: ishdan yutuq bo‘lmaydi.",
+      "exampleRu": "Золотое правило механики: выигрыша в работе нет.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_02_07",
+    "moduleId": "phys_m02",
+    "card": {
+      "id": "fc_phys_02_07_01",
+      "front": "Yer sirtidan h = n·R balandlikda erkin tushish tezlanishi g(h) necha marta kamayadi?",
+      "backUz": "(n + 1)² marta kamayadi! Chunki markazgacha masofa r = R + n·R = (n + 1)R bo‘lib, g(h) = g₀ / (n + 1)².",
+      "backRu": "Уменьшается в (n + 1)² раз! Так как расстояние до центра r = R + n·R = (n + 1)R и g(h) = g₀ / (n + 1)².",
+      "example": "h = R da (1+1)² = 4 marta; h = 2R da (2+1)² = 9 marta; h = 3R da 16 marta kamayadi!",
+      "exampleUz": "Milliy sertifikatda eng ko‘p tushadigan gravitatsiya tuzog‘ini shu qoida bilan yengasiz!",
+      "exampleRu": "Главная формула для задач о высоте спутника над поверхностью планеты.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_02_07",
+    "moduleId": "phys_m02",
+    "card": {
+      "id": "fc_phys_02_07_02",
+      "front": "Birinchi va ikkinchi kosmik tezliklar formulasi hamda Yer uchun qiymati qanday?",
+      "backUz": "1-kosmik (aylana orbita): v₁ = √(GM/R) = √(g₀R) ≈ 7,9 km/s. 2-kosmik (tortishishdan uzilib ketish): v₂ = √2 · v₁ ≈ 11,2 km/s.",
+      "backRu": "1-я космическая: v₁ = √(GM/R) = √(g₀R) ≈ 7,9 км/с. 2-я космическая: v₂ = √2 · v₁ ≈ 11,2 км/с.",
+      "example": "Orbita radiusi r 4 marta ortsa, yo‘ldoshning chiziqli tezligi v = √(GM/r) 2 marta kamayadi.",
+      "exampleUz": "v₁ va v₂ yo‘ldoshning o‘z massasiga bog‘liq emas!",
+      "exampleRu": "Космические скорости не зависят от массы самого спутника!",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_02_07",
+    "moduleId": "phys_m02",
+    "card": {
+      "id": "fc_phys_02_07_03",
+      "front": "Keplerning II va III qonunlari nimani ifodalaydi?",
+      "backUz": "II qonun: elliptik orbitada sayyora Quyoshga yaqin nuqtada (perigeliyda) tezroq, uzoq nuqtada (afeliyda) sekinroq uchadi (v_p·r_p = v_a·r_a). III qonun: (T₁ / T₂)² = (r₁ / r₂)³.",
+      "backRu": "II закон: в перигелии скорость максимальна, в афелии минимальна (v_p·r_p = v_a·r_a). III закон: (T₁ / T₂)² = (r₁ / r₂)³.",
+      "example": "Orbita radiusi 4 marta ortsa, aylanish davri √(4³) = 8 marta ortadi.",
+      "exampleUz": "II qonun impuls momentining saqlanish qonunidan kelib chiqadi.",
+      "exampleRu": "II закон Кеплера — прямое следствие сохранения момента импульса.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_02_08",
+    "moduleId": "phys_m02",
+    "card": {
+      "id": "fc_phys_02_08_01",
+      "front": "Ochiq tutash idishlarga ikki xil aralashmaydigan suyuqlik quyilganda ustunlar balandligi qanday nisbatda bo‘ladi?",
+      "backUz": "Ajralish sathidan yuqoridagi ustunlar balandligi suyuqliklar zichligiga TESKARI proporsional: h₁ / h₂ = ρ₂ / ρ₁ (yengil suyuqlik sirti balandroq turadi!).",
+      "backRu": "Высоты столбов над уровнем раздела обратно пропорциональны плотностям: h₁ / h₂ = ρ₂ / ρ₁.",
+      "example": "Kerosin (800 kg/m³) ustuni 20 sm bo‘lsa, uni 16 sm suv (1000 kg/m³) ustuni muvozanatlaydi.",
+      "exampleUz": "Gidrostatikadan doimiy tushadigan Milliy sertifikat masalasi.",
+      "exampleRu": "Классическая задача гидростатики сообщающихся сосудов.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_02_08",
+    "moduleId": "phys_m02",
+    "card": {
+      "id": "fc_phys_02_08_02",
+      "front": "Kema chuchuk daryodan sho‘r dengizga o‘tsa, unga ta’sir etuvchi Arximed kuchi va botish chuqurligi qanday o‘zgaradi?",
+      "backUz": "Arximed kuchi O‘ZGARMAYDI (F_A = mg), botish hajmi V_bot esa suv zichligi ortgani marta KAMAYADI.",
+      "backRu": "Сила Архимеда НЕ меняется (F_A = mg), а осадка (погружённый объём) уменьшается.",
+      "example": "Cho‘kib yotgan temir langarda esa V_bot = V o‘zgarmagani uchun dengizda F_A ortadi.",
+      "exampleUz": "Suzayotgan va cho‘kkan jismni har doim birinchi bo‘lib ajratib oling!",
+      "exampleRu": "Всегда сначала проверяйте: тело плавает или утонуло!",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_02_08",
+    "moduleId": "phys_m02",
+    "card": {
+      "id": "fc_phys_02_08_03",
+      "front": "Uzluksizlik tenglamasi va Bernulli qonunining qisqa mohiyati nima?",
+      "backUz": "S₁v₁ = S₂v₂: quvur tor joyida oqim tezligi katta, Bernulli qonuniga ko‘ra tezlik katta joyda statik bosim KICHIK bo‘ladi!",
+      "backRu": "S₁v₁ = S₂v₂: в узком сечении скорость потока больше, а статическое давление по закону Бернулли — меньше.",
+      "example": "Quvur radiusi 2 marta toraysa, yuza 4 marta kichrayib, tezlik 4 marta ortadi.",
+      "exampleUz": "S = πr² = πd²/4 kvadratik bog‘lanishni unutmang.",
+      "exampleRu": "Помните о квадратичной зависимости площади от диаметра.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_03_01",
+    "moduleId": "phys_m03",
+    "card": {
+      "id": "fc_phys_03_01_01",
+      "front": "Bir xil T haroratda turgan vodorod (H₂) va kislorod (O₂) molekulalarining o‘rtacha kinetik energiyalari va tezliklari qanday farq qiladi?",
+      "backUz": "O‘rtacha ilgarilanma kinetik energiyalari TENG (Ē_k = 3/2 k_B T)! Ammo H₂ massasi 16 marta kichik bo‘lgani uchun tezligi √16 = 4 marta katta!",
+      "backRu": "Средние кинетические энергии РАВНЫ (3/2 k_B T), а скорость H₂ в √16 = 4 раза больше!",
+      "example": "Xona haroratida O₂ ~480 m/s, H₂ esa ~1920 m/s tezlikda uchadi.",
+      "exampleUz": "Milliy sertifikatda eng ko‘p uchraydigan nazariy-hisobiy savol.",
+      "exampleRu": "Один из самых частых вопросов МКТ на экзаменах.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_03_01",
+    "moduleId": "phys_m03",
+    "card": {
+      "id": "fc_phys_03_01_02",
+      "front": "MKN asosiy tenglamasining 3 xil yozilishi qanday?",
+      "backUz": "1) p = ⅓ n m₀ v̄²;  2) p = ⅔ n Ē_k;  3) p = n k_B T. Shuningdek p = ⅓ ρ v̄².",
+      "backRu": "p = ⅓ n m₀ v̄² = ⅔ n Ē_k = n k_B T = ⅓ ρ v̄².",
+      "example": "Zichligi ρ va bosimi p berilsa: v_kv = √(3p / ρ)!",
+      "exampleUz": "2/3 va 1/3 koeffitsiyentlarini adashtirmang (Ē_k da 1/2 borligi uchun 2/3 bo‘ladi).",
+      "exampleRu": "Не путайте коэффициенты 1/3 (для v²) и 2/3 (для Ē_k).",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_03_01",
+    "moduleId": "phys_m03",
+    "card": {
+      "id": "fc_phys_03_01_03",
+      "front": "Selsiy (t) va Kelvin (T) shkalalari qanday bog‘langan?",
+      "backUz": "T (K) = t (°C) + 273 (aniqrog‘i 273,15). Haroratlar farqi esa teng: ΔT = Δt.",
+      "backRu": "T (К) = t (°C) + 273. Разность температур одинакова: ΔT = Δt.",
+      "example": "27 °C = 300 K; 127 °C = 400 K; −73 °C = 200 K.",
+      "exampleUz": "Absolyut harorat manfiy bo‘lmaydi (T ≥ 0 K).",
+      "exampleRu": "Абсолютная температура не бывает отрицательной.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_03_02",
+    "moduleId": "phys_m03",
+    "card": {
+      "id": "fc_phys_03_02_01",
+      "front": "Uchta izojarayon nomi, o‘zgarmas parametri va formulasi qanday?",
+      "backUz": "Izotermik (T=const): p₁V₁=p₂V₂; Izobarik (p=const): V₁/T₁=V₂/T₂; Izoxorik (V=const): p₁/T₁=p₂/T₂ (m=const).",
+      "backRu": "Изотермический (T=const): pV=const; Изобарный (p=const): V/T=const; Изохорный (V=const): p/T=const.",
+      "example": "Har uchalasida ham harorat faqat KELVINda olinadi!",
+      "exampleUz": "Klapeyron tenglamasi pV/T = const dan istalgan birini 2 soniyada chiqarib olasiz.",
+      "exampleRu": "Любой газовый закон мгновенно следует из pV/T = const.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_03_02",
+    "moduleId": "phys_m03",
+    "card": {
+      "id": "fc_phys_03_02_02",
+      "front": "V(T) grafikda ikki izobaradan qaysi birining bosimi kattaroq bo‘ladi?",
+      "backUz": "T o‘qiga yaqinroq (yotiqroq, qiyaligi kichik) yotgan izobaraning bosimi KATTAROQ (p₂ > p₁)!",
+      "backRu": "Давление больше у той изобары на графике V(T), которая расположена ниже (ближе к оси T)!",
+      "example": "Bir xil T vertikal chiziq o‘tkazsangiz, pastdagi chiziqda hajm kichik ⇒ p = νRT/V katta!",
+      "exampleUz": "p(T) grafikda ham T o‘qiga yaqinroq izoxorada HAJM kattaroq bo‘ladi.",
+      "exampleRu": "Аналогично на графике p(T) ниже лежит изохора с бо́льшим объёмом.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_03_02",
+    "moduleId": "phys_m03",
+    "card": {
+      "id": "fc_phys_03_02_03",
+      "front": "Dalton qonuni (gazlar aralashmasi bosimi) nimani aytadi?",
+      "backUz": "Kimyoviy reaksiyaga kirishmaydigan ideal gazlar aralashmasining bosimi ularning parsial bosimlari yig‘indisiga teng: p = p₁ + p₂ + … = (ν₁ + ν₂ + …)RT/V.",
+      "backRu": "Давление смеси идеальных газов равно сумме их парциальных давлений: p = ∑p_i.",
+      "example": "Havo bosimi azot (~78%), kislorod (~21%), argon va suv bug‘i parsial bosimlari yig‘indisidir.",
+      "exampleUz": "Aralashmada umumiy modda miqdori ν_um = ν₁ + ν₂ olinadi.",
+      "exampleRu": "Общее количество вещества смеси равно сумме молей компонентов.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_03_03",
+    "moduleId": "phys_m03",
+    "card": {
+      "id": "fc_phys_03_03_01",
+      "front": "O‘zgarmas haroratda (T = const) to‘yingan bug‘ egallagan hajm kichraytirilsa uning bosimi va zichligi qanday o‘zgaradi?",
+      "backUz": "Bosimi ham (p₀), zichligi ham (ρ₀) O‘ZGARMAYDI! Faqat bug‘ning massasi kamayib, bir qismi suyuqlikka kondensatsiyalanadi.",
+      "backRu": "Ни давление (p₀), ни плотность (ρ₀) насыщенного пара при T = const НЕ МЕНЯЮТСЯ! Часть пара конденсируется в жидкость.",
+      "example": "Faqat to‘yinmagan bug‘dagina (φ < 100%) kondensatsiya boshlanguncha p ~ 1/V ishlaydi!",
+      "exampleUz": "Molekulyar fizikadan Milliy sertifikatning №1 nazariy va hisobiy tuzog‘i!",
+      "exampleRu": "Главная ловушка в задачах на влажность и насыщенный пар!",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_03_03",
+    "moduleId": "phys_m03",
+    "card": {
+      "id": "fc_phys_03_03_02",
+      "front": "Havoning nisbiy namligi formulasi va psixrometr ko‘rsatkichi qoidasi qanday?",
+      "backUz": "φ = (p / p₀)·100% = (ρ / ρ₀)·100%. Psixrometrda quruq va ho‘l termometrlar farqi qancha KICHIK bo‘lsa, nisbiy namlik φ shuncha KATTA (farq 0 °C bo‘lsa φ = 100%)!",
+      "backRu": "φ = (p / p₀)·100% = (ρ / ρ₀)·100%. Чем меньше разность сухого и влажного термометров психрометра, тем выше влажность φ!",
+      "example": "p = 1,2 kPa, p₀ = 2,4 kPa ⇒ φ = 50%.",
+      "exampleUz": "Qaynash sharti: suyuqlik to‘yingan bug‘ bosimi tashqi bosimga tenglashishi (p₀(T) = p_atm).",
+      "exampleRu": "Кипение начинается, когда p₀(T) сравнивается с внешним давлением.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_03_03",
+    "moduleId": "phys_m03",
+    "card": {
+      "id": "fc_phys_03_03_03",
+      "front": "Kapillyar naychada suyuqlik ko‘tarilish balandligi va ko‘tarilgan suyuqlik massasi naycha radiusi r ga qanday bog‘liq?",
+      "backUz": "Balandlik h = 2σ / (ρgr) ~ 1/r (radiusga TESKARI proporsional), ko‘tarilgan suyuqlik massasi esa m = ρ·(πr²h) = 2πrσ / g ~ r (radiusga TO‘G‘RI proporsional)!",
+      "backRu": "Высота подъёма h = 2σ / (ρgr) ~ 1/r, а масса поднявшейся жидкости m = 2πrσ / g прямо пропорциональна радиусу r!",
+      "example": "Radius 2 marta ortsa h 2 marta kamayadi, ammo yuza 4 marta ortgani uchun suv massasi 2 marta ORTADI!",
+      "exampleUz": "A+ darajasidagi sertifikat masalalarida juda sevimli savol.",
+      "exampleRu": "Излюбленный вопрос олимпиадного и A+ уровня.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_03_04",
+    "moduleId": "phys_m03",
+    "card": {
+      "id": "fc_phys_03_04_01",
+      "front": "Guk qonunining Yung moduli orqali yozilishi va sterjenning bikirligi k formulasi qanday?",
+      "backUz": "σ = E · ε, bu yerda σ = F / S va ε = Δl / l₀. Demak F = (E·S / l₀)·Δl bo‘lib, sterjen bikirligi k = E·S / l₀!",
+      "backRu": "σ = E · ε, где σ = F / S и ε = Δl / l₀. Отсюда коэффициент жёсткости стержня k = E·S / l₀!",
+      "example": "Yung moduli E simning uzunligi l₀ va yuzi S ga BOG‘LIQ EMAS, faqat modda turiga bog‘liq!",
+      "exampleUz": "Tezkor birlik: F [N] / S [mm²] = σ [MPa]!",
+      "exampleRu": "Быстрый перевод: F [Н] / S [мм²] сразу даёт σ в МПа!",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_03_04",
+    "moduleId": "phys_m03",
+    "card": {
+      "id": "fc_phys_03_04_02",
+      "front": "Monokristall, polikristall va amorf jismlar qaysi xossalari bilan farqlanadi?",
+      "backUz": "Monokristall: aniq erish harorati BOR va ANIZOTROP. Polikristall (metallar): aniq erish harorati BOR va o‘rtacha IZOTROP. Amorf (shisha, smola): aniq erish harorati YO‘Q va IZOTROP.",
+      "backRu": "Монокристалл: точная T_пл и анизотропен. Поликристалл: точная T_пл и изотропен. Аморфное тело: нет точной T_пл и изотропно.",
+      "example": "Olmos va grafit bir xil uglerod atomlaridan tuzilgan, ammo kristall panjarasi turlicha (polimorfizm).",
+      "exampleUz": "Y-1 nazariy va Y-2 moslashtirish testlarida muntazam tushadigan savol.",
+      "exampleRu": "Постоянный вопрос тестовых заданий на соответствие.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_03_04",
+    "moduleId": "phys_m03",
+    "card": {
+      "id": "fc_phys_03_04_03",
+      "front": "Qattiq jismlarning chiziqli va hajmiy issiqlikdan kengayish koeffitsiyentlari qanday bog‘langan?",
+      "backUz": "Chiziqli: l = l₀(1 + α·Δt). Hajmiy: V = V₀(1 + β·Δt), bu yerda hajmiy kengayish koeffitsiyenti β = 3·α (yuza uchun esa S = S₀(1 + 2α·Δt))!",
+      "backRu": "Линейное: l = l₀(1 + α·Δt). Объёмное: V = V₀(1 + β·Δt), где β = 3·α (для площади 2·α)!",
+      "example": "Metall halqa qizdirilganda uning ichki teshigi toraymaydi — xuddi yaxlit diskdek teshik diametri ham (1 + αΔt) marta KENGAYADI!",
+      "exampleUz": "Mashhur mantiqiy fizika savoli: podshipnikni valga kiygizish uchun qizdiriladi.",
+      "exampleRu": "При нагревании кольца диаметр отверстия увеличивается!",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_03_05",
+    "moduleId": "phys_m03",
+    "card": {
+      "id": "fc_phys_03_05_01",
+      "front": "0 °C haroratdagi 1 kg suv va 0 °C haroratdagi 1 kg muzdan qaysi birining ichki energiyasi katta?",
+      "backUz": "0 °C dagi 1 kg SUVning ichki energiyasi 0 °C dagi 1 kg muznikidan aynan λ·m = 330 kJ ga katta!",
+      "backRu": "Внутренняя энергия 1 кг воды при 0 °C больше внутренней энергии 1 кг льда при 0 °C на λm = 330 кДж!",
+      "example": "Haroratlari teng bo‘lsa-da, erishda yutilgan 330 kJ molekulalararo potensial energiyaga aylangan.",
+      "exampleUz": "Xuddi shunday 100 °C bug‘ning ichki energiyasi 100 °C suvnikidan 2,26 MJ/kg ga katta!",
+      "exampleRu": "Аналогично пар при 100 °C обладает большей внутренней энергией, чем вода при 100 °C.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_03_05",
+    "moduleId": "phys_m03",
+    "card": {
+      "id": "fc_phys_03_05_02",
+      "front": "Bir atomli ideal gazning ichki energiyasi U qanday ikki usulda yoziladi?",
+      "backUz": "U = (3/2) ν R T = (3/2) p V. O‘zgarishi: ΔU = (3/2) ν R ΔT.",
+      "backRu": "U = (3/2) ν R T = (3/2) p V. Изменение: ΔU = (3/2) ν R ΔT.",
+      "example": "Izotermik jarayonda (ΔT = 0) ideal gazning ichki energiyasi O‘ZGARMAYDI (ΔU = 0)!",
+      "exampleUz": "Geliy (He), neon (Ne), argon (Ar) — bir atomli inert gazlardir.",
+      "exampleRu": "Гелий, неон, аргон — одноатомные инертные газы.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_03_05",
+    "moduleId": "phys_m03",
+    "card": {
+      "id": "fc_phys_03_05_03",
+      "front": "Bir xil moddaning m₁ (t₁) va m₂ (t₂) qismlari aralashtirilganda muvozanat harorati θ qanday topiladi?",
+      "backUz": "Fazaviy o‘tish bo‘lmasa: θ = (m₁t₁ + m₂t₂) / (m₁ + m₂).",
+      "backRu": "Без фазовых переходов для одного вещества: θ = (m₁t₁ + m₂t₂) / (m₁ + m₂).",
+      "example": "Teng massali (m₁ = m₂) 20 °C va 80 °C suv aralashtirilsa, θ = (20 + 80)/2 = 50 °C.",
+      "exampleUz": "Turli suyuqliklar bo‘lsa: θ = (c₁m₁t₁ + c₂m₂t₂)/(c₁m₁ + c₂m₂).",
+      "exampleRu": "Для разных жидкостей учитываются удельные теплоёмкости c₁ и c₂.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_03_06",
+    "moduleId": "phys_m03",
+    "card": {
+      "id": "fc_phys_03_06_01",
+      "front": "Bir atomli ideal gazga izobarik jarayonda Q issiqlik berilsa, uning necha qismi ishga (A) va necha qismi ichki energiyaga (ΔU) sarflanadi?",
+      "backUz": "Q = 2,5 pΔV bo‘lgani uchun: A / Q = 1 / 2,5 = 0,4 (40% ishga) va ΔU / Q = 1,5 / 2,5 = 0,6 (60% ichki energiyaga)!",
+      "backRu": "В изобарном процессе одноатомного газа: A = 0,4 Q (40%) и ΔU = 0,6 Q (60%)!",
+      "example": "Gazga izobarik 500 J issiqlik berilsa, darhol A = 200 J va ΔU = 300 J!",
+      "exampleUz": "Milliy sertifikatda 10 soniyada javob topish kaliti!",
+      "exampleRu": "Золотое соотношение для скоростного решения задач сертификата.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_03_06",
+    "moduleId": "phys_m03",
+    "card": {
+      "id": "fc_phys_03_06_02",
+      "front": "Adiabatik kengayish va adiabatik siqilishda gaz harorati qanday o‘zgaradi?",
+      "backUz": "Q = 0 bo‘lgani uchun: adiabatik kengayishda (A > 0) ΔU < 0 ⇒ gaz SOVIYDI; adiabatik siqilishda (A < 0) ΔU > 0 ⇒ gaz ISIYDI!",
+      "backRu": "При адиабатном расширении газ охлаждается (ΔU = −A < 0), при сжатии — нагревается (ΔU > 0).",
+      "example": "Dizel dvigatelida havo tez adiabatik siqilganda harorat ~700 °C gacha ko‘tarilib yoqilg‘i o‘z-o‘zidan alangalanadi.",
+      "exampleUz": "p(V) diagrammada adiabata izotermadan TIKROQ tushadi!",
+      "exampleRu": "На p-V диаграмме адиабата всегда круче изотермы.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_03_06",
+    "moduleId": "phys_m03",
+    "card": {
+      "id": "fc_phys_03_06_03",
+      "front": "Karno sikli FIKini ko‘proq oshirish uchun T₁ ni ΔT ga ko‘tarish foydaliroqmi yoki T₂ ni ΔT ga tushirishmi?",
+      "backUz": "Sovitkich harorati T₂ ni ΔT ga kamaytirish HAR DOIM T₁ ni xuddi shuncha ΔT ga oshirishdan kattaroq FIK beradi!",
+      "backRu": "Понижение температуры холодильника T₂ на ΔT всегда увеличивает КПД сильнее, чем повышение T₁ на ту же величину ΔT!",
+      "example": "(T₁ − (T₂ − ΔT))/T₁ > ((T₁ + ΔT) − T₂)/(T₁ + ΔT).",
+      "exampleUz": "Klassik olimpiada va A+ daraja savoli!",
+      "exampleRu": "Классический вопрос уровня A+.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_04_01",
+    "moduleId": "phys_m04",
+    "card": {
+      "id": "fc_phys_04_01_01",
+      "front": "Kulon qonuni formulasi va k doimiysining son qiymati qanday?",
+      "backUz": "F = k·|q₁q₂| / (ε·r²), bu yerda vakuumda k = 1/(4πε₀) ≈ 9·10⁹ N·m²/C².",
+      "backRu": "F = k·|q₁q₂| / (ε·r²), где в вакууме k = 1/(4πε₀) ≈ 9·10⁹ Н·м²/Кл².",
+      "example": "Masofa 3 marta ortsa, Kulon kuchi 9 marta kamayadi.",
+      "exampleUz": "Qo‘zg‘almas nuqtaviy zaryadlar uchun o‘rinli.",
+      "exampleRu": "Справедлив для неподвижных точечных зарядов.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_04_01",
+    "moduleId": "phys_m04",
+    "card": {
+      "id": "fc_phys_04_01_02",
+      "front": "Elektr maydon kuchlanganligi E⃗ nima va sinov zaryadi q₀ ga bog‘liqmi?",
+      "backUz": "E⃗ = F⃗ / q₀ — birlik musbat zaryadga ta’sir etuvchi kuch (V/m). E faqat maydon manbai Q ga bog‘liq, sinov zaryadi q₀ ga bog‘liq EMAS!",
+      "backRu": "E⃗ = F⃗ / q₀ — сила на единичный положительный заряд (В/м). E зависит только от источника Q, но НЕ от пробного заряда q₀!",
+      "example": "Nuqtaviy Q zaryad uchun E = k·|Q| / (ε·r²).",
+      "exampleUz": "Musbat zaryaddan chiqadi, manfiy zaryadga kiradi.",
+      "exampleRu": "Направлена от плюса к минусу.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_04_01",
+    "moduleId": "phys_m04",
+    "card": {
+      "id": "fc_phys_04_01_03",
+      "front": "Bir xil radiusli ikki metall sharcha tekkizilib ajratilsa zaryadlari qanday topiladi?",
+      "backUz": "q₁' = q₂' = (q₁ + q₂) / 2 — zaryadlar o‘z ishoralari bilan algebraik qo‘shilib, teng ikkiga bo‘linadi.",
+      "backRu": "q₁' = q₂' = (q₁ + q₂) / 2 — заряды складываются алгебраически с учётом знаков и делятся пополам.",
+      "example": "+10 μC va −4 μC tekkizilsa, har birida +3 μC dan qoladi.",
+      "exampleUz": "Yopiq tizimda elektr zaryadi saqlanish qonuni natijasi.",
+      "exampleRu": "Следствие закона сохранения электрического заряда.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_04_02",
+    "moduleId": "phys_m04",
+    "card": {
+      "id": "fc_phys_04_02_01",
+      "front": "Yassi kondensator sig‘imi formulasi qanday va u q hamda U ga bog‘liqmi?",
+      "backUz": "C = ε₀·ε·S / d. Sig‘im zaryad q va kuchlanish U ga mutlaqo bog‘liq EMAS!",
+      "backRu": "C = ε₀·ε·S / d. Электроёмкость НЕ зависит ни от заряда q, ни от напряжения U!",
+      "example": "S 2 marta ortsa va d 2 marta kamaysa, C 4 marta ortadi.",
+      "exampleUz": "Birligi farad: 1 μF = 10⁻⁶ F, 1 pF = 10⁻¹² F.",
+      "exampleRu": "Единица — фарад: 1 мкФ = 10⁻⁶ Ф, 1 пФ = 10⁻¹² Ф.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_04_02",
+    "moduleId": "phys_m04",
+    "card": {
+      "id": "fc_phys_04_02_02",
+      "front": "Kondensator elektr maydon energiyasining 3 ta formulasi qaysi va qachon qaysi biri ishlatiladi?",
+      "backUz": "W = CU²/2 (manbaga ulangan, U = const bo‘lganda), W = q²/(2C) (manbadan uzilgan, q = const bo‘lganda), W = qU/2.",
+      "backRu": "W = CU²/2 (подключён к источнику, U = const), W = q²/(2C) (отключён от источника, q = const), W = qU/2.",
+      "example": "C = 10 μF, U = 20 V ⇒ W = 0,5 · 10⁻⁵ · 400 = 2 mJ.",
+      "exampleUz": "Rejimni to‘g‘ri tanlash Milliy sertifikat masalasini 1 qatorda yechadi.",
+      "exampleRu": "Правильный выбор формулы решает задачу за один шаг.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_04_02",
+    "moduleId": "phys_m04",
+    "card": {
+      "id": "fc_phys_04_02_03",
+      "front": "Kondensatorlar ketma-ket va parallel ulanganda umumiy sig‘im qanday topiladi?",
+      "backUz": "Parallel: C_um = C₁ + C₂ (U bir xil). Ketma-ket: 1/C_um = 1/C₁ + 1/C₂ (q bir xil).",
+      "backRu": "Параллельно: C_общ = C₁ + C₂ (U одинаково). Последовательно: 1/C_общ = 1/C₁ + 1/C₂ (q одинаков).",
+      "example": "3 μF va 6 μF ketma-ket ulansa C_um = 2 μF; parallel ulansa 9 μF.",
+      "exampleUz": "Rezistorlar ulanish qoidasining aynan teskarisi!",
+      "exampleRu": "Противоположно формулам соединения резисторов!",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_04_03",
+    "moduleId": "phys_m04",
+    "card": {
+      "id": "fc_phys_04_03_01",
+      "front": "Sim cho‘zilib uzunligi n marta oshirilsa (hajmi o‘zgarmasa), uning qarshiligi necha marta ortadi?",
+      "backUz": "n² marta ortadi! Chunki l' = n·l bo‘lganda V = l·S = const shartidan S' = S/n bo‘ladi va R' = ρ(nl)/(S/n) = n²R.",
+      "backRu": "Возрастает в n² раз! Так как при V = l·S = const площадь S уменьшается в n раз: R' = n²R.",
+      "example": "6 Ω qarshilikli sim 2 marta cho‘zilsa, R' = 4 · 6 = 24 Ω bo‘ladi.",
+      "exampleUz": "Milliy sertifikatda eng ko‘p tushadigan qarshilik qoidasi.",
+      "exampleRu": "Одно из самых частых правил на экзамене.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_04_03",
+    "moduleId": "phys_m04",
+    "card": {
+      "id": "fc_phys_04_03_02",
+      "front": "To‘la zanjir uchun Om qonuni va manba qutblaridagi kuchlanish formulasi qanday?",
+      "backUz": "I = ℰ / (R + r) va qutblardagi kuchlanish U = I·R = ℰ − I·r.",
+      "backRu": "I = ℰ / (R + r) и напряжение на зажимах источника U = I·R = ℰ − I·r.",
+      "example": "Zanjir ochiq bo‘lsa (I = 0) U = ℰ; qisqa tutashuvda (R = 0) I_qt = ℰ/r va U = 0.",
+      "exampleUz": "Ichki qarshilikda I·r kuchlanish yo‘qotiladi.",
+      "exampleRu": "На внутреннем сопротивлении падает напряжение I·r.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_04_03",
+    "moduleId": "phys_m04",
+    "card": {
+      "id": "fc_phys_04_03_03",
+      "front": "Tashqi zanjirda qachon maksimal foydali quvvat ajraladi va uning qiymati nimaga teng?",
+      "backUz": "Tashqi qarshilik ichki qarshilikka teng bo‘lganda (R = r): P_max = ℰ² / (4r), bu holatda FIK η = 50%.",
+      "backRu": "Когда внешнее сопротивление равно внутреннему (R = r): P_max = ℰ² / (4r), при этом КПД η = 50%.",
+      "example": "R₁ ≠ R₂ da bir xil quvvat ajralsa, r = √(R₁·R₂) tenglik o‘rinli!",
+      "exampleUz": "A+ darajadagi zanjir masalalarining kalit formulasi.",
+      "exampleRu": "Ключевая формула задач уровня A+.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_04_04",
+    "moduleId": "phys_m04",
+    "card": {
+      "id": "fc_phys_04_04_01",
+      "front": "n ta bir xil R rezistor ketma-ket va parallel ulanganda umumiy qarshilik nimaga teng?",
+      "backUz": "Ketma-ketda R_ket = n·R; parallelda R_par = R / n (ularning nisbati R_ket / R_par = n²!).",
+      "backRu": "Последовательно R_посл = n·R; параллельно R_пар = R / n (их отношение равно n²!).",
+      "example": "3 ta 12 Ω rezistor parallelda 12/3 = 4 Ω, ketma-ketda 36 Ω beradi.",
+      "exampleUz": "Tezkor hisoblash uchun eng qulay formula.",
+      "exampleRu": "Удобная формула для быстрого расчёта.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_04_04",
+    "moduleId": "phys_m04",
+    "card": {
+      "id": "fc_phys_04_04_02",
+      "front": "Ketma-ket va parallel ulashda quvvat qaysi formula bilan taqqoslanadi?",
+      "backUz": "Ketma-ketda I bir xil bo‘lgani uchun P = I²R (katta R da ko‘p quvvat); parallelda U bir xil bo‘lgani uchun P = U²/R (kichik R da ko‘p quvvat).",
+      "backRu": "Последовательно I одинаков ⇒ P = I²R; параллельно U одинаково ⇒ P = U²/R.",
+      "example": "Lampa nominal qarshiligi R = U_nom² / P_nom dan topiladi.",
+      "exampleUz": "Lampalarni ketma-ket ulash masalalarida xaloskor qoida!",
+      "exampleRu": "Главное правило для задач с лампами накаливания!",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_04_04",
+    "moduleId": "phys_m04",
+    "card": {
+      "id": "fc_phys_04_04_03",
+      "front": "Ampermetr shunti va voltmetr qo‘shimcha qarshiligi qanday ulanadi va hisoblanadi?",
+      "backUz": "Ampermetrga parallel shunt: R_sh = R_A / (n − 1). Voltmetrga ketma-ket qo‘shimcha qarshilik: R_q = R_V · (n − 1).",
+      "backRu": "К амперметру параллельно шунт: R_ш = R_A / (n − 1). К вольтметру последовательно добавочное: R_д = R_V · (n − 1).",
+      "example": "n = I_yangi / I_eski — o‘lchash chegarasini kengaytirish karraligi.",
+      "exampleUz": "Milliy sertifikat o‘lchov asboblari bo‘limi standarti.",
+      "exampleRu": "Стандарт задач на электроизмерительные приборы.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_04_05",
+    "moduleId": "phys_m04",
+    "card": {
+      "id": "fc_phys_04_05_01",
+      "front": "Kirxgofning 1- va 2-qoidalari qaysi fundamental saqlanish qonunlariga asoslangan?",
+      "backUz": "1-qoida (tugunda ∑I_kir = ∑I_chiq) elektr ZARYADINING saqlanish qonuniga; 2-qoida (yopiq konturda ∑IR = ∑ℰ) esa ENERGIYANING saqlanish qonuniga (elektr maydon potensialligiga) asoslangan!",
+      "backRu": "1-е правило основано на законе сохранения электрического ЗАРЯДА, 2-е правило — на законе сохранения ЭНЕРГИИ!",
+      "example": "N ta tugunli sxemada (N − 1) ta mustaqil tugun tenglamasi tuziladi.",
+      "exampleUz": "Nazariy Milliy sertifikat testlarida doim so‘raladigan bog‘liqlik.",
+      "exampleRu": "Важный теоретический вопрос экзамена.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_04_05",
+    "moduleId": "phys_m04",
+    "card": {
+      "id": "fc_phys_04_05_02",
+      "front": "Uitston ko‘prigi qachon muvozanatda bo‘ladi va bu holda markaziy shoxobchadagi tok nimaga teng?",
+      "backUz": "Qarama-qarshi yelkalardagi qarshiliklar ko‘paytmasi teng bo‘lganda: R₁ · R₄ = R₂ · R₃ (ya’ni R₁/R₂ = R₃/R₄). Bu holda o‘rta tugunlar potensiali teng bo‘lib, markaziy shoxobchadan tok o‘tmaydi (I_5 = 0)!",
+      "backRu": "При R₁ · R₄ = R₂ · R₃ потенциалы средних узлов равны, и ток через диагональ моста равен нулю (I_5 = 0)!",
+      "example": "5 ta bir xil R rezistordan tuzilgan ko‘prikning umumiy qarshiligi R_um = R ga teng!",
+      "exampleUz": "Murakkab ko‘prik sxemalarini 10 soniyada soddalashtiradi.",
+      "exampleRu": "Упрощает мостовые схемы за считанные секунды.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_04_05",
+    "moduleId": "phys_m04",
+    "card": {
+      "id": "fc_phys_04_05_03",
+      "front": "EYuKlari ℰ₁, ℰ₂ va ichki qarshiliklari r₁, r₂ bo‘lgan ikki manba bir xil qutblari bilan parallel ulansa ekvivalent EYuK nimaga teng?",
+      "backUz": "ℰ_ekv = (ℰ₁/r₁ + ℰ₂/r₂) / (1/r₁ + 1/r₂) = (ℰ₁·r₂ + ℰ₂·r₁) / (r₁ + r₂), ekvivalent ichki qarshilik esa r_ekv = (r₁·r₂) / (r₁ + r₂).",
+      "backRu": "ℰ_экв = (ℰ₁·r₂ + ℰ₂·r₁) / (r₁ + r₂), а r_экв = (r₁·r₂) / (r₁ + r₂).",
+      "example": "Bir xil manbalar (ℰ, r) parallel ulansa: ℰ_ekv = ℰ va r_ekv = r / 2.",
+      "exampleUz": "Parallel ulangan batareyalar masalalarining tayyor kaliti.",
+      "exampleRu": "Ключевая формула для параллельного соединения источников.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_04_06",
+    "moduleId": "phys_m04",
+    "card": {
+      "id": "fc_phys_04_06_01",
+      "front": "5 xil muhitda (metall, elektrolit, gaz, vakuum, yarimo‘tkazgich) elektr zaryad tashuvchilari nimalardan iborat?",
+      "backUz": "Metall: erkin elektronlar; Elektrolit: musbat va manfiy ionlar; Gaz: elektronlar + musbat va manfiy ionlar; Vakuum: injeksiya qilingan elektronlar; Yarimo‘tkazgich: elektronlar va kovaklar!",
+      "backRu": "Металлы: электроны; Электролиты: + и − ионы; Газы: электроны и ионы; Вакуум: электроны; Полупроводники: электроны и дырки!",
+      "example": "Faqat elektrolitda tok o‘tishi elektrodlarda modda ko‘chishi bilan boradi.",
+      "exampleUz": "Milliy sertifikatda eng ko‘p tushadigan moslashtirish jadvali!",
+      "exampleRu": "Главная таблица соответствия для экзамена!",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_04_06",
+    "moduleId": "phys_m04",
+    "card": {
+      "id": "fc_phys_04_06_02",
+      "front": "Faradeyning birlashgan elektroliz qonuni va Faradey doimiysi F nimaga teng?",
+      "backUz": "m = k·I·t = (M / (z·F)) · I · t, bu yerda F = e·N_A ≈ 96 500 C/mol — 1 mol bir valentli moddani ajratib olish uchun zarur elektr zaryadi!",
+      "backRu": "m = k·I·t = (M / (z·F)) · I · t, где F = e·N_A ≈ 96 500 Кл/моль!",
+      "example": "Ikki ketma-ket ulangan vannada q bir xil bo‘lgani uchun m₁ / m₂ = (M₁/z₁) / (M₂/z₂).",
+      "exampleUz": "Ketma-ket vannalar masalasini bir zumda yechadi.",
+      "exampleRu": "Мгновенно решает задачи на последовательные электролитические ванны.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_04_06",
+    "moduleId": "phys_m04",
+    "card": {
+      "id": "fc_phys_04_06_03",
+      "front": "Kremniyga (IV guruh) 5 valentli fosfor (donor) yoki 3 valentli bor (akseptor) qo‘shilsa qanday o‘tkazuvchanlik hosil bo‘ladi?",
+      "backUz": "5 valentli donor → ortiqcha erkin elektron beradi → n-tip (asosiy tashuvchi elektronlar). 3 valentli akseptor → bo‘sh bog‘ hosil qiladi → p-tip (asosiy tashuvchi kovaklar). Ikkala kristall ham elektr neytral!",
+      "backRu": "5-валентный донор → n-тип (электроны); 3-валентный акцептор → p-тип (дырки). Оба кристалла электрически нейтральны!",
+      "example": "p-n o‘tishli diod to‘g‘ri ulashda (+ → p, − → n) tokni yaxshi o‘tkazadi.",
+      "exampleUz": "Yarimo‘tkazgichlar fizikasining tayanch qoidasi.",
+      "exampleRu": "Базовое правило физики полупроводников.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_04_07",
+    "moduleId": "phys_m04",
+    "card": {
+      "id": "fc_phys_04_07_01",
+      "front": "Bir jinsli magnit maydonga tik uchib kirgan zaryadli zarraning aylanish radiusi R va davri T qanday topiladi?",
+      "backUz": "R = m·v / (|q|·B) va davr T = 2π·m / (|q|·B) — davr zarracha tezligi v ga ham, radius R ga ham bog‘liq EMAS!",
+      "backRu": "R = m·v / (|q|·B) и период T = 2π·m / (|q|·B) — период НЕ зависит от скорости v и радиуса R!",
+      "example": "Lorens kuchi ish bajarmagani uchun zarraning kinetik energiyasi o‘zgarmaydi.",
+      "exampleUz": "Siklotron tezlatkichlari va Milliy sertifikat masalalari asosi.",
+      "exampleRu": "Основа циклотрона и экзаменационных задач.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_04_07",
+    "moduleId": "phys_m04",
+    "card": {
+      "id": "fc_phys_04_07_02",
+      "front": "Faradey elektromagnit induksiya qonuni va induksion zaryad q formulasi qanday?",
+      "backUz": "ℰ_i = −N · ΔΦ / Δt. Yopiq konturdan oqib o‘tgan induksion zaryad esa vaqtga bog‘liq emas: q = N · |ΔΦ| / R!",
+      "backRu": "ℰ_i = −N · ΔΦ / Δt. Индуцированный заряд не зависит от времени: q = N · |ΔΦ| / R!",
+      "example": "N = 100, |ΔΦ| = 0,04 Wb, R = 4 Ω bo‘lsa q = 100·0,04 / 4 = 1 C.",
+      "exampleUz": "A+ darajasidagi olimpiada va sertifikat masalalarida juda kerakli natija.",
+      "exampleRu": "Важнейшее соотношение для задач уровня A+.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_04_07",
+    "moduleId": "phys_m04",
+    "card": {
+      "id": "fc_phys_04_07_03",
+      "front": "O‘zinduksiya EYuKi va g‘altak magnit maydon energiyasi formulalari qanday?",
+      "backUz": "ℰ_si = −L · ΔI / Δt va W_m = ½ · L · I² (bu yerda L — induktivlik, birligi genri, H).",
+      "backRu": "ℰ_си = −L · ΔI / Δt и W_m = ½ · L · I² (где L — индуктивность в генри, Гн).",
+      "example": "L = 0,6 H, I = 5 A ⇒ W_m = 0,5 · 0,6 · 25 = 7,5 J.",
+      "exampleUz": "Induktivlik mexanikadagi inersiya (massa m) kabi tokning keskin o‘zgarishiga qarshilik qiladi.",
+      "exampleRu": "Индуктивность играет роль массы (инерции) для электрического тока.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_04_08",
+    "moduleId": "phys_m04",
+    "card": {
+      "id": "fc_phys_04_08_01",
+      "front": "O‘zgaruvchan tokda effektiv qiymatlar hamda induktiv (X_L) va sig‘im (X_C) qarshiliklar qanday topiladi?",
+      "backUz": "I = I_m / √2, U = U_m / √2. Induktiv qarshilik X_L = ω·L = 2πfL (chastota oshsa ortadi); sig‘im qarshilik X_C = 1 / (ω·C) = 1 / (2πfC) (chastota oshsa kamayadi!).",
+      "backRu": "I = I_m / √2, U = U_m / √2. X_L = ωL (растёт с частотой); X_C = 1/(ωC) (убывает с частотой!).",
+      "example": "220 V tarmoqning amplituda kuchlanishi U_m = 220√2 ≈ 311 V.",
+      "exampleUz": "O‘zgaruvchan tok testlarining asosiy formulalari.",
+      "exampleRu": "Базовые формулы цепей переменного тока.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_04_08",
+    "moduleId": "phys_m04",
+    "card": {
+      "id": "fc_phys_04_08_02",
+      "front": "Ketma-ket RLC zanjirining to‘la qarshiligi (impedansi) Z va o‘rtacha faol quvvati P qanday hisoblanadi?",
+      "backUz": "Z = √(R² + (X_L − X_C)²). Faol quvvat faqat aktiv qarshilikda ajraladi: P = I²·R = I·U·cos φ, bu yerda cos φ = R / Z. Rezonansda (X_L = X_C) Z_min = R va cos φ = 1!",
+      "backRu": "Z = √(R² + (X_L − X_C)²); активная мощность P = I²R = I·U·cos φ, где cos φ = R / Z.",
+      "example": "Sof ideal g‘altak yoki kondensatorda R = 0 ⇒ cos φ = 0 ⇒ o‘rtacha yutilgan quvvat P = 0!",
+      "exampleUz": "Reaktiv elementlar energiyani yutmaydi, manba bilan almashib turadi.",
+      "exampleRu": "Идеальные катушка и конденсатор не потребляют активную мощность.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_04_08",
+    "moduleId": "phys_m04",
+    "card": {
+      "id": "fc_phys_04_08_03",
+      "front": "Nima uchun elektr energiyasi uzoq masofalarga yuz minglab volt (masalan, 500 kV) yuqori kuchlanishda uzatiladi?",
+      "backUz": "O‘zgarmas P = U·I quvvatni uzatishda kuchlanish U ni n marta oshirsak, tok I n marta kamayadi; simlardagi issiqlik isrofi ΔP = I²·R_sim = (P/U)²·R_sim esa n² marta kamayadi!",
+      "backRu": "При передаче мощности P повышение напряжения U в n раз снижает ток в n раз, а тепловые потери ΔP = I²R_лин уменьшаются в n² раз!",
+      "example": "Kuchlanish 10 marta oshirilsa, elektr uzatish liniyasidagi quvvat isrofi 100 marta kamayadi!",
+      "exampleUz": "Transformatorlar va energetika bo‘yicha klassik imtihon savoli.",
+      "exampleRu": "Классический вопрос о линиях электропередачи и трансформаторах.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_05_01",
+    "moduleId": "phys_m05",
+    "card": {
+      "id": "fc_phys_05_01_01",
+      "front": "Prujinali va matematik mayatniklarning tebranish davri formulalari qanday?",
+      "backUz": "Prujinali: T = 2π√(m/k) (g ga bog‘liq emas). Matematik: T = 2π√(l/g) (massa m ga bog‘liq emas).",
+      "backRu": "Пружинный: T = 2π√(m/k) (не зависит от g). Математический: T = 2π√(l/g) (не зависит от массы m).",
+      "example": "Oyda prujinali mayatnik davri o‘zgarmaydi, matematik mayatnik davri ortadi.",
+      "exampleUz": "Ikki mayatnikni taqqoslash testlarining asosi.",
+      "exampleRu": "Основа задач на сравнение маятников.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_05_01",
+    "moduleId": "phys_m05",
+    "card": {
+      "id": "fc_phys_05_01_02",
+      "front": "Garmonik tebranishda v_max va a_max formulalari hamda bir davrdagi yo‘l nimaga teng?",
+      "backUz": "v_max = ω·A (muvozanat nuqtasida), a_max = ω²·A (chetki nuqtalarda). Bir to‘la davrdagi yo‘l s = 4A, ko‘chish Δx = 0.",
+      "backRu": "v_max = ω·A (в положении равновесия), a_max = ω²·A (в крайних точках). Путь за период s = 4A.",
+      "example": "ω = a_max / v_max va A = v_max² / a_max tezkor nisbatlari juda foydali!",
+      "exampleUz": "Vaqt berilmagan masalalarni 5 soniyada yechadi.",
+      "exampleRu": "Решает задачи без времени за несколько секунд.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_05_01",
+    "moduleId": "phys_m05",
+    "card": {
+      "id": "fc_phys_05_01_03",
+      "front": "Lift yuqoriga yoki pastga a tezlanish bilan harakatlanganda matematik mayatnik davri qanday topiladi?",
+      "backUz": "Tezlanish yuqoriga yo‘nalsa: T = 2π√(l / (g + a)) (davr qisqaradi). Tezlanish pastga yo‘nalsa: T = 2π√(l / (g − a)) (davr uzayadi).",
+      "backRu": "Ускорение вверх: T = 2π√(l / (g + a)). Ускорение вниз: T = 2π√(l / (g − a)).",
+      "example": "Erkin tushayotgan kabinada (a = g) matematik mayatnik tebranmaydi (vaznsizlik)!",
+      "exampleUz": "Tezlanish tezlik yo‘nalishiga emas, a⃗ vektor yo‘nalishiga bog‘liq!",
+      "exampleRu": "Зависит именно от направления вектора ускорения a⃗!",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_05_02",
+    "moduleId": "phys_m05",
+    "card": {
+      "id": "fc_phys_05_02_01",
+      "front": "Garmonik tebranishda E_p va E_k qaysi siljish nuqtasida o‘zaro tenglashadi (E_p = E_k)?",
+      "backUz": "|x| = A / √2 ≈ 0,707·A nuqtada! Chunki E_p = ½kx² = ½ · (½kA²) bo‘lishi uchun x² = A²/2 bo‘lishi kerak.",
+      "backRu": "При |x| = A / √2 ≈ 0,707·A! Так как E_p = ½E требует x² = A²/2.",
+      "example": "A = 10 sm bo‘lsa, E_p = E_k bo‘ladigan nuqta 5 sm emas, ≈ 7,07 sm!",
+      "exampleUz": "Milliy sertifikatda eng ko‘p tuzoq qo‘yiladigan savol.",
+      "exampleRu": "Классическая ловушка в тестах сертификата.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_05_02",
+    "moduleId": "phys_m05",
+    "card": {
+      "id": "fc_phys_05_02_02",
+      "front": "Jism f chastota va T davr bilan garmonik tebransa, uning kinetik energiyasi qanday chastota va davr bilan o‘zgaradi?",
+      "backUz": "Chastotasi f_E = 2f (2 marta katta), davri esa T_E = T / 2 (2 marta kichik).",
+      "backRu": "Частота энергии f_E = 2f (в 2 раза больше), а период T_E = T / 2 (в 2 раза меньше).",
+      "example": "f = 5 Hz tebranishda kinetik energiya har soniyada 10 marta maksimumga erishadi.",
+      "exampleUz": "cos²(ωt) = (1 + cos(2ωt))/2 trigonometrik ayniyatidan kelib chiqadi.",
+      "exampleRu": "Следует из формулы понижения степени cos²(ωt).",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_05_02",
+    "moduleId": "phys_m05",
+    "card": {
+      "id": "fc_phys_05_02_03",
+      "front": "Rezonans sharti nima va transport vositalarida rels/yo‘l notekisliklarida rezonans tezligi qanday topiladi?",
+      "backUz": "Tashqi davriy kuch chastotasi tizim xususiy chastotasiga tenglashishi: ω = ω₀ (yoki T_tash = T₀). Yo‘lda v_rez = L / T₀ = L · f₀.",
+      "backRu": "Совпадение частоты внешней силы с собственной частотой: ω = ω₀. На дороге v_рез = L / T₀ = L · f₀.",
+      "example": "L = 12 m, T₀ = 0,6 s ⇒ v_rez = 20 m/s = 72 km/soat.",
+      "exampleUz": "Amaliy mexanik rezonans masalalarining yagona formulasi.",
+      "exampleRu": "Универсальная формула задач на путевой резонанс.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_05_03",
+    "moduleId": "phys_m05",
+    "card": {
+      "id": "fc_phys_05_03_01",
+      "front": "To‘lqin bir muhitdan ikkinchi muhitga o‘tganda qaysi kattalik o‘zgarmaydi va qaysilari o‘zgaradi?",
+      "backUz": "Chastota f (va davr T) O‘ZGARMAYDI! Tarqalish tezligi v va to‘lqin uzunligi λ = v/f bir xil marta o‘zgaradi.",
+      "backRu": "Частота f (и период T) НЕ МЕНЯЕТСЯ! Скорость v и длина волны λ = v/f изменяются в одинаковое число раз.",
+      "example": "Havodan suvga o‘tganda tovush tezligi ~4,4 marta ortsa, λ ham ~4,4 marta uzayadi.",
+      "exampleUz": "Ham mexanik to‘lqinlar, ham yorug‘lik to‘lqinlari uchun umumiy qonun!",
+      "exampleRu": "Универсальный закон и для звука, и для света!",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_05_03",
+    "moduleId": "phys_m05",
+    "card": {
+      "id": "fc_phys_05_03_02",
+      "front": "Gazlarda, suyuqliklarda va qattiq jismlarda qanday turdagi mexanik to‘lqinlar tarqala oladi?",
+      "backUz": "Bo‘ylama to‘lqinlar (siqilish-siyraklashish) barcha muhitlarda (gaz, suyuq, qattiq) tarqaladi; ko‘ndalang to‘lqinlar esa faqat siljish elastikligiga ega qattiq jismlarda (va suyuqlik sirtida) tarqaladi.",
+      "backRu": "Продольные волны распространяются во всех средах; поперечные — только в твёрдых телах (и на поверхности жидкости).",
+      "example": "Havodagi tovush — sof bo‘ylama mexanik to‘lqin; vakuumda esa tovush tarqalmaydi.",
+      "exampleUz": "Nazariy testlarda muntazam so‘raladigan savol.",
+      "exampleRu": "Частый теоретический вопрос на экзамене.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_05_03",
+    "moduleId": "phys_m05",
+    "card": {
+      "id": "fc_phys_05_03_03",
+      "front": "To‘lqin yo‘nalishida Δx masofada joylashgan ikki nuqta orasidagi fazalar farqi Δφ qanday topiladi?",
+      "backUz": "Δφ = (2π / λ) · Δx. Agar Δx = k·λ bo‘lsa bir xil fazada, Δx = (2k+1)·λ/2 bo‘lsa qarama-qarshi fazada tebranadi.",
+      "backRu": "Δφ = (2π / λ) · Δx. При Δx = k·λ — в одной фазе, при Δx = (2k+1)·λ/2 — в противофазе.",
+      "example": "Δx = λ / 4 bo‘lsa, fazalar farqi Δφ = π / 2 rad (90°).",
+      "exampleUz": "Interferensiya mavzusi uchun ham poydevor formula.",
+      "exampleRu": "Базовая формула также для темы интерференции.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_05_04",
+    "moduleId": "phys_m05",
+    "card": {
+      "id": "fc_phys_05_04_01",
+      "front": "Tomson formulasi va LC kontur to‘la energiyasi ifodasi qanday?",
+      "backUz": "T = 2π√(LC). To‘la energiya: W = q_m²/(2C) = CU_m²/2 = LI_m²/2 = q²/(2C) + Li²/2.",
+      "backRu": "T = 2π√(LC). Полная энергия: W = q_m²/(2C) = CU_m²/2 = LI_m²/2 = q²/(2C) + Li²/2.",
+      "example": "I_m = ω·q_m = (2π/T)·q_m xuddi mexanikadagi v_max = ω·A ga o‘xshaydi!",
+      "exampleUz": "Mexanik-elektromagnit analogiya formulalarni eslab qolishni osonlashtiradi.",
+      "exampleRu": "Электромеханическая аналогия упрощает запоминание формул.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_05_04",
+    "moduleId": "phys_m05",
+    "card": {
+      "id": "fc_phys_05_04_02",
+      "front": "Elektromagnit to‘lqinlar shkalasi to‘lqin uzunligi λ kamayishi (chastota f ortishi) tartibida qanday joylashgan?",
+      "backUz": "1) Radioto‘lqinlar → 2) Infraqizil → 3) Ko‘rinadigan yorug‘lik → 4) Ultrabinafsha → 5) Rentgen → 6) Gamma (γ) nurlar.",
+      "backRu": "1) Радиоволны → 2) Инфракрасное → 3) Видимый свет → 4) Ультрафиолет → 5) Рентген → 6) Гамма-лучи.",
+      "example": "Vakuumda barchasining tezligi bir xil: c = 3·10⁸ m/s!",
+      "exampleUz": "Eng katta chastota va kvant energiyasi gamma-nurlarda.",
+      "exampleRu": "Наибольшая частота и энергия фотона — у гамма-лучей.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_05_04",
+    "moduleId": "phys_m05",
+    "card": {
+      "id": "fc_phys_05_04_03",
+      "front": "Erkin tarqalayotgan elektromagnit to‘lqinda E⃗, B⃗ va tezlik c⃗ vektorlari o‘zaro qanday yo‘nalgan va fazasi qanday?",
+      "backUz": "Uchalasi o‘zaro tik (E⃗ ⊥ B⃗ ⊥ c⃗ — ko‘ndalang to‘lqin) va E hamda B vektorlari aynan BIR XIL FAZADA tebranadi (E = c·B).",
+      "backRu": "Все три вектора взаимно перпендикулярны (E⃗ ⊥ B⃗ ⊥ c⃗), причём E и B колеблются СИНФАЗНО.",
+      "example": "E nolga teng bo‘lgan nuqtada shu lahzada B ham nolga teng bo‘ladi.",
+      "exampleUz": "Milliy sertifikat nazariy savollarida ko‘p tekshiriladigan fakt.",
+      "exampleRu": "Важный теоретический факт для сертификационных тестов.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_06_01",
+    "moduleId": "phys_m06",
+    "card": {
+      "id": "fc_phys_06_01_01",
+      "front": "Snell sinish qonuni va muhitning absolyut sindirish ko‘rsatkichi formulasi qanday?",
+      "backUz": "n = c / v va n₁·sinα = n₂·sinγ (bu yerda α va γ — sirtga o‘tkazilgan normal bilan nurlar orasidagi burchaklar!).",
+      "backRu": "n = c / v и n₁·sinα = n₂·sinγ (где α и γ — углы между лучами и нормалью к поверхности!).",
+      "example": "Nur sirtga tik tushsa α = 0° ⇒ γ = 0° (yo‘nalishi o‘zgarmaydi, ammo tezligi v = c/n o‘zgaradi).",
+      "exampleUz": "Geometrik optikaning eng asosiy formulasi.",
+      "exampleRu": "Главная формула геометрической оптики.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_06_01",
+    "moduleId": "phys_m06",
+    "card": {
+      "id": "fc_phys_06_01_02",
+      "front": "To‘la ichki qaytish yuz berishining IKKI sharti qaysi?",
+      "backUz": "1) Nur optik zichroq muhitdan optik siyrakroq muhitga o‘tishi shart (n₁ > n₂); 2) Tushish burchagi chegaraviy burchakdan katta bo‘lishi shart: α > α_cheg, bu yerda sin(α_cheg) = n₂ / n₁.",
+      "backRu": "1) Переход из оптически более плотной среды в менее плотную (n₁ > n₂); 2) α > α_пред, где sin(α_пред) = n₂ / n₁.",
+      "example": "n₁ = 2 bo‘lgan shishadan havoga (n₂ = 1) o‘tishda α_cheg = 30°.",
+      "exampleUz": "Havodan shishaga o‘tishda hech qachon to‘la ichki qaytish bo‘lmaydi!",
+      "exampleRu": "При переходе из воздуха в стекло ПВО невозможно!",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_06_01",
+    "moduleId": "phys_m06",
+    "card": {
+      "id": "fc_phys_06_01_03",
+      "front": "Yassi ko‘zguga v tezlik bilan yaqinlashayotgan jism o‘z tasviriga qanday tezlikda yaqinlashadi?",
+      "backUz": "2v tezlikda! Agar ko‘zguning o‘zi tinch turgan odamga u tezlikda surilsa ham, tasvir yerga nisbatan 2u tezlikda siljiydi.",
+      "backRu": "Со скоростью 2v! А если само зеркало движется к неподвижному предмету со скоростью u, изображение движется со скоростью 2u.",
+      "example": "Ko‘zgu φ burchakka burilsa, qaytgan nur 2φ burchakka buriladi!",
+      "exampleUz": "Yassi ko‘zgu kinematikasining ikki mashhur ikkilangan qoidasi.",
+      "exampleRu": "Два знаменитых правила удвоения для плоского зеркала.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_06_02",
+    "moduleId": "phys_m06",
+    "card": {
+      "id": "fc_phys_06_02_01",
+      "front": "Yassi ko‘zguda bo‘yi H bo‘lgan odam o‘zini to‘liq ko‘rishi uchun minimal ko‘zgu balandligi qancha va odam v tezlikda yursa tasvir unga qanday tezlikda yaqinlashadi?",
+      "backUz": "Minimal ko‘zgu balandligi h_min = H / 2 (odamdan ko‘zgugacha masofaga bog‘liq emas!). Odam ko‘zguga v tezlikda yaqinlashsa, tasvir odamning o‘ziga nisbatan 2v tezlikda yaqinlashadi!",
+      "backRu": "Минимальная высота зеркала h_min = H / 2 (не зависит от расстояния!). Относительная скорость сближения человека со своим изображением равна 2v!",
+      "example": "Bo‘yi 180 sm odam uchun 90 sm balandlikdagi vertikal yassi ko‘zgu yetarli.",
+      "exampleUz": "Geometrik optikaning eng mashhur ikki masalasi.",
+      "exampleRu": "Две самые популярные задачи по плоскому зеркалу.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_06_02",
+    "moduleId": "phys_m06",
+    "card": {
+      "id": "fc_phys_06_02_02",
+      "front": "Sferik ko‘zguning fokus masofasi F nimaga teng va ko‘zgu suvga tushirilsa F o‘zgaradimi?",
+      "backUz": "F = R / 2 (botiq ko‘zguda +R/2, qavariq ko‘zguda −|R|/2). Ko‘zgu suvga yoki boshqa shaffof suyuqlikka tushirilsa fokus masofasi O‘ZGARMAYDI, chunki qaytish burchagi muhitning n ko‘rsatkichiga bog‘liq emas!",
+      "backRu": "F = ± R / 2. При погружении зеркала в воду фокусное расстояние НЕ МЕНЯЕТСЯ (в отличие от линзы)!",
+      "example": "Shisha linza suvda fokusini uzaytiradi, sferik ko‘zgu esa F = R/2 ligicha saqlaydi!",
+      "exampleUz": "Milliy sertifikatda linza va ko‘zguni solishtiruvchi sevimli tuzoq savol!",
+      "exampleRu": "Излюбленный экзаменационный вопрос на сравнение зеркала и линзы!",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_06_02",
+    "moduleId": "phys_m06",
+    "card": {
+      "id": "fc_phys_06_02_03",
+      "front": "Botiq sferik ko‘zgu oldida buyum C egrilik markazida (d = R = 2F) tursa tasvir qayerda va qanday hosil bo‘ladi?",
+      "backUz": "Tasvir aynan shu C markazning o‘zida (f = R = 2F), haqiqiy, teskari va buyumga teng o‘lchamda (Γ = 1) hosil bo‘ladi!",
+      "backRu": "Изображение формируется в том же центре кривизны C (f = R = 2F) — действительное, перевёрнутое и равное по размеру (Γ = 1)!",
+      "example": "1/f = 1/F − 1/(2F) = 1/(2F) ⇒ f = 2F = R.",
+      "exampleUz": "Hisoblashsiz bir zumda javob beriladigan tayanch nuqta.",
+      "exampleRu": "Опорная точка для мгновенной проверки задач.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_06_03",
+    "moduleId": "phys_m06",
+    "card": {
+      "id": "fc_phys_06_03_01",
+      "front": "Yupqa linza formulasi va ishoralar qoidasi qanday?",
+      "backUz": "1/F = 1/d + 1/f. Yig‘uvchi linza: F > 0, sochuvchi: F < 0. Haqiqiy tasvir (ekranda): f > 0, mavhum tasvir: f < 0. Optik kuch D = 1 / F(m) [dptr].",
+      "backRu": "1/F = 1/d + 1/f. Собирающая: F > 0, рассеивающая: F < 0. Действительное изображение: f > 0, мнимое: f < 0.",
+      "example": "F = +25 sm = +0,25 m ⇒ D = +4 dptr.",
+      "exampleUz": "Ishoralarga qat’iy amal qilinsa barcha hollar uchun bitta formula yetarli!",
+      "exampleRu": "При соблюдении правила знаков одной формулы достаточно для всех случаев!",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_06_03",
+    "moduleId": "phys_m06",
+    "card": {
+      "id": "fc_phys_06_03_02",
+      "front": "Linzaning yarmini noshaffof ekran bilan berkitib qo‘ysak ekrandagi tasvir qanday o‘zgaradi?",
+      "backUz": "Tasvir o‘lchami ham, shakli ham TO‘LIQ saqlanib qoladi! Faqat linzadan o‘tayotgan yorug‘lik oqimi kamaygani sababli tasvir xiraroq (kamroq yorug‘) bo‘ladi.",
+      "backRu": "Изображение остаётся ПОЛНЫМ (не обрезается пополам!), но его яркость уменьшается в 2 раза.",
+      "example": "Xuddi ko‘zni qisib qaraganda manzara yarim bo‘lib qolmaganidek!",
+      "exampleUz": "Milliy sertifikat va xalqaro FCI/PER testlarining eng mashhur konseptual savoli.",
+      "exampleRu": "Самый известный концептуальный вопрос по геометрической оптике.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_06_03",
+    "moduleId": "phys_m06",
+    "card": {
+      "id": "fc_phys_06_03_03",
+      "front": "Yaqindan ko‘rarlik va uzoqdan ko‘rarlik ko‘z nuqsonlari qanday linzali ko‘zoynak bilan tuzatiladi?",
+      "backUz": "Yaqindan ko‘rarlikda tasvir to‘r pardadan oldinda yig‘iladi → SOCHUVCHI (D < 0, manfiy) linza kerak. Uzoqdan ko‘rarlikda to‘r parda ortiga tushadi → YIG‘UVCHI (D > 0, musbat) linza kerak.",
+      "backRu": "Близорукость корректируется рассеивающей линзой (D < 0), дальнозоркость — собирающей линзой (D > 0).",
+      "example": "«−2,5 dptr» ko‘zoynak F = −40 sm fokusli sochuvchi linzadir.",
+      "exampleUz": "Optik asboblar bo‘limidan doimiy imtihon savoli.",
+      "exampleRu": "Регулярный экзаменационный вопрос по оптике глаза.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_06_04",
+    "moduleId": "phys_m06",
+    "card": {
+      "id": "fc_phys_06_04_01",
+      "front": "Shisha prizma va difraksion panjarada qizil hamda binafsha nurlardan qaysi biri ko‘proq burchakka og‘adi?",
+      "backUz": "Shisha prizmada BINAFSHA nur eng ko‘p og‘adi (n_bin > n_qiz). Difraksion panjarada esa QIZIL nur eng ko‘p og‘adi (sinφ = kλ/d va λ_qiz > λ_bin)!",
+      "backRu": "В стеклянной призме сильнее отклоняется ФИОЛЕТОВЫЙ луч, а в дифракционной решётке — КРАСНЫЙ луч!",
+      "example": "Ikki spektrning ranglar tartibi bir-biriga teskari joylashadi.",
+      "exampleUz": "Milliy sertifikat optika bo‘limining eng mashhur qiyosiy savoli!",
+      "exampleRu": "Классический сравнительный вопрос в тестах по оптике!",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_06_04",
+    "moduleId": "phys_m06",
+    "card": {
+      "id": "fc_phys_06_04_02",
+      "front": "Difraksion panjara tenglamasi va ekranda kuzatiladigan jami bosh maksimumlar soni qanday topiladi?",
+      "backUz": "d·sinφ = k·λ (bu yerda d = l / N). Eng yuqori tartib k_max = ⌊d / λ⌋, jami maksimumlar soni esa N_jami = 2·k_max + 1 (markaziy k = 0 bilan!).",
+      "backRu": "d·sinφ = k·λ. Наибольший порядок k_max = ⌊d / λ⌋, полное число максимумов N = 2·k_max + 1.",
+      "example": "d / λ = 4,4 bo‘lsa k_max = 4 va ekranda jami 2·4 + 1 = 9 ta maksimum bor.",
+      "exampleUz": "Markaziy 0-maksimum haqida hech qachon unutmang!",
+      "exampleRu": "Всегда учитывайте центральный максимум нулевого порядка!",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_06_04",
+    "moduleId": "phys_m06",
+    "card": {
+      "id": "fc_phys_06_04_03",
+      "front": "Ikki kogerent to‘lqin uchun interferension maksimum va minimum shartlari qanday?",
+      "backUz": "Maksimum: Δ = k·λ = 2k·(λ/2) (juft sonli yarim to‘lqin). Minimum: Δ = (2k + 1)·(λ/2) (toq sonli yarim to‘lqin), k = 0, 1, 2, ...",
+      "backRu": "Максимум: Δ = k·λ (чётное число полуволн). Минимум: Δ = (2k + 1)·(λ/2) (нечётное число полуволн).",
+      "example": "Δ = 2,5·λ bo‘lsa (5 ta yarim to‘lqin — toq!), bu nuqtada minimum (qorong‘ilik) kuzatiladi.",
+      "exampleUz": "Δ ni λ/2 ga bo‘lib juft yoki toqligini tekshirish eng ishonchli usul.",
+      "exampleRu": "Проверка чётности числа полуволн — самый надёжный приём.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_06_05",
+    "moduleId": "phys_m06",
+    "card": {
+      "id": "fc_phys_06_05_01",
+      "front": "Tabiiy yorug‘lik I_tab o‘qlari orasidagi burchak θ bo‘lgan ikkita ketma-ket ideal polyaroiddan o‘tganda intensivligi nimaga teng bo‘ladi?",
+      "backUz": "I = ½ · I_tab · cos²θ. Birinchi polyaroid tabiiy nurni qutblab intensivlikni 2 marta kamaytiradi, ikkinchisida Malyus qonuni ishlaydi!",
+      "backRu": "I = ½ · I_ест · cos²θ. Первый поляроид уменьшает интенсивность естественного света вдвое, на втором действует закон Малюса!",
+      "example": "I_tab = 100 W/m², θ = 45° ⇒ I = 50 · 0,5 = 25 W/m².",
+      "exampleUz": "Agar tushuvchi nur oldindan qutblangan deyilsa ½ qo‘yilmaydi!",
+      "exampleRu": "Если падающий свет уже поляризован, множителя ½ нет!",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_06_05",
+    "moduleId": "phys_m06",
+    "card": {
+      "id": "fc_phys_06_05_02",
+      "front": "Bryuster qonuni formulasi va u bajarilganda qaytgan hamda singan nurlar orasidagi burchak qanday bo‘ladi?",
+      "backUz": "tan(α_B) = n₂ / n₁. Bu burchakda sirtdan qaytgan nur 100% chiziqli qutblanadi va qaytgan nur bilan singan nur o‘zaro PERPENDIKULYAR (90°) bo‘ladi!",
+      "backRu": "tan(α_B) = n₂ / n₁. При этом отражённый луч полностью поляризован и перпендикулярен преломлённому лучу (90°)!",
+      "example": "Havodan n = √3 shishaga tushishda α_B = 60° va γ = 30°.",
+      "exampleUz": "Snell va qutblanishni bog‘lovchi chiroyli natija.",
+      "exampleRu": "Связывает закон Снеллиуса и поляризацию.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_06_05",
+    "moduleId": "phys_m06",
+    "card": {
+      "id": "fc_phys_06_05_03",
+      "front": "Tutash, chiziqli va yo‘l-yo‘l nurlanish spektrlarini qanday moddalar chiqaradi?",
+      "backUz": "Tutash spektr — cho‘g‘langan qattiq va suyuq jismlar (va zich plazma); Chiziqli spektr — siyraklashgan atomar gaz/bug‘; Yo‘l-yo‘l spektr — molekulyar gazlar.",
+      "backRu": "Сплошной — нагретые твёрдые/жидкие тела; Линейчатый — разрежённый атомарный газ; Полосатый — молекулярный газ.",
+      "example": "Geliy elementi Yerdan avval Quyosh spektral tahlili orqali kashf etilgan!",
+      "exampleUz": "Spektral tahlil masalalarida 100% tushadigan tasnif.",
+      "exampleRu": "Ключевая классификация спектрального анализа.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_07_01",
+    "moduleId": "phys_m07",
+    "card": {
+      "id": "fc_phys_07_01_01",
+      "front": "Eynshteynning Maxsus nisbiylik nazariyasi ikki postulati nimadan iborat?",
+      "backUz": "1) Barcha inersial sanoq sistemalarida barcha fizik hodisalar bir xil qonuniyat bilan kechadi; 2) Vakuumdagi yorug‘lik tezligi c = 3·10⁸ m/s manba va kuzatuvchi harakatiga bog‘liq bo‘lmay, barcha inersial sistemalarda bir xil.",
+      "backRu": "1) Все законы природы одинаковы во всех ИСО; 2) Скорость света в вакууме c одинакова во всех ИСО и не зависит от движения источника и приёмника.",
+      "example": "0,9c tezlikdagi raketadan otilgan yorug‘lik nuri Yerga nisbatan ham aynan c tezlikka ega!",
+      "exampleUz": "Butun zamonaviy fizikaning tamal toshi.",
+      "exampleRu": "Фундамент всей современной физики.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_07_01",
+    "moduleId": "phys_m07",
+    "card": {
+      "id": "fc_phys_07_01_02",
+      "front": "Vaqt sekinlashishi va uzunlikning Lorens qisqarishi formulalari qanday?",
+      "backUz": "Δt = Δt₀ / √(1 − v²/c²) = γ·Δt₀ (vaqt uzayadi) va l = l₀·√(1 − v²/c²) = l₀ / γ (faqat bo‘ylama uzunlik qisqaradi, ko‘ndalang o‘lchamlar o‘zgarmaydi!).",
+      "backRu": "Δt = γ·Δt₀ и l = l₀ / γ (сокращается только продольный размер, поперечные не меняются!).",
+      "example": "v = √3/2 · c ≈ 0,866c da γ = 2: vaqt 2 marta sekinlashadi, uzunlik 2 marta qisqaradi.",
+      "exampleUz": "Δt · l = Δt₀ · l₀ ko‘paytma o‘zgarmay qolishi formulani tekshirishga yordam beradi!",
+      "exampleRu": "Произведение Δt · l = Δt₀ · l₀ остаётся неизменным!",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_07_01",
+    "moduleId": "phys_m07",
+    "card": {
+      "id": "fc_phys_07_01_03",
+      "front": "Harakatdagi jismning hajmi V va o‘rtacha zichligi ρ = m₀/V qanday o‘zgaradi? (m₀ — invariant tinchlik massasi)",
+      "backUz": "Faqat bitta bo‘ylama o‘lcham qisqargani uchun hajm V = V₀ / γ = V₀·√(1 − v²/c²) marta kichrayadi!",
+      "backRu": "Так как сокращается только одно измерение, объём уменьшается в γ раз: V = V₀ / γ!",
+      "example": "v = 0,8c da (γ = 5/3) kubning faqat bitta qirrasi 0,6a₀ bo‘lib, hajmi 0,6V₀ ga teng bo‘ladi.",
+      "exampleUz": "γ³ emas, aynan birinchi darajali γ!",
+      "exampleRu": "Первая степень γ, а не γ³!",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_07_02",
+    "moduleId": "phys_m07",
+    "card": {
+      "id": "fc_phys_07_02_01",
+      "front": "Relyativistik zarraning tinchlik, to‘la va kinetik energiyalari formulalari qanday?",
+      "backUz": "Tinchlik energiyasi: E₀ = mc². To‘la energiya: E = γ·mc². Kinetik energiya: E_k = E − E₀ = (γ − 1)·mc².",
+      "backRu": "Энергия покоя: E₀ = mc². Полная энергия: E = γ·mc². Кинетическая энергия: E_k = E − E₀ = (γ − 1)·mc².",
+      "example": "Agar E_k = E₀ bo‘lsa, E = 2E₀ ⇒ γ = 2 ⇒ v = (√3/2)c ≈ 0,866c!",
+      "exampleUz": "E_k ni hech qachon ½γmv² deb yozmang!",
+      "exampleRu": "Никогда не записывайте релятивистскую E_k как ½γmv²!",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_07_02",
+    "moduleId": "phys_m07",
+    "card": {
+      "id": "fc_phys_07_02_02",
+      "front": "Relyativistik to‘la energiya E va impuls p orasidagi invariant bog‘lanish qanday?",
+      "backUz": "E² = E₀² + (p·c)² = (mc²)² + (p·c)². Shuningdek zarracha tezligi β = v/c = (p·c) / E!",
+      "backRu": "E² = E₀² + (p·c)² = (mc²)² + (p·c)². Скорость частицы β = v/c = (p·c) / E!",
+      "example": "E₀ = 3 GeV va p = 4 GeV/c bo‘lsa, E = √(3² + 4²) = 5 GeV va E_k = 5 − 3 = 2 GeV!",
+      "exampleUz": "γ ni hisoblab o‘tirmasdan to‘g‘ridan-to‘g‘ri javob beruvchi Pifagor formulasi.",
+      "exampleRu": "Пифагорово тождество, избавляющее от вычисления γ.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_07_02",
+    "moduleId": "phys_m07",
+    "card": {
+      "id": "fc_phys_07_02_03",
+      "front": "Tezliklarni qo‘shishning relyativistik qonuni qanday yoziladi?",
+      "backUz": "Bir yo‘nalishda (yoki qarama-qarshi yaqinlashayotgan ikki jismning bir-biriga nisbatan tezligi): u = (v₁ + v₂) / (1 + v₁v₂ / c²).",
+      "backRu": "u = (v₁ + v₂) / (1 + v₁v₂ / c²). При любом сложении скоростей u ≤ c.",
+      "example": "v₁ = 0,5c va v₂ = 0,5c bir yo‘nalishda qo‘shilsa u = 1,0c / 1,25 = 0,8c.",
+      "exampleUz": "v₁ yoki v₂ yorug‘lik tezligi c ga teng bo‘lsa, natija hamisha c chiqadi.",
+      "exampleRu": "Если одна из скоростей равна c, сумма всегда равна c.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_08_01",
+    "moduleId": "phys_m08",
+    "card": {
+      "id": "fc_phys_08_01_01",
+      "front": "Eynshteynning fotoeffekt tenglamasi va qizil chegara formulalari qanday?",
+      "backUz": "h·f = A_ch + E_k,max, bu yerda E_k,max = ½m_e·v_max² = e·U_t. Qizil chegara: f_min = A_ch / h va λ_max = h·c / A_ch (λ ≤ λ_max da fotoeffekt bor!).",
+      "backRu": "h·f = A_вых + E_k,max, где E_k,max = e·U_з. Красная граница: f_min = A_вых / h и λ_max = h·c / A_вых.",
+      "example": "hc ≈ 1240 eV·nm yordamida λ = 400 nm foton energiyasi 1240/400 = 3,1 eV ekani 2 soniyada topiladi!",
+      "exampleUz": "Kvant fizikasi masalalarining eng tezkor hisoblash usuli.",
+      "exampleRu": "Самый быстрый приём расчёта задач по фотоэффекту.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_08_01",
+    "moduleId": "phys_m08",
+    "card": {
+      "id": "fc_phys_08_01_02",
+      "front": "Yorug‘lik chastotasi f 2 marta oshirilsa fotoelektronlarning maksimal kinetik energiyasi necha marta ortadi?",
+      "backUz": "2 martadan KO‘PROQ ortadi! Chunki E_k2 = 2hf − A_ch = 2(hf − A_ch) + A_ch = 2·E_k1 + A_ch > 2·E_k1.",
+      "backRu": "Возрастает БОЛЕЕ чем в 2 раза! Так как E_k2 = 2·E_k1 + A_вых > 2·E_k1.",
+      "example": "A_ch = 2 eV, hf = 3 eV ⇒ E_k1 = 1 eV. Chastota 2 marta ortsa (6 eV), E_k2 = 6 − 2 = 4 eV (4 marta ortdi!).",
+      "exampleUz": "Milliy sertifikatda minglab abituriyentlar adashadigan klassik tuzoq!",
+      "exampleRu": "Классический экзаменационный вопрос с подвохом!",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_08_01",
+    "moduleId": "phys_m08",
+    "card": {
+      "id": "fc_phys_08_01_03",
+      "front": "Foton impulsi va moddiy zarraning de Broyl to‘lqin uzunligi qanday bog‘langan?",
+      "backUz": "Foton impulsi: p = E / c = h·f / c = h / λ. Moddiy zarra (elektron, proton) de Broyl to‘lqin uzunligi ham aynan shu simmetrik shaklda: λ_B = h / p = h / (m·v)!",
+      "backRu": "Импульс фотона p = h / λ, и длина волны де Бройля частицы: λ_Б = h / p = h / (m·v)!",
+      "example": "Tezligi bir xil bo‘lsa, massasi katta protonning de Broyl to‘lqin uzunligi elektronnigidan ~1836 marta qisqa.",
+      "exampleUz": "Korpuskulyar-to‘lqin dualizmining yagona ko‘prigi.",
+      "exampleRu": "Формула корпускулярно-волнового дуализма.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_08_02",
+    "moduleId": "phys_m08",
+    "card": {
+      "id": "fc_phys_08_02_01",
+      "front": "Vodorod atomida elektron n = 1 orbitadan n-orbitaga o‘tganda radius r_n, tezlik v_n va to‘la energiya E_n qanday o‘zgaradi?",
+      "backUz": "Orbita radiusi r_n = r₁·n² (n² marta ORTADI); elektron tezligi v_n = v₁ / n (n marta KAMAYADI); to‘la energiya E_n = −13,6 / n² eV (manfiyligi kamayib ORTADI!).",
+      "backRu": "Радиус r_n = r₁·n² (растёт в n² раз); скорость v_n = v₁ / n (убывает в n раз); полная энергия E_n = −13,6 / n² эВ (ВОЗРАСТАЕТ!).",
+      "example": "n = 1 → n = 3 o‘tishda radius 9 marta ortadi, tezlik 3 marta kamayadi.",
+      "exampleUz": "Uchta kattalikni bitta kartada jamlovchi oltin qoida.",
+      "exampleRu": "Три ключевые зависимости боровской модели атома.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_08_02",
+    "moduleId": "phys_m08",
+    "card": {
+      "id": "fc_phys_08_02_02",
+      "front": "Rits kombinatsiya qoidasi chastotalar (f) va to‘lqin uzunliklar (λ) uchun qanday yoziladi?",
+      "backUz": "3 → 1 o‘tish uchun: f₃₁ = f₃₂ + f₂₁, to‘lqin uzunliklar uchun esa 1 / λ₃₁ = 1 / λ₃₂ + 1 / λ₂₁ (bundan λ₃₁ = λ₃₂·λ₂₁ / (λ₃₂ + λ₂₁)).",
+      "backRu": "Для перехода 3 → 1: f₃₁ = f₃₂ + f₂₁ и 1 / λ₃₁ = 1 / λ₃₂ + 1 / λ₂₁.",
+      "example": "λ₃₂ = 600 nm va λ₂₁ = 120 nm bo‘lsa, λ₃₁ = (600·120)/720 = 100 nm.",
+      "exampleUz": "To‘lqin uzunliklar hech qachon oddiy qo‘shilmaydi — teskari kasrlar qo‘shiladi!",
+      "exampleRu": "Складываются обратные длины волн, а не сами λ!",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_08_02",
+    "moduleId": "phys_m08",
+    "card": {
+      "id": "fc_phys_08_02_03",
+      "front": "Atomlar guruhi n-energetik sathgacha uyg‘otilganda pastga qaytishda jami necha xil spektral chiziq nurlanishi mumkin?",
+      "backUz": "N = n · (n − 1) / 2 xil spektral chiziq!",
+      "backRu": "N = n · (n − 1) / 2 различных спектральных линий!",
+      "example": "n = 4 sathdan 4·3/2 = 6 xil; n = 5 sathdan 5·4/2 = 10 xil chastotali foton chiqadi.",
+      "exampleUz": "Milliy sertifikatda 5 soniyada yechiladigan kombinatorik formula.",
+      "exampleRu": "Комбинаторная формула для быстрого решения на экзамене.",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_08_03",
+    "moduleId": "phys_m08",
+    "card": {
+      "id": "fc_phys_08_03_01",
+      "front": "Alfa (α) va elektronli beta (β⁻) yemirilishlarda Soddi siljish qoidalari qanday?",
+      "backUz": "α-yemirilishda (⁴₂He chiqadi): massa soni A → A − 4, tartib raqami Z → Z − 2. β⁻-yemirilishda (⁰₋₁e chiqadi): massa soni A o‘zgarmaydi, tartib raqami Z → Z + 1 (1 ga ORTADI!).",
+      "backRu": "При α-распаде: A → A − 4, Z → Z − 2. При β⁻-распаде: A не меняется, Z → Z + 1 (возрастает на 1!).",
+      "example": "γ-nurlanishda esa A ham, Z ham o‘zgarmaydi.",
+      "exampleUz": "Har qanday yadro reaksiyasida chap va o‘ng tomonda ∑A va ∑Z teng bo‘lishi shart!",
+      "exampleRu": "В любой ядерной реакции сохраняются суммы ∑A и ∑Z!",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_08_03",
+    "moduleId": "phys_m08",
+    "card": {
+      "id": "fc_phys_08_03_02",
+      "front": "Yadroning massa defekti Δm, to‘la bog‘lanish energiyasi E_b va solishtirma bog‘lanish energiyasi ε_b qanday hisoblanadi?",
+      "backUz": "Δm = Z·m_p + (A − Z)·m_n − m_yadro. Bog‘lanish energiyasi: E_b = Δm·c² ≈ 931,5 · Δm(m.a.b.) [MeV]. Solishtirma bog‘lanish energiyasi: ε_b = E_b / A [MeV/nuklon].",
+      "backRu": "Δm = Z·m_p + (A − Z)·m_n − m_я. Энергия связи E_св ≈ 931,5 · Δm(а.е.м.) [МэВ], удельная: ε_св = E_св / A.",
+      "example": "Neytral atomlar massasi berilsa ham elektronlar massasi qisqarib ketib: Δm = Z·m(¹₁H) + (A−Z)·m_n − m_atom!",
+      "exampleUz": "Atom massasi berilgan masalalarda elektronlarni ayirib o‘tirish shart emas — Z ta elektron o‘z-o‘zidan qisqaradi!",
+      "exampleRu": "При использовании масс нейтральных атомов массы Z электронов сокращаются автоматически!",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_08_03",
+    "moduleId": "phys_m08",
+    "card": {
+      "id": "fc_phys_08_03_03",
+      "front": "Radioaktiv yemirilishda t vaqtdan keyin QOLGAN (N) va YEMIRILGAN (ΔN) yadrolar qanday topiladi?",
+      "backUz": "Qolgan yadrolar: N(t) = N₀ · 2^(−t / T_½). Yemirilgan yadrolar: ΔN(t) = N₀ − N(t) = N₀ · (1 − 2^(−t / T_½)).",
+      "backRu": "Нераспавшиеся (оставшиеся): N(t) = N₀ · 2^(−t / T_½). Распавшиеся: ΔN(t) = N₀ − N(t).",
+      "example": "t = 3·T_½ da N = N₀ / 8 (12,5%) qoladi, ΔN = 7/8 · N₀ (87,5%) yemirilgan bo‘ladi!",
+      "exampleUz": "Savol oxiridagi bitta so‘z («qoldi» vs «yemirildi») javobni belgilaydi!",
+      "exampleRu": "Внимательно читайте вопрос: «осталось» или «распалось»!",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_08_04",
+    "moduleId": "phys_m08",
+    "card": {
+      "id": "fc_phys_08_04_01",
+      "front": "Yadro reaktorida sekinlatkich (grafit, D₂O, H₂O) va boshqaruv sterjenlari (bor, kadmiy) qanday vazifani bajaradi?",
+      "backUz": "Sekinlatkich tez neytronlarni elastik to‘qnashuvda termik tezlikkacha sekinlatadi (²³⁵U sekin neytronni yaxshi tutadi). Bor va kadmiy boshqaruv sterjenlari esa ortiqcha neytronlarni YUTIB k = 1,00 ni saqlaydi!",
+      "backRu": "Замедлитель (графит, вода) снижает скорость нейтронов, а регулирующие стержни (бор, кадмий) ПОГЛОЩАЮТ нейтроны, удерживая k = 1!",
+      "example": "Sterjenlar pastga tushirilsa k < 1 bo‘lib reaktor to‘xtaydi.",
+      "exampleUz": "Yadro fizikasidan eng ko‘p tushadigan konseptual savol!",
+      "exampleRu": "Самый частый концептуальный вопрос по ядерному реактору!",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_08_04",
+    "moduleId": "phys_m08",
+    "card": {
+      "id": "fc_phys_08_04_02",
+      "front": "Qachon yadro reaksiyasida energiya ajralib chiqadi (Q > 0) — massalar va bog‘lanish energiyalari orqali qanday yoziladi?",
+      "backUz": "Boshlang‘ich tinchlik massalar yig‘indisi mahsulotlar massasidan KATTA bo‘lganda: Q = (m_bosh − m_oxir)·c² > 0; bog‘lanish energiyalari orqali esa TESKARI tartibda: Q = E_bog‘(oxir) − E_bog‘(bosh) > 0 (mahsulotlar mustahkamroq bog‘langan bo‘ladi!).",
+      "backRu": "Энергия выделяется (Q > 0), когда масса покоя уменьшается (m_нач > m_кон), то есть суммарная энергия связи продуктов БОЛЬШЕ начальной!",
+      "example": "Ham ²³⁵U bo‘linishida, ham ²H + ³H termoyadro sintezida E_bog‘/A ortadi va Q > 0 chiqadi.",
+      "exampleUz": "Ishorani adashtirmaslik uchun oltin qoida!",
+      "exampleRu": "Золотое правило знаков в ядерной энергетике!",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_phys_08_04",
+    "moduleId": "phys_m08",
+    "card": {
+      "id": "fc_phys_08_04_03",
+      "front": "Tinch turgan elektron va pozitron annigilyatsiyasida (e⁻ + e⁺ → 2γ) har bir gamma-kvantning energiyasi nimaga teng?",
+      "backUz": "Elektron va pozitronning tinchlik energiyalari m_e·c² = 0,511 MeV dan teng; impuls saqlanishi uchun qarama-qarshi tomonga uchgan 2 ta fotonning har biri E_γ = 0,511 MeV energiyaga ega bo‘ladi (jami 1,022 MeV)!",
+      "backRu": "По закону сохранения импульса рождаются 2 противоположно направленных γ-кванта с энергией E_γ = m_e·c² = 0,511 МэВ каждый (в сумме 1,022 МэВ)!",
+      "example": "Tibbiyotdagi PET (pozitron-emission tomografiya) skaneri aynan shu ikki 0,511 MeV fotonni qayd etib ishlaydi!",
+      "exampleUz": "Elementar zarralar va tibbiy fizika bog‘lanishi.",
+      "exampleRu": "Основа позитронно-эмиссионной томографии (ПЭТ).",
+      "srsDefaults": {
+        "initialBucket": 1,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    }
+  }
+]

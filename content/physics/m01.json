@@ -1,0 +1,1641 @@
+{
+  "id": "phys_m01",
+  "title": "Fizika asoslari: SI birliklari, matematik tayanch, vektorlar va grafiklar",
+  "description": "Fizik kattaliklar, Xalqaro birliklar tizimi (SI), 10ⁿ darajalari, o‘lchash noaniqliklari, fizika uchun proporsiya va trigonometriya (sin, cos, tg, Pifagor), vektorlar hamda grafiklar.",
+  "lessons": [
+    {
+      "id": "lesson_phys_01_01",
+      "title": "Fizik kattaliklar, SI birliklar tizimi va o‘lchamliklar tahlili",
+      "description": "Tabiat hodisalarini o‘lchanadigan kattaliklar tiliga o‘tkazish, 7 ta asosiy SI birligi va formulalar o‘lchamligini tekshirish.",
+      "estimatedMinutes": 14,
+      "prerequisites": [],
+      "nextLessonId": "lesson_phys_01_02",
+      "priorKnowledge": [
+        "Oddiy sonlar va o‘nli kasrlar ustida to‘rtta arifmetik amal (+, −, ×, ÷)",
+        "Kundalik hayotdagi uzunlik, vaqt va og‘irlik haqida boshlang‘ich tasavvur"
+      ],
+      "objectives": [
+        "Asosiy va hosilaviy SI birliklarini aniq farqlaydi hamda old qo‘shimchalarni (milli, mikro, kilo, mega) hisoblaydi.",
+        "Berilgan kattaliklarni (km/soat, g/sm³, daqiqa, litr) masalani yechishdan oldin SI tizimiga xatosiz o‘tkazadi.",
+        "O‘lchamliklar tahlili orqali formulaning fizik jihatdan to‘g‘ri yoki xato yozilganini tekshiradi."
+      ],
+      "phenomenon": "1999-yilda Mars Climate Orbiter kosmik apparati Mars orbitasiga kirishda halokatga uchradi. Sababi oddiy, ammo juda qimmat xato edi: bir muhandislar guruhi kuchni ingliz funt-kuchida hisoblagan, bort dasturi esa uni SI tizimidagi nyuton (N) deb qabul qilgan! Nima uchun butun dunyo olimlari yagona Xalqaro birliklar tizimi — SI dan foydalanadi va har qanday fizik masalaning yarmi birliklarni to‘g‘ri tekshirishdan boshlanadi?",
+      "explanation": [
+        "Fizika — tabiatdagi harakat, materiya, energiya va o‘zaro ta’sir qonunlarini tajriba hamda matematika yordamida o‘rganuvchi fan. Fizik kattalik deb tajribada miqdoriy o‘lchash va son hamda birlik orqali ifodalash mumkin bo‘lgan xossaga aytiladi. Masalan, $L = 2{,}5\\text{ m}$ yozuvida $2{,}5$ — son qiymat, $\\text{m}$ — o‘lchov birligidir; birliksiz yozilgan son fizik ma’noga ega emas.",
+        "1960-yilda qabul qilingan Xalqaro birliklar tizimi (SI — Système International) 7 ta asosiy kattalik ustiga qurilgan: uzunlik — metr ($\\text{m}$), massa — kilogramm ($\\text{kg}$), vaqt — sekund ($\\text{s}$), elektr tok kuchi — amper ($\\text{A}$), termodinamik harorat — kelvin ($\\text{K}$), modda miqdori — mol ($\\text{mol}$) va yorug‘lik kuchi — kandela ($\\text{cd}$). Qolgan barcha birliklar (tezlik $\\text{m/s}$, kuch $\\text{N} = \\text{kg}\\cdot\\text{m/s}^2$, energiya $\\text{J} = \\text{N}\\cdot\\text{m}$) shu 7 ta asosiy birlikdan algebraik ko‘paytirish va bo‘lish orqali hosil qilinadi.",
+        "Juda katta va juda kichik sonlarni oson yozish uchun **10 ning darajalaridan** ($10^n$) foydalanamiz: musbat daraja $1$ raqami ortidagi nollar sonini bildiradi ($10^3 = 1000$, $10^6 = 1\\,000\\,000$), manfiy daraja esa kasr qismga bo‘lishni bildiradi ($10^{-2} = \\frac{1}{100} = 0{,}01$, $10^{-3} = 0{,}001$). Ko‘paytirishda darajalar qo‘shiladi ($10^5 \\cdot 10^{-2} = 10^3$), bo‘lishda ayiriladi ($10^3 / 10^{-3} = 10^6$). Shunga mos SI old qo‘shimchalari: nano ($\\text{n} = 10^{-9}$), mikro ($\\mu = 10^{-6}$), milli ($\\text{m} = 10^{-3}$), santi ($\\text{c} = 10^{-2}$), kilo ($\\text{k} = 10^3$), mega ($\\text{M} = 10^6$), giga ($\\text{G} = 10^9$). Eslab qoling: massaning asosiy SI birligi gramm emas, aynan kilogramm ($\\text{kg}$)!"
+      ],
+      "lawOriginAndLimits": "O‘lchamliklar bir jinsliligi qoidasi (Jozef Furye, 1822): har qanday to‘g‘ri fizik tenglamaning chap va o‘ng tomonlari hamda qo‘shilayotgan har bir had aynan bir xil fizik o‘lchamlikka ega bo‘lishi shart. Metrga sekundni qo‘shib bo‘lmaydi! Ammo o‘lchamliklar tahlili formuladagi o‘lchamsiz son koeffitsiyentni (masalan, $E_k = \\frac{1}{2}mv^2$ dagi $\\frac{1}{2}$ ni yoki $T = 2\\pi\\sqrt{l/g}$ dagi $2\\pi$ ni) topib bera olmaydi — buning uchun tajriba yoki aniq keltirib chiqarish zarur.",
+      "terms": [
+        {
+          "term": "Fizik kattalik",
+          "symbol": "X",
+          "siUnit": "—",
+          "meaning": "Hodisa yoki jismning tajribada o‘lchab, son va birlik bilan ifodalanadigan miqdoriy xossasi.",
+          "en": "Physical quantity",
+          "ru": "Физическая величина"
+        },
+        {
+          "term": "SI asosiy birliklari",
+          "symbol": "m, kg, s, A, K, mol, cd",
+          "siUnit": "SI",
+          "meaning": "Boshqa birliklarga bog‘liq bo‘lmagan yettita tayanch xalqaro o‘lchov birligi.",
+          "en": "SI base units",
+          "ru": "Основные единицы СИ"
+        },
+        {
+          "term": "Hosilaviy birlik",
+          "symbol": "N, J, Pa, W",
+          "siUnit": "kg^a·m^b·s^c",
+          "meaning": "Fizik qonun va ta’rif formulasi orqali asosiy birliklardan keltirib chiqarilgan birlik.",
+          "en": "Derived unit",
+          "ru": "Производная единица"
+        },
+        {
+          "term": "O‘lchamlik",
+          "symbol": "[X]",
+          "siUnit": "L^a M^b T^c",
+          "meaning": "Kattalikning asosiy fizik kattaliklar darajalari orqali ifodasi.",
+          "en": "Dimension",
+          "ru": "Размерность"
+        }
+      ],
+      "formula": {
+        "latex": "1\\text{ km/soat} = \\frac{1000\\text{ m}}{3600\\text{ s}} = \\frac{1}{3{,}6}\\text{ m/s}, \\qquad [F] = \\text{kg}\\cdot\\text{m}\\cdot\\text{s}^{-2} = 1\\text{ N}",
+        "description": "Tezlikni SI birligiga o‘tkazish va kuchning asosiy SI birliklari orqali o‘lchamligi.",
+        "variables": [
+          {
+            "symbol": "m, kg, s",
+            "meaning": "Uzunlik (metr), massa (kilogramm) va vaqt (sekund) asosiy SI birliklari"
+          },
+          {
+            "symbol": "1 L = 10⁻³ m³",
+            "meaning": "Hajmni litrdan kub metrga o‘tkazish koeffitsiyenti"
+          },
+          {
+            "symbol": "1 g/sm³ = 1000 kg/m³",
+            "meaning": "Zichlikni SI birligiga o‘tkazish munosabati"
+          }
+        ]
+      },
+      "workedExamples": [
+        {
+          "title": "1-masala (Standart): Aralash birliklarni SI ga o‘tkazish",
+          "problem": "Tezyurar poyezd v = 72 km/soat o‘zgarmas tezlik bilan t = 2,5 daqiqa harakatlandi. Poyezd massasi m = 400 tonna. Barcha kattaliklarni SI ga o‘tkazing va bosib o‘tilgan yo‘lni toping.",
+          "given": "v = 72 km/soat; t = 2,5 min; m = 400 t",
+          "formulaLatex": "v = \\frac{72}{3{,}6}\\text{ m/s}, \\quad t = 2{,}5 \\cdot 60\\text{ s}, \\quad s = v \\cdot t",
+          "solutionSteps": [
+            "Tezlikni SI birligiga o‘tkazamiz: v = 72 / 3,6 = 20 m/s.",
+            "Vaqtni sekundga o‘tkazamiz: t = 2,5 × 60 = 150 s.",
+            "Massani kilogrammga o‘tkazamiz: m = 400 × 1000 = 4 · 10⁵ kg.",
+            "Yo‘lni hisoblaymiz: s = 20 m/s × 150 s = 3000 m."
+          ],
+          "answer": "v = 20 m/s; t = 150 s; m = 4·10⁵ kg; s = 3000 m"
+        },
+        {
+          "title": "2-masala (Milliy sertifikat): O‘lchamliklar tahlili",
+          "problem": "Kinetik energiya E_k = ½ m v² hamda mexanik quvvat P = E_k / t formulalaridan foydalanib, joul (J) va vatt (W) birliklarining asosiy SI birliklaridagi ifodasini toping.",
+          "given": "[m] = kg; [v] = m/s; [t] = s",
+          "formulaLatex": "[E_k] = [m][v]^2, \\qquad [P] = \\frac{[E_k]}{[t]}",
+          "solutionSteps": [
+            "O‘lchamsiz 1/2 koeffitsiyent birlikka ta’sir qilmaydi: [E_k] = kg · (m/s)² = kg·m²·s⁻².",
+            "Demak, 1 J = 1 kg·m²·s⁻².",
+            "Quvvat o‘lchamligini topish uchun energiya o‘lchamligini vaqt birligi s ga bo‘lamiz: [P] = (kg·m²·s⁻²) / s = kg·m²·s⁻³."
+          ],
+          "answer": "1 J = kg·m²·s⁻²; 1 W = kg·m²·s⁻³"
+        }
+      ],
+      "visual": {
+        "kind": "vectors",
+        "simKind": "measurement_si",
+        "title": "Uzunlik, vaqt va massani SI tizimida uyg‘un o‘lchash",
+        "caption": "Santimetr, daqiqa va grammda olingan dastlabki o‘lchovlar yagona SI bazasiga (m, s, kg) o‘tkazilgandagina formulalar to‘g‘ri natija beradi.",
+        "altText": "Chizg‘ich va kaliper yordamida buyum uzunligini SI metr birligiga o‘tkazish sxemasi",
+        "callouts": [
+          {
+            "symbol": "L_SI",
+            "label": "Metr — uzunlikning asosiy SI birligi",
+            "valueHint": "1 m = 100 sm = 1000 mm"
+          },
+          {
+            "symbol": "t_SI",
+            "label": "Sekund — vaqtning asosiy SI birligi",
+            "valueHint": "1 min = 60 s, 1 soat = 3600 s"
+          },
+          {
+            "symbol": "m_SI",
+            "label": "Kilogramm — massaning asosiy SI birligi",
+            "valueHint": "1 kg = 1000 g"
+          }
+        ]
+      },
+      "lab": {
+        "simKind": "measurement_si",
+        "title": "SI konvertori va fizik o‘lchash stendi",
+        "goal": "Uzunlik (sm), vaqt (min) va massa (g) qiymatlarini o‘zgartirib, SI birliklari hamda hosilaviy tezlik va og‘irlikning o‘zgarishini tekshiring.",
+        "formulaLatex": "v = \\frac{L / 100}{60 \\cdot t}, \\qquad P = \\frac{m}{1000} \\cdot g",
+        "predictionPrompt": "Agar uzunlik sm o‘rniga bevosita m deb, vaqt esa min o‘rniga s deb formulaga qo‘yilsa (masalan 120 sm va 2 min), hisoblangan tezlik haqiqiy SI qiymatidan necha marta xato chiqadi?",
+        "predictionOptions": [
+          "6000 marta katta chiqadi",
+          "60 marta kichik chiqadi",
+          "100 marta katta chiqadi",
+          "Xato bo‘lmaydi, nisbat o‘zgarmaydi"
+        ],
+        "correctPredictionIndex": 0,
+        "predictionExplanation": "120 / 2 = 60 chiqadi, vaholanki SI da 1,2 m / 120 s = 0,01 m/s! Demak 60 / 0,01 = 6000 marta xato yuzaga keladi.",
+        "instructions": [
+          "L = 180 sm, t = 1,5 min va m = 2500 g qiymatlarini slayderlarda o‘rnating.",
+          "«O‘lchovni yozish» tugmasi bilan natijani jadvalga kiriting va SI ustunini tekshiring."
+        ],
+        "conclusion": "Har qanday hisobiy masalada sonlarni formulaga qo‘yishdan avval barcha kattaliklarni yagona SI tizimiga (m, kg, s) keltirish ko‘p karrali xatolarning oldini oladi.",
+        "safetyLevel": "safe_home",
+        "safetyNote": "Uyda metall chizg‘ich va oshxona tarozisidan foydalanganda o‘tkir qirralarga ehtiyot bo‘ling va tarozining maksimal yuk chegarasidan oshmang."
+      },
+      "graphAnalysis": "SI konvertatsiya grafigi L(m) = 0,01 · L(sm) koordinata boshidan o‘tuvchi to‘g‘ri chiziqdan iborat bo‘lib, uning burchak koeffitsiyenti k = 0,01 m/sm o‘zgarmas o‘tkazish ko‘paytuvchisini bildiradi. Chiziqli o‘tkazishlarda grafik qiyaligi ikki birlikning o‘zaro nisbatiga teng.",
+      "practicalActivity": {
+        "title": "Xonadagi uch jismni SI birliklarida pasportlash",
+        "goal": "Oddiy o‘lchov vositalari bilan uzunlik, yuza va o‘rtacha qadam tezligini SI da aniqlash.",
+        "safetyLevel": "safe_home",
+        "safetyRules": [
+          "Yurish tezligini o‘lchashda tekis, to‘siqsiz yo‘lakni tanlang.",
+          "Shisha idishlar bilan hajm o‘lchaganda sirpanishdan ehtiyot bo‘ling."
+        ],
+        "measuredQuantities": [
+          "Stol uzunligi va eni (sm → m)",
+          "Stol yuzi (m²)",
+          "10 qadam masofasi va vaqti (s)"
+        ],
+        "steps": [
+          "Dars stolining bo‘yi va enini santimetrda o‘lchab, metrga o‘tkazing va yuzasini S = a·b (m²) da hisoblang.",
+          "Telefon sekundomeri yordamida 5 metr masofani oddiy qadamda bosib o‘tish vaqtini o‘lchang va v = s/t (m/s) hamda km/soat dagi tezligingizni toping."
+        ],
+        "expectedOutcome": "Oddiy piyoda tezligi taxminan 1,1–1,5 m/s (4–5,4 km/soat) oralig‘ida chiqishi kuzatiladi."
+      },
+      "commonMistakes": [
+        "Massaning asosiy SI birligini gramm (g) deb o‘ylash — SI da asosiy birlik kilogramm (kg) hisoblanadi.",
+        "km/soat ni m/s ga o‘tkazishda 3,6 ga bo‘lish o‘rniga 3,6 ga ko‘paytirib yuborish (masalan, 36 km/soat = 10 m/s ekanini tekshiruv mezoni sifatida eslab qoling!).",
+        "Yuza va hajm birliklarida darajani unutish: 1 m² = 100 sm² EMAS, balki 1 m² = (100 sm)² = 10⁴ sm²; 1 m³ = 10⁶ sm³."
+      ],
+      "flashcards": [
+        {
+          "id": "fc_phys_01_01_01",
+          "front": "SI tizimidagi 7 ta asosiy birlik qaysilar?",
+          "backUz": "Metr (m), kilogramm (kg), sekund (s), amper (A), kelvin (K), mol (mol), kandela (cd).",
+          "backRu": "Метр (м), килограмм (кг), секунда (с), ампер (А), кельвин (К), моль (моль), кандела (кд).",
+          "example": "F = m·a formulasidan 1 N = 1 kg·m/s² hosilaviy birligi chiqadi.",
+          "exampleUz": "Kuch birligi nyuton uchta asosiy SI birligidan tuzilgan.",
+          "exampleRu": "Единица силы ньютон выражается через три основные единицы СИ."
+        },
+        {
+          "id": "fc_phys_01_01_02",
+          "front": "Tezlikni km/soat dan m/s ga va g/sm³ ni kg/m³ ga qanday o‘tkazamiz?",
+          "backUz": "km/soat qiymatini 3,6 ga bo‘lamiz (36 km/soat = 10 m/s). Zichlikda 1 g/sm³ = 1000 kg/m³.",
+          "backRu": "Делим км/ч на 3,6 (36 км/ч = 10 м/с). Для плотности: 1 г/см³ = 1000 кг/м³.",
+          "example": "72 km/soat = 20 m/s; suv zichligi 1 g/sm³ = 1000 kg/m³.",
+          "exampleUz": "Milliy sertifikat masalalarida eng ko‘p uchraydigan ikki o‘tkazish.",
+          "exampleRu": "Два самых частых перевода единиц в задачах сертификата."
+        },
+        {
+          "id": "fc_phys_01_01_03",
+          "front": "1 sm² va 1 litr (L) necha m² va m³ ga teng?",
+          "backUz": "1 sm² = 10⁻⁴ m²; 1 L = 1 dm³ = 10⁻³ m³ = 1000 sm³.",
+          "backRu": "1 см² = 10⁻⁴ м²; 1 л = 1 дм³ = 10⁻³ м³ = 1000 см³.",
+          "example": "S = 25 sm² = 25 · 10⁻⁴ m²; V = 4 L = 0,004 m³.",
+          "exampleUz": "Kvadrat va kub birliklarda o‘nlik daraja ham kvadrat yoki kubga oshadi.",
+          "exampleRu": "При возведении единицы в степень показатель степени умножается."
+        }
+      ],
+      "quiz": [
+        {
+          "id": "q_phys_01_01_01",
+          "tier": "beginner",
+          "difficulty": "easy",
+          "prompt": "Quyidagi qatorlarning qaysi birida faqat Xalqaro birliklar tizimining (SI) asosiy birliklari keltirilgan?",
+          "options": [
+            "metr (m), kilogramm (kg), sekund (s), amper (A), kelvin (K)",
+            "metr (m), gramm (g), sekund (s), nyuton (N), joul (J)",
+            "kilometr (km), kilogramm (kg), soat (h), volt (V), vatt (W)",
+            "metr (m), nyuton (N), paskal (Pa), kulon (C), gradus Selsiy (°C)"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Metr, kilogramm, sekund, amper va kelvin SI tizimining 7 ta asosiy birliklari tarkibiga kiradi.",
+            "Gramm asosiy birlik emas (kg asosiy), nyuton va joul esa hosilaviy birliklardir.",
+            "Kilometr va soat karrali birliklar, volt va vatt esa hosilaviy birliklardir.",
+            "Nyuton, paskal va kulon hosilaviy birliklar, asosiy harorat birligi esa kelvin (K) hisoblanadi."
+          ]
+        },
+        {
+          "id": "q_phys_01_01_02",
+          "tier": "intermediate",
+          "difficulty": "medium",
+          "prompt": "Avtomobil 54 km/soat o‘zgarmas tezlik bilan 2 daqiqa davomida to‘g‘ri yo‘lda harakatlandi. Bosib o‘tilgan yo‘lni SI asosiy birligida toping.",
+          "options": [
+            "1800 m",
+            "108 m",
+            "30 m",
+            "388,8 m"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "SI ga o‘tkazamiz: v = 54 / 3,6 = 15 m/s, t = 2 · 60 = 120 s. Yo‘l s = v · t = 15 · 120 = 1800 m.",
+            "54 ni 2 ga ko‘paytirish birliklarni SI tizimiga keltirmaslik oqibatidir.",
+            "15 m/s tezlikni 120 s o‘rniga 2 ga ko‘paytirish vaqtni sekundga o‘tkazmaslikdan kelib chiqadi.",
+            "54 ni 3,6 ga bo‘lish o‘rniga ko‘paytirib yuborilganda shu qiymat hosil bo‘ladi."
+          ]
+        },
+        {
+          "id": "q_phys_01_01_03",
+          "tier": "advanced",
+          "difficulty": "medium",
+          "prompt": "Hosilaviy fizik kattaliklarni ularning asosiy SI birliklari orqali ifodasi bilan to‘g‘ri moslashtiring: 1) Kuch (N); 2) Bosim (Pa); 3) Quvvat (W). A) kg·m²·s⁻³; B) kg·m·s⁻²; C) kg·m⁻¹·s⁻².",
+          "options": [
+            "1-B, 2-C, 3-A",
+            "1-B, 2-A, 3-C",
+            "1-C, 2-B, 3-A",
+            "1-A, 2-C, 3-B"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "1 N = kg·m·s⁻² (B); 1 Pa = N/m² = kg·m⁻¹·s⁻² (C); 1 W = J/s = kg·m²·s⁻³ (A). Demak, 1-B, 2-C, 3-A.",
+            "Bosim va quvvat ifodalari o‘rni almashib qolgan.",
+            "Kuchda uzunlik darajasi +1 bo‘ladi, −1 emas.",
+            "kg·m²·s⁻³ quvvatning o‘lchamligi bo‘lib, kuchga tegishli emas."
+          ]
+        },
+        {
+          "id": "q_phys_01_01_04",
+          "tier": "national_certificate",
+          "difficulty": "hard",
+          "prompt": "Idishga zichligi 0,8 g/sm³ bo‘lgan 25 L kerosin quyildi. Suyuqlikning massasini SI asosiy birligida (kg) aniqlang.",
+          "options": [
+            "20 kg",
+            "2 kg",
+            "31,25 kg",
+            "200 kg"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "SI da ρ = 0,8 · 1000 = 800 kg/m³ va V = 25 · 10⁻³ = 0,025 m³. Massa m = ρ · V = 800 · 0,025 = 20 kg.",
+            "Hajm yoki zichlik o‘nlik darajasida bitta nol kam olingan.",
+            "Massani topishda V ni ρ ga bo‘lish emas, ko‘paytirish kerak (m = ρV).",
+            "1 L = 10⁻³ m³ o‘rniga 10⁻² m³ olinganda 10 marta katta natija chiqadi."
+          ]
+        },
+        {
+          "id": "q_phys_01_01_05",
+          "tier": "aplus_challenge",
+          "difficulty": "hard",
+          "prompt": "Aerodinamikada havoda harakatlanayotgan jismga ta’sir etuvchi qarshilik kuchi F = C_d · ρ · S · v² / 2 formula bilan ifodalanadi (ρ — havo zichligi, S — ko‘ndalang kesim yuzi, v — tezlik). Qarshilik koeffitsiyenti C_d ning SI dagi o‘lchamligini toping.",
+          "options": [
+            "O‘lchamsiz kattalik (1)",
+            "kg · m⁻¹ · s⁻¹",
+            "m · s⁻²",
+            "N · s / m"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "[ρ · S · v²] = (kg·m⁻³) · m² · (m²·s⁻²) = kg·m·s⁻² = [F]. Chap va o‘ng o‘lchamliklar teng bo‘lgani sababli C_d o‘lchamsiz kattalik (1) bo‘ladi.",
+            "kg·m⁻¹·s⁻¹ dinamik qovushoqlik o‘lchamligi bo‘lib, C_d ga mos emas.",
+            "m·s⁻² tezlanish o‘lchamligi hisoblanadi.",
+            "Zichlik va yuza ko‘paytmasi inobatga olinganda birliklar to‘liq qisqaradi."
+          ]
+        }
+      ],
+      "reinforcement": {
+        "id": "q_phys_01_01_reinf",
+        "tier": "intermediate",
+        "difficulty": "medium",
+        "prompt": "Qirrasi 5 sm bo‘lgan yaxlit mis kubikning zichligi 8,9 g/sm³ ga teng. Kubikning massasini SI asosiy birligida (kg) toping.",
+        "options": [
+          "1,1125 kg",
+          "0,445 kg",
+          "11,125 kg",
+          "0,2225 kg"
+        ],
+        "correctIndex": 0,
+        "explanations": [
+          "Kub hajmi V = (5 sm)³ = 125 sm³. Massa m = 8,9 g/sm³ · 125 sm³ = 1112,5 g = 1,1125 kg.",
+          "Hajmni hisoblashda 5³ o‘rniga 50 olingan.",
+          "Grammdan kilogrammga o‘tishda 1000 o‘rniga 100 ga bo‘lingan.",
+          "Hajmni topishda 5² = 25 sm² yuza olingan."
+        ]
+      },
+      "summary": [
+        "Fizikada har bir kattalik son qiymat va birlik bilan yoziladi; hisoblashlar oldidan barcha ma’lumotlar SI (m, kg, s, A, K, mol, cd) tizimiga keltiriladi.",
+        "O‘lchamliklar tahlili har qanday yechilgan masalaning oxirgi javobini bir soniyada tekshirish imkonini beradi."
+      ],
+      "nextStepBridge": "Keyingi darsda har qanday real o‘lchash asbobida uchraydigan noaniqlik, bo‘linma qiymati va ilmiy yozuv qoidalarini o‘rganamiz.",
+      "provenance": [
+        "UZBMB Fizika fanidan Milliy sertifikat spetsifikatsiyasi (Fizika asoslari va SI birliklari bo‘limi)",
+        "BIPM SI Brochure (9th edition) — International System of Units",
+        "OpenStax University Physics Volume 1, Chapter 1 (CC BY 4.0 — mustaqil metodik qayta ishlangan)"
+      ]
+    },
+    {
+      "id": "lesson_phys_01_02",
+      "title": "O‘lchash noaniqligi, asbob aniqligi va ilmiy yozuv",
+      "description": "Asbobning bo‘linma qiymati, absolyut va nisbiy noaniqlik, takroriy o‘lchashlar o‘rtachasi hamda sonlarni standart ilmiy shaklda yozish.",
+      "estimatedMinutes": 14,
+      "prerequisites": [
+        "lesson_phys_01_01"
+      ],
+      "nextLessonId": "lesson_phys_01_03",
+      "priorKnowledge": [
+        "SI asosiy birliklari va o‘nlik old qo‘shimchalar (lesson_phys_01_01)",
+        "Foiz va arifmetik o‘rtacha tushunchasi"
+      ],
+      "objectives": [
+        "Shkalali asbobning bo‘linma qiymatini va absolyut o‘lchash noaniqligini mustaqil aniqlaydi.",
+        "Absolyut va nisbiy noaniqlikni hisoblab, natijani X = X̄ ± ΔX ko‘rinishida yozadi.",
+        "Mikro va makro kattaliklarni A · 10ⁿ (1 ≤ A < 10) standart ilmiy ko‘rinishda ifodalaydi."
+      ],
+      "phenomenon": "Ikki o‘quvchi bitta metall sterjenni o‘lchadi: biri maktab chizg‘ichida «50 mm», ikkinchisi shtangensirkulda «50,05 mm» dedi. Qaysi natija ishonchliroq? Yoki avtomobil yo‘lini o‘lchashda 1 metr farq qilish bilan ko‘z mikrojarrohligida 1 millimetr farq qilish bir xil ahamiyatga egami? Fizikada mutlaq ideal o‘lchash bo‘lmaydi — haqiqiy olim har doim o‘lchovning aniqlik chegarasini ham biladi!",
+      "explanation": [
+        "Shkalali asbob (chizg‘ich, menzurka, ampermetr, termometr) bilan ishlashda birinchi qadam — bo‘linma qiymatini ($c$) topishdir. Buning uchun shkaladagi yonma-yon yozilgan ikki son ayirmasi ular orasidagi bo‘laklar (oraliqlar, chiziqchalar emas!) soniga bo‘linadi: $c = (B - A)/n$. Ko‘pchilik o‘quv asboblarida asbobning absolyut noaniqligi bo‘linma qiymatining yarmiga teng olinadi: $\\Delta X_{\\text{asb}} = c / 2$.",
+        "Absolyut noaniqlik ($\\Delta X$) o‘lchanayotgan kattalik birligida ifodalanadi va haqiqiy qiymat joylashgan $[\\bar{X} - \\Delta X;\\; \\bar{X} + \\Delta X]$ oraliqni ko‘rsatadi. Ammo o‘lchash sifatini solishtirish uchun nisbiy noaniqlik $\\varepsilon = (\\Delta X / \\bar{X}) \\cdot 100\\%$ ishlatiladi. Nisbiy noaniqlik qancha kichik bo‘lsa, tajriba shuncha aniq bajarilgan hisoblanadi.",
+        "Tasodifiy ta’sirlarni kamaytirish uchun tajriba $N$ marta takrorlanadi va o‘rtacha arifmetik qiymat $\\bar{X} = (X_1 + X_2 + \\dots + X_N)/N$ olinadi. Juda katta yoki kichik sonlar esa standart ilmiy yozuvda $A \\cdot 10^n$ ($1 \\le A < 10$, $n \\in \\mathbb{Z}$) shaklida ifodalanadi: masalan, elektron zaryadi $e = 1{,}6 \\cdot 10^{-19}\\text{ C}$."
+      ],
+      "lawOriginAndLimits": "Bilvosita o‘lchashlarda noaniqliklar tarqalish qoidasi: kattaliklar qo‘shilganda yoki ayirilganda ularning absolyut noaniqliklari qo‘shiladi ($\\Delta(a \\pm b) = \\Delta a + \\Delta b$), ko‘paytirilganda yoki bo‘linganda esa nisbiy noaniqliklari qo‘shiladi ($\\varepsilon_{a\\cdot b} = \\varepsilon_a + \\varepsilon_b$). Bu chiziqli formula nisbiy noaniqlik kichik ($\\varepsilon \\ll 100\\%$) bo‘lgan standart laboratoriya sharoitlarida o‘rinli.",
+      "terms": [
+        {
+          "term": "Bo‘linma qiymati",
+          "symbol": "c",
+          "siUnit": "[X]",
+          "meaning": "Asbob shkalasidagi ikki qo‘shni chiziqcha orasiga mos keladigan kattalik miqdori.",
+          "en": "Scale division value",
+          "ru": "Цена деления"
+        },
+        {
+          "term": "Absolyut noaniqlik",
+          "symbol": "ΔX",
+          "siUnit": "[X]",
+          "meaning": "O‘lchangan qiymatning haqiqiy qiymatdan maksimal chetlanish chegarasi.",
+          "en": "Absolute uncertainty",
+          "ru": "Абсолютная погрешность"
+        },
+        {
+          "term": "Nisbiy noaniqlik",
+          "symbol": "ε",
+          "siUnit": "%",
+          "meaning": "Absolyut noaniqlikning o‘rtacha o‘lchangan qiymatga nisbati (foizda).",
+          "en": "Relative uncertainty",
+          "ru": "Относительная погрешность"
+        },
+        {
+          "term": "Ilmiy yozuv",
+          "symbol": "A · 10ⁿ",
+          "siUnit": "—",
+          "meaning": "Sonni 1 ≤ A < 10 mantissa va 10 ning butun darajasi ko‘paytmasi shaklida yozish.",
+          "en": "Scientific notation",
+          "ru": "Стандартный вид числа"
+        }
+      ],
+      "formula": {
+        "latex": "c = \\frac{B - A}{n}, \\qquad X = \\bar{X} \\pm \\Delta X, \\qquad \\varepsilon = \\frac{\\Delta X}{\\bar{X}} \\cdot 100\\%",
+        "description": "Shkala bo‘linma qiymati, ishonchli oraliq va nisbiy noaniqlik formulalari.",
+        "variables": [
+          {
+            "symbol": "A, B va n",
+            "meaning": "Shkaladagi ikki yozuvli belgi va ular orasidagi bo‘laklar soni"
+          },
+          {
+            "symbol": "ΔX = c / 2",
+            "meaning": "Standart shkalali asbobning o‘qish noaniqligi"
+          },
+          {
+            "symbol": "ε (%)",
+            "meaning": "O‘lchash sifatini baholovchi o‘lchamsiz nisbiy ko‘rsatkich"
+          }
+        ]
+      },
+      "workedExamples": [
+        {
+          "title": "1-masala (Standart): Chizg‘ich aniqligi va nisbiy noaniqlik",
+          "problem": "Chizg‘ichda 2 sm va 3 sm sonlari orasi 10 ta teng bo‘lakka bo‘lingan. Qalam uzunligi 12,5 sm chiqdi. Natijani ΔL bilan yozing va nisbiy noaniqlikni toping.",
+          "given": "A = 2 sm, B = 3 sm, n = 10; L̄ = 12,5 sm",
+          "formulaLatex": "c = \\frac{3 - 2}{10}\\text{ sm}, \\quad \\Delta L = \\frac{c}{2}, \\quad \\varepsilon = \\frac{\\Delta L}{\\bar{L}}\\cdot 100\\%",
+          "solutionSteps": [
+            "Bo‘linma qiymati: c = 1 sm / 10 = 0,1 sm = 1 mm.",
+            "Absolyut noaniqlik: ΔL = 0,1 / 2 = 0,05 sm.",
+            "Nisbiy noaniqlik: ε = (0,05 / 12,5) × 100% = 0,4%."
+          ],
+          "answer": "L = (12,50 ± 0,05) sm; ε = 0,4%"
+        },
+        {
+          "title": "2-masala (Milliy sertifikat): Bilvosita yuza o‘lchovi noaniqligi",
+          "problem": "To‘g‘ri to‘rtburchak plastinka bo‘yi a = (25,0 ± 0,5) sm, eni b = (10,0 ± 0,1) sm. Plastinka yuzasi S = a·b ni hisoblashdagi nisbiy va absolyut noaniqlikni toping.",
+          "given": "a = 25,0 sm, Δa = 0,5 sm; b = 10,0 sm, Δb = 0,1 sm",
+          "formulaLatex": "\\varepsilon_S = \\frac{\\Delta a}{a} + \\frac{\\Delta b}{b}, \\qquad \\Delta S = S \\cdot \\varepsilon_S",
+          "solutionSteps": [
+            "O‘rtacha yuza: S = 25,0 × 10,0 = 250 sm².",
+            "Tomonlarning nisbiy noaniqliklari: ε_a = (0,5 / 25,0)·100% = 2%; ε_b = (0,1 / 10,0)·100% = 1%.",
+            "Ko‘paytma uchun nisbiy noaniqliklar qo‘shiladi: ε_S = 2% + 1% = 3%.",
+            "Absolyut noaniqlik: ΔS = 250 × 0,03 = 7,5 sm²."
+          ],
+          "answer": "S = (250,0 ± 7,5) sm²; ε_S = 3%"
+        }
+      ],
+      "visual": {
+        "kind": "vectors",
+        "simKind": "measurement_error",
+        "title": "Shkala bo‘linma qiymati va ±ΔL ishonchli oraliq zonasi",
+        "caption": "Sariq shaffof soha buyumning haqiqiy uzunligi yotadigan [L̄ − ΔL; L̄ + ΔL] ishonchli intervalni ko‘rsatadi.",
+        "altText": "Millimetrli shkala ustida jism uzunligi va noaniqlik chegarasi tasviri",
+        "callouts": [
+          {
+            "symbol": "c",
+            "label": "Eng kichik bo‘linma qiymati",
+            "valueHint": "c = (B − A) / n"
+          },
+          {
+            "symbol": "±ΔL",
+            "label": "Ishonchli chegara kengligi",
+            "valueHint": "ΔL = c / 2"
+          },
+          {
+            "symbol": "ε",
+            "label": "Nisbiy aniqlik ko‘rsatkichi",
+            "valueHint": "Buyum kattalashsa ε kamayadi"
+          }
+        ]
+      },
+      "lab": {
+        "simKind": "measurement_error",
+        "title": "O‘lchash aniqligi va nisbiy noaniqlik laboratoriyasi",
+        "goal": "Buyum uzunligi L₀, shkala bo‘linma qiymati c va takroriy o‘lchashlar soni N ni o‘zgartirib, nisbiy noaniqlik ε(%) qanday o‘zgarishini tadqiq qiling.",
+        "formulaLatex": "\\Delta L = \\frac{c}{2}, \\qquad \\varepsilon = \\frac{\\Delta L}{L_0} \\cdot 100\\%",
+        "predictionPrompt": "Bir xil chizg‘ich (ΔL = 0,5 mm) bilan 25 mm uzunlikdagi mixni va 100 mm uzunlikdagi qalamni o‘lchasak, qaysi birida nisbiy noaniqlik ε kichik (ya’ni o‘lchash aniqroq) bo‘ladi?",
+        "predictionOptions": [
+          "100 mm li qalamda 4 marta kichik (aniqroq) bo‘ladi",
+          "25 mm li mixda 4 marta kichik bo‘ladi",
+          "Ikkalasida bir xil bo‘ladi, chunki chizg‘ich bitta",
+          "Nisbiy noaniqlik buyum uzunligiga bog‘liq emas"
+        ],
+        "correctPredictionIndex": 0,
+        "predictionExplanation": "ε = (ΔL / L₀)·100%: qalam uzunligi 4 marta katta bo‘lgani uchun ε = 0,5% chiqadi, mixda esa ε = 2,0% (4 marta katta noaniqlik).",
+        "instructions": [
+          "c = 1 mm holatda avval L₀ = 25 mm, so‘ng L₀ = 100 mm qo‘yib, har ikki holatni jadvalga yozing.",
+          "Bo‘linma qiymati c ni 0,5 mm ga tushirib aniqlik qanday oshishini kuzating."
+        ],
+        "conclusion": "Kichik buyumlarni katta bo‘linmali chizg‘ichda o‘lchash katta nisbiy noaniqlik beradi; kichik o‘lchamlar uchun shtangensirkul yoki mikrometr tanlanadi.",
+        "safetyLevel": "safe_home",
+        "safetyNote": "O‘lchash vaqtida ko‘zni shkala chizig‘iga tik (perpendikulyar) tuting — yon tomondan qarash parallaks buzilishini keltirib chiqaradi."
+      },
+      "graphAnalysis": "Nisbiy noaniqlik grafigi ε(L) = (ΔL / L)·100% teskari proporsionallik (giperbola) egri chizig‘idir: L kichik sohada grafik tik ko‘tariladi (noaniqlik keskin ortadi), L katta sohada esa gorizontal o‘qqa yaqinlashadi.",
+      "practicalActivity": {
+        "title": "Qatorlash usuli bilan kitob varag‘i qalinligini yuqori aniqlikda topish",
+        "goal": "Oddiy millimetrli chizg‘ich bilan 1 mm dan kichik bo‘lgan varaq qalinligini o‘lchash.",
+        "safetyLevel": "safe_home",
+        "safetyRules": [
+          "Kitob sahifalarini qattiq buklamasdan tekis siqib o‘lchang."
+        ],
+        "measuredQuantities": [
+          "200 bet (100 varaq) umumiy qalinligi H (mm)",
+          "Bitta varaq qalinligi d = H / 100 (mm)",
+          "Absolyut noaniqlik Δd = ΔH / 100"
+        ],
+        "steps": [
+          "Kitobning 1-betidan 200-betigacha (100 ta varaq!) qismini chizg‘ich bilan o‘lchang.",
+          "Olingan H va ΔH = 0,5 mm qiymatlarini 100 ga bo‘lib, bitta varaq qalinligini (d ± Δd) mm va m da ilmiy yozuvda ifodalang."
+        ],
+        "expectedOutcome": "100 ta varaq birgalikda o‘lchangani sababli bitta varaq uchun absolyut noaniqlik 100 marta kamayib, Δd = 0,005 mm = 5·10⁻⁶ m aniqlikka erishiladi!"
+      },
+      "commonMistakes": [
+        "Bo‘linma qiymatini topishda oraliqlar (bo‘laklar) soni o‘rniga chiziqchalar soniga bo‘lib yuborish.",
+        "Parallaks ta’siri: shkalaga qiya burchak ostida qarab noto‘g‘ri son o‘qish.",
+        "Ilmiy yozuvda 45 · 10⁻⁸ ko‘rinishda qoldirish — standart shaklda mantissa 1 ≤ A < 10 bo‘lishi shart: 4,5 · 10⁻⁷."
+      ],
+      "flashcards": [
+        {
+          "id": "fc_phys_01_02_01",
+          "front": "Asbob shkalasining bo‘linma qiymati qanday topiladi?",
+          "backUz": "c = (B − A) / n: ikki qo‘shni sonli belgi ayirmasi ular orasidagi bo‘laklar (oraliqlar) soniga bo‘linadi.",
+          "backRu": "c = (B − A) / n: разность двух соседних числовых отметок делится на число делений между ними.",
+          "example": "20 mL va 40 mL orasida 4 bo‘lak bo‘lsa, c = (40 − 20)/4 = 5 mL.",
+          "exampleUz": "Chiziqchalar emas, oraliqlar sanaladi!",
+          "exampleRu": "Считаем промежутки, а не штрихи!"
+        },
+        {
+          "id": "fc_phys_01_02_02",
+          "front": "Nisbiy noaniqlik ε qanday hisoblanadi?",
+          "backUz": "ε = (ΔX / X̄) · 100%. U o‘lchamsiz (foizda) bo‘lib, o‘lchash sifatini ko‘rsatadi.",
+          "backRu": "ε = (ΔX / X̄) · 100%. Безразмерная величина в процентах, характеризующая точность измерения.",
+          "example": "L = (50,0 ± 0,5) mm bo‘lsa, ε = (0,5 / 50)·100% = 1%.",
+          "exampleUz": "ε qancha kichik bo‘lsa, o‘lchash shuncha sifatli.",
+          "exampleRu": "Чем меньше ε, тем точнее эксперимент."
+        },
+        {
+          "id": "fc_phys_01_02_03",
+          "front": "Ikki kattalik ko‘paytmasi Z = X · Y uchun nisbiy noaniqlik qanday topiladi?",
+          "backUz": "Ko‘paytma yoki bo‘linmaning nisbiy noaniqligi hadlarning nisbiy noaniqliklari yig‘indisiga teng: ε_Z = ε_X + ε_Y.",
+          "backRu": "При умножении и делении относительные погрешности складываются: ε_Z = ε_X + ε_Y.",
+          "example": "ε_a = 1% va ε_b = 2% bo‘lsa, yuza S = a·b uchun ε_S = 3%.",
+          "exampleUz": "X² daraja bo‘lsa ε_(X²) = 2·ε_X bo‘ladi.",
+          "exampleRu": "Для степени Xⁿ относительная погрешность равна n·ε_X."
+        }
+      ],
+      "quiz": [
+        {
+          "id": "q_phys_01_02_01",
+          "tier": "beginner",
+          "difficulty": "easy",
+          "prompt": "Laboratoriya ampermetri shkalasida 1 A va 2 A yozuvlari orasida 5 ta teng bo‘lak (oraliq) mavjud. Asbobning bo‘linma qiymati nechaga teng?",
+          "options": [
+            "0,2 A",
+            "0,25 A",
+            "0,5 A",
+            "0,1 A"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "c = (2 A − 1 A) / 5 = 1 / 5 = 0,2 A.",
+            "Oraliqlar soni 5 ta bo‘lganda ichki chiziqchalar 4 ta bo‘ladi; 4 ga bo‘lish odatiy adashishdir.",
+            "1 A ni 2 ga bo‘lish shkala bo‘laklariga mos kelmaydi.",
+            "0,1 A chiqishi uchun 1 A va 2 A orasida 10 ta bo‘lak bo‘lishi kerak edi."
+          ]
+        },
+        {
+          "id": "q_phys_01_02_02",
+          "tier": "intermediate",
+          "difficulty": "medium",
+          "prompt": "Metall sterjen uzunligi L = (80,0 ± 0,4) mm ko‘rinishida qayd etildi. Ushbu o‘lchashning nisbiy noaniqligi necha foizga teng?",
+          "options": [
+            "0,5 %",
+            "0,4 %",
+            "2,0 %",
+            "5,0 %"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "ε = (ΔL / L̄) · 100% = (0,4 / 80,0) · 100% = 0,5%.",
+            "0,4 mm — bu millimetrda berilgan absolyut ko‘rsatkich, foizdagi nisbiy qiymat emas.",
+            "80 ni 40 deb olib hisoblanganda 2% chiqadi.",
+            "Vergul o‘rnida 10 marta adashilganda 5,0% hosil bo‘ladi."
+          ]
+        },
+        {
+          "id": "q_phys_01_02_03",
+          "tier": "advanced",
+          "difficulty": "medium",
+          "prompt": "Mayatnikning 10 ta tebranish vaqti besh marta takroran o‘lchandi: 12,4 s; 12,6 s; 12,5 s; 12,3 s; 12,7 s. Bitta tebranish davrining o‘rtacha qiymatini toping.",
+          "options": [
+            "1,25 s",
+            "12,5 s",
+            "2,50 s",
+            "1,23 s"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "10 ta tebranishning o‘rtacha vaqti t̄ = (12,4+12,6+12,5+12,3+12,7)/5 = 12,5 s. Bitta tebranish davri T = t̄ / 10 = 1,25 s.",
+            "12,5 s — bu 10 ta to‘liq tebranishga ketgan umumiy o‘rtacha vaqt.",
+            "12,5 s ni 10 o‘rniga 5 (tajribalar soni) ga bo‘lib yuborilgan.",
+            "Faqat eng kichik o‘lchov (12,3 s) olinib 10 ga bo‘lingan."
+          ]
+        },
+        {
+          "id": "q_phys_01_02_04",
+          "tier": "national_certificate",
+          "difficulty": "hard",
+          "prompt": "Ingichka o‘tkazgich simning ko‘ndalang kesim yuzasi S = 0,045 mm² ga teng. Shu yuzani SI asosiy birligida (m²) standart ilmiy yozuvda ifodalang.",
+          "options": [
+            "4,5 · 10⁻⁸ m²",
+            "4,5 · 10⁻⁵ m²",
+            "4,5 · 10⁻⁷ m²",
+            "0,45 · 10⁻⁷ m²"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "1 mm = 10⁻³ m bo‘lgani uchun 1 mm² = (10⁻³ m)² = 10⁻⁶ m². Demak, 0,045 mm² = 4,5 · 10⁻² · 10⁻⁶ m² = 4,5 · 10⁻⁸ m².",
+            "Yuza birligida darajani kvadratga oshirmasdan 10⁻³ ga ko‘paytirilgan.",
+            "0,045 = 4,5 · 10⁻² o‘rniga 4,5 · 10⁻¹ deb olingan.",
+            "Standart ilmiy yozuvda mantissa 1 ≤ A < 10 oralig‘ida bo‘lishi shart (0,45 standart emas)."
+          ]
+        },
+        {
+          "id": "q_phys_01_02_05",
+          "tier": "aplus_challenge",
+          "difficulty": "hard",
+          "prompt": "To‘g‘ri to‘rtburchak shaklidagi yupqa plastinka tomonlari a = (20,0 ± 0,2) sm va b = (10,0 ± 0,3) sm aniqlikda o‘lchandi. Plastinka yuzasini (S = a · b) hisoblashdagi nisbiy noaniqlik necha foizga teng?",
+          "options": [
+            "4,0 %",
+            "2,0 %",
+            "0,5 %",
+            "3,0 %"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "ε_a = (0,2 / 20,0)·100% = 1,0%; ε_b = (0,3 / 10,0)·100% = 3,0%. Ko‘paytma uchun ε_S = ε_a + ε_b = 1,0% + 3,0% = 4,0%.",
+            "Nisbiy qiymatlarni qo‘shish o‘rniga ularning o‘rtacha arifmetigi olingan.",
+            "0,2 + 0,3 = 0,5 sm absolyut yig‘indi foiz deb qabul qilingan.",
+            "Faqat ikkinchi tomonning nisbiy noaniqligi olingan."
+          ]
+        }
+      ],
+      "reinforcement": {
+        "id": "q_phys_01_02_reinf",
+        "tier": "beginner",
+        "difficulty": "easy",
+        "prompt": "Menzurkada 100 mL va 150 mL chiziqlari orasi 10 ta teng bo‘lakka bo‘lingan. Menzurkaning bitta bo‘linma qiymatini toping.",
+        "options": [
+          "5 mL",
+          "10 mL",
+          "2,5 mL",
+          "15 mL"
+        ],
+        "correctIndex": 0,
+        "explanations": [
+          "c = (150 mL − 100 mL) / 10 = 50 / 10 = 5 mL.",
+          "100 mL ni 10 ga bo‘lish ikki yozuv orasidagi farqni olmaslikdan chiqadi.",
+          "2,5 mL — bu c/2 yarim bo‘linma qiymati, bo‘linma qiymatining o‘zi esa 5 mL.",
+          "150 mL ni 10 ga bo‘lish boshlang‘ich 100 mL belgisini ayirmaslik natijasidir."
+        ]
+      },
+      "summary": [
+        "Har bir o‘lchov asbobining aniqlik chegarasi bo‘linma qiymati c = (B − A)/n orqali topiladi.",
+        "Sifatli tajriba kichik nisbiy noaniqlik ε = (ΔX / X̄)·100% bilan tavsiflanadi; ko‘p marta takrorlash va qatorlash usuli aniqlikni oshiradi."
+      ],
+      "nextStepBridge": "Keyingi darsda faqat son qiymati emas, fazodagi yo‘nalishi ham hal qiluvchi bo‘lgan vektor kattaliklar ustida ishlashni boshlaymiz.",
+      "provenance": [
+        "UZBMB Fizika fanidan Milliy sertifikat laboratoriya va asbob ko‘rsatkichlarini o‘qish talablari",
+        "JCGM 100:2008 (GUM) — Evaluation of measurement data",
+        "ISLE Physics Laboratory Methodology (Eugenia Etkina)"
+      ]
+    },
+    {
+      "id": "lesson_phys_01_03",
+      "title": "Fizika uchun matematik tayanch: formulalarni o‘zgartirish, proporsiya, Pifagor va trigonometriya",
+      "description": "Fizik tenglamalardan noma’lum kattalikni ifodalash, to‘g‘ri va teskari proporsiyalar, 10ⁿ darajalari hamda to‘g‘ri burchakli uchburchakda sin, cos, tg va Pifagor teoremasi.",
+      "estimatedMinutes": 16,
+      "prerequisites": [
+        "lesson_phys_01_02"
+      ],
+      "nextLessonId": "lesson_phys_01_04",
+      "priorKnowledge": [
+        "SI birliklari va 10ⁿ darajalari ustida boshlang‘ich amallar (lesson_phys_01_01)",
+        "Kasrlar, kvadrat ildiz va to‘g‘ri burchak (90°) tushunchasi"
+      ],
+      "objectives": [
+        "Har qanday fizik formuladan (kasrli, kvadratik va ildizli) qidirilayotgan noma’lum kattalikni algebraik xatosiz ajratib oladi.",
+        "Fizik qonunlarda kattaliklar necha marta o‘zgarganda natija qanday o‘zgarishini proporsiya va daraja ko‘rsatkichi yordamida hisoblaydi.",
+        "To‘g‘ri burchakli uchburchakda Pifagor teoremasi (c² = a² + b²) hamda sin α, cos α va tg α yordamida kuch va tezlik tashkil etuvchilarini topadi."
+      ],
+      "phenomenon": "Fizikani endi boshlagan ko‘plab o‘quvchilar tabiat hodisasini juda yaxshi tushunadilar-u, masalaga kelganda «E_k = ½mv² dan tezlik v ni qanday topamiz?» yoki «qiya tekislikda nima uchun bir joyda sin 30°, boshqa joyda cos 30° yozildi?» deb qiynaladilar. Aslida matematika — fizikaning qisqa va aniq tili! Atigi to‘rtta matematik qurolni o‘zlashtirsangiz, Milliy sertifikatdagi eng murakkab masalalar ham oddiy konstruktordek yechiladi.",
+      "explanation": [
+        "**1. Formuladan noma’lumni topish va proporsiya:** Tenglikning chap va o‘ng tomonini bir xil nenol songa ko‘paytirish, bo‘lish, kvadratga oshirish yoki ildizdan chiqarish mumkin. Masalan, $E_k = \\frac{1}{2}mv^2$ dan $v$ ni topish uchun avval ikkala tomonni $2$ ga ko‘paytiramiz ($2E_k = mv^2$), keyin $m$ ga bo‘lamiz ($v^2 = \\frac{2E_k}{m}$) va musbat kvadrat ildiz olamiz: $v = \\sqrt{\\frac{2E_k}{m}}$! Yig‘indili teskari kasrlarda esa avval umumiy maxraj beramiz: $\\frac{1}{F} = \\frac{1}{d} + \\frac{1}{f} \\implies \\frac{1}{f} = \\frac{1}{F} - \\frac{1}{d} = \\frac{d - F}{Fd} \\implies f = \\frac{Fd}{d - F}$. Proporsiya tahlilida darajaga qarang: $F = k\\frac{q_1 q_2}{r^2}$ qonunida masofa $r$ $3$ marta ortsa, maxrajda kvadrat turgani uchun kuch $3^2 = 9$ marta **kamayadi**!",
+        "**2. O‘nning darajalari ($10^n$) qoidalari:** Mikroolam va koinot sonlarini hisoblashda uchta oltin qoida ishlaydi: ko‘paytirishda darajalar **qo‘shiladi** ($10^a \\cdot 10^b = 10^{a+b}$), bo‘lishda darajalar **ayiriladi** ($\\frac{10^a}{10^b} = 10^{a-b}$) va darajaga ko‘tarishda **ko‘paytiriladi** ($(10^a)^b = 10^{a\\cdot b}$). Ehtiyot bo‘ling: manfiy darajaga bo‘lganda minus-minus plyusga aylanadi, masalan $\\frac{10^3}{10^{-6}} = 10^{3 - (-6)} = 10^9$!",
+        "**3. Pifagor teoremasi va trigonometriya ($\\sin, \\cos, \\tan$):** Gipotenuza $c$ ($90^\\circ$ to‘g‘ri burchak qarshisidagi eng uzun tomon) va katetlar $a, b$ uchun **Pifagor teoremasi**: $c^2 = a^2 + b^2 \\implies c = \\sqrt{a^2 + b^2}$ (mashhur Pifagor uchliklari: $3\\text{--}4\\text{--}5$, $6\\text{--}8\\text{--}10$, $5\\text{--}12\\text{--}13$). O‘tkir $\\alpha$ burchak uchun: **sinus** — qarshi yotgan katetning gipotenuzaga nisbati ($\\sin\\alpha = \\frac{a}{c} \\implies a = c\\sin\\alpha$); **kosinus** — yopishgan katetning gipotenuzaga nisbati ($\\cos\\alpha = \\frac{b}{c} \\implies b = c\\cos\\alpha$); **tangens** — qarshi katetning yopishgan katetga nisbati ($\\tan\\alpha = \\frac{a}{b} = \\frac{\\sin\\alpha}{\\cos\\alpha}$). Standart jadval qiymatlari: $\\sin 30^\\circ = \\cos 60^\\circ = 0{,}5$; $\\sin 45^\\circ = \\cos 45^\\circ = \\frac{\\sqrt{2}}{2} \\approx 0{,}707$; $\\cos 30^\\circ = \\sin 60^\\circ = \\frac{\\sqrt{3}}{2} \\approx 0{,}866$; $\\sin 0^\\circ = 0,\\; \\cos 0^\\circ = 1$; $\\sin 90^\\circ = 1,\\; \\cos 90^\\circ = 0$."
+      ],
+      "lawOriginAndLimits": "Pifagor teoremasi ($c^2 = a^2 + b^2$) hamda $\\sin\\alpha = a/c,\\; \\cos\\alpha = b/c$ nisbatlari faqat **to‘g‘ri burchakli** ($90^\\circ$ burchagi bor) yassi Yevklid uchburchaklarida bevosita ishlaydi! Agar ikki kuch yoki ko‘chish orasidagi burchak $90^\\circ$ bo‘lmasa (ixtiyoriy $\\theta$ burchak bo‘lsa), umumlashgan kosinuslar teoremasidan foydalaniladi (keyingi vektorlar darsida ko‘ramiz). Shuningdek kichik burchaklarda ($\\alpha \\le 5^\\circ$, radianda) $\\sin\\alpha \\approx \\tan\\alpha \\approx \\alpha_{\\text{rad}}$ yaqinlashishi matematik mayatnik va optika formulalarini chiqarishda juda qo‘l keladi.",
+      "terms": [
+        {
+          "term": "Gipotenuza va katetlar",
+          "symbol": "c² = a² + b²",
+          "siUnit": "m, N, m/s",
+          "meaning": "To‘g‘ri burchakli uchburchakda 90° qarshisidagi tomon (c) va to‘g‘ri burchakni hosil qiluvchi ikki tik tomon (a, b).",
+          "en": "Hypotenuse and legs",
+          "ru": "Гипотенуза и катеты"
+        },
+        {
+          "term": "Sinus va kosinus",
+          "symbol": "sin α = a/c ; cos α = b/c",
+          "siUnit": "— (o‘lchamsiz)",
+          "meaning": "O‘tkir burchak qarshisidagi (sin) va burchakka yopishgan (cos) katetning gipotenuzaga o‘lchamsiz nisbati.",
+          "en": "Sine and cosine",
+          "ru": "Синус и косинус"
+        },
+        {
+          "term": "Tangens va burchak qiyaligi",
+          "symbol": "tg α = a / b",
+          "siUnit": "—",
+          "meaning": "Qarshi katetning yopishgan katetga nisbati; grafikda to‘g‘ri chiziqning gorizontal o‘qqa qiyalik koeffitsiyenti.",
+          "en": "Tangent (slope)",
+          "ru": "Тангенс (угловой коэффициент)"
+        },
+        {
+          "term": "Proporsionallik darajasi",
+          "symbol": "y ~ xⁿ",
+          "siUnit": "—",
+          "meaning": "Argument k marta o‘zgarganda funksiyaning kⁿ marta o‘zgarish qonuniyati (n = −2 bo‘lsa teskari kvadrat qonuni).",
+          "en": "Power-law scaling",
+          "ru": "Степенная пропорциональность"
+        }
+      ],
+      "formula": {
+        "latex": "c = \\sqrt{a^2 + b^2}, \\quad a = c\\sin\\alpha, \\quad b = c\\cos\\alpha, \\quad \\tan\\alpha = \\frac{a}{b}, \\quad \\sin^2\\alpha + \\cos^2\\alpha = 1, \\quad \\frac{10^m}{10^n} = 10^{m-n}",
+        "description": "Fizik masalalarning asosiy matematik qurollari: Pifagor teoremasi, trigonometrik proyeksiyalar va daraja qoidalari.",
+        "variables": [
+          {
+            "symbol": "a = c·sin α",
+            "meaning": "α burchak QARSHISIDA yotgan katet (masalan, qiya tekislikda mg·sin α sirpantiruvchi kuch!)"
+          },
+          {
+            "symbol": "b = c·cos α",
+            "meaning": "α burchakka YOPISHGAN katet (masalan, qiya tekislikka tik bosuvchi mg·cos α kuch!)"
+          },
+          {
+            "symbol": "1 rad ≈ 57,3°",
+            "meaning": "Yoy uzunligi radiusga teng bo‘lgan markaziy burchak: π rad = 180°, 2π rad = 360°"
+          }
+        ]
+      },
+      "workedExamples": [
+        {
+          "title": "1-masala (Standart): Formuladan noma’lumni chiqarish va 10ⁿ amallari",
+          "problem": "Kinetik energiya E_k = ½ m v² formulasidan tezlik v ni ifodalang hamda massasi m = 4 g = 4·10⁻³ kg va kinetik energiyasi E_k = 180 J bo‘lgan o‘qning tezligini hisoblang.",
+          "given": "m = 4·10⁻³ kg; E_k = 180 J",
+          "formulaLatex": "E_k = \\frac{1}{2}mv^2 \\implies v = \\sqrt{\\frac{2E_k}{m}}",
+          "solutionSteps": [
+            "Tenglamani 2 ga ko‘paytirib, m ga bo‘lamiz: v² = 2E_k / m, so‘ng ildiz olamiz: v = √(2E_k / m).",
+            "Sonlarni SI da qo‘yamiz: v² = (2 · 180) / (4 · 10⁻³) = 360 / (4 · 10⁻³) = 90 · 10³ = 9 · 10⁴ m²/s².",
+            "Kvadrat ildiz olamiz: v = √(9 · 10⁴) = 3 · 10² m/s = 300 m/s."
+          ],
+          "answer": "v = 300 m/s"
+        },
+        {
+          "title": "2-masala (Milliy sertifikat): Qiya tekislikda og‘irlik kuchini sin va cos ga ajratish",
+          "problem": "Gorizont bilan α = 30° burchak tashkil etgan qiya tekislik ustida massasi m = 6 kg bo‘lgan yuk turibdi (g = 10 m/s²). Og‘irlik kuchi mg ning tekislikka parallel (sirpantiruvchi F_∥) va tekislikka tik (bosuvchi F_⊥) tashkil etuvchilarini toping.",
+          "given": "m = 6 kg; α = 30°; g = 10 m/s²",
+          "formulaLatex": "F_{\\parallel} = mg\\sin\\alpha, \\qquad F_{\\perp} = mg\\cos\\alpha",
+          "solutionSteps": [
+            "Og‘irlik kuchi gipotenuzani tashkil etadi: F_g = m·g = 6 · 10 = 60 N.",
+            "Geometrik o‘xshashlikdan tekislik bo‘ylab yo‘nalgan katet α = 30° qarshisida yotadi: F_∥ = 60 · sin 30° = 60 · 0,5 = 30 N.",
+            "Tekislikka tik bosuvchi katet α = 30° burchakka yopishgan: F_⊥ = 60 · cos 30° = 60 · (√3 / 2) = 30√3 ≈ 52 N (Pifagor tekshiruvi: 30² + (30√3)² = 900 + 2700 = 3600 = 60²!)."
+          ],
+          "answer": "F_∥ = 30 N; F_⊥ = 30√3 ≈ 52 N"
+        }
+      ],
+      "visual": {
+        "kind": "vectors",
+        "simKind": "math_trig_toolkit",
+        "title": "To‘g‘ri burchakli uchburchakda c gipotenuzani a = c·sinα va b = c·cosα katetlarga yoyish",
+        "caption": "Burchakka yopishgan tomon har doim cos α orqali, burchak qarshisidagi tomon esa sin α orqali topiladi; ularning kvadratlari yig‘indisi gipotenuza kvadratiga teng.",
+        "altText": "Gipotenuza c, o‘tkir burchak α hamda b = c cos α va a = c sin α to‘g‘ri burchakli uchburchak diagrammasi",
+        "callouts": [
+          {
+            "symbol": "a = c·sin α",
+            "label": "α burchak qarshisidagi katet",
+            "valueHint": "α = 30° da a = 0,5·c"
+          },
+          {
+            "symbol": "b = c·cos α",
+            "label": "α burchakka yopishgan katet",
+            "valueHint": "α = 60° da b = 0,5·c"
+          },
+          {
+            "symbol": "a² + b² = c²",
+            "label": "Pifagor invarianti (sin²α + cos²α = 1)",
+            "valueHint": "Burchak o‘zgarsa ham c o‘zgarmaydi!"
+          }
+        ]
+      },
+      "lab": {
+        "simKind": "math_trig_toolkit",
+        "title": "Trigonometriya, Pifagor va 10ⁿ ilmiy daraja trenajyor-laboratoriyasi",
+        "goal": "Gipotenuza c, burchak α va daraja n ni boshqarib, sin α va cos α proyeksiyalarining kesishishini hamda Pifagor tengligini tekshiring.",
+        "formulaLatex": "a = c\\sin\\alpha, \\qquad b = c\\cos\\alpha, \\qquad \\sqrt{a^2 + b^2} = c",
+        "predictionPrompt": "Gipotenuza c = 20 N o‘zgarmas bo‘lib, burchak α = 30° dan α = 60° gacha oshirilsa, qarshi katet a = c·sinα va yopishgan katet b = c·cosα qanday o‘zgaradi?",
+        "predictionOptions": [
+          "a va b qiymatlari o‘zaro o‘rin almashadi: a 10 N dan 17,32 N ga chiqadi, b esa 17,32 N dan 10 N ga tushadi",
+          "a ham, b ham 2 marta ortadi",
+          "a 10 N dan 20 N ga yetadi, b 0 N ga tushadi",
+          "Ikkalasi ham 14,14 N bo‘lib tenglashadi"
+        ],
+        "correctPredictionIndex": 0,
+        "predictionExplanation": "sin 60° = cos 30° = √3/2 ≈ 0,866 va cos 60° = sin 30° = 0,5 bo‘lgani uchun to‘ldiruvchi burchaklarda (30° + 60° = 90°) katetlar aynan o‘rin almashadi!",
+        "instructions": [
+          "c = 20 N da α = 30°, α = 45° va α = 60° nuqtalarni o‘rnatib, har birini jadvalga yozing va a = b tenglik faqat α = 45° da yuz berishini kuzating.",
+          "Har qanday α burchakda √(a² + b²) ko‘rsatkichi aynan c = 20 N bo‘lib qolishini tekshiring."
+        ],
+        "conclusion": "Fizikada kuch va tezliklarni koordinata o‘qlariga proyeksiyalash to‘g‘ri burchakli uchburchakning cos α (yopishgan) va sin α (qarshi) qoidalariga tayanadi.",
+        "safetyLevel": "safe_home",
+        "safetyNote": "Transportir va chizg‘ich bilan geometrik o‘lchashlar to‘liq xavfsiz amaliy mashq hisoblanadi."
+      },
+      "graphAnalysis": "a(α) = c·sinα egri chizig‘i 0° dan 90° gacha 0 dan c gacha ravon o‘sadi, b(α) = c·cosα esa c dan 0 gacha kamayadi. Ikki grafik aynan α = 45° nuqtada (sin 45° = cos 45° = √2/2 ≈ 0,707·c) kesishadi!",
+      "practicalActivity": {
+        "title": "Kitob qiyaligi va transportir yordamida Pifagor hamda sin α ni jonli tekshirish",
+        "goal": "Qiya qo‘yilgan kitob uzunligi (gipotenuza c), balandligi (a) va asosidan (b) sin α = a/c ni tajribada tasdiqlash.",
+        "safetyLevel": "safe_home",
+        "safetyRules": [
+          "Qattiq muqovali kitob sirpanib ketmasligi uchun pastki qirrasiga o‘chirg‘ich tirab qo‘ying."
+        ],
+        "measuredQuantities": [
+          "Kitob uzunligi c (sm)",
+          "Yuqori chetining stoldan balandligi a (sm)",
+          "Gorizontal asos b (sm)"
+        ],
+        "steps": [
+          "Uzunligi c = 20–25 sm bo‘lgan kitobning bir chetini c/2 balandlikkacha ko‘tarib tirab qo‘ying va sin α = a/c = 0,5 bo‘lganda transportir α = 30° ni ko‘rsatishini tekshiring.",
+          "Gorizontal asos b ni chizg‘ichda o‘lchab, a² + b² yig‘indisi c² ga teng chiqishini hisoblang."
+        ],
+        "expectedOutcome": "a = 0,5·c bo‘lganda b ≈ 0,87·c va qiyalik burchagi 30° chiqishi geometriya va fizikani amalda birlashtiradi."
+      },
+      "commonMistakes": [
+        "«Gorizontal o‘q har doim cos α, vertikal o‘q har doim sin α bo‘ladi» deb ko‘r-ko‘rona yodlab olish — agar burchak vertikal o‘qqa nisbatan berilgan bo‘lsa (masalan mayatnik ipi va optikada!), vertikal proyeksiya cos α, gorizontal proyeksiya esa sin α bo‘ladi! Har doim «yopishgan = cos, qarshi = sin» qoidasiga qarang!",
+        "10³ ni 10⁻⁴ ga bo‘lishda darajalarni qo‘shib 10⁻¹ deb yozish — bo‘lishda daraja ayiriladi: 3 − (−4) = +7, ya’ni 10⁷!",
+        "√(a² + b²) ildizini «a + b ga teng» deb ochib yuborish — √(3² + 4²) = √25 = 5, aslo 3 + 4 = 7 emas!"
+      ],
+      "flashcards": [
+        {
+          "id": "fc_phys_01_03_01",
+          "front": "Fizikada qachon cos α, qachon sin α yozishni adashmasdan qanday aniqlaymiz?",
+          "backUz": "Berilgan α burchakka YOPISHGAN katet har doim c·cos α, α burchak QARSHISIDAGI katet esa har doim c·sin α bo‘ladi!",
+          "backRu": "Прилежащий к углу α катет всегда равен c·cos α, а противолежащий углу α катет — всегда c·sin α!",
+          "example": "α = 30°: sin 30° = 1/2 = 0,5; cos 30° = √3/2 ≈ 0,866; tg 45° = 1.",
+          "exampleUz": "Burchak qaysi o‘qdan o‘lchanganiga qarab yopishgan tomonni toping.",
+          "exampleRu": "Всегда смотрите, к какой оси прилегает заданный угол."
+        },
+        {
+          "id": "fc_phys_01_03_02",
+          "front": "Milliy sertifikatda eng ko‘p uchraydigan Pifagor to‘g‘ri burchakli uchliklari qaysilar?",
+          "backUz": "(3, 4, 5), (6, 8, 10), (9, 12, 15), (5, 12, 13) va (8, 15, 17) — kalkulyatorsiz 2 soniyada gipotenuzani topish imkonini beradi!",
+          "backRu": "(3, 4, 5), (6, 8, 10), (9, 12, 15), (5, 12, 13) и (8, 15, 17) — позволяют мгновенно находить гипотенузу устно!",
+          "example": "F_x = 5 N, F_y = 12 N ⇒ F = √(25 + 144) = 13 N.",
+          "exampleUz": "Vektorlar, impedans Z = √(R² + X²) va relyativistik energiyada ham xuddi shu uchliklar ishlaydi!",
+          "exampleRu": "Те же тройки работают в векторах и переменном токе Z = √(R² + X²)."
+        },
+        {
+          "id": "fc_phys_01_03_03",
+          "front": "10ᵃ · 10ᵇ va 10ᵃ / 10ᵇ darajalar ustida amal qoidasi qanday?",
+          "backUz": "Ko‘paytirishda darajalar qo‘shiladi: 10ᵃ⁺ᵇ; bo‘lishda darajalar ayiriladi: 10ᵃ⁻ᵇ; (10ᵃ)ᵇ = 10ᵃ·ᵇ.",
+          "backRu": "При умножении показатели складываются: 10ᵃ⁺ᵇ; при делении вычитаются: 10ᵃ⁻ᵇ; (10ᵃ)ᵇ = 10ᵃ·ᵇ.",
+          "example": "10⁻³ / 10⁻⁹ = 10⁻³⁻⁽⁻⁹⁾ = 10⁶.",
+          "exampleUz": "Kulon qonuni (10⁹, 10⁻⁶) va kvant fizikasida (10⁻³⁴, 10⁻¹⁹) hal qiluvchi ko‘nikma.",
+          "exampleRu": "Ключевой навык для электростатики и квантовой физики."
+        }
+      ],
+      "quiz": [
+        {
+          "id": "q_phys_01_03_01",
+          "tier": "beginner",
+          "difficulty": "easy",
+          "prompt": "Matematik mayatnikning tebranish davri T = 2π·√(l / g) formulasidan mayatnik ipining uzunligi l ni to‘g‘ri ifodalang.",
+          "options": [
+            "l = (g · T²) / (4π²)",
+            "l = (4π² · g) / T²",
+            "l = (g · T) / (2π)",
+            "l = T² / (4π² · g)"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Ikkala tomonni kvadratga ko‘tarsak T² = 4π²·(l / g) chiqadi; bundan l = g·T² / (4π²).",
+            "T² suratda bo‘lishi kerak, maxrajga tushsa birlik s⁻² bo‘lib ketadi.",
+            "Ildizdan qutulish uchun T va 2π kvadratga oshirilishi shart.",
+            "g maxrajga emas, suratga ko‘paytiriladi (aks holda [l] = s⁴/m chiqib qoladi!)."
+          ]
+        },
+        {
+          "id": "q_phys_01_03_02",
+          "tier": "intermediate",
+          "difficulty": "easy",
+          "prompt": "Fizik hisoblashda uchragan N = (6 · 10⁸ · 4 · 10⁻⁵) / (8 · 10⁻²) ifodaning qiymatini toping.",
+          "options": [
+            "3 · 10⁵",
+            "3 · 10¹",
+            "1,92 · 10²",
+            "3 · 10¹¹"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Suratda 6·4 · 10⁸⁻⁵ = 24 · 10³. Maxrajga bo‘lamiz: (24 / 8) · 10³⁻⁽⁻²⁾ = 3 · 10⁵.",
+            "Maxrajdagi −2 darajani ayirish o‘rniga qo‘shib 3 + (−2) = 1 olinganda 3·10¹ chiqadi.",
+            "24 ni 8 ga bo‘lish o‘rniga ko‘paytirilgan.",
+            "8 + (−5) o‘rniga 8 + 5 olinganda 10¹¹ tartibi chiqadi."
+          ]
+        },
+        {
+          "id": "q_phys_01_03_03",
+          "tier": "advanced",
+          "difficulty": "medium",
+          "prompt": "Chana arqoni gorizontga α = 60° burchak ostida F = 40 N kuch bilan tortilmoqda. Ushbu kuchning gorizontal (F_x) va vertikal (F_y) tashkil etuvchilarini toping.",
+          "options": [
+            "F_x = 20 N ; F_y = 20√3 ≈ 34,6 N",
+            "F_x = 20√3 ≈ 34,6 N ; F_y = 20 N",
+            "F_x = 20 N ; F_y = 20 N",
+            "F_x = 40 N ; F_y = 20 N"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "α = 60° gorizontga yopishgani uchun F_x = F·cos60° = 40 · 0,5 = 20 N; vertikal tashkil etuvchi F_y = F·sin60° = 40 · (√3/2) = 20√3 ≈ 34,6 N.",
+            "cos60° va sin60° qiymatlari (30° dagidek) o‘zaro almashtirib yuborilgan.",
+            "F_x = F_y tengligi faqat α = 45° burchakda (20√2 N dan) bo‘ladi.",
+            "Tashkil etuvchilardan biri gipotenuzaga (40 N) teng bo‘lsa ikkinchisi 0 bo‘lishi kerak edi."
+          ]
+        },
+        {
+          "id": "q_phys_01_03_04",
+          "tier": "national_certificate",
+          "difficulty": "medium",
+          "prompt": "Dron dastlab sharqqa b = 12 m, so‘ng tik shimolga a = 5 m uchdi. Natijaviy ko‘chish gipotenuzasi c ni hamda sharq yo‘nalishiga nisbatan burilish burchagi α uchun sin α va tg α qiymatlarini toping.",
+          "options": [
+            "c = 13 m ; sin α = 5/13 ; tg α = 5/12",
+            "c = 17 m ; sin α = 5/17 ; tg α = 12/5",
+            "c = 13 m ; sin α = 12/13 ; tg α = 12/5",
+            "c = 7 m ; sin α = 5/12 ; tg α = 5/13"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Pifagor teoremasidan c = √(12² + 5²) = √169 = 13 m. Sharq (b = 12 m) yopishgan katet, shimol (a = 5 m) qarshi katet bo‘lgani uchun sin α = a/c = 5/13 va tg α = a/b = 5/12.",
+            "17 m — bu bosib o‘tilgan yo‘l (12 + 5), gipotenuza emas.",
+            "12/13 — bu yopishgan katet nisbati cos α, sin α emas.",
+            "sin α qarshi katetning gipotenuzaga nisbati (5/13), tg α esa katetlar nisbatidir (5/12)."
+          ]
+        },
+        {
+          "id": "q_phys_01_03_05",
+          "tier": "aplus_challenge",
+          "difficulty": "hard",
+          "prompt": "Ikki nuqtaviy zaryadning o‘zaro ta’sir kuchi F = k·(q₁·q₂) / r² formula bilan ifodalanadi. Agar har ikkala zaryad miqdori 3 martadan oshirilib, ular orasidagi r masofa 6 marta kattalashtirilsa, F kuch qanday o‘zgaradi?",
+          "options": [
+            "4 marta kamayadi",
+            "2 marta kamayadi",
+            "1,5 marta ortadi",
+            "O‘zgarmaydi"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Surat q₁·q₂ hisobiga 3 · 3 = 9 marta ortadi, maxraj esa r² tufayli 6² = 36 marta ortadi. Nisbat: F₂ / F₁ = 9 / 36 = 1/4, ya’ni kuch 4 marta kamayadi!",
+            "Faqat bitta zaryad 3 marta emas, ikkalasi ko‘payib maxraj kvadratga oshirilmaganda (3/6 = 1/2) 2 marta chiqadi.",
+            "9 / 6 = 1,5 — maxrajdagi r ni kvadratga oshirish esdan chiqqanda hosil bo‘ladi.",
+            "Kuch o‘zgarmas qolishi uchun masofa 3 marta ortishi kerak edi (9 / 3² = 1)."
+          ]
+        }
+      ],
+      "reinforcement": {
+        "id": "q_phys_01_03_reinf",
+        "tier": "intermediate",
+        "difficulty": "medium",
+        "prompt": "Optika tenglamasi 1/F = 1/d + 1/f dan f ni toping va F = 12 sm hamda d = 36 sm bo‘lgandagi qiymatini hisoblang.",
+        "options": [
+          "f = 18 sm",
+          "f = 24 sm",
+          "f = 9 sm",
+          "f = 48 sm"
+        ],
+        "correctIndex": 0,
+        "explanations": [
+          "1/f = 1/F − 1/d = (d − F)/(Fd) ⇒ f = Fd / (d − F) = (12 · 36) / (36 − 12) = 432 / 24 = 18 sm.",
+          "24 sm = d − F oddiy ayirmaning o‘zi; kasrlarni to‘g‘ridan-to‘g‘ri ayirib bo‘lmaydi.",
+          "9 sm = Fd / (d + F) — ayirish o‘rniga 1/12 + 1/36 qo‘shilganda chiqadi.",
+          "48 sm = d + F yig‘indisi tenglamani qanoatlantirmaydi."
+        ]
+      },
+      "summary": [
+        "Fizik formuladan noma’lumni topishda amallarni teskari tartibda yechamiz; proporsiyalarda esa har bir o‘zgaruvchining daraja ko‘rsatkichini hisobga olamiz.",
+        "To‘g‘ri burchakli uchburchakda gipotenuza c = √(a² + b²), burchakka yopishgan proyeksiya c·cosα, burchak qarshisidagi proyeksiya c·sinα ga teng."
+      ],
+      "nextStepBridge": "Endi Pifagor va sin/cos qurollaringiz tayyor! Keyingi darsda ularni fizikaning eng qudratli tushunchasi — Vektorlar ustida amallarga qo‘llaymiz!",
+      "provenance": [
+        "UZBMB Fizika fanidan Milliy sertifikat spetsifikatsiyasi (Fizik masalalarni yechishning matematik apparati)",
+        "OpenStax College Physics 2e, Chapter 1 & Appendix A: Mathematical Phrases, Proportions, and Trigonometry (CC BY 4.0)"
+      ]
+    },
+    {
+      "id": "lesson_phys_01_04",
+      "title": "Skalyar va vektor kattaliklar: qo‘shish, ayirish va proyeksiyalar",
+      "description": "Yo‘nalishga ega kattaliklar, yo‘l va ko‘chish farqi, kosinuslar teoremasi hamda koordinata o‘qlaridagi proyeksiyalar usuli.",
+      "estimatedMinutes": 16,
+      "prerequisites": [
+        "lesson_phys_01_03"
+      ],
+      "nextLessonId": "lesson_phys_01_05",
+      "priorKnowledge": [
+        "To‘g‘ri burchakli uchburchak, Pifagor teoremasi, sin va cos funksiyalari",
+        "Dekart koordinata o‘qlari (OX, OY)"
+      ],
+      "objectives": [
+        "Skalyar (massa, vaqt, yo‘l, energiya) va vektor (ko‘chish, tezlik, kuch, impuls) kattaliklarni fizik ma’nosiga ko‘ra ajratadi.",
+        "Uchburchak va parallelogramm usulida ikki vektorni qo‘shadi hamda ayiradi.",
+        "Vektorni OX va OY o‘qlariga proyeksiyalab, ixtiyoriy yo‘nalishdagi vektorlar yig‘indisini hisoblaydi."
+      ],
+      "phenomenon": "Ikki bola aravachani har biri 100 N kuch bilan tortmoqda. Ammo aravachaga ta’sir etuvchi natijaviy kuch bir safar 200 N, boshqa safar 141 N, uchinchi safar esa 0 N chiqdi! Oddiy arifmetikada 100 + 100 har doim 200 ga teng-ku — nega fizikada ikki kuchni qo‘shganda natija nolga ham teng bo‘lib qolishi mumkin?",
+      "explanation": [
+        "Fizik kattaliklar ikki turga bo‘linadi. Skalyar kattaliklar (massa $m$, vaqt $t$, harorat $T$, bosib o‘tilgan yo‘l $s$, ish $A$, energiya $E$) faqat son qiymati va birligi bilan to‘liq aniqlanadi hamda oddiy algebraik qoidalar bilan qo‘shiladi. Vektor kattaliklar (ko‘chish $\\Delta\\vec{r}$, tezlik $\\vec{v}$, tezlanish $\\vec{a}$, kuch $\\vec{F}$, impuls $\\vec{p}$, elektr maydon $\\vec{E}$) esa son qiymatidan (modulidan) tashqari fazoda aniq yo‘nalishga ham ega.",
+        "Ikki $\\vec{A}$ va $\\vec{B}$ vektorni qo‘shish uchun uchburchak (birinchisining uchiga ikkinchisining boshini ko‘chirish) yoki parallelogramm qoidasi qo‘llanadi. Ular orasidagi burchak $\\theta$ bo‘lsa, yig‘indi vektor moduli kosinuslar teoremasi orqali topiladi: $R = \\sqrt{A^2 + B^2 + 2AB\\cos\\theta}$. Bundan muhim chegara kelib chiqadi: $|A - B| \\le R \\le A + B$. Xususan, $\\theta = 0^\\circ$ da $R = A + B$, $\\theta = 90^\\circ$ da $R = \\sqrt{A^2 + B^2}$, $\\theta = 180^\\circ$ da esa $R = |A - B|$.",
+        "Ko‘p vektorli masalalarni yechishning eng qudratli va universal usuli — koordinata o‘qlariga proyeksiyalashdir. Agar $\\vec{A}$ vektor $OX$ o‘qi musbat yo‘nalishi bilan $\\alpha$ burchak hosil qilsa, uning proyeksiyalari $A_x = A\\cos\\alpha$ va $A_y = A\\sin\\alpha$ bo‘ladi. Proyeksiya musbat, manfiy yoki nol bo‘lishi mumkin, vektorning moduli esa doimo nomanfiydir: $A = \\sqrt{A_x^2 + A_y^2} \\ge 0$."
+      ],
+      "lawOriginAndLimits": "Vektorlar superpozitsiyasi (qo‘shilish) prinsipi fazo evklid geometriyasiga bo‘ysunadigan barcha klassik va elektrodinamik jarayonlarda (kuchlar, tezliklar $v \\ll c$ sohada, elektr va magnit maydon kuchlanganliklari) qat’iy o‘rinli. E’tibor bering: burchakli tezlikka yaqin ($v \\sim c$) harakatda tezliklar oddiy vektor qo‘shish emas, Eynshteynning relyativistik qonuni bilan qo‘shiladi (7-modul).",
+      "terms": [
+        {
+          "term": "Skalyar kattalik",
+          "symbol": "m, t, s, E",
+          "siUnit": "—",
+          "meaning": "Fazoda yo‘nalishga ega bo‘lmagan, faqat son va birlik bilan ifodalanuvchi kattalik.",
+          "en": "Scalar quantity",
+          "ru": "Скалярная величина"
+        },
+        {
+          "term": "Vektor kattalik",
+          "symbol": "a⃗",
+          "siUnit": "—",
+          "meaning": "Ham son qiymatga (modulga), ham fazodagi yo‘nalishga ega bo‘lgan kattalik.",
+          "en": "Vector quantity",
+          "ru": "Векторная величина"
+        },
+        {
+          "term": "Ko‘chish",
+          "symbol": "Δr⃗",
+          "siUnit": "m",
+          "meaning": "Boshlang‘ich nuqtadan oxirgi nuqtaga yo‘nalgan to‘g‘ri kesma (vektor).",
+          "en": "Displacement",
+          "ru": "Перемещение"
+        },
+        {
+          "term": "Vektor proyeksiyasi",
+          "symbol": "A_x",
+          "siUnit": "[A]",
+          "meaning": "Vektor uchi va boshidan koordinata o‘qiga tushirilgan perpendikulyarlar orasidagi ishorali kesma.",
+          "en": "Vector projection",
+          "ru": "Проекция вектора"
+        }
+      ],
+      "formula": {
+        "latex": "R = |\\vec{A} + \\vec{B}| = \\sqrt{A^2 + B^2 + 2AB\\cos\\theta}, \\qquad A_x = A\\cos\\alpha,\\; A_y = A\\sin\\alpha",
+        "description": "Ikki vektor yig‘indisi moduli va koordinata o‘qlaridagi proyeksiyalari.",
+        "variables": [
+          {
+            "symbol": "A, B va θ",
+            "meaning": "Qo‘shiluvchi vektorlar modullari va ularning boshlari bir nuqtada bo‘lgandagi burchak"
+          },
+          {
+            "symbol": "|A − B| ≤ R ≤ A + B",
+            "meaning": "Natijaviy vektor moduli qabul qilishi mumkin bo‘lgan qiymatlar oralig‘i"
+          },
+          {
+            "symbol": "|A⃗ − B⃗| = √(A² + B² − 2AB cos θ)",
+            "meaning": "Ikki vektor ayirmasining moduli formulasi"
+          }
+        ]
+      },
+      "workedExamples": [
+        {
+          "title": "1-masala (Standart): Yo‘l va ko‘chish vektorini farqlash",
+          "problem": "Dron shimolga 600 m uchdi, keyin sharqqa burilib yana 800 m uchdi. Dronning bosib o‘tgan yo‘li s va ko‘chish vektori moduli |Δr⃗| ni toping.",
+          "given": "s₁ = 600 m (shimol); s₂ = 800 m (sharq); θ = 90°",
+          "formulaLatex": "s = s_1 + s_2, \\qquad |\\Delta\\vec{r}| = \\sqrt{s_1^2 + s_2^2}",
+          "solutionSteps": [
+            "Yo‘l skalyar kattalik bo‘lgani uchun qo‘shiladi: s = 600 + 800 = 1400 m.",
+            "Shimol va sharq yo‘nalishlari o‘zaro perpendikulyar (90°).",
+            "Pifagor teoremasidan ko‘chish moduli: |Δr⃗| = √(600² + 800²) = √(360000 + 640000) = 1000 m."
+          ],
+          "answer": "s = 1400 m; |Δr⃗| = 1000 m"
+        },
+        {
+          "title": "2-masala (Milliy sertifikat): Burchak ostidagi kuchlarni qo‘shish",
+          "problem": "Jismga bir nuqtada o‘zaro 60° burchak ostida F₁ = 5 N va F₂ = 3 N kuchlar qo‘yilgan. Teng ta’sir etuvchi kuch modulini toping (cos 60° = 0,5).",
+          "given": "F₁ = 5 N; F₂ = 3 N; θ = 60°",
+          "formulaLatex": "F = \\sqrt{F_1^2 + F_2^2 + 2F_1 F_2 \\cos 60^\\circ}",
+          "solutionSteps": [
+            "Kosinuslar teoremasiga qiymatlarni qo‘yamiz: F = √(5² + 3² + 2 · 5 · 3 · 0,5).",
+            "Ildiz ostini hisoblaymiz: 25 + 9 + 15 = 49.",
+            "Ildiz chiqaramiz: F = √49 = 7 N."
+          ],
+          "answer": "F = 7 N"
+        }
+      ],
+      "visual": {
+        "kind": "vectors",
+        "simKind": "vector_addition",
+        "title": "Parallelogramm usulida vektorlarni qo‘shish va proyeksiyalash",
+        "caption": "A⃗ va B⃗ vektorlar orasidagi θ burchak 0° dan 180° gacha ortsa, natijaviy R⃗ diagonali A+B dan |A−B| gacha silliq kamayadi.",
+        "altText": "Koordinata tekisligida A va B vektorlar hamda ularning R natijaviy yig‘indisi diagrammasi",
+        "callouts": [
+          {
+            "symbol": "A⃗, B⃗",
+            "label": "Tashkil etuvchi kuch vektorlari",
+            "valueHint": "Yo‘nalish va modulga ega"
+          },
+          {
+            "symbol": "R⃗ = A⃗ + B⃗",
+            "label": "Parallelogramm diagonali — natijaviy vektor",
+            "valueHint": "R = √(R_x² + R_y²)"
+          },
+          {
+            "symbol": "R_x, R_y",
+            "label": "Dekart o‘qlaridagi ishorali proyeksiyalar",
+            "valueHint": "R_x = A_x + B_x"
+          }
+        ]
+      },
+      "lab": {
+        "simKind": "vector_addition",
+        "title": "2D Vektorlar konstruktori va kuchlar stendi",
+        "goal": "A va B vektorlar modullari hamda ular orasidagi θ burchakni boshqarib, natijaviy R vektor va R(θ) grafik qonuniyatini tekshiring.",
+        "formulaLatex": "R = \\sqrt{A^2 + B^2 + 2AB\\cos\\theta}",
+        "predictionPrompt": "Agar A = 10 N va B = 10 N bo‘lgan ikki teng kuch orasidagi burchak θ = 120° qilib o‘rnatilsa, ularning yig‘indisi R nechaga teng bo‘ladi?",
+        "predictionOptions": [
+          "Aynan 10 N ga teng bo‘ladi",
+          "20 N ga teng bo‘ladi",
+          "0 N ga teng bo‘ladi",
+          "14,1 N ga teng bo‘ladi"
+        ],
+        "correctPredictionIndex": 0,
+        "predictionExplanation": "cos 120° = −0,5 bo‘lgani uchun R = √(100 + 100 + 2·100·(−0,5)) = √100 = 10 N (teng tomonli uchburchak hosil bo‘ladi!).",
+        "instructions": [
+          "A = 10 N, B = 10 N va θ = 120° qiymatlarini slayderda o‘rnatib, R = 10 N chiqishini tekshiring va jadvalga yozing.",
+          "θ burchakni 0°, 90° va 180° ga o‘zgartirib, R ning maksimal va minimal chegaralarini solishtiring."
+        ],
+        "conclusion": "Vektorlar yig‘indisi faqat ularning modullariga emas, orasidagi burchakka ham bog‘liq; burchak ortishi bilan yig‘indi modul A+B dan |A−B| gacha kamayadi.",
+        "safetyLevel": "safe_home",
+        "safetyNote": "Prujinali dinamometrlar bilan kuchlarni burchak ostida tortib sinaganda prujinani uzilish chegarasigacha cho‘zmang va yuzga yaqin tutmang."
+      },
+      "graphAnalysis": "R(θ) grafigida θ = 0° nuqtada eng yuqori cho‘qqi R_max = A + B, θ = 90° da Pifagor nuqtasi √(A² + B²), θ = 180° da esa eng quyi qiymat R_min = |A − B| joylashadi. Agar A = B bo‘lsa, θ = 180° da grafik R = 0 nuqtaga tushadi (to‘liq muvozanat).",
+      "practicalActivity": {
+        "title": "Xona burchagidan eshikkacha yo‘l va ko‘chishni solishtirish",
+        "goal": "To‘g‘ri burchakli marshrutda skalyar yo‘l va vektor ko‘chish farqini amalda o‘lchash.",
+        "safetyLevel": "safe_home",
+        "safetyRules": [
+          "Ruletka tasmasi avtomatik yig‘ilayotganda barmoqlarni tasma qirrasidan uzoq tuting."
+        ],
+        "measuredQuantities": [
+          "1-devor bo‘ylab masofa a (m)",
+          "2-devor bo‘ylab masofa b (m)",
+          "Diagonal ko‘chish d (m)"
+        ],
+        "steps": [
+          "Xonaning bir burchagidan devor bo‘ylab ikkinchi burchakka (a), undan uchinchi burchakka (b) yurib s = a + b yo‘lni toping.",
+          "Ip yoki ruletka bilan boshlang‘ich va oxirgi nuqtani to‘g‘ri tutashtirib d ni o‘lchang va √(a² + b²) bilan solishtiring."
+        ],
+        "expectedOutcome": "To‘g‘ri chiziqli harakat bo‘lmagan har qanday traektoriyada ko‘chish moduli bosib o‘tilgan yo‘ldan kichik (|Δr⃗| < s) ekani tasdiqlanadi."
+      },
+      "commonMistakes": [
+        "Vektor ayirmasi |A⃗ − B⃗| ni topishda kosinuslar teoremasidagi ishorani adashtirish: yig‘indida +2AB cos θ, ayirmada esa −2AB cos θ bo‘ladi!",
+        "Vektor proyeksiyasini modul bilan adashtirish: A_x manfiy bo‘lishi mumkin (vektor o‘qqa teskari qarasa), lekin modul |A⃗| hech qachon manfiy bo‘lmaydi.",
+        "Yopiq aylana bo‘ylab bir marta aylanib dastlabki nuqtaga qaytganda yo‘l s = 2πR, ko‘chish esa Δr⃗ = 0 ekanini unutish."
+      ],
+      "flashcards": [
+        {
+          "id": "fc_phys_01_04_01",
+          "front": "Yo‘l (s) va ko‘chish (Δr⃗) orasidagi asosiy farq nima?",
+          "backUz": "Yo‘l (s) — traektoriya uzunligi (musbat skalyar). Ko‘chish (Δr⃗) — boshlang‘ich nuqtadan oxirgi nuqtaga yo‘nalgan vektor (|Δr⃗| ≤ s).",
+          "backRu": "Путь (s) — длина траектории (скаляр). Перемещение (Δr⃗) — вектор из начальной точки в конечную (|Δr⃗| ≤ s).",
+          "example": "Stadionni 1 marta aylanib startga qaytsangiz: s = 400 m, |Δr⃗| = 0 m.",
+          "exampleUz": "Faqat bir yo‘nalishdagi to‘g‘ri chiziqli harakatdagina |Δr⃗| = s bo‘ladi.",
+          "exampleRu": "Только при прямолинейном движении без разворота |Δr⃗| = s."
+        },
+        {
+          "id": "fc_phys_01_04_02",
+          "front": "θ burchak ostidagi A⃗ va B⃗ vektorlar yig‘indisi va ayirmasi modullari formulasi qanday?",
+          "backUz": "|A⃗ + B⃗| = √(A² + B² + 2AB cos θ); |A⃗ − B⃗| = √(A² + B² − 2AB cos θ).",
+          "backRu": "|A⃗ + B⃗| = √(A² + B² + 2AB cos θ); |A⃗ − B⃗| = √(A² + B² − 2AB cos θ).",
+          "example": "A = 6 N, B = 8 N, θ = 90° bo‘lsa, yig‘indi ham, ayirma ham 10 N ga teng.",
+          "exampleUz": "θ ikkala vektor boshlari bir nuqtadan chiqqandagi burchak!",
+          "exampleRu": "θ — угол между векторами, отложенными от одной точки!"
+        },
+        {
+          "id": "fc_phys_01_04_03",
+          "front": "Bosim va elektr tok kuchi vektormi yoki skalyar?",
+          "backUz": "Ikkalasi ham skalyar kattalik! (Tok zichligi j⃗ va kuch F⃗ esa vektor.)",
+          "backRu": "Обе величины скалярные! (Векторами являются сила F⃗ и плотность тока j⃗.)",
+          "example": "Simni buksangiz ham zanjirdagi tok kuchi I = q/t oddiy skalyar qoidasi bilan hisoblanadi.",
+          "exampleUz": "Imtihonlarda ko‘p tushadigan nazariy tuzoq savol.",
+          "exampleRu": "Частая теоретическая ловушка на экзаменах."
+        }
+      ],
+      "quiz": [
+        {
+          "id": "q_phys_01_04_01",
+          "tier": "beginner",
+          "difficulty": "easy",
+          "prompt": "Quyidagi qatorlarning qaysi birida faqat vektor fizik kattaliklar berilgan?",
+          "options": [
+            "Ko‘chish, tezlik, tezlanish, kuch, impuls",
+            "Yo‘l, tezlik, massa, kuch, energiya",
+            "Ko‘chish, vaqt, harorat, bosim, quvvat",
+            "Kuch, ish, hajm, zichlik, elektr zaryadi"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Ko‘chish, tezlik, tezlanish, kuch va impulsning barchasi fazoda ham miqdorga, ham yo‘nalishga ega vektorlardir.",
+            "Yo‘l, massa va energiya skalyar kattaliklardir.",
+            "Vaqt, harorat, bosim va quvvat yo‘nalishga ega bo‘lmagan skalyar kattaliklardir.",
+            "Mexanik ish, hajm, zichlik va elektr zaryadi skalyar kattaliklardir."
+          ]
+        },
+        {
+          "id": "q_phys_01_04_02",
+          "tier": "intermediate",
+          "difficulty": "medium",
+          "prompt": "Jismning bir nuqtasiga modullari 9 N va 12 N bo‘lgan ikki kuch o‘zaro 90° burchak ostida ta’sir etmoqda. Teng ta’sir etuvchi kuch modulini toping.",
+          "options": [
+            "15 N",
+            "21 N",
+            "3 N",
+            "10,5 N"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "θ = 90° bo‘lganda cos 90° = 0: R = √(9² + 12²) = √(81 + 144) = √225 = 15 N.",
+            "21 N faqat kuchlar bir tomonga (θ = 0°) yo‘nalganda hosil bo‘ladi.",
+            "3 N faqat kuchlar qarama-qarshi (θ = 180°) yo‘nalganda hosil bo‘ladi.",
+            "O‘rtacha arifmetik olish vektorlarni qo‘shish qoidasiga zid."
+          ]
+        },
+        {
+          "id": "q_phys_01_04_03",
+          "tier": "advanced",
+          "difficulty": "medium",
+          "prompt": "Moduli 20 m/s bo‘lgan tezlik vektori OX o‘qining musbat yo‘nalishi bilan 120° burchak tashkil etadi. Tezlikning OX o‘qidagi proyeksiyasi v_x ni toping.",
+          "options": [
+            "−10 m/s",
+            "10 m/s",
+            "−17,3 m/s",
+            "20 m/s"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "v_x = v · cos 120° = 20 · (−0,5) = −10 m/s. O‘tmas burchakda proyeksiya manfiy bo‘ladi.",
+            "+10 m/s da o‘tmas burchak kosinusining manfiy ishorasi e’tibordan chetda qolgan.",
+            "sin 120° ≈ 0,866 ishlatilgan; OX o‘qqa burchak berilganda cos olinadi.",
+            "20 m/s faqat burchak 0° bo‘lgandagina v_x ga teng bo‘ladi."
+          ]
+        },
+        {
+          "id": "q_phys_01_04_04",
+          "tier": "national_certificate",
+          "difficulty": "hard",
+          "prompt": "Bir nuqtaga qo‘yilgan 8 N va 14 N modulli ikki kuchning teng ta’sir etuvchisi quyidagi qiymatlardan qaysi biriga teng bo‘la OLMAYDI?",
+          "options": [
+            "4 N",
+            "6 N",
+            "16 N",
+            "22 N"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Ikki vektor yig‘indisi |14 − 8| ≤ R ≤ 14 + 8, ya’ni [6 N; 22 N] oraliqda yotadi. 4 N bu oraliqdan tashqarida!",
+            "6 N kuchlar qarama-qarshi (180°) yo‘nalganda hosil bo‘ladigan minimal qiymat.",
+            "16 N [6 N; 22 N] oraliq ichida yotgani uchun ma’lum o‘tkir burchakda hosil bo‘ladi.",
+            "22 N kuchlar bir yo‘nalishda (0°) bo‘lganda hosil bo‘ladigan maksimal qiymat."
+          ]
+        },
+        {
+          "id": "q_phys_01_04_05",
+          "tier": "aplus_challenge",
+          "difficulty": "hard",
+          "prompt": "Modullari teng (|A⃗| = |B⃗| = 10 N) bo‘lgan ikki vektor yig‘indisining moduli ham 10 N ga teng (|A⃗ + B⃗| = 10 N). Shu vektorlar ayirmasining modulini (|A⃗ − B⃗|) toping.",
+          "options": [
+            "10√3 N (≈ 17,3 N)",
+            "10 N",
+            "0 N",
+            "20 N"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "|A⃗ + B⃗|² = A² + A² + 2A² cos θ = A² ⇒ cos θ = −0,5 (θ = 120°). U holda |A⃗ − B⃗| = √(A² + A² − 2A²(−0,5)) = √(3A²) = 10√3 N ≈ 17,3 N.",
+            "Yig‘indi 10 N bo‘lganda parallelogrammning ikkinchi diagonali (ayirma) undan katta bo‘ladi.",
+            "Ayirma 0 N bo‘lishi uchun θ = 0° bo‘lishi kerak edi, u holda yig‘indi 20 N chiqardi.",
+            "20 N faqat θ = 180° bo‘lganda ayirma moduliga teng bo‘ladi."
+          ]
+        }
+      ],
+      "reinforcement": {
+        "id": "q_phys_01_04_reinf",
+        "tier": "intermediate",
+        "difficulty": "medium",
+        "prompt": "Velosipedchi radiusi R = 50 m bo‘lgan aylana shaklidagi yo‘lak bo‘ylab yarim aylana yurib to‘xtadi (π ≈ 3,14). Uning bosib o‘tgan yo‘li s va ko‘chish moduli |Δr⃗| ni toping.",
+        "options": [
+          "s = 157 m; |Δr⃗| = 100 m",
+          "s = 314 m; |Δr⃗| = 0 m",
+          "s = 100 m; |Δr⃗| = 157 m",
+          "s = 157 m; |Δr⃗| = 50 m"
+        ],
+        "correctIndex": 0,
+        "explanations": [
+          "Yarim aylana yoy uzunligi s = πR = 3,14 · 50 = 157 m; boshlang‘ich va qarama-qarshi nuqta orasidagi eng qisqa masofa diametr |Δr⃗| = 2R = 100 m.",
+          "314 m va 0 m to‘liq bir marta aylanib chiqqan holatga tegishli.",
+          "Ko‘chish moduli hech qachon bosib o‘tilgan yo‘ldan katta bo‘la olmaydi.",
+          "Yarim aylanada boshlang‘ich va oxirgi nuqtalar orasi radius R emas, diametr 2R ga teng."
+        ]
+      },
+      "summary": [
+        "Vektor kattaliklar yo‘nalishni hisobga olgan holda uchburchak, parallelogramm yoki koordinata proyeksiyalari orqali qo‘shiladi.",
+        "Har qanday ikki vektor yig‘indisi |A − B| ≤ R ≤ A + B chegarasida bo‘ladi."
+      ],
+      "nextStepBridge": "Keyingi darsda fizik kattaliklarning vaqt va fazodagi o‘zgarishini grafiklar tili — qiyalik va egri chiziq ostidagi yuza yordamida o‘qishni o‘zlashtiramiz.",
+      "provenance": [
+        "UZBMB Fizika fanidan Milliy sertifikat spetsifikatsiyasi (Vektorlar va kinematika kirish qismi)",
+        "OpenStax University Physics Volume 1, Chapter 2: Vectors (CC BY 4.0)"
+      ]
+    },
+    {
+      "id": "lesson_phys_01_05",
+      "title": "Fizik jarayonlarni grafik va jadvallar orqali o‘qish (qiyalik va yuza ma’nosi)",
+      "description": "Koordinata va tezlik grafiklarining geometrik ma’nosi: tangens (qiyalik) va grafik ostidagi yuza orqali masalalar yechish.",
+      "estimatedMinutes": 16,
+      "prerequisites": [
+        "lesson_phys_01_04"
+      ],
+      "nextLessonId": "lesson_phys_02_01",
+      "priorKnowledge": [
+        "Chiziqli funksiya y = b + kx va uning burchak koeffitsiyenti k",
+        "To‘g‘ri to‘rtburchak, uchburchak va trapetsiya yuzasi formulalari"
+      ],
+      "objectives": [
+        "x(t) grafikning qiyaligidan tezlik proyeksiyasini va ikki jism uchrashish vaqti/joyini aniqlaydi.",
+        "v_x(t) grafik ostidagi ishorali yuzadan ko‘chishni, yuzalar modullari yig‘indisidan esa bosib o‘tilgan yo‘lni topadi.",
+        "Qiyalik va yuza usulini umumiy fizik grafiklarga — F(x) dan ishni, I(t) dan zaryadni topishga tatbiq etadi."
+      ],
+      "phenomenon": "Milliy sertifikat imtihonida murakkab ko‘rinadigan ko‘p bosqichli masalalarni ba’zi abituriyentlar yarim bet tenglama yozib 6 daqiqada yechsa, tajribali fizik grafik ostidagi oddiy trapetsiya yuzasini hisoblab 20 soniyada xatosiz topadi! Grafik — bu shunchaki rasm emas, balki ikki sirli kalitga (qiyalik va yuza) ega bo‘lgan tayyor yechim xaritasidir.",
+      "explanation": [
+        "Birinchi universal kalit — **grafik qiyaligi (o‘zgarish tezligi)**. Koordinata grafigi $x(t)$ da $\\Delta t$ vaqt ichidagi $\\Delta x = x_2 - x_1$ o‘zgarish nisbati $k = \\Delta x / \\Delta t = v_x$ tezlik proyeksiyasini beradi. Grafik yuqoriga ko‘tarilsa $v_x > 0$, gorizontal bo‘lsa $v_x = 0$ (jism tinch), pastga tushsa $v_x < 0$ (jism koordinata o‘qiga qarshi harakatlanmoqda). Xuddi shunday, $v_x(t)$ grafikning qiyaligi tezlanish $a_x = \\Delta v_x / \\Delta t$ ni beradi!",
+        "Ikkinchi universal kalit — **grafik ostidagi yuza (yig‘indi natija)**. Tezlik grafigi $v_x(t)$ bilan vaqt o‘qi orasida chegaralangan shakl yuzasi jismning ko‘chishiga teng! Agar grafik vaqt o‘qidan yuqorida ($v_x > 0$) yotsa yuza $S_+ > 0$, pastda ($v_x < 0$) yotsa ishorasi manfiy olinadi: ko‘chish $\\Delta x = S_+ - S_-$, bosib o‘tilgan yo‘l esa $s = S_+ + S_-$ ga teng.",
+        "Bu ikki qoida butun fizikada bir xil ishlaydi: kuchning ko‘chishga bog‘liqligi $F_x(x)$ ostidagi yuza — bajarilgan mexanik ish $A$; bosimning hajmga bog‘liqligi $p(V)$ ostidagi yuza — gazning ishi; tok kuchining vaqtga bog‘liqligi $I(t)$ ostidagi yuza — o‘tgan elektr zaryadi $q$ ga teng!"
+      ],
+      "lawOriginAndLimits": "Matematik tahlilda (Nyuton va Leybnits) grafikga o‘tkazilgan urinmaning qiyaligi hosila ($v_x = dx/dt$), grafik ostidagi yuza esa aniq integral ($\\Delta x = \\int_{t_1}^{t_2} v_x(t)\\,dt$) deb ataladi. Grafik bo‘laklari to‘g‘ri chiziqlardan iborat bo‘lganda integral murakkab hisobsiz — uchburchak va trapetsiya yuzalari yordamida aniq topiladi. Ehtiyot bo‘ling: o‘qlarda qaysi kattalik va qaysi birlik ($\\text{sm}$ yoki $\\text{m}$, $\\text{ms}$ yoki $\\text{s}$) yozilganini har doim birinchi bo‘lib tekshiring!",
+      "terms": [
+        {
+          "term": "Grafik qiyaligi",
+          "symbol": "k = Δy / Δx",
+          "siUnit": "[y]/[x]",
+          "meaning": "Vertikal o‘zgarishning gorizontal o‘zgarishga nisbati; fizik o‘zgarish tezligini bildiradi.",
+          "en": "Graph slope",
+          "ru": "Наклон графика"
+        },
+        {
+          "term": "Grafik ostidagi yuza",
+          "symbol": "S",
+          "siUnit": "[x]·[y]",
+          "meaning": "Grafik chizig‘i va gorizontal o‘q orasidagi geometrik shaklning fizik yuzasi.",
+          "en": "Area under curve",
+          "ru": "Площадь под графиком"
+        },
+        {
+          "term": "Uchrashish nuqtasi",
+          "symbol": "(t_u, x_u)",
+          "siUnit": "(s, m)",
+          "meaning": "x₁(t) va x₂(t) grafiklar kesishgan nuqta — ikki jism bir vaqtda bir joyda bo‘lgan lahza.",
+          "en": "Intersection point",
+          "ru": "Точка встречи"
+        }
+      ],
+      "formula": {
+        "latex": "v_x = \\frac{x_2 - x_1}{t_2 - t_1}, \\qquad \\Delta x = S_+ - S_-, \\qquad s = S_+ + S_-",
+        "description": "x(t) qiyaligidan tezlikni va v_x(t) ostidagi yuzadan ko‘chish hamda yo‘lni topish.",
+        "variables": [
+          {
+            "symbol": "S_+",
+            "meaning": "v_x(t) grafikning vaqt o‘qidan yuqoridagi (v_x > 0) qismi yuzasi (m)"
+          },
+          {
+            "symbol": "S_-",
+            "meaning": "v_x(t) grafikning vaqt o‘qidan pastdagi (v_x < 0) qismi yuzasi moduli (m)"
+          },
+          {
+            "symbol": "S_trap = (a + b)·h / 2",
+            "meaning": "Trapetsiya yuzasi formulasi — grafik masalalarining eng tezkor quroli"
+          }
+        ]
+      },
+      "workedExamples": [
+        {
+          "title": "1-masala (Standart): x(t) grafiklar kesishishidan uchrashuvni topish",
+          "problem": "Ikki velosipedchining harakat tenglamalari x₁(t) = 4 + 5t va x₂(t) = 28 − 3t (m). Ular qachon va qayerda uchrashadi?",
+          "given": "x₁ = 4 + 5t; x₂ = 28 − 3t",
+          "formulaLatex": "x_1(t_u) = x_2(t_u) \\implies 4 + 5t_u = 28 - 3t_u",
+          "solutionSteps": [
+            "Uchrashish paytida ikkala jism koordinatasi tenglashadi: 4 + 5t_u = 28 − 3t_u.",
+            "8t_u = 24 ⇒ t_u = 3 s.",
+            "Uchrashuv koordinatasi: x_u = 4 + 5 · 3 = 19 m (tekshiruv: 28 − 3 · 3 = 19 m)."
+          ],
+          "answer": "t_u = 3 s da x_u = 19 m nuqtada"
+        },
+        {
+          "title": "2-masala (Milliy sertifikat): v_x(t) grafik yuzasidan yo‘l va ko‘chishni topish",
+          "problem": "v_x(t) grafikda jism tezligi 0..4 s da 0 dan 12 m/s gacha chiziqli ortdi, 4..10 s da esa 12 m/s o‘zgarmas qoldi. 10 s dagi ko‘chishni toping.",
+          "given": "Trapetsiya asoslari: pastki a = 10 s, yuqori b = 10 − 4 = 6 s; balandlik h = 12 m/s",
+          "formulaLatex": "\\Delta x = S_{\\text{trap}} = \\frac{a + b}{2} \\cdot h",
+          "solutionSteps": [
+            "Tezlik doimo musbat bo‘lgani uchun ko‘chish trapetsiya yuzasiga teng.",
+            "S = ((10 + 6) / 2) × 12 = 8 × 12 = 96 m."
+          ],
+          "answer": "Δx = 96 m"
+        }
+      ],
+      "visual": {
+        "kind": "mechanics",
+        "simKind": "motion_graphs",
+        "title": "Harakat o‘qi va x(t) = x₀ + v·t grafigining jonli bog‘lanishi",
+        "caption": "Tezlik ishorasi musbat bo‘lganda x(t) chizig‘i yuqoriga ko‘tariladi, v = 0 da gorizontal bo‘ladi, v < 0 da esa pastga og‘adi.",
+        "altText": "Jismning koordinata o‘qidagi harakati va x(t) to‘g‘ri chiziq qiyaligi sxemasi",
+        "callouts": [
+          {
+            "symbol": "x_0",
+            "label": "t = 0 paytdagi boshlang‘ich koordinata (vertikal o‘q kesishuvi)",
+            "valueHint": "m"
+          },
+          {
+            "symbol": "v = Δx/Δt",
+            "label": "To‘g‘ri chiziq qiyaligi — tezlik proyeksiyasi",
+            "valueHint": "m/s"
+          },
+          {
+            "symbol": "Δx = v·t",
+            "label": "v(t) grafik ostidagi yuza — ko‘chish",
+            "valueHint": "m"
+          }
+        ]
+      },
+      "lab": {
+        "simKind": "motion_graphs",
+        "title": "Koordinata va tezlik grafiklarini o‘qish laboratoriyasi",
+        "goal": "Boshlang‘ich koordinata x₀, tezlik v va kuzatuv vaqti t ni o‘zgartirib, x(t) qiyaligi hamda yo‘l va ko‘chish munosabatini kuzating.",
+        "formulaLatex": "x(t) = x_0 + v \\cdot t, \\qquad s = |v| \\cdot t",
+        "predictionPrompt": "Agar x₀ = 15 m va tezlik v = −3 m/s qilib berilsa, t = 5 s vaqtdan keyin jism qayerda bo‘ladi va bosib o‘tgan yo‘li s nechaga teng bo‘ladi?",
+        "predictionOptions": [
+          "x = 0 m nuqtaga keladi, bosib o‘tilgan yo‘l esa s = 15 m bo‘ladi",
+          "x = 30 m nuqtaga boradi, s = 15 m bo‘ladi",
+          "x = 0 m nuqtaga keladi, bosib o‘tilgan yo‘l ham s = 0 m bo‘ladi",
+          "x = −15 m nuqtaga o‘tadi, s = −15 m bo‘ladi"
+        ],
+        "correctPredictionIndex": 0,
+        "predictionExplanation": "x(5) = 15 + (−3)·5 = 0 m (koordinata boshiga keladi). Ko‘chish Δx = −15 m, bosib o‘tilgan yo‘l esa musbat skalyar s = |−3|·5 = 15 m!",
+        "instructions": [
+          "x₀ = 15 m, v = −3 m/s va t = 5 s qiymatlarini o‘rnatib, jism koordinata boshiga kelishini tekshiring va jadvalga yozing.",
+          "v = +4 m/s qilib qiyalik ishorasi qanday o‘zgarishini solishtiring."
+        ],
+        "conclusion": "x(t) grafigida tiklik tezlik kattaligini, yuqori/pastga yo‘nalish esa harakat yo‘nalishini bildiradi; yo‘l s hech qachon manfiy bo‘lmaydi.",
+        "safetyLevel": "safe_home",
+        "safetyNote": "Harakat jadvalini tuzishda vaqt va masofa o‘lchovlarini xavfsiz yopiq xona yoki piyodalar yo‘lagida bajaring."
+      },
+      "graphAnalysis": "Agar ikki jismning v₁(t) va v₂(t) tezlik grafiklari biror t* nuqtada kesishsa, bu ular uchrashganini EMAS, balki faqat shu lahzada ularning tezliklari tenglashganini bildiradi! Jismlar uchrashishi uchun ularning x₁(t) va x₂(t) koordinatalari teng bo‘lishi kerak.",
+      "practicalActivity": {
+        "title": "Lift yoki zinapoya harakatining v(t) jadvali va grafigini tuzish",
+        "goal": "Real harakatni vaqt oraliqlari bo‘yicha jadval va pog‘onali grafik shaklida tasvirlash.",
+        "safetyLevel": "safe_home",
+        "safetyRules": [
+          "Zinapoyadan yurayotganda telefonga qarab yurmang: vaqtni faqat har bir qavat maydonchasida to‘xtab yozib oling."
+        ],
+        "measuredQuantities": [
+          "Har bir qavat balandligi h (m)",
+          "Ko‘tarilish vaqti Δt (s)",
+          "O‘rtacha vertikal tezlik v = h/Δt (m/s)"
+        ],
+        "steps": [
+          "1-qavatdan 3-qavatga ko‘tarilishda har bir qavat uchun ketgan vaqtni yozib oling.",
+          "Daftar kataklarida h(t) grafigini chizing va qaysi qavatda qiyalik (tezlik) kattaroq bo‘lganini aniqlang."
+        ],
+        "expectedOutcome": "Tezroq ko‘tarilgan oraliqda h(t) kesmasi tikroq chiqishi amalda ko‘rinadi."
+      },
+      "commonMistakes": [
+        "v(t) grafiklarning kesishish nuqtasini «ikki jism uchrashgan vaqt» deb o‘ylash — u yerda faqat tezliklar tenglashadi!",
+        "x(t) grafikni jismning fazodagi traektoriyasi deb qabul qilish: x(t) qiya to‘g‘ri chiziq bo‘lsa ham, jism aslida bitta OX to‘g‘ri chizig‘i bo‘ylab harakatlanayotgan bo‘ladi.",
+        "Grafik o‘qlaridagi old qo‘shimchalarni (masalan, t(ms) yoki F(kN)) ko‘rmay qolib, 1000 marta xato javob olish."
+      ],
+      "flashcards": [
+        {
+          "id": "fc_phys_01_05_01",
+          "front": "x(t) va v_x(t) grafiklarning qiyaligi (tangensi) qaysi kattaliklarni beradi?",
+          "backUz": "x(t) qiyaligi → tezlik proyeksiyasi v_x = Δx/Δt. v_x(t) qiyaligi → tezlanish proyeksiyasi a_x = Δv_x/Δt.",
+          "backRu": "Наклон x(t) → проекция скорости v_x = Δx/Δt. Наклон v_x(t) → проекция ускорения a_x = Δv_x/Δt.",
+          "example": "x(t) gorizontal chiziq bo‘lsa qiyalik 0 ⇒ v_x = 0 (jism tinch turibdi).",
+          "exampleUz": "Qiyalik = vertikal o‘zgarish / gorizontal o‘zgarish.",
+          "exampleRu": "Наклон равен отношению приращения ординаты к приращению абсциссы."
+        },
+        {
+          "id": "fc_phys_01_05_02",
+          "front": "F_x(x), p(V) va I(t) grafiklar ostidagi yuza nimani anglatadi?",
+          "backUz": "F_x(x) yuzasi → mexanik ish A; p(V) yuzasi → gazning ishi A; I(t) yuzasi → o‘tgan elektr zaryadi q.",
+          "backRu": "Площадь под F_x(x) → работа силы A; под p(V) → работа газа; под I(t) → прошедший заряд q.",
+          "example": "O‘zgaruvchan kuch ishini topishda formula o‘rniga F(x) ostidagi trapetsiya yuzasi hisoblanadi.",
+          "exampleUz": "Milliy sertifikatdagi grafik savollarining 80% qismi shu qoida bilan yechiladi!",
+          "exampleRu": "Универсальный метод для графических задач всех разделов физики."
+        },
+        {
+          "id": "fc_phys_01_05_03",
+          "front": "v_x(t) grafikda ikki chiziq kesishgan nuqta uchrashuv nuqtasimi?",
+          "backUz": "Yo‘q! v_x(t) kesishuvida faqat ikki jism tezliklari tenglashadi. Uchrashuv x₁(t) = x₂(t) bo‘lganda yuz beradi.",
+          "backRu": "Нет! Пересечение на графике v_x(t) означает лишь равенство скоростей в данный момент, а не встречу.",
+          "example": "Boshlang‘ich nuqtasi bir xil bo‘lsa, uchrashuv v₁(t) va v₂(t) ostidagi yuzalar tenglashganda sodir bo‘ladi.",
+          "exampleUz": "Eng ko‘p tushadigan kinematik grafik tuzog‘i.",
+          "exampleRu": "Самая частая ловушка в графических задачах кинематики."
+        }
+      ],
+      "quiz": [
+        {
+          "id": "q_phys_01_05_01",
+          "tier": "beginner",
+          "difficulty": "easy",
+          "prompt": "Koordinataning vaqtga bog‘liqlik grafigi x(t) ning vaqt o‘qiga nisbatan qiyaligi (Δx / Δt) qaysi fizik kattalikni ifodalaydi?",
+          "options": [
+            "Tezlik proyeksiyasi v_x ni",
+            "Tezlanish proyeksiyasi a_x ni",
+            "Bosib o‘tilgan yo‘l s ni",
+            "Jismga ta’sir etuvchi kuchni"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Koordinata o‘zgarishining vaqt oralig‘iga nisbati Δx / Δt tezlik proyeksiyasi v_x ga teng.",
+            "Tezlanish x(t) emas, balki v_x(t) grafikning qiyaligidan topiladi.",
+            "Bosib o‘tilgan yo‘l v(t) grafik ostidagi yuzadan topiladi.",
+            "Kuchni topish uchun tezlanish va massa ma’lum bo‘lishi kerak."
+          ]
+        },
+        {
+          "id": "q_phys_01_05_02",
+          "tier": "intermediate",
+          "difficulty": "medium",
+          "prompt": "Moddiy nuqtaning harakat tenglamasi x(t) = 18 − 3t (m) ko‘rinishida berilgan. Jism harakat boshlangandan necha sekund o‘tgach koordinata boshidan (x = 0) o‘tadi?",
+          "options": [
+            "6 s",
+            "18 s",
+            "3 s",
+            "9 s"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Koordinata boshida x = 0: 18 − 3t = 0 ⇒ 3t = 18 ⇒ t = 6 s.",
+            "18 — bu t = 0 dagi boshlang‘ich koordinata x₀ (m).",
+            "3 — bu jismning tezlik moduli |v| = 3 m/s.",
+            "18 ni 3 o‘rniga 2 ga bo‘lib yuborilgan."
+          ]
+        },
+        {
+          "id": "q_phys_01_05_03",
+          "tier": "advanced",
+          "difficulty": "medium",
+          "prompt": "v_x(t) grafik bo‘yicha jism dastlabki 0..5 s da v_x = +8 m/s o‘zgarmas tezlik bilan, keyingi 5..8 s da esa v_x = −4 m/s tezlik bilan harakatlandi. 8 s ichidagi ko‘chish Δx va yo‘l s ni toping.",
+          "options": [
+            "Δx = 28 m; s = 52 m",
+            "Δx = 52 m; s = 28 m",
+            "Δx = 40 m; s = 40 m",
+            "Δx = 12 m; s = 52 m"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Yuqori yuza S_+ = 5 · 8 = 40 m, pastki yuza moduli S_- = 3 · 4 = 12 m. Ko‘chish Δx = 40 − 12 = 28 m, yo‘l s = 40 + 12 = 52 m.",
+            "Yo‘l har doim ko‘chish modulidan katta yoki teng bo‘ladi (s ≥ |Δx|); bu variantda ularning o‘rni almashgan.",
+            "Ikkinchi vaqt oralig‘idagi (5..8 s) harakat hisobga olinmagan.",
+            "Ko‘chish hisobida dastlabki 40 m ayirilib qolgan."
+          ]
+        },
+        {
+          "id": "q_phys_01_05_04",
+          "tier": "national_certificate",
+          "difficulty": "hard",
+          "prompt": "Bir to‘g‘ri chiziq bo‘ylab harakatlanayotgan ikki jismning koordinatalari x₁(t) = −10 + 7t va x₂(t) = 26 − 2t (m) qonuniyat bilan o‘zgaradi. Ular uchrashgan nuqtaning koordinatasini toping.",
+          "options": [
+            "18 m",
+            "4 m",
+            "34 m",
+            "16 m"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Uchrashish sharti x₁ = x₂: −10 + 7t = 26 − 2t ⇒ 9t = 36 ⇒ t = 4 s. Koordinata x = −10 + 7·4 = 18 m.",
+            "4 soni uchrashish vaqti (t = 4 s), koordinata esa x(4) = 18 m.",
+            "26 − 2t o‘rniga 26 + 2t qo‘shib yuborilgan.",
+            "−10 + 26 yig‘indisi olingan; to‘g‘ri yechim t = 4 s ni tenglamaga qo‘yishdir."
+          ]
+        },
+        {
+          "id": "q_phys_01_05_05",
+          "tier": "aplus_challenge",
+          "difficulty": "hard",
+          "prompt": "Jismga yo‘nalish bo‘ylab ta’sir etuvchi F_x(x) kuch grafigida kuch x = 0 dan x = 4 m gacha 0 dan 30 N gacha chiziqli ortdi, so‘ng x = 4 m dan x = 10 m gacha 30 N dan 10 N gacha chiziqli kamaydi. Jami bajarilgan mexanik ishni toping.",
+          "options": [
+            "180 J",
+            "150 J",
+            "240 J",
+            "120 J"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Ish F_x(x) ostidagi yuzaga teng: 1-uchburchak yuzasi A₁ = ½ · 4 · 30 = 60 J; 2-trapetsiya yuzasi A₂ = ((30 + 10)/2) · (10 − 4) = 20 · 6 = 120 J. Jami A = 60 + 120 = 180 J.",
+            "Trapetsiya balandligi 6 m o‘rniga 4,5 m deb olingan.",
+            "Ikkinchi soha o‘zgaruvchan ekani inobatga olinmay, o‘zgarmas 30 N · 6 m = 180 J deb qo‘shilgan.",
+            "Faqat ikkinchi sohadagi (4..10 m) trapetsiya ishi hisoblangan, dastlabki 60 J unutilgan."
+          ]
+        }
+      ],
+      "reinforcement": {
+        "id": "q_phys_01_05_reinf",
+        "tier": "beginner",
+        "difficulty": "easy",
+        "prompt": "Tezlik grafigi v(t) vaqt o‘qiga parallel gorizontal to‘g‘ri chiziqdan (v = 6 m/s) iborat. 15 s vaqt ichida grafik ostidagi shakl yuzasi qanday masofani beradi?",
+        "options": [
+          "90 m",
+          "45 m",
+          "2,5 m",
+          "21 m"
+        ],
+        "correctIndex": 0,
+        "explanations": [
+          "To‘g‘ri to‘rtburchak yuzasi s = v · t = 6 m/s · 15 s = 90 m.",
+          "To‘g‘ri to‘rtburchak yuzasini uchburchak kabi 2 ga bo‘lish o‘rinsiz.",
+          "15 ni 6 ga bo‘lish grafik yuzasi emas.",
+          "6 va 15 ni qo‘shish birliklar o‘lchamligiga zid."
+        ]
+      },
+      "summary": [
+        "Fizik grafikni ko‘rgan zahoti ikki savol bering: qiyaligi (Δy/Δx) qaysi kattalik va ostidagi yuzasi (x·y) qaysi kattalik?",
+        "v_x(t) grafik ostidagi yuzalar ayirmasi ko‘chishni, yig‘indisi esa bosib o‘tilgan yo‘lni beradi."
+      ],
+      "nextStepBridge": "Tabriklaymiz! Fizika poydevorini egalladingiz — 1-modul nazorat sinovidan o‘tgach, Mexanika olamiga kiramiz!",
+      "provenance": [
+        "UZBMB Fizika fanidan Milliy sertifikat grafik va jadvallarni tahlil qilish kompetensiyalari",
+        "Physics Education Research: Kinematics Graph Interpretation (McDermott, Rosenquist & van Zee)"
+      ]
+    }
+  ]
+}

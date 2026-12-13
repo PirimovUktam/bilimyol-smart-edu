@@ -1227,6 +1227,8 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
 
   int get sessionGeneration => _lessonGeneration;
   int get stepGeneration => _stepGeneration;
+  Set<String> get passedQuestionIds =>
+      Set<String>.unmodifiable(_passedQuestionIds);
 
   LessonSessionNotifier(this.ref) : super(const LessonSessionState());
 
@@ -1312,7 +1314,8 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
     if (lesson == null || state.isSubmittingAnswer || state.isCompleted) return;
     final resolvedLocale = _resolveLocale(uiLocale);
     final activeStep = lesson.steps[state.currentStepIndex];
-    if (activeStep.computerActivity != null &&
+    if ((activeStep.computerActivity != null ||
+            activeStep.physicsLab != null) &&
         !state.completedComputerActivityStepIds.contains(activeStep.id)) {
       state = state.copyWith(
         answerError: resolvedLocale == 'ru'
@@ -1405,7 +1408,7 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
     final step = state.lesson?.steps
         .where((candidate) => candidate.id == stepId)
         .firstOrNull;
-    if (step?.computerActivity == null) return;
+    if (step?.computerActivity == null && step?.physicsLab == null) return;
     state = state.copyWith(
       completedComputerActivityStepIds: {
         ...state.completedComputerActivityStepIds,
@@ -1422,6 +1425,52 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
       completedComputerActivityStepIds: completed,
       clearAnswerError: true,
     );
+  }
+
+  void jumpToStep(int targetIndex, {String? uiLocale}) {
+    final lesson = state.lesson;
+    if (lesson == null || state.isSubmittingAnswer || state.isCompleted) return;
+    if (targetIndex < 0 ||
+        targetIndex >= lesson.steps.length ||
+        targetIndex == state.currentStepIndex) {
+      return;
+    }
+    if (targetIndex > state.currentStepIndex) {
+      for (var i = state.currentStepIndex; i < targetIndex; i++) {
+        final step = lesson.steps[i];
+        if ((step.computerActivity != null || step.physicsLab != null) &&
+            !state.completedComputerActivityStepIds.contains(step.id)) {
+          final resolvedLocale = _resolveLocale(uiLocale);
+          state = state.copyWith(
+            answerError: resolvedLocale == 'ru'
+                ? 'Сначала выполните практическое задание.'
+                : 'Keyingi bosqichga o‘tishdan oldin virtual laboratoriya yoki amaliy mashqni bajaring.',
+          );
+          return;
+        }
+      }
+    }
+    _stepGeneration++;
+    _answerGeneration++;
+    state = state.copyWith(
+      currentStepIndex: targetIndex,
+      clearSelectedOption: true,
+      clearTextAnswer: true,
+      clearRichExerciseState: true,
+      clearAnswerResult: true,
+      clearAnswerError: true,
+      clearReinforcementResult: true,
+      showReinforcementSheet: false,
+    );
+    if (!lesson.requiresMastery) {
+      unawaited(
+        LessonReadingPositionStore.saveStepIndex(
+          lesson,
+          targetIndex,
+          accountId: _accountId,
+        ),
+      );
+    }
   }
 
   void reviewWorkedExample() {
@@ -1800,7 +1849,9 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
           question.skillId == lesson.skillId ||
           (allowMultiSkill &&
               lesson.courseId == 'course_eng_01' &&
-              question.skillId.startsWith('skill_eng_'));
+              question.skillId.startsWith('skill_eng_')) ||
+          (lesson.courseId == 'course_physics_01' &&
+              question.skillId.startsWith('skill_phys_'));
       final invalidMcq =
           question.usesOptionSelection &&
           (question.options.length < 2 ||
@@ -1825,21 +1876,25 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
           invalidWordMatch ||
           invalidOrder;
     });
-    final isComputerLiteracy = lesson.courseId == 'course_computer_literacy_01';
+    final isModularCourse =
+        lesson.courseId == 'course_computer_literacy_01' ||
+        lesson.courseId == 'course_physics_01';
     final requiredComputerActivities = lesson.steps
-        .where((step) => step.computerActivity != null)
+        .where(
+          (step) => step.computerActivity != null || step.physicsLab != null,
+        )
         .map((step) => step.id)
         .toSet();
     final activityRequirementsMet =
-        !isComputerLiteracy ||
+        !isModularCourse ||
         (requiredComputerActivities.isEmpty ||
             state.completedComputerActivityStepIds.containsAll(
               requiredComputerActivities,
             ));
-    final requiredCorrectAnswers = isComputerLiteracy
+    final requiredCorrectAnswers = isModularCourse
         ? (requiredIds.length * 0.8).ceil()
         : requiredIds.length;
-    final assessmentRequirementsMet = isComputerLiteracy
+    final assessmentRequirementsMet = isModularCourse
         ? _passedQuestionIds.length >= requiredCorrectAnswers
         : _passedQuestionIds.containsAll(requiredIds);
     if (requiredIds.isEmpty ||
@@ -1849,15 +1904,15 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
       state = state.copyWith(
         answerError: uiLocale == 'ru'
             ? (activityRequirementsMet
-                  ? (isComputerLiteracy
+                  ? (isModularCourse
                         ? 'Ответьте правильно минимум на 80% вопросов урока.'
                         : 'Сначала правильно ответьте на все интерактивные вопросы урока.')
                   : 'Сначала выполните практическое задание урока.')
             : (activityRequirementsMet
-                  ? (isComputerLiteracy
+                  ? (isModularCourse
                         ? 'Darsni yakunlash uchun savollarning kamida 80 foiziga to‘g‘ri javob bering.'
                         : 'Avval darsdagi barça interaktiv savollarga töğri javob bering.')
-                  : 'Darsni yakunlashdan oldin amaliy simulyatsiyani bajaring.'),
+                  : 'Darsni yakunlashdan oldin virtual laboratoriya yoki amaliy mashqni bajaring.'),
       );
       return false;
     }
