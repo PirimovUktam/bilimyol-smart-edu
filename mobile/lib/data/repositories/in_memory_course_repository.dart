@@ -6,17 +6,23 @@ import '../datasources/courses_data.dart';
 import '../datasources/skills_data.dart';
 import '../datasources/questions_data.dart';
 import '../datasources/computer_literacy_curriculum.dart';
+import '../datasources/physics_curriculum.dart';
 import '../../core/config/supabase_config.dart';
 
 class InMemoryCourseRepository implements ICourseRepository {
   @override
   Future<List<Course>> getAllCourses() async {
-    return List.unmodifiable([...seedCourses, computerLiteracyCourse]);
+    return List.unmodifiable([
+      ...seedCourses,
+      computerLiteracyCourse,
+      physicsCourse,
+    ]);
   }
 
   @override
   Future<Course?> getCourseById(String courseId) async {
     if (courseId == computerLiteracyCourseId) return computerLiteracyCourse;
+    if (courseId == physicsCourseId) return physicsCourse;
     return seedCourses.where((c) => c.id == courseId).firstOrNull;
   }
 
@@ -24,6 +30,9 @@ class InMemoryCourseRepository implements ICourseRepository {
   Future<List<Skill>> getSkillsByCourseId(String courseId) async {
     if (courseId == computerLiteracyCourseId) {
       return List<Skill>.unmodifiable(computerLiteracySkills);
+    }
+    if (courseId == physicsCourseId) {
+      return List<Skill>.unmodifiable(physicsSkills);
     }
     return seedSkills.where((s) => s.courseId == courseId).toList();
   }
@@ -33,6 +42,9 @@ class InMemoryCourseRepository implements ICourseRepository {
     // Placement seed rows carry correctIndex. Never use them as a fallback in
     // configured/online mode when the learner should receive server content.
     if (SupabaseConfig.hasRemoteConfiguration) return const [];
+    if (courseId == physicsCourseId) {
+      return List.unmodifiable(physicsPlacementQuestions);
+    }
     return List.unmodifiable(placementQuestionsData[courseId] ?? []);
   }
 }

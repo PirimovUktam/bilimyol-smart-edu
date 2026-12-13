@@ -5,6 +5,7 @@ import '../datasources/lessons_data.dart';
 import '../datasources/roadmaps_data.dart';
 import '../../core/config/supabase_config.dart';
 import '../datasources/computer_literacy_curriculum.dart';
+import '../datasources/physics_curriculum.dart';
 
 class InMemoryLessonRepository implements ILessonRepository {
   @override
@@ -12,7 +13,9 @@ class InMemoryLessonRepository implements ILessonRepository {
     // Seed lessons contain answer keys for demo mode only. Once Supabase is
     // configured, a content outage must not quietly reveal that seed data.
     if (SupabaseConfig.hasRemoteConfiguration) return null;
-    return computerLiteracyLessons[lessonId] ?? seedLessons[lessonId];
+    return computerLiteracyLessons[lessonId] ??
+        physicsLessons[lessonId] ??
+        seedLessons[lessonId];
   }
 
   @override
@@ -29,6 +32,14 @@ class InMemoryLessonRepository implements ILessonRepository {
           )
           .firstOrNull;
     }
+    if (courseId == physicsCourseId) {
+      return physicsLessons.values
+          .where(
+            (lesson) =>
+                lesson.courseId == courseId && lesson.skillId == skillId,
+          )
+          .firstOrNull;
+    }
     return seedLessons.values
         .where((l) => l.courseId == courseId && l.skillId == skillId)
         .firstOrNull;
@@ -39,6 +50,9 @@ class InMemoryLessonRepository implements ILessonRepository {
     if (SupabaseConfig.hasRemoteConfiguration) return const [];
     if (courseId == computerLiteracyCourseId) {
       return List.of(computerLiteracyRoadmapNodes);
+    }
+    if (courseId == physicsCourseId) {
+      return List.of(physicsRoadmapNodes);
     }
     return List.of(seedRoadmapNodes[courseId] ?? []);
   }

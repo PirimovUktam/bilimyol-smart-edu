@@ -128,7 +128,7 @@ describe('Cross-course content isolation regression', () => {
     it('keeps the canonical course and skills aligned across every available subject', async () => {
       await useCourseStore.getState().loadCourses();
 
-      for (const courseId of ['course_math_01', 'course_eng_01', 'course_computer_literacy_01', 'course_logic']) {
+      for (const courseId of ['course_math_01', 'course_eng_01', 'course_computer_literacy_01', 'course_physics_01', 'course_logic']) {
         await useCourseStore.getState().selectCourseById(courseId);
         expect(useCourseStore.getState().activeCourse?.id).toBe(courseId);
         expect(useCourseStore.getState().activeCourseSkills.every((skill) => skill.courseId === courseId)).toBe(true);

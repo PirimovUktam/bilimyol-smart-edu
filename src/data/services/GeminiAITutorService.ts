@@ -291,6 +291,15 @@ export class GeminiAITutorService implements IAITutorService {
           correctIndex: 2,
           explanation: 'Har bir had 2 baravar oşadi: 16 × 2 = 32.',
         });
+      case 'course_physics_01':
+        return publishQuestionWithRegisteredKey({
+          ...base,
+          text: 'Mustahkamlash: Massasi m = 5 kg bo‘lgan jismga F = 15 N natijaviy kuch ta’sir etganda u qanday tezlanish oladi?',
+          formulaLatex: 'a = \\frac{F}{m}',
+          options: ['3 m/s²', '75 m/s²', '0,33 m/s²', '10 m/s²'],
+          correctIndex: 0,
+          explanation: 'Nyutonning II qonuniga ko‘ra a = F / m = 15 N / 5 kg = 3 m/s².',
+        });
       case 'course_math_01':
         return publishQuestionWithRegisteredKey({
           ...base,

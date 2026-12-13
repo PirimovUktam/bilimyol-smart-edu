@@ -40,7 +40,7 @@ export function updatedCourseText(text: string, courseId: string): string {
   if (typeof text !== 'string') return text;
   // This curriculum keeps standard Uzbek Latin and must preserve the original
   // English/Russian Windows labels shown to learners.
-  if (courseId === 'course_computer_literacy_01') return text;
+  if (courseId === 'course_computer_literacy_01' || courseId === 'course_physics_01') return text;
   if (courseId !== 'course_eng_01') return updatedUzbekSpelling(text);
   return text.replace(
     /https?:\/\/[^\s<>]+|[\w.+-]+@[\w.-]+\.[a-z]{2,}|\p{L}+(?:[’‘ʻʼ']\p{L}+)*/giu,

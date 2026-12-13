@@ -1,0 +1,1642 @@
+{
+  "id": "phys_m06",
+  "title": "Optika: qaytish va sinish, sferik ko‘zgular, linzalar va optik asboblar, to‘lqin optikasi",
+  "description": "Yorug‘likning qaytish va Snell sinish qonunlari, to‘la ichki qaytish, yassi va sferik ko‘zgular, yupqa linzalar va optik asboblar (lupa, mikroskop, teleskop), interferensiya, difraksiya, dispersiya va qutblanish.",
+  "lessons": [
+    {
+      "id": "lesson_phys_06_01",
+      "title": "Yorug‘likning qaytish va Snell sinish qonunlari, to‘la ichki qaytish",
+      "description": "Geometrik optika asoslari, yassi ko‘zgu, sindirish ko‘rsatkichi n = c/v, Snell sinish qonuni, ko‘rinma chuqurlik hamda to‘la ichki qaytish va optik tolalar.",
+      "estimatedMinutes": 16,
+      "prerequisites": [
+        "lesson_phys_05_04"
+      ],
+      "nextLessonId": "lesson_phys_06_02",
+      "priorKnowledge": [
+        "Yorug‘likning elektromagnit to‘lqin tabiati va c = 3·10⁸ m/s (lesson_phys_05_04)",
+        "Trigonometrik funksiyalar sin(α) va geometrik burchaklar"
+      ],
+      "objectives": [
+        "Yorug‘likning qaytish qonuni (α = β) va yassi ko‘zguda simmetrik mavhum tasvir yasash qoidalarini qo‘llaydi.",
+        "Absolyut va nisbiy sindirish ko‘rsatkichi n = c/v hamda Snell sinish qonuni n₁·sinα = n₂·sinγ ni hisoblaydi.",
+        "Optik zichroq muhitdan optik siyrakroq muhitga o‘tishda to‘la ichki qaytish chegaraviy burchagi sin(α_cheg) = n₂/n₁ ni topadi."
+      ],
+      "phenomenon": "Stakandagi suvga solingan qalam sirt chegarasida «singandek» ko‘rinadi, jazirama yozda asfalt yo‘lda mavjud bo‘lmagan «ko‘lmak» sarobi jimirlaydi, okean tubidan o‘tgan soch tolasi qalinligidagi shisha optik tola esa internet ma’lumotlarini yorug‘lik tezligida qit’adan qit’aga yo‘qotishsiz eltadi! Bularning barini yorug‘likning qaysi qonuni boshqaradi?",
+      "explanation": [
+        "Bir jinsli shaffof muhitda yorug‘lik to‘g‘ri chiziq bo‘ylab tarqaladi (soya va Quyosh/Oy tutilishlari buning isboti). Ikki muhit chegarasiga tushgan yorug‘lik nuri qisman qaytadi va qisman ikkinchi muhitga sinib o‘tadi. **Qaytish qonuni:** tushuvchi nur, qaytgan nur va tushish nuqtasidan sirtga o‘tkazilgan **normal** (perpendikulyar!) bir tekislikda yotadi hamda qaytish burchagi tushish burchagiga teng: $\\beta = \\alpha$. Yassi ko‘zguda buyumning tasviri doimo **mavhum**, to‘g‘ri, o‘lchami buyumga teng va ko‘zguga nisbatan simmetrik masofada hosil bo‘ladi.",
+        "Muhitning **absolyut sindirish ko‘rsatkichi** yorug‘likning vakuumdagi tezligi muhitda necha marta kamayishini ko‘rsatadi: $n = \\frac{c}{v} \\ge 1$ (havoda $n \\approx 1$, suvda $n \\approx 1{,}33 = \\frac{4}{3}$, shishada $n \\approx 1{,}5$, olmosda $n \\approx 2{,}42$). **Snell sinish qonuni:** $n_1 \\sin\\alpha = n_2 \\sin\\gamma$, yoki $\\frac{\\sin\\alpha}{\\sin\\gamma} = \\frac{n_2}{n_1} = \\frac{v_1}{v_2}$. Nur optik siyrak muhitdan optik zich muhitga ($n_2 > n_1$) o‘tganda normalga yaqinlashadi ($\\gamma < \\alpha$), aks holda ($n_2 < n_1$) normaldan uzoqlashadi ($\\gamma > \\alpha$). Tik yuqoridan qaraganda suv ostidagi jismning ko‘rinma chuqurligi $h_{\\text{ko‘r}} = \\frac{h}{n}$ ga kichrayib ko‘rinadi.",
+        "Nur optik **zichroq** muhitdan optik **siyrakroq** muhitga ($n_1 > n_2$, masalan shishadan havoga) o‘tayotganda tushish burchagi ortgan sari $\\gamma$ tushish burchagidan oldinroq $90^\\circ$ ga yetadi! $\\gamma = 90^\\circ$ ga mos tushish burchagi **chegaraviy burchak** deyiladi: $\\sin\\alpha_{\\text{cheg}} = \\frac{n_2}{n_1}$ (havoga chiqishda $\\sin\\alpha_{\\text{cheg}} = \\frac{1}{n}$). Agar $\\alpha > \\alpha_{\\text{cheg}}$ bo‘lsa, nur ikkinchi muhitga umuman o‘tmay, sirtdan $100\\%$ ko‘zgudek qaytadi — **to‘la ichki qaytish**! Optik tolali internet kabellari, endoskoplar va olmosning charaqlashi aynan shu hodisaga asoslangan."
+      ],
+      "lawOriginAndLimits": "Geometrik optikaning nur modeli to‘siq va tirqishlar o‘lchami yorug‘lik to‘lqin uzunligidan ancha katta ($d \\gg \\lambda \\approx 0{,}5\\ \\mu\\text{m}$) bo‘lganda o‘rinli. Shuningdek to‘la ichki qaytish FAQAT nur optik zichroq muhitdan optik siyrakroq muhitga ($n_1 > n_2$) o‘tayotgandagina yuz berishi mumkin — havodan suvga yoki shishaga tushishda hech qachon to‘la ichki qaytish bo‘lmaydi!",
+      "terms": [
+        {
+          "term": "Tushish va sinish burchaklari",
+          "symbol": "α, γ",
+          "siUnit": "° (rad)",
+          "meaning": "Tushuvchi va singan nurlarning sirtning o‘zi bilan EMAS, balki sirtga tushish nuqtasida o‘tkazilgan NORMAL bilan hosil qilgan burchaklari.",
+          "en": "Angles of incidence and refraction",
+          "ru": "Углы падения и преломления"
+        },
+        {
+          "term": "Sindirish ko‘rsatkichi",
+          "symbol": "n = c / v",
+          "siUnit": "—",
+          "meaning": "Vakuumdagi yorug‘lik tezligining berilgan shaffof muhitdagi fazaviy tezligiga nisbati.",
+          "en": "Refractive index",
+          "ru": "Показатель преломления"
+        },
+        {
+          "term": "Snell qonuni",
+          "symbol": "n₁sinα = n₂sinγ",
+          "siUnit": "—",
+          "meaning": "Ikki shaffof muhit chegarasida yorug‘lik nurining sinish yo‘nalishini ifodalovchi asosiy qonun.",
+          "en": "Snell's law",
+          "ru": "Закон Снеллиуса"
+        },
+        {
+          "term": "To‘la ichki qaytish",
+          "symbol": "sin(α_cheg) = n₂/n₁",
+          "siUnit": "°",
+          "meaning": "n₁ > n₂ shartida α > α_cheg bo‘lganda yorug‘likning ikkinchi muhitga o‘tmasdan chegaradan to‘liq qaytish hodisasi.",
+          "en": "Total internal reflection",
+          "ru": "Полное внутреннее отражение"
+        }
+      ],
+      "formula": {
+        "latex": "\\alpha = \\beta, \\qquad n = \\frac{c}{v}, \\qquad n_1\\sin\\alpha = n_2\\sin\\gamma, \\qquad \\sin\\alpha_{\\text{cheg}} = \\frac{n_2}{n_1}\\;(n_1 > n_2), \\qquad h_{\\text{ko‘r}} = \\frac{h}{n}",
+        "description": "Qaytish va Snell sinish qonunlari, to‘la ichki qaytish chegaraviy burchagi va ko‘rinma chuqurlik.",
+        "variables": [
+          {
+            "symbol": "φ = 180° − (β + γ)",
+            "meaning": "Qaytgan nur va singan nur orasidagi burchak (β = α)"
+          },
+          {
+            "symbol": "δ = |α − γ|",
+            "meaning": "Singan nurning dastlabki yo‘nalishidan og‘ish burchagi"
+          },
+          {
+            "symbol": "R = H·tan(α_cheg)",
+            "meaning": "H chuqurlikdagi nuqtaviy manbadan suyuqlik sirtida yorug‘lik chiqadigan doira radiusi"
+          }
+        ]
+      },
+      "workedExamples": [
+        {
+          "title": "1-masala (Standart): Snell qonuni va qaytgan hamda singan nurlar orasidagi burchak",
+          "problem": "Yorug‘lik nuri havodan (n₁ = 1) sindirish ko‘rsatkichi n₂ = √3 bo‘lgan shishaga α = 60° tushish burchagi ostida tushmoqda. Sinish burchagi γ ni hamda qaytgan va singan nurlar orasidagi burchakni toping.",
+          "given": "n₁ = 1; n₂ = √3; α = 60°",
+          "formulaLatex": "n_1\\sin\\alpha = n_2\\sin\\gamma, \\qquad \\varphi = 180^\\circ - (\\alpha + \\gamma)",
+          "solutionSteps": [
+            "Snell qonuniga qo‘yamiz: 1 · sin60° = √3 · sinγ ⇒ (√3 / 2) = √3 · sinγ ⇒ sinγ = 0,5 ⇒ γ = 30°.",
+            "Qaytish burchagi β = α = 60°.",
+            "Normal bir to‘g‘ri chiziq (180°) tashkil etgani uchun qaytgan va singan nurlar orasidagi burchak: φ = 180° − (60° + 30°) = 90°."
+          ],
+          "answer": "γ = 30°; qaytgan va singan nurlar o‘zaro tik (φ = 90°)"
+        },
+        {
+          "title": "2-masala (Milliy sertifikat): Optik tola va to‘la ichki qaytish",
+          "problem": "Sindirish ko‘rsatkichi n₁ = 1,6 bo‘lgan shisha o‘zak va n₂ = 1,28 bo‘lgan qobiqdan iborat optik tolada o‘zak-qobiq chegarasida to‘la ichki qaytish yuz berishi uchun tushish burchagi qanday bo‘lishi kerak?",
+          "given": "n₁ = 1,6; n₂ = 1,28",
+          "formulaLatex": "\\sin\\alpha_{\\text{cheg}} = \\frac{n_2}{n_1}",
+          "solutionSteps": [
+            "n₁ > n₂ sharti bajarilgan. Chegaraviy burchak sinusi: sin(α_cheg) = 1,28 / 1,6 = 0,8.",
+            "Demak α_cheg = arcsin(0,8) ≈ 53°; tushish burchagi α > 53° bo‘lganda nur o‘zakdan chiqib ketmasdan to‘la ichki qaytish orqali tarqaladi."
+          ],
+          "answer": "sin(α_cheg) = 0,8 (α > 53°)"
+        }
+      ],
+      "visual": {
+        "kind": "optics",
+        "simKind": "snell_refraction",
+        "title": "Ikki shaffof muhit chegarasida yorug‘likning qaytishi, sinishi va to‘la ichki qaytishi",
+        "caption": "Barcha burchaklar sirtga o‘tkazilgan punktir NORMAL chiziqdan o‘lchanadi; n₁ > n₂ bo‘lib α > α_cheg oshganda singan nur yo‘qoladi va 100% qaytish kuzatiladi.",
+        "altText": "Lazer nurining ikki optik muhit chegarasida qaytishi va Snell qonuni bo‘yicha sinishi sxemasi",
+        "callouts": [
+          {
+            "symbol": "α va γ normaldan!",
+            "label": "Sirt tekisligidan emas, normaldan o‘lchanadi",
+            "valueHint": "Sirt bilan φ berilsa, α = 90° − φ olinadi!"
+          },
+          {
+            "symbol": "n₂ > n₁ → γ < α",
+            "label": "Optik zichroq muhitda normalga buriladi",
+            "valueHint": "Tezlik v₂ = c / n₂ kamayadi"
+          },
+          {
+            "symbol": "TIR: n₁ > n₂ va α > α_c",
+            "label": "To‘la ichki qaytish sharti",
+            "valueHint": "Optik tolali aloqa liniyalari asosi"
+          }
+        ]
+      },
+      "lab": {
+        "simKind": "snell_refraction",
+        "title": "Snell sinish qonuni va to‘la ichki qaytish lazer stendi",
+        "goal": "Tushish burchagi α hamda n₁ va n₂ sindirish ko‘rsatkichlarini boshqarib, Snell qonuni va to‘la ichki qaytish chegaraviy burchagini tajribada toping.",
+        "formulaLatex": "n_1\\sin\\alpha = n_2\\sin\\gamma, \\qquad \\sin\\alpha_{\\text{cheg}} = \\frac{n_2}{n_1}",
+        "predictionPrompt": "Agar lazer nuri shishadan (n₁ = 2,0) havoga (n₂ = 1,0) yo‘naltirilib, tushish burchagi α = 35° qilib o‘rnatilsa qanday hodisa kuzatiladi?",
+        "predictionOptions": [
+          "To‘la ichki qaytish yuz beradi (nur havoga umuman o‘tmaydi, chunki α_cheg = 30°)",
+          "Nur γ = 70° burchak ostida havoga sinib chiqadi",
+          "Nur sinmasdan α = γ = 35° bilan to‘g‘ri o‘tib ketadi",
+          "Nur normalga yaqinlashib γ = 17° burchak ostida sinadi"
+        ],
+        "correctPredictionIndex": 0,
+        "predictionExplanation": "n₁ = 2,0 va n₂ = 1,0 bo‘lganda sin(α_cheg) = 1/2 = 0,5 ⇒ α_cheg = 30°. Tushish burchagi 35° > 30° bo‘lgani uchun sinγ > 1 bo‘lib qoladi va to‘la ichki qaytish yuz beradi!",
+        "instructions": [
+          "Avval n₁ = 1,0 (havo), n₂ = 1,5 (shisha) va α = 30° holatida γ ≈ 19,5° ni jadvalga yozing.",
+          "Endi n₁ = 2,0 va n₂ = 1,0 qilib o‘rnating: α ni 25° dan 35° gacha oshirib, aynan 30° chegaradan o‘tganda TIR (To‘la ichki qaytish!) yonishini kuzating."
+        ],
+        "conclusion": "Snell qonuni ikki muhitdagi yorug‘lik tezliklari nisbatidan kelib chiqadi; optik zich muhitdan siyrak muhitga o‘tishda α > arcsin(n₂/n₁) da to‘la ichki qaytish ro‘y beradi.",
+        "safetyLevel": "safe_home",
+        "safetyNote": "Uyda lazer ko‘rsatkich (ukazka) bilan shisha stakandagi suvda sinishni kuzatishda lazer nurini HECH QACHON o‘zingizning yoki boshqalarning ko‘ziga (yoki ko‘zgudan ko‘zga qaytadigan yo‘nalishga) tutmang!"
+      },
+      "graphAnalysis": "n₁ < n₂ bo‘lganda γ(α) grafigi y = x bissektrisasidan pastda yotuvchi botiq egri chiziq bo‘ladi; n₁ > n₂ bo‘lganda esa grafik tik ko‘tarilib α = α_cheg nuqtada γ = 90° shiftga yetadi va undan keyin sinish to‘xtab, to‘la ichki qaytish sohasiga o‘tadi.",
+      "practicalActivity": {
+        "title": "Piyola tubidagi tanga va suvning ko‘rinma chuqurligi tajribasi",
+        "goal": "Suv quyilganda yorug‘lik sinishi tufayli ko‘rinmas joydagi tanganing «ko‘tarilib» ko‘rinib qolishini tekshirish.",
+        "safetyLevel": "safe_home",
+        "safetyRules": [
+          "Sinmaydigan chinni yoki plastik piyoladan foydalaning.",
+          "Suvni elektr qurilmalari yonida to‘kmang."
+        ],
+        "measuredQuantities": [
+          "Piyola chuqurligi H (sm)",
+          "Tanga ko‘rinmay qolgan kuzatuv burchagi va suv to‘ldirilgach tanganing qayta ko‘rinishi"
+        ],
+        "steps": [
+          "Bo‘sh noshaffof piyola tubiga tanga qo‘ying va tanga piyola cheti ortida ko‘rinmay qolguncha boshingizni biroz orqaga suring.",
+          "Boshingizni qimirlatmagan holda piyolaga sekin toza suv quying va tanga go‘yo piyola tubi bilan birga yuqoriga ko‘tarilib ko‘rinib qolishini kuzating!"
+        ],
+        "expectedOutcome": "Tangadan chiqqan nur suvdan havoga o‘tishda normaldan uzoqlashib (γ > α) ko‘zga buriladi, miya esa nurni to‘g‘ri chiziq bo‘ylab davom ettirib tangani h/n sayozroqda ko‘radi."
+      },
+      "commonMistakes": [
+        "Masalada «nur sirt tekisligi bilan 30° burchak hosil qilib tushdi» deyilsa, α = 30° deb olish — tushish burchagi NORMAL bilan o‘lchanadi, shuning uchun α = 90° − 30° = 60° bo‘ladi!",
+        "Nur sirtga tik (normal bo‘ylab) tushganda «tushish burchagi 90°» deb o‘ylash — nur normal ustiga tushsa normal bilan orasi α = 0° bo‘ladi va sinmasdan (γ = 0°) o‘tib ketadi!",
+        "Odam ko‘zguga 1 m yaqinlashsa tasviriga ham 1 m yaqinlashadi deyish — tasvir ham ko‘zgu ortida 1 m yaqinlashgani uchun odam va tasvir orasidagi masofa 2 m ga qisqaradi!"
+      ],
+      "flashcards": [
+        {
+          "id": "fc_phys_06_01_01",
+          "front": "Snell sinish qonuni va muhitning absolyut sindirish ko‘rsatkichi formulasi qanday?",
+          "backUz": "n = c / v va n₁·sinα = n₂·sinγ (bu yerda α va γ — sirtga o‘tkazilgan normal bilan nurlar orasidagi burchaklar!).",
+          "backRu": "n = c / v и n₁·sinα = n₂·sinγ (где α и γ — углы между лучами и нормалью к поверхности!).",
+          "example": "Nur sirtga tik tushsa α = 0° ⇒ γ = 0° (yo‘nalishi o‘zgarmaydi, ammo tezligi v = c/n o‘zgaradi).",
+          "exampleUz": "Geometrik optikaning eng asosiy formulasi.",
+          "exampleRu": "Главная формула геометрической оптики."
+        },
+        {
+          "id": "fc_phys_06_01_02",
+          "front": "To‘la ichki qaytish yuz berishining IKKI sharti qaysi?",
+          "backUz": "1) Nur optik zichroq muhitdan optik siyrakroq muhitga o‘tishi shart (n₁ > n₂); 2) Tushish burchagi chegaraviy burchakdan katta bo‘lishi shart: α > α_cheg, bu yerda sin(α_cheg) = n₂ / n₁.",
+          "backRu": "1) Переход из оптически более плотной среды в менее плотную (n₁ > n₂); 2) α > α_пред, где sin(α_пред) = n₂ / n₁.",
+          "example": "n₁ = 2 bo‘lgan shishadan havoga (n₂ = 1) o‘tishda α_cheg = 30°.",
+          "exampleUz": "Havodan shishaga o‘tishda hech qachon to‘la ichki qaytish bo‘lmaydi!",
+          "exampleRu": "При переходе из воздуха в стекло ПВО невозможно!"
+        },
+        {
+          "id": "fc_phys_06_01_03",
+          "front": "Yassi ko‘zguga v tezlik bilan yaqinlashayotgan jism o‘z tasviriga qanday tezlikda yaqinlashadi?",
+          "backUz": "2v tezlikda! Agar ko‘zguning o‘zi tinch turgan odamga u tezlikda surilsa ham, tasvir yerga nisbatan 2u tezlikda siljiydi.",
+          "backRu": "Со скоростью 2v! А если само зеркало движется к неподвижному предмету со скоростью u, изображение движется со скоростью 2u.",
+          "example": "Ko‘zgu φ burchakka burilsa, qaytgan nur 2φ burchakka buriladi!",
+          "exampleUz": "Yassi ko‘zgu kinematikasining ikki mashhur ikkilangan qoidasi.",
+          "exampleRu": "Два знаменитых правила удвоения для плоского зеркала."
+        }
+      ],
+      "quiz": [
+        {
+          "id": "q_phys_06_01_01",
+          "tier": "beginner",
+          "difficulty": "easy",
+          "prompt": "Yorug‘lik nuri yassi ko‘zgu sirtiga ko‘zgu tekisligi bilan 25° burchak hosil qilib tushmoqda. Tushuvchi nur bilan qaytgan nur orasidagi burchakni toping.",
+          "options": [
+            "130°",
+            "50°",
+            "65°",
+            "25°"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Tushish burchagi normaldan o‘lchanadi: α = 90° − 25° = 65°. Qaytish burchagi ham β = 65°, demak tushgan va qaytgan nurlar orasi α + β = 130°.",
+            "50° = 2 · 25° — ko‘zgu tekisligi bilan bo‘lgan burchakni tushish burchagi deb olish oqibati.",
+            "65° — faqat tushish burchagi α ning o‘zi, ikkala nur orasi 2α ga teng.",
+            "25° — nur va ko‘zgu sirti orasidagi burchak."
+          ]
+        },
+        {
+          "id": "q_phys_06_01_02",
+          "tier": "intermediate",
+          "difficulty": "medium",
+          "prompt": "Yorug‘lik nuri havodan (n₁ = 1) sindirish ko‘rsatkichi n₂ = √2 bo‘lgan shaffof suyuqlik sirtiga α = 45° tushish burchagi ostida tushmoqda. Sinish burchagini toping.",
+          "options": [
+            "30°",
+            "60°",
+            "45°",
+            "90°"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Snell qonuniga ko‘ra 1 · sin45° = √2 · sinγ ⇒ (√2 / 2) = √2 · sinγ ⇒ sinγ = 0,5 ⇒ γ = 30°.",
+            "60° nur suyuqlikdan havoga 30° ostida chiqishiga to‘g‘ri keladi; zichroq muhitda γ < α bo‘lishi shart.",
+            "Sindirish ko‘rsatkichlari teng bo‘lmagani uchun nur to‘g‘ri o‘tmaydi.",
+            "90° faqat zich muhitdan siyrak muhitga chegaraviy burchakda tushganda bo‘ladi."
+          ]
+        },
+        {
+          "id": "q_phys_06_01_03",
+          "tier": "advanced",
+          "difficulty": "medium",
+          "prompt": "Sindirish ko‘rsatkichi n = 2,0 bo‘lgan maxsus optik shishadan havoga (n₀ = 1) chiquvchi nur uchun to‘la ichki qaytishning chegaraviy burchagini toping.",
+          "options": [
+            "30°",
+            "60°",
+            "45°",
+            "15°"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "sin(α_cheg) = n₀ / n = 1 / 2,0 = 0,5 ⇒ α_cheg = 30°.",
+            "60° sinus o‘rniga kosinus 0,5 olinganda hosil bo‘ladi.",
+            "45° n = √2 ≈ 1,41 bo‘lgan shishaga mos keladi.",
+            "30° ni ikkiga bo‘lishga asos yo‘q."
+          ]
+        },
+        {
+          "id": "q_phys_06_01_04",
+          "tier": "national_certificate",
+          "difficulty": "hard",
+          "prompt": "Qo‘zg‘almas vertikal yassi ko‘zguga inson v = 1,5 m/s tezlik bilan tik yaqinlashmoqda. Insonning o‘z ko‘zgudagi tasviriga nisbatan yaqinlashish tezligi necha m/s ga teng?",
+          "options": [
+            "3,0 m/s",
+            "1,5 m/s",
+            "0,75 m/s",
+            "0 m/s"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Tasvir ko‘zguga nisbatan simmetrik ravishda 1,5 m/s tezlik bilan qarama-qarshi tomondan yaqinlashadi: v_nisb = 1,5 + 1,5 = 3,0 m/s.",
+            "1,5 m/s — insonning ko‘zguning o‘ziga nisbatan tezligi, tasviriga nisbatan emas.",
+            "Qarama-qarshi yaqinlashishda tezliklar yarmiga bo‘linmaydi.",
+            "0 m/s faqat inson ko‘zguga parallel yurganda oradagi masofa o‘zgarmasligiga mos keladi."
+          ]
+        },
+        {
+          "id": "q_phys_06_01_05",
+          "tier": "aplus_challenge",
+          "difficulty": "hard",
+          "prompt": "Chuqurligi H = 1,2 m bo‘lgan keng idish sindirish ko‘rsatkichi n = 5/3 bo‘lgan tiniq suyuqlik bilan to‘ldirilgan va idish tubi markazida nuqtaviy chiroq yoqilgan. Suyuqlik sirtidan havoga yorug‘lik nurlari chiqadigan yorug‘ doiraning radiusi R ni toping.",
+          "options": [
+            "0,9 m",
+            "1,6 m",
+            "0,72 m",
+            "1,5 m"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Chegaraviy burchakda sin(α_c) = 1 / n = 3/5, demak cos(α_c) = 4/5 va tan(α_c) = 3/4. Doira chegarasidan tashqarida to‘la ichki qaytish yuz beradi, shuning uchun R = H · tan(α_c) = 1,2 · (3/4) = 0,9 m.",
+            "1,6 m = 1,2 · (4/3) kotangensga ko‘paytirib yuborilganda chiqadi.",
+            "0,72 m = H · sin(α_c) — to‘g‘ri burchakli uchburchakda qarshidagi katet R = H·tan(α_c) orqali topiladi, H·sin(α_c) emas!",
+            "1,5 m = √(H² + R²) — bu manbadan doira chetigacha bo‘lgan gipotenuza uzunligi."
+          ]
+        }
+      ],
+      "reinforcement": {
+        "id": "q_phys_06_01_reinf",
+        "tier": "intermediate",
+        "difficulty": "easy",
+        "prompt": "Haqiqiy chuqurligi h = 2,4 m bo‘lgan tinch, tiniq hovuzga tik yuqoridan qaraganda uning ko‘rinma chuqurligi necha metr bo‘lib ko‘rinadi? (Suvning sindirish ko‘rsatkichi n = 4/3)",
+        "options": [
+          "1,8 m",
+          "3,2 m",
+          "2,4 m",
+          "1,6 m"
+        ],
+        "correctIndex": 0,
+        "explanations": [
+          "Tik yuqoridan qaralganda h_ko‘r = h / n = 2,4 / (4/3) = 2,4 · 3 / 4 = 1,8 m.",
+          "3,2 m = h · n — suv tubi chuqurroq emas, sayozroq bo‘lib ko‘rinadi!",
+          "Nurlar suv-havo chegarasida singani tufayli ko‘rinma chuqurlik haqiqiysiga teng qolmaydi.",
+          "n = 1,5 (shisha) qiymati olinganda 1,6 m chiqadi."
+        ]
+      },
+      "summary": [
+        "Yorug‘lik qaytishida α = β va sinishida Snell qonuni n₁·sinα = n₂·sinγ bajariladi; barcha burchaklar sirt normalidan o‘lchanadi.",
+        "Optik zichroq muhitdan siyrakroq muhitga (n₁ > n₂) o‘tishda α > arcsin(n₂/n₁) bo‘lganda to‘la ichki qaytish yuz beradi."
+      ],
+      "nextStepBridge": "Yorug‘likning qaytish qonuni yassi va sferik egilgan ko‘zgu sirtlarida qanday tasvirlarni yaratadi? Keyingi darsda yassi hamda botiq va qavariq sferik ko‘zgularni o‘rganamiz!",
+      "provenance": [
+        "UZBMB Fizika fanidan Milliy sertifikat spetsifikatsiyasi (Geometrik optika: qaytish, sinish va to‘la ichki qaytish)",
+        "OpenStax University Physics Volume 3, Chapter 1: The Nature of Light (CC BY 4.0)"
+      ]
+    },
+    {
+      "id": "lesson_phys_06_02",
+      "title": "Yassi va sferik ko‘zgular: fokus masofasi, ko‘zgu formulasi va nurlar yo‘li",
+      "description": "Yassi ko‘zguda simmetrik mavhum tasvir va eng kichik ko‘zgu balandligi H/2, botiq va qavariq sferik ko‘zgular, F = R/2, sferik ko‘zgu formulasi 1/F = 1/d + 1/f va chiziqli kattalashtirish.",
+      "estimatedMinutes": 17,
+      "prerequisites": [
+        "lesson_phys_06_01"
+      ],
+      "nextLessonId": "lesson_phys_06_03",
+      "priorKnowledge": [
+        "Yorug‘likning qaytish qonuni α = β (lesson_phys_06_01)",
+        "O‘xshash uchburchaklar va teskari kasrli tenglamalarni yechish (lesson_phys_01_03)"
+      ],
+      "objectives": [
+        "Yassi ko‘zguda tasvirning ko‘zguga simmetrik joylashishini (|f| = d, Γ = 1), ko‘zgu v tezlikda surilganda tasvir 2v tezlikda siljishini va bo‘y-basti bilan ko‘rinish uchun h_min = H/2 shartini qo‘llaydi.",
+        "Botiq (F = +R/2) va qavariq (F = −|R|/2) sferik ko‘zgularda tayanch nurlar yordamida haqiqiy hamda mavhum tasvirlarni yasaydi.",
+        "Sferik ko‘zgu formulasi 1/F = 1/d + 1/f va chiziqli kattalashtirish Γ = H/h = |f|/d yordamida masalalar yechadi."
+      ],
+      "phenomenon": "Avtomobilning o‘ng yon oynasiga diqqat qilganmisiz? Unda orqadagi mashinalar kichikroq, ammo juda keng panorama bo‘lib ko‘rinadi va pastida «Oynadagi buyumlar ko‘ringanidan yaqinroq!» degan ogohlantirish yozilgan bo‘ladi. Kosmetik yoki stomatologik ko‘zguga yaqin qarasangiz esa aksincha — tasvir ulkan bo‘lib kattalashadi! Xuddi o‘sha yorug‘lik qaytish qonuni sirt ozgina egilishi bilan qanday qilib teleskop va avtomobil ko‘zgulariga aylanadi?",
+      "explanation": [
+        "**1. Yassi ko‘zgu xossalari:** Yassi ko‘zgu buyumning ko‘zgu tekisligiga nisbatan **simmetrik**, o‘ziga teng ($\\Gamma = 1$), to‘g‘ri va **mavhum** tasvirini (qaytgan nurlar davomi kesishgan joyda, $|f| = d$) hosil qiladi (chap va o‘ng tomon o‘rin almashadi). Muhim kinematik va geometrik natijalar: 1) Agar odam ko‘zguga $v$ tezlik bilan yaqinlashsa, tasvir ko‘zguga $v$, odamning o‘ziga nisbatan esa **$2v$** tezlik bilan yaqinlashadi; ko‘zguning o‘zi qo‘zg‘almas buyumga $u$ tezlikda surilsa ham tasvir **$2u$** tezlikda siljiydi! 2) Bo‘yi $H$ bo‘lgan inson o‘zini yassi ko‘zguda boshidan oyog‘igacha to‘liq ko‘rishi uchun ko‘zguning eng kichik vertikal balandligi **$h_{\\min} = \\frac{H}{2}$** ga teng va bu natija insonning ko‘zgudan qancha uzoqda turganiga BOG‘LIQ EMAS! 3) O‘zaro $\\varphi$ burchak ostida qo‘yilgan ikki yassi ko‘zgudagi tasvirlar soni (simmetrik holda) $N = \\frac{360^\\circ}{\\varphi} - 1$ ta bo‘ladi.",
+        "**2. Botiq va qavariq sferik ko‘zgular:** Ichki silliq sirti qaytaruvchi sfera bo‘lagi **botiq (yig‘uvchi) sferik ko‘zgu**, tashqi qabariq sirti qaytaruvchi bo‘lsa **qavariq (sochuvchi) sferik ko‘zgu** deyiladi. Ko‘zgu qutbi $P$ va sfera optik markazi $C$ orqali o‘tuvchi to‘g‘ri chiziq **bosh optik o‘q**dir. Bosh optik o‘qqa parallel kelgan paraksial nurlar qaytgach kesishadigan (yoki davomi kesishadigan) $F$ nuqta **bosh fokus** deyiladi va u har doim egrilik radiusi $R$ ning yarmida yotadi: **$F = \\frac{R}{2}$** (botiq ko‘zguda $F = +\\frac{R}{2} > 0$ haqiqiy fokus; qavariq ko‘zguda $F = -\\frac{|R|}{2} < 0$ ko‘zgu ortidagi mavhum fokus!).",
+        "**3. Sferik ko‘zgu formulasi va tasvir turlari:** Yupqa linza bilan bir xil matematik shakldagi **sferik ko‘zgu formulasi** ishlaydi: $\\frac{1}{F} = \\frac{1}{d} + \\frac{1}{f}$, chiziqli kattalashtirish esa $\\Gamma = \\frac{H}{h} = \\frac{|f|}{d}$. Ishoralar qoidasi: **haqiqiy tasvir** (qaytgan nurlarning o‘zi ko‘zgu OLDIDA kesishadi, ekranda tutish mumkin, teskari) uchun $f > 0$; **mavhum tasvir** (nurlar davomi ko‘zgu ORTIDA kesishadi, to‘g‘ri) uchun $f < 0$! **Qavariq ko‘zgu** ($F < 0$) istalgan $d > 0$ da DOIMO ko‘zgu ortida **mavhum, to‘g‘ri va kichraytirilgan** ($\\Gamma < 1$) tasvir beradi — shu tufayli avtomobil yon oynasi va chorraha ko‘zgularida keng ko‘rish burchagini ta’minlaydi! **Botiq ko‘zgu** ($F > 0$) esa: $d > R$ ($d > 2F$) da — haqiqiy, teskari, kichraygan (reflektor teleskop); $d = R = 2F$ da — o‘ziga teng haqiqiy teskari ($f = R,\\; \\Gamma = 1$); $F < d < 2F$ da — haqiqiy, teskari, kattalashgan; $d = F$ da — parallel nurlar dastasi (avtomobil farasi va projektor!); $d < F$ da — ko‘zgu ortida **mavhum, to‘g‘ri, kattalashgan** (stomatolog va pardoz ko‘zgusi!)."
+      ],
+      "lawOriginAndLimits": "$F = R/2$ va $\\frac{1}{F} = \\frac{1}{d} + \\frac{1}{f}$ formulalari bosh optik o‘qqa yaqin **paraksial nurlar** uchun o‘rinli. Katta aperturali sferik ko‘zguda chetki nurlar fokusdan biroz yaqinroqda kesishib **sferik aberratsiya** yuzaga keladi; buni butunlay yo‘qotish uchun projektorlar, avtomobil faralari, sun’iy yo‘ldosh antennalari va zamonaviy teleskoplar sferik emas, aynan **parabolik** ko‘zgu shaklida yasaladi!",
+      "terms": [
+        {
+          "term": "Yassi ko‘zgu minimal balandligi",
+          "symbol": "h_min = H / 2",
+          "siUnit": "m",
+          "meaning": "Bo‘yi H bo‘lgan inson o‘z aksini boshidan oyog‘igacha to‘liq ko‘ra oladigan eng kichik vertikal ko‘zgu o‘lchami.",
+          "en": "Minimum full-length plane mirror",
+          "ru": "Минимальная высота плоского зеркала"
+        },
+        {
+          "term": "Sferik ko‘zgu fokusi",
+          "symbol": "F = ± R / 2",
+          "siUnit": "m (sm)",
+          "meaning": "Sferik ko‘zgu qutbidan bosh fokusigacha bo‘lgan masofa (egrilik radiusining yarmi).",
+          "en": "Focal length of spherical mirror",
+          "ru": "Фокусное расстояние сферического зеркала"
+        },
+        {
+          "term": "Botiq (yig‘uvchi) ko‘zgu",
+          "symbol": "F = +R/2 > 0",
+          "siUnit": "m",
+          "meaning": "Parallel nurlarni haqiqiy fokusga yig‘uvchi ichki sferik qaytaruvchi sirt (teleskop, fara, quyosh pechi).",
+          "en": "Concave mirror",
+          "ru": "Вогнутое сферическое зеркало"
+        },
+        {
+          "term": "Qavariq (sochuvchi) ko‘zgu",
+          "symbol": "F = −|R|/2 < 0",
+          "siUnit": "m",
+          "meaning": "Parallel nurlarni sochib, doimo kichraygan to‘g‘ri mavhum tasvir va keng ko‘rish maydoni beruvchi tashqi sferik sirt.",
+          "en": "Convex mirror",
+          "ru": "Выпуклое сферическое зеркало"
+        }
+      ],
+      "formula": {
+        "latex": "F = \\frac{R}{2}, \\qquad \\frac{1}{F} = \\frac{1}{d} + \\frac{1}{f} = \\frac{2}{R}, \\qquad \\Gamma = \\frac{H}{h} = \\frac{|f|}{d}, \\qquad h_{\\min} = \\frac{H_{\\text{odam}}}{2}",
+        "description": "Sferik ko‘zgu fokusi, ko‘zgu tenglamasi, chiziqli kattalashtirish va yassi ko‘zgu qoidasi.",
+        "variables": [
+          {
+            "symbol": "R (+botiq, −qavariq)",
+            "meaning": "Sferik ko‘zguning egrilik radiusi (C markazgacha masofa R = 2F)"
+          },
+          {
+            "symbol": "f > 0 (ko‘zgu oldida)",
+            "meaning": "Linzadan farqli ravishda ko‘zguda HAQIQIY tasvir ko‘zguning OLD tomonida (buyum tomonda!) hosil bo‘ladi!"
+          },
+          {
+            "symbol": "f < 0 (ko‘zgu ortida)",
+            "meaning": "Mavhum to‘g‘ri tasvir ko‘zgu sirti ORTIDA yotadi"
+          }
+        ]
+      },
+      "workedExamples": [
+        {
+          "title": "1-masala (Standart): Botiq sferik ko‘zguda haqiqiy tasvir va kattalashtirish",
+          "problem": "Egrilik radiusi R = 24 sm bo‘lgan botiq sferik ko‘zgudan d = 36 sm masofada balandligi h = 4 sm bo‘lgan sham turibdi. Ko‘zguning fokus masofasini, tasvirgacha masofani va tasvir balandligini toping.",
+          "given": "R = +24 sm; d = 36 sm; h = 4 sm",
+          "formulaLatex": "F = \\frac{R}{2}, \\qquad \\frac{1}{f} = \\frac{1}{F} - \\frac{1}{d}, \\qquad H = h\\frac{|f|}{d}",
+          "solutionSteps": [
+            "Botiq ko‘zgu fokus masofasi: F = R / 2 = +24 / 2 = +12 sm.",
+            "Ko‘zgu formulasidan: 1/f = 1/12 − 1/36 = (3 − 1) / 36 = 2 / 36 = 1 / 18 ⇒ f = +18 sm (f > 0, demak ko‘zgu oldida haqiqiy, teskari tasvir).",
+            "Chiziqli kattalashtirish Γ = 18 / 36 = 0,5; tasvir balandligi H = 0,5 · 4 sm = 2 sm."
+          ],
+          "answer": "F = 12 sm; f = 18 sm (haqiqiy, teskari); H = 2 sm"
+        },
+        {
+          "title": "2-masala (Milliy sertifikat): Avtomobilning qavariq yon ko‘zgusi",
+          "problem": "Avtomobilning qavariq yon ko‘zgusining egrilik radiusi |R| = 80 sm ga teng. Ko‘zgudan d = 3,6 m orqada ketayotgan yuk mashinasining mavhum tasviri ko‘zgudan qanday masofada ko‘rinadi va necha marta kichraygan bo‘ladi?",
+          "given": "R = −80 sm = −0,8 m; d = 3,6 m",
+          "formulaLatex": "F = \\frac{R}{2} = -0{,}4\\text{ m}, \\qquad \\frac{1}{f} = \\frac{1}{F} - \\frac{1}{d}, \\qquad \\Gamma = \\frac{|f|}{d}",
+          "solutionSteps": [
+            "Qavariq ko‘zgu uchun fokus manfiy: F = −0,8 / 2 = −0,4 m.",
+            "1/f = −1/0,4 − 1/3,6 = −9/3,6 − 1/3,6 = −10/3,6 ⇒ f = −0,36 m = −36 sm (ko‘zgu ortida 36 sm masofada mavhum to‘g‘ri tasvir).",
+            "Kattalashtirish Γ = 0,36 / 3,6 = 0,1 (10 marta kichraygan ko‘ringani uchun haydovchiga uzoqdagidek tuyuladi — oynadagi ogohlantirish sababi aynan shu!)."
+          ],
+          "answer": "|f| = 36 sm (mavhum, to‘g‘ri); Γ = 0,1 (10 marta kichraygan)"
+        }
+      ],
+      "visual": {
+        "kind": "optics",
+        "simKind": "spherical_mirror_lab",
+        "title": "Sferik ko‘zguda bosh optik o‘qqa parallel nur (→ F) va qutb nuri (α = β) kesishishidan tasvir hosil bo‘lishi",
+        "caption": "Linzadan farqli ravishda ko‘zgu nurlarni o‘tkazmay qaytaradi: shu sababli botiq ko‘zgudagi haqiqiy tasvir (f > 0) ko‘zgu oldida, mavhum tasvir (f < 0) esa ko‘zgu ortida yotadi!",
+        "altText": "Sferik ko‘zgu yoyi, F fokus va C = 2F egrilik markazi hamda buyumdan qaytgan ikki tayanch nurning kesishishi",
+        "callouts": [
+          {
+            "symbol": "F = R / 2",
+            "label": "Fokus egrilik radiusining qoq yarmida",
+            "valueHint": "Shisha sindirish ko‘rsatkichi n ga bog‘liq EMAS!"
+          },
+          {
+            "symbol": "d = F (botiq)",
+            "label": "Projektor va avtomobil farasi rejimi",
+            "valueHint": "Lampochka fokusda tursa parallel dasta chiqadi"
+          },
+          {
+            "symbol": "R < 0 (qavariq)",
+            "label": "Doim mavhum, to‘g‘ri, kichraygan tasvir",
+            "valueHint": "Keng ko‘rish maydoni (avtomobil yon oynasi)"
+          }
+        ]
+      },
+      "lab": {
+        "simKind": "spherical_mirror_lab",
+        "title": "Botiq, qavariq va yassi ko‘zgular optik stendi",
+        "goal": "Egrilik radiusi R (+botiq, 0=yassi, −qavariq) va buyum masofasi d ni o‘zgartirib, F = R/2 hamda tasvir turlari almashinishini tekshiring.",
+        "formulaLatex": "F = \\frac{R}{2}, \\qquad f = \\frac{d \\cdot F}{d - F}, \\qquad \\Gamma = \\left|\\frac{f}{d}\\right|",
+        "predictionPrompt": "Egrilik radiusi R = +24 sm (fokus F = +12 sm) bo‘lgan botiq ko‘zgu oldidagi buyum d = 36 sm nuqtadan fokus ichiga — d = 8 sm nuqtaga yaqinlashtirilsa, tasvir qanday o‘zgaradi?",
+        "predictionOptions": [
+          "Ko‘zgu oldidagi haqiqiy teskari tasvirdan (f = +18 sm, Γ = 0,5) ko‘zgu ortidagi mavhum, to‘g‘ri va 3 marta kattalashgan tasvirga (f = −24 sm, Γ = 3,0) o‘tadi",
+          "Ko‘zgu oldida qolib f = +8 sm va Γ = 1,0 bo‘ladi",
+          "Ko‘zgu ortida 3 marta kichraygan mavhum tasvir hosil bo‘ladi",
+          "Fokus masofasi F 12 sm dan 4 sm ga kamayadi"
+        ],
+        "correctPredictionIndex": 0,
+        "predictionExplanation": "d = 8 sm < F = 12 sm bo‘lganda f = (8 · 12) / (8 − 12) = 96 / (−4) = −24 sm (ko‘zgu ortida mavhum, to‘g‘ri tasvir) va Γ = |−24| / 8 = 3,0 marta kattalashadi!",
+        "instructions": [
+          "R = +24 sm (botiq, F = 12 sm) da d = 36 sm, d = 24 sm (C = 2F nuqta: f = +24 sm, Γ = 1!) va d = 8 sm nuqtalarni jadvalga yozing.",
+          "R = 0 sm (yassi ko‘zgu: f = −d, Γ = 1) hamda R = −24 sm (qavariq ko‘zgu: doim f < 0 va Γ < 1) rejimlarini solishtiring."
+        ],
+        "conclusion": "Ko‘zgu fokus masofasi faqat sirt egrilik radiusiga bog‘liq (F = R/2) va rangi turlicha bo‘lgan barcha nurlarni dispersiyasiz bir xil nuqtaga yig‘adi (shu bois ulkan astronomik teleskoplar linzali emas, ko‘zguli — reflektor qilib quriladi!).",
+        "safetyLevel": "safe_home",
+        "safetyNote": "Botiq sferik ko‘zgu Quyosh nurlarini bitta nuqtaga kuchli fokuslaydi — botiq pardoz ko‘zgusini deraza oldida Quyosh nuri tushadigan joyda ochiq qoldirmang (yong‘in xavfi bor!)."
+      },
+      "graphAnalysis": "Botiq ko‘zguda |f(d)| grafigi d = F = R/2 da vertikal asimptotaga ega: d < F sohada ko‘zgu ortidagi mavhum tasvir, d > F sohada esa ko‘zgu oldidagi haqiqiy tasvir tarmog‘i yotadi; d = R = 2F da |f| = d simmetriya nuqtasidan o‘tadi.",
+      "practicalActivity": {
+        "title": "Oshxona metall qoshig‘ining ichki (botiq) va tashqi (qavariq) sirtlarida tasvirlarni tadqiq etish",
+        "goal": "Yaltiroq zanglamas po‘lat qoshiqning ikki tomonida qavariq va botiq sferik ko‘zgu rejimlarini jonli kuzatish!",
+        "safetyLevel": "safe_home",
+        "safetyRules": [
+          "Oddiy silliq osh qoshig‘i va xona yorug‘ligidan foydalaning — to‘liq xavfsiz."
+        ],
+        "measuredQuantities": [
+          "Qoshiqning qavariq orqa tomonidagi tasvir yo‘nalishi (to‘g‘ri/teskari)",
+          "Botiq ichki tomonidagi uzoq va juda yaqin tasvir o‘zgarishi"
+        ],
+        "steps": [
+          "Yaltiroq osh qoshig‘ining tashqi QAVARIQ tomoniga istalgan masofadan qarang: yuzingiz doimo TO‘G‘RI va kichraygan ko‘rinishiga ishonch hosil qiling.",
+          "Endi qoshiqning ichki BOTIQ tomoniga 25–30 sm masofadan (d > R) qarang — aksingiz TESKARI bo‘lib turibdi! Qoshiqni burningizga juda yaqin (1–2 sm, d < F) olib kelsangiz aksingiz TO‘G‘RI va kattalashgan holatga aylanishini kuzating."
+        ],
+        "expectedOutcome": "Bitta oddiy qoshiqda sferik ko‘zgu nazariyasining barcha 3 ta asosiy rejimi bir daqiqada o‘z isbotini topadi."
+      },
+      "commonMistakes": [
+        "«Sferik ko‘zgu suvga (n = 1,33) tushirilsa fokus masofasi o‘zgaradi» deb o‘ylash — linzada sinish bo‘lgani uchun suvda F ortadi, ammo KO‘ZGUDA faqat qaytish qonuni (α = β) ishlagani uchun suvda ham, havoda ham F = R / 2 MUTLAQO O‘ZGARMAYDI!",
+        "Inson yassi ko‘zguda o‘zini to‘liq ko‘rishi uchun «ko‘zgudan uzoqroqqa orqaga yursa kichik ko‘zgu ham yetadi» deb o‘ylash — o‘xshash uchburchaklardan ko‘zgu balandligi h_min = H / 2 masofa d ga umuman bog‘liq emas!",
+        "Odam yassi ko‘zguga 1,5 m/s tezlikda yaqinlashsa «o‘z tasviriga ham 1,5 m/s tezlikda yaqinlashadi» deb olish — tasvir qarama-qarshi tomondan xuddi shunday 1,5 m/s tezlikda kelgani uchun nisbiy yaqinlashish tezligi 2v = 3,0 m/s bo‘ladi!"
+      ],
+      "flashcards": [
+        {
+          "id": "fc_phys_06_02_01",
+          "front": "Yassi ko‘zguda bo‘yi H bo‘lgan odam o‘zini to‘liq ko‘rishi uchun minimal ko‘zgu balandligi qancha va odam v tezlikda yursa tasvir unga qanday tezlikda yaqinlashadi?",
+          "backUz": "Minimal ko‘zgu balandligi h_min = H / 2 (odamdan ko‘zgugacha masofaga bog‘liq emas!). Odam ko‘zguga v tezlikda yaqinlashsa, tasvir odamning o‘ziga nisbatan 2v tezlikda yaqinlashadi!",
+          "backRu": "Минимальная высота зеркала h_min = H / 2 (не зависит от расстояния!). Относительная скорость сближения человека со своим изображением равна 2v!",
+          "example": "Bo‘yi 180 sm odam uchun 90 sm balandlikdagi vertikal yassi ko‘zgu yetarli.",
+          "exampleUz": "Geometrik optikaning eng mashhur ikki masalasi.",
+          "exampleRu": "Две самые популярные задачи по плоскому зеркалу."
+        },
+        {
+          "id": "fc_phys_06_02_02",
+          "front": "Sferik ko‘zguning fokus masofasi F nimaga teng va ko‘zgu suvga tushirilsa F o‘zgaradimi?",
+          "backUz": "F = R / 2 (botiq ko‘zguda +R/2, qavariq ko‘zguda −|R|/2). Ko‘zgu suvga yoki boshqa shaffof suyuqlikka tushirilsa fokus masofasi O‘ZGARMAYDI, chunki qaytish burchagi muhitning n ko‘rsatkichiga bog‘liq emas!",
+          "backRu": "F = ± R / 2. При погружении зеркала в воду фокусное расстояние НЕ МЕНЯЕТСЯ (в отличие от линзы)!",
+          "example": "Shisha linza suvda fokusini uzaytiradi, sferik ko‘zgu esa F = R/2 ligicha saqlaydi!",
+          "exampleUz": "Milliy sertifikatda linza va ko‘zguni solishtiruvchi sevimli tuzoq savol!",
+          "exampleRu": "Излюбленный экзаменационный вопрос на сравнение зеркала и линзы!"
+        },
+        {
+          "id": "fc_phys_06_02_03",
+          "front": "Botiq sferik ko‘zgu oldida buyum C egrilik markazida (d = R = 2F) tursa tasvir qayerda va qanday hosil bo‘ladi?",
+          "backUz": "Tasvir aynan shu C markazning o‘zida (f = R = 2F), haqiqiy, teskari va buyumga teng o‘lchamda (Γ = 1) hosil bo‘ladi!",
+          "backRu": "Изображение формируется в том же центре кривизны C (f = R = 2F) — действительное, перевёрнутое и равное по размеру (Γ = 1)!",
+          "example": "1/f = 1/F − 1/(2F) = 1/(2F) ⇒ f = 2F = R.",
+          "exampleUz": "Hisoblashsiz bir zumda javob beriladigan tayanch nuqta.",
+          "exampleRu": "Опорная точка для мгновенной проверки задач."
+        }
+      ],
+      "quiz": [
+        {
+          "id": "q_phys_06_02_01",
+          "tier": "beginner",
+          "difficulty": "easy",
+          "prompt": "Bo‘yi H = 1,76 m bo‘lgan o‘quvchi vertikal devorga osilgan yassi ko‘zguda o‘zini boshidan oyog‘igacha to‘liq ko‘ra olishi uchun ko‘zguning eng kichik vertikal balandligi necha santimetr bo‘lishi kerak?",
+          "options": [
+            "88 sm",
+            "176 sm",
+            "44 sm",
+            "132 sm"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Qaytish qonuni va o‘xshash uchburchaklardan yassi ko‘zguning minimal balandligi inson bo‘yining yarmiga teng: h_min = 176 sm / 2 = 88 sm.",
+            "176 sm — odamning to‘liq bo‘yi; ko‘zdan oyoq uchigacha boruvchi nur o‘rtadagi nuqtadan qaytgani uchun yarmi kifoya.",
+            "44 sm = H / 4 bo‘lsa inson tanasining faqat yarmini ko‘ra oladi.",
+            "132 sm = 3H / 4 ortiqcha balandlikdir."
+          ]
+        },
+        {
+          "id": "q_phys_06_02_02",
+          "tier": "intermediate",
+          "difficulty": "medium",
+          "prompt": "Qo‘zg‘almas nuqtaviy yorug‘lik manbai oldida turgan vertikal yassi ko‘zgu o‘z normali bo‘ylab manbadan v = 0,6 m/s tezlik bilan UZOQLASHTIRILMOQDA. Manbaning ko‘zgudagi mavhum tasviri qo‘zg‘almas manbaga nisbatan qanday tezlik bilan uzoqlashadi?",
+          "options": [
+            "1,2 m/s",
+            "0,6 m/s",
+            "0,3 m/s",
+            "0 m/s"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Manbadan tasvirgacha masofa L = 2d ga teng. Ko‘zgu masofasi d har soniyada 0,6 m ga ortsa, tasvir masofasi 2d har soniyada 2 · 0,6 = 1,2 m/s tezlik bilan uzoqlashadi!",
+            "0,6 m/s — ko‘zguning o‘z harakat tezligi, tasvir undan ikki barobar tez siljiydi.",
+            "Tezlik ikkiga bo‘linmaydi, ikkiga ko‘paytiriladi.",
+            "Ko‘zgu surilganda simmetriya tekisligi surilgani sababli tasvir joyida qolmaydi."
+          ]
+        },
+        {
+          "id": "q_phys_06_02_03",
+          "tier": "advanced",
+          "difficulty": "medium",
+          "prompt": "Egrilik radiusi R = 40 sm bo‘lgan botiq sferik ko‘zgudan d = 30 sm masofada buyum joylashgan. Hosil bo‘lgan haqiqiy tasvir ko‘zgudan qanday f masofada yotadi va chiziqli kattalashtirishi Γ nimaga teng?",
+          "options": [
+            "f = 60 sm ; Γ = 2",
+            "f = 120 sm ; Γ = 4",
+            "f = 12 sm ; Γ = 0,4",
+            "f = 60 sm ; Γ = 0,5"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Botiq ko‘zgu fokusi F = R / 2 = 40 / 2 = 20 sm. Ko‘zgu formulasidan 1/f = 1/20 − 1/30 = (3 − 2)/60 = 1/60 ⇒ f = 60 sm. Kattalashtirish Γ = f / d = 60 / 30 = 2.",
+            "120 sm egrilik radiusi R = 40 sm ni adashib fokus F o‘rniga (1/40 − 1/30) ishlatish bilan bog‘liq xatodir.",
+            "12 sm = (20·30)/(20+30) — bu qavariq (sochuvchi, F = −20 sm) ko‘zgu natijasi!",
+            "Γ = f / d = 60 / 30 = 2 bo‘ladi, d / f = 0,5 teskari nisbatdir."
+          ]
+        },
+        {
+          "id": "q_phys_06_02_04",
+          "tier": "national_certificate",
+          "difficulty": "hard",
+          "prompt": "Egrilik radiusi |R| = 60 sm bo‘lgan QAVARIQ sferik ko‘zgudan d = 60 sm masofada balandligi h = 9 sm bo‘lgan buyum turibdi. Hosil bo‘lgan mavhum tasvirning balandligi H ni toping.",
+          "options": [
+            "3 sm",
+            "4,5 sm",
+            "9 sm",
+            "27 sm"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Qavariq ko‘zgu fokusi F = −|R| / 2 = −30 sm. 1/f = −1/30 − 1/60 = −3/60 = −1/20 ⇒ f = −20 sm. Kattalashtirish Γ = |f| / d = 20 / 60 = 1/3 ⇒ H = 9 sm / 3 = 3 sm.",
+            "4,5 sm R = −60 sm ni fokus deb olib f = −30 sm va Γ = 1/2 topishdan chiqadi!",
+            "9 sm faqat yassi ko‘zguda yoki botiq ko‘zguning d = R nuqtasida chiqadi.",
+            "Qavariq ko‘zgu hech qachon haqiqiy buyumni kattalashtirib (27 sm qilib) ko‘rsatmaydi!"
+          ]
+        },
+        {
+          "id": "q_phys_06_02_05",
+          "tier": "aplus_challenge",
+          "difficulty": "hard",
+          "prompt": "Fokus masofasi F = 18 sm bo‘lgan botiq sferik ko‘zgu buyumning 3 marta kattalashgan (Γ = 3) TO‘G‘RI (mavhum) tasvirini hosil qildi. Buyum ko‘zgudan qanday d masofada joylashgan va ko‘zgu tiniq suvga (n = 4/3) tushirilsa ko‘zguning fokus masofasi necha santimetr bo‘ladi?",
+          "options": [
+            "d = 12 sm ; suvda ham F = 18 sm (o‘zgarmaydi)",
+            "d = 24 sm ; suvda ham F = 18 sm",
+            "d = 12 sm ; suvda F = 24 sm bo‘ladi",
+            "d = 6 sm ; suvda F = 13,5 sm bo‘ladi"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "To‘g‘ri tasvir mavhum bo‘lgani uchun f = −3d. Ko‘zgu tenglamasidan 1/18 = 1/d − 1/(3d) = 2/(3d) ⇒ 3d = 36 ⇒ d = 12 sm (< F). Qaytish qonuni muhitning sindirish ko‘rsatkichiga bog‘liq bo‘lmagani uchun suvda ham F = R/2 = 18 sm o‘zgarmaydi!",
+            "d = 24 sm (> F) da f = +72 sm bo‘lib, Γ = 3 marta kattalashgan HAQIQIY TESKARI tasvir chiqadi (shartda TO‘G‘RI tasvir so‘ralgan!).",
+            "Suvda fokus masofasi faqat sinuvchi linzada o‘zgaradi, qaytaruvchi ko‘zguda o‘zgarmaydi!",
+            "d = F / 3 = 6 sm da Γ = 1,5 chiqadi."
+          ]
+        }
+      ],
+      "reinforcement": {
+        "id": "q_phys_06_02_reinf",
+        "tier": "beginner",
+        "difficulty": "easy",
+        "prompt": "O‘zaro φ = 60° burchak hosil qilib joylashgan ikkita yassi ko‘zgu burchagi bissektrisasida yonib turgan shamning ko‘zgularda jami nechta mavhum tasviri hosil bo‘ladi?",
+        "options": [
+          "5 ta",
+          "6 ta",
+          "4 ta",
+          "3 ta"
+        ],
+        "correctIndex": 0,
+        "explanations": [
+          "Burchakli ko‘zgular formulasiga ko‘ra N = (360° / φ) − 1 = (360° / 60°) − 1 = 6 − 1 = 5 ta tasvir (6-nuqta shamning o‘zi!).",
+          "6 ta — aylanadagi jami simmetrik nuqtalar soni, ulardan bittasi buyumning o‘zidir.",
+          "φ = 72° burchak bo‘lgandagina 4 ta tasvir chiqadi.",
+          "φ = 90° to‘g‘ri burchakli ko‘zgulardagina 3 ta tasvir hosil bo‘ladi."
+        ]
+      },
+      "summary": [
+        "Yassi ko‘zgu buyumga simmetrik mavhum tasvir beradi (|f| = d, Γ = 1); inson o‘zini to‘liq ko‘rishi uchun h_min = H/2 yetarli.",
+        "Sferik ko‘zguda fokus F = ±R/2 muhitga bog‘liq emas va 1/F = 1/d + 1/f tenglamasi botiq hamda qavariq ko‘zgularning barcha rejimlarini ifodalaydi."
+      ],
+      "nextStepBridge": "Qaytish asosida ishlovchi ko‘zgularni o‘zlashtirdik! Endi yorug‘likni ikki sferik sirtda sindirib yig‘uvchi va sochuvchi yupqa linzalar hamda lupa, mikroskop va teleskop kabi optik asboblarga o‘tamiz!",
+      "provenance": [
+        "UZBMB Fizika fanidan Milliy sertifikat spetsifikatsiyasi (Yassi va sferik ko‘zgular, tasvir yasash va ko‘zgu formulasi)",
+        "OpenStax University Physics Volume 3, Chapter 2.1–2.2: Images Formed by Plane Mirrors and Spherical Mirrors (CC BY 4.0)"
+      ]
+    },
+    {
+      "id": "lesson_phys_06_03",
+      "title": "Yupqa linzalar, linza formulasi hamda optik asboblar (ko‘z, lupa, mikroskop, teleskop)",
+      "description": "Yig‘uvchi va sochuvchi linzalar, optik kuch D = 1/F, yupqa linza formulasi 1/F = 1/d + 1/f, chiziqli kattalashtirish, ko‘z optikasi va optik asboblar.",
+      "estimatedMinutes": 17,
+      "prerequisites": [
+        "lesson_phys_06_02"
+      ],
+      "nextLessonId": "lesson_phys_06_04",
+      "priorKnowledge": [
+        "Yorug‘likning Snell sinish qonuni (lesson_phys_06_01)",
+        "O‘xshash uchburchaklar proporsiyasi va kasrli tenglamalar"
+      ],
+      "objectives": [
+        "Linza optik kuchi D = 1/F (dptr) hamda taqab qo‘yilgan linzalar tizimi D = D₁ + D₂ ni hisoblaydi.",
+        "Yupqa linza formulasi ±1/|F| = 1/d ± 1/|f| va chiziqli kattalashtirish Γ = H/h = |f|/d yordamida tasvir o‘rni va turini topadi.",
+        "Ko‘z optikasi (yaqindan va uzoqdan ko‘rarlik) hamda lupa (Γ = d₀/F), mikroskop va teleskop (Γ = F_ob/F_ok) optik asboblarining ishlash prinsipini hisoblaydi."
+      ],
+      "phenomenon": "Qavariq shisha lupa Quyosh nurlarini bitta yorqin nuqtaga yig‘ib qog‘ozni qizdira oladi, kitob ustiga yaqin tutsangiz harflarni ulkan qilib ko‘rsatadi, uzoqdagi daraxtga qarasangiz esa uni teskari aylantirib qo‘yadi! Bitta oddiy shisha linza qanday qilib ham haqiqiy, ham mavhum, ham katta, ham kichik tasvirlarni yarata oladi?",
+      "explanation": [
+        "Ikki sferik sirt bilan chegaralangan shaffof jism **linza** deyiladi (qalinligi egrilik radiuslaridan ancha kichik bo‘lsa — **yupqa linza**). Havoda o‘rtasi chetidan qalin linza **yig‘uvchi** ($F > 0$), o‘rtasi ingichka linza esa **sochuvchi** ($F < 0$) bo‘ladi. Fokus masofasiga teskari kattalik **linzaning optik kuchi**: $D = \\frac{1}{F}$ (bu yerda $F$ ALBATTA **metrda** qo‘yiladi! Birligi **dioptriya**: $1\\text{ dptr} = 1\\text{ m}^{-1}$). Bir-biriga zich taqab qo‘yilgan yupqa linzalar tizimining optik kuchi algebraik qo‘shiladi: $D = D_1 + D_2$.",
+        "**Yupqa linza formulasi** (ishoralar qoidasi bilan yagona universal shaklda): $\\frac{1}{F} = \\frac{1}{d} + \\frac{1}{f}$. Bu yerda: yig‘uvchi linzada $F > 0$, sochuvchi linzada $F < 0$; haqiqiy buyum uchun $d > 0$; agar tasvir **haqiqiy** (ekranda tutib bo‘ladigan, nurlarning o‘zi kesishgan) bo‘lsa $f > 0$, agar tasvir **mavhum** (ekranda tutilmaydigan, nurlar davomi kesishgan, to‘g‘ri tasvir) bo‘lsa $f < 0$! **Chiziqli kattalashtirish:** $\\Gamma = \\frac{H}{h} = \\frac{|f|}{d}$.",
+        "Tasvir xaritasi va **optik asboblar**: 1) **Sochuvchi linza** ($F < 0$) istalgan $d > 0$ da DOIMO **mavhum, to‘g‘ri va kichraytirilgan** ($\\Gamma < 1$) tasvir beradi! 2) **Yig‘uvchi linza** ($F > 0$): $d > 2F$ da — haqiqiy, teskari, kichraytirilgan (**fotoapparat** va **inson ko‘zi**); $d = 2F$ da — haqiqiy, teskari, o‘ziga teng ($f = 2F,\\; \\Gamma = 1$); $F < d < 2F$ da — haqiqiy, teskari, kattalashtirilgan (**proyektor**); $d < F$ da — **mavhum, to‘g‘ri, kattalashtirilgan** (**lupa**, normal ko‘zning eng yaxshi ko‘rish masofasi $d_0 = 25\\text{ sm}$ uchun burchak kattalashtirishi $\\Gamma_{\\text{lupa}} = \\frac{d_0}{F}$, ko‘z zo‘riqmay cheksizlikka qaraganda; maksimali $\\frac{d_0}{F} + 1$). **Mikroskop** ikki yig‘uvchi linzadan tuzilgan: qisqa fokusli **obyektiv** ($F_{\\text{ob}} < d < 2F_{\\text{ob}}$) buyumning haqiqiy kattalashgan oraliq tasvirini hosil qiladi, **okulyar** esa uni lupa kabi yana kattalashtiradi: $\\Gamma_{\\text{mik}} = \\Gamma_{\\text{ob}} \\cdot \\Gamma_{\\text{ok}} \\approx \\frac{\\Delta \\cdot d_0}{F_{\\text{ob}} F_{\\text{ok}}}$ ($\\Delta$ — optik tubus uzunligi). Uzoq osmon jismlarini kuzatuvchi **teleskop**da esa uzun fokusli obyektiv ($F_{\\text{ob}}$) va qisqa fokusli okulyar ($F_{\\text{ok}}$) fokuslari ustma-ust tushirilib (teleskop uzunligi $L \\approx F_{\\text{ob}} + F_{\\text{ok}}$), burchak kattalashtirishi $\\Gamma_{\\text{tel}} = \\frac{F_{\\text{ob}}}{F_{\\text{ok}}}$ ga teng bo‘ladi! Ko‘z nuqsonlarida yaqindan ko‘rarlik (miopiya) **sochuvchi** ($D < 0$), uzoqdan ko‘rarlik (gipermetropiya) esa **yig‘uvchi** ($D > 0$) ko‘zoynak bilan tuzatiladi."
+      ],
+      "lawOriginAndLimits": "Yupqa linza formulasi $\\frac{1}{F} = \\frac{1}{d} + \\frac{1}{f}$ linza qalinligi fokus masofasidan juda kichik bo‘lganda hamda bosh optik o‘qqa yaqin va kichik burchak ostida boruvchi (**paraksial**) nurlar uchungina aniq bajariladi. Shuningdek shisha qavariq linza o‘zidan ham optik zichroq suyuqlikka ($n_{\\text{suyuq}} > n_{\\text{linza}}$) tushirilsa, u yig‘uvchidan sochuvchiga aylanib qoladi!",
+      "terms": [
+        {
+          "term": "Optik kuch",
+          "symbol": "D = 1 / F",
+          "siUnit": "dptr (m⁻¹)",
+          "meaning": "Metrda ifodalangan fokus masofasiga teskari ishorali kattalik; linzaning nurlarni sindirish darajasi.",
+          "en": "Optical power",
+          "ru": "Оптическая сила"
+        },
+        {
+          "term": "Haqiqiy va mavhum tasvir",
+          "symbol": "f > 0 ; f < 0",
+          "siUnit": "m",
+          "meaning": "Singan nurlarning bevosita kesishishidan (haqiqiy, ekranga tushadigan) yoki ularning davomi kesishishidan (mavhum) hosil bo‘lgan tasvir.",
+          "en": "Real and virtual image",
+          "ru": "Действительное и мнимое изображение"
+        },
+        {
+          "term": "Chiziqli kattalashtirish",
+          "symbol": "Γ = H/h = |f|/d",
+          "siUnit": "—",
+          "meaning": "Tasvir chiziqli o‘lchamining buyum chiziqli o‘lchamiga nisbati.",
+          "en": "Linear magnification",
+          "ru": "Линейное увеличение"
+        },
+        {
+          "term": "Eng yaxshi ko‘rish masofasi",
+          "symbol": "d₀ = 25 sm",
+          "siUnit": "m",
+          "meaning": "Normal inson ko‘zi zo‘riqmasdan mayda detallarni o‘qiy oladigan standart masofa (lupa kattalashtirishi Γ ≈ d₀/F).",
+          "en": "Least distance of distinct vision",
+          "ru": "Расстояние наилучшего зрения"
+        }
+      ],
+      "formula": {
+        "latex": "D = \\frac{1}{F}, \\quad \\frac{1}{F} = \\frac{1}{d} + \\frac{1}{f}, \\quad \\Gamma = \\frac{H}{h} = \\frac{|f|}{d}, \\quad \\Gamma_{\\text{lupa}} = \\frac{d_0}{F}, \\quad \\Gamma_{\\text{mik}} \\approx \\frac{\\Delta \\cdot d_0}{F_{\\text{ob}} F_{\\text{ok}}}, \\quad \\Gamma_{\\text{tel}} = \\frac{F_{\\text{ob}}}{F_{\\text{ok}}}",
+        "description": "Linza optik kuchi, yupqa linza tenglamasi va chiziqli kattalashtirish formulalari.",
+        "variables": [
+          {
+            "symbol": "d",
+            "meaning": "Buyumdan linza optik markazigacha bo‘lgan masofa (m yoki sm)"
+          },
+          {
+            "symbol": "f",
+            "meaning": "Linzadan tasvirgacha masofa (haqiqiy tasvirda +, mavhum tasvirda − ishora bilan!)"
+          },
+          {
+            "symbol": "L = d + f (f > 0)",
+            "meaning": "Buyum va ekrandagi haqiqiy tasvir orasidagi masofa (eng kichik qiymati L_min = 4F!)"
+          }
+        ]
+      },
+      "workedExamples": [
+        {
+          "title": "1-masala (Standart): Yig‘uvchi linzada haqiqiy tasvir va kattalashtirish",
+          "problem": "Fokus masofasi F = 20 sm bo‘lgan yig‘uvchi linzadan d = 30 sm masofada balandligi h = 4 sm bo‘lgan buyum joylashgan. Linzaning optik kuchini, tasvirgacha masofani va tasvir balandligini toping.",
+          "given": "F = +20 sm = +0,20 m; d = 30 sm; h = 4 sm",
+          "formulaLatex": "D = \\frac{1}{F}, \\qquad \\frac{1}{f} = \\frac{1}{F} - \\frac{1}{d}, \\qquad H = h\\frac{|f|}{d}",
+          "solutionSteps": [
+            "Optik kuchni metrda topamiz: D = 1 / 0,20 m = +5 dptr.",
+            "Linza formulasidan: 1/f = 1/20 − 1/30 = (3 − 2)/60 = 1/60 ⇒ f = +60 sm (f > 0, demak haqiqiy va teskari tasvir).",
+            "Kattalashtirish Γ = 60 / 30 = 2; tasvir balandligi H = 2 · 4 sm = 8 sm."
+          ],
+          "answer": "D = +5 dptr; f = 60 sm (haqiqiy, teskari); H = 8 sm"
+        },
+        {
+          "title": "2-masala (Milliy sertifikat): Sochuvchi linzada mavhum tasvir",
+          "problem": "Fokus masofasi |F| = 15 sm bo‘lgan sochuvchi linzadan d = 30 sm masofada buyum turibdi. Tasvir linzadan qancha masofada hosil bo‘ladi va kattalashtirishi nimaga teng?",
+          "given": "F = −15 sm; d = 30 sm",
+          "formulaLatex": "\\frac{1}{F} = \\frac{1}{d} + \\frac{1}{f} \\implies \\frac{1}{f} = -\\frac{1}{|F|} - \\frac{1}{d}",
+          "solutionSteps": [
+            "Sochuvchi linza uchun F = −15 sm olamiz: 1/f = −1/15 − 1/30 = −3/30 = −1/10.",
+            "Demak f = −10 sm (minus ishora tasvir mavhum va buyum tomonda 10 sm masofada ekanini bildiradi).",
+            "Kattalashtirish: Γ = |f| / d = 10 / 30 = 1/3 (3 marta kichraytirilgan, to‘g‘ri tasvir)."
+          ],
+          "answer": "|f| = 10 sm (mavhum, to‘g‘ri); Γ = 1/3"
+        }
+      ],
+      "visual": {
+        "kind": "optics",
+        "simKind": "thin_lens_optics",
+        "title": "Yupqa linzada 3 ta tayanch nur yordamida tasvir yasash geometriyasi",
+        "caption": "1) Bosh optik o‘qqa parallel nur singach fokus F orqali o‘tadi; 2) Optik markaz O orqali o‘tgan nur sinmaydi; 3) Old fokus orqali kelgan nur bosh o‘qqa parallel chiqadi.",
+        "altText": "Yig‘uvchi linza bosh optik o‘qi, F va 2F nuqtalari hamda uchta asosiy nur kesishishidan tasvir hosil bo‘lishi",
+        "callouts": [
+          {
+            "symbol": "d = 2F → f = 2F",
+            "label": "Simmetrik nuqta (Γ = 1)",
+            "valueHint": "Haqiqiy tasvir uchun buyum-ekran min masofasi 4F!"
+          },
+          {
+            "symbol": "0 < d < F (F > 0)",
+            "label": "Lupa rejimi: mavhum kattalashgan tasvir",
+            "valueHint": "f < 0, tasvir to‘g‘ri bo‘ladi"
+          },
+          {
+            "symbol": "F < 0 (sochuvchi)",
+            "label": "Doim mavhum va kichraygan tasvir",
+            "valueHint": "Yaqindan ko‘rarlik ko‘zoynagida ishlatiladi"
+          }
+        ]
+      },
+      "lab": {
+        "simKind": "thin_lens_optics",
+        "title": "Optik skameyka: yig‘uvchi va sochuvchi yupqa linzalar stendi",
+        "goal": "Fokus masofasi F (+yig‘uvchi, −sochuvchi) va buyum masofasi d ni surib, haqiqiy/mavhum tasvir o‘tishlarini hamda D optik kuchni tekshiring.",
+        "formulaLatex": "D = \\frac{100}{F_{\\text{sm}}}, \\qquad f = \\frac{d \\cdot F}{d - F}, \\qquad \\Gamma = \\left|\\frac{f}{d}\\right|",
+        "predictionPrompt": "Fokus masofasi F = +12 sm bo‘lgan yig‘uvchi linza oldidagi buyum d = 24 sm (2F) nuqtadan linza tomonga d = 8 sm (d < F) nuqtaga surilsa, tasvir qanday o‘zgaradi?",
+        "predictionOptions": [
+          "Haqiqiy teskari tasvirdan (f = +24 sm, Γ = 1) mavhum to‘g‘ri va 3 marta kattalashgan tasvirga (f = −24 sm, Γ = 3) o‘tadi",
+          "Haqiqiy tasvir bo‘lib qoladi va f = +8 sm ga yaqinlashadi",
+          "Tasvir 3 marta kichrayib mavhum bo‘lib qoladi",
+          "Tasvir butunlay yo‘qolib cheksizlikda qoladi"
+        ],
+        "correctPredictionIndex": 0,
+        "predictionExplanation": "d = 24 sm = 2F da f = +24 sm (Γ = 1). Buyum fokus ichiga (d = 8 sm < 12 sm) kirganda f = (8·12)/(8−12) = −24 sm (mavhum, lupa rejimi!) va Γ = |−24|/8 = 3 marta kattalashadi!",
+        "instructions": [
+          "F = +12 sm ni o‘rnatib, d = 36 sm (>2F), d = 24 sm (=2F), d = 18 sm (F..2F) va d = 8 sm (<F) nuqtalarida f va Γ ni jadvalga yozing.",
+          "F = −12 sm (sochuvchi linza) ga o‘tkazib, d istalgancha o‘zgartirilsa ham f doimo manfiy (mavhum) va Γ < 1 chiqishini tekshiring."
+        ],
+        "conclusion": "Yig‘uvchi linza d > F da ekranga tushadigan haqiqiy teskari tasvir, d < F da esa kattalashgan mavhum to‘g‘ri tasvir beradi; sochuvchi linza faqat kichraygan mavhum tasvir hosil qiladi.",
+        "safetyLevel": "safe_home",
+        "safetyNote": "Yig‘uvchi linza (lupa yoki musbat ko‘zoynak) orqali HECH QACHON Quyoshga qaramang va Quyosh nurlarini teriga yoki yonuvchan qog‘oz/matoga fokuslab qoldirmang (yong‘in xavfi bor!)."
+      },
+      "graphAnalysis": "F > 0 uchun |f(d)| grafigida d = F vertikal asimptota mavjud: buyum fokusga yaqinlashganda tasvir cheksizlikka (|f| → ∞) uzoqlashadi; d → ∞ (uzoq yulduz nurlari) da esa grafik gorizontal asimptota f → F (fokus tekisligiga) intiladi.",
+      "practicalActivity": {
+        "title": "Uy lupasi (yoki o‘qish ko‘zoynagi) fokus masofasini va optik kuchini topish",
+        "goal": "Uzoqdagi deraza manzarasining oq qog‘ozdagi aniq teskari tasviridan F va D ni o‘lchash.",
+        "safetyLevel": "safe_home",
+        "safetyRules": [
+          "QUYOSH NURINI FOKUSLAMANG! Faqat xona ichida turib derazadan ko‘rinayotgan uzoq bino yoki shiftdagi chiroq tasviridan foydalaning.",
+          "Shisha linzani tushirib sindirishdan ehtiyot bo‘ling."
+        ],
+        "measuredQuantities": [
+          "Linzadan oq qog‘oz ekrangacha masofa f ≈ F (sm → m)",
+          "Hisoblangan optik kuch D = 1/F (dptr)"
+        ],
+        "steps": [
+          "Xona ichida derazaga qarama-qarshi devor oldida oq qog‘oz varaq tuting va uning oldida yig‘uvchi lupani oldinga-orqaga suring.",
+          "Qog‘ozda deraza va tashqi daraxtlarning aniq, kichraygan TESKARI tasviri hosil bo‘lgan lahzada linza va qog‘oz orasidagi masofani (d ≫ F bo‘lgani uchun f ≈ F!) o‘lchang va D = 1/F ni hisoblang."
+        ],
+        "expectedOutcome": "Masalan, F = 12,5 sm = 0,125 m chiqsa, lupaning optik kuchi D = +8 dptr ekani aniqlanadi."
+      },
+      "commonMistakes": [
+        "Fokus masofasi F = 20 sm berilganda optik kuchni D = 1/20 = 0,05 dptr deb topish — dioptriya m⁻¹ birligi bo‘lgani uchun F ALBATTA METRDA (0,20 m ⇒ D = +5 dptr) olinishi shart!",
+        "Yig‘uvchi linza «3 marta kattalashgan tasvir berdi» deyilganda faqat haqiqiy tasvirni (f = +3d) ko‘rib, ikkinchi yechim — mavhum lupa rejimini (f = −3d) unutib qo‘yish!",
+        "Linzaning yarmini qora qog‘oz bilan to‘sib qo‘ysa «tasvirning yarmi yo‘qolib qoladi» deb o‘ylash — buyumning har bir nuqtasidan linzaning ochiq yarmiga baribir nurlar tushgani uchun tasvir TO‘LIQ hosil bo‘ladi, faqat yorug‘ligi (ravshanligi) 2 marta xiralashadi!"
+      ],
+      "flashcards": [
+        {
+          "id": "fc_phys_06_03_01",
+          "front": "Yupqa linza formulasi va ishoralar qoidasi qanday?",
+          "backUz": "1/F = 1/d + 1/f. Yig‘uvchi linza: F > 0, sochuvchi: F < 0. Haqiqiy tasvir (ekranda): f > 0, mavhum tasvir: f < 0. Optik kuch D = 1 / F(m) [dptr].",
+          "backRu": "1/F = 1/d + 1/f. Собирающая: F > 0, рассеивающая: F < 0. Действительное изображение: f > 0, мнимое: f < 0.",
+          "example": "F = +25 sm = +0,25 m ⇒ D = +4 dptr.",
+          "exampleUz": "Ishoralarga qat’iy amal qilinsa barcha hollar uchun bitta formula yetarli!",
+          "exampleRu": "При соблюдении правила знаков одной формулы достаточно для всех случаев!"
+        },
+        {
+          "id": "fc_phys_06_03_02",
+          "front": "Linzaning yarmini noshaffof ekran bilan berkitib qo‘ysak ekrandagi tasvir qanday o‘zgaradi?",
+          "backUz": "Tasvir o‘lchami ham, shakli ham TO‘LIQ saqlanib qoladi! Faqat linzadan o‘tayotgan yorug‘lik oqimi kamaygani sababli tasvir xiraroq (kamroq yorug‘) bo‘ladi.",
+          "backRu": "Изображение остаётся ПОЛНЫМ (не обрезается пополам!), но его яркость уменьшается в 2 раза.",
+          "example": "Xuddi ko‘zni qisib qaraganda manzara yarim bo‘lib qolmaganidek!",
+          "exampleUz": "Milliy sertifikat va xalqaro FCI/PER testlarining eng mashhur konseptual savoli.",
+          "exampleRu": "Самый известный концептуальный вопрос по геометрической оптике."
+        },
+        {
+          "id": "fc_phys_06_03_03",
+          "front": "Yaqindan ko‘rarlik va uzoqdan ko‘rarlik ko‘z nuqsonlari qanday linzali ko‘zoynak bilan tuzatiladi?",
+          "backUz": "Yaqindan ko‘rarlikda tasvir to‘r pardadan oldinda yig‘iladi → SOCHUVCHI (D < 0, manfiy) linza kerak. Uzoqdan ko‘rarlikda to‘r parda ortiga tushadi → YIG‘UVCHI (D > 0, musbat) linza kerak.",
+          "backRu": "Близорукость корректируется рассеивающей линзой (D < 0), дальнозоркость — собирающей линзой (D > 0).",
+          "example": "«−2,5 dptr» ko‘zoynak F = −40 sm fokusli sochuvchi linzadir.",
+          "exampleUz": "Optik asboblar bo‘limidan doimiy imtihon savoli.",
+          "exampleRu": "Регулярный экзаменационный вопрос по оптике глаза."
+        }
+      ],
+      "quiz": [
+        {
+          "id": "q_phys_06_03_01",
+          "tier": "beginner",
+          "difficulty": "easy",
+          "prompt": "Fokus masofasi F = +25 sm bo‘lgan yig‘uvchi linzaning optik kuchini toping.",
+          "options": [
+            "+4 dptr",
+            "+0,04 dptr",
+            "+2,5 dptr",
+            "−4 dptr"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "F = +25 sm = +0,25 m. D = 1 / F = 1 / 0,25 m = +4 dptr.",
+            "Santimetrni metrga o‘tkazmasdan 1/25 olinganda 0,04 chiqadi.",
+            "F = 40 sm bo‘lgandagina +2,5 dptr chiqardi.",
+            "Yig‘uvchi linzaning optik kuchi musbat (+), manfiy ishora sochuvchi linzaga xos."
+          ]
+        },
+        {
+          "id": "q_phys_06_03_02",
+          "tier": "intermediate",
+          "difficulty": "medium",
+          "prompt": "Fokus masofasi F = 12 sm bo‘lgan yig‘uvchi linzadan buyumni qanday d masofada joylashtirganda ekranda buyumga teng o‘lchamdagi (Γ = 1) haqiqiy tasvir hosil bo‘ladi?",
+          "options": [
+            "24 sm",
+            "12 sm",
+            "6 sm",
+            "36 sm"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Haqiqiy tasvir uchun Γ = f / d = 1 ⇒ f = d. Linza formulasidan 1/12 = 1/d + 1/d = 2/d ⇒ d = 2F = 24 sm.",
+            "d = F = 12 sm da nurlar linzadan parallel chiqib, ekranda tasvir hosil bo‘lmaydi.",
+            "d = 6 sm < F da tasvir mavhum va 2 marta kattalashgan bo‘ladi (ekranga tushmaydi).",
+            "d = 36 sm = 3F da f = 18 sm bo‘lib, tasvir 2 marta kichraygan chiqadi."
+          ]
+        },
+        {
+          "id": "q_phys_06_03_03",
+          "tier": "advanced",
+          "difficulty": "medium",
+          "prompt": "Fokus masofasi F = 15 sm bo‘lgan yig‘uvchi linzadan (lupadan) d = 10 sm masofada marka joylashgan. Hosil bo‘lgan mavhum tasvirning chiziqli kattalashtirishi Γ ni toping.",
+          "options": [
+            "3",
+            "1,5",
+            "0,6",
+            "2"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "1/f = 1/F − 1/d = 1/15 − 1/10 = (2 − 3)/30 = −1/30 ⇒ f = −30 sm. Kattalashtirish Γ = |f| / d = 30 / 10 = 3.",
+            "1,5 = F / d nisbat chiziqli kattalashtirish formulasi emas.",
+            "1/f = 1/15 + 1/10 = 5/30 ⇒ f = 6 sm deb ishora adashtirilsa 6/10 = 0,6 chiqadi.",
+            "d = 7,5 sm = F/2 bo‘lgandagina Γ = 2 chiqadi."
+          ]
+        },
+        {
+          "id": "q_phys_06_03_04",
+          "tier": "national_certificate",
+          "difficulty": "hard",
+          "prompt": "Optik kuchlari D₁ = +7 dptr va D₂ = −3 dptr bo‘lgan ikkita yupqa linza umumiy bosh optik o‘q bo‘ylab bir-biriga zich taqab qo‘yildi. Hosil bo‘lgan optik tizimning fokus masofasini toping.",
+          "options": [
+            "+25 sm",
+            "+10 sm",
+            "−25 sm",
+            "+4 sm"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Zich taqalgan yupqa linzalar uchun D = D₁ + D₂ = 7 + (−3) = +4 dptr. Fokus masofasi F = 1 / D = 1 / 4 m = 0,25 m = +25 sm.",
+            "+10 sm ishorani inobatga olmay 7 + 3 = 10 dptr deb qo‘shishdan chiqadi.",
+            "Yig‘indi optik kuch +4 dptr musbat bo‘lgani uchun tizim yig‘uvchi (+25 sm) bo‘ladi.",
+            "+4 — bu dioptriyadagi optik kuch, santimetrdagi fokus masofasi emas."
+          ]
+        },
+        {
+          "id": "q_phys_06_03_05",
+          "tier": "aplus_challenge",
+          "difficulty": "hard",
+          "prompt": "Yoritilgan buyum va qo‘zg‘almas ekran orasidagi masofa L = 90 sm ga teng. Ular orasiga fokus masofasi F = 20 sm bo‘lgan yig‘uvchi linzani buyumdan qanday ikki xil masofada qo‘yganda ekranda aniq tasvir hosil bo‘ladi?",
+          "options": [
+            "30 sm va 60 sm",
+            "25 sm va 65 sm",
+            "20 sm va 70 sm",
+            "45 sm (faqat bitta vaziyatda)"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "d + f = 90 va 1/d + 1/f = 1/20 ⇒ (d + f)/(df) = 1/20 ⇒ df = 90 · 20 = 1800. Viyet teoremasiga ko‘ra d₁ + d₂ = 90 va d₁·d₂ = 1800 tenglamalarning yechimi 30 sm va 60 sm!",
+            "25 · 65 = 1625 ≠ 1800, demak F = 18,05 sm bo‘lib qolardi.",
+            "d = 20 sm = F da tasvir cheksizlikka ketib, 70 sm uzoqlikdagi ekranga tushmaydi.",
+            "d = f = 45 sm bo‘lishi uchun F = 22,5 sm (L = 4F) bo‘lishi kerak edi."
+          ]
+        }
+      ],
+      "reinforcement": {
+        "id": "q_phys_06_03_reinf",
+        "tier": "intermediate",
+        "difficulty": "easy",
+        "prompt": "Fokus masofasi |F| = 20 sm bo‘lgan sochuvchi linzadan d = 20 sm masofada joylashgan buyumning mavhum tasviri linzadan qancha masofada hosil bo‘ladi?",
+        "options": [
+          "10 sm",
+          "20 sm",
+          "40 sm",
+          "Tasvir cheksizlikda"
+        ],
+        "correctIndex": 0,
+        "explanations": [
+          "Sochuvchi linzada F = −20 sm: 1/f = −1/20 − 1/20 = −2/20 = −1/10 ⇒ f = −10 sm, ya’ni linzadan 10 sm masofada.",
+          "20 sm buyumning o‘z joylashuv masofasidir.",
+          "40 sm = 2F yig‘uvchi linzada d = 40 sm bo‘lgandagi haqiqiy tasvir o‘rni.",
+          "Tasvir cheksizlikka ketishi faqat yig‘uvchi linzada (F = +20 sm, d = 20 sm) yuz beradi, sochuvchi linzada emas!"
+        ]
+      },
+      "summary": [
+        "Linza optik kuchi D = 1/F (metrda!) dioptriyada o‘lchanadi; zich taqalgan yupqa linzalarning optik kuchlari algebraik qo‘shiladi.",
+        "Yupqa linza formulasi 1/F = 1/d + 1/f barcha linza va tasvir turlarini qamrab oladi; chiziqli kattalashtirish Γ = H/h = |f|/d ga teng."
+      ],
+      "nextStepBridge": "Agar tirqish juda toraytirilsa yorug‘lik to‘g‘ri chiziqdan og‘ib, rang-barang yo‘llar hosil qiladi! Keyingi darsda to‘lqin optikasi — interferensiya, difraksiya va dispersiyani o‘rganamiz.",
+      "provenance": [
+        "UZBMB Fizika fanidan Milliy sertifikat spetsifikatsiyasi (Linzalar, yupqa linza formulasi va optik asboblar)",
+        "OpenStax University Physics Volume 3, Chapter 2: Geometric Optics and Image Formation (CC BY 4.0)"
+      ]
+    },
+    {
+      "id": "lesson_phys_06_04",
+      "title": "To‘lqin optikasi: interferensiya, difraksiya va yorug‘lik dispersiyasi",
+      "description": "Kogerent to‘lqinlar, Yung tajribasi, maksimum va minimum shartlari, yupqa pardalar, difraksion panjara d·sinφ = kλ hamda Nyuton dispersiya hodisasi.",
+      "estimatedMinutes": 17,
+      "prerequisites": [
+        "lesson_phys_06_03"
+      ],
+      "nextLessonId": "lesson_phys_06_05",
+      "priorKnowledge": [
+        "To‘lqin uzunligi λ va fazalar farqi Δφ = (2π/λ)·Δx (lesson_phys_05_03)",
+        "Yorug‘likning muhitda sinishi n = c / v (lesson_phys_06_01)"
+      ],
+      "objectives": [
+        "Kogerent yorug‘lik to‘lqinlari uchun interferension maksimum (Δ = kλ) va minimum (Δ = (2k+1)λ/2) shartlarini hamda Yung yo‘l kengligi Δy = λL/d ni hisoblaydi.",
+        "Difraksion panjara tenglamasi d·sinφ = kλ yordamida spektr burchaklarini va maksimal tartiblar soni (N = 2⌊d/λ⌋ + 1) ni topadi.",
+        "Yorug‘lik dispersiyasi (n_binafsha > n_qizil) va kamalak/prizma spektridagi ranglar tartibini tushuntiradi."
+      ],
+      "phenomenon": "Oddiy shaffof sovun pufagi yoki yomg‘irdan keyingi asfalt ustidagi yupqa moy qatlami hech qanday bo‘yoqsiz tovus patidek kamalak ranglarida tovlanadi; kompakt-disk (CD/DVD) sirtiga tushgan oq chiroq esa kamalak spektriga yoyiladi! Qanday qilib ikkita yorug‘lik nuri qo‘shilib... qorong‘ilikni hosil qilishi mumkin?",
+      "explanation": [
+        "Chastotalari aynan teng va fazalar farqi vaqt bo‘yicha o‘zgarmas bo‘lgan to‘lqinlar **kogerent to‘lqinlar** deyiladi. Ikki kogerent yorug‘lik to‘lqini fazoda ustma-ust tushganda energiyaning barqaror qayta taqsimlanib, yorug‘ va qorong‘i yo‘llar hosil bo‘lishi **interferensiya**dir (Tomas Yung, 1801). Agar ikki to‘lqinning **optik yo‘llar farqi** $\\Delta$ butun sonli to‘lqin uzunligiga teng bo‘lsa — **maksimum** (yorug‘lik kuchayadi): $\\Delta = k\\lambda$ ($k = 0, \\pm 1, \\pm 2, \\dots$); toq sonli yarim to‘lqin uzunligiga teng bo‘lsa — **minimum** (yorug‘lik + yorug‘lik = qorong‘ilik!): $\\Delta = (2k + 1)\\frac{\\lambda}{2}$. Yung ikki tirqishli tajribasida ekrandagi qo‘shni maksimumlar orasi (interferension yo‘l kengligi): $\\Delta y = \\frac{\\lambda L}{d}$.",
+        "To‘lqinlarning to‘siq va tor tirqishlarni aylanib o‘tib, geometrik soya sohasiga og‘ishi **difraksiya** deyiladi (Gyuygens–Frenel prinsipi) va to‘siq o‘lchami $d \\sim \\lambda$ bo‘lganda kuchli namoyon bo‘ladi. Minglab teng masofali parallel tirqishlardan iborat **difraksion panjara**ning davri $d = \\frac{l}{N} = \\frac{1}{N_0}$ ($N_0$ — birlik uzunlikdagi chiziqlar soni). Normal tushuvchi nur uchun panjara bosh maksimumlari sharti: $d\\sin\\varphi = k\\lambda$. $\\sin\\varphi \\le 1$ bo‘lgani uchun eng yuqori tartib $k_{\\max} = \\lfloor d / \\lambda \\rfloor$, ekrandagi jami maksimumlar soni esa (markaziy $k = 0$ bilan birga) $N_{\\text{jami}} = 2k_{\\max} + 1$ ga teng!",
+        "Muhit sindirish ko‘rsatkichi $n$ ning yorug‘lik chastotasi (to‘lqin uzunligi) ga bog‘liqligi **yorug‘lik dispersiyasi** deyiladi (Isaak Nyuton, 1666). Oq yorug‘lik shisha prizmadan o‘tganda 7 ta spektr rangiga ajraladi (**qizil, zarg‘aldoq, sariq, yashil, havo rang, ko‘k, binafsha**): qizil nurning to‘lqin uzunligi eng katta ($\\lambda_{\\text{qiz}} \\approx 760\\text{ nm}$), shishada tezligi eng katta va sindirish ko‘rsatkichi eng kichik bo‘lgani uchun **eng kam og‘adi**; binafsha nur ($\\lambda_{\\text{bin}} \\approx 380\\text{ nm}$) esa **eng ko‘p sinadi** ($n_{\\text{bin}} > n_{\\text{qiz}}$)!"
+      ],
+      "lawOriginAndLimits": "Ikki mustaqil oddiy cho‘g‘lanma lampa yorug‘ligi barqaror interferensiya manzarasini bermaydi, chunki ulardagi atomlar bir-biridan mustaqil tasodifiy fazalarda nurlanadi (nokogerent!). Barqaror interferensiya olish uchun yoki bitta manbadan chiqqan to‘lqin ikkiga ajratiladi (Yung tirqishlari, yupqa parda), yoki lazer kogerent nurlanishidan foydalaniladi.",
+      "terms": [
+        {
+          "term": "Interferensiya",
+          "symbol": "Δ = kλ ; (2k+1)λ/2",
+          "siUnit": "m",
+          "meaning": "Kogerent to‘lqinlar qo‘shilganda fazoda maksimum va minimum intensivlik sohalarining barqaror hosil bo‘lishi.",
+          "en": "Interference",
+          "ru": "Интерференция"
+        },
+        {
+          "term": "Difraksiya va difraksion panjara",
+          "symbol": "d·sinφ = kλ",
+          "siUnit": "m",
+          "meaning": "To‘lqinlarning tor to‘siqlarni aylanib o‘tishi hamda davriy tirqishlar tizimida o‘tkir spektral maksimumlar hosil bo‘lishi.",
+          "en": "Diffraction and diffraction grating",
+          "ru": "Дифракция и дифракционная решётка"
+        },
+        {
+          "term": "Yorug‘lik dispersiyasi",
+          "symbol": "n = n(λ)",
+          "siUnit": "—",
+          "meaning": "Modda sindirish ko‘rsatkichining yorug‘lik chastotasi (to‘lqin uzunligi) ga bog‘liqligi va oq nurning spektrga ajralishi.",
+          "en": "Dispersion of light",
+          "ru": "Дисперсия света"
+        },
+        {
+          "term": "Muhitdagi to‘lqin uzunligi",
+          "symbol": "λ = λ₀ / n",
+          "siUnit": "nm",
+          "meaning": "Yorug‘lik n sindirish ko‘rsatkichli muhitga kirganda chastota saqlanib, to‘lqin uzunligining n marta qisqarishi.",
+          "en": "Wavelength in medium",
+          "ru": "Длина волны в среде"
+        }
+      ],
+      "formula": {
+        "latex": "\\Delta_{\\max} = k\\lambda, \\quad \\Delta_{\\min} = (2k+1)\\frac{\\lambda}{2}, \\quad \\Delta y = \\frac{\\lambda L}{d}, \\quad d\\sin\\varphi = k\\lambda, \\quad \\lambda = \\frac{\\lambda_0}{n}",
+        "description": "Interferensiya maksimum/minimum shartlari, Yung yo‘l kengligi va difraksion panjara formulasi.",
+        "variables": [
+          {
+            "symbol": "d = 1 / N₀",
+            "meaning": "Difraksion panjara davri (masalan, 1 mm da 500 chiziq bo‘lsa d = 10⁻³ m / 500 = 2·10⁻⁶ m)"
+          },
+          {
+            "symbol": "k = 0, 1, 2, ...",
+            "meaning": "Interferension yoki difraksion spektr maksimumi tartibi"
+          },
+          {
+            "symbol": "1 nm = 10⁻⁹ m",
+            "meaning": "Optik to‘lqin uzunliklarining asosiy birligi (ko‘rinadigan spektr: 380–760 nm)"
+          }
+        ]
+      },
+      "workedExamples": [
+        {
+          "title": "1-masala (Standart): Yung ikki tirqishli tajribasida yo‘l kengligi",
+          "problem": "Yung tajribasida ikki tirqish orasidagi masofa d = 0,25 mm, tirqishlardan ekrangacha masofa L = 1,5 m ga teng. Tirqishlar λ = 500 nm yashil monoxromatik nur bilan yoritilganda ekrandagi qo‘shni yorug‘ yo‘llar orasi Δy ni toping.",
+          "given": "d = 2,5·10⁻⁴ m; L = 1,5 m; λ = 5·10⁻⁷ m",
+          "formulaLatex": "\\Delta y = \\frac{\\lambda L}{d}",
+          "solutionSteps": [
+            "Barcha kattaliklarni SI (metr) ga o‘tkazamiz: λ = 500·10⁻⁹ = 5·10⁻⁷ m, d = 0,25·10⁻³ = 2,5·10⁻⁴ m.",
+            "Formulaga qo‘yamiz: Δy = (5·10⁻⁷ · 1,5) / (2,5·10⁻⁴) = 2 · 1,5 · 10⁻³ = 3·10⁻³ m = 3 mm."
+          ],
+          "answer": "Δy = 3 mm"
+        },
+        {
+          "title": "2-masala (Milliy sertifikat): Difraksion panjara davri va eng katta tartib",
+          "problem": "Har 1 mm uzunligida N₀ = 500 ta chizig‘i bo‘lgan difraksion panjaraga λ = 600 nm to‘lqin uzunlikli lazer nuri normal tushmoqda. 1-tartibli maksimum sin(φ₁) qiymatini va panjara hosil qiladigan eng katta maksimum tartibi k_max ni toping.",
+          "given": "N₀ = 500 mm⁻¹; λ = 6·10⁻⁷ m",
+          "formulaLatex": "d = \\frac{1\\text{ mm}}{500}, \\qquad d\\sin\\varphi_1 = 1\\cdot\\lambda, \\qquad k_{\\max} = \\left\\lfloor\\frac{d}{\\lambda}\\right\\rfloor",
+          "solutionSteps": [
+            "Panjara davrini topamiz: d = 10⁻³ m / 500 = 2·10⁻⁶ m = 2000 nm.",
+            "1-tartibli maksimum uchun: sin(φ₁) = λ / d = 600 nm / 2000 nm = 0,3.",
+            "sin(φ) ≤ 1 shartidan k ≤ d / λ = 2000 / 600 = 3,33 ⇒ butun qismini olsak k_max = 3 (jami maksimumlar soni esa 2·3 + 1 = 7 ta!)."
+          ],
+          "answer": "sin(φ₁) = 0,3; k_max = 3 (jami 7 ta maksimum)"
+        }
+      ],
+      "visual": {
+        "kind": "optics",
+        "simKind": "double_slit_interference",
+        "title": "Yung ikki tirqishli tajribasida kogerent to‘lqinlar qo‘shilishi va I(y) intensivlik yo‘llari",
+        "caption": "Qizil nur (700 nm) kengroq interferension yo‘llar bersa, binafsha nur (400 nm) qisqaroq to‘lqin uzunligi tufayli bir-biriga zich joylashgan yo‘llar hosil qiladi.",
+        "altText": "S1 va S2 tirqishlardan chiqqan kogerent yorug‘lik to‘lqinlarining ekranda yorug‘ va qorong‘i interferension yo‘llar hosil qilishi",
+        "callouts": [
+          {
+            "symbol": "Δ = k·λ → Maksimum",
+            "label": "To‘lqin o‘rkachi o‘rkachga tushadi",
+            "valueHint": "I_max = 4·I₀ (amplituda 2A ⇒ intensivlik 4 marta!)"
+          },
+          {
+            "symbol": "Δ = (2k+1)λ/2 → Minimum",
+            "label": "O‘rkach botiqlikni so‘ndiradi",
+            "valueHint": "Qorong‘i yo‘l: I_min = 0"
+          },
+          {
+            "symbol": "Prizma vs Panjara",
+            "label": "Qizil va binafsha og‘ishi teskari!",
+            "valueHint": "Prizmada binafsha ko‘p og‘adi, panjarada QIZIL ko‘p og‘adi!"
+          }
+        ]
+      },
+      "lab": {
+        "simKind": "double_slit_interference",
+        "title": "Yung ikki tirqishli interferensiya spektrometri",
+        "goal": "Yorug‘lik to‘lqin uzunligi λ (400–700 nm), tirqishlar orasi d (mm) va ekran masofasi L (m) ni o‘zgartirib, Δy = λL/d yo‘l kengligini o‘lchang.",
+        "formulaLatex": "\\Delta y = \\frac{\\lambda L}{d}, \\qquad I(y) = I_{\\max}\\cos^2\\left(\\frac{\\pi d}{\\lambda L}y\\right)",
+        "predictionPrompt": "Ekrangacha masofa L = 1,5 m va λ = 550 nm o‘zgarmagan holda tirqishlar orasidagi masofa d = 0,25 mm dan d = 0,50 mm gacha (2 marta) kengaytirilsa, ekrandagi interferension yo‘l kengligi Δy qanday o‘zgaradi?",
+        "predictionOptions": [
+          "2 marta torayadi (3,30 mm dan 1,65 mm ga tushadi — yo‘llar zichlashadi)",
+          "2 marta kengayadi (3,30 mm dan 6,60 mm ga chiqadi)",
+          "O‘zgarmaydi, chunki to‘lqin uzunligi λ o‘zgarmadi",
+          "4 marta torayadi"
+        ],
+        "correctPredictionIndex": 0,
+        "predictionExplanation": "Δy = λL / d formulasida tirqishlar orasi d maxrajda joylashgan: d 2 marta oshganda yo‘llar kengligi Δy 2 marta qisqarib, yo‘llar ekranda zichlashadi!",
+        "instructions": [
+          "λ = 550 nm, d = 0,25 mm, L = 1,5 m holatida Δy = 3,30 mm ni jadvalga yozing.",
+          "d = 0,50 mm ga ko‘tarib Δy = 1,65 mm ga torayishini, so‘ng λ ni 400 nm (binafsha) dan 700 nm (qizil) gacha surib yo‘llar rang va kenglik o‘zgarishini kuzating."
+        ],
+        "conclusion": "Interferension yo‘l kengligi Δy to‘lqin uzunligi λ ga to‘g‘ri va tirqishlar orasi d ga teskari proporsional; aynan shu usul bilan Yung ilk bor yorug‘lik to‘lqin uzunligini o‘lchagan!",
+        "safetyLevel": "safe_home",
+        "safetyNote": "Difraksiya tajribalarida quyoshga qurollanmagan ko‘z bilan qaramang va lazer ishlatilsa nurni ko‘z sathidan pastda, mat oq devorga yo‘naltiring."
+      },
+      "graphAnalysis": "Ekrandagi intensivlik taqsimoti I(y) = I_max·cos²(πy / Δy) davriy grafigida har bir maksimum balandligi 4I₀ ga, minimumlar esa 0 ga teng bo‘lib, o‘rtacha intensivlik 2I₀ ni tashkil etadi — demak interferensiyada energiya yo‘qolmaydi, shunchaki qorong‘i yo‘llardan yorug‘ yo‘llarga ko‘chiriladi!",
+      "practicalActivity": {
+        "title": "CD/DVD disk va sovun pardasida difraksiya hamda interferensiyani kuzatish",
+        "goal": "Kundalik buyumlarda yupqa parda interferensiyasi va aks ettiruvchi difraksion panjara spektrini tahlil qilish.",
+        "safetyLevel": "safe_home",
+        "safetyRules": [
+          "CD/DVD diskdan qaytgan nurni faqat xona chirog‘ida kuzating (Quyosh nuri ko‘zni qamashtiradi).",
+          "Sovun eritmasi ko‘zga tegishidan saqlaning."
+        ],
+        "measuredQuantities": [
+          "CD/DVD sirtida spektr ranglari ketma-ketligi (binafshadan qizilga)",
+          "Sovun pufagi qalinligi kamayishi bilan rang yo‘llarining o‘zgarishi"
+        ],
+        "steps": [
+          "Eski CD yoki DVD diskning yaltiroq tomonini xonadagi oq LED chiroqqa qiya tutib, mikroskopik yo‘lakchalar (d ≈ 1,6 μm — CD, d ≈ 0,74 μm — DVD) hosil qilgan difraksion kamalak spektrini kuzating.",
+          "Sim halqada sovun pardasi hosil qilib vertikal tuting: og‘irlik tufayli suyuqlik pastga oqib parda yuqoridan qalinligi xanjar shaklini olganda gorizontal rangli interferension yo‘llar paydo bo‘lishini kuzating!"
+        ],
+        "expectedOutcome": "Sovun pardasining eng yuqori qismi λ/4 dan ham yupqalashib ketganda old va orqa sirtlardan qaytgan nurlar qarama-qarshi fazada qo‘shilib, pufak yorilishidan oldin yuqorisi qoramtir («yupqa parda minimumi») bo‘lib ko‘rinadi!"
+      },
+      "commonMistakes": [
+        "Shisha prizma va difraksion panjarada ranglar og‘ishini bir xil deb o‘ylash — PRIZMADA dispersiya tufayli BINAFSHA eng ko‘p og‘adi (n_bin > n_qiz); DIFRAKSION PANJARADA esa sinφ = kλ/d ga ko‘ra λ eng katta bo‘lgan QIZIL nur eng katta burchakka og‘adi!",
+        "Difraksion panjarada k_max = 4 chiqsa «ekranda jami 4 ta yoki 8 ta maksimum bor» deb yozish — markaziy 0-tartibli oq/yorug‘ maksimum ham borligi uchun jami N = 2·k_max + 1 = 9 ta maksimum bo‘ladi!",
+        "Yorug‘lik havodan shishaga o‘tganda to‘lqin uzunligi o‘zgarmaydi yoki rangi o‘zgaradi deb o‘ylash — muhitda λ = λ₀ / n marta QISQARADI, ammo inson ko‘zi rangni to‘lqin uzunligiga emas, o‘zgarmas CHASTOTA f ga qarab his etadi!"
+      ],
+      "flashcards": [
+        {
+          "id": "fc_phys_06_04_01",
+          "front": "Shisha prizma va difraksion panjarada qizil hamda binafsha nurlardan qaysi biri ko‘proq burchakka og‘adi?",
+          "backUz": "Shisha prizmada BINAFSHA nur eng ko‘p og‘adi (n_bin > n_qiz). Difraksion panjarada esa QIZIL nur eng ko‘p og‘adi (sinφ = kλ/d va λ_qiz > λ_bin)!",
+          "backRu": "В стеклянной призме сильнее отклоняется ФИОЛЕТОВЫЙ луч, а в дифракционной решётке — КРАСНЫЙ луч!",
+          "example": "Ikki spektrning ranglar tartibi bir-biriga teskari joylashadi.",
+          "exampleUz": "Milliy sertifikat optika bo‘limining eng mashhur qiyosiy savoli!",
+          "exampleRu": "Классический сравнительный вопрос в тестах по оптике!"
+        },
+        {
+          "id": "fc_phys_06_04_02",
+          "front": "Difraksion panjara tenglamasi va ekranda kuzatiladigan jami bosh maksimumlar soni qanday topiladi?",
+          "backUz": "d·sinφ = k·λ (bu yerda d = l / N). Eng yuqori tartib k_max = ⌊d / λ⌋, jami maksimumlar soni esa N_jami = 2·k_max + 1 (markaziy k = 0 bilan!).",
+          "backRu": "d·sinφ = k·λ. Наибольший порядок k_max = ⌊d / λ⌋, полное число максимумов N = 2·k_max + 1.",
+          "example": "d / λ = 4,4 bo‘lsa k_max = 4 va ekranda jami 2·4 + 1 = 9 ta maksimum bor.",
+          "exampleUz": "Markaziy 0-maksimum haqida hech qachon unutmang!",
+          "exampleRu": "Всегда учитывайте центральный максимум нулевого порядка!"
+        },
+        {
+          "id": "fc_phys_06_04_03",
+          "front": "Ikki kogerent to‘lqin uchun interferension maksimum va minimum shartlari qanday?",
+          "backUz": "Maksimum: Δ = k·λ = 2k·(λ/2) (juft sonli yarim to‘lqin). Minimum: Δ = (2k + 1)·(λ/2) (toq sonli yarim to‘lqin), k = 0, 1, 2, ...",
+          "backRu": "Максимум: Δ = k·λ (чётное число полуволн). Минимум: Δ = (2k + 1)·(λ/2) (нечётное число полуволн).",
+          "example": "Δ = 2,5·λ bo‘lsa (5 ta yarim to‘lqin — toq!), bu nuqtada minimum (qorong‘ilik) kuzatiladi.",
+          "exampleUz": "Δ ni λ/2 ga bo‘lib juft yoki toqligini tekshirish eng ishonchli usul.",
+          "exampleRu": "Проверка чётности числа полуволн — самый надёжный приём."
+        }
+      ],
+      "quiz": [
+        {
+          "id": "q_phys_06_04_01",
+          "tier": "beginner",
+          "difficulty": "easy",
+          "prompt": "Ingichka oq yorug‘lik dastasi uchburchakli shisha prizmadan o‘tib kamalak spektriga ajraldi (dispersiya). Qaysi rangdagi nur dastlabki yo‘nalishidan ENG KO‘P burchakka og‘adi?",
+          "options": [
+            "Binafsha nur",
+            "Qizil nur",
+            "Yashil nur",
+            "Barcha ranglar bir xil burchakka og‘adi"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Shishaning sindirish ko‘rsatkichi to‘lqin uzunligi eng qisqa (chastotasi eng katta) bo‘lgan binafsha nur uchun eng katta (n_bin > n_qiz), shuning uchun u eng ko‘p sinadi.",
+            "Qizil nurning sindirish ko‘rsatkichi eng kichik bo‘lib, u prizmada ENG KAM og‘adi.",
+            "Yashil nur spektrning o‘rta qismida joylashgan.",
+            "Prizmada turli ranglar turli tezlikka ega bo‘lgani uchun har xil burchakka og‘adi."
+          ]
+        },
+        {
+          "id": "q_phys_06_04_02",
+          "tier": "intermediate",
+          "difficulty": "medium",
+          "prompt": "To‘lqin uzunligi λ = 600 nm bo‘lgan ikki kogerent monoxromatik yorug‘lik nuri ekrandagi A nuqtaga Δ = 1,8 μm optik yo‘llar farqi bilan yetib keldi. A nuqtada nima kuzatiladi?",
+          "options": [
+            "3-tartibli interferension maksimum",
+            "3-tartibli interferension minimum",
+            "6-tartibli interferension maksimum",
+            "Interferension minimum (to‘liq so‘nish)"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Birliklarni bir xil qilamiz: Δ = 1,8 μm = 1800 nm. Nisbat k = Δ / λ = 1800 / 600 = 3 (butun son!), demak Δ = 3λ bo‘lib 3-tartibli maksimum hosil bo‘ladi.",
+            "Minimum bo‘lishi uchun Δ / λ kasr (0,5; 1,5; 2,5...) chiqishi kerak edi.",
+            "6 — yarim to‘lqin uzunliklari soni (6 · λ/2 = 3λ), tartib k esa 3 ga teng.",
+            "Juft sonli yarim to‘lqinlarda so‘nish emas, kuchayish yuz beradi."
+          ]
+        },
+        {
+          "id": "q_phys_06_04_03",
+          "tier": "advanced",
+          "difficulty": "medium",
+          "prompt": "Yung ikki tirqishli tajribasida tirqishlar orasi d = 0,3 mm, ekrangacha masofa L = 1,8 m va yorug‘lik to‘lqin uzunligi λ = 550 nm ga teng. Ekrandagi qo‘shni interferension maksimumlar orasidagi masofa Δy ni toping.",
+          "options": [
+            "3,3 mm",
+            "1,1 mm",
+            "9,9 mm",
+            "0,33 mm"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Δy = λ·L / d = (5,5·10⁻⁷ m · 1,8 m) / (3·10⁻⁴ m) = 5,5·10⁻⁷ · 6·10³ = 3,3·10⁻³ m = 3,3 mm.",
+            "L = 1,8 m ni 3 ga bo‘lganda 0,6 o‘rniga 0,2 olib yuborish 1,1 mm beradi.",
+            "3·10⁻⁴ ga bo‘lish o‘rniga ko‘paytirib daraja almashtirilsa 9,9 chiqadi.",
+            "Nanometrdan metrga o‘tishda bir o‘nlik daraja yo‘qotilsa 0,33 mm chiqadi."
+          ]
+        },
+        {
+          "id": "q_phys_06_04_04",
+          "tier": "national_certificate",
+          "difficulty": "hard",
+          "prompt": "Har 1 mm uzunligida 250 ta tirqishi bo‘lgan difraksion panjaraga to‘lqin uzunligi λ = 500 nm bo‘lgan monoxromatik lazer nuri tik tushmoqda. 4-tartibli difraksion maksimum qanday burchak ostida kuzatiladi?",
+          "options": [
+            "30°",
+            "60°",
+            "45°",
+            "14,5°"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Panjara davri d = 10⁻³ m / 250 = 4·10⁻⁶ m = 4000 nm. d·sinφ₄ = 4λ ⇒ sinφ₄ = (4 · 500) / 4000 = 0,5 ⇒ φ₄ = 30°.",
+            "60° sinus 0,5 ni kosinus bilan almashtirishdan chiqadi.",
+            "sin45° ≈ 0,707 bu shartga to‘g‘ri kelmaydi.",
+            "14,5° = arcsin(0,25) — bu 4-tartibli emas, 2-tartibli maksimum burchagi."
+          ]
+        },
+        {
+          "id": "q_phys_06_04_05",
+          "tier": "aplus_challenge",
+          "difficulty": "hard",
+          "prompt": "Davri d = 2,2 μm bo‘lgan difraksion panjaraga to‘lqin uzunligi λ = 500 nm bo‘lgan monoxromatik yorug‘lik sirtga normal ravishda tushmoqda. Panjara ortida JAMI nechta bosh difraksion maksimum kuzatiladi?",
+          "options": [
+            "9 ta",
+            "4 ta",
+            "8 ta",
+            "11 ta"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "sinφ ≤ 1 shartidan k_max = ⌊d / λ⌋ = ⌊2200 nm / 500 nm⌋ = ⌊4,4⌋ = 4. Markaziy (k = 0) maksimum hamda uning ikki tomonida 4 tadan simmetrik maksimum bor: N = 2·4 + 1 = 9 ta!",
+            "4 — bu faqat bir tomondagi eng yuqori tartib k_max, jami maksimumlar soni emas.",
+            "8 = 2·4 — markaziy 0-tartibli bosh maksimum hisobga olinmay qolgan.",
+            "4,4 ni yuqoriga yaxlitlab 5 deb olish mumkin emas, chunki k = 5 da sinφ = 2500/2200 > 1 bo‘lib qoladi!"
+          ]
+        }
+      ],
+      "reinforcement": {
+        "id": "q_phys_06_04_reinf",
+        "tier": "beginner",
+        "difficulty": "easy",
+        "prompt": "Vakuumdagi to‘lqin uzunligi λ₀ = 600 nm bo‘lgan zarg‘aldoq yorug‘lik nuri sindirish ko‘rsatkichi n = 1,5 bo‘lgan shishaga kirganda uning to‘lqin uzunligi necha nanometr bo‘ladi?",
+        "options": [
+          "400 nm",
+          "900 nm",
+          "600 nm",
+          "300 nm"
+        ],
+        "correctIndex": 0,
+        "explanations": [
+          "Muhitda chastota o‘zgarmaydi, tezlik n marta kamaygani uchun λ = λ₀ / n = 600 / 1,5 = 400 nm.",
+          "λ₀ · n = 900 nm ko‘paytma xato, chunki shishada yorug‘lik sekinlashib to‘lqin qisqaradi.",
+          "O‘zgarmaydigan kattalik — chastota f, to‘lqin uzunligi emas.",
+          "300 nm faqat n = 2,0 bo‘lgan muhitda chiqadi."
+        ]
+      },
+      "summary": [
+        "Kogerent yorug‘lik nurlari qo‘shilganda Δ = kλ nuqtalarda maksimum va Δ = (2k+1)λ/2 nuqtalarda minimum hosil bo‘ladi; Yung tajribasida Δy = λL/d.",
+        "Difraksion panjara bosh maksimumlari d·sinφ = kλ shartiga bo‘ysunadi (N_jami = 2⌊d/λ⌋ + 1); shisha prizmada dispersiya tufayli binafsha nur eng ko‘p, qizil nur eng kam og‘adi."
+      ],
+      "nextStepBridge": "Interferensiya va difraksiya yorug‘likning to‘lqin ekanini ko‘rsatdi, lekin u bo‘ylamami yoki ko‘ndalangmi? Optika modulining yakuniy darsida yorug‘likning qutblanishi (Malyus qonuni) va nurlanish spektrlarini o‘rganamiz!",
+      "provenance": [
+        "UZBMB Fizika fanidan Milliy sertifikat spetsifikatsiyasi (To‘lqin optikasi: interferensiya, difraksiya va dispersiya)",
+        "OpenStax University Physics Volume 3, Chapters 3–4: Interference and Diffraction (CC BY 4.0)"
+      ]
+    },
+    {
+      "id": "lesson_phys_06_05",
+      "title": "Yorug‘likning qutblanishi (Malyus va Bryuster qonunlari) hamda nurlanish spektrlari",
+      "description": "Tabiiy va chiziqli qutblangan yorug‘lik, Malyus qonuni I = I₀·cos²θ, Bryuster burchagi tan(α_B) = n₂/n₁ hamda tutash, chiziqli va yo‘l-yo‘l spektrlar.",
+      "estimatedMinutes": 16,
+      "prerequisites": [
+        "lesson_phys_06_04"
+      ],
+      "nextLessonId": "lesson_phys_07_01",
+      "priorKnowledge": [
+        "Elektromagnit to‘lqinning ko‘ndalangligi E⃗ ⊥ B⃗ ⊥ c⃗ (lesson_phys_05_04)",
+        "Snell sinish qonuni va dispersiya (lesson_phys_06_01, 06_03)"
+      ],
+      "objectives": [
+        "Yorug‘likning qutblanishi uning ko‘ndalang to‘lqin ekanining tajribaviy isboti ekanini asoslaydi.",
+        "Tabiiy yorug‘likning polyaroiddan o‘tishi (I₁ = I_tab / 2), Malyus qonuni I = I₀·cos²θ va Bryuster qonuni tan(α_B) = n₂/n₁ ni hisoblaydi.",
+        "Tutash, chiziqli, yo‘l-yo‘l nurlanish hamda yutilish spektrlarini modda agregat holati bilan moslashtiradi."
+      ],
+      "phenomenon": "Baliqchilar va haydovchilar taqadigan maxsus polyarizatsion ko‘zoynak suv yoki ho‘l asfalt yuzasidagi ko‘zni qamashtiruvchi yaltiroq shu’lani sehrgarchilikdek olib tashlaydi va suv ostidagi baliqlarni aniq ko‘rsatadi! Shuningdek, 3D kinoteatr ko‘zoynagi va smartfoningizning LCD ekrani ham aynan shu fizik hodisa evaziga tasvir ko‘rsatadi!",
+      "explanation": [
+        "Interferensiya va difraksiya har qanday to‘lqinda (bo‘ylama tovushda ham!) uchraydi, ammo **qutblanish** FAQAT **ko‘ndalang to‘lqinlarga** xos! Quyosh yoki oddiy lampa chiqaradigan **tabiiy yorug‘lik**da $\\vec{E}$ elektr maydon vektori nurga tik tekislikdagi barcha yo‘nalishlarda bir xil ehtimollik bilan tartibsiz tebranadi. Agar tabiiy yorug‘lik maxsus kristal (turmalin yoki polyaroid — **qutblagich**) dan o‘tkazilsa, u faqat bitta o‘q bo‘ylab tebranishni o‘tkazib, **chiziqli (yassi) qutblangan yorug‘lik** hosil qiladi va intensivlik teng yarmiga tushadi: $I_1 = \\frac{1}{2} I_{\\text{tab}}$.",
+        "Chiziqli qutblangan $I_0$ intensivlikli nur ikkinchi polyaroid — **analizator**ga tushganda (o‘tkazish o‘qlari orasidagi burchak $\\theta$), faqat $E = E_0\\cos\\theta$ proyeksiya o‘tadi; intensivlik amplituda kvadratiga proporsional ($I \\sim E^2$) bo‘lgani uchun **Malyus qonuni** kelib chiqadi: $I = I_0 \\cos^2\\theta$! $\\theta = 0^\\circ$ da $I = I_0$ (to‘liq o‘tadi), $\\theta = 90^\\circ$ da esa $I = 0$ (yorug‘lik to‘liq to‘siladi!). Shuningdek tabiiy nur dielektrik sirtidan (suv, oyna) qaytganda qisman qutblanadi; agar qaytgan va singan nurlar o‘zaro tik bo‘lsa ($\\alpha_B + \\gamma = 90^\\circ$), qaytgan nur $100\\%$ chiziqli qutblangan bo‘ladi — **Bryuster qonuni**: $\\tan\\alpha_B = \\frac{n_2}{n_1}$.",
+        "Moddalarning nurlatadigan elektromagnit to‘lqinlari chastota taqsimoti **spektr** deyiladi: 1) **Tutash spektr** — yuqori haroratgacha qizdirilgan qattiq va suyuq jismlar hamda o‘ta zich plazma (cho‘g‘lanma tola, erigan metall) uzluksiz barcha ranglarni nurlatadi; 2) **Chiziqli spektr** — siyraklashgan **atomar** gaz yoki bug‘ (neon, vodorod, simob bug‘i) faqat o‘sha kimyoviy elementga xos alohida rangli chiziqlarni chiqaradi (atomning «barmoq izi» — **spektral tahlil**!); 3) **Yo‘l-yo‘l spektr** — bir-biriga yaqin joylashgan chiziqlar yo‘laklari bo‘lib, **molekulyar** gazlarga xos. Kirxgof qonuni: atom qaysi to‘lqin uzunliklarini nurlatsa, sovuq gaz holatida oq yorug‘likdan aynan o‘sha chiziqlarni yutib qoladi (**yutilish spektri**, Quyosh spektridagi qora Fraungofer chiziqlari!)."
+      ],
+      "lawOriginAndLimits": "Malyus qonuni $I = I_0\\cos^2\\theta$ faqat tushayotgan nur allaqachon **to‘liq chiziqli qutblangan** bo‘lganda hamda ideal (yutmaydigan) analizator uchun qo‘llanadi! Agar birinchi polyaroidga tabiiy (qutblanmagan) $I_{\\text{tab}}$ nur tushayotgan bo‘lsa, u birinchi polyaroidni qaysi burchakka aylantirmang baribir $\\langle\\cos^2\\theta\\rangle = \\frac{1}{2}$ bo‘yicha $I_1 = \\frac{1}{2}I_{\\text{tab}}$ o‘tkazadi, va faqat ikkinchi polyaroidda $\\cos^2\\theta$ ko‘paytiriladi: $I_2 = \\frac{1}{2}I_{\\text{tab}}\\cos^2\\theta$!",
+      "terms": [
+        {
+          "term": "Chiziqli qutblangan yorug‘lik",
+          "symbol": "E⃗ bir tekislikda",
+          "siUnit": "W/m²",
+          "meaning": "Elektr maydon kuchlanganligi vektori E⃗ faqat bitta tayin tekislikda tebranadigan ko‘ndalang elektromagnit to‘lqin.",
+          "en": "Linearly polarized light",
+          "ru": "Линейно поляризованный свет"
+        },
+        {
+          "term": "Malyus qonuni",
+          "symbol": "I = I₀·cos²θ",
+          "siUnit": "W/m²",
+          "meaning": "Ideal analizatordan o‘tgan chiziqli qutblangan yorug‘lik intensivligining qutblanish o‘qlari burchagiga bog‘liqlik qonuni.",
+          "en": "Malus's law",
+          "ru": "Закон Малюса"
+        },
+        {
+          "term": "Bryuster burchagi",
+          "symbol": "tan(α_B) = n₂/n₁",
+          "siUnit": "°",
+          "meaning": "Dielektrik sirtidan qaytgan nur to‘liq chiziqli qutblanadigan va singan nurga perpendikulyar bo‘ladigan tushish burchagi.",
+          "en": "Brewster's angle",
+          "ru": "Угол Брюстера"
+        },
+        {
+          "term": "Chiziqli atom spektri",
+          "symbol": "λ₁, λ₂, ...",
+          "siUnit": "nm",
+          "meaning": "O‘zaro bog‘lanmagan uyg‘ongan erkin atomlar (siyrak gaz) chiqaradigan diskret monoxromatik chiziqlar to‘plami.",
+          "en": "Atomic line spectrum",
+          "ru": "Линейчатый атомный спектр"
+        }
+      ],
+      "formula": {
+        "latex": "I_1 = \\frac{1}{2}I_{\\text{tab}}, \\qquad I = I_0\\cos^2\\theta, \\qquad \\tan\\alpha_B = \\frac{n_2}{n_1}, \\qquad \\alpha_B + \\gamma = 90^\\circ",
+        "description": "Tabiiy yorug‘likning qutblanishi, Malyus qonuni va Bryuster burchagi munosabatlari.",
+        "variables": [
+          {
+            "symbol": "I_tab",
+            "meaning": "Birinchi qutblagichga tushayotgan tabiiy (qutblanmagan) yorug‘lik intensivligi (W/m²)"
+          },
+          {
+            "symbol": "θ",
+            "meaning": "Qutblangan nur E⃗ tebranish yo‘nalishi bilan analizator o‘tkazish o‘qi orasidagi burchak"
+          },
+          {
+            "symbol": "α_B",
+            "meaning": "Qaytgan nur 100% qutblanadigan Bryuster tushish burchagi"
+          }
+        ]
+      },
+      "workedExamples": [
+        {
+          "title": "1-masala (Standart): Tabiiy yorug‘likning qutblagich va analizatordan o‘tishi",
+          "problem": "Intensivligi I_tab = 160 W/m² bo‘lgan tabiiy yorug‘lik dastasi ketma-ket o‘rnatilgan ikkita ideal polyaroiddan (qutblagich va analizatordan) o‘tmoqda. Ularning o‘tkazish o‘qlari orasidagi burchak θ = 60° bo‘lsa, chiqishdagi intensivlikni toping.",
+          "given": "I_tab = 160 W/m²; θ = 60°",
+          "formulaLatex": "I_1 = \\frac{I_{\\text{tab}}}{2}, \\qquad I_2 = I_1 \\cos^2\\theta",
+          "solutionSteps": [
+            "Birinchi polyaroid tabiiy yorug‘likni chiziqli qutblaydi va intensivlikni ikki barobar kamaytiradi: I₁ = 160 / 2 = 80 W/m².",
+            "Ikkinchi polyaroid (analizator) uchun Malyus qonunini qo‘llaymiz (cos60° = 0,5): I₂ = 80 · (0,5)² = 80 · 0,25 = 20 W/m²."
+          ],
+          "answer": "I₂ = 20 W/m²"
+        },
+        {
+          "title": "2-masala (Milliy sertifikat): Bryuster burchagi va sinish burchagi",
+          "problem": "Tabiiy yorug‘lik havodan (n₁ = 1) sindirish ko‘rsatkichi n₂ = √3 bo‘lgan shisha sirtiga qanday tushish burchagi ostida tushganda qaytgan nur to‘liq chiziqli qutblanadi? Bu holda sinish burchagi γ necha gradus bo‘ladi?",
+          "given": "n₁ = 1; n₂ = √3",
+          "formulaLatex": "\\tan\\alpha_B = \\frac{n_2}{n_1}, \\qquad \\alpha_B + \\gamma = 90^\\circ",
+          "solutionSteps": [
+            "Bryuster qonunidan: tan(α_B) = √3 / 1 = √3 ⇒ α_B = 60°.",
+            "Bryuster burchagida qaytgan va singan nurlar o‘zaro tik bo‘lgani uchun: γ = 90° − 60° = 30°."
+          ],
+          "answer": "α_B = 60°; γ = 30°"
+        }
+      ],
+      "visual": {
+        "kind": "optics",
+        "simKind": "polarization_malus",
+        "title": "Tabiiy nurning qutblagichda saralanishi va analizator burchagi θ bo‘yicha Malyus qonuni",
+        "caption": "Birinchi panjara faqat vertikal E⃗ tebranishni o‘tkazadi; ikkinchi analizator θ = 90° ga burilganda vertikal tebranish ham kesilib, chiqishda to‘liq qorong‘ilik yuzaga keladi.",
+        "altText": "Tabiiy yorug‘likning qutblagich va theta burchakka burilgan analizatordan o‘tish sxemasi",
+        "callouts": [
+          {
+            "symbol": "Tabiiy → I_tab / 2",
+            "label": "1-polyaroidda 50% o‘tadi",
+            "valueHint": "1-polyaroid aylantirilsa ham I₁ o‘zgarmaydi!"
+          },
+          {
+            "symbol": "I = I₀·cos²θ",
+            "label": "Malyus qonuni (qutblangan nur uchun)",
+            "valueHint": "θ = 45° da cos²45° = 0,5 (50%)"
+          },
+          {
+            "symbol": "θ = 90° → I = 0",
+            "label": "Kesishtirilgan polyaroidlar",
+            "valueHint": "LCD displey piksellari yorug‘likni shunday boshqaradi"
+          }
+        ]
+      },
+      "lab": {
+        "simKind": "polarization_malus",
+        "title": "Malyus qonuni optik polyarimetri",
+        "goal": "Chiziqli qutblangan nur intensivligi I₀ va analizator burilish burchagi θ (0°–180°) ni o‘zgartirib, I(θ) = I₀·cos²θ qonunini tekshiring.",
+        "formulaLatex": "I(\\theta) = I_0\\cos^2\\theta",
+        "predictionPrompt": "Analizatorga I₀ = 100 W/m² intensivlikli chiziqli qutblangan yorug‘lik tushmoqda. Analizator o‘qi θ = 60° burchakka burilganda o‘tgan nur intensivligi necha W/m² bo‘ladi?",
+        "predictionOptions": [
+          "25 W/m² (chunki cos60° = 0,5 va cos²60° = 0,25)",
+          "50 W/m² (cos60° = 0,5 bo‘lgani uchun)",
+          "75 W/m²",
+          "0 W/m²"
+        ],
+        "correctPredictionIndex": 0,
+        "predictionExplanation": "Elektr maydon amplitudasi cos60° = 0,5 marta kamayadi, intensivlik esa amplituda kvadratiga proporsional bo‘lgani uchun cos²60° = 0,25 marta, ya’ni 25 W/m² bo‘ladi!",
+        "instructions": [
+          "I₀ = 100 W/m² da θ = 0°, 30°, 45°, 60° va 90° burchaklardagi I qiymatlarini jadvalga yozib oling.",
+          "θ = 90° dan 180° gacha burishda yorug‘lik yana qayta ochilib, θ = 180° da I = 100 W/m² ga qaytishini tasdiqlang."
+        ],
+        "conclusion": "Yorug‘likning analizator burilishiga qarab so‘nishi va qayta ochilishi uning ko‘ndalang elektromagnit to‘lqin ekanini va Malyus qonuni cos²θ bo‘yicha ishlashini isbotlaydi.",
+        "safetyLevel": "safe_home",
+        "safetyNote": "Polyarizatsion quyosh ko‘zoynagi suv va yo‘l yaltirashidan himoya qiladi, ammo Quyosh tutilishini oddiy quyosh ko‘zoynagi orqali kuzatib bo‘lmaydi — maxsus ISO 12312-2 filtri talab etiladi!"
+      },
+      "graphAnalysis": "Malyus grafigi I(θ) = I₀·cos²θ manfiy qiymat olmaydigan silliq to‘lqinsimon egri chiziq bo‘lib, θ = 0° va θ = 180° da I₀ maksimumga, θ = 90° da esa I = 0 minimumga tegadi; θ = 45° va 135° nuqtalarda aynan simmetrik I₀/2 qiymatdan o‘tadi.",
+      "practicalActivity": {
+        "title": "Noutbuk/monitor LCD ekrani va polyarizatsion ko‘zoynak tajribasi",
+        "goal": "Zamonaviy LCD ekranlar chiqaradigan yorug‘lik chiziqli qutblangan ekanini amalda tekshirish.",
+        "safetyLevel": "safe_home",
+        "safetyRules": [
+          "Ekran yuzasiga qattiq buyum tekkizmang.",
+          "Tajribani polyarizatsion ko‘zoynakni qo‘lda ushlab 20–30 sm masofadan bajaring."
+        ],
+        "measuredQuantities": [
+          "Maksimal yorug‘lik ko‘rinadigan burchak (θ = 0°)",
+          "Ekran qop-qora bo‘lib qoladigan burchak (θ = 90°)"
+        ],
+        "steps": [
+          "Agar polyarizatsion quyosh ko‘zoynagingiz bo‘lsa, uni oq fon ochilgan noutbuk yoki kalkulyator LCD ekrani oldida ushlang.",
+          "Ko‘zoynakni sekin o‘z tekisligida 90° ga aylantiring va ekran tasviri ko‘zoynak linzasi ortida to‘liq qorayib ko‘rinmay qolishini kuzating!"
+        ],
+        "expectedOutcome": "Haqiqiy polyarizatsion ko‘zoynak 90° aylantirilganda LCD ekran nurlarini to‘liq kesadi (shu usul bilan do‘konda ko‘zoynak haqiqiy polyaroid ekanini 3 soniyada tekshirish mumkin!)."
+      },
+      "commonMistakes": [
+        "Tabiiy yorug‘lik ikki polyaroiddan o‘tganda birinchi polyaroiddagi ½ ko‘paytuvchini unutib I = I_tab·cos²θ deb yozish — tabiiy nur uchun I = ½·I_tab·cos²θ, allaqachon qutblangan nur uchungina I = I₀·cos²θ!",
+        "Malyus qonunida cosθ ning o‘zini olib kvadratga oshirishni unutish (masalan, θ = 60° da 0,5 deb olish, aslida cos²60° = 0,25!).",
+        "Qizigan gaz har doim tutash spektr beradi deb o‘ylash — siyraklashgan atomar gaz CHIZIQLI spektr beradi, faqat qattiq/suyuq jism va o‘ta yuqori bosimli zich plazmagina tutash spektr chiqaradi."
+      ],
+      "flashcards": [
+        {
+          "id": "fc_phys_06_05_01",
+          "front": "Tabiiy yorug‘lik I_tab o‘qlari orasidagi burchak θ bo‘lgan ikkita ketma-ket ideal polyaroiddan o‘tganda intensivligi nimaga teng bo‘ladi?",
+          "backUz": "I = ½ · I_tab · cos²θ. Birinchi polyaroid tabiiy nurni qutblab intensivlikni 2 marta kamaytiradi, ikkinchisida Malyus qonuni ishlaydi!",
+          "backRu": "I = ½ · I_ест · cos²θ. Первый поляроид уменьшает интенсивность естественного света вдвое, на втором действует закон Малюса!",
+          "example": "I_tab = 100 W/m², θ = 45° ⇒ I = 50 · 0,5 = 25 W/m².",
+          "exampleUz": "Agar tushuvchi nur oldindan qutblangan deyilsa ½ qo‘yilmaydi!",
+          "exampleRu": "Если падающий свет уже поляризован, множителя ½ нет!"
+        },
+        {
+          "id": "fc_phys_06_05_02",
+          "front": "Bryuster qonuni formulasi va u bajarilganda qaytgan hamda singan nurlar orasidagi burchak qanday bo‘ladi?",
+          "backUz": "tan(α_B) = n₂ / n₁. Bu burchakda sirtdan qaytgan nur 100% chiziqli qutblanadi va qaytgan nur bilan singan nur o‘zaro PERPENDIKULYAR (90°) bo‘ladi!",
+          "backRu": "tan(α_B) = n₂ / n₁. При этом отражённый луч полностью поляризован и перпендикулярен преломлённому лучу (90°)!",
+          "example": "Havodan n = √3 shishaga tushishda α_B = 60° va γ = 30°.",
+          "exampleUz": "Snell va qutblanishni bog‘lovchi chiroyli natija.",
+          "exampleRu": "Связывает закон Снеллиуса и поляризацию."
+        },
+        {
+          "id": "fc_phys_06_05_03",
+          "front": "Tutash, chiziqli va yo‘l-yo‘l nurlanish spektrlarini qanday moddalar chiqaradi?",
+          "backUz": "Tutash spektr — cho‘g‘langan qattiq va suyuq jismlar (va zich plazma); Chiziqli spektr — siyraklashgan atomar gaz/bug‘; Yo‘l-yo‘l spektr — molekulyar gazlar.",
+          "backRu": "Сплошной — нагретые твёрдые/жидкие тела; Линейчатый — разрежённый атомарный газ; Полосатый — молекулярный газ.",
+          "example": "Geliy elementi Yerdan avval Quyosh spektral tahlili orqali kashf etilgan!",
+          "exampleUz": "Spektral tahlil masalalarida 100% tushadigan tasnif.",
+          "exampleRu": "Ключевая классификация спектрального анализа."
+        }
+      ],
+      "quiz": [
+        {
+          "id": "q_phys_06_05_01",
+          "tier": "beginner",
+          "difficulty": "easy",
+          "prompt": "Yorug‘likning qaysi hodisasi uning bo‘ylama to‘lqin emas, balki aynan KO‘NDALANG elektromagnit to‘lqin ekanini tajribada tasdiqlaydi?",
+          "options": [
+            "Yorug‘likning qutblanishi",
+            "Yorug‘lik interferensiyasi",
+            "Yorug‘lik difraksiyasi",
+            "Yorug‘likning sinishi"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Bo‘ylama to‘lqin tarqalish o‘qiga nisbatan simmetrik bo‘lgani uchun qutblanmaydi; faqat ko‘ndalang to‘lqingina qutblanish xossasiga ega!",
+            "Interferensiya ham bo‘ylama (tovush), ham ko‘ndalang to‘lqinlarda kuzatiladi.",
+            "Difraksiya har qanday turdagi to‘lqinning to‘siqlarni aylanib o‘tish xossasidir.",
+            "Sinish tovush va suv to‘lqinlarida ham mavjud."
+          ]
+        },
+        {
+          "id": "q_phys_06_05_02",
+          "tier": "intermediate",
+          "difficulty": "medium",
+          "prompt": "Intensivligi I₀ = 120 W/m² bo‘lgan chiziqli qutblangan yorug‘lik nuri qutblanish tekisligiga θ = 30° burchak ostida yo‘nalgan ideal analizatorga tushmoqda. Analizatordan o‘tgan nur intensivligini toping.",
+          "options": [
+            "90 W/m²",
+            "30 W/m²",
+            "60 W/m²",
+            "104 W/m²"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Malyus qonuni: I = I₀·cos²30° = 120 · (√3 / 2)² = 120 · (3 / 4) = 90 W/m².",
+            "30 W/m² cos²30° o‘rniga sin²30° = 1/4 ko‘paytirilganda chiqadi.",
+            "Nur oldindan qutblangan bo‘lgani uchun 2 ga bo‘linmaydi.",
+            "104 W/m² = 120·cos30° — kosinusni kvadratga ko‘tarmaslik natijasidir."
+          ]
+        },
+        {
+          "id": "q_phys_06_05_03",
+          "tier": "advanced",
+          "difficulty": "medium",
+          "prompt": "Intensivligi I_tab = 200 W/m² bo‘lgan tabiiy (qutblanmagan) yorug‘lik o‘tkazish o‘qlari orasidagi burchak 45° bo‘lgan ikkita ketma-ket ideal polyaroiddan o‘tdi. Tizimdan chiqqan nur intensivligini toping.",
+          "options": [
+            "50 W/m²",
+            "100 W/m²",
+            "70,7 W/m²",
+            "25 W/m²"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Birinchi polyaroiddan keyin I₁ = 200 / 2 = 100 W/m². Ikkinchi polyaroiddan keyin I₂ = 100 · cos²45° = 100 · (1/2) = 50 W/m².",
+            "100 W/m² tabiiy nurning birinchi polyaroidda 2 marta susayishini hisobga olmaslikdan chiqadi.",
+            "70,7 W/m² = 100·cos45° kvadratni tashlab ketishdan chiqadi.",
+            "25 W/m² θ = 60° burchakka mos keladi."
+          ]
+        },
+        {
+          "id": "q_phys_06_05_04",
+          "tier": "national_certificate",
+          "difficulty": "hard",
+          "prompt": "Yorug‘lik manbalari va ular chiqaradigan nurlanish spektrlari turi o‘rtasidagi moslikni aniqlang: 1) Cho‘g‘lanma lampaning qizigan volfram tolasi; 2) Siyraklashgan neon atomar gazi; 3) Uyg‘ongan molekulyar gaz. A) Chiziqli spektr; B) Tutash spektr; C) Yo‘l-yo‘l spektr.",
+          "options": [
+            "1-B, 2-A, 3-C",
+            "1-A, 2-B, 3-C",
+            "1-B, 2-C, 3-A",
+            "1-C, 2-A, 3-B"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Qizigan qattiq volfram tolasi tutash spektr (1-B), siyrak atomar neon gazi alohida chiziqli spektr (2-A), molekulyar gaz esa yo‘l-yo‘l spektr (3-C) chiqaradi.",
+            "Qattiq jismda atomlar zich bog‘langani uchun chiziqli emas, tutash spektr chiqadi.",
+            "Erkin atomlar chiziqli, molekulalar esa tebranma-aylanma sathlar tufayli yo‘l-yo‘l spektr beradi.",
+            "Tutash va yo‘l-yo‘l spektrlar manbalari o‘rni almashib qolgan."
+          ]
+        },
+        {
+          "id": "q_phys_06_05_05",
+          "tier": "aplus_challenge",
+          "difficulty": "hard",
+          "prompt": "O‘tkazish o‘qlari o‘zaro perpendikulyar (90°) joylashtirilgan ikkita ideal polyaroid orasiga o‘tkazish o‘qi ularning har ikkalasi bilan 45° burchak hosil qiladigan uchinchi ideal polyaroid kiritildi. Tizimga intensivligi I₀ bo‘lgan TABIIY yorug‘lik tushsa, chiqishda intensivlik nimaga teng bo‘ladi?",
+          "options": [
+            "I₀ / 8",
+            "0 (yorug‘lik o‘tmaydi)",
+            "I₀ / 4",
+            "I₀ / 2"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "1-polyaroiddan keyin I₁ = I₀ / 2. O‘rtadagi 2-polyaroid qutblanish tekisligini 45° ga buradi: I₂ = I₁·cos²45° = (I₀/2)·(1/2) = I₀ / 4. Endi 3-polyaroid 2-polyaroidga nisbatan 45° burchakda turibdi! Demak I₃ = I₂·cos²45° = (I₀/4)·(1/2) = I₀ / 8!",
+            "0 faqat o‘rtada uchinchi polyaroid BO‘LMAGANDA chiqadi; oraliq polyaroid qutblanish vektorini 45° burib yorug‘likka «ko‘prik» ochadi!",
+            "I₀ / 4 tushuvchi nur tabiiy emas, 1-polyaroid o‘qi bo‘ylab oldindan qutblangan bo‘lganda chiqardi.",
+            "I₀ / 2 faqat birinchi polyaroiddan keyingi qiymat."
+          ]
+        }
+      ],
+      "reinforcement": {
+        "id": "q_phys_06_05_reinf",
+        "tier": "intermediate",
+        "difficulty": "easy",
+        "prompt": "Tabiiy yorug‘lik havodan (n₁ = 1) sindirish ko‘rsatkichi n₂ = √3 bo‘lgan shisha plastinaga tushmoqda. Qaytgan nur to‘liq chiziqli qutblanishi uchun tushish burchagi (Bryuster burchagi) necha gradus bo‘lishi kerak?",
+        "options": [
+          "60°",
+          "30°",
+          "45°",
+          "90°"
+        ],
+        "correctIndex": 0,
+        "explanations": [
+          "Bryuster qonuniga ko‘ra tan(α_B) = n₂ / n₁ = √3 ⇒ α_B = 60°.",
+          "30° — bu holdagi sinish burchagi γ = 90° − 60°, tushish burchagi emas.",
+          "45° faqat n₂ = n₁ = 1 bo‘lganda tan45° = 1 berardi.",
+          "90° sirpanuvchi tushish bo‘lib, Bryuster burchagiga teng emas."
+        ]
+      },
+      "summary": [
+        "Yorug‘likning qutblanishi uning ko‘ndalang to‘lqinligini isbotlaydi; tabiiy nur birinchi polyaroidda I₁ = I_tab/2 bo‘ladi, qutblangan nur uchun Malyus qonuni I = I₀·cos²θ ishlaydi.",
+        "Cho‘g‘langan qattiq/suyuq jismlar tutash, siyrak atomar gazlar chiziqli va molekulyar gazlar yo‘l-yo‘l spektr chiqaradi."
+      ],
+      "nextStepBridge": "Klassik fizika va Optika bo‘limlarini tugatdik! Endi XX asr fizikasining ikki ulkan inqilobi — Eynshteynning Maxsus nisbiylik nazariyasi (7-modul) va Kvant-yadro fizikasiga (8-modul) qadam qo‘yamiz!",
+      "provenance": [
+        "UZBMB Fizika fanidan Milliy sertifikat spetsifikatsiyasi (Yorug‘likning qutblanishi, Malyus qonuni va nurlanish spektrlari)",
+        "OpenStax University Physics Volume 3, Chapter 1.7: Polarization (CC BY 4.0)"
+      ]
+    }
+  ]
+}

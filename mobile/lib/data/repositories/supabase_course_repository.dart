@@ -49,6 +49,9 @@ class SupabaseCourseRepository implements ICourseRepository {
       case 'logic':
       case 'mantiq':
         return SubjectType.logic;
+      case 'physics':
+      case 'fizika':
+        return SubjectType.physics;
       case 'mathematics':
       case 'math':
       case 'matematika':
@@ -77,9 +80,7 @@ class SupabaseCourseRepository implements ICourseRepository {
   static Course _course(Map<String, dynamic> row, List<String> lessons) {
     final starter = row['starter_lesson_id'] as String?;
     final courseId = row['id'] as String;
-    String courseText(String value) => courseId == 'course_computer_literacy_01'
-        ? value
-        : updatedUzbekSpelling(value);
+    String courseText(String value) => updatedCourseText(value, courseId);
     return Course(
       id: courseId,
       title: courseText(row['title'] as String? ?? ''),
@@ -105,9 +106,7 @@ class SupabaseCourseRepository implements ICourseRepository {
 
   static Skill _skill(Map<String, dynamic> row) {
     final courseId = row['course_id'] as String;
-    String courseText(String value) => courseId == 'course_computer_literacy_01'
-        ? value
-        : updatedUzbekSpelling(value);
+    String courseText(String value) => updatedCourseText(value, courseId);
     return Skill(
       id: row['id'] as String,
       courseId: courseId,

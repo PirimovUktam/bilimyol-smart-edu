@@ -28,6 +28,7 @@ import 'dictionary_sheet.dart';
 import 'flashcard_deck_widget.dart';
 import 'lesson_media_widget.dart';
 import 'math_function_graph_widget.dart';
+import 'physics_lab_widget.dart';
 
 class InteractiveLessonScreen extends ConsumerStatefulWidget {
   const InteractiveLessonScreen({super.key});
@@ -278,8 +279,10 @@ class _InteractiveLessonScreenState
       lesson.steps.length - 1,
     );
     final currentStep = lesson.steps[currentStepIndex];
+    final requiresPracticeCompletion =
+        currentStep.computerActivity != null || currentStep.physicsLab != null;
     final activityCompleted =
-        currentStep.computerActivity != null &&
+        !requiresPracticeCompletion ||
         lessonState.completedComputerActivityStepIds.contains(currentStep.id);
     final totalSteps = lesson.steps.length;
     final progress = (currentStepIndex + 1) / totalSteps;
@@ -315,7 +318,8 @@ class _InteractiveLessonScreenState
           },
         ),
         actions: [
-          if (lesson.courseId == 'course_computer_literacy_01') ...[
+          if (lesson.courseId == 'course_computer_literacy_01' ||
+              lesson.courseId == 'course_physics_01') ...[
             IconButton(
               key: const Key('computer_previous_lesson'),
               tooltip: 'Oldingi dars',
@@ -678,6 +682,33 @@ class _InteractiveLessonScreenState
                           ),
                           const SizedBox(height: 16),
                         ],
+                        if (currentStep.physicsVisual != null) ...[
+                          PhysicsVisualDiagramWidget(
+                            key: ValueKey(
+                              'physics_visual_${lesson.id}_${currentStep.id}',
+                            ),
+                            visual: currentStep.physicsVisual!,
+                          ),
+                          const SizedBox(height: 16),
+                        ],
+                        if (currentStep.physicsLab != null) ...[
+                          PhysicsVirtualLabWidget(
+                            key: ValueKey(
+                              'physics_lab_${lesson.id}_${currentStep.id}',
+                            ),
+                            lab: currentStep.physicsLab!,
+                            completed: lessonState
+                                .completedComputerActivityStepIds
+                                .contains(currentStep.id),
+                            onCompleted: () => ref
+                                .read(lessonSessionNotifierProvider.notifier)
+                                .markComputerActivityCompleted(currentStep.id),
+                            onReset: () => ref
+                                .read(lessonSessionNotifierProvider.notifier)
+                                .resetComputerActivity(currentStep.id),
+                          ),
+                          const SizedBox(height: 16),
+                        ],
 
                         // Visual model: Math function graph
                         if (currentStep.visualModelData?.type ==
@@ -732,6 +763,17 @@ class _InteractiveLessonScreenState
                             lang,
                             c,
                             s,
+                          ),
+                          const SizedBox(height: 16),
+                        ],
+                        if (currentStep.interactiveQuestion == null &&
+                            currentStepIndex == totalSteps - 1 &&
+                            lesson.courseId == 'course_physics_01') ...[
+                          _buildPhysicsErrorAnalysisCard(
+                            lesson,
+                            lessonState,
+                            lang,
+                            c,
                           ),
                           const SizedBox(height: 16),
                         ],
@@ -843,8 +885,7 @@ class _InteractiveLessonScreenState
                               ),
                               onPressed:
                                   lessonState.isSubmittingAnswer ||
-                                      (currentStep.computerActivity != null &&
-                                          !activityCompleted)
+                                      !activityCompleted
                                   ? null
                                   : () => _handleNextStep(context),
                             );
@@ -914,6 +955,13 @@ class _InteractiveLessonScreenState
     final reveal = result != null && !result.isCorrect;
     final correctText = result?.correctOption ?? '';
     final isRu = lang == 'ru';
+    final activeStep = lessonState.lesson != null &&
+            lessonState.currentStepIndex >= 0 &&
+            lessonState.currentStepIndex < lessonState.lesson!.steps.length
+        ? lessonState.lesson!.steps[lessonState.currentStepIndex]
+        : null;
+    final isPhysicsReinforcementStep =
+        activeStep != null && activeStep.title.startsWith('10. Mustahkamlash');
 
     return AppCard(
       padding: const EdgeInsets.all(16),
@@ -928,6 +976,11 @@ class _InteractiveLessonScreenState
                 text: s.interactiveQuestionBadge,
                 variant: AppBadgeVariant.blue,
               ),
+              if (isPhysicsReinforcementStep)
+                AppBadge(
+                  text: isRu ? 'Закрепление' : 'Mustahkamlash mashqi',
+                  variant: AppBadgeVariant.emerald,
+                ),
               if (_richModeLabel(question.mode, isRu) != null)
                 AppBadge(
                   text: _richModeLabel(question.mode, isRu)!,
@@ -938,6 +991,20 @@ class _InteractiveLessonScreenState
                 AppBadge(
                   text: question.cefrLevel!,
                   variant: AppBadgeVariant.teal,
+                ),
+              if (question.skillDomain != null &&
+                  question.skillDomain!.startsWith('phys_m'))
+                AppBadge(
+                  text: _physicsDomainLabel(question.skillDomain!, isRu),
+                  variant: AppBadgeVariant.slate,
+                ),
+              if (question.physicsTier != null &&
+                  question.physicsTier!.trim().isNotEmpty)
+                AppBadge(
+                  text: _physicsTierLabel(question.physicsTier!, isRu),
+                  variant: question.physicsTier == 'aplus_challenge'
+                      ? AppBadgeVariant.amber
+                      : AppBadgeVariant.teal,
                 ),
               if (question.isSelfAssessed)
                 AppBadge(
@@ -1057,6 +1124,28 @@ class _InteractiveLessonScreenState
               height: 1.35,
             ),
           ),
+          if (question.formulaLatex != null &&
+              question.formulaLatex!.trim().isNotEmpty) ...[
+            const SizedBox(height: 10),
+            Container(
+              key: ValueKey('question_formula_${question.id}'),
+              width: double.infinity,
+              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+              decoration: BoxDecoration(
+                color: Color.alphaBlend(c.brandSoft, c.paper),
+                borderRadius: BorderRadius.circular(10),
+                border: Border.all(color: c.brand.withValues(alpha: 0.25)),
+              ),
+              child: Text(
+                question.formulaLatex!,
+                style: AppTypography.mono(
+                  fontSize: 13,
+                  fontWeight: FontWeight.w700,
+                  color: c.ink,
+                ),
+              ),
+            ),
+          ],
           const SizedBox(height: 16),
 
           if (question.usesTextEvaluation) ...[
@@ -2111,7 +2200,8 @@ class _InteractiveLessonScreenState
     final c = AppSemanticColors.of(context);
     final s = _resolveStrings(context);
     final lesson = ref.read(lessonSessionNotifierProvider).lesson;
-    if (lesson?.courseId == 'course_computer_literacy_01') {
+    if (lesson?.courseId == 'course_computer_literacy_01' ||
+        lesson?.courseId == 'course_physics_01') {
       final lessons =
           ref.read(courseStateNotifierProvider).activeCourse?.lessons ??
           const <String>[];
@@ -2171,6 +2261,492 @@ class _InteractiveLessonScreenState
         ),
       );
     context.go('/roadmap');
+  }
+
+  String _physicsTierLabel(String tier, bool isRu) {
+    switch (tier) {
+      case 'beginner':
+        return isRu ? 'Beginner · Базовый' : 'Beginner · Boshlang‘ich';
+      case 'intermediate':
+        return isRu ? 'Intermediate · Средний' : 'Intermediate · O‘rta';
+      case 'advanced':
+        return isRu ? 'Advanced · Продвинутый' : 'Advanced · Yuqori';
+      case 'national_certificate':
+        return isRu ? 'Национальный сертификат' : 'Milliy sertifikat';
+      case 'aplus_challenge':
+        return 'A+ Challenge';
+      default:
+        return isRu ? 'Национальный сертификат' : 'Milliy sertifikat';
+    }
+  }
+
+  String _physicsDomainLabel(String domainId, bool isRu, {bool short = false}) {
+    switch (domainId) {
+      case 'phys_m01':
+        return short
+            ? (isRu ? 'Основы физики' : 'Fizika asoslari')
+            : (isRu ? 'Модуль 1 · Основы физики' : '1-modul · Fizika asoslari');
+      case 'phys_m02':
+        return short
+            ? (isRu ? 'Механика' : 'Mexanika')
+            : (isRu ? 'Модуль 2 · Механика' : '2-modul · Mexanika');
+      case 'phys_m03':
+        return short
+            ? (isRu ? 'МКТ и Термодинамика' : 'MKN va Termodinamika')
+            : (isRu
+                  ? 'Модуль 3 · Молекулярная физика и термодинамика'
+                  : '3-modul · Molekulyar fizika va termodinamika');
+      case 'phys_m04':
+        return short
+            ? (isRu ? 'Электродинамика' : 'Elektrodinamika')
+            : (isRu
+                  ? 'Модуль 4 · Электричество и магнетизм'
+                  : '4-modul · Elektr va magnitizm');
+      case 'phys_m05':
+        return short
+            ? (isRu ? 'Колебания и волны' : 'Tebranish va to‘lqinlar')
+            : (isRu
+                  ? 'Модуль 5 · Колебания и волны'
+                  : '5-modul · Tebranishlar va to‘lqinlar');
+      case 'phys_m06':
+        return short
+            ? (isRu ? 'Оптика' : 'Optika')
+            : (isRu ? 'Модуль 6 · Оптика' : '6-modul · Optika');
+      case 'phys_m07':
+        return short
+            ? (isRu ? 'Теория относительности' : 'Nisbiylik nazariyasi')
+            : (isRu
+                  ? 'Модуль 7 · Теория относительности'
+                  : '7-modul · Nisbiylik nazariyasi');
+      case 'phys_m08':
+        return short
+            ? (isRu ? 'Квант и ядро' : 'Kvant va yadro')
+            : (isRu
+                  ? 'Модуль 8 · Квантовая и ядерная физика'
+                  : '8-modul · Kvant va yadro fizikasi');
+      default:
+        return domainId;
+    }
+  }
+
+  (String, String) _estimatePhysicsCertificateGrade(int scorePct, bool isRu) {
+    final clamped = scorePct.clamp(0, 100);
+    if (clamped >= 90) {
+      final approx = (70 + ((clamped - 90) / 10) * 15).round();
+      return (
+        'A+',
+        isRu
+            ? 'Уровень A+ (~$approx баллов · Максимальная льгота, шкала 70+)'
+            : 'A+ daraja (~$approx ball · Maksimal imtiyoz, 70+ shkala)',
+      );
+    }
+    if (clamped >= 82) {
+      final approx = (65 + ((clamped - 82) / 8) * 4.5).round();
+      return (
+        'A',
+        isRu
+            ? 'Уровень A (~$approx баллов · Максимальная льгота, 65–69,9)'
+            : 'A daraja (~$approx ball · Maksimal imtiyoz, 65–69,9 shkala)',
+      );
+    }
+    if (clamped >= 74) {
+      final approx = (60 + ((clamped - 74) / 8) * 4.5).round();
+      return (
+        'B+',
+        isRu
+            ? 'Уровень B+ (~$approx баллов · Пропорциональный балл, 60–64,9)'
+            : 'B+ daraja (~$approx ball · Proporsional ball, 60–64,9 shkala)',
+      );
+    }
+    if (clamped >= 65) {
+      final approx = (55 + ((clamped - 65) / 9) * 4.5).round();
+      return (
+        'B',
+        isRu
+            ? 'Уровень B (~$approx баллов · Пропорциональный балл, 55–59,9)'
+            : 'B daraja (~$approx ball · Proporsional ball, 55–59,9 shkala)',
+      );
+    }
+    if (clamped >= 55) {
+      final approx = (50 + ((clamped - 55) / 10) * 4.5).round();
+      return (
+        'C+',
+        isRu
+            ? 'Уровень C+ (~$approx баллов · Пропорциональный балл, 50–54,9)'
+            : 'C+ daraja (~$approx ball · Proporsional ball, 50–54,9 shkala)',
+      );
+    }
+    if (clamped >= 46) {
+      final approx = (46 + ((clamped - 46) / 9) * 3.5).round();
+      return (
+        'C',
+        isRu
+            ? 'Уровень C (~$approx баллов · Базовый сертификат, 46–49,9)'
+            : 'C daraja (~$approx ball · Sertifikat chegarasi, 46–49,9 shkala)',
+      );
+    }
+    final approx = ((clamped / 46) * 45).round();
+    return (
+      '<46',
+      isRu
+          ? 'Ниже порога сертификата (~$approx баллов < 46)'
+          : 'Sertifikat chegarasidan past (~$approx ball < 46 ball)',
+    );
+  }
+
+  Widget _buildPhysicsErrorAnalysisCard(
+    Lesson lesson,
+    LessonSessionState lessonState,
+    String lang,
+    AppSemanticColors c,
+  ) {
+    final notifier = ref.read(lessonSessionNotifierProvider.notifier);
+    final passedIds = notifier.passedQuestionIds;
+    final isRu = lang == 'ru';
+    final quizSteps = <(int, LessonStep, Question)>[];
+    final uncompletedLabs = <(int, LessonStep)>[];
+    for (final (idx, step) in lesson.steps.indexed) {
+      if (step.interactiveQuestion != null) {
+        quizSteps.add((idx, step, step.interactiveQuestion!));
+      }
+      if (step.physicsLab != null &&
+          !lessonState.completedComputerActivityStepIds.contains(step.id)) {
+        uncompletedLabs.add((idx, step));
+      }
+    }
+    final totalQuiz = quizSteps.length;
+    final passedCount = quizSteps
+        .where((entry) => passedIds.contains(entry.$3.id))
+        .length;
+    final requiredQuiz = (totalQuiz * 0.8).ceil();
+    final scorePct = totalQuiz > 0 ? ((passedCount / totalQuiz) * 100).round() : 0;
+    final ready = passedCount >= requiredQuiz && uncompletedLabs.isEmpty;
+    final (gradeBand, gradeLabel) = _estimatePhysicsCertificateGrade(
+      scorePct,
+      isRu,
+    );
+
+    final domainOrder = <String>[];
+    final domainTotals = <String, int>{};
+    final domainPassed = <String, int>{};
+    final domainFirstMissed = <String, int?>{};
+    for (final entry in quizSteps) {
+      final domainId = entry.$3.skillDomain ?? lesson.moduleId ?? 'phys_m01';
+      if (!domainTotals.containsKey(domainId)) {
+        domainOrder.add(domainId);
+        domainTotals[domainId] = 0;
+        domainPassed[domainId] = 0;
+        domainFirstMissed[domainId] = null;
+      }
+      domainTotals[domainId] = domainTotals[domainId]! + 1;
+      if (passedIds.contains(entry.$3.id)) {
+        domainPassed[domainId] = domainPassed[domainId]! + 1;
+      } else {
+        domainFirstMissed[domainId] ??= entry.$1;
+      }
+    }
+    final isMultiDomainExam = domainOrder.length > 1;
+    final weakDomains = domainOrder
+        .where(
+          (d) =>
+              (domainTotals[d] ?? 0) > 0 &&
+              (domainPassed[d] ?? 0) / domainTotals[d]! < 0.8,
+        )
+        .toList(growable: false);
+
+    return AppCard(
+      key: const ValueKey('physics_error_analysis_card'),
+      padding: const EdgeInsets.all(16),
+      backgroundColor: c.subtle,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Wrap(
+            spacing: 8,
+            runSpacing: 6,
+            alignment: WrapAlignment.spaceBetween,
+            crossAxisAlignment: WrapCrossAlignment.center,
+            children: [
+              AppBadge(
+                text: isRu
+                    ? 'Диагностика и разбор ошибок'
+                    : 'Milliy sertifikat · Xatolar tahlili',
+                variant: AppBadgeVariant.blue,
+              ),
+              AppBadge(
+                text: scorePct >= 90 && uncompletedLabs.isEmpty
+                    ? 'A+ Daraja'
+                    : ready
+                    ? (isRu ? 'Порог 80% пройден' : '80% mezon bajarildi')
+                    : (isRu ? 'Нужно доработать (<80%)' : 'Qayta ishlash zarur (<80%)'),
+                variant: scorePct >= 90 && uncompletedLabs.isEmpty
+                    ? AppBadgeVariant.teal
+                    : ready
+                    ? AppBadgeVariant.blue
+                    : AppBadgeVariant.amber,
+              ),
+            ],
+          ),
+          const SizedBox(height: 8),
+          Text(
+            isRu
+                ? 'Результат проверки: $passedCount / $totalQuiz ($scorePct%)'
+                : 'Bilim tekshiruvi natijasi: $passedCount / $totalQuiz ($scorePct%)',
+            style: AppTypography.ui(
+              fontSize: 15,
+              fontWeight: FontWeight.w800,
+              color: c.ink,
+            ),
+          ),
+          const SizedBox(height: 10),
+          Container(
+            key: const ValueKey('physics_certificate_band_card'),
+            width: double.infinity,
+            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
+            decoration: BoxDecoration(
+              color: c.paper,
+              borderRadius: BorderRadius.circular(12),
+              border: Border.all(color: c.brand.withValues(alpha: 0.3)),
+            ),
+            child: Row(
+              children: [
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        isRu
+                            ? 'Оценка уровня Национального сертификата'
+                            : 'Taxminiy Milliy sertifikat darajasi',
+                        style: AppTypography.ui(
+                          fontSize: 11,
+                          fontWeight: FontWeight.w700,
+                          color: c.slatefine,
+                        ),
+                      ),
+                      const SizedBox(height: 2),
+                      Text(
+                        gradeLabel,
+                        style: AppTypography.ui(
+                          fontSize: 12.5,
+                          fontWeight: FontWeight.w800,
+                          color: c.ink,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+                const SizedBox(width: 10),
+                Container(
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 10,
+                    vertical: 6,
+                  ),
+                  decoration: BoxDecoration(
+                    color: (gradeBand == 'A+' || gradeBand == 'A')
+                        ? c.successText
+                        : (gradeBand == 'B+' || gradeBand == 'B')
+                        ? c.brand
+                        : (gradeBand == 'C+' || gradeBand == 'C')
+                        ? c.warning
+                        : c.errorText,
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  child: Text(
+                    gradeBand,
+                    style: AppTypography.mono(
+                      fontSize: 13,
+                      fontWeight: FontWeight.w800,
+                      color: Colors.white,
+                    ),
+                  ),
+                ),
+              ],
+            ),
+          ),
+          const SizedBox(height: 8),
+          Text(
+            ready
+                ? (isRu
+                      ? 'Все обязательные критерии выполнены.'
+                      : 'O‘tish mezoni (kamida $requiredQuiz/$totalQuiz ta to‘g‘ri javob) bajarildi.')
+                : (isRu
+                      ? 'Для завершения нужно минимум $requiredQuiz из $totalQuiz верных ответов.'
+                      : 'Yakunlash uchun kamida $requiredQuiz/$totalQuiz ta (80%) to‘g‘ri javob hamda virtual laboratoriya xulosasi zarur.'),
+            style: AppTypography.ui(
+              fontSize: 12.5,
+              height: 1.4,
+              color: c.graphite,
+            ),
+          ),
+          if (isMultiDomainExam) ...[
+            const SizedBox(height: 10),
+            Container(
+              key: const ValueKey('physics_domain_breakdown_card'),
+              width: double.infinity,
+              padding: const EdgeInsets.all(12),
+              decoration: BoxDecoration(
+                color: c.paper,
+                borderRadius: BorderRadius.circular(12),
+                border: Border.all(color: c.hairline),
+              ),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    isRu
+                        ? 'Диагностика по разделам физики (8 модулей)'
+                        : 'Fizika bo‘limlari bo‘yicha diagnostika (8 modul)',
+                    style: AppTypography.ui(
+                      fontSize: 13,
+                      fontWeight: FontWeight.w800,
+                      color: c.ink,
+                    ),
+                  ),
+                  const SizedBox(height: 8),
+                  for (final domainId in domainOrder)
+                    Padding(
+                      padding: const EdgeInsets.only(bottom: 6),
+                      child: Row(
+                        children: [
+                          Expanded(
+                            child: Text(
+                              '${_physicsDomainLabel(domainId, isRu)}: ${domainPassed[domainId]}/${domainTotals[domainId]} (${((domainPassed[domainId]! / domainTotals[domainId]!) * 100).round()}%)',
+                              style: AppTypography.ui(
+                                fontSize: 12,
+                                fontWeight: FontWeight.w700,
+                                color: c.ink,
+                              ),
+                            ),
+                          ),
+                          if (domainFirstMissed[domainId] != null)
+                            TextButton(
+                              onPressed: () => notifier.jumpToStep(
+                                domainFirstMissed[domainId]!,
+                                uiLocale: lang,
+                              ),
+                              child: Text(isRu ? 'К вопросу →' : 'Savolga →'),
+                            )
+                          else
+                            Text(
+                              '100% ✓',
+                              style: AppTypography.mono(
+                                fontSize: 11.5,
+                                fontWeight: FontWeight.w800,
+                                color: c.successText,
+                              ),
+                            ),
+                        ],
+                      ),
+                    ),
+                  if (weakDomains.isNotEmpty) ...[
+                    const SizedBox(height: 4),
+                    Text(
+                      (isRu
+                              ? 'Повторить разделы: '
+                              : 'Mustahkamlash tavsiya etiladi: ') +
+                          weakDomains
+                              .map(
+                                (d) => _physicsDomainLabel(
+                                  d,
+                                  isRu,
+                                  short: true,
+                                ),
+                              )
+                              .join(', '),
+                      style: AppTypography.ui(
+                        fontSize: 12,
+                        fontWeight: FontWeight.w700,
+                        color: c.warningText,
+                      ),
+                    ),
+                  ],
+                ],
+              ),
+            ),
+          ],
+          if (uncompletedLabs.isNotEmpty) ...[
+            const SizedBox(height: 10),
+            for (final (labIdx, labStep) in uncompletedLabs)
+              Padding(
+                padding: const EdgeInsets.only(bottom: 6),
+                child: OutlinedButton.icon(
+                  key: ValueKey('physics_jump_lab_${labStep.stepNumber}'),
+                  onPressed: () => notifier.jumpToStep(labIdx, uiLocale: lang),
+                  icon: const Icon(Icons.science_outlined, size: 16),
+                  label: Text(
+                    isRu
+                        ? 'Открыть виртуальную лабораторию (шаг ${labStep.stepNumber})'
+                        : 'Virtual laboratoriyaga qaytish (${labStep.stepNumber}-qadam)',
+                  ),
+                ),
+              ),
+          ],
+          const SizedBox(height: 10),
+          for (final (qOrder, entry) in quizSteps.indexed)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 6),
+              child: Container(
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 10,
+                  vertical: 8,
+                ),
+                decoration: BoxDecoration(
+                  color: c.paper,
+                  borderRadius: BorderRadius.circular(12),
+                  border: Border.all(
+                    color: passedIds.contains(entry.$3.id)
+                        ? c.success.withValues(alpha: 0.45)
+                        : c.error.withValues(alpha: 0.35),
+                  ),
+                ),
+                child: Row(
+                  children: [
+                    Icon(
+                      passedIds.contains(entry.$3.id)
+                          ? Icons.check_circle_rounded
+                          : Icons.cancel_rounded,
+                      size: 17,
+                      color: passedIds.contains(entry.$3.id)
+                          ? c.successText
+                          : c.errorText,
+                    ),
+                    const SizedBox(width: 8),
+                    Expanded(
+                      child: Text(
+                        '${qOrder + 1}-savol'
+                        '${entry.$3.skillDomain != null && entry.$3.skillDomain!.startsWith('phys_m') ? ' · ${_physicsDomainLabel(entry.$3.skillDomain!, isRu, short: true)}' : ''}'
+                        ' · ${entry.$2.title.startsWith('10. Mustahkamlash') ? (isRu ? 'Закрепление' : 'Mustahkamlash mashqi') : _physicsTierLabel(entry.$3.physicsTier ?? 'national_certificate', isRu)}',
+                        style: AppTypography.ui(
+                          fontSize: 12.5,
+                          fontWeight: FontWeight.w700,
+                          color: c.ink,
+                        ),
+                      ),
+                    ),
+                    if (passedIds.contains(entry.$3.id))
+                      Text(
+                        isRu ? 'Верно ✓' : 'To‘g‘ri ✓',
+                        style: AppTypography.mono(
+                          fontSize: 11.5,
+                          fontWeight: FontWeight.w800,
+                          color: c.successText,
+                        ),
+                      )
+                    else
+                      TextButton(
+                        key: ValueKey('physics_review_question_${qOrder + 1}'),
+                        onPressed: () =>
+                            notifier.jumpToStep(entry.$1, uiLocale: lang),
+                        child: Text(isRu ? 'Разобрать →' : 'Qayta ishlash →'),
+                      ),
+                  ],
+                ),
+              ),
+            ),
+        ],
+      ),
+    );
   }
 
   Widget _buildAnswerError(String message, AppSemanticColors c) {

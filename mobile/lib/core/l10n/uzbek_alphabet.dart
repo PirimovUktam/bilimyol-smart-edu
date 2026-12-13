@@ -69,7 +69,10 @@ final _oldUzbekVowel = RegExp('[og][‘ʻʼ]', caseSensitive: false);
 String updatedCourseText(String text, String courseId) {
   // Computer-literacy content preserves standard Uzbek Latin and original
   // Windows labels in English and Russian.
-  if (courseId == 'course_computer_literacy_01') return text;
+  if (courseId == 'course_computer_literacy_01' ||
+      courseId == 'course_physics_01') {
+    return text;
+  }
   if (courseId != 'course_eng_01') return updatedUzbekSpelling(text);
   return text.replaceAllMapped(_mixedLessonToken, (match) {
     final word = match[0]!;

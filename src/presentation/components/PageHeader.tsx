@@ -54,7 +54,7 @@ export function PageHeader({ title, description, eyebrow, highlightWord, action 
           </p>
         )}
       </div>
-      {action && <div className="shrink-0">{action}</div>}
+      {action && <div className="max-w-full min-w-0 sm:shrink-0">{action}</div>}
     </header>
   );
 }

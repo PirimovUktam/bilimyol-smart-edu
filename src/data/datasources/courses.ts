@@ -3,6 +3,7 @@ import { Course } from '@/domain/entities/Course';
 import { ENGLISH_A1_CURRICULUM_META } from './english/a1';
 import { ENGLISH_ALL_LESSONS_ORDER } from './english';
 import { COMPUTER_LITERACY_COURSE, COMPUTER_LITERACY_SKILLS } from './computerLiteracyCatalog';
+import { PHYSICS_COURSE } from './physicsCatalog';
 
 export const SEED_COURSES: Course[] = [
   {
@@ -54,4 +55,5 @@ export const SEED_COURSES: Course[] = [
     foundationLessonIds: ['lesson_logic_starter', 'lesson_logic_foundation_02'],
     totalStudentsEstimate: 850,
   },
+  PHYSICS_COURSE,
 ];

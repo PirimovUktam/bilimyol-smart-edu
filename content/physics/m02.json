@@ -1,0 +1,2591 @@
+{
+  "id": "phys_m02",
+  "title": "Mexanika: kinematika, dinamika, saqlanish qonunlari, statika, gravitatsiya va suyuqliklar",
+  "description": "To‘g‘ri va egri chiziqli harakat, erkin tushish, Nyuton qonunlari, ish va energiya, impuls, aylanma harakat, gravitatsiya hamda gidroaero-mexanika.",
+  "lessons": [
+    {
+      "id": "lesson_phys_02_01",
+      "title": "To‘g‘ri chiziqli tekis va tekis o‘zgaruvchan harakat",
+      "description": "Oniy va o‘rtacha tezlik, tezlanish, kinematikaning asosiy tenglamalari, tormoz yo‘li hamda Galileyning toq sonlar qonuni.",
+      "estimatedMinutes": 16,
+      "prerequisites": [
+        "lesson_phys_01_05"
+      ],
+      "nextLessonId": "lesson_phys_02_02",
+      "priorKnowledge": [
+        "Yo‘l va ko‘chish vektorlari, proyeksiyalar ishorasi (1-modul)",
+        "Kvadrat funksiya va x(t), v(t) grafiklari"
+      ],
+      "objectives": [
+        "Tekis va tekis o‘zgaruvchan harakat tenglamalari v(t) = v₀ + at va x(t) = x₀ + v₀t + ½at² ni yoza oladi.",
+        "Vaqtsiz kinematik formula s = (v² − v₀²)/(2a) yordamida tormoz yo‘lini hisoblaydi.",
+        "O‘rtacha yo‘l tezligi v_o‘rt = s_um / t_um ni o‘rtacha arifmetikdan farqlaydi."
+      ],
+      "phenomenon": "Haydovchi shahar ichida tezlikni 40 km/soat dan 80 km/soat ga — atigi 2 marta oshirdi. Kutilmaganda oldindan piyoda chiqib qolganda avtomobilning tormoz yo‘li 2 marta emas, balki 4 marta uzayib ketdi! Nima uchun tormoz yo‘li tezlikka emas, tezlikning kvadratiga proporsional?",
+      "explanation": [
+        "Jism har qanday teng vaqt oraliqlarida bir xil ko‘chish amalga oshirsa, harakat to‘g‘ri chiziqli tekis harakat ($\\vec{v} = \\text{const}, a = 0$) deyiladi. Real hayotda esa tezlik o‘zgaradi: har birlik vaqt ichida tezlikning bir xil miqdorga o‘zgarishini ifodalovchi vektor kattalik **tezlanish** deyiladi: $\\vec{a} = (\\vec{v} - \\vec{v}_0)/t$, SI birligi $\\text{m/s}^2$.",
+        "Agar $v_x$ va $a_x$ ishoralari bir xil bo‘lsa jism tezlashadi, qarama-qarshi bo‘lsa sekinlashadi (tormozlanadi). Tezlik chiziqli qonun bilan $v_x(t) = v_{0x} + a_x t$, ko‘chish esa kvadratik qonun bilan $\\Delta x = v_{0x} t + \\frac{1}{2}a_x t^2$ o‘zgaradi. Bu ikki tenglamadan $t$ vaqtni yo‘qotsak, nihoyatda qulay vaqtsiz formula kelib chiqadi: $\\Delta x = \\frac{v_x^2 - v_{0x}^2}{2a_x}$.",
+        "Tinch holatdan ($v_0 = 0$) harakat boshlagan jism uchun $s(t) = \\frac{1}{2}at^2$, shuning uchun ketma-ket teng vaqt birliklarida (1-s, 2-s, 3-s, 4-s da) bosib o‘tilgan yo‘llar o‘zaro toq sonlar kabi nisbatda bo‘ladi: $s_1 : s_2 : s_3 : s_4 = 1 : 3 : 5 : 7$ (Galiley qonuni). Notekis harakatda butun yo‘ldagi o‘rtacha tezlik doimo jami yo‘lning jami vaqtga nisbatidan topiladi: $v_{\\text{o‘rt}} = s_{\\text{um}} / t_{\\text{um}}$."
+      ],
+      "lawOriginAndLimits": "Kinematik formulalar $a_x = \\text{const}$ (tezlanish o‘zgarmas) bo‘lgan to‘g‘ri chiziqli harakat uchungina to‘g‘ri. Agar tezlanishning o‘zi vaqt bo‘yicha o‘zgarsa ($a \\ne \\text{const}$), $s = v_0 t + \\frac{1}{2}at^2$ formulasini qo‘llab bo‘lmaydi — u holda $v(t)$ grafik ostidagi yuza yoki integral usuli qo‘llanadi.",
+      "terms": [
+        {
+          "term": "Oniy tezlik",
+          "symbol": "v⃗",
+          "siUnit": "m/s",
+          "meaning": "Vaqtning ayni bir lahzasidagi va trayektoriyaning berilgan nuqtasidagi tezlik.",
+          "en": "Instantaneous velocity",
+          "ru": "Мгновенная скорость"
+        },
+        {
+          "term": "Tezlanish",
+          "symbol": "a⃗",
+          "siUnit": "m/s²",
+          "meaning": "Tezlik vektorining vaqt birligi ichida o‘zgarish tezligini ifodalovchi vektor.",
+          "en": "Acceleration",
+          "ru": "Ускорение"
+        },
+        {
+          "term": "Tormoz yo‘li",
+          "symbol": "s_t",
+          "siUnit": "m",
+          "meaning": "Tormoz bosilgan lahzadan to‘liq to‘xtaguncha (v = 0) bosib o‘tiladigan masofa.",
+          "en": "Braking distance",
+          "ru": "Тормозной путь"
+        }
+      ],
+      "formula": {
+        "latex": "v_x = v_{0x} + a_x t, \\qquad \\Delta x = v_{0x}t + \\frac{a_x t^2}{2}, \\qquad \\Delta x = \\frac{v_x^2 - v_{0x}^2}{2a_x}",
+        "description": "Tekis o‘zgaruvchan to‘g‘ri chiziqli harakatning uchta asosiy tenglamasi.",
+        "variables": [
+          {
+            "symbol": "v_0x, v_x",
+            "meaning": "Boshlang‘ich va t paytdagi tezlik proyeksiyalari (m/s)"
+          },
+          {
+            "symbol": "a_x",
+            "meaning": "O‘zgarmas tezlanish proyeksiyasi (m/s²)"
+          },
+          {
+            "symbol": "s_t = v₀² / (2|a|)",
+            "meaning": "To‘liq to‘xtaguncha (v = 0) tormozlanish masofasi (m)"
+          }
+        ]
+      },
+      "workedExamples": [
+        {
+          "title": "1-masala (Standart): Tormoz yo‘lini vaqtsiz formula bilan topish",
+          "problem": "72 km/soat tezlik bilan ketayotgan avtomobil a = −4 m/s² sekinlanish bilan tormozlandi. To‘liq to‘xtaguncha tormoz yo‘lini toping.",
+          "given": "v₀ = 72 km/soat = 20 m/s; v = 0; a_x = −4 m/s²",
+          "formulaLatex": "s_t = \\frac{0^2 - v_0^2}{2 a_x} = \\frac{v_0^2}{2|a|}",
+          "solutionSteps": [
+            "Tezlikni SI ga o‘tkazamiz: v₀ = 72 / 3,6 = 20 m/s.",
+            "Vaqtsiz formulaga qo‘yamiz: s_t = 20² / (2 · 4) = 400 / 8 = 50 m."
+          ],
+          "answer": "s_t = 50 m"
+        },
+        {
+          "title": "2-masala (Milliy sertifikat): Ikki bo‘lakli yo‘lda o‘rtacha tezlik",
+          "problem": "Avtomobil manzilgacha masofaning birinchi yarmini v₁ = 30 km/soat, ikkinchi yarmini v₂ = 70 km/soat tezlik bilan o‘tdi. Butun safardagi o‘rtacha tezlikni toping.",
+          "given": "s₁ = s₂ = s/2; v₁ = 30 km/soat; v₂ = 70 km/soat",
+          "formulaLatex": "v_{\\text{o‘rt}} = \\frac{s}{t_1 + t_2} = \\frac{s}{\\frac{s}{2v_1} + \\frac{s}{2v_2}} = \\frac{2v_1 v_2}{v_1 + v_2}",
+          "solutionSteps": [
+            "Teng masofali ikki bo‘lak uchun garmonik o‘rtacha formulani qo‘llaymiz (s qisqarib ketadi).",
+            "v_o‘rt = (2 × 30 × 70) / (30 + 70) = 4200 / 100 = 42 km/soat (50 km/soat emas!)."
+          ],
+          "answer": "v_o‘rt = 42 km/soat"
+        }
+      ],
+      "visual": {
+        "kind": "mechanics",
+        "simKind": "kinematics_1d",
+        "title": "Stroboskopik harakat izi va x(t) parabolasi",
+        "caption": "Tezlanuvchan harakatda har sekundda bosilgan masofalar orasi kengayib boradi, x(t) grafik esa yuqoriga qayrilgan parabola chizadi.",
+        "altText": "Relsdagi aravachaning stroboskopik nuqtalari, tezlik hamda tezlanish vektorlari",
+        "callouts": [
+          {
+            "symbol": "v⃗(t)",
+            "label": "Vaqt bo‘yicha chiziqli o‘zgaruvchi oniy tezlik",
+            "valueHint": "v = v₀ + at"
+          },
+          {
+            "symbol": "a⃗",
+            "label": "O‘zgarmas tezlanish vektori",
+            "valueHint": "m/s²"
+          },
+          {
+            "symbol": "x(t)",
+            "label": "Kvadratik ko‘chish parabolasi",
+            "valueHint": "x = v₀t + ½at²"
+          }
+        ]
+      },
+      "lab": {
+        "simKind": "kinematics_1d",
+        "title": "1D Kinematika va stroboskopik rels laboratoriyasi",
+        "goal": "Boshlang‘ich tezlik v₀ va tezlanish a ni boshqarib, tezlanuvchan, tekis va tormozlanuvchan rejimlarda x(t) parabolasi qanday o‘zgarishini tekshiring.",
+        "formulaLatex": "x(t) = v_0 t + \\frac{1}{2}a t^2, \\qquad v(t) = v_0 + a t",
+        "predictionPrompt": "Agar v₀ = 0 m/s va a = 2 m/s² bo‘lsa, harakat vaqti 2 s dan 4 s ga (2 marta) uzayganda bosib o‘tilgan masofa x necha marta ortadi?",
+        "predictionOptions": [
+          "4 marta ortadi (4 m dan 16 m ga)",
+          "2 marta ortadi (4 m dan 8 m ga)",
+          "8 marta ortadi (4 m dan 32 m ga)",
+          "O‘zgarmaydi"
+        ],
+        "correctPredictionIndex": 0,
+        "predictionExplanation": "v₀ = 0 bo‘lganda x = ½at² vaqtning kvadratiga proporsional: t = 2 s da 4 m, t = 4 s da esa 16 m!",
+        "instructions": [
+          "v₀ = 0, a = 2 m/s² qo‘yib, t = 2 s va t = 4 s holatlarini jadvalga yozing.",
+          "Endi v₀ = 12 m/s va a = −3 m/s² qo‘yib, jism t = 4 s da to‘xtab ortga qaytishini kuzating."
+        ],
+        "conclusion": "Tekis o‘zgaruvchan harakatda koordinata vaqtga kvadratik bog‘langan; a < 0 va v₀ > 0 bo‘lganda jism avval to‘xtaydi (v = 0), so‘ng teskari yo‘nalishda tezlashadi.",
+        "safetyLevel": "safe_home",
+        "safetyNote": "Uyda qiya taxtacha bo‘ylab sharcha dumalatib sinaganda sharcha polga tushib oyoq ostida sirpanish xavfi yaratmasligi uchun uchiga yumshoq to‘siq qo‘ying."
+      },
+      "graphAnalysis": "x(t) parabolasining shoxlari a > 0 bo‘lganda yuqoriga, a < 0 bo‘lganda esa pastga qaragan bo‘ladi. Parabolaning uchi (ekstremum nuqtasi) oniy tezlik v(t) = 0 bo‘lib, jism harakat yo‘nalishini o‘zgartirgan burilish lahzasiga mos keladi.",
+      "practicalActivity": {
+        "title": "Qiya novdan dumalayotgan sharchada Galileyning 1:3:5 qonunini tekshirish",
+        "goal": "Teng vaqt bo‘laklarida bosib o‘tilgan masofalar kvadratik ortishini uyda ko‘rish.",
+        "safetyLevel": "safe_home",
+        "safetyRules": [
+          "Kichik metall yoki shisha sharchani yosh bolalar qo‘li yetmaydigan joyda saqlang."
+        ],
+        "measuredQuantities": [
+          "t = 1 s, 2 s, 3 s dagi belgilar masofasi x₁, x₂, x₃ (sm)"
+        ],
+        "steps": [
+          "Kitob ustiga uzun chizg‘ich yoki karton novni kichik qiyalikda qo‘ying (sharcha sekin dumalashi uchun).",
+          "Metronom yoki 1 sekundli audio zarb ostida sharchaning 1, 2 va 3-sekunddagi vaziyatlarini belgilab, x₂/x₁ ≈ 4 va x₃/x₁ ≈ 9 chiqishini tekshiring."
+        ],
+        "expectedOutcome": "Tinch holatdan tekis tezlanuvchan harakatda yo‘llar nisbati 1 : 4 : 9 (har sekund ichidagi bo‘laklar 1 : 3 : 5) bo‘lishi tasdiqlanadi."
+      },
+      "commonMistakes": [
+        "Ikki xil tezlikda yurilgan teng masofalarda o‘rtacha tezlikni (v₁ + v₂)/2 deb olish — bu faqat teng VAQT oraliqlari uchun to‘g‘ri!",
+        "Tormozlanish masalasida tormoz vaqtidan keyingi vaqtni formulaga qo‘yib yuborish: avtomobil v = 0 ga yetgach o‘z-o‘zidan orqaga yurib ketmaydi, avval to‘xtash vaqti t_to‘x = v₀/|a| tekshiriladi!",
+        "«4-sekundda bosilgan yo‘l» bilan «4 sekund davomida bosilgan yo‘l»ni adashtirish."
+      ],
+      "flashcards": [
+        {
+          "id": "fc_phys_02_01_01",
+          "front": "Vaqtsiz kinematik formula va tormoz yo‘li formulasi qanday?",
+          "backUz": "Δx = (v_x² − v_0x²) / (2a_x). Tormoz yo‘li (v = 0): s_t = v₀² / (2|a|).",
+          "backRu": "Δx = (v_x² − v_0x²) / (2a_x). Тормозной путь: s_t = v₀² / (2|a|).",
+          "example": "Boshlang‘ich tezlik 3 marta ortsa, bir xil sekinlanishda tormoz yo‘li 9 marta uzayadi!",
+          "exampleUz": "Masalada vaqt berilmagan va so‘ralmagan bo‘lsa darhol shu formulani ishlating.",
+          "exampleRu": "Используйте эту формулу, когда время в задаче не дано."
+        },
+        {
+          "id": "fc_phys_02_01_02",
+          "front": "Galileyning toq sonlar qonuni nimani aytadi?",
+          "backUz": "v₀ = 0 dan tekis tezlanuvchan harakatda ketma-ket teng vaqtlardagi yo‘llar nisbati s₁ : s₂ : s₃ : s₄ = 1 : 3 : 5 : 7 bo‘ladi.",
+          "backRu": "При равноускоренном движении из покоя пути за последовательные равные промежутки времени относятся как 1 : 3 : 5 : 7.",
+          "example": "1-sekundda 3 m yursa, 2-sekundda 9 m, 3-sekundda 15 m yuradi.",
+          "exampleUz": "n-sekund ichidagi yo‘l: s_n = (a/2)·(2n − 1).",
+          "exampleRu": "Путь за n-ю секунду: s_n = (a/2)·(2n − 1)."
+        },
+        {
+          "id": "fc_phys_02_01_03",
+          "front": "Yo‘lning ikki teng yarmi v₁ va v₂ tezliklarda o‘tilsa, o‘rtacha tezlik qanday topiladi?",
+          "backUz": "v_o‘rt = 2·v₁·v₂ / (v₁ + v₂) — garmonik o‘rtacha!",
+          "backRu": "v_ср = 2·v₁·v₂ / (v₁ + v₂) — среднее гармоническое.",
+          "example": "v₁ = 20 m/s, v₂ = 30 m/s bo‘lsa, v_o‘rt = 1200 / 50 = 24 m/s.",
+          "exampleUz": "Vaqtning ikki teng yarmida esa v_o‘rt = (v₁ + v₂)/2 bo‘ladi.",
+          "exampleRu": "Для двух равных половин времени: v_ср = (v₁ + v₂)/2."
+        }
+      ],
+      "quiz": [
+        {
+          "id": "q_phys_02_01_01",
+          "tier": "beginner",
+          "difficulty": "easy",
+          "prompt": "To‘g‘ri chiziqli harakatlanayotgan jismning tezlanishi a = 3 m/s² ga teng va tezlik bilan bir yo‘nalishda. Bu nimani anglatadi?",
+          "options": [
+            "Har 1 sekundda jismning tezligi 3 m/s ga ortib boradi",
+            "Jism har 1 sekundda 3 metr yo‘l bosib o‘tadi",
+            "Jism o‘zgarmas 3 m/s tezlik bilan tekis bormoqda",
+            "Jismning tezligi har sekundda 3 marta ortadi"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "a = Δv / Δt ta’rifiga ko‘ra 3 m/s² tezlanish har 1 sekundda tezlikning 3 m/s ga ortishini bildiradi.",
+            "Har sekundda bir xil 3 m yo‘l bosish a = 0 tekis harakatga xos.",
+            "O‘zgarmas tezlikda tezlanish 0 ga teng bo‘ladi.",
+            "Tezlik ko‘payish bilan emas, qo‘shilish (+3 m/s) bilan chiziqli ortadi."
+          ]
+        },
+        {
+          "id": "q_phys_02_01_02",
+          "tier": "intermediate",
+          "difficulty": "medium",
+          "prompt": "Bekatdan tinch holatdan 2 m/s² o‘zgarmas tezlanish bilan qo‘zg‘algan avtobus dastlabki 6 s ichida qancha masofa bosib o‘tadi?",
+          "options": [
+            "36 m",
+            "12 m",
+            "72 m",
+            "24 m"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "v₀ = 0 bo‘lganda s = ½ · a · t² = 0,5 · 2 · 6² = 36 m.",
+            "12 soni 6-sekund oxiridagi tezlik (v = at = 12 m/s).",
+            "Formuladagi 1/2 koeffitsiyent inobatga olinmasa 72 m chiqadi.",
+            "6² = 36 o‘rniga 24 olingan."
+          ]
+        },
+        {
+          "id": "q_phys_02_01_03",
+          "tier": "advanced",
+          "difficulty": "medium",
+          "prompt": "To‘g‘ri yo‘lda tormozlanayotgan poyezdning tezligi 50 m masofada 20 m/s dan 10 m/s gacha kamaydi. Poyezd tezlanishining harakat yo‘nalishidagi proyeksiyasi a_x ni toping.",
+          "options": [
+            "−3 m/s²",
+            "3 m/s²",
+            "−1,5 m/s²",
+            "−6 m/s²"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "a_x = (v² − v₀²) / (2s) = (100 − 400) / (2 · 50) = −300 / 100 = −3 m/s².",
+            "Sekinlanuvchan harakatda harakat yo‘nalishidagi tezlanish proyeksiyasi manfiy bo‘ladi.",
+            "−300 ni 200 ga bo‘lib yuborilgan.",
+            "Maxrajdagi 2s o‘rniga s = 50 ga bo‘lingan."
+          ]
+        },
+        {
+          "id": "q_phys_02_01_04",
+          "tier": "national_certificate",
+          "difficulty": "hard",
+          "prompt": "Tinch holatdan tekis tezlanuvchan harakat boshlagan jism harakatning 1-sekundida 2 m yo‘l bosdi. Jism faqat 4-sekund davomida (t = 3 s dan t = 4 s gacha) qancha yo‘l bosadi?",
+          "options": [
+            "14 m",
+            "32 m",
+            "8 m",
+            "16 m"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Galileyning toq sonlar qonuniga ko‘ra s₁ : s₂ : s₃ : s₄ = 1 : 3 : 5 : 7. s₁ = 2 m bo‘lgani uchun s₄ = 7 · 2 = 14 m.",
+            "32 m — bu dastlabki 4 sekund davomidagi jami yo‘l (s(4) = ½ · 4 · 16 = 32 m).",
+            "2 m ni 4 ga ko‘paytirish tekis harakat farazidan kelib chiqadi.",
+            "16 m jismning 4-sekund oxiridagi tezligi (16 m/s) qiymatiga to‘g‘ri keladi."
+          ]
+        },
+        {
+          "id": "q_phys_02_01_05",
+          "tier": "aplus_challenge",
+          "difficulty": "hard",
+          "prompt": " Haydovchi ikki shahar orasidagi masofaning birinchi yarmini 30 km/soat, ikkinchi yarmini esa 70 km/soat tezlik bilan bosib o‘tdi. Butun safar davomidagi o‘rtacha tezlikni toping.",
+          "options": [
+            "42 km/soat",
+            "50 km/soat",
+            "48 km/soat",
+            "45 km/soat"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Teng masofali bo‘laklar uchun v_o‘rt = 2v₁v₂ / (v₁ + v₂) = (2 · 30 · 70) / 100 = 42 km/soat.",
+            "50 km/soat teng vaqt bo‘laklarida yurilgandagina o‘rtacha tezlikka teng bo‘lardi.",
+            "48 km/soat 40 va 60 km/soat juftligi uchun chiqadi.",
+            "Arifmetik va garmonik o‘rtacha orasidagi taxminiy son olingan."
+          ]
+        }
+      ],
+      "reinforcement": {
+        "id": "q_phys_02_01_reinf",
+        "tier": "beginner",
+        "difficulty": "easy",
+        "prompt": "15 m/s tezlikda ketayotgan mototsiklchi 5 m/s² sekinlanish bilan tormozlansa, to‘liq to‘xtaguncha necha sekund vaqt o‘tadi?",
+        "options": [
+          "3 s",
+          "75 s",
+          "22,5 s",
+          "5 s"
+        ],
+        "correctIndex": 0,
+        "explanations": [
+          "v = v₀ − |a|t = 0 ⇒ t = v₀ / |a| = 15 / 5 = 3 s.",
+          "15 va 5 ni ko‘paytirish o‘lchamlik jihatidan m²/s³ beradi.",
+          "22,5 m — bu to‘xtaguncha bosib o‘tiladigan tormoz yo‘li, vaqt emas.",
+          "5 soni tezlanish moduli qiymatidir."
+        ]
+      },
+      "summary": [
+        "Tekis o‘zgaruvchan harakatda tezlik vaqt bo‘yicha chiziqli, koordinata esa kvadratik o‘zgaradi.",
+        "Tormoz yo‘li boshlang‘ich tezlikning kvadratiga to‘g‘ri proporsional: s_t = v₀² / (2|a|)."
+      ],
+      "nextStepBridge": "Keyingi darsda Yerning tortishish maydonida sodir bo‘ladigan erkin tushish va gorizontga burchak ostida otilgan jismning 2D parvozini o‘rganamiz.",
+      "provenance": [
+        "UZBMB Fizika fanidan Milliy sertifikat spetsifikatsiyasi (Mexanika — Kinematika)",
+        "OpenStax University Physics Volume 1, Chapter 3: Motion Along a Straight Line (CC BY 4.0)"
+      ]
+    },
+    {
+      "id": "lesson_phys_02_02",
+      "title": "Erkin tushish va gorizontga burchak ostida otilgan jism harakati",
+      "description": "Erkin tushish tezlanishi g, vertikal va gorizontal otish, parvoz uzoqligi hamda maksimal ko‘tarilish balandligi.",
+      "estimatedMinutes": 17,
+      "prerequisites": [
+        "lesson_phys_02_01"
+      ],
+      "nextLessonId": "lesson_phys_02_03",
+      "priorKnowledge": [
+        "Vektorning OX va OY o‘qlariga proyeksiyalari: v₀cos α va v₀sin α",
+        "Tekis o‘zgaruvchan harakat tenglamalari"
+      ],
+      "objectives": [
+        "Erkin tushishda barcha jismlar massasidan qat’i nazar bir xil g tezlanish olishini tushuntiradi.",
+        "2D ballistik harakatni mustaqil gorizontal (tekis) va vertikal (tekis o‘zgaruvchan) tashkil etuvchilarga ajratadi.",
+        "Parvoz vaqti t_uch, maksimal balandlik H_max va uchish uzoqligi L ni hisoblaydi."
+      ],
+      "phenomenon": "Ikki ming yil davomida odamlar Aristotelga ergashib «og‘ir tosh yengil patdan tezroq tushadi» deb ishongan. Galileo Galiley va keyinchalik Apollon-15 astronavti Oydagi havosiz muhitda bolg‘a bilan qush patini baravar tashlaganda ikkalasi bir lahzada sirtga tegdi! Qanday qilib o‘q gorizontal otilganda ham xuddi qo‘ldan erkin tushirilgan o‘q bilan bir vaqtda yerga tushadi?",
+      "explanation": [
+        "Havo qarshiligi bo‘lmaganda faqat og‘irlik kuchi ta’siridagi harakat **erkin tushish** deyiladi. Yer sirti yaqinida barcha jismlar massasi, o‘lchami va shaklidan qat’i nazar tik pastga yo‘nalgan yagona **erkin tushish tezlanishi** $\\vec{g}$ ($g \\approx 9{,}81\\text{ m/s}^2$, Milliy sertifikat masalalarida ko‘pincha $g = 10\\text{ m/s}^2$) bilan harakatlanadi.",
+        "Gorizontga $\\alpha$ burchak ostida $\\vec{v}_0$ tezlik bilan otilgan jism harakati Galileyning harakatlar mustaqilligi prinsipiga ko‘ra ikki o‘qqa ajratiladi: gorizontal $OX$ o‘qda kuch yo‘q ($a_x = 0$), shuning uchun $v_x = v_0\\cos\\alpha = \\text{const}$ va $x(t) = v_0\\cos\\alpha \\cdot t$. Vertikal $OY$ o‘qda esa $a_y = -g$, shuning uchun $v_y(t) = v_0\\sin\\alpha - gt$ va $y(t) = v_0\\sin\\alpha \\cdot t - \\frac{1}{2}gt^2$.",
+        "Eng yuqori nuqtada vertikal tezlik bir lahzaga nolga aylanadi ($v_y = 0$), shundan ko‘tarilish vaqti $t_{\\text{ko‘t}} = \\frac{v_0\\sin\\alpha}{g}$, to‘liq parvoz vaqti $t_{\\text{uch}} = \\frac{2v_0\\sin\\alpha}{g}$, maksimal balandlik $H_{\\max} = \\frac{v_0^2\\sin^2\\alpha}{2g}$ va gorizontal uzoqlik $L = \\frac{v_0^2\\sin 2\\alpha}{g}$ kelib chiqadi. Bir xil $v_0$ da eng uzoq parvoz $\\alpha = 45^\\circ$ da ($\\sin 90^\\circ = 1$), to‘ldiruvchi $\\alpha$ va $90^\\circ - \\alpha$ (masalan, $30^\\circ$ va $60^\\circ$) burchaklarda esa bir xil $L$ uzoqlik hosil bo‘ladi!"
+      ],
+      "lawOriginAndLimits": "Ballistik parabola formulalari uchta shart bajarilganda aniq ishlaydi: 1) havo qarshiligi e’tiborga olinmaydigan darajada kichik; 2) ko‘tarilish balandligi Yer radiusidan juda kichik ($H \\ll R_{\\text{Yer}} = 6400\\text{ km}$), ya’ni $\\vec{g} = \\text{const}$; 3) Yerning aylanishi (Koriolis effekti) sezilmaydigan masofalar.",
+      "terms": [
+        {
+          "term": "Erkin tushish",
+          "symbol": "a⃗ = g⃗",
+          "siUnit": "m/s²",
+          "meaning": "Jismlarning havosiz bo‘shliqda faqat tortishish ta’siridagi tekis o‘zgaruvchan harakati.",
+          "en": "Free fall",
+          "ru": "Свободное падение"
+        },
+        {
+          "term": "Ballistik trayektoriya",
+          "symbol": "y(x)",
+          "siUnit": "m",
+          "meaning": "Burchak ostida yoki gorizontal otilgan jism vakuumda chizadigan parabola egri chizig‘i.",
+          "en": "Projectile trajectory",
+          "ru": "Баллистическая траектория"
+        },
+        {
+          "term": "Uchish uzoqligi",
+          "symbol": "L",
+          "siUnit": "m",
+          "meaning": "Otish nuqtasi bilan shu gorizontal sathga qaytib tushish nuqtasi orasidagi masofa.",
+          "en": "Horizontal range",
+          "ru": "Дальность полёта"
+        }
+      ],
+      "formula": {
+        "latex": "t_{\\text{uch}} = \\frac{2v_0\\sin\\alpha}{g}, \\qquad H_{\\max} = \\frac{v_0^2\\sin^2\\alpha}{2g}, \\qquad L = \\frac{v_0^2\\sin 2\\alpha}{g}",
+        "description": "Bir xil gorizontal sathdan otilib shu sathga tushuvchi jismning ballistik formulalari.",
+        "variables": [
+          {
+            "symbol": "v₀ va α",
+            "meaning": "Boshlang‘ich tezlik moduli (m/s) va gorizont bilan burchagi (°)"
+          },
+          {
+            "symbol": "v = √(v_x² + v_y²)",
+            "meaning": "Trayektoriyaning ixtiyoriy nuqtasidagi to‘liq oniy tezlik moduli"
+          },
+          {
+            "symbol": "t_gor = √(2h / g)",
+            "meaning": "h balandlikdan gorizontal otilgan jismning yerga tushish vaqti (v₀ ga bog‘liq emas!)"
+          }
+        ]
+      },
+      "workedExamples": [
+        {
+          "title": "1-masala (Standart): Burchak ostida otilgan koptok parvozi",
+          "problem": "Futbol to‘pi yerdan v₀ = 20 m/s tezlik bilan gorizontga α = 30° burchak ostida tepildi (g = 10 m/s²). Maksimal ko‘tarilish balandligi va uchish vaqtini toping.",
+          "given": "v₀ = 20 m/s; α = 30° (sin 30° = 0,5); g = 10 m/s²",
+          "formulaLatex": "H_{\\max} = \\frac{(v_0\\sin 30^\\circ)^2}{2g}, \\qquad t_{\\text{uch}} = \\frac{2v_0\\sin 30^\\circ}{g}",
+          "solutionSteps": [
+            "Vertikal boshlang‘ich tezlik: v_0y = 20 × 0,5 = 10 m/s.",
+            "Maksimal balandlik: H_max = 10² / (2 × 10) = 100 / 20 = 5 m.",
+            "To‘liq uchish vaqti: t_uch = (2 × 10) / 10 = 2 s."
+          ],
+          "answer": "H_max = 5 m; t_uch = 2 s"
+        },
+        {
+          "title": "2-masala (Milliy sertifikat): Balandlikdan gorizontal otish",
+          "problem": "45 m balandlikdagi minora tepasidan tosh gorizontal ravishda v₀ = 40 m/s tezlik bilan otildi (g = 10 m/s²). Toshning yerga tushish vaqti, gorizontal ko‘chishi va yerga urilish tezligini toping.",
+          "given": "h = 45 m; v₀ = v_x = 40 m/s; v_0y = 0; g = 10 m/s²",
+          "formulaLatex": "t = \\sqrt{\\frac{2h}{g}}, \\quad L = v_0 t, \\quad v = \\sqrt{v_0^2 + (gt)^2}",
+          "solutionSteps": [
+            "Vertikal tushish vaqti: t = √(2 · 45 / 10) = √9 = 3 s.",
+            "Gorizontal uzoqlik: L = 40 × 3 = 120 m.",
+            "Yerga urilishdagi vertikal tezlik: v_y = 10 × 3 = 30 m/s; to‘liq tezlik: v = √(40² + 30²) = 50 m/s."
+          ],
+          "answer": "t = 3 s; L = 120 m; v = 50 m/s"
+        }
+      ],
+      "visual": {
+        "kind": "mechanics",
+        "simKind": "projectile_freefall",
+        "title": "2D Ballistik parabola va tezlik tashkil etuvchilari",
+        "caption": "Parvoz davomida gorizontal v_x vektori o‘zgarmaydi, vertikal v_y esa ko‘tarilishda nolga tushib, qaytishda pastga o‘sadi.",
+        "altText": "Burchak ostida otilgan jism parabolasi, H_max, L va tezlik vektorlari",
+        "callouts": [
+          {
+            "symbol": "v_x = const",
+            "label": "O‘zgarmas gorizontal tezlik",
+            "valueHint": "v₀ cos α"
+          },
+          {
+            "symbol": "H_max",
+            "label": "Cho‘qqida v_y = 0, ammo v = v_x ≠ 0!",
+            "valueHint": "a = g pastga"
+          },
+          {
+            "symbol": "L_max (45°)",
+            "label": "45° burchakda maksimal gorizontal masofa",
+            "valueHint": "v₀² / g"
+          }
+        ]
+      },
+      "lab": {
+        "simKind": "projectile_freefall",
+        "title": "Ballistik otish va sayyoralar gravitatsiyasi laboratoriyasi",
+        "goal": "v₀, α burchak va g (Yer 10 m/s², Oy 1,6 m/s², Yupiter ~20 m/s²) ni o‘zgartirib, H_max va L uzoqlik qonuniyatlarini tekshiring.",
+        "formulaLatex": "L = \\frac{v_0^2 \\sin(2\\alpha)}{g}, \\qquad H_{\\max} = \\frac{v_0^2 \\sin^2\\alpha}{2g}",
+        "predictionPrompt": "Bir xil v₀ = 20 m/s va g = 10 m/s² da 30° va 60° burchak ostida otilgan ikki to‘pning gorizontal uchish uzoqliklari L₃₀ va L₆₀ qanday munosabatda bo‘ladi?",
+        "predictionOptions": [
+          "Teng bo‘ladi (L₃₀ = L₆₀ ≈ 34,6 m), lekin 60° dagi to‘p 3 marta balandroq chiqadi",
+          "60° da otilgan to‘p 2 marta uzoqroqqa tushadi",
+          "30° da otilgan to‘p 2 marta uzoqroqqa tushadi",
+          "Ikkalasining maksimal balandligi ham, uzoqligi ham teng bo‘ladi"
+        ],
+        "correctPredictionIndex": 0,
+        "predictionExplanation": "sin(2·30°) = sin 60° va sin(2·60°) = sin 120° = sin 60° bo‘lgani uchun L₃₀ = L₆₀! Ammo H₆₀ / H₃₀ = sin²60° / sin²30° = (3/4)/(1/4) = 3!",
+        "instructions": [
+          "v₀ = 20 m/s, g = 10 m/s² da α = 30°, 45° va 60° qiymatlarini sinab, uchala natijani jadvalga yozing.",
+          "Endi g = 1,6 m/s² (Oy sirti!) ga tushirib, uchish uzoqligi necha marta ortishini tekshiring."
+        ],
+        "conclusion": "45° burchak maksimal uzoqlik beradi, yig‘indisi 90° bo‘lgan ikki burchak esa teng gorizontal uzoqlik beradi.",
+        "safetyLevel": "safe_home",
+        "safetyNote": "Amaliy kuzatuvlarda hech qachon qattiq jismlarni odamlar yoki derazalar tomonga otmang; faqat past bosimli suv oqimi yoki yumshoq porolon koptokchadan foydalaning."
+      },
+      "graphAnalysis": "Trayektoriya grafigi y(x) = x·tg α − (g / (2v₀²cos²α))·x² koordinata tekisligidagi simmetrik paraboladir. Cho‘qqi x = L/2 nuqtada yotadi va tushish burchagi (havo qarshiligi bo‘lmaganda) aynan otish burchagi α ga teng bo‘ladi.",
+      "practicalActivity": {
+        "title": " Ikki tanga tajribasi: gorizontal va erkin tushish bir vaqtliligi",
+        "goal": "Gorizontal tezlik vertikal tushish vaqtiga ta’sir qilmasligini eshitish orqali tekshirish.",
+        "safetyLevel": "safe_home",
+        "safetyRules": [
+          "Tajribani pol ustida, sinadigan buyumlardan uzoqda bajaring."
+        ],
+        "measuredQuantities": [
+          "Polga urilish tovushlari orasidagi vaqt farqi Δt ≈ 0 s"
+        ],
+        "steps": [
+          "Stol chetiga bitta tangani qo‘ying, ikkinchi tangani chizg‘ich uchi bilan turtib birinchisini gorizontal uchirib yuboradigan, o‘zi esa tik pastga tushadigan qilib joylashtiring.",
+          "Chizg‘ichni chertib ikki tanganing polga tushish tovushini diqqat bilan eshiting."
+        ],
+        "expectedOutcome": "Gorizontal uzoqqa uchgan tanga bilan tik tushgan tanga polga aynan bir lahzada («bitta zarb» tovushi bilan) uriladi!"
+      },
+      "commonMistakes": [
+        "«Parabolaning eng yuqori nuqtasida jism bir lahzaga to‘xtaydi (v = 0) va tezlanishi ham 0 bo‘ladi» deb o‘ylash — cho‘qqida faqat v_y = 0, lekin v = v₀ cos α ≠ 0 va tezlanish har doim g pastga yo‘nalgan!",
+        "L = v₀² sin(2α)/g formulasini balandlikdan (qoya yoki minoradan) otilgan jismga qo‘llab yuborish — bu formula faqat y₀ = y_oxirgi = 0 bo‘lgan bir xil sath uchun o‘rinli!",
+        "Vertikal yuqoriga otilgan jismda qaytib tushish vaqtini ko‘tarilish vaqtidan farqli deb olish (vakuumda t_ko‘t = t_tush)."
+      ],
+      "flashcards": [
+        {
+          "id": "fc_phys_02_02_01",
+          "front": "Burchak ostida otilgan jismning parvoz cho‘qqisida tezligi va tezlanishi qanday?",
+          "backUz": "Tezligi minimal va gorizontal: v_min = v₀ cos α (nol emas, agar α ≠ 90°). Tezlanishi esa o‘zgarmas g (tik pastga).",
+          "backRu": "Скорость минимальна и горизонтальна: v_min = v₀ cos α. Ускорение равно g и направлено вертикально вниз.",
+          "example": "v₀ = 20 m/s, α = 60° bo‘lsa, cho‘qqida tezlik v = 20·0,5 = 10 m/s.",
+          "exampleUz": "Cho‘qqida kinetik energiya ham nolga teng emas (E_k,min = E_k0 · cos²α)!",
+          "exampleRu": "В верхней точке кинетическая энергия равна E_k0 · cos²α!"
+        },
+        {
+          "id": "fc_phys_02_02_02",
+          "front": "Qaysi otish burchagida gorizontal uchish uzoqligi L maksimal bo‘ladi va qaysi burchaklarda L bir xil chiqadi?",
+          "backUz": "α = 45° da L_max = v₀²/g. Yig‘indisi 90° bo‘lgan burchaklarda (α va 90° − α, masalan 20° va 70°) L bir xil bo‘ladi.",
+          "backRu": "При α = 45° дальность максимальна L_max = v₀²/g. Для дополнительных углов α и 90° − α дальности равны.",
+          "example": "15° va 75° da otilgan snaryadlar bir nuqtaga tushadi.",
+          "exampleUz": "Havo qarshiligi yo‘q va sath bir xil bo‘lgandagi qonuniyat.",
+          "exampleRu": "Справедливо при отсутствии сопротивления воздуха на одном уровне."
+        },
+        {
+          "id": "fc_phys_02_02_03",
+          "front": "h balandlikdan v₀ gorizontal tezlik bilan otilgan jismning yerga tushish vaqti v₀ ga bog‘liqmi?",
+          "backUz": "Yo‘q! t = √(2h / g) faqat balandlik h va g ga bog‘liq. v₀ faqat gorizontal uzoqlik L = v₀·t ni oshiradi.",
+          "backRu": "Нет! Время падения t = √(2h / g) зависит только от высоты h и g.",
+          "example": "h = 20 m, g = 10 m/s² bo‘lsa, v₀ = 5 m/s da ham, 50 m/s da ham t = 2 s.",
+          "exampleUz": "Harakatlar mustaqilligi prinsipining yorqin natijasi.",
+          "exampleRu": "Прямое следствие независимости движений по осям."
+        }
+      ],
+      "quiz": [
+        {
+          "id": "q_phys_02_02_01",
+          "tier": "beginner",
+          "difficulty": "easy",
+          "prompt": "Havosi so‘rib olingan vakuum nay ichida bir xil balandlikdan bir vaqtda qo‘yib yuborilgan qo‘rg‘oshin sharcha va qush pati qanday harakatlanadi?",
+          "options": [
+            "Ikkalasi bir xil g tezlanish bilan bir vaqtda nay tubiga tushadi",
+            "Qo‘rg‘oshin sharcha massasi katta bo‘lgani uchun oldin tushadi",
+            "Qush pati vaznsiz holatda muallaq qolib ketadi",
+            "Ikkalasi o‘zgarmas tezlik bilan sekin tushadi"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Vakuumda havo qarshiligi bo‘lmagani sababli barcha jismlar massasidan qat’i nazar bir xil g erkin tushish tezlanishi oladi.",
+            "Kundalik hayotda patning sekin tushishiga og‘irlik emas, havo qarshiligi sabab bo‘ladi.",
+            "Vakuum havosizlik degani, gravitatsiya yo‘qligi emas — Yer tortishishi nay ichida to‘liq amal qiladi.",
+            "Erkin tushish tekis emas, balki g tezlanishli tekis tezlanuvchan harakatdir."
+          ]
+        },
+        {
+          "id": "q_phys_02_02_02",
+          "tier": "intermediate",
+          "difficulty": "medium",
+          "prompt": "80 m balandlikdan boshlang‘ich tezliksiz erkin tushib ketgan jism yerga qancha vaqtda yetib boradi (g = 10 m/s², havo qarshiligi yo‘q)?",
+          "options": [
+            "4 s",
+            "8 s",
+            "16 s",
+            "2,8 s"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "h = ½gt² ⇒ t = √(2h / g) = √(2 · 80 / 10) = √16 = 4 s.",
+            "80 ni 10 ga bo‘lib yuborish tekis harakat formulasini adashib qo‘llashdir.",
+            "16 soni t² ga teng, undan kvadrat ildiz chiqarish kerak.",
+            "Formuladagi 2 ko‘paytuvchi unutilganda √8 ≈ 2,8 s chiqadi."
+          ]
+        },
+        {
+          "id": "q_phys_02_02_03",
+          "tier": "advanced",
+          "difficulty": "medium",
+          "prompt": "Gorizontga o‘tkir α burchak ostida otilgan tosh parvoz trayektoriyasining eng yuqori nuqtasidan o‘tayotgan lahzada uning tezligi va tezlanishi qanday bo‘ladi (havo qarshiligi hisobga olinmasin)?",
+          "options": [
+            "Vertikal tezlik 0, to‘liq tezlik v₀·cos α gorizontal, tezlanish esa g tik pastga yo‘nalgan",
+            "Tezlik ham 0 ga, tezlanish ham 0 ga teng bo‘ladi",
+            "Tezlik 0 ga teng, tezlanish esa g tik pastga yo‘nalgan",
+            "Tezlik v₀·sin α gorizontal, tezlanish esa 0 ga teng"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Cho‘qqida v_y = 0, ammo gorizontal tezlik v_x = v₀·cos α saqlanib qoladi; og‘irlik kuchi doimiy ta’sir etgani uchun a = g pastga yo‘nalgan.",
+            "Agar cho‘qqida ham tezlik, ham tezlanish 0 bo‘lib qolsa, tosh havoda abadiy osilib qolgan bo‘lardi!",
+            "v = 0 faqat α = 90° tik yuqoriga otilgandagina o‘rinli; o‘tkir burchakda gorizontal tezlik yo‘qolmaydi.",
+            "Gorizontal proyeksiya v₀·cos α ga teng va tezlanish hech qachon nolga aylanmaydi."
+          ]
+        },
+        {
+          "id": "q_phys_02_02_04",
+          "tier": "national_certificate",
+          "difficulty": "hard",
+          "prompt": "Snaryad gorizontal maydondan gorizontga 45° burchak ostida 20 m/s boshlang‘ich tezlik bilan otildi (g = 10 m/s²). Gorizontal uchish uzoqligini toping.",
+          "options": [
+            "40 m",
+            "20 m",
+            "10 m",
+            "28,3 m"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "L = v₀² · sin(2 · 45°) / g = 400 · 1 / 10 = 40 m.",
+            "20 m formulada 2g ga bo‘lib yuborilganda chiqadi.",
+            "10 m — bu α = 45° dagi maksimal ko‘tarilish balandligi H_max = 400·0,5 / 20 = 10 m.",
+            "sin(2α) o‘rniga sin 45° = √2/2 qo‘yilganda 28,3 m hosil bo‘ladi."
+          ]
+        },
+        {
+          "id": "q_phys_02_02_05",
+          "tier": "aplus_challenge",
+          "difficulty": "hard",
+          "prompt": "45 m balandlikdagi qoya chetidan tosh gorizontal yo‘nalishda 40 m/s tezlik bilan otildi (g = 10 m/s²). Tosh yerga urilish lahzadagi to‘liq tezligi modulini toping.",
+          "options": [
+            "50 m/s",
+            "70 m/s",
+            "30 m/s",
+            "40 m/s"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Tushish vaqti t = √(2·45/10) = 3 s. Urilishda v_y = gt = 30 m/s, v_x = 40 m/s. Vektor tezlik moduli v = √(40² + 30²) = 50 m/s.",
+            "40 m/s va 30 m/s o‘zaro perpendikulyar vektorlar bo‘lgani uchun ularni oddiy algebraik qo‘shib (70 m/s) bo‘lmaydi.",
+            "30 m/s faqat vertikal tezlik tashkil etuvchisi v_y dir.",
+            "40 m/s boshlang‘ich gorizontal tezlik; tushish davomida tortishish hisobiga to‘liq tezlik ortadi."
+          ]
+        }
+      ],
+      "reinforcement": {
+        "id": "q_phys_02_02_reinf",
+        "tier": "intermediate",
+        "difficulty": "medium",
+        "prompt": "Yerdan tik yuqoriga 25 m/s boshlang‘ich tezlik bilan otilgan tosh maksimal qanday balandlikka ko‘tariladi (g = 10 m/s²)?",
+        "options": [
+          "31,25 m",
+          "62,5 m",
+          "2,5 m",
+          "25 m"
+        ],
+        "correctIndex": 0,
+        "explanations": [
+          "H_max = v₀² / (2g) = 625 / 20 = 31,25 m.",
+          "Maxrajdagi 2 koeffitsiyent inobatga olinmasa 62,5 m chiqadi.",
+          "2,5 s — bu eng yuqori nuqtaga ko‘tarilish vaqti (t = v₀/g), balandlik emas.",
+          "v₀ ni kvadratga oshirmasdan hisoblanganda chiqadi."
+        ]
+      },
+      "summary": [
+        "Erkin tushishda barcha jismlar vakuumda bir xil g tezlanish bilan harakatlanadi.",
+        "2D ballistik harakatda OX o‘qda tekis harakat (v_x = v₀cos α), OY o‘qda esa g tezlanishli harakat bir vaqtda va mustaqil kechadi."
+      ],
+      "nextStepBridge": "Kinematika «qanday harakatlanadi?» savoliga javob berdi. Keyingi darsda Dinamikaga o‘tib, «NEGA harakat o‘zgaradi?» savoliga Nyutonning uch buyuk qonuni bilan javob topamiz!",
+      "provenance": [
+        "UZBMB Fizika fanidan Milliy sertifikat spetsifikatsiyasi (Erkin tushish va egri chiziqli harakat)",
+        "PhET Projectile Motion Pedagogical Design Model (University of Colorado Boulder)"
+      ]
+    },
+    {
+      "id": "lesson_phys_02_03",
+      "title": "Nyuton qonunlari va mexanik kuchlar (og‘irlik, elastiklik, ishqalanish)",
+      "description": "Inersiya, massa, Nyutonning I–II–III qonunlari, Guk qonuni, Amonton–Kulon ishqalanish qonuni, vazn va vaznsizlik.",
+      "estimatedMinutes": 18,
+      "prerequisites": [
+        "lesson_phys_02_02"
+      ],
+      "nextLessonId": "lesson_phys_02_04",
+      "priorKnowledge": [
+        "Tezlanish vektori va kuchlarni koordinata o‘qlariga proyeksiyalash",
+        "Erkin tushish tezlanishi g"
+      ],
+      "objectives": [
+        "Nyutonning I, II (F⃗_nat = ma⃗) va III (F⃗₁₂ = −F⃗₂₁) qonunlarini erkin jism kuch diagrammasi (FBD) bilan qo‘llaydi.",
+        "Guk qonuni (F_el = kΔx) hamda tinchlik va sirpanish ishqalanish kuchlarini (f ≤ μN) farqlab hisoblaydi.",
+        "Tezlanishli liftda jism vazni o‘zgarishini P = m(g ± a) va bog‘langan yuklar (Atvud) tizimini tahlil qiladi."
+      ],
+      "phenomenon": "Avtobus keskin tormoz berganda yo‘lovchilar oldinga intiladi, tez qo‘zg‘alganda esa orqaga suyanib qoladi. Shuningdek, og‘ir shkafni sekin itarsangiz qimirlamaydi — demak u sizga qarshi teng ishqalanish kuchi bilan javob qaytaryapti! Qanday qilib o‘lik pol siz qancha kuch bilan itarayotganingizni «sezib», ma’lum chegaragacha aynan shuncha qarshi kuch hosil qiladi?",
+      "explanation": [
+        "**Nyutonning I qonuni (Inersiya qonuni):** tashqi kuchlar ta’sir etmasa yoki ularning vektor yig‘indisi nol bo‘lsa, jism tinch holatini yoki to‘g‘ri chiziqli tekis harakatini saqlaydigan inersial sanoq sistemalari mavjud. Jismning o‘z tezligini o‘zgartirishga qarshilik ko‘rsatish xossasi — inertlik, uning o‘lchovi esa **massa** ($m$, $\\text{kg}$) dir.",
+        "**Nyutonning II qonuni:** inersial sanoq sistemasida jism oladigan tezlanish unga ta’sir etuvchi barcha kuchlarning vektor yig‘indisiga (natijaviy kuchga) to‘g‘ri proporsional va massasiga teskari proporsional: $\\vec{a} = \\frac{\\sum \\vec{F}_i}{m}$ yoki $\\sum \\vec{F}_i = m\\vec{a}$. **Nyutonning III qonuni:** ikki jism bir-biriga modul jihatdan teng, bir chiziq bo‘ylab qarama-qarshi yo‘nalgan kuchlar bilan ta’sir etadi ($\\vec{F}_{12} = -\\vec{F}_{21}$). Bu ikki kuch ikki XIL jismga qo‘yilgani uchun hech qachon bir-birini muvozanatlamaydi!",
+        "Asosiy mexanik kuchlar: 1) Og‘irlik kuchi $F_g = mg$ (jismga qo‘yilgan); 2) Vazn $\\vec{P}$ — jismning tayanchga yoki osmaga ta’sir kuchi: vertikal tezlanishda $P = m(g + a)$ (yuqoriga tezlanish — o‘ta yuklanish), $P = m(g - a)$ (pastga tezlanish; $a = g$ bo‘lsa $P = 0$ — vaznsizlik!); 3) Elastiklik kuchi (Guk qonuni) $F_{\\text{el}} = k|\\Delta x|$; 4) Ishqalanish kuchi: tinchlikda $0 \\le f_{\\text{tinch}} \\le \\mu N$ (tortish kuchiga teng!), sirpanish boshlangach esa $f_{\\text{sirp}} = \\mu N$."
+      ],
+      "lawOriginAndLimits": "Nyuton mexanikasi yorug‘lik tezligidan ancha kichik tezliklarda ($v \\ll c$) va atom o‘lchamlaridan katta makroskopik jismlar uchun va faqat **inersial sanoq sistemalarida** o‘rinli. Guk qonuni $F = k\\Delta x$ faqat kichik elastik deformatsiya chegarasida bajariladi.",
+      "terms": [
+        {
+          "term": "Inertlik va massa",
+          "symbol": "m",
+          "siUnit": "kg",
+          "meaning": "Jismning kuch ta’sirida tezlik o‘zgarishiga qarshilik darajasini belgilovchi skalyar kattalik.",
+          "en": "Inertia and mass",
+          "ru": "Инертность и масса"
+        },
+        {
+          "term": "Bikirlik",
+          "symbol": "k",
+          "siUnit": "N/m",
+          "meaning": "Prujinani 1 metrga elastik cho‘zish yoki siqish uchun zarur bo‘lgan kuch.",
+          "en": "Spring stiffness",
+          "ru": "Жёсткость пружины"
+        },
+        {
+          "term": "Jism vazni",
+          "symbol": "P⃗",
+          "siUnit": "N",
+          "meaning": "Jismning tayanchga yoki osmaga ko‘rsatadigan kuchi (og‘irlik kuchidan farqli!).",
+          "en": "Apparent weight",
+          "ru": "Вес тела"
+        },
+        {
+          "term": "Ishqalanish koeffitsiyenti",
+          "symbol": "μ",
+          "siUnit": "1",
+          "meaning": "Maksimal ishqalanish kuchining normal bosim kuchiga (N) nisbati.",
+          "en": "Coefficient of friction",
+          "ru": "Коэффициент трения"
+        }
+      ],
+      "formula": {
+        "latex": "\\sum \\vec{F}_i = m\\vec{a}, \\qquad F_{\\text{el}} = k\\Delta x, \\qquad f_{\\text{sirp}} = \\mu N, \\qquad P = m(g \\pm a)",
+        "description": "Nyutonning II qonuni, Guk qonuni, sirpanish ishqalanishi va tezlanishli vazn formulalari.",
+        "variables": [
+          {
+            "symbol": "N",
+            "meaning": "Tayanchning normal reaksiya kuchi (gorizontal tekislikda N = mg, qiyalikda N = mg cos α)"
+          },
+          {
+            "symbol": "P = m(g + a)",
+            "meaning": "Tezlanish vektori yuqoriga yo‘nalgan (ko‘tarilayotgan yoki pastga tushib tormozlanayotgan) liftdagi vazn"
+          },
+          {
+            "symbol": "1/k_ket = 1/k₁ + 1/k₂",
+            "meaning": "Ketma-ket ulangan prujinalar bikirligi; parallel ulashda k_par = k₁ + k₂"
+          }
+        ]
+      },
+      "workedExamples": [
+        {
+          "title": "1-masala (Standart): Ishqalanishli sirtda harakat dinamikasi",
+          "problem": "Gorizontal sirtda m = 5 kg brusokka F = 30 N gorizontal kuch qo‘yildi (μ = 0,2; g = 10 m/s²). Brusokning tezlanishini toping.",
+          "given": "m = 5 kg; F = 30 N; μ = 0,2; g = 10 m/s²",
+          "formulaLatex": "N = mg, \\quad f = \\mu N, \\quad a = \\frac{F - f}{m}",
+          "solutionSteps": [
+            "OY o‘qda muvozanatdan: N = mg = 5 × 10 = 50 N.",
+            "Maksimal ishqalanish: f = μN = 0,2 × 50 = 10 N. F > f bo‘lgani uchun jism sirpanadi.",
+            "OX o‘qqa Nyuton II qonuni: a = (30 − 10) / 5 = 20 / 5 = 4 m/s²."
+          ],
+          "answer": "a = 4 m/s²"
+        },
+        {
+          "title": "2-masala (Milliy sertifikat): Bog‘langan yuklar — Atvud mashinasi",
+          "problem": "Qo‘zg‘almas vaznsiz blokdan o‘tkazilgan cho‘zilmas ip uchlariga m₁ = 3 kg va m₂ = 5 kg yuklar osilgan (g = 10 m/s²). Tizim tezlanishi va ip taranglik kuchini toping.",
+          "given": "m₁ = 3 kg; m₂ = 5 kg; g = 10 m/s²",
+          "formulaLatex": "a = \\frac{m_2 - m_1}{m_1 + m_2}g, \\qquad T = m_1(g + a) = \\frac{2m_1 m_2}{m_1 + m_2}g",
+          "solutionSteps": [
+            "Yuklar bir xil a tezlanish bilan harakatlanadi: m₂g − T = m₂a va T − m₁g = m₁a.",
+            "Qo‘shib yuborsak: a = ((5 − 3)/(5 + 3)) × 10 = (2/8) × 10 = 2,5 m/s².",
+            "Taranglik kuchi: T = 3 × (10 + 2,5) = 3 × 12,5 = 37,5 N."
+          ],
+          "answer": "a = 2,5 m/s²; T = 37,5 N"
+        }
+      ],
+      "visual": {
+        "kind": "mechanics",
+        "simKind": "newton_dynamics",
+        "title": "Erkin jism kuch diagrammasi (Free-Body Diagram — FBD)",
+        "caption": "Dinamika masalasini xatosiz yechish siri — jismga qo‘yilgan barcha kuchlarni (F⃗, f⃗, N⃗, mg⃗) alohida chizib, ikki perpendikulyar o‘qqa proyeksiyalashdir.",
+        "altText": "Gorizontal sirtdagi brusokka ta’sir etuvchi tortish, ishqalanish, og‘irlik va normal reaksiya kuchlari",
+        "callouts": [
+          {
+            "symbol": "F⃗ va f⃗",
+            "label": "Tortish va unga qarshi ishqalanish kuchlari",
+            "valueHint": "F_nat = F − f"
+          },
+          {
+            "symbol": "N⃗ va mg⃗",
+            "label": "Vertikal muvozanatlovchi kuchlar",
+            "valueHint": "N = mg (gorizontalda)"
+          },
+          {
+            "symbol": "a = F_nat / m",
+            "label": "Nyutonning II qonuni natijasi",
+            "valueHint": "F ≤ μmg da a = 0"
+          }
+        ]
+      },
+      "lab": {
+        "simKind": "newton_dynamics",
+        "title": "Nyuton dinamikasi va ishqalanish chegarasi virtual stendi",
+        "goal": "Tortish kuchi F, massa m va ishqalanish koeffitsiyenti μ ni o‘zgartirib, qachon tinchlik saqlanishini va sirpanish boshlangach a(F) qanday chiziqli ortishini aniqlang.",
+        "formulaLatex": "a = \\max\\!\\left(0,\\; \\frac{F - \\mu m g}{m}\\right)",
+        "predictionPrompt": "m = 5 kg va μ = 0,4 (g = 10 m/s²) bo‘lgan qutiga F = 15 N gorizontal tortish kuchi qo‘yilsa, ishqalanish kuchi va tezlanish nechaga teng bo‘ladi?",
+        "predictionOptions": [
+          "Ishqalanish kuchi 15 N bo‘ladi, quti joyidan qo‘zg‘almaydi (a = 0 m/s²)",
+          "Ishqalanish kuchi 20 N bo‘lib, quti orqaga 1 m/s² tezlanish bilan yurib ketadi!",
+          "Quti 3 m/s² tezlanish bilan oldinga harakatlanadi",
+          "Ishqalanish kuchi 0 N bo‘ladi"
+        ],
+        "correctPredictionIndex": 0,
+        "predictionExplanation": "Maksimal tinchlik ishqalanishi f_max = μmg = 0,4·5·10 = 20 N. Tortish kuchi 15 N < 20 N bo‘lgani uchun tinchlik ishqalanishi aynan 15 N ga teng bo‘ladi va a = 0! Ishqalanish hech qachon jismni orqaga haydab yubormaydi.",
+        "instructions": [
+          "m = 5 kg, μ = 0,4 o‘rnatib, avval F = 15 N (tinch holat), keyin F = 35 N (sirpanish) holatlarini jadvalga yozing.",
+          "a(F) grafikdagi sinish nuqtasi (F = 20 N bo‘sag‘asi) ni kuzating."
+        ],
+        "conclusion": "Tinchlikdagi ishqalanish kuchi o‘zgaruvchan bo‘lib tashqi kuchni muvozanatlaydi (f = F ≤ μN); F > μN bo‘lgandagina jism a = (F − μN)/m tezlanish oladi.",
+        "safetyLevel": "safe_home",
+        "safetyNote": "Og‘ir buyumlarni tortish va ko‘tarish tajribalarida umurtqaga ortiqcha yuk tushirmang va silliq polda sirpanib ketishdan saqlaning."
+      },
+      "graphAnalysis": "a(F) grafigi koordinata boshidan emas, balki F_cheg = μmg nuqtadan boshlab ko‘tariladi: [0; μmg] kesmada a = 0 (tinchlik sohasi), F > μmg sohada esa qiyaligi tg φ = 1/m bo‘lgan to‘g‘ri chiziq hosil bo‘ladi — massa qancha kichik bo‘lsa, chiziq shuncha tik ko‘tariladi!",
+      "practicalActivity": {
+        "title": "Poyabzal tagligi va stol sirti ishqalanish koeffitsiyentini baholash",
+        "goal": "Qiya tekislikning sirpanish boshlanadigan burchagi α orqali μ = tg α ni topish.",
+        "safetyLevel": "safe_home",
+        "safetyRules": [
+          "Sinov uchun sinmaydigan yengil o‘chirg‘ich yoki yog‘och bo‘lakchasini tanlang."
+        ],
+        "measuredQuantities": [
+          "Taxtacha uzunligi asos proyeksiya x (sm)",
+          "Sirpanish boshlangan balandlik h (sm)",
+          "μ = h / x = tg α"
+        ],
+        "steps": [
+          "Kitob muqovasi ustiga o‘chirg‘ichni qo‘yib, bir chetini sekin ko‘taring.",
+          "O‘chirg‘ich tekis sirpana boshlagan lahzadagi ko‘tarilgan balandlik h va gorizontal asos x ni chizg‘ichda o‘lchab, μ ≈ h / x ni hisoblang."
+        ],
+        "expectedOutcome": "Kauchuk o‘chirg‘ich uchun μ ≈ 0,5–0,8, silliq plastik uchun esa μ ≈ 0,2–0,35 chiqishi dinamometrsiz ham topiladi!"
+      },
+      "commonMistakes": [
+        "«Jism tekis to‘g‘ri chiziqli harakat qilishi uchun harakat yo‘nalishida natijaviy kuch bo‘lishi shart» (Aristotel xatosi) — tekis harakatda natijaviy kuch NOLGA teng!",
+        "Ishqalanish kuchini har doim f = μmg deb yozib ketish: tinchlikda f = F ≤ μN bo‘ladi, qiya tekislikda esa N = mg emas, N = mg cos α bo‘ladi!",
+        "Nyutonning III qonunidagi aks ta’sir kuchini «muvozanatlovchi kuch» deb o‘ylash — ular ikki XIL jismga qo‘yilgan."
+      ],
+      "flashcards": [
+        {
+          "id": "fc_phys_02_03_01",
+          "front": "Og‘irlik kuchi (mg⃗) va jism vazni (P⃗) nimasi bilan farq qiladi?",
+          "backUz": "Og‘irlik kuchi Yer tomonidan JISMGA qo‘yilgan (doim mg). Vazn esa jism tomonidan TAYANCH yoki OSMAGA qo‘yilgan kuch: P = m(g ± a).",
+          "backRu": "Сила тяжести приложена к самому телу со стороны Земли (mg), а вес P — сила давления тела на опору или подвес: P = m(g ± a).",
+          "example": "Xalqaro kosmik stansiyada kosmonavtga og‘irlik kuchi ta’sir etadi, ammo a = g bo‘lgani uchun vazni P = 0 (vaznsizlik)!",
+          "exampleUz": "Erkin tushayotgan har qanday jism vaznsizlik holatida bo‘ladi.",
+          "exampleRu": "Любое свободно падающее тело находится в состоянии невесомости."
+        },
+        {
+          "id": "fc_phys_02_03_02",
+          "front": "Bikirliklari k₁ va k₂ bo‘lgan ikki prujina ketma-ket va parallel ulanganda umumiy bikirlik qanday bo‘ladi?",
+          "backUz": "Parallel ulashda: k_um = k₁ + k₂ (qattiqlashadi). Ketma-ket ulashda: k_um = (k₁·k₂)/(k₁ + k₂) (yumshaydi).",
+          "backRu": "Параллельно: k_общ = k₁ + k₂. Последовательно: 1/k_общ = 1/k₁ + 1/k₂.",
+          "example": "Bitta prujinani teng ikkiga kessak, har bir yarim bo‘lakning bikirligi 2k bo‘ladi!",
+          "exampleUz": "Rezistorlardan teskari formulaga ega ekaniga diqqat qiling!",
+          "exampleRu": "Формулы обратны формулам для резисторов!"
+        },
+        {
+          "id": "fc_phys_02_03_03",
+          "front": "Qiya tekislikda (burchagi α, ishqalanish μ) pastga sirpanayotgan jism tezlanishi formulasi qanday?",
+          "backUz": "a = g · (sin α − μ cos α). Tushish tezlanishi jism massasiga bog‘liq emas!",
+          "backRu": "a = g · (sin α − μ cos α). Ускорение не зависит от массы тела!",
+          "example": "Ishqalanishsiz (μ = 0) 30° qiya tekislikda a = g·sin 30° = 5 m/s².",
+          "exampleUz": "Muvozanatda turish sharti: tg α ≤ μ.",
+          "exampleRu": "Условие покоя на наклонной плоскости: tg α ≤ μ."
+        }
+      ],
+      "quiz": [
+        {
+          "id": "q_phys_02_03_01",
+          "tier": "beginner",
+          "difficulty": "easy",
+          "prompt": "Inersial sanoq sistemasida harakatlanayotgan jismga ta’sir etuvchi barcha kuchlarning vektor yig‘indisi nolga teng bo‘lsa, jism qanday harakat qiladi?",
+          "options": [
+            "Tinch holatini saqlaydi yoki to‘g‘ri chiziqli tekis harakatini davom ettiradi",
+            "Darhol to‘xtab qoladi",
+            "Tekis tezlanuvchan harakat qiladi",
+            "Aylana bo‘ylab tekis harakat qiladi"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Nyutonning I qonuniga binoan ∑F⃗ = 0 bo‘lganda tezlanish a = 0 bo‘lib, tezlik vektori o‘zgarmas qoladi (v⃗ = const).",
+            "Harakatlanib kelayotgan jism to‘xtashi uchun harakatga qarshi natijaviy tormozlovchi kuch kerak.",
+            "Tezlanish bo‘lishi uchun natijaviy kuch noldan farqli bo‘lishi shart.",
+            "Aylana bo‘ylab harakatda tezlik yo‘nalishi o‘zgargani uchun markazga intilma kuch zarur."
+          ]
+        },
+        {
+          "id": "q_phys_02_03_02",
+          "tier": "intermediate",
+          "difficulty": "medium",
+          "prompt": "Bikirligi k = 250 N/m bo‘lgan vertikal prujinaga necha kilogramm massali yuk osilganda muvozanat holatida prujina 4 sm ga cho‘ziladi (g = 10 m/s²)?",
+          "options": [
+            "1 kg",
+            "10 kg",
+            "0,1 kg",
+            "2,5 kg"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "SI da Δx = 0,04 m. Muvozanatda mg = kΔx = 250 · 0,04 = 10 N ⇒ m = 10 / 10 = 1 kg.",
+            "10 soni elastiklik kuchi (10 N) qiymati; massani topish uchun g = 10 m/s² ga bo‘linadi.",
+            "4 sm ni 0,004 m deb o‘tkazilganda 0,1 kg chiqadi.",
+            "250 ni 100 ga bo‘lib yuborilgan."
+          ]
+        },
+        {
+          "id": "q_phys_02_03_03",
+          "tier": "advanced",
+          "difficulty": "medium",
+          "prompt": "Massasi 50 kg bo‘lgan yo‘lovchi a = 2 m/s² tezlanish vektori tik pastga yo‘nalgan lift kabinasi poliga necha nyuton kuch bilan bosadi (g = 10 m/s²)?",
+          "options": [
+            "400 N",
+            "500 N",
+            "600 N",
+            "100 N"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Tezlanish pastga yo‘nalganda jism vazni kamayadi: P = m(g − a) = 50 · (10 − 2) = 400 N.",
+            "500 N tinch turgan yoki tekis harakatlanayotgan (a = 0) liftdagi vazn.",
+            "600 N tezlanish yuqoriga yo‘nalgan holatga (m(g + a)) mos keladi.",
+            "100 N — bu faqat ma natijaviy kuch qiymati, poldagi vazn emas."
+          ]
+        },
+        {
+          "id": "q_phys_02_03_04",
+          "tier": "national_certificate",
+          "difficulty": "hard",
+          "prompt": "Gorizontal sirtda turgan 10 kg massali qutiga 35 N gorizontal tortish kuchi qo‘yildi. Sirpanish ishqalanish koeffitsiyenti μ = 0,2 bo‘lsa, qutining tezlanishini toping (g = 10 m/s²).",
+          "options": [
+            "1,5 m/s²",
+            "3,5 m/s²",
+            "5,5 m/s²",
+            "2,0 m/s²"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "f = μmg = 0,2 · 10 · 10 = 20 N. Natijaviy kuch F − f = 35 − 20 = 15 N. Tezlanish a = 15 / 10 = 1,5 m/s².",
+            "Ishqalanish kuchini ayirmasdan 35 / 10 hisoblanganda 3,5 m/s² chiqadi.",
+            "Ishqalanish kuchi harakatga qarshi bo‘lgani uchun ayiriladi, qo‘shilmaydi.",
+            "20 N ishqalanish kuchini 10 kg ga bo‘lish tortish kuchini inobatga olmaslikdir."
+          ]
+        },
+        {
+          "id": "q_phys_02_03_05",
+          "tier": "aplus_challenge",
+          "difficulty": "hard",
+          "prompt": "Qo‘zg‘almas vaznsiz blok orqali o‘tkazilgan cho‘zilmas ipning ikki uchiga m₁ = 3 kg va m₂ = 5 kg yuklar osilib erkin qo‘yib yuborildi (g = 10 m/s², ishqalanish yo‘q). Yuklar harakati vaqtida ipning taranglik kuchi T ni toping.",
+          "options": [
+            "37,5 N",
+            "40,0 N",
+            "30,0 N",
+            "50,0 N"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "a = ((5 − 3)/(5 + 3))·10 = 2,5 m/s². Kichik yuk uchun T = m₁(g + a) = 3 · 12,5 = 37,5 N (yoki T = 2m₁m₂g/(m₁+m₂) = 300/8 = 37,5 N).",
+            "Og‘irliklarning o‘rtacha arifmetigi (30 + 50)/2 = 40 N harakatdagi dinamik taranglikka teng emas!",
+            "30 N bo‘lganda 3 kg yuk tezlanish ololmas edi (T > m₁g bo‘lishi shart).",
+            "50 N bo‘lganda 5 kg yuk pastga tusha olmas edi (T < m₂g bo‘lishi shart)."
+          ]
+        }
+      ],
+      "reinforcement": {
+        "id": "q_phys_02_03_reinf",
+        "tier": "beginner",
+        "difficulty": "easy",
+        "prompt": "Silliq sirtdagi 8 kg massali jismga bir to‘g‘ri chiziq bo‘ylab qarama-qarshi yo‘nalgan 36 N va 12 N kuchlar ta’sir etmoqda. Jismning tezlanishi modulini toping.",
+        "options": [
+          "3 m/s²",
+          "6 m/s²",
+          "4,5 m/s²",
+          "1,5 m/s²"
+        ],
+        "correctIndex": 0,
+        "explanations": [
+          "Qarama-qarshi kuchlar natijaviysi F_nat = 36 − 12 = 24 N. Tezlanish a = 24 / 8 = 3 m/s².",
+          "Kuchlarni ayirish o‘rniga qo‘shib (48 / 8) yuborilgan.",
+          "Faqat 36 N kuchni 8 kg ga bo‘lingan.",
+          "Faqat 12 N kuchni 8 kg ga bo‘lingan."
+        ]
+      },
+      "summary": [
+        "Kuch — tezlikning sababchisi emas, balki tezlik O‘ZGARISHINING (tezlanishning) sababchisidir: ∑F⃗ = ma⃗.",
+        "Dinamika masalasi har doim FBD (kuchlar chizmasi) va OX, OY o‘qlariga proyeksiyalashdan boshlanadi."
+      ],
+      "nextStepBridge": "Keyingi darsda kuchlar o‘zgaruvchan yoki trayektoriya egri chiziqli bo‘lganda ham masalani bir qatorda yechib beruvchi Mexanik ish va Energiyaning saqlanish qonunini o‘rganamiz.",
+      "provenance": [
+        "UZBMB Fizika fanidan Milliy sertifikat spetsifikatsiyasi (Dinamika va Nyuton qonunlari)",
+        "Eric Mazur — Force Concept Inventory & Peer Instruction"
+      ]
+    },
+    {
+      "id": "lesson_phys_02_04",
+      "title": "Mexanik ish, quvvat, kinetik va potensial energiyaning saqlanish qonuni",
+      "description": "Kuchning ishi A = Fs cos α, quvvat P = Fv, kinetik energiya haqidagi teorema, potensial energiyalar va FIK.",
+      "estimatedMinutes": 17,
+      "prerequisites": [
+        "lesson_phys_02_03"
+      ],
+      "nextLessonId": "lesson_phys_02_05",
+      "priorKnowledge": [
+        "Nyuton qonunlari, Guk elastiklik kuchi va kosinus funksiyasi",
+        "F(x) grafik ostidagi yuza tushunchasi"
+      ],
+      "objectives": [
+        "Kuch va ko‘chish orasidagi α burchakka qarab musbat, manfiy va nol ishni hisoblaydi (A = Fs cos α).",
+        "Kinetik energiya teoremasi A_nat = ΔE_k hamda quvvat P = A/t = Fv formulalarini qo‘llaydi.",
+        "Gravitatsion (mgh) va elastik (½kx²) potensial energiyalar hamda ishqalanish yo‘qotishini bog‘lab masalalar yechadi."
+      ],
+      "phenomenon": "Og‘ir shtangani ko‘tarib tepasida 10 soniya qimirlamay ushlab turgan sportchi charchab terga botadi, lekin fizik aytadi: «U ushlab turgan vaqtida 0 joul mexanik ish bajardi!» Yoki Amerikacha tepalik (roller-coaster) aravachasi hech qanday motorsiz egri-bugri halqalardan uchib o‘tadi — tezlikni trayektoriya shaklini bilmasdan turib qanday aniq hisoblash mumkin?",
+      "explanation": [
+        "**Mexanik ish** ($A$, birligi joul: $1\\text{ J} = 1\\text{ N}\\cdot\\text{m}$) kuch ta’sirida ko‘chish sodir bo‘lgandagina bajariladi: $A = F s \\cos\\alpha$, bu yerda $\\alpha$ — kuch va ko‘chish vektorlari orasidagi burchak. Agar $\\alpha < 90^\\circ$ bo‘lsa $A > 0$ (harakatlantiruvchi kuch), $\\alpha = 90^\\circ$ bo‘lsa $A = 0$ (normal reaksiya va markazga intilma kuch ish bajarmaydi!), $\\alpha > 90^\\circ$ bo‘lsa $A < 0$ (ishqalanish kuchi manfiy ish bajaradi). Ish bajarish tezligi **quvvat** deyiladi: $P = A/t = F v \\cos\\alpha$ ($1\\text{ W} = 1\\text{ J/s}$).",
+        "Harakatdagi jism energiyasi **kinetik energiya** $E_k = \\frac{1}{2}mv^2$ bo‘lib, barcha kuchlarning jami ishi kinetik energiya o‘zgarishiga teng: $A_{\\text{nat}} = E_{k2} - E_{k1}$. Konservativ kuchlar (og‘irlik va elastiklik) ishi trayektoriya shakliga bog‘liq emas va **potensial energiya** orqali ifodalanadi: Yer yaqinida $E_p = mgh$, deformatsiyalangan prujinada $E_p = \\frac{1}{2}k(\\Delta x)^2$.",
+        "**To‘la mexanik energiyaning saqlanish qonuni:** faqat konservativ kuchlar ishlaganda $E_k + E_p = \\text{const}$. Ishqalanish yoki qarshilik kuchi qatnashsa, mexanik energiya o‘zgarishi shu nokonservativ kuchlar ishiga teng bo‘lib, kamaygan mexanik energiya ichki energiyaga (issiqlikka $Q = E_{m1} - E_{m2}$) aylanadi!"
+      ],
+      "lawOriginAndLimits": "Energiyaning saqlanish va aylanish qonuni tabiatning eng fundamental qonunlaridan biri bo‘lib, fazo-vaqtning vaqt bo‘yicha bir jinsliligi bilan bog‘liq (Emmi Nyoter teoremasi). Tahlil qilayotganda nol potensial sathni ($h = 0$) eng quyi nuqtada tanlash hisobni soddalashtiradi.",
+      "terms": [
+        {
+          "term": "Mexanik ish",
+          "symbol": "A",
+          "siUnit": "J (joul)",
+          "meaning": "Kuch va ko‘chish modullari hamda ular orasidagi burchak kosinusi ko‘paytmasiga teng skalyar kattalik.",
+          "en": "Mechanical work",
+          "ru": "Механическая работа"
+        },
+        {
+          "term": "Quvvat",
+          "symbol": "P (N)",
+          "siUnit": "W (vatt)",
+          "meaning": "Vaqt birligi ichida bajarilgan ish (P = A/t = F·v).",
+          "en": "Power",
+          "ru": "Мощность"
+        },
+        {
+          "term": "Kinetik energiya",
+          "symbol": "E_k",
+          "siUnit": "J",
+          "meaning": "Jismning mexanik harakati tufayli ega bo‘lgan energiyasi (½mv²).",
+          "en": "Kinetic energy",
+          "ru": "Кинетическая энергия"
+        },
+        {
+          "term": "Potensial energiya",
+          "symbol": "E_p",
+          "siUnit": "J",
+          "meaning": "Jismlar yoki jism qismlarining o‘zaro vaziyati bilan bog‘liq ta’sir energiyasi.",
+          "en": "Potential energy",
+          "ru": "Потенциальная энергия"
+        }
+      ],
+      "formula": {
+        "latex": "A = Fs\\cos\\alpha, \\quad P = Fv, \\quad E_k = \\frac{mv^2}{2}, \\quad E_p = mgh + \\frac{kx^2}{2}, \\quad E_{m1} + A_{\\text{tashqi}} = E_{m2} + Q",
+        "description": "Mexanik ish, quvvat, kinetik-potensial energiyalar va umumiy energiya balansi.",
+        "variables": [
+          {
+            "symbol": "1 kW = 1000 W",
+            "meaning": "Quvvat birligi; 1 kW·soat = 3,6 · 10⁶ J energiya (quvvat emas, ish/energiya!)"
+          },
+          {
+            "symbol": "η = (A_foyd / A_sarf)·100%",
+            "meaning": "Mexanizmning foydali ish koeffitsiyenti (FIK, doimo η < 100%)"
+          },
+          {
+            "symbol": "Q = |A_ishq| = f · s",
+            "meaning": "Ishqalanish tufayli yo‘qotilgan va issiqlikka aylangan mexanik energiya"
+          }
+        ]
+      },
+      "workedExamples": [
+        {
+          "title": "1-masala (Standart): Ko‘tarish krani ishi, quvvati va FIKi",
+          "problem": "Elektr dvigatelli kran 600 kg yukni 15 m balandlikka 30 s da tekis ko‘tardi (g = 10 m/s²). Dvigatel tarmoqdan 4 kW quvvat iste’mol qilsa, kranning FIKini toping.",
+          "given": "m = 600 kg; h = 15 m; t = 30 s; P_sarf = 4000 W; g = 10 m/s²",
+          "formulaLatex": "A_{\\text{foyd}} = mgh, \\qquad P_{\\text{foyd}} = \\frac{A_{\\text{foyd}}}{t}, \\qquad \\eta = \\frac{P_{\\text{foyd}}}{P_{\\text{sarf}}}\\cdot 100\\%",
+          "solutionSteps": [
+            "Foydali ish: A_foyd = 600 × 10 × 15 = 90 000 J.",
+            "Foydali quvvat: P_foyd = 90 000 / 30 = 3000 W = 3 kW.",
+            "FIK: η = (3000 / 4000) × 100% = 75%."
+          ],
+          "answer": "η = 75%"
+        },
+        {
+          "title": "2-masala (Milliy sertifikat): Qiya tekislikda energiya balansi",
+          "problem": "Balandligi 5 m bo‘lgan tepalikdan tinch holatdan sirpanib tushgan 2 kg chana tepalik etagida 8 m/s tezlikka erishdi (g = 10 m/s²). Qorga qarshi ishqalanishda ajralgan issiqlik Q ni toping.",
+          "given": "m = 2 kg; h = 5 m; v = 8 m/s; g = 10 m/s²",
+          "formulaLatex": "mgh = \\frac{mv^2}{2} + Q \\implies Q = mgh - \\frac{mv^2}{2}",
+          "solutionSteps": [
+            "Tepalikdagi dastlabki potensial energiya: E_p0 = 2 × 10 × 5 = 100 J.",
+            "Etakdagi kinetik energiya: E_k = 0,5 × 2 × 8² = 64 J.",
+            "Ajralgan issiqlik: Q = 100 − 64 = 36 J."
+          ],
+          "answer": "Q = 36 J"
+        }
+      ],
+      "visual": {
+        "kind": "mechanics",
+        "simKind": "energy_skate_ramp",
+        "title": "U-simon novda E_p ↔ E_k energiya almashinuvi va issiqlik",
+        "caption": "Eng chetki yuqori nuqtalarda energiya to‘liq potensial (E_p), eng pastki nuqtada esa to‘liq kinetik (E_k) ko‘rinishga o‘tadi.",
+        "altText": "Parabolik trekdagi sharcha va potensial, kinetik hamda issiqlik energiya ustunlari",
+        "callouts": [
+          {
+            "symbol": "E_p = mgh",
+            "label": "Balandlik hisobiga zahiralangan potensial energiya",
+            "valueHint": "J"
+          },
+          {
+            "symbol": "E_k = ½mv²",
+            "label": "Pastga tushganda ortuvchi kinetik energiya",
+            "valueHint": "v_max = √(2gh₀)"
+          },
+          {
+            "symbol": "E_to‘la = const",
+            "label": "Energiyaning umumiylik qonuni: E_p + E_k + Q = E₀",
+            "valueHint": "J"
+          }
+        ]
+      },
+      "lab": {
+        "simKind": "energy_skate_ramp",
+        "title": "Energiya saqlanishi va dissipatsiya (skate-park) laboratoriyasi",
+        "goal": "Massa m, boshlang‘ich balandlik h₀ va ishqalanish γ ni o‘zgartirib, eng quyi nuqtadagi maksimal tezlik massaga bog‘liq yoki bog‘liq emasligini tekshiring.",
+        "formulaLatex": "mgh_0 = mgh + \\frac{1}{2}mv^2 + Q_{\\text{iss}}",
+        "predictionPrompt": "Ishqalanishsiz (γ = 0) novda h₀ = 5 m balandlikdan avval 2 kg sharcha, so‘ng 8 kg sharcha qo‘yib yuborilsa, eng pastki nuqtadagi maksimal tezlik v_max qanday farq qiladi?",
+        "predictionOptions": [
+          "Ikkala sharchada ham tezlik bir xil (10 m/s) bo‘ladi, lekin 8 kg sharchaning energiyasi 4 marta katta bo‘ladi",
+          "8 kg sharchaning tezligi 4 marta katta bo‘ladi",
+          "8 kg sharchaning tezligi 2 marta katta bo‘ladi",
+          "2 kg yengil sharcha 2 marta tezroq tushadi"
+        ],
+        "correctPredictionIndex": 0,
+        "predictionExplanation": "mgh₀ = ½mv² tenglikda m ikki tomondan qisqaradi: v_max = √(2gh₀) = √(2·10·5) = 10 m/s! Energiya esa E = mgh₀ massaga proporsional.",
+        "instructions": [
+          "γ = 0 va h₀ = 5 m holatda m = 2 kg va m = 8 kg qiymatlarini qo‘yib jadvalga yozing.",
+          "γ = 0,15 ishqalanish qo‘shib, vaqt o‘tishi bilan Q_iss ortib tebranish balandligi pasayishini kuzating."
+        ],
+        "conclusion": "Ishqalanishsiz erkin sirpanishda quyi nuqta tezligi v = √(2gh₀) faqat balandlik farqiga bog‘liq, massaga va nov egriligiga bog‘liq emas.",
+        "safetyLevel": "safe_home",
+        "safetyNote": "Prujina yoki rezina tasmani katta energiyagacha cho‘zib qo‘yib yuborish tajribalarida ko‘zni himoyalang va jism uchish yo‘nalishini bo‘sh devorga qarating."
+      },
+      "graphAnalysis": "Balandlik bo‘yicha E_p(h) = mgh koordinata boshidan ko‘tariluvchi to‘g‘ri chiziq, E_k(h) = E_m − mgh esa yuqoridan pastga tushuvchi to‘g‘ri chiziqdir. Bu ikki to‘g‘ri chiziq aynan h = h₀ / 2 yarmida kesishadi (E_p = E_k = E_m / 2).",
+      "practicalActivity": {
+        "title": "Koptokning poldan sakrashida mexanik energiya saqlanish ulushini o‘lchash",
+        "goal": "h₀ va birinchi sakrash balandligi h₁ orqali saqlangan energiya ulushi η = (h₁ / h₀)·100% ni topish.",
+        "safetyLevel": "safe_home",
+        "safetyRules": [
+          "Sakrashni devor oldida, qattiq sirtda va atrofdagi buyumlardan uzoqda bajaring."
+        ],
+        "measuredQuantities": [
+          "Tashlash balandligi h₀ = 100 sm",
+          "Qaytib ko‘tarilgan balandlik h₁ (sm)",
+          "Energiya FIKi η = h₁/h₀"
+        ],
+        "steps": [
+          "Devor yoniga 100 sm belgi qo‘yib, koptokni boshlang‘ich tezliksiz qo‘yib yuboring.",
+          "Poldan urilib qaytganda chiqqan eng yuqori nuqta h₁ ni o‘lchab, urilishda necha foiz energiya issiqlik va tovushga aylanganini (100% − h₁%) hisoblang."
+        ],
+        "expectedOutcome": "Yaxshi damlangan koptokda ~70–80% mexanik energiya saqlanishi, yumshoq to‘pda esa ko‘p qismi deformatsiya issiqligiga aylanishi kuzatiladi."
+      },
+      "commonMistakes": [
+        "1 kW·soat elektr hisoblagich ko‘rsatkichini «quvvat» deb o‘ylash — bu quvvat ko‘paytirilgan vaqt, ya’ni ENERGIYA (3,6 MJ)!",
+        "Prujinani cho‘zishda bajarilgan ishni A = F·x = kx² deb yozish — kuch 0 dan kx gacha chiziqli ortgani uchun o‘rtacha kuch ½kx olinadi: A = ½kx²!",
+        "Aylana bo‘ylab harakatda markazga intilma kuch ish bajaradi deb o‘ylash — F⃗ ⊥ v⃗ (90°) bo‘lgani uchun cos 90° = 0 va A = 0!"
+      ],
+      "flashcards": [
+        {
+          "id": "fc_phys_02_04_01",
+          "front": "Kinetik energiya haqidagi teorema qanday ifodalanadi?",
+          "backUz": "Jismga ta’sir etuvchi barcha kuchlarning jami ishi kinetik energiya o‘zgarishiga teng: A_nat = mv₂²/2 − mv₁²/2.",
+          "backRu": "Работа равнодействующей всех сил равна изменению кинетической энергии тела: A = ΔE_k.",
+          "example": "Tormozlanib to‘xtashda ishqalanish kuchi ishi: A_ishq = −mv₀²/2.",
+          "exampleUz": "O‘zgaruvchan kuchlar uchun ham mutlaqo aniq ishlaydi!",
+          "exampleRu": "Справедлива даже для переменных сил и криволинейных траекторий."
+        },
+        {
+          "id": "fc_phys_02_04_02",
+          "front": "Deformatsiyalangan prujinaning potensial energiyasi va uni x₁ dan x₂ gacha cho‘zish ishi nimaga teng?",
+          "backUz": "E_p = ½ k x². Cho‘zishda tashqi kuch bajargan ish: A = ½ k (x₂² − x₁²) —(½k(x₂−x₁)² EMAS!).",
+          "backRu": "E_p = ½ k x². Работа внешней силы при растяжении от x₁ до x₂: A = ½ k (x₂² − x₁²).",
+          "example": "0..x gacha A₁ = E bo‘lsa, x..2x gacha qo‘shimcha cho‘zish uchun A₂ = ½k(4x² − x²) = 3E ish kerak!",
+          "exampleUz": "Milliy sertifikatda juda ko‘p tushadigan mashhur masala!",
+          "exampleRu": "Классическая экзаменационная задача на растяжение пружины."
+        },
+        {
+          "id": "fc_phys_02_04_03",
+          "front": "1 kW·soat necha joulga teng va qaysi kattalik birligi?",
+          "backUz": "1 kW·soat = 1000 W · 3600 s = 3,6 · 10⁶ J = 3,6 MJ. Bu ish va energiya birligi!",
+          "backRu": "1 кВт·ч = 3,6 · 10⁶ Дж = 3,6 МДж — единица работы и энергии.",
+          "example": "2 kW dazmol 30 daqiqa (0,5 soat) ishlasa, 1 kW·soat = 3,6 MJ elektr energiyasi sarflaydi.",
+          "exampleUz": "Xonadon elektr hisoblagichi aynan kW·soat o‘lchaydi.",
+          "exampleRu": "Бытовые электросчётчики измеряют энергию в кВт·ч."
+        }
+      ],
+      "quiz": [
+        {
+          "id": "q_phys_02_04_01",
+          "tier": "beginner",
+          "difficulty": "easy",
+          "prompt": "Quyidagi holatlarning qaysi birida jismga ta’sir etayotgan og‘irlik kuchi bajargan mexanik ish nolga teng bo‘ladi?",
+          "options": [
+            "Jism gorizontal stol sirti bo‘ylab to‘g‘ri ko‘chganda",
+            "Jism qiya tekislikdan pastga sirpanib tushganda",
+            "Olma daraxt shoxidan yerga erkin tushganda",
+            "Tosh tik yuqoriga otilib ko‘tarilayotganda"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Gorizontal ko‘chish bilan tik pastga yo‘nalgan og‘irlik kuchi orasidagi burchak α = 90°, cos 90° = 0 bo‘lgani uchun A = 0.",
+            "Pastga tushishda balandlik kamayadi va og‘irlik kuchi musbat ish (mgh > 0) bajaradi.",
+            "Erkin tushishda kuch va ko‘chish bir yo‘nalishda (α = 0°), A = mgh > 0.",
+            "Tik ko‘tarilishda α = 180° bo‘lib, og‘irlik kuchi manfiy ish (−mgh < 0) bajaradi."
+          ]
+        },
+        {
+          "id": "q_phys_02_04_02",
+          "tier": "intermediate",
+          "difficulty": "medium",
+          "prompt": "Massasi 2 kg bo‘lgan jismning tezligi ta’sir etuvchi kuchlar hisobiga 3 m/s dan 7 m/s gacha ortdi. Natijaviy kuch bajargan jami mexanik ishni toping.",
+          "options": [
+            "40 J",
+            "16 J",
+            "80 J",
+            "8 J"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Kinetik energiya teoremasidan: A = ½m(v₂² − v₁²) = 0,5 · 2 · (49 − 9) = 40 J.",
+            "½m(v₂ − v₁)² = 1 · 4² = 16 J yozish algebraik adashishdir: kvadratlar ayirmasi olinadi!",
+            "Formuladagi 1/2 koeffitsiyent tashlab ketilganda 80 J chiqadi.",
+            "m(v₂ − v₁) = 8 kg·m/s — bu impuls o‘zgarishi, ish emas."
+          ]
+        },
+        {
+          "id": "q_phys_02_04_03",
+          "tier": "advanced",
+          "difficulty": "medium",
+          "prompt": "Dvigatelining foydali quvvati 36 kW bo‘lgan avtomobil gorizontal trassada 72 km/soat o‘zgarmas tezlik bilan bormoqda. Dvigatelning tortish kuchini toping.",
+          "options": [
+            "1800 N",
+            "500 N",
+            "720 N",
+            "2592 N"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "SI da P = 36 000 W, v = 72 / 3,6 = 20 m/s. P = F · v formulasidan F = 36 000 / 20 = 1800 N.",
+            "Tezlikni m/s ga o‘tkazmay 36 000 / 72 hisoblanganda 500 chiqadi.",
+            "36 va 20 ni ko‘paytirish P = F·v o‘lchamligiga teskari.",
+            "36 va 72 ko‘paytmasidan hosil qilingan miqdor."
+          ]
+        },
+        {
+          "id": "q_phys_02_04_04",
+          "tier": "national_certificate",
+          "difficulty": "hard",
+          "prompt": "Silliq gorizontal stolda bikirligi 400 N/m bo‘lgan prujinani 10 sm ga siqib, uchiga 0,25 kg massali sharcha tirab qo‘yib yuborildi. Sharchaning prujinadan ajralish tezligini toping.",
+          "options": [
+            "4 m/s",
+            "16 m/s",
+            "2 m/s",
+            "40 m/s"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "½kx² = ½mv² ⇒ v = x · √(k / m) = 0,1 · √(400 / 0,25) = 0,1 · √1600 = 0,1 · 40 = 4 m/s.",
+            "16 soni v² ga teng, undan kvadrat ildiz chiqarish kerak.",
+            "0,25 ga bo‘lish o‘rniga 1 kg deb olinsa 2 m/s chiqadi.",
+            "x = 10 sm ni 0,1 m ga o‘tkazmasdan 10 deb qo‘yilganda o‘n barobar katta chiqadi."
+          ]
+        },
+        {
+          "id": "q_phys_02_04_05",
+          "tier": "aplus_challenge",
+          "difficulty": "hard",
+          "prompt": "Balandligi 5 m bo‘lgan qiya tekislik cho‘qqisidan tinch holatdan sirpanib tushgan 2 kg brusok tekislik asosida 8 m/s tezlik oldi (g = 10 m/s²). Tushish davomida ishqalanish tufayli ajralgan issiqlik miqdorini toping.",
+          "options": [
+            "36 J",
+            "64 J",
+            "100 J",
+            "84 J"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Boshlang‘ich energiya E_p0 = mgh = 2·10·5 = 100 J; yakuniy kinetik energiya E_k = ½·2·8² = 64 J. Yo‘qotilgan qism issiqlikka aylangan: Q = 100 − 64 = 36 J.",
+            "64 J brusokning oxirgi kinetik energiyasidir.",
+            "100 J boshlang‘ich potensial energiyaning to‘liq qiymatidir.",
+            "½mv² o‘rniga mv = 16 ayirilganda 84 chiqadi."
+          ]
+        }
+      ],
+      "reinforcement": {
+        "id": "q_phys_02_04_reinf",
+        "tier": "intermediate",
+        "difficulty": "medium",
+        "prompt": "Massasi 0,5 kg bo‘lgan tosh Yer sirtidan 14 m/s tezlik bilan tik yuqoriga otildi (g = 10 m/s², havo qarshiligi yo‘q). Eng yuqori ko‘tarilish nuqtasida toshning Yer sirtiga nisbatan potensial energiyasi nechaga teng bo‘ladi?",
+        "options": [
+          "49 J",
+          "98 J",
+          "7 J",
+          "19,6 J"
+        ],
+        "correctIndex": 0,
+        "explanations": [
+          "Energiyaning saqlanish qonuniga ko‘ra eng yuqori nuqtadagi E_p boshlang‘ich kinetik energiyaga teng: E_p = ½mv₀² = 0,5 · 0,5 · 196 = 49 J.",
+          "1/2 koeffitsiyent unutilganda 98 J chiqadi.",
+          "0,5 · 14 = 7 kg·m/s — bu toshning boshlang‘ich impulsi, energiya emas.",
+          "h_max = 9,8 m balandlikni m = 0,5 o‘rniga 2 ga ko‘paytirib yuborilgan."
+        ]
+      },
+      "summary": [
+        "Kinetik energiya o‘zgarishi barcha kuchlar ishiga teng; konservativ tizimda E_k + E_p = const.",
+        "Ishqalanish bo‘lganda mexanik energiyaning kamayishi ajralgan issiqlik miqdori Q ga teng."
+      ],
+      "nextStepBridge": "Energiya skalyar saqlanish qonuni edi. Keyingi darsda to‘qnashuvlar, portlashlar va reaktiv parvozning kaliti bo‘lgan VEKTOR saqlanish qonuni — Impulsni o‘rganamiz!",
+      "provenance": [
+        "UZBMB Fizika fanidan Milliy sertifikat spetsifikatsiyasi (Mexanik ish, quvvat va energiya)",
+        "PhET Energy Skate Park Pedagogical Model"
+      ]
+    },
+    {
+      "id": "lesson_phys_02_05",
+      "title": "Impuls va uning saqlanish qonuni. Elastik va noelastik to‘qnashuvlar",
+      "description": "Jism impulsi p⃗ = mv⃗, kuch impulsi F⃗Δt = Δp⃗, yopiq tizimda impuls saqlanishi, reaktiv harakat va zarbalar.",
+      "estimatedMinutes": 17,
+      "prerequisites": [
+        "lesson_phys_02_04"
+      ],
+      "nextLessonId": "lesson_phys_02_06",
+      "priorKnowledge": [
+        "Nyutonning II va III qonunlari hamda vektorlarni proyeksiyalash",
+        "Kinetik energiya formulasi E_k = ½mv²"
+      ],
+      "objectives": [
+        "Kuch impulsi F⃗Δt = Δp⃗ yordamida zarba kuchini va impuls o‘zgarishini vektor ishoralari bilan hisoblaydi.",
+        "Impuls va kinetik energiya orasidagi E_k = p² / (2m) bog‘lanishni qo‘llaydi.",
+        "Elastik (ham p⃗, ham E_k saqlanadi) va noelastik (faqat p⃗ saqlanadi, ΔE_k → Q) to‘qnashuvlarni yechadi."
+      ],
+      "phenomenon": "Nega avtomobillarda xavfsizlik yostig‘i (airbag) o‘rnatiladi va balandlikdan sakragan gimnastikachi tizzasini bukib yumshoq matrasga tushadi? Axir ikkala holda ham odamning tezligi v dan 0 gacha — aynan bir xil Δp miqdorga o‘zgaradi-ku! Shuningdek, koinot vakuumida itariladigan havo yo‘q bo‘lsa, raketa qanday tezlashadi?",
+      "explanation": [
+        "Jism massasining uning tezlik vektoriga ko‘paytmasi **jism impulsi** deyiladi: $\\vec{p} = m\\vec{v}$ ($\\text{kg}\\cdot\\text{m/s}$). Nyutonning II qonunini $\\vec{F}\\Delta t = m\\vec{v}_2 - m\\vec{v}_1 = \\Delta\\vec{p}$ shaklida yozsak: bir xil $\\Delta p$ o‘zgarishda to‘xtash vaqti $\\Delta t$ ni xavfsizlik yostig‘i yordamida $10$ marta uzaytirsak, odamga ta’sir etadigan zarba kuchi $F = \\Delta p / \\Delta t$ aynan $10$ marta kamayadi!",
+        "Tashqi kuchlar ta’sir etmaydigan (yoki o‘zaro muvozanatlashgan) yopiq tizimda ichki kuchlar Nyutonning III qonuniga ko‘ra juft va qarama-qarshi bo‘lgani uchun **to‘la vektor impuls o‘zgarmas saqlanadi**: $m_1\\vec{v}_{10} + m_2\\vec{v}_{20} = m_1\\vec{v}_1 + m_2\\vec{v}_2$. Raketa orqaga yuqori tezlikda yonilg‘i gazini otsagina ($-m_g v_g$), impuls saqlanishi tufayli o‘zi oldinga intiladi — bunga tashqi havo umuman kerak emas!",
+        "To‘qnashuvlar ikki chegaraviy turga bo‘linadi: **mutlaqo elastik** to‘qnashuvda (po‘lat yoki bilyard sharlari) ham impuls, ham mexanik kinetik energiya saqlanadi. **Mutlaqo noelastik** to‘qnashuvda (plastilin sharlar, vagonlar ulanishi) jismlar birlashib yagona $\\vec{u} = \\frac{m_1\\vec{v}_1 + m_2\\vec{v}_2}{m_1 + m_2}$ tezlik bilan harakatlanadi: bunda impuls $100\\%$ saqlanadi, ammo kinetik energiyaning bir qismi muqarrar ravishda deformatsiya va issiqlikka aylanadi!"
+      ],
+      "lawOriginAndLimits": "Impulsning saqlanish qonuni fazoning bir jinsliligidan kelib chiqadi va mikrodunyodan (foton va yadro to‘qnashuvlari) kosmik galaktikalargacha mutlaq kuchga ega! Qisqa zarba va portlash masalalarida tashqi ishqalanish yoki og‘irlik kuchiga qaraganda qisqa muddatli ichki zarba kuchi minglab marta katta bo‘lgani uchun zarba lahzasi mobaynida impuls saqlanishini qo‘llash mumkin.",
+      "terms": [
+        {
+          "term": "Jism impulsi",
+          "symbol": "p⃗ = mv⃗",
+          "siUnit": "kg·m/s",
+          "meaning": "Tezlik yo‘nalishida yo‘nalgan va m·v ga teng bo‘lgan harakat miqdori vektori.",
+          "en": "Linear momentum",
+          "ru": "Импульс тела"
+        },
+        {
+          "term": "Kuch impulsi",
+          "symbol": "F⃗·Δt",
+          "siUnit": "N·s = kg·m/s",
+          "meaning": "Kuch va uning ta’sir vaqti ko‘paytmasi; jism impulsi o‘zgarishiga teng.",
+          "en": "Impulse of force",
+          "ru": "Импульс силы"
+        },
+        {
+          "term": "Mutlaqo noelastik to‘qnashuv",
+          "symbol": "v⃗₁' = v⃗₂' = u⃗",
+          "siUnit": "m/s",
+          "meaning": "To‘qnashuvdan so‘ng jismlar yopishib bir butun bo‘lib ketadigan zarba.",
+          "en": "Perfectly inelastic collision",
+          "ru": "Абсолютно неупругий удар"
+        }
+      ],
+      "formula": {
+        "latex": "\\vec{F}\\Delta t = \\Delta\\vec{p}, \\qquad m_1\\vec{v}_{10} + m_2\\vec{v}_{20} = m_1\\vec{v}_1 + m_2\\vec{v}_2, \\qquad E_k = \\frac{p^2}{2m}",
+        "description": "Kuch impulsi, impulsning saqlanish qonuni va kinetik energiya-impuls bog‘lanishi.",
+        "variables": [
+          {
+            "symbol": "Δp_x = m(v_2x − v_1x)",
+            "meaning": "Devor bilan elastik qaytishda v_2x = −v₀ bo‘lgani uchun |Δp| = 2mv₀ (0 EMAS!)"
+          },
+          {
+            "symbol": "u_x = (m₁v_1x + m₂v_2x)/(m₁ + m₂)",
+            "meaning": "Mutlaqo noelastik to‘qnashuvdan keyingi umumiy tezlik proyeksiyasi"
+          },
+          {
+            "symbol": "Q = E_k0 − E_k1",
+            "meaning": "Noelastik to‘qnashuvda ajralgan issiqlik energiyasi"
+          }
+        ]
+      },
+      "workedExamples": [
+        {
+          "title": "1-masala (Standart): Devordan qaytishda impuls o‘zgarishi va zarba kuchi",
+          "problem": "Massasi 0,4 kg bo‘lgan koptok devorga tik yo‘nalishda 15 m/s tezlik bilan urilib, 0,05 s ichida qarama-qarshi tomonga 10 m/s tezlik bilan qaytdi. O‘rtacha zarba kuchini toping.",
+          "given": "m = 0,4 kg; v_1x = +15 m/s; v_2x = −10 m/s; Δt = 0,05 s",
+          "formulaLatex": "|\\Delta p_x| = m|v_{2x} - v_{1x}|, \\qquad F = \\frac{|\\Delta p_x|}{\\Delta t}",
+          "solutionSteps": [
+            "OX o‘qini devorga qarab yo‘naltiramiz: v_1x = +15 m/s, qaytgach v_2x = −10 m/s.",
+            "Impuls o‘zgarishi: Δp_x = 0,4 × (−10 − 15) = −10 kg·m/s (moduli 10 kg·m/s).",
+            "O‘rtacha kuch: F = 10 / 0,05 = 200 N."
+          ],
+          "answer": "|Δp| = 10 kg·m/s; F = 200 N"
+        },
+        {
+          "title": "2-masala (Milliy sertifikat): Noelastik to‘qnashuvda issiqlik ajralishi",
+          "problem": "Silliq relsda 6 m/s tezlik bilan borayotgan 2 kg aravacha tinch turgan 4 kg aravachaga borib urilib ulanib qoldi. Keyingi tezlik va yo‘qotilgan kinetik energiyani toping.",
+          "given": "m₁ = 2 kg, v₁ = 6 m/s; m₂ = 4 kg, v₂ = 0",
+          "formulaLatex": "u = \\frac{m_1 v_1}{m_1 + m_2}, \\qquad Q = \\frac{m_1 v_1^2}{2} - \\frac{(m_1 + m_2)u^2}{2}",
+          "solutionSteps": [
+            "Impuls saqlanishidan: u = (2 × 6) / (2 + 4) = 12 / 6 = 2 m/s.",
+            "Oldingi kinetik energiya: E_k0 = 0,5 × 2 × 36 = 36 J.",
+            "Keyingi kinetik energiya: E_k1 = 0,5 × 6 × 2² = 12 J.",
+            "Issiqlikka aylangan energiya: Q = 36 − 12 = 24 J."
+          ],
+          "answer": "u = 2 m/s; Q = 24 J"
+        }
+      ],
+      "visual": {
+        "kind": "mechanics",
+        "simKind": "momentum_collisions",
+        "title": "Ikki aravacha to‘qnashuvida vektor impulsning saqlanishi",
+        "caption": "Elastiklik koeffitsiyenti e har qanday (0 dan 1 gacha) o‘zgartirilganda ham to‘qnashuvdan oldingi p₀ va keyingi p₁ impulslar tengligi buzilmaydi.",
+        "altText": "Havo relsida ikki aravachaning qarama-qarshi yaqinlashishi va to‘qnashuvdan keyingi tezliklari",
+        "callouts": [
+          {
+            "symbol": "p₀ = p₁",
+            "label": "Yopiq tizim to‘la impulsining qat’iy saqlanishi",
+            "valueHint": "kg·m/s"
+          },
+          {
+            "symbol": "e = 1",
+            "label": "Elastik to‘qnashuv: ΔE_k = 0",
+            "valueHint": "Energiya yo‘qolmaydi"
+          },
+          {
+            "symbol": "e = 0",
+            "label": "Noelastik to‘qnashuv: aravachalar yopishadi",
+            "valueHint": "ΔE_k maksimal"
+          }
+        ]
+      },
+      "lab": {
+        "simKind": "momentum_collisions",
+        "title": "1D To‘qnashuvlar (elastik va noelastik zarba) laboratoriyasi",
+        "goal": "m₁, m₂ massalarni va e elastiklik darajasini (0..1) boshqarib, impuls har doim saqlanishini, kinetik energiya esa faqat e = 1 da to‘liq saqlanishini isbotlang.",
+        "formulaLatex": "m_1 v_{10} + m_2 v_{20} = m_1 v_1' + m_2 v_2'",
+        "predictionPrompt": "Massalari teng (m₁ = m₂ = 4 kg) ikki aravacha v₁₀ = +6 m/s va v₂₀ = −2 m/s bilan mutlaqo elastik (e = 1) markaziy to‘qnashsa, ularning keyingi tezliklari qanday bo‘ladi?",
+        "predictionOptions": [
+          "Ular tezliklarini almashadi: v₁' = −2 m/s va v₂' = +6 m/s!",
+          "Ikkalasi ham to‘xtab qoladi (0 m/s)",
+          "Ikkalasi birga +2 m/s tezlik bilan ketadi",
+          "Ikkalasi ham +4 m/s tezlik oladi"
+        ],
+        "correctPredictionIndex": 0,
+        "predictionExplanation": "Teng massali jismlarning markaziy elastik zarbasida ular o‘z tezliklarini aynan almashadi! Noelastik (e = 0) bo‘lgandagina ikkalasi birga +2 m/s bilan ketardi.",
+        "instructions": [
+          "m₁ = 4 kg, m₂ = 4 kg va e = 1 qo‘yib tezliklar almashinuvini jadvalga yozing.",
+          "Endi e = 0 (noelastik) ga tushirib, p₀ = p₁ = 16 kg·m/s saqlanib qolgan holda ΔE_k yo‘qotish paydo bo‘lishini solishtiring."
+        ],
+        "conclusion": "To‘qnashuvning elastik yoki noelastikligidan qat’i nazar yopiq tizimda impuls saqlanadi; mexanik energiya esa faqat e = 1 da saqlanadi.",
+        "safetyLevel": "safe_home",
+        "safetyNote": "Tangalar yoki bilyard sharchalari bilan to‘qnashuv sinovini silliq stol ustida bajaring, shisha buyumlarga zarba tegmasin."
+      },
+      "graphAnalysis": "ΔE_k(e) grafigi e = 0 (mutlaqo noelastik zarba) nuqtada maksimal energiya yo‘qotishni ko‘rsatadi va e → 1 ga borgan sari parabolik ravishda ΔE_k = 0 gacha tushadi.",
+      "practicalActivity": {
+        "title": "Tangalar qatori («Nyuton beshigi» effekti) tajribasi",
+        "goal": "Teng massali elastik to‘qnashuvda impuls va energiya uzatilishini kuzatish.",
+        "safetyLevel": "safe_home",
+        "safetyRules": [
+          "Silliq stol sirtini tirnamaslik uchun toza bir xil tangalardan foydalaning."
+        ],
+        "measuredQuantities": [
+          "Qatorga urilgan tangalar soni n₁",
+          "Narigi chetdan ajralib chiqqan tangalar soni n₂"
+        ],
+        "steps": [
+          "Stol ustiga 4 ta bir xil tangani bir chiziqda jips qilib tekkizib qo‘ying.",
+          "5-chi bir xil tangani qator uchiga to‘g‘ri chiziq bo‘ylab chertib yuboring; keyin 2 ta tangani baravar yuborib ko‘ring."
+        ],
+        "expectedOutcome": "1 ta tanga urilsa narigi uchidan 1 ta, 2 ta urilsa 2 ta tanga uchib chiqadi — bu ham impuls, ham kinetik energiya baravar saqlanishining yagona yechimidir!"
+      },
+      "commonMistakes": [
+        "Impuls tenglamasini yozishda qarama-qarshi harakatlanayotgan ikkinchi jism tezligi oldiga MINUS ishora qo‘yishni unutish!",
+        "Devordan bir xil v tezlikda qaytgan koptokning impuls o‘zgarishini m(v − v) = 0 deb yozish — yo‘nalish teskariga o‘zgargani uchun |Δp⃗| = 2mv!",
+        "Mutlaqo noelastik to‘qnashuvda «mexanik energiya saqlanadi» deb m₁v₁²/2 = (m₁+m₂)u²/2 yozib yuborish — noelastik zarbada faqat IMPULS saqlanadi!"
+      ],
+      "flashcards": [
+        {
+          "id": "fc_phys_02_05_01",
+          "front": "Jism devorga tik v₀ tezlik bilan urilib, xuddi shunday v₀ tezlik bilan elastik qaytsa, impuls o‘zgarishi |Δp⃗| nimaga teng?",
+          "backUz": "|Δp⃗| = 2·m·v₀! (Qiya α burchak ostida, normalga nisbatan α bo‘lsa |Δp⃗| = 2mv₀ cos α).",
+          "backRu": "|Δp⃗| = 2·m·v₀! (При упругом отражении под углом α к нормали: |Δp⃗| = 2mv₀ cos α).",
+          "example": "Noelastik yopishib qolsa |Δp| = mv₀, elastik qaytsa 2 marta katta zarba beradi: 2mv₀!",
+          "exampleUz": "Suv parragi va shamol tegirmonlarida qaytaruvchi kurakchalar shu sababli 2 marta samarali.",
+          "exampleRu": "Поэтому изогнутые лопасти турбин дают вдвое большую отдачу."
+        },
+        {
+          "id": "fc_phys_02_05_02",
+          "front": "Kinetik energiya E_k ni impuls p va massa m orqali qanday yozamiz?",
+          "backUz": "E_k = p² / (2m), va aksincha p = √(2 · m · E_k).",
+          "backRu": "E_k = p² / (2m), откуда p = √(2 · m · E_k).",
+          "example": "Miltiq va o‘q otilganda impulslari teng (p_m = p_o‘q), lekin m_o‘q kichik bo‘lgani uchun o‘qning kinetik energiyasi ming marta katta!",
+          "exampleUz": "Yadro parchalanishida ham kichik bo‘lak katta kinetik energiya oladi.",
+          "exampleRu": "При распаде ядра более лёгкий осколок уносит бо́льшую кинетическую энергию."
+        },
+        {
+          "id": "fc_phys_02_05_03",
+          "front": "Mutlaqo noelastik markaziy to‘qnashuvda qaysi kattalik saqlanadi va qaysi biri kamayadi?",
+          "backUz": "To‘la impuls p⃗ saqlanadi, mexanik kinetik energiya E_k esa kamayadi (bir qismi Q issiqlikka o‘tadi).",
+          "backRu": "Полный импульс системы сохраняется, а механическая энергия частично переходит во внутреннюю (теплоту).",
+          "example": "Qarama-qarshi teng impulsli (p₁ = −p₂) ikki plastilin sharcha to‘qnashsa to‘liq to‘xtaydi (u = 0) va 100% E_k issiqlikka aylanadi.",
+          "exampleUz": "Elastik zarbada esa ham p⃗, ham E_k saqlanadi.",
+          "exampleRu": "При абсолютно упругом ударе сохраняются и импульс, и кинетическая энергия."
+        }
+      ],
+      "quiz": [
+        {
+          "id": "q_phys_02_05_01",
+          "tier": "beginner",
+          "difficulty": "easy",
+          "prompt": "Tashqi kuchlar ta’sir etmaydigan yopiq mexanik tizimdagi jismlar o‘zaro har qanday (elastik yoki noelastik) to‘qnashganda qaysi kattalik har doim o‘zgarmas saqlanadi?",
+          "options": [
+            "Tizim barcha jismlarining vektor impulslari yig‘indisi",
+            "Har bir alohida jismning tezligi",
+            "Tizimning jami mexanik kinetik energiyasi",
+            "Jismlarning impulslari modullarining oddiy arifmetik yig‘indisi"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Yopiq tizimda ichki kuchlar juft va qarama-qarshi bo‘lgani sababli to‘la vektor impuls har qanday to‘qnashuvda qat’iy saqlanadi.",
+            "To‘qnashuvda har bir jismning tezligi o‘zgaradi.",
+            "Mexanik kinetik energiya faqat mutlaqo elastik to‘qnashuvdagina saqlanadi.",
+            "Impuls vektor kattalik — ishoralarni hisobga olmasdan modullarni qo‘shish saqlanmaydi."
+          ]
+        },
+        {
+          "id": "q_phys_02_05_02",
+          "tier": "intermediate",
+          "difficulty": "medium",
+          "prompt": "Massasi 0,2 kg bo‘lgan tennis to‘pi raketkaga gorizontal 15 m/s tezlik bilan kelib urildi va teskari yo‘nalishda 20 m/s tezlik bilan qaytdi. To‘p impulsi o‘zgarishining modulini toping.",
+          "options": [
+            "7 kg·m/s",
+            "1 kg·m/s",
+            "3 kg·m/s",
+            "4 kg·m/s"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Yo‘nalish teskariga o‘zgargani uchun |Δp| = m · (20 − (−15)) = 0,2 · 35 = 7 kg·m/s.",
+            "Tezliklar yo‘nalishi qarama-qarshi ekanini inobatga olmay 0,2 · (20 − 15) hisoblanganda 1 chiqadi.",
+            "3 kg·m/s faqat kelishdagi dastlabki impuls moduli.",
+            "4 kg·m/s faqat qaytishdagi keyingi impuls moduli."
+          ]
+        },
+        {
+          "id": "q_phys_02_05_03",
+          "tier": "advanced",
+          "difficulty": "medium",
+          "prompt": "Ko‘lda tinch turgan 150 kg massali qayiqdan massasi 50 kg bo‘lgan bola qirg‘oq tomonga suvga nisbatan gorizontal 3 m/s tezlik bilan sakradi. Qayiq qanday tezlik oladi?",
+          "options": [
+            "1 m/s",
+            "3 m/s",
+            "0,75 m/s",
+            "1,5 m/s"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Dastlabki impuls 0: m_bola · v_bola − M_qayiq · u = 0 ⇒ u = (50 · 3) / 150 = 1 m/s.",
+            "Qayiq massasi bolanikidan 3 marta katta bo‘lgani uchun 3 marta kichik tezlik oladi.",
+            "150 o‘rniga umumiy massa (50 + 150 = 200 kg) ga bo‘linganda 0,75 chiqadi; bola sakrab ajralgach qayiq yolg‘iz harakatlanadi.",
+            "150 o‘rniga 100 kg olinganda 1,5 m/s hosil bo‘ladi."
+          ]
+        },
+        {
+          "id": "q_phys_02_05_04",
+          "tier": "national_certificate",
+          "difficulty": "hard",
+          "prompt": "Silliq gorizontal sirtda 6 m/s tezlik bilan borayotgan 3 kg plastilin sharcha unga qarama-qarshi 2 m/s tezlik bilan kelayotgan 1 kg plastilin sharchaga urilib yopishib qoldi. Yopishgan sharchalarning keyingi tezligini toping.",
+          "options": [
+            "4 m/s",
+            "5 m/s",
+            "2 m/s",
+            "8 m/s"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Qarama-qarshi ishorani hisobga olamiz: u = (3 · 6 − 1 · 2) / (3 + 1) = (18 − 2) / 4 = 16 / 4 = 4 m/s.",
+            "Qarama-qarshi impulsni ayirish o‘rniga qo‘shib (18 + 2)/4 = 5 m/s chiqarilgan.",
+            "(6 + 2)/4 = 2 m/s yozish massalarni ko‘paytirmaslikdan kelib chiqadi.",
+            "Yig‘indi massaga (4 kg) bo‘lish o‘rniga ayirma (2 kg) ga bo‘lingan."
+          ]
+        },
+        {
+          "id": "q_phys_02_05_05",
+          "tier": "aplus_challenge",
+          "difficulty": "hard",
+          "prompt": "Silliq sirtda 4 m/s tezlik bilan harakatlanayotgan 2 kg aravacha tinch turgan xuddi shunday 2 kg aravachaga urilib mutlaqo noelastik ulandi. To‘qnashuv vaqtida issiqlikka aylangan mexanik energiyani toping.",
+          "options": [
+            "8 J",
+            "16 J",
+            "4 J",
+            "0 J"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Impuls saqlanishidan keyingi tezlik u = (2·4)/(2+2) = 2 m/s. E_k0 = ½·2·4² = 16 J; E_k1 = ½·4·2² = 8 J. Ajralgan issiqlik Q = 16 − 8 = 8 J.",
+            "16 J to‘qnashuvdan oldingi to‘liq kinetik energiya; aravachalar harakatda davom etgani uchun hammasi issiqlikka o‘tmaydi.",
+            "Keyingi yig‘indi massani 4 kg o‘rniga 2 kg deb hisoblanganda 4 J farq chiqadi.",
+            "Noelastik to‘qnashuvda kinetik energiya yo‘qotilishi hech qachon 0 bo‘lmaydi."
+          ]
+        }
+      ],
+      "reinforcement": {
+        "id": "q_phys_02_05_reinf",
+        "tier": "intermediate",
+        "difficulty": "medium",
+        "prompt": "Impulsining moduli 12 kg·m/s va massasi 4 kg bo‘lgan jismning kinetik energiyasini toping.",
+        "options": [
+          "18 J",
+          "36 J",
+          "24 J",
+          "9 J"
+        ],
+        "correctIndex": 0,
+        "explanations": [
+          "E_k = p² / (2m) = 12² / (2 · 4) = 144 / 8 = 18 J.",
+          "Maxrajdagi 2 koeffitsiyent qoldirib ketilsa 144 / 4 = 36 J chiqadi.",
+          "12 va 2 ni ko‘paytirish formulaga mos emas.",
+          "144 ni 16 ga bo‘lib yuborilgan."
+        ]
+      },
+      "summary": [
+        "Yopiq tizimda vektor impuls barcha to‘qnashuvlarda saqlanadi: ∑m_i v⃗_i = const.",
+        "Kuch impulsi F⃗Δt = Δp⃗ bo‘yicha to‘qnashuv vaqtini uzaytirish zarba kuchini kamaytiradi."
+      ],
+      "nextStepBridge": "Mexanika modulining yakuniy darsida aylanma harakat, kosmik gravitatsiya hamda Paskal, Arximed va Bernulli suyuqlik qonunlarini birlashtiramiz!",
+      "provenance": [
+        "UZBMB Fizika fanidan Milliy sertifikat spetsifikatsiyasi (Impuls va saqlanish qonunlari)",
+        "OpenStax University Physics Volume 1, Chapter 9: Linear Momentum and Collisions (CC BY 4.0)"
+      ]
+    },
+    {
+      "id": "lesson_phys_02_06",
+      "title": "Aylanma harakat va Statika: kuch momenti, muvozanat shartlari, richag va bloklar",
+      "description": "Burchak tezlik, markazga intilma tezlanish, kuch yelkasi va kuch momenti, qattiq jism muvozanatining ikki sharti, og‘irlik markazi hamda oddiy mexanizmlar (richag, qo‘zg‘almas va qo‘zg‘aluvchan bloklar).",
+      "estimatedMinutes": 18,
+      "prerequisites": [
+        "lesson_phys_02_05"
+      ],
+      "nextLessonId": "lesson_phys_02_07",
+      "priorKnowledge": [
+        "Trigonometriya sin α, cos α va vektor proyeksiyalari (lesson_phys_01_03, 01_04)",
+        "Nyuton qonunlari va mexanik ish A = F·s (lesson_phys_02_03, 02_04)"
+      ],
+      "objectives": [
+        "Tekis aylanma harakatda davr T, chastota ν, burchak tezlik ω = 2πν, chiziqli tezlik v = ωR va markazga intilma tezlanish a_n = v²/R = ω²R ni bog‘laydi.",
+        "Kuch momenti M = F·d = F·l·sinα va qattiq jism statik muvozanatining ikki shartini (∑F⃗ = 0 va ∑M = 0) to‘sin hamda richag masalalariga qo‘llaydi.",
+        "Qo‘zg‘almas va qo‘zg‘aluvchan bloklar, polispast hamda mexanikaning oltin qoidasi va FIK η = A_f / A_u ni hisoblaydi."
+      ],
+      "phenomenon": "Nima uchun eshik tutqichi har doim oshiq-moshiqdan eng uzoq chetga o‘rnatiladi — eshikni oshiq-moshiq yonidan itarib ochishga urinib ko‘rganmisiz? Yoki Arximed «Menga tayanch nuqtasini bering, Yerni ham joyidan qo‘zg‘ataman!» deganda qaysi fizik qonunga tayangan va qurilish kranidagi qo‘zg‘aluvchan blok og‘ir beton plitani qanday qilib ikki barobar kam kuch bilan ko‘taradi?",
+      "explanation": [
+        "**1. Aylana bo‘ylab tekis harakat:** Jism $R$ radiusli aylana bo‘ylab tekis aylanganda bir marta to‘liq aylanish vaqti **davr** $T$ ($\\text{s}$), vaqt birligidagi aylanishlar soni **chastota** $\\nu = 1/T$ ($\\text{Hz} = \\text{s}^{-1}$), burilish burchagining vaqtga nisbati esa **burchak tezlik** $\\omega = \\frac{\\Delta\\varphi}{\\Delta t} = \\frac{2\\pi}{T} = 2\\pi\\nu$ ($\\text{rad/s}$) deyiladi. Aylanish o‘qidan $R$ uzoqlikdagi nuqtaning chiziqli tezligi urinma bo‘ylab yo‘nalgan: $v = \\omega R$. Tezlik moduli o‘zgarmasa ham yo‘nalishi tinimsiz burilgani sababli jism har doim markazga yo‘nalgan **markazga intilma (normal) tezlanish**ga ega: $a_n = \\frac{v^2}{R} = \\omega^2 R$, uni hosil qiluvchi natijaviy kuch esa $F_n = m a_n = \\frac{mv^2}{R}$. Bitta qattiq diskdagi barcha nuqtalarda $\\omega$ bir xil, tasma yoki tishli uzatma bilan bog‘langan ikki g‘ildirak gardishlarida esa chiziqli tezlik bir xil ($v_1 = v_2 \\implies \\omega_1 R_1 = \\omega_2 R_2$)!",
+        "**2. Statika va Kuch momenti:** Kuchning jismni aylantirish ta’sirini kuchning o‘zi emas, **kuch momenti** $M$ belgilaydi: $M = F \\cdot d = F l \\sin\\alpha$ (SI birligi: $\\text{N}\\cdot\\text{m}$; joul deb yozilmaydi, chunki bu skalyar energiya emas, aylanish momenti!). Bu yerda **kuch yelkasi** $d = l\\sin\\alpha$ — aylanish o‘qidan kuch ta’sir chizig‘iga tushirilgan **eng qisqa perpendikulyar** masofadir! Qattiq jism to‘liq muvozanatda turishi uchun bir vaqtda **ikki shart** bajarilishi shart: 1) Barcha tashqi kuchlarning vektor yig‘indisi nolga teng ($\\sum \\vec{F}_i = 0$ — jism ilgarilanma siljimaydi); 2) Ixtiyoriy aylanish o‘qiga nisbatan soat miliga teskari aylantiruvchi momentlar yig‘indisi soat mili bo‘ylab aylantiruvchi momentlar yig‘indisiga teng ($\\sum M_{\\text{chap}} = \\sum M_{\\text{o‘ng}}$ — **momentlar qoidasi**!).",
+        "**3. Oddiy mexanizmlar va Oltin qoida:** Richagda $\\frac{F_1}{F_2} = \\frac{d_2}{d_1}$ — uzun yelkaga kichik kuch qo‘yib katta yukni ko‘taramiz. **Qo‘zg‘almas blok** teng yelkali richag ($d_1 = d_2 = R$) bo‘lgani uchun kuchdan yutuq bermaydi ($F = mg$), faqat kuch yo‘nalishini qulay tomonga o‘zgartiradi. **Qo‘zg‘aluvchan blok**da esa aylanish o‘qi ipning qo‘zg‘almas shoxobchasida joylashib, yuk yelkasi $R$, tortuvchi kuch yelkasi diametr $2R$ bo‘lgani uchun **kuchdan 2 marta yutuq** beradi ($F = \\frac{mg + m_{\\text{blok}}g}{2}$), biroq yukni $h$ balandlikka ko‘tarish uchun ipning bo‘sh uchini $s = 2h$ masofaga tortish kerak! **Mexanikaning oltin qoidasi:** ideal mexanizm kuchdan necha marta yutuq bersa, masofadan xuddi shuncha marta yutqazadi — **ishdan hech qachon yutuq bermaydi** ($A_1 = A_2$). Real mexanizmda ishqalanish va blok og‘irligi tufayli FIK $\\eta = \\frac{A_{\\text{foydali}}}{A_{\\text{umumiy}}} \\cdot 100\\% = \\frac{mgh}{F \\cdot s} \\cdot 100\\% < 100\\%$."
+      ],
+      "lawOriginAndLimits": "Richag muvozanati qonunini miloddan avvalgi III asrda Arximed geometrik simmetriya orqali isbotlagan; umumiy momentlar nazariyasini Varinyon va Eyler rivojlantirgan. Statika tenglamalari ($\\sum \\vec{F} = 0,\\; \\sum M = 0$) faqat **deformatsiyalanmaydigan mutlaq qattiq jism** modelida va inersial sanoq sistemalarida to‘liq yetarli bo‘ladi.",
+      "terms": [
+        {
+          "term": "Burchak tezlik",
+          "symbol": "ω = 2π/T = 2πν",
+          "siUnit": "rad/s",
+          "meaning": "Jism radius-vektorining vaqt birligida burilish burchagi.",
+          "en": "Angular velocity",
+          "ru": "Угловая скорость"
+        },
+        {
+          "term": "Markazga intilma tezlanish",
+          "symbol": "a_n = v²/R = ω²R",
+          "siUnit": "m/s²",
+          "meaning": "Egri chiziqli harakatda tezlik yo‘nalishi o‘zgarish tezligini ifodalovchi va markazga yo‘nalgan tezlanish.",
+          "en": "Centripetal acceleration",
+          "ru": "Центростремительное ускорение"
+        },
+        {
+          "term": "Kuch yelkasi va kuch momenti",
+          "symbol": "d = l·sinα ; M = F·d",
+          "siUnit": "m ; N·m",
+          "meaning": "Aylanish o‘qidan kuch ta’sir chizig‘igacha perpendikulyar masofa va uning kuchga ko‘paytmasi.",
+          "en": "Lever arm and torque",
+          "ru": "Плечо силы и момент силы"
+        },
+        {
+          "term": "Qo‘zg‘aluvchan blok",
+          "symbol": "F = mg / 2 ; s = 2h",
+          "siUnit": "N, m",
+          "meaning": "Yuk bilan birga ko‘tariladigan, ideal holda kuchdan 2 marta yutuq beruvchi g‘altakli oddiy mexanizm.",
+          "en": "Movable pulley",
+          "ru": "Подвижный блок"
+        }
+      ],
+      "formula": {
+        "latex": "v = \\omega R, \\quad a_n = \\frac{v^2}{R} = \\omega^2 R, \\quad M = F d = F l \\sin\\alpha, \\quad F_1 d_1 = F_2 d_2, \\quad \\eta = \\frac{mgh}{F \\cdot s}\\cdot 100\\%",
+        "description": "Aylanma harakat kinematikasi, kuch momenti, richag muvozanati va oddiy mexanizmlar FIKi.",
+        "variables": [
+          {
+            "symbol": "d = l·sin α",
+            "meaning": "Kuch yelkasi — kuch qo‘yilgan nuqtagacha masofa EMAS, kuch chizig‘igacha tushirilgan TIK masofa!"
+          },
+          {
+            "symbol": "∑F⃗ = 0 va ∑M = 0",
+            "meaning": "Qattiq jism statik muvozanatining ikki zaruriy va yetarli sharti"
+          },
+          {
+            "symbol": "K = F_yuk / F_tort",
+            "meaning": "Oddiy mexanizmning kuchdan beradigan yutug‘i (bitta ideal qo‘zg‘aluvchan blokda K = 2)"
+          }
+        ]
+      },
+      "workedExamples": [
+        {
+          "title": "1-masala (Standart): Aylanayotgan g‘ildirak burchak tezligi va markazga intilma tezlanishi",
+          "problem": "Radiusi R = 0,5 m bo‘lgan velosiped g‘ildiragi t = 1 daqiqada N = 120 marta tekis aylandi (π ≈ 3 deb oling). Aylanish chastotasi ν, burchak tezlik ω, gardish chiziqli tezligi v va markazga intilma tezlanish a_n ni toping.",
+          "given": "R = 0,5 m; t = 60 s; N = 120; π ≈ 3",
+          "formulaLatex": "\\nu = \\frac{N}{t}, \\quad \\omega = 2\\pi\\nu, \\quad v = \\omega R, \\quad a_n = \\frac{v^2}{R}",
+          "solutionSteps": [
+            "Aylanish chastotasi: ν = 120 / 60 s = 2 Hz.",
+            "Burchak tezlik: ω = 2 · 3 · 2 = 12 rad/s; chiziqli tezlik: v = 12 · 0,5 = 6 m/s.",
+            "Markazga intilma tezlanish: a_n = 6² / 0,5 = 36 / 0,5 = 72 m/s²."
+          ],
+          "answer": "ν = 2 Hz; ω = 12 rad/s; v = 6 m/s; a_n = 72 m/s²"
+        },
+        {
+          "title": "2-masala (Milliy sertifikat): O‘z massasiga ega bo‘lgan bir jinsli xodaning muvozanati",
+          "problem": "Uzunligi L = 3 m va massasi m_x = 4 kg bo‘lgan bir jinsli xoda chap uchidan x = 1 m masofadagi tayanch ustiga gorizontal qo‘yilgan. Xoda muvozanatda turishi uchun uning chap uchiga qanday m₁ massali yuk osish kerak va tayanchning reaksiya kuchi N nimaga teng? (g = 10 m/s²)",
+          "given": "L = 3 m; m_x = 4 kg; d₁ = 1 m; g = 10 m/s²",
+          "formulaLatex": "m_1 g d_1 = m_x g d_x, \\qquad N = (m_1 + m_x)g",
+          "solutionSteps": [
+            "Bir jinsli xodaning og‘irlik markazi uning qoq o‘rtasida (chap uchidan L/2 = 1,5 m da) joylashgan. Demak tayanchdan o‘ngga xoda og‘irligining yelkasi d_x = 1,5 − 1,0 = 0,5 m!",
+            "Tayanch nuqtasiga nisbatan momentlar qoidasi: m₁·g · 1,0 = 4·g · 0,5 ⇒ m₁ = 2 kg.",
+            "Vertikal kuchlar muvozanatidan tayanch reaksiyasi: N = (2 + 4) · 10 = 60 N."
+          ],
+          "answer": "m₁ = 2 kg; N = 60 N"
+        }
+      ],
+      "visual": {
+        "kind": "mechanics",
+        "simKind": "rotational_statics",
+        "title": "Ikki yelkali richagda kuch momentlari muvozanati (M₁ = M₂) va tayanch reaksiyasi",
+        "caption": "Aylanish o‘qidan o‘tuvchi N tayanch reaksiyasining yelkasi d = 0 bo‘lgani uchun uning momenti nolga teng; muvozanatni chap M₁ = F₁d₁ va o‘ng M₂ = F₂d₂ momentlar tengligi hal qiladi.",
+        "altText": "Tayanch ustidagi gorizontal richag, chap m₁ yuk d₁ masofada, o‘ng m₂ yuk d₂ masofada va yuqoriga N reaksiya kuchi",
+        "callouts": [
+          {
+            "symbol": "M₁ = F₁ · d₁",
+            "label": "Soat miliga teskari aylantiruvchi moment",
+            "valueHint": "N·m birligida"
+          },
+          {
+            "symbol": "M₂ = F₂ · d₂",
+            "label": "Soat mili bo‘ylab aylantiruvchi moment",
+            "valueHint": "M₁ = M₂ da α_og‘ish = 0°"
+          },
+          {
+            "symbol": "N = F₁ + F₂",
+            "label": "Tayanchga tushadigan umumiy bosim va reaksiya",
+            "valueHint": "∑F_y = 0 birinchi muvozanat sharti"
+          }
+        ]
+      },
+      "lab": {
+        "simKind": "rotational_statics",
+        "title": "Kuch momentlari va richag statik muvozanati virtual laboratoriyasi",
+        "goal": "Chap yuk massasi m₁, chap yelka d₁ va o‘ng yelka d₂ (m₂ = 4 kg) ni o‘zgartirib, M₁ = M₂ gorizontal muvozanat shartini tekshiring.",
+        "formulaLatex": "M_1 = m_1 g d_1, \\qquad M_2 = m_2 g d_2, \\qquad d_{2,\\text{muv}} = \\frac{m_1}{m_2}d_1",
+        "predictionPrompt": "Chap tomonda d₁ = 0,6 m masofada m₁ = 8 kg yuk osilgan bo‘lsa (g = 10 m/s²), o‘ng tomondagi m₂ = 4 kg yukni tayanchdan qanday d₂ masofaga qo‘yganda richag gorizontal muvozanatga keladi?",
+        "predictionOptions": [
+          "d₂ = 1,2 m masofaga (yuk 2 marta yengil bo‘lgani uchun yelkasi 2 marta uzun bo‘lishi shart)",
+          "d₂ = 0,3 m masofaga",
+          "d₂ = 0,6 m masofaga",
+          "d₂ = 2,4 m masofaga"
+        ],
+        "correctPredictionIndex": 0,
+        "predictionExplanation": "M₁ = 80 N · 0,6 m = 48 N·m. M₂ = 40 N · d₂ = 48 N·m bo‘lishi uchun d₂ = 48 / 40 = 1,2 m bo‘lishi kerak!",
+        "instructions": [
+          "m₁ = 8 kg va d₁ = 0,6 m ni o‘rnatib, d₂ ni sekin surib M₁ = M₂ = 48 N·m bo‘lgan muvozanat nuqtasini toping va o‘lchovni yozing.",
+          "m₁ = 10 kg, d₁ = 0,8 m ga o‘zgartirib, yangi muvozanat yelkasini oldindan hisoblang va stendda tasdiqlang."
+        ],
+        "conclusion": "Richagda kichik kuch bilan katta og‘irlikni muvozanatlash uchun kuch yelkasi og‘irlik nisbati marta uzun olinishi zarur (F₁/F₂ = d₂/d₁).",
+        "safetyLevel": "safe_home",
+        "safetyNote": "Uyda chizg‘ich va tangalar bilan richag tajribasini o‘tkazganda og‘ir buyumlarni stol chetida muvozanatsiz qoldirmang."
+      },
+      "graphAnalysis": "M₂(d₂) = F₂·d₂ grafigi koordinata boshidan chiquvchi to‘g‘ri chiziq bo‘lib, uning qiyaligi o‘ng tomondagi F₂ = 40 N kuchga teng. Ushbu chiziq gorizontal M₁ darajasi bilan kesishgan yagona absissa d₂ = d_{2,muv} statik muvozanat nuqtasini beradi.",
+      "practicalActivity": {
+        "title": "Qalam va 30 sm chizg‘ich yordamida tangalar massasini tarozisiz taqqoslash",
+        "goal": "Bir jinsli chizg‘ichni qalam ustida muvozanatlab, momentlar qoidasi M₁ = M₂ ni tekshirish.",
+        "safetyLevel": "safe_home",
+        "safetyRules": [
+          "Yengil tangalar yoki o‘chirg‘ichlardan foydalaning, shisha buyum qo‘ymang."
+        ],
+        "measuredQuantities": [
+          "Tayanch nuqtasi koordinatasi (15 sm markaz)",
+          "Chap tangalar soni n₁ va yelkasi d₁ (sm)",
+          "O‘ng tanga yelkasi d₂ (sm)"
+        ],
+        "steps": [
+          "30 sm chizg‘ichni qirrali qalam ustiga 15 sm belgisida gorizontal muvozanatlang.",
+          "Chap tomonda tayanchdan d₁ = 6 sm uzoqlikka 2 ta bir xil tanga qo‘ying va o‘ng tomonda 1 ta xuddi shunday tanga d₂ = 12 sm masofada muvozanat berishini tekshiring."
+        ],
+        "expectedOutcome": "2 · 6 sm = 1 · 12 sm tengligi Arximed richag qonunini 1 mm aniqlikda tasdiqlaydi."
+      },
+      "commonMistakes": [
+        "Kuch aylanish o‘qiga qiya α burchak ostida qo‘yilganda aylanish o‘qidan kuch qo‘yilgan nuqtagacha bo‘lgan l masofani yelka deb olish — haqiqiy kuch yelkasi d = l·sinα ga teng (agar kuch aylanish o‘qi orqali o‘tsa α = 0° ⇒ M = 0)!",
+        "Aylanma harakatda R radius 2 marta ortsa «a_n = v²/R bo‘yicha tezlanish kamayadi, a_n = ω²R bo‘yicha esa ortadi» deb ikkilanish — agar v = const bo‘lsa 2 marta kamayadi, agar ω = const (bitta aylanuvchi diskda!) bo‘lsa 2 marta ortadi!",
+        "Massasi berilgan to‘sin masalalarida to‘sinning o‘z og‘irlik kuchi mg ni (uning geometrik o‘rtasiga qo‘yilgan!) moment tenglamasiga kiritishni unutish!"
+      ],
+      "flashcards": [
+        {
+          "id": "fc_phys_02_06_01",
+          "front": "Qattiq jism statik muvozanatining ikki sharti qanday yoziladi?",
+          "backUz": "1) Barcha tashqi kuchlarning vektor yig‘indisi nol: ∑F⃗ = 0; 2) Ixtiyoriy o‘qqa nisbatan kuch momentlarining algebraik yig‘indisi nol: ∑M = 0 (M = F·l·sinα).",
+          "backRu": "1) Векторная сумма всех внешних сил равна нулю: ∑F⃗ = 0; 2) Алгебраическая сумма моментов сил относительно любой оси равна нулю: ∑M = 0.",
+          "example": "Noma’lum reaksiya kuchidan qutulish uchun aylanish o‘qini aynan o‘sha tayanch nuqtasidan o‘tkazing (uning momenti 0 bo‘ladi!).",
+          "exampleUz": "Statika masalalarini bir qatorda yechish siri!",
+          "exampleRu": "Главный приём быстрого решения задач по статике!"
+        },
+        {
+          "id": "fc_phys_02_06_02",
+          "front": "Bitta aylanayotgan diskdagi va tasma bilan bog‘langan ikki g‘ildirakdagi nuqtalarda qaysi kattalik bir xil bo‘ladi?",
+          "backUz": "Bitta qattiq diskdagi barcha nuqtalarda BURCHAK TEZLIK bir xil (ω = const ⇒ v ~ R, a_n ~ R). Tasma yoki zanjir bilan bog‘langan ikki g‘ildirak gardishida esa CHIZIQLI TEZLIK bir xil (v₁ = v₂ ⇒ ω₁R₁ = ω₂R₂)!",
+          "backRu": "На одном вращающемся диске одинакова угловая скорость ω; на ободах связанных ремнём колёс одинакова линейная скорость v₁ = v₂!",
+          "example": "Velosipedning old yulduzchasi radiusi orqanikidan 3 marta katta bo‘lsa, orqa g‘ildirak 3 marta tez burchak tezlikda aylanadi.",
+          "exampleUz": "Kinematika testlaridagi eng ko‘p tushadigan taqqoslash savoli.",
+          "exampleRu": "Самый частый вопрос на вращательную кинематику."
+        },
+        {
+          "id": "fc_phys_02_06_03",
+          "front": "Ideal va real qo‘zg‘aluvchan blokda tortish kuchi va FIK qanday topiladi?",
+          "backUz": "Ideal vaznsiz qo‘zg‘aluvchan blokda F = mg / 2 va s = 2h. FIK η bo‘lgan real qo‘zg‘aluvchan blokda esa η = (mgh) / (F · 2h) = mg / (2F)!",
+          "backRu": "Для идеального подвижного блока F = mg / 2 и s = 2h. При КПД η: η = mg / (2F), откуда F = mg / (2η)!",
+          "example": "m = 40 kg, η = 80% = 0,8 ⇒ F = 400 / (2 · 0,8) = 250 N.",
+          "exampleUz": "Mexanikaning oltin qoidasi: ishdan yutuq bo‘lmaydi.",
+          "exampleRu": "Золотое правило механики: выигрыша в работе нет."
+        }
+      ],
+      "quiz": [
+        {
+          "id": "q_phys_02_06_01",
+          "tier": "beginner",
+          "difficulty": "easy",
+          "prompt": "Ishqalanishsiz vaznsiz qo‘zg‘aluvchan blok yordamida yukni tekis ko‘tarishda kuchdan, masofadan va mexanik ishdan qanday yutuq olinadi?",
+          "options": [
+            "Kuchdan 2 marta yutuq olinadi, masofadan 2 marta yutqaziladi, ishdan yutuq olinmaydi",
+            "Kuchdan ham, mexanik ishdan ham 2 marta yutuq olinadi",
+            "Kuchdan yutuq olinmaydi, faqat kuch yo‘nalishi o‘zgaradi",
+            "Masofadan 2 marta yutuq olinib, kuchdan 2 marta yutqaziladi"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Qo‘zg‘aluvchan blokda tortuvchi kuch yelkasi (2R) yuk yelkasidan (R) 2 marta katta bo‘lgani uchun kuchdan 2 marta yutuq beradi, ip 2 marta ko‘p tortiladi va A = F·2h = (mg/2)·2h = mgh ish o‘zgarmaydi.",
+            "Energiya saqlanish qonuniga (mexanikaning oltin qoidasiga) ko‘ra hech bir oddiy mexanizm ishdan yutuq bera olmaydi!",
+            "Kuchdan yutuq bermay faqat yo‘nalishni o‘zgartirish — bu qo‘zg‘almas blok xossasidir.",
+            "Qo‘zg‘aluvchan blokda kuch kamayib, tortiladigan ip uzunligi ortadi."
+          ]
+        },
+        {
+          "id": "q_phys_02_06_02",
+          "tier": "intermediate",
+          "difficulty": "medium",
+          "prompt": "Radiusi R = 2 m bo‘lgan aylana bo‘ylab v = 6 m/s o‘zgarmas tezlik bilan aylanayotgan moddiy nuqtaning markazga intilma tezlanishi a_n ni toping.",
+          "options": [
+            "18 m/s²",
+            "3 m/s²",
+            "12 m/s²",
+            "0 m/s²"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "a_n = v² / R = 6² / 2 = 36 / 2 = 18 m/s².",
+            "v / R = 6 / 2 = 3 rad/s — bu burchak tezlik ω, tezlanish emas.",
+            "v · R ko‘paytmasi tezlanish o‘lchamligiga ega emas.",
+            "Tezlik vektorining yo‘nalishi tinimsiz o‘zgargani sababli markazga intilma tezlanish noldan farqli."
+          ]
+        },
+        {
+          "id": "q_phys_02_06_03",
+          "tier": "advanced",
+          "difficulty": "medium",
+          "prompt": "Vaznsiz richag tayanchining chap tomonida d₁ = 0,4 m masofada m₁ = 15 kg massali yuk osilgan. Richag gorizontal muvozanatda turishi uchun o‘ng tomonda tayanchdan d₂ = 1,2 m masofaga tik pastga necha nyuton kuch qo‘yish kerak? (g = 10 m/s²)",
+          "options": [
+            "50 N",
+            "450 N",
+            "5 N",
+            "150 N"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Chap kuch F₁ = m₁g = 150 N. Momentlar qoidasi F₁d₁ = F₂d₂ dan F₂ = (150 · 0,4) / 1,2 = 60 / 1,2 = 50 N.",
+            "450 N yelkalar nisbatini teskari (1,2 / 0,4 = 3 ga ko‘paytirib) qo‘llashdan chiqadi.",
+            "g = 10 m/s² ko‘paytirilmay kilogrammda 5 chiqarilgan.",
+            "150 N faqat ikkala yelka teng (d₁ = d₂) bo‘lgandagina to‘g‘ri bo‘lardi."
+          ]
+        },
+        {
+          "id": "q_phys_02_06_04",
+          "tier": "national_certificate",
+          "difficulty": "hard",
+          "prompt": "Uzunligi L = 4 m va massasi M = 10 kg bo‘lgan bir jinsli to‘sin ikki uchidagi A va B tayanchlar ustida gorizontal yotibdi. Agar A tayanchdan x = 1 m masofaga m = 20 kg massali yuk qo‘yilsa, A va B tayanchlarning reaksiya kuchlari N_A va N_B ni toping (g = 10 m/s²).",
+          "options": [
+            "N_A = 200 N ; N_B = 100 N",
+            "N_A = 150 N ; N_B = 150 N",
+            "N_A = 100 N ; N_B = 200 N",
+            "N_A = 250 N ; N_B = 50 N"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "A nuqtaga nisbatan momentlar tenglamasi: N_B · 4 = (m·g)·1 + (M·g)·2 = 200·1 + 100·2 = 400 ⇒ N_B = 100 N. Kuchlar muvozanatidan N_A + N_B = 300 N ⇒ N_A = 200 N!",
+            "150 N va 150 N yuk to‘sinning qoq o‘rtasiga (x = 2 m) qo‘yilgandagina chiqardi.",
+            "Yuk A tayanchga yaqinroq turgani uchun N_A katta bo‘lishi shart (100 va 200 o‘rni almashgan).",
+            "To‘sinning o‘z og‘irligi (100 N) inobatga olinmaganda 150 N va 50 N nisbat adashtiriladi."
+          ]
+        },
+        {
+          "id": "q_phys_02_06_05",
+          "tier": "aplus_challenge",
+          "difficulty": "hard",
+          "prompt": "Foydali ish koeffitsiyenti η = 80% bo‘lgan bitta qo‘zg‘aluvchan blok yordamida m = 48 kg massali yuk yuqoriga tekis ko‘tarilmoqda (g = 10 m/s²). Arqonning bo‘sh uchiga qo‘yilgan tortish kuchi F necha nyutonga teng?",
+          "options": [
+            "300 N",
+            "192 N",
+            "240 N",
+            "600 N"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Yuk h masofaga ko‘tarilganda ip uchi s = 2h ga tortiladi. η = A_f / A_u = (mgh) / (F · 2h) = mg / (2F) ⇒ F = 480 / (2 · 0,8) = 480 / 1,6 = 300 N!",
+            "192 N = 240 · 0,8 — FIK < 100% bo‘lganda ko‘proq kuch sarflanadi (0,8 ga bo‘linadi, ko‘paytirilmaydi!).",
+            "240 N = mg / 2 — bu FIK 100% bo‘lgan ideal blokdagi tortish kuchi.",
+            "600 N = 480 / 0,8 — qo‘zg‘aluvchan blokning kuchdan 2 marta yutug‘i hisobga olinmay qo‘zg‘almas blok formulasi ishlatilgan."
+          ]
+        }
+      ],
+      "reinforcement": {
+        "id": "q_phys_02_06_reinf",
+        "tier": "intermediate",
+        "difficulty": "easy",
+        "prompt": "Uzunligi l = 0,25 m bo‘lgan gayka kaliti dastagining uchiga dastak yo‘nalishiga α = 30° burchak ostida F = 80 N kuch qo‘yildi. Bolt o‘qiga nisbatan hosil bo‘lgan kuch momenti M ni toping.",
+        "options": [
+          "10 N·m",
+          "20 N·m",
+          "17,3 N·m",
+          "40 N·m"
+        ],
+        "correctIndex": 0,
+        "explanations": [
+          "Kuch yelkasi d = l·sin30° = 0,25 · 0,5 = 0,125 m. Kuch momenti M = F · d = 80 · 0,125 = 10 N·m.",
+          "20 N·m = F·l kuch dastakka perpendikulyar (α = 90°) qo‘yilgandagina hosil bo‘ladi.",
+          "17,3 N·m sin30° o‘rniga cos30° olinganda chiqadi.",
+          "Kuch va yelka ko‘paytmasi noto‘g‘ri ikkilanganda 40 chiqadi."
+        ]
+      },
+      "summary": [
+        "Aylanma harakatda v = ωR va markazga intilma tezlanish a_n = v²/R = ω²R bo‘lib, bitta qattiq jismda ω bir xil, tasmali uzatmada gardish tezligi v bir xil bo‘ladi.",
+        "Statik muvozanat uchun ∑F⃗ = 0 va ∑M = 0 bajarilishi shart; oddiy mexanizmlar kuchdan yutuq bersa-da, mexanik ishdan yutuq bermaydi."
+      ],
+      "nextStepBridge": "Markazga intilma tezlanish a_n = v²/R sirini bildik! Endi Oy va sun’iy yo‘ldoshlarni orbitada ushlab turuvchi koinot kuchiga — Butun olam tortishish qonuni va Kepler qonunlariga o‘tamiz!",
+      "provenance": [
+        "UZBMB Fizika fanidan Milliy sertifikat spetsifikatsiyasi (Aylanma harakat, Statika, kuch momenti va oddiy mexanizmlar)",
+        "OpenStax University Physics Volume 1, Chapters 10 & 12: Fixed-Axis Rotation and Static Equilibrium (CC BY 4.0)"
+      ]
+    },
+    {
+      "id": "lesson_phys_02_07",
+      "title": "Butun olam tortishish qonuni, g(h) balandlikka bog‘liqligi, kosmik tezliklar va Kepler qonunlari",
+      "description": "Nyutonning Butun olam tortishish qonuni, Kavendish tajribasi, erkin tushish tezlanishining balandlik va sayyora zichligiga bog‘liqligi, 1- va 2-kosmik tezliklar, vaznsizlik hamda Keplerning uch qonuni.",
+      "estimatedMinutes": 18,
+      "prerequisites": [
+        "lesson_phys_02_06"
+      ],
+      "nextLessonId": "lesson_phys_02_08",
+      "priorKnowledge": [
+        "Markazga intilma tezlanish a_n = v²/R va aylanish davri T = 2πR/v (lesson_phys_02_06)",
+        "Nyutonning II va III qonunlari (lesson_phys_02_03)"
+      ],
+      "objectives": [
+        "Butun olam tortishish qonuni F = G·m₁m₂/r² hamda erkin tushish tezlanishining balandlik bo‘yicha kamayishi g(h) = g₀·(R/(R+h))² ni hisoblaydi.",
+        "Aylana orbitadagi sun’iy yo‘ldosh tezligi v_orb = √(GM/r), 1-kosmik tezlik v₁ = √(g₀R) ≈ 7,9–8,0 km/s va 2-kosmik tezlik v₂ = √2·v₁ ≈ 11,2 km/s ni keltirib chiqaradi.",
+        "Keplerning sayyoralar va yo‘ldoshlar harakati qonunlarini, xususan (T₁/T₂)² = (a₁/a₂)³ munosabatini kosmik masalalarga qo‘llaydi."
+      ],
+      "phenomenon": "Rivoyatdagi daraxtdan uzilgan olma ham, 384 000 km uzoqlikdagi ulkan Oy ham Yerga AYNAN BITTA qonun tufayli tortiladi! Unda nima uchun olma yerga tushadi-yu, Oy va Xalqaro kosmik stansiya (XKS) Yerga qulab tushmaydi? Va nima uchun 400 km balandlikda tortishish kuchi deyarli Yerdagidek (~8,8 m/s²) bo‘lsa-da, kosmonavtlar kema ichida havoda suzib yuradilar?",
+      "explanation": [
+        "**1. Butun olam tortishish qonuni va $g(h)$:** 1687-yilda Isaak Nyuton koinotdagi har qanday ikki jism massalari ko‘paytmasiga to‘g‘ri, markazlari orasidagi masofa kvadratiga teskari proporsional kuch bilan tortishishini kashf etdi: $F = G\\frac{m_1 m_2}{r^2}$, bu yerda **gravitatsiya doimiysi** $G = 6{,}67 \\cdot 10^{-11}\\text{ N}\\cdot\\text{m}^2/\\text{kg}^2$ (1798-yilda Genri Kavendish buralma tarozi yordamida o‘lchab, «Yerni tortib ko‘rgan»!). Massasi $M$ va radiusi $R$ bo‘lgan shar shaklidagi sayyora sirtidan $h$ balandlikda $r = R + h$ bo‘lgani uchun erkin tushish tezlanishi: $g(h) = \\frac{GM}{(R + h)^2} = g_0 \\left(\\frac{R}{R + h}\\right)^2$, sirtda esa $g_0 = \\frac{GM}{R^2} = \\frac{4}{3}\\pi G \\rho R$ ($\\rho$ — sayyoraning o‘rtacha zichligi!).",
+        "**2. Sun’iy yo‘ldoshlar va Kosmik tezliklar:** $r = R + h$ radiusli aylana orbitadagi yo‘ldoshga ta’sir etuvchi yagona tortishish kuchi markazga intilma kuch vazifasini bajaradi: $G\\frac{Mm}{r^2} = m\\frac{v^2}{r} \\implies v_{\\text{orb}} = \\sqrt{\\frac{GM}{R + h}} = R\\sqrt{\\frac{g_0}{R + h}}$. Yo‘ldosh Yerga tinimsiz erkin tushib boradi, ammo gorizontal tezligi shunchalik kattaki, Yer sirti uning ostidan aynan shu egrilikda «egilib» boraveradi — shuning uchun kema ham, kosmonavt ham bir xil $g(h)$ tezlanish bilan erkin tushib, tayanchga bosmaydi (**vaznsizlik** $P = 0$, garchi $F_g \\neq 0$ bo‘lsa ham!). Yer sirti yaqinida ($h \\ll R$) aylana orbita tezligi **birinchi kosmik tezlik**: $v_1 = \\sqrt{\\frac{GM}{R}} = \\sqrt{g_0 R} \\approx 7{,}9\\text{ km/s}$ ($g_0 = 10\\text{ m/s}^2,\\; R = 6400\\text{ km}$ olinsa $v_1 = 8{,}0\\text{ km/s}$). Sayyora tortishish maydonini butunlay tark etib parabolik trayektoriyada uchib ketish uchun zarur **ikkinchi kosmik tezlik**: $v_2 = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2}\\,v_1 \\approx 11{,}2\\text{ km/s}$ ($\\frac{1}{2}mv_2^2 = G\\frac{Mm}{R}$ energiya saqlanishidan!).",
+        "**3. Keplerning 3 ta qonuni:** Iogann Kepler kuzatuvlardan topgan va Nyuton tortishish qonunidan isbotlagan uch qonun: **I qonun:** barcha sayyoralar fokuslaridan birida Quyosh joylashgan **ellips**lar bo‘ylab aylanadi; **II qonun (yuzalar qonuni):** sayyorani Quyosh bilan tutashtiruvchi radius-vektor teng vaqtlarda teng yuzalar chizadi — shuning uchun sayyora Quyoshga eng yaqin nuqta (**perigeliy**) da eng katta tezlikda, eng uzoq nuqta (**afeliy**) da eng kichik tezlikda harakatlanadi ($v_p r_p = v_a r_a$)! **III qonun:** bir markaziy jism atrofida aylanayotgan ikki yo‘ldosh (yoki sayyora) aylanish davrlari kvadratlarining nisbati ularning orbita yarim katta o‘qlari (aylana orbitada radiuslari) kublarining nisbatiga teng: $\\left(\\frac{T_1}{T_2}\\right)^2 = \\left(\\frac{a_1}{a_2}\\right)^3$!"
+      ],
+      "lawOriginAndLimits": "$F = G\\frac{m_1 m_2}{r^2}$ formulasi moddiy nuqtalar hamda **bir jinsli sferik simmetrik sharlar** (masofa sharlar markazlari orasida $r \\ge R_1 + R_2$ olinganda!) uchun aniq o‘rinli. Bir-biriga juda yaqin joylashgan nosferik jismlar (masalan, ikki kub yoki g‘isht) uchun $r$ ni markazlar orasi deb qo‘yib bo‘lmaydi! O‘ta kuchli gravitatsiya maydonlarida (qora tuynuklar va neytron yulduzlar yaqinida) esa Nyuton nazariyasi o‘rnini Eynshteynning Umumiy nisbiylik nazariyasi egallaydi.",
+      "terms": [
+        {
+          "term": "Gravitatsiya doimiysi",
+          "symbol": "G = 6,67·10⁻¹¹",
+          "siUnit": "N·m²/kg²",
+          "meaning": "Massalari 1 kg dan bo‘lgan va 1 m masofada turgan ikki shar orasidagi tortishish kuchiga son jihatdan teng universal konstanta.",
+          "en": "Gravitational constant",
+          "ru": "Гравитационная постоянная"
+        },
+        {
+          "term": "Birinchi kosmik tezlik",
+          "symbol": "v₁ = √(GM/R) = √(g₀R)",
+          "siUnit": "m/s (km/s)",
+          "meaning": "Jism sayyora sirti yaqinida aylana orbita bo‘ylab sun’iy yo‘ldoshga aylanishi uchun zarur gorizontal tezlik.",
+          "en": "First cosmic (circular orbital) velocity",
+          "ru": "Первая космическая скорость"
+        },
+        {
+          "term": "Ikkinchi kosmik tezlik",
+          "symbol": "v₂ = √2 · v₁",
+          "siUnit": "m/s (km/s)",
+          "meaning": "Jism sayyoraning tortishish maydonini yengib, cheksizlikka uchib ketishi uchun zarur minimal boshlang‘ich tezlik.",
+          "en": "Escape velocity",
+          "ru": "Вторая космическая скорость"
+        },
+        {
+          "term": "Keplerning III qonuni",
+          "symbol": "T₁² / T₂² = r₁³ / r₂³",
+          "siUnit": "s² / m³",
+          "meaning": "Bitta markaziy massa atrofidagi yo‘ldoshlar davri kvadrati orbita radiusi kubiga proporsionalligi qonuni.",
+          "en": "Kepler’s third law",
+          "ru": "Третий закон Кеплера"
+        }
+      ],
+      "formula": {
+        "latex": "F = G\\frac{m_1 m_2}{r^2}, \\quad g(h) = g_0\\left(\\frac{R}{R+h}\\right)^2, \\quad v_{\\text{orb}} = \\sqrt{\\frac{GM}{R+h}}, \\quad v_2 = \\sqrt{2}\\,v_1, \\quad \\frac{T_1^2}{T_2^2} = \\frac{r_1^3}{r_2^3}",
+        "description": "Butun olam tortishish qonuni, balandlikda g(h), orbital hamda kosmik tezliklar va Keplerning uchinchi qonuni.",
+        "variables": [
+          {
+            "symbol": "r = R + h",
+            "meaning": "Sayyora MARKAZIDAN orbita nuqtasigacha bo‘lgan to‘liq masofa (faqat h balandlikning o‘zi emas!)"
+          },
+          {
+            "symbol": "g₀ = (4/3)πGρR",
+            "meaning": "Sayyora sirtidagi erkin tushish tezlanishining o‘rtacha zichlik ρ va radius R orqali ifodasi"
+          },
+          {
+            "symbol": "T_geostatsionar = 24 soat",
+            "meaning": "Yer ekvatori ustida h ≈ 35 800 km da Yer bilan birga aylanib «muallaq» turadigan aloqa yo‘ldoshi davri"
+          }
+        ]
+      },
+      "workedExamples": [
+        {
+          "title": "1-masala (Standart): h = 3R balandlikda g(h) va yo‘ldoshning orbital tezligi",
+          "problem": "Yer sirtida erkin tushish tezlanishi g₀ = 10 m/s² va Yer radiusi R = 6400 km deb olinsin. Yer sirtidan h = 3R (19 200 km) balandlikdagi erkin tushish tezlanishi g(h) va shu orbitada aylanayotgan sun’iy yo‘ldoshning tezligi v_orb ni toping.",
+          "given": "g₀ = 10 m/s²; R = 6,4·10⁶ m; h = 3R ⇒ r = 4R",
+          "formulaLatex": "g(h) = g_0\\left(\\frac{R}{R+h}\\right)^2, \\qquad v_{\\text{orb}} = \\frac{\\sqrt{g_0 R}}{\\sqrt{(R+h)/R}}",
+          "solutionSteps": [
+            "Yer markazigacha masofa r = R + 3R = 4R (markazdan 4 marta uzoqda!).",
+            "Teskari kvadrat qonunidan: g(h) = 10 / 4² = 10 / 16 = 0,625 m/s².",
+            "Sirt yaqinidagi 1-kosmik tezlik v₁ = √(10 · 6,4·10⁶) = 8000 m/s = 8,0 km/s. r = 4R orbitada tezlik √4 = 2 marta kichik bo‘ladi: v_orb = 8,0 / 2 = 4,0 km/s."
+          ],
+          "answer": "g(h) = 0,625 m/s²; v_orb = 4,0 km/s"
+        },
+        {
+          "title": "2-masala (Milliy sertifikat): Keplerning III qonuni yordamida yo‘ldosh davrini topish",
+          "problem": "Sayyoraning birinchi sun’iy yo‘ldoshi r₁ = R₀ radiusli aylana orbitada T₁ = 2 soat davr bilan aylanadi. Xuddi shu sayyora atrofida r₂ = 4R₀ radiusli aylana orbitada harakatlanayotgan ikkinchi yo‘ldoshning aylanish davri T₂ ni toping.",
+          "given": "r₂ / r₁ = 4; T₁ = 2 soat",
+          "formulaLatex": "\\left(\\frac{T_2}{T_1}\\right)^2 = \\left(\\frac{r_2}{r_1}\\right)^3",
+          "solutionSteps": [
+            "Radiuslar nisbatining kubini hisoblaymiz: (r₂ / r₁)³ = 4³ = 64.",
+            "Kvadrat ildiz olamiz: T₂ / T₁ = √64 = 8.",
+            "Demak ikkinchi yo‘ldosh davri: T₂ = 8 · 2 soat = 16 soat."
+          ],
+          "answer": "T₂ = 16 soat"
+        }
+      ],
+      "visual": {
+        "kind": "mechanics",
+        "simKind": "universal_gravitation",
+        "title": "Sayyora atrofidagi aylana orbita: markazga yo‘nalgan F⃗_g va urinma bo‘ylab v⃗_orb",
+        "caption": "Gravitatsiya kuchi tezlik vektoriga tik bo‘lgani uchun aylana orbitada yo‘ldoshning tezlik moduli va mexanik energiyasi o‘zgarmas saqlanadi; orbita balandlashgan sari v_orb sekinlashadi.",
+        "altText": "Markazda M sayyora, r = R + h radiusli orbitada sun’iy yo‘ldosh, markazga F_g va urinma bo‘ylab v_orb vektorlari",
+        "callouts": [
+          {
+            "symbol": "F_g = m·v² / r",
+            "label": "Tortishish kuchi = markazga intilma kuch",
+            "valueHint": "Yo‘ldosh massasi m qisqarib ketadi!"
+          },
+          {
+            "symbol": "v_orb ~ 1 / √r",
+            "label": "Yuqori orbitadagi yo‘ldosh sekinroq uchadi",
+            "valueHint": "r 4 marta ortsa, v 2 marta kamayadi"
+          },
+          {
+            "symbol": "T ~ r^(3/2)",
+            "label": "Kepler III qonuni: T² / r³ = const",
+            "valueHint": "r 4 marta ortsa, davr T 8 marta ortadi!"
+          }
+        ]
+      },
+      "lab": {
+        "simKind": "universal_gravitation",
+        "title": "Gravitatsiya maydoni g(h) va sun’iy yo‘ldosh orbitalari virtual laboratoriyasi",
+        "goal": "Orbita balandligi h (0..12 800 km, R = 6400 km) va sayyora massasi M/M⊕ ni o‘zgartirib, g(h), v_orb va aylanish davri T ni tekshiring.",
+        "formulaLatex": "g(h) = g_0\\left(\\frac{R}{R+h}\\right)^2, \\qquad v_{\\text{orb}} = \\sqrt{g(h)\\cdot(R+h)}",
+        "predictionPrompt": "Yer radiusi R = 6400 km va h = 0 km da g₀ = 10 m/s², v₁ = 8,0 km/s. Agar sun’iy yo‘ldosh h = 6400 km (= R) balandlikdagi orbitaga chiqarilsa, g(h) va yo‘ldosh massasi m = 500 kg dan 1500 kg gacha 3 marta oshirilgandagi orbital tezlik v_orb qanday bo‘ladi?",
+        "predictionOptions": [
+          "g(h) 4 marta kamayib 2,5 m/s² bo‘ladi; v_orb esa yo‘ldosh massasiga BOG‘LIQ EMAS (8 / √2 ≈ 5,66 km/s bo‘lib qoladi!)",
+          "g(h) 2 marta kamayadi, yo‘ldosh 3 marta og‘irlashgani uchun v_orb 3 marta sekinlashadi",
+          "g(h) 4 marta kamayadi va v_orb ham 4 marta kamayib 2,0 km/s bo‘ladi",
+          "Kosmosda vakuum bo‘lgani uchun h = 6400 km da g(h) = 0 m/s² bo‘ladi"
+        ],
+        "correctPredictionIndex": 0,
+        "predictionExplanation": "r = R + R = 2R bo‘lgani uchun g(h) = 10 / 2² = 2,5 m/s². v_orb = √(GM/r) formulasida yo‘ldosh massasi m qatnashmaydi — XKS ham, uning yonidagi kichik gayka ham aynan bir xil 5,66 km/s tezlikda uchadi!",
+        "instructions": [
+          "h = 0 km, h = 6400 km (r = 2R) va h = 12 800 km (r = 3R) balandliklarda g(h), v_orb va T ni jadvalga yozing.",
+          "h = 6400 km da yo‘ldosh massasi m slayderini 500 kg dan 2000 kg ga surib, F_g 4 marta ortsa-da v_orb va T zarracha o‘zgarmasligini tasdiqlang!"
+        ],
+        "conclusion": "Gravitatsiya tezlanishi markazdan masofa kvadratiga teskari proporsional kamayadi, berilgan orbitadagi aylanish tezligi va davri esa faqat markaziy sayyora massasiga va orbita radiusiga bog‘liq.",
+        "safetyLevel": "virtual_only",
+        "safetyNote": "Kosmik orbital mexanika jarayonlari laboratoriya kompyuter simulyatsiyasi va astronomik kuzatuvlar orqali o‘rganiladi."
+      },
+      "graphAnalysis": "g(h) egri chizig‘i h = 0 da maksimal g₀ qiymatdan boshlanib, teskari kvadrat qonuni bo‘yicha asimptotik kamayadi: h = R da g₀/4, h = 2R da g₀/9, h = 3R da g₀/16 ga tushadi, ammo hech qanday chekli masofada aynan nolga aylanmaydi.",
+      "practicalActivity": {
+        "title": "Kepler III qonunini Yer va Marsning haqiqiy astronomik ma’lumotlarida tekshirish",
+        "goal": "Ochiq astronomik jadval qiymatlaridan T² / a³ nisbati Quyosh tizimi uchun bir xil chiqishini hisoblash.",
+        "safetyLevel": "safe_home",
+        "safetyRules": [
+          "Daftar va kalkulyator yordamida bajariladigan xavfsiz tahliliy mashg‘ulot; Quyoshni hech qachon durbin yoki teleskopda filtrsiz kuzatmang!"
+        ],
+        "measuredQuantities": [
+          "Yer: T₁ = 1,00 yil, a₁ = 1,00 a.b.",
+          "Mars: T₂ = 1,88 yil, a₂ = 1,524 a.b.",
+          "Yupiter: T₃ = 11,86 yil, a₃ = 5,20 a.b."
+        ],
+        "steps": [
+          "Mars uchun T₂² = 1,88² ≈ 3,53 va a₂³ = 1,524³ ≈ 3,54 ekanini hisoblab solishtiring.",
+          "Yupiter uchun ham T₃² = 11,86² ≈ 140,7 va a₃³ = 5,20³ ≈ 140,6 bir xil konstanta (~1,00 yil²/a.b.³) berishini tasdiqlang!"
+        ],
+        "expectedOutcome": "Barcha sayyoralar uchun T² / a³ ≈ 1,00 yil²/a.b.³ tengligi Quyoshning yagona tortishish markazi ekanini isbotlaydi."
+      },
+      "commonMistakes": [
+        "«Orbitadagi kosmik stansiyada vaznsizlik bo‘lgani uchun u yerda Yerning tortishish kuchi nolga teng (g = 0)» deb o‘ylash — 400 km balandlikda g ≈ 8,8 m/s²! Vaznsizlik tortishish yo‘qligidan emas, stansiya tayanchi bilan birga erkin tushishdan kelib chiqadi!",
+        "Yer sirtidan h = 2R balandlikda «masofa 2 marta ortdi, demak g 4 marta kamayadi» deb xato qilish — markazgacha masofa r = R + 2R = 3R (3 marta ortdi!), demak g(h) 3² = 9 marta kamayadi!",
+        "Yuqoriroq orbitadagi sun’iy yo‘ldoshning chiziqli tezligi kattaroq bo‘ladi deb o‘ylash — v = √(GM/r) ga ko‘ra orbita qancha baland bo‘lsa, chiziqli tezlik shuncha KICHIK, aylanish davri esa shuncha KATTA bo‘ladi!"
+      ],
+      "flashcards": [
+        {
+          "id": "fc_phys_02_07_01",
+          "front": "Yer sirtidan h = n·R balandlikda erkin tushish tezlanishi g(h) necha marta kamayadi?",
+          "backUz": "(n + 1)² marta kamayadi! Chunki markazgacha masofa r = R + n·R = (n + 1)R bo‘lib, g(h) = g₀ / (n + 1)².",
+          "backRu": "Уменьшается в (n + 1)² раз! Так как расстояние до центра r = R + n·R = (n + 1)R и g(h) = g₀ / (n + 1)².",
+          "example": "h = R da (1+1)² = 4 marta; h = 2R da (2+1)² = 9 marta; h = 3R da 16 marta kamayadi!",
+          "exampleUz": "Milliy sertifikatda eng ko‘p tushadigan gravitatsiya tuzog‘ini shu qoida bilan yengasiz!",
+          "exampleRu": "Главная формула для задач о высоте спутника над поверхностью планеты."
+        },
+        {
+          "id": "fc_phys_02_07_02",
+          "front": "Birinchi va ikkinchi kosmik tezliklar formulasi hamda Yer uchun qiymati qanday?",
+          "backUz": "1-kosmik (aylana orbita): v₁ = √(GM/R) = √(g₀R) ≈ 7,9 km/s. 2-kosmik (tortishishdan uzilib ketish): v₂ = √2 · v₁ ≈ 11,2 km/s.",
+          "backRu": "1-я космическая: v₁ = √(GM/R) = √(g₀R) ≈ 7,9 км/с. 2-я космическая: v₂ = √2 · v₁ ≈ 11,2 км/с.",
+          "example": "Orbita radiusi r 4 marta ortsa, yo‘ldoshning chiziqli tezligi v = √(GM/r) 2 marta kamayadi.",
+          "exampleUz": "v₁ va v₂ yo‘ldoshning o‘z massasiga bog‘liq emas!",
+          "exampleRu": "Космические скорости не зависят от массы самого спутника!"
+        },
+        {
+          "id": "fc_phys_02_07_03",
+          "front": "Keplerning II va III qonunlari nimani ifodalaydi?",
+          "backUz": "II qonun: elliptik orbitada sayyora Quyoshga yaqin nuqtada (perigeliyda) tezroq, uzoq nuqtada (afeliyda) sekinroq uchadi (v_p·r_p = v_a·r_a). III qonun: (T₁ / T₂)² = (r₁ / r₂)³.",
+          "backRu": "II закон: в перигелии скорость максимальна, в афелии минимальна (v_p·r_p = v_a·r_a). III закон: (T₁ / T₂)² = (r₁ / r₂)³.",
+          "example": "Orbita radiusi 4 marta ortsa, aylanish davri √(4³) = 8 marta ortadi.",
+          "exampleUz": "II qonun impuls momentining saqlanish qonunidan kelib chiqadi.",
+          "exampleRu": "II закон Кеплера — прямое следствие сохранения момента импульса."
+        }
+      ],
+      "quiz": [
+        {
+          "id": "q_phys_02_07_01",
+          "tier": "beginner",
+          "difficulty": "easy",
+          "prompt": "Ikki moddiy nuqta orasidagi masofa 3 marta orttirilsa, ular orasidagi butun olam tortishish kuchi qanday o‘zgaradi?",
+          "options": [
+            "9 marta kamayadi",
+            "3 marta kamayadi",
+            "9 marta ortadi",
+            "6 marta kamayadi"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "F = G·m₁m₂ / r² qonunida masofa r maxrajda kvadratda turgani sababli 3² = 9 marta kamayadi.",
+            "Teskari chiziqli emas, teskari kvadratik bog‘lanish amal qiladi.",
+            "Masofa uzoqlashganda tortishish kuchi ortmaydi, kamayadi.",
+            "3² = 9 bo‘ladi, 3·2 = 6 emas."
+          ]
+        },
+        {
+          "id": "q_phys_02_07_02",
+          "tier": "intermediate",
+          "difficulty": "medium",
+          "prompt": "Yer sirtida erkin tushish tezlanishi g₀ = 10 m/s². Yer sirtidan qanday h balandlikda (Yer radiusi R birligida) erkin tushish tezlanishi g(h) = 2,5 m/s² ga teng bo‘ladi?",
+          "options": [
+            "h = R",
+            "h = 2R",
+            "h = 4R",
+            "h = 0,5R"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "g(h) / g₀ = 2,5 / 10 = 1/4 ⇒ (R / (R + h))² = 1/4 ⇒ R + h = 2R ⇒ h = R!",
+            "2R — bu Yer markazidan masofa r = 2R; sirtdan balandlik esa h = r − R = R bo‘ladi!",
+            "h = 4R da r = 5R bo‘lib, g(h) = 10 / 25 = 0,4 m/s² ga tushib ketadi.",
+            "h = 0,5R da r = 1,5R bo‘lib, g(h) = 10 / 2,25 ≈ 4,44 m/s² chiqadi."
+          ]
+        },
+        {
+          "id": "q_phys_02_07_03",
+          "tier": "advanced",
+          "difficulty": "medium",
+          "prompt": "Massasi Yer massasidan 2 marta katta (M = 2M⊕), radiusi esa Yer radiusidan 2 marta kichik (R = 0,5R⊕) bo‘lgan sayyora sirtidagi birinchi kosmik tezlik Yernikidan necha marta katta?",
+          "options": [
+            "2 marta katta",
+            "4 marta katta",
+            "√2 marta katta",
+            "Bir xil (1 marta)"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "v₁ = √(GM / R) formulasiga ko‘ra M / R nisbati 2 / 0,5 = 4 marta ortadi; ildiz ostidan √4 = 2 marta katta chiqadi!",
+            "4 marta — bu ildiz olishdan oldingi v₁² nisbatidir (sirtdagi g esa 2 / 0,5² = 8 marta katta!).",
+            "Radius 2 marta kichrayishi maxrajda bo‘lgani uchun M bilan qisqarmaydi, aksincha ko‘payadi.",
+            "1 marta chiqishi uchun radius ham 2 marta katta bo‘lishi kerak edi."
+          ]
+        },
+        {
+          "id": "q_phys_02_07_04",
+          "tier": "national_certificate",
+          "difficulty": "hard",
+          "prompt": "Quyosh atrofida aylanayotgan asteroid orbitasining o‘rtacha radiusi Yer orbitasi radiusidan 4 marta katta (r = 4·r⊕, Yerning aylanish davri T⊕ = 1 yil). Asteroidning Quyosh atrofida to‘liq aylanish davri T ni toping.",
+          "options": [
+            "8 yil",
+            "4 yil",
+            "16 yil",
+            "64 yil"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Keplerning III qonunidan (T / 1 yil)² = (4 / 1)³ = 64 ⇒ T = √64 = 8 yil.",
+            "Davr radiusga to‘g‘ri proporsional emas (r^(3/2) ga proporsional, chunki uzoq orbitada tezlik ham 2 marta kam!).",
+            "16 = 4² — kub o‘rniga to‘rtinchi darajadan ildiz olinganda chiqadi.",
+            "64 — bu T² ning qiymati, undan kvadrat ildiz chiqarish kerak."
+          ]
+        },
+        {
+          "id": "q_phys_02_07_05",
+          "tier": "aplus_challenge",
+          "difficulty": "hard",
+          "prompt": "Yangi topilgan sayyoraning o‘rtacha zichligi Yerning o‘rtacha zichligiga teng (ρ = ρ⊕), ammo radiusi Yer radiusidan 3 marta katta (R = 3R⊕). Ushbu sayyora sirtidagi erkin tushish tezlanishi g va birinchi kosmik tezlik v₁ Yernikidan necha marta farq qiladi?",
+          "options": [
+            "g 3 marta katta ; v₁ ham 3 marta katta",
+            "g 9 marta katta ; v₁ 3 marta katta",
+            "g 3 marta kichik ; v₁ o‘zgarmaydi",
+            "g o‘zgarmaydi ; v₁ √3 marta katta"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Shar massasi M = (4/3)πR³ρ bo‘lgani uchun M 3³ = 27 marta katta! Demak g = GM/R² ~ R³/R² = R hisobiga 3 marta katta; v₁ = √(gR) ~ √(R·R) = R hisobiga v₁ ham 3 marta katta!",
+            "M ni o‘zgarmas deb emas, zichlik o‘zgarmas bo‘lganda M ~ R³ o‘sishini hisobga olish zarur (27 / 9 = 3).",
+            "Radius ortsa o‘zgarmas zichlikda massa kubik o‘sgani uchun g kamaymaydi, ortadi!",
+            "Massa 3 marta emas, 27 marta katta bo‘lgani sababli g o‘zgarmas qolmaydi."
+          ]
+        }
+      ],
+      "reinforcement": {
+        "id": "q_phys_02_07_reinf",
+        "tier": "intermediate",
+        "difficulty": "easy",
+        "prompt": "Yer sirti yaqinida birinchi kosmik tezlik v₁ = 8,0 km/s deb olinsa, Yer sirtidan h = 3R balandlikda aylana orbita bo‘ylab aylanayotgan yo‘ldoshning chiziqli tezligini toping.",
+        "options": [
+          "4,0 km/s",
+          "2,0 km/s",
+          "4,62 km/s",
+          "0,5 km/s"
+        ],
+        "correctIndex": 0,
+        "explanations": [
+          "Markazgacha masofa r = R + 3R = 4R. v = √(GM/r) ~ 1/√r bo‘lgani uchun v = 8,0 / √4 = 4,0 km/s.",
+          "2,0 km/s = 8 / 4 — kvadrat ildiz olish esdan chiqqanda chiqadi.",
+          "4,62 km/s = 8 / √3 — markazgacha masofani R + 3R = 4R o‘rniga 3R deb olishdan chiqadi!",
+          "0,5 km/s r² = 16 ga bo‘lib yuborish natijasidir."
+        ]
+      },
+      "summary": [
+        "Butun olam tortishish kuchi F = Gm₁m₂/r² va erkin tushish tezlanishi g(h) = g₀(R/(R+h))² har doim sayyora MARKAZIDAN o‘lchangan r = R + h masofaga bog‘liq.",
+        "Aylana orbitada v_orb = √(GM/r) va Kepler III qonuniga ko‘ra T² / r³ = const; ikkinchi kosmik tezlik v₂ = √2 · v₁ ga teng."
+      ],
+      "nextStepBridge": "Qattiq jismlar va osmon mexanikasidan so‘ng 2-modulning yakuniy darsida oquvchan muhitlar — Suyuqlik va gazlar mexanikasi (Paskal, Arximed va Bernulli qonunlari) ni o‘rganamiz!",
+      "provenance": [
+        "UZBMB Fizika fanidan Milliy sertifikat spetsifikatsiyasi (Butun olam tortishish qonuni, kosmik tezliklar va Kepler qonunlari)",
+        "OpenStax University Physics Volume 1, Chapter 13: Gravitation (CC BY 4.0)"
+      ]
+    },
+    {
+      "id": "lesson_phys_02_08",
+      "title": "Suyuqlik va gazlar mexanikasi: gidrostatik bosim, Paskal, Arximed va Bernulli qonunlari",
+      "description": "Gidrostatik bosim, tutash idishlar, Paskal qonuni va gidravlik press, Arximed ko‘taruvchi kuchi va suzish shartlari, oqim uzluksizligi hamda Bernulli tenglamasi.",
+      "estimatedMinutes": 18,
+      "prerequisites": [
+        "lesson_phys_02_07"
+      ],
+      "nextLessonId": "lesson_phys_03_01",
+      "priorKnowledge": [
+        "Nyutonning II qonuni va kuch tushunchasi",
+        "Zichlik ρ = m / V va bosim p = F / S"
+      ],
+      "objectives": [
+        "Suyuqlik ustunining gidrostatik bosimi p = p₀ + ρgh, tutash idishlarda ρ₁h₁ = ρ₂h₂ hamda Paskal gidravlik pressi F₂/F₁ = S₂/S₁ ni hisoblaydi.",
+        "Arximed kuchi F_A = ρ_s g V_bot, suzish ulushi V_bot/V = ρ_j/ρ_s va cho‘kuvchi jismning suyuqlikdagi vazni P = mg − F_A ni tahlil qiladi.",
+        "Siqilmas oqim uzluksizlik tenglamasi S₁v₁ = S₂v₂ va Bernulli qonuni p + ½ρv² + ρgh = const ni quvur hamda aerodinamikaga qo‘llaydi."
+      ],
+      "phenomenon": "Yuz ming tonnalik po‘lat kema okean yuzasida yengil po‘kakdek suzib yuradi, ammo xuddi o‘sha po‘latdan yasalgan kichkina mix suvga tashlansa cho‘kib ketadi! Yoki barmog‘ingiz bilan bog‘ shlangi uchini qisganingizda suv nega o‘qdek otiladi va samolyot qanoti ustidan havo tezroq oqqanda nega yuqoriga ko‘tarish kuchi paydo bo‘ladi?",
+      "explanation": [
+        "**1. Gidrostatik bosim, Paskal qonuni va tutash idishlar:** Tinch turgan suyuqlik yoki gazga berilgan tashqi bosim idishning barcha nuqtalariga va barcha yo‘nalishlarga o‘zgarishsiz uzatiladi (**Paskal qonuni**). Gidravlik press va tormoz tizimlari shunga asoslangan: $\\frac{F_2}{F_1} = \\frac{S_2}{S_1}$ (yuza necha marta katta bo‘lsa, kuchdan shuncha marta yutuq beradi, porshen ko‘chishi esa $h_2 = h_1 \\frac{S_1}{S_2}$). Og‘irlik maydonida $h$ chuqurlikdagi **gidrostatik bosim** idish shakliga bog‘liq EMAS (gidrostatik paradoks!): $p_{\\text{gid}} = \\rho_s g h$, atmosfera bosimi bilan to‘la bosim esa $p = p_0 + \\rho_s g h$ ($p_0 \\approx 10^5\\text{ Pa}$). Ochiq **tutash idishlar**ga aralashmaydigan ikki xil suyuqlik quyilsa, ajralish sathidan yuqoridagi ustunlar balandligi zichlikka teskari proporsional bo‘ladi: $\\rho_1 h_1 = \\rho_2 h_2$.",
+        "**Gidrostatika (Paskal va Arximed):** tinch suyuqlik va gazga berilgan tashqi bosim barcha yo‘nalishlarga o‘zgarishsiz uzatiladi (Paskal qonuni — gidravlik pressda $\\frac{F_2}{F_1} = \\frac{S_2}{S_1}$ kuchdan yutuq beradi). Suyuqlik ustunining gidrostatik bosimi $p = \\rho_s g h$ idish shakliga bog‘liq emas! Chuqurlik bilan bosim ortishi tufayli botirilgan jismga yuqoriga yo‘nalgan **Arximed kuchi** ta’sir etadi: $F_A = \\rho_s g V_{\\text{bot}}$. Agar jism o‘rtacha zichligi $\\rho_j < \\rho_s$ bo‘lsa (po‘lat kema ichi havo bo‘shliqli bo‘lgani uchun o‘rtacha zichligi suvdan kichik!), u sirtga qalqib chiqib $F_A = mg$ muvozanatda suzadi ($\\frac{V_{\\text{bot}}}{V} = \\frac{\\rho_j}{\\rho_s}$).",
+        "**Gidrodinamika (Uzluksizlik va Bernulli):** siqilmas ideal suyuqlik quvurda oqqanda har qanday kesimdan vaqt birligida teng hajm o‘tadi: $S_1 v_1 = S_2 v_2$ — quvur toraygan joyda tezlik ortadi! Bernulli tenglamasiga ($p + \\frac{1}{2}\\rho v^2 + \\rho gh = \\text{const}$) ko‘ra oqim tezligi katta bo‘lgan joyda statik bosim kichik bo‘ladi — samolyot qanoti va purkagichlar aynan shu bosimlar farqi tufayli ishlaydi."
+      ],
+      "lawOriginAndLimits": "Arximed kuchi gravitatsiya tufayli yuzaga keladigan bosimlar farqiga asoslangan: shuning uchun erkin tushayotgan kosmik stansiyada (vaznsizlikda, $g_{\\text{eff}} = 0$) Arximed kuchi NOLGA teng bo‘ladi — kosmosda po‘kak suv ichida qalqib chiqmaydi! Bernulli tenglamasi esa ishqalanishsiz (qovushoqsiz) stasionar oqim uchun energiya saqlanish qonunining hajm birligidagi ko‘rinishidir.",
+      "terms": [
+        {
+          "term": "Paskal qonuni va gidravlik press",
+          "symbol": "F₂ / F₁ = S₂ / S₁",
+          "siUnit": "Pa, N",
+          "meaning": "Yopiq idishdagi suyuqlik bosimni har tomonga o‘zgarishsiz uzatishi tufayli porshen yuzalari nisbatida kuchdan yutuq olish qonuni.",
+          "en": "Pascal’s law and hydraulic press",
+          "ru": "Закон Паскаля и гидравлический пресс"
+        },
+        {
+          "term": "Gidrostatik bosim",
+          "symbol": "p = ρgh",
+          "siUnit": "Pa",
+          "meaning": "Og‘irlik maydonidagi tinch suyuqlik ustunining chuqurlikka bog‘liq bosimi.",
+          "en": "Hydrostatic pressure",
+          "ru": "Гидростатическое давление"
+        },
+        {
+          "term": "Arximed kuchi",
+          "symbol": "F_A = ρ_s g V_bot",
+          "siUnit": "N",
+          "meaning": "Suyuqlik yoki gaz tomonidan siqib chiqarilgan hajm og‘irligiga teng ko‘taruvchi kuch.",
+          "en": "Buoyant force",
+          "ru": "Архимедова сила"
+        }
+      ],
+      "formula": {
+        "latex": "p = p_0 + \\rho_s g h, \\quad \\frac{F_2}{F_1} = \\frac{S_2}{S_1}, \\quad F_A = \\rho_s g V_{\\text{bot}}, \\quad S_1 v_1 = S_2 v_2, \\quad p + \\frac{1}{2}\\rho v^2 + \\rho g h = \\text{const}",
+        "description": "To‘la gidrostatik bosim, gidravlik press, Arximed qonuni, oqim uzluksizligi va Bernulli tenglamasi.",
+        "variables": [
+          {
+            "symbol": "p₀ ≈ 10⁵ Pa",
+            "meaning": "Normal atmosfera bosimi (suvdagi har 10 m chuqurlik yana ~10⁵ Pa = 1 atm qo‘shadi!)"
+          },
+          {
+            "symbol": "V_bot / V = ρ_j / ρ_s",
+            "meaning": "Suzib yurgan jismning suyuqlikka botgan qismi ulushi"
+          },
+          {
+            "symbol": "P_suv = mg − F_A",
+            "meaning": "Cho‘kuvchi jismning suyuqlik ichidagi dinamometr ko‘rsatkichi (vazni)"
+          }
+        ]
+      },
+      "workedExamples": [
+        {
+          "title": "1-masala (Standart): Muz aysbergining suv ustidagi ko‘rinadigan qismi",
+          "problem": "Muz zichligi ρ_muz = 900 kg/m³, dengiz suvi zichligi ρ_suv = 1000 kg/m³. Suzib yurgan aysberg hajmining necha foizi suv sirtidan tepada ko‘rinib turadi?",
+          "given": "ρ_j = 900 kg/m³; ρ_s = 1000 kg/m³",
+          "formulaLatex": "\\eta_{\\text{bot}} = \\frac{\\rho_j}{\\rho_s}, \\qquad \\eta_{\\text{ust}} = 1 - \\eta_{\\text{bot}}",
+          "solutionSteps": [
+            "Suzish muvozanati F_A = mg dan: ρ_s g V_bot = ρ_j g V ⇒ V_bot / V = 900 / 1000 = 0,9 (90% suv ostida).",
+            "Suv ustida ko‘rinib turgan qismi: 100% − 90% = 10%."
+          ],
+          "answer": "Suv ustida atigi 10%, suv ostida 90% qismi yotadi"
+        },
+        {
+          "title": "2-masala (Milliy sertifikat): Tutash idishlarda suv va kerosin ustunlari muvozanati",
+          "problem": "Ochiq U-simon tutash idishga avval suv (ρ₁ = 1000 kg/m³), so‘ngra bir tirsagiga suv ustiga balandligi h₂ = 20 sm bo‘lgan kerosin (ρ₂ = 800 kg/m³) quyildi. Suyuqliklar ajralish sathidan hisoblaganda ikkinchi tirsakdagi suv ustuni balandligi h₁ va ikki tirsakdagi erkin sirtlar farqi Δh ni toping.",
+          "given": "ρ₁ = 1000 kg/m³; ρ₂ = 800 kg/m³; h₂ = 20 sm",
+          "formulaLatex": "\\rho_1 g h_1 = \\rho_2 g h_2 \\implies h_1 = \\frac{\\rho_2}{\\rho_1}h_2, \\qquad \\Delta h = h_2 - h_1",
+          "solutionSteps": [
+            "Ajralish gorizontal sathida bosimlar teng: ρ₁·h₁ = ρ₂·h₂ ⇒ h₁ = (800 / 1000) · 20 sm = 16 sm.",
+            "Yengil kerosin sirti og‘ir suv sirtidan balandroq turadi: Δh = 20 − 16 = 4 sm."
+          ],
+          "answer": "h₁ = 16 sm; Δh = 4 sm"
+        }
+      ],
+      "visual": {
+        "kind": "fluids",
+        "simKind": "buoyancy_archimedes",
+        "title": "Arximed suzish muvozanati: F_A va mg kuchlari raqobati",
+        "caption": "Jism zichligi suyuqlik zichligidan kichik bo‘lsa u faqat F_A = mg bo‘ladigan botish chuqurligida to‘xtaydi; katta bo‘lsa to‘liq botib tubga tushadi.",
+        "altText": "Suyuqlikli idishdagi jismga ta’sir etuvchi yuqoriga Arximed va pastga og‘irlik kuchlari sxemasi",
+        "callouts": [
+          {
+            "symbol": "F_A = ρ_s g V_bot",
+            "label": "Siqib chiqarilgan suyuqlik og‘irligiga teng ko‘taruvchi kuch",
+            "valueHint": "Yuqoriga"
+          },
+          {
+            "symbol": "ρ_j < ρ_s",
+            "label": "Suzish sharti: P_suvdagi = 0 N",
+            "valueHint": "η_bot = ρ_j / ρ_s"
+          },
+          {
+            "symbol": "ρ_j > ρ_s",
+            "label": "Cho‘kish sharti: V_bot = V",
+            "valueHint": "P_suv = (ρ_j − ρ_s)gV"
+          }
+        ]
+      },
+      "lab": {
+        "simKind": "buoyancy_archimedes",
+        "title": "Arximed suzish va suyuqlik zichligi virtual laboratoriyasi",
+        "goal": "Jism zichligi ρ_j, suyuqlik zichligi ρ_s va jism hajmi V ni o‘zgartirib, suzish, muallaq qolish va cho‘kish rejimlaridagi F_A hamda dinamometr vaznini tekshiring.",
+        "formulaLatex": "F_A = \\rho_s g V_{\\text{bot}}, \\qquad P_{\\text{suv}} = \\max(0,\\; F_g - F_A)",
+        "predictionPrompt": "Massasi va zichligi o‘zgarmas suzib yurgan yog‘och bo‘lakchasini (ρ_j = 600 kg/m³) oddiy suvdan (1000 kg/m³) sho‘rroq suvga (1200 kg/m³) o‘tkazsak, unga ta’sir etuvchi Arximed kuchi F_A qanday o‘zgaradi?",
+        "predictionOptions": [
+          "Arximed kuchi O‘ZGARMAYDI (har ikki holda ham F_A = mg!), faqat suvga botgan hajmi kamayadi",
+          "Suyuqlik zichligi oshgani uchun Arximed kuchi 1,2 marta ortadi",
+          "Botgan hajmi kamaygani uchun Arximed kuchi kamayadi",
+          "Arximed kuchi nolga aylanadi"
+        ],
+        "correctPredictionIndex": 0,
+        "predictionExplanation": "Mashhur Milliy sertifikat tuzog‘i! Jism har ikki suyuqlikda ham SUZIB turgani uchun muvozanat shartidan F_A = mg o‘zgarmaydi! Sho‘r suvda ρ_s 1,2 marta katta bo‘lgani uchun V_bot aynan 1,2 marta kamayib (60% dan 50% ga), ko‘paytma o‘zgarmas qoladi.",
+        "instructions": [
+          "ρ_j = 600 kg/m³, V = 4 L qo‘yib, ρ_s = 1000 va ρ_s = 1200 kg/m³ holatlarda F_A = 24 N o‘zgarmas qolishini jadvalga yozing!",
+          "Endi ρ_j = 2500 kg/m³ (tosh) qo‘yib, cho‘kkan jismda ρ_s oshganda F_A ortishini solishtiring."
+        ],
+        "conclusion": "Suzayotgan jismda F_A = mg faqat jism og‘irligiga teng; to‘liq cho‘kkan jismda esa V_bot = V o‘zgarmas bo‘lgani uchun F_A suyuqlik zichligiga proporsional ortadi.",
+        "safetyLevel": "safe_home",
+        "safetyNote": "Uyda sho‘r suv bilan suzish tajribasini o‘tkazganda to‘kilgan tuzli suvni elektr rozetkalari va qurilmalardan uzoq tuting."
+      },
+      "graphAnalysis": "Botish ulushi η_bot(ρ_j) grafigi ρ_j = 0 dan ρ_j = ρ_s gacha chiziqli o‘sib 100% ga yetadi; ρ_j ≥ ρ_s sohada esa jism to‘liq botib bo‘lgani sababli grafik 100% gorizontal chiziqda to‘xtaydi.",
+      "practicalActivity": {
+        "title": "Kartoshka yoki tuxumning chuchuk va tuzli suvdagi suzish tajribasi",
+        "goal": "Suyuqlik zichligi ρ_s ni oshirish orqali cho‘kish → muallaq turish → sirtda suzish o‘tishini ko‘rish.",
+        "safetyLevel": "safe_home",
+        "safetyRules": [
+          "Oshxona idishi va oddiy osh tuzidan foydalaning; tajribadan so‘ng idishni yaxshilab yuving."
+        ],
+        "measuredQuantities": [
+          "Chuchuk suvdagi holat (ρ_j > ρ_suv)",
+          "Muallaq turishdagi tuz qoshiqlari soni (ρ_j = ρ_eritma)",
+          "Sirtga qalqib chiqish holati"
+        ],
+        "steps": [
+          "Shaffof stakanga iliq suv quyib xom tuxum yoki kartoshka bo‘lagini soling — u cho‘kadi.",
+          "Osh tuzini qoshiqlab qo‘shib eritib boring va jism avval idish o‘rtasida muallaq turishi, so‘ng sirtga chiqishini kuzating."
+        ],
+        "expectedOutcome": "Eritma zichligi jism zichligiga tenglashganda (ρ_s = ρ_j) jism suyuqlikning ixtiyoriy chuqurligida muvozanatda turishi yaqqol ko‘rinadi."
+      },
+      "commonMistakes": [
+        "Suzib yurgan kemani daryodan dengizga chiqqanda «sho‘r suvda Arximed kuchi ortadi» deb o‘ylash — kema suzishda davom etgani uchun F_A = mg o‘zgarmaydi, faqat kema biroz yuqoriroq qalqib V_bot kamayadi!",
+        "Gidrostatik bosim p = ρgh ni idishdagi suyuqlik massasiga bog‘lab «keng idish tubida bosim katta bo‘ladi» deb o‘ylash — bosim idish kengligi va shakliga bog‘liq EMAS, faqat ρ va vertikal h chuqurlikka bog‘liq!",
+        "Quvur diametri 3 marta torayganda oqim tezligi 3 marta emas, yuza S = πd²/4 tufayli 3² = 9 marta ortishini unutish!"
+      ],
+      "flashcards": [
+        {
+          "id": "fc_phys_02_08_01",
+          "front": "Ochiq tutash idishlarga ikki xil aralashmaydigan suyuqlik quyilganda ustunlar balandligi qanday nisbatda bo‘ladi?",
+          "backUz": "Ajralish sathidan yuqoridagi ustunlar balandligi suyuqliklar zichligiga TESKARI proporsional: h₁ / h₂ = ρ₂ / ρ₁ (yengil suyuqlik sirti balandroq turadi!).",
+          "backRu": "Высоты столбов над уровнем раздела обратно пропорциональны плотностям: h₁ / h₂ = ρ₂ / ρ₁.",
+          "example": "Kerosin (800 kg/m³) ustuni 20 sm bo‘lsa, uni 16 sm suv (1000 kg/m³) ustuni muvozanatlaydi.",
+          "exampleUz": "Gidrostatikadan doimiy tushadigan Milliy sertifikat masalasi.",
+          "exampleRu": "Классическая задача гидростатики сообщающихся сосудов."
+        },
+        {
+          "id": "fc_phys_02_08_02",
+          "front": "Kema chuchuk daryodan sho‘r dengizga o‘tsa, unga ta’sir etuvchi Arximed kuchi va botish chuqurligi qanday o‘zgaradi?",
+          "backUz": "Arximed kuchi O‘ZGARMAYDI (F_A = mg), botish hajmi V_bot esa suv zichligi ortgani marta KAMAYADI.",
+          "backRu": "Сила Архимеда НЕ меняется (F_A = mg), а осадка (погружённый объём) уменьшается.",
+          "example": "Cho‘kib yotgan temir langarda esa V_bot = V o‘zgarmagani uchun dengizda F_A ortadi.",
+          "exampleUz": "Suzayotgan va cho‘kkan jismni har doim birinchi bo‘lib ajratib oling!",
+          "exampleRu": "Всегда сначала проверяйте: тело плавает или утонуло!"
+        },
+        {
+          "id": "fc_phys_02_08_03",
+          "front": "Uzluksizlik tenglamasi va Bernulli qonunining qisqa mohiyati nima?",
+          "backUz": "S₁v₁ = S₂v₂: quvur tor joyida oqim tezligi katta, Bernulli qonuniga ko‘ra tezlik katta joyda statik bosim KICHIK bo‘ladi!",
+          "backRu": "S₁v₁ = S₂v₂: в узком сечении скорость потока больше, а статическое давление по закону Бернулли — меньше.",
+          "example": "Quvur radiusi 2 marta toraysa, yuza 4 marta kichrayib, tezlik 4 marta ortadi.",
+          "exampleUz": "S = πr² = πd²/4 kvadratik bog‘lanishni unutmang.",
+          "exampleRu": "Помните о квадратичной зависимости площади от диаметра."
+        }
+      ],
+      "quiz": [
+        {
+          "id": "q_phys_02_08_01",
+          "tier": "beginner",
+          "difficulty": "easy",
+          "prompt": "Suyuqlikka to‘liq botirilgan yaxlit jismga ta’sir etuvchi Arximed ko‘taruvchi kuchi qaysi kattaliklarga bog‘liq?",
+          "options": [
+            "Suyuqlik zichligi, jism siqib chiqargan hajm va g erkin tushish tezlanishiga",
+            "Faqat jism yasalgan moddaning zichligi va massasiga",
+            "Idishning shakli va jismning botish chuqurligiga (siqilmas suyuqlikda)",
+            "Tashqi atmosfera bosimiga"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "F_A = ρ_suyuqlik · g · V_botirilgan formulasiga ko‘ra suyuqlik zichligi, botgan hajm va g ga bog‘liq.",
+            "To‘liq botirilgan bir xil hajmli qo‘rg‘oshin va alyuminiy sharlarga bir xil Arximed kuchi ta’sir etadi!",
+            "Siqilmas suyuqlikda to‘liq botgandan keyin chuqurlik o‘zgarishi bosimlar farqini (F_A ni) o‘zgartirmaydi.",
+            "Tashqi atmosfera bosimi suyuqlik orqali jismning yuqori va pastki yuzalariga baravar uzatilgani uchun qisqarib ketadi."
+          ]
+        },
+        {
+          "id": "q_phys_02_08_02",
+          "tier": "intermediate",
+          "difficulty": "medium",
+          "prompt": "Gorizontal quvur bo‘ylab oqayotgan ideal suvning (ρ = 1000 kg/m³) keng qismidagi tezligi v₁ = 2 m/s va statik bosimi p₁ = 140 kPa. Quvurning toraygan qismida oqim tezligi v₂ = 6 m/s bo‘lsa, u yerdagi statik bosim p₂ necha kilopaskalga teng?",
+          "options": [
+            "124 kPa",
+            "156 kPa",
+            "132 kPa",
+            "108 kPa"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Gorizontal quvur uchun Bernulli tenglamasi: p₁ + ½ρv₁² = p₂ + ½ρv₂² ⇒ p₂ = 140 000 + 500·(4 − 36) = 140 000 − 16 000 = 124 000 Pa = 124 kPa.",
+            "156 kPa tezlik oshgan joyda bosim kamayish o‘rniga 16 kPa qo‘shib yuborilganda chiqadi!",
+            "132 kPa tezliklar kvadratlari farqi o‘rniga (6 − 2)² = 16 olinganda (8 kPa ayirib) chiqadi.",
+            "108 kPa ½ koeffitsiyenti tushirib qoldirilib 32 kPa ayirilganda chiqadi."
+          ]
+        },
+        {
+          "id": "q_phys_02_08_03",
+          "tier": "advanced",
+          "difficulty": "medium",
+          "prompt": "Gidravlik pressning kichik porsheni yuzi 5 sm², katta porsheni yuzi 200 sm² ga teng. Kichik porshenga 150 N kuch bilan bosilsa, katta porshen qanday maksimal yukni muvozanatlay oladi?",
+          "options": [
+            "6000 N",
+            "375 N",
+            "3000 N",
+            "3,75 N"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Paskal qonunidan F₂ / F₁ = S₂ / S₁ ⇒ F₂ = 150 · (200 / 5) = 150 · 40 = 6000 N.",
+            "Yuzalar nisbati 40 o‘rniga 2,5 deb olingan.",
+            "40 marta yutuq o‘rniga 20 ga ko‘paytirilgan.",
+            "Katta porshenda kuch ortadi; teskari bo‘lib yuborilganda 3,75 N chiqadi."
+          ]
+        },
+        {
+          "id": "q_phys_02_08_04",
+          "tier": "national_certificate",
+          "difficulty": "hard",
+          "prompt": "Havoda dinamometrga osilgan yaxlit alyuminiy jism (ρ = 2700 kg/m³) 27 N og‘irlikni ko‘rsatdi. Jism suvga (ρ_suv = 1000 kg/m³) to‘liq botirilganda dinamometr necha nyutonni ko‘rsatadi (g = 10 m/s²)?",
+          "options": [
+            "17 N",
+            "10 N",
+            "27 N",
+            "37 N"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Jism massasi m = 27 / 10 = 2,7 kg ⇒ hajmi V = 2,7 / 2700 = 0,001 m³. Arximed kuchi F_A = 1000 · 10 · 0,001 = 10 N. Dinamometr ko‘rsatkichi P = 27 − 10 = 17 N.",
+            "10 N — bu suv tomonidan yuqoriga ko‘taruvchi Arximed kuchi; dinamometr esa ayirmani (17 N) ko‘rsatadi.",
+            "Suyuqlikka botirilganda dinamometr ko‘rsatkichi Arximed kuchiga kamayadi.",
+            "Arximed kuchi og‘irlikka qarama-qarshi yo‘nalgani uchun ayiriladi, qo‘shilmaydi."
+          ]
+        },
+        {
+          "id": "q_phys_02_08_05",
+          "tier": "aplus_challenge",
+          "difficulty": "hard",
+          "prompt": "Siqilmas suv stasionar oqayotgan gorizontal silindrik quvurning keng qismi diametri tor qismi diametridan 3 marta katta (d₁ = 3d₂). Keng qismda suv tezligi 0,4 m/s bo‘lsa, tor qismdagi suv tezligini toping.",
+          "options": [
+            "3,6 m/s",
+            "1,2 m/s",
+            "0,13 m/s",
+            "2,4 m/s"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Ko‘ndalang kesim yuzi S = πd²/4 bo‘lgani uchun S₁ / S₂ = (d₁ / d₂)² = 9. Uzluksizlik tenglamasi S₁v₁ = S₂v₂ dan v₂ = 9 · 0,4 = 3,6 m/s.",
+            "1,2 m/s diametr kvadratga oshirilmasdan 3 · 0,4 hisoblanganda chiqadi.",
+            "Tor qismda oqim sekinlashmaydi, aksincha tezlashadi.",
+            "Koeffitsiyent 9 o‘rniga 6 olinganda 2,4 m/s hosil bo‘ladi."
+          ]
+        }
+      ],
+      "reinforcement": {
+        "id": "q_phys_02_08_reinf",
+        "tier": "beginner",
+        "difficulty": "easy",
+        "prompt": "Chuqurligi 15 m bo‘lgan chuchuk suv ko‘li tubidagi faqat suv ustuni hosil qiladigan gidrostatik bosimni (ρgh) toping (ρ = 1000 kg/m³, g = 10 m/s²).",
+        "options": [
+          "150 kPa",
+          "15 kPa",
+          "250 kPa",
+          "1,5 kPa"
+        ],
+        "correctIndex": 0,
+        "explanations": [
+          "p = ρgh = 1000 · 10 · 15 = 150 000 Pa = 150 kPa.",
+          "g = 10 m/s² ko‘paytuvchisi tushirib qoldirilganda 15 kPa chiqadi.",
+          "250 kPa atmosfera bosimi (~100 kPa) qo‘shilgan to‘la mutlaq bosimga to‘g‘ri keladi; savolda faqat gidrostatik bosim so‘ralgan.",
+          "Pa dan kPa ga o‘tishda 1000 o‘rniga 10⁵ ga bo‘lingan."
+        ]
+      },
+      "summary": [
+        "Suyuqliklarda gidrostatik bosim p = p₀ + ρgh idish shakliga bog‘liq emas; tutash idishlarda ρ₁h₁ = ρ₂h₂ va gidravlik pressda F₂/F₁ = S₂/S₁ bajariladi.",
+        "Suyuqliklarda gidrostatik bosim p = ρgh, suzish sharti ρ_j ≤ ρ_s va quvurda oqim S₁v₁ = S₂v₂ bilan boshqariladi."
+      ],
+      "nextStepBridge": "Mexanika bo‘limini muvaffaqiyatli tugatdingiz! 2-modul nazorat testidan so‘ng jismlar ichidagi milliardlab ko‘rinmas zarralar olami — Molekulyar fizika va Termodinamikaga o‘tamiz!",
+      "provenance": [
+        "UZBMB Fizika fanidan Milliy sertifikat spetsifikatsiyasi (Aylanma harakat, Gravitatsiya va Suyuqliklar mexanikasi)",
+        "OpenStax University Physics Volume 1, Chapters 13–14: Gravitation & Fluid Mechanics (CC BY 4.0)"
+      ]
+    }
+  ]
+}

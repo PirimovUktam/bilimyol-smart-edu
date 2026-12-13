@@ -60,6 +60,8 @@ export interface LessonStep {
   masteryCheckpoint?: 'application' | 'retrieval';
   computerVisual?: ComputerVisual;
   computerActivity?: ComputerActivity;
+  physicsVisual?: PhysicsVisual;
+  physicsLab?: PhysicsLabConfig;
   media?: LessonMedia;
 }
 
@@ -125,4 +127,133 @@ export interface Lesson {
   /** Set when AI failed and this is a deterministic demo fallback lesson. */
   isDeterministicFallback?: boolean;
   computerContent?: ComputerLessonContent;
+  physicsContent?: PhysicsLessonContent;
+}
+
+export type PhysicsSimKind =
+  | 'measurement_si'
+  | 'measurement_error'
+  | 'math_trig_toolkit'
+  | 'vector_addition'
+  | 'motion_graphs'
+  | 'kinematics_1d'
+  | 'projectile_freefall'
+  | 'newton_dynamics'
+  | 'energy_skate_ramp'
+  | 'momentum_collisions'
+  | 'rotational_statics'
+  | 'universal_gravitation'
+  | 'buoyancy_archimedes'
+  | 'kinetic_gas_particles'
+  | 'ideal_gas_laws'
+  | 'humidity_surface_tension'
+  | 'solids_elasticity_young'
+  | 'calorimetry_heating'
+  | 'thermodynamic_engine'
+  | 'coulomb_electric_field'
+  | 'capacitor_lab'
+  | 'ohm_circuit_lab'
+  | 'series_parallel_circuits'
+  | 'kirchhoff_networks'
+  | 'current_in_media_electrolysis'
+  | 'magnetic_induction'
+  | 'ac_transformer_lab'
+  | 'harmonic_oscillator'
+  | 'resonance_damping'
+  | 'wave_propagation'
+  | 'lc_electromagnetic_wave'
+  | 'snell_refraction'
+  | 'spherical_mirror_lab'
+  | 'thin_lens_optics'
+  | 'double_slit_interference'
+  | 'polarization_malus'
+  | 'relativistic_kinematics'
+  | 'relativistic_energy'
+  | 'photoelectric_effect'
+  | 'bohr_atom_levels'
+  | 'radioactive_decay'
+  | 'nuclear_fission_fusion';
+
+export type PhysicsDiagramKind =
+  | 'vectors'
+  | 'mechanics'
+  | 'fluids'
+  | 'thermodynamics'
+  | 'electrostatics'
+  | 'circuit'
+  | 'magnetism'
+  | 'waves'
+  | 'optics'
+  | 'relativity'
+  | 'quantum';
+
+export interface PhysicsVisual {
+  kind: PhysicsDiagramKind;
+  simKind: PhysicsSimKind;
+  title: string;
+  caption: string;
+  altText: string;
+  callouts: { symbol: string; label: string; valueHint?: string }[];
+}
+
+export interface PhysicsSliderSpec {
+  id: string;
+  symbol: string;
+  label: string;
+  unit: string;
+  min: number;
+  max: number;
+  step: number;
+  defaultValue: number;
+}
+
+export interface PhysicsLabConfig {
+  simKind: PhysicsSimKind;
+  title: string;
+  goal: string;
+  formulaLatex: string;
+  predictionPrompt: string;
+  predictionOptions: string[];
+  correctPredictionIndex: number;
+  predictionExplanation: string;
+  instructions: string[];
+  conclusion: string;
+  safetyLevel: 'safe_home' | 'virtual_only';
+  safetyNote: string;
+  sliders?: PhysicsSliderSpec[];
+}
+
+export interface PhysicsWorkedExample {
+  title: string;
+  problem: string;
+  given: string;
+  formulaLatex: string;
+  solutionSteps: string[];
+  answer: string;
+  resultText?: string;
+}
+
+export interface PhysicsPracticalActivity {
+  title: string;
+  goal: string;
+  safetyLevel: 'safe_home' | 'virtual_only';
+  safetyRules: string[];
+  measuredQuantities: string[];
+  steps: string[];
+  expectedOutcome: string;
+}
+
+export interface PhysicsLessonContent {
+  moduleId: string;
+  moduleTitle: string;
+  description: string;
+  priorKnowledge: string[];
+  objectives: string[];
+  phenomenon: string;
+  terms: { term: string; symbol?: string; siUnit?: string; meaning: string; en: string; ru: string }[];
+  workedExamples: PhysicsWorkedExample[];
+  practicalActivity: PhysicsPracticalActivity;
+  commonMistakes: string[];
+  summary: string[];
+  nextStepBridge: string;
 }

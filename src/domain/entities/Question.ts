@@ -4,6 +4,13 @@ import type { LessonMedia } from './LessonMedia';
 
 export type CefrLevelId = 'Pre-A1' | 'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'C2';
 
+export type PhysicsAssessmentTier =
+  | 'beginner'
+  | 'intermediate'
+  | 'advanced'
+  | 'national_certificate'
+  | 'aplus_challenge';
+
 export type QuestionType =
   | 'multiple_choice'
   | 'text_input'
@@ -41,6 +48,7 @@ export interface Question {
   skillId: string;
   skillDomain?: string;
   cefrLevel?: CefrLevelId;
+  physicsTier?: PhysicsAssessmentTier;
   topic?: string;
   isPlacement?: boolean;
   text: string;

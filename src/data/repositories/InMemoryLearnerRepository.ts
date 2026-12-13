@@ -337,6 +337,8 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
     if (!this.profile.completedLessonIds.includes(lessonId)) {
       const roadmapNodes = courseId === 'course_computer_literacy_01'
         ? (await import('../datasources/computerLiteracy')).COMPUTER_LITERACY_ROADMAP
+        : courseId === 'course_physics_01'
+        ? (await import('../datasources/physics')).PHYSICS_ROADMAP
         : courseId
         ? SEED_ROADMAP_NODES[courseId] || []
         : Object.values(SEED_ROADMAP_NODES).flat();
@@ -396,6 +398,17 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
     if (!matchedQuestion && request.courseId === 'course_computer_literacy_01') {
       const { COMPUTER_LITERACY_LESSONS } = await import('../datasources/computerLiteracy');
       for (const lesson of Object.values(COMPUTER_LITERACY_LESSONS)) {
+        const question = lesson.steps.find((step) => step.interactiveQuestion?.id === request.questionId)?.interactiveQuestion;
+        if (question) { matchedQuestion = question; break; }
+      }
+    }
+    if (!matchedQuestion && request.courseId === 'course_physics_01') {
+      const { PHYSICS_LESSONS } = await import('../datasources/physics');
+      for (const lesson of Object.values(PHYSICS_LESSONS)) {
+        if (lesson.reinforcementExercise?.id === request.questionId) {
+          matchedQuestion = lesson.reinforcementExercise;
+          break;
+        }
         const question = lesson.steps.find((step) => step.interactiveQuestion?.id === request.questionId)?.interactiveQuestion;
         if (question) { matchedQuestion = question; break; }
       }

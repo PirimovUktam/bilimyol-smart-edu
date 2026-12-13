@@ -594,7 +594,12 @@ class AppStrings {
     SubjectType.english => _t('Xorijiy til', 'Иностранный язык'),
     SubjectType.it => _t('Kompyuter savodxonligi', 'Компьютерная грамотность'),
     SubjectType.logic => _t('Tafakkur', 'Логика и мышление'),
+    SubjectType.physics => _t('Tabiiy va aniq fanlar', 'Физика и естествознание'),
   };
+  String get entryPhysics => _t(
+    'Fizik hodisalarni virtual laboratoriyalar, grafiklar va Milliy sertifikat A+ masalalari orqali bosqichma-bosqich o‘zlashtirish.',
+    'Освоение физики от базовых явлений и виртуальных лабораторий до задач уровня A+ Национального сертификата.',
+  );
   String localizedCourseTitle(Course course) {
     if (!isRu) return course.title;
     return switch (course.id) {

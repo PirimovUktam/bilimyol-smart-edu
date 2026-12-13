@@ -5,8 +5,16 @@ function key(accountId: string, lesson: Lesson) {
 }
 
 function safePosition(lesson: Lesson, index: number) {
-  const exercise = lesson.steps.findIndex((step) => step.interactiveQuestion || step.type === 'interactive_question');
-  const last = exercise === -1 ? lesson.steps.length - 1 : exercise;
+  const gated = lesson.steps.findIndex(
+    (step) =>
+      Boolean(
+        step.interactiveQuestion ||
+          step.type === 'interactive_question' ||
+          step.physicsLab ||
+          step.computerActivity,
+      ),
+  );
+  const last = gated === -1 ? lesson.steps.length - 1 : gated;
   return Number.isInteger(index) && index >= 0 ? Math.max(0, Math.min(last, index)) : 0;
 }
 

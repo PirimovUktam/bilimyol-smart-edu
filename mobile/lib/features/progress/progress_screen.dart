@@ -15,6 +15,7 @@ import '../../core/widgets/subject_icon.dart';
 import '../../core/widgets/yolchi_ai_mascot.dart';
 import '../../data/datasources/courses_data.dart';
 import '../../data/datasources/computer_literacy_curriculum.dart';
+import '../../data/datasources/physics_curriculum.dart';
 import '../../domain/entities/course.dart';
 import '../../domain/personalization/learning_start.dart';
 import '../../domain/personalization/skill_scoring_engine.dart';
@@ -249,6 +250,11 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
                   'course_logic',
                   seedCourses[2],
                 );
+                final physCourse = _resolveCourse(
+                  courseState.courses,
+                  physicsCourseId,
+                  physicsCourse,
+                );
 
                 final badges = progressBadges(profile, s);
                 final earnedCount = badges.where((b) => b.earned).length;
@@ -479,6 +485,18 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
                                     )
                                   : 0,
                               visual: subjectVisual(SubjectType.logic, c),
+                            ),
+                            const SizedBox(height: 12),
+                            _SubjectBar(
+                              title: s.localizedCourseTitle(physCourse),
+                              percent:
+                                  (profile.scoresByCourse[physicsCourseId] !=
+                                      null)
+                                  ? SkillScoringEngine.computeOverallScore(
+                                      profile.scoresByCourse[physicsCourseId]!,
+                                    )
+                                  : 0,
+                              visual: subjectVisual(SubjectType.physics, c),
                             ),
                           ],
                         ),

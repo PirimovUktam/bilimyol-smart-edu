@@ -1,4 +1,4 @@
-import { legacyUzbekSpelling, updatedCourseText, updatedUzbekSpelling } from '@/core/locales/uzbekAlphabet';
+import { legacyUzbekSpelling, updatedCourseText } from '@/core/locales/uzbekAlphabet';
 import { ICourseRepository } from '@/domain/repositories/ICourseRepository';
 import { Course } from '@/domain/entities/Course';
 import { Skill } from '@/domain/entities/Skill';
@@ -40,9 +40,9 @@ export function mapCourseSubject(row: { id: string; subject?: string | null }): 
  */
 export const mapCourseRow = (c: Record<string, unknown>): Course => ({
   id: c.id as string,
-  title: updatedUzbekSpelling(c.title as string),
+  title: updatedCourseText(c.title as string, c.id as string),
   subject: mapCourseSubject({ id: c.id as string, subject: (c.subject as string | null) ?? null }),
-  description: updatedUzbekSpelling((c.description as string) || ''),
+  description: updatedCourseText((c.description as string) || '', c.id as string),
   iconName: (c.icon_name as string) || 'BookOpen',
   primaryColor: (c.primary_color_hex as string) || '#4F46E5',
   secondaryColor: (c.secondary_color_hex as string) || '#818CF8',
@@ -145,9 +145,9 @@ export class SupabaseCourseRepository implements ICourseRepository {
       return data.map((s) => ({
         id: s.id,
         courseId: s.course_id,
-        name: updatedUzbekSpelling(s.name),
+        name: updatedCourseText(s.name, s.course_id),
         code: s.code,
-        description: updatedUzbekSpelling(s.description || ''),
+        description: updatedCourseText(s.description || '', s.course_id),
         order: s.order_index ?? 0,
         orderIndex: s.order_index,
         iconName: s.icon_name || 'Target',

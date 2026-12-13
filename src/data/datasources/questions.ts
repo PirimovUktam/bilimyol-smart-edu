@@ -1,6 +1,7 @@
 import { Question } from '@/domain/entities/Question';
 import { permuteQuestionOptions } from '@/core/utils/questionOptionOrder';
 import englishPlacementBankJson from '../../../content/english/placement-questions.json';
+import { PHYSICS_PLACEMENT_QUESTIONS } from './physicsPlacement';
 
 // Raw authored bank. Options are written with the correct answer first for
 // readability, then deterministically permuted below so learners never see a
@@ -336,9 +337,12 @@ const PLACEMENT_QUESTIONS_RAW: Record<string, Question[]> = {
   ],
 };
 
-export const PLACEMENT_QUESTIONS: Record<string, Question[]> = Object.fromEntries(
-  Object.entries(PLACEMENT_QUESTIONS_RAW).map(([courseId, questions]) => [
-    courseId,
-    questions.map(permuteQuestionOptions),
-  ])
-);
+export const PLACEMENT_QUESTIONS: Record<string, Question[]> = {
+  ...Object.fromEntries(
+    Object.entries(PLACEMENT_QUESTIONS_RAW).map(([courseId, questions]) => [
+      courseId,
+      questions.map(permuteQuestionOptions),
+    ])
+  ),
+  course_physics_01: PHYSICS_PLACEMENT_QUESTIONS,
+};

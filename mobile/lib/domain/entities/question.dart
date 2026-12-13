@@ -130,6 +130,7 @@ class Question {
   final String skillId;
   final String? skillDomain;
   final String? cefrLevel;
+  final String? physicsTier;
   final String? topic;
   final String evaluationMode;
   final String text;
@@ -166,6 +167,7 @@ class Question {
     required this.skillId,
     this.skillDomain,
     this.cefrLevel,
+    this.physicsTier,
     this.topic,
     this.evaluationMode = 'deterministic',
     required this.text,
@@ -299,6 +301,7 @@ class Question {
     String? skillId,
     String? skillDomain,
     String? cefrLevel,
+    String? physicsTier,
     String? topic,
     String? evaluationMode,
     String? text,
@@ -335,6 +338,7 @@ class Question {
       skillId: skillId ?? this.skillId,
       skillDomain: skillDomain ?? this.skillDomain,
       cefrLevel: cefrLevel ?? this.cefrLevel,
+      physicsTier: physicsTier ?? this.physicsTier,
       topic: topic ?? this.topic,
       evaluationMode: evaluationMode ?? this.evaluationMode,
       text: text ?? this.text,

@@ -49,6 +49,13 @@ import { clearLessonPosition, readLessonPosition, saveLessonPosition } from './r
 import { DictionaryLookup } from '@/features/dictionary/DictionaryLookup';
 import { ComputerLiteracyActivity } from './ComputerLiteracyActivity';
 import { ComputerLiteracyVisual } from './ComputerLiteracyVisual';
+import { PhysicsVirtualLab } from './PhysicsVirtualLab';
+import { PhysicsVisualDiagram } from './PhysicsVisualDiagram';
+import {
+  PHYSICS_DOMAIN_LABELS,
+  PHYSICS_TIER_LABELS,
+  estimatePhysicsCertificateGrade,
+} from '@/data/datasources/physicsCatalog';
 
 function hashString(value: string): number {
   let h = 2166136261;
@@ -108,10 +115,14 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     showAIPanel,
     showReinforcementModal,
     isCompleted,
+    answeredQuestionIds,
+    completedPracticeStepIds,
     correctAnswerCount,
     consecutiveMistakes,
     loadLesson,
     clearSession,
+    markPracticeStepCompleted,
+    resetPracticeStep,
     nextStep,
     prevStep,
     goToStep,
@@ -135,7 +146,6 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
   const [checkedRubricIds, setCheckedRubricIds] = useState<string[]>([]);
   const [localInputError, setLocalInputError] = useState<string | null>(null);
   const [hasSubmittedCurrent, setHasSubmittedCurrent] = useState<boolean>(false);
-  const [completedComputerActivityIds, setCompletedComputerActivityIds] = useState<string[]>([]);
   const [help, setHelp] = useState<'tutor' | 'dictionary' | null>(null);
   const restoredSessionKey = useRef<string | null>(null);
   const textInputRef = useRef<HTMLInputElement | null>(null);
@@ -153,7 +163,6 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     setCheckedRubricIds([]);
     setLocalInputError(null);
     setHasSubmittedCurrent(false);
-    setCompletedComputerActivityIds([]);
     // Leaving the lesson invalidates pending completion/profile work as well
     // as answer evaluation, even when no other lesson is opened next.
     return () => clearSession();
@@ -195,10 +204,14 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
   }, [account, currentLesson, lessonSessionId, lessonId, activeCourse?.id, currentStepIndex, isCompleted, goToStep]);
 
   const currentStep = currentLesson?.steps[currentStepIndex];
-  const supportsComputerLessonNavigation = activeCourse?.id === 'course_computer_literacy_01';
-  const computerActivityComplete = Boolean(currentStep && completedComputerActivityIds.includes(currentStep.id));
+  const supportsComputerLessonNavigation =
+    activeCourse?.id === 'course_computer_literacy_01' || activeCourse?.id === 'course_physics_01';
+  const computerActivityComplete = Boolean(currentStep && completedPracticeStepIds.includes(currentStep.id));
+  const physicsLabComplete = Boolean(currentStep && completedPracticeStepIds.includes(currentStep.id));
   const canOpenComputerStep = (index: number) => !currentLesson?.steps.some((step, stepIndex) =>
-    stepIndex < index && step.computerActivity && !completedComputerActivityIds.includes(step.id));
+    stepIndex < index &&
+    ((step.computerActivity && !completedPracticeStepIds.includes(step.id)) ||
+      (step.physicsLab && !completedPracticeStepIds.includes(step.id))));
   const interactiveQ = currentStep?.interactiveQuestion;
 
   const shuffledRightPairs = useMemo<WordMatchPair[]>(() => {
@@ -521,6 +534,42 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
           <Button variant="outline" size="sm" onClick={onBackToRoadmap}
             leftIcon={<ArrowLeft aria-hidden="true" className="size-4" />} className="min-h-11">{t('lesson.backPath')}</Button>
         </div>} />
+      {currentLesson.physicsContent && currentStepIndex === 0 && currentLesson.physicsContent.objectives.length > 0 && (
+        <section className="space-y-3 rounded-2xl border border-hairline bg-paper p-4 sm:p-5" aria-labelledby="physics-lesson-objectives">
+          <div className="space-y-1">
+            <span className="highlight">PHENOMENON → EXPERIMENT → MASTER · {currentLesson.physicsContent.moduleTitle}</span>
+            <h2 id="physics-lesson-objectives" className="heading text-base font-extrabold text-ink">Darsning o‘quv maqsadlari</h2>
+          </div>
+          <ul className="space-y-1.5 text-sm text-graphite">
+            {currentLesson.physicsContent.objectives.map((objective) => (
+              <li key={objective} className="flex gap-2">
+                <CheckCircle2 aria-hidden="true" className="mt-0.5 size-4 shrink-0 text-brand" />
+                <span>{objective}</span>
+              </li>
+            ))}
+          </ul>
+          {currentLesson.physicsContent.terms.length > 0 && (
+            <details>
+              <summary className="min-h-11 cursor-pointer py-2 text-sm font-semibold text-brand-dark">
+                Fizik kattaliklar va SI atamalari ({currentLesson.physicsContent.terms.length})
+              </summary>
+              <dl className="grid gap-2 sm:grid-cols-2">
+                {currentLesson.physicsContent.terms.map((term) => (
+                  <div key={`${term.term}-${term.en}`} className="rounded-xl border border-hairline bg-canvas p-3">
+                    <dt className="flex flex-wrap items-center gap-1.5 font-bold text-ink">
+                      <span>{term.term}</span>
+                      {term.symbol && <span className="rounded bg-brand/10 px-1.5 py-0.5 font-mono text-xs text-brand-dark">{term.symbol}</span>}
+                      {term.siUnit && <span className="rounded bg-emerald-50 px-1.5 py-0.5 font-mono text-xs text-emerald-700">[{term.siUnit}]</span>}
+                    </dt>
+                    <dd className="mt-1 text-sm text-graphite">{term.meaning}</dd>
+                    <dd className="mt-1 text-xs text-slatefine">EN: {term.en} · RU: {term.ru}</dd>
+                  </div>
+                ))}
+              </dl>
+            </details>
+          )}
+        </section>
+      )}
       {currentLesson.computerContent && currentStepIndex === 0 && (
         <section className="space-y-3 rounded-2xl border border-hairline bg-paper p-4 sm:p-5" aria-labelledby="computer-lesson-objectives">
           <div><p className="text-xs font-semibold text-slatefine">{currentLesson.computerContent.moduleTitle}</p><h2 id="computer-lesson-objectives" className="text-base font-bold text-ink">Darsdan keyingi maqsadlar</h2></div>
@@ -600,7 +649,17 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
             </div>
 
             {/* Step Content Description */}
-            <div className="text-sm text-slatefine sm:text-base"><LearningText text={localizedStepContent} /></div>
+            {currentLesson.physicsContent &&
+            currentStep.stepNumber === 6 &&
+            currentLesson.physicsContent.workedExamples.length > 0 ? (
+              <p className="text-sm text-slatefine sm:text-base">
+                {language === 'ru'
+                  ? 'Разберите пошаговые решения типовых задач с переводом величин в единицы СИ:'
+                  : 'Quyidagi namunaviy masalalarni SI birliklariga o‘tkazish va bosqichma-bosqich yechim mantiqiga e’tibor berib tahlil qiling:'}
+              </p>
+            ) : (
+              <div className="text-sm text-slatefine sm:text-base"><LearningText text={localizedStepContent} /></div>
+            )}
 
             {currentStep.media && (
               <LessonMediaPlayer media={currentStep.media} accountId={account?.id} lessonId={currentLesson.id} />
@@ -611,9 +670,50 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
               key={`${currentLesson.id}-${currentStep.id}`}
               activity={currentStep.computerActivity}
               lessonId={currentLesson.id}
-              onComplete={() => setCompletedComputerActivityIds((ids) => ids.includes(currentStep.id) ? ids : [...ids, currentStep.id])}
-              onReset={() => setCompletedComputerActivityIds((ids) => ids.filter((id) => id !== currentStep.id))}
+              onComplete={() => markPracticeStepCompleted(currentStep.id)}
+              onReset={() => resetPracticeStep(currentStep.id)}
             />}
+            {currentStep.physicsVisual && <PhysicsVisualDiagram visual={currentStep.physicsVisual} />}
+            {currentStep.physicsLab && (
+              <PhysicsVirtualLab
+                key={`${currentLesson.id}-${currentStep.id}`}
+                lab={currentStep.physicsLab}
+                lessonId={currentLesson.id}
+                onComplete={() => markPracticeStepCompleted(currentStep.id)}
+                onReset={() => resetPracticeStep(currentStep.id)}
+              />
+            )}
+            {currentLesson.physicsContent &&
+              currentStep.stepNumber === 6 &&
+              currentLesson.physicsContent.workedExamples.length > 0 && (
+                <div className="flex min-w-0 flex-col gap-4">
+                  {currentLesson.physicsContent.workedExamples.map((we) => (
+                    <article
+                      key={we.title}
+                      className="min-w-0 space-y-3 rounded-2xl border border-hairline bg-canvas p-4 sm:p-5"
+                    >
+                      <h3 className="heading text-base font-extrabold text-ink">{we.title}</h3>
+                      <p className="text-sm leading-relaxed text-graphite">{we.problem}</p>
+                      <div className="flex min-w-0 flex-wrap items-center gap-2 text-xs">
+                        <span className="max-w-full break-words rounded-lg bg-paper px-2.5 py-1 font-mono font-semibold text-brand-dark border border-hairline">
+                          Berilgan: {we.given}
+                        </span>
+                        <span className="max-w-full min-w-0 overflow-x-auto rounded-lg bg-paper px-2.5 py-1 font-mono text-ink border border-hairline">
+                          <Formula source={we.formulaLatex} />
+                        </span>
+                      </div>
+                      <ol className="list-decimal space-y-1 pl-5 text-sm text-graphite">
+                        {we.solutionSteps.map((st, idx) => (
+                          <li key={idx}>{st}</li>
+                        ))}
+                      </ol>
+                      <p className="inline-block rounded-xl bg-emerald-50 px-3 py-1.5 font-mono text-xs font-bold text-emerald-800 border border-emerald-200">
+                        Javob: {we.resultText ?? we.answer}
+                      </p>
+                    </article>
+                  ))}
+                </div>
+              )}
 
             {/* Highlights */}
             {localizedHighlights && localizedHighlights.length > 0 && (
@@ -632,10 +732,10 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
 
             {/* Step Formula Data (if any) */}
             {currentStep.formulaData && (
-              <div className="p-6 bg-navy text-white rounded-xl border border-slate-700/80 space-y-4 shadow-md">
-                <div className="text-center space-y-1">
+              <div className="min-w-0 p-4 sm:p-6 bg-navy text-white rounded-xl border border-slate-700/80 space-y-4 shadow-md">
+                <div className="min-w-0 text-center space-y-1">
                   <span className="font-mono text-[10px] text-slate-400 uppercase tracking-widest font-bold">{t('lesson.formula')}</span>
-                  <div className="text-2xl sm:text-3xl font-mono font-bold text-path py-1">
+                  <div className="max-w-full overflow-x-auto text-xl sm:text-3xl font-mono font-bold text-path py-1">
                     <Formula source={currentStep.formulaData.latex} display />
                   </div>
                   <p className="text-xs text-slate-300">{currentStep.formulaData.description}</p>
@@ -694,9 +794,42 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                       <Sparkles className="w-4 h-4 text-brand" />
                       <span>{t(currentStep.masteryCheckpoint ? 'lesson.masteryCheck' : 'lesson.finalQuestion')}</span>
                     </div>
-                    {isSelfAssessed && (
-                      <Badge variant="indigo" size="sm">{t('lesson.selfAssessedBadge')}</Badge>
-                    )}
+                    <div className="flex flex-wrap items-center gap-2">
+                      {currentLesson.courseId === 'course_physics_01' &&
+                        currentStep.title.startsWith('10. Mustahkamlash') && (
+                          <Badge variant="emerald" size="sm">
+                            {language === 'ru' ? 'Закрепление' : 'Mustahkamlash mashqi'}
+                          </Badge>
+                        )}
+                      {interactiveQ.skillDomain && PHYSICS_DOMAIN_LABELS[interactiveQ.skillDomain] && (
+                        <Badge variant="slate" size="sm">
+                          {language === 'ru'
+                            ? PHYSICS_DOMAIN_LABELS[interactiveQ.skillDomain].ru
+                            : PHYSICS_DOMAIN_LABELS[interactiveQ.skillDomain].uz}
+                        </Badge>
+                      )}
+                      {interactiveQ.physicsTier && (
+                        <Badge
+                          variant={
+                            interactiveQ.physicsTier === 'aplus_challenge'
+                              ? 'amber'
+                              : interactiveQ.physicsTier === 'national_certificate'
+                              ? 'indigo'
+                              : interactiveQ.physicsTier === 'beginner'
+                              ? 'emerald'
+                              : 'slate'
+                          }
+                          size="sm"
+                        >
+                          {language === 'ru'
+                            ? PHYSICS_TIER_LABELS[interactiveQ.physicsTier].ru
+                            : PHYSICS_TIER_LABELS[interactiveQ.physicsTier].uz}
+                        </Badge>
+                      )}
+                      {isSelfAssessed && (
+                        <Badge variant="indigo" size="sm">{t('lesson.selfAssessedBadge')}</Badge>
+                      )}
+                    </div>
                   </div>
                   <h3 className="font-display text-base sm:text-lg font-bold text-ink">
                     {localizedQuestionText}
@@ -1261,6 +1394,281 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
               </div>
             )}
 
+            {/* Milliy Sertifikat Diagnostic Error Analysis (Physics Final Step) */}
+            {!interactiveQ && isFinalStep && currentLesson.courseId === 'course_physics_01' && (() => {
+              const quizItems = currentLesson.steps.flatMap((step, stepIndex) =>
+                step.interactiveQuestion
+                  ? [{
+                      stepIndex,
+                      stepNumber: step.stepNumber,
+                      stepTitle: step.title,
+                      question: step.interactiveQuestion,
+                      passed: answeredQuestionIds.includes(step.interactiveQuestion.id),
+                    }]
+                  : [],
+              );
+              const labItems = currentLesson.steps.flatMap((step, stepIndex) =>
+                step.physicsLab
+                  ? [{
+                      stepIndex,
+                      stepNumber: step.stepNumber,
+                      title: step.physicsLab.title,
+                      completed: completedPracticeStepIds.includes(step.id),
+                    }]
+                  : [],
+              );
+              const totalQuiz = quizItems.length;
+              const passedQuiz = quizItems.filter((item) => item.passed).length;
+              const requiredQuiz = Math.ceil(totalQuiz * 0.8);
+              const scorePct = totalQuiz > 0 ? Math.round((passedQuiz / totalQuiz) * 100) : 0;
+              const allLabsDone = labItems.every((lab) => lab.completed);
+              const readyToComplete = passedQuiz >= requiredQuiz && allLabsDone;
+              const gradeEstimate = estimatePhysicsCertificateGrade(scorePct);
+
+              const domainMap = new Map<
+                string,
+                { domainId: string; total: number; passed: number; firstMissedStepIndex: number | null }
+              >();
+              for (const item of quizItems) {
+                const domainId = item.question.skillDomain ?? currentLesson.moduleId ?? 'phys_m01';
+                const existing = domainMap.get(domainId) ?? {
+                  domainId,
+                  total: 0,
+                  passed: 0,
+                  firstMissedStepIndex: null,
+                };
+                existing.total += 1;
+                if (item.passed) {
+                  existing.passed += 1;
+                } else if (existing.firstMissedStepIndex === null) {
+                  existing.firstMissedStepIndex = item.stepIndex;
+                }
+                domainMap.set(domainId, existing);
+              }
+              const domainStats = Array.from(domainMap.values());
+              const isMultiDomainExam = domainStats.length > 1;
+              const strongDomains = domainStats.filter((d) => d.total > 0 && d.passed / d.total >= 0.8);
+              const weakDomains = domainStats.filter((d) => d.total > 0 && d.passed / d.total < 0.8);
+
+              return (
+                <section
+                  data-testid="physics-error-analysis"
+                  className="min-w-0 space-y-4 rounded-2xl border border-hairline bg-canvas p-3.5 sm:p-5 shadow-sm"
+                >
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <div className="space-y-1">
+                      <span className="highlight">
+                        {language === 'ru' ? 'Диагностика и разбор ошибок' : 'Milliy sertifikat · Xatolar tahlili'}
+                      </span>
+                      <h3 className="heading text-base sm:text-lg font-extrabold text-ink">
+                        {language === 'ru'
+                          ? `Результат проверки: ${passedQuiz} / ${totalQuiz} (${scorePct}%)`
+                          : `Bilim tekshiruvi natijasi: ${passedQuiz} / ${totalQuiz} (${scorePct}%)`}
+                      </h3>
+                    </div>
+                    <Badge variant={scorePct >= 90 && allLabsDone ? 'emerald' : readyToComplete ? 'indigo' : 'amber'} size="sm">
+                      {scorePct >= 90 && allLabsDone
+                        ? 'A+ Daraja'
+                        : readyToComplete
+                          ? (language === 'ru' ? 'Порог 80% пройден' : '80% mezon bajarildi')
+                          : (language === 'ru' ? 'Нужно доработать (<80%)' : 'Qayta ishlash zarur (<80%)')}
+                    </Badge>
+                  </div>
+
+                  {/* Estimated Milliy Sertifikat Grade Band */}
+                  <div
+                    data-testid="physics-certificate-band"
+                    className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-brand/35 bg-paper px-3.5 py-3"
+                  >
+                    <div className="min-w-0 flex-1 space-y-0.5">
+                      <p className="text-[11px] font-bold uppercase tracking-wider text-slatefine">
+                        {language === 'ru'
+                          ? 'Оценка уровня Национального сертификата'
+                          : 'Taxminiy Milliy sertifikat darajasi'}
+                      </p>
+                      <p className="break-words text-xs sm:text-sm font-bold text-ink">
+                        {language === 'ru' ? gradeEstimate.labelRu : gradeEstimate.labelUz}
+                      </p>
+                    </div>
+                    <span
+                      className={`inline-flex min-w-12 items-center justify-center rounded-xl px-3 py-1.5 font-mono text-sm font-black ${
+                        gradeEstimate.band === 'A+' || gradeEstimate.band === 'A'
+                          ? 'bg-emerald-600 text-white'
+                          : gradeEstimate.band === 'B+' || gradeEstimate.band === 'B'
+                          ? 'bg-indigo-600 text-white'
+                          : gradeEstimate.band === 'C+' || gradeEstimate.band === 'C'
+                          ? 'bg-amber-600 text-white'
+                          : 'bg-rose-600 text-white'
+                      }`}
+                    >
+                      {gradeEstimate.band === 'below' ? '<46' : gradeEstimate.band}
+                    </span>
+                  </div>
+
+                  <p className="text-xs sm:text-sm text-graphite">
+                    {readyToComplete
+                      ? (language === 'ru'
+                          ? 'Все обязательные критерии выполнены. Вы можете завершить урок или повторить оставшиеся задачи.'
+                          : `O‘tish mezoni (kamida ${requiredQuiz}/${totalQuiz} ta to‘g‘ri javob${labItems.length ? ' va virtual laboratoriya' : ''}) bajarildi.`)
+                      : (language === 'ru'
+                          ? `Для завершения требуется минимум ${requiredQuiz} из ${totalQuiz} верных ответов${labItems.length ? ' и подтверждение виртуальной лаборатории' : ''}. Нажмите на пункт ниже для перехода.`
+                          : `Yakunlash uchun kamida ${requiredQuiz}/${totalQuiz} ta (80%) to‘g‘ri javob${labItems.length ? ' hamda virtual laboratoriya xulosasi' : ''} zarur. Quyidagi bandni bosib to‘g‘ridan-to‘g‘ri o‘sha savolga qayting:`)}
+                  </p>
+
+                  {/* Per-Domain Strengths & Weaknesses Breakdown (Multi-domain Mock Exam) */}
+                  {isMultiDomainExam && (
+                    <div
+                      data-testid="physics-domain-breakdown"
+                      className="space-y-3 rounded-xl border border-hairline bg-paper p-3.5"
+                    >
+                      <div className="flex flex-wrap items-center justify-between gap-2">
+                        <h4 className="text-xs sm:text-sm font-extrabold text-ink">
+                          {language === 'ru'
+                            ? 'Диагностика по разделам физики (8 модулей)'
+                            : 'Fizika bo‘limlari bo‘yicha diagnostika (8 modul)'}
+                        </h4>
+                        <span className="text-[11px] font-semibold text-slatefine">
+                          {language === 'ru'
+                            ? `Сильные: ${strongDomains.length} · Повторить: ${weakDomains.length}`
+                            : `Kuchli: ${strongDomains.length} ta · Mustahkamlash zarur: ${weakDomains.length} ta`}
+                        </span>
+                      </div>
+
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                        {domainStats.map((stat) => {
+                          const labelObj = PHYSICS_DOMAIN_LABELS[stat.domainId];
+                          const domainTitle = labelObj
+                            ? (language === 'ru' ? labelObj.ru : labelObj.uz)
+                            : stat.domainId;
+                          const pct = Math.round((stat.passed / stat.total) * 100);
+                          const strong = pct >= 80;
+                          return (
+                            <div
+                              key={stat.domainId}
+                              className={`flex items-center justify-between gap-2 rounded-lg border px-3 py-2 text-xs ${
+                                strong
+                                  ? 'border-mint/40 bg-mint/10 text-ink'
+                                  : 'border-amber/40 bg-amber/10 text-ink'
+                              }`}
+                            >
+                              <div className="min-w-0 flex-1">
+                                <p className="truncate font-bold text-ink">{domainTitle}</p>
+                                <p className="text-[11px] text-graphite">
+                                  {stat.passed} / {stat.total} ({pct}%)
+                                </p>
+                              </div>
+                              {stat.firstMissedStepIndex !== null ? (
+                                <button
+                                  type="button"
+                                  onClick={() => goToStep(stat.firstMissedStepIndex as number)}
+                                  className="shrink-0 cursor-pointer rounded-md border border-brand/45 bg-sand px-2 py-1 text-[11px] font-bold text-ink hover:bg-brand/25"
+                                >
+                                  {language === 'ru' ? 'К вопросу →' : 'Savolga →'}
+                                </button>
+                              ) : (
+                                <span className="font-mono text-[11px] font-bold text-mint">100% ✓</span>
+                              )}
+                            </div>
+                          );
+                        })}
+                      </div>
+
+                      {weakDomains.length > 0 && (
+                        <p className="rounded-lg border border-amber/40 bg-amber/12 px-3 py-2 text-xs font-medium text-ink">
+                          {language === 'ru' ? 'Рекомендуем повторить: ' : 'Mustahkamlash tavsiya etiladigan bo‘limlar: '}
+                          <span className="font-bold text-amber-300">
+                            {weakDomains
+                              .map((d) =>
+                                PHYSICS_DOMAIN_LABELS[d.domainId]
+                                  ? (language === 'ru'
+                                      ? PHYSICS_DOMAIN_LABELS[d.domainId].shortRu
+                                      : PHYSICS_DOMAIN_LABELS[d.domainId].shortUz)
+                                  : d.domainId,
+                              )
+                              .join(', ')}
+                          </span>
+                        </p>
+                      )}
+                    </div>
+                  )}
+
+                  {labItems.some((lab) => !lab.completed) && (
+                    <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-amber/45 bg-amber/15 px-3.5 py-2.5 text-xs sm:text-sm">
+                      <span className="font-semibold text-ink">
+                        {language === 'ru'
+                          ? 'Виртуальная лаборатория ещё не подтверждена'
+                          : 'Virtual laboratoriya xulosasi hali tasdiqlanmagan'}
+                      </span>
+                      {labItems.filter((lab) => !lab.completed).map((lab) => (
+                        <button
+                          key={lab.stepIndex}
+                          type="button"
+                          onClick={() => goToStep(lab.stepIndex)}
+                          className="cursor-pointer rounded-lg bg-amber-600 px-3 py-1.5 text-xs font-bold text-white hover:bg-amber-700"
+                        >
+                          {language === 'ru' ? `Открыть шаг ${lab.stepNumber} →` : `${lab.stepNumber}-qadamga qaytish →`}
+                        </button>
+                      ))}
+                    </div>
+                  )}
+
+                  <div className="flex min-w-0 flex-col gap-2">
+                    {quizItems.map((item, qIdx) => {
+                      const tier = item.question.physicsTier;
+                      const isReinfStep = item.stepTitle.startsWith('10. Mustahkamlash');
+                      const tierText = isReinfStep
+                        ? (language === 'ru' ? 'Закрепление' : 'Mustahkamlash mashqi')
+                        : tier
+                        ? (language === 'ru' ? PHYSICS_TIER_LABELS[tier].ru : PHYSICS_TIER_LABELS[tier].uz)
+                        : 'Milliy sertifikat';
+                      const domainObj = item.question.skillDomain
+                        ? PHYSICS_DOMAIN_LABELS[item.question.skillDomain]
+                        : undefined;
+                      const domainShort = domainObj
+                        ? (language === 'ru' ? domainObj.shortRu : domainObj.shortUz)
+                        : null;
+                      return (
+                        <div
+                          key={item.question.id}
+                          className={`flex min-w-0 flex-wrap items-center justify-between gap-2 rounded-xl border px-3 py-2 text-xs sm:text-sm ${
+                            item.passed
+                              ? 'border-mint/40 bg-paper text-ink'
+                              : 'border-coral/40 bg-coral/10 text-ink'
+                          }`}
+                        >
+                          <div className="flex min-w-0 flex-1 items-center gap-2">
+                            {item.passed ? (
+                              <CheckCircle2 className="size-4 shrink-0 text-mint" />
+                            ) : (
+                              <XCircle className="size-4 shrink-0 text-coral" />
+                            )}
+                            <span className="truncate font-medium text-ink">
+                              {qIdx + 1}-savol
+                              {domainShort ? ` · ${domainShort}` : ''} ·{' '}
+                              <span className="font-semibold text-brand-dark">{tierText}</span>
+                            </span>
+                          </div>
+                          {item.passed ? (
+                            <span className="font-mono text-xs font-bold text-mint">
+                              {language === 'ru' ? 'Верно ✓' : 'To‘g‘ri ✓'}
+                            </span>
+                          ) : (
+                            <button
+                              type="button"
+                              onClick={() => goToStep(item.stepIndex)}
+                              className="shrink-0 cursor-pointer rounded-lg border border-brand/45 bg-sand px-2.5 py-1 text-xs font-bold text-ink hover:bg-brand/25"
+                            >
+                              {language === 'ru' ? 'Разобрать →' : 'Qayta ishlash →'}
+                            </button>
+                          )}
+                        </div>
+                      );
+                    })}
+                  </div>
+                </section>
+              );
+            })()}
+
             {/* Navigation Buttons for Standard Content Steps */}
             {!interactiveQ && (
               <div className="pt-6 border-t border-hairline flex flex-wrap items-center justify-between gap-2">
@@ -1277,7 +1685,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                   variant="primary"
                   size="md"
                   onClick={nextStep}
-                  disabled={isCompletingLesson || isEvaluatingAnswer || isCompleted || Boolean(currentStep.computerActivity && !computerActivityComplete)}
+                  disabled={isCompletingLesson || isEvaluatingAnswer || isCompleted || Boolean(currentStep.computerActivity && !computerActivityComplete) || Boolean(currentStep.physicsLab && !physicsLabComplete)}
                   isLoading={isCompletingLesson}
                   aria-busy={isCompletingLesson}
                   rightIcon={<ArrowRight className="w-5 h-5" />}
