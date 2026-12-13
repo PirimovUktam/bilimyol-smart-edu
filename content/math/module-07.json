@@ -292,7 +292,7 @@
       "hook": "G‘ildirak bir marta to‘liq aylanganda qancha yo‘l bosadi? Bu aylana uzunligi. Uning egallagan yuzasi esa aylana yuzasi. Ikkalasi ham radius orqali hisoblanadi.",
       "rule": "Aylana uzunligi: C = 2πr = πd. Doira yuzasi: S = πr². Bu yerda r — radius, d = 2r — diametr.",
       "example": "r = 5: C = 2π × 5 = 10π, S = π × 5² = 25π. d = 10 bo‘lsa C = πd = 10π.",
-      "guided": "r = 3: C = 6π, S = 9π. Xato: uzunlikda r ni kvadratga ko‘tarish yoki yuzada 2 ni qo‘shish; C chiziqli, S kvadrat o‘lchamda.",
+      "guided": "r = 3: C = 2π · 3 = 6π, S = π · 3² = 9π. Xato: uzunlikda r ni kvadratga ko‘tarish yoki yuzada 2 ni qo‘shish. Nega? C - aylanani bir marta aylanishdagi chiziq uzunligi (radiusga bir marta bog‘liq), S - ichidagi yuza (radiusga ikki marta, ya’ni r · r ko‘rinishida bog‘liq). Shuning uchun C da r, S da r² ishlatiladi.",
       "recall": "Aylana uzunligi C = 2πr = πd, doira yuzasi S = πr².",
       "finish": "Aylanani o‘rgandingiz. Bu modul yakunlandi; keyingi modulda trigonometriya asoslariga o‘tamiz.",
       "checks": [
