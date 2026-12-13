@@ -2,7 +2,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { useReducedMotion } from 'framer-motion';
 import { CheckCircle2, Pause, Play, Plus, RotateCcw, ShieldAlert, ShieldCheck, Sparkles, Trash2 } from 'lucide-react';
 import type { PhysicsLabConfig } from '@/domain/entities/Lesson';
-import { Formula } from '@/presentation/components/LearningText';
+import { Formula } from '@/presentation/components/FormulaView';
 import {
   evaluatePhysicsSimulation,
   getDefaultPhysicsParams,
