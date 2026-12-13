@@ -28,7 +28,9 @@ ON CONFLICT (id) DO UPDATE SET skill_id = EXCLUDED.skill_id, title = EXCLUDED.ti
 WHERE public.roadmap_nodes.course_id = 'course_math_01';
 
 CREATE OR REPLACE VIEW bilimyol_private.math_pilot_objectives AS
-SELECT n.*, n.id = 'node_math_alg' AS is_optional
+SELECT n.id, n.course_id, n.skill_id, n.title, n.description, n.prerequisites, n.required_score,
+  n.is_reinforcement, n.target_lesson_id, n.estimated_minutes, n.order_index, n.is_active,
+  n.id = 'node_math_alg' AS is_optional
 FROM public.roadmap_nodes n
 JOIN public.lessons l ON l.id = n.target_lesson_id AND l.course_id = n.course_id
 WHERE n.course_id = 'course_math_01' AND n.is_active AND NOT n.is_reinforcement
