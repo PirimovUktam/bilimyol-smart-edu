@@ -20,6 +20,7 @@ import { hasStartedCourse } from '@/domain/personalization/learningStart';
 import { activeLearningTracker } from '@/core/services/ActiveLearningTracker';
 import { refreshWebPush } from '@/core/services/webPush';
 import { Button } from '@/presentation/components/Button';
+import { CREATOR_TELEGRAM_URL } from '@/presentation/components/CreatorCredit';
 
 import { SectionState } from '@/presentation/components/SectionState';
 import { RouteErrorBoundary } from '@/presentation/components/RouteErrorBoundary';
@@ -95,6 +96,9 @@ const LazyProgressView = lazy(() =>
 const LazyProfileView = lazy(() =>
   import('@/features/profile/ProfileView').then((m) => ({ default: m.ProfileView }))
 );
+const LazyHelpView = lazy(() =>
+  import('@/features/help/HelpView').then((m) => ({ default: m.HelpView }))
+);
 
 
 const RouteFallback = () => {
@@ -107,7 +111,7 @@ const RouteFallback = () => {
 const views = [
   'pitch', 'demo', 'tour', 'course-selection', 'onboarding', 'placement', 'knowledge-map',
   'roadmap', 'lesson', 'dashboard', 'ai-tutor', 'progress', 'login', 'register',
-  'forgot-password', 'reset-password', 'profile', 'admin', 'welcome',
+  'forgot-password', 'reset-password', 'profile', 'admin', 'welcome', 'help',
 ] as const;
 
 type AppView = typeof views[number];
@@ -128,7 +132,7 @@ const readRoute = (): { view: AppView; lessonId: string | null; planOrigin: 'roa
   };
 };
 
-const standaloneViews = new Set<AppView>(['welcome', 'tour', 'login', 'register', 'forgot-password', 'reset-password', 'pitch', 'demo']);
+const standaloneViews = new Set<AppView>(['welcome', 'tour', 'login', 'register', 'forgot-password', 'reset-password', 'pitch', 'demo', 'help']);
 const learningViews = new Set<AppView>(['lesson', 'placement', 'roadmap', 'knowledge-map', 'ai-tutor']);
 
 export { type AppView };
@@ -380,7 +384,10 @@ export function AppRouter() {
         return <LazyResetPasswordView onNavigateLogin={login} />;
       case 'profile':
         return <LazyProfileView onSignOut={login} onChooseSubject={() => navigate('course-selection')}
-          onOpenLearningPlan={() => navigate('onboarding', 'profile')} onReplayTour={() => navigate('tour')} />;
+          onOpenLearningPlan={() => navigate('onboarding', 'profile')} onReplayTour={() => navigate('tour')}
+          onOpenHelp={() => navigate('help')} />;
+      case 'help':
+        return <LazyHelpView />;
       case 'course-selection':
         return <LazyCourseSelectionView onSelectCourse={(id) => {
           const chosen = useCourseStore.getState().activeCourse;
@@ -463,7 +470,17 @@ export function AppRouter() {
           </RouteErrorBoundary>
         </main>
         {!isShowcase && !isTourView && !isShowingFirstVisitTour && (
-          <footer className="border-t border-hairline px-4 py-5 text-center text-xs text-slatefine">{t('shell.footer')}</footer>
+          <footer className="border-t border-hairline px-4 py-5 text-center text-xs text-slatefine">
+            {t('shell.footer')} ·{' '}
+            <a
+              href={CREATOR_TELEGRAM_URL}
+              target="_blank"
+              rel="noreferrer"
+              className="font-bold text-brand-dark hover:underline"
+            >
+              Pirimov Öktam
+            </a>
+          </footer>
         )}
       </div>
     </div>

@@ -3,7 +3,14 @@ import { createRoot } from 'react-dom/client'
 import './index.css'
 import './theme.css'
 import App from './App'
+import { isProduction } from './core/config/supabase'
 import { usePreferences } from './core/preferences/preferences'
+
+if (isProduction && 'serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('/notifications-sw.js').catch(() => {})
+  })
+}
 
 const fonts = document.querySelector<HTMLLinkElement>('#bilimyol-fonts')
 if (fonts) {

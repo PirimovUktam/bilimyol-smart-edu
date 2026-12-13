@@ -202,8 +202,8 @@ const moduleAssessments = modules.map((module, moduleIndex) => {
     id,
     kind: 'unit_checkpoint',
     title: `${moduleIndex + 1}-modul yakuniy baholashi: ${module.title}`,
-    description: `Moduldagi ko‘nikmalarni amaliy vaziyatlarda qo‘llang. Kamida 80% to‘g‘ri javob bilan modulni yakunlang.`,
-    requiredScore: 80,
+    description: `Moduldagi ko‘nikmalarni amaliy vaziyatlarda qo‘llang. Kamida 70% to‘g‘ri javob bilan modulni yakunlang.`,
+    requiredScore: 70,
     estimatedMinutes: 8,
     questions: buildAssessmentQuestions(assessmentBank.modules[module.id], id, 5),
   };
@@ -220,7 +220,8 @@ const finalAssessment = {
   questions: buildAssessmentQuestions(assessmentBank.final, 'assessment_computer_final', 10),
 };
 for (const assessment of [...moduleAssessments, finalAssessment]) {
-  if (assessment.requiredScore !== 80 || assessment.questions.some((question) => questionIds.has(question.id))) {
+  const expectedScore = assessment.id === 'assessment_computer_final' ? 80 : 70;
+  if (assessment.requiredScore !== expectedScore || assessment.questions.some((question) => questionIds.has(question.id))) {
     fail(`${assessment.id}: threshold yoki dublikat baholash ID noto‘g‘ri.`);
   }
 }
@@ -443,7 +444,7 @@ ON CONFLICT (id) DO UPDATE SET title = EXCLUDED.title, description = EXCLUDED.de
   module_id = EXCLUDED.module_id, module_title = EXCLUDED.module_title,
   can_do_objective = EXCLUDED.can_do_objective, prerequisites = EXCLUDED.prerequisites,
   node_kind = EXCLUDED.node_kind, is_checkpoint = EXCLUDED.is_checkpoint,
-  required_score = 80, estimated_minutes = EXCLUDED.estimated_minutes,
+  required_score = EXCLUDED.required_score, estimated_minutes = EXCLUDED.estimated_minutes,
   target_lesson_id = EXCLUDED.target_lesson_id, order_index = EXCLUDED.order_index, is_active = true
 WHERE public.roadmap_nodes.course_id = ${sqlString(courseId)};
 

@@ -12,8 +12,50 @@ function notificationUrl(data) {
   return '/?' + params;
 }
 
+const cacheName = 'bilimyol-app-v1';
+const cacheable = new Set(['script', 'style', 'font', 'image', 'manifest']);
+
 self.addEventListener('install', event => event.waitUntil(self.skipWaiting()));
-self.addEventListener('activate', event => event.waitUntil(self.clients.claim()));
+self.addEventListener('activate', event => event.waitUntil((async () => {
+  const keys = await caches.keys();
+  await Promise.all(keys.filter(key => key.startsWith('bilimyol-app-') && key !== cacheName).map(key => caches.delete(key)));
+  await self.clients.claim();
+})()));
+
+// Offline app shell: navigations are network-first with a cached shell fallback;
+// static assets are served from cache and refreshed in the background.
+self.addEventListener('fetch', event => {
+  const request = event.request;
+  if (request.method !== 'GET') return;
+  const url = new URL(request.url);
+  if (url.origin !== self.location.origin || request.headers.get('range')) return;
+  if (request.mode === 'navigate') {
+    event.respondWith((async () => {
+      const cache = await caches.open(cacheName);
+      try {
+        const response = await fetch(request);
+        if (response.ok) await cache.put('/', response.clone());
+        return response;
+      } catch {
+        return (await cache.match('/')) ?? Response.error();
+      }
+    })());
+    return;
+  }
+  if (!cacheable.has(request.destination)) return;
+  event.respondWith((async () => {
+    const cached = await caches.match(request);
+    if (cached) {
+      fetch(request).then(response => {
+        if (response.ok) caches.open(cacheName).then(cache => cache.put(request, response));
+      }).catch(() => {});
+      return cached;
+    }
+    const response = await fetch(request);
+    if (response.ok) await (await caches.open(cacheName)).put(request, response.clone());
+    return response;
+  })());
+});
 
 self.addEventListener('push', event => {
   let data;

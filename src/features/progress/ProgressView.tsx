@@ -94,6 +94,33 @@ export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeM
         <Stat icon={Zap} tone="bg-sky-50 text-path" label={t('progress.xp')} value={String(profile?.xp ?? 0)} index={3} />
       </div>
 
+      {/* Ota-onalar uchun haftalik hisobot (Malika, Rustam) */}
+      <Card className="fade-up stagger-1 space-y-3" padding="md">
+        <div>
+          <span className="highlight mb-1">{t('progress.parentReportEyebrow')}</span>
+          <h2 className="heading text-xl font-extrabold">{t('progress.parentReportTitle')}</h2>
+          <p className="mt-1 text-xs text-slatefine sm:text-sm">{t('progress.parentReportDescription')}</p>
+        </div>
+        <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
+          <div className="rounded-2xl border border-hairline bg-canvas/60 p-3">
+            <p className="text-[11px] font-bold text-slatefine">{t('progress.parentReportMinutes')}</p>
+            <p className="mt-1 font-mono text-base font-extrabold text-ink">{totals ? t('dynamic.minutes', { count: totals.minutes }) : '—'}</p>
+          </div>
+          <div className="rounded-2xl border border-hairline bg-canvas/60 p-3">
+            <p className="text-[11px] font-bold text-slatefine">{t('progress.parentReportQuestions')}</p>
+            <p className="mt-1 font-mono text-base font-extrabold text-ink">{totals ? totals.questions : '—'}</p>
+          </div>
+          <div className="rounded-2xl border border-hairline bg-canvas/60 p-3">
+            <p className="text-[11px] font-bold text-slatefine">{t('progress.parentReportAccuracy')}</p>
+            <p className="mt-1 font-mono text-base font-extrabold text-emerald-800 dark:text-emerald-300">{accuracy != null ? `${accuracy}%` : '—'}</p>
+          </div>
+          <div className="rounded-2xl border border-hairline bg-canvas/60 p-3">
+            <p className="text-[11px] font-bold text-slatefine">{t('progress.parentReportStreak')}</p>
+            <p className="mt-1 font-mono text-base font-extrabold text-amber-600">{t('dynamic.days', { count: profile?.streakDays ?? 0 })}</p>
+          </div>
+        </div>
+      </Card>
+
       {/* ADAPTIVE CYCLE EFFECTIVENESS & COMPETITIVE ADVANTAGE */}
       {effectiveness && <section aria-labelledby="adaptive-effectiveness-heading" className="min-w-0">
         <Card className="fade-up stagger-2 space-y-5" padding="md">

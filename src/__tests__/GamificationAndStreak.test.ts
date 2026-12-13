@@ -37,6 +37,26 @@ describe('Gamification and Streak System', () => {
     expect(streakNext).toBe(2);
   });
 
+  it('keeps the streak alive after one missed day (grace) instead of resetting it', async () => {
+    await repo.recordDailyActivity('2026-08-17');
+    await repo.recordDailyActivity('2026-08-18');
+
+    // Miss 2026-08-19, come back on 2026-08-20: streak survives, not inflated
+    const streakAfterGrace = await repo.recordDailyActivity('2026-08-20');
+    expect(streakAfterGrace).toBe(2);
+
+    // Consecutive activity after the grace day grows the streak again
+    const streakNext = await repo.recordDailyActivity('2026-08-21');
+    expect(streakNext).toBe(3);
+  });
+
+  it('resets the streak only after more than one missed day', async () => {
+    await repo.recordDailyActivity('2026-08-17');
+    // Miss 2026-08-18 and 2026-08-19
+    const streakReset = await repo.recordDailyActivity('2026-08-20');
+    expect(streakReset).toBe(1);
+  });
+
   it('records answer attempts and recalculates real cumulative skill scores', async () => {
     await repo.recordAnswerAttempt({
       courseId: 'course_math_01',

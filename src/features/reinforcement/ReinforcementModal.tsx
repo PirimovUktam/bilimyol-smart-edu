@@ -7,7 +7,7 @@ import { Question, type WordMatchPair } from '@/domain/entities/Question';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
 import { deriveReinforcementNodeId } from './reinforcementNodeId';
 import { Button } from '@/presentation/components/Button';
-import { Formula } from '@/presentation/components/LearningText';
+import { Formula } from '@/presentation/components/FormulaView';
 import { Modal } from '@/presentation/components/Modal';
 import { sounds } from '@/core/utils/soundEffects';
 

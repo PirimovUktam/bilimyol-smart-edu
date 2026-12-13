@@ -2,6 +2,7 @@ import { useTranslation } from '@/core/locales/useTranslation';
 import type { ReactNode } from 'react';
 import { BookOpenCheck, Compass, Sparkles } from 'lucide-react';
 import { BilimYolLogo } from '@/presentation/components/BilimYolLogo';
+import { CreatorCredit } from '@/presentation/components/CreatorCredit';
 import { YolchiAIMascot } from '@/presentation/components/YolchiAIMascot';
 
 const features = [
@@ -42,6 +43,7 @@ export function AuthLayout({ title, subtitle, children }: { title: string; subti
             <YolchiAIMascot size="lg" mood="happy" />
           </div>
         </div>
+        <CreatorCredit tone="dark" />
       </aside>
       <div className="fade-up flex items-center justify-center px-2 py-6 sm:px-8 sm:py-10">
         <div className="w-full max-w-112 rounded-2xl border border-hairline bg-paper p-5 sm:p-9">

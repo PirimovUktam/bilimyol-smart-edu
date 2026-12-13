@@ -428,8 +428,8 @@
         "id": "assessment_computer_m00",
         "kind": "unit_checkpoint",
         "title": "1-modul yakuniy baholashi: Kompyuter savodxonligiga birinchi qadam",
-        "description": "Moduldagi ko‘nikmalarni amaliy vaziyatlarda qo‘llang. Kamida 80% to‘g‘ri javob bilan modulni yakunlang.",
-        "requiredScore": 80,
+        "description": "Moduldagi ko‘nikmalarni amaliy vaziyatlarda qo‘llang. Kamida 70% to‘g‘ri javob bilan modulni yakunlang.",
+        "requiredScore": 70,
         "estimatedMinutes": 8,
         "questions": [
           {
@@ -1351,8 +1351,8 @@
         "id": "assessment_computer_m01",
         "kind": "unit_checkpoint",
         "title": "2-modul yakuniy baholashi: Kompyuter qurilmalari va ularning vazifalari",
-        "description": "Moduldagi ko‘nikmalarni amaliy vaziyatlarda qo‘llang. Kamida 80% to‘g‘ri javob bilan modulni yakunlang.",
-        "requiredScore": 80,
+        "description": "Moduldagi ko‘nikmalarni amaliy vaziyatlarda qo‘llang. Kamida 70% to‘g‘ri javob bilan modulni yakunlang.",
+        "requiredScore": 70,
         "estimatedMinutes": 8,
         "questions": [
           {
@@ -2266,8 +2266,8 @@
         "id": "assessment_computer_m02",
         "kind": "unit_checkpoint",
         "title": "3-modul yakuniy baholashi: Sichqoncha va klaviaturadan foydalanish",
-        "description": "Moduldagi ko‘nikmalarni amaliy vaziyatlarda qo‘llang. Kamida 80% to‘g‘ri javob bilan modulni yakunlang.",
-        "requiredScore": 80,
+        "description": "Moduldagi ko‘nikmalarni amaliy vaziyatlarda qo‘llang. Kamida 70% to‘g‘ri javob bilan modulni yakunlang.",
+        "requiredScore": 70,
         "estimatedMinutes": 8,
         "questions": [
           {
@@ -3390,8 +3390,8 @@
         "id": "assessment_computer_m03",
         "kind": "unit_checkpoint",
         "title": "4-modul yakuniy baholashi: Windows 11 operatsion tizimi",
-        "description": "Moduldagi ko‘nikmalarni amaliy vaziyatlarda qo‘llang. Kamida 80% to‘g‘ri javob bilan modulni yakunlang.",
-        "requiredScore": 80,
+        "description": "Moduldagi ko‘nikmalarni amaliy vaziyatlarda qo‘llang. Kamida 70% to‘g‘ri javob bilan modulni yakunlang.",
+        "requiredScore": 70,
         "estimatedMinutes": 8,
         "questions": [
           {
@@ -4522,8 +4522,8 @@
         "id": "assessment_computer_m04",
         "kind": "unit_checkpoint",
         "title": "5-modul yakuniy baholashi: Fayllar va papkalar bilan ishlash",
-        "description": "Moduldagi ko‘nikmalarni amaliy vaziyatlarda qo‘llang. Kamida 80% to‘g‘ri javob bilan modulni yakunlang.",
-        "requiredScore": 80,
+        "description": "Moduldagi ko‘nikmalarni amaliy vaziyatlarda qo‘llang. Kamida 70% to‘g‘ri javob bilan modulni yakunlang.",
+        "requiredScore": 70,
         "estimatedMinutes": 8,
         "questions": [
           {
@@ -5449,8 +5449,8 @@
         "id": "assessment_computer_m05",
         "kind": "unit_checkpoint",
         "title": "6-modul yakuniy baholashi: Dasturlar va ilovalar bilan ishlash",
-        "description": "Moduldagi ko‘nikmalarni amaliy vaziyatlarda qo‘llang. Kamida 80% to‘g‘ri javob bilan modulni yakunlang.",
-        "requiredScore": 80,
+        "description": "Moduldagi ko‘nikmalarni amaliy vaziyatlarda qo‘llang. Kamida 70% to‘g‘ri javob bilan modulni yakunlang.",
+        "requiredScore": 70,
         "estimatedMinutes": 8,
         "questions": [
           {
@@ -6604,8 +6604,8 @@
         "id": "assessment_computer_m06",
         "kind": "unit_checkpoint",
         "title": "7-modul yakuniy baholashi: Internet va brauzerdan foydalanish",
-        "description": "Moduldagi ko‘nikmalarni amaliy vaziyatlarda qo‘llang. Kamida 80% to‘g‘ri javob bilan modulni yakunlang.",
-        "requiredScore": 80,
+        "description": "Moduldagi ko‘nikmalarni amaliy vaziyatlarda qo‘llang. Kamida 70% to‘g‘ri javob bilan modulni yakunlang.",
+        "requiredScore": 70,
         "estimatedMinutes": 8,
         "questions": [
           {
@@ -7548,8 +7548,8 @@
         "id": "assessment_computer_m07",
         "kind": "unit_checkpoint",
         "title": "8-modul yakuniy baholashi: Elektron pochta va onlayn muloqot",
-        "description": "Moduldagi ko‘nikmalarni amaliy vaziyatlarda qo‘llang. Kamida 80% to‘g‘ri javob bilan modulni yakunlang.",
-        "requiredScore": 80,
+        "description": "Moduldagi ko‘nikmalarni amaliy vaziyatlarda qo‘llang. Kamida 70% to‘g‘ri javob bilan modulni yakunlang.",
+        "requiredScore": 70,
         "estimatedMinutes": 8,
         "questions": [
           {
@@ -9134,8 +9134,8 @@
         "id": "assessment_computer_m08",
         "kind": "unit_checkpoint",
         "title": "9-modul yakuniy baholashi: Ofis dasturlari bilan ishlash",
-        "description": "Moduldagi ko‘nikmalarni amaliy vaziyatlarda qo‘llang. Kamida 80% to‘g‘ri javob bilan modulni yakunlang.",
-        "requiredScore": 80,
+        "description": "Moduldagi ko‘nikmalarni amaliy vaziyatlarda qo‘llang. Kamida 70% to‘g‘ri javob bilan modulni yakunlang.",
+        "requiredScore": 70,
         "estimatedMinutes": 8,
         "questions": [
           {
@@ -10292,8 +10292,8 @@
         "id": "assessment_computer_m09",
         "kind": "unit_checkpoint",
         "title": "10-modul yakuniy baholashi: Kompyuter xavfsizligi va raqamli savodxonlik",
-        "description": "Moduldagi ko‘nikmalarni amaliy vaziyatlarda qo‘llang. Kamida 80% to‘g‘ri javob bilan modulni yakunlang.",
-        "requiredScore": 80,
+        "description": "Moduldagi ko‘nikmalarni amaliy vaziyatlarda qo‘llang. Kamida 70% to‘g‘ri javob bilan modulni yakunlang.",
+        "requiredScore": 70,
         "estimatedMinutes": 8,
         "questions": [
           {
@@ -11471,8 +11471,8 @@
         "id": "assessment_computer_m10",
         "kind": "unit_checkpoint",
         "title": "11-modul yakuniy baholashi: Muammolarni hal qilish va yakuniy loyiha",
-        "description": "Moduldagi ko‘nikmalarni amaliy vaziyatlarda qo‘llang. Kamida 80% to‘g‘ri javob bilan modulni yakunlang.",
-        "requiredScore": 80,
+        "description": "Moduldagi ko‘nikmalarni amaliy vaziyatlarda qo‘llang. Kamida 70% to‘g‘ri javob bilan modulni yakunlang.",
+        "requiredScore": 70,
         "estimatedMinutes": 8,
         "questions": [
           {
