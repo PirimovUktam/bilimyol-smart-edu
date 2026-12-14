@@ -243,7 +243,7 @@ try {
   const username = 'qa_' + randomUUID().replaceAll('-', '').slice(0, 12);
   const firstName = main.getByLabel('Ism', { exact: true });
   const lastName = main.getByLabel('Familiya', { exact: true });
-  const usernameField = main.getByLabel('Username', { exact: true });
+  const usernameField = main.locator('#profile-username');
   await firstName.fill('Sinovçi Ali');
   await lastName.fill('Karimov');
   await usernameField.fill(username.toUpperCase());
