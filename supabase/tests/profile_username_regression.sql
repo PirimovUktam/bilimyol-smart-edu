@@ -17,8 +17,11 @@ SET LOCAL ROLE authenticated;
 SELECT set_config('request.jwt.claim.sub', '00000000-0000-0000-0000-000000000581', true);
 DO $$
 BEGIN
-  IF NOT EXISTS (SELECT 1 FROM public.profiles WHERE id = auth.uid() AND username IS NULL) THEN
-    RAISE EXCEPTION 'Username should start unset';
+  IF NOT EXISTS (
+    SELECT 1 FROM public.profiles
+    WHERE id = auth.uid() AND username ~ '^[a-z0-9_]{3,24}$'
+  ) THEN
+    RAISE EXCEPTION 'Signup should generate a valid mandatory username';
   END IF;
   UPDATE public.profiles SET username = 'test_handle', first_name = 'Alisher' WHERE id = auth.uid();
   IF NOT EXISTS (
@@ -51,8 +54,8 @@ BEGIN
   END;
   UPDATE public.profiles SET username = 'second_handle' WHERE id = auth.uid();
   UPDATE public.profiles SET username = NULL WHERE id = auth.uid();
-  IF NOT EXISTS (SELECT 1 FROM public.profiles WHERE id = auth.uid() AND username IS NULL) THEN
-    RAISE EXCEPTION 'Optional username could not be cleared';
+  IF NOT EXISTS (SELECT 1 FROM public.profiles WHERE id = auth.uid() AND username = 'second_handle') THEN
+    RAISE EXCEPTION 'Clearing username should keep the mandatory handle';
   END IF;
 END;
 $$;
