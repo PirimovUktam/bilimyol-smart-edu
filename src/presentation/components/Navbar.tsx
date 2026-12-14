@@ -21,6 +21,7 @@ import { isStaffRole, useAuth } from '@/core/context/AuthContext';
 import type { AppView } from '@/app/router/AppRouter';
 import { Avatar } from './Avatar';
 import { BilimYolLogo } from './BilimYolLogo';
+import { NotificationBell } from '@/features/notifications/NotificationBell';
 
 interface NavbarProps {
   currentView: AppView;
@@ -98,14 +99,17 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
   return (
     <>
       <aside className="workspace-sidebar">
-        <button
-          type="button"
-          aria-label={t('shell.home')}
-          onClick={() => select(home)}
-          className="w-full cursor-pointer rounded-2xl px-2 py-1.5 text-left transition-transform hover:scale-[1.01]"
-        >
-          <BilimYolLogo variant="auto" showSubtitle={false} />
-        </button>
+        <div className="flex items-center justify-between gap-2">
+          <button
+            type="button"
+            aria-label={t('shell.home')}
+            onClick={() => select(home)}
+            className="min-w-0 flex-1 cursor-pointer rounded-2xl px-2 py-1.5 text-left transition-transform hover:scale-[1.01]"
+          >
+            <BilimYolLogo variant="auto" showSubtitle={false} />
+          </button>
+          {!isAdmin && <NotificationBell placement="sidebar" />}
+        </div>
 
         {!isAdmin && subjectButton(false)}
 
@@ -191,7 +195,10 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
             className="min-h-11 px-3 text-sm font-bold text-ink"
           >{t('profile.profile')}</button>
         ) : (
-          subjectButton(true)
+          <div className="flex min-w-0 items-center gap-2">
+            <NotificationBell placement="header" />
+            {subjectButton(true)}
+          </div>
         )}
       </header>
 

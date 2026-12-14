@@ -1,4 +1,5 @@
 import { useEffect, useId, useRef, type ReactNode } from 'react';
+import { createPortal } from 'react-dom';
 import { AlertCircle, ArrowDownRight, ArrowUpRight, Inbox, LoaderCircle, Minus, RefreshCw, X } from 'lucide-react';
 import { cn } from '../cn';
 import { initials } from '../format';
@@ -13,7 +14,7 @@ export function Panel({ title, subtitle, action, children, className, bodyClassN
   className?: string; bodyClassName?: string;
 }) {
   return (
-    <section className={cn('admin-panel rounded-2xl border border-hairline bg-paper shadow-[0_1px_2px_rgb(15_23_42/0.04),0_8px_24px_-12px_rgb(15_23_42/0.08)]', className)}>
+    <section className={cn('admin-panel min-w-0 rounded-2xl border border-hairline bg-paper shadow-[0_1px_2px_rgb(15_23_42/0.04),0_8px_24px_-12px_rgb(15_23_42/0.08)]', className)}>
       {(title || action) && (
         <header className="flex flex-wrap items-start justify-between gap-3 px-5 pt-4">
           <div className="min-w-0">
@@ -219,7 +220,7 @@ export function Drawer({ open, onClose, title, children, footer, wide }: {
   useEscape(open, onClose);
   useEffect(() => { if (open) panel.current?.focus(); }, [open]);
   if (!open) return null;
-  return (
+  const content = (
     <div className="fixed inset-0 z-[70] flex justify-end">
       <button type="button" aria-label="Yopiş" className="absolute inset-0 bg-slate-950/40 backdrop-blur-[2px]" onClick={onClose} />
       <div ref={panel} tabIndex={-1} role="dialog" aria-modal="true" aria-labelledby={id}
@@ -234,6 +235,7 @@ export function Drawer({ open, onClose, title, children, footer, wide }: {
       </div>
     </div>
   );
+  return typeof document !== 'undefined' ? createPortal(content, document.body) : content;
 }
 
 export function Dialog({ open, onClose, title, children, footer, size = 'md' }: {
@@ -244,7 +246,7 @@ export function Dialog({ open, onClose, title, children, footer, size = 'md' }: 
   useEscape(open, onClose);
   useEffect(() => { if (open) panel.current?.focus(); }, [open]);
   if (!open) return null;
-  return (
+  const content = (
     <div className="fixed inset-0 z-[80] flex items-end justify-center p-0 sm:items-center sm:p-4">
       <button type="button" aria-label="Yopiş" className="absolute inset-0 bg-slate-950/45 backdrop-blur-[2px]" onClick={onClose} />
       <div ref={panel} tabIndex={-1} role="dialog" aria-modal="true" aria-labelledby={id}
@@ -259,6 +261,7 @@ export function Dialog({ open, onClose, title, children, footer, size = 'md' }: 
       </div>
     </div>
   );
+  return typeof document !== 'undefined' ? createPortal(content, document.body) : content;
 }
 
 /** Confirmation for dangerous actions. `confirmText` forces typing a word. */

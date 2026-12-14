@@ -56,18 +56,21 @@ export function LineChart({ points, series, height = 240, ariaLabel }: {
 }) {
   const box = useRef<HTMLDivElement>(null);
   const gradId = useId();
-  const [width, setWidth] = useState(640);
+  const [width, setWidth] = useState(320);
   const [hover, setHover] = useState<number | null>(null);
 
   useEffect(() => {
     const el = box.current;
-    if (!el || typeof ResizeObserver === 'undefined') return;
-    const ro = new ResizeObserver(([entry]) => setWidth(Math.max(260, Math.round(entry.contentRect.width))));
+    if (!el) return;
+    const sync = (w: number) => setWidth(Math.max(240, Math.round(w)));
+    if (el.clientWidth > 0) sync(el.clientWidth);
+    if (typeof ResizeObserver === 'undefined') return;
+    const ro = new ResizeObserver(([entry]) => sync(entry.contentRect.width));
     ro.observe(el);
     return () => ro.disconnect();
   }, []);
 
-  const pad = { top: 12, right: 12, bottom: 26, left: 44 };
+  const pad = { top: 12, right: 22, bottom: 26, left: 44 };
   const innerW = width - pad.left - pad.right;
   const innerH = height - pad.top - pad.bottom;
   const maxBy = useMemo(() => Object.fromEntries(series.map((s) => [
@@ -92,10 +95,10 @@ export function LineChart({ points, series, height = 240, ariaLabel }: {
   const tooltipLeft = hover !== null ? Math.min(Math.max(x(hover) - 90, 4), width - 184) : 0;
 
   return (
-    <div ref={box} className="relative w-full select-none" style={{ height }}
+    <div ref={box} className="relative w-full min-w-0 overflow-hidden select-none" style={{ height }}
       onMouseMove={(e) => onMove(e.clientX)} onMouseLeave={() => setHover(null)}
       onTouchStart={(e) => onMove(e.touches[0].clientX)} onTouchMove={(e) => onMove(e.touches[0].clientX)}>
-      <svg width={width} height={height} role="img" aria-label={ariaLabel} className="block">
+      <svg width={width} height={height} viewBox={`0 0 ${width} ${height}`} role="img" aria-label={ariaLabel} className="block max-w-full">
         <defs>
           <linearGradient id={gradId} x1="0" x2="0" y1="0" y2="1">
             <stop offset="0%" stopColor={primary?.color} stopOpacity="0.22" />
@@ -115,9 +118,14 @@ export function LineChart({ points, series, height = 240, ariaLabel }: {
             </g>
           );
         })}
-        {points.map((p, i) => (i % labelEvery === 0 || i === points.length - 1) && (
-          <text key={p.label + i} x={x(i)} y={height - 8} textAnchor="middle" fontSize="10" fill="var(--color-faint)">{p.label}</text>
-        ))}
+        {points.map((p, i) => {
+          const isLast = i === points.length - 1;
+          const tooCloseToLast = !isLast && points.length - 1 - i < Math.max(1, Math.ceil(labelEvery * 0.6));
+          if (!isLast && (i % labelEvery !== 0 || tooCloseToLast)) return null;
+          return (
+            <text key={p.label + i} x={x(i)} y={height - 8} textAnchor={isLast ? 'end' : 'middle'} fontSize="10" fill="var(--color-faint)">{p.label}</text>
+          );
+        })}
         {series.map((s, si) => {
           const d = points.map((p, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)},${y(s.key, p.values[s.key] ?? 0).toFixed(1)}`).join(' ');
           return (

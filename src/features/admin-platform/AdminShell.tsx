@@ -56,14 +56,14 @@ export function AdminShell(props: AdminShellProps) {
     <div className="admin-root">
       {open && <button type="button" aria-label="Menyuni yopiş" className="fixed inset-0 z-50 bg-slate-950/40 lg:hidden" onClick={() => setOpen(false)} />}
       <aside className="admin-sidebar" data-open={open} aria-label="Admin navigatsiyasi">
-        <div className="flex items-center justify-between gap-2 px-4 pb-2 pt-4">
-          <button type="button" onClick={() => go(groups[0]?.items[0]?.id ?? 'dashboard')} className="flex min-w-0 items-center gap-2" aria-label="Admin bosh sahifasi">
-            <BilimYolLogo variant="auto" showSubtitle={false} />
+        <div className="flex items-center justify-between gap-2 border-b border-hairline/70 px-4 py-3.5">
+          <button type="button" onClick={() => go(groups[0]?.items[0]?.id ?? 'dashboard')} className="flex min-w-0 flex-col items-start gap-1" aria-label="Admin bosh sahifasi">
+            <BilimYolLogo variant="auto" size="sm" showSubtitle={false} />
+            <span className="ml-11 rounded-full bg-brand/10 px-2 py-0.5 text-[10px] font-extrabold uppercase tracking-wide text-brand">
+              {ctx.role === 'teacher' ? 'Ustoz paneli' : 'Admin panel'}
+            </span>
           </button>
-          <span className="rounded-full bg-brand/10 px-2 py-0.5 text-[10px] font-extrabold uppercase tracking-wide text-brand">
-            {ctx.role === 'teacher' ? 'Ustoz' : 'Admin'}
-          </span>
-          <button type="button" className="admin-icon-btn lg:hidden" aria-label="Menyuni yopiş" onClick={() => setOpen(false)}><X className="size-4" /></button>
+          <button type="button" className="admin-icon-btn shrink-0 lg:hidden" aria-label="Menyuni yopiş" onClick={() => setOpen(false)}><X className="size-4" /></button>
         </div>
         <nav className="min-h-0 flex-1 overflow-y-auto px-3 pb-4" aria-label="Bölimlar">
           {groups.map((group) => {
@@ -111,8 +111,8 @@ export function AdminShell(props: AdminShellProps) {
         </div>
       </aside>
 
-      <div className="admin-main">
-        <header className="sticky top-0 z-40 border-b border-hairline bg-paper/90 backdrop-blur supports-[backdrop-filter]:bg-paper/75">
+      <div className="admin-main min-w-0">
+        <header className="sticky top-14 z-30 border-b border-hairline bg-paper/90 backdrop-blur supports-[backdrop-filter]:bg-paper/75">
           <div className="flex min-h-16 items-center gap-3 px-4 sm:px-6">
             <button type="button" className="admin-icon-btn lg:hidden" aria-label="Menyuni oçiş" aria-expanded={open} onClick={() => setOpen(true)}>
               <Menu className="size-5" />

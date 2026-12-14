@@ -13,4 +13,8 @@ describe('toCsv', () => {
   it('writes empty cells for null and undefined', () => {
     expect(toCsv([[null, undefined, 0, false]])).toBe(',,0,false');
   });
+
+  it('neutralises spreadsheet formula prefixes on string cells while preserving numbers', () => {
+    expect(toCsv([['=SUM(A1:A2)', '+cmd', '-formula', '@evil', -42]])).toBe("'=SUM(A1:A2),'+cmd,'-formula,'@evil,-42");
+  });
 });

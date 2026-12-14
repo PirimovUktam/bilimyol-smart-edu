@@ -9,6 +9,7 @@
   color: var(--color-ink);
 }
 
+@layer components {
 .admin-btn {
   display: inline-flex;
   align-items: center;
@@ -144,6 +145,7 @@
   font-weight: 700;
 }
 .admin-nav-item[aria-current="page"] svg { color: var(--color-brand); }
+}
 
 .admin-fade-up { animation: admin-fade-up 360ms cubic-bezier(.2,.8,.2,1) both; }
 @keyframes admin-fade-up { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }

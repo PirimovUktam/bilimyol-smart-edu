@@ -1,5 +1,8 @@
 function cell(value: unknown) {
-  const text = value == null ? '' : String(value);
+  if (value == null) return '';
+  const raw = String(value);
+  // Neutralise spreadsheet formula injection on string cells without altering numbers.
+  const text = typeof value === 'string' && /^[=+\-@\t\r]/.test(raw) ? `'${raw}` : raw;
   return /[",\r\n]/.test(text) ? `"${text.replace(/"/g, '""')}"` : text;
 }
 
