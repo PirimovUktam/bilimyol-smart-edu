@@ -19,6 +19,7 @@ import '../../domain/entities/course.dart';
 import '../../domain/entities/learning_path_node.dart';
 import '../../domain/personalization/learning_start.dart';
 import '../../domain/personalization/skill_scoring_engine.dart';
+import '../notifications/notification_bell.dart';
 
 class DashboardScreen extends ConsumerStatefulWidget {
   const DashboardScreen({super.key});
@@ -67,10 +68,14 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
       lessonSessionNotifierProvider.select((state) => state.isLoading),
     );
 
+    final largeText = MediaQuery.textScalerOf(context).scale(1) > 1.35;
+
     return Scaffold(
       appBar: AppBar(
+        toolbarHeight: largeText ? 76 : null,
         title: const BilimYolLogo(size: 30, showSubtitle: false),
         actions: [
+          const NotificationBell(),
           IconButton(
             icon: Icon(Icons.swap_horiz_rounded, color: c.ink),
             tooltip: s.switchSubjectTooltip,

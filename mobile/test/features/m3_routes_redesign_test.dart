@@ -811,15 +811,19 @@ void main() {
       expect(restored.lastName, 'Karimov');
       expect(restored.username, 'aziz_01');
 
+      // Mandatory username cannot be cleared once set.
       await tester.tap(find.byIcon(Icons.edit_outlined));
       await tester.pumpAndSettle();
       await tester.enterText(find.byType(TextField).at(2), '');
       await tester.tap(find.text(AppStrings.uz.save));
       await tester.pumpAndSettle();
-      final cleared = await InMemoryLearnerRepository(storage: storage)
+      expect(find.text(AppStrings.uz.profileUsernameRequired), findsOneWidget);
+      await tester.tap(find.text(AppStrings.uz.cancel));
+      await tester.pumpAndSettle();
+      final preserved = await InMemoryLearnerRepository(storage: storage)
           .getProfile();
-      expect(cleared.username, isNull);
-      expect(cleared.lastName, 'Karimov');
+      expect(preserved.username, 'aziz_01');
+      expect(preserved.lastName, 'Karimov');
       await tester.pump(const Duration(seconds: 5));
       await tester.pumpAndSettle();
 

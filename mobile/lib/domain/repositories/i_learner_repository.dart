@@ -135,6 +135,38 @@ abstract class ILearnerRepository {
     LearnerProfile updated, {
     Set<LearnerProfileField>? fields,
   });
+
+  /// Checks whether [username] is valid and available for the current learner.
+  /// Offline / demo implementations validate format, reserved names, and the
+  /// current profile handle locally without throwing.
+  Future<UsernameAvailability> checkUsernameAvailability(
+    String username,
+  ) async {
+    final normalized = normalizeProfileUsername(username);
+    if (!isValidProfileUsername(normalized)) {
+      return UsernameAvailability(
+        available: false,
+        normalized: normalized,
+        reason: 'invalid',
+      );
+    }
+    final current = await getProfile();
+    if (normalizeProfileUsername(current.username) == normalized) {
+      return UsernameAvailability(
+        available: true,
+        normalized: normalized,
+        reason: 'current',
+      );
+    }
+    if (isReservedProfileUsername(normalized)) {
+      return UsernameAvailability(
+        available: false,
+        normalized: normalized,
+        reason: 'reserved',
+      );
+    }
+    return UsernameAvailability(available: true, normalized: normalized);
+  }
   Future<LearnerProfile> saveCourseLearningPlan({
     required String courseId,
     required OnboardingGoal goal,

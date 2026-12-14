@@ -500,12 +500,29 @@ class AppStrings {
   String get profileLastName => _t('Familiya', 'Фамилия');
   String get profileUsername => _t('Foydalanuvçi nomi', 'Имя пользователя');
   String get profileUsernameHint => _t(
-    'Ixtiyoriy. 3–24 ta lotin harfi, raqam yoki pastki çiziq.',
-    'Необязательно. 3–24 латинские буквы, цифры или знаки подчёркивания.',
+    'Röyxatdan ötganda avtomatik yaratiladi. 3–24 ta kiçik lotin harfi, raqam yoki _ bilan özgartiriş mumkin.',
+    'Создаётся автоматически при регистрации. Можно изменить: 3–24 строчные латинские буквы, цифры или _.',
+  );
+  String get profileUsernameInvalid => _t(
+    'Foydalanuvçi nomi 3–24 ta kiçik lotin harfi, raqam yoki _ dan iborat bölişi kerak.',
+    'Имя пользователя должно содержать 3–24 строчные латинские буквы, цифры или _.',
+  );
+  String get profileUsernameRequired => _t(
+    'Foydalanuvçi nomi majburiy: uni böş qoldirib bölmaydi.',
+    'Имя пользователя обязательно и не может быть пустым.',
+  );
+  String get profileUsernameReserved => _t(
+    'Bu foydalanuvçi nomi tizim uçun band qilingan. Boşqasini tanlang.',
+    'Это имя пользователя зарезервировано системой. Выберите другое.',
   );
   String get profileUsernameTaken => _t(
     'Bu foydalanuvçi nomi band.',
     'Это имя пользователя уже занято.',
+  );
+  String get profileUsernameChecking => _t('Tekşirilmoqda…', 'Проверяем…');
+  String get profileUsernameAvailable => _t(
+    'Bu foydalanuvçi nomi böş.',
+    'Имя пользователя свободно.',
   );
   String get profileEdit => _t('Ma’lumotlarni tahrirlaş', 'Изменить данные');
   String get profileSaved => _t('Ma’lumotlar saqlandi.', 'Данные сохранены.');
@@ -555,6 +572,78 @@ class AppStrings {
     'Bildirişnoma amali bajarilmadi. Qayta urinib köring.',
     'Не удалось выполнить действие. Попробуйте ещё раз.',
   );
+  String notificationsUnreadTooltip(int count) => count > 0
+      ? _t(
+          'Bildirişnomalar ($count ta öqilmagan)',
+          'Уведомления (непрочитанных: $count)',
+        )
+      : notificationsLabel;
+  String notificationsNewCount(int count) =>
+      _t('$count yangi', 'Новых: $count');
+  String get notificationsMarkAllRead => _t(
+    'Barçasini öqilgan deb belgilaş',
+    'Отметить все как прочитанные',
+  );
+  String get notificationsEmptyTitle => _t(
+    'Hozirça bildirişnomalar yöq',
+    'Пока уведомлений нет',
+  );
+  String get notificationsEmptySubtitle => _t(
+    'Yangi e’lon va kurs yangiliklari şu yerda körinadi.',
+    'Здесь появятся новые объявления и обновления курсов.',
+  );
+  String get notificationsLoadError => _t(
+    'Bildirişnomalarni yuklab bölmadi. Qayta urinib köring.',
+    'Не удалось загрузить уведомления. Попробуйте ещё раз.',
+  );
+  String get notificationsUnreadLabel => _t('Öqilmagan', 'Непрочитано');
+  String get notificationKindNews => _t('Yangilik', 'Новость');
+  String get notificationKindAnnouncement =>
+      _t('Muhim e’lon', 'Важное объявление');
+  String get notificationKindCourseUpdate =>
+      _t('Dars va kurs yangilanişi', 'Обновление курсов');
+  String get notificationKindSystem =>
+      _t('Tizim xabari', 'Системное сообщение');
+  String get notificationKindWarning => _t('Ogohlantiriş', 'Предупреждение');
+  String get timeJustNow => _t('hozirgina', 'только что');
+  String timeMinutesAgo(int minutes) =>
+      _t('$minutes daqiqa oldin', '$minutes мин назад');
+  String timeHoursAgo(int hours) => _t('$hours soat oldin', '$hours ч назад');
+  String timeDaysAgo(int days) => _t('$days kun oldin', '$days дн. назад');
+  String shortDateWithYear(int day, int month, int year) {
+    const uzMonths = [
+      'yan',
+      'fev',
+      'mar',
+      'apr',
+      'may',
+      'iyn',
+      'iyl',
+      'avg',
+      'sen',
+      'okt',
+      'noy',
+      'dek',
+    ];
+    const ruMonths = [
+      'янв',
+      'фев',
+      'мар',
+      'апр',
+      'мая',
+      'июн',
+      'июл',
+      'авг',
+      'сен',
+      'окт',
+      'ноя',
+      'дек',
+    ];
+    final idx = (month - 1).clamp(0, 11);
+    return isRu
+        ? '$day ${ruMonths[idx]} $year'
+        : '$day-${uzMonths[idx]}, $year';
+  }
 
 
   String get profileBadgeDemo => _t('Namuna', 'Демо');
