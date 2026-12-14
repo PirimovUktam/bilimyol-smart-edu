@@ -12,9 +12,11 @@ import { useTranslation } from '@/core/locales/useTranslation';
 import { usePreferences } from '@/core/preferences/preferences';
 import { disableWebPush, enableWebPush, getWebPushStatus, testWebPush, type WebPushStatus } from '@/core/services/webPush';
 import type { DailyTimeCommitment, InitialLevel, OnboardingGoal } from '@/core/types/common';
+import { normalizeUsername, USERNAME_MAX, validateUsername } from '@/core/utils/usernameRules';
 import { supabaseLearnerRepository } from '@/data/repositories/SupabaseLearnerRepository';
 import type { Course } from '@/domain/entities/Course';
 import type { LearnerProfile } from '@/domain/entities/LearnerProfile';
+import { adminPlatformService, isBackendAvailable } from '@/features/admin-platform/adminPlatformService';
 import { getLearningAchievements } from '@/features/progress/achievements';
 import { Avatar } from '@/presentation/components/Avatar';
 import { Button } from '@/presentation/components/Button';
@@ -92,6 +94,7 @@ function ProfileAvatar({ name, source }: { name: string; source?: string }) {
 }
 
 type DetailsDraft = Pick<UserProfile, 'firstName' | 'lastName' | 'username'>;
+type UsernameAvailabilityState = 'checking' | 'available' | 'taken' | 'reserved' | 'invalid';
 
 function PersonalDetails({ profile, isDemoMode }: { profile: UserProfile; isDemoMode: boolean }) {
   const { t } = useTranslation();
@@ -99,8 +102,76 @@ function PersonalDetails({ profile, isDemoMode }: { profile: UserProfile; isDemo
   const [draft, setDraft] = useState<Partial<DetailsDraft>>({});
   const [result, setResult] = useState<{ kind: 'error' | 'saved'; key: MessageKey } | null>(null);
   const [saving, setSaving] = useState(false);
+  const [availability, setAvailability] = useState<{ value: string; state: UsernameAvailabilityState } | null>(null);
   const details = { ...profile, ...draft };
   const name = [profile.firstName, profile.lastName].filter(Boolean).join(' ') || t('courses.student');
+
+  const currentUsername = normalizeUsername(profile.username);
+  const usernameEdited = draft.username !== undefined;
+  const normalizedUsername = normalizeUsername(details.username);
+  const usernameRequired = Boolean(profile.username) || !isDemoMode;
+  const usernameChanged = usernameEdited && normalizedUsername !== currentUsername;
+
+  const clientUsernameError: MessageKey | null = (() => {
+    if (!usernameEdited) return null;
+    if (!normalizedUsername) return usernameRequired ? 'profile.usernameRequired' : null;
+    if (!usernameChanged) return null;
+    const problem = validateUsername(normalizedUsername);
+    if (problem === 'invalid') return 'profile.usernameInvalid';
+    if (problem === 'reserved') return 'profile.usernameReserved';
+    return null;
+  })();
+
+  useEffect(() => {
+    if (!usernameChanged || clientUsernameError || !normalizedUsername || !isBackendAvailable()) {
+      setAvailability(null);
+      return;
+    }
+    let active = true;
+    setAvailability({ value: normalizedUsername, state: 'checking' });
+    const timer = window.setTimeout(() => {
+      void adminPlatformService.checkUsername(normalizedUsername).then(
+        (res) => {
+          if (!active) return;
+          if (res.available) {
+            setAvailability(res.reason === 'current' ? null : { value: normalizedUsername, state: 'available' });
+          } else if (res.reason === 'taken' || res.reason === 'reserved' || res.reason === 'invalid') {
+            setAvailability({ value: normalizedUsername, state: res.reason });
+          } else {
+            setAvailability(null);
+          }
+        },
+        () => {
+          // Never block submit if availability lookup fails; the server remains authoritative.
+          if (active) setAvailability(null);
+        },
+      );
+    }, 400);
+    return () => {
+      active = false;
+      window.clearTimeout(timer);
+    };
+  }, [usernameChanged, clientUsernameError, normalizedUsername]);
+
+  const liveAvailability = availability && availability.value === normalizedUsername ? availability.state : null;
+  const usernameStatus: { kind: 'error' | 'checking' | 'available'; key: MessageKey } | null = clientUsernameError
+    ? { kind: 'error', key: clientUsernameError }
+    : liveAvailability === 'checking'
+      ? { kind: 'checking', key: 'profile.usernameChecking' }
+      : liveAvailability === 'available'
+        ? { kind: 'available', key: 'profile.usernameAvailable' }
+        : liveAvailability === 'taken'
+          ? { kind: 'error', key: 'profile.usernameTaken' }
+          : liveAvailability === 'reserved'
+            ? { kind: 'error', key: 'profile.usernameReserved' }
+            : liveAvailability === 'invalid'
+              ? { kind: 'error', key: 'profile.usernameInvalid' }
+              : null;
+
+  const usernameSubmitError = result?.key === 'profile.usernameInvalid'
+    || result?.key === 'profile.usernameTaken'
+    || result?.key === 'profile.usernameRequired'
+    || result?.key === 'profile.usernameReserved';
 
   const edit = (field: keyof DetailsDraft, value: string) => {
     setDraft((current) => ({ ...current, [field]: value }));
@@ -114,16 +185,34 @@ function PersonalDetails({ profile, isDemoMode }: { profile: UserProfile; isDemo
       setResult({ kind: 'error', key: 'profile.nameRequired' });
       return;
     }
+    if (draft.username !== undefined) {
+      if (!normalizedUsername && usernameRequired) {
+        setResult({ kind: 'error', key: 'profile.usernameRequired' });
+        return;
+      }
+      if (usernameChanged) {
+        const problem = validateUsername(normalizedUsername);
+        if (problem === 'invalid') {
+          setResult({ kind: 'error', key: 'profile.usernameInvalid' });
+          return;
+        }
+        if (problem === 'reserved') {
+          setResult({ kind: 'error', key: 'profile.usernameReserved' });
+          return;
+        }
+      }
+    }
     setSaving(true);
     try {
       const namesEdited = draft.firstName !== undefined || draft.lastName !== undefined;
       const { error } = await updateProfile({
         ...(namesEdited && { firstName: details.firstName.trim(), lastName: details.lastName.trim() }),
-        ...(draft.username !== undefined && { username: draft.username }),
+        ...(draft.username !== undefined && { username: normalizedUsername }),
       });
       if (error) setResult({ kind: 'error', key: error instanceof LocalizedError ? error.messageKey : 'profile.failed' });
       else {
         setDraft({});
+        setAvailability(null);
         setResult({ kind: 'saved', key: 'profile.saved' });
       }
     } catch {
@@ -155,11 +244,31 @@ function PersonalDetails({ profile, isDemoMode }: { profile: UserProfile; isDemo
               value={details.lastName} onChange={(event) => edit('lastName', event.target.value)} />
           </label>
           <div className="min-w-0 sm:col-span-2">
-            <label htmlFor="profile-username" className="block text-sm font-bold">{t('profile.username')}</label>
-            <input id="profile-username" className="form-input mt-1.5 px-3" maxLength={24} autoComplete="username"
-              autoCapitalize="none" spellCheck={false} aria-describedby="profile-username-hint"
-              aria-invalid={result?.key === 'profile.usernameInvalid' || result?.key === 'profile.usernameTaken'}
+            <label htmlFor="profile-username" className="block text-sm font-bold">
+              {t('profile.username')}
+              {usernameRequired && <span aria-hidden="true" className="ml-0.5 text-coral">*</span>}
+            </label>
+            <input id="profile-username" className="form-input mt-1.5 px-3" required={usernameRequired} maxLength={USERNAME_MAX + 1} autoComplete="username"
+              autoCapitalize="none" spellCheck={false}
+              aria-describedby={usernameStatus ? 'profile-username-status profile-username-hint' : 'profile-username-hint'}
+              aria-invalid={usernameStatus?.kind === 'error' || usernameSubmitError}
               value={details.username ?? ''} onChange={(event) => edit('username', event.target.value)} />
+            {usernameStatus && (
+              <p
+                id="profile-username-status"
+                role="status"
+                aria-live="polite"
+                className={
+                  usernameStatus.kind === 'error'
+                    ? 'mt-1.5 text-xs font-semibold text-coral'
+                    : usernameStatus.kind === 'available'
+                      ? 'mt-1.5 text-xs font-semibold text-emerald-600 dark:text-emerald-400'
+                      : 'mt-1.5 text-xs font-semibold text-slatefine'
+                }
+              >
+                {t(usernameStatus.key)}
+              </p>
+            )}
             <p id="profile-username-hint" className="mt-1.5 text-xs text-slatefine">{t('profile.usernameHint')}</p>
           </div>
         </fieldset>

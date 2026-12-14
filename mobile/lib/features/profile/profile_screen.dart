@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -42,14 +44,16 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
   bool _isResetting = false;
   bool _isSendingReset = false;
 
-  Future<void> _editProfile(LearnerProfile profile) async {
+  Future<void> _editProfile(LearnerProfile profile, {required bool demo}) async {
     final s = _profileStrings(context);
     final learner = ref.read(learnerStateNotifierProvider.notifier);
     final saved = await showDialog<bool>(
       context: context,
       builder: (_) => _EditProfileDialog(
         profile: profile,
+        isDemoMode: demo,
         onSave: learner.updatePersonalDetails,
+        onCheckUsername: learner.checkUsernameAvailability,
       ),
     );
     if (saved == true && mounted) _showMessage(s.profileSaved);
@@ -107,6 +111,7 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
       container.invalidate(roadmapStateNotifierProvider);
       container.invalidate(placementStateNotifierProvider);
       container.invalidate(lessonSessionNotifierProvider);
+      container.invalidate(notificationFeedNotifierProvider);
       if (mounted) context.go('/login');
     } on Object {
       if (mounted) _showMessage(s.signOutFailedError);
@@ -260,7 +265,7 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
       action: IconButton(
         tooltip: s.profileEdit,
         icon: const Icon(Icons.edit_outlined),
-        onPressed: () => _editProfile(profile),
+        onPressed: () => _editProfile(profile, demo: demo),
       ),
       children: [
         Row(
@@ -623,47 +628,194 @@ class _PreferenceOptions extends StatelessWidget {
   );
 }
 
+enum _UsernameCheckState {
+  idle,
+  checking,
+  available,
+  taken,
+  reserved,
+  invalid,
+}
+
 class _EditProfileDialog extends StatefulWidget {
-  const _EditProfileDialog({required this.profile, required this.onSave});
+  const _EditProfileDialog({
+    required this.profile,
+    required this.isDemoMode,
+    required this.onSave,
+    this.onCheckUsername,
+  });
 
   final LearnerProfile profile;
+  final bool isDemoMode;
   final Future<void> Function({
     required String firstName,
     required String lastName,
     required String username,
   })
   onSave;
+  final Future<UsernameAvailability> Function(String username)? onCheckUsername;
 
   @override
   State<_EditProfileDialog> createState() => _EditProfileDialogState();
 }
 
 class _EditProfileDialogState extends State<_EditProfileDialog> {
+  static const _availabilityDebounce = Duration(milliseconds: 400);
+
   final _form = GlobalKey<FormState>();
   late final _first = TextEditingController(text: widget.profile.name);
   late final _last = TextEditingController(text: widget.profile.lastName);
   late final _username = TextEditingController(
     text: widget.profile.username ?? '',
   );
+  late final String _initialHandle = normalizeProfileUsername(
+    widget.profile.username,
+  );
+  bool get _usernameRequired =>
+      _initialHandle.isNotEmpty || !widget.isDemoMode;
+
   bool _saving = false;
+  bool _submitted = false;
+  bool _usernameEdited = false;
   String? _issue;
-  String? _usernameIssue;
+  String? _submitUsernameError;
+  Timer? _debounceTimer;
+  int _checkSeq = 0;
+  String? _checkedHandle;
+  _UsernameCheckState _checkState = _UsernameCheckState.idle;
 
   @override
   void dispose() {
+    _debounceTimer?.cancel();
     _first.dispose();
     _last.dispose();
     _username.dispose();
     super.dispose();
   }
 
+  void _onUsernameChanged(String raw) {
+    _debounceTimer?.cancel();
+    final handle = normalizeProfileUsername(raw);
+    final changed = handle != _initialHandle;
+
+    if (!changed || handle.isEmpty) {
+      setState(() {
+        _usernameEdited = true;
+        _submitUsernameError = null;
+        _issue = null;
+        _checkedHandle = null;
+        _checkState = _UsernameCheckState.idle;
+      });
+      return;
+    }
+
+    final problem = validateProfileUsername(handle);
+    if (problem != null) {
+      setState(() {
+        _usernameEdited = true;
+        _submitUsernameError = null;
+        _issue = null;
+        _checkedHandle = handle;
+        _checkState = problem == UsernameProblem.reserved
+            ? _UsernameCheckState.reserved
+            : _UsernameCheckState.invalid;
+      });
+      return;
+    }
+
+    final checker = widget.onCheckUsername;
+    if (checker == null) {
+      setState(() {
+        _usernameEdited = true;
+        _submitUsernameError = null;
+        _issue = null;
+        _checkedHandle = null;
+        _checkState = _UsernameCheckState.idle;
+      });
+      return;
+    }
+
+    final seq = ++_checkSeq;
+    setState(() {
+      _usernameEdited = true;
+      _submitUsernameError = null;
+      _issue = null;
+      _checkedHandle = handle;
+      _checkState = _UsernameCheckState.checking;
+    });
+
+    _debounceTimer = Timer(_availabilityDebounce, () {
+      unawaited(_runAvailabilityCheck(handle, seq, checker));
+    });
+  }
+
+  Future<void> _runAvailabilityCheck(
+    String handle,
+    int seq,
+    Future<UsernameAvailability> Function(String username) checker,
+  ) async {
+    try {
+      final result = await checker(handle);
+      if (!mounted || seq != _checkSeq) return;
+      if (normalizeProfileUsername(_username.text) != handle) return;
+      final nextState = result.available
+          ? (result.reason == 'current'
+                ? _UsernameCheckState.idle
+                : _UsernameCheckState.available)
+          : switch (result.reason) {
+              'taken' => _UsernameCheckState.taken,
+              'reserved' => _UsernameCheckState.reserved,
+              'invalid' => _UsernameCheckState.invalid,
+              _ => _UsernameCheckState.idle,
+            };
+      setState(() {
+        _checkedHandle = handle;
+        _checkState = nextState;
+      });
+    } on Object {
+      // Never block saving when live availability check fails; server stays authoritative.
+      if (!mounted || seq != _checkSeq) return;
+      setState(() {
+        _checkedHandle = null;
+        _checkState = _UsernameCheckState.idle;
+      });
+    }
+  }
+
+  String? _resolveUsernameError(AppStrings s) {
+    if (_submitUsernameError != null) return _submitUsernameError;
+    if (!_usernameEdited) return null;
+    final handle = normalizeProfileUsername(_username.text);
+    if (handle.isEmpty) {
+      return _usernameRequired ? s.profileUsernameRequired : null;
+    }
+    if (handle == _initialHandle) return null;
+    final problem = validateProfileUsername(handle);
+    if (problem == UsernameProblem.invalid) return s.profileUsernameInvalid;
+    if (problem == UsernameProblem.reserved) return s.profileUsernameReserved;
+    if (_checkedHandle == handle) {
+      return switch (_checkState) {
+        _UsernameCheckState.taken => s.profileUsernameTaken,
+        _UsernameCheckState.reserved => s.profileUsernameReserved,
+        _UsernameCheckState.invalid => s.profileUsernameInvalid,
+        _ => null,
+      };
+    }
+    return null;
+  }
+
   Future<void> _submit() async {
-    if (_saving || !_form.currentState!.validate()) return;
+    if (_saving) return;
+    _debounceTimer?.cancel();
+    if (!_submitted) {
+      setState(() => _submitted = true);
+    }
+    if (!_form.currentState!.validate()) return;
     final s = _profileStrings(context);
     setState(() {
       _saving = true;
       _issue = null;
-      _usernameIssue = null;
+      _submitUsernameError = null;
     });
     try {
       await widget.onSave(
@@ -672,13 +824,45 @@ class _EditProfileDialogState extends State<_EditProfileDialog> {
         username: _username.text,
       );
       if (mounted) Navigator.of(context).pop(true);
-    } on Object catch (error) {
+    } on UsernameRequiredException {
       if (!mounted) return;
-      final taken = error is PostgrestException && error.code == '23505';
       setState(() {
         _saving = false;
-        if (taken) {
-          _usernameIssue = s.profileUsernameTaken;
+        _submitUsernameError = s.profileUsernameRequired;
+      });
+    } on UsernameInvalidException {
+      if (!mounted) return;
+      setState(() {
+        _saving = false;
+        _submitUsernameError = s.profileUsernameInvalid;
+      });
+    } on UsernameReservedException {
+      if (!mounted) return;
+      setState(() {
+        _saving = false;
+        _submitUsernameError = s.profileUsernameReserved;
+      });
+    } on UsernameTakenException {
+      if (!mounted) return;
+      setState(() {
+        _saving = false;
+        _submitUsernameError = s.profileUsernameTaken;
+      });
+    } on Object catch (error) {
+      if (!mounted) return;
+      final mapped = error is PostgrestException
+          ? mapPostgrestUsernameError(code: error.code, message: error.message)
+          : null;
+      setState(() {
+        _saving = false;
+        if (mapped is UsernameTakenException) {
+          _submitUsernameError = s.profileUsernameTaken;
+        } else if (mapped is UsernameReservedException) {
+          _submitUsernameError = s.profileUsernameReserved;
+        } else if (mapped is UsernameInvalidException) {
+          _submitUsernameError = s.profileUsernameInvalid;
+        } else if (mapped is UsernameRequiredException) {
+          _submitUsernameError = s.profileUsernameRequired;
         } else {
           _issue = s.profileSaveFailed;
         }
@@ -689,13 +873,28 @@ class _EditProfileDialogState extends State<_EditProfileDialog> {
   @override
   Widget build(BuildContext context) {
     final s = _profileStrings(context);
+    final c = AppSemanticColors.of(context);
+    final handle = normalizeProfileUsername(_username.text);
+    final usernameError = _resolveUsernameError(s);
+    final liveState = _checkedHandle == handle
+        ? _checkState
+        : _UsernameCheckState.idle;
+    final showChecking =
+        usernameError == null && liveState == _UsernameCheckState.checking;
+    final showAvailable =
+        usernameError == null && liveState == _UsernameCheckState.available;
+
     return AlertDialog(
       title: Text(s.profileEdit),
       scrollable: true,
       content: Form(
         key: _form,
+        autovalidateMode: _submitted
+            ? AutovalidateMode.onUserInteraction
+            : AutovalidateMode.disabled,
         child: Column(
           mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.stretch,
           spacing: 12,
           children: [
             TextFormField(
@@ -714,27 +913,75 @@ class _EditProfileDialogState extends State<_EditProfileDialog> {
               textInputAction: TextInputAction.next,
               decoration: InputDecoration(labelText: s.profileLastName),
             ),
-            TextFormField(
-              controller: _username,
-              enabled: !_saving,
-              forceErrorText: _usernameIssue,
-              decoration: InputDecoration(
-                labelText: s.profileUsername,
-                helperText: s.profileUsernameHint,
-                helperMaxLines: 3,
-              ),
-              validator: (value) {
-                final handle = value!.trim().toLowerCase();
-                return handle.isEmpty || isValidProfileUsername(handle)
-                    ? null
-                    : s.profileUsernameHint;
-              },
-              onChanged: (_) {
-                if (_usernameIssue != null) {
-                  setState(() => _usernameIssue = null);
-                }
-              },
-              onFieldSubmitted: (_) => _submit(),
+            Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                TextFormField(
+                  controller: _username,
+                  enabled: !_saving,
+                  autocorrect: false,
+                  enableSuggestions: false,
+                  textCapitalization: TextCapitalization.none,
+                  decoration: InputDecoration(
+                    labelText: s.profileUsername,
+                    helperText: s.profileUsernameHint,
+                    helperMaxLines: 4,
+                    errorText: usernameError,
+                    errorMaxLines: 3,
+                  ),
+                  validator: (value) {
+                    final normalized = normalizeProfileUsername(value);
+                    if (normalized.isEmpty) {
+                      return _usernameRequired
+                          ? s.profileUsernameRequired
+                          : null;
+                    }
+                    if (normalized == _initialHandle) return null;
+                    return switch (validateProfileUsername(normalized)) {
+                      UsernameProblem.empty =>
+                        _usernameRequired ? s.profileUsernameRequired : null,
+                      UsernameProblem.invalid => s.profileUsernameInvalid,
+                      UsernameProblem.reserved => s.profileUsernameReserved,
+                      null => null,
+                    };
+                  },
+                  onChanged: _onUsernameChanged,
+                  onFieldSubmitted: (_) => _submit(),
+                ),
+                if (showChecking || showAvailable) ...[
+                  const SizedBox(height: 6),
+                  Semantics(
+                    liveRegion: true,
+                    child: Row(
+                      children: [
+                        Icon(
+                          showAvailable
+                              ? Icons.check_circle_outline_rounded
+                              : Icons.schedule_rounded,
+                          size: 16,
+                          color: showAvailable ? c.successText : c.slatefine,
+                        ),
+                        const SizedBox(width: 6),
+                        Expanded(
+                          child: Text(
+                            showAvailable
+                                ? s.profileUsernameAvailable
+                                : s.profileUsernameChecking,
+                            style: TextStyle(
+                              fontSize: 12.5,
+                              fontWeight: FontWeight.w600,
+                              color: showAvailable
+                                  ? c.successText
+                                  : c.slatefine,
+                            ),
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                ],
+              ],
             ),
             if (_issue case final issue?)
               Semantics(

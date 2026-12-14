@@ -17,10 +17,11 @@ import {
   MessageCircle,
 } from 'lucide-react';
 import { useCourseStore } from '@/app/store/useCourseStore';
-import { useAuth } from '@/core/context/AuthContext';
+import { isStaffRole, useAuth } from '@/core/context/AuthContext';
 import type { AppView } from '@/app/router/AppRouter';
 import { Avatar } from './Avatar';
 import { BilimYolLogo } from './BilimYolLogo';
+import { NotificationBell } from '@/features/notifications/NotificationBell';
 
 interface NavbarProps {
   currentView: AppView;
@@ -45,13 +46,15 @@ const mobileLinks = [
 ] as const;
 
 const adminLink = { id: 'admin', label: 'common.admin', icon: Shield } as const;
+const teacherLink = { id: 'admin', label: 'common.teacherPanel', icon: Shield } as const;
 
 export function Navbar({ currentView, onNavigate }: NavbarProps) {
   const { t } = useTranslation();
   const { profile } = useAuth();
   const course = useCourseStore((state) => state.activeCourse);
   const [premiumSoonOpen, setPremiumSoonOpen] = useState(false);
-  const isAdmin = profile?.role === 'admin';
+  const isAdmin = isStaffRole(profile?.role);
+  const isTeacher = profile?.role === 'teacher';
 
   useEffect(() => {
     if (!premiumSoonOpen) return;
@@ -96,19 +99,22 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
   return (
     <>
       <aside className="workspace-sidebar">
-        <button
-          type="button"
-          aria-label={t('shell.home')}
-          onClick={() => select(home)}
-          className="w-full cursor-pointer rounded-2xl px-2 py-1.5 text-left transition-transform hover:scale-[1.01]"
-        >
-          <BilimYolLogo variant="auto" showSubtitle={false} />
-        </button>
+        <div className="flex items-center justify-between gap-2">
+          <button
+            type="button"
+            aria-label={t('shell.home')}
+            onClick={() => select(home)}
+            className="min-w-0 flex-1 cursor-pointer rounded-2xl px-2 py-1.5 text-left transition-transform hover:scale-[1.01]"
+          >
+            <BilimYolLogo variant="auto" showSubtitle={false} />
+          </button>
+          {!isAdmin && <NotificationBell placement="sidebar" />}
+        </div>
 
         {!isAdmin && subjectButton(false)}
 
         <nav aria-label={t('common.navigation')} className="mt-5 space-y-1.5">
-          {(isAdmin ? [adminLink] : studyLinks).map(
+          {(isAdmin ? [adminLink] : isTeacher ? [...studyLinks, teacherLink] : studyLinks).map(
             ({ id, label, icon: Icon }) => (
               <button
                 type="button"
@@ -189,7 +195,10 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
             className="min-h-11 px-3 text-sm font-bold text-ink"
           >{t('profile.profile')}</button>
         ) : (
-          subjectButton(true)
+          <div className="flex min-w-0 items-center gap-2">
+            <NotificationBell placement="header" />
+            {subjectButton(true)}
+          </div>
         )}
       </header>
 

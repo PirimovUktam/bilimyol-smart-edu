@@ -304,8 +304,13 @@ class InMemoryLearnerRepository extends ILearnerRepository {
               ? updated.name
               : null,
           lastName: personal ? updated.lastName : null,
-          username: personal ? updated.username : null,
-          clearUsername: personal && updated.username == null,
+          username: personal && updated.username != null && updated.username!.isNotEmpty
+              ? updated.username
+              : null,
+          clearUsername:
+              personal &&
+              updated.username == null &&
+              (_profile.username == null || _profile.username!.isEmpty),
           selectedCourseId: fields.contains(LearnerProfileField.selectedCourse)
               ? updated.selectedCourseId
               : null,

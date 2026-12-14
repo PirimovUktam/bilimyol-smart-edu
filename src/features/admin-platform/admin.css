@@ -1,0 +1,164 @@
+/* Admin platform primitives. Plain CSS on the shared theme variables so light
+   and dark mode both work without @apply/@reference coupling. */
+
+.admin-root {
+  --admin-accent: var(--color-brand);
+  --admin-accent-strong: var(--color-brand-dark);
+  min-height: 100dvh;
+  background: var(--color-canvas);
+  color: var(--color-ink);
+}
+
+@layer components {
+.admin-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-height: 2.5rem;
+  padding: 0 0.95rem;
+  border-radius: 0.75rem;
+  border: 1px solid transparent;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease, box-shadow 150ms ease, transform 120ms ease;
+}
+.admin-btn:active:not(:disabled) { transform: translateY(1px); }
+.admin-btn:disabled { opacity: 0.55; cursor: not-allowed; }
+.admin-btn:focus-visible, .admin-icon-btn:focus-visible, .admin-input:focus-visible, .admin-nav-item:focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 2px;
+}
+.admin-btn-sm { min-height: 2rem; padding: 0 0.7rem; font-size: 0.75rem; border-radius: 0.6rem; }
+.admin-btn-primary {
+  background: var(--color-brand);
+  color: #fff;
+  box-shadow: 0 6px 16px -8px color-mix(in srgb, var(--color-brand) 70%, transparent);
+}
+:root[data-theme="dark"] .admin-btn-primary { color: #15112e; }
+.admin-btn-primary:hover:not(:disabled) { background: color-mix(in srgb, var(--color-brand) 88%, #000); }
+.admin-btn-outline { background: var(--color-paper); border-color: var(--color-hairline); color: var(--color-ink); }
+.admin-btn-outline:hover:not(:disabled) { border-color: color-mix(in srgb, var(--color-brand) 45%, var(--color-hairline)); color: var(--color-brand); }
+.admin-btn-ghost { background: transparent; color: var(--color-slatefine); }
+.admin-btn-ghost:hover:not(:disabled) { background: var(--color-sand); color: var(--color-ink); }
+.admin-btn-danger { background: #e11d48; color: #fff; }
+.admin-btn-danger:hover:not(:disabled) { background: #be123c; }
+
+.admin-icon-btn {
+  display: inline-grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 0.7rem;
+  color: var(--color-slatefine);
+  cursor: pointer;
+  transition: background-color 150ms ease, color 150ms ease;
+}
+.admin-icon-btn:hover { background: var(--color-sand); color: var(--color-ink); }
+
+.admin-input, .admin-select, .admin-textarea {
+  width: 100%;
+  min-height: 2.5rem;
+  border-radius: 0.75rem;
+  border: 1px solid var(--color-hairline);
+  background: var(--color-paper);
+  color: var(--color-ink);
+  padding: 0.5rem 0.8rem;
+  font-size: 0.875rem;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+.admin-textarea { min-height: 7rem; resize: vertical; line-height: 1.5; }
+.admin-input::placeholder, .admin-textarea::placeholder { color: var(--color-faint); }
+.admin-input:focus, .admin-select:focus, .admin-textarea:focus {
+  outline: none;
+  border-color: var(--color-brand);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-brand) 18%, transparent);
+}
+.admin-input[aria-invalid="true"] { border-color: #e11d48; }
+
+/* Data tables: horizontal scroll on small screens, sticky header. */
+.admin-table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 0 -1.25rem; padding: 0 1.25rem; }
+.admin-table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 0.8125rem; }
+.admin-table th {
+  position: sticky;
+  top: 0;
+  background: var(--color-paper);
+  text-align: left;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--color-faint);
+  padding: 0.55rem 0.75rem;
+  border-bottom: 1px solid var(--color-hairline);
+  white-space: nowrap;
+}
+.admin-table td { padding: 0.7rem 0.75rem; border-bottom: 1px solid color-mix(in srgb, var(--color-hairline) 60%, transparent); vertical-align: middle; }
+.admin-table tbody tr { transition: background-color 120ms ease; }
+.admin-table tbody tr:hover { background: color-mix(in srgb, var(--color-brand) 4%, transparent); }
+.admin-table tbody tr:last-child td { border-bottom: 0; }
+.admin-table .num { text-align: right; font-variant-numeric: tabular-nums; }
+
+/* Sidebar */
+.admin-sidebar {
+  position: fixed;
+  inset: 0 auto 0 0;
+  z-index: 60;
+  display: flex;
+  width: 16.5rem;
+  flex-direction: column;
+  border-right: 1px solid var(--color-hairline);
+  background: var(--color-paper);
+  transform: translateX(-100%);
+  transition: transform 220ms cubic-bezier(.2,.8,.2,1);
+}
+.admin-sidebar[data-open="true"] { transform: translateX(0); box-shadow: 0 20px 60px rgb(2 6 23 / 0.25); }
+@media (min-width: 1024px) {
+  .admin-sidebar { transform: none; box-shadow: none !important; }
+  .admin-main { padding-left: 16.5rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .admin-sidebar { transition: none; }
+}
+.admin-nav-item {
+  display: flex;
+  width: 100%;
+  min-height: 2.5rem;
+  align-items: center;
+  gap: 0.7rem;
+  border-radius: 0.75rem;
+  padding: 0 0.75rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--color-slatefine);
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 150ms ease, color 150ms ease;
+}
+.admin-nav-item:hover { background: var(--color-sand); color: var(--color-ink); }
+.admin-nav-item[aria-current="page"] {
+  background: color-mix(in srgb, var(--color-brand) 11%, transparent);
+  color: var(--color-brand);
+  font-weight: 700;
+}
+.admin-nav-item[aria-current="page"] svg { color: var(--color-brand); }
+}
+
+.admin-fade-up { animation: admin-fade-up 360ms cubic-bezier(.2,.8,.2,1) both; }
+@keyframes admin-fade-up { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .admin-fade-up { animation: none; } }
+
+/* Mobile cards replace wide tables below 640px when a page opts in. */
+@media (max-width: 639px) {
+  .admin-table-responsive thead { display: none; }
+  .admin-table-responsive, .admin-table-responsive tbody, .admin-table-responsive tr, .admin-table-responsive td { display: block; width: 100%; }
+  .admin-table-responsive tr { border: 1px solid var(--color-hairline); border-radius: 0.9rem; padding: 0.35rem 0.25rem; margin-bottom: 0.6rem; background: var(--color-paper); }
+  .admin-table-responsive td { border: 0 !important; padding: 0.35rem 0.6rem; display: flex; justify-content: space-between; gap: 0.75rem; text-align: right; }
+  .admin-table-responsive td::before { content: attr(data-label); font-size: 0.6875rem; font-weight: 700; text-transform: uppercase; color: var(--color-faint); text-align: left; }
+  .admin-table-responsive td[data-primary] { justify-content: flex-start; text-align: left; }
+  .admin-table-responsive td[data-primary]::before { content: none; }
+  .admin-table-wrap { margin: 0; padding: 0; }
+}

@@ -1,11 +1,10 @@
 import 'skill_score.dart';
 
+export '../../core/utils/username_rules.dart';
+
 enum OnboardingGoal { mastery, examPrep, skillsBoost }
 
 enum InitialLevel { beginner, intermediate, advanced }
-
-bool isValidProfileUsername(String value) =>
-    RegExp(r'^[a-z0-9_]{3,24}$').hasMatch(value);
 
 class FlashcardSrsRecord {
   final String status; // 'new' | 'need_practice' | 'remembered'

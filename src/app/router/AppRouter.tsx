@@ -13,7 +13,7 @@ import { useRoadmapStore } from '@/app/store/useRoadmapStore';
 import { useLessonStore } from '@/app/store/useLessonStore';
 import { resolveNextLearningLesson } from '@/app/router/lessonResolution';
 import { isNotificationLessonInCourse, keepPendingNotification, readPendingNotification } from '@/app/router/notificationDestination';
-import { useAuth } from '@/core/context/AuthContext';
+import { isStaffRole, useAuth } from '@/core/context/AuthContext';
 import { isProtectedAuthReady } from '@/core/utils/authGuards';
 import { canStartDemoLesson, markDemoLessonStarted } from '@/core/runtime/demoLessonAccess';
 import { hasStartedCourse } from '@/domain/personalization/learningStart';
@@ -61,7 +61,7 @@ const LazyDemoShowcaseView = lazyAnimated(() =>
   import('@/features/pitch/DemoShowcaseView').then((m) => m.DemoShowcaseView)
 );
 const LazyAdminDashboardView = lazy(() =>
-  import('@/features/admin/AdminDashboardView').then((m) => ({ default: m.AdminDashboardView }))
+  import('@/features/admin-platform/AdminPlatformView').then((m) => ({ default: m.AdminPlatformView }))
 );
 
 // Learner surfaces are split per-route so the initial bundle stays small. The
@@ -177,7 +177,8 @@ export function AppRouter() {
   const [readyLearner, setReadyLearner] = useState<string | null>(null);
   const { profile, session, isDemoMode, isPasswordRecovery, isLoading, signOut } = useAuth();
   const hasUsableAuth = isProtectedAuthReady(session, profile, isDemoMode);
-  const isAdmin = profile?.role === 'admin';
+  const isAdmin = isStaffRole(profile?.role);
+  const isTeacher = profile?.role === 'teacher';
   const isShowcase = view === 'demo' || view === 'pitch';
   const isTourView = view === 'tour';
   const isWorkspace = !standaloneViews.has(view);
@@ -440,7 +441,7 @@ export function AppRouter() {
         return <LazyProgressView onContinueLesson={() => continueLesson()}
           onOpenRoadmap={openRoadmap} onOpenKnowledgeMap={openKnowledgeMap} />;
       case 'admin':
-        return isAdmin ? <LazyAdminDashboardView /> : (
+        return isAdmin || isTeacher ? <LazyAdminDashboardView onNavigateApp={navigate} /> : (
           <div className="learning-page">
             <SectionState kind="error" title={t('shell.restricted')} description={t('shell.adminOnly')} />
             <Button className="mt-4" onClick={() => navigate('dashboard')}>{t('shell.backHome')}</Button>
@@ -449,7 +450,7 @@ export function AppRouter() {
     }
   };
 
-  const showNavigation = isWorkspace && hasUsableAuth && view !== 'lesson';
+  const showNavigation = isWorkspace && hasUsableAuth && view !== 'lesson' && view !== 'admin';
   const isShowingFirstVisitTour =
     view === 'welcome' &&
     !isLoading &&
@@ -467,14 +468,14 @@ export function AppRouter() {
           <LazyNavbar currentView={view} onNavigate={navigate} />
         </Suspense>
       )}
-      <div className={isWorkspace ? 'workspace-content' : undefined}>
+      <div className={isWorkspace && view !== 'admin' ? 'workspace-content' : undefined}>
         {isWorkspace && <a href="#main-content" className="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:rounded-xl focus:bg-paper focus:p-3">{t('shell.skip')}</a>}
         <main ref={main} id="main-content" tabIndex={-1} className="focus:outline-none">
           <RouteErrorBoundary key={view + (lessonId ?? '')}>
             <Suspense fallback={<RouteFallback />}>{renderView()}</Suspense>
           </RouteErrorBoundary>
         </main>
-        {!isShowcase && !isTourView && !isShowingFirstVisitTour && (
+        {!isShowcase && !isTourView && !isShowingFirstVisitTour && view !== 'admin' && (
           <footer className="border-t border-hairline px-4 py-5 text-center text-xs text-slatefine">
             {t('shell.footer')} ·{' '}
             <a

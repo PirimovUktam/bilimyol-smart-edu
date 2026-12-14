@@ -344,20 +344,31 @@ class SupabaseLearnerRepository extends ILearnerRepository {
     final personal =
         fields?.contains(LearnerProfileField.personalDetails) ?? false;
     if (personal || selected.contains(LearnerProfileField.name)) {
-      final saved = await client
-          .from('profiles')
-          .update({
-            'first_name': updated.name,
-            'display_name': updated.fullName,
-            if (personal) 'last_name': updated.lastName,
-            if (personal) 'username': updated.username,
-            'updated_at': now,
-          })
-          .eq('id', user.id)
-          .select('id')
-          .maybeSingle();
-      if (saved?['id'] != user.id) {
-        throw StateError('Profile update affected no rows.');
+      try {
+        final normalizedHandle = normalizeProfileUsername(updated.username);
+        final saved = await client
+            .from('profiles')
+            .update({
+              'first_name': updated.name,
+              'display_name': updated.fullName,
+              if (personal) 'last_name': updated.lastName,
+              if (personal && normalizedHandle.isNotEmpty)
+                'username': normalizedHandle,
+              'updated_at': now,
+            })
+            .eq('id', user.id)
+            .select('id')
+            .maybeSingle();
+        if (saved?['id'] != user.id) {
+          throw StateError('Profile update affected no rows.');
+        }
+      } on PostgrestException catch (error) {
+        final mapped = mapPostgrestUsernameError(
+          code: error.code,
+          message: error.message,
+        );
+        if (mapped != null) throw mapped;
+        rethrow;
       }
     }
     final preferences = <String, dynamic>{
@@ -385,6 +396,32 @@ class SupabaseLearnerRepository extends ILearnerRepository {
       throw StateError('Faol sessiya özgargan. Qayta kiring.');
     }
     return getProfile();
+  }
+
+  @override
+  Future<UsernameAvailability> checkUsernameAvailability(
+    String username,
+  ) async {
+    final normalized = normalizeProfileUsername(username);
+    final client = SupabaseConfig.hasRemoteConfiguration
+        ? SupabaseConfig.client
+        : null;
+    if (client == null || client.auth.currentUser == null) {
+      return _fallbackRepo.checkUsernameAvailability(username);
+    }
+    final raw = await client.rpc(
+      'check_username_available',
+      params: {'p_username': normalized},
+    );
+    if (raw is! Map) {
+      throw const FormatException(
+        'Malformed check_username_available response.',
+      );
+    }
+    return UsernameAvailability.fromJson(
+      Map<String, dynamic>.from(raw),
+      fallbackNormalized: normalized,
+    );
   }
 
   @override

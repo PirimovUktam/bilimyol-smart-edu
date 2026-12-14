@@ -171,12 +171,12 @@ void main() {
       );
       expect(renamed.fullName, 'Flutter QA Sinov');
       expect(renamed.username, 'qa_$stamp');
-      final cleared = await repo.updateProfile(
+      final preserved = await repo.updateProfile(
         renamed.copyWith(clearUsername: true),
         fields: {LearnerProfileField.personalDetails},
       );
-      expect(cleared.username, isNull);
-      expect(cleared.lastName, 'Sinov');
+      expect(preserved.username, 'qa_$stamp');
+      expect(preserved.lastName, 'Sinov');
 
       const englishId = 'course_eng_01';
       final math = await repo.saveCourseLearningPlan(

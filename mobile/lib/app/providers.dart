@@ -37,6 +37,7 @@ import '../data/services/demo_ai_tutor_service.dart';
 import '../data/services/supabase_ai_tutor_service.dart';
 import '../data/repositories/supabase_learner_repository.dart';
 import '../features/lesson/reading_position.dart';
+import '../features/notifications/notification_feed.dart';
 
 // --- App Storage & Settings ---
 final localStorageServiceProvider = Provider<LocalStorageService>(
@@ -186,6 +187,15 @@ final learnerRepositoryProvider = Provider<ILearnerRepository>(
     storage: ref.watch(localStorageServiceProvider),
   ),
 );
+final notificationFeedServiceProvider = Provider<INotificationFeedService>(
+  (ref) => const SupabaseNotificationFeedService(),
+);
+final notificationFeedNotifierProvider =
+    StateNotifierProvider<NotificationFeedNotifier, NotificationFeedState>(
+      (ref) => NotificationFeedNotifier(
+        ref.watch(notificationFeedServiceProvider),
+      ),
+    );
 
 bool _isFlutterTestBinding() => WidgetsBinding.instance.runtimeType
     .toString()
@@ -349,26 +359,48 @@ class LearnerStateNotifier extends StateNotifier<AsyncValue<LearnerProfile>> {
     }
   }
 
+  Future<UsernameAvailability> checkUsernameAvailability(String username) {
+    return ref
+        .read(learnerRepositoryProvider)
+        .checkUsernameAvailability(username);
+  }
+
   Future<void> updatePersonalDetails({
     required String firstName,
     required String lastName,
     required String username,
   }) async {
     final first = firstName.trim();
-    final handle = username.trim().toLowerCase();
+    final handle = normalizeProfileUsername(username);
     if (first.isEmpty) throw ArgumentError.value(firstName, 'firstName');
-    if (handle.isNotEmpty && !isValidProfileUsername(handle)) {
-      throw ArgumentError.value(username, 'username');
-    }
     final repo = ref.read(learnerRepositoryProvider);
     final current = state.valueOrNull ?? await repo.getProfile();
+    final existingHandle = normalizeProfileUsername(current.username);
+    final hasExistingUsername = existingHandle.isNotEmpty;
+    final usernameRequired =
+        hasExistingUsername || SupabaseConfig.hasRemoteConfiguration;
+    if (handle.isEmpty) {
+      if (usernameRequired) {
+        throw const UsernameRequiredException();
+      }
+    } else if (handle != existingHandle) {
+      final problem = validateProfileUsername(handle);
+      if (problem == UsernameProblem.invalid) {
+        throw const UsernameInvalidException();
+      }
+      if (problem == UsernameProblem.reserved) {
+        throw const UsernameReservedException();
+      }
+    }
+    final nextProfile = handle.isEmpty
+        ? current.copyWith(name: first, lastName: lastName.trim())
+        : current.copyWith(
+            name: first,
+            lastName: lastName.trim(),
+            username: handle,
+          );
     final saved = await repo.updateProfile(
-      current.copyWith(
-        name: first,
-        lastName: lastName.trim(),
-        username: handle,
-        clearUsername: handle.isEmpty,
-      ),
+      nextProfile,
       fields: const {LearnerProfileField.personalDetails},
     );
     if (!mounted) return;

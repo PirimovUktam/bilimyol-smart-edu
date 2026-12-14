@@ -12,6 +12,14 @@ import { clearTutorHistory } from '@/core/runtime/tutorHistory';
 import { authError } from '@/core/utils/authErrors';
 import { disableWebPush } from '@/core/services/webPush';
 
+/** Roles stored in public.profiles.role (see admin_platform migration). */
+export const APP_ROLES = ['student', 'teacher', 'moderator', 'admin', 'super_admin'] as const;
+export type AppRole = typeof APP_ROLES[number];
+/** Platform staff open the admin workspace as their home view. */
+export const STAFF_ROLES: readonly AppRole[] = ['super_admin', 'admin', 'moderator'];
+export const isStaffRole = (role: AppRole | null | undefined): boolean =>
+  Boolean(role && STAFF_ROLES.includes(role));
+
 export interface UserProfile {
   id: string;
   firstName: string;
@@ -19,7 +27,7 @@ export interface UserProfile {
   username: string | null;
   email: string;
   avatarUrl?: string;
-  role?: 'student' | 'admin';
+  role?: AppRole;
 }
 
 interface AuthContextType {
@@ -222,7 +230,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         data = provisioned;
       }
 
-      if (data && data.id === userId && ['student', 'admin'].includes(data.role)) {
+      if (data && data.id === userId && (APP_ROLES as readonly string[]).includes(data.role)) {
         // Authoritative role from public.profiles
         const userRole = data.role as NonNullable<UserProfile['role']>;
         const resolvedFirst = data.first_name || (email ? email.split('@')[0] : 'Foydalanuvçi');
@@ -574,6 +582,8 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     }
 
     const username = data.username?.trim().toLowerCase() || null;
+    // Usernames are mandatory (server-generated at signup); clearing is not allowed.
+    if (data.username !== undefined && !username && profile.username) return { error: new LocalizedError('profile.usernameRequired') };
     if (username && !usernamePattern.test(username)) return { error: new LocalizedError('profile.usernameInvalid') };
 
     const updated = {
@@ -614,6 +624,8 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
 
       if (!isCurrent()) return { error: staleActionError() };
       if (error?.code === '23505' && data.username !== undefined) return { error: new LocalizedError('profile.usernameTaken') };
+      if (error?.message?.includes('username_reserved')) return { error: new LocalizedError('profile.usernameReserved') };
+      if (error?.message?.includes('username_invalid')) return { error: new LocalizedError('profile.usernameInvalid') };
       if (error || saved?.id !== profile.id) return { error: new LocalizedError('errors.profileSave') };
       setProfile((current) => current?.id === profile.id ? {
         ...current,
