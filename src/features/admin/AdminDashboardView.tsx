@@ -35,9 +35,16 @@ import { downloadCsv } from '@/core/utils/csv';
 type AdminTab = 'courses' | 'skills' | 'lessons' | 'questions';
 type ListedLesson = Omit<AdminLessonRecord, 'steps' | 'reinforcementExercise'>;
 
-export const AdminDashboardView: React.FC = () => {
+export interface AdminDashboardViewProps {
+  /** Tab to open first. Defaults to courses (previous behaviour). */
+  initialTab?: AdminTab;
+  /** Inside the admin platform shell: hide the standalone header/tab bar. */
+  embedded?: boolean;
+}
+
+export const AdminDashboardView: React.FC<AdminDashboardViewProps> = ({ initialTab = 'courses', embedded = false }) => {
   const { t } = useTranslation();
-  const [activeTab, setActiveTab] = useState<AdminTab>('courses');
+  const [activeTab, setActiveTab] = useState<AdminTab>(initialTab);
   const [, startTransition] = useTransition();
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [statusMsg, setStatusMsg] = useState<{ text: string; isError: boolean } | null>(null);
@@ -354,10 +361,10 @@ export const AdminDashboardView: React.FC = () => {
   const formError = statusMsg?.isError && <p role="alert" className="text-sm text-coral">{statusMsg.text}</p>;
 
   return (
-    <div className="max-w-6xl mx-auto px-4 py-6 space-y-5 sm:px-6">
+    <div className={embedded ? 'space-y-5' : 'max-w-6xl mx-auto px-4 py-6 space-y-5 sm:px-6'}>
       {/* Header */}
-      <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
-        <div>
+      <div className={embedded ? 'flex justify-end' : 'flex flex-col md:flex-row md:items-center justify-between gap-4'}>
+        {!embedded && <div>
           <div className="flex items-center gap-2 mb-1">
             <span className="px-2.5 py-0.5 rounded-full text-xs font-bold bg-brand/10 text-brand-dark dark:text-path border border-brand/20 flex items-center gap-1.5">
               <ShieldAlert className="w-3.5 h-3.5" />{t('admin.title')}</span>
@@ -365,7 +372,7 @@ export const AdminDashboardView: React.FC = () => {
           </div>
           <h1 className="text-3xl font-extrabold text-foreground tracking-tight">{t('admin.console')}</h1>
           <p className="text-muted-foreground text-sm mt-1">{t('admin.description')}</p>
-        </div>
+        </div>}
 
         <Button
           variant="outline"
@@ -396,7 +403,7 @@ export const AdminDashboardView: React.FC = () => {
       )}
 
       {/* Tab Navigation Navigation Bar */}
-      <div className="grid grid-cols-2 gap-1 rounded-xl border border-hairline bg-paper p-1 sm:inline-flex">
+      {!embedded && <div className="grid grid-cols-2 gap-1 rounded-xl border border-hairline bg-paper p-1 sm:inline-flex">
         <button
           aria-pressed={activeTab === 'courses'}
           onClick={() => startTransition(() => { setActiveTab('courses'); setPage(0); })}
@@ -448,7 +455,7 @@ export const AdminDashboardView: React.FC = () => {
           <HelpCircle className="w-3.5 h-3.5" />
           <span>{t('admin.questions')}</span>
         </button>
-      </div>
+      </div>}
 
       {/* ========================================================================= */}
       {/* TAB 1: COURSES CMS (FANLARNI BOŞQARIŞ) */}

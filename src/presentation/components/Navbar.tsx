@@ -17,7 +17,7 @@ import {
   MessageCircle,
 } from 'lucide-react';
 import { useCourseStore } from '@/app/store/useCourseStore';
-import { useAuth } from '@/core/context/AuthContext';
+import { isStaffRole, useAuth } from '@/core/context/AuthContext';
 import type { AppView } from '@/app/router/AppRouter';
 import { Avatar } from './Avatar';
 import { BilimYolLogo } from './BilimYolLogo';
@@ -45,13 +45,15 @@ const mobileLinks = [
 ] as const;
 
 const adminLink = { id: 'admin', label: 'common.admin', icon: Shield } as const;
+const teacherLink = { id: 'admin', label: 'common.teacherPanel', icon: Shield } as const;
 
 export function Navbar({ currentView, onNavigate }: NavbarProps) {
   const { t } = useTranslation();
   const { profile } = useAuth();
   const course = useCourseStore((state) => state.activeCourse);
   const [premiumSoonOpen, setPremiumSoonOpen] = useState(false);
-  const isAdmin = profile?.role === 'admin';
+  const isAdmin = isStaffRole(profile?.role);
+  const isTeacher = profile?.role === 'teacher';
 
   useEffect(() => {
     if (!premiumSoonOpen) return;
@@ -108,7 +110,7 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
         {!isAdmin && subjectButton(false)}
 
         <nav aria-label={t('common.navigation')} className="mt-5 space-y-1.5">
-          {(isAdmin ? [adminLink] : studyLinks).map(
+          {(isAdmin ? [adminLink] : isTeacher ? [...studyLinks, teacherLink] : studyLinks).map(
             ({ id, label, icon: Icon }) => (
               <button
                 type="button"
