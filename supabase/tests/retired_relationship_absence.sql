@@ -44,11 +44,12 @@ SELECT pg_temp.assert_absent(
     WHERE conrelid = 'public.profiles'::regclass
       AND conname = 'profiles_role_check'
       AND lower(pg_get_constraintdef(oid)) LIKE '%student%'
+      AND lower(pg_get_constraintdef(oid)) LIKE '%teacher%'
       AND lower(pg_get_constraintdef(oid)) LIKE '%admin%'
+      AND lower(pg_get_constraintdef(oid)) LIKE '%super_admin%'
       AND lower(pg_get_constraintdef(oid)) NOT LIKE '%parent%'
-      AND lower(pg_get_constraintdef(oid)) NOT LIKE '%teacher%'
   ),
-  'profiles accepts only student and admin roles'
+  'profiles role constraint matches the admin platform RBAC roles'
 );
 
 ROLLBACK;
