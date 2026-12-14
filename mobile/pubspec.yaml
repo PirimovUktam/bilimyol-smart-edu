@@ -70,6 +70,7 @@ flutter:
 
   # To add assets to your application, add an assets section, like this:
   assets:
+    - assets/images/
     - assets/tour/tour_1_start.png
     - assets/tour/tour_2_lesson.png
     - assets/tour/tour_3_growth.png

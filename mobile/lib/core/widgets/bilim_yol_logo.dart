@@ -40,33 +40,28 @@ class BilimYolLogo extends StatelessWidget {
       mainAxisSize: MainAxisSize.min,
       crossAxisAlignment: CrossAxisAlignment.center,
       children: [
-        Container(
-          width: size,
-          height: size,
-          decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(size * 0.35),
-            gradient: const LinearGradient(
-              colors: [
-                AppColors.primary,
-                AppColors.accent,
-                AppColors.secondary,
-              ],
-              begin: Alignment.topLeft,
-              end: Alignment.bottomRight,
-            ),
-            boxShadow: [
-              BoxShadow(
-                color: AppColors.primary.withValues(alpha: 0.25),
-                blurRadius: 10,
-                offset: const Offset(0, 4),
+        ClipRRect(
+          borderRadius: BorderRadius.circular(size * 0.35),
+          child: Image.asset(
+            'assets/images/bilimyol-app-icon-512.png',
+            width: size,
+            height: size,
+            fit: BoxFit.cover,
+            errorBuilder: (context, error, stackTrace) => Container(
+              width: size,
+              height: size,
+              decoration: const BoxDecoration(
+                gradient: LinearGradient(
+                  colors: [
+                    AppColors.primary,
+                    AppColors.accent,
+                    AppColors.secondary,
+                  ],
+                  begin: Alignment.topLeft,
+                  end: Alignment.bottomRight,
+                ),
               ),
-            ],
-          ),
-          child: Center(
-            child: Icon(
-              Icons.explore_rounded,
-              color: Colors.white,
-              size: size * 0.58,
+              child: const Icon(Icons.explore_rounded, color: Colors.white),
             ),
           ),
         ),

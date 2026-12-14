@@ -46,35 +46,11 @@ export const BilimYolLogo: React.FC<BilimYolLogoProps> = ({
 
   return (
     <div className={`flex items-center gap-3 select-none ${className}`}>
-      {/* Reference 2 Stylized Gradient Emblem */}
-      <div
-        className={`${iconSizes[size]} rounded-2xl bg-gradient-to-tr from-brand to-path p-0.5 shadow-lg shadow-brand/25 flex items-center justify-center shrink-0`}
-      >
-        <div className="w-full h-full bg-ink/20 rounded-[14px] flex items-center justify-center backdrop-blur-xs">
-          <svg
-            viewBox="0 0 32 32"
-            fill="none"
-            xmlns="http://www.w3.org/2000/svg"
-            className="w-4/5 h-4/5 drop-shadow"
-          >
-            {/* Open book base in clean white */}
-            <path
-              d="M16 25C13 23 8 23 5 25V9C8 7 13 7 16 9C19 7 24 7 27 9V25C24 23 19 23 16 25Z"
-              fill="white"
-              fillOpacity="0.95"
-            />
-            {/* Central spine divider */}
-            <path d="M16 9V25" stroke="#3550D6" strokeWidth="1.8" strokeLinecap="round" />
-            {/* Glowing sprout / knowledge wings rising up */}
-            <path
-              d="M16 11C14 7 10 5 8 6C7 8 9 12 16 14C23 12 25 8 24 6C22 5 18 7 16 11Z"
-              fill="#0D9AD6"
-            />
-            {/* Golden spark / star at center */}
-            <circle cx="16" cy="6" r="2" fill="#F59F00" />
-          </svg>
-        </div>
-      </div>
+      <img
+        src="/images/bilimyol-app-icon-512.png"
+        alt=""
+        className={`${iconSizes[size]} rounded-2xl shrink-0`}
+      />
 
       <div className="flex flex-col">
         <div className="flex items-center gap-1.5 leading-tight">
