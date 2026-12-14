@@ -20,6 +20,7 @@ import type { InMemoryLearnerRepository } from './InMemoryLearnerRepository';
 import { supabaseLessonRepository } from './SupabaseLessonRepository';
 import { isDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import { supabase, isSupabaseConfigured } from '../../core/config/supabase';
+import { requireAuthenticatedUser } from '@/core/utils/authenticatedUser';
 
 /**
  * Resolves which course a lesson belongs to: explicit caller context first,
@@ -135,10 +136,7 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
   }
 
   private async requireAuthenticatedUser() {
-    const { data, error } = await supabase.auth.getUser();
-    if (error) throw error;
-    if (!data.user) throw new Error('Autentifikatsiyadan ötilmagan.');
-    return data.user;
+    return requireAuthenticatedUser();
   }
 
   async getCurrentProfile(): Promise<LearnerProfile> {
@@ -153,13 +151,21 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
     try {
       const user = await this.requireAuthenticatedUser();
 
-      // Fetch user profile from public.profiles table
-      let { data: userProfileData, error: profileError } = await supabase
-        .from('profiles')
-        .select('id, first_name, last_name, display_name, email, avatar_url, created_at, updated_at')
-        .eq('id', user.id)
-        .maybeSingle();
-      if (profileError) throw profileError;
+      const [profileRes, learner, gamification, scores, progress, reinforcement] = await Promise.all([
+        supabase
+          .from('profiles')
+          .select('id, first_name, last_name, display_name, email, avatar_url, created_at, updated_at')
+          .eq('id', user.id)
+          .maybeSingle(),
+        supabase.from('learner_profiles').select('*').eq('user_id', user.id).maybeSingle(),
+        supabase.from('gamification_profiles').select('*').eq('user_id', user.id).maybeSingle(),
+        supabase.from('learner_skill_scores').select('*').eq('user_id', user.id),
+        supabase.from('lesson_progress').select('lesson_id, status').eq('user_id', user.id).eq('status', 'completed'),
+        supabase.from('reinforcement_attempts').select('reinforcement_node_id, is_correct')
+          .eq('user_id', user.id).eq('is_correct', true),
+      ]);
+      if (profileRes.error) throw profileRes.error;
+      let userProfileData = profileRes.data;
 
       // If public.profiles row is missing or empty, provision it
       if (!userProfileData || !userProfileData.first_name) {
@@ -192,14 +198,6 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
         userProfileData = provisioned;
       }
 
-      const [learner, gamification, scores, progress, reinforcement] = await Promise.all([
-        supabase.from('learner_profiles').select('*').eq('user_id', user.id).maybeSingle(),
-        supabase.from('gamification_profiles').select('*').eq('user_id', user.id).maybeSingle(),
-        supabase.from('learner_skill_scores').select('*').eq('user_id', user.id),
-        supabase.from('lesson_progress').select('lesson_id, status').eq('user_id', user.id).eq('status', 'completed'),
-        supabase.from('reinforcement_attempts').select('reinforcement_node_id, is_correct')
-          .eq('user_id', user.id).eq('is_correct', true),
-      ]);
       for (const response of [learner, gamification, scores, progress, reinforcement]) {
         if (response.error) throw response.error;
       }
@@ -598,8 +596,7 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
     if (isDemoRuntimeActive() || !isSupabaseConfigured) return (await this.demoRepository()).recordAnswerAttempt(attempt);
 
     try {
-      const { data: { user } } = await supabase.auth.getUser();
-      if (!user) throw new Error('Autentifikatsiyadan ötilmagan.');
+      const user = await this.requireAuthenticatedUser();
 
       // Invoke server-side RPC if available
       const { data, error } = await supabase.rpc('submit_answer_attempt', {

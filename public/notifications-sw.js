@@ -12,8 +12,9 @@ function notificationUrl(data) {
   return '/?' + params;
 }
 
-const cacheName = 'bilimyol-app-v1';
+const cacheName = 'bilimyol-app-v2';
 const cacheable = new Set(['script', 'style', 'font', 'image', 'manifest']);
+const immutableAsset = /^\/assets\/.+-[A-Za-z0-9_-]{8,}\.(?:js|css|woff2)$/;
 
 self.addEventListener('install', event => event.waitUntil(self.skipWaiting()));
 self.addEventListener('activate', event => event.waitUntil((async () => {
@@ -46,9 +47,11 @@ self.addEventListener('fetch', event => {
   event.respondWith((async () => {
     const cached = await caches.match(request);
     if (cached) {
-      fetch(request).then(response => {
-        if (response.ok) caches.open(cacheName).then(cache => cache.put(request, response));
-      }).catch(() => {});
+      if (!immutableAsset.test(url.pathname)) {
+        fetch(request).then(response => {
+          if (response.ok) caches.open(cacheName).then(cache => cache.put(request, response));
+        }).catch(() => {});
+      }
       return cached;
     }
     const response = await fetch(request);

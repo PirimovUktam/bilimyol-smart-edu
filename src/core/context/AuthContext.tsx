@@ -277,6 +277,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   useEffect(() => {
     let mounted = true;
     const startupRevision = authRevision.current;
+    let startupHandledUserId: string | null = null;
     const isCurrentStartup = () => mounted && startupRevision === authRevision.current;
     try {
       localStorage.removeItem('bilimyol_auth_session');
@@ -303,6 +304,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
           setSession(data.session);
           setUser(data.session?.user ?? null);
           if (data.session?.user) {
+            startupHandledUserId = data.session.user.id;
             storeDemoProfile(null);
             setDemoRuntimeActive(false);
             await fetchProfile(data.session.user.id, data.session.user.email ?? '');
@@ -323,6 +325,9 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       const { data: authListener } = supabase.auth.onAuthStateChange((event, newSession) => {
         if (!mounted) return;
         if (event === 'INITIAL_SESSION' && startupRevision !== authRevision.current) return;
+        if (event === 'INITIAL_SESSION' && newSession?.user && startupHandledUserId === newSession.user.id) {
+          return; // initAuth already started the authoritative profile read for this startup session.
+        }
         if (event === 'INITIAL_SESSION' && !newSession?.user) {
           return; // initAuth restores an explicitly started demo in this tab.
         }

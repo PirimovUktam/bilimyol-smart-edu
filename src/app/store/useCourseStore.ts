@@ -43,7 +43,7 @@ interface CourseState {
   activeCourseSkills: Skill[];
   isLoading: boolean;
   error: string | null;
-  loadCourses: () => Promise<void>;
+  loadCourses: (profileReady?: Promise<void>) => Promise<void>;
   selectCourseById: (courseId: string) => Promise<void>;
   clearSession: () => void;
 }
@@ -72,20 +72,40 @@ export const useCourseStore = create<CourseState>((set, get) => {
       set({ courses: [], activeCourse: null, activeCourseSkills: [], isLoading: false, error: null });
     },
 
-    loadCourses: async () => {
+    loadCourses: async (profileReady?: Promise<void>) => {
       const operation = {};
       currentOperation = operation;
       set({ isLoading: true, error: null });
       if (currentOperation !== operation) return;
       try {
-        const courses = await supabaseCourseRepository.getAllCourses();
+        const existingProfile = useLearnerStore.getState().profile;
+        const prefetchCourseId = existingProfile
+          ? existingProfile.selectedCourseId || null
+          : readPersistedCourseId();
+        const coursesPromise = supabaseCourseRepository.getAllCourses();
+        const prefetchedSkillsPromise = prefetchCourseId
+          ? supabaseCourseRepository.getSkillsByCourseId(prefetchCourseId).catch(() => null)
+          : Promise.resolve(null);
+
+        const [courses] = await Promise.all([
+          coursesPromise,
+          profileReady ? profileReady.catch(() => {}) : Promise.resolve(),
+        ]);
         if (currentOperation !== operation) return;
         // The server profile is authoritative once it is available. Local
         // storage is only the reload/offline fallback while the profile loads.
         const profile = useLearnerStore.getState().profile;
         const preferredId = profile ? profile.selectedCourseId || null : readPersistedCourseId();
         const activeCourse = resolveInitialCourse(courses, preferredId);
-        const skills = activeCourse ? await supabaseCourseRepository.getSkillsByCourseId(activeCourse.id) : [];
+        let skills: Skill[] = [];
+        if (activeCourse) {
+          if (activeCourse.id === prefetchCourseId) {
+            const prefetched = await prefetchedSkillsPromise;
+            skills = prefetched ?? await supabaseCourseRepository.getSkillsByCourseId(activeCourse.id);
+          } else {
+            skills = await supabaseCourseRepository.getSkillsByCourseId(activeCourse.id);
+          }
+        }
         if (currentOperation !== operation) return;
         const previousCourseId = get().activeCourse?.id || null;
         if (previousCourseId !== (activeCourse?.id || null) && previousCourseId !== null) {

@@ -1,5 +1,4 @@
-import { useState } from 'react';
-import { AnimatePresence, MotionConfig, motion, useReducedMotion } from 'framer-motion';
+import { useEffect, useState } from 'react';
 import {
   ArrowLeft,
   ArrowRight,
@@ -13,6 +12,22 @@ import { useTranslation } from '@/core/locales/useTranslation';
 import { BilimYolLogo } from '@/presentation/components/BilimYolLogo';
 import { Button } from '@/presentation/components/Button';
 import { YolchiAIMascot } from '@/presentation/components/YolchiAIMascot';
+
+function usePrefersReducedMotion(): boolean {
+  const [reduced, setReduced] = useState(() =>
+    typeof window !== 'undefined' && typeof window.matchMedia === 'function'
+      ? window.matchMedia('(prefers-reduced-motion: reduce)').matches
+      : false,
+  );
+  useEffect(() => {
+    if (typeof window === 'undefined' || typeof window.matchMedia !== 'function') return;
+    const mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const onChange = () => setReduced(mq.matches);
+    mq.addEventListener?.('change', onChange);
+    return () => mq.removeEventListener?.('change', onChange);
+  }, []);
+  return reduced;
+}
 
 export interface ProductTourViewProps {
   mode?: 'first-visit' | 'replay';
@@ -30,7 +45,7 @@ export function ProductTourView({
   onSkip,
 }: ProductTourViewProps) {
   const { t } = useTranslation();
-  const prefersReducedMotion = useReducedMotion();
+  const prefersReducedMotion = usePrefersReducedMotion();
   const [sceneIndex, setSceneIndex] = useState(0);
   const [selectedOption, setSelectedOption] = useState<MiniOption | null>(null);
 
@@ -88,7 +103,6 @@ export function ProductTourView({
       : null;
 
   return (
-    <MotionConfig reducedMotion="user">
       <div
         className="mx-auto flex w-full max-w-6xl flex-col px-4 pt-2 pb-5 sm:px-8 sm:pt-4 lg:min-h-[calc(100dvh-4rem)] lg:justify-between lg:py-6"
         data-tour-scene={sceneIndex + 1}
@@ -120,30 +134,22 @@ export function ProductTourView({
 
         <div className="my-auto grid items-center gap-4 py-1 sm:gap-6 lg:grid-cols-12 lg:gap-12 lg:py-4">
           <div className="order-1 lg:order-2 lg:col-span-7">
-            <AnimatePresence mode={prefersReducedMotion ? 'sync' : 'wait'} initial={false}>
-              <motion.div
-                key={sceneIndex}
-                initial={prefersReducedMotion ? false : { opacity: 0, y: 12 }}
-                animate={{ opacity: 1, y: 0 }}
-                exit={prefersReducedMotion ? undefined : { opacity: 0, y: -10 }}
-                transition={prefersReducedMotion ? { duration: 0 } : { duration: 0.24, ease: [0.22, 1, 0.36, 1] }}
-              >
-                {sceneIndex === 0 && (
-                  <KnowledgeMapStage variant="discovery" reducedMotion={Boolean(prefersReducedMotion)} />
-                )}
-                {sceneIndex === 1 && (
-                  <MiniExerciseStage
-                    selectedOption={selectedOption}
-                    isCorrectOption={isCorrectOption}
-                    feedbackMessage={feedbackMessage}
-                    onSelect={setSelectedOption}
-                  />
-                )}
-                {sceneIndex === 2 && (
-                  <KnowledgeMapStage variant="result" reducedMotion={Boolean(prefersReducedMotion)} />
-                )}
-              </motion.div>
-            </AnimatePresence>
+            <div key={sceneIndex} className={prefersReducedMotion ? undefined : 'fade-up'}>
+              {sceneIndex === 0 && (
+                <KnowledgeMapStage variant="discovery" reducedMotion={Boolean(prefersReducedMotion)} />
+              )}
+              {sceneIndex === 1 && (
+                <MiniExerciseStage
+                  selectedOption={selectedOption}
+                  isCorrectOption={isCorrectOption}
+                  feedbackMessage={feedbackMessage}
+                  onSelect={setSelectedOption}
+                />
+              )}
+              {sceneIndex === 2 && (
+                <KnowledgeMapStage variant="result" reducedMotion={Boolean(prefersReducedMotion)} />
+              )}
+            </div>
           </div>
 
           <section
@@ -233,7 +239,6 @@ export function ProductTourView({
           </section>
         </div>
       </div>
-    </MotionConfig>
   );
 }
 

@@ -9,6 +9,7 @@ import { Question, QuestionType } from '@/domain/entities/Question';
 import { LearningPathNode } from '@/domain/entities/LearningPathNode';
 import { isDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import { supabase, isSupabaseConfigured } from '@/core/config/supabase';
+import { requireAuthenticatedUser } from '@/core/utils/authenticatedUser';
 import { updatedUzbekSpelling, updatedCourseText } from '@/core/locales/uzbekAlphabet';
 import { LocalizedError } from '@/core/locales/LocalizedError';
 import { MATH_MASTERY_COURSE } from '@/domain/personalization/learningStart';
@@ -330,9 +331,7 @@ export class SupabaseLessonRepository implements ILessonRepository {
   }
 
   private async requireAuthenticatedUser(): Promise<void> {
-    const { data, error } = await supabase.auth.getUser();
-    if (error) throw error;
-    if (!data.user) throw new Error('Autentifikatsiyadan ötilmagan.');
+    await requireAuthenticatedUser();
   }
 
   getCachedDemoLessonSync(lessonId: string): Lesson | null {

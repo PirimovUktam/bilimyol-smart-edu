@@ -207,10 +207,15 @@ export function AppRouter() {
     setSetupError(false);
     setReadyLearner(null);
     if (!learnerId) return;
+    // Prefetch workspace shell & likely landing view while profile + courses load in parallel.
+    void import('@/presentation/components/Navbar').catch(() => {});
+    void import('@/features/dashboard/DashboardView').catch(() => {});
+    void import('@/features/course-selection/CourseSelectionView').catch(() => {});
     void (async () => {
       try {
-        await useLearnerStore.getState().loadProfile();
-        if (!disposed) await useCourseStore.getState().loadCourses();
+        const profilePromise = useLearnerStore.getState().loadProfile();
+        const coursesPromise = useCourseStore.getState().loadCourses(profilePromise);
+        await Promise.all([profilePromise, coursesPromise]);
         if (!disposed) setReadyLearner(learnerId);
       } catch {
         if (!disposed) setSetupError(true);

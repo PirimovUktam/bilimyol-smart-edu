@@ -6,6 +6,7 @@ import { Question } from '@/domain/entities/Question';
 import { SubjectType } from '@/core/types/common';
 import { isDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import { supabase, isSupabaseConfigured } from '@/core/config/supabase';
+import { requireAuthenticatedUser } from '@/core/utils/authenticatedUser';
 
 const normalizeSubjectValue = (value: string): SubjectType | null => {
   const v = legacyUzbekSpelling(value.trim()).toLowerCase();
@@ -64,9 +65,7 @@ export class SupabaseCourseRepository implements ICourseRepository {
   }
 
   private async requireAuthenticatedUser(): Promise<void> {
-    const { data, error } = await supabase.auth.getUser();
-    if (error) throw error;
-    if (!data.user) throw new Error('Autentifikatsiyadan ötilmagan.');
+    await requireAuthenticatedUser();
   }
 
   async getAllCourses(): Promise<Course[]> {
