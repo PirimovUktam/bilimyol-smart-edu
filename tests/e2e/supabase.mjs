@@ -243,7 +243,7 @@ try {
   const username = 'qa_' + randomUUID().replaceAll('-', '').slice(0, 12);
   const firstName = main.getByLabel('Ism', { exact: true });
   const lastName = main.getByLabel('Familiya', { exact: true });
-  const usernameField = main.getByLabel('Foydalanuvçi nomi (ixtiyoriy)', { exact: true });
+  const usernameField = main.locator('#profile-username');
   await firstName.fill('Sinovçi Ali');
   await lastName.fill('Karimov');
   await usernameField.fill(username.toUpperCase());
@@ -258,10 +258,10 @@ try {
   assert.equal(await usernameField.inputValue(), username);
   await usernameField.fill('');
   await click('Profilni saqlaş', main);
-  await waitFor(main.getByText('Profil saqlandi.'));
-  const clearedIdentity = await owner.from('profiles').select('username').eq('id', ownerId).single();
-  assert.equal(clearedIdentity.data?.username, null);
-  console.log('PASS profile identity, normalized username, reload persistence, and optional removal');
+  await waitFor(main.getByText('Username majburiy: uni böş qoldirib bölmaydi.'));
+  const keptIdentity = await owner.from('profiles').select('username').eq('id', ownerId).single();
+  assert.equal(keptIdentity.data?.username, username);
+  console.log('PASS profile identity, normalized username, reload persistence, and mandatory handle');
 
   await page.getByLabel('Kunlik vaqt', { exact: true }).selectOption('30');
   await click('Sozlamalarni saqlaş', main);

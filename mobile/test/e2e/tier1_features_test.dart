@@ -39,7 +39,7 @@ void main() {
         L10nExpect.expectAnyVisible(L10nExpect.tourPage2Titles);
         L10nExpect.expectAnyVisible(L10nExpect.tourSkip);
         expect(
-          find.byType(Image),
+          find.image(const AssetImage('assets/tour/tour_2_lesson.png')),
           findsOneWidget,
           reason: 'Page 2 should display bundled tour_2_lesson.png asset',
         );

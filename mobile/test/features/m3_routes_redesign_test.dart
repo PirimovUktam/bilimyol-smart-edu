@@ -345,6 +345,12 @@ void main() {
       addTearDown(tester.view.resetPhysicalSize);
       addTearDown(tester.view.resetDevicePixelRatio);
 
+      // Logo renders its own Image asset now; count only bundled tour images.
+      final tourImage = find.byWidgetPredicate((w) =>
+          w is Image &&
+          w.image is AssetImage &&
+          (w.image as AssetImage).assetName.startsWith('assets/tour/'));
+
       for (final isDark in [false, true]) {
         final container = ProviderContainer();
         addTearDown(container.dispose);
@@ -359,17 +365,17 @@ void main() {
         );
         await tester.pumpAndSettle();
 
-        expect(find.byType(Image), findsOneWidget);
+        expect(tourImage, findsOneWidget);
         expect(tester.takeException(), isNull);
 
         await tester.tap(find.text(AppStrings.uz.tourNext));
         await tester.pumpAndSettle();
-        expect(find.byType(Image), findsOneWidget);
+        expect(tourImage, findsOneWidget);
         expect(tester.takeException(), isNull);
 
         await tester.tap(find.text(AppStrings.uz.tourNext));
         await tester.pumpAndSettle();
-        expect(find.byType(Image), findsOneWidget);
+        expect(tourImage, findsOneWidget);
         expect(tester.takeException(), isNull);
       }
     });
