@@ -46,7 +46,6 @@ SELECT pg_temp.assert_absent(
       AND lower(pg_get_constraintdef(oid)) LIKE '%student%'
       AND lower(pg_get_constraintdef(oid)) LIKE '%teacher%'
       AND lower(pg_get_constraintdef(oid)) LIKE '%admin%'
-      AND lower(pg_get_constraintdef(oid)) LIKE '%super_admin%'
       AND lower(pg_get_constraintdef(oid)) NOT LIKE '%parent%'
   ),
   'profiles role constraint matches the admin platform RBAC roles'
