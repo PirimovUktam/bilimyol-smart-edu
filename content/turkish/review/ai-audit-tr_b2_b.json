@@ -1,0 +1,341 @@
+{
+  "moduleId": "tr_b2_b",
+  "aiQaVersion": "turkish-expansion-ai-qa-2026-12-20",
+  "auditedAt": "2026-12-19",
+  "humanReviewStatus": "pending",
+  "humanReviewNote": "Independent AI editorial pass complete; native Turkish human linguist sign-off remains pending.",
+  "totalLessonsAudited": 8,
+  "totalFindingsFixed": 47,
+  "lessons": {
+    "lesson_tr_b2_07": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 7,
+      "findings": [
+        {
+          "severity": "critical",
+          "field": "vocabBank[0,2,20].exampleTr (vb_tr_b2_07_001, vb_tr_b2_07_003, vb_tr_b2_07_021)",
+          "issue": "Three double-causative examples violated the lesson's own core anti-double-dative rule taught in carousel[2] by stacking two dative agents («idari işler birimine yeni yükleniciye», «kat görevlisine profesyonel ekibe», «işletme sahibine teknik ekibe») even though UZ/RU translations rendered the first agent as an intermediary.",
+          "fix": "Replaced the first dative with intermediary postpositions («idari işler birimi aracılığıyla», «kat görevlisi vasıtasıyla», «işletme sahibi aracılığıyla») and synced vocab/tr_b2_b.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "vocabBank[1,7,11,21] (vb_tr_b2_07_002, 008, 012, 022), flashcards[1,3]",
+          "issue": "Verbatim and near-verbatim answer spoilers overlapped grammarLab.challenge («editör ... asistanı aracılığıyla düzeltmene okutturdu»), writing.question («diploma çevirisini ... notere onaylattırdı»), masteryQuestions[0] («tasarım ekibi aracılığıyla anlaşmalı matbaaya bastırttı»), and reinforcement («Fabrika yönetimi, yeni güneş panellerini ... uzman taşerona kurdurttu»).",
+          "fix": "Rewrote all four vocabBank entries and two matching flashcards with independent B2 corporate/institutional scenarios across TR/UZ/RU and synced vocab/tr_b2_b.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "carousel[2,5].pronunciation, speaking.pronunciationGuide, flashcards[0,4,5,7].ipa",
+          "issue": "Turkish phonetics and syllabification errors: impossible onset clusters «[yap-tır-TMAK]» and «[ge-tir-TMEK]», erroneous «[y]» glide for back-vowel «ğ» in «a-ra-cı-lı-YIY-la», initial stress on final-stressed «yetki» («YET-ki»), and wrong stress on initial-stressed adverb «ay-RI-ca».",
+          "fix": "Corrected all phonetic transcriptions to «[yap-tırt-MAK]», «[ge-tirt-MEK]», «[a-ra-cı-LI:-yla]», «[yet-Kİ dev-ri]», and «AY-rı-ca»."
+        },
+        {
+          "severity": "moderate",
+          "field": "vocabBank[25].uz (vb_tr_b2_07_026)",
+          "issue": "Uzbek gloss mistranslated «inceletmek» as «mutaxassisga o‘rgattirmoq» («to make someone teach», i.e., öğrettirmek) instead of having something examined/reviewed.",
+          "fix": "Corrected Uzbek gloss to «mutaxassisga tekshirtirmoq / ko‘rib chiqtirmoq» and synced vocab/tr_b2_b.json."
+        },
+        {
+          "severity": "minor",
+          "field": "dialogueLines[0,1,6].tr, reading.passageTr, writing.question.blankTemplate, masteryQuestions[0].dialogueContext[0]",
+          "issue": "Missing TDK vocative commas («Günaydın, arkadaşlar», «Haklısınız, Selin Hanım», «olmuş, Derya Hanım»), comma splice before «ne var ki» in reading.passageTr, and missing TDK circumflex in «resmi».",
+          "fix": "Inserted vocative commas, replaced «, ne var ki» with «; ne var ki», and standardized «resmî» with circumflex across all Turkish strings."
+        },
+        {
+          "severity": "minor",
+          "field": "writing.freePrompt.explanation, writing.freePrompt.explanationRu",
+          "issue": "Claimed sampleResponse has «170+» words whereas its actual length is 161 words (passes >=150).",
+          "fix": "Updated both explanations to «160+ so‘zdan» / «свыше 160 слов»."
+        },
+        {
+          "severity": "minor",
+          "field": "uzbekTrap.question.text",
+          "issue": "Stated «ikkita jiddiy ... xatosiga» although sentenceWithError and explanation identify three distinct errors (geldirtip, double dative asistanına/tedarikçiye, kesdirdi).",
+          "fix": "Revised Uzbek prompt to «bir nechta jiddiy morfologik va agent boshqaruvi xatosiga», matching textRu."
+        }
+      ]
+    },
+    "lesson_tr_b2_08": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 5,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "vocabBank[0,3,9,10,13,15] (vb_tr_b2_08_001, 004, 010, 011, 014, 016), flashcards[0,2]",
+          "issue": "Verbatim and near-verbatim answer spoilers echoed grammarLab.challenge («Tarihî yarımadaya ... gidilir»), writing.question («Araştırma laboratuvarına ... girilir»), masteryQuestions[0,2] («sözlü mülakata geçilir», «beş iş günü içinde ... dönülür», «itiraz süresi dolmadan ... başvurulur»), and reinforcement («Millî parktaki ... patikalardan yürünür»).",
+          "fix": "Rewrote all six vocabBank entries and two matching flashcards with independent B2 official-register sentences across TR/UZ/RU and synced vocab/tr_b2_b.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "reading.passageTr, writing.freePrompt.sampleResponse",
+          "issue": "Unnatural Turkish collocation «korunmasına ulaşılır» («reaching to the protection of...») at the close of both texts.",
+          "fix": "Revised to idiomatic «güvenilir ve sürdürülebilir bir kamusal düzene ulaşılır» and «sağlıklı ve sürdürülebilir bir kamusal çalışma düzenine ulaşılır», preserving the impersonal passive target «ulaşılır» and G15 word counts."
+        },
+        {
+          "severity": "moderate",
+          "field": "speaking.pronunciationGuide, carousel[3].pronunciation, flashcards[2,4,5].ipa",
+          "issue": "Turkish stress and vowel-length errors: wrong stress on initial-stressed «yal-NIZ-ca», unaccented converb «o-la-rak», final stress on compound verbs «baş-vu-rul-MAK» and «ön-gö-rül-MEK», and missing long vowel in «mev-zu-AT».",
+          "fix": "Corrected to «YAL-nız-ca», «o-LA-rak», «BAŞ-vu-ru-la-ra», «[BAŞ-vu-rul-mak]», «[ÖN-gö-rül-mek]», and «[mev-zu:-AT]»."
+        },
+        {
+          "severity": "minor",
+          "field": "dialogueLines[0,6].tr",
+          "issue": "Missing TDK vocative comma in «Hoş geldiniz arkadaşlar;» and unquoted rule citation in dialogueLines[6].tr inconsistent with quoted rules in lines 2, 5, 7, and 8.",
+          "fix": "Inserted comma in «Hoş geldiniz, arkadaşlar;» and enclosed the quoted policy expression in guillemets «...»."
+        },
+        {
+          "severity": "minor",
+          "field": "writing.freePrompt.explanation, writing.freePrompt.explanationRu",
+          "issue": "Claimed sampleResponse has «175+» words whereas actual length is 173–174 words (passes >=150).",
+          "fix": "Updated both explanations to «170+ so‘zdan» / «свыше 170 слов»."
+        }
+      ]
+    },
+    "lesson_tr_b2_09": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 5,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "vocabBank[2,3,9,14,34] (vb_tr_b2_09_003, 004, 010, 015, 035), flashcards[6]",
+          "issue": "Verbatim and near-verbatim answer spoilers matched masteryQuestions[2] («Danışman hocamız ... gözden geçirmemizi istedi»), writing.question («Komisyon ... güncel yönetmeliğe uyup uymadığını ... inceledi»), reinforcement («Bölge müdürlüğünden gelen yazılı talebe binaen, bu düzenleme cezai yaptırım uygulamaktan ziyade...»), and grammarLab.challenge («Denetim kurulu ... stok kayıtlarında küçük tutarsızlıklar»).",
+          "fix": "Rewrote all five vocabBank entries and flashcard[6] with independent B2 academic contexts across TR/UZ/RU and synced vocab/tr_b2_b.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "carousel[2,3].pronunciation, speaking.pronunciationGuide, flashcards[1,2].ipa",
+          "issue": "Turkish stress errors on Arabic pre-stressing «-en/-an» loans («bi-na:-EN», «is-ti-na:-DEN», «na-za-RAN»), «da:-İR», compound idiom «göz ar-DI et-mek» (contradicting speaking.tipsUz[1] and fc_tr_b2_09_6), pre-stressing negative «-me» («et-me-di-ği-NE»), and pre-stressing «-ken» («ko-yar-ken»).",
+          "fix": "Corrected all guides to «DA:-ir», «bi-NA:-en», «is-ti-NA:-den», «na-ZA-ran», «GÖZ ar-dı et-mek», «GÖZ ar-dı ET-me-di-ği-ne», «ko-YAR-ken», and «sa-HA»."
+        },
+        {
+          "severity": "minor",
+          "field": "reading.passageTr",
+          "issue": "TDK spelling inconsistency: «sözdizimsel» written solid while «söz dizimi» is properly written separately in paragraph 1 and vocabBank[28].",
+          "fix": "Standardized to TDK separate spelling «söz dizimsel»."
+        },
+        {
+          "severity": "minor",
+          "field": "dialogueLines[0,4,5,9].tr, masteryQuestions[0].options[3]",
+          "issue": "Missing TDK vocative commas before «arkadaşlar», «Tolga», and «hocam», plus comma splice before «ne var ki» in q_tr_b2_09_m1 option 3.",
+          "fix": "Inserted vocative commas across all four dialogue lines and replaced «, ne var ki» with «; ne var ki»."
+        },
+        {
+          "severity": "minor",
+          "field": "writing.freePrompt.explanation, writing.freePrompt.explanationRu",
+          "issue": "Claimed sampleResponse has «175+» words whereas its actual length is 163 words (passes >=150).",
+          "fix": "Updated both explanations to «160+ so‘zdan» / «свыше 160 слов»."
+        }
+      ]
+    },
+    "lesson_tr_b2_10": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 7,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[2,10].tr, writing.freePrompt.sampleResponse, uzbekTrap.question (sentenceWithError, options[0..3])",
+          "issue": "TDK punctuation violations: semicolons and commas placed before conjunction «çünkü» («olmalıdır; çünkü», «hareket ediyor, çünkü», «değildir, çünkü», «katılacağım, çünkü»).",
+          "fix": "Removed all commas and semicolons before «çünkü» per TDK Yazım Kılavuzu."
+        },
+        {
+          "severity": "moderate",
+          "field": "vocabBank[21].uz (vb_tr_b2_10_022)",
+          "issue": "Self-contradictory Uzbek gloss for «herhâlde» included the false friend «har holda» despite carousel[5] and falseFriends[0] explicitly warning that Turkish «herhâlde» does NOT mean Uzbek «har holda» (in any case).",
+          "fix": "Revised gloss to «ehtimol, chamasi, bo‘lsa kerak («nima bo‘lganda ham» emas!)» and synced vocab/tr_b2_b.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "reading.passageTr",
+          "issue": "Missing genitive subject before passive nominalization in paragraph 2 («talep etmesi, kamuoyunda ... biçiminde değerlendirilmesine yol açar» left «değerlendirilmesine» without an explicit noun referent).",
+          "fix": "Revised to «talep etmesi, bu gelişmenin kamuoyunda «yeni bir düzenleme çoktan hazırlanmış olmalıdır» biçiminde yorumlanmasına yol açar»."
+        },
+        {
+          "severity": "moderate",
+          "field": "vocabBank[1,2,5] (vb_tr_b2_10_002, 003, 006), flashcards[0]",
+          "issue": "Answer spoilers overlapped grammarLab.challenge («sisteme işlenmiş olmalıdır»), writing.question («Bütün tabloyu iki kez kontrol... gözden kaçırmış olamayız»), and masteryQuestions[2] («Genel merkezden gelen heyete... açacak olsa gerek»).",
+          "fix": "Rewrote all three vocabBank entries and flashcard[0] with fresh B2 analytical contexts across TR/UZ/RU and synced vocab/tr_b2_b.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "carousel[3,5].pronunciation, speaking.pronunciationGuide, flashcards[1,4,5,7].ipa",
+          "issue": "Turkish stress and vowel-length errors: «ba-RİZ», «i-pu-CU» (compound), «her-ha:l-DE», «ol-SA ge-REK» (-sa is pre-stressing), «ta-ma-MEN» (-en is pre-stressing), and final stress on indefinite compounds «pro-JE tak-vi-Mİ», «ip-TAL e-dil-me-Sİ», «o-la-sı-LIK dı-ŞI».",
+          "fix": "Corrected to «BA:-riz», «İP-u-cu», «HER-ha:l-de», «[OL-sa ge-rek]», «ta-MA:-men», «pro-JE tak-vi-mi», «ip-TAL e-dil-me-si», «o-la-sı-LIK dı-şı», and added Arabic long vowels «e-ma:-RE», «i-ha:-le-NİN»."
+        },
+        {
+          "severity": "minor",
+          "field": "dialogueLines[1,4,8].tr, reinforcement.options[3]",
+          "issue": "Missing TDK vocative commas before «Defne Hanım» and «Murat Bey», and lowercase «resmî gazetede» in reinforcement option 3 inconsistent with proper title «Resmî Gazete'de».",
+          "fix": "Added vocative commas and capitalized «Resmî Gazete'de»."
+        },
+        {
+          "severity": "minor",
+          "field": "reading.question.options[3], reading.followUpQuestions[0,1], masteryQuestions[0].text",
+          "issue": "Misspelled Russianism «kuloar» / «kuloardagi» in Uzbek prompts and options.",
+          "fix": "Replaced with standard Uzbek «norasmiy doiralardagi» / «norasmiy» across all four fields."
+        }
+      ]
+    },
+    "lesson_tr_b2_11": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 5,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "carousel[3].pronunciation, speaking.pronunciationGuide, flashcards[0,2,3,4].ipa",
+          "issue": "Turkish stress errors across pre-stressing suffixes («kıs-MEN», «-mak-LA», «ar-tır-SA da», «ya-pıl-ma-dı-I», «dur-SUN»), initial-stressed «şöy-LE», optative «gel-ge-le-LİM», and indefinite compound «ba:-LAM in-ce-le-me-Sİ».",
+          "fix": "Corrected all phonetic transcriptions to «KIS-men», «[gel-ge-LE-lim]», «[-MAK-la bir-lik-TE]», «[-ma-sı-NA KAR-şın]», «[ŞÖY-le DUR-sun]», «ar-TIR-sa da», «ba:-LAM in-ce-le-me-si», «ya-PIL-ma-dı-ı», and «ih-ti-ya:-CI»."
+        },
+        {
+          "severity": "moderate",
+          "field": "vocabBank[30] (vb_tr_b2_11_031)",
+          "issue": "Redundant double concessive inside a single clause («... dalgalanmalara ve zorluklara karşın ekip her şeye rağmen motivasyonunu korudu»).",
+          "fix": "Rewrote cleanly as two coordinated clauses («Yıl içinde pek çok ekonomik dalgalanma ve zorluk yaşandı; ekip her şeye rağmen motivasyonunu korudu.») with aligned UZ/RU and synced vocab/tr_b2_b.json."
+        },
+        {
+          "severity": "minor",
+          "field": "dialogueLines[3].tr",
+          "issue": "Clunky passive-conditional coordination «Kütüphane istatistiklerine bakılır da yorum yapılırsa».",
+          "fix": "Smoothed to idiomatic B2 Turkish «Kütüphane istatistiklerine bakılarak yorum yapılırsa tablo daha net görülür.»"
+        },
+        {
+          "severity": "minor",
+          "field": "dialogueLines[0,1,2].tr, masteryQuestions[0].dialogueContext[0]",
+          "issue": "Missing TDK vocative commas before «arkadaşlar», «Aylin Hocam», and «Hakan Hocam», plus non-TDK solid spelling «veritabanı» in q_tr_b2_11_m1 context.",
+          "fix": "Added vocative commas and separated «veri tabanı» per TDK Yazım Kılavuzu."
+        },
+        {
+          "severity": "minor",
+          "field": "coversAuditGaps[2]",
+          "issue": "Claimed «350+ word research text» whereas reading.passageTr is 317 words (passes >=300).",
+          "fix": "Updated to «310+ word research text»."
+        }
+      ]
+    },
+    "lesson_tr_b2_12": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 6,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[9].tr, speaking.modelReplies[0]",
+          "issue": "TDK punctuation violations: semicolon and comma placed before conjunction «çünkü» («çok kritik; çünkü», «odaklanmak gerekir, çünkü»).",
+          "fix": "Removed semicolon and comma before «çünkü» per TDK Yazım Kılavuzu."
+        },
+        {
+          "severity": "moderate",
+          "field": "carousel[5].uzExplanation",
+          "issue": "Mixed-script Cyrillic Russian word «(рассрочка)» embedded inside Latin Uzbek explanation.",
+          "fix": "Replaced with pure Latin Uzbek «(muddatli bo‘lib to‘lash)»."
+        },
+        {
+          "severity": "moderate",
+          "field": "carousel[1,3,5].pronunciation, speaking.pronunciationGuide, speaking.tipsUz[1], speaking.tipsRu[1], flashcards[2,4,5,7].ipa",
+          "issue": "Loanword and compound stress errors: final stress on Italian loans «ci-RO» and «bi-lan-ÇO», second-element stress on indefinite compounds («na-KİT a-kı-ŞI», «his-SE se-ne-Dİ», «fa-İZ o-ra-NI», «ma:-li-YET kon-tro-lü-NÜ»), and missing Arabic long vowels.",
+          "fix": "Corrected to «[Cİ-ro]», «[bi-LAN-ço]», «[na-KİT a-kı-şı]», «[his-SE se-ne-di]», «fa:-İZ o-ra-nı», «ma:-li-YET kon-tro-lü-nü», «[mu-ha:-se-BE]», «[te-mi:-NAT]», and «[ca:-Rİ: a-çık]»."
+        },
+        {
+          "severity": "moderate",
+          "field": "reading.passageTr, writing.question.blankTemplate",
+          "issue": "TDK orthography errors: solid «hanehalkının» (inconsistent with TDK «hane halkı» in vb_tr_b2_12_002) and erroneous apostrophe on institutional name «Merkez Bankası'nın» (TDK omits apostrophes on kurum/kuruluş names).",
+          "fix": "Corrected to «hane halkının» and «Merkez Bankasının»."
+        },
+        {
+          "severity": "minor",
+          "field": "dialogueLines[1,2,4].tr",
+          "issue": "Missing TDK vocative commas before «Ebru Hanım», «Tarık Bey», and «Okan Bey».",
+          "fix": "Inserted vocative commas across all three lines."
+        },
+        {
+          "severity": "minor",
+          "field": "flashcards[1] (fc_tr_b2_12_2)",
+          "issue": "Lexical overlap («Merkez bankası ... sıkı para politikası») with writing.question (q_tr_b2_12_write).",
+          "fix": "Diversified fc_tr_b2_12_2 example across TR/UZ/RU with an independent monetary-policy context."
+        }
+      ]
+    },
+    "lesson_tr_b2_13": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 6,
+      "findings": [
+        {
+          "severity": "critical",
+          "field": "speaking.pronunciationGuide",
+          "issue": "Omitted six words («ekli yetki belgesi onaylattırıldığı takdirde dilekçenin») from speaking.targetPhrase, altered «sunar» to «su-NA-rım», and misplaced compound stress on «ra-po-ru-NUN» and «ö-ze-ti-Nİ».",
+          "fix": "Rewrote speaking.pronunciationGuide to cover all 19 words of speaking.targetPhrase verbatim with accurate Turkish compound stress and vowel lengths."
+        },
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[8].tr, carousel[2].uzExplanation, writing.freePrompt.contextSnippet, masteryQuestions[0].options[2], reading.passageTr",
+          "issue": "TDK punctuation and double-concessive grammar violations: forbidden comma after «-se de» («yükselse de,»), ungrammatical stacked concessive «her ne kadar ... -sa da, ne var ki ...», semicolon before «çünkü» in q_tr_b2_13_m1 option 2, and comma splice before «buna karşılık» in reading.passageTr.",
+          "fix": "Removed comma after «yükselse de», separated «her ne kadar ... -sa da» from «ne var ki», removed semicolon before «çünkü», and changed «, buna karşılık» to «; buna karşılık»."
+        },
+        {
+          "severity": "moderate",
+          "field": "carousel[2,3,5].pronunciation, flashcards[4,5,6].ipa",
+          "issue": "Turkish stress and vowel-length errors: «oy-SA-ki», final stress on indefinite compounds «fa-a-li-YET ra-po-RU» and «o-NAY mer-ci-İ», and missing Arabic long vowels in «ikametgâh», «muhatap», and «tebligat».",
+          "fix": "Corrected to «OY-sa-ki», «[fa-a:-li-YET ra-po-ru]», «[o-NAY mer-ci-i]», «i-ka:-met-GÂH», «mu-ha:-TAP», and «teb-li:-GAT»."
+        },
+        {
+          "severity": "moderate",
+          "field": "listeningQuestion.options[1,3], reading.question, reading.followUpQuestions[0,1]",
+          "issue": "Unquoted Turkish words and diacritics leaked directly into Uzbek MCQ options and explanations («shube mudiriga», «onay muddatini», «Dilekçeni», «yönetici özetiga», «aksaklıklarining», «dilekçelarda», «imzo-kaşe», «ıslak imza», «Onay merciida»).",
+          "fix": "Polished all affected Uzbek options and explanations into clean Uzbek with target Turkish terms enclosed in guillemets («...»)."
+        },
+        {
+          "severity": "minor",
+          "field": "dialogueLines[0,1,2,3,5,10].tr, grammarLab.challengeOptions[3]",
+          "issue": "Missing TDK vocative commas across six dialogue turns and missing TDK circumflex in «halinde değil».",
+          "fix": "Inserted all six vocative commas and updated distractor to «hâlinde değil»."
+        },
+        {
+          "severity": "minor",
+          "field": "masteryQuestions[2].options[0] (q_tr_b2_13_m3)",
+          "issue": "Pragmatically awkward administrative collocation «eksik yetki belgeleri dış danışmana onaylattırılmadığı takdirde» (powers of attorney are notarized at a notary, not approved by an external consultant).",
+          "fix": "Changed to realistic Turkish administrative practice «notere onaylattırılmadığı takdirde»."
+        }
+      ]
+    },
+    "lesson_tr_b2_14": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 6,
+      "findings": [
+        {
+          "severity": "critical",
+          "field": "speaking.pronunciationGuide",
+          "issue": "Omitted five words («ve ödeme vadesinde esneklik sağlayarak») from speaking.targetPhrase and contained stress errors («kıs-MEN», «ma-li-YET kay-gı-nı-ZA», unaccented «ka-tı-lı-yo-rum» and «ver-me-den»).",
+          "fix": "Rewrote speaking.pronunciationGuide to cover all 18 words of speaking.targetPhrase verbatim with accurate Turkish stress («KIS-men», «ka-tı-LI-yo-rum», «VER-me-den», «sa:-la-YA-rak», «bu-la-bi-Lİ-riz»)."
+        },
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[6].tr, dialogueLines[6].uz, dialogueLines[6].ru",
+          "issue": "Quantitative/semantic error: «toplam gelirimiz hedefler tutturulduğunda yüzde dokuz buçuğa yaklaşır» (total revenue approaching 9.5%) confused the combined tariff hike (7.5% base + 2% bonus = 9.5%) with total revenue.",
+          "fix": "Corrected TR to «toplam artış oranımız hedefler tutturulduğunda yüzde dokuz buçuğa ulaşır» with aligned UZ and RU translations."
+        },
+        {
+          "severity": "moderate",
+          "field": "grammarLab.title, grammarLab.titleRu",
+          "issue": "Title stopped at the third step («uzlaşmacılık») although grammarLab.chain contains four steps ending in «uzlaşmacılıkla».",
+          "fix": "Updated both title and titleRu to include the final «→ uzlaşmacılıkla» step."
+        },
+        {
+          "severity": "moderate",
+          "field": "carousel[1,3].pronunciation, speaking.tipsUz[1], flashcards[1,3,5,7].ipa",
+          "issue": "Turkish stress and vowel-length errors: «kıs-MEN», stressed clitic «sa DA», second-element stress on indefinite compounds «oy bir-li-Yİ» and «oy çok-lu-ĞU» (plus consonantized «ĞU» between back vowels), «kar-ŞI tek-LİF», and missing long vowels in «müzakere» and «mutabakat».",
+          "fix": "Corrected to «KIS-men», «-sa da», «[OY bir-li-yi]», «[OY çok-lu-u]», «[kar-ŞI tek-lif]», «[mü-za:-ke-RE]», and «[mu-ta:-ba-KAT]»."
+        },
+        {
+          "severity": "moderate",
+          "field": "writing.freePrompt.sampleResponse, reading.passageTr, dialogueLines[1,6].tr",
+          "issue": "TDK punctuation violations: forbidden comma after «-sa da» («artsa da,») in sampleResponse, comma splice before «oysaki» in reading.passageTr, and missing vocative commas before «Aylin Hanım» and «Serkan Bey».",
+          "fix": "Removed comma after «artsa da», replaced «, oysaki» with «; oysaki», and added vocative commas."
+        },
+        {
+          "severity": "moderate",
+          "field": "listeningQuestion.options[2], reading.question, reading.followUpQuestions[0,1]",
+          "issue": "Unquoted Turkish words and diacritics leaked directly into Uzbek MCQ options and explanations («pazarlık», «çıkmazga», «müzakerelarda», «mutabakatga», «oturum başkanı», «çekimser», «ödün vermasdan», «karşı teklif», «oy birliği», «oy çokluğu»).",
+          "fix": "Polished all affected Uzbek options and explanations into clean Uzbek with target Turkish terms enclosed in guillemets («...»)."
+        }
+      ]
+    }
+  }
+}

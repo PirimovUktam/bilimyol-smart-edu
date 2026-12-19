@@ -1,5 +1,5 @@
 -- BilimYo‘l Turkish Curriculum Expansion — Idempotent Content Upsert
--- Batch 8/12 (4 new/updated lessons)
+-- Batch 8/15 (4 new/updated lessons)
 INSERT INTO public.lessons (
   id, course_id, skill_id, title, title_ru, summary, summary_ru, estimated_minutes,
   steps, reinforcement_exercise, turkish_content, is_published, is_archived

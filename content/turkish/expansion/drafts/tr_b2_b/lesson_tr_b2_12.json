@@ -1,0 +1,1167 @@
+{
+  "id": "lesson_tr_b2_12",
+  "skillId": "skill_tr_vocab",
+  "skillDomain": "vocab",
+  "cefrLevel": "B2",
+  "estimatedMinutes": 28,
+  "episodeTitle": "12-qism · Moliya va startap kengashi: inflyatsiya, pul oqimi va investitsiya",
+  "title": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+  "titleRu": "Лексика экономики, финансов, инфляции и предпринимательства",
+  "summary": "Makroiqtisodiyot va pul-kredit siyosati (ekonomi, enflasyon, alım gücü, hayat pahalılığı, faiz oranı, döviz kuru, merkez bankası, para politikası, durgunluk, ekonomik büyüme, kalkınma, ihracat, ithalat, cari açık, arz-talep dengesi) hamda korxona moliyasi va tadbirkorlik leksikasi (sermaye, maliyet, gelir, gider, ciro, vergi, kredi, borç, taksit, teminat, borsa, hisse senedi, bilanço, muhasebe, nakit akışı, işletme, iş planı, yatırımcı, iflas).",
+  "summaryRu": "Лексика макроэкономики и денежно-кредитной политики (ekonomi, enflasyon, alım gücü, hayat pahalılığı, faiz oranı, döviz kuru, merkez bankası, para politikası, durgunluk, ekonomik büyüme, kalkınma, ihracat, ithalat, cari açık, arz-talep dengesi), а также корпоративных финансов и предпринимательства (sermaye, maliyet, gelir, gider, ciro, vergi, kredi, borç, taksit, teminat, borsa, hisse senedi, bilanço, muhasebe, nakit akışı, işletme, iş planı, yatırımcı, iflas).",
+  "canDoUz": "Iqtisodiy yangiliklar, moliya hisobotlari va biznes-reja muhokamalarida inflyatsiya, foiz stavkasi, valyuta kursi, pul oqimi, balans, eksport-import va investitsiya atamalarini B2 darajasida aniq farqlab tushuna olaman hamda «yüzde» va «faiz» kabi nozik farqlarga rioya qilib fikr bildira olaman.",
+  "canDoRu": "Могу свободно понимать и использовать на уровне B2 терминологию инфляции, процентных ставок, валютных курсов, денежного потока, баланса, внешней торговли и инвестиций в экономических обзорах и деловых переговорах, строго различая «yüzde» и «faiz».",
+  "sceneVisualId": "scene_finance_economy",
+  "sceneVisualAltUz": "Zamonaviy moliya va strategiya kengashi zalida to‘rt nafar mutaxassis inflyatsiya, eksport aylanmasi va pul oqimi grafiklarini tahlil qilmoqda.",
+  "sceneVisualAltRu": "Четыре специалиста в современном зале финансового совета анализируют графики инфляции, экспортного оборота и денежного потока.",
+  "hookUz": "Biznes yig‘ilishida birgina so‘zni adashtirish butun hisobot ma’nosini o‘zgartirib yuboradi: turk tilida «ciro» (yalpi tushum) hali sof foyda degani emas, «faiz» esa o‘zbekcha har qanday «foiz (%)» emas — faqat kredit va omonat foizidir! Inflyatsiyadan tortib balans va pul oqimigacha 40 ta eng muhim B2 iqtisodiy-moliyaviy atamani jonli kengash muhokamasida o‘zlashtiramiz.",
+  "hookRu": "На деловом совещании одна неточность меняет смысл всего отчёта: «ciro» (выручка) ещё не чистая прибыль, а «faiz» — это только банковский процент, а не общий знак «%» («yüzde»)! Освоим 40 ключевых терминов экономики, финансов и предпринимательства уровня B2 в живом разборе финансового совета.",
+  "dialogueAudioId": "audio_tr_b2_12",
+  "dialogueLines": [
+    {
+      "speaker": "Ebru",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Günaydın ekip, üçüncü çeyrek finans değerlendirme toplantımıza başlayalım. Önce iyi haberi paylaşayım: yıllık ciromuz geçen yıla kıyasla yüzde on sekiz arttı ve toplam gelirimiz içinde ihracatın payı yüzde otuz beşe ulaştı.",
+      "uz": "Xayrli tong, jamoa, uchinchi chorak moliyaviy baholash yig‘ilishimizni boshlaylik. Avval yaxshi xabarni ulashay: yillik tovar aylanmamiz o‘tgan yilga nisbatan o‘n sakkiz foizga oshdi va umumiy daromadimizda eksport ulushi o‘ttiz besh foizga yetdi.",
+      "ru": "Доброе утро, коллеги, начнём заседание по финансовым итогам третьего квартала. Сначала хорошая новость: наша годовая выручка выросла на восемнадцать процентов к прошлому году, а доля экспорта в общих доходах достигла тридцати пяти процентов."
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "İhracat tarafındaki bu ivme gerçekten sevindirici, Ebru Hanım; ne var ki yüksek enflasyon ve kur dalgalanması nedeniyle ham madde ithalatı kaynaklı maliyet kalemlerimiz de yükseldi. Reel büyümeden söz edebilmek için bilançoya enflasyondan arındırılmış gözle bakılır.",
+      "uz": "Eksport yo‘nalishidagi bu sur’at rostdan ham quvonarli, Ebru xonim; biroq yuqori inflyatsiya va valyuta kursi tebranishi sababli xomashyo importi bilan bog‘liq xarajat bandlarimiz ham oshdi. Real o‘sish haqida gapirish uchun balans hisobotiga inflyatsiyadan tozalangan ko‘z bilan qaraladi.",
+      "ru": "Такая динамика в экспорте действительно радует, Эбру-ханым; однако из-за высокой инфляции и колебаний валютного курса выросли и наши затраты на импорт сырья. Чтобы говорить о реальном росте, на баланс смотрят с поправкой на инфляцию."
+    },
+    {
+      "speaker": "Canan",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Haklısınız, Tarık Bey. Tam da bu yüzden geçen ay tüm muhasebe ve gider kayıtlarımızı bağımsız denetçilere yeniden incelettirdik. Ham madde giderini yüzde dört virgül iki aşağı çekmek için iki yerel tedarikçiyle uzun vadeli anlaşma yaptık.",
+      "uz": "Haqsiz, Tarik bey. Aynan shu sababli o‘tgan oy barcha buxgalteriya va xarajat yozuvlarimizni mustaqil auditorlarga qayta tekshirtirdik. Xomashyo chiqimini to‘rt butun o‘ndan ikki foizga pasaytirish uchun ikkita mahalliy yetkazib beruvchi bilan uzoq muddatli shartnoma tuzdik.",
+      "ru": "Вы правы, Тарык-бей. Именно поэтому в прошлом месяце мы поручили независимым аудиторам заново проверить всю нашу бухгалтерию и статьи расходов. Чтобы снизить затраты на сырьё на четыре целых две десятых процента, мы заключили долгосрочные контракты с двумя местными поставщиками."
+    },
+    {
+      "speaker": "Okan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Yatırımcı penceresinden bakıldığında beni en çok ilgilendiren başlık nakit akışı, Canan Hanım. Biliyorsunuz, cirosu hızlı büyüyen ama tahsilatı geciken bir işletme bile yeterli nakit akışı sağlayamadığı takdirde ciddi borç baskısıyla karşılaşır.",
+      "uz": "Investor nuqtayi nazaridan qaralganda meni eng ko‘p qiziqtiradigan masala — pul oqimi, Canan xonim. Bilasiz, tovar aylanmasi tez o‘sayotgan, ammo tushumlari kechikayotgan korxona ham yetarli pul oqimini ta’minlamagan taqdirda jiddiy qarz bosimiga duch keladi.",
+      "ru": "С точки зрения инвестора меня больше всего интересует денежный поток, Джанан-ханым. Вы знаете, что даже предприятие с быстро растущей выручкой при задержке платежей столкнётся с серьёзной долговой нагрузкой, если не обеспечит устойчивый денежный поток."
+    },
+    {
+      "speaker": "Ebru",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok yerinde bir uyarı, Okan Bey. Son çeyrekte vadeli satışlarımızda taksit sayısını altıdan dörde indirdik; buna karşılık peşin ödemede küçük bir iskonto sunduk. Böylece kasa dengemiz toparlandı ve vergi ödemelerimizi ek kredi çekmeden zamanında gerçekleştirdik.",
+      "uz": "Juda o‘rinli ogohlantirish, Okan bey. So‘nggi chorakda muddatli sotuvlarimizda bo‘lib to‘lash sonini oltitadan to‘rttaga tushirdik; buning evaziga naqd to‘lovda kichik chegirma taklif qildik. Shu tariqa kassa muvozanatimiz tiklandi va soliq to‘lovlarimizni qo‘shimcha kredit olmasdan o‘z vaqtida amalga oshirdik.",
+      "ru": "Очень уместное замечание, Окан-бей. В последнем квартале мы сократили число взносов в рассрочку с шести до четырёх, предложив взамен небольшую скидку за мгновенную оплату. Так наш кассовый баланс выровнялся, и мы вовремя уплатили налоги без привлечения дополнительного кредита."
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Kredi kullanmamanız şu konjonktürde büyük avantaj. Merkez bankası enflasyonu dizginlemek için sıkı para politikası uyguladığından yıllık faiz oranı oldukça yüksek seyrediyor; üstelik bankalar ticari kredi için çok daha güçlü teminat talep ediyor.",
+      "uz": "Kredit olmaganingiz hozirgi sharoitda katta ustunlik. Markaziy bank inflyatsiyani jilovlash uchun qat’iy pul-kredit siyosatini yuritayotgani bois yillik foiz stavkasi ancha yuqori darajada qolmoqda; ustiga-ustak banklar tijorat krediti uchun ancha kuchli garov talab qilmoqda.",
+      "ru": "То, что вы обошлись без кредита, в нынешней конъюнктуре огромное преимущество. Поскольку центробанк проводит жёсткую денежно-кредитную политику для сдерживания инфляции, годовая процентная ставка остаётся высокой, а банки требуют гораздо более весомое обеспечение по коммерческим займам."
+    },
+    {
+      "speaker": "Canan",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "İç piyasada hayat pahalılığı yüzünden tüketicinin alım gücü daraldı; oysaki yeni dış ticaret anlaşmamız sayesinde Orta Asya ve Avrupa'da rekabet gücümüzü artırdık. Arz-talep dengesi yurt dışında hâlâ bizim lehimize işliyor.",
+      "uz": "Ichki bozorda turmush qimmatchiligi tufayli iste’molchining xarid qobiliyati qisqardi; holbuki yangi tashqi savdo shartnomamiz tufayli Markaziy Osiyo va Yevropada raqobatbardoshligimizni oshirdik. Taklif va talab muvozanati xorijda hamon bizning foydamizga ishlamoqda.",
+      "ru": "На внутреннем рынке из-за дороговизны жизни покупательная способность потребителей сжалась; между тем благодаря новому внешнеторговому соглашению мы укрепили конкурентоспособность в Центральной Азии и Европе. Баланс спроса и предложения за рубежом по-прежнему на нашей стороне."
+    },
+    {
+      "speaker": "Okan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Peki önümüzdeki yıl küresel piyasalarda hafif bir durgunluk yaşanırsa iş planınız buna hazır mı? İhracat gelirlerinin yavaşlaması durumunda üretim hattını destekleyecek öz sermaye yastığınız ne kadar?",
+      "uz": "Xo‘sh, kelasi yili jahon bozorlarida yengil turg‘unlik yuz bersa, biznes-rejangiz bunga tayyormi? Eksport daromadlari sekinlashgan taqdirda ishlab chiqarish liniyasini qo‘llab-quvvatlaydigan xususiy kapital zaxirangiz qancha?",
+      "ru": "А если в следующем году на мировых рынках случится лёгкая рецессия, готов ли к этому ваш бизнес-план? Какова подушка собственного капитала для поддержки производственной линии при замедлении экспортной выручки?"
+    },
+    {
+      "speaker": "Ebru",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Altı aylık sabit giderimizi karşılayacak kadar likit rezervimiz mevcut. Ayrıca döviz kuru riskine karşı vadeli koruma sözleşmesi hazırlattırdık; dolayısıyla kurdaki ani sıçramalar bilançomuzu sarsmayacaktır.",
+      "uz": "Olti oylik doimiy xarajatimizni qoplashga yetadigan likvid zaxiramiz mavjud. Shuningdek, valyuta kursi xatariga qarshi muddatli himoya shartnomasini tayyorlattirdik; shunday ekan, kursdagi keskin sakrashlar balansimizni larzaga solmaydi.",
+      "ru": "У нас есть ликвидный резерв, покрывающий шесть месяцев постоянных расходов. Кроме того, мы заказали подготовку срочного договора хеджирования валютного риска, поэтому резкие скачки курса не пошатнут наш баланс."
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Ülke ekonomisi açısından da katma değerli ihracat çok kritik çünkü hem cari açık baskısını azaltıyor hem de sürdürülebilir ekonomik büyüme ve kalkınma için sağlam bir zemin oluşturuyor.",
+      "uz": "Mamlakat iqtisodiyoti uchun ham qo‘shilgan qiymatli eksport nihoyatda muhim; chunki u ham joriy to‘lov balansi taqchilligi bosimini kamaytiradi, ham barqaror iqtisodiy o‘sish va taraqqiyot uchun mustahkam poydevor yaratadi.",
+      "ru": "Для экономики страны экспорт с высокой добавленной стоимостью тоже критически важен: он одновременно снижает давление дефицита текущего счёта и создаёт прочную основу для устойчивого экономического роста и развития."
+    },
+    {
+      "speaker": "Okan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Anladığım kadarıyla planlı büyümeyi önceliklendiriyorsunuz; plansız borçlanmanın köklü firmaları bile iflas noktasına getirdiği bir piyasada bu disiplin çok değerli. Gelecekte borsaya açılıp hisse senedi ihracı da düşünüyor musunuz?",
+      "uz": "Tushunishimcha, rejali o‘sishni ustuvor qo‘yyapsizlar; rejasiz qarz olish ko‘p yillik firmalarni ham bankrotlik nuqtasiga olib kelayotgan bozorda bunday intizom juda qadrli. Kelajakda birjaga chiqib aksiya chiqarishni ham rejalashtiryapsizlarmi?",
+      "ru": "Насколько я понимаю, вы ставите во главу угла планомерный рост; на рынке, где непродуманные долги доводят до банкротства даже зрелые компании, такая дисциплина дорогого стоит. Планируете ли вы в будущем выйти на биржу и выпустить акции?"
+    },
+    {
+      "speaker": "Canan",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Üç yıllık iş planımızın nihai hedefi tam olarak bu, Okan Bey. Önce bu yatırım turuyla üretim kapasitemizi iki katına çıkaracağız, ardından şeffaf kurumsal yönetim standartlarımızı tamamlayıp halka arz sürecine geçeceğiz.",
+      "uz": "Uch yillik biznes-rejamizning yakuniy maqsadi aynan shu, Okan bey. Avval ushbu investitsiya bosqichi orqali ishlab chiqarish quvvatimizni ikki barobar oshiramiz, so‘ngra shaffof korporativ boshqaruv standartlarimizni yakunlab, ommaviy aksiyalar joylashtirish jarayoniga o‘tamiz.",
+      "ru": "Именно в этом конечная цель нашего трёхлетнего бизнес-плана, Окан-бей. Сначала с этим инвестиционным раундом мы удвоим производственные мощности, а затем завершим внедрение стандартов прозрачного корпоративного управления и перейдём к выходу на биржу."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_b2_12_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Moliya kengashidagi muhokamaga ko‘ra korxona pul oqimini yaxshilash va qo‘shimcha kredit olmaslik uchun qanday aniq chorani qo‘llagan?",
+    "textRu": "Какую конкретную меру предприняло предприятие для улучшения денежного потока и отказа от дополнительного кредита согласно обсуждению на финансовом совете?",
+    "options": [
+      "Barcha mahalliy yetkazib beruvchilar bilan hamkorlikni to‘xtatib, faqat import xomashyoga o‘tgan",
+      "Muddatli sotuvlarda bo‘lib to‘lash (taksit) sonini oltitadan to‘rttaga tushirib, naqd to‘lovda kichik chegirma taklif qilgan",
+      "Bankdan yuqori foiz stavkali tijorat krediti olib, garov sifatida aksiyalarini qo‘ygan",
+      "Olti oylik soliq to‘lovlarini keyingi yilga kechiktirib, barcha xarajatlarni qisqartirgan"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ebru xonim «vadeli satışlarımızda taksit sayısını altıdan dörde indirdik; buna karşılık peşin ödemede küçük bir iskonto sunduk. Böylece kasa dengemiz toparlandı ve vergi ödemelerimizi ek kredi çekmeden zamanında gerçekleştirdik» deb aniq tushuntiradi.",
+    "explanationRu": "Эбру-ханым поясняет, что компания сократила рассрочку с шести до четырёх платежей и ввела небольшую скидку за мгновенную оплату, благодаря чему вовремя уплатила налоги без кредита.",
+    "explanations": [
+      "Aksincha, Canan xonim xomashyo xarajatini tushirish uchun ikki mahalliy yetkazib beruvchi bilan shartnoma tuzganini aytadi.",
+      "To‘g‘ri! Bo‘lib to‘lashni 6 dan 4 ga tushirish + naqd to‘lovga chegirma kassa balansini tiklagan.",
+      "Tarik bey korxona kredit olmaganini hozirgi yuqori foiz davrida katta ustunlik deb baholaydi.",
+      "Soliq to‘lovlari kechiktirilmagan, aksincha o‘z vaqtida to‘langan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Makroiqtisodiyot zanjiri",
+      "badgeRu": "Цепочка макроэкономики",
+      "title": "Markaziy bankdan iste’molchi hamyonigacha asosiy tushunchalar",
+      "titleRu": "Ключевые понятия от центробанка до кошелька потребителя",
+      "turkishText": "merkez bankası → para politikası → faiz oranı & döviz kuru → enflasyon · hayat pahalılığı · alım gücü → ekonomik büyüme / durgunluk · cari açık",
+      "pronunciation": "ihracat (eksport) vs ithalat (import) · dış ticaret · arz-talep dengesi",
+      "uzExplanation": "Makroiqtisodiy yangiliklarni B2 darajasida tushunish uchun sabab-oqibat zanjirini bilish kifoya: «merkez bankası» inflyatsiyani pasaytirish uchun qat’iy «para politikası» yuritib «faiz oranı»ni oshiradi; «ithalat» «ihracat»dan ortib ketsa, «cari açık» (joriy to‘lov balansi taqchilligi) kengayadi.",
+      "ruExplanation": "Для понимания экономических новостей B2 важна причинно-следственная цепочка: «merkez bankası» регулирует «enflasyon» через «para politikası» и «faiz oranı», а превышение «ithalat» над «ihracat» формирует «cari açık»."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Korxona moliyasi · Asosiy farqlar",
+      "badgeRu": "Корпоративные финансы",
+      "title": "Ciro ≠ Kâr! · Gelir, gider, maliyet, bilanço va nakit akışı",
+      "titleRu": "Ciro ≠ Kâr! · Gelir, gider, maliyet, bilanço и nakit akışı",
+      "turkishText": "ciro · gelir · gider · maliyet · nakit akışı · bilanço · muhasebe · sermaye",
+      "pronunciation": "[Cİ-ro · ma:-li-YET · bi-LAN-ço · mu-ha:-se-BE · na-KİT a-kı-şı]",
+      "uzExplanation": "«Ciro» — korxonaning xarajatlarni ayirmasdan turib topgan umumiy savdo tushumi (aylanma). «Maliyet» — mahsulot ishlab chiqarish tannarxi. «Nakit akışı» (pul oqimi) uzilib qolsa, qog‘ozda foydali ko‘ringan «işletme» ham «iflas» (bankrotlik) xavfiga tushishi mumkin!",
+      "ruExplanation": "«Ciro» — валовая выручка/оборот до вычета расходов, «maliyet» — себестоимость. При сбое «nakit akışı» (денежного потока) даже прибыльное на бумаге предприятие («işletme») рискует столкнуться с «iflas» (банкротством)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Moliyaviy tahlil sintaksisi",
+      "badgeRu": "Синтаксис финансового анализа",
+      "title": "Hisobot tilida shaxssiz majhul, ikki karra orttirma va rasmiy shart",
+      "titleRu": "Безличный пассив, двойной каузатив и формальное условие в финотчётах",
+      "turkishText": "Bilançoya enflasyondan arındırılmış gözle bakılır.  |  Kayıtları bağımsız denetçiye incelettirdik.  |  Nakit akışı korunmadığı takdirde borç yükü artar.",
+      "pronunciation": "-dığı takdirde = ... qilgan taqdirda · ...-ga bakılır = ...-ga qaraladi",
+      "uzExplanation": "Korporativ moliya matnlarida uchta B2 grammatik qolip doim birga keladi: umumiy qoida uchun shaxssiz majhul («bakılır, varılır»), tashqi audit/xizmat uchun ikki karra orttirma («incelettirmek, hazırlattırmak») va risk ssenariysi uchun rasmiy shart («-dığı takdirde»).",
+      "ruExplanation": "В деловых отчётах уровня B2 регулярно сочетаются безличный пассив («bakılır»), двойной каузатив для внешнего аудита («incelettirmek») и формальное условие («-dığı takdirde»)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Bank, birja va startap",
+      "badgeRu": "Банк, биржа и стартап",
+      "title": "Kredi, taksit, teminat, borsa, hisse senedi va yatırımcı",
+      "titleRu": "Kredi, taksit, teminat, borsa, hisse senedi и yatırımcı",
+      "turkishText": "kredi · borç · taksit · teminat · vergi · borsa · hisse senedi · iş planı · yatırımcı · piyasa · rekabet · iflas",
+      "pronunciation": "[tak-SİT · te-mi:-NAT · his-SE se-ne-di · ya-tı-rım-CI · if-LAS]",
+      "uzExplanation": "Tadbirkor investor («yatırımcı») oldiga aniq «iş planı» (biznes-reja) bilan chiqadi. Bankdan «kredi» olishda «teminat» (garov) talab qilinadi; mijozlar xaridni «taksit» (bo‘lib to‘lash) orqali to‘laydi. Yirik kompaniyalar «borsa»ga chiqib «hisse senedi» (aksiya) joylashtiradi.",
+      "ruExplanation": "Основатель представляет «yatırımcı» (инвестору) реалистичный «iş planı». Для банковского «kredi» требуется «teminat» (залог), клиенты платят в «taksit» (рассрочку), а крупные компании выпускают на «borsa» акции («hisse senedi»)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe",
+      "badgeRu": "Узбекский ↔ Турецкий",
+      "title": "ENG KATTA IQTISODIY TUZOQ: «yüzde» (%) ≠ «faiz» (bank foizi)!",
+      "titleRu": "ГЛАВНАЯ ЭКОНОМИЧЕСКАЯ ЛОВУШКА: «yüzde» (%) ≠ «faiz» (ставка)!",
+      "turkishText": "Enflasyon yüzde yirmi beş arttı.  |  Yıllık kredi faiz oranı yüzde kırk.",
+      "pronunciation": "«yüzde» raqamdan OLDIN keladi: yüzde 18 (18%)! · «faiz» = faqat bank/kredit foizi!",
+      "uzExplanation": "O‘zbek tilida «o‘n sakkiz foiz oshdi» ham, «kredit foizi» ham bir so‘z bilan aytiladi. Turk tilida esa umumiy ulush (%) DOIM «yüzde + raqam» shaklida («yüzde on sekiz», aslo «on sekiz faiz» emas!), «faiz» esa FAQAT kredit yoki omonat uchun to‘lanadigan bank foizidir («faiz oranı yüzde kırk»).",
+      "ruExplanation": "В турецком знак «%» всегда читается как «yüzde» перед числом («yüzde on sekiz» = 18%), а «faiz» означает исключительно банковский/кредитный процент. Нельзя говорить «on sekiz faiz arttı»!",
+      "wrongUzbekTransfer": "Bu yıl ciromuz on sekiz faiz arttı, banka yüzdesi ise yükseldi. (❌)",
+      "naturalTurkish": "Bu yıl ciromuz yüzde on sekiz arttı, banka faiz oranı ise yükseldi."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Moliya & Bozor",
+      "badgeRu": "Ложные друзья · Финансы",
+      "title": "faiz ≠ foiz (%) · arz ≠ shikoyat · taksit ≠ taqsir!",
+      "titleRu": "faiz (банковский процент) · arz (предложение на рынке) · taksit (рассрочка)",
+      "turkishText": "faiz oranı  |  arz-talep dengesi  |  dört taksit  |  yüzde on sekiz",
+      "pronunciation": "[fa:-İZ = kredit foizi · ARZ = bozor taklifi · tak-SİT = bo‘lib to‘lash]",
+      "uzExplanation": "1) «faiz» — faqat bank/kredit foizi (umumiy % = «yüzde»). 2) O‘zbek tilida «arz» ko‘pincha shikoyat yoki iltimosni bildiradi; iqtisodiy turkchada esa «arz» — bozorga chiqarilgan mahsulot/xizmat taklifi («arz-talep dengesi»). 3) «taksit» — xaridor tovar haqini oylarga bo‘lib to‘lashi (muddatli bo‘lib to‘lash).",
+      "ruExplanation": "«faiz» — только банковский процент (не общий знак %); «arz» в экономике означает рыночное предложение (не жалобу); «taksit» — платёж в рассрочку.",
+      "wrongUzbekTransfer": "Piyasada fiyatlar on beş faiz yükseldi, bu yüzden müşteriler arz etti. (❌)",
+      "naturalTurkish": "Piyasada fiyatlar yüzde on beş yükseldi; arz artınca arz-talep dengesi yeniden kuruldu."
+    }
+  ],
+  "grammarLab": {
+    "title": "Tadbirkorlik so‘z yasalish zanjiri: iş → işle → işlet → işletme → işletmelerin",
+    "titleRu": "Словообразовательная цепочка бизнеса: iş → işle → işlet → işletme → işletmelerin",
+    "root": "iş",
+    "rootMeaningUz": "ish, faoliyat",
+    "rootMeaningRu": "дело, работа",
+    "harmonyType": "2-way",
+    "chain": [
+      {
+        "suffix": "-le",
+        "surfaceForm": "işle",
+        "triggerVowel": "i (ince → -le)",
+        "ruleNoteUz": "«iş» otiga ingichka «-le» fe’l yasovchisi qo‘shilib «ishlamoq, qayta ishlamoq, faoliyat yuritmoq» fe’lini yasaydi.",
+        "ruleNoteRu": "Аффикс «-le» образует глагол «работать, обрабатывать, действовать».",
+        "meaningUz": "ishlamoq / qayta ishlamoq",
+        "meaningRu": "работать, обрабатывать"
+      },
+      {
+        "suffix": "-t",
+        "surfaceForm": "işlet",
+        "triggerVowel": "e (ünlüyle biten → -t ettirgen)",
+        "ruleNoteUz": "Unli bilan tugagan ko‘p bo‘g‘inli fe’lga «-t» orttirma nisbat qo‘shilib «yurgizmoq, boshqarmoq» (korxonani ishlatmoq) ma’nosini beradi.",
+        "ruleNoteRu": "Каузативный аффикс «-t» даёт значение «управлять, эксплуатировать предприятие».",
+        "meaningUz": "yurgizmoq, boshqarmoq",
+        "meaningRu": "управлять, эксплуатировать"
+      },
+      {
+        "suffix": "-me",
+        "surfaceForm": "işletme",
+        "triggerVowel": "e (ince → -me)",
+        "ruleNoteUz": "«-me» ot yasovchisi yordamida rasmiy iqtisodiy atama — «korxona, xo‘jalik subyekti» (va «biznes boshqaruvi» sohasi) yasaladi.",
+        "ruleNoteRu": "Аффикс «-me» образует экономический термин «предприятие, хозяйствующий субъект».",
+        "meaningUz": "korxona, biznes subyekti",
+        "meaningRu": "предприятие, бизнес"
+      },
+      {
+        "suffix": "-ler + -in",
+        "surfaceForm": "işletmelerin",
+        "triggerVowel": "e (ince) + tamlayan (-in)",
+        "ruleNoteUz": "Ko‘plik «-ler» va qaratqich kelishigi «-in» qo‘shilib tahliliy izofada «korxonalarning» ma’nosini beradi.",
+        "ruleNoteRu": "Множественное число «-ler» и родительный падеж «-in» образуют форму «предприятий».",
+        "meaningUz": "korxonalarning",
+        "meaningRu": "предприятий (род. п.)"
+      }
+    ],
+    "challengePromptUz": "«Kichik va o‘rta korxonalarning pul oqimini muntazam nazorat qilishi shart» gapida «korxonalarning» ma’nosini beruvchi to‘g‘ri hosila so‘zni tanlang:",
+    "challengePromptRu": "Выберите верное производное слово со значением «предприятий» в предложении «Малые и средние предприятия обязаны регулярно контролировать денежный поток»:",
+    "challengeStem": "Küçük ve orta ölçekli ___ nakit akışını düzenli izlemesi şarttır.",
+    "challengeOptions": [
+      "işçilerin",
+      "işlemlerin",
+      "işletmelerin",
+      "işsizlerin"
+    ],
+    "correctOptionIndex": 2,
+    "explanationUz": "«işletme» = korxona / xo‘jalik subyekti → «işletmelerin» = korxonalarning («işçi» = ishchi, «işlem» = operatsiya/amaliyot, «işsiz» = ishsiz).",
+    "explanationRu": "«işletme» — предприятие, поэтому «işletmelerin» — предприятий (в отличие от «işçi» — рабочий, «işlem» — операция, «işsiz» — безработный)."
+  },
+  "speaking": {
+    "scenario": "Investorlar yoki rahbariyat oldida korxonaning choraklik moliyaviy natijalarini va xatarlardan himoya rejasini taqdim etish",
+    "scenarioRu": "Презентация квартальных финансовых результатов компании и плана защиты от рисков перед инвесторами или руководством",
+    "targetPhrase": "Yıllık ciromuz yüzde on sekiz arttı; ne var ki yüksek enflasyon ve faiz oranı baskısına karşı maliyet kontrolünü sıkılaştırıp nakit akışımızı güvence altına aldık.",
+    "pronunciationGuide": "[yıl-LIK ci-ro-MUZ yüz-DE on se-KİZ art-TI · ne VAR ki yük-SEK enf-las-YON ve fa:-İZ o-ra-nı bas-kı-sı-na kar-ŞI ma:-li-YET kon-tro-lü-nü sı-kı-laş-tı-RIP na-KİT a-kı-şı-mı-zı gü-ven-CE al-tı-na al-dık]",
+    "meaningUz": "Yillik tovar aylanmamiz o‘n sakkiz foizga oshdi; biroq yuqori inflyatsiya va foiz stavkasi bosimiga qarshi xarajat nazoratini kuchaytirib, pul oqimimizni kafolat ostiga oldik.",
+    "meaningRu": "Наша годовая выручка выросла на восемнадцать процентов; однако в ответ на давление высокой инфляции и процентных ставок мы усилили контроль затрат и обезопасили денежный поток.",
+    "roleplayPromptTr": "Yüksek enflasyon ve kur dalgalanmalarının yaşandığı bir piyasada yeni bir işletmenin ayakta kalması için en kritik üç finansal önlem sizce nedir?",
+    "roleplayPromptUz": "Yuqori inflyatsiya va valyuta kursi tebranishlari kuzatilayotgan bozorda yangi korxona omon qolishi uchun eng muhim uchta moliyaviy chora qaysi deb o‘ylaysiz?",
+    "roleplayPromptRu": "Какие три финансовые меры вы считаете самыми критичными для выживания нового предприятия на рынке с высокой инфляцией и колебаниями валютного курса?",
+    "modelReplies": [
+      "Öncelikle yalnızca ciroya değil nakit akışına odaklanmak gerekir çünkü tahsilat gecikirse işletme kârlı görünse bile borç krizi yaşayabilir. İkinci olarak döviz kuru riskini dengelemek için ihracat gelirleri artırılmalı, üçüncü olarak da gereksiz sabit giderler düşürülmelidir.",
+      "Bence sağlam bir iş planı hazırlamak, şeffaf muhasebe tutmak ve yüksek faiz oranlı kısa vadeli kredilerden kaçınmak en temel adımlardır. Öz sermaye güçlü tutulduğu takdirde piyasa durgunluğunda bile rekabet gücü korunur."
+    ],
+    "tipsUz": [
+      "Foiz ko‘rsatkichini aytganda «yüzde» so‘zini DOIM sondan oldin qo‘ying: «yüzde on sekiz», «yüzde dört virgül iki».",
+      "«bilanço», «enflasyon», «ihracat», «ithalat» so‘zlarida unli cho‘ziqligi va urg‘uni aniq ayting: [ih-ra:-CAT], [it-ha:-LAT], [bi-LAN-ço]."
+    ],
+    "tipsRu": [
+      "При чтении процентов всегда ставьте «yüzde» перед числом: «yüzde on sekiz» (18%), «yüzde dört virgül iki» (4,2%).",
+      "Следите за ударением в экономических терминах: [ih-ra:-CAT], [it-ha:-LAT], [bi-LAN-ço], [te-mi:-NAT]."
+    ]
+  },
+  "reading": {
+    "title": "Yüksek Enflasyon Döneminde İşletmeler İçin Nakit Akışı, İhracat ve Sürdürülebilir Büyüme Dengesi",
+    "titleRu": "Баланс денежного потока, экспорта и устойчивого роста для предприятий в период высокой инфляции",
+    "passageTr": "Küresel ekonomide fiyat istikrarının sarsıldığı ve para politikalarının sıkılaştırıldığı dönemlerde, küçük ve orta ölçekli işletmeler son derece karmaşık bir sınavla karşı karşıya kalır. Enflasyon yükseldiğinde hane halkının alım gücü daralır, hayat pahalılığı iç piyasadaki talebi baskılar ve arz-talep dengesi hızla bozulur. Bu ortamda merkez bankaları enflasyonu kontrol altına alabilmek için faiz oranını artırma yoluna gider; ancak yükselen faizler, yeni yatırım yapmak isteyen girişimcilerin kredi maliyetini de doğrudan ağırlaştırır. Üstelik bankalar, geri ödeme riskinin arttığı dönemlerde kredi onayı için çok daha yüksek teminat talep eder ve işletmelerin borçlanma kapasitesi belirgin biçimde sınırlandırılır.\n\nSon iki yılda beş yüz üretim işletmesinin mali tablolarını inceleyen bağımsız bir piyasa araştırmasına bakılırsa, yalnızca iç pazara satış yapan firmaların nominal cirosu yüzde yirmi dört artsa da ham madde ve enerji maliyetlerindeki yüzde yirmi dokuzluk yükseliş nedeniyle reel kârlılıkları gerilemiştir. Buna karşılık toplam satışlarının en az yüzde otuzunu ihracat yoluyla gerçekleştiren işletmeler, döviz kuru hareketlerinden doğal bir koruma elde ederek hem bilançolarını dengede tutmuş hem de rekabet güçlerini korumuştur. Ayrıca yerel tedarik zincirlerini güçlendirip ithalat bağımlılığını azaltan şirketler, ani kur dalgalanmalarında fiyatlama istikrarını daha rahat sürdürebilmiştir. Nitekim katma değerli dış ticaret, yalnızca tekil firmaları değil, cari açık baskısını azaltarak ülkenin genel ekonomik büyüme ve kalkınma sürecini de desteklemektedir.\n\nFinans uzmanlarının özellikle üzerinde durduğu bir diğer kritik nokta ise ciro ile nakit akışı arasındaki farktır. Kâğıt üzerinde yüksek gelir kaydeden bir şirket, müşterilerinden tahsilatlarını uzun taksitlere böldüğü hâlde kendi tedarikçi ve vergi borçlarını kısa vadede ödemek zorunda kalırsa hızla likidite sıkışıklığına sürüklenir. Deneyimli yatırımcılar bu nedenle bir iş planını değerlendirirken yalnızca büyüme vaadine değil, muhasebe şeffaflığına, öz sermaye oranına ve nakit çevrim süresine bakar. Bağımsız denetçilere düzenli olarak incelettirilen şeffaf bir bilanço, hem banka finansmanında hem de ileride borsaya açılıp hisse senedi ihracı planlandığında büyük güven yaratır. Özetle, olası bir durgunluk döneminde ayakta kalmak isteyen her işletme maliyet disiplinini ve gider kontrolünü titizlikle korumalıdır; aksi durumda plansız borçlanma ve zayıf sermaye yapısı en köklü kurumları dahi iflas eşiğine getirebilir.",
+    "question": {
+      "id": "q_tr_b2_12_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Maqolaning ikkinchi xatboshisida besh yuzta ishlab chiqarish korxonasi bo‘yicha qanday raqamli taqqoslash keltirilgan?",
+      "textRu": "Какое числовое сопоставление по пятистам производственным предприятиям приведено во втором абзаце статьи?",
+      "options": [
+        "Faqat ichki bozorga sotuvchi firmalarning nominal aylanmasi 24 foiz oshgan, ammo xomashyo va energiya xarajatlari 29 foiz ko‘tarilgani uchun real rentabelligi pasaygan",
+        "Eksportchi korxonalarning xarajatlari 29 foizga tushgan, ichki bozor firmalarining daromadi esa 30 foizga oshgan",
+        "Barcha besh yuzta korxonaning kamida 29 foizi bankrotlikka uchragan",
+        "Markaziy bank foiz stavkasini 24 foizdan 29 foizga ko‘targan"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ikkinchi xatboshida «yalnızca iç pazara satış yapan firmaların nominal cirosu yüzde yirmi dört artsa da ham madde ve enerji maliyetlerindeki yüzde yirmi dokuzluk yükseliş nedeniyle reel kârlılıkları gerilemiştir» deyilgan.",
+      "explanationRu": "Во втором абзаце указано: у компаний, работающих только на внутренний рынок, номинальная выручка выросла на 24%, но из-за роста затрат на сырьё и энергию на 29% реальная прибыль снизилась.",
+      "explanations": [
+        "To‘g‘ri! +24% nominal ciro va +29% xarajat o‘sishi o‘rtasidagi tafovut real foydani kamaytirgan.",
+        "30% raqami daromad o‘sishini emas, eksport qiluvchi korxonalarning umumiy savdodagi eksport ulushini bildiradi.",
+        "Matnda korxonalarning 29 foizi bankrot bo‘lgani haqida gap yo‘q.",
+        "24% va 29% markaziy bank foiz stavkasi emas, korxonalarning ciro va xarajat ko‘rsatkichlaridir."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_b2_12_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Uchinchi xatboshiga ko‘ra qog‘ozda yuqori daromad ko‘rsatgan kompaniya qanday vaziyatda tezda likvidlik tanqisligiga tushib qoladi?",
+        "textRu": "В какой ситуации, согласно третьему абзацу, компания с высоким доходом на бумаге быстро попадает в кризис ликвидности?",
+        "options": [
+          "Mustaqil auditorlarga balans hisobotini muntazam tekshirtirganda",
+          "Mijozlardan tushumlarni uzoq muddatli bo‘lib to‘lashga (taksit) ajratgan holda, o‘z yetkazib beruvchi va soliq qarzlarini qisqa muddatda to‘lashga majbur bo‘lganda",
+          "Umumiy savdosining kamida 30 foizini eksportga yo‘naltirganda",
+          "Fond birjasiga chiqib o‘z aksiyalarini joylashtirganda"
+        ],
+        "correctIndex": 1,
+        "explanation": "Uchinchi xatboshida «müşterilerinden tahsilatlarını uzun taksitlere böldüğü hâlde kendi tedarikçi ve vergi borçlarını kısa vadede ödemek zorunda kalırsa hızla likidite sıkışıklığına sürüklenir» deb aniq tushuntirilgan.",
+        "explanationRu": "В третьем абзаце описана именно нестыковка сроков: длинная рассрочка для покупателей при краткосрочных обязательствах перед поставщиками и налоговой.",
+        "explanations": [
+          "Mustaqil audit aksincha kompaniyaga bo‘lgan ishonchni oshiradi.",
+          "To‘g‘ri! Tushumning kechikishi va to‘lovning shoshilinchligi pul oqimi («nakit akışı») uzilishiga olib keladi.",
+          "30% eksport ulushi valyuta xataridan tabiiy himoya beradi.",
+          "Birjaga chiqish va aksiya joylashtirish qo‘shimcha moliyaviy ishonch va kapital manbai sifatida ko‘rsatilgan."
+        ]
+      },
+      {
+        "id": "q_tr_b2_12_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Maqolaga ko‘ra tajribali investorlar biznes-rejani («iş planı») baholashda o‘sish va’dasidan tashqari qaysi uch ko‘rsatkichga e’tibor beradi?",
+        "textRu": "На какие три показателя, помимо обещания роста, обращают внимание опытные инвесторы при оценке бизнес-плана согласно статье?",
+        "options": [
+          "Ofis maydoni, xodimlar soni va reklama shiori",
+          "Buxgalteriya shaffofligi («muhasebe şeffaflığı»), xususiy kapital ulushi («öz sermaye oranı») va pul aylanish davri («nakit çevrim süresi»)",
+          "Faqat yillik nominal ciro, taksit soni va reklama budjeti",
+          "Markaziy bank binosi joylashuvi, soliq stavkasi va import hajmi"
+        ],
+        "correctIndex": 1,
+        "explanation": "Uchinchi xatboshida «Deneyimli yatırımcılar bu nedenle bir iş planını değerlendirirken yalnızca büyüme vaadine değil, muhasebe şeffaflığına, öz sermaye oranına ve nakit çevrim süresine bakar» deyilgan.",
+        "explanationRu": "В третьем абзаце прямо перечислены три критерия: прозрачность бухгалтерии («muhasebe şeffaflığı»), доля собственного капитала («öz sermaye oranı») и цикл обращения наличности («nakit çevrim süresi»).",
+        "explanations": [
+          "Ofis maydoni va reklama shiori matnda tilga olinmagan.",
+          "To‘g‘ri! Aynan shu uchta moliyaviy mezon uchinchi xatboshida keltirilgan.",
+          "Matn faqat nominal ciroga qarab baholash yetarli emasligini alohida urg‘ulaydi.",
+          "Bu omillar alohida korxonaning biznes-rejasini baholash mezonlari emas."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_b2_12_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "medium",
+      "text": "«Markaziy bankning qat’iy pul-kredit siyosati doirasida belgilaydigan yillik foiz stavkasi korxonalarning yangi kredit tannarxiga bevosita ta’sir qiladi» gapida bank/kredit foizini bildiruvchi aniq turkcha so‘zni yozing:",
+      "textRu": "Впишите точное турецкое слово для банковской процентной ставки в предложении «Годовая процентная ставка, устанавливаемая центробанком в рамках жёсткой денежно-кредитной политики, напрямую влияет на стоимость новых кредитов для предприятий»:",
+      "blankTemplate": "Merkez Bankasının sıkı para politikası kapsamında belirlediği yıllık ___ oranı, işletmelerin yeni kredi maliyetini doğrudan etkilemektedir.",
+      "acceptedAnswers": [
+        "faiz",
+        "Faiz"
+      ],
+      "explanation": "Kredit, omonat va markaziy bank siyosat stavkasi uchun turk tilida «faiz» («faiz oranı») atamasi ishlatiladi (umumiy % belgisi esa «yüzde»).",
+      "explanationRu": "Для банковской и ключевой ставки в турецком используется термин «faiz» («faiz oranı»).",
+      "wrongFeedback": "«Markaziy bank foiz stavkasi» birikmasi turk tilida «faiz oranı» deb yoziladi.",
+      "wrongFeedbackRu": "Сочетание «процентная ставка» по-турецки — «faiz oranı»."
+    },
+    "freePrompt": {
+      "id": "q_tr_b2_12_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 150,
+      "text": "O‘zingizni o‘sib borayotgan eksportchi korxonaning moliya maslahatchisi deb tasavvur qiling. Yuqori inflyatsiya, qimmat kredit foizi va valyuta kursi tebranishlari sharoitida korxona qanday qilib barqaror o‘sishni saqlab qolishi haqida kamida 150 so‘zlik B2 turkcha strategik tavsiya xati yozing. Kamida o‘nta dars atamasini (enflasyon, alım gücü, faiz oranı, döviz kuru, maliyet, ciro, nakit akışı, ihracat, bilanço, iş planı, yatırımcı, teminat, iflas va b.) ishlating.",
+      "textRu": "Представьте себя финансовым консультантом растущей экспортной компании. Напишите стратегическую рекомендацию на турецком языке объёмом не менее 150 слов о том, как предприятию сохранить устойчивый рост в условиях высокой инфляции, дорогих кредитов и колебаний валютного курса. Используйте не менее десяти терминов урока.",
+      "contextSnippet": "Tavsiya rejasi: 1) Makro-muhit tahlili (enflasyon, alım gücü, faiz oranı, döviz kuru) → 2) Ichki moliya intizomi (maliyet, gider, nakit akışı, taksit, vergi) → 3) O‘sish va sarmoya strategiyasi (ihracat, bilanço, iş planı, yatırımcı, rekabet).",
+      "sampleResponse": "Yüksek enflasyon ve sıkı para politikasının etkili olduğu mevcut ekonomik dönemde, büyümeyi hedefleyen her işletme finansal disiplinini en üst düzeye çıkarmak zorundadır. Hayat pahalılığı nedeniyle iç piyasada alım gücü daralırken, yalnızca nominal ciro artışına bakarak karar almak ciddi bir yanılgı yaratabilir. Öncelikle ham madde ve enerji maliyetlerini yakından izlemek, gereksiz sabit giderleri sadeleştirmek ve yerel tedarik ağlarını çeşitlendirmek büyük önem taşır. Bankaların yüksek faiz oranı ve ağır teminat koşulları göz önüne alındığında, kısa vadeli borçlanma yerine sağlıklı bir nakit akışı yönetimi önceliklendirilmelidir. Bu amaçla vadeli satışlarda taksit süresi dengelenmeli, peşin tahsilat teşvik edilmeli ve vergi yükümlülükleri düzenli biçimde planlanmalıdır. Öte yandan döviz kuru dalgalanmalarına karşı doğal bir koruma sağlamak için katma değerli ihracat payını en az yüzde otuz beş seviyesine çıkarmak, şirketin uluslararası rekabet gücünü belirgin biçimde artıracaktır. Son olarak tüm muhasebe süreçleri şeffaf tutulmalı ve bağımsız denetçilere incelettirilen güncel bir bilanço ile gerçekçi bir iş planı hazırlanmalıdır. Bu adımlar kararlılıkla uygulandığı takdirde hem yeni yatırımcı güveni kazanılır hem de olası bir piyasa durgunluğunda iflas riski tamamen ortadan kalkar.",
+      "rubricCriteria": [
+        {
+          "id": "b2_12_w_c1",
+          "labelUz": "Tavsiya xati kamida 150 ta tabiiy turkcha so‘zdan iborat bo‘lib, makro-muhit, ichki moliya va o‘sish strategiyasini izchil yoritadi",
+          "labelRu": "Текст объёмом не менее 150 турецких слов, последовательно раскрывает макросреду, внутренние финансы и стратегию роста"
+        },
+        {
+          "id": "b2_12_w_c2",
+          "labelUz": "Kamida 10 ta dars atamasi (enflasyon, faiz oranı, döviz kuru, ciro, maliyet, nakit akışı, ihracat, bilanço, yatırımcı, iflas va b.) kontekstga aniq mos ishlatilgan",
+          "labelRu": "Контекстно точно употреблены минимум 10 терминов урока"
+        },
+        {
+          "id": "b2_12_w_c3",
+          "labelUz": "«yüzde» va «faiz» qoidasi saqlangan hamda B2 rasmiy sintaksisi (-dığı takdirde, incelettirilen, -sa da) xatosiz qo‘llangan",
+          "labelRu": "Соблюдено различие «yüzde» и «faiz», грамотно использован деловой синтаксис B2"
+        }
+      ],
+      "explanation": "Namunaviy tavsiya matnida makroiqtisodiyot (enflasyon, para politikası, alım gücü, faiz oranı, döviz kuru, durgunluk) va korxona moliyasi (ciro, maliyet, gider, teminat, nakit akışı, taksit, vergi, ihracat, muhasebe, bilanço, iş planı, yatırımcı, iflas) yagona mantiqiy tizimda bog‘langan.",
+      "explanationRu": "В образце органично соединены макроэкономические и корпоративные термины, соблюдены правило «yüzde / faiz» и деловой стиль B2."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_b2_12_trap",
+      "skillDomain": "vocab",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek talaba «Bu yil oziq-ovqat narxlari yigirma foiz oshdi, bank foiz stavkasi esa qirq besh foiz bo‘ldi» gapida «yüzde» va «faiz» ni teskari almashtirib qo‘ydi. To‘g‘ri turkcha gapni tanlang:",
+      "textRu": "Ученик перепутал «yüzde» и «faiz» в предложении «В этом году цены на продукты выросли на 20%, а банковская процентная ставка составила 45%». Выберите правильный турецкий вариант:",
+      "sentenceWithError": "Bu yıl gıda fiyatları yirmi faiz arttı, banka yüzdesi ise kırk beş oldu.",
+      "options": [
+        "Bu yıl gıda fiyatları yüzde yirmi arttı, banka faiz oranı ise yüzde kırk beş oldu.",
+        "Bu yıl gıda fiyatları yirmi yüzde arttı, banka faiz oranı ise kırk beş faiz oldu.",
+        "Bu yıl gıda fiyatları yüzde yirmi faiz arttı, banka yüzdesi ise yüzde kırk beş oldu.",
+        "Bu yıl gıda fiyatları faiz yirmi arttı, banka faiz oranı ise kırk beş yüzde oldu."
+      ],
+      "correctIndex": 0,
+      "explanation": "Umumiy ulush (%) DOIM «yüzde + raqam» («yüzde yirmi», «yüzde kırk beş») shaklida aytiladi; bank kredit/omonat foizi esa «faiz oranı»dir.",
+      "explanationRu": "Общие проценты всегда передаются как «yüzde + число» («yüzde yirmi», «yüzde kırk beş»), а банковская ставка — «faiz oranı».",
+      "explanations": [
+        "To‘g‘ri! «yüzde yirmi» (20%), «banka faiz oranı» (bank foiz stavkasi) va «yüzde kırk beş» (45%) 100% me’yorga mos.",
+        "«yüzde» sondan keyin emas, oldin keladi («yirmi yüzde» xato); «kırk beş faiz» ham noto‘g‘ri.",
+        "«yüzde yirmi faiz» ortiqcha takror va «banka yüzdesi» noto‘g‘ri atama.",
+        "«faiz yirmi» va «kırk beş yüzde» turk tili qoidalariga mutlaqo zid."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_b2_12_001",
+      "lemma": "ekonomi",
+      "pos": "isim",
+      "uz": "iqtisodiyot",
+      "ru": "экономика",
+      "exampleTr": "Dijital dönüşüm yatırımları son beş yılda ülke ekonomisine yüksek katma değerli yeni iş alanları kazandırdı.",
+      "exampleUz": "Raqamli transformatsiya sarmoyalari so‘nggi besh yilda mamlakat iqtisodiyotiga yuqori qo‘shilgan qiymatli yangi ish sohalarini olib kirdi.",
+      "exampleRu": "Инвестиции в цифровую трансформацию за последние пять лет принесли экономике страны новые направления с высокой добавленной стоимостью.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_12_002",
+      "lemma": "enflasyon",
+      "pos": "isim",
+      "uz": "inflyatsiya",
+      "ru": "инфляция",
+      "exampleTr": "Yüksek enflasyon dönemlerinde hane halkları harcamalarını zorunlu ihtiyaçlara göre yeniden önceliklendirir.",
+      "exampleUz": "Yuqori inflyatsiya davrlarida uy xo‘jaliklari xarajatlarini birlamchi ehtiyojlarga qarab qayta taqsimlaydi.",
+      "exampleRu": "В периоды высокой инфляции домохозяйства пересматривают приоритеты расходов в пользу товаров первой необходимости.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_12_003",
+      "lemma": "alım gücü",
+      "pos": "tamlama",
+      "uz": "xarid qobiliyati",
+      "ru": "покупательная способность",
+      "exampleTr": "Fiyat artışları maaş zamlarının üzerinde seyrettiğinde çalışanların reel alım gücü hissedilir biçimde geriler.",
+      "exampleUz": "Narxlarning oshishi ish haqi o‘sishidan yuqori bo‘lganda xodimlarning real xarid qobiliyati sezilarli darajada pasayadi.",
+      "exampleRu": "Когда рост цен опережает индексацию зарплат, реальная покупательная способность работников ощутимо снижается.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_12_004",
+      "lemma": "hayat pahalılığı",
+      "pos": "tamlama",
+      "uz": "turmush qimmatchiligi, yashash xarajatlarining yuqoriligi",
+      "ru": "дороговизна жизни",
+      "exampleTr": "Büyükşehirlerdeki kira artışları ve hayat pahalılığı birçok genci daha küçük kentlere taşınmaya yöneltiyor.",
+      "exampleUz": "Yirik shaharlardagi ijara narxlari oshishi va turmush qimmatchiligi ko‘plab yoshlarni kichikroq shaharlarga ko‘chishga undamoqda.",
+      "exampleRu": "Рост арендной платы и дороговизна жизни в мегаполисах подталкивают многих молодых людей к переезду в более мелкие города.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_12_005",
+      "lemma": "faiz",
+      "pos": "isim",
+      "uz": "foiz (kredit yoki omonat foizi)",
+      "ru": "процент (по кредиту или вкладу)",
+      "exampleTr": "Uzun vadeli konut kredisi çekerken aylık taksitlerin yanı sıra toplam faiz yükünü de hesaplamak gerekir.",
+      "exampleUz": "Uzoq muddatli uy-joy krediti olayotganda oylik to‘lovlar bilan birga umumiy foiz yukini ham hisoblash lozim.",
+      "exampleRu": "Оформляя долгосрочную ипотеку, помимо ежемесячных взносов необходимо рассчитывать и общую процентную нагрузку.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_12_006",
+      "lemma": "faiz oranı",
+      "pos": "tamlama",
+      "uz": "foiz stavkasi",
+      "ru": "процентная ставка",
+      "exampleTr": "Politika faiz oranındaki değişiklikler bankaların ticari kredi maliyetlerine kısa sürede yansımaktadır.",
+      "exampleUz": "Asosiy foiz stavkasidagi o‘zgarishlar banklarning tijorat krediti qiymatiga qisqa muddatda ta’sir ko‘rsatadi.",
+      "exampleRu": "Изменения ключевой процентной ставки в короткие сроки отражаются на стоимости коммерческих кредитов в банках.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_12_007",
+      "lemma": "döviz kuru",
+      "pos": "tamlama",
+      "uz": "valyuta kursi",
+      "ru": "валютный курс",
+      "exampleTr": "İthal ham madde kullanan sanayi kuruluşları bütçe planlamasında döviz kuru dalgalanmalarını yakından izler.",
+      "exampleUz": "Import xomashyodan foydalanadigan sanoat korxonalari budjet rejalashtirishda valyuta kursi tebranishlarini diqqat bilan kuzatadi.",
+      "exampleRu": "Промышленные предприятия, использующие импортное сырьё, при планировании бюджета внимательно следят за колебаниями валютного курса.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_12_008",
+      "lemma": "merkez bankası",
+      "pos": "tamlama",
+      "uz": "markaziy bank",
+      "ru": "центральный банк",
+      "exampleTr": "Merkez bankası, fiyat istikrarını sağlamak amacıyla yılın üçüncü çeyreğinde sıkılaşma adımlarını sürdürdü.",
+      "exampleUz": "Markaziy bank narx barqarorligini ta’minlash maqsadida yilning uchinchi choragida qat’iylashtirish choralarini davom ettirdi.",
+      "exampleRu": "В третьем квартале года центральный банк продолжил меры по ужесточению политики для обеспечения ценовой стабильности.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_12_009",
+      "lemma": "para politikası",
+      "pos": "tamlama",
+      "uz": "pul-kredit siyosati",
+      "ru": "денежно-кредитная политика",
+      "exampleTr": "Ekonomistler, öngörülebilir bir para politikasının yabancı yatırımcı güvenini güçlendirdiğini vurguluyor.",
+      "exampleUz": "Iqtisodchilar oldindan bashorat qilinadigan pul-kredit siyosati xorijiy investorlar ishonchini mustahkamlashini ta’kidlamoqda.",
+      "exampleRu": "Экономисты подчёркивают, что предсказуемая денежно-кредитная политика укрепляет доверие иностранных инвесторов.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_12_010",
+      "lemma": "durgunluk",
+      "pos": "isim",
+      "uz": "turg‘unlik, iqtisodiy pasayish (retsessiya)",
+      "ru": "стагнация, экономический спад",
+      "exampleTr": "Avrupa pazarındaki ekonomik durgunluk bölgeye ihracat yapan tekstil üreticilerini alternatif pazarlar aramaya itti.",
+      "exampleUz": "Yevropa bozoridagi iqtisodiy turg‘unlik ushbu mintaqaga eksport qiluvchi to‘qimachilik ishlab chiqaruvchilarini muqobil bozorlar izlashga undadi.",
+      "exampleRu": "Экономический спад на европейском рынке побудил производителей текстиля, экспортирующих в регион, искать альтернативные рынки.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_12_011",
+      "lemma": "ekonomik büyüme",
+      "pos": "tamlama",
+      "uz": "iqtisodiy o‘sish",
+      "ru": "экономический рост",
+      "exampleTr": "Hizmet ve teknoloji sektörlerindeki güçlü performans sayesinde yıllık ekonomik büyüme tahminlerin üzerinde gerçekleşti.",
+      "exampleUz": "Xizmatlar va texnologiya tarmoqlaridagi yuqori natijalar tufayli yillik iqtisodiy o‘sish prognozlardan yuqori bo‘ldi.",
+      "exampleRu": "Благодаря высоким показателям в сфере услуг и технологий годовой экономический рост превзошёл прогнозы.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_12_012",
+      "lemma": "kalkınma",
+      "pos": "isim",
+      "uz": "iqtisodiy-ijtimoiy taraqqiyot, rivojlanish",
+      "ru": "развитие (социально-экономическое)",
+      "exampleTr": "Bölgesel kalkınma ajansları kırsal kesimde üretim yapan küçük kooperatiflere hibe desteği sağlıyor.",
+      "exampleUz": "Hududiy taraqqiyot agentliklari qishloq joylarda mahsulot ishlab chiqaruvchi kichik kooperativlarga grant yordami ko‘rsatmoqda.",
+      "exampleRu": "Региональные агентства развития предоставляют грантовую поддержку небольшим сельским производственным кооперативам.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_12_013",
+      "lemma": "ihracat",
+      "pos": "isim",
+      "uz": "eksport",
+      "ru": "экспорт",
+      "exampleTr": "Yüksek teknolojili yazılım ürünlerinin ihracatı son üç yılda ülkenin döviz gelirlerine büyük katkı sundu.",
+      "exampleUz": "Yuqori texnologiyali dasturiy mahsulotlar eksporti so‘nggi uch yilda mamlakat valyuta tushumlariga katta hissa qo‘shdi.",
+      "exampleRu": "Экспорт высокотехнологичных программных продуктов за последние три года внёс большой вклад в валютные доходы страны.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_12_014",
+      "lemma": "ithalat",
+      "pos": "isim",
+      "uz": "import",
+      "ru": "импорт",
+      "exampleTr": "Yerli yenilenebilir enerji yatırımları arttıkça ülkenin enerji ithalatına olan bağımlılığı kademeli olarak azalıyor.",
+      "exampleUz": "Mahalliy qayta tiklanuvchi energiya sarmoyalari oshgani sari mamlakatning energiya importiga bog‘liqligi bosqichma-bosqich kamaymoqda.",
+      "exampleRu": "По мере роста внутренних инвестиций в возобновляемую энергетику зависимость страны от импорта энергоносителей постепенно снижается.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_12_015",
+      "lemma": "dış ticaret",
+      "pos": "tamlama",
+      "uz": "tashqi savdo",
+      "ru": "внешняя торговля",
+      "exampleTr": "Gümrük süreçlerinin dijitalleşmesi Türkiye ile Orta Asya ülkeleri arasındaki dış ticaret hacmini hızla büyüttü.",
+      "exampleUz": "Bojxona jarayonlarining raqamlashtirilishi Turkiya va Markaziy Osiyo mamlakatlari o‘rtasidagi tashqi savdo hajmini tez sur’atda oshirdi.",
+      "exampleRu": "Цифровизация таможенных процедур ускорила рост объёма внешней торговли между Турцией и странами Центральной Азии.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_12_016",
+      "lemma": "cari açık",
+      "pos": "tamlama",
+      "uz": "joriy to‘lov balansi taqchilligi",
+      "ru": "дефицит счёта текущих операций",
+      "exampleTr": "Turizm gelirlerindeki rekor artış ve enerji fiyatlarının gerilemesi bu yıl cari açığın daralmasına yardımcı oldu.",
+      "exampleUz": "Turizm daromadlarining rekord o‘sishi va energiya narxlarining pasayishi bu yil joriy balans taqchilligini qisqartirishga yordam berdi.",
+      "exampleRu": "Рекордный рост доходов от туризма и снижение цен на энергоносители помогли в этом году сократить дефицит текущего счёта.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_12_017",
+      "lemma": "arz",
+      "pos": "isim",
+      "uz": "taklif (bozor taklifi)",
+      "ru": "предложение (экономическое)",
+      "exampleTr": "Tarımsal üretimde yaşanan iklim kaynaklı düşüş, belirli ürünlerde arzın yetersiz kalmasına yol açtı.",
+      "exampleUz": "Qishloq xo‘jaligi ishlab chiqarishida iqlim sababli yuz bergan pasayish ayrim mahsulotlar taklifining yetishmasligiga olib keldi.",
+      "exampleRu": "Спад сельскохозяйственного производства из-за погодных условий привёл к нехватке предложения по отдельным видам продукции.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_12_018",
+      "lemma": "arz-talep dengesi",
+      "pos": "tamlama",
+      "uz": "taklif va talab muvozanati",
+      "ru": "баланс спроса и предложения",
+      "exampleTr": "Konut piyasasında sağlıklı fiyat oluşumu için yeni projelerin arz-talep dengesini gözeterek planlanması gerekir.",
+      "exampleUz": "Uy-joy bozorida sog‘lom narx shakllanishi uchun yangi loyihalar talab va taklif muvozanatini hisobga olib rejalashtirilishi kerak.",
+      "exampleRu": "Для здорового ценообразования на рынке жилья новые проекты должны планироваться с учётом баланса спроса и предложения.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_12_019",
+      "lemma": "piyasa",
+      "pos": "isim",
+      "uz": "bozor (iqtisodiy muhit)",
+      "ru": "рынок (экономический)",
+      "exampleTr": "Yeni ürünümüzü piyasaya sürmeden önce üç farklı şehirde hedef kitleyle kapsamlı testler gerçekleştirdik.",
+      "exampleUz": "Yangi mahsulotimizni bozorga chiqarishdan oldin uch xil shaharda maqsadli auditoriya bilan keng ko‘lamli sinovlar o‘tkazdik.",
+      "exampleRu": "Перед выводом нового продукта на рынок мы провели масштабные испытания с целевой аудиторией в трёх разных городах.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_12_020",
+      "lemma": "rekabet",
+      "pos": "isim",
+      "uz": "raqobat",
+      "ru": "конкуренция",
+      "exampleTr": "E-ticaret alanındaki yoğun rekabet, şirketleri teslimat hızını ve müşteri deneyimini sürekli geliştirmeye zorluyor.",
+      "exampleUz": "Elektron tijorat sohasidagi kuchli raqobat kompaniyalarni yetkazib berish tezligi va mijoz tajribasini doimiy yaxshilashga undamoqda.",
+      "exampleRu": "Жёсткая конкуренция в сфере электронной коммерции вынуждает компании постоянно улучшать скорость доставки и клиентский опыт.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_12_021",
+      "lemma": "finans",
+      "pos": "isim",
+      "uz": "moliya",
+      "ru": "финансы",
+      "exampleTr": "Finans müdürümüz gelecek üç yılın nakit projeksiyonlarını yönetim kurulu toplantısında ayrıntılarıyla sundu.",
+      "exampleUz": "Moliya direktorimiz kelgusi uch yilning pul oqimi prognozlarini boshqaruv kengashi yig‘ilishida batafsil taqdim etdi.",
+      "exampleRu": "Наш финансовый директор подробно представил прогнозы денежных потоков на ближайшие три года на заседании совета директоров.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_12_022",
+      "lemma": "sermaye",
+      "pos": "isim",
+      "uz": "kapital, sarmoya",
+      "ru": "капитал",
+      "exampleTr": "Genç teknoloji girişimi, ikinci yatırım turunda yurt dışından üç milyon dolarlık yeni sermaye topladı.",
+      "exampleUz": "Yosh texnologik startap ikkinchi investitsiya bosqichida xorijdan uch million dollarlik yangi kapital jalb qildi.",
+      "exampleRu": "Молодой технологический стартап во втором раунде инвестиций привлёк три миллиона долларов нового капитала из-за рубежа.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_12_023",
+      "lemma": "maliyet",
+      "pos": "isim",
+      "uz": "tannarx, xarajat qiymati",
+      "ru": "себестоимость, издержки",
+      "exampleTr": "Lojistik rotalarını optimize ederek birim üretim maliyetimizi yüzde on iki oranında düşürmeyi başardık.",
+      "exampleUz": "Logistika yo‘nalishlarini optimallashtirib bir birlik mahsulot tannarxini o‘n ikki foizga tushirishga muvaffaq bo‘ldik.",
+      "exampleRu": "Оптимизировав логистические маршруты, нам удалось снизить себестоимость единицы продукции на двенадцать процентов.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_12_024",
+      "lemma": "gelir",
+      "pos": "isim",
+      "uz": "daromad, tushum",
+      "ru": "доход",
+      "exampleTr": "Abonelik modeline geçilmesi şirkete mevsimsel dalgalanmalardan daha az etkilenen düzenli bir gelir sağladı.",
+      "exampleUz": "Obuna modeliga o‘tilishi kompaniyaga mavsumiy tebranishlardan kamroq ta’sirlanadigan muntazam daromad keltirdi.",
+      "exampleRu": "Переход на модель подписки обеспечил компании стабильный доход, менее подверженный сезонным колебаниям.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_12_025",
+      "lemma": "gider",
+      "pos": "isim",
+      "uz": "xarajat, chiqim",
+      "ru": "расход, затрата",
+      "exampleTr": "Sabit ofis giderlerini kontrol altında tutabilmek için tüm abonelikler her çeyrekte yeniden değerlendiriliyor.",
+      "exampleUz": "Doimiy ofis xarajatlarini nazoratda saqlash uchun barcha obunalar har chorakda qayta ko‘rib chiqiladi.",
+      "exampleRu": "Чтобы держать под контролем постоянные офисные расходы, все подписки пересматриваются каждый квартал.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_12_026",
+      "lemma": "ciro",
+      "pos": "isim",
+      "uz": "tovar aylanmasi, yalpi tushum",
+      "ru": "оборот, выручка",
+      "exampleTr": "Yurt dışı mağazalarının açılmasıyla birlikte markanın yıllık cirosu bir önceki yıla göre yüzde kırk arttı.",
+      "exampleUz": "Xorijiy do‘konlarning ochilishi bilan brendning yillik aylanmasi o‘tgan yilga nisbatan qirq foizga oshdi.",
+      "exampleRu": "С открытием зарубежных магазинов годовой оборот бренда вырос на сорок процентов по сравнению с предыдущим годом.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_12_027",
+      "lemma": "vergi",
+      "pos": "isim",
+      "uz": "soliq",
+      "ru": "налог",
+      "exampleTr": "Teknokentlerde faaliyet gösteren yazılım şirketleri belirli gelir kalemlerinde önemli vergi avantajlarından yararlanır.",
+      "exampleUz": "Texnoparklarda faoliyat yurituvchi dasturlash kompaniyalari ayrim daromad bandlarida muhim soliq imtiyozlaridan foydalanadi.",
+      "exampleRu": "ИТ-компании, работающие в технопарках, пользуются существенными налоговыми льготами по отдельным статьям доходов.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_12_028",
+      "lemma": "kredi",
+      "pos": "isim",
+      "uz": "kredit",
+      "ru": "кредит",
+      "exampleTr": "Küçük işletmelerin makine parkını yenileyebilmesi için düşük faizli uzun vadeli yatırım kredisi paketi açıklandı.",
+      "exampleUz": "Kichik korxonalar uskunalar parkini yangilashi uchun past foizli uzoq muddatli investitsiya krediti paketi e’lon qilindi.",
+      "exampleRu": "Для обновления станочного парка малых предприятий был объявлен пакет долгосрочных инвестиционных кредитов под низкий процент.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_12_029",
+      "lemma": "borç",
+      "pos": "isim",
+      "uz": "qarz",
+      "ru": "долг, задолженность",
+      "exampleTr": "Şirket, yüksek faizli kısa vadeli borçlarını yeniden yapılandırarak mali dengesini önemli ölçüde rahatlattı.",
+      "exampleUz": "Kompaniya yuqori foizli qisqa muddatli qarzlarini qayta tarkiblashtirib moliyaviy muvozanatini ancha yengillashtirdi.",
+      "exampleRu": "Реструктурировав дорогостоящие краткосрочные долги, компания заметно улучшила свой финансовый баланс.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_12_030",
+      "lemma": "taksit",
+      "pos": "isim",
+      "uz": "bo‘lib to‘lash, muddatli to‘lov qismi",
+      "ru": "рассрочка, платёжный взнос",
+      "exampleTr": "Tedarik sözleşmesine göre toplam tutar dört eşit taksit hâlinde her ayın on beşinde ödenecektir.",
+      "exampleUz": "Ta’minot shartnomasiga ko‘ra umumiy summa to‘rt teng qismga bo‘linib har oyning o‘n beshida to‘lanadi.",
+      "exampleRu": "Согласно договору поставки, общая сумма будет выплачена четырьмя равными взносами пятнадцатого числа каждого месяца.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_12_031",
+      "lemma": "teminat",
+      "pos": "isim",
+      "uz": "garov, moliyaviy kafolat",
+      "ru": "залог, обеспечение, гарантия",
+      "exampleTr": "Büyük ölçekli kamu ihalelerine katılabilmek için firmaların bankadan geçici teminat mektubu sunması gerekir.",
+      "exampleUz": "Yirik davlat tenderlarida ishtirok etish uchun firmalar bankdan vaqtinchalik kafolat xati taqdim etishi shart.",
+      "exampleRu": "Для участия в крупных государственных тендерах компании должны представить временную банковскую гарантию.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_12_032",
+      "lemma": "borsa",
+      "pos": "isim",
+      "uz": "birja, fond birjasi",
+      "ru": "биржа, фондовая биржа",
+      "exampleTr": "Olumlu bilanço sonuçlarının ardından enerji şirketlerinin hisseleri borsada günü değer kazanarak kapattı.",
+      "exampleUz": "Ijobiy balans hisoboti natijalaridan so‘ng energetika kompaniyalari aksiyalari birjada kunni o‘sish bilan yakunladi.",
+      "exampleRu": "После публикации сильной отчётности акции энергетических компаний завершили торги на бирже в плюсе.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_12_033",
+      "lemma": "hisse senedi",
+      "pos": "tamlama",
+      "uz": "aksiya (qimmatli qog‘oz)",
+      "ru": "акция (ценная бумага)",
+      "exampleTr": "Uzun vadeli bireysel yatırımcılar riski dağıtmak için yalnızca tek bir şirketin hisse senedine odaklanmaz.",
+      "exampleUz": "Uzoq muddatli yakka investorlar xatarni taqsimlash maqsadida faqat bitta kompaniyaning aksiyasiga bog‘lanib qolmaydi.",
+      "exampleRu": "Долгосрочные частные инвесторы для распределения рисков не ограничиваются акциями одной компании.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_12_034",
+      "lemma": "bilanço",
+      "pos": "isim",
+      "uz": "balans hisoboti (buxgalteriya)",
+      "ru": "бухгалтерский баланс, финансовый отчёт",
+      "exampleTr": "Bağımsız denetimden geçen yıllık bilanço, şirketin öz kaynaklarının güçlü kaldığını açıkça gösterdi.",
+      "exampleUz": "Mustaqil auditdan o‘tgan yillik balans hisoboti kompaniyaning xususiy kapitali mustahkam qolganini aniq ko‘rsatdi.",
+      "exampleRu": "Годовой баланс, прошедший независимый аудит, наглядно показал, что собственный капитал компании остаётся прочным.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_12_035",
+      "lemma": "muhasebe",
+      "pos": "isim",
+      "uz": "buxgalteriya, moliyaviy hisob-kitob",
+      "ru": "бухгалтерия, бухгалтерский учёт",
+      "exampleTr": "Bulut tabanlı muhasebe yazılımları sayesinde küçük girişimler fatura ve vergi kayıtlarını hatasız takip edebiliyor.",
+      "exampleUz": "Bulutli buxgalteriya dasturlari tufayli kichik startaplar hisob-faktura va soliq yozuvlarini xatosiz kuzatib bora olmoqda.",
+      "exampleRu": "Благодаря облачным бухгалтерским программам малые предприятия могут безошибочно вести учёт счетов и налогов.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_12_036",
+      "lemma": "nakit akışı",
+      "pos": "tamlama",
+      "uz": "pul oqimi",
+      "ru": "денежный поток",
+      "exampleTr": "Kârlı görünen bir işletme bile tahsilatları gecikirse ciddi bir nakit akışı sorunuyla karşılaşabilir.",
+      "exampleUz": "Foydali ko‘ringan korxona ham to‘lovlar kechiksa, jiddiy pul oqimi muammosiga duch kelishi mumkin.",
+      "exampleRu": "Даже прибыльное на вид предприятие может столкнуться с серьёзными проблемами с денежным потоком при задержке оплат.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_12_037",
+      "lemma": "işletme",
+      "pos": "isim",
+      "uz": "korxona, xo‘jalik subyekti",
+      "ru": "предприятие, бизнес",
+      "exampleTr": "Küçük ve orta ölçekli işletmeler ülke genelindeki toplam istihdamın büyük bir bölümünü karşılamaktadır.",
+      "exampleUz": "Kichik va o‘rta korxonalar mamlakat bo‘ylab umumiy bandlikning katta qismini ta’minlaydi.",
+      "exampleRu": "Малые и средние предприятия обеспечивают значительную долю общей занятости по стране.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_12_038",
+      "lemma": "iş planı",
+      "pos": "tamlama",
+      "uz": "biznes-reja",
+      "ru": "бизнес-план",
+      "exampleTr": "Yatırımcıların karşısına çıkmadan önce pazar analizini ve gelir modelini içeren gerçekçi bir iş planı hazırladık.",
+      "exampleUz": "Investorlar oldiga chiqishdan oldin bozor tahlili va daromad modelini o‘z ichiga olgan real biznes-reja tuzdik.",
+      "exampleRu": "Перед встречей с инвесторами мы подготовили реалистичный бизнес-план, включающий анализ рынка и модель монетизации.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_12_039",
+      "lemma": "yatırımcı",
+      "pos": "isim",
+      "uz": "investor, sarmoyador",
+      "ru": "инвестор",
+      "exampleTr": "Deneyimli yatırımcılar yalnızca parlak fikre değil fikri hayata geçirebilecek yetkin kurucu ekibe de bakar.",
+      "exampleUz": "Tajribali investorlar faqat yorqin g‘oyaga emas, balki g‘oyani amalga oshira oladigan salohiyatli ta’sischi jamoaga ham qaraydi.",
+      "exampleRu": "Опытные инвесторы обращают внимание не только на яркую идею, но и на компетентную команду основателей, способную её реализовать.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_12_040",
+      "lemma": "iflas",
+      "pos": "isim",
+      "uz": "bankrotlik, kasodga uchrash",
+      "ru": "банкротство",
+      "exampleTr": "Aşırı borçlanma ve plansız büyüme, köklü perakende zincirini birkaç yıl içinde iflasın eşiğine getirdi.",
+      "exampleUz": "Haddan tashqari qarzdorlik va rejasiz kengayish ko‘p yillik chakana savdo tarmog‘ini bir necha yil ichida bankrotlik yoqasiga olib keldi.",
+      "exampleRu": "Чрезмерная закредитованность и непродуманное расширение за несколько лет привели крупную торговую сеть на грань банкротства.",
+      "topic": "Iqtisodiyot, moliya, inflyatsiya va tadbirkorlik leksikasi",
+      "cefrLevel": "B2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_b2_12_1",
+      "front": "Alım gücü",
+      "ipa": "[a-LIM gü-cü]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Xarid qobiliyati",
+      "backRu": "Покупательная способность",
+      "example": "Yüksek enflasyon dönemlerinde sabit gelirli vatandaşların alım gücü hızla daralır.",
+      "exampleUz": "Yuqori inflyatsiya davrlarida qat’iy maoshli fuqarolarning xarid qobiliyati tez qisqaradi.",
+      "exampleRu": "В периоды высокой инфляции покупательная способность граждан с фиксированным доходом быстро снижается."
+    },
+    {
+      "id": "fc_tr_b2_12_2",
+      "front": "Para politikası",
+      "ipa": "[pa-RA po-li-ti-ka-sı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Pul-kredit siyosati",
+      "backRu": "Денежно-кредитная политика",
+      "example": "Uzun vadeli öngörülebilir bir para politikası yabancı sermaye girişini desteklemektedir.",
+      "exampleUz": "Uzoq muddatli bashorat qilinadigan pul-kredit siyosati xorijiy kapital oqimini qo‘llab-quvvatlaydi.",
+      "exampleRu": "Предсказуемая долгосрочная денежно-кредитная политика поддерживает приток иностранного капитала."
+    },
+    {
+      "id": "fc_tr_b2_12_3",
+      "front": "Cari açık",
+      "ipa": "[ca:-Rİ: a-çık]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Joriy to‘lov balansi taqchilligi",
+      "backRu": "Дефицит счёта текущих операций",
+      "example": "Katma değerli ihracatın artması ülkenin cari açık baskısını belirgin biçimde azaltır.",
+      "exampleUz": "Qo‘shilgan qiymatli eksportning ortishi mamlakatning joriy to‘lov balansi taqchilligi bosimini sezilarli kamaytiradi.",
+      "exampleRu": "Рост экспорта с высокой добавленной стоимостью заметно снижает давление дефицита текущего счёта."
+    },
+    {
+      "id": "fc_tr_b2_12_4",
+      "front": "Arz-talep dengesi",
+      "ipa": "[arz ta-LEP den-ge-si]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Taklif va talab muvozanati",
+      "backRu": "Баланс спроса и предложения",
+      "example": "Konut piyasasında arz-talep dengesi bozulduğunda kira fiyatları hızla yükselir.",
+      "exampleUz": "Uy-joy bozorida taklif va talab muvozanati buzilganda ijara narxlari tez ko‘tariladi.",
+      "exampleRu": "Когда на рынке жилья нарушается баланс спроса и предложения, арендные ставки быстро растут."
+    },
+    {
+      "id": "fc_tr_b2_12_5",
+      "front": "Ciro",
+      "ipa": "[Cİ-ro]",
+      "partOfSpeech": "isim",
+      "backUz": "Tovar aylanmasi, yalpi tushum (sof foyda emas!)",
+      "backRu": "Оборот, валовая выручка (не чистая прибыль)",
+      "example": "Şirketin yıllık cirosu yüzde on sekiz arttı ancak maliyet artışı net kârı sınırladı.",
+      "exampleUz": "Kompaniyaning yillik tovar aylanmasi o‘n sakkiz foizga oshdi, ammo xarajat ortishi sof foydani chekladi.",
+      "exampleRu": "Годовая выручка компании выросла на восемнадцать процентов, но рост издержек ограничил чистую прибыль."
+    },
+    {
+      "id": "fc_tr_b2_12_6",
+      "front": "Teminat",
+      "ipa": "[te-mi:-NAT]",
+      "partOfSpeech": "isim",
+      "backUz": "Garov, moliyaviy kafolat",
+      "backRu": "Залог, финансовое обеспечение",
+      "example": "Banka, yüksek tutarlı ticari kredi için şirketten güçlü bir gayrimenkul teminatı istedi.",
+      "exampleUz": "Bank yirik miqdordagi tijorat krediti uchun kompaniyadan mustahkam ko‘chmas mulk garovini so‘radi.",
+      "exampleRu": "Банк запросил у компании надёжное залоговое обеспечение в виде недвижимости для крупного коммерческого кредита."
+    },
+    {
+      "id": "fc_tr_b2_12_7",
+      "front": "Nakit akışı",
+      "ipa": "[na-KİT a-kı-şı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Pul oqimi",
+      "backRu": "Денежный поток",
+      "example": "Sağlıklı bir nakit akışı oluşturamayan işletme, yüksek satış yapsa bile ödeme güçlüğü çeker.",
+      "exampleUz": "Sog‘lom pul oqimini yo‘lga qo‘ya olmagan korxona katta savdo qilsa ham to‘lov qiyinchiligiga uchraydi.",
+      "exampleRu": "Предприятие, не выстроившее здоровый денежный поток, испытывает трудности с платежами даже при высоких продажах."
+    },
+    {
+      "id": "fc_tr_b2_12_8",
+      "front": "Bilanço",
+      "ipa": "[bi-LAN-ço]",
+      "partOfSpeech": "isim",
+      "backUz": "Balans hisoboti (buxgalteriya)",
+      "backRu": "Бухгалтерский баланс",
+      "example": "Bağımsız denetçilere incelettirilen yıl sonu bilançosu yatırımcı güvenini güçlendirdi.",
+      "exampleUz": "Mustaqil auditorlarga tekshirtirilgan yil yakuni balans hisoboti investorlar ishonchini mustahkamladi.",
+      "exampleRu": "Годовой баланс, проверенный независимыми аудиторами, укрепил доверие инвесторов."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_b2_12_m1",
+      "skillDomain": "vocab",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Yatırımcı: Yıllık cironuz çok etkileyici görünüyor; ancak yüksek faiz ve kur dalgalanması ortamında kasa dengenizi nasıl koruyorsunuz?",
+        "Kurucu Ortak: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Investorning aylanma (ciro) va pul oqimi barqarorligi haqidagi qattiq savoliga eng kasbiy B2 moliyaviy javobni tanlang:",
+      "textRu": "Выберите наиболее профессиональный финансовый ответ уровня B2 на жёсткий вопрос инвестора об обороте и устойчивости денежного потока:",
+      "options": [
+        "Ciro yüksek olduğu için muhasebe ve bilanço takibine artık gerek duymuyoruz.",
+        "Vadeli satışlarda taksit sayısını kısaltarak nakit akışımızı güçlendirdik; ayrıca kur riskini dengelemek için ihracat payımızı yüzde otuz beşe çıkardık ve altı aylık gider rezervi oluşturduk.",
+        "Bankadan yüksek faizli kısa vadeli borç alarak iflas oranımızı yirmi faiz büyüttük.",
+        "Enflasyon nedeniyle cari açığımızı borsada taksitle sattık."
+      ],
+      "correctIndex": 1,
+      "explanation": "Investor kassa barqarorligini so‘rayapti: taksitni qisqartirib «nakit akışı»ni mustahkamlash, «ihracat payı»ni 35% ga oshirish va 6 oylik zaxira yaratish eng aniq va ishonchli javobdir.",
+      "explanationRu": "Инвестора интересует устойчивость кассы: сокращение рассрочек для укрепления «nakit akışı», доведение доли экспорта до 35% и шестимесячный резерв — самый убедительный ответ.",
+      "explanations": [
+        "Yuqori ciro buxgalteriya va balans nazoratini bekor qilmaydi, aksincha kuchaytiradi.",
+        "To‘g‘ri! Pul oqimi, eksport himoyasi va likvid zaxira aniq va xatosiz («yüzde otuz beş») bayon qilingan.",
+        "«iflas oranımızı büyüttük» mantiqan bema’ni va «yirmi faiz» o‘zbekcha interferensiya xatosi.",
+        "«cari açığı taksitle satmak» iqtisodiy ma’nosiz jumla."
+      ]
+    },
+    {
+      "id": "q_tr_b2_12_m2",
+      "skillDomain": "vocab",
+      "questionType": "sentence_order",
+      "difficulty": "hard",
+      "text": "So‘zlarni to‘g‘ri B2 iqtisodiy gap tartibida joylashtiring («Valyuta kursidagi tebranish import xarajatlarini oshirsa-da, eksport daromadlarini qo‘llab-quvvatlaydi»):",
+      "textRu": "Расставьте слова в верном порядке экономического предложения уровня B2 («Хотя колебания валютного курса повышают расходы на импорт, они поддерживают экспортные доходы»):",
+      "orderedTokens": [
+        "Döviz",
+        "kurundaki",
+        "dalgalanma",
+        "ithalat",
+        "maliyetlerini",
+        "artırsa",
+        "da",
+        "ihracat",
+        "gelirlerini",
+        "desteklemektedir"
+      ],
+      "acceptedAnswers": [
+        "Döviz kurundaki dalgalanma ithalat maliyetlerini artırsa da ihracat gelirlerini desteklemektedir",
+        "Döviz kurundaki dalgalanma ithalat maliyetlerini artırsa da ihracat gelirlerini desteklemektedir."
+      ],
+      "explanation": "Ega («Döviz kurundaki dalgalanma») + yon berish qismi («ithalat maliyetlerini artırsa da») + asosiy kesim («ihracat gelirlerini desteklemektedir») klassik B2 tahliliy sintaksisidir.",
+      "explanationRu": "Подлежащее («Döviz kurundaki dalgalanma») + уступительная часть («ithalat maliyetlerini artırsa da») + основная часть («ihracat gelirlerini desteklemektedir»).",
+      "wrongFeedback": "Gapni «Döviz kurundaki dalgalanma ithalat maliyetlerini artırsa da» bilan boshlab, «ihracat gelirlerini desteklemektedir» bilan tugating.",
+      "wrongFeedbackRu": "Начните с «Döviz kurundaki dalgalanma ithalat maliyetlerini artırsa da» и завершите словами «ihracat gelirlerini desteklemektedir»."
+    },
+    {
+      "id": "q_tr_b2_12_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Bir mamlakatda yil davomida xorijdan sotib olingan tovar va xizmatlar (ithalat) chet elga sotilganlaridan (ihracat) sezilarli darajada ko‘p bo‘lsa, makroiqtisodiy hisobotlarda qaysi ko‘rsatkich kengaygani aytiladi?",
+      "textRu": "Какой макроэкономический показатель расширяется в отчётах, если импорт товаров и услуг страны заметно превышает её экспорт?",
+      "options": [
+        "Nakit akışı",
+        "Cari açık",
+        "Hisse senedi",
+        "İş planı"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tashqi savdo va joriy operatsiyalarda import va chiqimlar eksportdan oshib ketganda «cari açık» (joriy to‘lov balansi taqchilligi) kengayadi.",
+      "explanationRu": "Превышение импорта и текущих выплат над экспортом увеличивает «cari açık» (дефицит счёта текущих операций).",
+      "explanations": [
+        "«Nakit akışı» alohida korxonaning pul tushumi va chiqimi oqimidir.",
+        "To‘g‘ri! «Cari açık» aynan tashqi to‘lov balansi taqchilligini bildiradi.",
+        "«Hisse senedi» — fond birjasida sotiladigan aksiya.",
+        "«İş planı» — tadbirkorlik biznes-rejasi."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_b2_12_reinf",
+    "skillDomain": "vocab",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Mustahkamlash: «Markaziy bank inflyatsiyani jilovlash uchun qat’iy pul-kredit siyosatini yuritib, foiz stavkasini oshirdi; natijada kredit olish qimmatlashdi va bozorda vaqtinchalik turg‘unlik alomatlari ko‘rindi» mazmunini to‘liq qamrab oluvchi to‘rtta turkcha atama zanjiri qaysi?",
+    "textRu": "Закрепление: какая цепочка из четырёх турецких терминов полностью отражает смысл «Центробанк провёл жёсткую денежно-кредитную политику, повысил процентную ставку, кредиты подорожали и появились признаки рецессии»?",
+    "options": [
+      "para politikası · faiz oranı · kredi maliyeti · durgunluk",
+      "iş planı · hisse senedi · muhasebe · kalkınma",
+      "taksit · ciro · teminat · alım gücü",
+      "bilanço · vergi · borsa · yatırımcı"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pul-kredit siyosati = «para politikası», foiz stavkasi = «faiz oranı», kredit xarajati = «kredi maliyeti», iqtisodiy turg‘unlik = «durgunluk».",
+    "explanationRu": "Денежно-кредитная политика = «para politikası», процентная ставка = «faiz oranı», стоимость кредита = «kredi maliyeti», рецессия/стагнация = «durgunluk».",
+    "explanations": [
+      "To‘g‘ri! To‘rtala atama makroiqtisodiy zanjirni aniq va ketma-ket ifodalaydi.",
+      "Bu atamalar startap rejasi, birja va taraqqiyotga oid; turg‘unlik va foiz stavkasi yo‘q.",
+      "Bu guruhda bo‘lib to‘lash, aylanma, garov va xarid qobiliyati berilgan.",
+      "Bu atamalar balans, soliq, birja va investorga tegishli."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "faiz",
+      "turkishMeaningUz": "faqat bank, kredit yoki omonat foizi (umumiy % = yüzde!)",
+      "turkishMeaningRu": "только банковский/кредитный процент (знак % = yüzde)",
+      "uzbekLookalike": "foiz",
+      "uzbekMeaning": "ham umumiy ulush (%), ham bank foizi",
+      "exampleTr": "Enflasyon yüzde yirmi beş seviyesine inince merkez bankası faiz oranını yeniden değerlendirdi."
+    },
+    {
+      "turkish": "arz",
+      "turkishMeaningUz": "iqtisodiyotda bozor taklifi (rasmiy nutqda: taqdim/bayon)",
+      "turkishMeaningRu": "рыночное предложение (в деловой речи: представление)",
+      "uzbekLookalike": "arz",
+      "uzbekMeaning": "shikoyat, iltimos (TR: şikâyet / dilekçe)",
+      "exampleTr": "Tarım ürünlerinde arz azaldığı için piyasadaki arz-talep dengesi hızla değişti."
+    },
+    {
+      "turkish": "taksit",
+      "turkishMeaningUz": "bo‘lib-bo‘lib to‘lash, muddatli to‘lov qismi",
+      "turkishMeaningRu": "рассрочка, очередной взнос",
+      "uzbekLookalike": "taqsir / taksi",
+      "uzbekMeaning": "gunoh/ayb yoki yengil taksi (muddatli to‘lov ma’nosida ishlatilmaydi)",
+      "exampleTr": "İşletme, nakit akışını korumak amacıyla vadeli satışlarda taksit sayısını dörde indirdi."
+    }
+  ],
+  "coversAuditGaps": [
+    "Core B2 macroeconomics and monetary policy lexicon (40 lemmas covering inflation, purchasing power, central bank, interest rate, exchange rate, trade balance, supply-demand, recession, growth)",
+    "Corporate finance and entrepreneurship terminology (ciro vs kâr, nakit akışı, bilanço, muhasebe, teminat, taksit, hisse senedi, iş planı, yatırımcı, iflas) embedded in boardroom discourse",
+    "Critical Uzbek-Turkish economic false-friend remediation (yüzde vs faiz, arz vs şikâyet, taksit, ciro vs net kâr)"
+  ],
+  "culturalNoteUz": "Turkiyada kundalik xarid va tijoratda «taksit» (kredit karta orqali 3, 6 yoki 12 oyga bo‘lib to‘lash) nihoyatda keng tarqalgan. Shuningdek, biznes uchrashuvlarida va iqtisodiy telekanallarda raqamli o‘sish ko‘rsatkichlari har doim «yüzde» old qo‘shimchasi bilan («yüzde on sekiz»), kichik va o‘rta korxonalar esa «KOBİ» (Küçük ve Orta Büyüklükteki İşletmeler) qisqartmasi bilan tilga olinadi.",
+  "culturalNoteRu": "В Турции в розничной торговле и бизнесе исключительно широко распространена рассрочка по карте («taksit» на 3, 6 или 12 месяцев). В деловых переговорах и экономических обзорах проценты всегда читаются с «yüzde» перед числом, а малые и средние предприятия обозначаются аббревиатурой «KOBİ».",
+  "reviewStatus": "published"
+}

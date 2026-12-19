@@ -1,0 +1,1169 @@
+{
+  "id": "lesson_tr_b2_08",
+  "skillId": "skill_tr_grammar",
+  "skillDomain": "grammar",
+  "cefrLevel": "B2",
+  "estimatedMinutes": 28,
+  "episodeTitle": "8-qism · Huquqiy idora majlisi: shaxssiz majhul nisbat va rasmiy uslub",
+  "title": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+  "titleRu": "Безличный пассив (kişisiz edilgen: gidilir, kalınır, düşünülür) и официально-деловой стиль",
+  "summary": "O‘timsiz fe’llardan shaxssiz majhul nisbat yasash (gidilir, kalınır, girilir, çıkılır, uyulur, başvurulur, yararlanılır, düşünülür), kelishik boshqaruvining saqlanishi hamda qonunchilik va rasmiy yo‘riqnomalar (mevzuat, yönerge, genelge, tebliğ, uyarınca, gereğince) uslubi.",
+  "summaryRu": "Образование безличного пассива от непереходных глаголов (gidilir, kalınır, girilir, çıkılır, uyulur, başvurulur, yararlanılır, düşünülür), сохранение падежного управления и язык официальных регламентов (mevzuat, yönerge, genelge, tebliğ, uyarınca, gereğince).",
+  "canDoUz": "Huquqiy yo‘riqnomalar, jamoat joyi qoidalari va rasmiy bildirishnomalarda shaxssiz majhul nisbatni (gidilir, kalınır, başvurulur, uyulur, öngörülmektedir) aniq tushuna olaman hamda «uyarınca / gereğince / -dığı takdirde» bog‘lamalari bilan xolis rasmiy matn yoza olaman.",
+  "canDoRu": "Могу точно понимать и применять безличный пассив (gidilir, kalınır, başvurulur, uyulur, öngörülmektedir) в юридических регламентах, правилах общественных пространств и официальных уведомлениях с использованием «uyarınca / gereğince / -dığı takdirde».",
+  "sceneVisualId": "scene_legal_office",
+  "sceneVisualAltUz": "Anqaradagi huquq maslahatxonasi majlislar xonasida advokat va ma’muriy me’yorlar mutaxassislari jamoat muassasasi yo‘riqnomasini rasmiy uslubda tahrir qilmoqda.",
+  "sceneVisualAltRu": "В переговорной юридического бюро в Анкаре юрист и специалисты по нормативному праву редактируют официальный регламент общественного учреждения.",
+  "hookUz": "Turkiya universitetlari, muzeylari yoki «Resmî Gazete» sahifalarini ochganingizda «Bu kapıdan girilmez», «Yönetmelik uyarınca şahsen başvurulur», «Misafirhanede en fazla on beş gün kalınır» kabi egasiz va to‘ldiruvchisiz gaplarga duch kelasiz. Aynan shu «shaxssiz majhul nisbat» (`kişisiz edilgen`) shaxsiy buyruq ohangini olib tashlab, matnga yuksak huquqiy va akademik xolislik beradi!",
+  "hookRu": "В регламентах турецких вузов, музеев и на страницах «Resmî Gazete» постоянно встречаются безличные фразы вроде «Bu kapıdan girilmez», «Yönetmelik uyarınca şahsen başvurulur», «Misafirhanede en fazla on beş gün kalınır». Именно безличный пассив (`kişisiz edilgen`) создаёт нейтральный, объективный тон официального документа.",
+  "dialogueAudioId": "audio_tr_b2_08",
+  "dialogueLines": [
+    {
+      "speaker": "Leyla",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Hoş geldiniz, arkadaşlar; yeni kampüs kütüphanesi ve misafirhane kullanım yönergesinin son taslağını gözden geçiriyoruz. Öncelikle geçen ay dört yüz elli kişiyle yapılan iletişim anketinin sonuçlarına bakalım.",
+      "uz": "Xush kelibsiz, hamkasblar; yangi kampus kutubxonasi va mehmon uyi foydalanish yo‘riqnomasining yakuniy loyihasini ko‘rib chiqyapmiz. Avvalo o‘tgan oy to‘rt yuz elli kishi ishtirokida o‘tkazilgan muloqot so‘rovnomasi natijalariga qaraylik.",
+      "ru": "Добро пожаловать, коллеги; мы проверяем финальный проект регламента пользования новой кампусной библиотекой и гостевым домом. Сначала посмотрим на результаты опроса среди четырёхсот пятидесяти респондентов за прошлый месяц."
+    },
+    {
+      "speaker": "Serkan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Anket grafiği oldukça net, Leyla Hanım: emir kipiyle yazılan tabelaların yüzde altmış ikisi kullanıcılar tarafından sert algılanmış; buna karşılık kişisiz edilgen üslupla yazılan maddeler yüzde seksen bir oranında açık ve kurumsal bulunmuş.",
+      "uz": "So‘rovnoma grafigi juda aniq, Leyla xonim: buyruq maylida yozilgan lavhalarning oltmish ikki foizi foydalanuvchilar tomonidan qo‘pol qabul qilingan; buning qarshisida shaxssiz majhul uslubda yozilgan moddalar sakson bir foiz holatda tushunarli va rasmiy deb topilgan.",
+      "ru": "График опроса предельно ясен, Лейла-ханым: шестьдесят два процента табличек в повелительном наклонении показались пользователям резкими, тогда как пункты в безлично-пассивном стиле восемьдесят один процент признал ясными и официальными."
+    },
+    {
+      "speaker": "Aslı",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Kesinlikle; örneğin ilk taslakta «Bu kapıdan girmeyin, telefonla konuşmayın» yazıyordu. Oysaki resmî üslupta «Araştırma salonuna yalnızca güvenlik kartı okutularak girilir; yüksek sesle konuşulması kesinlikle yasaklanmıştır» denmelidir.",
+      "uz": "Albatta; masalan, dastlabki loyihada «Bu eshikdan kirmang, telefonda gaplashmang» deb yozilgan edi. Vaholanki, rasmiy uslubda «Tadqiqot zaliga faqat xavfsizlik kartasini o‘qitib kiriladi; baland ovozda gaplashish qat’iyan taqiqlangan» deyilishi kerak.",
+      "ru": "Безусловно; например, в первом черновике стояло «Не входите в эту дверь, не говорите по телефону». Между тем в официальном стиле следует писать: «В исследовательский зал вход осуществляется только по карте доступа; громкие разговоры строго запрещены»."
+    },
+    {
+      "speaker": "Leyla",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok yerinde bir düzeltme, Aslı. Peki misafirhane bölümünde konaklama süresini nasıl düzenledik? Yönetmeliğin sekizinci maddesi uyarınca misafirhanede bir seferde en fazla on beş gün kalınır, değil mi?",
+      "uz": "Juda o‘rinli tuzatish, Asli. Xo‘sh, mehmon uyi bo‘limida qolish muddatini qanday tartibga soldik? Nizomning sakkizinchi moddasiga muvofiq mehmon uyda bir martada ko‘pi bilan o‘n besh kun qolinadi, shunday emasmi?",
+      "ru": "Очень уместная правка, Аслы. А как мы оформили срок проживания в разделе о гостевом доме? Согласно восьмой статье регламента, там за один раз остаются не более пятнадцати дней, верно?"
+    },
+    {
+      "speaker": "Serkan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Evet, aynen öyle. Ne var ki istisnai durumlarda dekanlığa yazılı olarak başvurulur ve başvurulara en geç beş iş günü içinde dönülür. Belirtilen tarihe kadar itiraz edilmediği takdirde kararın kabul edildiği varsayılır.",
+      "uz": "Ha, xuddi shunday. Biroq istisno holatlarda dekanatga yozma murojaat qilinadi va arizalarga uzog‘i bilan besh ish kuni ichida javob qaytariladi. Belgilangan sanagacha e’tiroz bildirilmagan taqdirda qaror qabul qilingan deb hisoblanadi.",
+      "ru": "Да, именно так. Однако в исключительных случаях подаётся письменное обращение в деканат, и ответ даётся не позднее пяти рабочих дней. Если до указанной даты возражений не поступило, решение считается принятым."
+    },
+    {
+      "speaker": "Aslı",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Ayrıca acil durum tahliyesi maddesini de gözden geçirdim: «Yangın anında asansör kullanılmadan acil çıkış merdivenlerinden hızla dışarı çıkılır ve belirlenen toplanma alanında sessizce beklenir» biçiminde netleştirdik.",
+      "uz": "Bundan tashqari, favqulodda evakuatsiya moddasini ham ko‘rib chiqdim: «Yong‘in paytida liftdan foydalanmasdan zaxira chiqish zinapoyalaridan tezda tashqariga chiqiladi va belgilangan yig‘ilish maydonida jim kutiladi» shaklida aniqlashtirdik.",
+      "ru": "Я также проверила пункт об экстренной эвакуации: мы сформулировали его так — «При пожаре, не пользуясь лифтом, быстро выходят наружу по аварийной лестнице и спокойно ждут в установленной зоне сбора»."
+    },
+    {
+      "speaker": "Leyla",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Harika! Kütüphanedeki dijital veri tabanlarıyla ilgili bölümde ise erişim eşitliği üzerinde önemle duruldu. «Öğrenci kimliğiyle bütün çevrim içi kaynaklardan ücretsiz yararlanılır» ifadesi mevzuata tamamen uygun.",
+      "uz": "Ajoyib! Kutubxonadagi raqamli ma’lumotlar bazalariga oid bo‘limda esa foydalanish tengligi masalasiga alohida to‘xtalib o‘tildi. Talabalik guvohnomasi bilan barcha onlayn manbalardan bepul foydalaniladi degan ibora qonunchilikka to‘liq mos.",
+      "ru": "Прекрасно! А в разделе о цифровых базах данных библиотеки особое внимание было уделено равному доступу. Формулировка «всеми онлайн-ресурсами пользуются бесплатно по студенческому билету» полностью соответствует законодательству."
+    },
+    {
+      "speaker": "Serkan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Bir de ulaşım rehberinde günlük öneri ile resmî kuralı karıştırmamak gerekiyor. Örneğin «Kampüse sabah saatlerinde tramvayla daha rahat gidilir» ifadesi genel alışkanlık bildirirken, «Koruma alanlarında yalnızca işaretli patikalardan yürünür» doğrudan bağlayıcı bir kuraldır.",
+      "uz": "Yana transport yo‘riqnomasida kundalik tavsiya bilan rasmiy qoidani aralashtirib yubormaslik kerak. Masalan, «Kampusga ertalabki soatlarda tramvay bilan qulayroq boriladi» iborasi umumiy odatni bildirsa, «Qo‘riqlanadigan hududlarda faqat belgilangan so‘qmoqlardan yuriladi» to‘g‘ridan-to‘g‘ri majburiy qoidadir.",
+      "ru": "Ещё в транспортном путеводителе важно не смешивать бытовой совет и официальную норму. Например, «утром в кампус удобнее добираться трамваем» описывает общую практику, а «в охраняемой зоне ходят только по размеченным тропам» — это уже обязательное правило."
+    },
+    {
+      "speaker": "Aslı",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Burs ve sınav uygulamaları kısmına da küçük bir ekleme yaptım: «Değerlendirmede yalnızca not ortalamasına değil proje katılımına da bakılır; yazılı aşamayı geçen adaylarla sözlü mülakata geçilir.»",
+      "uz": "Grant va imtihon tartibi qismiga ham kichik qo‘shimcha kiritdim: «Baholashda faqat o‘rtacha ballga emas, loyihalardagi ishtirokka ham qaraladi; yozma bosqichdan o‘tgan nomzodlar bilan og‘zaki suhbatga o‘tiladi.»",
+      "ru": "В раздел о стипендиях и экзаменах я тоже внесла небольшое дополнение: «При оценке смотрят не только на средний балл, но и на участие в проектах; с кандидатами, прошедшими письменный этап, переходят к устному собеседованию»."
+    },
+    {
+      "speaker": "Leyla",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Metinde hiçbir muğlak ifade bırakmamamız çok önemli; aksi hâlde uygulamada ciddi aksaklıklara uğranabilir ve uzun itiraz süreçleri sonucunda ilk taslaktaki bazı kolaylıklardan vazgeçilebilir.",
+      "uz": "Matnda hech qanday mavhum ibora qoldirmasligimiz juda muhim; aks holda amaliyotda jiddiy uzilishlarga duch kelinishi va uzoq e’tiroz jarayonlari natijasida dastlabki loyihadagi ayrim qulayliklardan voz kechilishi mumkin.",
+      "ru": "Крайне важно не оставлять в тексте никаких двусмысленных формулировок; иначе на практике можно столкнуться с серьёзными сбоями, и после долгих споров от части удобств из первоначального проекта придётся отказаться."
+    },
+    {
+      "speaker": "Serkan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Haklısınız; bakanlığın son genelgesi ve gizlilik sözleşmesi gereğince kişisel verilerin üçüncü taraflarla paylaşılmayacağına da dördüncü maddede açıkça değinildi. Yeni düzenlemenin gelecek ayın başında yürürlüğe girmesi öngörülüyor.",
+      "uz": "Haqsiz; vazirlikning so‘nggi sirkulyari va maxfiylik shartnomasi talabiga binoan shaxsiy ma’lumotlar uchinchi tomonlar bilan ulashilmasligiga ham to‘rtinchi moddada ochiq to‘xtalib o‘tildi. Yangi tartib kelasi oy boshida kuchga kirishi ko‘zda tutilmoqda.",
+      "ru": "Вы правы; в четвёртой статье в соответствии с последним циркуляром министерства и соглашением о конфиденциальности также прямо указано, что персональные данные не передаются третьим лицам. Ожидается, что новый регламент вступит в силу в начале следующего месяца."
+    },
+    {
+      "speaker": "Leyla",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "O hâlde tüm maddeler üzerinde oy birliğiyle uzlaşmaya varıldığına göre tebliği senatoya sunalım; kurallara eksiksiz riayet edilmesiyle kamusal alanlarda çok daha düzenli bir işleyişe ulaşılacağı düşünülür.",
+      "uz": "U holda barcha moddalar bo‘yicha bir ovozdan kelishuvga erishilgan ekan, rasmiy bildirishnomani senatga taqdim etaylik; qoidalarga so‘zsiz rioya etilishi orqali jamoat joylarida ancha tartibli faoliyatga erishiladi deb hisoblanadi.",
+      "ru": "Раз по всем статьям достигнуто единогласное согласие, направим официальное уведомление в сенат; полагают, что неукоснительное соблюдение правил обеспечит гораздо более упорядоченную работу общественных пространств."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_b2_08_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Huquqiy idoradagi majlisda muhokama qilingan so‘rovnoma natijasi qanday bo‘lgan va mehmon uyi qoidalarida istisno holatlar qanday hal qilinadi?",
+    "textRu": "Каковы результаты опроса, обсуждаемого на совещании в юридическом бюро, и как в правилах гостевого дома решаются исключительные случаи?",
+    "options": [
+      "Foydalanuvchilarning 81% i buyruq maylini afzal ko‘rgan; istisno holatlar og‘zaki qo‘ng‘iroq bilan bir kunda hal qilinadi",
+      "Buyruq maylidagi lavhalarning 62% i qo‘pol qabul qilingan, shaxssiz majhul uslub esa 81% holatda aniq va rasmiy topilgan; istisno holatlarda dekanatga yozma murojaat qilinib, uzog‘i bilan 5 ish kunida javob qaytariladi",
+      "Shaxssiz majhul uslub 62% foydalanuvchiga tushunarsiz tuyulgan; mehmon uyda cheklovsiz muddat qolinadi",
+      "Anketada faqat 15 nafar talaba qatnashgan; istisno holatda ariza beruvchilar senatga shaxsan kiradi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Serkan bey «emir kipiyle yazılan tabelaların yüzde altmış ikisi sert algılanmış; buna karşılık kişisiz edilgen üslupla yazılan maddeler yüzde seksen bir oranında açık ve kurumsal bulunmuş» hamda «istisnai durumlarda dekanlığa yazılı olarak başvurulur ve başvurulara en geç beş iş günü içinde dönülür» deb aytadi.",
+    "explanationRu": "Серкан-бей сообщает: 62% табличек в императиве показались резкими, а 81% оценил безличный пассив как ясный и официальный; в исключительных случаях подаётся письменное заявление в деканат с ответом до 5 рабочих дней.",
+    "explanations": [
+      "81% buyruq maylini emas, aynan shaxssiz majhul uslubni ma’qullagan; murojaat og‘zaki emas, yozma bo‘ladi.",
+      "To‘g‘ri! 62% / 81% ko‘rsatkichlari hamda dekanatga yozma murojaat va 5 ish kunilik javob muddati to‘liq aniq.",
+      "Foizlar teskari talqin qilingan; mehmon uyda bir martada ko‘pi bilan 15 kun qolinadi.",
+      "So‘rovnomada 450 kishi qatnashgan, 15 esa mehmon uyda qolishning eng ko‘p kunlar sonidir."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Egasiz majhul · Kişisiz Edilgen",
+      "badgeRu": "Бессубъектный пассив · Kişisiz Edilgen",
+      "title": "O‘timsiz fe’llar qanday qilib majhul nisbatga kiradi?",
+      "titleRu": "Как непереходные глаголы образуют безличный пассив?",
+      "turkishText": "gidilir · kalınır · girilir · çıkılır · oturulur · uyunur · yürünür · düşünülür",
+      "pronunciation": "[gi-di-LİR · ka-lı-NIR · gi-ri-LİR · çı-kı-LIR · o-tu-ru-LUR · u-yu-NUR]",
+      "uzExplanation": "Oddiy majhul nisbat o‘timli fe’lda to‘ldiruvchini egaga aylantiradi (`Mektup yazıldı`). Shaxssiz majhulda (`kişisiz edilgen`) esa fe’l o‘timsiz (`git-`, `kal-`, `gir-`, `otur-`, `uyu-`, `yürü-`) bo‘lgani uchun na aniq ega, na vositasiz to‘ldiruvchi bo‘ladi! Fe’l hamisha 3-shaxs birlikda turadi va umumiy qoida, odat yoki jamoat me’yorini ifodalaydi.",
+      "ruExplanation": "В обычном пассиве прямое дополнение становится подлежащим (`Mektup yazıldı`). В безличном пассиве (`kişisiz edilgen`) непереходные глаголы (`git-`, `kal-`, `gir-`, `otur-`, `uyu-`) вообще не имеют подлежащего и всегда стоят в 3-м лице ед. ч., выражая общую норму или обычай."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Morfologiya · -ıl / -ın / -n qoidasi",
+      "badgeRu": "Морфология · Выбор -ıl / -ın / -n",
+      "title": "Shaxssiz majhul qo‘shimchalari va tovush o‘zgarishlari",
+      "titleRu": "Аффиксы безличного пассива и чередования звуков",
+      "turkishText": "kal-ın-mak · al-ın-mak  |  uyu-n-mak · başla-n-mak · yürü-n-mek  |  git-il-mek → gidilmek",
+      "pronunciation": "«l» dan keyin -ın/-in/-un/-ün · unlidan keyin -n · boshqa undoshdan keyin -ıl/-il/-ul/-ül",
+      "uzExplanation": "Uch oltin qoida: 1) Fe’l o‘zagi `l` bilan tugasa `-ın/-in/-un/-ün` qo‘shiladi (`kalınmak`, `bulunmak`, aslo `kalılmak` emas!); 2) Fe’l unli bilan tugasa faqat `-n` qo‘shiladi (`uyunmak`, `yürünmek`, `başlanmak`, `uygulanmak`); 3) Boshqa undoshlarda `-ıl/-il/-ul/-ül` qo‘shiladi (`girilmek`, `çıkılmak`, `bakılmak`, `başvurulmak`), `git-` o‘zagida esa `t → d` yumshashi sodir bo‘ladi (`gidilmek`, `gidilir`).",
+      "ruExplanation": "Три правила: 1) после основы на `l` идёт `-ın/-in/-un/-ün` (`kalınmak`, не `kalılmak`); 2) после гласной — только `-n` (`uyunmak`, `yürünmek`, `başlanmak`); 3) после остальных согласных — `-ıl/-il/-ul/-ül` (`girilmek`, `başvurulmak`), причём в `git-` происходит озвончение `t → d`: `gidilir`."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Kelishik saqlanishi · Rasmiy zamonlar",
+      "badgeRu": "Сохранение падежей · Времена официального стиля",
+      "title": "O‘timsiz fe’l kelishigi saqlanadi: `-a/-e`, `-dan/-den`!",
+      "titleRu": "Управление глагола сохраняется: `-a/-e`, `-dan/-den`!",
+      "turkishText": "Kurallara uyulur. · Haklardan yararlanılır. · Karara varılır. · Mülakata geçilir. · Yasaklanmıştır. · Öngörülmektedir.",
+      "pronunciation": "uy- (-a) → -a uyulur · yararlan- (-dan) → -dan yararlanılır · başvur- (-a) → -a başvurulur",
+      "uzExplanation": "O‘timsiz fe’l majhulga o‘tganda ham o‘z kelishik boshqaruvini saqlaydi: `kurala uymak → kurallara uyulur`, `haktan yararlanmak → haklardan yararlanılır`, `müdürlüğe başvurmak → müdürlüğe başvurulur`, `harcamalardan vazgeçmek → harcamalardan vazgeçildi`. Rasmiy matnlarda umumiy qoida `-ır/-ir` (`uyulur`), amaldagi jarayon `-maktadır` (`uygulanmaktadır`), qat’iy taqiq esa `-mıştır` (`yasaklanmıştır`) bilan beriladi.",
+      "ruExplanation": "При переходе в безличный пассив непереходные глаголы сохраняют своё падежное управление: `kurallara uyulur`, `haklardan yararlanılır`, `müdürlüğe başvurulur`, `harcamalardan vazgeçildi`. Для норм используется `-ır/-ir`, для действующей практики — `-maktadır`, для строгих запретов — `-mıştır`."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Huquq va ma’muriyat · B2 Rasmiy lug‘at",
+      "badgeRu": "Право и регламенты · Лексика B2",
+      "title": "Qonunchilik hujjatlari va rasmiy ko‘makchilar",
+      "titleRu": "Нормативные документы и официальные послелоги",
+      "turkishText": "mevzuat · yönerge · genelge · tebliğ · yürürlüğe girmek · riayet etmek · uyarınca · gereğince · öngörülmek · varsayılmak",
+      "pronunciation": "[mev-zu:-AT · yö-ner-GE · ge-nel-GE · teb-Lİ: · u-ya-RIN-ca · ge-re-YİN-ce]",
+      "uzExplanation": "«mevzuat» — amaldagi qonunchilik majmui, «yönerge» — muassasa ichki yo‘riqnomasi, «genelge» — vazirlik yoki yuqori organ sirkulyari, «tebliğ» — rasmiy bildirishnoma. Qonun moddasiga tayanishda «... maddesi uyarınca» (moddasiga muvofiq) va «sözleşme gereğince» (shartnoma talabiga binoan) ishlatiladi; «yürürlüğe girmek» esa qonun/qarorning kuchga kirishidir.",
+      "ruExplanation": "«mevzuat» — нормативно-правовая база, «yönerge» — внутренняя инструкция, «genelge» — циркуляр, «tebliğ» — официальное уведомление/коммюнике. Ссылки на нормы оформляются через «uyarınca» и «gereğince», а «yürürlüğe girmek» означает «вступать в силу»."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Muhim grammatik farq",
+      "badgeRu": "Узбекский ↔ Турецкий · Важное грамматическое различие",
+      "title": "Shaxssiz majhulda «tarafından» ishlatilmaydi, kelishik o‘zgarmaydi!",
+      "titleRu": "В безличном пассиве «tarafından» обычно не ставится, а падеж не меняется!",
+      "turkishText": "Laboratuvara kartla girilir.  |  Sınav kurallarına eksiksiz uyulur.  |  Bu gürültüde rahat uyunmaz.",
+      "pronunciation": "«kuralları uyulur» (❌) → «kurallarına uyulur» (✅)  |  «kalılır» (❌) → «kalınır» (✅)",
+      "uzExplanation": "O‘zbek tilida ham «boriladi, qolinadi, murojaat qilinadi» shaxssiz majhul bor, biroq turkchaga o‘tganda uchta tipik xato uchraydi: 1) `kal-` o‘zagini o‘zbekchadagi «qolin-» ga qaramay `kalılır` deb noto‘g‘ri yasash (to‘g‘risi: `kalınır`); 2) `git-` da `t→d` yumshashini unutish (`gitilir` ❌ → `gidilir` ✅); 3) `uymak` yoki `bakmak` fe’llarining `-a/-e` kelishigini tushumga almashtirib qo‘yish (`kuralları uyulur` ❌ → `kurallara uyulur` ✅).",
+      "ruExplanation": "Три частые ошибки при переносе: 1) форма `kalılır` вместо `kalınır` (после `l` нужен `-ın`); 2) отсутствие озвончения `t→d` в `git-` (`gitilir` ❌ → `gidilir` ✅); 3) замена дательного падежа на винительный (`kuralları uyulur` ❌ → `kurallara uyulur` ✅).",
+      "wrongUzbekTransfer": "Yeni yönergeye göre arşive kartla gitilir, bütün kuralları uyulur ve misafirhanede on beş günden fazla kalılmaz. (❌)",
+      "naturalTurkish": "Yeni yönerge uyarınca arşive kartla gidilir, bütün kurallara uyulur ve misafirhanede on beş günden fazla kalınmaz."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Huquqiy tuzoq!",
+      "badgeRu": "Ложный друг · Юридическая ловушка!",
+      "title": "«tebliğ» ≠ tablig‘/targ‘ibot! «arz etmek» ≠ arz qilmoq (shikoyat)!",
+      "titleRu": "«tebliğ» — официальное уведомление, а НЕ пропаганда; «arz etmek» — почтительно докладывать, а НЕ жаловаться!",
+      "turkishText": "resmî tebliğ  |  Saygılarımla arz ederim.  |  şikâyet etmek",
+      "pronunciation": "[teb-Lİ: = rasmiy xabarnoma · ARZ et-mek = kamtarona taqdim etmoq]",
+      "uzExplanation": "O‘zbek tilida «tablig‘» diniy yoki mafkuraviy targ‘ibot ma’nosida keladi; turk huquqiy va akademik tilida esa «tebliğ» — davlat organi chiqargan rasmiy bildirishnoma yoki ilmiy konferensiya ma’ruzasidir! Xuddi shunday, o‘zbekcha «arz qilmoq» = shikoyat qilmoq (`şikâyet etmek`), lekin turkcha rasmiy arizalar oxiridagi «Bilgilerinize arz ederim» iborasi yuqori idoraga kamtarona ma’lum qilish/taqdim etish demakdir.",
+      "ruExplanation": "В узбекском «tablig‘» означает проповедь/пропаганду, а в турецком официальном стиле «tebliğ» — это нормативное уведомление, коммюнике или научный доклад. А «arz etmek» в турецких документах означает «почтительно представлять на рассмотрение», а не «жаловаться» (узб. arz qilmoq = тур. «şikâyet etmek»).",
+      "wrongUzbekTransfer": "Komşumun gürültüsü hakkında müdürlüğe arz ettim; bana propaganda tebliği gönderdiler. (❌)",
+      "naturalTurkish": "Gürültü sorunu hakkında yönetime şikâyette bulundum; konuya ilişkin resmî tebliğ elektronik sistem üzerinden iletildi."
+    }
+  ],
+  "grammarLab": {
+    "title": "Shaxssiz majhul zanjiri (`l` undoshidan keyin `-ın` va inkor): kal → kalın → kalınma → kalınmaz",
+    "titleRu": "Цепочка безличного пассива (после `l` → `-ın` и отрицание): kal → kalın → kalınma → kalınmaz",
+    "root": "kal",
+    "rootMeaningUz": "qolmoq, tunamoq",
+    "rootMeaningRu": "оставаться, проживать",
+    "harmonyType": "4-way",
+    "chain": [
+      {
+        "suffix": "-ın",
+        "surfaceForm": "kalın",
+        "triggerVowel": "a (kalın, düz) + l undoshi → -ın",
+        "ruleNoteUz": "O‘zak «l» undoshi bilan tugagani uchun majhul qo‘shimcha «-ıl» emas, qalin unli uyg‘unligida «-ın» bo‘lib qo‘shiladi.",
+        "ruleNoteRu": "Поскольку основа оканчивается на «l», пассивный аффикс принимает форму «-ın» (а не «-ıl»).",
+        "meaningUz": "qolinmoq (shaxssiz majhul o‘zak)",
+        "meaningRu": "оставаться (безлично-пассивная основа)"
+      },
+      {
+        "suffix": "-ma",
+        "surfaceForm": "kalınma",
+        "triggerVowel": "ı (kalın) → -ma",
+        "ruleNoteUz": "Qalin unlidan keyin inkor qo‘shimchasi «-ma» shaklida ulanadi.",
+        "ruleNoteRu": "После твёрдой гласной добавляется отрицательный аффикс «-ma».",
+        "meaningUz": "qolinmaslik",
+        "meaningRu": "не оставаться (отрицательная основа)"
+      },
+      {
+        "suffix": "-z",
+        "surfaceForm": "kalınmaz",
+        "triggerVowel": "a (keng zamon 3-shaxs inkor)",
+        "ruleNoteUz": "Keng zamon 3-shaxs birlik inkorida «-ma» dan keyin «-z» kelib umumiy qoida/taqiqni bildiradi.",
+        "ruleNoteRu": "В 3-м лице ед. ч. отрицательного широкого времени «-z» выражает общее правило или запрет.",
+        "meaningUz": "qolinmaydi / qolish mumkin emas",
+        "meaningRu": "не остаются / оставаться нельзя"
+      }
+    ],
+    "challengePromptUz": "«Tarixiy yarimorolga ertalabki soatlarda tramvay bilan qulayroq boriladi» gapida «gitmek» fe’lining to‘g‘ri shaxssiz majhul keng zamon shaklini tanlang:",
+    "challengePromptRu": "Выберите верную форму безличного пассива широкого времени от «gitmek» для фразы «На исторический полуостров утром удобнее добираться на трамвае»:",
+    "challengeStem": "Tarihî yarımadaya sabah saatlerinde tramvayla çok daha rahat ___ (git + edilgen + geniş zaman)",
+    "challengeOptions": [
+      "gitilir",
+      "gidilir",
+      "gidinir",
+      "gidilinir"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "«git-» fe’li unli bilan boshlanuvchi «-il» majhul qo‘shimchasini olganda «t → d» yumshashi yuz beradi («gidil-»), so‘ng keng zamon «-ir» qo‘shiladi: «gidilir».",
+    "explanationRu": "При присоединении пассивного «-il» в корне «git-» происходит озвончение «t → d» («gidil-»), затем добавляется широкое время «-ir»: «gidilir»."
+  },
+  "speaking": {
+    "scenario": "Universitet yoki idora tashrif buyuruvchilariga rasmiy foydalanish qoidalari va murojaat tartibini xolis uslubda tushuntirish",
+    "scenarioRu": "Объяснение официальных правил пользования и порядка обращений посетителям университета или ведомства в нейтральном стиле",
+    "targetPhrase": "Yönetmelik uyarınca araştırma arşivine yalnızca randevu ve kimlik kartı okutularak girilir; elektronik ortamda iletilen başvurulara ise en geç beş iş günü içinde yazılı olarak dönülür.",
+    "pronunciationGuide": "[yö-net-me-LİK u-ya-RIN-ca a-raş-tır-MA ar-şi-vi-ne YAL-nız-ca ran-de-VU ve kim-LİK kar-tı o-ku-tu-LA-rak gi-ri-LİR · e-lek-tro-NİK or-tam-da i-le-ti-LEN BAŞ-vu-ru-la-ra i-se en GEÇ beş İŞ gü-nü i-çin-de ya-zı-LI o-LA-rak dö-nü-LÜR]",
+    "meaningUz": "Nizomga muvofiq tadqiqot arxiviga faqat oldindan navbat va guvohnoma kartasini o‘qitib kiriladi; elektron shaklda yuborilgan arizalarga esa uzog‘i bilan besh ish kuni ichida yozma javob qaytariladi.",
+    "meaningRu": "Согласно регламенту, в исследовательский архив проходят только по предварительной записи и при сканировании удостоверения; на заявки, поданные в электронном виде, письменный ответ даётся не позднее пяти рабочих дней.",
+    "roleplayPromptTr": "Yeni yayımlanan yönerge uyarınca kütüphane veri tabanlarından nasıl yararlanılır ve mazeret dilekçeleri için hangi birime başvurulur?",
+    "roleplayPromptUz": "Yangi e’lon qilingan yo‘riqnomaga muvofiq kutubxona ma’lumotlar bazalaridan qanday foydalaniladi va uzrli ariza uchun qaysi bo‘limga murojaat qilinadi?",
+    "roleplayPromptRu": "Согласно новому регламенту, как пользуются базами данных библиотеки и в какое подразделение обращаются с заявлением по уважительной причине?",
+    "modelReplies": [
+      "Yönerge gereğince tüm dijital veri tabanlarından öğrenci kimliğiyle kampüs içinden ve uzaktan ücretsiz yararlanılır; ne var ki arşiv okuma salonuna yalnızca güvenlik kartıyla girilir.",
+      "Mazeret durumunda itiraz süresi dolmadan ilgili fakülte sekreterliğine yazılı olarak başvurulur; tüm belgeler eksiksiz teslim edildiği takdirde kurul değerlendirmesinin ardından üç iş günü içinde nihai karara varılır."
+    ],
+    "tipsUz": [
+      "«girilir», «çıkılır», «kalınır», «başvurulur», «dönülür» kabi shaxssiz majhul keng zamon shakllarida urg‘u odatda oxirgi bo‘g‘inga (`-LİR/-NIR/-LÜR`) tushadi — xotirjam va rasmiy ohangda ayting.",
+      "Ko‘makchilarni qisqa ritmik birlik sifatida o‘qing: «Yönetmelik uyarınca //», «Gizlilik sözleşmesi gereğince //» — bu nutqingizga haqiqiy huquqiy-akademik ravonlik beradi."
+    ],
+    "tipsRu": [
+      "В формах безличного пассива широкого времени («girilir», «kalınır», «başvurulur», «dönülür») ударение падает на последний слог — произносите их ровно и спокойно.",
+      "Выделяйте официальные связки лёгкой интонационной паузой: «Yönetmelik uyarınca //», «Gizlilik sözleşmesi gereğince //»."
+    ]
+  },
+  "reading": {
+    "title": "Kamusal Alanlarda Resmî Üslup ve Kişisiz Edilgen Kullanımı: Hukuki İletişim Raporu",
+    "titleRu": "Официально-деловой стиль и безличный пассив в общественных пространствах: отчёт по юридической коммуникации",
+    "passageTr": "Kamusal kurumların vatandaşlarla, öğrencilerle ve ziyaretçilerle kurduğu yazılı iletişimde seçilen dil bilgisi yapısı, kuralın ne ölçüde benimsendiğini doğrudan etkiler. Türkiye'deki belediyeler, devlet hastaneleri, müzeler ve üniversiteler tarafından yayımlanan altmış farklı kullanım yönergesi ve genelge üzerinde gerçekleştirilen 2026 hukuki iletişim incelemesi, resmî metinlerde kişisiz edilgen çatının yalnızca üslup tercihi değil aynı zamanda hukuki nesnelliğin temel aracı olduğunu ortaya koymaktadır. Emir kipiyle kurulan «Buradan girmeyiniz» veya «Belgeleri zamanında teslim ediniz» gibi cümleler muhataba doğrudan şahsi bir uyarı yöneltirken, «Araştırma laboratuvarına yalnızca görevli kartıyla girilir» ya da «İtiraz süresi dolmadan ilçe müdürlüğüne şahsen başvurulur» ifadeleri kuralı kişiden bağımsız, herkes için eşit bir kurumsal ilkeye dönüştürür.\n\nRaporda paylaşılan istatistik grafiği, incelenen altmış mevzuat metnindeki usul maddelerinin yüzde yetmiş sekizinde geniş zamanlı kişisiz edilgen yapıların (gidilir, kalınır, oturulur, uyulur, yararlanılır) tercih edildiğini göstermektedir. Buna karşılık hâlihazırda süregelen kurumsal uygulamalar yüzde on dört oranında «-maktadır/-mektedir» yapısıyla («kurum içi veri güvenliği yönergesi tüm şubelerde uygulanmaktadır», «yeni yatırımlar öngörülmektedir») aktarılmakta; kesin yasaklar ve bildirimler ise yüzde sekiz oranında «-mıştır/-miştir» ekiyle («yüksek sesle konuşulması kesinlikle yasaklanmıştır», «raporun üçüncü bölümünde değinilmiştir») vurgulanmaktadır. Ne var ki bazı eski kurum tabelalarında aktif ve edilgen kiplerin aynı paragrafta tutarsız biçimde karıştırıldığına da sıkça rastlanmaktadır.\n\nİncelemenin ikinci aşamasında, farklı yaş gruplarından bin iki yüz katılımcıyla yapılan anlama testleri dikkat çekici sonuçlar vermiştir. Çelişkili ifadelerin ayıklanıp kuralların «uyarınca», «gereğince» ve «-dığı takdirde» kalıplarıyla düzenli bir kişisiz edilgen yapıya kavuşturulduğu pilot metinlerde, kuralları doğru anlama oranı yüzde elli dörtten yüzde seksen altıya yükselmiştir. Oysaki geçmişte bazı idareciler edilgen cümlelerin metni gereğinden fazla ağırlaştırdığını ileri sürmekteydi. Her ne kadar uzun ve karmaşık tamlamalar okunurluğu azaltabilse de sade sözcüklerle kurulan kişisiz edilgen maddelere herkesin daha kolay riayet ettiği saptanmıştır.\n\nSonuç olarak, yürürlüğe giren her yeni tebliğ ve yönergede kurala uyulması, itiraz yollarına nasıl başvurulacağı ve belirtilen sürede yanıt verilmediği takdirde neyin varsayılacağı açıkça belirtilmelidir. Tutarlı bir resmî üslup benimsendiği ölçüde hem gereksiz yorum farklarından kaçınılır hem de güvenilir ve sürdürülebilir bir kamusal düzene ulaşılır.",
+    "question": {
+      "id": "q_tr_b2_08_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "2026-yilgi huquqiy muloqot hisobotidagi statistika grafigiga ko‘ra tekshirilgan 60 ta me’yoriy hujjatda qaysi grammatik shakl qanday maqsadda eng ko‘p ishlatilgan?",
+      "textRu": "Согласно статистическому графику отчёта 2026 года, какая грамматическая форма и для какой цели используется чаще всего в 60 изученных регламентах?",
+      "options": [
+        "Keng zamondagi shaxssiz majhul shakllar (78%) — umumiy tartib-qoida moddalari uchun",
+        "«-mıştır/-miştir» shakli (78%) — kundalik tavsiyalar uchun",
+        "«-maktadır/-mektedir» shakli (86%) — faqat qat’iy taqiqlar uchun",
+        "Buyruq mayli shakllari (54%) — hukumat qarorlarining barcha moddalari uchun"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ikkinchi xatboshida «incelenen altmış mevzuat metnindeki usul maddelerinin yüzde yetmiş sekizinde geniş zamanlı kişisiz edilgen yapıların (gidilir, kalınır, oturulur, uyulur, yararlanılır) tercih edildiğini» deyilgan.",
+      "explanationRu": "Во втором абзаце указано, что в 78% процессуальных статей 60 изученных документов применяются формы безличного пассива широкого времени (gidilir, kalınır, uyulur и др.).",
+      "explanations": [
+        "To‘g‘ri! 78% keng zamon shaxssiz majhul, 14% `-maktadır/-mektedir`, 8% esa `-mıştır/-miştir` ekani aniq ko‘rsatilgan.",
+        "«-mıştır/-miştir» 78% emas, 8% bo‘lib, qat’iy taqiq va bildirishlar uchun qo‘llanadi.",
+        "86% bu `-maktadır` ulushi emas, pilot matnlarda tushunish darajasi ko‘tarilgan ko‘rsatkichdir; `-maktadır` ulushi 14%.",
+        "54% — tuzatishdan oldingi tushunish darajasi, buyruq mayli ulushi emas."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_b2_08_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "1200 nafar ishtirokchi bilan o‘tkazilgan ikkinchi bosqich sinovida qanday o‘zgarish qayd etilgan?",
+        "textRu": "Какое изменение зафиксировано на втором этапе исследования с участием 1200 респондентов?",
+        "options": [
+          "Shaxssiz majhul matnlar o‘quvchilar uchun haddan tashqari og‘ir bo‘lib, tushunish 54% gacha tushib ketgan",
+          "Ziddiyatli iboralar tozalanib, izchil shaxssiz majhul va rasmiy bog‘lamalar qo‘llanganda qoidalarni to‘g‘ri tushunish 54% dan 86% ga ko‘tarilgan",
+          "Ishtirokchilarning 86% i faqat og‘zaki ko‘rsatmalarni yoqlab chiqqan",
+          "Qisqa buyruq lavhalari qo‘llanganda barcha talqin farqlari butunlay barham topgan"
+        ],
+        "correctIndex": 1,
+        "explanation": "Uchinchi xatboshida «pilot metinlerde, kuralları doğru anlama oranı yüzde elli dörtten yüzde seksen altıya yükselmiştir» deyilgan.",
+        "explanationRu": "В третьем абзаце отмечено, что после устранения противоречий и перехода на ясный безличный пассив понимание правил выросло с 54% до 86%.",
+        "explanations": [
+          "Aksincha, bu avvalgi ayrim rahbarlarning xato taxmini edi («oysaki geçmişte bazı idareciler... ileri sürmekteydi»).",
+          "To‘g‘ri! Pilot matnlarda tushunish darajasi 54% dan 86% ga ko‘tarilgani aniq qayd etilgan.",
+          "Matnda og‘zaki ko‘rsatmalar afzal ko‘rilgani haqida gap yo‘q.",
+          "Matn qisqa buyruqlarni emas, sodda so‘zli izchil shaxssiz majhul uslubni samarali deb topgan."
+        ]
+      },
+      {
+        "id": "q_tr_b2_08_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Birinchi xatboshiga ko‘ra shaxssiz majhul nisbatning buyruq maylidan asosiy pragmatik ustunligi nimada?",
+        "textRu": "В чём, согласно первому абзацу, заключается главное прагматическое преимущество безличного пассива перед повелительным наклонением?",
+        "options": [
+          "U qoidani shaxsiy ogohlantirishdan xoli qilib, hamma uchun teng bo‘lgan betaraf institutsional tamoyilga aylantiradi",
+          "U matndagi barcha kelishik qo‘shimchalarini qisqartirib, gaplarni ikki so‘zgacha qisqartiradi",
+          "U faqat oliy sud qarorlarida ishlatilib, universitet va muzeylarda qo‘llanilmaydi",
+          "U qoidabuzarlarga jarima solmaslik imkonini beradi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Birinchi xatboshida buyruq mayli «muhataba doğrudan şahsi bir uyarı yöneltirken», shaxssiz majhul esa «kuralı kişiden bağımsız, herkes için eşit bir kurumsal ilkeye dönüştürür» deyiladi.",
+        "explanationRu": "В первом абзаце объясняется, что императив звучит как личное замечание адресату, тогда как безличный пассив превращает норму в нейтральный, равный для всех институциональный принцип.",
+        "explanations": [
+          "To‘g‘ri! Shaxssiz majhul qoidani shaxsga bog‘liq bo‘lmagan, barchaga teng rasmiy tamoyil sifatida ifodalaydi.",
+          "Shaxssiz majhul kelishiklarni qisqartirmaydi, aksincha fe’lning kelishik boshqaruvini saqlaydi.",
+          "Matnda aynan hokimiyatlar, shifoxonalar, muzeylar va universitetlarda keng qo‘llanilishi ko‘rsatilgan.",
+          "Matnda jarima solmaslik haqida hech qanday da’vo yo‘q."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_b2_08_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "medium",
+      "text": "So‘zlarni rasmiy uslub va shaxssiz majhul nisbat tartibida joylashtiring («Nizomga muvofiq tadqiqot laboratoriyasiga faqat xavfsizlik kartasini o‘qitib kiriladi»):",
+      "textRu": "Расставьте слова в верном порядке официального безлично-пассивного предложения («Согласно регламенту, в исследовательскую лабораторию входят только при сканировании карты безопасности»):",
+      "orderedTokens": [
+        "Yönetmelik",
+        "uyarınca",
+        "araştırma",
+        "laboratuvarına",
+        "yalnızca",
+        "güvenlik",
+        "kartı",
+        "okutularak",
+        "girilir"
+      ],
+      "acceptedAnswers": [
+        "Yönetmelik uyarınca araştırma laboratuvarına yalnızca güvenlik kartı okutularak girilir",
+        "Yönetmelik uyarınca araştırma laboratuvarına yalnızca güvenlik kartı okutularak girilir."
+      ],
+      "explanation": "Rasmiy asos («Yönetmelik uyarınca») + jo‘nalish kelishigidagi makon («araştırma laboratuvarına») + usul holi («yalnızca güvenlik kartı okutularak») + shaxssiz majhul kesim («girilir»).",
+      "explanationRu": "Нормативная ссылка («Yönetmelik uyarınca») + место в дательном падеже («araştırma laboratuvarına») + образ действия («yalnızca güvenlik kartı okutularak») + безличный пассив («girilir»).",
+      "wrongFeedback": "Gapni «Yönetmelik uyarınca» bilan boshlab, «araştırma laboratuvarına yalnızca güvenlik kartı okutularak» qismidan keyin «girilir» kesimini qo‘ying.",
+      "wrongFeedbackRu": "Начните с «Yönetmelik uyarınca», далее поставьте «araştırma laboratuvarına yalnızca güvenlik kartı okutularak» и завершите сказуемым «girilir»."
+    },
+    "freePrompt": {
+      "id": "q_tr_b2_08_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 150,
+      "text": "Universitet tadqiqot markazi yoki milliy kutubxona uchun kamida 150 so‘zlik rasmiy «Foydalanish yo‘riqnomasi» (`Kullanım Yönergesi`) yozing. Matnda buyruq maylidan mutlaqo foydalanmasdan, kamida 6 ta shaxssiz majhul fe’lni (`girilir`, `çıkılır`, `oturulur`, `kalınmaz`, `uyulur`, `yararlanılır`, `başvurulur`, `dönülür`, `varsayılır`, `yasaklanmıştır`, `öngörülmektedir`), rasmiy ko‘makchilarni (`uyarınca`, `gereğince`), `mevzuat / yönerge / riayet etmek / yürürlüğe girmek` atamalarini hamda B2 bog‘lovchilarini (`ne var ki`, `buna karşılık`, `-dığı takdirde`, `oysaki`) ishlating.",
+      "textRu": "Напишите официальный регламент пользования («Kullanım Yönergesi») для университетского исследовательского центра или национальной библиотеки объёмом не менее 150 слов на турецком языке. Полностью исключите повелительное наклонение; используйте минимум 6 безлично-пассивных глаголов, официальные послелоги (`uyarınca`, `gereğince`), юридическую лексику (`mevzuat`, `yönerge`, `riayet etmek`, `yürürlüğe girmek`) и союзы B2 (`ne var ki`, `buna karşılık`, `-dığı takdirde`, `oysaki`).",
+      "contextSnippet": "Yordamchi qoliplar: Bu yönerge, yürürlükteki mevzuat uyarınca ... | Okuma salonuna yalnızca ... girilir ... | Ne var ki istisnai durumlarda ... başvurulur ... | Belirtilen kurallara riayet edilmediği takdirde ...",
+      "sampleResponse": "Üniversitemiz Merkez Araştırma Kütüphanesi Kullanım Yönergesi, yürürlükteki yükseköğretim mevzuatı uyarınca gelecek ayın başında yürürlüğe girecektir. Bu düzenleme gereğince ana binaya ve nadir eserler arşivine yalnızca geçerli öğrenci veya araştırmacı kimlik kartı okutularak girilir; acil durum anlarında ise asansör kullanılmadan yangın merdivenlerinden hızla dışarı çıkılır. Okuma salonlarında sessizlik kurallarına eksiksiz uyulur, çalışma masalarında davet ya da rezervasyon sırasına göre oturulur ve fotoğraf çekilmesi kesinlikle yasaklanmıştır. Kayıtlı üyeler için dijital veri tabanlarından ve süreli yayınlardan geçerli kimlik kartıyla yıl boyunca ücretsiz yararlanılır. Ne var ki misafir araştırmacılar için özel çalışma odalarında bir seferde en fazla on beş gün kalınır; oysaki uzun süreli proje yürüten akademisyenler ek süre talebinde bulunabilir. Buna karşılık ek süre ve özel kaynak talepleri için en geç üç iş günü öncesinden kütüphane müdürlüğüne elektronik sistem üzerinden başvurulur ve iletilen başvurulara beş iş günü içinde yazılı olarak dönülür. Kurum içi gizlilik ilkelerine riayet edilmediği ve uyarıya rağmen ihlal sürdürüldüğü takdirde üyelik erişiminin geçici olarak askıya alınacağı öngörülmektedir. Belirtilen sürede itiraz edilmezse komisyon kararının kesinleştiği varsayılır; böylece sağlıklı ve sürdürülebilir bir kamusal çalışma düzenine ulaşılır.",
+      "rubricCriteria": [
+        {
+          "id": "b2_08_w_c1",
+          "labelUz": "Matn kamida 150 ta tabiiy turkcha so‘zdan iborat va to‘liq betaraf rasmiy yo‘riqnoma (`resmî üslup`) da yozilgan (buyruq mayli yo‘q)",
+          "labelRu": "Текст содержит не менее 150 естественных турецких слов и полностью выдержан в нейтральном официальном стиле без императива"
+        },
+        {
+          "id": "b2_08_w_c2",
+          "labelUz": "Kamida 6 ta shaxssiz majhul nisbat fe’li (`girilir`, `çıkılır`, `uyulur`, `kalınır`, `başvurulur`, `dönülür` va b.) kelishik boshqaruvi bilan to‘g‘ri qo‘llangan",
+          "labelRu": "Минимум 6 форм безличного пассива применены с сохранением верного падежного управления"
+        },
+        {
+          "id": "b2_08_w_c3",
+          "labelUz": "Huquqiy-rasmiy atamalar (`mevzuat`, `yönerge`, `uyarınca`, `gereğince`, `riayet etmek`, `yürürlüğe girmek`) aniq kontekstda ishlatilgan",
+          "labelRu": "Официально-правовые термины (`mevzuat`, `yönerge`, `uyarınca`, `gereğince`, `riayet etmek`, `yürürlüğe girmek`) употреблены точно"
+        },
+        {
+          "id": "b2_08_w_c4",
+          "labelUz": "B2 bog‘lovchilari (`ne var ki`, `buna karşılık`, `oysaki`, `-dığı takdirde`) va rasmiy zamonlar (`-ır`, `-mıştır`, `-maktadır`) izchil uyg‘unlashgan",
+          "labelRu": "Союзы B2 (`ne var ki`, `buna karşılık`, `oysaki`, `-dığı takdirde`) и официальные времена (`-ır`, `-mıştır`, `-maktadır`) согласованы"
+        }
+      ],
+      "explanation": "Namunaviy yo‘riqnoma 170+ so‘zdan iborat bo‘lib, o‘ndan ortiq shaxssiz majhul fe’lini, aniq kelishik boshqaruvini va B2 rasmiy hujjat uslubining barcha unsurlarini mukammal birlashtiradi.",
+      "explanationRu": "Образец регламента объёмом свыше 170 слов объединяет более десяти безлично-пассивных глаголов, точное падежное управление и все ключевые элементы официального стиля B2."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_b2_08_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek talaba «Yangi sirkulyarga muvofiq arxivga tramvay bilan boriladi, sukunat qoidalariga rioya qilinadi va mehmon uyda o‘n besh kundan ortiq qolinmaydi» gapida uchta shaxssiz majhul va kelishik xatosiga yo‘l qo‘ydi. To‘g‘ri turkcha gapni tanlang:",
+      "textRu": "Ученик допустил три ошибки в безличном пассиве и падежном управлении во фразе «Согласно новому циркуляру, в архив добираются на трамвае, соблюдают правила тишины, а в гостевом доме не остаются более пятнадцати дней». Выберите верный вариант:",
+      "sentenceWithError": "Yeni genelge uyarınca arşive tramvayla gitilir, sessizlik kuralları uyulur ve misafirhanede on beş günden fazla kalılmaz.",
+      "options": [
+        "Yeni genelge uyarınca arşive tramvayla gidilir, sessizlik kurallarına uyulur ve misafirhanede on beş günden fazla kalınmaz.",
+        "Yeni genelge uyarınca arşive tramvayla gitilir, sessizlik kurallarına uyulur ve misafirhanede on beş günden fazla kalılmaz.",
+        "Yeni genelge uyarınca arşivi tramvayla gidilir, sessizlik kuralları uyunur ve misafirhanede on beş günden fazla kalınmaz.",
+        "Yeni genelge uyarınca arşive tramvayla gidilinir, sessizlik kurallarından uyulur ve misafirhanede on beş günden fazla kalınmaz."
+      ],
+      "correctIndex": 0,
+      "explanation": "1) «git-» + «-il» → `t→d` yumshashi bilan «gidilir»; 2) «uymak» `-a/-e` kelishigini boshqaradi → «kurallarına uyulur»; 3) «kal-» o‘zagi `l` bilan tugagani uchun majhul `-ın` oladi → «kalınmaz».",
+      "explanationRu": "1) «git-» + «-il» → озвончение «gidilir»; 2) «uymak» управляет дательным падежом → «kurallarına uyulur»; 3) после «l» идёт «-ın» → «kalınmaz».",
+      "explanations": [
+        "To‘g‘ri! «gidilir», «kurallarına uyulur» va «kalınmaz» uchala grammatik qoidaga ham to‘liq javob beradi.",
+        "«gitilir» (yumshash yo‘q) va «kalılmaz» (`l` dan keyin `-ıl` xatosi) tuzatilmagan.",
+        "«arşivi» (jo‘nalish `-e` kerak) va «kuralları uyunur» (ham kelishik, ham majhul qo‘shimchasi xato).",
+        "«gidilinir» ortiqcha ikki majhul qo‘shimchasi, «kurallarından» esa noto‘g‘ri kelishik."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_b2_08_001",
+      "lemma": "gidilmek",
+      "pos": "fiil",
+      "uz": "borilmoq (shaxssiz majhul: gidilir)",
+      "ru": "ехать, ходить (безличный пассив: ходят / едут)",
+      "exampleTr": "Şehir dışındaki botanik bahçesine hafta sonları belediye otobüsüyle doğrudan gidilir.",
+      "exampleUz": "Shahar tashqarisidagi botanika bog‘iga dam olish kunlari shahar avtobusi bilan to‘g‘ridan-to‘g‘ri boriladi.",
+      "exampleRu": "В загородный ботанический сад по выходным добираются напрямую на муниципальном автобусе.",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_08_002",
+      "lemma": "kalınmak",
+      "pos": "fiil",
+      "uz": "qolinmoq, tunalmoq (shaxssiz majhul: kalınır)",
+      "ru": "оставаться, проживать (безличный пассив)",
+      "exampleTr": "Yönetmelik gereği misafirhanede bir seferde en fazla on beş gün kalınır.",
+      "exampleUz": "Nizom talabiga ko‘ra mehmon uyda bir martada ko‘pi bilan o‘n besh kun qolinadi.",
+      "exampleRu": "Согласно регламенту, в ведомственной гостинице за один раз можно оставаться не более пятнадцати дней.",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_08_003",
+      "lemma": "düşünülmek",
+      "pos": "fiil",
+      "uz": "o‘ylanmoq, hisoblanmoq (düşünülür)",
+      "ru": "считаться, полагать (безличный пассив)",
+      "exampleTr": "Yeni ulaşım hattının açılmasıyla şehir içi trafiğin önemli ölçüde rahatlayacağı düşünülür.",
+      "exampleUz": "Yangi transport yo‘nalishi ochilishi bilan shahar ichidagi tirbandlik sezilarli darajada yengillashadi deb hisoblanadi.",
+      "exampleRu": "Полагают, что с открытием новой транспортной линии городское движение заметно разгрузится.",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_08_004",
+      "lemma": "girilmek",
+      "pos": "fiil",
+      "uz": "kirilmoq (shaxssiz majhul: girilir)",
+      "ru": "входить, допускаться (безличный пассив)",
+      "exampleTr": "Steril üretim alanına yalnızca koruyucu önlük giyilip bone takılarak girilir.",
+      "exampleUz": "Steril ishlab chiqarish hududiga faqat himoya xalati kiyilib, qalpoqcha taqilgan holda kiriladi.",
+      "exampleRu": "В стерильную производственную зону входят только в защитном халате и шапочке.",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_08_005",
+      "lemma": "çıkılmak",
+      "pos": "fiil",
+      "uz": "chiqilmoq (shaxssiz majhul: çıkılır)",
+      "ru": "выходить, подниматься (безличный пассив)",
+      "exampleTr": "Acil durum anında asansör kullanılmadan yangın merdivenlerinden hızla dışarı çıkılır.",
+      "exampleUz": "Favqulodda vaziyatda liftdan foydalanmasdan yong‘in zinapoyalari orqali tezda tashqariga chiqiladi.",
+      "exampleRu": "В экстренной ситуации следует быстро выходить наружу по пожарной лестнице, не пользуясь лифтом.",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_08_006",
+      "lemma": "oturulmak",
+      "pos": "fiil",
+      "uz": "o‘tirilmoq, istiqomat qilinmoq (oturulur)",
+      "ru": "сидеть, проживать (безличный пассив)",
+      "exampleTr": "Protokol kurallarına göre resmî törenlerde davet kartında belirtilen sıraya göre oturulur.",
+      "exampleUz": "Protokol qoidalariga ko‘ra rasmiy marosimlarda taklifnomada ko‘rsatilgan tartib bo‘yicha o‘tiriladi.",
+      "exampleRu": "Согласно правилам протокола, на официальных церемониях рассадка производится в порядке, указанном в приглашении.",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_08_007",
+      "lemma": "uyunmak",
+      "pos": "fiil",
+      "uz": "uxlanmoq (shaxssiz majhul: uyunur)",
+      "ru": "спать (безличный пассив)",
+      "exampleTr": "Bu kadar yoğun şehir gürültüsünün ortasında camlar kapalı olmadan rahat uyunmaz.",
+      "exampleUz": "Bunchalik kuchli shahar shovqini ichida derazalarni yopmasdan xotirjam uxlab bo‘lmaydi.",
+      "exampleRu": "Посреди такого сильного городского шума невозможно спокойно спать с открытыми окнами.",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_08_008",
+      "lemma": "bakılmak",
+      "pos": "fiil",
+      "uz": "qaralmoq, inobatga olinmoq (bakılır)",
+      "ru": "смотреть, рассматривать (безличный пассив)",
+      "exampleTr": "Burs başvurularında yalnızca not ortalamasına değil sosyal sorumluluk çalışmalarına da bakılır.",
+      "exampleUz": "Grant arizalarida faqat o‘rtacha bahoga emas, balki ijtimoiy mas’uliyat ishlariga ham qaraladi.",
+      "exampleRu": "При рассмотрении заявок на стипендию обращают внимание не только на средний балл, но и на социальную активность.",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_08_009",
+      "lemma": "varılmak",
+      "pos": "fiil",
+      "uz": "yetib borilmoq, qaror/xulosaga kelinmoq (varılır)",
+      "ru": "приходить к выводу, добираться (безличный пассив)",
+      "exampleTr": "Bütün uzman raporları karşılaştırıldıktan sonra nihai bir değerlendirmeye varılır.",
+      "exampleUz": "Barcha ekspert hisobotlari taqqoslangandan so‘ng yakuniy xulosaga kelinadi.",
+      "exampleRu": "После сопоставления всех экспертных отчётов приходят к окончательной оценке.",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_08_010",
+      "lemma": "geçilmek",
+      "pos": "fiil",
+      "uz": "o‘tilmoq, yangi bosqichga kirilmoq (geçilir)",
+      "ru": "переходить, проходить (безличный пассив)",
+      "exampleTr": "Ön inceleme tamamlandıktan sonra uygun bulunan projelerle saha denetimi aşamasına geçilir.",
+      "exampleUz": "Dastlabki tekshiruv yakunlangach, ma’qul topilgan loyihalar bilan joyida tekshiruv bosqichiga o‘tiladi.",
+      "exampleRu": "После завершения предварительной проверки с одобренными проектами переходят к этапу выездного аудита.",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_08_011",
+      "lemma": "dönülmek",
+      "pos": "fiil",
+      "uz": "qaytilmoq, murojaatga javob berilmoq (dönülür)",
+      "ru": "возвращаться, давать обратную связь (безличный пассив)",
+      "exampleTr": "Çağrı merkezine kayıtlı şikâyet bildirimlerine en geç kırk sekiz saat içinde e-postayla dönülür.",
+      "exampleUz": "Murojaat markazida qayd etilgan shikoyatlarga uzog‘i bilan qirq sakkiz soat ichida elektron pochta orqali javob qaytariladi.",
+      "exampleRu": "На жалобы, зарегистрированные в колл-центре, отвечают по электронной почте не позднее сорока восьми часов.",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_08_012",
+      "lemma": "durulmak",
+      "pos": "fiil",
+      "uz": "to‘xtalmoq, ustida batafsil fikr yuritilmoq (durulur)",
+      "ru": "останавливаться на вопросе, акцентировать внимание",
+      "exampleTr": "Bu yılki sempozyumda özellikle sürdürülebilir tarım politikaları üzerinde önemle duruldu.",
+      "exampleUz": "Bu yilgi simpoziumda ayniqsa barqaror qishloq xo‘jaligi siyosati masalasiga alohida to‘xtalib o‘tildi.",
+      "exampleRu": "На нынешнем симпозиуме особое внимание было уделено политике устойчивого сельского хозяйства.",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_08_013",
+      "lemma": "başlanmak",
+      "pos": "fiil",
+      "uz": "boshlanmoq (shaxssiz: başlanır)",
+      "ru": "начинать, приступать (безличный пассив)",
+      "exampleTr": "Resmî törene saat dokuzda saygı duruşu ve açılış konuşmasıyla başlanır.",
+      "exampleUz": "Rasmiy marosim soat to‘qqizda sukut saqlash va ochilish nutqi bilan boshlanadi.",
+      "exampleRu": "Официальная церемония начинается в девять часов с минуты молчания и вступительной речи.",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_08_014",
+      "lemma": "yürünmek",
+      "pos": "fiil",
+      "uz": "piyoda yurilmoq (shaxssiz majhul: yürünür)",
+      "ru": "идти пешком, ходить (безличный пассив)",
+      "exampleTr": "Tarihî surların çevresindeki dar taş sokaklarda araç trafiği olmadığı için güvenle yürünür.",
+      "exampleUz": "Tarixiy qal’a devorlari atrofidagi tor tosh ko‘chalarda avtomobil qatnovi bo‘lmagani uchun xavfsiz piyoda yuriladi.",
+      "exampleRu": "По узким каменным улочкам вокруг исторических крепостных стен безопасно ходят пешком, так как там нет автомобильного движения.",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_08_015",
+      "lemma": "yararlanılmak",
+      "pos": "fiil",
+      "uz": "foydalanilmoq (shaxssiz majhul: yararlanılır)",
+      "ru": "пользоваться, использовать (безличный пассив)",
+      "exampleTr": "Üniversite kütüphanesindeki dijital veri tabanlarından öğrenci kimliğiyle ücretsiz yararlanılır.",
+      "exampleUz": "Universitet kutubxonasidagi raqamli ma’lumotlar bazalaridan talabalik guvohnomasi bilan bepul foydalaniladi.",
+      "exampleRu": "Цифровыми базами данных университетской библиотеки пользуются бесплатно по студенческому билету.",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_08_016",
+      "lemma": "başvurulmak",
+      "pos": "fiil",
+      "uz": "murojaat qilinmoq (shaxssiz majhul: başvurulur)",
+      "ru": "обращаться, подавать заявление (безличный пассив)",
+      "exampleTr": "Kayıp kimlik belgesinin yenilenmesi için randevu alınarak nüfus müdürlüğüne şahsen başvurulur.",
+      "exampleUz": "Yo‘qolgan shaxsiy guvohnomani yangilash uchun oldindan navbat olinib, aholi ro‘yxatga olish boshqarmasiga shaxsan murojaat qilinadi.",
+      "exampleRu": "Для восстановления утерянного удостоверения личности по предварительной записи обращаются лично в управление записи актов.",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_08_017",
+      "lemma": "uğranmak",
+      "pos": "fiil",
+      "uz": "duchor bo‘linmoq; kirib o‘tilmoq (uğranır)",
+      "ru": "подвергаться; заходить (безличный пассив)",
+      "exampleTr": "Sözleşme şartları dikkatle incelenmezse ciddi maddi kayıplara uğranabilir.",
+      "exampleUz": "Shartnoma bandlari sinchiklab o‘rganilmasa, jiddiy moddiy yo‘qotishlarga duchor bo‘linishi mumkin.",
+      "exampleRu": "Если условия договора не изучить внимательно, можно понести серьёзные материальные потери.",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_08_018",
+      "lemma": "rastlanmak",
+      "pos": "fiil",
+      "uz": "uchramoq, kuzatilmoq (rastlanır)",
+      "ru": "встречаться, наблюдаться (безличный пассив)",
+      "exampleTr": "Akademik metinlerde bu tür kalıplaşmış edilgen ifadelere son derece sık rastlanır.",
+      "exampleUz": "Akademik matnlarda bu turdagi qoliplashgan majhul iboralarga juda tez-tez duch kelinadi.",
+      "exampleRu": "В академических текстах подобные устойчивые пассивные выражения встречаются чрезвычайно часто.",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_08_019",
+      "lemma": "değinilmek",
+      "pos": "fiil",
+      "uz": "to‘xtalib o‘tilmoq, tilga olinmoq (değinilir)",
+      "ru": "затрагиваться, упоминаться (безличный пассив)",
+      "exampleTr": "Raporun üçüncü bölümünde bölgesel enerji iş birliğinin hukuki boyutuna kısaca değinilmiştir.",
+      "exampleUz": "Hisobotning uchinchi bo‘limida mintaqaviy energetika hamkorligining huquqiy jihatiga qisqacha to‘xtalib o‘tilgan.",
+      "exampleRu": "В третьем разделе отчёта кратко затрагивается правовой аспект регионального энергетического сотрудничества.",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_08_020",
+      "lemma": "inanılmak",
+      "pos": "fiil",
+      "uz": "ishonilmoq, e’tiqod qilinmoq (inanılır)",
+      "ru": "считаться, верить (безличный пассив)",
+      "exampleTr": "Halk arasında bu tarihî çeşmenin suyunun şifalı olduğuna inanılır.",
+      "exampleUz": "Xalq orasida ushbu tarixiy buloq suvi shifobaxsh ekaniga ishoniladi.",
+      "exampleRu": "В народе верят, что вода этого исторического источника обладает целебными свойствами.",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_08_021",
+      "lemma": "ulaşılmak",
+      "pos": "fiil",
+      "uz": "erishilmoq, yetib borilmoq (ulaşılır)",
+      "ru": "достигаться, добираться (безличный пассив)",
+      "exampleTr": "Düzenli pratik yapılmadan akıcı konuşma düzeyine kısa sürede ulaşılmaz.",
+      "exampleUz": "Muntazam mashq qilmasdan ravon so‘zlashish darajasiga qisqa muddatda erishib bo‘lmaydi.",
+      "exampleRu": "Без регулярной практики невозможно за короткий срок достичь уровня беглой речи.",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_08_022",
+      "lemma": "uyulmak",
+      "pos": "fiil",
+      "uz": "rioya qilinmoq, amal qilinmoq (uyulur)",
+      "ru": "соблюдаться, выполняться (безличный пассив)",
+      "exampleTr": "Sınav salonunda görevlilerin açıkladığı bütün kurallara eksiksiz uyulur.",
+      "exampleUz": "Imtihon xonasida nazoratchilar e’lon qilgan barcha qoidalarga so‘zsiz rioya qilinadi.",
+      "exampleRu": "В экзаменационном зале неукоснительно соблюдаются все правила, объявленные наблюдателями.",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_08_023",
+      "lemma": "vazgeçilmek",
+      "pos": "fiil",
+      "uz": "voz kechilmoq (vazgeçilir)",
+      "ru": "отказываться (безличный пассив)",
+      "exampleTr": "Maliyet artışı nedeniyle ilk taslaktaki bazı ek harcamalardan vazgeçildi.",
+      "exampleUz": "Xarajatlar oshgani sababli dastlabki loyihadagi ayrim qo‘shimcha sarflardan voz kechildi.",
+      "exampleRu": "Из-за роста издержек от части дополнительных расходов из первоначального проекта отказались.",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_08_024",
+      "lemma": "öngörülmek",
+      "pos": "fiil",
+      "uz": "ko‘zda tutilmoq, rejalashtirilmoq",
+      "ru": "предусматриваться, прогнозироваться",
+      "exampleTr": "Yeni kalkınma planında yenilenebilir enerji yatırımlarının iki katına çıkarılması öngörülmektedir.",
+      "exampleUz": "Yangi taraqqiyot rejasida qayta tiklanuvchi energiya sarmoyalarini ikki barobar oshirish ko‘zda tutilmoqda.",
+      "exampleRu": "В новом плане развития предусматривается удвоение инвестиций в возобновляемую энергетику.",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_08_025",
+      "lemma": "varsayılmak",
+      "pos": "fiil",
+      "uz": "faraz qilinmoq, deb hisoblanmoq",
+      "ru": "предполагаться, считаться по умолчанию",
+      "exampleTr": "Belirtilen tarihe kadar itiraz edilmediği takdirde kararın kabul edildiği varsayılır.",
+      "exampleUz": "Belgilangan sanagacha e’tiroz bildirilmasa, qaror qabul qilingan deb hisoblanadi.",
+      "exampleRu": "Если до указанной даты возражений не поступит, предполагается, что решение принято.",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_08_026",
+      "lemma": "uygulanmak",
+      "pos": "fiil",
+      "uz": "qo‘llanilmoq, tatbiq etilmoq",
+      "ru": "применяться, осуществляться",
+      "exampleTr": "Kurum içi veri güvenliği yönergesi tüm şubelerde aynı standartlarla uygulanmaktadır.",
+      "exampleUz": "Ichki ma’lumotlar xavfsizligi yo‘riqnomasi barcha filiallarda bir xil standartlar asosida qo‘llanilmoqda.",
+      "exampleRu": "Внутренняя директива по безопасности данных применяется во всех филиалах по единым стандартам.",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_08_027",
+      "lemma": "yasaklanmak",
+      "pos": "fiil",
+      "uz": "taqiqlanmoq",
+      "ru": "запрещаться",
+      "exampleTr": "Arşiv okuma salonunda yüksek sesle konuşulması ve fotoğraf çekilmesi kesinlikle yasaklanmıştır.",
+      "exampleUz": "Arxiv o‘quv zalida baland ovozda gaplashish va suratga olish qat’iyan taqiqlangan.",
+      "exampleRu": "В читальном зале архива строго запрещено громко разговаривать и вести фотосъёмку.",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_08_028",
+      "lemma": "kişisiz edilgen",
+      "pos": "tamlama",
+      "uz": "shaxssiz majhul nisbat",
+      "ru": "безличный пассив",
+      "exampleTr": "Kişisiz edilgen cümlelerde nesne bulunmadığı için eylem genel bir kural ya da alışkanlık bildirir.",
+      "exampleUz": "Shaxssiz majhul gaplarda to‘ldiruvchi bo‘lmagani uchun fe’l umumiy qoida yoki odatni bildiradi.",
+      "exampleRu": "Поскольку в безлично-пассивных предложениях нет прямого дополнения, глагол выражает общее правило или обычай.",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_08_029",
+      "lemma": "edilgen çatı",
+      "pos": "tamlama",
+      "uz": "majhul nisbat (grammatik atama)",
+      "ru": "страдательный залог (пассив)",
+      "exampleTr": "Akademik ve hukuki metinlerde nesnel bir ton kurmak amacıyla sıkça edilgen çatı tercih edilir.",
+      "exampleUz": "Akademik va huquqiy matnlarda xolis ohang yaratish maqsadida ko‘pincha majhul nisbat tanlanadi.",
+      "exampleRu": "В академических и юридических текстах для создания объективного тона часто выбирают страдательный залог.",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_08_030",
+      "lemma": "resmî üslup",
+      "pos": "tamlama",
+      "uz": "rasmiy uslub",
+      "ru": "официально-деловой стиль",
+      "exampleTr": "Kamu kurumlarına yazılan dilekçelerde günlük konuşma ifadeleri yerine resmî üslup kullanılmalıdır.",
+      "exampleUz": "Davlat idoralariga yoziladigan arizalarda kundalik so‘zlashuv iboralari o‘rniga rasmiy uslub ishlatilishi lozim.",
+      "exampleRu": "В заявлениях, направляемых в государственные органы, вместо разговорных выражений следует использовать официально-деловой стиль.",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_08_031",
+      "lemma": "resmî",
+      "pos": "sıfat",
+      "uz": "rasmiy",
+      "ru": "официальный",
+      "exampleTr": "Tatil tarihleriyle ilgili kesin bilgi yalnızca kurumun resmî internet sitesinden duyurulmaktadır.",
+      "exampleUz": "Ta’til sanalariga oid aniq ma’lumot faqat muassasaning rasmiy veb-saytida e’lon qilinadi.",
+      "exampleRu": "Точная информация о датах праздников публикуется исключительно на официальном сайте учреждения.",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_08_032",
+      "lemma": "kamusal",
+      "pos": "sıfat",
+      "uz": "jamoatga oid, ommaviy",
+      "ru": "общественный, публичный",
+      "exampleTr": "Kamusal alanlarda gürültü ve çevre temizliği kurallarına özen gösterilmesi beklenmektedir.",
+      "exampleUz": "Jamoat joylarida shovqin va atrof-muhit tozaligi qoidalariga e’tibor berilishi kutilmoqda.",
+      "exampleRu": "В общественных пространствах ожидается соблюдение правил тишины и чистоты окружающей среды.",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_08_033",
+      "lemma": "mevzuat",
+      "pos": "isim",
+      "uz": "qonunchilik, me’yoriy hujjatlar majmui",
+      "ru": "законодательство, нормативная база",
+      "exampleTr": "Yabancı öğrencilerin çalışma izni koşulları yürürlükteki mevzuat çerçevesinde belirlenmektedir.",
+      "exampleUz": "Xorijlik talabalarning ishlash ruxsatnomasi shartlari amaldagi qonunchilik doirasida belgilanadi.",
+      "exampleRu": "Условия получения разрешения на работу для иностранных студентов определяются в рамках действующего законодательства.",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_08_034",
+      "lemma": "yönerge",
+      "pos": "isim",
+      "uz": "yo‘riqnoma, ichki ko‘rsatma",
+      "ru": "директива, инструкция, регламент",
+      "exampleTr": "Sınav uygulama yönergesi her akademik yılın başında senato tarafından gözden geçirilir.",
+      "exampleUz": "Imtihon o‘tkazish yo‘riqnomasi har o‘quv yili boshida senat tomonidan qayta ko‘rib chiqiladi.",
+      "exampleRu": "Инструкция по проведению экзаменов пересматривается сенатом в начале каждого учебного года.",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_08_035",
+      "lemma": "genelge",
+      "pos": "isim",
+      "uz": "sirkulyar, umumiy rasmiy buyruq",
+      "ru": "циркуляр, общее распоряжение",
+      "exampleTr": "Bakanlığın yayımladığı yeni genelge tüm il müdürlüklerine elektronik sistem üzerinden iletildi.",
+      "exampleUz": "Vazirlik e’lon qilgan yangi sirkulyar barcha viloyat boshqarmalariga elektron tizim orqali yuborildi.",
+      "exampleRu": "Новый циркуляр, изданный министерством, был направлен во все областные управления через электронную систему.",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_08_036",
+      "lemma": "tebliğ",
+      "pos": "isim",
+      "uz": "rasmiy bildirishnoma, xabarnoma",
+      "ru": "официальное уведомление, коммюнике",
+      "exampleTr": "Vergi oranlarındaki güncelleme Resmî Gazete'de yayımlanan tebliğ ile kamuoyuna duyuruldu.",
+      "exampleUz": "Soliq stavkalaridagi yangilanish Rasmiy Gazetada chop etilgan bildirishnoma orqali jamoatchilikka ma’lum qilindi.",
+      "exampleRu": "Об обновлении налоговых ставок общественности сообщили официальным уведомлением в «Официальной газете».",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_08_037",
+      "lemma": "yürürlüğe girmek",
+      "pos": "fiil",
+      "uz": "kuchga kirmoq (qonun, qaror haqida)",
+      "ru": "вступать в силу",
+      "exampleTr": "Mecliste onaylanan yeni tüketici koruma düzenlemesi gelecek ayın başında yürürlüğe girecektir.",
+      "exampleUz": "Parlamentda tasdiqlangan iste’molchilarni himoya qilish to‘g‘risidagi yangi tartib kelasi oy boshida kuchga kiradi.",
+      "exampleRu": "Новое положение о защите прав потребителей, одобренное парламентом, вступит в силу в начале следующего месяца.",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_08_038",
+      "lemma": "riayet etmek",
+      "pos": "fiil",
+      "uz": "qat’iy rioya qilmoq, amal qilmoq",
+      "ru": "неукоснительно соблюдать, следовать",
+      "exampleTr": "İş güvenliği talimatlarına riayet edilmesi hem çalışanların hem de ziyaretçilerin ortak sorumluluğudur.",
+      "exampleUz": "Mehnat xavfsizligi ko‘rsatmalariga rioya qilish ham xodimlarning, ham tashrif buyuruvchilarning umumiy mas’uliyatidir.",
+      "exampleRu": "Соблюдение инструкций по охране труда является общей ответственностью как сотрудников, так и посетителей.",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_08_039",
+      "lemma": "uyarınca",
+      "pos": "edat",
+      "uz": "muvofiq, asosida (qonun/moddaga ko‘ra)",
+      "ru": "согласно, в соответствии с",
+      "exampleTr": "Yönetmeliğin on ikinci maddesi uyarınca mazeretsiz devamsızlık yapan adayların kaydı silinir.",
+      "exampleUz": "Nizomning o‘n ikkinchi moddasiga muvofiq uzrsiz dars qoldirgan nomzodlar ro‘yxatdan chiqariladi.",
+      "exampleRu": "Согласно двенадцатой статье регламента, кандидаты, пропускающие занятия без уважительной причины, отчисляются.",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_08_040",
+      "lemma": "gereğince",
+      "pos": "edat",
+      "uz": "taqozosiga ko‘ra, talabiga binoan",
+      "ru": "в силу, в соответствии с требованием",
+      "exampleTr": "Gizlilik sözleşmesi gereğince müşteri verileri üçüncü taraflarla kesinlikle paylaşılmaz.",
+      "exampleUz": "Maxfiylik shartnomasi talabiga binoan mijozlar ma’lumotlari uchinchi shaxslar bilan mutlaqo baham ko‘rilmaydi.",
+      "exampleRu": "В силу соглашения о конфиденциальности данные клиентов ни при каких обстоятельствах не передаются третьим лицам.",
+      "topic": "Shaxssiz majhul nisbat (kişisiz edilgen: gidilir, kalınır, düşünülür) va rasmiy uslub",
+      "cefrLevel": "B2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_b2_08_1",
+      "front": "Gidilmek",
+      "ipa": "[gi-dil-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Borilmoq (shaxssiz majhul: gidilir)",
+      "backRu": "Ехать, ходить (безличный пассив: gidilir)",
+      "example": "Şehir dışındaki botanik bahçesine hafta sonları belediye otobüsüyle doğrudan gidilir.",
+      "exampleUz": "Shahar tashqarisidagi botanika bog‘iga dam olish kunlari shahar avtobusi bilan to‘g‘ridan-to‘g‘ri boriladi.",
+      "exampleRu": "В загородный ботанический сад по выходным добираются напрямую на муниципальном автобусе."
+    },
+    {
+      "id": "fc_tr_b2_08_2",
+      "front": "Kalınmak",
+      "ipa": "[ka-lın-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Qolinmoq, tunalmoq (shaxssiz majhul: kalınır)",
+      "backRu": "Оставаться, проживать (безличный пассив: kalınır)",
+      "example": "Yönetmelik gereği misafirhanede bir seferde en fazla on beş gün kalınır.",
+      "exampleUz": "Nizom talabiga ko‘ra mehmon uyda bir martada ko‘pi bilan o‘n besh kun qolinadi.",
+      "exampleRu": "Согласно регламенту, в ведомственной гостинице за один раз остаются не более пятнадцати дней."
+    },
+    {
+      "id": "fc_tr_b2_08_3",
+      "front": "Başvurulmak",
+      "ipa": "[BAŞ-vu-rul-mak]",
+      "partOfSpeech": "fiil",
+      "backUz": "Murojaat qilinmoq (shaxssiz majhul: başvurulur)",
+      "backRu": "Обращаться, подавать заявку (безличный пассив)",
+      "example": "Kayıp kimlik belgesinin yenilenmesi için randevu alınarak nüfus müdürlüğüne şahsen başvurulur.",
+      "exampleUz": "Yo‘qolgan shaxsiy guvohnomani yangilash uchun oldindan navbat olinib, aholi ro‘yxatga olish boshqarmasiga shaxsan murojaat qilinadi.",
+      "exampleRu": "Для восстановления утерянного удостоверения личности по предварительной записи обращаются лично в управление записи актов."
+    },
+    {
+      "id": "fc_tr_b2_08_4",
+      "front": "Yararlanılmak",
+      "ipa": "[ya-rar-la-nıl-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Foydalanilmoq (shaxssiz majhul: yararlanılır)",
+      "backRu": "Пользоваться, использовать (безличный пассив)",
+      "example": "Kütüphanedeki dijital veri tabanlarından öğrenci kimliğiyle ücretsiz yararlanılır.",
+      "exampleUz": "Kutubxonadagi raqamli ma’lumotlar bazalaridan talabalik guvohnomasi bilan bepul foydalaniladi.",
+      "exampleRu": "Цифровыми базами данных библиотеки пользуются бесплатно по студенческому билету."
+    },
+    {
+      "id": "fc_tr_b2_08_5",
+      "front": "Öngörülmek",
+      "ipa": "[ÖN-gö-rül-mek]",
+      "partOfSpeech": "fiil",
+      "backUz": "Ko‘zda tutilmoq, rejalashtirilmoq",
+      "backRu": "Предусматриваться, прогнозироваться",
+      "example": "Yeni kalkınma planında yenilenebilir enerji yatırımlarının iki katına çıkarılması öngörülmektedir.",
+      "exampleUz": "Yangi taraqqiyot rejasida qayta tiklanuvchi energiya sarmoyalarini ikki barobar oshirish ko‘zda tutilmoqda.",
+      "exampleRu": "В новом плане развития предусматривается удвоение инвестиций в возобновляемую энергетику."
+    },
+    {
+      "id": "fc_tr_b2_08_6",
+      "front": "Mevzuat",
+      "ipa": "[mev-zu:-AT]",
+      "partOfSpeech": "isim",
+      "backUz": "Qonunchilik, me’yoriy hujjatlar majmui",
+      "backRu": "Законодательство, нормативная база",
+      "example": "Yabancı öğrencilerin çalışma izni koşulları yürürlükteki mevzuat çerçevesinde belirlenmektedir.",
+      "exampleUz": "Xorijlik talabalarning ishlash ruxsatnomasi shartlari amaldagi qonunchilik doirasida belgilanadi.",
+      "exampleRu": "Условия разрешения на работу для иностранных студентов определяются в рамках действующего законодательства."
+    },
+    {
+      "id": "fc_tr_b2_08_7",
+      "front": "Tebliğ",
+      "ipa": "[teb-Lİ:]",
+      "partOfSpeech": "isim",
+      "backUz": "Rasmiy bildirishnoma, xabarnoma (targ‘ibot emas!)",
+      "backRu": "Официальное уведомление, коммюнике",
+      "example": "Vergi oranlarındaki güncelleme Resmî Gazete'de yayımlanan tebliğ ile kamuoyuna duyuruldu.",
+      "exampleUz": "Soliq stavkalaridagi yangilanish Rasmiy Gazetada chop etilgan bildirishnoma orqali jamoatchilikka ma’lum qilindi.",
+      "exampleRu": "Об обновлении налоговых ставок сообщили официальным уведомлением в «Официальной газете»."
+    },
+    {
+      "id": "fc_tr_b2_08_8",
+      "front": "Uyarınca",
+      "ipa": "[u-ya-RIN-ca]",
+      "partOfSpeech": "edat",
+      "backUz": "Muvofiq, asosida (qonun/moddaga ko‘ra)",
+      "backRu": "Согласно, в соответствии с",
+      "example": "Yönetmeliğin on ikinci maddesi uyarınca mazeretsiz devamsızlık yapan adayların kaydı silinir.",
+      "exampleUz": "Nizomning o‘n ikkinchi moddasiga muvofiq uzrsiz dars qoldirgan nomzodlar ro‘yxatdan chiqariladi.",
+      "exampleRu": "Согласно двенадцатой статье регламента, кандидаты с пропусками без уважительной причины отчисляются."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_b2_08_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Yabancı Araştırmacı: Merhaba, burs başvurumda itiraz hakkımı nasıl kullanabilirim ve sonuç ne kadar sürede açıklanır?",
+        "Hukuk ve Mevzuat Görevlisi: ___"
+      ],
+      "difficulty": "medium",
+      "text": "Xorijlik tadqiqotchining savoliga rasmiy uslub (`uyarınca / gereğince`) va shaxssiz majhul nisbat bilan eng aniq B2 javobni tanlang:",
+      "textRu": "Выберите наиболее точный официальный ответ уровня B2 с использованием безличного пассива и нормативных связок:",
+      "options": [
+        "Sen hemen dilekçe yaz, bizim müdürlüğe git ve cevabı bekle; kuralları sakın bozma.",
+        "Yönergenin dokuzuncu maddesi uyarınca itiraz süresi dolmadan ilgili birime yazılı olarak başvurulur; başvurulara en geç beş iş günü içinde dönülür ve uzman incelemesi sonrası nihai karara varılır.",
+        "Yönerge gereğince başvuruları beş gün kalılır, sonra mülakatı geçilir ve karar varsayılır.",
+        "Bize arz ederseniz propaganda tebliği hemen yürürlüğe gitilir ve sorun çözünür."
+      ],
+      "correctIndex": 1,
+      "explanation": "Rasmiy idora javobida «uyarınca», «ilgili birime başvurulur», «başvurulara dönülür» va «karara varılır» shaxssiz majhul qoliplari aniq kelishik boshqaruvi bilan betaraf rasmiy ohang yaratadi.",
+      "explanationRu": "В официальном ответе сочетаются «uyarınca» и безлично-пассивные формы «başvurulur», «dönülür», «karara varılır» с сохранением дательного падежа.",
+      "explanations": [
+        "«Sen» va buyruq mayli («yaz, git, bekle») rasmiy idora xodimiga mutlaqo nomunosib.",
+        "To‘g‘ri! Barcha shaxssiz majhul fe’llar va `-a/-e` kelishiklari benuqson ishlatilgan.",
+        "«kalılır» (to‘g‘risi `kalınır`) va «mülakatı geçilir» (to‘g‘risi `mülakata geçilir`) grammatik xatolarga ega.",
+        "«arz etmek» va «tebliğ» soxta ekvivalent xatosi, «yürürlüğe gitilir» va «çözünür» esa ma’nosiz shakllar."
+      ]
+    },
+    {
+      "id": "q_tr_b2_08_m2",
+      "skillDomain": "grammar",
+      "questionType": "word_match",
+      "difficulty": "medium",
+      "text": "Rasmiy uslub va qonunchilikka oid atamalarni aniq o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте юридико-административные термины с их точными значениями:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "yönerge",
+          "right": "muassasaning ichki foydalanish yo‘riqnomasi"
+        },
+        {
+          "id": "p2",
+          "left": "genelge",
+          "right": "yuqori idoradan barcha bo‘limlarga yuboriladigan sirkulyar"
+        },
+        {
+          "id": "p3",
+          "left": "yürürlüğe girmek",
+          "right": "qonun yoki tartibning rasman kuchga kirishi"
+        },
+        {
+          "id": "p4",
+          "left": "riayet etmek",
+          "right": "qoida va ko‘rsatmalarga qat’iy rioya qilmoq"
+        }
+      ],
+      "explanation": "yönerge = ichki yo‘riqnoma, genelge = sirkulyar, yürürlüğe girmek = kuchga kirmoq, riayet etmek = qat’iy rioya qilmoq.",
+      "explanationRu": "yönerge — инструкция/регламент, genelge — циркуляр, yürürlüğe girmek — вступать в силу, riayet etmek — неукоснительно соблюдать."
+    },
+    {
+      "id": "q_tr_b2_08_m3",
+      "skillDomain": "grammar",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Quyidagi qaysi gap haqiqiy «shaxssiz majhul» (`kişisiz edilgen`) tuzilmaga ega bo‘lib, grammatik ega ham, tushum kelishigidagi to‘ldiruvchi ham yo‘q va barcha kelishiklar to‘g‘ri boshqarilgan?",
+      "textRu": "Какое из следующих предложений представляет собой истинный безличный пассив (без грамматического подлежащего и с верным падежным управлением)?",
+      "options": [
+        "Yeni mevzuat kitapçığı geçen hafta tüm şubelere dağıtıldı.",
+        "Yazılı sınavı başarıyla tamamlayan adaylarla ikinci aşama olan sözlü mülakata geçilir.",
+        "Bakanlık genelgesi müdürlük tarafından çalışanlara okundu.",
+        "Sınav kurallarını eksiksiz uyulur ve kayıt formu doldurulur."
+      ],
+      "correctIndex": 1,
+      "explanation": "«geçmek» o‘timsiz fe’l bo‘lib, «mülakata geçilir» gapida grammatik ega yo‘q — bu sof shaxssiz majhul nisbatdir (`mülakata` — jo‘nalish kelishigida to‘g‘ri boshqarilgan).",
+      "explanationRu": "Глагол «geçmek» непереходный, в «mülakata geçilir» нет грамматического подлежащего — это чистый безличный пассив с правильным дательным падежом «mülakata».",
+      "explanations": [
+        "Bu o‘timli fe’lning oddiy majhuli — «Yeni mevzuat kitapçığı» gapning grammatik egasidir.",
+        "To‘g‘ri! «mülakata geçilir» egasiz shaxssiz majhul bo‘lib, «-a geçmek» boshqaruvi saqlangan.",
+        "Bu yerda «Bakanlık genelgesi» ega, «müdürlük tarafından» esa bajaruvchi agentdir — oddiy majhul.",
+        "«uymak» tushum (`kurallarını`) emas, jo‘nalish (`kurallarına`) kelishigini talab qiladi."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_b2_08_reinf",
+    "skillDomain": "grammar",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Mustahkamlash: «Milliy bog‘dagi qo‘riqlanadigan hududlarda faqat belgilangan so‘qmoqlardan yuriladi, o‘simliklarga zarar yetkazish qat’iyan taqiqlangan va ko‘rsatmalarga rioya qilinmasa jarima qo‘llaniladi» gapining benuqson turkcha rasmiy shakli qaysi?",
+    "textRu": "Закрепление: выберите безупречный официальный турецкий вариант фразы «В охраняемых зонах национального парка ходят только по размеченным тропам, причинение вреда растениям строго запрещено, а при несоблюдении инструкций применяется штраф»:",
+    "options": [
+      "Millî parktaki koruma alanlarında yalnızca işaretli patikalardan yürülür, bitkilere zarar verilmesi yasaklanılır ve talimatları uyulmazsa ceza uygulanılır.",
+      "Millî parktaki koruma alanlarında yalnızca işaretli patikalardan yürünür, bitkilere zarar verilmesi kesinlikle yasaklanmıştır ve talimatlara riayet edilmediği takdirde idari yaptırım uygulanır.",
+      "Millî parktaki koruma alanlarında yalnızca işaretli patikaları yürünür, bitkilere zarar vermek yasaklandı ve talimatlardan uyulmazsa ceza uygulandı.",
+      "Millî parktaki koruma alanlarında yalnızca işaretli patikalardan yürünülür, bitkilere zarar verilmesi yasaklanmıştır ve talimatlara riayet etmediği takdirde ceza uygular."
+    ],
+    "correctIndex": 1,
+    "explanation": "Unli bilan tugagan «yürü-» → «yürünür» (`-n`), «yasakla-» → «yasaklanmıştır» (`-n`), «uygula-» → «uygulanır» (`-n`), «riayet etmek» esa `-a/-e` kelishigi («talimatlara») bilan to‘g‘ri kelgan.",
+    "explanationRu": "После гласных основы «yürü-», «yasakla-», «uygula-» принимают пассивный аффикс «-n»: «yürünür», «yasaklanmıştır», «uygulanır», а «riayet etmek» управляет дательным падежом («talimatlara»).",
+    "explanations": [
+      "Unlidan keyin «yürülür / yasaklanılır / uygulanılır» deb qo‘sh majhul yasash va «talimatları» (tushum) xatodir.",
+      "To‘g‘ri! Barcha unli o‘zakli majhullar (`yürünür`, `yasaklanmıştır`, `uygulanır`) va kelishiklar 100% me’yoriy.",
+      "«patikaları» va «talimatlardan» kelishiklari noto‘g‘ri; umumiy qoida uchun o‘tgan zamon (`uygulandı`) mos emas.",
+      "«yürünülür» ortiqcha ikki majhul qo‘shimchasi, «etmediği ... uygular» esa faol shakl bo‘lib qolgan."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "tebliğ",
+      "turkishMeaningUz": "rasmiy bildirishnoma, qonuniy xabarnoma; ilmiy anjuman ma’ruzasi",
+      "turkishMeaningRu": "официальное уведомление, коммюнике; научный доклад",
+      "uzbekLookalike": "tablig‘ / targ‘ibot",
+      "uzbekMeaning": "diniy yoki mafkuraviy targ‘ibot, tashviqot (TR: propaganda / tanıtım)",
+      "exampleTr": "Yeni gümrük tarifeleri Resmî Gazete'de yayımlanan tebliğ ile yürürlüğe girdi."
+    },
+    {
+      "turkish": "arz etmek",
+      "turkishMeaningUz": "yuqori idora yoki rahbarga hurmat bilan ma’lum qilmoq, taqdim etmoq",
+      "turkishMeaningRu": "почтительно докладывать, представлять на рассмотрение",
+      "uzbekLookalike": "arz qilmoq",
+      "uzbekMeaning": "shikoyat qilmoq, ustidan yozmoq (TR: şikâyet etmek)",
+      "exampleTr": "Gereğinin yapılmasını saygılarımla arz ederim."
+    }
+  ],
+  "coversAuditGaps": [
+    "Impersonal passive of intransitive verbs (kişisiz edilgen: gidilir, kalınır, girilir, çıkılır, oturulur, uyunur, yürünür, başvurulur, yararlanılır) without grammatical subject",
+    "Allomorphic passive morphology (-ın after l-stems like kalınmak, -n after vowels like uyunmak/yürünmek/uygulanmak, t→d softening in gidilmek) and oblique case retention (-a/-e, -dan/-den)",
+    "Official-legal register and normative document vocabulary (40 B2 lemmas: mevzuat, yönerge, genelge, tebliğ, yürürlüğe girmek, riayet etmek, uyarınca, gereğince)"
+  ],
+  "culturalNoteUz": "Turkiyada davlat idoralari, universitetlar va jamoat joylaridagi qoidalarda to‘g‘ridan-to‘g‘ri «Yapma! / Girme!» o‘rniga shaxssiz majhul (`Girilmez`, `Sigara içilmez`, `Başvurulur`, `Uyulur`) ishlatilishi ham huquqiy xolislik, ham jamoat madaniyatining muhim belgisi hisoblanadi. Rasmiy hujjatlar «Resmî Gazete»da chop etilgan kundan yoki matnda ko‘rsatilgan sanadan boshlab «yürürlüğe girer» (kuchga kiradi); rasmiy xat oxirida esa teng yoki quyi idoraga «rica ederim», yuqori idoraga «arz ederim» deb yoziladi.",
+  "culturalNoteRu": "В государственных учреждениях, вузах и общественных местах Турции вместо прямых императивов принято использовать безличный пассив (`Girilmez`, `Başvurulur`, `Uyulur`) как знак правовой нейтральности и вежливости. Нормативные акты вступают в силу («yürürlüğe girer») с момента публикации в «Resmî Gazete», а в официальной переписке вышестоящим органам пишут «arz ederim», равным или нижестоящим — «rica ederim».",
+  "reviewStatus": "published"
+}

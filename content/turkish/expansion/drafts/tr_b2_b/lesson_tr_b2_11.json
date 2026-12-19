@@ -1,0 +1,1174 @@
+{
+  "id": "lesson_tr_b2_11",
+  "skillId": "skill_tr_reading",
+  "skillDomain": "reading",
+  "cefrLevel": "B2",
+  "estimatedMinutes": 28,
+  "episodeTitle": "11-qism · Tadqiqot kutubxonasida munozara: ziddiyat va yon berish san’ati",
+  "title": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+  "titleRu": "Союзы противопоставления и уступки (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+  "summary": "Akademik va publitsistik matnlarda ziddiyat, kutilmagan burilish hamda yon berish bog‘lovchilari (buna karşılık, buna mukabil, bunun aksine, tam tersine, ne var ki, gelgelelim, gel gör ki, şu var ki, oysaki, her ne kadar ... -sa da, -dığı hâlde, -masına karşın, -makla birlikte, şöyle dursun, gerek ... gerek, ne ... ne de) hamda qiyosiy o‘qish tahlili.",
+  "summaryRu": "Союзы противопоставления, уступки и контрастного поворота в академических и публицистических текстах (buna karşılık, buna mukabil, bunun aksine, tam tersine, ne var ki, gelgelelim, gel gör ki, şu var ki, oysaki, her ne kadar ... -sa da, -dığı hâlde, -masına karşın, -makla birlikte, şöyle dursun, gerek ... gerek, ne ... ne de), а также аналитическое чтение.",
+  "canDoUz": "Murakkab akademik maqola va bahslarda muallifning qaysi nuqtada yon berayotganini, qayerda qarshi dalil keltirayotganini va qanday mantiqiy ziddiyat (karşıtlık, tezat, ikilem) qurayotganini B2 bog‘lovchilari orqali aniq tahlil qila olaman hamda ularni yozma va og‘zaki nutqimda xatosiz qo‘llay olaman.",
+  "canDoRu": "Могу точно определять в академических статьях и дискуссиях, где автор делает уступку, где вводит контраргумент и какое противоречие (karşıtlık, tezat, ikilem) выстраивает, а также безошибочно употреблять союзы противопоставления и уступки уровня B2.",
+  "sceneVisualId": "scene_library_research",
+  "sceneVisualAltUz": "Universitet tadqiqot kutubxonasining o‘quv zalida olimlar va doktorantlar raqamli arxivlar hamda bosma qo‘lyozmalar ustida qiyosiy munozara olib bormoqda.",
+  "sceneVisualAltRu": "Учёные и докторанты в читальном зале университетской исследовательской библиотеки обсуждают цифровые архивы и печатные рукописи.",
+  "hookUz": "B1 darajasida «ama» va «fakat» yetarli bo‘lishi mumkin, ammo B2 akademik maqola yoki TYS Okuma matnini ochsangiz, har xatboshida «her ne kadar ... -sa da», «ne var ki», «buna mukabil», «gelgelelim», «oysaki» va «şöyle dursun» kabi nozik mantiqiy burilishlarga duch kelasiz. Birgina bog‘lovchini to‘g‘ri o‘qish muallifning haqiqiy pozitsiyasini bir zumda ochib beradi!",
+  "hookRu": "На уровне B1 достаточно союзов «ama» и «fakat», но в академических статьях B2 и текстах TYS Okuma в каждом абзаце встречаются «her ne kadar ... -sa da», «ne var ki», «buna mukabil», «gelgelelim», «oysaki» и «şöyle dursun». Точное понимание этих связок мгновенно раскрывает истинную позицию автора!",
+  "dialogueAudioId": "audio_tr_b2_11",
+  "dialogueLines": [
+    {
+      "speaker": "Aylin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Hoş geldiniz, arkadaşlar. Bugün kütüphane komisyonunun yeni dijitalleşme raporunu masaya yatırıyoruz. Her ne kadar çevrim içi tarama motorları kaynak arama süresini yüzde altmış sekiz kısaltsa da bazı öğretim üyeleri fiziksel arşivlerin ihmal edilmesinden kaygılı.",
+      "uz": "Xush kelibsiz, do‘stlar. Bugun kutubxona komissiyasining yangi raqamlashtirish hisobotini muhokama qilamiz. Garchi onlayn qidiruv tizimlari manba topish vaqtini oltmish sakkiz foizga qisqartirsa-da, ayrim o‘qituvchilar jismoniy arxivlar e’tibordan chetda qolishidan xavotirda.",
+      "ru": "Добро пожаловать, коллеги. Сегодня обсуждаем новый отчёт библиотечной комиссии по цифровизации. Хотя онлайн-поисковики сократили время поиска источников на шестьдесят восемь процентов, часть преподавателей обеспокоена тем, что физические архивы окажутся без внимания."
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Haklılar da, Aylin Hocam. Dijital katalogların erişim hızını inkâr etmiyorum; ne var ki geçen dönem öğrencilerimizin teslim ettiği tez taslaklarında bağlamından koparılmış alıntı oranı yüzde kırk bire çıkmış. Yani hız artmış, buna mukabil derin okuma gerilemiş.",
+      "uz": "Haqlilar ham, Aylin ustoz. Raqamli kataloglarning kirish tezligini inkor etmayman; biroq o‘tgan semestrda talabalarimiz topshirgan dissertatsiya qoralamalarida kontekstdan uzib olingan iqtiboslar ulushi qirq bir foizga yetgan. Ya’ni tezlik oshgan, buning evaziga chuqur mutolaa orqaga ketgan.",
+      "ru": "И они правы, Айлин-ходжам. Я не отрицаю скорость доступа цифровых каталогов; однако в черновиках диссертаций наших студентов за прошлый семестр доля вырванных из контекста цитат выросла до сорока одного процента. То есть скорость выросла, но взамен пострадало глубокое чтение."
+    },
+    {
+      "speaker": "Zehra",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Bir bakıma haklısınız, Hakan Hocam, ancak bütün suçu dijital platformlara yüklemek de biraz çelişkili olmaz mı? Eskiden de nadir eserlere ulaşmak için haftalarca beklendiği hâlde metin eleştirisinde hatalar yapılabiliyordu.",
+      "uz": "Bir jihatdan haqsiz, Hakan ustoz, biroq barcha aybni raqamli platformalarga yuklash ham biroz ziddiyatli bo‘lib qolmaydimi? Ilgari ham noyob asarlarga yetishish uchun haftalab kutilganiga qaramay, matn tanqidida xatolarga yo‘l qo‘yilardi.",
+      "ru": "В каком-то смысле вы правы, Хакан-ходжам, однако не будет ли несколько противоречивым возлагать всю вину на цифровые платформы? Ведь и раньше, несмотря на многонедельное ожидание доступа к редким изданиям, в критике текста случались ошибки."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Kütüphane istatistiklerine bakılarak yorum yapılırsa tablo daha net görülür. Son beş yılda elektronik veri tabanı sorguları katlanarak artmış; buna karşılık salonda uzun süreli kitap ödünç alma oranı yüzde otuz sekiz düşmüş. Oysaki yeni okuma salonuna yüksek bir bütçe ayırmıştık.",
+      "uz": "Kutubxona statistikasiga qarab izoh berilsa, manzara aniqroq ko‘rinadi. So‘nggi besh yilda elektron ma’lumotlar bazasi so‘rovlari bir necha barobar ortgan; bunga qarshi o‘laroq o‘quv zalida uzoq muddatga kitob olish ulushi o‘ttiz sakkiz foizga pasaygan. Holbuki yangi o‘quv zaliga katta budjet ajratgan edik.",
+      "ru": "Если опереться на библиотечную статистику, картина станет яснее. За последние пять лет число запросов в электронных базах данных выросло кратно; напротив, доля длительной выдачи печатных книг в зале упала на тридцать восемь процентов. А ведь мы выделили крупный бюджет на новый читальный зал."
+    },
+    {
+      "speaker": "Aylin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Şu da var ki öğrenciler salonu boş bırakmıyor; tam tersine sınav dönemlerinde oturacak masa bulmak bile güçleşiyor. Yalnız genç araştırmacılar artık basılı ciltleri taramak yerine dijital kopyaları karşılaştırmalı biçimde inceliyor.",
+      "uz": "Yana bir jihati shuki, talabalar zalni bo‘sh qoldirayotgani yo‘q; mutlaqo aksincha, imtihon davrlarida o‘tirishga stol topish ham qiyinlashadi. Faqat yosh tadqiqotchilar endi bosma jildlarni varaqlash o‘rniga raqamli nusxalarni qiyosiy ravishda o‘rganmoqda.",
+      "ru": "Есть ещё один момент: студенты вовсе не оставляют зал пустым — напротив, во время сессии трудно даже найти свободный стол. Просто молодые исследователи теперь вместо перелистывания печатных томов сопоставляют цифровые копии."
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Gerçi dijital tarama kolaylık sağlıyor, yine de el yazmalarındaki kenar notları ve kâğıt dokusu ekranda çoğu kez seçilemiyor. Gelgelelim yeni bütçe taslağında konservasyon laboratuvarına neredeyse hiç pay ayrılmamış; genişletmek şöyle dursun mevcut cihazların bakımı bile ertelenmiş.",
+      "uz": "Garchi raqamli skanerlash qulaylik yaratsa-da, baribir qo‘lyozmalardagi hoshiya qaydlari va qog‘oz to‘qimasi ekranda ko‘pincha ajralib ko‘rinmaydi. Biroq gap shundaki, yangi budjet loyihasida konservatsiya laboratoriyasiga deyarli hech qanday ulush ajratilmagan; kengaytirish u yoqda tursin, mavjud qurilmalarni ta’mirlash ham kechiktirilgan.",
+      "ru": "Хотя оцифровка и даёт удобство, пометы на полях рукописей и фактура бумаги на экране часто неразличимы. Однако загвоздка в том, что в проекте нового бюджета лаборатории консервации почти не выделено средств: не говоря уже о расширении, отложено даже обслуживание нынешних приборов."
+    },
+    {
+      "speaker": "Zehra",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Üstüne üstlük geçen ay yüksek çözünürlüklü tarayıcı arızalandığı için nadir dergi koleksiyonunu dış uzmanlara incelettirmek zorunda kaldık. Kısmen de olsa hibrit bir model kurmalıyız; aksi durumda hem zaman hem de bilimsel nitelik kaybedeceğiz.",
+      "uz": "Ustiga-ustak, o‘tgan oy yuqori aniqlikdagi skaner buzilib qolgani uchun noyob jurnallar to‘plamini tashqi mutaxassislarga tekshirtirishga majbur bo‘ldik. Qisman bo‘lsa-da gibrid model qurishimiz kerak; aks holda ham vaqtni, ham ilmiy sifatni yo‘qotamiz.",
+      "ru": "Вдобавок в прошлом месяце сломался сканер высокого разрешения, и нам пришлось отдать коллекцию редких журналов на экспертизу внешним специалистам. Нужно хотя бы частично выстроить гибридную модель; в противном случае мы потеряем и время, и научное качество."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Bununla beraber yönetimin elindeki kaynaklar sınırlı; ne sınırsız kadromuz ne de ek bina imkânımız var. Dolayısıyla ister dijital arşivler ister fiziksel koleksiyonlar söz konusu olsun, öncelik sırasını veriye dayalı belirlemeliyiz.",
+      "uz": "Shu bilan birga, rahbariyat ixtiyoridagi resurslar cheklangan; na cheksiz shtatimiz, na qo‘shimcha bino imkoniyatimiz bor. Shu bois xoh raqamli arxivlar, xoh jismoniy to‘plamlar haqida gap ketsin, ustuvorlik tartibini ma’lumotlarga tayangan holda belgilashimiz kerak.",
+      "ru": "Вместе с тем ресурсы руководства ограничены: у нас нет ни безграничного штата, ни дополнительного здания. Поэтому, идёт ли речь о цифровых архивах или о физических фондах, приоритеты нужно расставлять на основе данных."
+    },
+    {
+      "speaker": "Aylin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok doğru bir yaklaşım. Gerek tarih araştırmacıları gerek veri bilimcileri ortak bir protokol hazırladığı takdirde bu yapay karşıtlık ortadan kalkacaktır. Öbür yandan doktora öğrencilerine kaynak doğrulama semineri vermek de büyük ölçüde fayda sağlar.",
+      "uz": "Juda to‘g‘ri yondashuv. Ham tarix tadqiqotchilari, ham ma’lumotlar tahlilchilari qo‘shma protokol tayyorlagan taqdirda bu sun’iy qarama-qarshilik barham topadi. Boshqa tomondan, doktorantlarga manba tekshiruvi seminarini o‘tish ham katta darajada foyda beradi.",
+      "ru": "Очень верный подход. Если и историки, и специалисты по данным подготовят совместный протокол, это искусственное противопоставление исчезнет. С другой стороны, семинары по проверке источников для докторантов тоже принесут большую пользу."
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Seminer fikrini tümüyle destekliyorum; gel gör ki böyle bir eğitim tek dönemle sınırlı kalırsa kalıcı etki doğurmaz. Metodoloji dersine zorunlu modül olarak eklenmesi gerekir.",
+      "uz": "Seminar g‘oyasini butunlay qo‘llab-quvvatlayman; biroq bunday mashg‘ulot bitta semestr bilan cheklanib qolsa, barqaror samara bermaydi. Metodologiya faniga majburiy modul sifatida kiritilishi zarur.",
+      "ru": "Идею семинара я полностью поддерживаю; однако, как показывает практика, если ограничиться одним семестром, устойчивого эффекта не будет. Нужно включить его обязательным модулем в курс методологии."
+    },
+    {
+      "speaker": "Zehra",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Müfredat güncellemesi bir yana, kütüphane portalına kaynak bağlamını gösteren akıllı özet kartları eklenebilir. Her şeye rağmen bu iki yaklaşım arasında gerçek bir tezat değil, birbirini tamamlayan bir denge kurabiliriz.",
+      "uz": "O‘quv dasturini yangilash bir chetda tursin, kutubxona portaliga manba kontekstini ko‘rsatuvchi aqlli xulosa kartochkalari qo‘shish mumkin. Hamma narsaga qaramay, bu ikki yondashuv o‘rtasida keskin ziddiyat emas, balki bir-birini to‘ldiruvchi muvozanat o‘rnata olamiz.",
+      "ru": "Помимо обновления учебной программы, на библиотечный портал можно добавить умные карточки с контекстом источника. Несмотря ни на что, между этими двумя подходами можно выстроить не резкое противоречие, а взаимодополняющий баланс."
+    },
+    {
+      "speaker": "Aylin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Öyleyse önümüzdeki hafta senatoya sunulmak üzere dengeli bir öneri metni hazırlayalım. Bütçe kısıtlı olmakla birlikte öncelikli adımları netleştirirsek ikilemi çözebileceğimize inanıyorum.",
+      "uz": "Unda kelasi hafta senatga taqdim etish uchun muvozanatli taklif matnini tayyorlaylik. Budjet cheklangan bo‘lsa-da, ustuvor qadamlarni oydinlashtirsak, ushbu dilemmani hal qila olishimizga ishonaman.",
+      "ru": "Тогда подготовим к следующей неделе взвешенный текст предложения для сената. Хотя бюджет и ограничен, верю, что, прояснив приоритетные шаги, мы сумеем разрешить эту дилемму."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_b2_11_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Tadqiqot kutubxonasidagi munozarada Hakan ustozning konservatsiya laboratoriyasi bo‘yicha asosiy e’tirozi nima va Kerem qanday cheklovni eslatadi?",
+    "textRu": "В чём заключается главная претензия Хакан-ходжи насчёт лаборатории консервации и на какое ограничение указывает Керем в библиотечной дискуссии?",
+    "options": [
+      "Hakan ustoz raqamli kataloglarni butunlay yopishni talab qiladi; Kerem esa talabalar zalga kirmasligini aytadi",
+      "Hakan ustoz yangi budjetda konservatsiya laboratoriyasiga deyarli mablag‘ ajratilmagani va hatto mavjud qurilmalar ta’miri kechikkanini aytadi; Kerem esa cheksiz shtat ham, qo‘shimcha bino imkoniyati ham yo‘qligini eslatadi",
+      "Hakan ustoz seminar g‘oyasiga mutlaqo qarshi chiqadi; Kerem esa elektron bazalardagi so‘rovlar 38 foizga tushganini ma’lum qiladi",
+      "Hakan ustoz qo‘lyozmalarni tashqi mutaxassislarga berishni taklif qiladi; Kerem esa yangi o‘quv zaliga budjet ajratilmaganini bildiradi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Hakan ustoz «konservasyon laboratuvarına neredeyse hiç pay ayrılmamış; genişletmek şöyle dursun mevcut cihazların bakımı bile ertelenmiş» deb e’tiroz bildiradi; Kerem esa «ne sınırsız kadromuz ne de ek bina imkânımız var» deya resurs cheklovini ko‘rsatadi.",
+    "explanationRu": "Хакан-ходжа указывает, что лаборатории консервации почти не выделено средств и отложено даже обслуживание приборов, а Керем напоминает, что нет ни безграничного штата, ни дополнительного здания.",
+    "explanations": [
+      "Hakan ustoz raqamli katalog tezligini inkor etmasligini aytadi; Aylin esa imtihon payti zal to‘la bo‘lishini ta’kidlaydi.",
+      "To‘g‘ri! Ikkala spikerning asosiy dalillari matndan aynan va aniq aks ettirilgan.",
+      "Hakan ustoz seminar fikrini butunlay qo‘llab-quvvatlaydi («tümüyle destekliyorum»); 38% pasayish bosma kitob olishda, elektron bazada emas.",
+      "Tashqi mutaxassislarga berish haqida Zehra gapirgan; Kerem esa aksincha, yangi o‘quv zaliga katta budjet ajratilganini eslatgan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "B2 Diskurs xaritasi · 4 oila",
+      "badgeRu": "Карта дискурса B2 · 4 группы",
+      "title": "«ama» dan tashqari 4 rasmiy ziddiyat va yon berish oilasi",
+      "titleRu": "Четыре официальные группы связок вместо простого «ama»",
+      "turkishText": "buna karşılık · buna mukabil · oysaki · tam tersine  |  ne var ki · gelgelelim · gel gör ki · şu var ki  |  her ne kadar ... -sa da · -masına karşın · -makla birlikte  |  şöyle dursun · üstüne üstlük",
+      "pronunciation": "Har bir bog‘lovchi muallif munosabatining nozik tusini belgilaydi",
+      "uzExplanation": "Akademik va rasmiy turk tilida har qanday qarama-qarshilik «ama» bilan berilmaydi: ikki statistikani qiyoslashda «buna karşılık», kutilmagan muammoga burilishda «ne var ki / gelgelelim», haqiqat bilan kutilma ziddiyatida esa «oysaki» qo‘llanadi.",
+      "ruExplanation": "В академическом турецком для сопоставления данных берут «buna karşılık», для неожиданного препятствия — «ne var ki / gelgelelim», а для контраста ожидания и реальности — «oysaki»."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Yon berish sintaksisi",
+      "badgeRu": "Синтаксис уступки",
+      "title": "her ne kadar ... -sa da · -dığı hâlde · -masına karşın · -makla birlikte",
+      "titleRu": "her ne kadar ... -sa da · -dığı hâlde · -masına karşın · -makla birlikte",
+      "turkishText": "Her ne kadar bütçe sınırlı olsa da proje durmadı.  |  Uyarıldığı hâlde önlem alınmadı.  |  Maliyet artmasına karşın kalite korundu.  |  Hızlı olmakla birlikte hata barındırıyor.",
+      "pronunciation": "-masına karşın / rağmen → jo‘nalish kelishigi (-a/-e) SHART!",
+      "uzExplanation": "«her ne kadar ... -sa da» da «da/de» bog‘lovchisi har doim ajratib yoziladi. «-masına rağmen» va «-masına karşın» oldidan harakat nomiga egalik + jo‘nalish kelishigi (-a/-e) qo‘shiladi. «-makla birlikte» esa rasmiy hisobotlarda «... qilish bilan birga / ...-sa-da» ma’nosini ixcham ifodalaydi.",
+      "ruExplanation": "В «her ne kadar ... -sa da» частица «da/de» пишется раздельно. Перед «rağmen / karşın» обязательно дательное оформление «-masına». Форма «-makla birlikte» лаконично выражает уступку в официальных отчётах."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Juft bog‘lovchilar va «şöyle dursun»",
+      "badgeRu": "Парные союзы и «şöyle dursun»",
+      "title": "gerek ... gerek · ister ... ister · ne ... ne de · şöyle dursun",
+      "titleRu": "gerek ... gerek · ister ... ister · ne ... ne de · şöyle dursun",
+      "turkishText": "Gerek tarihçiler gerek veri bilimcileri katıldı.  |  İster basılı ister dijital olsun...  |  Ne kadromuz ne de ek binamız var.  |  Genişletmek şöyle dursun bakım bile ertelenmiş.",
+      "pronunciation": "X şöyle dursun Y bile = X u yoqda tursin, hatto Y ham!",
+      "uzExplanation": "«gerek ... gerek» rasmiy uslubda «ham ... ham» ma’nosini beradi; «ister ... ister» tanlov ahamiyatsizligini («xoh ... xoh») bildiradi; «şöyle dursun» va «nerede kaldı ki» esa kichikroq yoki osonroq amal ham bajarilmaganini kuchaytirib ko‘rsatadi.",
+      "ruExplanation": "«gerek ... gerek» означает «как ..., так и ...» в официальном стиле; «ister ... ister» — «хоть ..., хоть ...»; «şöyle dursun» и «nerede kaldı ki» усиливают контраст («не говоря уже о...»)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Tahlil va bahs leksikasi",
+      "badgeRu": "Лексика анализа и полемики",
+      "title": "Karşıtlık, tezat, ikilem, çelişkili va cheklov ravishlari",
+      "titleRu": "Karşıtlık, tezat, ikilem, çelişkili и ограничительные наречия",
+      "turkishText": "karşıtlık · tezat · ikilem · çelişkili · bir bakıma · bir ölçüde · kısmen · aksi durumda · bir yana · öbür yandan",
+      "pronunciation": "[kar-şıt-LIK · te-ZAT · i-ki-LEM · çe-liş-ki-Lİ · KIS-men]",
+      "uzExplanation": "«İkilem» — ikki murakkab tanlov orasida qolish (dilemma); «tezat» — keskin qarama-qarshilik; «çelişkili» — bir-biriga zid; «bir ölçüde / kısmen» — ma’lum darajada / qisman; «aksi durumda» — aks holda; «X bir yana» esa «X ni bir chetga qo‘yib turganda» demakdir.",
+      "ruExplanation": "«İkilem» — дилемма, «tezat» — резкий контраст, «çelişkili» — противоречивый, «bir ölçüde / kısmen» — в известной мере / частично, «aksi durumda» — в противном случае."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe",
+      "badgeRu": "Узбекский ↔ Турецкий",
+      "title": "«ne ... ne de» bilan TASDIQ kesim va «gerçi» bilan ortiqcha «-sa da» XATOSI!",
+      "titleRu": "Утвердительный глагол с «ne ... ne de» и ошибка двойной уступки с «gerçi»",
+      "turkishText": "Ne zamanımız ne de bütçemiz var.  |  Gerçi yöntem hızlı, yine de hatalı.",
+      "pronunciation": "«ne ... ne de» = allaqachon inkor → fe’l odatda TASDIQDA! · «gerçi» + darak kesim!",
+      "uzExplanation": "O‘zbek tilida «Na vaqtimiz, na budjetimiz YO‘Q» deb ikki karra inkor aytamiz. Standart turk tilida esa «ne ... ne de» o‘zi inkor bergani uchun kesim tasdiqda keladi («var / geldi / yetti»). Shuningdek o‘zbekcha «garchi ... bo‘lsa-da» ta’sirida «gerçi hızlı olsa da» demang — ya «her ne kadar hızlı olsa da», ya «gerçi hızlı, yine de» ishlating!",
+      "ruExplanation": "В отличие от узбекского и русского, в стандартном турецком союз «ne ... ne de» обычно сочетается с утвердительным сказуемым («Ne zamanımız ne de bütçemiz var»). А после «gerçi» ставится изъявительная форма, а не «-sa da».",
+      "wrongUzbekTransfer": "Ne kaynak ne de zaman bulunamadı; gerçi çok çalıştıysa da bitmedi. (❌)",
+      "naturalTurkish": "Ne kaynak ne de zaman bulundu; her ne kadar çok çalışsa da rapor bitmedi."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Bog‘lovchi tuzoqlari!",
+      "badgeRu": "Ложные друзья · Союзы!",
+      "title": "yalnız (biroq/faqat) · buna mukabil (buning evaziga ≠ muqobil!) · -dığı hâlde (qaramay ≠ holda!)",
+      "titleRu": "yalnız («однако»), buna mukabil («взамен/напротив») и -dığı hâlde («несмотря на»)",
+      "turkishText": "Planı onaylıyorum, yalnız bütçe kısıtlı.  |  Hız arttı, buna mukabil derinlik azaldı.  |  Uyardığımız hâlde dinlemedi.",
+      "pronunciation": "yalnız (bog‘lovchi) = faqat/biroq · buna mukabil = buning qarshisida · -dığı hâlde = ...-ga qaramay",
+      "uzExplanation": "1) Gaplar orasida «yalnız» «yolg‘iz» emas, balki «faqat / biroq» bog‘lovchisidir! 2) O‘zbekcha «muqobil» = alternativ (TR: alternatif/seçenek), turkcha «buna mukabil» esa «buning evaziga / buning qarshisida» demakdir! 3) O‘zbekcha «shoshgan holda» tarz bildiradi, turkcha «-dığı hâlde» esa qat’iy ziddiyat («...-ga qaramay») bildiradi.",
+      "ruExplanation": "Между частями предложения «yalnız» означает «но / однако»; «buna mukabil» — «взамен / напротив» (не «альтернатива»); «-dığı hâlde» выражает уступку («несмотря на то, что»), а не образ действия.",
+      "wrongUzbekTransfer": "Bu proje için iki mukabil yol var; ayrıca hızlı konuştuğu hâlde herkes onu sevdi. (❌)",
+      "naturalTurkish": "Bu proje için iki alternatif yol var; hızı arttı, buna mukabil hata oranı da yükseldi."
+    }
+  ],
+  "grammarLab": {
+    "title": "Yon berish nominalizatsiya zanjiri: art → artma → artması → artmasına karşın",
+    "titleRu": "Цепочка уступительной номинализации: art → artma → artması → artmasına karşın",
+    "root": "art",
+    "rootMeaningUz": "ort-, ko‘pay-",
+    "rootMeaningRu": "расти, увеличиваться",
+    "harmonyType": "2-way",
+    "chain": [
+      {
+        "suffix": "-ma",
+        "surfaceForm": "artma",
+        "triggerVowel": "a (kalın → -ma)",
+        "ruleNoteUz": "Fe’l negiziga «-ma» harakat nomi qo‘shimchasi qo‘shilib otlashgan harakatni yasaydi.",
+        "ruleNoteRu": "Аффикс «-ma» образует отглагольное имя действия.",
+        "meaningUz": "ortish, ko‘payish",
+        "meaningRu": "рост, увеличение"
+      },
+      {
+        "suffix": "-sı",
+        "surfaceForm": "artması",
+        "triggerVowel": "a (ünlüyle biten → s + ı)",
+        "ruleNoteUz": "3-shaxs egalik qo‘shimchasi «-sı» qo‘shilib harakat egasiga (masalan, xarajat/sonning ortishi) bog‘lanadi.",
+        "ruleNoteRu": "Притяжательный аффикс 3-го лица «-sı» связывает действие с его субъектом.",
+        "meaningUz": "uning ortishi",
+        "meaningRu": "его/её увеличение"
+      },
+      {
+        "suffix": "-na karşın",
+        "surfaceForm": "artmasına karşın",
+        "triggerVowel": "n + a (yönelme) + karşın",
+        "ruleNoteUz": "«karşın» (va «rağmen») ko‘makchisi jo‘nalish kelishigini («-a») talab qiladi; 3-shaxs egalikdan keyin «n» bog‘lovchi undoshi tushadi.",
+        "ruleNoteRu": "Послелог «karşın» (как и «rağmen») требует дательного падежа «-a» через соединительную «n».",
+        "meaningUz": "ortishiga qaramay",
+        "meaningRu": "несмотря на увеличение"
+      }
+    ],
+    "challengePromptUz": "«Budjet keskin qisqarganiga qaramay tadqiqot sifati saqlab qolindi» gapida to‘g‘ri yon berish shaklini tanlang (daralmak = qisqarmoq):",
+    "challengePromptRu": "Выберите верную уступительную форму в предложении «Несмотря на резкое сокращение бюджета, качество исследования сохранилось» (daralmak):",
+    "challengeStem": "Bütçenin hızla ___ araştırma kalitesi korundu (daral- + -ma + -sı + yönelme + karşın)",
+    "challengeOptions": [
+      "daralması karşın",
+      "daralmasına karşın",
+      "daraldığı karşın",
+      "daralmakla karşın"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "«karşın» ko‘makchisi oldidan «-ma + egalik + jo‘nalish (-a)» qolipi shart: «daral + ma + sı + n + a karşın» → «daralmasına karşın».",
+    "explanationRu": "Перед послелогом «karşın» требуется модель «-ma + притяжательность + дательный падеж (-a)»: «daralmasına karşın»."
+  },
+  "speaking": {
+    "scenario": "Ilmiy seminar yoki kengashda qarshi tomonning dalilini tan olib, so‘ngra o‘z e’tirozini madaniyatli va kuchli bayon qilish",
+    "scenarioRu": "Умение на научном семинаре или совещании сначала признать довод оппонента, а затем вежливо и убедительно выдвинуть контраргумент",
+    "targetPhrase": "Her ne kadar dijital veri tabanları tarama hızını belirgin biçimde artırsa da bağlam incelemesi yapılmadığı takdirde çelişkili sonuçlara varılabilir; buna karşılık hibrit bir yöntem her iki ihtiyacı dengeler.",
+    "pronunciationGuide": "[her NE ka-dar di-ji-TAL ve-ri ta-ban-la-RI ta-ra-MA hı-zı-nı be-lir-GİN bi-çim-de ar-TIR-sa da · ba:-LAM in-ce-le-me-si ya-PIL-ma-dı-ı tak-dir-DE çe-liş-ki-Lİ so-nuç-la-RA va-rı-la-bi-LİR · bu-na kar-şı-LIK hib-RİT bir yön-TEM her i-Kİ ih-ti-ya:-CI den-ge-LER]",
+    "meaningUz": "Garchi raqamli ma’lumotlar bazalari qidiruv tezligini sezilarli oshirsa-da, kontekst tahlili qilinmagan taqdirda ziddiyatli xulosalarga kelinishi mumkin; bunga qarshi o‘laroq gibrid usul har ikki ehtiyojni muvozanatlaydi.",
+    "meaningRu": "Хотя цифровые базы данных заметно ускоряют поиск, при отсутствии контекстного анализа можно прийти к противоречивым выводам; напротив, гибридный метод уравновешивает обе потребности.",
+    "roleplayPromptTr": "Üniversitelerin basılı kitap alımını tamamen durdurup yalnızca dijital kütüphanelere yatırım yapması sizce doğru mu?",
+    "roleplayPromptUz": "Sizningcha, universitetlar bosma kitob xaridini butunlay to‘xtatib, faqat raqamli kutubxonalarga sarmoya kiritishi to‘g‘rimi?",
+    "roleplayPromptRu": "Как вы считаете, правильно ли университетам полностью прекратить закупки печатных книг и инвестировать только в цифровые библиотеки?",
+    "modelReplies": [
+      "Dijital arşivlerin erişim kolaylığı ve yer tasarrufu sağladığını kabul etmekle birlikte basılı koleksiyonlardan tamamen vazgeçilmesini doğru bulmuyorum. Ne var ki birçok nadir eser henüz yüksek kalitede taranmış değil; dolayısıyla hibrit yatırım şart.",
+      "Bir bakıma bütçe baskısı bu eğilimi anlaşılır kılıyor; buna karşılık uzun süreli derin okuma alışkanlığı basılı kaynaklarda daha güçlü kalıyor. Kaldı ki teknik bir kesinti yaşandığında yalnızca dijital sisteme güvenmek ciddi bir risk doğurur."
+    ],
+    "tipsUz": [
+      "«Her ne kadar ... -sa da» dan keyin qisqa intonatsiya pauzasi qilib, asosiy qarshi fikrga o‘tsangiz, nutqingiz juda ravon va ishonchli yangraydi.",
+      "«ne var ki», «gelgelelim» va «oysaki» dan oldin qisqa to‘xtam qiling; ammo yozuvda «oysaki» dan keyin vergul qo‘yilmasligini yodda tuting."
+    ],
+    "tipsRu": [
+      "Делайте лёгкую интонационную паузу после «... -sa da», прежде чем перейти к главному контраргументу — это придаст речи академическую чёткость.",
+      "Перед «ne var ki», «gelgelelim» и «oysaki» уместна смысловая пауза; на письме после «oysaki» запятая не ставится."
+    ]
+  },
+  "reading": {
+    "title": "Dijital Arşivler mi, Fiziksel Kütüphaneler mi? Akademik Araştırmada Hız ve Derinlik İkilemi",
+    "titleRu": "Цифровые архивы или физические библиотеки? Дилемма скорости и глубины в научном поиске",
+    "passageTr": "Son on yılda üniversite kütüphaneleri, bilgiye erişim biçimini kökten dönüştüren hızlı bir dijitalleşme sürecinden geçti. Bir araştırmacı artık binlerce kilometre uzaktaki nadir bir el yazmasına ya da uluslararası dergi koleksiyonuna birkaç saniye içinde ulaşabilmektedir. Her ne kadar bu dönüşüm akademik üretkenliği olağanüstü hızlandırsa da kütüphane bilimcileri ile tarihçiler arasında derin bir yöntem tartışması sürüyor. Kırk iki üniversitenin 2019 ile 2025 yılları arasındaki kullanım verilerini karşılaştıran kapsamlı bir incelemeye bakılırsa elektronik veri tabanı sorguları yüzde yüz kırk iki oranında artış göstermiştir. Buna karşılık aynı dönemde basılı araştırma kitaplarının uzun süreli ödünç alınma oranı yüzde otuz sekiz gerilemiştir.\n\nİlk bakışta bu tablo fiziksel kütüphanelerin çağını tamamladığı izlenimini uyandırabilir; ne var ki nitel araştırma bulguları durumun o kadar basit olmadığını ortaya koymaktadır. Dijital arama kutularına yalnızca anahtar sözcük yazarak paragraf çeken genç araştırmacılar, metnin bütününü ve tarihsel çerçevesini sık sık gözden kaçırmaktadır. Oysaki bir kaynağın güvenilirliği yalnızca tek bir cümledeki ifadeye değil, eserin yazıldığı dönemin tartışma iklimine bakılarak değerlendirilir. Nitekim deneyimli hakem kurullarına incelettirilen son dönem yüksek lisans tezlerinde, bağlam hatası taşıyan alıntıların yüzde altmış dördünün yalnızca çevrim içi kesit taramasıyla oluşturulduğu saptanmıştır. Gelgelelim dijital araçları tamamen reddetmek de gerçekçi bir çözüm değildir; tam tersine büyük veri analizi ve metin madenciliği gibi alanlarda dijital korpuslar vazgeçilmez bir işlev görür.\n\nBu noktada üniversite yönetimlerinin karşılaştığı asıl ikilem, sınırlı bütçeyi nasıl paylaştıracağıdır. Gerçi dijital abonelik ücretleri her yıl döviz kuruna bağlı olarak yükseliyor, yine de fiziksel arşivlerin iklimlendirme ve restorasyon giderleri de azımsanacak düzeyde değil. Bütçe genişletmek şöyle dursun pek çok kurum mevcut koleksiyonların dijital yedeğini almakta bile zorlanmaktadır. Bununla beraber gerek bilişim uzmanları gerek kütüphaneciler ortak bir yol haritası üzerinde uzlaşmaya başlamıştır. Uzmanlara göre çözüm, hız ile derinlik arasında yapay bir karşıtlık kurmak değil, hibrit okuma kültürünü yaygınlaştırmaktır. İster el yazması ister elektronik dergi kullanılsın, üniversiteler kaynak eleştirisi eğitimini zorunlu kıldığı takdirde bu çelişkili tablo yerini nitelikli bir bilimsel dengeye bırakacaktır; aksi durumda bilgi bolluğu içinde anlam kaybı kaçınılmaz hâle gelecektir.",
+    "question": {
+      "id": "q_tr_b2_11_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Maqolaning birinchi xatboshisida qirq ikkita universitetning 2019–2025-yillardagi ma’lumotlari qanday keskin ziddiyatni ko‘rsatadi?",
+      "textRu": "Какой резкий контраст показывают данные сорока двух университетов за 2019–2025 годы в первом абзаце статьи?",
+      "options": [
+        "Elektron ma’lumotlar bazasi so‘rovlari 142 foizga oshgan, bunga qarshi o‘laroq bosma tadqiqot kitoblarini uzoq muddatga olish 38 foizga kamaygan",
+        "Bosma kitoblar soni 142 foizga oshgan, raqamli ma’lumotlar bazasi obunalari esa 38 foizga qisqargan",
+        "Talabalar soni 38 foizga kamaygan, kutubxona xodimlari soni esa 142 foizga oshgan",
+        "Ham elektron so‘rovlar, ham bosma kitob olish ko‘rsatkichlari bir xil darajada pasaygan"
+      ],
+      "correctIndex": 0,
+      "explanation": "Birinchi xatboshida «elektronik veri tabanı sorguları yüzde yüz kırk iki oranında artış göstermiştir. Buna karşılık aynı dönemde basılı araştırma kitaplarının uzun süreli ödünç alınma oranı yüzde otuz sekiz gerilemiştir» deyilgan.",
+      "explanationRu": "В первом абзаце указано: запросы в электронных базах выросли на 142%, а длительная выдача печатных научных книг снизилась на 38%.",
+      "explanations": [
+        "To‘g‘ri! «Buna karşılık» bog‘lovchisi aynan +142% va -38% ziddiyatini bog‘lagan.",
+        "Matnda o‘sish va pasayish yo‘nalishlari buning mutlaqo teskarisi.",
+        "Matnda talabalar yoki xodimlar soniga doir bunday foizlar keltirilmagan.",
+        "Ikkala ko‘rsatkich bir xil pasaymagan, balki qarama-qarshi yo‘nalishda harakatlangan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_b2_11_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Ikkinchi xatboshiga ko‘ra tajribali taqrizchilar tekshirgan magistrlik dissertatsiyalaridagi kontekst xatoli iqtiboslarning 64 foizi nima bilan bog‘liq?",
+        "textRu": "С чем, согласно второму абзацу, связаны 64% цитат с искажением контекста в проверенных экспертами магистерских диссертациях?",
+        "options": [
+          "Kutubxonada bosma kitoblarning yetishmasligi va ularning eski yozuvda bo‘lishi bilan",
+          "Faqat onlayn qisqa parcha qidiruvi (kalit so‘z orqali kesit olish) bilan cheklanib, asar butunligi va tarixiy muhitini ko‘zdan qochirish bilan",
+          "Tadqiqotchilarning raqamli vositalardan umuman foydalanmasligi bilan",
+          "Xorijiy jurnallarga obuna narxining valyuta kursiga bog‘liqligi bilan"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ikkinchi xatboshida «bağlam hatası taşıyan alıntıların yüzde altmış dördünün yalnızca çevrim içi kesit taramasıyla oluşturulduğu saptanmıştır» deb aniq ko‘rsatilgan.",
+        "explanationRu": "Во втором абзаце установлено, что 64% цитат с ошибками контекста возникли из-за использования исключительно онлайн-поиска по фрагментам без чтения целого текста.",
+        "explanations": [
+          "Matnda bosma kitoblarning eski yozuvdaligi sabab qilib ko‘rsatilmagan.",
+          "To‘g‘ri! Kalit so‘z orqali faqat parcha tortib olish («çevrim içi kesit taraması») kontekst uzilishiga olib kelgan.",
+          "Aksincha, bu xato aynan onlayn qidiruvdan yuzaki foydalanish natijasidir.",
+          "Obuna narxi va valyuta kursi uchinchi xatboshida budjet muammosi sifatida tilga olingan."
+        ]
+      },
+      {
+        "id": "q_tr_b2_11_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Uchinchi xatboshiga ko‘ra muallif tezlik va chuqurlik o‘rtasidagi dilemmani hal qilish uchun qanday yakuniy yechimni ilgari suradi?",
+        "textRu": "Какое итоговое решение дилеммы между скоростью и глубиной предлагает автор в третьем абзаце?",
+        "options": [
+          "Barcha jismoniy arxivlarni yopib, mablag‘ni faqat raqamli obunalarga yo‘naltirish",
+          "Raqamli korpuslar va ma’lumotlar tahlilini butunlay taqiqlash",
+          "Sun’iy qarama-qarshilik o‘rniga gibrid o‘qish madaniyatini kengaytirish va manba tanqidi ta’limini majburiy qilish",
+          "Kutubxonalardan foydalanishni faqat tarixchilar uchun cheklab qo‘yish"
+        ],
+        "correctIndex": 2,
+        "explanation": "Yakuniy xatboshida «çözüm, hız ile derinlik arasında yapay bir karşıtlık kurmak değil, hibrit okuma kültürünü yaygınlaştırmaktır» va «üniversiteler kaynak eleştirisi eğitimini zorunlu kıldığı takdirde...» deb ta’kidlangan.",
+        "explanationRu": "В заключительном абзаце решением названы развитие гибридной культуры чтения и обязательное обучение критике источников.",
+        "explanations": [
+          "Muallif jismoniy arxivlarni yopishni emas, muvozanatli gibrid modelni himoya qiladi.",
+          "Ikkinchi xatboshida raqamli vositalarni butunlay rad etish real yechim emasligi aytilgan.",
+          "To‘g‘ri! Gibrid o‘qish madaniyati + majburiy manba tanqidi ta’limi matnning asosiy xulosasidir.",
+          "Matnda «gerek bilişim uzmanları gerek kütüphaneciler» hamkorligi ko‘rsatilgan, cheklov taklif qilinmagan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_b2_11_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "medium",
+      "text": "So‘zlarni to‘g‘ri B2 yon berish tartibida joylashtiring («Garchi raqamli arxivlar tadqiqotni tezlashtirsa-da, manba tekshiruvi voz kechib bo‘lmaydigan zaruratdir»):",
+      "textRu": "Расставьте слова в верном порядке уступительного предложения уровня B2 («Хотя цифровые архивы ускоряют исследование, проверка источников незаменима»):",
+      "orderedTokens": [
+        "Her",
+        "ne",
+        "kadar",
+        "dijital",
+        "arşivler",
+        "araştırmayı",
+        "hızlandırsa",
+        "da",
+        "kaynak",
+        "denetimi",
+        "vazgeçilmezdir"
+      ],
+      "acceptedAnswers": [
+        "Her ne kadar dijital arşivler araştırmayı hızlandırsa da kaynak denetimi vazgeçilmezdir",
+        "Her ne kadar dijital arşivler araştırmayı hızlandırsa da kaynak denetimi vazgeçilmezdir."
+      ],
+      "explanation": "Yon berish ergash gapi «Her ne kadar» + ega («dijital arşivler») + to‘ldiruvchi («araştırmayı») + shart kesimi va ajratilgan «da» («hızlandırsa da») bilan qurilib, asosiy hukm («kaynak denetimi vazgeçilmezdir») bilan yakunlanadi.",
+      "explanationRu": "Уступительная часть открывается «Her ne kadar», завершается «hızlandırsa da», после чего следует главное утверждение «kaynak denetimi vazgeçilmezdir».",
+      "wrongFeedback": "Gapni «Her ne kadar dijital arşivler araştırmayı hızlandırsa da» bo‘lagi bilan boshlab, «kaynak denetimi vazgeçilmezdir» bilan tugating.",
+      "wrongFeedbackRu": "Начните с уступительной части «Her ne kadar dijital arşivler araştırmayı hızlandırsa da» и завершите её «kaynak denetimi vazgeçilmezdir»."
+    },
+    "freePrompt": {
+      "id": "q_tr_b2_11_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 150,
+      "text": "«Universitetlar bosma kutubxonalarni saqlab qolishi kerakmi yoki to‘liq raqamli tizimga o‘tishi ma’qulmi?» mavzusida kamida 150 so‘zlik muvozanatli B2 insho yozing. Kamida beshta ziddiyat va yon berish bog‘lovchisini (her ne kadar ... -sa da, buna karşılık, ne var ki, oysaki, -masına karşın / -makla birlikte, şöyle dursun / bununla beraber) qo‘llang.",
+      "textRu": "Напишите взвешенное эссе уровня B2 объёмом не менее 150 слов на тему «Следует ли университетам сохранять печатные библиотеки или полностью перейти на цифровой формат?». Используйте не менее пяти связок противопоставления и уступки (her ne kadar ... -sa da, buna karşılık, ne var ki, oysaki, -masına karşın / -makla birlikte, şöyle dursun / bununla beraber).",
+      "contextSnippet": "Esse tuzilmasi: 1) Raqamli tizim afzalligini tan olish (her ne kadar ... -sa da, -makla birlikte) → 2) Kutilmagan cheklovlar (ne var ki, oysaki, buna karşılık) → 3) Qiyosiy dalil va muvozanatli taklif (bununla beraber, gerek ... gerek, aksi durumda).",
+      "sampleResponse": "Bilgiye erişimin hızlandığı çağımızda pek çok üniversite, fiziksel kütüphane alanlarını daraltarak tamamen dijital platformlara geçmeyi tartışmaktadır. Her ne kadar çevrim içi veri tabanları uzak kampüslerdeki araştırmacılara saniyeler içinde kaynak sağlasa da basılı koleksiyonların tümüyle tasfiye edilmesi bilimsel derinlik açısından ciddi bir ikilem doğurmaktadır. Dijital arama araçları tarama süresini büyük ölçüde kısaltmakla birlikte araştırmacıyı yalnızca anahtar sözcüklere odaklanmaya itebilir; ne var ki bir eserin tarihsel bağlamı çoğu zaman sayfalar arasındaki bütünlük içinde kavranır. Buna karşılık fiziksel kütüphaneler, odaklanmış okuma ortamı sunmasının yanı sıra henüz sayısallaştırılmamış nadir arşivleri de gelecek kuşaklara aktarır. Bütçe kısıtlılığı gerekçe gösterilerek basılı alımların durdurulması savunuluyor; oysaki uluslararası elektronik dergi abonelikleri de kur artışına bağlı olarak her yıl ağır maliyetler oluşturmaktadır. Yeni salon inşa etmek şöyle dursun mevcut arşivlerin iklimlendirmesini sürdürmek bile ciddi planlama gerektirir. Bununla beraber gerek veri bilimcilerinin gerek geleneksel araştırmacıların ihtiyaçlarını aynı çatı altında buluşturmak mümkündür. Bütçe baskısının artmasına karşın hibrit bir kütüphane modeli benimsendiği takdirde hem erişim hızı hem de akademik nitelik korunacaktır; aksi durumda bilgi bolluğu içinde eleştirel okuma kültürü zayıflayacaktır.",
+      "rubricCriteria": [
+        {
+          "id": "b2_11_w_c1",
+          "labelUz": "Insho kamida 150 ta turkcha so‘zdan iborat bo‘lib, har ikki nuqtayi nazarni muvozanatli va mantiqiy izchillikda tahlil qiladi",
+          "labelRu": "Эссе объёмом не менее 150 турецких слов, взвешенно и логично рассматривает обе точки зрения"
+        },
+        {
+          "id": "b2_11_w_c2",
+          "labelUz": "Kamida 5 ta B2 ziddiyat va yon berish bog‘lovchisi (her ne kadar ... -sa da, ne var ki, buna karşılık, oysaki, -masına karşın, -makla birlikte, şöyle dursun va b.) sintaktik xatosiz qo‘llangan",
+          "labelRu": "Грамотно употреблены минимум 5 союзов противопоставления и уступки уровня B2"
+        },
+        {
+          "id": "b2_11_w_c3",
+          "labelUz": "«ne ... ne de» va «-masına karşın/rağmen» kelishik/inkor qoidalariga hamda imlo me’yorlariga to‘liq amal qilingan",
+          "labelRu": "Соблюдены падежные, отрицательные и орфографические нормы (включая раздельное «da» и дательный падеж перед «karşın/rağmen»)"
+        }
+      ],
+      "explanation": "Namunaviy esseda yon berish («her ne kadar ... -sa da», «-makla birlikte», «artmasına karşın»), ziddiyat («ne var ki», «buna karşılık», «oysaki»), kuchaytirish («şöyle dursun») va yakuniy muvozanat («bununla beraber», «gerek ... gerek», «aksi durumda») akademik uslubda uyg‘un qo‘llangan.",
+      "explanationRu": "В образце гармонично объединены все ключевые классы связок B2: уступка, противопоставление, усиление и условный итог."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_b2_11_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek talaba «Na yangi manba, na yetarli vaqt topildi; ustiga-ustak ogohlantirganimizga qaramay ma’lumotlar tekshirilmadi» gapida ikki joyda interferensiya xatosi qildi («ne ... ne de» bilan ikki karra inkor va «rağmen» oldida kelishik tushirishi). To‘g‘ri turkcha gapni tanlang:",
+      "textRu": "Ученик допустил две ошибки интерференции (двойное отрицание с «ne ... ne de» и пропуск дательного падежа перед «rağmen»). Выберите верный турецкий вариант:",
+      "sentenceWithError": "Ne yeni kaynak ne de yeterli zaman bulunamadı; üstelik uyarmamız rağmen veriler kontrol edilmedi.",
+      "options": [
+        "Ne yeni kaynak ne de yeterli zaman bulundu; üstelik uyarmamıza rağmen veriler kontrol edilmedi.",
+        "Ne yeni kaynak ne de yeterli zaman bulunamadı; üstelik uyarmamıza rağmen veriler kontrol edilmedi.",
+        "Ne yeni kaynak ne de yeterli zaman bulundu; üstelik uyarmamız rağmen veriler kontrol edilmedi.",
+        "Gerek yeni kaynak gerek yeterli zaman bulunmadı; üstelik uyardığımız rağmen veriler kontrol edilmedi."
+      ],
+      "correctIndex": 0,
+      "explanation": "Standart turk tilida «ne ... ne de» bilan kesim tasdiqda keladi («bulundu»), «rağmen» ko‘makchisi esa oldingi harakat nomidan jo‘nalish kelishigini («-a») talab qiladi: «uyarmamıza rağmen».",
+      "explanationRu": "В стандартном турецком «ne ... ne de» сочетается с утвердительным глаголом («bulundu»), а послелог «rağmen» требует дательного падежа: «uyarmamıza rağmen».",
+      "explanations": [
+        "To‘g‘ri! Ham «ne ... ne de + bulundu», ham «uyarmamıza rağmen» to‘liq adabiy me’yorga mos.",
+        "«ne ... ne de» bilan «bulunamadı» ikki karra inkor xatosini qoldirgan.",
+        "«uyarmamız rağmen» da jo‘nalish kelishigi («-a») tushib qolgan.",
+        "«gerek ... gerek» inkor ma’nosi uchun mos emas, «uyardığımız rağmen» esa noto‘g‘ri birikma («uyardığımız hâlde» yoki «uyarmamıza rağmen» bo‘lishi kerak)."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_b2_11_001",
+      "lemma": "ancak",
+      "pos": "bağlaç",
+      "uz": "biroq, ammo; faqat",
+      "ru": "однако, но; лишь, только",
+      "exampleTr": "Önerilen bütçe taslağı ilk bakışta makul görünüyor; ancak uzun vadeli bakım giderleri hesaba katılmamış.",
+      "exampleUz": "Taklif etilgan budjet loyihasi bir qarashda maqbul ko‘rinadi, biroq uzoq muddatli texnik xizmat xarajatlari hisobga olinmagan.",
+      "exampleRu": "Предложенный проект бюджета на первый взгляд выглядит разумным, однако долгосрочные расходы на обслуживание не учтены.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_11_002",
+      "lemma": "fakat",
+      "pos": "bağlaç",
+      "uz": "ammo, biroq",
+      "ru": "но, однако",
+      "exampleTr": "Yeni yazılım veri işleme hızını iki katına çıkardı fakat eski cihazlarla tam uyum sağlamadı.",
+      "exampleUz": "Yangi dastur ma’lumotlarni qayta ishlash tezligini ikki barobar oshirdi, ammo eski qurilmalar bilan to‘liq mos tushmadi.",
+      "exampleRu": "Новое программное обеспечение удвоило скорость обработки данных, но не обеспечило полной совместимости со старыми устройствами.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_11_003",
+      "lemma": "lakin",
+      "pos": "bağlaç",
+      "uz": "lekin, biroq (adabiy-rasmiy uslubda)",
+      "ru": "однако, но (книжн.)",
+      "exampleTr": "Taraflar temel ilkelerde uzlaşmaya yaklaştı lakin teslimat takvimi konusunda görüş ayrılığı sürdü.",
+      "exampleUz": "Tomonlar asosiy tamoyillar bo‘yicha kelishuvga yaqinlashdi, lekin yetkazib berish jadvali borasida fikr ayriligi saqlanib qoldi.",
+      "exampleRu": "Стороны приблизились к согласию по базовым принципам, однако по графику поставок разногласия сохранились.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_11_004",
+      "lemma": "gerçi",
+      "pos": "bağlaç",
+      "uz": "garchi, to‘g‘ri (yon berish ma’nosida)",
+      "ru": "хотя, правда, по правде говоря",
+      "exampleTr": "Gerçi ilk denemede beklenen verimi alamadık ama elde ettiğimiz veriler ikinci aşamaya ışık tuttu.",
+      "exampleUz": "Garchi birinchi urinishda kutilgan samarani olmagan bo‘lsak-da, to‘plagan ma’lumotlarimiz ikkinchi bosqichga yo‘l ochdi.",
+      "exampleRu": "Хотя в первой попытке мы не получили ожидаемого результата, собранные данные помогли на втором этапе.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_11_005",
+      "lemma": "yine de",
+      "pos": "bağlaç",
+      "uz": "shunga qaramay, baribir",
+      "ru": "тем не менее, всё же",
+      "exampleTr": "Piyasa koşulları beklenenden zorlu geçti; yine de şirketimiz yılı istikrarlı bir büyümeyle kapattı.",
+      "exampleUz": "Bozor sharoitlari kutilganidan og‘irroq kechdi; shunga qaramay, kompaniyamiz yilni barqaror o‘sish bilan yakunladi.",
+      "exampleRu": "Рыночные условия оказались сложнее ожидаемых; тем не менее наша компания закрыла год со стабильным ростом.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_11_006",
+      "lemma": "gelgelelim",
+      "pos": "bağlaç",
+      "uz": "biroq, ammo gap shundaki",
+      "ru": "однако, но вот в чём беда",
+      "exampleTr": "Kâğıt üzerinde proje kusursuz tasarlanmış; gelgelelim saha uygulamasında ciddi kaynak sıkıntısı doğuyor.",
+      "exampleUz": "Qog‘ozda loyiha mukammal ishlab chiqilgan, biroq amaliyotda jiddiy resurs tanqisligi yuzaga kelmoqda.",
+      "exampleRu": "На бумаге проект продуман безупречно; однако на практике возникает серьёзная нехватка ресурсов.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_11_007",
+      "lemma": "gel gör ki",
+      "pos": "bağlaç",
+      "uz": "biroq, afsuski shunday bo‘lib chiqdiki",
+      "ru": "однако, но как оказалось (к сожалению)",
+      "exampleTr": "Konferans için tüm hazırlıklar haftalar öncesinden tamamlandı; gel gör ki yoğun kar yağışı ulaşımı aksattı.",
+      "exampleUz": "Konferensiya uchun barcha tayyorgarliklar haftalar oldin tugallandi, biroq kuchli qor yog‘ishi transport harakatini izdan chiqardi.",
+      "exampleRu": "Вся подготовка к конференции завершилась за несколько недель до начала; однако сильный снегопад нарушил транспортное сообщение.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_11_008",
+      "lemma": "şu var ki",
+      "pos": "bağlaç",
+      "uz": "biroq shuni hisobga olish kerakki",
+      "ru": "однако следует учитывать, что",
+      "exampleTr": "Uzaktan eğitim erişimi kolaylaştırıyor; şu var ki öğrencilerin kendi disiplinini koruması büyük önem taşıyor.",
+      "exampleUz": "Masofaviy ta’lim qulaylik yaratmoqda, biroq shuni unutmaslik kerakki, o‘quvchilarning o‘z intizomini saqlashi katta ahamiyatga ega.",
+      "exampleRu": "Дистанционное обучение упрощает доступ к знаниям; однако следует учитывать, что самодисциплина учащихся имеет огромное значение.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_11_009",
+      "lemma": "şu da var ki",
+      "pos": "bağlaç",
+      "uz": "yana bir jihati shuki",
+      "ru": "кроме того, есть и такое обстоятельство",
+      "exampleTr": "Yeni cihazın başlangıç maliyeti biraz yüksek; şu da var ki elektrik tasarrufuyla farkı bir yılda kapatıyor.",
+      "exampleUz": "Yangi qurilmaning boshlang‘ich narxi biroz yuqori; yana bir jihati shuki, elektr tejash hisobiga farqni bir yilda qoplaydi.",
+      "exampleRu": "Начальная стоимость нового прибора немного высока; вместе с тем за счёт экономии электроэнергии он окупает разницу за год.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_11_010",
+      "lemma": "bununla beraber",
+      "pos": "bağlaç",
+      "uz": "shu bilan birga, shunga qaramay",
+      "ru": "вместе с тем, тем не менее",
+      "exampleTr": "Rapor oldukça kapsamlı hazırlanmış; bununla beraber bölgesel karşılaştırma verilerinin eklenmesi yararlı olur.",
+      "exampleUz": "Hisobot juda keng qamrovli tayyorlangan; shu bilan birga, hududiy qiyoslash ma’lumotlarini qo‘shish foydali bo‘ladi.",
+      "exampleRu": "Отчёт подготовлен весьма обстоятельно; вместе с тем было бы полезно добавить данные регионального сравнения.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_11_011",
+      "lemma": "buna mukabil",
+      "pos": "bağlaç",
+      "uz": "buning evaziga, buning qarshisida",
+      "ru": "взамен этого, в противовес этому",
+      "exampleTr": "Kış aylarında konaklama talebi düştü; buna mukabil kültür turlarına olan ilgi belirgin biçimde arttı.",
+      "exampleUz": "Qish oylarida mehmonxonalarga talab pasaydi; buning qarshisida madaniy sayohatlarga qiziqish sezilarli darajada ortdi.",
+      "exampleRu": "В зимние месяцы спрос на проживание снизился; в противовес этому интерес к культурным турам заметно вырос.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_11_012",
+      "lemma": "bunun aksine",
+      "pos": "bağlaç",
+      "uz": "buning aksiga, buning teskarisi o‘laroq",
+      "ru": "напротив, в противоположность этому",
+      "exampleTr": "Birçok uzman tüketimin yavaşlayacağını öngördü; bunun aksine yılın ikinci yarısında siparişler rekor kırdı.",
+      "exampleUz": "Ko‘plab mutaxassislar iste’mol sekinlashishini taxmin qildi; buning aksiga, yilning ikkinchi yarmida buyurtmalar rekord o‘rnatdi.",
+      "exampleRu": "Многие эксперты прогнозировали замедление потребления; напротив, во второй половине года заказы побили рекорд.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_11_013",
+      "lemma": "tam tersine",
+      "pos": "zarf",
+      "uz": "mutlaqo aksincha, butunlay teskarisi",
+      "ru": "как раз наоборот, с точностью до наоборот",
+      "exampleTr": "Yeni düzenleme iş yükünü artırmadı; tam tersine gereksiz bürokratik adımları ortadan kaldırarak süreci hızlandırdı.",
+      "exampleUz": "Yangi tartib ish yukini oshirmadi; mutlaqo aksincha, ortiqcha byurokratik bosqichlarni yo‘qotib jarayonni tezlashtirdi.",
+      "exampleRu": "Новое правило не увеличило нагрузку; как раз наоборот, оно ускорило процесс, убрав лишние бюрократические шаги.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_11_014",
+      "lemma": "öbür yandan",
+      "pos": "bağlaç",
+      "uz": "boshqa tomondan",
+      "ru": "с другой стороны",
+      "exampleTr": "Otomasyon üretim maliyetlerini düşürüyor; öbür yandan çalışanların yeni beceriler kazanmasını zorunlu kılıyor.",
+      "exampleUz": "Avtomatlashtirish ishlab chiqarish xarajatlarini kamaytirmoqda; boshqa tomondan, xodimlarning yangi ko‘nikmalar egallashini talab qilmoqda.",
+      "exampleRu": "Автоматизация снижает производственные издержки; с другой стороны, она требует от работников освоения новых навыков.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_11_015",
+      "lemma": "ne yazık ki",
+      "pos": "ifade",
+      "uz": "afsuski, ming afsus",
+      "ru": "к сожалению, увы",
+      "exampleTr": "Proje başvurusu tüm teknik ölçütleri karşılıyordu; ne yazık ki son teslim saati kaçırıldığı için değerlendirmeye alınmadı.",
+      "exampleUz": "Loyiha arizasi barcha texnik mezonlarga javob berardi; afsuski, oxirgi topshirish vaqti o‘tib ketgani uchun ko‘rib chiqilmadi.",
+      "exampleRu": "Заявка на проект соответствовала всем техническим критериям; к сожалению, из-за пропуска крайнего срока её не приняли к рассмотрению.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_11_016",
+      "lemma": "yalnız",
+      "pos": "bağlaç",
+      "uz": "faqat, biroq (cheklovchi bog‘lovchi)",
+      "ru": "только, однако (ограничительный союз)",
+      "exampleTr": "Belgeyi elektronik ortamda hemen onaylayabiliriz; yalnız ıslak imzalı aslını hafta sonuna kadar ulaştırmanız gerekiyor.",
+      "exampleUz": "Hujjatni elektron tizimda darhol tasdiqlashimiz mumkin; faqat jonli imzoli asl nusxasini hafta oxirigacha yetkazishingiz kerak.",
+      "exampleRu": "Мы можем сразу утвердить документ в электронном виде; только оригинал с живой подписью нужно доставить до конца недели.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_11_017",
+      "lemma": "hatta",
+      "pos": "bağlaç",
+      "uz": "hatto, buning ustiga",
+      "ru": "даже, более того",
+      "exampleTr": "Katılımcıların tamamı öneriyi destekledi; hatta iki bölüm pilot uygulamaya gönüllü olarak öncülük etmek istedi.",
+      "exampleUz": "Ishtirokchilarning barchasi taklifni qo‘llab-quvvatladi; hatto ikki bo‘lim sinov loyihasiga ko‘ngilli ravishda yetakchilik qilishni istadi.",
+      "exampleRu": "Все участники поддержали предложение; более того, два отдела добровольно вызвались возглавить пилотное внедрение.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_11_018",
+      "lemma": "üstüne üstlük",
+      "pos": "bağlaç",
+      "uz": "ustiga-ustak, yetmagandek",
+      "ru": "вдобавок ко всему, к тому же",
+      "exampleTr": "Tedarikçi teslimatı üç gün geciktirdi; üstüne üstlük gönderilen ürünlerin bir kısmı hasarlı çıktı.",
+      "exampleUz": "Yetkazib beruvchi yukni uch kun kechiktirdi; ustiga-ustak, yuborilgan mahsulotlarning bir qismi shikastlangan chiqdi.",
+      "exampleRu": "Поставщик задержал доставку на три дня; вдобавок ко всему часть присланных товаров оказалась повреждена.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_11_019",
+      "lemma": "şöyle dursun",
+      "pos": "edat",
+      "uz": "u yoqda tursin, tugul",
+      "ru": "не говоря уже о, куда там",
+      "exampleTr": "Kâr elde etmek şöyle dursun, firma ilk iki yılda temel işletme masraflarını bile güçlükle karşıladı.",
+      "exampleUz": "Foyda olish u yoqda tursin, firma dastlabki ikki yilda asosiy operatsion xarajatlarni ham zo‘rg‘a qopladi.",
+      "exampleRu": "Не говоря уже о получении прибыли, в первые два года фирма с трудом покрывала даже базовые операционные расходы.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_11_020",
+      "lemma": "nerede kaldı ki",
+      "pos": "ifade",
+      "uz": "qayoqda, u yoqda tursin",
+      "ru": "где уж там, не говоря уже о том чтобы",
+      "exampleTr": "Şehir içi ana arterlerde bile trafik rahatlamadı; nerede kaldı ki çevre yollarındaki yoğunluk azalsın.",
+      "exampleUz": "Shahar ichidagi asosiy ko‘chalarda ham tirbandlik kamaymadi; halqa yo‘llaridagi gavjumlik kamayishi qayoqda.",
+      "exampleRu": "Движение не разгрузилось даже на главных городских магистралях; где уж там снизиться заторам на объездных дорогах.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_11_021",
+      "lemma": "ister ... ister",
+      "pos": "bağlaç",
+      "uz": "xoh ... xoh, baribir",
+      "ru": "будь то ... или, хочешь ... хочешь",
+      "exampleTr": "Başvurunuzu ister çevrim içi portaldan ister şubeye gelerek şahsen teslim edebilirsiniz.",
+      "exampleUz": "Arizangizni xoh onlayn portal orqali, xoh filialga kelib shaxsan topshirishingiz mumkin.",
+      "exampleRu": "Вы можете подать заявку как через онлайн-портал, так и лично в отделении.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_11_022",
+      "lemma": "gerek ... gerek",
+      "pos": "bağlaç",
+      "uz": "ham ... ham, xoh ... xoh (rasmiy uslubda)",
+      "ru": "как ... так и",
+      "exampleTr": "Gerek akademik araştırmalarda gerekse kurumsal raporlarda verilerin doğrulanması zorunludur.",
+      "exampleUz": "Ham ilmiy tadqiqotlarda, ham korporativ hisobotlarda ma’lumotlarni tekshirish majburiydir.",
+      "exampleRu": "Как в академических исследованиях, так и в корпоративных отчётах проверка данных обязательна.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_11_023",
+      "lemma": "ne ... ne de",
+      "pos": "bağlaç",
+      "uz": "na ... na",
+      "ru": "ни ... ни",
+      "exampleTr": "Toplantıda ne maliyet dağılımı netleşti ne de teslimat tarihine ilişkin kesin bir takvim oluşturuldu.",
+      "exampleUz": "Yig‘ilishda na xarajatlar taqsimoti aniqlashdi, na yetkazib berish sanasiga oid qat’iy jadval tuzildi.",
+      "exampleRu": "На совещании не прояснилось ни распределение затрат, ни был составлен точный график поставки.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_11_024",
+      "lemma": "-sa da / -se de",
+      "pos": "ifade",
+      "uz": "...-sa ham, ...-ga qaramay (yon berish qurilmasi)",
+      "ru": "хотя бы и, даже если (уступительная конструкция)",
+      "exampleTr": "Projenin ilk bütçesi sınırlı görünse de aşamalı yatırım planıyla tüm hedeflere ulaşılabilir.",
+      "exampleUz": "Loyihaning dastlabki budjeti cheklangan ko‘rinsa-da, bosqichma-bosqich sarmoya rejasi bilan barcha maqsadlarga erishish mumkin.",
+      "exampleRu": "Хотя первоначальный бюджет проекта кажется ограниченным, при поэтапном плане инвестиций можно достичь всех целей.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_11_025",
+      "lemma": "-sa bile / -se bile",
+      "pos": "ifade",
+      "uz": "hatto ...-sa ham",
+      "ru": "даже если",
+      "exampleTr": "Hava koşulları hafta sonu ağırlaşsa bile acil onarım ekipleri sahada kesintisiz çalışmayı sürdürecek.",
+      "exampleUz": "Dam olish kunlari ob-havo sharoiti og‘irlashsa ham, avariya ta’mirlash guruhlari joylarda uzluksiz ishlashni davom ettiradi.",
+      "exampleRu": "Даже если на выходных погодные условия ухудшатся, аварийные ремонтные бригады продолжат непрерывную работу на местах.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_11_026",
+      "lemma": "-dığı hâlde",
+      "pos": "ifade",
+      "uz": "... bo‘lganiga qaramay, ... holda",
+      "ru": "несмотря на то что, хотя (фактический контраст)",
+      "exampleTr": "Defalarca yazılı uyarı gönderildiği hâlde sözleşmedeki güvenlik standartları hâlâ güncellenmedi.",
+      "exampleUz": "Bir necha bor yozma ogohlantirish yuborilganiga qaramay, shartnomadagi xavfsizlik standartlari hanuz yangilanmadi.",
+      "exampleRu": "Несмотря на неоднократные письменные предупреждения, стандарты безопасности в договоре до сих пор не обновлены.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_11_027",
+      "lemma": "-masına rağmen",
+      "pos": "ifade",
+      "uz": "... qilishiga / bo‘lishiga qaramay",
+      "ru": "несмотря на то что",
+      "exampleTr": "Ekipte deneyim farkı bulunmasına rağmen ortak çalışma kültürü sayesinde proje zamanında teslim edildi.",
+      "exampleUz": "Jamoada tajriba farqi mavjudligiga qaramay, hamjihat ishlash madaniyati tufayli loyiha o‘z vaqtida topshirildi.",
+      "exampleRu": "Несмотря на разницу в опыте внутри команды, благодаря культуре совместной работы проект был сдан вовремя.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_11_028",
+      "lemma": "-masına karşın",
+      "pos": "ifade",
+      "uz": "... bo‘lishiga qarshi o‘laroq, ...-ga qaramasdan",
+      "ru": "вопреки тому что, несмотря на",
+      "exampleTr": "Üretim maliyetlerinin yıl boyunca yükselmesine karşın firma tüketici fiyatlarını sabit tutmayı başardı.",
+      "exampleUz": "Ishlab chiqarish xarajatlari yil davomida oshganiga qaramay, firma iste’molchi narxlarini barqaror ushlab turishga erishdi.",
+      "exampleRu": "Вопреки росту производственных издержек в течение года, фирме удалось удержать потребительские цены стабильными.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_11_029",
+      "lemma": "-makla birlikte",
+      "pos": "ifade",
+      "uz": "... qilish bilan birga, ...-sa-da",
+      "ru": "наряду с тем что, хотя и",
+      "exampleTr": "Bu model kısa vadede yüksek verim sağlamakla birlikte düzenli teknik destek gerektirmektedir.",
+      "exampleUz": "Ushbu model qisqa muddatda yuqori samara berish bilan birga muntazam texnik ko‘makni talab qiladi.",
+      "exampleRu": "Хотя эта модель обеспечивает высокую эффективность в краткосрочной перспективе, она требует регулярной техподдержки.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_11_030",
+      "lemma": "ne kadar ... -sa da",
+      "pos": "ifade",
+      "uz": "qanchalik ...-masin",
+      "ru": "как бы ни, сколько бы ни",
+      "exampleTr": "Bir araştırma ne kadar titiz planlansa da saha aşamasında beklenmedik değişkenler ortaya çıkabilir.",
+      "exampleUz": "Tadqiqot qanchalik puxta rejalashtirilgan bo‘lsa-da, dala bosqichida kutilmagan omillar yuzaga chiqishi mumkin.",
+      "exampleRu": "Как бы тщательно ни планировалось исследование, на полевом этапе могут возникнуть непредвиденные переменные.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_11_031",
+      "lemma": "her şeye rağmen",
+      "pos": "ifade",
+      "uz": "hamma narsaga qaramay, baribir",
+      "ru": "несмотря ни на что",
+      "exampleTr": "Yıl içinde pek çok ekonomik dalgalanma ve zorluk yaşandı; ekip her şeye rağmen motivasyonunu korudu.",
+      "exampleUz": "Yil davomida ko‘plab iqtisodiy tebranishlar va qiyinchiliklar yuz berdi; jamoa hamma narsaga qaramay ishtiyoqini saqlab qoldi.",
+      "exampleRu": "В течение года произошло немало экономических колебаний и трудностей; команда, несмотря ни на что, сохранила мотивацию.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_11_032",
+      "lemma": "aksi durumda",
+      "pos": "ifade",
+      "uz": "aks holda, boshqacha vaziyatda",
+      "ru": "в противном случае",
+      "exampleTr": "Eksik imzaların cuma akşamına kadar tamamlanması şart; aksi durumda ihale başvurusu geçersiz sayılacak.",
+      "exampleUz": "Yetishmayotgan imzolarni juma oqshomigacha yakunlash shart; aks holda tender arizasi haqiqiy emas deb topiladi.",
+      "exampleRu": "Недостающие подписи необходимо собрать до вечера пятницы; в противном случае тендерная заявка будет признана недействительной.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_11_033",
+      "lemma": "bir yana",
+      "pos": "ifade",
+      "uz": "bir chetga qo‘yib turganda, u yoqda tursin",
+      "ru": "помимо того что, оставив в стороне",
+      "exampleTr": "Ekonomik kazancı bir yana, bu proje iki komşu ülke arasındaki kültürel bağları da güçlendiriyor.",
+      "exampleUz": "Iqtisodiy foydasi bir chetda tursin, ushbu loyiha ikki qo‘shni mamlakat o‘rtasidagi madaniy rishtalarni ham mustahkamlamoqda.",
+      "exampleRu": "Помимо экономической выгоды, этот проект также укрепляет культурные связи между двумя соседними странами.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_11_034",
+      "lemma": "bir bakıma",
+      "pos": "zarf",
+      "uz": "bir jihatdan, ma’lum ma’noda",
+      "ru": "в некотором смысле, с одной стороны",
+      "exampleTr": "Geciken bu güncelleme bir bakıma güvenlik açıklarını önceden fark etmemize fırsat verdi.",
+      "exampleUz": "Kechikkan ushbu yangilanish bir jihatdan xavfsizlik bo‘shliqlarini oldindan payqashimizga imkon berdi.",
+      "exampleRu": "Задержавшееся обновление в некотором смысле дало нам возможность заранее обнаружить уязвимости безопасности.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_11_035",
+      "lemma": "bir ölçüde",
+      "pos": "zarf",
+      "uz": "ma’lum darajada, qisman",
+      "ru": "в определённой степени, до некоторой степени",
+      "exampleTr": "Yeni indirim kampanyası satışları bir ölçüde canlandırsa da kalıcı büyüme için ürün çeşitliliği gerekiyor.",
+      "exampleUz": "Yangi chegirma aksiyasi savdoni ma’lum darajada jonlantirgan bo‘lsa-da, barqaror o‘sish uchun mahsulot xilma-xilligi zarur.",
+      "exampleRu": "Хотя новая акция со скидками в определённой степени оживила продажи, для устойчивого роста нужно расширить ассортимент.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_11_036",
+      "lemma": "karşıtlık",
+      "pos": "isim",
+      "uz": "qarama-qarshilik, ziddiyat",
+      "ru": "противоположность, контраст, противоречие",
+      "exampleTr": "Makalede geleneksel eğitim anlayışı ile dijital öğrenme yöntemleri arasındaki karşıtlık dengeli biçimde incelenmiş.",
+      "exampleUz": "Maqolada an’anaviy ta’lim yondashuvi bilan raqamli o‘qitish usullari o‘rtasidagi qarama-qarshilik muvozanatli tahlil qilingan.",
+      "exampleRu": "В статье сбалансированно проанализирован контраст между традиционным подходом к образованию и цифровыми методами обучения.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_11_037",
+      "lemma": "tezat",
+      "pos": "isim",
+      "uz": "keskin ziddiyat, qarama-qarshilik",
+      "ru": "контраст, резкое противоречие",
+      "exampleTr": "Şirketin çevre dostu reklamları ile üretim süreçlerindeki yüksek atık oranı arasında ciddi bir tezat dikkat çekiyor.",
+      "exampleUz": "Kompaniyaning ekologik reklamalari bilan ishlab chiqarish jarayonidagi yuqori chiqindi darajasi o‘rtasida keskin ziddiyat ko‘zga tashlanmoqda.",
+      "exampleRu": "Между экологичной рекламой компании и высоким уровнем отходов в производстве бросается в глаза резкое противоречие.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_11_038",
+      "lemma": "ikilem",
+      "pos": "isim",
+      "uz": "dilemma, ikki yo‘l orasida qolish",
+      "ru": "дилемма",
+      "exampleTr": "Yöneticiler çoğu zaman hızlı büyüme ile sürdürülebilir kaliteyi koruma arasında zorlu bir ikilem yaşar.",
+      "exampleUz": "Rahbarlar ko‘pincha tez o‘sish bilan barqaror sifatni saqlab qolish o‘rtasida murakkab dilemmaga duch keladilar.",
+      "exampleRu": "Руководители нередко сталкиваются со сложной дилеммой между быстрым ростом и сохранением стабильного качества.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_11_039",
+      "lemma": "çelişkili",
+      "pos": "sıfat",
+      "uz": "ziddiyatli, bir-biriga zid",
+      "ru": "противоречивый",
+      "exampleTr": "Farklı kurumlardan gelen çelişkili açıklamalar yatırımcıların kısa vadeli planlarını gözden geçirmesine yol açtı.",
+      "exampleUz": "Turli idoralardan kelgan ziddiyatli bayonotlar investorlarning qisqa muddatli rejalarini qayta ko‘rib chiqishiga sabab bo‘ldi.",
+      "exampleRu": "Противоречивые заявления различных ведомств заставили инвесторов пересмотреть свои краткосрочные планы.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_11_040",
+      "lemma": "kısmen",
+      "pos": "zarf",
+      "uz": "qisman",
+      "ru": "частично, отчасти",
+      "exampleTr": "Eleştirilerinizde kısmen haklısınız; yine de geçiş sürecindeki teknik kısıtları da hesaba katmak gerekiyor.",
+      "exampleUz": "Tanqidlaringizda qisman haqsiz; shunga qaramay, o‘tish davridagi texnik cheklovlarni ham inobatga olish kerak.",
+      "exampleRu": "В своей критике вы отчасти правы; тем не менее необходимо учитывать и технические ограничения переходного периода.",
+      "topic": "Ziddiyat va yon berish bog‘lovchilari (buna karşılık, ne var ki, her ne kadar ... -sa da, oysaki)",
+      "cefrLevel": "B2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_b2_11_1",
+      "front": "Gelgelelim",
+      "ipa": "[gel-ge-LE-lim]",
+      "partOfSpeech": "bağlaç",
+      "backUz": "Biroq, ammo gap shundaki",
+      "backRu": "Однако, но дело в том, что",
+      "example": "Rapor tasarım açısından kusursuz; gelgelelim kaynakça bölümü eksik bırakılmış.",
+      "exampleUz": "Hisobot dizayn jihatidan benuqson; biroq gap shundaki, adabiyotlar bo‘limi chala qoldirilgan.",
+      "exampleRu": "Отчёт безупречен по оформлению; однако дело в том, что раздел библиографии остался неполным."
+    },
+    {
+      "id": "fc_tr_b2_11_2",
+      "front": "Buna mukabil",
+      "ipa": "[bu-NA mu-ka:-BİL]",
+      "partOfSpeech": "bağlaç",
+      "backUz": "Buning evaziga, buning qarshisida («muqobil» emas!)",
+      "backRu": "Взамен этого, напротив (не «альтернатива»)",
+      "example": "Arama hızı belirgin biçimde arttı; buna mukabil derin okuma süresi azaldı.",
+      "exampleUz": "Qidiruv tezligi sezilarli oshdi; buning evaziga chuqur mutolaa vaqti kamaydi.",
+      "exampleRu": "Скорость поиска заметно возросла; взамен этого время глубокого чтения сократилось."
+    },
+    {
+      "id": "fc_tr_b2_11_3",
+      "front": "-makla birlikte",
+      "ipa": "[-MAK-la bir-lik-TE]",
+      "partOfSpeech": "ifade",
+      "backUz": "... qilish bilan birga, ...-sa-da",
+      "backRu": "Хотя и, наряду с тем что",
+      "example": "Bütçe sınırlı olmakla birlikte temel arşiv projeleri kesintisiz sürüyor.",
+      "exampleUz": "Budjet cheklangan bo‘lsa-da, asosiy arxiv loyihalari uzluksiz davom etmoqda.",
+      "exampleRu": "Хотя бюджет и ограничен, основные архивные проекты продолжаются без перебоев."
+    },
+    {
+      "id": "fc_tr_b2_11_4",
+      "front": "-masına karşın",
+      "ipa": "[-ma-sı-NA KAR-şın]",
+      "partOfSpeech": "ifade",
+      "backUz": "... bo‘lishiga qarshi o‘laroq, ...-ga qaramasdan",
+      "backRu": "Вопреки тому что, несмотря на",
+      "example": "Yeni salonun açılmasına karşın basılı kitap ödünç alma oranı düşmeye devam etti.",
+      "exampleUz": "Yangi zal ochilganiga qaramasdan bosma kitob olish ko‘rsatkichi pasayishda davom etdi.",
+      "exampleRu": "Несмотря на открытие нового зала, выдача печатных книг продолжила снижаться."
+    },
+    {
+      "id": "fc_tr_b2_11_5",
+      "front": "Şöyle dursun",
+      "ipa": "[ŞÖY-le DUR-sun]",
+      "partOfSpeech": "edat",
+      "backUz": "U yoqda tursin, tugul",
+      "backRu": "Не говоря уже о, куда там",
+      "example": "Laboratuvarı genişletmek şöyle dursun mevcut cihazların bakımı bile ertelendi.",
+      "exampleUz": "Laboratoriyani kengaytirish u yoqda tursin, mavjud qurilmalar ta’miri ham kechiktirildi.",
+      "exampleRu": "Не говоря уже о расширении лаборатории, отложили даже обслуживание нынешних приборов."
+    },
+    {
+      "id": "fc_tr_b2_11_6",
+      "front": "İkilem",
+      "ipa": "[i-ki-LEM]",
+      "partOfSpeech": "isim",
+      "backUz": "Dilemma, ikki murakkab yo‘l orasida qolish",
+      "backRu": "Дилемма",
+      "example": "Kütüphaneler bugün hız ile derinlik arasında ciddi bir ikilemle karşı karşıyadır.",
+      "exampleUz": "Kutubxonalar bugun tezlik va chuqurlik o‘rtasida jiddiy dilemma qarshisida turibdi.",
+      "exampleRu": "Библиотеки сегодня стоят перед серьёзной дилеммой между скоростью и глубиной."
+    },
+    {
+      "id": "fc_tr_b2_11_7",
+      "front": "Tezat",
+      "ipa": "[te-ZAT]",
+      "partOfSpeech": "isim",
+      "backUz": "Keskin ziddiyat, qarama-qarshilik",
+      "backRu": "Резкий контраст, противоречие",
+      "example": "Söylem ile uygulama arasındaki keskin tezat araştırmacıların gözünden kaçmadı.",
+      "exampleUz": "Bayonot bilan amaliyot o‘rtasidagi keskin ziddiyat tadqiqotchilar nazaridan chetda qolmadi.",
+      "exampleRu": "Резкий контраст между заявлениями и практикой не ускользнул от внимания исследователей."
+    },
+    {
+      "id": "fc_tr_b2_11_8",
+      "front": "Çelişkili",
+      "ipa": "[çe-liş-ki-Lİ]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Ziddiyatli, bir-biriga zid",
+      "backRu": "Противоречивый",
+      "example": "Aynı dönem için yayımlanan iki raporda birbirinden çelişkili oranlar yer alıyor.",
+      "exampleUz": "Aynan bir davr uchun e’lon qilingan ikki hisobotda bir-biriga zid foizlar keltirilgan.",
+      "exampleRu": "В двух отчётах за один и тот же период приводятся противоречащие друг другу показатели."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_b2_11_m1",
+      "skillDomain": "reading",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Dekan: Yeni dijital veri tabanı öğrencilerin kaynak tarama süresini yarıya indirdi; artık basılı kütüphaneye ek bütçe ayırmaya gerek kalmadı diye düşünüyorum.",
+        "Bölüm Başkanı: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Dekanning fikridagi ijobiy jihatni tan olib, so‘ngra rasmiy B2 yon berish va qarshi dalil bilan e’tiroz bildiruvchi eng mos javobni tanlang:",
+      "textRu": "Выберите наиболее академичный ответ уровня B2, в котором сначала признаётся довод декана, а затем формулируется контраргумент:",
+      "options": [
+        "Hayır, dijital sistem tamamen gereksizdir; kimse onu kullanmıyor.",
+        "Her ne kadar dijital erişim hızı büyük bir avantaj sağlasa da henüz taranmamış nadir kaynaklar için fiziksel arşivler vazgeçilmezdir; buna karşılık bütçeyi hibrit bir planla paylaştırabiliriz.",
+        "Ne basılı kitap ne de dijital arşiv kullanılmamalıdır, aksi durumda hız artar.",
+        "Gerçi hız yarıya indi olsa da basılı kütüphaneyi kapatmak şöyle dursun bütçe çok yüksektir."
+      ],
+      "correctIndex": 1,
+      "explanation": "Akademik munozarada «Her ne kadar ... -sa da» bilan qarshi tomon dalili e’tirof etiladi, so‘ngra «buna karşılık» bilan muvozanatli muqobil taklif kiritiladi.",
+      "explanationRu": "В академической дискуссии сперва делается уступка («Her ne kadar ... -sa da»), а затем предлагается взвешенное решение через «buna karşılık».",
+      "explanations": [
+        "Bu javob qarshi tomonning faktini mutlaqo inkor qiladi va bahs etikasiga mos emas.",
+        "To‘g‘ri! Yon berish, qarshi dalil va konstruktiv gibrid taklif B2 akademik uslubida mukammal tuzilgan.",
+        "«ne ... ne de» da ikki karra inkor xatosi bor va mantiq teskari.",
+        "«Gerçi ... olsa da» noto‘g‘ri juftlik, «şöyle dursun» esa mantiqan noo‘rin qo‘llangan."
+      ]
+    },
+    {
+      "id": "q_tr_b2_11_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "medium",
+      "text": "Quyidagi to‘rtta rasmiy ziddiyat va kuchaytirish bog‘lovchisini aniq o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте четыре официальных союза противопоставления и усиления с их точными значениями:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "gel gör ki",
+          "right": "biroq, afsuski shunday bo‘lib chiqdiki"
+        },
+        {
+          "id": "p2",
+          "left": "bununla beraber",
+          "right": "shu bilan birga, shunga qaramay"
+        },
+        {
+          "id": "p3",
+          "left": "üstüne üstlük",
+          "right": "ustiga-ustak, yetmagandek"
+        },
+        {
+          "id": "p4",
+          "left": "nerede kaldı ki",
+          "right": "qayoqda, u yoqda tursin"
+        }
+      ],
+      "explanation": "gel gör ki = afsuski shunday bo‘lib chiqdiki, bununla beraber = shu bilan birga/shunga qaramay, üstüne üstlük = ustiga-ustak, nerede kaldı ki = qayoqda/u yoqda tursin.",
+      "explanationRu": "gel gör ki — но, к сожалению, оказалось, что; bununla beraber — вместе с тем; üstüne üstlük — вдобавок ко всему; nerede kaldı ki — куда уж там / не говоря уже о."
+    },
+    {
+      "id": "q_tr_b2_11_m3",
+      "skillDomain": "grammar",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "«Komissiya yil oxirida bosma kitob olish keskin oshishini kutgan edi, ___ yangi hisobot buning mutlaqo teskarisini ko‘rsatdi» gapidagi bo‘sh joyga qaysi bog‘lovchi eng tabiiy mos keladi?",
+      "textRu": "Какой союз наиболее естественно заполняет пропуск в предложении о расхождении ожиданий и реального факта?",
+      "options": [
+        "oysaki",
+        "aksi durumda",
+        "şöyle dursun",
+        "gerek"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kutilgan taxmin («artış bekliyordu») bilan ro‘y bergan real haqiqat («tam tersini gösterdi») o‘rtasidagi keskin ziddiyatni ochish uchun «oysaki» («holbuki / vaholanki») ishlatiladi.",
+      "explanationRu": "Для контраста между ожиданием и реальным фактом используется союз «oysaki» («а между тем / тогда как»).",
+      "explanations": [
+        "To‘g‘ri! «oysaki» kutilma va real fakt o‘rtasidagi qarama-qarshilikni aniq ko‘rsatadi.",
+        "«aksi durumda» («aks holda») shartning salbiy oqibatini bildiradi, bu yerda o‘tgan fakt qiyoslanmoqda.",
+        "«şöyle dursun» («u yoqda tursin») ikki darajani qiyoslab kuchaytiradi, bu sintaksisga tushmaydi.",
+        "«gerek» juft bog‘lovchi («gerek ... gerek») sifatida ishlatiladi."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_b2_11_reinf",
+    "skillDomain": "reading",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Mustahkamlash: Quyidagi gaplardan qaysi birida yon berish (ziddiyat) ma’nosi grammatik va uslubiy jihatdan 100% to‘g‘ri ifodalangan?",
+    "textRu": "Закрепление: в каком предложении значение уступки выражено грамматически и стилистически безупречно?",
+    "options": [
+      "Yeni cihazlar alındığı hâlde personel eğitimi tamamlanmadığı için verim artmadı.",
+      "Yeni cihazlar alındığı rağmen personel eğitimi tamamlanmadığı için verim artmadı.",
+      "Yeni cihazlar alınması karşın personel eğitimi tamamlanmadığı için verim artmadı.",
+      "Yeni cihazlar alındığı takdirde personel eğitimi tamamlanmadığı için verim artmadı."
+    ],
+    "correctIndex": 0,
+    "explanation": "Sifatdosh «-dığı» shakli «hâlde» bilan keladi («alındığı hâlde» = olinganiga qaramay); «rağmen» va «karşın» esa «-masına» (jo‘nalish kelishigi) talab qiladi, «-dığı takdirde» esa ziddiyat emas, shart («olingan taqdirda») bildiradi.",
+    "explanationRu": "Причастие «-dığı» сочетается с «hâlde» («alındığı hâlde»); «rağmen» и «karşın» требуют «-masına», а «-dığı takdirde» выражает условие, а не уступку.",
+    "explanations": [
+      "To‘g‘ri! «alındığı hâlde» («olinganiga qaramay») shakli to‘liq grammatik va mantiqiy to‘g‘ri.",
+      "«rağmen» bilan «-dığı» emas, «alınmasına rağmen» qo‘llanishi kerak.",
+      "«karşın» oldidan jo‘nalish kelishigi «-a» yetishmayapti («alınmasına karşın» bo‘lishi shart).",
+      "«-dığı takdirde» shart bildiradi («olingan taqdirda»), o‘tgan zamon ziddiyatini emas."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "yalnız",
+      "turkishMeaningUz": "1) yolg‘iz (sifat); 2) faqat, biroq, ammo (cheklovchi bog‘lovchi)",
+      "turkishMeaningRu": "1) одинокий; 2) однако, но, только (ограничительный союз)",
+      "uzbekLookalike": "yolg‘iz",
+      "uzbekMeaning": "asosan «tanho / yakka» (gaplararo «biroq» bog‘lovchisi vazifasida ishlatilmaydi)",
+      "exampleTr": "Önerinizi genel olarak destekliyorum, yalnız uygulama takvimini yeniden değerlendirmeliyiz."
+    },
+    {
+      "turkish": "buna mukabil",
+      "turkishMeaningUz": "buning evaziga, buning qarshisida, bunga javoban",
+      "turkishMeaningRu": "взамен этого, напротив, в противовес",
+      "uzbekLookalike": "muqobil",
+      "uzbekMeaning": "alternativ, o‘rinbosar variant (TR: alternatif / seçenek)",
+      "exampleTr": "Dijital erişim maliyeti düştü; buna mukabil teknik altyapı bakım giderleri arttı."
+    },
+    {
+      "turkish": "-dığı hâlde",
+      "turkishMeaningUz": "... bo‘lganiga qaramay (ziddiyat / yon berish)",
+      "turkishMeaningRu": "несмотря на то, что (уступка)",
+      "uzbekLookalike": "... holda",
+      "uzbekMeaning": "tarz / holat ravishi («shoshgan holda» = TR: acele ederek)",
+      "exampleTr": "Defalarca uyardığımız hâlde kaynak doğrulama adımı rapora eklenmedi."
+    }
+  ],
+  "coversAuditGaps": [
+    "Full B2 contrastive and concessive connector inventory (buna karşılık, buna mukabil, ne var ki, gelgelelim, gel gör ki, şu var ki, oysaki, her ne kadar ... -sa da, -dığı hâlde, -masına karşın, -makla birlikte, şöyle dursun, nerede kaldı ki)",
+    "Correlative conjunction syntax (gerek ... gerek, ister ... ister, ne ... ne de with standard affirmative predicate agreement)",
+    "Academic comparative reading analysis (310+ word research text with data contrast) and Uzbek L1 false-friend resolution (yalnız, mukabil, -dığı hâlde, gerçi)"
+  ],
+  "culturalNoteUz": "Turkiya universitetlari va ilmiy jurnallarida (TYS Okuma/Yazma matnlarida ham) keskin «yanlış / katılmıyorum» iboralaridan ko‘ra avval qarshi fikrning kuchli jihatini «her ne kadar ... -sa da» yoki «-makla birlikte» bilan e’tirof etib, so‘ng «ne var ki / buna karşılık» orqali e’tiroz bildirish yuksak akademik madaniyat belgisi sanaladi.",
+  "culturalNoteRu": "В турецкой академической культуре (а также в текстах и эссе TYS) вместо резкого несогласия принято сначала признавать сильную сторону оппонента через «her ne kadar ... -sa da» или «-makla birlikte», а затем мягко, но точно вводить контраргумент с помощью «ne var ki» или «buna karşılık».",
+  "reviewStatus": "published"
+}

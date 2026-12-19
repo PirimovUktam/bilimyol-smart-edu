@@ -1,0 +1,1159 @@
+{
+  "id": "lesson_tr_b2_07",
+  "skillId": "skill_tr_grammar",
+  "skillDomain": "grammar",
+  "cefrLevel": "B2",
+  "estimatedMinutes": 28,
+  "episodeTitle": "7-qism · Boshqaruv yig‘ilishi: ikki karra orttirma nisbat va agent boshqaruvi",
+  "title": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+  "titleRu": "Двойной каузатив (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) и управление агентами",
+  "summary": "Uch ishtirokchili boshqaruv zanjirida ikki karra orttirma nisbat (yaptırtmak, okutturmak, temizlettirmek, onaylattırmak, getirtmek, götürtmek), vositachi va ijrochi agentlarni «aracılığıyla / vasıtasıyla / eliyle» bilan aniq ajratish hamda korporativ yetki devri leksikasi.",
+  "summaryRu": "Двойной понудительный залог в трёхзвенной цепочке поручений (yaptırtmak, okutturmak, temizlettirmek, onaylattırmak, getirtmek, götürtmek), разграничение посредника и исполнителя с помощью «aracılığıyla / vasıtasıyla / eliyle» и лексика корпоративного делегирования.",
+  "canDoUz": "Korporativ yig‘ilishlar va rasmiy hisobotlarda ishni uchinchi shaxs orqali bajartirishni ikki karra orttirma nisbat bilan aniq ifodalay olaman, ikki jo‘nalish kelishigi (-a/-e) to‘qnashuvidan qochib vositachini «aracılığıyla / vasıtasıyla / eliyle» orqali to‘g‘ri boshqara olaman.",
+  "canDoRu": "Могу точно выражать делегирование задач через посредника с помощью двойного каузатива в деловых совещаниях и отчётах, избегая столкновения двух дательных падежей (-a/-e) за счёт «aracılığıyla / vasıtasıyla / eliyle».",
+  "sceneVisualId": "scene_workplace_meeting",
+  "sceneVisualAltUz": "Istanbuldagi kompaniya majlislar xonasida rahbarlar va huquq maslahatchisi choraklik jadval asosida pudratchilar hamda vakolat taqsimotini muhokama qilmoqda.",
+  "sceneVisualAltRu": "Руководители и юрисконсульт в переговорной стамбульской компании обсуждают квартальную статистику, подрядчиков и делегирование полномочий.",
+  "hookUz": "Katta tashkilotda bosh direktor devorni o‘zi bo‘yamaydi, hatto ustani ham shaxsan topmaydi: u ma’muriy bo‘lim orqali pudratchiga bo‘yattiradi (`boyattırmak`)! O‘zbek tilida ko‘pincha bitta «-tir/-dir» bilan kifoyalanamiz, turk tilining B2 korporativ va rasmiy nutqida esa uch ishtirokchili zanjir aniq ikki karra orttirma (`yaptırtmak`, `okutturmak`, `temizlettirmek`, `onaylattırmak`) va vositachi ko‘makchilari (`aracılığıyla`, `vasıtasıyla`, `eliyle`) bilan quriladi.",
+  "hookRu": "В крупной организации директор не красит стены сам и даже не нанимает мастеров напрямую — он поручает это подрядчику через административный отдел (`boyattırmak`). На уровне B2 в турецком языке трёхзвенная цепочка делегирования строится через двойной каузатив и послелоги посредничества (`aracılığıyla`, `vasıtasıyla`, `eliyle`).",
+  "dialogueAudioId": "audio_tr_b2_07",
+  "dialogueLines": [
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Günaydın, arkadaşlar; son çeyreğin operasyon tablosunu inceledim, işlerimizin yüzde altmış sekizini dış yüklenicilere devrettiğimiz görülüyor. Ne var ki teslim kalitesinde yüzde dokuzluk bir sapma yaşanmış; bu zinciri bugün netleştirelim.",
+      "uz": "Xayrli tong, hamkasblar; oxirgi chorakning operatsion jadvalini ko‘rib chiqdim, ishlarimizning oltmish sakkiz foizini tashqi pudratchilarga topshirganimiz ko‘rinmoqda. Biroq topshirish sifatida to‘qqiz foizlik og‘ish kuzatilgan; bu zanjirni bugun aniqlashtirib olaylik.",
+      "ru": "Доброе утро, коллеги; я изучила операционную таблицу за последний квартал: видно, что шестьдесят восемь процентов наших работ мы передали внешним подрядчикам. Однако по качеству сдачи возникло отклонение на девять процентов — давайте сегодня проясним всю цепочку."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Haklısınız, Selin Hanım; oysaki geçen ay tüm bakım işlerini idari işler birimi aracılığıyla yeni yükleniciye yaptırtmış, depoları da kat sorumlusu vasıtasıyla uzman ekibe temizlettirmiştik.",
+      "uz": "Haqsiz, Selin xonim; vaholanki, o‘tgan oy barcha texnik xizmat ishlarini ma’muriy bo‘lim orqali yangi pudratchiga bajartirgan, omborlarni ham qavat mas’uli vositasi bilan mutaxassis jamoaga tozalattirgan edik.",
+      "ru": "Вы правы, Селин-ханым; а ведь в прошлом месяце мы поручили административному отделу организовать все работы по техобслуживанию через нового подрядчика, а склады через ответственного по этажу велели убрать профильной бригаде."
+    },
+    {
+      "speaker": "Derya",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Sorun tam da yetki devrinin yazılı sınırlarında çıkıyor, Kerem Bey. Ana yüklenici, güneş panellerini bizim onayımız olmadan başka bir taşerona kurdurtmuş; buna karşılık sözleşmede alt işveren bildirimi zorunluydu.",
+      "uz": "Muammo aynan vakolat topshirishning yozma chegaralarida chiqyapti, Kerem bey. Asosiy pudratchi quyosh panellarini bizning roziligimizsiz boshqa subpudratchiga o‘rnattiribdi; buning qarshisida shartnomada subpudratchi haqida xabar berish majburiy edi.",
+      "ru": "Проблема возникает именно в письменных границах делегирования полномочий, Керем-бей. Генеральный подрядчик без нашего согласия поручил монтаж солнечных панелей другому субподрядчику, тогда как по договору уведомление о субподрядчиках было обязательным."
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Üstelik hassas ölçüm cihazlarını yurt dışındaki distribütörden getirttikten sonra gümrük belgelerini aracılar eliyle hızla tamamladık; ne var ki arızalı çıkan iki yazıcıyı yetkili servise tamir ettirmek neredeyse on gün sürdü.",
+      "uz": "Buning ustiga, aniq o‘lchov asboblarini xorijdagi distribyutordan keltirtirganimizdan keyin bojxona hujjatlarini vositachilar orqali tez rasmiylashtirdik; biroq nosoz chiqqan ikkita printerni vakolatli servisda ta’mirlatish deyarli o‘n kun davom etdi.",
+      "ru": "Более того, после того как мы заказали доставку точных измерительных приборов у зарубежного дистрибьютора, таможенные документы через посредников оформили быстро; однако ремонт двух неисправных принтеров в авторизованном сервисе занял почти десять дней."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Grafikteki gecikme sütunu bunu açıkça doğruluyor: aracı sayısı üçe çıktığında ortalama teslim süresi yüzde yirmi dört uzuyor. Her ne kadar maliyet yüzde on iki düşse de kontrol kaybı bizi ciddi riske sokuyor.",
+      "uz": "Grafikdagi kechikish ustuni buni yaqqol tasdiqlamoqda: vositachilar soni uchtaga yetganda o‘rtacha topshirish muddati yigirma to‘rt foizga uzaymoqda. Garchi xarajat o‘n ikki foizga kamaysa-da, nazoratni yo‘qotish bizni jiddiy xavf ostiga qo‘ymoqda.",
+      "ru": "Столбец задержек на графике явно это подтверждает: когда число посредников доходит до трёх, средний срок сдачи увеличивается на двадцать четыре процента. Хотя затраты снижаются на двенадцать процентов, потеря контроля подвергает нас серьёзному риску."
+    },
+    {
+      "speaker": "Derya",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Bu yüzden yeni ihale şartnamesini baskıya göndermeden önce asistanım aracılığıyla dış hukuk danışmanına okutturdum ve tüm kritik maddeleri tek tek incelettim.",
+      "uz": "Shu bois yangi tender shartnomasini bosmaga yuborishdan oldin yordamchim orqali tashqi huquq maslahatchisiga o‘qitib chiqtirdim va barcha muhim bandlarni bittama-bitta tekshirtirdim.",
+      "ru": "Поэтому перед отправкой новой тендерной документации в печать я через своего ассистента поручила внешнему юрисконсульту вычитать её и по пунктам проверить все ключевые положения."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok isabetli olmuş, Derya Hanım. Ayrıca yeni şubenin dış cephesini emlak sorumlusu vasıtasıyla deneyimli ustalara boyattırmadan önce güvenlik kartlarının şifrelerini bilgi işlem birimine değiştirtmeyi planlıyoruz.",
+      "uz": "Juda to‘g‘ri bo‘libdi, Derya xonim. Shuningdek, yangi filialning tashqi fasadini ko‘chmas mulk mas’uli orqali tajribali ustalarga bo‘yattirishdan oldin kirish kartalarining parollarini axborot texnologiyalari bo‘limiga almashtirtirishni rejalashtiryapmiz.",
+      "ru": "Очень верный шаг, Дерья-ханым. Кроме того, прежде чем через ответственного за недвижимость поручить опытным мастерам покраску фасада нового филиала, мы планируем через ИТ-отдел сменить коды карт доступа."
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Satın alma tarafında da sıkı bir kural getirdik: tedarikçi faturaları muhasebe uzmanı vasıtasıyla kesilip onaylanmadığı takdirde hiçbir ödeme yapılmayacak. Yıl sonu kayıtlarını ise bağımsız bir şirkete denetletiyoruz.",
+      "uz": "Xaridlar yo‘nalishida ham qat’iy qoida joriy qildik: yetkazib beruvchi hisob-fakturalari buxgalteriya mutaxassisi orqali rasmiylashtirilib tasdiqlanmagan taqdirda hech qanday to‘lov amalga oshirilmaydi. Yil yakuni hisoblarini esa mustaqil kompaniyaga auditdan o‘tkaztiryapmiz.",
+      "ru": "По линии закупок мы тоже ввели жёсткое правило: если счета поставщиков не оформлены и не подтверждены через бухгалтера, оплата не производится. А годовую отчётность мы отдаём на проверку независимой аудиторской компании."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Harika! Peki önümüzdeki fuar için gereken tanıtım broşürlerini tasarım ekibi aracılığıyla matbaaya bastırttınız mı? Yabancı ortaklarımıza sunacağımız vekâletname de tercüme ettirilmeli.",
+      "uz": "Ajoyib! Xo‘sh, kelasi ko‘rgazma uchun zarur targ‘ibot bukletlarini dizayn jamoasi orqali bosmaxonada chop ettirtirdingizmi? Xorijiy hamkorlarimizga taqdim etadigan ishonchnomani ham tarjima qildirish kerak.",
+      "ru": "Отлично! А рекламные брошюры для предстоящей выставки вы уже отдали в типографию через команду дизайнеров? Доверенность для наших зарубежных партнёров тоже нужно отдать на перевод."
+    },
+    {
+      "speaker": "Derya",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Vekâletnameyi dün yeminli tercümana tercüme ettirdik; bugün de vekilimiz eliyle noterde tasdik ettirip ek protokolü kuryeyle karşı şirkete imzalattıracağız.",
+      "uz": "Ishonchnomani kecha qasamyodli tarjimonga tarjima qildirdik; bugun esa vakilimiz orqali notariusda tasdiqlatib, qo‘shimcha bayonnomani kuryer bilan hamkor kompaniyaga imzolattiramiz.",
+      "ru": "Доверенность мы вчера перевели у присяжного переводчика; сегодня через нашего поверенного заверим её у нотариуса и с курьером организуем подписание дополнительного протокола партнёрской компанией."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Broşürlerin son tashihini bu sabah tamamlattım; öğleden sonra iki bin adet bastırtıp ağır sergi standlarını lojistik sorumlusu aracılığıyla özel nakliye firmasına taşıttıracağım.",
+      "uz": "Bukletlarning yakuniy musahhihligini bugun ertalab tugallattim; tushdan keyin ikki ming nusxa chop ettirtirib, og‘ir ko‘rgazma stendlarini logistika mas’uli orqali maxsus yuk tashish firmasiga tashittiraman.",
+      "ru": "Финальную корректуру брошюр я поручил закончить сегодня утром; после обеда закажу печать двух тысяч экземпляров, а тяжёлые выставочные стенды через менеджера по логистике велю перевезти специализированной транспортной фирме."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Mükemmel; tüm görev zinciri belgeye bağlandığı takdirde hem yetki devri şeffaf işleyecek hem de kalite sapmasını yıl sonuna kadar yüzde ikinin altına indirmiş olacağız.",
+      "uz": "Mukammal; butun vazifa zanjiri hujjat bilan mustahkamlangan taqdirda ham vakolat topshirish shaffof ishlaydi, ham sifat og‘ishini yil oxirigacha ikki foizdan pastga tushirgan bo‘lamiz.",
+      "ru": "Прекрасно; если вся цепочка поручений будет закреплена документально, делегирование полномочий станет прозрачным, а отклонение по качеству мы к концу года снизим ниже двух процентов."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_b2_07_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Boshqaruv yig‘ilishidagi ma’lumotlarga ko‘ra vositachilar soni uchtaga yetganda qanday oqibat kuzatilmoqda va Derya xonim ishonchnoma bilan qanday ketma-ketlikni rejalashtirgan?",
+    "textRu": "Согласно данным совещания, к чему приводит увеличение числа посредников до трёх и какую последовательность действий с доверенностью запланировала Дерья-ханым?",
+    "options": [
+      "Xarajatlar 24% ga oshmoqda; Derya xonim ishonchnomani o‘zi tarjima qilib bosmaxonaga yuboradi",
+      "O‘rtacha topshirish muddati 24% ga uzaymoqda; ishonchnoma qasamyodli tarjimonga tarjima qildirilgan, bugun vakil orqali notariusda tasdiqlatiladi",
+      "Sifat og‘ishi 2% dan pastga tushmoqda; ishonchnoma hali yozilmagan va kelasi oyda kuryerga beriladi",
+      "Pudratchilar ulushi 12% ga kamaymoqda; ishonchnoma axborot texnologiyalari bo‘limiga tekshirtiriladi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Selin xonim «aracı sayısı üçe çıktığında ortalama teslim süresi yüzde yirmi dört uzuyor» deb aytadi; Derya xonim esa «Vekâletnameyi dün yeminli tercümana tercüme ettirdik; bugün de vekilimiz eliyle noterde tasdik ettirip...» deydi.",
+    "explanationRu": "Селин-ханым отмечает, что при трёх посредниках средний срок сдачи увеличивается на 24%; Дерья-ханым сообщает, что доверенность уже переведена у присяжного переводчика и сегодня будет заверена у нотариуса через поверенного.",
+    "explanations": [
+      "Xarajatlar 12% ga kamaygani aytilgan, 24% esa topshirish muddatining uzayishidir; tarjimani yeminli tercüman bajargan.",
+      "To‘g‘ri! Grafikdagi 24% kechikish va ishonchnomaning tarjima + notarial tasdiq zanjiri dialogda aynan shunday bayon qilingan.",
+      "2% — yil oxirigacha ko‘zlangan maqsad, hozirgi sifat og‘ishi esa 9%; ishonchnoma allaqachon tarjima qildirilgan.",
+      "Tashqi pudratchilarga topshirilgan ishlar 68% ni tashkil qiladi; ishonchnomani IT bo‘limi emas, notarius tasdiqlaydi."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "3 ishtirokchili zanjir · Çift Ettirgen",
+      "badgeRu": "Трёхзвенная цепочка · Двойной каузатив",
+      "title": "Oddiy fe’l → Tek ettirgen → Çift ettirgen farqi",
+      "titleRu": "Различие: простой глагол → простой каузатив → двойной каузатив",
+      "turkishText": "Odayı temizledi.  →  Odayı temizletti.  →  Odayı görevli aracılığıyla ekibe temizlettirdi.",
+      "pronunciation": "[te-miz-le-Dİ → te-miz-let-Tİ → te-miz-let-tir-Dİ]",
+      "uzExplanation": "1-bosqich (`temizledi`) — o‘zi tozaladi; 2-bosqich (`temizletti`) — kimgadir tozalatdi; 3-bosqich (`temizlettirdi`) — rahbar/buyurtmachi bir vositachi orqali uchinchi ijrochiga tozalattirdi. Korporativ boshqaruv, qurilish va idoraviy xizmatlarda aynan shu 3 pog‘onali zanjir faol qo‘llanadi.",
+      "ruExplanation": "1-я ступень (`temizledi`) — убрал сам; 2-я (`temizletti`) — велел убрать кому-то; 3-я (`temizlettirdi`) — поручил через посредника третьему исполнителю. Это базовая модель корпоративного делегирования на уровне B2."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Morfologik formula · -t + -tır / -dır + -t",
+      "badgeRu": "Морфологическая формула · -t + -tır / -dır + -t",
+      "title": "Ikki karra orttirma qo‘shimchalarining aniq almashinuvi",
+      "titleRu": "Точное чередование аффиксов двойного каузатива",
+      "turkishText": "yap-tır-t-mak · yaz-dır-t-mak · bul-dur-t-mak  |  oku-t-tur-mak · temizle-t-tir-mek · boya-t-tır-mak",
+      "pronunciation": "-dır/-dir/-dur/-dür + -t  ↔  -t + -tır/-tir/-tur/-tür",
+      "uzExplanation": "Oltin morfologik qoida: birinchi orttirma qo‘shimcha `-dır/-tır` (yoki `-ır/-er`) bilan tugasa, ikkinchi qo‘shimcha `-t` bo‘ladi (`yaptırtmak`, `yazdırtmak`, `bastırtmak`, `getirtmek`, `götürtmek`). Agar birinchi orttirma unlidan keyin `-t` bilan yasalgan bo‘lsa, ikkinchi qo‘shimcha jarangsiz `t` ta’sirida `-tır/-tir/-tur/-tür` bo‘ladi (`okutturmak`, `temizlettirmek`, `hazırlattırmak`, `onaylattırmak`).",
+      "ruExplanation": "Золотое правило: если первый каузатив оканчивается на `-dır/-tır` или `-r`, второй аффикс — `-t` (`yaptırtmak`, `yazdırtmak`, `getirtmek`); если первый образован через `-t` после гласной, второй — `-tır/-tir/-tur/-tür` (`okutturmak`, `temizlettirmek`, `onaylattırmak`)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Agent boshqaruvi · Ikki -a/-e taqiqi!",
+      "badgeRu": "Управление агентами · Запрет на два -a/-e",
+      "title": "Vositachi (`aracılığıyla`) va asosiy ijrochi (`-a/-e`) ni ajratish",
+      "titleRu": "Разделение посредника (`aracılığıyla`) и исполнителя (`-a/-e`)",
+      "turkishText": "Müdür, sözleşmeyi hukuk birimi aracılığıyla notere onaylattırdı.  |  Broşürleri ekip vasıtasıyla matbaaya bastırttı.",
+      "pronunciation": "[a-ra-cı-LI:-yla · va:-sı-ta-SIY-la · e-LİY-le]",
+      "uzExplanation": "Ikki karra orttirma gapda ikki nafar agent (vositachi va yakuniy ijrochi) qatnashganda, ikkalasiga ham jo‘nalish kelishigi (`-a/-e`) qo‘yilmaydi! Vositachi «aracılığıyla», «vasıtasıyla» yoki «eliyle» ko‘makchilari bilan, yakuniy bajaruvchi esa `-a/-e` kelishigida beriladi. Tushum kelishigi (`-ı/-i`) esa doim harakat qaratilgan obyektga (`sözleşmeyi`, `broşürleri`) tushadi.",
+      "ruExplanation": "В предложении с двойным каузативом нельзя ставить двух агентов подряд в дательном падеже (`-a/-e`). Посредник оформляется через «aracılığıyla», «vasıtasıyla» или «eliyle», непосредственный исполнитель — через `-a/-e`, а объект действия — в винительном падеже."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Korporativ delegatsiya · B2 Leksika",
+      "badgeRu": "Корпоративное делегирование · Лексика B2",
+      "title": "Pudrat, audit va rasmiy xizmat buyurtmasi atamalari",
+      "titleRu": "Термины подряда, аудита и официальных поручений",
+      "turkishText": "yüklenici · taşeron · aracı · vekil · vekâletname · yetki devri · denetletmek · inceletmek · tamir ettirmek · tercüme ettirmek · tasdik ettirmek",
+      "pronunciation": "[yük-le-ni-Cİ · ta-şe-RON · ve-kâ:-let-na:-ME · tas-DİK et-tir-mek]",
+      "uzExplanation": "«yüklenici» — asosiy pudratchi, «taşeron» — subpudratchi, «yetki devri» — vakolatni delegatsiya qilish, «vekâletname» — notarial ishonchnoma. Qo‘shma fe’llarda («etmek») orttirma to‘g‘ridan-to‘g‘ri «ettirmek» shaklida keladi: «tamir ettirmek» (ta’mirlatmoq), «tercüme ettirmek» (tarjima qildirmoq), «tasdik ettirmek» (tasdiqlatmoq).",
+      "ruExplanation": "«yüklenici» — генеральный подрядчик, «taşeron» — субподрядчик, «yetki devri» — делегирование полномочий, «vekâletname» — доверенность. В составных глаголах с «etmek» каузатив образуется через «ettirmek»: «tamir ettirmek», «tercüme ettirmek», «tasdik ettirmek»."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Sintaktik va leksik farq",
+      "badgeRu": "Узбекский ↔ Турецкий · Синтаксис и лексика",
+      "title": "«getirtmek / götürtmek» — «geldirtmek / gittirtmek» EMAS!",
+      "titleRu": "«getirtmek / götürtmek» — НЕ «geldirtmek / gittirtmek»!",
+      "turkishText": "Cihazları distribütörden getirttik.  |  Dosyayı kurye eliyle bakanlığa götürttük.",
+      "pronunciation": "gel → getir → getirtmek  |  git → götür → götürtmek",
+      "uzExplanation": "O‘zbek tilida «kel → keltir → keltirtir» bir o‘zakda ko‘rinadi, shuning uchun ko‘pchilik turkchada noto‘g‘ri «geldirtmek» yoki «gittirtmek» yasaydi. Turk tilida `gelmek`ning orttirmasi `getirmek`, ikki karra orttirmasi esa `getirtmek`; `gitmek`ning orttirmasi `götürmek`, ikki karrasi esa `götürtmek`dir! Shuningdek, «asistanına düzeltmene okutturdu» o‘rniga «asistanı aracılığıyla düzeltmene okutturdu» deng.",
+      "ruExplanation": "Каузатив от «gelmek» — «getirmek» (двойной — «getirtmek», а не «geldirtmek»!), от «gitmek» — «götürmek» (двойной — «götürtmek», а не «gittirtmek»!). Посредника оформляйте через «aracılığıyla / eliyle», не дублируя дательный падеж.",
+      "wrongUzbekTransfer": "Müdür, cihazları asistanına tedarikçiye geldirtti ve dosyayı kuryeye bakanlığa gittirtti. (❌)",
+      "naturalTurkish": "Müdür, cihazları asistanı aracılığıyla tedarikçiden getirtti ve dosyayı kurye eliyle bakanlığa götürttü."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Boshqaruv tuzog‘i!",
+      "badgeRu": "Ложный друг · Управленческая ловушка!",
+      "title": "«talimat» ≠ ta’limot! «vekâlet» ≠ umumiy vakolat (`yetki`)!",
+      "titleRu": "«talimat» — распоряжение, а НЕ «учение»; «vekâlet» ≠ общие полномочия (`yetki`)!",
+      "turkishText": "yazılı talimat  |  yetki devri  |  noter vekâletnamesi  |  bilimsel öğreti",
+      "pronunciation": "[ta:-li:-MAT = buyruq/ko‘rsatma · yet-Kİ = vakolat · ve-kâ:-LET = vakillik]",
+      "uzExplanation": "O‘zbek tilida «ta’limot» deganda ilmiy nazariya yoki doktrina tushuniladi, turk tilida esa «talimat» — rasmiy ko‘rsatma, buyruq yoki yo‘riqnoma («Yöneticinin talimatıyla belgeleri onaylattırdık»). Yana bir nozik farq: o‘zbekcha «vakolat» (huquqiy qudrat/salohiyat) turk tilida «yetki» (`yetki devri`) deyiladi; «vekâlet» esa faqat birovning nomidan ish yuritish huquqi (ishonchnoma asosidagi vakillik)dir.",
+      "ruExplanation": "В узбекском «ta’limot» означает учение/доктрину, тогда как турецкое «talimat» — это инструкция, распоряжение. Общие должностные полномочия (узб. «vakolat») по-турецки — «yetki» (`yetki devri`), а «vekâlet» — это представительство по доверенности (`vekâletname`).",
+      "wrongUzbekTransfer": "Müdürün bilimsel talimatı üzerine şube müdürüne tam vekâlet devri yaptık. (❌)",
+      "naturalTurkish": "Genel müdürün yazılı talimatı doğrultusunda şube müdürüne açık kurallarla yetki devri yaptık."
+    }
+  ],
+  "grammarLab": {
+    "title": "Ikki karra orttirma zanjiri: temizle → temizlet → temizlettir → temizlettirdi",
+    "titleRu": "Цепочка двойного каузатива: temizle → temizlet → temizlettir → temizlettirdi",
+    "root": "temizle",
+    "rootMeaningUz": "tozalamoq",
+    "rootMeaningRu": "убирать, чистить",
+    "harmonyType": "4-way",
+    "chain": [
+      {
+        "suffix": "-t",
+        "surfaceForm": "temizlet",
+        "triggerVowel": "e (ko‘p bo‘g‘inli, unli bilan tugagan)",
+        "ruleNoteUz": "Unli bilan tugagan ko‘p bo‘g‘inli fe’llarda birinchi orttirma qo‘shimchasi «-t» bo‘ladi.",
+        "ruleNoteRu": "У многосложных глаголов на гласную первый каузатив образуется аффиксом «-t».",
+        "meaningUz": "tozalatmoq (1-orttirma)",
+        "meaningRu": "велеть убрать (1-й каузатив)"
+      },
+      {
+        "suffix": "-tir",
+        "surfaceForm": "temizlettir",
+        "triggerVowel": "e (ince, düz) + t jarangsiz → -tir",
+        "ruleNoteUz": "«-t» jarangsiz undoshi va ingichka «e» unlisidan keyin ikkinchi orttirma qattiqlashib «-tir» shaklida ulanadi.",
+        "ruleNoteRu": "После глухой «t» и мягкой «e» второй каузативный аффикс оглушается в «-tir».",
+        "meaningUz": "birov orqali tozalattirmoq (2-orttirma)",
+        "meaningRu": "организовать уборку через посредника (2-й каузатив)"
+      },
+      {
+        "suffix": "-di",
+        "surfaceForm": "temizlettirdi",
+        "triggerVowel": "i (ince, düz) + r jarangli → -di",
+        "ruleNoteUz": "«r» jarangli undoshi va ingichka «i» dan keyin aniq o‘tgan zamon «-di» shaklida qo‘shiladi.",
+        "ruleNoteRu": "После звонкой «r» и мягкой «i» прошедшее время принимает форму «-di».",
+        "meaningUz": "birov orqali tozalattirdi",
+        "meaningRu": "велел(а) убрать через посредника"
+      }
+    ],
+    "challengePromptUz": "«Nashriyot muharriri barcha matnlarni yordamchisi orqali musahhihga o‘qitib chiqtirdi» gapida «okumak» fe’lining to‘g‘ri ikki karra orttirma o‘tgan zamon shaklini tanlang:",
+    "challengePromptRu": "Выберите правильную форму двойного каузатива прошедшего времени от глагола «okumak» для фразы «Редактор через ассистента велел корректору вычитать все тексты»:",
+    "challengeStem": "Editör, tüm metinleri asistanı aracılığıyla düzeltmene ___ (oku + çift ettirgen + geçmiş zaman)",
+    "challengeOptions": [
+      "okuturdu",
+      "okutturdu",
+      "okudurtu",
+      "okutulurdu"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "«oku-» unli bilan tugagani uchun 1-orttirma «-t» → «okut-»; jarangsiz «t» va qalin lablangan «u» dan keyin 2-orttirma «-tur» → «okuttur-»; o‘tgan zamon «-du» bilan → «okutturdu».",
+    "explanationRu": "«oku-» оканчивается на гласную → 1-й каузатив «okut-»; после глухой «t» и твёрдой губной «u» идёт «-tur» → «okuttur-»; прошедшее время → «okutturdu»."
+  },
+  "speaking": {
+    "scenario": "Boshqaruv yig‘ilishida loyiha vazifalarini subpudratchi va bo‘limlar orqali qanday tashkil qilganingizni hisobot berish",
+    "scenarioRu": "Отчёт на управленческом совещании о том, как вы организовали выполнение проектных задач через отделы и субподрядчиков",
+    "targetPhrase": "Konferans öncesi tüm salonları idari işler birimi aracılığıyla uzman ekibe temizlettirdik; ayrıca sözleşme eklerini vekilimiz eliyle notere tasdik ettirip karşı tarafa imzalattırdık.",
+    "pronunciationGuide": "[kon-fe-RANS ön-ce-si tüm sa-lon-la-RI i-da:-Rİ: iş-LER bi-ri-mi a-ra-cı-LI:-yla uz-MAN e-ki-be te-miz-let-tir-DİK · AY-rı-ca söz-leş-ME ek-le-ri-ni ve-ki:-li-MİZ e-LİY-le no-te-RE tas-DİK et-ti-rip kar-ŞI ta-ra-fa im-za-lat-tır-DIK]",
+    "meaningUz": "Konferensiyadan oldin barcha zallarni ma’muriy bo‘lim orqali mutaxassis jamoaga tozalattirdik; shuningdek, shartnoma ilovalarini vakilimiz vositasida notariusda tasdiqlatib, hamkor tomonga imzolattirdik.",
+    "meaningRu": "До конференции мы через административный отдел организовали уборку всех залов профильной бригадой; кроме того, через нашего поверенного заверили приложения к договору у нотариуса и организовали их подписание партнёрами.",
+    "roleplayPromptTr": "Yeni şube açılışı için teknik kurulum, resmî belge onayı ve tanıtım materyallerinin basımı hangi birim ve yükleniciler aracılığıyla yürütüldü?",
+    "roleplayPromptUz": "Yangi filial ochilishi uchun texnik o‘rnatish, rasmiy hujjat tasdiqlatish va targ‘ibot materiallarini chop ettirish qaysi bo‘lim va pudratchilar orqali amalga oshirildi?",
+    "roleplayPromptRu": "Через какие подразделения и подрядчиков были организованы технический монтаж, заверение официальных документов и печать рекламных материалов к открытию нового филиала?",
+    "modelReplies": [
+      "Teknik kurulumları mühendislik bölümü vasıtasıyla yetkili taşerona kurdurttuk; ne var ki teslim takvimi sıkıştığı için tüm giriş kartlarının şifrelerini bilgi işlem birimine önceden değiştirtmek zorunda kaldık.",
+      "Resmî vekâletnameyi önce yeminli tercümana tercüme ettirdik, ardından hukuk danışmanımız aracılığıyla notere onaylattırdık; buna karşılık tanıtım broşürlerini tasarım ekibi eliyle anlaşmalı matbaaya iki günde bastırttık."
+    ],
+    "tipsUz": [
+      "«temizlettirdik», «imzalattırdık», «bastırttık» kabi qo‘sh undoshli (`tt`) ikki karra orttirma fe’llarda ikkala «t» ni qisqa pauzasiz, lekin aniq qattiq cho‘zib talaffuz qiling — aks holda oddiy orttirma bilan aralashib ketadi.",
+      "Uzoq korporativ gaplarda vositachidan keyin («birimi aracılığıyla //») qisqa ritmik nafas oling, so‘ng yakuniy ijrochi va kesimni bir nafasda bog‘lab ayting."
+    ],
+    "tipsRu": [
+      "В глаголах с удвоенным «tt» («temizlettirdik», «imzalattırdık», «bastırttık») чётко проговаривайте геминату «tt», иначе двойной каузатив на слух сольётся с одинарным.",
+      "В длинных деловых фразах делайте короткую ритмическую паузу после блока посредника («birimi aracılığıyla //»), а исполнителя и глагол произносите слитно."
+    ]
+  },
+  "reading": {
+    "title": "Kurumsal Yetki Devri ve Çift Ettirgen Yapılarda Sorumluluk Zinciri: 2026 Saha Analizi",
+    "titleRu": "Корпоративное делегирование и цепочка ответственности в конструкциях двойного каузатива: полевой анализ 2026",
+    "passageTr": "Büyüyen işletmelerde yöneticilerin her teknik ayrıntıyı doğrudan üstlenmesi verimliliği ciddi biçimde sınırlar; bu nedenle modern kurumlarda açık kurallara dayanan yetki devri vazgeçilmez bir yönetim ilkesine dönüşmüştür. Türkiye genelinde yüz yirmi sanayi ve hizmet işletmesiyle yürütülen 2026 saha araştırması, operasyonel işlerin yüzde yetmiş dördünün doğrudan şirket personeli tarafından değil, dış yüklenici ve taşeron ağları üzerinden yürütüldüğünü ortaya koymaktadır. Söz konusu işletmelerin büyük bölümü bakım, nakliye, çeviri ve hukuki onay süreçlerini bölüm müdürleri aracılığıyla uzman firmalara yaptırtmakta; mali kayıtlarını ise yıl sonunda bağımsız kuruluşlara denetletmektedir.\n\nAraştırmanın grafik verileri, delegasyon kademeleri ile teslim performansı arasında çarpıcı bir denge olduğunu göstermektedir. Tek kademeli yönlendirmede, yani yöneticinin işi doğrudan tedarikçiye tamir ettirdiği veya bastırdığı durumlarda ortalama gecikme oranı yalnızca yüzde altı düzeyinde kalmaktadır. Buna karşılık iş akışı iki kademeli hâle gelip idari birim vasıtasıyla ikinci bir taşerona kurdurtulduğunda maliyetlerde yüzde on iki oranında tasarruf sağlanmakta; ne var ki kalite ve iletişim kaynaklı aksaklıklar yüzde on dokuza yükselmektedir. Üç kademeli zincirlerde ise aracı sayısı arttığı için bekleme süreleri yüzde yirmi dört uzamakta; oysaki yöneticilerin yarısından fazlası bu gecikmenin temel nedeninin belirsiz görev tanımları olduğunu geç fark etmektedir. Ayrıca son beş yılın sözleşmelerini arşiv sorumlusu aracılığıyla düzenli klasörlere düzenlettiren işletmelerin denetim süreçlerini yüzde otuz daha hızlı tamamladığı görülmektedir.\n\nHukuk ve denetim uzmanları, çift ettirgen süreçlerde sorumluluk karmaşasını önlemenin en etkili yolunun yazılı belge zinciri kurmak olduğunu vurgulamaktadır. Her ne kadar kurumsal e-postalar günlük koordinasyonu hızlandırsa da resmî vekâletname düzenlenmeden, ek protokoller vekil eliyle noterde tasdik ettirilmeden ve faturalar muhasebe birimi aracılığıyla kestirtilmeden başlatılan işler ciddi hukuki uyuşmazlıklara zemin hazırlamaktadır. Nitekim incelenen firmaların yüzde otuz sekizinde, sözleşme maddeleri önceden hukuk danışmanına inceletilmediği takdirde beklenmedik ek maliyetlerin doğduğu ve hasar bedellerinin ancak mahkeme yoluyla sorumlu firmalara ödettirilebildiği raporlanmıştır.\n\nÖzetle, çift ettirgen yapılarda ifade edilen çok aktörlü iş paylaşımı doğru yönetildiğinde kuruma büyük bir hız kazandırır. Ancak her aşamada kimin aracı, kimin nihai yüklenici ve kimin onay makamı olduğu sözleşmede açıkça kayda geçirilmediği sürece yetki devri beklenen verimi vermez; tam tersine denetim maliyetini gereksiz yere büyütür.",
+    "question": {
+      "id": "q_tr_b2_07_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "2026-yilgi dala tadqiqotining grafik ma’lumotlariga ko‘ra ikki bosqichli delegatsiyada qanday qarama-qarshi natija yuzaga kelmoqda?",
+      "textRu": "Какой противоречивый результат, согласно графическим данным исследования 2026 года, возникает при двухуровневом делегировании?",
+      "options": [
+        "Xarajatlar 19% ga oshadi, sifat muammolari esa 6% gacha kamayadi",
+        "Xarajatlarda 12% tejamkorlikka erishiladi, biroq sifat va muloqotdan kelib chiqadigan uzilishlar 19% gacha ko‘tariladi",
+        "Kutish muddati 24% ga qisqaradi, ammo barcha ishlar kompaniya xodimlari tomonidan bajariladi",
+        "Sifat uzilishlari butunlay yo‘qoladi, biroq tashqi pudratchilar ulushi 74% dan 12% ga tushadi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ikkinchi xatboshida «iki kademeli hâle gelip ... maliyetlerde yüzde on iki oranında tasarruf sağlanmakta, ne var ki kalite ve iletişim kaynaklı aksaklıklar yüzde on dokuza yükselmektedir» deyilgan.",
+      "explanationRu": "Во втором абзаце указано: при двухуровневой схеме затраты снижаются на 12%, однако сбои, связанные с качеством и коммуникацией, возрастают до 19%.",
+      "explanations": [
+        "19% — xarajat oshishi emas, sifat va muloqot uzilishlari ulushidir; 6% esa bir bosqichli jarayondagi kechikish ko‘rsatkichi.",
+        "To‘g‘ri! Matnda 12% tejamkorlik (`tasarruf`) bilan 19% uzilishlar (`aksaklıklar`) o‘rtasidagi ziddiyat aniq keltirilgan.",
+        "24% — uch bosqichli zanjirda kutish muddatining qisqarishi emas, aksincha uzayishidir.",
+        "Matnda sifat uzilishlari yo‘qolishi yoki pudratchilar ulushi 12% ga tushishi haqida ma’lumot yo‘q."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_b2_07_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Uchinchi xatboshiga ko‘ra tekshirilgan kompaniyalarning 38 foizida nima sababdan kutilmagan qo‘shimcha xarajatlar kelib chiqqan?",
+        "textRu": "Почему, согласно третьему абзацу, у 38 процентов обследованных компаний возникли непредвиденные дополнительные расходы?",
+        "options": [
+          "Shartnoma bandlari oldindan huquq maslahatchisiga tekshirtirilmagani sababli",
+          "Korporativ elektron pochta orqali yozishmalar butunlay taqiqlangani sababli",
+          "Xodimlar yillik audit hisobotlarini mustaqil kompaniyaga bergani sababli",
+          "Barcha ishlar vositachisiz to‘g‘ridan-to‘g‘ri bitta pudratchiga topshirilgani sababli"
+        ],
+        "correctIndex": 0,
+        "explanation": "Uchinchi xatboshida «incelenen firmaların yüzde otuz sekizinde, sözleşme maddeleri önceden hukuk danışmanına inceletilmediği takdirde beklenmedik ek maliyetlerin doğduğu» qayd etilgan.",
+        "explanationRu": "В третьем абзаце сообщается, что у 38% фирм непредвиденные расходы возникли из-за того, что пункты договора не были заранее отданы на проверку юрисконсульту.",
+        "explanations": [
+          "To‘g‘ri! «sözleşme maddeleri önceden hukuk danışmanına inceletilmediği takdirde» jumlasi buning aniq sababini ko‘rsatadi.",
+          "Elektron pochtalar taqiqlanmagan, faqat ularning o‘zi huquqiy hujjat o‘rnini bosa olmasligi aytilgan.",
+          "Mustaqil audit ijobiy amaliyot sifatida tilga olingan, muammo sababi sifatida emas.",
+          "Aksincha, bir bosqichli to‘g‘ridan-to‘g‘ri boshqaruvda kechikish atigi 6% ekani aytilgan."
+        ]
+      },
+      {
+        "id": "q_tr_b2_07_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Maqola muallifining yakuniy xulosasiga eng aniq mos keluvchi fikr qaysi?",
+        "textRu": "Какая формулировка точнее всего отражает итоговый вывод автора статьи?",
+        "options": [
+          "Tashkilotlar xavfni yo‘qotish uchun barcha texnik va huquqiy ishlarni faqat o‘z xodimlari kuchiga tayanib bajarishi shart",
+          "Ko‘p ishtirokchili vakolat topshirish faqat vositachi, yakuniy pudratchi va tasdiqlovchi organ shartnomada aniq belgilangandagina samarali bo‘ladi",
+          "Vositachilar soni qanchalik ko‘p bo‘lsa, kompaniyaning nazorat xarajatlari shunchalik tez pasayadi",
+          "Notarial ishonchnoma va hisob-fakturalarni elektron xatlar bilan to‘liq almashtirish maqsadga muvofiq"
+        ],
+        "correctIndex": 1,
+        "explanation": "Oxirgi xatboshida «her aşamada kimin aracı, kimin nihai yüklenici ve kimin onay makamı olduğu sözleşmede açıkça kayda geçirilmediği sürece yetki devri beklenen verimi vermez» deb xulosa qilinadi.",
+        "explanationRu": "В последнем абзаце делается вывод: пока в договоре не зафиксировано, кто является посредником, кто конечным подрядчиком и кто утверждающей стороной, делегирование не даст ожидаемого эффекта.",
+        "explanations": [
+          "Birinchi xatboshidayoq rahbarlar barcha texnik tafsilotlarni o‘zi bajarishi samaradorlikni cheklashi ta’kidlangan.",
+          "To‘g‘ri! Muallif ko‘p ishtirokchili delegatsiya tezlik berishini, biroq buning sharti rollarni shartnomada aniq yozish ekanini ta’kidlaydi.",
+          "Aksincha, noaniq zanjirlar nazorat xarajatini keraksiz oshirib yuborishi («denetim maliyetini gereksiz yere büyütür») aytilgan.",
+          "Uchinchi xatboshida elektron pochtalar notarial tasdiq va rasmiy hujjatlar o‘rnini bosa olmasligi alohida uqtirilgan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_b2_07_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "medium",
+      "text": "Hujjatlarni vakil orqali tasdiqlatish haqidagi korporativ suhbatda «onaylamak» fe’lini ikki karra orttirma nisbat, aniq o‘tgan zamon 1-shaxs ko‘plik («biz») shaklida yozing:",
+      "textRu": "Впишите глагол «onaylamak» в форме двойного каузатива прошедшего времени 1-го лица мн. ч. («biz») в деловом диалоге о заверении документов:",
+      "blankTemplate": "— Yurt dışından gelen diploma çevirilerinin resmî işlemleri tamamlandı mı?\n— Evet, tüm çevirileri danışmanımız aracılığıyla notere ___.",
+      "acceptedAnswers": [
+        "onaylattırdık",
+        "Onaylattırdık"
+      ],
+      "explanation": "«onayla-» (unli bilan tugaydi) + 1-orttirma «-t» → «onaylat-»; jarangsiz «t» va qalin «a» dan keyin 2-orttirma «-tır» → «onaylattır-»; o‘tgan zamon «biz» → «onaylattırdık».",
+      "explanationRu": "«onayla-» + «-t» → «onaylat-»; после глухой «t» и твёрдой «a» идёт «-tır» → «onaylattır-»; прошедшее время для «biz» → «onaylattırdık».",
+      "wrongFeedback": "«onayla + t + tır + dık» ketma-ketligini qalin unli uyg‘unligi va qo‘sh «tt» bilan yozing: onaylattırdık.",
+      "wrongFeedbackRu": "Соедините «onayla + t + tır + dık» с сохранением удвоенного «tt»: onaylattırdık."
+    },
+    "freePrompt": {
+      "id": "q_tr_b2_07_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 150,
+      "text": "Yangi ofisga ko‘chish yoki xalqaro konferensiya tayyorgarligini tashkil qilgan loyiha rahbari sifatida boshqaruv kengashiga kamida 150 so‘zlik turkcha ish hisoboti yozing. Hisobotda kamida 5 ta ikki karra orttirma yoki «ettirmek» fe’lini (`yaptırtmak`, `temizlettirmek`, `boyattırmak`, `kurdurtmak`, `bastırtmak`, `taşıttırmak`, `onaylattırmak`, `getirtmek`, `tamir ettirmek`, `tasdik ettirmek`), vositachi ko‘makchilarini (`aracılığıyla`, `vasıtasıyla`, `eliyle`), kamida 2 ta raqamli ko‘rsatkichni hamda B2 bog‘lovchilarini (`ne var ki`, `buna karşılık`, `-dığı takdirde`, `oysaki`) ishlating.",
+      "textRu": "От лица руководителя проекта напишите отчёт совету директоров объёмом не менее 150 слов на турецком языке о подготовке переезда в новый офис или организации международной конференции. Используйте минимум 5 глаголов двойного каузатива или форм с «ettirmek», послелоги посредничества (`aracılığıyla`, `vasıtasıyla`, `eliyle`), минимум 2 числовых показателя и союзы B2 (`ne var ki`, `buna karşılık`, `-dığı takdirde`, `oysaki`).",
+      "contextSnippet": "Yordamchi qoliplar: Yeni ofise taşınma sürecinde ... birimi aracılığıyla ... | Ne var ki ilk aşamada ... | Buna karşılık ... vasıtasıyla ... | Tüm sözleşmeler zamanında ... takdirde ...",
+      "sampleResponse": "Sayın Yönetim Kurulu Üyeleri, yeni merkez ofisimizin açılış ve taşınma hazırlıkları son iki hafta içinde planlı bir yetki devri çerçevesinde büyük ölçüde tamamlanmıştır. Öncelikle idari işler birimi aracılığıyla tüm toplantı salonlarını ve arşiv odalarını uzman temizlik firmasına temizlettirdik; ardından dış cepheyi emlak sorumlumuz vasıtasıyla deneyimli ustalara boyattırdık. Teknik altyapı kapsamında sunucu dolaplarını lojistik ekibi eliyle özel nakliye şirketine taşıttırdık, yeni güvenlik kameralarını ise mühendislik departmanı aracılığıyla yetkili taşerona kurdurttuk. Ne var ki ilk değerlendirmede yüklenici firmaların yüzde on beşinde teslim takvimine ilişkin küçük gecikmeler yaşandı; oysaki sözleşme taslaklarında tüm aşamalar gün gün belirlenmişti. Buna karşılık hukuk müşavirliğimiz vasıtasıyla ek protokolleri vakit kaybetmeden hazırlattırdık, vekilimiz eliyle noterde tasdik ettirdik ve karşı firmaların yetkililerine imzalattırdık. Ayrıca konferans için gereken iki bin tanıtım broşürünü tasarım ekibi aracılığıyla anlaşmalı matbaaya bastırttık, arızalı çıkan üç yazıcıyı da garanti kapsamında yetkili servise tamir ettirdik. Tüm gider faturaları muhasebe birimi vasıtasıyla zamanında kestirtildiği ve yıl sonu kayıtları bağımsız kuruluşa denetletildiği takdirde bütçemizde yüzde on oranında tasarruf sağlanması beklenmektedir.",
+      "rubricCriteria": [
+        {
+          "id": "b2_07_w_c1",
+          "labelUz": "Matn kamida 150 ta tabiiy turkcha so‘zdan iborat va rasmiy korporativ hisobot ohangida izchil yozilgan",
+          "labelRu": "Текст содержит не менее 150 естественных турецких слов и выдержан в стиле официального корпоративного отчёта"
+        },
+        {
+          "id": "b2_07_w_c2",
+          "labelUz": "Kamida 5 ta ikki karra orttirma (`yaptırtmak`, `temizlettirmek`, `bastırtmak` va b.) va «ettirmek» shakli morfologik xatosiz ishlatilgan",
+          "labelRu": "Минимум 5 форм двойного каузатива и конструкций с «ettirmek» употреблены без морфологических ошибок"
+        },
+        {
+          "id": "b2_07_w_c3",
+          "labelUz": "Ikki `-a/-e` to‘qnashuviga yo‘l qo‘yilmasdan vositachi agentlar `aracılığıyla / vasıtasıyla / eliyle` bilan aniq ajratilgan",
+          "labelRu": "Агенты-посредники корректно оформлены через `aracılığıyla / vasıtasıyla / eliyle` без дублирования дательного падежа"
+        },
+        {
+          "id": "b2_07_w_c4",
+          "labelUz": "B2 bog‘lovchilari (`ne var ki`, `buna karşılık`, `oysaki`, `-dığı takdirde`) va aniq raqamli dalillar o‘rinli qo‘llangan",
+          "labelRu": "Уместно применены союзы B2 (`ne var ki`, `buna karşılık`, `oysaki`, `-dığı takdirde`) и конкретные числовые показатели"
+        }
+      ],
+      "explanation": "Namunaviy hisobot 160+ so‘zdan iborat bo‘lib, o‘nta orttirma fe’lini, uchala vositachi ko‘makchisini, foiz-raqam ma’lumotlarini va B2 rasmiy bog‘lovchilarini xatosiz uyg‘unlashtiradi.",
+      "explanationRu": "Образец объёмом свыше 160 слов безошибочно сочетает десять каузативных глаголов, все три послелога посредничества, числовые показатели и официальные союзы B2."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_b2_07_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek talaba «Bosh direktor yangi asboblarni yordamchisi orqali yetkazib beruvchidan keltirtirib, hisob-fakturasini buxgalterga yozdirtirdi» gapida bir nechta jiddiy morfologik va agent boshqaruvi xatosiga yo‘l qo‘ydi. To‘g‘ri turkcha gapni tanlang:",
+      "textRu": "Ученик допустил серьёзные ошибки в морфологии каузатива и управлении агентами во фразе «Генеральный директор через ассистента заказал приборы у поставщика и велел бухгалтеру оформить счёт». Выберите верный турецкий вариант:",
+      "sentenceWithError": "Genel müdür, yeni cihazları asistanına tedarikçiye geldirtip faturasını muhasebeciye kesdirdi.",
+      "options": [
+        "Genel müdür, yeni cihazları asistanı aracılığıyla tedarikçiden getirtip faturasını muhasebeciye kestirtti.",
+        "Genel müdür, yeni cihazları asistanına tedarikçiden getirtip faturasını muhasebeciye kesdirdi.",
+        "Genel müdür, yeni cihazları asistanı aracılığıyla tedarikçiye geldirtip faturasını muhasebeciye kestirdi.",
+        "Genel müdür, yeni cihazları asistanıyla tedarikçiden geldirtti ve faturasını muhasebeciye kestirtti."
+      ],
+      "correctIndex": 0,
+      "explanation": "«gelmek» fe’lining ikki karra orttirmasi «geldirtmek» emas, «getirtmek»dir; vositachi «asistanına» emas «asistanı aracılığıyla» bo‘ladi; «kes-» jarangsiz «s» bilan tugagani uchun «kesdirdi» emas, «kestirtti» shaklida qattiqlashadi.",
+      "explanationRu": "Двойной каузатив от «gelmek» — «getirtmek» (не «geldirtmek»), посредник оформляется через «asistanı aracılığıyla», а после глухой «s» происходит оглушение: «kestirtti».",
+      "explanations": [
+        "To‘g‘ri! «asistanı aracılığıyla», «tedarikçiden getirtip» va «kestirtti» uchala qoidaga ham 100% mos.",
+        "«asistanına» (vositachi uchun `-a`) va «kesdirdi» (jarangsiz `s` dan keyin `d` emas `t`!) xatolari saqlanib qolgan.",
+        "«geldirtip» noto‘g‘ri yasalgan so‘z, shuningdek «tedarikçiden» chiqish kelishigi kerak.",
+        "«geldirtti» turk tilida mavjud bo‘lmagan kalka shakl."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_b2_07_001",
+      "lemma": "yaptırtmak",
+      "pos": "fiil",
+      "uz": "birov orqali qildirmoq (ikki karra orttirma)",
+      "ru": "велеть сделать через кого-либо (двойной каузатив)",
+      "exampleTr": "Genel müdür, yıllık bakım işlerini idari işler birimi aracılığıyla yeni yükleniciye yaptırtacağını bildirdi.",
+      "exampleUz": "Bosh direktor yillik texnik xizmat ishlarini ma’muriy bo‘lim orqali yangi pudratchiga bajartirishini ma’lum qildi.",
+      "exampleRu": "Генеральный директор сообщил, что поручит административному отделу организовать выполнение ежегодного техобслуживания через нового подрядчика.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_07_002",
+      "lemma": "okutturmak",
+      "pos": "fiil",
+      "uz": "birov vositasida o‘qitmoq, ko‘rib chiqtirmoq",
+      "ru": "велеть прочитать / проверить через посредника",
+      "exampleTr": "Akademik kurul başkanı, uluslararası sempozyum bildirisini sekreterlik aracılığıyla iki hakeme okutturdu.",
+      "exampleUz": "Ilmiy kengash raisi xalqaro simpozium ma’ruzasini kotibiyat orqali ikki taqrizchiga o‘qitib chiqtirdi.",
+      "exampleRu": "Председатель учёного совета через секретариат поручил двум рецензентам вычитать доклад для международного симпозиума.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_07_003",
+      "lemma": "temizlettirmek",
+      "pos": "fiil",
+      "uz": "birov orqali tozalattirmoq",
+      "ru": "велеть убрать / почистить через кого-либо",
+      "exampleTr": "Otel yönetimi, konferans öncesi bütün toplantı salonlarını kat görevlisi vasıtasıyla profesyonel ekibe temizlettirdi.",
+      "exampleUz": "Mehmonxona rahbariyati konferensiyadan oldin barcha majlis zallarini qavat mas’uli orqali professional jamoaga tozalattirdi.",
+      "exampleRu": "Руководство отеля через дежурного по этажу распорядилось, чтобы профессиональная бригада убрала все конференц-залы до начала конференции.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_07_004",
+      "lemma": "yazdırtmak",
+      "pos": "fiil",
+      "uz": "birov orqali yozdirmoq, ro‘yxatga kiritdirmoq",
+      "ru": "велеть написать / записать через посредника",
+      "exampleTr": "Dekanlık, değişim programına kabul edilen öğrencilerin adlarını sekreterlik aracılığıyla listeye yazdırttı.",
+      "exampleUz": "Dekanat almashinuv dasturiga qabul qilingan talabalarning ismlarini kotibiyat orqali ro‘yxatga yozdirib qo‘ydirdi.",
+      "exampleRu": "Деканат через секретариат распорядился внести имена студентов, принятых по программе обмена, в список.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_07_005",
+      "lemma": "boyattırmak",
+      "pos": "fiil",
+      "uz": "birov orqali bo‘yattirmoq",
+      "ru": "велеть покрасить через кого-либо",
+      "exampleTr": "Site yöneticisi, dış cepheyi emlak sorumlusu vasıtasıyla deneyimli ustalara boyattırdı.",
+      "exampleUz": "Turar joy majmuasi boshqaruvchisi tashqi fasadni ko‘chmas mulk mas’uli orqali tajribali ustalarga bo‘yattirdi.",
+      "exampleRu": "Управляющий жилым комплексом через ответственного за недвижимость организовал покраску фасада силами опытных мастеров.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_07_006",
+      "lemma": "hazırlattırmak",
+      "pos": "fiil",
+      "uz": "birov vositasida tayyorlattirmoq",
+      "ru": "велеть подготовить через посредника",
+      "exampleTr": "Yönetim kurulu, stratejik sunumu şube müdürü aracılığıyla analist ekibine hazırlattırdı.",
+      "exampleUz": "Boshqaruv kengashi strategik taqdimotni filial direktori orqali tahlilchilar jamoasiga tayyorlattirdi.",
+      "exampleRu": "Совет директоров через директора филиала поручил команде аналитиков подготовить стратегическую презентацию.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_07_007",
+      "lemma": "imzalattırmak",
+      "pos": "fiil",
+      "uz": "birov orqali imzolattirmoq",
+      "ru": "велеть подписать через кого-либо",
+      "exampleTr": "Hukuk müşaviri, ek protokolü kurye eliyle karşı şirketin yetkilisine imzalattırdı.",
+      "exampleUz": "Huquq maslahatchisi qo‘shimcha bayonnomani kuryer orqali hamkor kompaniya vakiliga imzolattirdi.",
+      "exampleRu": "Юрисконсульт через курьера организовал подписание дополнительного протокола представителем компании-партнёра.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_07_008",
+      "lemma": "onaylattırmak",
+      "pos": "fiil",
+      "uz": "birov orqali tasdiqlattirmoq",
+      "ru": "велеть утвердить / заверить через кого-либо",
+      "exampleTr": "İhracat müdürü, yeni gümrük beyannamelerini müşavir aracılığıyla ticaret odasına onaylattırdı.",
+      "exampleUz": "Eksport direktori yangi bojxona deklaratsiyalarini maslahatchi orqali savdo palatasida tasdiqlattirdi.",
+      "exampleRu": "Директор по экспорту через таможенного консультанта утвердил новые декларации в торговой палате.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_07_009",
+      "lemma": "düzenlettirmek",
+      "pos": "fiil",
+      "uz": "birov orqali tartibga keltirtirmoq, tahrir qildirmoq",
+      "ru": "велеть привести в порядок / оформить через кого-либо",
+      "exampleTr": "Arşiv sorumlusu, son beş yılın sözleşmelerini stajyerler aracılığıyla yeni klasörlere düzenlettirdi.",
+      "exampleUz": "Arxiv mas’uli so‘nggi besh yillik shartnomalarni amaliyotchilar orqali yangi jildlarga tartiblatib joylashtirtirdi.",
+      "exampleRu": "Ответственный за архив через стажёров распорядился разложить договоры за последние пять лет по новым папкам.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_07_010",
+      "lemma": "diktirtmek",
+      "pos": "fiil",
+      "uz": "birov orqali tiktirmoq (kiyim yoki ko‘chat)",
+      "ru": "велеть сшить (или посадить) через кого-либо",
+      "exampleTr": "Tiyatro müdürü, döneme uygun kostümleri sahne amiri aracılığıyla deneyimli terzilere diktirtti.",
+      "exampleUz": "Teatr direktori davrga mos liboslarni sahna boshqaruvchisi orqali tajribali tikuvchilarga tiktirtirdi.",
+      "exampleRu": "Директор театра через заведующего постановочной частью заказал пошив исторических костюмов у опытных портных.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_07_011",
+      "lemma": "kestirtmek",
+      "pos": "fiil",
+      "uz": "birov orqali kestirmoq, hisob-faktura yozdirmoq",
+      "ru": "велеть отрезать / выписать (счёт) через кого-либо",
+      "exampleTr": "Satın alma müdürü, tüm cihazların faturasını muhasebe uzmanı vasıtasıyla tedarikçiye kestirtti.",
+      "exampleUz": "Xaridlar bo‘yicha direktor barcha qurilmalarning hisob-fakturasini buxgalteriya mutaxassisi orqali yetkazib beruvchiga yozdirtirdi.",
+      "exampleRu": "Директор по закупкам через бухгалтера поручил поставщику выставить счета на всё оборудование.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_07_012",
+      "lemma": "bastırtmak",
+      "pos": "fiil",
+      "uz": "birov orqali chop ettirmoq",
+      "ru": "велеть напечатать через посредника",
+      "exampleTr": "Kültür vakfı, sergi kataloğunu yayın sorumlusu vasıtasıyla şehirdeki köklü bir basımevine bastırttı.",
+      "exampleUz": "Madaniyat jamg‘armasi ko‘rgazma katalogini nashr mas’uli orqali shahardagi tajribali bosmaxonada chop ettirtirdi.",
+      "exampleRu": "Культурный фонд через ответственного за публикации заказал печать выставочного каталога в известной городской типографии.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_07_013",
+      "lemma": "taşıttırmak",
+      "pos": "fiil",
+      "uz": "birov orqali tashitmoq, ko‘chirtirmoq",
+      "ru": "велеть перевезти через кого-либо",
+      "exampleTr": "Şirket, merkez ofisteki ağır sunucuları lojistik sorumlusu vasıtasıyla özel nakliye firmasına taşıttırdı.",
+      "exampleUz": "Kompaniya markaziy ofisdagi og‘ir serverlarni logistika mas’uli orqali maxsus yuk tashish firmasiga tashittirdi.",
+      "exampleRu": "Компания через менеджера по логистике организовала перевозку тяжёлых серверов из главного офиса силами специализированной транспортной фирмы.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_07_014",
+      "lemma": "getirtmek",
+      "pos": "fiil",
+      "uz": "buyurtma qilib keltirtirmoq (gel → getir → getirt)",
+      "ru": "выписать, велеть привезти / доставить",
+      "exampleTr": "Laboratuvar için gereken hassas ölçüm cihazlarını yurt dışındaki distribütörden getirttik.",
+      "exampleUz": "Laboratoriya uchun zarur bo‘lgan aniq o‘lchov asboblarini xorijdagi distribyutordan keltirtirdik.",
+      "exampleRu": "Необходимые для лаборатории точные измерительные приборы мы заказали с доставкой у зарубежного дистрибьютора.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_07_015",
+      "lemma": "götürtmek",
+      "pos": "fiil",
+      "uz": "birov orqali olib bortirmoq (git → götür → götürt)",
+      "ru": "велеть отнести / отвезти через кого-либо",
+      "exampleTr": "İmzalanan ihale dosyasını mesai bitmeden kuryeyle bakanlık binasına götürttük.",
+      "exampleUz": "Imzolangan tender jildini ish vaqti tugashidan oldin kuryer orqali vazirlik binosiga olib bortirdik.",
+      "exampleRu": "Подписанную тендерную документацию мы отправили с курьером в здание министерства до окончания рабочего дня.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_07_016",
+      "lemma": "değiştirtmek",
+      "pos": "fiil",
+      "uz": "birov orqali almashtirtirmoq, o‘zgartirtirmoq",
+      "ru": "велеть заменить / поменять через кого-либо",
+      "exampleTr": "Güvenlik politikası gereği tüm giriş kartlarının şifrelerini bilgi işlem birimine değiştirtmek zorunda kaldık.",
+      "exampleUz": "Xavfsizlik siyosati talabiga ko‘ra barcha kirish kartalarining parollarini axborot texnologiyalari bo‘limiga almashtirtirishga majbur bo‘ldik.",
+      "exampleRu": "В соответствии с политикой безопасности нам пришлось поручить ИТ-отделу сменить коды всех карт доступа.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_07_017",
+      "lemma": "beklettirmek",
+      "pos": "fiil",
+      "uz": "birov orqali kuttirmoq, to‘xtatib turtirmoq",
+      "ru": "велеть задержать / заставить ждать через кого-либо",
+      "exampleTr": "Gümrük müdürlüğü, eksik belgeler tamamlanana kadar sevkiyatı görevliler aracılığıyla depoda beklettirdi.",
+      "exampleUz": "Bojxona boshqarmasi yetishmayotgan hujjatlar to‘ldirilgunga qadar yukni xodimlar orqali omborda ushlab turtirdi.",
+      "exampleRu": "Таможенное управление через сотрудников задержало партию груза на складе до предоставления недостающих документов.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_07_018",
+      "lemma": "ödettirmek",
+      "pos": "fiil",
+      "uz": "birov orqali to‘lattirmoq",
+      "ru": "велеть оплатить / взыскать через кого-либо",
+      "exampleTr": "Mahkeme kararıyla oluşan hasar bedelini avukatımız aracılığıyla sorumlu firmaya ödettirdik.",
+      "exampleUz": "Sud qarori bilan yetkazilgan zarar qiymatini advokatimiz orqali mas’ul firmaga to‘lattirdik.",
+      "exampleRu": "По решению суда мы через нашего адвоката взыскали сумму ущерба с ответственной фирмы.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_07_019",
+      "lemma": "arattırmak",
+      "pos": "fiil",
+      "uz": "birov orqali qo‘ng‘iroq qildirmoq yoki qidirtirmoq",
+      "ru": "велеть позвонить / разыскать через кого-либо",
+      "exampleTr": "Müşteri ilişkileri direktörü, şikâyet bildiren kullanıcıları çağrı ekibi vasıtasıyla tek tek arattırdı.",
+      "exampleUz": "Mijozlar bilan aloqalar direktori shikoyat qoldirgan foydalanuvchilarga qo‘ng‘iroq jamoasi orqali bittama-bitta qo‘ng‘iroq qildirtirdi.",
+      "exampleRu": "Директор по работе с клиентами через сотрудников колл-центра организовал обзвон всех пользователей, подавших жалобу.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_07_020",
+      "lemma": "buldurtmak",
+      "pos": "fiil",
+      "uz": "birov orqali toptirmoq",
+      "ru": "велеть найти / разыскать через посредника",
+      "exampleTr": "Bölge müdürü, yedek parça üreten yerel atölyeleri satın alma temsilcisine buldurttu.",
+      "exampleUz": "Hududiy direktor ehtiyot qismlar ishlab chiqaruvchi mahalliy ustaxonalarni xaridlar vakiliga toptirtirdi.",
+      "exampleRu": "Региональный директор поручил представителю по закупкам разыскать местные мастерские, производящие запчасти.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_07_021",
+      "lemma": "söktürtmek",
+      "pos": "fiil",
+      "uz": "birov orqali yechtirmoq, demontaj qildirmoq",
+      "ru": "велеть разобрать / демонтировать через кого-либо",
+      "exampleTr": "Belediye zabıtası, ruhsatsız kurulan tabelaları işletme sahibi aracılığıyla teknik ekibe söktürttü.",
+      "exampleUz": "Shahar nazorat xizmati ruxsatsiz o‘rnatilgan peshtaxta yozuvlarini korxona egasi orqali texnik jamoaga yechtirtirdi.",
+      "exampleRu": "Муниципальная инспекция обязала владельца предприятия демонтировать несогласованные вывески силами технической бригады.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_07_022",
+      "lemma": "kurdurtmak",
+      "pos": "fiil",
+      "uz": "birov orqali o‘rnattirmoq, qurdirmoq",
+      "ru": "велеть установить / смонтировать через кого-либо",
+      "exampleTr": "Hastane başhekimliği, yeni görüntüleme ünitesini teknik müdürlük aracılığıyla üretici ekibe kurdurttu.",
+      "exampleUz": "Shifoxona bosh shifokori yangi diagnostika majmuasini texnik boshqarma orqali ishlab chiqaruvchi jamoaga o‘rnattirtirdi.",
+      "exampleRu": "Главврач больницы через техническое управление поручил бригаде производителя смонтировать новый диагностический комплекс.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_07_023",
+      "lemma": "kapattırmak",
+      "pos": "fiil",
+      "uz": "birov orqali yoptirmoq (hisob, yo‘l, eshik)",
+      "ru": "велеть закрыть через кого-либо",
+      "exampleTr": "Güvenlik koordinatörü, bakım çalışması boyunca arka girişi bina sorumlusuna kapattırdı.",
+      "exampleUz": "Xavfsizlik koordinatori ta’mirlash ishlari davomida orqa kirish eshigini bino mas’uliga yoptirtirdi.",
+      "exampleRu": "Координатор безопасности через управляющего зданием распорядился закрыть задний вход на время ремонтных работ.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_07_024",
+      "lemma": "çevirtmek",
+      "pos": "fiil",
+      "uz": "tarjima qildirmoq",
+      "ru": "отдать на перевод, велеть перевести",
+      "exampleTr": "Üniversiteye sunacağımız transkriptleri onaylı bir tercüme bürosunda Türkçeye çevirttik.",
+      "exampleUz": "Universitetga topshiradigan transkriptlarimizni litsenziyali tarjima byurosida turk tiliga tarjima qildirdik.",
+      "exampleRu": "Выписки оценок, которые мы подадим в университет, мы отдали на перевод на турецкий язык в сертифицированное бюро переводов.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_07_025",
+      "lemma": "denetletmek",
+      "pos": "fiil",
+      "uz": "tekshirtirmoq, auditdan o‘tkaztirmoq",
+      "ru": "отдать на проверку / аудит",
+      "exampleTr": "Yönetim, yıl sonu mali kayıtlarını bağımsız bir denetim şirketine denetletmeye karar verdi.",
+      "exampleUz": "Rahbariyat yil yakuni moliyaviy yozuvlarini mustaqil auditorlik kompaniyasiga tekshirtirishga qaror qildi.",
+      "exampleRu": "Руководство решило передать годовую финансовую отчётность на проверку независимой аудиторской компании.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_07_026",
+      "lemma": "inceletmek",
+      "pos": "fiil",
+      "uz": "mutaxassisga tekshirtirmoq / ko‘rib chiqtirmoq",
+      "ru": "отдать на экспертизу / рассмотрение",
+      "exampleTr": "Sözleşmeyi imzalamadan önce tüm maddelerini dış hukuk danışmanına incelettik.",
+      "exampleUz": "Shartnomani imzolashdan oldin uning barcha bandlarini tashqi huquq maslahatchisiga tekshirtirib chiqdik.",
+      "exampleRu": "Перед подписанием договора мы отдали все его пункты на проверку внешнему юрисконсульту.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_07_027",
+      "lemma": "tamir ettirmek",
+      "pos": "fiil",
+      "uz": "ta’mirlatmoq, tuzattirmoq",
+      "ru": "отдать в ремонт, починить через мастера",
+      "exampleTr": "Arızalanan endüstriyel yazıcıyı garanti kapsamında yetkili teknik servise tamir ettirdik.",
+      "exampleUz": "Buzilib qolgan sanoat printerini kafolat doirasida vakolatli texnik xizmatda ta’mirlatdik.",
+      "exampleRu": "Вышедший из строя промышленный принтер мы отремонтировали в авторизованном сервисном центре по гарантии.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_07_028",
+      "lemma": "tercüme ettirmek",
+      "pos": "fiil",
+      "uz": "rasmiy tarjima qildirmoq",
+      "ru": "заказать перевод, перевести через переводчика",
+      "exampleTr": "Konsolosluk işlemi için gerekli doğum belgesini yeminli tercümana tercüme ettirmemiz gerekiyor.",
+      "exampleUz": "Konsullik rasmiylashtiruvi uchun zarur tug‘ilganlik guvohnomasini qasamyodli tarjimonga tarjima qildirishimiz kerak.",
+      "exampleRu": "Для консульской процедуры нам нужно перевести свидетельство о рождении у присяжного переводчика.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_07_029",
+      "lemma": "tasdik ettirmek",
+      "pos": "fiil",
+      "uz": "notarial yoki rasmiy tasdiqlatmoq",
+      "ru": "заверить официально (у нотариуса / в органе)",
+      "exampleTr": "Yurt dışında geçerli olması için vekâletnameyi noterde tasdik ettirdikten sonra apostil yaptırdık.",
+      "exampleUz": "Xorijda kuchga ega bo‘lishi uchun ishonchnomani notariusda tasdiqlatganimizdan so‘ng apostil qo‘ydirdik.",
+      "exampleRu": "Чтобы доверенность действовала за рубежом, мы заверили её у нотариуса и затем поставили апостиль.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_07_030",
+      "lemma": "ettirgen çatı",
+      "pos": "tamlama",
+      "uz": "orttirma nisbat (grammatik atama)",
+      "ru": "понудительный залог (каузатив)",
+      "exampleTr": "Türkçede ettirgen çatı ekleri, işin özne tarafından doğrudan değil başkası aracılığıyla yapıldığını gösterir.",
+      "exampleUz": "Turk tilida orttirma nisbat qo‘shimchalari ish-harakat ega tomonidan bevosita emas, balki boshqa shaxs orqali bajarilishini ko‘rsatadi.",
+      "exampleRu": "В турецком языке аффиксы понудительного залога показывают, что действие выполняется не самим подлежащим, а через другое лицо.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_07_031",
+      "lemma": "çift ettirgen",
+      "pos": "tamlama",
+      "uz": "ikki karra orttirma nisbat",
+      "ru": "двойной каузатив",
+      "exampleTr": "Çift ettirgen yapılarda eylem zincirinde hem işi yönlendiren yönetici hem de asıl uygulayıcı yer alır.",
+      "exampleUz": "Ikki karra orttirma qurilmalarda harakat zanjirida ham ishni yo‘naltiruvchi rahbar, ham asosiy ijrochi ishtirok etadi.",
+      "exampleRu": "В конструкциях двойного каузатива в цепочке действия участвуют и руководитель, направляющий работу, и непосредственный исполнитель.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_07_032",
+      "lemma": "aracılığıyla",
+      "pos": "edat",
+      "uz": "orqali, vositachiligida",
+      "ru": "посредством, через кого-либо / что-либо",
+      "exampleTr": "Güncellenen çalışma kuralları insan kaynakları birimi aracılığıyla tüm personele duyuruldu.",
+      "exampleUz": "Yangilangan mehnat qoidalari kadrlar bo‘limi orqali barcha xodimlarga e’lon qilindi.",
+      "exampleRu": "Обновлённые правила работы были доведены до всего персонала через отдел кадров.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_07_033",
+      "lemma": "vasıtasıyla",
+      "pos": "edat",
+      "uz": "vositasi bilan, orqali",
+      "ru": "посредством, при помощи",
+      "exampleTr": "Yurt dışından yapılan başvurular çevrim içi portal vasıtasıyla değerlendirme komisyonuna ulaştırılmaktadır.",
+      "exampleUz": "Xorijdan topshirilgan arizalar onlayn portal vositasi bilan baholash komissiyasiga yetkazilmoqda.",
+      "exampleRu": "Заявки, поданные из-за рубежа, передаются в оценочную комиссию посредством онлайн-портала.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_07_034",
+      "lemma": "eliyle",
+      "pos": "ifade",
+      "uz": "qo‘li bilan, orqali (ijrochi agentni ko‘rsatishda)",
+      "ru": "руками кого-либо, через исполнителя",
+      "exampleTr": "Bakanlık, acil yardım paketlerini yerel yönetimler eliyle ihtiyaç sahibi ailelere ulaştırdı.",
+      "exampleUz": "Vazirlik shoshilinch yordam to‘plamlarini mahalliy hokimiyatlar orqali muhtoj oilalarga yetkazdi.",
+      "exampleRu": "Министерство доставило пакеты экстренной помощи нуждающимся семьям через местные органы власти.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_07_035",
+      "lemma": "aracı",
+      "pos": "isim",
+      "uz": "vositachi",
+      "ru": "посредник",
+      "exampleTr": "Doğrudan üreticiyle anlaşma sağladığımız için aracı komisyonu ödemeden maliyeti düşürdük.",
+      "exampleUz": "Ishlab chiqaruvchi bilan bevosita kelishuvga erishganimiz uchun vositachi haqini to‘lamasdan xarajatni kamaytirdik.",
+      "exampleRu": "Поскольку мы договорились напрямую с производителем, нам удалось снизить расходы без выплаты комиссии посреднику.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_07_036",
+      "lemma": "yüklenici",
+      "pos": "isim",
+      "uz": "pudratchi, shartnoma bo‘yicha ijrochi",
+      "ru": "подрядчик",
+      "exampleTr": "İhaleyi kazanan yüklenici firma, altyapı yenileme projesini altı ay içinde teslim etmeyi taahhüt etti.",
+      "exampleUz": "Tenderda g‘olib chiqqan pudratchi firma infratuzilmani yangilash loyihasini olti oy ichida topshirish majburiyatini oldi.",
+      "exampleRu": "Компания-подрядчик, выигравшая тендер, обязалась сдать проект обновления инфраструктуры в течение шести месяцев.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_07_037",
+      "lemma": "taşeron",
+      "pos": "isim",
+      "uz": "subpudratchi",
+      "ru": "субподрядчик",
+      "exampleTr": "Ana inşaat şirketi elektrik ve havalandırma işlerini alanında uzman bir taşeron ekibe devretti.",
+      "exampleUz": "Asosiy qurilish kompaniyasi elektr va ventilyatsiya ishlarini o‘z sohasida mutaxassis subpudratchi jamoaga topshirdi.",
+      "exampleRu": "Генеральная строительная компания передала электромонтажные и вентиляционные работы профильной субподрядной бригаде.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_07_038",
+      "lemma": "vekil",
+      "pos": "isim",
+      "uz": "ishonchli vakil",
+      "ru": "поверенный, представитель",
+      "exampleTr": "Toplantıya bizzat katılamadığı için şirket ortağımız kendisini temsil etmek üzere bir vekil atadı.",
+      "exampleUz": "Yig‘ilishda shaxsan qatnasha olmagani uchun kompaniya hamkorimiz o‘z nomidan vakil tayinladi.",
+      "exampleRu": "Поскольку наш партнёр по компании не смог лично присутствовать на собрании, он назначил представителя.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_07_039",
+      "lemma": "vekâletname",
+      "pos": "isim",
+      "uz": "ishonchnoma (notarial hujjat)",
+      "ru": "доверенность",
+      "exampleTr": "Tapu işlemlerini kardeşim yürütüyor; bunun için kendisine noterden resmî vekâletname çıkardım.",
+      "exampleUz": "Kadastr hujjatlarini ukam yurityapti; buning uchun unga notariusdan rasmiy ishonchnoma rasmiylashtirib berdim.",
+      "exampleRu": "Оформлением права собственности занимается мой брат; для этого я оформил на него официальную доверенность у нотариуса.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_07_040",
+      "lemma": "yetki devri",
+      "pos": "tamlama",
+      "uz": "vakolatni topshirish, delegatsiya",
+      "ru": "делегирование полномочий",
+      "exampleTr": "Büyüyen bir ekipte işlerin aksamaması için yöneticilerin açık kurallarla yetki devri yapması şarttır.",
+      "exampleUz": "Kengayib borayotgan jamoada ishlar to‘xtab qolmasligi uchun rahbarlar aniq qoidalar asosida vakolatni topshirishi shart.",
+      "exampleRu": "В растущей команде для бесперебойной работы руководителям необходимо делегировать полномочия по чётким правилам.",
+      "topic": "Ikki karra orttirma nisbat (çift ettirgen: yaptırtmak, okutturmak, temizlettirmek) va agent boshqaruvi",
+      "cefrLevel": "B2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_b2_07_1",
+      "front": "Yaptırtmak",
+      "ipa": "[yap-tırt-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Birov orqali qildirmoq (ikki karra orttirma)",
+      "backRu": "Велеть сделать через посредника (двойной каузатив)",
+      "example": "Müdür, yıllık bakım işlerini idari birim aracılığıyla yeni yükleniciye yaptırtacağını açıkladı.",
+      "exampleUz": "Direktor yillik texnik xizmat ishlarini ma’muriy bo‘lim orqali yangi pudratchiga bajartirishini ma’lum qildi.",
+      "exampleRu": "Директор объявил, что поручит административному отделу организовать ежегодное техобслуживание через нового подрядчика."
+    },
+    {
+      "id": "fc_tr_b2_07_2",
+      "front": "Okutturmak",
+      "ipa": "[o-kut-tur-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Birov vositasida o‘qitmoq, ko‘rib chiqtirmoq",
+      "backRu": "Велеть прочитать / вычитать через посредника",
+      "example": "Akademik kurul başkanı, uluslararası sempozyum bildirisini sekreterlik aracılığıyla iki hakeme okutturdu.",
+      "exampleUz": "Ilmiy kengash raisi xalqaro simpozium ma’ruzasini kotibiyat orqali ikki taqrizchiga o‘qitib chiqtirdi.",
+      "exampleRu": "Председатель учёного совета через секретариат поручил двум рецензентам вычитать доклад для международного симпозиума."
+    },
+    {
+      "id": "fc_tr_b2_07_3",
+      "front": "Temizlettirmek",
+      "ipa": "[te-miz-let-tir-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Birov orqali tozalattirmoq",
+      "backRu": "Велеть убрать / почистить через кого-либо",
+      "example": "Otel yönetimi, konferans salonlarını kat görevlisi vasıtasıyla profesyonel ekibe temizlettirdi.",
+      "exampleUz": "Mehmonxona rahbariyati konferensiya zallarini qavat mas’uli orqali professional jamoaga tozalattirdi.",
+      "exampleRu": "Руководство отеля через дежурного по этажу организовало уборку конференц-залов силами профильной бригады."
+    },
+    {
+      "id": "fc_tr_b2_07_4",
+      "front": "Onaylattırmak",
+      "ipa": "[o-nay-lat-tır-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Birov orqali tasdiqlattirmoq",
+      "backRu": "Велеть утвердить / заверить через посредника",
+      "example": "İhracat müdürü, yeni gümrük beyannamelerini müşavir aracılığıyla ticaret odasına onaylattırdı.",
+      "exampleUz": "Eksport direktori yangi bojxona deklaratsiyalarini maslahatchi orqali savdo palatasida tasdiqlattirdi.",
+      "exampleRu": "Директор по экспорту через таможенного консультанта утвердил новые декларации в торговой палате."
+    },
+    {
+      "id": "fc_tr_b2_07_5",
+      "front": "Getirtmek",
+      "ipa": "[ge-tirt-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Buyurtma qilib keltirtirmoq (gel → getir → getirt)",
+      "backRu": "Выписать, заказать с доставкой через кого-либо",
+      "example": "Laboratuvar için gereken hassas ölçüm cihazlarını yurt dışındaki distribütörden getirttik.",
+      "exampleUz": "Laboratoriya uchun zarur aniq o‘lchov asboblarini xorijdagi distribyutordan keltirtirdik.",
+      "exampleRu": "Точные измерительные приборы для лаборатории мы заказали с доставкой у зарубежного дистрибьютора."
+    },
+    {
+      "id": "fc_tr_b2_07_6",
+      "front": "Aracılığıyla",
+      "ipa": "[a-ra-cı-LI:-yla]",
+      "partOfSpeech": "edat",
+      "backUz": "Orqali, vositachiligida",
+      "backRu": "Посредством, через кого-либо / что-либо",
+      "example": "Güncellenen çalışma ilkeleri insan kaynakları birimi aracılığıyla tüm ekiplere iletildi.",
+      "exampleUz": "Yangilangan ish tamoyillari kadrlar bo‘limi orqali barcha jamoalarga yetkazildi.",
+      "exampleRu": "Обновлённые принципы работы были доведены до всех команд через отдел кадров."
+    },
+    {
+      "id": "fc_tr_b2_07_7",
+      "front": "Yüklenici",
+      "ipa": "[yük-le-ni-Cİ]",
+      "partOfSpeech": "isim",
+      "backUz": "Pudratchi, shartnoma bo‘yicha asosiy ijrochi",
+      "backRu": "Подрядчик, генеральный исполнитель",
+      "example": "İhaleyi kazanan yüklenici firma, altyapı yenileme işini altı ayda teslim etmeyi taahhüt etti.",
+      "exampleUz": "Tenderda g‘olib chiqqan pudratchi firma infratuzilmani yangilash ishini olti oyda topshirish majburiyatini oldi.",
+      "exampleRu": "Фирма-подрядчик, выигравшая тендер, обязалась сдать проект обновления инфраструктуры за шесть месяцев."
+    },
+    {
+      "id": "fc_tr_b2_07_8",
+      "front": "Yetki devri",
+      "ipa": "[yet-Kİ dev-ri]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Vakolatni topshirish, delegatsiya",
+      "backRu": "Делегирование полномочий",
+      "example": "Büyüyen bir kurumda karar süreçlerinin hızlanması için açık kurallarla yetki devri yapılması gerekir.",
+      "exampleUz": "Kengayib borayotgan tashkilotda qaror qabul qilish tezlashishi uchun aniq qoidalar bilan vakolat topshirish zarur.",
+      "exampleRu": "В растущей организации для ускорения принятия решений необходимо делегировать полномочия по чётким правилам."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_b2_07_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Genel Müdür: Yarınki uluslararası çalıştay öncesi hem yeni tanıtım kitapçıklarının basımı hem de sözleşme eklerinin resmî onayı yetişti mi?",
+        "Operasyon Koordinatörü: ___"
+      ],
+      "difficulty": "medium",
+      "text": "Bosh direktorning savoliga ikki karra orttirma nisbat va to‘g‘ri agent boshqaruvi (`aracılığıyla / eliyle`) bilan eng aniq B2 javobni tanlang:",
+      "textRu": "Выберите наиболее точный ответ уровня B2 на вопрос генерального директора с использованием двойного каузатива и верного управления агентами:",
+      "options": [
+        "Evet efendim, kitapçıkları tasarım ekibine matbaaya basdırdım, ekleri de vekilime notere onayladım.",
+        "Evet efendim; kitapçıkları tasarım ekibi aracılığıyla anlaşmalı matbaaya bastırttık, ekleri de vekilimiz eliyle noterde tasdik ettirdik.",
+        "Hayır efendim, matbaa kitapçıkları kendi kendine bastırttı ve noter vekâletnameyi bize geldirtti.",
+        "Evet efendim; kitapçıkları tasarım ekibiyle kendimiz bastık ama ekleri hiç kimseye inceletmedik."
+      ],
+      "correctIndex": 1,
+      "explanation": "Vositachi «tasarım ekibi aracılığıyla» va «vekilimiz eliyle», yakuniy ijrochi «anlaşmalı matbaaya», fe’llar esa «bastırttık» va «tasdik ettirdik» tarzida to‘liq me’yoriy qo‘llangan.",
+      "explanationRu": "Посредники оформлены через «aracılığıyla» и «eliyle», исполнитель — «anlaşmalı matbaaya», а глаголы — «bastırttık» и «tasdik ettirdik».",
+      "explanations": [
+        "«ekibine matbaaya» (ikki `-a/-e` to‘qnashuvi), «basdırdım» (`s` dan keyin `t`!) va «vekilime notere» xatolari bor.",
+        "To‘g‘ri! Uch ishtirokchili delegatsiya zanjiri ham morfologik, ham sintaktik jihatdan mukammal tuzilgan.",
+        "«kendi kendine bastırttı» mantiqan zid, «geldirtti» esa noto‘g‘ri fe’l shakli.",
+        "Bu javobda ikki karra orttirma ham yo‘q, qolaversa hujjatlar tekshirilmagani aytilib savol talabiga zid kelingan."
+      ]
+    },
+    {
+      "id": "q_tr_b2_07_m2",
+      "skillDomain": "grammar",
+      "questionType": "word_match",
+      "difficulty": "medium",
+      "text": "Korporativ delegatsiya va orttirma nisbatga oid atamalarni aniq o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте термины корпоративного делегирования и каузатива с их точными значениями:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "taşeron",
+          "right": "subpudratchi (asosiy pudratchi jalb qilgan quyi ijrochi)"
+        },
+        {
+          "id": "p2",
+          "left": "vekâletname",
+          "right": "birov nomidan ish yuritish uchun notarial ishonchnoma"
+        },
+        {
+          "id": "p3",
+          "left": "vasıtasıyla",
+          "right": "vositasi bilan, orqali (vositachi agent ko‘makchisi)"
+        },
+        {
+          "id": "p4",
+          "left": "tasdik ettirmek",
+          "right": "notarius yoki rasmiy idorada tasdiqlatmoq"
+        }
+      ],
+      "explanation": "taşeron = subpudratchi, vekâletname = ishonchnoma, vasıtasıyla = vositasi bilan/orqali, tasdik ettirmek = rasmiy tasdiqlatmoq.",
+      "explanationRu": "taşeron — субподрядчик, vekâletname — доверенность, vasıtasıyla — посредством, tasdik ettirmek — заверить официально."
+    },
+    {
+      "id": "q_tr_b2_07_m3",
+      "skillDomain": "grammar",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "«Site yöneticisi dış cepheyi ustalara boyattı» va «Site yöneticisi dış cepheyi emlak sorumlusu vasıtasıyla ustalara boyattırdı» gaplari o‘rtasidagi asosiy ma’no va tuzilish farqi nimada?",
+      "textRu": "В чём основное смысловое и структурное различие между предложениями «Site yöneticisi dış cepheyi ustalara boyattı» и «Site yöneticisi dış cepheyi emlak sorumlusu vasıtasıyla ustalara boyattırdı»?",
+      "options": [
+        "Birinchi gapda boshqaruvchi fasadni o‘zi bo‘yagan, ikkinchisida esa bo‘yash ishi bekor qilingan",
+        "Birinchi gap oddiy orttirma (2 ishtirokchi: boshqaruvchi → ustalar), ikkinchi gap esa ikki karra orttirma (3 ishtirokchi: boshqaruvchi → ko‘chmas mulk mas’uli → ustalar)",
+        "Ikkala gap ma’no jihatidan mutlaqo bir xil, faqat ikkinchisi shaxssiz majhul nisbatda berilgan",
+        "Ikkinchi gapda ustalar ko‘chmas mulk mas’uliga buyruq bergan"
+      ],
+      "correctIndex": 1,
+      "explanation": "«boya-t-tı» — bir martalik orttirma (boshqaruvchi ustalarga bevosita buyurgan); «boya-t-tır-dı» esa ikki karra orttirma bo‘lib, orada vositachi («emlak sorumlusu vasıtasıyla») borligini ko‘rsatadi.",
+      "explanationRu": "«boyattı» — одинарный каузатив (2 участника: управляющий → мастера), а «boyattırdı» — двойной каузатив с посредником («emlak sorumlusu vasıtasıyla»).",
+      "explanations": [
+        "«boyattı» o‘zi bo‘yadi degani emas («boyadı» — o‘zi bo‘yadi); ikkinchi gapda ish bekor qilinmagan.",
+        "To‘g‘ri! «-t» + «-tır» qo‘shimchalar zanjiri aynan uchinchi ishtirokchi — vositachi bosqichini qo‘shadi.",
+        "Bu majhul nisbat («boyatıldı») emas, balki faol ikki karra orttirma («boyattırdı») nisbatidir.",
+        "Buyruq zanjiri boshqaruvchidan mas’ulga, undan ustalarga tomon ketadi, teskari emas."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_b2_07_reinf",
+    "skillDomain": "grammar",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Mustahkamlash: «Zavod rahbariyati yangi quyosh panellarini muhandislik bo‘limi orqali mutaxassis subpudratchiga o‘rnattirdi va eski kirish eshigini bino mas’uliga yoptirtirdi» gapining morfologik va sintaktik jihatdan yagona to‘g‘ri turkcha shakli qaysi?",
+    "textRu": "Закрепление: выберите единственный морфологически и синтаксически верный турецкий перевод фразы «Руководство завода через инженерный отдел велело специализированному субподрядчику установить солнечные панели, а старый вход распорядилось закрыть через управляющего зданием»:",
+    "options": [
+      "Fabrika yönetimi, yeni güneş panellerini mühendislik bölümü aracılığıyla uzman taşerona kurdurttu ve eski girişi bina sorumlusuna kapattırdı.",
+      "Fabrika yönetimi, yeni güneş panellerini mühendislik bölümüne uzman taşerona kurdurdu ve eski girişi bina sorumlusuna kapadttırdı.",
+      "Fabrika yönetimi, yeni güneş panellerini mühendislik bölümü aracılığıyla uzman taşerona kurutturdu ve eski girişi bina sorumlusunu kapattırdı.",
+      "Fabrika yönetimi, yeni güneş panellerini mühendislik bölümüyle uzman taşerondan kurdurttu ve eski girişi bina sorumlusuna kapattırtı."
+    ],
+    "correctIndex": 0,
+    "explanation": "«kur-» → «kur-dur-t-tu» («kurdurttu»), vositachi «mühendislik bölümü aracılığıyla», yakuniy ijrochi «uzman taşerona»; «kapa-t-tır-dı» («kapattırdı») hamda «bina sorumlusuna» to‘liq to‘g‘ri.",
+    "explanationRu": "Верные формы: «kur-dur-t-tu» («kurdurttu») с посредником «mühendislik bölümü aracılığıyla» и исполнителем «uzman taşerona», а также «kapa-t-tır-dı» («kapattırdı»).",
+    "explanations": [
+      "To‘g‘ri! «aracılığıyla», «kurdurttu» (-dur + -t) va «kapattırdı» (-t + -tır) barcha qoidalarga aniq mos keladi.",
+      "«bölümüne ... taşerona» ikki `-a/-e` xatosi, «kurdurdu» faqat 1-orttirma, «kapadttırdı» esa imlo xatosidir.",
+      "«kurutturdu» «qurimoq» (`kurumak`) fe’lidan chiqib ma’noni buzadi; «sorumlusunu» esa tushum kelishigida xato qo‘llangan.",
+      "«taşerondan» kelishigi noto‘g‘ri, «kapattırtı» esa ortiqcha uchinchi qo‘shimcha bilan xato yasalgan."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "talimat",
+      "turkishMeaningUz": "rasmiy ko‘rsatma, buyruq, yo‘riqnoma",
+      "turkishMeaningRu": "инструкция, распоряжение, директива",
+      "uzbekLookalike": "ta’limot",
+      "uzbekMeaning": "ilmiy nazariya, doktrina (TR: öğreti / doktrin)",
+      "exampleTr": "Genel müdürün yazılı talimatı üzerine tüm bakım sözleşmelerini hukuk birimine incelettik."
+    },
+    {
+      "turkish": "vekâlet",
+      "turkishMeaningUz": "birov nomidan ish yuritish vakilligi (notarial ishonchnoma asosida)",
+      "turkishMeaningRu": "представительство по доверенности",
+      "uzbekLookalike": "vakolat",
+      "uzbekMeaning": "umumiy huquqiy vakolat, salohiyat (TR: yetki)",
+      "exampleTr": "Tapu işlemleri için kardeşime vekâlet verdim; şirketteki karar yetkisi ise yönetim kuruluna aittir."
+    }
+  ],
+  "coversAuditGaps": [
+    "Double causative morphology (-dır/-tır + -t vs -t + -tır/-tir/-tur/-tür) and irregular causative chains (gel→getir→getirtmek, git→götür→götürtmek)",
+    "Multi-agent syntactic case management avoiding double dative (-a/-e) clashes via aracılığıyla / vasıtasıyla / eliyle",
+    "Corporate outsourcing, legal notarization, and delegation vocabulary (40 B2 lemmas: yüklenici, taşeron, vekâletname, yetki devri, denetletmek, tasdik ettirmek)"
+  ],
+  "culturalNoteUz": "Turkiya korporativ va huquqiy amaliyotida «noter vekâletnamesi» (notarial ishonchnoma) juda keng tarqalgan: hatto bank, soliq, bojxona yoki kadastr (tapu) ishlarida ham fuqarolar va kompaniyalar maxsus vakil (`vekil`) tayinlab, hujjatlarni «vekil eliyle» tasdiqlattiradilar. Rasmiy yig‘ilishlarda «emrediyorum» kabi keskin buyruq o‘rniga «ilgili birim aracılığıyla hazırlattıralım» kabi ikki karra orttirma shakllar ham aniq mas’uliyat, ham yuksak korporativ odob ifodasi sanaladi.",
+  "culturalNoteRu": "В деловой и юридической практике Турции широко применяется нотариальная доверенность («noter vekâletnamesi»): для банковских, таможенных и кадастровых процедур компании и граждане нередко оформляют всё через поверенного («vekil eliyle»). На совещаниях конструкции двойного каузатива («ilgili birim aracılığıyla hazırlattıralım») звучат одновременно деловито, чётко и вежливо.",
+  "reviewStatus": "published"
+}
