@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "aiQaVersion": "turkish-ai-qa-2026-12-19",
   "auditedAt": "2026-12-19",
-  "totalLessons": 127,
+  "totalLessons": 135,
   "humanApprovedCount": 0,
-  "humanPendingCount": 127,
-  "totalAiFindingsFixed": 777,
+  "humanPendingCount": 135,
+  "totalAiFindingsFixed": 820,
   "placementAiFindingsFixed": 5,
   "moduleMetaAiFindingsFixed": 14,
   "policy": "AI QA pass is tracked separately from human expert sign-off. A lesson may only set humanReviewStatus=\"approved\" with non-empty humanReviewer and ISO humanReviewedAt.",
@@ -1019,6 +1019,70 @@
       "humanReviewedAt": null
     },
     "lesson_tr_c1_13": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-expansion-ai-qa-2026-12-20",
+      "aiFindingsFixed": 5,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_c1_14": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-expansion-ai-qa-2026-12-20",
+      "aiFindingsFixed": 6,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_c1_15": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-expansion-ai-qa-2026-12-20",
+      "aiFindingsFixed": 4,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_c1_16": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-expansion-ai-qa-2026-12-20",
+      "aiFindingsFixed": 6,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_c1_17": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-expansion-ai-qa-2026-12-20",
+      "aiFindingsFixed": 6,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_c1_18": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-expansion-ai-qa-2026-12-20",
+      "aiFindingsFixed": 5,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_c1_19": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-expansion-ai-qa-2026-12-20",
+      "aiFindingsFixed": 5,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_c1_20": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-expansion-ai-qa-2026-12-20",
+      "aiFindingsFixed": 6,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_c1_21": {
       "aiQaStatus": "passed",
       "aiQaVersion": "turkish-expansion-ai-qa-2026-12-20",
       "aiFindingsFixed": 5,

@@ -1,0 +1,1365 @@
+{
+  "id": "lesson_tr_c1_20",
+  "skillId": "skill_tr_reading",
+  "skillDomain": "reading",
+  "cefrLevel": "C1",
+  "estimatedMinutes": 32,
+  "episodeTitle": "20-qism · Medya tahririyatida metafora, kinoya va ritorik savollar tahlili",
+  "title": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+  "titleRu": "Метафора, ирония и риторические вопросы в турецкой публицистике",
+  "summary": "Zamonaviy turk bosma va raqamli publitsistikasida (köşe yazısı, yazı dizisi, polemik) konseptual metaforalar (eğretileme), nozik kinoya hamda antifrazis (tersinleme, istihza, hiciv, taşlama), yuqori registrli publitsistik deyimlar (turnusol kâğıdı, buz dağının görünen yüzü, halının altına süpürmek, kılıfına uydurmak) va ritorik savollar (retorik soru, sözde soru) yordamida tagma’noni (satır arası anlam) C1 darajasida aniqlash hamda tahlil qilish.",
+  "summaryRu": "Распознавание и анализ подтекста (чтение между строк) на уровне C1 в современной турецкой печатной и цифровой публицистике (köşe yazısı, yazı dizisi, polemik): концептуальные метафоры (eğretileme), тонкая ирония и антифразис (tersinleme, istihza, hiciv, taşlama), публицистические идиомы высокого регистра (turnusol kâğıdı, buz dağının görünen yüzü, halının altına süpürmek, kılıfına uydurmak) и риторические вопросы (retorik soru, sözde soru).",
+  "canDoUz": "Turk gazetalaridagi tahliliy maqola va kolonkalar (köşe yazısı) da qo‘llanilgan konseptual metafora, kinoya (tersinleme, istihza), hajv (hiciv, taşlama) hamda ritorik savollarning yashirin tanqidiy maqsadini aniq ajrata olaman; o‘zim ham shaxsiy haqoratga o‘tmasdan uslubiy jihatdan puxta, kinoyali va savolchan publitsistik matn yoza olaman.",
+  "canDoRu": "Могу безошибочно распознавать скрытый критический посыл концептуальных метафор, иронии (tersinleme, istihza), сатиры (hiciv, taşlama) и риторических вопросов в турецких аналитических статьях и колонках, а также самостоятельно писать стилистически выверенные публицистические тексты без перехода на личные оскорбления.",
+  "sceneVisualId": "scene_news_studio",
+  "sceneVisualAltUz": "Istanbuldagi zamonaviy tahliliy media studiyasida boshlovchi, tajribali kolumnist, nutq tahlilchisi va tadqiqotchi muharrir turk publitsistikasidagi metafora, kinoya va ritorik savollar ustida davra suhbati olib bormoqda.",
+  "sceneVisualAltRu": "В современной аналитической медиастудии в Стамбуле ведущая, опытный колумнист, лингвист-аналитик дискурса и редактор-расследователь обсуждают метафоры, иронию и риторические вопросы в турецкой публицистике.",
+  "hookUz": "Turk gazetasida «Ne hikmetse her krizden sonra sorumluluk hep tek bir günah keçisine yükleniyor; peki ya sonra, buna kim inanır ki?» degan jumlani o‘qiganingizda, muallif chindan ham hayron bo‘lib savol beryaptimi? Yo‘q! Bu — C1 darajadagi turk publitsistikasining nozik quroli: «tersinleme» (aksincha maqtab kesatish), «eğretileme» (metafora) va «retorik soru» (javobi tayin ritorik savol). Bugun Istanbuldagi tahliliy media studiyasida Selin, Murat, Defne va Kerem bilan qatorlar orasidagi asl ma’noni o‘qish san’atini kashf etamiz!",
+  "hookRu": "Когда в турецкой колонке вы читаете: «Ne hikmetse her krizden sonra sorumluluk hep tek bir günah keçisine yükleniyor; peki ya sonra, buna kim inanır ki?», автор вовсе не удивляется и не ждёт ответа. Это тонкие инструменты публицистики уровня C1: антифразис («tersinleme»), метафора («eğretileme») и риторический вопрос («retorik soru»). Сегодня в аналитической медиастудии в Стамбуле вместе с Селин, Муратом, Дефне и Керемом разберём искусство чтения между строк!",
+  "dialogueAudioId": "audio_tr_c1_20",
+  "dialogueLines": [
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Medya Analizi programının bu haftaki özel yayınından herkese merhaba. Bugün deneyimli fıkra yazarı Murat Bey, söylem çözümlemecisi Defne Hanım ve araştırmacı editör Kerem Bey ile Türk basınında metafor, kinayeli üslup ve retorik soruların kamuoyu algısını nasıl şekillendirdiğini konuşacağız. Murat Bey, yıllardır kalem oynattığınız köşe yazılarında doğrudan suçlamak yerine neden eğretilemeye başvurursunuz?",
+      "uz": "«Medya Analizi» dasturining ushbu haftadagi maxsus sonidan barchaga salom. Bugun tajribali kolumnist Murat bey, diskurs tahlilchisi Defne xonim va tadqiqotchi muharrir Kerem bey bilan turk matbuotida metafora, kinoyali uslub va ritorik savollar jamoatchilik ongini qanday shakllantirishini muhokama qilamiz. Murat bey, yillardan beri qalam tebratayotgan kolonkalaringizda to‘g‘ridan-to‘g‘ri ayblash o‘rniga nima uchun istioraga murojaat qilasiz?",
+      "ru": "Приветствуем всех в специальном выпуске программы «Анализ медиа». Сегодня вместе с опытным колумнистом Муратом-беем, специалистом по дискурс-анализу Дефне-ханым и редактором-расследователем Керемом-беем мы обсудим, как метафора, ироничный стиль и риторические вопросы в турецкой прессе формируют общественное мнение. Мурат-бей, почему в своих колонках вы предпочитаете метафору прямому обвинению?"
+    },
+    {
+      "speaker": "Murat",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Hoş bulduk, Selin Hanım. Okura ham veriyi doğrudan sıralamak çoğu kez etkisiz kalır; oysa güçlü bir eğretileme karmaşık bir yapısal sorunu tek bir imgede somutlaştırır. Söz gelimi, plansız harcamalar için «kara delik», uzun vadeli ihmaller için «buz dağının görünen yüzü» ya da bir kurumun gerçek tutumunu ölçen kriz için «turnusol kâğıdı» dediğinizde okur perde arkasını kendisi görür. Kaldı ki iyi bir fıkra yazarı okura ne düşüneceğini dayatmaz; ona düşünme alanı açar.",
+      "uz": "Xush ko‘rdik, Selin xonim. O‘quvchiga xom ma’lumotlarni to‘g‘ridan-to‘g‘ri tizib berish ko‘pincha samarasiz qoladi; vaholanki kuchli metafora murakkab tizimli muammoni bitta obrazda yaqqol gavdalantiradi. Masalan, rejasiz xarajatlar uchun «qora tuynuk», uzoq yillik e’tiborsizliklar uchun «aysbergning ko‘ringan qismi» yoki bir muassasaning asl munosabatini ko‘rsatadigan inqiroz uchun «lakmus qog‘ozi» deganingizda o‘quvchi parda ortini o‘zi ko‘radi. Ustiga-ustak, yaxshi kolumnist o‘quvchiga nima o‘ylashni majburlamaydi; unga fikrlash maydoni ochadi.",
+      "ru": "Рад вас видеть, Селин-ханым. Простое перечисление сухих данных часто остаётся малоэффективным; между тем сильная метафора воплощает сложную структурную проблему в одном образе. Например, когда вы называете неконтролируемые расходы «чёрной дырой», системные упущения — «верхушкой айсберга», а кризис, проверяющий истинную позицию ведомства, — «лакмусовой бумажкой», читатель сам видит закулисье. К тому же хороший колумнист не навязывает выводов, а открывает пространство для размышления."
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Murat Bey'in altını çizdiği bu etki, dil biliminde kavramsal metaforun ikna gücüyle açıklanıyor. Ancak eğretilemenin iki ucu keskin bıçak olduğunu da unutmamak gerekir: Bir yanda gerçeği berraklaştırırken diğer yanda popülizm ve kasıtlı söylem üretmek için kullanıldığında asıl sorumluluğu perdelemek amacıyla da devreye sokulabilir. Özellikle «domino etkisi» veya «kar topu etkisi» gibi kaçınılmazlık hissi veren kalıplar bazen insan hatasını doğa yasası gibi göstererek suyu bulandırabiliyor.",
+      "uz": "Murat bey ta’kidlagan bu ta’sir tilshunoslikda konseptual metaforaning ishontirish kuchi bilan izohlanadi. Biroq istiora ikki tomoni o‘tkir pichoq ekanini ham unutmaslik kerak: bir tomondan haqiqatni ravshanlashtirsa, boshqa tomondan populizm va atayin diskurs yaratish uchun qo‘llanilganda asl mas’uliyatni parda ortiga yashirish maqsadida ham ishga solinishi mumkin. Ayniqsa «domino effekti» yoki «qor to‘pi effekti» kabi muqarrarlik hissini beruvchi qoliplar ba’zan inson xatosini tabiat qonuni kabi ko‘rsatib vaziyatni loyqalatadi.",
+      "ru": "Эффект, о котором говорит Мурат-бей, в лингвистике объясняется убеждающей силой концептуальной метафоры. Однако нельзя забывать, что метафора — палка о двух концах: с одной стороны, она проясняет суть, но в руках популизма и предвзятого дискурса способна затушёвывать реальную ответственность. В частности, клише вроде «эффекта домино» или «эффекта снежного кома» иногда выдают управленческий просчёт за закон природы и мутят воду."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Kesinlikle katılıyorum, Defne Hanım. Geçen ay yayımladığımız çevre denetimleri yazı dizisi büyük ses getirdi. Zira resmî raporlardaki rakamların nasıl makyajlandığını ve kronik eksikliklerin nasıl halının altına süpürüldüğünü belgelerle ortaya koyduk. Bazı çevreler hemen gündem değiştirmek için tek bir teknik uzmanı günah keçisi ilan etmeye kalkıştı; hâlbuki ortadaki manzara yıllardır kâğıt üzerinde kalan denetim protokollerinin bir sonucuydu.",
+      "uz": "Mutlaqo qo‘shilaman, Defne xonim. O‘tgan oyda e’lon qilgan ekologiya tekshiruvlari haqidagi maqolalar turkumimiz katta aks-sado uyg‘otdi; zero rasmiy hisobotlardagi raqamlar qanday qilib sun’iy bezatilgani va surunkali kamchiliklar qanday qilib gilam tagiga supurilganini hujjatlar bilan ochib berdik. Ayrim doiralar darhol kun tartibini o‘zgartirish uchun bitta texnik mutaxassisni balogardon qilib ko‘rsatishga urindi; holbuki mavjud manzara yillardan beri qog‘ozda qolib kelgan nazorat bayonnomalarining natijasi edi.",
+      "ru": "Полностью согласен, Дефне-ханым. Опубликованный нами в прошлом месяце цикл статей об экологических проверках вызвал большой резонанс, поскольку мы документально показали, как приукрашивались цифры в официальных отчётах и как хронические недочёты заметались под ковёр. Некоторые круги попытались сменить повестку и сделать козлом отпущения одного технического специалиста; между тем вся картина была следствием регламентов, годами остававшихся на бумаге."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Peki kinayeli anlatım ve tersinleme bu noktada nerede devreye giriyor? Yabancı okurlar Türk gazetelerindeki «ne hikmetse» veya «tesadüfe bakın ki» gibi kalıpların taşıdığı ince istihzayı bazen kelimesi kelimesine okuyup kaçırabiliyor.",
+      "uz": "Xo‘sh, kinoyali bayon va antifrazis (tersinleme) bu o‘rinda qayerda ishga tushadi? Xorijlik o‘quvchilar turk gazetalaridagi «ne hikmetse» yoki «tesadüfe bakın ki» kabi qoliplar tashiydigan nozik istehzoni ba’zan so‘zma-so‘z o‘qib, tagma’noni payqamay qolishadi.",
+      "ru": "А где в этот момент вступают ироничное изложение и антифразис? Иностранные читатели нередко воспринимают буквально выражения вроде «ne hikmetse» или «tesadüfe bakın ki» в турецких газетах и упускают скрытый в них тонкий сарказм."
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Çok isabetli bir gözlem, Selin Hanım. Tersinlemede yazar yüzeyde övermiş yahut masumca şaşırırmış gibi görünür; oysaki bağlam tam tersi bir eleştiri kurar. «Tesadüfe bakın ki ihalenin tüm şartları yalnızca tek bir şirkete uyuyor; ne hikmetse denetim raporu da ertesi gün rafa kaldırılmış!» cümlesinde hiçbir mucizeye inanılmıyor; aksine, usulsüzlüğün kılıfına uydurulduğu iğneleyici bir üslupla vurgulanıyor. Burada mübalağa ile küçümseme birlikte çalışarak zihinsel bir mesafe yaratır.",
+      "uz": "Juda aniq kuzatuv, Selin xonim. Antifrazis (tersinleme) da muallif yuzaki qaraganda maqtayotgandek yoki beg‘ubor hayratlanayotgandek ko‘rinadi; vaholanki kontekst buning mutlaqo aksicha tanqid quradi. «Tasodifni qarangki, tenderning barcha shartlari faqat bitta shirkatga mos keladi; negadir tekshiruv hisoboti ham ertasi kuni tokchaga olib qo‘yilibdi!» gapida hech qanday mo‘jizaga ishonilmayapti; aksincha, qoidabuzarlikka qonuniy niqob kiydirilgani achchiq kinoyali uslubda ta’kidlanmoqda. Bu yerda mubolag‘a bilan pasaytirib ko‘rsatish birgalikda ishlab, aqliy masofa hosil qiladi.",
+      "ru": "Очень точное наблюдение, Селин-ханым. В антифразисе автор на поверхности словно хвалит или наивно удивляется; однако контекст выстраивает прямо противоположную критику. В фразе «Надо же, какое совпадение: все условия тендера подходят лишь одной компании, и невесть почему акт проверки на следующий же день положили на полку!» никто не верит в чудо — напротив, язвительно подчёркивается, что нарушение замаскировали под законность. Здесь гипербола и приуменьшение действуют заодно, создавая интеллектуальную дистанцию."
+    },
+    {
+      "speaker": "Murat",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Burada etik bir sınır çizmek de şarttır, arkadaşlar. Türk edebiyat ve basın geleneğindeki nitelikli hiciv ve taşlama, kurumların çifte standardını ve göz boyamaya dönük vitrin politikalarını hicveder; ancak şahısları küçük düşüren ucuz alay ile polemik kışkırtıcılığına sapmaz. Yangına körükle gitmek yerine soğukkanlı bir iğneleme yapmak, metnin inandırıcılığını katbekat artırır.",
+      "uz": "Bu yerda axloqiy chegara chizish ham shart, do‘stlar. Turk adabiyoti va matbuot an’anasidagi sifatli hajv va satira muassasalarning ikki yoqlama standartini hamda ko‘zbo‘yamachilikka qaratilgan fasad siyosatini hajv qiladi; biroq shaxslarni kamsituvchi arzon masxara va polemika gijgijlashiga og‘ib ketmaydi. Olovga moy sepish o‘rniga bosiq chimchilab tanqid qilish matnning ishonchliligini bir necha barobar oshiradi.",
+      "ru": "Здесь важно провести и этическую границу, коллеги. Качественная сатира и обличение в турецкой литературно-публицистической традиции высмеивают двойные стандарты институтов и показушную витринную политику, но не скатываются в дешёвую личную издёвку и провокационную полемику. Сдержанная колкость вместо подливания масла в огонь многократно усиливает доверие к тексту."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Üstelik bu soğukkanlı eleştiriyi en çok besleyen araçlardan biri de sorgulayıcı üslup ve retorik sorulardır. Bir köşe yazısının finalinde «Sahi, bu kadar vaat sözde kaldıktan sonra buna kim inanır ki? Peki ya sonra; tarih tekerrür mü ediyor?» diye sorduğunuzda, yanıt aramıyorsunuz; okuru kendi vicdanında açık bir hükme varmaya davet ediyorsunuz.",
+      "uz": "Boz ustiga, ushbu bosiq tanqidni eng ko‘p quvvatlantiradigan vositalardan biri tanqidiy-savolchan uslub va ritorik savollardir. Bir kolonkaning yakunida «Rostdan ham, shuncha va’da faqat og‘izda qolganidan keyin bunga kim ham ishonardi? Xo‘sh, keyin-chi; tarix yana takrorlanyaptimi?» deb so‘raganingizda, javob izlamayapsiz; o‘quvchini o‘z vijdonida aniq xulosaga kelishga chorlayapsiz.",
+      "ru": "Более того, одним из главных инструментов такой сдержанной критики служат вопрошающий стиль и риторические вопросы. Когда в финале колонки вы спрашиваете: «В самом деле, после того как столько обещаний осталось лишь на словах, да кто же в это поверит? А что же потом; неужели история повторяется?», вы не ищете ответа — вы приглашаете читателя самостоятельно прийти к очевидному выводу."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Defne Hanım, bu noktada «sözde soru» ile gerçek bilgi sorusunu metin içinde hangi dil bilimsel ipuçlarından ayırıyoruz? Özellikle «madem öyle» veya «kimin umurunda» gibi kalıplar cümleye nasıl bir yük kazandırıyor?",
+      "uz": "Defne xonim, bu o‘rinda «yuzaki (ritorik) savol» bilan haqiqiy axborot so‘raydigan savolni matn ichida qaysi lingvistik belgilardan ajratamiz? Ayniqsa «madem öyle» yoki «kimin umurunda» kabi qoliplar gapga qanday ma’no yuki yuklaydi?",
+      "ru": "Дефне-ханым, по каким лингвистическим маркерам в тексте мы отличаем мнимый (риторический) вопрос от подлинного запроса информации? Какую смысловую нагрузку придают конструкции вроде «madem öyle» или «kimin umurunda»?"
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Harika bir soru. İlk ipucu, sorunun hemen ardından yazarın yeni bir veri beklemeden yargıya geçmesidir. İkinci ipucu ise «sahi», «madem öyle», «sorulması gereken asıl soru» ve cümle sonu «ki» parçacığıdır: «Buna kim inanır ki?» yapısı olumlu görünse de anlamca «kimse inanmaz» hükmünü taşır; «kimin umurunda?» ise derin bir umursamazlık eleştirisi üretir. Yani biçim soru, edimsel işlev ise güçlü bir reddiye veya sitemdir.",
+      "uz": "Ajoyib savol. Birinchi belgi — savoldan darhol keyin muallif yangi ma’lumot kutmasdan hukm chiqarishga o‘tishidir. Ikkinchi belgi esa «sahi», «madem öyle», «sorulması gereken asıl soru» hamda gap oxiridagi «ki» yuklamasidir: «Buna kim inanır ki?» tuzilmasi shaklan tasdiqdek ko‘rinsa-da, mazmunan «hech kim ishonmaydi» hukmini tashiydi; «kimin umurunda?» esa chuqur befarqlikka nisbatan o‘tkir tanqid yaratadi. Ya’ni shakl — savol, pragmatik vazifa esa kuchli raddiya yoki ginadir.",
+      "ru": "Прекрасный вопрос. Первый маркер — сразу после вопроса автор переходит к суждению, не ожидая ответа. Второй маркер — дискурсивные слова «sahi», «madem öyle», «sorulması gereken asıl soru» и финальная частица «ki»: конструкция «Buna kim inanır ki?» по форме утвердительна, но по смыслу утверждает «никто не поверит», а «kimin umurunda?» выражает горький упрёк в равнодушии. Форма вопросительная, но прагматическая функция — решительное опровержение или укор."
+    },
+    {
+      "speaker": "Murat",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Öte yandan bu araçların ölçüsüz kullanımı da tehlikelidir. Her paragrafı aşırı kinayeyle boğarsanız okur iki arada bir derede kalır ve metin somut öneri üretmeyen bir havanda su dövmeye dönüşür. Oysa iyi gazetecilik, fırtına öncesi sessizliği erkenden fark edip kısır döngüden çıkış yollarını da işaret etmektir.",
+      "uz": "Boshqa tomondan, bu vositalarni me’yorsiz qo‘llash ham xavflidir. Har bir xatboshini haddan tashqari kinoya bilan to‘ldirib yuborsangiz, o‘quvchi ikki o‘t orasida qoladi va matn aniq taklif bermaydigan behuda urinishga aylanib qoladi. Vaholanki yaxshi jurnalistika bo‘ron oldidagi sukunatni ertaroq payqab, berk doiradan chiqish yo‘llarini ham ko‘rsatib berishdir.",
+      "ru": "С другой стороны, чрезмерное увлечение этими приёмами тоже опасно. Если перенасытить каждый абзац иронией, читатель окажется в растерянности, а текст превратится в бесплодное толчение воды в ступе без конструктивных предложений. Подлинная журналистика призвана вовремя замечать затишье перед бурей и указывать выход из порочного круга."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Değerli yorumlarınız için çok teşekkür ederim. Görüldüğü üzere, Türk basınını C1 düzeyinde gerçekten anlayabilmek yalnızca sözcüklerin düz anlamını bilmekten değil, eğretilemelerin, tersinlemenin ve retorik soruların satır arası işlevini çözmekten geçiyor.",
+      "uz": "Qimmatli mulohazalaringiz uchun katta rahmat. Ko‘rinib turganidek, turk matbuotini C1 darajasida chindan ham anglay olish nafaqat so‘zlarning to‘g‘ri ma’nosini bilishdan, balki metaforalar, antifrazis va ritorik savollarning qatorlar orasidagi vazifasini yecha olishdan o‘tadi.",
+      "ru": "Благодарю вас за ценные суждения. Как мы видим, подлинное понимание турецкой прессы на уровне C1 строится не только на знании прямых значений слов, но и на умении расшифровывать скрытую роль метафор, антифразиса и риторических вопросов."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_c1_20_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Studiyadagi davra suhbatida Defne metaforaning («eğretileme») «iki ucu keskin bıçak» ekanini qaysi dalil bilan izohladi va Murat sifatli «hiciv» ning axloqiy chegarasini qayerda chizdi?",
+    "textRu": "Каким аргументом Дефне объяснила, что метафора («eğretileme») — «палка о двух концах», и где Мурат провёл этическую границу качественной сатиры («hiciv»)?",
+    "options": [
+      "Defnega ko‘ra «domino etkisi» kabi qoliplar inson xatosini tabiat qonuni kabi ko‘rsatib mas’uliyatni parda ortiga yashirishi mumkin; Murat esa sifatli hajv muassasalarning ikki yoqlama standartini tanqid qilib, shaxsiy arzon masxaraga («ucuz alay») tushmasligini ta’kidladi",
+      "Defne barcha metaforalarni publitsistikadan butunlay chiqarib tashlashni taklif qildi; Murat esa shaxsiy masxarasiz hajv o‘quvchiga ta’sir qilmasligini aytdi",
+      "Defne faqat «turnusol kâğıdı» iborasi ilmiy ahamiyatga ega ekanini bildirdi; Murat esa polemika qancha keskinlashsa, matn shuncha ishonchli bo‘lishini ta’kidladi",
+      "Defne ritorik savollar faqat yangi ma’lumot olish uchun berilishini tushuntirdi; Murat esa har bir xatboshida uzluksiz kinoya ishlatish zarurligini yoqladi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Defne 3-replikada metafora bir tomondan haqiqatni ochsa, ikkinchi tomondan «domino etkisi / kar topu etkisi» orqali inson xatosini tabiat qonunidek ko‘rsatib mas’uliyatni «perdelemek» uchun ishlatilishini aytadi; Murat 7-replikada sifatli «hiciv» muassasalarning «çifte standart» ini nishonga olishini, lekin «ucuz alay» va «yangına körükle gitmek» ga o‘tmasligini ta’kidlaydi.",
+    "explanationRu": "Дефне отмечает, что клише вроде «domino etkisi» способны маскировать человеческую ошибку под закон природы и затушёвывать ответственность; Мурат подчёркивает, что качественная сатира критикует двойные стандарты институтов, не опускаясь до дешёвой личной издёвки.",
+    "explanations": [
+      "To‘g‘ri! Har ikki spikerning nutqiy dalillari dialog mazmuniga 100% mos keladi.",
+      "Defne metaforaning aniqlashtiruvchi kuchini tan oladi; Murat esa shaxsiy masxaraga qat’iyan qarshi chiqadi.",
+      "Murat aksincha polemika gijgijlashidan («polemik kışkırtıcılığı») uzoq turishni maslahat beradi.",
+      "Defne ritorik savol yangi ma’lumot kutmasligini, Murat esa me’yorsiz kinoya matnni samarasiz qilishini aytgan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Satır Arası Okuma · C1",
+      "badgeRu": "Чтение между строк · C1",
+      "title": "Publitsistik matn uchburchagi: Metafora + Kinoya + Ritorik savol",
+      "titleRu": "Треугольник публицистики: Метафора + Ирония + Риторический вопрос",
+      "turkishText": "eğretileme (metafor)  |  tersinleme & istihza (kinayeli üslup)  |  retorik soru & sözde soru",
+      "pronunciation": "«Yüzeydeki cümle sakin görünür; gerçek eleştiri satır arasında kurulur»",
+      "uzExplanation": "Turk kolonkalarida (`köşe yazısı`, `yazı dizisi`) tajribali muallif (`fıkra yazarı`) kamdan-kam hollarda ochiq va qo‘pol hukm chiqaradi. Buning o‘rniga uchta kuchli vositani birlashtiradi: murakkab tizimni obrazga aylantiruvchi `eğretileme`, ziddiyatni fosh etuvchi `tersinleme / istihza` va o‘quvchini o‘z xulosasiga yetaklovchi `retorik soru`.",
+      "ruExplanation": "В турецкой аналитической прессе опытный колумнист редко прибегает к грубым прямым обвинениям. Вместо этого он соединяет три инструмента: образную `eğretileme`, разоблачающую противоречия `tersinleme / istihza` и вовлекающий читателя `retorik soru`."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Retorik Soru · Sintaksis",
+      "badgeRu": "Риторический вопрос · Синтаксис",
+      "title": "«Sözde soru» ning pragmatik qoliplari: shakl savol, mazmun qat’iy hukm!",
+      "titleRu": "Прагматические модели «sözde soru»: форма вопроса — смысл твёрдого суждения",
+      "turkishText": "Buna kim inanır ki? (= Kimse inanmaz!)  |  Peki ya sonra?  |  Sahi, kimin umurunda?  |  Madem öyle, sorulması gereken asıl soru nedir?  |  Tarih tekerrür mü ediyor?",
+      "pronunciation": "[bu-NA kim i-na-NIR ki · PE-ki ya SON-ra · SA:-hi ki-min u-mu-run-DA]",
+      "uzExplanation": "Turk publitsistikasida `... ki?` yuklamasi savolni keskin raddiyaga aylantiradi (`Buna kim inanır ki?` = «Hech kim ishonmaydi!»). `Sahi` (aytgancha/rostdan ham) o‘tmishdagi va’dalarni kinoya bilan eslatadi; `madem öyle` esa opponentning o‘z mantig‘idan kelib chiqib uni burchakka taqaydi; `peki ya sonra?` esa qisqa muddatli chora ortidagi xavfga ishora qiladi.",
+      "ruExplanation": "Частица `ki` в конце вопроса превращает его в категоричное отрицание (`Buna kim inanır ki?` = «Никто не поверит!»). `Sahi` иронично напоминает о прежних обещаниях, `madem öyle` использует логику оппонента против него самого, а `peki ya sonra?` подсвечивает скрытые последствия."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Tersinleme & İstihza",
+      "badgeRu": "Антифразис и сарказм",
+      "title": "Aksincha maqtab kesatish (`tersinleme`) va kinoya signallari",
+      "titleRu": "Ироническая похвала (`tersinleme`) и маркеры скрытого сарказма",
+      "turkishText": "Ne hikmetse...  |  Tesadüfe bakın ki...  |  Sözde şeffaflık  |  Kâğıt üzerinde kalmak  |  Sözde kalmak  |  Hâlbuki perde arkasında...",
+      "pronunciation": "[ne hik-MET-se · te-sa-dü-FE ba-kın ki · ter-sin-le-ME · is-tih-ZA:]",
+      "uzExplanation": "`Ne hikmetse` («negadir») va `tesadüfe bakın ki` («tasodifni qarangki») iboralari turk publitsistikasida tasodifni EMAS, aksincha qasddan qilingan xatti-harakatni kinoya bilan fosh etadi! `Tersinleme` (antifrazis) da tashqi maqtov (`ne muazzam bir başarı!`) nuqtali verguldan keyin keluvchi `hâlbuki / oysaki` bilan keskin ag‘dariladi.",
+      "ruExplanation": "Выражения `ne hikmetse` («невесть почему») и `tesadüfe bakın ki` («надо же, какое совпадение») в прессе указывают НЕ на случайность, а на скрытый умысел! В антифразисе (`tersinleme`) внешняя похвала резко опрокидывается последующим контрастом через точку с запятой и союзы `hâlbuki / oysaki`."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Publitsistik Metaforalar",
+      "badgeRu": "Публицистические метафоры",
+      "title": "Turk OAVda eng faol 10 ta konseptual metafora va deyim",
+      "titleRu": "10 ключевых концептуальных метафор и идиом турецких СМИ",
+      "turkishText": "buz dağının görünen yüzü · turnusol kâğıdı · kısır döngü · iki ucu keskin bıçak · kara delik · domino etkisi · halının altına süpürmek · kılıfına uydurmak · göz boyamak · günah keçisi",
+      "pronunciation": "[tur-nu-SOL kâ-ı-dı · ha-lı-NIN al-tı-na sü-pür-mek · kı-lı-fı-NA uy-dur-mak]",
+      "uzExplanation": "`Turnusol kâğıdı` — asl munosabatni fosh etuvchi hal qiluvchi sinov; `halının altına süpürmek` — muammoni hal qilmay yashirib qo‘yish; `kılıfına uydurmak` — noqonuniy yoki adolatsiz ishga qonuniy niqob kiydirish; `göz boyamak / makyajlamak` — raqam yoki manzarani sun’iy bezab ko‘zbo‘yamachilik qilish; `günah keçisi` — hamma ayb to‘nkaladigan balogardon.",
+      "ruExplanation": "`Turnusol kâğıdı` — лакмусовая бумажка; `halının altına süpürmek` — заметать проблему под ковёр; `kılıfına uydurmak` — придавать нарушению формальную видимость законности; `göz boyamak / makyajlamak` — пускать пыль в глаза и приукрашивать статистику; `günah keçisi` — козёл отпущения."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Uslubiy Farq",
+      "badgeRu": "Узбекский ↔ Турецкий · Стилистика",
+      "title": "To‘g‘ridan-to‘g‘ri qoralash emas, idiomatik masofa va TDK aniqligi!",
+      "titleRu": "Идиоматическая дистанция и точность TDK вместо прямого обличения",
+      "turkishText": "suyu bulandırmak · yangına körükle gitmek · havanda su dövmek · kâğıt üzerinde kalmak · sözde kalmak · hicvetmek",
+      "pronunciation": "«Olovga moy sepmoq» = yangına körükle gitmek (olovni ko‘ra bilan puflamoq!)",
+      "uzExplanation": "O‘zbek tilida «olovga moy sepmoq» deymiz; turk tilida aynan shu publitsistik ma’no `yangına körükle gitmek` («yong‘inga bosqon bilan bormoq») deyimi bilan beriladi! «Qog‘ozda qolib ketmoq» — `kâğıt üzerinde kalmak` (`kâğıt` da sirkumfleks `â` saqlanadi!), «behuda urinmoq» — `havanda su dövmek` («hovonchada suv tuymoq»). Qo‘shma fe’lda esa `hiciv + etmek` unli tushishi bois `hicvetmek` tarzida qo‘shib yoziladi.",
+      "ruExplanation": "Узбекской и русской идиоме «подливать масла в огонь» в турецком соответствует `yangına körükle gitmek` (букв. идти на пожар с кузнечными мехами); «толочь воду в ступе» — `havanda su dövmek`; «остаться на бумаге» — `kâğıt üzerinde kalmak` (с обязательным `â`). Глагол `hicvetmek` пишется слитно из-за выпадения гласной `i`.",
+      "wrongUzbekTransfer": "Bu fikir yazarı ateşe yağ dökerek sorunu kağıt üstünde bırakanları hiciv etti. (❌)",
+      "naturalTurkish": "Bu fıkra yazarı yangına körükle gitmeden, vaatleri kâğıt üzerinde bırakanları ustaca hicvetti."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Matbuot Tuzog‘i!",
+      "badgeRu": "Ложные друзья · Ловушка прессы!",
+      "title": "fıkra ≠ fikr!  sözde («go‘yoki/soxta») ≠ neytral «so‘zda»!",
+      "titleRu": "fıkra (колонка/пункт закона/анекдот) ≠ узб. fikr (мнение); sözde («якобы, мнимый») ≠ «в слове»!",
+      "turkishText": "fıkra yazarı (= köşe yazarı)  |  fikir (= düşünce, görüş)  |  sözde reform (= göstermelik reform)  |  sözde kalmak",
+      "pronunciation": "[fık-RA ya-za-rı = kolumnist · fi-KİR = fikr · söz-DE = go‘yoki, nomigagina]",
+      "uzExplanation": "1) O‘zbek tilida `fikr` — mulohaza/g‘oya (TR: `fikir / görüş`). Turk tilida `fıkra` esa uchta mutlaqo boshqa ma’noga ega: a) gazetadagi qisqa publitsistik maqola (`fıkra yazarı` = kolumnist); b) qonun moddasining bandi (`3. maddenin 2. fıkrası`); c) xalq latifasi (`Nasrettin Hoca fıkrası`). 2) `Sözde` sifat sifatida kelganda («sözde reform», «sözde soru») doim keskin kinoyali «go‘yoki, nomigagina, soxta» ma’nosini beradi!",
+      "ruExplanation": "1) Узбекскому «fikr» (мысль, мнение) соответствует турецкое `fikir`, тогда как `fıkra` означает газетную колонку (`fıkra yazarı` — колумнист), пункт статьи закона или анекдот! 2) Прилагательное `sözde` (`sözde reform`, `sözde soru`) всегда несёт ироничный оттенок «якобы, мнимый, лишь на словах».",
+      "wrongUzbekTransfer": "Gazetedeki fıkra benim şahsi fıkramdır; ben sadece sözde şeffaflık istiyorum. (❌)",
+      "naturalTurkish": "Gazetedeki köşe yazısında paylaştığım fikir benim şahsi görüşümdür; sözde değil gerçek şeffaflık istiyorum."
+    }
+  ],
+  "grammarLab": {
+    "title": "Publitsistik nominalizatsiya zanjiri: sorgu → sorgula → sorgulayıcı → sorgulayıcılık → sorgulayıcılığından",
+    "titleRu": "Цепочка публицистической номинализации: sorgu → sorgula → sorgulayıcı → sorgulayıcılık → sorgulayıcılığından",
+    "root": "sorgu",
+    "rootMeaningUz": "so‘roq, tergov, savolga tutish",
+    "rootMeaningRu": "допрос, запрос, критическое вопрошание",
+    "harmonyType": "2-way + 4-way + kaynaştırma (y, n) + ünsüz yumuşaması (k→ğ)",
+    "chain": [
+      {
+        "suffix": "-la",
+        "surfaceForm": "sorgula",
+        "triggerVowel": "u (kalın) → -la (isimden fiil)",
+        "ruleNoteUz": "Qalin «u» unlisidan keyin «-la» qo‘shilib «savol ostiga olmoq, tanqidiy tekshirmoq» fe’lini yasaydi.",
+        "ruleNoteRu": "После твёрдой «u» суффикс «-la» образует глагол «ставить под вопрос, критически проверять».",
+        "meaningUz": "savol ostiga olmoq, taftish qilmoq",
+        "meaningRu": "ставить под сомнение, критически проверять"
+      },
+      {
+        "suffix": "-yıcı",
+        "surfaceForm": "sorgulayıcı",
+        "triggerVowel": "a (kalın, düz, ünlüyle biter) → kaynaştırma y + -ıcı",
+        "ruleNoteUz": "Unli bilan tugagan negizga «y» orttirma undoshi orqali «-ıcı» qo‘shilib «tanqidiy-savolchan» sifatini hosil qiladi (`sorgulayıcı üslup`).",
+        "ruleNoteRu": "К гласной основе через соединительную «y» добавляется «-ıcı», образуя прилагательное «вопрошающий, критический» (`sorgulayıcı üslup`).",
+        "meaningUz": "tanqidiy-savolchan",
+        "meaningRu": "вопрошающий, критически настроенный"
+      },
+      {
+        "suffix": "-lık",
+        "surfaceForm": "sorgulayıcılık",
+        "triggerVowel": "ı (kalın, düz) → -lık (soyut isim)",
+        "ruleNoteUz": "«-lık» mavhum ot yasovchi qo‘shimchasi publitsistik sifatni tushunchaga («savolchanlik») aylantiradi.",
+        "ruleNoteRu": "Суффикс абстрактного имени «-lık» превращает признак в понятие «критическая вопрошательность».",
+        "meaningUz": "tanqidiy savolchanlik",
+        "meaningRu": "критическая вопрошательность"
+      },
+      {
+        "suffix": "-ı + -ndan",
+        "surfaceForm": "sorgulayıcılığından",
+        "triggerVowel": "k → ğ (yumuşama) + -ı (3. tekil iyelik) + n (zamir n'si) + -dan",
+        "ruleNoteUz": "Unli bilan boshlanuvchi egalik qo‘shimchasi «-ı» oldidan «k» undoshi «ğ» ga yumshaydi; chiqish kelishigi «-dan» oldidan esa 3-shaxs «n» tovushi kiritiladi («uning tanqidiy savolchanligidan»).",
+        "ruleNoteRu": "Перед гласным аффиксом принадлежности «-ı» согласный «k» озвончается в «ğ», а перед исходным падежом «-dan» вставляется местоименное «n» («от его критической вопрошательности»).",
+        "meaningUz": "uning tanqidiy savolchanligidan",
+        "meaningRu": "от его критической вопрошательности"
+      }
+    ],
+    "challengePromptUz": "Quyidagi kinoyali publitsistik jumlada antifrazis («tersinleme») va ritorik shubhani tabiiy hamda uslubiy jihatdan eng aniq bog‘lovchi qolip qaysi?",
+    "challengePromptRu": "Какая связка наиболее точно и естественно соединяет антифразис («tersinleme») и риторическое сомнение в публицистической фразе?",
+    "challengeStem": "___ her büyük bütçe açığından sonra aynı rapor bir çekmecede unutuluyor; madem her şey yolunda, ___?",
+    "challengeOptions": [
+      "Ne hikmetse ... buna kim inanır ki",
+      "Bunun sonucunda ... saat kaçta buluşalım",
+      "Söz gelimi ... raporu hangi masaya koydunuz",
+      "Her şeye rağmen ... bu kelime nasıl hecelenir"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "«Ne hikmetse» («negadir» — kinoyali hayrat) bilan boshlangan antifrazis «madem her şey yolunda, buna kim inanır ki?» ritorik savoli bilan mukammal uyg‘unlashib, hisobot atayin yashirilayotganiga ishora qiladi.",
+    "explanationRu": "Ироничный маркер «Ne hikmetse» идеально сочетается с риторическим вопросом «buna kim inanır ki?», подчёркивая явное недоверие к официальной версии."
+  },
+  "speaking": {
+    "scenario": "Media tahlili davra suhbatida publitsistik maqoladagi metafora, kinoya va ritorik savolning maqsadini sharhlash",
+    "scenarioRu": "Аналитический комментарий к метафоре, иронии и риторическому вопросу в публицистической статье на медиапанели",
+    "targetPhrase": "Yazar burada «tesadüfe bakın ki» diyerek ince bir tersinleme kuruyor; asıl derdi kişisel alay değil, kâğıt üzerinde kalan denetimleri sorgulayıcı bir üslupla gözler önüne sermektir.",
+    "pronunciationGuide": "[ya-ZAR bu-ra-da te-sa-dü-FE ba-kın ki di-ye-rek in-CE bir ter-sin-le-ME ku-RU-yor · a-SIL der-di ki-şi-sel a-LAY de-yil · kâ-ıt ü-ze-rin-de ka-LAN de-ne-tim-le-ri sor-gu-la-yı-CI bir üs-lup-la göz-ler ö-nü-ne ser-MEK-tir]",
+    "meaningUz": "Muallif bu yerda «tasodifni qarangki» deya nozik antifrazis (tersinleme) qurmoqda; uning asl maqsadi shaxsiy masxara emas, balki qog‘ozda qolib ketgan tekshiruvlarni tanqidiy-savolchan uslub bilan ochib berishdir.",
+    "meaningRu": "Автор выстраивает здесь тонкий антифразис с помощью оборота «tesadüfe bakın ki»; его подлинная цель — не личная насмешка, а критическое разоблачение проверок, оставшихся на бумаге.",
+    "roleplayPromptTr": "Bir basın seminerinde dinleyici şu soruyu yöneltiyor: «Bu fıkra yazarı son yazısında çok sert bir kara delik metaforu kullanmış ve yazıyı ‹peki ya sonra, kimin umurunda?› diye bitirmiş. Bu yaklaşım sizce gazetecilikte yapıcı bir sorgulayıcı üslup mu, yoksa yangına körükle giden bir polemik mi?» Görüşünüzü dengeli ve C1 akademik-publitsistik dille savunun.",
+    "roleplayPromptUz": "Matbuot seminarida tinglovchi shunday savol beryapti: «Bu kolumnist so‘nggi maqolasida juda keskin 'qora tuynuk' metaforasini ishlatgan va maqolani 'xo‘sh, keyin-chi, kimning parvoyi falak?' deb yakunlagan. Sizningcha, bu yondashuv jurnalistikada konstruktiv tanqidiy uslubmi yoki olovga moy sepuvchi polemikami?» Fikringizni muvozanatli C1 uslubida himoya qiling.",
+    "roleplayPromptRu": "На пресс-семинаре слушатель спрашивает: «Этот колумнист использовал резкую метафору «чёрная дыра» и завершил текст вопросом «а что же потом, кому какое дело?». Это конструктивный критический стиль или полемика, подливающая масла в огонь?» Защитите свою позицию в взвешенном стиле C1.",
+    "modelReplies": [
+      "Bence burada belirleyici ölçüt, eğretilemenin ve retorik sorunun somut verilere dayanıp dayanmadığıdır. Eğer yazar kamu kaynaklarındaki kronik kayıpları belgelerle ortaya koyup ardından «kara delik» metaforuna ve «peki ya sonra?» sorusuna başvuruyorsa bu yangına körükle gitmek değil, kamuoyunu kısır döngü üzerine düşünmeye çağıran nitelikli bir sorgulayıcı üsluptur. Ancak veriyi perdelemek için yalnızca çarpıcı benzetmelerle göz boyanıyorsa o zaman metin polemiğe savrulmuş demektir.",
+      "İlk bakışta «kimin umurunda?» sorusu karamsar ve iğneleyici görünebilir; hâlbuki bağlama bakıldığında yazarın şahıslarla alay etmediği, aksine sözde kalan vaatlerin yarattığı kurumsal duyarsızlığı hicvettiği anlaşılıyor. Bu tür bir tersinleme ve retorik kapanış, sorunları halının altına süpürme alışkanlığını kırdığı sürece demokratik tartışma kültürüne katkı sunar."
+    ],
+    "tipsUz": [
+      "Bahsli publitsistik maqolani tahlil qilayotganda «Bence burada belirleyici ölçüt...», «İlk bakışta ... görünebilir; hâlbuki...» kabi muvozanatli akademik ko‘priklardan foydalaning.",
+      "«Kâğıt» ([kâ-ıt]), «hâlbuki» ([HA:L-bu-ki]), «istihza» ([is-tih-ZA:]) va «tersinleme» so‘zlaridagi cho‘ziq/yumshoq talaffuzga hamda ritorik savol intonatsiyasiga alohida urg‘u bering."
+    ],
+    "tipsRu": [
+      "Анализируя спорную колонку, используйте взвешенные дискурсивные мостики: «Bence burada belirleyici ölçüt...», «İlk bakışta ... görünebilir; hâlbuki...».",
+      "Следите за мягким чтением `kâğıt` и `hâlbuki`, долготой в `istihza` и выразительной интонацией риторического вопроса."
+    ]
+  },
+  "reading": {
+    "title": "Vitrinin Ardındaki Gerçek: Günümüz Basınında Eğretileme, Tersinleme ve Sorgulayıcı Üslup",
+    "titleRu": "Правда за витриной: метафора, антифразис и вопрошающий стиль в современной прессе",
+    "passageTr": "Çağdaş Türk basınında bir köşe yazısını ya da geniş çaplı bir yazı dizisini gerçekten kavrayabilmek, yalnızca sözcüklerin sözlükteki ilk anlamlarını tanımakla mümkün değildir. Deneyimli bir fıkra yazarı, karmaşık toplumsal çelişkileri okurun zihninde canlı kılmak için düz bir aktarım yerine katmanlı bir dil kurar; bu katmanlı yapının temel direklerini ise kavramsal eğretilemeler, ince bir istihza ile örülmüş tersinleme teknikleri ve yanıt beklemeyen retorik sorular oluşturur. İlk bakışta masum bir betimleme ya da sıradan bir merak ifadesi gibi görünen pek çok cümle, satır arası okunduğunda kurumsal ihmalleri, çifte standartları ve yalnızca kâğıt üzerinde kalan reform vaatlerini hedef alan keskin bir eleştiriye dönüşür.\n\nBasın dilinde metafor, süslü bir edebî aksesuar olmanın çok ötesinde bilişsel bir çerçeveleme aracıdır. Bütçe açıklarını yutan verimsiz projelerin «kara delik», ilk bakışta küçük sanılan bir denetim aksaklığının «buz dağının görünen yüzü», birbirini besleyen ekonomik tıkanıklıkların ise «kısır döngü» olarak adlandırılması okurun olaylar arasındaki görünmez nedenselliği bir çırpıda kavramasını sağlar. Benzer biçimde, bir kurumun kriz anındaki tutumu için «turnusol kâğıdı» benzetmesine başvurulduğunda, okur o krizin asıl samimiyeti ortaya çıkaran bir ölçüt olduğunu anında sezer. Ne var ki metafor her zaman iki ucu keskin bıçaktır: Sorunları berraklaştırmak yerine popülizm amacıyla söylem üretmek için kullanıldığında, «domino etkisi» veya «kar topu etkisi» gibi doğa olaylarını çağrıştıran kalıplar insan kaynaklı yönetim hatalarını kaçınılmaz bir yazgı gibi sunarak asıl sorumluluğu perdeleme işlevini de görebilir.\n\nTürk basın geleneğinde en az eğretileme kadar güçlü ikinci eksen, hiciv ve taşlama kültüründen beslenen kinayeli anlatımdır. Nitelikli bir yazar, kurumsal aksaklıkları gizlemeye yönelik vitrin düzenlemelerini ve rakamları makyajlama çabalarını doğrudan bağırarak eleştirmek yerine tersinlemeye başvurur. Söz gelimi, kronik sorunların halının altına süpürülmesini ve usulsüz kararların kılıfına uydurulmasını anlatırken «Ne hikmetse her soruşturmanın sonunda tek bir günah keçisi bulunuyor; tesadüfe bakın ki temel mekanizma hâlâ dokunulmazlığını koruyor!» biçiminde bir cümle kurduğunda, yazarın hiçbir rastlantıya inanmadığı açıktır. Bu iğneleyici üslupta mübalağa ile küçümseme yan yana çalışır; hâlbuki yazar kişisel alay sınırına düşmeden, yalnızca kamusal tutarsızlıkları hicvetmekle yetinerek metnin ağırlığını korur.\n\nSorgulayıcı üslubun doruk noktasını ise retorik sorular, yani sözde sorular oluşturur. Gerçek bilgi edinme amacı taşımayan bu yapılar, okuru pasif bir izleyici olmaktan çıkarıp zihinsel bir muhasebeye zorlar. Yıllarca sözde kalan vaatlerin ardından «Sahi, bunca hayal kırıklığından sonra buna kim inanır ki?», «Peki ya sonra; fırtına öncesi sessizlik bozulduğunda bedeli kim ödeyecek?» yahut «Madem öyle, sorulması gereken asıl soru nedir: Tarih tekerrür mü ediyor, yoksa aynı hatalar bilinçli biçimde mi tekrarlanıyor?» gibi cümleler, aslında güçlü birer itiraz hükmü taşır. Bazen acı bir sitemi dile getiren «Kimin umurunda?» sorusu bile sayfalarca sürecek bir rapordan daha yüksek bir etkiyle ses getirebilir.\n\nÖte yandan, hem yazar hem de eleştirel okur açısından ölçünün korunması büyük önem taşır. Suyu bulandırmak ya da gündem değiştirmek amacıyla yalnızca çarpıcı sloganlarla göz boyamak, gerçek çözümler üretmeyen bir havanda su dövmekten öteye gitmez. Okur da iki arada bir derede kalmamak ve yangına körükle giden polemiklere kapılmamak için her çarpıcı başlığın perde arkasına bakmalı; eğretilemenin gerçeği mi aydınlattığını, yoksa onu mu örttüğünü soğukkanlı biçimde tartmalıdır.",
+    "question": {
+      "id": "q_tr_c1_20_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Maqolaning ikkinchi xatboshisiga ko‘ra nima uchun publitsistik metafora («eğretileme») «iki ucu keskin bıçak» deb ta’riflangan?",
+      "textRu": "Почему во втором абзаце статьи публицистическая метафора («eğretileme») названа «палкой о двух концах» («iki ucu keskin bıçak»)?",
+      "options": [
+        "Chunki u bir tomondan yashirin sabab-oqibatni aniq gavdalantirsa, boshqa tomondan «domino etkisi» kabi tabiatga oid qoliplar orqali inson xatosini muqarrar taqdirdek ko‘rsatib mas’uliyatni parda ortiga yashirishi mumkin",
+        "Chunki metafora faqat badiiy she’riyatga xos bo‘lib, iqtisodiy va siyosiy maqolalarda ishlatilganda matnning rasmiyligini butunlay yo‘qotadi",
+        "Chunki «kara delik» va «turnusol kâğıdı» iboralari zamonaviy o‘quvchilar uchun haddan tashqari murakkab ilmiy atamalardir",
+        "Chunki metaforalar o‘quvchining e’tiborini sarlavhadan chalg‘itib, maqolani yakunigacha o‘qishiga xalaqit beradi"
+      ],
+      "correctIndex": 0,
+      "explanation": "2-xatboshida metafora bir yoqdan yashirin sabab-oqibatni bir qarashda anglashga yordam berishi, boshqa yoqdan esa «domino etkisi / kar topu etkisi» kabi qoliplar boshqaruv xatosini muqarrar taqdirdek ko‘rsatib asl mas’uliyatni «perdelemek» uchun qo‘llanilishi aytilgan.",
+      "explanationRu": "Во втором абзаце поясняется, что метафора может как прояснять скрытые причинно-следственные связи, так и маскировать управленческие ошибки под неизбежный закон природы («domino etkisi», «kar topu etkisi»), скрывая ответственность.",
+      "explanations": [
+        "To‘g‘ri! Matndagi ikki tomonlama vazifa (oydinlashtirish vs mas’uliyatni parda ortiga yashirish) aniq ifodalangan.",
+        "Muallif aksincha metaforani oddiy bezak emas, kuchli kognitiv ramkalash vositasi deb ta’kidlaydi.",
+        "«Kara delik» va «turnusol kâğıdı» matnda murakkablik misoli emas, balki tushunishni osonlashtiruvchi ijobiy misollar sifatida keltirilgan.",
+        "Matnda sarlavhadan chalg‘itish haqida bunday da’vo yo‘q."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_c1_20_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Maqolaning uchinchi xatboshisidagi «Ne hikmetse her soruşturmanın sonunda tek bir günah keçisi bulunuyor; tesadüfe bakın ki temel mekanizma hâlâ dokunulmazlığını koruyor!» misoli orqali muallif qaysi uslubiy hodisani tushuntirmoqda?",
+        "textRu": "Какой стилистический приём иллюстрирует автор в третьем абзаце на примере фразы «Ne hikmetse her soruşturmanın sonunda tek bir günah keçisi bulunuyor; tesadüfe bakın ki temel mekanizma hâlâ dokunulmazlığını koruyor!»?",
+        "options": [
+          "Muallifning tasodifga chindan ham hayron qolgani va asosiy mexanizmning benuqson ishlashini maqtagani",
+          "Tashqi tomondan tasodifdek ko‘rsatib, aslida qoidabuzarlikka niqob kiydirish va muammolarni yashirishni bosiq kinoya bilan fosh etuvchi antifrazis («tersinleme»)",
+          "Shaxsiy haqorat va arzon masxara («kişisel alay») orqali aniq bir mansabdorni obro‘sizlantirish usuli",
+          "Hech qanday tanqidiy yuk tashimaydigan betaraf huquqiy bayonnoma uslubi"
+        ],
+        "correctIndex": 1,
+        "explanation": "3-xatboshida bu jumla «tersinleme» (antifrazis) misoli sifatida keltirilgan: «ne hikmetse» va «tesadüfe bakın ki» orqali muallif tasodifga ishonmasligini ko‘rsatib, «kişisel alay» ga tushmasdan tizimli muammoni kinoya bilan fosh etadi.",
+        "explanationRu": "В третьем абзаце этот пример иллюстрирует антифразис («tersinleme»): автор иронически обыгрывает мнимую «случайность», разоблачая системную безнаказанность без перехода на личные оскорбления.",
+        "explanations": [
+          "Matnda «yazarın hiçbir rastlantıya inanmadığı açıktır» deb ochiq ta’kidlangan — bu so‘zma-so‘z maqtov emas.",
+          "To‘g‘ri! «Tersinleme» va «iğneleyici üslup» ning aniq ta’rifi aynan shu.",
+          "Muallif aynan «kişisel alay sınırına düşmeden» (shaxsiy masxara chegarasiga tushmasdan) deya ajratib ko‘rsatgan.",
+          "Bu betaraf bayonnoma emas, balki yuqori kinoyali publitsistik tanqiddir."
+        ]
+      },
+      {
+        "id": "q_tr_c1_20_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Maqolaning to‘rtinchi va beshinchi xatboshilariga ko‘ra ritorik savollarning asosiy vazifasi nima va tanqidiy o‘quvchidan qanday munosabat kutiladi?",
+        "textRu": "Какова главная функция риторических вопросов согласно четвёртому и пятому абзацам, и чего автор ожидает от критического читателя?",
+        "options": [
+          "Ritorik savollar o‘quvchini faqat maqola muallifiga elektron xat orqali javob yuborishga undaydi; o‘quvchi esa har qanday keskin sarlavhaga darhol ishonishi lozim",
+          "Ritorik savollar o‘quvchini passiv tomoshabinlikdan chiqarib ichki muhokamaga undaydi va kuchli e’tiroz hukmini tashiydi; tanqidiy o‘quvchi esa har bir sarlavhaning parda ortini bosiqlik bilan tekshirishi kerak",
+          "Ritorik savollar muammolarni gilam tagiga supurishga xizmat qiladi; o‘quvchi esa polemik maqolalarni umuman o‘qimasligi ma’qul",
+          "Ritorik savollar faqat tarixiy arxivlarni o‘rganishda qo‘llaniladi; zamonaviy matbuotda esa samarasiz hisoblanadi"
+        ],
+        "correctIndex": 1,
+        "explanation": "4-xatboshida ritorik savollar «okuru pasif bir izleyici olmaktan çıkarıp zihinsel bir muhasebeye zorlar» va kuchli e’tiroz hukmini tashishi, 5-xatboshida esa o‘quvchi «her çarpıcı başlığın perde arkasına bakmalı» va metafora haqiqatni yoritayotganini yoki yashirayotganini bosiqlik bilan tortib ko‘rishi kerakligi yozilgan.",
+        "explanationRu": "В четвёртом абзаце сказано, что риторические вопросы выводят читателя из пассивной роли и несут сильное возражение, а в пятом — что читатель должен хладнокровно заглядывать за витрину громких заголовков.",
+        "explanations": [
+          "Ritorik savollar («gerçek bilgi edinme amacı taşımayan») javob xati kutmaydi; muallif keskin sarlavhalarga ko‘r-ko‘rona ishonmaslikka chaqiradi.",
+          "To‘g‘ri! Har ikki xatboshidagi xulosalar aniq umumlashtirilgan.",
+          "Aksincha, ritorik savollar e’tiborsizlikni fosh qiladi, muammoni yashirmaydi.",
+          "4-xatboshida «Kimin umurunda?» kabi zamonaviy savollar sahifalab hisobotdan ham kuchliroq aks-sado berishi aytilgan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_c1_20_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "hard",
+      "text": "Kinoyali antifrazis («tersinleme»), nuqtali vergul va publitsistik deyimni birlashtiruvchi C1 darajasidagi turkcha jumlani to‘g‘ri tartibda tuzing («Tasodifni qarangki, yillar davomida qog‘ozda qolib ketgan barcha tekshiruv hisobotlari faqat bitta balogardon topilgach esga tushdi; holbuki asl muammo hanuz gilam tagiga supurilmoqda»):",
+      "textRu": "Составьте предложение уровня C1 с ироничным антифразисом, точкой с запятой и публицистическими идиомами в правильном порядке:",
+      "orderedTokens": [
+        "Tesadüfe bakın ki",
+        "yıllardır kâğıt üzerinde kalan",
+        "tüm denetim raporları",
+        "tek bir günah keçisi bulununca hatırlandı;",
+        "hâlbuki asıl sorun hâlâ halının altına süpürülüyor"
+      ],
+      "acceptedAnswers": [
+        "Tesadüfe bakın ki yıllardır kâğıt üzerinde kalan tüm denetim raporları tek bir günah keçisi bulununca hatırlandı; hâlbuki asıl sorun hâlâ halının altına süpürülüyor.",
+        "Tesadüfe bakın ki yıllardır kâğıt üzerinde kalan tüm denetim raporları tek bir günah keçisi bulununca hatırlandı; hâlbuki asıl sorun hâlâ halının altına süpürülüyor"
+      ],
+      "explanation": "Gap kinoyali kirish (`Tesadüfe bakın ki`) bilan ochilib, sifatdoshli ega (`yıllardır kâğıt üzerinde kalan tüm denetim raporları`), birinchi kesim + nuqtali vergul (`... hatırlandı;`) va SOMBAHÇEMİ ziddiyat bog‘lovchisi + deyim (`hâlbuki asıl sorun hâlâ halının altına süpürülüyor`) bilan yakunlanadi.",
+      "explanationRu": "Предложение открывается ироническим вводом (`Tesadüfe bakın ki`), далее идёт причастный оборот с подлежащим, сказуемое с точкой с запятой и контрастное продолжение с `hâlbuki` и идиомой `halının altına süpürülmek`.",
+      "wrongFeedback": "Avval kinoyali kirish iborasini («Tesadüfe bakın ki»), so‘ng sifatdoshli aniqlovchi va egani, keyin nuqtali vergul bilan tugagan kesimni, oxirida esa «hâlbuki» li ziddiyat qismini joylashtiring.",
+      "wrongFeedbackRu": "Начните с ироничного оборота («Tesadüfe bakın ki»), затем поставьте определение с подлежащим, сказуемое с точкой с запятой и завершите контрастной частью с «hâlbuki»."
+    },
+    "freePrompt": {
+      "id": "q_tr_c1_20_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 200,
+      "text": "Siz kundalik tahliliy gazetaning tajribali sharhlovchisisiz (`fıkra yazarı`). Shahardagi yashil hududlarni asrash yoki raqamli dezinformatsiyaga qarshi kurash haqidagi va’dalar amalda bajarilmay qolgani yuzasidan kamida 200 so‘zlik C1 darajadagi turkcha publitsistik kolonka (`köşe yazısı`) yozing. Matningizda: 1) kamida ikkita konseptual metafora/deyim (`buz dağının görünen yüzü`, `turnusol kâğıdı`, `kısır döngü`, `kâğıt üzerinde kalmak`, `halının altına süpürmek`, `göz boyamak`, `kılıfına uydurmak` dan tanlang); 2) kamida bitta nozik kinoya/antifrazis (`ne hikmetse` yoki `tesadüfe bakın ki` + `hâlbuki / oysaki`); 3) kamida ikkita ta’sirchan ritorik savol (`Sahi, buna kim inanır ki?`, `Peki ya sonra?`, `Madem öyle, sorulması gereken asıl soru nedir?`) ishlating va shaxsiy haqorat (`kişisel alay`) ga o‘tmasdan bosiq tanqidiy ohangni saqlang.",
+      "textRu": "Вы опытный колумнист (`fıkra yazarı`) аналитической газеты. Напишите публицистическую колонку (`köşe yazısı`) на турецком языке объёмом не менее 200 слов о невыполненных обещаниях по сохранению городских зелёных зон или борьбе с цифровой дезинформацией. Используйте: 1) не менее двух концептуальных метафор/идиом (`buz dağının görünen yüzü`, `turnusol kâğıdı`, `kısır döngü`, `kâğıt üzerinde kalmak`, `halının altına süpürmek`, `göz boyamak`, `kılıfına uydurmak`); 2) минимум один тонкий антифразис (`ne hikmetse` / `tesadüfe bakın ki` + `hâlbuki / oysaki`); 3) не менее двух риторических вопросов (`Sahi, buna kim inanır ki?`, `Peki ya sonra?`, `Madem öyle, sorulması gereken asıl soru nedir?`), сохраняя сдержанный критический тон без личных оскорблений.",
+      "contextSnippet": "Kolonka tuzilmasi: 1) Ta’sirchan kirish va vitrin–haqiqat ziddiyati → 2) Metaforalar va «ne hikmetse / tesadüfe bakın ki» bilan bosiq kinoya → 3) Ritorik savollar bilan o‘quvchini xulosaga yetaklovchi kuchli yakun.",
+      "sampleResponse": "Her bahar mevsiminde kentin yeşil alanlarını koruyacağına dair parlak afişler ve görkemli tanıtım törenleri yeniden sahneye çıkıyor. İlk bakışta bu vitrin son derece umut verici görünüyor; ne hikmetse yaz ayları gelip yeni imar izinleri tartışılmaya başlandığında o coşkulu taahhütlerin büyük bölümü sessizce kâğıt üzerinde kalıyor. Tesadüfe bakın ki yalnızca birkaç eski parkın çevresine dikilen fidanlar günlerce ekranlarda gösteriliyor; oysaki kentin soluk borusu sayılan geniş koruluklardaki daralma büyük bir maharetle halının altına süpürülüyor.\n\nBugün kentlilerin karşı karşıya kaldığı susuzluk ve aşırı ısınma şikâyetleri, uzmanların yıllardır uyardığı kronik plansızlığın yalnızca buz dağının görünen yüzüdür. Sorunun kökenine inmeksizin yalnızca göz boyamak amacıyla makyajlanan istatistikler, bizi aşılması her yıl daha da güçleşen bir kısır döngüye sürüklüyor. Üstelik tepki yükseldiğinde gündem değiştirmek ve bütün sorumluluğu alt kademedeki tek bir teknik görevliye yükleyip yeni bir günah keçisi icat etmek artık alışıldık bir yöntem hâline geldi. Sahi, yıllarca sözde kalan bu kadar protokolden sonra yalnızca süslü raporlara bakıp buna kim inanır ki?\n\nAslında bu mesele yerel yönetimlerin kamu yararı karşısındaki samimiyetini ölçen gerçek bir turnusol kâğıdıdır. Kişisel alay yahut yangına körükle giden kısır bir polemik kimseye fayda sağlamaz; ancak verileri kılıfına uydurarak zaman kazanmak da havanda su dövmekten farksızdır. Peki ya sonra; kentin son yeşil koridorları da betona teslim edildiğinde gelecek kuşaklara hangi mazeret sunulacaktır? Madem öyle, sorulması gereken asıl soru şudur: Kentin geleceğini vitrin süslemeleriyle mi erteleyeceğiz, yoksa şeffaf ve denetlenebilir bir planlamaya bugün mü geçeceğiz?",
+      "rubricCriteria": [
+        {
+          "id": "c1_20_w_c1",
+          "labelUz": "Kamida 200 ta turkcha so‘z va zamonaviy tahliliy «köşe yazısı» ning bosiq, dalilli uslubi (shaxsiy haqoratsiz)",
+          "labelRu": "Минимум 200 турецких слов и выдержанный стиль современной аналитической колонки без личных выпадов"
+        },
+        {
+          "id": "c1_20_w_c2",
+          "labelUz": "Kamida ikkita konseptual metafora va publitsistik deyim (masalan, buz dağının görünen yüzü, turnusol kâğıdı, kısır döngü, halının altına süpürmek) tabiiy qo‘llangan",
+          "labelRu": "Естественно вплетены минимум две концептуальные метафоры и публицистические идиомы"
+        },
+        {
+          "id": "c1_20_w_c3",
+          "labelUz": "«Ne hikmetse / tesadüfe bakın ki» va «hâlbuki / oysaki» orqali nozik kinoya (tersinleme) qurilgan",
+          "labelRu": "Построен тонкий антифразис с маркерами «ne hikmetse / tesadüfe bakın ki» и контрастом «hâlbuki / oysaki»"
+        },
+        {
+          "id": "c1_20_w_c4",
+          "labelUz": "Kamida ikkita ritorik savol (masalan, «buna kim inanır ki?», «peki ya sonra?», «sorulması gereken asıl soru...») hamda TDK imlosi (kâğıt, hâlâ, oysaki, nuqtali vergul) to‘g‘ri qo‘llangan",
+          "labelRu": "Грамотно применены минимум два риторических вопроса и нормы орфографии TDK (kâğıt, hâlâ, oysaki, точка с запятой)"
+        }
+      ],
+      "explanation": "Namunaviy «köşe yazısı» 225 dan ortiq so‘zdan iborat bo‘lib, barcha metaforalar (`vitrin`, `buz dağının görünen yüzü`, `kısır döngü`, `turnusol kâğıdı`, `halının altına süpürmek`, `göz boyamak`, `kılıfına uydurmak`, `havanda su dövmek`), antifrazis (`ne hikmetse`, `tesadüfe bakın ki`, `oysaki`) hamda uchta ritorik savolni bosiq C1 uslubida birlashtirgan.",
+      "explanationRu": "Образец колонки объёмом свыше 225 слов органично сочетает ключевые публицистические метафоры, тонкий антифразис и три риторических вопроса при строгом соблюдении этики и орфографии TDK."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_c1_20_trap",
+      "skillDomain": "reading",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "Quyidagi turkcha publitsistik jumlada o‘zbekcha kalka va yalancı eş değer tufayli to‘rtta xato («fikir yazarı», «ateşe yağ dökerek», «kağıt üstünde», «hiciv etti») uchraydi. Barcha xatolari tabiiy turk idiomatikasi va TDK imlosiga muvofiq tuzatilgan variantni tanlang:",
+      "textRu": "В следующем публицистическом предложении допущены четыре ошибки из-за узбекской кальки и ложных друзей («fikir yazarı», «ateşe yağ dökerek», «kağıt üstünde», «hiciv etti»). Выберите вариант с безупречной турецкой идиоматикой и орфографией TDK:",
+      "sentenceWithError": "Deneyimli fikir yazarı ateşe yağ dökerek değil, vaatleri kağıt üstünde bırakanları zarifçe hiciv etti.",
+      "options": [
+        "Deneyimli fıkra yazarı yangına körükle giderek değil, vaatleri kâğıt üzerinde bırakanları zarifçe hicvetti.",
+        "Deneyimli fikir yazarı yangına körükle giderek değil, vaatleri kağıt üzerinde bırakanları zarifçe hiciv etti.",
+        "Deneyimli fıkra yazarı ateşe yağ dökerek değil, vaatleri kâğıt üzerinde bırakanları zarifçe hicvetti.",
+        "Deneyimli fıkra yazarı yangına körükle giderek değil, vaatleri kâğıt üstünde bırakanları zarifçe hiciv etti."
+      ],
+      "correctIndex": 0,
+      "explanation": "To‘rtta tuzatish: 1) kolumnist = `fıkra yazarı` (`fikir yazarı` emas); 2) olovga moy sepmoq = `yangına körükle gitmek`; 3) qog‘ozda qolmoq = `kâğıt üzerinde kalmak/bırakmak` (`â` sirkumfleksi bilan); 4) `hiciv + etmek` unli tushishi bois `hicvetmek` tarzida qo‘shib yoziladi.",
+      "explanationRu": "Четыре исправления: 1) колумнист — `fıkra yazarı`; 2) «подливать масла в огонь» — `yangına körükle gitmek`; 3) «на бумаге» — `kâğıt üzerinde` (с `â`); 4) `hicvetmek` пишется слитно из-за выпадения `i`.",
+      "explanations": [
+        "To‘g‘ri! Barcha to‘rtala publitsistik atama, deyim va TDK imlo qoidasi 100% to‘g‘ri.",
+        "`fikir yazarı`, `kağıt` (sirkumflekssiz) va `hiciv etti` (ajratib yozilgan) xatolari tuzatilmagan.",
+        "`ateşe yağ dökerek` — o‘zbekcha/ruscha so‘zma-so‘z kalka; turkcha tabiiy deyim `yangına körükle gitmek`.",
+        "`hiciv etti` TDK qoidasiga zid (`ünlü düşmesi` sababli `hicvetti` qo‘shib yoziladi) va standart ibora `kâğıt üzerinde` dir."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_c1_20_001",
+      "lemma": "metafor",
+      "pos": "isim",
+      "uz": "metafora, istiora (ko‘chma o‘xshatish)",
+      "ru": "метафора",
+      "exampleTr": "Köşe yazarı ekonomik durgunluğu buz tutmuş bir nehre benzeten çarpıcı bir metaforla okurun dikkatini çekti.",
+      "exampleUz": "Publitsist iqtisodiy turg‘unlikni muzlagan daryoga qiyoslagan ta’sirchan metafora bilan o‘quvchi diqqatini tortdi.",
+      "exampleRu": "Колумнист привлёк внимание читателей яркой метафорой, сравнив экономический застой с замёрзшей рекой.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_002",
+      "lemma": "eğretileme",
+      "pos": "isim",
+      "uz": "istiora, metaforik ko‘chim (turkcha adabiy atama)",
+      "ru": "метафора, переносное уподобление",
+      "exampleTr": "Siyasal iletişimde savaş ve hastalık alanından seçilen eğretilemeler kamuoyunun algısını fark ettirmeden yönlendirebilir.",
+      "exampleUz": "Siyosiy kommunikatsiyada urush va kasallik sohasidan olingan istioralar jamoatchilik idrokini sezdirmay yo‘naltirishi mumkin.",
+      "exampleRu": "Метафоры из сферы войны и болезней в политической коммуникации способны незаметно направлять общественное восприятие.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_003",
+      "lemma": "kinayeli",
+      "pos": "sıfat",
+      "uz": "kinoyali, kesatiqli",
+      "ru": "ироничный, с колким подтекстом",
+      "exampleTr": "Editörün geciken rapor için kullandığı kinayeli övgü cümlesi metni dikkatle okuyanlarca hemen fark edildi.",
+      "exampleUz": "Muharrir kechikkan hisobot haqida ishlatgan kinoyali maqtov jumlasi matnni diqqat bilan o‘qiganlar tomonidan darhol sezildi.",
+      "exampleRu": "Ироничная похвала редактора по поводу запоздалого отчёта сразу была замечена внимательными читателями.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_004",
+      "lemma": "iğnelemek",
+      "pos": "fiil",
+      "uz": "chimchilab gapirmoq, achchiq kinoya bilan tanqid qilmoq",
+      "ru": "язвить, колко поддевать",
+      "exampleTr": "Yazar her paragrafta doğrudan suçlama yapmak yerine verilen sözlerle sonuçlar arasındaki uçurumu ustaca iğneliyor.",
+      "exampleUz": "Muallif har xatboshida ochiq ayblov qo‘yish o‘rniga berilgan va’dalar va natijalar orasidagi jarlikni mohirona chimchilaydi.",
+      "exampleRu": "Вместо прямых обвинений автор в каждом абзаце мастерски язвит по поводу разрыва между обещаниями и результатами.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_005",
+      "lemma": "iğneleyici",
+      "pos": "sıfat",
+      "uz": "achchiq kinoyali, chaquvchi",
+      "ru": "язвительный, колкий",
+      "exampleTr": "Kültür eleştirmeni yeni mimari projeyi iğneleyici bir üslupla değerlendirirken kentin tarihî siluetine dikkat çekti.",
+      "exampleUz": "Madaniyat tanqidchisi yangi me’moriy loyihani chaquvchi uslubda baholar ekan, shaharning tarixiy qiyofasiga e’tibor qaratdi.",
+      "exampleRu": "Оценивая новый архитектурный проект в колкой манере, критик обратил внимание на исторический облик города.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_006",
+      "lemma": "taşlama",
+      "pos": "isim",
+      "uz": "hajviya, o‘tkir satira",
+      "ru": "сатира, язвительная критика",
+      "exampleTr": "Hafta sonu ekinde yayımlanan bu taşlama tüketim kültürünün abartılı alışkanlıklarını incelikli bir mizahla eleştiriyor.",
+      "exampleUz": "Dam olish kuni ilovasida chop etilgan ushbu hajviya iste’mol madaniyatining mubolag‘ali odatlarini nozik yumorda tanqid qiladi.",
+      "exampleRu": "Опубликованная в воскресном приложении сатира с тонким юмором высмеивает крайности культуры потребления.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_007",
+      "lemma": "hiciv",
+      "pos": "isim",
+      "uz": "hajv, ijtimoiy satira",
+      "ru": "сатира, едкая насмешка",
+      "exampleTr": "Türk basın tarihinde keskin hiciv geleneği toplumsal çelişkileri görünür kılmanın en etkili edebî araçlarından biri olmuştur.",
+      "exampleUz": "Turk matbuoti tarixida o‘tkir hajv an’anasi ijtimoiy ziddiyatlarni ko‘rsatishning eng ta’sirchan adabiy vositalaridan biri bo‘lgan.",
+      "exampleRu": "В истории турецкой прессы традиция острой сатиры служила одним из самых действенных способов обнажать общественные противоречия.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_008",
+      "lemma": "hicvetmek",
+      "pos": "fiil",
+      "uz": "hajv qilmoq, satira ostiga olmoq",
+      "ru": "подвергать сатире, высмеивать",
+      "exampleTr": "Deneme yazarı bürokrasideki gereksiz kırtasiyeciliği abartılı bir hayalî dilekçe örneği kurarak hicvetmiştir.",
+      "exampleUz": "Esse muallifi byurokratiyadagi ortiqcha qog‘ozbozlikni mubolag‘ali xayoliy ariza namunasi orqali hajv qildi.",
+      "exampleRu": "Эссеист высмеял бюрократическую волокиту, сочинив гиперболизированный пример вымышленного заявления.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_009",
+      "lemma": "alay",
+      "pos": "isim",
+      "uz": "masxara, istehzo, mazax",
+      "ru": "насмешка, издёвка",
+      "exampleTr": "Kişisel alay yerine fikirleri hedef alan nitelikli eleştiri demokratik tartışma kültürünü zenginleştirir.",
+      "exampleUz": "Shaxsiy masxara o‘rniga g‘oyalarni nishonga olgan sifatli tanqid demokratik munozara madaniyatini boyitadi.",
+      "exampleRu": "Содержательная критика, направленная на идеи, а не на личные насмешки, обогащает культуру общественной дискуссии.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_010",
+      "lemma": "istihza",
+      "pos": "isim",
+      "uz": "achchiq istehzo, nozik sarkazm",
+      "ru": "сарказм, тонкая ирония",
+      "exampleTr": "Konuşmacının gülümseyerek kurduğu cümledeki ince istihza salondaki gazetecilerin gözünden kaçmadı.",
+      "exampleUz": "Notiqning jilmayib aytgan jumlasidagi nozik istehzo zaldagi jurnalistlar nazaridan chetda qolmadi.",
+      "exampleRu": "Тонкий сарказм во фразе оратора, произнесённой с улыбкой, не укрылся от журналистов в зале.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_011",
+      "lemma": "sözde kalmak",
+      "pos": "deyim",
+      "uz": "faqat og‘izda qolmoq, amalga oshmaslik",
+      "ru": "остаться лишь на словах",
+      "exampleTr": "Bütçe desteğiyle güçlendirilmeyen reform vaatlerinin çoğu ne yazık ki seçim sonrasında sözde kalmaktadır.",
+      "exampleUz": "Budjet ko‘magi bilan mustahkamlanmagan islohot va’dalarining ko‘pi afsuski saylovdan keyin og‘izda qolib ketadi.",
+      "exampleRu": "Большинство обещаний реформ, не подкреплённых бюджетом, к сожалению, после выборов остаются лишь на словах.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_012",
+      "lemma": "kâğıt üzerinde kalmak",
+      "pos": "deyim",
+      "uz": "qog‘ozda qolib ketmoq (hayotga tatbiq etilmaslik)",
+      "ru": "остаться на бумаге",
+      "exampleTr": "Sahada denetlenmeyen en gelişmiş çevre standartları bile kısa sürede kâğıt üzerinde kalmaya mahkûmdur.",
+      "exampleUz": "Amaliyotda nazorat qilinmaydigan eng ilg‘or ekologiya standartlari ham tez orada qog‘ozda qolib ketishga mahkum.",
+      "exampleRu": "Даже самые передовые экологические стандарты без контроля на местах обречены остаться на бумаге.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_013",
+      "lemma": "göz boyamak",
+      "pos": "deyim",
+      "uz": "ko‘zbo‘yamachilik qilmoq, chalg‘ituvchi manzara yaratmoq",
+      "ru": "пускать пыль в глаза, создавать видимость",
+      "exampleTr": "Yapısal sorunlara dokunmadan yalnızca afiş ve törenlerle göz boyamak kamuoyunun sabrını daha da tüketiyor.",
+      "exampleUz": "Tizimli muammolarga tegmasdan faqat afisha va marosimlar bilan ko‘zbo‘yamachilik qilish jamoatchilik sabrini tugatmoqda.",
+      "exampleRu": "Попытка пустить пыль в глаза одними плакатами и церемониями без решения системных проблем истощает терпение общества.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_014",
+      "lemma": "perdelemek",
+      "pos": "fiil",
+      "uz": "(asl haqiqatni) parda ortiga yashirmoq, xaspo‘shlamoq",
+      "ru": "затушёвывать, прикрывать (истину)",
+      "exampleTr": "Karmaşık teknik terimlerle doldurulmuş uzun açıklamalar çoğu kez asıl sorumluluğu perdelemek için kullanılır.",
+      "exampleUz": "Murakkab texnik atamalarga to‘la uzun izohlar ko‘pincha asl mas’uliyatni parda ortiga yashirish uchun ishlatiladi.",
+      "exampleRu": "Длинные объяснения, перегруженные техническими терминами, нередко служат для того, чтобы затушевать реальную ответственность.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_015",
+      "lemma": "halının altına süpürmek",
+      "pos": "deyim",
+      "uz": "muammoni yashirib ko‘rmaslikka olmoq (gilam tagiga supurmoq)",
+      "ru": "заметать проблему под ковёр",
+      "exampleTr": "Eğitim sistemindeki eşitsizlikleri halının altına süpürmek sorunu çözmez; yalnızca gelecek kuşaklara erteler.",
+      "exampleUz": "Ta’lim tizimidagi tengsizliklarni gilam tagiga supurib yashirish muammoni hal qilmaydi, balki kelgusi avlodlarga qoldiradi.",
+      "exampleRu": "Заметать неравенство в образовании под ковёр — не решение проблемы, а лишь перекладывание её на будущие поколения.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_016",
+      "lemma": "buz dağının görünen yüzü",
+      "pos": "deyim",
+      "uz": "aysbergning ko‘ringan qismi (katta muammoning kichik alomati)",
+      "ru": "верхушка айсберга",
+      "exampleTr": "Basına yansıyan birkaç usulsüzlük vakası uzmanlara göre sektördeki denetimsizliğin yalnızca buz dağının görünen yüzüdür.",
+      "exampleUz": "Matbuotga chiqqan bir nechta qonunbuzarlik holati ekspertlar fikricha tarmoqdagi nazoratsizlikning faqat aysberg uchidir.",
+      "exampleRu": "Несколько нарушений, попавших в прессу, по мнению экспертов, лишь верхушка айсберга бесконтрольности в отрасли.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_017",
+      "lemma": "kısır döngü",
+      "pos": "tamlama",
+      "uz": "berk doira, chiqib bo‘lmas yopiq halqa",
+      "ru": "порочный круг",
+      "exampleTr": "Düşük ücretlerin nitelikli iş gücü göçünü tetiklemesi ekonomiyi aşılması güç bir kısır döngüye sürüklüyor.",
+      "exampleUz": "Past maoshlar malakali kadrlar ketishini kuchaytirishi iqtisodiyotni chiqib ketish qiyin bo‘lgan berk doiraga tortmoqda.",
+      "exampleRu": "Отток квалифицированных кадров из-за низких зарплат загоняет экономику в труднопреодолимый порочный круг.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_018",
+      "lemma": "iki ucu keskin bıçak",
+      "pos": "deyim",
+      "uz": "ikki tomoni o‘tkir pichoq (ham foyda, ham zarar keltiruvchi)",
+      "ru": "палка о двух концах, обоюдоострый меч",
+      "exampleTr": "Algoritmik haber akışı bilgiye erişimi hızlandırsa da yankı odaları üretmesi bakımından iki ucu keskin bıçaktır.",
+      "exampleUz": "Algoritmik yangiliklar oqimi axborotga kirishni tezlashtirsa-da, aks-sado xonalari yaratishi jihatidan ikki uchi o‘tkir pichoqdir.",
+      "exampleRu": "Алгоритмическая лента новостей ускоряет доступ к информации, но как источник эхо-камер она является обоюдоострым мечом.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_019",
+      "lemma": "turnusol kâğıdı",
+      "pos": "tamlama",
+      "uz": "lakmus qog‘ozi (haqiqiy munosabatni ochuvchi sinov)",
+      "ru": "лакмусовая бумажка",
+      "exampleTr": "Kriz dönemlerinde yerel basının bağımsızlığı demokratik olgunluğu ölçen en güvenilir turnusol kâğıdıdır.",
+      "exampleUz": "Inqiroz davrlarida mahalliy matbuot mustaqilligi demokratik yetuklikni o‘lchovchi eng ishonchli lakmus qog‘ozidir.",
+      "exampleRu": "Независимость местной прессы в периоды кризиса служит самой надёжной лакмусовой бумажкой демократической зрелости.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_020",
+      "lemma": "kara delik",
+      "pos": "tamlama",
+      "uz": "qora tuynuk (mablag‘ni izsiz yutib yuboruvchi soha, majoziy)",
+      "ru": "чёрная дыра (перен. о бездонных потерях)",
+      "exampleTr": "Verimsiz işletilen kamu projeleri denetimsiz bırakıldığında maliye bütçesi için büyüyen bir kara deliğe dönüşür.",
+      "exampleUz": "Samarasiz boshqariladigan davlat loyihalari nazoratsiz qolsa, budjet uchun kattalashib boruvchi qora tuynukka aylanadi.",
+      "exampleRu": "Неэффективные государственные проекты без должного контроля превращаются для бюджета в растущую чёрную дыру.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_021",
+      "lemma": "domino etkisi",
+      "pos": "tamlama",
+      "uz": "domino effekti (zanjirli oqibatlar)",
+      "ru": "эффект домино",
+      "exampleTr": "Büyük bir bankadaki likidite krizi güven sarsıntısı yoluyla tüm finans sektöründe beklenmedik bir domino etkisi yaratabilir.",
+      "exampleUz": "Yirik bankdagi likvidlik inqirozi ishonch larzasi orqali butun moliya sektorida kutilmagan domino effektini keltirib chiqarishi mumkin.",
+      "exampleRu": "Кризис ликвидности в одном крупном банке через подрыв доверия способен вызвать эффект домино во всём финансовом секторе.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_022",
+      "lemma": "kar topu etkisi",
+      "pos": "tamlama",
+      "uz": "qor to‘pi effekti (tobora tezlashib kattalashish)",
+      "ru": "эффект снежного кома",
+      "exampleTr": "İlk başta küçük bir tedarik aksaklığı gibi görünen gecikme haftalar içinde kar topu etkisiyle tüm üretim bandını durdurdu.",
+      "exampleUz": "Avvaliga kichik ta’minot uzilishidek ko‘ringan kechikish haftalar ichida qor to‘pi effekti bilan butun ishlab chiqarishni to‘xtatdi.",
+      "exampleRu": "Задержка, казавшаяся поначалу мелким сбоем поставок, за считаные недели по эффекту снежного кома остановила весь конвейер.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_023",
+      "lemma": "fırtına öncesi sessizlik",
+      "pos": "deyim",
+      "uz": "bo‘ron oldidagi sukunat",
+      "ru": "затишье перед бурей",
+      "exampleTr": "Piyasalardaki bu alışılmadık durgunluk deneyimli yorumculara göre kritik faiz kararı arifesinde bir fırtına öncesi sessizlikten ibaret.",
+      "exampleUz": "Bozorlardagi bu g‘ayrioddiy sukunat tajribali sharhlovchilar fikricha muhim foiz qarori arafasidagi bo‘ron oldi tinchligidan iborat.",
+      "exampleRu": "Необычное спокойствие на рынках, по мнению опытных обозревателей, является лишь затишьем перед бурей в преддверии важного решения по ставке.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_024",
+      "lemma": "gündem değiştirmek",
+      "pos": "fiil",
+      "uz": "diqqatni chalg‘itib kun tartibini o‘zgartirmoq",
+      "ru": "переводить фокус, менять повестку дня",
+      "exampleTr": "Asıl ekonomik veriler tartışılırken yapay polemiklerle gündem değiştirmek eleştirel okurların gözünden kaçmıyor.",
+      "exampleUz": "Asosiy iqtisodiy raqamlar muhokama qilinayotganda sun’iy bahslar bilan kun tartibini burish tanqidiy o‘quvchilar nazaridan qochmaydi.",
+      "exampleRu": "Попытки сменить повестку искусственными спорами в разгар обсуждения экономики не остаются незамеченными вдумчивыми читателями.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_025",
+      "lemma": "suyu bulandırmak",
+      "pos": "deyim",
+      "uz": "suvni loyqalatmoq, vaziyatni atayin chigallashtirmoq",
+      "ru": "мутить воду, намеренно запутывать ситуацию",
+      "exampleTr": "Doğrulanmamış iddiaları manşete taşıyarak suyu bulandırmak yerine somut belgelerle konuşmak gazetecilik sorumluluğudur.",
+      "exampleUz": "Tasdiqlanmagan da’volarni sarlavhaga chiqarib suvni loyqalatish o‘rniga aniq hujjatlar bilan gapirish jurnalistik mas’uliyatdir.",
+      "exampleRu": "Журналистский долг — опираться на проверенные документы, а не мутить воду, вынося неподтверждённые слухи в заголовки.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_026",
+      "lemma": "kılıfına uydurmak",
+      "pos": "deyim",
+      "uz": "qonuniy ko‘rinish berib niqoblamoq",
+      "ru": "придать формальную видимость законности, замаскировать",
+      "exampleTr": "Keyfi bir kararı hukuki gerekçelerle kılıfına uydurmak toplumdaki adalet duygusuna en ağır zararı verir.",
+      "exampleUz": "O‘zboshimcha qarorni huquqiy bahonalar bilan niqoblab rasmiylashtirish jamiyatdagi adolat tuyg‘usiga eng og‘ir zarba beradi.",
+      "exampleRu": "Попытка замаскировать произвольное решение формальными юридическими предлогами наносит тяжелейший удар чувству справедливости.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_027",
+      "lemma": "günah keçisi",
+      "pos": "deyim",
+      "uz": "balogardon, hamma ayb to‘nkaladigan shaxs/omil",
+      "ru": "козёл отпущения",
+      "exampleTr": "Kurumsal başarısızlıklar yaşandığında sistematik hataları incelemek yerine alt kademeden bir günah keçisi seçmek kolaycılıktır.",
+      "exampleUz": "Korporativ muvaffaqiyatsizlik yuz berganda tizimli xatolarni o‘rganish o‘rniga quyi bo‘g‘indan balogardon topish yuzakilikdir.",
+      "exampleRu": "При организационных провалах выбирать козла отпущения среди младших сотрудников вместо разбора системных ошибок — путь наименьшего сопротивления.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_028",
+      "lemma": "yangına körükle gitmek",
+      "pos": "deyim",
+      "uz": "olovga moy sepmoq, nizoni yanada avj oldirmoq",
+      "ru": "подливать масла в огонь",
+      "exampleTr": "Gerilimin zaten zirveye çıktığı bir akşamda kışkırtıcı başlıklar atmak sorumlu yayıncılık değil yangına körükle gitmektir.",
+      "exampleUz": "Keskinlik allaqachon cho‘qqiga chiqqan oqshomda gijgijlovchi sarlavhalar qo‘yish mas’uliyatli jurnalistika emas, olovga moy sepishdir.",
+      "exampleRu": "Публиковать провокационные заголовки на пике напряжённости — это не ответственная журналистика, а подливание масла в огонь.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_029",
+      "lemma": "havanda su dövmek",
+      "pos": "deyim",
+      "uz": "behuda urinmoq, besamar vaqt sarflamoq",
+      "ru": "толочь воду в ступе",
+      "exampleTr": "Temel tanımlar üzerinde anlaşmadan saatlerce aynı argümanları tekrarlamak havanda su dövmekten farksızdır.",
+      "exampleUz": "Asosiy ta’riflarda kelishmay turib soatlab bir xil dalillarni takrorlash behuda suv yanchishdan farqsizdir.",
+      "exampleRu": "Часами повторять одни и те же аргументы, не договорившись о базовых понятиях, — всё равно что толочь воду в ступе.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_030",
+      "lemma": "iki arada bir derede kalmak",
+      "pos": "deyim",
+      "uz": "ikki o‘t orasida qolmoq, qiyin tanlovda qolmoq",
+      "ru": "оказаться между двух огней, в затруднительном положении",
+      "exampleTr": "Artan maliyetler ile daralan alıcı gücü arasında sıkışan küçük esnaf âdeta iki arada bir derede kaldı.",
+      "exampleUz": "Oshib borayotgan xarajatlar va qisqarayotgan xarid qobiliyati orasida qolgan kichik tadbirkorlar ikki o‘t orasida qoldi.",
+      "exampleRu": "Зажатые между растущими издержками и падающим спросом, мелкие предприниматели оказались буквально между двух огней.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_031",
+      "lemma": "perde arkası",
+      "pos": "tamlama",
+      "uz": "parda orti (yashirin siyosiy/ijtimoiy jarayon)",
+      "ru": "закулисье, скрытая сторона событий",
+      "exampleTr": "Araştırmacı gazeteci yayımladığı dosyada enerji ihalesindeki ani değişikliğin perde arkasını belgeleriyle ortaya koydu.",
+      "exampleUz": "Surishtiruvchi jurnalist e’lon qilgan maqolada energetika tenderidagi kutilmagan o‘zgarishning parda ortini hujjatlar bilan ochib berdi.",
+      "exampleRu": "В своём расследовании журналист документально раскрыл закулисье внезапного пересмотра энергетического тендера.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_032",
+      "lemma": "vitrin",
+      "pos": "isim",
+      "uz": "tashqi ko‘z-ko‘z qilinadigan qism, fasad (majoziy)",
+      "ru": "витрина, парадный фасад (перен.)",
+      "exampleTr": "Yazar görkemli açılış törenlerinin ardındaki kurumsal eksiklikleri vurgulayarak vitrin ile gerçeklik arasındaki farka değindi.",
+      "exampleUz": "Muallif dabdabali ochilish marosimlari ortidagi tizimli kamchiliklarni ko‘rsatib, tashqi ko‘rinish va haqiqat farqiga to‘xtaldi.",
+      "exampleRu": "Указывая на системные изъяны за пышными церемониями открытия, автор подчеркнул разрыв между витриной и реальностью.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_033",
+      "lemma": "makyajlamak",
+      "pos": "fiil",
+      "uz": "(raqam yoki muammoni) sun’iy bezab chiroyli ko‘rsatmoq",
+      "ru": "приукрашивать, лакировать (статистику, факты)",
+      "exampleTr": "Hesaplama yöntemini değiştirerek olumsuz istatistikleri makyajlamak gerçeği ortadan kaldırmaz; yalnızca güveni aşındırır.",
+      "exampleUz": "Hisoblash usulini o‘zgartirib salbiy statistikani sun’iy bezash haqiqatni yo‘qotmaydi, faqat ishonchni yemiradi.",
+      "exampleRu": "Лакировка неблагоприятной статистики сменой методики расчёта не меняет реальности, а лишь подрывает доверие.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_034",
+      "lemma": "söylem üretmek",
+      "pos": "fiil",
+      "uz": "mafkuraviy yoki publitsistik diskurs yaratmoq",
+      "ru": "формировать (производить) дискурс",
+      "exampleTr": "Çözüm sunmak yerine korku üzerinden söylem üretmek toplumsal uzlaşı zemininin giderek daralmasına neden oluyor.",
+      "exampleUz": "Yechim taklif qilish o‘rniga qo‘rquv asosida diskurs yaratish ijtimoiy kelishuv maydonining tobora torayishiga olib kelmoqda.",
+      "exampleRu": "Производство дискурса, построенного на страхе вместо решений, приводит к сужению поля общественного согласия.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_035",
+      "lemma": "retorik soru",
+      "pos": "tamlama",
+      "uz": "ritorik savol (javob kutmaydigan ta’sirchan savol)",
+      "ru": "риторический вопрос",
+      "exampleTr": "Yazar makalesini okuru kendi vicdanıyla baş başa bırakan sarsıcı bir retorik soruyla sonlandırmayı tercih etti.",
+      "exampleUz": "Muallif maqolasini o‘quvchini o‘z vijdoni bilan yolg‘iz qoldiradigan ta’sirli ritorik savol bilan yakunlashni ma’qul ko‘rdi.",
+      "exampleRu": "Автор предпочёл завершить статью острым риторическим вопросом, оставляющим читателя наедине с собственными размышлениями.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_036",
+      "lemma": "sözde soru",
+      "pos": "tamlama",
+      "uz": "yuzaki / javobi oldindan tayin savol",
+      "ru": "мнимый (риторический) вопрос",
+      "exampleTr": "Bilgi almak için değil karşı tarafın çelişkisini vurgulamak için yöneltilen bu cümle tipik bir sözde sorudur.",
+      "exampleUz": "Axborot olish uchun emas, balki qarshi tarafning ziddiyatini ta’kidlash uchun berilgan bu jumla tipik ritorik savoldir.",
+      "exampleRu": "Эта фраза, заданная не ради получения информации, а для обнажения противоречия оппонента, является типичным мнимым вопросом.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_037",
+      "lemma": "sorgulayıcı üslup",
+      "pos": "tamlama",
+      "uz": "tanqidiy-savolchan publitsistik uslub",
+      "ru": "вопрошающий критический стиль",
+      "exampleTr": "Hazır kalıpları kabul etmeyen sorgulayıcı üslup köşe yazısını sıradan bir haber özetinden ayırarak derinleştirir.",
+      "exampleUz": "Tayyor qoliplarni qabul qilmaydigan tanqidiy-savolchan uslub publitsistik maqolani oddiy xabar sharhidan ajratib chuqurlashtiradi.",
+      "exampleRu": "Критически вопрошающий стиль, отвергающий готовые клише, отличает глубокую колонку от обычного пересказа новостей.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_038",
+      "lemma": "tersinleme",
+      "pos": "isim",
+      "uz": "aksincha ma’noda maqtab kinoya qilish (antifrazis)",
+      "ru": "антифразис, ироническое перевёртывание смысла",
+      "exampleTr": "Büyük bir planlama hatasına «eşsiz bir başarı örneği» demek Türk gazeteciliğinde sık kullanılan bir tersinleme tekniğidir.",
+      "exampleUz": "Katta rejalashtirish xatosini «mislsiz muvaffaqiyat namunasi» deb atash turk jurnalistikasida ko‘p qo‘llanadigan kinoya usulidir.",
+      "exampleRu": "Назвать грубый просчёт «блестящим примером успеха» — распространённый в турецкой публицистике приём антифразиса.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_039",
+      "lemma": "mübalağa",
+      "pos": "isim",
+      "uz": "mubolag‘a, giperbola",
+      "ru": "преувеличение, гипербола",
+      "exampleTr": "Mizahi köşe yazılarında gerçeği vurgulamak için bilinçli mübalağaya başvurulsa da haber metinlerinde bu üsluptan kaçınılır.",
+      "exampleUz": "Hajviy maqolalarda haqiqatni bo‘rttirish uchun ongli mubolag‘a qo‘llansa-da, axborot matnlarida bunday uslubdan tiyilinadi.",
+      "exampleRu": "Хотя в сатирических колонках намеренная гипербола подчёркивает суть, в новостных текстах её избегают.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_040",
+      "lemma": "küçümseme",
+      "pos": "isim",
+      "uz": "pasaytirib / ahamiyatsiz qilib ko‘rsatish",
+      "ru": "приуменьшение, пренебрежительная оценка",
+      "exampleTr": "Ciddi bir ekolojik krizi «geçici bir hava olayı» diye nitelemek klasik bir küçümseme stratejisi olarak eleştirildi.",
+      "exampleUz": "Jiddiy ekologik inqirozni «vaqtinchalik ob-havo hodisasi» deb atash klassik pasaytirib ko‘rsatish usuli sifatida tanqid qilindi.",
+      "exampleRu": "Характеристику серьёзного экологического кризиса как «временного погодного явления» раскритиковали как стратегию приуменьшения.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_041",
+      "lemma": "çifte standart",
+      "pos": "tamlama",
+      "uz": "ikki yoqlama standart",
+      "ru": "двойные стандарты",
+      "exampleTr": "Aynı kural ihlaline aktöre göre farklı tepki verilmesi köşe yazılarında çifte standart eleştirisinin odağına oturdu.",
+      "exampleUz": "Xuddi shu qoidabuzarlikka shaxsga qarab turlicha munosabat bildirilishi maqolalarda ikki yoqlama standart tanqidining markaziga chiqdi.",
+      "exampleRu": "Избирательная реакция на одно и то же нарушение стала главной мишенью критики двойных стандартов в прессе.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_042",
+      "lemma": "popülizm",
+      "pos": "isim",
+      "uz": "populizm",
+      "ru": "популизм",
+      "exampleTr": "Karmaşık ekonomik sorunlara tek cümlelik mucizevi reçeteler sunan popülizm uzun vadede toplumsal hayal kırıklığı üretir.",
+      "exampleUz": "Murakkab iqtisodiy muammolarga bir jumlalik mo‘jizaviy yechim va’da qiluvchi populizm uzoq muddatda umidsizlik keltirib chiqaradi.",
+      "exampleRu": "Популизм, предлагающий односложные чудодейственные рецепты для сложных экономических проблем, порождает долгосрочное разочарование.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_043",
+      "lemma": "polemik",
+      "pos": "isim",
+      "uz": "keskin matbuot bahsi, polemika",
+      "ru": "полемика, острый спор в прессе",
+      "exampleTr": "İki ünlü yazar arasında edebiyat ödüllerinin ölçütleri üzerine başlayan polemik haftalarca kültür sayfalarının gündeminde kaldı.",
+      "exampleUz": "Ikki mashhur adib o‘rtasida adabiy mukofotlar mezonlari haqida boshlangan polemika haftalab madaniyat sahifalarida muhokama qilindi.",
+      "exampleRu": "Полемика двух известных писателей о критериях литературных премий неделями оставалась в центре внимания культурных разделов.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_044",
+      "lemma": "yazı dizisi",
+      "pos": "tamlama",
+      "uz": "turkum publitsistik maqolalar",
+      "ru": "серия статей, цикл публикаций",
+      "exampleTr": "Gazetenin beş gün süren su kaynakları yazı dizisi hem akademik çevrelerde hem de yerel yönetimlerde geniş yankı buldu.",
+      "exampleUz": "Gazetaning besh kunlik suv resurslari haqidagi maqolalar turkumi akademik doiralarda ham, hokimiyatlarda ham katta aks-sado berdi.",
+      "exampleRu": "Пятидневный цикл статей газеты о водных ресурсах вызвал широкий отклик как в академической среде, так и среди муниципалитетов.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_045",
+      "lemma": "fıkra yazarı",
+      "pos": "tamlama",
+      "uz": "publitsistik maqola (kolonka) muallifi",
+      "ru": "колумнист, автор публицистических очерков",
+      "exampleTr": "Usta bir fıkra yazarı gündelik bir ayrıntıdan yola çıkarak toplumun derin kültürel dönüşümlerini sade ama keskin bir dille anlatır.",
+      "exampleUz": "Mohir kolumnist kundalik kichik tafsilotdan kelib chiqib, jamiyatning chuqur madaniy o‘zgarishlarini sodda, ammo o‘tkir tilda yoritadi.",
+      "exampleRu": "Опытный колумнист, отталкиваясь от бытовой детали, простым но острым языком раскрывает глубинные перемены в обществе.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_046",
+      "lemma": "kalem oynatmak",
+      "pos": "deyim",
+      "uz": "qalam tebratmoq, matbuotda fikr bildirmoq",
+      "ru": "браться за перо, высказываться в прессе",
+      "exampleTr": "Kentsel bellek ve kamusal mekân üzerine yıllardır kalem oynatan yazarın son kitabı okuyucudan büyük ilgi gördü.",
+      "exampleUz": "Shahar xotirasi va jamoat makoni haqida yillardan beri qalam tebratayotgan muallifning so‘nggi kitobi o‘quvchilarda katta qiziqish uyg‘otdi.",
+      "exampleRu": "Последняя книга автора, годами пишущего о городской памяти и общественных пространствах, вызвала большой интерес читателей.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_047",
+      "lemma": "ses getirmek",
+      "pos": "deyim",
+      "uz": "katta shov-shuv va aks-sado uyg‘otmoq",
+      "ru": "вызвать громкий общественный резонанс",
+      "exampleTr": "Yapay zekânın gazetecilik etiğine etkilerini ele alan bu belgesel dosya uluslararası medya konferanslarında büyük ses getirdi.",
+      "exampleUz": "Sun’iy intellektning jurnalistika etikasiga ta’sirini yoritgan ushbu hujjatli material xalqaro media anjumanlarida katta aks-sado uyg‘otdi.",
+      "exampleRu": "Документальный материал о влиянии ИИ на журналистскую этику вызвал громкий резонанс на международных медиаконференциях.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_048",
+      "lemma": "ne hikmetse",
+      "pos": "ifade",
+      "uz": "negadir (kinoyali hayrat ifodasi)",
+      "ru": "невесть почему, по странному совпадению (ирон.)",
+      "exampleTr": "Denetim raporu tam da komisyon oylamasından bir gün önce yayımlanacakken ne hikmetse son anda ertelendi.",
+      "exampleUz": "Tekshiruv hisoboti aynan komissiya ovoz berishidan bir kun oldin chiqishi kerak bo‘lganida negadir oxirgi lahzada qoldirildi.",
+      "exampleRu": "Отчёт о проверке должен был выйти ровно за день до голосования, но по странному стечению обстоятельств был отложен в последний момент.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_049",
+      "lemma": "tesadüfe bakın ki",
+      "pos": "ifade",
+      "uz": "tasodifni qarangki (kinoyali ibora)",
+      "ru": "надо же, какое совпадение (ирон.)",
+      "exampleTr": "Tesadüfe bakın ki yeni teşvik paketinden yararlanan tek firma şartnamenin teknik dilini hazırlayan danışmanlık grubuyla ortak çıktı.",
+      "exampleUz": "Tasodifni qarangki, yangi imtiyoz paketidan foydalangan yagona firma talabnomani tayyorlagan konsalting guruhining sherigi bo‘lib chiqdi.",
+      "exampleRu": "Какое совпадение: единственной фирмой, получившей льготы, оказался партнёр консалтинговой группы, писавшей техзадание.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_050",
+      "lemma": "buna kim inanır ki",
+      "pos": "ifade",
+      "uz": "bunga kim ham ishonardi? (ritorik shubha)",
+      "ru": "да кто же в это поверит? (ритор.)",
+      "exampleTr": "Bütün veriler açıkça artış gösterirken sorunun tamamen çözüldüğünü söylemek kolay ama buna kim inanır ki?",
+      "exampleUz": "Barcha raqamlar ochiq o‘sishni ko‘rsatib turganda muammo butkul hal bo‘ldi deyish oson, ammo bunga kim ham ishonardi?",
+      "exampleRu": "Легко заявить, что проблема решена, когда все данные показывают обратное, но кто же в это поверит?",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_051",
+      "lemma": "peki ya sonra",
+      "pos": "ifade",
+      "uz": "xo‘sh, keyin-chi? (oqibatga undovchi ritorik savol)",
+      "ru": "а что же потом? (ритор.)",
+      "exampleTr": "Kısa vadeli sübvansiyonlarla bu kışı atlatmak mümkün görünüyor; peki ya sonra kalıcı finansman nasıl sağlanacak?",
+      "exampleUz": "Qisqa muddatli subsidiyalar bilan bu qishdan o‘tish mumkin ko‘rinadi; xo‘sh, keyin-chi, barqaror moliyalashtirish qanday ta’minlanadi?",
+      "exampleRu": "Краткосрочные субсидии помогут пережить эту зиму; а что же потом — откуда возьмётся устойчивое финансирование?",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_052",
+      "lemma": "sorulması gereken asıl soru",
+      "pos": "ifade",
+      "uz": "berilishi lozim bo‘lgan asosiy savol",
+      "ru": "главный вопрос, который следует задать",
+      "exampleTr": "Sorulması gereken asıl soru bu projenin ne kadar görkemli olduğu değil kent sakinlerinin günlük yaşamına ne kattığıdır.",
+      "exampleUz": "Berilishi lozim bo‘lgan asosiy savol ushbu loyiha qanchalik dabdabali ekani emas, balki shaharliklar hayotiga nima qo‘shishidir.",
+      "exampleRu": "Главный вопрос, который следует задать, не в том, насколько пышен проект, а в том, что он реально даёт горожанам.",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_053",
+      "lemma": "sahi",
+      "pos": "zarf",
+      "uz": "rostdan ham, aytgancha (ritorik eslatma bilan)",
+      "ru": "в самом деле, кстати говоря (ритор.)",
+      "exampleTr": "Geçen yıl büyük tantanayla duyurulan açık veri portalına sahi ne oldu da aylardır tek bir güncelleme girilmedi?",
+      "exampleUz": "O‘tgan yili katta tantana bilan e’lon qilingan ochiq ma’lumotlar portaliga rostdan ham nima bo‘ldiki, oylardan beri yangilanmadi?",
+      "exampleRu": "Что, в самом деле, случилось с помпезно объявленным в прошлом году порталом открытых данных, где месяцами нет обновлений?",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_054",
+      "lemma": "madem öyle",
+      "pos": "bağlaç",
+      "uz": "modomiki shunday ekan",
+      "ru": "раз уж так, в таком случае",
+      "exampleTr": "Raporun kamuoyundan gizlenecek hiçbir yanı olmadığı söyleniyor; madem öyle tüm ekleriyle birlikte neden yayımlanmıyor?",
+      "exampleUz": "Hisobotning jamoatchilikdan yashiradigan hech joyi yo‘q deyilmoqda; modomiki shunday ekan, nega barcha ilovalari bilan e’lon qilinmayapti?",
+      "exampleRu": "Утверждается, что в отчёте нечего скрывать от общества; раз уж так, почему бы не опубликовать его со всеми приложениями?",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_055",
+      "lemma": "kimin umurunda",
+      "pos": "ifade",
+      "uz": "kimning parvoyi falak? (achchiq ritorik e’tiroz)",
+      "ru": "кому какое дело? (ритор. упрёк)",
+      "exampleTr": "Hızlı tüketim çağında bir haberin doğruluğunu teyit etmek saatler alıyor ama sansasyon peşindeyken bu titizlik kimin umurunda?",
+      "exampleUz": "Tez iste’mol asrida xabar to‘g‘riligini tekshirish soatlab vaqt oladi, ammo shov-shuv quvayotganda bu sinchkovlik kimga kerak?",
+      "exampleRu": "В эпоху быстрого потребления проверка фактов требует часов, но в погоне за сенсацией кому какое дело до этой тщательности?",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_20_056",
+      "lemma": "tarih tekerrür mü ediyor",
+      "pos": "ifade",
+      "uz": "tarix yana takrorlanyaptimi? (publitsistik ritorik savol)",
+      "ru": "неужели история повторяется? (ритор.)",
+      "exampleTr": "Aynı mali hataların yirmi yıl sonra benzer gerekçelerle yeniden gündeme gelmesi okura «tarih tekerrür mü ediyor?» sorusunu sorduruyor.",
+      "exampleUz": "Xuddi o‘sha moliyaviy xatolarning yigirma yil o‘tib o‘xshash bahonalar bilan qayta ko‘tarilishi o‘quvchida «tarix takrorlanyaptimi?» savolini uyg‘otadi.",
+      "exampleRu": "Повторение прежних финансовых просчётов двадцать лет спустя под теми же предлогами заставляет спросить: неужели история повторяется?",
+      "topic": "Turk publitsistikasidagi metafora, kinoya va ritorik savollar",
+      "cefrLevel": "C1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_c1_20_1",
+      "front": "Eğretileme",
+      "ipa": "[ey-re-ti-le-ME]",
+      "partOfSpeech": "isim",
+      "backUz": "Istiora, konseptual metafora (metaforning turkcha adabiy atamasi)",
+      "backRu": "Метафора, переносное уподобление (турецкий литературный термин)",
+      "example": "Siyasal iletişimde hastalık veya savaş alanından seçilen eğretilemeler kamuoyunun algısını fark ettirmeden yönlendirebilir.",
+      "exampleUz": "Siyosiy muloqotda kasallik yoki urush sohasidan tanlangan metaforalar jamoatchilik idrokini sezdirmasdan yo‘naltirishi mumkin.",
+      "exampleRu": "Метафоры из сферы болезней или войны в политической коммуникации способны незаметно направлять общественное восприятие."
+    },
+    {
+      "id": "fc_tr_c1_20_2",
+      "front": "Tersinleme",
+      "ipa": "[ter-sin-le-ME]",
+      "partOfSpeech": "isim",
+      "backUz": "Antifrazis — sirtdan maqtagandek ko‘rinib, aksincha ma’noda kinoya qilish san’ati",
+      "backRu": "Антифразис — ироническое перевёртывание смысла (похвала вместо упрёка)",
+      "example": "Geciken projeyi «ne kusursuz bir zaman yönetimi!» diye öven köşe yazarı ince bir tersinleme tekniğine başvurmuştur.",
+      "exampleUz": "Kechikkan loyihani «qanday benuqson vaqt boshqaruvi!» deya maqtagan kolumnist nozik antifrazis usuliga murojaat qilgan.",
+      "exampleRu": "Хваля задержавшийся проект словами «какой безупречный тайм-менеджмент!», колумнист применил тонкий антифразис."
+    },
+    {
+      "id": "fc_tr_c1_20_3",
+      "front": "İstihza",
+      "ipa": "[is-tih-ZA:]",
+      "partOfSpeech": "isim",
+      "backUz": "Achchiq istehzo, nozik va bosiq sarkazm",
+      "backRu": "Сарказм, тонкая язвительная ирония",
+      "example": "Konuşmacının gülümseyerek kurduğu cümledeki ince istihza salondaki deneyimli gazetecilerin gözünden kaçmadı.",
+      "exampleUz": "Ma’ruzachining jilmayib aytgan gapidagi nozik istehzo zaldagi tajribali jurnalistlar nazaridan chetda qolmadi.",
+      "exampleRu": "Тонкий сарказм в фразе, произнесённой оратором с улыбкой, не ускользнул от внимания опытных журналистов в зале."
+    },
+    {
+      "id": "fc_tr_c1_20_4",
+      "front": "Turnusol kâğıdı",
+      "ipa": "[tur-nu-SOL kâ-ı-dı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Lakmus qog‘ozi (haqiqiy munosabat va samimiyatni ochuvchi hal qiluvchi sinov)",
+      "backRu": "Лакмусовая бумажка (решающий тест на подлинную позицию)",
+      "example": "Yerel yönetimlerin şeffaflık konusundaki samimiyeti açısından bu ihale süreci gerçek bir turnusol kâğıdı işlevi görüyor.",
+      "exampleUz": "Mahalliy hokimiyatlarning shaffoflik borasidagi samimiyligi nuqtayi nazaridan ushbu tender jarayoni haqiqiy lakmus qog‘ozi vazifasini bajarmoqda.",
+      "exampleRu": "С точки зрения искренности муниципалитетов в вопросе прозрачности этот тендер служит настоящей лакмусовой бумажкой."
+    },
+    {
+      "id": "fc_tr_c1_20_5",
+      "front": "Halının altına süpürmek",
+      "ipa": "[ha-lı-NIN al-tı-na sü-pür-mek]",
+      "partOfSpeech": "deyim",
+      "backUz": "Muammoni hal qilmasdan yashirib ko‘rmaslikka olmoq (gilam tagiga supurmoq)",
+      "backRu": "Заметать проблему под ковёр, скрывать нерешённый вопрос",
+      "example": "Eğitim sistemindeki yapısal eşitsizlikleri halının altına süpürmek sorunu çözmez; yalnızca gelecek kuşaklara erteler.",
+      "exampleUz": "Ta’lim tizimidagi tarkibiy tengsizliklarni gilam tagiga supurish muammoni hal qilmaydi; faqat kelajak avlodlarga kechiktiradi.",
+      "exampleRu": "Заметать структурное неравенство в образовании под ковёр не решает проблему, а лишь перекладывает её на будущие поколения."
+    },
+    {
+      "id": "fc_tr_c1_20_6",
+      "front": "Kılıfına uydurmak",
+      "ipa": "[kı-lı-fı-NA uy-dur-mak]",
+      "partOfSpeech": "deyim",
+      "backUz": "Noqonuniy yoki shubhali ishga rasmiy-qonuniy ko‘rinish berib niqoblamoq",
+      "backRu": "Придать нарушению формальную видимость законности, замаскировать",
+      "example": "Araştırmacı gazeteci, usulsüz arsa devrinin hangi yönetmelik boşluklarıyla kılıfına uydurulduğunu belgelerle ortaya çıkardı.",
+      "exampleUz": "Tadqiqotchi jurnalist noqonuniy yer o‘tkazmasi qaysi nizom bo‘shliqlari orqali qonuniy niqobga o‘ralganini hujjatlar bilan ochib berdi.",
+      "exampleRu": "Журналист-расследователь документально раскрыл, через какие пробелы в регламенте незаконной передаче земли придали видимость законности."
+    },
+    {
+      "id": "fc_tr_c1_20_7",
+      "front": "Fıkra yazarı",
+      "ipa": "[fık-RA ya-za-rı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Publitsistik kolonka muallifi, gazeta sharhlovchisi (kolumnist; «fikr yozuvchi» emas!)",
+      "backRu": "Колумнист, автор публицистических колонок в прессе",
+      "example": "Usta fıkra yazarı haftalık yazılarında güncel ekonomik gelişmeleri ince bir hiciv ve güçlü eğretilemelerle yorumluyor.",
+      "exampleUz": "Mohir kolumnist haftalik maqolalarida dolzarb iqtisodiy voqealarni nozik hajv va kuchli metaforalar bilan sharhlaydi.",
+      "exampleRu": "Опытный колумнист в своих еженедельных заметках комментирует актуальные экономические события с тонкой сатирой и яркими метафорами."
+    },
+    {
+      "id": "fc_tr_c1_20_8",
+      "front": "Ne hikmetse",
+      "ipa": "[ne hik-MET-se]",
+      "partOfSpeech": "ifade",
+      "backUz": "Negadir (kinoyali hayrat va yashirin sababga ishora qiluvchi ibora)",
+      "backRu": "Невесть почему, по странному совпадению (иронич.)",
+      "example": "Ne hikmetse her kapsamlı denetim öncesinde arşivdeki kritik sözleşme ekleri geçici olarak kayboluyor.",
+      "exampleUz": "Negadir har bir keng qamrovli tekshiruv arafasida arxivdagi eng muhim shartnoma ilovalari vaqtincha yo‘qolib qoladi.",
+      "exampleRu": "Невесть почему накануне каждой масштабной проверки ключевые приложения к договорам в архиве временно исчезают."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_c1_20_m1",
+      "skillDomain": "reading",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Moderator: Bir okurumuz köşenizdeki keskin eleştiriyi fazla sert bulmuş ve «Bu yaptığınız hiciv değil, polemik kışkırtıcılığı» demiş. Buna nasıl yanıt verirsiniz?",
+        "Fıkra Yazarı: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Kolumnistning sifatli publitsistik hajv («hiciv») bilan arzon shaxsiy masxara («alay») o‘rtasidagi chegarani C1 darajasida asoslab beruvchi javobini tanlang:",
+      "textRu": "Выберите ответ колумниста уровня C1, грамотно разграничивающий качественную публицистическую сатиру («hiciv») и дешёвую личную издёвку («alay»):",
+      "options": [
+        "Eleştirim hiçbir zaman şahıslarla ucuz alay etmek ya da yangına körükle gitmek amacı taşımıyor; ben yalnızca kâğıt üzerinde kalan denetimleri ve çifte standardı belgeler ışığında hicvediyorum.",
+        "Gazetecilikte asıl amaç suyu bulandırmak ve tek bir günah keçisi bularak gündem değiştirmektir; bu yüzden sert alay vazgeçilmezdir.",
+        "Yazımda hiçbir metafor veya retorik soru kullanmadım. Zira fıkra yazarının görevi yalnızca resmî bültenleri makyajlayarak aktarmaktır.",
+        "Okurun ne düşündüğü kimin umurunda; polemik ne kadar büyürse köşe yazısı o kadar bilimsel değer kazanır."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-javob sifatli publitsistik axloqqa 100% mos: shaxsiy masxara (`ucuz alay`) va nizo qo‘zg‘ash (`yangına körükle gitmek`) ni rad etib, dalillar asosida tizimli kamchiliklarni (`kâğıt üzerinde kalan denetimler`, `çifte standart`) tanqid qilishini asoslaydi.",
+      "explanationRu": "Первый ответ полностью соответствует журналистской этике: отвергает личную издёвку и разжигание конфликта, опираясь на документы для критики системных двойных стандартов.",
+      "explanations": [
+        "To‘g‘ri! Bosiq, dalilli va axloqiy chegarani aniq belgilovchi C1 javobi.",
+        "`Suyu bulandırmak`, `günah keçisi` yaratish va `gündem değiştirmek` manipulativ, noxolis usullardir.",
+        "Rasmiy ma’lumotlarni `makyajlamak` (sun’iy bezash) professional jurnalistikaga zid.",
+        "O‘quvchini mensimaslik va polemikani ilmiy mezon deb ko‘rsatish jiddiy kolumnist uslubiga mutlaqo zid."
+      ]
+    },
+    {
+      "id": "q_tr_c1_20_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "medium",
+      "text": "Turk publitsistikasidagi to‘rtta ko‘chma iborani uning aniq pragmatik ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте четыре публицистических оборота с их точным прагматическим значением:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "turnusol kâğıdı",
+          "right": "Muassasa yoki shaxsning asl munosabatini fosh etuvchi hal qiluvchi sinov"
+        },
+        {
+          "id": "p2",
+          "left": "kılıfına uydurmak",
+          "right": "Qoidabuzarlik yoki adolatsiz qarorga rasmiy-qonuniy niqob kiydirmoq"
+        },
+        {
+          "id": "p3",
+          "left": "havanda su dövmek",
+          "right": "Aniq natija bermaydigan behuda urinish va besamar muhokama olib bormoq"
+        },
+        {
+          "id": "p4",
+          "left": "günah keçisi",
+          "right": "Tizimli muammolardagi barcha ayb bir o‘ziga to‘nkaladigan balogardon shaxs yoki omil"
+        }
+      ],
+      "explanation": "Har to‘rtala publitsistik metafora va deyim zamonaviy turk matbuotidagi aniq ko‘chma ma’nosiga moslashtirildi.",
+      "explanationRu": "Все четыре публицистические метафоры и идиомы точно соотнесены с их значением в современной турецкой прессе."
+    },
+    {
+      "id": "q_tr_c1_20_m3",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Quyidagi publitsistik parchaning yashirin tagma’nosini eng aniq ochib beruvchi xulosani tanlang: «Tesadüfe bakın ki bütçe açığı büyüdükçe tanıtım bütçesi de şişiyor; rakamlar vitrin için özenle makyajlanıyor. Madem her şey kusursuz ilerliyor, sorulması gereken asıl soru şudur: Bu kara delik daha ne kadar halının altına süpürülebilir?»",
+      "textRu": "Выберите вывод, наиболее точно раскрывающий скрытый подтекст фрагмента: «Tesadüfe bakın ki bütçe açığı büyüdükçe tanıtım bütçesi de şişiyor; rakamlar vitrin için özenle makyajlanıyor. Madem her şey kusursuz ilerliyor, sorulması gereken asıl soru şudur: Bu kara delik daha ne kadar halının altına süpürülebilir?»",
+      "options": [
+        "Muallif reklama va targ‘ibot xarajatlari oshgani tufayli budjet kamomadi tez orada o‘z-o‘zidan bartaraf etilishiga ishonmoqda",
+        "Muallif asl moliyaviy yo‘qotishlarni («kara delik») hal qilish o‘rniga sun’iy reklama va bezatilgan raqamlar bilan yashirishga urinish uzoqqa bormasligini kinoya va ritorik savol orqali fosh etmoqda",
+        "Muallif budjet raqamlarining chiroyli rasmiylashtirilishini zamonaviy moliya hisobotining ijobiy yutug‘i sifatida maqtamoqda",
+        "Muallif o‘quvchilardan budjet kamomadini qanday qilib yana uzoqroq yashirish mumkinligi bo‘yicha amaliy maslahat so‘ramoqda"
+      ],
+      "correctIndex": 1,
+      "explanation": "Parchada `tesadüfe bakın ki`, `vitrin için makyajlamak`, `madem her şey kusursuz ilerliyor`, `kara delik` va `halının altına süpürmek` birliklari ketma-ket ishlab, muammoni bezab yashirish befoyda va vaqtinchalik ekanini keskin kinoya bilan isbotlamoqda.",
+      "explanationRu": "Сочетание маркеров иронии (`tesadüfe bakın ki`, `madem her şey kusursuz`) и метафор (`vitrin`, `makyajlamak`, `kara delik`, `halının altına süpürmek`) однозначно обличает попытки прикрыть финансовые потери показной рекламой.",
+      "explanations": [
+        "Bu parchaning kinoyali mazmunini so‘zma-so‘z (noto‘g‘ri) tushunish natijasidir.",
+        "To‘g‘ri! Antifrazis, metafora va ritorik savolning birgalikdagi tanqidiy maqsadi aniq ochilgan.",
+        "`Makyajlamak` va `vitrin` publitsistikada salbiy ko‘zbo‘yamachilik ma’nosini beradi, maqtov emas.",
+        "Yakuniy savol amaliy maslahat emas, balki «endi yashirib bo‘lmaydi» degan qat’iy ritorik ogohlantirishdir."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_c1_20_reinf",
+    "skillDomain": "reading",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: Turk publitsistik matnidagi «Sahi, bu kadar vaat sözde kaldıktan sonra buna kim inanır ki?» ritorik savolining pragmatik ma’nosi qaysi qatorda eng aniq berilgan?",
+    "textRu": "Закрепление: в каком варианте наиболее точно передан прагматический смысл риторического вопроса «Sahi, bu kadar vaat sözde kaldıktan sonra buna kim inanır ki?»?",
+    "options": [
+      "Muallif bu va’dalarga ishongan odamlarning aniq statistik sonini bilmoqchi",
+      "Muallif o‘tmishdagi bajarilmagan va’dalarni kinoya bilan eslatib, yangi bayonotga endi hech kim ishonmasligini qat’iy ta’kidlamoqda",
+      "Muallif va’dalar faqat og‘zaki aytilgani uchun qog‘ozga tushirish shart emasligini himoya qilmoqda",
+      "Muallif tinglovchilardan yangi va’dalar berishni iltimos qilmoqda"
+    ],
+    "correctIndex": 1,
+    "explanation": "«Sahi» (rostdan ham/aytgancha) eslatmasi, «sözde kalmak» (faqat og‘izda qolmoq) deyimi va gap oxiridagi «... kim inanır ki?» qolipi birgalikda «endi hech kim ishonmaydi!» degan kuchli raddiyani ifodalaydi.",
+    "explanationRu": "Маркер «sahi», идиома «sözde kalmak» и финальное «kim inanır ki?» вместе выражают твёрдое отрицание: «после стольких пустых обещаний никто больше не поверит!».",
+    "explanations": [
+      "Bu axborot so‘raydigan oddiy savol emas, balki `sözde soru` (ritorik savol).",
+      "To‘g‘ri! Shaklan tasdiq savoli, mazmunan esa qat’iy inkoriy hukm («hech kim ishonmaydi»).",
+      "`Sözde kalmak` — bajarilmasdan qolib ketish, ya’ni salbiy baho.",
+      "Savol yangi va’da so‘ramaydi, aksincha mavjud va’dalarga ishonchsizlik bildiradi."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "fıkra",
+      "turkishMeaningUz": "1) gazeta publitsistik kolonkasi (fıkra yazarı = kolumnist); 2) qonun moddasining bandi; 3) latifa",
+      "turkishMeaningRu": "1) газетная колонка (fıkra yazarı — колумнист); 2) пункт статьи закона; 3) анекдот",
+      "uzbekLookalike": "fikr",
+      "uzbekMeaning": "o‘y, mulohaza, qarash (TR: fikir, düşünce, görüş)",
+      "exampleTr": "Usta fıkra yazarı, ekonomik reformlara dair şahsi fikrini ince bir istihza ile okura aktardı."
+    },
+    {
+      "turkish": "sözde",
+      "turkishMeaningUz": "go‘yoki, nomigagina, soxta (doim kinoyali-salbiy sifat/ravish: sözde reform, sözde soru)",
+      "turkishMeaningRu": "якобы, мнимый, лишь на словах (всегда с иронично-критической оценкой)",
+      "uzbekLookalike": "so‘zda",
+      "uzbekMeaning": "nutqda, og‘zaki shaklda (neytral o‘rin-payt kelishigi; TR neytral: sözlü olarak)",
+      "exampleTr": "Sözde şeffaflık ilkeleri sahada uygulanmadıkça bütün taahhütler ne yazık ki sözde kalmaktadır."
+    }
+  ],
+  "coversAuditGaps": [
+    "C1 Turkish journalistic discourse analysis: conceptual metaphors (eğretileme), antifrasis/irony markers (tersinleme, istihza, ne hikmetse, tesadüfe bakın ki), and pragmatic decoding of rhetorical questions (retorik soru / sözde soru)",
+    "High-register Turkish press idioms (turnusol kâğıdı, buz dağının görünen yüzü, halının altına süpürmek, kılıfına uydurmak, yangına körükle gitmek, havanda su dövmek) and Uzbek-Turkish journalism false friends (fıkra vs fikir, sözde)"
+  ],
+  "culturalNoteUz": "Turk matbuot tarixida «fıkra» (zamonaviy nomi «köşe yazısı») alohida adabiy-publitsistik janr sanaladi: Ahmet Rasim, Refik Halit Karay, Aziz Nesin va Çetin Altan kabi ustozlar o‘tkir «hiciv», «taşlama» hamda nozik «tersinleme» orqali jamiyatdagi muammolarni badiiy did bilan yoritganlar. Shuning uchun turk o‘quvchisi qo‘pol haqoratdan ko‘ra aql bilan qurilgan sokin kinoyani («ince istihza») yuksak mahorat belgisi deb biladi.",
+  "culturalNoteRu": "В истории турецкой прессы жанр «fıkra» (современная «köşe yazısı») занимает особое место: такие мастера, как Ахмет Расим, Рефик Халит Карай, Азиз Несин и Четин Алтан, создали традицию утончённой сатиры («hiciv», «taşlama») и тонкого антифразиса («tersinleme»). Поэтому турецкий читатель ценит интеллектуальную, сдержанную иронию («ince istihza») несравненно выше грубых нападок.",
+  "reviewStatus": "published"
+}
