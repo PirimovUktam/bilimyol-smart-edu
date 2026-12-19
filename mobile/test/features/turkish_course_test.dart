@@ -155,10 +155,13 @@ void main() {
     expect(pilotVocabTotal, 180);
     expect(pilotFcTotal, 64);
 
+    final a1TeachingNodes = turkishRoadmapNodes
+        .where((n) => n.id.startsWith('node_tr_a1_') && n.id != 'node_tr_a1_99')
+        .toList();
     final a1ExitNode = turkishRoadmapNodes.firstWhere(
       (n) => n.id == 'node_tr_a1_99',
     );
-    expect(a1ExitNode.prerequisites, ['node_tr_a1_14']);
+    expect(a1ExitNode.prerequisites, [a1TeachingNodes.last.id]);
 
     for (final remotePath in [
       '/lesson-media/turkish/audio_tr_a1_07.mp3',

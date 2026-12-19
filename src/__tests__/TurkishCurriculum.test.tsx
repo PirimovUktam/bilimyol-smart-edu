@@ -377,8 +377,12 @@ describe('BilimYo‘l Turkish Language Experience (CEFR A1–C2 + TYS B2–C1)',
     expect(totalPilotVocab).toBe(180);
     expect(totalPilotFlashcards).toBe(64);
 
+    const a1TeachingNodes = TURKISH_ROADMAP.filter(
+      (n) => n.cefrLevel === 'A1' && n.id !== 'node_tr_a1_99',
+    );
+    const lastA1TeachingNode = a1TeachingNodes[a1TeachingNodes.length - 1];
     const a1ExitNode = TURKISH_ROADMAP.find((n) => n.id === 'node_tr_a1_99');
-    expect(a1ExitNode?.prerequisites).toEqual(['node_tr_a1_14']);
+    expect(a1ExitNode?.prerequisites).toEqual([lastA1TeachingNode.id]);
     const a1_07Node = TURKISH_ROADMAP.find((n) => n.id === 'node_tr_a1_07');
     expect(a1_07Node?.prerequisites).toEqual(['node_tr_a1_06']);
   });
