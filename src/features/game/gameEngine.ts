@@ -57,7 +57,7 @@ type StorageLike = Pick<Storage, "getItem" | "setItem">;
 const STORAGE_KEY = "bilimyol.cosmic-runner.v1";
 const MAX_FRAME_MS = 80;
 const ITEM_REMOVE_AT = 1.08;
-const STAR_SCORE = 85;
+const STAR_SCORE = 5;
 const DODGE_SCORE = 60;
 const MAX_RECORD_VALUE = 1_000_000_000;
 
@@ -235,7 +235,7 @@ export function advanceRunner(
       if (item.kind === "star" && item.lane === state.lane) {
         stars += 1;
         combo += 1;
-        score += STAR_SCORE + Math.min(combo - 1, 8) * 12;
+        score += STAR_SCORE;
         event = "star";
         eventSource = "star";
         eventSequence += 1;

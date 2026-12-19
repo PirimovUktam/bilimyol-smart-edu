@@ -89,9 +89,15 @@ describe("cosmic runner game rules", () => {
     const result = advanceRunner(withItem("star", { knowledgeMask: 1 }), 40);
     expect(result.stars).toBe(1);
     expect(result.combo).toBe(1);
-    expect(result.score).toBeGreaterThan(85);
+    expect(result.score).toBeCloseTo(5.8, 5);
     expect(result.event).toBe("star");
     expect(result.items).toHaveLength(0);
+  });
+
+  it("keeps every star at five points even when a combo is active", () => {
+    const result = advanceRunner(withItem("star", { knowledgeMask: 1, combo: 4, score: 10 }), 40);
+    expect(result.combo).toBe(5);
+    expect(result.score).toBeCloseTo(15.8, 5);
   });
 
   it("opens the star fact when the first light crystal is collected", () => {
