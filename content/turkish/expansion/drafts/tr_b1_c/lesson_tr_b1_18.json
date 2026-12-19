@@ -1,0 +1,1137 @@
+{
+  "id": "lesson_tr_b1_18",
+  "skillId": "skill_tr_listening",
+  "skillDomain": "listening",
+  "cefrLevel": "B1",
+  "estimatedMinutes": 25,
+  "episodeTitle": "18-qism · Klinikada zarurat, qoida va mantiqiy taxmin (-malıydı, -mak zorunda, -mış olmalı)",
+  "title": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+  "titleRu": "Модальная система долженствования и предположения (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+  "summary": "O‘tmishda bajarilmagan zarurat (-malıydı/-meliydi), tashqi majburiyat (-mak zorunda / mecbur kalmak), amaliy talab (-ması gerekiyor / -maya gerek yok) va kuchli mantiqiy taxmin (-mış olmalı / belli ki / muhtemelen) hamda klinika va idora qoidalari leksikasi.",
+  "summaryRu": "Невыполненная необходимость в прошлом (-malıydı/-meliydi), внешняя обязанность (-mak zorunda / mecbur kalmak), практическая необходимость (-ması gerekiyor / -maya gerek yok), уверенное логическое предположение (-mış olmalı / belli ki / muhtemelen) и лексика правил клиники и учреждений.",
+  "canDoUz": "Klinika, universitet yoki ishxonadagi suhbatlarda bajarilmagan vazifa, qat’iy qoida, keraksiz harakat va mantiqiy taxmin o‘rtasidagi nozik ma’no farqlarini (-malıydı, -mak zorunda, -ması gerekiyor, -maya gerek yok, -mış olmalı) tinglab aniq ajrata olaman hamda o‘z nutqimda xatosiz qo‘llay olaman.",
+  "canDoRu": "Могу на слух и в речи точно различать оттенки невыполненной необходимости, строгого обязательства, отсутствия необходимости и логического предположения (-malıydı, -mak zorunda, -ması gerekiyor, -maya gerek yok, -mış olmalı) в ситуациях в клинике, университете и на работе.",
+  "sceneVisualId": "scene_hospital_clinic",
+  "sceneVisualAltUz": "Zamonaviy shahar poliklinikasi qabulxonasida shifokor, bosh hamshira, koordinator va klinika mudirining tahlil qoidalari hamda bemor qabuli yuzasidan muhokamasi.",
+  "sceneVisualAltRu": "Обсуждение правил сдачи анализов и приёма пациентов врачом, старшим медбратом, координатором и руководителем в приёмной современной городской клиники.",
+  "hookUz": "O‘zbek tilida bitta «kerak» so‘zi bilan ham majburiyatni, ham maslahatni, ham taxminni aytamiz. Turk tilida esa ular qat’iy ajraladi: «Saat dokuzda gelmeliydi» (kelishi kerak edi — lekin kelmadi), «Kimlik göstermek zorundayız» (qoida majburiyati), «Tekrar form doldurmanıza gerek yok» (hojat yo‘q) va «Trafikte kalmış olmalı» (tirbandlikda qolgan bo‘lishi kerak — mantiqiy taxmin)! Ushbu darsda klinika dialogi orqali barcha modal qoliplarni aniq farqlashni o‘rganamiz.",
+  "hookRu": "В турецком языке оттенки долженствования и предположения чётко разграничены: «gelmeliydi» (должен был прийти, но не пришёл), «göstermek zorundayız» (внешнее правило), «doldurmanıza gerek yok» (нет необходимости) и «kalmış olmalı» (должно быть, застрял). В этом уроке на примере живого диалога в клинике мы освоим всю модальную систему B1.",
+  "dialogueAudioId": "audio_tr_b1_18",
+  "dialogueLines": [
+    {
+      "speaker": "Doktor Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Günaydın Mert! Saat dokuzdaki hastamız Kerim Bey hâlâ muayene odasına gelmedi, acaba bir aksilik mi oldu?",
+      "uz": "Xayrli tong, Mert! Soat to‘qqizdagi bemorimiz Kerim bey hali ko‘rik xonasiga kelmadi, biror muammo bo‘ldimikan?",
+      "ru": "Доброе утро, Мерт! Наш пациент на девять часов, господин Керим, до сих пор не зашёл в кабинет — неужели что-то случилось?"
+    },
+    {
+      "speaker": "Mert",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Günaydın hocam. Belli ki köprüde kaza var, yoğun trafikte kalmış olmalı çünkü on dakika önce arayıp biraz gecikeceğini bildirdi.",
+      "uz": "Xayrli tong, ustoz. Ko‘rinib turibdiki, ko‘prikda avariya bo‘lgan, kuchli tirbandlikda qolgan bo‘lishi kerak, chunki o‘n daqiqa oldin qo‘ng‘iroq qilib biroz kechikishini aytdi.",
+      "ru": "Доброе утро, доктор. Очевидно, на мосту авария — он, должно быть, застрял в сильной пробке, потому что десять минут назад позвонил и предупредил о небольшой задержке."
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Hocam, dosyasına bakarken önemli bir ayrıntı fark ettim: Kerim Bey kan tahlilinden önce on iki saat aç kalmalıydı ama telefonda sabah hafif bir kahvaltı yaptığını söyledi.",
+      "uz": "Ustoz, uning hujjatiga qarayotib muhim tafsilotni payqadim: Kerim bey qon tahlilidan oldin o‘n ikki soat och qolishi kerak edi, ammo telefonda ertalab yengil nonushta qilganini aytdi.",
+      "ru": "Доктор, просматривая его карту, я заметила важную деталь: господин Керим должен был воздержаться от еды двенадцать часов до анализа крови, но по телефону сказал, что утром слегка позавтракал."
+    },
+    {
+      "speaker": "Doktor Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Öyle mi? Anlaşıldığı kadarıyla dün gönderdiğimiz uyarı mesajını okumamış olmalı. O zaman laboratuvar testini yarın sabaha ertelemek zorundayız.",
+      "uz": "Shundaymi? Tushunilishicha, kecha yuborgan ogohlantirish xabarimizni o‘qimagan bo‘lishi kerak. Unda laboratoriya tahlilini ertaga ertalabga ko‘chirishga majburmiz.",
+      "ru": "Вот как? Судя по всему, он, должно быть, не прочитал предупреждающее сообщение, которое мы отправили вчера. Тогда нам придётся перенести лабораторный анализ на завтрашнее утро."
+    },
+    {
+      "speaker": "Hakan Bey",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Arkadaşlar, haklısınız ancak sadece kısa mesaj atmak yerine randevudan bir gün önce hastaları telefonla da bilgilendirmeliydik. Böylece hem hasta hem klinik zaman kaybetmezdi.",
+      "uz": "Do‘stlar, haqsiz; biroq faqat qisqa xabar yuborish o‘rniga qabuldan bir kun oldin bemorlarni telefon orqali ham xabardor qilishimiz kerak edi. Shunda ham bemor, ham klinika vaqt yo‘qotmas edi.",
+      "ru": "Коллеги, вы правы; однако вместо одного лишь SMS нам следовало ещё и обзвонить пациентов за день до приёма. Тогда ни пациент, ни клиника не потеряли бы время."
+    },
+    {
+      "speaker": "Mert",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Kesinlikle haklısınız Hakan Bey. Peki Kerim Bey bugün geldiğinde kayıt formunu yeniden doldurması gerekiyor mu?",
+      "uz": "Mutlaqo haqsiz, Hakan bey. Xo‘sh, Kerim bey bugun kelganida qayd varaqasini qaytadan to‘ldirishi kerakmi?",
+      "ru": "Вы абсолютно правы, господин Хакан. А когда господин Керим сегодня придёт, ему нужно будет заново заполнять регистрационную анкету?"
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Hayır, tüm bilgileri geçen hafta dijital sisteme kaydedildiği için tekrar form doldurmasına gerek yok; yalnızca danışmada kimliğini göstermesi gerekiyor.",
+      "uz": "Yo‘q, barcha ma’lumotlari o‘tgan hafta raqamli tizimga kiritilgani uchun qaytadan anketani to‘ldirishiga hojat yo‘q; faqat qabulxonada shaxsini tasdiqlovchi hujjatini ko‘rsatishi kerak.",
+      "ru": "Нет, поскольку все его данные были внесены в цифровую систему на прошлой неделе, заново заполнять анкету нет необходимости; ему нужно лишь предъявить удостоверение на стойке."
+    },
+    {
+      "speaker": "Hakan Bey",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Yeni sağlık yönetmeliğine göre kimlik doğrulaması herkes için kesin bir zorunluluk; hiçbir personel bu kuralı ihlal etmemeli.",
+      "uz": "Yangi tibbiyot nizomiga ko‘ra shaxsni tasdiqlash hamma uchun qat’iy majburiylik; hech bir xodim bu qoidani buzmasligi kerak.",
+      "ru": "Согласно новому медицинскому регламенту, проверка удостоверения личности — строгое обязательное требование для всех; ни один сотрудник не должен нарушать это правило."
+    },
+    {
+      "speaker": "Doktor Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Elbette. Kerim Bey muhtemelen beş dakika içinde burada olur; önce tansiyonunu ölçüp genel muayenesini yapalım, kan tahlilini ise yarın sabah aç karnına alırız.",
+      "uz": "Albatta. Kerim bey ehtimol besh daqiqa ichida shu yerda bo‘ladi; avval qon bosimini o‘lchab umumiy ko‘rikni o‘tkazaylik, qon tahlilini esa ertaga ertalab och qoringa olamiz.",
+      "ru": "Разумеется. Господин Керим, вероятно, будет здесь через пять минут; сначала измерим ему давление и проведём общий осмотр, а анализ крови возьмём завтра утром натощак."
+    },
+    {
+      "speaker": "Mert",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Harika bir plan hocam. Bundan sonra tahlil öncesi hazırlık aramalarından sorumlu bir çalışma arkadaşımızı görevlendirmemiz lazım; böylece er ya da geç bu tür aksaklıklar tamamen ortadan kalkar.",
+      "uz": "Ajoyib reja, ustoz. Bundan buyon tahlildan oldingi tayyorgarlik qo‘ng‘iroqlari uchun mas’ul bir hamkasbimizni tayinlashimiz lozim; shunda ertami-kechmi bunday uzilishlar butunlay yo‘qoladi.",
+      "ru": "Отличный план, доктор. Впредь нам надо назначить ответственного сотрудника для предварительных звонков перед анализами; так рано или поздно подобные накладки полностью исчезнут."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_b1_18_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Klinikadagi suhbatga ko‘ra Kerim beyning qon tahlili nima uchun ertaga qoldirildi va bugun u qaysi ishni qilishi shart emas?",
+    "textRu": "Почему анализ крови господина Керима перенесли на завтра и чего ему сегодня не нужно делать согласно диалогу в клинике?",
+    "options": [
+      "Shaxsiy hujjatini unutgani uchun qoldirildi; bugun umumiy ko‘rikdan o‘tishiga hojat yo‘q",
+      "Tahlildan oldin 12 soat och qolishi kerak edi, ammo nonushta qilib qo‘ygani uchun qoldirildi; bugun qayd anketasini qaytadan to‘ldirishiga hojat yo‘q",
+      "Klinika laboratoriyasi ta’mirda bo‘lgani uchun qoldirildi; qabulxonada hujjat ko‘rsatishiga hojat yo‘q",
+      "Kecha ogohlantirish xabarini o‘qib o‘zi bekor qilgani uchun qoldirildi; bugun qon bosimini o‘lchatishiga hojat yo‘q"
+    ],
+    "correctIndex": 1,
+    "explanation": "Defne «on iki saat aç kalmalıydı ama sabah hafif bir kahvaltı yaptığını söyledi» deydi; shuningdek ma’lumotlari tizimda borligi uchun «tekrar form doldurmasına gerek yok» deb tushuntiradi.",
+    "explanationRu": "Дефне сообщает, что пациент должен был не есть 12 часов, но позавтракал, поэтому анализ перенесли на завтра; а анкету повторно заполнять не нужно («tekrar form doldurmasına gerek yok»), так как данные уже в системе.",
+    "explanations": [
+      "Hujjatini unutgani haqida aytilmagan, aksincha doktor bugun umumiy ko‘rik va qon bosimi o‘lchashini rejalashtirgan.",
+      "To‘g‘ri! Bajarilmagan shart («on iki saat aç kalmalıydı») va keraksiz amal («tekrar form doldurmasına gerek yok») dialogda aniq bayon qilingan.",
+      "Laboratoriya ta’mirda emas, hujjat ko‘rsatish esa yangi nizom bo‘yicha qat’iy majburiyatdir.",
+      "Kerim bey qabulni bekor qilmagan, aksincha besh daqiqada yetib kelishi kutilmoqda."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Zarurat va taxmin xaritasi",
+      "badgeRu": "Карта долженствования и предположения",
+      "title": "Bitta o‘zbekcha «kerak» → 5 ta aniq turkcha modal qolip!",
+      "titleRu": "Пять точных модальных конструкций турецкого языка",
+      "turkishText": "-malıydı · -mak zorunda · -ması gerekiyor · -maya gerek yok · -mış olmalı",
+      "pronunciation": "bajarilmagan zarurat · tashqi majburiyat · amaliy talab · hojat yo‘qligi · mantiqiy taxmin",
+      "uzExplanation": "Turk tilida modal ma’nolar aniq chegaralangan: «-malıydı» — o‘tmishda bajarilishi lozim bo‘lib, bajarilmay qolgan ish; «-mak zorunda» — qonun yoki vaziyat majburiyati; «-ması gerekiyor» — amaliy zarurat; «-maya gerek yok» — hojat yo‘qligi; «-mış olmalı» — dalilga asoslangan kuchli taxmin!",
+      "ruExplanation": "В турецком модальные оттенки строго разграничены: «-malıydı» — невыполненная необходимость в прошлом; «-mak zorunda» — внешняя обязанность; «-ması gerekiyor» — практическая нужда; «-maya gerek yok» — отсутствие необходимости; «-mış olmalı» — уверенное логическое предположение."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Zarurat darajalari",
+      "badgeRu": "Степени необходимости",
+      "title": "-malıydı, -mak zorunda va -ması gerekiyor qanday tuziladi?",
+      "titleRu": "Как строятся -malıydı, -mak zorunda и -ması gerekiyor?",
+      "turkishText": "Dün haber vermeliydik. | Kimlik göstermek zorundayız. | Formu yenilemen gerekiyor. | Çıktı almana gerek yok.",
+      "pronunciation": "Fe’l+-malıydı · Fe’l+-mak zorunda+shaxs · Fe’l+-ma+egalik + gerekiyor · Fe’l+-ma+egalik+-a gerek yok",
+      "uzExplanation": "E’tibor bering: «-mak zorunda» da fe’l har doim «-mak/-mek» shaklida qoladi, shaxs qo‘shimchasi «zorunda» ga ulanadi («gitmek zorundayım»). «-ması gerekiyor» va «-maya gerek yok» da esa shaxs egalik qo‘shimchasi fe’ldagi «-ma/-me» ga qo‘shiladi («benim gitmem gerekiyor», «senin gelmene gerek yok»).",
+      "ruExplanation": "В конструкции «-mak zorunda» глагол всегда остаётся в инфинитиве, а личный аффикс крепится к «zorunda» («gitmek zorundayım»). В «-ması gerekiyor» и «-maya gerek yok» лицо выражается притяжательным аффиксом на отглагольном имени («benim gitmem gerekiyor», «gelmene gerek yok»)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Mantiqiy taxmin · Epistemik modallik",
+      "badgeRu": "Логическое предположение",
+      "title": "«-mış olmalı» va ehtimollik ravishlari",
+      "titleRu": "Конструкция «-mış olmalı» и наречия вероятности",
+      "turkishText": "Trafikte kalmış olmalı. | Belli ki mesajı okumamış. | Muhtemelen beş dakikaya gelir. | Büyük ihtimalle evde olmalı.",
+      "pronunciation": "Fe’l+-mış olmalı = ...gan bo‘lishi kerak · Ot/joy+olmalı = ...da bo‘lishi kerak",
+      "uzExplanation": "Qo‘lingizda biron dalil bo‘lib mantiqiy xulosa chiqarganingizda «-mış olmalı» ishlating: «Işıkları kapalı, komşular köye gitmiş olmalı» (Chiroqlari o‘chiq, qo‘shnilar qishloqqa ketgan bo‘lishi kerak). Taxmin darajasini «belli ki», «anlaşıldığı kadarıyla», «muhtemelen», «büyük ihtimalle», «kuşkusuz» so‘zlari bilan boyiting.",
+      "ruExplanation": "Для уверенного логического вывода по признакам используется «-mış olmalı»: «Işıkları kapalı, köye gitmiş olmalı» (Свет выключен, должно быть, они уехали в деревню). Степень уверенности уточняют вводные «belli ki», «anlaşıldığı kadarıyla», «muhtemelen», «büyük ihtimalle», «kuşkusuz»."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Qoida, burch va ishonch leksikasi",
+      "badgeRu": "Лексика правил, обязанностей и уверенности",
+      "title": "Idora va klinika tartibi atamalari",
+      "titleRu": "Термины регламента, обязанностей и оценки вероятности",
+      "turkishText": "yönetmelik · zorunluluk · mecburiyet · yükümlülük · şart koşmak · ihlal etmek · uyarı · tereddüt · er ya da geç",
+      "pronunciation": "[yö-net-me-LİK · zo-run-lu-LUK · mec-bu-ri-YET · yü-küm-lü-LÜK · ih-LAL et-mek · te-red-DÜT]",
+      "uzExplanation": "«yönetmelik» — rasmiy nizom; «yükümlülük» — zimma/majburiyat; «şart koşmak» — qat’iy talab qo‘ymoq; «ihlal etmek» — qoida yoki huquqni buzmoq; «tereddüt» — ikkilanish; «er ya da geç» — ertami-kechmi, baribir bir kun.",
+      "ruExplanation": "«yönetmelik» — регламент, «yükümlülük» — обязательство, «şart koşmak» — ставить условием, «ihlal etmek» — нарушать правило/закон, «tereddüt» — колебание, «er ya da geç» — рано или поздно."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe",
+      "badgeRu": "Узбекский ↔ Турецкий",
+      "title": "Taqiq (-mamalı) ≠ hojat yo‘qligi (-maya gerek yok)!",
+      "titleRu": "Запрет (-mamalı) ≠ отсутствие необходимости (-maya gerek yok)!",
+      "turkishText": "Bu kuralı ihlal etmemelisin. (Yasak!)  |  Formu tekrar doldurmana gerek yok. (Zorunlu değil!)",
+      "pronunciation": "-mamalı = qilmaslik shart (taqiq) · -maya gerek yok / -mak zorunda değilsin = qilmasa ham bo‘ladi",
+      "uzExplanation": "O‘zbek tilida «kelmasliging kerak» va «kelishingga hojat yo‘q» ba’zan yaqin eshitiladi, lekin turk tilida farqi katta! «Buraya park etmemelisin» — taqiq (mumkin emas); «Yarın erkenden gelmene gerek yok / gelmek zorunda değilsin» — ixtiyoriy, hojat yo‘q. Shuningdek «*gitmem zorundayım» emas, har doim «gitmek zorundayım» deng!",
+      "ruExplanation": "В турецком строго различаются запрет («park etmemelisin» — нельзя парковаться) и отсутствие необходимости («gelmene gerek yok / gelmek zorunda değilsin» — приходить не обязательно). И помните: правильно «gitmek zorundayım», а не «*gitmem zorundayım».",
+      "wrongUzbekTransfer": "Ben yarın erken gelmem zorundayım ama formu doldurmamalıyım çünkü sistemde var. (❌)",
+      "naturalTurkish": "Ben yarın erken gelmek zorundayım ama formu tekrar doldurmama gerek yok çünkü sistemde var."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Qoida va burch!",
+      "badgeRu": "Ложный друг · Правила и обязанности!",
+      "title": "ceza (jarima ham!) · ödev ≠ odob!",
+      "titleRu": "ceza — это также штраф, а ödev — задание/долг, НЕ воспитанность!",
+      "turkishText": "gecikme cezası · trafik cezası  |  yazma ödevi · vatandaşlık ödevi",
+      "pronunciation": "[ce-ZA = jarima / jazo · ö-DEV = uy vazifasi / burch · gör-GÜ = odob]",
+      "uzExplanation": "O‘zbek tilida «jazo» ko‘pincha faqat og‘ir jazoga ishlatiladi, jarima esa alohida so‘z. Turk tilida «ceza» oddiy moliyaviy jarimani ham bildiradi: «trafik cezası», «kütüphane gecikme cezası»! Yana bir tuzoq: «ödev» so‘zini o‘zbekcha «odob» (TR: görgü / terbiye) bilan aralashtirmang — «ödev» uy vazifasi yoki burch demakdir.",
+      "ruExplanation": "Слово «ceza» в турецком обозначает не только наказание, но и обычный административный штраф («trafik cezası», «gecikme cezası»). А слово «ödev» означает домашнее задание или долг, и его нельзя путать с узбекским «odob» (вежливость — «görgü / terbiye»).",
+      "wrongUzbekTransfer": "Öğretmen öğrencilerden iyi ödev bekliyor; ayrıca kitabı geç iade ettiğim için büyük bir ştraf ödedim. (❌)",
+      "naturalTurkish": "Öğretmen öğrencilerden iyi görgü bekliyor; ayrıca kitabı geç iade ettiğim için küçük bir gecikme cezası ödemek zorunda kaldım."
+    }
+  ],
+  "grammarLab": {
+    "title": "Bajarilmagan zarurat zanjiri: bildir → bildirmeli → bildirmeliydi → bildirmeliydik",
+    "titleRu": "Цепочка невыполненной необходимости: bildir → bildirmeli → bildirmeliydi → bildirmeliydik",
+    "root": "bildir",
+    "rootMeaningUz": "xabar bermoq, ma’lum qilmoq",
+    "rootMeaningRu": "сообщать, уведомлять",
+    "harmonyType": "2-way",
+    "chain": [
+      {
+        "suffix": "-meli",
+        "surfaceForm": "bildirmeli",
+        "triggerVowel": "i (ince)",
+        "ruleNoteUz": "Fe’l negizining oxirgi unlisi ingichka «i» bo‘lgani uchun zarurat mayli «-meli» shaklida ulanadi.",
+        "ruleNoteRu": "Поскольку последняя гласная основы мягкая «i», аффикс долженствования принимает форму «-meli».",
+        "meaningUz": "xabar berishi kerak",
+        "meaningRu": "должен сообщить"
+      },
+      {
+        "suffix": "-(y)di",
+        "surfaceForm": "bildirmeliydi",
+        "triggerVowel": "i (ince) + y birlashtiruvchi",
+        "ruleNoteUz": "Unli bilan tugagan «-meli» ga hikoya zamoni «-(y)di» ulanib o‘tmishda bajarilmagan zarurat yoki ta’na ma’nosini beradi.",
+        "ruleNoteRu": "К «-meli» через соединительную «y» добавляется прошедшее «-di», образуя значение «должен был сделать (но не сделал)».",
+        "meaningUz": "xabar berishi kerak edi",
+        "meaningRu": "должен был сообщить"
+      },
+      {
+        "suffix": "-k",
+        "surfaceForm": "bildirmeliydik",
+        "triggerVowel": "i (ince)",
+        "ruleNoteUz": "«-di» hikoya shaklidan keyin 1-shaxs ko‘plik («biz») qo‘shimchasi qisqa «-k» bo‘lib keladi.",
+        "ruleNoteRu": "После прошедшего «-di» аффикс 1-го лица мн. ч. («мы») всегда имеет краткую форму «-k».",
+        "meaningUz": "xabar berishimiz kerak edi (lekin bermadik)",
+        "meaningRu": "мы должны были сообщить (но не сообщили)"
+      }
+    ],
+    "challengePromptUz": "«Ular tahlildan oldin ogohlantirish xabarini o‘qishlari kerak edi» (bajarilmagan zarurat) gapida «oku» fe’lining to‘g‘ri shakli qaysi?",
+    "challengePromptRu": "Выберите верную форму глагола «oku» для фразы «Они должны были прочитать предупреждение до анализа»:",
+    "challengeStem": "Onlar tahlilden önce uyarı mesajını ___ (oku + -malı + -(y)dı + -lar)",
+    "challengeOptions": [
+      "okumeliydiler",
+      "okumalıydılar",
+      "okumalılar idi",
+      "okumalıymışlar"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "«oku» qalin unli bilan tugaydi → «-malı» + «-ydı» + «-lar» = «okumalıydılar» (o‘qishlari kerak edi, lekin o‘qishmadi).",
+    "explanationRu": "Основа «oku» с твёрдой гласной требует твёрдого ряда аффиксов: «oku + -malı + -ydı + -lar» = «okumalıydılar»."
+  },
+  "speaking": {
+    "scenario": "Klinika qabulxonasida qoidalar, kechikish sababi va keyingi qadam haqida tabiiy gapirish",
+    "scenarioRu": "Естественное общение в регистратуре клиники о правилах, причине задержки и дальнейших действиях",
+    "targetPhrase": "Uyarı mesajını önceden kontrol etmeliydim; yarın sabah aç karnına yeniden gelmek zorundayım ama neyse ki formu tekrar doldurmama gerek yokmuş.",
+    "pronunciationGuide": "[u-ya-RI me-sa-jı-NI ön-ce-DEN kon-TROL et-me-LİY-dim · YA-rın sa-BAH aç kar-nı-NA ye-ni-DEN gel-MEK zo-run-DA-yım A-ma NEY-se ki for-MU TEK-rar dol-dur-ma-MA ge-REK YOK-muş]",
+    "meaningUz": "Ogohlantirish xabarini oldindan tekshirishim kerak edi; ertaga ertalab och qoringa yana kelishga majburman, lekin xayriyatki anketani qaytadan to‘ldirishimga hojat yo‘q ekan.",
+    "meaningRu": "Мне следовало заранее проверить предупреждающее сообщение; придётся снова прийти завтра утром натощак, но, к счастью, анкету заново заполнять не нужно.",
+    "roleplayPromptTr": "Hoş geldiniz! Randevu saatiniz biraz geçti, trafik yoğun olmalı. Tahlilden önce yemek yediniz mi ve yanınızda kimliğiniz var mı?",
+    "roleplayPromptUz": "Xush kelibsiz! Qabul vaqtingiz biroz o‘tib ketdi, tirbandlik kuchli bo‘lsa kerak. Tahlildan oldin ovqat yedingizmi va yoningizda shaxsni tasdiqlovchi hujjatingiz bormi?",
+    "roleplayPromptRu": "Добро пожаловать! Время вашего приёма немного прошло, должно быть, сильные пробки. Вы ели перед анализом и взяли ли с собой удостоверение личности?",
+    "modelReplies": [
+      "Kusura bakmayın, gerçekten de köprüde kaza olmuş olmalı, trafik hiç ilerlemedi. Ne yazık ki uyarı mesajını okumadan hafif bir kahvaltı yaptım, daha dikkatli olmalıydım. Kimliğim yanımda; tahlili yarın sabaha ertelemem gerekiyorsa yeni saat alabilir miyim?",
+      "Özür dilerim, evden daha erken çıkmalıydım ama otobüs gecikti. Tahlil kurallarını bildiğim için hiçbir şey yemedim ve kimliğimi de yanıma aldım. Bilgilerim sistemde kayıtlı olduğuna göre tekrar form doldurmama gerek yoktur sanırım, değil mi?"
+    ],
+    "tipsUz": [
+      "«-malıydım / -meliydim» shakllarida urg‘u «-dım/-dim» dan oldingi «-lıy-/-liy-» bo‘g‘iniga tushadi va «-ydı-» silliq qo‘shib o‘qiladi: [et-me-LİY-dim], [çık-ma-LIY-dım].",
+      "Sabab va uzr aytganda «kusura bakmayın», «belli ki», «olmuş olmalı» va «gerek yok» qoliplarini bog‘lab gapirish nutqingizni B1 darajasida tabiiy qiladi."
+    ],
+    "tipsRu": [
+      "В формах «-malıydım / -meliydim» произносите связку «-ydı-» слитно и плавно: [эт-ме-ЛИЙ-дим], [чык-ма-ЛЫЙ-дым].",
+      "Сочетание вежливых формул «kusura bakmayın» с модальными оборотами «olmalı», «-malıydım» и «gerek yok» делает речь на уровне B1 живой и естественной."
+    ]
+  },
+  "reading": {
+    "title": "Klinika va jamoat muassasalarida qoidalar, majburiyatlar va tushunmovchiliklarni kamaytirish",
+    "titleRu": "Правила, обязанности и снижение недоразумений в клиниках и общественных учреждениях",
+    "passageTr": "Büyük şehirlerdeki hastaneler, üniversiteler ve resmî kurumlar her gün binlerce kişiye hizmet veriyor. Bu yoğun akışın sorunsuz ilerlemesi için herkesin uyması gereken açık kurallar ve güncel bir yönetmelik bulunuyor. Örneğin yeni sağlık düzenlemelerine göre randevusuna gelen her hastanın danışmada kimlik doğrulaması yaptırması kesin bir zorunluluktur. Personel de bu kuralı hiçbir durumda ihlal etmemeli; aksi hâlde hem veri güvenliği tehlikeye girer hem de kurum ciddi bir uyarı ya da ceza ile karşılaşmak zorunda kalır.\n\nNe var ki günlük hayatta pek çok gecikme kasıtlı bir kural ihlalinden değil, eksik bilgilendirmeden kaynaklanıyor. Bir hasta kan tahlili için sabah kliniğe geldiğinde aç olması gerektiğini kapıda öğrenebiliyor. Oysa randevu onay mesajı daha açık yazılmalıydı ve sistem hastaya bir gün önce kısa bir hatırlatma göndermeliydi. Öte yandan randevusuna zamanında yetişemeyen bir ziyaretçi hâlâ telefonunu açmıyorsa danışmadaki görevli hemen olumsuz bir yargıya varmak yerine sakin bir mantık yürütür: Anlaşıldığı kadarıyla yol çalışması yüzünden trafikte kalmış olmalı ya da telefonunun şarjı bitmiş olmalı. Büyük ihtimalle birkaç dakika içinde ulaşacaktır.\n\nDijitalleşen hizmetler ise gereksiz bürokrasiyi belirgin biçimde azaltıyor. Hastanın temel kayıt bilgileri daha önce sisteme işlendiyse her gelişte aynı belgeleri kâğıda döküp tekrar form doldurmasına artık gerek yok. Kurumun görevi, hangi adımların gerçekten zorunlu olduğunu ve hangi belgelerin yeniden getirilmesine gerek olmadığını açıkça duyurmaktır. Kuşkusuz hem kurumlar hem de vatandaşlar kendi yükümlülüklerini tereddüt etmeden yerine getirdiğinde bekleme süreleri kısalır ve hizmet kalitesi er ya da geç herkesin memnun kalacağı bir düzeye ulaşır.",
+    "question": {
+      "id": "q_tr_b1_18_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Maqolaning birinchi xatboshisiga ko‘ra xodimlar shaxsni tasdiqlash qoidasini buzsa qanday ikki oqibat yuzaga kelishi mumkin?",
+      "textRu": "К каким двум последствиям может привести нарушение правила проверки личности сотрудниками согласно первому абзацу?",
+      "options": [
+        "Bemorlar boshqa klinikaga ko‘chiriladi va raqamli tizim butunlay o‘chiriladi",
+        "Ma’lumotlar xavfsizligi xavf ostida qoladi va muassasa jiddiy ogohlantirish yoki jarimaga duch kelishga majbur bo‘ladi",
+        "Barcha bemorlar har safar qog‘oz anketani qayta to‘ldirishi shart bo‘ladi",
+        "Shifokorlar qon tahlillarini bekor qilib faqat telefon orqali maslahat beradi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Birinchi xatboshida «aksi hâlde hem veri güvenliği tehlikeye girer hem de kurum ciddi bir uyarı ya da ceza ile karşılaşmak zorunda kalır» deb aniq yozilgan.",
+      "explanationRu": "В первом абзаце прямо указано: иначе под угрозой окажется безопасность данных («veri güvenliği tehlikeye girer»), а учреждение столкнётся с предупреждением или штрафом («uyarı ya da ceza»).",
+      "explanations": [
+        "Raqamli tizim o‘chirilishi haqida matnda hech narsa deyilmagan.",
+        "To‘g‘ri! «veri güvenliği tehlikeye girer» va «ciddi bir uyarı ya da ceza ile karşılaşmak zorunda kalır» aynan shu ikki oqibatdir.",
+        "Qog‘oz anketaga hojat yo‘qligi uchinchi xatboshida raqamlashtirish foydasi sifatida berilgan.",
+        "Telefon orqali maslahatga o‘tish haqida gap yo‘q."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_b1_18_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Ikkinchi xatboshida muallif qabulxonadagi xodim kechikayotgan va telefonini ko‘tarmayotgan tashrif buyuruvchi haqida qanday munosabatda bo‘lishini ta’kidlaydi?",
+        "textRu": "Как, по словам автора во втором абзаце, реагирует сотрудник стойки, если опаздывающий посетитель не отвечает на звонок?",
+        "options": [
+          "Darhol qabulni bekor qilib bemorga jarima yozadi",
+          "Darhol salbiy xulosa chiqarmasdan sokin mantiq yuritib, tirbandlikda qolgan yoki telefoni o‘chgan bo‘lishi kerak deb taxmin qiladi",
+          "Bemor ataylab qoidani buzgan deb rahbariyatga shikoyat qiladi",
+          "Bemor kelmagani uchun tizimdagi eski ma’lumotlarini o‘chirib tashlaydi"
+        ],
+        "correctIndex": 1,
+        "explanation": "Matnda «hemen olumsuz bir yargıya varmak yerine sakin bir mantık yürütür: Anlaşıldığı kadarıyla yol çalışması yüzünden trafikte kalmış olmalı ya da telefonunun şarjı bitmiş olmalı» deyilgan.",
+        "explanationRu": "В тексте сказано, что сотрудник не спешит с негативными выводами, а рассуждает логически: посетитель, должно быть, попал в пробку или у него разрядился телефон.",
+        "explanations": [
+          "Jarima yozish yoki darhol bekor qilish tilga olinmagan.",
+          "To‘g‘ri! «sakin bir mantık yürütür» va «trafikte kalmış olmalı / şarjı bitmiş olmalı» mantiqiy taxmini aniq berilgan.",
+          "Muallif aksincha ko‘p kechikishlar «kasıtlı bir kural ihlalinden değil» ekanini ta’kidlaydi.",
+          "Ma’lumotlarni o‘chirish haqida hech narsa yozilmagan."
+        ]
+      },
+      {
+        "id": "q_tr_b1_18_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Uchinchi xatboshiga ko‘ra raqamlashtirilgan xizmatlarda muassasaning asosiy vazifasi («görevi») nimadan iborat?",
+        "textRu": "В чём, согласно третьему абзацу, заключается главная задача учреждения в условиях цифровизации услуг?",
+        "options": [
+          "Har bir tashrifda barcha eski hujjatlarni qog‘ozga chop etib imzolatish",
+          "Qaysi qadamlar rostdan ham majburiy ekanini va qaysi hujjatlarni qayta olib kelishga hojat yo‘qligini ochiq e’lon qilish",
+          "Barcha qoidalarni bekor qilib navbatsiz qabulga o‘tish",
+          "Faqat yosh bemorlargagina raqamli qayd xizmatini ko‘rsatish"
+        ],
+        "correctIndex": 1,
+        "explanation": "Matnda «Kurumun görevi, hangi adımların gerçekten zorunlu olduğunu ve hangi belgelerin yeniden getirilmesine gerek olmadığını açıkça duyurmaktır» deyilgan.",
+        "explanationRu": "В тексте прямо указано: задача учреждения — ясно сообщать, какие шаги действительно обязательны, а какие документы не нужно приносить повторно.",
+        "explanations": [
+          "Matnda aynan qog‘ozga chiqarish va qayta anketa to‘ldirishga hojat yo‘qligi aytilgan.",
+          "To‘g‘ri! Majburiy qadamlar («zorunlu») va hojati yo‘q hujjatlar («gerek olmadığını») haqida aniq xabardor qilish muassasaning vazifasi deb belgilangan.",
+          "Qoidalarni bekor qilish haqida gap yo‘q.",
+          "Yosh chegarasi matnda umuman tilga olinmagan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_b1_18_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "medium",
+      "text": "«Uning chiroqlari soat sakkizdan beri o‘chiq — allaqachon uyquga ketgan bo‘lishi kerak» gapida «uyu» fe’lini kuchli mantiqiy taxmin («-mış olmalı») shaklida yozing:",
+      "textRu": "Допишите глагол «uyu» в форме уверенного предположения («-mış olmalı») во фразе «Свет у него выключен с восьми часов — должно быть, он уже уснул»:",
+      "blankTemplate": "— Işıkları saat sekizden beri kapalı.\n— Çok yorgundu, çoktan ___.",
+      "acceptedAnswers": [
+        "uyumuş olmalı",
+        "Uyumuş olmalı",
+        "uyumuş olmalı."
+      ],
+      "explanation": "«uyu» fe’liga 4-yo‘nalishli unli uyg‘unligida «-muş» + «olmalı» qo‘shiladi: «uyumuş olmalı» (uxlab qolgan bo‘lishi kerak).",
+      "explanationRu": "К основе «uyu» по гармонии гласных добавляется «-muş» и «olmalı»: «uyumuş olmalı» (должно быть, уснул).",
+      "wrongFeedback": "«uyu» fe’liga «-muş» va undan keyin «olmalı» qo‘shing: uyumuş olmalı.",
+      "wrongFeedbackRu": "Присоедините к «uyu» аффикс «-muş» и слово «olmalı»: uyumuş olmalı."
+    },
+    "freePrompt": {
+      "id": "q_tr_b1_18_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 100,
+      "text": "Klinika, universitet yoki ishxonada qoida yoki tayyorgarlik bilan bog‘liq kichik bir noqulay vaziyat (masalan, hujjat unutish, kechikish yoki tahlil shartini bilmay qolish) haqida kamida 100 so‘zlik turkcha hikoya-tahlil yozing. Matningizda kamida bittadan «-malıydım / -malıydı», «-mak zorunda», «-ması gerekiyor», «-maya gerek yok» va «-mış olmalı» qoliplarini qo‘llang.",
+      "textRu": "Напишите на турецком связный рассказ-разбор (не менее 100 слов) о небольшой накладке с правилами или подготовкой в клинике, университете или офисе. Обязательно используйте конструкции «-malıydım / -malıydı», «-mak zorunda», «-ması gerekiyor», «-maya gerek yok» и «-mış olmalı».",
+      "contextSnippet": "Yordamchi reja: 1) Nima sodir bo‘ldi? (-mış olmalı / belli ki) · 2) Oldindan nima qilish kerak edi? (-malıydım) · 3) Qoida bo‘yicha nima qilishga majbur bo‘ldingiz va nimaga hojat qolmadi? (-mak zorunda, -ması gerekiyor, -maya gerek yok)",
+      "sampleResponse": "Geçen hafta yeni taşındığım şehirdeki bir sağlık merkezinde kan tahlili yaptırmak için sabah erkenden randevu almıştım. Ancak yola çıkarken acele ettiğim için kimlik kartımı çalışma masamda unutmuşum. Danışmadaki görevli yeni yönetmeliğe göre tüm hastaların kimlik doğrulaması yaptırmak zorunda olduğunu nazikçe hatırlattı. Belli ki akşam çantamı hazırlarken cüzdanımı kontrol etmeyi atlamış olmalıyım; evden çıkmadan önce tüm belgelerimi mutlaka gözden geçirmeliydim. Neyse ki dijital kimlik uygulamam telefonumda kayıtlıydı ama yine de resmî kural gereği tahlil kaydını ertesi güne ertelemek zorunda kaldım. Görevli bana yarın sabah sekizde aç karnına gelmem gerektiğini ancak ön kayıt bilgilerim sisteme işlendiği için yeniden form doldurmama gerek olmadığını söyledi. Bu küçük deneyimden sonra artık her resmî görüşmeden önce kuralları dikkatlice okuyor ve hiçbir detayı son dakikaya bırakmıyorum.",
+      "rubricCriteria": [
+        {
+          "id": "b1_18_w_c1",
+          "labelUz": "Kamida 100 ta tabiiy turkcha so‘z va mantiqiy izchil hikoya-tahlil tuzilishi mavjud",
+          "labelRu": "Минимум 100 естественных турецких слов и связная структура рассказа-разбора"
+        },
+        {
+          "id": "b1_18_w_c2",
+          "labelUz": "Zarurat modallari (-malıydım/-malıydı, -mak zorunda, -ması gerekiyor va -maya gerek yok) to‘g‘ri sintaksis bilan qo‘llangan",
+          "labelRu": "Корректно употреблены конструкции долженствования (-malıydım, -mak zorunda, -ması gerekiyor и -maya gerek yok)"
+        },
+        {
+          "id": "b1_18_w_c3",
+          "labelUz": "Kamida bitta mantiqiy taxmin (-mış olmalı / belli ki / muhtemelen) hamda dars leksikasi tabiiy kiritilgan",
+          "labelRu": "Органично включено минимум одно логическое предположение (-mış olmalı / belli ki / muhtemelen) и лексика урока"
+        }
+      ],
+      "explanation": "Namunaviy matn 115+ so‘zdan iborat bo‘lib, unda «yaptırmak zorunda», «atlamış olmalıyım», «gözden geçirmeliydim», «gelmem gerektiğini» va «form doldurmama gerek olmadığını» qoliplari uyg‘un qo‘llangan.",
+      "explanationRu": "В образце объёмом более 115 слов естественно объединены все пять модальных конструкций урока в живой ситуации в клинике."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_b1_18_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "O‘zbek talaba «Ertaga ertalab hujjatimni ko‘rsatishga majburman, lekin anketani qayta to‘ldirishimga hojat yo‘q» gapida «-mak zorunda» va «-maya gerek yok» qoliplarini noto‘g‘ri bog‘ladi. To‘g‘ri turkcha gapni tanlang:",
+      "textRu": "Ученик ошибся в оформлении конструкций «-mak zorunda» и «-maya gerek yok» в предложении «Завтра утром я обязан показать документ, но заново заполнять анкету мне не нужно». Выберите правильный вариант:",
+      "sentenceWithError": "Yarın sabah kimliğimi göstermem zorundayım ama formu tekrar doldurmamalıyım çünkü sistemde var.",
+      "options": [
+        "Yarın sabah kimliğimi göstermek zorundayım ama formu tekrar doldurmama gerek yok çünkü sistemde var.",
+        "Yarın sabah kimliğimi göstermek gerekiyor ama formu tekrar doldurmak zorundayım çünkü sistemde var.",
+        "Yarın sabah kimliğimi göstermem zorundayım ama formu tekrar doldurmaya gerek yoktur çünkü sistemde var.",
+        "Yarın sabah kimliğimi göstermeliydim ama formu tekrar doldurmak gerekmezdi çünkü sistemde var."
+      ],
+      "correctIndex": 0,
+      "explanation": "«-mak zorunda» da fe’l infinitivda qoladi («göstermek zorundayım», *göstermem zorundayım emas!), hojat yo‘qligi uchun esa taqiq (-mamalıyım) emas, «doldurmama gerek yok» qo‘llanadi.",
+      "explanationRu": "С «zorunda» глагол стоит в инфинитиве («göstermek zorundayım»), а отсутствие необходимости выражается через «doldurmama gerek yok», а не запретом «-mamalıyım».",
+      "explanations": [
+        "To‘g‘ri! «göstermek zorundayım» (tashqi majburiyat) va «doldurmama gerek yok» (hojat yo‘qligi) 100% grammatik to‘g‘ri.",
+        "Ikkinchi qismda «doldurmak zorundayım» deyish asl ma’noga teskari.",
+        "Birinchi qismda «göstermem zorundayım» xatosi saqlanib qolgan («göstermek zorundayım» bo‘lishi kerak).",
+        "«göstermeliydim» o‘tgan zamon ta’nasi bo‘lib, «yarın sabah» (ertaga ertalab) bilan mos kelmaydi."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_b1_18_001",
+      "lemma": "-malıydı / -meliydi",
+      "pos": "ifade",
+      "uz": "...ishi kerak edi (bajarilmagan zarurat yoki ta’na)",
+      "ru": "должен был сделать (невыполненная необходимость или упрёк)",
+      "exampleTr": "Uçuş saatini bir gün önceden kontrol etmeliydik, o zaman havalimanına erken gelirdik.",
+      "exampleUz": "Parvoz vaqtini bir kun oldin tekshirishimiz kerak edi, shunda aeroportga erta kelardik.",
+      "exampleRu": "Нам следовало проверить время вылета за день до поездки, тогда бы мы приехали в аэропорт заранее.",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_18_002",
+      "lemma": "-mak zorunda",
+      "pos": "ifade",
+      "uz": "...ishga majbur (tashqi majburiyat konstruksiyasi)",
+      "ru": "вынужден, обязан (внешняя необходимость)",
+      "exampleTr": "Havaalanındaki güvenlik kontrolünde tüm sıvı eşyaları ayrı bir poşete koymak zorundayız.",
+      "exampleUz": "Aeroportdagi xavfsizlik tekshiruvida barcha suyuq buyumlarni alohida paketga solishga majburmiz.",
+      "exampleRu": "На досмотре в аэропорту мы обязаны сложить все жидкости в отдельный пакет.",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_18_003",
+      "lemma": "-ması gerekiyor",
+      "pos": "ifade",
+      "uz": "...ishi kerak / lozim (zarurat konstruksiyasi)",
+      "ru": "нужно чтобы, требуется чтобы",
+      "exampleTr": "Yabancı öğrencilerin ikamet belgesini süresi dolmadan önce yenilemesi gerekiyor.",
+      "exampleUz": "Xorijlik talabalar yashash guvohnomasini muddati tugashidan oldin yangilashi kerak.",
+      "exampleRu": "Иностранным студентам необходимо продлить вид на жительство до истечения срока действия.",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_18_004",
+      "lemma": "-mış olmalı",
+      "pos": "ifade",
+      "uz": "...gan bo‘lishi kerak (mantiqiy kuchli taxmin)",
+      "ru": "должно быть, уже сделал (уверенное предположение)",
+      "exampleTr": "Işıkları kapalı olduğuna göre komşularımız hafta sonu için köye gitmiş olmalı.",
+      "exampleUz": "Chiroqlari o‘chiqligiga qaraganda qo‘shnilarimiz dam olish kuni qishloqqa ketgan bo‘lishi kerak.",
+      "exampleRu": "Судя по тому, что свет выключен, наши соседи, должно быть, уехали на выходные в деревню.",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_18_005",
+      "lemma": "-mak lazım",
+      "pos": "ifade",
+      "uz": "...ish lozim, ...ish kerak",
+      "ru": "надо, нужно сделать",
+      "exampleTr": "Uzun yolculuklara çıkmadan önce aracın lastiklerini ve frenlerini mutlaka kontrol etmek lazım.",
+      "exampleUz": "Uzoq safarlarga chiqishdan oldin mashinaning g‘ildiraklari va tormozini albatta tekshirish lozim.",
+      "exampleRu": "Перед дальними поездками обязательно нужно проверить шины и тормоза автомобиля.",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_18_006",
+      "lemma": "-maya gerek yok",
+      "pos": "ifade",
+      "uz": "...ishga hojat yo‘q, kerak emas",
+      "ru": "нет необходимости, не нужно делать",
+      "exampleTr": "Bütün belgeleri dijital olarak yüklediğiniz için ayrıca kâğıt çıktı almanıza gerek yok.",
+      "exampleUz": "Barcha hujjatlarni raqamli ko‘rinishda yuklaganingiz uchun alohida qog‘ozga chiqarishga hojat yo‘q.",
+      "exampleRu": "Поскольку вы загрузили все документы в цифровом виде, распечатывать их на бумаге нет необходимости.",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_18_007",
+      "lemma": "mecbur kalmak",
+      "pos": "fiil",
+      "uz": "majbur bo‘lib qolmoq",
+      "ru": "быть вынужденным, оказаться перед необходимостью",
+      "exampleTr": "Son otobüsü kaçırınca eve dönmek için taksi çağırmaya mecbur kaldık.",
+      "exampleUz": "Oxirgi avtobusdan qolib ketgach, uyga qaytish uchun taksi chaqirishga majbur bo‘ldik.",
+      "exampleRu": "Опоздав на последний автобус, мы были вынуждены вызвать такси, чтобы добраться домой.",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_18_008",
+      "lemma": "mecburiyet",
+      "pos": "isim",
+      "uz": "majburiyat, ilojsizlik, zarurat",
+      "ru": "вынужденность, обязанность, необходимость",
+      "exampleTr": "Sınav salonuna kimlik belgesi getirmek bir tercih değil, herkes için kesin bir mecburiyettir.",
+      "exampleUz": "Imtihon xonasiga shaxsni tasdiqlovchi hujjat olib kelish ixtiyoriy emas, hamma uchun qat’iy majburiyatdir.",
+      "exampleRu": "Принести удостоверение личности в экзаменационный зал — не выбор, а строгое обязательство для всех.",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_18_009",
+      "lemma": "zorunluluk",
+      "pos": "isim",
+      "uz": "majburiylik, zaruriylik",
+      "ru": "обязательность, необходимость",
+      "exampleTr": "Yeni düzenlemeyle birlikte şehir içi otobüslerde emniyet kemeri takmak zorunluluk hâline geldi.",
+      "exampleUz": "Yangi tartib bilan birga shahar avtobuslarida xavfsizlik kamarini taqish majburiylikka aylandi.",
+      "exampleRu": "С новыми правилами пристёгивание ремня безопасности в городских автобусах стало обязательным.",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_18_010",
+      "lemma": "zorunlu",
+      "pos": "sıfat",
+      "uz": "majburiy, shart",
+      "ru": "обязательный, принудительный",
+      "exampleTr": "Bu dersten geçmek için dönem sonu projesini teslim etmek ve sözlü sunum yapmak zorunludur.",
+      "exampleUz": "Bu fandan o‘tish uchun semestr yakuniy loyihasini topshirish va og‘zaki taqdimot qilish majburiydir.",
+      "exampleRu": "Чтобы сдать этот предмет, обязательно сдать семестровый проект и выступить с устной презентацией.",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_18_011",
+      "lemma": "gerekmek",
+      "pos": "fiil",
+      "uz": "kerak bo‘lmoq, zarur bo‘lmoq",
+      "ru": "требоваться, быть необходимым",
+      "exampleTr": "Bu resmî başvuruyu tamamlamak için iki adet vesikalık fotoğraf ve öğrenci belgesi gerekiyor.",
+      "exampleUz": "Bu rasmiy arizani yakunlash uchun ikki dona hujjat surati va talabalik ma’lumotnomasi kerak bo‘ladi.",
+      "exampleRu": "Для завершения этой официальной заявки требуются две фотографии на документы и справка студента.",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_18_012",
+      "lemma": "gereklilik",
+      "pos": "isim",
+      "uz": "zarurat, keraklilik",
+      "ru": "необходимость, долженствование",
+      "exampleTr": "Türkçede gereklilik kipi hem zorunluluk hem de güçlü tahmin bildirmek için kullanılır.",
+      "exampleUz": "Turk tilida zarurat mayli ham majburiyatni, ham kuchli taxminni bildirish uchun qo‘llaniladi.",
+      "exampleRu": "В турецком языке долженствовательное наклонение используется для выражения как необходимости, так и уверенного предположения.",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_18_013",
+      "lemma": "lazım",
+      "pos": "sıfat",
+      "uz": "lozim, kerak, zarur",
+      "ru": "нужный, необходимый",
+      "exampleTr": "Akşamki misafirler için bana taze nane ve biraz limon lazım. Markete uğrar mısın?",
+      "exampleUz": "Kechki mehmonlar uchun menga yangi yalpiz va biroz limon kerak. Do‘konga kirib o‘tasanmi?",
+      "exampleRu": "Для вечерних гостей мне нужны свежая мята и немного лимона. Зайдёшь в магазин?",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_18_014",
+      "lemma": "şart koşmak",
+      "pos": "fiil",
+      "uz": "shart qo‘ymoq, talab qilib qo‘ymoq",
+      "ru": "ставить условием, оговаривать условие",
+      "exampleTr": "Ev sahibi daireyi kiralamadan önce iki aylık depozito ödenmesini şart koştu.",
+      "exampleUz": "Uy egasi kvartirani ijaraga berishdan oldin ikki oylik garov puli to‘lanishini shart qilib qo‘ydi.",
+      "exampleRu": "Хозяин квартиры поставил условием аренды внесение залога за два месяца.",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_18_015",
+      "lemma": "kural",
+      "pos": "isim",
+      "uz": "qoida, tartib",
+      "ru": "правило, норма",
+      "exampleTr": "Laboratuvarda çalışan herkesin güvenlik kurallarına eksiksiz biçimde uyması gerekiyor.",
+      "exampleUz": "Laboratoriyada ishlaydigan har bir kishi xavfsizlik qoidalariga to‘liq rioya qilishi kerak.",
+      "exampleRu": "Каждый сотрудник лаборатории обязан неукоснительно соблюдать правила безопасности.",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_18_016",
+      "lemma": "yönetmelik",
+      "pos": "isim",
+      "uz": "nizom, qoidalar to‘plami",
+      "ru": "регламент, положение, устав",
+      "exampleTr": "Üniversitenin yeni sınav yönetmeliğine göre devamsızlık sınırı yüzde yirmi olarak belirlendi.",
+      "exampleUz": "Universitetning yangi imtihon nizomiga ko‘ra dars qoldirish chegarasi yigirma foiz etib belgilandi.",
+      "exampleRu": "Согласно новому экзаменационному регламенту университета, лимит пропусков установлен на уровне двадцати процентов.",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_18_017",
+      "lemma": "yükümlülük",
+      "pos": "isim",
+      "uz": "majburiyat, zimma",
+      "ru": "обязательство, повинность",
+      "exampleTr": "Kira sözleşmesi hem kiracının hem de ev sahibinin yasal yükümlülüklerini açıkça sıralar.",
+      "exampleUz": "Ijara shartnomasi ham ijarachining, ham uy egasining qonuniy majburiyatlarini aniq sanab o‘tadi.",
+      "exampleRu": "Договор аренды чётко перечисляет юридические обязательства как арендатора, так и владельца.",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_18_018",
+      "lemma": "görev",
+      "pos": "isim",
+      "uz": "vazifa, burch, xizmat",
+      "ru": "обязанность, задание, миссия",
+      "exampleTr": "Bu projede veri analizini hazırlama görevini deneyimli ekibimiz gönüllü olarak üstlendi.",
+      "exampleUz": "Bu loyihada ma’lumotlar tahlilini tayyorlash vazifasini tajribali jamoamiz ixtiyoriy ravishda oldi.",
+      "exampleRu": "В этом проекте наша опытная команда добровольно взяла на себя задачу подготовки анализа данных.",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_18_019",
+      "lemma": "görevlendirmek",
+      "pos": "fiil",
+      "uz": "vazifa yuklamoq, tayinlamoq",
+      "ru": "поручать, назначать ответственным",
+      "exampleTr": "Müdürümüz yabancı konukları havalimanında karşılamak üzere iki çalışanı görevlendirdi.",
+      "exampleUz": "Rahbarimiz xorijiy mehmonlarni aeroportda kutib olish uchun ikki xodimni tayinladi.",
+      "exampleRu": "Наш директор поручил двум сотрудникам встретить иностранных гостей в аэропорту.",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_18_020",
+      "lemma": "sorumlu",
+      "pos": "sıfat",
+      "uz": "mas’ul, javobgar",
+      "ru": "ответственный",
+      "exampleTr": "Sınıf temsilcisi etkinlik takvimini tüm öğrencilere zamanında duyurmaktan sorumludur.",
+      "exampleUz": "Sinf sardori tadbirlar jadvalini barcha talabalarga o‘z vaqtida yetkazish uchun mas’uldir.",
+      "exampleRu": "Староста группы отвечает за своевременное оповещение всех студентов о расписании мероприятий.",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_18_021",
+      "lemma": "ödev",
+      "pos": "isim",
+      "uz": "uy vazifasi, topshiriq, burch",
+      "ru": "домашнее задание, долг, обязанность",
+      "exampleTr": "Haftalık yazma ödevini pazartesi sabahına kadar sisteme yüklemen gerekiyor.",
+      "exampleUz": "Haftalik yozma vazifani dushanba ertalabgacha tizimga yuklashing kerak.",
+      "exampleRu": "Тебе нужно загрузить еженедельное письменное задание в систему до утра понедельника.",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_18_022",
+      "lemma": "uygulamak",
+      "pos": "fiil",
+      "uz": "qo‘llamoq, amalga tatbiq etmoq",
+      "ru": "применять, осуществлять, внедрять",
+      "exampleTr": "Doktorun verdiği beslenme planını en az bir ay boyunca düzenli olarak uygulamalısın.",
+      "exampleUz": "Shifokor bergan ovqatlanish rejasini kamida bir oy davomida muntazam qo‘llashing kerak.",
+      "exampleRu": "Тебе следует регулярно придерживаться плана питания, назначенного врачом, как минимум месяц.",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_18_023",
+      "lemma": "ihlal etmek",
+      "pos": "fiil",
+      "uz": "buzmoq (qoida, qonun yoki huquqni)",
+      "ru": "нарушать (правило, закон, права)",
+      "exampleTr": "Kırmızı ışıkta geçerek trafik kuralını ihlal eden sürücüye anında ceza kesildi.",
+      "exampleUz": "Qizil chiroqda o‘tib yo‘l qoidasini buzgan haydovchiga darhol jarima solindi.",
+      "exampleRu": "Водителю, нарушившему правила дорожного движения проездом на красный свет, сразу выписали штраф.",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_18_024",
+      "lemma": "ceza",
+      "pos": "isim",
+      "uz": "jarima, jazo",
+      "ru": "штраф, наказание",
+      "exampleTr": "Kütüphaneden alınan kitapları geç iade edenler küçük bir gecikme cezası ödemek zorunda kalıyor.",
+      "exampleUz": "Kutubxonadan olingan kitoblarni kech qaytarganlar kichik kechikish jarimasini to‘lashga majbur bo‘ladi.",
+      "exampleRu": "Те, кто возвращает библиотечные книги с опозданием, вынуждены платить небольшой штраф за просрочку.",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_18_025",
+      "lemma": "uyarı",
+      "pos": "isim",
+      "uz": "ogohlantirish, eslatma",
+      "ru": "предупреждение, замечание",
+      "exampleTr": "Girişteki uyarı tabelasını fark etmemiş olmalı ki bisikletini yasak alana park etti.",
+      "exampleUz": "Kirishdagi ogohlantirish belgisini ko‘rmagan bo‘lishi kerakki, velosipedini taqiqlangan joyga qo‘ydi.",
+      "exampleRu": "Он, должно быть, не заметил предупреждающий знак у входа, раз припарковал велосипед в запрещённой зоне.",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_18_026",
+      "lemma": "tahmin",
+      "pos": "isim",
+      "uz": "taxmin, faraz",
+      "ru": "предположение, прогноз, догадка",
+      "exampleTr": "Meteoroloji kurumunun yaptığı hava tahmini doğru çıktı ve öğleden sonra serin rüzgâr esti.",
+      "exampleUz": "Meteorologiya muassasasining ob-havo taxmini to‘g‘ri chiqdi va tushdan keyin salqin shamol esdi.",
+      "exampleRu": "Прогноз погоды метеослужбы сбылся, и после обеда подул прохладный ветер.",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_18_027",
+      "lemma": "tahminen",
+      "pos": "zarf",
+      "uz": "taxminan, chamasi",
+      "ru": "примерно, приблизительно",
+      "exampleTr": "Yol çalışması yüzünden Ankara'ya varışımız tahminen kırk dakika kadar uzayabilir.",
+      "exampleUz": "Yo‘l ta’miri tufayli Anqaraga yetib borishimiz taxminan qirq daqiqaga cho‘zilishi mumkin.",
+      "exampleRu": "Из-за дорожных работ наше прибытие в Анкару может задержаться примерно на сорок минут.",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_18_028",
+      "lemma": "muhtemelen",
+      "pos": "zarf",
+      "uz": "ehtimol, katta ehtimol bilan",
+      "ru": "вероятно, по всей вероятности",
+      "exampleTr": "Telefonunu açmadığına göre Elif şu anda önemli bir toplantıda olmalı; muhtemelen sonra arar.",
+      "exampleUz": "Telefonini ko‘tarmaganiga qaraganda Elif hozir muhim yig‘ilishda bo‘lishi kerak, ehtimol keyin qo‘ng‘iroq qilar.",
+      "exampleRu": "Раз Элиф не берёт трубку, она, должно быть, на важном совещании и, вероятно, перезвонит позже.",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_18_029",
+      "lemma": "büyük ihtimalle",
+      "pos": "zarf",
+      "uz": "katta ehtimol bilan, ehtimolki",
+      "ru": "скорее всего, с большой вероятностью",
+      "exampleTr": "Uçağımız vaktinde indi, büyük ihtimalle bir saat içinde otelimize ulaşmış oluruz.",
+      "exampleUz": "Samolyotimiz vaqtida qo‘ndi, katta ehtimol bilan bir soat ichida mehmonxonamizga yetib boramiz.",
+      "exampleRu": "Наш самолёт приземлился вовремя, скорее всего, через час мы уже будем в отеле.",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_18_030",
+      "lemma": "kuşkusuz",
+      "pos": "zarf",
+      "uz": "shubhasiz, shak-shubhasiz",
+      "ru": "несомненно, без сомнения",
+      "exampleTr": "Düzenli okuma alışkanlığı kuşkusuz yabancı dilde kelime hazinesini geliştirmenin en etkili yoludur.",
+      "exampleUz": "Muntazam o‘qish odati, shubhasiz, chet tilida so‘z boyligini oshirishning eng samarali yo‘lidir.",
+      "exampleRu": "Привычка регулярно читать — несомненно, самый эффективный способ расширить словарный запас в иностранном языке.",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_18_031",
+      "lemma": "kesin",
+      "pos": "sıfat",
+      "uz": "aniq, qat’iy",
+      "ru": "точный, определённый, окончательный",
+      "exampleTr": "Sınav sonuçları yarın açıklanacak, o yüzden kesin konuşmak için biraz daha beklemeliyiz.",
+      "exampleUz": "Imtihon natijalari ertaga e’lon qilinadi, shuning uchun aniq gapirish uchun biroz kutishimiz kerak.",
+      "exampleRu": "Результаты экзамена объявят завтра, поэтому, чтобы говорить точно, нам нужно немного подождать.",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_18_032",
+      "lemma": "kesinlikle",
+      "pos": "zarf",
+      "uz": "albatta, mutlaqo, qat’iyan",
+      "ru": "обязательно, непременно, категорически",
+      "exampleTr": "İzmir'e yolun düşerse Efes Antik Kenti'ni kesinlikle görmelisin; seni çok etkileyecektir.",
+      "exampleUz": "Izmirga yo‘ling tushsa, Efes qadimiy shahrini albatta ko‘rishing kerak, senga juda yoqadi.",
+      "exampleRu": "Если окажешься в Измире, обязательно должен посетить древний город Эфес — он произведёт на тебя сильное впечатление.",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_18_033",
+      "lemma": "belli ki",
+      "pos": "ifade",
+      "uz": "ko‘rinib turibdiki, ma’lumki",
+      "ru": "очевидно что, видно что",
+      "exampleTr": "Belli ki bütün gece bu sunumun üzerinde çalışmış; gözlerinin altı epey yorgun görünüyor.",
+      "exampleUz": "Ko‘rinib turibdiki, tun bo‘yi shu taqdimot ustida ishlagan, ko‘zlari juda charchagan ko‘rinyapti.",
+      "exampleRu": "Очевидно, что он всю ночь работал над этой презентацией: глаза у него выглядят очень уставшими.",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_18_034",
+      "lemma": "anlaşıldığı kadarıyla",
+      "pos": "ifade",
+      "uz": "tushunilishicha, ma’lum bo‘lishicha",
+      "ru": "насколько можно понять, судя по всему",
+      "exampleTr": "Anlaşıldığı kadarıyla yeni kütüphane kartları önümüzdeki pazartesiden itibaren dağıtılmaya başlanacak.",
+      "exampleUz": "Tushunilishicha, yangi kutubxona kartalari kelasi dushanbadan boshlab tarqatila boshlanadi.",
+      "exampleRu": "Насколько можно понять, новые читательские билеты начнут выдавать со следующего понедельника.",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_18_035",
+      "lemma": "olağan",
+      "pos": "sıfat",
+      "uz": "odatiy, tabiiy, normal",
+      "ru": "обычный, естественный, нормальный",
+      "exampleTr": "İlk iş gününde biraz heyecanlanman son derece olağan; birkaç gün içinde tamamen rahatlarsın.",
+      "exampleUz": "Birinchi ish kunida biroz hayajonlanishing juda tabiiy, bir necha kun ichida butunlay xotirjam bo‘lasan.",
+      "exampleRu": "Вполне естественно немного волноваться в первый рабочий день, через пару дней ты полностью освоишься.",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_18_036",
+      "lemma": "mantık",
+      "pos": "isim",
+      "uz": "mantiq, aqlga muvofiqlik",
+      "ru": "логика, здравый смысл",
+      "exampleTr": "Bu karmaşık problemi çözmek için acele etmeden sakin bir mantık yürütmek gerekiyor.",
+      "exampleUz": "Bu murakkab muammoni hal qilish uchun shoshilmasdan sokin mantiq yuritish kerak.",
+      "exampleRu": "Чтобы решить эту сложную задачу, нужно не спеша выстроить спокойную логику.",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_18_037",
+      "lemma": "varsayalım",
+      "pos": "ifade",
+      "uz": "faraz qilaylik, deylik",
+      "ru": "предположим, допустим",
+      "exampleTr": "Varsayalım ki uçak bir saat rötar yaptı; o zaman aktarma trenine yetişebilir miyiz?",
+      "exampleUz": "Faraz qilaylik, samolyot bir soat kechikdi, u holda ulanadigan poyezdga ulgura olamizmi?",
+      "exampleRu": "Допустим, самолёт задержится на час — успеем ли мы тогда на стыковочный поезд?",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_18_038",
+      "lemma": "emin",
+      "pos": "sıfat",
+      "uz": "amin, ishonchi komil",
+      "ru": "уверенный, надёжный",
+      "exampleTr": "Kapıyı kilitlediğimden tamamen eminim çünkü evden çıkarken anahtarı iki kez çevirdim.",
+      "exampleUz": "Eshikni qulflaganimga to‘liq ishonchim komil, chunki uydan chiqayotganda kalitni ikki marta buradim.",
+      "exampleRu": "Я полностью уверен, что запер дверь, потому что, выходя из дома, повернул ключ дважды.",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_18_039",
+      "lemma": "tereddüt",
+      "pos": "isim",
+      "uz": "ikkilanish, shubhalanish",
+      "ru": "колебание, нерешительность",
+      "exampleTr": "Böyle net bir iş teklifi karşısında hiçbir tereddüt yaşamadan olumlu yanıt vermelisin.",
+      "exampleUz": "Bunday aniq ish taklifi oldida hech qanday ikkilanishsiz ijobiy javob berishing kerak.",
+      "exampleRu": "Получив столь ясное предложение о работе, ты должен дать положительный ответ без всяких колебаний.",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_18_040",
+      "lemma": "er ya da geç",
+      "pos": "zarf",
+      "uz": "ertami-kechmi, baribir bir kun",
+      "ru": "рано или поздно",
+      "exampleTr": "Sabırla ve düzenli çalışan her öğrenci er ya da geç hedeflediği başarıya ulaşır.",
+      "exampleUz": "Sabr bilan va muntazam o‘qiydigan har bir talaba ertami-kechmi ko‘zlagan muvaffaqiyatiga erishadi.",
+      "exampleRu": "Каждый ученик, занимающийся терпеливо и регулярно, рано или поздно достигает намеченного успеха.",
+      "topic": "Zarurat va taxmin modal tizimi (-malıydı, -mak zorunda, -ması gerekiyor, -mış olmalı)",
+      "cefrLevel": "B1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_b1_18_1",
+      "front": "-malıydı / -meliydi",
+      "ipa": "[-ma-LIY-dı / -me-LİY-di]",
+      "partOfSpeech": "ifade",
+      "backUz": "...ishi kerak edi (bajarilmagan zarurat / ta’na)",
+      "backRu": "должен был сделать (невыполненная необходимость)",
+      "example": "Randevudan önce uyarı mesajını dikkatlice okumalıydım.",
+      "exampleUz": "Qabuldan oldin ogohlantirish xabarini diqqat bilan o‘qishim kerak edi.",
+      "exampleRu": "Мне следовало внимательно прочитать предупреждение до приёма."
+    },
+    {
+      "id": "fc_tr_b1_18_2",
+      "front": "-mak zorunda",
+      "ipa": "[-mak zo-run-DA]",
+      "partOfSpeech": "ifade",
+      "backUz": "...ishga majbur (tashqi qoida/vaziyat)",
+      "backRu": "вынужден, обязан (внешнее правило)",
+      "example": "Yeni yönetmeliğe göre danışmada kimlik göstermek zorundayız.",
+      "exampleUz": "Yangi nizomga ko‘ra qabulxonada shaxsiy hujjat ko‘rsatishga majburmiz.",
+      "exampleRu": "По новому регламенту мы обязаны предъявлять удостоверение на стойке."
+    },
+    {
+      "id": "fc_tr_b1_18_3",
+      "front": "-ması gerekiyor",
+      "ipa": "[-ma-SI ge-re-Kİ-yor]",
+      "partOfSpeech": "ifade",
+      "backUz": "...ishi kerak / lozim (amaliy zarurat)",
+      "backRu": "нужно чтобы, требуется чтобы",
+      "example": "Kan tahlili için hastanın yarın sabah aç gelmesi gerekiyor.",
+      "exampleUz": "Qon tahlili uchun bemor ertaga ertalab och kelishi kerak.",
+      "exampleRu": "Для анализа крови пациенту нужно прийти завтра утром натощак."
+    },
+    {
+      "id": "fc_tr_b1_18_4",
+      "front": "-mış olmalı",
+      "ipa": "[-mış ol-ma-LI]",
+      "partOfSpeech": "ifade",
+      "backUz": "...gan bo‘lishi kerak (kuchli mantiqiy taxmin)",
+      "backRu": "должно быть, уже сделал (уверенное предположение)",
+      "example": "Telefonunu açmadığına göre şu an yoğun trafikte kalmış olmalı.",
+      "exampleUz": "Telefonini ko‘tarmaganiga qaraganda hozir kuchli tirbandlikda qolgan bo‘lishi kerak.",
+      "exampleRu": "Судя по тому, что он не берёт трубку, он, должно быть, застрял в сильной пробке."
+    },
+    {
+      "id": "fc_tr_b1_18_5",
+      "front": "-maya gerek yok",
+      "ipa": "[-ma-YA ge-REK yok]",
+      "partOfSpeech": "ifade",
+      "backUz": "...ishga hojat yo‘q, shart emas",
+      "backRu": "нет необходимости, не нужно делать",
+      "example": "Bilgileriniz sistemde kayıtlı olduğu için tekrar form doldurmanıza gerek yok.",
+      "exampleUz": "Ma’lumotlaringiz tizimda saqlangani uchun qaytadan anketa to‘ldirishingizga hojat yo‘q.",
+      "exampleRu": "Поскольку ваши данные есть в системе, заново заполнять анкету не нужно."
+    },
+    {
+      "id": "fc_tr_b1_18_6",
+      "front": "Yönetmelik",
+      "ipa": "[yö-net-me-LİK]",
+      "partOfSpeech": "isim",
+      "backUz": "Nizom, rasmiy qoidalar to‘plami",
+      "backRu": "Регламент, положение, устав",
+      "example": "Üniversitenin yeni sınav yönetmeliği bu dönemden itibaren uygulanacak.",
+      "exampleUz": "Universitetning yangi imtihon nizomi shu semestrdan boshlab qo‘llaniladi.",
+      "exampleRu": "Новый экзаменационный регламент университета вступает в силу с этого семестра."
+    },
+    {
+      "id": "fc_tr_b1_18_7",
+      "front": "İhlal etmek",
+      "ipa": "[ih-LAL et-mek]",
+      "partOfSpeech": "fiil",
+      "backUz": "Buzmoq (qoida, qonun yoki huquqni)",
+      "backRu": "Нарушать (правило, закон, права)",
+      "example": "Güvenlik kurallarını ihlal eden çalışanlara önce yazılı uyarı veriliyor.",
+      "exampleUz": "Xavfsizlik qoidalarini buzgan xodimlarga avval yozma ogohlantirish beriladi.",
+      "exampleRu": "Сотрудникам, нарушившим правила безопасности, сначала выносят письменное предупреждение."
+    },
+    {
+      "id": "fc_tr_b1_18_8",
+      "front": "Muhtemelen",
+      "ipa": "[muh-te-ME-len]",
+      "partOfSpeech": "zarf",
+      "backUz": "Ehtimol, katta ehtimol bilan",
+      "backRu": "Вероятно, по всей вероятности",
+      "example": "Tahlil sonuçları muhtemelen öğleden sonra saat üç gibi sisteme düşer.",
+      "exampleUz": "Tahlil natijalari ehtimol tushdan keyin soat uchlar atrofida tizimga tushadi.",
+      "exampleRu": "Результаты анализов, вероятно, появятся в системе около трёх часов дня."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_b1_18_m1",
+      "skillDomain": "listening",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Hasta: Merhaba, geçen ay tüm belgelerimi sisteme yüklemiştim. Bugünkü kontrol için kâğıt çıktıları da getirmem gerekiyor mu?",
+        "Klinik Koordinatörü: ___"
+      ],
+      "difficulty": "medium",
+      "text": "Klinika koordinatorining hujjatlarga hojat yo‘qligi va faqat shaxsni tasdiqlovchi hujjat kerakligini tushuntiruvchi eng tabiiy B1 javobini tanlang:",
+      "textRu": "Выберите наиболее естественный ответ координатора клиники, объясняющий отсутствие необходимости в распечатках и обязательность удостоверения личности:",
+      "options": [
+        "Evet, geçen ay belgelerinizi yüklememeliydiniz; şimdi büyük bir ceza ödemek zorundasınız.",
+        "Hayır, kâğıt çıktı getirmenize gerek yok ancak yeni yönetmeliğe göre danışmada kimliğinizi göstermeniz gerekiyor.",
+        "Belli ki geçen ay hiç belge yüklememiş olmalısınız, bu yüzden bugün muayeneye gelmemelisiniz.",
+        "Hayır, kimliğinizi göstermenize gerek yok ama tüm belgeleri yeniden kâğıda dökmeniz zorunluluk."
+      ],
+      "correctIndex": 1,
+      "explanation": "«getirmenize gerek yok» (olib kelishingizga hojat yo‘q) va «kimliğinizi göstermeniz gerekiyor» (hujjatingizni ko‘rsatishingiz kerak) qoliplari savolga aniq va xushmuomala javob beradi.",
+      "explanationRu": "Сочетание «getirmenize gerek yok» и «kimliğinizi göstermeniz gerekiyor» точно и вежливо отвечает на вопрос пациента.",
+      "explanations": [
+        "Bemor hujjatlarni to‘g‘ri yuklagan, jarima solish mantiqsiz va qo‘pol.",
+        "To‘g‘ri! Hojat yo‘qligi («gerek yok») va qoida talabi («göstermeniz gerekiyor») tabiiy uyg‘unlashgan.",
+        "Bemor hujjatlarini yuklaganini aytdi, uni ko‘rikdan qaytarish noo‘rin.",
+        "Darsdagi qoida bo‘yicha shaxsni tasdiqlash majburiy, qog‘oz nusxa esa shart emas."
+      ]
+    },
+    {
+      "id": "q_tr_b1_18_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "easy",
+      "text": "Qoida, majburiyat va taxmin atamalarini ularning aniq o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте термины правил, обязанностей и предположений с их точными значениями:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "yönetmelik",
+          "right": "nizom, rasmiy qoidalar to‘plami"
+        },
+        {
+          "id": "p2",
+          "left": "yükümlülük",
+          "right": "majburiyat, zimma"
+        },
+        {
+          "id": "p3",
+          "left": "kuşkusuz",
+          "right": "shubhasiz, shak-shubhasiz"
+        },
+        {
+          "id": "p4",
+          "left": "er ya da geç",
+          "right": "ertami-kechmi, baribir bir kun"
+        }
+      ],
+      "explanation": "yönetmelik = nizom, yükümlülük = majburiyat/zimma, kuşkusuz = shubhasiz, er ya da geç = ertami-kechmi.",
+      "explanationRu": "yönetmelik — регламент, yükümlülük — обязательство, kuşkusuz — несомненно, er ya da geç — рано или поздно."
+    },
+    {
+      "id": "q_tr_b1_18_m3",
+      "skillDomain": "grammar",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Quyidagi qaysi gapda «-malı / olmalı» tuzilmasi majburiyatni emas, balki dalilga asoslangan kuchli mantiqiy taxminni bildiradi?",
+      "textRu": "В каком из следующих предложений конструкция с «-malı / olmalı» выражает не обязанность, а уверенное логическое предположение?",
+      "options": [
+        "Laboratuvarda çalışan herkes güvenlik kurallarına eksiksiz uymalı.",
+        "Işıkları kapalı ve kapıda kargo paketi duruyor; komşularımız hafta sonu için şehir dışına çıkmış olmalı.",
+        "Uçuş saatini bir gün önceden mutlaka kontrol etmeliydik.",
+        "Sınav salonuna girmeden önce tüm telefonları kapatmalısınız."
+      ],
+      "correctIndex": 1,
+      "explanation": "Chiroqlarning o‘chiqligi va eshikdagi posilka — dalil; «çıkmış olmalı» esa «ketgan bo‘lishi kerak» degan kuchli mantiqiy taxminni (epistemik modallikni) ifodalaydi.",
+      "explanationRu": "Выключенный свет и посылка у двери — признаки, на основе которых строится логический вывод «çıkmış olmalı» (должно быть, уехали).",
+      "explanations": [
+        "«uymalı» bu yerda xavfsizlik qoidasiga rioya qilish majburiyatini bildiradi.",
+        "To‘g‘ri! «-mış olmalı» dalilga tayanib o‘tgan voqea haqida kuchli taxmin bildiradi.",
+        "«kontrol etmeliydik» — o‘tmishda bajarilmagan zarurat / ta’na.",
+        "«kapatmalısınız» — imtihon xonasi qoidasi (majburiyat)."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_b1_18_reinf",
+    "skillDomain": "grammar",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Mustahkamlash: «Kutubxonadan olgan kitobingni muddatida qaytarishing kerak edi; endi kechikish jarimasini to‘lashga majbursan» gapining eng aniq B1 turkcha tarjimasi qaysi?",
+    "textRu": "Закрепление: выберите наиболее точный перевод уровня B1 для фразы «Тебе следовало вернуть библиотечную книгу вовремя; теперь ты вынужден заплатить штраф за просрочку»:",
+    "options": [
+      "Kütüphaneden aldığın kitabı zamanında iade etmeliydin; şimdi gecikme cezası ödemek zorundasın.",
+      "Kütüphaneden aldığın kitabı zamanında iade etmiş olmalısın; şimdi gecikme cezası ödemene gerek yok.",
+      "Kütüphaneden aldığın kitabı zamanında iade etmemeliydin; şimdi gecikme cezası ödemen gerekiyor.",
+      "Kütüphaneden aldığın kitabı zamanında iade etmek zorundaydın; şimdi gecikme cezası ihlal etmelisin."
+    ],
+    "correctIndex": 0,
+    "explanation": "O‘tmishda bajarilmagan vazifa «iade etmeliydin» (-meliydi), natijadagi tashqi majburiyat esa «ödemek zorundasın» (-mak zorunda) va «gecikme cezası» (kechikish jarimasi) bilan aniq ifodalanadi.",
+    "explanationRu": "Невыполненное обязательство в прошлом — «iade etmeliydin», вынужденная оплата штрафа сейчас — «gecikme cezası ödemek zorundasın».",
+    "explanations": [
+      "To‘g‘ri! «iade etmeliydin» (qaytarishing kerak edi) va «gecikme cezası ödemek zorundasın» (jarima to‘lashga majbursan) 100% mos.",
+      "«iade etmiş olmalısın» taxmin bildiradi, «gerek yok» esa ma’noni teskari qiladi.",
+      "«iade etmemeliydin» «qaytarmasliging kerak edi» degan noto‘g‘ri ma’no beradi.",
+      "«cezası ihlal etmelisin» lug‘aviy jihatdan noto‘g‘ri birikma (jarima buzilmaydi, to‘lanadi)."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "ceza",
+      "turkishMeaningUz": "jarima (trafik cezası, gecikme cezası) hamda jazo",
+      "turkishMeaningRu": "штраф (административный/за просрочку), а также наказание",
+      "uzbekLookalike": "jazo",
+      "uzbekMeaning": "ko‘proq og‘ir yoki tarbiyaviy jazo (jarima uchun o‘zbekchada alohida «jarima» so‘zi ishlatiladi)",
+      "exampleTr": "Kitabı geç iade ettiğim için küçük bir gecikme cezası ödemek zorunda kaldım."
+    },
+    {
+      "turkish": "ödev",
+      "turkishMeaningUz": "uy vazifasi, topshiriq, fuqarolik burchi",
+      "turkishMeaningRu": "домашнее задание, учебная работа, долг",
+      "uzbekLookalike": "odob",
+      "uzbekMeaning": "axloq, madaniyat, xushmuomalalik (TR: görgü / terbiye / nezaket)",
+      "exampleTr": "Haftalık yazma ödevini pazartesi sabahına kadar sisteme yüklemen gerekiyor."
+    }
+  ],
+  "coversAuditGaps": [
+    "Full B1 necessity & obligation modal system (-malıydı/-meliydi unfulfilled past, -mak zorunda external duty, -ması gerekiyor requirement, -maya gerek yok lack of necessity)",
+    "Epistemic logical deduction (-mış olmalı) with probability adverbs (belli ki, anlaşıldığı kadarıyla, muhtemelen, büyük ihtimalle, kuşkusuz)",
+    "Uzbek L1 contrastive prevention: distinguishing prohibition (-mamalı) from lack of necessity (-maya gerek yok) and fixing -mak zorunda infinitive syntax"
+  ],
+  "culturalNoteUz": "Turkiyadagi davlat kasalxonalari va poliklinikalarida qabulga yozilish asosan «MHRS» (Merkezi Hekim Randevu Sistemi) ilovasi yoki «182» qisqa raqami orqali amalga oshiriladi. Tahlil natijalari va shifokor retseptlari «e-Nabız» tizimida saqlangani uchun bemorlarning eski qog‘oz natijalarni qayta olib yurishiga odatda hojat qolmaydi.",
+  "culturalNoteRu": "Запись в государственные больницы и поликлиники Турции обычно проходит через систему «MHRS» (Merkezi Hekim Randevu Sistemi) или по номеру «182». Результаты анализов и рецепты хранятся в электронном кабинете «e-Nabız», поэтому повторно носить бумажные распечатки чаще всего не требуется.",
+  "reviewStatus": "published"
+}

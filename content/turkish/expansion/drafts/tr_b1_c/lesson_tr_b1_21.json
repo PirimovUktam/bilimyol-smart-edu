@@ -1,0 +1,1141 @@
+{
+  "id": "lesson_tr_b1_21",
+  "skillId": "skill_tr_speaking",
+  "skillDomain": "speaking",
+  "cefrLevel": "B1",
+  "estimatedMinutes": 25,
+  "episodeTitle": "21-qism · Ish suhbati: tajriba, kuchli tomonlar va karyera maqsadlari",
+  "title": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+  "titleRu": "Подготовка к собеседованию: аргументированный рассказ об опыте и карьерных целях",
+  "summary": "Ish suhbati («iş görüşmesi»), rezyume («öz geçmiş»), kuchli tomonlar («güçlü yön»), rivojlanish sohasi («gelişim alanı»), jamoaviy ish va karyera maqsadlarini dalillar bilan ifodalashda B1 sifatdosh, ravishdosh, o‘zlashtirma gap, qo‘shma zamon va shart tuzilmalari.",
+  "summaryRu": "Подготовка к собеседованию («iş görüşmesi»), резюме («öz geçmiş»), аргументированный рассказ о сильных сторонах («güçlü yön»), зонах роста («gelişim alanı»), командной работе и карьерных целях с использованием причастий, деепричастий, косвенной речи, сложных времён и условных конструкций B1.",
+  "canDoUz": "Ish suhbatida o‘z tajribam, malakam va boshqargan loyihalarimni aniq misollar bilan asoslab gapira olaman, kuchli tomonlarim hamda rivojlanish jihatlarimni muvozanatli tushuntirib, karyera maqsadlarim va maosh bo‘yicha kutilmamni xushmuomala bayon qila olaman.",
+  "canDoRu": "Могу аргументированно рассказывать на собеседовании о своём опыте, компетенциях и проектах на конкретных примерах, сбалансированно объяснять сильные стороны и зоны роста, а также вежливо обозначать карьерные цели и зарплатные ожидания.",
+  "sceneVisualId": "scene_workplace_meeting",
+  "sceneVisualAltUz": "Zamonaviy kompaniya yig‘ilish xonasida kadrlar bo‘limi mutaxassisi, loyiha rahbari va ishga nomzod o‘rtasidagi ish suhbati.",
+  "sceneVisualAltRu": "Собеседование в переговорной комнате современного офиса между специалистом отдела кадров, руководителем проекта и кандидатом.",
+  "hookUz": "«O‘zingiz va tajribangiz haqida gapirib bering» yoki «Rivojlantirishingiz kerak bo‘lgan jihatlaringiz qaysilar?» savoliga turk tilida hayajonlanmasdan, aniq misollar bilan javob berishga tayyormisiz? Shuningdek, turkcha rezyumedagi «Medeni Durum: Bekâr» yozuvini «ishsiz/bekor» deb o‘ylamaslik va «tecrübe edinmek / sorumluluk üstlenmek / proje yürütmek» kabi professional birikmalarni tabiiy qo‘llashni o‘rganamiz!",
+  "hookRu": "Готовы уверенно и с конкретными примерами ответить по-турецки на вопросы «Расскажите о своём опыте» и «Каковы ваши зоны роста»? Мы освоим профессиональные выражения для собеседования («tecrübe edinmek», «sorumluluk üstlenmek», «proje yürütmek») и разберём ложные друзья в резюме вроде «bekâr».",
+  "dialogueAudioId": "audio_tr_b1_21",
+  "dialogueLines": [
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Hoş geldiniz Kerem Bey! İş görüşmemize zamanında katıldığınız için teşekkür ederiz. İş ilanımıza başvurduğunuzda paylaştığınız öz geçmişinizi incelediğimizde proje koordinatörü pozisyonu için oldukça uygun bir geçmişe sahip olduğunuzu gördük.",
+      "uz": "Xush kelibsiz, Kerem bey! Ish suhbatimizga o‘z vaqtida kelganingiz uchun rahmat. Ish e’lonimizga ariza topshirganingizda yuborgan rezyumengizni ko‘rib chiqqanimizda loyiha koordinatori lavozimi uchun ancha munosib tajribaga ega ekaningizni ko‘rdik.",
+      "ru": "Добро пожаловать, Керем-бей! Спасибо, что пришли на собеседование вовремя. Изучив резюме, которое вы прислали на нашу вакансию, мы увидели, что ваш опыт отлично подходит для позиции координатора проектов."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok teşekkür ederim Selin Hanım, burada bulunmak beni gerçekten mutlu ediyor. Son üç yıldır beş kişilik bir ekipte müşteri analizi projelerini yürütüyordum; bu süreçte hem teknik becerilerimi geliştirdim hem de yeni sorumluluklar üstlenerek ekip çalışmasına büyük katkı sağladım.",
+      "uz": "Katta rahmat, Selin xonim, bu yerda bo‘lish meni rostdan ham xursand qiladi. So‘nggi uch yildan beri besh kishilik jamoada mijozlar tahlili loyihalarini olib borayotgan edim; bu jarayonda ham texnik ko‘nikmalarimni rivojlantirdim, ham yangi mas’uliyatlarni zimmamga olib jamoaviy ishga katta hissa qo‘shdim.",
+      "ru": "Большое спасибо, Селин-ханым, я очень рад находиться здесь. Последние три года я вёл проекты по анализу клиентов в команде из пяти человек; за это время я развил технические навыки и, беря на себя новые задачи, внёс большой вклад в командную работу."
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Merhaba Kerem Bey, ben Hakan, proje ekibinin yöneticisiyim. Yoğun teslim tarihlerinde beklenmedik bir aksaklık çıksaydı stresle başa çıkmak ve zaman yönetimini korumak için nasıl bir yol izlerdiniz?",
+      "uz": "Salom, Kerem bey, men Hakan, loyiha jamoasi rahbariman. Tig‘iz muddatlarda kutilmagan muammo chiqib qolganida stressni yengish va vaqt boshqaruvini saqlab qolish uchun qanday yo‘l tutgan bo‘lardingiz?",
+      "ru": "Здравствуйте, Керем-бей, я Хакан, руководитель проектной команды. Если бы в напряжённый срок сдачи возник непредвиденный сбой, как бы вы справлялись со стрессом и выстраивали тайм-менеджмент?"
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Geçen kış tam böyle bir durum yaşamıştık Hakan Bey: Tedarik verileri geciktiği için aylık rapor hazırlığımız aksamıştı ve sunumu ertelemek zorunda kalacaktık. Paniklemektense çözüm odaklı yaklaşıp görevleri öncelik sırasına göre paylaştırdım, tasarım birimiyle yakın iş birliği kurunca raporu zamanında teslim edebildik.",
+      "uz": "O‘tgan qishda xuddi shunday vaziyatga tushgan edik, Hakan bey: ta’minot ma’lumotlari kechikkani sababli oylik hisobot tayyorlashimiz to‘xtab qolgan edi va taqdimotni kechiktirishga majbur bo‘layozgan edik. Sarosimaga tushish o‘rniga yechimga yo‘naltirilgan yondashuv bilan vazifalarni muhimlik tartibida taqsimladim, dizayn bo‘limi bilan yaqin hamkorlik o‘rnatganimizdan keyin hisobotni o‘z vaqtida topshira oldik.",
+      "ru": "Прошлой зимой у нас была именно такая ситуация, Хакан-бей: из-за задержки данных от поставщиков подготовка ежемесячного отчёта застопорилась, и мы почти были вынуждены перенести презентацию. Вместо паники я подошёл конструктивно, распределил задачи по приоритетам и, наладив тесное сотрудничество с отделом дизайна, мы сдали отчёт вовремя."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Somut örneğiniz çok netti, teşekkürler. Peki kendinizde öne çıkan en güçlü yön nedir ve önümüzdeki dönemde hangi gelişim alanına odaklanmayı düşünüyorsunuz?",
+      "uz": "Aniq misolingiz juda ravshan bo‘ldi, rahmat. Xo‘sh, o‘zingizda ajralib turadigan eng kuchli tomoningiz nima va yaqin davrda qaysi rivojlanish jihatiga e’tibor qaratmoqchisiz?",
+      "ru": "Ваш конкретный пример очень показателен, спасибо. А какую свою сильную сторону вы бы выделили прежде всего и над какой зоной роста планируете работать в ближайшее время?"
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Disiplinli çalışmam, uyumlu ve girişken karakterim sayesinde ekip içinde açık iletişim kurmak en güçlü yönümdür. Gelişim alanım olarak ise kalabalık yönetim kurullarına yapılan uzun sunumlarda biraz heyecanlandığımı fark etmiştim; bu yüzden geçen ay diksiyon ve etkili sunum eğitimi alıp sertifika kazandım. Eğitmenimiz düzenli pratik yaptıkça çok daha rahat bir liderlik tutumu sergileyebileceğimi söylemişti.",
+      "uz": "Intizomli ishlashim, chiqishimli va tashabbuskor fe’lim tufayli jamoada ochiq muloqot o‘rnatish eng kuchli tomonimdir. Rivojlantirish kerak bo‘lgan jihatim sifatida esa katta boshqaruv kengashlariga qilinadigan uzun taqdimotlarda biroz hayajonlanishimni payqagan edim; shu bois o‘tgan oy diksiya va samarali taqdimot kursini o‘qib sertifikat oldim. Murabbiyimiz muntazam mashq qilganim sari ancha erkin yetakchilik fazilatini namoyon qila olishimni aytgan edi.",
+      "ru": "Моей самой сильной стороной является умение выстраивать открытую коммуникацию в команде благодаря дисциплине, уживчивости и инициативности. Что касается зоны роста, раньше я замечал волнение на длинных презентациях перед большим советом директоров, поэтому в прошлом месяце прошёл курс ораторского мастерства и получил сертификат. Тренер отметил, что с регулярной практикой я смогу проявлять ещё более уверенные лидерские качества."
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Kendinizi bu kadar gerçekçi değerlendirmeniz harika. Peki beş yıllık kariyer planınızda hangi uzmanlık alanında ilerlemeyi ve şirketimize nasıl bir değer katmayı hedefliyorsunuz?",
+      "uz": "O‘zingizga bunday xolis baho berishingiz ajoyib. Xo‘sh, besh yillik karyera rejangizda qaysi mutaxassislik sohasida rivojlanishni va kompaniyamizga qanday foyda keltirishni maqsad qilgansiz?",
+      "ru": "Замечательно, что вы так объективно оцениваете себя. В какой специализации вы планируете развиваться в ближайшие пять лет и какую пользу стремитесь принести нашей компании?"
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Öncelikle veri odaklı proje yönetimi alanında derin bir uzmanlık kazanmayı ve yaratıcı çözümler üreterek süreçleri hızlandırmayı hedefliyorum. Bu pozisyonda tecrübeli meslektaşlarımdan öğrenme fırsatı bulursam uzun vadede kıdemli proje yöneticiliğine terfi alabileceğime ve dijital yetkinliklerimi ekiple paylaşabileceğime inanıyorum.",
+      "uz": "Avvalo ma’lumotlarga tayangan loyiha boshqaruvi sohasida chuqur mutaxassislik egallashni va ijodkorona yechimlar ishlab chiqib jarayonlarni tezlashtirishni maqsad qilganman. Ushbu lavozimda tajribali hamkasblarimdan o‘rganish imkonini topsam, uzoq muddatda katta loyiha menejeri lavozimiga ko‘tarilishimga va raqamli malakalarimni jamoa bilan bo‘lishishimga ishonaman.",
+      "ru": "Прежде всего я стремлюсь получить глубокую специализацию в управлении проектами на основе данных и ускорять процессы с помощью креативных решений. Если на этой должности у меня будет возможность учиться у опытных коллег, я уверен, что в долгосрочной перспективе смогу вырасти до старшего руководителя проектов и делиться цифровыми компетенциями с командой."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Yanıtlarınızdan oldukça etkilendik Kerem Bey. Son olarak maaş beklentinizi ve önceki yöneticinizden referans paylaşıp paylaşamayacağınızı öğrenebilir miyiz? İnsan kaynakları ekibimiz diğer adaylarla da görüştükten sonra gelecek hafta içinde size mutlaka dönüş yapacaktır.",
+      "uz": "Javoblaringiz bizda juda yaxshi taassurot qoldirdi, Kerem bey. So‘nggi savol sifatida maosh bo‘yicha kutilmangizni hamda avvalgi rahbaringizdan tavsiyachi ma’lumotlarini ulasha olasizmi-yo‘qmi, bilishimiz mumkinmi? Kadrlar bo‘limi jamoamiz boshqa nomzodlar bilan ham suhbatlashgach, kelasi hafta ichida sizga albatta javob beradi.",
+      "ru": "Ваши ответы произвели на нас отличное впечатление, Керем-бей. Напоследок могли бы вы уточнить ваши зарплатные ожидания и сможете ли предоставить рекомендацию от прежнего руководителя? Наш отдел кадров проведёт собеседования с остальными кандидатами и обязательно свяжется с вами на следующей неделе."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Elbette Selin Hanım, piyasa koşullarına ve bu pozisyonun sorumluluklarına uygun adil bir maaş aralığına açığım; önceki proje müdürümün iletişim bilgilerini de bugün e-posta ile referans olarak iletebilirim. Değerli vaktiniz için ikinize de çok teşekkür ederim, olumlu haberlerinizi heyecanla bekliyorum.",
+      "uz": "Albatta, Selin xonim, bozor sharoiti va ushbu lavozim mas’uliyatlariga mos adolatli maosh oralig‘iga roziman; avvalgi loyiha rahbarimning aloqa ma’lumotlarini ham bugun elektron pochta orqali tavsiyachi sifatida yuborishim mumkin. Qimmatli vaqtingiz uchun ikkalangizga ham katta rahmat, ijobiy xabarlaringizni hayajon bilan kutaman.",
+      "ru": "Конечно, Селин-ханым, я открыт к справедливому диапазону зарплаты, соответствующему рынку и уровню ответственности; контакты прежнего руководителя проекта я отправлю вам сегодня по электронной почте в качестве рекомендации. Большое спасибо обоим за уделённое время, с нетерпением буду ждать ваших новостей."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_b1_21_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Ish suhbatidagi dialogga ko‘ra Kerem o‘tgan qishda hisobot kechikishi xavfini qanday bartaraf etgan va qaysi rivojlanish jihati («gelişim alanı») ustida ishlagan?",
+    "textRu": "Согласно диалогу на собеседовании, как Керем решил проблему с задержкой отчёта прошлой зимой и над какой зоной роста («gelişim alanı») он работал?",
+    "options": [
+      "Taqdimotni bir haftaga kechiktirgan; xorijiy til sertifikati olish ustida ishlagan",
+      "Vazifalarni muhimlik tartibida taqsimlab dizayn bo‘limi bilan hamkorlik qilgan; katta kengash oldidagi taqdimot hayajonini yengish uchun kursga borib sertifikat olgan",
+      "Ma’lumotlarni yolg‘iz qayta yozib chiqqan; kompyuter dasturlash ko‘nikmasini oshirish uchun o‘qigan",
+      "Avvalgi loyiha rahbaridan hisobotni bajarishni so‘ragan; vaqt boshqaruvi bo‘yicha kitob o‘qigan"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kerem «görevleri öncelik sırasına böldüm, tasarım birimiyle yakın iş birliği kurunca raporu zamanında teslim edebildik» deydi; rivojlanish jihati sifatida esa katta kengashlarga qilinadigan taqdimot hayajonini kamaytirish uchun diksiya va taqdimot kursidan sertifikat olganini aytadi.",
+    "explanationRu": "Керем объяснил, что распределил задачи по приоритетам и наладил сотрудничество с отделом дизайна, а для преодоления волнения на крупных презентациях прошёл курс и получил сертификат.",
+    "explanations": [
+      "Ular taqdimotni kechiktirishga majbur bo‘layozgan, ammo hamkorlik tufayli o‘z vaqtida topshirgan; xorijiy til sertifikati tilga olinmagan.",
+      "To‘g‘ri! Ham vazifalarni tartiblab dizayn bo‘limi bilan «iş birliği» qurgani, ham taqdimot hayajoni bo‘yicha kurs o‘qib sertifikat olgani aniq mos.",
+      "Kerem yolg‘iz ishlamagan, aksincha boshqa bo‘lim bilan hamkorlik qilgan.",
+      "Hisobotni rahbariga topshirib qo‘ymagan va kitob o‘qish haqida gapirmagan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "STAR usuli · Ish suhbati",
+      "badgeRu": "Метод STAR · Собеседование",
+      "title": "Tajribani dalillar bilan gapirish formulasi",
+      "titleRu": "Формула аргументированного рассказа об опыте",
+      "turkishText": "Durum → Görev → Eylem → Sonuç  |  iş görüşmesi · öz geçmiş · sorumluluk üstlenmek",
+      "pronunciation": "[İŞ gö-rüş-me-si · öz geç-MİŞ · so-rum-lu-LUK üst-len-mek · pro-JE yü-rüt-mek]",
+      "uzExplanation": "Ish suhbatida shunchaki «Men tajribali va intizomliman» deyish yetarli emas. STAR qolipida avval vaziyatni («Geçen yıl ... aksamıştı»), so‘ngra o‘z harakatingizni («çözüm odaklı yaklaşıp ... üstlendim») va aniq natijani («zamanında teslim edebildik») ayting.",
+      "ruExplanation": "На собеседовании недостаточно просто назвать себя опытным. По методу STAR сначала опишите ситуацию, затем свои конкретные действия и измеримый результат."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Sifatdosh + Ravishdosh · B1",
+      "badgeRu": "Причастия и деепричастия · B1",
+      "title": "Yutuq va loyihalarni bir nafasda bog‘lash",
+      "titleRu": "Связный рассказ о проектах и достижениях",
+      "turkishText": "Yürüttüğüm proje · Sorumluluk üstlenerek · Paniklemektense çözüm üretmek · Pratik yaptıkça gelişmek",
+      "pronunciation": "-dığım (qilganim) · -arak (qilib) · -maktansa (dan ko‘ra) · -dıkça (gani sari)",
+      "uzExplanation": "B1 nutqida qisqa uzuq gaplar o‘rniga «beş kişilik ekipte yürüttüğüm proje» (sifatdosh), «sorumluluk üstlenerek» (usul ravishdoshi), «paniklemektense çözüm odaklı düşünmek» (afzal ko‘rish) va «pratik yaptıkça» (progressiv ravishdosh) qoliplari nutqingizga professional ohang beradi.",
+      "ruExplanation": "В речи уровня B1 причастия (-dığım) и деепричастия (-arak, -maktansa, -dıkça) позволяют логично и профессионально связывать действия, причины и результаты."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Shart, Maqsad va Dolaylı Anlatım",
+      "badgeRu": "Условие, цель и косвенная речь",
+      "title": "Karyera maqsadlari va boshqalar bahosini yetkazish",
+      "titleRu": "Формулировка целей и передача отзывов",
+      "turkishText": "Uzmanlık kazanmayı hedefliyorum. | Fırsat bulursam terfi alabilirim. | Yöneticim uyumlu çalıştığımı belirtti.",
+      "pronunciation": "-mayı hedeflemek · -(I)rsam / -saydım · -dığını belirtti / söyledi",
+      "uzExplanation": "Rejangizni «-mayı hedefliyorum» bilan, shartli taxminni «fırsat bulursam / aksaklık çıksaydı» bilan, avvalgi rahbar yoki murabbiyingizning siz haqingizdagi ijobiy fikrini esa «-dığını söyledi / belirtti» (dolaylı anlatım) bilan dalillang.",
+      "ruExplanation": "О целях говорите через «-mayı hedefliyorum», гипотетические ситуации разбирайте с «-(I)rsam / -saydım», а отзывы прежних руководителей передавайте через косвенную речь «-dığını belirtti»."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Karyera va shaxsiy fazilatlar",
+      "badgeRu": "Карьера и личные качества",
+      "title": "Ish beruvchilar eng ko‘p qadrlaydigan so‘zlar",
+      "titleRu": "Ключевые качества и термины для работодателя",
+      "turkishText": "çözüm odaklı · disiplinli · uyumlu · yaratıcı · girişken · yetkinlik · zaman yönetimi · stresle başa çıkmak · referans",
+      "pronunciation": "[çö-ZÜM o-dak-LI · di-sip-lin-Lİ · u-yum-LU · gi-riş-KEN · yet-kin-LİK · re-fe-RANS]",
+      "uzExplanation": "«güçlü yön» (kuchli tomon) haqida gapirganda «çözüm odaklı, disiplinli, uyumlu, yaratıcı, girişken» sifatlarini aniq loyiha misoli bilan birga keltiring. «gelişim alanı» (rivojlanish jihati) ni esa kamchilik emas, ustida ishlayotgan maqsadingiz sifatida ko‘rsating.",
+      "ruExplanation": "Описывая «güçlü yön», подкрепляйте прилагательные «çözüm odaklı, disiplinli, uyumlu, yaratıcı, girişken» реальными кейсами. «Gelişim alanı» подавайте как направление активного развития."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe",
+      "badgeRu": "Узбекский ↔ Турецкий",
+      "title": "«Tajriba ko‘rmoq / loyiha olib bormoq» — so‘zma-so‘z tarjima qilmang!",
+      "titleRu": "Не переводите дословно «tajriba ko‘rmoq» и «loyiha olib bormoq»!",
+      "turkishText": "tecrübe edinmek / kazanmak  |  proje yürütmek  |  sorumluluk üstlenmek  |  işe almak",
+      "pronunciation": "tecrübe görmek ❌ → tecrübe edinmek ✅ · proje götürmek ❌ → proje yürütmek ✅",
+      "uzExplanation": "O‘zbek tilidagi «tajriba orttirmoq / ko‘rmoq» turk tilida «tecrübe görmek» emas, «tecrübe edinmek / kazanmak»; «loyiha olib bormoq» — «proje götürmek» emas, «proje yürütmek»; «mas’uliyatni bo‘yniga olmoq» — «sorumluluk üstlenmek» tarzida qo‘llanadi.",
+      "ruExplanation": "По-турецки «приобрести опыт» — «tecrübe edinmek / kazanmak» (а не «görmek»), «вести проект» — «proje yürütmek» (а не «götürmek»), «взять ответственность» — «sorumluluk üstlenmek».",
+      "wrongUzbekTransfer": "Önceki şirkette üç yıl tecrübe gördüm ve iki büyük proje götürdüm. (❌)",
+      "naturalTurkish": "Önceki şirkette üç yıl tecrübe edindim ve iki büyük proje yürüttüm."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Rezyume tuzog‘i!",
+      "badgeRu": "Ложный друг · Ловушка в резюме!",
+      "title": "bekâr ≠ bekor (ishsiz) · başvurmak ≠ bosh urmoq!",
+      "titleRu": "bekâr — холост/не замужем, а НЕ безработный; başvurmak — подать заявку!",
+      "turkishText": "Medeni Durum: Bekâr  |  Şu an çalışmıyorum (işsizim)  |  Pozisyona başvurmak",
+      "pronunciation": "[be-KÂR = uylanmagan / turmushga chiqmagan · baş-vur-MAK = rasmiy ariza topshirmoq]",
+      "uzExplanation": "Turkcha «öz geçmiş» (rezyume) shaklida «Medeni Durum: Bekâr» qatori turmush qurmaganlikni bildiradi — o‘zbekcha «bekor / ishsiz» ma’nosini EMAS! Shuningdek, «iş ilanına başvurmak» rasmiy ariza topshirish demakdir, o‘zbekcha «bosh urmoq» (iltijo qilish) ma’nosida emas.",
+      "ruExplanation": "В турецком резюме строка «Medeni Durum: Bekâr» означает «холост / не замужем», а вовсе не «безработный» (как узб. bekor). А «başvurmak» — нейтральный глагол «подать заявку на вакансию».",
+      "wrongUzbekTransfer": "Şu an bekâr olduğum için hemen işe başlayabilirim. (❌)",
+      "naturalTurkish": "Şu an müsait olduğum için yeni pozisyona hemen başlayabilirim."
+    }
+  ],
+  "grammarLab": {
+    "title": "Sifatdosh va yumshash zanjiri: hedef → hedefle → hedefledik → hedeflediğim",
+    "titleRu": "Цепочка глагола, причастия и озвончения: hedef → hedefle → hedefledik → hedeflediğim",
+    "root": "hedef",
+    "rootMeaningUz": "maqsad",
+    "rootMeaningRu": "цель",
+    "harmonyType": "consonant_mutation",
+    "chain": [
+      {
+        "suffix": "-le",
+        "surfaceForm": "hedefle",
+        "triggerVowel": "e (ince)",
+        "ruleNoteUz": "Otdan fe’l yasovchi «-le» qo‘shimchasi ingichka «e» unlisiga moslashib «maqsad qilmoq» fe’l o‘zagini yasaydi.",
+        "ruleNoteRu": "Отглагольный суффикс «-le» после мягкой «e» образует глагольную основу «ставить целью».",
+        "meaningUz": "maqsad qilmoq (o‘zak)",
+        "meaningRu": "ставить целью (основа)"
+      },
+      {
+        "suffix": "-dik",
+        "surfaceForm": "hedefledik",
+        "triggerVowel": "e (ince, düz)",
+        "ruleNoteUz": "Obyekt sifatdoshi qo‘shimchasi «-dik» ingichka lablanmagan unlidan keyin aynan «-dik» shaklida qo‘shiladi.",
+        "ruleNoteRu": "Аффикс объектного причастия «-dik» после мягкой негубной «e» принимает форму «-dik».",
+        "meaningUz": "maqsad qilgan (negiz)",
+        "meaningRu": "намеченный (основа причастия)"
+      },
+      {
+        "suffix": "-im (k→ğ)",
+        "surfaceForm": "hedeflediğim",
+        "triggerVowel": "i (ince) + k→ğ",
+        "ruleNoteUz": "1-shaxs egalik «-im» qo‘shilganda «k» undoshi yumshab «ğ» ga aylanadi: «hedeflediğim pozisyon».",
+        "ruleNoteRu": "Перед гласным аффикса 1-го лица «-im» буква «k» озвончается в «ğ»: «hedeflediğim pozisyon».",
+        "meaningUz": "men maqsad qilgan",
+        "meaningRu": "намеченный мной"
+      }
+    ],
+    "challengePromptUz": "«Men olib borgan / boshqargan loyiha» birikmasida «yürütmek» fe’lining «-dık» sifatdoshi va 1-shaxs egalik shakli qaysi?",
+    "challengePromptRu": "Выберите верную форму причастия «-dık» с 1-м лицом от глагола «yürütmek» для фразы «проект, который я вёл»:",
+    "challengeStem": "Önceki şirketimde ___ proje (yürüt- + -dük + -üm)",
+    "challengeOptions": [
+      "yürütdüğüm",
+      "yürüttüğüm",
+      "yürüttüküm",
+      "yürütdüküm"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "«yürüt-» jarangsiz «t» bilan tugagani uchun «d → t» benzeşmesi yuz beradi (yürüttük), so‘ng «-üm» oldidan «k → ğ» yumshashi bilan «yürüttüğüm» hosil bo‘ladi.",
+    "explanationRu": "После глухой «t» происходит оглушение «d → t» («yürüttük»), а перед гласной «-üm» конечная «k» озвончается в «ğ»: «yürüttüğüm»."
+  },
+  "speaking": {
+    "scenario": "Ish suhbatida o‘z tajribangiz, kuchli tomonlaringiz va 3 yillik karyera maqsadingizni asoslab gapirish",
+    "scenarioRu": "Аргументированный рассказ на собеседовании о своём опыте, сильных сторонах и карьерных целях на 3 года",
+    "targetPhrase": "Önceki ekibimde yürüttüğüm projelerde sorumluluk üstlenerek çözüm odaklı çalışmayı öğrendim; şimdi bu tecrübemi şirketinizin hedeflerine değer katmak için kullanmak istiyorum.",
+    "pronunciationGuide": "[ön-ce-Kİ e-ki-bim-DE yü-rüt-tü-Ü:M pro-je-ler-DE so-rum-lu-LUK üst-le-NE-rek çö-ZÜM o-dak-LI ça-lış-ma-YI ö:-ren-DİM · ŞİM-di bu tec-rü-be-Mİ şir-ke-ti-ni-ZİN he-def-le-ri-NE de-YER kat-MAK İ-çin kul-lan-MAK is-Tİ-yo-rum]",
+    "meaningUz": "Avvalgi jamoamda olib borgan loyihalarimda mas’uliyatni zimmamga olib yechimga yo‘naltirilgan holda ishlashni o‘rgandim; endi bu tajribamni kompaniyangiz maqsadlariga hissa qo‘shish uchun qo‘llamoqchiman.",
+    "meaningRu": "В проектах, которые я вёл в прежней команде, я научился брать ответственность и работать на результат; теперь я хочу применить этот опыт, чтобы принести пользу целям вашей компании.",
+    "roleplayPromptTr": "Hoş geldiniz! Bize kısaca önceki tecrübelerinizden, en güçlü yönünüzden ve bu pozisyona neden başvurduğunuzdan bahseder misiniz?",
+    "roleplayPromptUz": "Xush kelibsiz! Bizga qisqacha avvalgi tajribalaringiz, eng kuchli tomoningiz va nima uchun ushbu lavozimga ariza topshirganingiz haqida gapirib berasizmi?",
+    "roleplayPromptRu": "Добро пожаловать! Расскажите нам кратко о вашем предыдущем опыте, самой сильной стороне и о том, почему вы откликнулись на эту вакансию.",
+    "modelReplies": [
+      "Teşekkür ederim! Son iki yıldır dört kişilik bir ekipte veri raporlama süreçlerini yürütüyordum. En güçlü yönüm zaman yönetimi ve disiplinli çalışmaktır; ilanınızdaki pozisyon uzun vadeli uzmanlık hedeflerime tam olarak uyduğu için başvurdum.",
+      "Memnuniyetle! Staj ve çalışma dönemimde müşteri iletişimi konusunda önemli tecrübe edindim, özellikle yoğun dönemlerde stresle başa çıkmayı öğrendim. Yaratıcı ve uyumlu bir ekipte yeni sorumluluklar üstlenerek kariyerimi geliştirmeyi hedefliyorum."
+    ],
+    "tipsUz": [
+      "«Benim çok iyi becerilerim var» kabi umumiy gap o‘rniga raqam va aniq vaziyat ayting («dört kişilik ekipte», «aylık raporu zamanında teslim ettik»).",
+      "Kuchli tomoningizni aytgach, darhol uni ariza topshirayotgan kompaniya foydasiga bog‘lang («şirketinize değer katmayı hedefliyorum»)."
+    ],
+    "tipsRu": [
+      "Вместо общих фраз приводите конкретные факты и цифры («dört kişilik ekipte», «raporu zamanında teslim ettik»).",
+      "Связывайте свои сильные стороны напрямую с пользой для работодателя («şirketinize değer katmayı hedefliyorum»)."
+    ]
+  },
+  "reading": {
+    "title": "Ish suhbatida ajralib turish sirlari: tayyorgarlik, dalilli nutq va aniq maqsad",
+    "titleRu": "Как выделиться на собеседовании: подготовка, аргументация и ясность целей",
+    "passageTr": "Başarılı bir iş görüşmesi, görüşme odasına girmeden günler önce yapılan sistemli bir hazırlıkla başlar. Öncelikle başvuracağınız iş ilanında aranan yetkinlikleri dikkatle incelemeli ve öz geçmişinizi bu pozisyonun gerekliliklerine göre güncellemelisiniz. İşverenler yalnızca diploma derecesine ya da alınan sertifika sayısına değil, adayın şirketi ne kadar tanıdığına ve kurumsal kültüre uyum sağlayıp sağlayamayacağına da büyük önem verir. Bu nedenle görüşme öncesinde firmanın yürüttüğü son projeleri araştırmak, konuşmanız sırasında samimi ve bilinçli bir ilgi sergilemenizi kolaylaştırır.\n\nSohbet sırasında en sık karşılaşılan bölüm, geçmiş tecrübelerin somut örneklerle anlatıldığı davranışsal sorulardır. Örneğin, yönetici size yoğun bir dönemde stresle başa çıkmak için ne yaptığınızı sorduğunda yalnızca sakin biri olduğunuzu söylemek yerine yaşadığınız gerçek bir olayı paylaşmalısınız. Hangi sorumluluğu üstlendiğinizi, zaman yönetimini nasıl planladığınızı ve ekip çalışması ya da birimler arası iş birliği sayesinde sorunu nasıl çözdüğünüzü adım adım aktardığınızda çözüm odaklı bir uzman profili çizersiniz. Aynı şekilde güçlü yönlerinizi disiplinli, yaratıcı veya girişken yapınızla ilişkilendirirken gelişim alanınızı da gizlememeli, bu eksikliği gidermek için attığınız somut adımları açıkça ifade etmelisiniz.\n\nGörüşmenin son aşamasında kariyer planınız, terfi beklentiniz ve maaş aralığınız gündeme gelebilir. Önümüzdeki yıllarda hangi uzmanlık dalında derinleşmeyi hedeflediğinizi gerçekçi biçimde açıklamanız, işverene uzun vadeli çalışmayı düşündüğünüz mesajını verir. Ayrıca önceki yöneticilerinizden alabileceğiniz güvenilir bir referans listesini hazır bulundurmak ve görüşme sonunda pozisyonun günlük iş akışı hakkında bilinçli sorular sormak, diğer adaylar arasında olumlu bir izlenim bırakmanızı sağlar.",
+    "question": {
+      "id": "q_tr_b1_21_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Maqolaning birinchi xatboshisiga ko‘ra ish beruvchilar diplom va sertifikatlardan tashqari nomzodning yana nimasi haqida jiddiy xulosa chiqaradi?",
+      "textRu": "Согласно первому абзацу статьи, на что ещё, помимо диплома и сертификатов, обращают серьёзное внимание работодатели?",
+      "options": [
+        "Nomzodning qancha xorijiy shaharda sayohat qilganiga",
+        "Nomzodning kompaniyani qay darajada o‘rganganiga va korporativ madaniyatga moslasha olish-olmasligiga",
+        "Nomzodning oilaviy ahvoli va yashash manziliga",
+        "Nomzodning suhbatga nechta tayyor taqdimot olib kelganiga"
+      ],
+      "correctIndex": 1,
+      "explanation": "Birinchi xatboshida «adayın şirketi ne kadar tanıdığına ve kurumsal kültüre uyum sağlayıp sağlayamayacağına da büyük önem verir» deb aniq yozilgan.",
+      "explanationRu": "В первом абзаце указано, что работодатели придают большое значение тому, насколько кандидат знает компанию и сможет ли адаптироваться к корпоративной культуре.",
+      "explanations": [
+        "Sayohatlar haqida maqolada hech narsa deyilmagan.",
+        "To‘g‘ri! Kompaniyani tanish va korporativ madaniyatga moslashish qobiliyati birinchi xatboshida alohida ta’kidlangan.",
+        "Oilaviy ahvol va yashash manzili ish beruvchi mezoni sifatida keltirilmagan.",
+        "Suhbatga bir nechta taqdimot olib kelish talabi matnda yo‘q."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_b1_21_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Ikkinchi xatboshiga ko‘ra nomzod «gelişim alanı» (rivojlantirish kerak bo‘lgan jihat) haqidagi savolga qanday yondashishi kerak?",
+        "textRu": "Как, согласно второму абзацу, кандидату следует отвечать на вопрос о зоне роста («gelişim alanı»)?",
+        "options": [
+          "Hech qanday kamchiligi yo‘qligini qat’iy ta’kidlashi kerak",
+          "Faqat o‘zining kuchli tomonlarini takrorlab savoldan chetga chiqishi kerak",
+          "Rivojlanish jihatini yashirmasligi va bu kamchilikni bartaraf etish uchun qo‘ygan aniq qadamlarini ochiq aytishi kerak",
+          "Avvalgi jamoasi va hamkasblarining kamchiliklarini sanab berishi kerak"
+        ],
+        "correctIndex": 2,
+        "explanation": "Matnda «gelişim alanınızı da gizlememeli, bu eksikliği gidermek için attığınız somut adımları açıkça ifade etmelisiniz» deb tavsiya berilgan.",
+        "explanationRu": "В статье рекомендуется не скрывать зону роста, а открыто рассказать о конкретных шагах, предпринятых для её улучшения.",
+        "explanations": [
+          "Kamchilikni inkor qilish yoki yashirish aksincha maqolada rad etilgan.",
+          "Savoldan qochish emas, aniq chora-tadbirlarni tushuntirish tavsiya qilingan.",
+          "To‘g‘ri! Rivojlanish jihatini yashirmay, uni yaxshilash yo‘lidagi amaliy qadamlarni bayon etish kerak.",
+          "Boshqalarni ayblash haqida matnda hech qanday tavsiya yo‘q."
+        ]
+      },
+      {
+        "id": "q_tr_b1_21_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Uchinchi xatboshiga ko‘ra suhbat yakunida nomzod boshqa nomzodlar orasida ijobiy taassurot qoldirish uchun nimalarga e’tibor berishi lozim?",
+        "textRu": "На что, согласно третьему абзацу, стоит обратить внимание в конце собеседования, чтобы произвести положительное впечатление среди других кандидатов?",
+        "options": [
+          "Mutaxassislik maqsadini real bayon etish, ishonchli tavsiyachilar ro‘yxatini tayyor saqlash hamda lavozimning kundalik ish jarayoni haqida ongli savollar berish",
+          "Suhbat oxirida hech qanday savol bermasdan tezda xonadan chiqib ketish",
+          "Birinchi oydayoq rahbarlik lavozimiga ko‘tarilishni shart qilib qo‘yish",
+          "Faqat maosh miqdori haqida uzoq tortishib, ish vazifalarini so‘ramaslik"
+        ],
+        "correctIndex": 0,
+        "explanation": "Uchinchi xatboshida real mutaxassislik maqsadi, ishonchli «referans» ro‘yxati hamda lavozimning kundalik ish jarayoni («günlük iş akışı») haqida ongli savollar berish alohida ta’kidlangan.",
+        "explanationRu": "В третьем абзаце отмечены реалистичные карьерные цели, готовый список надёжных рекомендателей («referans») и осмысленные вопросы о ежедневных рабочих процессах.",
+        "explanations": [
+          "To‘g‘ri! Uchala omil ham uchinchi xatboshida aynan ijobiy taassurot kaliti sifatida ko‘rsatilgan.",
+          "Matn aksincha suhbat yakunida ongli savollar berishni tavsiya qiladi.",
+          "Matnda real («gerçekçi») karyera rejasini tushuntirish aytilgan, shart qo‘yish emas.",
+          "Faqat maosh haqida tortishish haqida matnda gap yo‘q."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_b1_21_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "medium",
+      "text": "Ish suhbatidagi javobda «stresle başa çıkmak» iborasini «-maya çalışırım» tuzilmasiga moslab yozing:",
+      "textRu": "Допишите выражение «stresle başa çıkmak» в нужной форме перед «çalışırım» в ответе на собеседовании:",
+      "blankTemplate": "— Yoğun teslim tarihlerinde nasıl çalışırsınız?\n— Görevleri öncelik sırasına göre planlayarak stresle ___ çalışırım.",
+      "acceptedAnswers": [
+        "başa çıkmaya",
+        "Başa çıkmaya"
+      ],
+      "explanation": "«çalışmak» (harakat qilmoq) fe’li o‘zidan oldin «-maya / -meye» harakat nomini talab qiladi: «stresle başa çıkmaya çalışırım».",
+      "explanationRu": "Глагол «çalışmak» (стараться) требует перед собой форму «-maya / -meye»: «stresle başa çıkmaya çalışırım».",
+      "wrongFeedback": "«başa çıkmak» fe’lidan «-mak» o‘rniga «-maya» shaklini qo‘ying: başa çıkmaya.",
+      "wrongFeedbackRu": "Замените инфинитив «-mak» в «başa çıkmak» на «-maya»: başa çıkmaya."
+    },
+    "freePrompt": {
+      "id": "q_tr_b1_21_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 100,
+      "text": "O‘zingiz orzu qilgan lavozimga ariza topshirish uchun kadrlar bo‘limiga («İnsan Kaynakları») kamida 100 so‘zlik turkcha motivatsion xat («ön yazı») yozing. Xatda qaysi «iş ilanı / pozisyon» uchun murojaat qilayotganingizni, avvalgi «tecrübe / proje» misolingizni, bitta «güçlü yön» va bitta «gelişim alanı» ngizni, 3–5 yillik «kariyer / uzmanlık» maqsadingizni hamda «referans» ulasha olishingizni B1 tuzilmalari bilan bayon qiling.",
+      "textRu": "Напишите мотивационное письмо («ön yazı») не менее 100 слов на турецком языке в отдел кадров («İnsan Kaynakları») на желаемую должность. Укажите вакансию («iş ilanı / pozisyon»), конкретный пример опыта или проекта («tecrübe / proje»), одну сильную сторону («güçlü yön»), одну зону роста («gelişim alanı»), карьерные цели («kariyer / uzmanlık») и готовность предоставить рекомендации («referans»).",
+      "contextSnippet": "Yordamchi qoliplar: Sayın İnsan Kaynakları Ekibi, ... | ... pozisyonuna başvurmak istiyorum | Önceki ekibimde yürüttüğüm ... | En güçlü yönüm ... | Uzun vadede ... hedefliyorum",
+      "sampleResponse": "Sayın İnsan Kaynakları Ekibi, internet sitenizde yayımlanan veri analisti pozisyonuna büyük bir heyecanla başvurmak istiyorum. Geçen iki yıl boyunca orta ölçekli bir lojistik şirketinde dört kişilik bir ekiple haftalık raporlama süreçlerini yürütüyordum ve müşteri taleplerini analiz etme sorumluluğunu üstlendim. Yoğun dönemlerde zaman yönetimini planlayıp satış birimiyle yakın iş birliği kurunca rapor teslim süremizi iki gün kısaltmayı başardık. En güçlü yönüm çözüm odaklı yaklaşımım, disiplinli çalışma alışkanlığım ve ekip içinde kurduğum açık iletişimdir. Gelişim alanım olarak ise büyük yönetim sunumlarında daha akıcı konuşabilmek için yakın zamanda etkili sunum eğitimi alıp sertifika kazandım. Önümüzdeki yıllarda şirketinizde veri stratejisi alanında derin bir uzmanlık edinmeyi ve yaratıcı projelere liderlik etmeyi hedefliyorum. Dilerseniz önceki yöneticimin iletişim bilgilerini referans olarak paylaşabilir, öz geçmişimi yüz yüze bir iş görüşmesinde ayrıntılı biçimde anlatabilirim. İlginiz için şimdiden teşekkür ederim.",
+      "rubricCriteria": [
+        {
+          "id": "b1_21_w_c1",
+          "labelUz": "Xat kamida 100 ta tabiiy turkcha so‘zdan iborat bo‘lib, rasmiy kirish, tajriba/loyiha misoli, kuchli tomon, rivojlanish jihati, maqsad va yakuniy murojaatga ega",
+          "labelRu": "Письмо содержит минимум 100 турецких слов и включает обращение, пример опыта, сильную сторону, зону роста, карьерную цель и вежливое завершение"
+        },
+        {
+          "id": "b1_21_w_c2",
+          "labelUz": "Dars lug‘atidan kamida 8 ta ish suhbati atamasi (pozisyon, öz geçmiş, ekip, yürütmek, üstlenmek, iş birliği, çözüm odaklı, güçlü yön, gelişim alanı, uzmanlık, referans va b.) o‘rinli qo‘llangan",
+          "labelRu": "Уместно использовано минимум 8 терминов урока (pozisyon, öz geçmiş, ekip, yürütmek, üstlenmek, iş birliği, çözüm odaklı, güçlü yön, gelişim alanı, uzmanlık, referans и др.)"
+        },
+        {
+          "id": "b1_21_w_c3",
+          "labelUz": "B1 grammatikasi — sifatdosh/ravishdoshlar (yayımlanan, planlayıp, kurunca), qo‘shma zamon (yürütüyordum), shart (dilerseniz) va maqsad (-mayı hedefliyorum) to‘g‘ri ishlatilgan",
+          "labelRu": "Верно применены конструкции B1: причастия/деепричастия, сложное время, условие и целевой оборот (-mayı hedefliyorum)"
+        },
+        {
+          "id": "b1_21_w_c4",
+          "labelUz": "O‘zbekcha kalkalar («tecrübe görmek», «bekâr = ishsiz») ishlatilmagan va turkcha imlo me’yorlariga amal qilingan",
+          "labelRu": "Отсутствуют узбекские кальки («tecrübe görmek», «bekâr = безработный»), соблюдена турецкая орфография"
+        }
+      ],
+      "explanation": "Namunaviy xatda STAR dalillash, muvozanatli kuchli tomon va rivojlanish jihati, aniq karyera maqsadi hamda B1 bog‘lamalari professional uslubda uyg‘unlashtirilgan.",
+      "explanationRu": "В образце мотивационного письма сочетаются конкретный кейс по методу STAR, сбалансированное описание сильных сторон и зоны роста, ясная цель и грамматика B1."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_b1_21_trap",
+      "skillDomain": "vocab",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "Nomzod «Hozir ishlamayotganim (bo‘sh ekanim) uchun darhol ish boshlay olaman va avvalgi kompaniyamda uch yil tajriba orttirdim» gapida «bekâr» soxta ekvivalenti hamda «tecrübe görmek» kalkasini ishlatib xato qildi. Eng tabiiy turkcha tuzatishni tanlang:",
+      "textRu": "Кандидат допустил ошибки, использовав ложный друг «bekâr» и кальку «tecrübe görmek» во фразе «Поскольку я сейчас не работаю, могу приступить сразу, а в прежней компании я приобрёл три года опыта». Выберите верный турецкий вариант:",
+      "sentenceWithError": "Şu an bekâr olduğum için hemen işe başlayabilirim ve önceki şirketimde üç yıl tecrübe gördüm.",
+      "options": [
+        "Şu an bekâr kaldığım için hemen işe başlayabilirim ve önceki şirketimde üç yıl deney gördüm.",
+        "Şu an çalışmadığım için hemen işe başlayabilirim ve önceki şirketimde üç yıl tecrübe edindim.",
+        "Şu an çalışmadığım için hemen işe başlayabilirim ve önceki şirketimde üç yıl tecrübe baktım.",
+        "Şu an evli olmadığım için hemen işe başlayabilirim ve önceki şirketimde üç yıl proje götürdüm."
+      ],
+      "correctIndex": 1,
+      "explanation": "Turk tilida «bekâr» = uylanmagan/turmushga chiqmagan («bo‘sh / ishlamayotgan» = çalışmıyorum / müsaitim); «tajriba orttirmoq» esa «tecrübe görmek» emas, «tecrübe edinmek / kazanmak»dir.",
+      "explanationRu": "В турецком «bekâr» означает «не состоящий в браке», а «не работаю» — «çalışmıyorum»; «приобрести опыт» — «tecrübe edinmek / kazanmak» (не «görmek»).",
+      "explanations": [
+        "«bekâr» oilaviy holatni bildiradi, «deney» esa laboratoriya tajribasi demakdir.",
+        "To‘g‘ri! «çalışmadığım için» va «tecrübe edindim» professional va 100% tabiiy turkcha.",
+        "«tecrübe bakmak» birikmasi turk tilida mavjud emas.",
+        "«evli olmadığım için» ma’noni buzadi, «proje götürmek» esa noto‘g‘ri fe’l tanlovi (to‘g‘risi: proje yürütmek)."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_b1_21_001",
+      "lemma": "iş görüşmesi",
+      "pos": "tamlama",
+      "uz": "ish suhbati",
+      "ru": "собеседование при приёме на работу",
+      "exampleTr": "Yarınki iş görüşmesine hazırlanırken şirketin son projelerini ve çalışma kültürünü ayrıntılı biçimde inceledim.",
+      "exampleUz": "Ertangi ish suhbatiga tayyorlanar ekanman, kompaniyaning so‘nggi loyihalari va ish madaniyatini batafsil o‘rgandim.",
+      "exampleRu": "Готовясь к завтрашнему собеседованию, я подробно изучил последние проекты и корпоративную культуру компании.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_21_002",
+      "lemma": "öz geçmiş",
+      "pos": "tamlama",
+      "uz": "rezyume, tarjimayi hol (CV)",
+      "ru": "резюме, автобиография",
+      "exampleTr": "Başvuru yapmadan önce öz geçmişimi güncelledim ve tamamladığım staj projelerini açıkça ekledim.",
+      "exampleUz": "Ariza topshirishdan oldin rezyumemni yangiladim va bajargan amaliyot loyihalarimni aniq qilib qo‘shdim.",
+      "exampleRu": "Перед подачей заявки я обновил своё резюме и чётко указал завершённые проекты со стажировки.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_21_003",
+      "lemma": "kariyer",
+      "pos": "isim",
+      "uz": "karyera, kasbiy yo‘l",
+      "ru": "карьера, профессиональный путь",
+      "exampleTr": "Önümüzdeki beş yıl içinde eğitim teknolojileri alanında uzmanlaşarak kalıcı bir kariyer kurmayı hedefliyorum.",
+      "exampleUz": "Yaqin besh yil ichida ta’lim texnologiyalari sohasida ixtisoslashib mustahkam karyera qurishni maqsad qilganman.",
+      "exampleRu": "В ближайшие пять лет я стремлюсь специализироваться в сфере образовательных технологий и построить прочную карьеру.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_21_004",
+      "lemma": "pozisyon",
+      "pos": "isim",
+      "uz": "lavozim, ish o‘rni",
+      "ru": "должность, позиция, вакансия",
+      "exampleTr": "İlandaki veri analisti pozisyonu hem eğitim geçmişime hem de uzun vadeli hedeflerime tam olarak uyuyor.",
+      "exampleUz": "E’londagi ma’lumotlar tahlilchisi lavozimi ham ta’lim yo‘nalishimga, ham uzoq muddatli maqsadlarimga to‘liq mos keladi.",
+      "exampleRu": "Должность аналитика данных из объявления полностью соответствует моему образованию и долгосрочным целям.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_21_005",
+      "lemma": "iş ilanı",
+      "pos": "tamlama",
+      "uz": "ish e’loni, vakansiya",
+      "ru": "объявление о вакансии",
+      "exampleTr": "İş ilanında aranan nitelikleri dikkatlice okuyup her beceri için somut bir örnek hazırladım.",
+      "exampleUz": "Ish e’lonida so‘ralgan talablarni diqqat bilan o‘qib har bir ko‘nikma uchun aniq misol tayyorladim.",
+      "exampleRu": "Внимательно изучив требования в объявлении о вакансии, я подготовил конкретный пример для каждого навыка.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_21_006",
+      "lemma": "işveren",
+      "pos": "isim",
+      "uz": "ish beruvchi",
+      "ru": "работодатель",
+      "exampleTr": "Çoğu işveren yalnızca diploma notuna değil, adayın problem çözme becerisine ve öğrenme isteğine de bakar.",
+      "exampleUz": "Ko‘pchilik ish beruvchilar faqat diplom bahosiga emas, nomzodning muammo yechish qobiliyati va o‘rganish ishtiyoqiga ham qaraydi.",
+      "exampleRu": "Большинство работодателей смотрят не только на оценки в дипломе, но и на умение кандидата решать задачи и желание учиться.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_21_007",
+      "lemma": "aday",
+      "pos": "isim",
+      "uz": "nomzod",
+      "ru": "кандидат, претендент",
+      "exampleTr": "İkinci aşamaya kalan tüm adaylar cuma günü teknik ekip yöneticisiyle çevrim içi görüşme yapacak.",
+      "exampleUz": "Ikkinchi bosqichga o‘tgan barcha nomzodlar juma kuni texnik jamoa rahbari bilan onlayn suhbat o‘tkazadi.",
+      "exampleRu": "Все кандидаты, прошедшие во второй этап, в пятницу проведут онлайн-собеседование с руководителем технической команды.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_21_008",
+      "lemma": "insan kaynakları",
+      "pos": "tamlama",
+      "uz": "kadrlar bo‘limi, inson resurslari (HR)",
+      "ru": "отдел кадров, управление персоналом",
+      "exampleTr": "İnsan kaynakları uzmanı görüşmenin sonunda değerlendirme sürecinin bir hafta süreceğini bildirdi.",
+      "exampleUz": "Kadrlar bo‘limi mutaxassisi suhbat yakunida baholash jarayoni bir hafta davom etishini ma’lum qildi.",
+      "exampleRu": "В конце собеседования специалист отдела кадров сообщил, что процесс оценки займёт одну неделю.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_21_009",
+      "lemma": "ekip",
+      "pos": "isim",
+      "uz": "jamoa, guruh",
+      "ru": "команда, коллектив",
+      "exampleTr": "Geçen yıl beş kişilik bir yazılım ekibinde çalışarak hem teknik hem de iletişim becerilerimi geliştirdim.",
+      "exampleUz": "O‘tgan yili besh kishilik dasturlash jamoasida ishlab ham texnik, ham muloqot ko‘nikmalarimni rivojlantirdim.",
+      "exampleRu": "В прошлом году я работал в команде разработчиков из пяти человек и развил как технические, так и коммуникативные навыки.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_21_010",
+      "lemma": "ekip çalışması",
+      "pos": "tamlama",
+      "uz": "jamoaviy ish",
+      "ru": "командная работа",
+      "exampleTr": "Büyük ölçekli projeleri zamanında tamamlamak için düzenli iletişim ve uyumlu bir ekip çalışması şarttır.",
+      "exampleUz": "Yirik loyihalarni o‘z vaqtida yakunlash uchun muntazam muloqot va ahil jamoaviy ish shartdir.",
+      "exampleRu": "Для своевременного завершения крупных проектов необходимы регулярная связь и слаженная командная работа.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_21_011",
+      "lemma": "iş birliği",
+      "pos": "tamlama",
+      "uz": "hamkorlik",
+      "ru": "сотрудничество, взаимодействие",
+      "exampleTr": "Tasarım ve pazarlama birimleriyle kurduğumuz yakın iş birliği sayesinde kampanya hedeflerimizi aştık.",
+      "exampleUz": "Dizayn va marketing bo‘limlari bilan yo‘lga qo‘ygan yaqin hamkorligimiz tufayli kampaniya rejalaridan ham yuqori natija ko‘rsatdik.",
+      "exampleRu": "Благодаря тесному сотрудничеству с отделами дизайна и маркетинга мы перевыполнили цели кампании.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_21_012",
+      "lemma": "beceri",
+      "pos": "isim",
+      "uz": "ko‘nikma, mahorat",
+      "ru": "навык, умение, мастерство",
+      "exampleTr": "Mülakatta yalnızca teorik bilgimi değil, önceki işimde kazandığım pratik becerileri de örneklerle anlattım.",
+      "exampleUz": "Suhbatda nafaqat nazariy bilimimni, balki avvalgi ishimda orttirgan amaliy ko‘nikmalarimni ham misollar bilan aytdim.",
+      "exampleRu": "На собеседовании я с примерами рассказал не только о теоретических знаниях, но и о практических навыках с прошлой работы.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_21_013",
+      "lemma": "yetenek",
+      "pos": "isim",
+      "uz": "qobiliyat, iste’dod",
+      "ru": "способность, талант, одарённость",
+      "exampleTr": "Karmaşık tabloları sade grafiklere dönüştürme yeteneğim sunumlarda yöneticilerin işini çok kolaylaştırıyor.",
+      "exampleUz": "Murakkab jadvallarni sodda grafiklarga aylantirish qobiliyatim taqdimotlarda rahbarlar ishini ancha yengillashtiradi.",
+      "exampleRu": "Моя способность превращать сложные таблицы в понятные графики сильно упрощает работу руководителей на презентациях.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_21_014",
+      "lemma": "tecrübe",
+      "pos": "isim",
+      "uz": "tajriba, ish tajribasi",
+      "ru": "опыт, стаж",
+      "exampleTr": "Müşteri ilişkileri biriminde edindiğim üç yıllık tecrübe bana zor durumlarda sakin kalmayı öğretti.",
+      "exampleUz": "Mijozlar bilan ishlash bo‘limida orttirgan uch yillik tajribam menga qiyin vaziyatlarda xotirjam qolishni o‘rgatdi.",
+      "exampleRu": "Трёхлетний опыт в отделе по работе с клиентами научил меня сохранять спокойствие в сложных ситуациях.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_21_015",
+      "lemma": "tecrübeli",
+      "pos": "sıfat",
+      "uz": "tajribali",
+      "ru": "опытный",
+      "exampleTr": "Tecrübeli meslektaşlarımdan aldığım yapıcı öneriler sayesinde yeni çalışma ortamına çok hızlı uyum sağladım.",
+      "exampleUz": "Tajribali hamkasblarimdan olgan foydali tavsiyalar tufayli yangi ish muhitiga juda tez moslashdim.",
+      "exampleRu": "Благодаря конструктивным советам опытных коллег я очень быстро адаптировался к новой рабочей среде.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_21_016",
+      "lemma": "yetkinlik",
+      "pos": "isim",
+      "uz": "malaka, kasbiy layoqat",
+      "ru": "компетентность, компетенция, квалификация",
+      "exampleTr": "Yabancı dil bilgisinin yanında dijital araçları etkin kullanma yetkinliği de artık her sektörde aranıyor.",
+      "exampleUz": "Chet tilini bilish bilan birga raqamli vositalardan samarali foydalanish malakasi ham endi har sohada talab etiladi.",
+      "exampleRu": "Наряду со знанием иностранных языков компетенция эффективного владения цифровыми инструментами теперь востребована в любой сфере.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_21_017",
+      "lemma": "uzmanlık",
+      "pos": "isim",
+      "uz": "mutaxassislik, ixtisoslik",
+      "ru": "специализация, специальность, экспертиза",
+      "exampleTr": "Benim ana uzmanlık alanım lojistik planlama ancak son iki yılda dış ticaret süreçlerinde de görev aldım.",
+      "exampleUz": "Mening asosiy ixtisoslik soham logistika rejalashtirishdir, biroq so‘nggi ikki yilda tashqi savdo jarayonlarida ham ishladim.",
+      "exampleRu": "Моя основная специализация — логистическое планирование, однако последние два года я также работал в сфере внешней торговли.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_21_018",
+      "lemma": "sertifika",
+      "pos": "isim",
+      "uz": "sertifikat, malaka guvohnomasi",
+      "ru": "сертификат",
+      "exampleTr": "Proje yönetimi eğitimini başarıyla tamamlayıp uluslararası geçerliliği olan bir sertifika almaya hak kazandım.",
+      "exampleUz": "Loyiha boshqaruvi kursini muvaffaqiyatli tugatib xalqaro darajada tan olinadigan sertifikat olishga erishdim.",
+      "exampleRu": "Успешно завершив курс по управлению проектами, я получил сертификат международного образца.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_21_019",
+      "lemma": "maaş",
+      "pos": "isim",
+      "uz": "maosh, oylik ish haqi",
+      "ru": "зарплата, оклад",
+      "exampleTr": "Mülakatta maaş beklentisi sorulduğunda piyasa koşullarına uygun gerçekçi bir aralık söylemek en doğrusudur.",
+      "exampleUz": "Suhbatda maosh bo‘yicha kutilmangiz so‘ralganda bozor sharoitiga mos haqqoniy oraliqni aytish eng to‘g‘risidir.",
+      "exampleRu": "Когда на собеседовании спрашивают о зарплатных ожиданиях, правильнее всего назвать реалистичный диапазон по рынку.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_21_020",
+      "lemma": "terfi",
+      "pos": "isim",
+      "uz": "lavozimda ko‘tarilish",
+      "ru": "повышение по службе",
+      "exampleTr": "İki yıl boyunca gösterdiği düzenli performans sayesinde yıl sonunda kıdemli uzmanlığa terfi aldı.",
+      "exampleUz": "Ikki yil davomida ko‘rsatgan barqaror natijalari tufayli yil oxirida katta mutaxassis lavozimiga ko‘tarildi.",
+      "exampleRu": "Благодаря стабильным результатам в течение двух лет в конце года он получил повышение до старшего специалиста.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_21_021",
+      "lemma": "proje",
+      "pos": "isim",
+      "uz": "loyiha",
+      "ru": "проект",
+      "exampleTr": "Geçen dönem yürüttüğümüz mobil uygulama projesi kurum içi yenilik yarışmasında birincilik kazandı.",
+      "exampleUz": "O‘tgan davrda olib borgan mobil ilova loyihamiz tashkilot ichidagi innovatsiya tanlovida birinchi o‘rinni egalladi.",
+      "exampleRu": "Проект мобильного приложения, который мы вели в прошлом периоде, занял первое место на внутреннем конкурсе инноваций.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_21_022",
+      "lemma": "sunum",
+      "pos": "isim",
+      "uz": "taqdimot",
+      "ru": "презентация, выступление",
+      "exampleTr": "Yönetim kuruluna yapacağım on dakikalık sunum için net rakamlar ve sade görseller hazırladım.",
+      "exampleUz": "Boshqaruv kengashiga qiladigan o‘n daqiqalik taqdimotim uchun aniq raqamlar va sodda grafiklar tayyorladim.",
+      "exampleRu": "Для десятиминутной презентации перед советом директоров я подготовил точные цифры и лаконичные слайды.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_21_023",
+      "lemma": "rapor",
+      "pos": "isim",
+      "uz": "hisobot",
+      "ru": "отчёт, доклад",
+      "exampleTr": "Her ayın sonunda satış verilerini özetleyen kapsamlı bir rapor hazırlayıp departman müdürüne sunuyorum.",
+      "exampleUz": "Har oy oxirida savdo ko‘rsatkichlarini jamlovchi keng qamrovli hisobot tayyorlab bo‘lim rahbariga topshiraman.",
+      "exampleRu": "В конце каждого месяца я готовлю подробный отчёт по показателям продаж и представляю его руководителю отдела.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_21_024",
+      "lemma": "liderlik",
+      "pos": "isim",
+      "uz": "yetakchilik, liderlik",
+      "ru": "лидерство, руководство",
+      "exampleTr": "Üniversitedeki gönüllü öğrenci topluluğunu yönetirken doğal bir liderlik deneyimi kazandım.",
+      "exampleUz": "Universitetdagi ko‘ngilli talabalar uyushmasini boshqarish davomida amaliy yetakchilik tajribasini orttirdim.",
+      "exampleRu": "Руководя волонтёрским студенческим объединением в университете, я приобрёл практический опыт лидерства.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_21_025",
+      "lemma": "iletişim",
+      "pos": "isim",
+      "uz": "muloqot, aloqa",
+      "ru": "общение, коммуникация, связь",
+      "exampleTr": "Farklı kültürlerden müşterilerle çalıştığım için açık ve saygılı iletişim kurmaya her zaman özen gösteririm.",
+      "exampleUz": "Turli madaniyatdagi mijozlar bilan ishlaganim uchun ochiq va hurmatli muloqot qurishga doim e’tibor beraman.",
+      "exampleRu": "Поскольку я работаю с клиентами из разных культур, я всегда стараюсь выстраивать открытую и уважительную коммуникацию.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_21_026",
+      "lemma": "çözüm odaklı",
+      "pos": "sıfat",
+      "uz": "yechimga yo‘naltirilgan",
+      "ru": "ориентированный на решение задач",
+      "exampleTr": "Beklenmedik aksaklıklar çıktığında paniklemek yerine çözüm odaklı düşünmeye ve hızlı plan üretmeye çalışırım.",
+      "exampleUz": "Kutilmagan muammolar chiqqanda sarosimaga tushish o‘rniga yechimga yo‘naltirilgan holda fikrlab tez reja tuzishga harakat qilaman.",
+      "exampleRu": "Когда возникают неожиданные сбои, я стараюсь не паниковать, а мыслить конструктивно и быстро находить решение.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_21_027",
+      "lemma": "disiplinli",
+      "pos": "sıfat",
+      "uz": "intizomli, tartibli",
+      "ru": "дисциплинированный, организованный",
+      "exampleTr": "Uzaktan çalışma düzeninde başarıya ulaşmak için disiplinli bir günlük program izlemek büyük önem taşır.",
+      "exampleUz": "Masofaviy ish tartibida muvaffaqiyatga erishish uchun intizomli kunlik jadvalga amal qilish katta ahamiyatga ega.",
+      "exampleRu": "Для успеха на удалённой работе крайне важно придерживаться дисциплинированного распорядка дня.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_21_028",
+      "lemma": "uyumlu",
+      "pos": "sıfat",
+      "uz": "moslashuvchan, chiqishimli, ahil",
+      "ru": "уживчивый, гармоничный, гибкий в коллективе",
+      "exampleTr": "Yeni çalışma arkadaşlarıyla kolayca kaynaşan uyumlu yapım sayesinde ortak görevleri keyifle yürütüyorum.",
+      "exampleUz": "Yangi hamkasblar bilan tez til topishadigan chiqishimli fe’lim tufayli umumiy vazifalarni zavq bilan bajaraman.",
+      "exampleRu": "Благодаря моему уживчивому характеру, который позволяет легко находить общий язык с коллегами, я с удовольствием выполняю общие задачи.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_21_029",
+      "lemma": "yaratıcı",
+      "pos": "sıfat",
+      "uz": "ijodkor, kreativ",
+      "ru": "креативный, творческий",
+      "exampleTr": "Bütçemiz sınırlı olduğu için ekibimizle birlikte düşük maliyetli ama yaratıcı bir tanıtım fikri geliştirdik.",
+      "exampleUz": "Budjetimiz cheklangan bo‘lgani uchun jamoamiz bilan kam xarajatli, ammo ijodkorona targ‘ibot g‘oyasini ishlab chiqdik.",
+      "exampleRu": "Поскольку наш бюджет был ограничен, мы с командой придумали недорогую, но креативную идею продвижения.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_21_030",
+      "lemma": "girişken",
+      "pos": "sıfat",
+      "uz": "tashabbuskor, kirishimli",
+      "ru": "инициативный, предприимчивый, общительный",
+      "exampleTr": "Girişken karakterim sayesinde konferanslarda yeni iş ortaklarıyla kolayca tanışıp iletişim kurabiliyorum.",
+      "exampleUz": "Kirishimli tabiatim tufayli konferensiyalarda yangi hamkorlar bilan bemalol tanishib aloqa o‘rnata olaman.",
+      "exampleRu": "Благодаря своей инициативности я легко знакомлюсь с новыми деловыми партнёрами на конференциях.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_21_031",
+      "lemma": "güçlü yön",
+      "pos": "tamlama",
+      "uz": "kuchli tomon, ustun jihat",
+      "ru": "сильная сторона, преимущество",
+      "exampleTr": "En güçlü yönüm karmaşık süreçleri hızlıca analiz edip ekip için anlaşılır adımlara bölebilmektir.",
+      "exampleUz": "Eng kuchli tomonim murakkab jarayonlarni tez tahlil qilib jamoa uchun tushunarli bosqichlarga ajrata olishimdir.",
+      "exampleRu": "Моя самая сильная сторона — умение быстро анализировать сложные процессы и разбивать их на понятные шаги для команды.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_21_032",
+      "lemma": "gelişim alanı",
+      "pos": "tamlama",
+      "uz": "rivojlantirish kerak bo‘lgan jihat",
+      "ru": "зона роста, направление для развития",
+      "exampleTr": "Mülakatta gelişim alanım olarak kalabalık önünde sunum heyecanımı azaltmak için aldığım eğitimi anlattım.",
+      "exampleUz": "Suhbatda rivojlantirish kerak bo‘lgan jihatim sifatida ko‘pchilik oldida taqdimot hayajonini kamaytirish uchun o‘qigan kursimni aytdim.",
+      "exampleRu": "В качестве зоны роста на собеседовании я рассказал о тренинге, который прохожу, чтобы меньше волноваться на публичных выступлениях.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_21_033",
+      "lemma": "zaman yönetimi",
+      "pos": "tamlama",
+      "uz": "vaqtni boshqarish",
+      "ru": "тайм-менеджмент, управление временем",
+      "exampleTr": "Aynı anda birden fazla projeyi yürütürken etkili zaman yönetimi yapabilmek iş kalitesini doğrudan korur.",
+      "exampleUz": "Bir vaqtning o‘zida bir nechta loyihani olib borganda vaqtni samarali boshqarish ish sifatini bevosita saqlab qoladi.",
+      "exampleRu": "Эффективное управление временем при ведении нескольких проектов одновременно напрямую сохраняет качество работы.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_21_034",
+      "lemma": "stresle başa çıkmak",
+      "pos": "deyim",
+      "uz": "stressni yengish, bosim ostida o‘zini boshqara olish",
+      "ru": "справляться со стрессом",
+      "exampleTr": "Beklenmedik müşteri şikâyetlerinde stresle başa çıkmak için derin bir nefes alıp soruna adım adım yaklaşıyorum.",
+      "exampleUz": "Kutilmagan mijoz shikoyatlarida stressni yengish uchun chuqur nafas olib muammoga bosqichma-bosqich yondashaman.",
+      "exampleRu": "Чтобы справляться со стрессом при неожиданных жалобах клиентов, я делаю глубокий вдох и разбираю проблему шаг за шагом.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_21_035",
+      "lemma": "üstlenmek",
+      "pos": "fiil",
+      "uz": "o‘z zimmasiga olmoq",
+      "ru": "брать на себя (ответственность, задачу)",
+      "exampleTr": "Staj dönemimde yeni müşterilerin kayıt süreçlerini takip etme sorumluluğunu gönüllü olarak üstlendim.",
+      "exampleUz": "Amaliyot davrimda yangi mijozlarni ro‘yxatga olish jarayonlarini kuzatish mas’uliyatini ixtiyoriy ravishda zimmamga oldim.",
+      "exampleRu": "Во время стажировки я добровольно взял на себя ответственность за сопровождение регистрации новых клиентов.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_21_036",
+      "lemma": "yürütmek",
+      "pos": "fiil",
+      "uz": "olib bormoq, boshqarmoq (loyiha yoki ishni)",
+      "ru": "вести, осуществлять, руководить (проектом, процессом)",
+      "exampleTr": "Önceki şirketimde uluslararası tedarikçilerle yapılan haftalık görüşmeleri doğrudan ben yürütüyordum.",
+      "exampleUz": "Avvalgi kompaniyamda xalqaro yetkazib beruvchilar bilan haftalik muzokaralarni bevosita men olib borardim.",
+      "exampleRu": "В прежней компании я лично вёл еженедельные переговоры с международными поставщиками.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_21_037",
+      "lemma": "sergilemek",
+      "pos": "fiil",
+      "uz": "namoyon qilmoq, ko‘rsatmoq",
+      "ru": "проявлять, демонстрировать",
+      "exampleTr": "Adayın teknik mülakatta sakin ve yapıcı bir tutum sergilemesi değerlendirme kurulunu çok etkiledi.",
+      "exampleUz": "Nomzodning texnik suhbatda xotirjam va konstruktiv munosabat namoyon etishi komissiyaga juda yoqdi.",
+      "exampleRu": "То, что кандидат проявил спокойствие и конструктивный подход на техническом интервью, произвело сильное впечатление на комиссию.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_21_038",
+      "lemma": "hedeflemek",
+      "pos": "fiil",
+      "uz": "maqsad qilmoq, ko‘zlamoq",
+      "ru": "ставить целью, нацеливаться",
+      "exampleTr": "Bu pozisyonda kısa sürede ekibin çalışma akışına değer katmayı ve kendimi geliştirmeyi hedefliyorum.",
+      "exampleUz": "Ushbu lavozimda qisqa vaqtda jamoa ish jarayoniga foyda keltirishni va o‘zimni rivojlantirishni maqsad qilganman.",
+      "exampleRu": "На этой должности я ставлю целью быстро принести пользу рабочим процессам команды и развиваться самому.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_21_039",
+      "lemma": "işe almak",
+      "pos": "fiil",
+      "uz": "ishga olmoq, ishga qabul qilmoq",
+      "ru": "принимать на работу, нанимать",
+      "exampleTr": "Şirket yeni şubesini açtıktan sonra müşteri hizmetleri departmanı için on genç uzman işe aldı.",
+      "exampleUz": "Kompaniya yangi filialini ochgach, mijozlarga xizmat ko‘rsatish bo‘limiga o‘n nafar yosh mutaxassisni ishga oldi.",
+      "exampleRu": "После открытия нового филиала компания приняла на работу десять молодых специалистов в отдел обслуживания клиентов.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_21_040",
+      "lemma": "referans",
+      "pos": "isim",
+      "uz": "tavsiyachi shaxs, tavsiya",
+      "ru": "рекомендация, рекомендатель",
+      "exampleTr": "İsterseniz önceki proje yöneticimin iletişim bilgilerini güvenilir bir referans olarak paylaşabilirim.",
+      "exampleUz": "Istasangiz, avvalgi loyiha rahbarimning aloqa ma’lumotlarini ishonchli tavsiyachi sifatida ulashishim mumkin.",
+      "exampleRu": "Если желаете, я могу предоставить контакты моего прежнего руководителя проекта в качестве надёжного рекомендателя.",
+      "topic": "Ish suhbatiga tayyorgarlik, tajriba va maqsadlarni asoslab gapirish",
+      "cefrLevel": "B1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_b1_21_1",
+      "front": "İş görüşmesi",
+      "ipa": "[İŞ gö-rüş-me-si]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Ish suhbati",
+      "backRu": "Собеседование при приёме на работу",
+      "example": "Yarınki iş görüşmesine hazırlanırken şirketin son projelerini ayrıntılı biçimde inceledim.",
+      "exampleUz": "Ertangi ish suhbatiga tayyorlanar ekanman, kompaniyaning so‘nggi loyihalarini batafsil o‘rgandim.",
+      "exampleRu": "Готовясь к завтрашнему собеседованию, я подробно изучил последние проекты компании."
+    },
+    {
+      "id": "fc_tr_b1_21_2",
+      "front": "Öz geçmiş",
+      "ipa": "[öz geç-MİŞ]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Rezyume, tarjimayi hol (CV)",
+      "backRu": "Резюме, автобиография",
+      "example": "Başvuru yapmadan önce öz geçmişimi güncelledim ve tüm sertifikalarımı ekledim.",
+      "exampleUz": "Ariza topshirishdan oldin rezyumemni yangiladim va barcha sertifikatlarimni qo‘shdim.",
+      "exampleRu": "Перед подачей заявки я обновил резюме и добавил все свои сертификаты."
+    },
+    {
+      "id": "fc_tr_b1_21_3",
+      "front": "İnsan kaynakları",
+      "ipa": "[in-SAN kay-nak-la-rı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Kadrlar bo‘limi, inson resurslari (HR)",
+      "backRu": "Отдел кадров, управление персоналом",
+      "example": "İnsan kaynakları uzmanı değerlendirme sonucunu gelecek hafta paylaşacağını bildirdi.",
+      "exampleUz": "Kadrlar bo‘limi mutaxassisi baholash natijasini kelasi hafta ulashishini ma’lum qildi.",
+      "exampleRu": "Специалист отдела кадров сообщил, что поделится результатами оценки на следующей неделе."
+    },
+    {
+      "id": "fc_tr_b1_21_4",
+      "front": "Yetkinlik",
+      "ipa": "[yet-kin-LİK]",
+      "partOfSpeech": "isim",
+      "backUz": "Malaka, kasbiy layoqat",
+      "backRu": "Компетенция, квалификация",
+      "example": "Dijital araçları etkin kullanma yetkinliği bugün neredeyse her pozisyonda aranıyor.",
+      "exampleUz": "Raqamli vositalardan samarali foydalanish malakasi bugun deyarli har bir lavozimda talab qilinadi.",
+      "exampleRu": "Компетенция эффективного использования цифровых инструментов сегодня требуется почти на каждой должности."
+    },
+    {
+      "id": "fc_tr_b1_21_5",
+      "front": "Çözüm odaklı",
+      "ipa": "[çö-ZÜM o-dak-LI]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Yechimga yo‘naltirilgan",
+      "backRu": "Ориентированный на решение задач",
+      "example": "Beklenmedik sorunlar çıktığında paniklemektense çözüm odaklı bir plan hazırlamaya çalışırım.",
+      "exampleUz": "Kutilmagan muammolar chiqqanda sarosimaga tushgandan ko‘ra yechimga yo‘naltirilgan reja tuzishga harakat qilaman.",
+      "exampleRu": "При неожиданных проблемах я стараюсь не паниковать, а составлять план, ориентированный на решение."
+    },
+    {
+      "id": "fc_tr_b1_21_6",
+      "front": "Gelişim alanı",
+      "ipa": "[ge-li-ŞİM a-la-nı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Rivojlantirish kerak bo‘lgan jihat",
+      "backRu": "Зона роста, направление для развития",
+      "example": "Mülakatta gelişim alanım olarak kalabalık önündeki sunum heyecanımı nasıl yendiğimi anlattım.",
+      "exampleUz": "Suhbatda rivojlantirish kerak bo‘lgan jihatim sifatida ko‘pchilik oldidagi taqdimot hayajonini qanday yengganimni aytdim.",
+      "exampleRu": "В качестве зоны роста на собеседовании я рассказал, как преодолеваю волнение на публичных презентациях."
+    },
+    {
+      "id": "fc_tr_b1_21_7",
+      "front": "Stresle başa çıkmak",
+      "ipa": "[STRES-le ba-ŞA çık-mak]",
+      "partOfSpeech": "deyim",
+      "backUz": "Stressni yengish, bosim ostida o‘zini boshqarish",
+      "backRu": "Справляться со стрессом",
+      "example": "Yoğun dönemlerde stresle başa çıkmak için görevlerimi öncelik sırasına göre düzenliyorum.",
+      "exampleUz": "Tig‘iz davrlarda stressni yengish uchun vazifalarimni muhimlik tartibida rejalashtiraman.",
+      "exampleRu": "В напряжённые периоды я распределяю задачи по приоритетам, чтобы справляться со стрессом."
+    },
+    {
+      "id": "fc_tr_b1_21_8",
+      "front": "Üstlenmek",
+      "ipa": "[üst-len-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "O‘z zimmasiga olmoq",
+      "backRu": "Брать на себя (ответственность, задачу)",
+      "example": "Geçen dönem yeni müşterilerin eğitim süreçlerini koordine etme görevini gönüllü olarak üstlendim.",
+      "exampleUz": "O‘tgan davrda yangi mijozlarni o‘qitish jarayonlarini muvofiqlashtirish vazifasini ixtiyoriy zimmamga oldim.",
+      "exampleRu": "В прошлом периоде я добровольно взял на себя координацию обучения новых клиентов."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_b1_21_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "İnsan Kaynakları Uzmanı: Kendinizde geliştirmek istediğiniz en önemli alan hangisi ve bu konuda nasıl bir adım attınız?",
+        "Aday: ___"
+      ],
+      "difficulty": "medium",
+      "text": "Ish suhbatida rivojlanish jihati («gelişim alanı») haqidagi savolga eng muvozanatli va professional B1 javobni tanlang:",
+      "textRu": "Выберите наиболее сбалансированный и профессиональный ответ уровня B1 на вопрос о зоне роста («gelişim alanı») на собеседовании:",
+      "options": [
+        "Benim hiç gelişim alanım yok, bütün projeleri tek başıma hatasız yürütebilirim.",
+        "Kalabalık toplantılarda sunum yaparken eskiden biraz heyecanlanıyordum; bu yüzden diksiyon eğitimi aldım ve düzenli pratikle oldukça ilerledim.",
+        "Genellikle raporları son dakikaya bırakıyorum ve ekip çalışmasını pek sevmiyorum.",
+        "Maaş beklentim yüksek olduğu için yalnızca terfi alacağım görevleri üstlenmek istiyorum."
+      ],
+      "correctIndex": 1,
+      "explanation": "Ish suhbatida rivojlanish jihatini halol tan olib, uni yaxshilash uchun amalga oshirilgan aniq qadamni ko‘rsatish eng samarali strategiyadir.",
+      "explanationRu": "Честное признание зоны роста вместе с описанием конкретных шагов по её улучшению — самая выигрышная стратегия на собеседовании.",
+      "explanations": [
+        "O‘zida hech qanday rivojlanish sohasi yo‘qligini aytish xolislikdan yiroq ko‘rinadi.",
+        "To‘g‘ri! Aniq rivojlanish jihati («sunum heyecanı») va amaliy chora («diksiyon eğitimi») muvozanatli bayon qilingan.",
+        "Jamoaviy ishni yoqtirmaslik va kechiktirish ish beruvchida salbiy taassurot uyg‘otadi.",
+        "Bu javob savolga javob bermaydi va professional etika qoidalariga zid."
+      ]
+    },
+    {
+      "id": "q_tr_b1_21_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "easy",
+      "text": "Ish suhbati va karyera atamalarini ularning aniq o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте термины собеседования и карьеры с их точными значениями:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "öz geçmiş",
+          "right": "rezyume, tarjimayi hol (CV)"
+        },
+        {
+          "id": "p2",
+          "left": "terfi",
+          "right": "lavozimda ko‘tarilish"
+        },
+        {
+          "id": "p3",
+          "left": "girişken",
+          "right": "tashabbuskor, kirishimli"
+        },
+        {
+          "id": "p4",
+          "left": "referans",
+          "right": "tavsiyachi shaxs, tavsiya"
+        }
+      ],
+      "explanation": "öz geçmiş = rezyume (CV), terfi = lavozimda ko‘tarilish, girişken = tashabbuskor/kirishimli, referans = tavsiyachi/tavsiya.",
+      "explanationRu": "öz geçmiş — резюме, terfi — повышение по службе, girişken — инициативный, referans — рекомендация."
+    },
+    {
+      "id": "q_tr_b1_21_m3",
+      "skillDomain": "speaking",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "«Tasarım birimiyle yakın iş birliği kurarak yürüttüğümüz proje sayesinde yıl sonunda kıdemli uzmanlığa terfi aldım» gapining aniq o‘zbekcha tarjimasi qaysi?",
+      "textRu": "Какой перевод предложения «Tasarım birimiyle yakın iş birliği kurarak yürüttüğümüz proje sayesinde yıl sonunda kıdemli uzmanlığa terfi aldım» является точным?",
+      "options": [
+        "Dizayn bo‘limi bilan yaqin hamkorlik o‘rnatib olib borgan loyihamiz tufayli yil oxirida katta mutaxassis lavozimiga ko‘tarildim",
+        "Dizayn bo‘limidan ajralib yolg‘iz yozgan hisobotim tufayli yil boshida yangi sertifikat oldim",
+        "Dizayn bo‘limiga ariza topshirganimdan keyin yil oxirida amaliyotni tugatdim",
+        "Dizayn bo‘limidagi tanishimning tavsiyasi bilan boshqa kompaniyaga ishga o‘tdim"
+      ],
+      "correctIndex": 0,
+      "explanation": "«yakın iş birliği kurarak» = yaqin hamkorlik o‘rnatib, «yürüttüğümüz proje sayesinde» = olib borgan loyihamiz tufayli, «kıdemli uzmanlığa terfi aldım» = katta mutaxassis lavozimiga ko‘tarildim.",
+      "explanationRu": "«iş birliği kurarak» — наладив сотрудничество, «yürüttüğümüz proje» — проект, который мы вели, «terfi aldım» — получил повышение.",
+      "explanations": [
+        "To‘g‘ri! Barcha kalit iboralar («iş birliği», «yürüttüğümüz proje», «terfi aldım») aniq va ravon tarjima qilingan.",
+        "Gapda yolg‘iz ishlash, hisobot yoki sertifikat haqida hech narsa yo‘q.",
+        "Gapda ariza topshirish yoki amaliyot tugatish tilga olinmagan.",
+        "«terfi almak» — kompaniya ichida lavozimda ko‘tarilish, boshqa kompaniyaga o‘tish emas."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_b1_21_reinf",
+    "skillDomain": "grammar",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Avvalgi jamoamda orttirgan tajribamni qo‘llab, yaqin uch yilda loyiha boshqaruvi sohasida ixtisoslashishni maqsad qilganman» gapining eng tabiiy B1 turkcha shakli qaysi?",
+    "textRu": "Закрепление: выберите наиболее естественный турецкий вариант B1 для фразы «Применяя опыт, полученный в прежней команде, в ближайшие три года я ставлю целью специализироваться в управлении проектами»:",
+    "options": [
+      "Önceki ekibimde gördüğüm tecrübeyi taşıyıp gelecek üç yılda proje yönetiminde bekâr kalmayı hedefliyorum.",
+      "Önceki ekibimde edindiğim tecrübeyi kullanarak önümüzdeki üç yıl içinde proje yönetimi alanında uzmanlaşmayı hedefliyorum.",
+      "Önceki ekibimde aldığım deneyi koyarak önümüzdeki üç yıl içinde proje yönetimi alanına terfi etmek sanıyorum.",
+      "Önceki ekibimde yürüttüğüm maaşı harcayarak önümüzdeki üç yıl içinde proje yönetimi alanında referans olmayı istiyorum."
+    ],
+    "correctIndex": 1,
+    "explanation": "«edindiğim tecrübeyi kullanarak» (sifatdosh + ravishdosh) va «uzmanlaşmayı hedefliyorum» (harakat nomi + maqsad fe’li) tabiiy B1 karyera nutqini hosil qiladi.",
+    "explanationRu": "Сочетание причастия и деепричастия «edindiğim tecrübeyi kullanarak» с целевой конструкцией «uzmanlaşmayı hedefliyorum» звучит максимально естественно на уровне B1.",
+    "explanations": [
+      "«tecrübe görmek» — o‘zbekcha kalka, «bekâr kalmak» esa butunlay boshqa ma’no (turmush qurmaslik).",
+      "To‘g‘ri! «edindiğim tecrübeyi kullanarak» va «uzmanlaşmayı hedefliyorum» har jihatdan mukammal.",
+      "«deney» — ilmiy tajriba, «terfi etmek sanıyorum» esa grammatik va uslubiy jihatdan noto‘g‘ri.",
+      "«maaşı harcayarak» va «referans olmak» berilgan ma’noga umuman mos kelmaydi."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "bekâr",
+      "turkishMeaningUz": "uylanmagan / turmushga chiqmagan (oilaviy holat)",
+      "turkishMeaningRu": "холост / не замужем (семейное положение)",
+      "uzbekLookalike": "bekor",
+      "uzbekMeaning": "bo‘sh, ishsiz, mashg‘ulotsiz (TR: boş / işsiz / müsait)",
+      "exampleTr": "Öz geçmiş formundaki medeni durum bölümüne bekâr yazdım ama şu an tam zamanlı olarak çalışıyorum."
+    },
+    {
+      "turkish": "başvurmak",
+      "turkishMeaningUz": "lavozim, grant yoki muassasaga rasmiy ariza topshirmoq",
+      "turkishMeaningRu": "подавать официальную заявку, откликаться на вакансию",
+      "uzbekLookalike": "bosh urmoq",
+      "uzbekMeaning": "najot izlab yalinmoq, iltijo qilmoq",
+      "exampleTr": "İlandaki nitelikler uzmanlık alanıma uyduğu için hemen proje koordinatörü pozisyonuna başvurdum."
+    }
+  ],
+  "coversAuditGaps": [
+    "Job interview speaking competence (STAR behavioral answers, balanced strengths vs growth areas, career goals & polite salary/reference negotiation)",
+    "Workplace & career B1 lexicon (iş görüşmesi, öz geçmiş, yetkinlik, çözüm odaklı, zaman yönetimi, stresle başa çıkmak, üstlenmek, yürütmek, sergilemek, hedeflemek)",
+    "Career-context Uzbek-Turkish interference prevention (bekâr vs bekor/ishsiz, başvurmak vs bosh urmoq, tecrübe edinmek vs tecrübe görmek, proje yürütmek)"
+  ],
+  "culturalNoteUz": "Turkiyadagi rasmiy ish suhbatlarida suhbatdoshlarga doimo «Siz» shaklida hamda «Selin Hanım / Hakan Bey» deb murojaat qilinadi. Maosh muhokamasida «net maaş» (qo‘lga tegadigan sof summa) va «brüt maaş» (soliqlardan oldingi summa) farqini aniqlashtirib olish hamda suhbat yakunida jamoa va loyihalar haqida 1–2 ta mazmunli savol berish nomzodning jiddiy qiziqishini ko‘rsatadi.",
+  "culturalNoteRu": "На официальных собеседованиях в Турции к интервьюерам обращаются на «Siz» и по имени с «Bey / Hanım». При обсуждении зарплаты важно различать «net maaş» (на руки) и «brüt maaş» (до вычета налогов), а в конце беседы принято задать 1–2 осмысленных вопроса о команде и рабочих процессах.",
+  "reviewStatus": "published"
+}

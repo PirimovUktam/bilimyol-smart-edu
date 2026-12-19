@@ -1,0 +1,1134 @@
+{
+  "id": "lesson_tr_b1_17",
+  "skillId": "skill_tr_grammar",
+  "skillDomain": "grammar",
+  "cefrLevel": "B1",
+  "estimatedMinutes": 25,
+  "episodeTitle": "17-qism · Ehtiyot choralari, shartlar va pushaymonlik (Şart Kipi & Keşke)",
+  "title": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+  "titleRu": "Реальное и нереальное условное наклонение (-sa/-saydı ... -(y)acaktı / -ardı) и keşke",
+  "summary": "Real shart (-(I)rsa), hozirgi va o‘tmishdagi noreal shart (-sa / -saydı ... -(y)acaktı / -ardı), pushaymonlik va orzu ifodasi (keşke) hamda şartıyla, aksi takdirde, yeter ki, şayet, olduğu takdirde kabi B1 shart bog‘lamalari.",
+  "summaryRu": "Реальное условие (-(I)rsa), нереальное условие в настоящем и прошлом (-sa / -saydı ... -(y)acaktı / -ardı), выражение сожаления и желания (keşke), а также условные связки B1: şartıyla, aksi takdirde, yeter ki, şayet, olduğu takdirde.",
+  "canDoUz": "Real rejalar, ehtiyot choralari, faraziy vaziyatlar va o‘tmishdagi afsus-pushaymonlikni (-arsa, -sa/-saydı ... -(y)acaktı/-ardı, keşke) hamda B1 shart bog‘lamalarini (eğer, şayet, aksi takdirde, şartıyla, yeter ki) aniq farqlab ishlata olaman.",
+  "canDoRu": "Могу чётко различать и употреблять реальные условия, гипотетические ситуации, сожаления о прошлом (-arsa, -sa/-saydı ... -(y)acaktı/-ardı, keşke) и условные связки уровня B1 (eğer, şayet, aksi takdirde, şartıyla, yeter ki).",
+  "sceneVisualId": "scene_problem_solution",
+  "sceneVisualAltUz": "Loyiha jamoasi va ularning ustoz-rahbari yig‘ilish xonasida o‘tgan yilgi xatolarni tahlil qilib, yangi tanlov uchun ehtiyot choralari va zaxira rejasini tuzmoqda.",
+  "sceneVisualAltRu": "Команда проекта и её наставник в переговорной комнате анализируют прошлогодние ошибки и составляют план мер предосторожности к новому конкурсу.",
+  "hookUz": "«Qani edi o‘z vaqtida chora ko‘rganimizda, bu xato yuz bermas edi!» — real shart («yağmur yağarsa») bilan amalga oshmagan o‘tmish sharti («önlem alsaydık, olmayacaktı») va «keşke» o‘rtasidagi chegarani aniq o‘rganib, muammo va yechimni B1 darajasida ishonchli tahlil qilamiz!",
+  "hookRu": "«Вот бы мы вовремя приняли меры, этой ошибки бы не случилось!» — научимся чётко различать реальное условие («yağmur yağarsa»), нереальное прошлое («önlem alsaydık, olmayacaktı») и сожаление с «keşke», чтобы уверенно разбирать проблемы и решения на уровне B1!",
+  "dialogueAudioId": "audio_tr_b1_17",
+  "dialogueLines": [
+    {
+      "speaker": "Deniz",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Mert, geçen haftaki uluslararası burs başvurusunu kaçırdığımıza hâlâ çok pişmanım; keşke belgelerimizi son güne bırakmasaydık!",
+      "uz": "Mert, o‘tgan haftagi xalqaro stipendiya arizasini boy berganimizdan haligacha juda pushaymonman; qani edi hujjatlarimizni oxirgi kunga qoldirmaganimizda!",
+      "ru": "Мерт, я до сих пор очень жалею, что мы упустили подачу на международную стипендию на прошлой неделе; вот бы мы не оставляли документы на последний день!"
+    },
+    {
+      "speaker": "Mert",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Haklısın Deniz. Formdaki şartları üç gün önce dikkatli okusaydık eksik imzayı hemen fark edip kolayca düzeltecektik.",
+      "uz": "Haqsan, Deniz. Anketadagi shartlarni uch kun oldin diqqat bilan o‘qiganimizda edi, kamchilik imzoni darhol payqab osongina tuzatardik.",
+      "ru": "Ты права, Дениз. Если бы мы внимательно прочитали условия анкеты три дня назад, мы бы сразу заметили недостающую подпись и легко всё исправили."
+    },
+    {
+      "speaker": "Hakan Bey",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Gençler, geçmişe takılıp sürekli pişmanlık duymak sorunu çözmez; asıl önemli olan bir sonraki başvuru için şimdiden tedbirli davranmaktır.",
+      "uz": "Yoshlar, o‘tmishga bog‘lanib tinmay pushaymonlik chekish muammoni hal qilmaydi; eng muhimi — keyingi ariza uchun hozirdanoq ehtiyotkorlik bilan harakat qilishdir.",
+      "ru": "Ребята, зацикливаться на прошлом и бесконечно сожалеть не решит проблему; главное — уже сейчас проявить предусмотрительность перед следующей подачей."
+    },
+    {
+      "speaker": "Deniz",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Doğru söylüyorsunuz Hakan Bey. Eğer yeni tasarım yarışması için bir kontrol listesi hazırlarsak aynı hatayı bir daha yapmayız, değil mi?",
+      "uz": "To‘g‘ri aytasiz, Hakan bey. Agar yangi dizayn tanlovi uchun nazorat ro‘yxati tuzsak, ayni xatoni yana takrorlamaymiz, shunday emasmi?",
+      "ru": "Вы правы, Хакан-бей. Если мы составим контрольный список для нового конкурса дизайна, мы больше не повторим ту же ошибку, правда?"
+    },
+    {
+      "speaker": "Hakan Bey",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Kesinlikle! Bütün dosyalar cuma gününe kadar yedeklenmek koşuluyla projeyi pazartesi günü birlikte gözden geçirebiliriz; aksi takdirde yine sıkışırız.",
+      "uz": "Albatta! Barcha fayllar juma kunigacha zaxira nusxa qilinishi sharti bilan loyihani dushanba kuni birgalikda ko‘rib chiqishimiz mumkin; aks holda yana shoshilib qolamiz.",
+      "ru": "Несомненно! При условии, что все файлы будут сохранены в резервной копии до пятницы, мы сможем вместе проверить проект в понедельник; в противном случае снова попадём в цейтнот."
+    },
+    {
+      "speaker": "Mert",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Peki hocam, şayet sunum günü laboratuvarda elektrik kesintisi gibi beklenmedik bir aksaklık olursa nasıl bir önlem almalıyız?",
+      "uz": "Xo‘sh ustoz, mabodo taqdimot kuni laboratoriyada elektr uzilishi kabi kutilmagan nosozlik bo‘lsa, qanday ehtiyot chorasini ko‘rishimiz kerak?",
+      "ru": "А скажите, преподаватель, если вдруг в день презентации в лаборатории случится непредвиденный сбой, например отключение электричества, какие меры нам принять?"
+    },
+    {
+      "speaker": "Hakan Bey",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Çok yerinde bir soru Mert! Olası bir kesintiye karşı sunumu hem buluta hem de taşınabilir belleğe kaydedin; en kötü ihtimalle telefonunuzdan çevrim dışı açarsınız.",
+      "uz": "Juda o‘rinli savol, Mert! Ehtimoliy uzilishga qarshi taqdimotni ham bulutga, ham ko‘chma xotiraga saqlang; eng yomon holatda ham telefoningizdan oflayn ochasiz.",
+      "ru": "Очень уместный вопрос, Мерт! На случай возможного отключения сохраните презентацию и в облако, и на флешку; в худшем случае откроете её офлайн на телефоне."
+    },
+    {
+      "speaker": "Deniz",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Geçen dönem de böyle bir tedbir alsaydık sistem arızası bütün sunumumuzu bu derece etkilemeyecekti ve o kadar zaman kaybetmeyecektik.",
+      "uz": "O‘tgan semestrda ham shunday ehtiyot chorasini ko‘rganimizda edi, tizim nosozligi butun taqdimotimizga bunchalik ta’sir qilmas edi va shuncha vaqt yo‘qotmas edik.",
+      "ru": "Если бы мы приняли такую меру и в прошлом семестре, сбой системы не повлиял бы так сильно на всю нашу презентацию, и мы бы не потеряли столько времени."
+    },
+    {
+      "speaker": "Mert",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "İmkânımız olsaydı bir hafta daha ek süre isterdik ama ne olursa olsun bu kez tüm olasılıkları önceden hesaplayacağız.",
+      "uz": "Imkonimiz bo‘lganida yana bir hafta qo‘shimcha muddat so‘rardik, biroq nima bo‘lishidan qat’i nazar bu safar barcha ehtimollarni oldindan hisobga olamiz.",
+      "ru": "Если бы у нас была возможность, мы бы попросили ещё неделю, но что бы ни случилось, на этот раз мы заранее просчитаем все варианты."
+    },
+    {
+      "speaker": "Hakan Bey",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "İşte bu kararlılığı duymak istiyordum! Yeter ki disiplinli çalışın; gerekli belgeler eksiksiz olduğu takdirde başvurunuz kesinlikle olumlu sonuçlanacaktır.",
+      "uz": "Mana shu qat’iyatni eshitmoqchi edim! Yetarki intizom bilan ishlang; kerakli hujjatlar to‘liq bo‘lgan taqdirda arizangiz albatta ijobiy natija bilan yakunlanadi.",
+      "ru": "Именно такую решимость я и хотел услышать! Главное — работайте дисциплинированно; в случае если все документы будут в полном порядке, ваша заявка обязательно завершится успехом."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_b1_17_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Suhbatga ko‘ra Hakan bey loyihani dushanba kuni birga ko‘rib chiqish uchun qanday shart qo‘yadi va elektr uzilishiga qarshi qanday ehtiyot chorasini tavsiya qiladi?",
+    "textRu": "Какое условие ставит Хакан-бей для совместной проверки проекта в понедельник и какую меру предосторожности он советует на случай отключения электричества?",
+    "options": [
+      "Hamma fayllar juma kunigacha zaxiralanishi sharti bilan; taqdimotni ham bulutga, ham ko‘chma xotiraga saqlashni (eng yomon holatda telefondan oflayn ochishni)",
+      "Tanlov muddati bir haftaga uzaytirilishi sharti bilan; taqdimotni faqat qog‘ozga chiqarib kelishni",
+      "Burs arizasini qaytadan topshirish sharti bilan; laboratoriyaga yangi generator olib kelishni",
+      "Dushanba kuni hamma ertalab kelishi sharti bilan; taqdimotni qisqartirib bitta slaydga tushirishni"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hakan bey «Bütün dosyalar cuma gününe kadar yedeklenmek koşuluyla projeyi pazartesi günü birlikte gözden geçirebiliriz» va «sunumu hem buluta hem de taşınabilir belleğe kaydedin; en kötü ihtimalle telefonunuzdan çevrim dışı açarsınız» deydi.",
+    "explanationRu": "Хакан-бей ставит условие сохранения резервной копии до пятницы («cuma gününe kadar yedeklenmek koşuluyla») и советует сохранить презентацию в облако и на флешку, а в худшем случае открыть офлайн с телефона.",
+    "explanations": [
+      "To‘g‘ri! Juma kunigacha zaxiralash sharti hamda bulut + ko‘chma xotira / oflayn telefon chorasi dialogga to‘liq mos.",
+      "Bir hafta qo‘shimcha muddat so‘rash haqida Mert shunchaki faraz qilgan («İmkânımız olsaydı»).",
+      "Generator olib kelish haqida suhbatda hech narsa deyilmagan.",
+      "Taqdimotni bitta slaydga qisqartirish taklif qilinmagan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Shart mayli tizimi · 3 daraja",
+      "badgeRu": "Система условий · 3 уровня",
+      "title": "Real shart, faraziy holat va amalga oshmagan o‘tmish",
+      "titleRu": "Реальное условие, гипотеза и нереальное прошлое",
+      "turkishText": "Çalışırsan başarırsın.  |  İmkânım olsa gezerdim.  |  Erken alsaydık ödemeyecektik.",
+      "pronunciation": "-(I)rsa (real) · -sa/-saydı ... -ardı (hozirgi faraz) · -saydı ... -(y)acaktı/-ardı (o‘tmish noreal)",
+      "uzExplanation": "Turk tilida shart gaplar uch asosiy pog‘onaga bo‘linadi: (1) amalga oshishi mumkin bo‘lgan real shart («Eğer çalışırsan başarırsın»); (2) hozirgi yoki kelajakdagi faraz («Trafik olmasaydı yürürdük»); (3) o‘tmishda amalga oshmay qolgan noreal shart («Erken alsaydık bu kadar ödemeyecektik»).",
+      "ruExplanation": "В турецком условные предложения делятся на три типа: (1) реальное условие («Eğer çalışırsan başarırsın»), (2) гипотеза о настоящем/будущем («İmkânım olsaydı gezerdim») и (3) нереальное прошлое («Erken alsaydık ödemeyecektik»)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Real vs Noreal · Muhim farq!",
+      "badgeRu": "Реальное vs Нереальное · Важное отличие!",
+      "title": "-(I)rsa (real shart) va -saydı ... -(y)acaktı / -ardı (noreal o‘tmish)",
+      "titleRu": "-(I)rsa (реальное условие) и -saydı ... -(y)acaktı / -ardı (нереальное прошлое)",
+      "turkishText": "Yarın hava güneşli olursa yürüyüş yapacağız. | Zamanında önlem alsaydık tavan akmayacaktı.",
+      "pronunciation": "olursa (agar bo‘lsa — real) · alsaydık ... akmayacaktı (olganimizda edi — oqmas edi)",
+      "uzExplanation": "Real kelajak va umumiy haqiqat shartida fe’lga avval keng zamon «-(I)r» (yoki «-ıyor / -acak»), so‘ngra «-sa» qo‘shiladi: «güneşli olursa», «okursan». O‘tmishdagi amalga oshmagan shartda esa «-saydı / -seydi» ergash gapda, «-(y)acaktı» yoki «-ardı/-mazdı» bosh gapda keladi.",
+      "ruExplanation": "Для реального условия используется основа времени + «-sa» («olursa», «çalışırsan»). Для нереального условия в прошлом в придаточном стоит «-saydı / -seydi», а в главном — «-(y)acaktı» или «-ardı / -mazdı»."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Orzu va pushaymonlik · Keşke",
+      "badgeRu": "Желание и сожаление · Keşke",
+      "title": "«Keşke» bilan hozirgi orzu (-sa) va o‘tmishdagi afsus (-saydı)",
+      "titleRu": "«Keşke» с настоящим желанием (-sa) и сожалением о прошлом (-saydı)",
+      "turkishText": "Keşke yarın hava güzel olsa! | Keşke o değişim programına başvursaydım! | Keşke hatayı önceden fark etseydim.",
+      "pronunciation": "keşke + -sa (qani edi ...sa!) · keşke + -saydı (qani edi ...ganida edi!)",
+      "uzExplanation": "«Keşke» (qani edi / koshki) hozir yoki kelajakdagi orzu uchun «-sa/-se» bilan («Keşke biraz daha vaktimiz olsa!»), o‘tmishda qilinmay qolgan ishga pushaymonlik uchun esa albatta «-saydı/-seydi» bilan («Keşke başvursaydım!») qo‘llanadi. Hech qachon «keşke» dan keyin oddiy «-dı» qo‘ymang!",
+      "ruExplanation": "«Keşke» (вот бы / если бы только) для мечты о настоящем/будущем требует «-sa/-se», а для сожаления о прошлом — строго «-saydı/-seydi» («Keşke başvursaydım!»). Простое «-dı» после «keşke» недопустимо."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "B1 shart bog‘lamalari",
+      "badgeRu": "Условные связки B1",
+      "title": "eğer, şayet, aksi takdirde, şartıyla, olduğu takdirde, yeter ki",
+      "titleRu": "eğer, şayet, aksi takdirde, şartıyla, olduğu takdirde, yeter ki",
+      "turkishText": "şayet değişirse · aksi takdirde / aksi hâlde · temiz getirmen şartıyla · eksiksiz olduğu takdirde · yeter ki çalış",
+      "pronunciation": "[ŞA-yet · ak-Sİ tak-dir-de · şar-TIY-la · ol-du-U tak-dir-de · ye-TER ki]",
+      "uzExplanation": "«eğer / şayet» — agar, mabodo; «yoksa / aksi takdirde / aksi hâlde» — aks holda; «şartıyla / koşuluyla» — ... sharti bilan; «olduğu takdirde» — ... bo‘lgan taqdirda; «yeter ki» — yetarki, faqat ...sa bas; «en kötü ihtimalle» — eng yomon holatda ham.",
+      "ruExplanation": "«eğer / şayet» — если вдруг, «yoksa / aksi takdirde / aksi hâlde» — в противном случае, «şartıyla / koşuluyla» — при условии, «olduğu takdirde» — в случае если, «yeter ki» — лишь бы, «en kötü ihtimalle» — в худшем случае."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe",
+      "badgeRu": "Узбекский ↔ Турецкий",
+      "title": "Real shartda «-arsa», pushaymonlikda «keşke + -saydım» (y harfi bilan!)",
+      "titleRu": "В реальном условии «-arsa», а после «keşke» — «-saydım» (с буферной y!)",
+      "turkishText": "Eğer düzenli çalışırsan başarırsın. | Keşke biletleri erken alsaydık.",
+      "pronunciation": "çalışırsan (real shart) · alsaydık (alsadık emas!) · keşke başvursaydım (başvurdum emas!)",
+      "uzExplanation": "O‘zbek tilida ham real, ham noreal shart «-sa» bilan aytiladi («o‘qisang o‘tasan»). Turk tilida esa real shartda ko‘pincha keng zamon + «-sa» («çalışırsan», «yağarsa») afzal! Bundan tashqari, «-saydı» da «y» tovushini tushirib «alsadık» demang va «keşke» ni «başvurdum» bilan bog‘lamang!",
+      "ruExplanation": "В отличие от узбекского «-sa», турецкий для реального условия предпочитает «-(I)rsa» («çalışırsan»). В «-saydı» нельзя пропускать буферную «y» («alsaydık», не «alsadık»), а с «keşke» нельзя использовать простое «-dı».",
+      "wrongUzbekTransfer": "Keşke biletleri dün aldım; erken alsadık daha az ödeyecektik. (❌)",
+      "naturalTurkish": "Keşke biletleri dün alsaydım; erken alsaydık daha az ödeyecektik."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Muhim farq!",
+      "badgeRu": "Ложный друг · Важное отличие!",
+      "title": "tedbir ≠ tadbir (marosim) · fırsatı kaçırmak ≠ qochirmoq!",
+      "titleRu": "tedbir — мера предосторожности, а НЕ мероприятие; kaçırmak — упустить!",
+      "turkishText": "tedbir almak · kültürel etkinlik  |  fırsatı kaçırmak · treni kaçırmak",
+      "pronunciation": "[ted-BİR = ehtiyot chorasi · et-kin-LİK = tadbir/marosim · ka-çır-MAK = boy bermoq/kechikmoq]",
+      "uzExplanation": "O‘zbek tilida «tadbir» deganda bayram, yig‘in yoki madaniy marosim tushuniladi — buning turkchasi «etkinlik»! Turk tilida «tedbir» esa faqat «ehtiyot chorasi» («tedbir almak» = chora ko‘rmoq, «tedbirli» = ehtiyotkor) demakdir. Shuningdek, «fırsatı kaçırmak» — «qochirmoq» emas, «fursatni boy bermoq»!",
+      "ruExplanation": "В узбекском «tadbir» — это мероприятие или праздник (по-турецки «etkinlik»), тогда как турецкое «tedbir» означает исключительно «мера предосторожности» («tedbir almak»). А «fırsatı kaçırmak» означает «упустить возможность».",
+      "wrongUzbekTransfer": "Üniversitede büyük bir tedbir düzenledik, misafirler geldi. (❌)",
+      "naturalTurkish": "Üniversitede büyük bir etkinlik düzenledik; tedbirli davrandığımız için hiçbir fırsatı kaçırmadık."
+    }
+  ],
+  "grammarLab": {
+    "title": "Noreal o‘tmish sharti zanjiri: önle → önlese → önleseydi → önleseydik",
+    "titleRu": "Цепочка нереального условия в прошлом: önle → önlese → önleseydi → önleseydik",
+    "root": "önle",
+    "rootMeaningUz": "oldini olmoq",
+    "rootMeaningRu": "предотвращать",
+    "harmonyType": "2-way + 4-way",
+    "chain": [
+      {
+        "suffix": "-se",
+        "surfaceForm": "önlese",
+        "triggerVowel": "e (ince)",
+        "ruleNoteUz": "Ingichka «e» unlisidan keyin 2-yo‘nalishli uyg‘unlikda shart mayli «-se» qo‘shiladi.",
+        "ruleNoteRu": "После мягкой «e» по 2-сторонней гармонии гласных присоединяется условный аффикс «-se».",
+        "meaningUz": "oldini olsa",
+        "meaningRu": "если бы предотвратил"
+      },
+      {
+        "suffix": "-ydi",
+        "surfaceForm": "önleseydi",
+        "triggerVowel": "e (ince) + y birlashtiruvchi",
+        "ruleNoteUz": "«-se» unli bilan tugagani uchun «idi» ko‘makchisi birlashtiruvchi «y» bilan «-ydi» bo‘lib ulanadi.",
+        "ruleNoteRu": "Поскольку «-se» оканчивается на гласную, «idi» присоединяется через буферную «y»: «-ydi».",
+        "meaningUz": "oldini olganida edi",
+        "meaningRu": "если бы предотвратил (в прошлом)"
+      },
+      {
+        "suffix": "-k",
+        "surfaceForm": "önleseydik",
+        "triggerVowel": "i (1-shaxs ko‘plik)",
+        "ruleNoteUz": "1-shaxs ko‘plik («Biz») qo‘shimchasi oxiriga «-k» shaklida qo‘shilib noreal o‘tmish shartini yakunlaydi.",
+        "ruleNoteRu": "Личное окончание «Biz» добавляется в самом конце в виде «-k».",
+        "meaningUz": "oldini olganimizda edi",
+        "meaningRu": "если бы мы предотвратили"
+      }
+    ],
+    "challengePromptUz": "«Chiptalarni bir hafta oldin olganimizda edi, bunchalik katta haq to‘lamas edik» gapida «almak» fe’lining to‘g‘ri shakli qaysi?",
+    "challengePromptRu": "Выберите верную форму глагола «almak» для фразы «Если бы мы купили билеты неделю назад, мы бы столько не платили»:",
+    "challengeStem": "Biletleri bir hafta önce ___ bu kadar yüksek ücret ödemeyecektik (al + -sa + -ydı + biz)",
+    "challengeOptions": [
+      "alsadık",
+      "alsaydık",
+      "alseydik",
+      "alsayduk"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "«al-» qalin «a» unlili bo‘lgani uchun «-sa» + birlashtiruvchi «y» + «-dı» + «-k» = «alsaydık».",
+    "explanationRu": "В корне «al-» твёрдая «a», поэтому добавляется «-sa» + буферная «y» + «-dı» + «-k»: «alsaydık»."
+  },
+  "speaking": {
+    "scenario": "Hamkasbingiz bilan o‘tgan xatodan saboq chiqarish va kelgusi loyiha uchun shartli ehtiyot rejasini kelishish",
+    "scenarioRu": "Обсуждение с коллегой уроков прошлой ошибки и согласование превентивного плана на следующий проект",
+    "targetPhrase": "Keşke verileri önceden yedekleseydik! O zaman hiçbir dosya kaybolmayacaktı; bundan sonra her cuma kontrol yaparsak aynı sorunu yaşamayız.",
+    "pronunciationGuide": "[KEŞ-ke ve-ri-le-Rİ ön-ce-DEN ye-dek-le-SEY-dik · o za-MAN HİÇ-bir dos-YA kay-BOL-ma-ya-cak-tı · bun-DAN son-ra her cu-MA kon-TROL ya-PAR-sak AY-nı so-ru-NU ya-ŞA-ma-yız]",
+    "meaningUz": "Qani edi ma’lumotlarni oldindan zaxiralaganimizda edi, o‘shanda birorta fayl yo‘qolmas edi; bundan keyin har juma tekshiruv o‘tkazsak, ayni muammoga duch kelmaymiz.",
+    "meaningRu": "Вот бы мы заранее сделали резервную копию данных, тогда ни один файл бы не пропал; если впредь будем проверять каждую пятницу, мы не столкнёмся с той же проблемой.",
+    "roleplayPromptTr": "Geçmişte keşke farklı davransaydım dediğiniz bir deneyiminiz oldu mu? Benzer bir durumla tekrar karşılaşırsanız hangi önlemleri alırsınız?",
+    "roleplayPromptUz": "O‘tmishda «qani edi boshqacha yo‘l tutganimda edi» degan biror tajribangiz bo‘lganmi? Shunga o‘xshash holatga yana duch kelsangiz, qanday ehtiyot choralarini ko‘rasiz?",
+    "roleplayPromptRu": "Был ли у вас опыт в прошлом, о котором вы подумали «вот бы я поступил иначе»? Какие меры вы примете, если снова окажетесь в похожей ситуации?",
+    "modelReplies": [
+      "Geçen yıl bir sınav başvurusunu son akşama bırakmıştım ve sistem yoğunluğu yüzünden az kalsın fırsatı kaçıracaktım. Keşke bir hafta önceden başvursaydım; artık önemli işlerimi her zaman iki gün önceden tamamlıyorum, aksi takdirde gereksiz stres yaşıyorum.",
+      "Bir keresinde yedek anahtarı komşuya bırakmadığım için gece kapıda kalmıştım. Tedbirli davransaydım saatlerce çilingir beklemeyecektim; şayet uzun bir yolculuğa çıkarsam artık bütün olasılıkları önceden kontrol ediyorum."
+    ],
+    "tipsUz": [
+      "«Keşke» so‘zidan keyin fe’lni o‘tmish afsusi uchun «-saydım / -seydim» ohangida talaffuz qiling, urg‘u «-say-» bo‘g‘inida bo‘ladi: [al-SAY-dık], [et-SEY-dim].",
+      "Real reja aytganda «eğer ... -arsa», ogohlantirishda esa «yoksa / aksi takdirde» bog‘lamasidan foydalaning."
+    ],
+    "tipsRu": [
+      "В форме «-saydı / -seydi» ударение падает на слог «-say- / -sey-»: [ал-САЙ-дык], [эт-СЕЙ-дим].",
+      "Для реального плана используйте «eğer ... -arsa», а для предупреждения о последствиях — «yoksa / aksi takdirde»."
+    ]
+  },
+  "reading": {
+    "title": "O‘z vaqtida ko‘rilgan ehtiyot chorasi nimalarni o‘zgartiradi?",
+    "titleRu": "Что может изменить вовремя принятая мера предосторожности?",
+    "passageTr": "Geçen yıl üniversitemizin genç mühendislik ekibi uluslararası bir robot yarışmasına katılmaya hazırlanıyordu. Aylarca büyük bir emek harcamışlardı ancak teslim tarihine iki gün kala atölyede beklenmedik bir yazılım hatası ortaya çıktı. Ekip üyeleri tüm kodu yalnızca tek bir bilgisayarda sakladığı için sistem çöktüğünde son haftanın bütün güncellemeleri silindi. O gece herkes aynı cümleyi tekrarlayıp derin bir pişmanlık duydu: «Keşke her akşam düzenli yedek alsaydık; şimdi aylardır yaptığımız çalışma boşa gitmeyecekti!» Gerçekten de biraz daha dikkatli davransalardı ve olası bir arıza ihtimalini önceden hesaba katsalardı yarışmada derece alma şansını bu kadar kolay kaçırmayacaklardı.\n\nBu acı deneyim, ekip için önemli bir ders oldu ve yeni sezon başlamadan önce ortak çalışma koşulları baştan yazıldı. Yeni kurallara göre, eğer bir üye yazılımda önemli bir değişiklik yaparsa aynı akşam bulut sistemine yedek yüklemek zorunda; aksi takdirde yeni aşamaya geçilmesine izin verilmiyor. Ayrıca laboratuvardaki cihazlar yalnızca kontrol listesi eksiksiz doldurulmak koşuluyla kullanılabiliyor. Ekip lideri, şayet yarışma günü donanım arızası gibi zor bir durumla karşılaşılırsa yedek parçaların çantada hazır bulunması gerektiğini vurguladı. En kötü ihtimalle yedek kart devreye girecek ve sunum kesintiye uğramayacak.\n\nBugün ekip üyeleri, tedbirli davranmanın yalnızca bir varsayım değil, başarıyı doğrudan etkileyen somut bir alışkanlık olduğunu söylüyor. Onlara göre, ne olursa olsun zamanında alınan basit bir önlem en büyük sorunları bile önleyebilir; yeter ki küçük bir dikkatsizlik yüzünden büyük bir fırsatı kaçırmayalım.",
+    "question": {
+      "id": "q_tr_b1_17_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Matnning birinchi xatboshisiga ko‘ra muhandislik jamoasi o‘tgan yilgi robot tanlovida nega oxirgi haftaning barcha yangilanishlarini yo‘qotgan?",
+      "textRu": "Почему, согласно первому абзацу, инженерная команда потеряла все обновления последней недели перед прошлогодним конкурсом роботов?",
+      "options": [
+        "Chunki ular butun kodni faqat bitta kompyuterda saqlashgan va tizim ishdan chiqqanda zaxira nusxasi bo‘lmagan",
+        "Chunki tanlov tashkilotchilari topshirish muddatini kutilmaganda bir hafta oldinga surgan",
+        "Chunki jamoa a’zolari parollarini unutib bulut tizimiga kira olishmagan",
+        "Chunki laboratoriyada suv toshqini bo‘lib barcha uskunalar yaroqsiz holga kelgan"
+      ],
+      "correctIndex": 0,
+      "explanation": "Birinchi xatboshida «Ekip üyeleri tüm kodu yalnızca tek bir bilgisayarda sakladığı için sistem çöktüğünde son haftanın bütün güncellemeleri silindi» deb yozilgan.",
+      "explanationRu": "В первом абзаце указано: все участники хранили код только на одном компьютере, поэтому при сбое системы обновления последней недели пропали.",
+      "explanations": [
+        "To‘g‘ri! Zaxira nusxa olinmasdan kod bitta kompyuterda saqlangani asosiy sabab bo‘lgan.",
+        "Topshirish muddati surilgani haqida matnda gap yo‘q.",
+        "Parol unutish emas, bulutga zaxira olinmagani muammo bo‘lgan.",
+        "Suv toshqini matnda tilga olinmagan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_b1_17_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Yangi mavsum qoidalariga ko‘ra jamoa a’zosi dasturda muhim o‘zgartirish kiritganida nima qilishi shart va aks holda nima bo‘ladi?",
+        "textRu": "Что обязан сделать участник команды по новым правилам после важного изменения в коде и что произойдёт в противном случае?",
+        "options": [
+          "Ertasi kuni ustozga og‘zaki hisobot berishi shart; aks holda tanlovdan chetlatiladi",
+          "O‘sha oqshomning o‘zida bulut tizimiga zaxira yuklashi shart; aks holda yangi bosqichga o‘tishga ruxsat berilmaydi",
+          "Kodini qog‘ozga chop etib saqlashi shart; aks holda laboratoriyaga kiritilmaydi",
+          "Yangi kompyuter sotib olishi shart; aks holda loyiha budjeti qisqartiriladi"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ikkinchi xatboshida «eğer bir üye yazılımda önemli bir değişiklik yaparsa aynı akşam bulut sistemine yedek yüklemek zorunda; aksi takdirde yeni aşamaya geçilmesine izin verilmiyor» deyilgan.",
+        "explanationRu": "Во втором абзаце сказано: при важном изменении нужно в тот же вечер загрузить резервную копию в облако, в противном случае («aksi takdirde») переход к новому этапу запрещён.",
+        "explanations": [
+          "Tanlovdan chetlatish haqida qoida yo‘q.",
+          "To‘g‘ri! O‘sha oqshom bulutga zaxira yuklash va aks holda keyingi bosqichga o‘tmaslik matnda aniq yozilgan.",
+          "Qog‘ozga chop etish haqida matnda aytilmagan.",
+          "Yangi kompyuter sotib olish talabi yo‘q."
+        ]
+      },
+      {
+        "id": "q_tr_b1_17_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Uchinchi xatboshida jamoa a’zolari «tedbirli davranmak» (ehtiyotkorona yo‘l tutish) haqida qanday asosiy fikrni ilgari surishadi?",
+        "textRu": "Какую главную мысль о предусмотрительности («tedbirli davranmak») высказывают участники команды в третьем абзаце?",
+        "options": [
+          "Ehtiyotkorlik faqat qimmat texnik loyihalarda kerak bo‘lib, kundalik ishda vaqtni oladi",
+          "Ehtiyotkorlik shunchaki faraz emas, muvaffaqiyatga bevosita ta’sir qiluvchi aniq odat bo‘lib, vaqtida ko‘rilgan oddiy chora eng katta muammolarning ham oldini oladi",
+          "Kichik beparvoliklar natijaga ta’sir qilmaydi, eng muhimi faqat zaxira kartaga ega bo‘lishdir",
+          "O‘tmishdagi xatolar haqida ko‘proq afsuslanish jamoani tezroq muvaffaqiyatga yetaklaydi"
+        ],
+        "correctIndex": 1,
+        "explanation": "Uchinchi xatboshida «tedbirli davranmanın yalnızca bir varsayım değil, başarıyı doğrudan etkileyen somut bir alışkanlık olduğunu» va «zamanında alınan basit bir önlem en büyük sorunları bile önleyebilir» deyilgan.",
+        "explanationRu": "В третьем абзаце отмечено, что предусмотрительность — не просто предположение, а конкретная привычка, напрямую влияющая на успех и предотвращающая крупные проблемы.",
+        "explanations": [
+          "Matn ehtiyotkorlikni vaqtni oluvchi narsa deb hisoblamaydi.",
+          "To‘g‘ri! Muvaffaqiyatga bevosita ta’sir qiluvchi aniq odat va katta muammolarning oldini olish aynan uchinchi xatboshidan olingan.",
+          "Matn aksincha kichik beparvolik tufayli katta fursatni boy bermaslikka chaqiradi.",
+          "Doimiy afsuslanish muvaffaqiyat garovi sifatida ko‘rsatilmagan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_b1_17_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "medium",
+      "text": "O‘tmishdagi pushaymonlikni ifodalash uchun «fark etmek» fe’lidagi «etmek» qismini «keşke» bilan 1-shaxs birlik («Ben») noreal shart shaklida yozing:",
+      "textRu": "Допишите глагол «etmek» (в составе «fark etmek») в форме нереального условия 1-го лица ед. ч. («Ben») после «keşke»:",
+      "blankTemplate": "Keşke o küçük yazım hatasını metni göndermeden önce fark ___!",
+      "acceptedAnswers": [
+        "etseydim",
+        "Etseydim"
+      ],
+      "explanation": "«Keşke» bilan o‘tmish afsusi «-saydım / -seydim» shaklini oladi: «et-» + «-se» + «-ydi» + «-m» = «etseydim».",
+      "explanationRu": "Для сожаления о прошлом после «keşke» нужна форма «-seydim»: «et-» + «-se» + «-ydi» + «-m» = «etseydim».",
+      "wrongFeedback": "«Keşke» dan keyin oddiy «ettim» emas, «-seydim» qo‘shimchasini ulang: etseydim.",
+      "wrongFeedbackRu": "После «keşke» используйте форму «-seydim», а не «ettim»: etseydim."
+    },
+    "freePrompt": {
+      "id": "q_tr_b1_17_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 100,
+      "text": "O‘tmishda ehtiyot chorasini ko‘rmaganingiz yoki shoshilganingiz sababli pushaymon bo‘lgan biror voqea hamda kelajakda bunday xatoni takrorlamaslik uchun o‘zingizga qo‘ygan qoidalar haqida kamida 100 so‘zlik turkcha matn yozing. Matnda noreal o‘tmish sharti (-saydı ... -(y)acaktı / -ardı), «keşke», real shart (-(I)rsa) hamda «aksi takdirde», «şartıyla / koşuluyla», «tedbir / önlem», «yeter ki» yoki «ne olursa olsun» iboralaridan foydalaning.",
+      "textRu": "Напишите текст на турецком языке (не менее 100 слов) о ситуации из прошлого, о которой вы пожалели из-за спешки или отсутствия мер предосторожности, и о правилах, которые вы установили себе на будущее. Используйте нереальное условие (-saydı ... -(y)acaktı / -ardı), «keşke», реальное условие (-(I)rsa), а также связки «aksi takdirde», «şartıyla / koşuluyla», «tedbir / önlem», «yeter ki» или «ne olursa olsun».",
+      "contextSnippet": "Yordamchi qoliplar: Keşke ... -saydım | Eğer daha dikkatli davransaydım ... -mayacaktı / -mazdım | Bundan sonra eğer ... -arsam ... | Aksi takdirde ... | Yeter ki ...",
+      "sampleResponse": "Geçen yıl önemli bir dil sınavına hazırlanırken zaman planlaması konusunda büyük bir hata yaptım. Başvuru tarihini sürekli ertelediğim için sistem son akşam kilitlendi ve o dönemin sınav fırsatını maalesef kaçırdım. Sonradan aylarca pişmanlık duydum; keşke belgelerimi iki hafta önceden hazırlayıp onaylatsaydım! Eğer daha tedbirli davransaydım ve olası bir teknik aksaklık ihtimalini hesaba katsaydım bütün emeğim boşa gitmeyecekti ve hedeflediğim bölüme çoktan kayıt yaptıracaktım. Bu deneyim bana hem çalışma disiplinimi hem de önceliklerimi yeniden gözden geçirme şansı verdi. Artık önemli bir proje ya da başvuru olursa tüm adımları en az üç gün önce bitiriyorum; aksi takdirde küçük bir dikkatsizlik bile sonucu olumsuz etkileyebiliyor. Ayrıca yoğun dönemlerde yalnızca işlerimi tamamlamak şartıyla sosyal etkinliklere katılıyorum. Ne olursa olsun zamanında alınan küçük bir önlem büyük sorunları önler; yeter ki geçmiş hatalardan ders çıkaralım.",
+      "rubricCriteria": [
+        {
+          "id": "b1_17_w_c1",
+          "labelUz": "Matn kamida 100 ta tabiiy turkcha so‘zdan iborat bo‘lib, o‘tmish tajribasi, tahlil va kelajak qoidalari izchil bayon qilingan",
+          "labelRu": "Текст содержит не менее 100 турецких слов и последовательно описывает прошлый опыт, анализ и правила на будущее"
+        },
+        {
+          "id": "b1_17_w_c2",
+          "labelUz": "Noreal o‘tmish sharti (-saydı ... -(y)acaktı/-mazdı), «keşke + -saydım» va real shart (-(I)rsa) aniq farqlanib to‘g‘ri qo‘llangan",
+          "labelRu": "Чётко разграничены и верно употреблены нереальное прошлое (-saydı ... -(y)acaktı/-mazdı), «keşke + -saydım» и реальное условие (-(I)rsa)"
+        },
+        {
+          "id": "b1_17_w_c3",
+          "labelUz": "Kamida 6 ta dars leksik birligi (pişmanlık, fırsatı kaçırmak, tedbirli, ihtimal, aksi takdirde, şartıyla, önlem, ne olursa olsun, yeter ki) ishlatilgan",
+          "labelRu": "Употреблено не менее 6 единиц лексики урока (pişmanlık, fırsatı kaçırmak, tedbirli, ihtimal, aksi takdirde, şartıyla, önlem, ne olursa olsun, yeter ki)"
+        },
+        {
+          "id": "b1_17_w_c4",
+          "labelUz": "«tedbir» (ehtiyot chorasi) va «etkinlik» (tadbir/marosim) ma’nolari adashtirilmagan, «-saydı» da «y» saqlangan",
+          "labelRu": "Соблюдено различие «tedbir» и «etkinlik», сохранена буферная «y» в «-saydı»"
+        }
+      ],
+      "explanation": "Namunaviy matnda o‘tmish afsusi («keşke ... onaylatsaydım», «davransaydım ... gitmeyecekti»), real qoida («olursa ... bitiriyorum») hamda «aksi takdirde», «şartıyla», «ne olursa olsun», «yeter ki» bog‘lamalari mukammal uyg‘unlashgan.",
+      "explanationRu": "В образце гармонично сочетаются сожаление о прошлом («keşke ... onaylatsaydım», «davransaydım ... gitmeyecekti»), реальное условие («olursa») и связки «aksi takdirde», «şartıyla», «ne olursa olsun», «yeter ki»."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_b1_17_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek talaba «Qani edi o‘z vaqtida chora ko‘rganimizda, tizim nosozligining oldini olardik» gapida «keşke» va «-saydı» shaklini xato yozdi. To‘g‘ri turkcha gapni tanlang:",
+      "textRu": "Ученик допустил ошибки с «keşke» и формой «-saydı» в предложении «Вот бы мы вовремя приняли меры, тогда предотвратили бы сбой». Выберите верный вариант:",
+      "sentenceWithError": "Keşke zamanında önlem aldık; dikkatli davransadık arızayı önleyecektik.",
+      "options": [
+        "Keşke zamanında önlem alsaydık; dikkatli davransaydık arızayı önleyecektik.",
+        "Keşke zamanında önlem aldık; dikkatli davransaydık arızayı önleyecektik.",
+        "Keşke zamanında önlem alsadık; dikkatli davranırsak arızayı önleyecektik.",
+        "Keşke zamanında önlem alacağız; dikkatli davransaydık arızayı önleriz."
+      ],
+      "correctIndex": 0,
+      "explanation": "«Keşke» bilan o‘tmishdagi afsus «alsaydık», noreal o‘tmish sharti esa birlashtiruvchi «y» bilan «davransaydık ... önleyecektik» tarzida tuziladi.",
+      "explanationRu": "С «keşke» для прошлого требуется «alsaydık», а нереальное условие в прошлом строится с буферной «y»: «davransaydık ... önleyecektik».",
+      "explanations": [
+        "To‘g‘ri! «Keşke ... alsaydık» va «davransaydık ... önleyecektik» barcha qoidalarga to‘liq mos.",
+        "«Keşke» dan keyin oddiy «aldık» ishlatish turk tilida xato.",
+        "«alsadık» da «y» tushib qolgan, «davranırsak» esa real shart bo‘lib «önleyecektik» bilan moslashmaydi.",
+        "«Keşke» kelasi «alacağız» bilan emas, «-sa / -saydı» bilan keladi."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_b1_17_001",
+      "lemma": "-sa / -se",
+      "pos": "ifade",
+      "uz": "agar ...sa (real va taxminiy shart mayli qo‘shimchasi)",
+      "ru": "условное наклонение (если бы / если сделает)",
+      "exampleTr": "Yarın hava güneşli olursa arkadaşlarla birlikte sahilde uzun bir yürüyüş yapacağız.",
+      "exampleUz": "Ertaga ob-havo quyoshli bo‘lsa, do‘stlar bilan birga sohilda uzoq sayr qilamiz.",
+      "exampleRu": "Если завтра погода будет солнечной, мы с друзьями отправимся на долгую прогулку по набережной.",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_17_002",
+      "lemma": "-saydı / -seydi",
+      "pos": "ifade",
+      "uz": "...ganida edi (noreal o‘tmish sharti — amalga oshmagan holat)",
+      "ru": "если бы сделал тогда (нереальное условие в прошлом)",
+      "exampleTr": "Otele erkenden ulaşsaydık akşam yemeğine rahatça yetişecektik.",
+      "exampleUz": "Mehmonxonaga ertaroq yetib borganimizda kechki ovqatga bemalol ulgurar edik.",
+      "exampleRu": "Если бы мы добрались до отеля пораньше, то спокойно успели бы к ужину.",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_17_003",
+      "lemma": "eğer",
+      "pos": "bağlaç",
+      "uz": "agar, mabodo",
+      "ru": "если",
+      "exampleTr": "Eğer düzenli olarak sesli okuma yaparsan telaffuzun birkaç ay içinde belirgin biçimde gelişir.",
+      "exampleUz": "Agar muntazam ravishda ovoz chiqarib o‘qisang, talaffuzing bir necha oy ichida sezilarli darajada yaxshilanadi.",
+      "exampleRu": "Если ты будешь регулярно читать вслух, твоё произношение заметно улучшится за несколько месяцев.",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_17_004",
+      "lemma": "şayet",
+      "pos": "bağlaç",
+      "uz": "mabodo, agarda",
+      "ru": "если вдруг, в случае если",
+      "exampleTr": "Şayet yarınki toplantının saati değişirse lütfen bana kısa bir e-posta gönderin.",
+      "exampleUz": "Mabodo ertangi yig‘ilishning vaqti o‘zgarsa, iltimos menga qisqa elektron xat yuboring.",
+      "exampleRu": "Если вдруг время завтрашней встречи изменится, пожалуйста, отправьте мне короткое письмо.",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_17_005",
+      "lemma": "yoksa",
+      "pos": "bağlaç",
+      "uz": "aks holda, bo‘lmasa; yo, yoki",
+      "ru": "иначе, а то, в противном случае; или же",
+      "exampleTr": "Hemen evden çıkalım yoksa akşam trafiğine yakalanıp konsere geç kalacağız.",
+      "exampleUz": "Hoziroq uydan chiqaylik, aks holda kechki tirbandlikka tushib konsertga kech qolamiz.",
+      "exampleRu": "Давай выходить из дома прямо сейчас, иначе мы попадём в вечернюю пробку и опоздаем на концерт.",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_17_006",
+      "lemma": "aksi takdirde",
+      "pos": "bağlaç",
+      "uz": "aks holda, boshqacha bo‘lsa",
+      "ru": "в противном случае, иначе",
+      "exampleTr": "Başvuru formunu cuma gününe kadar onaylatmalısın, aksi takdirde kaydın geçersiz sayılır.",
+      "exampleUz": "Ariza shaklini juma kunigacha tasdiqlatishing kerak, aks holda ro‘yxatdan o‘tishing bekor hisoblanadi.",
+      "exampleRu": "Тебе нужно утвердить анкету до пятницы, в противном случае регистрация будет признана недействительной.",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_17_007",
+      "lemma": "aksi hâlde",
+      "pos": "bağlaç",
+      "uz": "aks holda, bo‘lmasa",
+      "ru": "в противном случае, иначе",
+      "exampleTr": "Şifreni güçlü karakterlerle yenilemelisin, aksi hâlde hesabın güvenlik riski altında kalabilir.",
+      "exampleUz": "Parolingni kuchli belgilar bilan yangilashing kerak, aks holda hisobing xavfsizlik xavfi ostida qolishi mumkin.",
+      "exampleRu": "Тебе стоит обновить пароль с помощью надёжных символов, иначе аккаунт окажется под угрозой.",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_17_008",
+      "lemma": "şartıyla",
+      "pos": "edat",
+      "uz": "sharti bilan",
+      "ru": "при условии, с условием что",
+      "exampleTr": "Bisikletimi hafta sonu ödünç alabilirsin ancak pazar akşamı temiz getirmen şartıyla.",
+      "exampleUz": "Velosipedimni dam olish kuni olib turishing mumkin, biroq yakshanba oqshomi toza qaytarish sharti bilan.",
+      "exampleRu": "Ты можешь взять мой велосипед на выходные, но при условии, что вернёшь его чистым в воскресенье вечером.",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_17_009",
+      "lemma": "koşuluyla",
+      "pos": "edat",
+      "uz": "sharti bilan (rasmiy uslub)",
+      "ru": "при условии (официальный стиль)",
+      "exampleTr": "Kütüphanedeki nadir kitaplar yalnızca okuma salonunda incelenmek koşuluyla araştırmacılara veriliyor.",
+      "exampleUz": "Kutubxonadagi nodir kitoblar faqat o‘quv zalida ko‘rib chiqish sharti bilan tadqiqotchilarga beriladi.",
+      "exampleRu": "Редкие книги в библиотеке выдаются исследователям при условии работы с ними только в читальном зале.",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_17_010",
+      "lemma": "olduğu takdirde",
+      "pos": "ifade",
+      "uz": "... bo‘lgan taqdirda",
+      "ru": "в случае если, при наличии",
+      "exampleTr": "Gerekli belgeler eksiksiz olduğu takdirde öğrenci kartınız aynı gün içinde teslim edilir.",
+      "exampleUz": "Kerakli hujjatlar to‘liq bo‘lgan taqdirda talabalik guvohnomangiz o‘sha kunning o‘zida topshiriladi.",
+      "exampleRu": "В случае если все необходимые документы в полном порядке, студенческий билет выдадут в тот же день.",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_17_011",
+      "lemma": "yeter ki",
+      "pos": "bağlaç",
+      "uz": "yetarki, faqat ...sa bas",
+      "ru": "лишь бы, только бы, главное чтобы",
+      "exampleTr": "Zor sorulardan çekinme, yeter ki her gün az da olsa disiplinli bir şekilde pratik yap.",
+      "exampleUz": "Qiyin savollardan cho‘chima, yetarki har kuni oz bo‘lsa-da intizom bilan mashq qil.",
+      "exampleRu": "Не бойся сложных вопросов, главное — практикуйся каждый день дисциплинированно, пусть даже понемногу.",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_17_012",
+      "lemma": "ne olursa olsun",
+      "pos": "ifade",
+      "uz": "nima bo‘lishidan qat’i nazar",
+      "ru": "что бы ни случилось, во что бы то ни стало",
+      "exampleTr": "Ne olursa olsun verdiğin sözü tutmaya çalış çünkü güven bir kez sarsılırsa zor kazanılır.",
+      "exampleUz": "Nima bo‘lishidan qat’i nazar bergan va’dangni bajarishga harakat qil, chunki ishonch bir marta yo‘qolsa qayta tiklash qiyin.",
+      "exampleRu": "Что бы ни случилось, старайся сдержать данное слово, потому что подорванное доверие трудно вернуть.",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_17_013",
+      "lemma": "en kötü ihtimalle",
+      "pos": "ifade",
+      "uz": "eng yomon holatda ham, nari borsa",
+      "ru": "в худшем случае, на крайний случай",
+      "exampleTr": "Hızlı tren dolu olursa en kötü ihtimalle akşamki şehirler arası otobüsle döneriz.",
+      "exampleUz": "Tezyurar poyezd to‘la bo‘lsa, eng yomon holatda ham kechki shaharlararo avtobus bilan qaytamiz.",
+      "exampleRu": "Если на скоростной поезд не будет мест, в худшем случае вернёмся вечерним междугородним автобусом.",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_17_014",
+      "lemma": "şart",
+      "pos": "isim",
+      "uz": "shart, zaruriy talab",
+      "ru": "условие, обязательное требование",
+      "exampleTr": "Sözleşmeyi imzalamadan önce her maddedeki şartları dikkatlice okusaydın şimdi sorun yaşamazdın.",
+      "exampleUz": "Shartnomani imzolashdan oldin har bir banddagi shartlarni diqqat bilan o‘qiganingda edi, hozir muammoga duch kelmasding.",
+      "exampleRu": "Если бы ты внимательно прочитал условия каждого пункта до подписания договора, сейчас у тебя не было бы проблем.",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_17_015",
+      "lemma": "koşul",
+      "pos": "isim",
+      "uz": "sharoit, shart",
+      "ru": "условие, обстоятельство",
+      "exampleTr": "Daha uygun çalışma koşulları sağlanırsa ekip üyelerinin verimliliği kısa sürede artar.",
+      "exampleUz": "Qulayroq ish sharoitlari yaratilsa, jamoa a’zolarining samaradorligi qisqa vaqtda oshadi.",
+      "exampleRu": "Если обеспечить более благоприятные условия труда, продуктивность команды быстро вырастет.",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_17_016",
+      "lemma": "koşulsuz",
+      "pos": "sıfat",
+      "uz": "shartsiz, hech qanday shart qo‘ymay",
+      "ru": "безусловный, безоговорочный",
+      "exampleTr": "Zor dönemlerde ailesinden gördüğü koşulsuz destek ona yeniden başlama gücü verdi.",
+      "exampleUz": "Qiyin davrlarda oilasidan ko‘rgan shartsiz qo‘llab-quvvatlash unga qaytadan boshlash kuchini berdi.",
+      "exampleRu": "Безусловная поддержка семьи в трудные периоды дала ему силы начать всё заново.",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_17_017",
+      "lemma": "pişman olmak",
+      "pos": "fiil",
+      "uz": "pushaymon bo‘lmoq, afsuslanmoq",
+      "ru": "жалеть, раскаиваться",
+      "exampleTr": "Keşke o yurt dışı değişim programına başvursaydım; katılmadığıma sonradan çok pişman oldum.",
+      "exampleUz": "Qani edi o‘sha xorijiy almashinuv dasturiga hujjat topshirganimda edi, qatnashmaganimga keyin juda pushaymon bo‘ldim.",
+      "exampleRu": "Вот бы я подал заявку на ту программу зарубежного обмена, потом я очень пожалел, что не участвовал.",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_17_018",
+      "lemma": "pişmanlık",
+      "pos": "isim",
+      "uz": "pushaymonlik, afsus",
+      "ru": "сожаление, раскаяние",
+      "exampleTr": "İleride pişmanlık duymamak için önemli kararları sakin bir kafayla değerlendirmek gerekir.",
+      "exampleUz": "Kelajakda pushaymonlik his qilmaslik uchun muhim qarorlarni xotirjam bosh bilan o‘ylab ko‘rish kerak.",
+      "exampleRu": "Чтобы не испытывать сожалений в будущем, важные решения нужно обдумывать со спокойной головой.",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_17_019",
+      "lemma": "hayal etmek",
+      "pos": "fiil",
+      "uz": "xayol qilmoq, tasavvur qilmoq, orzu qilmoq",
+      "ru": "мечтать, представлять себе, воображать",
+      "exampleTr": "Şehirde hiç trafik olmasaydı sabahları işe nasıl gideceğimizi bir an hayal ettim.",
+      "exampleUz": "Shaharda umuman tirbandlik bo‘lmaganida ertalab ishga qanday borishimizni bir lahza tasavvur qildim.",
+      "exampleRu": "Я на мгновение представил, как бы мы добирались утром на работу, если бы в городе совсем не было пробок.",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_17_020",
+      "lemma": "varsaymak",
+      "pos": "fiil",
+      "uz": "faraz qilmoq, deb hisoblamoq",
+      "ru": "предполагать, допускать",
+      "exampleTr": "Projenin bütçesini iki katına çıkardığımızı varsayalım; bu durumda zaman planı nasıl değişirdi?",
+      "exampleUz": "Loyiha budjetini ikki barobar oshirganimizni faraz qilaylik, bunday holatda vaqt rejasi qanday o‘zgarardi?",
+      "exampleRu": "Предположим, мы удвоили бюджет проекта — как в этом случае изменился бы график?",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_17_021",
+      "lemma": "varsayım",
+      "pos": "isim",
+      "uz": "faraz, taxminiy asos",
+      "ru": "предположение, гипотеза, допущение",
+      "exampleTr": "Veriler elimize ulaşmadan kesin konuşmayalım, şu an yaptığımız değerlendirme yalnızca bir varsayım.",
+      "exampleUz": "Ma’lumotlar qo‘limizga yetib kelmasdan qat’iy gapirmaylik, hozirgi bahoyimiz shunchaki bir faraz.",
+      "exampleRu": "Не будем говорить категорично, пока не получим данные: наша нынешняя оценка — всего лишь предположение.",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_17_022",
+      "lemma": "ihtimal",
+      "pos": "isim",
+      "uz": "ehtimol, bo‘lishi mumkinlik",
+      "ru": "вероятность, возможность",
+      "exampleTr": "Akşam yağmur yağma ihtimali yüksek olduğu için yanımıza şemsiye alsak iyi olur.",
+      "exampleUz": "Kechqurun yomg‘ir yog‘ish ehtimoli yuqori bo‘lgani uchun o‘zimiz bilan soyabon olsak yaxshi bo‘ladi.",
+      "exampleRu": "Поскольку вечером высока вероятность дождя, нам стоит взять с собой зонты.",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_17_023",
+      "lemma": "olasılık",
+      "pos": "isim",
+      "uz": "ehtimollik, ehtimoliy variant",
+      "ru": "вероятность, возможный вариант",
+      "exampleTr": "Tatil planı yaparken uçuşun ertelenmesi gibi tüm olasılıkları önceden göz önünde bulundurduk.",
+      "exampleUz": "Ta’til rejasini tuzayotganda parvoz kechikishi kabi barcha ehtimollarni oldindan hisobga oldik.",
+      "exampleRu": "Планируя отпуск, мы заранее учли все возможные варианты, включая задержку рейса.",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_17_024",
+      "lemma": "olası",
+      "pos": "sıfat",
+      "uz": "ehtimoliy, yuz berishi mumkin bo‘lgan",
+      "ru": "возможный, вероятный, потенциальный",
+      "exampleTr": "Olası bir elektrik kesintisine karşı sunum dosyalarımızı önceden yedeklemeliyiz.",
+      "exampleUz": "Ehtimoliy elektr uzilishiga qarshi taqdimot fayllarimizni oldindan zaxiralab qo‘yishimiz kerak.",
+      "exampleRu": "На случай возможного отключения электричества нам нужно заранее сделать резервную копию презентации.",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_17_025",
+      "lemma": "imkân",
+      "pos": "isim",
+      "uz": "imkon, imkoniyat",
+      "ru": "возможность, средство",
+      "exampleTr": "İmkânım olsaydı yaz tatilinde Anadolu'nun tüm tarihî şehirlerini adım adım gezerdim.",
+      "exampleUz": "Imkonim bo‘lganida yozgi ta’tilda Onado‘lining barcha tarixiy shaharlarini qadamma-qadam aylanib chiqardim.",
+      "exampleRu": "Если бы у меня была возможность, на летних каникулах я бы шаг за шагом объехал все исторические города Анатолии.",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_17_026",
+      "lemma": "şans",
+      "pos": "isim",
+      "uz": "omad, imkoniyat",
+      "ru": "шанс, удача, везение",
+      "exampleTr": "Bana ikinci bir şans verilseydi o projeyi çok daha sistemli biçimde yürütürdüm.",
+      "exampleUz": "Menga ikkinchi imkoniyat berilganida o‘sha loyihani ancha tizimli tarzda olib borardim.",
+      "exampleRu": "Если бы мне дали второй шанс, я бы вёл тот проект гораздо более системно.",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_17_027",
+      "lemma": "fırsatı kaçırmak",
+      "pos": "deyim",
+      "uz": "fursatni boy bermoq, imkoniyatdan quruq qolmoq",
+      "ru": "упустить возможность, упустить шанс",
+      "exampleTr": "Başvuru tarihini son güne bıraktığımız için bu değerli burs fırsatını maalesef kaçırdık.",
+      "exampleUz": "Ariza topshirishni oxirgi kunga qoldirganimiz sababli bu qimmatli stipendiya fursatini afsuski boy berdik.",
+      "exampleRu": "Из-за того что мы отложили подачу заявки на последний день, мы, к сожалению, упустили этот ценный шанс на стипендию.",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_17_028",
+      "lemma": "kurtarmak",
+      "pos": "fiil",
+      "uz": "qutqarmoq, asrab qolmoq",
+      "ru": "спасать, выручать, избавлять",
+      "exampleTr": "Zamanında müdahale etmeseydik alt kattaki eşyaları su baskınından kurtaramazdık.",
+      "exampleUz": "O‘z vaqtida aralashmaganimizda pastki qavatdagi buyumlarni suv toshqinidan saqlab qola olmasdik.",
+      "exampleRu": "Если бы мы не вмешались вовремя, нам бы не удалось спасти вещи на нижнем этаже от затопления.",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_17_029",
+      "lemma": "önlemek",
+      "pos": "fiil",
+      "uz": "oldini olmoq, bartaraf etmoq",
+      "ru": "предотвращать, предупреждать",
+      "exampleTr": "Düzenli bakım yaptırılsaydı fabrikadaki bu maliyetli arızayı kolayca önleyebilirdik.",
+      "exampleUz": "Muntazam texnik xizmat ko‘rsatilganida fabrikadagi bu qimmat nosozlikning oldini osongina olardik.",
+      "exampleRu": "Если бы проводилось регулярное обслуживание, мы бы легко предотвратили эту дорогостоящую поломку на заводе.",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_17_030",
+      "lemma": "önlem",
+      "pos": "isim",
+      "uz": "chora, ehtiyot chorasi",
+      "ru": "мера предосторожности, превентивная мера",
+      "exampleTr": "Kış gelmeden çatıda gerekli önlemleri alsaydık yağmurda tavan akmayacaktı.",
+      "exampleUz": "Qish kelmasdan tomda kerakli choralarni ko‘rganimizda yomg‘irda shiftdan suv o‘tmas edi.",
+      "exampleRu": "Если бы мы приняли нужные меры с крышей до зимы, потолок не протёк бы во время дождя.",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_17_031",
+      "lemma": "tedbir",
+      "pos": "isim",
+      "uz": "ehtiyot chorasi, chora-tadbir",
+      "ru": "мера, предосторожность",
+      "exampleTr": "Yolculuğa çıkmadan önce basit bir tedbir alsan yolda beklenmedik sürprizlerle karşılaşmazsın.",
+      "exampleUz": "Safarga chiqishdan oldin oddiy ehtiyot chorasini ko‘rsang, yo‘lda kutilmagan noxushliklarga duch kelmaysan.",
+      "exampleRu": "Если принять простые меры предосторожности перед поездкой, в пути не столкнёшься с неожиданными проблемами.",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_17_032",
+      "lemma": "tedbirli",
+      "pos": "sıfat",
+      "uz": "ehtiyotkor, oldindan o‘ylab ish tutadigan",
+      "ru": "предусмотрительный, осмотрительный",
+      "exampleTr": "Tedbirli davranıp yedek anahtarı komşuya bırakmasaydık gece yarısı kapıda kalacaktık.",
+      "exampleUz": "Ehtiyotkorlik qilib zaxira kalitni qo‘shnida qoldirmaganimizda yarim tunda eshikda qolib ketardik.",
+      "exampleRu": "Если бы мы предусмотрительно не оставили запасной ключ у соседа, то остались бы ночью на пороге.",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_17_033",
+      "lemma": "dikkatli",
+      "pos": "sıfat",
+      "uz": "diqqatli, e’tiborli",
+      "ru": "внимательный, осторожный",
+      "exampleTr": "Sınav sorularını biraz daha dikkatli okusaydın bu iki basit soruyu kesinlikle doğru yapardın.",
+      "exampleUz": "Imtihon savollarini biroz diqqatliroq o‘qiganingda bu ikki oddiy savolni albatta to‘g‘ri ishlarding.",
+      "exampleRu": "Если бы ты прочитал экзаменационные вопросы чуть внимательнее, то точно правильно ответил бы на эти два простых пункта.",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_17_034",
+      "lemma": "dikkatsiz",
+      "pos": "sıfat",
+      "uz": "beparvo, diqqatsiz",
+      "ru": "невнимательный, неосторожный",
+      "exampleTr": "Sürücü kavşakta dikkatsiz davranmasaydı küçük hasar bile meydana gelmeyecekti.",
+      "exampleUz": "Haydovchi chorrahada beparvolik qilmaganida hatto kichik shikast ham yuz bermas edi.",
+      "exampleRu": "Если бы водитель не проявил невнимательность на перекрёстке, не случилось бы даже мелкого повреждения.",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_17_035",
+      "lemma": "hata",
+      "pos": "isim",
+      "uz": "xato, kamchilik",
+      "ru": "ошибка, промах",
+      "exampleTr": "Raporu teslim etmeden önce son kez okumasaydık tablodaki küçük hesap hatasını göremeyecektik.",
+      "exampleUz": "Hisobotni topshirishdan oldin oxirgi marta o‘qimaganimizda jadvaldagi kichik hisob xatosini ko‘rmay qolardik.",
+      "exampleRu": "Если бы мы не перечитали отчёт перед сдачей, то не заметили бы мелкую расчётную ошибку в таблице.",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_17_036",
+      "lemma": "hata yapmak",
+      "pos": "fiil",
+      "uz": "xato qilmoq, adashmoq",
+      "ru": "совершать ошибку, ошибаться",
+      "exampleTr": "Konuşurken hata yapmaktan korkarsan yeni öğrendiğin dili akıcı biçimde kullanamazsın.",
+      "exampleUz": "Gapirayotganda xato qilishdan qo‘rqsang, yangi o‘rganayotgan tilingdan ravon foydalana olmaysan.",
+      "exampleRu": "Если бояться ошибаться в речи, ты не сможешь свободно говорить на изучаемом языке.",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_17_037",
+      "lemma": "düzeltmek",
+      "pos": "fiil",
+      "uz": "tuzatmoq, to‘g‘rilamoq",
+      "ru": "исправлять, поправлять",
+      "exampleTr": "Yanlış anlaşılmayı aynı gün düzeltseydik aramızdaki kırgınlık bu kadar uzamazdı.",
+      "exampleUz": "Tushunmovchilikni o‘sha kunning o‘zida tuzatganimizda oramizdagi xafagarchilik bunchalik cho‘zilmas edi.",
+      "exampleRu": "Если бы мы исправили недоразумение в тот же день, наша обида не затянулась бы так надолго.",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_17_038",
+      "lemma": "sonuçlanmak",
+      "pos": "fiil",
+      "uz": "yakunlanmoq, natijalanmoq",
+      "ru": "завершаться, заканчиваться (каким-либо результатом)",
+      "exampleTr": "İki taraf daha uzlaşmacı yaklaşsaydı görüşmeler çok daha olumlu sonuçlanacaktı.",
+      "exampleUz": "Ikki tomon murosa bilan yondashganida muzokaralar ancha ijobiy natija bilan yakunlanar edi.",
+      "exampleRu": "Если бы обе стороны проявили больше готовности к компромиссу, переговоры завершились бы гораздо успешнее.",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_17_039",
+      "lemma": "etkilemek",
+      "pos": "fiil",
+      "uz": "ta’sir qilmoq, ta’sir ko‘rsatmoq",
+      "ru": "влиять, воздействовать",
+      "exampleTr": "Uykusuz kalmasaydım bugünkü performansımı yorgunluk bu derece etkilemezdi.",
+      "exampleUz": "Uyqusiz qolmaganimda bugungi natijamga charchoq bunchalik ta’sir qilmas edi.",
+      "exampleRu": "Если бы я выспался, усталость не повлияла бы так сильно на мою сегодняшнюю работу.",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_17_040",
+      "lemma": "değişiklik",
+      "pos": "isim",
+      "uz": "o‘zgarish, o‘zgartirish",
+      "ru": "изменение, перемена",
+      "exampleTr": "Programda son dakika bir değişiklik olursa tüm katılımcılara SMS ile bilgi verilecek.",
+      "exampleUz": "Dasturda so‘nggi daqiqada biror o‘zgarish bo‘lsa, barcha ishtirokchilarga SMS orqali xabar beriladi.",
+      "exampleRu": "Если в программе произойдёт изменение в последнюю минуту, всех участников уведомят по SMS.",
+      "topic": "Real va noreal shart mayli (-sa/-saydı ... -(y)acaktı / -ardı) hamda keşke",
+      "cefrLevel": "B1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_b1_17_1",
+      "front": "Aksi takdirde",
+      "ipa": "[ak-Sİ tak-dir-de]",
+      "partOfSpeech": "bağlaç",
+      "backUz": "Aks holda, boshqacha bo‘lsa",
+      "backRu": "В противном случае, иначе",
+      "example": "Başvuru formunu cuma gününe kadar onaylatmalısın, aksi takdirde kaydın geçersiz sayılır.",
+      "exampleUz": "Ariza shaklini juma kunigacha tasdiqlatishing kerak, aks holda ro‘yxating bekor hisoblanadi.",
+      "exampleRu": "Нужно утвердить анкету до пятницы, в противном случае регистрация станет недействительной."
+    },
+    {
+      "id": "fc_tr_b1_17_2",
+      "front": "Şartıyla",
+      "ipa": "[şar-TIY-la]",
+      "partOfSpeech": "edat",
+      "backUz": "Sharti bilan",
+      "backRu": "При условии, с условием что",
+      "example": "Bisikletimi hafta sonu alabilirsin ancak pazar akşamı temiz getirmen şartıyla.",
+      "exampleUz": "Velosipedimni dam olish kuni olib turishing mumkin, biroq yakshanba oqshomi toza qaytarish sharti bilan.",
+      "exampleRu": "Ты можешь взять мой велосипед на выходные при условии, что вернёшь его чистым в воскресенье вечером."
+    },
+    {
+      "id": "fc_tr_b1_17_3",
+      "front": "Yeter ki",
+      "ipa": "[ye-TER ki]",
+      "partOfSpeech": "bağlaç",
+      "backUz": "Yetarki, faqat ...sa bas",
+      "backRu": "Лишь бы, главное чтобы",
+      "example": "Zor sorulardan çekinme, yeter ki her gün disiplinli bir şekilde pratik yap.",
+      "exampleUz": "Qiyin savollardan cho‘chima, yetarki har kuni intizom bilan mashq qil.",
+      "exampleRu": "Не бойся сложных вопросов, главное — практикуйся каждый день дисциплинированно."
+    },
+    {
+      "id": "fc_tr_b1_17_4",
+      "front": "Ne olursa olsun",
+      "ipa": "[ne o-LUR-sa ol-sun]",
+      "partOfSpeech": "ifade",
+      "backUz": "Nima bo‘lishidan qat’i nazar",
+      "backRu": "Что бы ни случилось",
+      "example": "Ne olursa olsun verdiğin sözü tutmaya çalış, güven çok değerlidir.",
+      "exampleUz": "Nima bo‘lishidan qat’i nazar bergan va’dangni bajarishga intil, ishonch juda qimmatlidir.",
+      "exampleRu": "Что бы ни случилось, старайся сдержать слово: доверие бесценно."
+    },
+    {
+      "id": "fc_tr_b1_17_5",
+      "front": "Pişmanlık",
+      "ipa": "[piş-man-LIK]",
+      "partOfSpeech": "isim",
+      "backUz": "Pushaymonlik, afsus",
+      "backRu": "Сожаление, раскаяние",
+      "example": "İleride pişmanlık duymamak için büyük kararları acele etmeden değerlendirmek gerekir.",
+      "exampleUz": "Kelajakda pushaymonlik his qilmaslik uchun katta qarorlarni shoshilmasdan o‘ylab ko‘rish kerak.",
+      "exampleRu": "Чтобы не испытывать сожалений в будущем, серьёзные решения нужно принимать без спешки."
+    },
+    {
+      "id": "fc_tr_b1_17_6",
+      "front": "Varsayım",
+      "ipa": "[var-sa-YIM]",
+      "partOfSpeech": "isim",
+      "backUz": "Faraz, taxminiy asos",
+      "backRu": "Предположение, гипотеза",
+      "example": "Resmî veriler açıklanmadan kesin konuşmayalım, şimdiki yorumumuz yalnızca bir varsayım.",
+      "exampleUz": "Rasmiy ma’lumotlar e’lon qilinmasdan qat’iy gapirmaylik, hozirgi izohimiz shunchaki bir faraz.",
+      "exampleRu": "Не будем судить категорично до публикации официальных данных: пока это лишь предположение."
+    },
+    {
+      "id": "fc_tr_b1_17_7",
+      "front": "Fırsatı kaçırmak",
+      "ipa": "[fır-sa-TI ka-çır-mak]",
+      "partOfSpeech": "deyim",
+      "backUz": "Fursatni boy bermoq",
+      "backRu": "Упустить возможность",
+      "example": "Başvuruyu son güne bıraktığımız için bu değerli burs fırsatını maalesef kaçırdık.",
+      "exampleUz": "Arizani oxirgi kunga qoldirganimiz sababli bu qimmatli stipendiya fursatini afsuski boy berdik.",
+      "exampleRu": "Отложив заявку на последний день, мы, к сожалению, упустили эту ценную возможность получить стипендию."
+    },
+    {
+      "id": "fc_tr_b1_17_8",
+      "front": "Tedbirli",
+      "ipa": "[ted-bir-Lİ]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Ehtiyotkor, oldindan o‘ylab ish tutadigan",
+      "backRu": "Предусмотрительный, осмотрительный",
+      "example": "Tedbirli davranıp yedek anahtarı komşuya bırakmasaydık gece yarısı kapıda kalacaktık.",
+      "exampleUz": "Ehtiyotkorlik qilib zaxira kalitni qo‘shnida qoldirmaganimizda yarim tunda eshikda qolib ketardik.",
+      "exampleRu": "Если бы мы предусмотрительно не оставили запасной ключ у соседа, то остались бы ночью перед дверью."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_b1_17_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Deniz: Yarın akşamki hızlı tren biletleri tükenmek üzereymiş; hemen alalım mı yoksa biraz daha bekleyelim mi?",
+        "Mert: ___"
+      ],
+      "difficulty": "medium",
+      "text": "Shoshilinch vaziyatda «yoksa / aksi takdirde» va «en kötü ihtimalle» bilan eng mantiqiy B1 maslahatni tanlang:",
+      "textRu": "Выберите наиболее логичный совет уровня B1 со связками «yoksa / aksi takdirde» и «en kötü ihtimalle»:",
+      "options": [
+        "Hemen şimdi alalım, aksi takdirde yer bulamayız; şayet tren tamamen dolarsa en kötü ihtimalle gece otobüsüyle döneriz.",
+        "Keşke yarın akşam treni kaçırdık, o yüzden hiçbir önlem almamalıyız.",
+        "Bekleyelim çünkü biletler tükenirse daha ucuz bir etkinlik düzenleyecektik.",
+        "Hemen almayalım, yoksa yarın mutlaka yer buluruz ve erken varırız."
+      ],
+      "correctIndex": 0,
+      "explanation": "Ogohlantirish uchun «aksi takdirde yer bulamayız» va zaxira variant uchun «şayet ... dolarsa en kötü ihtimalle ...» mukammal B1 muloqotidir.",
+      "explanationRu": "Предупреждение через «aksi takdirde» и запасной план через «şayet ... en kötü ihtimalle» идеально соответствуют ситуации.",
+      "explanations": [
+        "To‘g‘ri! Ham «aksi takdirde», ham «şayet ... dolarsa», ham «en kötü ihtimalle» mantiqan va grammatik jihatdan aniq.",
+        "«Keşke» kelajakdagi poyezd va «kaçırdık» bilan moslashmaydi.",
+        "«etkinlik» (tadbir/marosim) bu kontekstga mos emas va zamonlar zid.",
+        "«yoksa» (aks holda) salbiy oqibatni bildiradi, ijobiy natija bilan mantiqan zid."
+      ]
+    },
+    {
+      "id": "q_tr_b1_17_m2",
+      "skillDomain": "grammar",
+      "questionType": "sentence_order",
+      "difficulty": "medium",
+      "text": "So‘zlarni to‘g‘ri turkcha tartibda joylashtiring («O‘z vaqtida ehtiyot chorasini ko‘rganimizda, bu xatoning oldini osongina olardik»):",
+      "textRu": "Расставьте слова в верном порядке («Если бы мы вовремя приняли меры, мы бы легко предотвратили эту ошибку»):",
+      "orderedTokens": [
+        "Zamanında",
+        "önlem",
+        "alsaydık",
+        "bu",
+        "hatayı",
+        "kolayca",
+        "önleyebilirdik"
+      ],
+      "acceptedAnswers": [
+        "Zamanında önlem alsaydık bu hatayı kolayca önleyebilirdik",
+        "Zamanında önlem alsaydık bu hatayı kolayca önleyebilirdik."
+      ],
+      "explanation": "Avval noreal o‘tmish sharti («Zamanında önlem alsaydık»), so‘ngra uning natijasi («bu hatayı kolayca önleyebilirdik») joylashadi.",
+      "explanationRu": "Сначала ставится придаточное нереального условия («Zamanında önlem alsaydık»), затем следствие («bu hatayı kolayca önleyebilirdik»).",
+      "wrongFeedback": "Shart qismini («Zamanında önlem alsaydık») boshiga, asosiy fe’lni («önleyebilirdik») esa oxiriga qo‘ying.",
+      "wrongFeedbackRu": "Поставьте условную часть («Zamanında önlem alsaydık») в начало, а сказуемое («önleyebilirdik») в самый конец."
+    },
+    {
+      "id": "q_tr_b1_17_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "«Yolculuğa çıkmadan önce gerekli tedbirleri almasaydık bu fırsatı kaçıracaktık» gapidagi «tedbir» va «fırsatı kaçırmak» iboralarining aniq ma’nosi qaysi?",
+      "textRu": "Что точно означают выражения «tedbir» и «fırsatı kaçırmak» в предложении «Yolculuğa çıkmadan önce gerekli tedbirleri almasaydık bu fırsatı kaçıracaktık»?",
+      "options": [
+        "«tedbir» = bayram marosimi; «fırsatı kaçırmak» = fursatni quvib yetish",
+        "«tedbir» = ehtiyot chorasi; «fırsatı kaçırmak» = fursatni (imkoniyatni) boy bermoq",
+        "«tedbir» = rasmiy shartnoma; «fırsatı kaçırmak» = safarni bekor qilmoq",
+        "«tedbir» = taxminiy faraz; «fırsatı kaçırmak» = xatoni tuzatmoq"
+      ],
+      "correctIndex": 1,
+      "explanation": "Turk tilida «tedbir» — ehtiyot chorasi (o‘zbekcha «tadbir / marosim» esa «etkinlik»), «fırsatı kaçırmak» esa imkoniyatni boy bermoq demakdir.",
+      "explanationRu": "В турецком «tedbir» — мера предосторожности (а не мероприятие — «etkinlik»), а «fırsatı kaçırmak» — упустить возможность.",
+      "explanations": [
+        "Bu yalancı eş değer tuzog‘i: bayram/marosim turkchada «etkinlik» bo‘ladi.",
+        "To‘g‘ri! Ikkala iboraning aniq ma’nosi to‘g‘ri berilgan.",
+        "Shartnoma = «sözleşme», bekor qilmoq = «iptal etmek».",
+        "Faraz = «varsayım», xatoni tuzatmoq = «hatayı düzeltmek»."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_b1_17_reinf",
+    "skillDomain": "grammar",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Mustahkamlash: «Agar har kuni muntazam mashq qilsang, talaffuzing yaxshilanadi; ammo kecha kechqurun uyqusiz qolmaganingda bugun bunchalik charchamasding» gapining to‘g‘ri juftligi qaysi?",
+    "textRu": "Закрепление: выберите верную пару реального и нереального условия для фразы «Если будешь регулярно тренироваться, произношение улучшится; а если бы вчера не остался без сна, сегодня так не устал бы»:",
+    "options": [
+      "Eğer her gün düzenli pratik yaparsan telaffuzun gelişir ama dün gece uykusuz kalmasaydın bugün bu kadar yorulmazdın.",
+      "Eğer her gün düzenli pratik yapsaydın telaffuzun gelişir ama dün gece uykusuz kalmazsan bugün bu kadar yorulmazdın.",
+      "Eğer her gün düzenli pratik yaparsan telaffuzun gelişecekti ama dün gece uykusuz kalmadın bugün bu kadar yorulmazsın.",
+      "Eğer her gün düzenli pratik yapsan telaffuzun gelişirdi ama dün gece uykusuz kalmasadın bugün bu kadar yorulmayacaksın."
+    ],
+    "correctIndex": 0,
+    "explanation": "Birinchi qism real umumiy shart («yaparsan ... gelişir»), ikkinchi qism esa o‘tmishdagi noreal shart va uning hozirgi natijasidir («kalmasaydın ... yorulmazdın»).",
+    "explanationRu": "Первая часть — реальное условие («yaparsan ... gelişir»), вторая — нереальное условие в прошлом с результатом в настоящем («kalmasaydın ... yorulmazdın»).",
+    "explanations": [
+      "To‘g‘ri! Real shart (-arsan ... -ir) va noreal o‘tmish sharti (-masaydın ... -mazdın) mukammal ajratilgan.",
+      "Ikkala qismning shart shakllari teskari qo‘yilgan.",
+      "«gelişecekti» amalga oshmagan o‘tmish rejasiga ishora qiladi, «kalmadın» esa shart emas.",
+      "«kalmasadın» da birlashtiruvchi «y» tushib qolgan va zamonlar moslashmagan."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "tedbir",
+      "turkishMeaningUz": "ehtiyot chorasi, oldini olish chorasi («tedbir almak»)",
+      "turkishMeaningRu": "мера предосторожности, превентивный шаг",
+      "uzbekLookalike": "tadbir",
+      "uzbekMeaning": "marosim, bayram yoki madaniy yig‘in (TR: etkinlik)",
+      "exampleTr": "Kış gelmeden gerekli tedbirleri alırsak soğuk havalarda hiçbir sorun yaşamayız."
+    },
+    {
+      "turkish": "fırsatı kaçırmak",
+      "turkishMeaningUz": "imkoniyatni boy bermoq, fursatni o‘tkazib yubormoq",
+      "turkishMeaningRu": "упустить возможность, упустить шанс",
+      "uzbekLookalike": "qochirmoq",
+      "uzbekMeaning": "birovni qochishga majbur qilmoq yoki qochishiga yo‘l qo‘ymoq",
+      "exampleTr": "Son başvuru tarihini ertelediğimiz için bu yılki burs fırsatını maalesef kaçırdık."
+    }
+  ],
+  "coversAuditGaps": [
+    "Real vs present/past unreal conditionals (-(I)rsa, -sa/-saydı ... -(y)acaktı / -ardı / -mazdı) and keşke wishes/regrets",
+    "B1 conditional connectors & formal clauses (eğer, şayet, yoksa, aksi takdirde/hâlde, şartıyla/koşuluyla, olduğu takdirde, yeter ki, ne olursa olsun, en kötü ihtimalle)",
+    "Uzbek-Turkish conditional & lexical interference prevention (tedbir vs etkinlik, fırsatı kaçırmak, buffer -y- in -saydı)"
+  ],
+  "culturalNoteUz": "Turk muloqot madaniyatida «Keşke...» bilan pushaymonlik bildirgan kishiga suhbatdosh odatda dalda berib «Sağlık olsun!» (Sog‘lik bo‘lsin, siqilma!) yoki «Kısmet değilmiş, bir dahaki sefere!» deb tasalli beradi. Shuningdek, rasmiy e’lon va shartnomalarda «aksi takdirde», «olduğu takdirde» va «koşuluyla» iboralari juda faol ishlatiladi.",
+  "culturalNoteRu": "В турецкой культуре общения в ответ на сожаление с «Keşke...» собеседника обычно подбадривают фразами «Sağlık olsun!» (Главное — здоровье, не переживай!) или «Bir dahaki sefere!» (В следующий раз!). А в официальных объявлениях и договорах очень часто встречаются «aksi takdirde», «olduğu takdirde» и «koşuluyla».",
+  "reviewStatus": "published"
+}
