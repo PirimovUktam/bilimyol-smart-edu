@@ -1,0 +1,1272 @@
+{
+  "id": "lesson_tr_b2_18",
+  "skillId": "skill_tr_vocab",
+  "skillDomain": "vocab",
+  "cefrLevel": "B2",
+  "estimatedMinutes": 28,
+  "episodeTitle": "18-qism · Sun’iy intellekt va bioetika kengashi: ilm-fan terminologiyasi",
+  "title": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+  "titleRu": "Терминология науки, искусственного интеллекта и биоэтики",
+  "summary": "Sun’iy intellekt tizimlari (algoritma, makine öğrenmesi, derin öğrenme, yapay sinir ağı, büyük dil modeli, üretken yapay zekâ, otomasyon, özerk sistem, veri seti, veri madenciliği), raqamli etika (algoritmik yanlılık, şeffaflık, hesap verebilirlik, mahremiyet, veri güvenliği, biyometrik veri, yüz tanıma, gözetim), biotexnologiya va bioetika (biyoetik, etik kurul, genetik mühendisliği, gen düzenleme, kök hücre, klonlama, klinik deney, aydınlatılmış onam, hasta hakları) hamda ilmiy tadqiqot standartlari (bilimsel yöntem, hipotez, kuram, deneysel, ampirik, hakemli dergi, akademik dürüstlük, intihal, patent, telif hakkı, buluş, simülasyon, prototip, ölçeklenebilir, doğruluk/hata payı, insan odaklı).",
+  "summaryRu": "Лексика систем ИИ (algoritma, makine öğrenmesi, derin öğrenme, yapay sinir ağı, büyük dil modeli, üretken yapay zekâ, özerk sistem, veri seti), цифровой этики (algoritmik yanlılık, şeffaflık, hesap verebilirlik, mahremiyet, biyometrik veri), биотехнологий и биоэтики (biyoetik, etik kurul, gen düzenleme, kök hücre, klinik deney, aydınlatılmış onam, hasta hakları) и академических стандартов (hipotez, kuram, hakemli dergi, akademik dürüstlük, intihal, patent, buluş, prototip, ölçeklenebilir).",
+  "canDoUz": "Sun’iy intellekt, biotexnologiya va ilmiy tadqiqotlar bo‘yicha professional munozaralarda ishtirok eta olaman; algoritmik noxolislik, shaffoflik, hisobdorlik, xabardor rozilik va akademik halollik masalalarini statistik ma’lumotlar bilan B2 darajada tahlil qila olaman.",
+  "canDoRu": "Могу участвовать в профессиональных дискуссиях об искусственном интеллекте, биотехнологиях и научных исследованиях, анализировать вопросы алгоритмической предвзятости, прозрачности, подотчётности, информированного согласия и академической добросовестности с опорой на данные.",
+  "sceneVisualId": "scene_modern_office",
+  "sceneVisualAltUz": "Zamonaviy texnopark ofisida to‘rt nafar olim va etika qo‘mitasi a’zosining tibbiy sun’iy intellekt prototipi hamda klinik ma’lumotlar grafigini muhokama qilayotgan sahnasi.",
+  "sceneVisualAltRu": "Четверо учёных и членов этического комитета в современном офисе технопарка обсуждают прототип медицинского ИИ и графики клинических данных.",
+  "hookUz": "Tasavvur qiling: yangi generativ sun’iy intellekt tibbiy tahlilda 94,6% aniqlik ko‘rsatyapti, ammo ma’lumotlar to‘plamidagi muvozanatsizlik tufayli bir guruh bemorlarda xatolik chegarasi birdaniga 11,4% ga sakrab ketdi! Bugun Selin, Mert, Derya va Hakan bilan texnoparkdagi Bioetika Kengashi yig‘ilishida sun’iy intellekt, gen tahrirlash, ma’lumotlar maxfiyligi va akademik halollikning 48 ta muhim B2 atamasini jonli bahs ichida o‘zlashtiramiz.",
+  "hookRu": "Представьте: новая система генеративного ИИ показывает 94,6% точности в медицинской диагностике, но из-за перекоса в датасете погрешность для отдельной группы пациентов подскакивает до 11,4%! Сегодня вместе с Селин, Мертом, Дерьей и Хаканом на заседании этического комитета мы освоим 48 ключевых терминов науки, ИИ и биоэтики уровня B2 в живой профессиональной дискуссии.",
+  "dialogueAudioId": "audio_tr_b2_18",
+  "dialogueLines": [
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Değerli meslektaşlarım, bugünkü etik kurul toplantısında yapay zekâ destekli genetik tanı prototipimizin klinik deney aşamasına geçip geçmeyeceğini değerlendiriyoruz. Önce mühendislik ekibinin ampirik bulgularını dinleyelim, ardından biyoetik ve veri güvenliği boyutlarına geçilir.",
+      "uz": "Hurmatli hamkasblarim, bugungi etika qo‘mitasi yig‘ilishida sun’iy intellektga tayangan genetik tashxis prototipimiz klinik sinov bosqichiga o‘tish-o‘tmasligini baholaymiz. Avval muhandislik jamoasining empirik natijalarini tinglaylik, so‘ng bioetika va ma’lumotlar xavfsizligi jihatlariga o‘tiladi.",
+      "ru": "Уважаемые коллеги, на сегодняшнем заседании этического комитета мы оцениваем, перейдёт ли наш прототип генетической диагностики с поддержкой ИИ на этап клинических испытаний. Сначала выслушаем эмпирические выводы инженерной команды, а затем перейдём к аспектам биоэтики и безопасности данных."
+    },
+    {
+      "speaker": "Mert",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Teşekkürler, Selin Hanım. Derin öğrenme tabanlı yapay sinir ağımızı yüz yirmi bin anonim tıbbi kayıt içeren bir veri seti üzerinde eğittik. Laboratuvar simülasyonlarında sistemin genel doğruluk payı yüzde doksan dört virgül altıya ulaştı; ayrıca mimarimiz farklı hastanelere hızla uyarlanabilecek kadar ölçeklenebilir bir yapıya sahip.",
+      "uz": "Rahmat, Selin xonim. Chuqur o‘rganishga asoslangan sun’iy neyron tarmog‘imizni bir yuz yigirma mingta anonim tibbiy yozuvdan iborat ma’lumotlar to‘plamida o‘qitdik. Laboratoriya simulyatsiyalarida tizimning umumiy aniqlik darajasi to‘qson to‘rt butun olti foizga yetdi; qolaversa, arxitekturamiz turli shifoxonalarga tez moslashtiriladigan darajada kengaytiriluvchan tuzilishga ega.",
+      "ru": "Спасибо, Селин-ханым. Мы обучили нашу искусственную нейронную сеть на основе глубокого обучения на наборе данных из ста двадцати тысяч анонимных медицинских записей. В лабораторных симуляциях общая точность системы достигла 94,6%, к тому же наша архитектура достаточно масштабируема для быстрой адаптации в разных клиниках."
+    },
+    {
+      "speaker": "Derya",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Genel ortalama gerçekten etkileyici, Mert; ne var ki alt grup grafiklerine baktığımızda ciddi bir algoritmik yanlılık göze çarpıyor. Kentsel merkezlerdeki hastalarda hata payı yalnızca yüzde iki virgül bir iken kırsal bölgelerden az veri alınan hasta grubunda bu oran yüzde on bir virgül dörde çıkıyor. Oysaki gen düzenleme ve kök hücre tedavisi önerecek bir özerk sistemde böyle bir sapma hasta hakları açısından kabul edilemez.",
+      "uz": "Umumiy o‘rtacha ko‘rsatkich rostdan ham ta’sirli, Mert; biroq kichik guruh grafiklariga qaraganimizda jiddiy algoritmik noxolislik ko‘zga tashlanmoqda. Shahar markazlaridagi bemorlarda xatolik chegarasi atigi ikki butun bir foiz bo‘lsa, qishloq hududlaridan kam ma’lumot olingan bemorlar guruhida bu ko‘rsatkich o‘n bir butun to‘rt foizga chiqib ketmoqda. Vaholanki, gen tahrirlash va ildiz hujayra muolajasini tavsiya qiladigan avtonom tizimda bunday og‘ish bemor huquqlari nuqtayi nazaridan qabul qilib bo‘lmaydi.",
+      "ru": "Общий средний показатель действительно впечатляет, Мерт; однако на графиках по подгруппам бросается в глаза серьёзная алгоритмическая предвзятость. Если у пациентов из городских центров погрешность составляет лишь 2,1%, то в группе с недостатком данных из сельских районов она достигает 11,4%. Между тем в автономной системе, рекомендующей редактирование генома и терапию стволовыми клетками, такое отклонение недопустимо с точки зрения прав пациента."
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Derya'nın tespitine ek olarak hukuki ve etik boyutta iki kritik uyarım var. Veri madenciliği sürecinde kullanılan biyometrik veri ve yüz tanıma kayıtları yeterince şifrelenmediği takdirde hasta mahremiyeti doğrudan risk altına girer. Üstelik bu verilerin sigorta şirketlerinin gözetim araçlarına dönüşmesini engellemek için hem şeffaflık hem de kesin bir hesap verebilirlik mekanizması kurulması şarttır.",
+      "uz": "Deryaning xulosasiga qo‘shimcha ravishda huquqiy va axloqiy jihatdan ikkita muhim ogohlantirishim bor. Ma’lumotlarni qazib olish jarayonida foydalaniladigan biometrik ma’lumotlar va yuzni tanish yozuvlari yetarlicha shifrlanmagan taqdirda bemor maxfiyligi bevosita xavf ostida qoladi. Qolaversa, bu ma’lumotlar sug‘urta kompaniyalarining kuzatuv vositasiga aylanib qolishining oldini olish uchun ham shaffoflik, ham qat’iy hisobdorlik mexanizmi yo‘lga qo‘yilishi shart.",
+      "ru": "В дополнение к замечанию Дерьи у меня есть два критических предупреждения в правовой и этической плоскости. Если биометрические данные и записи распознавания лиц, используемые при интеллектуальном анализе данных, не будут должным образом зашифрованы, приватность пациентов окажется под прямой угрозой. Более того, чтобы эти сведения не превратились в инструмент слежки страховых компаний, необходимы и прозрачность, и чёткий механизм подотчётности."
+    },
+    {
+      "speaker": "Mert",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Her ne kadar mevcut prototipimiz yalnızca hekimlere karar desteği sunan bir makine öğrenmesi aracı olarak tasarlansa da kırsal örneklemdeki dengesizliği kabul ediyorum. Şu an tamamen özerk sistem modunu devre dışı bıraktık; buna karşılık yeni bir deneysel doğrulama aşamasıyla veri setimizi bölgesel çeşitliliğe göre yeniden dengeleyebiliriz.",
+      "uz": "Garchi joriy prototipimiz faqat shifokorlarga qaror qabul qilishda ko‘mak beruvchi mashinali o‘qitish vositasi sifatida ishlab chiqilgan bo‘lsa-da, qishloq tanlanmasidagi nomutanosiblikni tan olaman. Hozir to‘liq avtonom tizim rejimini o‘chirib qo‘ydik; bunga javoban yangi tajribaviy tasdiqlash bosqichi orqali ma’lumotlar to‘plamimizni hududiy xilma-xillikka ko‘ra qayta muvozanatlashtira olamiz.",
+      "ru": "Хотя нынешний прототип и задуман лишь как инструмент машинного обучения для поддержки врачебных решений, я признаю дисбаланс сельской выборки. Сейчас мы отключили режим полностью автономной системы; взамен на новом экспериментальном этапе валидации мы можем заново сбалансировать набор данных по региональному разнообразию."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Bu yapıcı bir adım, Mert. Ancak klinik deney başlatılmadan önce tüm gönüllü katılımcılara sade bir dille hazırlanmış aydınlatılmış onam formlarını avukatlarımıza incelettirip bizzat imzalattırmamız gerekiyor. Bir buluş ne kadar parlak olursa olsun, temel etik ilkeler ihlal edildiği takdirde bilim insanının toplumsal güvenilirliği sarsılır.",
+      "uz": "Bu konstruktiv qadam, Mert. Biroq klinik sinov boshlanishidan oldin barcha ko‘ngilli ishtirokchilarga sodda tilda tayyorlangan xabardor qilingan rozilik shakllarini huquqshunoslarimizga tekshirtirib, shaxsan imzolattirishimiz zarur. Ixtiro qanchalik yorqin bo‘lmasin, asosiy axloqiy tamoyillar buzilgan taqdirda olimning jamoatchilik oldidagi ishonchliligiga putur yetadi.",
+      "ru": "Это конструктивный шаг, Мерт. Однако до запуска клинических испытаний мы должны отдать юристам на проверку формы информированного согласия, написанные простым языком, и организовать их личное подписание всеми добровольцами. Каким бы блестящим ни было изобретение, при нарушении базовых этических принципов подрывается общественное доверие к учёному."
+    },
+    {
+      "speaker": "Derya",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Kesinlikle katılıyorum. Biyoteknoloji alanında özellikle genetik mühendisliği ve klonlama gibi hassas konularda kamuoyu son derece temkinli davranıyor. Dolayısıyla hipotezimizi destekleyen yeni kuram ve deney verilerini yalnızca şirket içi raporlarda tutmak yerine bağımsız bir hakemli dergi aracılığıyla bilim dünyasına açmalıyız.",
+      "uz": "Mutlaqo qo‘shilaman. Biotexnologiya sohasida, ayniqsa gen muhandisligi va klonlash kabi nozik mavzularda jamoatchilik nihoyatda ehtiyotkor munosabat bildiradi. Shu bois gipotezamizni qo‘llab-quvvatlovchi yangi nazariya va tajriba ma’lumotlarini faqat kompaniya ichki hisobotlarida saqlash o‘rniga mustaqil taqrizdan o‘tadigan ilmiy jurnal orqali ilm-fan olamiga ochishimiz kerak.",
+      "ru": "Полностью согласна. В сфере биотехнологий, особенно в таких чувствительных темах, как генная инженерия и клонирование, общество проявляет крайнюю настороженность. Поэтому новую теорию и опытные данные, подтверждающие нашу гипотезу, следует не прятать во внутренних отчётах компании, а опубликовать для научного сообщества в независимом рецензируемом журнале."
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Hakemli dergi yayını öncesinde iki noktaya daha dikkat edilir: birincisi, makalenin yazımında kullanılan büyük dil modeli ve üretken yapay zekâ araçlarının katkısı açıkça beyan edilmelidir ki akademik dürüstlük zedelenmesin ve hiçbir intihal şüphesi doğmasın. İkincisi, algoritma mimarimiz için patent ve yazılım kodu için telif hakkı başvuruları eş zamanlı yürütülmelidir.",
+      "uz": "Taqrizli jurnalda chop etishdan oldin yana ikki nuqtaga e’tibor qaratiladi: birinchidan, maqola yozishda foydalanilgan katta til modeli va generativ sun’iy intellekt vositalarining hissasi ochiq e’lon qilinishi kerak, toki akademik halollikka putur yetmasin va hech qanday plagiat shubhasi tug‘ilmasin. Ikkinchidan, algoritm arxitekturamiz uchun patent va dasturiy kod uchun mualliflik huquqi arizalari bir vaqtda olib borilishi lozim.",
+      "ru": "Перед публикацией в рецензируемом журнале обращают внимание ещё на два момента: во-первых, вклад большой языковой модели и инструментов генеративного ИИ при подготовке статьи должен быть открыто задекларирован, чтобы не пострадала академическая добросовестность и не возникло подозрений в плагиате. Во-вторых, заявки на патент архитектуры алгоритма и авторское право на программный код нужно вести параллельно."
+    },
+    {
+      "speaker": "Mert",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Otomasyon süreçlerinde insan denetimini merkeze alan insan odaklı bir protokol hazırlayalım. Kırsal bölge verilerini kırk beş gün içinde genişletip algoritmamızı dış denetçilere de denetlettirirsek tüm alt gruplarda hata payını yüzde üçün altına çekeceğimizi öngörüyorum.",
+      "uz": "Avtomatlashtirish jarayonlarida inson nazoratini markazga qo‘yadigan insonga yo‘naltirilgan protokol tayyorlaylik. Qishloq hududlari ma’lumotlarini qirq besh kun ichida kengaytirib, algoritmimizni tashqi auditorlarga ham tekshirtirsak, barcha kichik guruhlarda xatolik chegarasini uch foizdan pastga tushirishimizni prognoz qilyapman.",
+      "ru": "Давайте подготовим человекоцентричный протокол, ставящий контроль человека в центр процессов автоматизации. Если за сорок пять дней мы расширим данные по сельским регионам и отдадим алгоритм на проверку внешним аудиторам, я прогнозирую снижение погрешности ниже трёх процентов во всех подгруппах."
+    },
+    {
+      "speaker": "Derya",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Klinik deney protokolüne bir de acil durdurma kuralı ekleyelim: beklenmedik bir biyolojik yan etki veya veri sızıntısı tespit edilmesi hâlinde sistem otomatik olarak askıya alınsın ve dosya derhâl etik kurula aktarılsın.",
+      "uz": "Klinik sinov protokoliga yana bir favqulodda to‘xtatish qoidasini qo‘shaylik: kutilmagan biologik nojo‘ya ta’sir yoki ma’lumot sizib chiqishi aniqlangan holda tizim avtomatik ravishda to‘xtatilsin va hujjat zudlik bilan etika qo‘mitasiga topshirilsin.",
+      "ru": "Добавим в протокол клинического испытания ещё и правило экстренной остановки: в случае выявления неожиданного биологического побочного эффекта или утечки данных система автоматически приостанавливается, а материалы немедленно передаются в этический комитет."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Mükemmel bir çerçeve oluştu. Bilimsel yöntem yalnızca yüksek doğruluk payı aramak değil, aynı zamanda şeffaflık, mahremiyet ve insan onurunu korumaktır. Şu hâlde revize edilmiş veri seti ve dış denetim raporu sunulduğu takdirde klinik deney onayı için yeniden toplanacağız.",
+      "uz": "Ajoyib asos shakllandi. Ilmiy metod faqat yuqori aniqlik darajasini izlash emas, balki ayni paytda shaffoflik, maxfiylik va inson qadr-qimmatini himoya qilishdir. Shunday ekan, qayta ishlangan ma’lumotlar to‘plami va tashqi audit hisoboti taqdim etilgan taqdirda klinik sinovga ruxsat berish uchun qayta yig‘ilamiz.",
+      "ru": "Сформировалась отличная рамка. Научный метод — это не только стремление к высокой точности, но и защита прозрачности, приватности и человеческого достоинства. Итак, при условии представления обновлённого датасета и отчёта внешнего аудита мы вновь соберёмся для одобрения клинических испытаний."
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Öyleyse bugünkü karar taslağını ve aydınlatılmış onam eklerini hukuk birimimize hazırlattırıp yarın sabaha kadar bütün kurul üyelerine iletelim. Katkılarınız için teşekkür ederim.",
+      "uz": "Unday bo‘lsa bugungi qaror loyihasi va xabardor qilingan rozilik ilovalarini huquq bo‘limimizga tayyorlattirib, ertaga ertalabgacha barcha qo‘mita a’zolariga yetkazaylik. Hissangiz uchun rahmat.",
+      "ru": "Тогда поручим юридическому отделу подготовить проект сегодняшнего решения и приложения об информированном согласии и разошлём их всем членам комитета до завтрашнего утра. Благодарю за вклад."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_b2_18_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Etika qo‘mitasi yig‘ilishidagi bahsga ko‘ra Derya nimaga e’tiroz bildirdi va jamoa klinik sinovdan oldin qaysi shartlarga kelishdi?",
+    "textRu": "Против чего возразила Дерья на заседании этического комитета и о каких условиях перед клиническим испытанием договорилась команда?",
+    "options": [
+      "Tizimning umumiy aniqligi 50% dan past bo‘lgani uchun loyiha butunlay bekor qilindi",
+      "Qishloq hududlari bemorlarida xatolik chegarasi («hata payı») 11,4% ga chiqqan algoritmik noxolislik aniqlandi; jamoa ma’lumotlar to‘plamini 45 kunda muvozanatlashtirib, tashqi audit, xabardor rozilik («aydınlatılmış onam») va favqulodda to‘xtatish qoidasini kiritishga kelishdi",
+      "Hakan barcha bemorlarning biometrik ma’lumotlarini sug‘urta kompaniyalariga sotishni va patent olishdan voz kechishni taklif qildi",
+      "Mert avtonom tizimni shifokor nazoratisiz darhol barcha kasalxonalarda ishga tushirishga va maqolani taqrizsiz chop etishga rozilik oldi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Derya shahar bemorlarida xatolik chegarasi («hata payı») 2,1% bo‘lgani holda qishloq bemorlarida 11,4% ga chiqqan algoritmik noxolislikni («algoritmik yanlılık») ko‘rsatdi. Jamoa avtonom rejimni o‘chirib, 45 kunda ma’lumotlar to‘plamini («veri seti») muvozanatlashtirish, tashqi auditdan o‘tkazish, xabardor rozilik («aydınlatılmış onam») va favqulodda to‘xtatish protokolini qo‘shishga kelishdi.",
+    "explanationRu": "Дерья указала на алгоритмическую предвзятость (погрешность 11,4% у сельских пациентов против 2,1% у городских). Команда договорилась сбалансировать датасет за 45 дней, пройти внешний аудит, оформить информированное согласие и добавить правило экстренной остановки.",
+    "explanations": [
+      "Umumiy aniqlik darajasi («doğruluk payı») 94,6% edi va loyiha bekor qilinmagan, balki shartli takomillashtirishga yuborilgan.",
+      "To‘g‘ri! 11,4% xatolik chegarasi («hata payı» / «algoritmik yanlılık»), 45 kunlik muvozanatlash, tashqi audit, «aydınlatılmış onam» va favqulodda to‘xtatish qoidasi dialogga aniq mos.",
+      "Aksincha, Hakan ma’lumotlar sug‘urta kuzatuviga aylanmasligi hamda patent va mualliflik huquqi («telif hakkı») arizalari yuritilishini ta’kidladi.",
+      "Mert avtonom tizim («özerk sistem») rejimini o‘chirib, insonga yo‘naltirilgan («insan odaklı») protokol va taqrizli jurnal («hakemli dergi») nashrini qo‘llab-quvvatladi."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "AI va Biotexnologiya · 4 ustun",
+      "badgeRu": "ИИ и биотехнологии · 4 опоры",
+      "title": "Zamonaviy ilm-fan va texnologiya tilining 4 asosiy qatlami",
+      "titleRu": "4 ключевых пласта терминологии науки и технологий",
+      "turkishText": "Yapay zekâ ve veri  |  Dijital etik ve mahremiyet  |  Biyoteknoloji ve biyoetik  |  Bilimsel yöntem ve akademik dürüstlük",
+      "pronunciation": "«algoritma · algoritmik yanlılık · aydınlatılmış onam · hakemli dergi»",
+      "uzExplanation": "B2 akademik va korporativ turkchada ilm-fan mavzusi to‘rt ustunga tayanadi: 1) AI arxitekturasi (`makine öğrenmesi`, `derin öğrenme`, `büyük dil modeli`, `veri seti`); 2) raqamli mas’uliyat (`şeffaflık`, `hesap verebilirlik`, `mahremiyet`, `algoritmik yanlılık`); 3) bioetika (`gen düzenleme`, `kök hücre`, `klinik deney`, `aydınlatılmış onam`); 4) ilmiy standart (`hipotez`, `kuram`, `ampirik`, `hakemli dergi`, `intihal`, `patent`).",
+      "ruExplanation": "Научно-технологический дискурс уровня B2 опирается на четыре блока: архитектура ИИ (`makine öğrenmesi`, `derin öğrenme`, `veri seti`), цифровая этика (`şeffaflık`, `hesap verebilirlik`, `mahremiyet`), биоэтика (`gen düzenleme`, `klinik deney`, `aydınlatılmış onam`) и академические стандарты (`hipotez`, `kuram`, `hakemli dergi`, `intihal`, `patent`)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Ilmiy atama yasalishi · Belirtisiz Tamlama",
+      "badgeRu": "Словообразование терминов · Изафет",
+      "title": "Qo‘shma texnik atamalarda 3-shaxs egalik -(s)ı ni tushirmang!",
+      "titleRu": "Не опускайте аффикс -(s)ı в составных научно-технических терминах!",
+      "turkishText": "yapay sinir ağı  |  veri güvenliği  |  doğruluk payı  |  telif hakkı  |  genetik mühendisliği  |  hasta hakları",
+      "pronunciation": "[ya-PAY si-nir a-ı · ve-Rİ gü-ven-li-yi · te-LİF hak-kı]",
+      "uzExplanation": "Turk tilidagi ilmiy va texnik birikmalarning aksariyati `belirtisiz isim tamlaması` (ot + ot + -(s)ı) modelida yasaladi: `veri + güvenlik + i → veri güvenliği`, `doğruluk + pay + ı → doğruluk payı`, `sinir + ağ + ı → sinir ağı`, `bilim + insan + ı → bilim insanı`. Unli/undosh yumshashi (`k → ğ`: `güvenliği`, `madenciliği`, `mühendisliği`) va ikkilanish (`hak → hakkı`) imlosiga qat’iy amal qiling!",
+      "ruExplanation": "Большинство научно-технических терминов в турецком строится по модели неопределённого изафета (сущ. + сущ. + -(s)ı): `veri güvenliği`, `doğruluk payı`, `yapay sinir ağı`, `telif hakkı`, `genetik mühendisliği`. Следите за озвончением `k → ğ` и удвоением `hak → hakkı`."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "B2 Rasmiy shart va ikki karra orttirma",
+      "badgeRu": "Условие и двойной каузатив B2",
+      "title": "Etika bayonnomalarida -dığı takdirde, -ması hâlinde va -ttır-",
+      "titleRu": "Формулы протоколов: -dığı takdirde, -ması hâlinde и двойной каузатив",
+      "turkishText": "Veri sızıntısı tespit edilmesi hâlinde ...  |  Etik ilkeler ihlal edildiği takdirde ...  |  Uzmanlara denetlettirip avukatlara incelettirmek",
+      "pronunciation": "[tes-PİT e-dil-me-si ha:-lin-DE · de-net-let-ti-RİP in-ce-let-tir-MEK]",
+      "uzExplanation": "Ilmiy va bioetika hujjatlarida ikki kuchli B2 grammatik qolip ustunlik qiladi: 1) qat’iy rasmiy shart (`-dığı takdirde`, `-ması hâlinde`); 2) uchinchi shaxs/mustaqil auditor orqali tekshirtirishni bildiruvchi ikki karra orttirma (`denetlettirmek`, `incelettirmek`, `imzalattırmak`) va xolis tartibotni bildiruvchi shaxssiz majhul (`dikkat edilir`, `geçilir`).",
+      "ruExplanation": "В научных и этических регламентах доминируют две структуры уровня B2: официальное условие (`-dığı takdirde`, `-ması hâlinde`) и двойной каузатив для делегированной независимой проверки (`denetlettirmek`, `incelettirmek`, `imzalattırmak`), а также безличный пассив (`dikkat edilir`, `geçilir`)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Ilmiy uslub va bioetika lug‘ati · B2",
+      "badgeRu": "Лексика научного метода и биоэтики · B2",
+      "title": "Hipotezdan patentgacha: ilmiy siklning aniq atamalari",
+      "titleRu": "От гипотезы до патента: точные термины научного цикла",
+      "turkishText": "hipotez → deneysel / ampirik → simülasyon → prototip → klinik deney → hakemli dergi → patent / telif hakkı",
+      "pronunciation": "[hi-po-TEZ · am-pi-RİK · si-mü-las-YON · pro-to-TİP · in-ti-HAL]",
+      "uzExplanation": "Ilmiy tadqiqot «hipotez» (faraz) dan boshlanib, «deneysel» va «ampirik» (kuzatuvga tayangan) sinovlar, «simülasyon» hamda «prototip» orqali «kuram» (nazariya) ga aylanadi. Tibbiyotda «klinik deney» faqat «etik kurul» va bemorning «aydınlatılmış onam» (xabardor rozilik) hujjati bilan o‘tkaziladi. Natijalar «intihal» (plagiat) siz «hakemli dergi» da nashr etilib, «patent» (ixtiro) yoki «telif hakkı» (asar/kod) bilan himoyalanadi.",
+      "ruExplanation": "Научный цикл идёт от гипотезы (`hipotez`) через экспериментальную и эмпирическую проверку (`deneysel`, `ampirik`), симуляцию (`simülasyon`) и прототип (`prototip`) к теории (`kuram`). В медицине клиническое испытание (`klinik deney`) требует одобрения этического комитета (`etik kurul`) и информированного согласия (`aydınlatılmış onam`), а публикация — рецензируемого журнала (`hakemli dergi`) без плагиата (`intihal`)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Ilmiy iboralar sintaksisi",
+      "badgeRu": "Узбекский ↔ Турецкий · Синтаксис терминов",
+      "title": "«veri güvenlik» emas — «veri güvenliği»; «telif hak» emas — «telif hakkı»!",
+      "titleRu": "Обязательный аффикс изафета и корректный глагол для терминов",
+      "turkishText": "Veri güvenliğinden ödün vermemek  |  Algoritmik yanlılıktan kaçınmak  |  Bilim insanı (cinsiyetten bağımsız!)",
+      "pronunciation": "«bilim adamı» o‘rniga zamonaviy ilmiy turkchada «bilim insanı» ishlating!",
+      "uzExplanation": "O‘zbek tilidagi «ma’lumotlar xavfsizligi» va «mualliflik huquqi» da egalik qo‘shimchasi qanday shart bo‘lsa, turkchada ham shunday majburiy, biroq o‘quvchilar ko‘pincha tushirib qoldiradi (`veri güvenlik` ❌ → `veri güvenliği` ✅). Yana bir muhim zamonaviy me’yor: turk akademik va OAV uslubida «bilim adamı» o‘rniga gender-neytral «bilim insanı» ishlatiladi!",
+      "ruExplanation": "Как и в узбекском, аффикс принадлежности в составных терминах обязателен (`veri güvenliği`, а не `veri güvenlik`; `telif hakkı`, а не `telif hak`). Кроме того, в современном турецком академическом стандарте вместо «bilim adamı» используется гендерно-нейтральный термин «bilim insanı».",
+      "wrongUzbekTransfer": "Bu algoritma veri güvenlik ve hasta haklar korumuyor, ayrıca intihal yaptı. (❌)",
+      "naturalTurkish": "Bu algoritma veri güvenliğini ve hasta haklarını korumuyor; ayrıca akademik dürüstlüğü zedeleyen intihal içeriyor."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Ilm-fan tuzoqlari!",
+      "badgeRu": "Ложные друзья · Наука и этика!",
+      "title": "buluş ≠ uchrashuv!  kuram ≠ muassasa (kurum)!  mahremiyet = shaxsiy maxfiylik!",
+      "titleRu": "buluş — изобретение (НЕ встреча!), kuram — теория (НЕ kurum!), mahremiyet — приватность данных!",
+      "turkishText": "çığır açan buluş  |  bilimsel kuram  |  kişisel veri mahremiyeti  |  kamusal gözetim",
+      "pronunciation": "[bu-LUŞ = ixtiro · ku-RAM = nazariya · mah-re-mi-YET = shaxsiy daxlsizlik/privacy]",
+      "uzExplanation": "1) Turkchada «buluş» — uchrashuv (`buluşma`) yoki o‘zbekcha «bo‘lish» emas, balki «ixtiro / kashfiyot»! 2) «kuram» — nazariya (teoriya); uni muassasa ma’nosidagi «kurum» bilan aralashtirmang. 3) O‘zbek tilida «mahram» ko‘proq qarindoshlik yaqinligini anglatsa, zamonaviy turk huquq va texnologiya tilida «mahremiyet» to‘g‘ridan-to‘g‘ri inglizcha «privacy» (shaxsiy ma’lumotlar daxlsizligi) ma’nosida qo‘llanadi. 4) «gözetim» — kuzatish (jo‘natish = `uğurlamak`) emas, balki nazorat va kuzatuvdir!",
+      "ruExplanation": "1) «buluş» — изобретение/открытие, а не встреча (`buluşma`). 2) «kuram» — научная теория (не путать с «kurum» — учреждение). 3) «mahremiyet» в праве и ИТ означает приватность и защиту личных данных (privacy). 4) «gözetim» — надзор, наблюдение, мониторинг (а провожать — `uğurlamak`).",
+      "wrongUzbekTransfer": "Yarın arkadaşlarımla kafede buluş yapacağız ve yeni kurum kuramını konuşacağız. (❌)",
+      "naturalTurkish": "Genç bilim insanlarının son buluşu, biyoteknoloji kuramında yeni bir kapı açtı ve dijital mahremiyet tartışmalarını hızlandırdı."
+    }
+  ],
+  "grammarLab": {
+    "title": "Ilmiy-texnik sifat yasalishi zanjiri: ölçek → ölçekle → ölçeklen → ölçeklenebilir → ölçeklenebilirlik",
+    "titleRu": "Словообразовательная цепочка термина: ölçek → ölçekle → ölçeklen → ölçeklenebilir → ölçeklenebilirlik",
+    "root": "ölçek",
+    "rootMeaningUz": "miqyos, masshtab, o‘lchov",
+    "rootMeaningRu": "масштаб, шкала",
+    "harmonyType": "2-way + 4-way",
+    "chain": [
+      {
+        "suffix": "-le",
+        "surfaceForm": "ölçekle",
+        "triggerVowel": "e (ince) → -le",
+        "ruleNoteUz": "Otdan fe’l yasovchi «-le» ingichka unlidan keyin qo‘shilib, «masshtablamoq, miqyosini moslashtirmoq» fe’lini hosil qiladi.",
+        "ruleNoteRu": "Глагольный суффикс «-le» после мягкой гласной образует глагол «масштабировать».",
+        "meaningUz": "masshtablamoq",
+        "meaningRu": "масштабировать"
+      },
+      {
+        "suffix": "-n",
+        "surfaceForm": "ölçeklen",
+        "triggerVowel": "e (ünlü sonrası) → -n",
+        "ruleNoteUz": "Unlidan keyin majhul/o‘zlik qo‘shimchasi «-n» ulanib, «masshtablanmoq» ma’nosini beradi.",
+        "ruleNoteRu": "После гласной пассивный аффикс «-n» образует значение «масштабироваться».",
+        "meaningUz": "masshtablanmoq, kengaymoq",
+        "meaningRu": "масштабироваться"
+      },
+      {
+        "suffix": "-ebilir",
+        "surfaceForm": "ölçeklenebilir",
+        "triggerVowel": "e (ince) → -ebilir",
+        "ruleNoteUz": "Imkoniyat sifatdoshi «-ebilir» qo‘shilib, texnologiya sohasidagi eng faol B2 sifatlardan birini («masshtablanuvchan») yaratadi.",
+        "ruleNoteRu": "Модальное причастие «-ebilir» создаёт ключевое техническое прилагательное «масштабируемый».",
+        "meaningUz": "masshtablanuvchan, kengaytiriladigan",
+        "meaningRu": "масштабируемый"
+      },
+      {
+        "suffix": "-lik",
+        "surfaceForm": "ölçeklenebilirlik",
+        "triggerVowel": "i (ince, düz) → -lik",
+        "ruleNoteUz": "Mavhum ot yasovchi «-lik» qo‘shilib, tizim arxitekturasi ko‘rsatkichi — «masshtablanuvchanlik» atamasini hosil qiladi.",
+        "ruleNoteRu": "Абстрактный суффикс «-lik» образует термин «масштабируемость».",
+        "meaningUz": "masshtablanuvchanlik, kengaytirish qobiliyati",
+        "meaningRu": "масштабируемость"
+      }
+    ],
+    "challengePromptUz": "Sun’iy intellekt va bioetika hisobotida grammatik va atama jihatidan to‘g‘ri iborani tanlang:",
+    "challengePromptRu": "Выберите грамматически и терминологически верное завершение фразы из отчёта по ИИ и биоэтике:",
+    "challengeStem": "Klinik deney başlatılmadan önce gönüllülerden ___ alınması ve veri ___ korunması zorunludur.",
+    "challengeOptions": [
+      "aydınlatılmış onam / güvenliğinin",
+      "aydınlatılmış kuram / güvenlik",
+      "algoritmik buluş / gözetimin",
+      "intihal onam / güvenliği"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "Tibbiy sinovda bemordan «aydınlatılmış onam» (xabardor rozilik) olinadi, «veri güvenliği» esa qaratqich kelishigida «veri güvenliğinin korunması» (ma’lumotlar xavfsizligining himoyalanishi) shaklini oladi.",
+    "explanationRu": "Перед клиническим испытанием получают «aydınlatılmış onam» (информированное согласие), а «veri güvenliği» в родительном падеже принимает форму «veri güvenliğinin korunması»."
+  },
+  "speaking": {
+    "scenario": "Etika qo‘mitasida yangi tibbiy sun’iy intellekt tizimining aniqligi, algoritmik noxolislik xavfi va ma’lumotlar maxfiyligi haqida ekspert fikri bildirish",
+    "scenarioRu": "Выступление в этическом комитете с экспертной оценкой точности медицинского ИИ, рисков алгоритмической предвзятости и приватности данных",
+    "targetPhrase": "Prototipin genel doğruluk payı yüksek görünse de algoritmik yanlılık giderilmediği ve aydınlatılmış onam alınmadığı takdirde klinik deneye geçilemez.",
+    "pronunciationGuide": "[pro-to-ti-PİN ge-nel do:-ru-LUK pa-yı yük-SEK gö-RÜN-se de · al-go-rit-MİK yan-lı-LIK gi-de-RİL-me-di-yi ve ay-dın-la-tıl-MIŞ o-nam a-LIN-ma-dı-ı tak-dir-DE kli-NİK de-ne-YE ge-çi-le-MEZ]",
+    "meaningUz": "Prototipning umumiy aniqlik darajasi yuqori ko‘rinsa-da, algoritmik noxolislik bartaraf etilmagan va xabardor rozilik olinmagan taqdirda klinik sinovga o‘tib bo‘lmaydi.",
+    "meaningRu": "Хотя общая точность прототипа кажется высокой, пока не устранена алгоритмическая предвзятость и не получено информированное согласие, переходить к клиническим испытаниям нельзя.",
+    "roleplayPromptTr": "Yeni derin öğrenme modelimiz laboratuvar simülasyonlarında yüzde doksan dört doğruluk payına ulaştı. Sizce klinik deneye hemen başlayabilir miyiz, yoksa etik kurulun çekinceleri mi var?",
+    "roleplayPromptUz": "Yangi chuqur o‘rganish modelimiz laboratoriya simulyatsiyalarida to‘qson to‘rt foiz aniqlik darajasiga erishdi. Sizningcha, klinik sinovni darhol boshlasak bo‘ladimi yoki etika qo‘mitasining shubhalari bormi?",
+    "roleplayPromptRu": "Наша новая модель глубокого обучения достигла 94% точности в лабораторных симуляциях. По-вашему, можно ли сразу начинать клинические испытания или у этического комитета есть оговорки?",
+    "modelReplies": [
+      "Her ne kadar yüzde doksan dörtlük doğruluk payı umut verici olsa da alt gruplardaki hata payını ve olası algoritmik yanlılığı dış uzmanlara denetlettirmemiz gerekir. Ayrıca biyometrik veri mahremiyeti güvenceye alınmadığı takdirde klinik deney onayı verilemez.",
+      "Laboratuvar prototipi oldukça ölçeklenebilir görünüyor; ne var ki insan odaklı bir yaklaşım gereği önce tüm katılımcılardan aydınlatılmış onam alınmalıdır. Buna karşılık şeffaflık ve hesap verebilirlik protokolü tamamlandığında deneye güvenle geçilir."
+    ],
+    "tipsUz": [
+      "«aydınlatılmış onam», «algoritmik yanlılık» va «hesap verebilirlik» kabi ko‘p bo‘g‘inli atamalarni bir nafasda, shoshmasdan, bo‘g‘inlarni yutmasdan aniq talaffuz qiling.",
+      "Rasmiy bioetika nutqida shaxssiz majhul («geçilemez», «onay verilemez») xolis va professional ekspert ohangini beradi."
+    ],
+    "tipsRu": [
+      "Произносите многосложные термины «aydınlatılmış onam», «algoritmik yanlılık» и «hesap verebilirlik» плавно, не проглатывая слоги.",
+      "Безличный пассив («geçilemez», «onay verilemez») придаёт речи объективный тон эксперта этического комитета."
+    ]
+  },
+  "reading": {
+    "title": "Üretken Yapay Zekâ ve Biyoteknolojide Yeni Ufuklar: İnovasyon ile Biyoetik Arasındaki Hassas Denge",
+    "titleRu": "Новые горизонты генеративного ИИ и биотехнологий: тонкий баланс между инновациями и биоэтикой",
+    "passageTr": "Son beş yılda makine öğrenmesi, derin öğrenme ve büyük dil modeli mimarilerinde yaşanan sıçrama, bilimsel araştırma süreçlerini kökten dönüştürmüştür. Avrupa ve Türkiye genelinde dört yüz yirmi üniversite laboratuvarı ile biyoteknoloji merkezini kapsayan 2026 tarihli kapsamlı bir rapora göre, yapay sinir ağı destekli simülasyon araçları ilaç moleküllerinin ilk prototip tasarım süresini ortalama yüzde kırk sekiz oranında kısaltmıştır. Üretken yapay zekâ ve gelişmiş veri madenciliği algoritmaları sayesinde bilim insanları milyonlarca genetik diziyi haftalar yerine saatler içinde tarayabilmekte, yeni hipotez geliştirme ve deneysel kuram doğrulama hızını eşi görülmemiş bir düzeye taşımaktadır.\n\nNe var ki bu hızlı otomasyon ve ölçeklenebilir teknoloji dalgası, beraberinde son derece karmaşık biyoetik ve hukuki soruları da gündeme getirmektedir. Aynı raporda incelenen tıbbi özerk sistem vakalarının yüzde otuz yedisinde, dengesiz veri seti kullanımından kaynaklanan algoritmik yanlılık tespit edilmiştir. Bazı görüntüleme algoritmalarında genel doğruluk payı yüzde doksan üçü aşarken yeterince temsil edilmeyen yaş ve bölge gruplarında hata payı yüzde on ikinin üzerine çıkmıştır. Oysaki gen düzenleme, kök hücre uygulamaları ve genetik mühendisliği gibi insan sağlığını doğrudan etkileyen alanlarda bu düzeyde bir sapma kabul edilemez; nitekim uzmanlar her kritik kararın insan odaklı bir hekim denetimine bağlı kalması gerektiğini vurgulamaktadır.\n\nİkinci büyük tartışma alanı ise mahremiyet, veri güvenliği ve biyometrik veri korumasıdır. Klinik deney süreçlerinde toplanan genetik haritalar ve yüz tanıma kayıtları sıkı şifreleme standartlarıyla korunmadığı takdirde yetkisiz gözetim riskleri doğmaktadır. Bu nedenle birçok ülkede bağımsız etik kurul yapıları güçlendirilmekte, araştırmacılardan yalnızca teknik rapor değil, aynı zamanda katılımcı haklarını açıkça güvence altına alan aydınlatılmış onam belgelerini hukukçulara incelettirip onaylattırmaları istenmektedir. Hasta hakları ihlal edildiği veya hesap verebilirlik zinciri belirsiz bırakıldığı takdirde yürütülen çalışma derhâl durdurulmaktadır.\n\nSon olarak akademik yayıncılık ve fikrî mülkiyet alanında da yeni kurallar şekillenmektedir. Bilimsel yöntem gereği ampirik bulguların bağımsız bir hakemli dergi süzgecinden geçmesi beklenirken makale üretiminde kullanılan üretken yapay zekâ araçlarının şeffaflık ilkesiyle bildirilmesi artık zorunlu sayılmaktadır. Aksi hâlde akademik dürüstlük zedelenmekte ve intihal yaptırımları devreye girmektedir. Öte yandan, algoritmik bir buluş için patent ve yazılım kodları için telif hakkı paylaşımının nasıl yapılacağı hâlen tartışılmakta; buna karşılık klonlama gibi kırmızı çizgi sayılan konularda uluslararası etik ilkeler çerçevesinde kesin yasaklar korunmaktadır.",
+    "question": {
+      "id": "q_tr_b2_18_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "2026-yilda 420 ta laboratoriya va biotexnologiya markazi bo‘yicha tayyorlangan hisobotda sun’iy intellektning foydasi va xavfi qanday raqamlar bilan qiyoslangan?",
+      "textRu": "Какими цифрами в отчёте 2026 года по 420 лабораториям и биотех-центрам сопоставлены преимущества и риски ИИ?",
+      "options": [
+        "Simulyatsiya vositalari ilk prototip yaratish muddatini o‘rtacha 48% qisqartirgan, biroq tekshirilgan tibbiy avtonom tizimlarning 37% ida nomutanosib ma’lumotlar to‘plami sababli algoritmik noxolislik aniqlangan",
+        "Barcha tibbiy algoritmlarda xatolik chegarasi 1% dan past bo‘lib, hech qanday etika qo‘mitasi nazoratiga ehtiyoj qolmagan",
+        "Generativ sun’iy intellekt dorilar prototipi muddatini 37% ga uzaytirgan va laboratoriya tadqiqotlarining 48% ini to‘xtatib qo‘ygan",
+        "Umumiy aniqlik darajasi 12% ni tashkil qilgan, kam vakillik qilingan guruhlarda esa 93% ga yetgan"
+      ],
+      "correctIndex": 0,
+      "explanation": "1–2-xatboshilarga ko‘ra, sun’iy neyron tarmog‘i («yapay sinir ağı») simulyatsiyalari prototip muddatini o‘rtacha 48% qisqartirgan; biroq tekshirilgan tibbiy avtonom tizim («özerk sistem») holatlarining 37% ida algoritmik noxolislik («algoritmik yanlılık») aniqlangan va ayrim guruhlarda xatolik chegarasi («hata payı») 12% dan oshgan.",
+      "explanationRu": "В 1–2 абзацах указано: симуляции сократили время создания прототипов в среднем на 48%, но в 37% проверенных автономных систем выявлена алгоритмическая предвзятость (погрешность выше 12% в недопредставленных группах).",
+      "explanations": [
+        "To‘g‘ri! 48% tezlashuv va 37% algoritmik noxolislik («algoritmik yanlılık») ko‘rsatkichlari matnga to‘liq mos keladi.",
+        "Matnda ayrim guruhlarda xatolik chegarasi («hata payı») 12% dan oshgani va mustaqil etika qo‘mitasi («etik kurul») tuzilmalari kuchaytirilayotgani yozilgan.",
+        "Raqamlar teskari talqin qilingan: 48% — muddatning qisqarishi, 37% — algoritmik noxolislik («algoritmik yanlılık») aniqlangan tizimlar ulushi.",
+        "Matnda umumiy aniqlik darajasi («doğruluk payı») 93% dan yuqori, ayrim guruhlardagi xatolik chegarasi («hata payı») esa 12% dan ortiq ekani aytilgan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_b2_18_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Matnning 3-xatboshisiga ko‘ra, klinik sinovlarda («klinik deney») ma’lumotlar maxfiyligi va bemor huquqlarini himoya qilish uchun tadqiqotchilardan nima talab qilinmoqda?",
+        "textRu": "Согласно третьему абзацу, что требуется от исследователей для защиты приватности данных и прав пациентов в клинических испытаниях?",
+        "options": [
+          "Genetik xarita va yuzni tanish yozuvlarini ochiq internetda erkin ulashish",
+          "Bemorlarning roziligini olmasdan faqat texnik hisobotni etika qo‘mitasiga yuborish",
+          "Qat’iy shifrlash standartlariga rioya qilish, xabardor qilingan rozilik («aydınlatılmış onam») hujjatlarini huquqshunoslarga tekshirtirib tasdiqlatish va aniq hisobdorlik («hesap verebilirlik») zanjirini saqlash",
+          "Klinik sinovlarni butunlay bekor qilib, faqat kompyuter simulyatsiyasi bilan cheklanish"
+        ],
+        "correctIndex": 2,
+        "explanation": "3-xatboshida genetik xaritalar va yuzni tanish («yüz tanıma») yozuvlari uchun qat’iy shifrlash, huquqshunoslarga tekshirtirib tasdiqlatilgan xabardor rozilik («aydınlatılmış onam») hamda bemor huquqlari («hasta hakları») va hisobdorlik («hesap verebilirlik») kafolati shart qilingan.",
+        "explanationRu": "В третьем абзаце указаны строгое шифрование, проверенные юристами документы информированного согласия («aydınlatılmış onam»), защита прав пациента и чёткая цепочка подотчётности.",
+        "explanations": [
+          "Aksincha, yetarli shifrlash bo‘lmasa ruxsatsiz kuzatuv («gözetim») xavfi tug‘ilishi ogohlantirilgan.",
+          "Matnda faqat texnik hisobot yetarli emasligi, xabardor rozilik («aydınlatılmış onam») majburiy ekani qayd etilgan.",
+          "To‘g‘ri! Shifrlash, huquqiy tasdiqdan o‘tgan «aydınlatılmış onam» va «hesap verebilirlik» aniq ko‘rsatilgan.",
+          "Matnda klinik sinovlar bekor qilingani emas, balki bemor huquqlari («hasta hakları») buzilgan taqdirdagina to‘xtatilishi aytilgan."
+        ]
+      },
+      {
+        "id": "q_tr_b2_18_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning yakuniy xatboshisida ilmiy nashriyot, mualliflik huquqi va klonlash bo‘yicha qanday pozitsiya bayon etilgan?",
+        "textRu": "Какая позиция изложена в заключительном абзаце относительно научных публикаций, интеллектуальной собственности и клонирования?",
+        "options": [
+          "Taqrizli jurnallarda sun’iy intellektdan foydalanilganini yashirish tavsiya etiladi va klonlashga ruxsat berilgan",
+          "Empirik natijalar taqrizli jurnal («hakemli dergi») dan o‘tishi, AI vositalari hissasini shaffoflik bilan e’lon qilish orqali akademik halollik saqlanishi kerak; patent/telif hakkı bahsli qolsa-da, klonlashda qat’iy xalqaro taqiqlar saqlanmoqda",
+          "Algoritmik ixtirolar uchun patent berish xalqaro miqyosda butunlay taqiqlangan",
+          "Akademik halollik faqat laboratoriyada talab qilinadi, ilmiy jurnallarga tatbiq etilmaydi"
+        ],
+        "correctIndex": 1,
+        "explanation": "4-xatboshida taqrizli jurnal («hakemli dergi») tekshiruvi, generativ sun’iy intellekt («üretken yapay zekâ») foydalanishini shaffoflik («şeffaflık») bilan bildirish (aks holda akademik halollik buzilib plagiat chorasi qo‘llanadi), patent va mualliflik huquqi («telif hakkı») taqsimotining munozaraliligi hamda klonlash («klonlama») bo‘yicha qat’iy taqiqlar saqlanishi yozilgan.",
+        "explanationRu": "В четвёртом абзаце говорится о рецензируемых журналах, обязательном прозрачном раскрытии использования генеративного ИИ во избежание санкций за плагиат, продолжающихся дискуссиях о патентах/авторском праве и строгих запретах на клонирование.",
+        "explanations": [
+          "AI vositalarini yashirish emas, shaffoflik («şeffaflık») tamoyili bilan bildirish majburiy; klonlash («klonlama») esa qat’iy taqiqlangan.",
+          "To‘g‘ri! Barcha to‘rt jihat («hakemli dergi», «şeffaflık / intihal», patent/«telif hakkı» bahsi va «klonlama» taqiqi) aniq aks etgan.",
+          "Patent taqiqlanmagan, balki uning taqsimoti qanday bo‘lishi hanuz muhokama qilinmoqda.",
+          "Aksincha, akademik halollik («akademik dürüstlük») aynan ilmiy maqolalar va taqrizli jurnal («hakemli dergi») nashrida hal qiluvchi mezon sifatida ko‘rsatilgan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_b2_18_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "medium",
+      "text": "Bioetika protokoliga oid gapda «xabardor qilingan rozilik» ma’nosini beruvchi ikki so‘zli rasmiy turkcha atamani yozing:",
+      "textRu": "Впишите в предложение из протокола биоэтики официальный турецкий термин из двух слов со значением «информированное согласие»:",
+      "blankTemplate": "Klinik deney başlamadan önce her gönüllü katılımcıdan yazılı ___ alınması zorunludur.",
+      "acceptedAnswers": [
+        "aydınlatılmış onam",
+        "Aydınlatılmış onam"
+      ],
+      "explanation": "Tibbiy va ilmiy etikada bemor yoki ko‘ngilliga barcha xavf va shartlar tushuntirilgach olinadigan rozilik «aydınlatılmış onam» deyiladi.",
+      "explanationRu": "В медицинской и научной этике согласие, полученное после полного разъяснения рисков и условий, называется «aydınlatılmış onam».",
+      "wrongFeedback": "Bioetikadagi aniq ikki so‘zli birikmani yozing: aydınlatılmış onam.",
+      "wrongFeedbackRu": "Введите точный термин биоэтики из двух слов: aydınlatılmış onam."
+    },
+    "freePrompt": {
+      "id": "q_tr_b2_18_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 150,
+      "text": "Kamida 150 so‘zlik turkcha tahliliy ekspert mulohazasi («Yapay Zekâ ve Biyoetik Değerlendirme Notu») yozing. Mavzu: Shifoxonalarda genetik tahlil va kasallik tashxisida generativ sun’iy intellekt hamda avtonom tizimlardan foydalanish qanday chegaralarda ruxsat etilishi kerak? Matnda: 1) AI va biotexnologiya foydalari (`derin öğrenme`, `simülasyon`, `doğruluk payı`, `ölçeklenebilir`); 2) xavf va cheklovlar (`algoritmik yanlılık`, `hata payı`, `biyometrik veri`, `mahremiyet`, `ne var ki / oysaki`); 3) bioetika va huquqiy kafolatlar (`etik kurul`, `aydınlatılmış onam`, `şeffaflık`, `hesap verebilirlik`, `-dığı takdirde`); 4) `insan odaklı` yondashuv va `hakemli dergi` / `akademik dürüstlük` bilan yakuniy tavsiya bo‘lsin.",
+      "textRu": "Напишите на турецком языке экспертную аналитическую заметку («Yapay Zekâ ve Biyoetik Değerlendirme Notu») объёмом не менее 150 слов о границах применения генеративного ИИ и автономных систем в медицинской генетической диагностике. Включите: 1) пользу (`derin öğrenme`, `simülasyon`, `doğruluk payı`, `ölçeklenebilir`); 2) риски (`algoritmik yanlılık`, `hata payı`, `biyometrik veri`, `mahremiyet`, `ne var ki / oysaki`); 3) гарантии (`etik kurul`, `aydınlatılmış onam`, `şeffaflık`, `hesap verebilirlik`, `-dığı takdirde`); 4) человекоцентричный вывод (`insan odaklı`, `hakemli dergi`).",
+      "contextSnippet": "Qolip: Her ne kadar derin öğrenme ve üretken yapay zekâ ... doğruluk payını artırsa da ... | Ne var ki veri setindeki dengesizlik ... algoritmik yanlılığa ... | Biyometrik veri mahremiyeti korunmadığı ve aydınlatılmış onam alınmadığı takdirde ... | Sonuç olarak insan odaklı bir protokol ... hakemli dergilerde ...",
+      "sampleResponse": "Her ne kadar derin öğrenme ve üretken yapay zekâ sistemleri tıbbi görüntüleme ile genetik mühendisliği alanlarında doğruluk payını belirgin biçimde artırsa da sağlık hizmetlerinde tam otomasyon kararı son derece dikkatle değerlendirilmelidir. Laboratuvar simülasyonları ve ölçeklenebilir veri madenciliği araçları, nadir hastalıkların erken teşhisinde bilim insanlarına büyük bir hız kazandırmaktadır; buna karşılık insan hayatını doğrudan ilgilendiren klinik süreçler yalnızca sayısal verimlilik ölçütüne indirgenemez.\n\nNe var ki dengesiz bir veri seti üzerinde eğitilen algoritmalar, yeterince temsil edilmeyen hasta gruplarında ciddi bir algoritmik yanlılık ve yüksek hata payı doğurabilmektedir. Oysaki gen düzenleme veya kök hücre tedavisi gibi kritik kararlarda hekim gözetimi olmadan çalışan bir özerk sistem, hasta hakları açısından telafisi güç sonuçlara yol açabilir. Üstelik biyometrik veri ve genetik kayıtlar sıkı veri güvenliği standartlarıyla şifrelenmediği takdirde kişisel mahremiyet ihlal edilir ve yetkisiz gözetim riski artar.\n\nBu nedenle yeni bir tıbbi prototip klinik deney aşamasına geçirilmeden önce bağımsız bir etik kurul tarafından incelenmeli, dış uzmanlara denetlettirilmeli ve tüm gönüllülerden yazılı aydınlatılmış onam alınmalıdır. Sonuç olarak şeffaflık, hesap verebilirlik ve akademik dürüstlük ilkelerini merkeze alan insan odaklı bir çerçeve kurulduğu, ampirik bulgular da hakemli dergi süzgecinden geçirildiği takdirde yapay zekâ tıbbın güvenilir bir destekçisine dönüşecektir.",
+      "rubricCriteria": [
+        {
+          "id": "b2_18_w_c1",
+          "labelUz": "Kamida 150 ta turkcha so‘z hamda mantiqiy tuzilma (foydalar → xavflar → bioetika kafolatlari → xulosa)",
+          "labelRu": "Не менее 150 турецких слов и чёткая структура (польза → риски → этические гарантии → вывод)"
+        },
+        {
+          "id": "b2_18_w_c2",
+          "labelUz": "AI, biotexnologiya va ilmiy tadqiqot atamalari (kamida 10 ta dars atamasi) kontekstda aniq qo‘llangan",
+          "labelRu": "В контексте точно употреблено не менее 10 терминов ИИ, биоэтики и научного метода"
+        },
+        {
+          "id": "b2_18_w_c3",
+          "labelUz": "B2 bog‘lovchilari va murakkab tuzilmalar (`her ne kadar ... -sa da`, `ne var ki`, `oysaki`, `buna karşılık`, `-dığı takdirde`, orttirma/majhul) to‘g‘ri ishlatilgan",
+          "labelRu": "Верно применены связки и конструкции B2 (`her ne kadar ... -sa da`, `ne var ki`, `oysaki`, `-dığı takdirde`, каузатив/пассив)"
+        },
+        {
+          "id": "b2_18_w_c4",
+          "labelUz": "Qo‘shma atamalarda 3-shaxs egalik `-(s)ı` (`doğruluk payı`, `veri güvenliği`, `hasta hakları`) va imlo qoidalari saqlangan",
+          "labelRu": "Соблюдены аффиксы изафета в составных терминах (`doğruluk payı`, `veri güvenliği`, `hasta hakları`) и орфография"
+        }
+      ],
+      "explanation": "Namunaviy matnda 185+ so‘z, barcha 4 bo‘lim, 15 dan ortiq AI/bioetika atamasi, B2 bog‘lovchilari (`her ne kadar ... -sa da`, `buna karşılık`, `ne var ki`, `oysaki`, `-dığı takdirde`) va ikki karra orttirma (`denetlettirilmeli`) uyg‘unlashtirilgan.",
+      "explanationRu": "Образец содержит свыше 185 слов, 4 логические части, свыше 15 профильных терминов, связки уровня B2 и двойной каузатив (`denetlettirilmeli`)."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_b2_18_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "Ilmiy hisobotda o‘quvchi uchta qo‘shma atamada 3-shaxs egalik qo‘shimchasini tushirib qoldirdi («veri güvenlik», «hasta haklar», «doğruluk pay») va «algoritmik yanlılık» dan keyin noto‘g‘ri kelishik tanladi. To‘liq to‘g‘ri turkcha gapni tanlang:",
+      "textRu": "В научном отчёте учащийся пропустил аффиксы изафета в трёх составных терминах («veri güvenlik», «hasta haklar», «doğruluk pay») и выбрал неверный падеж после «algoritmik yanlılık». Выберите полностью верный турецкий вариант:",
+      "sentenceWithError": "Yeni sistem doğruluk pay artırsa da veri güvenlik ve hasta haklar korumak için algoritmik yanlılıkla kaçınmalıdır.",
+      "options": [
+        "Yeni sistem doğruluk payını artırsa da veri güvenliği ve hasta hakları korumak için algoritmik yanlılıkla kaçınmalıdır.",
+        "Yeni sistem doğruluk payını artırsa da veri güvenliğini ve hasta haklarını korumak için algoritmik yanlılıktan kaçınmalıdır.",
+        "Yeni sistem doğruluk payı artırsa da veri güvenliklerini ve hasta haklarını korumak için algoritmik yanlılığa kaçınmalıdır.",
+        "Yeni sistem doğruluk payından artırsa da veri güvenliğine ve hasta haklarına korumak için algoritmik yanlılıktan kaçınmalıdır."
+      ],
+      "correctIndex": 1,
+      "explanation": "Qo‘shma atamalar tushum kelishigida «doğruluk payını», «veri güvenliğini», «hasta haklarını» shaklini oladi; «kaçınmak» (qochmoq, saqlanmoq) fe’li esa doim chiqish kelishigini (-dan/-tan) talab qiladi: «algoritmik yanlılıktan kaçınmalıdır».",
+      "explanationRu": "Составные термины в винительном падеже принимают формы «doğruluk payını», «veri güvenliğini», «hasta haklarını», а глагол «kaçınmak» строго требует исходного падежа (-tan): «algoritmik yanlılıktan kaçınmalıdır».",
+      "explanations": [
+        "«veri güvenliği» va «hasta hakları» da tushum kelishigi (-ni/-nı) tushib qolgan, «yanlılıkla kaçınmalıdır» esa xato kelishik.",
+        "To‘g‘ri! Barcha uchala qo‘shma atama (tamlama + tushum kelishigi) va «-tan kaçınmalıdır» boshqaruvi 100% aniq.",
+        "«veri güvenliklerini» g‘ayritabiiy ko‘plik va «yanlılığa kaçınmalıdır» noto‘g‘ri jo‘nalish kelishigi.",
+        "«artırmak» va «korumak» fe’llari chiqish/jo‘nalish emas, tushum kelishigini talab qiladi."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_b2_18_001",
+      "lemma": "algoritma",
+      "pos": "isim",
+      "uz": "algoritm",
+      "ru": "алгоритм",
+      "exampleTr": "Öneri sistemlerinin arkasındaki algoritma, kullanıcının önceki aramalarına göre hangi haberleri göreceğini belirlemektedir.",
+      "exampleUz": "Tavsiya tizimlari ortidagi algoritm foydalanuvchining avvalgi qidiruvlariga qarab qaysi yangiliklarni ko‘rishini belgilaydi.",
+      "exampleRu": "Алгоритм рекомендательных систем определяет, какие новости увидит пользователь на основе его предыдущих запросов.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_002",
+      "lemma": "makine öğrenmesi",
+      "pos": "tamlama",
+      "uz": "mashinali o‘qitish",
+      "ru": "машинное обучение",
+      "exampleTr": "Tıbbi görüntüleme alanında kullanılan makine öğrenmesi modelleri, erken evre tümörlerin tespitinde doktorlara büyük destek sunuyor.",
+      "exampleUz": "Tibbiy tasvirlash sohasida qo‘llaniladigan mashinali o‘qitish modellari erta bosqichdagi o‘smalarni aniqlashda shifokorlarga katta yordam bermoqda.",
+      "exampleRu": "Модели машинного обучения в медицинской визуализации оказывают врачам серьёзную поддержку в выявлении опухолей на ранней стадии.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_003",
+      "lemma": "derin öğrenme",
+      "pos": "tamlama",
+      "uz": "chuqur o‘rganish (ko‘p qatlamli neyron tarmoqlar)",
+      "ru": "глубокое обучение",
+      "exampleTr": "Derin öğrenme mimarileri sayesinde otomatik konuşma tanıma ve anlık çeviri sistemlerinin doğruluk oranı önemli ölçüde yükseldi.",
+      "exampleUz": "Chuqur o‘rganish arxitekturalari tufayli avtomatik nutqni tanish va oniy tarjima tizimlarining aniqlik darajasi sezilarli darajada oshdi.",
+      "exampleRu": "Благодаря архитектурам глубокого обучения точность систем автоматического распознавания речи и мгновенного перевода заметно выросла.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_004",
+      "lemma": "yapay sinir ağı",
+      "pos": "tamlama",
+      "uz": "sun’iy neyron tarmog‘i",
+      "ru": "искусственная нейронная сеть",
+      "exampleTr": "İnsan beyninin çalışma ilkelerinden esinlenen yapay sinir ağı, milyonlarca örnek üzerinden karmaşık örüntüleri kendi başına öğrenebilir.",
+      "exampleUz": "Inson miyasining ishlash tamoyillaridan ilhomlangan sun’iy neyron tarmog‘i millionlab namunalar asosida murakkab qonuniyatlarni mustaqil o‘rgana oladi.",
+      "exampleRu": "Искусственная нейронная сеть, вдохновлённая принципами работы человеческого мозга, способна самостоятельно выявлять сложные закономерности по миллионам примеров.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_005",
+      "lemma": "büyük dil modeli",
+      "pos": "tamlama",
+      "uz": "katta til modeli",
+      "ru": "большая языковая модель",
+      "exampleTr": "Yeni geliştirilen büyük dil modeli, Türkçe akademik metinleri özetleme ve dil bilgisi hatalarını ayıklama konusunda yüksek başarı gösterdi.",
+      "exampleUz": "Yangi ishlab chiqilgan katta til modeli turkcha ilmiy matnlarni qisqartirish va grammatik xatolarni ajratib ko‘rsatishda yuqori natija ko‘rsatdi.",
+      "exampleRu": "Недавно разработанная большая языковая модель показала высокие результаты в реферировании турецких научных текстов и поиске грамматических ошибок.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_006",
+      "lemma": "üretken yapay zekâ",
+      "pos": "tamlama",
+      "uz": "generativ sun’iy intellekt",
+      "ru": "генеративный искусственный интеллект",
+      "exampleTr": "Üretken yapay zekâ araçlarının yaygınlaşmasıyla birlikte eğitim kurumları ödev değerlendirme ölçütlerini yeniden düzenlemek zorunda kaldı.",
+      "exampleUz": "Generativ sun’iy intellekt vositalari keng tarqalishi bilan ta’lim muassasalari uy vazifalarini baholash mezonlarini qayta ko‘rib chiqishga majbur bo‘ldi.",
+      "exampleRu": "С распространением инструментов генеративного искусственного интеллекта учебные заведения были вынуждены пересмотреть критерии оценки заданий.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_007",
+      "lemma": "otomasyon",
+      "pos": "isim",
+      "uz": "avtomatlashtirish",
+      "ru": "автоматизация",
+      "exampleTr": "Üretim tesislerindeki otomasyon tekrarlayıcı fiziksel işleri azaltırken çalışanların yeni teknik beceriler edinmesini zorunlu kılıyor.",
+      "exampleUz": "Ishlab chiqarish korxonalaridagi avtomatlashtirish takrorlanuvchi jismoniy ishlarni kamaytirar ekan, xodimlarning yangi texnik ko‘nikmalar egallashini talab qilmoqda.",
+      "exampleRu": "Автоматизация на производственных предприятиях сокращает рутинный физический труд, но требует от работников освоения новых технических навыков.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_008",
+      "lemma": "özerk sistem",
+      "pos": "tamlama",
+      "uz": "avtonom tizim, mustaqil qaror qabul qiluvchi tizim",
+      "ru": "автономная система",
+      "exampleTr": "Sürücüsüz araçlarda çalışan her özerk sistem, ani kaza risklerinde kimin hukuki sorumluluk taşıyacağı sorusunu gündeme getiriyor.",
+      "exampleUz": "Haydovchisiz avtomobillarda ishlaydigan har bir avtonom tizim kutilmagan avariya xavfida huquqiy javobgarlik kimning zimmasida bo‘lishi savolini ko‘tarmoqda.",
+      "exampleRu": "Каждая автономная система в беспилотных автомобилях ставит вопрос о том, кто несёт юридическую ответственность при риске внезапной аварии.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_009",
+      "lemma": "veri seti",
+      "pos": "tamlama",
+      "uz": "ma’lumotlar to‘plami (dataset)",
+      "ru": "набор данных (датасет)",
+      "exampleTr": "Bir yapay zekâ modelinin adil kararlar üretebilmesi için eğitimde kullanılan veri setinin farklı toplulukları dengeli biçimde temsil etmesi şarttır.",
+      "exampleUz": "Sun’iy intellekt modeli adolatli qarorlar chiqarishi uchun o‘qitishda qo‘llanilgan ma’lumotlar to‘plami turli guruhlarni muvozanatli aks ettirishi shart.",
+      "exampleRu": "Чтобы модель искусственного интеллекта принимала справедливые решения, обучающий набор данных должен сбалансированно представлять разные группы.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_010",
+      "lemma": "veri madenciliği",
+      "pos": "tamlama",
+      "uz": "ma’lumotlarni qazib olish va tahlil qilish (data mining)",
+      "ru": "интеллектуальный анализ данных",
+      "exampleTr": "Sağlık araştırmacıları, milyonlarca anonim hastane kaydı üzerinde veri madenciliği yaparak salgın eğilimlerini erkenden öngörebiliyor.",
+      "exampleUz": "Tibbiyot tadqiqotchilari millionlab anonim shifoxona yozuvlarida ma’lumotlarni tahlil qilib, epidemiya tendensiyalarini oldindan bashorat qila olmoqda.",
+      "exampleRu": "Медицинские исследователи с помощью интеллектуального анализа миллионов анонимных больничных записей могут заранее прогнозировать тенденции эпидемий.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_011",
+      "lemma": "algoritmik yanlılık",
+      "pos": "tamlama",
+      "uz": "algoritmik noxolislik / tarafkashlik",
+      "ru": "алгоритмическая предвзятость",
+      "exampleTr": "İşe alım yazılımlarında tespit edilen algoritmik yanlılık, geçmişteki eşitsiz kararların otomatik olarak yeniden üretilmesinden kaynaklanmaktadır.",
+      "exampleUz": "Ishga qabul dasturlarida aniqlangan algoritmik tarafkashlik o‘tmishdagi tengsiz qarorlarning avtomatik ravishda takrorlanishidan kelib chiqmoqda.",
+      "exampleRu": "Алгоритмическая предвзятость в программах подбора персонала возникает из-за автоматического воспроизведения прежних неравноправных решений.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_012",
+      "lemma": "şeffaflık",
+      "pos": "isim",
+      "uz": "shaffoflik, ochiqlik",
+      "ru": "прозрачность",
+      "exampleTr": "Kamu hizmetlerinde kullanılan karar destek yazılımlarında şeffaflık, vatandaşların sonuçlara itiraz edebilmesinin temel koşuludur.",
+      "exampleUz": "Davlat xizmatlarida qo‘llaniladigan qaror qabul qilish dasturlarida shaffoflik fuqarolarning natijalarga e’tiroz bildira olishining asosiy shartidir.",
+      "exampleRu": "Прозрачность программ поддержки решений в госуслугах является базовым условием того, чтобы граждане могли обжаловать результаты.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_013",
+      "lemma": "hesap verebilirlik",
+      "pos": "isim",
+      "uz": "hisobdorlik, javobgarlik tamoyili",
+      "ru": "подотчётность, ответственность",
+      "exampleTr": "Uluslararası yapay zekâ yönergeleri, geliştirici şirketlere hatalı çıktılar konusunda açık bir hesap verebilirlik yükümlülüğü getirmektedir.",
+      "exampleUz": "Xalqaro sun’iy intellekt yo‘riqnomalari ishlab chiquvchi kompaniyalarga noto‘g‘ri natijalar yuzasidan aniq hisobdorlik majburiyatini yuklamoqda.",
+      "exampleRu": "Международные руководства по искусственному интеллекту возлагают на компании-разработчики чёткую подотчётность за ошибочные результаты.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_014",
+      "lemma": "mahremiyet",
+      "pos": "isim",
+      "uz": "shaxsiy daxlsizlik, maxfiylik",
+      "ru": "приватность, неприкосновенность частной жизни",
+      "exampleTr": "Akıllı ev cihazları günlük yaşamı kolaylaştırırken bireylerin mahremiyet haklarını koruyacak teknik sınırların çizilmesi büyük önem taşır.",
+      "exampleUz": "Aqlli uy qurilmalari kundalik hayotni yengillashtirar ekan, shaxslarning daxlsizlik huquqlarini himoya qiluvchi texnik chegaralarni belgilash juda muhimdir.",
+      "exampleRu": "Хотя устройства умного дома упрощают повседневную жизнь, крайне важно очертить технические границы для защиты права на приватность.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_015",
+      "lemma": "veri güvenliği",
+      "pos": "tamlama",
+      "uz": "ma’lumotlar xavfsizligi",
+      "ru": "безопасность данных",
+      "exampleTr": "Hastaneler, genetik tarama sonuçlarını bulut sunucularına aktarmadan önce en üst düzeyde veri güvenliği protokolleri uygulamaktadır.",
+      "exampleUz": "Shifoxonalar genetik tekshiruv natijalarini bulutli serverlarga o‘tkazishdan oldin eng yuqori darajadagi ma’lumotlar xavfsizligi protokollarini qo‘llamoqda.",
+      "exampleRu": "Перед переносом результатов генетических обследований на облачные серверы больницы применяют протоколы безопасности данных высшего уровня.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_016",
+      "lemma": "biyoetik",
+      "pos": "isim",
+      "uz": "bioetika, tibbiy-biologik axloq fani",
+      "ru": "биоэтика",
+      "exampleTr": "Modern tıp teknolojileri hızla ilerledikçe biyoetik tartışmaları yalnızca hekimlerin değil hukukçuların ve felsefecilerin de ortak alanı hâline geldi.",
+      "exampleUz": "Zamonaviy tibbiyot texnologiyalari tez rivojlangani sayin bioetika bahslari nafaqat shifokorlar, balki huquqshunos va faylasuflarning ham umumiy sohasiga aylandi.",
+      "exampleRu": "По мере стремительного развития медицинских технологий дискуссии по биоэтике стали общей сферой не только врачей, но и юристов с философами.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_017",
+      "lemma": "etik kurul",
+      "pos": "tamlama",
+      "uz": "etika qo‘mitasi / kengashi",
+      "ru": "этический комитет",
+      "exampleTr": "Üniversite etik kurulu, gönüllü katılımcılar üzerinde yürütülecek klinik araştırmanın bütün güvenlik koşullarını onayladı.",
+      "exampleUz": "Universitet etika qo‘mitasi ko‘ngilli ishtirokchilarda o‘tkaziladigan klinik tadqiqotning barcha xavfsizlik shartlarini tasdiqladi.",
+      "exampleRu": "Этический комитет университета утвердил все условия безопасности клинического исследования с участием добровольцев.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_018",
+      "lemma": "etik ilke",
+      "pos": "tamlama",
+      "uz": "axloqiy tamoyil",
+      "ru": "этический принцип",
+      "exampleTr": "Bilimsel araştırmalarda zarar vermeme kuralı, binlerce yıldır tıp mesleğinin merkezinde yer alan en temel etik ilkedir.",
+      "exampleUz": "Ilmiy tadqiqotlarda zarar yetkazmaslik qoidasi ming yillardan beri tibbiyot kasbining markazida turuvchi eng asosiy axloqiy tamoyildir.",
+      "exampleRu": "Правило «не навреди» в научных исследованиях является базовым этическим принципом, тысячелетиями лежащим в основе врачебной профессии.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_019",
+      "lemma": "genetik mühendisliği",
+      "pos": "tamlama",
+      "uz": "gen muhandisligi",
+      "ru": "генная инженерия",
+      "exampleTr": "Genetik mühendisliği alanında elde edilen başarılar, kuraklığa dayanıklı tarım bitkilerinin geliştirilmesine yeni ufuklar açmaktadır.",
+      "exampleUz": "Gen muhandisligi sohasida erishilgan yutuqlar qurg‘oqchilikka chidamli qishloq xo‘jaligi ekinlarini yaratishda yangi ufqlar ochmoqda.",
+      "exampleRu": "Достижения в области генной инженерии открывают новые горизонты для выведения засухоустойчивых сельскохозяйственных культур.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_020",
+      "lemma": "gen düzenleme",
+      "pos": "tamlama",
+      "uz": "genlarni tahrirlash",
+      "ru": "редактирование генома",
+      "exampleTr": "Kalıtsal kan hastalıklarının tedavisinde umut veren gen düzenleme teknikleri, nesilden nesle aktarılacak değişiklikler açısından dikkatle denetleniyor.",
+      "exampleUz": "Irsiy qon kasalliklarini davolashda umid uyg‘otayotgan genlarni tahrirlash usullari avloddan avlodga o‘tuvchi o‘zgarishlar nuqtayi nazaridan qat’iy nazorat qilinmoqda.",
+      "exampleRu": "Методы редактирования генома, дающие надежду в лечении наследственных заболеваний крови, строго контролируются в части передаваемых по наследству изменений.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_021",
+      "lemma": "kök hücre",
+      "pos": "tamlama",
+      "uz": "ildiz hujayra (o‘zak hujayra)",
+      "ru": "стволовая клетка",
+      "exampleTr": "Laboratuvarda yürütülen kök hücre araştırmaları, hasar görmüş sinir dokularının onarılması konusunda gelecek vadeden sonuçlar üretiyor.",
+      "exampleUz": "Laboratoriyada olib borilayotgan ildiz hujayra tadqiqotlari shikastlangan asab to‘qimalarini tiklash borasida istiqbolli natijalar bermoqda.",
+      "exampleRu": "Лабораторные исследования стволовых клеток дают обнадёживающие результаты в восстановлении повреждённых нервных тканей.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_022",
+      "lemma": "klonlama",
+      "pos": "isim",
+      "uz": "klonlash",
+      "ru": "клонирование",
+      "exampleTr": "Üreme amaçlı insan klonlama uygulamaları, ağır ahlaki ve tıbbi riskler barındırdığı için uluslararası sözleşmelerle yasaklanmıştır.",
+      "exampleUz": "Ko‘paytirish maqsadidagi inson klonlash amaliyotlari og‘ir axloqiy va tibbiy xavflarga ega bo‘lgani uchun xalqaro konvensiyalar bilan taqiqlangan.",
+      "exampleRu": "Репродуктивное клонирование человека запрещено международными конвенциями из-за серьёзных моральных и медицинских рисков.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_023",
+      "lemma": "biyoteknoloji",
+      "pos": "isim",
+      "uz": "biotexnologiya",
+      "ru": "биотехнология",
+      "exampleTr": "Son yıllarda hızla büyüyen biyoteknoloji sektörü, çevre dostu biyobozunur ambalajlar ve yenilikçi aşılar üretmektedir.",
+      "exampleUz": "So‘nggi yillarda jadal rivojlanayotgan biotexnologiya sohasi ekologik toza biologik parchalanadigan qadoqlar va innovatsion vaksinalar ishlab chiqarmoqda.",
+      "exampleRu": "Стремительно растущий в последние годы сектор биотехнологий производит экологичную биоразлагаемую упаковку и инновационные вакцины.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_024",
+      "lemma": "klinik deney",
+      "pos": "tamlama",
+      "uz": "klinik sinov / tajriba",
+      "ru": "клиническое испытание",
+      "exampleTr": "Yeni geliştirilen bir ilacın eczanelerde satışa sunulabilmesi için üç aşamalı klinik deney sürecini başarıyla tamamlaması gerekir.",
+      "exampleUz": "Yangi ishlab chiqilgan dori vositasi dorixonalarda sotuvga chiqarilishi uchun uch bosqichli klinik sinov jarayonidan muvaffaqiyatli o‘tishi lozim.",
+      "exampleRu": "Чтобы новое лекарство поступило в продажу в аптеки, оно должно успешно пройти трёхэтапное клиническое испытание.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_025",
+      "lemma": "aydınlatılmış onam",
+      "pos": "tamlama",
+      "uz": "xabardor qilingan rozilik (tibbiy/ilmiy etika)",
+      "ru": "информированное согласие",
+      "exampleTr": "Hiçbir hasta, tedavinin olası riskleri anlaşılır biçimde açıklanıp aydınlatılmış onam alınmadan deneysel bir programa dâhil edilemez.",
+      "exampleUz": "Hech bir bemor davolashning ehtimoliy xavflari tushunarli tushuntirilib, xabardor qilingan roziligi olinmasdan tajriba dasturiga kiritilishi mumkin emas.",
+      "exampleRu": "Ни один пациент не может быть включён в экспериментальную программу без доступного разъяснения возможных рисков и получения информированного согласия.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_026",
+      "lemma": "hasta hakları",
+      "pos": "tamlama",
+      "uz": "bemor huquqlari",
+      "ru": "права пациента",
+      "exampleTr": "Sağlık merkezlerindeki hasta hakları birimleri, tıbbi kayıtların gizliliği ve ikinci uzman görüşü alma konularında rehberlik sağlar.",
+      "exampleUz": "Tibbiyot markazlaridagi bemor huquqlari bo‘limlari tibbiy yozuvlar maxfiyligi va ikkinchi mutaxassis fikrini olish borasida ko‘mak ko‘rsatadi.",
+      "exampleRu": "Отделы по правам пациента в медицинских центрах консультируют по вопросам конфиденциальности медкарт и получения второго врачебного мнения.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_027",
+      "lemma": "bilimsel yöntem",
+      "pos": "tamlama",
+      "uz": "ilmiy metod, ilmiy tadqiqot usuli",
+      "ru": "научный метод",
+      "exampleTr": "Bilimsel yöntem, gözleme dayalı sorular sormayı, ölçülebilir tahminler üretmeyi ve bunları tekrarlanabilir deneylerle sınamayı gerektirir.",
+      "exampleUz": "Ilmiy metod kuzatuvga asoslangan savollar qo‘yishni, o‘lchanadigan farazlar ilgari surishni va ularni takrorlanuvchi tajribalar bilan sinashni talab qiladi.",
+      "exampleRu": "Научный метод требует постановки вопросов на основе наблюдений, выдвижения проверяемых прогнозов и их тестирования в воспроизводимых экспериментах.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_028",
+      "lemma": "hipotez",
+      "pos": "isim",
+      "uz": "gipoteza, ilmiy faraz",
+      "ru": "гипотеза",
+      "exampleTr": "Araştırmacılar, uyku düzensizliğinin hafıza performansını düşürdüğüne dair hipotezi üç yüz gönüllüyle test etti.",
+      "exampleUz": "Tadqiqotchilar uyqu tartibsizligi xotira samaradorligini pasaytirishi haqidagi gipotezani uch yuz ko‘ngilli ishtirokida sinovdan o‘tkazdi.",
+      "exampleRu": "Исследователи проверили гипотезу о том, что нарушение сна снижает показатели памяти, на трёхстах добровольцах.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_029",
+      "lemma": "kuram",
+      "pos": "isim",
+      "uz": "nazariya, teoriya",
+      "ru": "теория",
+      "exampleTr": "Yeni gözlemler mevcut kuramın açıklayamadığı sapmaları gösterince fizikçiler modeli daha geniş bir çerçevede güncelledi.",
+      "exampleUz": "Yangi kuzatuvlar amaldagi nazariya izohlay olmaydigan og‘ishlarni ko‘rsatgach, fiziklar modelni kengroq doirada yangiladi.",
+      "exampleRu": "Когда новые наблюдения выявили отклонения, необъяснимые прежней теорией, физики обновили модель в более широких рамках.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_030",
+      "lemma": "deneysel",
+      "pos": "sıfat",
+      "uz": "tajribaviy, eksperimental",
+      "ru": "экспериментальный",
+      "exampleTr": "Kuramsal hesaplamalar ne kadar ikna edici olursa olsun deneysel doğrulama sağlanmadan kesin bilimsel gerçek sayılmaz.",
+      "exampleUz": "Nazariy hisob-kitoblar qanchalik ishonarli bo‘lmasin, tajribaviy tasdiq olinmaguncha qat’iy ilmiy haqiqat hisoblanmaydi.",
+      "exampleRu": "Какими бы убедительными ни были теоретические расчёты, без экспериментального подтверждения они не считаются установленным научным фактом.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_031",
+      "lemma": "ampirik",
+      "pos": "sıfat",
+      "uz": "empirik, amaliy tajriba va kuzatuvga asoslangan",
+      "ru": "эмпирический",
+      "exampleTr": "Eğitim politikalarında yapılacak değişiklikler kişisel kanaatlere değil kapsamlı ampirik kanıtlara dayandırılmalıdır.",
+      "exampleUz": "Ta’lim siyosatidagi o‘zgarishlar shaxsiy mulohazalarga emas, balki keng qamrovli empirik dalillarga asoslanishi kerak.",
+      "exampleRu": "Изменения в образовательной политике должны опираться не на личные убеждения, а на обширные эмпирические доказательства.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_032",
+      "lemma": "hakemli dergi",
+      "pos": "tamlama",
+      "uz": "taqrizdan o‘tadigan ilmiy jurnal",
+      "ru": "рецензируемый научный журнал",
+      "exampleTr": "Araştırma ekibi, iki yıllık çalışmanın bulgularını uluslararası bir hakemli dergiye değerlendirilmek üzere gönderdi.",
+      "exampleUz": "Tadqiqot guruhi ikki yillik ishning natijalarini baholash uchun xalqaro taqrizlanadigan ilmiy jurnalga yubordi.",
+      "exampleRu": "Исследовательская группа направила результаты двухлетней работы на рассмотрение в международный рецензируемый научный журнал.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_033",
+      "lemma": "akademik dürüstlük",
+      "pos": "tamlama",
+      "uz": "akademik halollik",
+      "ru": "академическая добросовестность",
+      "exampleTr": "Üniversiteler, yapay zekâ araçlarının tez yazımında nasıl kullanılabileceğini akademik dürüstlük kuralları çerçevesinde açıkça tanımlıyor.",
+      "exampleUz": "Universitetlar dissertatsiya yozishda sun’iy intellekt vositalaridan qanday foydalanish mumkinligini akademik halollik qoidalari doirasida aniq belgilamoqda.",
+      "exampleRu": "Университеты чётко регламентируют допустимость использования инструментов искусственного интеллекта при написании диссертаций в рамках академической добросовестности.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_034",
+      "lemma": "intihal",
+      "pos": "isim",
+      "uz": "plagiat, o‘zganing ilmiy ishini ko‘chirish",
+      "ru": "плагиат",
+      "exampleTr": "Başka bir araştırmacının cümlelerini kaynak göstermeden kendi makalesine aktarmak ağır bir intihal suçu olarak değerlendirilir.",
+      "exampleUz": "Boshqa tadqiqotchining jumlalarini manba ko‘rsatmasdan o‘z maqolasiga ko‘chirish og‘ir plagiat qoidabuzarligi sifatida baholanadi.",
+      "exampleRu": "Перенос фраз другого исследователя в собственную статью без указания источника расценивается как грубый плагиат.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_035",
+      "lemma": "patent",
+      "pos": "isim",
+      "uz": "patent, ixtiroga doir mutlaq huquq hujjati",
+      "ru": "патент",
+      "exampleTr": "Enerji depolama teknolojisi geliştiren genç mühendisler, buluşlarını korumak için hem ulusal hem uluslararası patent başvurusu yaptı.",
+      "exampleUz": "Energiya saqlash texnologiyasini yaratgan yosh muhandislar kashfiyotini himoya qilish uchun ham milliy, ham xalqaro patentga ariza topshirdi.",
+      "exampleRu": "Молодые инженеры, разработавшие технологию хранения энергии, подали национальную и международную заявки на патент для защиты своего изобретения.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_036",
+      "lemma": "telif hakkı",
+      "pos": "tamlama",
+      "uz": "mualliflik huquqi",
+      "ru": "авторское право",
+      "exampleTr": "Yapay zekâ sistemlerinin sanatçıların eserleriyle eğitilmesi, dijital çağda telif hakkı yasalarının yeniden yazılmasını gündeme taşıdı.",
+      "exampleUz": "Sun’iy intellekt tizimlarining rassomlar asarlari asosida o‘qitilishi raqamli davrda mualliflik huquqi qonunlarini qayta yozish masalasini kun tartibiga chiqardi.",
+      "exampleRu": "Обучение систем искусственного интеллекта на произведениях художников вынесло на повестку дня пересмотр законов об авторском праве в цифровую эпоху.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_037",
+      "lemma": "buluş",
+      "pos": "isim",
+      "uz": "ixtiro, kashfiyot",
+      "ru": "изобретение, открытие",
+      "exampleTr": "Güneş pillerinin verimini yüzde otuz artıran bu buluş, enerji maliyetlerini uzun vadede ciddi biçimde düşürecektir.",
+      "exampleUz": "Quyosh panellari samaradorligini o‘ttiz foizga oshiruvchi ushbu ixtiro uzoq muddatda energiya xarajatlarini sezilarli kamaytiradi.",
+      "exampleRu": "Это изобретение, повышающее КПД солнечных батарей на тридцать процентов, существенно снизит затраты на энергию в долгосрочной перспективе.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_038",
+      "lemma": "laboratuvar",
+      "pos": "isim",
+      "uz": "laboratoriya",
+      "ru": "лаборатория",
+      "exampleTr": "Biyomedikal laboratuvar ortamında geliştirilen yeni tanı kiti, enfeksiyonu yalnızca on beş dakika içinde saptayabiliyor.",
+      "exampleUz": "Biomedikal laboratoriya sharoitida yaratilgan yangi diagnostika to‘plami infeksiyani atigi o‘n besh daqiqa ichida aniqlay oladi.",
+      "exampleRu": "Новый диагностический набор, созданный в биомедицинской лаборатории, способен выявить инфекцию всего за пятнадцать минут.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_039",
+      "lemma": "simülasyon",
+      "pos": "isim",
+      "uz": "simulyatsiya, kompyuterli modellashtirish",
+      "ru": "симуляция, моделирование",
+      "exampleTr": "Mühendisler, köprünün deprem sırasındaki dayanıklılığını gerçek inşaat başlamadan önce ayrıntılı bilgisayar simülasyonuyla test etti.",
+      "exampleUz": "Muhandislar ko‘prikning zilzila paytidagi mustahkamligini haqiqiy qurilish boshlanishidan oldin batafsil kompyuter simulyatsiyasi orqali sinab ko‘rdi.",
+      "exampleRu": "Инженеры проверили сейсмостойкость моста с помощью детальной компьютерной симуляции ещё до начала реального строительства.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_040",
+      "lemma": "prototip",
+      "pos": "isim",
+      "uz": "prototip, tajribaviy ilk namuna",
+      "ru": "прототип, опытный образец",
+      "exampleTr": "Robotik kolun ilk prototipi cerrahi eğitim merkezinde denendi ve doktorlardan gelen önerilerle ikinci sürüme geçirildi.",
+      "exampleUz": "Robot qo‘lning birinchi prototipi jarrohlik o‘quv markazida sinovdan o‘tkazildi va shifokorlar takliflari asosida ikkinchi talqinga o‘tkazildi.",
+      "exampleRu": "Первый прототип роботизированной руки прошёл испытания в центре хирургической подготовки и был доработан до второй версии с учётом отзывов врачей.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_041",
+      "lemma": "ölçeklenebilir",
+      "pos": "sıfat",
+      "uz": "kengaytiriladigan, masshtablanuvchan",
+      "ru": "масштабируемый",
+      "exampleTr": "Laboratuvarda başarılı olan bir su arıtma teknolojisinin bütün şehirlere yayılabilmesi için ekonomik ve ölçeklenebilir olması gerekir.",
+      "exampleUz": "Laboratoriyada muvaffaqiyatli bo‘lgan suv tozalash texnologiyasi barcha shaharlarda joriy etilishi uchun tejamkor va masshtablanuvchan bo‘lishi kerak.",
+      "exampleRu": "Чтобы успешная в лаборатории технология очистки воды распространилась на все города, она должна быть экономичной и масштабируемой.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_042",
+      "lemma": "doğruluk payı",
+      "pos": "tamlama",
+      "uz": "aniqlik darajasi, haqiqat ulushi",
+      "ru": "доля истины, степень достоверности / точности",
+      "exampleTr": "Hava tahmin modellerinin doğruluk payı uydu verilerinin artmasıyla birlikte son yirmi yılda dikkat çekici biçimde yükseldi.",
+      "exampleUz": "Ob-havo bashorat modellarining aniqlik darajasi sun’iy yo‘ldosh ma’lumotlari ko‘payishi bilan so‘nggi yigirma yilda sezilarli oshdi.",
+      "exampleRu": "Степень точности моделей прогноза погоды за последние двадцать лет заметно выросла благодаря увеличению спутниковых данных.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_043",
+      "lemma": "hata payı",
+      "pos": "tamlama",
+      "uz": "xatolik chegarasi, yo‘l qo‘yiladigan og‘ish",
+      "ru": "погрешность, допустимая ошибка",
+      "exampleTr": "Klinik teşhis cihazlarında hata payının sıfıra yakın tutulması, yanlış tedavi kararlarını önlemek açısından hayati önem taşır.",
+      "exampleUz": "Klinik tashxis uskunalarida xatolik chegarasini nolga yaqin ushlab turish noto‘g‘ri davolash qarorlarining oldini olishda hayotiy ahamiyatga ega.",
+      "exampleRu": "Удержание погрешности клинических диагностических приборов близко к нулю жизненно важно для предотвращения ошибочных решений о лечении.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_044",
+      "lemma": "biyometrik veri",
+      "pos": "tamlama",
+      "uz": "biometrik ma’lumot (barmoq izi, ko‘z to‘r pardasi va b.)",
+      "ru": "биометрические данные",
+      "exampleTr": "Parmak izi ve retina taraması gibi biyometrik veri türleri, değiştirilemediği için yüksek güvenlikli yasal koruma altındadır.",
+      "exampleUz": "Barmoq izi va ko‘z to‘r pardasi kabi biometrik ma’lumot turlari o‘zgartirib bo‘lmagani uchun yuqori darajadagi huquqiy himoya ostidadir.",
+      "exampleRu": "Биометрические данные, такие как отпечатки пальцев и снимок сетчатки, нельзя изменить, поэтому они подлежат усиленной правовой защите.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_045",
+      "lemma": "yüz tanıma",
+      "pos": "tamlama",
+      "uz": "yuzni tanish (texnologiyasi)",
+      "ru": "распознавание лиц",
+      "exampleTr": "Kamusal alanlarda yüz tanıma kameralarının yaygınlaşması, güvenlik ile bireysel özgürlük sınırları üzerine yoğun tartışmalar başlattı.",
+      "exampleUz": "Jamoat joylarida yuzni tanish kameralarining keng tarqalishi xavfsizlik va shaxsiy erkinlik chegaralari bo‘yicha qizg‘in bahslarni boshlab berdi.",
+      "exampleRu": "Распространение камер распознавания лиц в общественных местах вызвало интенсивные споры о границах между безопасностью и личной свободой.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_046",
+      "lemma": "gözetim",
+      "pos": "isim",
+      "uz": "kuzatuv, nazorat",
+      "ru": "надзор, наблюдение, слежка",
+      "exampleTr": "İnsan hakları savunucuları, dijital gözetim teknolojilerinin yalnızca yargı kararı ve açık denetim altında kullanılmasını talep ediyor.",
+      "exampleUz": "Inson huquqlari himoyachilari raqamli kuzatuv texnologiyalaridan faqat sud qarori va ochiq nazorat ostida foydalanishni talab qilmoqda.",
+      "exampleRu": "Правозащитники требуют, чтобы технологии цифрового наблюдения применялись исключительно по судебному решению и под открытым контролем.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_047",
+      "lemma": "insan odaklı",
+      "pos": "sıfat",
+      "uz": "insonga yo‘naltirilgan, inson manfaatini ustuvor qo‘yuvchi",
+      "ru": "человекоцентричный, ориентированный на человека",
+      "exampleTr": "Yeni nesil sağlık yazılımlarının insan odaklı tasarlanması, hekim ile hasta arasındaki güven bağını korumanın anahtarıdır.",
+      "exampleUz": "Yangi avlod tibbiy dasturlarining insonga yo‘naltirilgan tarzda loyihalanishi shifokor va bemor o‘rtasidagi ishonch rishtasini saqlash kalitidir.",
+      "exampleRu": "Человекоцентричное проектирование медицинских программ нового поколения является ключом к сохранению доверия между врачом и пациентом.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_18_048",
+      "lemma": "bilim insanı",
+      "pos": "tamlama",
+      "uz": "olim, ilmiy tadqiqotchi",
+      "ru": "учёный",
+      "exampleTr": "Farklı disiplinlerden kırk bilim insanı, yapay zekâ güvenliği konusunda ortak etik standartlar oluşturmak üzere Cenevre'de bir araya geldi.",
+      "exampleUz": "Turli fan sohalaridan qirq nafar olim sun’iy intellekt xavfsizligi bo‘yicha umumiy axloqiy standartlar yaratish uchun Jenevada yig‘ildi.",
+      "exampleRu": "Сорок учёных из разных дисциплин собрались в Женеве для выработки общих этических стандартов безопасности искусственного интеллекта.",
+      "topic": "Ilm-fan, sun’iy intellekt va bioetika terminologiyasi",
+      "cefrLevel": "B2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_b2_18_1",
+      "front": "Algoritmik yanlılık",
+      "ipa": "[al-go-rit-MİK yan-lı-lık]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Algoritmik noxolislik / tarafkashlik (nomutanosib ma’lumotlar oqibati)",
+      "backRu": "Алгоритмическая предвзятость",
+      "example": "Dengesiz veri setiyle eğitilen tanı modelinde ciddi bir algoritmik yanlılık tespit edildi.",
+      "exampleUz": "Nomutanosib ma’lumotlar to‘plamida o‘qitilgan tashxis modelida jiddiy algoritmik noxolislik aniqlandi.",
+      "exampleRu": "В диагностической модели, обученной на несбалансированном датасете, выявлена серьёзная алгоритмическая предвзятость."
+    },
+    {
+      "id": "fc_tr_b2_18_2",
+      "front": "Hesap verebilirlik",
+      "ipa": "[he-SAP ve-re-bi-lir-lik]",
+      "partOfSpeech": "isim",
+      "backUz": "Hisobdorlik, qarorlar uchun mas’uliyat va javobgarlik tamoyili",
+      "backRu": "Подотчётность, ответственность за решения системы",
+      "example": "Özerk sistemlerin hatalı kararlarında hukuki hesap verebilirlik zinciri açıkça tanımlanmalıdır.",
+      "exampleUz": "Avtonom tizimlarning xato qarorlarida huquqiy hisobdorlik zanjiri aniq belgilanishi kerak.",
+      "exampleRu": "При ошибочных решениях автономных систем цепочка юридической подотчётности должна быть чётко определена."
+    },
+    {
+      "id": "fc_tr_b2_18_3",
+      "front": "Aydınlatılmış onam",
+      "ipa": "[ay-dın-la-tıl-MIŞ o-nam]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Xabardor qilingan rozilik (bemor/ko‘ngilliga barcha xavf tushuntirilgach olinadigan rozilik)",
+      "backRu": "Информированное согласие",
+      "example": "Genetik tarama programına katılacak bireylere riskler açıkça anlatılarak aydınlatılmış onam belgesi imzalatılır.",
+      "exampleUz": "Genetik tekshiruv dasturida qatnashadigan shaxslarga xavflar ochiq tushuntirilib, xabardor qilingan rozilik hujjati imzolatiladi.",
+      "exampleRu": "Участникам программы генетического скрининга подробно разъясняют риски и оформляют подпись под документом информированного согласия."
+    },
+    {
+      "id": "fc_tr_b2_18_4",
+      "front": "Hakemli dergi",
+      "ipa": "[ha-kem-Lİ der-gi]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Taqrizdan o‘tadigan ilmiy jurnal (peer-reviewed journal)",
+      "backRu": "Рецензируемый научный журнал",
+      "example": "Laboratuvarın ampirik bulguları uluslararası bir hakemli dergide yayımlandıktan sonra büyük ilgi gördü.",
+      "exampleUz": "Laboratoriyaning empirik natijalari xalqaro taqrizli ilmiy jurnalda chop etilgach katta qiziqish uyg‘otdi.",
+      "exampleRu": "Эмпирические результаты лаборатории вызвали большой интерес после публикации в международном рецензируемом журнале."
+    },
+    {
+      "id": "fc_tr_b2_18_5",
+      "front": "Mahremiyet",
+      "ipa": "[mah-re-mi-YET]",
+      "partOfSpeech": "isim",
+      "backUz": "Shaxsiy daxlsizlik, ma’lumotlar maxfiyligi (privacy)",
+      "backRu": "Приватность, неприкосновенность личных данных",
+      "example": "Biyometrik veri toplarken kullanıcı mahremiyeti sıkı şifreleme protokolleriyle korunmalıdır.",
+      "exampleUz": "Biometrik ma’lumot to‘plashda foydalanuvchi maxfiyligi qat’iy shifrlash protokollari bilan himoyalanishi kerak.",
+      "exampleRu": "При сборе биометрических данных приватность пользователей должна защищаться строгими протоколами шифрования."
+    },
+    {
+      "id": "fc_tr_b2_18_6",
+      "front": "Özerk sistem",
+      "ipa": "[ö-ZERK sis-tem]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Avtonom tizim, inson aralashuvisiz mustaqil qaror qabul qiluvchi tizim",
+      "backRu": "Автономная система",
+      "example": "Yüksek riskli tıbbi müdahalelerde tam özerk sistem yerine hekim denetimli modeller tercih edilmektedir.",
+      "exampleUz": "Yuqori xavfli tibbiy aralashuvlarda to‘liq avtonom tizim o‘rniga shifokor nazoratidagi modellar afzal ko‘rilmoqda.",
+      "exampleRu": "При высокорисковых медицинских вмешательствах вместо полностью автономной системы предпочитают модели с контролем врача."
+    },
+    {
+      "id": "fc_tr_b2_18_7",
+      "front": "Buluş",
+      "ipa": "[bu-LUŞ]",
+      "partOfSpeech": "isim",
+      "backUz": "Ixtiro, kashfiyot («uchrashuv» = buluşma!)",
+      "backRu": "Изобретение, открытие (НЕ встреча!)",
+      "example": "Araştırma ekibi, yeni gen düzenleme tekniğini kapsayan buluşu için uluslararası patent başvurusunda bulundu.",
+      "exampleUz": "Tadqiqot jamoasi yangi gen tahrirlash texnikasini qamrab olgan ixtirosi uchun xalqaro patent arizasi topshirdi.",
+      "exampleRu": "Исследовательская группа подала международную патентную заявку на изобретение в области редактирования генома."
+    },
+    {
+      "id": "fc_tr_b2_18_8",
+      "front": "Ölçeklenebilir",
+      "ipa": "[öl-çek-le-ne-bi-LİR]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Kengaytiriladigan, masshtablanuvchan",
+      "backRu": "Масштабируемый",
+      "example": "Geliştirilen yazılım prototipi, yüzlerce hastanede aynı anda çalışabilecek kadar ölçeklenebilir bir mimariye sahip.",
+      "exampleUz": "Ishlab chiqilgan dasturiy prototip yuzlab shifoxonalarda bir vaqtda ishlay oladigan darajada kengaytiriluvchan arxitekturaga ega.",
+      "exampleRu": "Разработанный программный прототип обладает архитектурой, достаточно масштабируемой для одновременной работы в сотнях клиник."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_b2_18_m1",
+      "skillDomain": "vocab",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Mert: Yapay sinir ağı modelimizin genel doğruluk payı yüzde doksan beşe ulaştı; hemen tam özerk sistem olarak sahaya sürelim.",
+        "Selin: ___"
+      ],
+      "difficulty": "medium",
+      "text": "Bioetika qo‘mitasi raisi sifatida B2 ilm-fan atamalari va shart bog‘lamasini eng aniq qo‘llagan diplomatik javob qaysi?",
+      "textRu": "Какой ответ председателя этического комитета наиболее точно применяет терминологию ИИ/биоэтики и условные конструкции уровня B2?",
+      "options": [
+        "Genel ortalama etkileyici; ne var ki alt gruplardaki algoritmik yanlılık giderilmediği ve aydınlatılmış onam protokolü tamamlanmadığı takdirde klinik deneye geçilemez.",
+        "Madem doğruluk payı yüksek, hasta hakları ve veri güvenliği kurallarını tamamen kaldırıp doğrudan klonlama başlatalım.",
+        "Hakemli dergi ve intihal denetimi sadece edebiyat alanındadır; bizim laboratuvarda etik kurula hiç gerek yoktur.",
+        "Bence bu buluş çok güzel bir buluşma oldu; veri seti dengesiz olsa da hata payı hiç önemli değildir."
+      ],
+      "correctIndex": 0,
+      "explanation": "Selin avval umumiy natijani e’tirof etadi, so‘ng «ne var ki» va «-madığı takdirde» orqali «algoritmik yanlılık» hamda «aydınlatılmış onam» shartini qo‘yib, shaxssiz majhul («geçilemez») bilan xulosa qiladi.",
+      "explanationRu": "Селин признаёт высокий средний показатель, но через «ne var ki» и «-madığı takdirde» ставит обязательные условия устранения предвзятости и оформления информированного согласия.",
+      "explanations": [
+        "To‘g‘ri! Bioetika mantig‘i, aniq atamalar va B2 sintaksis (ne var ki, -madığı takdirde, geçilemez) mukammal mos.",
+        "Bemor huquqlari va ma’lumotlar xavfsizligini bekor qilish bioetika tamoyillariga butunlay zid.",
+        "«Hakemli dergi», «intihal» va «etik kurul» aynan tibbiy-ilmiy tadqiqotlarning majburiy qismidir.",
+        "«buluş» (ixtiro) bilan «buluşma» (uchrashuv) aralashtirilgan va xatolik chegarasi («hata payı») inkor qilingan."
+      ]
+    },
+    {
+      "id": "q_tr_b2_18_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "medium",
+      "text": "Sun’iy intellekt va bioetika sohasidagi to‘rtta asosiy atamani ularning aniq o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте четыре ключевых термина ИИ и биоэтики с их точными значениями:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "aydınlatılmış onam",
+          "right": "bemor yoki ko‘ngilliga barcha xavf va shartlar tushuntirilgach olinadigan rozilik"
+        },
+        {
+          "id": "p2",
+          "left": "algoritmik yanlılık",
+          "right": "nomutanosib ma’lumotlar tufayli modelning ayrim guruhlarga noxolis xulosa berishi"
+        },
+        {
+          "id": "p3",
+          "left": "hakemli dergi",
+          "right": "maqolalari mustaqil olimlar taqrizidan o‘tkazilib chop etiladigan ilmiy jurnal"
+        },
+        {
+          "id": "p4",
+          "left": "hesap verebilirlik",
+          "right": "tizim qarorlari va xatolari uchun aniq javobgarlik hamda hisobdorlik tamoyili"
+        }
+      ],
+      "explanation": "aydınlatılmış onam = xabardor rozilik, algoritmik yanlılık = algoritmik noxolislik, hakemli dergi = taqrizli ilmiy jurnal, hesap verebilirlik = hisobdorlik tamoyili.",
+      "explanationRu": "aydınlatılmış onam — информированное согласие, algoritmik yanlılık — алгоритмическая предвзятость, hakemli dergi — рецензируемый журнал, hesap verebilirlik — подотчётность."
+    },
+    {
+      "id": "q_tr_b2_18_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "«Buluş», «kuram», «mahremiyet» va «intihal» so‘zlari qaysi gapda o‘zining haqiqiy turkcha ilmiy ma’nosida TO‘G‘RI qo‘llangan?",
+      "textRu": "В каком предложении слова «buluş», «kuram», «mahremiyet» и «intihal» употреблены в их точных турецких научных значениях?",
+      "options": [
+        "Akşam saat yedide arkadaşlarımla buluş yaptım, sonra yeni bir devlet kuramında işe başladım.",
+        "Biyoteknoloji laboratuvarındaki yeni buluş yalnızca kuram düzeyinde kalmadı; mahremiyet ilkeleri gözetilerek ve intihal şüphesi taşımadan hakemli dergide yayımlandı.",
+        "Öğrenciler sınav salonunda büyük bir mahremiyet yaptılar, ardından profesörün intihalini alkışladılar.",
+        "Havaalanında konuklarımızı gözetimle uğurladık ve onların kuramına patent verdik."
+      ],
+      "correctIndex": 1,
+      "explanation": "«buluş» = ixtiro, «kuram» = nazariya, «mahremiyet» = shaxsiy ma’lumotlar maxfiyligi, «intihal» = plagiat — ikkinchi gapda to‘rttala so‘z ham aniq ilmiy ma’nosida ishlatilgan.",
+      "explanationRu": "Во втором варианте все четыре термина употреблены точно: «buluş» (изобретение), «kuram» (теория), «mahremiyet» (приватность), «intihal» (плагиат).",
+      "explanations": [
+        "Uchrashuv «buluş» emas, «buluşma»; davlat muassasasi esa «kuram» emas, «kurum» deyiladi.",
+        "To‘g‘ri! To‘rttala ilmiy atama ham haqiqiy turkcha ma’nosida va tabiiy akademik uslubda qo‘llangan.",
+        "«mahremiyet yapmak» va «intihalini alkışlamak» (plagiatni olqishlash) ma’no jihatidan butunlay xato.",
+        "«gözetim» — kuzatish/jo‘natish emas, nazorat va kuzatuv; nazariya («kuram») ga emas, texnik ixtiro («buluş») ga patent beriladi."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_b2_18_reinf",
+    "skillDomain": "vocab",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Biometrik ma’lumotlar xavfsizligi ta’minlanmagan va mustaqil etika qo‘mitasi tasdig‘i olinmagan taqdirda, sun’iy intellekt prototipi qanchalik kengaytiriluvchan bo‘lmasin, klinik sinovga ruxsat berilmaydi» gapining eng aniq turkcha ifodasi qaysi?",
+    "textRu": "Закрепление: выберите самый точный турецкий перевод фразы «Если безопасность биометрических данных не обеспечена и не получено одобрение независимого этического комитета, каким бы масштабируемым ни был прототип ИИ, разрешение на клиническое испытание не выдаётся»:",
+    "options": [
+      "Biyometrik veri güvenliği sağlanmadığı ve bağımsız etik kurul onayı alınmadığı takdirde, yapay zekâ prototipi ne kadar ölçeklenebilir olursa olsun klinik deneye izin verilmez.",
+      "Biyometrik veri güvenlik sağlandığı için etik kurul iptal edilir; oysaki prototip ölçeklenebilir olmadığı takdirde patent alınır.",
+      "Biyometrik veri güvenliği korunduğu takdirde intihal ve algoritmik yanlılık artar, dolayısıyla klinik deney durdurulur.",
+      "Her ne kadar biyometrik veri güvenliği sağlanmasa da yapay zekâ prototipi büyük dil modeli olduğu için klinik deneye derhâl geçilir."
+    ],
+    "correctIndex": 0,
+    "explanation": "«Biyometrik veri güvenliği sağlanmadığı ve bağımsız etik kurul onayı alınmadığı takdirde», «ne kadar ölçeklenebilir olursa olsun» va shaxssiz majhul «klinik deneye izin verilmez» o‘zbekcha gap mazmuniga 100% mos.",
+    "explanationRu": "Конструкция «-madığı takdirde», уступительный оборот «ne kadar ölçeklenebilir olursa olsun» и пассив «izin verilmez» полностью и точно передают смысл.",
+    "explanations": [
+      "To‘g‘ri! Barcha atamalar, shart konstruksiyasi va shaxssiz majhul mukammal qo‘llangan.",
+      "«veri güvenlik» da egalik tushib qolgan va mazmun butunlay teskari.",
+      "Ma’lumotlar xavfsizligi himoyalansa plagiat va noxolislik ortadi deyish mantiqan xato.",
+      "Xavfsizlik ta’minlanmasa ham klinik sinovga o‘tiladi deyish berilgan gapga mutlaqo zid."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "buluş",
+      "turkishMeaningUz": "ixtiro, kashfiyot (ilmiy-texnik yangilik)",
+      "turkishMeaningRu": "изобретение, научное открытие",
+      "uzbekLookalike": "bo‘lish / uchrashuv",
+      "uzbekMeaning": "uchrashish (TR: buluşma) yoki taqsimlash (TR: bölme)",
+      "exampleTr": "Genç bilim insanlarının son buluşu, uluslararası patent ofisi tarafından tescil edildi."
+    },
+    {
+      "turkish": "kuram",
+      "turkishMeaningUz": "nazariya, ilmiy teoriya",
+      "turkishMeaningRu": "научная теория, концепция",
+      "uzbekLookalike": "quram / muassasa (kurum)",
+      "uzbekMeaning": "tuzilma, yig‘ma yoki muassasa (TR: kurum)",
+      "exampleTr": "Bu deneysel kuram, yüzlerce ampirik gözlemle desteklenerek hakemli dergide yayımlandı."
+    },
+    {
+      "turkish": "mahremiyet",
+      "turkishMeaningUz": "shaxsiy daxlsizlik, raqamli va tibbiy ma’lumotlar maxfiyligi (privacy)",
+      "turkishMeaningRu": "приватность, конфиденциальность личных и медицинских данных",
+      "uzbekLookalike": "mahram / mahramiyat",
+      "uzbekMeaning": "asosan oilaviy-qarindoshlik yaqinligi; raqamli maxfiylik ma’nosida kam qo‘llanadi",
+      "exampleTr": "Yüz tanıma ve biyometrik veri sistemlerinde hasta mahremiyeti en üst düzeyde korunmalıdır."
+    }
+  ],
+  "coversAuditGaps": [
+    "Artificial intelligence, machine learning, and data science terminology (algoritma, makine öğrenmesi, derin öğrenme, yapay sinir ağı, büyük dil modeli, üretken yapay zekâ, özerk sistem, veri seti, algoritmik yanlılık, ölçeklenebilir)",
+    "Biotechnology, clinical research ethics, and academic integrity lexicon (biyoetik, etik kurul, gen düzenleme, kök hücre, klinik deney, aydınlatılmış onam, hasta hakları, hakemli dergi, akademik dürüstlük, intihal, patent, telif hakkı)",
+    "Turkish scientific compound noun phrases (belirtisiz isim tamlaması + accusative case) and formal risk/compliance clauses (-dığı takdirde, -ması hâlinde, double causatives, impersonal passive)"
+  ],
+  "culturalNoteUz": "Turkiyada akademik muhitda so‘nggi yillarda «bilim adamı» o‘rniga gender-neytral «bilim insanı» atamasi asosiy standartga aylangan. Shuningdek, TÜBİTAK (Turkiya Ilmiy va Texnologik Tadqiqotlar Kengashi) hamda universitetlarning «Etik Kurul» lari klinik sinov va shaxsiy ma’lumotlar (KVKK — Kişisel Verileri Koruma Kanunu) ustidan qat’iy nazorat olib boradi; hatto magistrlik dissertatsiyasi so‘rovnomasi uchun ham avval Etik Kurul ruxsati va ishtirokchidan «aydınlatılmış onam» olinadi.",
+  "culturalNoteRu": "В современной турецкой академической среде гендерно-нейтральный термин «bilim insanı» полностью вытеснил устаревающее «bilim adamı». Совет по научным и технологическим исследованиям Турции (TÜBİTAK) и университетские этические комитеты («Etik Kurul») строго следят за соблюдением закона о защите персональных данных (KVKK) и требуют обязательного информированного согласия («aydınlatılmış onam») даже для магистерских опросов.",
+  "reviewStatus": "published"
+}

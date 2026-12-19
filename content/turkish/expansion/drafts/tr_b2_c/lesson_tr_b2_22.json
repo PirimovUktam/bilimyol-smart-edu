@@ -1,0 +1,1262 @@
+{
+  "id": "lesson_tr_b2_22",
+  "skillId": "skill_tr_grammar",
+  "skillDomain": "grammar",
+  "cefrLevel": "B2",
+  "estimatedMinutes": 28,
+  "episodeTitle": "22-qism · Universitet seminari: B2 darajasidagi sintaktik kalkalarni bartaraf etish",
+  "title": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+  "titleRu": "Устранение синтаксических калек узбекоязычных учащихся на уровне B2",
+  "summary": "O‘zbek tilidan so‘zma-so‘z tarjima («bire bir çeviri») natijasida yuzaga keladigan ko‘makchi fe’l kalkalarini tuzatish (karar almak, tedbir almak, soru/eleştiri yöneltmek, etki yaratmak, sonuca varmak, katkı sunmak, hizmet/destek vermek, deneyim kazanmak, başarı elde etmek, olanak sağlamak, ev sahipliği yapmak, -da bulunmak turkumi), B2 kelishik boshqaruvi tuzoqlari (-a maruz/sadık/kayıtsız kalmak, -dan mahrum/yoksun kalmak, -la başa çıkmak, -dan haberdar olmak / yararlanmak, -ın farkında olmak) hamda «anlatım bozukluğu» turlari (özne-yüklem uyumu, tümleç eksikliği, çatı uyuşmazlığı).",
+  "summaryRu": "Исправление глагольных калек дословного перевода с узбекского («bire bir çeviri»: karar almak, tedbir almak, soru/eleştiri yöneltmek, etki yaratmak, sonuca varmak, katkı sunmak, hizmet/destek vermek, deneyim kazanmak, başarı elde etmek, olanak sağlamak, конструкции на -da bulunmak), падежное управление уровня B2 (-a maruz/sadık/kayıtsız kalmak, -dan mahrum/yoksun kalmak / yararlanmak / haberdar olmak, -la başa çıkmak, -ın farkında olmak) и разбор синтаксических ошибок («anlatım bozukluğu»: özne-yüklem uyumu, tümleç eksikliği, çatı uyuşmazlığı).",
+  "canDoUz": "O‘zbekcha sintaktik kalkalarni («karar kabul etmek», «soru vermek», «tedbir görmek») tabiiy B2 turkcha kollokatsiyalar bilan almashtira olaman, murakkab fe’llarning aniq kelishik boshqaruvini qo‘llay olaman hamda o‘z matnlarimdagi «özne-yüklem uyumu», «tümleç eksikliği» va «çatı uyuşmazlığı» xatolarini mustaqil aniqlab tuzata olaman.",
+  "canDoRu": "Могу заменять узбекские синтаксические кальки естественными турецкими коллокациями уровня B2, соблюдать точное падежное управление сложных глаголов и самостоятельно выявлять и исправлять в текстах ошибки согласования подлежащего и сказуемого, пропуска дополнения и несогласованности залогов.",
+  "sceneVisualId": "scene_university_lecture",
+  "sceneVisualAltUz": "Universitet seminar xonasida professor va ikki nafar magistrant doskadagi B2 esse korpusi statistikasi va sintaktik kalka namunalarini tahlil qilmoqda.",
+  "sceneVisualAltRu": "В университетской семинарской аудитории профессор и двое магистрантов разбирают статистику корпуса эссе уровня B2 и примеры синтаксических калек на экране.",
+  "hookUz": "O‘zbek va turk tillari qardosh bo‘lgani uchun A1–B1 bosqichida bu yaqinlik katta ustunlik beradi; biroq B2 darajasida aynan shu yaqinlik ko‘rinmas tuzoqqa aylanadi! «Karar kabul etmek», «soru vermek», «tedbir görmek» yoki ergash gapda aniq, bosh gapda majhul nisbatni aralashtirish matnni birdaniga sun’iy qilib qo‘yadi. Bugun universitet seminarida Prof. Dr. Nilüfer, Burak va Melis bilan 240 ta esse tahlili asosida B2 sintaktik kalkalarini ildizi bilan bartaraf etamiz!",
+  "hookRu": "Родство узбекского и турецкого языков на уровнях A1–B1 даёт огромное преимущество, но на уровне B2 именно это сходство превращается в скрытую ловушку! Кальки вроде «karar kabul etmek», «soru vermek», «tedbir görmek» и смешение залогов сразу выдают дословный перевод. Сегодня на университетском семинаре с проф. Нилюфер, Бураком и Мелис разберём корпус из 240 эссе и научимся устранять синтаксические кальки B2!",
+  "dialogueAudioId": "audio_tr_b2_22",
+  "dialogueLines": [
+    {
+      "speaker": "Nilüfer",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Günaydın, arkadaşlar; bugünkü akademik yazım seminerinde Özbekçeden Türkçeye geçen B2 düzeyi söz dizimi kalkalarını masaya yatırıyoruz. Burak, geçen dönem topladığımız iki yüz kırk B2 kompozisyonunun hata dağılımını uzmanlara incelettirdik; özet verileri bizimle paylaşır mısın?",
+      "uz": "Xayrli tong, do‘stlar, bugungi akademik yozuv seminarida o‘zbek tilidan turk tiliga o‘tib qoladigan B2 darajasidagi sintaktik kalkalarni tahlil qilamiz. Burak, o‘tgan semestr to‘plagan ikki yuz qirqta B2 inshosining xato taqsimotini mutaxassislarga tekshirtirdik; umumiy ma’lumotlarni biz bilan ulashasanmi?",
+      "ru": "Доброе утро, коллеги! На сегодняшнем семинаре по академическому письму мы разбираем синтаксические кальки уровня B2, проникающие из узбекского в турецкий. Бурак, мы отдали экспертам на проверку распределение ошибок в двухстах сорока сочинениях уровня B2 за прошлый семестр — поделишься сводными данными?"
+    },
+    {
+      "speaker": "Burak",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Memnuniyetle, hocam. İstatistikler oldukça çarpıcı: incelenen metinlerdeki hataların yüzde kırk biri bire bir çeviri kaynaklı yardımcı fiil kalkalarından oluşuyor. Yüzde yirmi sekizi hâl eki yönetiminde, yüzde on dokuzu ise çatı uyuşmazlığı ve tümleç eksikliği gibi doğrudan anlatım bozukluklarında yoğunlaşmış durumda.",
+      "uz": "Bajonidil, ustoz. Statistika ancha ta’sirli: tahlil qilingan matnlardagi xatolarning qirq bir foizi so‘zma-so‘z tarjimadan kelib chiqqan ko‘makchi fe’l kalkalaridan iborat. Yigirma sakkiz foizi kelishik boshqaruvida, o‘n to‘qqiz foizi esa fe’l nisbatlari nomuvofiqligi va to‘ldiruvchi yetishmasligi kabi bevosita uslubiy-sintaktik buzilishlarda jamlangan.",
+      "ru": "С удовольствием, профессор. Статистика весьма показательная: сорок один процент ошибок в проверенных текстах составляют глагольные кальки из-за дословного перевода. Двадцать восемь процентов приходится на падежное управление, а девятнадцать процентов — непосредственно на синтаксические нарушения вроде несогласованности залогов и пропуска дополнения."
+    },
+    {
+      "speaker": "Melis",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Her ne kadar iki dil ortak bir söz varlığına sahip olsa da eylem eşdizimlilikleri tamamen farklı işliyor. Örneğin öğrenciler sıkça «karar kabul etmek», «soru vermek», «tedbir görmek» ya da «sonuca gelmek» yazıyor; oysaki doğal Türkçede «karar almak», «soru yöneltmek», «tedbir almak» ve «sonuca varmak» kullanılır.",
+      "uz": "Har ikki til umumiy so‘z boyligiga ega bo‘lsa-da, fe’l birikmalari butunlay boshqacha ishlaydi. Masalan, talabalar ko‘pincha «karar kabul etmek», «soru vermek», «tedbir görmek» yoki «sonuca gelmek» deb yozishadi; vaholanki, tabiiy turk tilida «karar almak», «soru yöneltmek», «tedbir almak» va «sonuca varmak» qo‘llanadi.",
+      "ru": "Хотя два языка и обладают общим лексическим фондом, глагольная сочетаемость работает совершенно иначе. Например, студенты часто пишут «karar kabul etmek», «soru vermek», «tedbir görmek» или «sonuca gelmek», тогда как в естественном турецком употребляются «karar almak», «soru yöneltmek», «tedbir almak» и «sonuca varmak»."
+    },
+    {
+      "speaker": "Nilüfer",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok doğru bir tespit, Melis. Aynı kalka eğilimi kurumsal ifadelerde de karşımıza çıkıyor: «hizmet göstermek» yerine «hizmet vermek», «destek göstermek» yerine «destek vermek», «etki göstermek» yerine «etki yaratmak», «hisse eklemek» yerine ise «katkı sunmak» demeliyiz. Ayrıca resmî yazışmalarda «talepte, açıklamada, uyarıda, teklifte ve başvuruda bulunmak» kalıbı metne gerçek bir B2 ağırlığı kazandırır.",
+      "uz": "Juda to‘g‘ri kuzatish, Melis. Xuddi shu kalka moyilligi rasmiy ifodalarda ham uchraydi: «hizmet göstermek» o‘rniga «hizmet vermek», «destek göstermek» o‘rniga «destek vermek», «etki göstermek» o‘rniga «etki yaratmak», «hisse eklemek» o‘rniga esa «katkı sunmak» deyishimiz kerak. Qolaversa, rasmiy yozishmalarda «talepte, açıklamada, uyarıda, teklifte ve başvuruda bulunmak» qolipi matnga haqiqiy B2 salmog‘ini beradi.",
+      "ru": "Очень точное наблюдение, Мелис. Та же тенденция к калькированию встречается в официальных выражениях: вместо «hizmet göstermek» нужно говорить «hizmet vermek», вместо «destek göstermek» — «destek vermek», вместо «etki göstermek» — «etki yaratmak», а вместо «hisse eklemek» — «katkı sunmak». К тому же в деловом стиле модели на «-da bulunmak» (talepte, açıklamada, uyarıda, teklifte, başvuruda bulunmak) придают тексту подлинный вес уровня B2."
+    },
+    {
+      "speaker": "Burak",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Hâl eki yönetiminde ise üçlü bir gruplama yapıldığında öğrenciler çok daha hızlı kavrıyor. «-a» yönelme isteyen «maruz kalmak, sadık kalmak, kayıtsız kalmak, önem vermek, değer vermek, kulak vermek, tepki göstermek, sahip çıkmak» ile «-dan» ayrılma isteyen «mahrum kalmak, yoksun kalmak, haberdar olmak, yararlanmak» sürekli karıştırılıyor.",
+      "uz": "Kelishik boshqaruvida esa uchlik guruhlash qilinganda talabalar ancha tez ilg‘ab oladi. «-a» jo‘nalish kelishigini talab qiluvchi «maruz kalmak, sadık kalmak, kayıtsız kalmak, önem vermek, değer vermek, kulak vermek, tepki göstermek, sahip çıkmak» bilan «-dan» chiqish kelishigini talab qiluvchi «mahrum kalmak, yoksun kalmak, haberdar olmak, yararlanmak» doim adashtirib yuboriladi.",
+      "ru": "А в падежном управлении студенты усваивают материал гораздо быстрее, если сгруппировать глаголы. Глаголы с дательным падежом «-a» («maruz/sadık/kayıtsız kalmak, önem/değer/kulak vermek, tepki göstermek, sahip çıkmak») постоянно путают с глаголами, требующими исходного падежа «-dan» («mahrum/yoksun kalmak, haberdar olmak, yararlanmak»)."
+    },
+    {
+      "speaker": "Melis",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Buna iki kritik örnek daha eklemek isterim: «zorluklarla başa çıkmak» her zaman «-la» ile kurulur; «sorunun farkında olmak» ise «-ın» tamlayan eki ister. Ne var ki Özbekçede bu anlam doğrudan belirtme ekiyle kurulduğu için öğrenciler «sorunu farkında olmak» gibi yapay cümleler üretiyor.",
+      "uz": "Bunga yana ikkita muhim misol qo‘shmoqchiman: «zorluklarla başa çıkmak» har doim «-la» bilan tuziladi; «sorunun farkında olmak» esa «-ın» qaratqich kelishigini talab qiladi. Biroq o‘zbek tilida «muammoni anglamoq» tushum kelishigi bilan tuzilgani uchun talabalar «sorunu farkında olmak» kabi sun’iy gaplar hosil qilib qo‘yishadi.",
+      "ru": "Добавлю ещё два критически важных примера: «zorluklarla başa çıkmak» всегда строится с «-la», а «sorunun farkında olmak» требует родительного падежа «-ın». Однако из-за того, что в узбекском «muammoni anglamoq» оформляется винительным падежом, учащиеся нередко строят искусственную фразу «sorunu farkında olmak»."
+    },
+    {
+      "speaker": "Nilüfer",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Şimdi üçüncü gruba, yani cümle içi anlatım bozukluklarına geçelim. İlk olarak özne-yüklem uyumuna bakalım: Türkçede insan dışındaki çoğul özneler, örneğin «raporlar» ya da «veriler», yüklemi genellikle tekil ister; «Veriler açıklandılar» yerine «Veriler açıklandı» denir.",
+      "uz": "Endi uchinchi guruhga, ya’ni gap ichidagi uslubiy-sintaktik buzilishlarga o‘taylik. Avvalo ega-kesim moslashuviga qaraylik: turk tilida insondan boshqa ko‘plikdagi egalar, masalan «raporlar» yoki «veriler», kesimni odatda birlikda talab qiladi; «Veriler açıklandılar» o‘rniga «Veriler açıklandı» deyiladi.",
+      "ru": "Теперь перейдём к третьей группе — внутрифразовым синтаксическим ошибкам. Сначала рассмотрим согласование подлежащего и сказуемого: в турецком неодушевлённые подлежащие во множественном числе, например «raporlar» или «veriler», обычно требуют сказуемого в единственном числе: не «Veriler açıklandılar», а «Veriler açıklandı»."
+    },
+    {
+      "speaker": "Burak",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "İkinci sık hata ise tümleç eksikliği. Mesela bir öğrenci «Genç araştırmacılara fırsat tanıyor ve destekliyor» yazmış; oysaki «fırsat tanımak» yönelme (-a), «desteklemek» ise belirtme (-ı) eki ister. Doğrusu «Genç araştırmacılara fırsat tanıyor ve onları destekliyor» şeklinde kurulmalıdır.",
+      "uz": "Ikkinchi ko‘p uchraydigan xato esa to‘ldiruvchi yetishmasligidir. Masalan, bir talaba «Genç araştırmacılara fırsat tanıyor ve destekliyor» deb yozgan; vaholanki, «fırsat tanımak» jo‘nalish (-a), «desteklemek» esa tushum (-ı) kelishigini talab qiladi. To‘g‘risi «Genç araştırmacılara fırsat tanıyor ve onları destekliyor» tarzida tuzilishi kerak.",
+      "ru": "Вторая частая ошибка — пропуск дополнения. Например, студент написал «Genç araştırmacılara fırsat tanıyor ve destekliyor», тогда как «fırsat tanımak» требует дательного падежа (-a), а «desteklemek» — винительного (-ı). Верно будет: «Genç araştırmacılara fırsat tanıyor ve onları destekliyor»."
+    },
+    {
+      "speaker": "Melis",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Üçüncüsü olan çatı uyuşmazlığı da özellikle resmî raporlarda göze çarpıyor. «Bütün belgeler incelendikten sonra yeni bir girişimde bulundular» cümlesinde yan cümle edilgen, temel yüklem ise etken kurulmuş. Ya iki tarafı da edilgen yapıp «girişimde bulunuldu» demeli ya da ikisini de etken kurup «belgeleri inceledikten sonra girişimde bulundular» şeklinde düzeltmeliyiz.",
+      "uz": "Uchinchisi bo‘lgan nisbatlar nomuvofiqligi ham ayniqsa rasmiy hisobotlarda ko‘zga tashlanadi. «Bütün belgeler incelendikten sonra yeni bir girişimde bulundular» gapida ergash gap majhul, bosh kesim esa aniq nisbatda tuzilgan. Yoki har ikki qismni majhul qilib «girişimde bulunuldu» deyish, yoki ikkalasini ham aniq nisbatda «belgeleri inceledikten sonra girişimde bulundular» tarzida tuzatish kerak.",
+      "ru": "Третья ошибка — несогласованность залогов — особенно заметна в официальных отчётах. В предложении «Bütün belgeler incelendikten sonra yeni bir girişimde bulundular» придаточная часть стоит в страдательном залоге, а главное сказуемое — в действительном. Нужно либо сделать обе части пассивными («girişimde bulunuldu»), либо обе активными («belgeleri inceledikten sonra girişimde bulundular»)."
+    },
+    {
+      "speaker": "Nilüfer",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Peki altı haftalık hedefe yönelik düzeltme atölyesinden sonra sonuçlar nasıl değişti? Öğrencilere kendi taslaklarını sesli okutturup eşdizimlilik kontrol listesiyle yeniden yazdırtmamız ölçülebilir bir fark yarattı mı?",
+      "uz": "Xo‘sh, olti haftalik maqsadli tahrir ustaxonasidan so‘ng natijalar qanday o‘zgardi? Talabalarga o‘z qoralamalarini ovoz chiqarib o‘qitib, kollokatsiyalar tekshiruv ro‘yxati bilan qayta yozdirishimiz sezilarli farq yaratdimi?",
+      "ru": "А как изменились результаты после шестинедельного целевого практикума по редактированию? Дало ли измеримый эффект то, что мы заставили студентов прочитать черновики вслух и переписать их по чек-листу коллокаций?"
+    },
+    {
+      "speaker": "Burak",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Kesinlikle, hocam! Altı haftanın sonunda bire bir çeviri kaynaklı hata oranı yüzde altmış yedi geriledi. Buna karşılık yalnızca kuralları ezberleyip pratik yapmayan kontrol grubunda düşüş yüzde on dokuzda kaldı. Demek ki aktif düzenleme alışkanlığı kazanıldığı takdirde B2 yazımında çok hızlı başarı elde ediliyor.",
+      "uz": "Albatta, ustoz! Olti hafta yakunida so‘zma-so‘z tarjimadan kelib chiqadigan xatolar ulushi oltmish yetti foizga kamaydi. Bunga javoban faqat qoidalarni yodlab amaliyot qilmagan nazorat guruhida pasayish o‘n to‘qqiz foizda qoldi. Demak, faol tahrir ko‘nikmasi shakllantirilgan taqdirda B2 yozuvida juda tez muvaffaqiyatga erishiladi.",
+      "ru": "Безусловно, профессор! По итогам шести недель доля ошибок из-за дословного перевода снизилась на шестьдесят семь процентов. Напротив, в контрольной группе, которая лишь заучивала правила без практики, снижение составило всего девятнадцать процентов. Значит, при формировании привычки активного редактирования успех в письме B2 приходит очень быстро."
+    },
+    {
+      "speaker": "Nilüfer",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Harika bir sonuç. O hâlde üniversitemizin ev sahipliği yapacağı sonbahar çalıştayında bu bulgulara geniş yer verelim ve uluslararası öğrencilerin ücretsiz yararlanabileceği çevrim içi bir kalka temizleme rehberi hazırlayıp yayımlayalım.",
+      "uz": "Ajoyib natija. Unday bo‘lsa, universitetimiz mezbonlik qiladigan kuzgi ilmiy seminarda bu xulosalarga keng o‘rin ajrataylik va xorijiy talabalar bepul foydalanishi mumkin bo‘lgan onlayn kalka tozalash qo‘llanmasini tayyorlab nashr qilaylik.",
+      "ru": "Прекрасный результат. Тогда уделим этим выводам широкое место на осеннем воркшопе, который примет наш университет, и опубликуем бесплатное онлайн-пособие по устранению калек для иностранных студентов."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_b2_22_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Universitet seminaridagi 240 ta B2 esse tahliliga ko‘ra xatolarning asosiy qismi nimada jamlangan va 6 haftalik tahrir ustaxonasidan so‘ng qanday natija qayd etildi?",
+    "textRu": "Согласно анализу 240 эссе уровня B2 на семинаре, в чём сосредоточена главная доля ошибок и каков итог шестинедельного практикума?",
+    "options": [
+      "Xatolarning 41% i so‘zma-so‘z tarjima ko‘makchi fe’l kalkalarida, 28% i kelishik boshqaruvida, 19% i «çatı uyuşmazlığı / tümleç eksikliği» da; faol tahrir ustaxonasida xatolar 67% ga (nazorat guruhida esa atigi 19% ga) kamaydi",
+      "Xatolarning 67% i imlo belgilarida bo‘lib, faqat qoida yodlagan nazorat guruhi 41% yaxshiroq natija ko‘rsatdi",
+      "Kelishik boshqaruvi xatolari umuman uchramagan, faqat «özne-yüklem uyumu» 67% ni tashkil etgan",
+      "Olti haftalik ustaxona sezilarli natija bermagan va onlayn qo‘llanma g‘oyasi bekor qilingan"
+    ],
+    "correctIndex": 0,
+    "explanation": "Burak 41% ko‘makchi fe’l kalkalari, 28% kelishik boshqaruvi, 19% «çatı uyuşmazlığı / tümleç eksikliği» ekanini, 6 haftalik faol tahrir guruhida xatolar 67% ga, nazorat guruhida esa atigi 19% ga tushganini ma’lum qiladi.",
+    "explanationRu": "Бурак приводит точное распределение: 41% — глагольные кальки, 28% — падежное управление, 19% — несогласованность залогов и пропуск дополнения; после практикума число ошибок упало на 67% против 19% в контрольной группе.",
+    "explanations": [
+      "To‘g‘ri! Barcha foiz ko‘rsatkichlari (41%, 28%, 19%, 67% vs 19%) seminardagi dialogga to‘liq mos.",
+      "67% — imlo xatosi emas, faol tahrir guruhidagi xatolar kamayishi; nazorat guruhida pasayish atigi 19% bo‘lgan.",
+      "Kelishik boshqaruvi xatolari 28% ni tashkil etgani aniq aytilgan.",
+      "Aksincha, ustaxona 67% samaradorlik bergan va Prof. Nilüfer onlayn qo‘llanma nashr etishni taklif qilgan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "B2 Kalka klinikasi · 1-qadam",
+      "badgeRu": "Клиника калек B2 · Шаг 1",
+      "title": "Nima uchun «bire bir çeviri» B2 matnini buzadi?",
+      "titleRu": "Почему дословный перевод («bire bir çeviri») портит текст B2?",
+      "turkishText": "karar almak (❌ karar kabul etmek)  |  soru yöneltmek (❌ soru vermek)  |  tedbir almak (❌ tedbir görmek)  |  sonuca varmak (❌ sonuca gelmek)",
+      "pronunciation": "«etki yaratmak · deneyim kazanmak · başarı elde etmek · çare bulmak»",
+      "uzExplanation": "O‘zbek va turk tillarida otlar o‘xshash bo‘lsa-da («karar / qaror», «tedbir / tadbir», «sonuç / natija», «soru / savol»), ular bilan birikadigan fe’l turlicha! B2 darajasida «karar almak», «tedbir almak», «soru/eleştiri yöneltmek», «sonuca varmak», «etki yaratmak», «deneyim kazanmak», «başarı elde etmek», «olanak sağlamak» juftliklarini tayyor blok sifatida qo‘llash matnni darhol professional darajaga ko‘taradi.",
+      "ruExplanation": "Даже при совпадении корней существительных глагольный компонент в турецком иной: «karar almak», «tedbir almak», «soru/eleştiri yöneltmek», «sonuca varmak», «etki yaratmak», «deneyim kazanmak», «başarı elde etmek», «olanak sağlamak» нужно усваивать цельными блоками."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Rasmiy fe’l oilasi · -da bulunmak",
+      "badgeRu": "Официальные модели · -da bulunmak",
+      "title": "«-da bulunmak» va rasmiy harakat kollokatsiyalari",
+      "titleRu": "Конструкция «-da bulunmak» и официальные глагольные пары",
+      "turkishText": "talepte / açıklamada / uyarıda / teklifte / girişimde / tahminde / başvuruda bulunmak  |  katkı sunmak · hizmet/destek vermek · görev almak · rol üstlenmek · yer almak / yer vermek · hak kazanmak · ev sahipliği yapmak",
+      "pronunciation": "[ta-lep-TE bu-lun-mak · a-çık-la-ma-DA bu-lun-mak · u-ya-rı-DA bu-lun-mak]",
+      "uzExplanation": "O‘zbek tilidagi «talab qo‘ymoq / bayonot bermoq / ogohlantirmoq / taklif kiritmoq / ariza topshirmoq» ifodalari turkcha rasmiy va akademik uslubda «-da/-de/-ta/-te bulunmak» qolipi bilan tuziladi (jarangsiz undoshdan keyin «-ta/-te»: talepte, teklifte!). Shuningdek, «katkı sunmak», «hizmet/destek vermek», «rol üstlenmek», «yer almak / yer vermek», «ev sahipliği yapmak» keng qo‘llanadi.",
+      "ruExplanation": "Узбекские деловые выражения с глаголами «қўймоқ / бермоқ» в турецком официальном стиле передаются через «-da/-de/-ta/-te bulunmak» (после глухих — «-ta/-te»: talepte, teklifte). Наряду с ними обязательны «katkı sunmak», «hizmet/destek vermek», «rol üstlenmek», «yer almak / yer vermek», «ev sahipliği yapmak»."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Kelishik boshqaruvi xaritasi · B2",
+      "badgeRu": "Карта падежного управления · B2",
+      "title": "To‘rt ustunli kelishik boshqaruvi: -a / -dan / -la / -ın",
+      "titleRu": "Четыре группы падежного управления: -a / -dan / -la / -ın",
+      "turkishText": "[-a]: maruz / sadık / kayıtsız kalmak · önem / değer / kulak vermek · tepki göstermek · fırsat tanımak · sahip çıkmak  |  [-dan]: mahrum / yoksun kalmak · haberdar olmak · yararlanmak  |  [-la]: başa çıkmak  |  [-ın]: farkında olmak",
+      "pronunciation": "«risklere maruz kalmak · haklardan mahrum kalmak · sorunlarla başa çıkmak · farkların farkında olmak»",
+      "uzExplanation": "B2 insholaridagi xatolarning 28 foizi aynan kelishik boshqaruvidan kelib chiqadi! O‘zbek tilida «qiyinchilikni yengmoq» (-ni) yoki «farqni bilmoq» (-ni) deyilsa, turkchada «zorluklarla başa çıkmak» (-la), «farkların farkında olmak» (-ın), «verilerden yararlanmak» (-dan), «eleştiriye maruz kalmak» (-a) va «mirasa sahip çıkmak» (-a) qat’iy talab etiladi.",
+      "ruExplanation": "28% ошибок в эссе B2 вызваны падежным управлением! В турецком строго закреплены: «-a maruz / sadık / kayıtsız kalmak», «-a sahip çıkmak», «-dan mahrum / yoksun kalmak / yararlanmak / haberdar olmak», «-la başa çıkmak» и «-ın farkında olmak»."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Anlatım bozukluğu · 3 ustun",
+      "badgeRu": "Синтаксические ошибки · 3 опоры",
+      "title": "Özne-yüklem uyumu · Tümleç eksikliği · Çatı uyuşmazlığı",
+      "titleRu": "Согласование, пропуск дополнения и несогласованность залогов",
+      "turkishText": "1) Veriler açıklandı (❌ açıklandılar)  |  2) Gençlere fırsat tanıyor ve onları destekliyor (❌ ... ve destekliyor)  |  3) Belgeler incelendikten sonra karar alındı (❌ karar aldılar)",
+      "pronunciation": "Har bir murakkab gapni topshirishdan oldin shu 3 mezon bo‘yicha tekshiring!",
+      "uzExplanation": "1) «Özne-yüklem uyumu»: insondan boshqa ko‘plik ega («veriler, raporlar, sorunlar») odatda birlik kesim oladi. 2) «Tümleç eksikliği»: ikki fe’l turli kelishik talab qilsa («gençlere fırsat tanımak» -a vs «onları desteklemek» -ı), ikkinchi to‘ldiruvchi («onları») albatta yoziladi! 3) «Çatı uyuşmazlığı»: ergash gapdagi sifatdosh/ravishdosh va bosh kesim nisbatda (aniq–aniq yoki majhul–majhul) mos bo‘lishi shart.",
+      "ruExplanation": "1) «Özne-yüklem uyumu»: при неодушевлённом подлежащем во мн. ч. сказуемое ставится в ед. ч. 2) «Tümleç eksikliği»: если два глагола требуют разных падежей (-a и -ı), второе дополнение («onları») нельзя опускать. 3) «Çatı uyuşmazlığı»: залоги придаточной части и главного сказуемого должны совпадать (актив + актив или пассив + пассив)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Tezkor kalka jadvali",
+      "badgeRu": "Узбекский ↔ Турецкий · Таблица исправления калек",
+      "title": "Eng ko‘p uchraydigan 6 ta B2 o‘zbekcha kalka va ularning aniq tuzatilishi",
+      "titleRu": "6 самых частых узбекских калек B2 и их точная замена",
+      "turkishText": "karar almak · tedbir almak · soru yöneltmek · etki yaratmak · deneyim kazanmak · bilgi edinmek",
+      "pronunciation": "Kalka so‘zma-so‘z tushunarli ko‘rinsa ham, TYS/B2 bahosini sezilarli pasaytiradi!",
+      "uzExplanation": "O‘zbekcha qolip → Tabiiy B2 turkcha: qaror qabul qilmoq (❌ karar kabul etmek) → «karar almak»; chora ko‘rmoq (❌ tedbir görmek) → «tedbir almak»; savol bermoq (❌ soru vermek) → «soru yöneltmek / sormak»; ta’sir ko‘rsatmoq (❌ etki göstermek) → «etki yaratmak / etmek»; tajriba to‘plamoq (❌ tecrübe toplamak) → «deneyim kazanmak»; xizmat ko‘rsatmoq (❌ hizmet göstermek) → «hizmet vermek».",
+      "ruExplanation": "Дословные узбекские модели (❌ karar kabul etmek, tedbir görmek, soru vermek, etki göstermek, tecrübe toplamak, hizmet göstermek) снижают оценку на B2/TYS. Заменяйте их на: karar almak, tedbir almak, soru yöneltmek, etki yaratmak, deneyim kazanmak, hizmet vermek.",
+      "wrongUzbekTransfer": "Kurul yeni karar kabul etti, tedbir gördü ve uzmanlara sorular verdi. (❌)",
+      "naturalTurkish": "Kurul yeni karar aldı, gerekli tedbirleri aldı ve uzmanlara sorular yöneltti."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Akademik tuzoqlar!",
+      "badgeRu": "Ложные друзья · Академическая речь!",
+      "title": "maruz ≠ ma’ruza!  teklif ≠ mehmonga taklif!  kayıtsız ≠ faqat qaydsiz!",
+      "titleRu": "maruz — подвергшийся (НЕ лекция!), teklif — предложение (НЕ приглашение!), kayıtsız — равнодушный!",
+      "turkishText": "eleştiriye maruz kalmak  |  teklifte bulunmak (davet ≠ teklif)  |  soruna kayıtsız kalmak",
+      "pronunciation": "[ma:-RUZ kal-mak = duchor bo‘lmoq · tek-LİF = taklif/loyiha · ka-yıt-SIZ = befarq]",
+      "uzExplanation": "1) O‘zbekcha «ma’ruza» (leksiya, ilmiy doklad) turkchada «ders / bildiri / sunum» deyiladi; turkcha «maruz» esa «duchor bo‘lgan» («-a maruz kalmak») ma’nosidadir! 2) O‘zbek tilida «to‘yga taklif qilmoq» = chaqirmoq, turkchada esa mehmonga chaqirish — «davet etmek», «teklifte bulunmak» esa rasmiy loyiha yoki shart taklif kiritishdir. 3) «-a kayıtsız kalmak» esa hujjatda qayd etilmaslik emas, balki «befarq, loqayd qolmoq» demakdir!",
+      "ruExplanation": "1) Узб. «ma’ruza» (лекция/доклад) — это «ders / bildiri / sunum», а тур. «maruz» означает «подвергшийся воздействию» («-a maruz kalmak»). 2) Приглашение на праздник — «davet», тогда как «teklifte bulunmak» — вносить деловое/проектное предложение. 3) «-a kayıtsız kalmak» означает «оставаться равнодушным» (а не просто «незарегистрированным»).",
+      "wrongUzbekTransfer": "Konferansta uzun bir maruz okudum ve herkesi akşam yemeğine teklifte bulundum. (❌)",
+      "naturalTurkish": "Konferansta bir bildiri sundum, haksız eleştirilere maruz kalmadım ve konukları akşam yemeğine davet ettim."
+    }
+  ],
+  "grammarLab": {
+    "title": "Nisbat uyg‘unligi tahlil zanjiri: uyuş → uyuşmaz → uyuşmazlık → uyuşmazlığı",
+    "titleRu": "Цепочка анализа согласования залогов: uyuş → uyuşmaz → uyuşmazlık → uyuşmazlığı",
+    "root": "uyuş",
+    "rootMeaningUz": "mos kelmoq, uyg‘unlashmoq",
+    "rootMeaningRu": "согласовываться, совпадать",
+    "harmonyType": "2-way + 4-way + yumuşama",
+    "chain": [
+      {
+        "suffix": "-maz",
+        "surfaceForm": "uyuşmaz",
+        "triggerVowel": "u (kalın) → -maz (keng zamon inkor/sifatdosh)",
+        "ruleNoteUz": "Qalin «u» unlisidan keyin bo‘lishsiz keng zamon sifatdoshi «-maz» qo‘shilib «mos kelmaydigan, ziddiyatli» ma’nosini beradi.",
+        "ruleNoteRu": "После твёрдой «u» отрицательное причастие «-maz» образует значение «несовместимый, несогласующийся».",
+        "meaningUz": "mos kelmaydigan, ziddiyatli",
+        "meaningRu": "несовместимый, несогласуемый"
+      },
+      {
+        "suffix": "-lık",
+        "surfaceForm": "uyuşmazlık",
+        "triggerVowel": "a (kalın, düz) → -lık (mavhum ot)",
+        "ruleNoteUz": "Mavhum ot yasovchi «-lık» qo‘shilib «nomuvofiqlik, kelishmovchilik» otini hosil qiladi.",
+        "ruleNoteRu": "Суффикс «-lık» образует отвлечённое существительное «несогласованность, расхождение».",
+        "meaningUz": "nomuvofiqlik, ziddiyat",
+        "meaningRu": "несогласованность, разногласие"
+      },
+      {
+        "suffix": "-ı (k→ğ)",
+        "surfaceForm": "uyuşmazlığı",
+        "triggerVowel": "ı (kalın, düz) + k→ğ yumshashi",
+        "ruleNoteUz": "3-shaxs egalik «-ı» qo‘shilganda oxirgi jarangsiz «k» yumshab «ğ» ga aylanadi va aniq izofa («çatı uyuşmazlığı») hosil bo‘ladi.",
+        "ruleNoteRu": "Перед аффиксом 3-го лица «-ı» конечная «k» озвончается в «ğ», образуя термин «çatı uyuşmazlığı».",
+        "meaningUz": "(fe’l nisbatlarining) nomuvofiqligi",
+        "meaningRu": "несогласованность (глагольных залогов)"
+      }
+    ],
+    "challengePromptUz": "«Çatı uyuşmazlığı» (nisbat nomuvofiqligi) va o‘zbekcha kalkadan to‘liq xoli bo‘lgan rasmiy gapni yakunlang:",
+    "challengePromptRu": "Завершите официальное предложение без несогласованности залогов («çatı uyuşmazlığı») и без узбекских калек:",
+    "challengeStem": "Bütün saha raporları dikkatle incelendikten sonra yeni bir ___.",
+    "challengeOptions": [
+      "karar alındı",
+      "karar aldılar",
+      "karar kabul edildi",
+      "sonuca geldiler"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "Ergash gap majhul nisbatda («incelendikten sonra») bo‘lgani uchun bosh kesim ham majhul nisbatda bo‘lishi va kalka o‘rniga «karar almak» → «karar alındı» ishlatilishi shart!",
+    "explanationRu": "Поскольку придаточная часть стоит в пассиве («incelendikten sonra»), главное сказуемое также должно быть в пассиве и с правильной коллокацией «karar almak» → «karar alındı»."
+  },
+  "speaking": {
+    "scenario": "Universitet tahrir seminarida o‘zbek talabalar insholaridagi kalkalarni va sintaktik xatolarni ilmiy asoslab tushuntirish",
+    "scenarioRu": "Научное разъяснение причин калек и синтаксических ошибок в эссе узбекоязычных студентов на университетском семинаре",
+    "targetPhrase": "İki dil arasındaki yapısal farkların farkında olduğumuz takdirde bire bir çeviri kaynaklı anlatım bozukluklarıyla kolayca başa çıkabilir ve akademik yazımda yüksek başarı elde edebiliriz.",
+    "pronunciationGuide": "[i-Kİ dil a-ra-sın-da-Kİ ya-pı-SAL fark-la-RIN far-kın-DA ol-du-u-muz tak-dir-DE bi-re BİR çe-vi-Rİ kay-nak-LI an-la-TIM bo-zuk-luk-la-rıy-la ko-LAY-ca ba-ŞA çı-ka-bi-Lİ-riz ve a-ka-de-MİK ya-zım-DA yük-SEK ba-şa-RI el-DE e-de-bi-Lİ-riz]",
+    "meaningUz": "Ikki til o‘rtasidagi tarkibiy farqlarni anglagan taqdirimizda so‘zma-so‘z tarjimadan kelib chiqadigan uslubiy-sintaktik xatolarni osonlik bilan yengib, akademik yozuvda yuqori muvaffaqiyatga erisha olamiz.",
+    "meaningRu": "Если мы осознаём структурные различия между двумя языками, мы легко справимся с речевыми ошибками дословного перевода и добьёмся высокого успеха в академическом письме.",
+    "roleplayPromptTr": "Özbekçe konuşan B2 öğrencilerinin Türkçe akademik metinlerde en sık düştüğü söz dizimi tuzakları nelerdir ve bunlarla başa çıkmak için ne önerirsiniz?",
+    "roleplayPromptUz": "O‘zbek tilida so‘zlashuvchi B2 talabalari turkcha akademik matnlarda eng ko‘p tushadigan sintaktik tuzoqlar qaysilar va ularni yengish uchun nima tavsiya qilasiz?",
+    "roleplayPromptRu": "В какие синтаксические ловушки чаще всего попадают узбекоязычные студенты уровня B2 в турецких академических текстах и что вы советуете для их преодоления?",
+    "modelReplies": [
+      "En sık karşılaşılan sorun, «karar kabul etmek» veya «tedbir görmek» gibi bire bir çeviri kalkaları ile hâl eki hatalarıdır. Öğrenciler «karar almak, soru yöneltmek, -a maruz kalmak» gibi yapıları kalıp olarak çalışıp taslaklarını çatı uyuşmazlığı açısından kontrol ettiği takdirde hata oranı hızla düşer.",
+      "Yardımcı fiil eşdizimliliklerinin yanı sıra «özne-yüklem uyumu» ve «tümleç eksikliği» de metnin akışını bozar. Her yazma görevinden önce kısa bir eşdizimlilik listesine göz atmak ve metni sesli okuyarak denetlemek bu sorunlarla başa çıkmada somut etki yaratır."
+    ],
+    "tipsUz": [
+      "«-ın farkında olmak», «-la başa çıkmak» va «-a maruz kalmak» kabi boshqaruv juftliklarini og‘zaki nutqda kelishigi bilan birga yagona bo‘lak sifatida talaffuz qiling.",
+      "«anlatım bozukluğu» [an-la-TIM bo-zuk-lu-u] va «çatı uyuşmazlığı» [ça-TI u-yuş-maz-lı-ı] atamalarida «ğ» harfini qattiq «g» qilib emas, unlini yumshoq cho‘zib o‘qing."
+    ],
+    "tipsRu": [
+      "В устной речи произносите глаголы вместе с их падежным управлением как единые связки («farkların farkında olmak», «sorunlarla başa çıkmak», «eleştiriye maruz kalmak»).",
+      "В терминах «anlatım bozukluğu» и «çatı uyuşmazlığı» буква «ğ» не читается как твёрдое «г», а мягко удлиняет соседние гласные."
+    ]
+  },
+  "reading": {
+    "title": "Ortak Kökenin Gölgesi: B2 Düzeyinde Bire Bir Çeviri Kalkaları ve Anlatım Bozukluklarını Gidermek",
+    "titleRu": "Тень общего происхождения: устранение калек дословного перевода и синтаксических ошибок на уровне B2",
+    "passageTr": "Akraba iki dil arasında yabancı dil öğrenmek başlangıç aşamasında büyük bir hız ve öz güven sağlar; ne var ki üst orta düzeye ulaşıldığında aynı yakınlık fark edilmesi zor bir söz dizimi tuzağına dönüşebilir. Ankara ve İstanbul'daki üç üniversitenin dil merkezlerinde yürütülen 2026 tarihli ortak derlem çalışması, Özbekçe konuşan B2 düzeyindeki öğrenciler tarafından yazılan iki yüz kırk akademik metni mercek altına almıştır. Bağımsız dil bilimcilere incelettirilen bu metinlerdeki hataların yüzde kırk birinin doğrudan bire bir çeviri kaynaklı yardımcı fiil kalkalarından, yüzde yirmi sekizinin hâl eki yönetiminden, yüzde on dokuzunun ise cümle düzeyindeki anlatım bozukluklarından doğduğu sonucuna varılmıştır.\n\nİlk gruptaki en belirgin sorun, ortak kökenli isimlerin Özbekçedeki fiil kalıplarıyla Türkçeye aktarılmasıdır. Öğrenciler çoğu kez resmî bir rapor yazarken «karar almak» yerine «karar kabul etmek», «tedbir almak» yerine «tedbir görmek», «soru yöneltmek» yerine «soru vermek» ve «hizmet vermek» yerine «hizmet göstermek» biçimlerini tercih etmektedir. Benzer biçimde «etki yaratmak, deneyim kazanmak, başarı elde etmek, katkı sunmak, olanak sağlamak» ile «talepte, açıklamada, uyarıda, teklifte ve başvuruda bulunmak» gibi kurumsal eşdizimlilikler yeterince içselleştirilmediğinde metin doğal akışını yitirmekte ve değerlendirici üzerinde yapay bir izlenim bırakmaktadır.\n\nİkinci kritik alan olan hâl eki yönetiminde ise anlamsal olarak yakın görünen fiillerin farklı ekler istemesi önemli bir zorluk oluşturmaktadır. Çalışma, «-a maruz kalmak, -a sadık kalmak, -a kayıtsız kalmak, -a önem vermek, -a değer vermek, -a kulak vermek, -a sahip çıkmak» grubunun sıkça «-dan mahrum kalmak, -dan yoksun kalmak, -dan haberdar olmak, -dan yararlanmak» grubuyla karıştırıldığını göstermektedir. Oysaki «zorluklarla başa çıkmak» her zaman «-la» edatını, «farkların farkında olmak» ise «-ın» tamlayan ekini gerektirir. Üçüncü grupta öne çıkan özne-yüklem uyumu (insan dışı çoğul öznelerde tekil yüklem), tümleç eksikliği (farklı ek isteyen iki fiilin tek isme bağlanması) ve çatı uyuşmazlığı (yan cümle ile temel cümlenin etken-edilgen çelişkisi) ise resmî metinlerin inandırıcılığını doğrudan zedelemektedir.\n\nBuna karşılık soruna kayıtsız kalmayıp sistematik bir geri bildirim modeli uygulayan eğitim birimleri kısa sürede çarpıcı sonuçlar almıştır. Altı hafta boyunca öğrencilerine kendi taslaklarını sesli okutturup yapılandırılmış bir kontrol listesiyle düzelttiren atölye grubunda kalka kaynaklı hatalar yüzde altmış yedi azalmış; yalnızca kuramsal kural anlatımından yararlanan kontrol grubunda ise bu oran yüzde on dokuzda kalmıştır. Bu veriler, iki dil arasındaki ince farkların farkında olunduğu ve aktif düzenleme alışkanlığına yer verildiği takdirde B2 öğrencilerinin bire bir çeviri baskısıyla rahatça başa çıkarak akademik yazımda kalıcı başarı elde edebileceğini açıkça ortaya koymaktadır.",
+    "question": {
+      "id": "q_tr_b2_22_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "2026-yilgi universitetlararo korpus tadqiqotida o‘zbek tilida so‘zlashuvchi B2 talabalari matnlaridagi xatolarning qaysi uchta asosiy manbasi aniqlangan?",
+      "textRu": "Какие три основных источника ошибок в текстах узбекоязычных учащихся B2 выявлены в межуниверситетском корпусном исследовании 2026 года?",
+      "options": [
+        "1) So‘zma-so‘z tarjima ko‘makchi fe’l kalkalari (41%); 2) kelishik boshqaruvi xatolari (28%); 3) gap darajasidagi uslubiy-sintaktik buzilishlar — «anlatım bozukluğu» (19%)",
+        "1) Faqat tinish belgilari (41%); 2) unli uyg‘unligi (28%); 3) arabcha o‘zlashmalar imlosi (19%)",
+        "1) Og‘zaki talaffuz urg‘usi (67%); 2) olmoshlar yetishmasligi (19%); 3) kichik harf imlosi (14%)",
+        "1) Zamon qo‘shimchalari (41%); 2) ko‘plik qo‘shimchasi (28%); 3) savol yuklamasi (19%)"
+      ],
+      "correctIndex": 0,
+      "explanation": "1-xatboshida 240 ta akademik matnda 41% — «bire bir çeviri kaynaklı yardımcı fiil kalkaları», 28% — «hâl eki yönetimi», 19% — «cümle düzeyindeki anlatım bozuklukları» ekani aniq ko‘rsatilgan.",
+      "explanationRu": "В первом абзаце указаны точные три группы: 41% — глагольные кальки дословного перевода, 28% — падежное управление, 19% — синтаксические ошибки уровня предложения.",
+      "explanations": [
+        "To‘g‘ri! Uchala xato guruhi va ularning aniq foizlari (41%, 28%, 19%) matnga to‘liq mos.",
+        "Matnda tinish belgilari, unli uyg‘unligi yoki o‘zlashmalar imlosi bu foizlar bilan berilmagan.",
+        "67% — og‘zaki urg‘u xatosi emas, balki 6 haftalik tahrir ustaxonasida xatolar kamayishi ko‘rsatkichi.",
+        "Tadqiqot zamon yoki savol yuklamasini emas, B2 kalkalari, kelishik boshqaruvi va sintaktik moslashuvni o‘rgangan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_b2_22_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning 3-xatboshisiga ko‘ra «tümleç eksikliği» va «çatı uyuşmazlığı» tushunchalari qaysi grammatik buzilishlarni anglatadi?",
+        "textRu": "Какие грамматические нарушения обозначают термины «tümleç eksikliği» и «çatı uyuşmazlığı» согласно третьему абзацу текста?",
+        "options": [
+          "«Tümleç eksikliği» — turli kelishik talab qiladigan ikki fe’lning bitta otga bog‘lanishi; «çatı uyuşmazlığı» — ergash gap va bosh gap o‘rtasida aniq–majhul nisbat ziddiyati",
+          "«Tümleç eksikliği» — gapda ega tushib qolishi; «çatı uyuşmazlığı» — ikki tilli lug‘atdan foydalanmaslik",
+          "«Tümleç eksikliği» — kesimning birlikda kelishi; «çatı uyuşmazlığı» — kelishik o‘rniga ko‘makchi yozish",
+          "«Tümleç eksikliği» — gapning juda uzun bo‘lishi; «çatı uyuşmazlığı» — «-da bulunmak» qolipining ishlatilishi"
+        ],
+        "correctIndex": 0,
+        "explanation": "3-xatboshida «tümleç eksikliği (farklı ek isteyen iki fiilin tek isme bağlanması)» va «çatı uyuşmazlığı (yan cümle ile temel cümlenin etken-edilgen çelişkisi)» deb aniq ta’rif berilgan.",
+        "explanationRu": "В третьем абзаце даны точные определения: «tümleç eksikliği» — привязка двух глаголов с разным управлением к одному имени; «çatı uyuşmazlığı» — противоречие действительного и страдательного залогов между придаточной и главной частями.",
+        "explanations": [
+          "To‘g‘ri! Ikkala atamaning ta’rifi matndagi izohga 100% mos keladi.",
+          "Bu ta’riflar matnda keltirilmagan va grammatik atamalarga zid.",
+          "Kesimning birlikda kelishi «özne-yüklem uyumu» qoidasidir, «tümleç eksikliği» emas.",
+          "«-da bulunmak» xato emas, aksincha 2-xatboshida tavsiya etilgan rasmiy B2 qolipdir."
+        ]
+      },
+      {
+        "id": "q_tr_b2_22_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "4-xatboshidagi taqqoslashga ko‘ra B2 yozuvidagi kalkalarni kamaytirishda nima hal qiluvchi rol o‘ynagan?",
+        "textRu": "Согласно сравнению в четвёртом абзаце, что сыграло решающую роль в снижении числа калек в письме уровня B2?",
+        "options": [
+          "Faqat nazariy qoidalarni tinglash va hech qanday amaliy tahrir qilmaslik",
+          "O‘z qoralamalarini ovoz chiqarib o‘qitish va tizimli tekshiruv ro‘yxati asosida faol qayta tahrir qilish (xatolar 67% kamaydi, nazorat guruhida esa 19%)",
+          "O‘zbek va turk tillaridagi barcha umumiy o‘zakli so‘zlardan voz kechish",
+          "Matnlarni yozma emas, faqat og‘zaki topshirishga o‘tkazish"
+        ],
+        "correctIndex": 1,
+        "explanation": "4-xatboshida o‘z taslaklarini ovoz chiqarib o‘qib, tekshiruv ro‘yxati bilan faol tahrir qilgan guruhda xatolar 67% ga, faqat nazariy qoidadan foydalangan nazorat guruhida esa 19% ga kamaygani ta’kidlangan.",
+        "explanationRu": "В четвёртом абзаце отмечено: чтение черновиков вслух и активная правка по структурированному чек-листу снизили ошибки на 67%, тогда как чисто теоретическая группа показала лишь 19%.",
+        "explanations": [
+          "Faqat nazariy qoidalardan foydalangan guruhda pasayish atigi 19% bo‘lgan.",
+          "To‘g‘ri! Ovoz chiqarib o‘qish va tizimli tekshiruv ro‘yxati bilan faol tahrir 67% vs 19% farq yaratgan.",
+          "Umumiy o‘zakli so‘zlardan voz kechish emas, ularning to‘g‘ri fe’l va kelishik juftlarini o‘zlashtirish tavsiya etilgan.",
+          "Matn akademik yozuvni rivojlantirish haqida, yozma ishlardan voz kechish haqida emas."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_b2_22_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "medium",
+      "text": "O‘zbekcha kalkasiz va to‘g‘ri kelishik boshqaruvli rasmiy turkcha gapni so‘z tartibida joylashtiring («Rahbariyat mutaxassislarning ogohlantirishlariga quloq tutib zarur choralarni ko‘rdi»):",
+      "textRu": "Расставьте слова в верном порядке, чтобы получить естественное турецкое предложение без калек («Руководство, прислушавшись к предупреждениям экспертов, приняло необходимые меры»):",
+      "orderedTokens": [
+        "Yönetim",
+        "uzmanların",
+        "uyarılarına",
+        "kulak",
+        "vererek",
+        "gerekli",
+        "tedbirleri",
+        "aldı"
+      ],
+      "acceptedAnswers": [
+        "Yönetim uzmanların uyarılarına kulak vererek gerekli tedbirleri aldı",
+        "Yönetim uzmanların uyarılarına kulak vererek gerekli tedbirleri aldı.",
+        "Yönetim, uzmanların uyarılarına kulak vererek gerekli tedbirleri aldı",
+        "Yönetim, uzmanların uyarılarına kulak vererek gerekli tedbirleri aldı."
+      ],
+      "explanation": "Ega («Yönetim») + qaratqich-egalik va jo‘nalish kelishigi («uzmanların uyarılarına») + ravishdoshli kollokatsiya («kulak vererek») + aniq to‘ldiruvchi va to‘g‘ri ko‘makchi fe’l («gerekli tedbirleri aldı» — «tedbir gördü» emas!).",
+      "explanationRu": "Подлежащее («Yönetim») + изафет в дательном падеже («uzmanların uyarılarına») + деепричастная коллокация («kulak vererek») + прямое дополнение и верный глагол («gerekli tedbirleri aldı» вместо кальки «tedbir gördü»).",
+      "wrongFeedback": "Gapni «Yönetim uzmanların uyarılarına» bilan boshlab, «kulak vererek gerekli tedbirleri aldı» bilan yakunlang.",
+      "wrongFeedbackRu": "Начните с «Yönetim uzmanların uyarılarına» и завершите «kulak vererek gerekli tedbirleri aldı»."
+    },
+    "freePrompt": {
+      "id": "q_tr_b2_22_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 150,
+      "text": "Kamida 150 so‘zlik turkcha uslubiy-akademik tavsiyanoma («B2 Akademik Yazımında Bire Bir Çeviri Kalkalarından Kaçınma Rehberi») yozing. O‘zbek tilida so‘zlashuvchi talabalarga murojaat qilib quyidagilarni yoriting: 1) kamida 5 ta to‘g‘ri ko‘makchi fe’l juftligi («karar almak», «tedbir almak», «soru yöneltmek», «sonuca varmak», «katkı sunmak», «etki yaratmak», «deneyim kazanmak», «başarı elde etmek» yoki «-da bulunmak» qolipi); 2) kamida 4 ta aniq kelishik boshqaruvi («-a maruz kalmak», «-dan mahrum/yoksun kalmak», «-dan yararlanmak», «-la başa çıkmak», «-ın farkında olmak»); 3) «özne-yüklem uyumu», «tümleç eksikliği» va «çatı uyuşmazlığı» ni tekshirish bo‘yicha amaliy maslahat hamda B2 bog‘lovchilari («her ne kadar ... -sa da», «ne var ki», «oysaki», «buna karşılık», «-dığı takdirde»).",
+      "textRu": "Напишите на турецком языке методическую рекомендацию («B2 Akademik Yazımında Bire Bir Çeviri Kalkalarından Kaçınma Rehberi») объёмом не менее 150 слов для узбекоязычных студентов. Включите: 1) минимум 5 верных глагольных коллокаций («karar almak», «tedbir almak», «soru yöneltmek», «sonuca varmak», «katkı sunmak», «etki yaratmak», «deneyim kazanmak», «başarı elde etmek» или модели на «-da bulunmak»); 2) минимум 4 примера точного падежного управления («-a maruz kalmak», «-dan mahrum/yoksun kalmak», «-dan yararlanmak», «-la başa çıkmak», «-ın farkında olmak»); 3) практический совет по проверке «özne-yüklem uyumu», «tümleç eksikliği» и «çatı uyuşmazlığı», а также союзы уровня B2.",
+      "contextSnippet": "Qolip: Her ne kadar Özbekçe ve Türkçe akraba diller olsa da ... | Ne var ki bire bir çeviri ... | Öncelikle «karar kabul etmek» yerine «karar almak» ... | Ayrıca «-a maruz kalmak», «-dan yararlanmak» ve «-la başa çıkmak» ... | Taslaklarınızı ... kontrol ettiğiniz takdirde ... kalıcı başarı elde edebilirsiniz.",
+      "sampleResponse": "Her ne kadar Özbekçe ve Türkçe ortak bir tarihe ve zengin bir söz varlığına sahip akraba diller olsa da B2 düzeyindeki akademik yazımda bire bir çeviri ciddi anlatım bozukluklarına yol açmaktadır. İki dil arasındaki ince söz dizimi farklarının farkında olmayan pek çok öğrenci, düşüncelerini doğru kurgulamasına rağmen yanlış fiil ve ek seçimi yüzünden haksız puan kayıplarına maruz kalmaktadır. Ne var ki sistemli bir düzeltme alışkanlığı kazanıldığı takdirde bu sorunla rahatça başa çıkılabilir.\n\nÖncelikle yardımcı fiil eşdizimliliklerine büyük önem vermek gerekir. Resmî bir değerlendirmede «karar kabul etmek, tedbir görmek, soru vermek» gibi kalka yapılara kayıtsız kalmak yerine «karar almak, tedbir almak, soru yöneltmek, sonuca varmak, katkı sunmak, etki yaratmak» kalıplarına yer verilmelidir. Ayrıca kurumlara yönelik yazışmalarda «talepte, uyarıda, teklifte ve başvuruda bulunmak» ifadeleri metnin akademik niteliğini belirgin biçimde artırır.\n\nİkinci aşamada hâl eki yönetimi dikkatle denetlenmelidir zira «-a maruz kalmak» ile «-dan mahrum kalmak, -dan yoksun kalmak, -dan yararlanmak» yapıları en sık karıştırılan gruplardır; oysaki her birinin gerektirdiği ek sabit ve belirgindir. Buna karşılık taslağınızı teslim etmeden önce sesli okuyarak özne-yüklem uyumu, tümleç eksikliği ve çatı uyuşmazlığı yönünden gözden geçirdiğiniz ve güvenilir kaynaklardan yararlandığınız takdirde, bire bir çeviri tuzaklarından arınarak hem üniversite ödevlerinde hem de yeterlik sınavlarında kalıcı başarı elde edebilirsiniz.",
+      "rubricCriteria": [
+        {
+          "id": "b2_22_w_c1",
+          "labelUz": "Kamida 150 ta turkcha so‘z hamda aniq tizimli tuzilma (muammo qo‘yilishi → ko‘makchi fe’l kalkalari → kelishik boshqaruvi va sintaktik nazorat → xulosa)",
+          "labelRu": "Не менее 150 турецких слов и чёткая структура (постановка проблемы → глагольные кальки → падежное управление и синтаксический контроль → вывод)"
+        },
+        {
+          "id": "b2_22_w_c2",
+          "labelUz": "Kamida 5 ta to‘g‘ri B2 kollokatsiyasi («karar almak», «tedbir almak», «soru yöneltmek», «sonuca varmak», «katkı sunmak», «etki yaratmak», «-da bulunmak» va b.) kiritilgan",
+          "labelRu": "Использовано минимум 5 правильных глагольных коллокаций B2 и моделей на «-da bulunmak»"
+        },
+        {
+          "id": "b2_22_w_c3",
+          "labelUz": "Kamida 4 ta aniq kelishik boshqaruvi («-a maruz kalmak», «-dan mahrum/yoksun kalmak», «-dan yararlanmak», «-la başa çıkmak», «-ın farkında olmak») xatosiz qo‘llangan",
+          "labelRu": "Безошибочно применены минимум 4 модели падежного управления"
+        },
+        {
+          "id": "b2_22_w_c4",
+          "labelUz": "«özne-yüklem uyumu», «tümleç eksikliği», «çatı uyuşmazlığı» tushunchalari hamda B2 bog‘lovchilari («her ne kadar ... -sa da», «ne var ki», «oysaki», «buna karşılık», «-dığı takdirde») uyg‘un ishlatilgan",
+          "labelRu": "Органично включены понятия синтаксических ошибок и союзы уровня B2"
+        }
+      ],
+      "explanation": "Namunaviy tavsiyanomada 195 dan ortiq so‘z ichida B2 bog‘lovchilari, shaxssiz majhul (başa çıkılabilir, yer verilmelidir), to‘g‘ri ko‘makchi fe’l kollokatsiyalari, to‘rtala kelishik boshqaruvi guruhi hamda uchala «anlatım bozukluğu» nazorat punkti to‘liq qamrab olingan.",
+      "explanationRu": "Образец объединяет союзы уровня B2, безличный пассив, точные глагольные коллокации, все группы падежного управления и чек-лист трёх типов синтаксических ошибок."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_b2_22_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek talaba rasmiy hisobotda uchta o‘zbekcha fe’l kalkasini («karar kabul etmek», «soru vermek», «sonuca gelmek») ishlatib qo‘ydi. Barcha uchta kalkani to‘g‘ri bartaraf etgan turkcha gapni tanlang:",
+      "textRu": "В официальном отчёте учащийся допустил три узбекские глагольные кальки («karar kabul etmek», «soru vermek», «sonuca gelmek»). Выберите турецкий вариант, полностью устраняющий все три кальки:",
+      "sentenceWithError": "Kurul acil karar kabul etti, gazeteciler ayrıntılı sorular verdi ve komisyon net bir sonuca geldi.",
+      "options": [
+        "Kurul acil karar aldı, gazeteciler ayrıntılı sorular verdi ve komisyon net bir sonuca vardı.",
+        "Kurul acil karar kabul etti, gazeteciler ayrıntılı sorular yöneltti ve komisyon net bir sonuca vardı.",
+        "Kurul acil karar aldı, gazeteciler ayrıntılı sorular yöneltti ve komisyon net bir sonuca vardı.",
+        "Kurul acil karar gördü, gazeteciler ayrıntılı sorular koydu ve komisyon net bir sonuca düştü."
+      ],
+      "correctIndex": 2,
+      "explanation": "Tabiiy B2 turk tilida: «karar almak» (qaror qabul qilmoq), «soru yöneltmek» (savol bermoq/yo‘llamoq) va «sonuca varmak» (xulosaga kelmoq) qo‘llanadi.",
+      "explanationRu": "В естественном турецком языке уровня B2 употребляются пары «karar almak», «soru yöneltmek» и «sonuca varmak».",
+      "explanations": [
+        "«karar aldı» va «sonuca vardı» to‘g‘ri, ammo «sorular verdi» kalkasi saqlanib qolgan («sorular yöneltti» kerak).",
+        "«sorular yöneltti» va «sonuca vardı» to‘g‘ri, ammo «karar kabul etti» kalkasi tuzatilmagan («karar aldı» kerak).",
+        "To‘g‘ri! Uchala kalka ham («karar aldı», «sorular yöneltti», «sonuca vardı») to‘liq va aniq tuzatilgan.",
+        "«karar görmek», «soru koymak» va «sonuca düşmek» turk tilida mavjud bo‘lmagan xato birikmalar."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_b2_22_001",
+      "lemma": "karar almak",
+      "pos": "fiil",
+      "uz": "qaror qabul qilmoq (kalka emas: *karar kabul etmek* o‘rniga)",
+      "ru": "принимать решение (правильная коллокация вместо кальки)",
+      "exampleTr": "Yönetim kurulu, üç saatlik değerlendirmenin ardından iki yeni şube açmak konusunda oy birliğiyle karar aldı.",
+      "exampleUz": "Boshqaruv kengashi uch soatlik muhokamadan so‘ng ikkita yangi filial ochish borasida bir ovozdan qaror qabul qildi.",
+      "exampleRu": "После трёхчасового обсуждения совет директоров единогласно принял решение об открытии двух новых филиалов.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_002",
+      "lemma": "önem vermek",
+      "pos": "deyim",
+      "uz": "ahamiyat bermoq, muhim sanamoq (-a boshqaruvi; *dikkat vermek* o‘rniga)",
+      "ru": "придавать значение, уделять важное внимание (+ дат. п.)",
+      "exampleTr": "Başarılı teknoloji şirketleri yalnızca ürün hızına değil kullanıcı geri bildirimlerine de büyük önem vermektedir.",
+      "exampleUz": "Muvaffaqiyatli texnologiya kompaniyalari nafaqat mahsulot tezligiga, balki foydalanuvchi fikr-mulohazalariga ham katta ahamiyat beradi.",
+      "exampleRu": "Успешные технологические компании придают большое значение не только скорости продукта, но и отзывам пользователей.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_003",
+      "lemma": "değer vermek",
+      "pos": "deyim",
+      "uz": "qadrlamoq, yuqori baholamoq (-a boshqaruvi)",
+      "ru": "ценить, высоко ставить (+ дат. п.)",
+      "exampleTr": "Nitelikli çalışanları elinde tutmak isteyen kurumlar, ekip üyelerinin mesleki gelişimine ve görüşlerine gerçekten değer verir.",
+      "exampleUz": "Malakali xodimlarni saqlab qolmoqchi bo‘lgan tashkilotlar jamoa a’zolarining kasbiy rivoji va fikrlarini chinakam qadrlaydi.",
+      "exampleRu": "Организации, желающие удержать квалифицированных специалистов, по-настоящему ценят профессиональный рост и мнения сотрудников.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_004",
+      "lemma": "kulak vermek",
+      "pos": "deyim",
+      "uz": "quloq tutmoq, e’tibor bilan tinglamoq (-a boshqaruvi)",
+      "ru": "прислушиваться, внимательно слушать (+ дат. п.)",
+      "exampleTr": "Belediye başkanı, ulaşım planını kesinleştirmeden önce mahalle sakinlerinin önerilerine kulak vererek güzergâhı güncelledi.",
+      "exampleUz": "Shahar hokimi transport rejasini tasdiqlashdan oldin mahalla aholisi takliflariga quloq tutib, yo‘nalishni yangiladi.",
+      "exampleRu": "Прежде чем утвердить транспортный план, мэр прислушался к предложениям жителей района и скорректировал маршрут.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_005",
+      "lemma": "etki yaratmak",
+      "pos": "deyim",
+      "uz": "ta’sir ko‘rsatmoq, kuchli taassurot uyg‘otmoq (*etki göstermek* o‘rniga)",
+      "ru": "производить эффект, оказывать воздействие (вместо кальки)",
+      "exampleTr": "Yeni eğitim programının kırsal okullarda uygulamaya konması, yalnızca bir yıl içinde ölçülebilir ve olumlu bir etki yarattı.",
+      "exampleUz": "Yangi o‘quv dasturining qishloq maktablarida joriy etilishi atigi bir yil ichida sezilarli ijobiy ta’sir ko‘rsatdi.",
+      "exampleRu": "Внедрение новой учебной программы в сельских школах всего за год произвело измеримый положительный эффект.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_006",
+      "lemma": "sonuca varmak",
+      "pos": "deyim",
+      "uz": "xulosaga kelmoq, natijaga erishmoq (*sonuca gelmek* o‘rniga)",
+      "ru": "приходить к выводу / результату (вместо кальки)",
+      "exampleTr": "Bütün laboratuvar raporlarını yan yana inceleyen heyet, arızanın yazılım güncellemesinden kaynaklandığı sonucuna vardı.",
+      "exampleUz": "Barcha laboratoriya hisobotlarini birgalikda o‘rgangan komissiya nosozlik dastur yangilanishidan kelib chiqqan degan xulosaga keldi.",
+      "exampleRu": "Сопоставив все лабораторные отчёты, комиссия пришла к выводу, что сбой был вызван обновлением программного обеспечения.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_007",
+      "lemma": "soru yöneltmek",
+      "pos": "deyim",
+      "uz": "savol bermoq, savol yo‘llamoq (*soru vermek* kalkasi o‘rniga)",
+      "ru": "задавать / адресовать вопрос (вместо кальки *soru vermek*)",
+      "exampleTr": "Basın toplantısının sonunda üç farklı gazeteci, bakanlık sözcüsüne yeni burs takvimi hakkında ayrıntılı sorular yöneltti.",
+      "exampleUz": "Matbuot anjumani yakunida uch nafar jurnalist vazirlik matbuot kotibiga yangi stipendiya jadvali bo‘yicha batafsil savollar berdi.",
+      "exampleRu": "В конце пресс-конференции три журналиста адресовали представителю министерства подробные вопросы о новом графике стипендий.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_008",
+      "lemma": "eleştiri yöneltmek",
+      "pos": "deyim",
+      "uz": "tanqid yo‘llamoq, tanqid bildirmoq (*eleştiri yapmak/etmek* o‘rniga)",
+      "ru": "направлять критику, высказывать критику в адрес",
+      "exampleTr": "Tüketici dernekleri, sözleşme şartlarını önceden haber vermeden değiştiren bankalara haklı eleştiriler yöneltti.",
+      "exampleUz": "Iste’molchilar uyushmalari shartnoma shartlarini oldindan ogohlantirmay o‘zgartirgan banklarga asosli tanqidlar yo‘lladi.",
+      "exampleRu": "Общества потребителей направили справедливую критику в адрес банков, изменивших условия договоров без предварительного уведомления.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_009",
+      "lemma": "tepki göstermek",
+      "pos": "deyim",
+      "uz": "munosabat bildirmoq, norozilik ko‘rsatmoq (-a boshqaruvi)",
+      "ru": "реагировать, выражать реакцию / недовольство (+ дат. п.)",
+      "exampleTr": "Kent sakinleri, mahalledeki tek yeşil alanın otoparka dönüştürülmesi önerisine toplanan imzalarla sert tepki gösterdi.",
+      "exampleUz": "Shahar aholisi mahalladagi yagona yashil hududni avtoturargohga aylantirish taklifiga imzolar yig‘ib keskin munosabat bildirdi.",
+      "exampleRu": "Горожане резко отреагировали сбором подписей на предложение превратить единственный сквер района в парковку.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_010",
+      "lemma": "katkı sunmak",
+      "pos": "deyim",
+      "uz": "hissa qo‘shmoq (-a boshqaruvi; *hisse eklemek* o‘rniga)",
+      "ru": "вносить вклад (+ дат. п.)",
+      "exampleTr": "Açık kaynak kodlu Türkçe dil araçları geliştiren gönüllüler, dijital eğitimin erişilebilirliğine önemli katkı sunmaktadır.",
+      "exampleUz": "Ochiq kodli turk tili vositalarini yaratayotgan ko‘ngillilar raqamli ta’lim qulayligiga muhim hissa qo‘shmoqda.",
+      "exampleRu": "Волонтёры, разрабатывающие языковые инструменты с открытым исходным кодом, вносят важный вклад в доступность цифрового образования.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_011",
+      "lemma": "destek vermek",
+      "pos": "deyim",
+      "uz": "qo‘llab-quvvatlamoq (-a boshqaruvi; *destek göstermek* o‘rniga)",
+      "ru": "оказывать поддержку, поддерживать (+ дат. п.)",
+      "exampleTr": "Ticaret odası, sürdürülebilir tarım projelerine başvuran kadın kooperatiflerine hem hibe hem danışmanlık desteği verdi.",
+      "exampleUz": "Savdo palatasi barqaror qishloq xo‘jaligi loyihalariga ariza topshirgan ayollar kooperativlarini ham grant, ham maslahat bilan qo‘llab-quvvatladi.",
+      "exampleRu": "Торговая палата оказала грантовую и консультационную поддержку женским кооперативам, подавшим заявки на проекты устойчивого сельского хозяйства.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_012",
+      "lemma": "hizmet vermek",
+      "pos": "deyim",
+      "uz": "xizmat ko‘rsatmoq (*hizmet göstermek* kalkasi o‘rniga)",
+      "ru": "оказывать услуги, обслуживать (вместо кальки)",
+      "exampleTr": "Yeni açılan şehir kütüphanesi, haftanın yedi günü gece saat on bire kadar öğrencilere kesintisiz hizmet vermektedir.",
+      "exampleUz": "Yangi ochilgan shahar kutubxonasi haftaning yetti kuni kech soat o‘n birgacha talabalarga uzluksiz xizmat ko‘rsatmoqda.",
+      "exampleRu": "Недавно открывшаяся городская библиотека семь дней в неделю до одиннадцати вечера бесперебойно обслуживает студентов.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_013",
+      "lemma": "bilgi edinmek",
+      "pos": "deyim",
+      "uz": "ma’lumot olmoq, xabardor bo‘lmoq (*bilgi almak* o‘rniga rasmiy/tabiiy)",
+      "ru": "получать сведения, узнавать информацию",
+      "exampleTr": "Başvuru koşulları hakkında ayrıntılı bilgi edinmek isteyen adaylar, fakültenin resmî rehberini çevrim içi indirebilir.",
+      "exampleUz": "Qabul shartlari haqida batafsil ma’lumot olishni istagan nomzodlar fakultetning rasmiy qo‘llanmasini onlayn yuklab olishlari mumkin.",
+      "exampleRu": "Кандидаты, желающие получить подробную информацию об условиях поступления, могут скачать официальное руководство факультета онлайн.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_014",
+      "lemma": "deneyim kazanmak",
+      "pos": "deyim",
+      "uz": "tajriba orttirmoq (*tecrübe toplamak* kalkasi o‘rniga)",
+      "ru": "приобретать опыт (вместо кальки)",
+      "exampleTr": "Üniversite öğrencileri yaz stajları sayesinde mezun olmadan önce gerçek proje ortamında değerli deneyim kazanmaktadır.",
+      "exampleUz": "Universitet talabalari yozgi amaliyotlar tufayli bitirishdan oldin real loyiha muhitida qimmatli tajriba orttirmoqda.",
+      "exampleRu": "Благодаря летним стажировкам студенты университетов ещё до выпуска приобретают ценный опыт в реальной проектной среде.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_015",
+      "lemma": "başarı elde etmek",
+      "pos": "deyim",
+      "uz": "muvaffaqiyatga erishmoq (*başarıya ulaşmak* o‘rniga tabiiy kollokatsiya)",
+      "ru": "добиваться успеха",
+      "exampleTr": "Düzenli dinleme ve yazma pratiği yapan adaylar, uluslararası Türkçe yeterlik sınavında ilk denemede yüksek başarı elde etti.",
+      "exampleUz": "Muntazam tinglash va yozish mashqini bajargan nomzodlar xalqaro turk tili imtihonida ilk urinishdayoq yuqori muvaffaqiyatga erishdi.",
+      "exampleRu": "Кандидаты, регулярно практиковавшие аудирование и письмо, с первой попытки добились высокого успеха на международном экзамене по турецкому языку.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_016",
+      "lemma": "tedbir almak",
+      "pos": "deyim",
+      "uz": "chora ko‘rmoq (*tedbir görmek* kalkasi o‘rniga)",
+      "ru": "принимать меры (вместо кальки *tedbir görmek*)",
+      "exampleTr": "Meteoroloji uyarısının hemen ardından belediye ekipleri taşkın riski taşıyan alt geçitlerde gerekli tedbirleri aldı.",
+      "exampleUz": "Ob-havo ogohlantirishidan darhol so‘ng hokimiyat brigadalari suv toshqini xavfi bor yerosti o‘tish yo‘llarida zarur choralarni ko‘rdi.",
+      "exampleRu": "Сразу после штормового предупреждения городские службы приняли необходимые меры в подземных переходах с риском подтопления.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_017",
+      "lemma": "çare bulmak",
+      "pos": "deyim",
+      "uz": "chora topmoq (-a boshqaruvi; *çare görmek* o‘rniga)",
+      "ru": "находить выход / решение (+ дат. п.)",
+      "exampleTr": "Komisyon, kış aylarında artan hava kirliliğine kalıcı çare bulmak amacıyla temiz ısınma destek paketini genişletti.",
+      "exampleUz": "Komissiya qish oylarida kuchayadigan havo ifloslanishiga barqaror chora topish maqsadida toza isitish yordam dasturini kengaytirdi.",
+      "exampleRu": "Чтобы найти устойчивое решение проблемы зимнего загрязнения воздуха, комиссия расширила пакет субсидий на экологичное отопление.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_018",
+      "lemma": "fırsat tanımak",
+      "pos": "deyim",
+      "uz": "imkoniyat bermoq, sharoit yaratmoq (-a boshqaruvi)",
+      "ru": "предоставлять возможность (+ дат. п.)",
+      "exampleTr": "Değişim programı, lisans öğrencilerine farklı akademik kültürleri yakından tanıma ve yabancı dillerini geliştirme fırsatı tanımaktadır.",
+      "exampleUz": "Almashinuv dasturi bakalavr talabalariga turli akademik madaniyatlar bilan yaqindan tanishish va chet tilini rivojlantirish imkoniyatini beradi.",
+      "exampleRu": "Программа обмена предоставляет студентам бакалавриата возможность познакомиться с иной академической культурой и развить иностранный язык.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_019",
+      "lemma": "olanak sağlamak",
+      "pos": "deyim",
+      "uz": "sharoit yaratmoq, imkoniyat ta’minlamoq (*şart yaratmak* o‘rniga)",
+      "ru": "обеспечивать возможность, создавать условия",
+      "exampleTr": "Çevrim içi arşiv sistemi, uzak şehirlerde yaşayan araştırmacıların da nadir belgelere saniyeler içinde erişmesine olanak sağlıyor.",
+      "exampleUz": "Onlayn arxiv tizimi olis shaharlarda yashovchi tadqiqotchilarga ham noyob hujjatlarga soniyalar ichida kirish imkonini yaratmoqda.",
+      "exampleRu": "Онлайн-архив обеспечивает исследователям из отдалённых городов доступ к редким документам за считанные секунды.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_020",
+      "lemma": "görev almak",
+      "pos": "deyim",
+      "uz": "vazifa o‘tamoq, ishtirok etmoq (*görev yapmak* o‘rniga loyihada)",
+      "ru": "выполнять задачу, участвовать в качестве ответственного",
+      "exampleTr": "Uluslararası kitap fuarının çeviri masasında yirmi farklı üniversiteden seçilen genç tercümanlar gönüllü olarak görev aldı.",
+      "exampleUz": "Xalqaro kitob ko‘rgazmasining tarjima bo‘limida yigirmata universitetdan saralangan yosh tarjimonlar ko‘ngilli sifatida xizmat qildi.",
+      "exampleRu": "На переводческой секции международной книжной ярмарки в качестве волонтёров работали молодые переводчики из двадцати университетов.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_021",
+      "lemma": "rol üstlenmek",
+      "pos": "deyim",
+      "uz": "rolni zimmasiga olmoq, muhim vazifa bajarmoq",
+      "ru": "брать на себя роль",
+      "exampleTr": "Yerel dernekler, deprem sonrası dayanışma ağının hızlı biçimde örgütlenmesinde son derece kritik bir rol üstlendi.",
+      "exampleUz": "Mahalliy uyushmalar zilziladan keyingi birdamlik tarmog‘ini tezkor tashkil etishda nihoyatda muhim rolni o‘z zimmasiga oldi.",
+      "exampleRu": "Местные ассоциации взяли на себя критически важную роль в быстрой организации сети взаимопомощи после землетрясения.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_022",
+      "lemma": "yer almak",
+      "pos": "deyim",
+      "uz": "o‘rin olmoq, joylashmoq, ishtirok etmoq (*yer tutmak* o‘rniga)",
+      "ru": "занимать место, фигурировать, участвовать",
+      "exampleTr": "Üç ülkenin ortaklaşa hazırladığı kültür antolojisinde klasik şairlerin yanı sıra çağdaş yazarların öyküleri de yer alıyor.",
+      "exampleUz": "Uch mamlakat hamkorligida tayyorlangan madaniy antologiyada mumtoz shoirlar qatorida zamonaviy adiblar hikoyalari ham o‘rin olgan.",
+      "exampleRu": "В культурной антологии, подготовленной тремя странами, наряду с классическими поэтами представлены рассказы современных писателей.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_023",
+      "lemma": "yer vermek",
+      "pos": "deyim",
+      "uz": "o‘rin ajratmoq, kiritmoq (-a boshqaruvi; matn/dasturda)",
+      "ru": "уделять место, включать (в текст/программу) (+ дат. п.)",
+      "exampleTr": "Ders kitabı yazarları, yeni baskıda günlük konuşma örneklerinin yanı sıra akademik dinleme etkinliklerine de geniş yer verdi.",
+      "exampleUz": "Darslik mualliflari yangi nashrda kundalik suhbat namunalari bilan birga akademik tinglash mashqlariga ham keng o‘rin ajratdi.",
+      "exampleRu": "Авторы учебника в новом издании уделили широкое место академическим заданиям по аудированию наряду с повседневными диалогами.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_024",
+      "lemma": "hak kazanmak",
+      "pos": "deyim",
+      "uz": "huquqni qo‘lga kiritmoq (-a boshqaruvi; *hak almak* o‘rniga)",
+      "ru": "получать / заслуживать право (+ дат. п.)",
+      "exampleTr": "Yazılı ve sözlü aşamaların ikisinden de yetmişin üzerinde puan alan adaylar tam burslu programa kayıt yaptırmaya hak kazandı.",
+      "exampleUz": "Yozma va og‘zaki bosqichlarning har ikkisidan yetmishdan yuqori ball olgan nomzodlar to‘liq grantli dasturga yozilish huquqini qo‘lga kiritdi.",
+      "exampleRu": "Кандидаты, набравшие более семидесяти баллов на письменном и устном этапах, получили право на зачисление по полной стипендии.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_025",
+      "lemma": "talepte bulunmak",
+      "pos": "deyim",
+      "uz": "talab / so‘rov bilan murojaat qilmoq (*talep koymak* o‘rniga)",
+      "ru": "выступать с требованием / запросом (вместо кальки)",
+      "exampleTr": "Öğrenci temsilcileri, sınav haftasında kütüphanenin gece yarısına kadar açık tutulması yönünde rektörlükten talepte bulundu.",
+      "exampleUz": "Talabalar vakillari imtihon haftasida kutubxona yarim tungacha ochiq turishi bo‘yicha rektoratga so‘rov bilan murojaat qildi.",
+      "exampleRu": "Представители студентов обратились в ректорат с просьбой держать библиотеку открытой до полуночи в экзаменационную неделю.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_026",
+      "lemma": "açıklamada bulunmak",
+      "pos": "deyim",
+      "uz": "bayonot bermoq, rasmiy izoh bildirmoq (*açıklama vermek* o‘rniga)",
+      "ru": "выступать с заявлением / разъяснением",
+      "exampleTr": "Araştırma enstitüsü müdürü, kamuoyunda merak uyandıran yeni veri raporu hakkında televizyon kanallarına kapsamlı bir açıklamada bulundu.",
+      "exampleUz": "Tadqiqot instituti direktori jamoatchilikda qiziqish uyg‘otgan yangi ma’lumotlar hisoboti yuzasidan telekanallarga batafsil bayonot berdi.",
+      "exampleRu": "Директор исследовательского института выступил перед телеканалами с развёрнутым заявлением по поводу вызвавшего интерес отчёта.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_027",
+      "lemma": "uyarıda bulunmak",
+      "pos": "deyim",
+      "uz": "ogohlantirmoq, ogohlantirish bildirmoq (*uyarı vermek* o‘rniga)",
+      "ru": "выступать с предупреждением, предупреждать",
+      "exampleTr": "Siber güvenlik uzmanları, sahte kısa mesaj bağlantılarıyla şifre çalınmasına karşı bütün vatandaşlara acil uyarıda bulundu.",
+      "exampleUz": "Kiberxavfsizlik mutaxassislari soxta SMS havolalari orqali parol o‘g‘irlanishidan barcha fuqarolarni shoshilinch ogohlantirdi.",
+      "exampleRu": "Специалисты по кибербезопасности выступили со срочным предупреждением для граждан о краже паролей через поддельные SMS-ссылки.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_028",
+      "lemma": "teklifte bulunmak",
+      "pos": "deyim",
+      "uz": "taklif kiritmoq (*teklif koymak* kalkasi o‘rniga)",
+      "ru": "вносить предложение (вместо кальки)",
+      "exampleTr": "Konuk heyet, ortak yaz okulu projesinin gelecek yıl Semerkant ve Bursa'da dönüşümlü düzenlenmesi için resmî teklifte bulundu.",
+      "exampleUz": "Mehmon delegatsiya qo‘shma yozgi maktab loyihasini kelgusi yil Samarqand va Bursada navbatma-navbat o‘tkazish bo‘yicha rasmiy taklif kiritdi.",
+      "exampleRu": "Гостевая делегация внесла официальное предложение проводить совместную летнюю школу попеременно в Самарканде и Бурсе.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_029",
+      "lemma": "girişimde bulunmak",
+      "pos": "deyim",
+      "uz": "tashabbus ko‘rsatmoq, amaliy qadam tashlamoq",
+      "ru": "предпринимать инициативу / попытку",
+      "exampleTr": "Üniversite mezunları, genç araştırmacılara burs sağlamak amacıyla bağımsız bir vakıf kurmak üzere ortak girişimde bulundu.",
+      "exampleUz": "Universitet bitiruvchilari yosh tadqiqotchilarga stipendiya berish maqsadida mustaqil jamg‘arma tuzish tashabbusi bilan chiqdi.",
+      "exampleRu": "Выпускники университета предприняли совместную инициативу по созданию независимого фонда стипендий для молодых исследователей.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_030",
+      "lemma": "tahminde bulunmak",
+      "pos": "deyim",
+      "uz": "taxmin bildirmoq, bashorat qilmoq (*tahmin vermek* o‘rniga)",
+      "ru": "делать предположение / прогноз",
+      "exampleTr": "Ekonomistler, yılın son çeyreğine ilişkin enflasyon verileri açıklanmadan önce faiz kararı hakkında kesin tahminde bulunmaktan kaçındı.",
+      "exampleUz": "Iqtisodchilar yilning oxirgi choragi inflyatsiya ko‘rsatkichlari e’lon qilinishidan avval foiz qarori bo‘yicha qat’iy taxmin bildirishdan tiyildi.",
+      "exampleRu": "Экономисты воздержались от категоричных прогнозов по ключевой ставке до публикации данных по инфляции за последний квартал.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_031",
+      "lemma": "başvuruda bulunmak",
+      "pos": "deyim",
+      "uz": "ariza topshirmoq, rasmiy murojaat qilmoq (-a boshqaruvi)",
+      "ru": "подавать заявку / обращение (+ дат. п.)",
+      "exampleTr": "Denklik işlemi için gerekli tüm belgeleri tamamlayan mezunlar, ilgili kuruma çevrim içi sistem üzerinden başvuruda bulunabilir.",
+      "exampleUz": "Diplom nostrifikatsiyasi uchun barcha hujjatlarni tayyorlagan bitiruvchilar tegishli idoraga onlayn tizim orqali ariza topshirishlari mumkin.",
+      "exampleRu": "Выпускники, подготовившие все документы для признания диплома, могут подать заявку в ведомство через онлайн-систему.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_032",
+      "lemma": "ev sahipliği yapmak",
+      "pos": "deyim",
+      "uz": "mezbonlik qilmoq (-a boshqaruvi; *ev sahipliği etmek* o‘rniga)",
+      "ru": "принимать (мероприятие/гостей), выступать принимающей стороной (+ дат. п.)",
+      "exampleTr": "İzmir bu sonbahar, yirmi beş ülkeden akademisyenlerin katılacağı Akdeniz Kültür Çalışmaları Kongresi'ne ev sahipliği yapacak.",
+      "exampleUz": "Izmir bu kuzda yigirma besh mamlakat olimlari qatnashadigan O‘rta yer dengizi madaniyatshunoslik kongressiga mezbonlik qiladi.",
+      "exampleRu": "Этой осенью Измир примет Конгресс средиземноморских культурологических исследований с участием учёных из двадцати пяти стран.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_033",
+      "lemma": "sahip çıkmak",
+      "pos": "deyim",
+      "uz": "egalik qilmoq, himoya qilib asramoq (-a boshqaruvi)",
+      "ru": "беречь, защищать, отстаивать (+ дат. п.)",
+      "exampleTr": "Genç kuşakların somut olmayan kültürel mirasa ve yerel el sanatlarına sahip çıkması, geleneklerin yaşatılması açısından belirleyicidir.",
+      "exampleUz": "Yosh avlodning nomoddiy madaniy meros va mahalliy hunarmandchilikni asrab-avaylashi an’analarni saqlab qolishda hal qiluvchi ahamiyatga ega.",
+      "exampleRu": "Бережное отношение молодого поколения к нематериальному культурному наследию и местным ремёслам играет решающую роль в сохранении традиций.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_034",
+      "lemma": "maruz kalmak",
+      "pos": "fiil",
+      "uz": "duchor bo‘lmoq, ta’sir ostida qolmoq (-a jo‘nalish kelishigi)",
+      "ru": "подвергаться (воздействию/критике) (+ дат. п.)",
+      "exampleTr": "Uzun süre yüksek ses düzeyine maruz kalan fabrika işçilerinde işitme kaybını önlemek için düzenli kulak koruması zorunludur.",
+      "exampleUz": "Uzoq vaqt baland shovqin ta’sirida qoladigan zavod ishchilarida eshitish pasayishining oldini olish uchun muntazam himoya vositasi majburiydir.",
+      "exampleRu": "Для предотвращения потери слуха у заводских рабочих, длительно подвергающихся сильному шуму, обязательна постоянная защита ушей.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_035",
+      "lemma": "mahrum kalmak",
+      "pos": "fiil",
+      "uz": "mahrum qolmoq (-dan chiqish kelishigi)",
+      "ru": "оставаться лишённым чего-либо (+ исх. п.)",
+      "exampleTr": "Hızlı internet altyapısının ulaşmadığı köylerdeki çocuklar ne yazık ki pek çok çevrim içi öğrenme kaynağından mahrum kalıyor.",
+      "exampleUz": "Tezkor internet infratuzilmasi yetib bormagan qishloqlardagi bolalar afsuski ko‘plab onlayn ta’lim manbalaridan mahrum qolmoqda.",
+      "exampleRu": "Дети в сёлах без высокоскоростного интернета, к сожалению, остаются лишёнными многих онлайн-ресурсов для обучения.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_036",
+      "lemma": "yoksun kalmak",
+      "pos": "fiil",
+      "uz": "benasib qolmoq, mahrum bo‘lmoq (-dan chiqish kelishigi)",
+      "ru": "быть лишённым, не иметь (+ исх. п.)",
+      "exampleTr": "Temel finansal okuryazarlık eğitiminden yoksun kalan bireyler, karmaşık kredi sözleşmelerindeki riskleri değerlendirmekte zorlanır.",
+      "exampleUz": "Boshlang‘ich moliyaviy savodxonlik ta’limidan benasib qolgan shaxslar murakkab kredit shartnomalaridagi xavflarni baholashga qiynaladi.",
+      "exampleRu": "Людям, лишённым базового обучения финансовой грамотности, трудно оценивать риски в сложных кредитных договорах.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_037",
+      "lemma": "sadık kalmak",
+      "pos": "fiil",
+      "uz": "sodiq qolmoq, amal qilmoq (-a jo‘nalish kelishigi)",
+      "ru": "оставаться верным, строго придерживаться (+ дат. п.)",
+      "exampleTr": "İyi bir edebî çevirmen, yazarın özgün üslubuna sadık kalmak ile hedef dilde doğal akışı korumak arasında ince bir denge kurar.",
+      "exampleUz": "Yaxshi badiiy tarjimon muallifning asl uslubiga sodiq qolish bilan tarjima tilida tabiiy ravonlikni saqlash o‘rtasida nozik muvozanat o‘rnatadi.",
+      "exampleRu": "Хороший художественный переводчик находит тонкий баланс между верностью стилю автора и естественным звучанием на языке перевода.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_038",
+      "lemma": "kayıtsız kalmak",
+      "pos": "deyim",
+      "uz": "befarq qolmoq, e’tiborsiz qoldirmoq (-a jo‘nalish kelishigi)",
+      "ru": "оставаться равнодушным к (+ дат. п.)",
+      "exampleTr": "İklim krizinin tarım üzerindeki yıkıcı sonuçlarına kayıtsız kalmak, gelecek kuşakların gıda güvenliğini doğrudan riske atmaktır.",
+      "exampleUz": "Iqlim inqirozining qishloq xo‘jaligiga halokatli ta’siriga befarq qolish kelajak avlodlarning oziq-ovqat xavfsizligini xavf ostiga qo‘yishdir.",
+      "exampleRu": "Оставаться равнодушным к разрушительным последствиям климатического кризиса для сельского хозяйства — значит напрямую угрожать продовольственной безопасности будущих поколений.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_039",
+      "lemma": "başa çıkmak",
+      "pos": "deyim",
+      "uz": "uddasidan chiqmoq, yengib o‘tmoq (-la ko‘makchisi bilan)",
+      "ru": "справляться с, преодолевать (+ с кем/чем)",
+      "exampleTr": "Küçük işletmeler artan enerji giderleriyle tek başına başa çıkmakta zorlandığı için ortak satın alma birlikleri kurmaya yöneldi.",
+      "exampleUz": "Kichik korxonalar oshib borayotgan energiya xarajatlarini yakka holda uddalashga qiynalgani uchun qo‘shma xarid uyushmalari tuza boshladi.",
+      "exampleRu": "Поскольку малому бизнесу трудно в одиночку справляться с растущими расходами на энергию, компании начали создавать закупочные объединения.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_040",
+      "lemma": "haberdar olmak",
+      "pos": "fiil",
+      "uz": "xabardor bo‘lmoq (-dan chiqish kelishigi)",
+      "ru": "быть осведомлённым / в курсе (+ исх. п.)",
+      "exampleTr": "Burs takvimindeki son değişiklikten erkenden haberdar olan adaylar, referans mektuplarını son güne bırakmadan sisteme yükledi.",
+      "exampleUz": "Stipendiya jadvalidagi so‘nggi o‘zgarishdan erta xabardor bo‘lgan nomzodlar tavsiyanomalarini oxirgi kunga qoldirmay tizimga yukladi.",
+      "exampleRu": "Кандидаты, заранее узнавшие о последнем изменении графика стипендий, загрузили рекомендательные письма в систему заблаговременно.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_041",
+      "lemma": "farkında olmak",
+      "pos": "fiil",
+      "uz": "anglagan / xabardor bo‘lmoq (-ın qaratqich kelishigi bilan)",
+      "ru": "осознавать, отдавать себе отчёт в (+ род. п.)",
+      "exampleTr": "İki dil arasındaki küçük söz dizimi farklarının farkında olan öğrenciler, B2 düzeyindeki yazma görevlerinde çok daha doğal cümleler kurar.",
+      "exampleUz": "Ikki til o‘rtasidagi kichik sintaktik farqlarni anglagan talabalar B2 darajasidagi yozma topshiriqlarda ancha tabiiy gaplar tuzadi.",
+      "exampleRu": "Учащиеся, осознающие тонкие синтаксические различия между двумя языками, строят гораздо более естественные фразы в письменных заданиях уровня B2.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_042",
+      "lemma": "yararlanmak",
+      "pos": "fiil",
+      "uz": "foydalanmoq, bahramand bo‘lmoq (-dan chiqish kelishigi)",
+      "ru": "пользоваться, извлекать пользу из (+ исх. п.)",
+      "exampleTr": "Üniversite kütüphanesine kayıtlı bütün araştırmacılar, uluslararası dijital dergi veri tabanlarından ücretsiz olarak yararlanabilmektedir.",
+      "exampleUz": "Universitet kutubxonasiga a’zo barcha tadqiqotchilar xalqaro raqamli jurnallar ma’lumotlar bazasidan bepul foydalanishlari mumkin.",
+      "exampleRu": "Все исследователи, зарегистрированные в университетской библиотеке, могут бесплатно пользоваться международными базами научных журналов.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_043",
+      "lemma": "anlatım bozukluğu",
+      "pos": "tamlama",
+      "uz": "uslubiy-sintaktik xato, nutqiy buzilish",
+      "ru": "речевая / стилистико-синтаксическая ошибка",
+      "exampleTr": "Metni teslim etmeden önce sesli olarak okumak, gereksiz sözcük kullanımından doğan pek çok anlatım bozukluğunu yakalamayı kolaylaştırır.",
+      "exampleUz": "Matnni topshirishdan oldin ovoz chiqarib o‘qish ortiqcha so‘z qo‘llashdan kelib chiqadigan ko‘plab uslubiy xatolarni ilg‘ashni osonlashtiradi.",
+      "exampleRu": "Чтение текста вслух перед сдачей помогает легко выловить множество речевых ошибок, вызванных плеоназмом.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_044",
+      "lemma": "özne-yüklem uyumu",
+      "pos": "tamlama",
+      "uz": "ega va kesim moslashuvi",
+      "ru": "согласование подлежащего и сказуемого",
+      "exampleTr": "Türkçede insan dışındaki çoğul varlıklar özne olduğunda yüklemin genellikle tekil çekimlenmesi özne-yüklem uyumu kuralının temelidir.",
+      "exampleUz": "Turk tilida insondan boshqa ko‘plikdagi narsalar ega bo‘lganda kesimning odatda birlikda tuslanishi ega-kesim moslashuvi qoidasining asosidir.",
+      "exampleRu": "В турецком языке при неодушевлённом подлежащем во множественном числе сказуемое обычно ставится в единственном числе — это основа правила согласования.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_045",
+      "lemma": "tümleç eksikliği",
+      "pos": "tamlama",
+      "uz": "to‘ldiruvchi yetishmasligi (qo‘shma gapdagi sintaktik xato)",
+      "ru": "пропуск дополнения (синтаксическая ошибка)",
+      "exampleTr": "Farklı hâl eki isteyen iki fiili aynı isme bağlamak, Türkçe sıralı cümlelerde en sık karşılaşılan tümleç eksikliği hatasına yol açar.",
+      "exampleUz": "Turli kelishik talab qiladigan ikkita fe’lni bitta otga bog‘lash turkcha bog‘langan qo‘shma gaplarda eng ko‘p uchraydigan to‘ldiruvchi yetishmasligi xatosiga olib keladi.",
+      "exampleRu": "Присоединение двух глаголов с разным падежным управлением к одному существительному ведёт к самой частой в турецком ошибке пропуска дополнения.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_046",
+      "lemma": "çatı uyuşmazlığı",
+      "pos": "tamlama",
+      "uz": "fe’l nisbatlari nomuvofiqligi (aniq va majhul nisbat aralashuvi)",
+      "ru": "несогласованность глагольных залогов",
+      "exampleTr": "Yan cümledeki fiilimsi etken iken temel yüklemi edilgen kurmak, resmî raporlarda sıklıkla görülen bir çatı uyuşmazlığı doğurur.",
+      "exampleUz": "Ergash gapdagi sifatdosh/ravishdosh aniq nisbatda turib, bosh kesimni majhul nisbatda tuzish rasmiy hisobotlarda ko‘p uchraydigan nisbat nomuvofiqligini keltirib chiqaradi.",
+      "exampleRu": "Сочетание действительного залога в придаточной части со страдательным в главном сказуемом порождает частую в официальных отчётах несогласованность залогов.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_22_047",
+      "lemma": "bire bir çeviri",
+      "pos": "tamlama",
+      "uz": "so‘zma-so‘z tarjima, sintaktik kalka",
+      "ru": "дословный перевод, синтаксическая калька",
+      "exampleTr": "Özbekçeden Türkçeye yapılan bire bir çeviri, ortak kökenli sözcükler yüzünden ilk bakışta doğru görünse de doğal deyim yapısını bozar.",
+      "exampleUz": "O‘zbek tilidan turk tiliga qilingan so‘zma-so‘z tarjima umumiy o‘zakli so‘zlar sababli bir qarashda to‘g‘ri ko‘rinsa-da, tabiiy ibora qurilishini buzadi.",
+      "exampleRu": "Дословный перевод с узбекского на турецкий из-за общих корней на первый взгляд кажется верным, но нарушает естественную идиоматику.",
+      "topic": "O‘zbek tilida so‘zlashuvchilarning B2 bosqichidagi sintaktik kalkalarini bartaraf etish",
+      "cefrLevel": "B2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_b2_22_1",
+      "front": "Karar almak",
+      "ipa": "[ka-RAR al-mak]",
+      "partOfSpeech": "fiil",
+      "backUz": "Qaror qabul qilmoq (*karar kabul etmek* kalkasi o‘rniga)",
+      "backRu": "Принимать решение (вместо кальки *karar kabul etmek*)",
+      "example": "Yönetim kurulu, uzun değerlendirmenin ardından iki yeni araştırma bursu açmak konusunda oy birliğiyle karar aldı.",
+      "exampleUz": "Boshqaruv kengashi uzoq muhokamadan so‘ng ikkita yangi tadqiqot stipendiyasi ochish borasida bir ovozdan qaror qabul qildi.",
+      "exampleRu": "После долгого обсуждения совет директоров единогласно принял решение учредить две новые исследовательские стипендии."
+    },
+    {
+      "id": "fc_tr_b2_22_2",
+      "front": "Soru yöneltmek",
+      "ipa": "[so-RU yö-nelt-mek]",
+      "partOfSpeech": "deyim",
+      "backUz": "Savol bermoq, rasmiy savol yo‘llamoq (*soru vermek* kalkasi o‘rniga)",
+      "backRu": "Задавать / адресовать вопрос (вместо кальки *soru vermek*)",
+      "example": "Seminer sonunda dinleyiciler konuşmacıya derlem yöntemi hakkında ayrıntılı sorular yöneltti.",
+      "exampleUz": "Seminar yakunida tinglovchilar ma’ruzachiga korpus metodi haqida batafsil savollar berdi.",
+      "exampleRu": "В конце семинара слушатели адресовали докладчику подробные вопросы о корпусной методике."
+    },
+    {
+      "id": "fc_tr_b2_22_3",
+      "front": "Tedbir almak",
+      "ipa": "[ted-BİR al-mak]",
+      "partOfSpeech": "deyim",
+      "backUz": "Chora ko‘rmoq (*tedbir görmek* kalkasi o‘rniga)",
+      "backRu": "Принимать меры (вместо кальки *tedbir görmek*)",
+      "example": "Veri güvenliği uzmanlarının uyarısı üzerine kurum, olası saldırılara karşı acil tedbirler aldı.",
+      "exampleUz": "Ma’lumotlar xavfsizligi mutaxassislarining ogohlantirishidan so‘ng tashkilot ehtimoliy hujumlarga qarshi shoshilinch choralar ko‘rdi.",
+      "exampleRu": "После предупреждения экспертов по безопасности данных ведомство приняло срочные меры против возможных атак."
+    },
+    {
+      "id": "fc_tr_b2_22_4",
+      "front": "Sonuca varmak",
+      "ipa": "[so-nu-CA var-mak]",
+      "partOfSpeech": "deyim",
+      "backUz": "Xulosaga kelmoq, natijaga erishmoq (*sonuca gelmek* kalkasi o‘rniga)",
+      "backRu": "Приходить к выводу / итогу (вместо кальки *sonuca gelmek*)",
+      "example": "İki yüz kırk metni karşılaştıran araştırmacılar, hataların çoğunun bire bir çeviriden doğduğu sonucuna vardı.",
+      "exampleUz": "Ikki yuz qirqta matnni qiyoslagan tadqiqotchilar xatolarning aksariyati so‘zma-so‘z tarjimadan kelib chiqqan degan xulosaga keldi.",
+      "exampleRu": "Сопоставив двести сорок текстов, исследователи пришли к выводу, что большинство ошибок вызвано дословным переводом."
+    },
+    {
+      "id": "fc_tr_b2_22_5",
+      "front": "Maruz kalmak",
+      "ipa": "[ma:-RUZ kal-mak]",
+      "partOfSpeech": "fiil",
+      "backUz": "Duchor bo‘lmoq, ta’sir ostida qolmoq (-a jo‘nalish kelishigi bilan; «ma’ruza» emas!)",
+      "backRu": "Подвергаться воздействию (+ дат. п.; НЕ путать с «лекция»!)",
+      "example": "Bire bir çeviri yapan adaylar, yazma değerlendirmesinde gereksiz puan kayıplarına maruz kalıyor.",
+      "exampleUz": "So‘zma-so‘z tarjima qiladigan nomzodlar yozuv baholashida ortiqcha ball yo‘qotishlariga duchor bo‘lmoqda.",
+      "exampleRu": "Кандидаты, прибегающие к дословному переводу, подвергаются ненужным потерям баллов при оценке письма."
+    },
+    {
+      "id": "fc_tr_b2_22_6",
+      "front": "Başa çıkmak",
+      "ipa": "[ba-ŞA çık-mak]",
+      "partOfSpeech": "deyim",
+      "backUz": "Uddasidan chiqmoq, yengib o‘tmoq (-la ko‘makchisi bilan)",
+      "backRu": "Справляться с чем-либо (+ послелог ile / -la)",
+      "example": "Düzenli geri bildirim alan öğrenciler, söz dizimi kalkalarıyla çok daha kolay başa çıkıyor.",
+      "exampleUz": "Muntazam fikr-mulohaza oladigan talabalar sintaktik kalkalarni ancha oson yengib o‘tmoqda.",
+      "exampleRu": "Студенты, получающие регулярную обратную связь, гораздо легче справляются с синтаксическими кальками."
+    },
+    {
+      "id": "fc_tr_b2_22_7",
+      "front": "Anlatım bozukluğu",
+      "ipa": "[an-la-TIM bo-zuk-lu-u]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Uslubiy-sintaktik xato, nutqiy buzilish",
+      "backRu": "Речевая или стилистико-синтаксическая ошибка",
+      "example": "Taslağı teslim etmeden önce sesli okumak, cümle içindeki pek çok anlatım bozukluğunu fark etmeyi sağlar.",
+      "exampleUz": "Qoralamani topshirishdan avval ovoz chiqarib o‘qish gap ichidagi ko‘plab uslubiy xatolarni ilg‘ashga imkon beradi.",
+      "exampleRu": "Чтение черновика вслух перед сдачей позволяет заметить многие речевые ошибки внутри предложения."
+    },
+    {
+      "id": "fc_tr_b2_22_8",
+      "front": "Çatı uyuşmazlığı",
+      "ipa": "[ça-TI u-yuş-maz-lı-ı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Fe’l nisbatlari nomuvofiqligi (ergash va bosh gapda aniq–majhul nisbat aralashuvi)",
+      "backRu": "Несогласованность глагольных залогов (актива и пассива)",
+      "example": "«Belgeler incelendikten sonra başvuruda bulundular» cümlesinde edilgen ve etken yapılar çakıştığı için çatı uyuşmazlığı vardır.",
+      "exampleUz": "«Belgeler incelendikten sonra başvuruda bulundular» gapida majhul va aniq tuzilmalar to‘qnashgani uchun nisbat nomuvofiqligi mavjud.",
+      "exampleRu": "В предложении «Belgeler incelendikten sonra başvuruda bulundular» есть несогласованность залогов из-за столкновения пассива и актива."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_b2_22_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Aslı: Seminerdeki sunum taslağımda «Öğrencilere yeni olanak sağlıyor ve her aşamada destekliyor» yazdım; ayrıca «Bu durumdan kayıtsız kalamayız» dedim. Sence düzeltmem gereken bir yer var mı?",
+        "Burak: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Burakning ham «tümleç eksikliği» ni, ham kelishik boshqaruvini aniq tuzatib beruvchi B2 javobini tanlang:",
+      "textRu": "Выберите ответ Бурака уровня B2, точно исправляющий и пропуск дополнения («tümleç eksikliği»), и падежное управление:",
+      "options": [
+        "İki küçük düzeltme öneririm: ilk cümlede tümleç eksikliği var, «öğrencilere olanak sağlıyor ve onları destekliyor» demelisin; ikincide ise «kayıtsız kalmak» ayrılma değil yönelme eki ister, yani «bu duruma kayıtsız kalamayız» olmalıdır.",
+        "İlk cümle kusursuz, ikincide ise «bu durumla kayıtsız kalamayız» yazarsan çatı uyuşmazlığı da düzelir.",
+        "«Olanak sağlıyor» yerine «şart yaratıyor» yazmalısın, «bu durumdan kayıtsız kalamayız» ise tamamen doğrudur.",
+        "İlk cümlede özne-yüklem uyumu bozulmuş, yüklemi «destekliyorlar» yapıp ikinci cümleyi «bu durumu kayıtsız kalamayız» şeklinde değiştir."
+      ],
+      "correctIndex": 0,
+      "explanation": "1) «olanak sağlamak» (-a: öğrencilere), «desteklemek» esa (-ı: onları) talab qiladi — shuning uchun «onları» kiritilmasa «tümleç eksikliği» yuzaga keladi. 2) «kayıtsız kalmak» chiqish (-dan) emas, jo‘nalish (-a) kelishigi bilan ishlatiladi: «bu duruma kayıtsız kalamayız».",
+      "explanationRu": "1) «olanak sağlamak» требует -a («öğrencilere»), а «desteklemek» — -ı («onları»), иначе возникает пропуск дополнения. 2) «kayıtsız kalmak» требует дательного падежа (-a): «bu duruma kayıtsız kalamayız».",
+      "explanations": [
+        "To‘g‘ri! Ham «tümleç eksikliği» («onları destekliyor»), ham «-a kayıtsız kalmak» («bu duruma») aniq tushuntirilgan.",
+        "Birinchi gapda «onları» yetishmaydi, «kayıtsız kalmak» esa «-la» emas, «-a» kelishigini oladi.",
+        "«olanak sağlamak» tabiiy turkcha kollokatsiya, «bu durumdan kayıtsız» esa xato boshqaruv.",
+        "«bu durumu kayıtsız kalamayız» tushum kelishigi bilan noto‘g‘ri."
+      ]
+    },
+    {
+      "id": "q_tr_b2_22_m2",
+      "skillDomain": "grammar",
+      "questionType": "word_match",
+      "difficulty": "medium",
+      "text": "Har bir B2 turkcha fe’l birikmasini u talab qiladigan to‘g‘ri kelishik yoki ko‘makchi bilan juftlang:",
+      "textRu": "Сопоставьте каждую турецкую глагольную конструкцию уровня B2 с требуемым падежом или послелогом:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "maruz kalmak / sadık kalmak / sahip çıkmak",
+          "right": "-a / -e (jo‘nalish kelishigi: eleştiriye, mirasa)"
+        },
+        {
+          "id": "p2",
+          "left": "mahrum kalmak / yoksun kalmak / yararlanmak",
+          "right": "-dan / -den (chiqish kelishigi: kaynaklardan)"
+        },
+        {
+          "id": "p3",
+          "left": "başa çıkmak",
+          "right": "-la / -le / ile (vosita-birgalik: zorluklarla)"
+        },
+        {
+          "id": "p4",
+          "left": "farkında olmak",
+          "right": "-ın / -in (qaratqich kelishigi: farkların)"
+        }
+      ],
+      "explanation": "-a maruz/sadık kalmak va sahip çıkmak; -dan mahrum/yoksun kalmak va yararlanmak; -la başa çıkmak; -ın farkında olmak.",
+      "explanationRu": "-a maruz/sadık kalmak, sahip çıkmak; -dan mahrum/yoksun kalmak, yararlanmak; -la başa çıkmak; -ın farkında olmak."
+    },
+    {
+      "id": "q_tr_b2_22_m3",
+      "skillDomain": "grammar",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Quyidagi rasmiy gaplardan qaysi biri «özne-yüklem uyumu», «tümleç eksikliği» va «çatı uyuşmazlığı» jihatidan 100% XATOSIZ tuzilgan?",
+      "textRu": "Какое из официальных предложений на 100% свободно от ошибок согласования подлежащего и сказуемого, пропуска дополнения и несогласованности залогов?",
+      "options": [
+        "Yeni başvuru belgeleri eksiksiz yüklendikten sonra adaylara sınav giriş hakkı tanındı.",
+        "Yeni başvuru belgeleri eksiksiz yüklendikten sonra komisyon hemen yeni bir başvuruda bulundular.",
+        "Eğitim verileri dün açıklandılar ve gençlere önemli deneyim kazanıp onları desteklendi.",
+        "Uzmanlara ayrıntılı eleştiriler yöneltti ve hemen onlara yararlanarak teklifte bulunuldu."
+      ],
+      "correctIndex": 0,
+      "explanation": "«belgeleri ... yüklendikten sonra» (majhul + insondan boshqa ko‘plik ega) va «adaylara sınav giriş hakkı tanındı» (majhul + birlik kesim, -a boshqaruvi to‘g‘ri) — barcha uchala sintaktik mezon bo‘yicha 100% to‘g‘ri!",
+      "explanationRu": "В первом предложении соблюдены пассивный залог в обеих частях («yüklendikten sonra ... tanındı»), единственное число сказуемого при неодушевлённом подлежащем и верное управление «-a hak tanımak».",
+      "explanations": [
+        "To‘g‘ri! Majhul + majhul («yüklendikten sonra ... tanındı»), birlik kesim va aniq kelishik boshqaruvi mukammal.",
+        "«yüklendikten sonra» (majhul) + «bulundular» (aniq) = «çatı uyuşmazlığı»; bundan tashqari «komisyon» bilan «bulundular» moslashmaydi.",
+        "«verileri ... açıklandılar» («özne-yüklem uyumu» buzilgan) va «kazanıp ... desteklendi» («çatı uyuşmazlığı»).",
+        "«onlara yararlanarak» xato kelishik (-dan yararlanmak) va «yöneltti» (aniq) + «bulunuldu» (majhul) = «çatı uyuşmazlığı»."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_b2_22_reinf",
+    "skillDomain": "grammar",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Kiberxavflardan xabardor bo‘lgan, raqamli manbalardan unumli foydalangan va muammolarga befarq qolmagan muassasalar inqirozlarni muvaffaqiyatli yengib o‘tadi» gapining eng aniq B2 turkcha ifodasi qaysi?",
+    "textRu": "Закрепление: выберите наиболее точный турецкий перевод уровня B2 для фразы «Учреждения, осведомлённые о киберрисках, эффективно пользующиеся цифровыми ресурсами и не остающиеся равнодушными к проблемам, успешно справляются с кризисами»:",
+    "options": [
+      "Siber risklerden haberdar olan, dijital kaynaklardan verimli yararlanan ve sorunlara kayıtsız kalmayan kurumlar, krizlerle başarıyla başa çıkar.",
+      "Siber risklere haberdar olan, dijital kaynakları verimli yararlanan ve sorunlardan kayıtsız kalmayan kurumlar, krizleri başarıyla başa çıkarlar.",
+      "Siber risklerin haberdar olan, dijital kaynaklara yararlanan ve sorunlarla kayıtsız kalmayan kurumlar, krizlerden başa çıkar.",
+      "Siber risklerle haberdar olan, dijital kaynaklarda yararlanan ve sorunları kayıtsız kalmayan kurumlar, krizlere başa çıkar."
+    ],
+    "correctIndex": 0,
+    "explanation": "Barcha to‘rtta kelishik boshqaruvi mukammal mos: «-dan haberdar olmak» (risklerden), «-dan yararlanmak» (kaynaklardan), «-a kayıtsız kalmak» (sorunlara), «-la başa çıkmak» (krizlerle) + insondan boshqa ko‘plik «kurumlar» bilan birlik kesim «başa çıkar»!",
+    "explanationRu": "Идеально соблюдены все четыре схемы управления («-dan haberdar olmak», «-dan yararlanmak», «-a kayıtsız kalmak», «-la başa çıkmak») и единственное число сказуемого при «kurumlar».",
+    "explanations": [
+      "To‘g‘ri! To‘rtala kelishik boshqaruvi ham, ega-kesim moslashuvi ham («kurumlar ... başa çıkar») 100% to‘g‘ri.",
+      "To‘rtala boshqaruv ham xato («risklere», «kaynakları», «sorunlardan», «krizleri»).",
+      "«risklerin», «kaynaklara», «sorunlarla», «krizlerden» — barchasi noto‘g‘ri kelishiklar.",
+      "«risklerle», «kaynaklarda», «sorunları», «krizlere» — barchasi noto‘g‘ri kelishiklar."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "maruz",
+      "turkishMeaningUz": "duchor bo‘lgan, tashqi yoki salbiy ta’sir ostida qolgan (-a maruz kalmak)",
+      "turkishMeaningRu": "подвергшийся воздействию / критике / риску (-a maruz kalmak)",
+      "uzbekLookalike": "ma’ruza",
+      "uzbekMeaning": "leksiya, ilmiy nutq yoki doklad (TR: ders / bildiri / sunum)",
+      "exampleTr": "Gerekli güvenlik tedbirlerini almayan kurumlar ciddi veri ihlallerine maruz kalabilir."
+    },
+    {
+      "turkish": "teklif",
+      "turkishMeaningUz": "rasmiy taklif, loyiha yoki shartnoma tashabbusi (teklifte bulunmak)",
+      "turkishMeaningRu": "деловое предложение, инициатива, оферта (teklifte bulunmak)",
+      "uzbekLookalike": "taklif (mehmonga)",
+      "uzbekMeaning": "to‘y, ziyofat yoki tadbirga chaqirish (TR: davet / davet etmek)",
+      "exampleTr": "Konuk üniversite, ortak yaz okulu düzenlemek için rektörlüğe resmî teklifte bulundu."
+    },
+    {
+      "turkish": "kayıtsız",
+      "turkishMeaningUz": "befarq, loqayd (-a kayıtsız kalmak); shuningdek ro‘yxatga olinmagan",
+      "turkishMeaningRu": "равнодушный, безучастный (-a kayıtsız kalmak); также незарегистрированный",
+      "uzbekLookalike": "qaydsiz",
+      "uzbekMeaning": "faqat hujjatda qayd etilmagan, ro‘yxatsiz",
+      "exampleTr": "İklim krizinin tarım üzerindeki etkilerine kayıtsız kalmak uzun vadede ağır sonuçlar doğurur."
+    }
+  ],
+  "coversAuditGaps": [
+    "Eliminating Uzbek L1 support-verb calques at B2 (karar almak vs *karar kabul etmek*, tedbir almak vs *tedbir görmek*, soru/eleştiri yöneltmek vs *soru vermek*, sonuca varmak vs *sonuca gelmek*, etki yaratmak, hizmet/destek vermek, katkı sunmak, deneyim kazanmak, başarı elde etmek, olanak sağlamak, -da bulunmak constructions)",
+    "B2 four-way verb case-government mastery for Uzbek learners (-a maruz/sadık/kayıtsız kalmak & sahip çıkmak; -dan mahrum/yoksun kalmak, haberdar olmak & yararlanmak; -la başa çıkmak; -ın farkında olmak)",
+    "Diagnosing and repairing clause-level Turkish anlatım bozukluğu (özne-yüklem uyumu with non-human plural subjects, tümleç eksikliği in coordinated clauses with differing verb government, and çatı uyuşmazlığı across subordinate and main clauses)"
+  ],
+  "culturalNoteUz": "Turkiya universitetlarida va TYS yozma imtihonlarida «anlatım bozukluğu» (uslubiy-sintaktik buzilishlar) alohida baholash mezoni sanaladi. Qardosh tillar vakillari ko‘pincha boy lug‘atga ega bo‘lsalar-da, o‘z ona tilidagi ko‘makchi fe’l va kelishik qoliplarini sezdirmay o‘tkazib yuboradilar. Turkiyalik muharrirlar matnni topshirishdan oldin uni ovoz chiqarib o‘qish va «karar almak / tedbir almak / -a maruz kalmak / çatı uyumu» bo‘yicha tekshirishni oltin qoida deb biladilar.",
+  "culturalNoteRu": "В турецких университетах и на письменном экзамене TYS синтаксико-стилистическая точность («anlatım bozukluğu») является отдельным критерием оценки. Носители родственных тюркских языков часто владеют богатой лексикой, но незаметно переносят родные глагольные и падежные модели. Турецкие редакторы считают золотым правилом прочтение черновика вслух и проверку глагольных коллокаций, падежного управления и согласования залогов перед сдачей.",
+  "reviewStatus": "published"
+}

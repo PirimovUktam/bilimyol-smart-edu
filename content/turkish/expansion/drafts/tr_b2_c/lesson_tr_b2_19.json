@@ -1,0 +1,1277 @@
+{
+  "id": "lesson_tr_b2_19",
+  "skillId": "skill_tr_writing",
+  "skillDomain": "writing",
+  "cefrLevel": "B2",
+  "estimatedMinutes": 28,
+  "episodeTitle": "19-qism · Argumentativ esse ustaxonasi: tezis, qarshi dalil va raddiya",
+  "title": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+  "titleRu": "Аргументативное эссе (160+ слов) на основе тезиса, контраргумента и опровержения (çürütme)",
+  "summary": "Argumentativ esse (tartışmacı anlatım / düşünce yazısı) arxitekturasi: tezis jumlasi (tez cümlesi), abzats mavzu jumlasi (konu cümlesi), dalillash va aniqlashtirish (temellendirmek, somutlaştırmak, pekiştirmek, kanıta dayalı, somut veri, istatistik, atıf yapmak, kaynakça), qarshi dalil va raddiya (karşı argüman, çürütme, geçersiz kılmak, zayıflatmak, sağlam / mesnetsiz), mantiqiy tahlil va xatolardan saqlanish (tümdengelim, tümevarım, akıl yürütme, mantık hatası, aşırı genelleme, eleştirel düşünme, çözümleme, sentez) hamda matn yaxlitligi (bağdaşıklık, bağlaşıklık, geçiş ifadesi: her şeyden önce, ek olarak, daha doğrusu, bir başka deyişle, başka bir ifadeyle, nihayetinde, son olarak, özetlemek gerekirse).",
+  "summaryRu": "Архитектура аргументативного эссе (tartışmacı anlatım / düşünce yazısı): тезисное и тематическое предложения (tez cümlesi, konu cümlesi), обоснование с опорой на данные и ссылки (temellendirmek, somutlaştırmak, somut veri, istatistik, atıf yapmak, kaynakça), контраргумент и опровержение (karşı argüman, çürütme, geçersiz kılmak), логические модели (tümdengelim, tümevarım, aşırı genelleme, mantık hatası) и связность текста (bağdaşıklık, bağlaşıklık, geçiş ifadesi).",
+  "canDoUz": "Dolzarb ijtimoiy yoki akademik mavzuda aniq tezis, statistik dalillar, qarshi dalil va mantiqiy raddiya («çürütme») hamda yuqori darajali bog‘lamalarni qo‘llab, koheziya («bağlaşıklık») va kogerentlik («bağdaşıklık») talablariga javob beradigan 160+ so‘zlik argumentativ turkcha esse yoza olaman.",
+  "canDoRu": "Могу написать аргументативное эссе на турецком языке объёмом от 160 слов с чётким тезисом, статистическим обоснованием, контраргументом, логическим опровержением («çürütme») и высокой связностью («bağlaşıklık» и «bağdaşıklık»).",
+  "sceneVisualId": "scene_problem_solution",
+  "sceneVisualAltUz": "Akademik yozuv ustaxonasida ustoz va uch talabaning doskadagi tezis, qarshi dalil va raddiya sxemasi yonida 160+ so‘zlik argumentativ esse qoralamasini tahlil qilayotgan sahnasi.",
+  "sceneVisualAltRu": "Преподаватель и трое студентов в мастерской академического письма разбирают черновик аргументативного эссе рядом со схемой «тезис — контраргумент — опровержение».",
+  "hookUz": "Ko‘pchilik talabalar B2 yoki TYS yozma qismida fikrini chiroyli boshlaydi, ammo qarshi tomon dalilini («karşı argüman») kiritgach unga mantiqiy raddiya («çürütme») bermay qoldiradi yoki haddan tashqari umumlashtirish («aşırı genelleme») xatosiga yo‘l qo‘yadi. Bugun Prof. Zeynep, Kerem, Ece va Burak bilan yozuv ustaxonasida «4 kunlik ish haftasi» haqidagi esse qoralamasini qayta ishlab, 160+ so‘zlik kuchli argumentativ esse formulasini o‘zlashtiramiz!",
+  "hookRu": "Многие кандидаты на B2 и TYS хорошо начинают эссе, но вводят контраргумент без логического опровержения («çürütme») или допускают чрезмерное обобщение («aşırı genelleme»). Сегодня с проф. Зейнеп, Керемом, Эдже и Бураком разберём черновик эссе о четырёхдневной рабочей неделе и освоим формулу убедительного эссе от 160 слов!",
+  "dialogueAudioId": "audio_tr_b2_19",
+  "dialogueLines": [
+    {
+      "speaker": "Prof. Zeynep",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Arkadaşlar, bugünkü yazma atölyemizde Kerem'in dört günlük çalışma haftası üzerine hazırladığı düşünce yazısını derinlemesine inceleyeceğiz. İyi bir tartışmacı anlatım oluştururken yalnızca açıklayıcı anlatım ile yetinilmez; her şeyden önce net bir tez cümlesi kurulur ve tüm paragraflar bu ana savunma etrafında örülür.",
+      "uz": "Do‘stlar, bugungi yozuv ustaxonamizda Keremning to‘rt kunlik ish haftasi haqida tayyorlagan mulohaza maqolasini chuqur tahlil qilamiz. Yaxshi argumentativ bayon tuzishda faqat izohlovchi bayon bilan cheklanilmaydi; eng avvalo aniq tezis jumlasi tuziladi va barcha xatboshilar shu asosiy himoya atrofida to‘qiladi.",
+      "ru": "Друзья, на сегодняшнем семинаре по письму мы углублённо разберём аналитическое эссе Керема о четырёхдневной рабочей неделе. При создании сильного аргументативного текста не ограничиваются объяснительным изложением: прежде всего формулируется чёткий тезис, и все абзацы выстраиваются вокруг этой основной линии защиты."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Hocam, taslağımda önce verimlilik artışını anlattım, ardından ikinci paragrafta karşı argüman olarak hizmet sektöründeki vardiya zorluğuna yer verdim. Ne var ki metni yeniden okuduğumda ikna gücünün biraz zayıf kaldığını hissettim; nerede eksik bıraktım acaba?",
+      "uz": "Ustoz, qoralamamda avval samaradorlik o‘sishini tushuntirdim, so‘ng ikkinchi xatboshida qarshi dalil sifatida xizmat ko‘rsatish sohasidagi smena qiyinchiligini keltirdim. Biroq matnni qayta o‘qiganimda ishontirish quvvati biroz zaif qolganini his qildim; qayerda kamchilik qoldirdim ekan?",
+      "ru": "Профессор, в черновике я сначала описал рост производительности, а затем во втором абзаце привёл как контраргумент сложность сменного графика в сфере услуг. Однако при повторном чтении я почувствовал, что сила убеждения оказалась слабоватой — что именно я упустил?"
+    },
+    {
+      "speaker": "Ece",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Kerem, konu cümlesi seçimin oldukça açık; oysaki üçüncü paragrafta ciddi bir mantık hatası yapmışsın. Birkaç teknoloji şirketinin başarısına bakarak bütün sektörlerin aynı hızla dört güne geçebileceğini yazmışsın; bu klasik bir aşırı genelleme örneğidir. Kanıta dayalı bir çözümleme yapılmadığı takdirde mesnetsiz görünen bu tür iddialar tüm savunmayı zayıflatır.",
+      "uz": "Kerem, abzats mavzu jumlasini tanlashing ancha ravshan; vaholanki uchinchi xatboshida jiddiy mantiqiy xatoga yo‘l qo‘yibsan. Bir nechta texnologiya kompaniyasining muvaffaqiyatiga qarab barcha sohalar bir xil tezlikda to‘rt kunga o‘ta oladi deb yozibsan; bu klassik haddan tashqari umumlashtirish namunasidir. Dalillarga asoslangan tahlil qilinmagan taqdirda asossiz ko‘rinadigan bunday da’volar butun himoyani zaiflashtiradi.",
+      "ru": "Керем, выбор тематических предложений у тебя довольно ясный, однако в третьем абзаце ты допустил серьёзную логическую ошибку. По успеху нескольких технологических компаний ты заявил, что все отрасли смогут с той же скоростью перейти на четыре дня — это классическое чрезмерное обобщение. Если не провести доказательный анализ, такие голословные утверждения ослабляют всю защиту."
+    },
+    {
+      "speaker": "Burak",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Ece'ye ek olarak şunu da belirteyim: karşı argüman paragrafında vardiya zorluğunu yazmışsın ama güçlü bir çürütme eklememişsin. Karşı tezi yalnızca aktarıp bırakırsan okur kendi kendine şu soruyu sorar: o hâlde neden senin tezini seçeyim? Daha doğrusu, karşı iddiayı somut veri ve karşılaştırmalı bir istatistik ile geçersiz kılman, bir başka deyişle sınırlılığını göstermen gerekir.",
+      "uz": "Ecening fikriga qo‘shimcha ravishda shuni ham aytay: qarshi dalil xatboshisida smena qiyinchiligini yozibsan, lekin kuchli raddiya qo‘shmabsan. Qarshi tezisni shunchaki keltirib qoldirsang, o‘quvchi o‘ziga: unday bo‘lsa nega sening tezisingni tanlashim kerak, degan savolni beradi. Aniqrog‘i, qarshi da’voni aniq faktik ma’lumot va qiyosiy statistika bilan puchga chiqarishing, boshqacha aytganda, uning cheklanganligini ko‘rsatishing kerak.",
+      "ru": "В дополнение к Эдже отмечу ещё одно: в абзаце с контраргументом ты описал трудность сменного графика, но не добавил сильного опровержения. Если просто изложить встречный тезис и оставить его без ответа, читатель спросит: почему тогда я должен принять твою позицию? Точнее говоря, нужно опровергнуть встречный довод конкретными данными и сравнительной статистикой — иными словами, показать его ограниченность."
+    },
+    {
+      "speaker": "Prof. Zeynep",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Burak tam isabetli bir tespit yaptı. Peki çürütme paragrafını nasıl sağlam biçimde temellendirebiliriz? Önce karşı görüşün haklılık payı tanınır, ardından buna karşılık veya ne var ki gibi bir geçiş ifadesi ile dönüşüm yapılır. Örneğin, hastanelerde ve lojistikte esnek dönüşümlü vardiya uygulayan pilot kurumların hizmet saatlerini kısmadan çalışan tükenmişliğini yüzde otuz iki azalttığına dair rapora atıf yapmak argümanı somutlaştırır ve pekiştirir.",
+      "uz": "Burak juda aniq xulosa chiqardi. Xo‘sh, raddiya xatboshisini qanday qilib puxta asoslashimiz mumkin? Avval qarshi fikrning haqli ulushi tan olinadi, so‘ng «buna karşılık» yoki «ne var ki» kabi o‘tish iborasi bilan burilish qilinadi. Masalan, shifoxonalar va logistikada moslashuvchan almashinuvchi smena qo‘llagan tajriba muassasalari xizmat soatlarini qisqartirmasdan xodimlarning kasbiy toliqishini o‘ttiz ikki foizga kamaytirgani haqidagi hisobotga havola berish dalilni aniqlashtiradi va mustahkamlaydi.",
+      "ru": "Бурак попал точно в цель. Как же основательно обосновать абзац с опровержением? Сначала признаётся рациональная часть встречного мнения, затем через переходную связку вроде «buna karşılık» или «ne var ki» делается поворот. Например, ссылка на отчёт о том, что пилотные клиники и логистические центры с гибкой ротацией смен снизили выгорание персонала на 32% без сокращения часов работы, конкретизирует и усиливает аргумент."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Anladım, hocam! Yani tümevarım yönteminde birkaç gözlemden aşırı genelleme yapmak yerine, önce genel ilkeyi koyan bir tümdengelim akıl yürütmesiyle ilerleyip bunu kapsayıcı bir istatistik ile desteklemeliyim. Peki kaynakça ve atıf konusunda TYS düzeyinde ne kadar ayrıntı beklenir?",
+      "uz": "Tushundim, ustoz! Demak, induksiya usulida bir nechta kuzatuvdan haddan tashqari umumlashtirish qilish o‘rniga, avval umumiy tamoyilni qo‘yadigan deduksiya mulohazasi bilan yurib, uni qamrovli statistika bilan qo‘llab-quvvatlashim kerak. Xo‘sh, adabiyotlar ro‘yxati va havola borasida TYS darajasida qanchalik tafsilot kutiladi?",
+      "ru": "Понял, профессор! Значит, вместо чрезмерного обобщения на основе пары наблюдений при индукции мне стоит опираться на дедуктивное рассуждение от общего принципа и подкреплять его репрезентативной статистикой. А какая степень детализации библиографии и ссылок ожидается на уровне TYS?"
+    },
+    {
+      "speaker": "Burak",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Sınav ortamında uzun bir akademik kaynakça listesi yazılmaz; başka bir ifadeyle kurum adı ve araştırma bağlamını cümle içinde doğal biçimde anmak yeterlidir. Her ne kadar resmî makalelerde dipnot ve kaynakça zorunlu olsa da yüz altmış ile iki yüz elli sözcüklük bir düşünce yazısında odak noktası eleştirel düşünme ve tutarlı akıl yürütmedir.",
+      "uz": "Imtihon sharoitida uzun akademik adabiyotlar ro‘yxati yozilmaydi; boshqa ibora bilan aytganda, tashkilot nomi va tadqiqot kontekstini gap ichida tabiiy keltirish yetarli. Garchi rasmiy maqolalarda izoh va bibliografiya majburiy bo‘lsa-da, bir yuz oltmishdan ikki yuz ellik so‘zgacha bo‘lgan mulohaza maqolasida asosiy e’tibor tanqidiy fikrlash va izchil mantiqiy mulohazaga qaratiladi.",
+      "ru": "На экзамене длинный список литературы не пишут; иначе говоря, достаточно естественно упомянуть название института и контекст исследования прямо в предложении. Хотя в официальных статьях сноски и библиография обязательны, в эссе объёмом 160–250 слов фокус делается на критическом мышлении и стройном рассуждении."
+    },
+    {
+      "speaker": "Ece",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Bir de metnin dil akışına bakalım: bazı cümlelerin arasındaki zamir ve bağlaç uyumu, yani bağlaşıklık oldukça başarılı. Ne var ki ikinci paragraftan üçüncü paragrafa geçerken anlam bağı kopuyor; bu da bağdaşıklık sorununa işaret ediyor. Uygun bir geçiş ifadesi eklenmediği takdirde okur fikirlerin birbiriyle nasıl bağlantılı olduğunu takip etmekte zorlanır.",
+      "uz": "Yana matnning til ravonligiga qaraylik: ayrim gaplar o‘rtasidagi olmosh va bog‘lovchi uyg‘unligi, ya’ni koheziya («bağlaşıklık») ancha muvaffaqiyatli. Biroq ikkinchi xatboshidan uchinchi xatboshiga o‘tishda mazmun aloqasi uzilib qolyapti; bu esa kogerentlik («bağdaşıklık») muammosidan darak beradi. Mos o‘tish iborasi qo‘shilmagan taqdirda o‘quvchi fikrlar bir-biri bilan qanday bog‘langanini kuzatishda qiynaladi.",
+      "ru": "Посмотрим ещё на связность текста: согласование местоимений и союзов между предложениями, то есть когезия («bağlaşıklık»), у тебя весьма удачна. Однако при переходе от второго абзаца к третьему рвётся смысловая нить — это проблема когерентности («bağdaşıklık»). Без подходящего переходного выражения читателю трудно проследить связь идей."
+    },
+    {
+      "speaker": "Prof. Zeynep",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok değerli bir ayrım yaptın, Ece. Bağlaşıklık cümlelerin dil bilgisel bağlarıdır; bağdaşıklık ise tüm yazının mantıksal bütünlüğüdür. Son olarak, sonuç paragrafında yeni bir örnek açmak yerine «özetlemek gerekirse» veya «nihayetinde» gibi bir kapanış bağlacıyla tez cümlesini ve çürütme bulgularını sentez hâlinde yeniden ifade etmelisin.",
+      "uz": "Juda qimmatli farqlash qilding, Ece. Koheziya («bağlaşıklık») — gaplarning grammatik bog‘lanishi; kogerentlik («bağdaşıklık») esa butun yozuvning mantiqiy yaxlitligidir. Nihoyat, xulosa xatboshisida yangi misol ochish o‘rniga «özetlemek gerekirse» yoki «nihayetinde» kabi yakunlovchi bog‘lama bilan tezis jumlasi va raddiya xulosalarini sintez shaklida qayta ifodalashing kerak.",
+      "ru": "Очень ценное разграничение, Эдже. «Bağlaşıklık» — это грамматические связи между предложениями, а «bağdaşıklık» — логическая цельность всего текста. Наконец, в заключении вместо нового примера следует через итоговую связку «özetlemek gerekirse» или «nihayetinde» синтезировать тезис и итоги опровержения."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Öyleyse taslağı kapsamlı bir revizyondan geçiriyorum: üçüncü paragraftaki aşırı genellemeyi çıkarıp yerine pilot çalışma istatistiğine dayalı güçlü bir çürütme ekleyeceğim, ayrıca geçiş ifadelerini de baştan düzenlettireceğim.",
+      "uz": "Unday bo‘lsa qoralamani keng qamrovli qayta ishlashdan o‘tkazaman: uchinchi xatboshidagi haddan tashqari umumlashtirishni olib tashlab, o‘rniga pilot tadqiqot statistikasiga tayangan kuchli raddiya qo‘shaman, shuningdek o‘tish iboralarini ham boshidan tartibga keltirtiraman.",
+      "ru": "Тогда я проведу масштабную доработку черновика: уберу чрезмерное обобщение из третьего абзаца, добавлю сильное опровержение на основе статистики пилотного исследования и заодно переработаю переходные связки."
+    },
+    {
+      "speaker": "Ece",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Yeni sürümü bitirdiğinde metni hem bana hem Burak'a okutturursan ikna edicilik ve akış açısından son kontrolü memnuniyetle yaparız. Böylece elimizde gerçek bir B2 model metin olur.",
+      "uz": "Yangi variantni tugatganingda matnni ham menga, ham Burakga o‘qittirsang, ishonarlilik va ravonlik jihatidan yakuniy tekshiruvni bajonidil qilib beramiz. Shu tariqa qo‘limizda haqiqiy B2 namuna matni bo‘ladi.",
+      "ru": "Когда закончишь новую версию, дай прочитать её и мне, и Бураку — мы с удовольствием проверим убедительность и плавность. Так у нас получится настоящий образцовый текст уровня B2."
+    },
+    {
+      "speaker": "Prof. Zeynep",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Harika bir ekip çalışması oldu! Unutmayın: sağlam bir tez, dürüst bir karşı argüman, kanıta dayalı bir çürütme ve tutarlı bir sentez bir araya geldiği takdirde her tartışmacı yazı yüksek ikna gücüne ulaşır.",
+      "uz": "Ajoyib jamoaviy ish bo‘ldi! Unutmang: puxta tezis, halol qarshi dalil, dalillarga asoslangan raddiya va izchil sintez birlashgan taqdirda har qanday argumentativ yozuv yuksak ishontirish quvvatiga erishadi.",
+      "ru": "Отличная командная работа! Помните: когда соединяются веский тезис, честный контраргумент, доказательное опровержение и стройный синтез, любой аргументативный текст достигает высокой силы убеждения."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_b2_19_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Yozuv ustaxonasida Ece va Burak Keremning 4 kunlik ish haftasi haqidagi qoralamasida qaysi ikki asosiy nuqsonni aniqladi?",
+    "textRu": "Какие два главных недостатка выявили Эдже и Бурак в черновике Керема о четырёхдневной рабочей неделе?",
+    "options": [
+      "Kerem mavzu jumlalarini umuman yozmagan va adabiyotlar ro‘yxatiga 20 ta kitob qo‘shmagan",
+      "Ece uchinchi xatboshida bir nechta texnologiya firmasidan barcha sohalarga nisbatan «aşırı genelleme» (haddan tashqari umumlashtirish) va «bağdaşıklık» (kogerentlik) uzilishini, Burak esa qarshi dalildan keyin «çürütme» (raddiya) yo‘qligini ko‘rsatdi",
+      "Kerem argumentativ esse o‘rniga shaxsiy kundalik yozgan va birorta ham bog‘lovchi ishlatmagan",
+      "Prof. Zeynep 160 so‘zlik esseda qarshi dalil keltirishni mutlaqo taqiqladi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ece 3-xatboshida bir nechta texnologiya firmasidan barcha sohalarga xulosa chiqarilgan «aşırı genelleme» («mantık hatası») va 2–3-xatboshilar orasidagi «bağdaşıklık» uzilishini; Burak esa «karşı argüman» dan so‘ng aniq statistikali «çürütme» yetishmasligini ko‘rsatdi.",
+    "explanationRu": "Эдже указала на чрезмерное обобщение («aşırı genelleme») в третьем абзаце и разрыв смысловой связности («bağdaşıklık»), а Бурак — на отсутствие опровержения («çürütme») с конкретной статистикой после контраргумента.",
+    "explanations": [
+      "Ece Keremning «konu cümlesi» tanlovi ravshan ekanini e’tirof etdi; Burak esa imtihonda uzun «kaynakça» yozilmasligini aytdi.",
+      "To‘g‘ri! «Aşırı genelleme», «bağdaşıklık» muammosi va «çürütme» yetishmasligi dialogdagi tanqidga 100% mos.",
+      "Keremda grammatik bog‘lanish («bağlaşıklık») ancha yaxshi ekani ta’kidlangan.",
+      "Aksincha, Prof. Zeynep halol «karşı argüman» + «çürütme» kuchli essening majburiy ustuni ekanini ta’kidladi."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "160+ so‘zlik esse · 4 xatboshili model",
+      "badgeRu": "Эссе 160+ слов · Модель из 4 абзацев",
+      "title": "B2 Argumentativ essening 4 oltin bloki («Tartışmacı Anlatım»)",
+      "titleRu": "4 золотых блока аргументативного эссе уровня B2",
+      "turkishText": "1. Giriş ve Tez Cümlesi → 2. Ana Argüman + Somut Veri → 3. Karşı Argüman + Çürütme → 4. Sentez ve Sonuç",
+      "pronunciation": "«tez cümlesi · konu cümlesi · karşı argüman · çürütme · özetlemek gerekirse»",
+      "uzExplanation": "160–220 so‘zlik mukammal argumentativ esse 4 izchil blokdan iborat: 1) Mavzuni ochib beruvchi kirish va aniq «tez cümlesi»; 2) «konu cümlesi» bilan boshlanib «somut veri / istatistik» bilan «temellendirmek» qilingan asosiy dalil; 3) «Her ne kadar ... -sa da» bilan kiritilgan «karşı argüman» va «ne var ki / oysaki» orqali uni «geçersiz kılmak» qiluvchi «çürütme»; 4) «özetlemek gerekirse / nihayetinde» bilan yangi misolsiz yakuniy «sentez».",
+      "ruExplanation": "Сильное эссе на 160–220 слов строится из четырёх блоков: 1) вступление и чёткий тезис («tez cümlesi»); 2) главный аргумент с тематическим предложением и фактами («somut veri»); 3) контраргумент («karşı argüman») и его опровержение («çürütme»); 4) синтезирующий вывод («özetlemek gerekirse / nihayetinde») без новых примеров."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Raddiya formulasi · Çürütme B2",
+      "badgeRu": "Формула опровержения · Çürütme B2",
+      "title": "Qarshi dalilni mantiqan puchga chiqarish («geçersiz kılmak»)",
+      "titleRu": "Как логически ослабить и опровергнуть контраргумент",
+      "turkishText": "Her ne kadar ... ileri sürülse de ...  |  Ne var ki somut veriler bu iddiayı geçersiz kılmaktadır.  |  Oysaki ...  |  Buna karşılık ...",
+      "pronunciation": "[i-le-Rİ sü-RÜL-se de · ge-çer-SİZ kıl-mak-ta-dır · OY-sa-ki]",
+      "uzExplanation": "Qarshi dalilni («karşı argüman») xolis tan olish uchun majhul shartli yon berish qolipini ishlating: «Her ne kadar ... iddia edilse de / ileri sürülse de». Darhol ortidan «ne var ki», «oysaki» yoki «buna karşılık» bilan raddiya («çürütme») bering va «somut veriler bu kaygıyı geçersiz kılmaktadır / zayıflatmaktadır» qolipi bilan tezisingizni mustahkamlang (`pekiştirmek`).",
+      "ruExplanation": "Чтобы объективно ввести контраргумент, используйте уступительно-пассивную конструкцию «Her ne kadar ... ileri sürülse de». Сразу за ней вводите опровержение через «ne var ki / oysaki / buna karşılık» и глаголы «geçersiz kılmak» или «zayıflatmak»."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Koheziya va Kogerentlik · Geçiş İfadeleri",
+      "badgeRu": "Когезия и когерентность · Дискурсивные связки",
+      "title": "Bağlaşıklık (grammatik bog‘) va Bağdaşıklık (mantiqiy yaxlitlik)",
+      "titleRu": "Bağlaşıklık (грамматическая связность) и Bağdaşıklık (логическая цельность)",
+      "turkishText": "Her şeyden önce · Ek olarak · Daha doğrusu · Bir başka deyişle · Başka bir ifadeyle · Nihayetinde · Son olarak · Özetlemek gerekirse",
+      "pronunciation": "[her ŞEY-den ön-ce · DA-ha do:-RU-su · bir baş-KA de-yiş-le · ö-zet-le-MEK ge-re-KİR-se]",
+      "uzExplanation": "«Bağlaşıklık» (koheziya) — gaplarni olmosh, qo‘shimcha va bog‘lovchilar bilan bog‘lash; «bağdaşıklık» (kogerentlik) — butun essening g‘oyaviy-mantiqiy izchilligi! Fikrni boshlashda «her şeyden önce», qo‘shishda «ek olarak», aniqlashtirishda «daha doğrusu / bir başka deyişle / başka bir ifadeyle», xulosada esa «nihayetinde / son olarak / özetlemek gerekirse» dan foydalaning.",
+      "ruExplanation": "«Bağlaşıklık» отвечает за языковые скрепы между фразами, а «bağdaşıklık» — за смысловую логику всего эссе. Управляйте потоком мысли связками: «her şeyden önce», «ek olarak», «daha doğrusu», «bir başka deyişle», «nihayetinde», «özetlemek gerekirse»."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Mantiq va dalillash lug‘ati · B2",
+      "badgeRu": "Лексика логики и аргументации · B2",
+      "title": "Tümdengelim, tümevarım va «aşırı genelleme» tuzog‘i",
+      "titleRu": "Дедукция, индукция и ловушка чрезмерного обобщения",
+      "turkishText": "tümdengelim · tümevarım · akıl yürütme · mantık hatası · aşırı genelleme · kanıta dayalı · çözümleme · sentez · kapsamlı",
+      "pronunciation": "[tüm-den-ge-LİM · tü-me-va-RIM · a-KIL yü-rüt-me · a-şı-RI ge-nel-le-me]",
+      "uzExplanation": "«Tümdengelim» (deduksiya: `tümden + gelim` — umumiydan xususiyga) va «tümevarım» (induksiya: `tüme + varım` — xususiydan umumiyga) — ikki asosiy «akıl yürütme» (mantiqiy mulohaza) yo‘lidir. Ehtiyot bo‘ling: 1–2 ta xususiy misoldan «hamma / hech kim» deb xulosa yasash «aşırı genelleme» (eng keng tarqalgan «mantık hatası») bo‘lib, essening «ikna edicilik» darajasini tushirib yuboradi.",
+      "ruExplanation": "«Tümdengelim» (дедукция: от общего к частному) и «tümevarım» (индукция: от частного к общему) — два главных способа рассуждения («akıl yürütme»). Вывод «все/никто» на основе 1–2 частных случаев — это «aşırı genelleme» (главная логическая ошибка), резко снижающая убедительность («ikna edicilik»)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Akademik fe’l boshqaruvi",
+      "badgeRu": "Узбекский ↔ Турецкий · Управление глаголов эссе",
+      "title": "«-e atıf yapmak», «-e yer vermek», «-le temellendirmek», «-i geçersiz kılmak»",
+      "titleRu": "Падежное управление ключевых академических глаголов",
+      "turkishText": "Raporlara atıf yapmak (-e!)  |  Karşı argümana yer vermek (-e!)  |  Somut verilerle temellendirmek (-le!)  |  İddiayı geçersiz kılmak (-i!)",
+      "pronunciation": "«atıf yapmak» doim jo‘nalish kelishigi (-e/-a) bilan keladi!",
+      "uzExplanation": "O‘zbek tilida «manbani keltirish» ta’sirida o‘quvchilar ba’zan «raporu atıf yapmak» (❌) deb tushum kelishigini qo‘yib yuborishadi — turkchada «atıf yapmak» va «yer vermek» qat’iyan jo‘nalish kelishigini (-e/-a) talab qiladi: «resmî istatistiklere atıf yapmak», «karşı görüşe yer vermek»! Shuningdek, «geçersiz yapmak» emas, rasmiy turkchada «geçersiz kılmak» ishlatiladi.",
+      "ruExplanation": "Под влиянием родного языка учащиеся нередко ставят винительный падеж вместо дательного: в турецком «atıf yapmak» и «yer vermek» требуют строго дательного падежа (-e/-a): «istatistiklere atıf yapmak», «karşı argümana yer vermek». Для «опровергать / лишать силы» используется «geçersiz kılmak», а не «geçersiz yapmak».",
+      "wrongUzbekTransfer": "Yazımda önemli raporu atıf yaptım ve bu iddiayı geçersiz yaptım. (❌)",
+      "naturalTurkish": "Yazımda güncel bir istatistiğe atıf yaptım ve mesnetsiz iddiayı somut verilerle geçersiz kıldım."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Akademik esse tuzoqlari!",
+      "badgeRu": "Ложные друзья · Академическое письмо!",
+      "title": "sağlam ≠ faqat «sog‘lom»!  çözümleme ≠ cho‘zish!  mesnetsiz ≠ lavozimsiz!",
+      "titleRu": "sağlam — веский/основательный (аргумент), çözümleme — анализ, mesnetsiz — голословный!",
+      "turkishText": "sağlam argüman  |  derinlemesine çözümleme  |  mesnetsiz iddia  |  geçersiz sav",
+      "pronunciation": "[sa:-LAM ar-gü-man · çö-züm-le-ME = analiz · mes-net-SİZ = asossiz]",
+      "uzExplanation": "1) O‘zbek tilida «sog‘lom» ko‘proq salomatlikni bildirsa, turk akademik tilida «sağlam» — «puxta, mustahkam, salmoqli» (masalan, «sağlam kanıt», «sağlam akıl yürütme») demakdir. 2) «çözümleme» — cho‘zish emas va oddiy yechim («çözüm») dan ham farqli o‘laroq «chuqur tahlil / analiz» ma’nosini beradi. 3) «mesnetsiz» o‘zbekcha «masnad» (martaba) bilan emas, «mesnet» (dalil-tayanch) bilan bog‘liq bo‘lib, «asossiz, quruq, dalilsiz» degani!",
+      "ruExplanation": "1) «sağlam» в академическом турецком означает «веский, основательный, прочный» («sağlam kanıt»), а не только «здоровый». 2) «çözümleme» — это именно «анализ, разбор» (в отличие от «çözüm» — решение). 3) «mesnetsiz» образовано от «mesnet» (опора, довод) и означает «беспочвенный, голословный».",
+      "wrongUzbekTransfer": "Bu tez çok sağlıklı kanıtlarla yazıldı, karşı görüş ise çok çözümlü. (❌)",
+      "naturalTurkish": "Bu düşünce yazısı sağlam kanıtlarla temellendirildi; karşıt mesnetsiz iddia ise derinlemesine bir çözümlemeyle çürütüldü."
+    }
+  ],
+  "grammarLab": {
+    "title": "Dalillash zanjiri: temel → temellen → temellendir → temellendiril → temellendirilmiş",
+    "titleRu": "Цепочка обоснования аргумента: temel → temellen → temellendir → temellendiril → temellendirilmiş",
+    "root": "temel",
+    "rootMeaningUz": "asos, poydevor, negiz",
+    "rootMeaningRu": "основа, фундамент",
+    "harmonyType": "2-way + 4-way",
+    "chain": [
+      {
+        "suffix": "-len",
+        "surfaceForm": "temellen",
+        "triggerVowel": "e (ince) → -len",
+        "ruleNoteUz": "Otdan o‘zlik/holat fe’li yasovchi «-len» qo‘shilib, «asoslanmoq, poydevor topmoq» ma’nosini beradi.",
+        "ruleNoteRu": "Суффикс «-len» после мягкой гласной образует глагол «обретать основу, базироваться».",
+        "meaningUz": "asoslanmoq, negizlanmoq",
+        "meaningRu": "основываться, базироваться"
+      },
+      {
+        "suffix": "-dir",
+        "surfaceForm": "temellendir",
+        "triggerVowel": "e (ince, düz) → -dir",
+        "ruleNoteUz": "Orttirma qo‘shimchasi «-dir» o‘timli akademik fe’lni yaratadi: «dalillar bilan asoslamoq».",
+        "ruleNoteRu": "Каузативный аффикс «-dir» образует переходный академический глагол «обосновывать».",
+        "meaningUz": "asoslamoq, dalillamoq",
+        "meaningRu": "обосновывать, аргументировать"
+      },
+      {
+        "suffix": "-il",
+        "surfaceForm": "temellendiril",
+        "triggerVowel": "i (ince, düz) → -il",
+        "ruleNoteUz": "Majhul nisbat «-il» rasmiy ilmiy uslubda shaxssiz va xolis ifoda beradi: «asoslanmoq».",
+        "ruleNoteRu": "Пассивный аффикс «-il» создаёт объективную академическую форму «быть обоснованным».",
+        "meaningUz": "dalillar bilan asoslanmoq",
+        "meaningRu": "обосновываться, подкрепляться доводами"
+      },
+      {
+        "suffix": "-miş",
+        "surfaceForm": "temellendirilmiş",
+        "triggerVowel": "i (ince, düz) → -miş",
+        "ruleNoteUz": "Sifatdosh qo‘shimchasi «-miş» qo‘shilib, «puxta asoslangan (tezis / dalil)» aniqlovchisini hosil qiladi.",
+        "ruleNoteRu": "Причастный суффикс «-miş» формирует определение «хорошо обоснованный (тезис/аргумент)».",
+        "meaningUz": "puxta asoslangan",
+        "meaningRu": "обоснованный, подкреплённый фактами"
+      }
+    ],
+    "challengePromptUz": "Argumentativ esseda «aniq ma’lumotlarga havola berish» va «asossiz da’voni puchga chiqarish» ni to‘g‘ri kelishik bilan ifodalagan variantni tanlang:",
+    "challengePromptRu": "Выберите вариант с верным управлением для «ссылаться на конкретные данные» и «опровергать голословное утверждение»:",
+    "challengeStem": "Güncel istatistiklere ___ bu mesnetsiz karşı argümanı kolayca ___.",
+    "challengeOptions": [
+      "atıf yaparak / geçersiz kılabiliriz",
+      "atıf ederek / geçersiz yaparız",
+      "atıfı yaparak / geçersiz kılabiliriz",
+      "atıftan yaparak / çürütme yapabiliriz"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "Turk akademik uslubida «-e atıf yapmak» (jo‘nalish kelishigi bilan havola bermoq) va «-i geçersiz kılmak» (puchga chiqarmoq) turg‘un B2 birikmalardir.",
+    "explanationRu": "В турецком академическом стиле нормативными являются связки «-e atıf yapmak» (ссылаться на) и «-i geçersiz kılmak» (опровергать, лишать силы)."
+  },
+  "speaking": {
+    "scenario": "Akademik yozuv seminarida o‘z tezisingizni bayon qilib, qarshi dalilni aniq statistika bilan mantiqan rad etish («çürütme»)",
+    "scenarioRu": "Устная защита структуры своего эссе на семинаре: формулировка тезиса и опровержение контраргумента с опорой на статистику",
+    "targetPhrase": "Her ne kadar uzaktan eğitimin etkileşimi azalttığı ileri sürülse de son araştırmalara atıf yaparak bu karşı argümanı geçersiz kılabiliriz.",
+    "pronunciationGuide": "[her NE ka-dar u-zak-TAN e-yi-ti-min et-ki-le-şi-mi a-zalt-tı-I i-le-ri sü-RÜL-se de · son a-raş-tır-ma-la-RA a-TIF ya-pa-rak bu kar-ŞI ar-gü-ma-nı ge-çer-SİZ kı-la-bi-Lİ-riz]",
+    "meaningUz": "Garchi masofaviy ta’lim muloqotni kamaytirishi ilgari surilsa-da, so‘nggi tadqiqotlarga havola berish orqali bu qarshi dalilni puchga chiqara olamiz.",
+    "meaningRu": "Хотя и утверждается, что дистанционное обучение снижает вовлечённость, ссылаясь на последние исследования, мы можем опровергнуть этот контраргумент.",
+    "roleplayPromptTr": "Düşünce yazınızda dört günlük çalışma haftasını savunuyorsunuz; ancak birçok yönetici bu modelin üretim kapasitesini düşüreceğini iddia ediyor. Bu karşı argümanı nasıl çürütürsünüz?",
+    "roleplayPromptUz": "Mulohaza maqolangizda to‘rt kunlik ish haftasini himoya qilyapsiz; biroq ko‘plab rahbarlar bu model ishlab chiqarish quvvatini pasaytiradi deb da’vo qilmoqda. Bu qarshi dalilni qanday rad etasiz?",
+    "roleplayPromptRu": "В своём эссе вы защищаете четырёхдневную рабочую неделю, но многие руководители утверждают, что эта модель снизит производительность. Как вы опровергнете этот контраргумент?",
+    "modelReplies": [
+      "Her ne kadar bazı sektörlerde vardiya planlamasının zorlaşacağı ileri sürülse de aşırı genelleme yapmamalıyız. Nitekim uluslararası pilot programlardan elde edilen somut veriler, gereksiz toplantılar azaltıldığı takdirde verimliliğin düştüğü yönündeki iddiayı geçersiz kılmaktadır.",
+      "Bu kaygının belirli bir haklılık payı vardır; buna karşılık esnek dönüşümlü çalışma uygulayan işletmelerin istatistikleri, hizmet saatleri korunurken çalışan bağlılığının yüzde yirmi sekiz arttığını göstermektedir. Bir başka deyişle, sorun gün sayısı değil zaman yönetimidir."
+    ],
+    "tipsUz": [
+      "«Her ne kadar ... ileri sürülse de» qismida ohangni yuqoriga ko‘tarib, «ne var ki / buna karşılık» dan keyin xotirjam va ishonchli pasaytirish orqali raddiya kuchini oshiring.",
+      "«bağdaşıklık» [ba:-da-şık-LIK] va «bağlaşıklık» [ba:-la-şık-LIK] so‘zlarida yumshoq «ğ» oldingi «a» ni biroz cho‘zishini esda tuting."
+    ],
+    "tipsRu": [
+      "Повышайте интонацию на уступительной части «Her ne kadar ... ileri sürülse de», а после «ne var ki / buna karşılık» переходите к уверенному спокойному тону.",
+      "В словах «bağdaşıklık» и «bağlaşıklık» мягкая «ğ» слегка удлиняет предшествующий гласный «a»."
+    ]
+  },
+  "reading": {
+    "title": "İkna Gücü Yüksek Bir Tartışmacı Anlatım Nasıl İnşa Edilir? 2026 Akademik Yazma Değerlendirme Raporu",
+    "titleRu": "Как построить убедительное аргументативное эссе? Отчёт по оценке академического письма 2026 года",
+    "passageTr": "Üniversite düzeyinde ve uluslararası dil sınavlarında başarılı bir düşünce yazısı kaleme almak, yalnızca zengin bir söz varlığına sahip olmakla mümkün değildir. 2026 yılında Ankara ve İstanbul'daki altı dil ölçme merkezinde bin dört yüz B2 ve C1 düzeyi sınav kâğıdı üzerinde gerçekleştirilen kapsamlı çözümleme, adayların en çok tartışmacı anlatım kurgusunda zorlandığını ortaya koymuştur. Verilere göre, açıklayıcı anlatım ile tartışmacı anlatım arasındaki farkı gözetmeyen metinlerin yüzde altmış sekizi hedef puan barajının altında kalmıştır. Oysaki güçlü bir tez cümlesi ile başlayan, her paragrafı açık bir konu cümlesi etrafında şekillendiren ve iddialarını kanıta dayalı somut veri ile temellendiren yazılar değerlendiricilerden belirgin biçimde daha yüksek not almıştır.\n\nRaporda dikkat çeken en çarpıcı bulgu, karşı argüman ve çürütme dengesine ilişkindir. Adayların yüzde elli dördü karşıt görüşe hiç yer vermemiş veya karşıt iddiayı yalnızca bir cümleyle anıp bırakmıştır. Ne var ki eleştirel düşünme gerektiren bir savunma metninde karşı tezi görmezden gelmek ikna edicilik düzeyini düşürür; buna karşılık karşı argümanı dürüstçe ortaya koyup karşılaştırmalı bir istatistik ya da güncel bir araştırmaya atıf yaparak geçersiz kılan adayların ortalama puanı yüzde otuz yedi oranında yükselmiştir. Bir başka deyişle, okurun zihnindeki olası itirazları önceden karşılayıp somutlaştırmak ana savunmayı zayıflatmaz, aksine pekiştirir.\n\nİncelemede tespit edilen en yaygın mantık hatası ise yüzde kırk bir oranla aşırı genelleme olmuştur. Tek bir kişisel deneyime dayanarak bütün toplum hakkında kesin hüküm veren tümevarım denemeleri, akıl yürütme zincirini mesnetsiz hâle getirmektedir. Daha doğrusu, sağlam bir düşünce yazısında hem tümdengelim hem de ölçülü tümevarım dengeli biçimde kullanılır; her şeyden önce iddiaların kapsamı net sınırlarla çizilir. Ek olarak, akademik kaynakça geleneğine uygun biçimde verinin hangi kurumdan veya bağlamdan geldiğini belirtmek metnin güvenilirliğini artırır.\n\nSon olarak, dil bilgisel akış ile anlam bütünlüğü arasındaki uyum incelenmiştir. Birçok metinde zamir ve bağlaç düzeyinde bağlaşıklık sağlanmış görünse de paragraflar arası geçiş ifadesi eksikliği nedeniyle bağdaşıklık zedelenmiştir. Başka bir ifadeyle, cümleler tek tek doğru kurulsa dahi aralarında mantıksal köprü kurulmadığı takdirde okur metnin ana yönünü kaybeder. Nihayetinde, raporun önerisi açıktır: taslak aşamasında metin mutlaka bir akran değerlendiricisine okutturulup derinlemesine gözden geçirilmeli, sonuç paragrafında ise «özetlemek gerekirse» gibi bir kapanış ifadesiyle tüm argümanlar tutarlı bir sentez içinde birleştirilmelidir.",
+    "question": {
+      "id": "q_tr_b2_19_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "2026-yilda 1400 ta imtihon ishi ustida o‘tkazilgan tahlilga ko‘ra qarshi dalil («karşı argüman») va raddiya («çürütme») bahoga qanday ta’sir ko‘rsatgan?",
+      "textRu": "Согласно анализу 1400 экзаменационных работ (2026), как наличие контраргумента («karşı argüman») и опровержения («çürütme») повлияло на оценки?",
+      "options": [
+        "Qarshi dalilni keltirish nomzodning asosiy tezisini zaiflashtirgan va ballni 37% ga tushirgan",
+        "Nomzodlarning 54% i qarshi fikrga o‘rin bermagan yoki raddiyasiz qoldirgan; aksincha, qarshi dalilni xolis keltirib qiyosiy statistika/havola bilan rad etganlarning o‘rtacha bali 37% ga yuqori bo‘lgan",
+        "Nomzodlarning 68% i mukammal raddiya yozgani uchun eng yuqori ball olgan",
+        "Baholovchilar faqat izohlovchi bayon («açıklayıcı anlatım») ni tan olib, munozarali bayonni rad etgan"
+      ],
+      "correctIndex": 1,
+      "explanation": "2-xatboshida nomzodlarning 54% i qarshi fikrga o‘rin bermagani yoki bir gap bilan qoldirgani, aksincha («buna karşılık») qarshi dalilni halol keltirib qiyosiy statistika yoki tadqiqotga havola berib («atıf yaparak») puchga chiqarganlarning o‘rtacha bali 37% ga ko‘tarilgani aytilgan.",
+      "explanationRu": "Во втором абзаце указано: 54% кандидатов не включили или не опровергли контраргумент, тогда как у тех, кто честно привёл и опроверг его с помощью статистики/ссылок, средний балл вырос на 37%.",
+      "explanations": [
+        "Matn aksini isbotlaydi: qarshi dalilni oldindan rad etish asosiy himoyani zaiflashtirmaydi, balki mustahkamlaydi (+37%).",
+        "To‘g‘ri! 54% qarshi fikr/raddiya yetishmovchiligi va +37% o‘rtacha ball o‘sishi matnga aniq mos.",
+        "68% ko‘rsatkichi izohlovchi va munozarali bayon farqini saqlamay barajdan past qolgan matnlarga tegishli.",
+        "Aksincha, aynan munozarali bayon («tartışmacı anlatım») qurilishi talab etilishi ta’kidlangan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_b2_19_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Tadqiqotda aniqlangan eng keng tarqalgan mantiqiy xato («mantık hatası») qaysi va uning sababi nimada?",
+        "textRu": "Какая логическая ошибка («mantık hatası») оказалась самой распространённой в исследовании и в чём её причина?",
+        "options": [
+          "41% hollarda uchragan haddan tashqari umumlashtirish («aşırı genelleme») — yagona shaxsiy tajribaga tayanib butun jamiyat haqida qat’iy hukm chiqarish",
+          "54% hollarda uchragan deduksiya («tümdengelim») dan foydalanish",
+          "68% hollarda uchragan manba muassasasini tilga olish («atıf yapmak»)",
+          "37% hollarda uchragan xulosa xatboshisida sintez qilish"
+        ],
+        "correctIndex": 0,
+        "explanation": "3-xatboshida eng keng tarqalgan «mantık hatası» 41% ulush bilan «aşırı genelleme» ekani, ya’ni bitta shaxsiy tajribadan butun jamiyat haqida qat’iy hukm chiqaruvchi induksiya urinishlari dalil zanjirini asossiz («mesnetsiz») qilishi tushuntirilgan.",
+        "explanationRu": "В третьем абзаце отмечено, что самой частой логической ошибкой (41%) стало чрезмерное обобщение («aşırı genelleme») — вынесение категоричных суждений обо всём обществе по одному личному примеру.",
+        "explanations": [
+          "To‘g‘ri! 41% haddan tashqari umumlashtirish («aşırı genelleme») va yagona shaxsiy tajribadan umumiy hukm chiqarish matnda aynan shunday berilgan.",
+          "Deduksiya xato emas; matnda deduksiya va me’yoriy induksiyani muvozanatli qo‘llash tavsiya etiladi.",
+          "Manba muassasasini keltirish xato emas, aksincha matn ishonchliligini oshiradi.",
+          "Xulosada sintez qilish xato emas, balki hisobotning yakuniy tavsiyasidir."
+        ]
+      },
+      {
+        "id": "q_tr_b2_19_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning yakuniy xatboshisida «bağlaşıklık» va «bağdaşıklık» o‘rtasidagi muammo hamda uning yechimi qanday izohlangan?",
+        "textRu": "Как в заключительном абзаце описана проблема между «bağlaşıklık» и «bağdaşıklık» и её решение?",
+        "options": [
+          "Grammatik bog‘lanish («bağlaşıklık») mavjud bo‘lsa, mantiqiy yaxlitlik («bağdaşıklık») o‘z-o‘zidan ta’minlanadi",
+          "Gaplar darajasida «bağlaşıklık» ta’minlansa-da, o‘tish iboralari («geçiş ifadesi») yetishmasligi tufayli «bağdaşıklık» buziladi; yechim sifatida qoralamani tengdoshga o‘qittirib tekshirish va xulosada «özetlemek gerekirse» bilan sintez qilish tavsiya etiladi",
+          "Xulosa xatboshisida kamida ikkita yangi statistik misol keltirish koheziyani tiklaydi",
+          "O‘tish iboralarini butunlay olib tashlash matnning mantiqiy yo‘nalishini osonlashtiradi"
+        ],
+        "correctIndex": 1,
+        "explanation": "4-xatboshida gaplar ichida grammatik bog‘lanish («bağlaşıklık») bo‘lsa ham, xatboshilararo o‘tish iborasi («geçiş ifadesi») yo‘qligi sababli mantiqiy yaxlitlik («bağdaşıklık») shikastlanishi aytilib, qoralamani tengdosh baholovchiga o‘qittirish («okutturulup») va «özetlemek gerekirse» bilan sintez qilish tavsiya etilgan.",
+        "explanationRu": "В четвёртом абзаце объясняется, что при наличии грамматической когезии («bağlaşıklık») нехватка переходных связок нарушает смысловую когерентность («bağdaşıklık»); рекомендуется взаимопроверка черновика и синтезирующий вывод с «özetlemek gerekirse».",
+        "explanations": [
+          "Matn aynan aksini ko‘rsatadi: gaplar alohida to‘g‘ri bo‘lsa ham, mantiqiy ko‘priksiz mantiqiy yaxlitlik («bağdaşıklık») buziladi.",
+          "To‘g‘ri! «Bağlaşıklık» vs «bağdaşıklık» farqi, «geçiş ifadesi» roli, «okutturmak» va «özetlemek gerekirse» sintezi aniq ko‘rsatilgan.",
+          "Yangi misollar emas, barcha mavjud dalillarning izchil sintezi tavsiya etiladi.",
+          "O‘tish iboralarini olib tashlash aksincha o‘quvchining matn yo‘nalishini yo‘qotishiga sabab bo‘ladi."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_b2_19_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "hard",
+      "text": "Argumentativ essedagi qarshi dalil va raddiya gapini to‘g‘ri turkcha so‘z tartibida joylashtiring («Garchi bu tizim qimmat ekani ilgari surilsa-da, aniq ma’lumotlar bu da’voni puchga chiqarmoqda»):",
+      "textRu": "Расставьте слова в верном турецком порядке для фразы опровержения («Хотя и утверждается, что эта система дорога, конкретные данные опровергают это заявление»):",
+      "orderedTokens": [
+        "Her",
+        "ne",
+        "kadar",
+        "bu",
+        "sistemin",
+        "pahalı",
+        "olduğu",
+        "ileri",
+        "sürülse",
+        "de",
+        "somut",
+        "veriler",
+        "bu",
+        "iddiayı",
+        "geçersiz",
+        "kılmaktadır"
+      ],
+      "acceptedAnswers": [
+        "Her ne kadar bu sistemin pahalı olduğu ileri sürülse de somut veriler bu iddiayı geçersiz kılmaktadır",
+        "Her ne kadar bu sistemin pahalı olduğu ileri sürülse de somut veriler bu iddiayı geçersiz kılmaktadır."
+      ],
+      "explanation": "Avval yon berish qolipi ichidagi ergash gap («Her ne kadar bu sistemin pahalı olduğu ileri sürülse de»), so‘ng bosh raddiya gapi («somut veriler bu iddiayı geçersiz kılmaktadır») keladi.",
+      "explanationRu": "Сначала уступительная придаточная часть («Her ne kadar bu sistemin pahalı olduğu ileri sürülse de»), затем главное предложение-опровержение («somut veriler bu iddiayı geçersiz kılmaktadır»).",
+      "wrongFeedback": "Gapni «Her ne kadar bu sistemin pahalı olduğu ileri sürülse de» bilan boshlab, «somut veriler bu iddiayı geçersiz kılmaktadır» bilan yakunlang.",
+      "wrongFeedbackRu": "Начните с «Her ne kadar bu sistemin pahalı olduğu ileri sürülse de» и завершите «somut veriler bu iddiayı geçersiz kılmaktadır»."
+    },
+    "freePrompt": {
+      "id": "q_tr_b2_19_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 160,
+      "text": "Kamida 160 so‘zlik turkcha argumentativ esse («Tartışmacı Düşünce Yazısı») yozing. Mavzu: «Yirik shaharlarda haftada to‘rt kunlik moslashuvchan ish modeli keng joriy etilishi kerakmi?» Esseda 4 majburiy bo‘lim bo‘lsin: 1) Kirish va aniq `tez cümlesi`; 2) `konu cümlesi`, `somut veri / istatistik` va manbaga `atıf yapmak` bilan mustahkamlangan asosiy dalil (`her şeyden önce`, `ek olarak`); 3) Halol `karşı argüman` va uni `ne var ki / buna karşılık / oysaki` bilan mantiqan puchga chiqaruvchi `çürütme` (`geçersiz kılmak`, `aşırı genelleme` siz); 4) `özetlemek gerekirse` yoki `nihayetinde` bilan yakuniy `sentez`.",
+      "textRu": "Напишите на турецком языке аргументативное эссе («Tartışmacı Düşünce Yazısı») объёмом не менее 160 слов на тему: «Следует ли широко внедрять гибкую четырёхдневную рабочую неделю в крупных городах?». Включите 4 блока: 1) вступление и чёткий `tez cümlesi`; 2) главный аргумент с `konu cümlesi`, `somut veri / istatistik` и ссылкой (`atıf yapmak`); 3) честный `karşı argüman` и логичное `çürütme` (`ne var ki / buna karşılık`, `geçersiz kılmak`); 4) синтезирующий вывод с `özetlemek gerekirse` или `nihayetinde`.",
+      "contextSnippet": "Qolip: Her şeyden önce ... (Tez cümlesi). | İlk olarak, ... somut verilerle temellendirilmektedir. Ek olarak ... | Her ne kadar ... ileri sürülse de ... Ne var ki ... bu karşı argümanı geçersiz kılmaktadır. | Özetlemek gerekirse, nihayetinde ...",
+      "sampleResponse": "Büyük şehirlerde artan ulaşım süreleri ve yoğun iş temposu, geleneksel beş günlük mesai düzeninin sürdürülebilirliğini tartışmaya açmıştır. Her şeyden önce, planlı bir geçiş süreciyle uygulandığı takdirde haftada dört günlük esnek çalışma modelinin hem çalışan sağlığını koruyacağı hem de kurumsal üretkenliği artıracağı kanıta dayalı olarak savunulabilir.\n\nBu savunmanın temel dayanağı, çalışma süresinden ziyade odaklanma kalitesinin çıktı üzerindeki belirleyici etkisidir. Avrupa ve Türkiye'deki yüz yirmi işletmeyi kapsayan karşılaştırmalı bir 2026 istatistiğine atıf yapmak gerekirse, gereksiz toplantıları eleyen ve görev dağılımını yeniden düzenlettiren şirketlerde çalışan tükenmişliği yüzde otuz dört gerilerken haftalık proje teslim oranı yüzde on iki yükselmiştir. Ek olarak, bir gün daha az işe gidilmesi kent içi trafik yoğunluğunu ve karbon salımını somut biçimde azaltmaktadır.\n\nBazı çevrelerce sağlık, lojistik veya perakende gibi kesintisiz hizmet gerektiren alanlarda bu düzenin uygulanamayacağı yönünde bir karşı argüman ileri sürülmektedir; ne var ki tüm iş kollarını tek kalıba sokan bu aşırı genelleme gerçeği yansıtmamaktadır. Her ne kadar geçiş aşamasında planlama zorlukları yaşansa da dönüşümlü vardiya çizelgesi kullanan pilot kurumların verileri, hizmet saatleri kısaltılmadan da çalışan başına dört günlük dengeli mesainin mümkün olduğunu göstererek bu mesnetsiz kaygıyı geçersiz kılmaktadır; bir başka deyişle, asıl mesele haftalık gün sayısı değil etkin yönetimdir.\n\nÖzetlemek gerekirse, sağlam bir planlama ve esnek vardiya modelleriyle desteklendiği takdirde dört günlük çalışma haftası modern kent yaşamı için gerçekçi ve ikna edici bir çözümdür. Nihayetinde, çalışma saatlerini mekanik biçimde uzatmak yerine verimlilik ile yaşam dengesini birlikte gözeten bu yaklaşım uzun vadede hem işletmelere hem topluma kazandıracaktır.",
+      "rubricCriteria": [
+        {
+          "id": "b2_19_w_c1",
+          "labelUz": "Kamida 160 ta turkcha so‘z va 4 xatboshili argumentativ tuzilma (tezis → asosiy dalil → qarshi dalil + raddiya → sintez xulosa)",
+          "labelRu": "Не менее 160 турецких слов и 4-абзацная структура (тезис → аргумент → контраргумент + опровержение → синтез)"
+        },
+        {
+          "id": "b2_19_w_c2",
+          "labelUz": "Asosiy tezis `somut veri / istatistik` va `atıf yapmak` bilan asoslangan, `aşırı genelleme` ga yo‘l qo‘yilmagan",
+          "labelRu": "Основной тезис подкреплён данными и ссылкой без логической ошибки чрезмерного обобщения"
+        },
+        {
+          "id": "b2_19_w_c3",
+          "labelUz": "Qarshi dalil (`her ne kadar ... -sa da`) kiritilib, `ne var ki / buna karşılık` va `geçersiz kılmak` bilan mantiqan rad etilgan (`çürütme`)",
+          "labelRu": "Введён контраргумент (`her ne kadar ... -sa da`) и дано логичное опровержение (`ne var ki`, `geçersiz kılmak`)"
+        },
+        {
+          "id": "b2_19_w_c4",
+          "labelUz": "Koheziya (`bağlaşıklık`) va kogerentlik (`bağdaşıklık`) kamida 4 ta B2 `geçiş ifadesi` (`her şeyden önce`, `ek olarak`, `bir başka deyişle`, `özetlemek gerekirse`, `nihayetinde`) orqali ta’minlangan",
+          "labelRu": "Когезия и когерентность обеспечены минимум 4 дискурсивными связками B2"
+        }
+      ],
+      "explanation": "Namunaviy esse 230+ so‘zdan iborat bo‘lib, aniq `tez cümlesi`, statistikaga `atıf yapmak`, ikki karra orttirma (`düzenlettiren`), `her ne kadar ... -sa da` + `ne var ki` raddiyasi, `aşırı genelleme` ni inkor qilish va `özetlemek gerekirse / nihayetinde` sintezini o‘z ichiga oladi.",
+      "explanationRu": "Образец объёмом свыше 230 слов включает чёткий тезис, ссылку на статистику, двойной каузатив (`düzenlettiren`), опровержение контраргумента и синтезирующее заключение."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_b2_19_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "Talaba argumentativ esseda «atıf yapmak» va «yer vermek» fe’llarining kelishigini hamda «geçersiz kılmak» birikmasini ona tili ta’sirida noto‘g‘ri qo‘lladi. To‘liq to‘g‘ri turkcha gapni tanlang:",
+      "textRu": "В аргументативном эссе ученик допустил ошибки в управлении глаголов «atıf yapmak», «yer vermek» и в сочетании «geçersiz kılmak». Выберите полностью верный турецкий вариант:",
+      "sentenceWithError": "Yazımda güncel raporu atıf yaptım, karşı argümanı yer verdim ve mesnetsiz iddiayı geçersiz yaptım.",
+      "options": [
+        "Yazımda güncel rapora atıf yaptım, karşı argümana yer verdim ve mesnetsiz iddiayı geçersiz kıldım.",
+        "Yazımda güncel rapora atıf yaptım, karşı argümanı yer verdim ve mesnetsiz iddiayı geçersiz yaptım.",
+        "Yazımda güncel raporu atıf yaptım, karşı argümana yer verdim ve mesnetsiz iddiaya geçersiz kıldım.",
+        "Yazımda güncel rapordan atıf yaptım, karşı argümandan yer verdim ve mesnetsiz iddiayı geçersiz kıldım."
+      ],
+      "correctIndex": 0,
+      "explanation": "Turk akademik tilida «-e atıf yapmak» (jo‘nalish -e/-a), «-e yer vermek» (jo‘nalish -e/-a) va «-i geçersiz kılmak» (tushum -i + kılmak) qat’iy me’yordir.",
+      "explanationRu": "Нормативные схемы управления: «-e atıf yapmak», «-e yer vermek» (дательный падеж) и «-i geçersiz kılmak» (винительный падеж + kılmak).",
+      "explanations": [
+        "To‘g‘ri! «rapora atıf yaptım», «karşı argümana yer verdim» va «iddiayı geçersiz kıldım» 100% mukammal.",
+        "«karşı argümanı yer verdim» va «geçersiz yaptım» hanuz xato qolgan.",
+        "«raporu atıf yaptım» va «iddiaya geçersiz kıldım» noto‘g‘ri kelishiklar.",
+        "«atıf yapmak» va «yer vermek» chiqish (-dan) emas, jo‘nalish (-a/-e) kelishigini talab qiladi."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_b2_19_001",
+      "lemma": "karşı argüman",
+      "pos": "tamlama",
+      "uz": "qarshi dalil, kontrargument",
+      "ru": "контраргумент",
+      "exampleTr": "Güçlü bir tartışmacı metinde yalnızca kendi görüşünüzü savunmak yetmez; olası her karşı argümanı da adil biçimde değerlendirmelisiniz.",
+      "exampleUz": "Kuchli argumentativ matnda faqat o‘z fikringizni himoya qilish yetarli emas; har qanday ehtimoliy qarshi dalilni ham xolis baholashingiz lozim.",
+      "exampleRu": "В сильном аргументативном тексте недостаточно защищать лишь свою позицию; необходимо справедливо разобрать каждый возможный контраргумент.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_002",
+      "lemma": "tez cümlesi",
+      "pos": "tamlama",
+      "uz": "tezis jumlasi (essening asosiy g‘oyasini ifodalovchi gap)",
+      "ru": "тезисное предложение",
+      "exampleTr": "Giriş paragrafının sonunda yer alan açık bir tez cümlesi, okuyucuya bütün yazının hangi iddiayı kanıtlayacağını önceden gösterir.",
+      "exampleUz": "Kirish xatboshisi yakunida joylashgan aniq tezis jumlasi o‘quvchiga butun matn qaysi da’voni isbotlashini oldindan ko‘rsatadi.",
+      "exampleRu": "Чёткое тезисное предложение в конце вводного абзаца заранее показывает читателю, какое утверждение будет доказывать весь текст.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_003",
+      "lemma": "konu cümlesi",
+      "pos": "tamlama",
+      "uz": "abzatsning tayanch (mavzu) jumlasi",
+      "ru": "тематическое предложение абзаца",
+      "exampleTr": "Her gelişme paragrafı, o bölümde savunulacak alt fikri net biçimde ortaya koyan tek bir konu cümlesiyle başlamalıdır.",
+      "exampleUz": "Har bir asosiy xatboshi o‘sha qismda asoslanadigan kichik g‘oyani aniq ifodalovchi yagona tayanch jumla bilan boshlanishi kerak.",
+      "exampleRu": "Каждый абзац основной части должен начинаться с одного тематического предложения, ясно задающего доказываемый в нём подтезис.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_004",
+      "lemma": "çürütme",
+      "pos": "isim",
+      "uz": "raddiya, qarshi dalilni mantiqan inkor etish",
+      "ru": "опровержение",
+      "exampleTr": "Üçüncü paragraftaki çürütme bölümü, uzaktan eğitimin sosyalleşmeyi tamamen bitirdiği iddiasını saha verileriyle geçersiz kılıyor.",
+      "exampleUz": "Uchinchi xatboshidagi raddiya qismi masofaviy ta’lim ijtimoiylashuvni butunlay yo‘q qiladi degan da’voni tadqiqot ma’lumotlari bilan rad etadi.",
+      "exampleRu": "Раздел опровержения в третьем абзаце на основе полевых данных развенчивает утверждение о том, что дистанционное обучение полностью уничтожает социализацию.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_005",
+      "lemma": "geçersiz kılmak",
+      "pos": "fiil",
+      "uz": "asossiz/kuchsiz qilib qo‘ymoq, raddiya bilan puchga chiqarmoq",
+      "ru": "опровергать, лишать силы / обоснованности",
+      "exampleTr": "Son beş yılda yayımlanan karşılaştırmalı okul verileri, eski sınav sisteminin daha adil olduğu yönündeki tezi geçersiz kılmaktadır.",
+      "exampleUz": "So‘nggi besh yilda e’lon qilingan qiyosiy maktab ma’lumotlari eski imtihon tizimi adolatliroq degan tezisni asossiz qilib qo‘ymoqda.",
+      "exampleRu": "Сравнительные школьные данные за последние пять лет опровергают тезис о большей справедливости прежней экзаменационной системы.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_006",
+      "lemma": "temellendirmek",
+      "pos": "fiil",
+      "uz": "asoslamoq, dalillar bilan mustahkamlamoq",
+      "ru": "обосновывать, подкреплять доводами",
+      "exampleTr": "Yazar, toplu taşıma yatırımlarının öncelikli olması gerektiği görüşünü hem ekonomik hem çevresel göstergelerle ustaca temellendirmiş.",
+      "exampleUz": "Muallif jamoat transportiga sarmoya kiritish ustuvor bo‘lishi kerakligi haqidagi fikrini ham iqtisodiy, ham ekologik ko‘rsatkichlar bilan mahorat bilan asoslagan.",
+      "exampleRu": "Автор мастерски обосновал точку зрения о приоритетности инвестиций в общественный транспорт как экономическими, так и экологическими показателями.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_007",
+      "lemma": "somutlaştırmak",
+      "pos": "fiil",
+      "uz": "aniqlashtirmoq, hayotiy misollar bilan yaqqol ko‘rsatmoq",
+      "ru": "конкретизировать",
+      "exampleTr": "Soyut kuramsal iddiaları güncel şehir planlama örnekleriyle somutlaştırmak, okuyucunun metne ikna olmasını büyük ölçüde kolaylaştırır.",
+      "exampleUz": "Mavhum nazariy da’volarni dolzarb shaharsozlik misollari bilan aniqlashtirish o‘quvchini matnga ishontirishni ancha osonlashtiradi.",
+      "exampleRu": "Конкретизация абстрактных теоретических утверждений актуальными примерами из градостроительства значительно облегчает убеждение читателя.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_008",
+      "lemma": "pekiştirmek",
+      "pos": "fiil",
+      "uz": "mustahkamlamoq, dalilni yanada kuchaytirmoq",
+      "ru": "укреплять, усиливать (аргумент)",
+      "exampleTr": "Uluslararası eğitim raporlarından alınan güncel rakamlar, yazarın ikinci paragrafta sunduğu temel argümanı etkili biçimde pekiştiriyor.",
+      "exampleUz": "Xalqaro ta’lim hisobotlaridan olingan dolzarb raqamlar muallif ikkinchi xatboshida keltirgan asosiy dalilni samarali mustahkamlamoqda.",
+      "exampleRu": "Актуальные цифры из международных докладов об образовании эффективно усиливают главный аргумент автора во втором абзаце.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_009",
+      "lemma": "zayıflatmak",
+      "pos": "fiil",
+      "uz": "zaiflashtirmoq, ta’sir kuchini pasaytirmoq",
+      "ru": "ослаблять (довод / позицию)",
+      "exampleTr": "Kanıtsız genellemeler ve duygusal abartılar, aslında haklı bir tezi bile okuyucunun gözünde ciddi biçimde zayıflatabilir.",
+      "exampleUz": "Dalilsiz umumlashtirishlar va hissiy mubolag‘alar aslida to‘g‘ri bo‘lgan tezisni ham o‘quvchi nazarida jiddiy zaiflashtirishi mumkin.",
+      "exampleRu": "Бездоказательные обобщения и эмоциональные преувеличения способны серьёзно ослабить в глазах читателя даже изначально верный тезис.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_010",
+      "lemma": "ikna edici",
+      "pos": "sıfat",
+      "uz": "ishonarli, ishontiruvchi",
+      "ru": "убедительный",
+      "exampleTr": "Kompozisyon sınavında yüksek puan alabilmek için yalnızca hatasız yazmak değil ikna edici ve dengeli bir akış kurmak gerekir.",
+      "exampleUz": "Insho imtihonida yuqori ball olish uchun faqat xatosiz yozish emas, balki ishonarli va muvozanatli izchillik qurish ham kerak.",
+      "exampleRu": "Чтобы получить высокий балл на экзамене по письму, нужно не только писать без ошибок, но и выстраивать убедительную и сбалансированную аргументацию.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_011",
+      "lemma": "ikna edicilik",
+      "pos": "isim",
+      "uz": "ishonarlilik, ishontirish kuchi",
+      "ru": "убедительность",
+      "exampleTr": "Karşıt görüşü görmezden gelen tek yönlü metinler, farklı bakış açılarını tartışan yazılara kıyasla daha düşük ikna edicilik sergiler.",
+      "exampleUz": "Qarshi fikrni e’tiborsiz qoldiradigan bir yoqlama matnlar turli qarashlarni muhokama qiladigan esselarga nisbatan kamroq ishonarlilikka ega bo‘ladi.",
+      "exampleRu": "Односторонние тексты, игнорирующие альтернативное мнение, обладают меньшей убедительностью по сравнению с эссе, разбирающими разные позиции.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_012",
+      "lemma": "mantık hatası",
+      "pos": "tamlama",
+      "uz": "mantiqiy xato (sofizm, argumentdagi nuqson)",
+      "ru": "логическая ошибка",
+      "exampleTr": "Bir kişinin karakterine saldırarak onun bilimsel verilerini geçersiz saymaya çalışmak tartışma metinlerinde sık görülen bir mantık hatasıdır.",
+      "exampleUz": "Biror kishining shaxsiyatiga hujum qilib uning ilmiy ma’lumotlarini inkor etishga urinish bahs matnlarida ko‘p uchraydigan mantiqiy xatodir.",
+      "exampleRu": "Попытка опровергнуть научные данные человека через нападки на его личность — распространённая логическая ошибка в аргументации.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_013",
+      "lemma": "genelleme",
+      "pos": "isim",
+      "uz": "umumlashtirish",
+      "ru": "обобщение",
+      "exampleTr": "Yalnızca iki okulda yapılan anket sonuçlarından yola çıkarak tüm ülke eğitim sistemi hakkında kesin genelleme yapılamaz.",
+      "exampleUz": "Faqat ikkita maktabda o‘tkazilgan so‘rovnoma natijalariga tayanib, butun mamlakat ta’lim tizimi haqida qat’iy umumlashtirish chiqarib bo‘lmaydi.",
+      "exampleRu": "Опираясь на результаты опроса всего в двух школах, нельзя делать категоричное обобщение о системе образования всей страны.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_014",
+      "lemma": "aşırı genelleme",
+      "pos": "tamlama",
+      "uz": "haddan tashqari umumlashtirish",
+      "ru": "чрезмерное обобщение",
+      "exampleTr": "Akademik yazılarda bütün gençler ya da hiçbir yönetici gibi aşırı genelleme içeren kesin ifadelerden özellikle uzak durulmalıdır.",
+      "exampleUz": "Akademik yozuvlarda barcha yoshlar yoki birorta rahbar kabi haddan tashqari umumlashtirishdan iborat qat’iy iboralardan alohida tiyilish kerak.",
+      "exampleRu": "В академических текстах следует особенно избегать категоричных формулировок с чрезмерным обобщением вроде «все молодые» или «ни один руководитель».",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_015",
+      "lemma": "tümdengelim",
+      "pos": "isim",
+      "uz": "deduksiya (umumiy qoidadan xususiy xulosaga borish)",
+      "ru": "дедукция",
+      "exampleTr": "Yazar, önce evrensel sağlık hakkı ilkesini ortaya koyup ardından yerel klinik örneğine geçerek tümdengelim yöntemini kullandı.",
+      "exampleUz": "Muallif avval umumjahon salomatlik huquqi tamoyilini ilgari surib, so‘ng mahalliy klinika misoliga o‘tish orqali deduksiya usulini qo‘lladi.",
+      "exampleRu": "Сначала сформулировав универсальный принцип права на здоровье, а затем перейдя к примеру местной клиники, автор применил метод дедукции.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_016",
+      "lemma": "tümevarım",
+      "pos": "isim",
+      "uz": "induksiya (xususiy faktlardan umumiy qonuniyatga kelish)",
+      "ru": "индукция",
+      "exampleTr": "Beş farklı Avrupa şehrindeki bisiklet ağı verilerini karşılaştıran makale, tümevarım yoluyla genel bir kentsel ulaşım ilkesine ulaşıyor.",
+      "exampleUz": "Beshta Yevropa shahridagi veloyo‘lak ma’lumotlarini taqqoslagan maqola induksiya yo‘li bilan umumiy shahar transporti tamoyiliga keladi.",
+      "exampleRu": "Сопоставляя данные о велосети пяти европейских городов, статья путём индукции выходит на общий принцип городского транспорта.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_017",
+      "lemma": "akıl yürütme",
+      "pos": "tamlama",
+      "uz": "mantiqiy mulohaza yuritish, xulosa chiqarish zanjiri",
+      "ru": "рассуждение, логическое умозаключение",
+      "exampleTr": "Değerlendirme ölçeğine göre bir denemede en yüksek puan, tutarlı bir akıl yürütme zinciri kurabilen metinlere verilmektedir.",
+      "exampleUz": "Baholash mezoniga ko‘ra esseda eng yuqori ball izchil mantiqiy mulohaza zanjirini qura olgan matnlarga beriladi.",
+      "exampleRu": "Согласно критериям оценки, наивысший балл за эссе получают тексты, выстраивающие последовательную цепочку рассуждений.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_018",
+      "lemma": "bağdaşıklık",
+      "pos": "isim",
+      "uz": "kogerentlik, matnning mantiqiy-mazmuniy yaxlitligi",
+      "ru": "когерентность, смысловая цельность текста",
+      "exampleTr": "Paragraflar birbirinden kopuk fikirler içeriyorsa bağlaç sayısı ne kadar fazla olursa olsun metnin bağdaşıklığı zedelenir.",
+      "exampleUz": "Agar xatboshilar bir-biridan uzuq fikrlardan iborat bo‘lsa, bog‘lovchilar soni qancha ko‘p bo‘lmasin, matnning mazmuniy yaxlitligi buziladi.",
+      "exampleRu": "Если абзацы содержат разрозненные мысли, то сколько бы связок ни использовалось, смысловая цельность текста нарушается.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_019",
+      "lemma": "bağlaşıklık",
+      "pos": "isim",
+      "uz": "koheziya, matnning grammatik va lisoniy bog‘liqligi",
+      "ru": "связность текста (когезия)",
+      "exampleTr": "Doğru zamirler ve geçiş bağlaçları kullanıldığında cümleler arasındaki bağlaşıklık güçlenir ve metin akıcı biçimde okunur.",
+      "exampleUz": "To‘g‘ri olmoshlar va bog‘lovchi vositalar qo‘llanilganda gaplar o‘rtasidagi lisoniy bog‘liqlik kuchayadi va matn ravon o‘qiladi.",
+      "exampleRu": "При грамотном использовании местоимений и связок усиливается когезия между предложениями и текст читается плавно.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_020",
+      "lemma": "geçiş ifadesi",
+      "pos": "tamlama",
+      "uz": "o‘tish iborasi, abzats va fikrlararo bog‘lama",
+      "ru": "переходное выражение, дискурсивная связка",
+      "exampleTr": "İkinci paragraftan karşı görüşe geçerken uygun bir geçiş ifadesi seçmek okuyucunun yönünü kaybetmesini engeller.",
+      "exampleUz": "Ikkinchi xatboshidan qarshi fikrga o‘tishda mos o‘tish iborasini tanlash o‘quvchining fikr yo‘nalishini yo‘qotmasligini ta’minlaydi.",
+      "exampleRu": "Выбор удачного переходного выражения при переходе от второго абзаца к контраргументу не даёт читателю потерять нить рассуждения.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_021",
+      "lemma": "son olarak",
+      "pos": "zarf",
+      "uz": "nihoyat, so‘nggi o‘rinda, yakuniy nuqtada",
+      "ru": "наконец, в завершение",
+      "exampleTr": "Son olarak, yabancı dil öğretiminde düzenli okuma alışkanlığının sınav başarısını uzun vadede kalıcı kıldığını belirtmek gerekir.",
+      "exampleUz": "Nihoyat, chet tilini o‘qitishda muntazam mutolaa odati imtihon muvaffaqiyatini uzoq muddatda barqaror qilishini qayd etish lozim.",
+      "exampleRu": "Наконец, следует отметить, что привычка к регулярному чтению в изучении иностранного языка делает экзаменационный успех устойчивым в долгую.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_022",
+      "lemma": "ek olarak",
+      "pos": "ifade",
+      "uz": "qo‘shimcha ravishda, bundan tashqari",
+      "ru": "в дополнение, дополнительно, кроме того",
+      "exampleTr": "Temiz enerji yatırımları hava kirliliğini azaltmaktadır; ek olarak yeni mühendislik ve bakım alanlarında binlerce iş imkânı oluşturmaktadır.",
+      "exampleUz": "Toza energiya sarmoyalari havo ifloslanishini kamaytiradi; qo‘shimcha ravishda yangi muhandislik va texnik xizmat sohalarida minglab ish o‘rinlari yaratadi.",
+      "exampleRu": "Инвестиции в чистую энергию снижают загрязнение воздуха; кроме того, они создают тысячи рабочих мест в инженерии и техобслуживании.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_023",
+      "lemma": "daha doğrusu",
+      "pos": "ifade",
+      "uz": "aniqrog‘i, to‘g‘rirog‘i",
+      "ru": "точнее говоря, вернее",
+      "exampleTr": "Sorunun temelinde kaynak yetersizliği değil daha doğrusu eldeki bütçenin önceliklere göre dağıtılamaması yatmaktadır.",
+      "exampleUz": "Muammoning negizida resurs tanqisligi emas, aniqrog‘i mavjud budjetning ustuvor yo‘nalishlar bo‘yicha taqsimlanmasligi yotibdi.",
+      "exampleRu": "В основе проблемы лежит не нехватка ресурсов, а точнее говоря, неумение распределить имеющийся бюджет по приоритетам.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_024",
+      "lemma": "bir başka deyişle",
+      "pos": "ifade",
+      "uz": "boshqacha aytganda",
+      "ru": "иными словами, другими словами",
+      "exampleTr": "Dil eğitimi yalnızca kelime ezberlemek değildir; bir başka deyişle yeni bir düşünme ve kültür dünyasına adım atmaktır.",
+      "exampleUz": "Til o‘rganish faqat so‘z yodlash emas; boshqacha aytganda, yangi tafakkur va madaniyat olamiga qadam qo‘yishdir.",
+      "exampleRu": "Изучение языка — это не просто заучивание слов; иными словами, это шаг в новый мир мышления и культуры.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_025",
+      "lemma": "başka bir ifadeyle",
+      "pos": "ifade",
+      "uz": "boshqa ibora bilan aytganda",
+      "ru": "другими словами, иначе говоря",
+      "exampleTr": "Koruyucu sağlık hizmetlerine ayrılan her birim bütçe gelecekteki hastane giderlerini düşürür; başka bir ifadeyle önlem tedaviden ucuzdur.",
+      "exampleUz": "Profilaktik tibbiyotga ajratilgan har bir birlik mablag‘ kelajakdagi shifoxona xarajatlarini kamaytiradi; boshqa ibora bilan aytganda, oldini olish davolashdan arzondir.",
+      "exampleRu": "Каждая единица бюджета, направленная на профилактическую медицину, сокращает будущие больничные расходы; иначе говоря, профилактика дешевле лечения.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_026",
+      "lemma": "her şeyden önce",
+      "pos": "ifade",
+      "uz": "eng avvalo, hamma narsadan oldin",
+      "ru": "прежде всего, в первую очередь",
+      "exampleTr": "Her şeyden önce dijital okuryazarlık programlarının yalnızca büyük şehirlerde değil kırsal bölgelerde de erişilebilir olması şarttır.",
+      "exampleUz": "Eng avvalo, raqamli savodxonlik dasturlari nafaqat yirik shaharlarda, balki qishloq hududlarida ham hamma uchun ochiq bo‘lishi shart.",
+      "exampleRu": "Прежде всего программы цифровой грамотности должны быть доступны не только в мегаполисах, но и в сельской местности.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_027",
+      "lemma": "nihayetinde",
+      "pos": "zarf",
+      "uz": "oxir-oqibat, pirovardida",
+      "ru": "в конечном счёте, в итоге",
+      "exampleTr": "Kısa vadede maliyetli gibi görünen yeşil binalar, düşük enerji tüketimi sayesinde nihayetinde hem bütçeye hem doğaya kazandırır.",
+      "exampleUz": "Qisqa muddatda qimmatdek ko‘ringan yashil binolar kam energiya sarfi tufayli oxir-oqibat ham budjetga, ham tabiatga foyda keltiradi.",
+      "exampleRu": "Экологичные здания, кажущиеся затратными в краткосрочной перспективе, благодаря низкому энергопотреблению в конечном счёте выгодны и бюджету, и природе.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_028",
+      "lemma": "özetlemek gerekirse",
+      "pos": "ifade",
+      "uz": "xulosa qilib aytganda, umumlashtirsak",
+      "ru": "подводя итог, резюмируя",
+      "exampleTr": "Özetlemek gerekirse yapay zekânın eğitimde yasaklanması yerine eleştirel ve etik ilkelerle yönlendirilmesi çok daha gerçekçi bir çözümdür.",
+      "exampleUz": "Xulosa qilib aytganda, ta’limda sun’iy intellektni taqiqlash o‘rniga uni tanqidiy va axloqiy tamoyillar bilan yo‘naltirish ancha hayotiy yechimdir.",
+      "exampleRu": "Резюмируя, вместо запрета искусственного интеллекта в образовании гораздо более реалистичным решением является его регулирование на основе критических и этических принципов.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_029",
+      "lemma": "somut veri",
+      "pos": "tamlama",
+      "uz": "aniq faktik ma’lumot",
+      "ru": "конкретные данные",
+      "exampleTr": "Tartışmacı denemenizin her gelişme paragrafında en az bir somut veri veya yaşanmış kurumsal örnek paylaşmanız beklenir.",
+      "exampleUz": "Argumentativ essengizning har bir asosiy xatboshisida kamida bitta aniq faktik ma’lumot yoki real amaliy misol keltirishingiz kutiladi.",
+      "exampleRu": "В каждом основном абзаце аргументативного эссе ожидается приведение как минимум одного конкретного факта или реального институционального примера.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_030",
+      "lemma": "istatistik",
+      "pos": "isim",
+      "uz": "statistika, raqamli ko‘rsatkichlar",
+      "ru": "статистика",
+      "exampleTr": "Güvenilir bir kurum tarafından yayımlanan güncel istatistik, okuyucunun tezinizi ciddiye almasını sağlayan en güçlü araçlardan biridir.",
+      "exampleUz": "Ishonchli tashkilot tomonidan e’lon qilingan dolzarb statistika o‘quvchini tezisingizga jiddiy qarashga undaydigan eng kuchli vositalardandir.",
+      "exampleRu": "Актуальная статистика, опубликованная авторитетным учреждением, — один из сильнейших инструментов, заставляющих читателя отнестись к тезису всерьёз.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_031",
+      "lemma": "kaynakça",
+      "pos": "isim",
+      "uz": "foydalanilgan adabiyotlar ro‘yxati, bibliografiya",
+      "ru": "список литературы, библиография",
+      "exampleTr": "Akademik makalenin sonunda eksiksiz bir kaynakça sunmak, metinde aktarılan verilerin bağımsız biçimde doğrulanmasına imkân tanır.",
+      "exampleUz": "Ilmiy maqola yakunida to‘liq adabiyotlar ro‘yxatini berish matnda keltirilgan ma’lumotlarni mustaqil tekshirish imkonini yaratadi.",
+      "exampleRu": "Полный список литературы в конце научной статьи позволяет независимо проверить приведённые в тексте данные.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_032",
+      "lemma": "atıf yapmak",
+      "pos": "deyim",
+      "uz": "manbaga havola bermoq, iqtibos keltirmoq",
+      "ru": "ссылаться (на источник), цитировать",
+      "exampleTr": "Araştırmacı, şehir içi gürültü kirliliği üzerine yazdığı yazıda Dünya Sağlık Örgütü raporlarına doğrudan atıf yaptı.",
+      "exampleUz": "Tadqiqotchi shahar ichidagi shovqin ifloslanishi haqidagi maqolasida Jahon sog‘liqni saqlash tashkiloti hisobotlariga bevosita havola berdi.",
+      "exampleRu": "В статье о шумовом загрязнении в городах исследователь напрямую сослался на доклады Всемирной организации здравоохранения.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_033",
+      "lemma": "tartışmacı anlatım",
+      "pos": "tamlama",
+      "uz": "munozarali / argumentativ bayon uslubi",
+      "ru": "аргументативный тип речи / стиль изложения",
+      "exampleTr": "B2 düzeyindeki sınav görevlerinde adaydan genellikle tartışmacı anlatım tekniğiyle en az yüz altmış kelimelik tutarlı bir metin yazması istenir.",
+      "exampleUz": "B2 darajasidagi imtihon topshiriqlarida nomzoddan odatda argumentativ bayon uslubida kamida bir yuz oltmish so‘zli izchil matn yozish so‘raladi.",
+      "exampleRu": "В экзаменационных заданиях уровня B2 от кандидата обычно требуется написать связный текст не менее чем из ста шестидесяти слов в аргументативном стиле.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_034",
+      "lemma": "açıklayıcı anlatım",
+      "pos": "tamlama",
+      "uz": "izohlovchi bayon uslubi",
+      "ru": "объяснительный стиль изложения",
+      "exampleTr": "Denemenin giriş bölümünde temel kavramı tanıtırken nesnel bir açıklayıcı anlatım kullanmak okuyucuya sağlam bir zemin sunar.",
+      "exampleUz": "Essening kirish qismida asosiy tushunchani tanishtirar ekan, xolis izohlovchi bayon uslubidan foydalanish o‘quvchiga puxta zamin yaratadi.",
+      "exampleRu": "Использование объективного объяснительного стиля при введении базового понятия во вступлении эссе даёт читателю прочную основу.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_035",
+      "lemma": "karşılaştırmalı",
+      "pos": "sıfat",
+      "uz": "qiyosiy, taqqoslashga asoslangan",
+      "ru": "сравнительный, сопоставительный",
+      "exampleTr": "Geleneksel sınıf eğitimi ile karma öğrenme modelini ele alan karşılaştırmalı inceleme, her iki sistemin güçlü yanlarını dengeli biçimde sundu.",
+      "exampleUz": "An’anaviy sinf ta’limi va aralash o‘qitish modelini o‘rgangan qiyosiy tahlil har ikki tizimning kuchli tomonlarini muvozanatli ko‘rsatdi.",
+      "exampleRu": "Сравнительный анализ традиционного классного обучения и смешанной модели сбалансированно показал сильные стороны обеих систем.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_036",
+      "lemma": "kapsamlı",
+      "pos": "sıfat",
+      "uz": "keng qamrovli, atroflicha",
+      "ru": "всесторонний, обстоятельный, масштабный",
+      "exampleTr": "Sorunun ekonomik, hukuki ve psikolojik boyutlarını kapsayan kapsamlı bir değerlendirme yapmadan kalıcı bir politika önerilemez.",
+      "exampleUz": "Muammoning iqtisodiy, huquqiy va psixologik qirralarini qamrab olgan keng qamrovli baho bermasdan barqaror siyosat taklif etib bo‘lmaydi.",
+      "exampleRu": "Без всесторонней оценки экономических, правовых и психологических аспектов проблемы невозможно предложить устойчивую политику.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_037",
+      "lemma": "derinlemesine",
+      "pos": "zarf",
+      "uz": "chuqur, batafsil ravishda",
+      "ru": "углублённо, детально, основательно",
+      "exampleTr": "Beş yüz kelimelik bir yazıda beş farklı konuya yüzeysel değinmek yerine iki temel argümanı derinlemesine işlemek daha etkilidir.",
+      "exampleUz": "Besh yuz so‘zlik maqolada beshta turli mavzuga yuzaki to‘xtalishdan ko‘ra ikkita asosiy dalilni chuqur yoritish samaraliroqdir.",
+      "exampleRu": "В эссе на пятьсот слов эффективнее углублённо раскрыть два ключевых аргумента, чем поверхностно затронуть пять разных тем.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_038",
+      "lemma": "mesnetsiz",
+      "pos": "sıfat",
+      "uz": "asossiz, dalilsiz, quruq",
+      "ru": "беспочвенный, голословный",
+      "exampleTr": "Yazar, karşı tarafın rakamlara dayanmayan mesnetsiz iddialarını tek tek ele alıp gerçek bütçe tablolarıyla çürüttü.",
+      "exampleUz": "Muallif qarshi tomonning raqamlarga tayanmagan asossiz da’volarini birma-bir tahlil qilib, haqiqiy budjet jadvallari bilan rad etdi.",
+      "exampleRu": "Автор поочерёдно разобрал голословные, не подкреплённые цифрами заявления оппонентов и опроверг их реальными бюджетными таблицами.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_039",
+      "lemma": "sağlam",
+      "pos": "sıfat",
+      "uz": "puxta, mustahkam, salmoqli (dalil/asos)",
+      "ru": "веский, основательный, прочный",
+      "exampleTr": "Metindeki her alt başlık sağlam bir örnekle desteklendiği için okuyucu sonuç paragrafına ulaşırken teze kendiliğinden katılıyor.",
+      "exampleUz": "Matndagi har bir kichik bo‘lim puxta misol bilan mustahkamlangani uchun o‘quvchi xulosa xatboshisiga yetganda tezisga o‘z-o‘zidan qo‘shiladi.",
+      "exampleRu": "Поскольку каждый подраздел текста подкреплён веским примером, к заключительному абзацу читатель естественным образом соглашается с тезисом.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_040",
+      "lemma": "geçersiz",
+      "pos": "sıfat",
+      "uz": "asossiz, kuchsiz, yaroqsiz (dalil/hujjat)",
+      "ru": "несостоятельный, недействительный",
+      "exampleTr": "Güncelliğini yitirmiş on beş yıllık verilere dayanan bu sav, günümüz dijital ekonomisi koşullarında artık tamamen geçersizdir.",
+      "exampleUz": "Dolzarbligini yo‘qotgan o‘n besh yillik ma’lumotlarga tayangan bu da’vo bugungi raqamli iqtisodiyot sharoitida endi butunlay kuchsizdir.",
+      "exampleRu": "Этот довод, основанный на устаревших данных пятнадцатилетней давности, в условиях современной цифровой экономики полностью несостоятелен.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_041",
+      "lemma": "ikna gücü",
+      "pos": "tamlama",
+      "uz": "ishontirish quvvati, dalillash kuchi",
+      "ru": "сила убеждения",
+      "exampleTr": "Karmaşık terimlerle dolu uzun cümleler yerine açık, ölçülü ve kanıta dayalı bir üslup seçmek yazının ikna gücünü belirgin biçimde artırır.",
+      "exampleUz": "Murakkab atamalarga to‘la uzun gaplar o‘rniga aniq, vazmin va dalilga tayangan uslub tanlash matnning ishontirish quvvatini sezilarli oshiradi.",
+      "exampleRu": "Выбор ясного, взвешенного и доказательного стиля вместо громоздких фраз со сложными терминами заметно повышает силу убеждения текста.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_042",
+      "lemma": "eleştirel düşünme",
+      "pos": "tamlama",
+      "uz": "tanqidiy fikrlash",
+      "ru": "критическое мышление",
+      "exampleTr": "Tartışmacı deneme yazma pratiği, öğrencilerin yalnızca dil becerilerini değil eleştirel düşünme yetkinliklerini de geliştirmektedir.",
+      "exampleUz": "Argumentativ esse yozish amaliyoti talabalarning nafaqat til ko‘nikmalarini, balki tanqidiy fikrlash salohiyatini ham rivojlantiradi.",
+      "exampleRu": "Практика написания аргументативных эссе развивает у учащихся не только языковые навыки, но и критическое мышление.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_043",
+      "lemma": "çözümleme",
+      "pos": "isim",
+      "uz": "tahlil, analiz",
+      "ru": "анализ, разбор",
+      "exampleTr": "Yazar, bir olayı yüzeysel biçimde özetlemekle yetinmeyip sorunun tarihsel kökenlerine inen ayrıntılı bir çözümleme sunmuş.",
+      "exampleUz": "Muallif bir voqeani yuzaki bayon qilish bilan cheklanmay, muammoning tarixiy ildizlarigacha tushuvchi batafsil tahlil taqdim etgan.",
+      "exampleRu": "Автор не ограничился поверхностным пересказом события, а представил детальный анализ, уходящий к историческим корням проблемы.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_044",
+      "lemma": "sentez",
+      "pos": "isim",
+      "uz": "sintez, turli qarashlarni birlashtirib umumlashtirish",
+      "ru": "синтез",
+      "exampleTr": "Sonuç paragrafı yalnızca önceki cümlelerin tekrarı olmamalı; tüm tartışmadan süzülen özgün bir sentez ortaya koymalıdır.",
+      "exampleUz": "Xulosa xatboshisi faqat avvalgi gaplarning takrori bo‘lib qolmasdan, butun muhokamadan kelib chiqqan o‘ziga xos sintezni berishi kerak.",
+      "exampleRu": "Заключительный абзац не должен просто повторять предыдущие фразы — он должен представлять оригинальный синтез всего рассуждения.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_045",
+      "lemma": "savunma",
+      "pos": "isim",
+      "uz": "himoya, o‘z tezisini asoslab berish",
+      "ru": "защита, отстаивание позиции",
+      "exampleTr": "Ana tezin savunması sırasında hem kısa vadeli maliyetler hem uzun vadeli toplumsal kazanımlar açıkça tartılmalıdır.",
+      "exampleUz": "Asosiy tezisni himoya qilish davomida ham qisqa muddatli xarajatlar, ham uzoq muddatli ijtimoiy yutuqlar aniq taroziga solinishi kerak.",
+      "exampleRu": "При отстаивании главного тезиса следует чётко взвешивать как краткосрочные издержки, так и долгосрочную общественную выгоду.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_046",
+      "lemma": "kanıta dayalı",
+      "pos": "sıfat",
+      "uz": "dalillarga asoslangan, isbotli",
+      "ru": "доказательный, основанный на фактах",
+      "exampleTr": "Üniversite dergisi yalnızca kanıta dayalı, kaynakları eksiksiz belirtilmiş ve tarafsız dille yazılmış inceleme yazılarını kabul ediyor.",
+      "exampleUz": "Universitet jurnali faqat dalillarga asoslangan, manbalari to‘liq ko‘rsatilgan va xolis tilda yozilgan tahliliy maqolalarni qabul qiladi.",
+      "exampleRu": "Университетский журнал принимает исключительно доказательные аналитические статьи с полным указанием источников и нейтральным стилем.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_19_047",
+      "lemma": "düşünce yazısı",
+      "pos": "tamlama",
+      "uz": "mulohaza maqolasi, publitsistik esse",
+      "ru": "эссе, аналитическая / публицистическая статья",
+      "exampleTr": "İyi kurgulanmış bir düşünce yazısı, okuyucuya hazır bir yargı dayatmak yerine onu adım adım ortak bir sonuca taşır.",
+      "exampleUz": "Puxta tuzilgan mulohaza essesi o‘quvchiga tayyor hukmni tiqishtirish o‘rniga uni bosqichma-bosqich umumiy xulosaga olib keladi.",
+      "exampleRu": "Хорошо выстроенное эссе не навязывает читателю готовый вердикт, а шаг за шагом подводит его к общему выводу.",
+      "topic": "Dalil, qarshi dalil va raddiya (çürütme) asosida 160+ so‘zlik argumentativ esse",
+      "cefrLevel": "B2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_b2_19_1",
+      "front": "Karşı argüman",
+      "ipa": "[kar-ŞI ar-gü-man]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Qarshi dalil, kontrargument",
+      "backRu": "Контраргумент, довод оппонента",
+      "example": "İkna edici bir tartışmacı yazı, en güçlü karşı argümanı dürüstçe ele alıp çürütür.",
+      "exampleUz": "Ishonarli argumentativ yozuv eng kuchli qarshi dalilni xolis ko‘rib chiqib, uni rad etadi.",
+      "exampleRu": "Убедительное аргументативное эссе честно рассматривает сильнейший контраргумент и опровергает его."
+    },
+    {
+      "id": "fc_tr_b2_19_2",
+      "front": "Çürütme",
+      "ipa": "[çü-rüt-ME]",
+      "partOfSpeech": "isim",
+      "backUz": "Raddiya, qarshi dalilni mantiq va faktlar bilan inkor etish",
+      "backRu": "Опровержение",
+      "example": "Somut istatistiklerle desteklenen çürütme bölümü, essenin ikna gücünü belirgin biçimde artırdı.",
+      "exampleUz": "Aniq statistika bilan mustahkamlangan raddiya bo‘limi essening ishontirish quvvatini sezilarli oshirdi.",
+      "exampleRu": "Раздел опровержения, подкреплённый конкретной статистикой, заметно повысил силу убеждения эссе."
+    },
+    {
+      "id": "fc_tr_b2_19_3",
+      "front": "Temellendirmek",
+      "ipa": "[te-mel-len-dir-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Asoslamoq, dalillar va ma’lumotlar bilan mustahkamlamoq",
+      "backRu": "Обосновывать, подкреплять доводами",
+      "example": "Her konu cümlesini güncel bir araştırmayla temellendirmek, metni mesnetsiz iddialardan korur.",
+      "exampleUz": "Har bir mavzu jumlasini dolzarb tadqiqot bilan asoslash matnni quruq da’volardan himoya qiladi.",
+      "exampleRu": "Обоснование каждого тематического предложения актуальным исследованием защищает текст от голословности."
+    },
+    {
+      "id": "fc_tr_b2_19_4",
+      "front": "Bağdaşıklık",
+      "ipa": "[ba:-da-şık-LIK]",
+      "partOfSpeech": "isim",
+      "backUz": "Kogerentlik, matnning mantiqiy-mazmuniy yaxlitligi",
+      "backRu": "Когерентность, смысловая цельность текста",
+      "example": "Paragraflar arasında mantıksal kopukluk varsa cümleler doğru olsa bile bağdaşıklık bozulur.",
+      "exampleUz": "Xatboshilar orasida mantiqiy uzilish bo‘lsa, gaplar to‘g‘ri bo‘lsa ham kogerentlik buziladi.",
+      "exampleRu": "Если между абзацами есть логический разрыв, когерентность нарушается даже при грамматически верных фразах."
+    },
+    {
+      "id": "fc_tr_b2_19_5",
+      "front": "Bağlaşıklık",
+      "ipa": "[ba:-la-şık-LIK]",
+      "partOfSpeech": "isim",
+      "backUz": "Koheziya, matnning grammatik va lisoniy bog‘liqligi",
+      "backRu": "Когезия, языковая связность текста",
+      "example": "Zamirlerin ve geçiş ifadelerinin tutarlı kullanımı metindeki bağlaşıklık düzeyini yükseltir.",
+      "exampleUz": "Olmoshlar va o‘tish iboralarining izchil qo‘llanishi matndagi koheziya darajasini oshiradi.",
+      "exampleRu": "Последовательное использование местоимений и переходных связок повышает уровень когезии текста."
+    },
+    {
+      "id": "fc_tr_b2_19_6",
+      "front": "Aşırı genelleme",
+      "ipa": "[a-şı-RI ge-nel-le-me]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Haddan tashqari umumlashtirish (eng keng tarqalgan mantiqiy xato)",
+      "backRu": "Чрезмерное обобщение (логическая ошибка)",
+      "example": "Tek bir şirketin deneyimine bakıp bütün ekonomiyi yargılamak ciddi bir aşırı genelleme hatasıdır.",
+      "exampleUz": "Bitta kompaniya tajribasiga qarab butun iqtisodiyotga hukm chiqarish jiddiy haddan tashqari umumlashtirish xatosidir.",
+      "exampleRu": "Судить обо всей экономике по опыту одной компании — серьёзная ошибка чрезмерного обобщения."
+    },
+    {
+      "id": "fc_tr_b2_19_7",
+      "front": "Tümdengelim",
+      "ipa": "[tüm-den-ge-LİM]",
+      "partOfSpeech": "isim",
+      "backUz": "Deduksiya (umumiy qoidadan xususiy xulosaga borish)",
+      "backRu": "Дедукция",
+      "example": "Tümdengelim yönteminde yazar önce genel ilkeyi ortaya koyar, ardından somut örneklere iner.",
+      "exampleUz": "Deduksiya usulida muallif avval umumiy tamoyilni qo‘yadi, so‘ng aniq misollarga tushadi.",
+      "exampleRu": "В дедуктивном методе автор сначала формулирует общий принцип, а затем переходит к конкретным примерам."
+    },
+    {
+      "id": "fc_tr_b2_19_8",
+      "front": "Mesnetsiz",
+      "ipa": "[mes-net-SİZ]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Asossiz, dalilsiz, quruq (da’vo/xulosa)",
+      "backRu": "Беспочвенный, голословный",
+      "example": "Veriye dayanmayan mesnetsiz iddialar, okuyucunun yazara duyduğu güveni hızla zayıflatır.",
+      "exampleUz": "Ma’lumotga tayanmagan asossiz da’volar o‘quvchining muallifga bo‘lgan ishonchini tezda zaiflashtiradi.",
+      "exampleRu": "Голословные заявления без опоры на данные быстро ослабляют доверие читателя к автору."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_b2_19_m1",
+      "skillDomain": "writing",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Kerem: Karşı argüman paragrafımda «Bütün küçük işletmeler dört günlük haftada iflas eder» diye yazdım; şimdi bunu nasıl düzelteyim?",
+        "Prof. Zeynep: ___"
+      ],
+      "difficulty": "medium",
+      "text": "Ustozning «aşırı genelleme» ni tuzatish va kuchli «çürütme» qurish bo‘yicha eng aniq B2 tavsiyasi qaysi?",
+      "textRu": "Какой совет преподавателя наиболее точно исправляет чрезмерное обобщение и выстраивает сильное опровержение на уровне B2?",
+      "options": [
+        "Bence «bütün» yerine «hiçbir şirket başaramaz» yazarsan daha kapsamlı bir açıklayıcı anlatım olur.",
+        "«Bütün işletmeler» ifadesi bir aşırı genelleme hatasıdır; onun yerine vardiya planlamasının bazı küçük işletmeler için zorlayıcı olabileceğini belirtip ardından pilot istatistiklere atıf yaparak güçlü bir çürütme eklemelisin.",
+        "Karşı argüman paragrafını tamamen sil ve sonuç paragrafına üç yeni kişisel anı ekle.",
+        "Sadece uzun bir kaynakça ekle, metnin bağdaşıklık ve akıl yürütme yapısını değiştirmene gerek yok."
+      ],
+      "correctIndex": 1,
+      "explanation": "«Bütün işletmeler» — haddan tashqari umumlashtirish («aşırı genelleme»); uni yumshatib («bazı küçük işletmeler için zorlayıcı olabileceğini») va pilot statistikaga havola berib («atıf yaparak») «çürütme» qo‘shish B2 argumentatsiya me’yoriga to‘liq mos.",
+      "explanationRu": "Замена категоричного «все компании» на взвешенный контраргумент с последующим опровержением через ссылку на пилотную статистику — эталонный приём B2.",
+      "explanations": [
+        "«hiçbir şirket başaramaz» yana ham keskinroq haddan tashqari umumlashtirish («aşırı genelleme») xatosidir.",
+        "To‘g‘ri! «Aşırı genelleme» bartaraf etiladi, halol qarshi dalil va statistik raddiya («çürütme») qo‘shiladi.",
+        "Qarshi dalilni o‘chirish va xulosaga yangi shaxsiy xotira qo‘shish B2 esse mezonlarini buzadi.",
+        "Manbalar ro‘yxati mantiqiy xatoni va kogerentlik uzilishini tuzatmaydi."
+      ]
+    },
+    {
+      "id": "q_tr_b2_19_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "medium",
+      "text": "Akademik yozuv va mantiqiy tahlil atamalarini ularning aniq o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте термины академического письма и логики с их точными значениями:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "tümdengelim",
+          "right": "umumiy tamoyildan xususiy misol va xulosaga tushish (deduksiya)"
+        },
+        {
+          "id": "p2",
+          "left": "tümevarım",
+          "right": "xususiy kuzatuv va faktlardan umumiy qonuniyatga kelish (induksiya)"
+        },
+        {
+          "id": "p3",
+          "left": "bağdaşıklık",
+          "right": "butun matn g‘oyalarining mantiqiy-mazmuniy yaxlitligi (kogerentlik)"
+        },
+        {
+          "id": "p4",
+          "left": "bağlaşıklık",
+          "right": "gaplarning olmosh, qo‘shimcha va bog‘lovchilar orqali grammatik bog‘lanishi (koheziya)"
+        }
+      ],
+      "explanation": "tümdengelim = deduksiya, tümevarım = induksiya, bağdaşıklık = kogerentlik (mantiqiy yaxlitlik), bağlaşıklık = koheziya (grammatik bog‘).",
+      "explanationRu": "tümdengelim — дедукция, tümevarım — индукция, bağdaşıklık — когерентность, bağlaşıklık — когезия."
+    },
+    {
+      "id": "q_tr_b2_19_m3",
+      "skillDomain": "writing",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "«Sağlam», «çözümleme» va «mesnetsiz» so‘zlari qaysi akademik gapda o‘zining haqiqiy turkcha ma’nosida TO‘G‘RI ishlatilgan?",
+      "textRu": "В каком академическом предложении слова «sağlam», «çözümleme» и «mesnetsiz» употреблены в их точных турецких значениях?",
+      "options": [
+        "Doktor hastanın sağlam olduğunu söylediği için makaledeki bütün tezleri mesnetsiz bulup çözümleme yapmadı.",
+        "Derinlemesine bir çözümleme yapıldığında, sağlam istatistiklerle temellendirilmeyen her karşı iddianın mesnetsiz ve geçersiz kaldığı açıkça görülür.",
+        "Yazar konuyu çok fazla uzattığı için metinde büyük bir çözümleme oluştu ve mesnetsiz yani makamsız bir dil kullandı.",
+        "Sağlam bir kahvaltı yaptıktan sonra kaynakçadaki bütün atıfları aşırı genelleme ile pekiştirdik."
+      ],
+      "correctIndex": 1,
+      "explanation": "«derinlemesine çözümleme» (chuqur tahlil/analiz), «sağlam istatistikler» (puxta/salmoqli statistika) va «mesnetsiz ve geçersiz» (asossiz va kuchsiz) — barcha uchta atama o‘z akademik ma’nosida mukammal qo‘llangan.",
+      "explanationRu": "Во втором предложении все три слова точны в академическом контексте: «çözümleme» (анализ), «sağlam» (веский/надёжный), «mesnetsiz» (беспочвенный).",
+      "explanations": [
+        "Bemorning salomatligi bilan maqola tezislari orasida mantiqiy bog‘ yo‘q.",
+        "To‘g‘ri! Uchala atama ham haqiqiy turk akademik ma’nosida mukammal uyg‘unlashgan.",
+        "«çözümleme» — cho‘zish emas, analiz; «mesnetsiz» esa lavozimsiz emas, dalilsiz/asossiz.",
+        "«aşırı genelleme» (mantiqiy xato) bilan manbalarni mustahkamlab bo‘lmaydi."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_b2_19_reinf",
+    "skillDomain": "writing",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: Argumentativ essening yakuniy xatboshisida oldingi barcha dalil va raddiyalarni yangi misol ochmasdan yaxlit sintez qilish uchun eng mos o‘tish iborasi («geçiş ifadesi») va gap tuzilmasi qaysi?",
+    "textRu": "Закрепление: выберите наиболее подходящую переходную связку и структуру для заключительного абзаца эссе, синтезирующего аргументы и опровержение без новых примеров:",
+    "options": [
+      "Özetlemek gerekirse, karşı argümanlar dikkate alınsa dahi kanıta dayalı somut veriler ana tezimizi güçlü biçimde pekiştirmektedir; nihayetinde dengeli bir geçiş modeli uzun vadede en verimli seçenektir.",
+      "Her şeyden önce yeni bir konu cümlesi açalım ve daha önce hiç değinmediğimiz üç yeni istatistiğe kaynakçasız olarak yer verelim.",
+      "Aşırı genelleme yapmak gerekirse, başka hiçbir görüş geçerli değildir; dolayısıyla karşı argümanları tartışmaya hiç gerek yoktur.",
+      "Daha doğrusu, bu yazıda açıklayıcı anlatım kullanıldığı için herhangi bir tez cümlesi ve savunma hattı kurulmamıştır."
+    ],
+    "correctIndex": 0,
+    "explanation": "Xulosa xatboshisi «Özetlemek gerekirse» va «nihayetinde» bilan ochilib, qarshi dalil + dalillarga tayangan tezisni yangi misolsiz yagona sintezga olib keladi.",
+    "explanationRu": "Связки «Özetlemek gerekirse» и «nihayetinde» оформляют синтезирующий вывод, объединяя тезис и итоги опровержения без ввода новых примеров.",
+    "explanations": [
+      "To‘g‘ri! «Özetlemek gerekirse» va «nihayetinde» bilan kuchli, yangi misolsiz sintez xulosasi tuzilgan.",
+      "Xulosa xatboshisida yangi mavzu jumlasi va mutlaqo yangi misollar ochish kogerentlikni buzadi.",
+      "Haddan tashqari umumlashtirish («aşırı genelleme») va qarshi fikrni inkor etish mantiqiy xatodir.",
+      "Argumentativ esse (`tartışmacı anlatım`) aynan aniq tezis va himoyaga tayanishi shart."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "sağlam",
+      "turkishMeaningUz": "puxta, mustahkam, salmoqli (dalil, asos, bino haqida)",
+      "turkishMeaningRu": "веский, прочный, основательный (аргумент, фундамент)",
+      "uzbekLookalike": "sog‘lom",
+      "uzbekMeaning": "asosan jismoniy/ruhiy salomatlik (TR: sağlıklı)",
+      "exampleTr": "Tez cümlesi sağlam kanıtlarla temellendirildiği takdirde yazının ikna gücü hızla artar."
+    },
+    {
+      "turkish": "çözümleme",
+      "turkishMeaningUz": "chuqur tahlil, analiz (qismlarga ajratib o‘rganish)",
+      "turkishMeaningRu": "анализ, детальный разбор",
+      "uzbekLookalike": "cho‘zish / cho‘zilma",
+      "uzbekMeaning": "uzaytirish, cho‘zish (TR: uzatma); yechim esa «çözüm»",
+      "exampleTr": "Akademik metinlerin kapsamlı çözümlemesi, bağdaşıklık ve bağlaşıklık farkını açıkça gösterdi."
+    },
+    {
+      "turkish": "mesnetsiz",
+      "turkishMeaningUz": "asossiz, dalilsiz, quruq (da’vo yoki ayblov)",
+      "turkishMeaningRu": "беспочвенный, голословный",
+      "uzbekLookalike": "masnad / lavozimsiz",
+      "uzbekMeaning": "martaba, taxt, lavozim (TR: makam); turkchada «mesnet» = tayanch/dalil",
+      "exampleTr": "Somut veriye dayanmayan mesnetsiz iddialar eleştirel düşünme karşısında kolayca geçersiz kılınır."
+    }
+  ],
+  "coversAuditGaps": [
+    "160+ word B2 argumentative essay architecture (tez cümlesi, konu cümlesi, karşı argüman, çürütme, kanıta dayalı savunma, sentez)",
+    "Academic reasoning and logical fallacy avoidance (tümdengelim, tümevarım, akıl yürütme, mantık hatası, aşırı genelleme, çözümleme, somut veri, istatistik, atıf yapmak, kaynakça)",
+    "Cohesion vs coherence distinction (bağlaşıklık vs bağdaşıklık) and high-register transitional discourse markers (her şeyden önce, ek olarak, daha doğrusu, bir başka deyişle, başka bir ifadeyle, nihayetinde, son olarak, özetlemek gerekirse)"
+  ],
+  "culturalNoteUz": "Turkiya universitetlari va TYS (Türkçe Yeterlik Sınavı) yozma bo‘limida (Yazma 2-topshiriq, 200+ so‘z) baholovchilar faqat chiroyli so‘z boyligiga emas, balki «tartışmacı anlatım» tuzilmasiga — ya’ni aniq «tez cümlesi», xolis «karşı argüman» + «çürütme» va «bağlaşıklık / bağdaşıklık» uyg‘unligiga alohida ball qo‘yadi. Turk o‘quvchisi haddan tashqari keskin «bütün / herkes / asla» kabi umumlashtirishlardan ko‘ra vazmin, dalilga tayangan («kanıta dayalı») akademik ohangni yuqori baholaydi.",
+  "culturalNoteRu": "В турецких вузах и на экзамене TYS (задание Yazma 2) эксперты оценивают не только богатство лексики, но и архитектуру аргументативного текста («tartışmacı anlatım»): наличие чёткого тезиса, честного контраргумента с опровержением («çürütme») и единства когезии и когерентности («bağlaşıklık» и «bağdaşıklık»). В турецкой академической культуре взвешенный доказательный тон ценится гораздо выше категоричных обобщений.",
+  "reviewStatus": "published"
+}

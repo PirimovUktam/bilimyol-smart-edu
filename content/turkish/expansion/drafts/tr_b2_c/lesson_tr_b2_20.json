@@ -1,0 +1,1257 @@
+{
+  "id": "lesson_tr_b2_20",
+  "skillId": "skill_tr_speaking",
+  "skillDomain": "speaking",
+  "cefrLevel": "B2",
+  "estimatedMinutes": 28,
+  "episodeTitle": "20-qism · Jonli debat (münazara): tezis himoyasi, tezkor javob va xulosa",
+  "title": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+  "titleRu": "Живые дебаты: защита тезиса, быстрый ответ на вопрос и заключительная речь",
+  "summary": "Jonli münazara (debat) muhiti va rollari (münazara, savunucu, muhalif, jüri, hakem, seyirci, kürsü, puanlama, alkış), notiqlik va sahna nazorati (hitabet, retorik, beden dili, göz teması, öz güvenli, sükûnet, hazırcevap, doğaçlama), tezis himoyasi va savol-javob strategiyalari (savunma hattı, çıkış noktası, dayanak noktası, kilit nokta, can alıcı nokta, karşı soru, yönlendirici soru, yanıt hakkı, karşılık vermek, kavram karmaşası), jonli debat idiomalari (köşeye sıkıştırmak, topu taca atmak, lafı çevirmek, sözünün arkasında durmak, geri adım atmak, açık kapı bırakmak, haklı çıkmak, haksız çıkarmak, yankı uyandırmak) hamda o‘tish va xotima iboralari (izninizle, sorunuza gelince, tam da bu noktada, öte taraftan, kesin bir dille, ılımlı, sert çıkış, kısa kesmek, sözü bağlamak, son söz, kapanış konuşması).",
+  "summaryRu": "Лексика и стратегии живых дебатов (münazara, savunucu, muhalif, jüri, hakem, kürsü, puanlama), ораторское мастерство (hitabet, retorik, beden dili, göz teması, öz güvenli, sükûnet, hazırcevap, doğaçlama), линия защиты и быстрые ответы на каверзные вопросы (savunma hattı, çıkış/dayanak noktası, can alıcı nokta, yönlendirici/karşı soru, yanıt hakkı), яркие идиомы дебатов (köşeye sıkıştırmak, topu taca atmak, lafı çevirmek, sözünün arkasında durmak, açık kapı bırakmak) и формулы заключительной речи (izninizle, sorunuza gelince, sözü bağlamak, kapanış konuşması).",
+  "canDoUz": "Jonli debat («münazara») va seminar bahslarida o‘z himoya chizig‘im («savunma hattı») ni dadil va xotirjam («sükûnet») himoya qila olaman, tuzoq savollardan («yönlendirici soru») qochmasdan tezkor va aniq javob qaytara olaman hamda ta’sirchan yakuniy nutq («kapanış konuşması») bilan so‘zimni lo‘nda bog‘lay olaman.",
+  "canDoRu": "Могу уверенно и спокойно («sükûnet») отстаивать линию защиты («savunma hattı») на живых дебатах и семинарах, не уходить от каверзных вопросов, отвечать оперативно и точно, а также эффектно завершать выступление заключительной речью («kapanış konuşması»).",
+  "sceneVisualId": "scene_academic_seminar",
+  "sceneVisualAltUz": "Universitet majlislar zalida minbar («kürsü») oldida ikki jamoa notig‘i, moderator va hakamlar hay’ati ishtirokida jonli debat (münazara) o‘tkazilayotgan sahna.",
+  "sceneVisualAltRu": "Университетский актовый зал с трибуной («kürsü»), где проходят живые дебаты с участием спикеров, модератора и жюри.",
+  "hookUz": "Jonli debatda raqibingiz kutilmagan tuzoq savol («yönlendirici soru») bilan sizni burchakka taqab qo‘ysa («köşeye sıkıştırmak»), gapni aylantirish («lafı çevirmek») yoki javobdan qochish («topu taca atmak») hakamlar hay’ati («jüri») oldida darhol ball yo‘qotishga olib keladi! Bugun Moderatör Nil, Kaan, Seda va bosh hakam Tarık bilan universitetlararo münazara finalida xotirjamlik («sükûnet»), hozirjavoblik («hazırcevap») va kuchli «kapanış konuşması» san’atini o‘rganamiz.",
+  "hookRu": "Если в живых дебатах оппонент припирает вас к стенке («köşeye sıkıştırmak») наводящим вопросом, попытка уйти от ответа («topu taca atmak») сразу стоит баллов жюри! Сегодня с модератором Ниль, Кааном, Седой и главным судьёй Тарыком на финале студенческих дебатов мы освоим хладнокровие («sükûnet»), находчивость и эффектное завершение речи.",
+  "dialogueAudioId": "audio_tr_b2_20",
+  "dialogueLines": [
+    {
+      "speaker": "Moderatör Nil",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Sayın jüri üyeleri, değerli seyirciler ve yarışmacılar, üniversiteler arası münazara finaline hoş geldiniz. Bugünkü tartışma önermemiz şu: büyük şehir merkezlerine özel araç girişinin kısıtlanması toplumsal adaleti güçlendirir mi? Kürsüye ilk olarak savunucu takımdan Kaan'ı davet ediyorum; ardından muhalif tarafın sorularına geçilir.",
+      "uz": "Hurmatli hakamlar hay’ati a’zolari, aziz tomoshabinlar va ishtirokchilar, universitetlararo debat finaliga xush kelibsiz. Bugungi bahs mavzumuz quyidagicha: yirik shahar markazlariga shaxsiy avtomobillar kirishini cheklash ijtimoiy adolatni kuchaytiradimi? Minbarga birinchi bo‘lib himoyachi jamoadan Kaanni taklif qilaman; so‘ng muxolif tomon savollariga o‘tiladi.",
+      "ru": "Уважаемые члены жюри, дорогие зрители и участники, добро пожаловать на финал межуниверситетских дебатов. Сегодняшняя тема: укрепляет ли ограничение въезда личных автомобилей в центры мегаполисов социальную справедливость? Первым к трибуне приглашаю Каана из команды защиты, затем мы перейдём к вопросам оппозиции."
+    },
+    {
+      "speaker": "Kaan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Teşekkür ederim. İzninizle savunma hattımızın temel çıkış noktası ile başlamak istiyorum. Kent merkezlerindeki yol alanının yüzde yetmişi yalnızca nüfusun yüzde yirmi beşini oluşturan özel araç sürücülerine ayrılmış durumda; oysaki toplu taşımayı kullanan geniş çoğunluk her gün bu tıkanıklığın bedelini ödüyor. Dayanak noktamız açıktır: merkezî bölgelerde araç kısıtlaması uygulandığı takdirde temiz hava ve hızlı ulaşım herkesin ortak hakkına dönüşür.",
+      "uz": "Rahmat. Ruxsatingiz bilan himoya chizig‘imizning asosiy boshlang‘ich nuqtasi bilan boshlamoqchiman. Shahar markazlaridagi yo‘l maydonining yetmish foizi aholining atigi yigirma besh foizini tashkil etuvchi shaxsiy avtomobil haydovchilariga ajratilgan; vaholanki jamoat transportidan foydalanuvchi katta ko‘pchilik har kuni bu tirbandlikning badalini to‘lamoqda. Tayanch nuqtamiz aniq: markaziy hududlarda avtomobil cheklovi qo‘llangan taqdirda toza havo va tezkor qatnov barchaning umumiy huquqiga aylanadi.",
+      "ru": "Благодарю. С вашего позволения начну с главной отправной точки нашей линии защиты. Семьдесят процентов дорожного пространства в центрах городов отдано водителям личных машин, составляющим лишь двадцать пять процентов населения, тогда как пользующееся общественным транспортом большинство ежедневно расплачивается за пробки. Наша точка опоры ясна: при ограничении въезда чистый воздух и быстрая мобильность становятся общим правом каждого."
+    },
+    {
+      "speaker": "Seda",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "İzninizle burada bir yanıt hakkı kullanarak sert bir çıkış yapmak zorundayım. Kaan'ın hitabeti öz güvenli görünse de konuşmasında büyük bir kavram karmaşası var: kısıtlama ile yasak aynı şey değildir. Peki sabahın beşinde merkeze mal taşıyan küçük esnafı ve engelli bireyleri mağdur etmeyeceğinize gerçekten inanıyor musunuz, yoksa bu noktada geri adım mı atacaksınız?",
+      "uz": "Ruxsatingiz bilan shu o‘rinda javob qaytarish huquqidan foydalanib, keskin e’tiroz bildirishga majburman. Kaanning notiqligi o‘ziga ishongan ko‘rinsa-da, nutqida katta tushunchalar chalkashligi bor: cheklov bilan mutlaq taqiq bitta narsa emas. Xo‘sh, tonggi soat beshda markazga yuk tashiydigan kichik tadbirkorlar va nogironligi bo‘lgan insonlarni jabr chektirmasligingizga rostdan ishonasizmi yoki bu nuqtada orqaga chekinasizmi?",
+      "ru": "С вашего позволения, здесь я вынуждена воспользоваться правом на реплику и сделать резкое заявление. Хотя ораторская манера Каана кажется уверенной, в его речи серьёзная путаница в понятиях: ограничение и полный запрет — не одно и то же. Вы действительно верите, что не ущемите мелких торговцев, развозящих товары в пять утра, и людей с инвалидностью, или на этом пункте отступите?"
+    },
+    {
+      "speaker": "Kaan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Seda'nın bu yönlendirici soru ile beni köşeye sıkıştırmak istediğini görüyorum; ne var ki sükûnet içinde, topu taca atmadan ve lafı çevirmeden doğrudan yanıt vereceğim. Sorunuza gelince, biz mutlak bir yasaktan değil, engelli araçları, acil servisler ve gece teslimatları için muafiyet tanıyan akıllı bir kısıtlama modelinden söz ediyoruz. Sözümüzün arkasında duruyoruz; ancak toplu taşıma altyapısı güçlendirilmeden bu adımın atılmaması gerektiğine de açık kapı bırakıyoruz.",
+      "uz": "Seda ushbu yo‘naltiruvchi tuzoq savol bilan meni burchakka taqab qo‘ymoqchi ekanini ko‘rib turibman; biroq xotirjamlik bilan, to‘pni chetga tepmasdan va gapni aylantirmasdan to‘g‘ridan-to‘g‘ri javob beraman. Savolingizga kelsak, biz mutlaq taqiq haqida emas, balki nogironlar transporti, tez yordam va tungi yuk yetkazish uchun imtiyoz beradigan aqlli cheklov modeli haqida gapiryapmiz. O‘z so‘zimizning ustida qat’iy turamiz; biroq jamoat transporti infratuzilmasi kuchaytirilmasdan bu qadam tashlanmasligi kerakligiga ham ochiq eshik qoldiramiz.",
+      "ru": "Я вижу, что этим наводящим вопросом Седа пытается припереть меня к стенке, однако я сохраню спокойствие и отвечу прямо, не уходя от ответа и не увиливая. Что касается вашего вопроса, мы говорим не о тотальном запрете, а об умной модели ограничений с исключениями для спецтранспорта, людей с инвалидностью и ночных доставок. Мы стоим на своём, но оставляем открытой дверь для поэтапного внедрения после усиления общественного транспорта."
+    },
+    {
+      "speaker": "Seda",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Akıllı muafiyet kulağa ılımlı geliyor; öte taraftan o altyapıyı finanse edecek bütçe nereden bulunacak? Belediye bu sistemi bağımsız mühendislere kurdurtup denetlettirdiği takdirde ek vergi yükü yine orta gelirli vatandaşın sırtına binmeyecek mi? Bize göre tam da bu noktada önermeniz haksız çıkmaktadır.",
+      "uz": "Aqlli imtiyoz yumshoq va mo‘tadil eshitiladi; boshqa tomondan, o‘sha infratuzilmani moliyalashtiradigan budjet qayerdan topiladi? Hokimiyat bu tizimni mustaqil muhandislarga qurdirtirib tekshirtirgan taqdirda qo‘shimcha soliq yuki yana o‘rta daromadli fuqaro yelkasiga tushmaydimi? Bizningcha, aynan shu nuqtada taklifingiz nohaq bo‘lib chiqmoqda.",
+      "ru": "Умные исключения звучат взвешенно, с другой стороны — откуда возьмётся бюджет на эту инфраструктуру? Если муниципалитет поручит независимым инженерам построить и проверить эту систему, разве дополнительное налоговое бремя вновь не ляжет на граждан со средним доходом? На наш взгляд, именно в этом пункте ваше предложение оказывается несостоятельным."
+    },
+    {
+      "speaker": "Kaan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Can alıcı noktaya temas ettiniz; izninizle burada bir karşı soru yönelteyim: trafik sıkışıklığının ve hava kirliliğinin yıllık sağlık maliyeti zaten kamu bütçesinden ödenmiyor mu? Londra ve Milano verilerini finans uzmanlarına hesaplattırdığımızda, düşük emisyon bölgesi gelirlerinin yüzde yüzünün yeni elektrikli otobüslere aktarıldığını ve üç yılda kendi maliyetini karşıladığını görüyoruz. Dolayısıyla orta gelirli yurttaşa ek vergi yükleneceği iddiasını kesin bir dille reddediyorum.",
+      "uz": "Eng hal qiluvchi nuqtaga tegdingiz; ruxsatingiz bilan shu yerda qarshi savol yo‘llay: tirbandlik va havo ifloslanishining yillik sog‘liqni saqlash xarajati shundoq ham davlat budjetidan to‘lanmayaptimi? London va Milan ma’lumotlarini moliya mutaxassislariga hisoblattirganimizda, past chiqindili hudud daromadlarining yuz foizi yangi elektr avtobuslarga yo‘naltirilgani va uch yilda o‘z xarajatini qoplaganini ko‘ramiz. Shu bois o‘rta daromadli fuqaroga qo‘shimcha soliq yuklanadi degan da’voni qat’iy ohangda rad etaman.",
+      "ru": "Вы затронули ключевой момент; позвольте задать встречный вопрос: разве ежегодные медицинские издержки от пробок и загрязнения воздуха уже не оплачиваются из госбюджета? Когда мы поручили финансовым экспертам просчитать данные Лондона и Милана, выяснилось, что 100% сборов низкоэмиссионных зон идут на электробусы и окупаются за три года. Поэтому я категорически отвергаю тезис о новом налоге на средний класс."
+    },
+    {
+      "speaker": "Moderatör Nil",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Süre uyarısı: her iki konuşmacının da kapanış konuşması için kırk beşer saniyesi kaldı. Kısa kesmek ve en kilit noktaları toparlayarak sözü bağlamak adına son sözü önce Seda'ya, ardından Kaan'a veriyorum.",
+      "uz": "Vaqt ogohlantirishi: har ikkala notiqning ham yakunlovchi nutq uchun qirq besh soniyadan vaqti qoldi. Gapni qisqa qilib, eng kalit nuqtalarni jamlab nutqni yakunlash uchun oxirgi so‘zni avval Sedaga, so‘ng Kaanga beraman.",
+      "ru": "Предупреждение о времени: у каждого спикера осталось по сорок пять секунд на заключительную речь. Чтобы говорить лаконично и подвести итог по ключевым пунктам, передаю заключительное слово сначала Седе, а затем Каану."
+    },
+    {
+      "speaker": "Seda",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Teşekkürler. Son söz olarak şunu vurguluyoruz: her ne kadar temiz hava ortak bir hedef olsa da alternatif raylı hatlar tamamlanmadan getirilen kısıtlamalar çevre ilçelerde yaşayan emekçileri zor durumda bırakır. Önce yatırım, sonra kısıtlama ilkesiyle muhalif tezimizde haklı çıkacağımıza inanıyoruz.",
+      "uz": "Rahmat. Yakuniy so‘z sifatida shuni ta’kidlaymiz: har qancha toza havo umumiy maqsad bo‘lsa-da, muqobil temiryo‘l liniyalari tugallanmasdan joriy etilgan cheklovlar chekka tumanlarda yashovchi mehnatkashlarni qiyin ahvolga soladi. Avval sarmoya, so‘ng cheklov tamoyili bilan muxolif tezisimizda haq bo‘lib chiqishimizga ishonamiz.",
+      "ru": "Спасибо. В заключительном слове подчеркнём: хотя чистый воздух — общая цель, ограничения до завершения альтернативных рельсовых линий ставят в трудное положение жителей окраин. С принципом «сначала инвестиции, потом ограничения» мы уверены в правоте позиции оппозиции."
+    },
+    {
+      "speaker": "Kaan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Sözü bağlarken üç kilit noktayı hatırlatayım: akıllı muafiyet, kendini finanse eden toplu taşıma bütçesi ve herkes için nefes alınabilir bir kent. Muhalefetin maliyet kaygısını gerçek verilerle haksız çıkardığımıza inanıyor, geleceğin adil şehirleri için oyunuzu savunma hattımıza vermenizi diliyorum. Teşekkürler!",
+      "uz": "Nutqimni yakunlar ekanman, uchta kalit nuqtani eslatib o‘tay: aqlli imtiyoz, o‘zini o‘zi moliyalashtiruvchi jamoat transporti budjeti va hamma uchun nafas olish mumkin bo‘lgan shahar. Muxolifatning xarajat xavotirini real ma’lumotlar bilan asossizga chiqarganimizga ishonaman va kelajakning adolatli shaharlari uchun ovozingizni himoya chizig‘imizga berishingizni tilayman. Rahmat!",
+      "ru": "Завершая речь, напомню три ключевых пункта: умные исключения, самоокупаемый бюджет общественного транспорта и город, в котором легко дышать каждому. Мы убеждены, что реальными данными опровергли опасения оппозиции о затратах, и просим поддержать нашу линию защиты ради справедливых городов будущего. Спасибо!"
+    },
+    {
+      "speaker": "Moderatör Nil",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Salonda büyük bir alkış yükseldi! Şimdi puanlama değerlendirmesini paylaşmak üzere baş hakem Tarık Bey'e söz veriyoruz.",
+      "uz": "Zalda baland qarsaklar yangradi! Endi baholash natijasini ulashish uchun bosh hakam Tarık beyga so‘z beramiz.",
+      "ru": "В зале раздались бурные аплодисменты! Сейчас слово для объявления оценки передаётся главному арбитру Тарык-бею."
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Her iki takım da yüksek bir retorik ve doğaçlama becerisi sergiledi. Seda'nın kavram karmaşası uyarısı salonda ciddi yankı uyandırdı; buna karşılık Kaan'ın göz teması, dengeli beden dili, hazırcevap karşılık vermesi ve yönlendirici soruyu veriye dayalı bir karşı soruyla çevirmesi jüri puanlamasında belirleyici oldu.",
+      "uz": "Har ikkala jamoa ham yuksak ritorika va improvizatsiya mahoratini namoyish etdi. Sedaning tushunchalar chalkashligi haqidagi ogohlantirishi zalda jiddiy aks-sado berdi; bunga javoban Kaanning ko‘z aloqasi, vazmin tana tili, hozirjavoblik bilan javob qaytarishi hamda yo‘naltiruvchi savolni ma’lumotga tayangan qarshi savolga aylantirishi hakamlar baholashida hal qiluvchi bo‘ldi.",
+      "ru": "Обе команды продемонстрировали высокое искусство риторики и импровизации. Замечание Седы о путанице понятий вызвало сильный отклик в зале, но зрительный контакт Каана, спокойный язык тела, находчивые реплики и перевод наводящего вопроса в подкреплённый цифрами встречный вопрос стали решающими при выставлении баллов жюри."
+    },
+    {
+      "speaker": "Moderatör Nil",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Tebrikler! Jüri değerlendirme tutanakları hemen salon ekranına yansıtılır, ardından ödül törenine geçilir. Katılımınız için hepinize teşekkür ederiz.",
+      "uz": "Tabriklaymiz! Hakamlar hay’ati baholash bayonnomalari darhol zal ekraniga chiqariladi, so‘ng taqdirlash marosimiga o‘tiladi. Ishtirokingiz uchun barchangizga rahmat.",
+      "ru": "Поздравляем! Протоколы оценки жюри сейчас будут выведены на экран зала, после чего мы перейдём к церемонии награждения. Благодарим всех за участие."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_b2_20_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Debat finalida Kaan Sedaning tuzoq savoliga («yönlendirici soru») va budjet tanqidiga qanday javob berdi hamda bosh hakam Tarık nimani hal qiluvchi deb baholadi?",
+    "textRu": "Как Каан ответил на наводящий вопрос и бюджетную критику Седы в финале дебатов, и что главный судья Тарык назвал решающим?",
+    "options": [
+      "Kaan savoldan qochib («topu taca atmak») orqaga chekindi, shuning uchun hakamlar hay’ati uning ballini pasaytirdi",
+      "Kaan xotirjamlik bilan aqlli imtiyozlarni tushuntirdi, o‘zini qoplaydigan London va Milan ma’lumotlari bilan qarshi savol berdi; bosh hakam ko‘z aloqasi, vazmin tana tili, hozirjavoblik va ma’lumotli qarshi savolni hal qiluvchi deb baholadi",
+      "Kaan mutlaq taqiqni yoqlab, nogironlar va tez yordam transportiga ham cheklov qo‘yilishini talab qildi",
+      "Bosh hakam Tarık faqat baland ovoz va keskin chiqishlarga eng yuqori ball berilishini e’lon qildi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kaan javobdan qochmasdan («topu taca atmadan») va gapni aylantirmasdan («lafı çevirmeden») aqlli imtiyoz (nogironlar, tez yordam, tungi yuk) hamda London/Milan ma’lumotlariga tayangan qarshi savol («karşı soru») bilan javob berdi; bosh hakam ko‘z aloqasi («göz teması»), tana tili («beden dili»), hozirjavoblik («hazırcevap») va ma’lumotli qarshi savolni hal qiluvchi deb topdi.",
+    "explanationRu": "Каан спокойно разъяснил умные исключения и задал встречный вопрос с опорой на данные Лондона и Милана; главный арбитр отметил зрительный контакт, сдержанный язык тела, находчивость и доказательный встречный вопрос как решающие факторы.",
+    "explanations": [
+      "Aksincha, Kaan «topu taca atmadan» to‘g‘ridan-to‘g‘ri javob berib, o‘z pozitsiyasida turdi («sözünün arkasında durmak»).",
+      "To‘g‘ri! Aqlli imtiyoz, London/Milan ma’lumotli qarshi savol va hakam baholagan mezonlar dialogga to‘liq mos.",
+      "Kaan aynan nogironlar, tez yordam va tungi yetkazish uchun imtiyoz («muafiyet») borligini alohida ta’kidladi.",
+      "Tarık keskin baqirishni emas, xotirjamlik («sükûnet»), ko‘z aloqasi («göz teması»), tana tili («beden dili») va dalilli qarshi savolni yuqori baholadi."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Jonli debat · 4 fazali jangovar reja",
+      "badgeRu": "Живые дебаты · 4-фазный план",
+      "title": "Kürsüde tezis himoyasi: «çıkış noktası» dan «kapanış konuşması» gacha",
+      "titleRu": "Защита тезиса на трибуне: от отправной точки до заключительной речи",
+      "turkishText": "1. Çıkış ve Dayanak Noktası → 2. Sükûnetle Karşılık Verme → 3. Verili Karşı Soru → 4. Üç Kilit Noktayla Sözü Bağlama",
+      "pronunciation": "«savunma hattı · can alıcı nokta · sorunuza gelince · sözü bağlamak»",
+      "uzExplanation": "Jonli debatda («münazara») hakamlar («jüri / hakem») to‘rt fazani baholaydi: 1) «çıkış noktası» va «dayanak noktası» ni aniq qo‘yib «savunma hattı» qurish; 2) raqibning «sert çıkış» va «yönlendirici soru» siga «sükûnet» bilan javob qaytarish; 3) ma’lumotga tayangan «karşı soru» bilan tashabbusni qo‘lga olish; 4) «kısa kesmek» va 3 ta «kilit nokta» bilan «kapanış konuşması» ni yakunlash.",
+      "ruExplanation": "На живых дебатах жюри оценивает четыре фазы: 1) построение линии защиты от чёткой отправной точки; 2) хладнокровный ответ на резкий выпад и наводящий вопрос; 3) перехват инициативы встречным вопросом с фактами; 4) лаконичное завершение тремя ключевыми пунктами."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Tezkor javob formulalari · B2",
+      "badgeRu": "Формулы быстрого ответа · B2",
+      "title": "Savolga qoqilmasdan kirish: İzninizle · Sorunuza gelince · Tam da bu noktada",
+      "titleRu": "Мгновенный вход в ответ: İzninizle · Sorunuza gelince · Tam da bu noktada",
+      "turkishText": "İzninizle bu noktaya karşılık vermek istiyorum.  |  Sorunuza gelince...  |  Tam da bu noktada...  |  Öte taraftan...  |  Kesin bir dille reddediyorum.",
+      "pronunciation": "[iz-ni-NİZ-le · so-ru-nu-ZA ge-lin-ce · TAM da bu nok-ta-DA · ö-TE ta-raf-tan]",
+      "uzExplanation": "Kutilmagan savolda pauza qilib dovdirab qolmaslik uchun «doğaçlama» (improvizatsiya) ko‘priklaridan foydalaning: «İzninizle...» (ruxsatingiz bilan — vaqt yutadi va odob ko‘rsatadi), «Sorunuza gelince...» (savolingizga kelsak), «Tam da bu noktada...» (aynan shu nuqtada — e’tiborni kalit dalilga buradi), «Öte taraftan...» (boshqa tomondan) va qat’iy raddiyada «Kesin bir dille reddediyorum»!",
+      "ruExplanation": "Чтобы не растеряться при неожиданном вопросе, используйте импровизационные мостики: «İzninizle...» (даёт секунду на мысль и задаёт уважительный тон), «Sorunuza gelince...», «Tam da bu noktada...», «Öte taraftan...», а для решительного отказа — «Kesin bir dille reddediyorum»."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Jonli debat idiomalari · Deyimler B2",
+      "badgeRu": "Яркие идиомы дебатов · Deyimler B2",
+      "title": "Topu taca atmamak, lafı çevirmemek va açık kapı bırakmak",
+      "titleRu": "Не уходить от ответа, не увиливать и оставлять окно компромисса",
+      "turkishText": "köşeye sıkıştırmak · topu taca atmak · lafı çevirmek · sözünün arkasında durmak · geri adım atmak · açık kapı bırakmak · haklı / haksız çıkarmak",
+      "pronunciation": "[kö-şe-YE sı-kış-tır-mak · to-PU ta-ca at-mak · la-FI çe-vir-mek · sö-zü-NÜN ar-ka-sın-da dur-mak]",
+      "uzExplanation": "Turk debat va telebahs madaniyati kuchli deyimlarga boy: «köşeye sıkıştırmak» — keskin savollar bilan tang ahvolga solish; «topu taca atmak» (futboldan: to‘pni autga tepish) va «lafı çevirmek» — noqulay savoldan qochish; «sözünün arkasında durmak» — o‘z tezisida sobit qolish; «geri adım atmak» — chekinish; «açık kapı bırakmak» — oqilona shart/murosa uchun imkon qoldirish!",
+      "ruExplanation": "Турецкая культура дебатов богата выразительными идиомами: «köşeye sıkıştırmak» — припереть вопросами к стенке; «topu taca atmak» (букв. выбить мяч в аут) и «lafı çevirmek» — увиливать от ответа; «sözünün arkasında durmak» — стоять на своём; «geri adım atmak» — отступать; «açık kapı bırakmak» — оставлять возможность для компромисса."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Sahna, notiqlik va baholash · B2",
+      "badgeRu": "Сцена, риторика и судейство · B2",
+      "title": "Hitabet, beden dili, göz teması va jüri puanlaması",
+      "titleRu": "Ораторское искусство, язык тела, зрительный контакт и оценки жюри",
+      "turkishText": "hitabet · retorik · beden dili · göz teması · öz güvenli · sükûnet · ılımlı · sert çıkış · kavram karmaşası · yankı uyandırmak · alkış",
+      "pronunciation": "[hi-ta:-BET · re-to-RİK · GÖZ te-ma:-sı · sü-ku:-NET · ı-lım-LI · yan-KI u-yan-dır-mak]",
+      "uzExplanation": "Kuchli «hitabet» (notiqlik) faqat baland ovoz emas: «jüri» va «seyirci» ning olqishi («alkış») va aks-sadosini («yankı uyandırmak») qozonish uchun «öz güvenli» holat, tabiiy «beden dili», auditoriya bilan «göz teması», raqibning «sert çıkış» i oldida «sükûnet» (vazminlik) hamda «kavram karmaşası» dan xoli aniq atamalar hal qiluvchi ahamiyatga ega.",
+      "ruExplanation": "Сильное ораторское искусство («hitabet») строится не на громкости голоса: признание жюри и публики («alkış», «yankı uyandırmak») приносят уверенная подача («öz güvenli»), открытый язык тела («beden dili»), зрительный контакт («göz teması»), самообладание («sükûnet») и отсутствие путаницы в понятиях («kavram karmaşası»)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Debat kelishik boshqaruvi",
+      "badgeRu": "Узбекский ↔ Турецкий · Падежи в дебатах",
+      "title": "«-e karşılık vermek», «-e açık kapı bırakmak», «sözünün arkasında durmak»",
+      "titleRu": "Точные падежи и предлоги в идиомах дебатов",
+      "turkishText": "Bu sert çıkışa sükûnetle karşılık verdim. (-e!)  |  Sorunuza gelince... (-e!)  |  Kısmi uzlaşmaya açık kapı bırakıyoruz. (-e!)  |  Sözümüzün arkasında duruyoruz.",
+      "pronunciation": "«sorunuzda gelince» emas — doim «sorunuza gelince» (-a/-e)!",
+      "uzExplanation": "O‘zbek tilidagi «savolingizga kelsak» to‘g‘ridan-to‘g‘ri turkcha «sorunuza gelince» ga mos tushadi, ammo ba’zi talabalar «sorunuz hakkında gelince» (❌) deb aralash shakl yasashadi. Shuningdek: «-e karşılık vermek» (e’tirozga javob qaytarmoq) va «-e açık kapı bırakmak» doim jo‘nalish kelishigi (-a/-e), «sözünün arkasında durmak» esa qaratqich + o‘rin kelishigi bilan ishlatiladi!",
+      "ruExplanation": "Не допускайте смешанных калек вроде «sorunuz hakkında gelince» — единственно верная форма «sorunuza gelince». Глагольные идиомы «-e karşılık vermek» и «-e açık kapı bırakmak» требуют дательного падежа (-a/-e), а «sözünün arkasında durmak» — конструкции с родительным и местным падежами.",
+      "wrongUzbekTransfer": "Sorunuz hakkında gelince, bu iddiayı kesin dille karşılık veriyorum ve topu dışarıya atmıyorum. (❌)",
+      "naturalTurkish": "Sorunuza gelince, bu iddiaya kesin bir dille karşılık veriyorum ve topu taca atmıyorum."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Debat zalidagi tuzoqlar!",
+      "badgeRu": "Ложные друзья · Зал дебатов!",
+      "title": "kürsü ≠ oddiy stul (kursi)!  hakem ≠ shahar hokimi!  seyirci ≠ sayr qiluvchi!",
+      "titleRu": "kürsü — трибуна/кафедра (НЕ стул!), hakem — арбитр/судья (НЕ мэр!), seyirci — зритель!",
+      "turkishText": "kürsüye çıkmak  |  baş hakem ve jüri  |  salondaki seyirci  |  sandalye (oddiy stul)",
+      "pronunciation": "[kür-SÜ = minbar · ha-KEM = arbitr · se-yir-Cİ = tomoshabin]",
+      "uzExplanation": "1) O‘zbek tilida «kursi» — oddiy stul/o‘rindiq, turk tilida esa oddiy stul «sandalye» deyiladi; «kürsü» faqat notiqlik minbari (tribuna) yoki universitet kafedrasini bildiradi! 2) «hakem» — shahar/viloyat hokimi (`vali / belediye başkanı`) emas, balki debat, sport yoki ilmiy jurnal hakami (arbitr/taqrizchi)! 3) «seyirci» — sayr qilib yuruvchi (`gezgin / yürüyüşçü`) emas, zalda o‘tirib kuzatayotgan tomoshabin!",
+      "ruExplanation": "1) «kürsü» — трибуна для выступлений или университетская кафедра, а обычный стул — «sandalye». 2) «hakem» — судья, арбитр или рецензент (а мэр/губернатор — «belediye başkanı / vali»). 3) «seyirci» — зритель в зале или на стадионе (а не «гуляющий»).",
+      "wrongUzbekTransfer": "Münazarada yorulunca kürsüye oturdum, şehrin hakemi ise parkta seyirci oldu. (❌)",
+      "naturalTurkish": "Konuşmacı öz güvenli adımlarla kürsüye çıktı; hakem heyeti ve salondaki seyirciler onu dikkatle dinledi."
+    }
+  ],
+  "grammarLab": {
+    "title": "Himoya va notiqlik zanjiri: savun → savunucu → savunuculuk → savunuculuğu → savunuculuğunu",
+    "titleRu": "Цепочка защиты тезиса: savun → savunucu → savunuculuk → savunuculuğu → savunuculuğunu",
+    "root": "savun",
+    "rootMeaningUz": "himoya qilmoq, tezisni yoqlamoq",
+    "rootMeaningRu": "защищать, отстаивать позицию",
+    "harmonyType": "2-way + 4-way",
+    "chain": [
+      {
+        "suffix": "-ucu",
+        "surfaceForm": "savunucu",
+        "triggerVowel": "u (kalın, yuvarlak) → -ucu",
+        "ruleNoteUz": "Shaxs/tarafdor yasovchi «-ucu» lablangan qalin unlidan keyin kelib, debatda tezisni yoqlovchi notiqni bildiradi.",
+        "ruleNoteRu": "Суффикс деятеля «-ucu» после твёрдой губной гласной образует слово «защитник, сторонник тезиса».",
+        "meaningUz": "himoyachi, tezis tarafdori",
+        "meaningRu": "защитник, сторонник позиции"
+      },
+      {
+        "suffix": "-luk",
+        "surfaceForm": "savunuculuk",
+        "triggerVowel": "u (kalın, yuvarlak) → -luk",
+        "ruleNoteUz": "Mavhum ot yasovchi «-luk» qo‘shilib, «tarafdorlik / himoyachilik faoliyati» tushunchasini yaratadi.",
+        "ruleNoteRu": "Суффикс «-luk» образует абстрактное существительное «адвокация, защита позиции».",
+        "meaningUz": "himoyachilik, tarafdorlik",
+        "meaningRu": "защита позиции, адвокация"
+      },
+      {
+        "suffix": "-u (k→ğ)",
+        "surfaceForm": "savunuculuğu",
+        "triggerVowel": "u → k→ğ yumuşaması + -u",
+        "ruleNoteUz": "3-shaxs egalik «-u» oldidan «k → ğ» undosh yumshashi sodir bo‘lib, «uning himoyachiligi» shaklini hosil qiladi.",
+        "ruleNoteRu": "Перед аффиксом принадлежности 3-го лица «-u» происходит озвончение «k → ğ»: «его/её защита позиции».",
+        "meaningUz": "uning himoyachiligi",
+        "meaningRu": "его/её защита позиции"
+      },
+      {
+        "suffix": "-nu",
+        "surfaceForm": "savunuculuğunu",
+        "triggerVowel": "u (3-shaxs egalikdan keyin -n-u)",
+        "ruleNoteUz": "3-shaxs egalikdan keyin bog‘lovchi «n» va tushum kelishigi «-u» qo‘shilib «tezis himoyachiligini (qilmoq)» birikmasini hosil qiladi.",
+        "ruleNoteRu": "После притяжательного аффикса 3-го лица через буферную «n» добавляется винительный падеж «-u».",
+        "meaningUz": "uning himoyachiligini",
+        "meaningRu": "его/её защиту позиции (вин. п.)"
+      }
+    ],
+    "challengePromptUz": "Jonli debatda raqib savoliga aniq va odobli kirish qiluvchi to‘g‘ri turkcha qolipni tanlang:",
+    "challengePromptRu": "Выберите верную турецкую формулу для вежливого и точного ответа на вопрос оппонента в дебатах:",
+    "challengeStem": "___, biz bu iddiaya topu taca atmadan doğrudan ___.",
+    "challengeOptions": [
+      "Sorunuza gelince / karşılık veriyoruz",
+      "Sorunuzda gelince / karşılık yapıyoruz",
+      "Sorunuzu gelince / lafı çeviriyoruz",
+      "Sorunuzdan gelince / geri adım veriyoruz"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "«Sorunuza gelince» (savolingizga kelsak — jo‘nalish kelishigi) va «-e karşılık vermek» (javob qaytarmoq) debat nutqining eng to‘g‘ri B2 qoliplaridir.",
+    "explanationRu": "«Sorunuza gelince» (что касается вашего вопроса) и «-e karşılık vermek» (давать ответ/реплику) — нормативные формулы живых дебатов."
+  },
+  "speaking": {
+    "scenario": "Universitetlararo debat finalida raqibning tuzoq savoliga xotirjamlik bilan tezkor javob qaytarish va 3 ta kalit nuqta bilan yakuniy xulosa berish",
+    "scenarioRu": "Оперативный спокойный ответ на каверзный вопрос оппонента и лаконичное завершение речи тремя ключевыми пунктами в финале дебатов",
+    "targetPhrase": "Sorunuza gelince, topu taca atmadan doğrudan karşılık veriyorum: tam da bu noktada somut veriler savunma hattımızı haklı çıkarmaktadır.",
+    "pronunciationGuide": "[so-ru-nu-ZA ge-lin-ce · to-PU ta-ca AT-ma-dan do:-ru-DAN kar-şı-LIK ve-Rİ-yo-rum · TAM da bu nok-ta-DA so-MUT ve-ri-ler sa-vun-MA hat-tı-mı-zı hak-LI çı-kar-mak-ta-dır]",
+    "meaningUz": "Savolingizga kelsak, javobdan qochmasdan to‘g‘ridan-to‘g‘ri javob qaytaraman: aynan shu nuqtada aniq ma’lumotlar himoya chizig‘imizning haq ekanini isbotlamoqda.",
+    "meaningRu": "Что касается вашего вопроса, отвечу прямо, не увиливая: именно в этом пункте конкретные данные доказывают правоту нашей линии защиты.",
+    "roleplayPromptTr": "Önermenizin orta gelirli ailelere ek vergi yükü getireceği çok açık; yoksa bu can alıcı noktada lafı çevirip geri adım mı atacaksınız?",
+    "roleplayPromptUz": "Taklifingiz o‘rta daromadli oilalarga qo‘shimcha soliq yuki olib kelishi juda ravshan; yoki bu eng hal qiluvchi nuqtada gapni aylantirib orqaga chekinasizmi?",
+    "roleplayPromptRu": "Очевидно, что ваше предложение создаст дополнительное налоговое бремя для семей со средним доходом; неужели в этом ключевом пункте вы станете увиливать и отступите?",
+    "modelReplies": [
+      "İzninizle bu yönlendirici soruya sükûnet içinde ve topu taca atmadan karşılık vereyim. Sorunuza gelince, düşük emisyon bölgesi gelirleri doğrudan toplu taşımaya aktarıldığı takdirde orta gelirli ailelere hiçbir ek vergi yüklenmez; dolayısıyla sözümüzün arkasında duruyoruz.",
+      "Bu sert çıkışın kavram karmaşasından kaynaklandığını düşünüyorum. Öte taraftan altyapı yatırımlarının kademeli ilerlemesine açık kapı bırakıyoruz; ancak mevcut trafik kirliliğinin yıllık sağlık faturasını zaten ödemiyor muyuz? Sözü bağlarken bu kilit noktayı jürinin takdirine bırakıyorum."
+    ],
+    "tipsUz": [
+      "«Sükûnet» [sü-ku:-NET] so‘zidagi cho‘ziq «û» tovushini yumshoq va bosiq ayting; raqib keskin savol berganda nutq sur’atingizni tezlashtirmay, aksincha 1 soniya nafas olib boshlang.",
+      "«Kapanış konuşması» da ko‘z aloqasini («göz teması») hakamlar va auditoriya o‘rtasida taqsimlab, oxirgi 3 kalit nuqtani qisqa pauzalar bilan sanang."
+    ],
+    "tipsRu": [
+      "В слове «sükûnet» [сю-кю:-нет] мягко протяните «û»; на резкий вопрос оппонента не ускоряйте темп речи — сделайте спокойную секундную паузу перед входом.",
+      "В заключительной речи распределяйте зрительный контакт между жюри и залом, отделяя три ключевых пункта короткими паузами."
+    ]
+  },
+  "reading": {
+    "title": "Kürsüde Sükûnet ve İkna: Üniversiteler Arası Münazara Şampiyonası Değerlendirme Kılavuzu",
+    "titleRu": "Хладнокровие и убеждение на трибуне: руководство по оценке межуниверситетского чемпионата по дебатам",
+    "passageTr": "Canlı bir münazara salonunda kürsüye çıkmak, yalnızca önceden ezberlenmiş metinleri yüksek sesle okumak değildir. Türkiye'deki kırk iki üniversiteden iki yüz kırk takımın katıldığı 2026 Ulusal Münazara Şampiyonası verileri üzerine hazırlanan hakem raporuna göre, jüri puanlamasında en büyük farkı doğaçlama tepki hızı ve savunma hattı tutarlılığı yaratmaktadır. Değerlendirmeye alınan müsabakalarda puan kesintilerinin yüzde elli sekizi iki temel hatadan kaynaklanmıştır: konuşmacıların terminolojide kavram karmaşası üretmesi ve muhalif tarafın yönlendirici soruları karşısında topu taca atmak veya lafı çevirmek yoluna gitmesi.\n\nBaşarılı bir savunucu ya da muhalif konuşmacı, daha ilk dakikada net bir çıkış noktası ve kanıtlanabilir bir dayanak noktası belirler. Ne var ki canlı tartışmanın doğası gereği rakip takım yanıt hakkı talep ederek sert çıkış yapabilir ve konuşmacıyı köşeye sıkıştırmak isteyebilir. Oysaki bu anlarda ses tonunu yükseltmek yerine sükûnet içinde kalmak, göz teması kurmak ve dengeli bir beden dili sergilemek hem hakem hem de salondaki seyirci nezdinde güven inşa eder. Nitekim şampiyonada sükûnetini koruyup «sorunuza gelince» ve «tam da bu noktada» gibi net geçişlerle karşılık veren takımların ortalama ikna puanı yüzde yirmi dört daha yüksek ölçülmüştür.\n\nJüri kılavuzunda özellikle vurgulanan bir diğer strateji, akıllı hazırcevaplık ile stratejik esneklik arasındaki dengedir. Konuşmacı temel ilkesinde sözünün arkasında durmak ve asılsız eleştirileri kesin bir dille reddetmek zorundadır; buna karşılık gerçek bir uygulama riski gündeme getirildiğinde körü körüne inatlaşmak yerine ılımlı bir tonda açık kapı bırakmak retorik olgunluk göstergesi sayılır. Ayrıca veriye dayalı keskin bir karşı soru yöneltildiği takdirde, rakibin savunma hattı zayıflatılır ve tartışmanın can alıcı noktası yeniden kendi lehine çevrilir.\n\nSon olarak, kazanan konuşmaların ortak özelliği güçlü bir kapanış konuşması ile sözü bağlamak becerisidir. Hakem raporları, son kırk beş saniyede yeni ve dağınık iddialar açan konuşmacıların zamanı aştığını ve haklı çıkmak üzereyken puan kaybettiğini göstermektedir. Bunun yerine kısa kesmek, tartışmanın üç kilit noktasını özetleyerek rakip tezi neden haksız çıkardığını hatırlatmak ve öz güvenli bir son söz ile hitabeti tamamlamak salonda güçlü bir yankı uyandırmakta ve samimi bir alkışla karşılık bulmaktadır.",
+    "question": {
+      "id": "q_tr_b2_20_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "2026-yilgi Milliy Debat Chempionatida 240 ta jamoa bo‘yicha tayyorlangan hakam hisobotiga ko‘ra ball kesilishining 58% qismi qaysi ikki xatodan kelib chiqqan?",
+      "textRu": "Согласно судейскому отчёту по 240 командам Национального чемпионата по дебатам 2026 года, какие две ошибки стали причиной 58% снятий баллов?",
+      "options": [
+        "Notiqlarning minbarda juda sekin gapirishi va qarsak kutib turishi",
+        "Notiqlarning atamalarda tushunchalar chalkashligi («kavram karmaşası») keltirib chiqarishi hamda muxolifning tuzoq savollari oldida javobdan qochishi («topu taca atmak / lafı çevirmek»)",
+        "Jamoalarning 45 soniyalik yakuniy nutqdan voz kechib faqat savol berishi",
+        "Hakamlar hay’atining baholash mezonlarini oldindan e’lon qilmagani"
+      ],
+      "correctIndex": 1,
+      "explanation": "1-xatboshida ball kesilishlarining 58% i ikki asosiy xatodan — «kavram karmaşası» va tuzoq savollarga javob bermay «topu taca atmak / lafı çevirmek» dan kelib chiqqani aniq raqam bilan yozilgan.",
+      "explanationRu": "В первом абзаце указано: 58% снятий баллов вызваны путаницей в понятиях («kavram karmaşası») и уходом от наводящих вопросов («topu taca atmak / lafı çevirmek»).",
+      "explanations": [
+        "Matnda sekin gapirish xato sifatida ko‘rsatilmagan; aksincha, vazmin xotirjamlik («sükûnet») maqtalgan.",
+        "To‘g‘ri! 58% kesilishning ikki sababi («kavram karmaşası» va «topu taca atmak / lafı çevirmek») matnga aniq mos.",
+        "Yakuniy nutqdan voz kechish emas, so‘nggi 45 soniyada yangi tarqoq da’volar ochish xato deb ko‘rsatilgan.",
+        "Baholash mezonlari qo‘llanmada («kılavuz») aniq belgilangan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_b2_20_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Matnning 2–3-xatboshilariga ko‘ra, raqib keskin chiqish («sert çıkış») qilganda notiqning qaysi harakatlari +24% yuqori baho va ritorik yetuklik belgisi hisoblanadi?",
+        "textRu": "Согласно 2–3 абзацам, какие действия оратора при резком выпаде оппонента дают +24% к оценке и считаются признаком риторической зрелости?",
+        "options": [
+          "Ovozini raqibdan balandroq ko‘tarib, har qanday amaliy xavfni ko‘r-ko‘rona rad etish",
+          "Xotirjamlik («sükûnet»), ko‘z aloqasi, vazmin tana tili, «sorunuza gelince / tam da bu noktada» bilan aniq javob berish, asosiy tamoyilda qat’iy turgan holda real xavfda mo‘tadil ohangda «açık kapı bırakmak» hamda ma’lumotli «karşı soru» berish",
+          "Tuzoq savolni eshitmaganday o‘tkazib yuborish va darhol orqaga chekinish («geri adım atmak»)",
+          "Faqat tomoshabinlarga qarab gapirib, hakamlar hay’ati bilan ko‘z aloqasini uzish"
+        ],
+        "correctIndex": 1,
+        "explanation": "2–3-xatboshilarga ko‘ra, xotirjamlik («sükûnet»), ko‘z aloqasi («göz teması»), tana tili («beden dili») va «sorunuza gelince / tam da bu noktada» bilan javob berish +24% yuqori ball keltirgan; asosiy tamoyilda so‘zida qat’iy turish («sözünün arkasında durmak»), real xavfda mo‘tadil ohangda «açık kapı bırakmak» hamda ma’lumotli qarshi savol («karşı soru») ritorik yetuklik belgisi sanaladi.",
+        "explanationRu": "Во 2–3 абзацах отмечено, что самообладание, зрительный контакт, язык тела и точные связки («sorunuza gelince», «tam da bu noktada») дали +24% к оценке, а сочетание верности принципу с разумной открытостью («açık kapı bırakmak») и встречным вопросом признано зрелой риторикой.",
+        "explanations": [
+          "Matn aynan ovoz ko‘tarish va ko‘r-ko‘rona o‘jarlikni samarasiz deb tanqid qiladi.",
+          "To‘g‘ri! Barcha ko‘rsatilgan xulq-atvor va ritorik strategiyalar matnga to‘liq mos keladi.",
+          "Savoldan qochish («topu taca atmak») va asossiz chekinish ball yo‘qotishga sabab bo‘ladi.",
+          "Ko‘z aloqasi ham hakamlar, ham tomoshabinlar bilan ishonch qurish vositasi sifatida ta’kidlangan."
+        ]
+      },
+      {
+        "id": "q_tr_b2_20_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Hakam hisobotiga ko‘ra yakunlovchi nutqning («kapanış konuşması») so‘nggi 45 soniyasida qaysi xato g‘alaba arafasidagi jamoaga ball yo‘qottiradi va buning o‘rniga nima qilish kerak?",
+        "textRu": "Какая ошибка в последние 45 секунд заключительной речи лишает баллов даже лидирующую команду, и что нужно делать вместо этого?",
+        "options": [
+          "So‘nggi 45 soniyada yangi va tarqoq da’volar ochib vaqtdan oshib ketish xato; buning o‘rniga qisqa qilib («kısa kesmek»), 3 ta kalit nuqtani jamlash, raqib tezisini nega asossizga chiqarganini eslatish va dadil yakuniy so‘z («son söz») bilan nutqni bog‘lash kerak",
+          "So‘nggi 45 soniyada qisqa gapirish xato; imkon qadar ko‘proq yangi raqam va yangi mavzu kiritish zarur",
+          "Yakuniy so‘zni butunlay raqib jamoaga topshirib, minbardan erta tushish kerak",
+          "Hakamlar hay’atiga qo‘shimcha savol berib, bahsni yana o‘n daqiqaga cho‘zish lozim"
+        ],
+        "correctIndex": 0,
+        "explanation": "4-xatboshida so‘nggi 45 soniyada yangi va tarqoq da’volar ochish vaqt oshishi va ball yo‘qotishiga olib kelishi, buning o‘rniga «kısa kesmek», 3 «kilit nokta» ni umumlashtirish, raqibni nega «haksız çıkarmak» qilganini eslatish va «öz güvenli bir son söz» bilan «sözü bağlamak» kerakligi yozilgan.",
+        "explanationRu": "В четвёртом абзаце указано: ввод новых разрозненных аргументов в последние 45 секунд ведёт к перерасходу времени и потере баллов; вместо этого нужно лаконично суммировать 3 ключевых пункта, напомнить об опровержении оппонента и уверенно завершить речь.",
+        "explanations": [
+          "To‘g‘ri! Yangi tarqoq da’volardan saqlanish va 3 kalit nuqta bilan qisqa, ishonchli xotima yasash matnga aynan mos.",
+          "Yangi mavzular kiritish aynan eng ko‘p ball yo‘qottiradigan xato sifatida ko‘rsatilgan.",
+          "Yakuniy so‘zdan voz kechish haqida matnda hech narsa deyilmagan.",
+          "Vaqtdan oshib ketish ball kesilishiga olib keladi."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_b2_20_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "medium",
+      "text": "Jonli debatda «Savolingizga kelsak» ma’nosini beruvchi ikki so‘zli tabiiy turkcha kirish iborasini yozing:",
+      "textRu": "Впишите в реплику живых дебатов естественную турецкую вводную фразу из двух слов со значением «Что касается вашего вопроса»:",
+      "blankTemplate": "___, biz bu düzenlemeyi engelli araçları ve acil servisler için muafiyet tanıyarak uygulayacağız.",
+      "acceptedAnswers": [
+        "Sorunuza gelince",
+        "sorunuza gelince"
+      ],
+      "explanation": "Debat va rasmiy savol-javobda berilgan savolga aniq o‘tish uchun jo‘nalish kelishigi bilan «Sorunuza gelince» iborasi qo‘llanadi.",
+      "explanationRu": "Для чёткого перехода к ответу на вопрос в дебатах и дискуссиях используется выражение «Sorunuza gelince».",
+      "wrongFeedback": "«Savolingizga kelsak» iborasining aniq turkcha shaklini yozing: Sorunuza gelince.",
+      "wrongFeedbackRu": "Введите точную турецкую фразу для «что касается вашего вопроса»: Sorunuza gelince."
+    },
+    "freePrompt": {
+      "id": "q_tr_b2_20_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 150,
+      "text": "Kamida 150 so‘zlik jonli debat javob va yakuniy nutq matni («Münazara Yanıt ve Kapanış Konuşması») yozing. Vaziyat: Universitetlararo debatda siz «Universitet imtihonlarida sun’iy intellekt vositalaridan nazoratli foydalanishga ruxsat berilishi kerak» tezisining himoyachisi («savunucu») siz. Muxolif jamoa sizni «Bu talabalarning mustaqil fikrlashini butunlay yo‘q qiladi!» degan tuzoq savol bilan tang ahvolga solmoqchi. Nutqingizda: 1) `izninizle`, `sükûnet`, `topu taca atmadan` bilan kirish; 2) `sorunuza gelince`, `kavram karmaşası`, `tam da bu noktada` orqali tezkor javob va `karşı soru`; 3) `sözünün arkasında durmak`, `kesin bir dille` va `açık kapı bırakmak` muvozanati; 4) `kısa kesmek`, 3 ta `kilit nokta` va `sözü bağlamak / son söz` bilan kuchli `kapanış konuşması` bo‘lsin.",
+      "textRu": "Напишите на турецком языке текст ответной реплики и заключительной речи для дебатов («Münazara Yanıt ve Kapanış Konuşması») объёмом не менее 150 слов. Ситуация: вы защищаете тезис о контролируемом использовании ИИ в университетских экзаменах, а оппозиция атакует наводящим вопросом о потере самостоятельного мышления. Включите: 1) вход с `izninizle`, `sükûnet`, `topu taca atmadan`; 2) ответ с `sorunuza gelince`, `kavram karmaşası`, `tam da bu noktada` и `karşı soru`; 3) баланс `sözünün arkasında durmak` и `açık kapı bırakmak`; 4) финал с 3 `kilit nokta` и `sözü bağlamak / son söz`.",
+      "contextSnippet": "Qolip: Sayın jüri üyeleri, izninizle bu yönlendirici soruya sükûnet içinde ve topu taca atmadan karşılık vermek istiyorum. | Sorunuza gelince, burada ciddi bir kavram karmaşası var... Tam da bu noktada bir karşı soru yöneltiyorum... | ... sözümüzün arkasında duruyor, öte taraftan ... açık kapı bırakıyoruz. | Kısa kesmek ve sözü bağlamak gerekirse, son söz olarak üç kilit noktayı hatırlatıyorum...",
+      "sampleResponse": "Sayın jüri üyeleri ve değerli seyirciler, izninizle muhalif takımın bu yönlendirici sorusuna sükûnet içinde, topu taca atmadan ve lafı çevirmeden doğrudan karşılık vermek istiyorum. Sorunuza gelince, rakibimizin sert çıkışında ciddi bir kavram karmaşası göze çarpıyor: biz sınavlarda öğrencinin yerine ödev yazdıran sınırsız bir kopya serbestisinden değil, eleştirel sorgulama ve veri doğrulama becerisini ölçen denetimli bir araç kullanımından söz ediyoruz.\n\nTam da bu noktada muhalefete bir karşı soru yöneltmek istiyorum: hesap makinesi mühendislik sınavlarına girdiğinde matematiksel düşünme yok mu oldu, yoksa öğrenciler daha karmaşık problemlere mi odaklandı? Eğitim kurumları değerlendirme sorularını uzmanlara yeniden hazırlattırdığı ve kaynak doğrulamasını zorunlu kıldığı takdirde öğrencilerin ezber değil analiz gücü gelişir. Dolayısıyla bağımsız düşüncenin yok olacağı iddiasını kesin bir dille reddediyor ve sözümüzün arkasında duruyoruz. Öte taraftan, temel yazma ve dil bilgisi aşamalarında araçsız sınavların korunmasına ılımlı bir yaklaşımla açık kapı bırakıyoruz.\n\nKısa kesmek ve sözü bağlamak adına kapanış konuşmamda üç kilit noktayı jürinin takdirine sunuyorum: şeffaf denetim, ezber yerine analiz ve gerçek meslek hayatına hazırlık. Can alıcı dayanak noktalarımızla rakip tezi haksız çıkardığımıza inanıyor, çağdaş eğitim adına son söz olarak desteklerinizi diliyorum. Teşekkürler!",
+      "rubricCriteria": [
+        {
+          "id": "b2_20_w_c1",
+          "labelUz": "Kamida 150 ta turkcha so‘z hamda jonli debat ritmi (odobli kirish → tezkor javob + qarshi savol → muvozanatli pozitsiya → 3 kalit nuqtali xotima)",
+          "labelRu": "Не менее 150 турецких слов и ритм живых дебатов (вход → прямой ответ + встречный вопрос → позиция → финал с 3 пунктами)"
+        },
+        {
+          "id": "b2_20_w_c2",
+          "labelUz": "Debat o‘tish iboralari (`izninizle`, `sorunuza gelince`, `tam da bu noktada`, `öte taraftan`, `kesin bir dille`, `sözü bağlamak`) tabiiy qo‘llangan",
+          "labelRu": "Естественно использованы дискурсивные связки дебатов (`izninizle`, `sorunuza gelince`, `tam da bu noktada`, `öte taraftan`, `sözü bağlamak`)"
+        },
+        {
+          "id": "b2_20_w_c3",
+          "labelUz": "Debat idiomalari (`topu taca atmadan`, `lafı çevirmeden`, `sözünün arkasında durmak`, `açık kapı bırakmak`, `haksız çıkarmak`) to‘g‘ri ma’no va kelishik bilan ishlatilgan",
+          "labelRu": "Верно употреблены идиомы дебатов (`topu taca atmadan`, `açık kapı bırakmak`, `haksız çıkarmak` и др.) с правильным управлением"
+        },
+        {
+          "id": "b2_20_w_c4",
+          "labelUz": "B2 grammatik murakkablik (`-dığı takdirde`, ikki karra orttirma `hazırlattırdığı`, keskin `karşı soru`) va `kavram karmaşası` ni ochish mavjud",
+          "labelRu": "Присутствуют конструкции B2 (`-dığı takdirde`, двойной каузатив `hazırlattırdığı`, встречный вопрос) и разбор путаницы понятий"
+        }
+      ],
+      "explanation": "Namunaviy debat nutqi 175+ so‘zdan iborat bo‘lib, `izninizle` + `sorunuza gelince` kirishi, `kavram karmaşası` raddiyasi, `karşı soru`, ikki karra orttirma (`hazırlattırdığı`), `açık kapı bırakmak` muvozanati va 3 ta `kilit nokta` li `kapanış konuşması` ni to‘liq qamrab oladi.",
+      "explanationRu": "Образец речи (175+ слов) включает вежливый вход, разбор путаницы понятий, встречный вопрос, двойной каузатив (`hazırlattırdığı`), разумную открытость и энергичную заключительную речь."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_b2_20_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "Debat ishtirokchisi «sorunuza gelince», «karşılık vermek» va «topu taca atmak» iboralarini noto‘g‘ri shaklda qo‘lladi. To‘liq to‘g‘ri va tabiiy turkcha debat gapini tanlang:",
+      "textRu": "Участник дебатов допустил ошибки в выражениях «sorunuza gelince», «karşılık vermek» и «topu taca atmak». Выберите полностью верный турецкий вариант:",
+      "sentenceWithError": "Sorunuz hakkında gelince, bu sert çıkışı topu dışarı atmadan sükûnetle karşılık yapacağım.",
+      "options": [
+        "Sorunuza gelince, bu sert çıkışa topu taca atmadan sükûnetle karşılık vereceğim.",
+        "Sorunuza gelince, bu sert çıkışı topu taca atmadan sükûnetle karşılık vereceğim.",
+        "Sorunuzda gelince, bu sert çıkışa topu taca atmadan sükûnetle karşılık yapacağım.",
+        "Sorunuza gelince, bu sert çıkıştan topu taca atmadan sükûnetle karşılık vereceğim."
+      ],
+      "correctIndex": 0,
+      "explanation": "To‘g‘ri turkcha debat qoliplari: «Sorunuza gelince» (jo‘nalish -a), «bu sert çıkışa karşılık vermek» (jo‘nalish -a + vermek) va «topu taca atmadan» (javobdan qochmasdan).",
+      "explanationRu": "Единственно верные формулы: «Sorunuza gelince», «bu sert çıkışa karşılık vermek» (дательный падеж + vermek) и идиома «topu taca atmadan».",
+      "explanations": [
+        "To‘g‘ri! «Sorunuza gelince», «bu sert çıkışa», «topu taca atmadan» va «karşılık vereceğim» 100% aniq.",
+        "«bu sert çıkışı» tushum kelishigida xato — «karşılık vermek» jo‘nalish kelishigini (-a: «bu sert çıkışa») talab qiladi.",
+        "«Sorunuzda gelince» va «karşılık yapacağım» — ikkalasi ham xato shakl.",
+        "«bu sert çıkıştan» chiqish kelishigi noto‘g‘ri; «-e karşılık vermek» zarur."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_b2_20_001",
+      "lemma": "münazara",
+      "pos": "isim",
+      "uz": "debat, qoidali munozara musobaqasi",
+      "ru": "дебаты, диспут",
+      "exampleTr": "Üniversiteler arası münazara turnuvasının finalinde iki ekip, dört günlük çalışma haftası önerisini iki farklı cepheden savundu.",
+      "exampleUz": "Universitetlararo debat turnirining finalida ikki jamoa to‘rt kunlik ish haftasi taklifini ikki qarama-qarshi tomondan himoya qildi.",
+      "exampleRu": "В финале межуниверситетского турнира по дебатам две команды защищали предложение о четырёхдневной рабочей неделе с противоположных позиций.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_002",
+      "lemma": "savunucu",
+      "pos": "isim",
+      "uz": "himoyachi, tezis tarafdori",
+      "ru": "сторонник, защитник позиции",
+      "exampleTr": "Tezin en güçlü savunucusu, karşı takımın her sorusunu somut uluslararası örneklerle anında yanıtlayarak salondan takdir topladı.",
+      "exampleUz": "Tezisning eng kuchli himoyachisi raqib jamoaning har bir savoliga aniq xalqaro misollar bilan darhol javob berib, zal olqishini qozondi.",
+      "exampleRu": "Самый сильный защитник тезиса мгновенно ответил на каждый вопрос соперников конкретными международными примерами и заслужил одобрение зала.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_003",
+      "lemma": "muhalif",
+      "pos": "sıfat",
+      "uz": "muxolif, qarshi pozitsiyada turuvchi",
+      "ru": "оппозиционный, выступающий против",
+      "exampleTr": "Muhalif ekip, önerilen yeni vergi modelinin küçük üreticiler üzerinde ağır mali yük oluşturacağını vurgulayarak karşı çıkışını kurdu.",
+      "exampleUz": "Muxolif jamoa taklif etilgan yangi soliq modeli kichik ishlab chiqaruvchilarga og‘ir moliyaviy yuk bo‘lishini ta’kidlab e’tirozini qurdi.",
+      "exampleRu": "Оппонирующая команда построила своё возражение на том, что предложенная налоговая модель создаст тяжёлую финансовую нагрузку для малых производителей.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_004",
+      "lemma": "jüri",
+      "pos": "isim",
+      "uz": "hakamlar hay’ati, jyuri",
+      "ru": "жюри",
+      "exampleTr": "Beş kişilik jüri, değerlendirme yaparken konuşmacıların ses yüksekliğine değil argümanların mantıksal bütünlüğüne puan verdi.",
+      "exampleUz": "Besh kishilik hakamlar hay’ati baholash chog‘ida spikerlarning baland ovoziga emas, balki dalillarning mantiqiy yaxlitligiga ball berdi.",
+      "exampleRu": "Жюри из пяти человек при оценке начисляло баллы не за громкость голоса ораторов, а за логическую стройность их аргументов.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_005",
+      "lemma": "kürsü",
+      "pos": "isim",
+      "uz": "minbar, tribuna",
+      "ru": "трибуна, кафедра",
+      "exampleTr": "İlk konuşmacı kürsüye çıktığında derin bir nefes aldı ve salondakilerle göz teması kurarak açılış tezini sundu.",
+      "exampleUz": "Birinchi notiq minbarga chiqqach chuqur nafas oldi va zaldagilar bilan ko‘z aloqasi o‘rnatib, kirish tezisini taqdim etdi.",
+      "exampleRu": "Выйдя к трибуне, первый оратор глубоко вздохнул, установил зрительный контакт с залом и представил вступительный тезис.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_006",
+      "lemma": "hitabet",
+      "pos": "isim",
+      "uz": "notiqlik san’ati, so‘zga chechanlik",
+      "ru": "ораторское искусство, красноречие",
+      "exampleTr": "Etkili hitabet yalnızca süslü cümleler kurmak değil dinleyicinin dikkatini canlı tutan sade ve kararlı bir anlatım yakalamaktır.",
+      "exampleUz": "Ta’sirli notiqlik faqat jimjimador gaplar tuzish emas, balki tinglovchi diqqatini tirik ushlab turadigan sodda va qat’iy bayon topishdir.",
+      "exampleRu": "Эффективное ораторское искусство — это не витиеватые фразы, а умение вести ясную и уверенную речь, удерживающую внимание аудитории.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_007",
+      "lemma": "retorik",
+      "pos": "isim",
+      "uz": "ritorika, ishontiruvchi nutq texnikasi",
+      "ru": "риторика",
+      "exampleTr": "Deneyimli tartışmacılar, karmaşık istatistikleri akılda kalıcı kıyaslamalara dönüştürerek retorik becerilerini kanıtlar.",
+      "exampleUz": "Tajribali debatchilar murakkab statistikani esda qolarli qiyoslarga aylantirib, o‘z ritorika mahoratini namoyish etadi.",
+      "exampleRu": "Опытные участники дебатов демонстрируют мастерство риторики, превращая сложную статистику в запоминающиеся сравнения.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_008",
+      "lemma": "beden dili",
+      "pos": "tamlama",
+      "uz": "tana tili, imo-ishora va holat",
+      "ru": "язык тела",
+      "exampleTr": "Dik bir duruş ve ölçülü el hareketleriyle desteklenen beden dili, konuşmacının kendi tezine duyduğu inancı salona yansıtır.",
+      "exampleUz": "Tik qomat va me’yorli qo‘l harakatlari bilan boyitilgan tana tili notiqning o‘z tezisiga bo‘lgan ishonchini zalga yetkazadi.",
+      "exampleRu": "Язык тела, подкреплённый прямой осанкой и сдержанной жестикуляцией, передаёт залу уверенность оратора в собственном тезисе.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_009",
+      "lemma": "göz teması",
+      "pos": "tamlama",
+      "uz": "ko‘z aloqasi, auditoriyaga qarab gapirish",
+      "ru": "зрительный контакт",
+      "exampleTr": "Notlarına sürekli bakmak yerine hem jüriyle hem izleyicilerle düzenli göz teması kurmak konuşmanın samimiyetini artırır.",
+      "exampleUz": "Qog‘ozdagi qaydlarga tinmay qarash o‘rniga ham hakamlar, ham tomoshabinlar bilan muntazam ko‘z aloqasi saqlash nutq samimiyatini oshiradi.",
+      "exampleRu": "Регулярный зрительный контакт с жюри и зрителями вместо постоянного чтения по бумажке повышает искренность выступления.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_010",
+      "lemma": "hazırcevap",
+      "pos": "sıfat",
+      "uz": "hozirjavob, tez fikrlab javob qaytaruvchi",
+      "ru": "находчивый, быстро находящий ответ",
+      "exampleTr": "Rakip takımdan gelen beklenmedik bütçe sorusuna saniyeler içinde mantıklı bir karşılık veren hazırcevap konuşmacı büyük alkış aldı.",
+      "exampleUz": "Raqib jamoadan kelgan kutilmagan budjet savoliga soniyalar ichida mantiqiy javob bergan hozirjavob notiq katta olqish oldi.",
+      "exampleRu": "Находчивый оратор, за секунды давший логичный ответ на неожиданный вопрос соперников о бюджете, сорвал бурные аплодисменты.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_011",
+      "lemma": "doğaçlama",
+      "pos": "isim",
+      "uz": "improvizatsiya, oldindan yodlamasdan tabiiy nutq so‘zlash",
+      "ru": "импровизация, экспромт",
+      "exampleTr": "Canlı tartışmalarda her itirazı önceden tahmin etmek mümkün değildir; bu yüzden güçlü bir doğaçlama refleksi kazanmak gerekir.",
+      "exampleUz": "Jonli bahslarda har bir e’tirozni oldindan bilib bo‘lmaydi; shu bois kuchli improvizatsiya ko‘nikmasini shakllantirish lozim.",
+      "exampleRu": "В живых дебатах невозможно заранее предугадать каждое возражение, поэтому необходимо развить уверенный навык импровизации.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_012",
+      "lemma": "karşı soru",
+      "pos": "tamlama",
+      "uz": "qarshi savol, javoban beriladigan savol",
+      "ru": "встречный вопрос",
+      "exampleTr": "Konuşmacı, yalnızca eleştiri yönelten rakibine akıllıca bir karşı soru sorarak çözüm önerisi sunmasını istedi.",
+      "exampleUz": "Ma’ruzachi faqat tanqid qilayotgan raqibiga oqilona qarshi savol berib, o‘z yechimini taqdim etishini so‘radi.",
+      "exampleRu": "Оратор задал оппоненту, ограничивавшемуся критикой, удачный встречный вопрос, побудив его предложить собственное решение.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_013",
+      "lemma": "yönlendirici soru",
+      "pos": "tamlama",
+      "uz": "yo‘naltiruvchi (tuzoq) savol",
+      "ru": "наводящий вопрос",
+      "exampleTr": "Tecrübeli konuşmacı, cevabı önceden varsayan yönlendirici soruyu fark etti ve önce sorunun temel varsayımını düzeltti.",
+      "exampleUz": "Tajribali notiq javobi oldindan singdirilgan yo‘naltiruvchi savolni payqadi va avval savolning noto‘g‘ri asosini tuzatdi.",
+      "exampleRu": "Опытный спикер сразу распознал наводящий вопрос с предзаданным ответом и сначала скорректировал саму его предпосылку.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_014",
+      "lemma": "can alıcı nokta",
+      "pos": "tamlama",
+      "uz": "eng muhim, hal qiluvchi nuqta",
+      "ru": "ключевой / решающий момент",
+      "exampleTr": "Bütün tartışmanın can alıcı noktası, bu yatırımın uzun vadede kendi maliyetini ne kadar sürede karşılayacağı sorusudur.",
+      "exampleUz": "Butun bahsning hal qiluvchi nuqtasi ushbu sarmoya uzoq muddatda o‘z xarajatini qancha vaqtda qoplashi masalasidir.",
+      "exampleRu": "Решающий момент всей дискуссии — вопрос о том, за какой срок эта инвестиция окупит собственные затраты в долгосрочной перспективе.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_015",
+      "lemma": "kilit nokta",
+      "pos": "tamlama",
+      "uz": "kalit nuqta, asosiy tugun",
+      "ru": "ключевой пункт / момент",
+      "exampleTr": "Konuşmacı, iki taraf arasındaki anlaşmazlığın kilit noktasını tek cümlede özetleyerek dinleyicilerin zihnindeki karmaşayı giderdi.",
+      "exampleUz": "Notiq ikki tomon o‘rtasidagi kelishmovchilikning kalit nuqtasini bir jumlada umumlashtirib, tinglovchilar ongida aniqlik yaratdi.",
+      "exampleRu": "Спикер в одной фразе обозначил ключевой пункт разногласий между сторонами и устранил путаницу у слушателей.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_016",
+      "lemma": "çıkış noktası",
+      "pos": "tamlama",
+      "uz": "boshlang‘ich nuqta, tayanch asos",
+      "ru": "отправная точка",
+      "exampleTr": "Bizim savunmamızın temel çıkış noktası, her öğrencinin yaşadığı yerden bağımsız olarak nitelikli eğitime erişim hakkıdır.",
+      "exampleUz": "Bizning himoyamizning asosiy boshlang‘ich nuqtasi har bir o‘quvchining yashash joyidan qat’i nazar sifatli ta’lim olish huquqidir.",
+      "exampleRu": "Отправной точкой нашей позиции является право каждого ученика на качественное образование независимо от места проживания.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_017",
+      "lemma": "dayanak noktası",
+      "pos": "tamlama",
+      "uz": "tayanch nuqta, ishonchli asos",
+      "ru": "точка опоры, опора аргумента",
+      "exampleTr": "Üç ayrı üniversitenin yayımladığı bağımsız rapor, ekibimizin ikinci turdaki en güçlü dayanak noktası oldu.",
+      "exampleUz": "Uchta mustaqil universitet e’lon qilgan hisobot jamoamizning ikkinchi bosqichdagi eng kuchli tayanch nuqtasi bo‘ldi.",
+      "exampleRu": "Независимый доклад трёх университетов стал самой прочной точкой опоры нашей команды во втором раунде.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_018",
+      "lemma": "açık kapı bırakmak",
+      "pos": "deyim",
+      "uz": "kelishuv yoki muzokara uchun imkon qoldirmoq",
+      "ru": "оставлять дверь открытой (возможность компромисса)",
+      "exampleTr": "Konuşmacı kendi ilkelerinden vazgeçmeden geçiş döneminde ortak bir pilot uygulamaya açık kapı bıraktı.",
+      "exampleUz": "Spiker o‘z tamoyillaridan voz kechmagan holda o‘tish davrida qo‘shma pilot loyiha uchun ochiq imkon qoldirdi.",
+      "exampleRu": "Не отказываясь от своих принципов, оратор оставил открытой возможность для совместного пилотного проекта на переходный период.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_019",
+      "lemma": "geri adım atmak",
+      "pos": "deyim",
+      "uz": "orqaga chekinmoq, pozitsiyasidan voz kechmoq",
+      "ru": "отступать, сдавать позиции",
+      "exampleTr": "Yoğun karşı sorulara rağmen savunucu takım temel tezinden geri adım atmadı ve mali tabloyu yeniden açıkladı.",
+      "exampleUz": "Keskin qarshi savollarga qaramay, himoyachi jamoa asosiy tezisidan orqaga chekinmadi va moliyaviy jadvalni qayta izohlab berdi.",
+      "exampleRu": "Несмотря на шквал встречных вопросов, защищающаяся команда не отступила от главного тезиса и вновь разъяснила финансовые расчёты.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_020",
+      "lemma": "köşeye sıkıştırmak",
+      "pos": "deyim",
+      "uz": "savollar bilan tang ahvolga / burchakka taqab qo‘ymoq",
+      "ru": "припирать к стенке, загонять в угол",
+      "exampleTr": "Muhalif sözcü, bütçe kaynağını art arda üç somut soruyla irdeleyerek karşı takımı kürsüde köşeye sıkıştırdı.",
+      "exampleUz": "Muxolif vakil budjet manbasini ketma-ket uchta aniq savol bilan tekshirib, raqib jamoani minbarda tang ahvolga solib qo‘ydi.",
+      "exampleRu": "Представитель оппозиции тремя подряд конкретными вопросами об источниках финансирования припёр соперников к стенке у трибуны.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_021",
+      "lemma": "topu taca atmak",
+      "pos": "deyim",
+      "uz": "to‘g‘ridan-to‘g‘ri javobdan qochmoq, gapni boshqa yoqqa burmoq",
+      "ru": "уходить от ответа, переводить стрелки",
+      "exampleTr": "Doğrudan maliyet sorulduğunda başka bir sektörden örnek vererek topu taca atmak jürinin gözünden asla kaçmaz.",
+      "exampleUz": "To‘g‘ridan-to‘g‘ri xarajat so‘ralganda boshqa sohadan misol keltirib javobdan qochish hakamlar nazaridan aslo chetda qolmaydi.",
+      "exampleRu": "Когда на прямой вопрос о расходах оратор уходит от ответа примером из другой отрасли, это никогда не ускользает от внимания жюри.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_022",
+      "lemma": "lafı çevirmek",
+      "pos": "deyim",
+      "uz": "gapni aylantirmoq, noqulay savoldan chetlamoq",
+      "ru": "переводить разговор, увиливать",
+      "exampleTr": "Sorunun yanıtını bilmiyorsanız lafı çevirmek yerine konunun sınırlarını dürüstçe çizmek çok daha güven verici bir tavırdır.",
+      "exampleUz": "Agar savol javobini bilmasangiz, gapni aylantirish o‘rniga mavzu chegarasini halol belgilash ancha ishonchli yondashuvdir.",
+      "exampleRu": "Если вы не знаете ответа на вопрос, гораздо достойнее честно очертить границы темы, чем увиливать.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_023",
+      "lemma": "sözünün arkasında durmak",
+      "pos": "deyim",
+      "uz": "o‘z so‘zining ustidan chiqmoq, pozitsiyasida qat’iy turmoq",
+      "ru": "стоять на своём, держать слово",
+      "exampleTr": "İlk turda verdiği verileri baskı altında bile değiştirmeyip sözünün arkasında duran konuşmacı jüri üyelerinin güvenini kazandı.",
+      "exampleUz": "Birinchi bosqichda aytgan ma’lumotlarini bosim ostida ham o‘zgartirmay, so‘zida qat’iy turgan spiker hakamlar ishonchini qozondi.",
+      "exampleRu": "Оратор, который даже под давлением не отказался от своих слов и подтвердил данные первого раунда, завоевал доверие жюри.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_024",
+      "lemma": "haklı çıkmak",
+      "pos": "deyim",
+      "uz": "haq bo‘lib chiqmoq, fikri to‘g‘ri ekani isbotlanmoq",
+      "ru": "оказаться правым",
+      "exampleTr": "Uygulamanın ilk yılı dolduğunda enerji tasarrufu konusunda önceden uyarıda bulunan tarafın bütünüyle haklı çıktığı görüldü.",
+      "exampleUz": "Loyihaning birinchi yili yakunlanganda energiya tejash borasida oldindan ogohlantirgan tomon to‘liq haq bo‘lib chiqqani ayon bo‘ldi.",
+      "exampleRu": "По итогам первого года реализации стало ясно, что сторона, заранее предупреждавшая об экономии энергии, оказалась полностью права.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_025",
+      "lemma": "haksız çıkarmak",
+      "pos": "deyim",
+      "uz": "nohaq ekanini isbotlamoq, taxminini puchga chiqarmoq",
+      "ru": "доказать неправоту, опровергнуть прогноз",
+      "exampleTr": "Güncel ihracat rakamları, piyasanın hızla daralacağını ileri süren bütün karamsar tahminleri açıkça haksız çıkardı.",
+      "exampleUz": "Dolzarb eksport raqamlari bozor tez qisqaradi degan barcha tushkun bashoratlarni ochiq-oydin nohaqqa chiqardi.",
+      "exampleRu": "Актуальные показатели экспорта явно опровергли все пессимистичные прогнозы о стремительном сжатии рынка.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_026",
+      "lemma": "yanıt hakkı",
+      "pos": "tamlama",
+      "uz": "javob qaytarish huquqi (replika huquqi)",
+      "ru": "право на ответ / реплику",
+      "exampleTr": "Kurumumuzun uygulaması doğrudan eleştirildiği için hakemden iki dakikalık yanıt hakkı talep etmek istiyorum.",
+      "exampleUz": "Tashkilotimiz amaliyoti bevosita tanqid qilingani uchun hakamdan ikki daqiqalik javob qaytarish huquqini so‘ramoqchiman.",
+      "exampleRu": "Поскольку практика нашего учреждения подверглась прямой критике, я прошу у судьи двухминутное право на ответ.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_027",
+      "lemma": "kısa kesmek",
+      "pos": "deyim",
+      "uz": "qisqa qilmoq, gapni lo‘nda tugatmoq",
+      "ru": "говорить короче, закругляться",
+      "exampleTr": "Son otuz saniyeye girdiğimizi gördüğüm için örnekleri kısa kesip doğrudan ana sonuç cümleme geçmek istiyorum.",
+      "exampleUz": "Oxirgi o‘ttiz soniyaga kirganimizni ko‘rganim uchun misollarni qisqa qilib, bevosita asosiy xulosa jumlamga o‘tmoqchiman.",
+      "exampleRu": "Поскольку у нас остались последние тридцать секунд, я сокращу примеры и сразу перейду к главному выводу.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_028",
+      "lemma": "sözü bağlamak",
+      "pos": "deyim",
+      "uz": "nutqni yakunlamoq, xulosaga olib kelmoq",
+      "ru": "завершать речь, подводить черту",
+      "exampleTr": "Zamanımız dolmak üzereyken sözü şu temel ilkeyle bağlamak isterim: Sürdürülebilir büyüme ancak eğitim kalitesiyle mümkündür.",
+      "exampleUz": "Vaqtimiz tugab borar ekan, nutqimni quyidagi asosiy tamoyil bilan yakunlamoqchiman: barqaror o‘sish faqat ta’lim sifati bilan mumkin.",
+      "exampleRu": "Поскольку время на исходе, хочу завершить выступление главным принципом: устойчивый рост возможен только при высоком качестве образования.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_029",
+      "lemma": "son söz",
+      "pos": "tamlama",
+      "uz": "yakuniy so‘z, xotima nutqi",
+      "ru": "заключительное слово",
+      "exampleTr": "Her iki takımın kaptanına son söz için üçer dakika süre tanındı ve yeni kanıt eklenmesi kural gereği yasaklandı.",
+      "exampleUz": "Har ikki jamoa sardoriga yakuniy so‘z uchun uch daqiqadan vaqt berildi va qoidaga ko‘ra yangi dalil qo‘shish taqiqlandi.",
+      "exampleRu": "Капитанам обеих команд дали по три минуты на заключительное слово, причём правилами запрещалось вводить новые аргументы.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_030",
+      "lemma": "kapanış konuşması",
+      "pos": "tamlama",
+      "uz": "yakunlovchi nutq",
+      "ru": "заключительная речь",
+      "exampleTr": "Etkili bir kapanış konuşması, tüm tartışmada kazanılan üstün noktaları tek bir akılda kalıcı çerçevede toplar.",
+      "exampleUz": "Ta’sirli yakunlovchi nutq butun bahs davomida qo‘lga kiritilgan ustun jihatlarni bitta esda qolarli doirada jamlaydi.",
+      "exampleRu": "Сильная заключительная речь объединяет все выигранные в ходе дебатов пункты в одну запоминающуюся картину.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_031",
+      "lemma": "izninizle",
+      "pos": "ifade",
+      "uz": "ruxsatingiz bilan (rasmiy/odobli nutqda)",
+      "ru": "с вашего позволения, разрешите",
+      "exampleTr": "İzninizle bu noktada küçük bir karşılaştırma yaparak rakibimizin sunduğu maliyet hesabındaki eksikliği göstermek istiyorum.",
+      "exampleUz": "Ruxsatingiz bilan, shu o‘rinda kichik qiyos keltirib raqibimiz taqdim etgan xarajat hisobidagi kamchilikni ko‘rsatmoqchiman.",
+      "exampleRu": "С вашего позволения, я приведу здесь небольшое сравнение и покажу пробел в расчёте затрат, представленном нашим оппонентом.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_032",
+      "lemma": "sorunuza gelince",
+      "pos": "ifade",
+      "uz": "savolingizga kelsak",
+      "ru": "что касается вашего вопроса",
+      "exampleTr": "Öncelikle ilginiz için teşekkür ederim; ikinci aşamanın finansmanı hakkındaki sorunuza gelince, bütçe tamamen kamu-özel ortaklığıyla karşılanacaktır.",
+      "exampleUz": "Avvalo qiziqishingiz uchun rahmat; ikkinchi bosqichni moliyalashtirish borasidagi savolingizga kelsak, budjet to‘liq davlat-xususiy sheriklik hisobidan qoplanadi.",
+      "exampleRu": "Прежде всего благодарю за интерес; что касается вашего вопроса о финансировании второго этапа, бюджет полностью покроет государственно-частное партнёрство.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_033",
+      "lemma": "tam da bu noktada",
+      "pos": "ifade",
+      "uz": "aynan shu nuqtada / o‘rinda",
+      "ru": "именно в этом пункте / моменте",
+      "exampleTr": "Rakibimiz küçük şehirlerde altyapının yetersiz olduğunu söyledi; tam da bu noktada bizim önerdiğimiz aşamalı geçiş modeli devreye giriyor.",
+      "exampleUz": "Raqibimiz kichik shaharlarda infratuzilma yetarli emasligini aytdi; aynan shu nuqtada biz taklif qilgan bosqichma-bosqich o‘tish modeli ishga tushadi.",
+      "exampleRu": "Наш оппонент отметил нехватку инфраструктуры в малых городах; именно в этом моменте вступает в действие предложенная нами модель поэтапного перехода.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_034",
+      "lemma": "öte taraftan",
+      "pos": "ifade",
+      "uz": "boshqa tomondan, ikkinchi tarafdan",
+      "ru": "с другой стороны",
+      "exampleTr": "Hızlı dijitalleşme işlemleri kolaylaştırıyor; öte taraftan yaşlı yurttaşlar için yüz yüze destek masalarının korunması şarttır.",
+      "exampleUz": "Tezkor raqamlashtirish jarayonlarni yengillashtiradi; boshqa tomondan, keksa fuqarolar uchun yuzma-yuz xizmat oynalarini saqlab qolish shart.",
+      "exampleRu": "Быстрая цифровизация упрощает процедуры; с другой стороны, для пожилых граждан необходимо сохранить очные стойки поддержки.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_035",
+      "lemma": "kesin bir dille",
+      "pos": "zarf",
+      "uz": "qat’iy ohangda, keskin tarzda",
+      "ru": "в категоричной форме, решительно",
+      "exampleTr": "Takım sözcüsü, kamu güvenliğini riske atacak herhangi bir taviz verecekleri iddiasını kesin bir dille reddetti.",
+      "exampleUz": "Jamoa vakili jamoat xavfsizligini xavf ostiga qo‘yadigan har qanday yon berish haqidagi da’voni qat’iy ohangda rad etdi.",
+      "exampleRu": "Представитель команды категорически отверг утверждение о том, что они пойдут на уступки, ставящие под угрозу общественную безопасность.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_036",
+      "lemma": "ılımlı",
+      "pos": "sıfat",
+      "uz": "mo‘tadil, yumshoq va murosasoz",
+      "ru": "умеренный, мягкий, взвешенный",
+      "exampleTr": "Keskin kutuplaşma yerine ılımlı bir üslup benimseyen konuşmacı, kararsız dinleyicilerin büyük çoğunluğunu kendi tarafına çekti.",
+      "exampleUz": "Keskin qarama-qarshilik o‘rniga mo‘tadil ohangni tanlagan notiq ikkilanayotgan tinglovchilarning aksariyatini o‘z tomoniga og‘dirdi.",
+      "exampleRu": "Оратор, выбравший умеренный тон вместо резкой конфронтации, склонил на свою сторону большинство колебавшихся слушателей.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_037",
+      "lemma": "sert çıkış",
+      "pos": "tamlama",
+      "uz": "keskin chiqish, shiddatli e’tiroz",
+      "ru": "резкий выпад / заявление",
+      "exampleTr": "Üçüncü konuşmacının verilere dayanmayan sert çıkışı salonda kısa bir şaşkınlık yaratsa da jüri tarafından olumsuz not aldı.",
+      "exampleUz": "Uchinchi spikerning dalillarga tayanmagan keskin chiqishi zalda qisqa hayrat uyg‘otsa-da, hakamlar tomonidan salbiy baholandi.",
+      "exampleRu": "Резкий выпад третьего выступающего, не подкреплённый фактами, вызвал минутное замешательство в зале, но получил низкую оценку жюри.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_038",
+      "lemma": "karşılık vermek",
+      "pos": "deyim",
+      "uz": "javob qaytarmoq, e’tirozga munosabat bildirmoq",
+      "ru": "отвечать, давать отпор / реплику",
+      "exampleTr": "Savunma ekibi, karşı tarafın eleştirilerine öfkeyle değil doğrudan istatistiklerle karşılık vererek tartışmanın seyrini değiştirdi.",
+      "exampleUz": "Himoya jamoasi raqib tomon tanqidlariga g‘azab bilan emas, balki bevosita statistika bilan javob qaytarib, bahs yo‘nalishini o‘zgartirdi.",
+      "exampleRu": "Команда защиты ответила на критику соперников не гневом, а прямой статистикой, переломив ход дебатов.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_039",
+      "lemma": "puanlama",
+      "pos": "isim",
+      "uz": "baholash, ball qo‘yish tizimi",
+      "ru": "выставление баллов, система оценивания",
+      "exampleTr": "Turnuva kurallarına göre puanlama dört ölçüt üzerinden yapılır: içerik derinliği, çürütme başarısı, üslup ve zaman kontrolü.",
+      "exampleUz": "Turnir qoidalariga ko‘ra ball qo‘yish to‘rt mezon asosida amalga oshiriladi: mazmun chuqurligi, raddiya samaradorligi, uslub va vaqt nazorati.",
+      "exampleRu": "По правилам турнира оценивание ведётся по четырём критериям: глубина содержания, качество опровержения, стиль и соблюдение регламента.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_040",
+      "lemma": "hakem",
+      "pos": "isim",
+      "uz": "hakam, arbitr",
+      "ru": "судья, арбитр",
+      "exampleTr": "Münazara sonunda baş hakem, her iki ekibin güçlü argümanlarını ve bir sonraki turda geliştirmesi gereken yönlerini açıkladı.",
+      "exampleUz": "Debat yakunida bosh hakam har ikki jamoaning kuchli dalillarini va keyingi bosqichda takomillashtirishi kerak bo‘lgan jihatlarini tushuntirdi.",
+      "exampleRu": "В конце дебатов главный судья разобрал сильные доводы обеих команд и указал, что им стоит улучшить к следующему раунду.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_041",
+      "lemma": "seyirci",
+      "pos": "isim",
+      "uz": "tomoshabin, zal ishtirokchisi",
+      "ru": "зритель, публика",
+      "exampleTr": "Final oturumunun sonunda jüri kararını açıklarken salondaki yüzlerce seyirci sonucu büyük bir merakla bekledi.",
+      "exampleUz": "Final sessiyasi yakunida hakamlar qarorini e’lon qilar ekan, zaldagi yuzlab tomoshabinlar natijani katta qiziqish bilan kutdi.",
+      "exampleRu": "В завершение финальной сессии сотни зрителей в зале с огромным интересом ждали оглашения вердикта жюри.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_042",
+      "lemma": "alkış",
+      "pos": "isim",
+      "uz": "qarsak, olqish",
+      "ru": "аплодисменты",
+      "exampleTr": "Konuşmacı, iki rakip ekibin ortak kaygısını zarif bir cümleyle dile getirince tüm salondan uzun süreli bir alkış yükseldi.",
+      "exampleUz": "Notiq ikki raqib jamoaning umumiy xavotirini nozik jumla bilan ifodalagach, butun zaldan uzoq davom etgan qarsaklar yangradi.",
+      "exampleRu": "Когда оратор изящной фразой выразил общую тревогу обеих соперничающих команд, весь зал разразился продолжительными аплодисментами.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_043",
+      "lemma": "öz güvenli",
+      "pos": "sıfat",
+      "uz": "o‘ziga ishongan, dadil",
+      "ru": "уверенный в себе",
+      "exampleTr": "Kibirden uzak ama öz güvenli bir duruş, zor sorular karşısında bile konuşmacının salonda saygı görmesini sağlar.",
+      "exampleUz": "Kibrdan xoli, biroq o‘ziga ishongan holat qiyin savollar qarshisida ham notiqning zalda hurmat qozonishini ta’minlaydi.",
+      "exampleRu": "Уверенная, но лишённая высокомерия манера держаться обеспечивает оратору уважение зала даже под градом сложных вопросов.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_044",
+      "lemma": "savunma hattı",
+      "pos": "tamlama",
+      "uz": "himoya chizig‘i, asosiy argumentatsiya strategiyasi",
+      "ru": "линия защиты",
+      "exampleTr": "Karşı takım ilk kanıtı çürütünce ekip kaptanı hızla ikinci savunma hattını devreye sokarak ekonomik faydaya odaklandı.",
+      "exampleUz": "Raqib jamoa birinchi dalilni rad etgach, jamoa sardori tezda ikkinchi himoya chizig‘ini ishga solib, iqtisodiy foydaga e’tibor qaratdi.",
+      "exampleRu": "Когда соперники опровергли первый довод, капитан команды быстро перешёл ко второй линии защиты и сделал упор на экономическую выгоду.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_045",
+      "lemma": "sükûnet",
+      "pos": "isim",
+      "uz": "xotirjamlik, bosiqlik, vazminlik",
+      "ru": "спокойствие, самообладание",
+      "exampleTr": "Kışkırtıcı bir itiraz karşısında sükûnetini koruyabilen tartışmacı, duygusal tepki veren rakibine karşı hemen üstünlük kurar.",
+      "exampleUz": "Provokatsion e’tiroz qarshisida xotirjamligini saqlay olgan debatchi hissiyotga berilgan raqibidan darhol ustun keladi.",
+      "exampleRu": "Участник дебатов, сохраняющий самообладание перед провокационным выпадом, сразу получает преимущество над вспыльчивым соперником.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_046",
+      "lemma": "kavram karmaşası",
+      "pos": "tamlama",
+      "uz": "tushunchalar chalkashligi",
+      "ru": "путаница в понятиях",
+      "exampleTr": "Tartışmanın başında temel terimleri ortak biçimde tanımlamazsak bütün oturum boyunca gereksiz bir kavram karmaşası yaşarız.",
+      "exampleUz": "Bahs boshida asosiy atamalarni umumiy tarzda ta’riflab olmasak, butun sessiya davomida ortiqcha tushunchalar chalkashligiga duch kelamiz.",
+      "exampleRu": "Если в начале дискуссии не согласовать определения ключевых терминов, всю сессию будет сопровождать ненужная путаница в понятиях.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_20_047",
+      "lemma": "yankı uyandırmak",
+      "pos": "deyim",
+      "uz": "keng aks-sado bermoq, kuchli taassurot uyg‘otmoq",
+      "ru": "вызывать широкий резонанс / отклик",
+      "exampleTr": "Genç konuşmacının eğitimde fırsat eşitliği üzerine yaptığı kapanış konuşması hem salonda hem üniversite basınında büyük yankı uyandırdı.",
+      "exampleUz": "Yosh notiqning ta’limda teng imkoniyatlar haqidagi yakuniy nutqi ham zalda, ham universitet matbuotida katta aks-sado berdi.",
+      "exampleRu": "Заключительная речь молодого оратора о равных возможностях в образовании вызвала широкий резонанс как в зале, так и в университетской прессе.",
+      "topic": "Jonli debat: tezisni himoya qilish, savolga tezkor javob va xulosa",
+      "cefrLevel": "B2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_b2_20_1",
+      "front": "Münazara",
+      "ipa": "[mü-na:-za-RA]",
+      "partOfSpeech": "isim",
+      "backUz": "Debat, qoidali munozara musobaqasi",
+      "backRu": "Дебаты, диспут",
+      "example": "Üniversiteler arası münazara finalinde iki takım kent içi ulaşım politikalarını tartıştı.",
+      "exampleUz": "Universitetlararo debat finalida ikki jamoa shahar ichi transport siyosatini muhokama qildi.",
+      "exampleRu": "В финале межуниверситетских дебатов две команды обсудили политику городского транспорта."
+    },
+    {
+      "id": "fc_tr_b2_20_2",
+      "front": "Hazırcevap",
+      "ipa": "[ha:-zır-ce-VAP]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Hozirjavob, kutilmagan savolga tez va aniq javob qaytaruvchi",
+      "backRu": "Находчивый, быстро находящий ответ",
+      "example": "Hazırcevap konuşmacı, rakibinin yönlendirici sorusunu veriye dayalı bir karşı soruyla yanıtladı.",
+      "exampleUz": "Hozirjavob notiq raqibining tuzoq savoliga ma’lumotga tayangan qarshi savol bilan javob berdi.",
+      "exampleRu": "Находчивый оратор ответил на наводящий вопрос оппонента встречным вопросом с цифрами."
+    },
+    {
+      "id": "fc_tr_b2_20_3",
+      "front": "Topu taca atmak",
+      "ipa": "[to-PU ta-ca at-mak]",
+      "partOfSpeech": "deyim",
+      "backUz": "To‘g‘ridan-to‘g‘ri javobdan qochmoq, gapni boshqa yoqqa burmoq",
+      "backRu": "Уходить от ответа, переводить стрелки",
+      "example": "Bütçe sorusu geldiğinde topu taca atmak yerine somut maliyet tablosunu doğrudan açıkladı.",
+      "exampleUz": "Budjet savoli berilganda javobdan qochish o‘rniga aniq xarajat jadvalini to‘g‘ridan-to‘g‘ri tushuntirdi.",
+      "exampleRu": "Когда прозвучал вопрос о бюджете, вместо ухода от ответа он прямо объяснил смету расходов."
+    },
+    {
+      "id": "fc_tr_b2_20_4",
+      "front": "Köşeye sıkıştırmak",
+      "ipa": "[kö-şe-YE sı-kış-tır-mak]",
+      "partOfSpeech": "deyim",
+      "backUz": "Savollar bilan tang ahvolga / burchakka taqab qo‘ymoq",
+      "backRu": "Припирать к стенке, загонять в угол",
+      "example": "Muhalif takım, art arda sorduğu yönlendirici sorularla savunucuyu köşeye sıkıştırmaya çalıştı.",
+      "exampleUz": "Muxolif jamoa ketma-ket bergan tuzoq savollari bilan himoyachini tang ahvolga solishga urindi.",
+      "exampleRu": "Команда оппозиции попыталась припереть защитника к стенке серией наводящих вопросов."
+    },
+    {
+      "id": "fc_tr_b2_20_5",
+      "front": "Açık kapı bırakmak",
+      "ipa": "[a-ÇIK ka-pı bı-rak-mak]",
+      "partOfSpeech": "deyim",
+      "backUz": "Kelishuv, muzokara yoki bosqichma-bosqich murosa uchun imkon qoldirmoq",
+      "backRu": "Оставлять дверь открытой (возможность компромисса)",
+      "example": "Ana tezimizde sözümüzün arkasında duruyor, ancak pilot uygulama için de açık kapı bırakıyoruz.",
+      "exampleUz": "Asosiy tezisimizda so‘zimizning ustida turamiz, biroq tajriba bosqichi uchun ham ochiq eshik qoldiramiz.",
+      "exampleRu": "В главном тезисе мы стоим на своём, но оставляем открытой дверь для пилотного этапа."
+    },
+    {
+      "id": "fc_tr_b2_20_6",
+      "front": "Sorunuza gelince",
+      "ipa": "[so-ru-nu-ZA ge-lin-ce]",
+      "partOfSpeech": "ifade",
+      "backUz": "Savolingizga kelsak (jonli bahsda javobga aniq kirish)",
+      "backRu": "Что касается вашего вопроса",
+      "example": "Sorunuza gelince, yeni raylı sistem hattının ilk etabı gelecek baharda hizmete açılacaktır.",
+      "exampleUz": "Savolingizga kelsak, yangi temiryo‘l liniyasining birinchi bosqichi kelasi bahorda ishga tushiriladi.",
+      "exampleRu": "Что касается вашего вопроса, первый этап новой линии рельсового транспорта откроется будущей весной."
+    },
+    {
+      "id": "fc_tr_b2_20_7",
+      "front": "Kürsü",
+      "ipa": "[kür-SÜ]",
+      "partOfSpeech": "isim",
+      "backUz": "Minbar, notiqlik tribunasi yoki kafedra («oddiy stul» = sandalye!)",
+      "backRu": "Трибуна, кафедра (НЕ обычный стул!)",
+      "example": "Konuşmacı öz güvenli bir duruşla kürsüye geçip seyirciyle güçlü bir göz teması kurdu.",
+      "exampleUz": "Notiq o‘ziga ishongan qomat bilan minbarga chiqib, tomoshabinlar bilan kuchli ko‘z aloqasi o‘rnatdi.",
+      "exampleRu": "Оратор уверенно вышел к трибуне и установил прочный зрительный контакт со зрителями."
+    },
+    {
+      "id": "fc_tr_b2_20_8",
+      "front": "Sükûnet",
+      "ipa": "[sü-ku:-NET]",
+      "partOfSpeech": "isim",
+      "backUz": "Xotirjamlik, bosiqlik, vazminlik",
+      "backRu": "Спокойствие, самообладание",
+      "example": "Rakibin sert çıkışı karşısında sükûnetini koruyan konuşmacı jüriden tam puan aldı.",
+      "exampleUz": "Raqibning keskin chiqishi qarshisida vazminligini saqlagan notiq hakamlardan to‘liq ball oldi.",
+      "exampleRu": "Оратор, сохранивший самообладание перед резким выпадом оппонента, получил высший балл жюри."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_b2_20_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Muhalif: Kısıtlama gelirse acil yardım araçlarının da gecikeceğini bilmiyor musunuz; şimdi geri adım mı atacaksınız?",
+        "Savunucu: ___"
+      ],
+      "difficulty": "medium",
+      "text": "Muxolifning tuzoq savoliga xotirjamlik (`sükûnet`), aniq kirish va dalil bilan javob qaytaruvchi eng kuchli B2 debat replikasi qaysi?",
+      "textRu": "Какая реплика защитника наиболее грамотно, спокойно и убедительно отражает наводящий вопрос оппонента на уровне B2?",
+      "options": [
+        "İzninizle bu kavram karmaşasını sükûnetle düzelteyim: sorunuza gelince, acil yardım araçları kısıtlamadan tamamen muaftır; üstelik özel araç yoğunluğu azaldığı takdirde ambulanslar olay yerine çok daha hızlı ulaşır.",
+        "Bu soruya hiç cevap vermiyorum, bence şimdi bambaşka bir konudan konuşalım ki zaman dolsun.",
+        "Sesimi daha da yükselterek söylüyorum, sorunuzu hiç anlamadım ama hemen geri adım atıyorum.",
+        "Kürsüden inip sandalyeye oturuyorum çünkü hakem ve seyirciler beni hiç alkışlamadı."
+      ],
+      "correctIndex": 0,
+      "explanation": "Himoyachi «İzninizle», «sükûnetle», «kavram karmaşası» va «sorunuza gelince» bilan bosiq kirish qiladi, tez yordam istisnosini tushuntirib «-dığı takdirde» bilan ustunlikni o‘z tarafiga buradi.",
+      "explanationRu": "Спикер спокойно снимает путаницу понятий через «İzninizle» и «sorunuza gelince», указывает на исключение для скорой помощи и обращает аргумент в свою пользу.",
+      "explanations": [
+        "To‘g‘ri! Bosiqlik, aniq debat formulalari va tezisni mustahkamlovchi raddiya mukammal uyg‘unlashgan.",
+        "Bu aynan ball kesilishiga olib keladigan «topu taca atmak / lafı çevirmek» xatosidir.",
+        "Ovoz ko‘tarish va dalilsiz orqaga chekinish debat himoya chizig‘ini («savunma hattı») barbod qiladi.",
+        "Minbardan tushib ketish jonli debat talablariga zid."
+      ]
+    },
+    {
+      "id": "q_tr_b2_20_m2",
+      "skillDomain": "speaking",
+      "questionType": "sentence_order",
+      "difficulty": "hard",
+      "text": "Jonli debatda aniq va bosiq javob qaytarish jumlasini to‘g‘ri turkcha so‘z tartibida joylashtiring («Ruxsatingiz bilan, gapni aylantirmasdan eng muhim nuqtaga javob qaytarmoqchiman»):",
+      "textRu": "Расставьте слова в верном турецком порядке для реплики в дебатах («С вашего позволения, не увиливая, хочу ответить на самый ключевой момент»):",
+      "orderedTokens": [
+        "İzninizle",
+        "lafı",
+        "çevirmeden",
+        "can",
+        "alıcı",
+        "noktaya",
+        "karşılık",
+        "vermek",
+        "istiyorum"
+      ],
+      "acceptedAnswers": [
+        "İzninizle lafı çevirmeden can alıcı noktaya karşılık vermek istiyorum",
+        "İzninizle lafı çevirmeden can alıcı noktaya karşılık vermek istiyorum.",
+        "İzninizle, lafı çevirmeden can alıcı noktaya karşılık vermek istiyorum",
+        "İzninizle, lafı çevirmeden can alıcı noktaya karşılık vermek istiyorum."
+      ],
+      "explanation": "Kirish so‘zi («İzninizle») + ravishdosh iborasi («lafı çevirmeden») + jo‘nalish kelishigidagi to‘ldiruvchi («can alıcı noktaya») + fe’l birikmasi («karşılık vermek istiyorum») tartibi to‘liq tabiiy turkcha sintaksisdir.",
+      "explanationRu": "Вводное слово («İzninizle») + деепричастный оборот («lafı çevirmeden») + дополнение в дательном падеже («can alıcı noktaya») + глагол («karşılık vermek istiyorum»).",
+      "wrongFeedback": "Gapni «İzninizle lafı çevirmeden» bilan boshlab, «can alıcı noktaya karşılık vermek istiyorum» bilan yakunlang.",
+      "wrongFeedbackRu": "Начните с «İzninizle lafı çevirmeden» и завершите «can alıcı noktaya karşılık vermek istiyorum»."
+    },
+    {
+      "id": "q_tr_b2_20_m3",
+      "skillDomain": "speaking",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "«Kürsü», «hakem», «seyirci» so‘zlari va «topu taca atmak» idiomasi qaysi gapda o‘zining haqiqiy turkcha ma’nosida TO‘G‘RI qo‘llangan?",
+      "textRu": "В каком предложении слова «kürsü», «hakem», «seyirci» и идиома «topu taca atmak» употреблены в их точных турецких значениях?",
+      "options": [
+        "Kürsüye çıkan konuşmacı, zor soruda topu taca atmadan yanıt verince hem hakem kurulundan yüksek puan hem de seyircilerden büyük alkış aldı.",
+        "Belediyenin hakemi mutfaktaki kürsüye oturup parkta yürüyen seyircilerle futbol topu taca attı.",
+        "Seyirci her sabah ormanda uzun bir kürsü yaptı ve hakem ona yeni bir sandalye verdi.",
+        "Konuşmacı topu taca attığı için kavram karmaşası yarattı ve bu yüzden hakem onu şehir valisi seçti."
+      ],
+      "correctIndex": 0,
+      "explanation": "«kürsü» = minbar, «topu taca atmadan» = javobdan qochmasdan, «hakem kurulu» = hakamlar hay’ati, «seyirciler» = zal tomoshabinlari — birinchi gapda barchasi 100% aniq.",
+      "explanationRu": "В первом предложении все четыре элемента употреблены точно: «kürsü» (трибуна), «topu taca atmadan» (не уходя от ответа), «hakem kurulu» (судейская коллегия), «seyirciler» (зрители).",
+      "explanations": [
+        "To‘g‘ri! Barcha uchta yalancı eş değer va debat idiomasi o‘z haqiqiy turkcha ma’nosida qo‘llangan.",
+        "«hakem» shahar meri emas, «kürsü» oshxona stuli emas, «topu taca atmak» esa ko‘chma ma’noda javobdan qochishdir.",
+        "«seyirci» sayr qiluvchi emas, «kürsü yapmak» esa mavjud bo‘lmagan birikma.",
+        "Debat hakami viloyat hokimi («vali») saylamaydi va «topu taca atmak» ijobiy harakat emas."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_b2_20_reinf",
+    "skillDomain": "speaking",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Nutqimni yakunlar ekanman, qisqa qilib aytay: biz asosiy tamoyilimizda so‘zimizning ustida turamiz, boshqa tomondan bosqichma-bosqich o‘tish uchun ochiq eshik qoldiramiz» gapining eng aniq turkcha ifodasi qaysi?",
+    "textRu": "Закрепление: выберите наиболее точный турецкий перевод фразы «Завершая речь, скажу коротко: в главном принципе мы стоим на своём, с другой стороны, оставляем открытой дверь для поэтапного перехода»:",
+    "options": [
+      "Sözü bağlarken kısa keseyim: temel ilkemizde sözümüzün arkasında duruyoruz, öte taraftan kademeli geçiş için açık kapı bırakıyoruz.",
+      "Sözü uzatırken topu taca atalım: temel ilkemizden geri adım atıyoruz ve bütün kapıları kapatıyoruz.",
+      "Kapanış konuşmasında lafı çevireyim: kavram karmaşasıyla rakibimizi haklı çıkarıyoruz.",
+      "Kısa kesmeden sert çıkış yapalım: hakem puanlamasını kesin bir dille reddedip kürsüyü terk ediyoruz."
+    ],
+    "correctIndex": 0,
+    "explanation": "«Sözü bağlarken kısa keseyim», «sözümüzün arkasında duruyoruz», «öte taraftan» va «kademeli geçiş için açık kapı bırakıyoruz» berilgan gapning har bir bo‘lagini aniq va tabiiy aks ettiradi.",
+    "explanationRu": "Все обороты («Sözü bağlarken kısa keseyim», «sözümüzün arkasında duruyoruz», «öte taraftan», «açık kapı bırakıyoruz») полностью и идиоматично соответствуют исходной фразе.",
+    "explanations": [
+      "To‘g‘ri! Barcha to‘rt debat iborasi va ularning mantiqiy uyg‘unligi 100% mukammal.",
+      "Bu variant berilgan mazmunga butunlay teskari (orqaga chekinish va eshiklarni yopish).",
+      "Gapni aylantirish va raqibni haq chiqarish berilgan tezis himoyasiga zid.",
+      "Hakam baholashini rad etib minbarni tark etish matnga umuman aloqasiz."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "kürsü",
+      "turkishMeaningUz": "minbar, notiqlik tribunasi yoki universitet kafedrasi",
+      "turkishMeaningRu": "трибуна для выступлений, университетская кафедра",
+      "uzbekLookalike": "kursi (stul)",
+      "uzbekMeaning": "oddiy stul / o‘rindiq (TR: sandalye / koltuk)",
+      "exampleTr": "Savunucu takımın sözcüsü öz güvenli adımlarla kürsüye çıkıp kapanış konuşmasını yaptı."
+    },
+    {
+      "turkish": "hakem",
+      "turkishMeaningUz": "hakam, arbitr (debat, sport yoki ilmiy jurnal taqrizchisi)",
+      "turkishMeaningRu": "судья, арбитр, научный рецензент",
+      "uzbekLookalike": "hokim",
+      "uzbekMeaning": "shahar yoki viloyat rahbari (TR: belediye başkanı / vali)",
+      "exampleTr": "Baş hakem, jürinin puanlama gerekçelerini ve iki takımın retorik başarısını ayrıntılı biçimde açıkladı."
+    },
+    {
+      "turkish": "seyirci",
+      "turkishMeaningUz": "tomoshabin, zal tinglovchisi",
+      "turkishMeaningRu": "зритель, публика",
+      "uzbekLookalike": "sayrchi / sayr qiluvchi",
+      "uzbekMeaning": "sayr qilib yuruvchi inson (TR: gezgin / yürüyüş yapan)",
+      "exampleTr": "Konuşmacının veriye dayalı hazırcevap karşılığı salondaki seyircilerden uzun süre alkış aldı."
+    }
+  ],
+  "coversAuditGaps": [
+    "Live formal debate roles, stagecraft, and jury scoring lexicon (münazara, savunucu, muhalif, jüri, hakem, seyirci, kürsü, hitabet, retorik, beden dili, göz teması, puanlama, sükûnet)",
+    "Spontaneous Q&A defense and rebuttal strategies (hazırcevap, doğaçlama, savunma hattı, çıkış/dayanak noktası, kilit/can alıcı nokta, karşı soru, yönlendirici soru, yanıt hakkı, kavram karmaşası, izninizle, sorunuza gelince, tam da bu noktada, öte taraftan)",
+    "High-frequency Turkish debate idioms and Uzbek L1 false friends remediation (topu taca atmak, lafı çevirmek, köşeye sıkıştırmak, sözünün arkasında durmak, geri adım atmak, açık kapı bırakmak, haklı/haksız çıkarmak, kısa kesmek, sözü bağlamak; kürsü/hakem/seyirci)"
+  ],
+  "culturalNoteUz": "Turkiya universitetlarida «Münazara Kulüpleri» (Parlamentar Debat Klublari) juda rivojlangan bo‘lib, har yili yuzlab jamoalar milliy chempionatlarda bellashadi. Turk debat madaniyatida baland ovozda bahslashish emas, balki raqibga «İzninizle» bilan hurmat ko‘rsatib, «sükûnet» (vazminlik) ichida dalil bilan javob qaytarish va futbol tilidan kirib kelgan «topu taca atmamak» (savoldan qochmaslik) tamoyiliga sodiq qolish eng yuksak notiqlik («hitabet») madaniyati hisoblanadi.",
+  "culturalNoteRu": "В турецких университетах чрезвычайно популярны клубы парламентских дебатов («Münazara Kulüpleri»), ежегодно собирающие сотни команд на национальные чемпионаты. В турецкой культуре дебатов высшим пилотажем ораторского искусства («hitabet») считается не громкость, а уважительный тон («İzninizle»), самообладание («sükûnet») и прямой ответ без ухода в сторону («topu taca atmadan»).",
+  "reviewStatus": "published"
+}

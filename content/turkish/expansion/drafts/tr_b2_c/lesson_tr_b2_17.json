@@ -1,0 +1,1273 @@
+{
+  "id": "lesson_tr_b2_17",
+  "skillId": "skill_tr_listening",
+  "skillDomain": "listening",
+  "cefrLevel": "B2",
+  "estimatedMinutes": 28,
+  "episodeTitle": "17-qism · Akademik seminar va podkast: 4 spikerli panel munozarasi",
+  "title": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+  "titleRu": "Аудирование панельных дискуссий и подкаст-дебатов с участием 3–4 спикеров",
+  "summary": "Ko‘p spikerli jonli munozara va podkast formatlari (panel, panelist, moderatör, açık oturum, yuvarlak masa, sempozyum, konferans, bölüm özeti, konuk konuşmacı, yayıncı, soru-cevap bölümü), nutq almashinuvi va tinglash signallari (söz sırası, söz hakkı tanımak, lafı ağzından almak, sözünü tamamlamak, parantez açmak, altını çizmek, vurgu yapmak, ekleme yapmak, düzeltme yapmak, konuyu dağıtmak), bahs ohangi va dinamikasi (ağız birliği, fikir ayrılığı, hararetli, itidalli, yapıcı eleştiri, kırıcı, gerilim, sakinleştirmek, kutuplaşma) hamda audio ishlab chiqarish leksikasi (ses bandı, döküm, deşifre etmek, eş zamanlı, ses düzeyi, jenerik).",
+  "summaryRu": "Форматы многоголосых дискуссий и подкастов (panel, açık oturum, yuvarlak masa, sempozyum, bölüm özeti, konuk konuşmacı, soru-cevap bölümü), маркеры смены реплик и управления обсуждением (söz sırası, söz hakkı tanımak, lafı ağzından almak, sözünü tamamlamak, parantez açmak, ekleme yapmak, düzeltme yapmak), динамика дебатов (ağız birliği, fikir ayrılığı, hararetli, itidalli, yapıcı eleştiri, gerilim, sakinleştirmek) и аудиолексика (ses bandı, döküm, deşifre etmek, eş zamanlı, jenerik).",
+  "canDoUz": "3–4 nafar spiker qatnashadigan tezkor turkcha panel munozarasi, ochiq davra suhbati va podkast bahslarida har bir ishtirokchining asosiy tezisini, ohangini (vazmin/qizg‘in), o‘zaro yakdillik (ağız birliği) yoki fikr tafovutini (fikir ayrılığı) hamda kiritilgan qo‘shimcha va tuzatishlarni (ekleme / düzeltme) aniq ajratib tinglay olaman.",
+  "canDoRu": "Могу воспринимать на слух быстрые турецкие панельные дискуссии и подкаст-дебаты с участием 3–4 спикеров, точно отслеживая тезис, интонацию, точки согласия и разногласий, дополнения и поправки каждого участника.",
+  "sceneVisualId": "scene_academic_seminar",
+  "sceneVisualAltUz": "Universitet simpoziumi zalida mikrofonlar qarshisida o‘tirgan moderator va uch nafar ekspert-panelistning jonli podkast yozuvi chog‘ida qizg‘in bahs olib borayotgan sahnasi.",
+  "sceneVisualAltRu": "Модератор и трое приглашённых экспертов-панелистов за микрофонами в зале университетского симпозиума ведут оживлённую дискуссию во время записи подкаста.",
+  "hookUz": "Yakka ma’ruzachini tushunish boshqa, 4 kishi bir-biriga qo‘shimcha kiritib, qisqa chekinish (`parantez açmak`) qilib, goh yakdil (`ağız birliği`), goh qizg‘in bahsga (`hararetli fikir ayrılığı`) kirishadigan jonli podkast va panelni tushunish butunlay boshqa bosqich! Bugun Leyla, Emre, Ceren va Murat bilan universitet simpoziumidagi «To‘rt kunlik ish haftasi» panelini jonli tinglab, har bir spiker pozitsiyasini aniq xaritaga tushirishni o‘rganamiz!",
+  "hookRu": "Понимать одного лектора — одно дело, а следить за живым подкастом и панелью с четырьмя спикерами, где участники делают отступления (`parantez açmak`), перебивают, вносят поправки и спорят — совсем другой уровень! Сегодня вместе с Лейлой, Эмре, Джерен и Муратом разберём живую панельную дискуссию о четырёхдневной рабочей неделе!",
+  "dialogueAudioId": "audio_tr_b2_17",
+  "dialogueLines": [
+    {
+      "speaker": "Leyla",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Değerli konuklar ve canlı yayınımızı izleyen geniş dinleyici kitlesi, haftalık akademik podcastimizin jeneriğiyle birlikte üniversite sempozyumundaki açık oturumu başlatıyoruz. Moderatör olarak bugünkü panelde üç konuk konuşmacımızla dört günlük çalışma haftasını ve hibrit verimliliği konuşacağız; süre kısıtı nedeniyle ilk turda her paneliste söz sırasıyla beş dakika söz hakkı tanıyacağız.",
+      "uz": "Hurmatli mehmonlar va jonli efirimizni kuzatayotgan keng tinglovchilar auditoriyasi, haftalik akademik podkastimizning kirish musiqasi bilan birga universitet simpoziumidagi ochiq munozarani boshlaymiz. Moderator sifatida bugungi panelda uch nafar mehmon spikerimiz bilan to‘rt kunlik ish haftasi va gibrid samaradorlikni muhokama qilamiz; vaqt cheklovi sababli birinchi bosqichda har bir panelistga navbat bilan besh daqiqadan so‘z huquqi beramiz.",
+      "ru": "Уважаемые гости и наша широкая аудитория слушателей в прямом эфире, вслед за заставкой еженедельного академического подкаста мы открываем открытую дискуссию университетского симпозиума. Как модератор сегодня вместе с тремя приглашёнными спикерами мы обсудим четырёхдневную рабочую неделю и гибридную продуктивность; из-за регламента в первом раунде каждому панелисту будет предоставлено по пять минут."
+    },
+    {
+      "speaker": "Emre",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Teşekkürler, Leyla Hocam. Çalışma ekonomisi verilerimiz oldukça dikkat çekici: Türkiye ve Avrupa'da altmış şirkette yürütülen pilot programda çalışan tükenmişliği yüzde yirmi iki azaldı, saatlik çıktı ise yüzde on dört arttı. Altını çizmek istediğim temel nokta şu: çalışma saatini azaltmak verimi düşürmüyor, aksine odaklanmayı güçlendiriyor.",
+      "uz": "Rahmat, Leyla ustoz. Mehnat iqtisodiyoti ma’lumotlarimiz nihoyatda diqqatga sazovor: Turkiya va Yevropadagi oltmishta kompaniyada o‘tkazilgan sinov dasturida xodimlarning hissiy charchashi yigirma ikki foizga kamaydi, soatlik mahsuldorlik esa o‘n to‘rt foizga oshdi. Alohida ta’kidlamoqchi bo‘lgan asosiy nuqtam shuki, ish soatini qisqartirish samaradorlikni tushirmaydi, aksincha diqqatni jamlashni kuchaytiradi.",
+      "ru": "Спасибо, профессор Лейла. Наши данные по экономике труда весьма примечательны: в пилотном проекте шестидесяти компаний в Турции и Европе выгорание сотрудников снизилось на двадцать два процента, а почасовая выработка выросла на четырнадцать процентов. Хочу особо подчеркнуть: сокращение рабочего времени не снижает продуктивность, а, напротив, усиливает концентрацию."
+    },
+    {
+      "speaker": "Ceren",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Emre Bey'in tükenmişlik bulgusuna tamamen katılıyorum; burada küçük bir parantez açmak istiyorum. Saha görüşmelerimizde çalışanların üçte ikisi, beşinci gün dinlenebildikleri takdirde aile yaşamı ile iş dengesini çok daha sağlıklı kurabildiğini söyledi. Ancak bu modelin başarısı için iş yükünün dört güne sıkıştırılıp gizli fazla mesaiye dönüşmemesi gerektiğine özellikle vurgu yapmak isterim.",
+      "uz": "Emre beyning hissiy charchash bo‘yicha xulosasiga to‘liq qo‘shilaman; shu o‘rinda kichik bir izoh uchun chekinish qilmoqchiman. Joylardagi suhbatlarimizda xodimlarning uchdan ikki qismi beshinchi kuni dam ola olgan taqdirda oila hayoti va ish muvozanatini ancha sog‘lom yo‘lga qo‘yganini aytdi. Biroq ushbu model muvaffaqiyati uchun ish yukini to‘rt kunga siqib, yashirin qo‘shimcha ish soatiga aylantirmaslik zarurligiga alohida urg‘u bermoqchiman.",
+      "ru": "Я полностью согласна с выводом Эмре-бея о выгорании, но хочу сделать небольшое отступление. В наших полевых интервью две трети работников отметили, что при выходном пятом дне им удаётся гораздо здоровее выстраивать баланс работы и семьи. Однако особо подчеркну: для успеха модели рабочую нагрузку нельзя просто сжать в четыре дня, превратив в скрытые переработки."
+    },
+    {
+      "speaker": "Murat",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Kusura bakmayın ama burada ciddi bir fikir ayrılığı doğuyor. Emre Bey'in sözünü ettiği altmış şirketin neredeyse tamamı yazılım ve danışmanlık sektöründeydi; oysaki sanayi, sağlık ve perakende gibi kesintisiz vardiya gerektiren alanlarda dört gün modeli maliyeti doğrudan artırır. KOBİ temsilcileri bu gerçeği göz ardı eden önerilere haklı olarak soğuk bakıyor.",
+      "uz": "Ma’zur tutasiz, lekin bu yerda jiddiy fikr tafovuti yuzaga kelmoqda. Emre bey tilga olgan oltmishta kompaniyaning deyarli barchasi dasturlash va konsalting sohasida edi; vaholanki, sanoat, tibbiyot va chakana savdo kabi uzluksiz smena talab qiladigan tarmoqlarda to‘rt kunlik model xarajatni to‘g‘ridan-to‘g‘ri oshiradi. Kichik va o‘rta biznes vakillari bu voqelikni chetlab o‘tuvchi takliflarga haqli ravishda ehtiyotkorlik bilan qaramoqda.",
+      "ru": "Прошу прощения, но здесь возникает серьёзное расхождение во мнениях. Почти все шестьдесят компаний, о которых говорил Эмре-бей, относятся к сектору ПО и консалтинга, тогда как в промышленности, медицине и рознице с непрерывными сменами четырёхдневная модель напрямую повышает издержки. Представители малого и среднего бизнеса обоснованно скептически смотрят на предложения, игнорирующие эту реальность."
+    },
+    {
+      "speaker": "Ceren",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Murat Bey, hemen araya gireceğim; fabrikalarda da vardiya planlaması yenilendiğinde aynı geçişin mümkün olduğu örnekler var, yani bütün sanayiyi tek kalıba sokmak doğru değil!",
+      "uz": "Murat bey, darhol bir gap qo‘shaman; zavodlarda ham smena rejalashtiruvi yangilanganda ayni o‘tish mumkin bo‘lgan misollar bor, ya’ni butun sanoatni bitta qolipga solish to‘g‘ri emas!",
+      "ru": "Мурат-бей, сразу вмешаюсь: есть примеры, когда на заводах при обновлении графика смен такой переход тоже оказывался возможен, так что подгонять всю промышленность под один шаблон неверно!"
+    },
+    {
+      "speaker": "Murat",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Ceren Hanım, lütfen lafı ağzımdan almayın; izin verirseniz sözümü tamamlayayım! Ben sanayide hiç esneklik olamaz demedim; geçişin ek vardiya maliyeti doğurduğunu ve bunun destek paketleri olmadan küçük atölyeleri zorlayacağını söylüyorum.",
+      "uz": "Ceren xonim, iltimos, gapimni og‘zimdan ilib olmang; ruxsat bersangiz, fikrimni oxirigacha yetkazib olay! Men sanoatda umuman moslashuvchanlik bo‘la olmaydi demadim; o‘tish qo‘shimcha smena xarajatini keltirib chiqarishini va qo‘llab-quvvatlash paketlarisiz kichik korxonalarni qiynab qo‘yishini aytyapman.",
+      "ru": "Джерен-ханым, пожалуйста, не перебивайте меня; позвольте закончить свою мысль! Я не говорил, что в промышленности невозможна гибкость; я утверждаю, что переход создаёт затраты на дополнительные смены и без мер поддержки ударит по малым предприятиям."
+    },
+    {
+      "speaker": "Leyla",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Değerli panelistler, hararetli bir görüş alışverişi yaşanıyor; ne var ki iki konuşmacı eş zamanlı konuştuğunda hem ses bandında akıcılık kayboluyor hem de gereksiz gerilim yükseliyor. Ortamı sakinleştirelim ve kırıcı olmadan, konuyu dağıtmadan yapıcı eleştiri çizgisinde ilerleyelim. Emre Bey, kısa bir düzeltme veya ekleme yapmak ister misiniz?",
+      "uz": "Hurmatli panelistlar, qizg‘in fikr almashinuvi kechmoqda; biroq ikki spiker bir vaqtning o‘zida gapirganda ham ovoz tasmasida ravonlik yo‘qoladi, ham ortiqcha taranglik ko‘tariladi. Muhitni tinchlantiraylik va dilni og‘ritmasdan, mavzudan chalg‘imasdan konstruktiv tanqid chizig‘ida davom etaylik. Emre bey, qisqa tuzatish yoki qo‘shimcha kiritishni istaysizmi?",
+      "ru": "Уважаемые участники, идёт жаркий обмен мнениями, однако когда двое говорят одновременно, в аудиозаписи теряется плавность и нарастает лишнее напряжение. Давайте разрядим обстановку и будем держаться конструктивной критики без резкости и ухода от темы. Эмре-бей, хотите внести короткую поправку или дополнение?"
+    },
+    {
+      "speaker": "Emre",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Evet, burada önemli bir düzeltme yapmak ve Murat Bey'in haklı çekincesine ekleme yapmak isterim. Biraz önce söz ettiğim altmış şirketlik çalışma 2025 değil 2026 bahar dönemi verisiydi ve içlerinde on iki orta ölçekli üretim tesisi de vardı; nitekim üretim tesislerinde saatlik artış yüzde altıda kaldı. Dolayısıyla sektöre göre kademeli geçiş şart.",
+      "uz": "Ha, shu o‘rinda muhim bir tuzatish kiritish va Murat beyning asosli shubhasiga qo‘shimcha qilishni istayman. Biroz avval tilga olgan oltmishta kompaniyalik tadqiqot 2025-yil emas, 2026-yil bahor davri ma’lumoti edi va ular orasida o‘n ikkita o‘rta ishlab chiqarish korxonasi ham bor edi; darhaqiqat, ishlab chiqarish korxonalarida soatlik o‘sish olti foizda qoldi. Shu bois sohaga qarab bosqichma-bosqich o‘tish shart.",
+      "ru": "Да, я хочу внести важное уточнение и дополнить справедливую оговорку Мурата-бея. Упомянутое исследование по шестидесяти компаниям относится не к 2025, а к весне 2026 года, и среди них было двенадцать средних производственных предприятий; действительно, на производстве рост выработки составил лишь шесть процентов. Следовательно, нужен поэтапный отраслевой переход."
+    },
+    {
+      "speaker": "Murat",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Bu düzeltme ve itidalli yaklaşım için teşekkürler, Emre Bey. Üretim tesislerindeki yüzde altılık oran tam da bizim vurguladığımız sektörel farkı kanıtlıyor. Tek tip zorunluluk yerine gönüllü pilot uygulamalar teşvik edildiği takdirde biz de yuvarlak masa çalışmalarına tam destek veririz.",
+      "uz": "Ushbu tuzatish va vazmin yondashuv uchun rahmat, Emre bey. Ishlab chiqarish korxonalaridagi olti foizlik ko‘rsatkich aynan biz urg‘u bergan sohaviy farqni isbotlaydi. Bir xil majburiyat o‘rniga ixtiyoriy sinov dasturlari rag‘batlantirilgan taqdirda biz ham davra suhbati ishlarini to‘liq qo‘llab-quvvatlaymiz.",
+      "ru": "Благодарю за эту поправку и сдержанный подход, Эмре-бей. Шесть процентов на производстве точно подтверждают отраслевую разницу, на которой мы настаиваем. Если вместо единого обязательного стандарта будут поощряться добровольные пилоты, мы полностью поддержим работу круглого стола."
+    },
+    {
+      "speaker": "Ceren",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Öyleyse kutuplaşma yerine ortak bir zeminde buluştuk diyebiliriz! Hizmet ve teknoloji alanında dört gün modeli hızla yaygınlaşırken üretim sektöründe esnek vardiya ve devlet destekli geçiş projeleri uygulanması konusunda artık ağız birliği içindeyiz.",
+      "uz": "Unday bo‘lsa, qutblashuv o‘rniga umumiy maydonda uchrashdik deyishimiz mumkin! Xizmat ko‘rsatish va texnologiya sohasida to‘rt kunlik model tez tarqalar ekan, ishlab chiqarish tarmog‘ida moslashuvchan smena va davlat ko‘magidagi o‘tish loyihalarini qo‘llash borasida endi yakdilmiz.",
+      "ru": "Значит, вместо поляризации мы вышли на общую платформу! Пока в сфере услуг и технологий четырёхдневная модель быстро распространяется, в производстве мы пришли к единодушию о гибких сменах и пилотах с господдержкой."
+    },
+    {
+      "speaker": "Leyla",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Harika bir uzlaşma; salondaki öğrenciler de kulak kesildi. Şimdi on beş dakikalık soru-cevap bölümüne geçilirken dinleyicilerden gelen anlık soruları da ekranımızdan alalım. Stüdyo ekibi mikrofonların ses düzeyini dengeledi, ilk soruyu alıyoruz.",
+      "uz": "Ajoyib murosa; zaldagi talabalar ham butun diqqati bilan tinglab o‘tiribdi. Endi o‘n besh daqiqalik savol-javob qismiga o‘tar ekanmiz, tinglovchilardan kelayotgan oniy savollarni ham ekranimizdan olamiz. Studiya jamoasi mikrofonlar ovoz darajasini tenglashtirdi, birinchi savolni qabul qilamiz.",
+      "ru": "Прекрасный консенсус; студенты в зале буквально обратились в слух. Переходим к пятнадцатиминутной секции вопросов и ответов, принимая и мгновенные вопросы слушателей с экрана. Студийная команда выровняла уровень звука микрофонов, слушаем первый вопрос."
+    },
+    {
+      "speaker": "Emre",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Yayından sonra bütün konuşmanın yazılı dökümünü yayıncı ekibe deşifre ettirip ayrıntılı bölüm özetiyle birlikte üniversite sayfasında paylaşacağız; böylece dinleyiciler hem ses bandını hem de istatistikleri rahatça inceleyebilir.",
+      "uz": "Efirdan so‘ng butun suhbatning yozma stenogrammasini podkast jamoasiga matnga tushirtirib, batafsil epizod xulosasi bilan birga universitet sahifasida ulashamiz; shu tariqa tinglovchilar ham audio yozuvni, ham statistikani bemalol ko‘zdan kechira oladi.",
+      "ru": "После эфира мы поручим команде вещания расшифровать полную письменную стенограмму беседы и опубликуем её на сайте университета вместе с подробным кратким содержанием выпуска, чтобы слушатели могли изучить и аудиозапись, и статистику."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_b2_17_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "To‘rt spikerli panel munozarasida Emre qanday tuzatish («düzeltme») kiritdi va natijada uchala panelist nimada yakdillikka («ağız birliği») keldi?",
+    "textRu": "Какую поправку («düzeltme») внёс Эмре в ходе панельной дискуссии и по какому вопросу трое панелистов пришли к единодушию («ağız birliği»)?",
+    "options": [
+      "Emre 60 ta kompaniyaning barchasi faqat zavodlar ekanini aytdi va hamma to‘rt kunlik ish haftasini butunlay rad etdi",
+      "Emre 60 ta kompaniyalik ma’lumot 2026-yil bahoriga oidligini va 12 ta ishlab chiqarish korxonasida o‘sish 6% bo‘lganini aniqlashtirdi; natijada barcha sohalarga bir xil majburiyat emas, sohaga qarab bosqichma-bosqich ixtiyoriy o‘tish va ishlab chiqarishda moslashuvchan smena borasida yakdillikka kelindi",
+      "Ceren bilan Murat o‘zaro kelisha olmadi va moderator Leyla taranglik sababli savol-javob qismini bekor qildi",
+      "Murat barcha kichik korxonalarda zudlik bilan majburiy to‘rt kunlik ish haftasini joriy qilishni taklif etdi va Emre bunga qarshi chiqdi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Emre tadqiqot 2025 emas, 2026-yil bahoriga oidligini va 12 ta ishlab chiqarish korxonasida o‘sish 6% da qolganini tuzatadi; shundan so‘ng Murat va Ceren sohaga mos bosqichma-bosqich ixtiyoriy o‘tish va ishlab chiqarishda moslashuvchan smena borasida «ağız birliği» ga keladi.",
+    "explanationRu": "Эмре уточнил, что данные относятся к весне 2026 года и среди 60 компаний были 12 производственных с ростом выработки 6%, после чего стороны сошлись во мнении о поэтапном добровольном переходе с учётом специфики отраслей.",
+    "explanations": [
+      "60 ta kompaniyadan atigi 12 tasi ishlab chiqarish korxonasi bo‘lib, panel to‘rt kunlik modelni butunlay rad etmagan.",
+      "To‘g‘ri! Ham Emrening aniq raqamli tuzatishi (2026 bahor, 12 korxona, 6%), ham sohaviy bosqichma-bosqich o‘tish bo‘yicha «ağız birliği» aniq keltirilgan.",
+      "Aksincha, Leyla muhitni yumshatdi, panelistlar kelishuvga keldi va 15 daqiqalik savol-javob qismi boshlandi.",
+      "Murat aynan bir xil majburiy standartga qarshi chiqib, ixtiyoriy sinov dasturlarini yoqladi."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Ko‘p spikerli tinglash · 4-qadamli xarita",
+      "badgeRu": "Многоголосое аудирование · Карта из 4 шагов",
+      "title": "3–4 spikerli panel va podkastni adashmasdan tinglash tizimi",
+      "titleRu": "Система аудирования панелей и подкастов с 3–4 спикерами",
+      "turkishText": "Jenerik + Moderatör → Panelist tezleri → Fikir ayrılığı / Parantez / Düzeltme → Ağız birliği + Soru-cevap bölümü",
+      "pronunciation": "«kim nima dedi + qanday ohangda dedi (itidalli / hararetli / yapıcı)?»",
+      "uzExplanation": "3–4 spikerli `açık oturum` yoki podkastni tinglayotganda hamma so‘zni eslab qolishga urinmang: 1) avval `moderatör` aytgan mavzu va reglamentni (`süre kısıtı`) tuting; 2) har bir `panelist` yoniga qisqa pozitsiya belgisini qo‘ying (+ / ± / −); 3) `parantez açmak`, `ekleme yapmak` va `düzeltme yapmak` paytida fikr burilishini ushlang; 4) oxirida qaysi bandda `ağız birliği` hosil bo‘lganini belgilang.",
+      "ruExplanation": "Слушая панель с 3–4 спикерами, не запоминайте каждое слово: 1) зафиксируйте тему и регламент от модератора; 2) отметьте позицию каждого панелиста (+ / ± / −); 3) ловите повороты на маркерах `parantez açmak`, `ekleme yapmak`, `düzeltme yapmak`; 4) зафиксируйте итоговую точку согласия (`ağız birliği`)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Navbat va burilish signallari · B2",
+      "badgeRu": "Маркеры реплик и поворотов · B2",
+      "title": "Panelda so‘z olish, aralashish, chekinish va tuzatish iboralari",
+      "titleRu": "Формулы взятия слова, отступления, дополнения и поправки",
+      "turkishText": "Söz hakkı tanımak  |  Lafı ağzından almak  |  Sözünü tamamlamak  |  Parantez açmak  |  Ekleme / Düzeltme yapmak",
+      "pronunciation": "[SÖZ hak-kı ta-nı-mak · pa-ran-TEZ aç-mak · ek-le-ME / dü-zelt-ME yap-mak]",
+      "uzExplanation": "TYS va B2 ko‘p spikerli tinglash savollarida to‘g‘ri javob ko‘pincha aynan shu diskurs signallaridan keyin keladi: `Burada küçük bir parantez açmak istiyorum` (muhim shart/izoh!), `İzin verirseniz sözümü tamamlayayım` (noto‘g‘ri tushunishga raddiya!), `Kısa bir düzeltme yapayım` (oldingi raqam/sana o‘zgardi — diqqat!), `Konuyu dağıtmadan...` (asosiy mavzuga qaytish!).",
+      "ruExplanation": "В заданиях аудирования B2 и TYS ключ к ответу часто звучит сразу после этих маркеров: `parantez açmak` (важная оговорка), `sözümü tamamlayayım` (уточнение против неверного толкования), `düzeltme yapmak` (исправление прежней цифры или года!), `konuyu dağıtmadan` (возврат к главной теме)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Ohang, pauza va bahs psixologiyasi · B2",
+      "badgeRu": "Интонация, паузы и динамика спора · B2",
+      "title": "Spikerning munosabatini ovoz va leksikadan ilg‘ash",
+      "titleRu": "Распознавание отношения спикера по тону и лексике",
+      "turkishText": "altını çizmek · vurgu yapmak · duraksamak · itidalli · hararetli · yapıcı eleştiri ↔ kırıcı · kutuplaşma · gerilim",
+      "pronunciation": "[al-tı-NI çiz-mek · du-rak-sa-MAK · i:-ti-dal-Lİ · ha-ra:-ret-Lİ · ku-tup-laş-MA]",
+      "uzExplanation": "Spiker `altını çizmek istiyorum` yoki `vurgu yapmak gerekir` desa — asosiy tezis aytilmoqda. Qisqa `duraksamak / duraklama` ko‘pincha spiker ehtiyotkorlik bilan so‘z tanlayotganini yoki raqamni tekshirayotganini bildiradi. `itidalli` (vazmin) va `yapıcı eleştiri` bahsni yechimga olib keladi; `kırıcı` va `kutuplaşma` esa `gerilim` ni kuchaytiradi.",
+      "ruExplanation": "Фразы `altını çizmek` и `vurgu yapmak` вводят главный тезис. Короткое `duraklama` часто сигнализирует об осторожной формулировке или проверке цифр. `itidalli` (сдержанный) тон и `yapıcı eleştiri` ведут к решению, а `kırıcı` реплики и `kutuplaşma` усиливают `gerilim`."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Podkast va akademik anjuman lug‘ati · B2",
+      "badgeRu": "Лексика подкастов и академических форумов · B2",
+      "title": "Simpozium, jonli efir va audio tahlil atamalari",
+      "titleRu": "Термины симпозиумов, прямых эфиров и аудиоанализа",
+      "turkishText": "panel · açık oturum · yuvarlak masa · sempozyum · bölüm özeti · yayıncı · ses bandı · döküm · deşifre etmek · eş zamanlı · jenerik",
+      "pronunciation": "[sem-poz-YUM · SES ban-dı · dö-KÜM · de-şif-RE et-mek · je-ne-RİK]",
+      "uzExplanation": "`açık oturum` — keng jamoatchilik/efir uchun ochiq bahs; `yuvarlak masa` — teng maqomli ekspertlar davra suhbati; `bölüm özeti` — podkast epizodining taymkodli qisqacha mazmuni; `ses bandı` — audio yozuv tasmasi; `döküm` va `deşifre etmek` — audioni yozma stenogrammaga o‘girish; `eş zamanlı` — bir vaqtda (sinxron); `jenerik` — podkast kirish musiqasi.",
+      "ruExplanation": "`açık oturum` — открытые дебаты; `yuvarlak masa` — круглый стол; `bölüm özeti` — краткое содержание выпуска подкаста; `ses bandı` — аудиодорожка; `döküm` и `deşifre etmek` — расшифровка/стенограмма; `eş zamanlı` — одновременный; `jenerik` — музыкальная заставка."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Panel idiomalari va kelishiklar",
+      "badgeRu": "Узбекский ↔ Турецкий · Идиомы дискуссии и управление",
+      "title": "«-e söz hakkı tanımak», «lafı ağzından almak», «kulak kesilmek», «fikir teatisinde bulunmak»",
+      "titleRu": "Точное управление и смысл дискуссионных идиом",
+      "turkishText": "konuklara söz hakkı tanımak (-e!)  |  lafı ağzından almak (-dan!)  |  kulak kesilmek  |  fikir teatisinde bulunmak",
+      "pronunciation": "«kulak kesilmek» = diqqat bilan quloq solmoq (so‘zma-so‘z tarjima qilmang!)",
+      "uzExplanation": "1) `kulak kesilmek` — o‘zbekchada «qulog‘i kesilmoq» deb qo‘rqinchli eshitilsa-da, turkchada «butun vujudi quloqqa aylanib diqqat bilan tinglamoq» degan go‘zal idiomadir! 2) `söz hakkı tanımak` DOIM jo‘nalish kelishigini (`konuklara`) boshqaradi. 3) `lafı ağzından almak` chiqish kelishigi (`-dan`) bilan ishlatiladi. 4) `fikir teatisi yapmak` emas, `fikir teatisinde bulunmak` tabiiy rasmiy qolipdir.",
+      "ruExplanation": "1) `kulak kesilmek` означает «обратиться в слух, слушать с предельным вниманием». 2) `söz hakkı tanımak` строго требует дательного падежа (`konuklara`). 3) `lafı ağzından almak` требует исходного падежа (`ağzından`). 4) Официальная коллокация — `fikir teatisinde bulunmak` (а не `teatisi yapmak`).",
+      "wrongUzbekTransfer": "Moderatör konukları söz hakkı tanıdı ve konuşmacılar fikir teatisi yaptı. (❌)",
+      "naturalTurkish": "Moderatör konuklara söz hakkı tanıdı ve konuşmacılar itidalli biçimde fikir teatisinde bulundu."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Panel va efir tuzoqlari!",
+      "badgeRu": "Ложные друзья · Панели и подкасты!",
+      "title": "döküm ≠ to‘kilish!  konuk ≠ qo‘noq (joy)!  kırıcı ≠ faqat sindiruvchi!",
+      "titleRu": "döküm — стенограмма (НЕ проливание!), konuk — гость/спикер, kırıcı — обидный/резкий!",
+      "turkishText": "ses kaydının dökümü  |  konuk konuşmacı  |  kırıcı üslup  |  ağız birliği",
+      "pronunciation": "[dö-KÜM = stenogramma / batafsil ro‘yxat · ko-NUK = mehmon · kı-rı-CI = dilni og‘rituvchi]",
+      "uzExplanation": "1) O‘zbek tilida «to‘kilmoq» bilan ohangdosh bo‘lgan `döküm` audio va podkast sohasida «yozma stenogramma (transkript)», hisobotda esa «batafsil raqamlar ro‘yxati» demakdir! 2) `konuk` — o‘zbekcha «qo‘noq» (tunash joyi) emas, balki «mehmon» (`konuk konuşmacı` = taklif etilgan spiker). 3) `kırıcı` bahsda «dilni og‘rituvchi, ranjituvchi, qo‘pol» ohangni bildiradi.",
+      "ruExplanation": "1) `döküm` в медиа и академической среде означает «письменная расшифровка, стенограмма» (или детализированная выписка). 2) `konuk` — это гость (`konuk konuşmacı` — приглашённый спикер), а не место ночлега. 3) `kırıcı` в дискуссии значит «обидный, резкий, ранящий».",
+      "wrongUzbekTransfer": "Yayının dökümü yere döküldü, konuk ise bir otel odasıdır. (❌)",
+      "naturalTurkish": "Konuk konuşmacıların bütün sözleri deşifre edilerek yayının yazılı dökümü paylaşıldı."
+    }
+  ],
+  "grammarLab": {
+    "title": "Moderatsiya fe’l zanjiri: sakin → sakinleş → sakinleştir → sakinleştirme → sakinleştirmesi",
+    "titleRu": "Глагольная цепочка модерации: sakin → sakinleş → sakinleştir → sakinleştirme → sakinleştirmesi",
+    "root": "sakin",
+    "rootMeaningUz": "tinch, sokin, vazmin",
+    "rootMeaningRu": "спокойный, сдержанный",
+    "harmonyType": "2-way + 4-way",
+    "chain": [
+      {
+        "suffix": "-leş",
+        "surfaceForm": "sakinleş",
+        "triggerVowel": "i (ince) → -leş",
+        "ruleNoteUz": "Sifatdan holatga o‘tish fe’lini yasovchi «-leş» qo‘shilib «tinchlanmoq, bosilmoq» fe’lini hosil qiladi.",
+        "ruleNoteRu": "Суффикс «-leş» образует глагол перехода в состояние: «успокаиваться».",
+        "meaningUz": "tinchlanmoq, sokinlashmoq",
+        "meaningRu": "успокаиваться"
+      },
+      {
+        "suffix": "-tir",
+        "surfaceForm": "sakinleştir",
+        "triggerVowel": "e + ş (sert ünsüz) → -tir",
+        "ruleNoteUz": "Jarangli «-dir» jaranglarsiz «ş» dan keyin «-tir» ga o‘zgarib orttirma nisbat («tinchlantirmoq») yasaydi.",
+        "ruleNoteRu": "После глухого «ş» каузативный аффикс оглушается до «-tir»: «успокаивать (кого-либо/обстановку)».",
+        "meaningUz": "tinchlantirmoq, vaziyatni yumshatmoq",
+        "meaningRu": "успокаивать, разряжать обстановку"
+      },
+      {
+        "suffix": "-me",
+        "surfaceForm": "sakinleştirme",
+        "triggerVowel": "i (ince) → -me",
+        "ruleNoteUz": "Harakat nomi qo‘shimchasi «-me» ingichka unlidan keyin qo‘shilib «tinchlantirish» otini yaratadi.",
+        "ruleNoteRu": "Аффикс отглагольного имени «-me» после мягкой гласной образует существительное «успокоение, разрядка».",
+        "meaningUz": "tinchlantirish, yumshatish",
+        "meaningRu": "разрядка, успокоение"
+      },
+      {
+        "suffix": "-si",
+        "surfaceForm": "sakinleştirmesi",
+        "triggerVowel": "e (ince, düz) → -s-i",
+        "ruleNoteUz": "Unli bilan tugagan harakat nomiga «s» bog‘lovchi undoshi bilan 3-shaxs egalik «-i» ulanib ergash gap egasini bog‘laydi (`moderatörün ortamı sakinleştirmesi`).",
+        "ruleNoteRu": "Притяжательный аффикс 3-го лица «-si» (с буферной «s») оформляет номинализованную клаузу (`moderatörün ortamı sakinleştirmesi`).",
+        "meaningUz": "(uning) tinchlantirishi",
+        "meaningRu": "(его/её) разрядка обстановки"
+      }
+    ],
+    "challengePromptUz": "Bahsda taranglik kuchayganda moderator vazifasini aniq ifodalovchi orttirma harakat nomini tanlang:",
+    "challengePromptRu": "Выберите верную каузативную номинализованную форму, описывающую роль модератора при росте напряжения:",
+    "challengeStem": "Tartışma hararetlenip gerilim arttığında moderatörün ortamı itidalli bir dille ___ yayının akıcılığını korur.",
+    "challengeOptions": [
+      "sakinleştirmesi",
+      "sakinleşmesi",
+      "kutuplaşması",
+      "duraksaması"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "«ortamı» tushum kelishigidagi to‘ldiruvchi o‘timli orttirma fe’lni talab qiladi: «moderatörün ortamı sakinleştirmesi» (moderatorning muhitni tinchlantirishi).",
+    "explanationRu": "Прямое дополнение «ortamı» в винительном падеже требует переходного каузативного глагола: «sakinleştirmesi» (разрядка обстановки модератором)."
+  },
+  "speaking": {
+    "scenario": "To‘rt kishilik jonli podkast va panelda gapni bo‘lmasdan so‘z navbati olish, qisqa chekinish (`parantez`) ochish va fikr tafovutini vazmin (`itidalli`) bayon etish",
+    "scenarioRu": "Вежливое вступление в дискуссию на 4-спикерном подкасте: запрос слова, краткое отступление и сдержанное выражение разногласия",
+    "targetPhrase": "İzin verirseniz sözümü tamamlayayım ve burada küçük bir parantez açayım; sektörel farklar gözetildiği takdirde ortak bir çözüme ulaşabiliriz.",
+    "pronunciationGuide": "[i-ZİN ve-RİR-se-niz sö-zü-MÜ ta-mam-la-YA-yım ve BU-ra-da kü-ÇÜK bir pa-ran-TEZ a-ÇA-yım · sek-tö-REL fark-LAR gö-ze-til-di-Yİ tak-dir-DE or-TAK bir çö-zü-ME u-la-şa-bi-Lİ-riz]",
+    "meaningUz": "Ruxsat bersangiz, fikrimni oxirigacha yetkazib olay va shu o‘rinda kichik bir izoh ochay; sohaviy farqlar inobatga olingan taqdirda umumiy yechimga erisha olamiz.",
+    "meaningRu": "Позвольте мне закончить мысль и сделать здесь небольшое отступление: если учесть отраслевые различия, мы сможем выйти на общее решение.",
+    "roleplayPromptTr": "Tartışma oldukça hararetlendi ve iki konuğumuz arasında belirgin bir fikir ayrılığı var. Süre kısıtını da gözeterek kendi eklemenizi nasıl yaparsınız?",
+    "roleplayPromptUz": "Bahs ancha qizib ketdi va ikki mehmonimiz o‘rtasida sezilarli fikr tafovuti bor. Vaqt cheklovini ham inobatga olib, o‘z qo‘shimchangizni qanday kiritasiz?",
+    "roleplayPromptRu": "Дискуссия сильно накалилась, и между двумя гостями возникло явное разногласие. Как вы сделаете своё дополнение с учётом жёсткого регламента?",
+    "modelReplies": [
+      "Süre kısıtının farkındayım, konuyu dağıtmadan kısa bir ekleme yapmak isterim. İki konuşmacının da altını çizdiği verimlilik hedefine katılıyorum; ancak kırıcı olmadan kademeli geçişi konuşursak ağız birliğine varabiliriz.",
+      "İtidalli bir değerlendirme adına burada küçük bir parantez açayım: biraz önceki istatistik yalnızca büyükşehirleri kapsıyordu. Bu düzeltmeyi dikkate aldığımız takdirde yapıcı bir görüş alışverişi sürdürebiliriz."
+    ],
+    "tipsUz": [
+      "Ko‘p spikerli bahsda ovozni ko‘tarish o‘rniga «İzin verirseniz...» yoki «Küçük bir parantez açmak istiyorum» deb bosiq va tiniq kirish qiling.",
+      "«itidalli» [i:-ti-dal-Lİ], «hararetli» [ha-ra:-ret-Lİ] va «moderatör» [mo-de-ra-TÖR] so‘zlarida unli cho‘ziqligi va urg‘uni aniq saqlang."
+    ],
+    "tipsRu": [
+      "В оживлённом споре вместо повышения голоса спокойно используйте входные маркеры «İzin verirseniz...» или «Küçük bir parantez açmak istiyorum».",
+      "Соблюдайте точную артикуляцию и ударение в словах «itidalli», «hararetli» и «moderatör»."
+    ]
+  },
+  "reading": {
+    "title": "Çok Sesli Tartışmaları Çözümlemek: Panel ve Podcast Dinleme Stratejileri",
+    "titleRu": "Анализ многоголосых дискуссий: стратегии аудирования панелей и подкастов",
+    "passageTr": "İleri düzeyde yabancı dil öğrenenlerin en çok zorlandığı becerilerden biri, tek konuşmacılı bir dersi anlamaktan çıkıp üç veya dört uzmanın hızla söz aldığı canlı tartışmaları eksiksiz takip edebilmektir. İzmir'deki bir uygulamalı dil bilimi laboratuvarının 2026 yılında üç yüz altmış B2 düzeyindeki öğrenciyle yürüttüğü dinleme araştırması bu geçişin doğasını açıkça göstermiştir. Katılımcıların yüzde seksen ikisi tek konuşmacılı bir konferans kaydındaki ana fikirleri hatasız yakalarken dört panelistin hararetli biçimde tartıştığı bir açık oturum kaydında doğruluk oranı yüzde elli dörde gerilemiştir. Ne var ki öğrencilere söylem işaretçilerini ve konuşmacı tutum haritasını izleme eğitimi verildikten sonra çok sesli kayıtlardaki anlama başarısı yüzde seksen yediye yükselmiştir.\n\nBaşarılı bir dinleyici, kaydı açar açmaz yalnızca sözcüklere değil oturumun mimarisine de odaklanır. İyi kurgulanmış bir sempozyum paneli ya da haftalık podcast yayını, kısa jenerik ve bölüm özetiyle çerçeveyi çizer. Ardından moderatör, konuk konuşmacıları tanıtır, süre kısıtını hatırlatır ve bütün taraflara söz sırasıyla söz hakkı tanır. Tartışma hızlandığında konuşmacılardan biri diğerinin lafını ağzından alabilir ya da iki kişi eş zamanlı konuşmaya başlayabilir; böyle anlarda deneyimli bir moderatör gerilimi azaltmak için araya girer, ortamı sakinleştirir ve kimsenin konuyu dağıtmasına izin vermeden görüş alışverişini ana eksende tutar.\n\nDinleme sınavlarında ve gerçek akademik ortamlarda anlamı belirleyen asıl ipuçları, konuşmacıların geçiş ifadelerinde gizlidir. Bir panelist «küçük bir parantez açmak istiyorum» dediğinde temel teze önemli bir istisna veya koşul ekler; «altını çizmek isterim» ya da «vurgu yapmak gerekir» kalıpları ise konuşmacının en kritik iddiasını işaret eder. Benzer biçimde, bir uzmanın birkaç saniye duraksayıp ardından hızlı bir düzeltme yapması, önceki tarih veya yüzdelik verinin güncellendiğini gösterir; bu duraklama anını kaçıran dinleyici kolayca yanlış seçeneğe yönelir. Aynı şekilde itidalli ve yapıcı eleştiri ile kırıcı kutuplaşma arasındaki ton farkını sezmek, kimlerin ağız birliği içinde olduğunu ve nerede fikir ayrılığı başladığını anında ortaya çıkarır.\n\nNitelikli yayıncı kuruluşlar da dinleyici kitlesi için bu deneyimi kolaylaştıran teknik standartlar uygular. Her konuşmacının ses bandı ayrı kanallarda kaydedilip ses düzeyi dengelenir; böylece yayının akıcılığı korunur ve dinleyiciler kritik rakamlar okunurken rahatça kulak kesilir. Programın sonunda yer alan soru-cevap bölümü, anlık dinleyici katkılarıyla fikir teatisinde bulunma olanağı sunar; yayının ardından ses kayıtları uzmanlara deşifre ettirilerek yazılı döküm paylaşılır. Dolayısıyla çok sesli Türkçe tartışmaları ustalıkla dinlemek, yalnızca hızlı kulak refleksi değil, konuşmacı rollerini ve söylem işaretlerini eş zamanlı okuyabilme becerisidir.",
+    "question": {
+      "id": "q_tr_b2_17_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "2026-yilda 360 nafar B2 o‘quvchisi ishtirokida o‘tkazilgan tinglash tadqiqotida asosiy burilish nimada ko‘ringan?",
+      "textRu": "В чём проявился главный перелом в исследовании аудирования среди 360 учащихся B2 (2026)?",
+      "options": [
+        "Yakka spikerli ma’ruzada 82% bo‘lgan natija 4 spikerli qizg‘in panelda 54% ga tushgan, ammo diskurs signallari va spiker pozitsiya xaritasini kuzatish o‘rgatilgach 87% ga ko‘tarilgan",
+        "To‘rt spikerli panelda o‘quvchilar yakka ma’ruzaga qaraganda har doim 82% yaxshiroq natija ko‘rsatgan",
+        "O‘quvchilarning 54 foizi faqat jenerik musiqasini eshitgach savollarni bexato yecha olgan",
+        "Tadqiqot shuni ko‘rsatdiki, ko‘p spikerli yozuvlarni tushunish uchun strategiya o‘rgatish hech qanday foyda bermaydi"
+      ],
+      "correctIndex": 0,
+      "explanation": "1-xatboshida yakka spikerli konferensiya yozuvida 82% bo‘lgan aniqlik 4 panelistli hararetli ochiq munozarada 54% ga tushgani, diskurs signallari va spiker munosabat xaritasini kuzatish mashqidan keyin esa 87% ga chiqqani aniq berilgan.",
+      "explanationRu": "В первом абзаце указано: точность упала с 82% (один лектор) до 54% (горячая панель с 4 спикерами), но после обучения отслеживанию дискурсивных маркеров и позиций выросла до 87%.",
+      "explanations": [
+        "To‘g‘ri! 82% → 54% → 87% dinamikasi va buning sababi matnga aynan mos.",
+        "Aksincha, o‘rgatishdan oldin to‘rt spikerli panelda natija 82% dan 54% ga tushib ketgan.",
+        "54% — bu o‘rgatishdan oldingi to‘rt spikerli paneldagi to‘g‘ri javob ulushi, jenerik bilan bog‘liq emas.",
+        "Aksincha, aynan strategiya o‘rgatish natijani 54% dan 87% ga ko‘targan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_b2_17_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning 3-xatboshisiga ko‘ra tinglash imtihonida spikerning qisqa pauza (`duraklama`) qilib, ketidan tuzatish (`düzeltme`) kiritishi nima uchun hal qiluvchi ahamiyatga ega?",
+        "textRu": "Почему согласно 3-му абзацу короткая пауза (`duraklama`) спикера с последующей поправкой (`düzeltme`) имеет решающее значение на экзамене по аудированию?",
+        "options": [
+          "Chunki bu spikerning efirni butunlay yakunlayotganini bildiradi",
+          "Chunki bu avval aytilgan sana yoki foiz ko‘rsatkichi yangilanganini bildiradi; shu lahzani o‘tkazib yuborgan tinglovchi chalg‘ituvchi eski raqamli bandni tanlab qo‘yadi",
+          "Chunki har qanday pauza spikerning boshqa panelist bilan qattiq janjallashganini anglatadi",
+          "Chunki pauza faqat mikrofon ovoz darajasi buzilganda yuz beradi"
+        ],
+        "correctIndex": 1,
+        "explanation": "3-xatboshida «bir uzmanın birkaç saniye duraksayıp ardından hızlı bir düzeltme yapması, önceki tarih veya yüzdelik verinin güncellendiğini gösterir; bu duraklama anını kaçıran dinleyici kolayca yanlış seçeneğe yönelir» deb aniq tushuntirilgan.",
+        "explanationRu": "В третьем абзаце объяснено: короткое колебание и быстрая поправка сигнализируют об обновлении прежней даты или процента, и пропустивший этот момент слушатель легко выбирает неверный вариант.",
+        "explanations": [
+          "Pauza va tuzatish efir yakuni emas, balki ma’lumotga aniqlik kiritish signalidir.",
+          "To‘g‘ri! Eski raqamni yangisiga almashtirish TYS va B2 tinglash savollaridagi eng klassik burilish nuqtasidir.",
+          "Pauza janjal belgisi emas, balki fakt yoki iborani tekshirish belgisidir.",
+          "Mikrofon ovoz darajasi 4-xatboshidagi texnik standartga tegishli, spikerning `duraklama` siga emas."
+        ]
+      },
+      {
+        "id": "q_tr_b2_17_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Matnning 4-xatboshisida sifatli podkast va panel nashrlari (`yayıncı`) tinglovchi tajribasini yaxshilash uchun qaysi texnik va interaktiv choralarni qo‘llashi ko‘rsatilgan?",
+        "textRu": "Какие технические и интерактивные меры качественных вещателей (`yayıncı`) описаны в 4-м абзаце для улучшения опыта слушателей?",
+        "options": [
+          "Har bir spikerning ovoz tasmasini alohida kanalda yozib ovoz darajasini tenglashtirish, savol-javob qismida oniy fikrlarni qabul qilish va efirdan so‘ng audioni matnga tushirtirib (`deşifre ettirmek`) yozma stenogramma (`döküm`) ulashish",
+          "Barcha spikerlar uchun bitta umumiy mikrofon ishlatib, savol-javob qismini vaqt cheklovi tufayli butunlay bekor qilish",
+          "Yozuvning stenogrammasini (`döküm`) sir saqlash va faqat jenerik musiqasini e’lon qilish",
+          "Tinglovchilarning oniy savollarini o‘chirib qo‘yib, faqat yakka spikerli ma’ruzalarga o‘tish"
+        ],
+        "correctIndex": 0,
+        "explanation": "4-xatboshida har bir spiker uchun alohida `ses bandı` va tenglashtirilgan `ses düzeyi`, `anlık` savollar qabul qilinadigan `soru-cevap bölümü` hamda yozuvni mutaxassislarga `deşifre ettirib` yozma `döküm` ulashish aniq sanab o‘tilgan.",
+        "explanationRu": "В 4-м абзаце перечислены: раздельная запись аудиодорожек с выравниванием громкости, секция вопросов и ответов с мгновенной обратной связью и публикация расшифрованной стенограммы (`döküm`).",
+        "explanations": [
+          "To‘g‘ri! Barcha uchala texnik va interaktiv amaliyot matnga to‘liq mos.",
+          "Aksincha, har bir spiker ovoz tasmasi alohida kanalda yoziladi va savol-javob qismi o‘tkaziladi.",
+          "Stenogramma (`döküm`) sir saqlanmaydi, aksincha tinglovchilar bilan ulashiladi.",
+          "Oniy savollar aynan `fikir teatisinde bulunma` imkonini beradi."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_b2_17_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "medium",
+      "text": "Panel va podkastda «qisqa izoh uchun chekinish qilmoq» ma’nosini beruvchi turkcha «___ açmak» idiomasini to‘ldiruvchi bitta so‘zni yozing:",
+      "textRu": "Впишите одно турецкое слово, завершающее дискуссионную идиому «___ açmak» («сделать небольшое отступление для пояснения»):",
+      "blankTemplate": "Burada önemli bir ___ açmak istiyorum; geçen yılki istatistikler yalnızca büyükşehirleri kapsıyordu.",
+      "acceptedAnswers": [
+        "parantez",
+        "Parantez"
+      ],
+      "explanation": "«parantez açmak» — nutq yoki panel davomida asosiy oqimdan qisqa chekinib muhim izoh yoki shart qo‘shishni bildiruvchi klassik turkcha idiomadir.",
+      "explanationRu": "«parantez açmak» («открыть скобки») — устойчивое выражение, означающее краткое отступление для важного уточнения в ходе выступления.",
+      "wrongFeedback": "«qisqa izoh ochmoq» ma’nosidagi turkcha idioma: parantez açmak.",
+      "wrongFeedbackRu": "Для значения «сделать краткое отступление» используется слово «parantez» (parantez açmak)."
+    },
+    "freePrompt": {
+      "id": "q_tr_b2_17_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 150,
+      "text": "Kamida 150 so‘zlik turkcha «Podcast Bölüm Özeti ve Panel Değerlendirmesi» (Podkast epizod xulosasi va 4 spikerli panel hisoboti) yozing. Vaziyat: universitet simpoziumida o‘tgan to‘rt spikerli (1 moderator + 3 panelist) bahsni (masalan, «To‘rt kunlik ish haftasi» yoki «Universitetlarda sun’iy intellekt bilan imtihon») tinglab xulosa yozayapsiz. Matnda: 1) `panel`, `moderatör`, `konuk konuşmacı`, `süre kısıtı`, `söz sırası`; 2) kamida ikki spiker o‘rtasidagi `fikir ayrılığı`, qizg‘in lahza (`hararetli`, `lafı ağzından almak`, `gerilim`, `sakinleştirmek`) va `parantez açmak / düzeltme yapmak`; 3) yakuniy `ağız birliği`, `soru-cevap bölümü`, `anlık` savollar va `deşifre ettirmek / döküm` unsurlarini qo‘llang.",
+      "textRu": "Напишите на турецком языке подробное резюме выпуска подкаста и панельной дискуссии («Podcast Bölüm Özeti ve Panel Değerlendirmesi») объёмом не менее 150 слов. Опишите дебаты 4 спикеров (модератор + 3 панелиста), включив: 1) `panel`, `moderatör`, `konuk konuşmacı`, `süre kısıtı`, `söz sırası`; 2) `fikir ayrılığı`, напряжённый момент (`hararetli`, `lafı ağzından almak`, `gerilim`, `sakinleştirmek`) и `parantez açmak / düzeltme yapmak`; 3) итоговое `ağız birliği`, `soru-cevap bölümü`, `anlık` вопросы и `deşifre ettirmek / döküm`.",
+      "contextSnippet": "Qolip: Bu haftaki bölüm özetinde üniversite sempozyumunda düzenlenen açık oturum ele alınmaktadır. | Moderatör süre kısıtı gereği her paneliste söz sırasıyla söz hakkı tanımıştır. | İlk konuşmacı ... altını çizerken ikinci konuk küçük bir parantez açarak ... | ... hararetli bir fikir ayrılığı ... | Moderatörün itidalli tutumuyla ... ağız birliği sağlanmış, soru-cevap bölümü ve yazılı dökümle yayın tamamlanmıştır.",
+      "sampleResponse": "Bu haftaki bölüm özetinde, üniversite sempozyumu kapsamında gerçekleştirilen «Dört Günlük Çalışma Haftası ve Hibrit Verimlilik» başlıklı açık oturum değerlendirilmektedir. Kısa jeneriğin ardından moderatör, süre kısıtı nedeniyle ilk turda üç konuk konuşmacıya söz sırasıyla beşer dakika söz hakkı tanımıştır. İlk panelist, altmış şirkette yürütülen pilot programda çalışan tükenmişliğinin yüzde yirmi iki azaldığının ve saatlik verimin yüzde on dört arttığının altını çizmiştir. İkinci konuk konuşmacı ise küçük bir parantez açarak iş yükünün dört güne sıkıştırılmaması gerektiğine vurgu yapmıştır.\n\nOturumun ortasında üçüncü panelist, üretim ve sağlık gibi kesintisiz vardiya gerektiren sektörlerde maliyetlerin artacağını belirterek belirgin bir fikir ayrılığı dile getirmiştir. İki konuğun eş zamanlı konuşup birbirinin lafını ağzından almaya başlamasıyla stüdyoda kısa süreli bir gerilim yaşanmıştır; ne var ki moderatör itidalli üslubuyla ortamı sakinleştirmiş ve tartışmayı kırıcı bir kutuplaşmadan yapıcı eleştiri çizgisine geri döndürmüştür. Ardından ilk konuşmacı kısa bir duraklama sonrası 2026 bahar verilerine ilişkin önemli bir düzeltme yaparak on iki üretim tesisindeki artışın yüzde altıda kaldığını açıklamıştır.\n\nBunun üzerine tüm panelistler tek tip zorunluluk yerine sektöre göre kademeli geçiş konusunda ağız birliğine varmıştır. Son on beş dakikadaki soru-cevap bölümünde dinleyici kitlesinden gelen anlık sorular yanıtlanmış; yayının ses bandı uzman ekibe deşifre ettirilerek yazılı dökümü dinleyicilerin erişimine sunulmuştur.",
+      "rubricCriteria": [
+        {
+          "id": "b2_17_w_c1",
+          "labelUz": "Kamida 150 ta turkcha so‘z va izchil hisobot tuzilmasi (kirish/format → spikerlar pozitsiyalari → bahs burilishi va tuzatish → yakuniy kelishuv va stenogramma)",
+          "labelRu": "Не менее 150 турецких слов и чёткая структура резюме (формат → позиции спикеров → поворот спора и поправка → консенсус и расшифровка)"
+        },
+        {
+          "id": "b2_17_w_c2",
+          "labelUz": "Ko‘p spikerli panel va navbat signallari (`moderatör`, `panelist`, `söz hakkı tanımak`, `parantez açmak`, `lafı ağzından almak`, `düzeltme yapmak`) aniq qo‘llangan",
+          "labelRu": "Точно использованы маркеры многоголосой панели (`moderatör`, `panelist`, `söz hakkı tanımak`, `parantez açmak`, `lafı ağzından almak`, `düzeltme yapmak`)"
+        },
+        {
+          "id": "b2_17_w_c3",
+          "labelUz": "Bahs dinamikasi va audio leksikasi (`fikir ayrılığı`, `gerilim`, `sakinleştirmek`, `itidalli`, `ağız birliği`, `soru-cevap bölümü`, `ses bandı`, `döküm`) to‘g‘ri ishlatilgan",
+          "labelRu": "Грамотно применены термины динамики спора и аудио (`fikir ayrılığı`, `gerilim`, `sakinleştirmek`, `itidalli`, `ağız birliği`, `soru-cevap bölümü`, `ses bandı`, `döküm`)"
+        },
+        {
+          "id": "b2_17_w_c4",
+          "labelUz": "Kelishik boshqaruvi (`-e söz hakkı tanımak`, `ağzından almak`) va ikki karra orttirma (`deşifre ettirilerek`) xatosiz qo‘llangan",
+          "labelRu": "Соблюдено падежное управление (`-e söz hakkı tanımak`, `ağzından almak`) и верно употреблён двойной каузатив (`deşifre ettirilerek`)"
+        }
+      ],
+      "explanation": "Namunaviy epizod xulosasi to‘rt spiker rolini aniq ajratadi, muhim burilish va raqam tuzatishini («düzeltme», 6% vs 14%) qamrab oladi hamda barcha panel va podkast terminlarini tabiiy B2 akademik uslubda birlashtiradi.",
+      "explanationRu": "Образец чётко разделяет роли всех четырёх спикеров, фиксирует ключевую поправку по цифрам и естественно объединяет всю панельную и подкаст-лексику уровня B2."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_b2_17_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek talaba panel munozarasi haqidagi gapda uchta turkcha boshqaruv qoidasini buzdi («konukları söz hakkı tanıdı», «ağzında almadan», «fikir teatisi yaptı»). To‘liq to‘g‘ri turkcha gapni tanlang:",
+      "textRu": "Ученик нарушил три правила управления в предложении о панельной дискуссии («konukları söz hakkı tanıdı», «ağzında almadan», «fikir teatisi yaptı»). Выберите полностью верный турецкий вариант:",
+      "sentenceWithError": "Moderatör bütün konukları söz hakkı tanıdı ve konuşmacılar birbirinin lafını ağzında almadan fikir teatisi yaptı.",
+      "options": [
+        "Moderatör bütün konuklara söz hakkı tanıdı ve konuşmacılar birbirinin lafını ağzında almadan fikir teatisinde bulundu.",
+        "Moderatör bütün konukları söz hakkı tanıdı ve konuşmacılar birbirinin lafını ağzından almadan fikir teatisinde bulundu.",
+        "Moderatör bütün konuklara söz hakkı tanıdı ve konuşmacılar birbirinin lafını ağzından almadan fikir teatisinde bulundu.",
+        "Moderatör bütün konuklardan söz hakkı tanıdı ve konuşmacılar birbirinin lafını ağzına almadan fikir teatisinde bulundu."
+      ],
+      "correctIndex": 2,
+      "explanation": "1) «-e söz hakkı tanımak» jo‘nalish kelishigini («konuklara») talab qiladi; 2) Idioma «lafı ağzından almak» chiqish kelishigida («ağzından») ishlatiladi; 3) Rasmiy birikma «fikir teatisinde bulunmak» dir.",
+      "explanationRu": "1) «-e söz hakkı tanımak» требует дательного падежа («konuklara»); 2) идиома «lafı ağzından almak» требует исходного падежа («ağzından»); 3) нормативное сочетание — «fikir teatisinde bulunmak».",
+      "explanations": [
+        "«konuklara» va «fikir teatisinde bulundu» to‘g‘ri, ammo «ağzında almadan» xato («ağzından almadan» kerak).",
+        "«ağzından» va «fikir teatisinde bulundu» to‘g‘ri, lekin «konukları» xato («konuklara» kerak).",
+        "To‘g‘ri! Uchala qolip ham («konuklara söz hakkı tanıdı», «lafını ağzından almadan», «fikir teatisinde bulundu») 100% to‘g‘ri.",
+        "«konuklardan» va «ağzına» kelishiklari noto‘g‘ri tanlangan."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_b2_17_001",
+      "lemma": "panel",
+      "pos": "isim",
+      "uz": "panel munozarasi, mutaxassislar davra suhbati",
+      "ru": "панельная дискуссия",
+      "exampleTr": "İstanbul'da düzenlenen teknoloji zirvesindeki öğleden sonraki panelde dört uzman dijital eğitimin geleceğini tartıştı.",
+      "exampleUz": "Istanbulda o‘tkazilgan texnologiya sammitidagi tushdan keyingi panel munozarasida to‘rt mutaxassis raqamli ta’lim kelajagini muhokama qildi.",
+      "exampleRu": "На дневной панельной дискуссии технологического саммита в Стамбуле четыре эксперта обсудили будущее цифрового образования.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_002",
+      "lemma": "panelist",
+      "pos": "isim",
+      "uz": "panel ishtirokchisi, taklif etilgan ekspert-ma’ruzachi",
+      "ru": "участник панельной дискуссии, панели́ст",
+      "exampleTr": "Her panelist ilk turda görüşlerini yedi dakikada özetledi ve ardından diğer konuşmacıların sorularını yanıtladı.",
+      "exampleUz": "Har bir panel ishtirokchisi birinchi bosqichda o‘z fikrlarini yetti daqiqada umumlashtirdi va so‘ng boshqa spikerlar savollariga javob berdi.",
+      "exampleRu": "Каждый участник панели в первом раунде изложил свою позицию за семь минут, а затем ответил на вопросы других выступающих.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_003",
+      "lemma": "moderatör",
+      "pos": "isim",
+      "uz": "moderator, bahs boshlovchisi",
+      "ru": "модератор, ведущий дискуссии",
+      "exampleTr": "Moderatör, tartışma hararetlenince konuşmacılara süreyi hatırlatarak bütün tarafların eşit biçimde dinlenmesini sağladı.",
+      "exampleUz": "Bahs qizishib ketganda moderator spikerlarga vaqtni eslatib, barcha tomonlarning teng tinglanishini ta’minladi.",
+      "exampleRu": "Когда спор разгорелся, модератор напомнил спикерам о регламенте и обеспечил равное внимание всем сторонам.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_004",
+      "lemma": "açık oturum",
+      "pos": "tamlama",
+      "uz": "ochiq munozara, televizion yoki jamoatchilik bahsi",
+      "ru": "открытая дискуссия, открытые дебаты",
+      "exampleTr": "Üniversite radyosunda yayımlanan açık oturumda üç farklı fakülteden akademisyenler kent içi ulaşım sorununu ele aldı.",
+      "exampleUz": "Universitet radiosida efirga uzatilgan ochiq munozarada uch xil fakultet olimlari shahar ichidagi transport muammosini ko‘rib chiqdi.",
+      "exampleRu": "В открытой дискуссии на университетском радио преподаватели трёх разных факультетов обсудили проблему городского транспорта.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_005",
+      "lemma": "yuvarlak masa",
+      "pos": "tamlama",
+      "uz": "davra suhbati",
+      "ru": "круглый стол",
+      "exampleTr": "Kültür politikaları üzerine gerçekleştirilen yuvarlak masa toplantısında sanatçılar ve belediye yetkilileri ortak çözüm aradı.",
+      "exampleUz": "Madaniyat siyosati bo‘yicha o‘tkazilgan davra suhbatida san’atkorlar va hokimiyat vakillari umumiy yechim izladi.",
+      "exampleRu": "За круглым столом по вопросам культурной политики деятели искусства и представители муниципалитета искали общее решение.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_006",
+      "lemma": "sempozyum",
+      "pos": "isim",
+      "uz": "simpozium, ilmiy anjuman",
+      "ru": "симпозиум",
+      "exampleTr": "Ankara'da iki gün süren uluslararası dil bilimi sempozyumu hem salondan hem çevrim içi canlı bağlantı üzerinden izlendi.",
+      "exampleUz": "Anqarada ikki kun davom etgan xalqaro tilshunoslik simpoziumi ham zaldan, ham onlayn jonli efir orqali kuzatildi.",
+      "exampleRu": "Двухдневный международный лингвистический симпозиум в Анкаре можно было смотреть как в зале, так и в прямой онлайн-трансляции.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_007",
+      "lemma": "konferans",
+      "pos": "isim",
+      "uz": "konferensiya, ma’ruza anjumani",
+      "ru": "конференция",
+      "exampleTr": "Konferansın kapanış gününde farklı ülkelerden gelen araştırmacılar ortak iklim verilerini katılımcılarla paylaştı.",
+      "exampleUz": "Konferensiyaning yakuniy kunida turli mamlakatlardan kelgan tadqiqotchilar umumiy iqlim ma’lumotlarini ishtirokchilar bilan bo‘lishdi.",
+      "exampleRu": "В заключительный день конференции исследователи из разных стран поделились с участниками общими климатическими данными.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_008",
+      "lemma": "bölüm özeti",
+      "pos": "tamlama",
+      "uz": "epizod xulosasi, podkast soni qisqacha mazmuni",
+      "ru": "краткое содержание выпуска (подкаста)",
+      "exampleTr": "Podcast dinleyicileri yeni kaydı açmadan önce bölüm özetine bakarak hangi konuların dakikalar bazında tartışıldığını görebiliyor.",
+      "exampleUz": "Podkast tinglovchilari yangi yozuvni ochishdan oldin epizod xulosasiga qarab, qaysi mavzular qaysi daqiqalarda muhokama qilinganini ko‘ra oladi.",
+      "exampleRu": "Перед прослушиванием нового выпуска подкаста слушатели могут посмотреть краткое содержание и увидеть таймкоды обсуждаемых тем.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_009",
+      "lemma": "konuk konuşmacı",
+      "pos": "tamlama",
+      "uz": "taklif etilgan ma’ruzachi / spiker",
+      "ru": "приглашённый спикер",
+      "exampleTr": "Bu haftaki ekonomi yayınımıza katılan konuk konuşmacı, küçük işletmelerin dış pazarlara açılma stratejilerini anlattı.",
+      "exampleUz": "Ushbu haftadagi iqtisodiyot dasturimizga tashrif buyurgan mehmon spiker kichik korxonalarning tashqi bozorlarga chiqish strategiyalarini tushuntirdi.",
+      "exampleRu": "Приглашённый спикер нашего еженедельного экономического выпуска рассказал о стратегиях выхода малого бизнеса на внешние рынки.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_010",
+      "lemma": "yayıncı",
+      "pos": "isim",
+      "uz": "efir/podkast muallifi, teleradio tashkiloti",
+      "ru": "вещатель, автор подкаста / эфира",
+      "exampleTr": "Bağımsız yayıncı, her perşembe akşamı farklı meslek gruplarından üç konuğu ağırlayarak uzun soluklu sohbetler kaydediyor.",
+      "exampleUz": "Mustaqil podkast muallifi har payshanba oqshomi turli kasb egalaridan uch mehmonni chaqirib, batafsil suhbatlar yozib oladi.",
+      "exampleRu": "Независимый автор подкаста каждый четверг вечером приглашает трёх гостей из разных профессий для обстоятельных бесед.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_011",
+      "lemma": "ses bandı",
+      "pos": "tamlama",
+      "uz": "audio yozuv, ovoz tasmasi",
+      "ru": "аудиодорожка, звуковая запись",
+      "exampleTr": "Kayıt sırasında dört konuşmacının ses bandı ayrı kanallara alındığı için montaj aşamasında temiz bir denge kuruldu.",
+      "exampleUz": "Yozib olish jarayonida to‘rt spikerning ovoz tasmasi alohida kanallarga olingani uchun montaj bosqichida tiniq muvozanat ta’minlandi.",
+      "exampleRu": "Поскольку во время записи аудиодорожка каждого из четырёх спикеров писалась на отдельный канал, на монтаже удалось добиться чистого баланса.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_012",
+      "lemma": "döküm",
+      "pos": "isim",
+      "uz": "stenogramma, audio matn shakli",
+      "ru": "расшифровка, стенограмма",
+      "exampleTr": "İşitme engelli erişimini desteklemek amacıyla bütün panel kayıtlarının yazılı dökümü internet sitesinde yayımlanıyor.",
+      "exampleUz": "Eshitish imkoniyati cheklanganlar uchun qulaylik yaratish maqsadida barcha panel yozuvlarining yozma stenogrammasi saytda e’lon qilinmoqda.",
+      "exampleRu": "Для обеспечения доступности для слабослышащих письменная расшифровка всех панельных записей публикуется на сайте.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_013",
+      "lemma": "deşifre etmek",
+      "pos": "fiil",
+      "uz": "audioni matnga tushirmoq, stenogramma qilmoq",
+      "ru": "расшифровывать (аудиозапись)",
+      "exampleTr": "Araştırma görevlileri, bir saatlik tartışma kaydını deşifre ederek konuşmacıların kullandığı temel kavramları sınıflandırdı.",
+      "exampleUz": "Ilmiy xodimlar bir soatlik bahs yozuvini matnga tushirib, spikerlar ishlatgan asosiy tushunchalarni tasnifladi.",
+      "exampleRu": "Научные сотрудники расшифровали часовую запись дискуссии и классифицировали ключевые понятия, использованные выступающими.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_014",
+      "lemma": "kulak kesilmek",
+      "pos": "deyim",
+      "uz": "butun diqqatini jamlab tinglamoq",
+      "ru": "обратиться в слух, слушать с предельным вниманием",
+      "exampleTr": "Ekonomist, bütçe açığına dair çarpıcı rakamları açıklamaya başlayınca stüdyodaki herkes bir anda kulak kesildi.",
+      "exampleUz": "Iqtisodchi budjet taqchilligiga oid hayratlanarli raqamlarni ayta boshlagach, studiyadagi hamma bir zumda diqqat bilan tinglay boshladi.",
+      "exampleRu": "Когда экономист начал озвучивать поразительные цифры по дефициту бюджета, все в студии мгновенно обратились в слух.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_015",
+      "lemma": "söz sırası",
+      "pos": "tamlama",
+      "uz": "so‘z navbati, gapirish gali",
+      "ru": "очередь выступления, право слова по очереди",
+      "exampleTr": "Dört kişilik panellerde konuşmacılar söz sırasına özen gösterdiğinde dinleyiciler fikir akışını çok daha rahat takip eder.",
+      "exampleUz": "To‘rt kishilik panellarda spikerlar so‘z navbatiga rioya qilganda tinglovchilar fikrlar oqimini ancha oson kuzatadi.",
+      "exampleRu": "Когда на дискуссиях с четырьмя участниками спикеры соблюдают очередь выступления, слушателям гораздо легче следить за ходом мысли.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_016",
+      "lemma": "söz hakkı",
+      "pos": "tamlama",
+      "uz": "so‘zga chiqish huquqi, fikr bildirish huquqi",
+      "ru": "право голоса / слова",
+      "exampleTr": "İsmi tartışmada anılan uzman, kendisine yönelik iddiaları yanıtlayabilmek için oturum yöneticisinden söz hakkı istedi.",
+      "exampleUz": "Bahsda nomi tilga olingan mutaxassis o‘ziga qaratilgan da’volarga javob berish uchun sessiya rahbaridan so‘z huquqi so‘radi.",
+      "exampleRu": "Эксперт, чьё имя упомянули в споре, попросил у ведущего право слова, чтобы ответить на прозвучавшие утверждения.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_017",
+      "lemma": "söz hakkı tanımak",
+      "pos": "deyim",
+      "uz": "so‘z navbatini bermoq, gapirishga ruxsat bermoq",
+      "ru": "предоставлять слово",
+      "exampleTr": "Başarılı bir moderatör, yayında yalnızca en yüksek sesle konuşanlara değil sessiz kalan konuklara da söz hakkı tanır.",
+      "exampleUz": "Tajribali moderator efirda faqat baland ovozda gapiradiganlarga emas, balki kamgap mehmonlarga ham so‘z navbatini beradi.",
+      "exampleRu": "Опытный модератор в эфире предоставляет слово не только самым громким участникам, но и более сдержанным гостям.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_018",
+      "lemma": "lafı ağzından almak",
+      "pos": "deyim",
+      "uz": "gapini og‘zidan ilib olmoq, aytmoqchi bo‘lganini aytib qo‘ymoq",
+      "ru": "сорвать с языка, перебить и договорить за собеседника",
+      "exampleTr": "Canlı yayında karşınızdakinin lafını ağzından almak yerine cümlesini tamamlamasını beklemek tartışma kültürünü güçlendirir.",
+      "exampleUz": "Jonli efirda suhbatdoshning gapini og‘zidan ilib olish o‘rniga jumlasini tugatishini kutish munozara madaniyatini mustahkamlaydi.",
+      "exampleRu": "В прямом эфире ожидание, пока собеседник закончит фразу, вместо того чтобы перебивать его, укрепляет культуру дискуссии.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_019",
+      "lemma": "sözünü tamamlamak",
+      "pos": "deyim",
+      "uz": "fikrini / nutqini oxirigacha yetkazib tugatmoq",
+      "ru": "завершить свою мысль / выступление",
+      "exampleTr": "İzin verirseniz sözümü tamamlayayım ve ardından sizin getirdiğiniz verileri birlikte karşılaştıralım.",
+      "exampleUz": "Ruxsat bersangiz, fikrimni oxirigacha yetkazib olay, so‘ng siz keltirgan ma’lumotlarni birgalikda solishtiramiz.",
+      "exampleRu": "Позвольте мне закончить свою мысль, а затем мы вместе сопоставим приведённые вами данные.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_020",
+      "lemma": "parantez açmak",
+      "pos": "deyim",
+      "uz": "qisqa izoh uchun chekinish qilmoq, qo‘shimcha qayd kiritmoq",
+      "ru": "сделать небольшое отступление, открыть скобки",
+      "exampleTr": "Eğitim bütçesine geçmeden önce küçük bir parantez açmak istiyorum; kırsal okulların ulaşım desteği ayrı bir fondan karşılanıyor.",
+      "exampleUz": "Ta’lim budjetiga o‘tishdan oldin kichik bir izoh uchun chekinish qilmoqchiman; qishloq maktablarining transport ko‘magi alohida jamg‘armadan qoplanadi.",
+      "exampleRu": "Прежде чем перейти к бюджету образования, хочу сделать небольшое отступление: транспортная поддержка сельских школ финансируется из отдельного фонда.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_021",
+      "lemma": "altını çizmek",
+      "pos": "deyim",
+      "uz": "alohida ta’kidlamoq, urg‘u bermoq",
+      "ru": "подчёркивать, особо отмечать",
+      "exampleTr": "Eğitim bilimci, öğretmen desteğinin hiçbir teknolojik araçla tamamen ikame edilemeyeceğinin özellikle altını çizdi.",
+      "exampleUz": "Pedagog olim o‘qituvchi ko‘magining o‘rnini birorta texnologik vosita to‘liq bosa olmasligini alohida ta’kidladi.",
+      "exampleRu": "Специалист по образованию особо подчеркнул, что поддержку учителя невозможно полностью заменить никаким технологическим инструментом.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_022",
+      "lemma": "dikkat çekici",
+      "pos": "sıfat",
+      "uz": "diqqatga sazovor, e’tiborni tortuvchi",
+      "ru": "примечательный, обращающий на себя внимание",
+      "exampleTr": "İkinci konuşmacının gençlerin okuma alışkanlıklarına dair paylaştığı saha gözlemi bütün salonda dikkat çekici bulundu.",
+      "exampleUz": "Ikkinchi spikerning yoshlar mutolaa odatlari haqida bo‘lishgan kuzatuvi butun zalda e’tiborga molik deb topildi.",
+      "exampleRu": "Полевое наблюдение второго спикера о читательских привычках молодёжи показалось примечательным всему залу.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_023",
+      "lemma": "vurgu yapmak",
+      "pos": "deyim",
+      "uz": "urg‘u bermoq, diqqatni qaratmoq",
+      "ru": "делать акцент, акцентировать внимание",
+      "exampleTr": "Hukukçu konuk, konuşması boyunca kişisel haklar ile kamu yararı arasındaki hassas dengeye defalarca vurgu yaptı.",
+      "exampleUz": "Huquqshunos mehmon nutqi davomida shaxsiy huquqlar bilan jamoat manfaati o‘rtasidagi nozik muvozanatga bir necha bor urg‘u berdi.",
+      "exampleRu": "Приглашённый юрист на протяжении всего выступления неоднократно делал акцент на тонком балансе между личными правами и общественным благом.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_024",
+      "lemma": "duraksamak",
+      "pos": "fiil",
+      "uz": "to‘xtab qolmoq, ikkilanib pauza qilmoq",
+      "ru": "запинаться, делать паузу в раздумье",
+      "exampleTr": "Bütçe kaynağı sorulunca konuşmacı birkaç saniye duraksadı ve ardından rakamları notlarından kontrol ederek yanıt verdi.",
+      "exampleUz": "Budjet manbasi so‘ralganda spiker bir necha soniya to‘xtab qoldi, so‘ng raqamlarni qaydlaridan tekshirib javob berdi.",
+      "exampleRu": "Когда спросили об источнике финансирования, спикер на несколько секунд запнулся, а затем сверился с заметками и дал ответ.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_025",
+      "lemma": "duraklama",
+      "pos": "isim",
+      "uz": "pauza, nutqdagi qisqa to‘xtalish",
+      "ru": "пауза, заминка",
+      "exampleTr": "Etkili bir konuşmada yerinde yapılan kısa bir duraklama, dinleyicinin kritik bir cümleyi zihninde sindirmesine olanak tanır.",
+      "exampleUz": "Ta’sirli nutqda o‘rinli qilingan qisqa pauza tinglovchiga muhim jumlani ongida hazm qilish imkonini beradi.",
+      "exampleRu": "Уместная короткая пауза в выразительной речи позволяет слушателю осмыслить ключевую фразу.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_026",
+      "lemma": "akıcılık",
+      "pos": "isim",
+      "uz": "ravonlik, nutqning silliq oqishi",
+      "ru": "беглость, плавность речи",
+      "exampleTr": "Dört spikerli bir podcast kaydında ses geçişlerinin düzenli olması, dinleme deneyiminin akıcılığını doğrudan artırır.",
+      "exampleUz": "To‘rt spikerli podkast yozuvida ovoz almashinuvlarining tartibli bo‘lishi tinglash jarayonining ravonligini bevosita oshiradi.",
+      "exampleRu": "Чёткое переключение голосов в подкасте с четырьмя спикерами напрямую повышает плавность восприятия на слух.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_027",
+      "lemma": "ağız birliği",
+      "pos": "tamlama",
+      "uz": "yakdillik, bir og‘izdan kelishilgan pozitsiya",
+      "ru": "единодушие, согласованность мнений",
+      "exampleTr": "Farklı alanlardan gelen üç uzman, yerel kütüphanelerin desteklenmesi konusunda tam bir ağız birliği içindeydi.",
+      "exampleUz": "Turli sohalardan kelgan uch mutaxassis mahalliy kutubxonalarni qo‘llab-quvvatlash masalasida to‘liq yakdil edi.",
+      "exampleRu": "Три эксперта из разных областей проявили полное единодушие в вопросе поддержки местных библиотек.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_028",
+      "lemma": "fikir ayrılığı",
+      "pos": "tamlama",
+      "uz": "fikrlar tafovuti, qarashlardagi kelishmovchilik",
+      "ru": "разногласие, расхождение во мнениях",
+      "exampleTr": "Panelin ikinci yarısında vergi teşviklerinin kapsamı konusunda iki ekonomist arasında belirgin bir fikir ayrılığı doğdu.",
+      "exampleUz": "Panelning ikkinchi yarmida soliq imtiyozlari qamrovi borasida ikki iqtisodchi o‘rtasida sezilarli fikr tafovuti yuzaga keldi.",
+      "exampleRu": "Во второй половине панели между двумя экономистами возникло заметное расхождение во мнениях относительно охвата налоговых льгот.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_029",
+      "lemma": "görüş alışverişi",
+      "pos": "tamlama",
+      "uz": "fikr almashinuvi",
+      "ru": "обмен мнениями",
+      "exampleTr": "Programın amacı kazanan bir taraf seçmek değil dinleyicilere zengin bir görüş alışverişi sunmaktır.",
+      "exampleUz": "Dasturning maqsadi g‘olib tomonni aniqlash emas, balki tinglovchilarga boy fikr almashinuvini taqdim etishdir.",
+      "exampleRu": "Цель передачи состоит не в том, чтобы определить победителя, а в том, чтобы предложить слушателям содержательный обмен мнениями.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_030",
+      "lemma": "fikir teatisinde bulunmak",
+      "pos": "deyim",
+      "uz": "fikr almashmoq, o‘zaro maslahatlashmoq",
+      "ru": "обмениваться мнениями, совещаться",
+      "exampleTr": "Konuklar yayın öncesinde kısa bir süre fikir teatisinde bulunarak tartışmanın ana başlıklarını netleştirdi.",
+      "exampleUz": "Mehmonlar efirdan oldin qisqa muddat fikr almashib, munozaraning asosiy yo‘nalishlarini aniqlashtirib oldi.",
+      "exampleRu": "Перед эфиром гости недолго обменялись мнениями и уточнили главные темы предстоящего обсуждения.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_031",
+      "lemma": "kutuplaşma",
+      "pos": "isim",
+      "uz": "qutblashuv, keskin ikki lagerga bo‘linish",
+      "ru": "поляризация",
+      "exampleTr": "Aşırı genellemelerden kaçınan dengeli tartışma programları, toplumdaki gereksiz kutuplaşmayı azaltmaya katkı sunar.",
+      "exampleUz": "Haddan tashqari umumlashtirishlardan xoli muvozanatli bahs dasturlari jamiyatdagi ortiqcha qutblashuvni kamaytirishga hissa qo‘shadi.",
+      "exampleRu": "Сбалансированные дискуссионные программы без крайних обобщений способствуют снижению излишней поляризации в обществе.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_032",
+      "lemma": "hararetli",
+      "pos": "sıfat",
+      "uz": "qizg‘in, jo‘shqin, shiddatli (bahs)",
+      "ru": "горячий, бурный, оживлённый (спор)",
+      "exampleTr": "Kent merkezindeki tarihî binanın nasıl değerlendirileceği sorusu panelde son derece hararetli bir tartışma başlattı.",
+      "exampleUz": "Shahar markazidagi tarixiy binodan qanday foydalanish masalasi panelda nihoyatda qizg‘in bahsni boshlab berdi.",
+      "exampleRu": "Вопрос о том, как использовать историческое здание в центре города, вызвал на панели крайне бурный спор.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_033",
+      "lemma": "yapıcı eleştiri",
+      "pos": "tamlama",
+      "uz": "konstruktiv tanqid, yechimga yo‘naltirilgan tanqid",
+      "ru": "конструктивная критика",
+      "exampleTr": "Konuşmacı, projedeki eksikleri sıralarken çözüm yollarını da önererek son derece yapıcı eleştiri örnekleri sergiledi.",
+      "exampleUz": "Ma’ruzachi loyihadagi kamchiliklarni sanash barobarida yechim yo‘llarini ham taklif etib, juda konstruktiv tanqid namunasini ko‘rsatdi.",
+      "exampleRu": "Перечисляя недостатки проекта, спикер одновременно предложил пути решения, показав образец конструктивной критики.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_034",
+      "lemma": "kırıcı",
+      "pos": "sıfat",
+      "uz": "dilni og‘rituvchi, qo‘pol, ranjituvchi",
+      "ru": "обидный, резкий, ранящий",
+      "exampleTr": "Fikirleri sert biçimde eleştirmek mümkündür ancak kişisel düzeyde kırıcı ifadeler kullanmak tartışmanın kalitesini düşürür.",
+      "exampleUz": "G‘oyalarni keskin tanqid qilish mumkin, biroq shaxsiyatga teguvchi qo‘pol iboralar ishlatish bahs sifatini tushiradi.",
+      "exampleRu": "Идеи можно критиковать жёстко, однако переход на обидные личные высказывания снижает уровень дискуссии.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_035",
+      "lemma": "itidalli",
+      "pos": "sıfat",
+      "uz": "vazmin, bosiq, mo‘tadil",
+      "ru": "сдержанный, рассудительный, умеренный",
+      "exampleTr": "Stüdyodaki gergin havaya karşın sosyoloji profesörü itidalli yaklaşımıyla herkesi ortak zeminde buluşturmayı başardı.",
+      "exampleUz": "Studiyadagi tarang muhitga qaramay, sotsiologiya professori vazmin yondashuvi bilan barchani umumiy maydonda birlashtira oldi.",
+      "exampleRu": "Несмотря на напряжённую атмосферу в студии, профессор социологии своим сдержанным подходом сумел привести всех к общему знаменателю.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_036",
+      "lemma": "sakinleştirmek",
+      "pos": "fiil",
+      "uz": "tinchlantirmoq, vaziyatni yumshatmoq",
+      "ru": "успокаивать, разряжать обстановку",
+      "exampleTr": "Sunucu kısa bir ara vererek ortamı sakinleştirdi ve ikinci bölümde konuşmacılardan somut önerilere odaklanmalarını istedi.",
+      "exampleUz": "Boshlovchi qisqa tanaffus e’lon qilib muhitni yumshatdi va ikkinchi qismda spikerlardan aniq takliflarga e’tibor qaratishni so‘radi.",
+      "exampleRu": "Ведущий объявил короткий перерыв, чтобы разрядить обстановку, и во второй части попросил спикеров сосредоточиться на конкретных предложениях.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_037",
+      "lemma": "gerilim",
+      "pos": "isim",
+      "uz": "taranglik, keskinlik",
+      "ru": "напряжение, напряжённость",
+      "exampleTr": "İki tarafın geçmiş kararları gündeme getirmesiyle yükselen gerilim, ortak hedeflerin hatırlatılmasıyla hızla dağıldı.",
+      "exampleUz": "Ikki tomon avvalgi qarorlarni esga olishi bilan kuchaygan taranglik umumiy maqsadlar yodga solingach tezda tarqaldi.",
+      "exampleRu": "Напряжение, возросшее после упоминания прежних решений, быстро спало, как только стороны напомнили об общих целях.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_038",
+      "lemma": "soru-cevap bölümü",
+      "pos": "tamlama",
+      "uz": "savol-javob qismi",
+      "ru": "секция вопросов и ответов",
+      "exampleTr": "Panelin son yirmi dakikasında ayrılan soru-cevap bölümü, izleyicilerin doğrudan konuklarla etkileşime geçmesini sağladı.",
+      "exampleUz": "Panelning oxirgi yigirma daqiqasiga ajratilgan savol-javob qismi tomoshabinlarga mehmonlar bilan bevosita muloqot qilish imkonini berdi.",
+      "exampleRu": "Секция вопросов и ответов, отведённая на последние двадцать минут панели, позволила зрителям напрямую пообщаться с гостями.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_039",
+      "lemma": "süre kısıtı",
+      "pos": "tamlama",
+      "uz": "vaqt cheklovi, reglament chegarasi",
+      "ru": "ограничение по времени, жёсткий регламент",
+      "exampleTr": "Süre kısıtı nedeniyle dördüncü konuşmacı tarihsel arka planı özetleyip doğrudan güncel saha bulgularına geçti.",
+      "exampleUz": "Vaqt cheklovi sababli to‘rtinchi ma’ruzachi tarixiy kirish qismini qisqartirib, to‘g‘ridan-to‘g‘ri dolzarb tadqiqot natijalariga o‘tdi.",
+      "exampleRu": "Из-за ограничения по времени четвёртый выступающий кратко изложил исторический контекст и сразу перешёл к актуальным полевым результатам.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_040",
+      "lemma": "konuyu dağıtmak",
+      "pos": "deyim",
+      "uz": "mavzudan chalg‘itmoq, gapni boshqa yoqqa burib yubormoq",
+      "ru": "уводить разговор в сторону, распыляться",
+      "exampleTr": "Tartışmada ilgisiz ayrıntılara girerek konuyu dağıtmak yerine ana soruya bağlı kalmamız dinleyiciler için çok daha yararlı olur.",
+      "exampleUz": "Bahsda aloqasiz tafsilotlarga berilib mavzudan chalg‘itish o‘rniga asosiy savol atrofida qolishimiz tinglovchilar uchun ancha foydali bo‘ladi.",
+      "exampleRu": "Вместо того чтобы уводить беседу в сторону посторонними деталями, гораздо полезнее для слушателей придерживаться главного вопроса.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_041",
+      "lemma": "ekleme yapmak",
+      "pos": "deyim",
+      "uz": "qo‘shimcha kiritmoq, to‘ldirish aytmoq",
+      "ru": "делать дополнение, дополнять",
+      "exampleTr": "Üçüncü konuk, bir önceki konuşmacının değerlendirmesine katıldığını belirterek yerel uygulamalara ilişkin kısa bir ekleme yaptı.",
+      "exampleUz": "Uchinchi mehmon avvalgi spikerning bahosiga qo‘shilishini aytib, mahalliy amaliyotga doir qisqa qo‘shimcha kiritdi.",
+      "exampleRu": "Третий гость согласился с оценкой предыдущего выступающего и сделал краткое дополнение о местной практике.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_042",
+      "lemma": "düzeltme yapmak",
+      "pos": "deyim",
+      "uz": "tuzatish kiritmoq, aniqlik kiritmoq",
+      "ru": "вносить поправку / уточнение",
+      "exampleTr": "Yayın bitmeden önce moderatör, biraz önce telaffuz edilen istatistik yılı hakkında hızlı bir düzeltme yaptı.",
+      "exampleUz": "Efir tugashidan oldin moderator biroz avval tilga olingan statistika yili bo‘yicha tezkor tuzatish kiritdi.",
+      "exampleRu": "Перед завершением эфира модератор внёс быструю поправку относительно названного ранее года статистических данных.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_043",
+      "lemma": "anlık",
+      "pos": "sıfat",
+      "uz": "oniy, jonli, shu lahzadagi",
+      "ru": "мгновенный, в реальном времени",
+      "exampleTr": "Canlı podcast yayınında dinleyicilerden gelen anlık yorumlar moderatörün önündeki ekrana kesintisiz yansıyordu.",
+      "exampleUz": "Jonli podkast efirida tinglovchilardan kelayotgan lahzalik izohlar moderator oldidagi ekranda uzluksiz aks etib turardi.",
+      "exampleRu": "Во время прямого эфира подкаста мгновенные комментарии слушателей непрерывно отображались на экране перед модератором.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_044",
+      "lemma": "eş zamanlı",
+      "pos": "sıfat",
+      "uz": "bir vaqtning o‘zida, sinxron",
+      "ru": "одновременный, синхронный",
+      "exampleTr": "İki konuşmacının eş zamanlı konuşması ses kaydında anlaşılırlığı azalttığı için moderatör araya girerek sırayı düzenledi.",
+      "exampleUz": "Ikki spikerning bir vaqtning o‘zida gapirishi audio yozuvning tushunarliligini pasaytirgani uchun moderator aralashib navbatni tartibga soldi.",
+      "exampleRu": "Поскольку одновременная речь двух спикеров ухудшала разборчивость записи, модератор вмешался и упорядочил очерёдность.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_045",
+      "lemma": "ses düzeyi",
+      "pos": "tamlama",
+      "uz": "ovoz balandligi darajasi",
+      "ru": "уровень громкости / звука",
+      "exampleTr": "Stüdyo teknisyeni, mikrofonlar arasındaki ses düzeyini eşitleyerek bütün konuşmacıların aynı netlikte duyulmasını sağladı.",
+      "exampleUz": "Studiya texnigi mikrofonlar orasidagi ovoz darajasini tenglashtirib, barcha spikerlarning bir xil tiniqlikda eshitilishini ta’minladi.",
+      "exampleRu": "Звукоинженер студии выровнял уровень громкости всех микрофонов, чтобы каждого спикера было слышно одинаково чётко.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_046",
+      "lemma": "jenerik",
+      "pos": "isim",
+      "uz": "kirish musiqasi / lavhasi (dastur/podkast zastavkasi)",
+      "ru": "заставка, музыкальная отбивка",
+      "exampleTr": "Haftalık bilim podcastinin on saniyelik jeneriği çalmaya başlar başlamaz dinleyiciler programın başladığını hemen tanıyor.",
+      "exampleUz": "Haftalik ilmiy podkastning o‘n soniyalik kirish musiqasi yangrashi bilanoq tinglovchilar dastur boshlanganini darhol taniydi.",
+      "exampleRu": "Как только начинает звучать десятисекундная заставка еженедельного научного подкаста, слушатели сразу узнают начало выпуска.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_047",
+      "lemma": "konuşmacı",
+      "pos": "isim",
+      "uz": "ma’ruzachi, spiker, notiq",
+      "ru": "выступающий, спикер, оратор",
+      "exampleTr": "Dinleme sınavında konuşmacının yalnızca ne söylediğini değil hangi tutumla konuştuğunu da sezmek gerekir.",
+      "exampleUz": "Tinglab tushunish imtihonida spikerning nafaqat nima deganini, balki qanday munosabat bilan gapirganini ham sezish lozim.",
+      "exampleRu": "На экзамене по аудированию важно улавливать не только то, что сказал выступающий, но и его отношение к предмету речи.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_17_048",
+      "lemma": "dinleyici kitlesi",
+      "pos": "tamlama",
+      "uz": "tinglovchilar auditoriyasi",
+      "ru": "аудитория слушателей",
+      "exampleTr": "Sade ve anlaşılır bir dille hazırlanan kültür sohbetleri kısa sürede hem Türkiye'de hem yurt dışında geniş bir dinleyici kitlesi kazandı.",
+      "exampleUz": "Sodda va tushunarli tilda tayyorlangan madaniy suhbatlar qisqa vaqt ichida ham Turkiyada, ham xorijda keng tinglovchilar auditoriyasiga ega bo‘ldi.",
+      "exampleRu": "Культурные беседы, подготовленные живым и понятным языком, быстро обрели широкую аудиторию слушателей как в Турции, так и за рубежом.",
+      "topic": "3–4 spikerli panel munozarasi va podkast bahslarini tinglash",
+      "cefrLevel": "B2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_b2_17_1",
+      "front": "Açık oturum",
+      "ipa": "[a-ÇIK o-tu-rum]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Ochiq munozara, efir yoki jamoatchilik bahsi",
+      "backRu": "Открытая дискуссия, открытые дебаты",
+      "example": "Üniversite radyosundaki açık oturumda dört akademisyen kent içi ulaşımı tartıştı.",
+      "exampleUz": "Universitet radiosidagi ochiq munozarada to‘rt olim shahar ichidagi transportni muhokama qildi.",
+      "exampleRu": "В открытой дискуссии на университетском радио четыре учёных обсудили городской транспорт."
+    },
+    {
+      "id": "fc_tr_b2_17_2",
+      "front": "Döküm",
+      "ipa": "[dö-KÜM]",
+      "partOfSpeech": "isim",
+      "backUz": "Stenogramma, audio yozuvning yozma matni («to‘kilish» emas!)",
+      "backRu": "Расшифровка, стенограмма аудиозаписи",
+      "example": "Yayının ardından bütün panel kayıtlarının yazılı dökümü internet sitesinde paylaşıldı.",
+      "exampleUz": "Efirdan so‘ng barcha panel yozuvlarining yozma stenogrammasi saytda ulashildi.",
+      "exampleRu": "После эфира письменная расшифровка всех панельных записей была опубликована на сайте."
+    },
+    {
+      "id": "fc_tr_b2_17_3",
+      "front": "Kulak kesilmek",
+      "ipa": "[ku-LAK ke-sil-mek]",
+      "partOfSpeech": "deyim",
+      "backUz": "Butun diqqatini jamlab, berilib tinglamoq",
+      "backRu": "Обратиться в слух, слушать с предельным вниманием",
+      "example": "Ekonomist çarpıcı pilot verilerini açıklayınca bütün salon bir anda kulak kesildi.",
+      "exampleUz": "Iqtisodchi ta’sirli sinov ma’lumotlarini aytgach, butun zal bir zumda berilib tinglay boshladi.",
+      "exampleRu": "Когда экономист озвучил поразительные пилотные данные, весь зал мгновенно обратился в слух."
+    },
+    {
+      "id": "fc_tr_b2_17_4",
+      "front": "Söz hakkı tanımak",
+      "ipa": "[SÖZ hak-kı ta-nı-mak]",
+      "partOfSpeech": "deyim",
+      "backUz": "So‘z navbatini bermoq, gapirishga ruxsat bermoq (-e bilan!)",
+      "backRu": "Предоставлять слово (с дательным падежом -e)",
+      "example": "Moderatör, yalnızca yüksek sesle konuşanlara değil bütün konuklara eşit söz hakkı tanıdı.",
+      "exampleUz": "Moderator faqat baland ovozda gapiradiganlarga emas, barcha mehmonlarga teng so‘z navbati berdi.",
+      "exampleRu": "Модератор предоставил равное слово всем гостям, а не только самым громким."
+    },
+    {
+      "id": "fc_tr_b2_17_5",
+      "front": "Lafı ağzından almak",
+      "ipa": "[la-FI a:-zın-dan al-mak]",
+      "partOfSpeech": "deyim",
+      "backUz": "Gapini og‘zidan ilib olmoq, bo‘lib o‘rniga aytib qo‘ymoq",
+      "backRu": "Перебить и сорвать с языка, договорить за собеседника",
+      "example": "Canlı panelde karşınızdakinin lafını ağzından almak yerine sözünü tamamlamasını bekleyin.",
+      "exampleUz": "Jonli panelda suhbatdoshning gapini og‘zidan ilib olish o‘rniga so‘zini tugatishini kuting.",
+      "exampleRu": "На живой панели вместо того чтобы перебивать собеседника, дождитесь, пока он закончит фразу."
+    },
+    {
+      "id": "fc_tr_b2_17_6",
+      "front": "Parantez açmak",
+      "ipa": "[pa-ran-TEZ aç-mak]",
+      "partOfSpeech": "deyim",
+      "backUz": "Qisqa izoh uchun chekinish qilmoq, qo‘shimcha qayd kiritmoq",
+      "backRu": "Сделать небольшое отступление, открыть скобки",
+      "example": "Konuk konuşmacı kısa bir parantez açarak pilot projenin gönüllülük esasına dayandığını hatırlattı.",
+      "exampleUz": "Mehmon spiker qisqa chekinish qilib, sinov loyihasi ixtiyoriylik asosida qurilganini eslatdi.",
+      "exampleRu": "Приглашённый спикер сделал краткое отступление и напомнил, что пилотный проект основан на добровольности."
+    },
+    {
+      "id": "fc_tr_b2_17_7",
+      "front": "Ağız birliği",
+      "ipa": "[a-IZ bir-li-yi]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Yakdillik, bir og‘izdan kelishilgan umumiy pozitsiya",
+      "backRu": "Единодушие, согласованность мнений",
+      "example": "Farklı alanlardan gelen üç panelist, kademeli geçiş konusunda tam bir ağız birliği sağladı.",
+      "exampleUz": "Turli sohalardan kelgan uch panelist bosqichma-bosqich o‘tish borasida to‘liq yakdillikka keldi.",
+      "exampleRu": "Три панелиста из разных сфер достигли полного единодушия по поэтапному переходу."
+    },
+    {
+      "id": "fc_tr_b2_17_8",
+      "front": "İtidalli",
+      "ipa": "[i:-ti-dal-Lİ]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Vazmin, bosiq, mo‘tadil (bahs uslubi)",
+      "backRu": "Сдержанный, рассудительный, умеренный",
+      "example": "Gerilim yükseldiğinde profesörün itidalli yaklaşımı stüdyodaki havayı hemen yumuşattı.",
+      "exampleUz": "Taranglik ko‘tarilganda professorning vazmin yondashuvi studiyadagi muhitni darhol yumshatdi.",
+      "exampleRu": "Когда напряжение возросло, сдержанный подход профессора сразу смягчил атмосферу в студии."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_b2_17_m1",
+      "skillDomain": "listening",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Panelist A: Hayır, sizin az önce başladığınız rakamlar tamamen yanlı; aslında siz küçük işletmeleri göz ardı etmek istiyorsunuz...",
+        "Panelist B: Bir saniye, yine sözümü kesip lafı ağzımdan alıyorsunuz, bırakın cümlemi bitireyim!",
+        "Moderatör: ___"
+      ],
+      "difficulty": "medium",
+      "text": "Jonli efirda ikki spiker bir vaqtda gapirib taranglik ko‘tarilganda moderatorning eng vazmin (`itidalli`) va professional aralashuvi qaysi?",
+      "textRu": "Какое вмешательство модератора наиболее сдержанно и профессионально, когда двое спикеров перебивают друг друга в прямом эфире?",
+      "options": [
+        "Değerli konuklar, eş zamanlı konuştuğumuzda ses bandında akıcılık kayboluyor; lütfen ortamı sakinleştirelim. Süre kısıtımız gereği önce Panelist B sözünü tamamlasın, hemen ardından size söz hakkı tanıyacağım.",
+        "Harika, ne kadar hararetli ve kırıcı tartışırsanız dinleyici kitlesi o kadar çok kulak kesilir; devam edin!",
+        "İkiniz de konuyu dağıttınız, o yüzden soru-cevap bölümünü iptal edip yayının jeneriğini çalıyorum.",
+        "Kimse düzeltme yapmasın, zaten yayının dökümünü deşifre ettirmeyeceğiz."
+      ],
+      "correctIndex": 0,
+      "explanation": "Professional moderator bir vaqtda gapirish (`eş zamanlı`) ravonlikni (`akıcılık`) buzishini eslatib muhitni yumshatadi (`sakinleştirelim`), birinchi spikerga fikrini tugatish (`sözünü tamamlamak`) va ikkinchisiga navbat (`söz hakkı tanımak`) kafolatini beradi.",
+      "explanationRu": "Профессиональный модератор напоминает о потере чёткости при одновременной речи, разряжает обстановку и чётко распределяет очередь выступления.",
+      "explanations": [
+        "To‘g‘ri! Vazmin boshqaruv, texnik ravonlik, reglament va teng so‘z huquqi mukammal uyg‘unlashgan.",
+        "Qo‘pol (`kırıcı`) bahsni avj oldirish moderatorlik etikasiga zid.",
+        "Muhitni yumshatish o‘rniga dasturni keskin to‘xtatish professional yechim emas.",
+        "Tuzatishlarni taqiqlash va stenogrammani rad etish mazmunga zid."
+      ]
+    },
+    {
+      "id": "q_tr_b2_17_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "medium",
+      "text": "Panel va podkast tinglash atamalarini ularning aniq o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте термины панельных дискуссий и подкастов с их точными значениями:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "döküm",
+          "right": "audio yozuvning to‘liq yozma stenogrammasi"
+        },
+        {
+          "id": "p2",
+          "left": "kulak kesilmek",
+          "right": "butun diqqatini jamlab, nihoyatda sinchkov tinglamoq"
+        },
+        {
+          "id": "p3",
+          "left": "parantez açmak",
+          "right": "asosiy nutq ichida qisqa izoh uchun chekinish qilmoq"
+        },
+        {
+          "id": "p4",
+          "left": "ağız birliği",
+          "right": "spikerlarning muayyan masalada to‘liq yakdilligi"
+        }
+      ],
+      "explanation": "döküm = stenogramma, kulak kesilmek = butun diqqati bilan tinglamoq, parantez açmak = qisqa izoh uchun chekinish qilmoq, ağız birliği = yakdillik.",
+      "explanationRu": "döküm — стенограмма, kulak kesilmek — обратиться в слух, parantez açmak — сделать отступление, ağız birliği — единодушие."
+    },
+    {
+      "id": "q_tr_b2_17_m3",
+      "skillDomain": "listening",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Podkast parchasi: «Zeynep: Projeye destek veriyorum ama küçük bir parantez açayım; bütçe kalemleri netleşmeden başlamak riskli. — Ali: Az önce 2024 dedim, pardon, burada hemen bir düzeltme yapayım; o rapor 2026 yılına ait.» Bu ikki spikerning nutqiy harakati qaysi variantda aniq tasvirlangan?",
+      "textRu": "Фрагмент подкаста: «Zeynep: Projeye destek veriyorum ama küçük bir parantez açayım; bütçe kalemleri netleşmeden başlamak riskli. — Ali: Az önce 2024 dedim, pardon, burada hemen bir düzeltme yapayım; o rapor 2026 yılına ait.» Как точно охарактеризовать речевые действия обоих спикеров?",
+      "options": [
+        "Zeynep loyihani butunlay rad etdi, Ali esa mavzudan chalg‘itdi (`konuyu dağıttı`)",
+        "Zeynep loyihani qo‘llab-quvvatlagan holda muhim shart-izoh (`parantez / çekince`) kiritdi; Ali esa avval aytgan sanasiga tezkor aniqlik (`düzeltme`) kiritdi",
+        "Ikkala spiker ham bir-biriga qo‘pol (`kırıcı`) munosabatda bo‘lib qutblashuv yaratdi",
+        "Zeynep savol-javob qismini yopdi, Ali esa 2024-yilgi hisobotni maqtadi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Zeynep «destek veriyorum ama küçük bir parantez açayım» bilan shartli ehtiyotkorona izoh kiritadi; Ali esa «pardon, burada hemen bir düzeltme yapayım» orqali 2024 yilni 2026 yilga tuzatadi.",
+      "explanationRu": "Зейнеп поддерживает проект, но вносит важную оговорку через «parantez açayım», а Али оперативно исправляет ошибочно названный год (с 2024 на 2026) через «düzeltme yapayım».",
+      "explanations": [
+        "Zeynep rad etmagan («destek veriyorum»), Ali esa mavzudan chalg‘imagan — faqat yilni to‘g‘rilagan.",
+        "To‘g‘ri! Har ikki spikerning pragmatik vazifasi (shartli izoh + raqamli tuzatish) aniq aniqlangan.",
+        "Parchada hech qanday qo‘pollik yoki qutblashuv yo‘q.",
+        "Zeynep moderator emas va Ali 2024 emas, 2026 yilni to‘g‘ri sana sifatida ko‘rsatmoqda."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_b2_17_reinf",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Mehmon spikerlar vaqt cheklovi sababli asosiy nuqtalarga urg‘u berdi; savol-javob qismidan so‘ng esa podkastning yozma stenogrammasi ulashildi» gapining eng aniq turkcha ifodasi qaysi?",
+    "textRu": "Закрепление: выберите наиболее точный турецкий вариант фразы «Из-за ограничения по времени приглашённые спикеры сделали акцент на главных пунктах, а после секции вопросов и ответов была опубликована письменная стенограмма подкаста»:",
+    "options": [
+      "Konuk konuşmacılar süre kısıtı nedeniyle temel noktalara vurgu yaptı; soru-cevap bölümünden sonra ise podcastin yazılı dökümü paylaşıldı.",
+      "Konuk otelleri süre kısıtından dolayı konuyu dağıttı; jenerikten sonra ise ses bandı yere döküldü.",
+      "Panelistler kırıcı üslupla fikir ayrılığı yaşadı; dolayısıyla soru-cevap bölümü iptal edilip döküm silindi.",
+      "Moderatör konukları söz hakkı tanıdı ve eş zamanlı kutuplaşma nedeniyle kimse kulak kesilmedi."
+    ],
+    "correctIndex": 0,
+    "explanation": "«Konuk konuşmacılar» (mehmon spikerlar), «süre kısıtı nedeniyle» (vaqt cheklovi sababli), «temel noktalara vurgu yaptı» (asosiy nuqtalarga urg‘u berdi), «soru-cevap bölümünden sonra» va «yazılı dökümü paylaşıldı» (yozma stenogrammasi ulashildi) 100% aniq.",
+    "explanationRu": "Все ключевые термины («konuk konuşmacılar», «süre kısıtı», «vurgu yaptı», «soru-cevap bölümü», «yazılı dökümü») переданы точно.",
+    "explanations": [
+      "To‘g‘ri! Barcha podkast va panel atamalari hamda soxta do‘stlar (`konuk`, `döküm`) 100% aniq qo‘llangan.",
+      "«Konuk otelleri» va «yere döküldü» yalancı eş değer xatosi.",
+      "Berilgan gapda janjal yoki stenogrammani o‘chirish haqida so‘z yo‘q.",
+      "«konukları söz hakkı tanıdı» xato kelishik (`konuklara`) va mazmun ham mos emas."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "döküm",
+      "turkishMeaningUz": "audio yozuvning yozma stenogrammasi (transkript); batafsil ro‘yxat",
+      "turkishMeaningRu": "письменная расшифровка (стенограмма) аудио; подробная выписка",
+      "uzbekLookalike": "to‘kilish / to‘kim",
+      "uzbekMeaning": "suyuqlik yoki donning yerga to‘kilishi (TR: dökülme)",
+      "exampleTr": "Seminerin ses bandı deşifre edilerek tam metin dökümü katılımcılarla paylaşıldı."
+    },
+    {
+      "turkish": "konuk",
+      "turkishMeaningUz": "mehmon, studiya yoki panelga taklif etilgan ekspert-spiker",
+      "turkishMeaningRu": "гость, приглашённый участник передачи или панели",
+      "uzbekLookalike": "qo‘noq",
+      "uzbekMeaning": "tunab qolinadigan joy, qo‘nalg‘a (TR: konaklama yeri)",
+      "exampleTr": "Bu haftaki açık oturumda üç farklı üniversiteden konuk konuşmacı ağırlıyoruz."
+    },
+    {
+      "turkish": "kırıcı",
+      "turkishMeaningUz": "dilni og‘rituvchi, ranjituvchi, qo‘pol (munozara uslubi)",
+      "turkishMeaningRu": "обидный, резкий, ранящий (тон или высказывание)",
+      "uzbekLookalike": "sindiruvchi (faqat jismoniy ma’noda qabul qilish)",
+      "uzbekMeaning": "faqat jismoniy sindirish ma’nosida tushunish (nutqda esa «ko‘ngil og‘rituvchi»)",
+      "exampleTr": "Fikir ayrılıklarını kırıcı olmadan, yapıcı eleştiri sınırları içinde tartışmalıyız."
+    }
+  ],
+  "coversAuditGaps": [
+    "Multi-speaker (3-4 speakers) panel discussion, symposium, and podcast debate listening comprehension (panel, panelist, moderatör, açık oturum, yuvarlak masa, sempozyum, bölüm özeti, soru-cevap bölümü)",
+    "Live turn-taking, stance tracking, interruption management, and self-correction cues in rapid audio (söz sırası, söz hakkı tanımak, lafı ağzından almak, sözünü tamamlamak, parantez açmak, altını çizmek, vurgu yapmak, duraksamak, ekleme yapmak, düzeltme yapmak)",
+    "Debate register, pragmatic tone shifts, and podcast production lexicon (ağız birliği, fikir ayrılığı, hararetli, itidalli, yapıcı eleştiri, kırıcı, gerilim, sakinleştirmek, kutuplaşma, ses bandı, döküm, deşifre etmek, eş zamanlı, jenerik)"
+  ],
+  "culturalNoteUz": "Turkiyada universitet simpoziumlari, «açık oturum» teledasturlari va ilmiy-madaniy podkastlar nihoyatda jonli va ko‘p ovozli kechadi: ishtirokchilar bir-biriga hurmat bilan «Hocam», «Bey/Hanım» deb murojaat qilsa-da, bahs juda qizg‘in («hararetli») tus olishi mumkin. Bunday efirlarda «İzin verirseniz sözümü tamamlayayım» va «Küçük bir parantez açayım» iboralari bahs madaniyatini saqlab qolishning eng keng tarqalgan kalitlaridir.",
+  "culturalNoteRu": "В Турции университетские симпозиумы, теледебаты («açık oturum») и подкасты проходят живо и многоголосо: даже обращаясь друг к другу уважительно («Hocam», «Bey/Hanım»), участники нередко вступают в бурные («hararetli») споры. В такой среде фразы «İzin verirseniz sözümü tamamlayayım» и «Küçük bir parantez açayım» служат главными инструментами сохранения культуры дискуссии.",
+  "reviewStatus": "published"
+}

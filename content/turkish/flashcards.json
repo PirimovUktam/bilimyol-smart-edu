@@ -18352,6 +18352,1990 @@
     }
   },
   {
+    "lessonId": "lesson_tr_b2_15",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_15_1",
+      "front": "-dığı takdirde",
+      "backUz": "... qilgan taqdirda, agar ... bo‘lsa (rasmiy shart)",
+      "backRu": "в случае если..., при условии что...",
+      "ipa": "[-dı-I tak-dir-DE]",
+      "partOfSpeech": "ifade",
+      "cefrLevel": "B2",
+      "example": "Belgeler zamanında teslim edildiği takdirde başvuru aynı hafta değerlendirilir.",
+      "exampleUz": "Hujjatlar o‘z vaqtida topshirilgan taqdirda ariza o‘sha haftaning o‘zida ko‘rib chiqiladi.",
+      "exampleRu": "В случае если документы будут сданы вовремя, заявку рассмотрят на той же неделе.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_15_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_legal_office.png",
+      "alt": "Huquqiy maslahat idorasida to‘rt nafar yurist va moliyaviy tahlilchining xalqaro ta’minot shartnomasi bandlarini muhokama qilayotgan sahnasi.",
+      "altRu": "Четверо юристов и финансовых аналитиков в юридическом офисе обсуждают условия международного договора поставки.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_15",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_15_2",
+      "front": "-ması hâlinde",
+      "backUz": "... bo‘lgan holda, ... taqdirda (-ma/-mama bilan!)",
+      "backRu": "в случае (совершения/несовершения действия)",
+      "ipa": "[-ma-SI ha:-lin-DE]",
+      "partOfSpeech": "ifade",
+      "cefrLevel": "B2",
+      "example": "Sözleşme koşullarının ihlal edilmesi hâlinde yazılı ihtar gönderilir.",
+      "exampleUz": "Shartnoma shartlari buzilgan holda yozma ogohlantirish yuboriladi.",
+      "exampleRu": "В случае нарушения условий договора направляется письменное предупреждение.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_15_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_legal_office.png",
+      "alt": "Huquqiy maslahat idorasida to‘rt nafar yurist va moliyaviy tahlilchining xalqaro ta’minot shartnomasi bandlarini muhokama qilayotgan sahnasi.",
+      "altRu": "Четверо юристов и финансовых аналитиков в юридическом офисе обсуждают условия международного договора поставки.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_15",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_15_3",
+      "front": "-ması kaydıyla",
+      "backUz": "... qayd etilishi / bajarilishi sharti bilan",
+      "backRu": "при условии что..., с оговоркой что...",
+      "ipa": "[-ma-SI kay-DIY-la]",
+      "partOfSpeech": "ifade",
+      "cefrLevel": "B2",
+      "example": "Gizlilik sözleşmesinin imzalanması kaydıyla dış denetçiler mali kayıtlara erişebilir.",
+      "exampleUz": "Maxfiylik bitimi imzolanishi sharti bilan tashqi auditorlar moliyaviy qaydlarga kira oladi.",
+      "exampleRu": "Внешние аудиторы могут получить доступ к финансовым записям при условии подписания соглашения о конфиденциальности.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_15_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_legal_office.png",
+      "alt": "Huquqiy maslahat idorasida to‘rt nafar yurist va moliyaviy tahlilchining xalqaro ta’minot shartnomasi bandlarini muhokama qilayotgan sahnasi.",
+      "altRu": "Четверо юристов и финансовых аналитиков в юридическом офисе обсуждают условия международного договора поставки.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_15",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_15_4",
+      "front": "-masından ötürü",
+      "backUz": "... tufayli, ... boisdan (-dan chiqish kelishigi bilan!)",
+      "backRu": "ввиду того что..., по причине...",
+      "ipa": "[-ma-sın-DAN ö-tü-RÜ]",
+      "partOfSpeech": "ifade",
+      "cefrLevel": "B2",
+      "example": "Uçuşların ertelenmesinden ötürü hukuk oturumu öğleden sonraya alındı.",
+      "exampleUz": "Parvozlar kechiktirilgani bois huquqiy majlis tushdan keyinga ko‘chirildi.",
+      "exampleRu": "Ввиду переноса рейсов юридическое заседание перенесли на вторую половину дня.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_15_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_legal_office.png",
+      "alt": "Huquqiy maslahat idorasida to‘rt nafar yurist va moliyaviy tahlilchining xalqaro ta’minot shartnomasi bandlarini muhokama qilayotgan sahnasi.",
+      "altRu": "Четверо юристов и финансовых аналитиков в юридическом офисе обсуждают условия международного договора поставки.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_15",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_15_5",
+      "front": "Zira",
+      "backUz": "Zero, chunki (rasmiy sabab bog‘lovchisi; ziravor «kimyon» emas!)",
+      "backRu": "Ибо, так как, поскольку (НЕ пряность зира/тмин!)",
+      "ipa": "[Zİ:-ra]",
+      "partOfSpeech": "bağlaç",
+      "cefrLevel": "B2",
+      "example": "Bu maddeyi netleştirmeliyiz zira belirsiz ifadeler hukuki risk doğurur.",
+      "exampleUz": "Ushbu bandni aniqlashtirishimiz kerak, zero noaniq iboralar huquqiy xavf tug‘diradi.",
+      "exampleRu": "Нам следует уточнить этот пункт, ибо расплывчатые формулировки порождают правовой риск.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_15_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_legal_office.png",
+      "alt": "Huquqiy maslahat idorasida to‘rt nafar yurist va moliyaviy tahlilchining xalqaro ta’minot shartnomasi bandlarini muhokama qilayotgan sahnasi.",
+      "altRu": "Четверо юристов и финансовых аналитиков в юридическом офисе обсуждают условия международного договора поставки.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_15",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_15_6",
+      "front": "Bu itibarla",
+      "backUz": "Shu e’tibor bilan, shundan kelib chiqib",
+      "backRu": "Ввиду этого, в этом отношении",
+      "ipa": "[bu i:-ti-BA:R-la]",
+      "partOfSpeech": "ifade",
+      "cefrLevel": "B2",
+      "example": "Yeni yönetmelik şeffaflığı artırıyor; bu itibarla sektörde geniş destek buldu.",
+      "exampleUz": "Yangi nizom shaffoflikni oshirmoqda; shu e’tibor bilan sohada keng qo‘llab-quvvatlandi.",
+      "exampleRu": "Новый регламент повышает прозрачность; ввиду этого он получил широкую поддержку в отрасли.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_15_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_legal_office.png",
+      "alt": "Huquqiy maslahat idorasida to‘rt nafar yurist va moliyaviy tahlilchining xalqaro ta’minot shartnomasi bandlarini muhokama qilayotgan sahnasi.",
+      "altRu": "Четверо юристов и финансовых аналитиков в юридическом офисе обсуждают условия международного договора поставки.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_15",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_15_7",
+      "front": "Sekteye uğratmak",
+      "backUz": "Izdan chiqarmoq, normal jarayonni to‘xtatib qo‘ymoq",
+      "backRu": "Нарушать нормальный ход, приостанавливать",
+      "ipa": "[sek-te-YE u-rat-MAK]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "B2",
+      "example": "Limanlardaki beklenmedik gecikme tedarik zincirini iki hafta sekteye uğrattı.",
+      "exampleUz": "Portlardagi kutilmagan kechikish ta’minot zanjirini ikki hafta izdan chiqardi.",
+      "exampleRu": "Неожиданная задержка в портах на две недели нарушила цепочку поставок.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_15_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_legal_office.png",
+      "alt": "Huquqiy maslahat idorasida to‘rt nafar yurist va moliyaviy tahlilchining xalqaro ta’minot shartnomasi bandlarini muhokama qilayotgan sahnasi.",
+      "altRu": "Четверо юристов и финансовых аналитиков в юридическом офисе обсуждают условия международного договора поставки.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_15",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_15_8",
+      "front": "Ön koşul",
+      "backUz": "Dastlabki shart, majburiy asosiy shart",
+      "backRu": "Предварительное условие, предпосылка",
+      "ipa": "[ÖN ko-şul]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "B2",
+      "example": "Veri güvenliğine uyum, ortak dijital portala erişimin temel ön koşuludur.",
+      "exampleUz": "Ma’lumotlar xavfsizligiga rioya qilish umumiy raqamli portalga kirishning asosiy dastlabki shartidir.",
+      "exampleRu": "Соблюдение безопасности данных является базовым предварительным условием доступа к общему цифровому порталу.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_15_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_legal_office.png",
+      "alt": "Huquqiy maslahat idorasida to‘rt nafar yurist va moliyaviy tahlilchining xalqaro ta’minot shartnomasi bandlarini muhokama qilayotgan sahnasi.",
+      "altRu": "Четверо юристов и финансовых аналитиков в юридическом офисе обсуждают условия международного договора поставки.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_16",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_16_1",
+      "front": "Köşe yazısı",
+      "backUz": "Mualliflik rukni maqolasi, kolumna",
+      "backRu": "Авторская колонка (в газете/журнале)",
+      "ipa": "[kö-ŞE ya-zı-sı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "B2",
+      "example": "Deneyimli gazeteci bugünkü köşe yazısında kent bütçesini eleştirel biçimde inceledi.",
+      "exampleUz": "Tajribali jurnalist bugungi mualliflik maqolasida shahar budjetini tanqidiy tahlil qildi.",
+      "exampleRu": "Опытный журналист в сегодняшней колонке критически проанализировал городской бюджет.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_16_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Zamonaviy yangiliklar studiyasi va tahririyat bo‘limida bosh muharrir, muharrirlar va sharhlovchining birinchi sahifa maqolalari va faktcheking natijalarini muhokama qilayotgan sahnasi.",
+      "altRu": "Главный редактор, редакторы и обозреватель в современной новостной редакции обсуждают материалы первой полосы и результаты фактчекинга.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_16",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_16_2",
+      "front": "Başyazı",
+      "backUz": "Bosh maqola, tahririyat maqolasi",
+      "backRu": "Передовая / редакционная статья",
+      "ipa": "[BAŞ-ya-zı]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "B2",
+      "example": "Pazar sayısındaki başyazı gazetenin eğitim reformuna ilişkin yayın politikasını yansıtıyordu.",
+      "exampleUz": "Yakshanba sonidagi bosh maqola gazetaning ta’lim islohotiga oid tahririyat siyosatini aks ettirardi.",
+      "exampleRu": "Передовица воскресного номера отражала редакционную политику газеты по реформе образования.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_16_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Zamonaviy yangiliklar studiyasi va tahririyat bo‘limida bosh muharrir, muharrirlar va sharhlovchining birinchi sahifa maqolalari va faktcheking natijalarini muhokama qilayotgan sahnasi.",
+      "altRu": "Главный редактор, редакторы и обозреватель в современной новостной редакции обсуждают материалы первой полосы и результаты фактчекинга.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_16",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_16_3",
+      "front": "Çerçeveleme",
+      "backUz": "Freyming, voqeani ma’lum rakursda taqdim etish",
+      "backRu": "Фрейминг, подача события в определённой рамке",
+      "ipa": "[çer-çe-ve-le-ME]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "B2",
+      "example": "Aynı verinin bir yerde başarı, diğerinde kriz diye sunulması çerçeveleme örneğidir.",
+      "exampleUz": "Ayni bir raqamning bir joyda yutuq, boshqasida inqiroz deb berilishi freyming namunasidir.",
+      "exampleRu": "Подача одних и тех же данных в одном месте как успеха, а в другом как кризиса — пример фрейминга.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_16_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Zamonaviy yangiliklar studiyasi va tahririyat bo‘limida bosh muharrir, muharrirlar va sharhlovchining birinchi sahifa maqolalari va faktcheking natijalarini muhokama qilayotgan sahnasi.",
+      "altRu": "Главный редактор, редакторы и обозреватель в современной новостной редакции обсуждают материалы первой полосы и результаты фактчекинга.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_16",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_16_4",
+      "front": "Satır aralarını okumak",
+      "backUz": "Satrlar orasini o‘qimoq, yashirin ma’noni ilg‘amoq",
+      "backRu": "Читать между строк",
+      "ipa": "[sa-TIR a-ra-la-rı-nı o-ku-mak]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "B2",
+      "example": "Diplomatik açıklamaları değerlendiren uzmanlar, satır aralarını okuyarak asıl mesajı hemen kavrar.",
+      "exampleUz": "Diplomatik bayonotlarni tahlil qiluvchi mutaxassislar satrlar orasini o‘qib, asosiy xabarni darhol anglaydi.",
+      "exampleRu": "Эксперты, анализирующие дипломатические заявления, читая между строк, сразу улавливают главный посыл.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_16_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Zamonaviy yangiliklar studiyasi va tahririyat bo‘limida bosh muharrir, muharrirlar va sharhlovchining birinchi sahifa maqolalari va faktcheking natijalarini muhokama qilayotgan sahnasi.",
+      "altRu": "Главный редактор, редакторы и обозреватель в современной новостной редакции обсуждают материалы первой полосы и результаты фактчекинга.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_16",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_16_5",
+      "front": "Örtük",
+      "backUz": "Yashirin, bilvosita, parda ortidagi",
+      "backRu": "Скрытый, имплицитный, завуалированный",
+      "ipa": "[ör-TÜK]",
+      "partOfSpeech": "sıfat",
+      "cefrLevel": "B2",
+      "example": "Köşe yazısında doğrudan suçlama yok ama seçilen sıfatlarda örtük bir eleştiri var.",
+      "exampleUz": "Mualliflik maqolasida ochiq ayblov yo‘q, lekin tanlangan sifatlarda yashirin tanqid bor.",
+      "exampleRu": "В колонке нет прямого обвинения, но в подборе прилагательных чувствуется скрытая критика.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_16_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Zamonaviy yangiliklar studiyasi va tahririyat bo‘limida bosh muharrir, muharrirlar va sharhlovchining birinchi sahifa maqolalari va faktcheking natijalarini muhokama qilayotgan sahnasi.",
+      "altRu": "Главный редактор, редакторы и обозреватель в современной новостной редакции обсуждают материалы первой полосы и результаты фактчекинга.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_16",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_16_6",
+      "front": "Tık tuzağı",
+      "backUz": "Klikbeyt, bosishga undovchi aldamchi sarlavha",
+      "backRu": "Кликбейт, заголовок-приманка",
+      "ipa": "[TIK tu-za-ı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "B2",
+      "example": "Tık tuzağı başlıklar kısa sürede trafik çekse de uzun vadede güvenilirliği zedeler.",
+      "exampleUz": "Klikbeyt sarlavhalar qisqa muddatda trafik tortsa-da, uzoq muddatda ishonchlilikka zarar yetkazadi.",
+      "exampleRu": "Кликбейтные заголовки привлекают быстрый трафик, но в долгосрочной перспективе подрывают доверие.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_16_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Zamonaviy yangiliklar studiyasi va tahririyat bo‘limida bosh muharrir, muharrirlar va sharhlovchining birinchi sahifa maqolalari va faktcheking natijalarini muhokama qilayotgan sahnasi.",
+      "altRu": "Главный редактор, редакторы и обозреватель в современной новостной редакции обсуждают материалы первой полосы и результаты фактчекинга.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_16",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_16_7",
+      "front": "Tekzip",
+      "backUz": "Raddiya (matbuotdagi rasmiy inkor / tuzatish)",
+      "backRu": "Опровержение (в прессе)",
+      "ipa": "[tek-ZİP]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "B2",
+      "example": "Hatalı mali verilerin ardından şirket aynı sayfada yayımlanmak üzere tekzip gönderdi.",
+      "exampleUz": "Noto‘g‘ri moliyaviy raqamlardan so‘ng kompaniya ayni sahifada chiqarish uchun raddiya yubordi.",
+      "exampleRu": "После публикации неверных финансовых данных компания направила опровержение для той же полосы.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_16_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Zamonaviy yangiliklar studiyasi va tahririyat bo‘limida bosh muharrir, muharrirlar va sharhlovchining birinchi sahifa maqolalari va faktcheking natijalarini muhokama qilayotgan sahnasi.",
+      "altRu": "Главный редактор, редакторы и обозреватель в современной новостной редакции обсуждают материалы первой полосы и результаты фактчекинга.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_16",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_16_8",
+      "front": "Otosansür",
+      "backUz": "O‘z-o‘zini senzura qilish (tashqi taqiqsiz cheklanish)",
+      "backRu": "Самоцензура",
+      "ipa": "[o-to-san-SÜR]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "B2",
+      "example": "Reklam kaybı endişesi bazı kurumlarda açık yasaklardan güçlü bir otosansür doğurur.",
+      "exampleUz": "Reklama yo‘qotish xavotiri ayrim nashrlarda ochiq taqiqlardan kuchliroq o‘z-o‘zini senzurani keltirib chiqaradi.",
+      "exampleRu": "Страх потерять рекламу порождает в некоторых изданиях самоцензуру сильнее прямых запретов.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_16_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Zamonaviy yangiliklar studiyasi va tahririyat bo‘limida bosh muharrir, muharrirlar va sharhlovchining birinchi sahifa maqolalari va faktcheking natijalarini muhokama qilayotgan sahnasi.",
+      "altRu": "Главный редактор, редакторы и обозреватель в современной новостной редакции обсуждают материалы первой полосы и результаты фактчекинга.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_17",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_17_1",
+      "front": "Açık oturum",
+      "backUz": "Ochiq munozara, efir yoki jamoatchilik bahsi",
+      "backRu": "Открытая дискуссия, открытые дебаты",
+      "ipa": "[a-ÇIK o-tu-rum]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "B2",
+      "example": "Üniversite radyosundaki açık oturumda dört akademisyen kent içi ulaşımı tartıştı.",
+      "exampleUz": "Universitet radiosidagi ochiq munozarada to‘rt olim shahar ichidagi transportni muhokama qildi.",
+      "exampleRu": "В открытой дискуссии на университетском радио четыре учёных обсудили городской транспорт.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_17_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet simpoziumi zalida mikrofonlar qarshisida o‘tirgan moderator va uch nafar ekspert-panelistning jonli podkast yozuvi chog‘ida qizg‘in bahs olib borayotgan sahnasi.",
+      "altRu": "Модератор и трое приглашённых экспертов-панелистов за микрофонами в зале университетского симпозиума ведут оживлённую дискуссию во время записи подкаста.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_17",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_17_2",
+      "front": "Döküm",
+      "backUz": "Stenogramma, audio yozuvning yozma matni («to‘kilish» emas!)",
+      "backRu": "Расшифровка, стенограмма аудиозаписи",
+      "ipa": "[dö-KÜM]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "B2",
+      "example": "Yayının ardından bütün panel kayıtlarının yazılı dökümü internet sitesinde paylaşıldı.",
+      "exampleUz": "Efirdan so‘ng barcha panel yozuvlarining yozma stenogrammasi saytda ulashildi.",
+      "exampleRu": "После эфира письменная расшифровка всех панельных записей была опубликована на сайте.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_17_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet simpoziumi zalida mikrofonlar qarshisida o‘tirgan moderator va uch nafar ekspert-panelistning jonli podkast yozuvi chog‘ida qizg‘in bahs olib borayotgan sahnasi.",
+      "altRu": "Модератор и трое приглашённых экспертов-панелистов за микрофонами в зале университетского симпозиума ведут оживлённую дискуссию во время записи подкаста.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_17",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_17_3",
+      "front": "Kulak kesilmek",
+      "backUz": "Butun diqqatini jamlab, berilib tinglamoq",
+      "backRu": "Обратиться в слух, слушать с предельным вниманием",
+      "ipa": "[ku-LAK ke-sil-mek]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "B2",
+      "example": "Ekonomist çarpıcı pilot verilerini açıklayınca bütün salon bir anda kulak kesildi.",
+      "exampleUz": "Iqtisodchi ta’sirli sinov ma’lumotlarini aytgach, butun zal bir zumda berilib tinglay boshladi.",
+      "exampleRu": "Когда экономист озвучил поразительные пилотные данные, весь зал мгновенно обратился в слух.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_17_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet simpoziumi zalida mikrofonlar qarshisida o‘tirgan moderator va uch nafar ekspert-panelistning jonli podkast yozuvi chog‘ida qizg‘in bahs olib borayotgan sahnasi.",
+      "altRu": "Модератор и трое приглашённых экспертов-панелистов за микрофонами в зале университетского симпозиума ведут оживлённую дискуссию во время записи подкаста.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_17",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_17_4",
+      "front": "Söz hakkı tanımak",
+      "backUz": "So‘z navbatini bermoq, gapirishga ruxsat bermoq (-e bilan!)",
+      "backRu": "Предоставлять слово (с дательным падежом -e)",
+      "ipa": "[SÖZ hak-kı ta-nı-mak]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "B2",
+      "example": "Moderatör, yalnızca yüksek sesle konuşanlara değil bütün konuklara eşit söz hakkı tanıdı.",
+      "exampleUz": "Moderator faqat baland ovozda gapiradiganlarga emas, barcha mehmonlarga teng so‘z navbati berdi.",
+      "exampleRu": "Модератор предоставил равное слово всем гостям, а не только самым громким.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_17_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet simpoziumi zalida mikrofonlar qarshisida o‘tirgan moderator va uch nafar ekspert-panelistning jonli podkast yozuvi chog‘ida qizg‘in bahs olib borayotgan sahnasi.",
+      "altRu": "Модератор и трое приглашённых экспертов-панелистов за микрофонами в зале университетского симпозиума ведут оживлённую дискуссию во время записи подкаста.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_17",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_17_5",
+      "front": "Lafı ağzından almak",
+      "backUz": "Gapini og‘zidan ilib olmoq, bo‘lib o‘rniga aytib qo‘ymoq",
+      "backRu": "Перебить и сорвать с языка, договорить за собеседника",
+      "ipa": "[la-FI a:-zın-dan al-mak]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "B2",
+      "example": "Canlı panelde karşınızdakinin lafını ağzından almak yerine sözünü tamamlamasını bekleyin.",
+      "exampleUz": "Jonli panelda suhbatdoshning gapini og‘zidan ilib olish o‘rniga so‘zini tugatishini kuting.",
+      "exampleRu": "На живой панели вместо того чтобы перебивать собеседника, дождитесь, пока он закончит фразу.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_17_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet simpoziumi zalida mikrofonlar qarshisida o‘tirgan moderator va uch nafar ekspert-panelistning jonli podkast yozuvi chog‘ida qizg‘in bahs olib borayotgan sahnasi.",
+      "altRu": "Модератор и трое приглашённых экспертов-панелистов за микрофонами в зале университетского симпозиума ведут оживлённую дискуссию во время записи подкаста.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_17",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_17_6",
+      "front": "Parantez açmak",
+      "backUz": "Qisqa izoh uchun chekinish qilmoq, qo‘shimcha qayd kiritmoq",
+      "backRu": "Сделать небольшое отступление, открыть скобки",
+      "ipa": "[pa-ran-TEZ aç-mak]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "B2",
+      "example": "Konuk konuşmacı kısa bir parantez açarak pilot projenin gönüllülük esasına dayandığını hatırlattı.",
+      "exampleUz": "Mehmon spiker qisqa chekinish qilib, sinov loyihasi ixtiyoriylik asosida qurilganini eslatdi.",
+      "exampleRu": "Приглашённый спикер сделал краткое отступление и напомнил, что пилотный проект основан на добровольности.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_17_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet simpoziumi zalida mikrofonlar qarshisida o‘tirgan moderator va uch nafar ekspert-panelistning jonli podkast yozuvi chog‘ida qizg‘in bahs olib borayotgan sahnasi.",
+      "altRu": "Модератор и трое приглашённых экспертов-панелистов за микрофонами в зале университетского симпозиума ведут оживлённую дискуссию во время записи подкаста.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_17",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_17_7",
+      "front": "Ağız birliği",
+      "backUz": "Yakdillik, bir og‘izdan kelishilgan umumiy pozitsiya",
+      "backRu": "Единодушие, согласованность мнений",
+      "ipa": "[a-IZ bir-li-yi]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "B2",
+      "example": "Farklı alanlardan gelen üç panelist, kademeli geçiş konusunda tam bir ağız birliği sağladı.",
+      "exampleUz": "Turli sohalardan kelgan uch panelist bosqichma-bosqich o‘tish borasida to‘liq yakdillikka keldi.",
+      "exampleRu": "Три панелиста из разных сфер достигли полного единодушия по поэтапному переходу.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_17_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet simpoziumi zalida mikrofonlar qarshisida o‘tirgan moderator va uch nafar ekspert-panelistning jonli podkast yozuvi chog‘ida qizg‘in bahs olib borayotgan sahnasi.",
+      "altRu": "Модератор и трое приглашённых экспертов-панелистов за микрофонами в зале университетского симпозиума ведут оживлённую дискуссию во время записи подкаста.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_17",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_17_8",
+      "front": "İtidalli",
+      "backUz": "Vazmin, bosiq, mo‘tadil (bahs uslubi)",
+      "backRu": "Сдержанный, рассудительный, умеренный",
+      "ipa": "[i:-ti-dal-Lİ]",
+      "partOfSpeech": "sıfat",
+      "cefrLevel": "B2",
+      "example": "Gerilim yükseldiğinde profesörün itidalli yaklaşımı stüdyodaki havayı hemen yumuşattı.",
+      "exampleUz": "Taranglik ko‘tarilganda professorning vazmin yondashuvi studiyadagi muhitni darhol yumshatdi.",
+      "exampleRu": "Когда напряжение возросло, сдержанный подход профессора сразу смягчил атмосферу в студии.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_17_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet simpoziumi zalida mikrofonlar qarshisida o‘tirgan moderator va uch nafar ekspert-panelistning jonli podkast yozuvi chog‘ida qizg‘in bahs olib borayotgan sahnasi.",
+      "altRu": "Модератор и трое приглашённых экспертов-панелистов за микрофонами в зале университетского симпозиума ведут оживлённую дискуссию во время записи подкаста.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_18",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_18_1",
+      "front": "Algoritmik yanlılık",
+      "backUz": "Algoritmik noxolislik / tarafkashlik (nomutanosib ma’lumotlar oqibati)",
+      "backRu": "Алгоритмическая предвзятость",
+      "ipa": "[al-go-rit-MİK yan-lı-lık]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "B2",
+      "example": "Dengesiz veri setiyle eğitilen tanı modelinde ciddi bir algoritmik yanlılık tespit edildi.",
+      "exampleUz": "Nomutanosib ma’lumotlar to‘plamida o‘qitilgan tashxis modelida jiddiy algoritmik noxolislik aniqlandi.",
+      "exampleRu": "В диагностической модели, обученной на несбалансированном датасете, выявлена серьёзная алгоритмическая предвзятость.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_18_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_modern_office.png",
+      "alt": "Zamonaviy texnopark ofisida to‘rt nafar olim va etika qo‘mitasi a’zosining tibbiy sun’iy intellekt prototipi hamda klinik ma’lumotlar grafigini muhokama qilayotgan sahnasi.",
+      "altRu": "Четверо учёных и членов этического комитета в современном офисе технопарка обсуждают прототип медицинского ИИ и графики клинических данных.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_18",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_18_2",
+      "front": "Hesap verebilirlik",
+      "backUz": "Hisobdorlik, qarorlar uchun mas’uliyat va javobgarlik tamoyili",
+      "backRu": "Подотчётность, ответственность за решения системы",
+      "ipa": "[he-SAP ve-re-bi-lir-lik]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "B2",
+      "example": "Özerk sistemlerin hatalı kararlarında hukuki hesap verebilirlik zinciri açıkça tanımlanmalıdır.",
+      "exampleUz": "Avtonom tizimlarning xato qarorlarida huquqiy hisobdorlik zanjiri aniq belgilanishi kerak.",
+      "exampleRu": "При ошибочных решениях автономных систем цепочка юридической подотчётности должна быть чётко определена.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_18_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_modern_office.png",
+      "alt": "Zamonaviy texnopark ofisida to‘rt nafar olim va etika qo‘mitasi a’zosining tibbiy sun’iy intellekt prototipi hamda klinik ma’lumotlar grafigini muhokama qilayotgan sahnasi.",
+      "altRu": "Четверо учёных и членов этического комитета в современном офисе технопарка обсуждают прототип медицинского ИИ и графики клинических данных.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_18",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_18_3",
+      "front": "Aydınlatılmış onam",
+      "backUz": "Xabardor qilingan rozilik (bemor/ko‘ngilliga barcha xavf tushuntirilgach olinadigan rozilik)",
+      "backRu": "Информированное согласие",
+      "ipa": "[ay-dın-la-tıl-MIŞ o-nam]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "B2",
+      "example": "Genetik tarama programına katılacak bireylere riskler açıkça anlatılarak aydınlatılmış onam belgesi imzalatılır.",
+      "exampleUz": "Genetik tekshiruv dasturida qatnashadigan shaxslarga xavflar ochiq tushuntirilib, xabardor qilingan rozilik hujjati imzolatiladi.",
+      "exampleRu": "Участникам программы генетического скрининга подробно разъясняют риски и оформляют подпись под документом информированного согласия.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_18_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_modern_office.png",
+      "alt": "Zamonaviy texnopark ofisida to‘rt nafar olim va etika qo‘mitasi a’zosining tibbiy sun’iy intellekt prototipi hamda klinik ma’lumotlar grafigini muhokama qilayotgan sahnasi.",
+      "altRu": "Четверо учёных и членов этического комитета в современном офисе технопарка обсуждают прототип медицинского ИИ и графики клинических данных.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_18",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_18_4",
+      "front": "Hakemli dergi",
+      "backUz": "Taqrizdan o‘tadigan ilmiy jurnal (peer-reviewed journal)",
+      "backRu": "Рецензируемый научный журнал",
+      "ipa": "[ha-kem-Lİ der-gi]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "B2",
+      "example": "Laboratuvarın ampirik bulguları uluslararası bir hakemli dergide yayımlandıktan sonra büyük ilgi gördü.",
+      "exampleUz": "Laboratoriyaning empirik natijalari xalqaro taqrizli ilmiy jurnalda chop etilgach katta qiziqish uyg‘otdi.",
+      "exampleRu": "Эмпирические результаты лаборатории вызвали большой интерес после публикации в международном рецензируемом журнале.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_18_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_modern_office.png",
+      "alt": "Zamonaviy texnopark ofisida to‘rt nafar olim va etika qo‘mitasi a’zosining tibbiy sun’iy intellekt prototipi hamda klinik ma’lumotlar grafigini muhokama qilayotgan sahnasi.",
+      "altRu": "Четверо учёных и членов этического комитета в современном офисе технопарка обсуждают прототип медицинского ИИ и графики клинических данных.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_18",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_18_5",
+      "front": "Mahremiyet",
+      "backUz": "Shaxsiy daxlsizlik, ma’lumotlar maxfiyligi (privacy)",
+      "backRu": "Приватность, неприкосновенность личных данных",
+      "ipa": "[mah-re-mi-YET]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "B2",
+      "example": "Biyometrik veri toplarken kullanıcı mahremiyeti sıkı şifreleme protokolleriyle korunmalıdır.",
+      "exampleUz": "Biometrik ma’lumot to‘plashda foydalanuvchi maxfiyligi qat’iy shifrlash protokollari bilan himoyalanishi kerak.",
+      "exampleRu": "При сборе биометрических данных приватность пользователей должна защищаться строгими протоколами шифрования.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_18_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_modern_office.png",
+      "alt": "Zamonaviy texnopark ofisida to‘rt nafar olim va etika qo‘mitasi a’zosining tibbiy sun’iy intellekt prototipi hamda klinik ma’lumotlar grafigini muhokama qilayotgan sahnasi.",
+      "altRu": "Четверо учёных и членов этического комитета в современном офисе технопарка обсуждают прототип медицинского ИИ и графики клинических данных.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_18",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_18_6",
+      "front": "Özerk sistem",
+      "backUz": "Avtonom tizim, inson aralashuvisiz mustaqil qaror qabul qiluvchi tizim",
+      "backRu": "Автономная система",
+      "ipa": "[ö-ZERK sis-tem]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "B2",
+      "example": "Yüksek riskli tıbbi müdahalelerde tam özerk sistem yerine hekim denetimli modeller tercih edilmektedir.",
+      "exampleUz": "Yuqori xavfli tibbiy aralashuvlarda to‘liq avtonom tizim o‘rniga shifokor nazoratidagi modellar afzal ko‘rilmoqda.",
+      "exampleRu": "При высокорисковых медицинских вмешательствах вместо полностью автономной системы предпочитают модели с контролем врача.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_18_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_modern_office.png",
+      "alt": "Zamonaviy texnopark ofisida to‘rt nafar olim va etika qo‘mitasi a’zosining tibbiy sun’iy intellekt prototipi hamda klinik ma’lumotlar grafigini muhokama qilayotgan sahnasi.",
+      "altRu": "Четверо учёных и членов этического комитета в современном офисе технопарка обсуждают прототип медицинского ИИ и графики клинических данных.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_18",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_18_7",
+      "front": "Buluş",
+      "backUz": "Ixtiro, kashfiyot («uchrashuv» = buluşma!)",
+      "backRu": "Изобретение, открытие (НЕ встреча!)",
+      "ipa": "[bu-LUŞ]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "B2",
+      "example": "Araştırma ekibi, yeni gen düzenleme tekniğini kapsayan buluşu için uluslararası patent başvurusunda bulundu.",
+      "exampleUz": "Tadqiqot jamoasi yangi gen tahrirlash texnikasini qamrab olgan ixtirosi uchun xalqaro patent arizasi topshirdi.",
+      "exampleRu": "Исследовательская группа подала международную патентную заявку на изобретение в области редактирования генома.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_18_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_modern_office.png",
+      "alt": "Zamonaviy texnopark ofisida to‘rt nafar olim va etika qo‘mitasi a’zosining tibbiy sun’iy intellekt prototipi hamda klinik ma’lumotlar grafigini muhokama qilayotgan sahnasi.",
+      "altRu": "Четверо учёных и членов этического комитета в современном офисе технопарка обсуждают прототип медицинского ИИ и графики клинических данных.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_18",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_18_8",
+      "front": "Ölçeklenebilir",
+      "backUz": "Kengaytiriladigan, masshtablanuvchan",
+      "backRu": "Масштабируемый",
+      "ipa": "[öl-çek-le-ne-bi-LİR]",
+      "partOfSpeech": "sıfat",
+      "cefrLevel": "B2",
+      "example": "Geliştirilen yazılım prototipi, yüzlerce hastanede aynı anda çalışabilecek kadar ölçeklenebilir bir mimariye sahip.",
+      "exampleUz": "Ishlab chiqilgan dasturiy prototip yuzlab shifoxonalarda bir vaqtda ishlay oladigan darajada kengaytiriluvchan arxitekturaga ega.",
+      "exampleRu": "Разработанный программный прототип обладает архитектурой, достаточно масштабируемой для одновременной работы в сотнях клиник.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_18_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_modern_office.png",
+      "alt": "Zamonaviy texnopark ofisida to‘rt nafar olim va etika qo‘mitasi a’zosining tibbiy sun’iy intellekt prototipi hamda klinik ma’lumotlar grafigini muhokama qilayotgan sahnasi.",
+      "altRu": "Четверо учёных и членов этического комитета в современном офисе технопарка обсуждают прототип медицинского ИИ и графики клинических данных.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_19",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_19_1",
+      "front": "Karşı argüman",
+      "backUz": "Qarshi dalil, kontrargument",
+      "backRu": "Контраргумент, довод оппонента",
+      "ipa": "[kar-ŞI ar-gü-man]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "B2",
+      "example": "İkna edici bir tartışmacı yazı, en güçlü karşı argümanı dürüstçe ele alıp çürütür.",
+      "exampleUz": "Ishonarli argumentativ yozuv eng kuchli qarshi dalilni xolis ko‘rib chiqib, uni rad etadi.",
+      "exampleRu": "Убедительное аргументативное эссе честно рассматривает сильнейший контраргумент и опровергает его.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_19_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_problem_solution.png",
+      "alt": "Akademik yozuv ustaxonasida ustoz va uch talabaning doskadagi tezis, qarshi dalil va raddiya sxemasi yonida 160+ so‘zlik argumentativ esse qoralamasini tahlil qilayotgan sahnasi.",
+      "altRu": "Преподаватель и трое студентов в мастерской академического письма разбирают черновик аргументативного эссе рядом со схемой «тезис — контраргумент — опровержение».",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_19",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_19_2",
+      "front": "Çürütme",
+      "backUz": "Raddiya, qarshi dalilni mantiq va faktlar bilan inkor etish",
+      "backRu": "Опровержение",
+      "ipa": "[çü-rüt-ME]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "B2",
+      "example": "Somut istatistiklerle desteklenen çürütme bölümü, essenin ikna gücünü belirgin biçimde artırdı.",
+      "exampleUz": "Aniq statistika bilan mustahkamlangan raddiya bo‘limi essening ishontirish quvvatini sezilarli oshirdi.",
+      "exampleRu": "Раздел опровержения, подкреплённый конкретной статистикой, заметно повысил силу убеждения эссе.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_19_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_problem_solution.png",
+      "alt": "Akademik yozuv ustaxonasida ustoz va uch talabaning doskadagi tezis, qarshi dalil va raddiya sxemasi yonida 160+ so‘zlik argumentativ esse qoralamasini tahlil qilayotgan sahnasi.",
+      "altRu": "Преподаватель и трое студентов в мастерской академического письма разбирают черновик аргументативного эссе рядом со схемой «тезис — контраргумент — опровержение».",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_19",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_19_3",
+      "front": "Temellendirmek",
+      "backUz": "Asoslamoq, dalillar va ma’lumotlar bilan mustahkamlamoq",
+      "backRu": "Обосновывать, подкреплять доводами",
+      "ipa": "[te-mel-len-dir-MEK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "B2",
+      "example": "Her konu cümlesini güncel bir araştırmayla temellendirmek, metni mesnetsiz iddialardan korur.",
+      "exampleUz": "Har bir mavzu jumlasini dolzarb tadqiqot bilan asoslash matnni quruq da’volardan himoya qiladi.",
+      "exampleRu": "Обоснование каждого тематического предложения актуальным исследованием защищает текст от голословности.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_19_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_problem_solution.png",
+      "alt": "Akademik yozuv ustaxonasida ustoz va uch talabaning doskadagi tezis, qarshi dalil va raddiya sxemasi yonida 160+ so‘zlik argumentativ esse qoralamasini tahlil qilayotgan sahnasi.",
+      "altRu": "Преподаватель и трое студентов в мастерской академического письма разбирают черновик аргументативного эссе рядом со схемой «тезис — контраргумент — опровержение».",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_19",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_19_4",
+      "front": "Bağdaşıklık",
+      "backUz": "Kogerentlik, matnning mantiqiy-mazmuniy yaxlitligi",
+      "backRu": "Когерентность, смысловая цельность текста",
+      "ipa": "[ba:-da-şık-LIK]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "B2",
+      "example": "Paragraflar arasında mantıksal kopukluk varsa cümleler doğru olsa bile bağdaşıklık bozulur.",
+      "exampleUz": "Xatboshilar orasida mantiqiy uzilish bo‘lsa, gaplar to‘g‘ri bo‘lsa ham kogerentlik buziladi.",
+      "exampleRu": "Если между абзацами есть логический разрыв, когерентность нарушается даже при грамматически верных фразах.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_19_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_problem_solution.png",
+      "alt": "Akademik yozuv ustaxonasida ustoz va uch talabaning doskadagi tezis, qarshi dalil va raddiya sxemasi yonida 160+ so‘zlik argumentativ esse qoralamasini tahlil qilayotgan sahnasi.",
+      "altRu": "Преподаватель и трое студентов в мастерской академического письма разбирают черновик аргументативного эссе рядом со схемой «тезис — контраргумент — опровержение».",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_19",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_19_5",
+      "front": "Bağlaşıklık",
+      "backUz": "Koheziya, matnning grammatik va lisoniy bog‘liqligi",
+      "backRu": "Когезия, языковая связность текста",
+      "ipa": "[ba:-la-şık-LIK]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "B2",
+      "example": "Zamirlerin ve geçiş ifadelerinin tutarlı kullanımı metindeki bağlaşıklık düzeyini yükseltir.",
+      "exampleUz": "Olmoshlar va o‘tish iboralarining izchil qo‘llanishi matndagi koheziya darajasini oshiradi.",
+      "exampleRu": "Последовательное использование местоимений и переходных связок повышает уровень когезии текста.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_19_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_problem_solution.png",
+      "alt": "Akademik yozuv ustaxonasida ustoz va uch talabaning doskadagi tezis, qarshi dalil va raddiya sxemasi yonida 160+ so‘zlik argumentativ esse qoralamasini tahlil qilayotgan sahnasi.",
+      "altRu": "Преподаватель и трое студентов в мастерской академического письма разбирают черновик аргументативного эссе рядом со схемой «тезис — контраргумент — опровержение».",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_19",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_19_6",
+      "front": "Aşırı genelleme",
+      "backUz": "Haddan tashqari umumlashtirish (eng keng tarqalgan mantiqiy xato)",
+      "backRu": "Чрезмерное обобщение (логическая ошибка)",
+      "ipa": "[a-şı-RI ge-nel-le-me]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "B2",
+      "example": "Tek bir şirketin deneyimine bakıp bütün ekonomiyi yargılamak ciddi bir aşırı genelleme hatasıdır.",
+      "exampleUz": "Bitta kompaniya tajribasiga qarab butun iqtisodiyotga hukm chiqarish jiddiy haddan tashqari umumlashtirish xatosidir.",
+      "exampleRu": "Судить обо всей экономике по опыту одной компании — серьёзная ошибка чрезмерного обобщения.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_19_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_problem_solution.png",
+      "alt": "Akademik yozuv ustaxonasida ustoz va uch talabaning doskadagi tezis, qarshi dalil va raddiya sxemasi yonida 160+ so‘zlik argumentativ esse qoralamasini tahlil qilayotgan sahnasi.",
+      "altRu": "Преподаватель и трое студентов в мастерской академического письма разбирают черновик аргументативного эссе рядом со схемой «тезис — контраргумент — опровержение».",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_19",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_19_7",
+      "front": "Tümdengelim",
+      "backUz": "Deduksiya (umumiy qoidadan xususiy xulosaga borish)",
+      "backRu": "Дедукция",
+      "ipa": "[tüm-den-ge-LİM]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "B2",
+      "example": "Tümdengelim yönteminde yazar önce genel ilkeyi ortaya koyar, ardından somut örneklere iner.",
+      "exampleUz": "Deduksiya usulida muallif avval umumiy tamoyilni qo‘yadi, so‘ng aniq misollarga tushadi.",
+      "exampleRu": "В дедуктивном методе автор сначала формулирует общий принцип, а затем переходит к конкретным примерам.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_19_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_problem_solution.png",
+      "alt": "Akademik yozuv ustaxonasida ustoz va uch talabaning doskadagi tezis, qarshi dalil va raddiya sxemasi yonida 160+ so‘zlik argumentativ esse qoralamasini tahlil qilayotgan sahnasi.",
+      "altRu": "Преподаватель и трое студентов в мастерской академического письма разбирают черновик аргументативного эссе рядом со схемой «тезис — контраргумент — опровержение».",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_19",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_19_8",
+      "front": "Mesnetsiz",
+      "backUz": "Asossiz, dalilsiz, quruq (da’vo/xulosa)",
+      "backRu": "Беспочвенный, голословный",
+      "ipa": "[mes-net-SİZ]",
+      "partOfSpeech": "sıfat",
+      "cefrLevel": "B2",
+      "example": "Veriye dayanmayan mesnetsiz iddialar, okuyucunun yazara duyduğu güveni hızla zayıflatır.",
+      "exampleUz": "Ma’lumotga tayanmagan asossiz da’volar o‘quvchining muallifga bo‘lgan ishonchini tezda zaiflashtiradi.",
+      "exampleRu": "Голословные заявления без опоры на данные быстро ослабляют доверие читателя к автору.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_19_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_problem_solution.png",
+      "alt": "Akademik yozuv ustaxonasida ustoz va uch talabaning doskadagi tezis, qarshi dalil va raddiya sxemasi yonida 160+ so‘zlik argumentativ esse qoralamasini tahlil qilayotgan sahnasi.",
+      "altRu": "Преподаватель и трое студентов в мастерской академического письма разбирают черновик аргументативного эссе рядом со схемой «тезис — контраргумент — опровержение».",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_20",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_20_1",
+      "front": "Münazara",
+      "backUz": "Debat, qoidali munozara musobaqasi",
+      "backRu": "Дебаты, диспут",
+      "ipa": "[mü-na:-za-RA]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "B2",
+      "example": "Üniversiteler arası münazara finalinde iki takım kent içi ulaşım politikalarını tartıştı.",
+      "exampleUz": "Universitetlararo debat finalida ikki jamoa shahar ichi transport siyosatini muhokama qildi.",
+      "exampleRu": "В финале межуниверситетских дебатов две команды обсудили политику городского транспорта.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_20_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet majlislar zalida minbar («kürsü») oldida ikki jamoa notig‘i, moderator va hakamlar hay’ati ishtirokida jonli debat (münazara) o‘tkazilayotgan sahna.",
+      "altRu": "Университетский актовый зал с трибуной («kürsü»), где проходят живые дебаты с участием спикеров, модератора и жюри.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_20",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_20_2",
+      "front": "Hazırcevap",
+      "backUz": "Hozirjavob, kutilmagan savolga tez va aniq javob qaytaruvchi",
+      "backRu": "Находчивый, быстро находящий ответ",
+      "ipa": "[ha:-zır-ce-VAP]",
+      "partOfSpeech": "sıfat",
+      "cefrLevel": "B2",
+      "example": "Hazırcevap konuşmacı, rakibinin yönlendirici sorusunu veriye dayalı bir karşı soruyla yanıtladı.",
+      "exampleUz": "Hozirjavob notiq raqibining tuzoq savoliga ma’lumotga tayangan qarshi savol bilan javob berdi.",
+      "exampleRu": "Находчивый оратор ответил на наводящий вопрос оппонента встречным вопросом с цифрами.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_20_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet majlislar zalida minbar («kürsü») oldida ikki jamoa notig‘i, moderator va hakamlar hay’ati ishtirokida jonli debat (münazara) o‘tkazilayotgan sahna.",
+      "altRu": "Университетский актовый зал с трибуной («kürsü»), где проходят живые дебаты с участием спикеров, модератора и жюри.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_20",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_20_3",
+      "front": "Topu taca atmak",
+      "backUz": "To‘g‘ridan-to‘g‘ri javobdan qochmoq, gapni boshqa yoqqa burmoq",
+      "backRu": "Уходить от ответа, переводить стрелки",
+      "ipa": "[to-PU ta-ca at-mak]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "B2",
+      "example": "Bütçe sorusu geldiğinde topu taca atmak yerine somut maliyet tablosunu doğrudan açıkladı.",
+      "exampleUz": "Budjet savoli berilganda javobdan qochish o‘rniga aniq xarajat jadvalini to‘g‘ridan-to‘g‘ri tushuntirdi.",
+      "exampleRu": "Когда прозвучал вопрос о бюджете, вместо ухода от ответа он прямо объяснил смету расходов.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_20_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet majlislar zalida minbar («kürsü») oldida ikki jamoa notig‘i, moderator va hakamlar hay’ati ishtirokida jonli debat (münazara) o‘tkazilayotgan sahna.",
+      "altRu": "Университетский актовый зал с трибуной («kürsü»), где проходят живые дебаты с участием спикеров, модератора и жюри.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_20",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_20_4",
+      "front": "Köşeye sıkıştırmak",
+      "backUz": "Savollar bilan tang ahvolga / burchakka taqab qo‘ymoq",
+      "backRu": "Припирать к стенке, загонять в угол",
+      "ipa": "[kö-şe-YE sı-kış-tır-mak]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "B2",
+      "example": "Muhalif takım, art arda sorduğu yönlendirici sorularla savunucuyu köşeye sıkıştırmaya çalıştı.",
+      "exampleUz": "Muxolif jamoa ketma-ket bergan tuzoq savollari bilan himoyachini tang ahvolga solishga urindi.",
+      "exampleRu": "Команда оппозиции попыталась припереть защитника к стенке серией наводящих вопросов.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_20_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet majlislar zalida minbar («kürsü») oldida ikki jamoa notig‘i, moderator va hakamlar hay’ati ishtirokida jonli debat (münazara) o‘tkazilayotgan sahna.",
+      "altRu": "Университетский актовый зал с трибуной («kürsü»), где проходят живые дебаты с участием спикеров, модератора и жюри.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_20",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_20_5",
+      "front": "Açık kapı bırakmak",
+      "backUz": "Kelishuv, muzokara yoki bosqichma-bosqich murosa uchun imkon qoldirmoq",
+      "backRu": "Оставлять дверь открытой (возможность компромисса)",
+      "ipa": "[a-ÇIK ka-pı bı-rak-mak]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "B2",
+      "example": "Ana tezimizde sözümüzün arkasında duruyor, ancak pilot uygulama için de açık kapı bırakıyoruz.",
+      "exampleUz": "Asosiy tezisimizda so‘zimizning ustida turamiz, biroq tajriba bosqichi uchun ham ochiq eshik qoldiramiz.",
+      "exampleRu": "В главном тезисе мы стоим на своём, но оставляем открытой дверь для пилотного этапа.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_20_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet majlislar zalida minbar («kürsü») oldida ikki jamoa notig‘i, moderator va hakamlar hay’ati ishtirokida jonli debat (münazara) o‘tkazilayotgan sahna.",
+      "altRu": "Университетский актовый зал с трибуной («kürsü»), где проходят живые дебаты с участием спикеров, модератора и жюри.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_20",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_20_6",
+      "front": "Sorunuza gelince",
+      "backUz": "Savolingizga kelsak (jonli bahsda javobga aniq kirish)",
+      "backRu": "Что касается вашего вопроса",
+      "ipa": "[so-ru-nu-ZA ge-lin-ce]",
+      "partOfSpeech": "ifade",
+      "cefrLevel": "B2",
+      "example": "Sorunuza gelince, yeni raylı sistem hattının ilk etabı gelecek baharda hizmete açılacaktır.",
+      "exampleUz": "Savolingizga kelsak, yangi temiryo‘l liniyasining birinchi bosqichi kelasi bahorda ishga tushiriladi.",
+      "exampleRu": "Что касается вашего вопроса, первый этап новой линии рельсового транспорта откроется будущей весной.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_20_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet majlislar zalida minbar («kürsü») oldida ikki jamoa notig‘i, moderator va hakamlar hay’ati ishtirokida jonli debat (münazara) o‘tkazilayotgan sahna.",
+      "altRu": "Университетский актовый зал с трибуной («kürsü»), где проходят живые дебаты с участием спикеров, модератора и жюри.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_20",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_20_7",
+      "front": "Kürsü",
+      "backUz": "Minbar, notiqlik tribunasi yoki kafedra («oddiy stul» = sandalye!)",
+      "backRu": "Трибуна, кафедра (НЕ обычный стул!)",
+      "ipa": "[kür-SÜ]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "B2",
+      "example": "Konuşmacı öz güvenli bir duruşla kürsüye geçip seyirciyle güçlü bir göz teması kurdu.",
+      "exampleUz": "Notiq o‘ziga ishongan qomat bilan minbarga chiqib, tomoshabinlar bilan kuchli ko‘z aloqasi o‘rnatdi.",
+      "exampleRu": "Оратор уверенно вышел к трибуне и установил прочный зрительный контакт со зрителями.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_20_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet majlislar zalida minbar («kürsü») oldida ikki jamoa notig‘i, moderator va hakamlar hay’ati ishtirokida jonli debat (münazara) o‘tkazilayotgan sahna.",
+      "altRu": "Университетский актовый зал с трибуной («kürsü»), где проходят живые дебаты с участием спикеров, модератора и жюри.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_20",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_20_8",
+      "front": "Sükûnet",
+      "backUz": "Xotirjamlik, bosiqlik, vazminlik",
+      "backRu": "Спокойствие, самообладание",
+      "ipa": "[sü-ku:-NET]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "B2",
+      "example": "Rakibin sert çıkışı karşısında sükûnetini koruyan konuşmacı jüriden tam puan aldı.",
+      "exampleUz": "Raqibning keskin chiqishi qarshisida vazminligini saqlagan notiq hakamlardan to‘liq ball oldi.",
+      "exampleRu": "Оратор, сохранивший самообладание перед резким выпадом оппонента, получил высший балл жюри.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_20_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet majlislar zalida minbar («kürsü») oldida ikki jamoa notig‘i, moderator va hakamlar hay’ati ishtirokida jonli debat (münazara) o‘tkazilayotgan sahna.",
+      "altRu": "Университетский актовый зал с трибуной («kürsü»), где проходят живые дебаты с участием спикеров, модератора и жюри.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_21",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_21_1",
+      "front": "Tutmak",
+      "backUz": "Ushlamoq; ijaraga olmoq (daire tutmak); saqlamoq (sözünü tutmak); sezib turmoq (nabzını tutmak)",
+      "backRu": "Держать; снимать жильё; соблюдать слово; держать руку на пульсе",
+      "ipa": "[tut-MAK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "B2",
+      "example": "Kadıköy'de sakin bir çalışma ofisi tutup sezon boyunca kentin kültür nabzını yakından tuttu.",
+      "exampleUz": "Kadiko‘yda sokin ish ofisini ijaraga olib, mavsum davomida shahar madaniyatining pulsini yaqindan sezib turdi.",
+      "exampleRu": "Сняв тихий рабочий офис в Кадыкёе, он весь сезон внимательно держал руку на пульсе культурной жизни города.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_21_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Istanbul xalqaro madaniyat va kino festivali kulisida badiiy direktor, jurnalist va loyiha koordinatorining dastur va ko‘rsatkichlar yuzasidan jonli suhbati.",
+      "altRu": "Оживлённая беседа художественного директора, журналиста и координатора проекта за кулисами Стамбульского международного культурного и кинофестиваля.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_21",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_21_2",
+      "front": "Çekmek",
+      "backUz": "Tortmoq; film/suratga olmoq (belgesel çekmek); mashaqqat chekmoq (zorluk çekmek); jalb qilmoq (ilgi çekmek)",
+      "backRu": "Тянуть; снимать фильм/фото; испытывать трудности; привлекать внимание",
+      "ipa": "[çek-MEK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "B2",
+      "example": "Genç yönetmen ilk belgeselini çekerken büyük zorluk çekti ama eseri yoğun ilgi çekti.",
+      "exampleUz": "Yosh rejissyor ilk hujjatli filmini suratga olayotganda katta qiyinchilik chekdi, biroq asari kuchli qiziqish tortdi.",
+      "exampleRu": "Снимая свой первый документальный фильм, молодой режиссёр испытал большие трудности, но его работа привлекла сильный интерес.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_21_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Istanbul xalqaro madaniyat va kino festivali kulisida badiiy direktor, jurnalist va loyiha koordinatorining dastur va ko‘rsatkichlar yuzasidan jonli suhbati.",
+      "altRu": "Оживлённая беседа художественного директора, журналиста и координатора проекта за кулисами Стамбульского международного культурного и кинофестиваля.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_21",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_21_3",
+      "front": "Hayata geçirmek",
+      "backUz": "Hayotga tatbiq etmoq, loyihani amalda joriy qilmoq",
+      "backRu": "Воплощать в жизнь, реализовывать на практике",
+      "ipa": "[ha-ya:-TA ge-çir-mek]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "B2",
+      "example": "Üniversiteler arası ortak dijital arşiv programı, bu dönem beş yeni fakültede hayata geçirildi.",
+      "exampleUz": "Universitetlararo qo‘shma raqamli arxiv dasturi bu semestrda beshta yangi fakultetda hayotga tatbiq etildi.",
+      "exampleRu": "Межуниверситетская программа общего цифрового архива в этом семестре была воплощена в жизнь на пяти новых факультетах.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_21_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Istanbul xalqaro madaniyat va kino festivali kulisida badiiy direktor, jurnalist va loyiha koordinatorining dastur va ko‘rsatkichlar yuzasidan jonli suhbati.",
+      "altRu": "Оживлённая беседа художественного директора, журналиста и координатора проекта за кулисами Стамбульского международного культурного и кинофестиваля.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_21",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_21_4",
+      "front": "Su yüzüne çıkmak",
+      "backUz": "Yuzaga qalqib chiqmoq, yashirin haqiqat yoki dalil oshkor bo‘lmoq",
+      "backRu": "Всплывать на поверхность, раскрываться",
+      "ipa": "[SU yü-zü-ne çık-mak]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "B2",
+      "example": "Bağımsız denetim tamamlanınca bütçede yıllardır gizlenen usulsüzlükler birer birer su yüzüne çıktı.",
+      "exampleUz": "Mustaqil audit yakunlangach, budjetda yillardan beri yashirilgan qoidabuzarliklar birma-bir yuzaga chiqdi.",
+      "exampleRu": "После завершения независимого аудита скрывавшиеся годами нарушения в бюджете одно за другим всплыли на поверхность.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_21_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Istanbul xalqaro madaniyat va kino festivali kulisida badiiy direktor, jurnalist va loyiha koordinatorining dastur va ko‘rsatkichlar yuzasidan jonli suhbati.",
+      "altRu": "Оживлённая беседа художественного директора, журналиста и координатора проекта за кулисами Стамбульского международного культурного и кинофестиваля.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_21",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_21_5",
+      "front": "Nabzını tutmak",
+      "backUz": "Tomirini / kayfiyatini sezib turmoq, jamiyat yoki soha holatidan doim xabardor bo‘lmoq",
+      "backRu": "Держать руку на пульсе, чутко улавливать настроения",
+      "ipa": "[nab-zı-NI tut-mak]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "B2",
+      "example": "Deneyimli gazeteci sürekli sahaya çıkarak kentin kültürel ve toplumsal nabzını tutuyor.",
+      "exampleUz": "Tajribali jurnalist doim joylarga chiqib, shaharning madaniy va ijtimoiy pulsini sezib turadi.",
+      "exampleRu": "Опытный журналист постоянно работает в поле, держа руку на пульсе культурной и общественной жизни города.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_21_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Istanbul xalqaro madaniyat va kino festivali kulisida badiiy direktor, jurnalist va loyiha koordinatorining dastur va ko‘rsatkichlar yuzasidan jonli suhbati.",
+      "altRu": "Оживлённая беседа художественного директора, журналиста и координатора проекта за кулисами Стамбульского международного культурного и кинофестиваля.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_21",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_21_6",
+      "front": "İnce eleyip sık dokumak",
+      "backUz": "Yetti o‘lchab bir kesmoq, har bir tafsilotni o‘ta sinchiklab tekshirmoq",
+      "backRu": "Тщательно всё взвешивать, разбирать до мельчайших деталей",
+      "ipa": "[in-CE e-le-yip sık do-ku-mak]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "B2",
+      "example": "Seçki kurulu, festival programını kesinleştirmeden önce her başvuruyu ince eleyip sık dokudu.",
+      "exampleUz": "Saralash hay’ati festival dasturini tasdiqlashdan avval har bir arizani yetti o‘lchab bir kesib ko‘rib chiqdi.",
+      "exampleRu": "Прежде чем утвердить программу фестиваля, отборочное жюри досконально проверило каждую заявку.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_21_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Istanbul xalqaro madaniyat va kino festivali kulisida badiiy direktor, jurnalist va loyiha koordinatorining dastur va ko‘rsatkichlar yuzasidan jonli suhbati.",
+      "altRu": "Оживлённая беседа художественного директора, журналиста и координатора проекта за кулисами Стамбульского международного культурного и кинофестиваля.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_21",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_21_7",
+      "front": "Elini taşın altına koymak",
+      "backUz": "Mas’uliyatni zimmasiga olmoq, umumiy ishga amaliy hissa qo‘shmoq",
+      "backRu": "Брать на себя ответственность, реально вкладываться в общее дело",
+      "ipa": "[e-li-Nİ ta-şın al-tı-na koy-mak]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "B2",
+      "example": "Yerel kültür etkinliklerinin yaşatılması için belediyeden üniversitelere kadar herkesin elini taşın altına koyması gerekiyor.",
+      "exampleUz": "Mahalliy madaniy tadbirlarni saqlab qolish uchun hokimiyatdan universitetlargacha hamma mas’uliyatni zimmasiga olishi kerak.",
+      "exampleRu": "Чтобы сохранить местные культурные инициативы, от муниципалитета до университетов каждый должен взять на себя долю ответственности.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_21_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Istanbul xalqaro madaniyat va kino festivali kulisida badiiy direktor, jurnalist va loyiha koordinatorining dastur va ko‘rsatkichlar yuzasidan jonli suhbati.",
+      "altRu": "Оживлённая беседа художественного директора, журналиста и координатора проекта за кулисами Стамбульского международного культурного и кинофестиваля.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_21",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_21_8",
+      "front": "Çıtayı yükseltmek",
+      "backUz": "Sifat mezonini / talab darajasini yanada ko‘tarmoq",
+      "backRu": "Поднимать планку (качества или требований)",
+      "ipa": "[çı-ta-YI yük-selt-mek]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "B2",
+      "example": "Arşiv restorasyonları ve genç yönetmen atölyeleri bu yıl festivalde kalite çıtasını belirgin biçimde yükseltti.",
+      "exampleUz": "Arxiv restavratsiyalari va yosh rejissyorlar ustaxonalari bu yil festivalda sifat mezonini sezilarli ko‘tardi.",
+      "exampleRu": "Реставрация архивов и мастерские молодых режиссёров в этом году заметно подняли планку качества фестиваля.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_21_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Istanbul xalqaro madaniyat va kino festivali kulisida badiiy direktor, jurnalist va loyiha koordinatorining dastur va ko‘rsatkichlar yuzasidan jonli suhbati.",
+      "altRu": "Оживлённая беседа художественного директора, журналиста и координатора проекта за кулисами Стамбульского международного культурного и кинофестиваля.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_22",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_22_1",
+      "front": "Karar almak",
+      "backUz": "Qaror qabul qilmoq (*karar kabul etmek* kalkasi o‘rniga)",
+      "backRu": "Принимать решение (вместо кальки *karar kabul etmek*)",
+      "ipa": "[ka-RAR al-mak]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "B2",
+      "example": "Yönetim kurulu, uzun değerlendirmenin ardından iki yeni araştırma bursu açmak konusunda oy birliğiyle karar aldı.",
+      "exampleUz": "Boshqaruv kengashi uzoq muhokamadan so‘ng ikkita yangi tadqiqot stipendiyasi ochish borasida bir ovozdan qaror qabul qildi.",
+      "exampleRu": "После долгого обсуждения совет директоров единогласно принял решение учредить две новые исследовательские стипендии.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_22_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet seminar xonasida professor va ikki nafar magistrant doskadagi B2 esse korpusi statistikasi va sintaktik kalka namunalarini tahlil qilmoqda.",
+      "altRu": "В университетской семинарской аудитории профессор и двое магистрантов разбирают статистику корпуса эссе уровня B2 и примеры синтаксических калек на экране.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_22",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_22_2",
+      "front": "Soru yöneltmek",
+      "backUz": "Savol bermoq, rasmiy savol yo‘llamoq (*soru vermek* kalkasi o‘rniga)",
+      "backRu": "Задавать / адресовать вопрос (вместо кальки *soru vermek*)",
+      "ipa": "[so-RU yö-nelt-mek]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "B2",
+      "example": "Seminer sonunda dinleyiciler konuşmacıya derlem yöntemi hakkında ayrıntılı sorular yöneltti.",
+      "exampleUz": "Seminar yakunida tinglovchilar ma’ruzachiga korpus metodi haqida batafsil savollar berdi.",
+      "exampleRu": "В конце семинара слушатели адресовали докладчику подробные вопросы о корпусной методике.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_22_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet seminar xonasida professor va ikki nafar magistrant doskadagi B2 esse korpusi statistikasi va sintaktik kalka namunalarini tahlil qilmoqda.",
+      "altRu": "В университетской семинарской аудитории профессор и двое магистрантов разбирают статистику корпуса эссе уровня B2 и примеры синтаксических калек на экране.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_22",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_22_3",
+      "front": "Tedbir almak",
+      "backUz": "Chora ko‘rmoq (*tedbir görmek* kalkasi o‘rniga)",
+      "backRu": "Принимать меры (вместо кальки *tedbir görmek*)",
+      "ipa": "[ted-BİR al-mak]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "B2",
+      "example": "Veri güvenliği uzmanlarının uyarısı üzerine kurum, olası saldırılara karşı acil tedbirler aldı.",
+      "exampleUz": "Ma’lumotlar xavfsizligi mutaxassislarining ogohlantirishidan so‘ng tashkilot ehtimoliy hujumlarga qarshi shoshilinch choralar ko‘rdi.",
+      "exampleRu": "После предупреждения экспертов по безопасности данных ведомство приняло срочные меры против возможных атак.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_22_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet seminar xonasida professor va ikki nafar magistrant doskadagi B2 esse korpusi statistikasi va sintaktik kalka namunalarini tahlil qilmoqda.",
+      "altRu": "В университетской семинарской аудитории профессор и двое магистрантов разбирают статистику корпуса эссе уровня B2 и примеры синтаксических калек на экране.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_22",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_22_4",
+      "front": "Sonuca varmak",
+      "backUz": "Xulosaga kelmoq, natijaga erishmoq (*sonuca gelmek* kalkasi o‘rniga)",
+      "backRu": "Приходить к выводу / итогу (вместо кальки *sonuca gelmek*)",
+      "ipa": "[so-nu-CA var-mak]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "B2",
+      "example": "İki yüz kırk metni karşılaştıran araştırmacılar, hataların çoğunun bire bir çeviriden doğduğu sonucuna vardı.",
+      "exampleUz": "Ikki yuz qirqta matnni qiyoslagan tadqiqotchilar xatolarning aksariyati so‘zma-so‘z tarjimadan kelib chiqqan degan xulosaga keldi.",
+      "exampleRu": "Сопоставив двести сорок текстов, исследователи пришли к выводу, что большинство ошибок вызвано дословным переводом.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_22_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet seminar xonasida professor va ikki nafar magistrant doskadagi B2 esse korpusi statistikasi va sintaktik kalka namunalarini tahlil qilmoqda.",
+      "altRu": "В университетской семинарской аудитории профессор и двое магистрантов разбирают статистику корпуса эссе уровня B2 и примеры синтаксических калек на экране.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_22",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_22_5",
+      "front": "Maruz kalmak",
+      "backUz": "Duchor bo‘lmoq, ta’sir ostida qolmoq (-a jo‘nalish kelishigi bilan; «ma’ruza» emas!)",
+      "backRu": "Подвергаться воздействию (+ дат. п.; НЕ путать с «лекция»!)",
+      "ipa": "[ma:-RUZ kal-mak]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "B2",
+      "example": "Bire bir çeviri yapan adaylar, yazma değerlendirmesinde gereksiz puan kayıplarına maruz kalıyor.",
+      "exampleUz": "So‘zma-so‘z tarjima qiladigan nomzodlar yozuv baholashida ortiqcha ball yo‘qotishlariga duchor bo‘lmoqda.",
+      "exampleRu": "Кандидаты, прибегающие к дословному переводу, подвергаются ненужным потерям баллов при оценке письма.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_22_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet seminar xonasida professor va ikki nafar magistrant doskadagi B2 esse korpusi statistikasi va sintaktik kalka namunalarini tahlil qilmoqda.",
+      "altRu": "В университетской семинарской аудитории профессор и двое магистрантов разбирают статистику корпуса эссе уровня B2 и примеры синтаксических калек на экране.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_22",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_22_6",
+      "front": "Başa çıkmak",
+      "backUz": "Uddasidan chiqmoq, yengib o‘tmoq (-la ko‘makchisi bilan)",
+      "backRu": "Справляться с чем-либо (+ послелог ile / -la)",
+      "ipa": "[ba-ŞA çık-mak]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "B2",
+      "example": "Düzenli geri bildirim alan öğrenciler, söz dizimi kalkalarıyla çok daha kolay başa çıkıyor.",
+      "exampleUz": "Muntazam fikr-mulohaza oladigan talabalar sintaktik kalkalarni ancha oson yengib o‘tmoqda.",
+      "exampleRu": "Студенты, получающие регулярную обратную связь, гораздо легче справляются с синтаксическими кальками.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_22_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet seminar xonasida professor va ikki nafar magistrant doskadagi B2 esse korpusi statistikasi va sintaktik kalka namunalarini tahlil qilmoqda.",
+      "altRu": "В университетской семинарской аудитории профессор и двое магистрантов разбирают статистику корпуса эссе уровня B2 и примеры синтаксических калек на экране.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_22",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_22_7",
+      "front": "Anlatım bozukluğu",
+      "backUz": "Uslubiy-sintaktik xato, nutqiy buzilish",
+      "backRu": "Речевая или стилистико-синтаксическая ошибка",
+      "ipa": "[an-la-TIM bo-zuk-lu-u]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "B2",
+      "example": "Taslağı teslim etmeden önce sesli okumak, cümle içindeki pek çok anlatım bozukluğunu fark etmeyi sağlar.",
+      "exampleUz": "Qoralamani topshirishdan avval ovoz chiqarib o‘qish gap ichidagi ko‘plab uslubiy xatolarni ilg‘ashga imkon beradi.",
+      "exampleRu": "Чтение черновика вслух перед сдачей позволяет заметить многие речевые ошибки внутри предложения.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_22_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet seminar xonasida professor va ikki nafar magistrant doskadagi B2 esse korpusi statistikasi va sintaktik kalka namunalarini tahlil qilmoqda.",
+      "altRu": "В университетской семинарской аудитории профессор и двое магистрантов разбирают статистику корпуса эссе уровня B2 и примеры синтаксических калек на экране.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_22",
+    "moduleId": "tr_b2_c",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_22_8",
+      "front": "Çatı uyuşmazlığı",
+      "backUz": "Fe’l nisbatlari nomuvofiqligi (ergash va bosh gapda aniq–majhul nisbat aralashuvi)",
+      "backRu": "Несогласованность глагольных залогов (актива и пассива)",
+      "ipa": "[ça-TI u-yuş-maz-lı-ı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "B2",
+      "example": "«Belgeler incelendikten sonra başvuruda bulundular» cümlesinde edilgen ve etken yapılar çakıştığı için çatı uyuşmazlığı vardır.",
+      "exampleUz": "«Belgeler incelendikten sonra başvuruda bulundular» gapida majhul va aniq tuzilmalar to‘qnashgani uchun nisbat nomuvofiqligi mavjud.",
+      "exampleRu": "В предложении «Belgeler incelendikten sonra başvuruda bulundular» есть несогласованность залогов из-за столкновения пассива и актива.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_22_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet seminar xonasida professor va ikki nafar magistrant doskadagi B2 esse korpusi statistikasi va sintaktik kalka namunalarini tahlil qilmoqda.",
+      "altRu": "В университетской семинарской аудитории профессор и двое магистрантов разбирают статистику корпуса эссе уровня B2 и примеры синтаксических калек на экране.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
     "lessonId": "lesson_tr_c1_01",
     "moduleId": "tr_c1",
     "cefrLevel": "C1",

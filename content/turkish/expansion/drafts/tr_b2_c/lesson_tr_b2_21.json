@@ -1,0 +1,1260 @@
+{
+  "id": "lesson_tr_b2_21",
+  "skillId": "skill_tr_vocab",
+  "skillDomain": "vocab",
+  "cefrLevel": "B2",
+  "estimatedMinutes": 28,
+  "episodeTitle": "21-qism · Madaniyat festivali kulisida: ko‘p ma’noli fe’llar va ko‘chma iboralar",
+  "title": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+  "titleRu": "Многозначные глаголы, устойчивые коллокации и образные фразеологизмы",
+  "summary": "Turk tilidagi sermahsul ko‘p ma’noli fe’llar (tutmak, çekmek, atmak, kurmak, bozmak, sarmak, taşımak, beslemek, dokunmak, kesmek, çevirmek, koparmak, yakalamak), rasmiy-publitsistik kollokatsiyalar (iz bırakmak, emek vermek, anlam/önem/risk taşımak, umut beslemek, saygı duymak, ilgi/çaba/özen göstermek) hamda B2 darajasidagi obrazli iboralar (hayata geçirmek, gün ışığına çıkarmak, su yüzüne çıkmak, buzları eritmek, nabzını tutmak, ince eleyip sık dokumak, kılı kırk yarmak, elini taşın altına koymak, çıtayı yükseltmek, damgasını vurmak, çığır açmak va b.).",
+  "summaryRu": "Продуктивные многозначные глаголы турецкого языка (tutmak, çekmek, atmak, kurmak, bozmak, sarmak, taşımak, beslemek, dokunmak, kesmek, çevirmek, koparmak, yakalamak), публицистические и деловые коллокации (iz bırakmak, anlam/önem/risk taşımak, umut beslemek, saygı duymak, özen göstermek) и образные идиомы уровня B2 (hayata geçirmek, gün ışığına çıkarmak, su yüzüne çıkmak, buzları eritmek, ince eleyip sık dokumak, elini taşın altına koymak, çıtayı yükseltmek, çığır açmak и др.).",
+  "canDoUz": "Ko‘p ma’noli tayanch fe’llarni kontekstga qarab aniq kollokatsiyalarda qo‘llay olaman, madaniy-publitsistik bahslar va maqolalardagi ko‘chma ma’noli iboralarni chuqur tushunib, o‘z nutqim hamda yozma taqrizlarimda tabiiy ishlata olaman.",
+  "canDoRu": "Могу точно употреблять многозначные глаголы в устойчивых коллокациях, понимать образные фразеологизмы в культурно-публицистических дискуссиях и статьях и естественно использовать их в устной речи и письменных рецензиях.",
+  "sceneVisualId": "scene_cultural_festival",
+  "sceneVisualAltUz": "Istanbul xalqaro madaniyat va kino festivali kulisida badiiy direktor, jurnalist va loyiha koordinatorining dastur va ko‘rsatkichlar yuzasidan jonli suhbati.",
+  "sceneVisualAltRu": "Оживлённая беседа художественного директора, журналиста и координатора проекта за кулисами Стамбульского международного культурного и кинофестиваля.",
+  "hookUz": "Turk tilida bitta «çekmek» fe’li bilan ham film suratga olish («belgesel çekmek»), ham mashaqqat chekish («zorluk çekmek»), ham tomoshabin e’tiborini tortish («ilgi çekmek») mumkin; «tutmak» esa uy ijaraga olishdan tortib jamiyat kayfiyatini sezishgacha («nabzını tutmak») o‘nlab ma’no beradi! Bugun madaniyat festivali kulisida Defne, Kerem va Pelin bilan B2 darajasidagi eng boy ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma iboralarni amalda o‘rganamiz.",
+  "hookRu": "В турецком один глагол «çekmek» означает и «снимать документальный фильм» (belgesel çekmek), и «испытывать трудности» (zorluk çekmek), и «привлекать внимание» (ilgi çekmek), а «tutmak» — от аренды квартиры до «держать руку на пульсе» (nabzını tutmak)! Сегодня за кулисами культурного фестиваля вместе с Дефне, Керемом и Пелин освоим многозначные глаголы, коллокации и идиомы уровня B2.",
+  "dialogueAudioId": "audio_tr_b2_21",
+  "dialogueLines": [
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Hoş geldiniz, Kerem Bey; festival kulisinin yoğun temposunda vakit ayırdığınız için teşekkürler. Bu yıl on ikinci kez hayata geçirdiğimiz Anadolu Belgesel Günleri, özellikle genç izleyicilerin yoğun ilgi göstermesiyle önceki sezonları gölgede bıraktı.",
+      "uz": "Xush kelibsiz, Kerem bey, festival kulisining tig‘iz sur’atida vaqt ajratganingiz uchun rahmat. Bu yil o‘n ikkinchi bor hayotga tatbiq etganimiz Onado‘li Hujjatli Filmlar Kunlari ayniqsa yosh tomoshabinlarning kuchli qiziqishi bilan avvalgi mavsumlarni soyada qoldirdi.",
+      "ru": "Добро пожаловать, Керем-бей, спасибо, что нашли время в напряжённом ритме фестивального закулисья. Дни документального кино Анатолии, которые мы воплощаем в жизнь уже двенадцатый год, благодаря большому интересу молодых зрителей затмили прошлые сезоны."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Rica ederim, Defne Hanım; ben de kültürel basının bir temsilcisi olarak toplumun sanat nabzını tutmak için hep sahadayım. Az önce paylaştığınız verilere baktım: toplam seyirci sayısı geçen yıla göre yüzde otuz dört artmış, katılımcıların yüzde altmış sekizi ise otuz yaşın altındaymış. Bu ivmeyi yakalamak kolay olmasa gerek.",
+      "uz": "Arzimaydi, Defne xonim, men ham madaniy matbuot vakili sifatida jamiyatning san’at pulsini sezib turish uchun doim maydondaman. Hozirgina ulashgan ma’lumotlaringizga qaradim: jami tomoshabinlar soni o‘tgan yilga nisbatan o‘ttiz to‘rt foizga oshibdi, ishtirokchilarning oltmish sakkiz foizi esa o‘ttiz yoshdan kichik ekan. Bunday sur’atni qo‘lga kiritish oson bo‘lmasa kerak.",
+      "ru": "Не за что, Дефне-ханым, как представитель культурной прессы я всегда в гуще событий, чтобы держать руку на пульсе. Я посмотрел ваши данные: общее число зрителей выросло на тридцать четыре процента по сравнению с прошлым годом, а шестьдесят восемь процентов участников — моложе тридцати лет. Поймать такой темп наверняка непросто."
+    },
+    {
+      "speaker": "Pelin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Gerçekten de aylarca âdeta iğneyle kuyu kazmak gibi sabırlı bir hazırlık yürüttük. Seçki kurulundaki uzmanlarımız kılı kırk yararak dört yüz yirmi başvuruyu tek tek inceledi; ayrıca arşivlerde unutulmuş on dört kısa filmi de uzmanlara restore ettirip Türkçeye ve İngilizceye çevirttirdik. Emek verilmeden kalıcı bir iz bırakılmaz.",
+      "uz": "Rostdan ham oylab go‘yo igna bilan quduq qazishdek sabrli tayyorgarlik olib bordik. Saralash hay’atidagi mutaxassislarimiz qilni qirq yorib to‘rt yuz yigirmata arizani bitta-bitta ko‘rib chiqdi; qolaversa, arxivlarda unutilgan o‘n to‘rtta qisqa filmni ham mutaxassislarga restavratsiya qildirib, turk va ingliz tillariga tarjima qildirdik. Mehnat sarflanmasdan unutilmas iz qoldirilmaydi.",
+      "ru": "Действительно, мы месяцами вели кропотливую подготовку, словно копали колодец иглой. Эксперты отборочного жюри с предельной дотошностью изучили четыреста двадцать заявок, а четырнадцать забытых в архивах короткометражных фильмов мы отдали специалистам на реставрацию и перевод на турецкий и английский. Без вложенного труда невозможно оставить прочный след."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Arşiv filmlerini gün ışığına çıkarmanız gerçekten büyük bir anlam taşıyor; ne var ki açılış haftasında bilet fiyatlarına yapılan zam sosyal medyada sert bir tartışma kopardı. Hatta bazı yerel kulüpler bu kararın bardağı taşıran son damla olduğunu öne sürdü.",
+      "uz": "Arxiv filmlarini yuzaga chiqarganingiz rostdan ham katta ma’no kasb etadi; biroq ochilish haftasida chipta narxlarining oshirilishi ijtimoiy tarmoqlarda keskin bahs-munozara ko‘tardi. Hatto ayrim mahalliy klublar bu qaror sabr kosasini to‘ldirgan oxirgi tomchi bo‘lganini iddao qildi.",
+      "ru": "То, что вы вывели архивные ленты на свет, действительно имеет огромное значение; однако повышение цен на билеты в неделю открытия подняло бурю споров в соцсетях. Некоторые местные клубы даже заявили, что это решение стало последней каплей."
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Haklı bir eleştiriydi, o yüzden sessizliği bozup doğrudan izleyiciyle yüz yüze geldik. Her ne kadar salon kiraları ve telif bedelleri yüzde kırk artsa da öğrenci biletlerini yükseltmek kaş yapayım derken göz çıkarmak olacaktı. Bu nedenle eski fiyat tarifesini yürürlükten kaldırıp öğrencilere yüzde elli indirimli yeni bir kontenjan kurduk.",
+      "uz": "Asosli tanqid edi, shuning uchun sukunatni buzib to‘g‘ridan-to‘g‘ri tomoshabin bilan yuzma-yuz keldik. Zal ijaralari va mualliflik haqi qirq foizga oshgan bo‘lsa-da, talabalar chiptasini qimmatlashtirish qosh qo‘yaman deb ko‘z chiqarish bilan barobar bo‘lardi. Shu bois eski narx jadvalini bekor qilib, talabalar uchun ellik foiz chegirmali yangi kvota yo‘lga qo‘ydik.",
+      "ru": "Критика была справедливой, поэтому мы нарушили молчание и открыто встретились со зрителями лицом к лицу. Хотя аренда залов и авторские отчисления выросли на сорок процентов, поднимать цены на студенческие билеты означало бы хотеть как лучше, а сделать только хуже. Поэтому мы отменили прежний тариф и ввели новую квоту со скидкой пятьдесят процентов для студентов."
+    },
+    {
+      "speaker": "Pelin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Başlangıçta gergin bir hava vardı; oysaki ilk açık forumda şeffaf bütçe tablomuzu paylaşmamız taraflar arasındaki buzları eritti. Yerel yönetimler de elini taşın altına koyup açık hava gösterimleri için üç meydanı ücretsiz tahsis etti; bu sayede hem kurumlarla sağlam bir iletişim ağı kurduk hem de köprüleri atmadan uzlaşma sağladık.",
+      "uz": "Dastlab tarang muhit bor edi; vaholanki, birinchi ochiq forumda shaffof budjet jadvalimizni ulashishimiz tomonlar o‘rtasidagi muzni eritdi. Mahalliy hokimiyatlar ham mas’uliyatni zimmasiga olib, ochiq osmon ostidagi namoyishlar uchun uchta maydonni bepul ajratdi; shu tufayli ham tashkilotlar bilan mustahkam aloqa tarmog‘i qurdik, ham ko‘priklarni yoqmasdan kelishuvga erishdik.",
+      "ru": "Поначалу атмосфера была напряжённой, тогда как публикация прозрачной сметы на первом открытом форуме растопила лёд между сторонами. Муниципалитеты тоже взяли на себя часть ответственности и бесплатно выделили три площади для показов под открытым небом; так мы и наладили прочную сеть контактов, и достигли согласия, не сжигая мостов."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Dün akşam izlediğim genç yönetmenin belgeseli beni gerçekten çok sardı. İstanbul'da küçük bir daire tutup kısıtlı bütçeyle ilk filmini çekerken büyük zorluklar çektiğini anlattı; buna karşılık eserinin sadeliği salondaki herkesin yüreğine dokundu ve gösterim sonunda büyük bir alkış tufanı kopardı.",
+      "uz": "Kecha oqshom tomosha qilganim yosh rejissyorning hujjatli filmi meni rostdan ham juda rom etdi. U Istanbulda kichik kvartira ijaraga olib, cheklangan budjet bilan ilk filmini suratga olayotganda katta qiyinchiliklarni boshdan kechirganini aytdi; bunga javoban asarining soddaligi zaldagi barchaning qalbiga ta’sir qildi va namoyish yakunida gulduros qarsaklar ko‘tardi.",
+      "ru": "Документальный фильм молодого режиссёра, который я смотрел вчера вечером, по-настоящему меня увлёк. Он рассказал, что снял небольшую квартиру в Стамбуле и испытал немалые трудности при съёмках дебюта с ограниченным бюджетом; взамен искренность его работы тронула сердца всех в зале и сорвала шквал аплодисментов."
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "O proje bizim için hayati önem taşıyor çünkü usta sinemacıların genç yeteneklere kol kanat germesi festivalimizin temel ilkesi. Üç yıl önce kurduğumuz atölye bugün meyvesini veriyor; o atölyeden çıkan gençler artık uluslararası jürilerde söz sahibi oluyor ve her yıl çıtayı yükseltiyor.",
+      "uz": "O‘sha loyiha biz uchun hayotiy ahamiyat kasb etadi, chunki ustoz kinoijodkorlarning yosh iste’dodlarni qanoti ostiga olishi festivalimizning asosiy tamoyilidir. Uch yil avval tashkil etgan ustaxonamiz bugun mevasini bermoqda; u yerdan chiqqan yoshlar endi xalqaro hakamlar hay’atlarida so‘z egasi bo‘lmoqda va har yili sifat mezonini ko‘tarmoqda.",
+      "ru": "Этот проект имеет для нас жизненно важное значение, ведь поддержка молодых талантов со стороны мастеров кино — базовый принцип фестиваля. Мастерская, созданная три года назад, сегодня приносит плоды: её выпускники уже имеют право голоса в международных жюри и каждый год поднимают планку."
+    },
+    {
+      "speaker": "Pelin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Üstelik bu yıl teknik denetimlerde hiç ateşle oynamadık; gösterimlerden önce bütün ses ve altyazı dosyalarını bağımsız bir ekibe denetlettirdik. Küçük bir senkron hatası bile salondaki büyüyü bozar ve aylarca gösterilen çabayı gölgeler; o yüzden her ayrıntıda ince eleyip sık dokumaya özen gösteriyoruz.",
+      "uz": "Qolaversa, bu yil texnik tekshiruvlarda aslo o‘t bilan o‘ynashmadik; namoyishlardan oldin barcha ovoz va subtitr fayllarini mustaqil jamoaga tekshirtirdik. Kichik bir sinxron xatosi ham zaldagi sehrli muhitni buzadi va oylab ko‘rsatilgan sa’y-harakatga soya soladi; shu bois har bir detalda yetti o‘lchab bir kesishga e’tibor qaratamiz.",
+      "ru": "Более того, в этом году мы не стали играть с огнём в технических проверках: перед показами мы поручили независимой команде перепроверить все аудио- и субтитровые файлы. Даже мелкий рассинхрон разрушит атмосферу зала и сведёт на нет месяцы усилий, поэтому мы проявляем тщательность и выверяем каждую мелочь."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Peki önümüzdeki yıl başka şehirlerde de kök salmayı düşünüyor musunuz? Bütçe disiplini korunduğu takdirde bölgesel gösterimlerin kent kültüründe gerçek bir çığır açacağına dair güçlü bir umut besliyorum zira Anadolu'da bağımsız sinemaya büyük bir açlık var.",
+      "uz": "Xo‘sh, kelasi yili boshqa shaharlarda ham ildiz otishni o‘ylayapsizlarmi? Budjet intizomi saqlangan taqdirda hududiy namoyishlar shahar madaniyatida chinakam yangi davr ochishiga kuchli umid bog‘layapman; zero Onado‘lida mustaqil kinoga katta chanqoqlik bor.",
+      "ru": "А планируете ли вы пустить корни и в других городах в следующем году? Я питаю сильную надежду, что при сохранении бюджетной дисциплины региональные показы совершат настоящий прорыв в городской культуре, ибо в Анатолии огромный запрос на независимое кино."
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Kesinlikle, şimdiden üç üniversiteyle ortak kültür protokolünün temelini attık ve rektörlerle birlikte protokolün altına imza attık. Bu ölçekte bir genişleme elbette lojistik risk taşır; ne var ki kıdemli danışmanlarımızın ağırlığını koyması ve yerel ekiplerin emeğine saygı duymamız sayesinde sağlıklı bir büyüme hedefliyoruz.",
+      "uz": "Albatta, hozirdanoq uchta universitet bilan qo‘shma madaniy bayonnomaga poydevor qo‘ydik va rektorlar bilan birga imzo chekdik. Bunday ko‘lamdagi kengayish, albatta, logistik xavf tug‘diradi; biroq tajribali maslahatchilarimizning o‘z nufuzini ishga solishi va mahalliy jamoalar mehnatini hurmat qilishimiz tufayli barqaror o‘sishni ko‘zlayapmiz.",
+      "ru": "Безусловно, мы уже заложили основу совместного культурного протокола с тремя университетами и подписали его вместе с ректорами. Расширение такого масштаба, конечно, несёт логистические риски, однако благодаря авторитетному участию наших старших консультантов и уважению к труду местных команд мы нацелены на устойчивый рост."
+    },
+    {
+      "speaker": "Pelin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Katkılarınız ve yapıcı sorularınız için çok teşekkür ederiz, Kerem Bey. Akşamki kapanış töreninde sürpriz bir arşiv gösterimi daha su yüzüne çıkacak; umarız bu gece de döneme damgasını vuran bir buluşma olarak hafızalarda yer eder.",
+      "uz": "Hissangiz va mazmunli savollaringiz uchun katta rahmat, Kerem bey. Kechki yopilish marosimida yana bir kutilmagan arxiv namoyishi yuzaga chiqadi; umid qilamizki, bu oqshom ham davrga o‘z muhrini bosgan uchrashuv sifatida xotiralarda qoladi.",
+      "ru": "Большое спасибо за ваш вклад и содержательные вопросы, Керем-бей. На вечерней церемонии закрытия всплывёт ещё один неожиданный архивный показ; надеемся, этот вечер тоже останется в памяти как знаковое событие сезона."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_b2_21_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Festival kulisidagi suhbatga ko‘ra chipta narxlari bo‘yicha bahs («tartışma») qanday hal qilindi va festival ko‘rsatkichlari nimani ko‘rsatmoqda?",
+    "textRu": "Согласно беседе за кулисами фестиваля, как удалось разрешить спор из-за цен на билеты и о чём говорят показатели посещаемости?",
+    "options": [
+      "Tomoshabinlar soni 34% ga kamaydi va tashkilotchilar talabalar chiptasini 40% ga oshirishga majbur bo‘ldi",
+      "Tomoshabinlar soni 34% ga oshdi (68% i 30 yoshdan kichik); ochiq forumda shaffof budjet ulashilib muz eritildi, eski tarif bekor qilindi va talabalarga 50% chegirmali kvota hamda 3 ta bepul ochiq maydon ajratildi",
+      "Tashkilotchilar mahalliy klublar bilan barcha ko‘priklarni yoqib, barcha ochiq osmon ostidagi namoyishlarni bekor qildi",
+      "Arxiv filmlari restavratsiyasi to‘xtatildi va festival kelasi yili faqat bitta zalda o‘tkazilishi e’lon qilindi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kerem tomoshabinlar 34% oshganini va 68% i 30 yoshdan kichikligini aytadi; Defne va Pelin esa eski tarif kuchdan qoldirilib («yürürlükten kaldırılıp») talabalarga 50% chegirma joriy etilganini, ochiq forumda budjet ko‘rsatilib o‘rtadagi muz eritilganini («buzları eritmek») va mahalliy hokimiyat 3 ta maydonni bepul ajratganini tushuntiradi.",
+    "explanationRu": "Керем отмечает рост аудитории на 34% (68% моложе 30 лет); Дефне и Пелин объясняют, что прежний тариф отменили, ввели студенческую скидку 50%, растопили лёд публикацией прозрачной сметы на открытом форуме, а муниципалитеты выделили три бесплатные площади.",
+    "explanations": [
+      "Aksincha, tomoshabinlar 34% ga oshgan; 40% — zal ijarasi va mualliflik haqi o‘sishi, chipta narxi emas.",
+      "To‘g‘ri! Barcha sonli ma’lumotlar (34%, 68%, 50% chegirma, 3 maydon) va murosa qadamlari dialogga to‘liq mos.",
+      "Pelin aynan «köprüleri atmadan uzlaşma sağladık» va uchta maydon ochiq namoyishga berilganini aytadi.",
+      "14 ta arxiv filmi restavratsiya qilingan va kelasi yili 3 ta universitet bilan kengayish rejalashtirilgan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Ko‘p ma’noli fe’llar · B2",
+      "badgeRu": "Многозначные глаголы · B2",
+      "title": "Bitta tayanch fe’l — o‘nlab kasbiy ma’no: tutmak, çekmek, atmak, kurmak, bozmak",
+      "titleRu": "Один базовый глагол — десятки профессиональных значений",
+      "turkishText": "daire tutmak · sözünü tutmak · nabzını tutmak  |  belgesel çekmek · zorluk çekmek · ilgi çekmek  |  imza atmak · temelini atmak  |  iletişim ağı kurmak  |  sessizliği bozmak",
+      "pronunciation": "«tutmak · çekmek · atmak · kurmak · bozmak · kesmek · çevirmek»",
+      "uzExplanation": "B2 darajasida yangi murakkab so‘zlarni yodlashdan ko‘ra tanish tayanch fe’llarning ko‘chma va kollokatsion quvvatini bilish nutqni keskin tabiiylashtiradi: «tutmak» (ijaraga olmoq, va’dani saqlamoq, tomirini sezmoq), «çekmek» (film olmoq, mashaqqat chekmoq, diqqat tortmoq), «atmak» (imzo chekmoq, poydevor qo‘ymoq), «bozmak» (sukunat/muvozanatni buzmoq, pul maydalamoq), «kesmek» (jarima yozmoq, yo‘lni to‘smoq), «çevirmek» (tarjima qilmoq, mavzuni burmoq).",
+      "ruExplanation": "На уровне B2 естественность речи определяется знанием переносных и коллокационных значений базовых глаголов: «tutmak» (снять жильё, сдержать слово, держать руку на пульсе), «çekmek» (снять фильм, испытать трудности, привлечь внимание), «atmak» (поставить подпись, заложить основу), «bozmak» (нарушить тишину/баланс, разменять деньги), «kesmek» (выписать штраф, перекрыть дорогу), «çevirmek» (перевести текст, сменить тему)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Abstrakt kollokatsiyalar · B2",
+      "badgeRu": "Абстрактные коллокации · B2",
+      "title": "Qaysi abstrakt ot qaysi fe’l bilan birikadi?",
+      "titleRu": "Какое абстрактное существительное с каким глаголом сочетается?",
+      "turkishText": "anlam / önem / risk taşımak  |  umut / saygı / güven beslemek  |  saygı duymak  |  ilgi / çaba / özen göstermek  |  emek vermek  |  iz bırakmak",
+      "pronunciation": "[an-LAM ta-şı-mak · u-MUT bes-le-mek · ö-ZEN gös-ter-mek · e-MEK ver-mek]",
+      "uzExplanation": "Turk tilida mavhum tushunchalar tasodifiy «yapmak/etmek» fe’llari bilan emas, o‘ziga xos tayanch fe’llar bilan birikadi: xavf, ahamiyat va ma’no «taşımak» (olib yurmoq/ega bo‘lmoq); umid, shubha va ehtirom «beslemek» (ko‘ngilda oziqlantirib saqlamoq); qiziqish, sa’y-harakat va sinchkovlik «göstermek» (namoyon etmoq); mehnat esa «emek vermek» bilan qo‘llanadi.",
+      "ruExplanation": "В турецком абстрактные понятия требуют строго своих опорных глаголов, а не универсального «yapmak»: смысл/важность/риск сочетаются с «taşımak», надежда/доверие — с «beslemek», уважение — с «saygı duymak», интерес/усилия/тщательность — с «göstermek», труд — с «emek vermek»."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Ko‘chma iboralar · 1-guruh",
+      "badgeRu": "Образные идиомы · Группа 1",
+      "title": "Loyiha, tadqiqot, sinchkovlik va mas’uliyat iboralari",
+      "titleRu": "Идиомы реализации, исследования, тщательности и ответственности",
+      "turkishText": "hayata geçirmek · gün ışığına çıkarmak · su yüzüne çıkmak · ince eleyip sık dokumak · kılı kırk yarmak · iğneyle kuyu kazmak · elini taşın altına koymak",
+      "pronunciation": "[ha-ya:-TA ge-çir-mek · in-CE e-le-yip sık do-ku-mak · kı-LI kırk yar-mak]",
+      "uzExplanation": "«hayata geçirmek» — g‘oyani amalda joriy etmoq; «gün ışığına çıkarmak» — yashirin/unutilgan narsani kashf qilib ommaga chiqarmoq; «su yüzüne çıkmak» — sirli holat o‘zi oshkor bo‘lmoq; «ince eleyip sık dokumak» va «kılı kırk yarmak» — mayda tafsilotlargacha o‘ta sinchiklab tekshirmoq; «iğneyle kuyu kazmak» — nihoyatda sabr talab qiluvchi mashaqqatli mehnat; «elini taşın altına koymak» — umumiy ishda mas’uliyatni bo‘yniga olmoq.",
+      "ruExplanation": "«hayata geçirmek» — воплотить в жизнь; «gün ışığına çıkarmak» — вывести на свет, обнаружить; «su yüzüne çıkmak» — всплыть на поверхность; «ince eleyip sık dokumak» и «kılı kırk yarmak» — разбирать до тонкостей; «iğneyle kuyu kazmak» — кропотливый титанический труд; «elini taşın altına koymak» — взять на себя долю ответственности."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Ko‘chma iboralar · 2-guruh",
+      "badgeRu": "Образные идиомы · Группа 2",
+      "title": "Ta’sir, keskin burilish va yuksak natija iboralari",
+      "titleRu": "Идиомы влияния, перелома и высокого результата",
+      "turkishText": "buzları eritmek · köprüleri atmak · bardağı taşıran son damla · ateşle oynamak · kök salmak · meyvesini vermek · çıtayı yükseltmek · gölgede bırakmak · damgasını vurmak · çığır açmak · kaş yapayım derken göz çıkarmak",
+      "pronunciation": "[buz-la-RI e-rit-mek · çı-ta-YI yük-selt-mek · çı-IR aç-mak]",
+      "uzExplanation": "«buzları eritmek» — o‘rtadagi sovuqlikni yo‘qotmoq; «köprüleri atmak» — aloqani uzil-kesil uzmoq; «kök salmak» — chuqur ildiz otmoq; «meyvesini vermek» — samara bermoq; «çıtayı yükseltmek» — sifat mezonini ko‘tarmoq; «gölgede bırakmak» — boshqalardan yaqqol ustun kelmoq; «damgasını vurmak» — davrga muhr bosmoq; «çığır açmak» — yangi davr ochmoq; «kaş yapayım derken göz çıkarmak» — yaxshilayman deb battar buzmoq.",
+      "ruExplanation": "«buzları eritmek» — растопить лёд; «köprüleri atmak» — сжечь мосты; «kök salmak» — пустить корни; «meyvesini vermek» — принести плоды; «çıtayı yükseltmek» — поднять планку; «gölgede bırakmak» — затмить; «damgasını vurmak» — наложить отпечаток на эпоху; «çığır açmak» — совершить прорыв; «kaş yapayım derken göz çıkarmak» — хотеть как лучше, а сделать хуже."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Kollokatsiya muvozanati",
+      "badgeRu": "Узбекский ↔ Турецкий · Коллокации",
+      "title": "«qilish / qo‘yish / olish» kalkasi o‘rniga haqiqiy turkcha fe’llar",
+      "titleRu": "Настоящие турецкие глаголы вместо калек с узбекского",
+      "turkishText": "daire tutmak (❌ daire kiralama yapmak)  |  film çekmek (❌ film almak)  |  imza atmak (❌ imza koymak)  |  önem taşımak (❌ önem yapmak)",
+      "pronunciation": "Har bir otni o‘zining tabiiy turkcha fe’l jufti bilan birga yodlang!",
+      "uzExplanation": "O‘zbek tilida «filmga olmoq», «imzo qo‘ymoq», «jarima yozmoq», «qarsak ko‘tarmoq», «e’tibor bermoq» kabi birikmalar boshqa fe’llar bilan tuziladi. Turkchada esa «belgesel çekmek», «imza atmak», «ceza kesmek», «alkış tufanı koparmak», «özen göstermek», «hayati önem taşımak» ishlatiladi. «yakalamak» esa nafaqat «tutib olmoq», balki «başarı / ritim / ışık yakalamak» (muvaffaqiyat/ritmni ilg‘amoq) ma’nosida juda faoldir.",
+      "ruExplanation": "Узбекские модели вроде «имзо қўймоқ» или «фильмга олмоқ» нельзя переводить буквально: в турецком говорят «imza atmak», «belgesel çekmek», «ceza kesmek», «alkış tufanı koparmak», «özen göstermek», «önem taşımak», а «yakalamak» активно используется в смысле «поймать ритм / добиться успеха».",
+      "wrongUzbekTransfer": "Yeni bir daire kiralama yaptık, film aldık ve protokole imza koyduk. (❌)",
+      "naturalTurkish": "Yeni bir daire tuttuk, belgesel çektik ve protokolün altına imza attık."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Madaniyat va fe’l tuzoqlari!",
+      "badgeRu": "Ложные друзья · Культура и глаголы!",
+      "title": "para bozmak ≠ pulni buzmoq!  temsil ≠ masal!  sanat ≠ sanoat!",
+      "titleRu": "para bozmak — разменять деньги, temsil — спектакль/представительство, sanat — искусство!",
+      "turkishText": "para bozmak  |  tiyatro temsili  |  kültür ve sanat festivali  |  sanayi (sanoat)",
+      "pronunciation": "[pa-RA boz-mak = pul maydalamoq · tem-SİL = spektakl/vakillik · sa-NAT = san’at]",
+      "uzExplanation": "1) Turk tilida «para bozmak» — pulni buzib yuborish emas, balki yirik kupyurani mayda pulga almashtirishdir! 2) O‘zbekcha «tamsil» (masal, allegoriya) turkchada «fabl / mesel» deyiladi; turkcha «temsil» esa teatr spektakli («akşam temsili») yoki vakillikni anglatadi. 3) «sanat» — san’at (ijod), «sanoat» (ishlab chiqarish) esa turkchada «sanayi» dir!",
+      "ruExplanation": "1) «para bozmak» — не «портить/тратить деньги», а разменивать крупную купюру на мелочь. 2) Узб. «tamsil» (басня/аллегория) по-турецки — «fabl / mesel», а тур. «temsil» означает театральный спектакль или представительство. 3) «sanat» — искусство, а промышленность («sanoat») — «sanayi».",
+      "wrongUzbekTransfer": "Kültür ve sanayi festivalinde akşam masalı izledik, gişede parayı mahvettik. (❌)",
+      "naturalTurkish": "Kültür ve sanat festivalinde akşam temsilini izledik, gişede büyük banknotu bozduk."
+    }
+  ],
+  "grammarLab": {
+    "title": "Sifat mezonini ko‘tarish zanjiri: yüksel → yükselt → yükseltil → yükseltilme → yükseltilmesi",
+    "titleRu": "Цепочка повышения планки качества: yüksel → yükselt → yükseltil → yükseltilme → yükseltilmesi",
+    "root": "yüksel",
+    "rootMeaningUz": "ko‘tarilmoq, yuksalmoq",
+    "rootMeaningRu": "подниматься, повышаться",
+    "harmonyType": "2-way + 4-way",
+    "chain": [
+      {
+        "suffix": "-t",
+        "surfaceForm": "yükselt",
+        "triggerVowel": "e (ince) + l → -t (orttirma)",
+        "ruleNoteUz": "Ko‘p bo‘g‘inli «-l» bilan tugagan o‘timsiz fe’lga «-t» orttirma nisbat qo‘shilib «ko‘tarmoq» (çıtayı yükseltmek) ma’nosini beradi.",
+        "ruleNoteRu": "К многосложной основе на «-l» добавляется каузатив «-t», образуя переходный глагол «поднимать» (çıtayı yükseltmek).",
+        "meaningUz": "ko‘tarmoq (mezonni/darajani)",
+        "meaningRu": "поднимать (планку/уровень)"
+      },
+      {
+        "suffix": "-il",
+        "surfaceForm": "yükseltil",
+        "triggerVowel": "e (ince, düz) → -il (majhul)",
+        "ruleNoteUz": "Orttirma asosga «-il» majhul nisbat qo‘shilib, «ko‘tarilmoq (kimdir tomonidan)» rasmiy shaklini hosil qiladi.",
+        "ruleNoteRu": "Пассивный аффикс «-il» образует форму «быть поднятым / повышаться (кем-то)».",
+        "meaningUz": "ko‘tarilmoq (tashkilot/jamoa tomonidan)",
+        "meaningRu": "повышаться (в страдательном залоге)"
+      },
+      {
+        "suffix": "-me",
+        "surfaceForm": "yükseltilme",
+        "triggerVowel": "i (ince) → -me (harakat nomi)",
+        "ruleNoteUz": "Ingichka unlidan keyin «-me» harakat nomi qo‘shilib, «ko‘tarilish jarayoni» otini yaratadi.",
+        "ruleNoteRu": "После мягкой гласной аффикс «-me» образует отглагольное имя «повышение».",
+        "meaningUz": "ko‘tarilish, yuksaltirilish",
+        "meaningRu": "повышение (процесс)"
+      },
+      {
+        "suffix": "-si",
+        "surfaceForm": "yükseltilmesi",
+        "triggerVowel": "e (ince, düz) + unli → -si (3-shaxs egalik)",
+        "ruleNoteUz": "Unli bilan tugagan harakat nomiga «-si» egalik qo‘shilib, ichma-ich akademik birikma («kalite çıtasının yükseltilmesi») tuzadi.",
+        "ruleNoteRu": "Притяжательный аффикс «-si» завершает изафетную конструкцию («kalite çıtasının yükseltilmesi»).",
+        "meaningUz": "uning ko‘tarilishi (sifat mezonining ko‘tarilishi)",
+        "meaningRu": "его повышение (повышение планки качества)"
+      }
+    ],
+    "challengePromptUz": "Mavhum otlar bilan to‘g‘ri kollokatsion fe’lni tanlab gapni yakunlang:",
+    "challengePromptRu": "Выберите глагол, образующий точную турецкую коллокацию с абстрактным существительным:",
+    "challengeStem": "Arkeologların yıllarca emek vererek gün ışığına çıkardığı bu el yazmaları, yalnızca tarihî değil aynı zamanda derin bir kültürel anlam ___.",
+    "challengeOptions": [
+      "taşıyor",
+      "yapıyor",
+      "bozuyor",
+      "kesiyor"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "Turk tilida «anlam», «önem» va «risk» kabi mavhum otlar «taşımak» fe’li bilan turg‘un kollokatsiya hosil qiladi: «kültürel anlam taşıyor».",
+    "explanationRu": "В турецком языке абстрактные существительные «anlam», «önem», «risk» образуют устойчивую коллокацию с глаголом «taşımak»: «kültürel anlam taşıyor»."
+  },
+  "speaking": {
+    "scenario": "Madaniyat festivali taqdimotida yosh ijodkorlar loyihasini ko‘p ma’noli fe’llar va ko‘chma iboralar bilan baholash",
+    "scenarioRu": "Оценка молодёжного проекта на презентации культурного фестиваля с использованием многозначных глаголов и идиом",
+    "targetPhrase": "Genç yönetmenlerin yıllarca emek vererek çektikleri bu belgeseller büyük bir kültürel anlam taşıyor ve festivalde çıtayı yükselterek döneme damgasını vuruyor.",
+    "pronunciationGuide": "[genç yö-net-men-le-RİN yıl-LAR-ca e-MEK ve-re-rek çek-tik-le-Rİ bu bel-ge-sel-LER bü-YÜK bir kül-tü-REL an-LAM ta-ŞI-yor ve fes-ti-val-DE çı-ta-YI yük-sel-te-rek dö-ne-ME dam-ga-sı-nı vu-RU-yor]",
+    "meaningUz": "Yosh rejissyorlar yillar davomida mehnat sarflab suratga olgan bu hujjatli filmlar katta madaniy ma’no kasb etadi hamda festivalda sifat mezonini ko‘tarib davrga o‘z muhrini bosmoqda.",
+    "meaningRu": "Эти документальные фильмы, снятые молодыми режиссёрами с многолетним трудом, имеют большое культурное значение и, поднимая планку фестиваля, оставляют знаковый след в эпохе.",
+    "roleplayPromptTr": "Bu yılki kültür festivalinde genç sanatçıların projeleri sizce neden bu kadar yoğun ilgi çekti ve gelecek sezon için nasıl bir beklenti besliyorsunuz?",
+    "roleplayPromptUz": "Bu yilgi madaniyat festivalida yosh san’atkorlarning loyihalari sizningcha nima uchun bunchalik katta qiziqish tortdi va kelasi mavsumdan qanday umid bog‘layapsiz?",
+    "roleplayPromptRu": "Как вы считаете, почему проекты молодых деятелей искусства на нынешнем культурном фестивале привлекли столько внимания и какие ожидания вы питаете на следующий сезон?",
+    "modelReplies": [
+      "Genç ekiplerin her ayrıntıda ince eleyip sık dokuması ve toplumun nabzını tutan özgün hikâyeler çekmesi izleyicinin yüreğine dokundu. Destek fonları korunduğu takdirde bu hareketin diğer şehirlerde de kök salacağına dair güçlü bir umut besliyorum.",
+      "Usta isimlerin gençlere kol kanat germesi nihayet meyvesini verdi ve mütevazı bütçeli yapımlar yüksek bütçeli işleri gölgede bıraktı. Gelecek sezon yerel yönetimler de elini taşın altına koyarsa festival gerçekten çığır açacaktır."
+    ],
+    "tipsUz": [
+      "«ince eleyip sık dokumak» va «elini taşın altına koymak» kabi iboralarni bo‘lib-bo‘lib emas, bitta ritmik oqimda ayting — shunda nutqingiz ona tilida so‘zlashuvchinikidek ravon chiqadi.",
+      "«çığır açmak» [çı-IR aç-mak] iborasida «ğ» tovushi oldingi «ı» ni biroz cho‘zadi; «anlam taşımak» da urg‘uni «an-LAM» bo‘g‘inida ushlang."
+    ],
+    "tipsRu": [
+      "Произносите устойчивые идиомы вроде «ince eleyip sık dokumak» и «elini taşın altına koymak» единым ритмическим блоком без искусственных пауз внутри.",
+      "В сочетании «çığır açmak» буква «ğ» мягко удлиняет предшествующую «ı»; в «anlam taşımak» сохраняйте смысловой акцент на «anlam»."
+    ]
+  },
+  "reading": {
+    "title": "Kültür Festivallerinin Nabzını Tutmak: Emek, Özen ve Çıtayı Yükselten Yerel Girişimler",
+    "titleRu": "Держать руку на пульсе культурных фестивалей: труд, тщательность и местные инициативы, поднимающие планку",
+    "passageTr": "Son on yılda Anadolu'nun farklı kentlerinde kök salan bağımsız kültür ve belgesel festivalleri, yalnızca büyük metropollerde yoğunlaşan sanat hayatının dengesini belirgin biçimde değiştirmektedir. Kültür Politikaları Gözlemevinin 2026 yılında kırk iki yerel festivali kapsayan kapsamlı raporuna göre, son dört sezonda toplam izleyici katılımı yüzde kırk iki artmış; üstelik bu katılımcıların yüzde altmış dördünü on sekiz ile otuz yaş arasındaki gençler oluşturmuştur. Araştırmacılar, yerel tarih ile çağdaş toplumsal meselelerin nabzını tutan programların yüksek bütçeli ticari gösterileri bile gölgede bıraktığını vurgulamaktadır.\n\nBu başarının arka planında tesadüfi bir popülerlik değil, yıllarca büyük emek vererek oluşturulan sabırlı bir kurumsal kültür yatmaktadır. Örneğin Eskişehir ve Bursa'daki sinema kolektifleri, taşra arşivlerinde unutulmuş eski belgesel makaralarını gün ışığına çıkarmak için âdeta iğneyle kuyu kazmak zorunda kalmıştır. Her ne kadar başlangıçta teknik donanım ve finansman konusunda ciddi zorluklar çekilse de ekipler hiçbir aşamada kalite anlayışından vazgeçmemiştir. Gösterime alınacak her kopya önce bağımsız laboratuvarlara incelettirilmiş, ardından farklı dillerde altyazı ekipleri kurulup titizlikle çevirttirilmiştir. Uzmanlar, seçki sürecinde kılı kırk yararak ve her ayrıntıda ince eleyip sık dokuyarak hareket edildiğinde küçük bütçeli bir etkinliğin bile uluslararası alanda ses getirebileceğini belirtmektedir.\n\nNe var ki hızlı büyüme süreci kendi içinde önemli yönetsel sınavlar ve mali riskler taşımaktadır. Raporda incelenen yedi farklı festivalde, sponsorluk anlaşmazlıkları ve şeffaf olmayan bilet politikaları yüzünden kamuoyunda hararetli tartışmalar koparıldığı görülmüştür. Kimi organizasyonlar maliyetleri dengelemek isterken öğrenci indirimlerini daraltarak tam anlamıyla kaş yapayım derken göz çıkarmış, bu adım ise izleyici toplulukları için bardağı taşıran son damla olmuştur. Oysaki kriz anlarında sessizliği bozup doğrudan kent sakinleriyle yüz yüze gelinen, açık bütçe paylaşımıyla buzları eritmeye özen gösterilen festivallerde kurumlar arası köprüleri atmadan yapıcı bir orta yol bulunabilmiştir.\n\nBuna karşılık belediyelerin, üniversitelerin ve sivil inisiyatiflerin birlikte elini taşın altına koyduğu kentlerde beş yıl önce atılan temeller bugün somut meyvesini vermektedir. Deneyimli sanatçıların genç yönetmenlere kol kanat gerdiği atölyeler sayesinde yeni bir kuşak hem ulusal hem de uluslararası kurullarda söz sahibi hâline gelmiştir. Yerel ekiplerin emeğine saygı duyulduğu ve sürdürülebilir destek mekanizmaları hayata geçirildiği takdirde, bu kültür hareketlerinin önümüzdeki on yılda Türkiye'nin sanat ekosisteminde gerçek bir çığır açarak döneme damgasını vuracağına dair güçlü bir umut beslenmektedir.",
+    "question": {
+      "id": "q_tr_b2_21_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Kültür Politikaları Gözlemevining 2026-yilgi 42 ta festival bo‘yicha hisobotida qanday asosiy ko‘rsatkich va sabab qayd etilgan?",
+      "textRu": "Какие основные показатели и причины отмечены в отчёте Обсерватории культурной политики (2026) по 42 местным фестивалям?",
+      "options": [
+        "Tomoshabinlar ishtiroki so‘nggi to‘rt mavsumda 42% ga oshgan, ularning 64% ini 18–30 yoshlilar tashkil etgan va mahalliy tarix hamda dolzarb masalalar pulsini sezgan dasturlar tijoriy shoularni ham soyada qoldirgan",
+        "Ishtirokchilar soni faqat yirik metropollarda 64% ga ko‘paygan, Onado‘li shaharlarida esa 42% ga pasaygan",
+        "Mahalliy festivallar faqat katta budjetli tijoriy filmlarni namoyish qilgani uchungina yoshlar e’tiborini tortgan",
+        "Hisobotda 18–30 yoshli tomoshabinlar mustaqil hujjatli filmlarga deyarli qiziqish bildirmagani aniqlangan"
+      ],
+      "correctIndex": 0,
+      "explanation": "1-xatboshida 42 ta mahalliy festivalda to‘rt mavsumda ishtirok 42% ga oshgani, qatnashchilarning 64% i 18–30 yoshdagilar ekani va mahalliy tarix hamda zamonaviy masalalar pulsini sezib turuvchi («nabzını tutan») dasturlar yuqori budjetli tijoriy shoularni ham soyada qoldirgani («gölgede bırakmak») ko‘rsatilgan.",
+      "explanationRu": "В первом абзаце указано: за четыре сезона аудитория 42 местных фестивалей выросла на 42%, 64% зрителей — молодёжь 18–30 лет, а программы, держащие руку на пульсе локальной истории и социальных тем, затмили даже высокобюджетные коммерческие шоу.",
+      "explanations": [
+        "To‘g‘ri! 42% o‘sish, 64% yoshlar ulushi va «nabzını tutmak / gölgede bırakmak» mazmuni matnga aniq mos.",
+        "Aksincha, aynan Onado‘lidagi mahalliy festivallar san’at hayoti muvozanatini o‘zgartirib 42% o‘sishga erishgan.",
+        "Matnda kichik budjetli, mahalliy va dolzarb mavzudagi dasturlar tijoriy shoularni soyada qoldirgani yozilgan.",
+        "18–30 yoshdagilar ishtirokchilarning asosiy qismini (64%) tashkil etgan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_b2_21_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning 3-xatboshisida ayrim festivallarga nisbatan «kaş yapayım derken göz çıkarmak» va «bardağı taşıran son damla» iboralari qaysi harakatni tasvirlash uchun ishlatilgan?",
+        "textRu": "Для описания какого шага организаторов в третьем абзаце использованы идиомы «kaş yapayım derken göz çıkarmak» и «bardağı taşıran son damla»?",
+        "options": [
+          "Arxiv filmlarini chet tillariga tarjima qildirib, mustaqil laboratoriyalarda tekshirtirishni",
+          "Xarajatlarni muvozanatlash bahonasida talabalar chegirmalarini qisqartirish oqibatida vaziyatni yanada yomonlashtirib, tomoshabinlar sabrini to‘ldirishni",
+          "Ochiq budjet hisobotini e’lon qilib, shahar aholisi bilan yuzma-yuz uchrashuv o‘tkazishni",
+          "Mahalliy universitetlar bilan besh yillik qo‘shma ustaxona tashkil etishni"
+        ],
+        "correctIndex": 1,
+        "explanation": "3-xatboshida xarajatlarni qoplamoqchi bo‘lib talabalar chegirmasini qisqartirish («öğrenci indirimlerini daraltarak») yaxshilash o‘rniga zarar keltirgani («kaş yapayım derken göz çıkarmış») va tomoshabinlar uchun «bardağı taşıran son damla» bo‘lgani yozilgan.",
+        "explanationRu": "В третьем абзаце сказано, что попытка сбалансировать расходы за счёт сокращения студенческих скидок дала обратный эффект («kaş yapayım derken göz çıkarmış») и стала для зрителей «последней каплей».",
+        "explanations": [
+          "Arxiv filmlarini tekshirtirish va tarjima qildirish 2-xatboshida ijobiy sinchkovlik namunasi sifatida berilgan.",
+          "To‘g‘ri! Chegirmalarni qisqartirish oqibatida norozilik avj olgani aynan shu ikki ibora bilan ifodalangan.",
+          "Ochiq budjet ulashish va yuzma-yuz uchrashuv inqirozni yumshatish («buzları eritmek») yo‘li sifatida keltirilgan.",
+          "Ustaxonalar 4-xatboshida «meyvesini vermek» va «kol kanat germek» bilan bog‘langan."
+        ]
+      },
+      {
+        "id": "q_tr_b2_21_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matn yakuniga ko‘ra madaniy harakatlarning kelgusi o‘n yilda «çığır açarak döneme damgasını vurması» qaysi asosiy shartga bog‘langan?",
+        "textRu": "С каким главным условием в финале статьи связано то, что культурные движения совершат прорыв («çığır açmak») и наложат отпечаток на эпоху?",
+        "options": [
+          "Barcha mahalliy festivallarni faqat bitta yirik metropolga ko‘chirib, homiylarni cheklash shartiga",
+          "Mahalliy jamoalar mehnatini hurmat qilish («emeğine saygı duyulduğu») va barqaror qo‘llab-quvvatlash mexanizmlarini hayotga tatbiq etish («hayata geçirildiği takdirde») shartiga",
+          "Arxiv filmlarini namoyishdan chiqarib, faqat tijoriy chipta narxlarini oshirish shartiga",
+          "Ustoz san’atkorlarni hakamlar hay’atidan chetlatish va barcha ko‘priklarni uzish shartiga"
+        ],
+        "correctIndex": 1,
+        "explanation": "Oxirgi gapda «Yerel ekiplerin emeğine saygı duyulduğu ve sürdürülebilir destek mekanizmaları hayata geçirildiği takdirde» ushbu harakatlar san’at ekotizimida yangi davr ochishi ta’kidlangan.",
+        "explanationRu": "В последнем предложении чётко названо условие: «при условии уважения к труду местных команд и воплощения устойчивых механизмов поддержки».",
+        "explanations": [
+          "Matn aynan metropol monopoliyasidan Onado‘li shaharlariga yoyilishni ijobiy hodisa deb baholaydi.",
+          "To‘g‘ri! «-dığı takdirde» shart tuzilmasi aynan mahalliy mehnatga hurmat va barqaror qo‘llab-quvvatlashni ko‘rsatadi.",
+          "Chipta narxini oshirish va arxivni chiqarish matndagi xulosalarga butunlay zid.",
+          "Matnda tajribali san’atkorlar yoshlarga «kol kanat gerdiği» va «köprüleri atmadan» hamkorlik qilingani ijobiy baholangan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_b2_21_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "medium",
+      "text": "Loyihani amalda joriy etish ma’nosini beruvchi turg‘un turkcha iboradagi tushib qolgan so‘zni yozing («hayotga tatbiq etildi»):",
+      "textRu": "Впишите недостающее слово в устойчивую турецкую идиому со значением «был воплощён в жизнь»:",
+      "blankTemplate": "— Yıllardır taslak aşamasında bekleyen açık hava belgesel festivali sonunda uygulandı mı?\n— Evet, belediye ve üniversitenin ortak desteğiyle bu yaz nihayet ___ geçirildi.",
+      "acceptedAnswers": [
+        "hayata",
+        "Hayata"
+      ],
+      "explanation": "«hayata geçirmek» (hayotga tatbiq etmoq) iborasi majhul nisbatda «hayata geçirilmek» shaklida qo‘llanadi: «nihayet hayata geçirildi».",
+      "explanationRu": "Идиома «hayata geçirmek» (воплотить в жизнь) в страдательном залоге принимает форму «hayata geçirildi».",
+      "wrongFeedback": "«hayotga tatbiq etmoq» iborasi jo‘nalish kelishigidagi «hayat + -a» bilan tuziladi: hayata.",
+      "wrongFeedbackRu": "Идиома «воплотить в жизнь» строится с дательным падежом от «hayat»: hayata."
+    },
+    "freePrompt": {
+      "id": "q_tr_b2_21_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 150,
+      "text": "Kamida 150 so‘zlik turkcha madaniy sharh / taqriz («Yerel Bir Kültür Festivali Değerlendirmesi») yozing. Matnda quyidagilarni tabiiy birlashtiring: 1) kamida 3 ta ko‘p ma’noli fe’l kollokatsiyasi («belgesel/film çekmek», «imza atmak», «iletişim ağı kurmak», «anlam/önem/risk taşımak», «umut beslemek»); 2) kamida 4 ta ko‘chma ibora («hayata geçirmek», «gün ışığına çıkarmak», «ince eleyip sık dokumak», «elini taşın altına koymak», «meyvesini vermek», «çıtayı yükseltmek», «gölgede bırakmak», «damgasını vurmak»); 3) B2 darajali bog‘lovchilar («her ne kadar ... -sa da», «ne var ki», «buna karşılık», «-dığı takdirde») va kamida bitta aniq raqamli kuzatuv.",
+      "textRu": "Напишите на турецком языке культурную рецензию / обзор («Yerel Bir Kültür Festivali Değerlendirmesi») объёмом не менее 150 слов. Включите: 1) минимум 3 коллокации с многозначными глаголами («belgesel/film çekmek», «imza atmak», «iletişim ağı kurmak», «anlam/önem/risk taşımak», «umut beslemek»); 2) минимум 4 образные идиомы («hayata geçirmek», «gün ışığına çıkarmak», «ince eleyip sık dokumak», «elini taşın altına koymak», «meyvesini vermek», «çıtayı yükseltmek», «gölgede bırakmak», «damgasını vurmak»); 3) союзы уровня B2 («her ne kadar ... -sa da», «ne var ki», «buna karşılık», «-dığı takdirde») и хотя бы один конкретный числовой факт.",
+      "contextSnippet": "Qolip: Geçtiğimiz hafta hayata geçirilen ... festivali ... büyük bir kültürel anlam taşıyor. | Her ne kadar ... zorluklar çekilse de ... | Ne var ki ... | Buna karşılık ... elini taşın altına koymasıyla ... | ... korunduğu takdirde ... çığır açacağına dair güçlü bir umut besliyorum.",
+      "sampleResponse": "Geçtiğimiz hafta kentimizde sekizinci kez hayata geçirilen Genç Sinema ve Kültür Günleri, yerel sanat hayatının nabzını tutmak açısından büyük bir kültürel anlam taşıyor. Açıklanan verilere göre bu sezon izleyici sayısı geçen yıla kıyasla yüzde otuz sekiz artarak on dört bine ulaştı. Her ne kadar organizasyon ekibi sınırlı bütçe ve salon yetersizliği nedeniyle ciddi zorluklar çekse de seçki kurulunun kılı kırk yararak hazırladığı program yüksek bütçeli ticari etkinlikleri bile gölgede bıraktı.\n\nÖzellikle üniversite öğrencilerinin büyük emek vererek çektikleri kısa belgeseller, salondaki izleyicilerin yüreğine derinden dokundu ve gösterim sonunda coşkulu bir alkış tufanı kopardı. Ayrıca unutulmuş kent arşivlerini gün ışığına çıkaran sergi için tüm belgeler uzmanlara incelettirilip iki dilde metinlere çevirttirilmiş; bu titiz çalışma festivalde kalite çıtasını belirgin biçimde yükseltti.\n\nNe var ki ilk günlerde yaşanan kayıt aksaklıkları kısa süreli bir tartışma kopardı; oysaki yönetim hızlıca sessizliği bozup şeffaf bilgi paylaşımıyla taraflar arasındaki buzları eritti. Buna karşılık belediyenin, yerel kütüphanelerin ve gönüllülerin elini taşın altına koymasıyla kurulan sağlam iletişim ağı kısa sürede meyvesini verdi. Usta isimlerin gençlere kol kanat germesi ve sürdürülebilir destek fonlarının korunması sağlandığı takdirde, bu özgün girişimin gelecek yıllarda da döneme damgasını vurarak bölgesel kültür yaşamında çığır açacağına dair güçlü bir umut besliyorum.",
+      "rubricCriteria": [
+        {
+          "id": "b2_21_w_c1",
+          "labelUz": "Kamida 150 ta turkcha so‘z hamda mantiqiy taqriz tuzilmasi (kirish/raqamli baho → ijobiy yutuqlar → muammo va yechim → kelajak istiqboli)",
+          "labelRu": "Не менее 150 турецких слов и связная структура рецензии (введение с фактом → сильные стороны → проблема и решение → перспектива)"
+        },
+        {
+          "id": "b2_21_w_c2",
+          "labelUz": "Kamida 3 ta ko‘p ma’noli fe’l kollokatsiyasi («çekmek», «taşımak», «kurmak», «beslemek», «koparmak» va b.) tabiiy qo‘llangan",
+          "labelRu": "Естественно употреблены минимум 3 коллокации с многозначными глаголами («çekmek», «taşımak», «kurmak», «beslemek», «koparmak» и др.)"
+        },
+        {
+          "id": "b2_21_w_c3",
+          "labelUz": "Kamida 4 ta B2 ko‘chma iborasi («hayata geçirmek», «gün ışığına çıkarmak», «elini taşın altına koymak», «çıtayı yükseltmek», «damgasını vurmak» va b.) kontekstga aniq mos",
+          "labelRu": "Контекстно точно использованы минимум 4 образные идиомы уровня B2"
+        },
+        {
+          "id": "b2_21_w_c4",
+          "labelUz": "B2 bog‘lovchilari («her ne kadar ... -sa da», «ne var ki», «oysaki», «buna karşılık», «-dığı takdirde») va murakkab fe’l shakllari xatosiz ishlatilgan",
+          "labelRu": "Безошибочно применены союзы B2 и сложные глагольные конструкции"
+        }
+      ],
+      "explanation": "Namunaviy taqrizda 200 ga yaqin turkcha so‘z ichida raqamli dalil (38% o‘sish, 14 ming tomoshabin), ko‘p ma’noli fe’llar (nabzını tutmak, zorluk çekmek, belgesel çekmek, anlam taşımak, iletişim ağı kurmak, umut beslemek), ko‘chma iboralar (hayata geçirmek, kılı kırk yarmak, gölgede bırakmak, gün ışığına çıkarmak, çıtayı yükseltmek, buzları eritmek, elini taşın altına koymak, meyvesini vermek, kol kanat germek, damgasını vurmak, çığır açmak) hamda ikki karra orttirma shakllari (incelettirilip, çevirttirilmiş) uyg‘un ishlatilgan.",
+      "explanationRu": "В образце рецензии гармонично соединены числовые данные, многозначные глаголы, образные идиомы, двойной каузатив и союзы уровня B2."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_b2_21_trap",
+      "skillDomain": "vocab",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek talaba «Universitetga yaqin kvartira ijaraga oldik, hujjatli film suratga oldik, bayonnomaga imzo qo‘ydik va bu loyiha katta ahamiyatga ega» gapida 4 ta tayanch fe’lni so‘zma-so‘z tarjima qilib xato qildi. Eng tabiiy turkcha variantni tanlang:",
+      "textRu": "Учащийся допустил 4 дословные кальки с узбекского в выборе опорных глаголов (арендовать квартиру, снять документальный фильм, поставить подпись, иметь большое значение). Выберите наиболее естественный турецкий вариант:",
+      "sentenceWithError": "Üniversiteye yakın bir daire kiralama yaptık, belgesel aldık, protokole imza koyduk ve bu proje büyük önem yapıyor.",
+      "options": [
+        "Üniversiteye yakın bir daire tuttuk, belgesel çektik, protokole imza attık ve bu proje büyük önem taşıyor.",
+        "Üniversiteye yakın bir daire çektik, belgesel tuttuk, protokole imza kestik ve bu proje büyük önem bozuyor.",
+        "Üniversiteye yakın bir daire tuttuk, belgesel aldık, protokole imza koyduk ve bu proje büyük önem taşıyor.",
+        "Üniversiteye yakın bir daire kurduk, belgesel çevirdik, protokole imza besledik ve bu proje büyük önem sarıyor."
+      ],
+      "correctIndex": 0,
+      "explanation": "Turk tilida kvartira ijaraga olish = «daire tutmak», hujjatli film suratga olish = «belgesel çekmek», imzo qo‘yish = «imza atmak», katta ahamiyatga ega bo‘lish = «büyük önem taşımak».",
+      "explanationRu": "Идиоматичные турецкие коллокации: «daire tutmak» (снять квартиру), «belgesel çekmek» (снять документальный фильм), «imza atmak» (поставить подпись), «büyük önem taşımak» (иметь большое значение).",
+      "explanations": [
+        "To‘g‘ri! To‘rtala tayanch fe’l ham (tutmak, çekmek, atmak, taşımak) o‘zining haqiqiy turkcha kollokatsiyasida qo‘llangan.",
+        "Fe’llar butunlay almashtirib yuborilgan: «daire çekmek», «imza kesmek», «önem bozmak» ma’nosiz.",
+        "«belgesel aldık» va «imza koyduk» kalkalari tuzatilmagan.",
+        "«daire kurmak», «imza beslemek» va «önem sarmak» noto‘g‘ri kollokatsiyalar."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_b2_21_001",
+      "lemma": "tutmak",
+      "pos": "fiil",
+      "uz": "ushlamoq; ijaraga olmoq; tutmoq (va’da/hisob/yo‘l/o‘rin)",
+      "ru": "держать; снимать (жильё); соблюдать; занимать (время/место)",
+      "exampleTr": "İzmir'de sahile yakın bir atölye tuttuktan sonra verdiği sözü tutup her hafta düzenli sergi notu paylaştı.",
+      "exampleUz": "Izmirda sohilga yaqin ustaxona ijaraga olganidan so‘ng va’dasida turib, har hafta muntazam ko‘rgazma qaydlarini ulashdi.",
+      "exampleRu": "Сняв мастерскую у побережья в Измире, он сдержал обещание и каждую неделю регулярно делился заметками о выставках.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_002",
+      "lemma": "çekmek",
+      "pos": "fiil",
+      "uz": "tortmoq; suratga/filmga olmoq; chekmoq (azob/qiyinchilik); o‘ziga jalb qilmoq",
+      "ru": "тянуть; снимать (фото/видео); испытывать (трудности); привлекать",
+      "exampleTr": "Genç yönetmen ilk belgeselini çekerken büyük maddi zorluklar çekti ama eseri uluslararası festivallerin ilgisini çekti.",
+      "exampleUz": "Yosh rejissyor ilk hujjatli filmini suratga olayotganda katta moddiy qiyinchiliklarni boshdan kechirdi, biroq asari xalqaro festivallar e’tiborini tortdi.",
+      "exampleRu": "Снимая свой первый документальный фильм, молодой режиссёр испытал немалые финансовые трудности, но его работа привлекла внимание международных фестивалей.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_003",
+      "lemma": "atmak",
+      "pos": "fiil",
+      "uz": "otmoq, tashlamoq; qo‘ymoq (imzo/qadam/poydevor); urmoq (yurak); mubolag‘a qilmoq",
+      "ru": "бросать; ставить (подпись); закладывать (основу); биться (о сердце)",
+      "exampleTr": "İki üniversite ortak araştırma merkezinin temelini attı ve rektörler protokolün altına heyecanla imza attı.",
+      "exampleUz": "Ikki universitet qo‘shma tadqiqot markazining poydevorini qo‘ydi va rektorlar bayonnoma ostiga hayajon bilan imzo chekdi.",
+      "exampleRu": "Два университета заложили основу совместного исследовательского центра, и ректоры с воодушевлением поставили подписи под протоколом.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_004",
+      "lemma": "kurmak",
+      "pos": "fiil",
+      "uz": "qurmoq, barpo etmoq; o‘rnatmoq (aloqa/tizim/dastur); tuzmoq (jumla/reja)",
+      "ru": "строить; учреждать; устанавливать (связь/систему); составлять",
+      "exampleTr": "Ekip önce sağlam bir iletişim ağı kurdu ve ardından uluslararası ortaklarla uzun vadeli iş birliği planları kurmaya başladı.",
+      "exampleUz": "Jamoa avval mustahkam aloqa tarmog‘ini yo‘lga qo‘ydi, so‘ng xalqaro hamkorlar bilan uzoq muddatli hamkorlik rejalarini tuza boshladi.",
+      "exampleRu": "Команда сначала наладила прочную сеть коммуникаций, а затем приступила к выстраиванию долгосрочных планов с зарубежными партнёрами.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_005",
+      "lemma": "bozmak",
+      "pos": "fiil",
+      "uz": "buzmoq; maydalamoq (pul); kayfiyatni/tinchlikni buzmoq; bekor qilmoq (bitim/sukut)",
+      "ru": "портить; разменивать (деньги); нарушать (тишину/баланс); расторгать",
+      "exampleTr": "Uzun süren sessizliği bozan başkan, haksız rekabetin piyasadaki güven dengesini bozduğunu açıkça dile getirdi.",
+      "exampleUz": "Uzoq davom etgan sukunatni buzgan rais nohalol raqobat bozordagi ishonch muvozanatini izdan chiqarayotganini ochiq aytdi.",
+      "exampleRu": "Нарушив затянувшееся молчание, председатель прямо заявил, что недобросовестная конкуренция нарушает баланс доверия на рынке.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_006",
+      "lemma": "sarmak",
+      "pos": "fiil",
+      "uz": "o‘ramoq; qamrab olmoq (hayajon/qo‘rquv/tutun); qiziqtirib qo‘ymoq",
+      "ru": "заворачивать; охватывать (чувство/огонь); увлекать, захватывать",
+      "exampleTr": "Açılış gecesinde salonu derin bir heyecan sararken genç yönetmenin akıcı kurgusu da bütün izleyicileri fazlasıyla sardı.",
+      "exampleUz": "Ochilish kechasida zalni chuqur hayajon qamrab olar ekan, yosh rejissyorning ravon montaji ham barcha tomoshabinlarni o‘ziga rom etdi.",
+      "exampleRu": "Пока в вечер открытия зал охватывало глубокое волнение, динамичный монтаж молодого режиссёра целиком увлёк всех зрителей.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_007",
+      "lemma": "taşımak",
+      "pos": "fiil",
+      "uz": "tashimoq; ega bo‘lmoq (ma’no/xavf/ahamiyat/mas’uliyat)",
+      "ru": "нести, перевозить; иметь (значение/риск/ответственность)",
+      "exampleTr": "Kamu görevinde bulunan her yönetici, imzaladığı kararların toplumsal sonuçlarına dair ağır bir sorumluluk taşır.",
+      "exampleUz": "Davlat lavozimida ishlaydigan har bir rahbar imzolagan qarorlarining ijtimoiy oqibatlari uchun og‘ir mas’uliyatga ega bo‘ladi.",
+      "exampleRu": "Каждый руководитель на государственной службе несёт серьёзную ответственность за социальные последствия подписываемых им решений.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_008",
+      "lemma": "beslemek",
+      "pos": "fiil",
+      "uz": "boqmoq, oziqlantirmoq; ko‘ngilda saqlamoq (umid/ishonch/shubha/hurmat)",
+      "ru": "кормить; питать (надежду/уважение/сомнение)",
+      "exampleTr": "Yıllarca aynı enstitüde çalışan araştırmacılar birbirlerinin emeğine derin bir saygı ve mesleki güven besliyordu.",
+      "exampleUz": "Yillar davomida bitta institutda ishlagan tadqiqotchilar bir-birlarining mehnatiga chuqur hurmat va kasbiy ishonch saqlardi.",
+      "exampleRu": "Исследователи, годами работавшие в одном институте, питали глубокое уважение и профессиональное доверие к труду друг друга.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_009",
+      "lemma": "dokunmak",
+      "pos": "fiil",
+      "uz": "tegmoq; salbiy ta’sir qilmoq (sog‘liqqa); ko‘ngilga ta’sir etmoq; daxl qilmoq",
+      "ru": "прикасаться; вредить (здоровью); трогать (душу); затрагивать",
+      "exampleTr": "Filmde yaşlı bir ustanın mesleğine veda ettiği sahne salondaki pek çok izleyicinin yüreğine derinden dokundu.",
+      "exampleUz": "Filmda keksa ustaning o‘z kasbi bilan xayrlashgan sahnasi zaldagi ko‘plab tomoshabinlarning qalbiga chuqur ta’sir qildi.",
+      "exampleRu": "Сцена в фильме, где пожилой мастер прощается со своим ремеслом, глубоко тронула сердца многих зрителей в зале.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_010",
+      "lemma": "kesmek",
+      "pos": "fiil",
+      "uz": "kesmoq; to‘xtatmoq (aloqa/yo‘l/ovoz); belgilamoq (jarima/hisob/hukm)",
+      "ru": "резать; прекращать (связь); преграждать; выписывать (штраф/счёт)",
+      "exampleTr": "Trafik denetim ekipleri hatalı park eden sürücüye ceza kesti ve bölgedeki geçici yol çalışması ulaşımı bir saatliğine kesti.",
+      "exampleUz": "Yo‘l nazorati xodimlari noto‘g‘ri to‘xtagan haydovchiga jarima yozdi va hududdagi vaqtinchalik ta’mirlash harakatni bir soatga to‘xtatdi.",
+      "exampleRu": "Инспекторы выписали штраф водителю за неправильную парковку, а временные дорожные работы на час перекрыли движение.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_011",
+      "lemma": "çevirmek",
+      "pos": "fiil",
+      "uz": "aylantirmoq, burmoq; tarjima qilmoq; rad etmoq / ortga qaytarmoq; boshqarmoq",
+      "ru": "поворачивать; переводить (текст); разворачивать; управлять",
+      "exampleTr": "Edebiyatçı, Özbek edebiyatının seçkin bir romanını Türkçeye çevirdi ve söyleşide konuyu hızla genç yazarların sorunlarına çevirdi.",
+      "exampleUz": "Adabiyotshunos o‘zbek adabiyotining sara romanini turk tiliga tarjima qildi va suhbatda mavzuni tezda yosh yozuvchilar muammolariga burdi.",
+      "exampleRu": "Литературовед перевёл выдающийся роман узбекской литературы на турецкий язык, а в беседе быстро перевёл разговор на проблемы молодых писателей.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_012",
+      "lemma": "koparmak",
+      "pos": "fiil",
+      "uz": "uzmoq; ko‘tarmoq (shovqin/qiyomat); qo‘lga kiritmoq (imtiyoz/olqish)",
+      "ru": "отрывать; поднимать (шум/скандал); срывать (аплодисменты); выбивать",
+      "exampleTr": "Tiyatro oyuncusunun final tiradı büyük bir alkış tufanı kopardı; öte yandan bilet zamları sosyal medyada geniş bir tartışma kopardı.",
+      "exampleUz": "Teatr aktyorining yakuniy monologi gulduros qarsaklarga sabab bo‘ldi; boshqa tomondan chipta narxi oshishi ijtimoiy tarmoqlarda katta shov-shuv ko‘tardi.",
+      "exampleRu": "Финальный монолог актёра сорвал бурю аплодисментов, тогда как повышение цен на билеты подняло широкую волну споров в соцсетях.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_013",
+      "lemma": "yakalamak",
+      "pos": "fiil",
+      "uz": "tutib olmoq; ilg‘amoq (imkoniyat/ritm/ma’no/o‘xshashlik)",
+      "ru": "ловить; улавливать (ритм/смысл); ловить (момент/шанс)",
+      "exampleTr": "Genç fotoğrafçı gün doğumunda eşsiz bir ışık yakaladı ve bu kareyle uluslararası yarışmada büyük bir başarı yakaladı.",
+      "exampleUz": "Yosh fotosuratchi quyosh chiqishida betakror yorug‘lik lahzasini tuta oldi va ushbu kadr bilan xalqaro tanlovda katta muvaffaqiyatga erishdi.",
+      "exampleRu": "Молодой фотограф поймал на рассвете уникальный свет и с этим кадром добился большого успеха на международном конкурсе.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_014",
+      "lemma": "iz bırakmak",
+      "pos": "deyim",
+      "uz": "chuqur iz qoldirmoq, unutilmas ta’sir qilmoq",
+      "ru": "оставлять глубокий след (в памяти/истории)",
+      "exampleTr": "Üniversitedeki ilk hocamızın eleştirel okuma dersleri, meslek hayatımız boyunca düşünme biçimimizde kalıcı bir iz bıraktı.",
+      "exampleUz": "Universitetdagi birinchi ustozimizning tanqidiy o‘qish darslari kasbiy hayotimiz davomida fikrlash tarzimizda o‘chmas iz qoldirdi.",
+      "exampleRu": "Уроки критического чтения нашего первого университетского преподавателя оставили неизгладимый след в нашем образе мышления.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_015",
+      "lemma": "emek vermek",
+      "pos": "deyim",
+      "uz": "mehnat sarflamoq, kuch va vaqt bag‘ishlamoq",
+      "ru": "вкладывать труд, прилагать силы",
+      "exampleTr": "Aylarca büyük emek vererek hazırladıkları çeviri sözlüğü, dil öğrencileri arasında kısa sürede temel başvuru kaynağı oldu.",
+      "exampleUz": "Oylab katta mehnat sarflab tayyorlagan tarjima lug‘atlari qisqa muddatda til o‘rganuvchilarning asosiy qo‘llanmasiga aylandi.",
+      "exampleRu": "Переводной словарь, в который они месяцами вкладывали огромный труд, вскоре стал основным справочником для изучающих язык.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_016",
+      "lemma": "anlam taşımak",
+      "pos": "deyim",
+      "uz": "ma’no kasb etmoq, ramziy yoki amaliy ahamiyatga ega bo‘lmoq",
+      "ru": "иметь смысл / значение",
+      "exampleTr": "Tarihî köprünün iki yakayı yeniden yaya trafiğine açması, mahalle sakinleri için yalnızca ulaşım değil kültürel bir anlam taşıyor.",
+      "exampleUz": "Tarixiy ko‘prikning ikki qirg‘oqni yana piyodalar uchun bog‘lashi mahalla aholisi uchun nafaqat transport, balki madaniy ma’no ham kasb etadi.",
+      "exampleRu": "Возобновление пешеходного движения по историческому мосту имеет для жителей района не только транспортное, но и культурное значение.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_017",
+      "lemma": "önem taşımak",
+      "pos": "deyim",
+      "uz": "muhim ahamiyat kasb etmoq",
+      "ru": "иметь большое значение, быть важным",
+      "exampleTr": "Doğal afet öncesinde düzenli tatbikatların yapılması, kriz anında panik yerine koordineli hareket edilmesi açısından hayati önem taşır.",
+      "exampleUz": "Tabiiy ofatdan oldin muntazam mashg‘ulotlar o‘tkazilishi inqiroz paytida vahima o‘rniga uyg‘un harakat qilish uchun hayotiy ahamiyat kasb etadi.",
+      "exampleRu": "Регулярные учения до стихийного бедствия имеют жизненно важное значение для слаженных действий вместо паники в кризисный момент.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_018",
+      "lemma": "risk taşımak",
+      "pos": "deyim",
+      "uz": "xavf tug‘dirmoq, tavakkalchilikni o‘z ichiga olmoq",
+      "ru": "нести риск, быть сопряжённым с риском",
+      "exampleTr": "Yeterli zemin etüdü yapılmadan yüksek katlı bina inşa etmek deprem kuşağındaki şehirlerde son derece yüksek risk taşır.",
+      "exampleUz": "Yetarli geologik tekshiruvsiz ko‘p qavatli bino qurish seysmik hududlardagi shaharlarda nihoyatda katta xavf tug‘diradi.",
+      "exampleRu": "Возведение высотных зданий без должного геологического обследования несёт крайне высокий риск в сейсмоопасных городах.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_019",
+      "lemma": "umut beslemek",
+      "pos": "deyim",
+      "uz": "umid bog‘lamoq, ishonch bilan kutmoq",
+      "ru": "питать надежду",
+      "exampleTr": "Genç bilim insanları, yeni kurulan araştırma fonunun uluslararası ortak projeleri artıracağına dair güçlü bir umut besliyor.",
+      "exampleUz": "Yosh olimlar yangi tashkil etilgan tadqiqot jamg‘armasi xalqaro qo‘shma loyihalarni ko‘paytirishiga katta umid bog‘lamoqda.",
+      "exampleRu": "Молодые учёные питают твёрдую надежду на то, что новый исследовательский фонд расширит число международных совместных проектов.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_020",
+      "lemma": "saygı duymak",
+      "pos": "deyim",
+      "uz": "hurmat qilmoq, ehtirom ko‘rsatmoq",
+      "ru": "испытывать уважение, уважать",
+      "exampleTr": "Farklı bir sonuca ulaşsanız bile karşı tarafın samimi emeğine ve düşünce özgürlüğüne saygı duymak olgunluğun göstergesidir.",
+      "exampleUz": "Boshqa xulosaga kelsangiz ham, qarshi tomonning samimiy mehnati va fikr erkinligini hurmat qilish yetuklik belgisidir.",
+      "exampleRu": "Даже если вы приходите к иному выводу, уважать искренний труд и свободу мысли оппонента — признак зрелости.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_021",
+      "lemma": "ilgi göstermek",
+      "pos": "deyim",
+      "uz": "qiziqish bildirmoq, e’tibor ko‘rsatmoq",
+      "ru": "проявлять интерес",
+      "exampleTr": "Belediyenin açtığı ücretsiz geleneksel el sanatları atölyelerine özellikle üniversite öğrencileri yoğun ilgi gösterdi.",
+      "exampleUz": "Hokimiyat ochgan bepul an’anaviy hunarmandchilik ustaxonalariga ayniqsa universitet talabalari katta qiziqish bildirdi.",
+      "exampleRu": "К открытым муниципалитетом бесплатным мастерским традиционных ремёсел особенно большой интерес проявили студенты университетов.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_022",
+      "lemma": "çaba göstermek",
+      "pos": "deyim",
+      "uz": "sa’y-harakat ko‘rsatmoq, intilmoq",
+      "ru": "прилагать усилия, стараться",
+      "exampleTr": "İki kardeş şehir arasındaki kültürel bağları güçlendirmek için dernek gönüllüleri yıl boyunca olağanüstü çaba gösterdi.",
+      "exampleUz": "Ikki birodar shahar o‘rtasidagi madaniy rishtalarni mustahkamlash uchun jamiyat ko‘ngillilari yil davomida katta sa’y-harakat ko‘rsatdi.",
+      "exampleRu": "Чтобы укрепить культурные связи между двумя городами-побратимами, волонтёры ассоциации в течение всего года прилагали огромные усилия.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_023",
+      "lemma": "özen göstermek",
+      "pos": "deyim",
+      "uz": "e’tibor va qunt bilan yondashmoq, sinchkovlik qilmoq",
+      "ru": "проявлять заботу / тщательность / внимание",
+      "exampleTr": "Resmî yazışmalarda noktalama işaretlerine ve hitap kurallarına özen göstermek kurumsal ciddiyetin ayrılmaz parçasıdır.",
+      "exampleUz": "Rasmiy yozishmalarda tinish belgilari va murojaat qoidalariga e’tibor bilan yondashish korporativ jiddiylikning ajralmas qismidir.",
+      "exampleRu": "Тщательное соблюдение правил пунктуации и обращений в деловой переписке — неотъемлемая часть корпоративной культуры.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_024",
+      "lemma": "hayata geçirmek",
+      "pos": "deyim",
+      "uz": "hayotga tatbiq etmoq, amalga oshirmoq",
+      "ru": "воплощать в жизнь, реализовывать",
+      "exampleTr": "Belediyenin sıfır atık ve geri dönüşüm stratejisi, üç aylık pilot aşamanın ardından tüm ilçelerde hayata geçirildi.",
+      "exampleUz": "Hokimiyatning chiqindisiz va qayta ishlash strategiyasi uch oylik tajriba bosqichidan so‘ng barcha tumanlarda hayotga tatbiq etildi.",
+      "exampleRu": "Стратегия муниципалитета «ноль отходов» и переработки после трёхмесячного пилотного этапа была воплощена в жизнь во всех районах.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_025",
+      "lemma": "gün ışığına çıkarmak",
+      "pos": "deyim",
+      "uz": "yuzaga chiqarmoq, oshkor / kashf etmoq",
+      "ru": "выводить на свет, обнаруживать, обнародовать",
+      "exampleTr": "Arkeologlar, bölgede üç yıl süren kazılarla Orta Çağ'dan kalma benzersiz bir kervansaray kalıntısını gün ışığına çıkardı.",
+      "exampleUz": "Arxeologlar hududda uch yil davom etgan qazishmalar bilan O‘rta asrlardan qolgan betakror karvonsaroy qoldiqlarini yuzaga chiqardi.",
+      "exampleRu": "За три года раскопок в регионе археологи вывели на свет уникальные руины средневекового караван-сарая.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_026",
+      "lemma": "su yüzüne çıkmak",
+      "pos": "deyim",
+      "uz": "yuzaga qalqib chiqmoq, yashirin haqiqat oshkor bo‘lmoq",
+      "ru": "всплывать на поверхность, раскрываться",
+      "exampleTr": "Bağımsız mali denetim tamamlandıktan sonra şirket hesaplarında yıllardır gizlenen usulsüzlükler birer birer su yüzüne çıktı.",
+      "exampleUz": "Mustaqil moliyaviy audit yakunlangach, kompaniya hisoblarida yillardan beri yashirilgan qoidabuzarliklar birma-bir yuzaga chiqdi.",
+      "exampleRu": "После завершения независимого аудита скрывавшиеся годами нарушения в отчётности компании одно за другим всплыли на поверхность.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_027",
+      "lemma": "buzları eritmek",
+      "pos": "deyim",
+      "uz": "muzni eritmoq, o‘rtadagi sovuqlikni yo‘qotmoq",
+      "ru": "растопить лёд, снять напряжение в общении",
+      "exampleTr": "Resmî görüşmenin başındaki gergin havayı ev sahibinin samimi bir anısı ve esprisiyle buzları eritmesi dağıttı.",
+      "exampleUz": "Rasmiy uchrashuv boshidagi tarang muhit mezbonning samimiy xotirasi va hazili bilan o‘rtadagi muzni eritishi natijasida tarqaldi.",
+      "exampleRu": "Напряжённую атмосферу в начале официальной встречи разрядило то, что хозяин растопил лёд искренним воспоминанием и шуткой.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_028",
+      "lemma": "köprüleri atmak",
+      "pos": "deyim",
+      "uz": "barcha ko‘priklarni yoqmoq, aloqani butunlay uzmoq",
+      "ru": "сжечь мосты, полностью разорвать отношения",
+      "exampleTr": "İş hayatında yaşanan bir anlaşmazlık yüzünden eski ortaklarla hemen köprüleri atmak yerine diyaloğa açık kalmak daha akıllıcadır.",
+      "exampleUz": "Ish faoliyatidagi bir kelishmovchilik tufayli eski hamkorlar bilan darhol barcha ko‘priklarni yoqish o‘rniga muloqotga ochiq qolish oqilonaroqdir.",
+      "exampleRu": "Из-за делового разногласия разумнее сохранять готовность к диалогу, чем сразу сжигать мосты с прежними партнёрами.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_029",
+      "lemma": "nabzını tutmak",
+      "pos": "deyim",
+      "uz": "tomirini / kayfiyatini sezib turmoq, vaziyatdan doim xabardor bo‘lmoq",
+      "ru": "держать руку на пульсе, чутко улавливать настроения",
+      "exampleTr": "Başarılı bir gazeteci ofiste oturmak yerine sürekli sahaya çıkarak toplumun gerçek sorunlarının nabzını tutar.",
+      "exampleUz": "Muvaffaqiyatli jurnalist ofisda o‘tirish o‘rniga doim joylarga chiqib, jamiyatning asl muammolari pulsini sezib turadi.",
+      "exampleRu": "Успешный журналист не сидит в офисе, а постоянно работает в поле и держит руку на пульсе реальных проблем общества.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_030",
+      "lemma": "bardağı taşıran son damla",
+      "pos": "deyim",
+      "uz": "sabr kosasini to‘ldirgan oxirgi tomchi",
+      "ru": "последняя капля, переполнившая чашу терпения",
+      "exampleTr": "Aylardır ertelenen zam görüşmelerinin ardından hafta sonu zorunlu mesai kararı çalışanlar için bardağı taşıran son damla oldu.",
+      "exampleUz": "Oylab kechiktirilgan maosh muzokaralaridan so‘ng dam olish kunidagi majburiy qo‘shimcha ish qarori xodimlar uchun sabr kosasini to‘ldirgan oxirgi tomchi bo‘ldi.",
+      "exampleRu": "После многомесячных переносов переговоров о зарплате решение об обязательной работе в выходные стало для сотрудников последней каплей.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_031",
+      "lemma": "ince eleyip sık dokumak",
+      "pos": "deyim",
+      "uz": "yetti o‘lchab bir kesmoq, juda sinchiklab ko‘rib chiqmoq",
+      "ru": "тщательно всё взвешивать, разбирать до мелочей",
+      "exampleTr": "Hukuk ekibi, uluslararası lisans sözleşmesini imzalamadan önce her maddeyi ince eleyip sık dokuyarak olası açıkları kapattı.",
+      "exampleUz": "Huquqshunoslar jamoasi xalqaro litsenziya shartnomasini imzolashdan oldin har bir bandni sinchiklab tekshirib, ehtimoliy bo‘shliqlarni yopdi.",
+      "exampleRu": "Юристы перед подписанием международного лицензионного договора досконально проверили каждый пункт и устранили возможные лазейки.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_032",
+      "lemma": "kılı kırk yarmak",
+      "pos": "deyim",
+      "uz": "qilni qirq yormoq, o‘ta mayda tafsilotlargacha e’tibor bermoq",
+      "ru": "проявлять предельную дотошность, разбирать до тонкостей",
+      "exampleTr": "Tarihî eserin restorasyonunda mimarlar kılı kırk yararak her taşın orijinal harç karışımını laboratuvarda analiz ettirdi.",
+      "exampleUz": "Tarixiy obidani restavratsiya qilishda me’morlar qilni qirq yorib, har bir toshning asl qorishma tarkibini laboratoriyada tahlil qildirdi.",
+      "exampleRu": "При реставрации исторического памятника архитекторы проявили предельную дотошность и проверили в лаборатории состав исходного раствора.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_033",
+      "lemma": "elini taşın altına koymak",
+      "pos": "deyim",
+      "uz": "mas’uliyatni zimmasiga olmoq, faol hissa qo‘shmoq",
+      "ru": "брать на себя ответственность, вкладываться в общее дело",
+      "exampleTr": "Çevre sorunlarını yalnızca eleştirmek yetmez; sivil toplumdan özel sektöre kadar herkesin elini taşın altına koyması gerekir.",
+      "exampleUz": "Ekologik muammolarni faqat tanqid qilish yetarli emas; fuqarolik jamiyatidan xususiy sektorgacha hamma mas’uliyatni zimmasiga olishi kerak.",
+      "exampleRu": "Недостаточно просто критиковать экологические проблемы — от гражданского общества до бизнеса каждый должен взять на себя долю ответственности.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_034",
+      "lemma": "iğneyle kuyu kazmak",
+      "pos": "deyim",
+      "uz": "igna bilan quduq qazimoq, nihoyatda mashaqqatli va sabr talab qiluvchi ish qilmoq",
+      "ru": "копать колодец иглой, выполнять кропотливый титанический труд",
+      "exampleTr": "Yüzlerce yıllık el yazmalarını dijital ortama aktarmak âdeta iğneyle kuyu kazmak gibi büyük bir sabır ve titizlik gerektiriyor.",
+      "exampleUz": "Yuzlab yillik qo‘lyozmalarni raqamli shaklga o‘tkazish go‘yo igna bilan quduq qazishdek ulkan sabr va aniqlikni talab qiladi.",
+      "exampleRu": "Оцифровка многовековых рукописей подобна копанию колодца иглой — она требует огромного терпения и кропотливости.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_035",
+      "lemma": "ateşle oynamak",
+      "pos": "deyim",
+      "uz": "o‘t bilan o‘ynashmoq, o‘ta xavfli ishga qo‘l urmoq",
+      "ru": "играть с огнём",
+      "exampleTr": "Test edilmemiş yazılımları doğrudan hastane acil sistemine yüklemek insan hayatı söz konusuyken resmen ateşle oynamaktır.",
+      "exampleUz": "Sinovdan o‘tmagan dasturlarni to‘g‘ridan-to‘g‘ri shifoxona shoshilinch tizimiga yuklash inson hayoti haqida gap ketganda o‘t bilan o‘ynashishdir.",
+      "exampleRu": "Устанавливать непроверенное ПО напрямую в систему скорой помощи больницы — значит буквально играть с огнём, когда на кону жизни людей.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_036",
+      "lemma": "kök salmak",
+      "pos": "deyim",
+      "uz": "ildiz otmoq, mustahkam o‘rnashib qolmoq",
+      "ru": "пустить корни, прочно укорениться",
+      "exampleTr": "Küçük bir öğrenci kulübü olarak başlayan okuma topluluğu on yılda kök salarak ülke çapında tanınan bir kültür hareketine dönüştü.",
+      "exampleUz": "Kichik talabalar to‘garagi sifatida boshlangan mutolaa hamjamiyati o‘n yil ichida ildiz otib, mamlakat miqyosida tanilgan madaniy harakatga aylandi.",
+      "exampleRu": "Читательский клуб, начинавшийся как небольшой студенческий кружок, за десять лет пустил корни и вырос в известное по всей стране культурное движение.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_037",
+      "lemma": "meyvesini vermek",
+      "pos": "deyim",
+      "uz": "mevasini bermoq, samara ko‘rsatmoq",
+      "ru": "приносить плоды, давать результаты",
+      "exampleTr": "Beş yıl önce mesleki liselere yapılan laboratuvar yatırımları bugün nitelikli genç teknisyenlerin yetişmesiyle meyvesini veriyor.",
+      "exampleUz": "Besh yil avval kasb-hunar litseylariga kiritilgan laboratoriya sarmoyalari bugun malakali yosh texniklar yetishib chiqishi bilan mevasini bermoqda.",
+      "exampleRu": "Вложения в лаборатории профессиональных лицеев пятилетней давности сегодня приносят плоды в виде квалифицированных молодых техников.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_038",
+      "lemma": "kol kanat germek",
+      "pos": "deyim",
+      "uz": "qanotlari ostiga olmoq, homiylik va himoya qilmoq",
+      "ru": "брать под своё крыло, покровительствовать, защищать",
+      "exampleTr": "Deneyimli profesör, yurt dışından gelen bütün yüksek lisans öğrencilerine ilk dönemlerinde kol kanat gererek uyum sağlamalarını kolaylaştırdı.",
+      "exampleUz": "Tajribali professor xorijdan kelgan barcha magistratura talabalarini ilk semestrda qanoti ostiga olib, moslashishlarini osonlashtirdi.",
+      "exampleRu": "Опытный профессор в первом семестре взял под своё крыло всех иностранных магистрантов и помог им адаптироваться.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_039",
+      "lemma": "çıtayı yükseltmek",
+      "pos": "deyim",
+      "uz": "mezonni / sifat talabini yanada ko‘tarmoq",
+      "ru": "поднимать планку (качества/требований)",
+      "exampleTr": "Her sezon yeni rekorlara imza atan genç sporcu, disiplinli antrenman programıyla tüm takım için çıtayı yükseltti.",
+      "exampleUz": "Har mavsum yangi rekordlar o‘rnatayotgan yosh sportchi intizomli mashg‘ulot dasturi bilan butun jamoa uchun talab darajasini ko‘tardi.",
+      "exampleRu": "Молодой спортсмен, обновляющий рекорды каждый сезон, своим дисциплинированным режимом тренировок поднял планку для всей команды.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_040",
+      "lemma": "söz sahibi olmak",
+      "pos": "deyim",
+      "uz": "ta’sir va vakolatga ega bo‘lmoq, hal qiluvchi o‘rin tutmoq",
+      "ru": "иметь право голоса, пользоваться влиянием",
+      "exampleTr": "Mahalle meclisleri sayesinde yurttaşlar kendi sokaklarını ilgilendiren park ve ulaşım kararlarında doğrudan söz sahibi olmaktadır.",
+      "exampleUz": "Mahalla kengashlari tufayli fuqarolar o‘z ko‘chalariga oid bog‘ va transport qarorlarida bevosita so‘z egasiga aylanmoqda.",
+      "exampleRu": "Благодаря районным советам граждане получают реальное право голоса в решениях о парках и транспорте на своих улицах.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_041",
+      "lemma": "ağırlığını koymak",
+      "pos": "deyim",
+      "uz": "o‘z nufuzini ishga solmoq, qat’iy aralashib ta’sir o‘tkazmoq",
+      "ru": "использовать свой авторитет, весомо вмешаться",
+      "exampleTr": "Müzakereler tıkanma noktasına gelince her iki tarafın saygı duyduğu kıdemli uzman ağırlığını koyarak uzlaşma yolunu açtı.",
+      "exampleUz": "Muzokaralar boshi berk ko‘chaga kirib qolganda har ikki tomon hurmat qiladigan keksa mutaxassis o‘z nufuzini ishga solib kelishuvga yo‘l ochdi.",
+      "exampleRu": "Когда переговоры зашли в тупик, уважаемый обеими сторонами старейший эксперт вмешался, используя свой авторитет, и открыл путь к компромиссу.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_042",
+      "lemma": "gölgede bırakmak",
+      "pos": "deyim",
+      "uz": "soyada qoldirmoq, boshqalardan yaqqol ustun kelmoq",
+      "ru": "затмевать, оставлять в тени",
+      "exampleTr": "Kısa film festivalinde genç bir öğrencinin sade ama derin hikâyesi yüksek bütçeli birçok yapımı gölgede bıraktı.",
+      "exampleUz": "Qisqa metrajli filmlar festivalida yosh talabaning sodda, biroq chuqur hikoyasi katta budjetli ko‘plab filmlarni soyada qoldirdi.",
+      "exampleRu": "На фестивале короткометражного кино простая, но глубокая история молодого студента затмила многие высокобюджетные картины.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_043",
+      "lemma": "damgasını vurmak",
+      "pos": "deyim",
+      "uz": "o‘z muhrini bosmoq, davr yoki sohada unutilmas nom qoldirmoq",
+      "ru": "наложить отпечаток, стать знаковым явлением эпохи",
+      "exampleTr": "Mimar Sinan'ın mühendislik dehası ve estetik anlayışı yalnızca kendi yüzyılına değil sonraki tüm dönemlere damgasını vurmuştur.",
+      "exampleUz": "Me’mor Sinonning muhandislik dahosi va estetik qarashi nafaqat o‘z asriga, balki keyingi barcha davrlarga o‘z muhrini bosgan.",
+      "exampleRu": "Инженерный гений и эстетика Мимара Синана наложили отпечаток не только на его век, но и на все последующие эпохи.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_044",
+      "lemma": "çığır açmak",
+      "pos": "deyim",
+      "uz": "tub burilish yasamoq, yangi davr ochmoq",
+      "ru": "совершать прорыв, открывать новую эпоху",
+      "exampleTr": "Taşınabilir ultrason cihazlarının geliştirilmesi, kırsal sağlık ocaklarında hızlı teşhis alanında gerçek anlamda çığır açtı.",
+      "exampleUz": "Ko‘chma ultratovush apparatlarining yaratilishi qishloq tibbiyot punktlarida tezkor tashxis sohasida chinakam yangi davr ochdi.",
+      "exampleRu": "Создание портативных аппаратов УЗИ совершило настоящий прорыв в быстрой диагностике в сельских медпунктах.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_045",
+      "lemma": "yürürlükten kaldırmak",
+      "pos": "deyim",
+      "uz": "kuchdan qoldirmoq, bekor qilmoq (qonun/nizom)",
+      "ru": "отменять (закон/правило), лишать юридической силы",
+      "exampleTr": "Yeni çevre yasası kabul edilince çağın gerisinde kalan eski atık yönetmeliği tamamen yürürlükten kaldırıldı.",
+      "exampleUz": "Yangi ekologiya qonuni qabul qilingach, zamondan ortda qolgan eski chiqindilar nizomi butunlay kuchdan qoldirildi.",
+      "exampleRu": "С принятием нового экологического закона устаревший регламент обращения с отходами был полностью отменён.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_046",
+      "lemma": "yüz yüze gelmek",
+      "pos": "deyim",
+      "uz": "yuzma-yuz kelmoq, muammo yoki haqiqatga ro‘baro‘ bo‘lmoq",
+      "ru": "столкнуться лицом к лицу",
+      "exampleTr": "Hızlı şehirleşme planlı yönetilmediğinde belediyeler kısa sürede ciddi su kıtlığı ve altyapı sorunlarıyla yüz yüze gelir.",
+      "exampleUz": "Tezkor urbanizatsiya rejali boshqarilmaganda hokimiyatlar qisqa muddatda jiddiy suv tanqisligi va infratuzilma muammolariga yuzma-yuz keladi.",
+      "exampleRu": "Если быстрая урбанизация не управляется планомерно, муниципалитеты вскоре сталкиваются лицом к лицу с дефицитом воды и проблемами инфраструктуры.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_21_047",
+      "lemma": "kaş yapayım derken göz çıkarmak",
+      "pos": "deyim",
+      "uz": "qosh qo‘yaman deb ko‘z chiqarmoq (yaxshilayman deb battar buzmoq)",
+      "ru": "хотеть как лучше, а сделать только хуже",
+      "exampleTr": "Trafiği rahatlatmak için yaya geçitlerini daraltmak, kaş yapayım derken göz çıkarmak anlamına gelir ve güvenliği tehlikeye atar.",
+      "exampleUz": "Tirbandlikni kamaytirish uchun piyodalar o‘tish joylarini toraytirish qosh qo‘yaman deb ko‘z chiqarish bilan barobar bo‘lib, xavfsizlikka tahdid soladi.",
+      "exampleRu": "Сужать пешеходные переходы ради разгрузки трафика — значит хотеть как лучше, а сделать только хуже, подвергая риску безопасность.",
+      "topic": "Ko‘p ma’noli fe’llar, kollokatsiyalar va ko‘chma ma’noli iboralar",
+      "cefrLevel": "B2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_b2_21_1",
+      "front": "Tutmak",
+      "ipa": "[tut-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Ushlamoq; ijaraga olmoq (daire tutmak); saqlamoq (sözünü tutmak); sezib turmoq (nabzını tutmak)",
+      "backRu": "Держать; снимать жильё; соблюдать слово; держать руку на пульсе",
+      "example": "Kadıköy'de sakin bir çalışma ofisi tutup sezon boyunca kentin kültür nabzını yakından tuttu.",
+      "exampleUz": "Kadiko‘yda sokin ish ofisini ijaraga olib, mavsum davomida shahar madaniyatining pulsini yaqindan sezib turdi.",
+      "exampleRu": "Сняв тихий рабочий офис в Кадыкёе, он весь сезон внимательно держал руку на пульсе культурной жизни города."
+    },
+    {
+      "id": "fc_tr_b2_21_2",
+      "front": "Çekmek",
+      "ipa": "[çek-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Tortmoq; film/suratga olmoq (belgesel çekmek); mashaqqat chekmoq (zorluk çekmek); jalb qilmoq (ilgi çekmek)",
+      "backRu": "Тянуть; снимать фильм/фото; испытывать трудности; привлекать внимание",
+      "example": "Genç yönetmen ilk belgeselini çekerken büyük zorluk çekti ama eseri yoğun ilgi çekti.",
+      "exampleUz": "Yosh rejissyor ilk hujjatli filmini suratga olayotganda katta qiyinchilik chekdi, biroq asari kuchli qiziqish tortdi.",
+      "exampleRu": "Снимая свой первый документальный фильм, молодой режиссёр испытал большие трудности, но его работа привлекла сильный интерес."
+    },
+    {
+      "id": "fc_tr_b2_21_3",
+      "front": "Hayata geçirmek",
+      "ipa": "[ha-ya:-TA ge-çir-mek]",
+      "partOfSpeech": "deyim",
+      "backUz": "Hayotga tatbiq etmoq, loyihani amalda joriy qilmoq",
+      "backRu": "Воплощать в жизнь, реализовывать на практике",
+      "example": "Üniversiteler arası ortak dijital arşiv programı, bu dönem beş yeni fakültede hayata geçirildi.",
+      "exampleUz": "Universitetlararo qo‘shma raqamli arxiv dasturi bu semestrda beshta yangi fakultetda hayotga tatbiq etildi.",
+      "exampleRu": "Межуниверситетская программа общего цифрового архива в этом семестре была воплощена в жизнь на пяти новых факультетах."
+    },
+    {
+      "id": "fc_tr_b2_21_4",
+      "front": "Su yüzüne çıkmak",
+      "ipa": "[SU yü-zü-ne çık-mak]",
+      "partOfSpeech": "deyim",
+      "backUz": "Yuzaga qalqib chiqmoq, yashirin haqiqat yoki dalil oshkor bo‘lmoq",
+      "backRu": "Всплывать на поверхность, раскрываться",
+      "example": "Bağımsız denetim tamamlanınca bütçede yıllardır gizlenen usulsüzlükler birer birer su yüzüne çıktı.",
+      "exampleUz": "Mustaqil audit yakunlangach, budjetda yillardan beri yashirilgan qoidabuzarliklar birma-bir yuzaga chiqdi.",
+      "exampleRu": "После завершения независимого аудита скрывавшиеся годами нарушения в бюджете одно за другим всплыли на поверхность."
+    },
+    {
+      "id": "fc_tr_b2_21_5",
+      "front": "Nabzını tutmak",
+      "ipa": "[nab-zı-NI tut-mak]",
+      "partOfSpeech": "deyim",
+      "backUz": "Tomirini / kayfiyatini sezib turmoq, jamiyat yoki soha holatidan doim xabardor bo‘lmoq",
+      "backRu": "Держать руку на пульсе, чутко улавливать настроения",
+      "example": "Deneyimli gazeteci sürekli sahaya çıkarak kentin kültürel ve toplumsal nabzını tutuyor.",
+      "exampleUz": "Tajribali jurnalist doim joylarga chiqib, shaharning madaniy va ijtimoiy pulsini sezib turadi.",
+      "exampleRu": "Опытный журналист постоянно работает в поле, держа руку на пульсе культурной и общественной жизни города."
+    },
+    {
+      "id": "fc_tr_b2_21_6",
+      "front": "İnce eleyip sık dokumak",
+      "ipa": "[in-CE e-le-yip sık do-ku-mak]",
+      "partOfSpeech": "deyim",
+      "backUz": "Yetti o‘lchab bir kesmoq, har bir tafsilotni o‘ta sinchiklab tekshirmoq",
+      "backRu": "Тщательно всё взвешивать, разбирать до мельчайших деталей",
+      "example": "Seçki kurulu, festival programını kesinleştirmeden önce her başvuruyu ince eleyip sık dokudu.",
+      "exampleUz": "Saralash hay’ati festival dasturini tasdiqlashdan avval har bir arizani yetti o‘lchab bir kesib ko‘rib chiqdi.",
+      "exampleRu": "Прежде чем утвердить программу фестиваля, отборочное жюри досконально проверило каждую заявку."
+    },
+    {
+      "id": "fc_tr_b2_21_7",
+      "front": "Elini taşın altına koymak",
+      "ipa": "[e-li-Nİ ta-şın al-tı-na koy-mak]",
+      "partOfSpeech": "deyim",
+      "backUz": "Mas’uliyatni zimmasiga olmoq, umumiy ishga amaliy hissa qo‘shmoq",
+      "backRu": "Брать на себя ответственность, реально вкладываться в общее дело",
+      "example": "Yerel kültür etkinliklerinin yaşatılması için belediyeden üniversitelere kadar herkesin elini taşın altına koyması gerekiyor.",
+      "exampleUz": "Mahalliy madaniy tadbirlarni saqlab qolish uchun hokimiyatdan universitetlargacha hamma mas’uliyatni zimmasiga olishi kerak.",
+      "exampleRu": "Чтобы сохранить местные культурные инициативы, от муниципалитета до университетов каждый должен взять на себя долю ответственности."
+    },
+    {
+      "id": "fc_tr_b2_21_8",
+      "front": "Çıtayı yükseltmek",
+      "ipa": "[çı-ta-YI yük-selt-mek]",
+      "partOfSpeech": "deyim",
+      "backUz": "Sifat mezonini / talab darajasini yanada ko‘tarmoq",
+      "backRu": "Поднимать планку (качества или требований)",
+      "example": "Arşiv restorasyonları ve genç yönetmen atölyeleri bu yıl festivalde kalite çıtasını belirgin biçimde yükseltti.",
+      "exampleUz": "Arxiv restavratsiyalari va yosh rejissyorlar ustaxonalari bu yil festivalda sifat mezonini sezilarli ko‘tardi.",
+      "exampleRu": "Реставрация архивов и мастерские молодых режиссёров в этом году заметно подняли планку качества фестиваля."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_b2_21_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Murat: Festival bütçesi daraldığı için öğrenci indirimini tamamen kaldıralım ve eleştirilere hiç cevap vermeyelim, nasıl olsa zamanla unutulur.",
+        "Defne: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Defne vaziyatni ko‘chma iboralar bilan oqilona baholab, konstruktiv taklif beruvchi eng tabiiy B2 javobini tanlang:",
+      "textRu": "Выберите наиболее естественный ответ Дефне уровня B2 с точным употреблением образных идиом:",
+      "options": [
+        "Böyle bir adım tam anlamıyla kaş yapayım derken göz çıkarmak olur ve izleyicilerle köprüleri atmamıza yol açar; aksine sessizliği bozup şeffaf bütçe paylaşımıyla buzları eritelim.",
+        "Haklısın, hemen ateşle oynayalım ki eleştiriler su yüzüne çıkıp tüm arşivimizi gölgede bıraksın.",
+        "Öğrenci indirimini kaldırmak çok çığır açıcı bir fikir; böylece herkesin elini taşın altına koymasını engelleriz.",
+        "Bence hiç ince eleyip sık dokumayalım, eski protokolü hayata geçirip sessizliği kurmaya devam edelim."
+      ],
+      "correctIndex": 0,
+      "explanation": "Defne 4 ta iborani o‘z o‘rnida qo‘llaydi: «kaş yapayım derken göz çıkarmak» (yaxshilayman deb buzish), «köprüleri atmak» (aloqani uzish), «sessizliği bozmak» (sukunatni buzish) va «buzları eritmek» (sovuqlikni tarqatish).",
+      "explanationRu": "Дефне точно использует четыре идиомы: «kaş yapayım derken göz çıkarmak», «köprüleri atmak», «sessizliği bozmak» и «buzları eritmek».",
+      "explanations": [
+        "To‘g‘ri! Barcha to‘rtta ko‘chma ibora vaziyat mantig‘i va B2 uslubiga mukammal mos keladi.",
+        "«ateşle oynayalım» (o‘t bilan o‘ynashaylik) taklif sifatida o‘z-o‘ziga zarar yetkazuvchi mantiqsiz javob.",
+        "Chegirmani bekor qilish «çığır açıcı» (yangi davr ochuvchi) emas va mas’uliyatga to‘sqinlik qilish konstruktiv yechim emas.",
+        "«sessizliği kurmak» noto‘g‘ri kollokatsiya («sessizliği bozmak» bo‘ladi) va mas’uliyatsiz yondashuv."
+      ]
+    },
+    {
+      "id": "q_tr_b2_21_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "medium",
+      "text": "Turkcha ko‘chma ma’noli iboralarni ularning aniq o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте турецкие образные идиомы с их точными значениями:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "iğneyle kuyu kazmak",
+          "right": "nihoyatda sabr va nozik mehnat talab qiluvchi mashaqqatli ish qilmoq"
+        },
+        {
+          "id": "p2",
+          "left": "gölgede bırakmak",
+          "right": "boshqalardan yaqqol ustun kelib, ularni soyada qoldirmoq"
+        },
+        {
+          "id": "p3",
+          "left": "ağırlığını koymak",
+          "right": "o‘z nufuzini ishga solib vaziyatga qat’iy ta’sir o‘tkazmoq"
+        },
+        {
+          "id": "p4",
+          "left": "yürürlükten kaldırmak",
+          "right": "eski qonun, nizom yoki tarifni rasman kuchdan qoldirmoq"
+        }
+      ],
+      "explanation": "iğneyle kuyu kazmak = igna bilan quduq qazimoq (o‘ta sabrli mashaqqatli ish), gölgede bırakmak = soyada qoldirmoq, ağırlığını koymak = nufuzini ishga solmoq, yürürlükten kaldırmak = kuchdan qoldirmoq.",
+      "explanationRu": "iğneyle kuyu kazmak — кропотливый титанический труд, gölgede bırakmak — затмить, ağırlığını koymak — применить авторитет, yürürlükten kaldırmak — отменить юридическую силу."
+    },
+    {
+      "id": "q_tr_b2_21_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "«Para bozmak», «temsil» va «sanat» so‘zlari haqiqiy turkcha ma’nosida qaysi gapda 100% TO‘G‘RI qo‘llangan?",
+      "textRu": "В каком предложении слова «para bozmak», «temsil» и «sanat» употреблены в своих истинных турецких значениях?",
+      "options": [
+        "Gişedeki görevli büyük banknotu bozduktan sonra sanat festivalinin akşam temsiline geçip oyunu büyük bir hayranlıkla izledik.",
+        "Fabrikadaki ağır sanat makineleri bozulunca işçiler bütün maaş paralarını bozup attılar.",
+        "Çocuklara yatmadan önce kısa bir hayvan temsili okudum, sonra ağır sanat tesislerini gezdik.",
+        "Kültür merkezinde para bozmak yasaktır çünkü paraları yırtmak ve sanayi sergisine zarar vermek suçtur."
+      ],
+      "correctIndex": 0,
+      "explanation": "«büyük banknotu bozmak» = yirik pulni maydalamoq, «sanat festivali» = san’at festivali, «akşam temsili» = kechki teatr spektakli/namoyishi.",
+      "explanationRu": "«banknotu bozmak» — разменять купюру, «sanat festivali» — фестиваль искусств, «akşam temsili» — вечерний спектакль.",
+      "explanations": [
+        "To‘g‘ri! Uchala so‘z ham (para bozmak, sanat, temsil) haqiqiy turkcha ma’nosida mukammal qo‘llangan.",
+        "Zavod tarmog‘i «sanat» emas, «sanayi»; «para bozmak» esa pulni yaroqsiz qilib tashlash emas.",
+        "Hayvonlar haqidagi masal «temsil» emas, «fabl / masal»; og‘ir sanoat esa «ağır sanayi».",
+        "«para bozmak» pulni yirtish emas, mayda pulga almashtirishdir."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_b2_21_reinf",
+    "skillDomain": "vocab",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Besh yil avval poydevori qo‘yilgan ustaxona bugun mevasini bermoqda; ustozlar yoshlarni qanoti ostiga olishi tufayli jamoa sifat mezonini ko‘tarib yangi davr ochdi» gapining eng aniq turkcha ifodasi qaysi?",
+    "textRu": "Закрепление: выберите наиболее точный турецкий вариант фразы «Мастерская, фундамент которой был заложен пять лет назад, сегодня приносит плоды; благодаря покровительству мастеров молодёжи команда подняла планку и совершила прорыв»:",
+    "options": [
+      "Beş yıl önce temeli atılan atölye bugün meyvesini veriyor; ustaların gençlere kol kanat germesi sayesinde ekip çıtayı yükseltip yeni bir çığır açtı.",
+      "Beş yıl önce temeli kesilen atölye bugün köprüleri atıyor; ustaların gençlerle ateşle oynaması sayesinde ekip bardağı taşırdı.",
+      "Beş yıl önce temeli bozulan atölye bugün su yüzüne çıkıyor; ustaların gençlere ceza kesmesiyle ekip risk taşıyor.",
+      "Beş yıl önce temeli sarılan atölye bugün tartışma koparıyor; ustaların gençlerden sessizliği bozmasıyla ekip gölgede kaldı."
+    ],
+    "correctIndex": 0,
+    "explanation": "«temeli atılmak» (poydevori qo‘yilmoq), «meyvesini vermek» (mevasini bermoq), «kol kanat germek» (qanotlari ostiga olmoq), «çıtayı yükseltmek» (mezonni ko‘tarmoq) va «çığır açmak» (yangi davr ochmoq) berilgan ma’noga 100% mos.",
+    "explanationRu": "Все пять идиом («temeli atılmak», «meyvesini vermek», «kol kanat germek», «çıtayı yükseltmek», «çığır açmak») точно передают исходный смысл.",
+    "explanations": [
+      "To‘g‘ri! Barcha beshta ko‘chma ibora va tayanch fe’l mukammal tanlangan.",
+      "«köprüleri atmak», «ateşle oynamak» va «bardağı taşırmak» salbiy ma’noli iboralar bo‘lib, gap mazmuniga zid.",
+      "«temeli bozulan», «ceza kesmek» va «risk taşımak» berilgan ijobiy mazmunga mos emas.",
+      "«temeli sarılan» va «gölgede kalmak» butunlay boshqa ma’no beradi."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "para bozmak",
+      "turkishMeaningUz": "yirik pulni maydalamoq, mayda pulga almashtirmoq",
+      "turkishMeaningRu": "разменивать крупные деньги на мелочь",
+      "uzbekLookalike": "pulni buzmoq",
+      "uzbekMeaning": "pulni yaroqsiz qilmoq yoki behuda sovurmoq",
+      "exampleTr": "Bilet gişesinde iki yüz liralık banknotu bozup öğrencilere kolaylık sağladık."
+    },
+    {
+      "turkish": "temsil",
+      "turkishMeaningUz": "teatr spektakli, sahna namoyishi; vakillik",
+      "turkishMeaningRu": "театральный спектакль, представление; представительство",
+      "uzbekLookalike": "tamsil",
+      "uzbekMeaning": "masal, majoziy hikoya (TR: fabl / mesel)",
+      "exampleTr": "Festivalin kapanış temsilinde genç oyuncular salondan büyük bir alkış tufanı kopardı."
+    },
+    {
+      "turkish": "sanat",
+      "turkishMeaningUz": "san’at, badiiy ijod va mahorat",
+      "turkishMeaningRu": "искусство, художественное творчество",
+      "uzbekLookalike": "sanoat",
+      "uzbekMeaning": "ishlab chiqarish tarmog‘i, industriya (TR: sanayi)",
+      "exampleTr": "Kültür ve sanat festivalleri, sanayi kentlerinde bile sosyal yaşamın nabzını tutar."
+    }
+  ],
+  "coversAuditGaps": [
+    "High-frequency polysemous Turkish verbs across concrete and figurative collocations (tutmak, çekmek, atmak, kurmak, bozmak, sarmak, taşımak, beslemek, dokunmak, kesmek, çevirmek, koparmak, yakalamak)",
+    "B2 journalistic and cultural-discourse collocations with abstract nouns (anlam/önem/risk taşımak, umut beslemek, saygı duymak, ilgi/çaba/özen göstermek, emek vermek, iz bırakmak)",
+    "Extended metaphorical idioms for cultural review, debate, and project evaluation (hayata geçirmek, gün ışığına çıkarmak, su yüzüne çıkmak, buzları eritmek, köprüleri atmak, ince eleyip sık dokumak, kılı kırk yarmak, elini taşın altına koymak, çıtayı yükseltmek, damgasını vurmak, çığır açmak, kaş yapayım derken göz çıkarmak)"
+  ],
+  "culturalNoteUz": "Turkiyada ko‘plab ko‘chma iboralar kundalik hunarmandchilik, dehqonchilik va dengizchilik tajribasidan tug‘ilgan: «ince eleyip sık dokumak» — un elash va gilam to‘qishdagi quntdan, «kök salmak» va «meyvesini vermek» — bog‘dorchilikdan, «su yüzüne çıkmak» — suv ustiga qalqib chiqishdan kelib chiqqan. Zamonaviy turk matbuoti, podkastlari va madaniy tanqidchiligida bu iboralar quruq rasmiy atamalar o‘rnini bosib, nutqqa jonli va ishonarli ohang beradi.",
+  "culturalNoteRu": "Многие турецкие идиомы уровня B2 выросли из традиционного ремесла и быта: «ince eleyip sık dokumak» восходит к просеиванию муки и плотному ткачеству ковров, «kök salmak» и «meyvesini vermek» — к садоводству, «su yüzüne çıkmak» — к образу всплытия на поверхность воды. В современной турецкой прессе и культурной критике эти выражения заменяют сухие канцеляризмы и делают речь живой и убедительной.",
+  "reviewStatus": "published"
+}
