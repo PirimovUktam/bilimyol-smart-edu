@@ -27,9 +27,15 @@ try {
   assert.equal(await page.getByRole("button", { name: "Parvozni boshlash" }).isVisible(), true);
   assert.equal(await page.getByRole("button", { name: /Javobni tekshirish/ }).count(), 0);
   assert.equal(await page.locator("canvas.cosmic-canvas").count(), 1);
-  assert.equal(await page.getByRole("progressbar").getAttribute("aria-valuenow"), "0");
+  assert.equal(await page.locator(".cosmic-progress-track[role=progressbar]").getAttribute("aria-valuenow"), "0");
   assert.equal(await page.locator(".cosmic-discovery-card").count(), 3);
   assert.equal((await page.locator(".cosmic-codex-count").innerText()).replace(/\s+/g, " ").trim(), "0 / 3");
+  assert.equal(await page.getByText("DARAJA 1 / 5").isVisible(), true);
+  const soundButton = page.getByRole("button", { name: "Ovozni o‘chirish" });
+  await soundButton.click();
+  assert.equal(await page.getByRole("button", { name: "Ovozni yoqish" }).getAttribute("aria-pressed"), "false");
+  await page.getByRole("button", { name: "Ovozni yoqish" }).click();
+  assert.equal(await page.getByRole("button", { name: "Ovozni o‘chirish" }).getAttribute("aria-pressed"), "true");
   await page.getByRole("button", { name: /Qoron/ }).click();
   assert.equal(await page.evaluate(() => document.documentElement.dataset.theme), "dark");
   assert.equal(await page.locator("#game-title").evaluate((element) => getComputedStyle(element).color), "rgb(243, 245, 255)");
@@ -43,8 +49,8 @@ try {
   assert.match(await page.getByRole("status").innerText(), /2-yo‘lak/);
   await page.keyboard.press("Space");
 
-  const progress = page.getByRole("progressbar");
-  await page.waitForFunction(() => Number(document.querySelector('[role="progressbar"]')?.getAttribute("aria-valuenow")) > 0);
+  const progress = page.locator(".cosmic-progress-track[role=progressbar]");
+  await page.waitForFunction(() => Number(document.querySelector('.cosmic-progress-track[role="progressbar"]')?.getAttribute("aria-valuenow")) > 0);
   await page.getByRole("button", { name: "Pauza" }).click();
   assert.match(await page.getByRole("status").innerText(), /pauzada/);
   const pausedAt = await progress.getAttribute("aria-valuenow");
@@ -119,7 +125,7 @@ try {
   assert.equal(await fullRunPage.locator('.cosmic-discovery-card[data-discovered="true"]').count(), 3);
   assert.ok(completedRecord.bestScore > 0);
   assert.ok(completedRecord.totalStars > 0);
-  assert.equal(await fullRunPage.getByRole("progressbar").getAttribute("aria-valuenow"), "100");
+  assert.equal(await fullRunPage.locator(".cosmic-progress-track[role=progressbar]").getAttribute("aria-valuenow"), "100");
   assert.deepEqual(fullRunErrors, []);
   await fullRunPage.reload({ waitUntil: "domcontentloaded" });
   await fullRunPage.getByRole("heading", { name: "Ziyo parvozi" }).waitFor();

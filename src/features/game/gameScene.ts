@@ -45,6 +45,14 @@ const PALETTES: RunnerPalette[] = [
   },
 ];
 
+let backdropCache: {
+  canvas: HTMLCanvasElement;
+  width: number;
+  height: number;
+  sector: number;
+} | null = null;
+const orderedItems: RunnerItem[] = [];
+
 function sectorIndex(state: RunnerState): number {
   return Math.min(2, Math.floor(state.elapsedMs / 18_000));
 }
@@ -575,10 +583,32 @@ export function drawRunnerScene(
   visualLane: number = state.lane,
   reducedMotion = false,
 ) {
-  const palette = PALETTES[sectorIndex(state)];
-  drawBackdrop(ctx, width, height, state, time, reducedMotion, palette);
+  const sector = sectorIndex(state);
+  const palette = PALETTES[sector];
+  const cacheWidth = Math.max(1, Math.ceil(width));
+  const cacheHeight = Math.max(1, Math.ceil(height));
+  if (
+    !backdropCache ||
+    backdropCache.width !== cacheWidth ||
+    backdropCache.height !== cacheHeight ||
+    backdropCache.sector !== sector
+  ) {
+    const canvas = document.createElement("canvas");
+    canvas.width = cacheWidth;
+    canvas.height = cacheHeight;
+    const backdropContext = canvas.getContext("2d");
+    if (backdropContext) {
+      drawBackdrop(backdropContext, cacheWidth, cacheHeight, state, 0, true, palette);
+      backdropCache = { canvas, width: cacheWidth, height: cacheHeight, sector };
+    }
+  }
+  if (backdropCache) ctx.drawImage(backdropCache.canvas, 0, 0, width, height);
+  else drawBackdrop(ctx, width, height, state, time, reducedMotion, palette);
   const { top, bottom } = drawRoad(ctx, width, height, state, time, reducedMotion, palette);
-  for (const item of [...state.items].sort((first, second) => first.progress - second.progress)) {
+  orderedItems.length = 0;
+  for (const item of state.items) orderedItems.push(item);
+  orderedItems.sort((first, second) => first.progress - second.progress);
+  for (const item of orderedItems) {
     drawItem(ctx, width, top, bottom, item, time);
   }
   drawRunner(ctx, width, height, top, bottom, state, visualLane, time, reducedMotion, palette);
