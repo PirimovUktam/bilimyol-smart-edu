@@ -1,0 +1,944 @@
+{
+  "id": "lesson_tr_a1_17",
+  "skillId": "skill_tr_vocab",
+  "skillDomain": "vocab",
+  "cefrLevel": "A1",
+  "estimatedMinutes": 20,
+  "episodeTitle": "17-qism · Kiralık daire e’loni, uy jihozlari va makon so‘zlari",
+  "title": "Uy jihozlari, ko‘chmas mulk e’lonlari va makon joylashuvi (üstünde, altında, yanında, karşısında)",
+  "titleRu": "Мебель, объявления о недвижимости и пространственные предлоги (üstünde, altında, yanında, karşısında)",
+  "summary": "Uy va xonalar (daire, salon, yatak odası, banyo, balkon, kat, asansör), ijara e’lonlari (kiralık, satılık, kira, eşyalı), uy jihozlari va makon joylashuvi (üstünde, altında, yanında, karşısında, içinde, arasında).",
+  "summaryRu": "Дом и комнаты (daire, salon, yatak odası, banyo, balkon, kat, asansör), объявления об аренде (kiralık, satılık, kira, eşyalı), мебель и пространственные предлоги (üstünde, altında, yanında, karşısında, içinde, arasında).",
+  "canDoUz": "Turkiyadagi «kiralık / satılık daire» e’lonlarini tushuna olaman, uydagi xona va jihozlarni nomlay olaman hamda buyumlar joylashuvini «üstünde, altında, yanında, karşısında, içinde, arasında» bilan aniq ayta olaman.",
+  "canDoRu": "Могу понимать турецкие объявления об аренде и продаже квартир, называть комнаты и мебель, а также точно описывать расположение предметов с помощью üstünde, altında, yanında, karşısında, içinde и arasında.",
+  "sceneVisualId": "scene_turkish_home",
+  "sceneVisualAltUz": "Yorug‘ mehmonxona, yumshoq kreslolar, gilam, deraza pardalari va balkonli zamonaviy turk kvartirasi.",
+  "sceneVisualAltRu": "Светлая современная турецкая квартира с уютными креслами, ковром, шторами и балконом.",
+  "hookUz": "Turkiyada ijaraga uy qidirayotganda «3. katta, asansörlü, eşyalı kiralık daire» degan e’lonlarga duch kelasiz. Qolaversa, uy egasi «Lütfen koltuğa oturun» desa hayron bo‘lmang — bu darsda uy jihozlari va buyumlarning aniq joylashuvini o‘rganamiz!",
+  "hookRu": "При поиске жилья в Турции вы сразу встретите объявления «asansörlü, eşyalı kiralık daire». Научимся читать их без труда, называть мебель и точно объяснять, что где находится!",
+  "dialogueAudioId": "audio_tr_a1_17",
+  "dialogueLines": [
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Merhaba, hoş geldiniz! Bu kiralık daire binanın üçüncü katında ve apartmanda yeni bir asansör var.",
+      "uz": "Salom, xush kelibsiz! Bu ijaraga beriladigan kvartira binoning uchinchi qavatida va uyda yangi lift bor.",
+      "ru": "Здравствуйте, добро пожаловать! Эта съёмная квартира на третьем этаже, и в доме есть новый лифт."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Hoş bulduk! Daire çok aydınlık ve ferah. Burada kaç oda var? Daire eşyalı mı?",
+      "uz": "Xush ko‘rdik! Kvartira juda yorug‘ va bahavo. Bu yerda nechta xona bor? Kvartira jihozlanganmi?",
+      "ru": "Здравствуйте! Квартира очень светлая и просторная. Сколько здесь комнат? Квартира с мебелью?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Evet, daire tamamen eşyalı. Geniş bir salon, bir yatak odası, temiz bir banyo, mutfak ve güzel bir balkon var.",
+      "uz": "Ha, kvartira to‘liq jihozlangan. Keng mehmonxona, bitta yotoqxona, toza hammom, oshxona va chiroyli balkon bor.",
+      "ru": "Да, квартира полностью меблирована. Есть просторная гостиная, спальня, чистая ванная, кухня и хороший балкон."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Salondaki büyük koltuk çok rahat! Halı ve beyaz perdeler de çok temiz. Peki mutfakta büyük bir buzdolabı var mı?",
+      "uz": "Mehmonxonadagi katta kreslo juda qulay! Gilam va oq pardalar ham juda toza. Xo‘sh, oshxonada katta muzlatkich bormi?",
+      "ru": "Большое кресло в гостиной очень удобное! Ковёр и белые шторы тоже очень чистые. А на кухне есть большой холодильник?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Evet, mutfakta yeni bir buzdolabı, yemek masası ve dört sandalye var. Yatak odasında ise geniş bir yatak ve büyük bir dolap duruyor.",
+      "uz": "Ha, oshxonada yangi muzlatkich, ovqatlanish stoli va to‘rtta stul bor. Yotoqxonada esa keng karavot va katta shkaf turibdi.",
+      "ru": "Да, на кухне есть новый холодильник, обеденный стол и четыре стула. А в спальне стоят широкая кровать и большой шкаф."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Çok güzel! Çalışma masası nerede? Pencerenin yanında mı?",
+      "uz": "Juda yaxshi! Ish stoli qayerda? Derazaning yonidami?",
+      "ru": "Очень хорошо! Где стоит письменный стол? Рядом с окном?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Evet, çalışma masası pencerenin hemen yanında. Masa lambası masanın üstünde, küçük halı ise masanın altında duruyor.",
+      "uz": "Ha, ish stoli derazaning shundoq yonida. Stol chirog‘i stolning ustida, kichik gilam esa stolning ostida turibdi.",
+      "ru": "Да, письменный стол прямо у окна. Настольная лампа стоит на столе, а маленький ковёр лежит под столом."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Harika! Peki bu dairenin aylık kirası ne kadar? Apartmanın karşısında market var mı?",
+      "uz": "Ajoyib! Xo‘sh, bu kvartiraning oylik ijara haqi qancha? Uyning ro‘parasida market bormi?",
+      "ru": "Прекрасно! А сколько составляет ежемесячная аренда этой квартиры? Напротив дома есть супермаркет?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Aylık kira on beş bin lira. Apartmanın tam karşısında büyük bir market, iki binanın arasında ise küçük bir eczane var.",
+      "uz": "Oylik ijara o‘n besh ming lira. Uyning ro‘parasida katta market, ikki binoning orasida esa kichik dorixona bor.",
+      "ru": "Аренда — пятнадцать тысяч лир в месяц. Прямо напротив дома большой супермаркет, а между двумя зданиями — маленькая аптека."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_a1_17_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "easy",
+    "text": "Kvartira ko‘rish haqidagi dialogga ko‘ra bu kvartira nechanchi qavatda, oylik ijarasi qancha va uyning ro‘parasida nima bor?",
+    "textRu": "Согласно диалогу о просмотре квартиры, на каком она этаже, сколько стоит аренда и что находится напротив дома?",
+    "options": [
+      "5-qavatda, oylik ijarasi 12 ming lira, ro‘parasida maktab bor",
+      "3-qavatda, oylik ijarasi 15 ming lira, ro‘parasida katta market bor",
+      "1-qavatda, oylik ijarasi 15 ming lira, ro‘parasida bog‘ bor",
+      "3-qavatda, kvartira sotiladigan (satılık) va uyda lift yo‘q"
+    ],
+    "correctIndex": 1,
+    "explanation": "Emel «binanın üçüncü katında», «Aylık kira on beş bin lira» va «Apartmanın tam karşısında büyük bir market var» deb aytadi.",
+    "explanationRu": "Эмель говорит: на третьем этаже («üçüncü katında»), аренда 15 000 лир, прямо напротив большой супермаркет.",
+    "explanations": [
+      "Kvartira 5-qavatda emas, 3-qavatda va ijarasi 15 ming lira.",
+      "To‘g‘ri! 3-qavat, 15 ming lira oylik ijara va ro‘parasida katta market.",
+      "Kvartira 1-qavatda emas, 3-qavatda; ro‘parasida market bor.",
+      "Kvartira sotiladigan emas, ijaraga («kiralık») va uyda yangi lift («asansör») bor."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Ko‘chmas mulk e’lonlari",
+      "badgeRu": "Объявления о недвижимости",
+      "title": "«Kiralık» va «Satılık» e’lonlarini bir qarashda o‘qing",
+      "titleRu": "Читаем объявления «Kiralık» и «Satılık» с первого взгляда",
+      "turkishText": "Kiralık daire · Satılık ev · Eşyalı · 3. kat · Asansörlü · Balkonlu · Aylık kira",
+      "pronunciation": "[ki-ra-LIK da-i-RE · sa-tı-LIK ev · eş-ya-LI · a-san-sör-LÜ]",
+      "uzExplanation": "Turkiyada uylar oynasida ko‘pincha «KİRALIK» (ijaraga) yoki «SATILIK» (sotiladi) yozuvini ko‘rasiz. «Eşyalı» — barcha mebel va texnikasi bilan jihozlangan, «kira» esa oylik ijara haqi demakdir.",
+      "ruExplanation": "На окнах турецких домов часто висят таблички «KİRALIK» (сдаётся) или «SATILIK» (продаётся). «Eşyalı» означает с мебелью, «kira» — арендная плата."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Makon joylashuvi formulasi",
+      "badgeRu": "Формула пространственных предлогов",
+      "title": "üstünde · altında · yanında · karşısında · içinde · arasında",
+      "titleRu": "üstünde · altında · yanında · karşısında · içinde · arasında",
+      "turkishText": "masanın üstünde · masanın altında · pencerenin yanında · evin karşısında · dolabın içinde · iki koltuğun arasında",
+      "pronunciation": "[Ot + -(n)ın] + [üstünde / altında / yanında / karşısında / içinde / arasında]",
+      "uzExplanation": "Buyumning aniq joyini aytish uchun avvalgi otga qaratqich kelishigi (-(n)ın/-(n)in/-(n)un/-(n)ün), makon so‘ziga esa 3-shaxs egalik + «n» + o‘rin-payt (-da/-de) ulanadi: «masanın üstünde» (stolning ustida), «dolabın içinde» (shkafning ichida).",
+      "ruExplanation": "Для точного расположения к первому существительному добавляется родительный падеж -(n)ın, а к пространственному слову — принадлежность 3-го лица + «n» + местный падеж (-da/-de): masanın üstünde, dolabın içinde."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Xonalar va bino qismlari",
+      "badgeRu": "Комнаты и части здания",
+      "title": "Uy ichidagi xonalar va qulayliklar",
+      "titleRu": "Комнаты и удобства дома",
+      "turkishText": "ev · daire · oda · salon · yatak odası · banyo · balkon · kat · asansör",
+      "pronunciation": "[da-i-RE · sa-LON · ya-TAK o-da-SI · BAN-yo · bal-KON · a-san-SÖR]",
+      "uzExplanation": "Turkiyada e’lonlardagi «2+1 daire» degani — 2 ta yotoq/ish xonasi («oda») + 1 ta keng mehmonxona («salon») deganidir! «Kat» — qavat, «asansör» esa lift.",
+      "ruExplanation": "Обозначение «2+1 daire» в турецких объявлениях означает 2 отдельные комнаты («oda») плюс 1 гостиная («salon»). «Kat» — этаж, «asansör» — лифт."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Uy jihozlari · Mobilya",
+      "badgeRu": "Мебель и техника",
+      "title": "Har bir uyda uchraydigan 9 asosiy jihoz",
+      "titleRu": "9 главных предметов мебели и быта",
+      "turkishText": "masa · sandalye · koltuk · yatak · dolap · buzdolabı · halı · perde · pencere",
+      "pronunciation": "[san-DAL-ye · kol-TUK · do-LAP · buz-do-la-BI · ha-LI · per-DE · PEN-ce-re]",
+      "uzExplanation": "E’tibor bering: «buzdolabı» (muz + shkafi = muzlatkich) tarkibida «dolap» so‘zi bor va oxirida p → b yumshashi yuz bergan. «Dolabın içinde» shaklida ham «p» harfi «b» ga o‘tadi!",
+      "ruExplanation": "Слово «buzdolabı» (холодильник) образовано от «buz» (лёд) + «dolap» (шкаф) с озвончением p → b. То же озвончение происходит в форме «dolabın içinde»."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe",
+      "badgeRu": "Узбекский ↔ Турецкий",
+      "title": "«üstde / altda» emas, albatta «üstünde / altında»!",
+      "titleRu": "Не «üstde / altda», а обязательно «üstünde / altında»!",
+      "turkishText": "Anahtar masanın üstünde.  |  Kedi sandalyenin altında uyuyor.",
+      "pronunciation": "üst + ü + n + de → üstünde  ·  alt + ı + n + da → altında",
+      "uzExplanation": "O‘zbek tilida ham «stolning ustida» deymiz. Turk tilida ko‘pchilik o‘rganuvchilar 3-shaxs egalik (-ü/-ı) va bog‘lovchi «n» harfini tushirib «masa üstde» deb xato qiladi. Har doim ikki qismni to‘liq ayting: «masanın üstünde»!",
+      "ruExplanation": "Не пропускайте родительный падеж, принадлежность 3-го лица и вставочное «n»: всегда «masanın üstünde», «sandalyenin altında», а не «masa üstde».",
+      "wrongUzbekTransfer": "Anahtar masa üstde, kedi sandalye altda uyuyor. (❌)",
+      "naturalTurkish": "Anahtar masanın üstünde, kedi sandalyenin altında uyuyor."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Uy tuzog‘i!",
+      "badgeRu": "Ложный друг · Жильё!",
+      "title": "koltuk ≠ qo‘ltiq va daire ≠ doira (aylana)!",
+      "titleRu": "koltuk — кресло/диван, а daire — квартира!",
+      "turkishText": "koltuk  |  daire  |  salon  |  kira",
+      "pronunciation": "[kol-TUK = kreslo · da-i-RE = kvartira · sa-LON = mehmonxona]",
+      "uzExplanation": "Turk tilida «koltuk» uydagi yumshoq kreslo yoki divanni bildiradi («Lütfen koltuğa oturun» = Marhamat, kresloga o‘tiring!). «Daire» esa ko‘chmas mulkda aylana emas, ko‘p qavatli uydagi «kvartira / xonadon» demakdir.",
+      "ruExplanation": "Турецкое «koltuk» в контексте дома — это кресло или диван (а не подмышка), а «daire» в недвижимости — квартира, а не геометрический круг.",
+      "wrongUzbekTransfer": "Bu apartmanda üçüncü katta yuvarlak bir daire kiralıyorum. (❌)",
+      "naturalTurkish": "Bu apartmanda üçüncü katta eşyalı ve kiralık bir daire arıyorum; salonda rahat bir koltuk var."
+    }
+  ],
+  "grammarLab": {
+    "title": "Makon joylashuvi zanjiri: yan → yanı → yanında → yanındayım",
+    "titleRu": "Цепочка пространственного положения: yan → yanı → yanında → yanındayım",
+    "root": "yan",
+    "rootMeaningUz": "yon / taraf",
+    "rootMeaningRu": "бок, сторона",
+    "harmonyType": "4-way",
+    "chain": [
+      {
+        "suffix": "-ı",
+        "surfaceForm": "yanı",
+        "triggerVowel": "a (kalın, düz)",
+        "ruleNoteUz": "3-shaxs egalik qo‘shimchasi qalin «a» dan keyin «-ı» shaklida qo‘shiladi.",
+        "ruleNoteRu": "Аффикс принадлежности 3-го лица после твёрдой «a» принимает форму «-ı».",
+        "meaningUz": "(uning) yoni",
+        "meaningRu": "его/её сторона"
+      },
+      {
+        "suffix": "-nda",
+        "surfaceForm": "yanında",
+        "triggerVowel": "ı (kalın)",
+        "ruleNoteUz": "3-shaxs egalikdan keyin «n» bog‘lovchisi va o‘rin-payt kelishigi «-da» qo‘shiladi.",
+        "ruleNoteRu": "После принадлежности 3-го лица добавляется соединительная «n» и местный падеж «-da».",
+        "meaningUz": "yonida",
+        "meaningRu": "рядом с, возле"
+      },
+      {
+        "suffix": "-yım",
+        "surfaceForm": "yanındayım",
+        "triggerVowel": "a (kalın, düz)",
+        "ruleNoteUz": "Unli bilan tugagan «yanında» ga 1-shaxs ek-fiil «y» bog‘lovchisi bilan ulanadi.",
+        "ruleNoteRu": "К оканчивающемуся на гласную «yanında» личный аффикс 1-го лица добавляется через «y».",
+        "meaningUz": "yonidaman (men)",
+        "meaningRu": "я рядом (с кем-л./чем-л.)"
+      }
+    ],
+    "challengePromptUz": "«Kitoblarim shkafning ichida turibdi» gapida «iç» so‘zining to‘g‘ri shakli qaysi?",
+    "challengePromptRu": "Какая форма слова «iç» верна для предложения «Мои книги лежат внутри шкафа»?",
+    "challengeStem": "Kitaplarım dolabın ___ duruyor. (iç + -i + -nde)",
+    "challengeOptions": ["içde", "içinde", "içında", "içunde"],
+    "correctOptionIndex": 1,
+    "explanationUz": "«iç» so‘zidagi «i» ingichka va lablanmagan unli bo‘lgani uchun 3-shaxs egalik «-i» + «n» + «-de» → «içinde» hosil bo‘ladi.",
+    "explanationRu": "В слове «iç» гласная «i» мягкая и негубная, поэтому образуется форма «iç + -i + -n + -de» → «içinde»."
+  },
+  "speaking": {
+    "scenario": "Yangi kvartirangiz yoki xonangizdagi jihozlar joylashuvini tasvirlash",
+    "scenarioRu": "Описание новой квартиры или расстановки мебели в комнате",
+    "targetPhrase": "Yeni dairemiz üçüncü katta ve çok aydınlık; çalışma masam pencerenin yanında, anahtarlarım ise masanın üstünde duruyor.",
+    "pronunciationGuide": "[ye-Nİ da-i-re-MİZ ü-çün-CÜ kat-TA ve çok ay-dın-LIK · ça-lış-MA ma-SAM pen-ce-re-NİN ya-nın-DA · a-nah-tar-la-RIM i-se ma-sa-NIN üs-tün-DE du-RU-yor]",
+    "meaningUz": "Yangi kvartiramiz uchinchi qavatda va juda yorug‘; ish stolim derazaning yonida, kalitlarim esa stolning ustida turibdi.",
+    "meaningRu": "Наша новая квартира на третьем этаже и очень светлая; мой рабочий стол у окна, а ключи лежат на столе.",
+    "roleplayPromptTr": "Merhaba! Yeni eviniz veya odanız nasıl? Odada hangi eşyalar var ve çalışma masanız nerede duruyor?",
+    "roleplayPromptUz": "Salom! Yangi uyingiz yoki xonangiz qanday? Xonada qanday jihozlar bor va ish stolingiz qayerda turibdi?",
+    "roleplayPromptRu": "Привет! Какая у вас новая квартира или комната? Какая мебель есть в комнате и где стоит ваш рабочий стол?",
+    "modelReplies": [
+      "Merhaba! Yeni dairemiz ikinci katta ve çok ferah. Odamda büyük bir yatak, beyaz bir dolap ve çalışma masası var. Masam pencerenin yanında duruyor.",
+      "Benim odam küçük ama çok düzenli. Bilgisayarım masanın üstünde, küçük halı masanın altında, kitaplarım ise dolabın içinde duruyor."
+    ],
+    "tipsUz": [
+      "«dolap» + «-ın» birikmasida «p» harfi yumshab «b» ga aylanadi: «dolabın içinde» (xuddi shunday: «koltuğun arasında» da k → ğ).",
+      "Xonani tasvirlaganda «var» (bor) va «duruyor» (turibdi) so‘zlarini navbatma-navbat ishlatsangiz nutqingiz juda jonli chiqadi."
+    ],
+    "tipsRu": [
+      "В сочетании «dolap + -ın» происходит озвончение p → b («dolabın içinde»), а в «koltuk + -un» — k → ğ («koltuğun arasında»).",
+      "Чередуйте «var» (есть) и «duruyor» (стоит/лежит), чтобы описание комнаты звучало живо и естественно."
+    ]
+  },
+  "reading": {
+    "title": "Ijara kvartira e’loni: Beshiktosh markazi",
+    "titleRu": "Объявление об аренде квартиры: центр Бешикташа",
+    "passageTr": "Merhaba arkadaşlar! İstanbul'da yeni bir kiralık daire arıyorum ve internette harika bir ilan okuyorum. İlandaki bu eşyalı daire Beşiktaş merkezde, yeni bir apartmanın dördüncü katında. Binada büyük bir asansör, apartmanın tam karşısında ise büyük bir market var. Dairede geniş bir salon, aydınlık bir yatak odası, temiz bir banyo, mutfak ve ferah bir balkon var. Salonda iki yumuşak koltuk, büyük bir halı ve beyaz perdeler var. İki koltuğun arasında küçük bir sehpa duruyor. Yatak odasında geniş bir yatak, büyük bir dolap ve çalışma masası var. Masa pencerenin hemen yanında; dolabın içinde ise çok fazla raf var. Mutfakta yeni bir buzdolabı, yemek masası ve dört sandalye var. Aylık kira on altı bin lira. Karşı sokakta satılık bir ev de var ama ben öğrenciyim, bu yüzden eşyalı kiralık daireyi çok beğeniyorum!",
+    "question": {
+      "id": "q_tr_a1_17_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "easy",
+      "text": "E’londagi Beshiktosh kvartirasi haqida qaysi ma’lumot to‘g‘ri?",
+      "textRu": "Какая информация о квартире в Бешикташе из объявления верна?",
+      "options": [
+        "U sotiladigan, mebelsiz uy va ikkinchi qavatda joylashgan",
+        "U jihozlangan, ijaraga beriladigan kvartira, 4-qavatda va oylik ijarasi 16 ming lira",
+        "U 4-qavatda, lekin binoda lift va balkon yo‘q",
+        "Uning oylik ijarasi 10 ming lira va oshxonasida muzlatkich yo‘q"
+      ],
+      "correctIndex": 1,
+      "explanation": "Matnda «eşyalı daire ... dördüncü katında», «büyük bir asansör var», «ferah bir balkon var» va «Aylık kira on altı bin lira» deb yozilgan.",
+      "explanationRu": "В тексте указано: меблированная съёмная квартира на 4-м этаже, есть лифт и балкон, ежемесячная аренда — 16 000 лир.",
+      "explanations": [
+        "Sotiladigan uy ro‘paradagi ko‘chada («Karşı sokakta satılık bir ev de var»), e’londagi kvartira esa mebelli va ijaraga.",
+        "To‘g‘ri! Jihozlangan («eşyalı»), ijaraga («kiralık»), 4-qavat va 16 ming lira oylik ijara.",
+        "Matnda katta lift («büyük bir asansör») va bahavo balkon («ferah bir balkon») borligi aniq aytilgan.",
+        "Oylik ijara 16 ming lira va oshxonada yangi muzlatkich («yeni bir buzdolabı») bor."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_a1_17_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "easy",
+        "text": "Matnga ko‘ra kichik jurnal stoli («sehpa») va ish stoli qayerda turibdi?",
+        "textRu": "Согласно тексту, где стоят журнальный столик («sehpa») и письменный стол?",
+        "options": [
+          "Sehpa balkonning ustida, ish stoli esa oshxonaning ichida",
+          "Sehpa ikki kresloning orasida, ish stoli esa derazaning yonida",
+          "Sehpa karavotning ostida, ish stoli esa shkafning ichida",
+          "Sehpa uyning ro‘parasida, ish stoli esa hammomning yonida"
+        ],
+        "correctIndex": 1,
+        "explanation": "Matnda «İki koltuğun arasında küçük bir sehpa duruyor» va «Masa pencerenin hemen yanında» deyilgan.",
+        "explanationRu": "В тексте сказано: «İki koltuğun arasında küçük bir sehpa duruyor» и «Masa pencerenin hemen yanında».",
+        "explanations": [
+          "Sehpa salonda, ish stoli esa yotoqxonada joylashgan.",
+          "To‘g‘ri! Sehpa ikki kreslo orasida («arasında»), ish stoli deraza yonida («yanında»).",
+          "Shkafning ichida ko‘p tokchalar («raf») bor, ish stoli emas.",
+          "Uyning ro‘parasida katta market bor."
+        ]
+      },
+      {
+        "id": "q_tr_a1_17_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Muallif nima uchun sotiladigan uyni emas, aynan jihozlangan ijara kvartirani ma’qul ko‘radi?",
+        "textRu": "Почему автор предпочитает меблированную съёмную квартиру, а не дом на продажу?",
+        "options": [
+          "Chunki u talaba («öğrenciyim»), shuning uchun jihozlangan ijara kvartirani yoqtiradi",
+          "Chunki u Beshiktoshda yashashni xohlamaydi",
+          "Chunki sotiladigan uy 4-qavatda va lifti yo‘q",
+          "Chunki ijara kvartirada hech qanday mebel yo‘q"
+        ],
+        "correctIndex": 0,
+        "explanation": "Matn oxirida «Karşı sokakta satılık bir ev de var ama ben öğrenciyim, bu yüzden eşyalı kiralık daireyi çok beğeniyorum!» deyilgan.",
+        "explanationRu": "В конце текста указано: «ama ben öğrenciyim, bu yüzden eşyalı kiralık daireyi çok beğeniyorum!».",
+        "explanations": [
+          "To‘g‘ri! Talaba bo‘lgani uchun tayyor jihozlangan ijara kvartirani afzal ko‘radi.",
+          "Aksincha, u Beshiktosh markazidagi e’lonni juda yoqtiradi.",
+          "Matnda sotiladigan uyning qavati haqida ma’lumot yo‘q.",
+          "Aksincha, kvartira to‘liq jihozlangan («eşyalı»)."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_a1_17_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "easy",
+      "text": "So‘zlarni to‘g‘ri turkcha tartibda joylashtiring («Kalitlarim oshxona stolining ustida turibdi»):",
+      "textRu": "Расставьте слова в правильном порядке («Мои ключи лежат на кухонном столе»):",
+      "orderedTokens": ["Anahtarlarım", "mutfak", "masasının", "üstünde", "duruyor"],
+      "acceptedAnswers": [
+        "Anahtarlarım mutfak masasının üstünde duruyor",
+        "Anahtarlarım mutfak masasının üstünde duruyor."
+      ],
+      "explanation": "Ega (Anahtarlarım) + aniqlovchi birikma (mutfak masasının üstünde) + kesim (duruyor).",
+      "explanationRu": "Подлежащее (Anahtarlarım) + локативная конструкция (mutfak masasının üstünde) + глагол в конце (duruyor).",
+      "wrongFeedback": "«mutfak masasının üstünde» birikmasi ketma-ket keladi, «duruyor» fe’li esa gap oxirida turadi.",
+      "wrongFeedbackRu": "Сочетание «mutfak masasının üstünde» идёт подряд, а глагол «duruyor» ставится в самом конце."
+    },
+    "freePrompt": {
+      "id": "q_tr_a1_17_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 30,
+      "text": "Uyingiz yoki xonangiz haqida kamida 30 so‘zlik turkcha tavsif yozing: xonalar va kamida to‘rtta uy jihozi (masa, koltuk, yatak, dolap, halı, pencere, buzdolabı va b.) hamda kamida uchta makon so‘zini (üstünde, altında, yanında, karşısında, içinde, arasında) ishlating.",
+      "textRu": "Напишите описание своего дома или комнаты на турецком не короче 30 слов: назовите комнаты, минимум четыре предмета мебели и минимум три пространственных предлога (üstünde, altında, yanında, karşısında, içinde, arasında).",
+      "contextSnippet": "Yordamchi qoliplar: Bizim dairemiz ... katta | Odamda ... var | ... pencerenin yanında duruyor | ... masanın üstünde / altında ...",
+      "sampleResponse": "Bizim yeni dairemiz binanın üçüncü katında ve apartmanda asansör var. Dairede geniş bir salon, iki yatak odası, mutfak, banyo ve küçük bir balkon var. Benim odam çok aydınlık. Çalışma masam pencerenin yanında duruyor. Bilgisayarım ve kitaplarım masanın üstünde, küçük halı ise masanın altında duruyor. Kıyafetlerim dolabın içinde. Evimizin karşısında güzel bir park var.",
+      "rubricCriteria": [
+        {
+          "id": "a1_17_w_c1",
+          "labelUz": "Kamida 30 ta turkcha so‘z hamda xona va kamida 4 ta uy jihozi nomi to‘g‘ri ishlatilgan",
+          "labelRu": "Минимум 30 турецких слов, названия комнат и минимум 4 предмета мебели"
+        },
+        {
+          "id": "a1_17_w_c2",
+          "labelUz": "Kamida 3 ta makon so‘zi (üstünde, altında, yanında, karşısında, içinde, arasında) qaratqich kelishigi bilan to‘g‘ri tuzilgan",
+          "labelRu": "Минимум 3 пространственных предлога верно согласованы с родительным падежом"
+        },
+        {
+          "id": "a1_17_w_c3",
+          "labelUz": "«var» va «duruyor» tuzilmalari hamda sifatlar (aydınlık, geniş, küçük, yeni) tabiiy qo‘llangan",
+          "labelRu": "Естественно использованы «var», «duruyor» и описательные прилагательные"
+        }
+      ],
+      "explanation": "Namunaviy matnda uy tuzilishi (daire, kat, asansör, salon, yatak odası, balkon), jihozlar (masa, pencere, halı, dolap) va 5 ta makon so‘zi (yanında, üstünde, altında, içinde, karşısında) to‘liq qo‘llangan.",
+      "explanationRu": "В образце использованы комнаты, мебель и пять пространственных конструкций с точным падежным управлением."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_a1_17_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "Talaba «Daftar stolning ustida, mushuk esa stulning ostida uxlayapti» gapida makon qo‘shimchalarini tushirib qoldirdi. To‘g‘ri turkcha gapni tanlang:",
+      "textRu": "Ученик пропустил аффиксы в предложении «Тетрадь на столе, а кошка спит под стулом». Выберите правильный турецкий вариант:",
+      "sentenceWithError": "Defter masa üstde, kedi ise sandalye altda uyuyor.",
+      "options": [
+        "Defter masanın üstde, kedi ise sandalyenin altda uyuyor.",
+        "Defter masanın üstünde, kedi ise sandalyenin altında uyuyor.",
+        "Defter masanın üstüde, kedi ise sandalyenin altıde uyuyor.",
+        "Defter masada üstünde, kedi ise sandalyede altında uyuyor."
+      ],
+      "correctIndex": 1,
+      "explanation": "To‘liq makon qolipi: qaratqich kelishigi («masanın», «sandalyenin») + 3-shaxs egalik + «n» + o‘rin-payt («üstünde», «altında»).",
+      "explanationRu": "Полная формула: родительный падеж («masanın», «sandalyenin») + принадлежность + «n» + местный падеж («üstünde», «altında»).",
+      "explanations": [
+        "«üstde» va «altda» da 3-shaxs egalik va bog‘lovchi «n» tushib qolgan.",
+        "To‘g‘ri! «masanın üstünde» va «sandalyenin altında» har jihatdan aniq.",
+        "3-shaxs egalikdan keyin «-de/-da» oldidan «n» bog‘lovchisi shart va «altı» qalin unlili («-da»).",
+        "Birinchi otga «-da/-de» emas, qaratqich kelishigi «-nın/-nin» qo‘shiladi."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_a1_17_001",
+      "lemma": "ev",
+      "pos": "isim",
+      "uz": "uy",
+      "ru": "дом",
+      "exampleTr": "Yeni evimiz metroya çok yakın ve çok güneş alıyor.",
+      "exampleUz": "Yangi uyimiz metroga juda yaqin va unga quyosh yaxshi tushadi.",
+      "exampleRu": "Наш новый дом очень близко к метро и хорошо освещается солнцем.",
+      "topic": "Uy jihozlari, ko‘chmas mulk e’lonlari va makon joylashuvi",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_17_002",
+      "lemma": "daire",
+      "pos": "isim",
+      "uz": "kvartira / xonadon",
+      "ru": "квартира",
+      "exampleTr": "Üçüncü katta iki odalı ve balkonlu bir daire kiralıyoruz.",
+      "exampleUz": "Uchinchi qavatda ikki xonali va balkonli kvartira ijaraga olyapmiz.",
+      "exampleRu": "Мы снимаем двухкомнатную квартиру с балконом на третьем этаже.",
+      "topic": "Uy jihozlari, ko‘chmas mulk e’lonlari va makon joylashuvi",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_17_003",
+      "lemma": "oda",
+      "pos": "isim",
+      "uz": "xona",
+      "ru": "комната",
+      "exampleTr": "Benim odam küçük ama çok aydınlık ve düzenli.",
+      "exampleUz": "Mening xonam kichik, ammo juda yorug‘ va tartibli.",
+      "exampleRu": "Моя комната маленькая, но очень светлая и аккуратная.",
+      "topic": "Uy jihozlari, ko‘chmas mulk e’lonlari va makon joylashuvi",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_17_004",
+      "lemma": "yatak odası",
+      "pos": "tamlama",
+      "uz": "yotoqxona",
+      "ru": "спальня",
+      "exampleTr": "Yatak odasında geniş bir yatak ve büyük bir elbise dolabı var.",
+      "exampleUz": "Yotoqxonada keng karavot va katta kiyim shkafi bor.",
+      "exampleRu": "В спальне есть широкая кровать и большой платяной шкаф.",
+      "topic": "Uy jihozlari, ko‘chmas mulk e’lonlari va makon joylashuvi",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_17_005",
+      "lemma": "salon",
+      "pos": "isim",
+      "uz": "mehmonxona (zal)",
+      "ru": "гостиная, зал",
+      "exampleTr": "Salonda rahat koltuklar, bir televizyon ve büyük bir halı var.",
+      "exampleUz": "Mehmonxonada qulay kreslolar, bitta televizor va katta gilam bor.",
+      "exampleRu": "В гостиной есть удобные кресла, телевизор и большой ковёр.",
+      "topic": "Uy jihozlari, ko‘chmas mulk e’lonlari va makon joylashuvi",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_17_006",
+      "lemma": "banyo",
+      "pos": "isim",
+      "uz": "hammom",
+      "ru": "ванная комната",
+      "exampleTr": "Banyo çok temiz ve sıcak su her zaman akıyor.",
+      "exampleUz": "Hammom juda toza va issiq suv har doim oqib turadi.",
+      "exampleRu": "Ванная очень чистая и горячая вода идёт всегда.",
+      "topic": "Uy jihozlari, ko‘chmas mulk e’lonlari va makon joylashuvi",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_17_007",
+      "lemma": "balkon",
+      "pos": "isim",
+      "uz": "balkon",
+      "ru": "балкон",
+      "exampleTr": "Yaz akşamlarında balkonda oturuyoruz ve taze çay içiyoruz.",
+      "exampleUz": "Yoz kechalarida balkonda o‘tiramiz va yangi damlangan choy ichamiz.",
+      "exampleRu": "Летними вечерами мы сидим на балконе и пьём свежий чай.",
+      "topic": "Uy jihozlari, ko‘chmas mulk e’lonlari va makon joylashuvi",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_17_008",
+      "lemma": "kat",
+      "pos": "isim",
+      "uz": "qavat",
+      "ru": "этаж",
+      "exampleTr": "Arkadaşımın dairesi bu binanın beşinci katında.",
+      "exampleUz": "Do‘stimning kvartirasi bu binoning beshinchi qavatida.",
+      "exampleRu": "Квартира моего друга на пятом этаже этого здания.",
+      "topic": "Uy jihozlari, ko‘chmas mulk e’lonlari va makon joylashuvi",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_17_009",
+      "lemma": "asansör",
+      "pos": "isim",
+      "uz": "lift",
+      "ru": "лифт",
+      "exampleTr": "Apartmanda yeni bir asansör var, bu yüzden alışveriş çantalarını taşımak kolay.",
+      "exampleUz": "Ko‘p qavatli uyda yangi lift bor, shu sababli xarid sumkalarini ko‘tarish oson.",
+      "exampleRu": "В доме есть новый лифт, поэтому носить сумки с покупками легко.",
+      "topic": "Uy jihozlari, ko‘chmas mulk e’lonlari va makon joylashuvi",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_17_010",
+      "lemma": "kiralık",
+      "pos": "sıfat",
+      "uz": "ijaraga beriladigan",
+      "ru": "сдаваемый в аренду",
+      "exampleTr": "Üniversiteye yakın mahallede uygun fiyatlı bir kiralık daire arıyorum.",
+      "exampleUz": "Universitetga yaqin mahallada maqbul narxdagi ijaraga beriladigan kvartira qidiryapman.",
+      "exampleRu": "Я ищу недорогую съёмную квартиру в районе рядом с университетом.",
+      "topic": "Uy jihozlari, ko‘chmas mulk e’lonlari va makon joylashuvi",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_17_011",
+      "lemma": "satılık",
+      "pos": "sıfat",
+      "uz": "sotiladigan",
+      "ru": "продаваемый, на продажу",
+      "exampleTr": "Karşı sokakta bahçeli ve satılık bir ev var.",
+      "exampleUz": "Ro‘paradagi ko‘chada hovlili va sotiladigan bir uy bor.",
+      "exampleRu": "На соседней улице есть дом с садом на продажу.",
+      "topic": "Uy jihozlari, ko‘chmas mulk e’lonlari va makon joylashuvi",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_17_012",
+      "lemma": "kira",
+      "pos": "isim",
+      "uz": "ijara haqi",
+      "ru": "арендная плата",
+      "exampleTr": "Bu dairenin aylık kirası aidat hariç on beş bin lira.",
+      "exampleUz": "Bu kvartiraning oylik ijara haqi kommunal to‘lovsiz o‘n besh ming lira.",
+      "exampleRu": "Ежемесячная аренда этой квартиры составляет пятнадцать тысяч лир без учёта обслуживания.",
+      "topic": "Uy jihozlari, ko‘chmas mulk e’lonlari va makon joylashuvi",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_17_013",
+      "lemma": "eşyalı",
+      "pos": "sıfat",
+      "uz": "mebelli / jihozlangan",
+      "ru": "меблированный, с мебелью",
+      "exampleTr": "Ben öğrenciyim, bu yüzden temiz ve eşyalı bir ev tercih ediyorum.",
+      "exampleUz": "Men talabaman, shu sababli toza va jihozlangan uyni ma’qul ko‘raman.",
+      "exampleRu": "Я студент, поэтому предпочитаю чистую меблированную квартиру.",
+      "topic": "Uy jihozlari, ko‘chmas mulk e’lonlari va makon joylashuvi",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_17_014",
+      "lemma": "masa",
+      "pos": "isim",
+      "uz": "stol",
+      "ru": "стол",
+      "exampleTr": "Çalışma masamın üstünde bilgisayarım, defterim ve bir masa lambası var.",
+      "exampleUz": "Ish stolimning ustida kompyuterim, daftarim va bitta stol chirog‘i bor.",
+      "exampleRu": "На моём письменном столе стоят компьютер, тетрадь и настольная лампа.",
+      "topic": "Uy jihozlari, ko‘chmas mulk e’lonlari va makon joylashuvi",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_17_015",
+      "lemma": "sandalye",
+      "pos": "isim",
+      "uz": "stul",
+      "ru": "стул",
+      "exampleTr": "Yemek masasının etrafında altı tane ahşap sandalye duruyor.",
+      "exampleUz": "Ovqatlanish stolining atrofida oltita yog‘och stul turibdi.",
+      "exampleRu": "Вокруг обеденного стола стоят шесть деревянных стульев.",
+      "topic": "Uy jihozlari, ko‘chmas mulk e’lonlari va makon joylashuvi",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_17_016",
+      "lemma": "koltuk",
+      "pos": "isim",
+      "uz": "kreslo / yumshoq o‘rindiq",
+      "ru": "кресло, диван",
+      "exampleTr": "Akşamları yumuşak koltukta kitap okumayı çok seviyorum.",
+      "exampleUz": "Kechqurunlari yumshoq kresloda kitob o‘qishni juda yaxshi ko‘raman.",
+      "exampleRu": "По вечерам я очень люблю читать книги в мягком кресле.",
+      "topic": "Uy jihozlari, ko‘chmas mulk e’lonlari va makon joylashuvi",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_17_017",
+      "lemma": "yatak",
+      "pos": "isim",
+      "uz": "karavot / to‘shak",
+      "ru": "кровать",
+      "exampleTr": "Yatağın yanında küçük bir komodin ve gece lambası duruyor.",
+      "exampleUz": "Karavotning yonida kichik tumbochka va tungi chiroq turibdi.",
+      "exampleRu": "Рядом с кроватью стоит маленькая тумбочка и ночник.",
+      "topic": "Uy jihozlari, ko‘chmas mulk e’lonlari va makon joylashuvi",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_17_018",
+      "lemma": "dolap",
+      "pos": "isim",
+      "uz": "shkaf",
+      "ru": "шкаф",
+      "exampleTr": "Bütün kışlık kıyafetlerim büyük dolabın içinde düzenli duruyor.",
+      "exampleUz": "Barcha qishki kiyimlarim katta shkafning ichida tartibli turibdi.",
+      "exampleRu": "Вся моя зимняя одежда аккуратно лежит внутри большого шкафа.",
+      "topic": "Uy jihozlari, ko‘chmas mulk e’lonlari va makon joylashuvi",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_17_019",
+      "lemma": "buzdolabı",
+      "pos": "isim",
+      "uz": "muzlatkich",
+      "ru": "холодильник",
+      "exampleTr": "Mutfaktaki buzdolabında taze süt, peynir ve meyve var.",
+      "exampleUz": "Oshxonadagi muzlatkichda yangi sut, pishloq va meva bor.",
+      "exampleRu": "В холодильнике на кухне есть свежее молоко, сыр и фрукты.",
+      "topic": "Uy jihozlari, ko‘chmas mulk e’lonlari va makon joylashuvi",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_17_020",
+      "lemma": "halı",
+      "pos": "isim",
+      "uz": "gilam",
+      "ru": "ковёр",
+      "exampleTr": "Salonun ortasında geleneksel desenli güzel bir halı var.",
+      "exampleUz": "Mehmonxonaning o‘rtasida an’anaviy naqshli chiroyli gilam bor.",
+      "exampleRu": "Посреди гостиной лежит красивый ковёр с традиционным узором.",
+      "topic": "Uy jihozlari, ko‘chmas mulk e’lonlari va makon joylashuvi",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_17_021",
+      "lemma": "perde",
+      "pos": "isim",
+      "uz": "parda",
+      "ru": "штора, занавеска",
+      "exampleTr": "Sabahları beyaz perdeleri açıyorum, odam hemen güneşle aydınlık oluyor.",
+      "exampleUz": "Ertalablari oq pardalarni ochaman, xonam darhol quyosh nuri bilan yorishadi.",
+      "exampleRu": "По утрам я открываю белые шторы, и комната сразу становится светлой от солнца.",
+      "topic": "Uy jihozlari, ko‘chmas mulk e’lonlari va makon joylashuvi",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_17_022",
+      "lemma": "pencere",
+      "pos": "isim",
+      "uz": "deraza",
+      "ru": "окно",
+      "exampleTr": "Odamın penceresi yeşil parka bakıyor ve manzarası çok ferah.",
+      "exampleUz": "Xonamning derazasi yashil bog‘ga qaraydi va manzarasi juda bahavo.",
+      "exampleRu": "Окно моей комнаты выходит на зелёный парк и вид из него очень просторный.",
+      "topic": "Uy jihozlari, ko‘chmas mulk e’lonlari va makon joylashuvi",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_17_023",
+      "lemma": "üstünde",
+      "pos": "edat",
+      "uz": "ustida",
+      "ru": "на, сверху",
+      "exampleTr": "Anahtarlarım mutfak masasının üstünde duruyor.",
+      "exampleUz": "Kalitlarim oshxona stolining ustida turibdi.",
+      "exampleRu": "Мои ключи лежат на кухонном столе.",
+      "topic": "Uy jihozlari, ko‘chmas mulk e’lonlari va makon joylashuvi",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_17_024",
+      "lemma": "altında",
+      "pos": "edat",
+      "uz": "ostida / tagida",
+      "ru": "под, снизу",
+      "exampleTr": "Kedi soğuk günlerde sıcak masanın altında uyuyor.",
+      "exampleUz": "Mushuk sovuq kunlarda iliq stolning tagida uxlaydi.",
+      "exampleRu": "В холодные дни кошка спит под тёплым столом.",
+      "topic": "Uy jihozlari, ko‘chmas mulk e’lonlari va makon joylashuvi",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_17_025",
+      "lemma": "yanında",
+      "pos": "edat",
+      "uz": "yonida",
+      "ru": "рядом с, возле",
+      "exampleTr": "Evimizin hemen yanında büyük bir market ve küçük bir fırın var.",
+      "exampleUz": "Uyimizning shundoqqina yonida katta market va kichik novvoyxona bor.",
+      "exampleRu": "Прямо рядом с нашим домом есть большой супермаркет и маленькая пекарня.",
+      "topic": "Uy jihozlari, ko‘chmas mulk e’lonlari va makon joylashuvi",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_17_026",
+      "lemma": "karşısında",
+      "pos": "edat",
+      "uz": "ro‘parasida / qarshisida",
+      "ru": "напротив",
+      "exampleTr": "Eczane apartmanımızın tam karşısında yer alıyor.",
+      "exampleUz": "Dorixona uyimizning ro‘parasida joylashgan.",
+      "exampleRu": "Аптека расположена прямо напротив нашего дома.",
+      "topic": "Uy jihozlari, ko‘chmas mulk e’lonlari va makon joylashuvi",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_17_027",
+      "lemma": "içinde",
+      "pos": "edat",
+      "uz": "ichida",
+      "ru": "внутри, в",
+      "exampleTr": "Pasaportum ve öğrenci kartım siyah çantamın içinde.",
+      "exampleUz": "Pasportim va talabalik kartam qora sumkamning ichida.",
+      "exampleRu": "Мой паспорт и студенческий билет внутри моей чёрной сумки.",
+      "topic": "Uy jihozlari, ko‘chmas mulk e’lonlari va makon joylashuvi",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_17_028",
+      "lemma": "arasında",
+      "pos": "edat",
+      "uz": "orasida / o‘rtasida",
+      "ru": "между",
+      "exampleTr": "Küçük sehpa iki koltuğun arasında duruyor.",
+      "exampleUz": "Kichik jurnal stoli ikki kresloning orasida turibdi.",
+      "exampleRu": "Маленький журнальный столик стоит между двумя креслами.",
+      "topic": "Uy jihozlari, ko‘chmas mulk e’lonlari va makon joylashuvi",
+      "cefrLevel": "A1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_a1_17_1",
+      "front": "Daire",
+      "ipa": "[da-i-RE]",
+      "partOfSpeech": "isim",
+      "backUz": "Kvartira / xonadon",
+      "backRu": "Квартира",
+      "example": "Üçüncü katta aydınlık ve balkonlu bir daire kiralıyoruz.",
+      "exampleUz": "Uchinchi qavatda yorug‘ va balkonli kvartira ijaraga olyapmiz.",
+      "exampleRu": "Мы снимаем светлую квартиру с балконом на третьем этаже."
+    },
+    {
+      "id": "fc_tr_a1_17_2",
+      "front": "Kiralık",
+      "ipa": "[ki-ra-LIK]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Ijaraga beriladigan",
+      "backRu": "Сдаваемый в аренду",
+      "example": "Üniversiteye yakın bir kiralık daire arıyorum.",
+      "exampleUz": "Universitetga yaqin ijaraga beriladigan kvartira qidiryapman.",
+      "exampleRu": "Я ищу съёмную квартиру рядом с университетом."
+    },
+    {
+      "id": "fc_tr_a1_17_3",
+      "front": "Eşyalı",
+      "ipa": "[eş-ya-LI]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Mebelli / jihozlangan",
+      "backRu": "Меблированный, с мебелью",
+      "example": "Bu temiz ve eşyalı dairede yeni bir buzdolabı var.",
+      "exampleUz": "Bu toza va jihozlangan kvartirada yangi muzlatkich bor.",
+      "exampleRu": "В этой чистой меблированной квартире есть новый холодильник."
+    },
+    {
+      "id": "fc_tr_a1_17_4",
+      "front": "Koltuk",
+      "ipa": "[kol-TUK]",
+      "partOfSpeech": "isim",
+      "backUz": "Kreslo / yumshoq o‘rindiq",
+      "backRu": "Кресло, диван",
+      "example": "Salonda iki yumuşak koltuk ve büyük bir halı var.",
+      "exampleUz": "Mehmonxonada ikkita yumshoq kreslo va katta gilam bor.",
+      "exampleRu": "В гостиной есть два мягких кресла и большой ковёр."
+    },
+    {
+      "id": "fc_tr_a1_17_5",
+      "front": "Buzdolabı",
+      "ipa": "[buz-do-la-BI]",
+      "partOfSpeech": "isim",
+      "backUz": "Muzlatkich",
+      "backRu": "Холодильник",
+      "example": "Mutfaktaki buzdolabında taze süt ve peynir var.",
+      "exampleUz": "Oshxonadagi muzlatkichda yangi sut va pishloq bor.",
+      "exampleRu": "В холодильнике на кухне есть свежее молоко и сыр."
+    },
+    {
+      "id": "fc_tr_a1_17_6",
+      "front": "Üstünde",
+      "ipa": "[üs-tün-DE]",
+      "partOfSpeech": "edat",
+      "backUz": "Ustida",
+      "backRu": "На, сверху",
+      "example": "Bilgisayarım ve defterim çalışma masamın üstünde duruyor.",
+      "exampleUz": "Kompyuterim va daftarim ish stolimning ustida turibdi.",
+      "exampleRu": "Мой компьютер и тетрадь лежат на моём письменном столе."
+    },
+    {
+      "id": "fc_tr_a1_17_7",
+      "front": "Karşısında",
+      "ipa": "[kar-şı-sın-DA]",
+      "partOfSpeech": "edat",
+      "backUz": "Ro‘parasida / qarshisida",
+      "backRu": "Напротив",
+      "example": "Apartmanımızın tam karşısında büyük bir market var.",
+      "exampleUz": "Uyimizning shundoqqina ro‘parasida katta market bor.",
+      "exampleRu": "Прямо напротив нашего дома есть большой супермаркет."
+    },
+    {
+      "id": "fc_tr_a1_17_8",
+      "front": "Arasında",
+      "ipa": "[a-ra-sın-DA]",
+      "partOfSpeech": "edat",
+      "backUz": "Orasida / o‘rtasida",
+      "backRu": "Между",
+      "example": "Küçük sehpa iki koltuğun arasında duruyor.",
+      "exampleUz": "Kichik jurnal stoli ikki kresloning orasida turibdi.",
+      "exampleRu": "Маленький журнальный столик стоит между двумя креслами."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_a1_17_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Ev sahibi: Dairemiz eşyalı ve üçüncü katta. Çalışma masası sizce nerede güzel duruyor?",
+        "Kiracı: ___"
+      ],
+      "difficulty": "easy",
+      "text": "Uy egasining ish stoli joylashuvi haqidagi savoliga to‘g‘ri makon qolipi bilan javobni tanlang:",
+      "textRu": "Выберите грамматически верный ответ арендодателю о расположении письменного стола:",
+      "options": [
+        "Çalışma masası pencerenin yanında çok güzel duruyor çünkü oda çok aydınlık.",
+        "Çalışma masası pencere yanda duruyor çünkü buzdolabı yok.",
+        "Evet, aylık kira mutfağın altında ve asansör üstde.",
+        "Hayır, koltuk dairenin satılık üstünde duruyor."
+      ],
+      "correctIndex": 0,
+      "explanation": "«pencerenin yanında» (derazaning yonida) to‘g‘ri qaratqich + egalik + o‘rin-payt qolipida va mazmunan tabiiy javob.",
+      "explanationRu": "«pencerenin yanında» (рядом с окном) — грамматически точная и логичная фраза.",
+      "explanations": [
+        "To‘g‘ri! «pencerenin yanında» to‘liq va tabiiy makon tuzilmasi.",
+        "«pencere yanda» grammatik xato — «pencerenin yanında» bo‘lishi shart.",
+        "Ijara haqi oshxona tagida bo‘lmaydi, «üstde» ham noto‘g‘ri shakl.",
+        "«satılık üstünde» ma’nosiz birikma."
+      ]
+    },
+    {
+      "id": "q_tr_a1_17_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "easy",
+      "text": "Turkcha makon joylashuvi so‘zlarini o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте турецкие пространственные предлоги с их переводом:",
+      "matchPairs": [
+        { "id": "p1", "left": "üstünde", "right": "ustida" },
+        { "id": "p2", "left": "altında", "right": "ostida / tagida" },
+        { "id": "p3", "left": "karşısında", "right": "ro‘parasida" },
+        { "id": "p4", "left": "arasında", "right": "orasida" }
+      ],
+      "explanation": "üstünde = ustida, altında = ostida, karşısında = ro‘parasida, arasında = orasida.",
+      "explanationRu": "üstünde — на, altında — под, karşısında — напротив, arasında — между."
+    },
+    {
+      "id": "q_tr_a1_17_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "«Bu eşyalı kiralık dairenin salonunda iki rahat koltuk var» gapining aniq o‘zbekcha tarjimasi qaysi?",
+      "textRu": "Каков точный перевод фразы «Bu eşyalı kiralık dairenin salonunda iki rahat koltuk var»?",
+      "options": [
+        "Bu sotiladigan aylana uyda ikkita katta shkaf bor",
+        "Bu jihozlangan ijara kvartiraning mehmonxonasida ikkita qulay kreslo bor",
+        "Bu bo‘sh ijara kvartiraning yotoqxonasida ikkita stul bor",
+        "Bu jihozlangan sotiladigan kvartiraning balkonida ikkita muzlatkich bor"
+      ],
+      "correctIndex": 1,
+      "explanation": "eşyalı = jihozlangan, kiralık = ijaraga, daire = kvartira, salon = mehmonxona, koltuk = kreslo.",
+      "explanationRu": "eşyalı — меблированная, kiralık — съёмная, daire — квартира, salon — гостиная, koltuk — кресло.",
+      "explanations": [
+        "«daire» bu yerda aylana emas (kvartira), «kiralık» esa sotiladigan emas (ijaraga).",
+        "To‘g‘ri! Barcha ko‘chmas mulk va uy jihozlari so‘zlari aniq tarjima qilingan.",
+        "«eşyalı» bo‘sh emas, jihozlangan; «salon» esa mehmonxona.",
+        "«kiralık» sotiladigan emas («satılık» = sotiladigan), «koltuk» esa kreslo."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_a1_17_reinf",
+    "skillDomain": "vocab",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Qishki kiyimlarim shkafning ichida, kichik tumbochka esa karavotning yonida turibdi» gapining to‘g‘ri turkcha shakli qaysi?",
+    "textRu": "Закрепление: выберите верный турецкий перевод для «Моя зимняя одежда внутри шкафа, а маленькая тумбочка стоит рядом с кроватью»:",
+    "options": [
+      "Kışlık kıyafetlerim dolap içde, küçük komodin ise yatak yanda duruyor.",
+      "Kışlık kıyafetlerim dolabın üstünde, küçük komodin ise yatağın altında duruyor.",
+      "Kışlık kıyafetlerim dolabın içinde, küçük komodin ise yatağın yanında duruyor.",
+      "Kışlık kıyafetlerim dolabın karşısında, küçük komodin ise yatağın arasında duruyor."
+    ],
+    "correctIndex": 2,
+    "explanation": "«dolap» + «-ın» → «dolabın» (p → b), «içinde» (ichida); «yatak» + «-ın» → «yatağın» (k → ğ), «yanında» (yonida).",
+    "explanationRu": "«dolabın içinde» (внутри шкафа, p → b) и «yatağın yanında» (рядом с кроватью, k → ğ).",
+    "explanations": [
+      "Qaratqich kelishigi va 3-shaxs egalik + «n» qo‘shimchalari tushib qolgan.",
+      "«üstünde» (ustida) va «altında» (ostida) ma’nosi savolga mos emas.",
+      "To‘g‘ri! Ham undosh yumshashi (dolabın, yatağın), ham «içinde / yanında» to‘liq to‘g‘ri.",
+      "«karşısında» (ro‘parasida) va «arasında» (orasida) boshqa joylashuvni bildiradi."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "koltuk",
+      "turkishMeaningUz": "kreslo / yumshoq o‘rindiq / divan",
+      "turkishMeaningRu": "кресло, диван, сиденье",
+      "uzbekLookalike": "qo‘ltiq",
+      "uzbekMeaning": "tana a’zosi (TR: koltuk altı)",
+      "exampleTr": "Salondaki geniş koltuk çok rahat ve yumuşak."
+    },
+    {
+      "turkish": "daire",
+      "turkishMeaningUz": "kvartira / xonadon (ko‘chmas mulkda)",
+      "turkishMeaningRu": "квартира (в недвижимости)",
+      "uzbekLookalike": "doira",
+      "uzbekMeaning": "aylana / doira cholg‘usi",
+      "exampleTr": "Bu apartmanın üçüncü katında eşyalı bir kiralık daire var."
+    }
+  ],
+  "coversAuditGaps": [
+    "Housing, rooms, and real-estate listing vocabulary (daire, kiralık, satılık, kira, eşyalı, kat, asansör)",
+    "Core home furniture and appliances (masa, sandalye, koltuk, yatak, dolap, buzdolabı, halı, perde, pencere)",
+    "Genitive-possessive spatial postposition frame (-(n)ın üstünde, altında, yanında, karşısında, içinde, arasında)"
+  ],
+  "culturalNoteUz": "Turkiyada ko‘chmas mulk e’lonlarida «1+1», «2+1», «3+1» yozuvi uyning xonalar sonini bildiradi (birinchi raqam — yotoq/ish xonalari, «+1» esa mehmonxona/salon). Shuningdek «aidat» atamasi ko‘p qavatli uyning umumiy tozalik, lift va xavfsizlik uchun oylik kommunal badalini anglatadi.",
+  "culturalNoteRu": "В турецких объявлениях о жилье формула «2+1» означает две спальни плюс одна гостиная («salon»). Также часто встречается слово «aidat» — ежемесячный взнос на обслуживание дома (лифт, уборка, охрана).",
+  "reviewStatus": "published"
+}

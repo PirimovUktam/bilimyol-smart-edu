@@ -1,0 +1,926 @@
+{
+  "id": "lesson_tr_a1_15",
+  "skillId": "skill_tr_speaking",
+  "skillDomain": "speaking",
+  "cefrLevel": "A1",
+  "estimatedMinutes": 20,
+  "episodeTitle": "15-qism · Kundalik tartib va chastota ravishlari",
+  "title": "Kundalik tartib, chastota ravishlari (her zaman, sık sık, bazen, hiç) va önce/sonra",
+  "titleRu": "Распорядок дня, наречия частоты (her zaman, sık sık, bazen, hiç) и önce/sonra",
+  "summary": "Ertalabdan tungacha kundalik mashg‘ulotlar, chastota ravishlari (her zaman, genellikle, sık sık, bazen, nadiren, hiç + inkor) hamda -dan/-den önce va -dan/-den sonra vaqt ketma-ketligi.",
+  "summaryRu": "Повседневные дела с утра до ночи, наречия частоты (her zaman, genellikle, sık sık, bazen, nadiren, hiç + отрицание) и последовательность действий с -dan/-den önce и -dan/-den sonra.",
+  "canDoUz": "Ish kunlari va dam olish kunlaridagi kundalik tartibimni soatlar, chastota ravishlari hamda -dan önce / -dan sonra qoliplari yordamida ravon aytib bera olaman.",
+  "canDoRu": "Могу свободно рассказывать о своём распорядке дня в будни и выходные с помощью времени, наречий частоты и конструкций -dan önce / -dan sonra.",
+  "sceneVisualId": "scene_daily_routine",
+  "sceneVisualAltUz": "Ertalabki nonushta stoli, budilnik va kunlik reja daftari bilan zamonaviy xona manzarasi.",
+  "sceneVisualAltRu": "Уютная утренняя сцена с завтраком на столе, будильником и ежедневником распорядка дня.",
+  "hookUz": "Turkiyadagi do‘stingiz «Kuning qanday o‘tadi?» deb so‘rasa, faqat «ishga boraman» deyish yetarli emas. «Har doim olti yarimda uyg‘onaman, nonushtadan oldin iliq suv ichaman, tunda esa hech qahva ichmayman» kabi jonli kundalik hikoya tuzishni o‘rganamiz!",
+  "hookRu": "Когда турецкий друг спрашивает, как проходит ваш день, хочется рассказать ярко и точно. Научимся описывать привычки от рассвета до сна с наречиями частоты и связками önce/sonra!",
+  "dialogueAudioId": "audio_tr_a1_15",
+  "dialogueLines": [
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Günaydın Ahmet! Hafta içi sabahları saat kaçta uyanıyorsun?",
+      "uz": "Xayrli tong, Ahmet! Ish kunlari ertalablari soat nechada uyg‘onasan?",
+      "ru": "Доброе утро, Ахмет! Во сколько ты просыпаешься по утрам в будни?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Günaydın Emel! Ben her zaman saat altı buçukta uyanıyorum. Önce soğuk suyla yüzümü yıkıyorum, sonra hızlıca giyiniyorum.",
+      "uz": "Xayrli tong, Emel! Men har doim soat olti yarimda uyg‘onaman. Avval sovuq suv bilan yuzimni yuvaman, keyin tez kiyinaman.",
+      "ru": "Доброе утро, Эмель! Я всегда просыпаюсь в половине седьмого. Сначала умываюсь холодной водой, потом быстро одеваюсь."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Kahvaltıdan önce çay mı yoksa su mu içiyorsun?",
+      "uz": "Nonushtadan oldin choy ichasanmi yoki suvmi?",
+      "ru": "Перед завтраком ты пьёшь чай или воду?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Kahvaltıdan önce her gün bir bardak ılık su içiyorum. Genellikle saat yedide kahvaltı yapıyorum ve kahvaltıdan sonra diş fırçalıyorum.",
+      "uz": "Nonushtadan oldin har kuni bir stakan iliq suv ichaman. Odatda soat yettida nonushta qilaman va nonushtadan keyin tishimni yuvaman.",
+      "ru": "Перед завтраком каждый день я выпиваю стакан тёплой воды. Обычно я завтракаю в семь часов и после завтрака чищу зубы."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Çok düzenli bir hayat! Peki öğle yemeğini nerede yiyorsun? Dışarıda sık sık yemek yiyor musun?",
+      "uz": "Juda tartibli hayot! Xo‘sh, tushlikni qayerda yeysan? Ko‘chada tez-tez ovqatlanasanmi?",
+      "ru": "Очень упорядоченная жизнь! А где ты обедаешь? Часто ешь вне дома?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Öğle saatlerinde iş arkadaşlarımla kantinde öğle yemeği yiyoruz. Hafta içi çok yoğunum, bu yüzden dışarıda nadiren yemek yiyorum.",
+      "uz": "Tush paytlarida hamkasblarim bilan oshxonada tushlik qilamiz. Ish kunlari juda bandman, shu sababli ko‘chada kamdan-kam ovqatlanaman.",
+      "ru": "В обеденное время мы обедаем с коллегами в столовой. В будни я очень занят, поэтому редко ем вне дома."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Akşamları neler yapıyorsun? Gece geç saatte kahve içiyor musun?",
+      "uz": "Kechqurunlari nimalar qilasan? Tunda kech payt qahva ichasanmi?",
+      "ru": "Что ты делаешь по вечерам? Пьёшь ли ты кофе поздно ночью?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "İşten sonra eve dönüyorum, duş alıyorum ve akşam yemeği yapıyorum. Bazen parkta yürüyüş yapıyorum ama gece hiç kahve içmiyorum ve saat on birde yatıyorum.",
+      "uz": "Ishdan keyin uyga qaytaman, dush qabul qilaman va kechki ovqat pishiraman. Ba’zan bog‘da sayr qilaman, ammo tunda hech qahva ichmayman va soat o‘n birda yotaman.",
+      "ru": "После работы я возвращаюсь домой, принимаю душ и готовлю ужин. Иногда гуляю в парке, но ночью совсем не пью кофе и ложусь в одиннадцать часов."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_a1_15_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "easy",
+    "text": "Kundalik tartib haqidagi dialogga ko‘ra Ahmet nonushtadan oldin va kechasi nima qiladi?",
+    "textRu": "Согласно диалогу о распорядке дня, что Ахмет делает перед завтраком и ночью?",
+    "options": [
+      "Nonushtadan oldin choy ichadi, kechasi esa tez-tez qahva ichadi",
+      "Nonushtadan oldin har kuni bir stakan iliq suv ichadi, kechasi esa umuman qahva ichmaydi",
+      "Nonushtadan oldin bog‘da sayr qiladi, kechasi esa tishini yuvadi",
+      "Nonushtadan oldin ofisga boradi, kechasi esa ko‘chada ovqatlanadi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ahmet «Kahvaltıdan önce her gün bir bardak ılık su içiyorum» va «gece hiç kahve içmiyorum» deb aytadi.",
+    "explanationRu": "Ахмет говорит: «Kahvaltıdan önce her gün bir bardak ılık su içiyorum» и «gece hiç kahve içmiyorum».",
+    "explanations": [
+      "Ahmet nonushtadan oldin choy emas, iliq suv ichadi va tunda qahva ichmaydi.",
+      "To‘g‘ri! Har kuni nonushtadan oldin bir stakan iliq suv ichadi va kechasi hech qahva ichmaydi.",
+      "Bog‘da sayrni u ba’zan kechqurun ishdan keyin qiladi.",
+      "U ish kunlari tushlikni ishxona oshxonasida yeydi, ko‘chada esa kamdan-kam ovqatlanadi."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Chastota shkalasi · 100% → 0%",
+      "badgeRu": "Шкала частоты · 100% → 0%",
+      "title": "Odatlar qanchalik tez-tez takrorlanadi?",
+      "titleRu": "Как часто повторяются привычки?",
+      "turkishText": "her zaman (100%) · genellikle (80%) · sık sık (65%) · bazen (40%) · nadiren (15%) · hiç (0%)",
+      "pronunciation": "[her za-MAN · ge-nel-LİK-le · sık sık · BA-zen · NA-di-ren · hiç]",
+      "uzExplanation": "Bu olti ravish harakatning takrorlanish darajasini aniq ko‘rsatadi: «her zaman» (har doim), «genellikle» (odatda), «sık sık» (tez-tez), «bazen» (ba’zan), «nadiren» (kamdan-kam), «hiç» (hech / umuman).",
+      "ruExplanation": "Эти шесть наречий точно передают частоту действия: от «her zaman» (всегда) до «hiç» (никогда / совсем не)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Muhim qoida · hiç + inkor",
+      "badgeRu": "Важное правило · hiç + отрицание",
+      "title": "«hiç» doim inkor fe’l (-mıyor/-miyor) bilan keladi",
+      "titleRu": "«hiç» всегда требует отрицательного глагола (-mıyor/-miyor)",
+      "turkishText": "Gece hiç kahve içmiyorum.  |  Hafta içi hiç geç uyanmıyorum.",
+      "pronunciation": "hiç + fe’l o‘zagi + -mı/-mi/-mu/-mü + yor + shaxs",
+      "uzExplanation": "Turk tilida «hiç» (hech) so‘zi bo‘lsa, fe’l albatta inkor shaklda bo‘lishi shart! Hozirgi zamonda inkor qo‘shimchasi -ma/-me unlisi «-yor» oldida torayib -mı/-mi/-mu/-mü bo‘ladi: içmiyorum, uyanmıyorum, uyumuyorum.",
+      "ruExplanation": "Слово «hiç» обязательно сочетается с отрицательным глаголом. Перед -yor гласная отрицания -ma/-me сужается до -mı/-mi/-mu/-mü: içmiyorum, uyanmıyorum."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Vaqt ketma-ketligi",
+      "badgeRu": "Последовательность во времени",
+      "title": "-dan/-den önce va -dan/-den sonra qolipi",
+      "titleRu": "Конструкции -dan/-den önce и -dan/-den sonra",
+      "turkishText": "Kahvaltıdan önce  ·  Dersten sonra  ·  İşten sonra  ·  Önce ... sonra ...",
+      "pronunciation": "Ot + -dan/-den/-tan/-ten + önce / sonra",
+      "uzExplanation": "«Oldin» va «keyin» so‘zlari otdan keyin kelganda, otga albatta chiqish kelishigi (-dan/-den/-tan/-ten) qo‘shiladi: «Kahvaltıdan önce» (nonushtadan oldin), «İşten sonra» (ishdan keyin). Shuningdek «Önce yüzümü yıkıyorum, sonra kahvaltı yapıyorum» kabi ham bog‘lanadi.",
+      "ruExplanation": "Перед «önce» (до) и «sonra» (после) существительное всегда стоит в исходном падеже (-dan/-den/-tan/-ten): kahvaltıdan önce, işten sonra."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Ertalabdan tungacha",
+      "badgeRu": "С утра до ночи",
+      "title": "Kundalik harakatlar va hafta qismlari",
+      "titleRu": "Повседневные глаголы и части недели",
+      "turkishText": "uyanmak · yüzünü yıkamak · diş fırçalamak · kahvaltı yapmak · giyinmek · duş almak · yatmak · uyumak",
+      "pronunciation": "[u-yan-MAK · gi-yin-MEK · duş al-MAK · u-yu-MAK]",
+      "uzExplanation": "«hafta içi» (ish kunlari: dushanba–juma) va «hafta sonu» (dam olish kunlari: shanba–yakshanba) tartibini taqqoslab gapirish A1 darajada juda tabiiy eshitiladi: «Hafta içi erken uyanıyorum, hafta sonu geç uyanıyorum».",
+      "ruExplanation": "Сравнение будней («hafta içi») и выходных («hafta sonu») с парами «erken» (рано) / «geç» (поздно) делает рассказ о дне живым и естественным."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe",
+      "badgeRu": "Узбекский ↔ Турецкий",
+      "title": "Chiqish kelishigi va «hiç» inkorini unutmang!",
+      "titleRu": "Не забывайте исходный падеж и отрицание с «hiç»!",
+      "turkishText": "Kahvaltıdan sonra diş fırçalıyorum.  |  Gece hiç kahve içmiyorum.",
+      "pronunciation": "kahvaltı-dan sonra  ·  hiç iç-mi-yorum (inkor: -mi-)",
+      "uzExplanation": "O‘zbek tilida ham «nonushtadan keyin» va «hech qahva ichmayman» deymiz. Biroq turkchada «fırçalamak» (tish yuvmoq — cho‘tka bilan) «yıkamak» bilan almashtirilmaydi: «diş yıkamak» emas, «diş fırçalamak» deyiladi!",
+      "ruExplanation": "По-турецки «чистить зубы» — именно «diş fırçalamak» (буквально «чистить щёткой»), а не «diş yıkamak». А перед «önce/sonra» всегда нужен исходный падеж (-dan/-den).",
+      "wrongUzbekTransfer": "Ben kahvaltı sonra diş yıkıyorum ve gece hiç kahve içiyorum. (❌)",
+      "naturalTurkish": "Ben kahvaltıdan sonra diş fırçalıyorum ve gece hiç kahve içmiyorum."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Vaqt tuzog‘i!",
+      "badgeRu": "Ложный друг · Время!",
+      "title": "gece ≠ kecha (o‘tgan kun)!",
+      "titleRu": "gece — это ночь, а НЕ вчера!",
+      "turkishText": "gece  |  dün  |  akşam",
+      "pronunciation": "[ge-CE = tun · dün = kecha (o‘tgan kun) · ak-ŞAM = kechqurun]",
+      "uzExplanation": "O‘zbek tilida «kecha» ko‘pincha o‘tgan kunni bildiradi. Turk tilida esa «gece» faqat «tun» (qorong‘i tungi vaqt) ma’nosini beradi! «Kecha (o‘tgan kun)» demoqchi bo‘lsangiz, albatta «dün» so‘zini ishlating.",
+      "ruExplanation": "В узбекском «kecha» чаще означает «вчера», но турецкое «gece» означает исключительно «ночь». Для значения «вчера» используется слово «dün».",
+      "wrongUzbekTransfer": "Gece hava çok güneşli, bugün ise yağmurlu! (❌ «Kecha» uchun «gece» emas, «dün» kerak!)",
+      "naturalTurkish": "Her gece saat on birde yatıyorum ve sekiz saat uyuyorum."
+    }
+  ],
+  "grammarLab": {
+    "title": "Hozirgi zamon inkor zanjiri: uyan → uyanma → uyanmıyor → uyanmıyorum",
+    "titleRu": "Цепочка отрицания в настоящем времени: uyan → uyanma → uyanmıyor → uyanmıyorum",
+    "root": "uyan",
+    "rootMeaningUz": "uyg‘on- (fe’l o‘zagi)",
+    "rootMeaningRu": "просыпаться (основа)",
+    "harmonyType": "4-way",
+    "chain": [
+      {
+        "suffix": "-ma",
+        "surfaceForm": "uyanma",
+        "triggerVowel": "a (kalın)",
+        "ruleNoteUz": "Qalin «a» unlisidan keyin inkor qo‘shimchasi «-ma» shaklida ulanadi.",
+        "ruleNoteRu": "После твёрдой гласной «a» отрицательный аффикс принимает форму «-ma».",
+        "meaningUz": "uyg‘onma (inkor negizi)",
+        "meaningRu": "не просыпайся (отрицательная основа)"
+      },
+      {
+        "suffix": "-yor (a→ı)",
+        "surfaceForm": "uyanmıyor",
+        "triggerVowel": "a → ı (ünlü daralması)",
+        "ruleNoteUz": "«-yor» oldida «-ma» dagi «a» unlisi torayib «ı» ga aylanadi: uyanmıyor.",
+        "ruleNoteRu": "Перед «-yor» гласная «a» в «-ma» сужается до «ı»: uyanmıyor.",
+        "meaningUz": "uyg‘onmayapti / uyg‘onmaydi",
+        "meaningRu": "не просыпается"
+      },
+      {
+        "suffix": "-um",
+        "surfaceForm": "uyanmıyorum",
+        "triggerVowel": "o (kalın, yuvarlak)",
+        "ruleNoteUz": "«-yor» qo‘shimchasi «o» bilan tugagani uchun 1-shaxs birlik har doim «-um» oladi.",
+        "ruleNoteRu": "После «o» в «-yor» личный аффикс 1-го лица ед. ч. всегда «-um».",
+        "meaningUz": "uyg‘onmayapman / uyg‘onmayman",
+        "meaningRu": "я не просыпаюсь"
+      }
+    ],
+    "challengePromptUz": "«Men tunda hech qahva ichmayman» gapida «iç-» fe’lining to‘g‘ri hozirgi zamon inkor shakli qaysi?",
+    "challengePromptRu": "Какая отрицательная форма глагола «iç-» верна для фразы «Я ночью совсем не пью кофе»?",
+    "challengeStem": "Ben gece hiç kahve ___ (iç + -me + -yor + -um)",
+    "challengeOptions": ["içmiyorum", "içmıyorum", "içmeyorum", "içmüyorum"],
+    "correctOptionIndex": 0,
+    "explanationUz": "«iç-» o‘zagidagi «i» ingichka va lablanmagan unli bo‘lgani uchun «-me» unlisi «-mi» ga torayadi: içmiyorum.",
+    "explanationRu": "В основе «iç-» гласная «i» мягкая и негубная, поэтому перед «-yor» отрицание сужается до «-mi»: içmiyorum."
+  },
+  "speaking": {
+    "scenario": "Do‘stingizga ish kunlari va dam olish kunlaridagi tartibingizni aytib berish",
+    "scenarioRu": "Рассказ другу о своём распорядке в будни и выходные",
+    "targetPhrase": "Hafta içi her zaman saat yedide uyanıyorum, kahvaltıdan sonra işe gidiyorum ve gece hiç kahve içmiyorum.",
+    "pronunciationGuide": "[haf-TA i-Çİ her za-MAN sa-AT ye-di-DE u-ya-NI-yo-rum · kah-val-tı-DAN SON-ra i-ŞE gi-Dİ-yo-rum · ve ge-CE hiç kah-VE İÇ-mi-yo-rum]",
+    "meaningUz": "Ish kunlari har doim soat yettida uyg‘onaman, nonushtadan keyin ishga boraman va tunda hech qahva ichmayman.",
+    "meaningRu": "В будни я всегда просыпаюсь в семь часов, после завтрака иду на работу и ночью совсем не пью кофе.",
+    "roleplayPromptTr": "Merhaba! Hafta içi sabahların nasıl geçiyor? Saat kaçta uyanıyorsun ve kahvaltıdan sonra neler yapıyorsun?",
+    "roleplayPromptUz": "Salom! Ish kunlari tonglaring qanday o‘tadi? Soat nechada uyg‘onasan va nonushtadan keyin nimalar qilasan?",
+    "roleplayPromptRu": "Привет! Как проходят твои будничные утра? Во сколько ты просыпаешься и что делаешь после завтрака?",
+    "modelReplies": [
+      "Merhaba! Hafta içi genellikle saat yedide uyanıyorum. Önce yüzümü yıkıyorum, sonra kahvaltı yapıyorum ve kahvaltıdan sonra üniversiteye gidiyorum.",
+      "Ben her zaman erken uyanıyorum, saat altı buçukta. Kahvaltıdan önce su içiyorum, kahvaltıdan sonra diş fırçalıyorum ve hızlıca giyiniyorum."
+    ],
+    "tipsUz": [
+      "Chastota ravishini (her zaman, genellikle, bazen) ko‘pincha egadan darhol keyin qo‘ying: «Ben genellikle saat sekizde çıkıyorum».",
+      "«hiç» ishlatganingizda fe’l oxiridagi inkor tovushini (-mı/-mi/-mu/-mü) aniq talaffuz qiling: «hiç içmiyorum»."
+    ],
+    "tipsRu": [
+      "Ставьте наречие частоты сразу после подлежащего: «Ben genellikle saat sekizde çıkıyorum».",
+      "С наречием «hiç» чётко произносите суженное отрицание перед -yor: «hiç içmiyorum»."
+    ]
+  },
+  "reading": {
+    "title": "Zeynepning ish kunlari va dam olish kunlari tartibi",
+    "titleRu": "Распорядок будней и выходных Зейнеп",
+    "passageTr": "Merhaba, benim adım Zeynep ve ben Ankara'da üniversite öğrencisiyim. Hafta içi günlerim çok düzenli ama biraz yoğun. Ben her zaman sabah saat yedide alarmla uyanıyorum. Önce soğuk suyla yüzümü yıkıyorum, sonra mutfağa geçiyorum. Kahvaltıdan önce her gün bir bardak su içiyorum. Genellikle saat yedi buçukta peynir, zeytin ve sıcak çayla kahvaltı yapıyorum. Kahvaltıdan sonra diş fırçalıyorum, çabuk giyiniyorum ve okula gidiyorum. Öğle saatlerinde arkadaşlarımla kantinde öğle yemeği yiyoruz. Dersten sonra kütüphanede sık sık Türkçe ve İngilizce çalışıyorum. Akşam saat altıda eve dönüyorum, ılık suyla duş alıyorum ve akşam yemeği yapıyorum. Bazen akşam yemeğinden sonra parkta yürüyüş yapıyorum ama dışarıda nadiren yemek yiyorum. Gece geç saatte hiç kahve içmiyorum ve her gece saat on birde yatıyorum. Hafta sonu ise biraz geç uyanıyorum, ailemle uzun uzun sohbet ediyorum ve rahatça dinleniyorum.",
+    "question": {
+      "id": "q_tr_a1_15_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "easy",
+      "text": "Matnga ko‘ra Zeynep darsdan keyin ko‘pincha nima qiladi?",
+      "textRu": "Согласно тексту, что Зейнеп часто делает после занятий?",
+      "options": [
+        "Tez-tez ko‘chada kechki ovqat yeydi",
+        "Kutubxonada tez-tez turk va ingliz tillarini o‘rganadi",
+        "Darhol uyga qaytib kechqurungacha uxlaydi",
+        "Bog‘da har kuni nonushta qiladi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Matnda «Dersten sonra kütüphanede sık sık Türkçe ve İngilizce çalışıyorum» deb yozilgan.",
+      "explanationRu": "В тексте указано: «Dersten sonra kütüphanede sık sık Türkçe ve İngilizce çalışıyorum».",
+      "explanations": [
+        "U ko‘chada kamdan-kam ovqatlanadi («dışarıda nadiren yemek yiyorum»).",
+        "To‘g‘ri! Darsdan keyin kutubxonada tez-tez turk va ingliz tillarini o‘rganadi.",
+        "U soat oltida uyga qaytadi va soat o‘n birda yotadi.",
+        "Nonushtani u ertalab soat yetti yarimda qiladi."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_a1_15_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "easy",
+        "text": "Zeynepning ertalabki harakatlar ketma-ketligi qaysi variantda to‘g‘ri berilgan?",
+        "textRu": "В каком варианте верно указана последовательность утренних дел Зейнеп?",
+        "options": [
+          "Nonushta qiladi → uyg‘onadi → yuzini yuvadi",
+          "Tishini yuvadi → suv ichadi → uyg‘onadi",
+          "Uyg‘onadi → yuzini yuvadi → suv ichadi → nonushta qiladi → tishini yuvadi",
+          "Kiyinadi → nonushta qiladi → dush qabul qiladi"
+        ],
+        "correctIndex": 2,
+        "explanation": "Matnda: uyg‘onadi (7:00) → yuzini yuvadi → nonushtadan oldin suv ichadi → nonushta qiladi (7:30) → nonushtadan keyin tishini yuvadi va kiyinadi.",
+        "explanationRu": "По тексту: просыпается → умывается → пьёт воду перед завтраком → завтракает → чистит зубы после завтрака.",
+        "explanations": [
+          "Nonushta uyg‘onishdan keyin qilinadi.",
+          "Tish yuvish nonushtadan keyin amalga oshiriladi.",
+          "To‘g‘ri! Har bir bosqich matndagi «önce» va «sonra» tartibiga to‘liq mos.",
+          "Dushni Zeynep kechqurun uyga qaytgandan keyin qabul qiladi."
+        ]
+      },
+      {
+        "id": "q_tr_a1_15_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Zeynepning dam olish kunlari (hafta sonu) ish kunlaridan (hafta içi) nimasi bilan farq qiladi?",
+        "textRu": "Чем выходные дни (hafta sonu) Зейнеп отличаются от будней (hafta içi)?",
+        "options": [
+          "Dam olish kunlari biroz kech uyg‘onadi, oilasi bilan uzoq suhbatlashadi va dam oladi",
+          "Dam olish kunlari soat oltida uyg‘onib kutubxonaga boradi",
+          "Dam olish kunlari kechasi tez-tez qahva ichadi",
+          "Dam olish kunlari har doim ko‘chada ovqatlanadi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Matn oxirida «Hafta sonu ise biraz geç uyanıyorum, ailemle uzun uzun sohbet ediyorum ve rahatça dinleniyorum» deyilgan.",
+        "explanationRu": "В конце текста сказано: «Hafta sonu ise biraz geç uyanıyorum, ailemle uzun uzun sohbet ediyorum ve rahatça dinleniyorum».",
+        "explanations": [
+          "To‘g‘ri! Dam olish kunlari kechroq uyg‘onadi, oilasi bilan suhbatlashadi va dam oladi.",
+          "Soat yettida budilnik bilan uyg‘onish ish kunlariga tegishli.",
+          "Matnda u kechasi hech qahva ichmasligi aytilgan.",
+          "Matnda dam olish kunlari ko‘chada ovqatlanish haqida gap yo‘q."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_a1_15_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "easy",
+      "text": "«Har tong nonushtadan keyin tishimni yuvaman» gapidagi bo‘sh joyni to‘g‘ri turkcha ibora bilan to‘ldiring:",
+      "textRu": "Заполните пропуск правильным турецким выражением для «Каждое утро после завтрака я чищу зубы»:",
+      "blankTemplate": "Her sabah ___ diş fırçalıyorum.",
+      "acceptedAnswers": ["kahvaltıdan sonra", "Kahvaltıdan sonra"],
+      "explanation": "«Nonushtadan keyin» = «kahvaltı» + «-dan» (chiqish kelishigi) + «sonra» → «kahvaltıdan sonra».",
+      "explanationRu": "«После завтрака» = «kahvaltı» + исходный падеж «-dan» + «sonra» → «kahvaltıdan sonra».",
+      "wrongFeedback": "«kahvaltı» so‘ziga «-dan» qo‘shimchasini qo‘shing va «sonra» yozing: kahvaltıdan sonra.",
+      "wrongFeedbackRu": "Добавьте к «kahvaltı» аффикс «-dan» и послелог «sonra»: kahvaltıdan sonra."
+    },
+    "freePrompt": {
+      "id": "q_tr_a1_15_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 30,
+      "text": "O‘zingizning oddiy kuningiz haqida kamida 30 so‘zlik turkcha matn yozing: kamida ikkita chastota ravishi (her zaman, genellikle, sık sık, bazen, nadiren, hiç + inkor), bitta «-dan önce» yoki «-dan sonra» hamda «hafta içi / hafta sonu» farqini ishlating.",
+      "textRu": "Напишите на турецком рассказ о своём обычном дне не короче 30 слов: используйте минимум два наречия частоты (her zaman, genellikle, sık sık, bazen, nadiren, hiç + отрицание), конструкцию «-dan önce» или «-dan sonra» и сравните «hafta içi» и «hafta sonu».",
+      "contextSnippet": "Yordamchi qoliplar: Hafta içi her zaman saat ... uyanıyorum | Kahvaltıdan önce / sonra ... | Gece hiç ... -miyorum | Hafta sonu genellikle ...",
+      "sampleResponse": "Hafta içi her zaman saat yedi buçukta uyanıyorum. Önce yüzümü yıkıyorum, sonra mutfakta kahvaltı yapıyorum. Kahvaltıdan sonra diş fırçalıyorum ve hızlıca giyiniyorum. Genellikle saat sekiz buçukta evden çıkıyorum. Akşam işten sonra eve dönüyorum ve duş alıyorum. Bazen kitap okuyorum ama gece hiç kahve içmiyorum. Hafta sonu ise biraz geç uyanıyorum.",
+      "rubricCriteria": [
+        {
+          "id": "a1_15_w_c1",
+          "labelUz": "Kamida 30 ta turkcha so‘z va to‘g‘ri -iyor hozirgi zamon fe’llari ishlatilgan",
+          "labelRu": "Минимум 30 турецких слов и верные глаголы настоящего времени на -iyor"
+        },
+        {
+          "id": "a1_15_w_c2",
+          "labelUz": "Kamida 2 ta chastota ravishi (va «hiç» ishlatilsa, albatta inkor fe’l bilan) to‘g‘ri qo‘llangan",
+          "labelRu": "Верно использованы минимум 2 наречия частоты (с «hiç» — обязательно отрицательный глагол)"
+        },
+        {
+          "id": "a1_15_w_c3",
+          "labelUz": "Kamida bitta «-dan/-den önce» yoki «-dan/-den sonra» hamda «hafta içi / hafta sonu» qo‘llangan",
+          "labelRu": "Использована конструкция «-dan/-den önce/sonra» и сравнение «hafta içi / hafta sonu»"
+        }
+      ],
+      "explanation": "Namunaviy matnda chastota ravishlari (her zaman, genellikle, bazen, hiç + içmiyorum), ketma-ketlik (önce, sonra, kahvaltıdan sonra, işten sonra) va hafta içi / hafta sonu qiyosi to‘liq qo‘llangan.",
+      "explanationRu": "В образце точно употреблены наречия частоты, связки önce/sonra и противопоставление будней и выходных."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_a1_15_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "Talaba «Tunda hech qahva ichmayman va nonushtadan keyin maktabga boraman» gapida ikkita xatoga yo‘l qo‘ydi. To‘g‘ri turkcha gapni tanlang:",
+      "textRu": "Ученик допустил две ошибки в предложении «Ночью я совсем не пью кофе и после завтрака иду в школу». Выберите верный вариант:",
+      "sentenceWithError": "Gece hiç kahve içiyorum ve kahvaltı sonra okula gidiyorum.",
+      "options": [
+        "Gece hiç kahve içmiyorum ve kahvaltıdan sonra okula gidiyorum.",
+        "Gece hiç kahve içiyorum ve kahvaltıdan sonra okula gidiyorum.",
+        "Gece hiç kahve içmiyorum ve kahvaltı sonra okula gidiyorum.",
+        "Gece hiç kahve içmeyorum ve kahvaltıde sonra okula gidiyorum."
+      ],
+      "correctIndex": 0,
+      "explanation": "«hiç» bilan fe’l inkorda bo‘ladi («içmiyorum»), «sonra» oldidan esa chiqish kelishigi qo‘shiladi («kahvaltıdan sonra»).",
+      "explanationRu": "С «hiç» нужен отрицательный глагол («içmiyorum»), а перед «sonra» — исходный падеж («kahvaltıdan sonra»).",
+      "explanations": [
+        "To‘g‘ri! «hiç ... içmiyorum» va «kahvaltıdan sonra» qoidalari to‘liq saqlangan.",
+        "«hiç» bilan tasdiq fe’l («içiyorum») ishlatilmaydi.",
+        "«sonra» dan oldin «kahvaltı» ga «-dan» qo‘shimchasi qo‘shilishi shart.",
+        "«içmeyorum» da unli torayishi buzilgan («içmiyorum») va «kahvaltıde» o‘rniga «kahvaltıdan» kerak."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_a1_15_001",
+      "lemma": "her zaman",
+      "pos": "zarf",
+      "uz": "har doim",
+      "ru": "всегда",
+      "exampleTr": "Ben her zaman sabah yedide uyanıyorum ve pencereyi açıyorum.",
+      "exampleUz": "Men har doim ertalab soat yettida uyg‘onaman va derazani ochaman.",
+      "exampleRu": "Я всегда просыпаюсь в семь утра и открываю окно.",
+      "topic": "Kunlik tartib, chastota ravishlari va önce/sonra",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_15_002",
+      "lemma": "genellikle",
+      "pos": "zarf",
+      "uz": "odatda",
+      "ru": "обычно",
+      "exampleTr": "Genellikle saat sekizde evden çıkıyorum ve işe otobüsle gidiyorum.",
+      "exampleUz": "Odatda soat sakkizda uydan chiqaman va ishga avtobusda boraman.",
+      "exampleRu": "Обычно я выхожу из дома в восемь часов и еду на работу на автобусе.",
+      "topic": "Kunlik tartib, chastota ravishlari va önce/sonra",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_15_003",
+      "lemma": "sık sık",
+      "pos": "zarf",
+      "uz": "tez-tez",
+      "ru": "часто",
+      "exampleTr": "Akşamları ailemle sık sık telefonda konuşuyoruz.",
+      "exampleUz": "Kechqurunlari oilam bilan tez-tez telefonda gaplashamiz.",
+      "exampleRu": "По вечерам мы часто разговариваем с семьёй по телефону.",
+      "topic": "Kunlik tartib, chastota ravishlari va önce/sonra",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_15_004",
+      "lemma": "bazen",
+      "pos": "zarf",
+      "uz": "ba’zan / gohida",
+      "ru": "иногда",
+      "exampleTr": "Bazen öğleden sonra parkta yarım saat yürüyüş yapıyorum.",
+      "exampleUz": "Ba’zan tushdan keyin bog‘da yarim soat sayr qilaman.",
+      "exampleRu": "Иногда после обеда я полчаса гуляю в парке.",
+      "topic": "Kunlik tartib, chastota ravishlari va önce/sonra",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_15_005",
+      "lemma": "nadiren",
+      "pos": "zarf",
+      "uz": "kamdan-kam",
+      "ru": "редко",
+      "exampleTr": "Hafta içi çok yoğunum, bu yüzden dışarıda nadiren yemek yiyorum.",
+      "exampleUz": "Ish kunlari juda bandman, shu sababli ko‘chada kamdan-kam ovqatlanaman.",
+      "exampleRu": "В будни я очень занят, поэтому редко ем вне дома.",
+      "topic": "Kunlik tartib, chastota ravishlari va önce/sonra",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_15_006",
+      "lemma": "hiç",
+      "pos": "zarf",
+      "uz": "hech (qachon) / umuman",
+      "ru": "никогда, совсем (с отрицанием)",
+      "exampleTr": "Gece geç saatte hiç kahve içmiyorum çünkü erken yatmak istiyorum.",
+      "exampleUz": "Tunda kech payt hech qahva ichmayman, chunki erta yotishni xohlayman.",
+      "exampleRu": "Поздно ночью я совсем не пью кофе, потому что хочу рано лечь спать.",
+      "topic": "Kunlik tartib, chastota ravishlari va önce/sonra",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_15_007",
+      "lemma": "önce",
+      "pos": "edat",
+      "uz": "oldin / avval",
+      "ru": "до, перед; сначала",
+      "exampleTr": "Kahvaltıdan önce her sabah bir bardak ılık su içiyorum.",
+      "exampleUz": "Nonushtadan oldin har tong bir stakan iliq suv ichaman.",
+      "exampleRu": "Перед завтраком каждое утро я выпиваю стакан тёплой воды.",
+      "topic": "Kunlik tartib, chastota ravishlari va önce/sonra",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_15_008",
+      "lemma": "sonra",
+      "pos": "edat",
+      "uz": "keyin / so‘ng",
+      "ru": "после; потом",
+      "exampleTr": "Dersten sonra kütüphanede bir saat Türkçe çalışıyorum.",
+      "exampleUz": "Darsdan keyin kutubxonada bir soat turk tilini o‘rganaman.",
+      "exampleRu": "После урока я час занимаюсь турецким в библиотеке.",
+      "topic": "Kunlik tartib, chastota ravishlari va önce/sonra",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_15_009",
+      "lemma": "sabah",
+      "pos": "isim",
+      "uz": "ertalab / tong",
+      "ru": "утро",
+      "exampleTr": "Sabah hava serin oluyor ve sokaklar çok sakin kalıyor.",
+      "exampleUz": "Ertalab havo salqin bo‘ladi va ko‘chalar juda sokin qoladi.",
+      "exampleRu": "Утром воздух прохладный и улицы остаются очень тихими.",
+      "topic": "Kunlik tartib, chastota ravishlari va önce/sonra",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_15_010",
+      "lemma": "öğle",
+      "pos": "isim",
+      "uz": "tush / peshin",
+      "ru": "полдень",
+      "exampleTr": "Öğle saatlerinde arkadaşlarımla okulun kantininde buluşuyoruz.",
+      "exampleUz": "Tush paytlarida do‘stlarim bilan maktab oshxonasida uchrashamiz.",
+      "exampleRu": "В обеденное время мы встречаемся с друзьями в школьной столовой.",
+      "topic": "Kunlik tartib, chastota ravishlari va önce/sonra",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_15_011",
+      "lemma": "akşam",
+      "pos": "isim",
+      "uz": "kechqurun / oqshom",
+      "ru": "вечер",
+      "exampleTr": "Akşam saat altıda eve dönüyorum ve biraz dinleniyorum.",
+      "exampleUz": "Kechqurun soat oltida uyga qaytaman va biroz dam olaman.",
+      "exampleRu": "В шесть часов вечера я возвращаюсь домой и немного отдыхаю.",
+      "topic": "Kunlik tartib, chastota ravishlari va önce/sonra",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_15_012",
+      "lemma": "gece",
+      "pos": "isim",
+      "uz": "tun / kecha",
+      "ru": "ночь",
+      "exampleTr": "Gece on birden önce ışıkları kapatıyorum ve uyuyorum.",
+      "exampleUz": "Tunda soat o‘n birdan oldin chiroqlarni o‘chiraman va uxlayman.",
+      "exampleRu": "Ночью до одиннадцати часов я выключаю свет и ложусь спать.",
+      "topic": "Kunlik tartib, chastota ravishlari va önce/sonra",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_15_013",
+      "lemma": "erken",
+      "pos": "zarf",
+      "uz": "erta",
+      "ru": "рано",
+      "exampleTr": "Yarın sınavım var, bu yüzden bu akşam erken yatıyorum.",
+      "exampleUz": "Ertaga imtihonim bor, shuning uchun bugun kechqurun erta yotaman.",
+      "exampleRu": "Завтра у меня экзамен, поэтому сегодня вечером я ложусь рано.",
+      "topic": "Kunlik tartib, chastota ravishlari va önce/sonra",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_15_014",
+      "lemma": "geç",
+      "pos": "zarf",
+      "uz": "kech",
+      "ru": "поздно",
+      "exampleTr": "Pazar sabahları biraz geç uyanıyorum ve rahatça kahvaltı yapıyorum.",
+      "exampleUz": "Yakshanba tonglarida biroz kech uyg‘onaman va bemalol nonushta qilaman.",
+      "exampleRu": "По воскресеньям утром я просыпаюсь немного поздно и спокойно завтракаю.",
+      "topic": "Kunlik tartib, chastota ravishlari va önce/sonra",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_15_015",
+      "lemma": "uyanmak",
+      "pos": "fiil",
+      "uz": "uyg‘onmoq",
+      "ru": "просыпаться",
+      "exampleTr": "Hafta içi her gün saat altı buçukta alarmla uyanıyorum.",
+      "exampleUz": "Ish kunlari har kuni soat olti yarimda budilnik bilan uyg‘onaman.",
+      "exampleRu": "В будни каждый день я просыпаюсь в половине седьмого по будильнику.",
+      "topic": "Kunlik tartib, chastota ravishlari va önce/sonra",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_15_016",
+      "lemma": "yüzünü yıkamak",
+      "pos": "ifade",
+      "uz": "yuzini yuvmoq",
+      "ru": "умываться",
+      "exampleTr": "Sabah kahvaltıdan önce soğuk suyla yüzümü yıkıyorum.",
+      "exampleUz": "Ertalab nonushtadan oldin sovuq suv bilan yuzimni yuvaman.",
+      "exampleRu": "Утром перед завтраком я умываюсь холодной водой.",
+      "topic": "Kunlik tartib, chastota ravishlari va önce/sonra",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_15_017",
+      "lemma": "diş fırçalamak",
+      "pos": "ifade",
+      "uz": "tish yuvmoq",
+      "ru": "чистить зубы",
+      "exampleTr": "Kahvaltıdan sonra ve gece uykudan önce mutlaka diş fırçalıyorum.",
+      "exampleUz": "Nonushtadan keyin va tunda uyqudan oldin albatta tishimni yuvaman.",
+      "exampleRu": "После завтрака и ночью перед сном я обязательно чищу зубы.",
+      "topic": "Kunlik tartib, chastota ravishlari va önce/sonra",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_15_018",
+      "lemma": "kahvaltı yapmak",
+      "pos": "ifade",
+      "uz": "nonushta qilmoq",
+      "ru": "завтракать",
+      "exampleTr": "Sabahları peynir, zeytin ve sıcak çayla kahvaltı yapıyoruz.",
+      "exampleUz": "Ertalablari pishloq, zaytun va issiq choy bilan nonushta qilamiz.",
+      "exampleRu": "По утрам мы завтракаем сыром, оливками и горячим чаем.",
+      "topic": "Kunlik tartib, chastota ravishlari va önce/sonra",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_15_019",
+      "lemma": "giyinmek",
+      "pos": "fiil",
+      "uz": "kiyinmoq",
+      "ru": "одеваться",
+      "exampleTr": "Kahvaltıdan sonra çabuk giyiniyorum ve çantamı hazırlıyorum.",
+      "exampleUz": "Nonushtadan keyin tez kiyinaman va sumkamni tayyorlayman.",
+      "exampleRu": "После завтрака я быстро одеваюсь и собираю сумку.",
+      "topic": "Kunlik tartib, chastota ravishlari va önce/sonra",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_15_020",
+      "lemma": "öğle yemeği",
+      "pos": "tamlama",
+      "uz": "tushlik",
+      "ru": "обед",
+      "exampleTr": "Saat on ikide iş arkadaşlarımla öğle yemeği yiyoruz.",
+      "exampleUz": "Soat o‘n ikkida hamkasblarim bilan tushlik qilamiz.",
+      "exampleRu": "В двенадцать часов мы обедаем с коллегами.",
+      "topic": "Kunlik tartib, chastota ravishlari va önce/sonra",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_15_021",
+      "lemma": "akşam yemeği",
+      "pos": "tamlama",
+      "uz": "kechki ovqat",
+      "ru": "ужин",
+      "exampleTr": "Akşam yemeğini genellikle saat yedide bütün aile birlikte yiyoruz.",
+      "exampleUz": "Kechki ovqatni odatda soat yettida butun oila birga yeymiz.",
+      "exampleRu": "Обычно мы ужинаем всей семьёй вместе в семь часов.",
+      "topic": "Kunlik tartib, chastota ravishlari va önce/sonra",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_15_022",
+      "lemma": "yemek yapmak",
+      "pos": "ifade",
+      "uz": "ovqat pishirmoq",
+      "ru": "готовить еду",
+      "exampleTr": "İşten sonra mutfağa geçiyorum ve ailem için sıcak bir yemek yapıyorum.",
+      "exampleUz": "Ishdan keyin oshxonaga o‘taman va oilam uchun issiq ovqat pishiraman.",
+      "exampleRu": "После работы я иду на кухню и готовлю горячую еду для семьи.",
+      "topic": "Kunlik tartib, chastota ravishlari va önce/sonra",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_15_023",
+      "lemma": "duş almak",
+      "pos": "ifade",
+      "uz": "dush qabul qilmoq",
+      "ru": "принимать душ",
+      "exampleTr": "Spordan sonra ılık suyla duş alıyorum ve kendimi çok iyi hissediyorum.",
+      "exampleUz": "Sportdan keyin iliq suvda dush qabul qilaman va o‘zimni juda yaxshi his qilaman.",
+      "exampleRu": "После спорта я принимаю тёплый душ и чувствую себя очень хорошо.",
+      "topic": "Kunlik tartib, chastota ravishlari va önce/sonra",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_15_024",
+      "lemma": "uyumak",
+      "pos": "fiil",
+      "uz": "uxlamoq",
+      "ru": "спать",
+      "exampleTr": "Sağlıklı kalmak için her gece sekiz saat düzenli uyuyorum.",
+      "exampleUz": "Sog‘lom bo‘lish uchun har kecha sakkiz soat muntazam uxlayman.",
+      "exampleRu": "Чтобы оставаться здоровым, я каждую ночь регулярно сплю по восемь часов.",
+      "topic": "Kunlik tartib, chastota ravishlari va önce/sonra",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_15_025",
+      "lemma": "yatmak",
+      "pos": "fiil",
+      "uz": "yotmoq (uxlagani)",
+      "ru": "ложиться (спать)",
+      "exampleTr": "Hafta içi saat on buçukta yatıyorum ama hafta sonu biraz geç yatıyorum.",
+      "exampleUz": "Ish kunlari soat o‘n yarimda yotaman, ammo dam olish kunlari biroz kech yotaman.",
+      "exampleRu": "В будни я ложусь в половине одиннадцатого, но на выходных ложусь немного позже.",
+      "topic": "Kunlik tartib, chastota ravishlari va önce/sonra",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_15_026",
+      "lemma": "her gün",
+      "pos": "zarf",
+      "uz": "har kuni",
+      "ru": "каждый день",
+      "exampleTr": "Her gün yirmi dakika yeni Türkçe kelimeleri tekrar ediyorum.",
+      "exampleUz": "Har kuni yigirma daqiqa yangi turkcha so‘zlarni takrorlayman.",
+      "exampleRu": "Каждый день я двадцать минут повторяю новые турецкие слова.",
+      "topic": "Kunlik tartib, chastota ravishlari va önce/sonra",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_15_027",
+      "lemma": "hafta içi",
+      "pos": "tamlama",
+      "uz": "ish kunlari (dushanba–juma)",
+      "ru": "будни, рабочие дни",
+      "exampleTr": "Hafta içi sabahları üniversitede derslerim var.",
+      "exampleUz": "Ish kunlari ertalablari universitetda darslarim bor.",
+      "exampleRu": "В будние дни по утрам у меня занятия в университете.",
+      "topic": "Kunlik tartib, chastota ravishlari va önce/sonra",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_15_028",
+      "lemma": "hafta sonu",
+      "pos": "tamlama",
+      "uz": "dam olish kunlari (shanba–yakshanba)",
+      "ru": "выходные дни",
+      "exampleTr": "Hafta sonu arkadaşlarımla sahilde uzun uzun kahvaltı yapıyoruz.",
+      "exampleUz": "Dam olish kunlari do‘stlarim bilan sohilda bemalol nonushta qilamiz.",
+      "exampleRu": "На выходных мы с друзьями не спеша завтракаем на набережной.",
+      "topic": "Kunlik tartib, chastota ravishlari va önce/sonra",
+      "cefrLevel": "A1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_a1_15_1",
+      "front": "Her zaman",
+      "ipa": "[her za-MAN]",
+      "partOfSpeech": "zarf",
+      "backUz": "Har doim",
+      "backRu": "Всегда",
+      "example": "Ben her zaman sabah yedide uyanıyorum.",
+      "exampleUz": "Men har doim ertalab soat yettida uyg‘onaman.",
+      "exampleRu": "Я всегда просыпаюсь в семь утра."
+    },
+    {
+      "id": "fc_tr_a1_15_2",
+      "front": "Sık sık",
+      "ipa": "[sık sık]",
+      "partOfSpeech": "zarf",
+      "backUz": "Tez-tez",
+      "backRu": "Часто",
+      "example": "Akşamları ailemle sık sık telefonda konuşuyoruz.",
+      "exampleUz": "Kechqurunlari oilam bilan tez-tez telefonda gaplashamiz.",
+      "exampleRu": "По вечерам мы часто говорим с семьёй по телефону."
+    },
+    {
+      "id": "fc_tr_a1_15_3",
+      "front": "Nadiren",
+      "ipa": "[NA-di-ren]",
+      "partOfSpeech": "zarf",
+      "backUz": "Kamdan-kam",
+      "backRu": "Редко",
+      "example": "Hafta içi dışarıda nadiren yemek yiyorum.",
+      "exampleUz": "Ish kunlari ko‘chada kamdan-kam ovqatlanaman.",
+      "exampleRu": "В будни я редко ем вне дома."
+    },
+    {
+      "id": "fc_tr_a1_15_4",
+      "front": "Hiç",
+      "ipa": "[hiç]",
+      "partOfSpeech": "zarf",
+      "backUz": "Hech (qachon) / umuman (inkor fe’l bilan)",
+      "backRu": "Никогда, совсем не (с отрицанием)",
+      "example": "Gece geç saatte hiç kahve içmiyorum.",
+      "exampleUz": "Tunda kech payt hech qahva ichmayman.",
+      "exampleRu": "Поздно ночью я совсем не пью кофе."
+    },
+    {
+      "id": "fc_tr_a1_15_5",
+      "front": "Önce",
+      "ipa": "[ÖN-ce]",
+      "partOfSpeech": "edat",
+      "backUz": "Oldin / avval (-dan/-den önce)",
+      "backRu": "До, перед; сначала",
+      "example": "Kahvaltıdan önce bir bardak ılık su içiyorum.",
+      "exampleUz": "Nonushtadan oldin bir stakan iliq suv ichaman.",
+      "exampleRu": "Перед завтраком я выпиваю стакан тёплой воды."
+    },
+    {
+      "id": "fc_tr_a1_15_6",
+      "front": "Uyanmak",
+      "ipa": "[u-yan-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Uyg‘onmoq",
+      "backRu": "Просыпаться",
+      "example": "Hafta içi saat altı buçukta alarmla uyanıyorum.",
+      "exampleUz": "Ish kunlari soat olti yarimda budilnik bilan uyg‘onaman.",
+      "exampleRu": "В будни я просыпаюсь в 6:30 по будильнику."
+    },
+    {
+      "id": "fc_tr_a1_15_7",
+      "front": "Duş almak",
+      "ipa": "[duş al-MAK]",
+      "partOfSpeech": "ifade",
+      "backUz": "Dush qabul qilmoq",
+      "backRu": "Принимать душ",
+      "example": "Spordan sonra ılık suyla duş alıyorum.",
+      "exampleUz": "Sportdan keyin iliq suvda dush qabul qilaman.",
+      "exampleRu": "После спорта я принимаю тёплый душ."
+    },
+    {
+      "id": "fc_tr_a1_15_8",
+      "front": "Hafta içi",
+      "ipa": "[haf-TA i-Çİ]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Ish kunlari (dushanba–juma)",
+      "backRu": "Будни, рабочие дни",
+      "example": "Hafta içi sabahları üniversitede derslerim var.",
+      "exampleUz": "Ish kunlari ertalablari universitetda darslarim bor.",
+      "exampleRu": "В будние дни по утрам у меня занятия в университете."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_a1_15_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Emel: Hafta içi gece geç saatte çay ya da kahve içiyor musun?",
+        "Ahmet: ___"
+      ],
+      "difficulty": "easy",
+      "text": "Kechasi ichimlik odati haqidagi savolga «hiç» ravishi bilan to‘g‘ri va tabiiy javobni tanlang:",
+      "textRu": "Выберите грамматически верный ответ с наречием «hiç» на вопрос о ночной привычке:",
+      "options": [
+        "Hayır, gece hiç kahve içiyorum ve erken yatıyorum.",
+        "Hayır, gece hiç kahve içmiyorum ve saat on birden önce yatıyorum.",
+        "Evet, gece hiç kahve içmiyorum, her zaman içiyorum.",
+        "Hayır, gece nadiren kahve içmiyorum ama her zaman geç uyanıyorum."
+      ],
+      "correctIndex": 1,
+      "explanation": "«hiç» bilan inkor fe’l («içmiyorum») va «on birden önce» chiqish kelishigi to‘g‘ri qo‘llangan.",
+      "explanationRu": "С «hiç» употреблён отрицательный глагол «içmiyorum» и верная форма «on birden önce».",
+      "explanations": [
+        "«hiç» ravishi tasdiq «içiyorum» bilan birga ishlatilmaydi.",
+        "To‘g‘ri! «hiç kahve içmiyorum» va «saat on birden önce» to‘liq to‘g‘ri.",
+        "«Evet» va «hiç içmiyorum» ma’no jihatidan bir-biriga zid.",
+        "«nadiren» (kamdan-kam) odatda tasdiq fe’l bilan keladi («nadiren içiyorum»)."
+      ]
+    },
+    {
+      "id": "q_tr_a1_15_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "easy",
+      "text": "Turkcha chastota ravishlarini ularning aniq o‘zbekcha tarjimasi bilan juftlang:",
+      "textRu": "Сопоставьте турецкие наречия частоты с их точным переводом:",
+      "matchPairs": [
+        { "id": "p1", "left": "her zaman", "right": "har doim" },
+        { "id": "p2", "left": "genellikle", "right": "odatda" },
+        { "id": "p3", "left": "bazen", "right": "ba’zan" },
+        { "id": "p4", "left": "nadiren", "right": "kamdan-kam" }
+      ],
+      "explanation": "her zaman = har doim, genellikle = odatda, bazen = ba’zan, nadiren = kamdan-kam.",
+      "explanationRu": "her zaman — всегда, genellikle — обычно, bazen — иногда, nadiren — редко."
+    },
+    {
+      "id": "q_tr_a1_15_m3",
+      "skillDomain": "grammar",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "«Her gece sekiz saat uyuyorum» gapidagi «gece» so‘zining aniq ma’nosi qaysi?",
+      "textRu": "Что точно означает слово «gece» в предложении «Her gece sekiz saat uyuyorum»?",
+      "options": [
+        "Har kuni kechqurungi ovqat",
+        "Kecha (o‘tgan kun)",
+        "Tun / har kechasi",
+        "Dam olish kunlari"
+      ],
+      "correctIndex": 2,
+      "explanation": "Turk tilida «gece» — tun («her gece» = har tun / har kechasi). «Kecha (o‘tgan kun)» esa «dün» bo‘ladi.",
+      "explanationRu": "В турецком «gece» — ночь («her gece» — каждую ночь), а «вчера» — «dün».",
+      "explanations": [
+        "Kechki ovqat — «akşam yemeği».",
+        "Bu yalancı eş değer tuzog‘i: o‘tgan kun = «dün».",
+        "To‘g‘ri! «Her gece sekiz saat uyuyorum» = «Har kecha sakkiz soat uxlayman».",
+        "Dam olish kunlari — «hafta sonu»."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_a1_15_reinf",
+    "skillDomain": "speaking",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Ishdan keyin dush qabul qilaman va ovqat pishiraman, tushdan keyin esa hech uxlamayman» gapining to‘g‘ri turkcha shakli qaysi?",
+    "textRu": "Закрепление: выберите верный турецкий перевод для «После работы я принимаю душ и готовлю еду, а после обеда совсем не сплю»:",
+    "options": [
+      "İş sonra duş alıyorum ve yemek yapıyorum, öğleden sonra ise hiç uyuyorum.",
+      "İşten sonra duş alıyorum ve yemek yapıyorum, öğleden sonra ise hiç uyumuyorum.",
+      "İşten önce duş alıyorum ve yemek yapıyorum, öğleden önce ise hiç uyumuyorum.",
+      "İşde sonra duş alıyorum ve yemek yapıyorum, öğle sonra ise hiç uyumayorum."
+    ],
+    "correctIndex": 1,
+    "explanation": "«İş» jarangsiz «ş» bilan tugagani uchun «İşten sonra» bo‘ladi; «öğleden sonra» va «hiç uyumuyorum» (-ma → -mu) to‘liq to‘g‘ri.",
+    "explanationRu": "После глухого «ş» исходный падеж «-ten» («İşten sonra»), а с «hiç» глагол «uyumak» даёт «uyumuyorum».",
+    "explanations": [
+      "«İş» ga «-ten» qo‘shilmagan va «hiç uyuyorum» inkor qoidasini buzgan.",
+      "To‘g‘ri! «İşten sonra», «öğleden sonra» va «hiç uyumuyorum» har jihatdan to‘g‘ri.",
+      "«önce» (oldin) ma’noni teskariga aylantirib yuboradi.",
+      "«İşde sonra», «öğle sonra» va «uyumayorum» grammatik xatolarga ega."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "gece",
+      "turkishMeaningUz": "tun / tungi vaqt",
+      "turkishMeaningRu": "ночь, ночное время",
+      "uzbekLookalike": "kecha",
+      "uzbekMeaning": "o‘tgan kun (TR: dün)",
+      "exampleTr": "Her gece on birde yatıyorum ve sekiz saat uyuyorum."
+    }
+  ],
+  "coversAuditGaps": [
+    "Daily routine verbs and weekday vs. weekend scheduling (hafta içi / hafta sonu)",
+    "Frequency adverbs cline (her zaman, genellikle, sık sık, bazen, nadiren, hiç + negative verb)",
+    "Temporal sequencing with ablative postpositions (-dan/-den önce, -dan/-den sonra)"
+  ],
+  "culturalNoteUz": "Turkiyada hafta oxiridagi «hafta sonu kahvaltısı» — alohida oilaviy va do‘stona an’ana. Ish kunlari qisqa nonushta qilinsa-da, shanba yoki yakshanba tongida pishloq, zaytun, simit, menemen va ko‘p stakan choy bilan bir necha soat suhbatlashib o‘tiriladi.",
+  "culturalNoteRu": "Воскресный завтрак («hafta sonu kahvaltısı») в Турции — особая традиция общения с семьёй и друзьями: стол накрывают сырами, оливками, симитом, менеменом и множеством стаканов свежего чая.",
+  "reviewStatus": "published"
+}

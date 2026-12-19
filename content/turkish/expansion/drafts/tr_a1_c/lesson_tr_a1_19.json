@@ -1,0 +1,930 @@
+{
+  "id": "lesson_tr_a1_19",
+  "skillId": "skill_tr_reading",
+  "skillDomain": "reading",
+  "cefrLevel": "A1",
+  "estimatedMinutes": 20,
+  "episodeTitle": "19-qism · E’lonlar, menyu va transport jadvallari",
+  "title": "Qisqa e’lonlar, menyu, dars va transport jadvallarini o‘qib tushunish",
+  "titleRu": "Чтение коротких объявлений, меню, расписания занятий и транспорта",
+  "summary": "Kundalik jamoat e’lonlari (açık/kapalı, giriş/çıkış, ücretsiz/ücretli), kafe va oshxona menyulari (çorba, ana yemek, salata, tatlı, içecek), haftalik dars jadvali hamda poyezd/parom qatnov tablolari (sefer, kalkış, varış, peron).",
+  "summaryRu": "Чтение городских объявлений и вывесок (açık/kapalı, giriş/çıkış, ücretsiz/ücretli), меню кафе (çorba, ana yemek, salata, tatlı, içecek), школьного расписания и табло транспорта (sefer, kalkış, varış, peron).",
+  "canDoUz": "Turkiyadagi qisqa e’lonlar, ish vaqti lavhalari, kafe-oshxona menyulari, haftalik dars jadvali hamda vokzal/pristan transport jadvallaridan kerakli vaqt, narx, perron va qoidalarni tezda topa olaman.",
+  "canDoRu": "Могу быстро находить нужную информацию (время работы, цены, перерывы, платформы и время отправления/прибытия) в турецких объявлениях, меню, расписаниях уроков и транспорта.",
+  "sceneVisualId": "scene_cafe_restaurant",
+  "sceneVisualAltUz": "Shinam turk kafesida menyu va kunlik jadvalni ko‘zdan kechirayotgan talabalar hamda ofitsiant.",
+  "sceneVisualAltRu": "Студенты и официант в уютном турецком кафе за просмотром меню и расписания на день.",
+  "hookUz": "Tasavvur qiling: Istanbuldagi shinam oshxonada menyuga qarayapsiz, devorda kurs bildirishnomasi osilgan, telefoningizda esa kechki poyezd jadvali ochiq. «Ücretsiz», «kalkış», «varış» va «peron» kabi muhim belgilarni bir qarashda aniq o‘qishni o‘rganamiz!",
+  "hookRu": "Представьте: вы изучаете меню в уютном турецком кафе, на стене висит объявление курсов, а в телефоне открыто расписание вечернего поезда. Научимся мгновенно считывать ключевые слова на вывесках, в меню и таблицах!",
+  "dialogueAudioId": "audio_tr_a1_19",
+  "dialogueLines": [
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Hoş geldin Sardor! Bak, masada yeni menü var. Günün menüsünde sıcak mercimek çorbası, ana yemek ve taze salata var.",
+      "uz": "Xush kelibsan, Sardor! Qara, stolda yangi menyu bor. Kunning menyusida issiq yasmiq sho‘rvasi, asosiy taom va yangi salat bor.",
+      "ru": "Добро пожаловать, Сардор! Смотри, на столе новое меню. В меню дня есть горячий чечевичный суп, основное блюдо и свежий салат."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Harika! Garson şimdi geliyor. Ben çorba ve salata istiyorum, tatlı istemiyorum. Yanında da soğuk su, sıcak ekmek ve çay alıyorum.",
+      "uz": "Ajoyib! Ofitsiant hozir kelyapti. Men sho‘rva va salat xohlayman, shirinlik xohlamayman. Yoniga sovuq suv, issiq non va choy olyapman.",
+      "ru": "Отлично! Официант уже идёт. Я хочу суп и салат, десерт не хочу. А к этому возьму холодную воду, тёплый хлеб и чай."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Benim siparişim hazır: domates çorbası, ana yemek ve sütlaç tatlısı istiyorum. Yemekten sonra hemen derse dönüyoruz, değil mi?",
+      "uz": "Mening buyurtmam tayyor: pomidor sho‘rvasi, asosiy taom va sutlach shirinligini xohlayman. Ovqatdan keyin darhol darsga qaytamiz, shundaymi?",
+      "ru": "Мой заказ готов: я хочу томатный суп, основное блюдо и рисовый пудинг. После обеда мы сразу возвращаемся на занятия, верно?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Evet, yeni ders programına bakıyorum. Öğleden sonraki Türkçe dersi saat on üç otuzda başlıyor, sonra on beş dakika teneffüs var.",
+      "uz": "Ha, yangi dars jadvaliga qarayapman. Tushdan keyingi turk tili darsi soat o‘n uch o‘ttizda boshlanadi, keyin o‘n besh daqiqa tanaffus bor.",
+      "ru": "Да, я смотрю новое расписание занятий. Послеобеденный урок турецкого начинается в 13:30, потом пятнадцать минут перемена."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Peki koridordaki duyuru ne diyor? Cuma günü sınav mı var?",
+      "uz": "Xo‘sh, yo‘lakdagi bildirishnomada nima deyilgan? Juma kuni imtihon bormi?",
+      "ru": "А что написано в объявлении в коридоре? В пятницу будет экзамен?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Evet, duyuruda şöyle yazıyor: Cuma sabahı saat dokuzda A1 sınavı var. Ayrıca kütüphane cumartesi açık ama pazar günü kapalı.",
+      "uz": "Ha, bildirishnomada shunday yozilgan: Juma ertalab soat to‘qqizda A1 imtihoni bor. Shuningdek, kutubxona shanba kuni ochiq, lekin yakshanba kuni yopiq.",
+      "ru": "Да, в объявлении написано следующее: в пятницу утром в девять часов экзамен A1. К тому же библиотека открыта в субботу, но закрыта в воскресенье."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Çok iyi! Akşamki tren seferine de bakıyor musun? Kalkış saati kaçta?",
+      "uz": "Juda yaxshi! Kechki poyezd reysiga ham qarayapsanmi? Jo‘nash vaqti soat nechada?",
+      "ru": "Отлично! Ты смотришь и вечерний рейс поезда? Во сколько отправление?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Evet, panodaki tabloda şöyle yazıyor: Kalkış on dokuz sıfır sıfır, Bursa'ya varış yirmi bir otuz. Tren üçüncü perondan kalkıyor, giriş kapısı hemen sağda!",
+      "uz": "Ha, tablodagi jadvalda shunday yozilgan: Jo‘nash o‘n to‘qqiz nol-nol, Bursaga yetib borish yigirma bir o‘ttiz. Poyezd uchinchi perrondan jo‘naydi, kirish eshigi xuddi o‘ngda!",
+      "ru": "Да, в таблице на табло указано: отправление в 19:00, прибытие в Бурсу в 21:30. Поезд отправляется с третьей платформы, вход сразу справа!"
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_a1_19_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "easy",
+    "text": "Dialogdagi bildirishnoma va jadvalga ko‘ra kutubxona qachon yopiq va kechki poyezd nechanchi perrondan jo‘naydi?",
+    "textRu": "Когда закрыта библиотека и с какой платформы отправляется вечерний поезд согласно диалогу?",
+    "options": [
+      "Kutubxona shanba kuni yopiq, poyezd birinchi perrondan jo‘naydi",
+      "Kutubxona juma kuni yopiq, poyezd ikkinchi perrondan jo‘naydi",
+      "Kutubxona yakshanba kuni yopiq, poyezd uchinchi perrondan jo‘naydi",
+      "Kutubxona har kuni yopiq, poyezd to‘rtinchi perrondan jo‘naydi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dialogda Sardor «kütüphane cumartesi açık ama pazar günü kapalı» va «Tren üçüncü perondan kalkıyor» deydi.",
+    "explanationRu": "Сардор говорит: «kütüphane cumartesi açık ama pazar günü kapalı» и «Tren üçüncü perondan kalkıyor».",
+    "explanations": [
+      "Shanba kuni kutubxona ochiq («cumartesi açık»), perron esa birinchi emas.",
+      "Juma kuni soat to‘qqizda A1 imtihoni bor, kutubxona yopilishi yakshanba kuni.",
+      "To‘g‘ri! Kutubxona yakshanba (pazar) kuni yopiq, poyezd esa 3-perrondan (üçüncü perondan) jo‘naydi.",
+      "Kutubxona har kuni yopiq emas, poyezd ham to‘rtinchi perrondan ketmaydi."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Jamoat belgilari · Tez o‘qish",
+      "badgeRu": "Городские вывески · Быстрое чтение",
+      "title": "E’lon va lavhalardagi 4 ta qarama-qarshi juftlik",
+      "titleRu": "4 пары антонимов на вывесках и в объявлениях",
+      "turkishText": "açık ↔ kapalı  |  giriş ↔ çıkış  |  ücretsiz ↔ ücretli  |  kalkış ↔ varış",
+      "pronunciation": "[a-ÇIK / ka-pa-LI · gi-RİŞ / çı-KIŞ · üc-ret-SİZ / üc-ret-Lİ · kal-KIŞ / va-RIŞ]",
+      "uzExplanation": "Turkiyada ko‘cha, muzey, metro va vokzallarda aynan shu 4 juftlik eng ko‘p uchraydi: açık/kapalı (ochiq/yopiq), giriş/çıkış (kirish/chiqish), ücretsiz/ücretli (bepul/pullik), kalkış/varış (jo‘nash/yetib borish).",
+      "ruExplanation": "На улицах, в музеях, метро и на вокзалах Турции чаще всего встречаются эти 4 пары: açık/kapalı (открыто/закрыто), giriş/çıkış (вход/выход), ücretsiz/ücretli (бесплатно/платно), kalkış/varış (отправление/прибытие)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Kafe va oshxona menyusi",
+      "badgeRu": "Меню кафе и ресторана",
+      "title": "Turk menyusining 5 ta asosiy bo‘limi",
+      "titleRu": "5 основных разделов турецкого меню",
+      "turkishText": "Çorba → Ana Yemek → Salata → Tatlı → İçecek (çay · su)  |  Garson · Sipariş",
+      "pronunciation": "[çor-BA · a-NA ye-MEK · sa-LA-ta · tat-LI · i-çe-CEK · si-pa-RİŞ]",
+      "uzExplanation": "Turk oshxonalarida menyu odatda shu tartibda yoziladi: Çorba (sho‘rva), Ana Yemek (asosiy taom), Salata (salat), Tatlı (shirinlik/desert) va İçecek (ichimliklar: çay, su, ayran). Buyurtma berish — «sipariş vermek».",
+      "ruExplanation": "В турецких ресторанах меню обычно строится в таком порядке: Çorba (супы), Ana Yemek (основные блюда), Salata (салаты), Tatlı (десерты) и İçecek (напитки). Сделать заказ — «sipariş vermek»."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Dars va transport jadvallari",
+      "badgeRu": "Расписания занятий и транспорта",
+      "title": "«Ders programı» va «Sefer tablosu» so‘zlari",
+      "titleRu": "Словарь расписания уроков и транспорта",
+      "turkishText": "ilan · duyuru · ders programı · teneffüs · sınav · sefer · kalkış · varış · peron",
+      "pronunciation": "[i-LAN · du-yu-RU · te-nef-FÜS · sı-NAV · se-FER · pe-RON]",
+      "uzExplanation": "Maktab yoki kurs taxtasida «Duyuru» (rasmiy bildirishnoma), «Ders programı» (dars jadvali), «Teneffüs» (tanaffus) va «Sınav» (imtihon) yoziladi. Vokzal va avtovokzal tablosida esa «Sefer» (reys), «Kalkış» (jo‘nash), «Varış» (kelish) va «Peron» (platforma) ko‘rsatiladi.",
+      "ruExplanation": "На доске курсов: «Duyuru» (объявление), «Ders programı» (расписание), «Teneffüs» (перемена), «Sınav» (экзамен). На табло вокзала: «Sefer» (рейс), «Kalkış» (отправление), «Varış» (прибытие), «Peron» (платформа)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Tez o‘qish strategiyasi",
+      "badgeRu": "Стратегия быстрого чтения",
+      "title": "Jadval va e’londa soatlar nuqta (.) bilan yoziladi!",
+      "titleRu": "В турецких расписаниях часы отделяются точкой (.)!",
+      "turkishText": "09.00'da başlıyor · 14.30'da kalkıyor · 18.15 – 22.30 · ücretli / ücretsiz",
+      "pronunciation": "«-li» = bor/pullik (ücretli) · «-siz» = yo‘q/bepul (ücretsiz)",
+      "uzExplanation": "TDK imlo qoidasiga ko‘ra turkcha jadval va e’lonlarda soat bilan daqiqa orasiga ikki nuqta (:) emas, nuqta (.) qo‘yiladi: «09.00'da», «14.30'da». Shuningdek, «-li» (mavjud: ücretli — pullik) va «-siz» (yo‘q: ücretsiz — bepul) qo‘shimchalari ma’noni butunlay o‘zgartiradi!",
+      "ruExplanation": "По правилам орфографии TDK время пишется через точку («09.00'da», «14.30'da»). Аффикс «-li» означает наличие («ücretli» — платный), а «-siz» — отсутствие («ücretsiz» — бесплатный)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe",
+      "badgeRu": "Узбекский ↔ Турецкий",
+      "title": "Turk tilida sho‘rva «yeyilmaydi» — «ichiladi»!",
+      "titleRu": "В турецком суп не «едят», а «пьют»!",
+      "turkishText": "Mercimek çorbası içiyorum.  |  Ana yemek ve salata yiyorum.  |  Çay içiyorum.",
+      "pronunciation": "çorba içmek ✅ (çorba yemek ❌)",
+      "uzExplanation": "O‘zbek tilida «sho‘rva yemoq» deymiz, ammo turk tilida suyuq sho‘rva doim «içmek» (ichmoq) fe’li bilan keladi: «Sıcak çorba içiyorum». Asosiy taom, salat va shirinlik bilan esa «yemek» ishlatiladi: «Köfte ve salata yiyorum».",
+      "ruExplanation": "В узбекском говорят «sho‘rva yemoq», но по-турецки суп всегда сочетается с глаголом «içmek» (пить): «Mercimek çorbası içiyorum». Основное блюдо, салат и десерт — с глаголом «yemek».",
+      "wrongUzbekTransfer": "Öğle yemeğinde sıcak mercimek çorbası yiyorum. (❌)",
+      "naturalTurkish": "Öğle yemeğinde sıcak mercimek çorbası içiyorum, yanında ekmek yiyorum."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Jadval va menyu!",
+      "badgeRu": "Ложный друг · Табло и меню!",
+      "title": "sefer ≠ safar (sayohat)! · tatlı = menyuda «desert»!",
+      "titleRu": "sefer на табло — «рейс», а tatlı в меню — «десерт»!",
+      "turkishText": "son vapur seferi · Ankara tren seferi · tatlılar: sütlaç, baklava",
+      "pronunciation": "[se-FER = reys/qatnov · tat-LI = shirinlik/desert]",
+      "uzExplanation": "O‘zbekcha «safar» (sayohat) turkchada «yolculuk» deyiladi; transport jadvalidagi «sefer» esa aniq bir «reys / qatnov» degani («Akşamki son sefer 22.00'de»). «Tatlı» esa o‘zbekcha «totli» sifatidan farqli ravishda menyuda alohida «shirinlik / desert» bo‘limini bildiradi.",
+      "ruExplanation": "Узбекскому «safar» (поездка) соответствует турецкое «yolculuk», тогда как «sefer» на табло означает «рейс». Слово «tatlı» в меню — существительное «десерт, сладость», а не только прилагательное «вкусный».",
+      "wrongUzbekTransfer": "Bu yaz ailemle uzun bir sefer yapıyorum. (❌ Sayohat uchun «yolculuk» kerak!)",
+      "naturalTurkish": "Bu yaz ailemle güzel bir yolculuk yapıyoruz; sabah tren seferi saat sekizde kalkıyor."
+    }
+  ],
+  "grammarLab": {
+    "title": "Dars jadvali so‘z zanjiri: ders → dersler → derslerimiz → derslerimizde",
+    "titleRu": "Цепочка аффиксов расписания: ders → dersler → derslerimiz → derslerimizde",
+    "root": "ders",
+    "rootMeaningUz": "dars / mashg‘ulot",
+    "rootMeaningRu": "урок, занятие",
+    "harmonyType": "4-way",
+    "chain": [
+      {
+        "suffix": "-ler",
+        "surfaceForm": "dersler",
+        "triggerVowel": "e (ince)",
+        "ruleNoteUz": "«ders» ingichka «e» unlili so‘z bo‘lgani uchun ko‘plik qo‘shimchasi «-ler» bo‘ladi.",
+        "ruleNoteRu": "В слове «ders» мягкая гласная «e», поэтому множественное число — «-ler».",
+        "meaningUz": "darslar",
+        "meaningRu": "уроки"
+      },
+      {
+        "suffix": "-imiz",
+        "surfaceForm": "derslerimiz",
+        "triggerVowel": "e (ince, düz)",
+        "ruleNoteUz": "1-shaxs ko‘plik egalik qo‘shimchasi ingichka va lablanmagan «e» dan keyin «-imiz» bo‘lib qo‘shiladi.",
+        "ruleNoteRu": "Аффикс принадлежности «наши» после мягкой негубной «e» принимает форму «-imiz».",
+        "meaningUz": "bizning darslarimiz",
+        "meaningRu": "наши уроки"
+      },
+      {
+        "suffix": "-de",
+        "surfaceForm": "derslerimizde",
+        "triggerVowel": "i (ince)",
+        "ruleNoteUz": "Oxirgi unli ingichka «i» va undosh jarangli «z» bo‘lgani uchun o‘rin-payt kelishigi «-de» shaklida keladi.",
+        "ruleNoteRu": "После мягкой «i» и звонкой «z» местный падеж имеет форму «-de».",
+        "meaningUz": "darslarimizda",
+        "meaningRu": "на наших уроках"
+      }
+    ],
+    "challengePromptUz": "E’londa «Bepul kirish» ma’nosini berish uchun «ücret» (to‘lov) so‘ziga qaysi «-sız/-siz/-suz/-süz» shakli ulanadi?",
+    "challengePromptRu": "Какая форма слова «ücret» (плата) с аффиксом отсутствия означает «бесплатный вход»?",
+    "challengeStem": "ücret + -sız/-siz/-suz/-süz → ??? giriş",
+    "challengeOptions": ["ücretsız", "ücretsiz", "ücretsuz", "ücretsüz"],
+    "correctOptionIndex": 1,
+    "explanationUz": "«ücret» so‘zining oxirgi unlisi ingichka va lablanmagan «e» bo‘lgani uchun 4-yo‘nalishli uyg‘unlikda «-siz» ulanadi: ücretsiz.",
+    "explanationRu": "Последняя гласная в «ücret» — мягкая негубная «e», поэтому по 4-сторонней гармонии выбирается «-siz»: ücretsiz."
+  },
+  "speaking": {
+    "scenario": "Oshxonada menyudan buyurtma berish va dars/poyezd jadvalini so‘rash",
+    "scenarioRu": "Заказ по меню в кафе и уточнение расписания урока или поезда",
+    "targetPhrase": "Merhaba, mercimek çorbası, çoban salata ve bir bardak çay istiyorum; ekmek ücretsiz mi?",
+    "pronunciationGuide": "[MER-ha-ba · mer-ci-MEK çor-ba-SI · ço-BAN sa-LA-ta ve bir bar-DAK çay is-Tİ-yo-rum · ek-MEK üc-ret-SİZ mi]",
+    "meaningUz": "Salom, yasmiq sho‘rvasi, cho‘pon salati va bir stakan choy xohlayman; non bepulmi?",
+    "meaningRu": "Здравствуйте, я хочу чечевичный суп, салат чобан и стакан чая; хлеб бесплатный?",
+    "roleplayPromptTr": "Hoş geldiniz! Siparişiniz hazır mı? Menüden çorba, ana yemek, tatlı veya içecek için ne istiyorsunuz?",
+    "roleplayPromptUz": "Xush kelibsiz! Buyurtmangiz tayyormi? Menyudan sho‘rva, asosiy taom, shirinlik yoki ichimlik uchun nima xohlaysiz?",
+    "roleplayPromptRu": "Добро пожаловать! Ваш заказ готов? Что вы хотите из меню: суп, основное блюдо, десерт или напиток?",
+    "modelReplies": [
+      "Hoş bulduk! Ben sıcak mercimek çorbası, ızgara köfte ve taze salata istiyorum. İçecek için de soğuk su alıyorum.",
+      "Merhaba! Bugün tatlı istemiyorum, sadece domates çorbası, ekmek ve iki bardak sıcak çay istiyorum, teşekkür ederim."
+    ],
+    "tipsUz": [
+      "«ücretsiz» va «ücretli» so‘zlarida «ü» unlisini lablarni doira qilib aniq talaffuz qiling: [üc-ret-SİZ].",
+      "Buyurtmada A1 darajasida «... istiyorum» yoki «... alıyorum, lütfen» qoliplari juda tabiiy va xushmuomala eshitiladi."
+    ],
+    "tipsRu": [
+      "В словах «ücretsiz» и «ücretli» чётко округляйте губы на первом звуке «ü»: [юч-рет-СИЗ].",
+      "На уровне A1 фразы «... istiyorum» и «... alıyorum, lütfen» звучат естественно и вежливо при заказе."
+    ]
+  },
+  "reading": {
+    "title": "Kampus e’lonlar taxtasi, kafe menyusi va poyezd jadvali",
+    "titleRu": "Доска объявлений кампуса, меню кафе и расписание поездов",
+    "passageTr": "KÜTÜPHANE DUYURUSU\nKütüphanemiz hafta içi 08.30–20.00 saatleri arasında açık, pazar günü ise kapalı. Öğrenciler için giriş kimlik kartıyla ücretsiz, misafirler için ücretli. Giriş sol kapıda, çıkış ise bahçe tarafında.\n\nLALE LOKANTASI MENÜSÜ\nÇorba: Mercimek çorbası (60 TL) · Ana yemek: Izgara köfte ve pilav (180 TL) · Salata: Çoban salata (70 TL) · Tatlı: Sütlaç (75 TL) · İçecek: Çay (20 TL), Su (15 TL). Ekmek ücretsiz. Lütfen garsona sipariş verin.\n\nHAFTALIK DERS PROGRAMI VE TREN SEFERİ\nPazartesi ve çarşamba günleri Türkçe dersi saat 09.00'da başlıyor. Her dersten sonra 15 dakika teneffüs var. Cuma günü saat 10.00'da A1 sınavı var. Akşamki Ankara hızlı tren seferi 2. perondan kalkıyor: kalkış 18.15, varış 22.30.",
+    "question": {
+      "id": "q_tr_a1_19_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "easy",
+      "text": "Kutubxona bildirishnomasiga ko‘ra kimlar uchun kirish bepul va kutubxona qaysi kuni yopiq?",
+      "textRu": "Для кого вход в библиотеку бесплатный и в какой день она закрыта согласно объявлению?",
+      "options": [
+        "Mehmonlar uchun bepul, kutubxona dushanba kuni yopiq",
+        "Talabalar uchun guvohnoma bilan bepul, kutubxona yakshanba kuni yopiq",
+        "Hamma uchun bepul, kutubxona har kuni 24 soat ochiq",
+        "Hamma uchun pullik, kutubxona shanba kuni yopiq"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bildirishnomada «pazar günü ise kapalı» va «Öğrenciler için giriş kimlik kartıyla ücretsiz, misafirler için ücretli» deb yozilgan.",
+      "explanationRu": "В объявлении указано: «pazar günü ise kapalı» и «Öğrenciler için giriş kimlik kartıyla ücretsiz».",
+      "explanations": [
+        "Mehmonlar uchun kirish pullik («misafirler için ücretli»), dushanba kuni esa ochiq.",
+        "To‘g‘ri! Talabalar guvohnoma bilan bepul kiradi, kutubxona yakshanba kuni yopiq.",
+        "Kutubxona 08.30–20.00 oralig‘ida ochiq va mehmonlar uchun pullik.",
+        "Talabalar uchun bepul, yopiq kun esa shanba emas, yakshanba."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_a1_19_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "easy",
+        "text": "Lale Lokantası menyusiga ko‘ra yasmiq sho‘rvasi, choy va non buyurtma qilgan kishi jami necha lira to‘laydi?",
+        "textRu": "Сколько лир заплатит посетитель Lale Lokantası за чечевичный суп, чай и хлеб согласно меню?",
+        "options": [
+          "80 TL (sho‘rva 60 TL + choy 20 TL, non bepul)",
+          "95 TL (sho‘rva 60 TL + choy 20 TL + non 15 TL)",
+          "130 TL (sho‘rva 60 TL + salat 70 TL)",
+          "180 TL (asosiy taom narxi)"
+        ],
+        "correctIndex": 0,
+        "explanation": "Menyuda: Mercimek çorbası = 60 TL, Çay = 20 TL, «Ekmek ücretsiz» (non bepul). Jami: 60 + 20 = 80 TL.",
+        "explanationRu": "По меню: суп 60 TL + чай 20 TL, а хлеб бесплатный («Ekmek ücretsiz»). Итого 80 TL.",
+        "explanations": [
+          "To‘g‘ri! 60 TL (mercimek çorbası) + 20 TL (çay) + 0 TL (ekmek ücretsiz) = 80 TL.",
+          "15 TL — bu suv (su) narxi, non esa menyuda bepul («Ekmek ücretsiz»).",
+          "70 TL — bu cho‘pon salati narxi, choy emas.",
+          "180 TL — bu gril kotlet va palov (ana yemek) narxi."
+        ]
+      },
+      {
+        "id": "q_tr_a1_19_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Dars va poyezd jadvaliga ko‘ra A1 imtihoni qachon va Anqara tezyurar poyezdi nechanchi perrondan nechada jo‘naydi?",
+        "textRu": "Когда проходит экзамен A1 и с какой платформы и во сколько отправляется поезд в Анкару?",
+        "options": [
+          "Imtihon dushanba 09.00 da; poyezd 1-perrondan 22.30 da jo‘naydi",
+          "Imtihon chorshanba 10.00 da; poyezd 3-perrondan 18.15 da jo‘naydi",
+          "Imtihon juma 10.00 da; poyezd 2-perrondan 18.15 da jo‘naydi",
+          "Imtihon juma 09.00 da; poyezd 2-perrondan 22.30 da jo‘naydi"
+        ],
+        "correctIndex": 2,
+        "explanation": "Jadvalda «Cuma günü saat 10.00'da A1 sınavı var» va «Ankara hızlı tren seferi 2. perondan kalkıyor: kalkış 18.15, varış 22.30» deyilgan.",
+        "explanationRu": "В расписании: экзамен A1 в пятницу в 10.00, а поезд в Анкару отправляется со 2-й платформы в 18.15.",
+        "explanations": [
+          "Dushanba 09.00 — oddiy turk tili darsi, 22.30 esa jo‘nash emas, yetib borish (varış) vaqti.",
+          "Imtihon chorshanba emas juma kuni, perron esa 3 emas 2.",
+          "To‘g‘ri! A1 imtihoni juma 10.00 da, Anqara poyezdi esa 2-perrondan 18.15 da jo‘naydi.",
+          "Imtihon 09.00 emas 10.00 da, 22.30 esa yetib borish (varış) vaqti."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_a1_19_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "easy",
+      "text": "«Anqara poyezdi ikkinchi perrondan jo‘naydi» ma’nosidagi turkcha e’lon gapini to‘g‘ri tartibda tuzing:",
+      "textRu": "Расставьте слова в правильном порядке для объявления «Поезд в Анкару отправляется со второй платформы»:",
+      "orderedTokens": [
+        "Ankara",
+        "treni",
+        "ikinci",
+        "perondan",
+        "kalkıyor"
+      ],
+      "acceptedAnswers": [
+        "Ankara treni ikinci perondan kalkıyor",
+        "Ankara treni ikinci perondan kalkıyor."
+      ],
+      "explanation": "Ega («Ankara treni») gap boshida, qayerdan («ikinci perondan») o‘rtada va fe’l («kalkıyor») gap oxirida keladi.",
+      "explanationRu": "Подлежащее («Ankara treni») в начале, исходный пункт («ikinci perondan») в середине, глагол («kalkıyor») в конце.",
+      "wrongFeedback": "Avval «Ankara treni», so‘ng «ikinci perondan», oxirida esa «kalkıyor» fe’lini joylashtiring.",
+      "wrongFeedbackRu": "Сначала поставьте «Ankara treni», затем «ikinci perondan», и в конце глагол «kalkıyor»."
+    },
+    "freePrompt": {
+      "id": "q_tr_a1_19_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 30,
+      "text": "Kichik kampus kafesi yoki kurs markazi uchun kamida 30 so‘zlik turkcha e’lon va qisqa jadval yozing: ish vaqti («açık» / «kapalı»), bepul narsa («ücretsiz»), menyudagi kamida 2 ta taom/ichimlik («çorba, ana yemek, salata, tatlı, çay, su») hamda dars yoki transport vaqtini («ders, teneffüs, kalkış, peron») kiriting.",
+      "textRu": "Напишите короткое объявление и мини-расписание на турецком не короче 30 слов: часы работы («açık» / «kapalı»), бесплатная услуга («ücretsiz»), минимум 2 пункта меню и время урока или отправления транспорта.",
+      "contextSnippet": "Yordamchi qoliplar: ... hafta içi açık, pazar günü kapalı. | Menüde ... var, ... ücretsiz. | Ders saat ... başlıyor / Sefer ... perondan kalkıyor.",
+      "sampleResponse": "Merhaba arkadaşlar! Yeni kampüs kafemiz hafta içi her gün saat sekizden akşama kadar açık, pazar günü kapalı. Menüde sıcak çorba, taze salata, ana yemek, sütlaç tatlısı, çay ve su var. Öğrenciler için ekmek ve çay ücretsiz! Türkçe dersimiz saat dokuzda başlıyor, sonra on beş dakika teneffüs var. Akşam otobüs seferi birinci perondan saat altıda kalkıyor.",
+      "rubricCriteria": [
+        {
+          "id": "a1_19_w_c1",
+          "labelUz": "Kamida 30 ta turkcha so‘z yozilgan, «açık/kapalı» va «ücretsiz» yoki «ücretli» to‘g‘ri qo‘llangan",
+          "labelRu": "Минимум 30 турецких слов, верно использованы «açık/kapalı» и «ücretsiz/ücretli»"
+        },
+        {
+          "id": "a1_19_w_c2",
+          "labelUz": "Menyuga oid kamida 2 ta so‘z (çorba, ana yemek, salata, tatlı, çay, su, ekmek) kiritilgan",
+          "labelRu": "Включены минимум 2 слова из меню (çorba, ana yemek, salata, tatlı, çay, su, ekmek)"
+        },
+        {
+          "id": "a1_19_w_c3",
+          "labelUz": "Dars jadvali yoki transport qatnoviga oid vaqt/perron ma’lumoti aniq berilgan",
+          "labelRu": "Чётко указано время урока или отправления/платформы транспорта"
+        }
+      ],
+      "explanation": "Namunaviy matn 55 so‘zdan iborat bo‘lib, ish vaqti (açık/kapalı), menyu, bepul taklif (ücretsiz), dars jadvali (ders, teneffüs) va transport reysini (sefer, peron, kalkıyor) sodda A1 turkchada birlashtiradi.",
+      "explanationRu": "Образец из 55 слов объединяет часы работы, меню, бесплатную опцию, расписание уроков и отправление транспорта на чистом уровне A1."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_a1_19_trap",
+      "skillDomain": "vocab",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "O‘zbek talaba oshxonada «sho‘rva yeyapman» va «non bepul» jumlalarida xatoga yo‘l qo‘ydi. Tabiiy va to‘g‘ri turkcha gapni tanlang:",
+      "textRu": "Ученик допустил ошибки в фразе «Я ем тёплый суп, а хлеб здесь бесплатный». Выберите естественный турецкий вариант:",
+      "sentenceWithError": "Ben şimdi sıcak mercimek çorbası yiyorum, burada ekmek ücretsız.",
+      "options": [
+        "Ben şimdi sıcak mercimek çorbası içiyorum, burada ekmek ücretsiz.",
+        "Ben şimdi sıcak mercimek çorbası yiyorum, burada ekmek ücretsiz.",
+        "Ben şimdi sıcak mercimek çorbası içiyorum, burada ekmek ücretli.",
+        "Ben şimdi sıcak mercimek çorbası okuyorum, burada ekmek kapalı."
+      ],
+      "correctIndex": 0,
+      "explanation": "Turk tilida sho‘rva «içmek» fe’li bilan keladi («çorba içiyorum»), «ücret» esa ingichka «e» bilan tugagani uchun 4-yo‘nalishli uyg‘unlikda «ücretsiz» yoziladi («ücretsız» emas).",
+      "explanationRu": "По-турецки суп «пьют» («çorba içiyorum»), а в слове «ücret» мягкая «e» требует «-siz» («ücretsiz», а не «ücretsız»).",
+      "explanations": [
+        "To‘g‘ri! «çorba içiyorum» va «ekmek ücretsiz» — 100% tabiiy turkcha.",
+        "Turk tilida «çorba yiyorum» emas, «çorba içiyorum» deyiladi.",
+        "«ücretli» — «pullik» degani, «bepul» uchun «ücretsiz» kerak.",
+        "«çorba okumak» va «ekmek kapalı» mantiqan butunlay noto‘g‘ri."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_a1_19_001",
+      "lemma": "ilan",
+      "pos": "isim",
+      "uz": "e’lon",
+      "ru": "объявление",
+      "exampleTr": "Panodaki ilana göre yarın öğleden sonra ücretsiz kitap sergisi var.",
+      "exampleUz": "E’lonlar taxtasidagi e’longa ko‘ra ertaga tushdan keyin bepul kitob ko‘rgazmasi bor.",
+      "exampleRu": "Согласно объявлению на доске, завтра после обеда пройдёт бесплатная книжная выставка.",
+      "topic": "Qisqa e’lonlar, menyu, dars va transport jadvallari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_19_002",
+      "lemma": "duyuru",
+      "pos": "isim",
+      "uz": "bildirishnoma / rasmiy e’lon",
+      "ru": "уведомление, официальное объявление",
+      "exampleTr": "Panoda okul yönetiminden önemli bir duyuru var: cuma günü dersler saat onda başlıyor.",
+      "exampleUz": "E’lonlar taxtasida maktab ma’muriyatidan muhim bildirishnoma bor: juma kuni darslar soat o‘nda boshlanadi.",
+      "exampleRu": "На доске есть важное объявление от администрации школы: в пятницу занятия начинаются в десять.",
+      "topic": "Qisqa e’lonlar, menyu, dars va transport jadvallari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_19_003",
+      "lemma": "açık",
+      "pos": "sıfat",
+      "uz": "ochiq",
+      "ru": "открытый, открыто",
+      "exampleTr": "Müze salıdan pazara her gün saat 09.00–17.00 arasında açık.",
+      "exampleUz": "Muzey seshanbadan yakshanbagacha har kuni soat 09.00–17.00 oralig‘ida ochiq.",
+      "exampleRu": "Музей открыт со вторника по воскресенье ежедневно с 09.00 до 17.00.",
+      "topic": "Qisqa e’lonlar, menyu, dars va transport jadvallari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_19_004",
+      "lemma": "kapalı",
+      "pos": "sıfat",
+      "uz": "yopiq",
+      "ru": "закрытый, закрыто",
+      "exampleTr": "Bu kitapçı pazar günleri kapalı ama hafta içi her gün açık.",
+      "exampleUz": "Bu kitob do‘koni yakshanba kunlari yopiq, ammo ish kunlari har kuni ochiq.",
+      "exampleRu": "Этот книжный магазин закрыт по воскресеньям, но в будни открыт каждый день.",
+      "topic": "Qisqa e’lonlar, menyu, dars va transport jadvallari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_19_005",
+      "lemma": "giriş",
+      "pos": "isim",
+      "uz": "kirish",
+      "ru": "вход",
+      "exampleTr": "Öğrenciler için müzeye giriş kimlik kartıyla tamamen ücretsiz.",
+      "exampleUz": "Talabalar uchun muzeyga kirish guvohnoma bilan mutlaqo bepul.",
+      "exampleRu": "Вход в музей для студентов по студенческому билету полностью бесплатный.",
+      "topic": "Qisqa e’lonlar, menyu, dars va transport jadvallari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_19_006",
+      "lemma": "çıkış",
+      "pos": "isim",
+      "uz": "chiqish",
+      "ru": "выход",
+      "exampleTr": "Metro istasyonunda yeşil tabelaya bakıyoruz ve çıkış kapısına gidiyoruz.",
+      "exampleUz": "Metro bekatida yashil belgiga qaraymiz va chiqish eshigiga boramiz.",
+      "exampleRu": "На станции метро мы смотрим на зелёный указатель и идём к выходу.",
+      "topic": "Qisqa e’lonlar, menyu, dars va transport jadvallari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_19_007",
+      "lemma": "ücretsiz",
+      "pos": "sıfat",
+      "uz": "bepul / tekin",
+      "ru": "бесплатный",
+      "exampleTr": "Kütüphanede herkes için hızlı ve ücretsiz kablosuz internet var.",
+      "exampleUz": "Kutubxonada hamma uchun tez va bepul simsiz internet bor.",
+      "exampleRu": "В библиотеке есть быстрый и бесплатный беспроводной интернет для всех.",
+      "topic": "Qisqa e’lonlar, menyu, dars va transport jadvallari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_19_008",
+      "lemma": "ücretli",
+      "pos": "sıfat",
+      "uz": "pullik",
+      "ru": "платный",
+      "exampleTr": "Alışveriş merkezinin otoparkı ilk üç saatten sonra ücretli oluyor.",
+      "exampleUz": "Savdo markazining avtoturargohi dastlabki uch soatdan keyin pullik bo‘ladi.",
+      "exampleRu": "Парковка торгового центра становится платной после первых трёх часов.",
+      "topic": "Qisqa e’lonlar, menyu, dars va transport jadvallari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_19_009",
+      "lemma": "menü",
+      "pos": "isim",
+      "uz": "menyu / taomnoma",
+      "ru": "меню",
+      "exampleTr": "Affedersiniz, Türkçe ve İngilizce menü var mı? Menüyü görmek istiyorum.",
+      "exampleUz": "Kechirasiz, turkcha va inglizcha menyu bormi? Menyuni ko‘rmoqchiman.",
+      "exampleRu": "Извините, есть ли меню на турецком и английском? Я хочу посмотреть меню.",
+      "topic": "Qisqa e’lonlar, menyu, dars va transport jadvallari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_19_010",
+      "lemma": "çorba",
+      "pos": "isim",
+      "uz": "sho‘rva",
+      "ru": "суп",
+      "exampleTr": "Günün menüsünde sıcak mercimek çorbası ve domates çorbası var.",
+      "exampleUz": "Kunning menyusida issiq yasmiq sho‘rvasi va pomidor sho‘rvasi bor.",
+      "exampleRu": "В меню дня есть горячий чечевичный суп и томатный суп.",
+      "topic": "Qisqa e’lonlar, menyu, dars va transport jadvallari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_19_011",
+      "lemma": "ana yemek",
+      "pos": "tamlama",
+      "uz": "asosiy taom",
+      "ru": "основное блюдо",
+      "exampleTr": "Ana yemek için ızgara köfte ve yanında pilav alıyorum.",
+      "exampleUz": "Asosiy taom uchun grilda pishirilgan kotlet va yoniga palov olyapman.",
+      "exampleRu": "На основное блюдо я беру котлеты на гриле и рис на гарнир.",
+      "topic": "Qisqa e’lonlar, menyu, dars va transport jadvallari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_19_012",
+      "lemma": "salata",
+      "pos": "isim",
+      "uz": "salat",
+      "ru": "салат",
+      "exampleTr": "Yemeğin yanında taze domatesli ve zeytinyağlı çoban salata istiyoruz.",
+      "exampleUz": "Taom yoniga yangi pomidorli va zaytun yog‘li cho‘pon salatini xohlaymiz.",
+      "exampleRu": "К блюду мы хотим салат чобан со свежими помидорами и оливковым маслом.",
+      "topic": "Qisqa e’lonlar, menyu, dars va transport jadvallari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_19_013",
+      "lemma": "tatlı",
+      "pos": "isim",
+      "uz": "shirinlik / desert",
+      "ru": "десерт, сладкое",
+      "exampleTr": "Yemekten sonra tatlı için sütlaç ya da fıstıklı baklava istiyoruz.",
+      "exampleUz": "Ovqatdan keyin shirinlik uchun sutlach yoki pistali paxlava xohlaymiz.",
+      "exampleRu": "После еды на десерт мы хотим рисовый пудинг или пахлаву с фисташками.",
+      "topic": "Qisqa e’lonlar, menyu, dars va transport jadvallari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_19_014",
+      "lemma": "içecek",
+      "pos": "isim",
+      "uz": "ichimlik",
+      "ru": "напиток",
+      "exampleTr": "İçecek için soğuk ayran mı yoksa taze portakal suyu mu istiyorsunuz?",
+      "exampleUz": "Ichimlik uchun sovuq ayron xohlaysizmi yoki yangi apelsin sharbatinimi?",
+      "exampleRu": "Из напитков вы хотите холодный айран или свежий апельсиновый сок?",
+      "topic": "Qisqa e’lonlar, menyu, dars va transport jadvallari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_19_015",
+      "lemma": "çay",
+      "pos": "isim",
+      "uz": "choy",
+      "ru": "чай",
+      "exampleTr": "Yemekten sonra iki bardak demli ve sıcak çay istiyoruz, lütfen.",
+      "exampleUz": "Ovqatdan keyin ikki stakan achchiq va issiq choy xohlaymiz, iltimos.",
+      "exampleRu": "После еды мы хотим два стакана крепкого горячего чая, пожалуйста.",
+      "topic": "Qisqa e’lonlar, menyu, dars va transport jadvallari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_19_016",
+      "lemma": "su",
+      "pos": "isim",
+      "uz": "suv",
+      "ru": "вода",
+      "exampleTr": "Masamıza lütfen iki şişe küçük su getirin.",
+      "exampleUz": "Stolimizga iltimos ikki shisha kichik suv olib keling.",
+      "exampleRu": "Принесите, пожалуйста, к нашему столику две маленькие бутылки воды.",
+      "topic": "Qisqa e’lonlar, menyu, dars va transport jadvallari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_19_017",
+      "lemma": "ekmek",
+      "pos": "isim",
+      "uz": "non",
+      "ru": "хлеб",
+      "exampleTr": "Lokantada çorbanın yanında her zaman sıcak ve çıtır ekmek geliyor.",
+      "exampleUz": "Oshxonada sho‘rva yonida har doim issiq va qarsildoq non keladi.",
+      "exampleRu": "В ресторане к супу всегда подают тёплый хрустящий хлеб.",
+      "topic": "Qisqa e’lonlar, menyu, dars va transport jadvallari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_19_018",
+      "lemma": "sipariş",
+      "pos": "isim",
+      "uz": "buyurtma",
+      "ru": "заказ",
+      "exampleTr": "Menü çok güzel, şimdi hemen sipariş veriyoruz.",
+      "exampleUz": "Menyu juda zo‘r, hozir darhol buyurtma beryapmiz.",
+      "exampleRu": "Меню очень хорошее, сейчас мы сразу делаем заказ.",
+      "topic": "Qisqa e’lonlar, menyu, dars va transport jadvallari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_19_019",
+      "lemma": "garson",
+      "pos": "isim",
+      "uz": "ofitsiant",
+      "ru": "официант",
+      "exampleTr": "Garson güler yüzle masamıza geliyor ve siparişlerimizi not alıyor.",
+      "exampleUz": "Ofitsiant ochiq chehra bilan stolimizga keladi va buyurtmalarimizni yozib oladi.",
+      "exampleRu": "Официант с улыбкой подходит к нашему столику и записывает наши заказы.",
+      "topic": "Qisqa e’lonlar, menyu, dars va transport jadvallari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_19_020",
+      "lemma": "ders programı",
+      "pos": "tamlama",
+      "uz": "dars jadvali",
+      "ru": "расписание занятий",
+      "exampleTr": "Yeni haftalık ders programına göre salı günü konuşma dersimiz var.",
+      "exampleUz": "Yangi haftalik dars jadvaliga ko‘ra seshanba kuni nutq darsimiz bor.",
+      "exampleRu": "По новому недельному расписанию во вторник у нас урок разговорной речи.",
+      "topic": "Qisqa e’lonlar, menyu, dars va transport jadvallari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_19_021",
+      "lemma": "ders",
+      "pos": "isim",
+      "uz": "dars / mashg‘ulot",
+      "ru": "урок, занятие",
+      "exampleTr": "Türkçe dersi sabah saat dokuzda başlıyor ve öğlen on ikide bitiyor.",
+      "exampleUz": "Turk tili darsi ertalab soat to‘qqizda boshlanadi va tushda o‘n ikkida tugaydi.",
+      "exampleRu": "Урок турецкого начинается в девять утра и заканчивается в двенадцать дня.",
+      "topic": "Qisqa e’lonlar, menyu, dars va transport jadvallari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_19_022",
+      "lemma": "teneffüs",
+      "pos": "isim",
+      "uz": "tanaffus",
+      "ru": "перемена, перерыв",
+      "exampleTr": "Her kırk beş dakikalık dersten sonra on beş dakika teneffüs yapıyoruz.",
+      "exampleUz": "Har qirq besh daqiqalik darsdan keyin o‘n besh daqiqa tanaffus qilamiz.",
+      "exampleRu": "После каждого сорокапятиминутного урока у нас пятнадцатиминутный перерыв.",
+      "topic": "Qisqa e’lonlar, menyu, dars va transport jadvallari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_19_023",
+      "lemma": "sınav",
+      "pos": "isim",
+      "uz": "imtihon",
+      "ru": "экзамен",
+      "exampleTr": "Duyuruya göre dönem sonu sınavı cuma sabahı saat onda başlıyor.",
+      "exampleUz": "Bildirishnomaga ko‘ra semestr yakuni imtihoni juma ertalab soat o‘nda boshlanadi.",
+      "exampleRu": "Согласно объявлению, итоговый экзамен начинается в пятницу утром в десять часов.",
+      "topic": "Qisqa e’lonlar, menyu, dars va transport jadvallari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_19_024",
+      "lemma": "sefer",
+      "pos": "isim",
+      "uz": "reys / qatnov",
+      "ru": "рейс",
+      "exampleTr": "Akşamki son vapur seferi saat yirmi iki kırk beşte kalkıyor.",
+      "exampleUz": "Kechki so‘nggi parom reysi soat yigirma ikki qirq beshda jo‘naydi.",
+      "exampleRu": "Последний вечерний рейс парома отправляется в двадцать два сорок пять.",
+      "topic": "Qisqa e’lonlar, menyu, dars va transport jadvallari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_19_025",
+      "lemma": "kalkış",
+      "pos": "isim",
+      "uz": "jo‘nash / ketish",
+      "ru": "отправление",
+      "exampleTr": "Biletin üstünde trenin kalkış saati on dört otuz yazıyor.",
+      "exampleUz": "Chiptaning ustida poyezdning jo‘nash vaqti o‘n to‘rt o‘ttiz deb yozilgan.",
+      "exampleRu": "На билете указано время отправления поезда — четырнадцать тридцать.",
+      "topic": "Qisqa e’lonlar, menyu, dars va transport jadvallari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_19_026",
+      "lemma": "varış",
+      "pos": "isim",
+      "uz": "yetib borish / kelish",
+      "ru": "прибытие",
+      "exampleTr": "Panodaki tabloya göre otobüsün Bursa'ya varış saati on dokuz sıfır sıfır.",
+      "exampleUz": "Tablodagi jadvalga ko‘ra avtobusning Bursaga yetib borish vaqti o‘n to‘qqiz nol-nol.",
+      "exampleRu": "По таблице на табло время прибытия автобуса в Бурсу — девятнадцать ноль-ноль.",
+      "topic": "Qisqa e’lonlar, menyu, dars va transport jadvallari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_19_027",
+      "lemma": "peron",
+      "pos": "isim",
+      "uz": "perron / platforma",
+      "ru": "перрон, платформа",
+      "exampleTr": "İzmir treni üçüncü perondan hareket ediyor, lütfen oraya geçin.",
+      "exampleUz": "Izmir poyezdi uchinchi perrondan jo‘naydi, iltimos o‘sha yerga o‘ting.",
+      "exampleRu": "Поезд в Измир отправляется с третьей платформы, пожалуйста, пройдите туда.",
+      "topic": "Qisqa e’lonlar, menyu, dars va transport jadvallari",
+      "cefrLevel": "A1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_a1_19_1",
+      "front": "Duyuru",
+      "ipa": "[du-yu-RU]",
+      "partOfSpeech": "isim",
+      "backUz": "Bildirishnoma / rasmiy e’lon",
+      "backRu": "Уведомление, объявление",
+      "example": "Panoda yeni sınav saatleri için önemli bir duyuru var.",
+      "exampleUz": "Taxtada yangi imtihon vaqtlari haqida muhim bildirishnoma bor.",
+      "exampleRu": "На доске есть важное объявление о новом времени экзамена."
+    },
+    {
+      "id": "fc_tr_a1_19_2",
+      "front": "Ücretsiz",
+      "ipa": "[üc-ret-SİZ]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Bepul / tekin",
+      "backRu": "Бесплатный",
+      "example": "Bu müzeye giriş öğrenciler için tamamen ücretsiz.",
+      "exampleUz": "Bu muzeyga kirish talabalar uchun mutlaqo bepul.",
+      "exampleRu": "Вход в этот музей для студентов полностью бесплатный."
+    },
+    {
+      "id": "fc_tr_a1_19_3",
+      "front": "Ücretli",
+      "ipa": "[üc-ret-Lİ]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Pullik",
+      "backRu": "Платный",
+      "example": "Otopark hafta sonları saat dokuzdan sonra ücretli.",
+      "exampleUz": "Avtoturargoh dam olish kunlari soat to‘qqizdan keyin pullik.",
+      "exampleRu": "По выходным парковка после девяти часов платная."
+    },
+    {
+      "id": "fc_tr_a1_19_4",
+      "front": "Ana yemek",
+      "ipa": "[a-NA ye-MEK]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Asosiy taom",
+      "backRu": "Основное блюдо",
+      "example": "Menüde ana yemek ve taze salata çok lezzetli.",
+      "exampleUz": "Menyuda asosiy taom va yangi salat juda mazali.",
+      "exampleRu": "В меню основное блюдо и свежий салат очень вкусные."
+    },
+    {
+      "id": "fc_tr_a1_19_5",
+      "front": "Sipariş",
+      "ipa": "[si-pa-RİŞ]",
+      "partOfSpeech": "isim",
+      "backUz": "Buyurtma",
+      "backRu": "Заказ",
+      "example": "Garson masamıza geliyor, şimdi sipariş veriyoruz.",
+      "exampleUz": "Ofitsiant stolimizga kelyapti, hozir buyurtma beryapmiz.",
+      "exampleRu": "Официант подходит к нашему столику, сейчас мы делаем заказ."
+    },
+    {
+      "id": "fc_tr_a1_19_6",
+      "front": "Teneffüs",
+      "ipa": "[te-nef-FÜS]",
+      "partOfSpeech": "isim",
+      "backUz": "Tanaffus",
+      "backRu": "Перемена, перерыв",
+      "example": "Her dersten sonra on beş dakika teneffüs var.",
+      "exampleUz": "Har bir darsdan keyin o‘n besh daqiqa tanaffus bor.",
+      "exampleRu": "После каждого урока есть пятнадцатиминутная перемена."
+    },
+    {
+      "id": "fc_tr_a1_19_7",
+      "front": "Kalkış",
+      "ipa": "[kal-KIŞ]",
+      "partOfSpeech": "isim",
+      "backUz": "Jo‘nash / ketish",
+      "backRu": "Отправление",
+      "example": "İzmir otobüsünün kalkış saati on dört otuz.",
+      "exampleUz": "Izmir avtobusining jo‘nash vaqti o‘n to‘rt o‘ttiz.",
+      "exampleRu": "Время отправления автобуса в Измир — четырнадцать тридцать."
+    },
+    {
+      "id": "fc_tr_a1_19_8",
+      "front": "Varış",
+      "ipa": "[va-RIŞ]",
+      "partOfSpeech": "isim",
+      "backUz": "Yetib borish / kelish",
+      "backRu": "Прибытие",
+      "example": "Hızlı trenin Ankara'ya varış saati yirmi iki otuz.",
+      "exampleUz": "Tezyurar poyezdning Anqaraga yetib borish vaqti yigirma ikki o‘ttiz.",
+      "exampleRu": "Время прибытия скоростного поезда в Анкару — двадцать два тридцать."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_a1_19_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Garson: Hoş geldiniz! Siparişiniz hazır mı, çorba veya içecek istiyor musunuz?",
+        "Müşteri: ___"
+      ],
+      "difficulty": "easy",
+      "text": "Oshxonada ofitsiantning savoliga menyuga mos va xushmuomala A1 javobni tanlang:",
+      "textRu": "Выберите вежливый и логичный ответ официанту по меню в ресторане:",
+      "options": [
+        "Evet, bir mercimek çorbası, çoban salata ve bir bardak çay istiyorum, lütfen.",
+        "Evet, bir ders programı, teneffüs ve üçüncü peron istiyorum.",
+        "Hayır, kütüphane pazar günü kapalı ve çıkış sağ tarafta.",
+        "Evet, Ankara treni saat sekizde kalkıyor, varış on ikide."
+      ],
+      "correctIndex": 0,
+      "explanation": "Ofitsiant buyurtma so‘raganda menyudan taom va ichimlik nomi bilan «... istiyorum, lütfen» deb javob beriladi.",
+      "explanationRu": "На вопрос официанта отвечают, называя блюда и напитки из меню: «... istiyorum, lütfen».",
+      "explanations": [
+        "To‘g‘ri! Sho‘rva, salat va ichimlik xushmuomala tarzda buyurtma qilingan.",
+        "«ders programı, teneffüs, peron» — menyu emas, maktab va vokzal so‘zlari.",
+        "Bu kutubxona e’loni, ofitsiant savoliga javob emas.",
+        "Bu poyezd jadvali haqidagi ma’lumot, restoran buyurtmasi emas."
+      ]
+    },
+    {
+      "id": "q_tr_a1_19_m2",
+      "skillDomain": "reading",
+      "questionType": "word_match",
+      "difficulty": "easy",
+      "text": "E’lon va transport jadvallaridagi muhim so‘zlarni o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте ключевые слова из объявлений и транспортных таблиц с их значениями:",
+      "matchPairs": [
+        { "id": "p1", "left": "Kalkış", "right": "Jo‘nash" },
+        { "id": "p2", "left": "Varış", "right": "Yetib borish" },
+        { "id": "p3", "left": "Ücretsiz", "right": "Bepul" },
+        { "id": "p4", "left": "Giriş", "right": "Kirish" }
+      ],
+      "explanation": "Kalkış = jo‘nash, Varış = yetib borish, Ücretsiz = bepul, Giriş = kirish.",
+      "explanationRu": "Kalkış — отправление, Varış — прибытие, Ücretsiz — бесплатно, Giriş — вход."
+    },
+    {
+      "id": "q_tr_a1_19_m3",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Muzey kirishidagi e’londa shunday yozilgan: «Salı–Pazar: 09.00–17.00 açık · Pazartesi: kapalı · Öğrenci: ücretsiz · Yetişkin: 100 TL». Ushbu e’longa ko‘ra qaysi fikr to‘g‘ri?",
+      "textRu": "На входе в музей написано: «Salı–Pazar: 09.00–17.00 açık · Pazartesi: kapalı · Öğrenci: ücretsiz · Yetişkin: 100 TL». Какое утверждение верно?",
+      "options": [
+        "Muzey dushanba kuni ochiq va hamma uchun 100 TL",
+        "Muzey yakshanba kuni yopiq, dushanba kuni esa bepul",
+        "Muzey seshanbadan yakshanbagacha ochiq, dushanba kuni yopiq va talabalar uchun bepul",
+        "Muzey faqat kechqurun soat 17.00 dan keyin ochiq"
+      ],
+      "correctIndex": 2,
+      "explanation": "E’londa «Salı–Pazar: 09.00–17.00 açık» (seshanba–yakshanba ochiq), «Pazartesi: kapalı» (dushanba yopiq) va «Öğrenci: ücretsiz» (talaba: bepul) deb ko‘rsatilgan.",
+      "explanationRu": "Согласно объявлению: открыто со вторника по воскресенье с 09.00 до 17.00, закрыто в понедельник, для студентов бесплатно.",
+      "explanations": [
+        "Dushanba (Pazartesi) kuni yopiq («kapalı») va talabalar uchun 100 TL emas, bepul.",
+        "Yakshanba (Pazar) kuni ochiq, dushanba kuni yopiq.",
+        "To‘g‘ri! Barcha uchala ma’lumot (kunlar, yopiq kun, talabalar uchun bepullik) aniq o‘qilgan.",
+        "17.00 — yopilish vaqti, ochilish vaqti esa 09.00."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_a1_19_reinf",
+    "skillDomain": "reading",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Son vapur seferi 22.15'te 4. perondan kalkıyor, varış 22.45» e’loniga ko‘ra qaysi tahlil aniq?",
+    "textRu": "Закрепление: какой вывод точно соответствует объявлению «Son vapur seferi 22.15'te 4. perondan kalkıyor, varış 22.45»?",
+    "options": [
+      "So‘nggi parom reysi 4-perrondan 22.15 da jo‘naydi va 30 daqiqada (22.45 da) yetib boradi",
+      "Birinchi parom reysi 4-perrondan 22.45 da jo‘naydi va 22.15 da yetib boradi",
+      "Parom qatnovi bugun yopiq va chipta butunlay bepul",
+      "So‘nggi parom 2-perrondan soat 22.00 da jo‘naydi"
+    ],
+    "correctIndex": 0,
+    "explanation": "«Son vapur seferi» = so‘nggi parom reysi, «kalkıyor» = 22.15 da 4-perrondan jo‘naydi, «varış 22.45» = 30 daqiqadan keyin yetib boradi.",
+    "explanationRu": "Последний рейс парома отправляется в 22.15 с 4-й платформы и прибывает через 30 минут, в 22.45.",
+    "explanations": [
+      "To‘g‘ri! Jo‘nash 22.15, yetib borish 22.45 (30 daqiqa), 4-perron.",
+      "«Son» — birinchi emas so‘nggi; 22.45 esa jo‘nash emas, yetib borish (varış) vaqti.",
+      "E’londa yopiqlik yoki bepullik haqida hech narsa yozilmagan.",
+      "Perron 4 va jo‘nash vaqti 22.15."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "sefer",
+      "turkishMeaningUz": "reys / qatnov (jadvalda); marta",
+      "turkishMeaningRu": "рейс (в расписании); раз",
+      "uzbekLookalike": "safar",
+      "uzbekMeaning": "sayohat / yo‘lga chiqish (TR: yolculuk)",
+      "exampleTr": "Akşamki son vapur seferi saat yirmi iki kırk beşte kalkıyor."
+    },
+    {
+      "turkish": "tatlı",
+      "turkishMeaningUz": "shirinlik / desert (menyudagi alohida bo‘lim)",
+      "turkishMeaningRu": "десерт, сладость (раздел меню)",
+      "uzbekLookalike": "totli",
+      "uzbekMeaning": "mazali / shirin (faqat sifat; TR: lezzetli)",
+      "exampleTr": "Yemekten sonra güzel bir sütlaç tatlısı ve sıcak çay istiyoruz."
+    }
+  ],
+  "coversAuditGaps": [
+    "Functional A1 reading comprehension of short public signs, opening hours, cafe menus, school timetables, and transport departure boards",
+    "Distinguish -li (ücretli) vs -siz (ücretsiz), 24-hour Turkish dot-time notation (09.00, 18.15), and Turkish verb collocation çorba içmek"
+  ],
+  "culturalNoteUz": "Turkiyadagi ko‘pgina «esnaf lokantası» (milliy oshxonalar)da taomlar oynali vitrinada tayyor holda turadi, non («ekmek») va ko‘pincha dastlabki suv esa bepul («ikram / ücretsiz») tortiladi. Ovqatdan keyin bir stakan choy ichish odat tusiga kirgan.",
+  "culturalNoteRu": "Во многих традиционных турецких столовых «esnaf lokantası» готовые блюда выставлены на витрине, а хлеб («ekmek») и часто вода подаются бесплатно («ücretsiz»). После еды принято выпить стаканчик горячего чая.",
+  "reviewStatus": "published"
+}

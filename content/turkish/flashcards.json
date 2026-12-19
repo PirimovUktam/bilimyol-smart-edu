@@ -2728,6 +2728,1990 @@
     }
   },
   {
+    "lessonId": "lesson_tr_a1_15",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_15_1",
+      "front": "Her zaman",
+      "backUz": "Har doim",
+      "backRu": "Всегда",
+      "ipa": "[her za-MAN]",
+      "partOfSpeech": "zarf",
+      "cefrLevel": "A1",
+      "example": "Ben her zaman sabah yedide uyanıyorum.",
+      "exampleUz": "Men har doim ertalab soat yettida uyg‘onaman.",
+      "exampleRu": "Я всегда просыпаюсь в семь утра.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_15_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_daily_routine.png",
+      "alt": "Ertalabki nonushta stoli, budilnik va kunlik reja daftari bilan zamonaviy xona manzarasi.",
+      "altRu": "Уютная утренняя сцена с завтраком на столе, будильником и ежедневником распорядка дня.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_15",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_15_2",
+      "front": "Sık sık",
+      "backUz": "Tez-tez",
+      "backRu": "Часто",
+      "ipa": "[sık sık]",
+      "partOfSpeech": "zarf",
+      "cefrLevel": "A1",
+      "example": "Akşamları ailemle sık sık telefonda konuşuyoruz.",
+      "exampleUz": "Kechqurunlari oilam bilan tez-tez telefonda gaplashamiz.",
+      "exampleRu": "По вечерам мы часто говорим с семьёй по телефону.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_15_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_daily_routine.png",
+      "alt": "Ertalabki nonushta stoli, budilnik va kunlik reja daftari bilan zamonaviy xona manzarasi.",
+      "altRu": "Уютная утренняя сцена с завтраком на столе, будильником и ежедневником распорядка дня.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_15",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_15_3",
+      "front": "Nadiren",
+      "backUz": "Kamdan-kam",
+      "backRu": "Редко",
+      "ipa": "[NA-di-ren]",
+      "partOfSpeech": "zarf",
+      "cefrLevel": "A1",
+      "example": "Hafta içi dışarıda nadiren yemek yiyorum.",
+      "exampleUz": "Ish kunlari ko‘chada kamdan-kam ovqatlanaman.",
+      "exampleRu": "В будни я редко ем вне дома.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_15_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_daily_routine.png",
+      "alt": "Ertalabki nonushta stoli, budilnik va kunlik reja daftari bilan zamonaviy xona manzarasi.",
+      "altRu": "Уютная утренняя сцена с завтраком на столе, будильником и ежедневником распорядка дня.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_15",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_15_4",
+      "front": "Hiç",
+      "backUz": "Hech (qachon) / umuman (inkor fe’l bilan)",
+      "backRu": "Никогда, совсем не (с отрицанием)",
+      "ipa": "[hiç]",
+      "partOfSpeech": "zarf",
+      "cefrLevel": "A1",
+      "example": "Gece geç saatte hiç kahve içmiyorum.",
+      "exampleUz": "Tunda kech payt hech qahva ichmayman.",
+      "exampleRu": "Поздно ночью я совсем не пью кофе.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_15_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_daily_routine.png",
+      "alt": "Ertalabki nonushta stoli, budilnik va kunlik reja daftari bilan zamonaviy xona manzarasi.",
+      "altRu": "Уютная утренняя сцена с завтраком на столе, будильником и ежедневником распорядка дня.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_15",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_15_5",
+      "front": "Önce",
+      "backUz": "Oldin / avval (-dan/-den önce)",
+      "backRu": "До, перед; сначала",
+      "ipa": "[ÖN-ce]",
+      "partOfSpeech": "edat",
+      "cefrLevel": "A1",
+      "example": "Kahvaltıdan önce bir bardak ılık su içiyorum.",
+      "exampleUz": "Nonushtadan oldin bir stakan iliq suv ichaman.",
+      "exampleRu": "Перед завтраком я выпиваю стакан тёплой воды.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_15_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_daily_routine.png",
+      "alt": "Ertalabki nonushta stoli, budilnik va kunlik reja daftari bilan zamonaviy xona manzarasi.",
+      "altRu": "Уютная утренняя сцена с завтраком на столе, будильником и ежедневником распорядка дня.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_15",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_15_6",
+      "front": "Uyanmak",
+      "backUz": "Uyg‘onmoq",
+      "backRu": "Просыпаться",
+      "ipa": "[u-yan-MAK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "A1",
+      "example": "Hafta içi saat altı buçukta alarmla uyanıyorum.",
+      "exampleUz": "Ish kunlari soat olti yarimda budilnik bilan uyg‘onaman.",
+      "exampleRu": "В будни я просыпаюсь в 6:30 по будильнику.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_15_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_daily_routine.png",
+      "alt": "Ertalabki nonushta stoli, budilnik va kunlik reja daftari bilan zamonaviy xona manzarasi.",
+      "altRu": "Уютная утренняя сцена с завтраком на столе, будильником и ежедневником распорядка дня.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_15",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_15_7",
+      "front": "Duş almak",
+      "backUz": "Dush qabul qilmoq",
+      "backRu": "Принимать душ",
+      "ipa": "[duş al-MAK]",
+      "partOfSpeech": "ifade",
+      "cefrLevel": "A1",
+      "example": "Spordan sonra ılık suyla duş alıyorum.",
+      "exampleUz": "Sportdan keyin iliq suvda dush qabul qilaman.",
+      "exampleRu": "После спорта я принимаю тёплый душ.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_15_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_daily_routine.png",
+      "alt": "Ertalabki nonushta stoli, budilnik va kunlik reja daftari bilan zamonaviy xona manzarasi.",
+      "altRu": "Уютная утренняя сцена с завтраком на столе, будильником и ежедневником распорядка дня.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_15",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_15_8",
+      "front": "Hafta içi",
+      "backUz": "Ish kunlari (dushanba–juma)",
+      "backRu": "Будни, рабочие дни",
+      "ipa": "[haf-TA i-Çİ]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "A1",
+      "example": "Hafta içi sabahları üniversitede derslerim var.",
+      "exampleUz": "Ish kunlari ertalablari universitetda darslarim bor.",
+      "exampleRu": "В будние дни по утрам у меня занятия в университете.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_15_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_daily_routine.png",
+      "alt": "Ertalabki nonushta stoli, budilnik va kunlik reja daftari bilan zamonaviy xona manzarasi.",
+      "altRu": "Уютная утренняя сцена с завтраком на столе, будильником и ежедневником распорядка дня.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_16",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_16_1",
+      "front": "Alışveriş",
+      "backUz": "Xarid / bozorlik",
+      "backRu": "Покупки, шопинг",
+      "ipa": "[a-lış-ve-RİŞ]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "A1",
+      "example": "Cumartesi günü kardeşimle mağazada alışveriş yapıyoruz.",
+      "exampleUz": "Shanba kuni ukam bilan do‘konda xarid qilyapmiz.",
+      "exampleRu": "В субботу мы с братом делаем покупки в магазине.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_16_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_bazaar_market.png",
+      "alt": "Kiyim do‘konida sotuvchi va xaridorning sviter rangi, o‘lchami hamda narxi haqidagi suhbati.",
+      "altRu": "Продавец и покупатель в магазине одежды обсуждают цвет, размер и цену свитера.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_16",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_16_2",
+      "front": "Kaç beden?",
+      "backUz": "Nechanchi o‘lcham? (kiyim)",
+      "backRu": "Какой размер (одежды)?",
+      "ipa": "[kaç be-DEN]",
+      "partOfSpeech": "ifade",
+      "cefrLevel": "A1",
+      "example": "Hoş geldiniz efendim, kaç beden giyiyorsunuz?",
+      "exampleUz": "Xush kelibsiz afandim, nechanchi o‘lcham kiyasiz?",
+      "exampleRu": "Добро пожаловать, какой размер вы носите?",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_16_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_bazaar_market.png",
+      "alt": "Kiyim do‘konida sotuvchi va xaridorning sviter rangi, o‘lchami hamda narxi haqidagi suhbati.",
+      "altRu": "Продавец и покупатель в магазине одежды обсуждают цвет, размер и цену свитера.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_16",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_16_3",
+      "front": "Dar",
+      "backUz": "Tor",
+      "backRu": "Узкий, тесный",
+      "ipa": "[dar]",
+      "partOfSpeech": "sıfat",
+      "cefrLevel": "A1",
+      "example": "Bu gri kazak bana biraz dar, büyük bedeni var mı?",
+      "exampleUz": "Bu kulrang sviter menga biroz tor, katta o‘lchami bormi?",
+      "exampleRu": "Этот серый свитер мне немного тесный, есть большой размер?",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_16_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_bazaar_market.png",
+      "alt": "Kiyim do‘konida sotuvchi va xaridorning sviter rangi, o‘lchami hamda narxi haqidagi suhbati.",
+      "altRu": "Продавец и покупатель в магазине одежды обсуждают цвет, размер и цену свитера.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_16",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_16_4",
+      "front": "Bol",
+      "backUz": "Keng (kiyim)",
+      "backRu": "Свободный, просторный (об одежде)",
+      "ipa": "[bol]",
+      "partOfSpeech": "sıfat",
+      "cefrLevel": "A1",
+      "example": "Yazın sıcak havalarda rahat ve bol tişörtler giyiyorum.",
+      "exampleUz": "Yozda issiq havolarda qulay va keng futbolkalar kiyaman.",
+      "exampleRu": "Летом в жаркую погоду я ношу удобные и свободные футболки.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_16_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_bazaar_market.png",
+      "alt": "Kiyim do‘konida sotuvchi va xaridorning sviter rangi, o‘lchami hamda narxi haqidagi suhbati.",
+      "altRu": "Продавец и покупатель в магазине одежды обсуждают цвет, размер и цену свитера.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_16",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_16_5",
+      "front": "Lacivert",
+      "backUz": "To‘q ko‘k",
+      "backRu": "Тёмно-синий",
+      "ipa": "[la-ci-VERT]",
+      "partOfSpeech": "sıfat",
+      "cefrLevel": "A1",
+      "example": "Bu lacivert kazağın fiyatı beş yüz lira.",
+      "exampleUz": "Bu to‘q ko‘k sviterning narxi besh yuz lira.",
+      "exampleRu": "Цена этого тёмно-синего свитера — пятьсот лир.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_16_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_bazaar_market.png",
+      "alt": "Kiyim do‘konida sotuvchi va xaridorning sviter rangi, o‘lchami hamda narxi haqidagi suhbati.",
+      "altRu": "Продавец и покупатель в магазине одежды обсуждают цвет, размер и цену свитера.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_16",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_16_6",
+      "front": "Deneme kabini",
+      "backUz": "Kiyinib ko‘rish xonasi",
+      "backRu": "Примерочная",
+      "ipa": "[de-ne-ME ka-bi-Nİ]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "A1",
+      "example": "Affedersiniz, deneme kabini mağazanın hangi tarafında?",
+      "exampleUz": "Kechirasiz, kiyinib ko‘rish xonasi do‘konning qaysi tomonida?",
+      "exampleRu": "Извините, в какой стороне магазина находится примерочная?",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_16_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_bazaar_market.png",
+      "alt": "Kiyim do‘konida sotuvchi va xaridorning sviter rangi, o‘lchami hamda narxi haqidagi suhbati.",
+      "altRu": "Продавец и покупатель в магазине одежды обсуждают цвет, размер и цену свитера.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_16",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_16_7",
+      "front": "Fiş",
+      "backUz": "Chek (xarid cheki)",
+      "backRu": "Чек",
+      "ipa": "[fiş]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "A1",
+      "example": "Lütfen alışveriş fişinizi saklayın.",
+      "exampleUz": "Iltimos, xarid chekingizni saqlab qo‘ying.",
+      "exampleRu": "Пожалуйста, сохраните ваш чек.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_16_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_bazaar_market.png",
+      "alt": "Kiyim do‘konida sotuvchi va xaridorning sviter rangi, o‘lchami hamda narxi haqidagi suhbati.",
+      "altRu": "Продавец и покупатель в магазине одежды обсуждают цвет, размер и цену свитера.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_16",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_16_8",
+      "front": "Para üstü",
+      "backUz": "Qaytim",
+      "backRu": "Сдача",
+      "ipa": "[pa-RA üs-TÜ]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "A1",
+      "example": "Buyurun, fişiniz ve elli lira para üstünüz burada.",
+      "exampleUz": "Marhamat, chekingiz va ellik lira qaytimingiz mana bu yerda.",
+      "exampleRu": "Пожалуйста, вот ваш чек и пятьдесят лир сдачи.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_16_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_bazaar_market.png",
+      "alt": "Kiyim do‘konida sotuvchi va xaridorning sviter rangi, o‘lchami hamda narxi haqidagi suhbati.",
+      "altRu": "Продавец и покупатель в магазине одежды обсуждают цвет, размер и цену свитера.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_17",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_17_1",
+      "front": "Daire",
+      "backUz": "Kvartira / xonadon",
+      "backRu": "Квартира",
+      "ipa": "[da-i-RE]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "A1",
+      "example": "Üçüncü katta aydınlık ve balkonlu bir daire kiralıyoruz.",
+      "exampleUz": "Uchinchi qavatda yorug‘ va balkonli kvartira ijaraga olyapmiz.",
+      "exampleRu": "Мы снимаем светлую квартиру с балконом на третьем этаже.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_17_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_turkish_home.png",
+      "alt": "Yorug‘ mehmonxona, yumshoq kreslolar, gilam, deraza pardalari va balkonli zamonaviy turk kvartirasi.",
+      "altRu": "Светлая современная турецкая квартира с уютными креслами, ковром, шторами и балконом.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_17",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_17_2",
+      "front": "Kiralık",
+      "backUz": "Ijaraga beriladigan",
+      "backRu": "Сдаваемый в аренду",
+      "ipa": "[ki-ra-LIK]",
+      "partOfSpeech": "sıfat",
+      "cefrLevel": "A1",
+      "example": "Üniversiteye yakın bir kiralık daire arıyorum.",
+      "exampleUz": "Universitetga yaqin ijaraga beriladigan kvartira qidiryapman.",
+      "exampleRu": "Я ищу съёмную квартиру рядом с университетом.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_17_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_turkish_home.png",
+      "alt": "Yorug‘ mehmonxona, yumshoq kreslolar, gilam, deraza pardalari va balkonli zamonaviy turk kvartirasi.",
+      "altRu": "Светлая современная турецкая квартира с уютными креслами, ковром, шторами и балконом.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_17",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_17_3",
+      "front": "Eşyalı",
+      "backUz": "Mebelli / jihozlangan",
+      "backRu": "Меблированный, с мебелью",
+      "ipa": "[eş-ya-LI]",
+      "partOfSpeech": "sıfat",
+      "cefrLevel": "A1",
+      "example": "Bu temiz ve eşyalı dairede yeni bir buzdolabı var.",
+      "exampleUz": "Bu toza va jihozlangan kvartirada yangi muzlatkich bor.",
+      "exampleRu": "В этой чистой меблированной квартире есть новый холодильник.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_17_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_turkish_home.png",
+      "alt": "Yorug‘ mehmonxona, yumshoq kreslolar, gilam, deraza pardalari va balkonli zamonaviy turk kvartirasi.",
+      "altRu": "Светлая современная турецкая квартира с уютными креслами, ковром, шторами и балконом.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_17",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_17_4",
+      "front": "Koltuk",
+      "backUz": "Kreslo / yumshoq o‘rindiq",
+      "backRu": "Кресло, диван",
+      "ipa": "[kol-TUK]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "A1",
+      "example": "Salonda iki yumuşak koltuk ve büyük bir halı var.",
+      "exampleUz": "Mehmonxonada ikkita yumshoq kreslo va katta gilam bor.",
+      "exampleRu": "В гостиной есть два мягких кресла и большой ковёр.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_17_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_turkish_home.png",
+      "alt": "Yorug‘ mehmonxona, yumshoq kreslolar, gilam, deraza pardalari va balkonli zamonaviy turk kvartirasi.",
+      "altRu": "Светлая современная турецкая квартира с уютными креслами, ковром, шторами и балконом.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_17",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_17_5",
+      "front": "Buzdolabı",
+      "backUz": "Muzlatkich",
+      "backRu": "Холодильник",
+      "ipa": "[buz-do-la-BI]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "A1",
+      "example": "Mutfaktaki buzdolabında taze süt ve peynir var.",
+      "exampleUz": "Oshxonadagi muzlatkichda yangi sut va pishloq bor.",
+      "exampleRu": "В холодильнике на кухне есть свежее молоко и сыр.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_17_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_turkish_home.png",
+      "alt": "Yorug‘ mehmonxona, yumshoq kreslolar, gilam, deraza pardalari va balkonli zamonaviy turk kvartirasi.",
+      "altRu": "Светлая современная турецкая квартира с уютными креслами, ковром, шторами и балконом.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_17",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_17_6",
+      "front": "Üstünde",
+      "backUz": "Ustida",
+      "backRu": "На, сверху",
+      "ipa": "[üs-tün-DE]",
+      "partOfSpeech": "edat",
+      "cefrLevel": "A1",
+      "example": "Bilgisayarım ve defterim çalışma masamın üstünde duruyor.",
+      "exampleUz": "Kompyuterim va daftarim ish stolimning ustida turibdi.",
+      "exampleRu": "Мой компьютер и тетрадь лежат на моём письменном столе.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_17_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_turkish_home.png",
+      "alt": "Yorug‘ mehmonxona, yumshoq kreslolar, gilam, deraza pardalari va balkonli zamonaviy turk kvartirasi.",
+      "altRu": "Светлая современная турецкая квартира с уютными креслами, ковром, шторами и балконом.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_17",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_17_7",
+      "front": "Karşısında",
+      "backUz": "Ro‘parasida / qarshisida",
+      "backRu": "Напротив",
+      "ipa": "[kar-şı-sın-DA]",
+      "partOfSpeech": "edat",
+      "cefrLevel": "A1",
+      "example": "Apartmanımızın tam karşısında büyük bir market var.",
+      "exampleUz": "Uyimizning shundoqqina ro‘parasida katta market bor.",
+      "exampleRu": "Прямо напротив нашего дома есть большой супермаркет.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_17_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_turkish_home.png",
+      "alt": "Yorug‘ mehmonxona, yumshoq kreslolar, gilam, deraza pardalari va balkonli zamonaviy turk kvartirasi.",
+      "altRu": "Светлая современная турецкая квартира с уютными креслами, ковром, шторами и балконом.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_17",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_17_8",
+      "front": "Arasında",
+      "backUz": "Orasida / o‘rtasida",
+      "backRu": "Между",
+      "ipa": "[a-ra-sın-DA]",
+      "partOfSpeech": "edat",
+      "cefrLevel": "A1",
+      "example": "Küçük sehpa iki koltuğun arasında duruyor.",
+      "exampleUz": "Kichik jurnal stoli ikki kresloning orasida turibdi.",
+      "exampleRu": "Маленький журнальный столик стоит между двумя креслами.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_17_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_turkish_home.png",
+      "alt": "Yorug‘ mehmonxona, yumshoq kreslolar, gilam, deraza pardalari va balkonli zamonaviy turk kvartirasi.",
+      "altRu": "Светлая современная турецкая квартира с уютными креслами, ковром, шторами и балконом.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_18",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_18_1",
+      "front": "Neyle",
+      "backUz": "Nima bilan / nimada",
+      "backRu": "Чем, на чём",
+      "ipa": "[NEY-le]",
+      "partOfSpeech": "zamir",
+      "cefrLevel": "A1",
+      "example": "Sen her sabah üniversiteye neyle gidiyorsun?",
+      "exampleUz": "Sen har tong universitetga nimada borasan?",
+      "exampleRu": "На чём ты каждое утро ездишь в университет?",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_18_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_city_metro.png",
+      "alt": "Istanbul metrosi va shahar transporti bekatida yo‘lovchilar hamda telefon orqali bog‘lanayotgan do‘stlar.",
+      "altRu": "Станция стамбульского метро и городского транспорта с пассажирами и друзьями, общающимися по телефону.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_18",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_18_2",
+      "front": "Kiminle",
+      "backUz": "Kim bilan",
+      "backRu": "С кем",
+      "ipa": "[ki-MİN-le]",
+      "partOfSpeech": "zamir",
+      "cefrLevel": "A1",
+      "example": "Bugün havalimanına kiminle gidiyorsun?",
+      "exampleUz": "Bugun aeroportga kim bilan ketyapsan?",
+      "exampleRu": "С кем ты сегодня едешь в аэропорт?",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_18_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_city_metro.png",
+      "alt": "Istanbul metrosi va shahar transporti bekatida yo‘lovchilar hamda telefon orqali bog‘lanayotgan do‘stlar.",
+      "altRu": "Станция стамбульского метро и городского транспорта с пассажирами и друзьями, общающимися по телефону.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_18",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_18_3",
+      "front": "Dolmuş",
+      "backUz": "Yo‘nalishli taksi (dolmush)",
+      "backRu": "Маршрутное такси (долмуш)",
+      "ipa": "[dol-MUŞ]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "A1",
+      "example": "Biz sarı dolmuşla şehir merkezine gidiyoruz.",
+      "exampleUz": "Biz sariq dolmushda shahar markaziga boryapmiz.",
+      "exampleRu": "Мы едем в центр города на жёлтом долмуше.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_18_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_city_metro.png",
+      "alt": "Istanbul metrosi va shahar transporti bekatida yo‘lovchilar hamda telefon orqali bog‘lanayotgan do‘stlar.",
+      "altRu": "Станция стамбульского метро и городского транспорта с пассажирами и друзьями, общающимися по телефону.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_18",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_18_4",
+      "front": "İskele",
+      "backUz": "Pristan / kema bekati",
+      "backRu": "Пристань, причал",
+      "ipa": "[is-ke-LE]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "A1",
+      "example": "Beşiktaş İskelesi'nden büyük gemiyle karşıya geçiyoruz.",
+      "exampleUz": "Beshiktosh pristanidan katta kemada narigi sohilga o‘tyapmiz.",
+      "exampleRu": "От пристани Бешикташ мы переправляемся на большом корабле на другой берег.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_18_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_city_metro.png",
+      "alt": "Istanbul metrosi va shahar transporti bekatida yo‘lovchilar hamda telefon orqali bog‘lanayotgan do‘stlar.",
+      "altRu": "Станция стамбульского метро и городского транспорта с пассажирами и друзьями, общающимися по телефону.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_18",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_18_5",
+      "front": "Yaya",
+      "backUz": "Piyoda",
+      "backRu": "Пешком",
+      "ipa": "[ya-YA]",
+      "partOfSpeech": "zarf",
+      "cefrLevel": "A1",
+      "example": "Evim kursa çok yakın, bu yüzden yaya gidiyorum.",
+      "exampleUz": "Uyim kursga juda yaqin, shu sababli piyoda boraman.",
+      "exampleRu": "Мой дом очень близко к курсам, поэтому я хожу пешком.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_18_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_city_metro.png",
+      "alt": "Istanbul metrosi va shahar transporti bekatida yo‘lovchilar hamda telefon orqali bog‘lanayotgan do‘stlar.",
+      "altRu": "Станция стамбульского метро и городского транспорта с пассажирами и друзьями, общающимися по телефону.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_18",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_18_6",
+      "front": "Görüntülü arama",
+      "backUz": "Videoqo‘ng‘iroq",
+      "backRu": "Видеозвонок",
+      "ipa": "[gö-rün-tü-LÜ a-ra-MA]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "A1",
+      "example": "Her akşam ailemle internetle görüntülü arama yapıyoruz.",
+      "exampleUz": "Har oqshom oilam bilan internet orqali videoqo‘ng‘iroq qilamiz.",
+      "exampleRu": "Каждый вечер мы созваниваемся с семьёй по видеосвязи через интернет.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_18_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_city_metro.png",
+      "alt": "Istanbul metrosi va shahar transporti bekatida yo‘lovchilar hamda telefon orqali bog‘lanayotgan do‘stlar.",
+      "altRu": "Станция стамбульского метро и городского транспорта с пассажирами и друзьями, общающимися по телефону.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_18",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_18_7",
+      "front": "Sesli mesaj",
+      "backUz": "Ovozli xabar",
+      "backRu": "Голосовое сообщение",
+      "ipa": "[ses-Lİ me-SAJ]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "A1",
+      "example": "Yoğun günlerde arkadaşıma cep telefonuyla sesli mesaj gönderiyorum.",
+      "exampleUz": "Band kunlarda do‘stimga uyali telefondan ovozli xabar yuboraman.",
+      "exampleRu": "В загруженные дни я отправляю другу голосовое сообщение с мобильного.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_18_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_city_metro.png",
+      "alt": "Istanbul metrosi va shahar transporti bekatida yo‘lovchilar hamda telefon orqali bog‘lanayotgan do‘stlar.",
+      "altRu": "Станция стамбульского метро и городского транспорта с пассажирами и друзьями, общающимися по телефону.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_18",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_18_8",
+      "front": "Anahtar",
+      "backUz": "Kalit",
+      "backRu": "Ключ",
+      "ipa": "[a-nah-TAR]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "A1",
+      "example": "Kapıyı kendi anahtarımla sessizce açıyorum.",
+      "exampleUz": "Eshikni o‘z kalitim bilan sekin ochyapman.",
+      "exampleRu": "Я тихо открываю дверь своим ключом.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_18_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_city_metro.png",
+      "alt": "Istanbul metrosi va shahar transporti bekatida yo‘lovchilar hamda telefon orqali bog‘lanayotgan do‘stlar.",
+      "altRu": "Станция стамбульского метро и городского транспорта с пассажирами и друзьями, общающимися по телефону.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_19",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_19_1",
+      "front": "Duyuru",
+      "backUz": "Bildirishnoma / rasmiy e’lon",
+      "backRu": "Уведомление, объявление",
+      "ipa": "[du-yu-RU]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "A1",
+      "example": "Panoda yeni sınav saatleri için önemli bir duyuru var.",
+      "exampleUz": "Taxtada yangi imtihon vaqtlari haqida muhim bildirishnoma bor.",
+      "exampleRu": "На доске есть важное объявление о новом времени экзамена.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_19_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cafe_restaurant.png",
+      "alt": "Shinam turk kafesida menyu va kunlik jadvalni ko‘zdan kechirayotgan talabalar hamda ofitsiant.",
+      "altRu": "Студенты и официант в уютном турецком кафе за просмотром меню и расписания на день.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_19",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_19_2",
+      "front": "Ücretsiz",
+      "backUz": "Bepul / tekin",
+      "backRu": "Бесплатный",
+      "ipa": "[üc-ret-SİZ]",
+      "partOfSpeech": "sıfat",
+      "cefrLevel": "A1",
+      "example": "Bu müzeye giriş öğrenciler için tamamen ücretsiz.",
+      "exampleUz": "Bu muzeyga kirish talabalar uchun mutlaqo bepul.",
+      "exampleRu": "Вход в этот музей для студентов полностью бесплатный.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_19_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cafe_restaurant.png",
+      "alt": "Shinam turk kafesida menyu va kunlik jadvalni ko‘zdan kechirayotgan talabalar hamda ofitsiant.",
+      "altRu": "Студенты и официант в уютном турецком кафе за просмотром меню и расписания на день.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_19",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_19_3",
+      "front": "Ücretli",
+      "backUz": "Pullik",
+      "backRu": "Платный",
+      "ipa": "[üc-ret-Lİ]",
+      "partOfSpeech": "sıfat",
+      "cefrLevel": "A1",
+      "example": "Otopark hafta sonları saat dokuzdan sonra ücretli.",
+      "exampleUz": "Avtoturargoh dam olish kunlari soat to‘qqizdan keyin pullik.",
+      "exampleRu": "По выходным парковка после девяти часов платная.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_19_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cafe_restaurant.png",
+      "alt": "Shinam turk kafesida menyu va kunlik jadvalni ko‘zdan kechirayotgan talabalar hamda ofitsiant.",
+      "altRu": "Студенты и официант в уютном турецком кафе за просмотром меню и расписания на день.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_19",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_19_4",
+      "front": "Ana yemek",
+      "backUz": "Asosiy taom",
+      "backRu": "Основное блюдо",
+      "ipa": "[a-NA ye-MEK]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "A1",
+      "example": "Menüde ana yemek ve taze salata çok lezzetli.",
+      "exampleUz": "Menyuda asosiy taom va yangi salat juda mazali.",
+      "exampleRu": "В меню основное блюдо и свежий салат очень вкусные.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_19_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cafe_restaurant.png",
+      "alt": "Shinam turk kafesida menyu va kunlik jadvalni ko‘zdan kechirayotgan talabalar hamda ofitsiant.",
+      "altRu": "Студенты и официант в уютном турецком кафе за просмотром меню и расписания на день.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_19",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_19_5",
+      "front": "Sipariş",
+      "backUz": "Buyurtma",
+      "backRu": "Заказ",
+      "ipa": "[si-pa-RİŞ]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "A1",
+      "example": "Garson masamıza geliyor, şimdi sipariş veriyoruz.",
+      "exampleUz": "Ofitsiant stolimizga kelyapti, hozir buyurtma beryapmiz.",
+      "exampleRu": "Официант подходит к нашему столику, сейчас мы делаем заказ.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_19_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cafe_restaurant.png",
+      "alt": "Shinam turk kafesida menyu va kunlik jadvalni ko‘zdan kechirayotgan talabalar hamda ofitsiant.",
+      "altRu": "Студенты и официант в уютном турецком кафе за просмотром меню и расписания на день.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_19",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_19_6",
+      "front": "Teneffüs",
+      "backUz": "Tanaffus",
+      "backRu": "Перемена, перерыв",
+      "ipa": "[te-nef-FÜS]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "A1",
+      "example": "Her dersten sonra on beş dakika teneffüs var.",
+      "exampleUz": "Har bir darsdan keyin o‘n besh daqiqa tanaffus bor.",
+      "exampleRu": "После каждого урока есть пятнадцатиминутная перемена.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_19_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cafe_restaurant.png",
+      "alt": "Shinam turk kafesida menyu va kunlik jadvalni ko‘zdan kechirayotgan talabalar hamda ofitsiant.",
+      "altRu": "Студенты и официант в уютном турецком кафе за просмотром меню и расписания на день.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_19",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_19_7",
+      "front": "Kalkış",
+      "backUz": "Jo‘nash / ketish",
+      "backRu": "Отправление",
+      "ipa": "[kal-KIŞ]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "A1",
+      "example": "İzmir otobüsünün kalkış saati on dört otuz.",
+      "exampleUz": "Izmir avtobusining jo‘nash vaqti o‘n to‘rt o‘ttiz.",
+      "exampleRu": "Время отправления автобуса в Измир — четырнадцать тридцать.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_19_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cafe_restaurant.png",
+      "alt": "Shinam turk kafesida menyu va kunlik jadvalni ko‘zdan kechirayotgan talabalar hamda ofitsiant.",
+      "altRu": "Студенты и официант в уютном турецком кафе за просмотром меню и расписания на день.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_19",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_19_8",
+      "front": "Varış",
+      "backUz": "Yetib borish / kelish",
+      "backRu": "Прибытие",
+      "ipa": "[va-RIŞ]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "A1",
+      "example": "Hızlı trenin Ankara'ya varış saati yirmi iki otuz.",
+      "exampleUz": "Tezyurar poyezdning Anqaraga yetib borish vaqti yigirma ikki o‘ttiz.",
+      "exampleRu": "Время прибытия скоростного поезда в Анкару — двадцать два тридцать.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_19_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cafe_restaurant.png",
+      "alt": "Shinam turk kafesida menyu va kunlik jadvalni ko‘zdan kechirayotgan talabalar hamda ofitsiant.",
+      "altRu": "Студенты и официант в уютном турецком кафе за просмотром меню и расписания на день.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_20",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_20_1",
+      "front": "Davetiye",
+      "backUz": "Taklifnoma",
+      "backRu": "Приглашение",
+      "ipa": "[da-ve-ti-YE]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "A1",
+      "example": "Arkadaşlarımıza kısa bir doğum günü davetiyesi yazıyorum.",
+      "exampleUz": "Do‘stlarimizga qisqa tug‘ilgan kun taklifnomasi yozyapman.",
+      "exampleRu": "Я пишу друзьям короткое приглашение на день рождения.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_20_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Bayram bezaklari, gullar, sharlar va tug‘ilgan kun dasturxoni atrofida bir-birini tabriklayotgan do‘stlar va oila a’zolari.",
+      "altRu": "Друзья и члены семьи, поздравляющие друг друга среди праздничных украшений, цветов, шаров и угощений.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_20",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_20_2",
+      "front": "Pasta",
+      "backUz": "Tort (makaron emas!)",
+      "backRu": "Торт (не макароны!)",
+      "ipa": "[PAS-ta]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "A1",
+      "example": "Doğum günü için çikolatalı büyük bir pasta alıyoruz.",
+      "exampleUz": "Tug‘ilgan kun uchun shokoladli katta tort olyapmiz.",
+      "exampleRu": "На день рождения мы покупаем большой шоколадный торт.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_20_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Bayram bezaklari, gullar, sharlar va tug‘ilgan kun dasturxoni atrofida bir-birini tabriklayotgan do‘stlar va oila a’zolari.",
+      "altRu": "Друзья и члены семьи, поздравляющие друг друга среди праздничных украшений, цветов, шаров и угощений.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_20",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_20_3",
+      "front": "Hediye",
+      "backUz": "Sovg‘a",
+      "backRu": "Подарок",
+      "ipa": "[he-di-YE]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "A1",
+      "example": "Zeynep için güzel bir hediye paketi hazırlıyorum.",
+      "exampleUz": "Zaynab uchun chiroyli sovg‘a qutisi tayyorlayapman.",
+      "exampleRu": "Я готовлю для Зейнеп красивый подарок.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_20_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Bayram bezaklari, gullar, sharlar va tug‘ilgan kun dasturxoni atrofida bir-birini tabriklayotgan do‘stlar va oila a’zolari.",
+      "altRu": "Друзья и члены семьи, поздравляющие друг друга среди праздничных украшений, цветов, шаров и угощений.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_20",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_20_4",
+      "front": "Kutlamak",
+      "backUz": "Nishonlamoq / tabriklamoq",
+      "backRu": "Праздновать, поздравлять",
+      "ipa": "[kut-la-MAK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "A1",
+      "example": "Bu akşam ailece ablamın doğum gününü kutluyoruz.",
+      "exampleUz": "Bugun kechqurun oila davrasida opamning tug‘ilgan kunini nishonlayapmiz.",
+      "exampleRu": "Сегодня вечером мы всей семьёй празднуем день рождения сестры.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_20_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Bayram bezaklari, gullar, sharlar va tug‘ilgan kun dasturxoni atrofida bir-birini tabriklayotgan do‘stlar va oila a’zolari.",
+      "altRu": "Друзья и члены семьи, поздравляющие друг друга среди праздничных украшений, цветов, шаров и угощений.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_20",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_20_5",
+      "front": "Dilemek",
+      "backUz": "Tilamoq (diliyorum)",
+      "backRu": "Желать (diliyorum)",
+      "ipa": "[di-le-MEK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "A1",
+      "example": "Yeni yaşında sana sağlık, mutluluk ve başarı diliyorum.",
+      "exampleUz": "Yangi yoshingda senga sog‘liq, baxt va muvaffaqiyat tilayman.",
+      "exampleRu": "В твой новый год жизни желаю тебе здоровья, счастья и успехов.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_20_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Bayram bezaklari, gullar, sharlar va tug‘ilgan kun dasturxoni atrofida bir-birini tabriklayotgan do‘stlar va oila a’zolari.",
+      "altRu": "Друзья и члены семьи, поздравляющие друг друга среди праздничных украшений, цветов, шаров и угощений.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_20",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_20_6",
+      "front": "Huzur",
+      "backUz": "Tinchlik / osoyishtalik",
+      "backRu": "Покой, мир, умиротворение",
+      "ipa": "[hu-ZUR]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "A1",
+      "example": "Bayramda bütün ailenize sağlık ve huzur diliyorum.",
+      "exampleUz": "Bayramda butun oilangizga sog‘liq va osoyishtalik tilayman.",
+      "exampleRu": "В праздник желаю всей вашей семье здоровья и покоя.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_20_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Bayram bezaklari, gullar, sharlar va tug‘ilgan kun dasturxoni atrofida bir-birini tabriklayotgan do‘stlar va oila a’zolari.",
+      "altRu": "Друзья и члены семьи, поздравляющие друг друга среди праздничных украшений, цветов, шаров и угощений.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_20",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_20_7",
+      "front": "Nice yıllara",
+      "backUz": "Ko‘p yillar yashang / umringiz uzoq bo‘lsin",
+      "backRu": "Долгих лет жизни",
+      "ipa": "[ni-CE yıl-la-RA]",
+      "partOfSpeech": "ifade",
+      "cefrLevel": "A1",
+      "example": "Doğum günün kutlu olsun, sağlıklı ve mutlu nice yıllara!",
+      "exampleUz": "Tug‘ilgan kuning muborak bo‘lsin, sog‘lom va baxtli uzoq umr ko‘r!",
+      "exampleRu": "С днём рождения, долгих здоровых и счастливых лет!",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_20_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Bayram bezaklari, gullar, sharlar va tug‘ilgan kun dasturxoni atrofida bir-birini tabriklayotgan do‘stlar va oila a’zolari.",
+      "altRu": "Друзья и члены семьи, поздравляющие друг друга среди праздничных украшений, цветов, шаров и угощений.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_20",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_20_8",
+      "front": "İyi bayramlar",
+      "backUz": "Bayramingiz muborak!",
+      "backRu": "С праздником!",
+      "ipa": "[i-Yİ bay-ram-LAR]",
+      "partOfSpeech": "ifade",
+      "cefrLevel": "A1",
+      "example": "Sevgili komşularımız, hepinize neşeli ve mutlu iyi bayramlar!",
+      "exampleUz": "Aziz qo‘shnilarimiz, barchangizga quvonchli va baxtli bayram muborak!",
+      "exampleRu": "Дорогие соседи, всем вам радостного и счастливого праздника!",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_20_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Bayram bezaklari, gullar, sharlar va tug‘ilgan kun dasturxoni atrofida bir-birini tabriklayotgan do‘stlar va oila a’zolari.",
+      "altRu": "Друзья и члены семьи, поздравляющие друг друга среди праздничных украшений, цветов, шаров и угощений.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_21",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_21_1",
+      "front": "Boş zaman",
+      "backUz": "Bo‘sh vaqt",
+      "backRu": "Свободное время",
+      "ipa": "[boş za-MAN]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "A1",
+      "example": "Boş zamanlarımda kitap okumayı ve müzik dinlemeyi seviyorum.",
+      "exampleUz": "Bo‘sh vaqtlarimda kitob o‘qishni va musiqa tinglashni yaxshi ko‘raman.",
+      "exampleRu": "В свободное время я люблю читать книги и слушать музыку.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_21_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_nature_ecology.png",
+      "alt": "Yashil tabiat qo‘ynida sayr qilayotgan, velosiped va sport bilan shug‘ullanayotgan do‘stlar.",
+      "altRu": "Друзья на прогулке на природе, занимающиеся спортом и активным отдыхом.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_21",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_21_2",
+      "front": "İstemek",
+      "backUz": "Xohlamoq / istamoq (-mak/-mek ile)",
+      "backRu": "Хотеть (с инфинитивом -mak/-mek)",
+      "ipa": "[is-te-MEK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "A1",
+      "example": "Bu hafta sonu arkadaşlarımla sinemaya gitmek istiyorum.",
+      "exampleUz": "Bu dam olish kunlari do‘stlarim bilan kinoteatrga bormoqchiman.",
+      "exampleRu": "На этих выходных я хочу пойти с друзьями в кино.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_21_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_nature_ecology.png",
+      "alt": "Yashil tabiat qo‘ynida sayr qilayotgan, velosiped va sport bilan shug‘ullanayotgan do‘stlar.",
+      "altRu": "Друзья на прогулке на природе, занимающиеся спортом и активным отдыхом.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_21",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_21_3",
+      "front": "Hoşlanmak",
+      "backUz": "Yoqtirmoq (-maktan/-mekten ile)",
+      "backRu": "Нравиться, получать удовольствие (-maktan/-mekten)",
+      "ipa": "[hoş-lan-MAK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "A1",
+      "example": "Sabahları ormanda yürüyüş yapmaktan çok hoşlanıyorum.",
+      "exampleUz": "Ertalablari o‘rmonda sayr qilishni juda yoqtiraman.",
+      "exampleRu": "По утрам мне очень нравится гулять по лесу.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_21_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_nature_ecology.png",
+      "alt": "Yashil tabiat qo‘ynida sayr qilayotgan, velosiped va sport bilan shug‘ullanayotgan do‘stlar.",
+      "altRu": "Друзья на прогулке на природе, занимающиеся спортом и активным отдыхом.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_21",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_21_4",
+      "front": "Nefret etmek",
+      "backUz": "Yomon ko‘rmoq / nafratlanmoq (-maktan/-mekten ile)",
+      "backRu": "Ненавидеть (-maktan/-mekten)",
+      "ipa": "[nef-RET et-MEK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "A1",
+      "example": "Uzun kuyrukta beklemekten gerçekten nefret ediyorum.",
+      "exampleUz": "Uzun navbatda kutishni rostdan ham yomon ko‘raman.",
+      "exampleRu": "Я действительно ненавижу ждать в длинной очереди.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_21_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_nature_ecology.png",
+      "alt": "Yashil tabiat qo‘ynida sayr qilayotgan, velosiped va sport bilan shug‘ullanayotgan do‘stlar.",
+      "altRu": "Друзья на прогулке на природе, занимающиеся спортом и активным отдыхом.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_21",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_21_5",
+      "front": "Koşmak",
+      "backUz": "Yugurmoq («qo‘shmoq» emas!)",
+      "backRu": "Бегать (не путать с узб. qo‘shmoq)",
+      "ipa": "[koş-MAK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "A1",
+      "example": "Her sabah parkta yarım saat koşuyorum.",
+      "exampleUz": "Har tong parkda yarim soat yuguraman.",
+      "exampleRu": "Каждое утро я полчаса бегаю в парке.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_21_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_nature_ecology.png",
+      "alt": "Yashil tabiat qo‘ynida sayr qilayotgan, velosiped va sport bilan shug‘ullanayotgan do‘stlar.",
+      "altRu": "Друзья на прогулке на природе, занимающиеся спортом и активным отдыхом.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_21",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_21_6",
+      "front": "Yüzmek",
+      "backUz": "Suzmoq",
+      "backRu": "Плавать",
+      "ipa": "[yüz-MEK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "A1",
+      "example": "Yaz tatilinde her sabah serin denizde yüzüyorum.",
+      "exampleUz": "Yozgi ta’tilda har tong salqin dengizda suzaman.",
+      "exampleRu": "Во время летних каникул каждое утро я плаваю в прохладном море.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_21_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_nature_ecology.png",
+      "alt": "Yashil tabiat qo‘ynida sayr qilayotgan, velosiped va sport bilan shug‘ullanayotgan do‘stlar.",
+      "altRu": "Друзья на прогулке на природе, занимающиеся спортом и активным отдыхом.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_21",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_21_7",
+      "front": "Gitar çalmak",
+      "backUz": "Gitara chalmoq",
+      "backRu": "Играть на гитаре",
+      "ipa": "[gi-TAR çal-MAK]",
+      "partOfSpeech": "ifade",
+      "cefrLevel": "A1",
+      "example": "Bu dönem bir kursa gidiyorum çünkü gitar çalmak istiyorum.",
+      "exampleUz": "Bu semestrda kursga boryapman, chunki gitara chalishni xohlayman.",
+      "exampleRu": "В этом семестре я хожу на курсы, потому что хочу играть на гитаре.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_21_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_nature_ecology.png",
+      "alt": "Yashil tabiat qo‘ynida sayr qilayotgan, velosiped va sport bilan shug‘ullanayotgan do‘stlar.",
+      "altRu": "Друзья на прогулке на природе, занимающиеся спортом и активным отдыхом.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_21",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_21_8",
+      "front": "Kamp yapmak",
+      "backUz": "Chodir tikib dam olmoq (kemping)",
+      "backRu": "Ходить в поход с палаткой",
+      "ipa": "[kamp yap-MAK]",
+      "partOfSpeech": "ifade",
+      "cefrLevel": "A1",
+      "example": "Pazar günü göl kenarında arkadaşlarımızla kamp yapmak istiyoruz.",
+      "exampleUz": "Yakshanba kuni ko‘l bo‘yida do‘stlarimiz bilan chodir tikib dam olmoqchimiz.",
+      "exampleRu": "В воскресенье мы хотим пойти в поход с палаткой у озера с друзьями.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_21_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_nature_ecology.png",
+      "alt": "Yashil tabiat qo‘ynida sayr qilayotgan, velosiped va sport bilan shug‘ullanayotgan do‘stlar.",
+      "altRu": "Друзья на прогулке на природе, занимающиеся спортом и активным отдыхом.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_22",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_22_1",
+      "front": "Rezervasyon",
+      "backUz": "Bron / oldindan band qilish",
+      "backRu": "Бронь, бронирование",
+      "ipa": "[re-zer-vas-YON]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "A1",
+      "example": "Merhaba, benim adıma iki gecelik bir rezervasyon var.",
+      "exampleUz": "Salom, mening nomimga ikki kechalik bron bor.",
+      "exampleRu": "Здравствуйте, на моё имя есть бронь на две ночи.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_22_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cappadocia_travel.png",
+      "alt": "Kapadokiyadagi shinam mehmonxona qabulxonasi va sayohatchilarning ro‘yxatdan o‘tish jarayoni.",
+      "altRu": "Уютный ресепшен отеля в Каппадокии и регистрация путешественников.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_22",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_22_2",
+      "front": "Tek kişilik",
+      "backUz": "Bir kishilik",
+      "backRu": "Одноместный",
+      "ipa": "[tek ki-şi-LİK]",
+      "partOfSpeech": "sıfat",
+      "cefrLevel": "A1",
+      "example": "Üçüncü katta sessiz ve tek kişilik bir oda istiyorum.",
+      "exampleUz": "Uchinchi qavatda sokin va bir kishilik xona xohlayman.",
+      "exampleRu": "Я хочу тихий одноместный номер на третьем этаже.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_22_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cappadocia_travel.png",
+      "alt": "Kapadokiyadagi shinam mehmonxona qabulxonasi va sayohatchilarning ro‘yxatdan o‘tish jarayoni.",
+      "altRu": "Уютный ресепшен отеля в Каппадокии и регистрация путешественников.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_22",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_22_3",
+      "front": "Oda kartı",
+      "backUz": "Xona kartasi (elektron kalit)",
+      "backRu": "Ключ-карта от номера",
+      "ipa": "[o-DA kar-TI]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "A1",
+      "example": "Affedersiniz, oda kartım çalışmıyor, lütfen yeni bir kart verin.",
+      "exampleUz": "Kechirasiz, xona kartam ishlamayapti, iltimos yangi karta bering.",
+      "exampleRu": "Извините, моя ключ-карта не работает, пожалуйста, дайте новую.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_22_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cappadocia_travel.png",
+      "alt": "Kapadokiyadagi shinam mehmonxona qabulxonasi va sayohatchilarning ro‘yxatdan o‘tish jarayoni.",
+      "altRu": "Уютный ресепшен отеля в Каппадокии и регистрация путешественников.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_22",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_22_4",
+      "front": "Havlu",
+      "backUz": "Sochiq",
+      "backRu": "Полотенце",
+      "ipa": "[hav-LU]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "A1",
+      "example": "Banyoda temiz havlu yok, lütfen iki havlu gönderin.",
+      "exampleUz": "Hammomda toza sochiq yo‘q, iltimos ikkita sochiq yuboring.",
+      "exampleRu": "В ванной нет чистого полотенца, пожалуйста, пришлите два полотенца.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_22_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cappadocia_travel.png",
+      "alt": "Kapadokiyadagi shinam mehmonxona qabulxonasi va sayohatchilarning ro‘yxatdan o‘tish jarayoni.",
+      "altRu": "Уютный ресепшен отеля в Каппадокии и регистрация путешественников.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_22",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_22_5",
+      "front": "Medeni durum",
+      "backUz": "Oilaviy ahvol (evli / bekâr)",
+      "backRu": "Семейное положение (evli / bekâr)",
+      "ipa": "[me-de-Nİ du-RUM]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "A1",
+      "example": "Lütfen kayıt formuna medeni durumunuzu ve doğum tarihinizi yazın.",
+      "exampleUz": "Iltimos, ro‘yxat anketasiga oilaviy ahvolingiz va tug‘ilgan sanangizni yozing.",
+      "exampleRu": "Пожалуйста, напишите в регистрационной анкете ваше семейное положение и дату рождения.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_22_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cappadocia_travel.png",
+      "alt": "Kapadokiyadagi shinam mehmonxona qabulxonasi va sayohatchilarning ro‘yxatdan o‘tish jarayoni.",
+      "altRu": "Уютный ресепшен отеля в Каппадокии и регистрация путешественников.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_22",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_22_6",
+      "front": "Meslek",
+      "backUz": "Kasb («maslak» emas!)",
+      "backRu": "Профессия (не путать с узб. maslak)",
+      "ipa": "[mes-LEK]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "A1",
+      "example": "Benim mesleğim mimar, eşimin mesleği ise doktor.",
+      "exampleUz": "Mening kasbim me’mor, turmush o‘rtog‘imning kasbi esa shifokor.",
+      "exampleRu": "Моя профессия — архитектор, а профессия моего супруга — врач.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_22_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cappadocia_travel.png",
+      "alt": "Kapadokiyadagi shinam mehmonxona qabulxonasi va sayohatchilarning ro‘yxatdan o‘tish jarayoni.",
+      "altRu": "Уютный ресепшен отеля в Каппадокии и регистрация путешественников.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_22",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_22_7",
+      "front": "Bozuk",
+      "backUz": "Buzuq / ishlamaydigan",
+      "backRu": "Сломанный, неисправный",
+      "ipa": "[bo-ZUK]",
+      "partOfSpeech": "sıfat",
+      "cefrLevel": "A1",
+      "example": "Odamda klima bozuk ve hava içeride çok sıcak.",
+      "exampleUz": "Xonamda konditsioner buzuq va ichkarida havo juda issiq.",
+      "exampleRu": "В моём номере сломан кондиционер и внутри очень жарко.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_22_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cappadocia_travel.png",
+      "alt": "Kapadokiyadagi shinam mehmonxona qabulxonasi va sayohatchilarning ro‘yxatdan o‘tish jarayoni.",
+      "altRu": "Уютный ресепшен отеля в Каппадокии и регистрация путешественников.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_22",
+    "moduleId": "tr_a1_c",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_22_8",
+      "front": "Değiştirmek",
+      "backUz": "Almashtirmoq",
+      "backRu": "Менять, поменять",
+      "ipa": "[de-yiş-tir-MEK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "A1",
+      "example": "Sokaktan çok gürültü geliyor, bu yüzden odamızı değiştirmek istiyoruz.",
+      "exampleUz": "Ko‘chadan juda ko‘p shovqin kelyapti, shuning uchun xonamizni almashtirmoqchimiz.",
+      "exampleRu": "С улицы доносится сильный шум, поэтому мы хотим поменять наш номер.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_22_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cappadocia_travel.png",
+      "alt": "Kapadokiyadagi shinam mehmonxona qabulxonasi va sayohatchilarning ro‘yxatdan o‘tish jarayoni.",
+      "altRu": "Уютный ресепшен отеля в Каппадокии и регистрация путешественников.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
     "lessonId": "lesson_tr_a2_01",
     "moduleId": "tr_a2",
     "cefrLevel": "A2",

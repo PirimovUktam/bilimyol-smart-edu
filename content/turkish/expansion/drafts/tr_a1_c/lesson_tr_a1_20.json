@@ -1,0 +1,928 @@
+{
+  "id": "lesson_tr_a1_20",
+  "skillId": "skill_tr_writing",
+  "skillDomain": "writing",
+  "cefrLevel": "A1",
+  "estimatedMinutes": 20,
+  "episodeTitle": "20-qism · Bayram, taklifnoma va tabrik xabarlari",
+  "title": "Bayram, tug‘ilgan kun, taklifnoma va tabrik xabarlarini yozish",
+  "titleRu": "Праздники, день рождения, написание приглашений и поздравительных сообщений",
+  "summary": "Bayram va tug‘ilgan kun leksikasi (bayram, yeni yıl, düğün, parti, davetiye, hediye, pasta, mum, balon, çiçek), taklifnoma va tabrik qoliplari (iyi ki doğdun, nice yıllara, iyi bayramlar, mutlu yıllar, tebrikler) hamda «kutlamak / tebrik etmek / dilemek» fe’llari.",
+  "summaryRu": "Лексика праздников и дня рождения (bayram, yeni yıl, düğün, parti, davetiye, hediye, pasta, mum, balon, çiçek), формулы приглашений и поздравлений (iyi ki doğdun, nice yıllara, iyi bayramlar, mutlu yıllar, tebrikler) и глаголы «kutlamak / tebrik etmek / dilemek».",
+  "canDoUz": "Turk tilida tug‘ilgan kun, to‘y yoki bayram uchun qisqa va samimiy taklifnoma (sana, soat, joy) hamda «sağlık, mutluluk, huzur, başarı» tilaklari bilan tabrik xabarini mustaqil yoza olaman.",
+  "canDoRu": "Могу самостоятельно написать короткое тёплое приглашение на день рождения, свадьбу или праздник (дата, время, место), а также поздравительное сообщение с пожеланиями здоровья, счастья, покоя и успеха.",
+  "sceneVisualId": "scene_cultural_festival",
+  "sceneVisualAltUz": "Bayram bezaklari, gullar, sharlar va tug‘ilgan kun dasturxoni atrofida bir-birini tabriklayotgan do‘stlar va oila a’zolari.",
+  "sceneVisualAltRu": "Друзья и члены семьи, поздравляющие друг друга среди праздничных украшений, цветов, шаров и угощений.",
+  "hookUz": "Tasavvur qiling: yaqin turk do‘stingizning tug‘ilgan kuni yaqinlashmoqda, hafta oxirida esa bayram! Qanday qilib «Tug‘ilgan kuning bilan!» deb yozish, do‘stlarni syurpriz bazmga taklif qilish va «pasta» so‘zida kulgili xatoga yo‘l qo‘ymaslikni o‘rganamiz!",
+  "hookRu": "Представьте: скоро день рождения вашего турецкого друга, а на выходных — большой праздник! Научимся писать тёплые приглашения и поздравления, желать «sağlık ve huzur» и не путать торт «pasta» с макаронами!",
+  "dialogueAudioId": "audio_tr_a1_20",
+  "dialogueLines": [
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Merhaba Sardor! Yarın arkadaşımız Zeynep'in doğum günü, onun için küçük bir sürpriz parti hazırlıyoruz!",
+      "uz": "Salom Sardor! Ertaga do‘stimiz Zaynabning tug‘ilgan kuni, uning uchun kichik syurpriz kecha tayyorlayapmiz!",
+      "ru": "Привет, Сардор! Завтра день рождения нашей подруги Зейнеп, мы готовим для неё небольшую вечеринку-сюрприз!"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Ne güzel bir sürpriz! Ben şimdi sınıf arkadaşlarımıza kısa bir davetiye yazıyorum ve herkesi partiye davet ediyorum.",
+      "uz": "Qanday ajoyib syurpriz! Men hozir sinfdoshlarimizga qisqa taklifnoma yozyapman va hammani bazmga taklif qilyapman.",
+      "ru": "Какой замечательный сюрприз! Я сейчас пишу одноклассникам короткое приглашение и приглашаю всех на вечеринку."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Harika! Salon için renkli balonlar, beyaz çiçekler ve mumlar hazır. Çikolatalı büyük bir pasta da alıyoruz.",
+      "uz": "Ajoyib! Mehmonxona uchun rangli sharlar, oq gullar va shamlar tayyor. Shokoladli katta tort ham olyapmiz.",
+      "ru": "Отлично! Для гостиной уже готовы разноцветные шары, белые цветы и свечи. Мы также берём большой шоколадный торт."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Ben de Zeynep için güzel bir hediye paketi hazırlıyorum. Kartına «İyi ki doğdun Zeynep, mutlu ve sağlıklı nice yıllara!» yazıyorum.",
+      "uz": "Men ham Zaynab uchun chiroyli sovg‘a qutisi tayyorlayapman. Tabriknomasiga «Tug‘ilgan kuning bilan Zaynab, baxtli va sog‘lom uzoq umr ko‘r!» deb yozyapman.",
+      "ru": "А я готовлю для Зейнеп красивый подарок. В открытке пишу: «С днём рождения, Зейнеп, долгих счастливых и здоровых лет!»."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Çok samimi bir mesaj! Peki hafta sonundaki bayram için ne yapıyorsun?",
+      "uz": "Juda samimiy tabrik! Xo‘sh, dam olish kunlaridagi bayram uchun nima qilyapsan?",
+      "ru": "Очень тёплое поздравление! А что ты делаешь на праздники в эти выходные?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Bayram sabahı erken kalkıyoruz ve büyüklerimizi ziyaret ediyoruz. Çocuklar dedelerin elini öpüyor, evde çok misafir oluyor.",
+      "uz": "Bayram tongida erta turamiz va kattalarimizni ziyorat qilgani boramiz. Bolalar bobolarining qo‘lini o‘padi, uyda ko‘p mehmon bo‘ladi.",
+      "ru": "Утром в праздник мы рано встаём и навещаем старших. Дети целуют руки дедушкам, а дома собирается много гостей."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Ne güzel bir gelenek! Ben de bayramda kuzenimin düğününe gidiyorum ve ona «Tebrikler, ömür boyu mutluluk ve huzur diliyorum!» yazıyorum.",
+      "uz": "Qanday go‘zal an’ana! Men ham bayramda amakivachchamning to‘yiga boryapman va unga «Tabriklayman, umrbod baxt va osoyishtalik tilayman!» deb yozyapman.",
+      "ru": "Какая красивая традиция! А я на праздники иду на свадьбу двоюродного брата и пишу ему: «Поздравляю, желаю счастья и мира на всю жизнь!»."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Harika! Şimdiden sana ve ailene sağlık, başarı ve huzur diliyorum. İyi bayramlar, yarın partide görüşürüz!",
+      "uz": "Ajoyib! Hozirdanoq senga va oilangga sog‘liq, muvaffaqiyat va osoyishtalik tilayman. Bayraming muborak, ertaga kechada ko‘rishguncha!",
+      "ru": "Здорово! Заранее желаю тебе и твоей семье здоровья, успехов и покоя. С праздником, увидимся завтра на вечеринке!"
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_a1_20_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "easy",
+    "text": "Dialogga ko‘ra Emel va Sardor ertaga kim uchun syurpriz tayyorlamoqda va Emel bayramda qayerga bormoqda?",
+    "textRu": "Для кого Эмель и Сардор готовят сюрприз на завтра и куда Эмель идёт в праздник согласно диалогу?",
+    "options": [
+      "Sardorning akasi uchun; Emel bayramda Toshkentga bormoqda",
+      "Zaynab uchun tug‘ilgan kun bazmi; Emel bayramda amakivachchasining to‘yiga bormoqda",
+      "O‘qituvchi uchun bayram kechasi; Emel uyda mehmon kutmoqda",
+      "Kuzen uchun yangi yil kechasi; Emel aeroportga bormoqda"
+    ],
+    "correctIndex": 1,
+    "explanation": "Emel «Yarın arkadaşımız Zeynep'in doğum günü, onun için küçük bir sürpriz parti hazırlıyoruz!» va «Ben de bayramda kuzenimin düğününe gidiyorum» deydi.",
+    "explanationRu": "Эмель говорит: «Yarın arkadaşımız Zeynep'in doğum günü, onun için küçük bir sürpriz parti hazırlıyoruz!» и «bayramda kuzenimin düğününe gidiyorum».",
+    "explanations": [
+      "Syurpriz Sardorning akasi uchun emas, do‘stlari Zaynab uchun; Toshkentga borish haqida aytilmagan.",
+      "To‘g‘ri! Ertaga Zaynabning tug‘ilgan kuniga syurpriz bazm, bayramda esa Emel amakivachchasining to‘yiga boryapti.",
+      "O‘qituvchi tilga olinmagan, uyda ko‘p mehmon bo‘lishini esa Sardor aytgan.",
+      "Dialogda yangi yil yoki aeroport tilga olinmagan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Tayyor tabrik qoliplari",
+      "badgeRu": "Готовые формулы поздравлений",
+      "title": "Eng muhim 5 ta turkcha tabrik iborasi",
+      "titleRu": "5 главных турецких фраз для поздравлений",
+      "turkishText": "İyi ki doğdun! · Nice yıllara! · İyi bayramlar! · Mutlu yıllar! · Tebrikler!",
+      "pronunciation": "[i-Yİ ki doo-DUN · ni-CE yıl-la-RA · i-Yİ bay-ram-LAR · mut-LU yıl-LAR · teb-rik-LER]",
+      "uzExplanation": "Tug‘ilgan kunda «İyi ki doğdun!» (Yaxshiyam tug‘ilgansan / Tug‘ilgan kuning bilan!) va «Nice yıllara!» (Uzoq umr ko‘r!); bayramda «İyi bayramlar!»; Yangi yilda «Mutlu yıllar!»; imtihon, ish yoki to‘yda esa «Tebrikler!» deb yoziladi.",
+      "ruExplanation": "На день рождения: «İyi ki doğdun!» и «Nice yıllara!»; в праздники: «İyi bayramlar!»; в Новый год: «Mutlu yıllar!»; по поводу успеха или свадьбы: «Tebrikler!»."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Bayram va bazm lug‘ati",
+      "badgeRu": "Словарь праздника и вечеринки",
+      "title": "Taklifnoma, sovg‘a va bayram dasturxoni so‘zlari",
+      "titleRu": "Слова для приглашений, подарков и торжества",
+      "turkishText": "bayram · yeni yıl · düğün · parti · davetiye · misafir · hediye · pasta · mum · balon · çiçek",
+      "pronunciation": "[da-ve-ti-YE · mi-sa-FİR · he-di-YE · PAS-ta · ba-LON · çi-ÇEK]",
+      "uzExplanation": "Bayram va bazm yozishmalarida «davetiye» (taklifnoma), «misafir» (mehmon), «hediye» (sovg‘a), «pasta» (tort), «mum» (sham), «balon» (shar) va «çiçek» (gul) so‘zlaridan foydalanamiz. Katta-kichik bayramlarda «ziyaret etmek» va «el öpmek» muhim an’anadir.",
+      "ruExplanation": "В приглашениях и рассказах о празднике нужны слова: «davetiye» (приглашение), «misafir» (гость), «hediye» (подарок), «pasta» (торт), «mum» (свеча), «balon» (шар), «çiçek» (цветок)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "3 ta oltin fe’l va kelishik",
+      "badgeRu": "3 главных глагола и падежи",
+      "title": "davet etmek (-e) · kutlamak (-i) · dilemek (-e)",
+      "titleRu": "davet etmek (-e) · kutlamak (-i) · dilemek (-e)",
+      "turkishText": "Seni partiye davet ediyorum.  |  Bayramınızı kutluyorum.  |  Sana sağlık ve mutluluk diliyorum.",
+      "pronunciation": "dile- + -iyor → diliyorum (e → i torayishi!)",
+      "uzExplanation": "1) «davet etmek»: kimni (-i) + qayerga (-e) — «Seni partiye davet ediyorum». 2) «kutlamak / tebrik etmek»: nimani/kimni (-i) — «Bayramınızı kutluyorum, seni tebrik ediyorum». 3) «dilemek»: kimga (-e) + nima — «Sana sağlık, mutluluk, huzur ve başarı diliyorum» (diqqat: dile + iyor → diliyorum!).",
+      "ruExplanation": "1) «davet etmek»: кого (-i) куда (-e). 2) «kutlamak / tebrik etmek»: что/кого (-i). 3) «dilemek»: кому (-e) что — «Sana sağlık ve huzur diliyorum» (глагол «dilemek» перед «-iyor» сужается: diliyorum!)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Taklifnoma strukturasi",
+      "badgeRu": "Структура приглашения",
+      "title": "Mukammal A1 taklifnoma 4 qismdan iborat",
+      "titleRu": "Идеальное приглашение A1 состоит из 4 частей",
+      "turkishText": "1. Sevgili ... → 2. Ne? + Ne zaman? + Nerede? → 3. Seni davet ediyorum! → 4. Görüşürüz, sevgiler!",
+      "pronunciation": "Qisqa, aniq va samimiy: sana + soat + manzil + iliq yakun!",
+      "uzExplanation": "Yaxshi turkcha taklifnomada avval murojaat («Sevgili Arkadaşlarım,»), so‘ng tadbir, sana, soat va joy («Cumartesi saat 18.00'de evimizde parti var»), keyin taklif («Sizi de davet ediyoruz!») va iliq yakun («Mutlaka gelin, sevgiler!») yoziladi.",
+      "ruExplanation": "Хорошее приглашение включает: 1) обращение («Sevgili Arkadaşlarım,»), 2) повод, дату, время и место, 3) приглашение («Sizi de davet ediyoruz!»), 4) тёплое завершение («Mutlaka gelin, sevgiler!»)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe",
+      "badgeRu": "Узбекский ↔ Турецкий",
+      "title": "«Tug‘ilgan kuning BILAN tabriklayman» emas — «Doğum gününü kutluyorum»!",
+      "titleRu": "Не «doğum gününle tebrik ediyorum», а «doğum gününü kutluyorum»!",
+      "turkishText": "Doğum gününü kutluyorum!  |  Seni tebrik ediyorum!  |  Size mutluluk diliyorum.",
+      "pronunciation": "kutlamak → tushum kelishigi (-ı/-i/-u/-ü) oladi, -le/-la EMAS!",
+      "uzExplanation": "O‘zbek tilida «Seni bayraming bilan tabriklayman» deb «bilan» ishlatamiz. Turk tilida «Seni bayramınla kutluyorum» deyilmaydi! To‘g‘risi: «Bayramını kutluyorum!» (Bayramingni nishonlayman/tabriklayman) yoki «Yeni işin için seni tebrik ediyorum!».",
+      "ruExplanation": "В отличие от узбекского («bilan tabriklayman») и русского («с праздником»), глагол «kutlamak» требует прямого винительного падежа без «ile»: «Bayramını kutluyorum!», «Doğum gününü kutluyorum!».",
+      "wrongUzbekTransfer": "Seni doğum gününle kutluyorum ve seninle sağlık diliyorum! (❌)",
+      "naturalTurkish": "Doğum gününü kutluyorum ve sana sağlık, mutluluk diliyorum!"
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Mashhur tuzoq!",
+      "badgeRu": "Ложный друг · Знаменитая ловушка!",
+      "title": "pasta ≠ makaron / tish pastasi! · huzur = tinchlik / osoyishtalik!",
+      "titleRu": "pasta — это «торт», а huzur — «покой и умиротворение»!",
+      "turkishText": "çikolatalı doğum günü pastası  |  sağlık ve huzur diliyorum",
+      "pronunciation": "[PAS-ta = tort · hu-ZUR = tinchlik / osoyishtalik]",
+      "uzExplanation": "Turk tilida «pasta» deganda makaron (makarna) yoki tish pastasi (diş macunu) EMAS, balki bayram va tug‘ilgan kun TORTI tushuniladi! Shuningdek, «huzur» tabriklarda «rohat» emas, balki «xonadon tinchligi, qalb osoyishtaligi» ma’nosini beradi.",
+      "ruExplanation": "В турецком «pasta» — это торт или пирожное (макароны — «makarna», зубная паста — «diş macunu»)! А «huzur» в пожеланиях означает «душевный покой, мир в доме».",
+      "wrongUzbekTransfer": "Doğum günü için çikolatalı bir tort alıyorum, akşam da makarna yerine pasta yiyoruz. (❌)",
+      "naturalTurkish": "Doğum günü için çikolatalı bir pasta alıyoruz ve üstüne renkli mumlar koyuyoruz."
+    }
+  ],
+  "grammarLab": {
+    "title": "Tabrik zanjiri: bayram → bayramın → bayramınız → bayramınızı",
+    "titleRu": "Цепочка поздравления: bayram → bayramın → bayramınız → bayramınızı",
+    "root": "bayram",
+    "rootMeaningUz": "bayram",
+    "rootMeaningRu": "праздник",
+    "harmonyType": "4-way",
+    "chain": [
+      {
+        "suffix": "-ın",
+        "surfaceForm": "bayramın",
+        "triggerVowel": "a (kalın, düz)",
+        "ruleNoteUz": "«bayram» oxirgi unlisi qalin va lablanmagan «a» bo‘lgani uchun 2-shaxs birlik egalik qo‘shimchasi «-ın» bo‘ladi.",
+        "ruleNoteRu": "Последняя гласная «a» (твёрдая негубная) требует аффикса принадлежности 2-го лица ед. ч. «-ın».",
+        "meaningUz": "sening bayraming",
+        "meaningRu": "твой праздник"
+      },
+      {
+        "suffix": "-ız",
+        "surfaceForm": "bayramınız",
+        "triggerVowel": "ı (kalın, düz)",
+        "ruleNoteUz": "«-ız» qo‘shilib hurmat va ko‘plik («Sizning») shaklini hosil qiladi: «Bayramınız kutlu olsun!».",
+        "ruleNoteRu": "Аффикс «-ız» образует вежливую форму «Ваш праздник»: «Bayramınız kutlu olsun!».",
+        "meaningUz": "sizning bayramingiz",
+        "meaningRu": "ваш праздник"
+      },
+      {
+        "suffix": "-ı",
+        "surfaceForm": "bayramınızı",
+        "triggerVowel": "ı (kalın, düz)",
+        "ruleNoteUz": "«kutlamak» fe’li tushum kelishigini talab qilgani uchun oxiriga «-ı» qo‘shiladi: «Bayramınızı kutluyorum!».",
+        "ruleNoteRu": "Глагол «kutlamak» управляет винительным падежом «-ı»: «Bayramınızı kutluyorum!».",
+        "meaningUz": "bayramingizni (tabriklayman)",
+        "meaningRu": "ваш праздник (поздравляю)"
+      }
+    ],
+    "challengePromptUz": "«Yangi yilingizni tabriklayman» gapida «yıl» so‘ziga «sizning» (-ınız) va tushum kelishigi (-ı) qo‘shilganda qaysi shakl to‘g‘ri?",
+    "challengePromptRu": "Выберите правильную форму слова «yıl» с аффиксами «ваш» (-ınız) и винительного падежа (-ı) для фразы «Поздравляю с Новым годом»:",
+    "challengeStem": "Yeni yıl + -ınız + -ı kutluyorum → ???",
+    "challengeOptions": ["yılınızı", "yilinizi", "yılunuzu", "yılınız"],
+    "correctOptionIndex": 0,
+    "explanationUz": "«yıl» qalin va lablanmagan «ı» unlisiga ega, «kutlamak» esa tushum kelishigi (-ı) talab qiladi: Yeni yılınızı kutluyorum!",
+    "explanationRu": "В слове «yıl» твёрдая негубная «ı», а глагол «kutlamak» требует винительного падежа «-ı»: Yeni yılınızı kutluyorum!"
+  },
+  "speaking": {
+    "scenario": "Do‘stingizni tug‘ilgan kuni bilan tabriklash va kechaga taklif qilish",
+    "scenarioRu": "Поздравление друга с днём рождения и приглашение на вечеринку",
+    "targetPhrase": "İyi ki doğdun canım arkadaşım! Sana sağlık, mutluluk ve başarı diliyorum; seni partiye davet ediyorum.",
+    "pronunciationGuide": "[i-Yİ ki doo-DUN CA-nım ar-ka-da-ŞIM · sa-NA saa-LIK · mut-lu-LUK ve ba-şa-RI di-Lİ-yo-rum · se-Nİ par-ti-YE da-VET e-Dİ-yo-rum]",
+    "meaningUz": "Tug‘ilgan kuning bilan aziz do‘stim! Senga sog‘liq, baxt va muvaffaqiyat tilayman; seni bazmga taklif qilaman.",
+    "meaningRu": "С днём рождения, дорогой друг! Желаю тебе здоровья, счастья и успеха; приглашаю тебя на вечеринку.",
+    "roleplayPromptTr": "Merhaba! Yarın benim doğum günüm, ayrıca hafta sonu bayram var. Beni nasıl tebrik ediyorsun ve bana neler diliyorsun?",
+    "roleplayPromptUz": "Salom! Ertaga mening tug‘ilgan kunim, shuningdek dam olish kunlari bayram bor. Meni qanday tabriklaysan va menga nimalar tilaysan?",
+    "roleplayPromptRu": "Привет! Завтра мой день рождения, а на выходных праздник. Как ты меня поздравляешь и что мне желаешь?",
+    "modelReplies": [
+      "İyi ki doğdun! Doğum günün kutlu olsun, sağlıklı ve mutlu nice yıllara! Sana huzur ve büyük başarı diliyorum.",
+      "Tebrikler ve şimdiden iyi bayramlar! Ailenle birlikte çok mutlu yıllar diliyorum, yarın hediyemle geliyorum!"
+    ],
+    "tipsUz": [
+      "«sağlık» va «doğdun» so‘zlarida «ğ» harfi o‘qilmaydi, oldingi unlini biroz cho‘zadi: [saa-LIK], [doo-DUN].",
+      "«dilemek» fe’li «-iyor» oldida «diliyorum» bo‘lib torayishini ovoz chiqarib 3 marta takrorlang."
+    ],
+    "tipsRu": [
+      "В словах «sağlık» и «doğdun» буква «ğ» не произносится, а удлиняет предыдущую гласную: [саа-ЛЫК], [доо-ДУН].",
+      "Повторите вслух «diliyorum» (от «dilemek»), обращая внимание на переход «e → i» перед «-iyor»."
+    ]
+  },
+  "reading": {
+    "title": "Tug‘ilgan kun taklifnomasi va bayram tabrik xabarlari",
+    "titleRu": "Приглашение на день рождения и праздничные поздравления",
+    "passageTr": "DOĞUM GÜNÜ DAVETİYESİ\nSevgili Arkadaşlarım,\nBu cumartesi akşamı saat 18.00'de evimizde kardeşim Ali için sürpriz bir doğum günü partisi yapıyoruz. Sizi de bu güzel akşama davet ediyoruz! Salonda renkli balonlar, taze çiçekler, müzik ve büyük bir çikolatalı pasta var. Lütfen saat 17.45'te gelin çünkü Ali saat altıda geliyor. Hep birlikte mumları yakıyoruz, şarkı söylüyoruz ve güzel bir akşam geçiriyoruz!\n\nBAYRAM VE TEBRİK MESAJLARI\n1) Sevgili Ailem, iyi bayramlar! Yeni yılda ve bayramda hepinize sağlık, mutluluk, huzur ve başarı diliyorum. Sabah büyüklerimizi ziyaret ediyoruz ve misafirlerimizi bekliyoruz.\n2) Canım arkadaşım Kerem, yeni işin için tebrikler! Seni gönülden tebrik ediyorum. Düğün davetiyen için de çok teşekkür ederim, mutlaka geliyorum!",
+    "question": {
+      "id": "q_tr_a1_20_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "easy",
+      "text": "Tug‘ilgan kun taklifnomasiga ko‘ra mehmonlar nima uchun soat 17.45 da kelishlari kerak?",
+      "textRu": "Почему гости должны прийти в 17.45 согласно приглашению на день рождения?",
+      "options": [
+        "Chunki bazm soat 17.45 da tugaydi",
+        "Chunki bu syurpriz bazm va Ali soat 18.00 da (oltida) keladi",
+        "Chunki shokoladli tort soat 17.00 da yetkazib beriladi",
+        "Chunki mehmonlar soat 17.45 da to‘yga ketishadi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Taklifnomada «kardeşim Ali için sürpriz bir doğum günü partisi yapıyoruz ... Lütfen saat 17.45'te gelin çünkü Ali saat altıda geliyor» deb yozilgan.",
+      "explanationRu": "В приглашении написано: «Lütfen saat 17.45'te gelin çünkü Ali saat altıda geliyor» — это вечеринка-сюрприз для Али.",
+      "explanations": [
+        "Bazm 17.45 da tugamaydi, balki soat 18.00 da boshlanadi.",
+        "To‘g‘ri! Syurpriz tayyor bo‘lishi uchun mehmonlar Ali (soat 18.00) kelishidan 15 daqiqa oldin kelishlari so‘ralgan.",
+        "Tortning yetkazib berish soati matnda ko‘rsatilmagan.",
+        "To‘y (düğün) haqida faqat 2-tabrik xabarida Keremga yozilgan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_a1_20_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "easy",
+        "text": "Taklifnomada mehmonxonada (salonda) nimalar borligi yozilgan?",
+        "textRu": "Что есть в гостиной согласно тексту приглашения?",
+        "options": [
+          "Rangli sharlar, yangi gullar, musiqa va katta shokoladli tort",
+          "Faqat choy, sho‘rva va qora qahva",
+          "Yangi dars jadvali va ikkita sovg‘a qutisi",
+          "Faqat shamlar va eski fotosuratlar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Matnda «Salonda renkli balonlar, taze çiçekler, müzik ve büyük bir çikolatalı pasta var» deyilgan.",
+        "explanationRu": "В тексте перечислено: «renkli balonlar, taze çiçekler, müzik ve büyük bir çikolatalı pasta».",
+        "explanations": [
+          "To‘g‘ri! Barcha 4 narsa (balonlar, çiçekler, müzik, çikolatalı pasta) aynan sanab o‘tilgan.",
+          "Choy, sho‘rva yoki qahva taklifnomada tilga olinmagan.",
+          "Dars jadvali bu matnga oid emas.",
+          "Eski fotosuratlar haqida matnda gap yo‘q."
+        ]
+      },
+      {
+        "id": "q_tr_a1_20_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Ikkinchi tabrik xabari Keremga qaysi ikki voqea munosabati bilan yozilgan?",
+        "textRu": "По каким двум поводам написано второе поздравительное сообщение Керему?",
+        "options": [
+          "Tug‘ilgan kuni va yangi yil munosabati bilan",
+          "Imtihoni va bayram ta’tili munosabati bilan",
+          "Yangi ishi uchun tabrik va to‘y taklifnomasi uchun rahmat aytish uchun",
+          "Yangi uyi va sayohati munosabati bilan"
+        ],
+        "correctIndex": 2,
+        "explanation": "2-xabarda «yeni işin için tebrikler!» va «Düğün davetiyen için de çok teşekkür ederim, mutlaka geliyorum!» deyilgan.",
+        "explanationRu": "Во 2-м сообщении автор поздравляет с новой работой («yeni işin için tebrikler!») и благодарит за приглашение на свадьбу («Düğün davetiyen için de çok teşekkür ederim»).",
+        "explanations": [
+          "Tug‘ilgan kun Aliniki, yangi yil esa 1-xabarda oilaga yozilgan.",
+          "Imtihon va ta’til 2-xabarda tilga olinmagan.",
+          "To‘g‘ri! Muallif Keremni yangi ishi bilan tabriklaydi va to‘y taklifnomasi uchun rahmat aytadi.",
+          "Yangi uy yoki sayohat haqida xabarda gap yo‘q."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_a1_20_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "easy",
+      "text": "Do‘stingizga yozilgan tug‘ilgan kun tabrigida «dilemek» (tilamoq) fe’lini 1-shaxs birlik («Ben», -iyor) shaklida yozing:",
+      "textRu": "Впишите глагол «dilemek» (желать) в форме 1-го лица ед. ч. («Ben», -iyor) в поздравлении с днём рождения:",
+      "blankTemplate": "İyi ki doğdun canım arkadaşım! Sana sağlık, mutluluk ve başarı ___.",
+      "acceptedAnswers": ["diliyorum", "Diliyorum"],
+      "explanation": "«dilemek» fe’lining oxirgi «e» unlisi «-iyor» qo‘shilganda «i» ga torayadi: dile + iyor + um → diliyorum.",
+      "explanationRu": "У глагола «dilemek» конечная «e» перед «-iyor» сужается в «i»: diliyorum.",
+      "wrongFeedback": "«dile-» negizida «e → i» torayishini unutmang: diliyorum.",
+      "wrongFeedbackRu": "Не забудьте сужение «e → i» в основе «dile-» перед «-iyor»: diliyorum."
+    },
+    "freePrompt": {
+      "id": "q_tr_a1_20_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 30,
+      "text": "Yaqin do‘stingiz yoki oila a’zongizga kamida 30 so‘zlik turkcha tug‘ilgan kun/bayram tabrigi va qisqa taklifnoma yozing: murojaat («Sevgili ...»), tabrik qolipi («İyi ki doğdun» / «İyi bayramlar» / «Nice yıllara»), tilaklar («sağlık, mutluluk, huzur, başarı diliyorum») hamda bazm yoki bayram uchrashuviga taklif («davet ediyorum», kun/soat/joy) kiriting.",
+      "textRu": "Напишите другу или близкому поздравление и короткое приглашение на турецком не короче 30 слов: обращение («Sevgili ...»), формулу поздравления, пожелания («sağlık, mutluluk, huzur, başarı diliyorum») и приглашение на встречу/вечеринку (день, время, место).",
+      "contextSnippet": "Yordamchi qoliplar: Sevgili ..., iyi ki doğdun / iyi bayramlar! | Sana sağlık, mutluluk ve huzur diliyorum. | Cumartesi saat ... evimizde ... var, seni davet ediyorum!",
+      "sampleResponse": "Sevgili arkadaşım Leyla, iyi ki doğdun! Doğum günün kutlu olsun, sağlıklı ve mutlu nice yıllara! Sana yeni yaşında sağlık, huzur, mutluluk ve büyük başarı diliyorum. Ayrıca cumartesi akşamı saat yedide evimizde küçük bir sürpriz parti yapıyoruz. Seni de davet ediyorum. Masada büyük bir pasta, çiçekler ve güzel hediyeler var. Mutlaka gel, sevgiler!",
+      "rubricCriteria": [
+        {
+          "id": "a1_20_w_c1",
+          "labelUz": "Kamida 30 ta turkcha so‘z yozilgan, murojaat («Sevgili ...») va tabrik qolipi to‘g‘ri qo‘llangan",
+          "labelRu": "Минимум 30 турецких слов, верно использованы обращение и формула поздравления"
+        },
+        {
+          "id": "a1_20_w_c2",
+          "labelUz": "Tilaklar («sağlık, mutluluk, huzur, başarı») va «diliyorum» fe’li dative (sana/size) bilan to‘g‘ri yozilgan",
+          "labelRu": "Пожелания и глагол «diliyorum» верно употреблены с дательным падежом (sana/size)"
+        },
+        {
+          "id": "a1_20_w_c3",
+          "labelUz": "Taklifnoma unsurlari (tadbir, kun/soat, joy va «davet ediyorum») aniq kiritilgan",
+          "labelRu": "Включены элементы приглашения (повод, день/время, место и «davet ediyorum»)"
+        }
+      ],
+      "explanation": "Namunaviy matn 52 so‘zdan iborat bo‘lib, samimiy tug‘ilgan kun tabrigi, 4 ta asosiy tilak va aniq vaqtli taklifnomani tabiiy A1 turkchada birlashtiradi.",
+      "explanationRu": "Образец из 52 слов гармонично объединяет поздравление, четыре главных пожелания и приглашение с указанием времени и места на уровне A1."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_a1_20_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "O‘zbek talaba «Seni tug‘ilgan kuning bilan tabriklayman va senga baxt tilayman» gapida kelishik va fe’l imlosida xato qildi. Eng to‘g‘ri turkcha gapni tanlang:",
+      "textRu": "Ученик допустил ошибки переноса в поздравлении «Поздравляю тебя с днём рождения и желаю тебе счастья». Выберите верный турецкий вариант:",
+      "sentenceWithError": "Seni doğum gününle kutluyorum ve seninle mutluluk dileyiyorum!",
+      "options": [
+        "Doğum gününü kutluyorum ve sana mutluluk diliyorum!",
+        "Doğum gününle kutluyorum ve sana mutluluk dileyiyorum!",
+        "Doğum gününde kutluyorum ve seni mutluluk diliyorum!",
+        "Doğum gününe kutluyorum ve senin mutluluk diliyorum!"
+      ],
+      "correctIndex": 0,
+      "explanation": "«kutlamak» tushum kelishigini oladi («Doğum gününü kutluyorum»), «dilemek» esa jo‘nalish kelishigini («sana») oladi va «-iyor» oldida «diliyorum» bo‘lib torayadi.",
+      "explanationRu": "Глагол «kutlamak» требует винительного падежа («Doğum gününü kutluyorum»), а «dilemek» — дательного («sana») с сужением гласной («diliyorum»).",
+      "explanations": [
+        "To‘g‘ri! «Doğum gününü kutluyorum» va «sana mutluluk diliyorum» — 100% tabiiy turkcha.",
+        "«-le» o‘zbekchadan kalka va «dileyiyorum» imlo xatosi («diliyorum» bo‘ladi).",
+        "«gününde» (o‘rin-payt) va «seni» (tushum) bu fe’llarga mos kelmaydi.",
+        "«gününe» va «senin» kelishiklari noto‘g‘ri tanlangan."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_a1_20_001",
+      "lemma": "bayram",
+      "pos": "isim",
+      "uz": "bayram",
+      "ru": "праздник",
+      "exampleTr": "Bayram sabahı erken kalkıyoruz ve büyüklerimizi ziyarete gidiyoruz.",
+      "exampleUz": "Bayram tongida erta turamiz va kattalarimizni ziyorat qilgani boramiz.",
+      "exampleRu": "Утром в праздник мы рано встаём и идём навещать старших.",
+      "topic": "Bayram, tug‘ilgan kun, taklifnoma va tabrik xabarlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_20_002",
+      "lemma": "yeni yıl",
+      "pos": "tamlama",
+      "uz": "yangi yil",
+      "ru": "Новый год",
+      "exampleTr": "Yeni yıl akşamı bütün aile evde bir arada oluyor ve birlikte yemek yiyoruz.",
+      "exampleUz": "Yangi yil oqshomida butun oila uyda birga bo‘ladi va birga ovqatlanamiz.",
+      "exampleRu": "В новогодний вечер вся семья собирается вместе дома и мы вместе ужинаем.",
+      "topic": "Bayram, tug‘ilgan kun, taklifnoma va tabrik xabarlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_20_003",
+      "lemma": "düğün",
+      "pos": "isim",
+      "uz": "to‘y",
+      "ru": "свадьба",
+      "exampleTr": "Kuzenimin düğünü bu cumartesi akşamı güzel bir bahçede oluyor.",
+      "exampleUz": "Amakivachchamning to‘yi shu shanba oqshomida chiroyli bog‘da bo‘ladi.",
+      "exampleRu": "Свадьба моего двоюродного брата проходит в эту субботу вечером в красивом саду.",
+      "topic": "Bayram, tug‘ilgan kun, taklifnoma va tabrik xabarlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_20_004",
+      "lemma": "parti",
+      "pos": "isim",
+      "uz": "bazm / kecha",
+      "ru": "вечеринка",
+      "exampleTr": "Sınıf arkadaşlarımız için cuma akşamı küçük bir doğum günü partisi düzenliyoruz.",
+      "exampleUz": "Sinfdoshlarimiz uchun juma oqshomida kichik tug‘ilgan kun kechasi tashkil qilyapmiz.",
+      "exampleRu": "В пятницу вечером мы устраиваем небольшую вечеринку по случаю дня рождения для одноклассников.",
+      "topic": "Bayram, tug‘ilgan kun, taklifnoma va tabrik xabarlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_20_005",
+      "lemma": "davetiye",
+      "pos": "isim",
+      "uz": "taklifnoma",
+      "ru": "приглашение, пригласительный",
+      "exampleTr": "Düğün davetiyesini bu sabah komşularımıza ve yakın dostlarımıza veriyoruz.",
+      "exampleUz": "To‘y taklifnomasini bugun ertalab qo‘shnilarimiz va yaqin do‘stlarimizga beryapmiz.",
+      "exampleRu": "Сегодня утром мы раздаём приглашения на свадьбу соседям и близким друзьям.",
+      "topic": "Bayram, tug‘ilgan kun, taklifnoma va tabrik xabarlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_20_006",
+      "lemma": "davet etmek",
+      "pos": "fiil",
+      "uz": "taklif qilmoq",
+      "ru": "приглашать",
+      "exampleTr": "Sizi cumartesi günü evimizdeki bayram yemeğine davet ediyoruz.",
+      "exampleUz": "Sizni shanba kuni uyimizdagi bayram dasturxoniga taklif qilamiz.",
+      "exampleRu": "Мы приглашаем вас в субботу на праздничный ужин у нас дома.",
+      "topic": "Bayram, tug‘ilgan kun, taklifnoma va tabrik xabarlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_20_007",
+      "lemma": "misafir",
+      "pos": "isim",
+      "uz": "mehmon",
+      "ru": "гость",
+      "exampleTr": "Bu akşam evimize misafir geliyor, annem sıcak börek ve tatlı hazırlıyor.",
+      "exampleUz": "Bugun kechqurun uyimizga mehmon keladi, onam issiq bo‘rek va shirinlik tayyorlayapti.",
+      "exampleRu": "Сегодня вечером к нам приходят гости, мама готовит тёплый бёрек и сладости.",
+      "topic": "Bayram, tug‘ilgan kun, taklifnoma va tabrik xabarlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_20_008",
+      "lemma": "hediye",
+      "pos": "isim",
+      "uz": "sovg‘a",
+      "ru": "подарок",
+      "exampleTr": "En yakın arkadaşıma güzel bir kitap ve renkli bir hediye paketi alıyorum.",
+      "exampleUz": "Eng yaqin do‘stimga chiroyli kitob va rangli sovg‘a qutisi olyapman.",
+      "exampleRu": "Я покупаю лучшему другу красивую книгу и яркую подарочную упаковку.",
+      "topic": "Bayram, tug‘ilgan kun, taklifnoma va tabrik xabarlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_20_009",
+      "lemma": "pasta",
+      "pos": "isim",
+      "uz": "tort",
+      "ru": "торт",
+      "exampleTr": "Doğum günü için çikolatalı ve çilekli büyük bir pasta sipariş ediyoruz.",
+      "exampleUz": "Tug‘ilgan kun uchun shokoladli va qulupnayli katta tort buyurtma qilyapmiz.",
+      "exampleRu": "На день рождения мы заказываем большой шоколадный торт с клубникой.",
+      "topic": "Bayram, tug‘ilgan kun, taklifnoma va tabrik xabarlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_20_010",
+      "lemma": "mum",
+      "pos": "isim",
+      "uz": "sham",
+      "ru": "свеча",
+      "exampleTr": "Pastanın üstündeki mumları yakıyoruz ve hep birlikte şarkı söylüyoruz.",
+      "exampleUz": "Tort ustidagi shamlarni yoqamiz va hammamiz birga qo‘shiq aytamiz.",
+      "exampleRu": "Мы зажигаем свечи на торте и все вместе поём песню.",
+      "topic": "Bayram, tug‘ilgan kun, taklifnoma va tabrik xabarlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_20_011",
+      "lemma": "balon",
+      "pos": "isim",
+      "uz": "shar",
+      "ru": "воздушный шар",
+      "exampleTr": "Çocuklar için salonda renkli balonlar ve güzel süsler hazırlıyoruz.",
+      "exampleUz": "Bolalar uchun mehmonxonada rangli sharlar va chiroyli bezaklar tayyorlayapmiz.",
+      "exampleRu": "Для детей мы готовим в гостиной разноцветные воздушные шары и красивые украшения.",
+      "topic": "Bayram, tug‘ilgan kun, taklifnoma va tabrik xabarlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_20_012",
+      "lemma": "çiçek",
+      "pos": "isim",
+      "uz": "gul",
+      "ru": "цветок",
+      "exampleTr": "Anneler Günü'nde anneme bir buket taze beyaz çiçek götürüyorum.",
+      "exampleUz": "Onalar kunida onamga bir dasta yangi oq gul olib boraman.",
+      "exampleRu": "В День матери я приношу маме букет свежих белых цветов.",
+      "topic": "Bayram, tug‘ilgan kun, taklifnoma va tabrik xabarlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_20_013",
+      "lemma": "kutlamak",
+      "pos": "fiil",
+      "uz": "nishonlamoq / tabriklamoq",
+      "ru": "праздновать, поздравлять",
+      "exampleTr": "Bu akşam ailece ablamın yeni işini kutluyoruz.",
+      "exampleUz": "Bugun kechqurun oila davrasida opamning yangi ishini nishonlayapmiz.",
+      "exampleRu": "Сегодня вечером мы всей семьёй празднуем новую работу моей старшей сестры.",
+      "topic": "Bayram, tug‘ilgan kun, taklifnoma va tabrik xabarlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_20_014",
+      "lemma": "tebrik etmek",
+      "pos": "fiil",
+      "uz": "tabriklamoq",
+      "ru": "поздравлять",
+      "exampleTr": "Yeni işleri için bütün arkadaşlarımızı gönülden tebrik ediyoruz.",
+      "exampleUz": "Yangi ishlari uchun barcha do‘stlarimizni chin dildan tabriklaymiz.",
+      "exampleRu": "Мы от всей души поздравляем всех наших друзей с новой работой.",
+      "topic": "Bayram, tug‘ilgan kun, taklifnoma va tabrik xabarlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_20_015",
+      "lemma": "dilemek",
+      "pos": "fiil",
+      "uz": "tilamoq",
+      "ru": "желать",
+      "exampleTr": "Yeni yaşında sana sağlık, mutluluk ve büyük başarılar diliyorum.",
+      "exampleUz": "Yangi yoshingda senga sog‘liq, baxt va ulkan muvaffaqiyatlar tilayman.",
+      "exampleRu": "В твой новый год жизни желаю тебе здоровья, счастья и больших успехов.",
+      "topic": "Bayram, tug‘ilgan kun, taklifnoma va tabrik xabarlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_20_016",
+      "lemma": "sağlık",
+      "pos": "isim",
+      "uz": "sog‘liq / salomatlik",
+      "ru": "здоровье",
+      "exampleTr": "Bayram mesajında herkese önce sağlık ve huzur diliyoruz.",
+      "exampleUz": "Bayram tabrigida hammaga avvalo sog‘liq va tinchlik tilaymiz.",
+      "exampleRu": "В праздничном поздравлении мы желаем всем прежде всего здоровья и покоя.",
+      "topic": "Bayram, tug‘ilgan kun, taklifnoma va tabrik xabarlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_20_017",
+      "lemma": "mutluluk",
+      "pos": "isim",
+      "uz": "baxt / baxt-saodat",
+      "ru": "счастье",
+      "exampleTr": "Düğünde genç çifte ömür boyu mutluluk diliyoruz.",
+      "exampleUz": "To‘yda yosh juftlikka umrbod baxt tilaymiz.",
+      "exampleRu": "На свадьбе мы желаем молодой паре счастья на всю жизнь.",
+      "topic": "Bayram, tug‘ilgan kun, taklifnoma va tabrik xabarlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_20_018",
+      "lemma": "başarı",
+      "pos": "isim",
+      "uz": "muvaffaqiyat / omad",
+      "ru": "успех",
+      "exampleTr": "Yeni eğitim yılında bütün öğrencilere derslerinde başarı diliyorum.",
+      "exampleUz": "Yangi o‘quv yilida barcha o‘quvchilarga darslarida muvaffaqiyat tilayman.",
+      "exampleRu": "В новом учебном году желаю всем учащимся успехов в учёбе.",
+      "topic": "Bayram, tug‘ilgan kun, taklifnoma va tabrik xabarlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_20_019",
+      "lemma": "huzur",
+      "pos": "isim",
+      "uz": "tinchlik / osoyishtalik",
+      "ru": "покой, мир, умиротворение",
+      "exampleTr": "Bu güzel bayramda evinize neşe ve huzur diliyorum.",
+      "exampleUz": "Ushbu go‘zal bayramda xonadoningizga quvonch va osoyishtalik tilayman.",
+      "exampleRu": "В этот прекрасный праздник желаю вашему дому радости и покоя.",
+      "topic": "Bayram, tug‘ilgan kun, taklifnoma va tabrik xabarlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_20_020",
+      "lemma": "nice yıllara",
+      "pos": "ifade",
+      "uz": "ko‘p yillar yashang / umringiz uzoq bo‘lsin",
+      "ru": "долгих лет жизни (поздравление с днём рождения)",
+      "exampleTr": "Doğum günün kutlu olsun canım arkadaşım, sağlıklı ve mutlu nice yıllara!",
+      "exampleUz": "Tug‘ilgan kuning muborak bo‘lsin aziz do‘stim, sog‘lom va baxtli uzoq umr ko‘r!",
+      "exampleRu": "С днём рождения, дорогой друг, долгих здоровых и счастливых лет!",
+      "topic": "Bayram, tug‘ilgan kun, taklifnoma va tabrik xabarlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_20_021",
+      "lemma": "iyi ki doğdun",
+      "pos": "ifade",
+      "uz": "tug‘ilgan kuning bilan",
+      "ru": "с днём рождения (как хорошо, что ты родился)",
+      "exampleTr": "İyi ki doğdun Zeynep, seninle arkadaş olmak çok güzel!",
+      "exampleUz": "Tug‘ilgan kuning bilan Zaynab, sen bilan do‘st bo‘lish juda ajoyib!",
+      "exampleRu": "С днём рождения, Зейнеп, дружить с тобой так здорово!",
+      "topic": "Bayram, tug‘ilgan kun, taklifnoma va tabrik xabarlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_20_022",
+      "lemma": "iyi bayramlar",
+      "pos": "ifade",
+      "uz": "bayramingiz muborak",
+      "ru": "с праздником",
+      "exampleTr": "Ailenizle birlikte sağlık ve mutluluk diliyorum, iyi bayramlar!",
+      "exampleUz": "Oilangiz bilan birga sog‘liq va baxt tilayman, bayramingiz muborak!",
+      "exampleRu": "Желаю здоровья и счастья вам и вашей семье, с праздником!",
+      "topic": "Bayram, tug‘ilgan kun, taklifnoma va tabrik xabarlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_20_023",
+      "lemma": "mutlu yıllar",
+      "pos": "ifade",
+      "uz": "yangi yilingiz / tug‘ilgan kuningiz muborak",
+      "ru": "с Новым годом; с днём рождения",
+      "exampleTr": "Yeni yılınız kutlu olsun, ailenizle ve dostlarınızla mutlu yıllar!",
+      "exampleUz": "Yangi yilingiz qutlug‘ bo‘lsin, oilangiz va do‘stlaringiz bilan baxtli yillar!",
+      "exampleRu": "С Новым годом, счастливых лет вместе с вашей семьёй и друзьями!",
+      "topic": "Bayram, tug‘ilgan kun, taklifnoma va tabrik xabarlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_20_024",
+      "lemma": "tebrikler",
+      "pos": "ünlem",
+      "uz": "tabriklayman!",
+      "ru": "поздравляю!",
+      "exampleTr": "Tebrikler, yeni işin çok güzel, sana büyük başarı diliyorum!",
+      "exampleUz": "Tabriklayman, yangi ishing juda ajoyib, senga ulkan muvaffaqiyat tilayman!",
+      "exampleRu": "Поздравляю, твоя новая работа замечательная, желаю тебе большого успеха!",
+      "topic": "Bayram, tug‘ilgan kun, taklifnoma va tabrik xabarlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_20_025",
+      "lemma": "el öpmek",
+      "pos": "ifade",
+      "uz": "qo‘l o‘pmoq (bayramda kattalarga hurmat)",
+      "ru": "целовать руку (традиция уважения старших в праздник)",
+      "exampleTr": "Bayramda çocuklar dedelerinin elini öpüyor ve küçük harçlık alıyor.",
+      "exampleUz": "Bayramda bolalar bobolarining qo‘lini o‘padi va kichik hayitlik oladi.",
+      "exampleRu": "В праздник дети целуют руку дедушкам и получают небольшие карманные деньги.",
+      "topic": "Bayram, tug‘ilgan kun, taklifnoma va tabrik xabarlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_20_026",
+      "lemma": "ziyaret etmek",
+      "pos": "fiil",
+      "uz": "ziyorat qilmoq / ko‘rgani bormoq",
+      "ru": "навещать, посещать",
+      "exampleTr": "Bayram tatilinde köydeki akrabalarımızı ziyaret ediyoruz.",
+      "exampleUz": "Bayram ta’tilida qishloqdagi qarindoshlarimizni ko‘rgani boramiz.",
+      "exampleRu": "В праздничные каникулы мы навещаем родственников в деревне.",
+      "topic": "Bayram, tug‘ilgan kun, taklifnoma va tabrik xabarlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_20_027",
+      "lemma": "sürpriz",
+      "pos": "isim",
+      "uz": "syurpriz / kutilmagan sovg‘a",
+      "ru": "сюрприз",
+      "exampleTr": "Arkadaşımız için doğum gününde çok güzel bir sürpriz hazırlıyoruz.",
+      "exampleUz": "Do‘stimiz uchun tug‘ilgan kunida juda ajoyib syurpriz tayyorlayapmiz.",
+      "exampleRu": "Мы готовим для нашего друга прекрасный сюрприз на день рождения.",
+      "topic": "Bayram, tug‘ilgan kun, taklifnoma va tabrik xabarlari",
+      "cefrLevel": "A1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_a1_20_1",
+      "front": "Davetiye",
+      "ipa": "[da-ve-ti-YE]",
+      "partOfSpeech": "isim",
+      "backUz": "Taklifnoma",
+      "backRu": "Приглашение",
+      "example": "Arkadaşlarımıza kısa bir doğum günü davetiyesi yazıyorum.",
+      "exampleUz": "Do‘stlarimizga qisqa tug‘ilgan kun taklifnomasi yozyapman.",
+      "exampleRu": "Я пишу друзьям короткое приглашение на день рождения."
+    },
+    {
+      "id": "fc_tr_a1_20_2",
+      "front": "Pasta",
+      "ipa": "[PAS-ta]",
+      "partOfSpeech": "isim",
+      "backUz": "Tort (makaron emas!)",
+      "backRu": "Торт (не макароны!)",
+      "example": "Doğum günü için çikolatalı büyük bir pasta alıyoruz.",
+      "exampleUz": "Tug‘ilgan kun uchun shokoladli katta tort olyapmiz.",
+      "exampleRu": "На день рождения мы покупаем большой шоколадный торт."
+    },
+    {
+      "id": "fc_tr_a1_20_3",
+      "front": "Hediye",
+      "ipa": "[he-di-YE]",
+      "partOfSpeech": "isim",
+      "backUz": "Sovg‘a",
+      "backRu": "Подарок",
+      "example": "Zeynep için güzel bir hediye paketi hazırlıyorum.",
+      "exampleUz": "Zaynab uchun chiroyli sovg‘a qutisi tayyorlayapman.",
+      "exampleRu": "Я готовлю для Зейнеп красивый подарок."
+    },
+    {
+      "id": "fc_tr_a1_20_4",
+      "front": "Kutlamak",
+      "ipa": "[kut-la-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Nishonlamoq / tabriklamoq",
+      "backRu": "Праздновать, поздравлять",
+      "example": "Bu akşam ailece ablamın doğum gününü kutluyoruz.",
+      "exampleUz": "Bugun kechqurun oila davrasida opamning tug‘ilgan kunini nishonlayapmiz.",
+      "exampleRu": "Сегодня вечером мы всей семьёй празднуем день рождения сестры."
+    },
+    {
+      "id": "fc_tr_a1_20_5",
+      "front": "Dilemek",
+      "ipa": "[di-le-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Tilamoq (diliyorum)",
+      "backRu": "Желать (diliyorum)",
+      "example": "Yeni yaşında sana sağlık, mutluluk ve başarı diliyorum.",
+      "exampleUz": "Yangi yoshingda senga sog‘liq, baxt va muvaffaqiyat tilayman.",
+      "exampleRu": "В твой новый год жизни желаю тебе здоровья, счастья и успехов."
+    },
+    {
+      "id": "fc_tr_a1_20_6",
+      "front": "Huzur",
+      "ipa": "[hu-ZUR]",
+      "partOfSpeech": "isim",
+      "backUz": "Tinchlik / osoyishtalik",
+      "backRu": "Покой, мир, умиротворение",
+      "example": "Bayramda bütün ailenize sağlık ve huzur diliyorum.",
+      "exampleUz": "Bayramda butun oilangizga sog‘liq va osoyishtalik tilayman.",
+      "exampleRu": "В праздник желаю всей вашей семье здоровья и покоя."
+    },
+    {
+      "id": "fc_tr_a1_20_7",
+      "front": "Nice yıllara",
+      "ipa": "[ni-CE yıl-la-RA]",
+      "partOfSpeech": "ifade",
+      "backUz": "Ko‘p yillar yashang / umringiz uzoq bo‘lsin",
+      "backRu": "Долгих лет жизни",
+      "example": "Doğum günün kutlu olsun, sağlıklı ve mutlu nice yıllara!",
+      "exampleUz": "Tug‘ilgan kuning muborak bo‘lsin, sog‘lom va baxtli uzoq umr ko‘r!",
+      "exampleRu": "С днём рождения, долгих здоровых и счастливых лет!"
+    },
+    {
+      "id": "fc_tr_a1_20_8",
+      "front": "İyi bayramlar",
+      "ipa": "[i-Yİ bay-ram-LAR]",
+      "partOfSpeech": "ifade",
+      "backUz": "Bayramingiz muborak!",
+      "backRu": "С праздником!",
+      "example": "Sevgili komşularımız, hepinize neşeli ve mutlu iyi bayramlar!",
+      "exampleUz": "Aziz qo‘shnilarimiz, barchangizga quvonchli va baxtli bayram muborak!",
+      "exampleRu": "Дорогие соседи, всем вам радостного и счастливого праздника!"
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_a1_20_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Emel: Cumartesi akşamı evimizde kardeşim için sürpriz doğum günü partisi var. Seni de davet ediyoruz!",
+        "Sardor: ___"
+      ],
+      "difficulty": "easy",
+      "text": "Tug‘ilgan kun taklifiga minnatdorlik va tabrik bilan eng tabiiy turkcha javobni tanlang:",
+      "textRu": "Выберите наиболее естественный ответ с благодарностью и поздравлением на приглашение на день рождения:",
+      "options": [
+        "Çok teşekkür ederim, mutlaka geliyorum! Kardeşine şimdiden sağlıklı ve mutlu nice yıllara!",
+        "Hayır, kütüphane pazar günü kapalı ve tren üçüncü perondan kalkıyor.",
+        "Çok teşekkür ederim, düğün için sıcak mercimek çorbası içiyorum.",
+        "Tebrikler, yarın otobüsle havalimanına gidiyorum ve hediye kapalı."
+      ],
+      "correctIndex": 0,
+      "explanation": "Taklifga «Çok teşekkür ederim, mutlaka geliyorum!» deb javob berish va «nice yıllara!» deb tabriklash eng tabiiy turkcha odobdir.",
+      "explanationRu": "На приглашение естественно ответить «Çok teşekkür ederim, mutlaka geliyorum!» и пожелать имениннику «nice yıllara!».",
+      "explanations": [
+        "To‘g‘ri! Ham taklif uchun rahmat va kelishni tasdiqlash, ham tug‘ilgan kun tilagi birgalikda berilgan.",
+        "Kutubxona va poyezd jadvali tug‘ilgan kun taklifiga umuman aloqador emas.",
+        "Sho‘rva ichish va to‘y tug‘ilgan kun taklifiga mantiqan mos emas.",
+        "«hediye kapalı» ma’nosiz ibora va taklifga mos javob emas."
+      ]
+    },
+    {
+      "id": "q_tr_a1_20_m2",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "easy",
+      "text": "«Senga sog‘liq va baxt tilayman» tabrik gapini to‘g‘ri turkcha tartibda tuzing:",
+      "textRu": "Расставьте слова в правильном порядке для поздравления «Желаю тебе здоровья и счастья»:",
+      "orderedTokens": [
+        "Sana",
+        "sağlık",
+        "ve",
+        "mutluluk",
+        "diliyorum"
+      ],
+      "acceptedAnswers": [
+        "Sana sağlık ve mutluluk diliyorum",
+        "Sana sağlık ve mutluluk diliyorum."
+      ],
+      "explanation": "Kimga («Sana») boshida, tilaklar («sağlık ve mutluluk») o‘rtada, fe’l («diliyorum») esa gap oxirida keladi.",
+      "explanationRu": "Адресат («Sana») в начале, пожелания («sağlık ve mutluluk») в середине, глагол («diliyorum») в конце.",
+      "wrongFeedback": "Avval «Sana», so‘ng «sağlık ve mutluluk», oxirida «diliyorum» fe’lini qo‘ying.",
+      "wrongFeedbackRu": "Поставьте сначала «Sana», затем «sağlık ve mutluluk», а в конце «diliyorum»."
+    },
+    {
+      "id": "q_tr_a1_20_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "«Doğum günü için çikolatalı büyük bir pasta alıyoruz» gapidagi «pasta» so‘zining aniq ma’nosi nima?",
+      "textRu": "Что точно означает слово «pasta» в предложении «Doğum günü için çikolatalı büyük bir pasta alıyoruz»?",
+      "options": [
+        "Shokoladli makaron",
+        "Shokoladli tish pastasi",
+        "Shokoladli katta tort",
+        "Shokoladli rangli taklifnoma"
+      ],
+      "correctIndex": 2,
+      "explanation": "Turk tilida «pasta» — tort / pirojniy (makaron = makarna, tish pastasi = diş macunu).",
+      "explanationRu": "В турецком «pasta» означает «торт» (макароны — makarna, зубная паста — diş macunu).",
+      "explanations": [
+        "Bu yalancı eş değer tuzog‘i: makaron turkchada «makarna» deyiladi.",
+        "Tish pastasi turkchada «diş macunu» deyiladi.",
+        "To‘g‘ri! «çikolatalı büyük bir pasta» = shokoladli katta tort.",
+        "Taklifnoma turkchada «davetiye» deyiladi."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_a1_20_reinf",
+    "skillDomain": "writing",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: Kattalarga rasmiy va hurmatli bayram tabrigi yozganda qaysi gap grammatik jihatdan eng to‘g‘ri?",
+    "textRu": "Закрепление: какое предложение грамматически верно для вежливого праздничного поздравления старшим?",
+    "options": [
+      "Bayramınızla kutluyorum, sizinle sağlık ve huzur dileyiyorum.",
+      "Bayramınızı kutluyorum, size sağlık ve huzur diliyorum.",
+      "Bayramınızda kutluyorum, sizi sağlık ve huzur diliyorum.",
+      "Bayramını kutluyorum, sana sağlık ve huzur dileyor."
+    ],
+    "correctIndex": 1,
+    "explanation": "Hurmatli «Siz» shaklida: «Bayramınızı» (-ınız + tushum -ı) + «kutluyorum», «size» (jo‘nalish) + «sağlık ve huzur diliyorum».",
+    "explanationRu": "В вежливой форме на «Siz»: «Bayramınızı kutluyorum» (винительный падеж) и «size ... diliyorum» (дательный падеж + сужение гласной).",
+    "explanations": [
+      "«kutlamak» «-la» olmaydi va «dileyiyorum» noto‘g‘ri yozilgan («diliyorum» bo‘ladi).",
+      "To‘g‘ri! «Bayramınızı kutluyorum» va «size sağlık ve huzur diliyorum» — benuqson bayram tabrigi.",
+      "«Bayramınızda» (o‘rin-payt) va «sizi» (tushum) bu fe’llarning boshqaruviga zid.",
+      "«Bayramını / sana» — «Sen» shakli, «dileyor» esa ham shaxs, ham torayish jihatidan xato."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "pasta",
+      "turkishMeaningUz": "tort / pirojniy",
+      "turkishMeaningRu": "торт, пирожное",
+      "uzbekLookalike": "pasta",
+      "uzbekMeaning": "makaron taomi yoki tish pastasi (TR: makarna / diş macunu)",
+      "exampleTr": "Doğum günü için çikolatalı büyük bir pasta alıyoruz."
+    },
+    {
+      "turkish": "huzur",
+      "turkishMeaningUz": "tinchlik, xotirjamlik, qalb osoyishtaligi",
+      "turkishMeaningRu": "покой, мир, душевное умиротворение",
+      "uzbekLookalike": "huzur",
+      "uzbekMeaning": "rohat, lazzat («huzur qilmoq» — TR: keyif)",
+      "exampleTr": "Bayramda bütün ailenize sağlık, mutluluk ve huzur diliyorum."
+    }
+  ],
+  "coversAuditGaps": [
+    "Write short Turkish invitations (davetiye) with occasion, date, time, place and holiday/birthday greeting cards independently",
+    "Correct Turkish case government for kutlamak (-i), tebrik etmek (-i), davet etmek (-e), and dilemek (-e) + vowel raising dilemek -> diliyorum"
+  ],
+  "culturalNoteUz": "Turkiyada Ramazon va Qurbon bayramlarida kichiklar kattalarning qo‘lini o‘pib peshonasiga qo‘yadi («el öpmek»), kattalar esa bolalarga shirinlik yoki hayitlik («bayram harçlığı») beradi. Bundan tashqari, mehmonlarga «kolonya» (limonli atir) va shokolad tutish an’anasi mavjud.",
+  "culturalNoteRu": "В Турции в дни праздников Рамазан и Курбан младшие целуют руку старшим и прикладывают её ко лбу («el öpmek»), а старшие угощают детей сладостями и дарят небольшие карманные деньги («harçlık»). Гостей также традиционно встречают лимонным одеколоном «kolonya» и шоколадом.",
+  "reviewStatus": "published"
+}
