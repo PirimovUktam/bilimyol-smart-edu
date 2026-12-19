@@ -41,10 +41,12 @@ export type RunnerState = {
 };
 
 export type RunnerRecord = {
-  version: 1;
+  version: 2;
   bestScore: number;
   totalStars: number;
   runsPlayed: number;
+  bestCombo: number;
+  completedRuns: number;
 };
 
 type StorageLike = Pick<Storage, "getItem" | "setItem">;
@@ -57,11 +59,44 @@ const DODGE_SCORE = 60;
 const MAX_RECORD_VALUE = 1_000_000_000;
 
 export const initialRunnerRecord = (): RunnerRecord => ({
-  version: 1,
+  version: 2,
   bestScore: 0,
   totalStars: 0,
   runsPlayed: 0,
+  bestCombo: 0,
+  completedRuns: 0,
 });
+
+export type RunnerRank = {
+  level: number;
+  title: string;
+  nextStars: number | null;
+  progressPercent: number;
+};
+
+const RUNNER_RANKS = [
+  { title: "Koinot sayyohi", stars: 0 },
+  { title: "Yulduz izlovchi", stars: 5 },
+  { title: "Orbita tadqiqotchisi", stars: 15 },
+  { title: "Galaktika bilimdoni", stars: 30 },
+  { title: "Ziyo sardori", stars: 50 },
+] as const;
+
+export function getRunnerRank(totalStars: number): RunnerRank {
+  let current: (typeof RUNNER_RANKS)[number] = RUNNER_RANKS[0];
+  let level = 1;
+  for (const [index, rank] of RUNNER_RANKS.entries()) {
+    if (totalStars >= rank.stars) {
+      current = rank;
+      level = index + 1;
+    }
+  }
+  const next = RUNNER_RANKS.find((rank) => rank.stars > totalStars);
+  const progressPercent = next
+    ? Math.min(100, ((totalStars - current.stars) / (next.stars - current.stars)) * 100)
+    : 100;
+  return { level, title: current.title, nextStars: next?.stars ?? null, progressPercent };
+}
 
 export const createRunnerState = (status: RunnerStatus = "ready"): RunnerState => ({
   status,
@@ -275,20 +310,41 @@ export function readRunnerRecord(storage?: StorageLike): RunnerRecord {
     if (!raw) return initialRunnerRecord();
     const parsed: unknown = JSON.parse(raw);
     if (!parsed || typeof parsed !== "object") return initialRunnerRecord();
-    const value = parsed as Partial<RunnerRecord>;
+    const value = parsed as {
+      version?: unknown;
+      bestScore?: unknown;
+      totalStars?: unknown;
+      runsPlayed?: unknown;
+      bestCombo?: unknown;
+      completedRuns?: unknown;
+    };
     const safeInteger = (candidate: unknown) => Number.isSafeInteger(candidate) &&
       Number(candidate) >= 0 && Number(candidate) <= MAX_RECORD_VALUE;
+    if (value.version === 1 && safeInteger(value.bestScore) && safeInteger(value.totalStars) && safeInteger(value.runsPlayed)) {
+      return {
+        version: 2,
+        bestScore: Number(value.bestScore),
+        totalStars: Number(value.totalStars),
+        runsPlayed: Number(value.runsPlayed),
+        bestCombo: 0,
+        completedRuns: 0,
+      };
+    }
     if (
-      value.version !== 1 ||
+      value.version !== 2 ||
       !safeInteger(value.bestScore) ||
       !safeInteger(value.totalStars) ||
-      !safeInteger(value.runsPlayed)
+      !safeInteger(value.runsPlayed) ||
+      !safeInteger(value.bestCombo) ||
+      !safeInteger(value.completedRuns)
     ) return initialRunnerRecord();
     return {
-      version: 1,
+      version: 2,
       bestScore: Number(value.bestScore),
       totalStars: Number(value.totalStars),
       runsPlayed: Number(value.runsPlayed),
+      bestCombo: Number(value.bestCombo),
+      completedRuns: Number(value.completedRuns),
     };
   } catch {
     return initialRunnerRecord();
@@ -304,10 +360,12 @@ export function saveRunnerResult(
     return { record: previous, saved: false };
   }
   const record: RunnerRecord = {
-    version: 1,
+    version: 2,
     bestScore: Math.max(previous.bestScore, Math.floor(state.score)),
     totalStars: Math.min(MAX_RECORD_VALUE, previous.totalStars + state.stars),
     runsPlayed: Math.min(MAX_RECORD_VALUE, previous.runsPlayed + 1),
+    bestCombo: Math.max(previous.bestCombo, state.combo),
+    completedRuns: Math.min(MAX_RECORD_VALUE, previous.completedRuns + (state.status === "complete" ? 1 : 0)),
   };
   try {
     const store = storage ?? (typeof window === "undefined" ? undefined : window.localStorage);

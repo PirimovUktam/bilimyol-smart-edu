@@ -114,10 +114,17 @@ html, body, .workspace-shell, .workspace-shell[data-view="dashboard"] {
 .cosmic-record { display: grid; min-width: 11.5rem; gap: .25rem; padding: .8rem 1rem; border: 1px solid #e4e8f0; border-radius: 1rem; background: #fff; box-shadow: 0 8px 24px #1c2d5210; }
 .cosmic-record > span { gap: .45rem; color: #69758e; font-size: .63rem; font-weight: 850; letter-spacing: .09em; }
 .cosmic-record > span svg { color: #d39a37; }
-.cosmic-record strong { color: #202d4d; font-size: 1.55rem; font-variant-numeric: tabular-nums; line-height: 1.1; }
-.cosmic-record small { color: #8993a7; font-size: .7rem; }
+.cosmic-record > strong { color: #202d4d; font-size: 1.55rem; font-variant-numeric: tabular-nums; line-height: 1.1; }
+.cosmic-record > small { color: #8993a7; font-size: .7rem; }
+.cosmic-rank { display: grid; gap: .3rem; margin-top: .45rem; padding-top: .55rem; border-top: 1px solid #e8ebf2; }
+.cosmic-rank > span { display: flex; align-items: center; gap: .35rem; color: #7768cf; font-size: .58rem; font-weight: 900; letter-spacing: .09em; }
+.cosmic-rank > span svg { width: .9rem; height: .9rem; }
+.cosmic-rank > strong { color: #283655; font-size: .9rem; line-height: 1.2; }
+.cosmic-rank > small { color: #818ba0; font-size: .65rem; }
+.cosmic-rank-track { height: .28rem; overflow: hidden; border-radius: 999px; background: #eceaf8; }
+.cosmic-rank-track > span { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg, #7de8d4, #8f9ef3, #c093ec); transition: width 220ms cubic-bezier(.22, 1, .36, 1); }
 .cosmic-machine { max-width: 67rem; margin: 0 auto; overflow: hidden; border: 1px solid #d7ddec; border-radius: 1.55rem; background: #0b1020; box-shadow: 0 28px 75px #202e511f, 0 4px 14px #202e510d; }
-.cosmic-hud { position: relative; z-index: 2; display: grid; min-height: 4.6rem; grid-template-columns: minmax(0, 1fr) auto auto auto; align-items: center; gap: 1.1rem; padding: .7rem 1.2rem; border-bottom: 1px solid #ffffff12; background: linear-gradient(100deg, #131b32, #17162e 60%, #21182c); }
+.cosmic-hud { position: relative; z-index: 2; display: grid; min-height: 4.6rem; grid-template-columns: minmax(0, 1fr) auto auto auto auto; align-items: center; gap: 1.1rem; padding: .7rem 1.2rem; border-bottom: 1px solid #ffffff12; background: linear-gradient(100deg, #131b32, #17162e 60%, #21182c); }
 .cosmic-sector-readout, .cosmic-score-readout { display: grid; min-width: 0; gap: .15rem; }
 .cosmic-sector-readout > span, .cosmic-score-readout > span { color: #9da8c3; font-size: .58rem; font-weight: 850; letter-spacing: .13em; }
 .cosmic-sector-readout strong { overflow: hidden; color: #fff; font-size: .83rem; text-overflow: ellipsis; white-space: nowrap; }
@@ -128,9 +135,11 @@ html, body, .workspace-shell, .workspace-shell[data-view="dashboard"] {
 .cosmic-lives svg { width: 1.13rem; height: 1.13rem; stroke-width: 2.4; }
 .cosmic-lives .is-alive { fill: #ff779d; color: #ff779d; filter: drop-shadow(0 0 5px #ff779966); }
 .cosmic-lives .is-lost { fill: #8791a322; color: #8791a355; }
-.cosmic-pause { display: grid; width: 2.35rem; height: 2.35rem; place-items: center; border: 1px solid #ffffff25; border-radius: .75rem; background: #ffffff0c; color: #fff; cursor: pointer; transition: background-color 140ms ease, transform 140ms ease; }
+.cosmic-pause { display: grid; width: 2.75rem; height: 2.75rem; place-items: center; border: 1px solid #ffffff25; border-radius: .75rem; background: #ffffff0c; color: #fff; cursor: pointer; transition: background-color 140ms ease, transform 140ms ease; }
 .cosmic-pause:hover { background: #ffffff20; }
 .cosmic-pause:active { transform: scale(.95); }
+.cosmic-pause:disabled { color: #8893ad; cursor: default; opacity: .65; }
+.cosmic-sound-toggle[aria-pressed="true"] { border-color: #8cf2df66; color: #a8fff1; }
 .cosmic-stage { position: relative; overflow: hidden; outline: none; background: #10132d; }
 .cosmic-stage:focus-visible { box-shadow: inset 0 0 0 3px #c7a3ff; }
 .cosmic-canvas { display: block; width: 100%; height: clamp(340px, 56vh, 555px); touch-action: none; }
@@ -190,6 +199,11 @@ html[data-theme="dark"] .cosmic-record { border-color: #293552; background: #141
 html[data-theme="dark"] .cosmic-record > span { color: #aab6d0; }
 html[data-theme="dark"] .cosmic-record strong { color: #f4f6ff; }
 html[data-theme="dark"] .cosmic-record small { color: #9eabc5; }
+html[data-theme="dark"] .cosmic-rank { border-top-color: #303a53; }
+html[data-theme="dark"] .cosmic-rank > span { color: #b6aaff; }
+html[data-theme="dark"] .cosmic-rank > strong { color: #e8ecfa; }
+html[data-theme="dark"] .cosmic-rank > small { color: #aab6d0; }
+html[data-theme="dark"] .cosmic-rank-track { background: #27304a; }
 html[data-theme="dark"] .cosmic-controls-note { color: #b6aaff; }
 html[data-theme="dark"] .cosmic-controls-note strong { color: #e8ecfa; }
 html[data-theme="dark"] .cosmic-controls-note span, html[data-theme="dark"] .cosmic-storage-note { color: #aab6d0; }
@@ -206,8 +220,9 @@ html[data-theme="dark"] .cosmic-jump-button { border-color: #5d538d; background:
   .cosmic-description { margin-top: .45rem; font-size: .82rem; }
   .cosmic-record { width: 100%; min-width: 0; grid-template-columns: 1fr auto; align-items: center; padding: .55rem .8rem; }
   .cosmic-record > span { grid-column: 1; }
-  .cosmic-record strong { grid-column: 2; grid-row: 1 / span 2; font-size: 1.2rem; }
-  .cosmic-record small { grid-column: 1; }
+  .cosmic-record > strong { grid-column: 2; grid-row: 1 / span 2; font-size: 1.2rem; }
+  .cosmic-record > small { grid-column: 1; }
+  .cosmic-rank { grid-column: 1 / -1; width: 100%; }
   .cosmic-machine { border-radius: 1.1rem; }
   .cosmic-hud { min-height: 3.8rem; gap: .55rem; padding: .55rem .7rem; }
   .cosmic-sector-readout strong { max-width: 9.4rem; font-size: .68rem; }
@@ -215,7 +230,7 @@ html[data-theme="dark"] .cosmic-jump-button { border-color: #5d538d; background:
   .cosmic-score-readout strong { font-size: .94rem; }
   .cosmic-lives { gap: .12rem; }
   .cosmic-lives svg { width: .95rem; height: .95rem; }
-  .cosmic-pause { width: 2rem; height: 2rem; }
+  .cosmic-pause { width: 2.75rem; height: 2.75rem; }
   .cosmic-canvas { height: clamp(350px, 53vh, 470px); }
   .cosmic-overlay { padding: .65rem; }
   .cosmic-overlay-card { padding: 1rem; border-radius: 1.15rem; }
@@ -233,7 +248,7 @@ html[data-theme="dark"] .cosmic-jump-button { border-color: #5d538d; background:
 }
 @media (max-width: 360px) {
   .cosmic-brand-mark { display: none; }
-  .cosmic-hud { grid-template-columns: minmax(0, 1fr) auto auto auto; gap: .38rem; padding-inline: .55rem; }
+  .cosmic-hud { grid-template-columns: minmax(0, 1fr) auto auto auto auto; gap: .38rem; padding-inline: .55rem; }
   .cosmic-sector-readout strong { max-width: 7rem; font-size: .62rem; }
   .cosmic-result-stats { gap: .3rem; }
   .cosmic-result-stats > div { padding: .5rem .2rem; }
